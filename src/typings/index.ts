@@ -27,9 +27,29 @@ export type Word = {
   notation?: string
 }
 
+export type MarkdownWordMeta = {
+  /** 所属单元在词单中的序号 */
+  unitIndex: number
+  /** 当前练习词在该单元内的序号 */
+  boldIndex: number
+  /** 该单元的练习词总数 */
+  boldCount: number
+  /** 单元原始 markdown 源码 */
+  unitSource: string
+  /** 该单元内的全部练习词，用于渲染未练习 / 已完成的加粗词 */
+  unitWords: string[]
+}
+
 export type WordWithIndex = Word & {
   // 在 chapter 中的原始索引
   index: number
+  // Markdown 练习的单元上下文，普通词库练习时为 undefined
+  markdown?: MarkdownWordMeta
+}
+
+export type MarkdownPracticeInfo = {
+  listId: number
+  name: string
 }
 
 export type InfoPanelType = 'donate' | 'vsc' | 'community' | 'redBook'

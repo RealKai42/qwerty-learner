@@ -1,0 +1,437 @@
+# Qwerty Learner 维护手册（v1.1）
+
+> 面向：负责启动、停止、构建、备份、排障这套本地环境的人
+> 更新时间：2026-11-29
+> 相关文档：[使用与开发手册](./phase2-guide.zh-CN.md) · [接口契约](./phase2-interface-contract.zh-CN.md)
+
+---
+
+## 0. 环境基线
+
+| 项               | 值                                                                 |
+| ---------------- | ------------------------------------------------------------------ |
+| 操作系统         | WSL2 · Ubuntu 24.04（root 用户）                                   |
+| 项目目录         | `/root/11111111/qwerty-learner-master`                             |
+| Windows 访问路径 | `\\wsl.localhost\Ubuntu-24.04\root\11111111\qwerty-learner-master` |
+| Node             | v20.20.2（`/usr/local/node`）                                      |
+| 包管理器         | Yarn 1.22.22（`yarn.lock` 管理）                                   |
+| 开发服务器       | Vite，端口 **5173**，`--host 0.0.0.0 --strictPort`                 |
+| 浏览器访问       | Windows 侧 `http://localhost:5173`；WSL 内 `http://127.0.0.1:5173` |
+| 构建产物         | `build/`（`vite build --base=./`）                                 |
+| 依赖体积         | `node_modules` ≈ 900 MB                                            |
+| 版本标识         | 仓库**没有 `.git`**，页面右下角显示 `Build unknown (dev)`，属正常  |
+
+---
+
+## 1. 一页速查
+
+| 操作         | 命令                                                                                                               |
+| ------------ | ------------------------------------------------------------------------------------------------------------------ |
+| 启动（后台） | `cd /root/11111111/qwerty-learner-master && ./scripts/dev-server.sh start`                                         |
+| 停止         | `./scripts/dev-server.sh stop`                                                                                     |
+| 重启         | `./scripts/dev-server.sh restart`                                                                                  |
+| 状态         | `./scripts/dev-server.sh status`                                                                                   |
+| 健康检查     | `curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:5173`                                                   |
+| 日志         | `tail -f /tmp/qwerty-dev-5173.log`                                                                                 |
+| 局域网访问   | Windows 侧：`pwsh -File .\scripts\windows-lan-proxy.ps1 start`（免管理员，见 3.7）                                 |
+| 生产构建     | `yarn build` → `build/`                                                                                            |
+| 本地预览构建 | `./node_modules/.bin/vite preview --port 4173`                                                                     |
+| 单测         | `yarn test:unit`                                                                                                   |
+| e2e          | `E2E_LOCAL=1 yarn playwright test tests/e2e/*.spec.ts --project=chromium`                                          |
+| 类型检查     | `./node_modules/.bin/tsc -p tsconfig.json --noEmit`                                                                |
+| 备份项目     | `tar --exclude=node_modules --exclude=build -czf ~/qwerty-$(date +%F).tgz -C /root/11111111 qwerty-learner-master` |
+
+---
+
+## 2. 目录速览
+
+```
+qwerty-learner-master/
+├─ src/                    源码（core/practice、pages、components、utils/db、store）
+├─ docs/                   文档
+│  ├─ archive/             v1 冻结文档
+│  └─ v2/                  手册、契约、维护手册、assets/（截图）
+├─ tests/
+│  ├─ unit/                纯逻辑单测
+│  └─ e2e/                 端到端用例
+├─ scripts/dev-server.sh   启停脚本（本手册配套）
+├─ build/                  构建产物（可删，勿提交）
+├─ node_modules/           依赖（可重装）
+├─ playwright.config.ts    主 e2e 配置（baseURL 指向线上）
+├─ playwright.unit.config.ts  单测配置（不启动浏览器）
+└─ vite.config.ts          Vite 配置（端口未写死，用命令行参数）
+```
+
+---
+
+## 3. 启动 / 停止
+
+### 3.1 推荐：用脚本
+
+```bash
+cd /root/11111111/qwerty-learner-master
+./scripts/dev-server.sh start     # 后台启动，写 pid 到 /tmp/qwerty-dev-5173.pid
+./scripts/dev-server.sh status    # 是否运行 + 端口占用
+./scripts/dev-server.sh stop      # 停止（先 TERM，6 秒不退再 KILL）
+./scripts/dev-server.sh restart
+```
+
+脚本默认：
+
+- 监听 `0.0.0.0:5173`（Windows 可直接访问 `localhost:5173`）；
+- 日志 `/tmp/qwerty-dev-5173.log`；
+- 若 5173 已被别的进程占用，会**拒绝启动**并提示。
+
+换端口/地址：
+
+```bash
+PORT=5174 ./scripts/dev-server.sh start
+HOST=127.0.0.1 PORT=5173 ./scripts/dev-server.sh start   # 只允许本机访问
+```
+
+### 3.2 前台启动（调试用，Ctrl+C 停止）
+
+```bash
+cd /root/11111111/qwerty-learner-master
+./node_modules/.bin/vite --host 0.0.0.0 --port 5173 --strictPort
+```
+
+### 3.3 手动后台启动（不用脚本时）
+
+```bash
+cd /root/11111111/qwerty-learner-master
+nohup ./node_modules/.bin/vite --host 0.0.0.0 --port 5173 --strictPort \
+  > /tmp/qwerty-dev-5173.log 2>&1 &
+echo $! > /tmp/qwerty-dev-5173.pid
+```
+
+> 直接调用 `node_modules/.bin/vite` 而不是 `yarn dev`，这样 **pid 就是 vite 进程本身**，停止时不会残留子进程。
+
+### 3.4 按端口停止（没有 pid 文件时）
+
+```bash
+# 有 lsof 时
+lsof -ti:5173 | xargs -r kill
+
+# 或者
+fuser -k 5173/tcp
+```
+
+### 3.5 状态检查
+
+```bash
+curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:5173   # 期望 200
+ss -ltnp | grep 5173                                             # 谁在监听
+ps -p "$(cat /tmp/qwerty-dev-5173.pid)" -o pid,args              # 进程详情
+tail -n 100 /tmp/qwerty-dev-5173.log                              # 最近日志
+```
+
+### 3.6 如果服务是自动化工具启动的
+
+如果由外部工具（如 AI 助手的后台任务）启动，可能**没有 pid 文件**，此时：
+
+- 优先在那个工具里停止对应任务；
+- 或者按 3.4 的方式按端口停止；
+- 不要同时用脚本再起一份（`--strictPort` 会直接报端口占用）。
+
+---
+
+### 3.7 从外部设备访问（局域网）
+
+**为什么默认访问不到：** WSL2 是 NAT 网络。Windows 侧只有 `wslrelay` 监听 `127.0.0.1:5173`（把 localhost 转发进 WSL），
+所以**本机**用 `http://localhost:5173` 可以，但**局域网里的手机/另一台电脑**访问 `192.168.x.x:5173` 会失败。
+
+**前提：** WSL 内的服务必须监听 `0.0.0.0`。本项目已在 `vite.config.ts` 里默认配置：
+
+```ts
+server: { host: '0.0.0.0', port: 5173, strictPort: true }
+```
+
+因此 `yarn dev`、`./scripts/dev-server.sh start` 都会监听所有网卡。
+
+#### 方案 A（推荐，不需要管理员、不会弹窗）
+
+在 **Windows** 的 PowerShell 里运行（脚本在仓库里，通过 UNC 路径或映射盘访问）：
+
+```powershell
+pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\windows-lan-proxy.ps1 start
+pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\windows-lan-proxy.ps1 status
+pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\windows-lan-proxy.ps1 stop
+```
+
+或直接运行包装脚本：`scripts\windows-lan-proxy.cmd start`
+
+它做一件事：在**本机局域网 IP** 上监听 5173，把流量转发到 `127.0.0.1:5173`（即 WSL）。
+因为监听的是具体 IP（不是 0.0.0.0），不会和 `wslrelay` 的 `127.0.0.1:5173` 冲突，也**不需要管理员权限**。
+
+- 自动探测局域网 IP，也可指定：`-ListenAddress 192.168.1.10`
+- 换端口：`-ListenPort 8080`（此时访问 `IP:8080`）
+- 状态文件：`%TEMP%\qwerty-lan-proxy-5173.json`，日志：`%TEMP%\qwerty-lan-proxy-5173.log`
+- 局域网 IP 变了（DHCP）→ `restart` 重新探测
+
+> 实测：`http://192.168.71.5:5173/` 与 `/center` 均返回 200。
+
+#### 方案 B（需要一次管理员权限，常驻端口代理）
+
+在**管理员** PowerShell 里：
+
+```powershell
+$wslIp = (wsl -d Ubuntu-24.04 -- hostname -I).Trim().Split(' ')[0]
+netsh interface portproxy add v4tov4 listenaddress=0.0.0.0 listenport=5173 connectaddress=$wslIp connectport=5173
+New-NetFirewallRule -DisplayName "Qwerty Dev 5173" -Direction Inbound -Protocol TCP -LocalPort 5173 -Action Allow
+```
+
+清理：`netsh interface portproxy delete v4tov4 listenaddress=0.0.0.0 listenport=5173`
+
+注意：`wsl --shutdown` 后 WSL 的 IP 会变，需要重新执行（或写成脚本定期刷新）。
+
+#### 方案 C（Windows 11 22H2+：镜像网络，一劳永逸）
+
+编辑 `%USERPROFILE%\.wslconfig`：
+
+```ini
+[wsl2]
+networkingMode=mirrored
+```
+
+然后 `wsl --shutdown` 重启 WSL。之后 WSL 与 Windows 共享网络，局域网设备可直接访问
+`http://<Windows 局域网 IP>:5173`，不再需要任何代理。
+
+代价：重启 WSL 会中断正在运行的 dev server（重新启动即可）；个别环境还需要放行 Hyper-V 防火墙。
+
+#### 防火墙说明
+
+本机当前网络配置为 **Private 且防火墙关闭**，所以方案 A 无需放行规则。
+如果网络变为 Public 或重新开启了防火墙，需要放行 TCP 5173（管理员）：
+
+```powershell
+New-NetFirewallRule -DisplayName "Qwerty Dev 5173" -Direction Inbound -Protocol TCP -LocalPort 5173 -Action Allow
+```
+
+#### 安全提醒
+
+开发服务器只用于本机/局域网调试，**不要暴露到公网**；不用时执行 `windows-lan-proxy.ps1 stop` 关掉。
+
+---
+
+## 4. 构建与发布
+
+### 4.1 生产构建
+
+```bash
+cd /root/11111111/qwerty-learner-master
+yarn build            # → build/ ，静态文件，base 为相对路径
+```
+
+### 4.2 本地预览构建产物
+
+```bash
+./node_modules/.bin/vite preview --port 4173 --strictPort
+# 打开 http://127.0.0.1:4173
+```
+
+或者用任意静态服务器：
+
+```bash
+python3 -m http.server 4173 -d build
+```
+
+### 4.3 部署到静态托管
+
+把 `build/` 的**内容**上传即可。注意这是 **SPA**，直接访问 `/center`、`/markdown` 等路径时，服务器必须回退到 `index.html`：
+
+```nginx
+location / {
+  try_files $uri $uri/ /index.html;
+}
+```
+
+### 4.4 构建前检查（建议固定执行）
+
+```bash
+./node_modules/.bin/tsc -p tsconfig.json --noEmit   # 0 错误
+./node_modules/.bin/eslint src tests                # 0 error
+yarn test:unit                                      # 18/18
+```
+
+---
+
+## 5. 依赖与环境
+
+### 5.1 首次安装 / 重装
+
+```bash
+cd /root/11111111/qwerty-learner-master
+yarn install --frozen-lockfile
+```
+
+### 5.2 Playwright 浏览器
+
+```bash
+./node_modules/.bin/playwright install chromium
+# 如果缺系统依赖：
+./node_modules/.bin/playwright install-deps chromium
+```
+
+### 5.3 升级依赖
+
+- **不要随意升级**：Vite 4 / React 18 / TypeScript 4.9 是配套验证过的组合；
+- 升级流程：改 `package.json` → `yarn install` → `tsc` → `build` → 单测 → e2e → 手动冒烟（第 10 节）；
+- 升级 Dexie 时必须同时检查 `src/utils/db/index.ts` 的版本链（见 6.3）。
+
+### 5.4 环境变量
+
+| 变量                   | 用途                                                |
+| ---------------------- | --------------------------------------------------- |
+| `REACT_APP_DEPLOY_ENV` | 构建时写入，部署环境标识（一般不用管）              |
+| `E2E_LOCAL=1`          | 允许运行需要本地 dev server 的 e2e 用例             |
+| `E2E_BASE_URL`         | 覆盖 e2e 的 baseURL（默认 `http://127.0.0.1:5173`） |
+| `PORT` / `HOST`        | `dev-server.sh` 的监听端口/地址                     |
+
+---
+
+## 6. 数据维护
+
+### 6.1 数据存在哪里
+
+- **练习记录、词单、长文本、Markdown 词单**：浏览器 IndexedDB（库名 `RecordDB`，当前 v6）；
+- **设置、主题、错题本选择**：浏览器 localStorage；
+- **不存服务器**：换浏览器、清缓存、无痕模式都会丢失。
+
+### 6.2 备份 / 恢复
+
+- 备份：应用内「设置 → 数据设置 → 导出数据」，得到 JSON 文件；
+- 恢复：「数据设置 → 导入数据」，会覆盖当前数据；
+- 建议：**每次升级版本/大改之前先导出一次**。
+
+### 6.3 数据库版本升级规则（重要）
+
+`src/utils/db/index.ts` 里版本号只能**递增**，且新版本必须列出**全部表**：
+
+```ts
+this.version(6).stores({
+  wordRecords: '++id,word,timeStamp,dict,chapter,wrongCount,[dict+chapter]',
+  // …其余所有表…
+  textDocuments: '++id,createTime',
+})
+```
+
+- 不要修改已发布的旧 `version()` 块；
+- 新增表 = 新版本 + 全量表清单；
+- 老数据兼容用**读取兜底**（如 `content ?? '**word**'`），不做迁移写入。
+
+### 6.4 清空本地数据（重置）
+
+- 应用内没有「清空」按钮，需在浏览器开发者工具里操作：
+  `Application → Storage → Clear site data`；
+- 只清 IndexedDB 中 `RecordDB` 可保留设置，但**建议先导出**。
+
+---
+
+## 7. 测试与验收
+
+```bash
+# 纯逻辑单测（不启动浏览器）
+yarn test:unit
+
+# 本地 e2e（需要 dev server 已在 5173 运行）
+E2E_LOCAL=1 ./node_modules/.bin/playwright test \
+  tests/e2e/business-scenarios.spec.ts \
+  tests/e2e/markdown-practice.spec.ts \
+  tests/e2e/text-practice.spec.ts \
+  tests/e2e/smoke.spec.ts \
+  --project=chromium --workers=1
+```
+
+当前基线：**单测 18/18，e2e 18/18**。
+
+注意：
+
+- `playwright.config.ts` 的 `baseURL` 指向线上 `https://qwerty.kaiyi.cool`，本地用例都通过 `test.use({ baseURL })` 或 `E2E_BASE_URL` 覆盖；
+- 需要本地的用例统一带 `test.skip(!process.env.E2E_LOCAL)`，忘记设置 `E2E_LOCAL=1` 会全部 skip；
+- 失败时产物在 `test-results/`，HTML 报告在 `playwright-report/`。
+
+---
+
+## 8. 常见故障排查
+
+| 现象                                          | 可能原因                                     | 处理                                                                 |
+| --------------------------------------------- | -------------------------------------------- | -------------------------------------------------------------------- |
+| 浏览器打不开页面                              | 服务没起来 / 端口不对                        | `./scripts/dev-server.sh status`；`curl 127.0.0.1:5173`              |
+| 启动报端口占用                                | 已有实例在跑                                 | `lsof -ti:5173 \| xargs -r kill`，或换 `PORT=`                       |
+| 启动后立刻退出                                | 依赖缺失 / Node 版本不对                     | 看日志 `tail -100 /tmp/qwerty-dev-5173.log`；`yarn install`          |
+| 页面白屏                                      | 前端运行时错误                               | F12 看 Console；先跑 `tsc --noEmit` 和 `yarn build`                  |
+| 版本号显示 unknown                            | 没有 `.git`，构建信息取不到                  | 正常现象；`vite.config.ts` 已兜底为 `unknown`                        |
+| 改代码页面不刷新                              | HMR 断开 / 服务异常                          | 重启 `./scripts/dev-server.sh restart`                               |
+| e2e 全 skip                                   | 没设 `E2E_LOCAL=1`                           | 加环境变量                                                           |
+| e2e 报浏览器不存在                            | 没装 chromium                                | `./node_modules/.bin/playwright install chromium`                    |
+| e2e 连不上页面                                | dev server 没跑                              | 先启动 5173                                                          |
+| Windows 访问 localhost 不通                   | 服务只监听 127.0.0.1                         | 用 `--host 0.0.0.0` 启动（脚本默认已带）                             |
+| 局域网设备访问不到                            | WSL2 NAT，Windows 只有 wslrelay 绑 127.0.0.1 | 见 3.7「从外部设备访问（局域网）」                                   |
+| 磁盘占用变大                                  | 构建/测试产物堆积                            | `rm -rf build test-results playwright-report`；`du -sh node_modules` |
+| 文件写入报 `EIO`（Windows 侧工具写 WSL 文件） | 9p 文件系统 ACL 读取失败                     | 在 WSL 内用 `cat > file` / `Set-Content` 写，或直接在 WSL 侧编辑     |
+
+---
+
+## 9. 日志与诊断
+
+| 位置                       | 内容                                          |
+| -------------------------- | --------------------------------------------- |
+| `/tmp/qwerty-dev-5173.log` | dev server 启动/编译/错误日志                 |
+| `test-results/`            | 失败用例的截图、trace、error context          |
+| `playwright-report/`       | HTML 测试报告（`npx playwright show-report`） |
+| 浏览器 Console             | 前端运行时错误                                |
+
+诊断顺序建议：**先看端口与进程 → 再看日志 → 再复现页面 → 最后才怀疑业务代码**。
+
+---
+
+## 10. 发布检查清单
+
+每次合并/发布前逐项确认：
+
+- [ ] `tsc -p tsconfig.json --noEmit` 0 错误
+- [ ] `eslint src tests` 0 error
+- [ ] `yarn test:unit` 18/18
+- [ ] `E2E_LOCAL=1 … playwright test` 18/18
+- [ ] `yarn build` 成功，产物在 `build/`
+- [ ] 手动冒烟：`/`、`/center`、`/markdown`、`/gallery`、`/analysis`、`/error-book` 均可打开且无控制台报错
+- [ ] 文档已更新（手册 / 契约 / 变更记录）
+- [ ] 提醒用户导出数据备份（涉及数据库版本变更时必做）
+
+---
+
+## 11. 备份与回滚
+
+### 11.1 代码备份（项目没有 git）
+
+```bash
+tar --exclude=node_modules --exclude=build --exclude=test-results --exclude=playwright-report \
+    -czf ~/qwerty-backup-$(date +%F-%H%M).tgz \
+    -C /root/11111111 qwerty-learner-master
+```
+
+### 11.2 回滚
+
+1. 停止服务：`./scripts/dev-server.sh stop`；
+2. 解压备份覆盖项目目录（保留 `node_modules` 可加速）；
+3. 启动：`./scripts/dev-server.sh start`；
+4. 冒烟：第 10 节的手动检查；
+5. 数据：若新版本已升级 Dexie，低版本代码无法读新表——**先用旧版导出的数据备份恢复**。
+
+> 强烈建议在每次数据库版本变更（如 v5 → v6）前，先让用户导出一次数据。
+
+---
+
+## 12. 变更记录
+
+### v1.1（2026-11-29）
+
+- 新增 3.7「从外部设备访问（局域网）」：免管理员端口转发、管理员 portproxy、镜像网络三种方案；
+- 新增 `scripts/windows-lan-proxy.ps1` / `windows-lan-proxy.cmd`（Windows 侧把 `LAN IP:5173` 转发到 `127.0.0.1:5173`）；
+- `vite.config.ts` 默认 `host: 0.0.0.0`、端口固定，`yarn dev` 直接可被外部访问；
+- `dev-server.sh` 启动时打印 WSL 访问地址与局域网提示。
+
+### v1.0（2026-11-26）
+
+- 初版：环境基线、目录结构、启停（含 `scripts/dev-server.sh`）、构建发布、依赖、数据维护、测试、故障排查、日志、发布清单、备份回滚。

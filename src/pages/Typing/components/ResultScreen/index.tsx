@@ -11,7 +11,9 @@ import {
   currentChapterAtom,
   currentDictInfoAtom,
   infoPanelStateAtom,
+  isMarkdownPracticeAtom,
   isReviewModeAtom,
+  markdownPracticeAtom,
   randomConfigAtom,
   reviewModeInfoAtom,
   wordDictationConfigAtom,
@@ -43,6 +45,9 @@ const ResultScreen = () => {
 
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const markdownPractice = useAtomValue(markdownPracticeAtom)
+  const setMarkdownPractice = useSetAtom(markdownPracticeAtom)
+  const isMarkdownPractice = useAtomValue(isMarkdownPracticeAtom)
 
   useEffect(() => {
     // tick a zero timer to calc the stats
@@ -114,7 +119,7 @@ const ResultScreen = () => {
   }, [state.timerData.time])
 
   const repeatButtonHandler = useCallback(async () => {
-    if (isReviewMode) {
+    if (isReviewMode || isMarkdownPractice) {
       return
     }
 
@@ -127,19 +132,19 @@ const ResultScreen = () => {
       return old
     })
     dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
+  }, [isReviewMode, isMarkdownPractice, setWordDictationConfig, dispatch, randomConfig.isOpen])
 
   const dictationButtonHandler = useCallback(async () => {
-    if (isReviewMode) {
+    if (isReviewMode || isMarkdownPractice) {
       return
     }
 
     setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
     dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
+  }, [isReviewMode, isMarkdownPractice, setWordDictationConfig, dispatch, randomConfig.isOpen])
 
   const nextButtonHandler = useCallback(() => {
-    if (isReviewMode) {
+    if (isReviewMode || isMarkdownPractice) {
       return
     }
 
@@ -155,16 +160,27 @@ const ResultScreen = () => {
       setCurrentChapter((old) => old + 1)
       dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
     }
-  }, [dispatch, isLastChapter, isReviewMode, setCurrentChapter, setWordDictationConfig])
+  }, [dispatch, isLastChapter, isMarkdownPractice, isReviewMode, setCurrentChapter, setWordDictationConfig])
 
   const exitButtonHandler = useCallback(() => {
+    if (isMarkdownPractice) {
+      setMarkdownPractice(null)
+      setCurrentChapter(0)
+      navigate('/markdown')
+      return
+    }
+
     if (isReviewMode) {
       setCurrentChapter(0)
       setReviewModeInfo((old) => ({ ...old, isReviewMode: false }))
     } else {
       dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: false })
     }
-  }, [dispatch, isReviewMode, setCurrentChapter, setReviewModeInfo])
+  }, [dispatch, isMarkdownPractice, isReviewMode, navigate, setCurrentChapter, setMarkdownPractice, setReviewModeInfo])
+
+  const repeatMarkdownHandler = useCallback(() => {
+    dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: false })
+  }, [dispatch])
 
   const onNavigateToGallery = useCallback(() => {
     setCurrentChapter(0)
@@ -227,7 +243,9 @@ const ResultScreen = () => {
         <div className="flex h-screen items-center justify-center">
           <div className="my-card fixed flex w-[90vw] max-w-6xl flex-col overflow-hidden rounded-3xl bg-white pb-14 pl-10 pr-5 pt-10 shadow-lg dark:bg-gray-800 md:w-4/5 lg:w-3/5">
             <div className="text-center font-sans text-xl font-normal text-gray-900 dark:text-gray-400 md:text-2xl">
-              {`${currentDictInfo.name} ${isReviewMode ? '错题复习' : '第' + (currentChapter + 1) + '章'}`}
+              {isMarkdownPractice && markdownPractice
+                ? markdownPractice.name
+                : `${currentDictInfo.name} ${isReviewMode ? '错题复习' : '第' + (currentChapter + 1) + '章'}`}
             </div>
             <button className="absolute right-7 top-5" onClick={exitButtonHandler}>
               <IconX className="text-gray-400" />
@@ -250,7 +268,7 @@ const ResultScreen = () => {
               </div>
               <div className="ml-2 flex flex-col items-center justify-end gap-3 text-xl">
                 <AuthorButton />
-                {!isReviewMode && (
+                {!isReviewMode && !isMarkdownPractice && (
                   <>
                     <ShareButton />
                     <IexportWords fontSize={18} className="cursor-pointer text-gray-500" onClick={exportWords}></IexportWords>
@@ -295,7 +313,7 @@ const ResultScreen = () => {
               </div>
             </div>
             <div className="mt-10 flex w-full justify-center gap-5 px-5 text-xl">
-              {!isReviewMode && (
+              {!isReviewMode && !isMarkdownPractice && (
                 <>
                   <Tooltip content="快捷键：shift + enter">
                     <button
@@ -319,7 +337,7 @@ const ResultScreen = () => {
                   </Tooltip>
                 </>
               )}
-              {!isLastChapter && !isReviewMode && (
+              {!isLastChapter && !isReviewMode && !isMarkdownPractice && (
                 <Tooltip content="快捷键：enter">
                   <button
                     className={`{ isLastChapter ? 'cursor-not-allowed opacity-50' : ''} my-btn-primary h-12 text-base font-bold `}
@@ -341,6 +359,26 @@ const ResultScreen = () => {
                 >
                   练习其他章节
                 </button>
+              )}
+
+              {isMarkdownPractice && (
+                <>
+                  <button
+                    className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
+                    type="button"
+                    onClick={repeatMarkdownHandler}
+                  >
+                    再练一次
+                  </button>
+                  <button
+                    className="my-btn-primary h-12 text-base font-bold"
+                    type="button"
+                    onClick={exitButtonHandler}
+                    title="返回 Markdown 页面"
+                  >
+                    返回 Markdown 页
+                  </button>
+                </>
               )}
             </div>
           </div>

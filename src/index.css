@@ -218,3 +218,73 @@ body,
     background-position: 0% 50%;
   }
 }
+
+/* Markdown 单元练习：Tailwind preflight 会清掉默认排版，这里补回来 */
+.markdown-body {
+  @apply text-base leading-7 text-gray-700 dark:text-gray-200;
+}
+.markdown-body > * + * {
+  @apply mt-3;
+}
+.markdown-body h1 {
+  @apply mb-2 mt-5 text-2xl font-bold;
+}
+.markdown-body h2 {
+  @apply mb-2 mt-5 text-xl font-bold;
+}
+.markdown-body h3 {
+  @apply mb-1 mt-4 text-lg font-semibold;
+}
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  @apply mb-1 mt-3 font-semibold;
+}
+.markdown-body p {
+  @apply my-0;
+}
+.markdown-body ul {
+  @apply list-disc pl-6;
+}
+.markdown-body ol {
+  @apply list-decimal pl-6;
+}
+.markdown-body li {
+  @apply mt-1;
+}
+.markdown-body li > p {
+  @apply my-0;
+}
+.markdown-body blockquote {
+  @apply border-l-4 border-gray-200 pl-4 text-gray-500 dark:border-gray-600 dark:text-gray-400;
+}
+.markdown-body code {
+  @apply rounded bg-gray-100 px-1 py-0.5 font-mono text-[0.9em] dark:bg-gray-700;
+}
+.markdown-body pre {
+  @apply overflow-x-auto rounded-lg bg-gray-100 p-3 dark:bg-gray-700;
+}
+.markdown-body pre code {
+  @apply bg-transparent p-0;
+}
+.markdown-body a {
+  @apply text-indigo-500 underline;
+}
+.markdown-body table {
+  @apply w-full border-collapse text-sm;
+}
+.markdown-body th {
+  @apply border border-gray-200 bg-gray-50 px-2 py-1 text-left font-semibold dark:border-gray-600 dark:bg-gray-700;
+}
+.markdown-body td {
+  @apply border border-gray-200 px-2 py-1 dark:border-gray-600;
+}
+.markdown-body hr {
+  @apply my-4 border-gray-200 dark:border-gray-600;
+}
+.markdown-body img {
+  @apply max-w-full rounded;
+}
+.markdown-body strong {
+  @apply font-semibold;
+}

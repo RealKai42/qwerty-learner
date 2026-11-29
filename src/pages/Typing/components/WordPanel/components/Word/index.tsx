@@ -19,6 +19,7 @@ import {
   isIgnoreCaseAtom,
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
+  isWordListCenterOpenAtom,
   pronunciationIsOpenAtom,
   wordDictationConfigAtom,
 } from '@/store'
@@ -32,7 +33,18 @@ import { useImmer } from 'use-immer'
 
 const vowelLetters = ['A', 'E', 'I', 'O', 'U']
 
-export default function WordComponent({ word, onFinish }: { word: Word; onFinish: () => void }) {
+export default function WordComponent({
+  word,
+  onFinish,
+  variant = 'default',
+}: {
+  word: Word
+  onFinish: () => void
+  /** inline 用于 Markdown 单元内的嵌入式练习 */
+  variant?: 'default' | 'inline'
+}) {
+  const isInline = variant === 'inline'
+  const inlineInputMode = isInline ? (isImeText(word.name) ? 'textarea' : 'keyboard') : undefined
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
@@ -49,6 +61,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
   const currentChapter = useAtomValue(currentChapterAtom)
+  const isWordListCenterOpen = useAtomValue(isWordListCenterOpenAtom)
 
   const [showTipAlert, setShowTipAlert] = useState(false)
   const [showImeTip, setShowImeTip] = useState(false)
@@ -206,8 +219,8 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     () => {
       handleHoverWord(true)
     },
-    { enableOnFormTags: true, preventDefault: true },
-    [],
+    { enableOnFormTags: true, preventDefault: true, enabled: !isWordListCenterOpen },
+    [isWordListCenterOpen],
   )
 
   useHotkeys(
@@ -215,8 +228,8 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     () => {
       handleHoverWord(false)
     },
-    { enableOnFormTags: true, keyup: true, preventDefault: true },
-    [],
+    { enableOnFormTags: true, keyup: true, preventDefault: true, enabled: !isWordListCenterOpen },
+    [isWordListCenterOpen],
   )
   useHotkeys(
     'ctrl+j',
@@ -225,8 +238,8 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
         wordPronunciationIconRef.current?.play()
       }
     },
-    [state.isTyping],
-    { enableOnFormTags: true, preventDefault: true },
+    [state.isTyping, isWordListCenterOpen],
+    { enableOnFormTags: true, preventDefault: true, enabled: !isWordListCenterOpen },
   )
 
   const getLetterVisible = useCallback(
@@ -305,22 +318,23 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     } else {
       // 出错时
       playBeepSound()
+      // 先把新的错字表算出来，dispatch 必须放在 updater 外面：
+      // React 严格模式会重复调用 updater，副作用写在里面会导致错误次数翻倍。
+      const nextLetterMistake = {
+        ...wordState.letterMistake,
+        [inputLength - 1]: [...(wordState.letterMistake[inputLength - 1] ?? []), inputChar],
+      }
+
       setWordState((state) => {
         state.letterStates[inputLength - 1] = 'wrong'
         state.hasWrong = true
         state.hasMadeInputWrong = true
         state.wrongCount += 1
         state.letterTimeArray = []
-
-        if (state.letterMistake[inputLength - 1]) {
-          state.letterMistake[inputLength - 1].push(inputChar)
-        } else {
-          state.letterMistake[inputLength - 1] = [inputChar]
-        }
-
-        const currentState = JSON.parse(JSON.stringify(state))
-        dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: currentState.letterMistake } })
+        state.letterMistake = nextLetterMistake
       })
+
+      dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: nextLetterMistake } })
 
       if (currentChapter === 0 && state.chapterData.index === 0 && wordState.wrongCount >= 3) {
         setShowTipAlert(true)
@@ -369,9 +383,44 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     }
   }, [wordState.wrongCount, dispatch])
 
+  const letters = wordState.displayWord.split('').map((t, index) => {
+    return (
+      <Letter
+        key={`${index}-${t}`}
+        letter={t}
+        visible={getLetterVisible(index)}
+        state={wordState.letterStates[index]}
+        inheritFontSize={isInline}
+      />
+    )
+  })
+
+  if (isInline) {
+    return (
+      <>
+        <InputHandler updateInput={handleUpdateInput} onImeText={showImeTipForAWhile} force={inlineInputMode} />
+        <span
+          className={`inline-flex flex-wrap items-baseline font-mono ${wordState.hasWrong ? style.wrong : ''}`}
+          onMouseEnter={() => handleHoverWord(true)}
+          onMouseLeave={() => handleHoverWord(false)}
+        >
+          {letters}
+        </span>
+        <TipAlert className="fixed bottom-10 right-3" show={showTipAlert} setShow={setShowTipAlert} />
+        <TipAlert
+          className="fixed bottom-10 left-4"
+          show={showImeTip}
+          setShow={setShowImeTip}
+          title="请关闭输入法"
+          description="这次输入已忽略，不计错，练习也不会暂停。"
+        />
+      </>
+    )
+  }
+
   return (
     <>
-      <InputHandler updateInput={handleUpdateInput} onImeText={showImeTipForAWhile} />
+      <InputHandler updateInput={handleUpdateInput} onImeText={showImeTipForAWhile} force={inlineInputMode} />
       <div
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
         className="flex flex-col items-center justify-center pb-1 pt-4"
@@ -388,9 +437,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
             onMouseLeave={() => handleHoverWord(false)}
             className={`flex items-center ${isTextSelectable && 'select-all'} justify-center ${wordState.hasWrong ? style.wrong : ''}`}
           >
-            {wordState.displayWord.split('').map((t, index) => {
-              return <Letter key={`${index}-${t}`} letter={t} visible={getLetterVisible(index)} state={wordState.letterStates[index]} />
-            })}
+            {letters}
           </div>
           {pronunciationIsOpen && (
             <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">

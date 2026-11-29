@@ -7,6 +7,7 @@ import type {
   Dictionary,
   InfoPanelState,
   LoopWordTimesOption,
+  MarkdownPracticeInfo,
   PhoneticType,
   PronunciationType,
   WordDictationOpenBy,
@@ -62,6 +63,28 @@ export const pronunciationConfigAtom = atomForConfig('pronunciation', {
 
 export const fontSizeConfigAtom = atomForConfig('fontsize', defaultFontSizeConfig)
 
+/** 长文本朗读配置（持久化到 localStorage 的 readingConfig） */
+export type ReadingConfig = {
+  /** 进入句子时是否自动开始朗读第一块 */
+  autoRead: boolean
+  /** 朗读下一块前是否等待用户输入（跟随输入） */
+  followInput: boolean
+  /** 语音 URI；空字符串表示按发音设置自动选择 */
+  voiceURI: string
+  /** 语速 0.6 - 1.4 */
+  rate: number
+  /** 音量 0 - 1（部分浏览器引擎不支持） */
+  volume: number
+}
+
+export const readingConfigAtom = atomForConfig<ReadingConfig>('readingConfig', {
+  autoRead: true,
+  followInput: true,
+  voiceURI: '',
+  rate: 0.95,
+  volume: 1,
+})
+
 export const pronunciationIsOpenAtom = atom((get) => get(pronunciationConfigAtom).isOpen)
 
 export const pronunciationIsTransReadAtom = atom((get) => get(pronunciationConfigAtom).isTransRead)
@@ -84,6 +107,12 @@ export const reviewModeInfoAtom = reviewInfoAtom({
 })
 export const isReviewModeAtom = atom((get) => get(reviewModeInfoAtom).isReviewMode)
 
+// Markdown 单元练习：只持久化词单标识，单元内容从 IndexedDB 读取
+export const markdownPracticeAtom = atomWithStorage<MarkdownPracticeInfo | null>('markdownPracticeInfo', null)
+export const isMarkdownPracticeAtom = atom(
+  (get) => get(markdownPracticeAtom) !== null && !get(isReviewModeAtom) && get(currentChapterAtom) < 0,
+)
+
 export const phoneticConfigAtom = atomForConfig('phoneticConfig', {
   isOpen: true,
   type: 'us' as PhoneticType,
@@ -92,6 +121,15 @@ export const phoneticConfigAtom = atomForConfig('phoneticConfig', {
 export const isOpenDarkModeAtom = atomWithStorage('isOpenDarkModeAtom', window.matchMedia('(prefers-color-scheme: dark)').matches)
 
 export const isShowSkipAtom = atom(false)
+
+// 单词列表弹窗是否打开：打开时屏蔽练习页的「按键开始」与全局快捷键
+export const isWordListCenterOpenAtom = atom(false)
+
+/** 长文本练习的目标错题本列表；null 表示未指定（Enter 只提示，不写库） */
+export const mistakeBookTargetAtom = atomWithStorage<number | null>('mistakeBookTargetListId', null)
+
+/** 单词列表弹窗打开时默认选中的 Tab：0 词库单词 / 1 生词本 / 2 我的词单 */
+export const wordListCenterTabAtom = atom(0)
 
 export const isInDevModeAtom = atom(false)
 

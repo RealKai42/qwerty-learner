@@ -8,13 +8,24 @@ import { useMemo } from 'react'
 export default function InputHandler({
   updateInput,
   onImeText,
+  force,
 }: {
   updateInput: (updateObj: WordUpdateAction) => void
   onImeText?: () => void
+  /** 强制指定输入方式：Markdown 单元内按加粗内容决定 */
+  force?: 'keyboard' | 'textarea'
 }) {
   const dictInfo = useAtomValue(currentDictInfoAtom)
 
   const handler = useMemo(() => {
+    if (force === 'keyboard') {
+      return <KeyEventHandler updateInput={updateInput} onImeText={onImeText} />
+    }
+
+    if (force === 'textarea') {
+      return <TextAreaHandler updateInput={updateInput} />
+    }
+
     switch (dictInfo.language) {
       case 'en':
       case 'de':
@@ -23,7 +34,7 @@ export default function InputHandler({
       default:
         return <TextAreaHandler updateInput={updateInput} />
     }
-  }, [dictInfo.language, onImeText, updateInput])
+  }, [dictInfo.language, force, onImeText, updateInput])
 
   return <>{handler}</>
 }

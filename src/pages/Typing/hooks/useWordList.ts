@@ -1,7 +1,11 @@
 import { CHAPTER_LENGTH } from '@/constants'
-import { currentChapterAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
-import type { Word, WordWithIndex } from '@/typings/index'
+import { currentChapterAtom, currentDictInfoAtom, markdownPracticeAtom, reviewModeInfoAtom } from '@/store'
+import type { MarkdownWordMeta, Word, WordWithIndex } from '@/typings/index'
+import { db } from '@/utils/db'
+import type { IMarkdownUnit } from '@/utils/db/markdown-list'
+import { extractPracticeWords } from '@/utils/markdown/parser'
 import { wordListFetcher } from '@/utils/wordListFetcher'
+import { useLiveQuery } from 'dexie-react-hooks'
 import { useAtom, useAtomValue } from 'jotai'
 import { useMemo } from 'react'
 import useSWR from 'swr'
@@ -14,21 +18,39 @@ export type UseWordListResult = {
 
 /**
  * Use word lists from the current selected dictionary.
+ * 当 Markdown 单元练习开启时，改用该词单拍平后的加粗词。
  */
 export function useWordList(): UseWordListResult {
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
+  const markdownPractice = useAtomValue(markdownPracticeAtom)
 
   // Reset current chapter to 0, when currentChapter is greater than chapterCount.
   if (currentChapter >= currentDictInfo.chapterCount) {
     setCurrentChapter(0)
   }
 
-  const isFirstChapter = !isReviewMode && currentDictInfo.id === 'cet4' && currentChapter === 0
+  // Markdown 练习沿用 chapter = -1；选中具体章节或进入复习模式时自动退出
+  const isMarkdownPractice = markdownPractice !== null && !isReviewMode && currentChapter < 0
+  const markdownListId = isMarkdownPractice ? markdownPractice?.listId : undefined
+
+  const markdownUnits = useLiveQuery(
+    () =>
+      markdownListId === undefined
+        ? Promise.resolve<IMarkdownUnit[]>([])
+        : db.markdownUnits.where('listId').equals(markdownListId).sortBy('index'),
+    [markdownListId],
+  )
+
+  const isFirstChapter = !isReviewMode && !isMarkdownPractice && currentDictInfo.id === 'cet4' && currentChapter === 0
   const { data: wordList, error, isLoading } = useSWR(currentDictInfo.url, wordListFetcher)
 
   const words: WordWithIndex[] = useMemo(() => {
+    if (isMarkdownPractice) {
+      return buildMarkdownWords(markdownUnits ?? [])
+    }
+
     let newWords: Word[]
     if (isFirstChapter) {
       newWords = firstChapter
@@ -56,9 +78,32 @@ export function useWordList(): UseWordListResult {
         trans,
       }
     })
-  }, [isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter])
+  }, [isFirstChapter, isMarkdownPractice, isReviewMode, markdownUnits, wordList, reviewRecord?.words, currentChapter])
 
-  return { words, isLoading, error }
+  return { words, isLoading: isMarkdownPractice ? markdownUnits === undefined : isLoading, error }
+}
+
+/** 把 Markdown 单元里的加粗词拍平成现有的章节单词结构 */
+function buildMarkdownWords(units: IMarkdownUnit[]): WordWithIndex[] {
+  const words: WordWithIndex[] = []
+
+  for (const unit of units) {
+    const { words: practiceWords } = extractPracticeWords(unit.source)
+    const boldCount = practiceWords.length
+
+    practiceWords.forEach((text, boldIndex) => {
+      const markdown: MarkdownWordMeta = {
+        unitIndex: unit.index,
+        boldIndex,
+        boldCount,
+        unitSource: unit.source,
+        unitWords: practiceWords,
+      }
+      words.push({ name: text, trans: [], usphone: '', ukphone: '', index: words.length, markdown })
+    })
+  }
+
+  return words
 }
 
 const firstChapter = [
@@ -85,6 +130,6 @@ const firstChapter = [
   { name: 'persistent', trans: ['坚持的， 不屈不挠的； 持续不断的； 反复出现的'], usphone: "pə'zɪstənt", ukphone: "pə'sɪstənt" },
   { name: 'sake', trans: ['缘故， 理由'], usphone: 'sek', ukphone: 'seɪk' },
   { name: 'conceal', trans: ['把…隐藏起来， 掩盖， 隐瞒'], usphone: "kən'sil", ukphone: "kən'siːl" },
-  { name: 'audience', trans: ['听众， 观众， 读者'], usphone: "'ɔdɪəns", ukphone: "'ɔːdiəns" },
+  { name: 'audience', trans: ['听众， 观众， 读者'], usphone: "'ɔdɪəns", ukphone: "'ɔːdɪəns" },
   { name: 'meanwhile', trans: ['与此同时'], usphone: "'minwaɪl", ukphone: "'miːnwaɪl" },
 ]

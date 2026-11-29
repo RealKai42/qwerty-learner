@@ -2,7 +2,7 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import WordCard from './WordCard'
 import Drawer from '@/components/Drawer'
 import Tooltip from '@/components/Tooltip'
-import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
+import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom, markdownPracticeAtom } from '@/store'
 import { Dialog } from '@headlessui/react'
 import * as ScrollArea from '@radix-ui/react-scroll-area'
 import { atom, useAtomValue } from 'jotai'
@@ -11,13 +11,18 @@ import ListIcon from '~icons/tabler/list'
 import IconX from '~icons/tabler/x'
 
 const currentDictTitle = atom((get) => {
-  const isReviewMode = get(isReviewModeAtom)
+  const markdownPractice = get(markdownPracticeAtom)
+  const currentChapter = get(currentChapterAtom)
 
-  if (isReviewMode) {
-    return `${get(currentDictInfoAtom).name} 错题复习`
-  } else {
-    return `${get(currentDictInfoAtom).name} 第 ${get(currentChapterAtom) + 1} 章`
+  if (markdownPractice && currentChapter < 0) {
+    return markdownPractice.name
   }
+
+  if (get(isReviewModeAtom)) {
+    return `${get(currentDictInfoAtom).name} 错题复习`
+  }
+
+  return `${get(currentDictInfoAtom).name} 第 ${currentChapter + 1} 章`
 })
 
 export default function WordList() {

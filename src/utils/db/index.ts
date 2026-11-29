@@ -1,5 +1,8 @@
+import type { IMarkdownList, IMarkdownUnit } from './markdown-list'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
 import { ChapterRecord, ReviewRecord, WordRecord } from './record'
+import type { ITextDocument } from './text-document'
+import type { IWordList, IWordListItem } from './word-list'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
@@ -12,6 +15,11 @@ class RecordDB extends Dexie {
   wordRecords!: Table<IWordRecord, number>
   chapterRecords!: Table<IChapterRecord, number>
   reviewRecords!: Table<IReviewRecord, number>
+  wordLists!: Table<IWordList, number>
+  wordListItems!: Table<IWordListItem, number>
+  markdownLists!: Table<IMarkdownList, number>
+  markdownUnits!: Table<IMarkdownUnit, number>
+  textDocuments!: Table<ITextDocument, number>
 
   revisionDictRecords!: Table<IRevisionDictRecord, number>
   revisionWordRecords!: Table<IWordRecord, number>
@@ -30,6 +38,32 @@ class RecordDB extends Dexie {
       wordRecords: '++id,word,timeStamp,dict,chapter,wrongCount,[dict+chapter]',
       chapterRecords: '++id,timeStamp,dict,chapter,time,[dict+chapter]',
       reviewRecords: '++id,dict,createTime,isFinished',
+    })
+    this.version(4).stores({
+      wordRecords: '++id,word,timeStamp,dict,chapter,wrongCount,[dict+chapter]',
+      chapterRecords: '++id,timeStamp,dict,chapter,time,[dict+chapter]',
+      reviewRecords: '++id,dict,createTime,isFinished',
+      wordLists: '++id,name,createTime',
+      wordListItems: '++id,listId,word,dict,createTime,[listId+word]',
+    })
+    this.version(5).stores({
+      wordRecords: '++id,word,timeStamp,dict,chapter,wrongCount,[dict+chapter]',
+      chapterRecords: '++id,timeStamp,dict,chapter,time,[dict+chapter]',
+      reviewRecords: '++id,dict,createTime,isFinished',
+      wordLists: '++id,name,createTime',
+      wordListItems: '++id,listId,word,dict,createTime,[listId+word]',
+      markdownLists: '++id,name,createTime',
+      markdownUnits: '++id,listId,index,[listId+index]',
+    })
+    this.version(6).stores({
+      wordRecords: '++id,word,timeStamp,dict,chapter,wrongCount,[dict+chapter]',
+      chapterRecords: '++id,timeStamp,dict,chapter,time,[dict+chapter]',
+      reviewRecords: '++id,dict,createTime,isFinished',
+      wordLists: '++id,name,createTime',
+      wordListItems: '++id,listId,word,dict,createTime,[listId+word]',
+      markdownLists: '++id,name,createTime',
+      markdownUnits: '++id,listId,index,[listId+index]',
+      textDocuments: '++id,createTime',
     })
   }
 }

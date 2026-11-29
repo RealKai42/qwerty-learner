@@ -14,7 +14,15 @@ import { DonateCard } from '@/components/DonateCard'
 import Header from '@/components/Header'
 import Tooltip from '@/components/Tooltip'
 import { idDictionaryMap } from '@/resources/dictionary'
-import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
+import {
+  currentChapterAtom,
+  currentDictIdAtom,
+  isMarkdownPracticeAtom,
+  isReviewModeAtom,
+  isWordListCenterOpenAtom,
+  randomConfigAtom,
+  reviewModeInfoAtom,
+} from '@/store'
 import { IsDesktop, isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
@@ -36,6 +44,8 @@ const App: React.FC = () => {
 
   const reviewModeInfo = useAtomValue(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const isWordListCenterOpen = useAtomValue(isWordListCenterOpenAtom)
+  const isMarkdownPractice = useAtomValue(isMarkdownPracticeAtom)
 
   useEffect(() => {
     // 检测用户设备
@@ -82,6 +92,13 @@ const App: React.FC = () => {
     if (state.isTyping || state.isFinished) return
 
     const onKeyDown = (e: KeyboardEvent) => {
+      // 列表弹窗打开时不响应「按键开始」
+      if (isWordListCenterOpen) return
+
+      // 输入框里的按键属于输入本身，不应该开始练习或阻止默认行为
+      const target = e.target as HTMLElement | null
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) return
+
       if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
@@ -90,7 +107,7 @@ const App: React.FC = () => {
     window.addEventListener('keydown', onKeyDown)
 
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [state.isTyping, state.isFinished, isLoading, dispatch])
+  }, [state.isTyping, state.isFinished, isLoading, dispatch, isWordListCenterOpen])
 
   useEffect(() => {
     if (words !== undefined) {
@@ -107,7 +124,9 @@ const App: React.FC = () => {
   useEffect(() => {
     // 当用户完成章节后且完成 word Record 数据保存，记录 chapter Record 数据,
     if (state.isFinished && !state.isSavingRecord) {
-      chapterLogUploader()
+      if (!isMarkdownPractice) {
+        chapterLogUploader()
+      }
       saveChapterRecord(state)
     }
 
