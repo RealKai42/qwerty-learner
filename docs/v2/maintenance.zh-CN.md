@@ -1,7 +1,7 @@
-# Qwerty Learner 维护手册（v1.1）
+# Qwerty Learner 维护手册（v1.2）
 
 > 面向：负责启动、停止、构建、备份、排障这套本地环境的人
-> 更新时间：2026-11-29
+> 更新时间：2026-11-30
 > 相关文档：[使用与开发手册](./phase2-guide.zh-CN.md) · [接口契约](./phase2-interface-contract.zh-CN.md)
 
 ---
@@ -221,6 +221,9 @@ New-NetFirewallRule -DisplayName "Qwerty Dev 5173" -Direction Inbound -Protocol 
 ```bash
 cd /root/11111111/qwerty-learner-master
 yarn build            # → build/ ，静态文件，base 为相对路径
+
+# 需要页脚备案号时，用环境变量注入（不传则不显示备案号）：
+ICP_NUMBER="鲁ICP备2022030649号" yarn build
 ```
 
 ### 4.2 本地预览构建产物
@@ -287,6 +290,7 @@ yarn install --frozen-lockfile
 | `E2E_LOCAL=1`          | 允许运行需要本地 dev server 的 e2e 用例             |
 | `E2E_BASE_URL`         | 覆盖 e2e 的 baseURL（默认 `http://127.0.0.1:5173`） |
 | `PORT` / `HOST`        | `dev-server.sh` 的监听端口/地址                     |
+| `ICP_NUMBER`           | 页脚备案号，构建时注入；不设置则页脚不显示备案信息  |
 
 ---
 
@@ -403,7 +407,15 @@ E2E_LOCAL=1 ./node_modules/.bin/playwright test \
 
 ## 11. 备份与回滚
 
-### 11.1 代码备份（项目没有 git）
+### 11.1 代码备份
+
+项目已初始化 git（`origin` 指向 GitHub），日常用提交备份即可：
+
+```bash
+git add -A && git commit -m "..." && git push
+```
+
+没有 git 或需要整包快照时：
 
 ```bash
 tar --exclude=node_modules --exclude=build --exclude=test-results --exclude=playwright-report \
@@ -421,9 +433,32 @@ tar --exclude=node_modules --exclude=build --exclude=test-results --exclude=play
 
 > 强烈建议在每次数据库版本变更（如 v5 → v6）前，先让用户导出一次数据。
 
+### 11.3 推送到 GitHub
+
+本机无法直连 GitHub（Windows 的 hosts 把 `github.com` 指到本机加速器），推送走 **SSH over 443**：
+
+| 项     | 值                                                        |
+| ------ | --------------------------------------------------------- |
+| remote | `ssh://git@ssh.github.com:443/abc8946/qwerty-learner.git` |
+| 密钥   | `/root/.ssh/id_ed25519`（已授权为 GitHub 用户 `abc8946`） |
+| 命令   | `git push origin master`                                  |
+
+注意：
+
+- 仓库是从 fork 的 master（`06dcad0`）接上的，推送是普通 fast-forward，不会覆盖历史；
+- 如果要用 HTTPS 拉取（例如临时 clone），需要把 `github.com` 指到 Windows 加速器并跳过自签证书：
+  `echo '172.28.32.1 github.com' >> /etc/hosts`，命令加 `-c http.sslVerify=false`，用完可以删掉这行；
+- 直接 `ssh git@github.com` 会连到 127.0.0.1（hosts 拦截），必须用 `ssh.github.com:443`。
+
 ---
 
 ## 12. 变更记录
+
+### v1.2（2026-11-30）
+
+- 页脚备案号改为构建时通过 `ICP_NUMBER` 环境变量注入，不设置则不显示；
+- 项目初始化 git 并接入 GitHub：remote 为 `ssh://git@ssh.github.com:443/...`，密钥 `id_ed25519`；
+- 补充 11.3「推送到 GitHub」与 11.1 的 git 备份说明。
 
 ### v1.1（2026-11-29）
 
