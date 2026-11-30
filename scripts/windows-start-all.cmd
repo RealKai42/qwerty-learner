@@ -6,10 +6,13 @@ title Qwerty Learner 一键启动
 rem ============================================================
 rem  一键启动 / 停止 / 查看状态
 rem  用法：双击 = 启动；命令行可加参数 stop / status
-rem  迁移：只改下面三行（WSL 发行版、项目在 WSL 里的路径、打开地址）
+rem  首次使用：填写下面两行（项目在 WSL 中的绝对路径，不要带引号）
+rem  示例：
+rem    set "WSL_DISTRO=Ubuntu-24.04"
+rem    set "PROJECT_WSL=/home/you/qwerty-learner"
 rem ============================================================
-set "WSL_DISTRO=Ubuntu-24.04"
-set "PROJECT_WSL=/root/11111111/qwerty-learner-master"
+set "WSL_DISTRO="
+set "PROJECT_WSL="
 set "OPEN_URL=http://localhost:5173/center"
 set "OPEN_BROWSER=1"
 
@@ -18,6 +21,9 @@ set "PROJECT_WSL_WIN=%PROJECT_WSL:/=\%"
 set "PROJECT_UNC=\\wsl.localhost\%WSL_DISTRO%%PROJECT_WSL_WIN%"
 set "DEV_SCRIPT=%PROJECT_WSL%/scripts/dev-server.sh"
 set "PROXY_SCRIPT=%PROJECT_UNC%\scripts\windows-lan-proxy.ps1"
+
+if "%WSL_DISTRO%"=="" goto need_config
+if "%PROJECT_WSL%"=="" goto need_config
 
 where pwsh >NUL 2>&1
 if errorlevel 1 (set "PWSH=powershell") else (set "PWSH=pwsh")
@@ -79,8 +85,16 @@ wsl -d %WSL_DISTRO% -- bash "%DEV_SCRIPT%" status
 %PWSH% -NoProfile -ExecutionPolicy Bypass -File "%PROXY_SCRIPT%" status
 goto end_ok
 
-:end_ok
-if "%~1"=="" pause
+:need_config
+echo.
+echo 首次使用：请用记事本编辑本文件，填写下面两行后再运行：
+echo   set "WSL_DISTRO=Ubuntu-24.04"
+echo   set "PROJECT_WSL=/home/you/qwerty-learner"
+echo 其中 PROJECT_WSL 是项目在 WSL 里的绝对路径。
+pause
+exit /b 1
+
+:end_okif "%~1"=="" pause
 exit /b 0
 
 :end_fail
