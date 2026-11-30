@@ -10,6 +10,7 @@ import Tooltip from '@/components/Tooltip'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { EXPLICIT_SPACE } from '@/constants'
+import { useDictLookup } from '@/hooks/useDictLookup'
 import useKeySounds from '@/hooks/useKeySounds'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
@@ -50,6 +51,7 @@ export default function WordComponent({
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const dictLookup = useDictLookup()
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
@@ -404,6 +406,9 @@ export default function WordComponent({
           className={`inline-flex flex-wrap items-baseline font-mono ${wordState.hasWrong ? style.wrong : ''}`}
           onMouseEnter={() => handleHoverWord(true)}
           onMouseLeave={() => handleHoverWord(false)}
+          onMouseDown={dictLookup.onMouseDown}
+          onClick={(e) => dictLookup.handleClick(word.name, e)}
+          title="点击查词"
         >
           {letters}
         </span>
@@ -436,6 +441,9 @@ export default function WordComponent({
           <div
             onMouseEnter={() => handleHoverWord(true)}
             onMouseLeave={() => handleHoverWord(false)}
+            onMouseDown={dictLookup.onMouseDown}
+            onClick={(e) => dictLookup.handleClick(word.name, e)}
+            title="点击查词"
             className={`flex items-center ${isTextSelectable && 'select-all'} justify-center ${wordState.hasWrong ? style.wrong : ''}`}
           >
             {letters}

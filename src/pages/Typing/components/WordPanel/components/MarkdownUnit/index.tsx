@@ -1,8 +1,8 @@
 import WordComponent from '../Word'
 import MarkdownRenderer from '@/components/MarkdownRenderer'
+import { useDictLookup } from '@/hooks/useDictLookup'
 import { TypingContext } from '@/pages/Typing/store'
 import type { WordWithIndex } from '@/typings'
-import { openDictLookup } from '@/utils/dict-lookup'
 import { useContext } from 'react'
 
 type MarkdownUnitProps = {
@@ -18,6 +18,7 @@ type MarkdownUnitProps = {
  */
 export default function MarkdownUnit({ word, onFinish, wordComponentKey }: MarkdownUnitProps) {
   const { state } = useContext(TypingContext) ?? {}
+  const dictLookup = useDictLookup()
   const markdown = word.markdown
   const activeIndex = markdown?.boldIndex ?? 0
   const unitWords = markdown?.unitWords ?? []
@@ -54,7 +55,8 @@ export default function MarkdownUnit({ word, onFinish, wordComponentKey }: Markd
               <strong
                 key={`token-${index}`}
                 title={`查词：${token}`}
-                onClick={() => openDictLookup(token)}
+                onMouseDown={dictLookup.onMouseDown}
+                onClick={(e) => dictLookup.handleClick(token, e)}
                 className={
                   (isDone
                     ? isTypedBefore(index)
