@@ -45,6 +45,8 @@ export type WordWithIndex = Word & {
   index: number
   // Markdown 练习的单元上下文，普通词库练习时为 undefined
   markdown?: MarkdownWordMeta
+  // 错词加练追加的副本，不计入本次统计
+  retry?: boolean
 }
 
 export type MarkdownPracticeInfo = {

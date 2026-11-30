@@ -16,6 +16,8 @@ export type ChapterData = {
   userInputLogs: UserInputLog[]
   // 本章节用户输入的单词的 record id 列表
   wordRecordIds: number[]
+  // 已经追加过加练的源条目下标，避免一次点击重复追加
+  appendedWrongIndexes: number[]
 }
 
 export type UserInputLog = {

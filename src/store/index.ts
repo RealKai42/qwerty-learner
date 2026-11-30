@@ -63,6 +63,11 @@ export const pronunciationConfigAtom = atomForConfig('pronunciation', {
 
 export const fontSizeConfigAtom = atomForConfig('fontsize', defaultFontSizeConfig)
 
+/** 错词加练：把本次打错的词追加到练习队列末尾（持久化开关） */
+export const wrongWordsPracticeConfigAtom = atomForConfig('wrongWordsPracticeConfig', {
+  isOpen: false,
+})
+
 /** 长文本朗读配置（持久化到 localStorage 的 readingConfig） */
 export type ReadingConfig = {
   /** 进入句子时是否自动开始朗读第一块 */

@@ -15,6 +15,7 @@ export const initialState: TypingState = {
     wrongCount: 0,
     wordRecordIds: [],
     userInputLogs: [],
+    appendedWrongIndexes: [],
   },
   timerData: {
     time: 0,
@@ -59,6 +60,7 @@ export enum TypingStateActionType {
   SET_IS_LOOP_SINGLE_WORD = 'SET_IS_LOOP_SINGLE_WORD',
   TOGGLE_IS_LOOP_SINGLE_WORD = 'TOGGLE_IS_LOOP_SINGLE_WORD',
   SET_REVISION_INDEX = 'SET_REVISION_INDEX',
+  APPEND_WRONG_WORDS = 'APPEND_WRONG_WORDS',
 }
 
 export type TypingStateAction =
@@ -86,6 +88,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SET_IS_SAVING_RECORD; payload: boolean }
   | { type: TypingStateActionType.SET_IS_LOOP_SINGLE_WORD; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
+  | { type: TypingStateActionType.APPEND_WRONG_WORDS }
 
 type Dispatch = (action: TypingStateAction) => void
 
@@ -118,14 +121,16 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       state.isTyping = !state.isTyping
       break
     case TypingStateActionType.REPORT_CORRECT_WORD: {
-      state.chapterData.correctCount += 1
+      const isRetryWord = state.chapterData.words[state.chapterData.index]?.retry === true
+      if (!isRetryWord) state.chapterData.correctCount += 1
 
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
       wordLog.correctCount += 1
       break
     }
     case TypingStateActionType.REPORT_WRONG_WORD: {
-      state.chapterData.wrongCount += 1
+      const isRetryWord = state.chapterData.words[state.chapterData.index]?.retry === true
+      if (!isRetryWord) state.chapterData.wrongCount += 1
 
       const letterMistake = action.payload.letterMistake
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
@@ -134,8 +139,9 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       break
     }
     case TypingStateActionType.NEXT_WORD: {
+      const finishedWord = state.chapterData.words[state.chapterData.index]
       state.chapterData.index += 1
-      state.chapterData.wordCount += 1
+      if (!finishedWord?.retry) state.chapterData.wordCount += 1
       state.isShowSkip = false
 
       if (action?.payload?.updateReviewRecord) {
@@ -145,14 +151,68 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.LOOP_CURRENT_WORD:
       state.isShowSkip = false
-      state.chapterData.wordCount += 1
+      if (!state.chapterData.words[state.chapterData.index]?.retry) state.chapterData.wordCount += 1
       break
     case TypingStateActionType.FINISH_CHAPTER:
-      state.chapterData.wordCount += 1
+      if (!state.chapterData.words[state.chapterData.index]?.retry) state.chapterData.wordCount += 1
       state.isTyping = false
       state.isFinished = true
       state.isShowSkip = false
       break
+    case TypingStateActionType.APPEND_WRONG_WORDS: {
+      const { words, userInputLogs, appendedWrongIndexes } = state.chapterData
+      const appended = new Set(appendedWrongIndexes)
+      const lengthBefore = words.length
+
+      let nextUnitIndex = 0
+      for (const word of words) {
+        const unitIndex = word.markdown?.unitIndex
+        if (unitIndex !== undefined && unitIndex >= nextUnitIndex) nextUnitIndex = unitIndex + 1
+      }
+
+      const appendCopy = (source: WordWithIndex, markdown?: WordWithIndex['markdown']) => {
+        const index = words.length
+        words.push({
+          name: source.name,
+          trans: [...source.trans],
+          usphone: source.usphone,
+          ukphone: source.ukphone,
+          ...(source.notation ? { notation: source.notation } : {}),
+          index,
+          retry: true,
+          ...(markdown ? { markdown } : {}),
+        })
+        userInputLogs.push({ ...structuredClone(initialUserInputLog), index })
+      }
+
+      for (let i = 0; i < lengthBefore; i++) {
+        const log = userInputLogs[i]
+        if (!log || log.wrongCount <= 0 || appended.has(i)) continue
+
+        const word = words[i]
+
+        if (word.markdown) {
+          // Markdown：整单元重建，给一个新的 unitIndex，避免渲染缓存与 log 位置冲突
+          const unitStart = i - word.markdown.boldIndex
+          if (appended.has(unitStart)) continue
+
+          const unitIndex = nextUnitIndex++
+          const unitWords = words.slice(unitStart, unitStart + word.markdown.boldCount)
+          unitWords.forEach((source, boldIndex) => {
+            if (!source?.markdown) return
+            appendCopy(source, { ...source.markdown, unitIndex, boldIndex })
+            appended.add(unitStart + boldIndex)
+          })
+          continue
+        }
+
+        appendCopy(word)
+        appended.add(i)
+      }
+
+      state.chapterData.appendedWrongIndexes = Array.from(appended)
+      break
+    }
     case TypingStateActionType.SKIP_WORD: {
       const newIndex = state.chapterData.index + 1
       if (newIndex >= state.chapterData.words.length) {

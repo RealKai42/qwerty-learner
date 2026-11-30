@@ -56,19 +56,21 @@ const ResultScreen = () => {
 
   const exportWords = useCallback(() => {
     const { words, userInputLogs } = state.chapterData
-    const exportData = userInputLogs.map((log) => {
-      const word = words[log.index]
-      const wordName = word.name
-      return {
-        ...word,
-        trans: word.trans.join(';'),
-        correctCount: log.correctCount,
-        wrongCount: log.wrongCount,
-        wrongLetters: Object.entries(log.LetterMistakes)
-          .map(([key, mistakes]) => `${wordName[Number(key)]}:${mistakes.length}`)
-          .join(';'),
-      }
-    })
+    const exportData = userInputLogs
+      .filter((log) => !words[log.index]?.retry)
+      .map((log) => {
+        const word = words[log.index]
+        const wordName = word.name
+        return {
+          ...word,
+          trans: word.trans.join(';'),
+          correctCount: log.correctCount,
+          wrongCount: log.wrongCount,
+          wrongLetters: Object.entries(log.LetterMistakes)
+            .map(([key, mistakes]) => `${wordName[Number(key)]}:${mistakes.length}`)
+            .join(';'),
+        }
+      })
 
     import('xlsx')
       .then(({ utils, writeFileXLSX }) => {
@@ -86,7 +88,7 @@ const ResultScreen = () => {
     return state.chapterData.userInputLogs
       .filter((log) => log.wrongCount > 0)
       .map((log) => state.chapterData.words[log.index])
-      .filter((word) => word !== undefined)
+      .filter((word) => word !== undefined && !word.retry)
   }, [state.chapterData.userInputLogs, state.chapterData.words])
 
   const isLastChapter = useMemo(() => {
@@ -94,10 +96,10 @@ const ResultScreen = () => {
   }, [currentChapter, currentDictInfo])
 
   const correctRate = useMemo(() => {
-    const chapterLength = state.chapterData.words.length
+    const chapterLength = state.chapterData.words.filter((word) => !word.retry).length
     const correctCount = chapterLength - wrongWords.length
-    return Math.floor((correctCount / chapterLength) * 100)
-  }, [state.chapterData.words.length, wrongWords.length])
+    return chapterLength === 0 ? 0 : Math.floor((correctCount / chapterLength) * 100)
+  }, [state.chapterData.words, wrongWords.length])
 
   const mistakeLevel = useMemo(() => {
     if (correctRate >= 85) {

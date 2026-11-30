@@ -90,6 +90,7 @@ export default function WordComponent({
     saved: false,
   })
   const savePendingRecord = () => {
+    if ('retry' in word && (word as { retry?: boolean }).retry) return
     const pending = pendingRecordRef.current
     if (pending.saved || pending.wrongCount <= 0) return
     pending.saved = true
