@@ -2,6 +2,7 @@ import WordComponent from '../Word'
 import MarkdownRenderer from '@/components/MarkdownRenderer'
 import { TypingContext } from '@/pages/Typing/store'
 import type { WordWithIndex } from '@/typings'
+import { openDictLookup } from '@/utils/dict-lookup'
 import { useContext } from 'react'
 
 type MarkdownUnitProps = {
@@ -47,18 +48,22 @@ export default function MarkdownUnit({ word, onFinish, wordComponentKey }: Markd
 
             const isDone = index < activeIndex
 
+            const token = unitWords[index] ?? ''
+
             return (
               <strong
                 key={`token-${index}`}
+                title={`查词：${token}`}
+                onClick={() => openDictLookup(token)}
                 className={
-                  isDone
+                  (isDone
                     ? isTypedBefore(index)
                       ? 'text-green-600 dark:text-green-400'
                       : 'text-gray-400 line-through dark:text-gray-500'
-                    : 'text-gray-700 dark:text-gray-200'
+                    : 'text-gray-700 dark:text-gray-200') + ' cursor-pointer hover:text-indigo-500'
                 }
               >
-                {unitWords[index] ?? ''}
+                {token}
               </strong>
             )
           }}

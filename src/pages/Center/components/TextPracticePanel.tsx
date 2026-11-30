@@ -9,6 +9,7 @@ import { timeStamp2String } from '@/utils'
 import type { ITextDocument } from '@/utils/db/text-document'
 import { createTextDocument, deleteTextDocument, useTextDocuments } from '@/utils/db/text-document'
 import { captureMistake, getOrCreateWordListByName, useWordLists } from '@/utils/db/word-list'
+import { openDictLookup } from '@/utils/dict-lookup'
 import classNames from 'classnames'
 import { useAtom, useAtomValue } from 'jotai'
 import { Play, RotateCcw, Trash2 } from 'lucide-react'
@@ -18,14 +19,6 @@ const SAMPLE_TEXT = `The quick brown fox jumps over the lazy dog.
 // 敏捷的棕色狐狸跃过那只懒狗。
 Pack my box with five dozen liquor jugs.
 // 把我的箱子装满五打酒壶。`
-
-/** 查词：直接拼接 Bing 词典（广告少，国内 IP 通常直接落到词典页） */
-const BING_DICT_BASE = 'https://cn.bing.com/dict/search?q='
-
-function openBingDict(word: string) {
-  const url = `${BING_DICT_BASE}${encodeURIComponent(word)}`
-  window.open(url, '_blank', 'noopener,noreferrer')
-}
 
 type CurrentDocument = { id: number; title: string; text: string; translations?: string[] }
 
@@ -422,7 +415,7 @@ export default function TextPracticePanel() {
                             isWordPart && 'cursor-pointer hover:text-indigo-500',
                           )}
                           title={isWordPart ? `查词：${word}` : undefined}
-                          onClick={isWordPart ? () => openBingDict(word) : undefined}
+                          onClick={isWordPart ? () => openDictLookup(word) : undefined}
                         >
                           {char}
                         </span>

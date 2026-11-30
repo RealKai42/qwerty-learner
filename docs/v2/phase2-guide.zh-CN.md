@@ -1,6 +1,6 @@
-# Qwerty Learner 使用与开发手册（v2.7）
+# Qwerty Learner 使用与开发手册（v2.8）
 
-> 版本：**v2.7**（2026-11-30）
+> 版本：**v2.8**（2026-11-30）
 > 读者：① 想尽快开始练习的使用者（第一部分）；② 想了解实现、二次开发的开发者（第二部分）
 > 相关文档：[第二阶段接口契约](./phase2-interface-contract.zh-CN.md) · [维护手册](./maintenance.zh-CN.md) · [v1 冻结文档](../archive/markdown-wordlist-v1.0.frozen.zh-CN.md)
 
@@ -368,6 +368,7 @@ The plan was **abandoned** after the meeting.
 
 - 按文档顺序逐词练习；
 - 打错只会重打**当前这个词**，不会回退到单元开头；
+- **点击非当前的加粗词**，会用 Bing 词典打开查词（与长文本练习一致）；
 - 结果页属于 Markdown 分支，点「返回 Markdown 页」回到列表。
 
 ---
@@ -613,6 +614,11 @@ E2E_LOCAL=1 yarn playwright test \
 - 练习中支持 **Ctrl + T / 按钮** 切换译文显示（有译文的句子自动多停留 900ms）；
 - 长文本新增**点击单词查词**：拼接 Bing 词典链接，新标签页打开；
 - 文档与单测同步更新。
+
+### v2.8（2026-11-30）
+
+- Markdown 单元练习支持**点击非当前加粗词查词**（Bing 词典，与长文本练习共用 `openDictLookup`）；
+- 长文本练习的查词逻辑抽到 `src/utils/dict-lookup.ts`。
 
 ### v2.7（2026-11-30）
 
