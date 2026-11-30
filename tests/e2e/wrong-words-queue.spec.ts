@@ -34,11 +34,8 @@ test.describe('错词加练', () => {
     // 打开开关
     await page.getByRole('button', { name: '错词加练' }).click()
 
-    // 打错一个字符 → 出现「加练 1」
+    // 打错一个字符 → 自动追加复本
     await page.keyboard.press('x')
-    await expect(page.getByRole('button', { name: '加练 1' })).toBeVisible()
-    await page.getByRole('button', { name: '加练 1' }).click()
-    await expect(page.getByRole('button', { name: /加练 \d/ })).toHaveCount(0)
 
     // 打完第一遍：队列里还有追加的复本，不应结束
     await page.waitForTimeout(450)
@@ -70,8 +67,6 @@ test.describe('错词加练', () => {
 
     await page.getByRole('button', { name: '错词加练' }).click()
     await page.keyboard.press('x')
-    await expect(page.getByRole('button', { name: '加练 1' })).toBeVisible()
-    await page.getByRole('button', { name: '加练 1' }).click()
 
     await page.waitForTimeout(450)
     await page.keyboard.type('abandoned')

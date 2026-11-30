@@ -23,6 +23,7 @@ import {
   isWordListCenterOpenAtom,
   pronunciationIsOpenAtom,
   wordDictationConfigAtom,
+  wrongWordsPracticeConfigAtom,
 } from '@/store'
 import type { Word } from '@/typings'
 import { CTRL, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
@@ -51,6 +52,7 @@ export default function WordComponent({
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const wrongWordsPracticeConfig = useAtomValue(wrongWordsPracticeConfigAtom)
   const dictLookup = useDictLookup()
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
@@ -337,7 +339,10 @@ export default function WordComponent({
         state.letterMistake = nextLetterMistake
       })
 
-      dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: nextLetterMistake } })
+      dispatch({
+        type: TypingStateActionType.REPORT_WRONG_WORD,
+        payload: { letterMistake: nextLetterMistake, appendWrongWords: wrongWordsPracticeConfig.isOpen },
+      })
 
       if (currentChapter === 0 && state.chapterData.index === 0 && wordState.wrongCount >= 3) {
         setShowTipAlert(true)
