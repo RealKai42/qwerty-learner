@@ -30,6 +30,8 @@ export type Word = {
 export type WordWithIndex = Word & {
   // 在 chapter 中的原始索引
   index: number
+  // 错词加练追加的副本，不计入本次统计
+  retry?: boolean
 }
 
 export type InfoPanelType = 'donate' | 'vsc' | 'community' | 'redBook'
