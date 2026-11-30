@@ -15,6 +15,7 @@ export const initialState: TypingState = {
     wrongCount: 0,
     wordRecordIds: [],
     userInputLogs: [],
+    appendedWrongIndexes: [],
   },
   timerData: {
     time: 0,
@@ -66,7 +67,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SET_IS_SKIP; payload: boolean }
   | { type: TypingStateActionType.SET_IS_TYPING; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_TYPING }
-  | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes } }
+  | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes; appendWrongWords?: boolean } }
   | { type: TypingStateActionType.REPORT_CORRECT_WORD }
   | {
       type: TypingStateActionType.NEXT_WORD
@@ -88,6 +89,26 @@ export type TypingStateAction =
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
 
 type Dispatch = (action: TypingStateAction) => void
+
+/** 把某个源条目复制一份追加到队尾，供错词加练重练 */
+function appendRetryCopy(state: TypingState, sourceIndex: number) {
+  const { words, userInputLogs, appendedWrongIndexes } = state.chapterData
+  const source = words[sourceIndex]
+  if (!source || appendedWrongIndexes.includes(sourceIndex)) return
+
+  const index = words.length
+  words.push({
+    name: source.name,
+    trans: [...source.trans],
+    usphone: source.usphone,
+    ukphone: source.ukphone,
+    ...(source.notation ? { notation: source.notation } : {}),
+    index,
+    retry: true,
+  })
+  userInputLogs.push({ ...structuredClone(initialUserInputLog), index })
+  appendedWrongIndexes.push(sourceIndex)
+}
 
 export const typingReducer = (state: TypingState, action: TypingStateAction) => {
   switch (action.type) {
@@ -118,24 +139,28 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       state.isTyping = !state.isTyping
       break
     case TypingStateActionType.REPORT_CORRECT_WORD: {
-      state.chapterData.correctCount += 1
+      const isRetryWord = state.chapterData.words[state.chapterData.index]?.retry === true
+      if (!isRetryWord) state.chapterData.correctCount += 1
 
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
       wordLog.correctCount += 1
       break
     }
     case TypingStateActionType.REPORT_WRONG_WORD: {
-      state.chapterData.wrongCount += 1
+      const isRetryWord = state.chapterData.words[state.chapterData.index]?.retry === true
+      if (!isRetryWord) state.chapterData.wrongCount += 1
 
       const letterMistake = action.payload.letterMistake
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
       wordLog.wrongCount += 1
       wordLog.LetterMistakes = mergeLetterMistake(wordLog.LetterMistakes, letterMistake)
+      if (action.payload.appendWrongWords) appendRetryCopy(state, state.chapterData.index)
       break
     }
     case TypingStateActionType.NEXT_WORD: {
+      const finishedWord = state.chapterData.words[state.chapterData.index]
       state.chapterData.index += 1
-      state.chapterData.wordCount += 1
+      if (!finishedWord?.retry) state.chapterData.wordCount += 1
       state.isShowSkip = false
 
       if (action?.payload?.updateReviewRecord) {
@@ -145,10 +170,10 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.LOOP_CURRENT_WORD:
       state.isShowSkip = false
-      state.chapterData.wordCount += 1
+      if (!state.chapterData.words[state.chapterData.index]?.retry) state.chapterData.wordCount += 1
       break
     case TypingStateActionType.FINISH_CHAPTER:
-      state.chapterData.wordCount += 1
+      if (!state.chapterData.words[state.chapterData.index]?.retry) state.chapterData.wordCount += 1
       state.isTyping = false
       state.isFinished = true
       state.isShowSkip = false

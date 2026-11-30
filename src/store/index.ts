@@ -62,6 +62,11 @@ export const pronunciationConfigAtom = atomForConfig('pronunciation', {
 
 export const fontSizeConfigAtom = atomForConfig('fontsize', defaultFontSizeConfig)
 
+/** 错词加练：打错的词自动追加到练习队列末尾（持久化开关） */
+export const wrongWordsPracticeConfigAtom = atomForConfig('wrongWordsPracticeConfig', {
+  isOpen: false,
+})
+
 export const pronunciationIsOpenAtom = atom((get) => get(pronunciationConfigAtom).isOpen)
 
 export const pronunciationIsTransReadAtom = atom((get) => get(pronunciationConfigAtom).isTransRead)

@@ -21,6 +21,7 @@ import {
   isTextSelectableAtom,
   pronunciationIsOpenAtom,
   wordDictationConfigAtom,
+  wrongWordsPracticeConfigAtom,
 } from '@/store'
 import type { Word } from '@/typings'
 import { CTRL, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
@@ -38,6 +39,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const wrongWordsPracticeConfig = useAtomValue(wrongWordsPracticeConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
@@ -77,6 +79,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     saved: false,
   })
   const savePendingRecord = () => {
+    if ('retry' in word && (word as { retry?: boolean }).retry) return
     const pending = pendingRecordRef.current
     if (pending.saved || pending.wrongCount <= 0) return
     pending.saved = true
@@ -319,7 +322,10 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
         }
 
         const currentState = JSON.parse(JSON.stringify(state))
-        dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: currentState.letterMistake } })
+        dispatch({
+          type: TypingStateActionType.REPORT_WRONG_WORD,
+          payload: { letterMistake: currentState.letterMistake, appendWrongWords: wrongWordsPracticeConfig.isOpen },
+        })
       })
 
       if (currentChapter === 0 && state.chapterData.index === 0 && wordState.wrongCount >= 3) {
