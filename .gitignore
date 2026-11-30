@@ -34,3 +34,8 @@ stats.html
 /blob-report/
 /playwright/.cache/
 playwright-report
+# local tool settings
+.claude/settings.local.json
+
+# temp patch scripts
+.dsh-*
