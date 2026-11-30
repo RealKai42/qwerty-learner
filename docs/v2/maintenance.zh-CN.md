@@ -1,4 +1,4 @@
-# Qwerty Learner 维护手册（v1.2）
+# Qwerty Learner 维护手册（v1.3）
 
 > 面向：负责启动、停止、构建、备份、排障这套本地环境的人
 > 更新时间：2026-11-30
@@ -211,6 +211,35 @@ New-NetFirewallRule -DisplayName "Qwerty Dev 5173" -Direction Inbound -Protocol 
 #### 安全提醒
 
 开发服务器只用于本机/局域网调试，**不要暴露到公网**；不用时执行 `windows-lan-proxy.ps1 stop` 关掉。
+
+### 3.8 Windows 一键启动（桌面脚本）
+
+- 桌面上的 **`启动学习工具.cmd`**：硬编码了本机路径，双击即可；
+- 仓库里的 `scripts/windows-start-all.cmd` 是同一份模板，复制到任意位置后改顶部配置即可。
+
+它按顺序做三件事：
+
+1. 启动 WSL 开发服务器（`scripts/dev-server.sh start`）；
+2. 启动局域网转发（`scripts/windows-lan-proxy.ps1 start`，失败只提示，不影响本机使用）；
+3. 等 5173 返回 200 后，用默认浏览器打开 `http://localhost:5173/center`。
+
+用法：
+
+```bat
+启动学习工具.cmd            :: 双击 = 启动
+启动学习工具.cmd status     :: 查看两个服务的状态
+启动学习工具.cmd stop       :: 全部停止
+```
+
+迁移到别的机器或路径时，只改文件顶部的三行：
+
+```bat
+set "WSL_DISTRO=Ubuntu-24.04"
+set "PROJECT_WSL=/root/11111111/qwerty-learner-master"
+set "OPEN_URL=http://localhost:5173/center"
+```
+
+注意：脚本用 **GBK** 编码保存（中文 Windows 的 cmd 直接显示中文）；如果系统不是中文，请另存为 UTF-8 并把 `chcp 936` 改成 `chcp 65001`。
 
 ---
 
@@ -453,6 +482,11 @@ tar --exclude=node_modules --exclude=build --exclude=test-results --exclude=play
 ---
 
 ## 12. 变更记录
+
+### v1.3（2026-11-30）
+
+- 新增 Windows 一键启动脚本：桌面的 `启动学习工具.cmd`（硬编码本机路径）与仓库模板 `scripts/windows-start-all.cmd`；
+- 脚本依次启动 WSL dev server、局域网转发，等端口就绪后打开浏览器；支持 `stop` / `status`。
 
 ### v1.2（2026-11-30）
 
