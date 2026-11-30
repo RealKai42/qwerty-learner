@@ -23,6 +23,9 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
+# 脚本自身的路径（函数内的 $MyInvocation.MyCommand.Path 是空的，必须用脚本级的 $PSCommandPath）
+$ScriptPath = $PSCommandPath
+
 $PidFile = Join-Path $env:TEMP "qwerty-lan-proxy-$ListenPort.pid"
 $LogFile = Join-Path $env:TEMP "qwerty-lan-proxy-$ListenPort.log"
 $InfoFile = Join-Path $env:TEMP "qwerty-lan-proxy-$ListenPort.json"
@@ -44,9 +47,14 @@ function Get-RunningPid {
   if (-not (Test-Path -LiteralPath $PidFile)) { return $null }
   $value = (Get-Content -LiteralPath $PidFile -ErrorAction SilentlyContinue | Select-Object -First 1).Trim()
   if (-not $value) { return $null }
-  $process = Get-Process -Id ([int]$value) -ErrorAction SilentlyContinue
-  if ($process) { return [int]$value }
-  return $null
+
+  # pid 文件可能过期，而同一个 pid 已经被别的进程复用；
+  # 只有命令行确实是本脚本的 -Serve 进程才算在运行。
+  $process = Get-CimInstance Win32_Process -Filter "ProcessId = $([int]$value)" -ErrorAction SilentlyContinue
+  if (-not $process) { return $null }
+  $cmd = $process.CommandLine
+  if (-not $cmd -or $cmd -notmatch 'windows-lan-proxy\.ps1' -or $cmd -notmatch '-Serve') { return $null }
+  return [int]$value
 }
 
 $CSharp = @'
@@ -144,14 +152,24 @@ function Start-Forwarder {
 
   if (-not $ListenAddress) { $ListenAddress = Get-LanAddress }
 
-  $self = $MyInvocation.MyCommand.Path
+  $self = $ScriptPath
   $pwshPath = (Get-Process -Id $PID).Path
 
-  # 用一条完整命令行，避免 -ArgumentList 数组在引号/UNC 路径上被二次转义
-  $argLine = '"{0}" -NoProfile -ExecutionPolicy Bypass -File "{1}" start -Serve -ListenAddress {2} -ListenPort {3} -TargetHost {4} -TargetPort {5}' -f `
-    $pwshPath, $self, $ListenAddress, $ListenPort, $TargetHost, $TargetPort
+  # 参数用数组交给 Start-Process，它会自己处理引号；
+  # 不要在这里再拼一次 pwsh 路径，否则子进程会把 exe 路径当成脚本参数。
+  $argList = @(
+    '-NoProfile'
+    '-ExecutionPolicy', 'Bypass'
+    '-File', $self
+    'start'
+    '-Serve'
+    '-ListenAddress', $ListenAddress
+    '-ListenPort', $ListenPort
+    '-TargetHost', $TargetHost
+    '-TargetPort', $TargetPort
+  )
 
-  Start-Process -FilePath $pwshPath -ArgumentList $argLine -WindowStyle Hidden | Out-Null
+  Start-Process -FilePath $pwshPath -ArgumentList $argList -WindowStyle Hidden | Out-Null
 
   for ($i = 0; $i -lt 24; $i++) {
     Start-Sleep -Milliseconds 250

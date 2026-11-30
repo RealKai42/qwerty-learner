@@ -1,4 +1,4 @@
-# Qwerty Learner 维护手册（v1.3）
+# Qwerty Learner 维护手册（v1.4）
 
 > 面向：负责启动、停止、构建、备份、排障这套本地环境的人
 > 更新时间：2026-11-30
@@ -482,6 +482,14 @@ tar --exclude=node_modules --exclude=build --exclude=test-results --exclude=play
 ---
 
 ## 12. 变更记录
+
+### v1.4（2026-11-30）
+
+修复 `windows-lan-proxy.ps1 start` 一直起不来的问题：
+
+- `Start-Forwarder` 里的 `$MyInvocation.MyCommand.Path` 在函数作用域是空的，子进程拿到的是 `-File ""`，改为脚本级 `$PSCommandPath`；
+- 启动参数改为参数数组，不再把 pwsh 的 exe 路径重复拼进 arguments；
+- `Get-RunningPid` 改为匹配命令行（脚本名 + `-Serve`），避免过期 pid 文件里的 pid 被别的进程复用时误判「已在运行」。
 
 ### v1.3（2026-11-30）
 
