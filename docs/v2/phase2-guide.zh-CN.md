@@ -607,6 +607,8 @@ E2E_LOCAL=1 yarn playwright test \
 | 代码块不高亮    | Markdown 代码块仍是纯文本（未来 v1.1） |
 | 移动端未适配    | 会提示使用桌面端                       |
 
+> 已知缺陷（非限制）记录在 [known-issues](./known-issues.zh-CN.md)，例如 KI-001「朗读时偶发空格触发朗读设置」。
+
 ## 19. 变更记录
 
 ### v2.1（2026-11-29）
