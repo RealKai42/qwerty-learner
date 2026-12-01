@@ -3,6 +3,7 @@ import {
   buildReadingContext,
   countOccurrencesBefore,
   escapeStars,
+  findTextMatches,
   flattenSentences,
   locateWord,
   splitParagraphs,
@@ -92,5 +93,17 @@ test.describe('阅读模式内核', () => {
     expect(locateWord(paragraph, 4, 'cat')).toEqual({ sentenceIndex: 0, occurrence: 0, sentenceStart: 0 })
     expect(locateWord(paragraph, 21, 'Another')).toEqual({ sentenceIndex: 1, occurrence: 0, sentenceStart: 21 })
     expect(locateWord(paragraph, 999, 'Another')).toBeNull()
+  })
+  test('全文搜索：大小写不敏感、支持短语与子串', () => {
+    expect(findTextMatches('The quick brown fox.', 'quick brown')).toEqual([{ start: 4, end: 15 }])
+    expect(findTextMatches('The quick brown fox.', 'THE')).toEqual([{ start: 0, end: 3 }])
+    expect(findTextMatches('The quick brown fox.', 'fox.')).toEqual([{ start: 16, end: 20 }])
+    expect(findTextMatches('aaaa', 'aa')).toEqual([
+      { start: 0, end: 2 },
+      { start: 2, end: 4 },
+    ])
+    expect(findTextMatches('abc', '')).toEqual([])
+    expect(findTextMatches('abc', '   ')).toEqual([])
+    expect(findTextMatches('abc', 'zzz')).toEqual([])
   })
 })

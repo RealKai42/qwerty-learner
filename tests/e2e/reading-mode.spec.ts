@@ -53,4 +53,31 @@ test.describe('阅读模式', () => {
     await page.getByRole('button', { name: '加入上下文' }).click()
     await expect(page.getByText(/已在《阅读生词》/).first()).toBeVisible()
   })
+
+  test('全文搜索：短语/子串高亮、计数与导航', async ({ page }) => {
+    await page.goto('/center')
+    await page.getByRole('button', { name: '阅读模式' }).click()
+    await page.getByRole('button', { name: '导入文章' }).click()
+    await page.locator('input[placeholder="标题（可留空，默认取正文首行）"]').fill('搜索测试文章')
+    await page.locator('textarea').fill('Alpha beta gamma. Beta delta epsilon.')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    await page.getByRole('button', { name: '搜索全文' }).click()
+    const input = page.locator('input[placeholder="搜索全文（支持短语）"]')
+    await input.fill('beta')
+    await expect(page.getByText('1/2', { exact: true })).toBeVisible()
+    await expect(page.locator('mark')).toHaveCount(2)
+
+    await page.getByRole('button', { name: '下一个匹配' }).click()
+    await expect(page.getByText('2/2', { exact: true })).toBeVisible()
+
+    await input.fill('ta delta')
+    await expect(page.getByText('1/1', { exact: true })).toBeVisible()
+
+    await input.fill('zzz')
+    await expect(page.getByText('无结果', { exact: true })).toBeVisible()
+
+    await page.getByRole('button', { name: '关闭搜索' }).click()
+    await expect(page.locator('mark')).toHaveCount(0)
+  })
 })

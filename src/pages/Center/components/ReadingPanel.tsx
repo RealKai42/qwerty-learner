@@ -1,4 +1,4 @@
-import { buildReadingContext, locateWord, splitParagraphs } from '@/core/reading'
+import { buildReadingContext, findTextMatches, locateWord, splitParagraphs } from '@/core/reading'
 import { readingListIdAtom } from '@/store'
 import { timeStamp2String } from '@/utils'
 import { useMarkdownLists } from '@/utils/db/markdown-list'
@@ -14,7 +14,7 @@ import { openDictLookup } from '@/utils/dict-lookup'
 import { DEFAULT_READING_LIST_NAME, captureKeyOf, captureReadingWord, useCapturedWordKeys } from '@/utils/reading/capture'
 import classNames from 'classnames'
 import { useAtom } from 'jotai'
-import { Plus, Trash2, X } from 'lucide-react'
+import { ChevronDown, ChevronUp, Plus, Search, Trash2, X } from 'lucide-react'
 import type { MouseEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
@@ -49,6 +49,26 @@ function tokenizeParagraph(paragraph: string): Token[] {
   return tokens
 }
 
+function splitTokenByMatches(token: Token, matches: Array<{ start: number; end: number; index: number }>) {
+  const tokenStart = token.start
+  const tokenEnd = token.start + token.text.length
+  const pieces: Array<{ text: string; matchIndex?: number }> = []
+  let cursor = tokenStart
+
+  for (const match of matches) {
+    if (match.end <= cursor || match.start >= tokenEnd) continue
+
+    const start = Math.max(match.start, tokenStart)
+    const end = Math.min(match.end, tokenEnd)
+    if (start > cursor) pieces.push({ text: token.text.slice(cursor - tokenStart, start - tokenStart) })
+    pieces.push({ text: token.text.slice(start - tokenStart, end - tokenStart), matchIndex: match.index })
+    cursor = end
+  }
+
+  if (cursor < tokenEnd) pieces.push({ text: token.text.slice(cursor - tokenStart) })
+  return pieces
+}
+
 function formatTime(timestamp: number): string {
   return timeStamp2String(timestamp)
 }
@@ -70,6 +90,18 @@ export default function ReadingPanel() {
   const [pending, setPending] = useState<PendingWord | null>(null)
   const [status, setStatus] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
+
+  const [searchOpen, setSearchOpen] = useState(false)
+  const [query, setQuery] = useState('')
+  const [currentMatch, setCurrentMatch] = useState(0)
+  const searchInputRef = useRef<HTMLInputElement>(null)
+  const currentMarkRef = useRef<HTMLElement | null>(null)
+
+  const matchesByParagraph = useMemo(() => {
+    let cursor = 0
+    return paragraphs.map((paragraph) => findTextMatches(paragraph, query).map((match) => ({ ...match, index: cursor++ })))
+  }, [paragraphs, query])
+  const totalMatches = useMemo(() => matchesByParagraph.reduce((sum, matches) => sum + matches.length, 0), [matchesByParagraph])
 
   const [importOpen, setImportOpen] = useState(false)
   const [draftTitle, setDraftTitle] = useState('')
@@ -93,6 +125,42 @@ export default function ReadingPanel() {
   useEffect(() => {
     if (editingTitle) titleInputRef.current?.focus()
   }, [editingTitle])
+
+  useEffect(() => {
+    setCurrentMatch(0)
+  }, [query])
+
+  useEffect(() => {
+    if (currentMatch >= totalMatches) setCurrentMatch(0)
+  }, [currentMatch, totalMatches])
+
+  useEffect(() => {
+    if (!searchOpen) return
+    currentMarkRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' })
+  }, [currentMatch, searchOpen, totalMatches])
+
+  useEffect(() => {
+    setSearchOpen(false)
+    setQuery('')
+    setCurrentMatch(0)
+  }, [selectedId])
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'f') {
+        event.preventDefault()
+        setSearchOpen(true)
+        requestAnimationFrame(() => searchInputRef.current?.focus())
+      }
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [])
+
+  const moveMatch = (delta: number) => {
+    if (totalMatches === 0) return
+    setCurrentMatch((value) => (value + delta + totalMatches) % totalMatches)
+  }
 
   const openDocument = (id: number) => {
     setSelectedId(id)
@@ -176,6 +244,49 @@ export default function ReadingPanel() {
     } finally {
       setBusy(false)
     }
+  }
+
+  const renderToken = (token: Token, paragraphIndex: number, tokenIndex: number) => {
+    const pieces = splitTokenByMatches(token, matchesByParagraph[paragraphIndex] ?? [])
+
+    const content = pieces.map((piece, index) =>
+      piece.matchIndex === undefined ? (
+        <span key={index}>{piece.text}</span>
+      ) : (
+        <mark
+          key={index}
+          ref={(element) => {
+            if (element && piece.matchIndex === currentMatch) currentMarkRef.current = element
+          }}
+          className={classNames(
+            'rounded px-0.5 text-gray-900',
+            piece.matchIndex === currentMatch ? 'bg-orange-300' : 'bg-yellow-200 dark:bg-yellow-300/80',
+          )}
+        >
+          {piece.text}
+        </mark>
+      ),
+    )
+
+    if (!token.isWord) return <span key={tokenIndex}>{content}</span>
+
+    const location = locateWord(paragraphs[paragraphIndex], token.start, token.text)
+    const captured =
+      location !== null && capturedKeys.has(captureKeyOf(paragraphIndex, location.sentenceIndex, location.occurrence, token.text))
+
+    return (
+      <button
+        key={tokenIndex}
+        type="button"
+        onClick={(event) => handleWordClick(event, paragraphIndex, token)}
+        className={classNames(
+          'rounded px-0.5 hover:bg-indigo-50 hover:text-indigo-600 dark:hover:bg-indigo-900/40 dark:hover:text-indigo-300',
+          captured && 'underline decoration-indigo-400 decoration-dotted underline-offset-4',
+        )}
+      >
+        {content}
+      </button>
+    )
   }
 
   const hasDocuments = documents.length > 0
@@ -263,36 +374,79 @@ export default function ReadingPanel() {
                       {document.title}
                     </h2>
                   )}
+                  <button
+                    type="button"
+                    aria-label="搜索全文"
+                    title="搜索全文（Ctrl+F）"
+                    onClick={() => {
+                      setSearchOpen(true)
+                      requestAnimationFrame(() => searchInputRef.current?.focus())
+                    }}
+                    className="shrink-0 rounded p-1 text-gray-400 hover:text-indigo-500"
+                  >
+                    <Search className="h-4 w-4" />
+                  </button>
                 </div>
                 <p className="mb-4 text-[11px] text-gray-400">
                   {document.text.length} 字符 · 导入于 {formatTime(document.createTime)} · 点击单词可查看/收集
                 </p>
 
+                {searchOpen && (
+                  <div className="mb-3 flex flex-wrap items-center gap-2">
+                    <input
+                      ref={searchInputRef}
+                      value={query}
+                      onChange={(event) => setQuery(event.target.value)}
+                      onKeyDown={(event) => {
+                        if (event.key === 'Enter') {
+                          event.preventDefault()
+                          moveMatch(event.shiftKey ? -1 : 1)
+                        }
+                        if (event.key === 'Escape') {
+                          setSearchOpen(false)
+                          setQuery('')
+                        }
+                      }}
+                      placeholder="搜索全文（支持短语）"
+                      className="w-64 rounded-lg border border-gray-200 px-3 py-1.5 text-sm outline-none focus:border-indigo-400 dark:border-gray-600 dark:bg-gray-700"
+                    />
+                    <span className="w-14 text-center text-[11px] text-gray-400">
+                      {query ? (totalMatches > 0 ? `${currentMatch + 1}/${totalMatches}` : '无结果') : ''}
+                    </span>
+                    <button
+                      type="button"
+                      aria-label="上一个匹配"
+                      onClick={() => moveMatch(-1)}
+                      className="rounded p-1 text-gray-400 hover:text-indigo-500"
+                    >
+                      <ChevronUp className="h-4 w-4" />
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="下一个匹配"
+                      onClick={() => moveMatch(1)}
+                      className="rounded p-1 text-gray-400 hover:text-indigo-500"
+                    >
+                      <ChevronDown className="h-4 w-4" />
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="关闭搜索"
+                      onClick={() => {
+                        setSearchOpen(false)
+                        setQuery('')
+                      }}
+                      className="rounded p-1 text-gray-400 hover:text-gray-600"
+                    >
+                      <X className="h-4 w-4" />
+                    </button>
+                  </div>
+                )}
+
                 <div className="customized-scrollbar max-h-[62vh] overflow-y-auto pr-2 text-[15px] leading-8 text-gray-700 dark:text-gray-200">
                   {paragraphs.map((paragraph, paragraphIndex) => (
                     <p key={paragraphIndex} className="mb-4 whitespace-pre-wrap">
-                      {tokensByParagraph[paragraphIndex].map((token, tokenIndex) => {
-                        if (!token.isWord) return <span key={tokenIndex}>{token.text}</span>
-
-                        const location = locateWord(paragraphs[paragraphIndex], token.start, token.text)
-                        const captured =
-                          location !== null &&
-                          capturedKeys.has(captureKeyOf(paragraphIndex, location.sentenceIndex, location.occurrence, token.text))
-
-                        return (
-                          <button
-                            key={tokenIndex}
-                            type="button"
-                            onClick={(event) => handleWordClick(event, paragraphIndex, token)}
-                            className={classNames(
-                              'rounded px-0.5 hover:bg-indigo-50 hover:text-indigo-600 dark:hover:bg-indigo-900/40 dark:hover:text-indigo-300',
-                              captured && 'underline decoration-indigo-400 decoration-dotted underline-offset-4',
-                            )}
-                          >
-                            {token.text}
-                          </button>
-                        )
-                      })}
+                      {tokensByParagraph[paragraphIndex].map((token, tokenIndex) => renderToken(token, paragraphIndex, tokenIndex))}
                     </p>
                   ))}
                 </div>

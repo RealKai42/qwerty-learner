@@ -34,6 +34,14 @@ export default function ReadingSettings() {
         type="button"
         aria-label="朗读设置"
         title="朗读设置"
+        onClick={(event) => {
+          // 关闭浮层后 headlessui 会把焦点还给按钮，空格会再次触发 click；
+          // 鼠标点完就失焦，键盘用户按 Enter 打开（空格留给输入）。
+          event.currentTarget.blur()
+        }}
+        onKeyDown={(event) => {
+          if (event.key === ' ') event.preventDefault()
+        }}
         className="flex items-center rounded px-2 py-1 text-gray-400 outline-none hover:bg-gray-100 dark:hover:bg-gray-700"
       >
         <Settings2 className="h-3.5 w-3.5" />

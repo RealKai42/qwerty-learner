@@ -312,4 +312,18 @@ test.describe('长文本练习', () => {
     await page.getByRole('button', { name: '删除列表' }).click()
     await expect(page.getByRole('button', { name: /改名列表/ })).toHaveCount(0)
   })
+
+  test('朗读设置：空格不会重新打开设置浮层', async ({ page }) => {
+    await openReadingPractice(page)
+
+    await page.getByRole('button', { name: '朗读设置' }).click()
+    await expect(page.getByText('自动朗读')).toBeVisible()
+
+    await page.keyboard.press('Escape')
+    await expect(page.getByText('自动朗读')).toHaveCount(0)
+
+    await page.keyboard.press(' ')
+    await page.waitForTimeout(300)
+    await expect(page.getByText('自动朗读')).toHaveCount(0)
+  })
 })
