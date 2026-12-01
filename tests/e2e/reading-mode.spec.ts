@@ -1,6 +1,34 @@
+import type { Page } from '@playwright/test'
 import { expect, test } from '@playwright/test'
 
 test.use({ baseURL: process.env.E2E_BASE_URL ?? 'http://127.0.0.1:5173' })
+
+/** 用 Range 精确选中 firstWord … lastWord，再触发 mouseup（模拟拖拽选中短语） */
+const selectPhrase = async (page: Page, firstWord: string, lastWord: string) => {
+  await expect(page.locator('p.whitespace-pre-wrap').first()).toBeVisible()
+  await page.evaluate(
+    ({ first, last }) => {
+      const paragraph = document.querySelector('p.whitespace-pre-wrap') as HTMLElement
+      const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT)
+      const nodes: Text[] = []
+      let node: Node | null = walker.nextNode()
+      while (node) {
+        nodes.push(node as Text)
+        node = walker.nextNode()
+      }
+      const startNode = nodes.find((item) => item.data.includes(first)) as Text
+      const endNode = nodes.find((item) => item.data.includes(last)) as Text
+      const range = document.createRange()
+      range.setStart(startNode, startNode.data.indexOf(first))
+      range.setEnd(endNode, endNode.data.indexOf(last) + last.length)
+      const selection = window.getSelection() as Selection
+      selection.removeAllRanges()
+      selection.addRange(range)
+      paragraph.closest('.allow-select')?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
+    },
+    { first: firstWord, last: lastWord },
+  )
+}
 
 test.describe('阅读模式', () => {
   test.skip(!process.env.E2E_LOCAL, '需要本地 dev server（E2E_LOCAL=1）')
@@ -98,32 +126,35 @@ test.describe('阅读模式', () => {
     await page.locator('textarea').fill('I want to take off the coat.')
     await page.getByRole('button', { name: '导入', exact: true }).click()
 
-    // 模拟拖拽选中 "take off"（用 Range 精确选中，再触发 mouseup）
-    await expect(page.locator('p.whitespace-pre-wrap').first()).toBeVisible()
-    await page.evaluate(() => {
-      const paragraph = document.querySelector('p.whitespace-pre-wrap') as HTMLElement
-      const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT)
-      const nodes: Text[] = []
-      let node: Node | null = walker.nextNode()
-      while (node) {
-        nodes.push(node as Text)
-        node = walker.nextNode()
-      }
-      const startNode = nodes.find((item) => item.data.includes('take')) as Text
-      const endNode = nodes.find((item) => item.data.includes('off')) as Text
-      const range = document.createRange()
-      range.setStart(startNode, startNode.data.indexOf('take'))
-      range.setEnd(endNode, endNode.data.indexOf('off') + 3)
-      const selection = window.getSelection() as Selection
-      selection.removeAllRanges()
-      selection.addRange(range)
-      paragraph.closest('.allow-select')?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
-    })
-
+    await selectPhrase(page, 'take', 'off')
     await expect(page.getByText('take off', { exact: true })).toBeVisible()
-    await expect(page.getByText('选中了短语')).toBeVisible()
 
     await page.getByRole('button', { name: 'Bing 查词' }).click()
     await expect.poll(() => page.evaluate(() => (window as unknown as { __openedUrl: string }).__openedUrl)).toContain('q=take%20off')
+  })
+
+  test('拖拽选中短语加入 Markdown 列表并练习', async ({ page }) => {
+    await page.goto('/center')
+    await page.getByRole('button', { name: '阅读模式' }).click()
+    await page.getByRole('button', { name: '导入文章' }).click()
+    await page.locator('input[placeholder="标题（可留空，默认取正文首行）"]').fill('短语加入测试')
+    await page.locator('textarea').fill('I want to take off the coat.')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    await selectPhrase(page, 'take', 'off')
+    await page.getByRole('button', { name: '加入上下文' }).click()
+    await expect(page.getByText(/已加入|已在/).first()).toBeVisible()
+
+    await page.goto('/markdown')
+    const item = page.locator('li').filter({ hasText: '阅读生词' }).first()
+    await expect(item).toBeVisible()
+    await item.getByRole('button', { name: '开始练习' }).click()
+    await expect(page).toHaveURL(/\/$/)
+
+    await page.waitForTimeout(800)
+    if (await page.getByLabel('关闭提示').count()) await page.getByLabel('关闭提示').click()
+    await page.keyboard.press('Enter')
+    await page.keyboard.type('take off')
+    await expect(page.getByRole('button', { name: '返回 Markdown 页' })).toBeVisible()
   })
 })

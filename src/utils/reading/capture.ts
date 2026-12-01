@@ -51,6 +51,7 @@ export async function captureReadingWord(input: CaptureReadingWordInput): Promis
     occurrence: input.occurrence,
   })
   if (!context) throw new Error('找不到单词所在的句子')
+  if (!context.source.includes('**')) throw new Error('所选短语不在同一句内，暂不能加入列表')
 
   const listId = input.listId ?? (await getOrCreateReadingList())
   const list = await db.markdownLists.get(listId)

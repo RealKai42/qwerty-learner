@@ -548,9 +548,7 @@ export default function ReadingPanel() {
             </div>
             <p className="mb-2 line-clamp-3 text-xs leading-5 text-gray-500 dark:text-gray-400">{pending.sentence}</p>
 
-            {/\s/.test(pending.word) ? (
-              <p className="mb-2 text-[11px] text-gray-400">选中了短语，暂只支持查词；单个单词可加入列表。</p>
-            ) : (
+            {pending.sentence.includes(pending.word) ? (
               <>
                 <label className="mb-1 block text-[11px] text-gray-400">加入列表</label>
                 <select
@@ -566,10 +564,12 @@ export default function ReadingPanel() {
                   ))}
                 </select>
               </>
+            ) : (
+              <p className="mb-2 text-[11px] text-gray-400">所选内容跨句，暂不能加入列表，可以单独查词。</p>
             )}
 
             <div className="flex items-center gap-2">
-              {!/\s/.test(pending.word) && (
+              {pending.sentence.includes(pending.word) && (
                 <button
                   type="button"
                   disabled={busy}
@@ -584,7 +584,7 @@ export default function ReadingPanel() {
                 onClick={() => openDictLookup(pending.word)}
                 className={classNames(
                   'rounded-lg border border-gray-200 px-2 py-1.5 text-xs text-gray-500 hover:text-indigo-500 dark:border-gray-600',
-                  /\s/.test(pending.word) && 'flex-1',
+                  !pending.sentence.includes(pending.word) && 'flex-1',
                 )}
               >
                 Bing 查词
