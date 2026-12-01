@@ -1,4 +1,4 @@
-# Qwerty Learner 维护手册（v1.5）
+# Qwerty Learner 维护手册（v1.6）
 
 > 面向：负责启动、停止、构建、备份、排障这套本地环境的人
 > 更新时间：2026-12-01
@@ -329,7 +329,7 @@ yarn install --frozen-lockfile
 
 ### 6.1 数据存在哪里
 
-- **练习记录、词单、长文本、Markdown 词单**：浏览器 IndexedDB（库名 `RecordDB`，当前 v6）；
+- **练习记录、词单、长文本、Markdown 词单、阅读文章**：浏览器 IndexedDB（库名 `RecordDB`，当前 v7）；
 - **设置、主题、错题本选择**：浏览器 localStorage；
 - **不存服务器**：换浏览器、清缓存、无痕模式都会丢失。
 
@@ -344,10 +344,11 @@ yarn install --frozen-lockfile
 `src/utils/db/index.ts` 里版本号只能**递增**，且新版本必须列出**全部表**：
 
 ```ts
-this.version(6).stores({
+this.version(7).stores({
   wordRecords: '++id,word,timeStamp,dict,chapter,wrongCount,[dict+chapter]',
   // …其余所有表…
   textDocuments: '++id,createTime',
+  readingDocuments: '++id,createTime',
 })
 ```
 
@@ -484,6 +485,11 @@ tar --exclude=node_modules --exclude=build --exclude=test-results --exclude=play
 ---
 
 ## 12. 变更记录
+
+### v1.6（2026-12-01）
+
+- Dexie 升到 v7：新增 `readingDocuments` 表（阅读模式文章）；`markdownUnits` 增加非索引 `meta`；
+- 阅读模式的捕获、上下文快照与去重规则见 `docs/v2/phase3-reading-contract.zh-CN.md`。
 
 ### v1.5（2026-12-01）
 

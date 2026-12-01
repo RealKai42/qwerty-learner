@@ -1,22 +1,24 @@
 import FeatureOverview from './components/FeatureOverview'
 import ListManagerPanel from './components/ListManagerPanel'
 import PromptLibraryPanel from './components/PromptLibraryPanel'
+import ReadingPanel from './components/ReadingPanel'
 import TextPracticePanel from './components/TextPracticePanel'
 import Layout from '@/components/Layout'
 import WordListCenter from '@/components/WordListCenter'
 import classNames from 'classnames'
-import { AlignLeft, ArrowLeft, BookOpen, ListChecks, Sparkles } from 'lucide-react'
+import { AlignLeft, ArrowLeft, BookOpen, ListChecks, Newspaper, Sparkles } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 
-type TabKey = 'overview' | 'text' | 'lists' | 'prompts'
+type TabKey = 'overview' | 'text' | 'lists' | 'prompts' | 'reading'
 
 const TABS: Array<{ key: TabKey; label: string; icon: ReactNode }> = [
   { key: 'overview', label: '总览', icon: <BookOpen className="h-4 w-4" /> },
   { key: 'text', label: '长文本练习', icon: <AlignLeft className="h-4 w-4" /> },
   { key: 'lists', label: '列表管理', icon: <ListChecks className="h-4 w-4" /> },
   { key: 'prompts', label: '常用提示词', icon: <Sparkles className="h-4 w-4" /> },
+  { key: 'reading', label: '阅读模式', icon: <Newspaper className="h-4 w-4" /> },
 ]
 
 /**
@@ -34,7 +36,7 @@ export default function CenterPage() {
           <div className="mb-6 flex items-start justify-between gap-4">
             <div>
               <h1 className="text-3xl font-bold text-gray-700 dark:text-gray-100">学习工具</h1>
-              <p className="mt-1 text-xs text-gray-400">长文本练习与列表管理都在这里</p>
+              <p className="mt-1 text-xs text-gray-400">长文本、阅读、列表与提示词都在这里</p>
             </div>
             <button
               type="button"
@@ -71,6 +73,7 @@ export default function CenterPage() {
               {tab === 'text' && <TextPracticePanel />}
               {tab === 'lists' && <ListManagerPanel />}
               {tab === 'prompts' && <PromptLibraryPanel />}
+              {tab === 'reading' && <ReadingPanel />}
             </section>
           </div>
         </div>

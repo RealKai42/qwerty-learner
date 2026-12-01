@@ -1,4 +1,5 @@
 import type { IMarkdownList, IMarkdownUnit } from './markdown-list'
+import type { IReadingDocument } from './reading-document'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
 import { ChapterRecord, ReviewRecord, WordRecord } from './record'
 import type { ITextDocument } from './text-document'
@@ -20,6 +21,7 @@ class RecordDB extends Dexie {
   markdownLists!: Table<IMarkdownList, number>
   markdownUnits!: Table<IMarkdownUnit, number>
   textDocuments!: Table<ITextDocument, number>
+  readingDocuments!: Table<IReadingDocument, number>
 
   revisionDictRecords!: Table<IRevisionDictRecord, number>
   revisionWordRecords!: Table<IWordRecord, number>
@@ -64,6 +66,17 @@ class RecordDB extends Dexie {
       markdownLists: '++id,name,createTime',
       markdownUnits: '++id,listId,index,[listId+index]',
       textDocuments: '++id,createTime',
+    })
+    this.version(7).stores({
+      wordRecords: '++id,word,timeStamp,dict,chapter,wrongCount,[dict+chapter]',
+      chapterRecords: '++id,timeStamp,dict,chapter,time,[dict+chapter]',
+      reviewRecords: '++id,dict,createTime,isFinished',
+      wordLists: '++id,name,createTime',
+      wordListItems: '++id,listId,word,dict,createTime,[listId+word]',
+      markdownLists: '++id,name,createTime',
+      markdownUnits: '++id,listId,index,[listId+index]',
+      textDocuments: '++id,createTime',
+      readingDocuments: '++id,createTime',
     })
   }
 }

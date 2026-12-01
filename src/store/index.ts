@@ -68,6 +68,9 @@ export const wrongWordsPracticeConfigAtom = atomForConfig('wrongWordsPracticeCon
   isOpen: false,
 })
 
+/** 阅读模式上次选择的 Markdown 列表；0 表示使用默认「阅读生词」 */
+export const readingListIdAtom = atomWithStorage('readingListId', 0)
+
 /** 长文本朗读配置（持久化到 localStorage 的 readingConfig） */
 export type ReadingConfig = {
   /** 进入句子时是否自动开始朗读第一块 */

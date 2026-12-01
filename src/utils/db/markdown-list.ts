@@ -14,6 +14,20 @@ export interface IMarkdownList {
   wordCount: number
 }
 
+/** 阅读模式捕获时写入的索引（普通 Markdown 单元没有这个字段） */
+export interface ICapturedWordMeta {
+  documentId: number
+  documentTitle: string
+  /** 原形，不做词形还原、不改大小写 */
+  word: string
+  paragraphIndex: number
+  sentenceIndex: number
+  /** 该词在本句中的第几次出现（从 0 开始） */
+  occurrence: number
+  /** 捕获时的整句快照 */
+  sentence: string
+}
+
 export interface IMarkdownUnit {
   id?: number
   listId: number
@@ -23,6 +37,8 @@ export interface IMarkdownUnit {
   source: string
   /** 单元内的练习词（加粗内容） */
   words: string[]
+  /** 阅读模式捕获的上下文索引；普通单元为 undefined */
+  meta?: ICapturedWordMeta
 }
 
 function normalizeName(name: string): string {

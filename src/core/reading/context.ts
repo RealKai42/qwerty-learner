@@ -168,3 +168,25 @@ export function buildReadingContext(
     totalChars,
   }
 }
+
+/** 点击位置 → 句子下标 + 句内出现次序（offset 是段落内偏移） */
+export function locateWord(
+  paragraph: string,
+  offset: number,
+  word: string,
+): { sentenceIndex: number; occurrence: number; sentenceStart: number } | null {
+  const ranges = splitSentenceRanges(paragraph)
+
+  for (let index = 0; index < ranges.length; index++) {
+    const range = ranges[index]
+    if (offset >= range.start && offset < range.end) {
+      return {
+        sentenceIndex: index,
+        occurrence: countOccurrencesBefore(range.text, word, offset - range.start),
+        sentenceStart: range.start,
+      }
+    }
+  }
+
+  return null
+}

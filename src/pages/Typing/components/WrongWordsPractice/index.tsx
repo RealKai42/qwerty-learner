@@ -1,5 +1,5 @@
-import { wrongWordsPracticeConfigAtom } from '@/store'
 import Tooltip from '@/components/Tooltip'
+import { wrongWordsPracticeConfigAtom } from '@/store'
 import classNames from 'classnames'
 import { useAtom } from 'jotai'
 

@@ -4,6 +4,7 @@ import {
   countOccurrencesBefore,
   escapeStars,
   flattenSentences,
+  locateWord,
   splitParagraphs,
   splitSentenceRanges,
 } from '../../src/core/reading'
@@ -84,5 +85,12 @@ test.describe('阅读模式内核', () => {
     expect(countOccurrencesBefore('the cat and the dog', 'the', 0)).toBe(0)
     expect(countOccurrencesBefore('the cat and the dog', 'the', 12)).toBe(1)
     expect(countOccurrencesBefore('the cat and the dog', 'cat', 6)).toBe(0)
+  })
+  test('点击位置定位句子与出现次序', () => {
+    const paragraph = 'the cat and the dog. Another one.'
+    expect(locateWord(paragraph, 12, 'the')).toEqual({ sentenceIndex: 0, occurrence: 1, sentenceStart: 0 })
+    expect(locateWord(paragraph, 4, 'cat')).toEqual({ sentenceIndex: 0, occurrence: 0, sentenceStart: 0 })
+    expect(locateWord(paragraph, 21, 'Another')).toEqual({ sentenceIndex: 1, occurrence: 0, sentenceStart: 21 })
+    expect(locateWord(paragraph, 999, 'Another')).toBeNull()
   })
 })
