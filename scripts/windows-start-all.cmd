@@ -6,10 +6,7 @@ title Qwerty Learner 一键启动
 rem ============================================================
 rem  一键启动 / 停止 / 查看状态
 rem  用法：双击 = 启动；命令行可加参数 stop / status
-rem  首次使用：填写下面两行（项目在 WSL 中的绝对路径，不要带引号）
-rem  示例：
-rem    set "WSL_DISTRO=Ubuntu-24.04"
-rem    set "PROJECT_WSL=/home/you/qwerty-learner"
+rem  迁移：只改下面三行（WSL 发行版、项目在 WSL 里的路径、打开地址）
 rem ============================================================
 set "WSL_DISTRO="
 set "PROJECT_WSL="
@@ -36,11 +33,19 @@ if /I "%ACTION%"=="status" goto show_status
 
 :start_all
 echo [1/3] 启动 WSL 开发服务器...
-wsl -d %WSL_DISTRO% -- bash "%DEV_SCRIPT%" start
-if errorlevel 1 (
-  echo    启动失败，日志：wsl -d %WSL_DISTRO% -- tail -n 50 /tmp/qwerty-dev-5173.log
-  goto end_fail
-)
+rem 刚开机时 WSL 可能还没就绪，先等它
+set /a WSL_TRIES=0
+:wsl_wait
+wsl -d %WSL_DISTRO% -- true >NUL 2>&1 && goto wsl_ready
+set /a WSL_TRIES+=1
+if %WSL_TRIES% GEQ 15 goto wsl_fail
+ping -n 2 127.0.0.1 >NUL
+goto wsl_wait
+
+:wsl_ready
+rem 用隐藏的常驻 wsl.exe 前台运行 vite：这个进程活着，服务就活着
+%PWSH% -NoProfile -ExecutionPolicy Bypass -Command "Start-Process -WindowStyle Hidden -FilePath 'wsl.exe' -ArgumentList '-d','%WSL_DISTRO%','--','bash','%DEV_SCRIPT%','run'"
+ping -n 2 127.0.0.1 >NUL
 
 echo [2/3] 启动局域网转发...
 %PWSH% -NoProfile -ExecutionPolicy Bypass -File "%PROXY_SCRIPT%" start >NUL 2>&1
@@ -57,8 +62,8 @@ set /a TRIES=0
 set /a TRIES+=1
 curl.exe -s -o NUL --max-time 2 "%OPEN_URL%" >NUL 2>&1
 if not errorlevel 1 goto ready
-if %TRIES% GEQ 20 goto wait_timeout
-timeout /t 1 /nobreak >NUL
+if %TRIES% GEQ 40 goto wait_timeout
+ping -n 2 127.0.0.1 >NUL
 goto wait_loop
 
 :ready
@@ -70,7 +75,13 @@ goto end_ok
 :wait_timeout
 echo.
 echo 服务似乎还没就绪，稍后手动打开：%OPEN_URL%
-echo 日志：wsl -d %WSL_DISTRO% -- tail -n 50 /tmp/qwerty-dev-5173.log
+echo 排查：
+echo   1) 状态： "%~f0" status
+echo   2) 日志： wsl -d %WSL_DISTRO% -- tail -n 50 /tmp/qwerty-dev-5173.log
+goto end_fail
+
+:wsl_fail
+echo    WSL 没有就绪，请先在终端执行：wsl -d %WSL_DISTRO% -- true
 goto end_fail
 
 :stop_all
@@ -91,10 +102,10 @@ echo 首次使用：请用记事本编辑本文件，填写下面两行后再运行：
 echo   set "WSL_DISTRO=Ubuntu-24.04"
 echo   set "PROJECT_WSL=/home/you/qwerty-learner"
 echo 其中 PROJECT_WSL 是项目在 WSL 里的绝对路径。
-pause
-exit /b 1
+goto end_fail
 
-:end_okif "%~1"=="" pause
+:end_ok
+if "%~1"=="" pause
 exit /b 0
 
 :end_fail

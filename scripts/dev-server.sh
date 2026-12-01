@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 # 本地开发服务器管理脚本
-#   ./scripts/dev-server.sh start|stop|restart|status
+#   ./scripts/dev-server.sh start|run|stop|restart|status
+#
+#   start  后台 nohup 启动（适合交互式 shell / 作业系统保持会话的场景）
+#   run    前台启动（给 Windows 桌面脚本用：隐藏的 wsl.exe 常驻，进程随窗口存活）
 #
 # 可用环境变量：
 #   PORT=5173           监听端口（默认 5173）
@@ -56,6 +59,27 @@ start() {
   fi
 }
 
+run() {
+  if is_running; then
+    echo "already running (pid $(cat "$PID_FILE")) on :$PORT"
+    return 0
+  fi
+
+  if port_in_use; then
+    echo "port $PORT is already in use; stop it first or run with PORT=<other>" >&2
+    return 1
+  fi
+
+  if [ ! -x "$VITE_BIN" ]; then
+    echo "vite not found at $VITE_BIN (run 'yarn install' first)" >&2
+    return 1
+  fi
+
+  cd "$APP_DIR"
+  echo $$ >"$PID_FILE"
+  exec "$VITE_BIN" --host "$HOST" --port "$PORT" --strictPort
+}
+
 stop() {
   if ! is_running; then
     echo "not running (no pid file at $PID_FILE)"
@@ -107,6 +131,7 @@ status() {
 
 case "${1:-}" in
   start) start ;;
+  run) run ;;
   stop) stop ;;
   restart)
     stop

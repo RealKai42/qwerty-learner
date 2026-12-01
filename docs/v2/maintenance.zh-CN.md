@@ -1,7 +1,7 @@
-# Qwerty Learner 维护手册（v1.4）
+# Qwerty Learner 维护手册（v1.5）
 
 > 面向：负责启动、停止、构建、备份、排障这套本地环境的人
-> 更新时间：2026-11-30
+> 更新时间：2026-12-01
 > 相关文档：[使用与开发手册](./phase2-guide.zh-CN.md) · [接口契约](./phase2-interface-contract.zh-CN.md)
 
 ---
@@ -219,9 +219,11 @@ New-NetFirewallRule -DisplayName "Qwerty Dev 5173" -Direction Inbound -Protocol 
 
 它按顺序做三件事：
 
-1. 启动 WSL 开发服务器（`scripts/dev-server.sh start`）；
+1. 等 WSL 就绪后，用**隐藏的常驻 `wsl.exe`** 执行 `scripts/dev-server.sh run`（前台运行 vite）：这个隐藏进程活着，服务就活着；
 2. 启动局域网转发（`scripts/windows-lan-proxy.ps1 start`，失败只提示，不影响本机使用）；
-3. 等 5173 返回 200 后，用默认浏览器打开 `http://localhost:5173/center`。
+3. 等 5173 返回 200（最多 40 秒）后，用默认浏览器打开 `http://localhost:5173/center`。
+
+> 为什么不用 `dev-server.sh start`？它是 `nohup` 后台启动，配合一次性的 `wsl.exe` 调用时，WSL 可能在会话结束时回收后台进程，出现「脚本跑完但服务没了」。`run` 模式让 vite 成为常驻 `wsl.exe` 的前台进程，进程活着服务就在；`stop` 仍然通过 pid 文件停掉它。
 
 用法：
 
@@ -482,6 +484,14 @@ tar --exclude=node_modules --exclude=build --exclude=test-results --exclude=play
 ---
 
 ## 12. 变更记录
+
+### v1.5（2026-12-01）
+
+修复一键启动脚本「跑完但服务没起来」：
+
+- WSL 后台进程会随一次性 `wsl.exe` 会话结束被回收，改为隐藏常驻 `wsl.exe` 前台运行 `dev-server.sh run`；
+- 启动等待改用 `ping`（`timeout` 在重定向/非交互环境会直接报错，导致就绪检查瞬间跑完）；
+- 增加 WSL 就绪等待与失败排查提示。
 
 ### v1.4（2026-11-30）
 
