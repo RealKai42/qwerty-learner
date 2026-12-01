@@ -80,4 +80,50 @@ test.describe('阅读模式', () => {
     await page.getByRole('button', { name: '关闭搜索' }).click()
     await expect(page.locator('mark')).toHaveCount(0)
   })
+
+  test('拖拽选中短语 → 按短语查词', async ({ page }) => {
+    await page.addInitScript(() => {
+      const w = window as unknown as { __openedUrl: string }
+      w.__openedUrl = ''
+      window.open = ((url: string) => {
+        w.__openedUrl = String(url)
+        return null
+      }) as typeof window.open
+    })
+
+    await page.goto('/center')
+    await page.getByRole('button', { name: '阅读模式' }).click()
+    await page.getByRole('button', { name: '导入文章' }).click()
+    await page.locator('input[placeholder="标题（可留空，默认取正文首行）"]').fill('短语测试')
+    await page.locator('textarea').fill('I want to take off the coat.')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    // 模拟拖拽选中 "take off"（用 Range 精确选中，再触发 mouseup）
+    await expect(page.locator('p.whitespace-pre-wrap').first()).toBeVisible()
+    await page.evaluate(() => {
+      const paragraph = document.querySelector('p.whitespace-pre-wrap') as HTMLElement
+      const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT)
+      const nodes: Text[] = []
+      let node: Node | null = walker.nextNode()
+      while (node) {
+        nodes.push(node as Text)
+        node = walker.nextNode()
+      }
+      const startNode = nodes.find((item) => item.data.includes('take')) as Text
+      const endNode = nodes.find((item) => item.data.includes('off')) as Text
+      const range = document.createRange()
+      range.setStart(startNode, startNode.data.indexOf('take'))
+      range.setEnd(endNode, endNode.data.indexOf('off') + 3)
+      const selection = window.getSelection() as Selection
+      selection.removeAllRanges()
+      selection.addRange(range)
+      paragraph.closest('.reading-selectable')?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
+    })
+
+    await expect(page.getByText('take off', { exact: true })).toBeVisible()
+    await expect(page.getByText('选中了短语')).toBeVisible()
+
+    await page.getByRole('button', { name: 'Bing 查词' }).click()
+    await expect.poll(() => page.evaluate(() => (window as unknown as { __openedUrl: string }).__openedUrl)).toContain('q=take%20off')
+  })
 })

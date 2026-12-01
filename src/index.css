@@ -288,3 +288,9 @@ body,
 .markdown-body strong {
   @apply font-semibold;
 }
+/* 阅读模式：body 默认禁选，这里放行拖拽选中（用于短语查词） */
+.reading-selectable,
+.reading-selectable * {
+  -webkit-user-select: text;
+  user-select: text;
+}

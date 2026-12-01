@@ -96,6 +96,7 @@ export default function ReadingPanel() {
   const [currentMatch, setCurrentMatch] = useState(0)
   const searchInputRef = useRef<HTMLInputElement>(null)
   const currentMarkRef = useRef<HTMLElement | null>(null)
+  const readerRef = useRef<HTMLDivElement>(null)
 
   const matchesByParagraph = useMemo(() => {
     let cursor = 0
@@ -201,28 +202,41 @@ export default function ReadingPanel() {
     setEditingTitle(false)
   }
 
-  const handleWordClick = (event: MouseEvent, paragraphIndex: number, token: Token) => {
+  const openWordAt = (word: string, paragraphIndex: number, token: Token, x: number, y: number) => {
     const paragraph = paragraphs[paragraphIndex]
-    const location = locateWord(paragraph, token.start, token.text)
+    const location = locateWord(paragraph, token.start, word)
     if (!location) return
 
     const context = buildReadingContext(paragraphs, {
       paragraphIndex,
       sentenceIndex: location.sentenceIndex,
-      word: token.text,
+      word,
       occurrence: location.occurrence,
     })
 
     setPending({
-      word: token.text,
+      word,
       paragraphIndex,
       sentenceIndex: location.sentenceIndex,
       occurrence: location.occurrence,
       sentence: context?.sentence ?? '',
-      x: event.clientX,
-      y: event.clientY,
+      x,
+      y,
     })
     setStatus(null)
+  }
+
+  const handleWordClick = (event: MouseEvent, paragraphIndex: number, token: Token) => {
+    const selection = window.getSelection()
+    if (selection && !selection.isCollapsed) return
+    openWordAt(token.text, paragraphIndex, token, event.clientX, event.clientY)
+  }
+
+  const handleWordKeyDown = (event: React.KeyboardEvent, paragraphIndex: number, token: Token) => {
+    if (event.key !== 'Enter' && event.key !== ' ') return
+    event.preventDefault()
+    const rect = (event.currentTarget as HTMLElement).getBoundingClientRect()
+    openWordAt(token.text, paragraphIndex, token, rect.right, rect.bottom)
   }
 
   const handleAdd = async () => {
@@ -244,6 +258,58 @@ export default function ReadingPanel() {
     } finally {
       setBusy(false)
     }
+  }
+
+  const handleReaderMouseUp = () => {
+    const selection = window.getSelection()
+    if (!selection || selection.isCollapsed || selection.rangeCount === 0) return
+
+    const range = selection.getRangeAt(0)
+    if (!readerRef.current?.contains(range.startContainer)) return
+
+    const raw = selection.toString()
+    if (!raw.trim() || raw.length > 160) return
+
+    const startElement =
+      range.startContainer.nodeType === Node.ELEMENT_NODE ? (range.startContainer as Element) : range.startContainer.parentElement
+    const paragraph = startElement?.closest('[data-paragraph-index]') as HTMLElement | null
+    const paragraphIndex = paragraph ? Number(paragraph.dataset.paragraphIndex) : NaN
+    if (!paragraph || Number.isNaN(paragraphIndex)) return
+
+    const prefix = window.document.createRange()
+    prefix.setStart(paragraph, 0)
+    prefix.setEnd(range.startContainer, range.startOffset)
+    const startOffset = prefix.toString().length
+
+    // 去掉选中文本首尾的空白/引号/标点，得到要查询的短语
+    const leading = raw.length - raw.replace(/^[\s("'“]+/, '').length
+    const phrase = raw
+      .slice(leading)
+      .replace(/[).,;:!?"'”]+$/, '')
+      .trim()
+    if (!phrase) return
+
+    const location = locateWord(paragraphs[paragraphIndex], startOffset + leading, phrase)
+    if (!location) return
+
+    const context = buildReadingContext(paragraphs, {
+      paragraphIndex,
+      sentenceIndex: location.sentenceIndex,
+      word: phrase,
+      occurrence: location.occurrence,
+    })
+    const rect = range.getBoundingClientRect()
+
+    setPending({
+      word: phrase,
+      paragraphIndex,
+      sentenceIndex: location.sentenceIndex,
+      occurrence: location.occurrence,
+      sentence: context?.sentence ?? '',
+      x: rect.right,
+      y: rect.bottom,
+    })
+    setStatus(null)
   }
 
   const renderToken = (token: Token, paragraphIndex: number, tokenIndex: number) => {
@@ -275,17 +341,19 @@ export default function ReadingPanel() {
       location !== null && capturedKeys.has(captureKeyOf(paragraphIndex, location.sentenceIndex, location.occurrence, token.text))
 
     return (
-      <button
+      <span
         key={tokenIndex}
-        type="button"
+        role="button"
+        tabIndex={0}
         onClick={(event) => handleWordClick(event, paragraphIndex, token)}
+        onKeyDown={(event) => handleWordKeyDown(event, paragraphIndex, token)}
         className={classNames(
-          'rounded px-0.5 hover:bg-indigo-50 hover:text-indigo-600 dark:hover:bg-indigo-900/40 dark:hover:text-indigo-300',
+          'cursor-pointer rounded px-0.5 hover:bg-indigo-50 hover:text-indigo-600 dark:hover:bg-indigo-900/40 dark:hover:text-indigo-300',
           captured && 'underline decoration-indigo-400 decoration-dotted underline-offset-4',
         )}
       >
         {content}
-      </button>
+      </span>
     )
   }
 
@@ -443,9 +511,13 @@ export default function ReadingPanel() {
                   </div>
                 )}
 
-                <div className="customized-scrollbar max-h-[62vh] overflow-y-auto pr-2 text-[15px] leading-8 text-gray-700 dark:text-gray-200">
+                <div
+                  ref={readerRef}
+                  onMouseUp={handleReaderMouseUp}
+                  className="customized-scrollbar reading-selectable max-h-[62vh] overflow-y-auto pr-2 text-[15px] leading-8 text-gray-700 dark:text-gray-200"
+                >
                   {paragraphs.map((paragraph, paragraphIndex) => (
-                    <p key={paragraphIndex} className="mb-4 whitespace-pre-wrap">
+                    <p key={paragraphIndex} data-paragraph-index={paragraphIndex} className="mb-4 whitespace-pre-wrap">
                       {tokensByParagraph[paragraphIndex].map((token, tokenIndex) => renderToken(token, paragraphIndex, tokenIndex))}
                     </p>
                   ))}
@@ -476,33 +548,44 @@ export default function ReadingPanel() {
             </div>
             <p className="mb-2 line-clamp-3 text-xs leading-5 text-gray-500 dark:text-gray-400">{pending.sentence}</p>
 
-            <label className="mb-1 block text-[11px] text-gray-400">加入列表</label>
-            <select
-              value={selectedListId}
-              onChange={(event) => setSelectedListId(Number(event.target.value))}
-              className="mb-2 w-full rounded-lg border border-gray-200 px-2 py-1.5 text-xs dark:border-gray-600 dark:bg-gray-700"
-            >
-              <option value={0}>默认：{DEFAULT_READING_LIST_NAME}</option>
-              {markdownLists.map((list) => (
-                <option key={list.id} value={list.id}>
-                  {list.name}
-                </option>
-              ))}
-            </select>
+            {/\s/.test(pending.word) ? (
+              <p className="mb-2 text-[11px] text-gray-400">选中了短语，暂只支持查词；单个单词可加入列表。</p>
+            ) : (
+              <>
+                <label className="mb-1 block text-[11px] text-gray-400">加入列表</label>
+                <select
+                  value={selectedListId}
+                  onChange={(event) => setSelectedListId(Number(event.target.value))}
+                  className="mb-2 w-full rounded-lg border border-gray-200 px-2 py-1.5 text-xs dark:border-gray-600 dark:bg-gray-700"
+                >
+                  <option value={0}>默认：{DEFAULT_READING_LIST_NAME}</option>
+                  {markdownLists.map((list) => (
+                    <option key={list.id} value={list.id}>
+                      {list.name}
+                    </option>
+                  ))}
+                </select>
+              </>
+            )}
 
             <div className="flex items-center gap-2">
-              <button
-                type="button"
-                disabled={busy}
-                onClick={() => void handleAdd()}
-                className="my-btn-primary flex-1 rounded-lg px-2 py-1.5 text-xs disabled:opacity-50"
-              >
-                {busy ? '加入中…' : '加入上下文'}
-              </button>
+              {!/\s/.test(pending.word) && (
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => void handleAdd()}
+                  className="my-btn-primary flex-1 rounded-lg px-2 py-1.5 text-xs disabled:opacity-50"
+                >
+                  {busy ? '加入中…' : '加入上下文'}
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => openDictLookup(pending.word)}
-                className="rounded-lg border border-gray-200 px-2 py-1.5 text-xs text-gray-500 hover:text-indigo-500 dark:border-gray-600"
+                className={classNames(
+                  'rounded-lg border border-gray-200 px-2 py-1.5 text-xs text-gray-500 hover:text-indigo-500 dark:border-gray-600',
+                  /\s/.test(pending.word) && 'flex-1',
+                )}
               >
                 Bing 查词
               </button>
