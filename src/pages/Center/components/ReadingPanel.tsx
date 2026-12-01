@@ -514,7 +514,7 @@ export default function ReadingPanel() {
                 <div
                   ref={readerRef}
                   onMouseUp={handleReaderMouseUp}
-                  className="customized-scrollbar reading-selectable max-h-[62vh] overflow-y-auto pr-2 text-[15px] leading-8 text-gray-700 dark:text-gray-200"
+                  className="customized-scrollbar allow-select max-h-[62vh] overflow-y-auto pr-2 text-[15px] leading-8 text-gray-700 dark:text-gray-200"
                 >
                   {paragraphs.map((paragraph, paragraphIndex) => (
                     <p key={paragraphIndex} data-paragraph-index={paragraphIndex} className="mb-4 whitespace-pre-wrap">

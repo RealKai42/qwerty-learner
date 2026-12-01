@@ -177,9 +177,64 @@ export default function TextPracticePanel() {
     }
   }, [currentDocument, session, targetListId, wordLists])
 
+  // 拖拽选中短语 → 记入错题本（不移动光标，继续练当前句）
+  const handleSentenceMouseUp = useCallback(async () => {
+    const selection = window.getSelection()
+    if (!selection || selection.isCollapsed || selection.rangeCount === 0) return
+    if (!session || !currentDocument || !sentenceRef.current) return
+
+    const range = selection.getRangeAt(0)
+    if (!sentenceRef.current.contains(range.startContainer)) return
+
+    const raw = selection.toString()
+    if (!raw.trim() || raw.length > 160) return
+
+    const sentence = session.getCurrentSentence()
+    if (!sentence) return
+
+    const prefix = window.document.createRange()
+    prefix.setStart(sentenceRef.current, 0)
+    prefix.setEnd(range.startContainer, range.startOffset)
+    const startOffset = prefix.toString().length
+
+    const leading = raw.length - raw.replace(/^[\s("'“]+/, '').length
+    const phrase = raw
+      .slice(leading)
+      .replace(/[).,;:!?"'”]+$/, '')
+      .trim()
+    if (!phrase) return
+
+    const start = startOffset + leading
+    const end = start + phrase.length
+    if (start < 0 || end > sentence.text.length) return
+
+    if (targetListId === null) {
+      setNotice('请先在开始练习前选择错题本列表')
+      return
+    }
+
+    try {
+      const result = await captureMistake({
+        listId: targetListId,
+        word: phrase,
+        sentence: sentence.text,
+        start,
+        end,
+        source: currentDocument.title,
+        documentId: String(currentDocument.id),
+      })
+      const listName = wordLists.find((list) => list.id === targetListId)?.name ?? '错题本'
+      setNotice(`已记入「${listName}」（第 ${result.count} 次）`)
+    } catch (error) {
+      console.error(error)
+      setNotice('记入失败')
+    }
+  }, [currentDocument, session, targetListId, wordLists])
+
   const currentTranslation = session ? translations[session.getState().sentenceIndex] ?? '' : ''
 
   // 用 ref 读取最新配置，避免调音量/语速时把正在读的句子重头开始
+  const sentenceRef = useRef<HTMLParagraphElement>(null)
   const readingConfigRef = useRef(readingConfig)
   readingConfigRef.current = readingConfig
 
@@ -393,7 +448,11 @@ export default function TextPracticePanel() {
           )}
         >
           <div className="w-full">
-            <p className="mx-auto max-w-3xl whitespace-pre-wrap break-words text-center font-mono text-2xl leading-[2.1] tracking-wide">
+            <p
+              ref={sentenceRef}
+              onMouseUp={() => void handleSentenceMouseUp()}
+              className="allow-select mx-auto max-w-3xl whitespace-pre-wrap break-words text-center font-mono text-2xl leading-[2.1] tracking-wide"
+            >
               {sentence.tokens.map((token) => {
                 const word = token.text.replace(/\s+$/, '')
                 return (
@@ -415,7 +474,15 @@ export default function TextPracticePanel() {
                             isWordPart && 'cursor-pointer hover:text-indigo-500',
                           )}
                           title={isWordPart ? `查词：${word}` : undefined}
-                          onClick={isWordPart ? () => openDictLookup(word) : undefined}
+                          onClick={
+                            isWordPart
+                              ? () => {
+                                  const selection = window.getSelection()
+                                  if (selection && !selection.isCollapsed) return
+                                  openDictLookup(word)
+                                }
+                              : undefined
+                          }
                         >
                           {char}
                         </span>

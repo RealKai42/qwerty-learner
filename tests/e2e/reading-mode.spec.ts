@@ -117,7 +117,7 @@ test.describe('阅读模式', () => {
       const selection = window.getSelection() as Selection
       selection.removeAllRanges()
       selection.addRange(range)
-      paragraph.closest('.reading-selectable')?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
+      paragraph.closest('.allow-select')?.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
     })
 
     await expect(page.getByText('take off', { exact: true })).toBeVisible()

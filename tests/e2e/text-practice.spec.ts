@@ -326,4 +326,60 @@ test.describe('长文本练习', () => {
     await page.waitForTimeout(300)
     await expect(page.getByText('自动朗读')).toHaveCount(0)
   })
+
+  test('拖拽选中短语记入错题本', async ({ page }) => {
+    await page.goto('/center')
+    await page.getByRole('button', { name: '长文本练习' }).click()
+    await page.getByRole('button', { name: '新建「错题本」' }).click()
+
+    await page.getByPlaceholder('粘贴要练习的英文长文本…').fill('I want to take off the coat.')
+    await page.getByRole('button', { name: '开始练习' }).click()
+    await expect(page.getByText('第 1 / 1 句')).toBeVisible()
+
+    await page.evaluate(() => {
+      const p = document.querySelector('p.allow-select') as HTMLElement
+      const full = p.textContent || ''
+      const start = full.indexOf('take')
+      const end = full.indexOf('off', start) + 3
+
+      const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT)
+      const nodes: Text[] = []
+      let node: Node | null = walker.nextNode()
+      while (node) {
+        nodes.push(node as Text)
+        node = walker.nextNode()
+      }
+
+      const locate = (offset: number) => {
+        let acc = 0
+        for (const item of nodes) {
+          if (offset <= acc + item.data.length) return { node: item, offset: offset - acc }
+          acc += item.data.length
+        }
+        return { node: nodes[nodes.length - 1], offset: 0 }
+      }
+
+      const a = locate(start)
+      const b = locate(end)
+      const range = document.createRange()
+      range.setStart(a.node, a.offset)
+      range.setEnd(b.node, b.offset)
+      const selection = window.getSelection() as Selection
+      selection.removeAllRanges()
+      selection.addRange(range)
+      p.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
+    })
+
+    await expect(page.getByText('已记入「错题本」（第 1 次）')).toBeVisible()
+
+    await page.getByRole('button', { name: '换一篇' }).click()
+    await page.getByRole('button', { name: '总览' }).click()
+    await page.getByRole('button', { name: '我的词单' }).click()
+    const dialog = page.getByRole('dialog')
+    await dialog
+      .getByRole('button', { name: /错题本/ })
+      .first()
+      .click()
+    await expect(dialog.getByText('take off')).toBeVisible()
+  })
 })
