@@ -140,3 +140,8 @@ export function timeStamp2String(timestamp: number) {
 
   return `${dateString} ${timeString}`
 }
+/** 清除浏览器里的文字选区（拖选高亮），避免选中状态残留 */
+export function clearTextSelection() {
+  if (typeof window === 'undefined') return
+  window.getSelection()?.removeAllRanges()
+}

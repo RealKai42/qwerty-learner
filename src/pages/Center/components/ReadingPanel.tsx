@@ -1,6 +1,6 @@
 import { buildReadingContext, findTextMatches, locateWord, splitParagraphs } from '@/core/reading'
 import { pendingTextPracticeAtom, readingListIdAtom } from '@/store'
-import { timeStamp2String } from '@/utils'
+import { clearTextSelection, timeStamp2String } from '@/utils'
 import { useMarkdownLists } from '@/utils/db/markdown-list'
 import {
   createReadingDocument,
@@ -16,7 +16,7 @@ import classNames from 'classnames'
 import { useAtom, useSetAtom } from 'jotai'
 import { ChevronDown, ChevronUp, Plus, Search, Trash2, X } from 'lucide-react'
 import type { MouseEvent } from 'react'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 type Token = { text: string; start: number; isWord: boolean }
 
@@ -90,6 +90,21 @@ export default function ReadingPanel({ onStartTextPractice }: { onStartTextPract
 
   const [pending, setPending] = useState<PendingWord | null>(null)
   const [status, setStatus] = useState<string | null>(null)
+
+  const closePending = useCallback(() => {
+    clearTextSelection()
+    setPending(null)
+    setStatus(null)
+  }, [])
+
+  useEffect(() => {
+    if (!pending) return
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') closePending()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [pending, closePending])
   const [busy, setBusy] = useState(false)
 
   const [searchOpen, setSearchOpen] = useState(false)
@@ -166,8 +181,7 @@ export default function ReadingPanel({ onStartTextPractice }: { onStartTextPract
 
   const openDocument = (id: number) => {
     setSelectedId(id)
-    setPending(null)
-    setStatus(null)
+    closePending()
     void touchReadingDocument(id)
   }
 
@@ -253,6 +267,7 @@ export default function ReadingPanel({ onStartTextPractice }: { onStartTextPract
         occurrence: pending.occurrence,
         listId: selectedListId > 0 ? selectedListId : undefined,
       })
+      clearTextSelection()
       setStatus(result.status === 'added' ? `已加入《${result.listName}》` : `已在《${result.listName}》`)
     } catch (error) {
       setStatus(error instanceof Error ? error.message : '加入失败')
@@ -550,7 +565,7 @@ export default function ReadingPanel({ onStartTextPractice }: { onStartTextPract
 
       {pending && (
         <>
-          <div className="fixed inset-0 z-40" onClick={() => setPending(null)} />
+          <div className="fixed inset-0 z-40" onClick={closePending} />
           <div
             className="fixed z-50 w-80 rounded-xl border border-gray-200 bg-white p-3 shadow-xl dark:border-gray-600 dark:bg-gray-800"
             style={{
@@ -560,7 +575,7 @@ export default function ReadingPanel({ onStartTextPractice }: { onStartTextPract
           >
             <div className="mb-1 flex items-center justify-between">
               <span className="text-base font-semibold text-gray-700 dark:text-gray-100">{pending.word}</span>
-              <button type="button" aria-label="关闭" onClick={() => setPending(null)} className="text-gray-400 hover:text-gray-600">
+              <button type="button" aria-label="关闭" onClick={closePending} className="text-gray-400 hover:text-gray-600">
                 <X className="h-4 w-4" />
               </button>
             </div>

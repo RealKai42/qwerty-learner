@@ -129,6 +129,11 @@ test.describe('阅读模式', () => {
     await selectPhrase(page, 'take', 'off')
     await expect(page.getByText('take off', { exact: true })).toBeVisible()
 
+    await page.keyboard.press('Escape')
+    await expect(page.getByText('take off', { exact: true })).toHaveCount(0)
+    expect(await page.evaluate(() => window.getSelection()?.toString())).toBe('')
+
+    await selectPhrase(page, 'take', 'off')
     await page.getByRole('button', { name: 'Bing 查词' }).click()
     await expect.poll(() => page.evaluate(() => (window as unknown as { __openedUrl: string }).__openedUrl)).toContain('q=take%20off')
   })
@@ -144,6 +149,7 @@ test.describe('阅读模式', () => {
     await selectPhrase(page, 'take', 'off')
     await page.getByRole('button', { name: '加入上下文' }).click()
     await expect(page.getByText(/已加入|已在/).first()).toBeVisible()
+    expect(await page.evaluate(() => window.getSelection()?.toString())).toBe('')
 
     await page.goto('/markdown')
     const item = page.locator('li').filter({ hasText: '阅读生词' }).first()

@@ -5,7 +5,7 @@ import type { Chunk } from '@/core/practice'
 import { SentencePracticeSession, parseSourceText, splitIntoChunks, splitSentences } from '@/core/practice'
 import useKeySounds from '@/hooks/useKeySounds'
 import { mistakeBookTargetAtom, pendingTextPracticeAtom, pronunciationConfigAtom, readingConfigAtom } from '@/store'
-import { timeStamp2String } from '@/utils'
+import { clearTextSelection, timeStamp2String } from '@/utils'
 import type { ITextDocument } from '@/utils/db/text-document'
 import { createTextDocument, deleteTextDocument, useTextDocuments } from '@/utils/db/text-document'
 import { captureMistake, getOrCreateWordListByName, useWordLists } from '@/utils/db/word-list'
@@ -195,6 +195,7 @@ export default function TextPracticePanel() {
       })
       const listName = wordLists.find((list) => list.id === targetListId)?.name ?? '错题本'
       setNotice(`已记入「${listName}」（第 ${result.count} 次）`)
+      clearTextSelection()
     } catch (error) {
       console.error(error)
       setNotice('记入失败')
@@ -249,6 +250,7 @@ export default function TextPracticePanel() {
       })
       const listName = wordLists.find((list) => list.id === targetListId)?.name ?? '错题本'
       setNotice(`已记入「${listName}」（第 ${result.count} 次）`)
+      clearTextSelection()
     } catch (error) {
       console.error(error)
       setNotice('记入失败')

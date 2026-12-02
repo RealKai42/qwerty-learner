@@ -371,6 +371,7 @@ test.describe('长文本练习', () => {
     })
 
     await expect(page.getByText('已记入「错题本」（第 1 次）')).toBeVisible()
+    expect(await page.evaluate(() => window.getSelection()?.toString())).toBe('')
 
     await page.getByRole('button', { name: '换一篇' }).click()
     await page.getByRole('button', { name: '总览' }).click()
