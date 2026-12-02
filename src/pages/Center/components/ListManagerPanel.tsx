@@ -1,6 +1,7 @@
 import { useStartWordListPractice } from '@/components/WordListCenter/hooks/useStartWordListPractice'
 import { Button } from '@/components/ui/button'
 import { toPlainText } from '@/core/practice'
+import type { CsvParseMode } from '@/utils/csv-word-list'
 import { parseCsvWordList } from '@/utils/csv-word-list'
 import type { IWordListItem } from '@/utils/db/word-list'
 import {
@@ -50,6 +51,7 @@ export default function ListManagerPanel() {
   const [csvName, setCsvName] = useState('')
   const [csvText, setCsvText] = useState('')
   const [csvError, setCsvError] = useState<string | null>(null)
+  const [csvMode, setCsvMode] = useState<CsvParseMode>('pairs')
 
   useEffect(() => {
     if (lists.length === 0) {
@@ -110,7 +112,7 @@ export default function ListManagerPanel() {
   }
 
   const handleCsvImport = async () => {
-    const entries = parseCsvWordList(csvText)
+    const entries = parseCsvWordList(csvText, csvMode)
     if (entries.length === 0) {
       setCsvError('没有解析到有效单词，请检查「单词,释义」格式')
       return
@@ -316,6 +318,17 @@ export default function ListManagerPanel() {
               placeholder="列表名称（默认 CSV 导入）"
               className="mb-2 w-full rounded-lg border border-gray-200 px-3 py-2 text-sm outline-none focus:border-indigo-400 dark:border-gray-600 dark:bg-gray-700"
             />
+
+            <div className="mb-2 flex flex-wrap items-center gap-4 text-xs text-gray-500 dark:text-gray-400">
+              <label className="flex items-center gap-1">
+                <input type="radio" checked={csvMode === 'pairs'} onChange={() => setCsvMode('pairs')} />
+                单词,释义[,音标]
+              </label>
+              <label className="flex items-center gap-1">
+                <input type="radio" checked={csvMode === 'words'} onChange={() => setCsvMode('words')} />
+                纯单词（每行一个，或逗号分隔的多个词）
+              </label>
+            </div>
 
             <label className="mb-2 flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
               选择 .csv / .txt 文件

@@ -26,4 +26,13 @@ test.describe('parseCsvWordList', () => {
   test('去重与空行', () => {
     expect(parseCsvWordList('a,1\n\nA,2\nb,3')).toHaveLength(2)
   })
+  test('纯单词模式：逗号分隔的多个词', () => {
+    const entries = parseCsvWordList('abandon,apple\nbanana', 'words')
+    expect(entries.map((entry) => entry.name)).toEqual(['abandon', 'apple', 'banana'])
+    expect(entries[0].trans).toEqual([])
+  })
+
+  test('纯单词模式去重', () => {
+    expect(parseCsvWordList('apple,Apple\nbanana', 'words')).toHaveLength(2)
+  })
 })

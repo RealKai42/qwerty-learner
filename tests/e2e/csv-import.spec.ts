@@ -26,4 +26,18 @@ test.describe('CSV 导入', () => {
     await page.keyboard.type('abandon')
     await expect(page.getByText('apple', { exact: true })).toBeVisible()
   })
+  test('纯单词 CSV：逗号分隔的多个词', async ({ page }) => {
+    await page.goto('/center')
+    await page.getByRole('button', { name: '列表管理' }).click()
+    await page.getByRole('button', { name: '导入 CSV' }).click()
+
+    await page.getByPlaceholder('列表名称（默认 CSV 导入）').fill('纯单词测试')
+    await page.getByRole('radio', { name: /纯单词/ }).check()
+    await page.locator('textarea').fill('abandon,apple\nbanana')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    await expect(page.getByRole('button', { name: /纯单词测试/ }).first()).toBeVisible()
+    await expect(page.getByText('3 条')).toBeVisible()
+    await expect(page.getByText('banana', { exact: true })).toBeVisible()
+  })
 })

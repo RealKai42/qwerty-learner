@@ -60,7 +60,9 @@ function splitTranslations(value: string): string[] {
  * - 首个非空行如果是表头（word/单词/...）会跳过；
  * - 单词大小写不敏感去重。
  */
-export function parseCsvWordList(input: string): CsvWordEntry[] {
+export type CsvParseMode = 'pairs' | 'words'
+
+export function parseCsvWordList(input: string, mode: CsvParseMode = 'pairs'): CsvWordEntry[] {
   const lines = input.replace(/\r\n?/g, '\n').split('\n')
   const entries: CsvWordEntry[] = []
   const seen = new Set<string>()
@@ -70,6 +72,19 @@ export function parseCsvWordList(input: string): CsvWordEntry[] {
     if (!line.trim()) continue
 
     const fields = splitCsvLine(line).map((field) => field.trim())
+
+    // 纯单词模式：每行一个词，或逗号分隔的多个单词，所有字段都是单词
+    if (mode === 'words') {
+      for (const field of fields) {
+        if (!field) continue
+        const key = field.toLowerCase()
+        if (seen.has(key)) continue
+        seen.add(key)
+        entries.push({ name: field, trans: [], usphone: '', ukphone: '' })
+      }
+      continue
+    }
+
     const [rawWord = '', rawTrans = '', rawUsphone = '', rawUkphone = ''] = fields
     if (!rawWord) continue
 
