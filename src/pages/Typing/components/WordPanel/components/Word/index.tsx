@@ -10,6 +10,7 @@ import Tooltip from '@/components/Tooltip'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { EXPLICIT_SPACE } from '@/constants'
+import { applyCleanCompletion, applyError, normalizeWordStats } from '@/core/practice/level'
 import { useDictLookup } from '@/hooks/useDictLookup'
 import useKeySounds from '@/hooks/useKeySounds'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
@@ -22,6 +23,7 @@ import {
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
   isWordListCenterOpenAtom,
+  listPracticeAtom,
   markdownPracticeAtom,
   mdMistakeNoticeAtom,
   mdMistakeTargetListAtom,
@@ -31,9 +33,9 @@ import {
   wordDictationConfigAtom,
   wrongWordsPracticeConfigAtom,
 } from '@/store'
-import type { Word } from '@/typings'
-import { CTRL, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
-import { useSaveWordRecord } from '@/utils/db'
+import type { MarkdownWordMeta, Word } from '@/typings'
+import { CTRL, getUTCUnixTimestamp, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
+import { db, useSaveWordRecord } from '@/utils/db'
 import { captureMistakeContent, getOrCreateWordListByName, removeWordFromWordList } from '@/utils/db/word-list'
 import { buildSinglePracticeWordSource } from '@/utils/markdown/parser'
 import { useAtomValue, useSetAtom } from 'jotai'
@@ -64,6 +66,7 @@ export default function WordComponent({
   const markdownPractice = useAtomValue(markdownPracticeAtom)
   const mdMistakeTargetListId = useAtomValue(mdMistakeTargetListAtom)
   const mdVerify = useAtomValue(mdVerifyAtom)
+  const listPractice = useAtomValue(listPracticeAtom)
   const setMdRecentMistakes = useSetAtom(mdRecentMistakesAtom)
   const setMdVerify = useSetAtom(mdVerifyAtom)
   const setMdMistakeNotice = useSetAtom(mdMistakeNoticeAtom)
@@ -420,7 +423,7 @@ export default function WordComponent({
     }
 
     // MD 错题：写入列表（单元上下文，只高亮该词），不写 wordRecords
-    const markdownMeta = (word as { markdown?: import('@/typings').MarkdownWordMeta }).markdown
+    const markdownMeta = (word as { markdown?: MarkdownWordMeta }).markdown
     if (isMarkdownPractice && wordState.wrongCount > 0 && markdownMeta) {
       const markdown = markdownMeta
       const wordName = word.name
@@ -439,6 +442,22 @@ export default function WordComponent({
           console.error(error)
         }
       })()
+    }
+
+    // 词单练习：按本次是否零错误更新条目的活跃等级
+    const entryId = (word as { entryId?: number }).entryId
+    if (listPractice && entryId !== undefined && !isMarkdownPractice) {
+      const now = getUTCUnixTimestamp()
+      const entryStats = (word as { entryStats?: { level: number; streak: number; correctCount: number; rusty: boolean } }).entryStats
+      const base = normalizeWordStats(entryStats)
+      const next = wordState.wrongCount === 0 ? applyCleanCompletion(base, now) : applyError(base, now)
+      void db.wordListItems.update(entryId, {
+        level: next.level,
+        streak: next.streak,
+        correctCount: next.correctCount,
+        rusty: next.rusty,
+        lastPracticedAt: now,
+      })
     }
 
     onFinish()

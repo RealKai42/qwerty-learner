@@ -71,6 +71,9 @@ export const wrongWordsPracticeConfigAtom = atomForConfig('wrongWordsPracticeCon
 /** 阅读模式上次选择的 Markdown 列表；0 表示使用默认「阅读生词」 */
 export const readingListIdAtom = atomWithStorage('readingListId', 0)
 
+/** 当前正在进行的词单练习（完成时给列表 practiceCount +1） */
+export const listPracticeAtom = atom<{ listId: number; practiceCount: number } | null>(null)
+
 export type MdMistakeItem = {
   word: string
   listId: number

@@ -47,6 +47,9 @@ export type WordWithIndex = Word & {
   markdown?: MarkdownWordMeta
   // 错词加练追加的副本，不计入本次统计
   retry?: boolean
+  // 词单练习：来源条目 id 与该条目的统计快照
+  entryId?: number
+  entryStats?: { level: number; streak: number; correctCount: number; rusty: boolean }
 }
 
 export type MarkdownPracticeInfo = {

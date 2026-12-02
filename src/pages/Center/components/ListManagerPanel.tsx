@@ -1,6 +1,7 @@
 import { useStartWordListPractice } from '@/components/WordListCenter/hooks/useStartWordListPractice'
 import { Button } from '@/components/ui/button'
 import { toPlainText } from '@/core/practice'
+import { applyManualLevel } from '@/core/practice/level'
 import type { CsvParseMode } from '@/utils/csv-word-list'
 import { parseCsvWordList } from '@/utils/csv-word-list'
 import type { IWordListItem } from '@/utils/db/word-list'
@@ -10,6 +11,7 @@ import {
   importCsvWordList,
   removeWordFromWordList,
   renameWordList,
+  updateWordListItemStats,
   useWordListCounts,
   useWordListItems,
   useWordLists,
@@ -91,6 +93,11 @@ export default function ListManagerPanel() {
   const handleRemoveItem = async (word: string) => {
     if (selectedList?.id === undefined) return
     await removeWordFromWordList(selectedList.id, word)
+  }
+
+  const handleSetLevel = async (item: IWordListItem, level: number) => {
+    if (item.id === undefined) return
+    await updateWordListItemStats(item.id, applyManualLevel(item, level))
   }
 
   const handleExport = (format: ListExportFormat) => {
@@ -287,9 +294,30 @@ export default function ListManagerPanel() {
                             {item.mistake.source} · {item.mistake.count} 次
                           </span>
                         )}
+                        <span className="shrink-0 rounded bg-gray-100 px-1.5 py-0.5 text-[11px] text-gray-500 dark:bg-gray-700 dark:text-gray-300">
+                          Lv {item.level ?? 0} · 连续 {item.streak ?? 0}
+                        </span>
+                        {item.rusty && (
+                          <span className="shrink-0 rounded bg-amber-50 px-1.5 py-0.5 text-[11px] text-amber-600 dark:bg-amber-900/40 dark:text-amber-300">
+                            生疏
+                          </span>
+                        )}
                       </div>
                       <p className="mt-0.5 truncate text-xs text-gray-400">{entrySubtitle(item)}</p>
                     </div>
+                    <select
+                      value={item.level ?? 0}
+                      aria-label={`设置 ${item.word} 的等级`}
+                      title="手动调整活跃等级（会清零连续次数）"
+                      onChange={(event) => void handleSetLevel(item, Number(event.target.value))}
+                      className="mt-0.5 shrink-0 rounded border border-gray-200 px-1 py-0.5 text-[11px] text-gray-500 dark:border-gray-600 dark:bg-gray-700"
+                    >
+                      {[0, 1, 2, 3, 4].map((level) => (
+                        <option key={level} value={level}>
+                          Lv{level}
+                        </option>
+                      ))}
+                    </select>
                     <button
                       type="button"
                       aria-label="移出列表"

@@ -22,15 +22,16 @@ import {
   isMarkdownPracticeAtom,
   isReviewModeAtom,
   isWordListCenterOpenAtom,
+  listPracticeAtom,
   randomConfigAtom,
   reviewModeInfoAtom,
 } from '@/store'
 import { IsDesktop, isLegal } from '@/utils'
-import { useSaveChapterRecord } from '@/utils/db'
+import { db, useSaveChapterRecord } from '@/utils/db'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useImmerReducer } from 'use-immer'
 
 const App: React.FC = () => {
@@ -145,6 +146,26 @@ const App: React.FC = () => {
     }
     return () => clearInterval(intervalId)
   }, [state.isTyping, dispatch])
+
+  const listPractice = useAtomValue(listPracticeAtom)
+  const setListPractice = useSetAtom(listPracticeAtom)
+  const listPracticeRecordedRef = useRef(false)
+
+  useEffect(() => {
+    listPracticeRecordedRef.current = false
+  }, [listPractice])
+
+  useEffect(() => {
+    if (!state.isFinished || !listPractice || !isReviewMode || listPracticeRecordedRef.current) return
+    listPracticeRecordedRef.current = true
+    void (async () => {
+      const list = await db.wordLists.get(listPractice.listId)
+      if (list) {
+        await db.wordLists.update(listPractice.listId, { practiceCount: (list.practiceCount ?? 0) + 1 })
+      }
+      setListPractice(null)
+    })()
+  }, [isReviewMode, listPractice, setListPractice, state.isFinished])
 
   useConfetti(state.isFinished)
 

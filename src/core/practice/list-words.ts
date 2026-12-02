@@ -15,6 +15,13 @@ export function buildListPracticeWords(items: IWordListItem[]): WordWithIndex[] 
   items.forEach((item, itemIndex) => {
     const data: Word | undefined = item.data
 
+    const entryStats = {
+      level: item.level ?? 0,
+      streak: item.streak ?? 0,
+      correctCount: item.correctCount ?? 0,
+      rusty: item.rusty ?? false,
+    }
+
     if (isPureWordContent(item.content)) {
       words.push({
         name: item.word,
@@ -23,6 +30,8 @@ export function buildListPracticeWords(items: IWordListItem[]): WordWithIndex[] 
         ukphone: data?.ukphone ?? '',
         ...(data?.notation ? { notation: data.notation } : {}),
         index: words.length,
+        entryId: item.id,
+        entryStats,
       })
       return
     }
@@ -36,6 +45,8 @@ export function buildListPracticeWords(items: IWordListItem[]): WordWithIndex[] 
         usphone: '',
         ukphone: '',
         index: words.length,
+        entryId: item.id,
+        entryStats,
         markdown: {
           unitIndex: itemIndex,
           boldIndex,

@@ -23,6 +23,8 @@ export interface IWordList {
   name: string
   createTime: number
   updateTime: number
+  /** 已完成的列表练习次数（用于活跃等级的周期出现） */
+  practiceCount?: number
 }
 
 export interface IWordListItem {
@@ -40,6 +42,15 @@ export interface IWordListItem {
   /** 文本条目的错误上下文 */
   mistake?: IMistakeMeta
   createTime: number
+  /** 活跃等级 0..4（列表练习统计） */
+  level?: number
+  /** 连续零错误完成次数 */
+  streak?: number
+  /** 零错误完成总次数 */
+  correctCount?: number
+  /** 生疏标记：有错误未被撤销 */
+  rusty?: boolean
+  lastPracticedAt?: number
 }
 
 function snapshotWord(word: Word): Word {
@@ -137,6 +148,13 @@ export async function addWordsToWordList(listId: number, entries: Array<{ word: 
   })
 
   return addedCount
+}
+
+export async function updateWordListItemStats(
+  itemId: number,
+  stats: { level?: number; streak?: number; correctCount?: number; rusty?: boolean; lastPracticedAt?: number },
+): Promise<void> {
+  await db.wordListItems.update(itemId, stats)
 }
 
 export async function removeWordFromWordList(listId: number, wordName: string): Promise<void> {
