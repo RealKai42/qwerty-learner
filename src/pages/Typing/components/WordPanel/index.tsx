@@ -175,7 +175,7 @@ export default function WordPanel() {
                 <MarkdownUnit word={currentWord} onFinish={onFinish} wordComponentKey={wordComponentKey} />
               ) : (
                 <>
-                  <WordComponent word={currentWord} onFinish={onFinish} key={wordComponentKey} />
+                  <WordComponent word={currentWord} onFinish={onFinish} key={`${state.chapterData.index}-${wordComponentKey}`} />
                   {phoneticConfig.isOpen && <Phonetic word={currentWord} />}
                   <Translation
                     trans={currentWord.trans.join('；')}

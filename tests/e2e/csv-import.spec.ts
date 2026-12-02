@@ -40,4 +40,38 @@ test.describe('CSV 导入', () => {
     await expect(page.getByText('3 条')).toBeVisible()
     await expect(page.getByText('banana', { exact: true })).toBeVisible()
   })
+  test('手动添加单词到当前列表', async ({ page }) => {
+    await page.goto('/center')
+    await page.getByRole('button', { name: '列表管理' }).click()
+
+    await page.getByRole('button', { name: '导入 CSV' }).click()
+    await page.getByPlaceholder('列表名称（默认 CSV 导入）').fill('手动添加测试')
+    await page.locator('textarea').fill('apple,苹果')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    await page.getByPlaceholder('手动添加：单词 或 单词,释义').fill('banana,香蕉')
+    await page.getByRole('button', { name: '添加单词' }).click()
+
+    await expect(page.getByText('2 条')).toBeVisible()
+    await expect(page.getByText('banana', { exact: true })).toBeVisible()
+    await expect(page.getByText('香蕉')).toBeVisible()
+  })
+
+  test('CSV 追加到当前列表', async ({ page }) => {
+    await page.goto('/center')
+    await page.getByRole('button', { name: '列表管理' }).click()
+
+    await page.getByRole('button', { name: '导入 CSV' }).click()
+    await page.getByPlaceholder('列表名称（默认 CSV 导入）').fill('追加测试')
+    await page.locator('textarea').fill('apple,苹果')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    await page.getByRole('button', { name: '导入 CSV' }).click()
+    await page.getByRole('checkbox', { name: /追加到当前列表/ }).check()
+    await page.locator('textarea').fill('banana,香蕉')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    await expect(page.getByText('2 条')).toBeVisible()
+    await expect(page.getByText('banana', { exact: true })).toBeVisible()
+  })
 })

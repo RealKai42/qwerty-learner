@@ -6,6 +6,7 @@ import ResultScreen from './components/ResultScreen'
 import Speed from './components/Speed'
 import StartButton from './components/StartButton'
 import Switcher from './components/Switcher'
+import TypingUndoPanel from './components/TypingUndoPanel'
 import WordList from './components/WordList'
 import WordPanel from './components/WordPanel'
 import WrongWordsPractice from './components/WrongWordsPractice'
@@ -209,6 +210,7 @@ const App: React.FC = () => {
           </div>
         </div>
         <MdMistakePanel />
+        <TypingUndoPanel />
       </Layout>
       <WordList />
     </TypingContext.Provider>

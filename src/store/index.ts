@@ -77,6 +77,16 @@ export const listPracticeAtom = atom<{ listId: number; practiceCount: number } |
 /** 阅读模式 →「开始长文本练习」的待处理文章 */
 export const pendingTextPracticeAtom = atom<{ title: string; text: string } | null>(null)
 
+export type TypingMistakeItem = { word: string; recordId: number; index: number; time: number }
+export type TypingVerifyState = { word: string; recordId: number; index: number; previousIndex: number }
+
+/** typing 模式最近写过的错题记录（本次练习，最多 5 条） */
+export const typingRecentMistakesAtom = atom<TypingMistakeItem[]>([])
+/** typing 模式正在验证撤销的错题 */
+export const typingVerifyAtom = atom<TypingVerifyState | null>(null)
+/** typing 撤销结果提示 */
+export const typingUndoNoticeAtom = atom('')
+
 export type MdMistakeItem = {
   word: string
   listId: number

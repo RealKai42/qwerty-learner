@@ -165,6 +165,8 @@ export function useSaveWordRecord() {
         dbID > 0 && dispatch({ type: TypingStateActionType.ADD_WORD_RECORD_ID, payload: dbID })
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
       }
+
+      return dbID
     },
     [currentChapter, dictID, dispatch, isMarkdownPractice, isRevision],
   )

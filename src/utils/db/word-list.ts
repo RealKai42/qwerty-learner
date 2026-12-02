@@ -310,3 +310,47 @@ export async function importCsvWordList(listName: string, entries: CsvWordListEn
 
   return listId
 }
+/** 手动添加一个单词到列表；已存在时返回 false */
+export async function addWordNameToWordList(listId: number, wordName: string, trans: string[] = []): Promise<boolean> {
+  const name = wordName.trim()
+  if (!name) return false
+
+  const duplicated = await db.wordListItems.where('[listId+word]').equals([listId, name]).count()
+  if (duplicated > 0) return false
+
+  const now = getUTCUnixTimestamp()
+  await db.wordListItems.add({
+    listId,
+    word: name,
+    content: `**${name}**`,
+    kind: 'word',
+    data: { name, trans, usphone: '', ukphone: '' },
+    dict: '',
+    createTime: now,
+  })
+  await db.wordLists.update(listId, { updateTime: now })
+  return true
+}
+
+/** 把 CSV 条目追加到已有列表（跳过已存在的单词），返回新增数量 */
+export async function appendCsvWordList(listId: number, entries: CsvWordListEntry[]): Promise<number> {
+  const existing = await db.wordListItems.where('listId').equals(listId).toArray()
+  const seen = new Set(existing.map((item) => item.word.toLowerCase()))
+  const fresh = entries.filter((entry) => !seen.has(entry.name.toLowerCase()))
+  if (fresh.length === 0) return 0
+
+  const now = getUTCUnixTimestamp()
+  await db.wordListItems.bulkAdd(
+    fresh.map((entry) => ({
+      listId,
+      word: entry.name,
+      content: `**${entry.name}**`,
+      kind: 'word' as const,
+      data: { name: entry.name, trans: entry.trans, usphone: entry.usphone, ukphone: entry.ukphone },
+      dict: '',
+      createTime: now,
+    })),
+  )
+  await db.wordLists.update(listId, { updateTime: now })
+  return fresh.length
+}

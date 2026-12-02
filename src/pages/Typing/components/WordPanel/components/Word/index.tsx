@@ -31,6 +31,9 @@ import {
   mdRecentMistakesAtom,
   mdVerifyAtom,
   pronunciationIsOpenAtom,
+  typingRecentMistakesAtom,
+  typingUndoNoticeAtom,
+  typingVerifyAtom,
   wordDictationConfigAtom,
   wrongWordsPracticeConfigAtom,
 } from '@/store'
@@ -68,10 +71,14 @@ export default function WordComponent({
   const markdownPractice = useAtomValue(markdownPracticeAtom)
   const mdMistakeTargetListId = useAtomValue(mdMistakeTargetListAtom)
   const mdVerify = useAtomValue(mdVerifyAtom)
+  const typingVerify = useAtomValue(typingVerifyAtom)
   const listPractice = useAtomValue(listPracticeAtom)
   const setMdRecentMistakes = useSetAtom(mdRecentMistakesAtom)
   const setMdVerify = useSetAtom(mdVerifyAtom)
   const setMdMistakeNotice = useSetAtom(mdMistakeNoticeAtom)
+  const setTypingRecentMistakes = useSetAtom(typingRecentMistakesAtom)
+  const setTypingVerify = useSetAtom(typingVerifyAtom)
+  const setTypingUndoNotice = useSetAtom(typingUndoNoticeAtom)
   const wrongWordsPracticeConfig = useAtomValue(wrongWordsPracticeConfigAtom)
   const dictLookup = useDictLookup()
   const { speakChunks } = useChunkedSpeech()
@@ -423,14 +430,40 @@ export default function WordComponent({
       return
     }
 
+    // typing 撤销错题：答对 → 删除该条 wordRecord；答错 → 保留
+    if (!isMarkdownPractice && typingVerify && typingVerify.index === state.chapterData.index) {
+      const clean = wordState.wrongCount === 0
+      const verify = typingVerify
+      void (async () => {
+        if (clean) {
+          await db.wordRecords.delete(verify.recordId)
+          setTypingRecentMistakes((old) => old.filter((item) => item.recordId !== verify.recordId))
+          setTypingUndoNotice(`已撤销「${verify.word}」`)
+        } else {
+          setTypingUndoNotice('验证未通过，未撤销')
+        }
+        setTypingVerify(null)
+        dispatch({ type: TypingStateActionType.GO_TO_WORD, payload: { index: verify.previousIndex } })
+        dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
+      })()
+      return
+    }
+
     const pending = pendingRecordRef.current
     if (!pending.saved) {
       pending.saved = true
-      saveWordRecord({
-        word: word.name,
-        wrongCount: wordState.wrongCount,
+      const wordIndex = state.chapterData.index
+      const wordName = word.name
+      const wrongCount = wordState.wrongCount
+      void saveWordRecord({
+        word: wordName,
+        wrongCount,
         letterTimeArray: wordState.letterTimeArray,
         letterMistake: wordState.letterMistake,
+      }).then((recordId) => {
+        if (recordId && recordId > 0 && wrongCount > 0) {
+          setTypingRecentMistakes((old) => [{ word: wordName, recordId, index: wordIndex, time: Date.now() }, ...old].slice(0, 5))
+        }
       })
     }
 

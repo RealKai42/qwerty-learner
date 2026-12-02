@@ -6,6 +6,8 @@ import type { CsvParseMode } from '@/utils/csv-word-list'
 import { parseCsvWordList } from '@/utils/csv-word-list'
 import type { IWordListItem } from '@/utils/db/word-list'
 import {
+  addWordNameToWordList,
+  appendCsvWordList,
   createWordList,
   deleteWordList,
   importCsvWordList,
@@ -54,6 +56,10 @@ export default function ListManagerPanel() {
   const [csvText, setCsvText] = useState('')
   const [csvError, setCsvError] = useState<string | null>(null)
   const [csvMode, setCsvMode] = useState<CsvParseMode>('pairs')
+  const [csvAppend, setCsvAppend] = useState(false)
+
+  const [manualWord, setManualWord] = useState('')
+  const [manualNotice, setManualNotice] = useState('')
 
   useEffect(() => {
     if (lists.length === 0) {
@@ -100,6 +106,25 @@ export default function ListManagerPanel() {
     await updateWordListItemStats(item.id, applyManualLevel(item, level))
   }
 
+  const handleManualAdd = async () => {
+    if (selectedList?.id === undefined) return
+    const raw = manualWord.trim()
+    if (!raw) return
+
+    const [rawName, rawTrans = ''] = raw.split(',')
+    const name = rawName.trim()
+    if (!name) return
+    const trans = rawTrans
+      .split(/[;；]/)
+      .map((item) => item.trim())
+      .filter((item) => item.length > 0)
+
+    const added = await addWordNameToWordList(selectedList.id, name, trans)
+    setManualNotice(added ? `已添加「${name}」` : `「${name}」已存在`)
+    if (added) setManualWord('')
+    window.setTimeout(() => setManualNotice(''), 2500)
+  }
+
   const handleExport = (format: ListExportFormat) => {
     if (!selectedList) return
     const file = buildListExport(format, selectedList.name, items)
@@ -122,6 +147,20 @@ export default function ListManagerPanel() {
     const entries = parseCsvWordList(csvText, csvMode)
     if (entries.length === 0) {
       setCsvError('没有解析到有效单词，请检查「单词,释义」格式')
+      return
+    }
+
+    if (csvAppend) {
+      if (selectedList?.id === undefined) {
+        setCsvError('请先在左侧选择一个列表')
+        return
+      }
+      await appendCsvWordList(selectedList.id, entries)
+      setCsvOpen(false)
+      setCsvText('')
+      setCsvName('')
+      setCsvError(null)
+      setSelectedId(selectedList.id)
       return
     }
 
@@ -272,6 +311,29 @@ export default function ListManagerPanel() {
               </div>
             </div>
 
+            <form
+              className="flex items-center gap-2 border-b border-gray-100 px-5 py-2 dark:border-gray-700"
+              onSubmit={(event) => {
+                event.preventDefault()
+                void handleManualAdd()
+              }}
+            >
+              <input
+                value={manualWord}
+                onChange={(event) => setManualWord(event.target.value)}
+                placeholder="手动添加：单词 或 单词,释义"
+                className="h-8 min-w-0 flex-1 rounded-lg border border-gray-200 bg-white px-2 text-xs outline-none focus:border-indigo-400 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-100"
+              />
+              <button
+                type="submit"
+                aria-label="添加单词"
+                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-indigo-400 text-white hover:opacity-90"
+              >
+                <Plus className="h-3.5 w-3.5" />
+              </button>
+            </form>
+            {manualNotice && <p className="px-5 pt-1 text-[11px] text-indigo-500">{manualNotice}</p>}
+
             <div className="customized-scrollbar min-h-0 flex-1 overflow-y-auto px-3 py-2">
               {items.length === 0 ? (
                 <div className="flex h-full flex-col items-center justify-center gap-1 py-16 text-sm text-gray-400">
@@ -357,6 +419,11 @@ export default function ListManagerPanel() {
                 纯单词（每行一个，或逗号分隔的多个词）
               </label>
             </div>
+
+            <label className="mb-2 flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+              <input type="checkbox" checked={csvAppend} onChange={(event) => setCsvAppend(event.target.checked)} />
+              追加到当前列表{selectedList ? `（${selectedList.name}）` : '（先在左侧选择列表）'}
+            </label>
 
             <label className="mb-2 flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
               选择 .csv / .txt 文件
