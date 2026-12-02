@@ -4,14 +4,14 @@ import { Button } from '@/components/ui/button'
 import type { Chunk } from '@/core/practice'
 import { SentencePracticeSession, parseSourceText, splitIntoChunks, splitSentences } from '@/core/practice'
 import useKeySounds from '@/hooks/useKeySounds'
-import { mistakeBookTargetAtom, pronunciationConfigAtom, readingConfigAtom } from '@/store'
+import { mistakeBookTargetAtom, pendingTextPracticeAtom, pronunciationConfigAtom, readingConfigAtom } from '@/store'
 import { timeStamp2String } from '@/utils'
 import type { ITextDocument } from '@/utils/db/text-document'
 import { createTextDocument, deleteTextDocument, useTextDocuments } from '@/utils/db/text-document'
 import { captureMistake, getOrCreateWordListByName, useWordLists } from '@/utils/db/word-list'
 import { openDictLookup } from '@/utils/dict-lookup'
 import classNames from 'classnames'
-import { useAtom, useAtomValue } from 'jotai'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { Play, RotateCcw, Trash2 } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
 
@@ -94,6 +94,30 @@ export default function TextPracticePanel() {
     },
     [cancelSpeech],
   )
+
+  // 从阅读模式跳转过来：创建文本并直接开始练习
+  const pendingTextPractice = useAtomValue(pendingTextPracticeAtom)
+  const setPendingTextPractice = useSetAtom(pendingTextPracticeAtom)
+  const pendingStartRef = useRef(false)
+
+  useEffect(() => {
+    if (!pendingTextPractice || pendingStartRef.current) return
+    pendingStartRef.current = true
+
+    const { title: pendingTitle, text: pendingText } = pendingTextPractice
+    setPendingTextPractice(null)
+
+    void (async () => {
+      const source = pendingText.trim()
+      const sentences = splitSentences(source)
+      if (sentences.length === 0) {
+        setNotice('没有可练习的句子')
+        return
+      }
+      const id = await createTextDocument({ title: pendingTitle, text: source, sentenceCount: sentences.length })
+      begin({ id, title: pendingTitle, text: source })
+    })()
+  }, [begin, pendingTextPractice, setNotice, setPendingTextPractice])
 
   const handleStart = useCallback(async () => {
     const parsed = parseSourceText(text)

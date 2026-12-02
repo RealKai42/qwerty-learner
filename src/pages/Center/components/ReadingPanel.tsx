@@ -1,5 +1,5 @@
 import { buildReadingContext, findTextMatches, locateWord, splitParagraphs } from '@/core/reading'
-import { readingListIdAtom } from '@/store'
+import { pendingTextPracticeAtom, readingListIdAtom } from '@/store'
 import { timeStamp2String } from '@/utils'
 import { useMarkdownLists } from '@/utils/db/markdown-list'
 import {
@@ -13,7 +13,7 @@ import {
 import { openDictLookup } from '@/utils/dict-lookup'
 import { DEFAULT_READING_LIST_NAME, captureKeyOf, captureReadingWord, useCapturedWordKeys } from '@/utils/reading/capture'
 import classNames from 'classnames'
-import { useAtom } from 'jotai'
+import { useAtom, useSetAtom } from 'jotai'
 import { ChevronDown, ChevronUp, Plus, Search, Trash2, X } from 'lucide-react'
 import type { MouseEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -77,7 +77,7 @@ function formatTime(timestamp: number): string {
  * 阅读模式：导入文章 → 阅读 → 点词把「单词 + 上下文」写进 Markdown 列表。
  * 契约见 docs/v2/phase3-reading-contract.zh-CN.md。
  */
-export default function ReadingPanel() {
+export default function ReadingPanel({ onStartTextPractice }: { onStartTextPractice?: () => void }) {
   const documents = useReadingDocuments()
   const [selectedId, setSelectedId] = useState<number | undefined>(undefined)
   const document = useReadingDocument(selectedId)
@@ -86,6 +86,7 @@ export default function ReadingPanel() {
   const capturedKeys = useCapturedWordKeys(document?.id)
   const markdownLists = useMarkdownLists()
   const [selectedListId, setSelectedListId] = useAtom(readingListIdAtom)
+  const setPendingTextPractice = useSetAtom(pendingTextPracticeAtom)
 
   const [pending, setPending] = useState<PendingWord | null>(null)
   const [status, setStatus] = useState<string | null>(null)
@@ -357,6 +358,14 @@ export default function ReadingPanel() {
     )
   }
 
+  const handleStartTextPractice = () => {
+    if (!document) return
+    const text = document.text.trim()
+    if (!text) return
+    setPendingTextPractice({ title: document.title, text })
+    onStartTextPractice?.()
+  }
+
   const hasDocuments = documents.length > 0
 
   return (
@@ -442,6 +451,15 @@ export default function ReadingPanel() {
                       {document.title}
                     </h2>
                   )}
+                  <button
+                    type="button"
+                    aria-label="开始长文本练习"
+                    title="用这篇文章开始长文本练习"
+                    onClick={handleStartTextPractice}
+                    className="shrink-0 rounded-lg border border-gray-200 px-2 py-1 text-xs text-gray-500 hover:border-indigo-300 hover:text-indigo-500 dark:border-gray-600 dark:text-gray-400"
+                  >
+                    开始长文本练习
+                  </button>
                   <button
                     type="button"
                     aria-label="搜索全文"

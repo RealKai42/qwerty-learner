@@ -13,6 +13,7 @@ import { EXPLICIT_SPACE } from '@/constants'
 import { applyCleanCompletion, applyError, normalizeWordStats } from '@/core/practice/level'
 import { useDictLookup } from '@/hooks/useDictLookup'
 import useKeySounds from '@/hooks/useKeySounds'
+import useChunkedSpeech from '@/pages/Center/hooks/useChunkedSpeech'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import {
@@ -62,6 +63,7 @@ export default function WordComponent({
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+
   const isMarkdownPractice = useAtomValue(isMarkdownPracticeAtom)
   const markdownPractice = useAtomValue(markdownPracticeAtom)
   const mdMistakeTargetListId = useAtomValue(mdMistakeTargetListAtom)
@@ -72,6 +74,7 @@ export default function WordComponent({
   const setMdMistakeNotice = useSetAtom(mdMistakeNoticeAtom)
   const wrongWordsPracticeConfig = useAtomValue(wrongWordsPracticeConfigAtom)
   const dictLookup = useDictLookup()
+  const { speakChunks } = useChunkedSpeech()
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
@@ -82,6 +85,15 @@ export default function WordComponent({
   const [isHoveringWord, setIsHoveringWord] = useState(false)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
+
+  // MD 单词发音结束后，把所在的句子也读一遍（帮助记忆语境）
+  const handleWordAudioEnd = useCallback(() => {
+    const markdown = (word as { markdown?: MarkdownWordMeta }).markdown
+    if (!markdown) return
+    const sentence = markdown.unitSource.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim()
+    if (!sentence) return
+    speakChunks([sentence], { lang: currentLanguage === 'en' ? 'en-US' : 'en-US', rate: 1 })
+  }, [currentLanguage, speakChunks, word])
   const currentChapter = useAtomValue(currentChapterAtom)
   const isWordListCenterOpen = useAtomValue(isWordListCenterOpenAtom)
 
@@ -501,7 +513,13 @@ export default function WordComponent({
               onClick={(event) => event.stopPropagation()}
               onMouseDown={(event) => event.stopPropagation()}
             >
-              <WordPronunciationIcon word={word} lang={currentLanguage} ref={wordPronunciationIconRef} className="h-3.5 w-3.5" />
+              <WordPronunciationIcon
+                word={word}
+                lang={currentLanguage}
+                ref={wordPronunciationIconRef}
+                className="h-3.5 w-3.5"
+                onEnd={handleWordAudioEnd}
+              />
             </span>
           )}
         </span>

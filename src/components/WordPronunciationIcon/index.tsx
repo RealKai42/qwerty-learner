@@ -6,8 +6,8 @@ import React from 'react'
 
 export const WordPronunciationIcon = React.forwardRef<
   WordPronunciationIconRef,
-  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean }
->(({ word, lang, className, iconClassName, autoPlay = false }, ref) => {
+  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean; onEnd?: () => void }
+>(({ word, lang, className, iconClassName, autoPlay = false, onEnd }, ref) => {
   const currentWord = () => {
     if (lang === 'hapin') {
       if (/[\u0400-\u04FF]/.test(word.notation || '')) {
@@ -21,7 +21,7 @@ export const WordPronunciationIcon = React.forwardRef<
       return word.name
     }
   }
-  const { play, stop, isPlaying } = usePronunciationSound(currentWord())
+  const { play, stop, isPlaying } = usePronunciationSound(currentWord(), undefined, onEnd)
 
   const playSound = useCallback(() => {
     stop()

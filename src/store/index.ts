@@ -74,6 +74,9 @@ export const readingListIdAtom = atomWithStorage('readingListId', 0)
 /** 当前正在进行的词单练习（完成时给列表 practiceCount +1） */
 export const listPracticeAtom = atom<{ listId: number; practiceCount: number } | null>(null)
 
+/** 阅读模式 →「开始长文本练习」的待处理文章 */
+export const pendingTextPracticeAtom = atom<{ title: string; text: string } | null>(null)
+
 export type MdMistakeItem = {
   word: string
   listId: number

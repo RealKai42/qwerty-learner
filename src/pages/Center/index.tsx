@@ -73,7 +73,7 @@ export default function CenterPage() {
               {tab === 'text' && <TextPracticePanel />}
               {tab === 'lists' && <ListManagerPanel />}
               {tab === 'prompts' && <PromptLibraryPanel />}
-              {tab === 'reading' && <ReadingPanel />}
+              {tab === 'reading' && <ReadingPanel onStartTextPractice={() => setTab('text')} />}
             </section>
           </div>
         </div>
