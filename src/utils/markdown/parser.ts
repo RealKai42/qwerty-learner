@@ -198,3 +198,28 @@ export function flattenPracticeWords(units: ParsedMarkdownUnit[]): MarkdownPract
 
   return words
 }
+
+/**
+ * 把单元里除 targetIndex 外的练习词去标记，只保留目标词的 **...**。
+ * 代码块、行内代码原样保留（复用 extractPracticeWords 的解析结果）。
+ */
+export function buildSinglePracticeWordSource(source: string, targetIndex: number): string | null {
+  const { words, renderSource } = extractPracticeWords(source)
+  if (targetIndex < 0 || targetIndex >= words.length) return null
+
+  const regex = createPlaceholderRegExp()
+  let result = ''
+  let lastIndex = 0
+  let match: RegExpExecArray | null = regex.exec(renderSource)
+
+  while (match) {
+    const index = Number(match[1])
+    result += renderSource.slice(lastIndex, match.index)
+    result += index === targetIndex ? `**${words[index]}**` : words[index]
+    lastIndex = match.index + match[0].length
+    match = regex.exec(renderSource)
+  }
+
+  result += renderSource.slice(lastIndex)
+  return result
+}

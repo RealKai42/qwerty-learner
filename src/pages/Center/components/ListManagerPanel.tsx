@@ -1,10 +1,12 @@
 import { useStartWordListPractice } from '@/components/WordListCenter/hooks/useStartWordListPractice'
 import { Button } from '@/components/ui/button'
 import { toPlainText } from '@/core/practice'
+import { parseCsvWordList } from '@/utils/csv-word-list'
 import type { IWordListItem } from '@/utils/db/word-list'
 import {
   createWordList,
   deleteWordList,
+  importCsvWordList,
   removeWordFromWordList,
   renameWordList,
   useWordListCounts,
@@ -16,7 +18,8 @@ import { buildListExport } from '@/utils/export/list-export'
 import { Popover } from '@headlessui/react'
 import classNames from 'classnames'
 import { saveAs } from 'file-saver'
-import { Download, Pencil, Play, Plus, Trash2 } from 'lucide-react'
+import { Download, Pencil, Play, Plus, Trash2, Upload } from 'lucide-react'
+import type { ChangeEvent } from 'react'
 import { useEffect, useState } from 'react'
 
 /** 条目的副标题：文本条目显示句子，单词条目显示释义 */
@@ -42,6 +45,11 @@ export default function ListManagerPanel() {
   const [draftName, setDraftName] = useState('')
   const [isRenaming, setIsRenaming] = useState(false)
   const [renameDraft, setRenameDraft] = useState('')
+
+  const [csvOpen, setCsvOpen] = useState(false)
+  const [csvName, setCsvName] = useState('')
+  const [csvText, setCsvText] = useState('')
+  const [csvError, setCsvError] = useState<string | null>(null)
 
   useEffect(() => {
     if (lists.length === 0) {
@@ -87,6 +95,33 @@ export default function ListManagerPanel() {
     if (!selectedList) return
     const file = buildListExport(format, selectedList.name, items)
     saveAs(new Blob([file.content], { type: file.mime }), file.filename)
+  }
+
+  const handleCsvFile = (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0]
+    if (!file) return
+
+    const reader = new FileReader()
+    reader.onload = () => {
+      setCsvText(String(reader.result ?? ''))
+      if (!csvName.trim()) setCsvName(file.name.replace(/\.(csv|txt)$/i, ''))
+    }
+    reader.readAsText(file)
+  }
+
+  const handleCsvImport = async () => {
+    const entries = parseCsvWordList(csvText)
+    if (entries.length === 0) {
+      setCsvError('没有解析到有效单词，请检查「单词,释义」格式')
+      return
+    }
+
+    const listId = await importCsvWordList(csvName.trim() || 'CSV 导入', entries)
+    setCsvOpen(false)
+    setCsvText('')
+    setCsvName('')
+    setCsvError(null)
+    setSelectedId(listId)
   }
 
   return (
@@ -137,6 +172,17 @@ export default function ListManagerPanel() {
             <Plus className="h-4 w-4" />
           </button>
         </form>
+
+        <div className="border-t border-gray-100 p-2 dark:border-gray-700">
+          <button
+            type="button"
+            onClick={() => setCsvOpen(true)}
+            className="flex w-full items-center justify-center gap-1 rounded-lg border border-dashed border-gray-200 px-2 py-2 text-xs text-gray-500 hover:border-indigo-300 hover:text-indigo-500 dark:border-gray-600 dark:text-gray-400"
+          >
+            <Upload className="h-3.5 w-3.5" />
+            导入 CSV
+          </button>
+        </div>
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col">
@@ -258,6 +304,52 @@ export default function ListManagerPanel() {
           </>
         )}
       </div>
+
+      {csvOpen && (
+        <div className="fixed inset-0 z-40 flex items-center justify-center bg-black/30 p-4">
+          <div className="w-full max-w-2xl rounded-2xl bg-white p-5 shadow-xl dark:bg-gray-800">
+            <h3 className="mb-3 text-base font-medium text-gray-700 dark:text-gray-100">导入 CSV 单词表</h3>
+
+            <input
+              value={csvName}
+              onChange={(event) => setCsvName(event.target.value)}
+              placeholder="列表名称（默认 CSV 导入）"
+              className="mb-2 w-full rounded-lg border border-gray-200 px-3 py-2 text-sm outline-none focus:border-indigo-400 dark:border-gray-600 dark:bg-gray-700"
+            />
+
+            <label className="mb-2 flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
+              选择 .csv / .txt 文件
+              <input type="file" accept=".csv,.txt,text/csv,text/plain" onChange={handleCsvFile} className="text-xs" />
+            </label>
+
+            <textarea
+              value={csvText}
+              onChange={(event) => setCsvText(event.target.value)}
+              rows={10}
+              placeholder={'单词,释义[,美音][,英音]\nabandon,放弃；抛弃\napple,苹果,ˈæpl,ˈæpl'}
+              className="customized-scrollbar mb-2 w-full resize-y rounded-lg border border-gray-200 px-3 py-2 font-mono text-sm outline-none focus:border-indigo-400 dark:border-gray-600 dark:bg-gray-700"
+            />
+
+            {csvError && <p className="mb-2 text-xs text-red-500">{csvError}</p>}
+
+            <div className="flex justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setCsvOpen(false)
+                  setCsvError(null)
+                }}
+                className="rounded-lg border border-gray-200 px-3 py-1.5 text-sm text-gray-500 dark:border-gray-600"
+              >
+                取消
+              </button>
+              <button type="button" onClick={() => void handleCsvImport()} className="my-btn-primary rounded-lg px-4 py-1.5 text-sm">
+                导入
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   )
 }

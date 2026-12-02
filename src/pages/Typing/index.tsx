@@ -1,5 +1,6 @@
 import Layout from '../../components/Layout'
 import { DictChapterButton } from './components/DictChapterButton'
+import MdMistakePanel from './components/MdMistakePanel'
 import PronunciationSwitcher from './components/PronunciationSwitcher'
 import ResultScreen from './components/ResultScreen'
 import Speed from './components/Speed'
@@ -186,6 +187,7 @@ const App: React.FC = () => {
             <Speed />
           </div>
         </div>
+        <MdMistakePanel />
       </Layout>
       <WordList />
     </TypingContext.Provider>

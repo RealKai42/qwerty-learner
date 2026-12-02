@@ -1,0 +1,29 @@
+import { expect, test } from '@playwright/test'
+
+test.use({ baseURL: process.env.E2E_BASE_URL ?? 'http://127.0.0.1:5173' })
+
+test.describe('CSV 导入', () => {
+  test.skip(!process.env.E2E_LOCAL, '需要本地 dev server（E2E_LOCAL=1）')
+
+  test('从 CSV 文本新建词单并练习', async ({ page }) => {
+    await page.goto('/center')
+    await page.getByRole('button', { name: '列表管理' }).click()
+    await page.getByRole('button', { name: '导入 CSV' }).click()
+
+    await page.getByPlaceholder('列表名称（默认 CSV 导入）').fill('CSV 测试')
+    await page.locator('textarea').fill('abandon,放弃；抛弃\napple,苹果')
+    await page.getByRole('button', { name: '导入', exact: true }).click()
+
+    await expect(page.getByRole('button', { name: /CSV 测试/ }).first()).toBeVisible()
+    await expect(page.getByText('abandon', { exact: true })).toBeVisible()
+    await expect(page.getByText('放弃；抛弃')).toBeVisible()
+
+    await page.getByRole('button', { name: '练习这个列表' }).click()
+    await expect(page).toHaveURL(/\/$/)
+    await page.waitForTimeout(800)
+    if (await page.getByLabel('关闭提示').count()) await page.getByLabel('关闭提示').click()
+    await page.keyboard.press('Enter')
+    await page.keyboard.type('abandon')
+    await expect(page.getByText('apple', { exact: true })).toBeVisible()
+  })
+})

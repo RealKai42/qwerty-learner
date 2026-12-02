@@ -227,3 +227,68 @@ export function useWordListIdsContaining(wordName: string | undefined): number[]
   }, [wordName])
   return listIds ?? []
 }
+
+export type MistakeContentInput = {
+  listId: number
+  word: string
+  /** 已经是「只高亮该词」的整句 Markdown */
+  content: string
+  /** 来源（Markdown 列表名） */
+  source: string
+  documentId: string
+}
+
+/** 直接写入已经生成好的内容（用于 MD 错题：单元上下文里只高亮该词） */
+export async function captureMistakeContent(input: MistakeContentInput): Promise<{ status: 'created' | 'incremented'; count: number }> {
+  const now = getUTCUnixTimestamp()
+  const existed = await db.wordListItems.where('[listId+word]').equals([input.listId, input.word]).first()
+
+  if (existed?.id !== undefined) {
+    const count = (existed.mistake?.count ?? 0) + 1
+    await db.wordListItems.update(existed.id, {
+      content: input.content,
+      mistake: { source: input.source, documentId: input.documentId, count },
+    })
+    await db.wordLists.update(input.listId, { updateTime: now })
+    return { status: 'incremented', count }
+  }
+
+  await db.wordListItems.add({
+    listId: input.listId,
+    word: input.word,
+    content: input.content,
+    kind: 'text',
+    dict: '',
+    mistake: { source: input.source, documentId: input.documentId, count: 1 },
+    createTime: now,
+  })
+  await db.wordLists.update(input.listId, { updateTime: now })
+  return { status: 'created', count: 1 }
+}
+
+export type CsvWordListEntry = {
+  name: string
+  trans: string[]
+  usphone: string
+  ukphone: string
+}
+
+/** 用 CSV 解析结果新建一个词单 */
+export async function importCsvWordList(listName: string, entries: CsvWordListEntry[]): Promise<number> {
+  const listId = await createWordList(listName)
+  const now = getUTCUnixTimestamp()
+
+  await db.wordListItems.bulkAdd(
+    entries.map((entry) => ({
+      listId,
+      word: entry.name,
+      content: `**${entry.name}**`,
+      kind: 'word' as const,
+      data: { name: entry.name, trans: entry.trans, usphone: entry.usphone, ukphone: entry.ukphone },
+      dict: '',
+      createTime: now,
+    })),
+  )
+
+  return listId
+}

@@ -18,9 +18,15 @@ import {
   currentChapterAtom,
   currentDictInfoAtom,
   isIgnoreCaseAtom,
+  isMarkdownPracticeAtom,
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
   isWordListCenterOpenAtom,
+  markdownPracticeAtom,
+  mdMistakeNoticeAtom,
+  mdMistakeTargetListAtom,
+  mdRecentMistakesAtom,
+  mdVerifyAtom,
   pronunciationIsOpenAtom,
   wordDictationConfigAtom,
   wrongWordsPracticeConfigAtom,
@@ -28,7 +34,9 @@ import {
 import type { Word } from '@/typings'
 import { CTRL, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
 import { useSaveWordRecord } from '@/utils/db'
-import { useAtomValue } from 'jotai'
+import { captureMistakeContent, getOrCreateWordListByName, removeWordFromWordList } from '@/utils/db/word-list'
+import { buildSinglePracticeWordSource } from '@/utils/markdown/parser'
+import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useImmer } from 'use-immer'
@@ -52,6 +60,13 @@ export default function WordComponent({
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const isMarkdownPractice = useAtomValue(isMarkdownPracticeAtom)
+  const markdownPractice = useAtomValue(markdownPracticeAtom)
+  const mdMistakeTargetListId = useAtomValue(mdMistakeTargetListAtom)
+  const mdVerify = useAtomValue(mdVerifyAtom)
+  const setMdRecentMistakes = useSetAtom(mdRecentMistakesAtom)
+  const setMdVerify = useSetAtom(mdVerifyAtom)
+  const setMdMistakeNotice = useSetAtom(mdMistakeNoticeAtom)
   const wrongWordsPracticeConfig = useAtomValue(wrongWordsPracticeConfigAtom)
   const dictLookup = useDictLookup()
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
@@ -371,6 +386,28 @@ export default function WordComponent({
     if (!wordState.isFinished) return
 
     dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
+
+    // 验证删除：答对 → 删条目；答错 → 保留。验证期间不写任何记录。
+    if (isMarkdownPractice && mdVerify && mdVerify.index === state.chapterData.index) {
+      const clean = wordState.wrongCount === 0
+      const verify = mdVerify
+      void (async () => {
+        if (clean) {
+          await removeWordFromWordList(verify.listId, verify.word)
+          setMdRecentMistakes((old) =>
+            old.filter((item) => !(item.listId === verify.listId && item.word === verify.word && item.index === verify.index)),
+          )
+          setMdMistakeNotice(`已删除「${verify.word}」`)
+        } else {
+          setMdMistakeNotice('验证未通过，未删除')
+        }
+        setMdVerify(null)
+        dispatch({ type: TypingStateActionType.GO_TO_WORD, payload: { index: verify.previousIndex } })
+        dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
+      })()
+      return
+    }
+
     const pending = pendingRecordRef.current
     if (!pending.saved) {
       pending.saved = true
@@ -381,6 +418,29 @@ export default function WordComponent({
         letterMistake: wordState.letterMistake,
       })
     }
+
+    // MD 错题：写入列表（单元上下文，只高亮该词），不写 wordRecords
+    const markdownMeta = (word as { markdown?: import('@/typings').MarkdownWordMeta }).markdown
+    if (isMarkdownPractice && wordState.wrongCount > 0 && markdownMeta) {
+      const markdown = markdownMeta
+      const wordName = word.name
+      const wordIndex = state.chapterData.index
+      const targetListId = mdMistakeTargetListId
+      const sourceName = markdownPractice?.name ?? 'Markdown 练习'
+      const documentId = String(markdownPractice?.listId ?? '')
+      void (async () => {
+        try {
+          const listId = targetListId > 0 ? targetListId : await getOrCreateWordListByName('错题本')
+          const content = buildSinglePracticeWordSource(markdown.unitSource, markdown.boldIndex)
+          if (!content) return
+          await captureMistakeContent({ listId, word: wordName, content, source: sourceName, documentId })
+          setMdRecentMistakes((old) => [{ word: wordName, listId, index: wordIndex, time: Date.now() }, ...old].slice(0, 5))
+        } catch (error) {
+          console.error(error)
+        }
+      })()
+    }
+
     onFinish()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wordState.isFinished])
@@ -416,6 +476,15 @@ export default function WordComponent({
           title="点击查词"
         >
           {letters}
+          {pronunciationIsOpen && (
+            <span
+              className="ml-1 inline-flex items-baseline"
+              onClick={(event) => event.stopPropagation()}
+              onMouseDown={(event) => event.stopPropagation()}
+            >
+              <WordPronunciationIcon word={word} lang={currentLanguage} ref={wordPronunciationIconRef} className="h-3.5 w-3.5" />
+            </span>
+          )}
         </span>
         <TipAlert className="fixed bottom-10 right-3" show={showTipAlert} setShow={setShowTipAlert} />
         <TipAlert

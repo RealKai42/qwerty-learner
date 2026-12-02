@@ -6,7 +6,7 @@ import type { ITextDocument } from './text-document'
 import type { IWordList, IWordListItem } from './word-list'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
-import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, isMarkdownPracticeAtom, isReviewModeAtom } from '@/store'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useAtomValue } from 'jotai'
@@ -126,6 +126,7 @@ export type WordKeyLogger = {
 
 export function useSaveWordRecord() {
   const isRevision = useAtomValue(isReviewModeAtom)
+  const isMarkdownPractice = useAtomValue(isMarkdownPracticeAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const dictID = useAtomValue(currentDictIdAtom)
 
@@ -143,6 +144,9 @@ export function useSaveWordRecord() {
       letterTimeArray: number[]
       letterMistake: LetterMistakes
     }) => {
+      // MD 练习的错题改为写入列表（见 Word 组件），不再写原版错题记录
+      if (isMarkdownPractice) return
+
       const timing = []
       for (let i = 1; i < letterTimeArray.length; i++) {
         const diff = letterTimeArray[i] - letterTimeArray[i - 1]
@@ -162,7 +166,7 @@ export function useSaveWordRecord() {
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
       }
     },
-    [currentChapter, dictID, dispatch, isRevision],
+    [currentChapter, dictID, dispatch, isMarkdownPractice, isRevision],
   )
 
   return saveWordRecord

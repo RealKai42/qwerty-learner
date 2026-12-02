@@ -71,6 +71,31 @@ export const wrongWordsPracticeConfigAtom = atomForConfig('wrongWordsPracticeCon
 /** 阅读模式上次选择的 Markdown 列表；0 表示使用默认「阅读生词」 */
 export const readingListIdAtom = atomWithStorage('readingListId', 0)
 
+export type MdMistakeItem = {
+  word: string
+  listId: number
+  /** 该 token 在本次练习队列里的 index（用于跳回验证） */
+  index: number
+  time: number
+}
+
+export type MdVerifyState = {
+  word: string
+  listId: number
+  index: number
+  /** 发起验证前的练习位置，验证结束后回到这里 */
+  previousIndex: number
+}
+
+/** MD 练习错题写入的目标列表；0 表示默认「错题本」 */
+export const mdMistakeTargetListAtom = atomWithStorage('mdMistakeTargetList', 0)
+/** 本次 MD 练习最近捕获的错题（最多 5 条，不持久化） */
+export const mdRecentMistakesAtom = atom<MdMistakeItem[]>([])
+/** 正在验证删除的错题；非空表示验证中 */
+export const mdVerifyAtom = atom<MdVerifyState | null>(null)
+/** 验证结果提示（自动清除） */
+export const mdMistakeNoticeAtom = atom('')
+
 /** 长文本朗读配置（持久化到 localStorage 的 readingConfig） */
 export type ReadingConfig = {
   /** 进入句子时是否自动开始朗读第一块 */
