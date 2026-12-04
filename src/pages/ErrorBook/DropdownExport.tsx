@@ -1,4 +1,6 @@
+import type { groupedWordRecords } from './type'
 import { idDictionaryMap } from '@/resources/dictionary'
+import type { Word } from '@/typings'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import { saveAs } from 'file-saver'
@@ -7,13 +9,15 @@ import { useState } from 'react'
 import * as XLSX from 'xlsx'
 
 type DropdownProps = {
-  renderRecords: any
+  renderRecords: groupedWordRecords[]
 }
+
+type ExportRow = { 单词: string; 释义: string; 错误次数: number; 词典: string }
 
 const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
   const [isExporting, setIsExporting] = useState(false)
 
-  const formatTimestamp = (date: any) => {
+  const formatTimestamp = (date: Date) => {
     const year = date.getFullYear()
     const month = String(date.getMonth() + 1).padStart(2, '0') // 月份从0开始
     const day = String(date.getDate()).padStart(2, '0')
@@ -30,7 +34,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
     try {
       // 获取所有需要的词典数据
       const dictUrls: string[] = []
-      renderRecords.forEach((item: any) => {
+      renderRecords.forEach((item) => {
         const dictInfo = idDictionaryMap[item.dict]
         if (dictInfo?.url && !dictUrls.includes(dictInfo.url)) {
           dictUrls.push(dictInfo.url)
@@ -44,22 +48,22 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
           return { url, data }
         } catch (error) {
           console.error(`Failed to fetch dictionary data from ${url}:`, error)
-          return { url, data: [] }
+          return { url, data: [] as Word[] }
         }
       })
 
       const dictDataResults = await Promise.all(dictDataPromises)
       const dictDataMap = new Map(dictDataResults.map((result) => [result.url, result.data]))
 
-      const ExportData: Array<{ 单词: string; 释义: string; 错误次数: number; 词典: string }> = []
+      const ExportData: ExportRow[] = []
 
-      renderRecords.forEach((item: any) => {
+      renderRecords.forEach((item) => {
         const dictInfo = idDictionaryMap[item.dict]
         let translation = ''
 
         if (dictInfo?.url && dictDataMap.has(dictInfo.url)) {
           const wordList = dictDataMap.get(dictInfo.url) || []
-          const word = wordList.find((w: any) => w.name === item.word)
+          const word = wordList.find((w) => w.name === item.word)
           translation = word ? word.trans.join('；') : ''
         }
 
@@ -74,7 +78,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
       let blob: Blob
 
       if (bookType === 'txt') {
-        const content = ExportData.map((item: any) => `${item.单词}: ${item.释义}`).join('\n')
+        const content = ExportData.map((item) => `${item.单词}: ${item.释义}`).join('\n')
         blob = new Blob([content], { type: 'text/plain' })
       } else {
         const worksheet = XLSX.utils.json_to_sheet(ExportData)

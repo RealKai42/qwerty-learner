@@ -1,0 +1,39 @@
+name: Quality
+
+# PR 上真正跑一遍类型检查、lint 与构建。
+# 注意：e2e（playwright.config.ts）当前指向线上站，无法验证 PR 的源码，
+# 因此这里只做静态质量门，e2e 的本地化改造单独处理。
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: yarn
+
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+
+      - name: Type check
+        run: yarn type-check
+
+      - name: Lint
+        run: yarn lint:src
+
+      - name: Build
+        run: yarn build
