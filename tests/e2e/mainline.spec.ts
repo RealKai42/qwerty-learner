@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { type Page, expect, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
 const silentAudio = readFileSync('tests/e2e/fixtures/silent.m4a')
@@ -102,7 +102,7 @@ test('types a chapter, marks a mistake, reads each new word, and opens the next 
   await expect(page.getByText('按任意键开始')).toBeHidden()
   await expect.poll(() => playsOf(page, FIRST_WORD)).toBe(1)
 
-  await page.keyboard.press('x')
+  await page.keyboard.press('z')
   await expect.poll(() => letterClass(page, 0)).toMatch(/text-red-600/)
   await expect.poll(() => letterClass(page, 0)).toMatch(/text-gray-600/)
   expect(await playsOf(page, FIRST_WORD)).toBe(1)

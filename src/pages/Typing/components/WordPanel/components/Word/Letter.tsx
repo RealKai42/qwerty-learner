@@ -22,16 +22,20 @@ export type LetterProps = {
   letter: string
   state?: LetterState
   visible?: boolean
+  /** 用于 Markdown 内联练习：字号跟随上下文而不是练习大字 */
+  inheritFontSize?: boolean
+  /** 在设置字号基础上的缩放，默认 1 */
+  fontScale?: number
 }
 
-const Letter: React.FC<LetterProps> = ({ letter, state = 'normal', visible = true }) => {
+const Letter: React.FC<LetterProps> = ({ letter, state = 'normal', visible = true, inheritFontSize = false, fontScale = 1 }) => {
   const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
   return (
     <span
       className={`m-0 p-0 font-mono font-normal ${
         stateClassNameMap[(letter === EXPLICIT_SPACE) as unknown as string][state]
       } pr-0.8 duration-0 dark:text-opacity-80`}
-      style={{ fontSize: fontSizeConfig.foreignFont.toString() + 'px' }}
+      style={{ fontSize: inheritFontSize ? 'inherit' : (fontSizeConfig.foreignFont * fontScale).toString() + 'px' }}
     >
       {visible ? letter : '_'}
     </span>

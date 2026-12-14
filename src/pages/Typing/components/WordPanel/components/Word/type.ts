@@ -10,8 +10,10 @@ export type WordState = {
   hasWrong: boolean
   // 记录是否已经出现过输入错误
   hasMadeInputWrong: boolean
-  // 用户输入错误的次数
+  // 记忆错误次数
   wrongCount: number
+  // 输入错误次数（不进入错题本）
+  inputErrorCount: number
   startTime: string
   endTime: string
   inputCount: number
@@ -30,6 +32,7 @@ export const initialWordState: WordState = {
   hasWrong: false,
   hasMadeInputWrong: false,
   wrongCount: 0,
+  inputErrorCount: 0,
   startTime: '',
   endTime: '',
   inputCount: 0,

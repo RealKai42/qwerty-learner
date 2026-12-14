@@ -1,4 +1,6 @@
-import { test, expect } from '@playwright/test'
+import { expect, test } from '@playwright/test'
+
+test.use({ viewport: { width: 1440, height: 900 } })
 
 test.describe('Main page', () => {
   test('has title', async ({ page }) => {

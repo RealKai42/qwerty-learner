@@ -2,6 +2,9 @@ export const EXPLICIT_SPACE = '␣'
 
 export const CHAPTER_LENGTH = 20
 
+/** Markdown 单元练习：每章（页）包含的 unit 数 */
+export const MD_CHAPTER_LENGTH = 20
+
 export const DISMISS_START_CARD_DATE_KEY = 'dismissStartCardDate'
 
 export const DONATE_DATE = 'donateDate'

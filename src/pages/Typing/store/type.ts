@@ -10,12 +10,16 @@ export type ChapterData = {
   wordCount: number
   // 输入正确的单词数
   correctCount: number
-  // 输入错误的单词数
+  // 记忆错误的单词数
   wrongCount: number
+  // 输入错误的字符数（不进入错题本）
+  inputErrorCount: number
   // 每个单词的输入记录
   userInputLogs: UserInputLog[]
   // 本章节用户输入的单词的 record id 列表
   wordRecordIds: number[]
+  // 已经追加过加练的源条目下标，避免一次点击重复追加
+  appendedWrongIndexes: number[]
 }
 
 export type UserInputLog = {
@@ -23,6 +27,7 @@ export type UserInputLog = {
   index: number
   correctCount: number
   wrongCount: number
+  inputErrorCount: number
   LetterMistakes: LetterMistakes
 }
 
@@ -48,6 +53,8 @@ export type TypingState = {
   isFinished: boolean
   isShowSkip: boolean
   isTransVisible: boolean
+  /** 当前章节阶段：打字自测或默写复练 */
+  practicePass: 'typing' | 'dictation'
   isLoopSingleWord: boolean
   // 是否正在保存数据
   isSavingRecord: boolean

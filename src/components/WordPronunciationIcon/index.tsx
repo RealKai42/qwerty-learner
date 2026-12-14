@@ -6,8 +6,17 @@ import React from 'react'
 
 export const WordPronunciationIcon = React.forwardRef<
   WordPronunciationIconRef,
-  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean }
->(({ word, lang, className, iconClassName, autoPlay = false }, ref) => {
+  {
+    word: Word
+    lang: string
+    className?: string
+    iconClassName?: string
+    autoPlay?: boolean
+    onEnd?: () => void
+    onStart?: (durationMs?: number) => void
+    onError?: () => void
+  }
+>(({ word, lang, className, iconClassName, autoPlay = false, onEnd, onStart, onError }, ref) => {
   const currentWord = () => {
     if (lang === 'hapin') {
       if (/[\u0400-\u04FF]/.test(word.notation || '')) {
@@ -21,7 +30,7 @@ export const WordPronunciationIcon = React.forwardRef<
       return word.name
     }
   }
-  const { play, stop, isPlaying } = usePronunciationSound(currentWord())
+  const { play, stop, isPlaying } = usePronunciationSound(currentWord(), undefined, onEnd, onStart, onError)
 
   const playSound = useCallback(() => {
     stop()
@@ -38,6 +47,12 @@ export const WordPronunciationIcon = React.forwardRef<
     if (!autoPlay) return
     play()
   }, [autoPlay, play])
+
+  useEffect(() => {
+    // 暂停/关闭自动朗读时停止当前单词音频（与原版切换单词时的行为一致）
+    if (autoPlay) return
+    stop()
+  }, [autoPlay, stop])
 
   useImperativeHandle(
     ref,

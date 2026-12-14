@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>在线发音验证器</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        padding: 24px;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        background: #f7f7f8;
+        color: #222;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #1f2023;
+          color: #eee;
+        }
+        .card {
+          background: #2a2b30 !important;
+          border-color: #3a3b40 !important;
+        }
+        textarea,
+        select,
+        input {
+          background: #1f2023 !important;
+          color: #eee !important;
+          border-color: #444 !important;
+        }
+        th {
+          background: #2a2b30 !important;
+        }
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 18px;
+        margin: 0 0 4px;
+      }
+      p {
+        color: #777;
+        font-size: 12px;
+        line-height: 1.6;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #e5e5e7;
+        border-radius: 12px;
+        padding: 16px;
+        margin-top: 14px;
+      }
+      textarea,
+      select,
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        border: 1px solid #d9d9de;
+        border-radius: 8px;
+        padding: 8px;
+        font: inherit;
+        font-size: 13px;
+        background: #fff;
+      }
+      textarea {
+        min-height: 64px;
+        resize: vertical;
+      }
+      .row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-top: 8px;
+      }
+      .row > select {
+        width: 220px;
+      }
+      .row > button {
+        border: 0;
+        border-radius: 8px;
+        padding: 8px 12px;
+        font-size: 13px;
+        cursor: pointer;
+        background: #4f46e5;
+        color: #fff;
+      }
+      .row > button.secondary {
+        background: #eef0ff;
+        color: #4f46e5;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 12px;
+        font-size: 12px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 6px 8px;
+        border-bottom: 1px solid #eee;
+        vertical-align: top;
+      }
+      th {
+        background: #fafafa;
+        position: sticky;
+        top: 0;
+      }
+      .ok {
+        color: #15803d;
+      }
+      .warn {
+        color: #b45309;
+      }
+      .bad {
+        color: #b91c1c;
+      }
+      .mono {
+        font-family: ui-monospace, monospace;
+        font-size: 11px;
+        word-break: break-all;
+      }
+      .muted {
+        color: #888;
+      }
+      audio {
+        height: 28px;
+        max-width: 220px;
+      }
+      .sample {
+        cursor: pointer;
+        border-bottom: 1px dashed #999;
+        margin-right: 6px;
+        font-size: 12px;
+      }
+      details {
+        margin-top: 10px;
+      }
+      pre {
+        white-space: pre-wrap;
+        word-break: break-all;
+        font-size: 11px;
+        background: #f4f4f5;
+        padding: 8px;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>在线发音验证器</h1>
+      <p>
+        验证词典/翻译站点的发音接口：同时测 <b>fetch（受 CORS 限制）</b> 和 <b>&lt;audio&gt;（不受 CORS 限制）</b>，并显示 HTTP
+        状态、Content-Type、大小、时长。 你也可以直接打开 <span class="mono">http://localhost:5173/audio-validator.html</span> 使用。
+      </p>
+
+      <div class="card">
+        <label class="muted" style="font-size: 12px">文本</label>
+        <textarea id="text">The quick brown fox jumps over the lazy dog.</textarea>
+        <div class="row">
+          <select id="source">
+            <option value="youdao-us">有道 · 美音（dictvoice type=2）</option>
+            <option value="youdao-uk">有道 · 英音（dictvoice type=1）</option>
+            <option value="baidu">百度翻译 TTS</option>
+            <option value="google">Google 翻译 TTS</option>
+            <option value="custom">自定义 URL</option>
+          </select>
+          <button id="inspect">检测</button>
+          <button id="play" class="secondary">播放</button>
+          <button id="batch" class="secondary">批量验证当前源</button>
+        </div>
+        <div class="row" id="customRow" style="display: none">
+          <input id="customUrl" placeholder="自定义音频 URL（支持 {text} 占位符）" />
+        </div>
+        <p>
+          快捷样本：
+          <span class="sample" data-text="abandon">abandon（词）</span>
+          <span class="sample" data-text="as well as">as well as（短语）</span>
+          <span class="sample" data-text="as tall as">as tall as（短语）</span>
+          <span class="sample" data-text="The quick brown fox jumps over the lazy dog.">常用短句</span>
+          <span class="sample" data-text="She went to the market yesterday.">任意短句</span>
+          <span class="sample" data-text="When the meeting finally ended, everyone went home quickly.">长句</span>
+        </p>
+        <p id="singleResult" class="mono"></p>
+        <div id="player"></div>
+      </div>
+
+      <div class="card">
+        <div class="row" style="justify-content: space-between; margin: 0">
+          <b style="font-size: 13px">批量结果</b>
+          <span class="muted" style="font-size: 11px">按顺序请求，避免触发限流；可逐行播放</span>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>样本</th>
+              <th>HTTP</th>
+              <th>Content-Type</th>
+              <th>大小</th>
+              <th>fetch(CORS)</th>
+              <th>audio 时长</th>
+              <th>播放</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+
+      <details>
+        <summary class="muted">说明 / CORS</summary>
+        <p>
+          `fetch` 需要服务端返回 <span class="mono">Access-Control-Allow-Origin</span>；没有这个头时 fetch 会失败，但
+          <span class="mono">&lt;audio&gt;</span> 仍可直接播放。 Howler/Web Audio 解码需要 CORS；`html5: true`
+          的音频元素播放不需要。词典站点的音频通常没有 CORS 头，所以适合用音频元素，而不适合 fetch/Web Audio。
+        </p>
+      </details>
+    </div>
+    <script>
+      const $ = (id) => document.getElementById(id)
+      const samples = [
+        'abandon',
+        'as well as',
+        'as tall as',
+        'The quick brown fox jumps over the lazy dog.',
+        'She went to the market yesterday.',
+        'When the meeting finally ended, everyone went home quickly.',
+      ]
+
+      function buildUrl(source, text) {
+        if (source === 'custom') {
+          const template = $('customUrl').value.trim()
+          return template.includes('{text}') ? template.replace('{text}', encodeURIComponent(text)) : template
+        }
+        if (source === 'youdao-us') return 'https://dict.youdao.com/dictvoice?audio=' + encodeURIComponent(text) + '&type=2'
+        if (source === 'youdao-uk') return 'https://dict.youdao.com/dictvoice?audio=' + encodeURIComponent(text) + '&type=1'
+        if (source === 'baidu') return 'https://fanyi.baidu.com/gettts?lan=en&text=' + encodeURIComponent(text) + '&spd=3&source=web'
+        if (source === 'google')
+          return 'https://translate.google.com/translate_tts?ie=UTF-8&q=' + encodeURIComponent(text) + '&tl=en&client=tw-ob'
+        return ''
+      }
+
+      async function inspect(text, source) {
+        const url = buildUrl(source, text)
+        const info = { text, url, status: null, type: '', size: null, cors: false, fetchError: '', duration: null, audioError: '' }
+
+        try {
+          const response = await fetch(url)
+          info.status = response.status
+          info.type = response.headers.get('content-type') || ''
+          const buffer = await response.arrayBuffer()
+          info.size = buffer.byteLength
+          info.cors = true
+        } catch (error) {
+          info.fetchError = error instanceof Error ? error.message : String(error)
+        }
+
+        await new Promise((resolve) => {
+          const audio = document.createElement('audio')
+          const timer = setTimeout(() => {
+            info.audioError = 'timeout'
+            resolve()
+          }, 9000)
+          audio.onloadedmetadata = () => {
+            clearTimeout(timer)
+            info.duration = Number.isFinite(audio.duration) ? Math.round(audio.duration * 10) / 10 : null
+            resolve()
+          }
+          audio.onerror = () => {
+            clearTimeout(timer)
+            info.audioError = 'audio error ' + (audio.error ? audio.error.code : '?')
+            resolve()
+          }
+          audio.src = url
+        })
+
+        return info
+      }
+
+      function badge(ok, text) {
+        const span = document.createElement('span')
+        span.className = ok ? 'ok' : 'bad'
+        span.textContent = text
+        return span
+      }
+
+      async function runSingle() {
+        const text = $('text').value.trim()
+        if (!text) return
+        $('singleResult').textContent = '检测中…'
+        $('player').innerHTML = ''
+        const info = await inspect(text, $('source').value)
+        $('singleResult').textContent = JSON.stringify(info, null, 2)
+        $('player').innerHTML = ''
+        const audio = document.createElement('audio')
+        audio.controls = true
+        audio.src = info.url
+        $('player').appendChild(audio)
+      }
+
+      async function runBatch() {
+        const tbody = $('rows')
+        tbody.innerHTML = ''
+        const source = $('source').value
+        for (const text of samples) {
+          const tr = document.createElement('tr')
+          tr.innerHTML = '<td class="mono">' + text.replace(/</g, '&lt;') + '</td><td></td><td></td><td></td><td></td><td></td><td></td>'
+          tbody.appendChild(tr)
+          const info = await inspect(text, source)
+          const cells = tr.children
+          cells[1].appendChild(badge(info.status === 200, String(info.status ?? '—')))
+          cells[2].textContent = info.type || '—'
+          cells[3].textContent = info.size === null ? '—' : (info.size / 1024).toFixed(1) + ' KB'
+          cells[4].appendChild(badge(info.cors, info.cors ? 'OK' : 'CORS/失败'))
+          cells[4].title = info.fetchError
+          cells[5].textContent = info.duration === null ? info.audioError || '—' : info.duration + 's'
+          const audio = document.createElement('audio')
+          audio.controls = true
+          audio.src = info.url
+          cells[6].appendChild(audio)
+        }
+      }
+
+      document.querySelectorAll('.sample').forEach((el) => {
+        el.addEventListener('click', () => {
+          $('text').value = el.dataset.text
+          void runSingle()
+        })
+      })
+      $('source').addEventListener('change', () => {
+        $('customRow').style.display = $('source').value === 'custom' ? 'flex' : 'none'
+      })
+      $('inspect').addEventListener('click', () => void runSingle())
+      $('play').addEventListener('click', () => {
+        const audio = document.createElement('audio')
+        audio.controls = true
+        audio.src = buildUrl($('source').value, $('text').value.trim())
+        $('player').innerHTML = ''
+        $('player').appendChild(audio)
+        void audio.play()
+      })
+      $('batch').addEventListener('click', () => void runBatch())
+    </script>
+  </body>
+</html>

@@ -1,13 +1,14 @@
 import ChapterButton from './ChapterButton'
 import { CHAPTER_LENGTH } from '@/constants'
-import { currentChapterAtom, currentDictInfoAtom } from '@/store'
+import { currentChapterAtom, currentDictInfoAtom, markdownPracticeAtom } from '@/store'
 import range from '@/utils/range'
-import { useAtom, useAtomValue } from 'jotai'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
 
 const ChapterGroup: React.FC<ChapterGroupProps> = ({ totalWords }) => {
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const { id: dictID, chapterCount } = useAtomValue(currentDictInfoAtom)
+  const setMarkdownPractice = useSetAtom(markdownPracticeAtom)
 
   return (
     <main className="mr-4 grid gap-4 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -18,7 +19,10 @@ const ChapterGroup: React.FC<ChapterGroupProps> = ({ totalWords }) => {
             key={`${dictID}-${index}`}
             selected={currentChapter === index}
             index={index}
-            onClick={() => setCurrentChapter(index)}
+            onClick={() => {
+              setMarkdownPractice(null)
+              setCurrentChapter(index)
+            }}
           />
         ) : (
           <ChapterButton
@@ -26,7 +30,10 @@ const ChapterGroup: React.FC<ChapterGroupProps> = ({ totalWords }) => {
             key={`${dictID}-${index}`}
             selected={currentChapter === index}
             index={index}
-            onClick={() => setCurrentChapter(index)}
+            onClick={() => {
+              setMarkdownPractice(null)
+              setCurrentChapter(index)
+            }}
           />
         ),
       )}

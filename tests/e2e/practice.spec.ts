@@ -1,4 +1,5 @@
-import { test, expect, Page } from '@playwright/test'
+import type { Page } from '@playwright/test'
+import { expect, test } from '@playwright/test'
 
 const pressWord = async (page: Page, word: string) => {
   const letters = word.split('')
@@ -18,19 +19,21 @@ test.describe('Practice', () => {
   test.beforeEach(async ({ page }) => {
     test.slow()
     await page.goto('/')
-    await page.getByLabel('关闭提示').click()
+    if (await page.getByLabel('关闭提示').count()) await page.getByLabel('关闭提示').click()
   })
 
   test('Press any key to start', async ({ page }) => {
     await expect(await page.getByText('按任意键开始').isVisible()).toBeTruthy()
 
     await page.keyboard.press('Enter')
+    await page.waitForTimeout(400)
     await page.waitForTimeout(300)
     await expect(await page.locator('p').getByText('按任意键开始').isHidden()).toBeTruthy()
   })
 
   test('Enter the correct word', async ({ page }) => {
     await page.keyboard.press('Enter')
+    await page.waitForTimeout(400)
 
     await pressWord(page, 'cancel')
 
@@ -50,6 +53,7 @@ test.describe('Practice', () => {
 
   test('Enter the wrong word', async ({ page }) => {
     await page.keyboard.press('Enter')
+    await page.waitForTimeout(400)
 
     await pressWord(page, 'canca')
 
@@ -61,6 +65,7 @@ test.describe('Practice', () => {
 
   test('Enter the correct letter, should show green color', async ({ page }) => {
     await page.keyboard.press('Enter')
+    await page.waitForTimeout(400)
 
     await page.keyboard.press('c')
     await expect(page.locator('span', { hasText: /^c$/ }).first()).toHaveClass(/text-green-600/)
@@ -74,6 +79,7 @@ test.describe('Practice', () => {
 
   test('Enter the wrong letter, should show red color', async ({ page }) => {
     await page.keyboard.press('Enter')
+    await page.waitForTimeout(400)
     await expect(page.locator('span', { hasText: /^c$/ }).first()).toHaveClass(/text-gray-600/)
 
     await page.keyboard.press('a')
@@ -85,6 +91,7 @@ test.describe('Practice', () => {
 
   test('Complete the exercises for 1 chapter, enter the next chapter', async ({ page }) => {
     await page.keyboard.press('Enter')
+    await page.waitForTimeout(400)
 
     const chapter1 = [
       'cancel',
