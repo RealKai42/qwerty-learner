@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "lists": [
+    {
+      "key": "linux-ops",
+      "name": "Linux 开发与运维",
+      "kind": "markdown",
+      "file": "linux-ops.md",
+      "description": "常用命令 + 基础场景 + 代码块，覆盖磁盘、进程、网络、容器与发布"
+    },
+    {
+      "key": "internet-terms",
+      "name": "互联网惯用词与遗留词",
+      "kind": "markdown",
+      "file": "internet-terms.md",
+      "description": "行业惯用词与 transparent / legacy 这类有歧义的历史词"
+    },
+    {
+      "key": "cet4-examples",
+      "name": "CET4 例句与翻译",
+      "kind": "markdown",
+      "file": "cet4.md",
+      "description": "原版 CET4 词汇，每个词配英文例句和中文翻译"
+    },
+    {
+      "key": "gaokao-phrases",
+      "name": "高考高频短语",
+      "kind": "markdown",
+      "file": "gaokao-phrases.md",
+      "description": "上海高考高频短语，每个短语两条例句和翻译"
+    },
+    {
+      "key": "gaokao-textbook-proverbs",
+      "name": "教材谚语",
+      "kind": "markdown",
+      "file": "gaokao-textbook-proverbs.md",
+      "description": "牛津高中英语教材相关谚语，每条附语境例句和翻译"
+    },
+    {
+      "key": "gaokao-idioms",
+      "name": "上海阅读习语",
+      "kind": "markdown",
+      "file": "gaokao-idioms.md",
+      "description": "上海卷阅读与完形中较常见的习语表达"
+    },
+    {
+      "key": "gaokao-special-meanings",
+      "name": "熟词生义",
+      "kind": "markdown",
+      "file": "gaokao-special-meanings.md",
+      "description": "常见熟词的生义例句，重定向标注生义"
+    },    {
+      "key": "pep-grade3-tipa",
+      "name": "人教版三年级（上+下）· TIPA",
+      "kind": "markdown",
+      "file": "pep-grade3.md",
+      "description": "人教版三年级上下册单词，每个词带 @tipa 音标块"
+    }
+  ]
+}

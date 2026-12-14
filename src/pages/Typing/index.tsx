@@ -1,26 +1,46 @@
 import Layout from '../../components/Layout'
 import { DictChapterButton } from './components/DictChapterButton'
+import MdMistakePanel from './components/MdMistakePanel'
 import PronunciationSwitcher from './components/PronunciationSwitcher'
 import ResultScreen from './components/ResultScreen'
 import Speed from './components/Speed'
 import StartButton from './components/StartButton'
 import Switcher from './components/Switcher'
+import TypingQuickLevelPanel from './components/TypingQuickLevelPanel'
+import TypingUndoPanel from './components/TypingUndoPanel'
 import WordList from './components/WordList'
 import WordPanel from './components/WordPanel'
+import WrongWordsPractice from './components/WrongWordsPractice'
 import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
 import { DonateCard } from '@/components/DonateCard'
 import Header from '@/components/Header'
 import Tooltip from '@/components/Tooltip'
+import ReadingSettings from '@/pages/Center/components/ReadingSettings'
 import { idDictionaryMap } from '@/resources/dictionary'
-import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
+import {
+  currentChapterAtom,
+  currentDictIdAtom,
+  isMarkdownPracticeAtom,
+  isReviewModeAtom,
+  isWordListCenterOpenAtom,
+  listPracticeAtom,
+  markdownPracticeAtom,
+  listPageMemoryAtom,
+  mdPageMemoryAtom,
+  randomConfigAtom,
+  mdMaxTokensPerUnitAtom,
+  nextChapterRetryWordsAtom,
+  reviewModeInfoAtom,
+} from '@/store'
+import type { WordWithIndex } from '@/typings'
 import { IsDesktop, isLegal } from '@/utils'
-import { useSaveChapterRecord } from '@/utils/db'
+import { db, useSaveChapterRecord } from '@/utils/db'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useImmerReducer } from 'use-immer'
 
 const App: React.FC = () => {
@@ -36,6 +56,18 @@ const App: React.FC = () => {
 
   const reviewModeInfo = useAtomValue(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const isWordListCenterOpen = useAtomValue(isWordListCenterOpenAtom)
+  const isMarkdownPractice = useAtomValue(isMarkdownPracticeAtom)
+  const listPractice = useAtomValue(listPracticeAtom)
+  const currentChapter = useAtomValue(currentChapterAtom)
+  const markdownPractice = useAtomValue(markdownPracticeAtom)
+  const setMdPageMemory = useSetAtom(mdPageMemoryAtom)
+  const setListPageMemory = useSetAtom(listPageMemoryAtom)
+  const nextChapterRetryWords = useAtomValue(nextChapterRetryWordsAtom)
+  const mdMaxTokensPerUnit = useAtomValue(mdMaxTokensPerUnitAtom)
+  const setNextChapterRetryWords = useSetAtom(nextChapterRetryWordsAtom)
+  const pendingRetryWordsRef = useRef<WordWithIndex[]>([])
+  const activePracticeKeyRef = useRef('')
 
   useEffect(() => {
     // 检测用户设备
@@ -53,10 +85,15 @@ const App: React.FC = () => {
     const id = currentDictId
     if (!(id in idDictionaryMap)) {
       setCurrentDictId('cet4')
-      setCurrentChapter(0)
+      // MD 练习的章节由 mdPageMemory 决定，不能被词典初始化重置；
+      // 首渲染 markdownPractice 可能还没从 storage 初始化，用 localStorage 兜底判断
+      const hasMarkdownPractice = markdownPractice !== null || Boolean(window.localStorage.getItem('markdownPracticeInfo'))
+      if (!hasMarkdownPractice) {
+        setCurrentChapter(0)
+      }
       return
     }
-  }, [currentDictId, setCurrentChapter, setCurrentDictId])
+  }, [currentDictId, isMarkdownPractice, markdownPractice, setCurrentChapter, setCurrentDictId])
 
   const skipWord = useCallback(() => {
     dispatch({ type: TypingStateActionType.SKIP_WORD })
@@ -82,7 +119,14 @@ const App: React.FC = () => {
     if (state.isTyping || state.isFinished) return
 
     const onKeyDown = (e: KeyboardEvent) => {
-      if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
+      // 列表弹窗打开时不响应「按键开始」
+      if (isWordListCenterOpen) return
+
+      // 输入框里的按键属于输入本身，不应该开始练习或阻止默认行为
+      const target = e.target as HTMLElement | null
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) return
+
+      if (!isLoading && (isLegal(e.key) || e.key === ' ' || e.key === 'Enter') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
       }
@@ -90,16 +134,55 @@ const App: React.FC = () => {
     window.addEventListener('keydown', onKeyDown)
 
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [state.isTyping, state.isFinished, isLoading, dispatch])
+  }, [state.isTyping, state.isFinished, isLoading, dispatch, isWordListCenterOpen])
+
+  useEffect(() => {
+    if (!isMarkdownPractice || !markdownPractice) return
+    const key = String(markdownPractice.listId)
+    setMdPageMemory((old) => (old[key] === currentChapter ? old : { ...old, [key]: currentChapter }))
+  }, [currentChapter, isMarkdownPractice, markdownPractice, setMdPageMemory])
+
+  useEffect(() => {
+    if (!listPractice) return
+    const key = String(listPractice.listId)
+    setListPageMemory((old) => (old[key] === currentChapter ? old : { ...old, [key]: currentChapter }))
+  }, [currentChapter, listPractice, setListPageMemory])
+
+  useEffect(() => {
+    pendingRetryWordsRef.current = nextChapterRetryWords
+  }, [nextChapterRetryWords])
 
   useEffect(() => {
     if (words !== undefined) {
-      const initialIndex = isReviewMode && reviewModeInfo.reviewRecord?.index ? reviewModeInfo.reviewRecord.index : 0
+      // 同一章内词单统计更新会重新生成 words 数组，但词序/内容没变；
+      // 不能因此重设章节，否则正在输入的词会被重置。
+      const practiceKey = [
+        isMarkdownPractice
+          ? `md:${markdownPractice?.listId ?? ''}`
+          : isReviewMode
+          ? `review:${listPractice?.listId ?? ''}`
+          : `dict:${currentDictId}`,
+        currentChapter,
+        isMarkdownPractice ? mdMaxTokensPerUnit : '',
+      ].join(':')
+      // 同一练习 key 只初始化一次：统计更新导致的 words 变化不能重设当前章节。
+      if (activePracticeKeyRef.current === practiceKey && state.chapterData.words.length > 0) return
+      activePracticeKeyRef.current = practiceKey
+
+      const pending = pendingRetryWordsRef.current
+      const allWords =
+        pending.length > 0 ? [...words, ...pending.map((item, index) => ({ ...item, index: words.length + index, retry: true }))] : words
+
+      const initialIndex = isReviewMode && !listPractice && reviewModeInfo.reviewRecord?.index ? reviewModeInfo.reviewRecord.index : 0
 
       dispatch({
         type: TypingStateActionType.SETUP_CHAPTER,
-        payload: { words, shouldShuffle: randomConfig.isOpen, initialIndex },
+        payload: { words: allWords, shouldShuffle: randomConfig.isOpen, initialIndex },
       })
+      if (pending.length > 0) {
+        pendingRetryWordsRef.current = []
+        setNextChapterRetryWords([])
+      }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [words])
@@ -107,8 +190,10 @@ const App: React.FC = () => {
   useEffect(() => {
     // 当用户完成章节后且完成 word Record 数据保存，记录 chapter Record 数据,
     if (state.isFinished && !state.isSavingRecord) {
-      chapterLogUploader()
-      saveChapterRecord(state)
+      if (!isMarkdownPractice) {
+        chapterLogUploader()
+        saveChapterRecord(state)
+      }
     }
 
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -125,6 +210,32 @@ const App: React.FC = () => {
     return () => clearInterval(intervalId)
   }, [state.isTyping, dispatch])
 
+  const setListPractice = useSetAtom(listPracticeAtom)
+  const listPracticeRecordedRef = useRef(false)
+
+  useEffect(() => {
+    listPracticeRecordedRef.current = false
+  }, [listPractice])
+
+  useEffect(() => {
+    if (!state.isFinished || !listPractice || listPracticeRecordedRef.current) return
+    if (!isReviewMode && !isMarkdownPractice) return
+    listPracticeRecordedRef.current = true
+    void (async () => {
+      // 全量重练只用于自测，不推进列表的周期计数；
+      // MD 的章节由 practiceCount 派生，完成时不计数，避免结果页重算
+      if (isReviewMode && listPractice.countPractice !== false) {
+        const list = await db.wordLists.get(listPractice.listId)
+        if (list) {
+          const field = listPractice.countMode === 'dictation' ? 'dictationPracticeCount' : 'practiceCount'
+          const current = field === 'dictationPracticeCount' ? list.dictationPracticeCount : list.practiceCount
+          await db.wordLists.update(listPractice.listId, { [field]: (current ?? 0) + 1 })
+        }
+      }
+      // 保留 listPractice 到结果页，供章节切换和「下一章」使用。
+    })()
+  }, [isMarkdownPractice, isReviewMode, listPractice, setListPractice, state.isFinished])
+
   useConfetti(state.isFinished)
 
   return (
@@ -135,7 +246,9 @@ const App: React.FC = () => {
         <Header>
           <DictChapterButton />
           <PronunciationSwitcher />
+          {isMarkdownPractice && <ReadingSettings hideAutoRead />}
           <Switcher />
+          <WrongWordsPractice />
           <StartButton isLoading={isLoading} />
           <Tooltip content="跳过该词">
             <button
@@ -148,9 +261,9 @@ const App: React.FC = () => {
             </button>
           </Tooltip>
         </Header>
-        <div className="container mx-auto flex h-full flex-1 flex-col items-center justify-center pb-5">
-          <div className="container relative mx-auto flex h-full flex-col items-center">
-            <div className="container flex flex-grow items-center justify-center">
+        <div className="mx-auto flex h-full w-full max-w-[1536px] flex-1 flex-col items-center justify-center overflow-hidden pb-5">
+          <div className="relative mx-auto flex h-full min-h-0 w-full max-w-[1536px] flex-col items-center overflow-hidden">
+            <div className="flex min-h-0 w-full flex-grow items-center justify-center overflow-hidden">
               {isLoading ? (
                 <div className="flex flex-col items-center justify-center ">
                   <div
@@ -162,9 +275,14 @@ const App: React.FC = () => {
                 !state.isFinished && <WordPanel />
               )}
             </div>
-            <Speed />
+            <div className="typing-speed flex w-full justify-center">
+              <Speed />
+            </div>
           </div>
         </div>
+        <MdMistakePanel />
+        <TypingQuickLevelPanel />
+        <TypingUndoPanel />
       </Layout>
       <WordList />
     </TypingContext.Provider>

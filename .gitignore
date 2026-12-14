@@ -34,3 +34,18 @@ stats.html
 /blob-report/
 /playwright/.cache/
 playwright-report
+# local tool settings
+.claude/settings.local.json
+
+# temp patch scripts
+.dsh-*
+
+# generated validation artifacts
+/tmp/
+
+# local debug scripts
+.debug-*
+
+# generated word libraries
+/private/wordlists/
+/public/defaults/generated/

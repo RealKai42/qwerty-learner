@@ -1,9 +1,9 @@
-import { test, expect } from '@playwright/test'
+import { expect, test } from '@playwright/test'
 
 test.describe('Dictionary manage', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/')
-    await page.getByLabel('关闭提示').click()
+    if (await page.getByLabel('关闭提示').count()) await page.getByLabel('关闭提示').click()
   })
 
   test('Homepage default dictionary', async ({ page }) => {

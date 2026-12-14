@@ -1,4 +1,4 @@
-import { wordDictationConfigAtom } from '@/store'
+import { dictationStatsSourceAtom, wordDictationConfigAtom } from '@/store'
 import type { WordDictationType } from '@/typings'
 import { Listbox, Popover, Switch, Transition } from '@headlessui/react'
 import { useAtom } from 'jotai'
@@ -9,6 +9,11 @@ import IconEye from '~icons/heroicons/eye-solid'
 import IconCheck from '~icons/tabler/check'
 import IconChevronDown from '~icons/tabler/chevron-down'
 
+const dictationStatsSourceList = [
+  { name: '独立（从零）', value: 'dictation' as const },
+  { name: '跟随打字', value: 'typing' as const },
+  { name: '只练打字生疏', value: 'typing-rusty' as const },
+]
 const wordDictationTypeList: { name: string; type: WordDictationType }[] = [
   {
     name: '全部隐藏',
@@ -30,6 +35,7 @@ const wordDictationTypeList: { name: string; type: WordDictationType }[] = [
 
 export default function WordDictationSwitcher() {
   const [wordDictationConfig, setWordDictationConfig] = useAtom(wordDictationConfigAtom)
+  const [dictationStatsSource, setDictationStatsSource] = useAtom(dictationStatsSourceAtom)
   const [currentType, setCurrentType] = useState(wordDictationTypeList[0])
 
   const onToggleWordDictation = () => {
@@ -73,6 +79,7 @@ export default function WordDictationSwitcher() {
             }`}
             type="button"
             aria-label="开关默写模式"
+            onClick={(event) => event.currentTarget.blur()}
           >
             {wordDictationConfig.isOpen ? <IconEye className="icon" /> : <IconEyeSlash className="icon" />}
           </Popover.Button>
@@ -90,7 +97,12 @@ export default function WordDictationSwitcher() {
                 <div className="flex w-full  flex-col  items-start gap-2 py-0">
                   <span className="text-sm font-normal leading-5 text-gray-900 dark:text-white dark:text-opacity-60">开关默写模式</span>
                   <div className="flex w-full flex-row items-center justify-between">
-                    <Switch checked={wordDictationConfig.isOpen} onChange={onToggleWordDictation} className="switch-root">
+                    <Switch
+                      checked={wordDictationConfig.isOpen}
+                      onChange={onToggleWordDictation}
+                      onClick={(event) => event.currentTarget.blur()}
+                      className="switch-root"
+                    >
                       <span aria-hidden="true" className="switch-thumb" />
                     </Switch>
                     <span className="text-right text-xs font-normal leading-tight text-gray-600">{`默写已${
@@ -141,6 +153,38 @@ export default function WordDictationSwitcher() {
                         </div>
                       </Listbox>
                     </div>
+                  </div>
+
+                  <div className="flex w-full flex-col items-start gap-2 py-0">
+                    <span className="text-sm font-normal leading-5 text-gray-900 dark:text-white dark:text-opacity-60">默写熟练度</span>
+                    <Listbox value={dictationStatsSource} onChange={setDictationStatsSource}>
+                      <div className="relative">
+                        <Listbox.Button className="listbox-button">
+                          <span>{dictationStatsSourceList.find((item) => item.value === dictationStatsSource)?.name}</span>
+                          <span>
+                            <IconChevronDown className="focus:outline-none" />
+                          </span>
+                        </Listbox.Button>
+                        <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
+                          <Listbox.Options className="listbox-options">
+                            {dictationStatsSourceList.map((item) => (
+                              <Listbox.Option key={item.value} value={item.value}>
+                                {({ selected }) => (
+                                  <>
+                                    <span>{item.name}</span>
+                                    {selected ? (
+                                      <span className="listbox-options-icon">
+                                        <IconCheck className="focus:outline-none" />
+                                      </span>
+                                    ) : null}
+                                  </>
+                                )}
+                              </Listbox.Option>
+                            ))}
+                          </Listbox.Options>
+                        </Transition>
+                      </div>
+                    </Listbox>
                   </div>
                 </Transition>
               </div>

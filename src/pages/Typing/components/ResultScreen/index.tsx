@@ -11,13 +11,22 @@ import {
   currentChapterAtom,
   currentDictInfoAtom,
   infoPanelStateAtom,
+  isMarkdownPracticeAtom,
   isReviewModeAtom,
+  markdownChapterCountAtom,
+  markdownPracticeAtom,
+  listChapterCountAtom,
+  listPracticeAtom,
   randomConfigAtom,
+  mdMistakeTargetListAtom,
+  nextChapterRetryWordsAtom,
   reviewModeInfoAtom,
   wordDictationConfigAtom,
 } from '@/store'
 import type { InfoPanelType } from '@/typings'
+import type { WordWithIndex } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
+import { addWordNameToWordList, getOrCreateWordListByName } from '@/utils/db/word-list'
 import { Transition } from '@headlessui/react'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo } from 'react'
@@ -39,10 +48,21 @@ const ResultScreen = () => {
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const setInfoPanelState = useSetAtom(infoPanelStateAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const targetListId = useAtomValue(mdMistakeTargetListAtom)
+  const setNextChapterRetryWords = useSetAtom(nextChapterRetryWordsAtom)
   const navigate = useNavigate()
 
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
+  const setListPractice = useSetAtom(listPracticeAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const markdownPractice = useAtomValue(markdownPracticeAtom)
+  const setMarkdownPractice = useSetAtom(markdownPracticeAtom)
+  const isMarkdownPractice = useAtomValue(isMarkdownPracticeAtom)
+  const markdownChapterCount = useAtomValue(markdownChapterCountAtom)
+  const listPractice = useAtomValue(listPracticeAtom)
+  const listChapterCount = useAtomValue(listChapterCountAtom)
+  const isMarkdownLastChapter = currentChapter >= markdownChapterCount - 1
+  const isListLastChapter = currentChapter >= Math.max(1, listChapterCount) - 1
 
   useEffect(() => {
     // tick a zero timer to calc the stats
@@ -51,19 +71,21 @@ const ResultScreen = () => {
 
   const exportWords = useCallback(() => {
     const { words, userInputLogs } = state.chapterData
-    const exportData = userInputLogs.map((log) => {
-      const word = words[log.index]
-      const wordName = word.name
-      return {
-        ...word,
-        trans: word.trans.join(';'),
-        correctCount: log.correctCount,
-        wrongCount: log.wrongCount,
-        wrongLetters: Object.entries(log.LetterMistakes)
-          .map(([key, mistakes]) => `${wordName[Number(key)]}:${mistakes.length}`)
-          .join(';'),
-      }
-    })
+    const exportData = userInputLogs
+      .filter((log) => !words[log.index]?.retry)
+      .map((log) => {
+        const word = words[log.index]
+        const wordName = word.name
+        return {
+          ...word,
+          trans: word.trans.join(';'),
+          correctCount: log.correctCount,
+          wrongCount: log.wrongCount,
+          wrongLetters: Object.entries(log.LetterMistakes)
+            .map(([key, mistakes]) => `${wordName[Number(key)]}:${mistakes.length}`)
+            .join(';'),
+        }
+      })
 
     import('xlsx')
       .then(({ utils, writeFileXLSX }) => {
@@ -77,22 +99,40 @@ const ResultScreen = () => {
       })
   }, [currentChapter, currentDictInfo.name, state.chapterData])
 
-  const wrongWords = useMemo(() => {
+  const memoryWrongWords = useMemo(() => {
     return state.chapterData.userInputLogs
       .filter((log) => log.wrongCount > 0)
       .map((log) => state.chapterData.words[log.index])
-      .filter((word) => word !== undefined)
+      .filter((word) => word !== undefined && !word.retry)
+  }, [state.chapterData.userInputLogs, state.chapterData.words])
+
+  const inputErrorWords = useMemo(() => {
+    return state.chapterData.userInputLogs
+      .filter((log) => log.inputErrorCount > 0)
+      .map((log) => state.chapterData.words[log.index])
+      .filter((word) => word !== undefined && !word.retry)
+  }, [state.chapterData.userInputLogs, state.chapterData.words])
+
+  const wrongWords = useMemo(() => {
+    const byIndex = new Map<number, WordWithIndex>()
+    for (const log of state.chapterData.userInputLogs) {
+      if (log.wrongCount === 0 && log.inputErrorCount === 0) continue
+      const word = state.chapterData.words[log.index]
+      if (word && !word.retry) byIndex.set(log.index, word)
+    }
+    return Array.from(byIndex.values())
   }, [state.chapterData.userInputLogs, state.chapterData.words])
 
   const isLastChapter = useMemo(() => {
+    if (listPractice) return isListLastChapter
     return currentChapter >= currentDictInfo.chapterCount - 1
-  }, [currentChapter, currentDictInfo])
+  }, [currentChapter, currentDictInfo, isListLastChapter, listPractice])
 
   const correctRate = useMemo(() => {
-    const chapterLength = state.chapterData.words.length
+    const chapterLength = state.chapterData.words.filter((word) => !word.retry).length
     const correctCount = chapterLength - wrongWords.length
-    return Math.floor((correctCount / chapterLength) * 100)
-  }, [state.chapterData.words.length, wrongWords.length])
+    return chapterLength === 0 ? 0 : Math.floor((correctCount / chapterLength) * 100)
+  }, [state.chapterData.words, wrongWords.length])
 
   const mistakeLevel = useMemo(() => {
     if (correctRate >= 85) {
@@ -114,7 +154,7 @@ const ResultScreen = () => {
   }, [state.timerData.time])
 
   const repeatButtonHandler = useCallback(async () => {
-    if (isReviewMode) {
+    if (isReviewMode || isMarkdownPractice) {
       return
     }
 
@@ -127,21 +167,21 @@ const ResultScreen = () => {
       return old
     })
     dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
+  }, [isReviewMode, isMarkdownPractice, setWordDictationConfig, dispatch, randomConfig.isOpen])
 
   const dictationButtonHandler = useCallback(async () => {
-    if (isReviewMode) {
+    if (isReviewMode || isMarkdownPractice) {
       return
     }
 
     setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
-    dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
+    dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen, pass: 'dictation' })
+  }, [isReviewMode, isMarkdownPractice, setWordDictationConfig, dispatch, randomConfig.isOpen])
 
   const nextButtonHandler = useCallback(() => {
-    if (isReviewMode) {
-      return
-    }
+    if (isMarkdownPractice) return
+    if (isReviewMode && !listPractice) return
+    if (listPractice && isLastChapter) return
 
     setWordDictationConfig((old) => {
       if (old.isOpen) {
@@ -155,27 +195,84 @@ const ResultScreen = () => {
       setCurrentChapter((old) => old + 1)
       dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
     }
-  }, [dispatch, isLastChapter, isReviewMode, setCurrentChapter, setWordDictationConfig])
+  }, [dispatch, isLastChapter, isMarkdownPractice, isReviewMode, listPractice, setCurrentChapter, setWordDictationConfig])
 
+  const mdNextButtonHandler = useCallback(() => {
+    if (!isMarkdownPractice || isMarkdownLastChapter) return
+    setCurrentChapter((old) => old + 1)
+    dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
+  }, [dispatch, isMarkdownLastChapter, isMarkdownPractice, setCurrentChapter])
+
+  const appendErrorsAndNext = useCallback(
+    async (words: WordWithIndex[]) => {
+      if (isReviewMode || (isMarkdownPractice ? isMarkdownLastChapter : isLastChapter)) return
+      const selectedWords = words.filter((word, index, list) => list.findIndex((item) => item.index === word.index) === index)
+      try {
+        if (selectedWords.length > 0) {
+          const listId = targetListId > 0 ? targetListId : await getOrCreateWordListByName('错题本')
+          for (const word of selectedWords) {
+            await addWordNameToWordList(listId, word.name, word.trans)
+          }
+          setNextChapterRetryWords(selectedWords)
+        }
+      } catch (error) {
+        console.error('追加错题失败', error)
+      } finally {
+        if (isMarkdownPractice) mdNextButtonHandler()
+        else nextButtonHandler()
+      }
+    },
+    [
+      isLastChapter,
+      isMarkdownLastChapter,
+      isMarkdownPractice,
+      isReviewMode,
+      mdNextButtonHandler,
+      nextButtonHandler,
+      setNextChapterRetryWords,
+      targetListId,
+    ],
+  )
   const exitButtonHandler = useCallback(() => {
+    if (isMarkdownPractice) {
+      setMarkdownPractice(null)
+      setCurrentChapter(0)
+      navigate('/markdown')
+      return
+    }
+
     if (isReviewMode) {
       setCurrentChapter(0)
       setReviewModeInfo((old) => ({ ...old, isReviewMode: false }))
+      setListPractice(null)
     } else {
       dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: false })
     }
-  }, [dispatch, isReviewMode, setCurrentChapter, setReviewModeInfo])
+  }, [dispatch, isMarkdownPractice, isReviewMode, navigate, setCurrentChapter, setListPractice, setMarkdownPractice, setReviewModeInfo])
+
+  const repeatMarkdownHandler = useCallback(() => {
+    dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: false })
+  }, [dispatch])
 
   const onNavigateToGallery = useCallback(() => {
     setCurrentChapter(0)
     setReviewModeInfo((old) => ({ ...old, isReviewMode: false }))
+    setListPractice(null)
     navigate('/gallery')
-  }, [navigate, setCurrentChapter, setReviewModeInfo])
+  }, [navigate, setCurrentChapter, setListPractice, setReviewModeInfo])
+
+  const nextHotkeyHandler = useCallback(() => {
+    if (isMarkdownPractice) {
+      mdNextButtonHandler()
+    } else {
+      nextButtonHandler()
+    }
+  }, [isMarkdownPractice, mdNextButtonHandler, nextButtonHandler])
 
   useHotkeys(
     'enter',
     () => {
-      nextButtonHandler()
+      nextHotkeyHandler()
     },
     { preventDefault: true },
   )
@@ -203,6 +300,21 @@ const ResultScreen = () => {
     },
     { preventDefault: true },
   )
+  useHotkeys(
+    '1',
+    () => {
+      void appendErrorsAndNext(inputErrorWords)
+    },
+    { preventDefault: true, enabled: !isReviewMode && (isMarkdownPractice ? !isMarkdownLastChapter : !isLastChapter) },
+  )
+
+  useHotkeys(
+    '2',
+    () => {
+      void appendErrorsAndNext(wrongWords)
+    },
+    { preventDefault: true, enabled: !isReviewMode && (isMarkdownPractice ? !isMarkdownLastChapter : !isLastChapter) },
+  )
 
   const handleOpenInfoPanel = useCallback(
     (modalType: InfoPanelType) => {
@@ -227,7 +339,9 @@ const ResultScreen = () => {
         <div className="flex h-screen items-center justify-center">
           <div className="my-card fixed flex w-[90vw] max-w-6xl flex-col overflow-hidden rounded-3xl bg-white pb-14 pl-10 pr-5 pt-10 shadow-lg dark:bg-gray-800 md:w-4/5 lg:w-3/5">
             <div className="text-center font-sans text-xl font-normal text-gray-900 dark:text-gray-400 md:text-2xl">
-              {`${currentDictInfo.name} ${isReviewMode ? '错题复习' : '第' + (currentChapter + 1) + '章'}`}
+              {isMarkdownPractice && markdownPractice
+                ? `${markdownPractice.name} 第 ${currentChapter + 1} 章`
+                : `${currentDictInfo.name} ${isReviewMode ? '错题复习' : '第' + (currentChapter + 1) + '章'}`}
             </div>
             <button className="absolute right-7 top-5" onClick={exitButtonHandler}>
               <IconX className="text-gray-400" />
@@ -250,7 +364,7 @@ const ResultScreen = () => {
               </div>
               <div className="ml-2 flex flex-col items-center justify-end gap-3 text-xl">
                 <AuthorButton />
-                {!isReviewMode && (
+                {!isReviewMode && !isMarkdownPractice && (
                   <>
                     <ShareButton />
                     <IexportWords fontSize={18} className="cursor-pointer text-gray-500" onClick={exportWords}></IexportWords>
@@ -295,7 +409,7 @@ const ResultScreen = () => {
               </div>
             </div>
             <div className="mt-10 flex w-full justify-center gap-5 px-5 text-xl">
-              {!isReviewMode && (
+              {!isReviewMode && !isMarkdownPractice && (
                 <>
                   <Tooltip content="快捷键：shift + enter">
                     <button
@@ -319,7 +433,7 @@ const ResultScreen = () => {
                   </Tooltip>
                 </>
               )}
-              {!isLastChapter && !isReviewMode && (
+              {!isLastChapter && (!isReviewMode || listPractice) && !isMarkdownPractice && (
                 <Tooltip content="快捷键：enter">
                   <button
                     className={`{ isLastChapter ? 'cursor-not-allowed opacity-50' : ''} my-btn-primary h-12 text-base font-bold `}
@@ -332,7 +446,7 @@ const ResultScreen = () => {
                 </Tooltip>
               )}
 
-              {isReviewMode && (
+              {isReviewMode && (!listPractice || isListLastChapter) && (
                 <button
                   className="my-btn-primary h-12 text-base font-bold"
                   type="button"
@@ -341,6 +455,31 @@ const ResultScreen = () => {
                 >
                   练习其他章节
                 </button>
+              )}
+
+              {isMarkdownPractice && (
+                <>
+                  {!isMarkdownLastChapter && (
+                    <button className="my-btn-primary h-12 text-base font-bold" type="button" onClick={mdNextButtonHandler} title="下一章">
+                      下一章
+                    </button>
+                  )}
+                  <button
+                    className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
+                    type="button"
+                    onClick={repeatMarkdownHandler}
+                  >
+                    再练一次
+                  </button>
+                  <button
+                    className="my-btn-primary h-12 text-base font-bold"
+                    type="button"
+                    onClick={exitButtonHandler}
+                    title="返回 Markdown 页面"
+                  >
+                    返回 Markdown 页
+                  </button>
+                </>
               )}
             </div>
           </div>

@@ -1,0 +1,12 @@
+{
+  "prompts": [
+    "md-contract.txt",
+    "word-list-md.txt",
+    "article-md.txt",
+    "mistakes-projection.txt",
+    "text-translation.txt",
+    "mistakes-sentences.txt",
+    "no-example-sentences.txt",
+    "wildcard-patterns.txt"
+  ]
+}

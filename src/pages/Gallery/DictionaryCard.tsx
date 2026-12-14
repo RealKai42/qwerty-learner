@@ -1,4 +1,4 @@
-import { currentChapterAtom, currentDictIdAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, markdownPracticeAtom } from '@/store'
 import type { Dictionary } from '@/typings'
 import { useAtom, useSetAtom } from 'jotai'
 import type React from 'react'
@@ -9,6 +9,7 @@ const DictionaryCard: React.FC<DictionaryCardProps> = ({ dictionary }) => {
   const buttonRef = useRef<HTMLButtonElement>(null)
   const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
   const setCurrentChapter = useSetAtom(currentChapterAtom)
+  const setMarkdownPractice = useSetAtom(markdownPracticeAtom)
 
   useEffect(() => {
     if (currentDictId === dictionary.id && buttonRef.current !== null) {
@@ -25,6 +26,7 @@ const DictionaryCard: React.FC<DictionaryCardProps> = ({ dictionary }) => {
       className="relative w-48 overflow-hidden rounded-md border border-gray-300 bg-gray-50 p-4 text-left shadow-lg focus:outline-none dark:border-gray-500 dark:bg-gray-700 dark:bg-opacity-10 "
       type="button"
       onClick={() => {
+        setMarkdownPractice(null)
         setCurrentDictId(dictionary.id)
         setCurrentChapter(0)
       }}

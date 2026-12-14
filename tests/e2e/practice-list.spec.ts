@@ -1,10 +1,10 @@
-import { test, expect, Page } from '@playwright/test'
+import { Page, expect, test } from '@playwright/test'
 
 test.describe('Practice List', () => {
   test.beforeEach(async ({ page }) => {
     test.slow()
     await page.goto('/')
-    await page.getByLabel('关闭提示').click()
+    if (await page.getByLabel('关闭提示').count()) await page.getByLabel('关闭提示').click()
     await page.waitForTimeout(1000)
 
     // should use testId

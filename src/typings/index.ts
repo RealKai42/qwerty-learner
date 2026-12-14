@@ -1,3 +1,6 @@
+import type { WordPracticeStats } from '@/core/practice/level'
+import type { MdReadMode } from '@/utils/markdown/parser'
+
 export * from './resource'
 
 export type PronunciationType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'hapin' | 'kk' | 'id'
@@ -27,9 +30,40 @@ export type Word = {
   notation?: string
 }
 
+export type MarkdownWordMeta = {
+  /** 所属单元在词单中的序号 */
+  unitIndex: number
+  /** 当前练习词在该单元内的序号 */
+  boldIndex: number
+  /** 该单元的练习词总数 */
+  boldCount: number
+  /** 单元原始 markdown 源码 */
+  unitSource: string
+  /** 该单元内的全部练习词，用于渲染未练习 / 已完成的加粗词 */
+  unitWords: string[]
+  /** 该 token 来自 @tipa 代码块：大小写敏感、跳过朗读 */
+  isTipa?: boolean
+  /** 单元默认朗读范围；缺省 all */
+  readMode?: MdReadMode
+}
+
 export type WordWithIndex = Word & {
   // 在 chapter 中的原始索引
   index: number
+  // Markdown 练习的单元上下文，普通词库练习时为 undefined
+  markdown?: MarkdownWordMeta
+  // 错词加练追加的副本，不计入本次统计
+  retry?: boolean
+  // 副本对应的原词索引，用于撤销错题时同步移除加练
+  retrySourceIndex?: number
+  // 词单练习：来源条目 id 与该条目的统计快照
+  entryId?: number
+  entryStats?: WordPracticeStats
+}
+
+export type MarkdownPracticeInfo = {
+  listId: number
+  name: string
 }
 
 export type InfoPanelType = 'donate' | 'vsc' | 'community' | 'redBook'

@@ -1,6 +1,6 @@
 import type { TErrorWordData } from '../hooks/useErrorWords'
 import { Button } from '@/components/ui/button'
-import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, listPracticeAtom, reviewModeInfoAtom } from '@/store'
 import type { Dictionary } from '@/typings'
 import { timeStamp2String } from '@/utils'
 import { generateNewWordReviewRecord, useGetLatestReviewRecord } from '@/utils/db/review-record'
@@ -12,6 +12,7 @@ import MdiRobotAngry from '~icons/mdi/robot-angry'
 export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[]; dict: Dictionary }) {
   const latestReviewRecord = useGetLatestReviewRecord(dict.id)
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
+  const setListPractice = useSetAtom(listPracticeAtom)
   const setCurrentDictId = useSetAtom(currentDictIdAtom)
   const navigate = useNavigate()
   const setCurrentChapter = useSetAtom(currentChapterAtom)
@@ -21,6 +22,7 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
     setCurrentChapter(-1)
 
     const record = await generateNewWordReviewRecord(dict.id, errorData)
+    setListPractice(null)
     setReviewModeInfo({ isReviewMode: true, reviewRecord: record })
     navigate('/')
   }
@@ -29,6 +31,7 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
     setCurrentDictId(dict.id)
     setCurrentChapter(-1)
 
+    setListPractice(null)
     setReviewModeInfo({ isReviewMode: true, reviewRecord: latestReviewRecord })
     navigate('/')
   }

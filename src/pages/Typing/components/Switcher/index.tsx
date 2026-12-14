@@ -12,13 +12,16 @@ import { CTRL } from '@/utils'
 import { useAtom } from 'jotai'
 import { useContext } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
+import { useNavigate } from 'react-router-dom'
 import IconMoon from '~icons/heroicons/moon-solid'
 import IconSun from '~icons/heroicons/sun-solid'
+import IconApps from '~icons/tabler/apps'
 import IconLanguage from '~icons/tabler/language'
 import IconLanguageOff from '~icons/tabler/language-off'
 
 export default function Switcher() {
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)
+  const navigate = useNavigate()
   const { state, dispatch } = useContext(TypingContext) ?? {}
 
   const changeDarkModeState = () => {
@@ -69,6 +72,21 @@ export default function Switcher() {
 
       <Tooltip content="错题本">
         <ErrorBookButton />
+      </Tooltip>
+
+      <Tooltip content="学习工具">
+        <button
+          type="button"
+          onClick={(event) => {
+            navigate('/center')
+            event.currentTarget.blur()
+          }}
+          className="flex items-center justify-center rounded p-[2px] text-lg text-indigo-500 outline-none transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white"
+          title="打开学习工具"
+          aria-label="打开学习工具"
+        >
+          <IconApps className="icon" />
+        </button>
       </Tooltip>
 
       <Tooltip className="h-7 w-7" content="查看数据统计">
