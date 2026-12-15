@@ -26,6 +26,17 @@ const chinaExam: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+    id: 'cet6-high-freq',
+    name: 'CET-6 高频词',
+    description: '大学英语六级真题高频词总榜（按真题句频降序）',
+    category: '中国考试',
+    tags: ['大学英语'],
+    url: '/dicts/CET6_HighFreq.json',
+    length: 2143,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
     id: 'xinghuoqiaoji_4',
     name: '四级巧记速记',
     description: '四级巧记速记',
