@@ -3,17 +3,19 @@ import Chapter from '../Chapter'
 import { ErrorTable } from '../ErrorTable'
 import { getRowsFromErrorWordData } from '../ErrorTable/columns'
 import { ReviewDetail } from '../ReviewDetail'
+import { useDictPlace } from '../hooks/useDictPlace'
 import useErrorWordData from '../hooks/useErrorWords'
 import { DialogTitle } from '@/components/ui/dialog'
 import { ScrollArea } from '@/components/ui/scroll-area'
+import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
 import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
-import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { openChapterAtom } from '@/store/dictPlaceAtom'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
 import range from '@/utils/range'
-import { useAtom, useSetAtom } from 'jotai'
+import { useSetAtom } from 'jotai'
 import { useCallback, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -32,15 +34,15 @@ const tabs = [
 
 export default function DictDetail({ dictionary: dict }: { dictionary: Dictionary }) {
   const { t } = useTranslation()
-  const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
-  const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
+  const { place, isLoading: isPlaceLoading } = useDictPlace(dict)
+  const openChapter = useSetAtom(openChapterAtom)
   const [curTab, setCurTab] = useState<Tab>(Tab.Chapters)
-  const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const navigate = useNavigate()
   const { deleteWordRecord } = useDeleteWordRecord()
   const [reload, setReload] = useState(false)
 
-  const chapter = useMemo(() => (dict.id === currentDictId ? currentChapter : 0), [currentChapter, currentDictId, dict.id])
+  // No chapter is marked until the place is known, so that the list does not jump.
+  const chapter = place?.chapter ?? (isPlaceLoading ? undefined : 0)
   const { errorWordData, isLoading, error } = useErrorWordData(dict, reload)
 
   const tableData = useMemo(() => {
@@ -57,12 +59,10 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
 
   const onChangeChapter = useCallback(
     (index: number) => {
-      setCurrentDictId(dict.id)
-      setCurrentChapter(index)
-      setReviewModeInfo((old) => ({ ...old, isReviewMode: false }))
+      openChapter({ dictId: dict.id, chapter: index, progress: place?.progress ?? null })
       navigate('/')
     },
-    [dict.id, navigate, setCurrentChapter, setCurrentDictId, setReviewModeInfo],
+    [dict.id, navigate, openChapter, place?.progress],
   )
 
   const handleTabChange = useCallback(
@@ -82,24 +82,31 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
       <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">
         {t('gallery.detail', { description: getDictionaryDescription(dict), words: dict.length, chapters: dict.chapterCount })}
       </p>
-      <ToggleGroup
-        type="single"
-        value={curTab}
-        onValueChange={handleTabChange}
-        aria-label={t('gallery.content')}
-        className="mb-4 mt-5 justify-start gap-1"
-      >
-        {(errorWordData.length > 0 ? tabs : tabs.slice(0, 1)).map(({ value, name }) => (
-          <ToggleGroupItem
-            key={value}
-            value={value}
-            disabled={curTab === value}
-            className="h-8 px-3 text-gray-600 disabled:opacity-100 data-[state=on]:text-gray-900 dark:text-gray-300 dark:data-[state=on]:bg-gray-700 dark:data-[state=on]:text-gray-100"
-          >
-            {t(name)}
-          </ToggleGroupItem>
-        ))}
-      </ToggleGroup>
+      <div className="mb-4 mt-5 flex items-center justify-between gap-3">
+        <ToggleGroup
+          type="single"
+          value={curTab}
+          onValueChange={handleTabChange}
+          aria-label={t('gallery.content')}
+          className="shrink-0 justify-start gap-1"
+        >
+          {(errorWordData.length > 0 ? tabs : tabs.slice(0, 1)).map(({ value, name }) => (
+            <ToggleGroupItem
+              key={value}
+              value={value}
+              disabled={curTab === value}
+              className="h-8 px-3 text-gray-600 disabled:opacity-100 data-[state=on]:text-gray-900 dark:text-gray-300 dark:data-[state=on]:bg-gray-700 dark:data-[state=on]:text-gray-100"
+            >
+              {t(name)}
+            </ToggleGroupItem>
+          ))}
+        </ToggleGroup>
+        {place && curTab === Tab.Chapters && (
+          <button type="button" className={`min-w-0 ${PRIMARY_BUTTON}`} onClick={() => onChangeChapter(place.chapter)}>
+            <span className="truncate">{t('gallery.continue', { name: getChapterName(dict, place.chapter) })}</span>
+          </button>
+        )}
+      </div>
       <div className="flex">
         <Tabs value={curTab} className="h-[min(30rem,60vh)] w-full ">
           <TabsContent value={Tab.Chapters} className="h-full ">
@@ -112,6 +119,7 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
                     checked={chapter === index}
                     dictID={dict.id}
                     name={getChapterName(dict, index)}
+                    wordInProgress={place?.progress?.chapter === index ? place.progress.index + 1 : undefined}
                     onChange={onChangeChapter}
                   />
                 ))}
