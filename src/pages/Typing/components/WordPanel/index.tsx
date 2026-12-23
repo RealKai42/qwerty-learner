@@ -12,6 +12,7 @@ import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { currentDictInfoAtom, isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, reviewModeInfoAtom } from '@/store'
 import type { Word } from '@/typings'
+import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -98,6 +99,10 @@ export default function WordPanel() {
     [dispatch],
   )
 
+  // Without a keyboard, people still read through the words with the arrows. A text area starts from the start button instead.
+  const canBrowse = isShowPrevAndNextWord && !usesTextArea(currentLanguage)
+  const onBrowse = useCallback(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }), [dispatch])
+
   useActionHotkey('prevWord', () => onSkipWord('prev'))
   useActionHotkey('nextWord', () => onSkipWord('next'))
 
@@ -124,7 +129,7 @@ export default function WordPanel() {
         )}
       </div>
       <div className="flex w-full flex-grow flex-col items-center justify-center">
-        {isWaitingForKeyboard && <KeyboardNotice />}
+        {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? onBrowse : undefined} />}
         {currentWord && (
           <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
             {!state.isTyping && (

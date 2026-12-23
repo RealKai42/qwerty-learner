@@ -98,9 +98,67 @@ test('a dictionary that can use the on-screen keyboard still starts with a tap',
   await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('jsArray')))
   await openOnTouchDevice(page, tablet)
 
-  await page.getByRole('button', { name: '开始', exact: true }).click()
+  await page.getByRole('button', { name: '开始', exact: true }).dispatchEvent('click')
   await expect(page.getByRole('heading', { name: '练习需要键盘' })).toBeHidden()
   await expect(page.locator('textarea')).toBeFocused()
+})
+
+test('typing with the on-screen keyboard ends the notice, but only where that keyboard works', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('jsArray')))
+  await openOnTouchDevice(page, tablet)
+  const notice = page.getByRole('heading', { name: '练习需要键盘' })
+  const pressButton = (name: string) => page.getByRole('button', { name, exact: true }).dispatchEvent('click')
+
+  await pressButton('开始')
+  await expect(page.locator('textarea')).toBeFocused()
+  // Sends text without key presses, as an on-screen keyboard does.
+  await page.keyboard.insertText('a')
+  await pressButton('暂停')
+  await expect(page.getByText(/按任意键(开始|继续)/)).toBeVisible()
+  await expect(notice).toBeHidden()
+
+  // Another tab changes to a dictionary that reads key presses.
+  await page.evaluate(() => {
+    const newValue = JSON.stringify('cet4')
+    window.dispatchEvent(new StorageEvent('storage', { key: 'currentDict', newValue, storageArea: localStorage }))
+  })
+  await expect(notice).toBeVisible()
+})
+
+test('the words can be read without a keyboard', async ({ page }) => {
+  await openOnTouchDevice(page, tablet)
+  const notice = page.getByRole('heading', { name: '练习需要键盘' })
+  await page.getByRole('button', { name: '先翻看单词' }).dispatchEvent('click')
+  await expect(notice).toBeHidden()
+
+  const word = await readWord(page)
+  await page.getByText('explosive', { exact: true }).dispatchEvent('click')
+  await expect.poll(() => readWord(page)).toBe('explosive')
+  expect(word).not.toBe('explosive')
+
+  // Reading does not mean that there is a keyboard.
+  await page.getByRole('button', { name: '暂停', exact: true }).dispatchEvent('click')
+  await expect(notice).toBeVisible()
+  await expect(page.getByRole('button', { name: '开始', exact: true })).toBeDisabled()
+})
+
+test('a tap on the disabled start button does not offer a restart', async ({ page }) => {
+  await openOnTouchDevice(page, tablet)
+  await expect(page.getByRole('button', { name: '开始', exact: true })).toBeDisabled()
+  await expect(page.getByRole('button', { name: '重新开始', includeHidden: true })).toHaveCount(0)
+
+  await page.keyboard.press('a')
+  await expect(page.getByRole('button', { name: '重新开始', includeHidden: true })).toHaveCount(1)
+})
+
+test('a touch laptop with a mouse can start with a click', async ({ page }) => {
+  await openOnTouchDevice(page, { width: 1280, height: 800 })
+  await expect(page.getByRole('heading', { name: '练习需要键盘' })).toBeVisible()
+
+  await page.mouse.move(600, 300)
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await page.getByRole('button', { name: '开始', exact: true }).click()
+  await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible()
 })
 
 test('turning the phone moves between its page and practice', async ({ page }) => {
