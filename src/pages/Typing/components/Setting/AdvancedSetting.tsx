@@ -2,14 +2,17 @@ import SettingScroll from './SettingScroll'
 import styles from './index.module.css'
 import {
   currentDictInfoAtom,
+  errorHandleConfigAtom,
   isIgnoreCaseAtom,
   isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
   isShowPrevAndNextWordAtom,
   isTextSelectableAtom,
   randomConfigAtom,
+  wordCompletionPauseConfigAtom,
 } from '@/store'
 import { Switch } from '@headlessui/react'
+import * as Slider from '@radix-ui/react-slider'
 import { useAtom, useAtomValue } from 'jotai'
 import { useCallback } from 'react'
 
@@ -20,6 +23,8 @@ export default function AdvancedSetting() {
   const [isTextSelectable, setIsTextSelectable] = useAtom(isTextSelectableAtom)
   const [isShowAnswerOnHover, setIsShowAnswerOnHover] = useAtom(isShowAnswerOnHoverAtom)
   const [isKunreiShikiEnabled, setIsKunreiShikiEnabled] = useAtom(isKunreiShikiEnabledAtom)
+  const [errorHandleConfig, setErrorHandleConfig] = useAtom(errorHandleConfigAtom)
+  const [completionPauseConfig, setCompletionPauseConfig] = useAtom(wordCompletionPauseConfigAtom)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
 
   const onToggleRandom = useCallback(
@@ -106,6 +111,79 @@ export default function AdvancedSetting() {
               isShowPrevAndNextWord ? '开启' : '关闭'
             }`}</span>
           </div>
+        </div>
+        <div className={styles.section}>
+          <span className={styles.sectionLabel}>输错后保留输入</span>
+          <span className={styles.sectionDescription}>开启后，输错时不会清空，可以按退格键修改，全部正确后进入下一个单词</span>
+          <div className={styles.switchBlock}>
+            <Switch
+              checked={errorHandleConfig.type === 'continue'}
+              onChange={(checked: boolean) => setErrorHandleConfig((old) => ({ ...old, type: checked ? 'continue' : 'clear' }))}
+              aria-label="输错后保留输入"
+              className="switch-root"
+            >
+              <span aria-hidden="true" className="switch-thumb" />
+            </Switch>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`保留输入已${
+              errorHandleConfig.type === 'continue' ? '开启' : '关闭'
+            }`}</span>
+          </div>
+        </div>
+        <div className={styles.section}>
+          <span className={styles.sectionLabel}>完成单词后停顿</span>
+          <span className={styles.sectionDescription}>开启后，输入正确会停顿一会儿再进入下一个单词，按空格可以直接继续</span>
+          <div className={styles.switchBlock}>
+            <Switch
+              checked={completionPauseConfig.isOpen}
+              onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpen: checked }))}
+              aria-label="完成单词后停顿"
+              className="switch-root"
+            >
+              <span aria-hidden="true" className="switch-thumb" />
+            </Switch>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`停顿已${
+              completionPauseConfig.isOpen ? '开启' : '关闭'
+            }`}</span>
+          </div>
+          {completionPauseConfig.isOpen && (
+            <>
+              <div className={styles.block}>
+                <span className={styles.blockLabel}>停顿时长</span>
+                <div className="flex h-5 w-full items-center justify-between">
+                  <Slider.Root
+                    value={[completionPauseConfig.duration]}
+                    min={500}
+                    max={5000}
+                    step={500}
+                    className="slider"
+                    onValueChange={([duration]) => setCompletionPauseConfig((old) => ({ ...old, duration }))}
+                  >
+                    <Slider.Track>
+                      <Slider.Range />
+                    </Slider.Track>
+                    <Slider.Thumb aria-label="停顿时长" />
+                  </Slider.Root>
+                  <span className="ml-4 w-10 text-xs font-normal text-gray-600">{completionPauseConfig.duration / 1000} 秒</span>
+                </div>
+              </div>
+              <div className={styles.block}>
+                <span className={styles.blockLabel}>停顿时再读一遍单词</span>
+              </div>
+              <div className={styles.switchBlock}>
+                <Switch
+                  checked={completionPauseConfig.isOpenPronunciation}
+                  onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpenPronunciation: checked }))}
+                  aria-label="停顿时再读一遍单词"
+                  className="switch-root"
+                >
+                  <span aria-hidden="true" className="switch-thumb" />
+                </Switch>
+                <span className="text-right text-xs font-normal leading-tight text-gray-600">{`朗读已${
+                  completionPauseConfig.isOpenPronunciation ? '开启' : '关闭'
+                }`}</span>
+              </div>
+            </>
+          )}
         </div>
         <div className={styles.section}>
           <span className={styles.sectionLabel}>是否忽略大小写</span>

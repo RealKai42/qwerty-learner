@@ -16,11 +16,13 @@ import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import {
   currentChapterAtom,
   currentDictInfoAtom,
+  errorHandleConfigAtom,
   isIgnoreCaseAtom,
   isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
   pronunciationIsOpenAtom,
+  wordCompletionPauseConfigAtom,
   wordDictationConfigAtom,
 } from '@/store'
 import type { Word } from '@/typings'
@@ -52,6 +54,8 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
+  const canCorrectInput = useAtomValue(errorHandleConfigAtom).type === 'continue'
+  const completionPauseConfig = useAtomValue(wordCompletionPauseConfigAtom)
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
   const saveWordRecord = useSaveWordRecord()
   // const wordLogUploader = useMixPanelWordLogUploader(state)
@@ -80,6 +84,12 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     return () => window.clearTimeout(imeTipTimerRef.current)
   }, [])
   const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
+  /** The input length that has been judged. A shorter input means that the user deleted letters. */
+  const judgedLengthRef = useRef(0)
+  /** Set while the finished word stays on show. */
+  const finishPauseRef = useRef<(() => void) | null>(null)
+  const onFinishRef = useRef(onFinish)
+  onFinishRef.current = onFinish
   const saveWordRecordRef = useRef(saveWordRecord)
   saveWordRecordRef.current = saveWordRecord
   const pendingRecordRef = useRef({
@@ -156,7 +166,18 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
             return
           }
 
+          if (wordState.isFinished) {
+            // The word is on show before the next one. Space moves on at once.
+            if (updateAction.value === ' ') {
+              updateAction.event.preventDefault()
+              finishPauseRef.current?.()
+            }
+            return
+          }
+
           if (wordState.hasWrong) return
+          // A full word with a mistake waits for Backspace.
+          if (canCorrectInput && wordState.inputWord.length >= wordState.displayWord.length) return
 
           if (updateAction.value === ' ') {
             updateAction.event.preventDefault()
@@ -170,11 +191,23 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           }
           break
 
+        case 'delete':
+          if (!canCorrectInput || wordState.isFinished) return
+
+          setWordState((state) => {
+            if (state.inputWord.length === 0) return
+            state.inputWord = state.inputWord.slice(0, -updateAction.length)
+            const start = state.inputWord.length
+            state.letterStates = state.letterStates.map((letterState, index) => (index < start ? letterState : 'normal'))
+            state.letterTimeArray = state.letterTimeArray.slice(0, start)
+          })
+          break
+
         default:
           console.warn('unknown update type', updateAction)
       }
     },
-    [wordState.hasWrong, setWordState],
+    [canCorrectInput, wordState.hasWrong, wordState.isFinished, wordState.inputWord.length, wordState.displayWord.length, setWordState],
   )
 
   const handleUpdateInput = useCallback(
@@ -267,6 +300,10 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
 
   useEffect(() => {
     const inputLength = wordState.inputWord.length
+    const isDeleting = inputLength < judgedLengthRef.current
+    judgedLengthRef.current = inputLength
+    if (isDeleting) return
+
     /**
      * TODO: 当用户输入错误时，会报错
      * Cannot update a component (`App`) while rendering a different component (`WordComponent`). To locate the bad setState() call inside `WordComponent`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render
@@ -284,10 +321,14 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
       isEqual = isIgnoreCase ? inputChar.toLowerCase() === correctChar.toLowerCase() : inputChar === correctChar
     }
 
+    const hasMistakeBefore = canCorrectInput && wordState.letterStates.slice(0, inputLength - 1).includes('wrong')
+    // After a mistake the input is no longer valid romaji, so the next letters are compared one by one.
     // Match against the word itself. The displayed word follows the spelling typed so far.
     const matchedSpelling =
-      currentLanguage === 'romaji' ? matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), wordState.inputWord, isIgnoreCase) : null
-    if (currentLanguage === 'romaji') isEqual = matchedSpelling !== null
+      currentLanguage === 'romaji' && !hasMistakeBefore
+        ? matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), wordState.inputWord, isIgnoreCase)
+        : null
+    if (currentLanguage === 'romaji' && !hasMistakeBefore) isEqual = matchedSpelling !== null
     const displayWord = matchedSpelling ?? wordState.displayWord
 
     if (isEqual) {
@@ -304,7 +345,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
         state.correctCount += 1
       })
 
-      if (inputLength >= displayWord.length) {
+      if (inputLength >= displayWord.length && !hasMistakeBefore) {
         // 完成输入时
         setWordState((state) => {
           state.letterStates[inputLength - 1] = 'correct'
@@ -325,10 +366,14 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
       playBeepSound()
       setWordState((state) => {
         state.letterStates[inputLength - 1] = 'wrong'
-        state.hasWrong = true
         state.hasMadeInputWrong = true
         state.wrongCount += 1
-        state.letterTimeArray = []
+        if (canCorrectInput) {
+          state.letterTimeArray.push(Date.now())
+        } else {
+          state.hasWrong = true
+          state.letterTimeArray = []
+        }
 
         if (state.letterMistake[inputLength - 1]) {
           state.letterMistake[inputLength - 1].push(inputChar)
@@ -377,7 +422,22 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
         letterMistake: wordState.letterMistake,
       })
     }
-    onFinish()
+    if (!completionPauseConfig.isOpen) {
+      onFinish()
+      return
+    }
+
+    if (completionPauseConfig.isOpenPronunciation) wordPronunciationIconRef.current?.play()
+    const timer = window.setTimeout(() => finishPauseRef.current?.(), completionPauseConfig.duration)
+    finishPauseRef.current = () => {
+      finishPauseRef.current = null
+      window.clearTimeout(timer)
+      onFinishRef.current()
+    }
+    return () => {
+      finishPauseRef.current = null
+      window.clearTimeout(timer)
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wordState.isFinished])
 
