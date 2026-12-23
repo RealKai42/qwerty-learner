@@ -1,24 +1,25 @@
 import { getDictionaryName } from '@/i18n/dictionary'
+import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
-import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
+import type { PracticeListId, PracticeWord } from '@/store/wordBookAtom'
+import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { ChapterProgress } from '@/typings'
 import { getChapterName } from '@/utils'
-import type { IWordBookEntry } from '@/utils/db/record'
-import { useAtom, useAtomValue, useSetAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import { useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
 
-export function useWordBookPractice() {
+/** Practices the words of the word book or the error book, and goes back to the dictionary from before. */
+export function useListPractice() {
   const [practice, setPractice] = useAtom(wordBookPracticeAtom)
   const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const [progress, setProgress] = useAtom(chapterProgressAtom)
-  const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
+  const [{ isReviewMode, returnTo }, setReviewModeInfo] = useAtom(reviewModeInfoAtom)
   const navigate = useNavigate()
 
-  const isPracticing = currentDictId === WORD_BOOK_ID
-  const previous = isPracticing ? practice.previous : undefined
+  const previous = isPracticeListId(currentDictId) ? practice.previous : undefined
 
   const open = useCallback(
     (dictId: string, chapter: number, progress: ChapterProgress | null) => {
@@ -33,19 +34,16 @@ export function useWordBookPractice() {
   )
 
   const start = useCallback(
-    (words: IWordBookEntry[]) => {
-      // The chapter is -1 while the mistakes of a dictionary are reviewed.
-      const chapter = Math.max(currentChapter, 0)
-      const place = {
-        dictId: currentDictId,
-        chapter,
-        progress,
-        name: `${getDictionaryName(currentDictInfo)} ${getChapterName(currentDictInfo, chapter)}`,
-      }
-      setPractice((old) => ({ words, previous: isPracticing ? old.previous : place }))
-      open(WORD_BOOK_ID, 0, null)
+    (listId: PracticeListId, words: PracticeWord[]) => {
+      // A review has no chapter of its own. It knows the place from before it.
+      const { dictId, chapter } = isReviewMode && returnTo ? returnTo : { dictId: currentDictId, chapter: Math.max(currentChapter, 0) }
+      const dictInfo = idDictionaryMap[dictId] ?? currentDictInfo
+      const place = { dictId, chapter, progress, name: `${getDictionaryName(dictInfo)} ${getChapterName(dictInfo, chapter)}` }
+      // From one list to the other, the way back still leads to the dictionary.
+      setPractice((old) => ({ words, previous: isPracticeListId(dictId) ? old.previous : place }))
+      open(listId, 0, null)
     },
-    [currentChapter, currentDictId, currentDictInfo, isPracticing, open, progress, setPractice],
+    [currentChapter, currentDictId, currentDictInfo, isReviewMode, open, progress, returnTo, setPractice],
   )
 
   const goBack = useCallback(() => {

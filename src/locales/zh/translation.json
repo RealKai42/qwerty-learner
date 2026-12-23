@@ -92,6 +92,10 @@
     "dictionary": "词典"
   },
   "errorBook": {
+    "back": "返回错题本",
+    "preparing": "准备中...",
+    "practiceFailed": "词典加载失败，请检查网络后重试",
+    "nothingToPractice": "这些单词已不在词典里，无法练习",
     "exportFailed": "导出失败，请重试",
     "exporting": "导出中...",
     "export": "导出",

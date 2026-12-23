@@ -2,15 +2,24 @@ import DropdownExport from './DropdownExport'
 import ErrorRow from './ErrorRow'
 import Pagination, { ITEM_PER_PAGE } from './Pagination'
 import RowDetail from './RowDetail'
+import { loadPracticeWords } from './loadPracticeWords'
 import { currentRowDetailAtom } from './store'
 import type { groupedWordRecords } from './type'
+import BackToDictionaryButton from '@/components/BackToDictionaryButton'
+import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import UndoToast from '@/components/UndoToast'
 import SelectBox from '@/components/ui/select-box'
+import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useListPractice } from '@/hooks/useListPractice'
+import { idDictionaryMap } from '@/resources/dictionary'
+import { currentDictInfoAtom } from '@/store'
+import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
+import type { LanguageType } from '@/typings'
 import { db, useDeleteWordRecord } from '@/utils/db'
 import type { IWordRecord, WordRecord } from '@/utils/db/record'
-import { useAtom } from 'jotai'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useAtom, useAtomValue } from 'jotai'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -21,11 +30,25 @@ const SORT_TYPES: ISortType[] = ['desc', 'asc', 'none']
 
 const UNDO_DURATION = 6000
 
+// A dictionary that was removed has no language any more. Its mistakes stay with the English ones.
+const getLanguage = ({ dict }: groupedWordRecords): LanguageType => idDictionaryMap[dict]?.language ?? 'en'
+
 export function ErrorBook() {
   const { t } = useTranslation()
   const [groupedRecords, setGroupedRecords] = useState<groupedWordRecords[]>()
+
+  // As in the word book, each language is a list of its own, because typing rules belong to a language.
+  const currentLanguage = useAtomValue(currentDictInfoAtom).language
+  const [selectedLanguage, setSelectedLanguage] = useState<LanguageType>()
+  const languages = useMemo(() => Array.from(new Set(groupedRecords?.map(getLanguage))), [groupedRecords])
+  const language = [selectedLanguage, currentLanguage].find((item) => item && languages.includes(item)) ?? languages[0]
+  const languageRecords = useMemo(
+    () => groupedRecords?.filter((group) => getLanguage(group) === language) ?? [],
+    [groupedRecords, language],
+  )
+
   const [currentPage, setCurrentPage] = useState(1)
-  const totalPages = Math.ceil((groupedRecords?.length ?? 0) / ITEM_PER_PAGE)
+  const totalPages = Math.ceil(languageRecords.length / ITEM_PER_PAGE)
   const [sortType, setSortType] = useState<ISortType>('desc')
   const navigate = useNavigate()
   const [currentRowDetail, setCurrentRowDetail] = useAtom(currentRowDetailAtom)
@@ -67,16 +90,15 @@ export function ErrorBook() {
   )
 
   const sortedRecords = useMemo(() => {
-    if (!groupedRecords) return []
-    if (sortType === 'none') return groupedRecords
-    return [...groupedRecords].sort((a, b) => {
+    if (sortType === 'none') return languageRecords
+    return [...languageRecords].sort((a, b) => {
       if (sortType === 'asc') {
         return a.wrongCount - b.wrongCount
       } else {
         return b.wrongCount - a.wrongCount
       }
     })
-  }, [groupedRecords, sortType])
+  }, [languageRecords, sortType])
 
   const renderRecords = useMemo(() => {
     const start = (currentPage - 1) * ITEM_PER_PAGE
@@ -100,17 +122,19 @@ export function ErrorBook() {
       .above(0)
       .toArray()
       .then((records) => {
-        const groups: groupedWordRecords[] = []
+        const groupsByKey = new Map<string, groupedWordRecords>()
 
         records.forEach((record) => {
-          let group = groups.find((g) => g.word === record.word && g.dict === record.dict)
+          const key = JSON.stringify([record.word, record.dict])
+          let group = groupsByKey.get(key)
           if (!group) {
             group = { word: record.word, dict: record.dict, records: [], wrongCount: 0 }
-            groups.push(group)
+            groupsByKey.set(key, group)
           }
           group.records.push(record as WordRecord)
         })
 
+        const groups = Array.from(groupsByKey.values())
         groups.forEach((group) => {
           group.wrongCount = group.records.reduce((acc, cur) => {
             acc += cur.wrongCount
@@ -140,32 +164,73 @@ export function ErrorBook() {
     setDeleted(undefined)
   }
 
+  const { start, previous, goBack } = useListPractice()
+  const canPractice = sortedRecords.some(({ dict }) => idDictionaryMap[dict])
+  const [isPreparing, setIsPreparing] = useState(false)
+  // The dictionaries can take a while. A practice must not open after the user has left.
+  const isOpenRef = useRef(true)
+  useEffect(() => {
+    isOpenRef.current = true
+    return () => {
+      isOpenRef.current = false
+    }
+  }, [])
+
+  const startPractice = async () => {
+    setIsPreparing(true)
+    try {
+      const words = await loadPracticeWords(sortedRecords)
+      if (!isOpenRef.current) return
+      if (words.length > 0) start(ERROR_BOOK_ID, words)
+      else alert(t('errorBook.nothingToPractice'))
+    } catch (error) {
+      console.error('Failed to start the practice:', error)
+      if (isOpenRef.current) alert(t('errorBook.practiceFailed'))
+    } finally {
+      setIsPreparing(false)
+    }
+  }
+
   return (
     <>
       <PageFrame
         title={t('header.errorBook')}
-        meta={groupedRecords?.length ? t('wordBook.count', { count: groupedRecords.length }) : undefined}
+        meta={languageRecords.length > 0 ? t('wordBook.count', { count: languageRecords.length }) : undefined}
         actions={
-          groupedRecords?.length ? (
-            <>
-              <SelectBox
-                label={t('errorBook.sort.label')}
-                className="w-40"
-                value={sortType}
-                options={SORT_TYPES.map((value) => ({ value, name: t(`errorBook.sort.${value}`) }))}
-                onChange={setSort}
-              />
-              <DropdownExport renderRecords={sortedRecords} />
-            </>
-          ) : undefined
+          <>
+            {previous && <BackToDictionaryButton name={previous.name} onClick={goBack} />}
+            {languageRecords.length > 0 && (
+              <>
+                <SelectBox
+                  label={t('errorBook.sort.label')}
+                  className="w-40"
+                  value={sortType}
+                  options={SORT_TYPES.map((value) => ({ value, name: t(`errorBook.sort.${value}`) }))}
+                  onChange={setSort}
+                />
+                <DropdownExport renderRecords={sortedRecords} />
+                <button type="button" className={PRIMARY_BUTTON} disabled={!canPractice || isPreparing} onClick={startPractice}>
+                  {t(isPreparing ? 'errorBook.preparing' : 'wordBook.practice')}
+                </button>
+              </>
+            )}
+          </>
         }
         onClose={onBack}
       >
+        <LanguageTabs
+          languages={languages}
+          value={language}
+          onChange={(item) => {
+            setSelectedLanguage(item)
+            setCurrentPage(1)
+          }}
+        />
         {groupedRecords?.length === 0 && <EmptyMessage title={t('errorBook.empty')} detail={t('errorBook.emptyDetail')} />}
         {renderRecords.length > 0 && (
           // The key returns to the top when the page changes.
           <ul
-            key={`${sortType}-${currentPage}`}
+            key={`${language}-${sortType}-${currentPage}`}
             className="customized-scrollbar -mx-2.5 mt-5 flex-1 select-text divide-y divide-gray-200 overflow-y-auto border-t border-gray-200 dark:divide-gray-800 dark:border-gray-800"
           >
             {renderRecords.map((record) => (
