@@ -17,6 +17,7 @@ import useKeySounds from '@/hooks/useKeySounds'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import {
+  activeDictationConfigAtom,
   currentChapterAtom,
   currentDictInfoAtom,
   errorHandleConfigAtom,
@@ -29,7 +30,6 @@ import {
   pronunciationConfigAtom,
   pronunciationIsOpenAtom,
   wordCompletionPauseConfigAtom,
-  wordDictationConfigAtom,
 } from '@/store'
 import type { Word } from '@/typings'
 import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
@@ -85,7 +85,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
-  const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const wordDictationConfig = useAtomValue(activeDictationConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
   const canCorrectInput = useAtomValue(errorHandleConfigAtom).type === 'continue'
@@ -313,6 +313,17 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     setIsHoveringWord(checked)
   }, [])
 
+  // In dictation, a word that needs a look at the answer is not remembered.
+  const isPeekedRef = useRef(false)
+  useLayoutEffect(() => {
+    isPeekedRef.current = false
+  }, [word])
+  useLayoutEffect(() => {
+    if (isHoveringWord && isShowAnswerOnHover && wordDictationConfig.isOpen && state.isTyping && !wordState.isFinished) {
+      isPeekedRef.current = true
+    }
+  }, [word, isHoveringWord, isShowAnswerOnHover, wordDictationConfig.isOpen, state.isTyping, wordState.isFinished])
+
   useHoldHotkey('peek', handleHoverWord)
   useActionHotkey('pronounce', () => {
     if (state.isTyping) wordPronunciationIconRef.current?.play()
@@ -472,6 +483,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         wrongCount: wordState.wrongCount,
         letterTimeArray: wordState.letterTimeArray,
         letterMistake: wordState.letterMistake,
+        isPeeked: isPeekedRef.current,
       })
     }
     if (!completionPauseConfig.isOpen) {

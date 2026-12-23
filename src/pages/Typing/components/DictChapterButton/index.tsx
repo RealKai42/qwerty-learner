@@ -1,8 +1,11 @@
 import { TypingContext, TypingStateActionType } from '../../store'
+import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON } from '@/components/ui/styles'
+import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
+import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
 import range from '@/utils/range'
 import { Listbox, Transition } from '@headlessui/react'
@@ -24,6 +27,8 @@ export const DictChapterButton = () => {
   const wasTypingRef = useRef(false)
   const shouldResumeRef = useRef(false)
   const chapterCount = currentDictInfo.chapterCount
+  const isDailyReview = currentDictInfo.id === DAILY_REVIEW_ID
+  const { previous, goBack } = useListPractice()
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
   const chooseChapter = (chapter: number) => {
@@ -47,10 +52,12 @@ export const DictChapterButton = () => {
         <NavLink className={CHIP} to="/gallery">
           <span className="max-w-[8rem] truncate lg:max-w-[16rem]">{getDictionaryName(currentDictInfo)}</span>
           {isReviewMode && <span className="shrink-0">{t('header.reviewMode')}</span>}
-          <IconChevronDown className="h-3.5 w-3.5 shrink-0 text-gray-400" />
+          <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
         </NavLink>
       </Tooltip>
-      {!isReviewMode && (
+      {/* The review has one chapter, and no page of its own that leads back. */}
+      {isDailyReview && previous && <BackToDictionaryButton name={previous.name} shortText={t('dailyReview.back')} onClick={goBack} />}
+      {!isReviewMode && !isDailyReview && (
         <Tooltip content={t('header.switchChapter')} placement="bottom" className="shrink-0">
           <Listbox value={currentChapter} onChange={chooseChapter}>
             {({ open }) => (
@@ -59,7 +66,7 @@ export const DictChapterButton = () => {
                 {/* A focused button would take the next Space or Enter from the practice. */}
                 <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
                   {getChapterName(currentDictInfo, currentChapter)}
-                  <IconChevronDown className="h-3.5 w-3.5 text-gray-400" />
+                  <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
                 </Listbox.Button>
                 <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
                   <Listbox.Options className={`listbox-options z-30 !max-h-[60vh] ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>

@@ -1,0 +1,178 @@
+import type { WordSchedule } from './schedule'
+import { addRecord, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
+import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import { idDictionaryMap } from '@/resources/dictionary'
+import type { PracticeWord } from '@/store/wordBookAtom'
+import type { LanguageType } from '@/typings'
+import { db } from '@/utils/db'
+import { isKnownWord } from '@/utils/db/known-words'
+import type { IWordRecord } from '@/utils/db/record'
+
+/** How many words one review has. */
+export const DAILY_REVIEW_LENGTH = 20
+/** How many records are read at once. Reading all of them would stop the page for long-time users. */
+const CHUNK_LENGTH = 2000
+const STORAGE_KEY = 'dailyReview'
+
+/**
+ * The schedule is worked out from the practice records and is not saved, so that it cannot disagree with them,
+ * and an older version, a backup or an import needs nothing new.
+ */
+type Schedule = {
+  words: Map<string, WordSchedule>
+  practiceDays: Set<number>
+  lastId: number
+  recordCount: number
+}
+
+type SavedRecord = IWordRecord & { id: number }
+
+const createSchedule = (): Schedule => ({ words: new Map(), practiceDays: new Set(), lastId: 0, recordCount: 0 })
+
+let schedule = createSchedule()
+let pendingRead: Promise<unknown> = Promise.resolve()
+
+async function readNewRecords() {
+  // Deleted records or an import. The schedule cannot be turned back, so it starts over.
+  if ((await db.wordRecords.count()) < schedule.recordCount) schedule = createSchedule()
+
+  for (;;) {
+    const records = (await db.wordRecords.where(':id').above(schedule.lastId).limit(CHUNK_LENGTH).toArray()) as SavedRecord[]
+    records.forEach((record) => {
+      schedule.recordCount += 1
+      schedule.lastId = record.id
+      schedule.practiceDays.add(toDay(new Date(record.timeStamp * 1000)))
+      const language = idDictionaryMap[record.dict]?.language
+      if (!language) return
+      const key = getScheduleKey(language, record.word)
+      schedule.words.set(key, addRecord(schedule.words.get(key), record, language))
+    })
+    if (records.length < CHUNK_LENGTH) return
+  }
+}
+
+/** The schedule with all records so far. */
+async function getSchedule(): Promise<Schedule> {
+  // One after the other, or two readers would count a record twice.
+  const read = pendingRead.catch(() => undefined).then(readNewRecords)
+  pendingRead = read
+  await read
+  return schedule
+}
+
+/** Call after the records are replaced. */
+export function resetSchedule() {
+  schedule = createSchedule()
+}
+
+type SavedReview = {
+  day: number
+  /** The words of the last review of today, for each language. */
+  words: Partial<Record<LanguageType, string[]>>
+  /** Words that their dictionary no longer has, so that they are not offered every day. */
+  missing: string[]
+}
+
+function readSavedReview(today: number): SavedReview {
+  try {
+    const saved: Partial<SavedReview> = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
+    return { day: today, words: saved.day === today ? saved.words ?? {} : {}, missing: saved.missing ?? [] }
+  } catch {
+    return { day: today, words: {}, missing: [] }
+  }
+}
+
+function saveReview(review: SavedReview) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(review))
+  } catch {
+    // The storage is blocked or full. Then the button offers a new review instead of the rest of this one.
+  }
+}
+
+async function getDueWords(language: LanguageType) {
+  const { words } = await getSchedule()
+  const today = toDay(new Date())
+  const saved = readSavedReview(today)
+  const missing = new Set(saved.missing)
+  const isDue = ({ word, dueDay, ...item }: WordSchedule) =>
+    item.language === language &&
+    dueDay <= today &&
+    !missing.has(getScheduleKey(language, word)) &&
+    !isKnownWord({ name: word, trans: [], usphone: '', ukphone: '' }, language)
+
+  const due = sortDueWords(Array.from(words.values()).filter(isDue))
+  const started = saved.words[language]
+  const startedWords = started && new Set(started)
+  return { saved, due, rest: startedWords && due.filter(({ word }) => startedWords.has(word)) }
+}
+
+/** How many words are left for today. Once the review is done, no more words are offered until tomorrow. */
+export async function countTodaysReview(language: LanguageType): Promise<number> {
+  const { due, rest } = await getDueWords(language)
+  return Math.min((rest ?? due).length, DAILY_REVIEW_LENGTH)
+}
+
+/**
+ * The words of the review: the rest of the one from today, or else a new one. With `isMore`, always a new one.
+ * Throws when a dictionary can't be loaded.
+ */
+export async function startTodaysReview(language: LanguageType, { isMore = false } = {}): Promise<PracticeWord[]> {
+  const { saved, due, rest } = await getDueWords(language)
+  const candidates = !isMore && rest?.length ? rest : due
+  const missing: string[] = []
+  const words: PracticeWord[] = []
+
+  for (let i = 0; i < candidates.length && words.length < DAILY_REVIEW_LENGTH; i += DAILY_REVIEW_LENGTH) {
+    const group = candidates.slice(i, i + DAILY_REVIEW_LENGTH)
+    const loaded = await loadPracticeWords(group)
+    const names = new Set(loaded.map(({ name }) => name))
+    missing.push(...group.filter(({ word }) => !names.has(word)).map(({ word }) => getScheduleKey(language, word)))
+    // A homophone in romaji is only told apart by its notation, which the records do not have.
+    words.push(...loaded.filter((word) => !isKnownWord(word, language)))
+  }
+
+  const review = words.slice(0, DAILY_REVIEW_LENGTH)
+  saveReview({
+    ...saved,
+    words: { ...saved.words, [language]: review.map(({ name }) => name) },
+    missing: [...saved.missing, ...missing],
+  })
+  return review
+}
+
+export type ReviewResult = {
+  /** How many of the words come back tomorrow, because of a mistake or a look at the answer. */
+  failedCount: number
+  /** The other words that come back, and in how many days. */
+  later?: { count: number; minDays: number; maxDays: number }
+  learnedCount: number
+  /** The words that were skipped, and are still due. */
+  leftCount: number
+  /** How many words a further review has. */
+  moreCount: number
+  /** Different words practiced today, in all dictionaries. */
+  todayCount: number
+  streak: number
+}
+
+/** What a finished review has changed. */
+export async function getReviewResult(names: string[], language: LanguageType): Promise<ReviewResult> {
+  const { due } = await getDueWords(language)
+  const { words, practiceDays } = await getSchedule()
+  const today = toDay(new Date())
+
+  const reviewed = Array.from(new Set(names), (name) => words.get(getScheduleKey(language, name))).filter(
+    (item): item is WordSchedule => item?.lastDay === today,
+  )
+  const days = reviewed.filter(({ hasFailed, dueDay }) => !hasFailed && dueDay !== Infinity).map(({ dueDay }) => dueDay - today)
+  return {
+    failedCount: reviewed.filter(({ hasFailed }) => hasFailed).length,
+    later: days.length > 0 ? { count: days.length, minDays: Math.min(...days), maxDays: Math.max(...days) } : undefined,
+    learnedCount: reviewed.filter(({ dueDay }) => dueDay === Infinity).length,
+    leftCount: names.length - reviewed.length,
+    moreCount: Math.min(due.length, DAILY_REVIEW_LENGTH),
+    todayCount: Array.from(words.values()).filter(({ lastDay }) => lastDay === today).length,
+    streak: countStreak(practiceDays, today),
+  }
+}

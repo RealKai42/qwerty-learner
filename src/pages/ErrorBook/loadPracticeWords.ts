@@ -7,7 +7,7 @@ import { wordListFetcher } from '@/utils/wordListFetcher'
  * The whole words of the records, in the same order. A record only holds the name of its word.
  * Leaves out a word that its dictionary no longer has. Throws when a dictionary can't be loaded.
  */
-export async function loadPracticeWords(groups: groupedWordRecords[]): Promise<PracticeWord[]> {
+export async function loadPracticeWords(groups: Pick<groupedWordRecords, 'word' | 'dict'>[]): Promise<PracticeWord[]> {
   const urls = new Set(groups.flatMap(({ dict }) => idDictionaryMap[dict]?.url ?? []))
   const wordsByUrl = new Map(
     await Promise.all(

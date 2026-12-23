@@ -2,13 +2,16 @@ import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { TypingContext, TypingStateActionType } from '../../store'
 import ShareButton from '../ShareButton'
+import MoreReviewButton from './MoreReviewButton'
 import RemarkRing from './RemarkRing'
 import ReviewMoreButton from './ReviewMoreButton'
 import WordChip from './WordChip'
 import styles from './index.module.css'
+import { useReviewResult, useReviewSummary } from './useReviewResult'
 import kai from '@/assets/kai.jpg'
 import Tooltip from '@/components/Tooltip'
 import { COLORED_ICON_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
 import {
   currentChapterAtom,
@@ -20,7 +23,7 @@ import {
   reviewModeInfoAtom,
   wordDictationConfigAtom,
 } from '@/store'
-import { ERROR_BOOK_ID, WORD_BOOK_ID } from '@/store/wordBookAtom'
+import { DAILY_REVIEW_ID, ERROR_BOOK_ID, WORD_BOOK_ID } from '@/store/wordBookAtom'
 import type { InfoPanelType } from '@/typings'
 import { formatDuration, getChapterName, recordOpenInfoPanelAction } from '@/utils'
 import { isDialogOpen } from '@/utils/hotkeys'
@@ -73,6 +76,10 @@ const ResultScreen = () => {
   const setWordDictationConfig = useSetAtom(wordDictationConfigAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const listPage = LIST_PAGES[currentDictInfo.id]
+  const isDailyReview = currentDictInfo.id === DAILY_REVIEW_ID
+  const reviewResult = useReviewResult()
+  const reviewSummary = useReviewSummary(reviewResult)
+  const { previous, goBack } = useListPractice()
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const setInfoPanelState = useSetAtom(infoPanelStateAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
@@ -146,6 +153,8 @@ const ResultScreen = () => {
       ? [IconThumbUp, t('result.someMistakes')]
       : [IconFire, t('result.manyMistakes')]
 
+  // Repeated at once, a review says nothing about how well the words are remembered.
+  const canRepeat = !isReviewMode && !isDailyReview
   const repeatChapter = useRepeatChapter()
 
   /** Dictation from the results is for one chapter only. */
@@ -154,22 +163,22 @@ const ResultScreen = () => {
   }, [setWordDictationConfig])
 
   const repeatButtonHandler = useCallback(async () => {
-    if (isReviewMode) {
+    if (!canRepeat) {
       return
     }
 
     closeAutoDictation()
     repeatChapter(randomConfig.isOpen)
-  }, [isReviewMode, closeAutoDictation, repeatChapter, randomConfig.isOpen])
+  }, [canRepeat, closeAutoDictation, repeatChapter, randomConfig.isOpen])
 
   const dictationButtonHandler = useCallback(async () => {
-    if (isReviewMode) {
+    if (!canRepeat) {
       return
     }
 
     setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
     repeatChapter(randomConfig.isOpen)
-  }, [isReviewMode, setWordDictationConfig, repeatChapter, randomConfig.isOpen])
+  }, [canRepeat, setWordDictationConfig, repeatChapter, randomConfig.isOpen])
 
   const nextButtonHandler = useCallback(() => {
     if (isReviewMode) {
@@ -180,12 +189,14 @@ const ResultScreen = () => {
     if (!isLastChapter) {
       setCurrentChapter((old) => old + 1)
       dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
+    } else if (isDailyReview && previous) {
+      goBack()
     } else if (listPage) {
       navigate(listPage.path)
     } else {
       navigate('/gallery')
     }
-  }, [dispatch, isLastChapter, isReviewMode, listPage, navigate, setCurrentChapter, closeAutoDictation])
+  }, [dispatch, goBack, isDailyReview, isLastChapter, isReviewMode, listPage, navigate, previous, setCurrentChapter, closeAutoDictation])
 
   const leaveReview = useCallback(() => {
     if (returnTo) setCurrentDictId(returnTo.dictId)
@@ -196,13 +207,15 @@ const ResultScreen = () => {
   const exitButtonHandler = useCallback(() => {
     if (isReviewMode) {
       leaveReview()
+    } else if (isDailyReview && previous) {
+      goBack()
     } else {
       closeAutoDictation()
       repeatChapter(false)
       // Closing is not a start: the time begins with the first key.
       dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
     }
-  }, [closeAutoDictation, dispatch, isReviewMode, leaveReview, repeatChapter])
+  }, [closeAutoDictation, dispatch, goBack, isDailyReview, isReviewMode, leaveReview, previous, repeatChapter])
 
   const onNavigateToGallery = useCallback(() => {
     leaveReview()
@@ -271,14 +284,21 @@ const ResultScreen = () => {
               className={`absolute right-5 top-5 ${ICON_BUTTON}`}
               onClick={exitButtonHandler}
               aria-label={t('common.close')}
-              title={t(isReviewMode ? 'result.exitReview' : 'result.closeHint')}
+              title={isDailyReview ? t('common.close') : t(isReviewMode ? 'result.exitReview' : 'result.closeHint')}
             >
               <IconX className="h-5 w-5" />
             </button>
 
             <h2 className="px-10 text-center text-[22px] leading-8">
-              {getDictionaryName(currentDictInfo)} {isReviewMode ? t('header.reviewMode') : getChapterName(currentDictInfo, currentChapter)}
+              {getDictionaryName(currentDictInfo)}{' '}
+              {isReviewMode ? t('header.reviewMode') : !isDailyReview && getChapterName(currentDictInfo, currentChapter)}
             </h2>
+            {isDailyReview && (
+              // The line keeps its height until the numbers are known.
+              <p className="mt-1 h-5 text-center text-sm text-gray-500 dark:text-gray-400">
+                {reviewResult && t('dailyReview.today', { total: reviewResult.todayCount, days: reviewResult.streak })}
+              </p>
+            )}
 
             {/* In a low window the words and the rings shrink, so that the buttons below stay in view. */}
             <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem),23rem)]">
@@ -307,7 +327,7 @@ const ResultScreen = () => {
                 <p className="flex min-h-[2.75rem] shrink-0 items-center gap-2 bg-indigo-200 px-5 py-2 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
                   <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
                   <span className="flex flex-wrap items-baseline gap-x-2">
-                    {summary}
+                    {reviewSummary || summary}
                     {isPartial && wrongWords.length > 0 && (
                       <span className="text-[13px] font-normal">{t('result.countedAfterResume')}</span>
                     )}
@@ -321,7 +341,7 @@ const ResultScreen = () => {
                     <img src={kai} alt="" className="h-6 w-6 rounded-full" />
                   </a>
                 </Tooltip>
-                {!isReviewMode && (
+                {canRepeat && (
                   <>
                     <ShareButton />
                     <Tooltip content={t('errorBook.export')} placement="left">
@@ -361,7 +381,7 @@ const ResultScreen = () => {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4 pr-4">
-              {!isReviewMode && (
+              {canRepeat && (
                 <>
                   <Tooltip content={t('result.space')}>
                     <button className={`${OUTLINE_BUTTON} ${LARGE}`} type="button" onClick={repeatButtonHandler}>
@@ -375,6 +395,9 @@ const ResultScreen = () => {
                   </Tooltip>
                 </>
               )}
+              {isDailyReview && !!reviewResult?.moreCount && (
+                <MoreReviewButton total={reviewResult.moreCount} className={`${OUTLINE_BUTTON} ${LARGE}`} />
+              )}
               {isReviewMode && <ReviewMoreButton className={`${OUTLINE_BUTTON} ${LARGE}`} />}
               {isReviewMode ? (
                 <button
@@ -384,6 +407,11 @@ const ResultScreen = () => {
                   aria-label={t('result.others')}
                 >
                   {t('result.others')}
+                  <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
+                </button>
+              ) : isDailyReview && previous ? (
+                <button className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`} type="button" onClick={nextButtonHandler}>
+                  <span className="max-w-[16rem] truncate">{t('dailyReview.continue', { name: previous.name })}</span>
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
               ) : isLastChapter && listPage ? (

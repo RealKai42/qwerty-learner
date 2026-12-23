@@ -1431,6 +1431,10 @@
       "name": "Mistake book",
       "description": "Words you mistyped"
     },
+    "daily-review": {
+      "name": "Today's review",
+      "description": "Words that are due today"
+    },
     "word-book": {
       "name": "Saved words",
       "description": "Words you saved"

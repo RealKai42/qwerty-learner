@@ -532,6 +532,26 @@
     "emptyDetailWithHotkey": "练习时点击单词旁的对勾图标，或按 {{key}}，以后所有词典都会跳过这个词。",
     "unavailable": "无法读取熟词"
   },
+  "dailyReview": {
+    "start": "今日复习 {{total}} 词",
+    "back": "返回章节",
+    "tooltip": "练过的词，今天该复习 {{total}} 个",
+    "note": "看释义默写。想不起来就按住 {{key}} 看答案，这个词明天会再来",
+    "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案，这个词明天会再来",
+    "introTitle": "现在每天可以复习学过的词",
+    "introDetail": "练过的词会隔 {{days}} 天再来，打错或看过答案就从头开始。每次最多 20 个，看着释义默写。以前的练习记录也算在内。",
+    "introKnown": "已经很熟的词，点单词旁的对勾，以后就不再出现。",
+    "introClose": "知道了",
+    "separator": "、",
+    "comma": "，",
+    "failed": "{{total}} 个明天再来",
+    "later": "{{total}} 个 {{days}} 天后再见",
+    "laterRange": "{{total}} 个 {{min}}–{{max}} 天后再见",
+    "learned": "{{total}} 个已经记牢",
+    "left": "{{total}} 个还没复习",
+    "today": "今天练了 {{total}} 词 · 连续 {{days}} 天",
+    "continue": "继续 {{name}}"
+  },
   "phonetic": {
     "us": "美",
     "uk": "英"

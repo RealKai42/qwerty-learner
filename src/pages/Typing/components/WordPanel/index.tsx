@@ -1,5 +1,6 @@
 import { TypingContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
+import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
 import SkippedNote from '../SkippedNote'
@@ -181,9 +182,12 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
             {t('practice.skip')}
           </button>
         )}
-        {/* The next word at the top can be long, so the note is down here. */}
-        {index === 0 && !state.isShowSkip && !marked && skippedCount > 0 && (
-          <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />
+        {/* The next word at the top can be long, so the notes for the start are down here. */}
+        {index === 0 && !state.isShowSkip && !marked && (
+          <>
+            <ReviewNote className="px-6 text-center" />
+            {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
+          </>
         )}
         <div role="status" className="z-20">
           {marked && <UndoToast text={t('knownWords.added', { word: marked.word.name })} onUndo={undoMarked} />}
