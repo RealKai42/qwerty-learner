@@ -1,4 +1,5 @@
 import { PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import type { PropsWithChildren } from 'react'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
@@ -65,11 +66,14 @@ export function CopyLinkButton({ compact = false }: { compact?: boolean }) {
   )
 }
 
-/** The button with the address below it, for people who would rather select or type it. */
-export default function CopyLink() {
+/** The button with the address below it, for people who would rather select or type it. Another button can stand beside it. */
+export default function CopyLink({ children }: PropsWithChildren) {
   return (
     <div className="flex flex-col items-center gap-3">
-      <CopyLinkButton />
+      <div className="flex flex-wrap justify-center gap-3">
+        <CopyLinkButton />
+        {children}
+      </div>
       <span className="select-all break-all text-sm text-gray-500 dark:text-gray-400">{SITE_URL}</span>
     </div>
   )

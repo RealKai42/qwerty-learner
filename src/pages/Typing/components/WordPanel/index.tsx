@@ -13,9 +13,17 @@ import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
-import { currentDictInfoAtom, isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, reviewModeInfoAtom } from '@/store'
+import {
+  activeDictationConfigAtom,
+  currentDictInfoAtom,
+  isReviewModeAtom,
+  isShowPrevAndNextWordAtom,
+  loopWordConfigAtom,
+  reviewModeInfoAtom,
+} from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { removeKnownWord } from '@/utils/db/known-words'
+import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -130,6 +138,12 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
     if (marked.words === words && index === marked.index + 1) onSkipWord('prev')
   }
 
+  // Without a keyboard, people still read through the words with the arrows, unless dictation hides them.
+  // A text area starts from the start button instead.
+  const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
+  const canBrowse = isShowPrevAndNextWord && !isDictation && !usesTextArea(currentLanguage)
+  const onBrowse = useCallback(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }), [dispatch])
+
   useActionHotkey('prevWord', () => onSkipWord('prev'))
   useActionHotkey('nextWord', () => onSkipWord('next'))
 
@@ -156,7 +170,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
         )}
       </div>
       <div className="flex w-full flex-grow flex-col items-center justify-center">
-        {isWaitingForKeyboard && <KeyboardNotice />}
+        {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? onBrowse : undefined} />}
         {currentWord && (
           <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
             {!state.isTyping && (
@@ -189,7 +203,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
         {/* The next word at the top can be long, so the notes for the start are down here. */}
         {index === 0 && !state.isShowSkip && !marked && (
           <>
-            <ReviewNote className="px-6 text-center" />
+            {!isWaitingForKeyboard && <ReviewNote className="px-6 text-center" />}
             {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
           </>
         )}
