@@ -1,4 +1,5 @@
 import Loading from './components/Loading'
+import PageErrorBoundary from './components/PageErrorBoundary'
 import './i18n'
 import './index.css'
 import { ErrorBook } from './pages/ErrorBook'
@@ -53,27 +54,29 @@ function Root() {
   return (
     <React.StrictMode>
       <BrowserRouter basename={REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''}>
-        <Suspense fallback={<Loading />}>
-          <Routes>
-            {isMobile ? (
-              <Route path="/*" element={<Navigate to="/mobile" replace />} />
-            ) : (
-              <>
-                <Route index element={<TypingPage />} />
-                <Route path="/gallery" element={<GalleryPage />} />
-                <Route path="/analysis" element={<AnalysisPage />} />
-                <Route path="/error-book" element={<ErrorBook />} />
-                <Route path="/word-book" element={<WordBookPage />} />
-                <Route path="/friend-links" element={<FriendLinks />} />
-                <Route path="/*" element={<Navigate to="/" />} />
-              </>
-            )}
-            <Route
-              path="/mobile"
-              element={isMobile ? i18n.language === 'en' ? <EnglishMobilePage /> : <MobilePage /> : <Navigate to="/" replace />}
-            />
-          </Routes>
-        </Suspense>
+        <PageErrorBoundary>
+          <Suspense fallback={<Loading />}>
+            <Routes>
+              {isMobile ? (
+                <Route path="/*" element={<Navigate to="/mobile" replace />} />
+              ) : (
+                <>
+                  <Route index element={<TypingPage />} />
+                  <Route path="/gallery" element={<GalleryPage />} />
+                  <Route path="/analysis" element={<AnalysisPage />} />
+                  <Route path="/error-book" element={<ErrorBook />} />
+                  <Route path="/word-book" element={<WordBookPage />} />
+                  <Route path="/friend-links" element={<FriendLinks />} />
+                  <Route path="/*" element={<Navigate to="/" />} />
+                </>
+              )}
+              <Route
+                path="/mobile"
+                element={isMobile ? i18n.language === 'en' ? <EnglishMobilePage /> : <MobilePage /> : <Navigate to="/" replace />}
+              />
+            </Routes>
+          </Suspense>
+        </PageErrorBoundary>
       </BrowserRouter>
       <Analytics />
     </React.StrictMode>

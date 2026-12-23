@@ -14,7 +14,10 @@
     "previous": "上一个",
     "next": "下一个",
     "playPronunciation": "播放发音",
-    "pronunciationFailed": "发音加载失败，请检查网络"
+    "pronunciationFailed": "发音加载失败，请检查网络",
+    "pageFailed": "页面加载失败",
+    "pageFailedDetail": "请检查网络，然后刷新。练习记录不会丢失。",
+    "reload": "刷新"
   },
   "donate": {
     "progress": "Qwerty Learner 已经陪伴您走过<num> {{days}} </num>天，一起完成了<num> {{words}} </num>个词的练习，帮您纠正了 <num> {{mistakes}} </num>次错误输入。每一次练习，都是您在变得更好的证明",
