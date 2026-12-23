@@ -427,12 +427,24 @@
     "toggle": "Dictation mode",
     "mode": "Mode"
   },
+  "keyboard": {
+    "title": "Practice needs a keyboard",
+    "detail": "Connect one and press any key to start, or open this site on a computer.",
+    "computerTitle": "Practice needs a keyboard, so open this site on a computer",
+    "computerDetail": "Send yourself the link, then open it there.",
+    "rotate": "Already have a keyboard connected? Turn your screen sideways to practice.",
+    "wideTitle": "This window is too narrow",
+    "wideDetail": "Make it wider to start practicing.",
+    "copyLink": "Copy the link",
+    "copyShort": "Copy link",
+    "copied": "Copied",
+    "copyFailed": "Press and hold the address"
+  },
   "practice": {
     "readTranslation": "Read translation aloud",
     "showWord": "Hold {{key}} to show the whole word",
     "start": "Press any key to start",
     "continue": "Press any key to continue",
-    "desktopOnly": "Qwerty Learner helps keyboard workers type English faster. It is not yet designed for mobile, so please use a desktop browser. On a tablet such as an iPad, you can use an external keyboard.",
     "skip": "Skip this word",
     "showWordOnHover": "Hover over the word to show it",
     "correctMistake": "Some letters are wrong. Press Backspace to fix them",
