@@ -165,7 +165,19 @@
     "content": "Content",
     "current": "Practicing",
     "progress": "{{done}} of {{total}} chapters practiced",
-    "detail": "{{description}} · Words: {{words}}, chapters: {{chapters}}"
+    "detail": "{{description}} · Words: {{words}}, chapters: {{chapters}}",
+    "search": {
+      "label": "Search dictionaries",
+      "placeholder": "Search dictionaries, such as IELTS or CET-4",
+      "clear": "Esc to clear",
+      "count_one": "{{count}} dictionary",
+      "count_other": "{{count}} dictionaries",
+      "keys": "Arrow keys to choose, Enter to open",
+      "noResults": "No dictionaries for “{{query}}”",
+      "tryKnownName": "Try a part of it:",
+      "tryExample": "Try the name of an exam, a textbook or a publisher:",
+      "examples": "IELTS|TOEFL|CET-4|Python"
+    }
   },
   "language": {
     "en": "English",

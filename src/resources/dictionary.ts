@@ -3812,7 +3812,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javeArrayList',
     name: 'Java: ArrayList',
-    description: 'JavaScript API 词典',
+    description: 'Java API 词典',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-arraylist.json',
@@ -3823,7 +3823,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaCharacter',
     name: 'Java: Character',
-    description: 'JavaScript API 词典',
+    description: 'Java API 词典',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-character.json',
@@ -3834,7 +3834,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaHashmap',
     name: 'Java: Hashmap',
-    description: 'JavaScript API 词典',
+    description: 'Java API 词典',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-hashmap.json',
@@ -3845,7 +3845,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaLinkedList',
     name: 'Java: LinkedList',
-    description: 'JavaScript API 词典',
+    description: 'Java API 词典',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-linkedlist.json',
@@ -3856,7 +3856,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaString',
     name: 'Java: String',
-    description: 'JavaScript API 词典',
+    description: 'Java API 词典',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-string.json',
@@ -3867,7 +3867,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaStringBuffer',
     name: 'Java: StringBuffer',
-    description: 'JavaScript API 词典',
+    description: 'Java API 词典',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-stringBuffer.json',

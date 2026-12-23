@@ -1,0 +1,168 @@
+import english from '@/locales/en/dictionaries.json'
+import { dictionaries } from '@/resources/dictionary'
+import { dictionaryAliases } from '@/resources/dictionaryAliases'
+import type { Dictionary } from '@/typings'
+
+/** Text without case, spaces and punctuation. `starts` marks where a word may start or end. */
+type SearchText = { text: string; starts: boolean[] }
+/** An alias matches from its start only, so that the 高考 in 美国高考 does not. */
+type SearchField = SearchText & { weight: number; isAlias: boolean }
+type IndexedDictionary = { dictionary: Dictionary; fields: SearchField[] }
+
+const CHINESE_DIGITS = '零一二三四五六七八九'
+/** Words that people add to the name of a book. A dictionary may lack them, and having them does not make it a better result. */
+const FILLERS = new Set(['英语', '单词', '词汇', '词库', '词典', '词书', '课本', '教材', '的', '书', '词', '本', '版'])
+
+/** A name that has the words of the query in one piece comes before one that has them apart. */
+const CUT_PENALTY = 1
+
+function getKind(char: string): 'numeral' | 'digit' | 'latin' | 'chinese' | '' {
+  if (CHINESE_DIGITS.includes(char)) return 'numeral'
+  if (/\d/.test(char)) return 'digit'
+  if (/[a-z+#]/.test(char)) return 'latin'
+  return /[\p{L}\p{N}]/u.test(char) ? 'chinese' : ''
+}
+
+function toSearchText(source: string): SearchText {
+  const starts: boolean[] = []
+  let text = ''
+  let lastKind = ''
+  for (const char of source.normalize('NFKC').toLowerCase()) {
+    const digit = CHINESE_DIGITS.indexOf(char)
+    const kind = getKind(char)
+    if (kind) {
+      const added = digit >= 0 ? String(digit) : char
+      text += added
+      // Latin words and numbers match from their start, so 六级 is not in 四六级. Chinese has no spaces, so it matches anywhere.
+      for (let i = 0; i < added.length; i++) starts.push(kind === 'chinese' || kind !== lastKind)
+    }
+    lastKind = kind
+  }
+  return { text, starts }
+}
+
+function createIndex(): IndexedDictionary[] {
+  const englishTexts: Record<string, { name?: string; description?: string } | undefined> = english.dictionaries
+  const englishTags: Record<string, string | undefined> = english.tags
+  // Some dictionaries are listed under two categories.
+  const unique = dictionaries.filter(({ id }, position) => dictionaries.findIndex((other) => other.id === id) === position)
+
+  return unique.map((dictionary) => {
+    const { id, name, description, category, tags } = dictionary
+    const fields: SearchField[] = []
+    const add = (source: string | undefined, weight: number, isAlias = false) => {
+      if (source) fields.push({ ...toSearchText(source), weight, isAlias })
+    }
+
+    add(name, 4)
+    add(englishTexts[id]?.name, 4)
+    // 「三年级起点七年级上」 is a book for grade 7.
+    add(description.replace('三年级起点', '三起点'), 2)
+    add(englishTexts[id]?.description, 2)
+    add(category, 1)
+    tags.forEach((tag) => {
+      add(tag, 3)
+      add(englishTags[tag], 3)
+    })
+    dictionaryAliases.forEach(({ words, ids, tags: aliasTags, categories, text }) => {
+      const position = ids?.indexOf(id) ?? -1
+      const isMatch = aliasTags?.some((tag) => tags.includes(tag)) || categories?.includes(category) || text?.test(`${name} ${description}`)
+      if (position < 0 && !isMatch) return
+      words.forEach((word) => add(word, position < 0 ? 3.9 : 4 - position / 1000, true))
+    })
+    return { dictionary, fields }
+  })
+}
+
+let index: IndexedDictionary[] | undefined
+
+function scorePiece(piece: string, fields: SearchField[], isWholeWordOfQuery: boolean): number {
+  const isSingleDigit = /^\d$/.test(piece)
+  let best = 0
+  fields.forEach(({ text, starts, weight, isAlias }) => {
+    for (let at = text.indexOf(piece); at >= 0; at = text.indexOf(piece, at + 1)) {
+      const end = at + piece.length
+      const isWholeWord = end === text.length || starts[end]
+      // The 2 in 「新概念 2」 is not the start of 2024.
+      if (!starts[at] || (isAlias && at > 0) || (isSingleDigit && !isWholeWord)) continue
+      best = Math.max(best, weight + (isWholeWord ? 0.5 : 0) + (isWholeWordOfQuery && piece === text ? 2 : 0))
+    }
+  })
+  return best
+}
+
+/** Score a word of the query, or return null. 「考研红宝书」 matches as 考研 and 红宝书. */
+function scoreWord({ text, starts }: SearchText, fields: SearchField[], isOnlyWord: boolean): { score: number; isFiller: boolean } | null {
+  const failed = new Set<number>()
+
+  const scoreFrom = (from: number): { score: number; isFiller: boolean } | null => {
+    if (from === text.length) return { score: 0, isFiller: true }
+    if (failed.has(from)) return null
+    for (let end = text.length; end > from; end--) {
+      if (end < text.length && !starts[end]) continue
+      const piece = text.slice(from, end)
+      const isWholeWord = piece.length === text.length
+      // One character says too little on its own, unless it is all there is, or a number at the end, as in 「新概念 2」.
+      const isMeaningful = piece.length > 1 || isWholeWord || (/\d/.test(piece) && end === text.length)
+      const score = isMeaningful ? scorePiece(piece, fields, isWholeWord) : 0
+      if (!score && !FILLERS.has(piece)) continue
+      const rest = scoreFrom(end)
+      if (rest)
+        return {
+          score:
+            (FILLERS.has(piece) && !(isWholeWord && isOnlyWord) ? 0 : score * piece.length) +
+            rest.score -
+            (end < text.length ? CUT_PENALTY : 0),
+          isFiller: !score && rest.isFiller,
+        }
+    }
+    failed.add(from)
+    return null
+  }
+
+  const result = scoreFrom(0)
+  return result && { ...result, score: result.score / text.length }
+}
+
+function splitQuery(query: string): SearchText[] {
+  return query
+    .split(/\s+/)
+    .map(toSearchText)
+    .filter(({ text }) => text)
+}
+
+/** Whether there is something to search for, and not only spaces or punctuation. */
+export function hasSearchText(query: string): boolean {
+  return splitQuery(query).length > 0
+}
+
+/** The dictionaries of every language that match each word of the query, best first. */
+export function searchDictionaries(query: string): Dictionary[] {
+  const words = splitQuery(query)
+  if (words.length === 0) return []
+  index ??= createIndex()
+
+  return index
+    .map(({ dictionary, fields }) => {
+      const scores = words.map((word) => scoreWord(word, fields, words.length === 1))
+      const isMatch = scores.every(Boolean) && scores.some((score) => !score?.isFiller)
+      return { dictionary, isMatch, score: scores.reduce((sum, score) => sum + (score?.score ?? 0), 0) }
+    })
+    .filter(({ isMatch }) => isMatch)
+    .sort((a, b) => b.score - a.score)
+    .map(({ dictionary }) => dictionary)
+}
+
+/** Known names inside a query without results, such as 雅思 in 「剑桥雅思真题 19」. */
+export function findKnownNames(query: string): string[] {
+  const { text } = toSearchText(query)
+  const names = dictionaryAliases
+    .flatMap(({ words }) => words)
+    .map((name) => ({ name, text: toSearchText(name).text }))
+    .filter((name) => text.includes(name.text))
+    .sort((a, b) => b.text.length - a.text.length)
+  return names
+    .filter((name, position) => !names.slice(0, position).some((longer) => longer.text.includes(name.text)))
+    .slice(0, 4)
+    .map(({ name }) => name)
+}

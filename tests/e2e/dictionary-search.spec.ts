@@ -1,0 +1,154 @@
+import { type Page, expect, test } from './setup'
+
+const searchBox = (page: Page) => page.getByRole('searchbox', { name: '搜索词典' })
+const cards = (page: Page) => page.getByRole('main').getByRole('button').filter({ hasText: / 词/ })
+const count = (page: Page) => page.getByRole('status')
+
+test.beforeEach(async ({ page }) => {
+  await page.goto('/gallery')
+  await expect(searchBox(page)).toBeFocused()
+})
+
+const searches: [query: string, first: string, total?: number][] = [
+  ['红宝书', '2026考研英语 hongbaoshu', 4],
+  ['考研红宝书 2026', '2026考研英语 hongbaoshu', 1],
+  ['雅思', 'IELTS'],
+  ['四级', 'CET-4'],
+  ['CET4', 'CET-4', 3],
+  ['六级单词', 'CET-6'],
+  ['四级 单词', 'CET-4'],
+  ['托福', 'TOEFL'],
+  ['人教版三年级', '三年级上', 4],
+  ['外研初一', '外研七年级上册'],
+  ['高二', '高中必修4'],
+  ['高三', '高考 3500 词'],
+  ['动词', 'Top 1000 Verbs'],
+  ['新概念2', '新概念英语-2', 2],
+  ['日语 N2', 'N2', 3],
+  ['Ｃ＃', 'C#关键字', 3],
+  ['java', 'Java: ArrayList'],
+]
+
+test('finds dictionaries of every language by their common names', async ({ page }) => {
+  for (const [query, first, total] of searches) {
+    await test.step(query, async () => {
+      await searchBox(page).fill(query)
+      await expect(cards(page).first().locator('p').first()).toHaveText(first)
+      if (total) await expect(count(page)).toHaveText(`${total} 本词典`)
+      await expect(count(page)).toHaveText(`${await cards(page).count()} 本词典`)
+    })
+  }
+})
+
+test('tells the publisher of dictionaries with the same name', async ({ page }) => {
+  await searchBox(page).fill('高中必修1')
+  for (const publisher of ['人教版', '译林版', '北师大']) {
+    await expect(cards(page).filter({ hasText: publisher }).filter({ hasText: '高中必修1' })).toHaveCount(1)
+  }
+})
+
+test('hides the languages during a search, and keeps the chosen category', async ({ page }) => {
+  const category = page.getByRole('radio', { name: '考研', exact: true })
+  await category.click()
+  await searchBox(page).fill('python')
+  await expect(page.getByRole('radio')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Esc 清空' }).click()
+  await expect(searchBox(page)).toHaveValue('')
+  await expect(searchBox(page)).toBeFocused()
+  await expect(category).toBeChecked()
+})
+
+test('works with the keyboard from the search to the practice', async ({ page }) => {
+  await searchBox(page).fill('红宝书')
+  await page.keyboard.press('ArrowDown')
+  await expect(cards(page).nth(0)).toBeFocused()
+  await page.keyboard.press('ArrowRight')
+  await expect(cards(page).nth(1)).toBeFocused()
+  await page.keyboard.press('ArrowDown')
+  await expect(cards(page).nth(3)).toBeFocused()
+  await page.keyboard.press('ArrowUp')
+  await page.keyboard.press('ArrowUp')
+  await expect(searchBox(page)).toBeFocused()
+
+  // Enter in the search box opens the first result.
+  await page.keyboard.press('Enter')
+  const dialog = page.getByRole('dialog')
+  await expect(dialog.getByRole('heading', { name: '2026考研英语 hongbaoshu' })).toBeVisible()
+  await expect(dialog.locator(':focus')).toHaveCount(1)
+  await page.keyboard.press('Escape')
+  await expect(dialog).toBeHidden()
+  await expect(cards(page).first()).toBeFocused()
+
+  // Typing on a card goes on with the search.
+  await page.keyboard.press('End')
+  await page.keyboard.type('2025')
+  await expect(searchBox(page)).toHaveValue('红宝书2025')
+  await expect(count(page)).toHaveText('1 本词典')
+  await page.keyboard.press('Enter')
+  await dialog.getByRole('button', { name: /^第 1 章/ }).click()
+  await expect(page.getByText('2025考研英语词汇hongbao书')).toBeVisible()
+})
+
+test('Enter and Backspace still belong to the search after a click beside the results', async ({ page }) => {
+  await searchBox(page).fill('红宝书2')
+  await count(page).click()
+  await expect(searchBox(page)).not.toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('dialog')).toBeVisible()
+  // The dialog takes the keyboard once the focus is inside.
+  await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+
+  await expect(cards(page).first()).toBeFocused()
+  await page.keyboard.press('Backspace')
+  await expect(searchBox(page)).toBeFocused()
+  await expect(searchBox(page)).toHaveValue('红宝书')
+})
+
+test('Escape clears the search first, then goes back', async ({ page }) => {
+  await searchBox(page).fill('雅思')
+  await page.keyboard.press('ArrowDown')
+  await page.keyboard.press('Escape')
+  await expect(searchBox(page)).toHaveValue('')
+  await expect(searchBox(page)).toBeFocused()
+  await expect(page).toHaveURL(/gallery/)
+  await page.keyboard.press('Escape')
+  await expect(page).not.toHaveURL(/gallery/)
+})
+
+test('suggests names that have results', async ({ page }) => {
+  await searchBox(page).fill('剑桥雅思真题 19')
+  await expect(page.getByText('没有找到「剑桥雅思真题 19」')).toBeVisible()
+  await page.getByRole('button', { name: '雅思', exact: true }).click()
+  await expect(searchBox(page)).toHaveValue('雅思')
+  await expect(cards(page).first()).toContainText('IELTS')
+
+  await searchBox(page).fill('qqqq')
+  await expect(page.getByRole('button', { name: '红宝书', exact: true })).toBeVisible()
+  // Spaces and punctuation are not a search.
+  await searchBox(page).fill(' ，')
+  await expect(page.getByRole('radio', { name: '英语', exact: true })).toBeVisible()
+})
+
+test('waits for the input method before it searches', async ({ page, browserName }) => {
+  test.skip(browserName !== 'chromium', 'Only Chromium can simulate an input method')
+  const client = await page.context().newCDPSession(page)
+  await searchBox(page).fill('日语')
+  await expect(count(page)).toHaveText('18 本词典')
+  await page.keyboard.press('ControlOrMeta+a')
+
+  await client.send('Input.imeSetComposition', { text: "hong'bao'shu", selectionStart: 12, selectionEnd: 12 })
+  await expect(searchBox(page)).toHaveValue("hong'bao'shu")
+  // The keys that choose a word belong to the input method.
+  for (const key of ['Enter', 'Escape', 'ArrowDown']) {
+    await client.send('Input.dispatchKeyEvent', { type: 'keyDown', key, windowsVirtualKeyCode: 229 })
+  }
+  await expect(searchBox(page)).toBeFocused()
+  await expect(searchBox(page)).toHaveValue("hong'bao'shu")
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(count(page)).toHaveText('18 本词典')
+
+  await client.send('Input.insertText', { text: '红宝书' })
+  await expect(count(page)).toHaveText('4 本词典')
+})
