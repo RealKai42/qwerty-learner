@@ -20,6 +20,7 @@ import IconWechat from '~icons/tabler/brand-wechat'
 import IconBrandX from '~icons/tabler/brand-x'
 import IconCoffee from '~icons/tabler/coffee'
 import IconFlag from '~icons/tabler/flag-3'
+import IconInfo from '~icons/tabler/info-circle'
 import IconLink from '~icons/tabler/link'
 import IconMail from '~icons/tabler/mail'
 import IconTerminal2 from '~icons/tabler/terminal-2'
@@ -142,6 +143,7 @@ const Footer: React.FC = () => {
 
       <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
         <div className="flex items-center gap-0.5">
+          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={() => navigate('/about')} />
           <FooterIcon
             name="GitHub"
             icon={IconGithub}

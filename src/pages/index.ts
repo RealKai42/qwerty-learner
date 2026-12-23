@@ -5,8 +5,8 @@ export const ErrorBookPage = lazyPage(() => import('./ErrorBook'))
 export const GalleryPage = lazyPage(() => import('./Gallery-N'))
 export const KnownWordsPage = lazyPage(() => import('./KnownWords'))
 export const WordBookPage = lazyPage(() => import('./WordBook'))
-export const MobilePage = lazyPage(() => import('./Mobile'))
-export const EnglishMobilePage = lazyPage(() => import('./Mobile/EnglishPage'))
+export const AboutPage = lazyPage(() => import('./About'))
+export const EnglishAboutPage = lazyPage(() => import('./About/EnglishPage'))
 
 /** Gets the small pages next to the practice, so that they open without a loading screen. The charts of the analysis are too large for that. */
 export function preloadPages() {

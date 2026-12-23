@@ -46,6 +46,7 @@
     "communityTitle": "用户反馈社群",
     "redBookTitle": "小红书社群",
     "links": {
+      "about": "关于 Qwerty Learner",
       "redBook": "小红书",
       "community": "微信群",
       "vsc": "VS Code 插件",
@@ -442,12 +443,12 @@
     "toggle": "默写模式",
     "mode": "隐藏方式"
   },
+  "about": {
+    "start": "开始练习"
+  },
   "keyboard": {
     "title": "练习需要键盘",
     "detail": "接上外接键盘，按任意键就能开始。没有键盘的话，请在电脑上打开。",
-    "computerTitle": "练习需要键盘，请在电脑上打开",
-    "computerDetail": "把链接发给自己，再到电脑上点开。",
-    "rotate": "已经接上外接键盘？把屏幕横过来就能练习。",
     "wideTitle": "窗口太窄了",
     "wideDetail": "把窗口拉宽，就能开始练习。",
     "browse": "先翻看单词",

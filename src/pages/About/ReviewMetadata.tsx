@@ -1,7 +1,17 @@
-/** The rating and the reviews for search engines. They are not shown on the page. */
+/** The product, its rating and its reviews for search engines. They are not shown on the page. */
 export default function ReviewMetadata() {
   return (
-    <>
+    <div hidden itemScope itemType="https://schema.org/Product">
+      <meta itemProp="name" content="Qwerty Learner" />
+      <meta itemProp="description" content="为键盘工作者设计的英语学习软件，结合打字练习与单词记忆" />
+      <meta itemProp="brand" content="Qwerty Learner" />
+      <div itemProp="offers" itemScope itemType="https://schema.org/Offer">
+        <meta itemProp="price" content="0" />
+        <meta itemProp="priceCurrency" content="USD" />
+        <meta itemProp="availability" content="https://schema.org/InStock" />
+        <meta itemProp="url" content="https://qwerty.kaiyi.cool/" />
+      </div>
+
       {/* Aggregate Rating */}
       <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
         <meta itemProp="ratingValue" content="4.8" />
@@ -76,6 +86,6 @@ export default function ReviewMetadata() {
           content="开源项目的典范！代码质量很高，我还贡献了几个PR。肌肉记忆训练的理念很棒，输错必须重打避免了错误记忆。现在阅读英文文档速度快了很多，打字也更准确了。强烈推荐给所有键盘工作者！"
         />
       </div>
-    </>
+    </div>
   )
 }
