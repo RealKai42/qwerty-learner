@@ -74,10 +74,10 @@ function Receipt({ words }: { words: number }) {
   const { t } = useTranslation()
   const text = (key: string) => t(`donate.reasons.receipt.${key}`, { words })
   return (
-    <div className="absolute left-1/2 top-0 w-[264px] -translate-x-1/2 min-[850px]:w-[228px] [&:lang(en)]:w-[310px] min-[850px]:[&:lang(en)]:w-[228px]">
+    <div className="absolute left-1/2 top-0 w-[264px] -translate-x-1/2 min-[850px]:w-[228px] [&:lang(en)]:w-[336px] min-[850px]:[&:lang(en)]:w-[228px]">
       <div className={`${styles.receipt} drop-shadow-[0_6px_10px_rgb(40_36_110/0.25)]`}>
         <div className={`${styles.paper} bg-white px-5 pb-4 pt-3 text-gray-900 min-[850px]:py-6`}>
-          <div className="flex items-baseline justify-between whitespace-nowrap min-[850px]:block">
+          <div className="flex items-baseline justify-between gap-3 whitespace-nowrap min-[850px]:block">
             <p className="text-[15px] font-semibold">Qwerty Learner</p>
             <p className="flex justify-between text-[13px] tabular-nums text-gray-500 min-[850px]:mt-0.5">
               <span>{text('about')}</span>
