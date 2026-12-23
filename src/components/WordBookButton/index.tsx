@@ -9,14 +9,19 @@ import { useTranslation } from 'react-i18next'
 import IconBookmark from '~icons/tabler/bookmark'
 import IconBookmarkFilled from '~icons/tabler/bookmark-filled'
 
-/** The saved state of a word of the current practice, and a function to change it. */
-export function useWordBookToggle(word: Word) {
+/** The dictionary that a word of the current practice belongs to. */
+export function useWordSource(word: Word) {
   const { id, language, languageCategory } = useAtomValue(currentDictInfoAtom)
   // A word practiced from the word book or the error book keeps the dictionary it came from.
   const dict = isPracticeListId(id) ? (word as Word & Partial<PracticeWord>).dict ?? id : id
+  return { id: dict, language, languageCategory }
+}
 
-  const isSaved = useIsInWordBook(word, language)
-  const toggle = useToggleWordBook(word, { id: dict, language, languageCategory })
+/** The saved state of a word of the current practice, and a function to change it. */
+export function useWordBookToggle(word: Word) {
+  const source = useWordSource(word)
+  const isSaved = useIsInWordBook(word, source.language)
+  const toggle = useToggleWordBook(word, source)
   return { isSaved, toggle }
 }
 

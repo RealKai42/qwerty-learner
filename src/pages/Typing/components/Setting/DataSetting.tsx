@@ -114,6 +114,18 @@ export default function DataSetting() {
                     backup: pendingImport.backup.wordBook.length,
                   })
                 : t('settings.data.confirmNoWordBook')}
+              {/* Most people have none, and then there is nothing to say. */}
+              {(pendingImport.current.knownWordCount > 0 || !!pendingImport.backup.knownWords?.length) && (
+                <>
+                  <br />
+                  {pendingImport.backup.knownWords
+                    ? t('settings.data.confirmKnownWords', {
+                        current: pendingImport.current.knownWordCount,
+                        backup: pendingImport.backup.knownWords.length,
+                      })
+                    : t('settings.data.confirmNoKnownWords')}
+                </>
+              )}
             </p>
             <div className="mt-3 flex gap-2">
               <button type="button" className={DANGER_BUTTON} onClick={onConfirmImport}>

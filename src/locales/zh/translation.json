@@ -282,7 +282,7 @@
       "showHintDescriptionWithHotkey": "鼠标移到单词上，或按住 {{key}}"
     },
     "data": {
-      "exportDescription": "练习记录和生词本只保存在这台设备的浏览器里，建议定期备份。换设备或浏览器时，可以导入备份。请不要修改导出的文件。",
+      "exportDescription": "练习记录、生词本和熟词只保存在这台设备的浏览器里，建议定期备份。换设备或浏览器时，可以导入备份。请不要修改导出的文件。",
       "importDescription": "导入会<strong>完全覆盖</strong>当前的数据，无法撤销。",
       "exportButton": "导出数据",
       "importButton": "导入数据",
@@ -293,6 +293,8 @@
       "confirmRecords": "单词练习记录：现在 {{current}} 条，备份里 {{backup}} 条。",
       "confirmWordBook": "生词本：现在 {{current}} 词，备份里 {{backup}} 词。",
       "confirmNoWordBook": "备份里没有生词本，现在的生词会保留。",
+      "confirmKnownWords": "熟词：现在 {{current}} 词，备份里 {{backup}} 词。",
+      "confirmNoKnownWords": "备份里没有熟词，现在的熟词会保留。",
       "confirmImport": "导入并覆盖",
       "cancel": "取消",
       "imported": "导入完成",
@@ -456,7 +458,8 @@
       "toggleTranslation": "开关释义显示",
       "prevWord": "上一个单词",
       "nextWord": "下一个单词",
-      "toggleWordBook": "加入或移出生词本"
+      "toggleWordBook": "加入或移出生词本",
+      "toggleKnown": "标为熟悉或取消"
     },
     "error": {
       "fixed": "这个按键有固定用途，请换一个",
@@ -510,6 +513,24 @@
       "xlsx": "Excel（.xlsx）",
       "csv": "CSV（.csv）"
     }
+  },
+  "knownWords": {
+    "title": "熟词",
+    "add": "标为熟悉",
+    "addHint": "标为熟悉，以后跳过",
+    "remove": "取消熟悉",
+    "added": "已标为熟悉「{{word}}」，以后的章节会跳过",
+    "removed": "已取消熟悉「{{word}}」",
+    "skipped": "本章 {{total}} 词，跳过 {{skipped}} 个熟词",
+    "allKnown": "这一章的 {{total}} 个词你都熟悉了",
+    "allKnownDetail": "可以直接去下一章，也可以再练一遍。",
+    "practiceAnyway": "仍然练习本章",
+    "count_one": "{{count}} 词，所有词典的章节都会跳过",
+    "count_other": "{{count}} 词，所有词典的章节都会跳过",
+    "empty": "还没有熟词",
+    "emptyDetail": "练习时点击单词旁的对勾图标，以后所有词典都会跳过这个词。",
+    "emptyDetailWithHotkey": "练习时点击单词旁的对勾图标，或按 {{key}}，以后所有词典都会跳过这个词。",
+    "unavailable": "无法读取熟词"
   },
   "phonetic": {
     "us": "美",

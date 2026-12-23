@@ -1,6 +1,8 @@
 import { db } from '.'
+import { isKnownWord } from './known-words'
 import { ReviewRecord } from './record'
 import type { TErrorWordData } from '@/pages/Gallery-N/hooks/useErrorWords'
+import { idDictionaryMap } from '@/resources/dictionary'
 import { useEffect, useState } from 'react'
 
 export function useGetLatestReviewRecord(dictID: string) {
@@ -29,7 +31,9 @@ async function getReviewRecords(dictID: string): Promise<ReviewRecord | undefine
 export const REVIEW_LENGTH = 20
 
 /** The words that the user has not typed without a mistake since their last mistake. The others come after them. */
-async function splitByCorrection(dictID: string, errorData: TErrorWordData[]) {
+async function splitByCorrection(dictID: string, allErrorData: TErrorWordData[]) {
+  const language = idDictionaryMap[dictID]?.language
+  const errorData = allErrorData.filter(({ originData }) => !language || !isKnownWord(originData, language))
   const latestCorrectTimes = new Map<string, number>()
   await db.wordRecords
     .where('dict')
@@ -69,7 +73,8 @@ export async function generateNewWordReviewRecord(dictID: string, errorData: TEr
   // By mistakes alone, every review would have the same words.
   const { pending, corrected } = await splitByCorrection(dictID, errorData)
   const candidates = isPendingOnly ? sortByMistakes(pending) : [...sortByMistakes(pending), ...corrected]
-  const words = candidates.slice(0, REVIEW_LENGTH).map((item) => item.originData)
+  // The user can know all of them, and still start a review.
+  const words = (candidates.length > 0 ? candidates : sortByMistakes(errorData)).slice(0, REVIEW_LENGTH).map((item) => item.originData)
   const record = new ReviewRecord(dictID, words)
 
   record.id = await db.reviewRecords.add(record)

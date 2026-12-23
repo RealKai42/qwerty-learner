@@ -24,18 +24,34 @@ export const wordBookDB = new WordBookDB()
 
 // The same word from two dictionaries is one entry. Romaji spells homophones
 // alike, so the notation is part of the key: "hana" is both 花 and 鼻.
-function entryKey(language: LanguageType, word: Word): [LanguageType, string, string] {
+export function entryKey(language: LanguageType, word: Word): [LanguageType, string, string] {
   return [language, word.name, word.notation ?? '']
 }
 
 // useLiveQuery throws a failed query while rendering, which would blank the
 // whole page. Some browsers block storage, so a failure must stay in here.
-async function orFallback<T, F>(query: () => Promise<T>, fallback: F): Promise<T | F> {
+export async function orFallback<T, F>(query: () => Promise<T>, fallback: F): Promise<T | F> {
   try {
     return await query()
   } catch (error) {
-    console.error('读取生词本时出错：', error)
+    console.error('读取单词列表时出错：', error)
     return fallback
+  }
+}
+
+type WordSource = Pick<Dictionary, 'id' | 'language' | 'languageCategory'>
+
+export function toEntry(word: Word, { id, language, languageCategory }: WordSource): IWordBookEntry {
+  return {
+    name: word.name,
+    notation: word.notation ?? '',
+    trans: word.trans,
+    usphone: word.usphone ?? '',
+    ukphone: word.ukphone ?? '',
+    language,
+    languageCategory,
+    dict: id,
+    addedAt: Date.now(),
   }
 }
 
@@ -53,7 +69,7 @@ export function useIsInWordBook(word: Word, language: LanguageType): boolean {
   )
 }
 
-export function useToggleWordBook(word: Word, source: Pick<Dictionary, 'id' | 'language' | 'languageCategory'>) {
+export function useToggleWordBook(word: Word, source: WordSource) {
   const { id, language, languageCategory } = source
 
   return useCallback(async () => {
@@ -65,17 +81,7 @@ export function useToggleWordBook(word: Word, source: Pick<Dictionary, 'id' | 'l
           await wordBookDB.words.delete(key)
           return
         }
-        await wordBookDB.words.add({
-          name: word.name,
-          notation: word.notation ?? '',
-          trans: word.trans,
-          usphone: word.usphone ?? '',
-          ukphone: word.ukphone ?? '',
-          language,
-          languageCategory,
-          dict: id,
-          addedAt: Date.now(),
-        })
+        await wordBookDB.words.add(toEntry(word, { id, language, languageCategory }))
       })
     } catch (error) {
       console.error('更新生词本时出错：', error)
