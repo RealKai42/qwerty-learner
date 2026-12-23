@@ -1,9 +1,8 @@
 import DictionaryCard, { getOwnDescription } from './DictionaryCard'
 import type { DictPractice } from './hooks/useDictPractices'
 import { findKnownNames } from './searchDictionaries'
-import { getFullName } from './shelves'
 import { SECONDARY_BUTTON } from '@/components/ui/styles'
-import { getTagName } from '@/i18n/dictionary'
+import { getDictionaryName, getTagName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import type { KeyboardEvent } from 'react'
 import { forwardRef } from 'react'
@@ -37,7 +36,7 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
     const isTagShown = languageCategory === 'en' || languageCategory === 'code'
     const tag = isTagShown ? tags.find((item) => !VAGUE_TAGS.includes(item)) : undefined
     const label = tag ? getTagName(tag) : languageCategory === 'en' ? '' : t(`language.${languageCategory}`)
-    const isKnown = `${getFullName(dictionary)} ${description}`.toLowerCase().includes(label.toLowerCase())
+    const isKnown = `${getDictionaryName(dictionary)} ${description}`.toLowerCase().includes(label.toLowerCase())
     return [isKnown ? '' : label, description].filter(Boolean).join(' · ')
   }
 

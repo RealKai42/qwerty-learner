@@ -7,11 +7,12 @@ import { ReviewDetail } from '../ReviewDetail'
 import { useDictPlace } from '../hooks/useDictPlace'
 import useErrorWordData from '../hooks/useErrorWords'
 import useOpenChapter from '../hooks/useOpenChapter'
-import { getFullName, getNeighbor } from '../shelves'
+import { getNeighbor } from '../shelves'
 import { DialogTitle } from '@/components/ui/dialog'
 import { GHOST_BUTTON, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
+import { getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
 import { wordListFetcher } from '@/utils/wordListFetcher'
@@ -82,7 +83,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
     <div className="flex flex-col text-gray-800 dark:text-gray-300">
       <div className="flex flex-wrap items-start gap-x-3 pr-8">
         <DialogTitle className="mr-auto text-[22px] font-semibold leading-8 text-gray-900 dark:text-gray-100">
-          {getFullName(dict)}
+          {getDictionaryName(dict)}
         </DialogTitle>
         {(previous || next) && (
           <div className="-my-0.5 flex">
@@ -90,7 +91,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
               <button
                 type="button"
                 className={`!gap-1 !px-2 ${GHOST_BUTTON}`}
-                title={getFullName(previous.dictionary)}
+                title={getDictionaryName(previous.dictionary)}
                 onClick={() => onOpen(previous.dictionary.id)}
               >
                 <IconChevronLeft className="h-4 w-4" aria-hidden />
@@ -101,7 +102,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
               <button
                 type="button"
                 className={`!gap-1 !px-2 ${GHOST_BUTTON}`}
-                title={getFullName(next.dictionary)}
+                title={getDictionaryName(next.dictionary)}
                 onClick={() => onOpen(next.dictionary.id)}
               >
                 {next.name}

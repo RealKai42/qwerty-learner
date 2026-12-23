@@ -1,6 +1,7 @@
 import type { DictPractice } from './hooks/useDictPractices'
 import useOpenChapter from './hooks/useOpenChapter'
-import { getFullName, getNeighbor } from './shelves'
+import { getNeighbor } from './shelves'
+import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { getChapterName } from '@/utils'
 import { useTranslation } from 'react-i18next'
@@ -24,7 +25,7 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
         .slice(0, 3)
         .map(([id, { place, isAtEnd, isFinished }], position) => {
           const dictionary = idDictionaryMap[id]
-          const name = getFullName(dictionary)
+          const name = getDictionaryName(dictionary)
           const next = isAtEnd ? getNeighbor(id, 1) : undefined
           const isCurrent = id === currentDictId
           const startsAgain = isAtEnd && isFinished

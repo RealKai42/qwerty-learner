@@ -93,7 +93,7 @@ test('works with the keyboard from the search to the practice', async ({ page })
   await expect(count(page)).toHaveText('1 本词典')
   await page.keyboard.press('Enter')
   await dialog.getByRole('button', { name: /^第 1 章/ }).click()
-  await expect(page.getByText('2025考研英语词汇hongbao书')).toBeVisible()
+  await expect(page.getByRole('link', { name: '考研 hongbaoshu 2025' })).toBeVisible()
 })
 
 test('Enter and Backspace still belong to the search after a click beside the results', async ({ page }) => {
