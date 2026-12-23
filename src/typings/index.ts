@@ -48,3 +48,16 @@ export type WordDictationType = 'hideAll' | 'hideVowel' | 'hideConsonant' | 'ran
  * 如果是通过点击 resultScreen 中的默写本章按钮打开的，则关闭默写模式
  */
 export type WordDictationOpenBy = 'user' | 'auto'
+
+/** 输入错误后的处理方式：清空重新输入，或保留输入由用户修改 */
+export type ErrorHandleType = 'clear' | 'continue'
+
+/** 上次练习到的位置 */
+export type ChapterProgress = {
+  dictId: string
+  chapter: number
+  /** 在 order 中的位置 */
+  index: number
+  /** 章节内单词的练习顺序，元素是单词在章节中的原始 index */
+  order: number[]
+}
