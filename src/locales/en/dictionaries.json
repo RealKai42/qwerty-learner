@@ -156,6 +156,10 @@
       "name": "College-to-bachelor degree",
       "description": "English for the college-to-bachelor degree exam"
     },
+    "adult-bachelor-english": {
+      "name": "Adult bachelor English",
+      "description": "Syllabus vocabulary for the adult bachelor degree English test"
+    },
     "Oxford5000": {
       "name": "Oxford 5000",
       "description": "Oxford 5000"
@@ -632,6 +636,54 @@
       "name": "New Concept (new ed.) 4",
       "description": "New Concept English (new edition), Book 4"
     },
+    "nce-junior-starter-a": {
+      "name": "New Concept Junior Starter A",
+      "description": "New Concept English for Juniors, Starter A"
+    },
+    "nce-junior-starter-b": {
+      "name": "New Concept Junior Starter B",
+      "description": "New Concept English for Juniors, Starter B"
+    },
+    "nce-junior-1a": {
+      "name": "New Concept Junior 1A",
+      "description": "New Concept English for Juniors, Book 1A"
+    },
+    "nce-junior-1b": {
+      "name": "New Concept Junior 1B",
+      "description": "New Concept English for Juniors, Book 1B"
+    },
+    "nce-junior-2a": {
+      "name": "New Concept Junior 2A",
+      "description": "New Concept English for Juniors, Book 2A"
+    },
+    "nce-junior-2b": {
+      "name": "New Concept Junior 2B",
+      "description": "New Concept English for Juniors, Book 2B"
+    },
+    "nce-junior-3a": {
+      "name": "New Concept Junior 3A",
+      "description": "New Concept English for Juniors, Book 3A"
+    },
+    "nce-junior-3b": {
+      "name": "New Concept Junior 3B",
+      "description": "New Concept English for Juniors, Book 3B"
+    },
+    "nce-junior-4a": {
+      "name": "New Concept Junior 4A",
+      "description": "New Concept English for Juniors, Book 4A"
+    },
+    "nce-junior-4b": {
+      "name": "New Concept Junior 4B",
+      "description": "New Concept English for Juniors, Book 4B"
+    },
+    "nce-junior-5a": {
+      "name": "New Concept Junior 5A",
+      "description": "New Concept English for Juniors, Book 5A"
+    },
+    "nce-junior-5b": {
+      "name": "New Concept Junior 5B",
+      "description": "New Concept English for Juniors, Book 5B"
+    },
     "SHjuniormiddleOxford": {
       "name": "Shanghai Oxford (junior)",
       "description": "Oxford textbook words for Shanghai junior high schools"
@@ -796,6 +848,34 @@
       "name": "Senior High Elective 11",
       "description": "PEP Senior High Elective 11"
     },
+    "pep-2019-bixiu1": {
+      "name": "High Compulsory 1 (new)",
+      "description": "PEP Senior High Compulsory 1, 2019 edition"
+    },
+    "pep-2019-bixiu2": {
+      "name": "High Compulsory 2 (new)",
+      "description": "PEP Senior High Compulsory 2, 2019 edition"
+    },
+    "pep-2019-bixiu3": {
+      "name": "High Compulsory 3 (new)",
+      "description": "PEP Senior High Compulsory 3, 2019 edition"
+    },
+    "pep-2019-xuanbi1": {
+      "name": "High Elective Compulsory 1 (new)",
+      "description": "PEP Senior High Elective Compulsory 1, 2019 edition"
+    },
+    "pep-2019-xuanbi2": {
+      "name": "High Elective Compulsory 2 (new)",
+      "description": "PEP Senior High Elective Compulsory 2, 2019 edition"
+    },
+    "pep-2019-xuanbi3": {
+      "name": "High Elective Compulsory 3 (new)",
+      "description": "PEP Senior High Elective Compulsory 3, 2019 edition"
+    },
+    "pep-2019-xuanbi4": {
+      "name": "High Elective Compulsory 4 (new)",
+      "description": "PEP Senior High Elective Compulsory 4, 2019 edition"
+    },
     "waiyan1": {
       "name": "FLTRP Grade 7 Vol. 1",
       "description": "FLTRP Grade 7 Vol. 1"
@@ -835,6 +915,22 @@
     "waiyan8": {
       "name": "FLTRP High Compulsory 2",
       "description": "FLTRP Senior High Compulsory 2"
+    },
+    "fltrp-2019-bixiu2": {
+      "name": "FLTRP High Compulsory 2 (complete)",
+      "description": "FLTRP Senior High Compulsory 2, 2019 edition, full word list"
+    },
+    "fltrp-2019-bixiu3": {
+      "name": "FLTRP High Compulsory 3 (new)",
+      "description": "FLTRP Senior High Compulsory 3, 2019 edition"
+    },
+    "fltrp-2019-xuanbi1": {
+      "name": "FLTRP High Elective Compulsory 1 (new)",
+      "description": "FLTRP Senior High Elective Compulsory 1, 2019 edition"
+    },
+    "fltrp-2019-xuanbi2": {
+      "name": "FLTRP High Elective Compulsory 2 (new)",
+      "description": "FLTRP Senior High Elective Compulsory 2, 2019 edition"
     },
     "waiyan9": {
       "name": "FLTRP Grade 1 Vol. 1",
@@ -979,6 +1075,30 @@
     "beishi11": {
       "name": "Senior High Elective 11",
       "description": "BNU Senior High Elective 11"
+    },
+    "bnu-2019-bixiu1": {
+      "name": "High Compulsory 1 (new)",
+      "description": "BNU Senior High Compulsory 1, 2019 edition"
+    },
+    "bnu-2019-bixiu2": {
+      "name": "High Compulsory 2 (new)",
+      "description": "BNU Senior High Compulsory 2, 2019 edition"
+    },
+    "bnu-2019-bixiu3": {
+      "name": "High Compulsory 3 (new)",
+      "description": "BNU Senior High Compulsory 3, 2019 edition"
+    },
+    "bnu-2019-xuanbi1": {
+      "name": "High Elective Compulsory 1 (new)",
+      "description": "BNU Senior High Elective Compulsory 1, 2019 edition"
+    },
+    "bnu-2019-xuanbi2": {
+      "name": "High Elective Compulsory 2 (new)",
+      "description": "BNU Senior High Elective Compulsory 2, 2019 edition"
+    },
+    "bnu-2019-xuanbi3": {
+      "name": "High Elective Compulsory 3 (new)",
+      "description": "BNU Senior High Elective Compulsory 3, 2019 edition"
     },
     "jijiao1": {
       "name": "Jijiao Grade 3 Vol. 1",
