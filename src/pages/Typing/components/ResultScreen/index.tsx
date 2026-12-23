@@ -6,7 +6,7 @@ import WordChip from './WordChip'
 import styles from './index.module.css'
 import kai from '@/assets/kai.jpg'
 import Tooltip from '@/components/Tooltip'
-import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { COLORED_ICON_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import {
   currentChapterAtom,
@@ -31,10 +31,10 @@ import { useNavigate } from 'react-router-dom'
 import IconFire from '~icons/heroicons/fire-solid'
 import IconThumbUp from '~icons/heroicons/hand-thumb-up-solid'
 import IconHeart from '~icons/heroicons/heart-solid'
-import IconCoffee from '~icons/mdi/coffee'
-import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
-import IconGithub from '~icons/simple-icons/github'
-import IconWechat from '~icons/simple-icons/wechat'
+import IconXiaoHongShu from '~icons/my-icons/xiaohongshu-outline'
+import IconGithub from '~icons/tabler/brand-github'
+import IconWechat from '~icons/tabler/brand-wechat'
+import IconCoffee from '~icons/tabler/coffee'
 import IconDownload from '~icons/tabler/download'
 import IconX from '~icons/tabler/x'
 
@@ -42,14 +42,14 @@ import IconX from '~icons/tabler/x'
 const SPACE_GRACE_TIME = 600
 
 const panels = [
-  { type: 'redBook', icon: IconXiaoHongShu, className: 'h-4 w-4', color: 'hover:text-red-500 dark:hover:text-red-400' },
+  { type: 'redBook', icon: IconXiaoHongShu, className: 'h-[18px] w-[18px]', color: 'hover:text-red-500 dark:hover:text-red-400' },
   {
     type: 'donate',
     icon: IconCoffee,
     className: `h-[18px] w-[18px] ${styles.shake}`,
     color: 'hover:text-amber-500 dark:hover:text-amber-400',
   },
-  { type: 'community', icon: IconWechat, className: 'h-4 w-4', color: 'hover:text-green-500 dark:hover:text-green-400' },
+  { type: 'community', icon: IconWechat, className: 'h-[18px] w-[18px]', color: 'hover:text-green-500 dark:hover:text-green-400' },
 ] as const
 
 /** The buttons below the results are larger than the ones in the settings. */
@@ -313,7 +313,7 @@ const ResultScreen = () => {
                   <Tooltip key={type} content={t(`footer.links.${type}`)} placement="left">
                     <button
                       type="button"
-                      className={`${ICON_BUTTON} ${color}`}
+                      className={`${COLORED_ICON_BUTTON} ${color}`}
                       onClick={(e) => {
                         handleOpenInfoPanel(type)
                         e.currentTarget.blur()
@@ -332,7 +332,7 @@ const ResultScreen = () => {
                     rel="noreferrer"
                     aria-label="GitHub"
                   >
-                    <IconGithub className="h-4 w-4" />
+                    <IconGithub className="h-[18px] w-[18px]" />
                   </a>
                 </Tooltip>
               </div>

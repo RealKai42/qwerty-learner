@@ -242,3 +242,20 @@ test('a tab from before a release gets the new files by itself, once', async ({ 
   await page.waitForTimeout(500)
   expect(loads).toBe(1)
 })
+
+test('the footer names its icons for the mouse and the keyboard', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const footer = page.locator('footer')
+  const name = footer.getByText('微信群', { exact: true }).locator('..')
+  await expect(name).toHaveCSS('opacity', '0')
+  await footer.getByRole('button', { name: '微信群' }).hover()
+  await expect(name).toHaveCSS('opacity', '1')
+  await page.mouse.move(0, 0)
+  await expect(name).toHaveCSS('opacity', '0')
+  // Tab shows the word on the practice page, so the keyboard is tried on another one.
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await footer.getByRole('button', { name: '小红书' }).focus()
+  await page.keyboard.press('Tab')
+  await expect(name).toHaveCSS('opacity', '1')
+})

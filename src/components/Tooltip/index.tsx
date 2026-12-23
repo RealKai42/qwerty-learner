@@ -17,6 +17,7 @@ const Tooltip = ({ children, content, className, placement = 'top' }: TooltipPro
         onMouseEnter={() => setVisible(true)}
         onMouseLeave={() => setVisible(false)}
         onMouseDown={() => setVisible(false)}
+        onFocus={(e) => e.target.matches(':focus-visible') && setVisible(true)}
         onBlur={() => setVisible(false)}
       >
         {children}

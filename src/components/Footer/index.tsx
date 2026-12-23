@@ -2,21 +2,35 @@ import { DonatingCard } from '../DonatingCard'
 import { StickerButton } from '../DonatingCard/components/StickerButton'
 import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
-import { TEXT_LINK } from '@/components/ui/styles'
+import Tooltip from '@/components/Tooltip'
+import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
 import { useAtom } from 'jotai'
+import type { ComponentType } from 'react'
 import type React from 'react'
 import { useCallback } from 'react'
 import { Trans, useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
+import IconXiaoHongShuOutline from '~icons/my-icons/xiaohongshu-outline'
+import IconGithub from '~icons/tabler/brand-github'
+import IconVscode from '~icons/tabler/brand-vscode'
 import IconWechat from '~icons/tabler/brand-wechat'
+import IconBrandX from '~icons/tabler/brand-x'
 import IconCoffee from '~icons/tabler/coffee'
+import IconFlag from '~icons/tabler/flag-3'
+import IconLink from '~icons/tabler/link'
+import IconMail from '~icons/tabler/mail'
 import IconTerminal2 from '~icons/tabler/terminal-2'
 
-const panels = ['redBook', 'community', 'vsc', 'donate'] as const
+const panels = [
+  { type: 'redBook', icon: IconXiaoHongShuOutline, color: 'hover:text-red-500 dark:hover:text-red-400' },
+  { type: 'community', icon: IconWechat, color: 'hover:text-green-600 dark:hover:text-green-400' },
+  { type: 'vsc', icon: IconVscode, color: 'hover:text-sky-600 dark:hover:text-sky-400' },
+  { type: 'donate', icon: IconCoffee, color: 'hover:text-amber-600 dark:hover:text-amber-400' },
+] as const
 
 const Footer: React.FC = () => {
   const { t } = useTranslation()
@@ -132,34 +146,32 @@ const Footer: React.FC = () => {
       </InfoPanel>
 
       <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
-        <a className={TEXT_LINK} href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
-          GitHub
-        </a>
-        {panels.map((type) => (
-          <button
-            key={type}
-            type="button"
-            className={TEXT_LINK}
-            onClick={(e) => {
-              handleOpenInfoPanel(type)
-              e.currentTarget.blur()
-            }}
-          >
-            {t(`footer.links.${type}`)}
-          </button>
-        ))}
-        <a className={TEXT_LINK} href="https://twitter.com/real_kai42" target="_blank" rel="noreferrer">
-          X
-        </a>
-        <a className={TEXT_LINK} href="mailto:me@kaiyi.cool" target="_blank" rel="noreferrer">
-          {t('footer.links.email')}
-        </a>
-        <button type="button" className={TEXT_LINK} onClick={() => navigate('/friend-links')}>
-          {t('footer.links.friendLinks')}
-        </button>
-        <a className={TEXT_LINK} href="https://kaiyiwing.gitee.io/qwerty-learner" target="_self">
-          {t('footer.links.chinaMirror')}
-        </a>
+        <div className="flex items-center gap-0.5">
+          <FooterIcon
+            name="GitHub"
+            icon={IconGithub}
+            color="hover:text-gray-900 dark:hover:text-gray-100"
+            href="https://github.com/RealKai42/qwerty-learner"
+          />
+          {panels.map(({ type, icon, color }) => (
+            <FooterIcon key={type} name={t(`footer.links.${type}`)} icon={icon} color={color} onClick={() => handleOpenInfoPanel(type)} />
+          ))}
+          <FooterIcon
+            name="X"
+            icon={IconBrandX}
+            color="hover:text-gray-900 dark:hover:text-gray-100"
+            href="https://twitter.com/real_kai42"
+          />
+          <FooterIcon name={t('footer.links.email')} icon={IconMail} href="mailto:me@kaiyi.cool" />
+          <FooterIcon name={t('footer.links.friendLinks')} icon={IconLink} onClick={() => navigate('/friend-links')} />
+          <FooterIcon
+            name={t('footer.links.chinaMirror')}
+            icon={IconFlag}
+            color="hover:text-red-500 dark:hover:text-red-400"
+            href="https://kaiyiwing.gitee.io/qwerty-learner"
+            target="_self"
+          />
+        </div>
         <a className={TEXT_LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">
           鲁ICP备2022030649号
         </a>
@@ -168,6 +180,49 @@ const Footer: React.FC = () => {
         </span>
       </footer>
     </>
+  )
+}
+
+type FooterIconProps = {
+  name: string
+  icon: ComponentType<{ className?: string }>
+  color?: string
+  onClick?: () => void
+  href?: string
+  target?: string
+}
+
+function FooterIcon({
+  name,
+  icon: Icon,
+  color = 'hover:text-indigo-600 dark:hover:text-indigo-300',
+  onClick,
+  href,
+  target = '_blank',
+}: FooterIconProps) {
+  // A control that keeps the focus after a click would take the next Space or Enter from the practice.
+  const className = `${COLORED_ICON_BUTTON} ${color}`
+  const icon = <Icon className="h-[18px] w-[18px]" />
+  return (
+    <Tooltip content={name}>
+      {href ? (
+        <a className={className} href={href} target={target} rel="noreferrer" aria-label={name} onClick={(e) => e.currentTarget.blur()}>
+          {icon}
+        </a>
+      ) : (
+        <button
+          type="button"
+          className={className}
+          onClick={(e) => {
+            onClick?.()
+            e.currentTarget.blur()
+          }}
+          aria-label={name}
+        >
+          {icon}
+        </button>
+      )}
+    </Tooltip>
   )
 }
 
