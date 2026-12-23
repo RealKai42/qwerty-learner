@@ -217,8 +217,8 @@
   },
   "result": {
     "author": "了解作者和更多作品",
-    "onlyWrong": "只错了 {{total}} 个单词",
-    "allCorrect": "全对了！",
+    "onlyWrong": "表现不错！只错了 {{total}} 个单词",
+    "allCorrect": "表现不错！全对了！",
     "readWord": "朗读 {{word}}",
     "accuracy": "正确率",
     "time": "用时",
@@ -227,14 +227,12 @@
     "next": "下一章",
     "others": "练习其他章节",
     "label": "练习结果",
-    "finished": "{{name}}已完成",
-    "reviewFinished": "错题复习已完成",
-    "wordCount": "{{dictionary}} · {{total}} 个单词，",
-    "needPractice": "{{total}} 个需要再练",
     "otherDictionary": "选择其他词典",
     "space": "空格",
     "closeHint": "关闭，从本章开头继续",
-    "exitReview": "退出错题复习"
+    "exitReview": "退出错题复习",
+    "someMistakes": "有些小问题哦，下一次可以做得更好！",
+    "manyMistakes": "错误太多，再来一次如何？"
   },
   "settings": {
     "advanced": {
@@ -384,11 +382,12 @@
     ],
     "save": "保存",
     "slogan": "为键盘工作者设计的单词与肌肉记忆锻炼软件",
-    "button": "分享你的成绩给朋友",
-    "short": "分享"
+    "button": "分享你的成绩给朋友"
   },
   "speed": {
-    "time": "时间"
+    "time": "时间",
+    "input": "输入数",
+    "correct": "正确数"
   },
   "start": {
     "start": "开始",

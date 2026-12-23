@@ -1,10 +1,12 @@
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { TypingContext, TypingStateActionType } from '../../store'
 import ShareButton from '../ShareButton'
-import WrongWordRow from './WrongWordRow'
+import RemarkRing from './RemarkRing'
+import WordChip from './WordChip'
+import styles from './index.module.css'
 import kai from '@/assets/kai.jpg'
 import Tooltip from '@/components/Tooltip'
-import { GHOST_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import {
   currentChapterAtom,
@@ -26,12 +28,32 @@ import { useCallback, useContext, useEffect, useMemo, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
+import IconWarning from '~icons/heroicons/exclamation-triangle-solid'
+import IconThumbUp from '~icons/heroicons/hand-thumb-up-solid'
+import IconHeart from '~icons/heroicons/heart-solid'
+import IconCoffee from '~icons/mdi/coffee'
+import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
+import IconGithub from '~icons/simple-icons/github'
+import IconWechat from '~icons/simple-icons/wechat'
+import IconDownload from '~icons/tabler/download'
 import IconX from '~icons/tabler/x'
 
 /** Space does nothing for this long after the results appear, in milliseconds. */
 const SPACE_GRACE_TIME = 600
 
-const panels = ['redBook', 'community', 'donate'] as const
+const panels = [
+  { type: 'redBook', icon: IconXiaoHongShu, className: 'h-4 w-4', color: 'hover:text-red-500 dark:hover:text-red-400' },
+  {
+    type: 'donate',
+    icon: IconCoffee,
+    className: `h-[18px] w-[18px] ${styles.shake}`,
+    color: 'hover:text-amber-500 dark:hover:text-amber-400',
+  },
+  { type: 'community', icon: IconWechat, className: 'h-4 w-4', color: 'hover:text-green-500 dark:hover:text-green-400' },
+] as const
+
+/** The buttons below the results are larger than the ones in the settings. */
+const LARGE = '!h-10 !px-5 !text-[15px]'
 
 const ResultScreen = () => {
   const { t } = useTranslation()
@@ -97,11 +119,15 @@ const ResultScreen = () => {
   }, [currentChapter, currentDictInfo])
 
   const wordCount = state.chapterData.words.length
-  const isMostlyCorrect = wordCount - wrongWords.length >= wordCount * 0.85
-  const summary =
+  const correctRate = wordCount === 0 ? 1 : (wordCount - wrongWords.length) / wordCount
+  const [SummaryIcon, summary] =
     wrongWords.length === 0
-      ? t('result.allCorrect')
-      : t(isMostlyCorrect ? 'result.onlyWrong' : 'result.needPractice', { total: wrongWords.length })
+      ? [IconHeart, t('result.allCorrect')]
+      : correctRate >= 0.85
+      ? [IconHeart, t('result.onlyWrong', { total: wrongWords.length })]
+      : correctRate >= 0.7
+      ? [IconThumbUp, t('result.someMistakes')]
+      : [IconWarning, t('result.manyMistakes')]
 
   const repeatButtonHandler = useCallback(async () => {
     if (isReviewMode) {
@@ -218,16 +244,16 @@ const ResultScreen = () => {
 
   return (
     <div className="fixed inset-0 z-30 overflow-y-auto">
-      <div className="fixed inset-0 bg-black/25 dark:bg-black/50"></div>
+      <div className="fixed inset-0 bg-indigo-50/80 backdrop-blur-[2px] dark:bg-gray-900/80"></div>
       <Transition show={true} appear enter="ease-out duration-200" enterFrom="opacity-0 scale-[0.98]" enterTo="opacity-100 scale-100">
         <div className="relative flex min-h-screen items-center justify-center p-4">
           <section
             aria-label={t('result.label')}
-            className="relative w-full max-w-2xl rounded-xl bg-white px-9 pb-6 pt-8 text-gray-900 shadow-2xl dark:bg-gray-800 dark:text-gray-100"
+            className="relative w-full max-w-4xl rounded-3xl bg-white pb-9 pl-9 pr-5 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40"
           >
             <button
               type="button"
-              className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+              className={`absolute right-5 top-5 ${ICON_BUTTON}`}
               onClick={exitButtonHandler}
               aria-label={t('common.close')}
               title={t(isReviewMode ? 'result.exitReview' : 'result.closeHint')}
@@ -235,105 +261,134 @@ const ResultScreen = () => {
               <IconX className="h-5 w-5" />
             </button>
 
-            <h2 className="text-[22px] font-semibold leading-8">
-              {isReviewMode ? t('result.reviewFinished') : t('result.finished', { name: getChapterName(currentDictInfo, currentChapter) })}
+            <h2 className="px-10 text-center text-[22px] leading-8">
+              {getDictionaryName(currentDictInfo)} {isReviewMode ? t('header.reviewMode') : getChapterName(currentDictInfo, currentChapter)}
             </h2>
-            <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">
-              {t('result.wordCount', { dictionary: getDictionaryName(currentDictInfo), total: wordCount })}
-              <span>{summary}</span>
-            </p>
 
-            <dl className="mt-6 flex gap-12">
-              <Metric value={`${state.timerData.accuracy}%`} name={t('result.accuracy')} />
-              <Metric value={formatDuration(state.timerData.time)} name={t('result.time')} />
-              <Metric value={`${state.timerData.wpm}`} name="WPM" />
-            </dl>
+            <div className="mt-7 flex gap-3">
+              <dl className="flex shrink-0 flex-col justify-between gap-3">
+                <RemarkRing value={`${state.timerData.accuracy}%`} name={t('result.accuracy')} percentage={state.timerData.accuracy} />
+                <RemarkRing value={formatDuration(state.timerData.time)} name={t('result.time')} />
+                <RemarkRing value={`${state.timerData.wpm}`} name="WPM" />
+              </dl>
 
-            {wrongWords.length > 0 && (
-              <ul className="customized-scrollbar -mx-2.5 mt-6 max-h-[min(17rem,35vh)] divide-y divide-gray-200 overflow-y-auto border-y border-gray-200 px-2.5 dark:divide-gray-700 dark:border-gray-700">
-                {wrongWords.map(({ word, wrongCount }, index) => (
-                  <WrongWordRow key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} />
+              <div className="ml-4 flex h-[23rem] min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
+                {wrongWords.length > 0 ? (
+                  <ul className="customized-scrollbar flex min-h-0 flex-1 flex-wrap content-start gap-3 overflow-y-auto p-6">
+                    {wrongWords.map(({ word, wrongCount }, index) => (
+                      <WordChip key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} index={index} />
+                    ))}
+                  </ul>
+                ) : (
+                  <div className="flex flex-1 items-center justify-center">
+                    <IconHeart className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
+                  </div>
+                )}
+                <p className="flex h-11 shrink-0 items-center gap-2 bg-indigo-200 px-5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
+                  <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
+                  {summary}
+                </p>
+              </div>
+
+              <div className="flex shrink-0 flex-col items-center justify-end gap-1">
+                <Tooltip content={t('result.author')} placement="left">
+                  <a className={ICON_BUTTON} href="https://kaiyi.cool" target="_blank" rel="noreferrer" aria-label={t('result.author')}>
+                    <img src={kai} alt="" className="h-6 w-6 rounded-full" />
+                  </a>
+                </Tooltip>
+                {!isReviewMode && (
+                  <>
+                    <ShareButton />
+                    <Tooltip content={t('errorBook.export')} placement="left">
+                      <button className={ICON_BUTTON} type="button" onClick={exportWords} aria-label={t('errorBook.export')}>
+                        <IconDownload className="h-[18px] w-[18px]" />
+                      </button>
+                    </Tooltip>
+                  </>
+                )}
+                {panels.map(({ type, icon: Icon, className, color }) => (
+                  <Tooltip key={type} content={t(`footer.links.${type}`)} placement="left">
+                    <button
+                      type="button"
+                      className={`${ICON_BUTTON} ${color}`}
+                      onClick={(e) => {
+                        handleOpenInfoPanel(type)
+                        e.currentTarget.blur()
+                      }}
+                      aria-label={t(`footer.links.${type}`)}
+                    >
+                      <Icon className={className} />
+                    </button>
+                  </Tooltip>
                 ))}
-              </ul>
-            )}
+                <Tooltip content="GitHub" placement="left">
+                  <a
+                    className={ICON_BUTTON}
+                    href="https://github.com/RealKai42/qwerty-learner"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="GitHub"
+                  >
+                    <IconGithub className="h-4 w-4" />
+                  </a>
+                </Tooltip>
+              </div>
+            </div>
 
-            <div className="mt-6 flex flex-wrap items-center gap-2">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4 pr-4">
               {!isReviewMode && (
                 <>
                   <Tooltip content={t('result.space')}>
-                    <button className={OUTLINE_BUTTON} type="button" onClick={repeatButtonHandler}>
+                    <button className={`${OUTLINE_BUTTON} ${LARGE}`} type="button" onClick={repeatButtonHandler}>
                       {t('result.repeat')}
                     </button>
                   </Tooltip>
                   <Tooltip content="Shift + Enter">
-                    <button className={OUTLINE_BUTTON} type="button" onClick={dictationButtonHandler}>
+                    <button className={`${OUTLINE_BUTTON} ${LARGE}`} type="button" onClick={dictationButtonHandler}>
                       {t('result.dictation')}
                     </button>
                   </Tooltip>
-                  <ShareButton />
-                  <button className={GHOST_BUTTON} type="button" onClick={exportWords}>
-                    {t('errorBook.export')}
-                  </button>
                 </>
               )}
-              <div className="ml-auto">
-                {isReviewMode ? (
-                  <button className={`gap-2 ${PRIMARY_BUTTON}`} type="button" onClick={onNavigateToGallery} aria-label={t('result.others')}>
-                    {t('result.others')}
-                    <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
-                  </button>
-                ) : isLastChapter && isWordBook ? (
-                  <button className={`gap-2 ${PRIMARY_BUTTON}`} type="button" onClick={nextButtonHandler} aria-label={t('wordBook.back')}>
-                    {t('wordBook.back')}
-                    <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
-                  </button>
-                ) : isLastChapter ? (
-                  <button className={PRIMARY_BUTTON} type="button" onClick={() => navigate('/gallery')}>
-                    {t('result.otherDictionary')}
-                  </button>
-                ) : (
-                  <button className={`gap-2 ${PRIMARY_BUTTON}`} type="button" onClick={nextButtonHandler} aria-label={t('result.next')}>
-                    {t('result.next')}
-                    <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
-                  </button>
-                )}
-              </div>
-            </div>
-
-            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-500 dark:text-gray-400">
-              <a className={`flex items-center gap-1.5 ${TEXT_LINK}`} href="https://kaiyi.cool" target="_blank" rel="noreferrer">
-                <img src={kai} alt="" className="h-5 w-5 rounded-full" />
-                {t('result.author')}
-              </a>
-              {panels.map((type) => (
+              {isReviewMode ? (
                 <button
-                  key={type}
+                  className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
                   type="button"
-                  className={TEXT_LINK}
-                  onClick={(e) => {
-                    handleOpenInfoPanel(type)
-                    e.currentTarget.blur()
-                  }}
+                  onClick={onNavigateToGallery}
+                  aria-label={t('result.others')}
                 >
-                  {t(`footer.links.${type}`)}
+                  {t('result.others')}
+                  <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
-              ))}
-              <a className={TEXT_LINK} href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
-                GitHub
-              </a>
+              ) : isLastChapter && isWordBook ? (
+                <button
+                  className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
+                  type="button"
+                  onClick={nextButtonHandler}
+                  aria-label={t('wordBook.back')}
+                >
+                  {t('wordBook.back')}
+                  <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
+                </button>
+              ) : isLastChapter ? (
+                <button className={`${PRIMARY_BUTTON} ${LARGE}`} type="button" onClick={() => navigate('/gallery')}>
+                  {t('result.otherDictionary')}
+                </button>
+              ) : (
+                <button
+                  className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
+                  type="button"
+                  onClick={nextButtonHandler}
+                  aria-label={t('result.next')}
+                >
+                  {t('result.next')}
+                  <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
+                </button>
+              )}
             </div>
           </section>
         </div>
       </Transition>
-    </div>
-  )
-}
-
-function Metric({ value, name }: { value: string; name: string }) {
-  return (
-    <div className="flex flex-col-reverse">
-      <dt className="mt-0.5 text-sm text-gray-500 dark:text-gray-400">{name}</dt>
-      <dd className="text-[32px] font-semibold tabular-nums leading-10">{value}</dd>
     </div>
   )
 }

@@ -6,8 +6,9 @@ const Tooltip = ({ children, content, className, placement = 'top' }: TooltipPro
   const [visible, setVisible] = useState(false)
 
   const placementClasses = {
-    top: 'bottom-full pb-2',
-    bottom: 'top-full pt-2',
+    top: 'bottom-full left-1/2 -translate-x-1/2 pb-2',
+    bottom: 'top-full left-1/2 -translate-x-1/2 pt-2',
+    left: 'right-full top-1/2 -translate-y-1/2 pr-2',
   }[placement]
 
   return (
@@ -23,7 +24,7 @@ const Tooltip = ({ children, content, className, placement = 'top' }: TooltipPro
       <div
         className={`${
           visible ? 'opacity-100' : 'opacity-0'
-        } ${placementClasses} pointer-events-none absolute left-1/2 z-30 flex -translate-x-1/2 transform items-center justify-center transition-opacity`}
+        } ${placementClasses} pointer-events-none absolute z-30 flex transform items-center justify-center transition-opacity`}
       >
         <span className="tooltip">{content}</span>
       </div>
@@ -36,7 +37,7 @@ export type TooltipProps = {
   /** 显示文本 */
   content: string
   /** 位置 */
-  placement?: 'top' | 'bottom'
+  placement?: 'top' | 'bottom' | 'left'
   className?: string
 }
 

@@ -8,11 +8,14 @@ export default function Speed() {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state } = useContext(TypingContext)!
+  const { correctCount, wrongCount } = state.chapterData
 
   return (
-    <div className="flex items-baseline justify-center gap-10 pb-2">
+    <div className="flex items-baseline justify-center gap-6 pb-2 md:gap-10">
       <InfoBox info={formatDuration(state.timerData.time)} description={t('speed.time')} />
+      <InfoBox info={`${correctCount + wrongCount}`} description={t('speed.input')} />
       <InfoBox info={state.timerData.wpm + ''} description="WPM" />
+      <InfoBox info={`${correctCount}`} description={t('speed.correct')} />
       <InfoBox info={`${state.timerData.accuracy}%`} description={t('result.accuracy')} />
     </div>
   )

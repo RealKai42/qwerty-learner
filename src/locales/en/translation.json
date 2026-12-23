@@ -217,8 +217,8 @@
   },
   "result": {
     "author": "About the author",
-    "onlyWrong": "Only {{total}} missed.",
-    "allCorrect": "All correct!",
+    "onlyWrong": "Nice work! Words missed: {{total}}",
+    "allCorrect": "Nice work! All correct!",
     "readWord": "Pronounce {{word}}",
     "accuracy": "Accuracy",
     "time": "Time",
@@ -227,14 +227,12 @@
     "next": "Next chapter",
     "others": "Practice other chapters",
     "label": "Results",
-    "finished": "{{name}} complete",
-    "reviewFinished": "Mistake review complete",
-    "wordCount": "{{dictionary}} · Words: {{total}}. ",
-    "needPractice": "{{total}} need more practice.",
     "otherDictionary": "Choose another dictionary",
     "space": "Space",
     "closeHint": "Close and start this chapter again",
-    "exitReview": "Exit the review"
+    "exitReview": "Exit the review",
+    "someMistakes": "A few small slips. You can do better next time!",
+    "manyMistakes": "Quite a few mistakes. How about another try?"
   },
   "settings": {
     "advanced": {
@@ -384,11 +382,12 @@
     ],
     "save": "Save",
     "slogan": "Vocabulary and typing practice for keyboard workers",
-    "button": "Share your result with friends",
-    "short": "Share"
+    "button": "Share your result with friends"
   },
   "speed": {
-    "time": "Time"
+    "time": "Time",
+    "input": "Typed",
+    "correct": "Correct"
   },
   "start": {
     "start": "Start",

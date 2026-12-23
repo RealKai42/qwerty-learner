@@ -173,6 +173,8 @@ test('counts the accuracy after a mistake', async ({ page }) => {
 
   const statistic = (label: string) => page.getByText(label, { exact: true }).locator('xpath=preceding-sibling::span')
   await expect(statistic('正确率')).toHaveText('80%')
+  await expect(statistic('输入数')).toHaveText('5')
+  await expect(statistic('正确数')).toHaveText('4')
 })
 
 for (const { title, status } of [
