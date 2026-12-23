@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
 import IconCopy from '~icons/tabler/copy'
 
-const SITE_URL = window.location.origin + (REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner/' : '/')
+export const SITE_URL = window.location.origin + (REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner/' : '/')
 const MESSAGE_DURATION = 2500
 
 /** Browsers inside other apps may not have the clipboard API, or may refuse it. */
@@ -36,7 +36,7 @@ async function copy(text: string): Promise<boolean> {
 }
 
 /** Copies the address of the home page. */
-export function CopyLinkButton({ compact = false }: { compact?: boolean }) {
+export function CopyLinkButton({ compact = false, className }: { compact?: boolean; className?: string }) {
   const { t } = useTranslation()
   const [result, setResult] = useState<'copied' | 'failed'>()
 
@@ -57,7 +57,7 @@ export function CopyLinkButton({ compact = false }: { compact?: boolean }) {
   return (
     <button
       type="button"
-      className={`gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} !h-11 min-w-[15rem] !rounded-lg !px-5 !text-base`}`}
+      className={className ?? `gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} !h-11 min-w-[15rem] !rounded-lg !px-5 !text-base`}`}
       onClick={async () => setResult((await copy(SITE_URL)) ? 'copied' : 'failed')}
     >
       <Icon className={compact ? 'h-4 w-4' : 'h-5 w-5'} aria-hidden />

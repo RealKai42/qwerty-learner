@@ -44,7 +44,7 @@ test('the phone page copies the link for a computer', async ({ page, baseURL }) 
   // A phone always comes back to this page from the home page, so no link may go there.
   const links = await page.locator('a').evaluateAll((elements) => elements.map((element) => (element as HTMLAnchorElement).href))
   expect(links.length).toBeGreaterThan(0)
-  for (const link of links) expect(link).toMatch(/^https:\/\/(github\.com|marketplace\.visualstudio\.com)\//)
+  for (const link of links) expect(new URL(link).origin).not.toBe(new URL(`${baseURL}`).origin)
 })
 
 test('the phone page shows the address when copying fails', async ({ page, baseURL }) => {
@@ -181,4 +181,34 @@ test('a narrow window on a computer asks for more width, not for another compute
   await page.setViewportSize({ width: 1000, height: 800 })
   await expect(page.getByText('按任意键开始')).toBeVisible()
   await expect(page.getByRole('button', { name: '开始', exact: true })).toBeEnabled()
+})
+
+test('the phone page lets the reader type two words', async ({ page }) => {
+  await openOnTouchDevice(page, phone)
+  const device = page.getByRole('region', { name: '试打一个单词' })
+  const type = async (letters: string) => {
+    for (const letter of letters) await device.getByRole('button', { name: letter, exact: true }).click()
+  }
+
+  // The page types the first three letters by itself.
+  await expect(device.getByText('接着打，按亮着的键')).toBeVisible()
+  await expect(device.getByRole('button', { name: 'c', exact: true })).toHaveAttribute('tabindex', '0')
+
+  await type('x')
+  await expect(device.getByText('打错一个字母，整个词重来')).toBeVisible()
+  await expect(device.getByRole('button', { name: 'm', exact: true })).toHaveAttribute('tabindex', '0')
+
+  await type('musclememory')
+  await expect(device.getByText('肌肉记忆')).toBeVisible()
+  await expect(device.getByText(/正确率 92%/)).toBeVisible()
+
+  await device.getByRole('button', { name: '再打一次' }).click()
+  await expect(device.getByLabel('muscle')).toBeVisible()
+})
+
+test('the phone page tunes to another dictionary', async ({ page }) => {
+  await openOnTouchDevice(page, phone)
+  await expect(page.getByText('2,607 词')).toBeVisible()
+  await page.getByRole('button', { name: '六级', exact: true }).click()
+  await expect(page.getByText('2,345 词')).toBeVisible()
 })

@@ -1,5 +1,8 @@
 import OpenOnComputer from './OpenOnComputer'
-import logo from '@/assets/logo.svg'
+import SiteHeader from './SiteHeader'
+import TryKeyboard from './TryKeyboard'
+import styles from './mobile.module.css'
+import { useRef } from 'react'
 
 const FEATURES = [
   { title: 'Phonetics and pronunciation', description: 'Learn how each word sounds along with its phonetic symbols.' },
@@ -10,30 +13,37 @@ const FEATURES = [
 
 /** A short introduction for phones, where practice is not available yet. */
 export default function EnglishMobilePage() {
+  const mainButton = useRef<HTMLDivElement>(null)
+
   return (
-    <main className="flex min-h-screen w-full flex-col items-center gap-8 bg-white px-5 py-12 text-center dark:bg-gray-900">
-      <img src={logo} className="h-16 w-16" alt="Qwerty Learner Logo" />
-      <div>
-        <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100">Qwerty Learner</h1>
-        <p className="mt-3 text-gray-600 dark:text-gray-300">Learn vocabulary and build typing muscle memory at the same time.</p>
-      </div>
-      <OpenOnComputer />
-      <ul className="flex w-full flex-col gap-5 text-left">
-        {FEATURES.map(({ title, description }) => (
-          <li key={title}>
-            <h2 className="font-semibold text-gray-900 dark:text-gray-100">{title}</h2>
-            <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">{description}</p>
-          </li>
-        ))}
-      </ul>
-      <a
-        className="text-sm text-indigo-600 underline underline-offset-4 dark:text-indigo-300"
-        href="https://github.com/RealKai42/qwerty-learner"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View the project on GitHub
-      </a>
-    </main>
+    <div className={styles.page}>
+      <SiteHeader mainButton={mainButton} />
+      <main>
+        <div className={styles.hero}>
+          <h1>Learn words by typing them</h1>
+          <p className={styles.lead}>Build vocabulary and typing muscle memory together. Free, in the browser on your computer.</p>
+          <TryKeyboard sound="Cherry MX Browns.mp3" />
+          <div ref={mainButton}>
+            <OpenOnComputer />
+          </div>
+        </div>
+        <section className={`${styles.section} ${styles.start}`}>
+          <h2>What practice is like</h2>
+          <dl className={styles.rules}>
+            {FEATURES.map(({ title, description }) => (
+              <div key={title}>
+                <dt>{title}</dt>
+                <dd>{description}</dd>
+              </div>
+            ))}
+          </dl>
+          <nav className={styles.links}>
+            <a href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
+              View the project on GitHub
+            </a>
+          </nav>
+        </section>
+      </main>
+    </div>
   )
 }

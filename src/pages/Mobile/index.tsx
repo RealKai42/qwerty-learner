@@ -1,328 +1,227 @@
+import DictionaryDial from './DictionaryDial'
+import type { SwitchSound } from './KeySwitch'
+import KeySwitch from './KeySwitch'
 import OpenOnComputer from './OpenOnComputer'
 import ReviewMetadata from './ReviewMetadata'
-import logo from '@/assets/logo.svg'
-import dictationImg from '@/assets/mobile/dictation.webp'
-import galleryImg from '@/assets/mobile/gallery.webp'
-import practiceImg from '@/assets/mobile/practice.webp'
-import resultImg from '@/assets/mobile/result.webp'
-import { CopyLinkButton } from '@/components/CopyLink'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
-import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
-import type { ReactNode } from 'react'
-import IconBolt from '~icons/tabler/bolt'
-import IconBrandGithub from '~icons/tabler/brand-github'
-import IconBrandVscode from '~icons/tabler/brand-vscode'
-import IconChartBar from '~icons/tabler/chart-bar'
-import IconCircleCheck from '~icons/tabler/circle-check'
-import IconDevices from '~icons/tabler/devices'
-import IconVolume from '~icons/tabler/volume'
-import IconWriting from '~icons/tabler/writing'
+import SiteHeader from './SiteHeader'
+import TryKeyboard from './TryKeyboard'
+import styles from './mobile.module.css'
+import practiceDark from '@/assets/mobile/practice-dark.webp'
+import practiceLight from '@/assets/mobile/practice-light.webp'
+import resultDark from '@/assets/mobile/result-dark.webp'
+import resultLight from '@/assets/mobile/result-light.webp'
+import { useRef, useState } from 'react'
 
 const HOME_URL = 'https://qwerty.kaiyi.cool/'
+const REPOSITORY_URL = 'https://github.com/RealKai42/qwerty-learner'
+const VSCODE_URL = 'https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner'
 
-const TAGS = ['英语单词记忆训练', '国际音标发音练习', 'CET 四六级词库', '程序员专用词汇', '免费在线学习', '完全开源']
+const SWITCH_SOUNDS: SwitchSound[] = [
+  { name: '青轴', detail: 'Cherry MX Blue', filename: 'Cherry MX Blues.mp3', color: '#2f7fd6' },
+  { name: '茶轴', detail: 'Cherry MX Brown', filename: 'Cherry MX Browns.mp3', color: '#8a5a3c' },
+  { name: '红轴', detail: 'Gateron Red Ink', filename: 'Gateron Red Inks.mp3', color: '#d23b3b' },
+  { name: '奶油轴', detail: 'NovelKeys Cream', filename: 'NovelKeys Creams.mp3', color: '#eadfc4' },
+  { name: '静电容', detail: 'Topre', filename: 'Topre.mp3', color: '#8f8aa3' },
+]
 
 const SCREENSHOTS = [
-  { title: '边打字边背单词', img: practiceImg, alt: 'Qwerty Learner 英语打字练习软件主界面 - 在线英语单词记忆训练' },
-  { title: '默写巩固', img: dictationImg, alt: 'Qwerty Learner 默写模式 - 隐藏单词后凭记忆输入' },
-  { title: '每章都有成绩', img: resultImg, alt: 'Qwerty Learner 章节结算 - 正确率、用时、WPM 和打错的单词' },
-  { title: '丰富的词库', img: galleryImg, alt: 'Qwerty Learner 免费英语学习软件词库 - CET 四六级、考研、雅思托福、程序员英语' },
-]
-
-const FEATURES = [
   {
-    Icon: IconVolume,
-    title: '音标显示与发音功能',
-    description: '方便用户在记忆单词时，同时记忆读音与音标。支持标准美式发音，帮助用户建立正确的语音记忆，提高听力和口语能力。',
+    light: practiceLight,
+    dark: practiceDark,
+    title: 'Qwerty Learner 在电脑上的练习页面',
+    detail: '有音标，有发音，速度和正确率一直在眼前。',
   },
   {
-    Icon: IconWriting,
-    title: '默写模式',
-    description: '在用户完成一个章节的练习后，可以选择默写本章，方便用户巩固本章学习的单词。通过默写练习强化记忆效果。',
-  },
-  {
-    Icon: IconChartBar,
-    title: '精准数据统计',
-    description: '量化用户输入的速度和输入的正确率，让用户有感知的了解自己技能的提升。支持 WPM 统计、准确率分析和进度跟踪。',
-  },
-  {
-    Icon: IconBolt,
-    title: '英语肌肉记忆训练',
-    description: '专为键盘工作者设计，将英语单词记忆与键盘输入的肌肉记忆锻炼相结合，在背诵单词的同时巩固打字技能。',
-  },
-  {
-    Icon: IconCircleCheck,
-    title: '错误纠正',
-    description: '为了避免造成错误的肌肉记忆，如果用户单词输入错误则需要重新输入单词，确保用户维持正确的肌肉记忆和拼写习惯。',
-  },
-  {
-    Icon: IconDevices,
-    title: '网页版和 VSCode 插件',
-    description: '支持网页版和 VSCode 插件版本，还提供了便捷的快速部署方案，满足不同用户的使用需求。',
+    light: resultLight,
+    dark: resultDark,
+    title: 'Qwerty Learner 练完一章后的成绩',
+    detail: '每章都有成绩。打错的词自动进错题本，随时再练。',
   },
 ]
 
-const DICTIONARIES = [
+const PRESS = [
   {
-    title: '考试必备词库',
-    items: [
-      'CET-4 大学英语四级',
-      'CET-6 大学英语六级',
-      'TOEFL 托福考试词汇',
-      'IELTS 雅思考试词汇',
-      'GRE 研究生入学考试',
-      'GMAT 商学院入学考试',
-      'SAT 学术能力评估测试',
-    ],
+    name: '小众软件',
+    date: '2024-01-01',
+    quote: '目的不纯的在线打字练习工具',
+    url: 'https://www.appinn.com/qwerty-learner/',
   },
-  {
-    title: '学术专业词库',
-    items: ['考研英语核心词汇', '专业四级英语 TEM-4', '专业八级英语 TEM-8', '高考英语必备词汇', '中考英语重点词汇', '人教版英语 3-9 年级'],
-  },
-  {
-    title: '商务与多语言',
-    items: ['商务英语核心词汇', 'BEC 商务英语考试', '王陆雅思王听力语料库', '日语常见词 N1-N5', '哈萨克语基础3000词'],
-  },
+  { name: '免費資源網', date: '2024-02-05', quote: '兼具易用性和便利性，值得推薦', url: 'https://free.com.tw/qwerty-learner/' },
+  { name: '就是教不落', date: '2024-01-18', quote: '相當的實用而且方便', url: 'https://steachs.com/archives/64817' },
+  { name: '少数派', date: '2021-07-02', quote: 'Matrix 首页推荐', url: 'https://sspai.com/post/67535' },
 ]
 
-const CODER_DICTIONARIES = [
-  { title: '编程技术词汇', description: '算法与数据结构、软件架构与设计模式、项目管理与协作工具、云计算与 DevOps 术语' },
-  { title: 'JavaScript API', description: 'Array、Object、Promise 等核心 API' },
-  { title: 'Node.js API', description: 'fs、http 等服务端 API' },
-  { title: 'Java API', description: 'Collection、Stream 等企业级 API' },
-  { title: 'Linux 命令', description: '常用命令行指令和系统管理' },
-]
-
-const HONORS = [
-  { title: 'GitHub 全球趋势榜第一名', description: '获得全球开发者最高关注和认可' },
-  { title: 'Gitee 最有价值开源项目 (GVP)', description: '国内顶级开源项目认证' },
-  { title: 'GitCode G-Star 计划毕业项目', description: '开源摘星计划优秀项目' },
-  { title: 'V2EX 全站热搜项目', description: '技术社区高度关注和讨论' },
-  { title: '少数派首页推荐', description: '优质应用推荐平台认可' },
-  { title: 'Gitee 全站推荐项目', description: '国内领先代码托管平台推荐' },
+const COMMENTS = [
+  { quote: '打起来有点上瘾是怎么回事？', source: 'GitHub，2021 年', url: `${REPOSITORY_URL}/issues/42` },
+  { quote: '有点像小时候练打汉字的软件，很不错', source: 'V2EX，2021 年', url: 'https://www.v2ex.com/t/752050' },
+  { quote: '非常惊人的背诵和肌肉记忆效率。', source: 'GitHub，2023 年', url: `${REPOSITORY_URL}/issues/42` },
 ]
 
 const NUMBERS = [
-  { value: '20000+', label: 'GitHub Stars' },
-  { value: '100000+', label: '月活跃用户' },
-  { value: '100+', label: '社区贡献者' },
+  { value: '10 万+', label: '月活跃用户' },
+  { value: '2.4 万', label: 'GitHub Star' },
+  { value: '5 万', label: 'VS Code 插件安装' },
+  { value: '160+', label: '贡献者' },
 ]
 
-const CARD = 'rounded-xl border border-gray-200 dark:border-gray-700'
-const CARD_TITLE = 'font-semibold text-gray-900 dark:text-gray-100'
-const CARD_TEXT = 'text-sm leading-relaxed text-gray-600 dark:text-gray-300'
+const HONORS = ['GitHub 全球趋势榜上榜', 'Gitee 最有价值开源项目（GVP）', 'GitCode G-Star 计划毕业项目', 'V2EX 全站热搜']
 
-function Accent({ children }: { children: ReactNode }) {
-  return <span className="text-indigo-500 dark:text-indigo-400">{children}</span>
-}
-
-type SectionProps = { title: ReactNode; description?: string; schema: string; children: ReactNode }
-
-function Section({ title, description, schema, children }: SectionProps) {
+function ExternalLink({ href, className, children }: { href: string; className?: string; children: React.ReactNode }) {
   return (
-    <section className="px-5 pt-16" itemScope itemType={`https://schema.org/${schema}`}>
-      <h2 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-gray-100">{title}</h2>
-      {description && <p className="mt-2 leading-relaxed text-gray-600 dark:text-gray-300">{description}</p>}
+    <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
       {children}
-    </section>
+    </a>
   )
 }
 
 /** The introduction for phones, where practice is not available yet. */
 export default function MobilePage() {
-  const isTouchDevice = useIsTouchDevice()
+  const mainButton = useRef<HTMLDivElement>(null)
+  const [sound, setSound] = useState(SWITCH_SOUNDS[1].filename)
 
   return (
-    <div className="w-full bg-white dark:bg-gray-900">
-      <header className="sticky top-0 z-10 flex h-14 items-center gap-2.5 border-b border-gray-100 bg-white/80 px-5 backdrop-blur-xl dark:border-gray-800 dark:bg-gray-900/80">
-        <img src={logo} className="h-7 w-7" alt="Qwerty Learner Logo" />
-        <span className="font-semibold text-gray-900 dark:text-gray-100">Qwerty Learner</span>
-        {isTouchDevice && (
-          <div className="ml-auto">
-            <CopyLinkButton compact />
-          </div>
-        )}
-      </header>
+    <div className={styles.page} itemScope itemType="https://schema.org/SoftwareApplication">
+      <meta itemProp="name" content="Qwerty Learner" />
+      <meta itemProp="applicationCategory" content="EducationalApplication" />
+      <meta itemProp="operatingSystem" content="Web" />
+      <div itemProp="offers" itemScope itemType="https://schema.org/Offer">
+        <meta itemProp="price" content="0" />
+        <meta itemProp="priceCurrency" content="CNY" />
+        <meta itemProp="url" content={HOME_URL} />
+      </div>
+      <ReviewMetadata />
+
+      <SiteHeader mainButton={mainButton} />
 
       <main>
-        <section className="px-5 pt-10" itemScope itemType="https://schema.org/SoftwareApplication">
-          <h1
-            className="text-center text-[min(2.25rem,9vw)] font-bold leading-tight tracking-tight text-gray-900 dark:text-gray-100"
-            itemProp="name"
-          >
-            为<Accent>键盘工作者</Accent>
+        <div className={styles.hero}>
+          <h1>
+            把单词，
             <br />
-            设计的<Accent>英语学习软件</Accent>
+            打进手指里
           </h1>
-          <p className="mt-4 text-center text-gray-600 [text-wrap:balance] dark:text-gray-300" itemProp="description">
-            结合打字练习与单词记忆，让英语学习变得高效而有趣
+          <p className={styles.lead} itemProp="description">
+            一边练打字，一边背单词。
+            <br />
+            电脑浏览器打开就能用，免费、开源。
           </p>
-          <div className="mt-8">
+          <TryKeyboard sound={sound} />
+          <div ref={mainButton}>
             <OpenOnComputer />
           </div>
-          <div className="mt-6 flex flex-wrap justify-center gap-2">
-            {TAGS.map((tag) => (
-              <span
-                key={tag}
-                className="rounded-md bg-gray-100 px-2.5 py-1 text-sm text-gray-700 dark:bg-gray-800 dark:text-gray-200"
-                itemProp="featureList"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
+        </div>
+
+        <section className={styles.sound}>
+          <h2>每一下，都有回响</h2>
+          <p className={styles.lead}>内置 14 种键盘音。挑一个轴，按一下。</p>
+          <KeySwitch sounds={SWITCH_SOUNDS} selected={sound} onSelect={setSound} />
         </section>
 
-        {/* The next picture shows at the edge, which says that the row scrolls. */}
-        <ul
-          tabIndex={0}
-          aria-label="界面截图"
-          className="mt-12 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-        >
-          {SCREENSHOTS.map(({ title, img, alt }) => (
-            <li key={title} className="w-[86%] shrink-0 snap-start">
-              <img src={img} alt={alt} width={960} height={720} className={`h-auto w-full ${CARD}`} />
-              <p className="mt-2.5 text-center text-sm text-gray-600 dark:text-gray-300">{title}</p>
-            </li>
+        <section className={styles.section}>
+          <h2>手指只记对的拼法</h2>
+          <dl className={styles.rules}>
+            <div>
+              <dt>打错，重来</dt>
+              <dd>打错一个字母，整个词从头打。错的手感留不下来。</dd>
+              <dd className={styles.strip} aria-hidden>
+                <i>mus</i>
+                <b>k</b>
+                <s>le</s>
+              </dd>
+            </div>
+            <div>
+              <dt>藏起来，再打一遍</dt>
+              <dd>练完一章可以默写：只看释义，凭记忆把词打出来。</dd>
+              <dd className={styles.strip} aria-hidden>
+                <i>mem</i>
+                <s>_ _ _</s>
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <section className={styles.desktop}>
+          <h2>在电脑上，是这样</h2>
+          <p className={styles.lead}>不用注册。打开网页，按任意键就开始。</p>
+          {SCREENSHOTS.map(({ light, dark, title, detail }) => (
+            <figure key={title}>
+              <img src={light} className={styles.onlyLight} width={1200} height={800} loading="lazy" alt={title} />
+              <img src={dark} className={styles.onlyDark} width={1200} height={800} loading="lazy" alt={title} />
+              <figcaption>{detail}</figcaption>
+            </figure>
           ))}
-        </ul>
+        </section>
 
-        <Section
-          schema="Product"
-          title={
-            <>
-              核心功能，<Accent>专业设计</Accent>
-            </>
-          }
-          description="适合程序员、学生、上班族等所有键盘工作者快速提升英语打字速度和英语单词记忆能力"
-        >
-          <meta itemProp="name" content="Qwerty Learner" />
-          <meta itemProp="description" content="为键盘工作者设计的英语学习软件，结合打字练习与单词记忆" />
-          <meta itemProp="brand" content="Qwerty Learner" />
-          <div itemProp="offers" itemScope itemType="https://schema.org/Offer">
-            <meta itemProp="price" content="0" />
-            <meta itemProp="priceCurrency" content="USD" />
-            <meta itemProp="availability" content="https://schema.org/InStock" />
-            <meta itemProp="url" content={HOME_URL} />
-          </div>
-          <ReviewMetadata />
-          <ul className="mt-8 flex flex-col gap-7">
-            {FEATURES.map(({ Icon, title, description }) => (
-              <li key={title} className="flex gap-4">
-                <Icon className="mt-0.5 h-6 w-6 shrink-0 text-indigo-500 dark:text-indigo-400" aria-hidden />
-                <div>
-                  <h3 className={CARD_TITLE}>{title}</h3>
-                  <p className={`mt-1 ${CARD_TEXT}`}>{description}</p>
-                </div>
+        <section className={styles.section}>
+          <h2>390 多本词典</h2>
+          <p className={styles.lead}>从小学课本到 GRE，还有日语、德语和编程 API。左右拨一拨。</p>
+          <DictionaryDial />
+        </section>
+
+        <section className={styles.section}>
+          <h2>别人怎么说</h2>
+          <p className={styles.lead}>4.8 分，来自 2,156 个评分。</p>
+          <figure className={styles.quote}>
+            <blockquote cite="https://www.kocpc.com.tw/archives/666319">
+              極簡的介面與流暢的打字體驗，把枯燥的背單字過程變得像是在玩打字機遊戲。
+            </blockquote>
+            <figcaption>
+              <ExternalLink href="https://www.kocpc.com.tw/archives/666319">電腦王阿達，2026-08-24</ExternalLink>
+            </figcaption>
+          </figure>
+          <ul className={styles.press}>
+            {PRESS.map(({ name, date, quote, url }) => (
+              <li key={name}>
+                <ExternalLink href={url}>
+                  <span>{quote}</span>
+                  <small>
+                    {name}，{date}
+                  </small>
+                </ExternalLink>
               </li>
             ))}
           </ul>
-        </Section>
-
-        <Section
-          schema="EducationalOrganization"
-          title={
-            <>
-              丰富词库，<Accent>应有尽有</Accent>
-            </>
-          }
-          description="涵盖 CET-4/6 四六级英语考试、雅思托福 GRE 考研英语、商务英语 BEC 考试以及专为程序员定制的 JavaScript/Java/Python 技术词库"
-        >
-          <div className="mt-8 flex flex-col gap-4">
-            {DICTIONARIES.map(({ title, items }) => (
-              <div key={title} className={`${CARD} p-5`}>
-                <h3 className={CARD_TITLE}>{title}</h3>
-                <ul className={`mt-3 flex flex-col gap-1.5 ${CARD_TEXT}`}>
-                  {items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-          <p className={`mt-6 ${CARD_TEXT}`}>
-            词库由活跃的开源社区持续贡献和维护，如果您需要特定的词库，欢迎在{' '}
-            <a
-              href="https://github.com/RealKai42/qwerty-learner/issues"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-indigo-600 underline underline-offset-4 dark:text-indigo-300"
-            >
-              GitHub 提出 Issue
-            </a>
-          </p>
-        </Section>
-
-        <Section
-          schema="SoftwareSourceCode"
-          title={
-            <>
-              专为<Accent>程序员</Accent>量身定制
-            </>
-          }
-          description="内置程序员工作常用技术英语单词词库，同时支持多种编程语言 API 练习，帮助程序员提升阅读文档的能力，快速熟悉常用编程接口"
-        >
-          <dl className={`mt-8 divide-y divide-gray-200 dark:divide-gray-700 ${CARD}`}>
-            {CODER_DICTIONARIES.map(({ title, description }) => (
-              <div key={title} className="px-5 py-4">
-                <dt className={CARD_TITLE}>{title}</dt>
-                <dd className={`mt-1 ${CARD_TEXT}`}>{description}</dd>
-              </div>
-            ))}
-          </dl>
-        </Section>
-
-        <Section
-          schema="Organization"
-          title={
-            <>
-              备受<Accent>认可</Accent>的优质项目
-            </>
-          }
-        >
-          <ul className={`mt-8 divide-y divide-gray-200 dark:divide-gray-700 ${CARD}`}>
-            {HONORS.map(({ title, description }) => (
-              <li key={title} className="px-5 py-4">
-                <h3 className={CARD_TITLE}>{title}</h3>
-                <p className={`mt-1 ${CARD_TEXT}`}>{description}</p>
+          <ul className={styles.comments}>
+            {COMMENTS.map(({ quote, source, url }) => (
+              <li key={quote}>
+                <ExternalLink href={url}>
+                  <span>“{quote}”</span>
+                  <small>{source}</small>
+                </ExternalLink>
               </li>
             ))}
           </ul>
-          <dl className="mt-8 grid grid-cols-3 gap-2 text-center">
+        </section>
+
+        <section className={styles.section}>
+          <h2>从 2021 年开源到现在</h2>
+          <dl className={styles.numbers}>
             {NUMBERS.map(({ value, label }) => (
-              <div key={label} className="flex flex-col-reverse">
-                <dt className="mt-1 text-xs text-gray-600 dark:text-gray-300">{label}</dt>
-                <dd className="text-xl font-bold text-indigo-600 dark:text-indigo-400">{value}</dd>
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
               </div>
             ))}
           </dl>
-        </Section>
+          <ul className={styles.honors}>
+            {HONORS.map((honor) => (
+              <li key={honor}>{honor}</li>
+            ))}
+          </ul>
+        </section>
 
-        <section className="px-5 pb-16 pt-16 text-center">
-          <h2 className="mb-6 text-2xl font-bold tracking-tight text-gray-900 dark:text-gray-100">
-            让每一次打字<Accent>都成为进步</Accent>
-          </h2>
+        <section className={styles.start}>
+          <h2>到电脑上，用十根手指</h2>
+          <ol>
+            <li>复制链接</li>
+            <li>发给自己，比如微信的文件传输助手</li>
+            <li>在电脑上点开，按任意键开始</li>
+          </ol>
           <OpenOnComputer />
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <a
-              href="https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`gap-2 ${OUTLINE_BUTTON} !h-11`}
-            >
-              <IconBrandVscode className="h-5 w-5" aria-hidden />
-              VSCode 插件
-            </a>
-            <a
-              href="https://github.com/RealKai42/qwerty-learner"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`gap-2 ${OUTLINE_BUTTON} !h-11`}
-            >
-              <IconBrandGithub className="h-5 w-5" aria-hidden />
-              GitHub
-            </a>
-          </div>
+          <nav className={styles.links}>
+            <ExternalLink href={VSCODE_URL}>VS Code 插件</ExternalLink>
+            <ExternalLink href={REPOSITORY_URL}>GitHub</ExternalLink>
+          </nav>
         </section>
       </main>
     </div>

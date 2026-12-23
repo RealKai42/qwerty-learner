@@ -426,6 +426,16 @@
     "copied": "已复制",
     "copyFailed": "请长按网址复制"
   },
+  "mobile": {
+    "keyboard": "试打一个单词",
+    "hint": "接着打，按亮着的键",
+    "wrong": "打错一个字母，整个词重来",
+    "correct": "打对了",
+    "sound": "声音",
+    "finishTitle": "肌肉记忆",
+    "finishDetail": "用时 {{seconds}} 秒，正确率 {{accuracy}}%",
+    "again": "再打一次"
+  },
   "practice": {
     "readTranslation": "朗读释义",
     "showWord": "按住 {{key}} 显示完整单词",

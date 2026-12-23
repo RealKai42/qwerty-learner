@@ -426,6 +426,16 @@
     "copied": "Copied",
     "copyFailed": "Press and hold the address"
   },
+  "mobile": {
+    "keyboard": "Try typing a word",
+    "hint": "Keep going: press the lit key",
+    "wrong": "One wrong letter starts the word over",
+    "correct": "Correct",
+    "sound": "Sound",
+    "finishTitle": "Muscle memory",
+    "finishDetail": "{{seconds}} seconds, {{accuracy}}% accuracy",
+    "again": "Type again"
+  },
   "practice": {
     "readTranslation": "Read translation aloud",
     "showWord": "Hold {{key}} to show the whole word",
