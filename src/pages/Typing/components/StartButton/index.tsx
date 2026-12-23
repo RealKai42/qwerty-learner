@@ -27,6 +27,8 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
   const needsKeyboard = useNeedsKeyboard()
   // A tap cannot start words that only a keyboard can type. A text area may still open the on-screen keyboard.
   const isWaitingForKeyboard = needsKeyboard && !state.isTyping && !usesTextArea(language)
+  // Until the words are here, a tap would be lost without a sign.
+  const isDisabled = isLoading || isWaitingForKeyboard
   const label = t(state.isTyping ? 'start.pause' : 'start.start')
 
   const onToggleIsTyping = useCallback(() => {
@@ -67,7 +69,7 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
         <button
           className={`w-16 ${state.isTyping ? SECONDARY_BUTTON : PRIMARY_BUTTON}`}
           type="button"
-          disabled={isWaitingForKeyboard}
+          disabled={isDisabled}
           onClick={(e) => {
             onToggleIsTyping()
             e.currentTarget.blur()
@@ -76,8 +78,8 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
         >
           {label}
         </button>
-        {/* Restart also starts practice, so the panel waits for the keyboard too. The padding joins the panel to the button, so that the pointer can move between them. */}
-        {!isWaitingForKeyboard && (
+        {/* Restart also starts practice, so the panel waits with the button. The padding joins the panel to the button, so that the pointer can move between them. */}
+        {!isDisabled && (
           <div className="invisible absolute right-0 top-full z-30 pt-1.5 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
             <div className={`${PANEL} w-36 p-1.5 text-sm`}>
               <p className="flex items-center justify-between px-2.5 py-1.5 text-gray-500 dark:text-gray-400">

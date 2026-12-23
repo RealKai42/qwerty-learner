@@ -35,15 +35,17 @@ import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
 
 const App: React.FC = () => {
   const { t } = useTranslation()
   const [state, dispatch] = useImmerReducer(typingReducer, structuredClone(initialState))
-  const [isLoading, setIsLoading] = useState<boolean>(true)
   const { words, chapterWords, isLoading: isLoadingDict, error, retry } = useWordList()
+  // Right after a switch, the state still holds the words of the previous dictionary. A copy of this in another
+  // state would lag behind, and a tap or key in between would be lost.
+  const isLoading = chapterWords.length === 0 || state.chapterData.words.length === 0
 
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
@@ -82,10 +84,6 @@ const App: React.FC = () => {
   useEffect(() => {
     if (isInfoPanelOpen) dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
   }, [isInfoPanelOpen, dispatch])
-
-  useEffect(() => {
-    state.chapterData.words?.length > 0 ? setIsLoading(false) : setIsLoading(true)
-  }, [state.chapterData.words])
 
   useEffect(() => {
     // The result screen owns Enter and Space. A letter there must not resume the timer.
