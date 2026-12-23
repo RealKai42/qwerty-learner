@@ -204,3 +204,27 @@ test('the place in the dictionary is saved when a review starts', async ({ page 
   const place = await page.evaluate(() => JSON.parse(localStorage.getItem('dictPlaces') ?? '{}').cet4)
   expect(place).toMatchObject({ chapter: 0, progress: { index: 1 } })
 })
+
+test('a review on a tablet asks for a keyboard, without the hint for hidden words', async ({ page }) => {
+  await page.addInitScript(() => {
+    const matchMedia = window.matchMedia.bind(window)
+    window.matchMedia = (query) => matchMedia(query === '(pointer: coarse)' ? 'all' : query)
+  })
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await openWithRecords(page, [{ word: 'explosive', daysAgo: 3 }])
+  const notice = page.getByRole('heading', { name: '练习需要键盘' })
+  await expect(page.getByRole('button', { name: '先翻看单词' })).toBeVisible()
+
+  // A click of the mouse would count as a computer.
+  await reviewButton(page, 1).dispatchEvent('click')
+  await expect(anyReviewButton(page)).toHaveCount(0)
+  await expect(notice).toBeVisible()
+  await expect(page.getByText(/按住 .* 看/)).toHaveCount(0)
+  // Dictation hides the words, so there is nothing to read through.
+  await expect(page.getByRole('button', { name: '先翻看单词' })).toHaveCount(0)
+
+  await page.keyboard.press('Enter')
+  await expect(notice).toBeHidden()
+  await typeHiddenWord(page, 'explosive')
+  await expect(result(page)).toBeVisible()
+})
