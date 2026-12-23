@@ -36,7 +36,7 @@ import { useSaveWordRecord } from '@/utils/db'
 import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
-import { useCallback, useContext, useEffect, useRef, useState } from 'react'
+import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmer } from 'use-immer'
 
@@ -144,7 +144,9 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     })
   }
 
-  useEffect(() => {
+  // From here on, everything that a key changes is a layout effect. It settles before the next key:
+  // a later effect would lose or misjudge a letter when the page renders slowly.
+  useLayoutEffect(() => {
     const pending = pendingRecordRef.current
     if (pending.word !== word.name) {
       pendingRecordRef.current = {
@@ -166,19 +168,19 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     }
   })
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     return () => {
       savePendingRecord()
     }
   }, [state.chapterData.index, word.name])
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     // Skipping the last word finishes the chapter without changing its name.
     if (!state.isFinished) return
     savePendingRecord()
   }, [state.isFinished])
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     // run only when word changes
     const headword = getHeadword(word, currentLanguage === 'romaji' && isKunreiShikiEnabled)
     const newWordState = structuredClone(initialWordState)
@@ -340,7 +342,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     ],
   )
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const inputLength = wordState.inputWord.length
     const isDeleting = inputLength < judgedLengthRef.current
     judgedLengthRef.current = inputLength
@@ -450,7 +452,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     }
   }, [wordState.hasWrong, setWordState])
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!wordState.isFinished) return
 
     dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
