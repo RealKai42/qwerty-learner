@@ -1,3 +1,4 @@
+import { TEXT_BUTTON } from './styles'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { getCurrentDate } from '@/utils'
 import type { IWordBookEntry } from '@/utils/db/record'
@@ -6,6 +7,7 @@ import dayjs from 'dayjs'
 import { useState } from 'react'
 
 const FORMATS = ['xlsx', 'csv'] as const
+const LABELS = { xlsx: 'Excel（.xlsx）', csv: 'CSV（.csv）' }
 
 export default function ExportButton({ entries }: { entries: IWordBookEntry[] }) {
   const [isExporting, setIsExporting] = useState(false)
@@ -39,22 +41,22 @@ export default function ExportButton({ entries }: { entries: IWordBookEntry[] })
   return (
     <DropdownMenu.Root>
       <DropdownMenu.Trigger asChild>
-        <button
-          type="button"
-          className="my-btn-primary h-9 bg-white text-base text-gray-700 shadow dark:bg-gray-600 dark:text-white"
-          disabled={isExporting}
-        >
+        <button type="button" className={TEXT_BUTTON} disabled={isExporting}>
           {isExporting ? '导出中...' : '导出'}
         </button>
       </DropdownMenu.Trigger>
-      <DropdownMenu.Content className="z-10 mt-1 rounded bg-white text-gray-700 shadow-lg dark:bg-gray-600 dark:text-white">
+      <DropdownMenu.Content
+        align="end"
+        sideOffset={4}
+        className="z-10 min-w-[8rem] rounded-lg border border-gray-200 bg-white p-1 text-sm text-gray-700 shadow-lg dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200"
+      >
         {FORMATS.map((format) => (
           <DropdownMenu.Item
             key={format}
-            className="cursor-pointer rounded px-4 py-2 outline-none hover:bg-indigo-400 hover:text-white focus:bg-indigo-400 focus:text-white"
+            className="cursor-pointer rounded-md px-3 py-1.5 outline-none data-[highlighted]:bg-gray-100 dark:data-[highlighted]:bg-gray-700"
             onSelect={() => handleExport(format)}
           >
-            .{format}
+            {LABELS[format]}
           </DropdownMenu.Item>
         ))}
       </DropdownMenu.Content>

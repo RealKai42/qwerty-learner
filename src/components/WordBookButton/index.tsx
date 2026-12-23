@@ -31,12 +31,10 @@ export function WordBookButton({ isSaved, onToggle, className = '' }: WordBookBu
       onClick={(e) => {
         e.stopPropagation()
         onToggle()
-        // Keep the focus out, so Space and Enter still belong to the practice.
-        e.currentTarget.blur()
       }}
       aria-label={isSaved ? '移出生词本' : '加入生词本'}
       aria-pressed={isSaved}
-      className={`flex items-center justify-center text-xl focus:outline-none ${
+      className={`flex items-center justify-center rounded-md text-xl transition duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 active:scale-90 motion-reduce:transform-none ${
         isSaved ? 'text-indigo-500' : 'text-gray-400 hover:text-indigo-500'
       } ${className}`}
     >

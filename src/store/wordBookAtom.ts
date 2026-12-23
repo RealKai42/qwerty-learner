@@ -1,4 +1,4 @@
-import type { Dictionary } from '@/typings'
+import type { ChapterProgress, Dictionary } from '@/typings'
 import { calcChapterCount } from '@/utils'
 import type { IWordBookEntry } from '@/utils/db/record'
 import { atom } from 'jotai'
@@ -12,7 +12,7 @@ type WordBookPractice = {
   // move the words of the current chapter. All words share one language.
   words: IWordBookEntry[]
   // Where the user was before, so the practice does not lose their place.
-  previous?: { dictId: string; chapter: number; name: string }
+  previous?: { dictId: string; chapter: number; name: string; progress: ChapterProgress | null }
 }
 
 const STORAGE_KEY = 'wordBookPractice'

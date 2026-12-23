@@ -45,6 +45,10 @@ test('saves words, and lists the latest first', async ({ page }) => {
 
   await page.getByRole('button', { name: '移除 cancel' }).click()
   await expect(rows).toHaveCount(1)
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect(rows.nth(1)).toContainText('cancel')
+  await page.getByRole('button', { name: '移除 cancel' }).click()
+  await expect(rows).toHaveCount(1)
   await page.reload()
   await expect(rows).toHaveCount(1)
 })
@@ -57,7 +61,7 @@ test('pressing the shortcut again removes the word', async ({ page }) => {
   await expect(page.getByRole('button', { name: '加入生词本' })).toBeVisible()
 
   await openWordBook(page)
-  await expect(page.getByText('生词本还是空的')).toBeVisible()
+  await expect(page.getByText('还没有收藏单词')).toBeVisible()
 })
 
 test('practices only the saved words and returns to the dictionary', async ({ page }) => {
@@ -94,10 +98,11 @@ test('practices only the saved words and returns to the dictionary', async ({ pa
   )
   expect(dicts).toEqual(['explosive cet4'])
 
-  await page.keyboard.press('Space')
-  await openWordBook(page)
+  await page.keyboard.press('Enter')
+  await page.waitForURL('**/word-book')
   await page.getByRole('button', { name: '回到 CET-4 第 1 章' }).click()
   await expect(page.getByRole('link', { name: 'CET-4' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('explosive')
 })
 
 test('exports the words', async ({ page }) => {
@@ -105,7 +110,7 @@ test('exports the words', async ({ page }) => {
   await openWordBook(page)
   await page.getByRole('button', { name: '导出' }).click()
   const download = page.waitForEvent('download')
-  await page.getByRole('menuitem', { name: '.csv' }).click()
+  await page.getByRole('menuitem', { name: /csv/ }).click()
   const csv = readFileSync(await (await download).path(), 'utf8')
 
   // Excel needs the byte order mark to read Chinese.
@@ -140,16 +145,56 @@ test('keeps the words when an older backup is imported', async ({ page }) => {
     .poll(() =>
       page.evaluate(
         () =>
-          new Promise<string>((resolve) => {
+          new Promise<number>((resolve) => {
             const open = indexedDB.open('RecordDB')
             open.onsuccess = () => {
-              const stores = open.result.transaction(['wordRecords', 'wordBook'])
-              const records = stores.objectStore('wordRecords').count()
-              const words = stores.objectStore('wordBook').count()
-              stores.oncomplete = () => resolve(`${records.result} records, ${words.result} words`)
+              const records = open.result.transaction('wordRecords').objectStore('wordRecords').count()
+              records.onsuccess = () => resolve(records.result)
             }
           }),
       ),
     )
-    .toBe('0 records, 2 words')
+    .toBe(0)
+
+  await page.goto('/word-book')
+  await expect(page.getByRole('listitem')).toHaveCount(2)
+})
+
+test('restores the words from a backup', async ({ page }) => {
+  await saveTwoWords(page)
+  await page.getByRole('button', { name: '打开设置对话框' }).click()
+  await page.getByRole('tab', { name: '数据设置' }).click()
+  const download = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出数据' }).click()
+  const backup = await (await download).path()
+
+  await page.goto('/word-book')
+  const rows = page.getByRole('listitem')
+  await page.getByRole('button', { name: '移除 cancel' }).click()
+  await expect(rows).toHaveCount(1)
+
+  await page.goto('/')
+  await page.getByRole('button', { name: '打开设置对话框' }).click()
+  await page.getByRole('tab', { name: '数据设置' }).click()
+  const chooser = page.waitForEvent('filechooser')
+  await page.getByRole('button', { name: '导入数据' }).click()
+  await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: readFileSync(backup) })
+  await page.waitForTimeout(1000)
+
+  await page.goto('/word-book')
+  await expect(rows).toHaveCount(2)
+})
+
+test('still practices when the browser blocks storage', async ({ page }) => {
+  await page.addInitScript(() => {
+    IDBFactory.prototype.open = () => {
+      throw new DOMException('blocked', 'SecurityError')
+    }
+  })
+  await startTyping(page)
+  await typeWord(page)
+  await expect.poll(() => readWord(page)).toBe('explosive')
+
+  await openWordBook(page)
+  await expect(page.getByText('无法读取生词本')).toBeVisible()
 })

@@ -486,6 +486,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           )}
           <SaveWord
             word={word}
+            isTyping={state.isTyping}
             className={`absolute ${pronunciationIsOpen ? '-right-[5.5rem]' : '-right-12'} top-1/2 h-9 w-9 -translate-y-1/2 transform`}
           />
         </div>

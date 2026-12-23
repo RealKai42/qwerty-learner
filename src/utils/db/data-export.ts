@@ -1,5 +1,6 @@
 import { db } from '.'
 import { getCurrentDate, recordDataAction } from '..'
+import { replaceWordBook, wordBookDB } from './word-book'
 
 export type ExportProgress = {
   totalRows?: number
@@ -23,7 +24,8 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   })
   const [wordCount, chapterCount] = await Promise.all([db.wordRecords.count(), db.chapterRecords.count()])
 
-  const json = await blob.text()
+  // The word book travels as an extra field, which older versions ignore.
+  const json = JSON.stringify({ ...JSON.parse(await blob.text()), wordBook: await wordBookDB.words.toArray() })
   const compressed = pako.gzip(json)
   const compressedBlob = new Blob([compressed])
   const currentDate = getCurrentDate()
@@ -32,7 +34,7 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
 }
 
 export async function importDatabase(onStart: () => void, callback: (importProgress: ImportProgress) => boolean) {
-  const [pako, { peakImportFile }] = await Promise.all([import('pako'), import('dexie-export-import')])
+  const [pako] = await Promise.all([import('pako'), import('dexie-export-import')])
 
   const input = document.createElement('input')
   input.type = 'file'
@@ -47,11 +49,6 @@ export async function importDatabase(onStart: () => void, callback: (importProgr
     const json = pako.ungzip(compressed, { to: 'string' })
     const blob = new Blob([json])
 
-    // Importing clears every table, but a backup from before the word book has
-    // none to restore. Keep the current words in that case.
-    const { data: backup } = await peakImportFile(blob)
-    const keptWords = backup.tables.some((table) => table.name === db.wordBook.name) ? [] : await db.wordBook.toArray()
-
     await db.import(blob, {
       acceptVersionDiff: true,
       acceptMissingTables: true,
@@ -64,7 +61,9 @@ export async function importDatabase(onStart: () => void, callback: (importProgr
       },
     })
 
-    await db.wordBook.bulkPut(keptWords)
+    // A backup from before the word book has none. Keep the current words then.
+    const { wordBook } = JSON.parse(json)
+    if (Array.isArray(wordBook)) await replaceWordBook(wordBook)
 
     const [wordCount, chapterCount] = await Promise.all([db.wordRecords.count(), db.chapterRecords.count()])
     recordDataAction({ type: 'import', size: file.size, wordCount, chapterCount })
