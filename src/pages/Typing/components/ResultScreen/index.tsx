@@ -28,7 +28,7 @@ import { useCallback, useContext, useEffect, useMemo, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import IconWarning from '~icons/heroicons/exclamation-triangle-solid'
+import IconFire from '~icons/heroicons/fire-solid'
 import IconThumbUp from '~icons/heroicons/hand-thumb-up-solid'
 import IconHeart from '~icons/heroicons/heart-solid'
 import IconCoffee from '~icons/mdi/coffee'
@@ -127,7 +127,7 @@ const ResultScreen = () => {
       ? [IconHeart, t('result.onlyWrong', { total: wrongWords.length })]
       : correctRate >= 0.7
       ? [IconThumbUp, t('result.someMistakes')]
-      : [IconWarning, t('result.manyMistakes')]
+      : [IconFire, t('result.manyMistakes')]
 
   const repeatButtonHandler = useCallback(async () => {
     if (isReviewMode) {
@@ -172,6 +172,8 @@ const ResultScreen = () => {
       dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
     } else if (isWordBook) {
       navigate('/word-book')
+    } else {
+      navigate('/gallery')
     }
   }, [dispatch, isLastChapter, isReviewMode, isWordBook, navigate, setCurrentChapter, setWordDictationConfig])
 
@@ -265,14 +267,15 @@ const ResultScreen = () => {
               {getDictionaryName(currentDictInfo)} {isReviewMode ? t('header.reviewMode') : getChapterName(currentDictInfo, currentChapter)}
             </h2>
 
-            <div className="mt-7 flex gap-3">
+            {/* In a low window the words and the rings shrink, so that the buttons below stay in view. */}
+            <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem),23rem)]">
               <dl className="flex shrink-0 flex-col justify-between gap-3">
                 <RemarkRing value={`${state.timerData.accuracy}%`} name={t('result.accuracy')} percentage={state.timerData.accuracy} />
                 <RemarkRing value={formatDuration(state.timerData.time)} name={t('result.time')} />
                 <RemarkRing value={`${state.timerData.wpm}`} name="WPM" />
               </dl>
 
-              <div className="ml-4 flex h-[23rem] min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
+              <div className="ml-4 flex h-[--panel-height] min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
                 {wrongWords.length > 0 ? (
                   <ul className="customized-scrollbar flex min-h-0 flex-1 flex-wrap content-start gap-3 overflow-y-auto p-6">
                     {wrongWords.map(({ word, wrongCount }, index) => (
@@ -371,8 +374,14 @@ const ResultScreen = () => {
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
               ) : isLastChapter ? (
-                <button className={`${PRIMARY_BUTTON} ${LARGE}`} type="button" onClick={() => navigate('/gallery')}>
+                <button
+                  className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
+                  type="button"
+                  onClick={nextButtonHandler}
+                  aria-label={t('result.otherDictionary')}
+                >
                   {t('result.otherDictionary')}
+                  <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
               ) : (
                 <button

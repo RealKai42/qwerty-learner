@@ -9,7 +9,7 @@ type RemarkRingProps = {
 
 export default function RemarkRing({ value, name, percentage = 0 }: RemarkRingProps) {
   return (
-    <div className="relative flex h-[6.75rem] w-[6.75rem] shrink-0 flex-col-reverse items-center justify-center">
+    <div className="relative flex aspect-square h-[min(6.75rem,calc((var(--panel-height)-1.5rem)/3))] shrink-0 flex-col-reverse items-center justify-center">
       <svg className="absolute inset-0 h-full w-full -rotate-90" viewBox="0 0 108 108" fill="none" strokeWidth="7" aria-hidden>
         <circle className="stroke-indigo-200 dark:stroke-gray-600" cx="54" cy="54" r="50" />
         {percentage > 0 && (
