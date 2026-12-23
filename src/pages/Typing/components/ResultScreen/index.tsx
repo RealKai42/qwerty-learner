@@ -5,6 +5,7 @@ import RemarkRing from './RemarkRing'
 import WordChip from './WordChip'
 import styles from './index.module.css'
 import kai from '@/assets/kai.jpg'
+import { donationDialogAtom } from '@/components/Donation'
 import Tooltip from '@/components/Tooltip'
 import { COLORED_ICON_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -73,6 +74,7 @@ const ResultScreen = () => {
   const listPage = LIST_PAGES[currentDictInfo.id]
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const setInfoPanelState = useSetAtom(infoPanelStateAtom)
+  const setDonationDialog = useSetAtom(donationDialogAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const navigate = useNavigate()
 
@@ -248,9 +250,10 @@ const ResultScreen = () => {
   const handleOpenInfoPanel = useCallback(
     (modalType: InfoPanelType) => {
       recordOpenInfoPanelAction(modalType, 'resultScreen')
-      setInfoPanelState((state) => ({ ...state, [modalType]: true }))
+      if (modalType === 'donate') setDonationDialog({ source: 'resultScreen' })
+      else setInfoPanelState((state) => ({ ...state, [modalType]: true }))
     },
-    [setInfoPanelState],
+    [setDonationDialog, setInfoPanelState],
   )
 
   return (

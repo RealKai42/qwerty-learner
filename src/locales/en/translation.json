@@ -20,18 +20,73 @@
     "reload": "Refresh"
   },
   "donate": {
-    "progress": "Qwerty Learner has been with you for <num>{{days}}</num> days. Together we have practiced <num>{{words}}</num> words and corrected <num>{{mistakes}}</num> typing mistakes. Every session is proof that you are getting better",
-    "principle": "Qwerty Learner has been <strong>open source, ad-free and non-commercial</strong> for <num>{{days}}</num> days.",
-    "cost": "As more people join, server and maintenance costs keep growing. <strong>The developer still covers these costs personally, and keeping Qwerty running needs your help</strong>. If Qwerty has helped you learn, please consider a donation. Even the price of a coffee helps Qwerty support more learners.",
-    "donated": "I have donated",
+    "ask": "Qwerty has always been open source and free of ads.\nIf it has helped you, you can buy us a coffee.",
+    "askAgain": "Thank you for your support last time. If you like, you can buy us another one.",
+    "manual": {
+      "title": "Buy us a coffee",
+      "detail": "Thank you for opening this."
+    },
+    "scenes": {
+      "dictionary": {
+        "title": "You finished {{name}}",
+        "detail": "All {{chapters}} chapters, from start to end. Congratulations!"
+      },
+      "words": {
+        "title": "{{words, number}} words",
+        "detail": "In {{days}} days, typed letter by letter."
+      },
+      "streak": {
+        "title": "{{streak}} days in a row",
+        "detail": "That is not easy, and you did it."
+      },
+      "days": {
+        "title": "Day {{days}} of practice",
+        "detail": "You have practiced {{words, number}} words so far."
+      },
+      "accuracy": {
+        "title": "Accuracy up by {{gain}} points",
+        "detail": "{{before}}% on average in the {{count}} chapters before, {{now}}% in this one."
+      },
+      "speed": {
+        "title": "{{gain}}% faster",
+        "detail": "{{before}} WPM on average in the {{count}} chapters before, {{now}} in this one."
+      },
+      "perfect": {
+        "title": "Not a single mistake",
+        "detail": "All {{words}} words right the first time."
+      },
+      "chapters": {
+        "title": "{{chapters, number}} chapters done",
+        "detail": "You typed every one of them."
+      }
+    },
+    "chooseAmount": "Choose an amount (RMB)",
+    "custom": "Any",
+    "amounts": {
+      "6": "¥6, a soda",
+      "12": "¥12, a coffee",
+      "36": "¥36, a lunch",
+      "50": "¥50, a vocabulary book. Comes with a golden keycap",
+      "66": "¥66, a lucky number. Comes with a golden keycap",
+      "custom": "You choose the amount"
+    },
+    "alipay": "Alipay",
+    "weChat": "WeChat",
     "later": "Not now",
-    "customAmount": "Custom",
-    "chooseAmount": "Choose an amount (RMB):"
+    "confirm": "I donated, get my keycap",
+    "mute": "Do not remind me for {{days}} days",
+    "thanks": "Thank you!",
+    "thanksDetail": "Your support goes to the server and future maintenance.\nThis keycap is for you. It stays in the top left corner.",
+    "supporter": "Qwerty supporter",
+    "card": {
+      "days": "days of practice",
+      "words": "words"
+    },
+    "saveCard": "Save the card",
+    "done": "Done",
+    "badge": "Supporter, thank you"
   },
   "footer": {
-    "donateThanks": "Thank you for using Qwerty Learner. This site is maintained in our spare time, and we need your help to keep it running well for everyone!",
-    "donateUse": "Your donation helps us pay the running costs, improve features and design, and make the site better to use.",
-    "donateBelief": "We believe that together we can make Qwerty Learner a better place to learn, and your support keeps us going. Thank you!",
     "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",
     "vscodeGithub": "GitHub project",
     "vscodeMarketplace": "VS Code Marketplace",
