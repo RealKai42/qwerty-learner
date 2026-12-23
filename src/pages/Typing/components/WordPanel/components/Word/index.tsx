@@ -568,6 +568,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
               word={word}
               lang={currentLanguage}
               autoPlay={state.isTyping}
+              canUsePreloaded
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}
               tooltip={withHotkey(t('common.playPronunciation'), hotkeyConfig.pronounce)}

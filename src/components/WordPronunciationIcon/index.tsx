@@ -17,10 +17,24 @@ export function getPronunciationText(word: Word, lang: string): string {
 
 export const WordPronunciationIcon = React.forwardRef<
   WordPronunciationIconRef,
-  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean; label?: string; tooltip?: string }
->(({ word, lang, className, iconClassName, autoPlay = false, label, tooltip }, ref) => {
+  {
+    word: Word
+    lang: string
+    className?: string
+    iconClassName?: string
+    autoPlay?: boolean
+    canUsePreloaded?: boolean
+    label?: string
+    tooltip?: string
+  }
+>(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, label, tooltip }, ref) => {
   const { t } = useTranslation()
-  const { play, stop, isPlaying, hasFailed, reload } = usePronunciationSound(getPronunciationText(word, lang), undefined, word.notation)
+  const { play, stop, isPlaying, hasFailed, reload } = usePronunciationSound(
+    getPronunciationText(word, lang),
+    undefined,
+    word.notation,
+    canUsePreloaded,
+  )
 
   const playSound = useCallback(() => {
     stop()
