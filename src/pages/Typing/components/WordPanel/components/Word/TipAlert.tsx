@@ -15,8 +15,8 @@ export const TipAlert: FC<ITipAlert> = ({
   className,
   show,
   setShow,
-  title = '插件冲突！',
-  description = '如果多次输入失败，可能是与本地浏览器插件冲突，请关闭相关插件或切换浏览器试试',
+  title = '一直输不对？',
+  description = '请检查拼写和输入法。如果按键没有反应，可能是浏览器插件占用了键盘，可以关闭插件或换个浏览器试试。',
 }) => {
   const onClose = useCallback(() => {
     setShow(false)
@@ -26,7 +26,7 @@ export const TipAlert: FC<ITipAlert> = ({
     <>
       {show && (
         <div className={`alert z-10 w-fit cursor-pointer pr-5 ${className}`} onClick={onClose}>
-          <Alert variant="destructive" className="relative">
+          <Alert className="relative border-none shadow-xl">
             <PhWarning className="h-4 w-4" />
             <AlertTitle>{title}</AlertTitle>
             <AlertDescription>{description}</AlertDescription>

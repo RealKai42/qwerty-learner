@@ -11,6 +11,7 @@ export type UseWordListResult = {
   words: WordWithIndex[]
   isLoading: boolean
   error: Error | undefined
+  retry: () => void
 }
 
 /**
@@ -30,7 +31,7 @@ export function useWordList(): UseWordListResult {
   const isWordBook = currentDictInfo.id === WORD_BOOK_ID
 
   const isFirstChapter = !isReviewMode && currentDictInfo.id === 'cet4' && currentChapter === 0
-  const { data: dictWordList, error, isLoading } = useSWR(isWordBook ? null : currentDictInfo.url, wordListFetcher)
+  const { data: dictWordList, error, isLoading, mutate } = useSWR(isWordBook ? null : currentDictInfo.url, wordListFetcher)
   const wordList = isWordBook ? wordBookWords : dictWordList
 
   const words: WordWithIndex[] = useMemo(() => {
@@ -52,7 +53,7 @@ export function useWordList(): UseWordListResult {
     return newWords.map((word, index) => ({ ...word, index, trans: toTransList(word.trans) }))
   }, [isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter, currentDictInfo.sections])
 
-  return { words, isLoading, error }
+  return { words, isLoading, error, retry: () => void mutate() }
 }
 
 const firstChapter = [

@@ -22,16 +22,17 @@ export type LetterProps = {
   letter: string
   state?: LetterState
   visible?: boolean
+  isSmall?: boolean
 }
 
-const Letter: React.FC<LetterProps> = ({ letter, state = 'normal', visible = true }) => {
-  const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
+const Letter: React.FC<LetterProps> = ({ letter, state = 'normal', visible = true, isSmall = false }) => {
+  const { foreignFont } = useAtomValue(fontSizeConfigAtom)
   return (
     <span
       className={`m-0 p-0 font-mono font-normal ${
         stateClassNameMap[(letter === EXPLICIT_SPACE) as unknown as string][state]
       } pr-0.8 duration-0 dark:text-opacity-80`}
-      style={{ fontSize: fontSizeConfig.foreignFont.toString() + 'px' }}
+      style={{ fontSize: `${isSmall ? Math.min(foreignFont, 32) : foreignFont}px` }}
     >
       {visible ? letter : '_'}
     </span>

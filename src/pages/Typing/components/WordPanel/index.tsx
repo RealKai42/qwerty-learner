@@ -129,7 +129,8 @@ export default function WordPanel() {
                 </div>
               </div>
             )}
-            <div className="relative">
+            {/* The padding keeps room for the buttons on the right of a long word. */}
+            <div className="relative max-w-full px-28">
               <WordComponent word={currentWord} onFinish={onFinish} key={wordComponentKey} />
               {phoneticConfig.isOpen && <Phonetic word={currentWord} />}
               <Translation

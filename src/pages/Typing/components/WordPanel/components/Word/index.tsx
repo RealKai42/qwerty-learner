@@ -41,6 +41,22 @@ import { useImmer } from 'use-immer'
 /** How long a finished word waits for its pronunciation to end, on top of the pause, in milliseconds. */
 const MAX_SOUND_WAIT = 3000
 
+/** Sentences longer than this use smaller letters, so that they stay within a few lines. */
+const LONG_TEXT_LENGTH = 40
+
+/** Each part keeps the space that follows it. */
+function splitAtSpaces(text: string): { text: string; start: number }[] {
+  const parts: { text: string; start: number }[] = []
+  let start = 0
+  while (start < text.length) {
+    const space = text.indexOf(EXPLICIT_SPACE, start)
+    const end = space === -1 ? text.length : space + 1
+    parts.push({ text: text.slice(start, end), start })
+    start = end
+  }
+  return parts
+}
+
 const vowelLetters = ['A', 'E', 'I', 'O', 'U']
 
 function getHeadword(word: Word, isKunreiShiki: boolean): string {
@@ -508,11 +524,27 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           <div
             onMouseEnter={() => handleHoverWord(true)}
             onMouseLeave={() => handleHoverWord(false)}
-            className={`flex items-center ${isTextSelectable && 'select-all'} justify-center ${wordState.hasWrong ? style.wrong : ''}`}
+            className={`flex flex-wrap items-center ${isTextSelectable && 'select-all'} justify-center ${
+              wordState.hasWrong ? style.wrong : ''
+            }`}
           >
-            {wordState.displayWord.split('').map((t, index) => {
-              return <Letter key={`${index}-${t}`} letter={t} visible={getLetterVisible(index)} state={wordState.letterStates[index]} />
-            })}
+            {splitAtSpaces(wordState.displayWord).map(({ text, start }) => (
+              // A sentence breaks between its words. One word that is wider than the page breaks inside.
+              <span key={start} className="inline-flex max-w-full flex-wrap">
+                {text.split('').map((letter, offset) => {
+                  const index = start + offset
+                  return (
+                    <Letter
+                      key={`${index}-${letter}`}
+                      letter={letter}
+                      visible={getLetterVisible(index)}
+                      state={wordState.letterStates[index]}
+                      isSmall={wordState.displayWord.length > LONG_TEXT_LENGTH}
+                    />
+                  )
+                })}
+              </span>
+            ))}
           </div>
           {pronunciationIsOpen && (
             <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">

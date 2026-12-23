@@ -54,24 +54,24 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
         <button
           className={`${
             state.isTyping ? 'bg-gray-400  dark:bg-gray-700 dark:hover:bg-gray-500' : 'bg-indigo-500'
-          } my-btn-primary w-20 shadow`}
+          } my-btn-primary w-20 px-0 shadow`}
           type="button"
           onClick={onToggleIsTyping}
           aria-label={state.isTyping ? '暂停' : '开始'}
         >
-          <span className="font-medium">{state.isTyping ? 'Pause' : 'Start'}</span>
+          <span className="font-medium">{state.isTyping ? '暂停' : '开始'}</span>
         </button>
         {isShowReStartButton && (
           <div className="absolute bottom-0 flex w-20 justify-center" ref={refs.setFloating} {...getFloatingProps()}>
             <button
               className={`${
                 state.isTyping ? 'bg-gray-500 dark:bg-gray-700 dark:hover:bg-gray-500 ' : 'bg-indigo-400 '
-              } my-btn-primary mb-1 mt-1 w-18  transition-colors duration-200`}
+              } my-btn-primary mb-1 mt-1 w-18 whitespace-nowrap px-0 text-sm leading-7  transition-colors duration-200`}
               type="button"
               onClick={onClickRestart}
               aria-label={'重新开始'}
             >
-              Restart
+              重新开始
             </button>
           </div>
         )}

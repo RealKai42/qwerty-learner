@@ -6,6 +6,7 @@ import { dictionaries } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
 import type { Dictionary, LanguageCategoryType } from '@/typings'
 import groupBy, { groupByDictTags } from '@/utils/groupBy'
+import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import * as ScrollArea from '@radix-ui/react-scroll-area'
 import { useAtomValue } from 'jotai'
 import { createContext, useCallback, useEffect, useMemo } from 'react'
@@ -50,7 +51,12 @@ export default function GalleryPage() {
     navigate('/')
   }, [navigate])
 
-  useHotkeys('enter,esc', onBack, { preventDefault: true })
+  useHotkeys('enter,esc', (event) => {
+    // Esc closes an open dictionary first, and Enter presses the focused control.
+    if (event.defaultPrevented || isDialogOpen() || (event.key === 'Enter' && isControlFocused())) return
+    event.preventDefault()
+    onBack()
+  })
 
   useEffect(() => {
     if (currentDictInfo) {
@@ -64,7 +70,15 @@ export default function GalleryPage() {
     <Layout>
       <GalleryContext.Provider value={{ state: galleryState, setState: setGalleryState }}>
         <div className="relative mb-auto mt-auto flex w-full flex-1 flex-col overflow-y-auto pl-20">
-          <IconX className="absolute right-20 top-10 mr-2 h-7 w-7 cursor-pointer text-gray-400" onClick={onBack} />
+          <button
+            type="button"
+            aria-label="返回练习"
+            title="返回练习（Esc）"
+            onClick={onBack}
+            className="absolute right-20 top-10 mr-2 rounded text-gray-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+          >
+            <IconX className="h-7 w-7" />
+          </button>
           <div className="mt-20 flex w-full flex-1 flex-col items-center justify-center overflow-y-auto">
             <div className="flex h-full flex-col overflow-y-auto">
               <div className="flex h-20 w-full items-center justify-between pb-6 pr-20">

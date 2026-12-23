@@ -64,6 +64,11 @@ export function isDialogOpen(): boolean {
   return document.querySelector('[role="dialog"]') !== null
 }
 
+/** Enter belongs to the focused button or link, if there is one. */
+export function isControlFocused(): boolean {
+  return document.activeElement?.matches('button, a[href], input, textarea, select, [role="button"], [role="radio"]') ?? false
+}
+
 /** Read the hotkey from a key press. Returns null while only modifiers are down. */
 export function readHotkey(event: KeyboardEvent): { hotkey: string } | { error: string } | null {
   if (MODIFIER_KEYS.includes(event.key) || event.isComposing || !event.code) return null

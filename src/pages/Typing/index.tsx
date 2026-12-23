@@ -27,7 +27,7 @@ import { useImmerReducer } from 'use-immer'
 const App: React.FC = () => {
   const [state, dispatch] = useImmerReducer(typingReducer, structuredClone(initialState))
   const [isLoading, setIsLoading] = useState<boolean>(true)
-  const { words } = useWordList()
+  const { words, error, retry } = useWordList()
 
   const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
   const currentDictInfoId = useAtomValue(currentDictInfoAtom).id
@@ -157,14 +157,22 @@ const App: React.FC = () => {
               } my-btn-primary transition-all duration-300 `}
               onClick={skipWord}
             >
-              Skip
+              跳过
             </button>
           </Tooltip>
         </Header>
         <div className="container mx-auto flex h-full flex-1 flex-col items-center justify-center pb-5">
           <div className="container relative mx-auto flex h-full flex-col items-center">
             <div className="container flex flex-grow items-center justify-center">
-              {isLoading ? (
+              {isLoading && error ? (
+                <div role="alert" className="flex flex-col items-center gap-2 text-center">
+                  <p className="text-lg font-medium text-gray-700 dark:text-gray-200">词典加载失败</p>
+                  <p className="text-sm text-gray-500 dark:text-gray-400">请检查网络，然后重试。</p>
+                  <button type="button" className="my-btn-primary mt-2 bg-indigo-500 text-base" onClick={retry}>
+                    重试
+                  </button>
+                </div>
+              ) : isLoading ? (
                 <div className="flex flex-col items-center justify-center ">
                   <div
                     className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid  border-indigo-400 border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"

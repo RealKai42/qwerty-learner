@@ -73,7 +73,7 @@ export const errorColumns = (onDelete: (word: string) => Promise<void>): ColumnD
               <DeleteIcon className="cursor-pointer" onClick={() => onDelete(row.original.word)} />
             </TooltipTrigger>
             <TooltipContent>
-              <p>Delete Records</p>
+              <p>删除错误记录</p>
             </TooltipContent>
           </Tooltip>
         </TooltipProvider>

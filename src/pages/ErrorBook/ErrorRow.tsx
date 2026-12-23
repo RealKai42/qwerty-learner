@@ -36,20 +36,24 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
       </span>
       <span className="basis-1/12 break-normal pl-8">{record.wrongCount}</span>
       <span className="basis-1/12 break-normal">{dictInfo?.name}</span>
-      <span
-        className="basis-1/12 break-normal"
-        onClick={(e) => {
-          e.stopPropagation()
-          onDelete()
-        }}
-      >
+      <span className="basis-1/12 break-normal">
         <TooltipProvider>
           <Tooltip>
             <TooltipTrigger asChild>
-              <DeleteIcon />
+              <button
+                type="button"
+                aria-label={`删除 ${record.word} 的错误记录`}
+                className="rounded p-1 text-gray-500 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-400 dark:hover:text-white"
+                onClick={(e) => {
+                  e.stopPropagation()
+                  onDelete()
+                }}
+              >
+                <DeleteIcon />
+              </button>
             </TooltipTrigger>
             <TooltipContent>
-              <p>Delete Records</p>
+              <p>删除错误记录</p>
             </TooltipContent>
           </Tooltip>
         </TooltipProvider>
