@@ -26,8 +26,9 @@ export const DictChapterButton = () => {
     <>
       <Tooltip content={t('header.switchDictionary')}>
         <NavLink
-          className="block rounded-lg px-3 py-1 text-lg transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white focus:outline-none dark:text-white dark:text-opacity-60 dark:hover:text-opacity-100"
+          className="block max-w-[5rem] truncate rounded-lg px-1.5 py-1 text-base transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white focus:outline-none dark:text-white dark:text-opacity-60 dark:hover:text-opacity-100 md:max-w-[10rem] lg:max-w-[12rem] lg:px-3 lg:text-lg xl:max-w-[10rem] 2xl:max-w-[14rem]"
           to="/gallery"
+          title={getDictionaryName(currentDictInfo)}
         >
           {getDictionaryName(currentDictInfo)} {isReviewMode && t('header.reviewMode')}
         </NavLink>
@@ -37,7 +38,7 @@ export const DictChapterButton = () => {
           <Listbox value={currentChapter} onChange={setCurrentChapter}>
             <Listbox.Button
               onKeyDown={handleKeyDown}
-              className="rounded-lg px-3 py-1 text-lg transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white focus:outline-none dark:text-white dark:text-opacity-60 dark:hover:text-opacity-100"
+              className="block max-w-[6rem] truncate rounded-lg px-1.5 py-1 text-base transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white focus:outline-none dark:text-white dark:text-opacity-60 dark:hover:text-opacity-100 md:max-w-[8rem] lg:max-w-[10rem] lg:px-3 lg:text-lg"
             >
               {getChapterName(currentDictInfo, currentChapter)}
             </Listbox.Button>

@@ -34,11 +34,11 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
       onClick={onClick}
     >
       <span className="basis-2/12 break-normal">{record.word}</span>
-      <span className="basis-6/12 break-normal">
+      <span className="basis-4/12 break-normal">
         {word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
       </span>
-      <span className="basis-1/12 break-normal pl-8">{record.wrongCount}</span>
-      <span className="basis-1/12 break-normal">{dictInfo && getDictionaryName(dictInfo)}</span>
+      <span className="basis-2/12 break-normal pl-8">{record.wrongCount}</span>
+      <span className="basis-2/12 break-normal">{dictInfo && getDictionaryName(dictInfo)}</span>
       <span
         className="basis-1/12 break-normal"
         onClick={(e) => {

@@ -44,7 +44,7 @@ export default function Switcher() {
   )
 
   return (
-    <div className="flex items-center justify-center gap-2">
+    <div className="flex items-center justify-center gap-0 md:gap-1 lg:gap-2">
       <Tooltip content={t('header.toggleSound')}>
         <SoundSwitcher />
       </Tooltip>

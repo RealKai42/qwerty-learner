@@ -15,6 +15,19 @@ test.describe('with an English browser', () => {
     await expect(page.getByRole('button', { name: /CET-6 memory tricks/ })).toBeVisible()
   })
 
+  test('keeps Chinese for people who used the site before', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: true, type: 'us' })))
+    await page.goto('/')
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+  })
+
+  test('stays in English on the next visit', async ({ page }) => {
+    await page.goto('/')
+    await expect(page.getByText('Press any key to start')).toBeVisible()
+    await page.reload()
+    await expect(page.getByText('Press any key to start')).toBeVisible()
+  })
+
   test('remembers a switch to Chinese', async ({ page }) => {
     await page.goto('/')
     await page.getByRole('button', { name: '切换为中文' }).click()
@@ -37,4 +50,13 @@ test('switches to English without losing the current practice', async ({ page })
 
   await page.keyboard.type('c')
   await expect(typed).toHaveText('4')
+})
+
+test('switches the language from the settings', async ({ page }) => {
+  await page.goto('/')
+  await page.getByTitle('打开设置对话框').click()
+  await page.getByRole('tab', { name: '显示设置' }).click()
+  await page.getByRole('radio', { name: 'English' }).click()
+  await expect(page.getByRole('tab', { name: 'Display' })).toBeVisible()
+  await expect(page.getByRole('radio', { name: 'English' })).toBeChecked()
 })

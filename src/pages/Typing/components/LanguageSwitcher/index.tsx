@@ -13,7 +13,7 @@ export default function LanguageSwitcher() {
   return (
     <Tooltip className="h-7 w-7" content={next.label}>
       <button
-        className="flex h-7 w-7 items-center justify-center text-sm font-bold text-indigo-500 focus:outline-none"
+        className="flex h-7 w-7 items-center justify-center rounded text-sm font-bold text-indigo-500 transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
         type="button"
         onClick={(e) => {
           changeInterfaceLanguage(next.id)
