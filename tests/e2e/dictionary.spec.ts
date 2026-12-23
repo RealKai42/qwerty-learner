@@ -21,26 +21,23 @@ test('opens on the default dictionary', async ({ page }) => {
   await expect(page.getByText('词典切换')).toBeVisible()
 })
 
-test('switches the language', async ({ page }) => {
-  await openGallery(page)
-  await expect(page.getByRole('radio', { name: '英语', exact: true })).toBeChecked()
-
-  await chooseRadio(page, '日语')
-  await expect(page.getByRole('button', { name: /日语常见词/ }).first()).toBeVisible()
-
-  await chooseRadio(page, 'Code')
-  await expect(page.getByRole('button', { name: /Coder Dict/ }).first()).toBeVisible()
-})
-
 test('switches the category', async ({ page }) => {
   await openGallery(page)
-  await expect(page.getByRole('radio', { name: '大学英语', exact: true })).toBeChecked()
+  await expect(page.getByRole('radio', { name: '四六级 · 考研', exact: true })).toBeChecked()
+  await expect(page.getByRole('radio', { name: '四六级', exact: true })).toBeChecked()
 
   await chooseRadio(page, '考研')
-  await expect(page.getByRole('button', { name: /考研/ }).first()).toBeVisible()
+  await expect(page.getByRole('button', { name: /^考研 2024/ })).toBeVisible()
 
-  await chooseRadio(page, 'GRE')
-  await expect(page.getByRole('button', { name: /GRE/ }).first()).toBeVisible()
+  await chooseRadio(page, '雅思 · 托福')
+  await expect(page.getByRole('radio', { name: '雅思', exact: true })).toBeChecked()
+  await chooseRadio(page, 'GRE · GMAT')
+  await expect(page.getByRole('button', { name: /^GRE/ }).first()).toBeVisible()
+
+  await chooseRadio(page, '日语')
+  await expect(page.getByRole('button', { name: /^日语常见词/ }).first()).toBeVisible()
+  await chooseRadio(page, '编程')
+  await expect(page.getByRole('button', { name: /^Coder Dict/ })).toBeVisible()
 })
 
 test('switches the dictionary and the chapter from the gallery', async ({ page }) => {
