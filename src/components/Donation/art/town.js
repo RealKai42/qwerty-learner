@@ -146,7 +146,8 @@ const OFF = [0, 0.28, 0.72]
 export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beacon = special } = {}) {
   const P = themeOf(data, special)
   const pt = (x, y, z) => [p2(ox + (x - y) * C * u), p2(oy + (x + y) * S * u - z * u)]
-  const poly = (pts, fill, extra = '') => `<path d="M${pts.map((a) => pt(...a).join(' ')).join('L')}Z" fill="${fill}" ${extra}/>`
+  const poly = (pts, fill, extra = '') =>
+    `<path d="M${pts.map((a) => pt(...a).join(' ')).join('L')}Z" ${fill && `fill="${fill}"`} ${extra}/>`
   const round = (pts, fill, r) => poly(pts, fill, `stroke="${fill}" stroke-width="${r}" stroke-linejoin="round"`)
   const box = (x, y, z, w, d, h, t, l, r) =>
     poly(
@@ -280,7 +281,7 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
             [X + w + 0.04, Y + d + 0.04, zt + 0.1],
             [X - 0.04, Y + d + 0.04, zt + 0.1],
           ],
-          '#000',
+          '',
           dark,
         )
       s += box(X + 0.16, Y + 0.14, zt + 0.1, 0.28, 0.26, 0.2, P.wall[ci], P.wallL[ci], P.wall[ci])

@@ -33,12 +33,28 @@ test('thanks with a picture, which supporters can open again', async ({ page }) 
   await expect(picture).toHaveAttribute('data-edition', 'special')
   await expect(picture).toHaveAttribute('data-design', design ?? '')
   await expect(picture).toHaveAttribute('data-seed', seed ?? '')
-  const download = page.waitForEvent('download')
-  await page.getByRole('button', { name: '保存图片' }).click()
-  const file = await download
-  expect(file.suggestedFilename()).toBe('Qwerty-Learner-thanks.png')
-  const png = await readFile(await file.path())
-  expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([2160, 2880])
+})
+
+test('saves every kind of picture', async ({ page }) => {
+  await page.goto('/')
+  const picks = ['champion', 'climate', 'balcony', 'journey', 'platform', 'planet', 'governor', 'locate']
+  for (const design of ['town', 'word', 'cat']) {
+    for (const amount of [12, 50]) {
+      const support = { at: Date.now(), amount, keepsake: { design, seed: 7, days: 23, words: 1186, picks } }
+      await page.evaluate((supports) => localStorage.setItem('donation', JSON.stringify({ supports })), [support])
+      await page.reload()
+      await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+      await page.getByRole('button', { name: '查看我的纪念图片' }).click()
+      await expect(page.locator(`[data-design="${design}"][data-edition="${amount === 50 ? 'special' : 'standard'}"]`)).toBeVisible()
+      const download = page.waitForEvent('download')
+      await page.getByRole('button', { name: '保存图片' }).click()
+      const file = await download
+      expect(file.suggestedFilename()).toBe('Qwerty-Learner-thanks.png')
+      const png = await readFile(await file.path())
+      expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([2160, 2880])
+      await test.info().attach(`${design}-${amount}`, { body: png, contentType: 'image/png' })
+    }
+  }
 })
 
 test('says goodbye without a donation and stays out of the way', async ({ page }) => {

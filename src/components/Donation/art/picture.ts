@@ -37,12 +37,17 @@ export async function toPng(picture: string): Promise<Blob> {
       return `@font-face{font-family:${family};font-weight:${weight};src:url(${await toDataUrl(url)}) format("woff2")}`
     }),
   )
-  const svg = picture
-    // Firefox does not draw an SVG without a size.
-    .replace('<svg ', `<svg width="${WIDTH}" height="${HEIGHT}" `)
-    .replace('>', `><style>${faces.join('')}</style>`)
+  // An image takes only well-formed XML, while the page also takes the drawings as they are. The parser of the page makes them fit.
+  const svg = new DOMParser().parseFromString(picture, 'text/html').querySelector('svg')
+  if (!svg) throw new Error('No picture')
+  // Firefox does not draw an SVG without a size.
+  svg.setAttribute('width', String(WIDTH))
+  svg.setAttribute('height', String(HEIGHT))
+  const style = document.createElementNS('http://www.w3.org/2000/svg', 'style')
+  style.textContent = faces.join('')
+  svg.prepend(style)
 
-  const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }))
+  const url = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(svg)], { type: 'image/svg+xml' }))
   try {
     const image = new Image()
     await new Promise((resolve, reject) => {
