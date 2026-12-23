@@ -274,3 +274,84 @@ test('the names of the footer icons do not cover the numbers', async ({ page }) 
     expect(name?.y).toBeGreaterThan((count?.y ?? Infinity) + (count?.height ?? 0))
   }
 })
+
+test.describe('something open above the practice', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText('按任意键开始')).toBeHidden()
+    await type(page, 'ca')
+  })
+
+  const typedCount = (page: Page) => page.getByText('输入数', { exact: true }).locator('..')
+
+  test('the chapter list takes the keys, and the practice goes on after it', async ({ page }) => {
+    await page.getByRole('button', { name: '第 1 章' }).click()
+    await expect(page.getByRole('listbox')).toBeVisible()
+    await type(page, '10')
+    await expect(page.getByText(/按任意键/)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('listbox')).toHaveCount(0)
+    await expect(typedCount(page)).toHaveText(/^2/)
+
+    // Enter starts the practice again. It does not open the list again.
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    await expect(page.getByRole('listbox')).toHaveCount(0)
+    await type(page, 'ncel')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+    await expect(typedCount(page)).toHaveText(/^6/)
+  })
+
+  test('a panel of the footer pauses the practice, and stays closed after going back', async ({ page }) => {
+    await page.getByRole('button', { name: '支持我们' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(1)
+    await type(page, 'zz')
+    await expect(typedCount(page)).toHaveText(/^2/)
+    await expect(page.getByText(/按任意键/)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+
+    await page.getByRole('button', { name: '查看错题本' }).click()
+    await page.getByRole('button', { name: '支持我们' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(1)
+    await page.goBack()
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+  })
+})
+
+test('the details of a mistake are closed on the next visit', async ({ page }) => {
+  await makeMistakes(page, [1])
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByText('cancel', { exact: true }).click()
+  await expect(page.getByRole('region', { name: /cancel/ })).toBeVisible()
+  await page.goBack()
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await expect(page.getByText('cancel', { exact: true })).toBeVisible()
+  await expect(page.getByRole('region', { name: /cancel/ })).toHaveCount(0)
+})
+
+test('skipping every word is not called all correct, and closing the results does not start the time', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  const result = page.getByRole('region', { name: '练习结果' })
+  for (let i = 0; i < 20; i += 1) await page.keyboard.press('Control+Shift+ArrowRight')
+  await expect(page.getByText('这次跳过了全部单词，没有成绩')).toBeVisible()
+  await expect(page.getByText('全对了')).toHaveCount(0)
+
+  // Dictation from the results is for that chapter only.
+  await page.keyboard.press('Shift+Enter')
+  await expect(result).toHaveCount(0)
+  for (let i = 0; i < 20; i += 1) await page.keyboard.press('Control+Shift+ArrowRight')
+  await expect(page.getByText('这次跳过了全部单词，没有成绩')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.waitForTimeout(1300)
+  await expect(page.getByText('00:00')).toBeVisible()
+})

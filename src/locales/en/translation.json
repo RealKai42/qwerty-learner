@@ -235,7 +235,9 @@
     "closeHint": "Close and start this chapter again",
     "exitReview": "Exit the review",
     "someMistakes": "A few small slips. You can do better next time!",
-    "manyMistakes": "A tough chapter. Another round will help!"
+    "manyMistakes": "A tough chapter. Another round will help!",
+    "allSkipped": "All words were skipped, so there is no score",
+    "noMistakes": "Words typed: {{total}}, without a mistake"
   },
   "settings": {
     "advanced": {

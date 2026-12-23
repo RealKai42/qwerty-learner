@@ -9,7 +9,7 @@ import UndoToast from '@/components/UndoToast'
 import SelectBox from '@/components/ui/select-box'
 import { db, useDeleteWordRecord } from '@/utils/db'
 import type { IWordRecord, WordRecord } from '@/utils/db/record'
-import { useAtomValue } from 'jotai'
+import { useAtom } from 'jotai'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
@@ -28,7 +28,9 @@ export function ErrorBook() {
   const totalPages = Math.ceil((groupedRecords?.length ?? 0) / ITEM_PER_PAGE)
   const [sortType, setSortType] = useState<ISortType>('desc')
   const navigate = useNavigate()
-  const currentRowDetail = useAtomValue(currentRowDetailAtom)
+  const [currentRowDetail, setCurrentRowDetail] = useAtom(currentRowDetailAtom)
+  // Going back in the browser leaves the page with its details. They must not be open on the next visit.
+  useEffect(() => () => setCurrentRowDetail(null), [setCurrentRowDetail])
   const { deleteWordRecord, restoreWordRecords } = useDeleteWordRecord()
   const [deleted, setDeleted] = useState<{ group: groupedWordRecords; records: IWordRecord[] }>()
 

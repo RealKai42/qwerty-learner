@@ -1,3 +1,4 @@
+import { TypingContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -6,7 +7,7 @@ import { getChapterName } from '@/utils'
 import range from '@/utils/range'
 import { Listbox, Transition } from '@headlessui/react'
 import { useAtom, useAtomValue } from 'jotai'
-import { Fragment } from 'react'
+import { Fragment, useContext, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { NavLink } from 'react-router-dom'
 import IconCheck from '~icons/tabler/check'
@@ -21,11 +22,6 @@ export const DictChapterButton = () => {
   const chapterCount = currentDictInfo.chapterCount
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
-  const handleKeyDown: React.KeyboardEventHandler<HTMLButtonElement> = (event) => {
-    if (event.key === ' ') {
-      event.preventDefault()
-    }
-  }
   return (
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
@@ -38,31 +34,46 @@ export const DictChapterButton = () => {
       {!isReviewMode && (
         <Tooltip content={t('header.switchChapter')} placement="bottom" className="shrink-0">
           <Listbox value={currentChapter} onChange={setCurrentChapter}>
-            <Listbox.Button onKeyDown={handleKeyDown} className={CHIP}>
-              {getChapterName(currentDictInfo, currentChapter)}
-              <IconChevronDown className="h-3.5 w-3.5 text-gray-400" />
-            </Listbox.Button>
-            <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-              <Listbox.Options className={`listbox-options z-30 !max-h-[60vh] ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
-                {range(0, chapterCount, 1).map((index) => (
-                  <Listbox.Option key={index} value={index}>
-                    {({ selected }) => (
-                      <div className="group flex cursor-pointer items-center justify-between">
-                        {selected ? (
-                          <span className="listbox-options-icon">
-                            <IconCheck className="focus:outline-none" />
-                          </span>
-                        ) : null}
-                        <span>{getChapterName(currentDictInfo, index)}</span>
-                      </div>
-                    )}
-                  </Listbox.Option>
-                ))}
-              </Listbox.Options>
-            </Transition>
+            {({ open }) => (
+              <>
+                {open && <PausePractice />}
+                {/* A focused button would take the next Space or Enter from the practice. */}
+                <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
+                  {getChapterName(currentDictInfo, currentChapter)}
+                  <IconChevronDown className="h-3.5 w-3.5 text-gray-400" />
+                </Listbox.Button>
+                <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
+                  <Listbox.Options className={`listbox-options z-30 !max-h-[60vh] ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
+                    {range(0, chapterCount, 1).map((index) => (
+                      <Listbox.Option key={index} value={index}>
+                        {({ selected }) => (
+                          <div className="group flex cursor-pointer items-center justify-between">
+                            {selected ? (
+                              <span className="listbox-options-icon">
+                                <IconCheck className="focus:outline-none" />
+                              </span>
+                            ) : null}
+                            <span>{getChapterName(currentDictInfo, index)}</span>
+                          </div>
+                        )}
+                      </Listbox.Option>
+                    ))}
+                  </Listbox.Options>
+                </Transition>
+              </>
+            )}
           </Listbox>
         </Tooltip>
       )}
     </div>
   )
+}
+
+/** The open list takes the keyboard: a number finds a chapter there, and is not typed into the word. */
+function PausePractice() {
+  const { dispatch } = useContext(TypingContext) ?? {}
+  useEffect(() => {
+    dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
+  }, [dispatch])
+  return null
 }
