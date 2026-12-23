@@ -1,0 +1,89 @@
+import type { LanguageType } from '@/typings'
+import type { IWordRecord } from '@/utils/db/record'
+
+/** Days until the next review, after each review in a row without a mistake. After the last one the word is learned. */
+export const REVIEW_INTERVALS = [1, 2, 4, 7, 15, 30]
+
+type Step = {
+  /** The position in REVIEW_INTERVALS. */
+  step: number
+  /** A local day, see `toDay`. Infinity once the word is learned. */
+  dueDay: number
+}
+
+export type WordSchedule = Step & {
+  word: string
+  language: LanguageType
+  /** The dictionary where the word was practiced last. */
+  dict: string
+  lastDay: number
+  /** Whether the last day had a mistake, or a look at the answer. */
+  hasFailed: boolean
+  mistakeCount: number
+  /** The step before the last day. All practice of one day counts once, and one mistake is enough to fail it. */
+  before?: Step
+}
+
+/** The number of a day in the time zone of the user. */
+export function toDay(time: Date): number {
+  return Math.floor(time.getTime() / 86_400_000 - time.getTimezoneOffset() / 1440)
+}
+
+export function getScheduleKey(language: LanguageType, word: string): string {
+  return `${language}/${word}`
+}
+
+/** The schedule of a word after one more practice record. */
+export function addRecord(
+  old: WordSchedule | undefined,
+  { word, dict, timeStamp, wrongCount, isPeeked }: IWordRecord,
+  language: LanguageType,
+): WordSchedule {
+  const day = toDay(new Date(timeStamp * 1000))
+  const isSameDay = old !== undefined && day <= old.lastDay
+  const before = isSameDay ? old.before : old && { step: old.step, dueDay: old.dueDay }
+  const lastDay = isSameDay ? old.lastDay : day
+  const hasFailed = wrongCount > 0 || !!isPeeked || (isSameDay && old.hasFailed)
+
+  return {
+    ...getNextStep(before, lastDay, hasFailed),
+    word,
+    language,
+    dict,
+    lastDay,
+    hasFailed,
+    mistakeCount: (old?.mistakeCount ?? 0) + wrongCount,
+    before,
+  }
+}
+
+function getNextStep(before: Step | undefined, day: number, hasFailed: boolean): Step {
+  if (!before || hasFailed) return { step: 0, dueDay: day + REVIEW_INTERVALS[0] }
+  // Practice ahead of time does not show that the word is still known on the due day.
+  if (day < before.dueDay) return before
+  const step = before.step + 1
+  return { step, dueDay: step < REVIEW_INTERVALS.length ? day + REVIEW_INTERVALS[step] : Infinity }
+}
+
+/** A failed word goes before the other words that were due up to this many days later. */
+const FAILED_BONUS_DAYS = 3
+
+/**
+ * The words to review, most useful first. Recent words come before old ones: after a long break or for a user from
+ * before the reviews, thousands of words are due, and the recent ones can still be saved from being forgotten.
+ */
+export function sortDueWords(words: WordSchedule[]): WordSchedule[] {
+  const priorityOf = ({ dueDay, hasFailed }: WordSchedule) => dueDay + (hasFailed ? FAILED_BONUS_DAYS : 0)
+  return [...words].sort((a, b) => priorityOf(b) - priorityOf(a) || b.mistakeCount - a.mistakeCount)
+}
+
+/** How many days in a row have practice, up to today. Before the first practice of today, yesterday still counts. */
+export function countStreak(days: ReadonlySet<number>, today: number): number {
+  let day = days.has(today) ? today : today - 1
+  let count = 0
+  while (days.has(day)) {
+    count += 1
+    day -= 1
+  }
+  return count
+}

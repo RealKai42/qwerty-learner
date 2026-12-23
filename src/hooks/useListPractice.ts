@@ -1,7 +1,7 @@
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
-import { currentPlaceAtom } from '@/store/dictPlaceAtom'
+import { currentPlaceAtom, saveCurrentPlaceAtom } from '@/store/dictPlaceAtom'
 import type { PracticeListId, PracticeWord } from '@/store/wordBookAtom'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { ChapterProgress } from '@/typings'
@@ -16,6 +16,7 @@ export function useListPractice() {
   const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
   const setCurrentChapter = useSetAtom(currentChapterAtom)
   const currentPlace = useAtomValue(currentPlaceAtom)
+  const saveCurrentPlace = useSetAtom(saveCurrentPlaceAtom)
   const setProgress = useSetAtom(chapterProgressAtom)
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const navigate = useNavigate()
@@ -39,10 +40,12 @@ export function useListPractice() {
       const dict = currentPlace && idDictionaryMap[currentPlace.dictId]
       // From one list to the other, the way back still leads to the dictionary.
       const previous = dict && { ...currentPlace, name: `${getDictionaryName(dict)} ${getChapterName(dict, currentPlace.chapter)}` }
+      // An older version does not know every list, and then has no other way back.
+      saveCurrentPlace()
       setPractice({ words, previous })
       open(listId, 0, null)
     },
-    [currentPlace, open, setPractice],
+    [currentPlace, open, saveCurrentPlace, setPractice],
   )
 
   const goBack = useCallback(() => {

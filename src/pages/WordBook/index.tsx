@@ -1,25 +1,18 @@
+import EntryList, { useEntryLanguage } from './EntryList'
 import ExportButton from './ExportButton'
-import WordBookRow from './WordBookRow'
 import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
-import UndoToast from '@/components/UndoToast'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useListPractice } from '@/hooks/useListPractice'
-import Pagination, { ITEM_PER_PAGE } from '@/pages/ErrorBook/Pagination'
 import { hotkeyConfigAtom } from '@/store'
 import { WORD_BOOK_ID } from '@/store/wordBookAtom'
-import type { LanguageType } from '@/typings'
-import type { IWordBookEntry } from '@/utils/db/record'
 import { removeFromWordBook, restoreToWordBook, useWordBook } from '@/utils/db/word-book'
 import { formatHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
-import { useEffect, useMemo, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-
-const UNDO_DURATION = 6000
 
 export default function WordBookPage() {
   const { t } = useTranslation()
@@ -29,34 +22,7 @@ export default function WordBookPage() {
   const { start, previous, goBack } = useListPractice()
 
   // Pronunciation and typing rules belong to a language, so each language is a list of its own.
-  const languages = useMemo(() => Array.from(new Set(allEntries?.map((entry) => entry.language))), [allEntries])
-  const [selectedLanguage, setSelectedLanguage] = useState<LanguageType>()
-  const language = selectedLanguage && languages.includes(selectedLanguage) ? selectedLanguage : languages[0]
-  const entries = useMemo(() => allEntries?.filter((entry) => entry.language === language) ?? [], [allEntries, language])
-
-  const [selectedPage, setPage] = useState(1)
-  const totalPages = Math.max(Math.ceil(entries.length / ITEM_PER_PAGE), 1)
-  // Removing the last word of the last page leaves that page.
-  const page = Math.min(selectedPage, totalPages)
-  const pageEntries = entries.slice((page - 1) * ITEM_PER_PAGE, page * ITEM_PER_PAGE)
-
-  const [removed, setRemoved] = useState<IWordBookEntry>()
-  useEffect(() => {
-    if (!removed) return
-    const timer = window.setTimeout(() => setRemoved(undefined), UNDO_DURATION)
-    return () => window.clearTimeout(timer)
-  }, [removed])
-
-  const remove = async (entry: IWordBookEntry) => {
-    await removeFromWordBook(entry)
-    setRemoved(entry)
-  }
-
-  const undo = async () => {
-    if (!removed) return
-    await restoreToWordBook(removed)
-    setRemoved(undefined)
-  }
+  const { entries, languages, language, setSelectedLanguage } = useEntryLanguage(allEntries)
 
   const close = () => navigate('/')
   useHotkeys('esc', (e) => {
@@ -83,14 +49,7 @@ export default function WordBookPage() {
       }
       onClose={close}
     >
-      <LanguageTabs
-        languages={languages}
-        value={language}
-        onChange={(item) => {
-          setSelectedLanguage(item)
-          setPage(1)
-        }}
-      />
+      <LanguageTabs languages={languages} value={language} onChange={setSelectedLanguage} />
 
       {allEntries === null && <EmptyMessage title={t('wordBook.unavailable')} detail={t('wordBook.unavailableDetail')} />}
       {allEntries?.length === 0 && (
@@ -100,24 +59,14 @@ export default function WordBookPage() {
         />
       )}
 
-      {entries.length > 0 && (
-        <>
-          {/* The key returns to the top when the page changes. */}
-          <ul
-            key={`${language}-${page}`}
-            className="customized-scrollbar -mx-2.5 mt-5 flex-1 select-text divide-y divide-gray-200 overflow-y-auto border-t border-gray-200 dark:divide-gray-800 dark:border-gray-800"
-          >
-            {pageEntries.map((entry) => (
-              <WordBookRow key={`${entry.name}-${entry.notation}`} entry={entry} onRemove={() => remove(entry)} />
-            ))}
-          </ul>
-          {totalPages > 1 && <Pagination className="pt-2" page={page} setPage={setPage} totalPages={totalPages} />}
-        </>
-      )}
-
-      <div role="status" className="pointer-events-none absolute inset-x-0 bottom-14 flex justify-center">
-        {removed && <UndoToast text={t('wordBook.removed', { word: removed.name })} onUndo={undo} />}
-      </div>
+      <EntryList
+        entries={entries}
+        language={language}
+        removeText={t('wordBook.remove')}
+        getRemovedText={(word) => t('wordBook.removed', { word })}
+        onRemove={removeFromWordBook}
+        onRestore={restoreToWordBook}
+      />
     </PageFrame>
   )
 }

@@ -35,6 +35,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['考研闪过', '闪过'], ids: ['kaoyanshanguo2025', 'kaoyanshanguo_2023'] },
   { words: ['自考', '自学考试'], tags: ['自考英语二'] },
   { words: ['公共英语', '公共英语三级', 'PETS3'], ids: ['pets3-2023', 'pets3'] },
+  { words: ['学位英语', '成人英语', '成人学位', '成考英语'], ids: ['adult-bachelor-english', 'zhuan-sheng-ben-xue-shi'] },
   { words: ['高考', 'gaokao'], ids: ['gaokao3500', 'gaokaozhentihexin', 'gaokao-yuedu-gaopin'] },
   { words: ['中考', 'zhongkao'], ids: ['zhongkaohexin'] },
 
@@ -57,6 +58,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
 
   // 教材
   { words: ['新概念', 'NCE', 'xingainian'], tags: ['新概念英语'] },
+  { words: ['青少版', '青少年版', '新概念青少版', '新概念青少年版'], text: /新概念青少版/ },
   { words: ['人教版', '人教社', 'PEP', 'renjiaoban'], tags: ['人教版'] },
   { words: ['外研版', '外研社', 'waiyanban'], tags: ['外研版'] },
   { words: ['译林版', '苏教版', '牛津译林', 'yilinban'], tags: ['译林版'] },
@@ -70,8 +72,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['初一'], text: /七年级/ },
   { words: ['初二'], text: /八年级/ },
   { words: ['初三'], text: /九年级/ },
-  { words: ['高一'], text: /高中必修[123]$/ },
+  { words: ['高一'], text: /高中必修[123](?!\d)/ },
   { words: ['高二'], text: /高中(必修[45]|选修[678])$|选择性必修/ },
+  { words: ['选必'], text: /高中选择性必修/ },
+  { words: ['新课标', '新版教材'], text: /新教材/ },
   { words: ['高三'], ids: ['gaokao3500', 'gaokaozhentihexin', 'gaokao-yuedu-gaopin'], text: /高中选修(9|10|11)$/ },
   // 「三上」「九下」，九年级有的只有全一册
   ...GRADES.flatMap((grade) => [

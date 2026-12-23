@@ -14,13 +14,14 @@ import IconVolume from '~icons/tabler/volume'
 
 type WordBookRowProps = {
   entry: IWordBookEntry
+  removeText: string
   onRemove: () => void
 }
 
 // Shared by all rows, so a new word stops the one still playing.
 let audio: HTMLAudioElement | undefined
 
-export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
+export default function WordBookRow({ entry, removeText, onRemove }: WordBookRowProps) {
   const { t } = useTranslation()
   const dict = idDictionaryMap[entry.dict]
   const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
@@ -57,7 +58,7 @@ export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
         </button>
       </span>
       <span className="min-w-0 flex-1 break-words text-sm text-gray-600 dark:text-gray-300">{entry.trans.join('；')}</span>
-      <span className="w-32 shrink-0 truncate text-right text-sm text-gray-500 dark:text-gray-400">
+      <span className="line-clamp-2 w-36 shrink-0 text-right text-sm text-gray-500 dark:text-gray-400">
         {dict ? getDictionaryName(dict) : entry.dict}
       </span>
       <span className="w-24 shrink-0 text-right text-sm tabular-nums text-gray-500 dark:text-gray-400">
@@ -67,7 +68,7 @@ export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
         type="button"
         onClick={onRemove}
         aria-label={t('wordBook.removeWord', { word: entry.name })}
-        title={t('wordBook.remove')}
+        title={removeText}
         className={ICON_BUTTON}
       >
         <IconTrash className="h-[18px] w-[18px]" />

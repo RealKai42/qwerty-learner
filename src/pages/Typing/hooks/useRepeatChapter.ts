@@ -1,0 +1,24 @@
+import { TypingContext, TypingStateActionType } from '../store'
+import { useIsSkippingKnown } from './useIsSkippingKnown'
+import { currentDictInfoAtom } from '@/store'
+import { isKnownWord } from '@/utils/db/known-words'
+import { useAtomValue } from 'jotai'
+import { useCallback, useContext } from 'react'
+
+/** Starts the chapter over, without the words that became known in it. */
+export function useRepeatChapter() {
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const { state, dispatch } = useContext(TypingContext)!
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const isSkippingKnown = useIsSkippingKnown()
+  const { words } = state.chapterData
+
+  return useCallback(
+    (shouldShuffle: boolean) => {
+      const unknownWords = isSkippingKnown ? words.filter((word) => !isKnownWord(word, language)) : words
+      // With nothing left to learn, the user still wants to repeat the chapter.
+      dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle, words: unknownWords.length > 0 ? unknownWords : words })
+    },
+    [dispatch, isSkippingKnown, language, words],
+  )
+}

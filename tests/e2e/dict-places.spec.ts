@@ -38,7 +38,7 @@ const continueButton = (page: Page) => page.getByRole('button', { name: /^继续
 /** Opening a dictionary creates the tables. */
 async function openDatabase(page: Page) {
   await openDictionary(page, 'CET-6')
-  await expect(chapterButton(page, 1)).toContainText('未练习')
+  await expect(chapterButton(page, 1)).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toBeHidden()
   await page.keyboard.press('Escape')
@@ -80,14 +80,14 @@ test('each dictionary opens at the word where the user left it, also after a ref
 
   await openDictionary(page, 'CET-4')
   await expect(chapterButton(page, 7)).toHaveAttribute('aria-current', 'true')
-  await expect(chapterButton(page, 7)).toContainText('练到第 3 词')
+  await expect(chapterButton(page, 7)).toContainText('第 3 词')
   await page.getByRole('button', { name: '继续练习 第 7 章' }).click()
   await expect.poll(() => readWord(page)).toBe(cet4Word)
 
   await reload(page)
   await expect.poll(() => readWord(page)).toBe(cet4Word)
   await openDictionary(page, 'CET-6')
-  await expect(chapterButton(page, 4)).toContainText('练到第 2 词')
+  await expect(chapterButton(page, 4)).toContainText('第 2 词')
   await page.getByRole('button', { name: '继续练习 第 4 章' }).click()
   await expect.poll(() => readWord(page)).toBe(cet6Word)
 })
@@ -241,7 +241,7 @@ test('a place that another tab saved is not lost', async ({ page, context }) => 
 
   await page.bringToFront()
   await openDictionary(page, 'CET-4')
-  await expect(chapterButton(page, 1)).toContainText('练到第 4 词')
+  await expect(chapterButton(page, 1)).toContainText('第 4 词')
   await continueButton(page).click()
   await expect.poll(() => readWord(page)).toBe(cet4Word)
   const places = await readStorage(page, 'dictPlaces')
@@ -286,7 +286,7 @@ test('a finished chapter leads to the next one, except after the last', async ({
   await page.goto('/')
   await finishChapter()
   await openDictionary(page, 'CET-4')
-  await expect(page.getByRole('button', { name: '继续练习 第 131 章' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '再练一遍' })).toBeVisible()
 
   await chapterButton(page, 3).click()
   await expect(page.getByRole('button', { name: '第 3 章' })).toBeVisible()

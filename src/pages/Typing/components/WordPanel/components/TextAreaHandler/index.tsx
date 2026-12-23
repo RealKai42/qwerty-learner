@@ -1,10 +1,13 @@
 import type { WordUpdateAction } from '../InputHandler'
+import { hasTypedInTextAreaAtom } from '@/hooks/useNeedsKeyboard'
 import { TypingContext } from '@/pages/Typing/store'
+import { useSetAtom } from 'jotai'
 import type { FormEvent, KeyboardEvent } from 'react'
 import { useCallback, useContext, useEffect, useRef } from 'react'
 
 export default function TextAreaHandler({ updateInput }: { updateInput: (updateObj: WordUpdateAction) => void }) {
   const textareaRef = useRef<HTMLTextAreaElement>(null)
+  const setHasTypedInTextArea = useSetAtom(hasTypedInTextAreaAtom)
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state } = useContext(TypingContext)!
 
@@ -21,6 +24,7 @@ export default function TextAreaHandler({ updateInput }: { updateInput: (updateO
   const onInput = (e: FormEvent<HTMLTextAreaElement>) => {
     const nativeEvent = e.nativeEvent as InputEvent
     if (!nativeEvent.isComposing && nativeEvent.data !== null) {
+      setHasTypedInTextArea(true)
       updateInput({ type: 'add', value: nativeEvent.data, event: e })
 
       if (textareaRef.current) {

@@ -70,6 +70,12 @@ function toPlace(dictId: string, chapter: number, progress: ChapterProgress | nu
   return { dictId, chapter, progress: progress?.dictId === dictId ? progress : null }
 }
 
+/** The dictionaries with a saved place. */
+export const savedPlaceIdsAtom = atom((get) => {
+  const progress = get(chapterProgressAtom)
+  return [...Object.keys(get(savedPlacesAtom)), ...(progress ? [progress.dictId] : [])]
+})
+
 /** The saved place in a dictionary that is not the current one. */
 export const savedPlaceAtom = atom((get) => {
   // Read outside of the function, so that the atom follows the places of other tabs.
@@ -83,22 +89,26 @@ export const savedPlaceAtom = atom((get) => {
   }
 })
 
+/** Remember the place in the dictionary that the user leaves. */
+export const saveCurrentPlaceAtom = atom(null, (get, set) => {
+  const left = get(currentPlaceAtom)
+  if (!left) return
+  // Another tab may have saved a place since this page was opened.
+  const places: SavedPlaces = {
+    ...withStoredPlaces(get(savedPlacesAtom)),
+    [left.dictId]: { chapter: left.chapter, progress: left.progress, leftAt: getUTCUnixTimestamp() },
+  }
+  set(savedPlacesAtom, places)
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(places))
+  } catch {
+    // The storage is blocked or full. The places still last until the page is closed.
+  }
+})
+
 /** Go to a chapter, and remember the place in the dictionary that the user leaves. */
 export const openChapterAtom = atom(null, (get, set, { dictId, chapter, progress }: DictPlace & { dictId: string }) => {
-  const left = get(currentPlaceAtom)
-  if (left && left.dictId !== dictId) {
-    // Another tab may have saved a place since this page was opened.
-    const places: SavedPlaces = {
-      ...withStoredPlaces(get(savedPlacesAtom)),
-      [left.dictId]: { chapter: left.chapter, progress: left.progress, leftAt: getUTCUnixTimestamp() },
-    }
-    set(savedPlacesAtom, places)
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(places))
-    } catch {
-      // The storage is blocked or full. The places still last until the page is closed.
-    }
-  }
+  if (get(currentPlaceAtom)?.dictId !== dictId) set(saveCurrentPlaceAtom)
 
   set(reviewModeInfoAtom, (old) => ({ ...old, isReviewMode: false }))
   set(currentDictIdAtom, dictId)

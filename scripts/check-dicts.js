@@ -60,19 +60,48 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
   })
 })
 
+/** Runs a file of src/resources that imports only types. */
+const loadResource = (name) => {
+  const resource = fs.readFileSync(path.join(root, 'src', 'resources', name), 'utf-8')
+  const compiled = { exports: {} }
+  new Function('module', 'exports', ts.transpile(resource, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 }))(
+    compiled,
+    compiled.exports,
+  )
+  return compiled.exports
+}
+
 // The search aliases only name dictionaries, tags and categories that exist.
-const aliasSource = fs.readFileSync(path.join(root, 'src', 'resources', 'dictionaryAliases.ts'), 'utf-8')
-const aliasModule = { exports: {} }
-new Function('module', 'exports', ts.transpile(aliasSource, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 }))(
-  aliasModule,
-  aliasModule.exports,
-)
-aliasModule.exports.dictionaryAliases.forEach(({ words, ids = [], tags = [], categories = [], text }) => {
+loadResource('dictionaryAliases.ts').dictionaryAliases.forEach(({ words, ids = [], tags = [], categories = [], text }) => {
   const report = (kind, value) => errors.push(`search alias ${words[0]}: no dictionary has the ${kind} ${value}`)
   ids.filter((id) => !urlById.has(id)).forEach((id) => report('id', id))
   tags.filter((tag) => !entries.some((entry) => entry.tags?.includes(tag))).forEach((tag) => report('tag', tag))
   categories.filter((category) => !entries.some((entry) => entry.category === category)).forEach((name) => report('category', name))
   if (text && !entries.some(({ name, description }) => text.test(`${name} ${description}`))) report('text', text)
+})
+
+// The shelves of the gallery name every dictionary at most once. One that is missing there goes to a shelf by its tags.
+const shelfTexts = JSON.parse(fs.readFileSync(path.join(root, 'src', 'locales', 'en', 'dictionaries.json'), 'utf-8')).shelves
+const checkShelfText = (text) => {
+  if (text && /[\u4e00-\u9fff]/.test(text) && !shelfTexts[text.replace(/\d+/g, '{n}')]) errors.push(`shelves: no English text for ${text}`)
+}
+const shelvedIds = new Set()
+loadResource('dictionaryShelves.ts').dictionaryTabs.forEach((tab) => {
+  checkShelfText(tab.name)
+  tab.shelves.forEach((shelf) => {
+    checkShelfText(shelf.name)
+    checkShelfText(shelf.hint)
+    shelf.items.forEach((item) => {
+      const volumes = typeof item === 'string' ? [[item, '']] : item.volumes
+      if (typeof item !== 'string') [item.name, item.note].forEach(checkShelfText)
+      volumes.forEach(([id, name]) => {
+        checkShelfText(name)
+        if (!urlById.has(id)) errors.push(`shelves: no dictionary has the id ${id} in ${shelf.name}`)
+        if (shelvedIds.has(id)) errors.push(`shelves: ${id} is listed twice`)
+        shelvedIds.add(id)
+      })
+    })
+  })
 })
 
 if (entries.length === 0) errors.push('no dictionaries found')
@@ -82,4 +111,6 @@ if (errors.length > 0) {
   process.exitCode = 1
 } else {
   console.log(`${entries.length} dictionaries are valid`)
+  const unlisted = [...urlById.keys()].filter((id) => !shelvedIds.has(id))
+  if (unlisted.length > 0) console.log(`Not in dictionaryShelves.ts, so placed by their tags: ${unlisted.join(', ')}`)
 }

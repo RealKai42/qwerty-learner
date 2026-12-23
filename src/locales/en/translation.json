@@ -194,11 +194,8 @@
   },
   "gallery": {
     "continue": "Continue {{name}}",
-    "empty": "No dictionaries in this category",
-    "practiced": "Practiced {{times}}×",
-    "notPracticed": "Not practiced",
-    "inProgress": "At word {{word}}",
-    "loading": "Loading...",
+    "practiced": "{{times}}×",
+    "inProgress": "Word {{word}}",
     "mistypedLetters": "Mistyped letters",
     "loadFailed": "Something went wrong. Try refreshing the page",
     "noMistakes": "No data yet. Go and practice!",
@@ -214,15 +211,13 @@
     "reviewMistakeCount": "Mistyped words in this dictionary: {{total}}",
     "startReview": "Start review",
     "startNewReview": "Start new review",
-    "reviewDescription": "The review list is based on your past sessions, mistakes and practice time. This feature is experimental, and we will keep improving it.",
+    "reviewDescription": "Each review has up to {{total}} words. Frequent and recent mistakes come first, and words you have since typed correctly come last.",
     "continueReview": "Continue",
     "disclaimer": "The dictionaries in this project come from open source projects and community contributors, free of charge. We are grateful to every contributor and respect their intellectual property. The data is for personal study and research only, and any commercial use is strictly prohibited. If you own the copyright to any of it and believe our use infringes your rights, please contact us at the email address at the bottom of the site. Once we receive a valid complaint, we will remove the content or seek permission as quickly as possible. We also ask everyone who uses the data to respect the rights of copyright holders and follow all applicable laws. We do our best to keep the data lawful and accurate, but we cannot guarantee its accuracy, completeness, legality or reliability. You use it at your own risk.",
     "title": "Dictionaries",
-    "category": "Category",
     "content": "Content",
     "current": "Practicing",
     "progress": "{{done}} of {{total}} chapters practiced",
-    "detail": "{{description}} · Words: {{words}}, chapters: {{chapters}}",
     "search": {
       "label": "Search dictionaries",
       "placeholder": "Search dictionaries, such as IELTS or CET-4",
@@ -234,7 +229,27 @@
       "tryKnownName": "Try a part of it:",
       "tryExample": "Try the name of an exam, a textbook or a publisher:",
       "examples": "IELTS|TOEFL|CET-4|Python"
-    }
+    },
+    "start": "Start practice",
+    "startAgain": "Practice again",
+    "finished": "Finished",
+    "words": "Words: {{words}}, chapters: {{chapters}}",
+    "firstWords": "First words: ",
+    "next": {
+      "volume": "Next: {{name}}",
+      "day": "Next: {{name}}",
+      "level": "Next: {{name}}"
+    },
+    "recent": {
+      "label": "Recent practice",
+      "continue": "Continue",
+      "continueName": "Continue {{name}}"
+    },
+    "tabs": "What you learn",
+    "shelves": "Category",
+    "disclaimerTitle": "Sources and copyright of the dictionaries",
+    "wordSeparator": ", ",
+    "nameWithNote": "{{name}} ({{note}})"
   },
   "language": {
     "en": "English",
@@ -299,6 +314,7 @@
     "repeat": "Repeat chapter",
     "next": "Next chapter",
     "others": "Practice other chapters",
+    "reviewMore": "Review {{total}} more",
     "label": "Results",
     "otherDictionary": "Choose another dictionary",
     "space": "Space",
@@ -338,7 +354,7 @@
       "showHintDescriptionWithHotkey": "Hover over the word, or hold {{key}}"
     },
     "data": {
-      "exportDescription": "Your practice records and saved words are only stored in this browser, so back them up regularly. Import the backup to move to another device or browser. Please do not edit the exported file.",
+      "exportDescription": "Your practice records, saved words and known words are only stored in this browser, so back them up regularly. Import the backup to move to another device or browser. Please do not edit the exported file.",
       "importDescription": "Importing <strong>completely replaces</strong> your current data and cannot be undone.",
       "exportButton": "Export",
       "importButton": "Import",
@@ -349,6 +365,8 @@
       "confirmRecords": "Word records: {{current}} now, {{backup}} in the backup.",
       "confirmWordBook": "Saved words: {{current}} now, {{backup}} in the backup.",
       "confirmNoWordBook": "The backup has no saved words, so your current ones are kept.",
+      "confirmKnownWords": "Known words: {{current}} now, {{backup}} in the backup.",
+      "confirmNoKnownWords": "The backup has no known words, so your current ones are kept.",
       "confirmImport": "Replace and import",
       "cancel": "Cancel",
       "imported": "Import complete",
@@ -481,12 +499,25 @@
     "toggle": "Dictation mode",
     "mode": "Mode"
   },
+  "keyboard": {
+    "title": "Practice needs a keyboard",
+    "detail": "Connect one and press any key to start, or open this site on a computer.",
+    "computerTitle": "Practice needs a keyboard, so open this site on a computer",
+    "computerDetail": "Send yourself the link, then open it there.",
+    "rotate": "Already have a keyboard connected? Turn your screen sideways to practice.",
+    "wideTitle": "This window is too narrow",
+    "wideDetail": "Make it wider to start practicing.",
+    "browse": "Browse words",
+    "copyLink": "Copy the link",
+    "copyShort": "Copy link",
+    "copied": "Copied",
+    "copyFailed": "Press and hold the address"
+  },
   "practice": {
     "readTranslation": "Read translation aloud",
     "showWord": "Hold {{key}} to show the whole word",
     "start": "Press any key to start",
     "continue": "Press any key to continue",
-    "desktopOnly": "Qwerty Learner helps keyboard workers type English faster. It is not yet designed for mobile, so please use a desktop browser. On a tablet such as an iPad, you can use an external keyboard.",
     "skip": "Skip this word",
     "showWordOnHover": "Hover over the word to show it",
     "correctMistake": "Some letters are wrong. Press Backspace to fix them",
@@ -512,7 +543,8 @@
       "toggleTranslation": "Show translation",
       "prevWord": "Previous word",
       "nextWord": "Next word",
-      "toggleWordBook": "Save or remove word"
+      "toggleWordBook": "Save or remove word",
+      "toggleKnown": "Mark word as known or not"
     },
     "error": {
       "fixed": "This key has a fixed use. Choose another one",
@@ -566,6 +598,44 @@
       "xlsx": "Excel (.xlsx)",
       "csv": "CSV (.csv)"
     }
+  },
+  "knownWords": {
+    "title": "Known words",
+    "add": "Mark as known",
+    "addHint": "Mark as known and skip from now on",
+    "remove": "No longer known",
+    "added": "Marked “{{word}}” as known. Later chapters will skip it",
+    "removed": "“{{word}}” is no longer known",
+    "skipped": "{{total}} words, {{skipped}} known ones skipped",
+    "allKnown": "You know all {{total}} words in this chapter",
+    "allKnownDetail": "Go on to the next chapter, or practice this one again.",
+    "practiceAnyway": "Practice anyway",
+    "count_one": "{{count}} word, skipped in all dictionaries",
+    "count_other": "{{count}} words, skipped in all dictionaries",
+    "empty": "No known words yet",
+    "emptyDetail": "While you practice, click the check mark next to a word. All dictionaries will skip it from then on.",
+    "emptyDetailWithHotkey": "While you practice, click the check mark next to a word or press {{key}}. All dictionaries will skip it from then on.",
+    "unavailable": "Your known words could not be loaded"
+  },
+  "dailyReview": {
+    "start": "Review {{total}} words",
+    "back": "Back",
+    "tooltip": "Words you have practiced, due today: {{total}}",
+    "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
+    "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
+    "introTitle": "Review what you have learned",
+    "introDetail": "Words you have practiced come back after {{days}} days, and start over after a mistake or a look at the answer. Each review has up to 20 words, typed from their meaning. Your earlier practice counts too.",
+    "introKnown": "For a word you know well, click the check mark next to it, and it will not come back.",
+    "introClose": "Got it",
+    "separator": ", ",
+    "comma": ", ",
+    "failed": "{{total}} back tomorrow",
+    "later": "{{total}} back in {{days}} days",
+    "laterRange": "{{total}} back in {{min}}–{{max}} days",
+    "learned": "{{total}} learned",
+    "left": "{{total}} not reviewed yet",
+    "today": "Words today: {{total}} · Days in a row: {{days}}",
+    "continue": "Continue {{name}}"
   },
   "phonetic": {
     "us": "US",
