@@ -355,3 +355,52 @@ test('skipping every word is not called all correct, and closing the results doe
   await page.waitForTimeout(1300)
   await expect(page.getByText('00:00')).toBeVisible()
 })
+
+test('a review that goes on after a refresh counts only the words since then', async ({ page }) => {
+  await makeMistakes(page, [1, 1])
+  // The mistake is saved in the background.
+  await page.waitForTimeout(300)
+  await page.goto('/gallery')
+  await page
+    .getByRole('button', { name: /^CET-4 大学/ })
+    .first()
+    .click()
+  await page.getByRole('radio', { name: '错题复习' }).click()
+  await page.getByRole('button', { name: '开始复习' }).click()
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await page.keyboard.press('Enter')
+  const first = await readWord(page)
+  await type(page, first)
+  await expect.poll(() => readWord(page)).not.toBe(first)
+  const second = await readWord(page)
+
+  await page.reload()
+  await expect.poll(() => readWord(page)).toBe(second)
+  await page.keyboard.press('Enter')
+  await type(page, second)
+  await expect(page.getByText('继续练习后打了 1 个单词，没有打错')).toBeVisible()
+})
+
+for (const input of ['mouse', 'keyboard']) {
+  test(`another chapter chosen with the ${input} while typing can be typed at once`, async ({ page }) => {
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    await type(page, 'ca')
+    await page.getByRole('button', { name: '第 1 章' }).click()
+    await expect(page.getByText(/按任意键/)).toBeVisible()
+    if (input === 'mouse') {
+      await page.getByRole('option', { name: '第 2 章' }).click()
+    } else {
+      await page.keyboard.press('ArrowDown')
+      await page.keyboard.press('Enter')
+    }
+    await expect(page.getByRole('listbox')).toHaveCount(0)
+    await expect.poll(() => readWord(page)).not.toBe('cancel')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    const word = await readWord(page)
+    await type(page, word)
+    await expect.poll(() => readWord(page)).not.toBe(word)
+  })
+}

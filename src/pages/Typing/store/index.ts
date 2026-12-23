@@ -28,6 +28,7 @@ export const initialState: TypingState = {
   isLoopSingleWord: false,
   isSavingRecord: false,
   isWordOnShow: false,
+  isMissingStats: false,
 }
 
 export const initialUserInputLog: UserInputLog = {
@@ -117,6 +118,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
         initialIndex = 0
       }
       newState.chapterData.index = initialIndex
+      newState.isMissingStats = initialIndex > 0 && !action.payload.stats
       newState.chapterData.words = words
       newState.chapterData.userInputLogs = words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       if (action.payload.stats) {
