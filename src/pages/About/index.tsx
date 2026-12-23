@@ -103,7 +103,9 @@ export default function AboutPage() {
             <p
               className={`mb-6 mt-3 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mb-8 md:mt-[18px] md:text-xl ${PHRASES}`}
             >
-              为键盘工作者设计的背单词网站。免费，开源，打开就能用。
+              为键盘工作者设计的
+              <wbr />
+              背单词网站。免费，开源，打开就能用。
             </p>
             <StartPractice />
             <PracticeDemo />
@@ -209,7 +211,11 @@ export default function AboutPage() {
         <div className={WRAPPER}>
           <section className="pt-[84px] text-center md:pt-32">
             <h2 className={SECTION_TITLE}>免费，开源</h2>
-            <p className={LEAD}>一个业余时间做起来的开源项目，靠大家一起维护到今天。</p>
+            <p className={LEAD}>
+              一个业余时间做起来的
+              <wbr />
+              开源项目，靠大家一起维护到今天。
+            </p>
             <ul className="mt-7 grid gap-3 text-left md:mt-11 md:grid-cols-3 md:gap-5 md:text-center">
               {PROMISES.map(({ title, description }) => (
                 <li key={title} className={`rounded-[18px] px-[22px] py-5 md:px-6 md:py-7 ${PANEL_COLOR}`}>

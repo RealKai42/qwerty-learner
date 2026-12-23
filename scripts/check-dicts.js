@@ -33,8 +33,8 @@ const errors = []
 const urlById = new Map()
 
 entries.forEach(({ id, url, length, chapterLengths }) => {
-  // The same dictionary may be listed under two categories.
-  if (urlById.has(id) && urlById.get(id) !== url) errors.push(`${id}: the id is used by two different dictionaries`)
+  // A dictionary that is listed twice is also counted twice.
+  if (urlById.has(id)) errors.push(`${id}: the id is listed twice`)
   urlById.set(id, url)
 
   let words

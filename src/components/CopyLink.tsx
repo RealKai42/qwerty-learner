@@ -66,7 +66,7 @@ export function CopyLinkButton({ compact = false, className = '!h-11 min-w-[15re
       className={`gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} ${className}`}`}
       onClick={async () => setResult((await copy(SITE_URL)) ? 'copied' : 'failed')}
     >
-      <Icon className={compact ? 'h-4 w-4' : 'h-5 w-5'} aria-hidden />
+      <Icon className={`shrink-0 ${compact ? 'h-4 w-4' : 'h-5 w-5'}`} aria-hidden />
       <span aria-live="polite">{label}</span>
     </button>
   )

@@ -511,17 +511,6 @@ const chinaExam: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
-    id: 'Oxford5000',
-    name: '牛津5000词',
-    description: '牛津5000词',
-    category: '中国考试',
-    tags: ['其他'],
-    url: '/dicts/Oxford5000.json',
-    length: 5836,
-    language: 'en',
-    languageCategory: 'en',
-  },
-  {
     id: 'Merriam_Webster_sVocabularyBuilder',
     name: '韦氏词根词典',
     description: '韦氏词根词典',

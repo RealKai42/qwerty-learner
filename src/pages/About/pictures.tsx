@@ -27,7 +27,7 @@ type WordPictureProps = { word: ReactNode; phonetic: ReactNode; translation: str
 function WordPicture({ word, phonetic, translation, children }: WordPictureProps) {
   return (
     <div className="w-full py-3.5 text-center">
-      <p className="font-mono text-[min(12vw,46px)] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-[42px] lg:text-[54px]">
+      <p className="break-all font-mono text-[min(12vw,46px)] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-[42px] lg:text-[54px]">
         {word}
       </p>
       <div className="mt-2.5 flex flex-wrap justify-center gap-x-6 gap-y-1 text-base text-gray-500 dark:text-gray-400">{phonetic}</div>
