@@ -1,6 +1,6 @@
 import Awards from './Awards'
 import Dictionaries from './Dictionaries'
-import { FeatureCard, FeatureGroup, PANEL_COLOR, Phrases, SECTION_TITLE, SMALL_TITLE } from './FeatureCard'
+import { FeatureCard, FeatureGroup, LEAD, PANEL_COLOR, PHRASES, SECTION_TITLE, SMALL_TITLE } from './FeatureCard'
 import PracticeDemo from './PracticeDemo'
 import ReviewMetadata from './ReviewMetadata'
 import StartPractice from './StartPractice'
@@ -77,13 +77,12 @@ const QUESTIONS = [
   { question: '需要注册吗？', answer: '不用。打开网页，按任意键就能开始。' },
   { question: '手机上能用吗？', answer: '练习需要键盘，请在电脑上打开。平板接上键盘也可以。手机接上键盘后，把屏幕横过来就能练习。' },
   { question: '打字很慢，能用吗？', answer: '能。没有时间限制，慢慢打对就好。不熟悉键盘，可以打开指法图示。' },
-  { question: '换电脑了，记录怎么办？', answer: '在设置里导出数据，到新电脑上导入就行。' },
+  { question: '换电脑了，记录怎么办？', answer: '在设置里导出数据，到新电脑上导入就行。导入会覆盖新电脑上原有的记录。' },
   { question: '没有我要的词典怎么办？', answer: '可以到 GitHub 上告诉我们，也可以自己贡献一本。' },
   { question: '真的免费吗？', answer: '是的，所有功能都免费，代码也是开源的。如果它帮到了你，欢迎捐赠，支持服务器和日常维护。' },
 ]
 
 const WRAPPER = 'mx-auto max-w-[1080px] px-5 md:px-6'
-const LEAD = 'mt-2 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mt-3 md:text-[19px]'
 const DETAIL = 'mt-1 [text-wrap:pretty] text-[15px] leading-relaxed text-gray-600 dark:text-gray-300 md:text-base md:leading-relaxed'
 
 /** What the site is and what it does. Phones land here, and the footer of the practice page links to it. */
@@ -98,12 +97,13 @@ export default function AboutPage() {
       <main>
         <div className={WRAPPER}>
           <section className="pt-9 text-center md:pt-[76px]">
-            <h1 className="text-[min(12vw,50px)] font-bold leading-[1.15] tracking-tight md:text-[52px] lg:text-[64px]">
-              <Phrases>一边打字，一边背单词</Phrases>
+            <h1 className={`text-[min(12vw,50px)] font-bold leading-[1.15] tracking-tight md:text-[52px] lg:text-[64px] ${PHRASES}`}>
+              一边打字，一边背单词
             </h1>
-            <p className="mb-6 mt-3 text-[17px] text-gray-600 dark:text-gray-300 md:mb-8 md:mt-[18px] md:text-xl">
-              <span className="whitespace-nowrap">为键盘工作者设计的背单词网站。</span>
-              <span className="whitespace-nowrap">免费，开源，打开就能用。</span>
+            <p
+              className={`mb-6 mt-3 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mb-8 md:mt-[18px] md:text-xl ${PHRASES}`}
+            >
+              为键盘工作者设计的背单词网站。免费，开源，打开就能用。
             </p>
             <StartPractice />
             <PracticeDemo />
@@ -163,9 +163,7 @@ export default function AboutPage() {
           </FeatureGroup>
 
           <section className="pt-[92px] md:pt-[136px]">
-            <h2 className={`text-center ${SECTION_TITLE}`}>
-              <Phrases>还有这些，用着更顺手</Phrases>
-            </h2>
+            <h2 className={`text-center ${SECTION_TITLE}`}>还有这些，用着更顺手</h2>
             <ul className="mt-8 grid grid-cols-2 gap-x-5 gap-y-7 md:mt-[52px] md:gap-x-9 md:gap-y-11 lg:grid-cols-4">
               {MORE_FEATURES.map(({ Icon, title, description }) => (
                 <li key={title}>
@@ -202,10 +200,8 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-7 text-center text-[15px] text-gray-500 [text-wrap:balance] dark:text-gray-400 md:text-base">
-              <span className="whitespace-nowrap">V2EX 全站热搜，</span>
-              <span className="whitespace-nowrap">少数派首页推荐，</span>
-              <span className="whitespace-nowrap">GitCode G-Star 毕业项目</span>
+            <p className={`mt-7 text-center text-[15px] text-gray-500 [text-wrap:balance] dark:text-gray-400 md:text-base ${PHRASES}`}>
+              V2EX 全站热搜，少数派首页推荐，GitCode G-Star 毕业项目
             </p>
           </div>
         </section>
@@ -213,10 +209,7 @@ export default function AboutPage() {
         <div className={WRAPPER}>
           <section className="pt-[84px] text-center md:pt-32">
             <h2 className={SECTION_TITLE}>免费，开源</h2>
-            <p className={LEAD}>
-              <span className="whitespace-nowrap">一个业余时间做起来的开源项目，</span>
-              <span className="whitespace-nowrap">靠大家一起维护到今天。</span>
-            </p>
+            <p className={LEAD}>一个业余时间做起来的开源项目，靠大家一起维护到今天。</p>
             <ul className="mt-7 grid gap-3 text-left md:mt-11 md:grid-cols-3 md:gap-5 md:text-center">
               {PROMISES.map(({ title, description }) => (
                 <li key={title} className={`rounded-[18px] px-[22px] py-5 md:px-6 md:py-7 ${PANEL_COLOR}`}>

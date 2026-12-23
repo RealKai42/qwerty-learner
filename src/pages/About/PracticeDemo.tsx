@@ -42,9 +42,9 @@ export default function PracticeDemo() {
       role="img"
       aria-label="练习界面：屏幕中间是单词、音标和释义，打对的字母变成绿色，下面是时间、速度和正确率。"
       onClick={() => press()}
-      className="mt-9 flex h-[372px] cursor-default flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white text-center shadow-[0_24px_60px_-20px_rgb(49_46_129/0.22)] dark:border-gray-700 dark:bg-gray-900 dark:shadow-[0_24px_60px_-20px_rgb(0_0_0/0.6)] md:mt-16 md:h-[600px]"
+      className="mt-9 flex min-h-[372px] cursor-default flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white text-center shadow-[0_24px_60px_-20px_rgb(49_46_129/0.22)] dark:border-gray-700 dark:bg-gray-900 dark:shadow-[0_24px_60px_-20px_rgb(0_0_0/0.6)] md:mt-16 md:min-h-[600px]"
     >
-      <div className="flex h-[50px] items-center gap-3.5 px-3.5 text-sm text-gray-600 dark:text-gray-300 md:h-[60px] md:gap-5 md:px-5 md:text-[15px]">
+      <div className="flex min-h-[50px] items-center gap-3.5 px-3.5 text-sm text-gray-600 dark:text-gray-300 md:h-[60px] md:gap-5 md:px-5 md:text-[15px]">
         <img src={logo} className="h-6 w-6 md:h-7 md:w-7" alt="" />
         {['CET-4', '第 1 章'].map((name) => (
           <span key={name} className="flex items-center gap-1.5 whitespace-nowrap last-of-type:max-[350px]:hidden">
@@ -83,11 +83,11 @@ export default function PracticeDemo() {
         </div>
       </div>
 
-      <div className="m-auto">
+      <div className="m-auto py-5">
         {/* Each mistake is a new element, so that the word shakes again. */}
         <p
           key={misses}
-          className={`font-mono text-[min(14.5vw,58px)] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-[64px] ${
+          className={`break-all px-2 font-mono text-[min(12.5vw,58px)] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-[64px] ${
             misses ? `${wordStyles.wrong} motion-reduce:!animate-none` : ''
           }`}
         >
@@ -107,7 +107,7 @@ export default function PracticeDemo() {
           style={{ width: `${((wordIndex + typed / word.name.length) / DEMO_WORDS.length) * 100}%` }}
         />
       </div>
-      <div className="flex justify-center gap-3 whitespace-nowrap pb-5 pt-4 text-[13px] tabular-nums text-gray-500 dark:text-gray-400 min-[360px]:gap-6 md:gap-10 md:pb-7 md:pt-5 md:text-sm">
+      <div className="flex flex-wrap justify-center gap-x-3 whitespace-nowrap px-2 pb-5 pt-4 text-[13px] tabular-nums text-gray-500 dark:text-gray-400 min-[360px]:gap-x-6 md:gap-x-10 md:pb-7 md:pt-5 md:text-sm">
         <NumberItem value={`00:${String(Math.floor(seconds)).padStart(2, '0')}`} name="时间" />
         <NumberItem value={letters + misses} name="输入数" isExtra />
         <NumberItem value={wpm} name="WPM" />

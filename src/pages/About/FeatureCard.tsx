@@ -1,24 +1,15 @@
 import type { ReactNode } from 'react'
 
-const HEADING = 'font-bold tracking-tight text-gray-900 [text-wrap:balance] dark:text-gray-100'
+/** Chinese text breaks after its punctuation. A phrase that is wider than the screen still breaks anywhere. */
+export const PHRASES = 'break-keep [overflow-wrap:anywhere]'
+const HEADING = `font-bold tracking-tight text-gray-900 [text-wrap:balance] dark:text-gray-100 ${PHRASES}`
 export const SECTION_TITLE = `text-[29px] leading-tight md:text-[38px] ${HEADING}`
+/** The line below the title of a section. */
+export const LEAD = `mt-2 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mt-3 md:text-[19px] ${PHRASES}`
 export const SMALL_TITLE = 'text-[17px] font-semibold text-gray-900 dark:text-gray-100 md:text-lg'
 export const PANEL_COLOR = 'bg-gray-100/60 dark:bg-gray-800/50'
 /** A piece of the interface on a panel. */
 export const PICTURE = 'w-full max-w-[470px] rounded-2xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800'
-
-/** A Chinese title only breaks after its comma. */
-export function Phrases({ children }: { children: string }) {
-  return (
-    <>
-      {children.match(/[^，]+，?/g)?.map((phrase) => (
-        <span key={phrase} className="whitespace-nowrap">
-          {phrase}
-        </span>
-      ))}
-    </>
-  )
-}
 
 type FeatureGroupProps = { title: string; description: string; children: ReactNode }
 
@@ -26,10 +17,8 @@ export function FeatureGroup({ title, description, children }: FeatureGroupProps
   return (
     <section className="pt-[92px] md:pt-[136px]">
       <div className="mb-7 text-center md:mb-11">
-        <h2 className={SECTION_TITLE}>
-          <Phrases>{title}</Phrases>
-        </h2>
-        <p className="mt-2 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mt-3 md:text-[19px]">{description}</p>
+        <h2 className={SECTION_TITLE}>{title}</h2>
+        <p className={LEAD}>{description}</p>
       </div>
       <div className="grid gap-3.5 md:grid-cols-2 md:gap-5">{children}</div>
     </section>
@@ -52,9 +41,7 @@ export function FeatureCard({ title, description, isWide = false, children }: Fe
       }`}
     >
       <div className={isWide ? 'px-[22px] pt-6 md:py-6 md:pl-8 md:pr-0 lg:pl-12' : 'px-[22px] pt-6 md:px-7 md:pt-8 lg:px-9'}>
-        <h3 className={`text-[22px] leading-tight ${isWide ? 'md:text-[26px] lg:text-[30px]' : 'lg:text-[25px]'} ${HEADING}`}>
-          <Phrases>{title}</Phrases>
-        </h3>
+        <h3 className={`text-[22px] leading-tight ${isWide ? 'md:text-[26px] lg:text-[30px]' : 'lg:text-[25px]'} ${HEADING}`}>{title}</h3>
         <p className="mt-1.5 text-base text-gray-600 [text-wrap:pretty] dark:text-gray-300 md:mt-2 lg:text-[17px] lg:leading-relaxed">
           {description}
         </p>
