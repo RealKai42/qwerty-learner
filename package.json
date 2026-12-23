@@ -64,7 +64,6 @@
     "test": "echo \"No tests\"",
     "check:dicts": "node scripts/check-dicts.js",
     "test:e2e": "playwright test",
-    "test:e2e:mainline": "playwright test -c playwright.mainline.config.ts",
     "lint": "eslint .",
     "lint:src": "eslint src --max-warnings 0",
     "type-check": "tsc --noEmit",

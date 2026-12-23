@@ -1,24 +1,21 @@
-import { test, expect } from '@playwright/test'
+import { expect, test } from './setup'
 
-test.describe('Theme switch', () => {
-  test.beforeEach(async ({ page }) => {
-    await page.goto('/')
-    await page.getByLabel('关闭提示').click()
-  })
+test.beforeEach(async ({ page }) => {
+  await page.goto('/')
+})
 
-  test('Has theme switch button', async ({ page }) => {
-    await expect(await page.getByLabel('开关深色模式').isVisible()).toBeTruthy()
-  })
+test('has a theme switch button', async ({ page }) => {
+  await expect(page.getByLabel('开关深色模式')).toBeVisible()
+})
 
-  test('Theme mode switch', async ({ page }) => {
-    // light to dark
-    await page.getByLabel('开关深色模式').click()
-    await expect(await page.locator('html').getAttribute('class')).toBe('dark')
+test('switches between light and dark', async ({ page }) => {
+  const html = page.locator('html')
+  const toggle = page.getByLabel('开关深色模式')
+  await expect(html).not.toHaveClass(/dark/)
 
-    await page.waitForTimeout(500)
+  await toggle.click()
+  await expect(html).toHaveClass(/dark/)
 
-    // dark to light
-    await page.getByLabel('开关深色模式').click()
-    await expect(await page.locator('html').getAttribute('class')).toBe('')
-  })
+  await toggle.click()
+  await expect(html).not.toHaveClass(/dark/)
 })

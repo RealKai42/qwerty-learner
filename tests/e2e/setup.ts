@@ -1,0 +1,55 @@
+import { test as base } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+
+const silentAudio = readFileSync('tests/e2e/fixtures/silent.m4a')
+
+/** Opens every page on CET-4 chapter 1 with fixed settings and silent pronunciation. */
+export const test = base.extend({
+  page: async ({ page }, use) => {
+    await page.addInitScript(() => {
+      const store = (key: string, value: unknown) => localStorage.setItem(key, JSON.stringify(value))
+      store('currentDict', 'cet4')
+      store('currentChapter', 0)
+      store('randomConfig', { isOpen: false })
+      store('pronunciation', {
+        isOpen: true,
+        volume: 1,
+        type: 'us',
+        name: '美音',
+        isLoop: false,
+        isTransRead: false,
+        transVolume: 1,
+        rate: 1,
+      })
+      store('wordDictationConfig', { isOpen: false, type: 'hideAll', openBy: 'auto' })
+      store('dismissStartCardDate', '2020-01-01T00:00:00.000Z')
+      store('hasSeenEnhancedPromotion', true)
+
+      const plays: string[] = []
+      ;(window as Window & { __pronPlays?: string[] }).__pronPlays = plays
+      const originalPlay = HTMLAudioElement.prototype.play
+      HTMLAudioElement.prototype.play = function play(this: HTMLAudioElement) {
+        const src = this.currentSrc || this.src
+        if (src.includes('dictvoice')) {
+          plays.push(new URL(src).searchParams.get('audio') ?? '')
+        }
+        const pending = originalPlay.call(this)
+        pending.catch(() => undefined)
+        return pending
+      }
+    })
+
+    // Prefetch downloads the next word without playing it. Count play() calls.
+    await page.route('**/dict.youdao.com/**', (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: 'audio/mp4',
+        body: silentAudio,
+      }),
+    )
+
+    await use(page)
+  },
+})
+
+export { expect, type Page } from '@playwright/test'
