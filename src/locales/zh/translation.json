@@ -237,7 +237,9 @@
     "someMistakes": "有些小问题哦，下一次可以做得更好！",
     "manyMistakes": "这一章有点难，再练一次会更好！",
     "allSkipped": "这次跳过了全部单词，没有成绩",
-    "noMistakes": "练了 {{total}} 个单词，没有打错"
+    "noMistakes": "练了 {{total}} 个单词，没有打错",
+    "allSkippedAfterResume": "继续练习后没有输入单词，没有成绩",
+    "noMistakesAfterResume": "继续练习后打了 {{total}} 个单词，没有打错"
   },
   "settings": {
     "advanced": {

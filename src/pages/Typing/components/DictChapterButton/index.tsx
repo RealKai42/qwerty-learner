@@ -7,7 +7,8 @@ import { getChapterName } from '@/utils'
 import range from '@/utils/range'
 import { Listbox, Transition } from '@headlessui/react'
 import { useAtom, useAtomValue } from 'jotai'
-import { Fragment, useContext, useEffect } from 'react'
+import type { MutableRefObject } from 'react'
+import { Fragment, useContext, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { NavLink } from 'react-router-dom'
 import IconCheck from '~icons/tabler/check'
@@ -19,8 +20,15 @@ export const DictChapterButton = () => {
   const { t } = useTranslation()
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
+  const { dispatch } = useContext(TypingContext) ?? {}
+  const wasTypingRef = useRef(false)
   const chapterCount = currentDictInfo.chapterCount
   const isReviewMode = useAtomValue(isReviewModeAtom)
+
+  const chooseChapter = (chapter: number) => {
+    setCurrentChapter(chapter)
+    if (wasTypingRef.current) dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
+  }
 
   return (
     <div className="flex min-w-0 items-center">
@@ -33,10 +41,10 @@ export const DictChapterButton = () => {
       </Tooltip>
       {!isReviewMode && (
         <Tooltip content={t('header.switchChapter')} placement="bottom" className="shrink-0">
-          <Listbox value={currentChapter} onChange={setCurrentChapter}>
+          <Listbox value={currentChapter} onChange={chooseChapter}>
             {({ open }) => (
               <>
-                {open && <PausePractice />}
+                {open && <PausePractice wasTypingRef={wasTypingRef} />}
                 {/* A focused button would take the next Space or Enter from the practice. */}
                 <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
                   {getChapterName(currentDictInfo, currentChapter)}
@@ -70,10 +78,13 @@ export const DictChapterButton = () => {
 }
 
 /** The open list takes the keyboard: a number finds a chapter there, and is not typed into the word. */
-function PausePractice() {
-  const { dispatch } = useContext(TypingContext) ?? {}
+function PausePractice({ wasTypingRef }: { wasTypingRef: MutableRefObject<boolean> }) {
+  const { state, dispatch } = useContext(TypingContext) ?? {}
   useEffect(() => {
+    wasTypingRef.current = state?.isTyping ?? false
     dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
-  }, [dispatch])
+    // Only the state at the opening counts.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
   return null
 }
