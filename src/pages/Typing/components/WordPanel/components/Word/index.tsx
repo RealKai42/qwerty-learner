@@ -31,7 +31,7 @@ import {
   wordDictationConfigAtom,
 } from '@/store'
 import type { Word } from '@/typings'
-import { getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
+import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
 import { useSaveWordRecord } from '@/utils/db'
 import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
@@ -362,7 +362,8 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     const correctChar = wordState.displayWord[inputLength - 1]
     let isEqual = false
     if (inputChar != undefined && correctChar != undefined) {
-      isEqual = isIgnoreCase ? inputChar.toLowerCase() === correctChar.toLowerCase() : inputChar === correctChar
+      const isSame = (expected: string) => (isIgnoreCase ? inputChar.toLowerCase() === expected.toLowerCase() : inputChar === expected)
+      isEqual = isSame(correctChar) || (currentLanguage === 'en' && isSame(withoutAccent(correctChar)))
     }
 
     const hasMistakeBefore = canCorrectInput && wordState.letterStates.slice(0, inputLength - 1).includes('wrong')
