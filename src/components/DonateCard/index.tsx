@@ -1,6 +1,5 @@
 import type { AmountType } from '../DonatingCard'
 import { DonatingCard } from '../DonatingCard'
-import { StickerButton } from '../DonatingCard/components/StickerButton'
 import { useChapterNumber, useDayFromFirstWordRecord, useSumWrongCount, useWordNumber } from './hooks/useWordStats'
 import { DONATE_DATE } from '@/constants'
 import { reportDonateCard } from '@/utils'
@@ -142,12 +141,6 @@ export const DonateCard = () => {
                         components={{ strong: <span className="font-semibold text-indigo-600 dark:text-indigo-400" /> }}
                       />
                     </p>
-                    <p className="mx-auto px-4 indent-4 ">
-                      <Trans i18nKey="donate.sticker" components={{ small: <span className="text-xs" /> }} />
-                    </p>
-                    <div className="flex items-center justify-center">
-                      <StickerButton />
-                    </div>
                   </div>
 
                   <DonatingCard className="mt-2" onAmountChange={onAmountChange} />

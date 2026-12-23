@@ -1,5 +1,4 @@
 import { DonatingCard } from '../DonatingCard'
-import { StickerButton } from '../DonatingCard/components/StickerButton'
 import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
@@ -11,7 +10,7 @@ import { useAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import type React from 'react'
 import { useCallback, useEffect } from 'react'
-import { Trans, useTranslation } from 'react-i18next'
+import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
 import IconXiaoHongShuOutline from '~icons/my-icons/xiaohongshu-outline'
@@ -74,13 +73,6 @@ const Footer: React.FC = () => {
         <br />
         <p className="indent-4 text-sm text-gray-700 dark:text-gray-200">{t('footer.donateBelief')}</p>
         <br />
-        <p className="indent-4 text-sm text-gray-700 dark:text-gray-200">
-          <Trans i18nKey="donate.sticker" components={{ small: <span className="text-xs" /> }} />
-        </p>
-        <div className="flex items-center justify-center py-2">
-          <StickerButton className="" />
-        </div>
-
         <DonatingCard />
       </InfoPanel>
 

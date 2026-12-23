@@ -23,14 +23,10 @@
     "progress": "Qwerty Learner has been with you for <num>{{days}}</num> days. Together we have practiced <num>{{words}}</num> words and corrected <num>{{mistakes}}</num> typing mistakes. Every session is proof that you are getting better",
     "principle": "Qwerty Learner has been <strong>open source, ad-free and non-commercial</strong> for <num>{{days}}</num> days.",
     "cost": "As more people join, server and maintenance costs keep growing. <strong>The developer still covers these costs personally, and keeping Qwerty running needs your help</strong>. If Qwerty has helped you learn, please consider a donation. Even the price of a coffee helps Qwerty support more learners.",
-    "sticker": "To thank you for your generosity, we will send you 5 custom Qwerty stickers for a single donation of 50 RMB or more <small>(mainland China only)</small>. We hope you share the joy with your friends",
     "donated": "I have donated",
     "later": "Not now",
     "customAmount": "Custom",
-    "viewStickers": "View stickers",
-    "stickerNotice": "These stickers are a thank-you for donations. They are not for sale or commercial use",
-    "chooseAmount": "Choose an amount (RMB):",
-    "addressForm": "Sticker mailing address form"
+    "chooseAmount": "Choose an amount (RMB):"
   },
   "footer": {
     "donateThanks": "Thank you for using Qwerty Learner. This site is maintained in our spare time, and we need your help to keep it running well for everyone!",
