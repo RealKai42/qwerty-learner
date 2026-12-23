@@ -177,3 +177,24 @@ test('counts the input, the correct letters, and the accuracy after a mistake', 
   await expect(statistic('正确数')).toHaveText('4')
   await expect(statistic('正确率')).toHaveText('80')
 })
+
+for (const { title, status } of [
+  { title: 'fails to load', status: 500 },
+  { title: 'never finishes loading', status: undefined },
+]) {
+  test(`reads the next word when the first one ${title}`, async ({ page }) => {
+    await page.route(
+      (url) => url.searchParams.get('audio') === FIRST_WORD,
+      async (route) => {
+        if (status) await route.fulfill({ status })
+      },
+    )
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
+    await page.keyboard.press('Enter')
+    await expect(page.getByText('按任意键开始')).toBeHidden()
+    await typeWord(page, FIRST_WORD)
+    await expect.poll(() => readWord(page)).toBe(SECOND_WORD)
+    await expect.poll(() => playsOf(page, SECOND_WORD)).toBe(1)
+  })
+}

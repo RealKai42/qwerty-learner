@@ -2,7 +2,6 @@ import range from './range'
 import { CHAPTER_LENGTH } from '@/constants'
 import i18n from '@/i18n'
 import type { Dictionary, DictionaryChapter, DictionarySection } from '@/typings'
-import type { Howl } from 'howler'
 
 export * from './mixpanel'
 
@@ -79,12 +78,6 @@ export const IsDesktop = () => {
 export const IS_MAC_OS = navigator.userAgent.indexOf('Macintosh') !== -1
 
 export const CTRL = IS_MAC_OS ? 'Control' : 'Ctrl'
-
-export function addHowlListener(howl: Howl, ...args: Parameters<Howl['on']>) {
-  howl.on(...args)
-
-  return () => howl.off(...args)
-}
 
 export function classNames(...classNames: Array<string | void | null>) {
   const finallyClassNames: string[] = []
