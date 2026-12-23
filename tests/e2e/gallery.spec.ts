@@ -1,0 +1,144 @@
+import { type Page, expect, readWord, test } from './setup'
+
+type ChapterRecord = { dict: string; chapter: number; timeStamp: number }
+
+async function setStorage(page: Page, values: Record<string, unknown>) {
+  await page.addInitScript((entries) => {
+    Object.entries(entries).forEach(([key, value]) => localStorage.setItem(key, JSON.stringify(value)))
+  }, values)
+}
+
+/** Adds finished chapters as an earlier version left them. */
+async function addFinishedChapters(page: Page, records: ChapterRecord[]) {
+  await page.goto('/gallery')
+  await expect(page.getByRole('radio', { name: '中小学' })).toBeVisible()
+  await page.evaluate(
+    (records) =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction(['wordRecords', 'chapterRecords'], 'readwrite')
+          records.forEach((record) => {
+            transaction.objectStore('wordRecords').add({ ...record, word: 'a', timing: [], wrongCount: 0, mistakes: {} })
+            transaction.objectStore('chapterRecords').add({ ...record, correctWordIndexes: [], wordNumber: 20 })
+          })
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+    records,
+  )
+  await page.reload()
+}
+
+const chapters = (dict: string, count: number, timeStamp: number) =>
+  Array.from({ length: count }, (_, chapter) => ({ dict, chapter, timeStamp: timeStamp + chapter }))
+
+const recent = (page: Page) => page.getByRole('region', { name: '最近练习' })
+const dialog = (page: Page) => page.getByRole('dialog')
+
+test('a new user sees no recent practice, and starts a dictionary with one button', async ({ page }) => {
+  await page.goto('/gallery')
+  await expect(page.getByRole('button', { name: /^CET-4 大学/ })).toBeVisible()
+  await expect(recent(page)).toHaveCount(0)
+  await expect(page.getByText('正在练习')).toHaveCount(0)
+
+  await page.getByRole('radio', { name: '中小学' }).click()
+  await page.getByRole('button', { name: /^人教版 旧版 三上 · / }).click()
+  await expect(dialog(page)).toContainText('ruler、pencil、eraser')
+  await dialog(page).getByRole('button', { name: '开始练习' }).click()
+  await expect.poll(() => readWord(page)).toBe('ruler')
+})
+
+test('goes on with the latest dictionaries at once', async ({ page }) => {
+  await setStorage(page, {
+    currentDict: 'cet6',
+    currentChapter: 4,
+    dictPlaces: {
+      coder: { chapter: 2, progress: null, leftAt: 9000 },
+      // Only opened, never practiced.
+      gre: { chapter: 0, progress: null, leftAt: 9999 },
+    },
+  })
+  await addFinishedChapters(page, [
+    ...chapters('cet6', 4, 1000),
+    ...chapters('coder', 2, 2000),
+    ...chapters('ielts', 3, 3000),
+    ...chapters('toefl', 1, 1500),
+  ])
+  const names = recent(page).locator('button:first-child > span:first-child')
+  await expect(names).toHaveText(['CET-6', 'Coder Dict', 'IELTS'])
+  await expect(recent(page)).toContainText('第 5 章')
+
+  await recent(page).getByRole('button', { name: '继续 Coder Dict' }).click()
+  await expect(page.getByRole('button', { name: '第 3 章', exact: true })).toBeVisible()
+  await expect(page.getByText('Coder Dict')).toBeVisible()
+  // The place in the dictionary from before is kept.
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('dictPlaces') ?? '{}').cet6.chapter)).toBe(4)
+})
+
+test('leads from a finished textbook to the next volume', async ({ page }) => {
+  await setStorage(page, { currentDict: 'san1', currentChapter: 3 })
+  await addFinishedChapters(page, chapters('san1', 4, 1000))
+
+  await expect(page.getByRole('radio', { name: '小学', exact: true })).toBeChecked()
+  await expect(recent(page)).toContainText('练完了')
+  const volume = page.getByRole('button', { name: /^人教版 旧版 三上 · / })
+  await expect(volume).toHaveAccessibleName(/练完了/)
+
+  await volume.click()
+  await expect(dialog(page).getByRole('button', { name: '再练一遍' })).toBeVisible()
+  await dialog(page).getByRole('button', { name: '三下', exact: true }).click()
+  await expect(dialog(page).getByRole('heading', { name: '人教版 旧版 三下' })).toBeVisible()
+  await expect(dialog(page).getByRole('button', { name: '开始练习' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(dialog(page)).toBeHidden()
+  await expect(volume).toBeFocused()
+
+  await recent(page)
+    .getByRole('button', { name: /下一册 三下$/ })
+    .click()
+  await expect(page.getByText('三年级下')).toBeVisible()
+  await expect(page.getByRole('button', { name: '第 1 章', exact: true })).toBeVisible()
+})
+
+test('offers no next volume where the set has no order', async ({ page }) => {
+  await setStorage(page, { currentDict: 'jsArray', currentChapter: 1 })
+  await addFinishedChapters(page, chapters('jsArray', 2, 1000))
+  await expect(recent(page).getByRole('button', { name: 'JavaScript Array 再练一遍' })).toBeVisible()
+  await page.getByRole('button', { name: /^JavaScript Array · / }).click()
+  await expect(dialog(page).getByRole('button', { name: '再练一遍' })).toBeVisible()
+  await expect(dialog(page).getByRole('button', { name: /^下一/ })).toHaveCount(0)
+})
+
+test('a set takes one stop of the Tab key, and the arrow keys move in it', async ({ page }) => {
+  await page.goto('/gallery')
+  await page.getByRole('radio', { name: '日语', exact: true }).click()
+  const volume = (name: string) => page.getByRole('button', { name: new RegExp(`^${name} · `) })
+  await volume('五十音 平假名').focus()
+  await page.keyboard.press('ArrowRight')
+  await expect(volume('五十音 片假名')).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(dialog(page)).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(volume('五十音 片假名')).toBeFocused()
+})
+
+test('shows every dictionary in one of the categories', async ({ page }) => {
+  await page.goto('/gallery')
+  await page.getByRole('searchbox').waitFor()
+  const tabs = page.getByRole('radiogroup', { name: '在学什么' }).getByRole('radio')
+  await expect(tabs).toHaveCount(7)
+  let total = 0
+  for (const tab of await tabs.all()) {
+    await tab.click()
+    const shelves = await page.getByRole('radiogroup', { name: '分类' }).getByRole('radio').all()
+    for (const shelf of shelves.length > 0 ? shelves : [tab]) {
+      await shelf.click()
+      total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
+    }
+  }
+  expect(total).toBe(394)
+})

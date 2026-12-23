@@ -5,14 +5,20 @@ import { db } from '@/utils/db'
 import { useAtomValue } from 'jotai'
 import { useEffect, useState } from 'react'
 
-type RecordedPlace = { chapter: number; isFinished: boolean; time: number }
+export type RecordedPlace = { chapter: number; isFinished: boolean; time: number }
+
+type ResolvedPlace = {
+  place: DictPlace
+  /** The last chapter is finished, so there is nothing to go on with. */
+  isAtEnd: boolean
+}
 
 /**
  * Where the user goes on in a dictionary, or `undefined` when they have not practiced it.
- * `isLoading` is true until the practice records are read. They tell whether the chapter is finished, and know more
- * than the saved place after an import, and for a dictionary from before the places were saved.
+ * `isLoading` is true until the practice records are read.
  */
-export function useDictPlace({ id, chapterCount }: Dictionary): { place: DictPlace | undefined; isLoading: boolean } {
+export function useDictPlace(dictionary: Dictionary): { place?: DictPlace; isAtEnd: boolean; isPracticed: boolean; isLoading: boolean } {
+  const { id } = dictionary
   const current = useAtomValue(currentPlaceAtom)
   const saved = useAtomValue(savedPlaceAtom)(id)
   const [recorded, setRecorded] = useState<RecordedPlace | null>()
@@ -29,21 +35,34 @@ export function useDictPlace({ id, chapterCount }: Dictionary): { place: DictPla
     }
   }, [id])
 
-  const isCurrent = current?.dictId === id
-  if (isCurrent && current.progress) return { place: current, isLoading: false }
-  if (recorded === undefined) return { place: undefined, isLoading: true }
+  const currentPlace = current?.dictId === id ? current : undefined
+  if (currentPlace?.progress) return { place: currentPlace, isAtEnd: false, isPracticed: true, isLoading: false }
+  if (recorded === undefined) return { isAtEnd: false, isPracticed: false, isLoading: true }
 
-  const isRecordNewer = !isCurrent && recorded && (!saved || (saved.leftAt !== undefined && recorded.time > saved.leftAt))
-  const place = isCurrent ? current : isRecordNewer ? { chapter: recorded.chapter, progress: null } : saved
-  if (!place) return { place: undefined, isLoading: false }
+  const resolved = resolvePlace(dictionary, { current: currentPlace, saved, recorded })
+  return { place: resolved?.place, isAtEnd: !!resolved?.isAtEnd, isPracticed: !!(recorded || resolved?.place.progress), isLoading: false }
+}
+
+/**
+ * The records tell whether the chapter is finished, and know more than the saved place after an import, and for a
+ * dictionary from before the places were saved.
+ */
+export function resolvePlace(
+  { chapterCount }: Dictionary,
+  { current, saved, recorded }: { current?: DictPlace; saved?: DictPlace & { leftAt?: number }; recorded: RecordedPlace | null },
+): ResolvedPlace | undefined {
+  const isRecordNewer = !current && recorded && (!saved || (saved.leftAt !== undefined && recorded.time > saved.leftAt))
+  const place = current ?? (isRecordNewer ? { chapter: recorded.chapter, progress: null } : saved)
+  if (!place) return undefined
 
   const isFinished = !place.progress && !!recorded?.isFinished && recorded.chapter === place.chapter
   // The last chapter has no next one, and a dictionary can lose chapters in an update.
-  return { place: { ...place, chapter: Math.min(isFinished ? place.chapter + 1 : place.chapter, chapterCount - 1) }, isLoading: false }
+  const chapter = Math.min(isFinished ? place.chapter + 1 : place.chapter, chapterCount - 1)
+  return { place: { ...place, chapter }, isAtEnd: isFinished && place.chapter >= chapterCount - 1 }
 }
 
 /** The chapter of the latest practice, and whether that practice came to its end. */
-async function getRecordedPlace(dict: string): Promise<RecordedPlace | null> {
+export async function getRecordedPlace(dict: string): Promise<RecordedPlace | null> {
   // Records of one dictionary are in the order of their ids. A review and the word book have the chapter -1.
   const [word, finished] = await Promise.all([
     db.wordRecords

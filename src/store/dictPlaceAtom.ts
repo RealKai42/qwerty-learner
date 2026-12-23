@@ -70,6 +70,12 @@ function toPlace(dictId: string, chapter: number, progress: ChapterProgress | nu
   return { dictId, chapter, progress: progress?.dictId === dictId ? progress : null }
 }
 
+/** The dictionaries with a saved place. */
+export const savedPlaceIdsAtom = atom((get) => {
+  const progress = get(chapterProgressAtom)
+  return [...Object.keys(get(savedPlacesAtom)), ...(progress ? [progress.dictId] : [])]
+})
+
 /** The saved place in a dictionary that is not the current one. */
 export const savedPlaceAtom = atom((get) => {
   // Read outside of the function, so that the atom follows the places of other tabs.
