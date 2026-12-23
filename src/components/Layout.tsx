@@ -3,7 +3,7 @@ import type React from 'react'
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <main className="flex h-screen w-full flex-col items-center overflow-x-clip pb-2">
+    <main className="flex h-screen w-full flex-col items-center overflow-x-clip pb-1">
       {children}
       <Footer />
     </main>
