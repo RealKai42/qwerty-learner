@@ -1,12 +1,14 @@
 import { isTextSelectableAtom, phoneticConfigAtom } from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { useAtomValue } from 'jotai'
+import { useTranslation } from 'react-i18next'
 
 export type PhoneticProps = {
   word: WordWithIndex | Word
 }
 
 function Phonetic({ word }: PhoneticProps) {
+  const { t } = useTranslation()
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   // owe's American phonetic is the single letter "o". Empty values stay hidden.
@@ -14,13 +16,9 @@ function Phonetic({ word }: PhoneticProps) {
   const ukphone = word.ukphone?.trim()
 
   return (
-    <div
-      className={`space-x-5 text-center text-sm font-normal text-gray-600 transition-colors duration-300 dark:text-gray-400 ${
-        isTextSelectable && 'select-text'
-      }`}
-    >
-      {phoneticConfig.type === 'us' && usphone && <span>{`AmE: [${usphone}]`}</span>}
-      {phoneticConfig.type === 'uk' && ukphone && <span>{`BrE: [${ukphone}]`}</span>}
+    <div className={`text-center text-[15px] font-normal text-gray-500 dark:text-gray-400 ${isTextSelectable && 'select-text'}`}>
+      {phoneticConfig.type === 'us' && usphone && <span>{`${t('phonetic.us')} [${usphone}]`}</span>}
+      {phoneticConfig.type === 'uk' && ukphone && <span>{`${t('phonetic.uk')} [${ukphone}]`}</span>}
     </div>
   )
 }

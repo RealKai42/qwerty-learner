@@ -6,6 +6,8 @@ import { atomWithStorage } from 'jotai/utils'
 type TReviewInfoAtomData = {
   isReviewMode: boolean
   reviewRecord: ReviewRecord | undefined
+  /** Where the user was before the review, to go back there after it. */
+  returnTo?: { dictId: string; chapter: number }
 }
 
 export function reviewInfoAtom(initialValue: TReviewInfoAtomData) {

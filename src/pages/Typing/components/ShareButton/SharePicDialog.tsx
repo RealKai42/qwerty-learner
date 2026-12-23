@@ -9,14 +9,15 @@ import shareImage7 from '@/assets/sharePic/image-7.png'
 import shareImage8 from '@/assets/sharePic/image-8.png'
 import shareImage9 from '@/assets/sharePic/image-9.png'
 import keyboardSvg from '@/assets/sharePic/keyBackground.svg'
+import { ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
-import { getChapterName, recordShareAction } from '@/utils'
+import { formatDuration, getChapterName, recordShareAction } from '@/utils'
 import { Dialog, Transition } from '@headlessui/react'
 import { useAtomValue } from 'jotai'
 import { Fragment, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconXMark from '~icons/heroicons/x-mark-solid'
+import IconX from '~icons/tabler/x'
 
 const PIC_RATIO = 3
 const PIC_LIST = [shareImage1, shareImage2, shareImage3, shareImage4, shareImage5, shareImage6, shareImage7, shareImage8, shareImage9]
@@ -87,11 +88,11 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
             leaveFrom="opacity-100"
             leaveTo="opacity-0"
           >
-            <div className="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity" />
+            <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />
           </Transition.Child>
 
           <div className="fixed inset-0 z-10 overflow-y-auto">
-            <div className="flex min-h-full items-end justify-center p-4 text-center">
+            <div className="flex min-h-full items-center justify-center p-4 text-center">
               <Transition.Child
                 as={Fragment}
                 enter="ease-out duration-300"
@@ -101,10 +102,16 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
                 leaveFrom="opacity-100 translate-y-0 sm:scale-100"
                 leaveTo="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
               >
-                <Dialog.Panel className="relative transform overflow-hidden rounded-xl bg-white text-left shadow-xl transition-all  dark:bg-gray-700">
-                  <div className="flex flex-col items-center justify-center pb-10 pl-20 pr-14 pt-20">
-                    <button className="absolute right-7 top-5" type="button" onClick={handleClose} title={t('common.closeDialog')}>
-                      <IconXMark className="h-6 w-6 text-gray-400" />
+                <Dialog.Panel className="relative transform overflow-hidden rounded-xl bg-white text-left shadow-2xl dark:bg-gray-800">
+                  <div className="flex flex-col items-center justify-center px-10 pb-7 pt-12">
+                    <button
+                      className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+                      type="button"
+                      onClick={handleClose}
+                      aria-label={t('common.closeDialog')}
+                      title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
+                    >
+                      <IconX className="h-5 w-5" />
                     </button>
                     <div className="h-152 w-116">
                       {imageURL ? (
@@ -129,7 +136,8 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
                     </div>
                     <button
                       ref={dialogFocusRef}
-                      className="my-btn-primary mr-9 mt-10 h-10"
+                      className={`mt-5 ${PRIMARY_BUTTON}`}
+                      disabled={!imageURL}
                       type="button"
                       onClick={handleDownload}
                       title={t('share.save')}
@@ -154,7 +162,7 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
               <KeyboardPanel description={promote.word} />
               <div className="text-center text-xs text-gray-500">{promote.sentence}</div>
               <div className="mx-4 mt-6 flex rounded-xl bg-white px-4 py-3 opacity-50 shadow-xl">
-                <DataBox data={state.timerData.time + ''} description={t('share.time')} />
+                <DataBox data={formatDuration(state.timerData.time)} description={t('result.time')} />
                 <DataBox data={state.timerData.accuracy + '%'} description={t('result.accuracy')} />
                 <DataBox data={state.timerData.wpm + ''} description="WPM" />
               </div>

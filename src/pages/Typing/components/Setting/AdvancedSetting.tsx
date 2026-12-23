@@ -1,21 +1,20 @@
 import SettingScroll from './SettingScroll'
-import styles from './index.module.css'
+import { SettingGroup, SettingSlider, SettingSwitch } from '@/components/ui/setting-row'
 import {
   currentDictInfoAtom,
   errorHandleConfigAtom,
+  hotkeyConfigAtom,
   isIgnoreCaseAtom,
   isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
   isShowPrevAndNextWordAtom,
   isTextSelectableAtom,
-  pronunciationIsOpenAtom,
+  pronunciationConfigAtom,
   randomConfigAtom,
   wordCompletionPauseConfigAtom,
 } from '@/store'
-import { Switch } from '@headlessui/react'
-import * as Slider from '@radix-ui/react-slider'
+import { formatHotkey } from '@/utils/hotkeys'
 import { useAtom, useAtomValue } from 'jotai'
-import { useCallback } from 'react'
 import { useTranslation } from 'react-i18next'
 
 export default function AdvancedSetting() {
@@ -28,208 +27,83 @@ export default function AdvancedSetting() {
   const [isKunreiShikiEnabled, setIsKunreiShikiEnabled] = useAtom(isKunreiShikiEnabledAtom)
   const [errorHandleConfig, setErrorHandleConfig] = useAtom(errorHandleConfigAtom)
   const [completionPauseConfig, setCompletionPauseConfig] = useAtom(wordCompletionPauseConfigAtom)
-  const isPronunciationOpen = useAtomValue(pronunciationIsOpenAtom)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
-
-  const onToggleRandom = useCallback(
-    (checked: boolean) => {
-      setRandomConfig((prev) => ({
-        ...prev,
-        isOpen: checked,
-      }))
-    },
-    [setRandomConfig],
-  )
-
-  const onToggleLastAndNextWord = useCallback(
-    (checked: boolean) => {
-      setIsShowPrevAndNextWord(checked)
-    },
-    [setIsShowPrevAndNextWord],
-  )
-
-  const onToggleIgnoreCase = useCallback(
-    (checked: boolean) => {
-      setIsIgnoreCase(checked)
-    },
-    [setIsIgnoreCase],
-  )
-
-  const onToggleTextSelectable = useCallback(
-    (checked: boolean) => {
-      setIsTextSelectable(checked)
-    },
-    [setIsTextSelectable],
-  )
-  const onToggleShowAnswerOnHover = useCallback(
-    (checked: boolean) => {
-      setIsShowAnswerOnHover(checked)
-    },
-    [setIsShowAnswerOnHover],
-  )
+  const isPronunciationOpen = useAtomValue(pronunciationConfigAtom).isOpen
+  const peekHotkey = useAtomValue(hotkeyConfigAtom).peek
 
   return (
     <SettingScroll>
-      <div className={styles.tabContent}>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>{t('settings.advanced.random')}</span>
-          <span className={styles.sectionDescription}>{t('settings.advanced.randomDescription')}</span>
-          <div className={styles.switchBlock}>
-            <Switch checked={randomConfig.isOpen} onChange={onToggleRandom} className="switch-root">
-              <span aria-hidden="true" className="switch-thumb" />
-            </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">
-              {t(randomConfig.isOpen ? 'status.random.on' : 'status.random.off')}
-            </span>
-          </div>
-          {currentLanguage === 'romaji' && (
-            <div className={styles.section}>
-              <span className={styles.sectionLabel}>{t('settings.advanced.romaji')}</span>
-              <span className={styles.sectionDescription}>{t('settings.advanced.romajiDescription')}</span>
-              <div className={styles.switchBlock}>
-                <Switch
-                  checked={isKunreiShikiEnabled}
-                  onChange={setIsKunreiShikiEnabled}
-                  aria-label={t('settings.advanced.useKunrei')}
-                  className="switch-root"
-                >
-                  <span aria-hidden="true" className="switch-thumb" />
-                </Switch>
-                <span className="text-right text-xs font-normal leading-tight text-gray-600">
-                  {t(isKunreiShikiEnabled ? 'settings.advanced.kunrei' : 'settings.advanced.hepburn')}
-                </span>
-              </div>
-            </div>
-          )}
-        </div>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>{t('settings.advanced.neighbors')}</span>
-          <span className={styles.sectionDescription}>{t('settings.advanced.neighborsDescription')}</span>
-          <div className={styles.switchBlock}>
-            <Switch checked={isShowPrevAndNextWord} onChange={onToggleLastAndNextWord} className="switch-root">
-              <span aria-hidden="true" className="switch-thumb" />
-            </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">
-              {t(isShowPrevAndNextWord ? 'status.showWords.on' : 'status.showWords.off')}
-            </span>
-          </div>
-        </div>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>{t('settings.advanced.keepInput')}</span>
-          <span className={styles.sectionDescription}>{t('settings.advanced.keepInputDescription')}</span>
-          <div className={styles.switchBlock}>
-            <Switch
-              checked={errorHandleConfig.type === 'continue'}
-              onChange={(checked: boolean) => setErrorHandleConfig((old) => ({ ...old, type: checked ? 'continue' : 'clear' }))}
-              aria-label={t('settings.advanced.keepInput')}
-              className="switch-root"
-            >
-              <span aria-hidden="true" className="switch-thumb" />
-            </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">
-              {t(errorHandleConfig.type === 'continue' ? 'status.keepInput.on' : 'status.keepInput.off')}
-            </span>
-          </div>
-        </div>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>{t('settings.advanced.pause')}</span>
-          <span className={styles.sectionDescription}>{t('settings.advanced.pauseDescription')}</span>
-          <div className={styles.switchBlock}>
-            <Switch
-              checked={completionPauseConfig.isOpen}
-              onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpen: checked }))}
-              aria-label={t('settings.advanced.pause')}
-              className="switch-root"
-            >
-              <span aria-hidden="true" className="switch-thumb" />
-            </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">
-              {t(completionPauseConfig.isOpen ? 'status.pause.on' : 'status.pause.off')}
-            </span>
-          </div>
-          {completionPauseConfig.isOpen && (
-            <>
-              <div className={styles.block}>
-                <span className={styles.blockLabel}>{t('settings.advanced.pauseDuration')}</span>
-                <div className="flex h-5 w-full items-center justify-between">
-                  <Slider.Root
-                    value={[completionPauseConfig.duration]}
-                    min={500}
-                    max={5000}
-                    step={500}
-                    className="slider"
-                    onValueChange={([duration]) => setCompletionPauseConfig((old) => ({ ...old, duration }))}
-                  >
-                    <Slider.Track>
-                      <Slider.Range />
-                    </Slider.Track>
-                    <Slider.Thumb aria-label={t('settings.advanced.pauseDuration')} />
-                  </Slider.Root>
-                  <span className="ml-4 w-10 text-xs font-normal text-gray-600 dark:text-gray-400">
-                    {t('settings.advanced.seconds', { seconds: completionPauseConfig.duration / 1000 })}
-                  </span>
-                </div>
-              </div>
-              <div className={styles.block}>
-                <span className={styles.blockLabel}>{t('settings.advanced.pauseRead')}</span>
-                {!isPronunciationOpen && (
-                  <span className="text-xs text-gray-600 dark:text-gray-400">{t('settings.advanced.pauseReadDisabled')}</span>
-                )}
-              </div>
-              <div className={styles.switchBlock}>
-                <Switch
-                  checked={completionPauseConfig.isOpenPronunciation}
-                  disabled={!isPronunciationOpen}
-                  onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpenPronunciation: checked }))}
-                  aria-label={t('settings.advanced.pauseRead')}
-                  className="switch-root"
-                >
-                  <span aria-hidden="true" className="switch-thumb" />
-                </Switch>
-                <span className="text-right text-xs font-normal leading-tight text-gray-600">
-                  {t(completionPauseConfig.isOpenPronunciation ? 'status.readAgain.on' : 'status.readAgain.off')}
-                </span>
-              </div>
-            </>
-          )}
-        </div>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>{t('settings.advanced.ignoreCase')}</span>
-          <span className={styles.sectionDescription}>{t('settings.advanced.ignoreCaseDescription')}</span>
-          <div className={styles.switchBlock}>
-            <Switch checked={isIgnoreCase} onChange={onToggleIgnoreCase} className="switch-root">
-              <span aria-hidden="true" className="switch-thumb" />
-            </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">
-              {t(isIgnoreCase ? 'status.ignoreCase.on' : 'status.ignoreCase.off')}
-            </span>
-          </div>
-        </div>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>{t('settings.advanced.selectText')}</span>
-          <span className={styles.sectionDescription}>{t('settings.advanced.selectTextDescription')} </span>
-          <div className={styles.switchBlock}>
-            <Switch checked={isTextSelectable} onChange={onToggleTextSelectable} className="switch-root">
-              <span aria-hidden="true" className="switch-thumb" />
-            </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">
-              {t(isTextSelectable ? 'status.selectText.on' : 'status.selectText.off')}
-            </span>
-          </div>
-        </div>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>{t('settings.advanced.showHint')}</span>
-          <span className={styles.sectionDescription}>{t('settings.advanced.showHintDescription')} </span>
-          <div className={styles.switchBlock}>
-            <Switch checked={isShowAnswerOnHover} onChange={onToggleShowAnswerOnHover} className="switch-root">
-              <span aria-hidden="true" className="switch-thumb" />
-            </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">
-              {t(isShowAnswerOnHover ? 'status.showHint.on' : 'status.showHint.off')}
-            </span>
-          </div>
-        </div>
-      </div>
+      <SettingGroup title={t('settings.advanced.input')}>
+        <SettingSwitch
+          label={t('settings.advanced.ignoreCase')}
+          description={t('settings.advanced.ignoreCaseDescription')}
+          checked={isIgnoreCase}
+          onChange={setIsIgnoreCase}
+        />
+        <SettingSwitch
+          label={t('settings.advanced.keepInput')}
+          description={t('settings.advanced.keepInputDescription')}
+          checked={errorHandleConfig.type === 'continue'}
+          onChange={(checked) => setErrorHandleConfig((old) => ({ ...old, type: checked ? 'continue' : 'clear' }))}
+        />
+        <SettingSwitch
+          label={t('settings.advanced.pause')}
+          description={t('settings.advanced.pauseDescription')}
+          checked={completionPauseConfig.isOpen}
+          onChange={(isOpen) => setCompletionPauseConfig((old) => ({ ...old, isOpen }))}
+        />
+        {completionPauseConfig.isOpen && (
+          <>
+            <SettingSlider
+              label={t('settings.advanced.pauseDuration')}
+              value={completionPauseConfig.duration}
+              min={500}
+              max={5000}
+              step={500}
+              format={(duration) => t('settings.advanced.seconds', { seconds: duration / 1000 })}
+              onChange={(duration) => setCompletionPauseConfig((old) => ({ ...old, duration }))}
+            />
+            <SettingSwitch
+              label={t('settings.advanced.pauseRead')}
+              description={isPronunciationOpen ? undefined : t('settings.advanced.pauseReadDisabled')}
+              checked={completionPauseConfig.isOpenPronunciation}
+              onChange={(isOpenPronunciation) => setCompletionPauseConfig((old) => ({ ...old, isOpenPronunciation }))}
+            />
+          </>
+        )}
+      </SettingGroup>
+
+      <SettingGroup title={t('settings.advanced.display')}>
+        <SettingSwitch label={t('settings.advanced.neighbors')} checked={isShowPrevAndNextWord} onChange={setIsShowPrevAndNextWord} />
+        <SettingSwitch
+          label={t('settings.advanced.showHint')}
+          description={
+            peekHotkey
+              ? t('settings.advanced.showHintDescriptionWithHotkey', { key: formatHotkey(peekHotkey) })
+              : t('settings.advanced.showHintDescription')
+          }
+          checked={isShowAnswerOnHover}
+          onChange={setIsShowAnswerOnHover}
+        />
+        <SettingSwitch label={t('settings.advanced.selectText')} checked={isTextSelectable} onChange={setIsTextSelectable} />
+        {currentLanguage === 'romaji' && (
+          <SettingSwitch
+            label={t('settings.advanced.useKunrei')}
+            description={t('settings.advanced.romajiDescription')}
+            checked={isKunreiShikiEnabled}
+            onChange={setIsKunreiShikiEnabled}
+          />
+        )}
+      </SettingGroup>
+
+      <SettingGroup title={t('settings.advanced.chapter')}>
+        <SettingSwitch
+          label={t('settings.advanced.random')}
+          description={t('settings.advanced.randomDescription')}
+          checked={randomConfig.isOpen}
+          onChange={(isOpen) => setRandomConfig((old) => ({ ...old, isOpen }))}
+        />
+      </SettingGroup>
     </SettingScroll>
   )
 }

@@ -1,7 +1,8 @@
+import { ICON_BUTTON } from '@/components/ui/styles'
 import type { FC } from 'react'
-import { useCallback } from 'react'
-import NextIcon from '~icons/ooui/next-ltr'
-import PrevIcon from '~icons/ooui/next-rtl'
+import { useTranslation } from 'react-i18next'
+import IconPrev from '~icons/tabler/chevron-left'
+import IconNext from '~icons/tabler/chevron-right'
 
 type IPaginationProps = {
   className?: string
@@ -12,31 +13,33 @@ type IPaginationProps = {
 
 export const ITEM_PER_PAGE = 20
 
-const Pagination: FC<IPaginationProps> = ({ className, page, setPage, totalPages }) => {
-  const nextPage = useCallback(() => {
-    setPage(page + 1)
-  }, [page, setPage])
-
-  const prevPage = useCallback(() => {
-    setPage(page - 1)
-  }, [page, setPage])
-
+const Pagination: FC<IPaginationProps> = ({ className = '', page, setPage, totalPages }) => {
+  const { t } = useTranslation()
   return (
-    <div className={`flex items-center gap-2 ${className}`}>
+    <nav
+      aria-label={t('wordBook.pagination')}
+      className={`flex items-center justify-center gap-2 text-sm tabular-nums text-gray-600 dark:text-gray-300 ${className}`}
+    >
       <button
-        className="cursor-pointer rounded-full bg-white p-2 text-indigo-500 shadow-md dark:bg-gray-800 dark:text-indigo-300"
-        onClick={prevPage}
+        type="button"
+        aria-label={t('wordBook.previousPage')}
+        className={ICON_BUTTON}
+        disabled={page <= 1}
+        onClick={() => setPage(page - 1)}
       >
-        <PrevIcon />
+        <IconPrev />
       </button>
-      <span className="text-black dark:text-white">{`${page} / ${totalPages}`}</span>
+      <span>{`${page} / ${totalPages}`}</span>
       <button
-        className="cursor-pointer rounded-full bg-white p-2 text-indigo-500 shadow-md dark:bg-gray-800 dark:text-indigo-300"
-        onClick={nextPage}
+        type="button"
+        aria-label={t('wordBook.nextPage')}
+        className={ICON_BUTTON}
+        disabled={page >= totalPages}
+        onClick={() => setPage(page + 1)}
       >
-        <NextIcon />
+        <IconNext />
       </button>
-    </div>
+    </nav>
   )
 }
 

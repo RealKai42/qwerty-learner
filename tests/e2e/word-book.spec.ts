@@ -10,7 +10,7 @@ async function startTyping(page: Page) {
 
 async function typeWord(page: Page) {
   const word = await readWord(page)
-  await page.keyboard.type(word, { delay: 20 })
+  await page.keyboard.type(word, { delay: 60 })
   return word
 }
 
@@ -82,8 +82,8 @@ test('practices only the saved words and returns to the dictionary', async ({ pa
   await typeWord(page)
   await expect.poll(() => readWord(page)).toBe('cancel')
   await typeWord(page)
-  await expect(page.getByRole('button', { name: '重复本章节' })).toBeVisible()
-  await expect(page.getByRole('button', { name: '下一章节' })).toBeHidden()
+  await expect(page.getByRole('button', { name: '重复本章' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '下一章' })).toBeHidden()
 
   // The mistake belongs to CET-4, where the word came from.
   const dicts = await page.evaluate(
@@ -137,10 +137,12 @@ test('keeps the words when an older backup is imported', async ({ page }) => {
   })
 
   await page.getByRole('button', { name: '打开设置对话框' }).click()
-  await page.getByRole('tab', { name: '数据设置' }).click()
+  await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
   await page.getByRole('button', { name: '导入数据' }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: Buffer.from(backup) })
+  await expect(page.getByText('备份里没有生词本')).toBeVisible()
+  await page.getByRole('button', { name: '导入并覆盖' }).click()
   await expect
     .poll(() =>
       page.evaluate(
@@ -163,7 +165,7 @@ test('keeps the words when an older backup is imported', async ({ page }) => {
 test('restores the words from a backup', async ({ page }) => {
   await saveTwoWords(page)
   await page.getByRole('button', { name: '打开设置对话框' }).click()
-  await page.getByRole('tab', { name: '数据设置' }).click()
+  await page.getByRole('tab', { name: '数据' }).click()
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: '导出数据' }).click()
   const backup = await (await download).path()
@@ -175,14 +177,46 @@ test('restores the words from a backup', async ({ page }) => {
 
   await page.goto('/')
   await page.getByRole('button', { name: '打开设置对话框' }).click()
-  await page.getByRole('tab', { name: '数据设置' }).click()
+  await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
   await page.getByRole('button', { name: '导入数据' }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: readFileSync(backup) })
-  await page.waitForTimeout(1000)
+  await expect(page.getByText('现在 1 词，备份里 2 词')).toBeVisible()
+  await page.getByRole('button', { name: '导入并覆盖' }).click()
+  await expect(page.getByText('导入完成')).toBeVisible()
 
   await page.goto('/word-book')
   await expect(rows).toHaveCount(2)
+})
+
+test('a wrong file or a cancelled import changes nothing', async ({ page }) => {
+  await saveTwoWords(page)
+  await page.getByRole('button', { name: '打开设置对话框' }).click()
+  await page.getByRole('tab', { name: '数据' }).click()
+  const download = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出数据' }).click()
+  const backup = readFileSync(await (await download).path())
+  const chooseFile = async (buffer: Buffer) => {
+    const chooser = page.waitForEvent('filechooser')
+    await page.getByRole('button', { name: '导入数据' }).click()
+    await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer })
+  }
+
+  await chooseFile(Buffer.from('not a backup'))
+  await expect(page.getByRole('alert')).toContainText('无法读取「backup.gz」')
+
+  // Only the first half of the file was downloaded.
+  await chooseFile(backup.subarray(0, backup.length / 2))
+  await expect(page.getByRole('alert')).toBeVisible()
+  await expect(page.getByRole('button', { name: '导入并覆盖' })).toBeHidden()
+
+  await chooseFile(backup)
+  await expect(page.getByRole('alert')).toBeHidden()
+  await page.getByRole('button', { name: '取消', exact: true }).click()
+  await expect(page.getByRole('button', { name: '导入并覆盖' })).toBeHidden()
+
+  await page.goto('/word-book')
+  await expect(page.getByRole('listitem')).toHaveCount(2)
 })
 
 test('still practices when the browser blocks storage', async ({ page }) => {

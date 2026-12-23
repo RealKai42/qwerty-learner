@@ -1,8 +1,6 @@
 import DictDetail from './DictDetail'
 import { useDictStats } from './hooks/useDictStats'
-import bookCover from '@/assets/book-cover.png'
 import { Dialog, DialogContent, DialogTrigger } from '@/components/ui/dialog'
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
 import useIntersectionObserver from '@/hooks/useIntersectionObserver'
 import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
 import { currentDictIdAtom } from '@/store'
@@ -36,59 +34,44 @@ export default function DictionaryComponent({ dictionary }: Props) {
       <DialogTrigger asChild>
         <div
           ref={divRef}
-          className={`group flex  h-36 w-80 cursor-pointer items-center justify-center overflow-hidden rounded-lg p-4 text-left shadow-lg focus:outline-none ${
-            isSelected ? 'bg-indigo-400' : 'bg-zinc-50 hover:bg-white dark:bg-gray-800 dark:hover:bg-gray-700'
+          className={`flex h-[6.75rem] cursor-pointer flex-col rounded-lg border px-4 py-3 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+            isSelected
+              ? 'border-indigo-300 bg-indigo-50 dark:border-indigo-500/60 dark:bg-indigo-500/20'
+              : 'border-gray-200 hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-800'
           }`}
           role="button"
-          // onClick={onClick}
+          tabIndex={0}
+          aria-current={isSelected}
+          onKeyDown={(e) => {
+            if (e.key !== 'Enter' && e.key !== ' ') return
+            e.preventDefault()
+            e.currentTarget.click()
+          }}
         >
-          <div className="relative ml-1 mt-2 flex h-full w-full flex-col items-start justify-start">
-            <h1
-              className={`mb-1.5 text-xl font-normal  ${
-                isSelected ? 'text-white' : 'text-gray-800 group-hover:text-indigo-400 dark:text-gray-200'
-              }`}
-            >
-              {getDictionaryName(dictionary)}
-            </h1>
-            <TooltipProvider>
-              <Tooltip delayDuration={400}>
-                <TooltipTrigger asChild>
-                  <p
-                    className={`mb-1 max-w-full truncate ${
-                      isSelected ? 'text-white' : 'textdelayDuration-gray-600 dark:text-gray-200'
-                    } whitespace-nowrap`}
-                  >
-                    {getDictionaryDescription(dictionary)}
-                  </p>
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p>{getDictionaryDescription(dictionary)}</p>
-                </TooltipContent>
-              </Tooltip>
-            </TooltipProvider>
-
-            <p className={`mb-0.5 font-bold  ${isSelected ? 'text-white' : 'text-gray-600 dark:text-gray-200'}`}>
-              {t('common.wordCount', { total: dictionary.length })}
-            </p>
-            <div className=" flex w-full items-center pt-2">
-              {progress > 0 && (
-                <Progress.Root
-                  value={progress}
-                  max={100}
-                  className={`mr-4 h-2 w-full rounded-full border  bg-white ${isSelected ? 'border-indigo-600' : 'border-indigo-400'}`}
-                >
-                  <Progress.Indicator
-                    className={`h-full rounded-full pl-0 ${isSelected ? 'bg-indigo-600' : 'bg-indigo-400'}`}
-                    style={{ width: `calc(${progress}% )` }}
-                  />
+          <p className="w-full truncate text-[15px] font-medium text-gray-900 dark:text-gray-100" title={getDictionaryName(dictionary)}>
+            {getDictionaryName(dictionary)}
+          </p>
+          <p className="mt-0.5 w-full truncate text-[13px] text-gray-500 dark:text-gray-400" title={getDictionaryDescription(dictionary)}>
+            {getDictionaryDescription(dictionary)}
+          </p>
+          <div className="mt-auto flex items-center gap-3 text-[13px] tabular-nums text-gray-500 dark:text-gray-400">
+            <span>{t('common.wordCount', { total: dictionary.length })}</span>
+            {isSelected && <span className="text-indigo-700 dark:text-indigo-200">{t('gallery.current')}</span>}
+            {progress > 0 && (
+              <span
+                className="ml-auto flex items-center gap-2"
+                title={t('gallery.progress', { done: dictStats?.exercisedChapterCount, total: chapterCount })}
+              >
+                <Progress.Root value={progress} max={100} className="h-1 w-16 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+                  <Progress.Indicator className="h-full rounded-full bg-indigo-600 dark:bg-indigo-400" style={{ width: `${progress}%` }} />
                 </Progress.Root>
-              )}
-              <img src={bookCover} className={`absolute right-3 top-3 w-16 ${isSelected ? 'opacity-50' : 'opacity-20'}`} />
-            </div>
+                {progress}%
+              </span>
+            )}
           </div>
         </div>
       </DialogTrigger>
-      <DialogContent className="w-[60rem] max-w-none !rounded-[20px]">
+      <DialogContent className="w-[56rem] max-w-[calc(100vw-2rem)] !rounded-xl p-7">
         <DictDetail dictionary={dictionary} />
       </DialogContent>
     </Dialog>

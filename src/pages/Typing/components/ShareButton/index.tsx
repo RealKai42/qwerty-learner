@@ -1,8 +1,8 @@
 import SharePicDialog from './SharePicDialog'
+import { GHOST_BUTTON } from '@/components/ui/styles'
 import { recordShareAction } from '@/utils'
 import { useCallback, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconShare2 from '~icons/tabler/share-2'
 
 export default function ShareButton() {
   const { t } = useTranslation()
@@ -25,13 +25,8 @@ export default function ShareButton() {
     <>
       {isShowSharePanel && <SharePicDialog showState={isShowSharePanel} setShowState={setIsShowSharePanel} randomChoose={randomChoose} />}
 
-      <button
-        type="button"
-        className="cursor-pointer text-xl text-gray-500 hover:text-indigo-400"
-        onClick={onClickShare}
-        title={t('share.button')}
-      >
-        <IconShare2 />
+      <button type="button" className={GHOST_BUTTON} onClick={onClickShare} title={t('share.button')}>
+        {t('share.short')}
       </button>
     </>
   )

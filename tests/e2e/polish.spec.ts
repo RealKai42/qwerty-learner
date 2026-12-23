@@ -1,0 +1,142 @@
+import { type Page, expect, readWord, test } from './setup'
+
+async function setStorage(page: Page, values: Record<string, unknown>) {
+  await page.addInitScript((entries) => {
+    Object.entries(entries).forEach(([key, value]) => localStorage.setItem(key, JSON.stringify(value)))
+  }, values)
+}
+
+const type = (page: Page, text: string) => page.keyboard.type(text, { delay: 60 })
+
+async function makeMistakes(page: Page, counts: number[]) {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  for (const count of counts) {
+    const word = await readWord(page)
+    for (let i = 0; i < count; i += 1) {
+      await type(page, 'z')
+      await page.waitForTimeout(400)
+    }
+    await type(page, word)
+    await expect.poll(() => readWord(page)).not.toBe(word)
+  }
+}
+
+test('a long sentence stays inside the window', async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 720 })
+  await setStorage(page, { currentDict: 'IELTS-oral-900' })
+  await page.goto('/')
+  const letters = page.locator('[lang] span.font-mono')
+  await expect(letters.first()).toBeVisible()
+  const edges = await letters.evaluateAll((spans) => {
+    const boxes = spans.map((span) => span.getBoundingClientRect())
+    return { left: Math.min(...boxes.map((box) => box.left)), right: Math.max(...boxes.map((box) => box.right)) }
+  })
+  expect(edges.left).toBeGreaterThanOrEqual(0)
+  expect(edges.right).toBeLessThanOrEqual(1024)
+})
+
+test('a failed dictionary can be loaded again', async ({ page }) => {
+  await setStorage(page, { currentChapter: 1 })
+  let isOffline = true
+  await page.route('**/dicts/**', (route) => (isOffline ? route.abort() : route.continue()))
+  await page.goto('/')
+  await expect(page.getByText('词典加载失败')).toBeVisible()
+  isOffline = false
+  await page.getByRole('button', { name: '重试' }).click()
+  await expect.poll(() => readWord(page)).not.toBe('')
+})
+
+test('the dictionary list works with the keyboard, and Escape closes one layer at a time', async ({ page }) => {
+  await page.goto('/gallery')
+  const card = page.getByRole('button', { name: /^CET-6 大学/ })
+  await card.focus()
+  await page.keyboard.press('Enter')
+  // The dialog takes the keyboard once the focus is inside.
+  await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+  await expect(page).toHaveURL(/gallery/)
+  await page.keyboard.press('Escape')
+  await expect(page).not.toHaveURL(/gallery/)
+})
+
+test.describe('error book', () => {
+  test('puts the most mistaken word first, and can undo a deletion', async ({ page }) => {
+    await makeMistakes(page, [1, 2])
+    await page.goto('/error-book')
+    const rows = page.locator('li')
+    await expect(rows).toHaveCount(2)
+    await expect(rows.first()).toContainText('explosive')
+
+    await rows.first().getByRole('button', { name: /^删除/ }).click()
+    await expect(rows).toHaveCount(1)
+    await page.getByRole('button', { name: '撤销' }).click()
+    await expect(rows).toHaveCount(2)
+    await page.reload()
+    await expect(rows).toHaveCount(2)
+  })
+
+  test('explains the empty list, and Escape goes back', async ({ page }) => {
+    await page.goto('/error-book')
+    await expect(page.getByText('还没有错词')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page).not.toHaveURL(/error-book/)
+  })
+})
+
+test('a review of mistakes goes back to the chapter from before it', async ({ page }) => {
+  await makeMistakes(page, [1])
+  // The mistake is saved in the background.
+  await page.waitForTimeout(300)
+  await setStorage(page, { currentChapter: 4 })
+  await page.goto('/gallery')
+  await page
+    .getByRole('button', { name: /^CET-4 大学/ })
+    .first()
+    .click()
+  await page.getByRole('radio', { name: '错题复习' }).click()
+  await page.getByRole('button', { name: '开始复习' }).click()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await type(page, 'cancel')
+  await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('button', { name: '练习其他章节' })).toBeHidden()
+  expect(await page.evaluate(() => localStorage.getItem('currentChapter'))).toBe('4')
+})
+
+test('an open sound panel pauses the practice and keeps its keys', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible()
+  await page.getByRole('button', { name: '发音及音标切换', exact: true }).click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeHidden()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+})
+
+test('a restarted chapter can be taken back', async ({ page }) => {
+  await makeMistakes(page, [0, 0])
+  const word = await readWord(page)
+  await page.getByRole('button', { name: '暂停', exact: true }).hover()
+  await page.getByRole('button', { name: '重新开始' }).click()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect.poll(() => readWord(page)).toBe(word)
+})
+
+test('says when a word cannot be read aloud', async ({ page }) => {
+  await page.route('**/dict.youdao.com/**', (route) => route.abort())
+  await page.goto('/')
+  const button = page.getByRole('button', { name: '播放发音' })
+  await expect(button).toHaveAttribute('aria-description', '发音加载失败，请检查网络')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await button.hover()
+  await expect(page.getByText('发音加载失败，请检查网络').first()).toBeVisible()
+})

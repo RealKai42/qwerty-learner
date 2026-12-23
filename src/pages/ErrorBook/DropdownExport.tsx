@@ -1,4 +1,5 @@
 import type { groupedWordRecords } from './type'
+import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word } from '@/typings'
@@ -113,31 +114,21 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
   }
 
   return (
-    <div className="z-10">
-      <DropdownMenu.Root>
-        <DropdownMenu.Trigger asChild>
-          <button className="my-btn-primary h-8 shadow transition hover:bg-indigo-600 disabled:opacity-50" disabled={isExporting}>
-            {isExporting ? t('errorBook.exporting') : t('errorBook.export')}
-          </button>
-        </DropdownMenu.Trigger>
-        <DropdownMenu.Content className="mt-1 rounded bg-indigo-500 text-white shadow-lg">
-          <DropdownMenu.Item
-            className="cursor-pointer rounded px-4 py-2 hover:bg-indigo-400 focus:bg-indigo-600 focus:outline-none"
-            onClick={() => handleExport('xlsx')}
-            disabled={isExporting}
-          >
-            .xlsx
+    <DropdownMenu.Root>
+      <DropdownMenu.Trigger className={GHOST_BUTTON} disabled={isExporting}>
+        {t(isExporting ? 'errorBook.exporting' : 'errorBook.export')}
+      </DropdownMenu.Trigger>
+      <DropdownMenu.Portal>
+        <DropdownMenu.Content align="end" sideOffset={6} className={`${PANEL} z-40 w-40 p-1.5`}>
+          <DropdownMenu.Item className={MENU_ITEM} onSelect={() => handleExport('xlsx')}>
+            {t('wordBook.format.xlsx')}
           </DropdownMenu.Item>
-          <DropdownMenu.Item
-            className="cursor-pointer rounded px-4 py-2 hover:bg-indigo-600 focus:bg-indigo-600 focus:outline-none"
-            onClick={() => handleExport('csv')}
-            disabled={isExporting}
-          >
-            .csv
+          <DropdownMenu.Item className={MENU_ITEM} onSelect={() => handleExport('csv')}>
+            {t('wordBook.format.csv')}
           </DropdownMenu.Item>
         </DropdownMenu.Content>
-      </DropdownMenu.Root>
-    </div>
+      </DropdownMenu.Portal>
+    </DropdownMenu.Root>
   )
 }
 

@@ -1,8 +1,9 @@
+import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { recordErrorBookAction } from '@/utils'
 import { useCallback } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import IconBook from '~icons/bxs/book'
+import IconNotebook from '~icons/tabler/notebook'
 
 const ErrorBookButton = () => {
   const { t } = useTranslation()
@@ -14,13 +15,8 @@ const ErrorBookButton = () => {
   }, [navigate])
 
   return (
-    <button
-      type="button"
-      onClick={toErrorBook}
-      className={`flex items-center justify-center rounded p-[2px] text-lg text-indigo-500 outline-none transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white`}
-      title={t('header.openErrorBook')}
-    >
-      <IconBook className="icon" />
+    <button type="button" onClick={toErrorBook} className={`${TOOL_BUTTON} ${TOOL_OFF}`} aria-label={t('header.openErrorBook')}>
+      <IconNotebook className={TOOL_ICON} />
     </button>
   )
 }

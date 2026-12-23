@@ -51,6 +51,7 @@ export enum TypingStateActionType {
   SKIP_WORD = 'SKIP_WORD',
   STEP_WORD = 'STEP_WORD',
   REPEAT_CHAPTER = 'REPEAT_CHAPTER',
+  RESTORE_CHAPTER = 'RESTORE_CHAPTER',
   NEXT_CHAPTER = 'NEXT_CHAPTER',
   TOGGLE_WORD_VISIBLE = 'TOGGLE_WORD_VISIBLE',
   TOGGLE_TRANS_VISIBLE = 'TOGGLE_TRANS_VISIBLE',
@@ -84,6 +85,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SKIP_WORD }
   | { type: TypingStateActionType.STEP_WORD; direction: 'prev' | 'next' }
   | { type: TypingStateActionType.REPEAT_CHAPTER; shouldShuffle: boolean }
+  | { type: TypingStateActionType.RESTORE_CHAPTER; state: TypingState }
   | { type: TypingStateActionType.NEXT_CHAPTER }
   | { type: TypingStateActionType.TOGGLE_TRANS_VISIBLE }
   | { type: TypingStateActionType.TICK_TIMER; addTime?: number }
@@ -208,6 +210,8 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       newState.isTransVisible = state.isTransVisible
       return newState
     }
+    case TypingStateActionType.RESTORE_CHAPTER:
+      return { ...action.state, isTyping: false }
     case TypingStateActionType.NEXT_CHAPTER: {
       const newState = structuredClone(initialState)
       newState.chapterData.userInputLogs = state.chapterData.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))

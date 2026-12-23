@@ -144,5 +144,8 @@ export function useDeleteWordRecord() {
     }
   }, [])
 
-  return { deleteWordRecord }
+  /** Put back deleted records under their old ids, which chapter records refer to. */
+  const restoreWordRecords = useCallback((records: IWordRecord[]) => db.wordRecords.bulkPut(records), [])
+
+  return { deleteWordRecord, restoreWordRecords }
 }

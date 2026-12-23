@@ -1,5 +1,5 @@
-import { ICON_BUTTON } from './styles'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { generateWordSoundSrc } from '@/hooks/usePronunciation'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -40,27 +40,27 @@ export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
   }
 
   return (
-    <li className="group flex min-h-[2.75rem] w-full items-center gap-4 border-b border-gray-200/70 px-2 py-1.5 text-gray-800 transition-colors hover:bg-gray-100/70 dark:border-gray-800 dark:text-gray-100 dark:hover:bg-gray-800/60">
+    <li className="flex min-h-[3rem] w-full items-center gap-4 rounded-md px-2.5 py-1.5 text-gray-900 transition-colors hover:bg-gray-100 dark:text-gray-100 dark:hover:bg-gray-800">
       <span className="flex w-1/4 min-w-0 items-center gap-1">
-        <span className="min-w-0 break-words font-medium">
+        <span className="min-w-0 break-words font-mono text-base">
           {entry.name}
-          {entry.notation && <span className="ml-2 text-sm font-normal text-gray-500 dark:text-gray-400">{entry.notation}</span>}
+          {entry.notation && <span className="ml-2 font-sans text-sm text-gray-500 dark:text-gray-400">{entry.notation}</span>}
         </span>
         <button
           type="button"
           onClick={play}
           aria-label={t('wordBook.playWord', { word: entry.name })}
-          title={t('hotkeys.actions.pronounce')}
+          title={t('common.playPronunciation')}
           className={ICON_BUTTON}
         >
-          <IconVolume />
+          <IconVolume className="h-[18px] w-[18px]" />
         </button>
       </span>
-      <span className="min-w-0 flex-1 break-words text-sm">{entry.trans.join('；')}</span>
-      <span className="w-32 shrink-0 break-words text-xs text-gray-500 dark:text-gray-400">
+      <span className="min-w-0 flex-1 break-words text-sm text-gray-600 dark:text-gray-300">{entry.trans.join('；')}</span>
+      <span className="w-32 shrink-0 truncate text-right text-sm text-gray-500 dark:text-gray-400">
         {dict ? getDictionaryName(dict) : entry.dict}
       </span>
-      <span className="w-20 shrink-0 text-xs tabular-nums text-gray-500 dark:text-gray-400">
+      <span className="w-24 shrink-0 text-right text-sm tabular-nums text-gray-500 dark:text-gray-400">
         {dayjs(entry.addedAt).format('YYYY-MM-DD')}
       </span>
       <button
@@ -70,7 +70,7 @@ export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
         title={t('wordBook.remove')}
         className={ICON_BUTTON}
       >
-        <IconTrash />
+        <IconTrash className="h-[18px] w-[18px]" />
       </button>
     </li>
   )

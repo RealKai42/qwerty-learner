@@ -3,6 +3,7 @@ import DictionaryGroup from './DictionaryGroup'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import Tooltip from '@/components/Tooltip'
+import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { dictionaries } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
 import groupBy from '@/utils/groupBy'
@@ -26,8 +27,8 @@ const GalleryPage: React.FC = () => {
   return (
     <Layout>
       <Header>
-        <Tooltip content="快捷键 Enter or Esc">
-          <NavLink className="rounded-lg bg-indigo-400 px-6 py-1 text-lg text-white focus:outline-none dark:text-opacity-80" to="/">
+        <Tooltip content="快捷键 Enter or Esc" placement="bottom" className="ml-auto">
+          <NavLink className={PRIMARY_BUTTON} to="/">
             完成选择
           </NavLink>
         </Tooltip>

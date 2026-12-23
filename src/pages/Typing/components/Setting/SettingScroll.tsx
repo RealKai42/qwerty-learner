@@ -83,7 +83,7 @@ export default function SettingScroll({ children }: { children: ReactNode }) {
   return (
     <div className={styles.settingScrollFrame}>
       <div ref={scrollerRef} className={`${styles.settingScroll} select-none`} onScroll={update}>
-        {children}
+        <div className="flex w-full flex-col gap-7 px-8 py-6">{children}</div>
       </div>
       {scrollState.overflows && (
         <div className={styles.settingScrollTrack} aria-hidden="true" onWheel={onTrackWheel}>

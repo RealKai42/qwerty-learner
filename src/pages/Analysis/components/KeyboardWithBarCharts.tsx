@@ -47,13 +47,12 @@ const keyboardData = [
 ]
 
 interface KeyboardWithBarChartsProps {
-  title: string
   data: { name: string; value: number }[]
   name: string
   suffix?: string
 }
 
-const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, suffix, name }) => {
+const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, suffix, name }) => {
   const { t } = useTranslation()
   const [isOpenDarkMode] = useAtom(isOpenDarkModeAtom)
 
@@ -100,7 +99,7 @@ const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, su
         min: 0,
         max: myData[0].value,
         inRange: {
-          color: isOpenDarkMode ? ['hsl(0, 0%, 22%)', '#818cf8'] : ['#f0f0f0', '#6366f1'],
+          color: isOpenDarkMode ? ['#242427', '#818cf8'] : ['#f3f3f5', '#4f46e5'],
         },
         text: [t('analysis.more'), t('analysis.less')],
         textStyle: {
@@ -139,10 +138,12 @@ const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, su
       },
       yAxis: {
         type: 'value',
+        splitArea: { show: false },
         minInterval: 1,
       },
       xAxis: {
         type: 'category',
+        splitArea: { show: false },
         axisLabel: {
           rotate: 30,
         },
@@ -158,13 +159,13 @@ const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, su
         data: myData.map(function (item) {
           return item.value
         }),
-        color: isOpenDarkMode ? '#818cf8' : '#6366f1',
+        color: isOpenDarkMode ? '#818cf8' : '#4f46e5',
         universalTransition: true,
       },
     }
 
     chart.setOption(mapOption)
-  }, [data, title, suffix, name, isOpenDarkMode, t])
+  }, [data, suffix, name, isOpenDarkMode, t])
 
   useEffect(() => {
     if (!chartRef.current) return
@@ -174,7 +175,6 @@ const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, su
 
   return (
     <div className="flex h-full flex-col">
-      <div className="text-center text-xl font-bold text-gray-600	dark:text-white">{title}</div>
       <div style={{ width: '100%', height: '100%' }} ref={chartRef} className="line-chart flex-grow"></div>
     </div>
   )

@@ -2,16 +2,15 @@ import HeatmapCharts from './components/HeatmapCharts'
 import KeyboardWithBarCharts from './components/KeyboardWithBarCharts'
 import LineCharts from './components/LineCharts'
 import { useWordStats } from './hooks/useWordStats'
-import Layout from '@/components/Layout'
+import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { isOpenDarkModeAtom } from '@/store'
-import * as ScrollArea from '@radix-ui/react-scroll-area'
 import dayjs from 'dayjs'
 import { useAtom } from 'jotai'
+import type { ReactNode } from 'react'
 import { useCallback } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import IconX from '~icons/tabler/x'
 
 const Analysis = () => {
   const { t } = useTranslation()
@@ -43,40 +42,38 @@ const Analysis = () => {
   )
 
   return (
-    <Layout>
-      <div className="flex w-full flex-1 flex-col overflow-y-auto pl-20 pr-20 pt-20">
-        <IconX className="absolute right-20 top-10 mr-2 h-7 w-7 cursor-pointer text-gray-400" onClick={onBack} />
-        <ScrollArea.Root className="flex-1 overflow-y-auto">
-          <ScrollArea.Viewport className="h-full w-auto pb-[20rem] [&>div]:!block">
-            {isEmpty ? (
-              <div className="align-items-center m-4 grid h-80 w-auto place-content-center overflow-hidden rounded-lg shadow-lg dark:bg-gray-600">
-                <div className="text-2xl text-gray-400">{t('analysis.empty')}</div>
-              </div>
-            ) : (
-              <>
-                <div className="mx-4 my-8 h-auto w-auto overflow-hidden rounded-lg p-8 shadow-lg dark:bg-gray-700 dark:bg-opacity-50">
-                  <HeatmapCharts title={t('analysis.exerciseHeatmap')} data={exerciseRecord} />
-                </div>
-                <div className="mx-4 my-8 h-auto w-auto overflow-hidden rounded-lg p-8 shadow-lg dark:bg-gray-700 dark:bg-opacity-50">
-                  <HeatmapCharts title={t('analysis.wordHeatmap')} data={wordRecord} />
-                </div>
-                <div className="mx-4 my-8 h-80 w-auto overflow-hidden rounded-lg p-8 shadow-lg dark:bg-gray-700 dark:bg-opacity-50">
-                  <LineCharts title={t('analysis.wpmTrend')} name="WPM" data={wpmRecord} />
-                </div>
-                <div className="mx-4 my-8 h-80 w-auto overflow-hidden rounded-lg p-8 shadow-lg dark:bg-gray-700 dark:bg-opacity-50">
-                  <LineCharts title={t('analysis.accuracyTrend')} name={t('analysis.accuracy')} data={accuracyRecord} suffix="%" />
-                </div>
-                <div className="mx-4 my-8 h-80 w-auto overflow-hidden rounded-lg p-8 shadow-lg dark:bg-gray-700 dark:bg-opacity-50">
-                  <KeyboardWithBarCharts title={t('analysis.keyMistakes')} name={t('analysis.mistakes')} data={wrongTimeRecord} />
-                </div>
-              </>
-            )}
-          </ScrollArea.Viewport>
-          <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent " orientation="vertical"></ScrollArea.Scrollbar>
-        </ScrollArea.Root>
-        <div className="overflow-y-auto"></div>
-      </div>
-    </Layout>
+    <PageFrame title={t('analysis.title')} meta={t('analysis.range')} onClose={onBack}>
+      {isEmpty ? (
+        <EmptyMessage title={t('analysis.empty')} detail={t('analysis.emptyDetail')} />
+      ) : (
+        <div className="customized-scrollbar -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto border-t border-gray-200 px-3 pb-10 dark:divide-gray-700 dark:border-gray-700">
+          <ChartSection title={t('analysis.exerciseHeatmap')}>
+            <HeatmapCharts data={exerciseRecord} unit="times" />
+          </ChartSection>
+          <ChartSection title={t('analysis.wordHeatmap')}>
+            <HeatmapCharts data={wordRecord} unit="words" />
+          </ChartSection>
+          <ChartSection title="WPM" isTall>
+            <LineCharts name="WPM" data={wpmRecord} />
+          </ChartSection>
+          <ChartSection title={t('analysis.accuracyTrend')} isTall>
+            <LineCharts name={t('analysis.accuracy')} data={accuracyRecord} suffix="%" />
+          </ChartSection>
+          <ChartSection title={t('analysis.keyMistakes')} isTall>
+            <KeyboardWithBarCharts name={t('analysis.mistakes')} data={wrongTimeRecord} />
+          </ChartSection>
+        </div>
+      )}
+    </PageFrame>
+  )
+}
+
+function ChartSection({ title, isTall = false, children }: { title: string; isTall?: boolean; children: ReactNode }) {
+  return (
+    <section className="py-6">
+      <h2 className="pb-3 text-[15px] font-medium text-gray-900 dark:text-gray-100">{title}</h2>
+      <div className={isTall ? 'h-64' : ''}>{children}</div>
+    </section>
   )
 }
 

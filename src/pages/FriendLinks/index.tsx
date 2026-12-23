@@ -1,12 +1,17 @@
-import Layout from '../../components/Layout'
 import ezbdc from '@/assets/friendlinks/ezbdc.jpg'
 import kk from '@/assets/friendlinks/kk.jpg'
 import web_worker from '@/assets/friendlinks/web-worker.png'
+import PageFrame from '@/components/PageFrame'
 import type React from 'react'
+import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router-dom'
 
 export const FriendLinks: React.FC = () => {
   const { t } = useTranslation()
+  const navigate = useNavigate()
+  const onBack = () => navigate('/')
+  useHotkeys('esc', onBack)
   const links = [
     {
       title: t('friendLinks.items.ez.title'),
@@ -29,38 +34,31 @@ export const FriendLinks: React.FC = () => {
   ]
 
   return (
-    <Layout>
-      <div className="flex w-full flex-1 flex-col items-center px-4 pt-20">
-        <div className="flex w-full max-w-md flex-grow flex-col items-center">
-          <div className="mt-5 text-center text-lg font-bold dark:text-gray-50">{t('friendLinks.title')}</div>
-          <div className="links flex w-full flex-col items-center gap-y-8 py-5">
-            {links.map((link, index) => (
-              <a
-                key={index}
-                title={link.title}
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="linkItem flex w-full items-center overflow-hidden dark:text-gray-50"
-              >
-                <div className="mr-3 flex h-8 w-8 flex-shrink-0 items-center justify-center bg-gray-200">
-                  <img src={link.imgSrc} alt={link.title} className="h-full w-full object-cover" />
-                </div>
-                <div className="flex-1">
-                  <div className="pb-1 text-sm font-bold">{link.title}</div>
-                  <div className="text-xs text-gray-500">{link.description}</div>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-        <div className="mt-auto pb-5 text-center text-sm text-gray-500">
-          {t('friendLinks.contact')}
-          <a href="mailto:me@kaiyi.cool" className="text-blue-500">
-            me@kaiyi.cool
-          </a>
-        </div>
-      </div>
-    </Layout>
+    <PageFrame title={t('friendLinks.title')} onClose={onBack}>
+      <ul className="-mx-2.5 mt-5 divide-y divide-gray-200 border-y border-gray-200 dark:divide-gray-800 dark:border-gray-800">
+        {links.map((link) => (
+          <li key={link.href}>
+            <a
+              href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-4 rounded-md px-2.5 py-3.5 transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800"
+            >
+              <img src={link.imgSrc} alt="" className="h-9 w-9 shrink-0 rounded-md object-cover" />
+              <span className="min-w-0">
+                <span className="block text-[15px] font-medium text-gray-900 dark:text-gray-100">{link.title}</span>
+                <span className="mt-0.5 block text-sm text-gray-500 dark:text-gray-400">{link.description}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-5 text-sm text-gray-500 dark:text-gray-400">
+        {t('friendLinks.contact')}
+        <a href="mailto:me@kaiyi.cool" className="text-indigo-600 hover:underline dark:text-indigo-300">
+          me@kaiyi.cool
+        </a>
+      </p>
+    </PageFrame>
   )
 }

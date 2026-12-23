@@ -157,3 +157,8 @@ export function timeStamp2String(timestamp: number) {
 
   return `${dateString} ${timeString}`
 }
+
+/** Seconds as minutes and seconds, such as 01:05. */
+export function formatDuration(seconds: number): string {
+  return [Math.floor(seconds / 60), seconds % 60].map((part) => String(part).padStart(2, '0')).join(':')
+}
