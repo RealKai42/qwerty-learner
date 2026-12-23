@@ -111,7 +111,8 @@ test('the introduction invites to donate, and Escape only closes the invitation'
     // On a computer the codes are enough.
     await expect(page.getByRole('link', { name: /打开支付宝/ })).toBeHidden()
     await page.keyboard.press('Escape')
-    await expect(confirm).toBeHidden()
+    // It takes the keys until it has faded out.
+    await expect(page.getByRole('dialog')).toHaveCount(0)
     await expect(heading(page)).toBeVisible()
   }
   await page.keyboard.press('Escape')
@@ -152,7 +153,17 @@ test.describe('on a phone', () => {
     const other = await context.newPage()
     await other.goto(url)
     await expect(other.getByRole('button', { name: '我已支持' })).toBeVisible()
+    await expect(other).toHaveURL(/\/about$/)
     await other.close()
+
+    // Without the clipboard, the address is there to copy by hand.
+    await expect(dialog.getByText(/about\?support$/)).toBeHidden()
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = () => Promise.reject(new Error('refused'))
+      document.execCommand = () => false
+    })
+    await dialog.getByRole('button', { name: '复制链接' }).click()
+    await expect(dialog.getByText(/about\?support$/)).toBeVisible()
 
     await dialog.getByRole('button', { name: '我已支持' }).click()
     await dialog.getByRole('button', { name: '保存图片' }).click()

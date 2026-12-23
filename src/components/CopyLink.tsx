@@ -40,7 +40,7 @@ type CopyLinkButtonProps = {
   /** The size of the large button. */
   className?: string
   url?: string
-  onCopy?: () => void
+  onCopy?: (isCopied: boolean) => void
 }
 
 /** Copies the address of the home page, or another one. */
@@ -72,8 +72,9 @@ export function CopyLinkButton({
       type="button"
       className={`gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} ${className}`}`}
       onClick={async () => {
-        onCopy?.()
-        setResult((await copy(url)) ? 'copied' : 'failed')
+        const isCopied = await copy(url)
+        setResult(isCopied ? 'copied' : 'failed')
+        onCopy?.(isCopied)
       }}
     >
       <Icon className={`shrink-0 ${compact ? 'h-4 w-4' : 'h-5 w-5'}`} aria-hidden />

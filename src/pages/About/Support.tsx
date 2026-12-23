@@ -35,10 +35,13 @@ export function SupportLink({ children }: PropsWithChildren) {
 /** The invitation. It opens at once for ?support, the link that a phone gives to a computer. */
 export function SupportDialog() {
   const openDonation = useOpenDonation()
-  const [params] = useSearchParams()
+  const [params, setParams] = useSearchParams()
   const isAsked = params.has('support')
   useEffect(() => {
-    if (isAsked) openDonation()
+    if (!isAsked) return
+    openDonation()
+    // Coming back to the page does not ask again.
+    setParams({}, { replace: true })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isAsked])
   return <DonationDialog />

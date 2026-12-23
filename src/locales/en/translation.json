@@ -127,7 +127,12 @@
       "payWithAlipay": "Pay ¥{{amount}} with Alipay",
       "openAlipay": "Open Alipay and enter an amount",
       "weChat": "For WeChat, open this link on a computer and scan the code there. WeChat may not accept a code from your photos.",
-      "scan": "Or scan with another phone:"
+      "scan": "Or scan with another phone:",
+      "otherBrowser": "If Alipay does not open, open this page in the browser of your phone."
+    },
+    "manualOnPhone": {
+      "title": "Add a light to the town",
+      "detail": "Every donation lights up a lamp."
     }
   },
   "footer": {

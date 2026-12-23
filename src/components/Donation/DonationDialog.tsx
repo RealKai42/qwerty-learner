@@ -17,7 +17,7 @@ import { RULES, daysBetween } from './rules'
 import { readPracticeStats, readPracticedWords } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
-import { GHOST_BUTTON, ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { GHOST_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
@@ -194,7 +194,9 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
   }
 
   const town = useMemo(() => toTown(stats), [stats])
-  const manualTexts = stats.words > 0 ? 'donate.scenes.words' : 'donate.manual'
+  // Most phones cannot practice, so their visitors have no town yet.
+  const emptyTexts = isTouchDevice ? 'donate.manualOnPhone' : 'donate.manual'
+  const manualTexts = stats.words > 0 ? 'donate.scenes.words' : emptyTexts
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
   const values = scene?.values ?? { words: stats.words, days: stats.practiceDays }
 
@@ -272,7 +274,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                                   checked
                                     ? 'bg-[#FFC94D] text-[#3a2a00] shadow-[0_0_0_4px_#ffc94d40,0_0_24px_#ffc94d90]'
                                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                                } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800`
+                                } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
                               }
                             >
                               {option === 'custom' ? t('donate.custom') : option}
@@ -318,7 +320,11 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                               {t('donate.mute', { days: RULES.muteDays })}
                             </button>
                           )}
-                          <button type="button" className={`ml-auto !h-10 !px-5 !text-[15px] ${PRIMARY_BUTTON}`} onClick={onConfirm}>
+                          <button
+                            type="button"
+                            className={`ml-auto !h-10 !px-5 !text-[15px] ${isTouchDevice ? OUTLINE_BUTTON : PRIMARY_BUTTON}`}
+                            onClick={onConfirm}
+                          >
                             {t('donate.confirm')}
                           </button>
                         </div>
