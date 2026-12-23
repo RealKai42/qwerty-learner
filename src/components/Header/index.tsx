@@ -14,7 +14,7 @@ const Header: React.FC<PropsWithChildren> = ({ children }) => {
           <img src={logo} className="mr-3 h-16 w-16" alt="Qwerty Learner Logo" />
           <h1 className="whitespace-nowrap">Qwerty Learner</h1>
         </NavLink>
-        <nav className="my-card on element flex w-auto content-center items-center justify-end space-x-0.5 rounded-xl bg-white p-2 transition-colors duration-300 dark:bg-gray-800 lg:space-x-3 lg:p-4 xl:space-x-2 2xl:space-x-3">
+        <nav className="my-card on element flex w-auto content-center items-center justify-end space-x-0.5 rounded-xl bg-white px-1 py-2 transition-colors duration-300 dark:bg-gray-800 md:px-2 lg:space-x-3 lg:p-4 xl:space-x-2 2xl:space-x-3">
           {children}
         </nav>
       </div>

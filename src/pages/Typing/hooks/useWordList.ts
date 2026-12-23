@@ -1,5 +1,6 @@
 import { CHAPTER_LENGTH } from '@/constants'
 import { currentChapterAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
+import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { Word, WordWithIndex } from '@/typings/index'
 import { toTransList, wordListFetcher } from '@/utils/wordListFetcher'
 import { useAtom, useAtomValue } from 'jotai'
@@ -25,8 +26,12 @@ export function useWordList(): UseWordListResult {
     setCurrentChapter(0)
   }
 
+  const { words: wordBookWords } = useAtomValue(wordBookPracticeAtom)
+  const isWordBook = currentDictInfo.id === WORD_BOOK_ID
+
   const isFirstChapter = !isReviewMode && currentDictInfo.id === 'cet4' && currentChapter === 0
-  const { data: wordList, error, isLoading } = useSWR(currentDictInfo.url, wordListFetcher)
+  const { data: dictWordList, error, isLoading } = useSWR(isWordBook ? null : currentDictInfo.url, wordListFetcher)
+  const wordList = isWordBook ? wordBookWords : dictWordList
 
   const words: WordWithIndex[] = useMemo(() => {
     let newWords: Word[]

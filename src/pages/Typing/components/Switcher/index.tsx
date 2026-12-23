@@ -6,6 +6,7 @@ import LanguageSwitcher from '../LanguageSwitcher'
 import LoopWordSwitcher from '../LoopWordSwitcher'
 import Setting from '../Setting'
 import SoundSwitcher from '../SoundSwitcher'
+import WordBookEntryButton from '../WordBookEntryButton'
 import WordDictationSwitcher from '../WordDictationSwitcher'
 import Tooltip from '@/components/Tooltip'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
@@ -38,7 +39,7 @@ export default function Switcher() {
   useActionHotkey('toggleTranslation', changeTransVisibleState)
 
   return (
-    <div className="flex items-center justify-center gap-0 md:gap-1 lg:gap-2">
+    <div className="flex items-center justify-center -space-x-0.5 md:gap-1 md:space-x-0 lg:gap-2 xl:gap-1 2xl:gap-2">
       <Tooltip content={t('header.toggleSound')}>
         <SoundSwitcher />
       </Tooltip>
@@ -66,6 +67,10 @@ export default function Switcher() {
 
       <Tooltip content={t('header.errorBook')}>
         <ErrorBookButton />
+      </Tooltip>
+
+      <Tooltip content={t('wordBook.title')}>
+        <WordBookEntryButton />
       </Tooltip>
 
       <Tooltip className="h-7 w-7" content={t('header.statistics')}>

@@ -1,4 +1,4 @@
-import { expect, test } from './setup'
+import { expect, readWord, test } from './setup'
 
 test.describe('with an English browser', () => {
   test.use({ locale: 'en-US' })
@@ -50,6 +50,20 @@ test('switches to English without losing the current practice', async ({ page })
 
   await page.keyboard.type('c')
   await expect(typed).toHaveText('4')
+})
+
+test('saves and practices words in English', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en'))
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await page.getByRole('button', { name: 'Save word', exact: true }).click()
+  await page.getByRole('button', { name: 'View saved words' }).click()
+  await expect(page.getByRole('heading', { name: 'Saved words' })).toBeVisible()
+  await expect(page.getByText('1 word', { exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Practice', exact: true }).click()
+  await expect(page.getByRole('link', { name: 'Saved words' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('cancel')
 })
 
 test('shows and changes the shortcuts in English', async ({ page }) => {

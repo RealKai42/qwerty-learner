@@ -5,6 +5,7 @@ import { CTRL } from '@/utils'
 export const hotkeyActions = [
   { id: 'peek', defaultHotkey: 'tab' },
   { id: 'pronounce', defaultHotkey: 'ctrl+j' },
+  { id: 'toggleWordBook', defaultHotkey: 'ctrl+b' },
   { id: 'toggleDictation', defaultHotkey: 'ctrl+v' },
   { id: 'toggleTranslation', defaultHotkey: 'ctrl+shift+v' },
   { id: 'prevWord', defaultHotkey: 'ctrl+shift+arrowleft' },

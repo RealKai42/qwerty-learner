@@ -435,13 +435,61 @@
       "toggleDictation": "Dictation mode",
       "toggleTranslation": "Show translation",
       "prevWord": "Previous word",
-      "nextWord": "Next word"
+      "nextWord": "Next word",
+      "toggleWordBook": "Save or remove word"
     },
     "error": {
       "fixed": "This key has a fixed use. Choose another one",
       "needsModifier": "Combine letters, numbers and symbols with {{ctrl}}, {{alt}} or {{meta}}",
       "browser": "Your browser uses this shortcut. Choose another one",
       "used": "{{key}} is already used for “{{action}}”"
+    }
+  },
+  "wordBook": {
+    "title": "Saved words",
+    "open": "View saved words",
+    "close": "Close saved words",
+    "add": "Save word",
+    "remove": "Remove from saved words",
+    "back": "Back to saved words",
+    "backTo": "Back to {{name}}",
+    "practice": "Practice",
+    "count_one": "{{count}} word",
+    "count_other": "{{count}} words",
+    "playWord": "Play the pronunciation of {{word}}",
+    "removeWord": "Remove {{word}}",
+    "removed": "Removed “{{word}}”",
+    "undo": "Undo",
+    "empty": "No saved words yet",
+    "emptyDetail": "While you practice, click the bookmark next to a word to save it here.",
+    "emptyDetailWithHotkey": "While you practice, click the bookmark next to a word or press {{key}} to save it here.",
+    "unavailable": "Your saved words could not be loaded",
+    "unavailableDetail": "Check that your browser lets this site store data, then refresh the page.",
+    "saveFailed": "The change was not saved. Check that your browser lets this site store data",
+    "language": "Language",
+    "languages": {
+      "en": "English",
+      "code": "Code",
+      "romaji": "Japanese (romaji)",
+      "ja": "Japanese",
+      "zh": "Chinese",
+      "de": "German",
+      "kk": "Kazakh",
+      "hapin": "Kazakh (Hapin)",
+      "id": "Indonesian"
+    },
+    "pagination": "Pages",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "column": {
+      "notation": "Reading",
+      "usPhonetic": "US phonetics",
+      "ukPhonetic": "UK phonetics",
+      "addedAt": "Saved at"
+    },
+    "format": {
+      "xlsx": "Excel (.xlsx)",
+      "csv": "CSV (.csv)"
     }
   }
 }

@@ -435,13 +435,61 @@
       "toggleDictation": "开关默写模式",
       "toggleTranslation": "开关释义显示",
       "prevWord": "上一个单词",
-      "nextWord": "下一个单词"
+      "nextWord": "下一个单词",
+      "toggleWordBook": "加入或移出生词本"
     },
     "error": {
       "fixed": "这个按键有固定用途，请换一个",
       "needsModifier": "字母、数字和符号需要搭配 {{ctrl}}、{{alt}} 或 {{meta}}",
       "browser": "这个组合由浏览器使用，请换一个",
       "used": "{{key}} 已用于「{{action}}」"
+    }
+  },
+  "wordBook": {
+    "title": "生词本",
+    "open": "查看生词本",
+    "close": "关闭生词本",
+    "add": "加入生词本",
+    "remove": "移出生词本",
+    "back": "返回生词本",
+    "backTo": "回到 {{name}}",
+    "practice": "开始练习",
+    "count_one": "{{count}} 词",
+    "count_other": "{{count}} 词",
+    "playWord": "播放 {{word}} 的发音",
+    "removeWord": "移除 {{word}}",
+    "removed": "已移出「{{word}}」",
+    "undo": "撤销",
+    "empty": "还没有收藏单词",
+    "emptyDetail": "练习时点击单词旁的书签图标，就能把单词加进来。",
+    "emptyDetailWithHotkey": "练习时点击单词旁的书签图标，或按 {{key}}，就能把单词加进来。",
+    "unavailable": "无法读取生词本",
+    "unavailableDetail": "请检查浏览器是否允许本站存储数据，然后刷新页面。",
+    "saveFailed": "没有保存成功，请检查浏览器是否允许本站存储数据",
+    "language": "语言",
+    "languages": {
+      "en": "英语",
+      "code": "Code",
+      "romaji": "日语（罗马音）",
+      "ja": "日语",
+      "zh": "中文",
+      "de": "德语",
+      "kk": "哈萨克语",
+      "hapin": "哈萨克语（哈拼）",
+      "id": "印尼语"
+    },
+    "pagination": "分页",
+    "previousPage": "上一页",
+    "nextPage": "下一页",
+    "column": {
+      "notation": "注音",
+      "usPhonetic": "美式音标",
+      "ukPhonetic": "英式音标",
+      "addedAt": "加入时间"
+    },
+    "format": {
+      "xlsx": "Excel（.xlsx）",
+      "csv": "CSV（.csv）"
     }
   }
 }

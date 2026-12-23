@@ -2,6 +2,7 @@ import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import Letter from './Letter'
 import Notation from './Notation'
+import SaveWord from './SaveWord'
 import { TipAlert } from './TipAlert'
 import style from './index.module.css'
 import { initialWordState } from './type'
@@ -528,6 +529,11 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
               </Tooltip>
             </div>
           )}
+          <SaveWord
+            word={word}
+            isTyping={state.isTyping}
+            className={`absolute ${pronunciationIsOpen ? '-right-[5.5rem]' : '-right-12'} top-1/2 h-9 w-9 -translate-y-1/2 transform`}
+          />
         </div>
       </div>
       {isWaitingForCorrection && (
