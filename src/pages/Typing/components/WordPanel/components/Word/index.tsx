@@ -318,12 +318,12 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
       if (wordDictationConfig.isOpen) {
         if (wordDictationConfig.type === 'hideAll') return false
 
-        const letter = wordState.displayWord[index]
+        const letter = withoutAccent(wordState.displayWord[index]).toUpperCase()
         if (wordDictationConfig.type === 'hideVowel') {
-          return vowelLetters.includes(letter.toUpperCase()) ? false : true
+          return !vowelLetters.includes(letter)
         }
         if (wordDictationConfig.type === 'hideConsonant') {
-          return vowelLetters.includes(letter.toUpperCase()) ? true : false
+          return vowelLetters.includes(letter)
         }
         if (wordDictationConfig.type === 'randomHide') {
           return wordState.randomLetterVisible[index]
