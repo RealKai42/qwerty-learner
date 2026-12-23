@@ -198,3 +198,19 @@ test('still practices when the browser blocks storage', async ({ page }) => {
   await openWordBook(page)
   await expect(page.getByText('无法读取生词本')).toBeVisible()
 })
+
+test('follows a changed shortcut', async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem('hotkeyConfig', JSON.stringify({ toggleWordBook: 'ctrl+k', toggleDictation: 'ctrl+b' })),
+  )
+  await startTyping(page)
+  // Only the dictation answers to Ctrl + B now.
+  await page.keyboard.press('Control+b')
+  await expect(page.getByRole('button', { name: '加入生词本' })).toBeVisible()
+  await page.keyboard.press('Control+k')
+  await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
+
+  await openWordBook(page)
+  await page.getByRole('button', { name: '移除 cancel' }).click()
+  await expect(page.getByText('或按 Ctrl + K')).toBeVisible()
+})

@@ -3,10 +3,12 @@ import WordBookRow from './WordBookRow'
 import { ICON_BUTTON, PRIMARY_BUTTON, SEGMENT, TEXT_BUTTON } from './styles'
 import { useWordBookPractice } from './useWordBookPractice'
 import Layout from '@/components/Layout'
+import { hotkeyConfigAtom } from '@/store'
 import type { LanguageType } from '@/typings'
-import { CTRL } from '@/utils'
 import type { IWordBookEntry } from '@/utils/db/record'
 import { removeFromWordBook, restoreToWordBook, useWordBook } from '@/utils/db/word-book'
+import { formatHotkey } from '@/utils/hotkeys'
+import { useAtomValue } from 'jotai'
 import { useEffect, useMemo, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useNavigate } from 'react-router-dom'
@@ -32,6 +34,7 @@ const LANGUAGE_NAMES: Record<LanguageType, string> = {
 export default function WordBookPage() {
   const allEntries = useWordBook()
   const navigate = useNavigate()
+  const hotkey = useAtomValue(hotkeyConfigAtom).toggleWordBook
   const { start, previous, goBack } = useWordBookPractice()
 
   // Pronunciation and typing rules belong to a language, so each language is a list of its own.
@@ -121,7 +124,10 @@ export default function WordBookPage() {
 
         {allEntries === null && <Message title="无法读取生词本" detail="请检查浏览器是否允许本站存储数据，然后刷新页面。" />}
         {allEntries?.length === 0 && (
-          <Message title="还没有收藏单词" detail={`练习时点击单词旁的书签图标，或按 ${CTRL} + B，就能把单词加进来。`} />
+          <Message
+            title="还没有收藏单词"
+            detail={`练习时点击单词旁的书签图标${hotkey && `，或按 ${formatHotkey(hotkey)}`}，就能把单词加进来。`}
+          />
         )}
 
         {entries.length > 0 && (
