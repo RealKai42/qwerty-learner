@@ -21,7 +21,9 @@ import { defaultsBeside } from '@/utils/hotkeys'
 import { atom } from 'jotai'
 import { atomWithStorage } from 'jotai/utils'
 
-export const currentDictIdAtom = atomWithStorage('currentDict', 'cet4')
+// The first render needs the saved place. Otherwise the word of another chapter shows for a moment, and the words
+// are set up again when the place arrives, which loses the letters typed until then.
+export const currentDictIdAtom = atomWithStorage('currentDict', readStoredValue('currentDict', 'cet4'))
 export const currentDictInfoAtom = atom<Dictionary>((get) => {
   const id = get(currentDictIdAtom)
   let dict = isPracticeListId(id) ? toPracticeListDictionary(id, get(wordBookPracticeAtom).words) : idDictionaryMap[id]
@@ -32,7 +34,7 @@ export const currentDictInfoAtom = atom<Dictionary>((get) => {
   return dict
 })
 
-export const currentChapterAtom = atomWithStorage('currentChapter', 0)
+export const currentChapterAtom = atomWithStorage('currentChapter', readStoredValue('currentChapter', 0))
 
 export const chapterProgressAtom = atomWithStorage<ChapterProgress | null>('chapterProgress', null)
 

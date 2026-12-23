@@ -33,7 +33,7 @@ import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
 
@@ -86,7 +86,8 @@ const App: React.FC = () => {
     if (isInfoPanelOpen) dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
   }, [isInfoPanelOpen, dispatch])
 
-  useEffect(() => {
+  // A layout effect, so that a key counts from the moment the word is on show.
+  useLayoutEffect(() => {
     // The result screen owns Enter and Space. A letter there must not resume the timer.
     if (state.isTyping || state.isFinished) return
 
@@ -102,7 +103,9 @@ const App: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [state.isTyping, state.isFinished, isLoading, dispatch])
 
-  useEffect(() => {
+  // A layout effect, so that the words of the previous chapter are never on show for the new one: a key in between
+  // would go to the wrong word, or be lost when the new words arrive.
+  useLayoutEffect(() => {
     if (words !== undefined) {
       const savedProgress = getSavedProgress()
       if (savedProgress) {

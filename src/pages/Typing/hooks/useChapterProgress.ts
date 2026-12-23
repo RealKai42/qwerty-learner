@@ -1,7 +1,8 @@
 import type { TypingState } from '../store/type'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
-import type { WordWithIndex } from '@/typings'
-import { useAtom, useAtomValue, useStore } from 'jotai'
+import { readStoredValue } from '@/store/readStoredValue'
+import type { ChapterProgress, WordWithIndex } from '@/typings'
+import { useAtom, useAtomValue } from 'jotai'
 import { useCallback, useEffect, useRef } from 'react'
 
 /**
@@ -10,7 +11,6 @@ import { useCallback, useEffect, useRef } from 'react'
  * and a chapter without the known words would come back without the ones marked since.
  */
 export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingState) {
-  const store = useStore()
   const dictId = useAtomValue(currentDictIdAtom)
   const chapter = useAtomValue(currentChapterAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
@@ -61,8 +61,8 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
   return useCallback(() => {
-    // Read the store: the value of the first render is not loaded from localStorage yet.
-    const progress = store.get(chapterProgressAtom)
+    // Read localStorage: the words are set up before the atom has loaded it, and another tab may have saved since.
+    const progress = readStoredValue<ChapterProgress | null>('chapterProgress', null)
     if (isReviewMode || !progress || progress.dictId !== dictId || progress.chapter !== chapter) return null
 
     const { order, index, stats } = progress
@@ -72,5 +72,5 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
       order.every((i) => i in chapterWords)
     if (!isSameChapter || !(index in order)) return null
     return { words: order.map((i) => chapterWords[i]), index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
-  }, [store, isReviewMode, dictId, chapter, chapterWords])
+  }, [isReviewMode, dictId, chapter, chapterWords])
 }

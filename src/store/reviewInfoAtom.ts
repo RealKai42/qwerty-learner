@@ -1,4 +1,5 @@
 import { readStoredValue } from './readStoredValue'
+import { createSameValueStorage } from './sameValueStorage'
 import type { ReviewRecord } from '@/utils/db/record'
 import { putWordReviewRecord } from '@/utils/db/review-record'
 import { atom } from 'jotai'
@@ -12,7 +13,8 @@ type TReviewInfoAtomData = {
 }
 
 export function reviewInfoAtom(initialValue: TReviewInfoAtomData) {
-  const storageAtom = atomWithStorage('reviewModeInfo', readStoredValue('reviewModeInfo', initialValue))
+  const storage = createSameValueStorage<TReviewInfoAtomData>()
+  const storageAtom = atomWithStorage('reviewModeInfo', readStoredValue('reviewModeInfo', initialValue, storage), storage)
 
   return atom(
     (get) => {
