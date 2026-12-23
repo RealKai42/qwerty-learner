@@ -1,0 +1,130 @@
+/* 画里的灯、灯塔、邮戳等都是 SVG 字符串里的类名，所以用 :global。减少动态效果时直接显示完整画面。 */
+.title:lang(zh) {
+  font-family: Qserif, Qtitle, serif;
+}
+
+/* 小票下边的锯齿 */
+.paper {
+  --tooth: 10px;
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--tooth) / 2 + 1px) no-repeat,
+    conic-gradient(from -45deg at bottom, #000 90deg, #0000 0) bottom / var(--tooth) calc(var(--tooth) / 2) repeat-x;
+}
+
+.running {
+  box-shadow: 0 0 0 4px rgb(46 166 111 / 0.2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .receipt {
+    animation: print 0.9s 0.25s cubic-bezier(0.3, 0.7, 0.3, 1) backwards;
+  }
+  .running {
+    animation: running 2.4s ease-out infinite;
+  }
+  .reason :global(.ring) {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ring 2.4s ease-out infinite;
+  }
+
+  .play :global(.lamp) {
+    animation: lamp 0.5s backwards;
+    animation-delay: calc(0.5s + var(--i) * 26ms);
+  }
+  .play :global(.beam) {
+    animation: lamp 1.4s 1.6s backwards;
+  }
+
+  .picture {
+    will-change: transform, opacity;
+    animation: up 0.7s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+  /* 特别版有四千多段线，逐段出现会卡住几秒，所以直接显示。 */
+  .picture [data-edition='standard'] :global(.rb) {
+    animation: ribbon 1ms linear backwards;
+    animation-delay: calc(0.35s + var(--f) * 1.3s);
+  }
+  .picture :global(.mark) {
+    animation: mark 0.26s 0.95s cubic-bezier(0.5, 0, 0.9, 0.6) backwards;
+  }
+  .picture [data-design='cat'] svg {
+    animation: thud 0.22s 1.2s;
+  }
+  .picture :global(.eyes) {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: blink 4.2s infinite;
+  }
+
+  .goodbye {
+    animation: up 0.38s cubic-bezier(0.2, 0.9, 0.3, 1.1) backwards;
+  }
+}
+
+@keyframes print {
+  from {
+    transform: translateY(-101%);
+  }
+}
+@keyframes running {
+  from {
+    box-shadow: 0 0 0 0 rgb(46 166 111 / 0.45);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 8px rgb(46 166 111 / 0);
+  }
+}
+@keyframes ring {
+  from {
+    opacity: 0.8;
+  }
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+@keyframes lamp {
+  from {
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  55% {
+    opacity: 0.35;
+  }
+}
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+@keyframes ribbon {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes mark {
+  from {
+    opacity: 0;
+    transform: scale(2.3);
+  }
+}
+@keyframes thud {
+  40% {
+    transform: translateY(4px) rotate(-0.7deg);
+  }
+}
+@keyframes blink {
+  0%,
+  95%,
+  100% {
+    scale: 1 1;
+  }
+  97.5% {
+    scale: 1 0.1;
+  }
+}

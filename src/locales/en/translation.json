@@ -20,18 +20,110 @@
     "reload": "Refresh"
   },
   "donate": {
-    "progress": "Qwerty Learner has been with you for <num>{{days}}</num> days. Together we have practiced <num>{{words}}</num> words and corrected <num>{{mistakes}}</num> typing mistakes. Every session is proof that you are getting better",
-    "principle": "Qwerty Learner has been <strong>open source, ad-free and non-commercial</strong> for <num>{{days}}</num> days.",
-    "cost": "As more people join, server and maintenance costs keep growing. <strong>The developer still covers these costs personally, and keeping Qwerty running needs your help</strong>. If Qwerty has helped you learn, please consider a donation. Even the price of a coffee helps Qwerty support more learners.",
-    "donated": "I have donated",
+    "reasons": {
+      "receipt": {
+        "title": "Your total: ¥0. Open source and non-profit.",
+        "detail": "I pay for the servers and maintain it for free. Your support helps the next learner get a ¥0 receipt.",
+        "thanks": "The next learner's receipt will still say ¥0.\nYou are part of that.",
+        "about": "Open source · Non-profit",
+        "words": "{{words, number}} words",
+        "free": "¥0",
+        "membership": "Membership",
+        "ads": "Ads watched",
+        "noAds": "0",
+        "server": "Servers",
+        "developer": "Developer pays",
+        "total": "Your total"
+      },
+      "server": {
+        "title": "Open source and non-profit, not free to run.",
+        "detail": "I pay for the servers and maintain it for free. Your support goes to the servers first.",
+        "thanks": "Your support goes to the servers first.\nThis picture was made for you. The next one may be different.",
+        "running": "Qwerty is running, day {{days, number}}",
+        "server": "Servers",
+        "developer": "Paid by the developer",
+        "upkeep": "Maintenance",
+        "spareTime": "Spare time, unpaid",
+        "income": "Ads and memberships",
+        "none": "¥0"
+      },
+      "light": {
+        "title": "Open source, non-profit, lit by its users.",
+        "detail": "I pay for the servers and maintain it for free. With each supporter, it stays lit a little longer.",
+        "thanks": "The light we kept for you is on.\nThis picture was made for you. The next one may be different.",
+        "label": "This one is for you"
+      },
+      "again": {
+        "title": "Qwerty has stayed free for {{days, number}} more days since your support.",
+        "titleToday": "Thank you for your support. Your light is still on.",
+        "detail": "Thank you. It is still open source and non-profit, and I still pay for the servers. If you like, you can add another light.",
+        "detailToday": "Qwerty is still open source and non-profit, and I still pay for the servers.",
+        "thanks": "It is good to have you here.\nThis picture was made for you. The next one may be different."
+      }
+    },
+    "manual": {
+      "title": "Add a light to the town",
+      "detail": "The town grows as you practice."
+    },
+    "scenes": {
+      "dictionary": {
+        "title": "You finished {{name}}",
+        "detail": "All {{chapters}} chapters, from start to end. Congratulations!"
+      },
+      "words": {
+        "title": "{{words, number}} words lit up a town",
+        "detail": "In {{days, number}} days, typed letter by letter."
+      },
+      "streak": {
+        "title": "{{streak}} days in a row",
+        "detail": "That is not easy, and you did it."
+      },
+      "days": {
+        "title": "Day {{days, number}} of practice",
+        "detail": "You have practiced {{words, number}} words so far."
+      },
+      "accuracy": {
+        "title": "Accuracy up by {{gain}} points",
+        "detail": "{{before}}% on average in the {{count}} chapters before, {{now}}% in this one."
+      },
+      "speed": {
+        "title": "{{gain}}% faster",
+        "detail": "{{before}} WPM on average in the {{count}} chapters before, {{now}} in this one."
+      },
+      "perfect": {
+        "title": "Not a single mistake",
+        "detail": "All {{words}} words right the first time."
+      },
+      "chapters": {
+        "title": "{{chapters, number}} chapters done",
+        "detail": "You typed every one of them."
+      }
+    },
+    "chooseAmount": "Choose an amount (RMB)",
+    "custom": "Any",
+    "amounts": {
+      "6": "¥6, a small lamp",
+      "12": "¥12, a lit window",
+      "36": "¥36, a lit house",
+      "50": "¥50, a lighthouse and a special picture",
+      "66": "¥66, a lighthouse and a special picture",
+      "custom": "Enter the amount when you pay"
+    },
+    "alipay": "Alipay",
+    "weChat": "WeChat",
     "later": "Not now",
-    "customAmount": "Custom",
-    "chooseAmount": "Choose an amount (RMB):"
+    "confirm": "I donated",
+    "mute": "Do not remind me for {{days}} days",
+    "thanks": "The light is on. Thank you!",
+    "saveCard": "Save the picture",
+    "done": "Done",
+    "openCard": "View my picture",
+    "hint": "You get a picture to keep. It may be different every time.",
+    "goodbye": "No problem. The town keeps a light on for you.",
+    "picture": "Picture to keep",
+    "saveFailed": "The picture was not saved. Please try again."
   },
   "footer": {
-    "donateThanks": "Thank you for using Qwerty Learner. This site is maintained in our spare time, and we need your help to keep it running well for everyone!",
-    "donateUse": "Your donation helps us pay the running costs, improve features and design, and make the site better to use.",
-    "donateBelief": "We believe that together we can make Qwerty Learner a better place to learn, and your support keeps us going. Thank you!",
     "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",
     "vscodeGithub": "GitHub project",
     "vscodeMarketplace": "VS Code Marketplace",

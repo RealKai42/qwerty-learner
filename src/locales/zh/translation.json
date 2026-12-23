@@ -20,18 +20,110 @@
     "reload": "刷新"
   },
   "donate": {
-    "progress": "Qwerty Learner 已经陪伴您走过<num> {{days}} </num>天，一起完成了<num> {{words}} </num>个词的练习，帮您纠正了 <num> {{mistakes}} </num>次错误输入。每一次练习，都是您在变得更好的证明",
-    "principle": "Qwerty Learner 坚持 <strong>开源、无广告、无商业化</strong> 已经<num> {{days}} </num>天。",
-    "cost": "随着越来越多的同学加入，服务器和维护成本也在不断增长，<strong>目前项目的运营成本仍由开发者个人承担，Qwerty 的长期运营需要您的一份力量</strong>。如果 Qwerty 对您的学习有所帮助，希望您能考虑捐赠支持我们——哪怕是一杯咖啡的金额，都能帮助 Qwerty 继续陪伴更多学习者成长。",
-    "donated": "我已捐赠",
+    "reasons": {
+      "receipt": {
+        "title": "你的小票是 0 元，因为 Qwerty 开源、非盈利。",
+        "detail": "服务器的钱由我自己付，维护也是免费在做。你的这一份，能让下一个来练单词的人，也收到 0 元的小票。",
+        "thanks": "下一个来练单词的人，小票也还是 0 元。\n这里面，有你的一份。",
+        "about": "开源 · 非盈利",
+        "words": "练了 {{words, number}} 个词",
+        "free": "0 元",
+        "membership": "会员费",
+        "ads": "看广告",
+        "noAds": "0 条",
+        "server": "服务器",
+        "developer": "开发者付",
+        "total": "你要付"
+      },
+      "server": {
+        "title": "开源、非盈利，但服务器每天都要花钱。",
+        "detail": "这笔钱现在由我自己付，维护也是免费在做。你的支持会先用在服务器上，让它一直开下去。",
+        "thanks": "你的这一份，会先用来付服务器的费用。\n这张图是为你画的，下次可能又不一样。",
+        "running": "Qwerty 正在运行，第 {{days, number}} 天",
+        "server": "服务器",
+        "developer": "开发者自己付",
+        "upkeep": "日常维护",
+        "spareTime": "业余时间，不收钱",
+        "income": "广告和会员收入",
+        "none": "0 元"
+      },
+      "light": {
+        "title": "Qwerty 开源、非盈利，灯靠大家一起点。",
+        "detail": "维护是我免费在做，服务器的钱也是我自己付。多一个人支持，它就能多亮一阵。",
+        "thanks": "留给你的那一盏，已经亮起来了。\n这张图是为你画的，下次可能又不一样。",
+        "label": "有一盏，留给你"
+      },
+      "again": {
+        "title": "从你上次支持到现在，Qwerty 又免费开了 {{days, number}} 天。",
+        "titleToday": "谢谢你的支持，你点的那盏灯还亮着。",
+        "detail": "谢谢你。它还是开源、非盈利，服务器也还是我自己在付。如果还愿意，可以再为小镇添一盏灯。",
+        "detailToday": "Qwerty 还是开源、非盈利，服务器也还是我自己在付。",
+        "thanks": "有你一直在，真好。\n这张图是为你画的，下次可能又不一样。"
+      }
+    },
+    "manual": {
+      "title": "为小镇添一盏灯",
+      "detail": "开始练习后，小镇会慢慢长大。"
+    },
+    "scenes": {
+      "dictionary": {
+        "title": "「{{name}}」练完了",
+        "detail": "{{chapters}} 章，从头到尾。恭喜你！"
+      },
+      "words": {
+        "title": "{{words, number}} 个词，亮起一座小镇",
+        "detail": "{{days, number}} 天里，一个字母一个字母敲出来的。"
+      },
+      "streak": {
+        "title": "连续 {{streak}} 天，小镇一直亮着",
+        "detail": "坚持不容易，你做到了。"
+      },
+      "days": {
+        "title": "第 {{days, number}} 天，小镇又热闹了些",
+        "detail": "到今天，你已经敲过 {{words, number}} 个词。"
+      },
+      "accuracy": {
+        "title": "正确率提高了 {{gain}} 个百分点",
+        "detail": "之前 {{count}} 章平均 {{before}}%，这一章 {{now}}%。"
+      },
+      "speed": {
+        "title": "打得更快了，快了 {{gain}}%",
+        "detail": "之前 {{count}} 章平均 {{before}} WPM，这一章 {{now}}。"
+      },
+      "perfect": {
+        "title": "这一章，一个都没错",
+        "detail": "{{words}} 个词，全部一次打对。"
+      },
+      "chapters": {
+        "title": "练完 {{chapters, number}} 章，小镇又大了些",
+        "detail": "一章一章，都是你敲出来的。"
+      }
+    },
+    "chooseAmount": "选择金额（元）",
+    "custom": "随意",
+    "amounts": {
+      "6": "6 元，添一盏小灯",
+      "12": "12 元，点亮一扇窗",
+      "36": "36 元，点亮一间屋",
+      "50": "50 元，点亮一座灯塔，送特别版图片",
+      "66": "66 元，点亮一座灯塔，送特别版图片",
+      "custom": "付款时自己填金额"
+    },
+    "alipay": "支付宝",
+    "weChat": "微信",
     "later": "下次再说",
-    "customAmount": "自定义",
-    "chooseAmount": "选择您的捐赠金额："
+    "confirm": "我已支持",
+    "mute": "{{days}} 天内不再提醒",
+    "thanks": "灯亮了，谢谢你",
+    "saveCard": "保存图片",
+    "done": "完成",
+    "openCard": "查看我的纪念图片",
+    "hint": "捐完送你一张纪念图片，每次都可能不一样～",
+    "goodbye": "没关系，小镇的灯会给你留着。",
+    "picture": "纪念图片",
+    "saveFailed": "图片没有保存成功，请再试一次。"
   },
   "footer": {
-    "donateThanks": "非常感谢大家使用 Qwerty Learner，目前该网站使用业余时间在维护，为了保证网站能够持续地提供给大家高质量的服务，我们需要您的帮助！",
-    "donateUse": "您的捐款将有助于我们支付网站的运营成本，改进网站的功能和设计，并提高用户体验。",
-    "donateBelief": "我们相信，共同的努力可以让 Qwerty Learner 成为更好的学习平台，也相信您的支持将给予我们持续前进的动力。 感谢您的支持！",
     "vscodeDescription": "我们根据大家的建议开发了 VSCode 插件，支持一键启动，随时开始背单词。 可以在任意文件中一键开启，开启后单词显示在状态栏中，且插件会拦截用户对文档的输入，不会影响到原始文档。",
     "vscodeGithub": "GitHub 项目",
     "vscodeMarketplace": "VSCode 插件链接",

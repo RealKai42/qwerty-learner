@@ -1,0 +1,189 @@
+import { type Page, expect, readWord, test } from './setup'
+import { readFile } from 'node:fs/promises'
+
+test('thanks with a picture, which supporters can open again', async ({ page }) => {
+  await page.goto('/')
+  const open = () => page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  const dialog = page.getByRole('dialog')
+  const picture = dialog.locator('[data-edition]')
+
+  await open()
+  await expect(page.getByRole('button', { name: '查看我的纪念图片' })).toBeHidden()
+  // The site does not know how much this is, so it is not the special one.
+  await page.getByRole('radio', { name: '随意' }).click()
+  await page.getByRole('button', { name: '我已支持' }).click()
+  await expect(picture).toHaveAttribute('data-edition', 'standard')
+  const firstDesign = await picture.getAttribute('data-design')
+  await page.getByRole('button', { name: '完成', exact: true }).click()
+  await expect(dialog).toBeHidden()
+
+  await open()
+  await page.getByRole('radio', { name: '50' }).click()
+  await page.getByRole('button', { name: '我已支持' }).click()
+  await expect(picture).toHaveAttribute('data-edition', 'special')
+
+  // The next picture is another one, and it stays the same afterwards.
+  const design = await picture.getAttribute('data-design')
+  const seed = await picture.getAttribute('data-seed')
+  expect(design).not.toBe(firstDesign)
+
+  await page.reload()
+  await open()
+  await page.getByRole('button', { name: '查看我的纪念图片' }).click()
+  await expect(picture).toHaveAttribute('data-edition', 'special')
+  await expect(picture).toHaveAttribute('data-design', design ?? '')
+  await expect(picture).toHaveAttribute('data-seed', seed ?? '')
+})
+
+test('saves every kind of picture', async ({ page }) => {
+  // Six large pictures.
+  test.slow()
+  await page.goto('/')
+  const picks = ['champion', 'climate', 'balcony', 'journey', 'platform', 'planet', 'governor', 'locate']
+  for (const design of ['town', 'word', 'cat']) {
+    for (const amount of [12, 50]) {
+      const support = { at: Date.now(), amount, keepsake: { design, seed: 7, days: 23, words: 1186, picks } }
+      await page.evaluate((supports) => localStorage.setItem('donation', JSON.stringify({ supports })), [support])
+      await page.reload()
+      await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+      await page.getByRole('button', { name: '查看我的纪念图片' }).click()
+      await expect(page.locator(`[data-design="${design}"][data-edition="${amount === 50 ? 'special' : 'standard'}"]`)).toBeVisible()
+      const download = page.waitForEvent('download')
+      await page.getByRole('button', { name: '保存图片' }).click()
+      const file = await download
+      expect(file.suggestedFilename()).toBe('Qwerty-Learner-thanks.png')
+      const png = await readFile(await file.path())
+      expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([2160, 2880])
+      await test.info().attach(`${design}-${amount}`, { body: png, contentType: 'image/png' })
+    }
+  }
+})
+
+test('says goodbye without a donation and stays out of the way', async ({ page }) => {
+  await page.goto('/')
+  await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  const heading = page.getByRole('heading', { name: '为小镇添一盏灯' })
+  await expect(heading).toBeVisible()
+  await expect(page.getByText(/开源、非盈利/)).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(heading).toBeHidden()
+  const goodbye = page.getByText('没关系，小镇的灯会给你留着。')
+  await expect(goodbye).toBeVisible()
+  await expect(goodbye).toBeHidden()
+})
+
+test('gives another reason every time', async ({ page }) => {
+  await page.goto('/')
+  const reason = page.getByRole('dialog').getByText(/开源、非盈利/)
+  let last = ''
+  for (let i = 0; i < 6; i += 1) {
+    await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+    const text = await reason.innerText()
+    expect(text).not.toBe(last)
+    // Someone without practice has nothing on the receipt.
+    expect(text).not.toContain('小票')
+    last = text
+    await page.keyboard.press('Escape')
+    await expect(reason).toBeHidden()
+  }
+})
+
+for (const [width, height] of [
+  [700, 800],
+  [1024, 520],
+]) {
+  test(`keeps the buttons in view in a window of ${width} x ${height}`, async ({ page }) => {
+    // The receipt is the first of the reasons and takes the most room.
+    await page.addInitScript(() => (Math.random = () => 0))
+    await finishErrorBook(page, 500)
+    await expect(page.getByText('你的小票是 0 元，因为 Qwerty 开源、非盈利。')).toBeVisible()
+    await page.setViewportSize({ width, height })
+    await expect(page.getByRole('button', { name: '我已支持' })).toBeInViewport({ ratio: 1 })
+    await expect(page.getByRole('button', { name: '下次再说' })).toBeInViewport({ ratio: 1 })
+    await expect(page.getByRole('dialog').getByRole('button', { name: '关闭' })).toBeInViewport({ ratio: 1 })
+  })
+}
+
+/** Finishes a chapter with two mistakes from the error book, after five chapters and some more words. */
+async function finishErrorBook(page: Page, moreWords = 0) {
+  // This visit creates the database.
+  await page.goto('/error-book')
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await page.evaluate(
+    (moreWords) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction(['wordRecords', 'chapterRecords'], 'readwrite')
+          const base = { dict: 'cet4', timeStamp: 1700000000 }
+          for (const word of ['cancel', 'explosive']) {
+            transaction.objectStore('wordRecords').add({ ...base, word, chapter: 0, timing: [100], wrongCount: 1, mistakes: {} })
+          }
+          for (let i = 0; i < moreWords; i += 1) {
+            transaction.objectStore('wordRecords').add({ ...base, word: 'cancel', chapter: 0, timing: [100], wrongCount: 0, mistakes: {} })
+          }
+          for (let chapter = 0; chapter < 5; chapter += 1) {
+            transaction
+              .objectStore('chapterRecords')
+              .add({ ...base, chapter, time: 60, correctCount: 100, wrongCount: 2, wordCount: 20, correctWordIndexes: [], wordNumber: 20 })
+          }
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+          transaction.onerror = () => reject(transaction.error)
+        }
+      }),
+    moreWords,
+  )
+  await page.reload()
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  const first = await readWord(page)
+  await page.keyboard.type(first, { delay: 60 })
+  await expect.poll(() => readWord(page)).not.toBe(first)
+  await page.keyboard.type(await readWord(page), { delay: 60 })
+}
+
+test('finishing the error book is not finishing a dictionary', async ({ page }) => {
+  await finishErrorBook(page)
+  await expect(page.getByRole('heading', { name: '练完 6 章，小镇又大了些' })).toBeVisible()
+  await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
+})
+
+test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
+  // The receipt is the first of the reasons.
+  await page.addInitScript(() => (Math.random = () => 0))
+  await finishErrorBook(page, 500)
+  await expect(page.getByText('你的小票是 0 元，因为 Qwerty 开源、非盈利。')).toBeVisible()
+  await expect(page.getByText(/^练了 5\d\d 个词$/)).toBeVisible()
+})
+
+for (const { days, isInvited } of [
+  { days: 29, isInvited: false },
+  { days: 30, isInvited: true },
+]) {
+  test(`${days} days after a donation, a milestone ${isInvited ? 'invites again' : 'stays quiet'}`, async ({ page }) => {
+    await page.addInitScript((days) => {
+      const at = new Date()
+      at.setDate(at.getDate() - days)
+      // The time of the day does not count.
+      at.setHours(23, 59)
+      if (!localStorage.getItem('donation'))
+        localStorage.setItem('donation', JSON.stringify({ supports: [{ at: at.getTime(), amount: 12 }] }))
+    }, days)
+    await finishErrorBook(page, 500)
+    await expect(page.getByRole('button', { name: '返回错题本' })).toBeVisible()
+    const heading = page.getByRole('heading', { name: '个词，亮起一座小镇' })
+    if (isInvited) {
+      await expect(heading).toBeVisible()
+      await expect(page.getByText('从你上次支持到现在，Qwerty 又免费开了 30 天。')).toBeVisible()
+    } else {
+      // Longer than the results stay alone.
+      await page.waitForTimeout(4000)
+      await expect(heading).toBeHidden()
+    }
+  })
+}

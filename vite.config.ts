@@ -24,6 +24,7 @@ export default defineConfig(async ({ mode }) => {
         customCollections: {
           'my-icons': {
             xiaohongshu: () => fs.readFile('./src/assets/xiaohongshu.svg', 'utf-8'),
+            'donation-house': () => fs.readFile('./src/assets/donation-house.svg', 'utf-8'),
             'xiaohongshu-outline': () => fs.readFile('./src/assets/xiaohongshu-outline.svg', 'utf-8'),
           },
         },

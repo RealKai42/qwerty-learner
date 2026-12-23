@@ -1,0 +1,26 @@
+/* 只包含图片和标题用到的字。改了文案要重新裁字体，来源和许可证见 fonts 文件夹。 */
+@font-face {
+  font-family: Qserif;
+  src: url('./fonts/keepsake-serif.woff2') format('woff2');
+  font-weight: 500 600;
+}
+@font-face {
+  font-family: Qtitle;
+  src: url('./fonts/dialog-title.woff2') format('woff2');
+  font-weight: 600;
+}
+@font-face {
+  font-family: Qsans;
+  src: url('./fonts/keepsake-sans.woff2') format('woff2');
+  font-weight: 500 800;
+}
+@font-face {
+  font-family: Qgab;
+  src: url('./fonts/keepsake-gab.woff2') format('woff2');
+  font-weight: 500 800;
+}
+@font-face {
+  font-family: Qkai;
+  src: url('./fonts/keepsake-kai.woff2') format('woff2');
+  font-weight: 100 900;
+}

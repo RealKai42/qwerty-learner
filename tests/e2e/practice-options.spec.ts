@@ -188,7 +188,7 @@ test.describe('keys on the results', () => {
     await skipToResults(page, 20)
     await page.waitForTimeout(700)
     await results(page).getByRole('button', { name: '支持我们' }).click()
-    await expect(page.getByRole('heading', { name: 'Buy us a coffee' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: '为小镇添一盏灯' })).toBeVisible()
     await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
     await page.keyboard.press('Space')
     await page.keyboard.press('Enter')
