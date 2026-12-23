@@ -88,6 +88,22 @@ test('gives another reason every time', async ({ page }) => {
   }
 })
 
+for (const [width, height] of [
+  [700, 800],
+  [1024, 520],
+]) {
+  test(`keeps the buttons in view in a window of ${width} x ${height}`, async ({ page }) => {
+    // The receipt is the first of the reasons and takes the most room.
+    await page.addInitScript(() => (Math.random = () => 0))
+    await finishErrorBook(page, 500)
+    await expect(page.getByText('你的小票是 0 元，因为 Qwerty 开源、非盈利。')).toBeVisible()
+    await page.setViewportSize({ width, height })
+    await expect(page.getByRole('button', { name: '我已支持' })).toBeInViewport({ ratio: 1 })
+    await expect(page.getByRole('button', { name: '下次再说' })).toBeInViewport({ ratio: 1 })
+    await expect(page.getByRole('dialog').getByRole('button', { name: '关闭' })).toBeInViewport({ ratio: 1 })
+  })
+}
+
 /** Finishes a chapter with two mistakes from the error book, after five chapters and some more words. */
 async function finishErrorBook(page: Page, moreWords = 0) {
   // This visit creates the database.
