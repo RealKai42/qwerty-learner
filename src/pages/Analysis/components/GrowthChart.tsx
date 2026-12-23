@@ -13,12 +13,13 @@ const BOTTOM = 26
 const STAGES = [2, 1, 0] as const
 
 /** How many words the user has practiced over time, with the ones that they remember below. */
-export default function GrowthChart({ growth, today }: { growth: Stats['growth']; today: number }) {
+export default function GrowthChart({ stats: { growth, days }, today }: { stats: Stats; today: number }) {
   const { t } = useTranslation()
   const points = growth.map(({ day, stages }) => ({ day: Math.min(day, today), stages, total: stages[0] + stages[1] + stages[2] }))
-  const last = points[points.length - 1]
-  const lastMonth = [...points].reverse().find(({ day }) => day <= today - 28)
-  const added = last.total - (lastMonth?.total ?? 0)
+  let added = 0
+  days.forEach(({ newWordCount }, day) => {
+    if (day > today - 28 && day <= today) added += newWordCount
+  })
 
   const title = added > 0 ? t('analysis.growth.added', { total: formatNumber(added) }) : t('analysis.growth.title')
   return (

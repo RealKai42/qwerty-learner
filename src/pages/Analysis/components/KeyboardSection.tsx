@@ -1,7 +1,7 @@
 import { formatNumber, formatPercent, formatSeconds } from '../format'
 import type { Stats } from '../stats/collect'
 import type { KeyStat } from '../stats/summarize'
-import { getFingerStats, getKeyStats, getMistakenWords, getMixUps } from '../stats/summarize'
+import { getFingerStats, getKeyStats, getMistakenWords, getMixUps, getWorst } from '../stats/summarize'
 import Bars from './Bars'
 import { useShowTip } from './HoverTips'
 import { Figure, Section, Switch } from './Section'
@@ -64,11 +64,11 @@ function Keyboard({ keys, mode }: { keys: Map<string, KeyStat>; mode: Mode }) {
   )
 }
 
-function Fingers({ fingers, mode, worst }: { fingers: KeyStat[]; mode: Mode; worst: number }) {
+function Fingers({ fingers, mode, worst }: { fingers: (KeyStat | undefined)[]; mode: Mode; worst?: number }) {
   const { t } = useTranslation()
   const names = t('analysis.fingers', { returnObjects: true }) as string[]
   const format = mode === 'missRate' ? (value: number) => formatPercent(value, 1) : formatSeconds
-  const max = fingers[worst][mode]
+  const max = Math.max(...fingers.map((finger) => finger?.[mode] ?? 0))
   return (
     <div className="mt-5 grid grid-cols-2 gap-x-5">
       {[0, 1].map((hand) => (
@@ -77,13 +77,15 @@ function Fingers({ fingers, mode, worst }: { fingers: KeyStat[]; mode: Mode; wor
             {fingers.slice(hand * 4, hand * 4 + 4).map((finger, i) => (
               <div
                 key={i}
-                data-tip={`${t(`analysis.hands.${hand as 0 | 1}`)}${names[hand * 4 + i]}\n${format(finger[mode])}`}
+                data-tip={`${t(`analysis.hands.${hand as 0 | 1}`)}${names[hand * 4 + i]}\n${
+                  finger ? format(finger[mode]) : t('analysis.keys.rare')
+                }`}
                 className="flex h-[88px] flex-1 flex-col justify-end text-center text-xs leading-5 text-gray-500 dark:text-gray-400"
               >
                 <span
                   className="rounded-t"
                   style={{
-                    height: max > 0 ? (finger[mode] / max) * 64 : 0,
+                    height: finger && max > 0 ? (finger[mode] / max) * 64 : 0,
                     background: `var(--stage-${hand * 4 + i === worst ? 2 : 1})`,
                   }}
                 />
@@ -168,19 +170,24 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
   const mistakenWords = words.length > 0 && <MistakenWords words={words} />
   if (keys.size < MIN_KEYS) return mistakenWords ? <div className="pb-8">{mistakenWords}</div> : null
 
-  const [worstKey, { [mode]: worstValue }] = Array.from(keys).reduce((worst, item) => (item[1][mode] > worst[1][mode] ? item : worst))
-  const worstFinger = fingers.reduce((worst, finger, i) => (finger[mode] > fingers[worst][mode] ? i : worst), 0)
-  const finger = `${t(`analysis.hands.${worstFinger < 4 ? 0 : 1}`)}${
-    (t('analysis.fingers', { returnObjects: true }) as string[])[worstFinger]
-  }`
-  const letter = worstKey.toUpperCase()
+  const worstKey = getWorst(Array.from(keys), mode)
+  const worstFinger = getWorst(Array.from(fingers.entries()), mode)?.key
+  const fingerNames = t('analysis.fingers', { returnObjects: true }) as string[]
+  const finger = worstFinger !== undefined && `${t(`analysis.hands.${worstFinger < 4 ? 0 : 1}`)}${fingerNames[worstFinger]}`
 
-  const [title, note] =
-    mode === 'time'
-      ? [t('analysis.keys.slowest', { letter }), t('analysis.keys.slowestNote', { time: formatSeconds(worstValue), finger })]
-      : worstValue > 0
-      ? [t('analysis.keys.missed', { letter }), t('analysis.keys.missedNote', { total: Math.max(1, Math.round(worstValue * 100)), finger })]
-      : [t('analysis.keys.perfect'), t('analysis.keys.perfectNote')]
+  let title = t('analysis.keys.fewMistakes')
+  let note = t('analysis.keys.fewMistakesNote')
+  if (worstKey) {
+    const letter = worstKey.key.toUpperCase()
+    if (mode === 'time') {
+      title = t('analysis.keys.slowest', { letter })
+      note = t('analysis.keys.slowestNote', { time: formatSeconds(worstKey.value) })
+    } else {
+      title = t('analysis.keys.missed', { letter })
+      note = t('analysis.keys.missedNote', { total: Math.max(1, Math.round(worstKey.value * 100)) })
+    }
+    if (finger) note += t(mode === 'time' ? 'analysis.keys.slowestFinger' : 'analysis.keys.missedFinger', { finger })
+  }
 
   return (
     <Section
