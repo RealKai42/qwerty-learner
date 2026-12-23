@@ -61,6 +61,11 @@ export function resolvePlace(
   return { place: { ...place, chapter }, isAtEnd: isFinished && place.chapter >= chapterCount - 1 }
 }
 
+/** Where the next volume opens: where the user left it, or its first chapter when it is new or finished as well. */
+export function getStartOfNextVolume(practice?: { place?: DictPlace; isAtEnd: boolean }): DictPlace {
+  return practice?.place && !practice.isAtEnd ? practice.place : { chapter: 0, progress: null }
+}
+
 /** The chapter of the latest practice, and whether that practice came to its end. */
 export async function getRecordedPlace(dict: string): Promise<RecordedPlace | null> {
   // Records of one dictionary are in the order of their ids. A review and the word book have the chapter -1.

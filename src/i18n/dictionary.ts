@@ -21,6 +21,16 @@ export function getDictionaryName(dictionary: Pick<Dictionary, 'id' | 'name'>): 
   return set.note && setsWithUsedName.has(set) ? i18n.t('gallery.nameWithNote', { name, note: getShelfText(set.note) }) : name
 }
 
+/** The name in parts, so that a narrow place can shorten the set before the volume, which says more. */
+export function getDictionaryNameParts(dictionary: Pick<Dictionary, 'id' | 'name'>): { set: string; volume: string; note: string } {
+  const name = getDictionaryName(dictionary)
+  const place = dictionaryVolumes.get(dictionary.id)
+  if (!place) return { set: name, volume: '', note: '' }
+  const set = getShelfText(place.set.name)
+  const volume = ` ${getShelfText(place.set.volumes[place.index][1])}`
+  return { set, volume, note: name.slice(set.length + volume.length) }
+}
+
 export function getDictionaryDescription(dictionary: Pick<Dictionary, 'id' | 'description'>): string {
   return (i18n.language === 'en' && dictionaries[dictionary.id]?.description) || dictionary.description
 }

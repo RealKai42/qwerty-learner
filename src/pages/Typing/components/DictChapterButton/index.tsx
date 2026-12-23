@@ -3,7 +3,7 @@ import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON } from '@/components/ui/styles'
 import { useListPractice } from '@/hooks/useListPractice'
-import { getDictionaryName } from '@/i18n/dictionary'
+import { getDictionaryNameParts } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
@@ -27,6 +27,7 @@ export const DictChapterButton = () => {
   const wasTypingRef = useRef(false)
   const shouldResumeRef = useRef(false)
   const chapterCount = currentDictInfo.chapterCount
+  const { set, volume, note } = getDictionaryNameParts(currentDictInfo)
   const isDailyReview = currentDictInfo.id === DAILY_REVIEW_ID
   const { previous, goBack } = useListPractice()
   const isReviewMode = useAtomValue(isReviewModeAtom)
@@ -50,7 +51,11 @@ export const DictChapterButton = () => {
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
         <NavLink className={CHIP} to="/gallery">
-          <span className="max-w-[9rem] truncate lg:max-w-[16rem]">{getDictionaryName(currentDictInfo)}</span>
+          <span className="flex min-w-0 max-w-[9rem] whitespace-pre lg:max-w-[16rem]">
+            <span className="min-w-0 truncate">{set}</span>
+            {volume && <span className="shrink-0">{volume}</span>}
+            {note && <span className="hidden min-w-0 shrink-[99] truncate md:block">{note}</span>}
+          </span>
           {isReviewMode && <span className="shrink-0">{t('header.reviewMode')}</span>}
           <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
         </NavLink>
