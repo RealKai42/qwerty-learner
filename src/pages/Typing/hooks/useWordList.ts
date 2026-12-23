@@ -32,7 +32,9 @@ export function useWordList(): UseWordListResult {
 
   const isFirstChapter = !isReviewMode && currentDictInfo.id === 'cet4' && currentChapter === 0
   const { data: dictWordList, error, isLoading, mutate } = useSWR(isWordBook ? null : currentDictInfo.url, wordListFetcher)
-  const wordList = isWordBook ? wordBookWords : dictWordList
+  // These words do not come from the dictionary. Its arrival must not restart a chapter that the user already types.
+  const hasOwnWords = isFirstChapter || isReviewMode
+  const wordList = hasOwnWords ? undefined : isWordBook ? wordBookWords : dictWordList
 
   const words: WordWithIndex[] = useMemo(() => {
     let newWords: Word[]
