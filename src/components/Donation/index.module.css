@@ -13,9 +13,11 @@
   }
 
   .picture {
+    will-change: transform, opacity;
     animation: up 0.7s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
   }
-  .picture :global(.rb) {
+  /* 特别版有四千多段线，逐段出现会卡住几秒，所以直接显示。 */
+  .picture [data-edition='standard'] :global(.rb) {
     animation: ribbon 1ms linear backwards;
     animation-delay: calc(0.35s + var(--f) * 1.3s);
   }

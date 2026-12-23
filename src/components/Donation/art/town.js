@@ -304,26 +304,6 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
         ],
         R,
       )
-      s +=
-        poly(
-          [
-            [X + w + e, Y - e, zt - 0.05],
-            [X + w + e, m, zt + ry],
-            [X + w - 0.02, m, zt + ry],
-            [X + w - 0.02, Y - e, zt - 0.05],
-          ],
-          R,
-        ) +
-        poly(
-          [
-            [X + w + e, Y - e, zt - 0.05],
-            [X + w + e, m, zt + ry],
-            [X + w - 0.02, m, zt + ry],
-            [X + w - 0.02, Y - e, zt - 0.05],
-          ],
-          '',
-          dark,
-        )
     } else {
       // 屋脊沿 y
       s += poly(
@@ -343,26 +323,6 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
         ],
         R,
       )
-      s +=
-        poly(
-          [
-            [X - e, Y + d + e, zt - 0.05],
-            [n, Y + d + e, zt + ry],
-            [n, Y + d - 0.02, zt + ry],
-            [X - e, Y + d - 0.02, zt - 0.05],
-          ],
-          R,
-        ) +
-        poly(
-          [
-            [X - e, Y + d + e, zt - 0.05],
-            [n, Y + d + e, zt + ry],
-            [n, Y + d - 0.02, zt + ry],
-            [X - e, Y + d - 0.02, zt - 0.05],
-          ],
-          '',
-          dark,
-        )
     }
     return s
   }

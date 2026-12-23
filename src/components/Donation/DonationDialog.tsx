@@ -30,6 +30,7 @@ import IconX from '~icons/tabler/x'
 /** Enter and Space do nothing for this long after an invitation appears, in milliseconds. */
 const KEY_GRACE_TIME = 600
 const GOODBYE_TIME = 2400
+const PREPARE_DELAY = 500
 const PROJECT_START = '2021-01-21'
 
 const NO_STATS: PracticeStats = { chapters: 0, words: 0, practiceDays: 0, streak: 0 }
@@ -107,7 +108,16 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
     offersMute: scene !== undefined && history.dismissals >= RULES.offerMuteAfter,
   }))
   const [amount, setAmount] = useState<Amount>(defaultAmount)
-  const [practicedWords] = useState(() => readPracticedWords().catch((): string[] => []))
+  // Choosing the words takes a moment, so it happens before the thanks need them, and after the dialog has faded in.
+  const [prepared] = useState(() => {
+    const seed = randomSeed()
+    const usedWords = history.supports.flatMap(({ keepsake }) => keepsake?.picks?.slice(0, 1) ?? [])
+    const picks = new Promise((resolve) => setTimeout(resolve, PREPARE_DELAY))
+      .then(readPracticedWords)
+      .then((words) => pickWords(words, seed, usedWords))
+      .catch((): string[] => [])
+    return { seed, picks }
+  })
 
   const laterRef = useRef<HTMLButtonElement>(null)
   const shownAtRef = useRef(Date.now())
@@ -153,9 +163,8 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
     if (isConfirmedRef.current) return
     isConfirmedRef.current = true
     record('confirm')
-    const seed = randomSeed()
-    const usedWords = history.supports.flatMap(({ keepsake }) => keepsake?.picks?.slice(0, 1) ?? [])
-    const picks = pickWords(await practicedWords, seed, usedWords)
+    const seed = prepared.seed
+    const picks = await prepared.picks
     const design = pickDesign(history.supports, picks.length > 0)
     const keepsake: Keepsake = { design, seed, days: stats.practiceDays, words: stats.words }
     if (design === 'word') keepsake.picks = picks
