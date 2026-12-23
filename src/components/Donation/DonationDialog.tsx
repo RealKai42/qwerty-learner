@@ -2,6 +2,7 @@ import KeepsakeCard from './KeepsakeCard'
 import type { Amount } from './amounts'
 import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, isSpecialAmount } from './amounts'
 import styles from './index.module.css'
+import { keepsakeOf, pickKeepsake } from './keepsake'
 import type { PracticeStats } from './rules'
 import { RULES } from './rules'
 import { readPracticeStats } from './stats'
@@ -99,7 +100,12 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
 
   const onConfirm = () => {
     record('confirm')
-    setHistory((old) => ({ ...old, supports: [...old.supports, { at: Date.now(), amount }], dismissals: 0, mutedUntil: undefined }))
+    setHistory((old) => ({
+      ...old,
+      supports: [...old.supports, { at: Date.now(), amount, keepsake: pickKeepsake(old.supports) }],
+      dismissals: 0,
+      mutedUntil: undefined,
+    }))
     setIsThanks(true)
   }
 
@@ -127,7 +133,8 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
     }
   }
 
-  const edition = history.supports.some((support) => isSpecialAmount(support.amount)) ? 'special' : 'standard'
+  const lastSupport = history.supports.at(-1)
+  const edition = isSpecialAmount(lastSupport?.amount) ? 'special' : 'standard'
 
   return (
     <Transition.Root appear show={isOpen} as={Fragment} afterLeave={onLeft}>
@@ -164,7 +171,9 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
                   <div className="flex flex-col items-center text-center">
                     <Dialog.Title className="text-[22px] font-semibold leading-8">{t('donate.thanks')}</Dialog.Title>
                     <p className="mb-5 mt-1 whitespace-pre-line text-sm text-gray-600 dark:text-gray-300">{t('donate.thanksDetail')}</p>
-                    <KeepsakeCard ref={cardRef} edition={edition} date={history.supports.at(-1)?.at ?? Date.now()} stats={stats} />
+                    {lastSupport && (
+                      <KeepsakeCard ref={cardRef} {...keepsakeOf(lastSupport)} edition={edition} date={lastSupport.at} stats={stats} />
+                    )}
                     <div className="mt-6 flex gap-3">
                       <button type="button" className={OUTLINE_BUTTON} onClick={onSaveCard} disabled={isSaving}>
                         {t('donate.saveCard')}

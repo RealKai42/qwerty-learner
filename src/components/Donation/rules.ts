@@ -1,3 +1,4 @@
+import type { Keepsake } from './keepsake'
 import dayjs from 'dayjs'
 
 /** All practice so far, including the chapter that was just finished. */
@@ -33,7 +34,7 @@ export type InviteScene = {
 }
 
 export type DonationHistory = {
-  supports: { at: number; amount?: 6 | 12 | 36 | 50 | 66 | 'custom' }[]
+  supports: { at: number; amount?: 6 | 12 | 36 | 50 | 66 | 'custom'; keepsake?: Keepsake }[]
   /** Scene key to the time it was shown. */
   shown: Record<string, number>
   lastShownAt?: number
