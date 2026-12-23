@@ -8,7 +8,9 @@ export const TOOL_ICON = 'h-[18px] w-[18px]'
 /** The text beside a tool icon. English is longer, so it needs a wider window. */
 export const TOOL_LABEL = 'hidden lg:inline lg:[&:lang(en)]:hidden xl:[&:lang(en)]:inline'
 
-export const ICON_BUTTON = `flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-900 disabled:pointer-events-none disabled:opacity-30 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-gray-100 ${FOCUS_RING}`
+/** An icon button without a colour for the pointer, for the icons that bring their own. */
+export const COLORED_ICON_BUTTON = `flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-gray-500 transition-colors hover:bg-gray-100 disabled:pointer-events-none disabled:opacity-30 dark:text-gray-400 dark:hover:bg-gray-700 ${FOCUS_RING}`
+export const ICON_BUTTON = `${COLORED_ICON_BUTTON} hover:text-gray-900 dark:hover:text-gray-100`
 
 const BUTTON = `flex h-8 items-center justify-center whitespace-nowrap rounded-md px-3.5 text-sm font-medium transition-colors disabled:cursor-default disabled:opacity-40 ${FOCUS_RING}`
 export const PRIMARY_BUTTON = `${BUTTON} bg-indigo-600 text-white enabled:hover:bg-indigo-700 dark:bg-indigo-500 dark:enabled:hover:bg-indigo-400`
