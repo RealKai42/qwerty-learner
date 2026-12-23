@@ -5,7 +5,7 @@ import { useLayoutEffect, useRef, useState } from 'react'
 
 /** The number of words comes from src/resources/dictionary.ts, and every word is in its dictionary. */
 const DICTIONARIES = [
-  { name: '新概念', count: '900', word: 'umbrella', meaning: '伞' },
+  { name: '新概念 1', count: '900', word: 'umbrella', meaning: '伞' },
   { name: '高考', count: '3,893', word: 'keyboard', meaning: '键盘' },
   { name: '四级', count: '2,607', word: 'analyse', meaning: '分析；分解；解析' },
   { name: '六级', count: '2,345', word: 'vivid', meaning: '鲜艳的；生动的' },
@@ -15,9 +15,9 @@ const DICTIONARIES = [
   { name: '托福', count: '4,264', word: 'glacier', meaning: '冰川，冰河' },
   { name: 'GRE', count: '6,515', word: 'ubiquitous', meaning: '无处不在的' },
   { name: '商务英语', count: '2,753', word: 'negotiate', meaning: '谈判，商议' },
-  { name: '程序员', count: '1,700', word: 'asynchronous', meaning: '异步的' },
+  { name: '程序员', count: '1,700', word: 'compile', meaning: '编译，编辑，编纂' },
   { name: 'Linux', count: '575', word: 'chmod', meaning: '用来变更文件或目录的权限' },
-  { name: '日语 N5', count: '669', word: 'tomodachi', meaning: '友達' },
+  { name: '日语 N5', count: '669', word: 'tomodachi', meaning: '朋友' },
 ]
 const FIRST = 2
 

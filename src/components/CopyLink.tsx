@@ -35,8 +35,10 @@ async function copy(text: string): Promise<boolean> {
   }
 }
 
-/** Copies the address of the home page. */
-export function CopyLinkButton({ compact = false, className }: { compact?: boolean; className?: string }) {
+type CopyLinkButtonProps = { compact?: boolean; className?: string; onResult?: (isCopied: boolean) => void }
+
+/** Copies the address of the home page. The compact button has no room for a failure, so its parent shows the address then. */
+export function CopyLinkButton({ compact = false, className, onResult }: CopyLinkButtonProps) {
   const { t } = useTranslation()
   const [result, setResult] = useState<'copied' | 'failed'>()
 
@@ -49,7 +51,7 @@ export function CopyLinkButton({ compact = false, className }: { compact?: boole
   const label =
     result === 'copied'
       ? t('keyboard.copied')
-      : result === 'failed'
+      : result === 'failed' && !compact
       ? t('keyboard.copyFailed')
       : t(compact ? 'keyboard.copyShort' : 'keyboard.copyLink')
   const Icon = result === 'copied' ? IconCheck : IconCopy
@@ -58,7 +60,11 @@ export function CopyLinkButton({ compact = false, className }: { compact?: boole
     <button
       type="button"
       className={className ?? `gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} !h-11 min-w-[15rem] !rounded-lg !px-5 !text-base`}`}
-      onClick={async () => setResult((await copy(SITE_URL)) ? 'copied' : 'failed')}
+      onClick={async () => {
+        const isCopied = await copy(SITE_URL)
+        setResult(isCopied ? 'copied' : 'failed')
+        onResult?.(isCopied)
+      }}
     >
       <Icon className={compact ? 'h-4 w-4' : 'h-5 w-5'} aria-hidden />
       <span aria-live="polite">{label}</span>

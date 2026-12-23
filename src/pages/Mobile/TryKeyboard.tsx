@@ -2,8 +2,8 @@ import { playKeySound, preloadKeySound } from './keySound'
 import styles from './mobile.module.css'
 import { useReducedMotion } from './useReducedMotion'
 import classNames from 'classnames'
-import type { PointerEvent } from 'react'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import type { MutableRefObject, PointerEvent } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconRepeat from '~icons/tabler/repeat'
 
@@ -17,6 +17,8 @@ const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 const OPENING_LENGTH = 3
 const OPENING_DELAY = 900
 const OPENING_INTERVAL = 260
+/** Time for a finger that was already on its way to the last of those letters. */
+const OPENING_GRACE = 500
 const NEXT_WORD_DELAY = 1000
 const WRONG_DELAY = 600
 /** A finger that moved further than this was scrolling. */
@@ -35,6 +37,11 @@ function goToNextWord(state: State): State {
 function typeLetter(state: State, letter: string): State {
   // A fast typist does not wait for the next word to appear.
   if (state.phase === 'correct' && state.wordIndex < WORDS.length - 1) return typeLetter(goToNextWord(state), letter)
+  // The reader pressed the lit key just after the page had pressed it.
+  if (state.phase === 'opening' && state.typed.endsWith(letter)) return { ...state, phase: 'typing', startedAt: Date.now() }
+  // The first letter starts the word again without waiting. The others belong to the word that just failed.
+  if (state.phase === 'wrong' && letter === WORDS[state.wordIndex].name[0])
+    return typeLetter({ ...state, phase: 'typing', typed: '' }, letter)
   if (state.phase !== 'opening' && state.phase !== 'typing') return state
   const { name } = WORDS[state.wordIndex]
   const startedAt = state.startedAt ?? Date.now()
@@ -52,16 +59,34 @@ function typeLetter(state: State, letter: string): State {
   }
 }
 
-type KeyProps = { letter: string; isNext: boolean; isDown: boolean; onPress: (letter: string) => void }
+type HeldKey = { letter: string; pointerId: number; x: number; y: number }
 
-function Key({ letter, isNext, isDown, onPress }: KeyProps) {
-  const start = useRef<{ x: number; y: number }>()
+type KeyProps = {
+  letter: string
+  isNext: boolean
+  isDown: boolean
+  held: MutableRefObject<HeldKey | undefined>
+  onPress: (letter: string) => void
+}
 
+function Key({ letter, isNext, isDown, held, onPress }: KeyProps) {
   // Browsers skip the click when two thumbs overlap, so the key listens to the finger itself.
+  // It types when the finger leaves, because a finger that is down may still start to scroll.
+  const onPointerDown = (e: PointerEvent) => {
+    // A second thumb means that the first one was typing. Its letter comes first, whichever thumb leaves first.
+    if (held.current) onPress(held.current.letter)
+    held.current = { letter, pointerId: e.pointerId, x: e.clientX, y: e.clientY }
+  }
+
   const onPointerUp = (e: PointerEvent) => {
-    const from = start.current
-    start.current = undefined
-    if (from && Math.hypot(e.clientX - from.x, e.clientY - from.y) < TAP_DISTANCE) onPress(letter)
+    const key = held.current
+    if (key?.pointerId !== e.pointerId) return
+    held.current = undefined
+    if (Math.hypot(e.clientX - key.x, e.clientY - key.y) < TAP_DISTANCE) onPress(letter)
+  }
+
+  const onPointerCancel = (e: PointerEvent) => {
+    if (held.current?.pointerId === e.pointerId) held.current = undefined
   }
 
   return (
@@ -69,9 +94,9 @@ function Key({ letter, isNext, isDown, onPress }: KeyProps) {
       type="button"
       className={classNames(styles.key, isNext && styles.keyNext, isDown && styles.keyDown)}
       tabIndex={isNext ? 0 : -1}
-      onPointerDown={(e) => (start.current = { x: e.clientX, y: e.clientY })}
+      onPointerDown={onPointerDown}
       onPointerUp={onPointerUp}
-      onPointerCancel={() => (start.current = undefined)}
+      onPointerCancel={onPointerCancel}
       onClick={(e) => {
         // A click without a pointer comes from a keyboard or a screen reader.
         if (e.detail === 0) onPress(letter)
@@ -90,15 +115,23 @@ export default function TryKeyboard({ sound }: TryKeyboardProps) {
   const isMotionReduced = useReducedMotion()
   const [state, setState] = useState<State>(START)
   const [isSoundOn, setIsSoundOn] = useState(true)
+  const held = useRef<HeldKey>()
   const [openingKey, setOpeningKey] = useState<string>()
   const { phase, wordIndex, typed, hits, misses, seconds } = state
   const word = WORDS[wordIndex]
   const canType = phase === 'typing' || phase === 'opening'
 
+  const latestState = useRef(state)
+  useLayoutEffect(() => {
+    latestState.current = state
+  }, [state])
+
   useEffect(() => preloadKeySound(sound), [sound])
 
   const press = useCallback(
     (letter: string) => {
+      // A key that does nothing stays silent.
+      if (typeLetter(latestState.current, letter) === latestState.current) return
       if (isSoundOn) void playKeySound(sound)
       setState((state) => typeLetter(state, letter))
     },
@@ -108,9 +141,16 @@ export default function TryKeyboard({ sound }: TryKeyboardProps) {
   useEffect(() => {
     if (phase !== 'opening') return
     const opening = WORDS[0].name.slice(0, OPENING_LENGTH)
-    if (typed === opening || isMotionReduced) {
+    if (isMotionReduced) {
       setState((state) => ({ ...state, phase: 'typing', typed: opening }))
       return
+    }
+    if (typed.length >= opening.length) {
+      const timer = window.setTimeout(
+        () => setState((state) => (state.phase === 'opening' ? { ...state, phase: 'typing' } : state)),
+        OPENING_GRACE,
+      )
+      return () => window.clearTimeout(timer)
     }
     const letter = opening[typed.length]
     const timer = window.setTimeout(
@@ -212,7 +252,7 @@ export default function TryKeyboard({ sound }: TryKeyboardProps) {
         {ROWS.map((row) => (
           <div key={row} className={styles.row}>
             {row.split('').map((letter) => (
-              <Key key={letter} letter={letter} isNext={letter === nextLetter} isDown={letter === openingKey} onPress={press} />
+              <Key key={letter} letter={letter} isNext={letter === nextLetter} isDown={letter === openingKey} held={held} onPress={press} />
             ))}
           </div>
         ))}

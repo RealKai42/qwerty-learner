@@ -13,7 +13,7 @@
   --body-top: #fdfdfd;
   --body-bottom: #e6e7e9;
   --body-edge: rgba(255, 255, 255, 0.95);
-  --body-print: #6a6d73;
+  --body-print: #5a5d63;
   --cap-top: #fff;
   --cap-mid: #f4f4f5;
   --cap-low: #d6d8db;
@@ -39,7 +39,7 @@
   --ink: #f2f2f3;
   --ink-2: #a3a6ad;
   --line: rgba(255, 255, 255, 0.14);
-  --signal: #6d66f5;
+  --signal: #5f57ee;
   --body-top: #35373b;
   --body-bottom: #232427;
   --body-edge: rgba(255, 255, 255, 0.16);
@@ -111,6 +111,27 @@
   border-color: var(--line);
 }
 
+.failed {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  margin: 0;
+  padding: 10px 22px 12px;
+  border-bottom: 1px solid var(--line);
+  background: var(--ground);
+  color: var(--ink-2);
+  font-weight: 400;
+  font-size: 14px;
+  text-align: center;
+}
+
+.failed .address {
+  display: block;
+  margin-top: 2px;
+  font-size: 17px;
+}
+
 .copyCompact {
   display: flex;
   align-items: center;
@@ -146,10 +167,11 @@
 .display {
   position: relative;
   display: flex;
-  height: 136px;
+  min-height: 136px;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-end;
+  padding: 12px 14px 9px;
   overflow: hidden;
   border-radius: 17px;
   background: var(--glass);
@@ -168,7 +190,8 @@
 }
 
 .word {
-  margin: -14px 0 0;
+  margin: auto 0 0;
+  overflow-wrap: anywhere;
   font-family: 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;
   font-size: 44px;
   line-height: 1.15;
@@ -209,15 +232,15 @@
 }
 
 .hint {
-  position: absolute;
-  bottom: 9px;
-  margin: 0;
+  min-height: 1.4em;
+  margin: 8px 0 0;
   color: #a9a4ff;
   font-size: 13px;
   line-height: 1.4;
 }
 
 .finish {
+  margin: auto 0;
   animation: appear 0.5s both;
 }
 
@@ -408,7 +431,7 @@
   padding: 80px 22px 72px;
 }
 
-.sound > * {
+.page .sound > * {
   max-width: 436px;
   margin-right: auto;
   margin-left: auto;
@@ -628,21 +651,24 @@
 }
 
 .radio .display {
-  height: 172px;
+  min-height: 172px;
+  justify-content: flex-start;
+  padding-bottom: 20px;
 }
 
 .radio .word {
-  margin: 12px 0 0;
+  margin: auto 0 0;
   color: #fff;
   font-size: clamp(32px, 10vw, 40px);
 }
 
+.radio .meaning {
+  margin-bottom: auto;
+}
+
 .station {
-  position: absolute;
-  top: 12px;
-  right: 18px;
-  left: 18px;
   display: flex;
+  align-self: stretch;
   justify-content: space-between;
   margin: 0;
   color: #b3b6bd;
@@ -680,13 +706,26 @@
   position: relative;
   display: flex;
   overflow-x: auto;
-  padding: 0 calc(50% - 44px);
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
 }
 
 .scale::-webkit-scrollbar {
   display: none;
+}
+
+/* The marks go on past the first and the last dictionary. */
+.scale::before,
+.scale::after {
+  width: calc(50% - 44px);
+  height: 9px;
+  flex: none;
+  background: linear-gradient(90deg, var(--body-print) 1px, transparent 1px) right -8.3px top / 8.8px 9px repeat-x;
+  content: '';
+}
+
+.scale::after {
+  background-position: -0.5px 0;
 }
 
 .scale button {
@@ -837,6 +876,14 @@
   padding: 10px 0;
 }
 
+.record {
+  display: block;
+  margin-top: 22px;
+  color: var(--ink-2);
+  font-size: 13px;
+  text-align: center;
+}
+
 @keyframes shake {
   25% {
     transform: translateX(-7px);
@@ -872,10 +919,17 @@
     margin-top: 16px;
   }
   .hero .display {
-    height: 118px;
+    min-height: 118px;
+    padding-bottom: 6px;
   }
   .hero .open {
     margin-top: 20px;
+  }
+}
+
+@media (max-height: 600px) and (max-width: 420px) {
+  .hero .open {
+    margin-top: 12px;
   }
 }
 

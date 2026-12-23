@@ -35,7 +35,7 @@ const SCREENSHOTS = [
     light: resultLight,
     dark: resultDark,
     title: 'Qwerty Learner 练完一章后的成绩',
-    detail: '每章都有成绩。打错的词自动进错题本，随时再练。',
+    detail: '每章都有成绩，错词自动进错题本。',
   },
 ]
 
@@ -48,13 +48,18 @@ const PRESS = [
   },
   { name: '免費資源網', date: '2024-02-05', quote: '兼具易用性和便利性，值得推薦', url: 'https://free.com.tw/qwerty-learner/' },
   { name: '就是教不落', date: '2024-01-18', quote: '相當的實用而且方便', url: 'https://steachs.com/archives/64817' },
-  { name: '少数派', date: '2021-07-02', quote: 'Matrix 首页推荐', url: 'https://sspai.com/post/67535' },
+  {
+    name: '少数派 Matrix 首页推荐文章',
+    date: '2021-07-02',
+    quote: '除了 TypingClub，还有这几款打字网站值得推荐',
+    url: 'https://sspai.com/post/67535',
+  },
 ]
 
 const COMMENTS = [
   { quote: '打起来有点上瘾是怎么回事？', source: 'GitHub，2021 年', url: `${REPOSITORY_URL}/issues/42` },
   { quote: '有点像小时候练打汉字的软件，很不错', source: 'V2EX，2021 年', url: 'https://www.v2ex.com/t/752050' },
-  { quote: '非常惊人的背诵和肌肉记忆效率。', source: 'GitHub，2023 年', url: `${REPOSITORY_URL}/issues/42` },
+  { quote: '非常惊人的背诵和肌肉记忆效率', source: 'GitHub，2023 年', url: `${REPOSITORY_URL}/issues/42` },
 ]
 
 const NUMBERS = [
@@ -222,6 +227,9 @@ export default function MobilePage() {
             <ExternalLink href={VSCODE_URL}>VS Code 插件</ExternalLink>
             <ExternalLink href={REPOSITORY_URL}>GitHub</ExternalLink>
           </nav>
+          <ExternalLink href="https://beian.miit.gov.cn/" className={styles.record}>
+            鲁ICP备2022030649号
+          </ExternalLink>
         </section>
       </main>
     </div>

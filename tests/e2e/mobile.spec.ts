@@ -206,6 +206,36 @@ test('the phone page lets the reader type two words', async ({ page }) => {
   await expect(device.getByLabel('muscle')).toBeVisible()
 })
 
+test('the phone page keeps the order of overlapping thumbs and forgives an early press', async ({ page }) => {
+  await openOnTouchDevice(page, phone)
+  const device = page.getByRole('region', { name: '试打一个单词' })
+  const send = (letter: string, type: string, pointerId: number) =>
+    device.getByRole('button', { name: letter, exact: true }).dispatchEvent(type, { pointerId, clientX: 10, clientY: 10, bubbles: true })
+
+  // The page types s last. The reader's own tap on s right after it is not a mistake.
+  await device.evaluate(async (element) => {
+    const find = (letter: string) => [...element.querySelectorAll('button')].find((button) => button.textContent === letter)
+    while (find('c')?.tabIndex !== 0) await new Promise(requestAnimationFrame)
+    for (const type of ['pointerdown', 'pointerup']) find('s')?.dispatchEvent(new PointerEvent(type, { pointerId: 1, bubbles: true }))
+  })
+  await expect(device.locator('button[tabindex="0"]', { hasText: 'c' })).toBeVisible()
+
+  await send('c', 'pointerdown', 1)
+  await send('l', 'pointerdown', 2)
+  await send('l', 'pointerup', 2)
+  await send('c', 'pointerup', 1)
+  await expect(device.locator('button[tabindex="0"]', { hasText: 'e' })).toBeVisible()
+})
+
+test('the small copy button shows the address when copying fails', async ({ page, baseURL }) => {
+  await recordCopiedText(page, false)
+  await openOnTouchDevice(page, phone)
+  await page.getByRole('heading', { name: '在电脑上，是这样' }).scrollIntoViewIfNeeded()
+  await page.getByRole('banner').getByRole('button', { name: '复制链接', exact: true }).click()
+  await expect(page.getByRole('alert')).toContainText(`${baseURL}/`)
+  await expect(page.getByRole('alert')).toBeInViewport()
+})
+
 test('the phone page tunes to another dictionary', async ({ page }) => {
   await openOnTouchDevice(page, phone)
   await expect(page.getByText('2,607 词')).toBeVisible()
