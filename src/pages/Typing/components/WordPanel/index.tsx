@@ -4,10 +4,11 @@ import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
+import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
-import { usePrefetchPronunciationSound } from '@/hooks/usePronunciation'
-import { isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, reviewModeInfoAtom } from '@/store'
+import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
+import { currentDictInfoAtom, isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, reviewModeInfoAtom } from '@/store'
 import type { Word } from '@/typings'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
@@ -20,6 +21,7 @@ export default function WordPanel() {
   const isShowPrevAndNextWord = useAtomValue(isShowPrevAndNextWordAtom)
   const [wordComponentKey, setWordComponentKey] = useState(0)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
+  const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const { times: loopWordTimes } = useAtomValue(loopWordConfigAtom)
   // Looping the same word keeps this index. Skip, previous, and a new chapter do not.
   useEffect(() => {
@@ -31,7 +33,7 @@ export default function WordPanel() {
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
-  usePrefetchPronunciationSound(nextWord?.name, nextWord?.notation)
+  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, state.isTyping)
 
   const reloadCurrentWordComponent = useCallback(() => {
     setWordComponentKey((old) => old + 1)
