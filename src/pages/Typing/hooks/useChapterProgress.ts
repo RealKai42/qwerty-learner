@@ -15,7 +15,7 @@ export function useChapterProgress(words: WordWithIndex[], state: TypingState) {
   const isReviewMode = useAtomValue(isReviewModeAtom)
   const [, setProgress] = useAtom(chapterProgressAtom)
 
-  const { index, words: practiceWords } = state.chapterData
+  const { index, words: practiceWords, wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds } = state.chapterData
   const { isFinished } = state
 
   useEffect(() => {
@@ -23,12 +23,19 @@ export function useChapterProgress(words: WordWithIndex[], state: TypingState) {
     if (isReviewMode || words.length === 0 || !practiceWords.includes(words[0])) return
 
     if (index > 0 && !isFinished) {
-      setProgress({ dictId, chapter, index, order: practiceWords.map((word) => word.index) })
+      setProgress({
+        dictId,
+        chapter,
+        index,
+        order: practiceWords.map((word) => word.index),
+        stats: { wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds, time: state.timerData.time },
+      })
     } else {
       setProgress((old) => (old?.dictId === dictId && old.chapter === chapter ? null : old))
     }
+    // The counts and the time are saved with the next word or mistake, not on every key and tick.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [index, practiceWords, isFinished])
+  }, [index, practiceWords, isFinished, wrongCount, wordRecordIds])
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
   return useCallback(() => {
@@ -36,9 +43,9 @@ export function useChapterProgress(words: WordWithIndex[], state: TypingState) {
     const progress = store.get(chapterProgressAtom)
     if (isReviewMode || !progress || progress.dictId !== dictId || progress.chapter !== chapter) return null
 
-    const { order, index } = progress
+    const { order, index, stats } = progress
     const isSameChapter = order.length === words.length && new Set(order).size === words.length && order.every((i) => i in words)
     if (!isSameChapter || !(index in words)) return null
-    return { words: order.map((i) => words[i]), index }
+    return { words: order.map((i) => words[i]), index, stats: stats?.userInputLogs.length === words.length ? stats : undefined }
   }, [store, isReviewMode, dictId, chapter, words])
 }
