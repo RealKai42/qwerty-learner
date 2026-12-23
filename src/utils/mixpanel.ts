@@ -56,22 +56,20 @@ export function recordErrorBookAction(type: errorBookType) {
   mixpanel.track('error-book', props)
 }
 
-export type donateCardInfo = {
-  type: 'donate' | 'dismiss'
-  chapterNumber: number
-  wordNumber: number
-  sumWrongCount: number
-  dayFromFirstWord: number
-  dayFromQwerty: number
-  amount: number
+export type DonationSource = 'invite' | 'footer' | 'resultScreen'
+export type DonationEvent = {
+  action: 'show' | 'amount' | 'confirm' | 'close' | 'mute' | 'save-card' | 'open-card'
+  source: DonationSource
+  /** The moment of the invitation, such as words:1000. It never names a word or a dictionary. */
+  scene?: string
+  amount?: number | 'custom'
+  /** The amount was preselected and the user kept it. */
+  isDefaultAmount?: boolean
+  isSupporter: boolean
 }
 
-export function reportDonateCard(info: donateCardInfo) {
-  const props = {
-    ...info,
-  }
-
-  mixpanel.track('donate-card', props)
+export function recordDonationAction(event: DonationEvent) {
+  mixpanel.track('donation', event)
 }
 
 /**

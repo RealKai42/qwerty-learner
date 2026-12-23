@@ -1,4 +1,4 @@
-import { DonatingCard } from '../DonatingCard'
+import { DonationDialog, donationDialogAtom } from '../Donation'
 import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
@@ -6,19 +6,19 @@ import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
-import { useAtom } from 'jotai'
+import { useAtom, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import type React from 'react'
 import { useCallback, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
+import IconDonationHouse from '~icons/my-icons/donation-house'
 import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
 import IconXiaoHongShuOutline from '~icons/my-icons/xiaohongshu-outline'
 import IconGithub from '~icons/tabler/brand-github'
 import IconVscode from '~icons/tabler/brand-vscode'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconBrandX from '~icons/tabler/brand-x'
-import IconCoffee from '~icons/tabler/coffee'
 import IconFlag from '~icons/tabler/flag-3'
 import IconLink from '~icons/tabler/link'
 import IconMail from '~icons/tabler/mail'
@@ -28,23 +28,25 @@ const panels = [
   { type: 'redBook', icon: IconXiaoHongShuOutline, color: 'hover:text-red-500 dark:hover:text-red-400' },
   { type: 'community', icon: IconWechat, color: 'hover:text-green-600 dark:hover:text-green-400' },
   { type: 'vsc', icon: IconVscode, color: 'hover:text-sky-600 dark:hover:text-sky-400' },
-  { type: 'donate', icon: IconCoffee, color: 'hover:text-amber-600 dark:hover:text-amber-400' },
+  { type: 'donate', icon: IconDonationHouse, color: 'hover:text-amber-600 dark:hover:text-amber-400' },
 ] as const
 
 const Footer: React.FC = () => {
   const { t } = useTranslation()
   const [infoPanelState, setInfoPanelState] = useAtom(infoPanelStateAtom)
+  const setDonationDialog = useSetAtom(donationDialogAtom)
   const navigate = useNavigate()
 
   // Going back in the browser leaves the page with its panel. The next page must not open with it.
-  useEffect(() => () => setInfoPanelState({ donate: false, vsc: false, community: false, redBook: false }), [setInfoPanelState])
+  useEffect(() => () => setInfoPanelState({ vsc: false, community: false, redBook: false }), [setInfoPanelState])
 
   const handleOpenInfoPanel = useCallback(
     (modalType: InfoPanelType) => {
       recordOpenInfoPanelAction(modalType, 'footer')
-      setInfoPanelState((state) => ({ ...state, [modalType]: true }))
+      if (modalType === 'donate') setDonationDialog({ source: 'footer' })
+      else setInfoPanelState((state) => ({ ...state, [modalType]: true }))
     },
-    [setInfoPanelState],
+    [setDonationDialog, setInfoPanelState],
   )
 
   const handleCloseInfoPanel = useCallback(
@@ -56,25 +58,7 @@ const Footer: React.FC = () => {
 
   return (
     <>
-      <InfoPanel
-        openState={infoPanelState.donate}
-        title="Buy us a coffee"
-        icon={IconCoffee}
-        buttonClassName="bg-amber-500 hover:bg-amber-400"
-        iconClassName="text-amber-500 bg-amber-100 dark:text-amber-300 dark:bg-amber-500"
-        onClose={() => handleCloseInfoPanel('donate')}
-      >
-        <p className="indent-4 text-sm text-gray-500 dark:text-gray-300">
-          {t('footer.donateThanks')}
-          <br />
-          {t('footer.donateUse')}
-          <br />
-        </p>
-        <br />
-        <p className="indent-4 text-sm text-gray-700 dark:text-gray-200">{t('footer.donateBelief')}</p>
-        <br />
-        <DonatingCard />
-      </InfoPanel>
+      <DonationDialog />
 
       <InfoPanel
         openState={infoPanelState.vsc}

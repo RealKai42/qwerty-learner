@@ -10,7 +10,7 @@ import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
-import { DonateCard } from '@/components/DonateCard'
+import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import i18n from '@/i18n'
@@ -73,7 +73,8 @@ const App: React.FC = () => {
     }
   }, [dispatch])
 
-  const isInfoPanelOpen = Object.values(useAtomValue(infoPanelStateAtom)).some(Boolean)
+  const isDonationOpen = useAtomValue(donationDialogAtom) !== null
+  const isInfoPanelOpen = Object.values(useAtomValue(infoPanelStateAtom)).some(Boolean) || isDonationOpen
   useEffect(() => {
     if (isInfoPanelOpen) dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
   }, [isInfoPanelOpen, dispatch])
@@ -148,10 +149,10 @@ const App: React.FC = () => {
   }, [isLoadingDict])
 
   useConfetti(state.isFinished && state.chapterData.correctCount > 0)
+  useDonationInvite(state)
 
   return (
     <TypingContext.Provider value={{ state: state, dispatch }}>
-      {state.isFinished && <DonateCard />}
       {state.isFinished && <ResultScreen />}
       <Layout>
         <Header>

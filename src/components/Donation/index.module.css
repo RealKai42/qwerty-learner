@@ -1,0 +1,81 @@
+/* 画里的灯、灯塔、邮戳等都是 SVG 字符串里的类名，所以用 :global。减少动态效果时直接显示完整画面。 */
+.title:lang(zh) {
+  font-family: Qserif, Qtitle, serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .play :global(.lamp) {
+    animation: lamp 0.5s backwards;
+    animation-delay: calc(0.5s + var(--i) * 26ms);
+  }
+  .play :global(.beam) {
+    animation: lamp 1.4s 1.6s backwards;
+  }
+
+  .picture {
+    animation: up 0.7s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+  .picture :global(.rb) {
+    animation: ribbon 1ms linear backwards;
+    animation-delay: calc(0.35s + var(--f) * 1.3s);
+  }
+  .picture :global(.mark) {
+    animation: mark 0.26s 0.95s cubic-bezier(0.5, 0, 0.9, 0.6) backwards;
+  }
+  .picture [data-design='cat'] svg {
+    animation: thud 0.22s 1.2s;
+  }
+  .picture :global(.eyes) {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: blink 4.2s infinite;
+  }
+
+  .goodbye {
+    animation: up 0.38s cubic-bezier(0.2, 0.9, 0.3, 1.1) backwards;
+  }
+}
+
+@keyframes lamp {
+  from {
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  55% {
+    opacity: 0.35;
+  }
+}
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+@keyframes ribbon {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes mark {
+  from {
+    opacity: 0;
+    transform: scale(2.3);
+  }
+}
+@keyframes thud {
+  40% {
+    transform: translateY(4px) rotate(-0.7deg);
+  }
+}
+@keyframes blink {
+  0%,
+  95%,
+  100% {
+    scale: 1 1;
+  }
+  97.5% {
+    scale: 1 0.1;
+  }
+}
