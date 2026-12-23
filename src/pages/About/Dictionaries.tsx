@@ -1,10 +1,9 @@
 import { FeatureGroup, PANEL_COLOR } from './FeatureCard'
-import { getDictionaryDescription, getDictionaryNameParts } from '@/i18n/dictionary'
+import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
 import { searchDictionaries } from '@/pages/Gallery-N/searchDictionaries'
 import { arrangedTabs, getShelfPosition } from '@/pages/Gallery-N/shelves'
 import { dictionaries } from '@/resources/dictionary'
 import type { DictionaryTab } from '@/resources/dictionaryShelves'
-import type { Dictionary } from '@/typings'
 import IconSearch from '~icons/tabler/search'
 
 const QUERY = '人教版三年级'
@@ -26,18 +25,6 @@ const countDictionaries = (tabs: DictionaryTab['icon'][]) =>
 const roundedCount = Math.floor((dictionaries.length - 1) / 10) * 10
 const entryCount = Math.floor(dictionaries.reduce((sum, { length }) => sum + length, 0) / 10_000)
 
-/** In a narrow card, the set is cut and not the volume, which tells the books apart. */
-function DictionaryName({ dictionary }: { dictionary: Dictionary }) {
-  const { set, volume, note } = getDictionaryNameParts(dictionary)
-  return (
-    <p className="flex whitespace-pre text-sm font-medium text-gray-900 dark:text-gray-100 min-[420px]:text-[15px] md:text-base">
-      <span className="truncate">{set}</span>
-      <span className="shrink-0">{volume}</span>
-      <span className="truncate">{note}</span>
-    </p>
-  )
-}
-
 /** The numbers and the result of the search come from the dictionaries, so they stay right when more are added. */
 export default function Dictionaries() {
   const results = searchDictionaries(QUERY)
@@ -48,7 +35,7 @@ export default function Dictionaries() {
       description={`从小学课本到 GRE，加起来 ${entryCount} 万个词条。搜一下，马上开始。`}
     >
       <div className={`rounded-[20px] p-[18px] md:col-span-2 md:p-9 ${PANEL_COLOR}`}>
-        <div className="mb-[18px] flex h-12 items-center gap-2.5 rounded-xl border border-indigo-500 bg-white px-3.5 text-base text-gray-900 ring-4 ring-indigo-50 dark:border-indigo-400 dark:bg-gray-800 dark:text-gray-100 dark:ring-indigo-500/20 md:h-[52px] md:px-[18px] md:text-lg">
+        <div className="mb-[18px] flex min-h-[48px] items-center gap-2.5 rounded-xl border border-indigo-500 bg-white px-3.5 text-base text-gray-900 ring-4 ring-indigo-50 dark:border-indigo-400 dark:bg-gray-800 dark:text-gray-100 dark:ring-indigo-500/20 md:min-h-[52px] md:px-[18px] md:text-lg">
           <IconSearch className="h-[1.2em] w-[1.2em] shrink-0 text-gray-500 dark:text-gray-400" />
           {QUERY}
           <span className="ml-auto whitespace-nowrap text-[15px] text-gray-500 dark:text-gray-400">{results.length} 本词典</span>
@@ -59,7 +46,9 @@ export default function Dictionaries() {
               key={dictionary.id}
               className="rounded-xl border border-gray-200 bg-white px-3 py-3 text-[13px] text-gray-500 first:border-indigo-500 first:ring-1 first:ring-indigo-500 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:first:border-indigo-400 md:px-4 md:py-3.5 max-md:[&:nth-child(n+5)]:hidden"
             >
-              <DictionaryName dictionary={dictionary} />
+              <p className="line-clamp-2 break-keep text-sm font-medium text-gray-900 dark:text-gray-100 min-[420px]:text-[15px] md:text-base">
+                {getDictionaryName(dictionary)}
+              </p>
               <p className="truncate">{getDictionaryDescription(dictionary)}</p>
               <p className="mt-3">{dictionary.length} 词</p>
             </li>
@@ -68,7 +57,7 @@ export default function Dictionaries() {
       </div>
       <ul className="divide-y divide-gray-200 px-1 dark:divide-gray-700 md:col-span-2 md:grid md:grid-cols-3 md:gap-7 md:divide-y-0 md:px-2 md:pt-3 lg:grid-cols-6">
         {GROUPS.map(({ name, examples, tabs }) => (
-          <li key={name} className="grid grid-cols-[84px_1fr] items-baseline py-3.5 md:block md:py-0">
+          <li key={name} className="grid grid-cols-[minmax(84px,auto)_1fr] items-baseline py-3.5 md:block md:py-0">
             <p className="text-xl font-bold tracking-tight text-gray-900 dark:text-gray-100 md:text-[26px]">{countDictionaries(tabs)} 本</p>
             <div>
               <h3 className="text-[17px] font-semibold text-gray-900 dark:text-gray-100 md:mt-0.5">{name}</h3>

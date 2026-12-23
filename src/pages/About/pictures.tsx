@@ -133,7 +133,7 @@ export function ReviewPicture() {
   return (
     <div className={`${PICTURE} px-3.5 pb-3.5 pt-5 text-center lg:p-6`}>
       <p className={PICTURE_TITLE}>今日复习</p>
-      <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">今天练了 20 词，连续 17 天</p>
+      <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">今天练了 20 词 · 连续 17 天</p>
       <ol className="my-5 grid grid-cols-6 text-xs text-gray-500 dark:text-gray-400 min-[360px]:text-sm lg:my-6">
         {REVIEW_INTERVALS.map((days, index) => {
           const isDone = index < REVIEWS_DONE
@@ -178,12 +178,11 @@ export function MistakesPicture() {
       className={`${PICTURE} divide-y divide-gray-200 px-3 py-1 text-[12.5px] text-gray-600 dark:divide-gray-700 dark:text-gray-300 min-[360px]:px-4 min-[360px]:text-sm lg:px-6 lg:py-1.5 lg:text-[15px]`}
     >
       {MISTAKES.map(({ word, translation, count }) => (
-        <li
-          key={word}
-          className="grid grid-cols-[78px_1fr_auto] items-center gap-2 whitespace-nowrap py-3 min-[360px]:grid-cols-[104px_1fr_auto] lg:grid-cols-[128px_1fr_auto] lg:gap-3"
-        >
-          <span className="font-mono text-[13.5px] text-gray-900 dark:text-gray-100 min-[360px]:text-base lg:text-lg">{word}</span>
-          <span className="truncate">{translation}</span>
+        <li key={word} className="flex items-center gap-2 whitespace-nowrap py-3 lg:gap-3">
+          <span className="min-w-[78px] shrink-0 font-mono text-[13.5px] text-gray-900 dark:text-gray-100 min-[360px]:min-w-[104px] min-[360px]:text-base lg:min-w-[128px] lg:text-lg">
+            {word}
+          </span>
+          <span className="min-w-0 flex-1 truncate">{translation}</span>
           <span className="text-red-600 dark:text-red-400">错 {count} 次</span>
         </li>
       ))}
