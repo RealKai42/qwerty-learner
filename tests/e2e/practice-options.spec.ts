@@ -172,7 +172,7 @@ test.describe('keys on the results', () => {
     await expect(results(page)).toBeHidden()
   })
 
-  test('Enter does not start the timer after the last chapter', async ({ page }) => {
+  test('Enter opens the dictionaries after the last chapter', async ({ page }) => {
     await setStorage(page, { currentChapter: Math.ceil(cet4.length / 20) - 1 })
     await page.goto('/')
     await expect.poll(() => readWord(page)).not.toBe('')
@@ -180,8 +180,7 @@ test.describe('keys on the results', () => {
     await expect(page.getByText(/按任意键/)).toBeHidden()
     await skipToResults(page, cet4.length % 20 || 20)
     await page.keyboard.press('Enter')
-    await expect(page.getByRole('button', { name: '开始', exact: true })).toBeAttached()
-    await expect(page.getByRole('button', { name: '暂停', exact: true })).toHaveCount(0)
+    await expect(page).toHaveURL(/gallery/)
   })
 
   test('Space and Enter stay in a dialog above the results', async ({ page }) => {

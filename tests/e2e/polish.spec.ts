@@ -140,3 +140,40 @@ test('says when a word cannot be read aloud', async ({ page }) => {
   await button.hover()
   await expect(page.getByText('发音加载失败，请检查网络').first()).toBeVisible()
 })
+
+test('the arrival of the dictionary does not restart a word in the first chapter', async ({ page }) => {
+  let deliver = () => undefined as void
+  const isDelivered = new Promise<void>((resolve) => (deliver = resolve))
+  await page.route('**/dicts/**', async (route) => {
+    await isDelivered
+    await route.continue()
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await type(page, 'can')
+
+  const response = page.waitForResponse('**/dicts/**')
+  deliver()
+  await (await response).finished()
+  await page.waitForTimeout(300)
+  await type(page, 'cel')
+  await expect.poll(() => readWord(page)).toBe('explosive')
+})
+
+test('the buttons of the results fit a low window', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 480 })
+  await setStorage(page, { currentChapter: 130 })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  const button = page.getByRole('button', { name: '选择其他词典' })
+  for (let i = 0; i < 20 && !(await button.isVisible()); i += 1) {
+    const word = await readWord(page)
+    await type(page, word)
+    await expect.poll(async () => (await button.isVisible()) || (await readWord(page)) !== word).toBe(true)
+  }
+  await expect(button).toBeInViewport({ ratio: 1 })
+})
