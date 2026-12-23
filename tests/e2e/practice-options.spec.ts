@@ -29,9 +29,11 @@ test.describe('keeping the input after a mistake', () => {
     await expect(wrongLetters(page)).toHaveCount(1)
     await page.waitForTimeout(500)
     expect(await readWord(page)).toBe('cancel')
+    await expect(page.getByText('按退格键修改')).toBeVisible()
 
     for (let i = 0; i < 5; i += 1) await page.keyboard.press('Backspace')
     await expect(wrongLetters(page)).toHaveCount(0)
+    await expect(page.getByText('按退格键修改')).toBeHidden()
     await type(page, 'ancel')
     await expect.poll(() => readWord(page)).toBe('explosive')
   })
@@ -68,6 +70,33 @@ test.describe('pause after a word', () => {
     await expect.poll(() => readWord(page)).toBe('explosive')
     await type(page, 'e')
     await expect(wrongLetters(page)).toHaveCount(0)
+  })
+
+  test('does not count a late Space as a mistake', async ({ page }) => {
+    await setStorage(page, { wordCompletionPauseConfig: { isOpen: true, duration: 500, isOpenPronunciation: false } })
+    await start(page, 'cancel')
+    await type(page, 'cancel')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+    await page.keyboard.press('Space')
+    await type(page, 'e')
+    await expect(page.locator('span.font-mono.text-green-600')).toHaveCount(1)
+    await expect(wrongLetters(page)).toHaveCount(0)
+  })
+
+  test('keeps the finished word while practice is paused, without counting the time', async ({ page }) => {
+    await setStorage(page, { wordCompletionPauseConfig: { isOpen: true, duration: 2500, isOpenPronunciation: false } })
+    await start(page, 'cancel')
+    await type(page, 'cancel')
+    const time = page.getByText(/^\d+:\d\d$/)
+    const shown = await time.textContent()
+    await page.waitForTimeout(1500)
+    await expect(time).toHaveText(shown ?? '')
+
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(3000)
+    expect(await readWord(page)).toBe('cancel')
+    await page.keyboard.press('Enter')
+    await expect.poll(() => readWord(page)).toBe('explosive')
   })
 })
 

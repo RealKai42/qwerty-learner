@@ -1,5 +1,6 @@
 import { hotkeyConfigAtom } from '@/store'
 import type { HotkeyAction } from '@/utils/hotkeys'
+import { isDialogOpen } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useEffect, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -7,7 +8,9 @@ import { useHotkeys } from 'react-hotkeys-hook'
 /** Run the callback when the user presses the hotkey of the action. */
 export function useActionHotkey(action: HotkeyAction, callback: () => void) {
   const hotkey = useAtomValue(hotkeyConfigAtom)[action]
-  useHotkeys(hotkey, callback, { enabled: hotkey !== '', enableOnFormTags: true, preventDefault: true }, [callback])
+  useHotkeys(hotkey, callback, { enabled: hotkey !== '', enableOnFormTags: true, preventDefault: true, ignoreEventWhen: isDialogOpen }, [
+    callback,
+  ])
 }
 
 /** Report true while the hotkey is held, and false once any of its keys is released. */

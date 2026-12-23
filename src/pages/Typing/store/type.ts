@@ -51,4 +51,6 @@ export type TypingState = {
   isLoopSingleWord: boolean
   // 是否正在保存数据
   isSavingRecord: boolean
+  /** A finished word stays on show before the next one. */
+  isWordOnShow: boolean
 }

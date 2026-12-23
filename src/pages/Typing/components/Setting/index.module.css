@@ -82,3 +82,13 @@
   composes: block;
   @apply flex-row items-center justify-between;
 }
+
+:global(html.dark) .section-label,
+:global(html.dark) .block-label {
+  color: #e5e7eb;
+}
+
+:global(html.dark) .section-description,
+:global(html.dark) .switch-block > span {
+  color: #9ca3af;
+}
