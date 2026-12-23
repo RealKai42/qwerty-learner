@@ -133,7 +133,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const saveWordRecordRef = useRef(saveWordRecord)
   saveWordRecordRef.current = saveWordRecord
   const pendingRecordRef = useRef({
-    word: word.name,
+    word,
     wrongCount: 0,
     letterTimeArray: [] as number[],
     letterMistake: {} as WordState['letterMistake'],
@@ -144,7 +144,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     if (pending.saved || pending.wrongCount <= 0) return
     pending.saved = true
     saveWordRecordRef.current({
-      word: pending.word,
+      word: pending.word.name,
       wrongCount: pending.wrongCount,
       letterTimeArray: pending.letterTimeArray.slice(),
       letterMistake: structuredClone(pending.letterMistake),
@@ -155,9 +155,10 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   // a later effect would lose or misjudge a letter when the page renders slowly.
   useLayoutEffect(() => {
     const pending = pendingRecordRef.current
-    if (pending.word !== word.name) {
+    // Two words in a row can have the same name, so the names are not compared.
+    if (pending.word !== word) {
       pendingRecordRef.current = {
-        word: word.name,
+        word,
         wrongCount: 0,
         letterTimeArray: [],
         letterMistake: {},
@@ -167,7 +168,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     }
 
     pendingRecordRef.current = {
-      word: word.name,
+      word,
       wrongCount: wordState.wrongCount,
       letterTimeArray: wordState.letterTimeArray,
       letterMistake: wordState.letterMistake,
@@ -179,7 +180,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     return () => {
       savePendingRecord()
     }
-  }, [state.chapterData.index, word.name])
+  }, [state.chapterData.index, word])
 
   useLayoutEffect(() => {
     // Skipping the last word finishes the chapter without changing its name.
@@ -324,6 +325,30 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     }
   }, [word, isHoveringWord, isShowAnswerOnHover, wordDictationConfig.isOpen, state.isTyping, wordState.isFinished])
 
+  // A word that was on show at first was not typed from memory, even when dictation is on at its end.
+  const wasShownRef = useRef(false)
+  useLayoutEffect(() => {
+    wasShownRef.current = false
+  }, [word])
+  useLayoutEffect(() => {
+    if (!wordDictationConfig.isOpen && state.isTyping && !wordState.isFinished) wasShownRef.current = true
+  }, [word, wordDictationConfig.isOpen, state.isTyping, wordState.isFinished])
+
+  // The time of a pause is not typing time.
+  const pausedAtRef = useRef<number>()
+  useLayoutEffect(() => {
+    if (!state.isTyping) {
+      pausedAtRef.current = Date.now()
+      return
+    }
+    if (pausedAtRef.current === undefined) return
+    const pause = Date.now() - pausedAtRef.current
+    pausedAtRef.current = undefined
+    setWordState((state) => {
+      state.letterTimeArray = state.letterTimeArray.map((time) => time + pause)
+    })
+  }, [state.isTyping, setWordState])
+
   useHoldHotkey('peek', handleHoverWord)
   useActionHotkey('pronounce', () => {
     if (state.isTyping) wordPronunciationIconRef.current?.play()
@@ -444,8 +469,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           state.letterMistake[inputLength - 1] = [inputChar]
         }
 
-        const currentState = JSON.parse(JSON.stringify(state))
-        dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: currentState.letterMistake } })
+        // Only the new mistake: the chapter adds it to the ones it already has.
+        dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: { [inputLength - 1]: [inputChar] } } })
       })
 
       if (currentChapter === 0 && state.chapterData.index === 0 && wordState.wrongCount >= 3) {
@@ -484,6 +509,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         letterTimeArray: wordState.letterTimeArray,
         letterMistake: wordState.letterMistake,
         isPeeked: isPeekedRef.current,
+        dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
       })
     }
     if (!completionPauseConfig.isOpen) {

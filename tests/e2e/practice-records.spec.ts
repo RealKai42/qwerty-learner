@@ -1,0 +1,103 @@
+import { type Page, expect, readWord, test } from './setup'
+import { read, utils } from 'xlsx'
+
+const readTable = (page: Page, name: 'wordRecords' | 'chapterRecords') =>
+  page.evaluate(
+    (name) =>
+      new Promise<Record<string, unknown>[]>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const request = open.result.transaction(name).objectStore(name).getAll()
+          request.onsuccess = () => {
+            open.result.close()
+            resolve(request.result)
+          }
+        }
+      }),
+    name,
+  )
+
+/** Opens the practice with only these words. CET-6 is used, because the first chapter of CET-4 is built in. */
+async function openWords(page: Page, names: string[]) {
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+  await page.route('**/dicts/CET6_T.json', (route) =>
+    route.fulfill({ json: names.map((name) => ({ name, trans: ['释义'], usphone: '', ukphone: '' })) }),
+  )
+  await page.goto('/')
+}
+
+async function typeWord(page: Page, word: string) {
+  await expect.poll(() => readWord(page)).toBe(word)
+  await page.keyboard.type(word, { delay: 40 })
+}
+
+const result = (page: Page) => page.getByRole('region', { name: '练习结果' })
+
+test('a pause in the middle of a word is not typing time', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('can', { delay: 40 })
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')))
+  await expect(page.getByText(/按任意键/)).toBeVisible()
+  await page.waitForTimeout(3000)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type('cel', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('remote')
+  const [record] = await readTable(page, 'wordRecords')
+  expect(record.timing).toHaveLength(5)
+  expect(Math.max(...(record.timing as number[]))).toBeLessThan(2500)
+})
+
+test('two words in a row with the same name are both recorded, and so is their chapter', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'cancel')
+  await typeWord(page, 'remote')
+  await page.waitForTimeout(300)
+  await typeWord(page, 'remote')
+  await expect(result(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'chapterRecords')).length).toBe(1)
+  expect((await readTable(page, 'wordRecords')).map(({ word }) => word)).toEqual(['cancel', 'remote', 'remote'])
+})
+
+test('the export counts each mistake once', async ({ page }) => {
+  await openWords(page, ['cancel'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  for (let i = 0; i < 3; i++) {
+    await page.keyboard.press('z')
+    await page.waitForTimeout(500)
+  }
+  await typeWord(page, 'cancel')
+  const download = page.waitForEvent('download')
+  await result(page).getByRole('button', { name: /导出/ }).click()
+  const chunks: Buffer[] = []
+  for await (const chunk of await (await download).createReadStream()) chunks.push(chunk as Buffer)
+  const [row] = utils.sheet_to_json<Record<string, unknown>>(read(Buffer.concat(chunks)).Sheets['Data'])
+  expect(row).toMatchObject({ wrongCount: 3, wrongLetters: 'c:3' })
+})
+
+test('a record tells whether the word was typed from memory', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'salary'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('can', { delay: 40 })
+  // The first word was on show at first.
+  await page.keyboard.press('Control+v')
+  await page.keyboard.type('cel', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('______')
+  await page.waitForTimeout(300)
+  await page.keyboard.type('remote', { delay: 40 })
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(2)
+  await page.keyboard.press('Control+v')
+  await typeWord(page, 'salary')
+  await expect(result(page)).toBeVisible()
+  expect((await readTable(page, 'wordRecords')).map(({ word, dictation }) => [word, dictation])).toEqual([
+    ['cancel', undefined],
+    ['remote', 'hideAll'],
+    ['salary', undefined],
+  ])
+})

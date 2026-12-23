@@ -4,6 +4,7 @@ import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
+import type { WordDictationType } from '@/typings'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useAtomValue } from 'jotai'
@@ -94,12 +95,14 @@ export function useSaveWordRecord() {
       letterTimeArray,
       letterMistake,
       isPeeked = false,
+      dictation,
     }: {
       word: string
       wrongCount: number
       letterTimeArray: number[]
       letterMistake: LetterMistakes
       isPeeked?: boolean
+      dictation?: WordDictationType
     }) => {
       const timing = []
       for (let i = 1; i < letterTimeArray.length; i++) {
@@ -119,6 +122,7 @@ export function useSaveWordRecord() {
         letterMistake,
       )
       if (isPeeked) wordRecord.isPeeked = true
+      if (dictation) wordRecord.dictation = dictation
 
       let dbID = -1
       try {
