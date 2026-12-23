@@ -20,15 +20,26 @@ export const DictChapterButton = () => {
   const { t } = useTranslation()
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
-  const { dispatch } = useContext(TypingContext) ?? {}
+  const { state, dispatch } = useContext(TypingContext) ?? {}
   const wasTypingRef = useRef(false)
+  const shouldResumeRef = useRef(false)
   const chapterCount = currentDictInfo.chapterCount
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
   const chooseChapter = (chapter: number) => {
     setCurrentChapter(chapter)
-    if (wasTypingRef.current) dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
+    if (!wasTypingRef.current) return
+    if (chapter === currentChapter) dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
+    else shouldResumeRef.current = true
   }
+
+  // The words of the new chapter arrive a moment later. Going on before that would read the old word aloud again.
+  const words = state?.chapterData.words
+  useEffect(() => {
+    if (!shouldResumeRef.current || !words?.length) return
+    shouldResumeRef.current = false
+    dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
+  }, [words, dispatch])
 
   return (
     <div className="flex min-w-0 items-center">
