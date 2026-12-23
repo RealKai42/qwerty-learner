@@ -41,7 +41,9 @@ test.describe('with an English browser', () => {
 test('switches to English without losing the current practice', async ({ page }) => {
   await page.goto('/')
   await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hans')
+  await expect.poll(() => readWord(page)).toBe('cancel')
   await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
   await page.keyboard.type('can')
 
   await page.getByRole('button', { name: 'Switch to English' }).click()
@@ -76,7 +78,7 @@ test('shows and changes the shortcuts in English', async ({ page }) => {
   await page.keyboard.press('Control+j')
   await expect(page.getByRole('alert')).toContainText('is already used for “Play pronunciation”')
   await page.keyboard.press('Alt+d')
-  await expect(recorder).toHaveText('Alt + D')
+  await expect(recorder).toHaveText(/^(Alt|Option) \+ D$/)
 })
 
 test('switches the language from the settings', async ({ page }) => {
