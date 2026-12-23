@@ -140,5 +140,5 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
       total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
     }
   }
-  expect(total).toBe(394)
+  expect(total).toBe(424)
 })
