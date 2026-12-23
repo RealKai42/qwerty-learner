@@ -154,3 +154,22 @@ test('types a chapter, marks a mistake, reads each new word, and opens the next 
   await expect(page.getByRole('button', { name: '第 2 章' })).toBeVisible()
   await expect.poll(() => readWord(page)).not.toBe(FIRST_WORD)
 })
+
+test('opens the error book for a dictionary that stores a translation as one string', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('BJJuniorHigh')))
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).not.toBe('')
+  const word = await readWord(page)
+
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await page.keyboard.press(word[0] === 'x' ? 'z' : 'x')
+  await expect.poll(() => letterClass(page, 0)).toMatch(/text-red-600/)
+  await expect.poll(() => letterClass(page, 0)).toMatch(/text-gray-600/)
+  await typeWord(page, word)
+  await expect.poll(() => readWord(page)).not.toBe(word)
+
+  await page.getByTitle('查看错题本').click()
+  await expect(page.getByText('北京初中')).toBeVisible()
+  await expect(page.getByText(word, { exact: true })).toBeVisible()
+})

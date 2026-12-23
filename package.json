@@ -62,6 +62,7 @@
     "start": "vite",
     "build": "cross-env CI=false vite build --base=./",
     "test": "echo \"No tests\"",
+    "check:dicts": "node scripts/check-dicts.js",
     "test:e2e": "playwright test",
     "test:e2e:mainline": "playwright test -c playwright.mainline.config.ts",
     "lint": "eslint .",
