@@ -1,5 +1,7 @@
 import { getDictionaryName } from '@/i18n/dictionary'
-import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
+import { idDictionaryMap } from '@/resources/dictionary'
+import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { ChapterProgress } from '@/typings'
 import { getChapterName } from '@/utils'
@@ -11,9 +13,9 @@ import { useNavigate } from 'react-router-dom'
 export function useWordBookPractice() {
   const [practice, setPractice] = useAtom(wordBookPracticeAtom)
   const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
-  const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
-  const currentDictInfo = useAtomValue(currentDictInfoAtom)
-  const [progress, setProgress] = useAtom(chapterProgressAtom)
+  const setCurrentChapter = useSetAtom(currentChapterAtom)
+  const currentPlace = useAtomValue(currentPlaceAtom)
+  const setProgress = useSetAtom(chapterProgressAtom)
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const navigate = useNavigate()
 
@@ -34,18 +36,12 @@ export function useWordBookPractice() {
 
   const start = useCallback(
     (words: IWordBookEntry[]) => {
-      // The chapter is -1 while the mistakes of a dictionary are reviewed.
-      const chapter = Math.max(currentChapter, 0)
-      const place = {
-        dictId: currentDictId,
-        chapter,
-        progress,
-        name: `${getDictionaryName(currentDictInfo)} ${getChapterName(currentDictInfo, chapter)}`,
-      }
-      setPractice((old) => ({ words, previous: isPracticing ? old.previous : place }))
+      const dict = currentPlace && idDictionaryMap[currentPlace.dictId]
+      const previous = dict && { ...currentPlace, name: `${getDictionaryName(dict)} ${getChapterName(dict, currentPlace.chapter)}` }
+      setPractice({ words, previous })
       open(WORD_BOOK_ID, 0, null)
     },
-    [currentChapter, currentDictId, currentDictInfo, isPracticing, open, progress, setPractice],
+    [currentPlace, open, setPractice],
   )
 
   const goBack = useCallback(() => {
