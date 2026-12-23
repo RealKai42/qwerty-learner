@@ -1,5 +1,5 @@
 import { getUTCUnixTimestamp } from '../index'
-import type { LanguageCategoryType, LanguageType, Word } from '@/typings'
+import type { LanguageCategoryType, LanguageType, Word, WordDictationType } from '@/typings'
 
 export interface IWordRecord {
   word: string
@@ -16,6 +16,8 @@ export interface IWordRecord {
   mistakes: LetterMistakes
   // 默写时看过答案。没有索引，不需要升级数据库版本，旧版本会忽略
   isPeeked?: boolean
+  // 默写的方式，看着单词输入时没有。和 isPeeked 一样没有索引
+  dictation?: WordDictationType
 }
 
 export interface LetterMistakes {
@@ -32,6 +34,7 @@ export class WordRecord implements IWordRecord {
   wrongCount: number
   mistakes: LetterMistakes
   isPeeked?: boolean
+  dictation?: WordDictationType
 
   constructor(word: string, dict: string, chapter: number | null, timing: number[], wrongCount: number, mistakes: LetterMistakes) {
     this.word = word
