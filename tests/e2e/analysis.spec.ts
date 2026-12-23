@@ -1,0 +1,236 @@
+import { type Page, expect, readWord, test } from './setup'
+
+type WordRecord = {
+  word: string
+  daysAgo: number
+  hour?: number
+  wrongCount?: number
+  mistakes?: Record<number, string[]>
+  timing?: number[]
+  dict?: string
+  chapter?: number | null
+}
+type ChapterRecord = { daysAgo: number; chapter: number | null; time: number; wordCount?: number; rightCount?: number; dict?: string }
+
+/** Opens the statistics with these records, oldest first. */
+async function openWithRecords(page: Page, words: WordRecord[], chapters: ChapterRecord[] = []) {
+  const errors: Error[] = []
+  page.on('pageerror', (error) => errors.push(error))
+  // This visit creates the database.
+  await page.goto('/error-book')
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await page.evaluate(
+    ([words, chapters]) =>
+      new Promise<void>((resolve) => {
+        const getTimeStamp = (daysAgo: number, hour: number) => {
+          const time = new Date()
+          time.setDate(time.getDate() - daysAgo)
+          time.setHours(hour, 0, 0, 0)
+          return Math.floor(time.getTime() / 1000)
+        }
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction(['wordRecords', 'chapterRecords'], 'readwrite')
+          words.forEach(({ word, daysAgo, hour = 20, wrongCount = 0, mistakes = {}, timing, dict = 'cet4', chapter = 0 }) =>
+            transaction.objectStore('wordRecords').add({
+              word,
+              dict,
+              chapter,
+              wrongCount,
+              mistakes,
+              timing: timing ?? Array(word.length - 1).fill(200),
+              timeStamp: getTimeStamp(daysAgo, hour),
+            }),
+          )
+          chapters.forEach(({ daysAgo, chapter, time, wordCount = 20, rightCount = 20, dict = 'cet4' }) =>
+            transaction.objectStore('chapterRecords').add({
+              dict,
+              chapter,
+              time,
+              wordCount,
+              correctCount: wordCount * 5,
+              wrongCount: 0,
+              correctWordIndexes: Array.from({ length: rightCount }, (_, i) => i),
+              wordNumber: 20,
+              wordRecordIds: [],
+              timeStamp: getTimeStamp(daysAgo, 20),
+            }),
+          )
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+    [words, chapters] as const,
+  )
+  await page.goto('/analysis')
+  return errors
+}
+
+const group = (page: Page, id: string) => page.locator(`#stats-${id}`)
+const tip = (page: Page) => page.getByRole('tooltip')
+
+test('without records the page says how to get some', async ({ page }) => {
+  await page.goto('/analysis')
+  await expect(page.getByText('还没有练习数据')).toBeVisible()
+  await expect(page.getByRole('navigation', { name: '数据统计' })).toBeHidden()
+})
+
+test('every word is a dot with its stage, and the stages can be told apart', async ({ page }) => {
+  await openWithRecords(page, [
+    // Right again after 1, 2, 4 and 7 days.
+    ...[14, 13, 11, 7, 0].map((daysAgo) => ({ word: 'cancel', daysAgo })),
+    ...[3, 1].map((daysAgo) => ({ word: 'explosive', daysAgo })),
+    { word: 'govern', daysAgo: 0, wrongCount: 1, mistakes: { 0: ['h'] } },
+  ])
+  const words = group(page, 'words')
+  await expect(words.getByRole('heading', { name: '练过 3 个单词' })).toBeVisible()
+  await expect(words).toContainText('其中 2 个隔天还能打对')
+  await expect(words.getByRole('button', { name: /刚学/ })).toContainText('1')
+  await expect(words.getByRole('button', { name: /在记/ })).toContainText('1')
+  await expect(words.getByRole('button', { name: /记牢/ })).toContainText('1')
+
+  await page.getByRole('img', { name: /每个点/ }).hover({ position: { x: 8, y: 8 } })
+  await expect(tip(page)).toContainText('cancel')
+  await expect(tip(page)).toContainText('取消')
+  await page.mouse.move(2, 2)
+  await expect(tip(page)).toBeHidden()
+
+  await words.getByRole('button', { name: /在记/ }).click()
+  await expect(words.getByRole('button', { name: /在记/ })).toHaveAttribute('aria-pressed', 'true')
+})
+
+test('with a few words, the charts that need more practice are left out', async ({ page }) => {
+  const errors = await openWithRecords(page, [{ word: 'cancel', daysAgo: 0 }], [{ daysAgo: 0, chapter: 0, time: 60 }])
+  await expect(page.getByRole('heading', { name: '练过 1 个单词' })).toBeVisible()
+  await expect(page.getByText('你的遗忘曲线')).toBeHidden()
+  await expect(page.getByText('再练几周，这里会画出你的变化')).toBeVisible()
+  await expect(group(page, 'keyboard')).toBeHidden()
+  await expect(page.getByRole('button', { name: '手指' })).toBeHidden()
+  expect(errors).toEqual([])
+})
+
+test('old and broken records do not stop the page', async ({ page }) => {
+  const errors = await openWithRecords(
+    page,
+    [
+      { word: 'a', daysAgo: 800, timing: [] },
+      { word: 'cancel', daysAgo: 400, timing: [100], wrongCount: 2 },
+      { word: 'cancel', daysAgo: 30, timing: [9_000_000, 100, 100, 100, 100], chapter: null },
+      { word: 'removed', daysAgo: 20, dict: 'no-such-dictionary', chapter: 3 },
+      // The clock was wrong for a while.
+      { word: 'govern', daysAgo: -2 },
+      { word: 'remote', daysAgo: 1 },
+    ],
+    [
+      { daysAgo: 800, chapter: 0, time: 0, wordCount: 0, rightCount: 0 },
+      { daysAgo: 30, chapter: 9999, time: 60 },
+      { daysAgo: 20, chapter: 3, time: 500_000, dict: 'no-such-dictionary' },
+    ],
+  )
+  await expect(page.getByRole('heading', { name: '练过 5 个单词' })).toBeVisible()
+  await expect(page.getByText('NaN')).toHaveCount(0)
+  expect(errors).toEqual([])
+  // The first years can still be seen.
+  const range = group(page, 'practice').getByRole('group', { name: '时间范围' })
+  await range.getByRole('button').last().click()
+  await expect(range.getByRole('button').last()).toHaveAttribute('aria-pressed', 'true')
+})
+
+test('the calendar opens a day, first the last one with practice', async ({ page }) => {
+  await openWithRecords(
+    page,
+    [
+      { word: 'cancel', daysAgo: 5, wrongCount: 1, mistakes: { 0: ['x'] } },
+      { word: 'explosive', daysAgo: 5 },
+      { word: 'govern', daysAgo: 2 },
+    ],
+    [{ daysAgo: 5, chapter: 0, time: 120 }],
+  )
+  const practice = group(page, 'practice')
+  await expect(practice.getByRole('heading', { name: '一共练了 2 天' })).toBeVisible()
+  const detail = practice.getByRole('status')
+  await expect(detail).toContainText('1 个单词')
+  const day = await page.evaluate(() => {
+    const now = new Date()
+    return Math.floor(now.getTime() / 86_400_000 - now.getTimezoneOffset() / 1440)
+  })
+  await practice.locator(`[data-day="${day - 5}"]`).click()
+  await expect(detail).toContainText('2 个单词，2 分钟')
+  await expect(detail).toContainText('CET-4 第 1 章')
+  await expect(detail.getByRole('listitem')).toHaveText(['cancel'])
+  await practice.locator(`[data-day="${day}"]`).click()
+  await expect(detail).toContainText('没有练习')
+})
+
+test('the speed is the one of the results screen, and only a gain is a headline', async ({ page }) => {
+  const weeks = [49, 42, 35, 28, 21, 14, 7, 0]
+  const words = weeks.map((daysAgo) => ({ word: 'cancel', daysAgo }))
+  // From 20 to 40 words per minute.
+  await openWithRecords(
+    page,
+    words,
+    weeks.map((daysAgo, i) => ({ daysAgo, chapter: 0, time: i < 4 ? 60 : 30 })),
+  )
+  await expect(page.getByRole('heading', { name: '比刚开始快了 20 WPM' })).toBeVisible()
+  await expect(group(page, 'speed')).toContainText('最初 20，最近 40')
+})
+
+test('the keyboard marks the key that should have been pressed, by how often it is missed', async ({ page }) => {
+  // E is missed more often in total, but C more often each time.
+  const words = Array.from({ length: 40 }, (_, i): WordRecord[] => [
+    { word: 'cancel', daysAgo: 1, ...(i < 12 ? { wrongCount: 1, mistakes: { 0: ['v'] } } : {}) },
+    { word: 'representative', daysAgo: 1, ...(i < 14 ? { wrongCount: 1, mistakes: { 1: ['w'] } } : {}) },
+  ]).flat()
+  await openWithRecords(page, words)
+  const keyboard = group(page, 'keyboard')
+  await expect(keyboard.getByRole('heading', { name: 'C 最容易打错' })).toBeVisible()
+  await expect(keyboard.getByRole('listitem').filter({ hasText: 'C → V' })).toContainText('12 次')
+  // Scrolling to the key hides the tip again.
+  await expect(async () => {
+    await page.mouse.move(0, 0)
+    await keyboard.getByText('C', { exact: true }).hover()
+    await expect(tip(page)).toContainText('打错 13.0%', { timeout: 500 })
+  }).toPass()
+  await keyboard.getByRole('button', { name: '打得慢' }).click()
+  await expect(keyboard.getByRole('heading', { name: /找得最慢/ })).toBeVisible()
+})
+
+test('the words with mistakes can be practiced from here', async ({ page }) => {
+  await openWithRecords(page, [
+    { word: 'govern', daysAgo: 1, wrongCount: 1, mistakes: { 0: ['h'] } },
+    { word: 'explosive', daysAgo: 1, wrongCount: 3, mistakes: { 0: ['r', 'w', 'r'] } },
+    { word: 'remote', daysAgo: 1 },
+  ])
+  const button = page.getByRole('button', { name: '练这 2 个词' })
+  await button.focus()
+  // Enter leaves the page, but not from a button.
+  await page.keyboard.press('Enter')
+  await expect.poll(() => readWord(page)).toBe('explosive')
+})
+
+test('a chapter opens from its square', async ({ page }) => {
+  await openWithRecords(page, [{ word: 'cancel', daysAgo: 1 }], [{ daysAgo: 1, chapter: 0, time: 60, rightCount: 15 }])
+  const chapters = page.getByRole('listitem', { name: 'CET-4' })
+  await expect(chapters).toContainText('1 / 131 章')
+  await chapters.getByRole('button', { name: '第 1 章', exact: true }).hover()
+  await expect(tip(page)).toContainText('75% 的词一次打对')
+  await chapters.getByRole('button', { name: '第 3 章', exact: true }).click()
+  await expect(page.getByRole('button', { name: /第 3 章/ })).toBeVisible()
+  await expect(page).toHaveURL(/\/$/)
+})
+
+test('the review starts from here, and Escape goes back to the practice', async ({ page }) => {
+  await openWithRecords(page, [
+    { word: 'cancel', daysAgo: 2 },
+    { word: 'govern', daysAgo: 0 },
+  ])
+  await expect(page.getByRole('button', { name: '今日复习 1 词' })).toBeVisible()
+  await page.getByRole('navigation', { name: '数据统计' }).getByRole('button', { name: '坚持' }).click()
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/\/$/)
+  await page.getByRole('button', { name: '查看数据统计' }).click()
+  await page.getByRole('button', { name: '今日复习 1 词' }).click()
+  await expect(page.getByText('看释义默写')).toBeVisible()
+})
