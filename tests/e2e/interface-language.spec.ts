@@ -41,6 +41,7 @@ test.describe('with an English browser', () => {
 test('switches to English without losing the current practice', async ({ page }) => {
   await page.goto('/')
   await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hans')
+  await expect.poll(() => readWord(page)).toBe('cancel')
   await page.keyboard.press('Enter')
   await expect(page.getByText('按任意键开始')).toBeHidden()
   await page.keyboard.type('can')
