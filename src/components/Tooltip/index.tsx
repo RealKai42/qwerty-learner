@@ -6,7 +6,7 @@ const Tooltip = ({ children, content, className, placement = 'top' }: TooltipPro
   const [visible, setVisible] = useState(false)
 
   const placementClasses = {
-    top: 'bottom-full left-1/2 -translate-x-1/2 pb-2',
+    top: 'bottom-full left-1/2 -translate-x-1/2 pb-1',
     bottom: 'top-full left-1/2 -translate-x-1/2 pt-2',
     left: 'right-full top-1/2 -translate-y-1/2 pr-2',
   }[placement]
