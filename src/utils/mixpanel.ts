@@ -69,7 +69,10 @@ export type DonationEvent = {
 }
 
 export function recordDonationAction(event: DonationEvent) {
-  mixpanel.track('donation', event)
+  // Demo only: shows the event in the panel and reports nothing.
+  const { action, source, scene, amount, isDefaultAmount } = event
+  const detail = [action, scene ?? source, action !== 'show' && amount && `${amount}${isDefaultAmount ? '（默认）' : ''}`]
+  window.dispatchEvent(new CustomEvent('donation-demo', { detail: detail.filter(Boolean).join(' · ') }))
 }
 
 /**

@@ -14,11 +14,12 @@ import { readPracticeStats, readPracticedWords } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
 import { GHOST_BUTTON, ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { DEMO_WORDS, demoStatsAtom } from '@/demo/donationDemo'
 import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
 import { Dialog, RadioGroup, Transition } from '@headlessui/react'
 import dayjs from 'dayjs'
-import { useAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import type { KeyboardEvent } from 'react'
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -44,6 +45,7 @@ export default function DonationDialog() {
   const [dialog, setDialog] = useAtom(donationDialogAtom)
   // The content stays while the dialog fades out.
   const [content, setContent] = useState<Content | null>(null)
+  const demoStats = useAtomValue(demoStatsAtom)
   const [goodbye, setGoodbye] = useState<PracticeStats | null>(null)
 
   useEffect(() => {
@@ -55,12 +57,13 @@ export default function DonationDialog() {
       return
     }
     let isGone = false
-    Promise.all([readPracticeStats().catch(() => NO_STATS), loadDonationFonts()]).then(([stats]) => {
+    Promise.all([demoStats ?? readPracticeStats().catch(() => NO_STATS), loadDonationFonts()]).then(([stats]) => {
       if (!isGone) setContent({ dialog, stats })
     })
     return () => {
       isGone = true
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dialog])
   // The practice page is gone after going back in the browser. The next page must not open with the dialog.
   useEffect(() => () => setDialog(null), [setDialog])
@@ -98,6 +101,7 @@ type DialogContentProps = DonationDialogState & {
 }
 
 function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupport, onLeft }: DialogContentProps) {
+  const demoStats = useAtomValue(demoStatsAtom)
   const { t } = useTranslation()
   const [history, setHistory] = useAtom(donationHistoryAtom)
   const [isThanks, setIsThanks] = useState(false)
@@ -113,7 +117,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
     const seed = randomSeed()
     const usedWords = history.supports.flatMap(({ keepsake }) => keepsake?.picks?.slice(0, 1) ?? [])
     const picks = new Promise((resolve) => setTimeout(resolve, PREPARE_DELAY))
-      .then(readPracticedWords)
+      .then(() => (demoStats ? DEMO_WORDS : readPracticedWords()))
       .then((words) => pickWords(words, seed, usedWords))
       .catch((): string[] => [])
     return { seed, picks }
