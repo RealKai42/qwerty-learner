@@ -2,7 +2,7 @@ import type { TypingState } from '../store/type'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
 import type { WordWithIndex } from '@/typings'
 import { useAtom, useAtomValue, useStore } from 'jotai'
-import { useCallback, useEffect } from 'react'
+import { useCallback, useEffect, useRef } from 'react'
 
 /**
  * Remember the word the user stopped at, so that a refresh continues the chapter.
@@ -38,6 +38,20 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
     // The counts and the time are saved with the next word or mistake, not on every key and tick.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, practiceWords, isFinished, wrongCount, wordRecordIds])
+
+  // The time on the current word is saved when the user stops or leaves the page. Without it, the speed would be too high.
+  const timeRef = useRef(0)
+  timeRef.current = state.timerData.time
+  const { isTyping } = state
+  useEffect(() => {
+    if (!isTyping || isReviewMode) return
+    return () =>
+      setProgress((old) =>
+        old?.stats && old.dictId === dictId && old.chapter === chapter && timeRef.current > old.stats.time
+          ? { ...old, stats: { ...old.stats, time: timeRef.current } }
+          : old,
+      )
+  }, [isTyping, isReviewMode, dictId, chapter, setProgress])
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
   return useCallback(() => {
