@@ -1,5 +1,5 @@
 import { readStoredValue } from './readStoredValue'
-import { wordBookPracticeAtom } from './wordBookAtom'
+import { isPracticeListId, wordBookPracticeAtom } from './wordBookAtom'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import type { ChapterProgress } from '@/typings'
@@ -22,13 +22,30 @@ type SavedPlaces = Record<string, SavedPlace | undefined>
 
 const STORAGE_KEY = 'dictPlaces'
 
-const readSavedPlaces = (defaultValue: SavedPlaces) => readStoredValue<SavedPlaces | null>(STORAGE_KEY, defaultValue) ?? defaultValue
+/** Adds the places that another tab has saved. The latest place in each dictionary wins. */
+function withStoredPlaces(places: SavedPlaces): SavedPlaces {
+  const merged = { ...places }
+  Object.entries(readStoredValue<SavedPlaces | null>(STORAGE_KEY, null) ?? {}).forEach(([dictId, stored]) => {
+    const own = places[dictId]
+    if (stored && (!own || stored.leftAt >= own.leftAt)) merged[dictId] = stored
+  })
+  return merged
+}
 
 /**
  * The places in the dictionaries that the user has left. The place in the current one stays in `currentDict`,
  * `currentChapter` and `chapterProgress`, which older versions read too. Its entry here is out of date.
  */
-const savedPlacesAtom = atom<SavedPlaces>(readSavedPlaces({}))
+const savedPlacesAtom = atom<SavedPlaces>(withStoredPlaces({}))
+savedPlacesAtom.onMount = (setPlaces) => {
+  const update = () => setPlaces(withStoredPlaces)
+  const onStorage = (event: StorageEvent) => {
+    if (event.key === STORAGE_KEY) update()
+  }
+  update()
+  window.addEventListener('storage', onStorage)
+  return () => window.removeEventListener('storage', onStorage)
+}
 
 /**
  * The dictionary that the user practices, and the place in it. A review and the practice of a word list only
@@ -41,6 +58,9 @@ export const currentPlaceAtom = atom<(DictPlace & { dictId: string }) | undefine
   // The chapter is -1 during a review.
   if (dictId in idDictionaryMap) return chapter < 0 ? undefined : toPlace(dictId, chapter, get(chapterProgressAtom))
 
+  // A dictionary that was removed has no place, and the last list has nothing to do with it.
+  if (!isPracticeListId(dictId)) return undefined
+
   const { previous } = get(wordBookPracticeAtom)
   return previous && previous.dictId in idDictionaryMap ? toPlace(previous.dictId, previous.chapter, previous.progress) : undefined
 })
@@ -51,12 +71,16 @@ function toPlace(dictId: string, chapter: number, progress: ChapterProgress | nu
 }
 
 /** The saved place in a dictionary that is not the current one. */
-export const savedPlaceAtom = atom((get) => (dictId: string): (DictPlace & { leftAt?: number }) | undefined => {
-  const saved = get(savedPlacesAtom)[dictId]
-  if (saved) return saved
-  // Versions without saved places keep the last stop also after a switch to another dictionary.
-  const progress = get(chapterProgressAtom)
-  return progress?.dictId === dictId ? { chapter: progress.chapter, progress } : undefined
+export const savedPlaceAtom = atom((get) => {
+  // Read outside of the function, so that the atom follows the places of other tabs.
+  const places = get(savedPlacesAtom)
+  return (dictId: string): (DictPlace & { leftAt?: number }) | undefined => {
+    const saved = places[dictId]
+    if (saved) return saved
+    // Versions without saved places keep the last stop also after a switch to another dictionary.
+    const progress = get(chapterProgressAtom)
+    return progress?.dictId === dictId ? { chapter: progress.chapter, progress } : undefined
+  }
 })
 
 /** Go to a chapter, and remember the place in the dictionary that the user leaves. */
@@ -65,7 +89,7 @@ export const openChapterAtom = atom(null, (get, set, { dictId, chapter, progress
   if (left && left.dictId !== dictId) {
     // Another tab may have saved a place since this page was opened.
     const places: SavedPlaces = {
-      ...readSavedPlaces(get(savedPlacesAtom)),
+      ...withStoredPlaces(get(savedPlacesAtom)),
       [left.dictId]: { chapter: left.chapter, progress: left.progress, leftAt: getUTCUnixTimestamp() },
     }
     set(savedPlacesAtom, places)

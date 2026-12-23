@@ -225,3 +225,42 @@ test('switching between the error book, a review, the word book, and dictionarie
   await page.getByRole('button', { name: '继续练习 第 4 章' }).click()
   await expect.poll(() => readWord(page)).toBe(cet6Word)
 })
+
+test('a place that another tab saved is not lost', async ({ page, context }) => {
+  await page.goto('/')
+  const cet4Word = await typeWords(page, 3)
+
+  // The second tab continues at the same word, and moves on to another dictionary.
+  const other = await context.newPage()
+  await other.route('**/dict.youdao.com/**', (route) => route.abort())
+  await other.goto('/')
+  await expect.poll(() => readWord(other)).toBe(cet4Word)
+  await openDictionary(other, 'CET-6')
+  await chapterButton(other, 5).click()
+  await typeWords(other, 2)
+
+  await page.bringToFront()
+  await openDictionary(page, 'CET-4')
+  await expect(chapterButton(page, 1)).toContainText('练到第 4 词')
+  await continueButton(page).click()
+  await expect.poll(() => readWord(page)).toBe(cet4Word)
+  const places = await readStorage(page, 'dictPlaces')
+  expect(places.cet4.progress.index).toBe(3)
+  expect(places.cet6.chapter).toBe(4)
+})
+
+test('a removed dictionary does not change the place in the one before the last word list', async ({ page }) => {
+  await setStorage(page, {
+    currentDict: 'removed-dictionary',
+    dictPlaces: { cet6: { chapter: 8, progress: null, leftAt: 5000 } },
+    wordBookPractice: {
+      words: [{ name: 'cancel', trans: ['取消'], usphone: '', ukphone: '', language: 'en', languageCategory: 'en', dict: 'cet4' }],
+      previous: { dictId: 'cet6', chapter: 2, name: 'CET-6 第 3 章', progress: null },
+    },
+  })
+  await page.goto('/gallery')
+  await page.getByRole('button', { name: /^CET-4 大学/ }).click()
+  await chapterButton(page, 2).click()
+  await expect(page.getByRole('button', { name: '第 2 章' })).toBeVisible()
+  expect((await readStorage(page, 'dictPlaces')).cet6.chapter).toBe(8)
+})
