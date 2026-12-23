@@ -70,7 +70,7 @@ export const RULES = {
   offerMuteAfter: 3,
   muteDays: 30,
   /** No invitations after a donation. Later only milestones invite again. */
-  quietDaysAfterSupport: 60,
+  quietDaysAfterSupport: 30,
   supporterIntervalDays: 7,
   /** Milliseconds for the results alone. Shorter for people who always go on at once. */
   delay: 2500,

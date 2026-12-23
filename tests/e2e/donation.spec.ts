@@ -1,4 +1,4 @@
-import { expect, readWord, test } from './setup'
+import { type Page, expect, readWord, test } from './setup'
 import { readFile } from 'node:fs/promises'
 
 test('thanks with a picture, which supporters can open again', async ({ page }) => {
@@ -36,6 +36,8 @@ test('thanks with a picture, which supporters can open again', async ({ page }) 
 })
 
 test('saves every kind of picture', async ({ page }) => {
+  // Six large pictures.
+  test.slow()
   await page.goto('/')
   const picks = ['champion', 'climate', 'balcony', 'journey', 'platform', 'planet', 'governor', 'locate']
   for (const design of ['town', 'word', 'cat']) {
@@ -74,12 +76,13 @@ test('says goodbye without a donation and stays out of the way', async ({ page }
   await expect(goodbye).toBeHidden()
 })
 
-test('finishing the error book is not finishing a dictionary', async ({ page }) => {
+/** Finishes a chapter with two mistakes from the error book, after five chapters and some more words. */
+async function finishErrorBook(page: Page, moreWords = 0) {
   // This visit creates the database.
   await page.goto('/error-book')
   await expect(page.getByText('还没有错词')).toBeVisible()
   await page.evaluate(
-    () =>
+    (moreWords) =>
       new Promise<void>((resolve, reject) => {
         const open = indexedDB.open('RecordDB')
         open.onsuccess = () => {
@@ -87,6 +90,9 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
           const base = { dict: 'cet4', timeStamp: 1700000000 }
           for (const word of ['cancel', 'explosive']) {
             transaction.objectStore('wordRecords').add({ ...base, word, chapter: 0, timing: [100], wrongCount: 1, mistakes: {} })
+          }
+          for (let i = 0; i < moreWords; i += 1) {
+            transaction.objectStore('wordRecords').add({ ...base, word: 'cancel', chapter: 0, timing: [100], wrongCount: 0, mistakes: {} })
           }
           for (let chapter = 0; chapter < 5; chapter += 1) {
             transaction
@@ -100,6 +106,7 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
           transaction.onerror = () => reject(transaction.error)
         }
       }),
+    moreWords,
   )
   await page.reload()
   await page.getByRole('button', { name: '开始练习' }).click()
@@ -110,7 +117,34 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
   await page.keyboard.type(first, { delay: 60 })
   await expect.poll(() => readWord(page)).not.toBe(first)
   await page.keyboard.type(await readWord(page), { delay: 60 })
+}
 
+test('finishing the error book is not finishing a dictionary', async ({ page }) => {
+  await finishErrorBook(page)
   await expect(page.getByRole('heading', { name: '练完 6 章，小镇又大了些' })).toBeVisible()
   await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
+
+for (const { days, isInvited } of [
+  { days: 29, isInvited: false },
+  { days: 30, isInvited: true },
+]) {
+  test(`${days} days after a donation, a milestone ${isInvited ? 'invites again' : 'stays quiet'}`, async ({ page }) => {
+    await page.addInitScript((days) => {
+      const at = new Date()
+      at.setDate(at.getDate() - days)
+      if (!localStorage.getItem('donation'))
+        localStorage.setItem('donation', JSON.stringify({ supports: [{ at: at.getTime(), amount: 12 }] }))
+    }, days)
+    await finishErrorBook(page, 500)
+    await expect(page.getByRole('button', { name: '返回错题本' })).toBeVisible()
+    const heading = page.getByRole('heading', { name: '个词，亮起一座小镇' })
+    if (isInvited) {
+      await expect(heading).toBeVisible()
+    } else {
+      // Longer than the results stay alone.
+      await page.waitForTimeout(4000)
+      await expect(heading).toBeHidden()
+    }
+  })
+}
