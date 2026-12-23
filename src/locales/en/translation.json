@@ -20,7 +20,8 @@
     "reload": "Refresh"
   },
   "donate": {
-    "ask": "Qwerty has been <strong>open source, ad-free and non-commercial</strong> for {{days, number}} days.\nThe developer still pays the running costs. To keep going, Qwerty needs your help.",
+    "principle": "Qwerty has been open source, ad-free and non-commercial for {{days, number}} days.",
+    "cost": "The developer still pays the running costs. To keep going, Qwerty needs your help.",
     "askAgain": "Thank you for last time. Your light is still on.\nIf you like, you can add another one.",
     "use": "Where donations go",
     "useDetail": "As more learners join, the costs of the servers and maintenance keep growing. Donations pay the running costs and improve the features and design of the site. Even the price of a coffee helps Qwerty stay with more learners.",

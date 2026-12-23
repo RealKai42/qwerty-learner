@@ -21,7 +21,7 @@ import dayjs from 'dayjs'
 import { useAtom } from 'jotai'
 import type { KeyboardEvent } from 'react'
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
-import { Trans, useTranslation } from 'react-i18next'
+import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconChevronDown from '~icons/tabler/chevron-down'
@@ -208,105 +208,109 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
               leaveFrom="opacity-100 scale-100"
               leaveTo="opacity-0 scale-[0.98]"
             >
-              <Dialog.Panel className="relative w-[460px] overflow-hidden rounded-[22px] bg-white text-gray-900 shadow-2xl dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]">
+              <Dialog.Panel className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]">
                 {isThanks ? (
                   <Thanks stats={stats} onSave={() => record('save-card')} onClose={onClose} />
                 ) : (
-                  <div className="grid min-h-[548px] min-[850px]:grid-cols-[340px_460px]">
-                    <div
-                      aria-hidden
-                      className="relative h-24 overflow-hidden min-[850px]:h-full [&>svg]:absolute [&>svg]:h-full [&>svg]:w-full"
-                      dangerouslySetInnerHTML={{ __html: art }}
-                    />
-                    <button
-                      type="button"
-                      className={`absolute right-3 top-3 max-[850px]:bg-white dark:max-[850px]:bg-gray-800 ${ICON_BUTTON}`}
-                      onClick={onClose}
-                      aria-label={t('common.close')}
-                    >
-                      <IconX className="h-5 w-5" />
-                    </button>
-
-                    <div className="flex flex-col px-8 pb-5 pt-[26px]">
-                      <Dialog.Title
-                        className={`text-[25px] font-semibold leading-[1.35] min-[850px]:pr-6 ${
-                          // The font of the title only has the characters of the fixed texts.
-                          scene?.type === 'dictionary' ? '' : styles.title
-                        }`}
+                  <>
+                    {/* It stays in view when a low window scrolls the dialog. */}
+                    <div className="sticky top-3 z-10 flex h-0 justify-end pr-3">
+                      <button
+                        type="button"
+                        className={`mt-3 bg-white dark:bg-gray-800 ${ICON_BUTTON}`}
+                        onClick={onClose}
+                        aria-label={t('common.close')}
                       >
-                        {t(`${texts}.title`, values)}
-                      </Dialog.Title>
-                      <p className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{t(`${texts}.detail`, values)}</p>
-                      <Reasons isSupporter={isSupporter} />
+                        <IconX className="h-5 w-5" />
+                      </button>
+                    </div>
+                    <div className="grid min-h-[548px] overflow-hidden rounded-[22px] min-[850px]:grid-cols-[340px_460px]">
+                      <div
+                        aria-hidden
+                        className="relative h-24 overflow-hidden min-[850px]:h-full [&>svg]:absolute [&>svg]:h-full [&>svg]:w-full"
+                        dangerouslySetInnerHTML={{ __html: art }}
+                      />
+                      <div className="flex flex-col px-8 pb-5 pt-[26px]">
+                        <Dialog.Title
+                          className={`text-[25px] font-semibold leading-[1.35] min-[850px]:pr-6 ${
+                            // The font of the title only has the characters of the fixed texts.
+                            scene?.type === 'dictionary' ? '' : styles.title
+                          }`}
+                        >
+                          {t(`${texts}.title`, values)}
+                        </Dialog.Title>
+                        <p className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{t(`${texts}.detail`, values)}</p>
+                        <Reasons isSupporter={isSupporter} />
 
-                      <RadioGroup
-                        value={amount}
-                        onChange={(value: Amount) => {
-                          setAmount(value)
-                          record('amount', value)
-                        }}
-                        className="mt-[15px] grid grid-cols-6 gap-[7px]"
-                      >
-                        <RadioGroup.Label className="sr-only">{t('donate.chooseAmount')}</RadioGroup.Label>
-                        {AMOUNTS.map((option) => (
-                          <RadioGroup.Option
-                            key={option}
-                            value={option}
-                            className={({ checked }) =>
-                              `${
-                                checked
-                                  ? 'bg-[#FFC94D] text-[#3a2a00] shadow-[0_0_0_4px_#ffc94d40,0_0_24px_#ffc94d90]'
-                                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                              } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800`
-                            }
-                          >
-                            {option === 'custom' ? t('donate.custom') : option}
-                          </RadioGroup.Option>
-                        ))}
-                      </RadioGroup>
-                      <p className="mt-[7px] text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t(`donate.amounts.${amount}`)}</p>
+                        <RadioGroup
+                          value={amount}
+                          onChange={(value: Amount) => {
+                            setAmount(value)
+                            record('amount', value)
+                          }}
+                          className="mt-[15px] grid grid-cols-6 gap-[7px]"
+                        >
+                          <RadioGroup.Label className="sr-only">{t('donate.chooseAmount')}</RadioGroup.Label>
+                          {AMOUNTS.map((option) => (
+                            <RadioGroup.Option
+                              key={option}
+                              value={option}
+                              className={({ checked }) =>
+                                `${
+                                  checked
+                                    ? 'bg-[#FFC94D] text-[#3a2a00] shadow-[0_0_0_4px_#ffc94d40,0_0_24px_#ffc94d90]'
+                                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
+                                } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800`
+                              }
+                            >
+                              {option === 'custom' ? t('donate.custom') : option}
+                            </RadioGroup.Option>
+                          ))}
+                        </RadioGroup>
+                        <p className="mt-[7px] text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t(`donate.amounts.${amount}`)}</p>
 
-                      <div className="mt-2 flex gap-5">
-                        <QrCode
-                          image={QR_CODES[amount][0]}
-                          name={t('donate.alipay')}
-                          icon={<IconAlipay className="h-4 w-4 text-[#1677ff]" />}
-                        />
-                        <QrCode
-                          image={QR_CODES[amount][1]}
-                          name={t('donate.weChat')}
-                          icon={<IconWechat className="h-4 w-4 text-[#07c160]" />}
-                        />
-                      </div>
-                      <p className="mt-2 text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t('donate.hint')}</p>
+                        <div className="mt-2 flex gap-5">
+                          <QrCode
+                            image={QR_CODES[amount][0]}
+                            name={t('donate.alipay')}
+                            icon={<IconAlipay className="h-4 w-4 text-[#1677ff]" />}
+                          />
+                          <QrCode
+                            image={QR_CODES[amount][1]}
+                            name={t('donate.weChat')}
+                            icon={<IconWechat className="h-4 w-4 text-[#07c160]" />}
+                          />
+                        </div>
+                        <p className="mt-2 text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t('donate.hint')}</p>
 
-                      <div className="mt-auto flex items-center pt-2">
-                        <button ref={laterRef} type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
-                          {t(scene ? 'donate.later' : 'common.close')}
-                        </button>
-                        {isSupporter && !scene && (
-                          <button
-                            type="button"
-                            className={`!h-10 ${GHOST_BUTTON}`}
-                            onClick={() => {
-                              record('open-card')
-                              setIsThanks(true)
-                            }}
-                          >
-                            {t('donate.openCard')}
+                        <div className="mt-auto flex items-center pt-2">
+                          <button ref={laterRef} type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
+                            {t(scene ? 'donate.later' : 'common.close')}
                           </button>
-                        )}
-                        {offersMute && (
-                          <button type="button" className={`!h-10 ${GHOST_BUTTON}`} onClick={onMute}>
-                            {t('donate.mute', { days: RULES.muteDays })}
+                          {isSupporter && !scene && (
+                            <button
+                              type="button"
+                              className={`!h-10 ${GHOST_BUTTON}`}
+                              onClick={() => {
+                                record('open-card')
+                                setIsThanks(true)
+                              }}
+                            >
+                              {t('donate.openCard')}
+                            </button>
+                          )}
+                          {offersMute && (
+                            <button type="button" className={`!h-10 ${GHOST_BUTTON}`} onClick={onMute}>
+                              {t('donate.mute', { days: RULES.muteDays })}
+                            </button>
+                          )}
+                          <button type="button" className={`ml-auto !h-10 !px-5 !text-[15px] ${PRIMARY_BUTTON}`} onClick={onConfirm}>
+                            {t('donate.confirm')}
                           </button>
-                        )}
-                        <button type="button" className={`ml-auto !h-10 !px-5 !text-[15px] ${PRIMARY_BUTTON}`} onClick={onConfirm}>
-                          {t('donate.confirm')}
-                        </button>
+                        </div>
                       </div>
                     </div>
-                  </div>
+                  </>
                 )}
               </Dialog.Panel>
             </Transition.Child>
@@ -321,22 +325,40 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
 function Reasons({ isSupporter }: { isSupporter: boolean }) {
   const { t } = useTranslation()
   const [isOpen, setIsOpen] = useState(false)
-  const ask = <Trans i18nKey="donate.ask" values={{ days: dayjs().diff(PROJECT_START, 'day') }} components={{ strong: <strong /> }} />
+  const principle = t('donate.principle', { days: dayjs().diff(PROJECT_START, 'day') })
+  const toggle = (
+    <button
+      type="button"
+      aria-expanded={isOpen}
+      className="inline-flex items-center gap-0.5 whitespace-nowrap rounded align-baseline text-[13px] text-gray-500 underline decoration-gray-300 underline-offset-4 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-400 dark:decoration-gray-600 dark:hover:text-gray-100"
+      onClick={() => setIsOpen((old) => !old)}
+    >
+      {t('donate.use')}
+      <IconChevronDown className={`h-3.5 w-3.5 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+    </button>
+  )
   return (
     <div className="mt-3 text-[15px] leading-[1.6]">
-      <p className="whitespace-pre-line">{isSupporter ? t('donate.askAgain') : ask}</p>
-      <button
-        type="button"
-        aria-expanded={isOpen}
-        className="mt-1 flex items-center gap-0.5 rounded text-[13px] leading-5 text-gray-600 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-300 dark:hover:text-gray-100"
-        onClick={() => setIsOpen((old) => !old)}
-      >
-        {t('donate.use')}
-        <IconChevronDown className={`h-3.5 w-3.5 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
-      </button>
+      {isSupporter ? (
+        <p className="whitespace-pre-line">
+          {t('donate.askAgain')} {toggle}
+        </p>
+      ) : (
+        <>
+          <p className="font-medium tabular-nums">{principle}</p>
+          <p className="mt-1.5 text-gray-600 dark:text-gray-300">
+            {t('donate.cost')} {toggle}
+          </p>
+        </>
+      )}
       {isOpen && (
-        <div className="mt-1 space-y-1 text-[13px] leading-[1.7] text-gray-600 dark:text-gray-300">
-          {isSupporter && <p className="whitespace-pre-line">{ask}</p>}
+        <div className="mt-2 space-y-1 rounded-lg bg-gray-100 px-3 py-2 text-[13px] leading-[1.7] text-gray-600 dark:bg-gray-700 dark:text-gray-200">
+          {isSupporter && (
+            <>
+              <p>{principle}</p>
+              <p>{t('donate.cost')}</p>
+            </>
+          )}
           <p>{t('donate.useDetail')}</p>
         </div>
       )}
@@ -384,7 +406,9 @@ function Thanks({ stats, onSave, onClose }: ThanksProps) {
   }
 
   return (
-    <div className={`${styles.play} relative grid min-h-[548px] bg-[#1B1D4F] text-white min-[850px]:grid-cols-[1fr_364px]`}>
+    <div
+      className={`${styles.play} relative grid min-h-[548px] overflow-hidden rounded-[22px] bg-[#1B1D4F] text-white min-[850px]:grid-cols-[1fr_364px]`}
+    >
       <div
         aria-hidden
         className="absolute inset-0 [&>svg]:h-full [&>svg]:w-full max-[850px]:[&>svg]:object-cover"
