@@ -32,6 +32,10 @@ export type TimerData = {
   wpm: number
 }
 
+/** The results so far, kept with the progress so that a refresh does not lose them. */
+export type ChapterStats = Pick<ChapterData, 'wordCount' | 'correctCount' | 'wrongCount' | 'userInputLogs' | 'wordRecordIds'> &
+  Pick<TimerData, 'time'>
+
 export type WrongWordData = {
   name: string
   wrongCount: number
@@ -51,4 +55,6 @@ export type TypingState = {
   isLoopSingleWord: boolean
   // 是否正在保存数据
   isSavingRecord: boolean
+  /** A finished word stays on show before the next one. */
+  isWordOnShow: boolean
 }

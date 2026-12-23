@@ -16,6 +16,7 @@ import type {
   WordDictationType,
 } from '@/typings'
 import type { ReviewRecord } from '@/utils/db/record'
+import { defaultHotkeyConfig } from '@/utils/hotkeys'
 import { atom } from 'jotai'
 import { atomWithStorage } from 'jotai/utils'
 
@@ -92,6 +93,8 @@ export const wordCompletionPauseConfigAtom = atomForConfig('wordCompletionPauseC
   duration: 1000,
   isOpenPronunciation: true,
 })
+
+export const hotkeyConfigAtom = atomForConfig('hotkeyConfig', defaultHotkeyConfig)
 
 export const isTextSelectableAtom = atomWithStorage('isTextSelectable', false)
 

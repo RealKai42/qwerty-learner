@@ -5,12 +5,12 @@ import Progress from '../Progress'
 import Phonetic from './components/Phonetic'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
+import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { usePrefetchPronunciationSound } from '@/hooks/usePronunciation'
 import { isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, phoneticConfigAtom, reviewModeInfoAtom } from '@/store'
 import type { Word } from '@/typings'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
 
 export default function WordPanel() {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
@@ -92,46 +92,16 @@ export default function WordPanel() {
     [dispatch],
   )
 
-  useHotkeys(
-    'Ctrl + Shift + ArrowLeft',
-    (e) => {
-      e.preventDefault()
-      onSkipWord('prev')
-    },
-    { preventDefault: true },
-  )
+  useActionHotkey('prevWord', () => onSkipWord('prev'))
+  useActionHotkey('nextWord', () => onSkipWord('next'))
 
-  useHotkeys(
-    'Ctrl + Shift + ArrowRight',
-    (e) => {
-      e.preventDefault()
-      onSkipWord('next')
-    },
-    { preventDefault: true },
-  )
   const [isShowTranslation, setIsHoveringTranslation] = useState(false)
 
   const handleShowTranslation = useCallback((checked: boolean) => {
     setIsHoveringTranslation(checked)
   }, [])
 
-  useHotkeys(
-    'tab',
-    () => {
-      handleShowTranslation(true)
-    },
-    { enableOnFormTags: true, preventDefault: true },
-    [],
-  )
-
-  useHotkeys(
-    'tab',
-    () => {
-      handleShowTranslation(false)
-    },
-    { enableOnFormTags: true, keyup: true, preventDefault: true },
-    [],
-  )
+  useHoldHotkey('peek', handleShowTranslation)
 
   const shouldShowTranslation = useMemo(() => {
     return isShowTranslation || state.isTransVisible

@@ -39,8 +39,9 @@ export const WordPronunciationIcon = React.forwardRef<
     ref,
     () => ({
       play: playSound,
+      isPlaying: () => isPlaying,
     }),
-    [playSound],
+    [playSound, isPlaying],
   )
 
   return (
@@ -57,4 +58,5 @@ WordPronunciationIcon.displayName = 'WordPronunciationIcon'
 
 export type WordPronunciationIconRef = {
   play: () => void
+  isPlaying: () => boolean
 }

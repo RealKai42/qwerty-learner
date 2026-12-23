@@ -1,3 +1,5 @@
+import type { ChapterStats } from '@/pages/Typing/store/type'
+
 export * from './resource'
 
 export type PronunciationType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'hapin' | 'kk' | 'id'
@@ -60,4 +62,6 @@ export type ChapterProgress = {
   index: number
   /** 章节内单词的练习顺序，元素是单词在章节中的原始 index */
   order: number[]
+  /** 到目前为止的成绩 */
+  stats?: ChapterStats
 }

@@ -17,6 +17,7 @@ import Tooltip from '@/components/Tooltip'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
 import { IsDesktop, isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
+import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
@@ -84,6 +85,7 @@ const App: React.FC = () => {
     if (state.isTyping || state.isFinished) return
 
     const onKeyDown = (e: KeyboardEvent) => {
+      if (isDialogOpen()) return
       if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
@@ -100,7 +102,7 @@ const App: React.FC = () => {
       if (savedProgress) {
         dispatch({
           type: TypingStateActionType.SETUP_CHAPTER,
-          payload: { words: savedProgress.words, shouldShuffle: false, initialIndex: savedProgress.index },
+          payload: { words: savedProgress.words, shouldShuffle: false, initialIndex: savedProgress.index, stats: savedProgress.stats },
         })
         return
       }
