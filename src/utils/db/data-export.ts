@@ -32,7 +32,7 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
 }
 
 export async function importDatabase(onStart: () => void, callback: (importProgress: ImportProgress) => boolean) {
-  const [pako] = await Promise.all([import('pako'), import('dexie-export-import')])
+  const [pako, { peakImportFile }] = await Promise.all([import('pako'), import('dexie-export-import')])
 
   const input = document.createElement('input')
   input.type = 'file'
@@ -47,6 +47,11 @@ export async function importDatabase(onStart: () => void, callback: (importProgr
     const json = pako.ungzip(compressed, { to: 'string' })
     const blob = new Blob([json])
 
+    // Importing clears every table, but a backup from before the word book has
+    // none to restore. Keep the current words in that case.
+    const { data: backup } = await peakImportFile(blob)
+    const keptWords = backup.tables.some((table) => table.name === db.wordBook.name) ? [] : await db.wordBook.toArray()
+
     await db.import(blob, {
       acceptVersionDiff: true,
       acceptMissingTables: true,
@@ -58,6 +63,8 @@ export async function importDatabase(onStart: () => void, callback: (importProgr
         return callback({ totalRows, completedRows, done })
       },
     })
+
+    await db.wordBook.bulkPut(keptWords)
 
     const [wordCount, chapterCount] = await Promise.all([db.wordRecords.count(), db.chapterRecords.count()])
     recordDataAction({ type: 'import', size: file.size, wordCount, chapterCount })

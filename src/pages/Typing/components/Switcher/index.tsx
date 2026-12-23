@@ -5,6 +5,7 @@ import HandPositionIllustration from '../HandPositionIllustration'
 import LoopWordSwitcher from '../LoopWordSwitcher'
 import Setting from '../Setting'
 import SoundSwitcher from '../SoundSwitcher'
+import WordBookEntryButton from '../WordBookEntryButton'
 import WordDictationSwitcher from '../WordDictationSwitcher'
 import Tooltip from '@/components/Tooltip'
 import { isOpenDarkModeAtom } from '@/store'
@@ -69,6 +70,10 @@ export default function Switcher() {
 
       <Tooltip content="错题本">
         <ErrorBookButton />
+      </Tooltip>
+
+      <Tooltip content="生词本">
+        <WordBookEntryButton />
       </Tooltip>
 
       <Tooltip className="h-7 w-7" content="查看数据统计">
