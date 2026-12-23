@@ -9,6 +9,14 @@ test.beforeEach(async ({ page }) => {
   await expect(searchBox(page)).toBeFocused()
 })
 
+/** Closes the dictionary with Escape. In WebKit, the dialog ignores the key for some milliseconds after it gets the focus. */
+async function closeDialog(page: Page) {
+  await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
+  await page.waitForTimeout(300)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+}
+
 const searches: [query: string, first: string, total?: number][] = [
   ['红宝书', '考研 hongbaoshu 2026', 4],
   ['考研红宝书 2026', '考研 hongbaoshu 2026', 1],
@@ -81,9 +89,7 @@ test('works with the keyboard from the search to the practice', async ({ page })
   await page.keyboard.press('Enter')
   const dialog = page.getByRole('dialog')
   await expect(dialog.getByRole('heading', { name: '考研 hongbaoshu 2026' })).toBeVisible()
-  await expect(dialog.locator(':focus')).toHaveCount(1)
-  await page.keyboard.press('Escape')
-  await expect(dialog).toBeHidden()
+  await closeDialog(page)
   await expect(cards(page).first()).toBeFocused()
 
   // Typing on a card goes on with the search.
@@ -102,10 +108,7 @@ test('Enter and Backspace still belong to the search after a click beside the re
   await expect(searchBox(page)).not.toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('dialog')).toBeVisible()
-  // The dialog takes the keyboard once the focus is inside.
-  await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
-  await page.keyboard.press('Escape')
-  await expect(page.getByRole('dialog')).toBeHidden()
+  await closeDialog(page)
 
   await expect(cards(page).first()).toBeFocused()
   await page.keyboard.press('Backspace')
