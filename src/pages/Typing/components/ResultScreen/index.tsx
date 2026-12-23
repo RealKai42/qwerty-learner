@@ -124,9 +124,9 @@ const ResultScreen = () => {
   const correctRate = wordCount === 0 ? 1 : (wordCount - wrongWords.length) / wordCount
   const [SummaryIcon, summary] =
     practicedCount === 0
-      ? [IconSkip, t('result.allSkipped')]
+      ? [IconSkip, t(state.isMissingStats ? 'result.allSkippedAfterResume' : 'result.allSkipped')]
       : practicedCount < wordCount && wrongWords.length === 0
-      ? [IconHeart, t('result.noMistakes', { total: practicedCount })]
+      ? [IconHeart, t(state.isMissingStats ? 'result.noMistakesAfterResume' : 'result.noMistakes', { total: practicedCount })]
       : wrongWords.length === 0
       ? [IconHeart, t('result.allCorrect')]
       : correctRate >= 0.85
