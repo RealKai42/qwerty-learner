@@ -3,6 +3,12 @@ import { getCurrentDate, recordDataAction } from '..'
 import type { IWordBookEntry } from './record'
 import { replaceWordBook, wordBookDB } from './word-book'
 
+/** The library expects a global `regeneratorRuntime`, which no browser has. */
+async function loadExportImport() {
+  await import('regenerator-runtime/runtime')
+  await import('dexie-export-import')
+}
+
 export type ExportProgress = {
   totalRows?: number
   completedRows: number
@@ -16,7 +22,7 @@ export type ImportProgress = {
 }
 
 export async function exportDatabase(callback: (exportProgress: ExportProgress) => boolean) {
-  const [pako, { saveAs }] = await Promise.all([import('pako'), import('file-saver'), import('dexie-export-import')])
+  const [pako, { saveAs }] = await Promise.all([import('pako'), import('file-saver'), loadExportImport()])
 
   const blob = await db.export({
     progressCallback: ({ totalRows, completedRows, done }) => {
@@ -82,7 +88,7 @@ export async function countCurrentData() {
 
 /** Replace the current data with the backup. */
 export async function importBackup({ json, size, wordBook }: Backup, callback: (importProgress: ImportProgress) => boolean) {
-  await import('dexie-export-import')
+  await loadExportImport()
   await db.import(new Blob([json]), {
     acceptVersionDiff: true,
     acceptMissingTables: true,

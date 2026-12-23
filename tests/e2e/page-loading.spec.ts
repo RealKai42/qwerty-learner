@@ -109,3 +109,28 @@ test('a phone gets its own page', async ({ page }) => {
   await expect(page).toHaveURL(/mobile/)
   await expect(page.getByRole('heading', { name: 'Qwerty Learner' }).first()).toBeVisible()
 })
+
+test('an old browser gets the features it lacks, and a new one does not download them', async ({ page }) => {
+  const polyfills: string[] = []
+  page.on('request', (request) => {
+    if (/\/assets\/stable-.*\.js$/.test(request.url())) polyfills.push(request.url())
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  expect(polyfills).toHaveLength(0)
+
+  // Chrome 97, Safari 15.3 and Firefox 93 are the last ones without it. The others are missing in even older ones.
+  await page.addInitScript(() => {
+    const remove = (target: object, name: string) => Reflect.deleteProperty(target, name)
+    remove(window, 'structuredClone')
+    remove(Array.prototype, 'at')
+    remove(Object, 'hasOwn')
+  })
+  await page.reload()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  expect(polyfills).toHaveLength(1)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await page.keyboard.type('cancel', { delay: 60 })
+  await expect.poll(() => readWord(page)).toBe('explosive')
+})
