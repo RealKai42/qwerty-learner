@@ -4318,6 +4318,17 @@ export const dictionaryResources: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+    id: 'zero_to_talk',
+    name: '0基础到能交流',
+    description: '零基础日常交流核心词汇',
+    category: '英语学习',
+    tags: ['基础词汇'],
+    url: '/dicts/zero_to_talk.json',
+    length: 1339,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
     id: 'yilin-xuanbi2',
     name: '译林版选修二（Unit1-4）',
     description: '译林版高中英语选择性必修第二册 Wordlist 1，Unit 1-4，含短语',
