@@ -2,7 +2,7 @@ import { expect, test } from './setup'
 
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
-  await page.locator('#root > div .fixed svg').last().click()
+  await page.getByRole('button', { name: '单词列表' }).click()
 })
 
 test('opens the list of the words in the chapter', async ({ page }) => {
@@ -12,6 +12,6 @@ test('opens the list of the words in the chapter', async ({ page }) => {
 
 test('closes the list', async ({ page }) => {
   const heading = page.getByRole('heading', { name: 'CET-4 第 1 章' })
-  await heading.getByRole('img').click()
+  await heading.getByRole('button').click()
   await expect(heading).toBeHidden()
 })

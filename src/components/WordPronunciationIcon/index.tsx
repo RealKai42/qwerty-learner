@@ -1,8 +1,10 @@
 import { SoundIcon } from './SoundIcon'
+import Tooltip from '@/components/Tooltip'
 import usePronunciationSound from '@/hooks/usePronunciation'
 import type { Word } from '@/typings'
 import { useCallback, useEffect, useImperativeHandle } from 'react'
 import React from 'react'
+import { useTranslation } from 'react-i18next'
 
 /** The text to read aloud for a word. */
 export function getPronunciationText(word: Word, lang: string): string {
@@ -15,14 +17,16 @@ export function getPronunciationText(word: Word, lang: string): string {
 
 export const WordPronunciationIcon = React.forwardRef<
   WordPronunciationIconRef,
-  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean }
->(({ word, lang, className, iconClassName, autoPlay = false }, ref) => {
-  const { play, stop, isPlaying } = usePronunciationSound(getPronunciationText(word, lang), undefined, word.notation)
+  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean; label?: string; tooltip?: string }
+>(({ word, lang, className, iconClassName, autoPlay = false, label, tooltip }, ref) => {
+  const { t } = useTranslation()
+  const { play, stop, isPlaying, hasFailed, reload } = usePronunciationSound(getPronunciationText(word, lang), undefined, word.notation)
 
   const playSound = useCallback(() => {
     stop()
+    if (hasFailed) reload()
     play()
-  }, [play, stop])
+  }, [hasFailed, play, reload, stop])
 
   useEffect(() => {
     return stop
@@ -44,14 +48,17 @@ export const WordPronunciationIcon = React.forwardRef<
     [playSound, isPlaying],
   )
 
-  return (
+  const icon = (
     <SoundIcon
       animated={isPlaying}
       onClick={playSound}
-      className={`cursor-pointer text-gray-600 ${className}`}
+      className={`cursor-pointer text-gray-500 ${className}`}
       iconClassName={iconClassName}
+      error={hasFailed ? t('common.pronunciationFailed') : undefined}
+      label={label}
     />
   )
+  return tooltip ? <Tooltip content={hasFailed ? t('common.pronunciationFailed') : tooltip}>{icon}</Tooltip> : icon
 })
 
 WordPronunciationIcon.displayName = 'WordPronunciationIcon'

@@ -1,4 +1,4 @@
-import { TEXT_BUTTON } from './styles'
+import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { getCurrentDate } from '@/utils'
@@ -45,26 +45,18 @@ export default function ExportButton({ entries }: { entries: IWordBookEntry[] })
 
   return (
     <DropdownMenu.Root>
-      <DropdownMenu.Trigger asChild>
-        <button type="button" className={TEXT_BUTTON} disabled={isExporting}>
-          {t(isExporting ? 'errorBook.exporting' : 'errorBook.export')}
-        </button>
+      <DropdownMenu.Trigger className={GHOST_BUTTON} disabled={isExporting}>
+        {t(isExporting ? 'errorBook.exporting' : 'errorBook.export')}
       </DropdownMenu.Trigger>
-      <DropdownMenu.Content
-        align="end"
-        sideOffset={4}
-        className="z-10 min-w-[8rem] rounded-lg border border-gray-200 bg-white p-1 text-sm text-gray-700 shadow-lg dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200"
-      >
-        {FORMATS.map((format) => (
-          <DropdownMenu.Item
-            key={format}
-            className="cursor-pointer rounded-md px-3 py-1.5 outline-none data-[highlighted]:bg-gray-100 dark:data-[highlighted]:bg-gray-700"
-            onSelect={() => handleExport(format)}
-          >
-            {t(`wordBook.format.${format}`)}
-          </DropdownMenu.Item>
-        ))}
-      </DropdownMenu.Content>
+      <DropdownMenu.Portal>
+        <DropdownMenu.Content align="end" sideOffset={6} className={`${PANEL} z-40 w-40 p-1.5`}>
+          {FORMATS.map((format) => (
+            <DropdownMenu.Item key={format} className={MENU_ITEM} onSelect={() => handleExport(format)}>
+              {t(`wordBook.format.${format}`)}
+            </DropdownMenu.Item>
+          ))}
+        </DropdownMenu.Content>
+      </DropdownMenu.Portal>
     </DropdownMenu.Root>
   )
 }

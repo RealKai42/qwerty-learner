@@ -1,54 +1,4 @@
 {
-  "status": {
-    "phonetic": {
-      "on": "音标已开启",
-      "off": "音标已关闭"
-    },
-    "pronunciation": {
-      "on": "发音已开启",
-      "off": "发音已关闭"
-    },
-    "loop": {
-      "on": "循环已开启",
-      "off": "循环已关闭"
-    },
-    "dictation": {
-      "on": "默写已开启",
-      "off": "默写已关闭"
-    },
-    "random": {
-      "on": "随机已开启",
-      "off": "随机已关闭"
-    },
-    "showWords": {
-      "on": "展示单词已开启",
-      "off": "展示单词已关闭"
-    },
-    "ignoreCase": {
-      "on": "忽略大小写已开启",
-      "off": "忽略大小写已关闭"
-    },
-    "selectText": {
-      "on": "选择文本已开启",
-      "off": "选择文本已关闭"
-    },
-    "showHint": {
-      "on": "显示提示已开启",
-      "off": "显示提示已关闭"
-    },
-    "keepInput": {
-      "on": "保留输入已开启",
-      "off": "保留输入已关闭"
-    },
-    "pause": {
-      "on": "停顿已开启",
-      "off": "停顿已关闭"
-    },
-    "readAgain": {
-      "on": "朗读已开启",
-      "off": "朗读已关闭"
-    }
-  },
   "app": {
     "pageTitle": "Qwerty Learner 官网 — 为键盘工作者设计的单词与肌肉记忆锻炼软件"
   },
@@ -58,7 +8,13 @@
   "common": {
     "close": "关闭",
     "closeDialog": "关闭对话框",
-    "wordCount": "{{total}} 词"
+    "wordCount": "{{total}} 词",
+    "retry": "重试",
+    "backToPractice": "返回练习",
+    "previous": "上一个",
+    "next": "下一个",
+    "playPronunciation": "播放发音",
+    "pronunciationFailed": "发音加载失败，请检查网络"
   },
   "donate": {
     "progress": "Qwerty Learner 已经陪伴您走过<num> {{days}} </num>天，一起完成了<num> {{words}} </num>个词的练习，帮您纠正了 <num> {{mistakes}} </num>次错误输入。每一次练习，都是您在变得更好的证明",
@@ -90,33 +46,41 @@
     "vscodeTitle": "VSCode 摸🐟插件",
     "communityTitle": "用户反馈社群",
     "redBookTitle": "小红书社群",
-    "github": "前往 GitHub 项目主页",
-    "joinRedBook": "加入我们的小红书社群",
-    "joinWechat": "加入我们的微信用户群",
-    "considerDonating": "考虑捐赠我们",
-    "useVscode": "使用 Visual Studio Code 插件版 Qwerty Learner",
-    "email": "发送邮件到 me@kaiyi.cool",
-    "friendLinks": "查看友链",
-    "chinaMirror": "中国大陆镜像",
-    "openChinaMirror": "前往中国大陆镜像"
+    "links": {
+      "redBook": "小红书",
+      "community": "微信群",
+      "vsc": "VS Code 插件",
+      "donate": "支持我们",
+      "email": "邮件",
+      "friendLinks": "友情链接",
+      "chinaMirror": "国内镜像"
+    }
   },
   "analysis": {
-    "empty": "暂无练习数据",
-    "exerciseHeatmap": "过去一年练习次数热力图",
-    "wordHeatmap": "过去一年练习词数热力图",
-    "wpmTrend": "过去一年WPM趋势图",
-    "accuracyTrend": "过去一年正确率趋势图",
+    "empty": "还没有练习数据",
+    "exerciseHeatmap": "练习次数",
+    "wordHeatmap": "练习词数",
+    "accuracyTrend": "正确率",
     "accuracy": "正确率(%)",
-    "keyMistakes": "按键错误次数排行",
+    "keyMistakes": "按键错误次数",
     "mistakes": "错误次数",
-    "dayTooltip": "{{date}} 练习 {{times}} 次",
+    "dayTooltip": {
+      "times": "{{date}} 练习 {{count}} 次",
+      "words": "{{date}} 练习 {{count}} 词"
+    },
     "months": ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"],
     "weekdays": ["日", "一", "二", "三", "四", "五", "六"],
-    "yearTotal": "过去一年总计 {{count}} 次",
+    "yearTotal": {
+      "times": "过去一年总计 {{count}} 次",
+      "words": "过去一年总计 {{count}} 词"
+    },
     "less": "少",
     "more": "多",
     "showBarChart": "切换为柱状图",
-    "showKeyboard": "切换为键盘热力图"
+    "showKeyboard": "切换为键盘热力图",
+    "title": "数据统计",
+    "range": "过去一年",
+    "emptyDetail": "完成一个章节后，这里会显示练习次数、速度和正确率的变化。"
   },
   "word": {
     "word": "单词",
@@ -132,7 +96,24 @@
     "averageTime": "平均用时",
     "practiceCount": "练习次数",
     "correctCount": "正确次数",
-    "tip": "Tip: 点击错误单词查看详细信息"
+    "sort": {
+      "label": "排序",
+      "desc": "错误从多到少",
+      "asc": "错误从少到多",
+      "none": "按练习时间"
+    },
+    "empty": "还没有错词",
+    "emptyDetail": "练习时输错的单词会自动记录在这里。",
+    "deleted": "已删除「{{word}}」的练习记录",
+    "openDetail": "查看 {{word}} 的详细记录",
+    "detail": "{{word}} 的详细记录",
+    "mistakeCount_one": "错 {{count}} 次",
+    "mistakeCount_other": "错 {{count}} 次",
+    "deleteWord": "删除 {{word}} 的错误记录",
+    "delete": "删除错误记录",
+    "pagination": "上一个和下一个错词",
+    "previousWord": "上一个错词",
+    "nextWord": "下一个错词"
   },
   "friendLinks": {
     "items": {
@@ -155,28 +136,32 @@
     "empty": "当前分类下没有可用的词典",
     "practiced": "练习 {{times}} 次",
     "notPracticed": "未练习",
+    "inProgress": "练到第 {{word}} 词",
     "loading": "加载中...",
     "mistypedLetters": "易错字母",
     "loadFailed": "好像遇到错误啦！尝试刷新下",
     "noMistakes": "暂无数据, 快去练习吧！",
-    "chapterCount": "{{total}} 章节",
-    "totalWords": "共 {{total}} 词",
-    "chapters": "章节选择",
-    "mistakes": "查看错题",
-    "review": "错题回顾",
+    "chapters": "章节",
+    "mistakes": "错题",
+    "review": "错题复习",
     "request": {
       "title": "想要添加更多词典？",
       "button": "寻找更多词典",
       "description": "如果您具备一定的编程技能，欢迎参考我们的<guide>词典贡献指南</guide>，按照指引为开源项目贡献新的词典内容。我们非常欢迎社区贡献！"
     },
-    "reviewCreatedAt": "( 创建于 {{time}} )",
-    "reviewMistakeCount": "当前词典错词数: {{total}}",
+    "reviewCreatedAt": "创建于 {{time}}",
+    "reviewMistakeCount": "这本词典有 {{total}} 个错词",
     "startReview": "开始复习",
     "startNewReview": "开始新的复习",
-    "reviewDescription": "我们将使用您在该词典的历史练习数据、错误次数、练习时间来智能生成练习列表",
-    "reviewExperimental": "目前该生成方式还处于实验阶段，我们会逐步完善该生成方式",
+    "reviewDescription": "按历史练习数据、错误次数和练习时间生成复习列表。生成方式还在实验阶段，会逐步完善。",
     "continueReview": "继续当前进度",
-    "disclaimer": "本项目的词典数据来自多个开源项目以及社区贡献者的无偿提供。我们深感感激并尊重每一位贡献者的知识产权。 这些数据仅供个人学习和研究使用，严禁用于任何商业目的。如果你是数据的版权所有者，并且认为我们的使用方式侵犯了你的权利，请通过网站底部的电子邮件与我们联系。一旦收到有效的版权投诉，我们将在最短的时间内删除相关内容或寻求必要的许可。 同时，我们也鼓励所有使用这些数据的人尊重版权所有者的权利，并且在使用这些数据时遵守所有相关的法律和规定。 请注意，虽然我们尽力确保所有数据的合法性和准确性，但我们不能对任何数据的准确性、完整性、合法性或可靠性做出任何保证。使用这些数据的风险完全由用户自己承担。"
+    "disclaimer": "本项目的词典数据来自多个开源项目以及社区贡献者的无偿提供。我们深感感激并尊重每一位贡献者的知识产权。 这些数据仅供个人学习和研究使用，严禁用于任何商业目的。如果你是数据的版权所有者，并且认为我们的使用方式侵犯了你的权利，请通过网站底部的电子邮件与我们联系。一旦收到有效的版权投诉，我们将在最短的时间内删除相关内容或寻求必要的许可。 同时，我们也鼓励所有使用这些数据的人尊重版权所有者的权利，并且在使用这些数据时遵守所有相关的法律和规定。 请注意，虽然我们尽力确保所有数据的合法性和准确性，但我们不能对任何数据的准确性、完整性、合法性或可靠性做出任何保证。使用这些数据的风险完全由用户自己承担。",
+    "title": "词库",
+    "category": "分类",
+    "content": "内容",
+    "current": "正在练习",
+    "progress": "已练习 {{done}} / {{total}} 章",
+    "detail": "{{description}} · {{words}} 词，{{chapters}} 章"
   },
   "language": {
     "en": "英语",
@@ -193,24 +178,30 @@
     "openErrorBook": "查看错题本",
     "statistics": "查看数据统计",
     "fingerPositionTitle": "推荐打字指法图示",
-    "loopTimes": "选择单词的循环次数",
+    "loopTimes": "每个单词练习几次",
     "loopInfinite": "无限",
-    "toggleSound": "音效设置",
-    "keySound": "开关按键音",
-    "effectSound": "开关效果音",
-    "loop": "设置单个单词循环",
+    "keySound": "按键音",
+    "effectSound": "效果音",
+    "loop": "单词循环次数",
     "errorBook": "错题本",
-    "darkMode": "开关深色模式",
-    "fingerPosition": "指法图示"
+    "darkMode": "深色模式",
+    "fingerPosition": "指法图示",
+    "more": "更多",
+    "dictation": "默写",
+    "translation": "释义",
+    "loopOff": "不循环",
+    "loopCount": "{{times}} 次",
+    "wordList": "单词列表",
+    "closeWordList": "关闭单词列表"
   },
   "pronunciation": {
-    "closed": "关闭",
-    "togglePhonetic": "开关音标显示",
-    "toggleWord": "开关单词发音",
-    "toggleTranslation": "开关释义发音",
-    "toggleLoop": "开关循环发音",
-    "accent": "单词发音口音",
-    "tip": "Tips: 朗读发音快捷键（{{key}}）",
+    "closed": "发音关闭",
+    "togglePhonetic": "显示音标",
+    "toggleWord": "朗读单词",
+    "toggleTranslation": "朗读释义",
+    "toggleLoop": "循环朗读",
+    "accent": "口音",
+    "tip": "按 {{key}} 再听一遍",
     "title": "发音及音标切换"
   },
   "accent": {
@@ -225,83 +216,97 @@
     "id": "印尼语"
   },
   "result": {
-    "author": "点击了解作者和更多作品 ❤️",
-    "onlyWrong": "表现不错！只错了 {{total}} 个单词",
-    "allCorrect": "表现不错！全对了！",
-    "someMistakes": "有些小问题哦，下一次可以做得更好！",
-    "manyMistakes": "错误太多，再来一次如何？",
+    "author": "了解作者和更多作品",
+    "onlyWrong": "只错了 {{total}} 个单词",
+    "allCorrect": "全对了！",
     "readWord": "朗读 {{word}}",
     "accuracy": "正确率",
-    "time": "章节耗时",
-    "donate": "捐赠我们的项目",
-    "community": "加入我们的社区",
-    "dictation": "默写本章节",
-    "repeat": "重复本章节",
-    "next": "下一章节",
+    "time": "用时",
+    "dictation": "默写本章",
+    "repeat": "重复本章",
+    "next": "下一章",
     "others": "练习其他章节",
-    "shortcut": {
-      "dictation": "快捷键：shift + enter",
-      "repeat": "快捷键：space",
-      "next": "快捷键：enter"
-    }
+    "label": "练习结果",
+    "finished": "{{name}}已完成",
+    "reviewFinished": "错题复习已完成",
+    "wordCount": "{{dictionary}} · {{total}} 个单词，",
+    "needPractice": "{{total}} 个需要再练",
+    "otherDictionary": "选择其他词典",
+    "space": "空格",
+    "closeHint": "关闭，从本章开头继续",
+    "exitReview": "退出错题复习"
   },
   "settings": {
     "advanced": {
-      "random": "章节乱序",
-      "randomDescription": "开启后，每次练习章节中单词会随机排序。下一章节生效",
-      "neighborsDescription": "开启后，练习中会在上方展示上一个/下一个单词",
-      "neighbors": "练习时展示上一个/下一个单词",
-      "ignoreCase": "是否忽略大小写",
-      "ignoreCaseDescription": "开启后，输入时不区分大小写，如输入“hello”和“Hello”都会被认为是正确的",
-      "selectText": "是否允许选择文本",
-      "selectTextDescription": "开启后，可以通过鼠标选择文本",
-      "showHint": "是否允许默写模式下显示提示",
-      "showHintDescription": "开启后，可以通过鼠标 hover 单词显示正确答案",
-      "romaji": "罗马音注音显示",
-      "romajiDescription": "切换平文式（shi、chi、tsu）或训令式（si、ti、tu）注音显示。两种输入始终兼容，也可混用。",
-      "useKunrei": "使用训令式注音显示",
-      "kunrei": "训令式",
-      "hepburn": "平文式",
+      "random": "打乱单词顺序",
+      "randomDescription": "从下一章开始生效",
+      "neighbors": "上一个 / 下一个单词",
+      "ignoreCase": "忽略大小写",
+      "ignoreCaseDescription": "输入 hello 或 Hello 都算正确",
+      "selectText": "可以用鼠标选择文字",
+      "showHint": "默写时可以查看答案",
+      "showHintDescription": "鼠标移到单词上",
+      "romajiDescription": "显示 si、ti、tu，而不是 shi、chi、tsu。两种写法都可以输入",
+      "useKunrei": "使用训令式罗马音",
       "keepInput": "输错后保留输入",
-      "keepInputDescription": "开启后，输错时不会清空，可以按退格键修改，全部正确后进入下一个单词",
+      "keepInputDescription": "用退格键修改，全部正确后进入下一个单词",
       "pause": "完成单词后停顿",
-      "pauseDescription": "开启后，输入正确会停顿一会儿再进入下一个单词，按空格可以直接继续",
+      "pauseDescription": "停顿一会儿再进入下一个单词，按空格可以直接继续",
       "pauseDuration": "停顿时长",
       "pauseRead": "停顿时再读一遍单词",
       "seconds": "{{seconds}} 秒",
-      "pauseReadDisabled": "单词发音已关闭，打开发音后生效"
+      "pauseReadDisabled": "单词发音已关闭，打开发音后生效",
+      "input": "输入",
+      "display": "显示",
+      "chapter": "章节",
+      "showHintDescriptionWithHotkey": "鼠标移到单词上，或按住 {{key}}"
     },
     "data": {
-      "export": "数据导出",
-      "import": "数据导入",
-      "exportWarning": "为了您的数据安全，请不要修改导出的数据文件。",
-      "exportDescription": "目前，用户的练习数据<strong>仅保存在本地</strong>。如果您需要在不同的设备、浏览器或者其他非官方部署上使用 Qwerty Learner， 您需要手动进行数据同步和保存。为了保留您的练习进度，以及使用近期即将上线的数据分析和智能训练功能， 我们建议您及时备份您的数据。",
-      "importDescription": "请注意，导入数据将<strong> 完全覆盖 </strong>当前数据。请谨慎操作。",
+      "exportDescription": "练习记录和生词本只保存在这台设备的浏览器里，建议定期备份。换设备或浏览器时，可以导入备份。请不要修改导出的文件。",
+      "importDescription": "导入会<strong>完全覆盖</strong>当前的数据，无法撤销。",
       "exportButton": "导出数据",
-      "importButton": "导入数据"
+      "importButton": "导入数据",
+      "backup": "备份",
+      "exportProgress": "导出进度",
+      "importProgress": "导入进度",
+      "confirm": "用「{{file}}」覆盖现在的数据？",
+      "confirmRecords": "单词练习记录：现在 {{current}} 条，备份里 {{backup}} 条。",
+      "confirmWordBook": "生词本：现在 {{current}} 词，备份里 {{backup}} 词。",
+      "confirmNoWordBook": "备份里没有生词本，现在的生词会保留。",
+      "confirmImport": "导入并覆盖",
+      "cancel": "取消",
+      "imported": "导入完成",
+      "invalidFile": "无法读取「{{file}}」。请选择从这里导出的备份文件（.gz）。现在的数据没有改变。",
+      "importFailed": "导入失败，请刷新页面后重试。",
+      "exportFailed": "导出失败，请重试。"
     },
     "sound": {
       "word": "单词发音",
       "volume": "音量",
       "rate": "倍速",
       "translation": "释义发音",
-      "keySoundType": "按键音效",
+      "keySoundType": "按键音音色",
       "keySound": "按键音",
-      "effectSound": "效果音"
+      "effectSound": "效果音",
+      "playKeySound": "打字时播放按键音",
+      "playEffectSound": "输对或输错时播放提示音",
+      "timbre": "音色",
+      "preview": "试听"
     },
     "view": {
-      "font": "字体设置",
-      "reset": "重置字体设置",
-      "foreign": "外语字体",
-      "translation": "中文字体",
-      "language": "界面语言"
+      "font": "字号",
+      "reset": "恢复默认字号",
+      "foreign": "单词",
+      "translation": "释义",
+      "language": "界面语言",
+      "theme": "主题"
     },
     "open": "打开设置对话框",
     "tabs": {
-      "sound": "音效设置",
-      "advanced": "高级设置",
-      "view": "显示设置",
-      "data": "数据设置",
+      "sound": "声音",
+      "advanced": "练习",
+      "view": "外观",
+      "data": "数据",
       "hotkeys": "快捷键"
     },
     "title": "设置"
@@ -378,50 +383,44 @@
       }
     ],
     "save": "保存",
-    "time": "用时",
     "slogan": "为键盘工作者设计的单词与肌肉记忆锻炼软件",
-    "button": "分享你的成绩给朋友"
+    "button": "分享你的成绩给朋友",
+    "short": "分享"
   },
   "speed": {
-    "time": "时间",
-    "input": "输入数",
-    "correct": "正确数"
+    "time": "时间"
   },
   "start": {
-    "hint": {
-      "start": "开始 （Enter）",
-      "pause": "暂停 （Enter）"
-    },
     "start": "开始",
     "pause": "暂停",
-    "restart": "重新开始"
+    "restart": "重新开始",
+    "restarted": "已重新开始本章"
   },
   "dictation": {
     "hideAll": "全部隐藏",
     "hideVowel": "隐藏元音",
     "hideConsonant": "隐藏辅音",
     "randomHide": "随机隐藏",
-    "toggle": "开关默写模式",
-    "mode": "默写模式"
+    "toggle": "默写模式",
+    "mode": "隐藏方式"
   },
   "practice": {
     "readTranslation": "朗读释义",
-    "conflictTitle": "插件冲突！",
-    "conflictDescription": "如果多次输入失败，可能是与本地浏览器插件冲突，请关闭相关插件或切换浏览器试试",
     "showWord": "按住 {{key}} 显示完整单词",
-    "imeTitle": "请关闭输入法",
-    "imeDescription": "这次输入已忽略，不计错，练习也不会暂停。",
     "start": "按任意键开始",
     "continue": "按任意键继续",
     "desktopOnly": " Qwerty Learner 目的为提高键盘工作者的英语输入效率，目前暂未适配移动端，希望您使用桌面端浏览器访问。如您使用的是 Ipad 等平板电脑设备，可以使用外接键盘使用本软件。",
     "skip": "跳过该词",
     "showWordOnHover": "鼠标移到单词上显示完整单词",
-    "correctMistake": "有字母输错了，按退格键修改"
+    "correctMistake": "有字母输错了，按退格键修改",
+    "wrongRepeatedly": "一直输不对？请检查拼写和输入法，或关闭占用键盘的浏览器插件。",
+    "loadFailed": "词典加载失败",
+    "loadFailedDetail": "请检查网络，然后重试。",
+    "imeTip": "请关闭输入法。这次输入已忽略，不计错。"
   },
   "hotkeys": {
     "title": "练习页快捷键",
-    "description": "点击快捷键，再按下新的组合。按 Esc 取消",
-    "fixedNote": "Enter 和章节结算页的快捷键是固定的",
+    "description": "点击快捷键，再按下新的组合。按 Esc 取消。Enter 和章节结算页的快捷键是固定的。",
     "recording": "请按下新的快捷键",
     "none": "未设置",
     "clear": "清除",
@@ -448,7 +447,6 @@
   "wordBook": {
     "title": "生词本",
     "open": "查看生词本",
-    "close": "关闭生词本",
     "add": "加入生词本",
     "remove": "移出生词本",
     "back": "返回生词本",
@@ -491,5 +489,9 @@
       "xlsx": "Excel（.xlsx）",
       "csv": "CSV（.csv）"
     }
+  },
+  "phonetic": {
+    "us": "美",
+    "uk": "英"
   }
 }

@@ -49,7 +49,7 @@ test('switches the dictionary and the chapter from the gallery', async ({ page }
     .getByRole('button', { name: /六级巧记速记/ })
     .first()
     .click()
-  await page.getByRole('heading', { name: '第 2 章', exact: true }).click()
+  await page.getByRole('button', { name: /^第 2 章/ }).click()
 
   await expect(page.getByRole('button', { name: '第 2 章', exact: true })).toBeVisible()
   await expect(page.getByText('CET-4')).toHaveCount(0)
@@ -57,7 +57,7 @@ test('switches the dictionary and the chapter from the gallery', async ({ page }
 
 test('leaves the gallery without a change', async ({ page }) => {
   await openGallery(page)
-  await page.locator('main > div > svg').first().click()
+  await page.getByRole('button', { name: '返回练习' }).click()
   await expect(page.getByRole('button', { name: '开始', exact: true })).toBeVisible()
   await expect(page.getByText('CET-4')).toBeVisible()
 })

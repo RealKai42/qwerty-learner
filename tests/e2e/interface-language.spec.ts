@@ -30,7 +30,8 @@ test.describe('with an English browser', () => {
 
   test('remembers a switch to Chinese', async ({ page }) => {
     await page.goto('/')
-    await page.getByRole('button', { name: '切换为中文' }).click()
+    await page.getByRole('button', { name: 'More', exact: true }).click()
+    await page.getByRole('menuitem', { name: '切换为中文' }).click()
     await expect(page.getByText('按任意键开始')).toBeVisible()
 
     await page.reload()
@@ -45,13 +46,16 @@ test('switches to English without losing the current practice', async ({ page })
   await page.keyboard.press('Enter')
   await expect(page.getByText('按任意键开始')).toBeHidden()
   await page.keyboard.type('can')
+  await expect(page.locator('.text-green-600')).toHaveCount(3)
 
-  await page.getByRole('button', { name: 'Switch to English' }).click()
-  const typed = page.getByText('Typed', { exact: true }).locator('xpath=preceding-sibling::span')
-  await expect(typed).toHaveText('3')
+  await page.getByRole('button', { name: '更多' }).click()
+  await page.getByRole('menuitem', { name: 'Switch to English' }).click()
+  await expect(page.getByText(/^Press any key/)).toBeVisible()
+  await expect(page.locator('.text-green-600')).toHaveCount(3)
 
+  await page.keyboard.press('Enter')
   await page.keyboard.type('c')
-  await expect(typed).toHaveText('4')
+  await expect(page.locator('.text-green-600')).toHaveCount(4)
 })
 
 test('saves and practices words in English', async ({ page }) => {
@@ -84,8 +88,8 @@ test('shows and changes the shortcuts in English', async ({ page }) => {
 test('switches the language from the settings', async ({ page }) => {
   await page.goto('/')
   await page.getByTitle('打开设置对话框').click()
-  await page.getByRole('tab', { name: '显示设置' }).click()
+  await page.getByRole('tab', { name: '外观' }).click()
   await page.getByRole('radio', { name: 'English' }).click()
-  await expect(page.getByRole('tab', { name: 'Display' })).toBeVisible()
+  await expect(page.getByRole('tab', { name: 'Appearance' })).toBeVisible()
   await expect(page.getByRole('radio', { name: 'English' })).toBeChecked()
 })

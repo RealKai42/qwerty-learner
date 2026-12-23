@@ -8,7 +8,7 @@ import { useAtomValue } from 'jotai'
 import { useTranslation } from 'react-i18next'
 
 /** Adds the word being typed to the word book, by click or by shortcut. */
-export default function SaveWord({ word, isTyping, className }: { word: Word; isTyping: boolean; className?: string }) {
+export default function SaveWord({ word, isTyping }: { word: Word; isTyping: boolean }) {
   const { t } = useTranslation()
   const { isSaved, toggle } = useWordBookToggle(word)
 
@@ -21,9 +21,9 @@ export default function SaveWord({ word, isTyping, className }: { word: Word; is
 
   return (
     // Drop the focus after a click, so Space and Enter still belong to the practice.
-    <div className={className} onClick={() => (document.activeElement as HTMLElement | null)?.blur()}>
-      <Tooltip content={withHotkey(t(isSaved ? 'wordBook.remove' : 'wordBook.add'), hotkey)} className="h-full w-full">
-        <WordBookButton isSaved={isSaved} onToggle={toggle} className="h-9 w-9" />
+    <div onClick={() => (document.activeElement as HTMLElement | null)?.blur()}>
+      <Tooltip content={withHotkey(t(isSaved ? 'wordBook.remove' : 'wordBook.add'), hotkey)}>
+        <WordBookButton isSaved={isSaved} onToggle={toggle} />
       </Tooltip>
     </div>
   )

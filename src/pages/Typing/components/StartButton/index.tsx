@@ -1,26 +1,49 @@
 import { TypingContext, TypingStateActionType } from '../../store'
-import Tooltip from '@/components/Tooltip'
-import { randomConfigAtom } from '@/store'
+import type { TypingState } from '../../store/type'
+import UndoToast from '@/components/UndoToast'
+import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { currentChapterAtom, currentDictIdAtom, randomConfigAtom } from '@/store'
 import { isDialogOpen } from '@/utils/hotkeys'
-import { autoUpdate, offset, useFloating, useHover, useInteractions } from '@floating-ui/react'
 import { useAtomValue } from 'jotai'
-import { useCallback, useContext, useState } from 'react'
+import { useCallback, useContext, useEffect, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
+
+const UNDO_DURATION = 6000
 
 export default function StartButton({ isLoading }: { isLoading: boolean }) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
+  const [beforeRestart, setBeforeRestart] = useState<TypingState>()
+  const currentDictId = useAtomValue(currentDictIdAtom)
+  const currentChapter = useAtomValue(currentChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const label = t(state.isTyping ? 'start.pause' : 'start.start')
 
   const onToggleIsTyping = useCallback(() => {
     !isLoading && dispatch({ type: TypingStateActionType.TOGGLE_IS_TYPING })
   }, [isLoading, dispatch])
 
   const onClickRestart = useCallback(() => {
+    if (state.timerData.time > 0 || state.chapterData.index > 0) setBeforeRestart(state)
     dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [dispatch, randomConfig.isOpen])
+  }, [dispatch, randomConfig.isOpen, state])
+
+  useEffect(() => {
+    if (!beforeRestart) return
+    const timer = window.setTimeout(() => setBeforeRestart(undefined), UNDO_DURATION)
+    return () => window.clearTimeout(timer)
+  }, [beforeRestart])
+
+  // Another chapter has its own words, and the old progress does not belong to it.
+  useEffect(() => setBeforeRestart(undefined), [currentDictId, currentChapter])
+
+  const undoRestart = () => {
+    if (!beforeRestart) return
+    dispatch({ type: TypingStateActionType.RESTORE_CHAPTER, state: beforeRestart })
+    setBeforeRestart(undefined)
+  }
 
   // The result screen owns Enter once the chapter is finished.
   useHotkeys(
@@ -30,54 +53,43 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
     [onToggleIsTyping],
   )
 
-  const [isShowReStartButton, setIsShowReStartButton] = useState(false)
-  const { refs, context } = useFloating({
-    open: isShowReStartButton,
-    onOpenChange: setIsShowReStartButton,
-    whileElementsMounted: autoUpdate,
-    middleware: [offset(5)],
-  })
-  const hoverButton = useHover(context)
-  const { getReferenceProps, getFloatingProps } = useInteractions([hoverButton])
-
   return (
-    <Tooltip content={t(state.isTyping ? 'start.hint.pause' : 'start.hint.start')} className="box-content h-7 w-8 px-6 py-1">
-      <div
-        ref={refs.setReference}
-        {...getReferenceProps()}
-        className={`${
-          state.isTyping
-            ? 'bg-gray-400 shadow-gray-200 dark:bg-gray-600  dark:shadow-none'
-            : 'bg-indigo-500 shadow-indigo-300 dark:shadow-indigo-500/60'
-        } ${
-          isShowReStartButton ? 'h-20' : 'h-auto'
-        } flex-column absolute left-0 top-0 w-20 rounded-lg shadow-lg transition-colors duration-200`}
-      >
+    <>
+      <div className="group relative">
         <button
-          className={`${
-            state.isTyping ? 'bg-gray-400  dark:bg-gray-700 dark:hover:bg-gray-500' : 'bg-indigo-500'
-          } my-btn-primary w-20 shadow`}
+          className={`w-16 ${state.isTyping ? SECONDARY_BUTTON : PRIMARY_BUTTON}`}
           type="button"
-          onClick={onToggleIsTyping}
-          aria-label={t(state.isTyping ? 'start.pause' : 'start.start')}
+          onClick={(e) => {
+            onToggleIsTyping()
+            e.currentTarget.blur()
+          }}
+          aria-label={label}
         >
-          <span className="font-medium">{state.isTyping ? 'Pause' : 'Start'}</span>
+          {label}
         </button>
-        {isShowReStartButton && (
-          <div className="absolute bottom-0 flex w-20 justify-center" ref={refs.setFloating} {...getFloatingProps()}>
+        {/* The padding joins the panel to the button, so that the pointer can move between them. */}
+        <div className="invisible absolute right-0 top-full z-30 pt-1.5 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+          <div className={`${PANEL} w-36 p-1.5 text-sm`}>
+            <p className="flex items-center justify-between px-2.5 py-1.5 text-gray-500 dark:text-gray-400">
+              {label}
+              <kbd className="font-sans text-xs">Enter</kbd>
+            </p>
             <button
-              className={`${
-                state.isTyping ? 'bg-gray-500 dark:bg-gray-700 dark:hover:bg-gray-500 ' : 'bg-indigo-400 '
-              } my-btn-primary mb-1 mt-1 w-18  transition-colors duration-200`}
+              className="flex h-9 w-full items-center rounded-md px-2.5 text-gray-800 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
               type="button"
-              onClick={onClickRestart}
-              aria-label={t('start.restart')}
+              onClick={(e) => {
+                onClickRestart()
+                e.currentTarget.blur()
+              }}
             >
-              Restart
+              {t('start.restart')}
             </button>
           </div>
-        )}
+        </div>
       </div>
-    </Tooltip>
+      <div role="status" className="pointer-events-none fixed inset-x-0 top-16 z-20 flex justify-center">
+        {beforeRestart && !state.isFinished && <UndoToast text={t('start.restarted')} onUndo={undoRestart} />}
+      </div>
+    </>
   )
 }

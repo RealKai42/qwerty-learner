@@ -59,7 +59,7 @@ test('shows the hidden word only while the hotkey is held', async ({ page }) => 
 
 test('leaves the keyboard to an open dialog', async ({ page }) => {
   await openHotkeySettings(page)
-  await page.getByRole('tab', { name: '高级设置' }).click()
+  await page.getByRole('tab', { name: '练习' }).click()
   const pauseSwitch = page.getByRole('switch', { name: '完成单词后停顿' })
   await pauseSwitch.focus()
   await page.keyboard.press('Space')

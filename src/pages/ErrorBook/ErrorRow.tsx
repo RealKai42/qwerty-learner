@@ -2,7 +2,7 @@ import { LoadingWordUI } from './LoadingWordUI'
 import useGetWord from './hooks/useGetWord'
 import { currentRowDetailAtom } from './store'
 import type { groupedWordRecords } from './type'
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { recordErrorBookAction } from '@/utils'
@@ -10,7 +10,7 @@ import { useSetAtom } from 'jotai'
 import type { FC } from 'react'
 import { useCallback } from 'react'
 import { useTranslation } from 'react-i18next'
-import DeleteIcon from '~icons/weui/delete-filled'
+import IconTrash from '~icons/tabler/trash'
 
 type IErrorRowProps = {
   record: groupedWordRecords
@@ -18,7 +18,7 @@ type IErrorRowProps = {
 }
 
 const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
-  useTranslation()
+  const { t } = useTranslation()
   const setCurrentRowDetail = useSetAtom(currentRowDetailAtom)
   const dictInfo = idDictionaryMap[record.dict]
   const { word, isLoading, hasError } = useGetWord(record.word, dictInfo)
@@ -29,34 +29,33 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
   }, [record, setCurrentRowDetail])
 
   return (
-    <li
-      className="opacity-85 flex w-full cursor-pointer items-center justify-between rounded-lg bg-white px-6 py-3 text-black shadow-md dark:bg-gray-800 dark:text-white"
-      onClick={onClick}
-    >
-      <span className="basis-2/12 break-normal">{record.word}</span>
-      <span className="basis-4/12 break-normal">
-        {word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
-      </span>
-      <span className="basis-2/12 break-normal pl-8">{record.wrongCount}</span>
-      <span className="basis-2/12 break-normal">{dictInfo && getDictionaryName(dictInfo)}</span>
-      <span
-        className="basis-1/12 break-normal"
-        onClick={(e) => {
-          e.stopPropagation()
-          onDelete()
-        }}
+    <li className="flex items-center gap-1 rounded-md pr-1 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800">
+      <button
+        type="button"
+        aria-label={t('errorBook.openDetail', { word: record.word })}
+        className="flex min-w-0 flex-1 items-center gap-6 rounded-md px-2.5 py-3 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400"
+        onClick={onClick}
       >
-        <TooltipProvider>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <DeleteIcon />
-            </TooltipTrigger>
-            <TooltipContent>
-              <p>Delete Records</p>
-            </TooltipContent>
-          </Tooltip>
-        </TooltipProvider>
-      </span>
+        <span className="w-1/4 shrink-0 break-words font-mono text-base text-gray-900 dark:text-gray-100">{record.word}</span>
+        <span className="line-clamp-2 min-w-0 flex-1 text-sm text-gray-600 dark:text-gray-300">
+          {word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
+        </span>
+        <span className="w-28 shrink-0 truncate text-right text-sm text-gray-500 dark:text-gray-400">
+          {dictInfo && getDictionaryName(dictInfo)}
+        </span>
+        <span className="w-24 shrink-0 text-right text-sm tabular-nums text-gray-500 dark:text-gray-400">
+          {t('errorBook.mistakeCount', { count: record.wrongCount })}
+        </span>
+      </button>
+      <button
+        type="button"
+        aria-label={t('errorBook.deleteWord', { word: record.word })}
+        title={t('errorBook.delete')}
+        className={ICON_BUTTON}
+        onClick={onDelete}
+      >
+        <IconTrash className="h-[18px] w-[18px]" />
+      </button>
     </li>
   )
 }

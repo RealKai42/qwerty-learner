@@ -1,12 +1,12 @@
 import DictionaryGroup from './CategoryDicts'
 import DictRequest from './DictRequest'
 import { LanguageTabSwitcher } from './LanguageTabSwitcher'
-import Layout from '@/components/Layout'
+import PageFrame from '@/components/PageFrame'
 import { dictionaries } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
 import type { Dictionary, LanguageCategoryType } from '@/typings'
 import groupBy, { groupByDictTags } from '@/utils/groupBy'
-import * as ScrollArea from '@radix-ui/react-scroll-area'
+import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { createContext, useCallback, useEffect, useMemo } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -14,8 +14,6 @@ import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import type { Updater } from 'use-immer'
 import { useImmer } from 'use-immer'
-import IconInfo from '~icons/ic/outline-info'
-import IconX from '~icons/tabler/x'
 
 export type GalleryState = {
   currentLanguageTab: LanguageCategoryType
@@ -52,7 +50,12 @@ export default function GalleryPage() {
     navigate('/')
   }, [navigate])
 
-  useHotkeys('enter,esc', onBack, { preventDefault: true })
+  useHotkeys('enter,esc', (event) => {
+    // Esc closes an open dictionary first, and Enter presses the focused control.
+    if (event.defaultPrevented || isDialogOpen() || (event.key === 'Enter' && isControlFocused())) return
+    event.preventDefault()
+    onBack()
+  })
 
   useEffect(() => {
     if (currentDictInfo) {
@@ -63,38 +66,18 @@ export default function GalleryPage() {
   }, [currentDictInfo, setGalleryState])
 
   return (
-    <Layout>
-      <GalleryContext.Provider value={{ state: galleryState, setState: setGalleryState }}>
-        <div className="relative mb-auto mt-auto flex w-full flex-1 flex-col overflow-y-auto pl-20">
-          <IconX className="absolute right-20 top-10 mr-2 h-7 w-7 cursor-pointer text-gray-400" onClick={onBack} />
-          <div className="mt-20 flex w-full flex-1 flex-col items-center justify-center overflow-y-auto">
-            <div className="flex h-full flex-col overflow-y-auto">
-              <div className="flex w-full flex-wrap items-center justify-between gap-x-6 gap-y-3 pb-6 pr-20">
-                <LanguageTabSwitcher />
-                <DictRequest />
-              </div>
-              <ScrollArea.Root className="flex-1 overflow-y-auto">
-                <ScrollArea.Viewport className="h-full w-full ">
-                  <div className="mr-4 flex flex-1 flex-col items-start justify-start gap-14 overflow-y-auto">
-                    {groupedByCategoryAndTag.map(([category, groupeByTag]) => (
-                      <DictionaryGroup key={category} groupedDictsByTag={groupeByTag} />
-                    ))}
-                  </div>
-                  <div className="flex items-center justify-center pb-10 pt-[20rem] text-gray-500">
-                    <IconInfo className="mr-1 h-5 w-5" />
-                    <p className="mr-5 w-10/12 text-xs">{t('gallery.disclaimer')}</p>
-                  </div>
-                </ScrollArea.Viewport>
-                <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent " orientation="vertical"></ScrollArea.Scrollbar>
-              </ScrollArea.Root>
-              {/* todo: 增加导航 */}
-              {/* <div className="mt-20 h-40 w-40 text-center ">
-                <CategoryNavigation />
-              </div> */}
-            </div>
+    <GalleryContext.Provider value={{ state: galleryState, setState: setGalleryState }}>
+      <PageFrame title={t('gallery.title')} actions={<DictRequest />} onClose={onBack}>
+        <LanguageTabSwitcher />
+        <div className="customized-scrollbar -mx-3 mt-4 flex-1 overflow-y-auto px-3">
+          <div className="flex flex-col gap-10 pt-1">
+            {groupedByCategoryAndTag.map(([category, groupeByTag]) => (
+              <DictionaryGroup key={category} groupedDictsByTag={groupeByTag} />
+            ))}
           </div>
+          <p className="pb-6 pt-24 text-xs leading-relaxed text-gray-500 dark:text-gray-400">{t('gallery.disclaimer')}</p>
         </div>
-      </GalleryContext.Provider>
-    </Layout>
+      </PageFrame>
+    </GalleryContext.Provider>
   )
 }

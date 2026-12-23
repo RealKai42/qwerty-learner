@@ -12,7 +12,6 @@ import { useTranslation } from 'react-i18next'
 
 export type LanguageTabOption = {
   id: LanguageCategoryType
-
   flag: string
 }
 
@@ -40,19 +39,28 @@ export function LanguageTabSwitcher() {
   )
 
   return (
-    <RadioGroup value={state.currentLanguageTab} onChange={onChangeTab}>
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        {options.map((option) => (
-          <RadioGroup.Option key={option.id} value={option.id} className="cursor-pointer">
-            {({ checked }) => (
-              <div className={`flex items-center border-b-2 px-2 pb-1 ${checked ? 'border-indigo-500' : 'border-transparent'}`}>
-                <img src={option.flag} className="mr-1.5 h-7 w-7" />
-                <p className={`text-lg font-medium text-gray-700 dark:text-gray-200`}>{t(`language.${option.id}`)}</p>
-              </div>
-            )}
-          </RadioGroup.Option>
-        ))}
-      </div>
+    <RadioGroup
+      value={state.currentLanguageTab}
+      onChange={onChangeTab}
+      aria-label={t('wordBook.language')}
+      className="mt-5 flex w-full shrink-0 gap-6 border-b border-gray-200 dark:border-gray-700"
+    >
+      {options.map((option) => (
+        <RadioGroup.Option
+          key={option.id}
+          value={option.id}
+          className={({ checked }) =>
+            `-mb-px flex cursor-pointer items-center gap-2 border-b-2 pb-2.5 pt-1 text-[15px] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+              checked
+                ? 'border-indigo-600 font-medium text-gray-900 dark:border-indigo-400 dark:text-gray-100'
+                : 'border-transparent text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
+            }`
+          }
+        >
+          <img src={option.flag} alt="" className="h-5 w-5" />
+          {t(`language.${option.id}`)}
+        </RadioGroup.Option>
+      ))}
     </RadioGroup>
   )
 }

@@ -13,13 +13,12 @@ echarts.registerTheme('purple', purple)
 echarts.use([GridComponent, TitleComponent, TooltipComponent, LineChart, CanvasRenderer])
 
 interface LineChartsProps {
-  title: string
   data: [string, number][]
   name: string
   suffix?: string
 }
 
-const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
+const LineCharts: FC<LineChartsProps> = ({ data, suffix, name }) => {
   const [isOpenDarkMode] = useAtom(isOpenDarkModeAtom)
 
   const chartRef = useRef<HTMLDivElement>(null)
@@ -35,15 +34,17 @@ const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
     chart = echarts.init(chartRef.current, isOpenDarkMode ? 'purple' : 'light')
 
     const option = {
+      color: [isOpenDarkMode ? '#818cf8' : '#4f46e5'],
       tooltip: { trigger: 'axis' },
       grid: {
-        left: '10%',
-        right: '10%',
-        top: '20%',
-        bottom: '10%',
+        left: 44,
+        right: 16,
+        top: 16,
+        bottom: 28,
       },
       xAxis: {
         type: 'time',
+        splitArea: { show: false },
         axisPointer: {
           label: {
             formatter: function (params: { seriesData: [{ data: [string, number] }] }) {
@@ -54,6 +55,7 @@ const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
       },
       yAxis: {
         type: 'value',
+        splitArea: { show: false },
         axisLabel: { formatter: (value: number) => value + (suffix || '') },
       },
       series: [
@@ -61,6 +63,8 @@ const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
           name,
           type: 'line',
           smooth: true,
+          // A year of points would hide the line. A few points need their marks to be seen.
+          showSymbol: data.length <= 60,
           data: data,
           emphasis: { focus: 'series' },
         },
@@ -68,7 +72,7 @@ const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
     }
 
     chart.setOption(option)
-  }, [data, title, suffix, name, isOpenDarkMode])
+  }, [data, suffix, name, isOpenDarkMode])
 
   useEffect(() => {
     if (!chartRef.current) return
@@ -78,7 +82,6 @@ const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
 
   return (
     <div className="flex h-full flex-col">
-      <div className="text-center text-xl font-bold text-gray-600	dark:text-white">{title}</div>
       <div style={{ width: '100%', height: '100%' }} ref={chartRef} className="line-chart flex-grow"></div>
     </div>
   )

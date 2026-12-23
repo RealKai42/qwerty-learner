@@ -1,33 +1,52 @@
 import DropdownExport from './DropdownExport'
 import ErrorRow from './ErrorRow'
-import type { ISortType } from './HeadWrongNumber'
-import HeadWrongNumber from './HeadWrongNumber'
 import Pagination, { ITEM_PER_PAGE } from './Pagination'
 import RowDetail from './RowDetail'
 import { currentRowDetailAtom } from './store'
 import type { groupedWordRecords } from './type'
+import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import UndoToast from '@/components/UndoToast'
+import SelectBox from '@/components/ui/select-box'
 import { db, useDeleteWordRecord } from '@/utils/db'
-import type { WordRecord } from '@/utils/db/record'
-import * as ScrollArea from '@radix-ui/react-scroll-area'
+import type { IWordRecord, WordRecord } from '@/utils/db/record'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import IconX from '~icons/tabler/x'
+
+type ISortType = 'asc' | 'desc' | 'none'
+
+const SORT_TYPES: ISortType[] = ['desc', 'asc', 'none']
+
+const UNDO_DURATION = 6000
 
 export function ErrorBook() {
   const { t } = useTranslation()
-  const [groupedRecords, setGroupedRecords] = useState<groupedWordRecords[]>([])
+  const [groupedRecords, setGroupedRecords] = useState<groupedWordRecords[]>()
   const [currentPage, setCurrentPage] = useState(1)
-  const totalPages = useMemo(() => Math.ceil(groupedRecords.length / ITEM_PER_PAGE), [groupedRecords.length])
-  const [sortType, setSortType] = useState<ISortType>('asc')
+  const totalPages = Math.ceil((groupedRecords?.length ?? 0) / ITEM_PER_PAGE)
+  const [sortType, setSortType] = useState<ISortType>('desc')
   const navigate = useNavigate()
   const currentRowDetail = useAtomValue(currentRowDetailAtom)
-  const { deleteWordRecord } = useDeleteWordRecord()
+  const { deleteWordRecord, restoreWordRecords } = useDeleteWordRecord()
+  const [deleted, setDeleted] = useState<{ group: groupedWordRecords; records: IWordRecord[] }>()
 
   const onBack = useCallback(() => {
     navigate('/')
   }, [navigate])
+
+  useHotkeys('esc', (event) => {
+    // The export menu and the word details close themselves on the same key.
+    if (event.defaultPrevented || currentRowDetail) return
+    onBack()
+  })
+
+  useEffect(() => {
+    if (!deleted) return
+    const timer = window.setTimeout(() => setDeleted(undefined), UNDO_DURATION)
+    return () => window.clearTimeout(timer)
+  }, [deleted])
 
   const setPage = useCallback(
     (page: number) => {
@@ -46,6 +65,7 @@ export function ErrorBook() {
   )
 
   const sortedRecords = useMemo(() => {
+    if (!groupedRecords) return []
     if (sortType === 'none') return groupedRecords
     return [...groupedRecords].sort((a, b) => {
       if (sortType === 'asc') {
@@ -100,48 +120,62 @@ export function ErrorBook() {
       })
   }, [])
 
-  const handleDelete = async (word: string, dict: string) => {
+  const handleDelete = async (group: groupedWordRecords) => {
+    const { word, dict } = group
+    // Deleting also removes the attempts without a mistake, which the group does not hold.
+    const records = await db.wordRecords.where({ word, dict }).toArray()
     const deletedCount = await deleteWordRecord(word, dict)
     if (!deletedCount) return
 
-    setGroupedRecords((prev) => prev.filter((record) => !(record.word === word && record.dict === dict)))
+    setGroupedRecords((prev) => prev?.filter((record) => record !== group))
+    setDeleted({ group, records })
+  }
+
+  const undoDelete = async () => {
+    if (!deleted) return
+    await restoreWordRecords(deleted.records)
+    setGroupedRecords((prev) => [...(prev ?? []), deleted.group])
+    setDeleted(undefined)
   }
 
   return (
     <>
-      <div className={`relative flex h-screen w-full flex-col items-center pb-4 ease-in ${currentRowDetail && 'blur-sm'}`}>
-        <div className="mr-8 mt-4 flex w-auto items-center justify-center self-end">
-          <h1 className="font-lighter mr-4 w-auto self-end text-gray-500 opacity-70">{t('errorBook.tip')} </h1>
-          <IconX className="h-7 w-7 cursor-pointer text-gray-400" onClick={onBack} />
-        </div>
-
-        <div className="flex w-full flex-1 select-text items-start justify-center overflow-hidden">
-          <div className="flex h-full w-5/6 flex-col pt-10">
-            <div className="flex w-full justify-between rounded-lg bg-white px-6 py-5 text-lg text-black shadow-lg dark:bg-gray-800 dark:text-white">
-              <span className="basis-2/12">{t('word.word')}</span>
-              <span className="basis-4/12">{t('word.translation')}</span>
-              <HeadWrongNumber className="basis-2/12" sortType={sortType} setSortType={setSort} />
-              <span className="basis-2/12">{t('word.dictionary')}</span>
+      <PageFrame
+        title={t('header.errorBook')}
+        meta={groupedRecords?.length ? t('wordBook.count', { count: groupedRecords.length }) : undefined}
+        actions={
+          groupedRecords?.length ? (
+            <>
+              <SelectBox
+                label={t('errorBook.sort.label')}
+                className="w-40"
+                value={sortType}
+                options={SORT_TYPES.map((value) => ({ value, name: t(`errorBook.sort.${value}`) }))}
+                onChange={setSort}
+              />
               <DropdownExport renderRecords={sortedRecords} />
-            </div>
-            <ScrollArea.Root className="flex-1 overflow-y-auto pt-5">
-              <ScrollArea.Viewport className="h-full  ">
-                <div className="flex flex-col gap-3">
-                  {renderRecords.map((record) => (
-                    <ErrorRow
-                      key={`${record.dict}-${record.word}`}
-                      record={record}
-                      onDelete={() => handleDelete(record.word, record.dict)}
-                    />
-                  ))}
-                </div>
-              </ScrollArea.Viewport>
-              <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent" orientation="vertical"></ScrollArea.Scrollbar>
-            </ScrollArea.Root>
-          </div>
+            </>
+          ) : undefined
+        }
+        onClose={onBack}
+      >
+        {groupedRecords?.length === 0 && <EmptyMessage title={t('errorBook.empty')} detail={t('errorBook.emptyDetail')} />}
+        {renderRecords.length > 0 && (
+          // The key returns to the top when the page changes.
+          <ul
+            key={`${sortType}-${currentPage}`}
+            className="customized-scrollbar -mx-2.5 mt-5 flex-1 select-text divide-y divide-gray-200 overflow-y-auto border-t border-gray-200 dark:divide-gray-800 dark:border-gray-800"
+          >
+            {renderRecords.map((record) => (
+              <ErrorRow key={`${record.dict}-${record.word}`} record={record} onDelete={() => handleDelete(record)} />
+            ))}
+          </ul>
+        )}
+        {totalPages > 1 && <Pagination className="pt-2" page={currentPage} setPage={setPage} totalPages={totalPages} />}
+        <div role="status" className="pointer-events-none absolute inset-x-0 bottom-16 flex justify-center">
+          {deleted && <UndoToast text={t('errorBook.deleted', { word: deleted.group.word })} onUndo={undoDelete} />}
         </div>
-        <Pagination className="pt-3" page={currentPage} setPage={setPage} totalPages={totalPages} />
-      </div>
+      </PageFrame>
       {currentRowDetail && <RowDetail currentRowDetail={currentRowDetail} allRecords={sortedRecords} />}
     </>
   )

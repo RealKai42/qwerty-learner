@@ -1,10 +1,10 @@
 import type { TErrorWordData } from '../hooks/useErrorWords'
 import { Button } from '@/components/ui/button'
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import type { ColumnDef } from '@tanstack/react-table'
 import type { TFunction } from 'i18next'
 import PhArrowsDownUpFill from '~icons/ph/arrows-down-up-fill'
-import DeleteIcon from '~icons/weui/delete-filled'
+import IconTrash from '~icons/tabler/trash'
 
 export type ErrorColumn = {
   word: string
@@ -68,16 +68,15 @@ export const errorColumns = (onDelete: (word: string) => Promise<void>, t: TFunc
     size: 40,
     cell: ({ row }) => {
       return (
-        <TooltipProvider>
-          <Tooltip>
-            <TooltipTrigger>
-              <DeleteIcon className="cursor-pointer" onClick={() => onDelete(row.original.word)} />
-            </TooltipTrigger>
-            <TooltipContent>
-              <p>Delete Records</p>
-            </TooltipContent>
-          </Tooltip>
-        </TooltipProvider>
+        <button
+          type="button"
+          aria-label={t('errorBook.deleteWord', { word: row.original.word })}
+          title={t('errorBook.delete')}
+          className={ICON_BUTTON}
+          onClick={() => onDelete(row.original.word)}
+        >
+          <IconTrash className="h-[18px] w-[18px]" />
+        </button>
       )
     },
   },

@@ -1,0 +1,51 @@
+import Layout from './Layout'
+import { ICON_BUTTON } from '@/components/ui/styles'
+import type { ReactNode } from 'react'
+import { useTranslation } from 'react-i18next'
+import IconX from '~icons/tabler/x'
+
+type PageFrameProps = {
+  title: string
+  /** A short note beside the title, such as a count. */
+  meta?: string
+  actions?: ReactNode
+  onClose: () => void
+  children: ReactNode
+}
+
+/** The frame of the pages that open from the practice page. */
+export default function PageFrame({ title, meta, actions, onClose, children }: PageFrameProps) {
+  const { t } = useTranslation()
+  return (
+    <Layout>
+      <div className="relative flex w-full max-w-5xl flex-1 flex-col overflow-hidden px-8 pb-2 pt-8">
+        <header className="flex shrink-0 items-center gap-3">
+          <h1 className="text-2xl font-semibold text-gray-900 dark:text-gray-100">{title}</h1>
+          {meta && <span className="pt-1 text-sm text-gray-500 dark:text-gray-400">{meta}</span>}
+          <div className="ml-auto flex items-center gap-1.5">
+            {actions}
+            <button
+              type="button"
+              aria-label={t('common.backToPractice')}
+              title={t('hotkeys.tooltip', { text: t('common.backToPractice'), key: 'Esc' })}
+              onClick={onClose}
+              className={`ml-1 ${ICON_BUTTON}`}
+            >
+              <IconX className="h-5 w-5" />
+            </button>
+          </div>
+        </header>
+        {children}
+      </div>
+    </Layout>
+  )
+}
+
+export function EmptyMessage({ title, detail }: { title: string; detail: string }) {
+  return (
+    <div className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
+      <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{title}</p>
+      <p className="text-sm text-gray-500 dark:text-gray-400">{detail}</p>
+    </div>
+  )
+}

@@ -1,21 +1,22 @@
+import ToolPopover from '../ToolPopover'
+import SelectBox from '@/components/ui/select-box'
+import { SettingGroup, SettingRow, SettingSwitch } from '@/components/ui/setting-row'
+import { TOOL_ICON, TOOL_LABEL } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
-import { wordDictationConfigAtom } from '@/store'
+import { hotkeyConfigAtom, wordDictationConfigAtom } from '@/store'
 import type { WordDictationType } from '@/typings'
-import { Listbox, Popover, Switch, Transition } from '@headlessui/react'
-import { useAtom } from 'jotai'
-import { Fragment, useLayoutEffect, useState } from 'react'
+import { withHotkey } from '@/utils/hotkeys'
+import { useAtom, useAtomValue } from 'jotai'
 import { useTranslation } from 'react-i18next'
-import IconEyeSlash from '~icons/heroicons/eye-slash-solid'
-import IconEye from '~icons/heroicons/eye-solid'
-import IconCheck from '~icons/tabler/check'
-import IconChevronDown from '~icons/tabler/chevron-down'
+import IconEye from '~icons/tabler/eye'
+import IconEyeOff from '~icons/tabler/eye-off'
 
-const wordDictationTypeList: WordDictationType[] = ['hideAll', 'hideVowel', 'hideConsonant', 'randomHide']
+const DICTATION_TYPES: WordDictationType[] = ['hideAll', 'hideVowel', 'hideConsonant', 'randomHide']
 
 export default function WordDictationSwitcher() {
   const { t } = useTranslation()
   const [wordDictationConfig, setWordDictationConfig] = useAtom(wordDictationConfigAtom)
-  const [currentType, setCurrentType] = useState(wordDictationTypeList[0])
+  const hotkey = useAtomValue(hotkeyConfigAtom).toggleDictation
 
   const onToggleWordDictation = () => {
     setWordDictationConfig((old) => {
@@ -27,109 +28,33 @@ export default function WordDictationSwitcher() {
     })
   }
 
-  const onChangeWordDictationType = (value: WordDictationType) => {
-    setWordDictationConfig((old) => {
-      return { ...old, type: value }
-    })
-  }
-
-  useLayoutEffect(() => {
-    setCurrentType(wordDictationTypeList.find((type) => type === wordDictationConfig.type) || wordDictationTypeList[0])
-  }, [wordDictationConfig.type])
-
   useActionHotkey('toggleDictation', onToggleWordDictation)
 
   return (
-    <Popover className="relative">
-      {({ open }) => (
+    <ToolPopover
+      label={withHotkey(t('dictation.toggle'), hotkey)}
+      isOn={wordDictationConfig.isOpen}
+      button={
         <>
-          <Popover.Button
-            className={`flex items-center justify-center rounded p-[2px] text-lg ${
-              wordDictationConfig.isOpen ? 'text-indigo-500' : 'text-gray-500'
-            } outline-none transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white  ${
-              open ? 'bg-indigo-500 text-white' : ''
-            }`}
-            type="button"
-            aria-label={t('dictation.toggle')}
-          >
-            {wordDictationConfig.isOpen ? <IconEye className="icon" /> : <IconEyeSlash className="icon" />}
-          </Popover.Button>
-          <Transition
-            as={Fragment}
-            enter="transition ease-out duration-200"
-            enterFrom="opacity-0 translate-y-1"
-            enterTo="opacity-100 translate-y-0"
-            leave="transition ease-in duration-150"
-            leaveFrom="opacity-100 translate-y-0"
-            leaveTo="opacity-0 translate-y-1"
-          >
-            <Popover.Panel className="absolute left-1/2 z-10 mt-2 flex max-w-max -translate-x-1/2 px-4 ">
-              <div className="shadow-upper box-border flex w-60 select-none flex-col items-center justify-center gap-4 rounded-xl bg-white p-4 drop-shadow dark:bg-gray-800">
-                <div className="flex w-full  flex-col  items-start gap-2 py-0">
-                  <span className="text-sm font-normal leading-5 text-gray-900 dark:text-white dark:text-opacity-60">
-                    {t('dictation.toggle')}
-                  </span>
-                  <div className="flex w-full flex-row items-center justify-between">
-                    <Switch checked={wordDictationConfig.isOpen} onChange={onToggleWordDictation} className="switch-root">
-                      <span aria-hidden="true" className="switch-thumb" />
-                    </Switch>
-                    <span className="text-right text-xs font-normal leading-tight text-gray-600">
-                      {t(wordDictationConfig.isOpen ? 'status.dictation.on' : 'status.dictation.off')}
-                    </span>
-                  </div>
-                </div>
-
-                <Transition
-                  show={wordDictationConfig.isOpen}
-                  className="flex w-full flex-col items-center justify-center gap-4"
-                  enter="transition-all duration-300 ease-in"
-                  enterFrom="max-h-0 opacity-0"
-                  enterTo="max-h-[300px] opacity-100"
-                  leave="transition-all duration-300 ease-out"
-                  leaveFrom="max-h-[300px] opacity-100"
-                  leaveTo="max-h-0 opacity-0"
-                >
-                  <div className="flex w-full  flex-col  items-start gap-2 py-0">
-                    <span className="text-sm font-normal leading-5 text-gray-900 dark:text-white dark:text-opacity-60">
-                      {t('dictation.mode')}
-                    </span>
-                    <div className="flex w-full flex-row items-center justify-between">
-                      <Listbox value={currentType} onChange={onChangeWordDictationType}>
-                        <div className="relative">
-                          <Listbox.Button className="listbox-button">
-                            <span>{t(`dictation.${currentType}`)}</span>
-                            <span>
-                              <IconChevronDown className="focus:outline-none" />
-                            </span>
-                          </Listbox.Button>
-                          <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-                            <Listbox.Options className="listbox-options">
-                              {wordDictationTypeList.map((type) => (
-                                <Listbox.Option key={type} value={type}>
-                                  {({ selected }) => (
-                                    <>
-                                      <span>{t(`dictation.${type}`)}</span>
-                                      {selected ? (
-                                        <span className="listbox-options-icon">
-                                          <IconCheck className="focus:outline-none" />
-                                        </span>
-                                      ) : null}
-                                    </>
-                                  )}
-                                </Listbox.Option>
-                              ))}
-                            </Listbox.Options>
-                          </Transition>
-                        </div>
-                      </Listbox>
-                    </div>
-                  </div>
-                </Transition>
-              </div>
-            </Popover.Panel>
-          </Transition>
+          {wordDictationConfig.isOpen ? <IconEyeOff className={TOOL_ICON} /> : <IconEye className={TOOL_ICON} />}
+          <span className={TOOL_LABEL}>{t('header.dictation')}</span>
         </>
-      )}
-    </Popover>
+      }
+    >
+      <SettingGroup>
+        <SettingSwitch label={t('dictation.toggle')} checked={wordDictationConfig.isOpen} onChange={onToggleWordDictation} />
+        {wordDictationConfig.isOpen && (
+          <SettingRow label={t('dictation.mode')}>
+            <SelectBox
+              label={t('dictation.mode')}
+              className="w-40"
+              value={wordDictationConfig.type}
+              options={DICTATION_TYPES.map((value) => ({ value, name: t(`dictation.${value}`) }))}
+              onChange={(type) => setWordDictationConfig((old) => ({ ...old, type }))}
+            />
+          </SettingRow>
+        )}
+      </SettingGroup>
+    </ToolPopover>
   )
 }

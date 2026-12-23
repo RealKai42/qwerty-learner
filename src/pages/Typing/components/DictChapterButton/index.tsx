@@ -1,4 +1,5 @@
 import Tooltip from '@/components/Tooltip'
+import { TOOL_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { getChapterName } from '@/utils'
@@ -9,6 +10,9 @@ import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
 import { NavLink } from 'react-router-dom'
 import IconCheck from '~icons/tabler/check'
+import IconChevronDown from '~icons/tabler/chevron-down'
+
+const CHIP = `${TOOL_BUTTON} text-gray-800 dark:text-gray-100`
 
 export const DictChapterButton = () => {
   const { t } = useTranslation()
@@ -23,27 +27,23 @@ export const DictChapterButton = () => {
     }
   }
   return (
-    <>
-      <Tooltip content={t('header.switchDictionary')}>
-        <NavLink
-          className="block max-w-[5rem] truncate rounded-lg px-1.5 py-1 text-base transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white focus:outline-none dark:text-white dark:text-opacity-60 dark:hover:text-opacity-100 md:max-w-[10rem] lg:max-w-[12rem] lg:px-3 lg:text-lg xl:max-w-[10rem] 2xl:max-w-[14rem]"
-          to="/gallery"
-          title={getDictionaryName(currentDictInfo)}
-        >
-          {getDictionaryName(currentDictInfo)} {isReviewMode && t('header.reviewMode')}
+    <div className="flex min-w-0 items-center">
+      <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
+        <NavLink className={CHIP} to="/gallery">
+          <span className="max-w-[8rem] truncate lg:max-w-[16rem]">{getDictionaryName(currentDictInfo)}</span>
+          {isReviewMode && <span className="shrink-0">{t('header.reviewMode')}</span>}
+          <IconChevronDown className="h-3.5 w-3.5 shrink-0 text-gray-400" />
         </NavLink>
       </Tooltip>
       {!isReviewMode && (
-        <Tooltip content={t('header.switchChapter')}>
+        <Tooltip content={t('header.switchChapter')} placement="bottom" className="shrink-0">
           <Listbox value={currentChapter} onChange={setCurrentChapter}>
-            <Listbox.Button
-              onKeyDown={handleKeyDown}
-              className="block max-w-[6rem] truncate rounded-lg px-1.5 py-1 text-base transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white focus:outline-none dark:text-white dark:text-opacity-60 dark:hover:text-opacity-100 md:max-w-[8rem] lg:max-w-[10rem] lg:px-3 lg:text-lg"
-            >
+            <Listbox.Button onKeyDown={handleKeyDown} className={CHIP}>
               {getChapterName(currentDictInfo, currentChapter)}
+              <IconChevronDown className="h-3.5 w-3.5 text-gray-400" />
             </Listbox.Button>
             <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-              <Listbox.Options className={`listbox-options z-10 ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
+              <Listbox.Options className={`listbox-options z-30 !max-h-[60vh] ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
                 {range(0, chapterCount, 1).map((index) => (
                   <Listbox.Option key={index} value={index}>
                     {({ selected }) => (
@@ -63,6 +63,6 @@ export const DictChapterButton = () => {
           </Listbox>
         </Tooltip>
       )}
-    </>
+    </div>
   )
 }

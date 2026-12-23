@@ -1,7 +1,3 @@
-.tab-content {
-  @apply flex w-full flex-col items-start justify-start gap-10 pb-8 pl-6 pr-9 pt-8;
-}
-
 .setting-scroll-frame {
   position: relative;
   height: 100%;
@@ -28,24 +24,24 @@
   top: 8px;
   right: 6px;
   bottom: 8px;
-  width: 8px;
+  width: 6px;
   border-radius: 999px;
-  background: #e5e5e5;
+  background: transparent;
 }
 
 .setting-scroll-thumb {
   width: 100%;
   border-radius: 999px;
-  background: #525252;
+  background: #d0d0d6;
   cursor: grab;
 }
 
 :global(html.dark) .setting-scroll-track {
-  background: #374151;
+  background: transparent;
 }
 
 :global(html.dark) .setting-scroll-thumb {
-  background: #d4d4d8;
+  background: #55555c;
 }
 
 .setting-scroll-hint {
@@ -59,36 +55,5 @@
 }
 
 :global(html.dark) .setting-scroll-hint {
-  background: linear-gradient(to bottom, transparent, #1f2937);
-}
-
-.section {
-  @apply flex w-full flex-col items-start gap-4;
-}
-.section-label {
-  @apply pb-0 text-xl font-medium text-gray-600;
-}
-.section-description {
-  @apply -mt-1 pl-4 text-left text-xs font-normal leading-tight text-gray-600;
-}
-
-.block {
-  @apply flex w-full flex-col items-start gap-2 py-0 pl-4;
-}
-.block-label {
-  @apply font-medium text-gray-600;
-}
-.switch-block {
-  composes: block;
-  @apply flex-row items-center justify-between;
-}
-
-:global(html.dark) .section-label,
-:global(html.dark) .block-label {
-  color: #e5e7eb;
-}
-
-:global(html.dark) .section-description,
-:global(html.dark) .switch-block > span {
-  color: #9ca3af;
+  background: linear-gradient(to bottom, transparent, #232326);
 }

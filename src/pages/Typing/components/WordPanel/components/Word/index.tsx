@@ -1,15 +1,15 @@
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
+import Phonetic from '../Phonetic'
 import Letter from './Letter'
 import Notation from './Notation'
 import SaveWord from './SaveWord'
-import { TipAlert } from './TipAlert'
 import style from './index.module.css'
 import { initialWordState } from './type'
 import type { WordState } from './type'
-import Tooltip from '@/components/Tooltip'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { EXPLICIT_SPACE } from '@/constants'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySounds from '@/hooks/useKeySounds'
@@ -24,6 +24,7 @@ import {
   isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
+  phoneticConfigAtom,
   pronunciationConfigAtom,
   pronunciationIsOpenAtom,
   wordCompletionPauseConfigAtom,
@@ -42,6 +43,22 @@ import { useImmer } from 'use-immer'
 /** How long a finished word waits for its pronunciation to end, on top of the pause, in milliseconds. */
 const MAX_SOUND_WAIT = 3000
 
+/** Sentences longer than this use smaller letters, so that they stay within a few lines. */
+const LONG_TEXT_LENGTH = 40
+
+/** Each part keeps the space that follows it. */
+function splitAtSpaces(text: string): { text: string; start: number }[] {
+  const parts: { text: string; start: number }[] = []
+  let start = 0
+  while (start < text.length) {
+    const space = text.indexOf(EXPLICIT_SPACE, start)
+    const end = space === -1 ? text.length : space + 1
+    parts.push({ text: text.slice(start, end), start })
+    start = end
+  }
+  return parts
+}
+
 const vowelLetters = ['A', 'E', 'I', 'O', 'U']
 
 function getHeadword(word: Word, isKunreiShiki: boolean): string {
@@ -58,6 +75,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
+  const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
@@ -78,7 +96,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const isKunreiShikiEnabled = useAtomValue(isKunreiShikiEnabledAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
 
-  const [showTipAlert, setShowTipAlert] = useState(false)
+  const [isOftenWrong, setIsOftenWrong] = useState(false)
   const [showImeTip, setShowImeTip] = useState(false)
   const imeTipTimerRef = useRef<number>()
   // These languages are typed in Latin or ASCII. A CJK IME character is noise
@@ -94,6 +112,9 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   useEffect(() => {
     return () => window.clearTimeout(imeTipTimerRef.current)
   }, [])
+
+  useEffect(() => setIsOftenWrong(false), [word])
+
   const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
   /** The input length that has been judged. A shorter input means that the user deleted letters. */
   const judgedLengthRef = useRef(0)
@@ -407,7 +428,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
       })
 
       if (currentChapter === 0 && state.chapterData.index === 0 && wordState.wrongCount >= 3) {
-        setShowTipAlert(true)
+        setIsOftenWrong(true)
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -493,6 +514,11 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     }
   }, [wordState.wrongCount, dispatch])
 
+  let hint = ''
+  if (isWaitingForCorrection) hint = t('practice.correctMistake')
+  else if (showImeTip) hint = t('practice.imeTip')
+  else if (isOftenWrong && !wordState.isFinished) hint = t('practice.wrongRepeatedly')
+
   return (
     <>
       <InputHandler updateInput={handleUpdateInput} onImeText={showImeTipForAWhile} />
@@ -510,49 +536,55 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           <div
             onMouseEnter={() => handleHoverWord(true)}
             onMouseLeave={() => handleHoverWord(false)}
-            className={`flex items-center ${isTextSelectable && 'select-all'} justify-center ${wordState.hasWrong ? style.wrong : ''}`}
+            className={`flex flex-wrap items-center ${isTextSelectable && 'select-all'} justify-center ${
+              wordState.hasWrong ? style.wrong : ''
+            }`}
           >
-            {wordState.displayWord.split('').map((t, index) => {
-              return <Letter key={`${index}-${t}`} letter={t} visible={getLetterVisible(index)} state={wordState.letterStates[index]} />
-            })}
+            {splitAtSpaces(wordState.displayWord).map(({ text, start }) => (
+              // A sentence breaks between its words. One word that is wider than the page breaks inside.
+              <span key={start} className="inline-flex max-w-full flex-wrap">
+                {text.split('').map((letter, offset) => {
+                  const index = start + offset
+                  return (
+                    <Letter
+                      key={`${index}-${letter}`}
+                      letter={letter}
+                      visible={getLetterVisible(index)}
+                      state={wordState.letterStates[index]}
+                      isSmall={wordState.displayWord.length > LONG_TEXT_LENGTH}
+                    />
+                  )
+                })}
+              </span>
+            ))}
           </div>
+        </div>
+        <div className="flex min-h-[2rem] items-center justify-center gap-1.5">
+          {phoneticConfig.isOpen && <Phonetic word={word} />}
           {pronunciationIsOpen && (
-            <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">
-              <Tooltip content={withHotkey(t('hotkeys.actions.pronounce'), hotkeyConfig.pronounce)}>
-                <WordPronunciationIcon
-                  word={word}
-                  lang={currentLanguage}
-                  autoPlay={state.isTyping}
-                  ref={wordPronunciationIconRef}
-                  className="h-full w-full"
-                />
-              </Tooltip>
-            </div>
+            <WordPronunciationIcon
+              word={word}
+              lang={currentLanguage}
+              autoPlay={state.isTyping}
+              ref={wordPronunciationIconRef}
+              label={t('common.playPronunciation')}
+              tooltip={withHotkey(t('common.playPronunciation'), hotkeyConfig.pronounce)}
+              className={ICON_BUTTON}
+              iconClassName="h-[18px] w-[18px]"
+            />
           )}
-          <SaveWord
-            word={word}
-            isTyping={state.isTyping}
-            className={`absolute ${pronunciationIsOpen ? '-right-[5.5rem]' : '-right-12'} top-1/2 h-9 w-9 -translate-y-1/2 transform`}
-          />
+          <SaveWord word={word} isTyping={state.isTyping} />
         </div>
       </div>
-      {isWaitingForCorrection && (
+      {hint && (
         // Placed below the translation by the word panel, so that the word does not move.
         <p
           role="status"
-          className="absolute left-1/2 top-full mt-4 -translate-x-1/2 whitespace-nowrap text-sm text-gray-500 dark:text-gray-400"
+          className="absolute left-1/2 top-full mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-gray-500 dark:text-gray-400"
         >
-          {t('practice.correctMistake')}
+          {hint}
         </p>
       )}
-      <TipAlert className="fixed bottom-10 right-3" show={showTipAlert} setShow={setShowTipAlert} />
-      <TipAlert
-        className="fixed bottom-10 left-4"
-        show={showImeTip}
-        setShow={setShowImeTip}
-        title={t('practice.imeTitle')}
-        description={t('practice.imeDescription')}
-      />
     </>
   )
 }

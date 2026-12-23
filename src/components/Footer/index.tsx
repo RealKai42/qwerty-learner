@@ -2,7 +2,7 @@ import { DonatingCard } from '../DonatingCard'
 import { StickerButton } from '../DonatingCard/components/StickerButton'
 import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
-import Tooltip from '@/components/Tooltip'
+import { TEXT_LINK } from '@/components/ui/styles'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
@@ -11,18 +11,12 @@ import type React from 'react'
 import { useCallback } from 'react'
 import { Trans, useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import IconMail from '~icons/material-symbols/mail'
-import IconCoffee2 from '~icons/mdi/coffee'
 import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
-import RiLinksLine from '~icons/ri/links-line'
-import IconTwitter from '~icons/ri/twitter-fill'
-import IconGithub from '~icons/simple-icons/github'
-import IconVisualstudiocode from '~icons/simple-icons/visualstudiocode'
-import IconWechat2 from '~icons/simple-icons/wechat'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconCoffee from '~icons/tabler/coffee'
 import IconTerminal2 from '~icons/tabler/terminal-2'
-import IconFlagChina from '~icons/twemoji/flag-china'
+
+const panels = ['redBook', 'community', 'vsc', 'donate'] as const
 
 const Footer: React.FC = () => {
   const { t } = useTranslation()
@@ -137,106 +131,39 @@ const Footer: React.FC = () => {
         <br />
       </InfoPanel>
 
-      <footer className="mb-1 mt-4 flex w-full items-center justify-center gap-2.5 text-sm ease-in" onClick={(e) => e.currentTarget.blur()}>
-        <a href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer" aria-label={t('footer.github')}>
-          <IconGithub fontSize={15} className="text-gray-500 hover:text-gray-800 dark:text-gray-400 dark:hover:text-gray-100" />
+      <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
+        <a className={TEXT_LINK} href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
+          GitHub
         </a>
-
-        <button
-          className="cursor-pointer"
-          type="button"
-          onClick={(e) => {
-            handleOpenInfoPanel('redBook')
-            e.currentTarget.blur()
-          }}
-          aria-label={t('footer.joinRedBook')}
-        >
-          <IconXiaoHongShu fontSize={14} className="text-gray-500 hover:text-red-500 dark:text-gray-400 dark:hover:text-red-500" />
-        </button>
-
-        <button
-          className="cursor-pointer focus:outline-none"
-          type="button"
-          onClick={(e) => {
-            handleOpenInfoPanel('community')
-            e.currentTarget.blur()
-          }}
-          aria-label={t('footer.joinWechat')}
-        >
-          <IconWechat2 fontSize={16} className="text-gray-500 hover:text-green-500 dark:text-gray-400 dark:hover:text-green-500" />
-        </button>
-
-        <a href="https://twitter.com/real_kai42" target="_blank" title="x" rel="noreferrer">
-          <IconTwitter fontSize={16} className="text-gray-500 hover:text-[#1DA1F2] dark:text-gray-400 dark:hover:text-[#1DA1F2]" />
+        {panels.map((type) => (
+          <button
+            key={type}
+            type="button"
+            className={TEXT_LINK}
+            onClick={(e) => {
+              handleOpenInfoPanel(type)
+              e.currentTarget.blur()
+            }}
+          >
+            {t(`footer.links.${type}`)}
+          </button>
+        ))}
+        <a className={TEXT_LINK} href="https://twitter.com/real_kai42" target="_blank" rel="noreferrer">
+          X
         </a>
-        <button
-          className="cursor-pointer focus:outline-none "
-          type="button"
-          onClick={(e) => {
-            handleOpenInfoPanel('donate')
-            e.currentTarget.blur()
-          }}
-          aria-label={t('footer.considerDonating')}
-        >
-          <IconCoffee2 fontSize={16} className="text-gray-500 hover:text-amber-500 dark:text-gray-400 dark:hover:text-amber-500" />
-        </button>
-
-        <button
-          className="cursor-pointer focus:outline-none"
-          type="button"
-          onClick={(e) => {
-            handleOpenInfoPanel('vsc')
-            e.currentTarget.blur()
-          }}
-          aria-label={t('footer.useVscode')}
-        >
-          <IconVisualstudiocode fontSize={14} className="text-gray-500 hover:text-sky-500 dark:text-gray-400 dark:hover:text-sky-500" />
-        </button>
-
-        <a
-          href="mailto:me@kaiyi.cool"
-          target="_blank"
-          rel="noreferrer"
-          onClick={(e) => e.currentTarget.blur()}
-          aria-label={t('footer.email')}
-        >
-          <IconMail fontSize={16} className="text-gray-500 hover:text-indigo-400 dark:text-gray-400 dark:hover:text-indigo-400" />
+        <a className={TEXT_LINK} href="mailto:me@kaiyi.cool" target="_blank" rel="noreferrer">
+          {t('footer.links.email')}
         </a>
-        <a
-          rel="noreferrer"
-          className="cursor-pointer focus:outline-none"
-          onClick={() => navigate('/friend-links')}
-          aria-label={t('footer.friendLinks')}
-        >
-          <RiLinksLine fontSize={14} className="text-gray-500 hover:text-indigo-400 dark:text-gray-400 dark:hover:text-indigo-400" />
-        </a>
-
-        <Tooltip content={t('footer.chinaMirror')}>
-          <a href="https://kaiyiwing.gitee.io/qwerty-learner" target="_self" title={t('footer.openChinaMirror')}>
-            <IconFlagChina fontSize={16} />
-          </a>
-        </Tooltip>
-
-        <button
-          className="cursor-pointer text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"
-          type="button"
-          onClick={(e) => {
-            handleOpenInfoPanel('donate')
-            e.currentTarget.blur()
-          }}
-        >
-          @ Qwerty Learner
+        <button type="button" className={TEXT_LINK} onClick={() => navigate('/friend-links')}>
+          {t('footer.links.friendLinks')}
         </button>
-
-        <a
-          className="cursor-pointer text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"
-          href="https://beian.miit.gov.cn"
-          target="_blank"
-          rel="noreferrer"
-        >
+        <a className={TEXT_LINK} href="https://kaiyiwing.gitee.io/qwerty-learner" target="_self">
+          {t('footer.links.chinaMirror')}
+        </a>
+        <a className={TEXT_LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">
           鲁ICP备2022030649号
         </a>
-        <span className="select-none rounded bg-slate-200 px-1 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-400">
+        <span className="select-none">
           Build <span className="select-all">{LATEST_COMMIT_HASH}</span>
         </span>
       </footer>

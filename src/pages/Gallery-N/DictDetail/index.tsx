@@ -4,6 +4,7 @@ import { ErrorTable } from '../ErrorTable'
 import { getRowsFromErrorWordData } from '../ErrorTable/columns'
 import { ReviewDetail } from '../ReviewDetail'
 import useErrorWordData from '../hooks/useErrorWords'
+import { DialogTitle } from '@/components/ui/dialog'
 import { ScrollArea } from '@/components/ui/scroll-area'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
@@ -16,15 +17,18 @@ import { useAtom, useSetAtom } from 'jotai'
 import { useCallback, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import IcOutlineCollectionsBookmark from '~icons/ic/outline-collections-bookmark'
-import MajesticonsPaperFoldTextLine from '~icons/majesticons/paper-fold-text-line'
-import PajamasReviewList from '~icons/pajamas/review-list'
 
 enum Tab {
   Chapters = 'chapters',
   Errors = 'errors',
   Review = 'review',
 }
+
+const tabs = [
+  { value: Tab.Chapters, name: 'gallery.chapters' },
+  { value: Tab.Errors, name: 'gallery.mistakes' },
+  { value: Tab.Review, name: 'gallery.review' },
+] as const
 
 export default function DictDetail({ dictionary: dict }: { dictionary: Dictionary }) {
   const { t } = useTranslation()
@@ -71,50 +75,36 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
   )
 
   return (
-    <div className="flex flex-col rounded-[4rem] px-4 py-3 pl-5 text-gray-800 dark:text-gray-300">
-      <div className="text relative flex h-40 flex-col gap-2">
-        <h3 className="text-2xl font-semibold">{getDictionaryName(dict)}</h3>
-        <p className="mt-1">{t('gallery.chapterCount', { total: dict.chapterCount })}</p>
-        <p>{t('gallery.totalWords', { total: dict.length })}</p>
-        <p>{getDictionaryDescription(dict)}</p>
-        <div className="absolute bottom-5 right-4">
-          <ToggleGroup type="single" value={curTab} onValueChange={handleTabChange}>
-            <ToggleGroupItem
-              value={Tab.Chapters}
-              disabled={curTab === Tab.Chapters}
-              className={`${curTab === Tab.Chapters ? 'text-primary-foreground bg-primary' : ''} disabled:opacity-100`}
-            >
-              <MajesticonsPaperFoldTextLine className="mr-1.5 text-gray-500" />
-              {t('gallery.chapters')}
-            </ToggleGroupItem>
-            {errorWordData.length > 0 && (
-              <>
-                <ToggleGroupItem
-                  value={Tab.Errors}
-                  disabled={curTab === Tab.Errors}
-                  className={`${curTab === Tab.Errors ? 'text-primary-foreground bg-primary' : ''} disabled:opacity-100`}
-                >
-                  <IcOutlineCollectionsBookmark className="mr-1.5 text-gray-500" />
-                  {t('gallery.mistakes')}
-                </ToggleGroupItem>
-                <ToggleGroupItem
-                  value={Tab.Review}
-                  disabled={curTab === Tab.Review}
-                  className={`${curTab === Tab.Review ? 'text-primary-foreground bg-primary' : ''} disabled:opacity-100`}
-                >
-                  <PajamasReviewList className="mr-1.5 text-gray-500" />
-                  {t('gallery.review')}
-                </ToggleGroupItem>
-              </>
-            )}
-          </ToggleGroup>
-        </div>
-      </div>
-      <div className="flex pl-0">
-        <Tabs value={curTab} className="h-[30rem] w-full ">
+    <div className="flex flex-col text-gray-800 dark:text-gray-300">
+      <DialogTitle className="pr-10 text-[22px] font-semibold leading-8 text-gray-900 dark:text-gray-100">
+        {getDictionaryName(dict)}
+      </DialogTitle>
+      <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">
+        {t('gallery.detail', { description: getDictionaryDescription(dict), words: dict.length, chapters: dict.chapterCount })}
+      </p>
+      <ToggleGroup
+        type="single"
+        value={curTab}
+        onValueChange={handleTabChange}
+        aria-label={t('gallery.content')}
+        className="mb-4 mt-5 justify-start gap-1"
+      >
+        {(errorWordData.length > 0 ? tabs : tabs.slice(0, 1)).map(({ value, name }) => (
+          <ToggleGroupItem
+            key={value}
+            value={value}
+            disabled={curTab === value}
+            className="h-8 px-3 text-gray-600 disabled:opacity-100 data-[state=on]:text-gray-900 dark:text-gray-300 dark:data-[state=on]:bg-gray-700 dark:data-[state=on]:text-gray-100"
+          >
+            {t(name)}
+          </ToggleGroupItem>
+        ))}
+      </ToggleGroup>
+      <div className="flex">
+        <Tabs value={curTab} className="h-[min(30rem,60vh)] w-full ">
           <TabsContent value={Tab.Chapters} className="h-full ">
-            <ScrollArea className="h-[30rem] ">
-              <div className="flex w-full flex-wrap gap-3">
+            <ScrollArea className="h-[min(30rem,60vh)] ">
+              <div className="grid w-full grid-cols-4 gap-2.5 pr-3 lg:grid-cols-5">
                 {range(0, dict.chapterCount, 1).map((index) => (
                   <Chapter
                     key={`${dict.id}-${index}`}

@@ -1,8 +1,9 @@
+import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { recordAnalysisAction } from '@/utils'
 import { useCallback } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import ChartPie from '~icons/heroicons/chart-pie-solid'
+import IconChartBar from '~icons/tabler/chart-bar'
 
 const AnalysisButton = () => {
   const { t } = useTranslation()
@@ -14,13 +15,8 @@ const AnalysisButton = () => {
   }, [navigate])
 
   return (
-    <button
-      type="button"
-      onClick={toAnalysis}
-      className={`flex items-center justify-center rounded p-[2px] text-lg text-indigo-500 outline-none transition-colors duration-300 ease-in-out hover:bg-indigo-400 hover:text-white`}
-      title={t('header.statistics')}
-    >
-      <ChartPie className="icon" />
+    <button type="button" onClick={toAnalysis} className={`${TOOL_BUTTON} ${TOOL_OFF}`} aria-label={t('header.statistics')}>
+      <IconChartBar className={TOOL_ICON} />
     </button>
   )
 }

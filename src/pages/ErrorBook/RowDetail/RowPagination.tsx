@@ -1,21 +1,22 @@
 import { currentRowDetailAtom } from '../store'
 import type { groupedWordRecords } from '../type'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { useAtom } from 'jotai'
 import type { FC } from 'react'
 import { useMemo } from 'react'
 import { useCallback } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
-import NextIcon from '~icons/ooui/next-ltr'
-import PrevIcon from '~icons/ooui/next-rtl'
+import { useTranslation } from 'react-i18next'
+import IconPrev from '~icons/tabler/chevron-left'
+import IconNext from '~icons/tabler/chevron-right'
 
 type IRowPaginationProps = {
   className?: string
   allRecords: groupedWordRecords[]
 }
 
-export const ITEM_PER_PAGE = 20
-
 const RowPagination: FC<IRowPaginationProps> = ({ className, allRecords }) => {
+  const { t } = useTranslation()
   const [currentRowDetail, setCurrentRowDetail] = useAtom(currentRowDetailAtom)
   const currentIndex = useMemo(() => {
     if (!currentRowDetail) return -1
@@ -65,18 +66,32 @@ const RowPagination: FC<IRowPaginationProps> = ({ className, allRecords }) => {
   )
 
   return (
-    <div className={`-gap-1 flex select-none items-center ${className}`}>
+    <nav
+      aria-label={t('errorBook.pagination')}
+      className={`flex select-none items-center gap-2 text-sm tabular-nums text-gray-600 dark:text-gray-300 ${className}`}
+    >
       <button
-        className="d cursor-pointer rounded-full  p-1  text-indigo-500 focus:outline-none dark:text-indigo-300"
+        type="button"
+        aria-label={t('errorBook.previousWord')}
+        title={t('hotkeys.tooltip', { text: t('common.previous'), key: '←' })}
+        className={ICON_BUTTON}
+        disabled={currentIndex <= 0}
         onClick={prevRowDetail}
       >
-        <PrevIcon />
+        <IconPrev />
       </button>
-      <span className="text-sm text-black dark:text-white">{`${currentIndex + 1} / ${allRecords.length}`}</span>
-      <button className="cursor-pointer rounded-full p-1 text-indigo-500  focus:outline-none dark:text-indigo-300" onClick={nextRowDetail}>
-        <NextIcon />
+      <span>{`${currentIndex + 1} / ${allRecords.length}`}</span>
+      <button
+        type="button"
+        aria-label={t('errorBook.nextWord')}
+        title={t('hotkeys.tooltip', { text: t('common.next'), key: '→' })}
+        className={ICON_BUTTON}
+        disabled={currentIndex >= allRecords.length - 1}
+        onClick={nextRowDetail}
+      >
+        <IconNext />
       </button>
-    </div>
+    </nav>
   )
 }
 

@@ -65,6 +65,7 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
 
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
   const [rejectedSrc, setRejectedSrc] = useState('')
+  const [failedSrc, setFailedSrc] = useState('')
   const notationSrc = generateWordSoundSrc(word, pronunciationConfig.type, notation)
   const src = notationSrc === rejectedSrc ? generateWordSoundSrc(word, pronunciationConfig.type) : notationSrc
 
@@ -87,7 +88,13 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
       onpause: () => setIsPlaying(false),
       onstop: () => setIsPlaying(false),
       onplayerror: () => setIsPlaying(false),
-      onloaderror: () => src === notationSrc && setRejectedSrc(src),
+      onload: () => setFailedSrc(''),
+      onloaderror: () => {
+        // Howler also reports errors of the audio device here, after the file has loaded.
+        if (howl.state() === 'loaded') return
+        setFailedSrc(src)
+        if (src === notationSrc) setRejectedSrc(src)
+      },
     })
     setSound(howl)
 
@@ -118,7 +125,11 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
     sound?.stop()
   }, [sound])
 
-  return { play, stop, isPlaying }
+  const hasFailed = src !== '' && failedSrc === src
+  // Howler does not load a failed file again when it is played.
+  const reload = useCallback(() => sound?.load(), [sound])
+
+  return { play, stop, isPlaying, hasFailed, reload }
 }
 
 export function usePrefetchPronunciationSound(word: string | undefined, notation?: string) {

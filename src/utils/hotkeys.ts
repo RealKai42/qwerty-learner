@@ -62,7 +62,12 @@ const BROWSER_KEYS = ['w', 't', 'n', 'q', 'r', 'l']
 
 /** Page hotkeys must not act behind an open dialog, or take Tab, Space and Enter from it. */
 export function isDialogOpen(): boolean {
-  return document.querySelector('[role="dialog"]') !== null
+  return document.querySelector('[role="dialog"], [role="menu"]') !== null
+}
+
+/** Enter belongs to the focused button or link, if there is one. */
+export function isControlFocused(): boolean {
+  return document.activeElement?.matches('button, a[href], input, textarea, select, [role="button"], [role="radio"]') ?? false
 }
 
 /** Read the hotkey from a key press. Returns null while only modifiers are down. */
