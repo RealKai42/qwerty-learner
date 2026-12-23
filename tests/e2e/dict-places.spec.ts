@@ -264,3 +264,49 @@ test('a removed dictionary does not change the place in the one before the last 
   await expect(page.getByRole('button', { name: '第 2 章' })).toBeVisible()
   expect((await readStorage(page, 'dictPlaces')).cet6.chapter).toBe(8)
 })
+
+test('a finished chapter leads to the next one, except after the last', async ({ page }) => {
+  const finishChapter = async () => {
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    const repeatButton = page.getByRole('button', { name: '重复本章' })
+    while (!(await repeatButton.isVisible())) {
+      const word = await readWord(page)
+      await page.keyboard.type(word, { delay: 20 })
+      await expect.poll(async () => (await repeatButton.isVisible()) || (await readWord(page)) !== word).toBe(true)
+    }
+    // The record is saved in the background.
+    await page.waitForTimeout(300)
+    await page.keyboard.press('Escape')
+    await expect(repeatButton).toBeHidden()
+  }
+  // Chapter 131 is the last one, and has 7 words.
+  await setStorage(page, { currentChapter: 130 })
+  await page.goto('/')
+  await finishChapter()
+  await openDictionary(page, 'CET-4')
+  await expect(page.getByRole('button', { name: '继续练习 第 131 章' })).toBeVisible()
+
+  await chapterButton(page, 3).click()
+  await expect(page.getByRole('button', { name: '第 3 章' })).toBeVisible()
+  await finishChapter()
+  // While the dictionary is still the current one, and after a visit to another one.
+  await openDictionary(page, 'CET-4')
+  await expect(page.getByRole('button', { name: '继续练习 第 4 章' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await page.getByRole('button', { name: /^CET-6 大学/ }).click()
+  await chapterButton(page, 5).click()
+  await openDictionary(page, 'CET-4')
+  await expect(chapterButton(page, 4)).toHaveAttribute('aria-current', 'true')
+  await page.getByRole('button', { name: '继续练习 第 4 章' }).click()
+  await expect(page.getByRole('button', { name: '第 4 章' })).toBeVisible()
+
+  // The finished chapter can be practiced again, and is then the place to go on.
+  await openDictionary(page, 'CET-4')
+  await chapterButton(page, 3).click()
+  await expect(page.getByRole('button', { name: '第 3 章' })).toBeVisible()
+  await typeWords(page, 1)
+  await openDictionary(page, 'CET-4')
+  await expect(page.getByRole('button', { name: '继续练习 第 3 章' })).toBeVisible()
+})
