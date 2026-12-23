@@ -169,6 +169,8 @@ for (const { days, isInvited } of [
     await page.addInitScript((days) => {
       const at = new Date()
       at.setDate(at.getDate() - days)
+      // The time of the day does not count.
+      at.setHours(23, 59)
       if (!localStorage.getItem('donation'))
         localStorage.setItem('donation', JSON.stringify({ supports: [{ at: at.getTime(), amount: 12 }] }))
     }, days)

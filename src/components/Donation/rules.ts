@@ -80,7 +80,8 @@ export const RULES = {
   shortDelay: 1200,
 }
 
-const daysBetween = (from: number, to: number) => dayjs(to).startOf('day').diff(dayjs(from).startOf('day'), 'day')
+/** Calendar days, so the evening before is one day ago. */
+export const daysBetween = (from: number, to: number) => dayjs(to).startOf('day').diff(dayjs(from).startOf('day'), 'day')
 
 const reached = (milestones: number[], value: number) => milestones.filter((milestone) => milestone <= value).at(-1)
 

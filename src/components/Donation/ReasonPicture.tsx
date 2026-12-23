@@ -10,6 +10,10 @@ const PROJECT_START = '2021-01-21'
 /** Moves the town out of the way of the receipt above it, or of the status below it, in units of the picture. */
 const DROP: Record<Reason, number> = { receipt: 380, server: -80, light: 0 }
 
+/** The first houses stand further down. This keeps the dark window in the part that a narrow window shows. */
+const NEW_TOWN_DAYS = 5
+const NEW_TOWN_DROP = -80
+
 /** A narrow window shows only a part of the picture, so that the buttons fit too. Each reason needs another part. */
 const FRAMES: Record<Reason | 'plain', { panel: string; art: string }> = {
   receipt: { panel: 'h-[206px]', art: '-top-[391px] h-[644px]' },
@@ -30,21 +34,20 @@ type ReasonPictureProps = {
 export default function ReasonPicture({ reason, stats, town, isSpecial }: ReasonPictureProps) {
   const { t } = useTranslation()
   const label = t('donate.reasons.light.label')
+  const isNewTown = stats.practiceDays < NEW_TOWN_DAYS
   const art = useMemo(
     () =>
       townArt(town, {
         night: isSpecial || reason === 'light',
         beacon: isSpecial,
-        drop: reason ? DROP[reason] : 0,
+        drop: reason === 'light' && isNewTown ? NEW_TOWN_DROP : reason ? DROP[reason] : 0,
         spot: reason === 'light' ? { label } : undefined,
       }),
-    [town, isSpecial, reason, label],
+    [town, isNewTown, isSpecial, reason, label],
   )
   const frame = FRAMES[reason ?? 'plain']
   return (
-    <div
-      className={`${styles.reason} relative overflow-hidden rounded-t-[22px] min-[850px]:h-full min-[850px]:rounded-l-[22px] min-[850px]:rounded-tr-none ${frame.panel}`}
-    >
+    <div className={`${styles.reason} relative overflow-hidden min-[850px]:h-full ${frame.panel}`}>
       <div
         aria-hidden
         className={`absolute inset-x-0 min-[850px]:top-0 min-[850px]:h-full [&>svg]:h-full [&>svg]:w-full ${frame.art}`}
