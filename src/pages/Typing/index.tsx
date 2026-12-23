@@ -102,7 +102,7 @@ const App: React.FC = () => {
       if (savedProgress) {
         dispatch({
           type: TypingStateActionType.SETUP_CHAPTER,
-          payload: { words: savedProgress.words, shouldShuffle: false, initialIndex: savedProgress.index },
+          payload: { words: savedProgress.words, shouldShuffle: false, initialIndex: savedProgress.index, stats: savedProgress.stats },
         })
         return
       }

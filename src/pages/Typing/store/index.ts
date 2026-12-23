@@ -1,4 +1,4 @@
-import type { TypingState, UserInputLog } from './type'
+import type { ChapterStats, TypingState, UserInputLog } from './type'
 import type { WordWithIndex } from '@/typings'
 import type { LetterMistakes } from '@/utils/db/record'
 import '@/utils/db/review-record'
@@ -64,7 +64,10 @@ export enum TypingStateActionType {
 }
 
 export type TypingStateAction =
-  | { type: TypingStateActionType.SETUP_CHAPTER; payload: { words: WordWithIndex[]; shouldShuffle: boolean; initialIndex?: number } }
+  | {
+      type: TypingStateActionType.SETUP_CHAPTER
+      payload: { words: WordWithIndex[]; shouldShuffle: boolean; initialIndex?: number; stats?: ChapterStats }
+    }
   | { type: TypingStateActionType.SET_IS_SKIP; payload: boolean }
   | { type: TypingStateActionType.SET_IS_TYPING; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_TYPING }
@@ -92,6 +95,16 @@ export type TypingStateAction =
 
 type Dispatch = (action: TypingStateAction) => void
 
+function updateSpeedAndAccuracy(state: TypingState) {
+  const { time } = state.timerData
+  const { correctCount, wrongCount, wordCount } = state.chapterData
+  const typedCount = correctCount + wrongCount
+  // No keystrokes is not a miss. Dividing 0 by a stand-in 1 showed 0%.
+  state.timerData.accuracy = typedCount === 0 ? 100 : Math.round((correctCount / typedCount) * 100)
+  // The chapter can end before the first second. Dividing by zero is NaN.
+  state.timerData.wpm = time === 0 ? 0 : Math.round((wordCount / time) * 60)
+}
+
 export const typingReducer = (state: TypingState, action: TypingStateAction) => {
   switch (action.type) {
     case TypingStateActionType.SETUP_CHAPTER: {
@@ -104,6 +117,12 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       newState.chapterData.index = initialIndex
       newState.chapterData.words = words
       newState.chapterData.userInputLogs = words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
+      if (action.payload.stats) {
+        const { time, ...counts } = action.payload.stats
+        Object.assign(newState.chapterData, counts)
+        newState.timerData.time = time
+        updateSpeedAndAccuracy(newState)
+      }
       // Next Chapter starts practice before this list arrives. Keep that going,
       // so the first letter is typed instead of only dismissing the idle screen.
       newState.isTyping = state.isTyping
@@ -202,15 +221,8 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     case TypingStateActionType.TICK_TIMER: {
       // Showing a finished word is not typing time. Counting it would lower the speed.
       if (state.isWordOnShow) break
-      const increment = action.addTime === undefined ? 1 : action.addTime
-      const newTime = state.timerData.time + increment
-      const typedCount = state.chapterData.correctCount + state.chapterData.wrongCount
-
-      state.timerData.time = newTime
-      // No keystrokes is not a miss. Dividing 0 by a stand-in 1 showed 0%.
-      state.timerData.accuracy = typedCount === 0 ? 100 : Math.round((state.chapterData.correctCount / typedCount) * 100)
-      // The chapter can end before the first second. Dividing by zero is NaN.
-      state.timerData.wpm = newTime === 0 ? 0 : Math.round((state.chapterData.wordCount / newTime) * 60)
+      state.timerData.time += action.addTime ?? 1
+      updateSpeedAndAccuracy(state)
       break
     }
     case TypingStateActionType.ADD_WORD_RECORD_ID: {

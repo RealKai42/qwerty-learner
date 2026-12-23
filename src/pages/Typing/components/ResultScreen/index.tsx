@@ -18,9 +18,10 @@ import {
 } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { getChapterName, recordOpenInfoPanelAction } from '@/utils'
+import { isDialogOpen } from '@/utils/hotkeys'
 import { Transition } from '@headlessui/react'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
-import { useCallback, useContext, useEffect, useMemo } from 'react'
+import { useCallback, useContext, useEffect, useMemo, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useNavigate } from 'react-router-dom'
 import IexportWords from '~icons/icon-park-outline/excel'
@@ -30,7 +31,11 @@ import IconGithub from '~icons/simple-icons/github'
 import IconWechat from '~icons/simple-icons/wechat'
 import IconX from '~icons/tabler/x'
 
+/** Space does nothing for this long after the results appear, in milliseconds. */
+const SPACE_GRACE_TIME = 600
+
 const ResultScreen = () => {
+  const shownAtRef = useRef(Date.now())
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
 
@@ -177,17 +182,20 @@ const ResultScreen = () => {
     () => {
       nextButtonHandler()
     },
-    { preventDefault: true },
+    { preventDefault: true, ignoreEventWhen: isDialogOpen },
   )
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
       if (event.key !== ' ' && event.code !== 'Space') return
+      if (isDialogOpen()) return
 
       // Capture runs before Firefox chooses a new focus target for this key.
       event.preventDefault()
       event.stopImmediatePropagation()
+      // A Space meant for the last word must not throw the results away.
+      if (Date.now() - shownAtRef.current < SPACE_GRACE_TIME) return
       beginIgnoringRepeatSpace()
       void repeatButtonHandler()
     }
@@ -201,7 +209,7 @@ const ResultScreen = () => {
     () => {
       dictationButtonHandler()
     },
-    { preventDefault: true },
+    { preventDefault: true, ignoreEventWhen: isDialogOpen },
   )
 
   const handleOpenInfoPanel = useCallback(
