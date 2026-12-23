@@ -177,7 +177,7 @@
     {
         "name": "zuutto",
         "trans": [
-            "--"
+            "一直；（比……）得多"
         ],
         "notation": "ずうっと"
     },
@@ -1710,7 +1710,7 @@
     {
         "name": "ogenkide",
         "trans": [
-            "--"
+            "（告别时）请保重"
         ],
         "notation": "おげんきで"
     },
@@ -1759,7 +1759,7 @@
     {
         "name": "kansai",
         "trans": [
-            "--"
+            "关西（日本以大阪、京都、神户为中心的地区）"
         ],
         "notation": "関西(かんさい)"
     },
@@ -3334,7 +3334,7 @@
     {
         "name": "kuwaeru",
         "trans": [
-            "--"
+            "叼，衔"
         ],
         "notation": "咥(くわ)える"
     },
@@ -3348,7 +3348,7 @@
     {
         "name": "tsuuzuru",
         "trans": [
-            "--"
+            "通，相通；精通；通晓"
         ],
         "notation": "通(つう)ずる"
     },
@@ -3775,7 +3775,7 @@
     {
         "name": "okinodokuni",
         "trans": [
-            "--"
+            "真可怜；真令人同情"
         ],
         "notation": "おきのどくに"
     },
@@ -4265,7 +4265,7 @@
     {
         "name": "nikoniko",
         "trans": [
-            "--"
+            "笑眯眯"
         ],
         "notation": "にこにこ"
     },
@@ -4601,7 +4601,7 @@
     {
         "name": "itteirasshai",
         "trans": [
-            "--"
+            "（对外出的人说）路上小心，您慢走"
         ],
         "notation": "いっていらっしゃい"
     },
@@ -5098,7 +5098,7 @@
     {
         "name": "gozonjidesuka",
         "trans": [
-            "--"
+            "您知道吗"
         ],
         "notation": "ごぞんじですか"
     },
@@ -6127,7 +6127,7 @@
     {
         "name": "tenten",
         "trans": [
-            "--"
+            "辗转；滚动貌"
         ],
         "notation": "転々(てんてん)"
     },
@@ -6195,11 +6195,11 @@
         "notation": "消毒(しょうどく)"
     },
     {
-        "name": "sakizakishuu",
+        "name": "sensenshuu",
         "trans": [
-            "--"
+            "上上周"
         ],
-        "notation": "先々(さきざき)週(しゅう)"
+        "notation": "先々週(せんせんしゅう)"
     },
     {
         "name": "toubun",
@@ -6344,7 +6344,7 @@
     {
         "name": "yorokobu",
         "trans": [
-            "--"
+            "庆贺，欣喜"
         ],
         "notation": "慶(よろこ)ぶ"
     },
@@ -6365,7 +6365,7 @@
     {
         "name": "oubaakouto",
         "trans": [
-            "--"
+            "大衣，外套"
         ],
         "notation": "オーバーコート"
     },
@@ -7436,7 +7436,7 @@
     {
         "name": "suteru",
         "trans": [
-            "--"
+            "扔掉，抛弃"
         ],
         "notation": "棄(す)てる"
     },
@@ -7786,7 +7786,7 @@
     {
         "name": "yabuku",
         "trans": [
-            "--"
+            "撕破，弄破"
         ],
         "notation": "破(やぶ)く"
     },
@@ -7975,7 +7975,7 @@
     {
         "name": "omoikkiri",
         "trans": [
-            "--"
+            "尽情地，痛快地"
         ],
         "notation": "思(おも)いっ切(き)り"
     },
@@ -8262,7 +8262,7 @@
     {
         "name": "zonzuru",
         "trans": [
-            "--"
+            "（谦逊语）想，认为；知道"
         ],
         "notation": "存(ぞん)ずる"
     },
@@ -8500,7 +8500,7 @@
     {
         "name": "itterasshai",
         "trans": [
-            "--"
+            "（对外出的人说）路上小心，您慢走"
         ],
         "notation": "いってらっしゃい"
     },
@@ -8535,7 +8535,7 @@
     {
         "name": "sonokoro",
         "trans": [
-            "--"
+            "那时候，当时"
         ],
         "notation": "そのころ"
     },
@@ -8654,7 +8654,7 @@
     {
         "name": "subereru",
         "trans": [
-            "--"
+            "能滑，会滑"
         ],
         "notation": "滑(すべ)れる"
     },
@@ -8857,7 +8857,7 @@
     {
         "name": "okakekudasai",
         "trans": [
-            "--"
+            "请坐"
         ],
         "notation": "おかけください"
     },
@@ -9219,11 +9219,11 @@
         "notation": "じゃんけん"
     },
     {
-        "name": "kiyoshimu",
+        "name": "sumu",
         "trans": [
-            "--"
+            "清澈，澄清"
         ],
-        "notation": "清(きよし)む"
+        "notation": "清(す)む"
     },
     {
         "name": "bunsuu",
@@ -9326,7 +9326,7 @@
     {
         "name": "shouganai",
         "trans": [
-            "--"
+            "没办法"
         ],
         "notation": "しょうがない"
     },
@@ -9732,7 +9732,7 @@
     {
         "name": "ittemairimasu",
         "trans": [
-            "--"
+            "（出门时说，比较郑重）我走了"
         ],
         "notation": "いってまいります"
     },
@@ -10873,7 +10873,7 @@
     {
         "name": "zurari",
         "trans": [
-            "--"
+            "一长排，成排地"
         ],
         "notation": "ずらり"
     },
@@ -10943,7 +10943,7 @@
     {
         "name": "hasu",
         "trans": [
-            "--"
+            "斜，歪斜"
         ],
         "notation": "斜(はす)"
     },
@@ -11139,7 +11139,7 @@
     {
         "name": "iru",
         "trans": [
-            "--"
+            "炒，煎（豆类等）"
         ],
         "notation": "炒(い)る"
     },
@@ -12259,7 +12259,7 @@
     {
         "name": "pitari",
         "trans": [
-            "--"
+            "紧贴；突然停住；恰好"
         ],
         "notation": "ぴたり"
     },
@@ -12357,7 +12357,7 @@
     {
         "name": "soutto",
         "trans": [
-            "--"
+            "悄悄地，轻轻地"
         ],
         "notation": "そうっと"
     },
@@ -12371,7 +12371,7 @@
     {
         "name": "sesseto",
         "trans": [
-            "--"
+            "勤快地，一个劲儿地"
         ],
         "notation": "せっせと"
     },
@@ -12392,7 +12392,7 @@
     {
         "name": "hajimeni",
         "trans": [
-            "--"
+            "首先，起初"
         ],
         "notation": "初(はじ)めに"
     },
@@ -12553,7 +12553,7 @@
     {
         "name": "sorenanoni",
         "trans": [
-            "--"
+            "尽管如此，可是"
         ],
         "notation": "それなのに"
     },
@@ -12693,14 +12693,14 @@
     {
         "name": "odekake",
         "trans": [
-            "--"
+            "外出，出门"
         ],
         "notation": "お出掛(でか)け"
     },
     {
         "name": "baibai",
         "trans": [
-            "--"
+            "再见，拜拜"
         ],
         "notation": "バイバイ"
     },
@@ -12742,7 +12742,7 @@
     {
         "name": "chairoi",
         "trans": [
-            "--"
+            "茶色的，棕色的"
         ],
         "notation": "茶色(ちゃいろ)い"
     },
