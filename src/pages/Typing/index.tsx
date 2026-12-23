@@ -149,7 +149,7 @@ const App: React.FC = () => {
           </div>
         </Header>
         <div className="flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
-          <div className="relative flex h-full w-full flex-col items-center">
+          <div className="relative flex w-full flex-1 flex-col items-center">
             <div className="flex w-full flex-grow items-center justify-center">
               {isLoading && error ? (
                 <div role="alert" className="flex flex-col items-center gap-2 text-center">

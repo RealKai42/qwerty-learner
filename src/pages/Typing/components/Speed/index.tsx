@@ -11,7 +11,8 @@ export default function Speed() {
   const { correctCount, wrongCount } = state.chapterData
 
   return (
-    <div className="flex items-baseline justify-center gap-6 pb-2 md:gap-10">
+    // The space below keeps the names of the footer icons off the numbers.
+    <div className="flex items-baseline justify-center gap-6 pb-4 md:gap-10">
       <InfoBox info={formatDuration(state.timerData.time)} description={t('speed.time')} />
       <InfoBox info={`${correctCount + wrongCount}`} description={t('speed.input')} />
       <InfoBox info={state.timerData.wpm + ''} description="WPM" />

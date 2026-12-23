@@ -259,3 +259,18 @@ test('the footer names its icons for the mouse and the keyboard', async ({ page 
   await page.keyboard.press('Tab')
   await expect(name).toHaveCSS('opacity', '1')
 })
+
+test('the names of the footer icons do not cover the numbers', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  for (const [width, height] of [
+    [1280, 800],
+    [1024, 560],
+    [640, 400],
+  ]) {
+    await page.setViewportSize({ width, height })
+    const name = await page.locator('footer').getByText('小红书', { exact: true }).boundingBox()
+    const count = await page.getByText('输入数', { exact: true }).boundingBox()
+    expect(name?.y).toBeGreaterThan((count?.y ?? Infinity) + (count?.height ?? 0))
+  }
+})
