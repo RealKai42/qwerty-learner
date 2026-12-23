@@ -6,7 +6,7 @@ import { donationDialogAtom, donationHistoryAtom } from './store'
 import { getDictionaryName } from '@/i18n/dictionary'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentDictInfoAtom, isReviewModeAtom } from '@/store'
-import { WORD_BOOK_ID } from '@/store/wordBookAtom'
+import { isPracticeListId } from '@/store/wordBookAtom'
 import { isDialogOpen } from '@/utils/hotkeys'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useEffect, useRef } from 'react'
@@ -54,7 +54,7 @@ export function useDonationInvite(state: TypingState) {
       const { state, history, dictionary, isReview } = latest.current
       const [stats, chapter] = await Promise.all([
         readPracticeStats(),
-        readChapterResult(state, dictionary, getDictionaryName(dictionary), isReview || dictionary.id === WORD_BOOK_ID),
+        readChapterResult(state, dictionary, getDictionaryName(dictionary), isReview || isPracticeListId(dictionary.id)),
       ])
       if (isGone) return
       const decision = chooseInvite(stats, chapter, history, Date.now())

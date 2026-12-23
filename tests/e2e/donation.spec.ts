@@ -1,4 +1,4 @@
-import { expect, test } from './setup'
+import { expect, readWord, test } from './setup'
 import { readFile } from 'node:fs/promises'
 
 test('thanks with a picture, which supporters can open again', async ({ page }) => {
@@ -72,4 +72,45 @@ test('says goodbye without a donation and stays out of the way', async ({ page }
   const goodbye = page.getByText('没关系，小镇的灯会给你留着。')
   await expect(goodbye).toBeVisible()
   await expect(goodbye).toBeHidden()
+})
+
+test('finishing the error book is not finishing a dictionary', async ({ page }) => {
+  // This visit creates the database.
+  await page.goto('/error-book')
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction(['wordRecords', 'chapterRecords'], 'readwrite')
+          const base = { dict: 'cet4', timeStamp: 1700000000 }
+          for (const word of ['cancel', 'explosive']) {
+            transaction.objectStore('wordRecords').add({ ...base, word, chapter: 0, timing: [100], wrongCount: 1, mistakes: {} })
+          }
+          for (let chapter = 0; chapter < 5; chapter += 1) {
+            transaction
+              .objectStore('chapterRecords')
+              .add({ ...base, chapter, time: 60, correctCount: 100, wrongCount: 2, wordCount: 20, correctWordIndexes: [], wordNumber: 20 })
+          }
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+          transaction.onerror = () => reject(transaction.error)
+        }
+      }),
+  )
+  await page.reload()
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  const first = await readWord(page)
+  await page.keyboard.type(first, { delay: 60 })
+  await expect.poll(() => readWord(page)).not.toBe(first)
+  await page.keyboard.type(await readWord(page), { delay: 60 })
+
+  await expect(page.getByRole('heading', { name: '练完 6 章，小镇又大了些' })).toBeVisible()
+  await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
