@@ -218,7 +218,7 @@ test('a page that cannot be loaded says so, and leads back to the practice', asy
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
   await page.context().setOffline(true)
-  await page.getByRole('button', { name: '查看生词本' }).click()
+  await page.getByRole('button', { name: '查看数据统计' }).click()
   await expect(page.getByRole('alert')).toContainText('页面加载失败')
   await page.context().setOffline(false)
   await page.getByRole('button', { name: '返回练习' }).click()
@@ -233,12 +233,12 @@ test('a tab from before a release gets the new files by itself, once', async ({ 
   let isMissing = true
   await page.route('**/assets/**', (route) => (isMissing ? route.fulfill({ status: 404 }) : route.continue()))
   // The reload gets the page of the new release, with files that exist.
-  await page.route('**/word-book', (route) => {
+  await page.route('**/analysis', (route) => {
     isMissing = false
     return route.continue()
   })
-  await page.getByRole('button', { name: '查看生词本' }).click()
-  await expect(page.getByRole('heading', { name: '生词本' })).toBeVisible()
+  await page.getByRole('button', { name: '查看数据统计' }).click()
+  await expect(page.getByRole('heading', { name: '数据统计' })).toBeVisible()
   await page.waitForTimeout(500)
   expect(loads).toBe(1)
 })

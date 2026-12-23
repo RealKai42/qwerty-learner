@@ -5,11 +5,10 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word } from '@/typings'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
-import { saveAs } from 'file-saver'
 import type { FC } from 'react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import * as XLSX from 'xlsx'
+import type { BookType } from 'xlsx'
 
 type DropdownProps = {
   renderRecords: groupedWordRecords[]
@@ -79,13 +78,15 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
         })
       })
 
+      const { saveAs } = await import('file-saver')
       let blob: Blob
 
       if (bookType === 'txt') {
         const content = ExportData.map((item) => `${item.word}: ${item.translation}`).join('\n')
         blob = new Blob([content], { type: 'text/plain' })
       } else {
-        const worksheet = XLSX.utils.json_to_sheet(
+        const { utils, write } = await import('xlsx')
+        const worksheet = utils.json_to_sheet(
           ExportData.map((row) => ({
             [t('word.word')]: row.word,
             [t('word.translation')]: row.translation,
@@ -93,9 +94,9 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
             [t('word.dictionary')]: row.dictionary,
           })),
         )
-        const workbook = XLSX.utils.book_new()
-        XLSX.utils.book_append_sheet(workbook, worksheet, 'Sheet1')
-        const excelBuffer = XLSX.write(workbook, { bookType: bookType as XLSX.BookType, type: 'array' })
+        const workbook = utils.book_new()
+        utils.book_append_sheet(workbook, worksheet, 'Sheet1')
+        const excelBuffer = write(workbook, { bookType: bookType as BookType, type: 'array' })
         blob = new Blob([excelBuffer], { type: 'application/octet-stream' })
       }
 

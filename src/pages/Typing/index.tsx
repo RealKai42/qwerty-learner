@@ -14,6 +14,7 @@ import { DonateCard } from '@/components/DonateCard'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import i18n from '@/i18n'
+import { preloadPages } from '@/pages'
 import { currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { IsDesktop, isLegal } from '@/utils'
@@ -30,7 +31,7 @@ const App: React.FC = () => {
   const { t } = useTranslation()
   const [state, dispatch] = useImmerReducer(typingReducer, structuredClone(initialState))
   const [isLoading, setIsLoading] = useState<boolean>(true)
-  const { words, error, retry } = useWordList()
+  const { words, isLoading: isLoadingDict, error, retry } = useWordList()
 
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentDictInfoId = useAtomValue(currentDictInfoAtom).id
@@ -138,6 +139,13 @@ const App: React.FC = () => {
     }
     return () => clearInterval(intervalId)
   }, [state.isTyping, dispatch])
+
+  useEffect(() => {
+    if (isLoadingDict) return
+    // The practice comes first: its words are there, and the first pronunciation has had time to start.
+    const timer = window.setTimeout(preloadPages, 1000)
+    return () => window.clearTimeout(timer)
+  }, [isLoadingDict])
 
   useConfetti(state.isFinished && state.chapterData.correctCount > 0)
 
