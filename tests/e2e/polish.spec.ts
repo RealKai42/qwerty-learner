@@ -108,6 +108,42 @@ test('a review of mistakes goes back to the chapter from before it', async ({ pa
   expect(await page.evaluate(() => localStorage.getItem('currentChapter'))).toBe('4')
 })
 
+test('a review that continues after a refresh still goes back to the chapter from before it', async ({ page }) => {
+  await makeMistakes(page, [1])
+  // The mistake is saved in the background.
+  await page.waitForTimeout(300)
+  const openReview = async (button: string) => {
+    await page.goto('/gallery')
+    await page
+      .getByRole('button', { name: /^CET-4 大学/ })
+      .first()
+      .click()
+    await page.getByRole('radio', { name: '错题复习' }).click()
+    await page.getByRole('button', { name: button }).click()
+    await expect.poll(() => readWord(page)).toBe('cancel')
+  }
+  await setStorage(page, { currentChapter: 4 })
+  await openReview('开始复习')
+  // The fixture sets the chapter on every load. This is the value that the review has saved.
+  expect(await page.evaluate(() => localStorage.getItem('currentChapter'))).toBe('-1')
+  await setStorage(page, { currentChapter: -1 })
+  await openReview('继续当前进度')
+
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await type(page, 'cancel')
+  await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('button', { name: '练习其他章节' })).toBeHidden()
+  expect(await page.evaluate(() => localStorage.getItem('currentChapter'))).toBe('4')
+})
+
+test('a chapter number left over from a review opens the first chapter', async ({ page }) => {
+  await setStorage(page, { currentChapter: -1, reviewModeInfo: { isReviewMode: false } })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+})
+
 test('an open sound panel pauses the practice and keeps its keys', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')

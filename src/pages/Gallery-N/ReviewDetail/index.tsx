@@ -22,7 +22,8 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
     setReviewModeInfo((old) => ({
       isReviewMode: true,
       reviewRecord,
-      returnTo: old.isReviewMode ? old.returnTo : { dictId: currentDictId, chapter: currentChapter },
+      // The chapter is -1 during a review, which is not a place to go back to.
+      returnTo: old.isReviewMode || currentChapter < 0 ? old.returnTo : { dictId: currentDictId, chapter: currentChapter },
     }))
     setCurrentDictId(dict.id)
     setCurrentChapter(-1)

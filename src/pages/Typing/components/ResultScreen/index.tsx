@@ -179,7 +179,7 @@ const ResultScreen = () => {
 
   const leaveReview = useCallback(() => {
     if (returnTo) setCurrentDictId(returnTo.dictId)
-    setCurrentChapter(returnTo?.chapter ?? 0)
+    setCurrentChapter(Math.max(returnTo?.chapter ?? 0, 0))
     setReviewModeInfo((old) => ({ ...old, isReviewMode: false, returnTo: undefined }))
   }, [returnTo, setCurrentChapter, setCurrentDictId, setReviewModeInfo])
 
