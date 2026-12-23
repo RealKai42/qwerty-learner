@@ -101,3 +101,47 @@ test('a record tells whether the word was typed from memory', async ({ page }) =
     ['salary', undefined],
   ])
 })
+
+const shownSeconds = async (page: Page) => {
+  const text = await page.getByText('时间', { exact: true }).locator('..').innerText()
+  const [minutes, seconds] = (text.match(/(\d+):(\d+)/) ?? []).slice(1).map(Number)
+  return minutes * 60 + seconds
+}
+
+test('the time on a word counts when the user leaves it for another page', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'salary'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('remote')
+  await expect.poll(() => shownSeconds(page), { timeout: 10_000 }).toBeGreaterThanOrEqual(4)
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await expect(page.getByRole('heading', { name: '错题本' })).toBeVisible()
+  await page.getByRole('button', { name: '返回练习' }).click()
+  await expect.poll(() => readWord(page)).toBe('remote')
+  expect(await shownSeconds(page)).toBeGreaterThanOrEqual(4)
+})
+
+test('the time on a word counts when the page is refreshed', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'salary'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('remote')
+  await expect.poll(() => shownSeconds(page), { timeout: 10_000 }).toBeGreaterThanOrEqual(4)
+  await page.reload()
+  await expect.poll(() => readWord(page)).toBe('remote')
+  expect(await shownSeconds(page)).toBeGreaterThanOrEqual(4)
+})
+
+test('many short pauses do not lose time', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  for (let i = 0; i < 6; i++) {
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(800)
+    await page.evaluate(() => window.dispatchEvent(new Event('blur')))
+    await page.waitForTimeout(200)
+  }
+  expect(await shownSeconds(page)).toBeGreaterThanOrEqual(4)
+})

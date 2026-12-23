@@ -1,0 +1,45 @@
+.page {
+  --stage-0: #c7d2fe;
+  --stage-1: #818cf8;
+  --stage-2: #3730a3;
+  --level-0: #f3f3f5;
+  --level-1: #c7d2fe;
+  --level-2: #a5b4fc;
+  --level-3: #6366f1;
+  --level-4: #3730a3;
+  --accent: #4f46e5;
+  --line: #e6e6ea;
+  --label: #6b6b75;
+  --surface: #ffffff;
+}
+
+:global(.dark) .page {
+  --stage-0: #454985;
+  --stage-1: #7c80f2;
+  --stage-2: #dde2ff;
+  --level-0: #242427;
+  --level-1: #3b3e70;
+  --level-2: #5558ae;
+  --level-3: #818cf8;
+  --level-4: #dde2ff;
+  --accent: #818cf8;
+  --line: #3a3a3f;
+  --label: #9b9ba4;
+  --surface: #191919;
+}
+
+.page svg text {
+  fill: var(--label);
+  font-size: 12px;
+}
+
+/* Most users never see the message, because their records are read before it appears. */
+.loading {
+  animation: appear 0.2s 0.4s both;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}

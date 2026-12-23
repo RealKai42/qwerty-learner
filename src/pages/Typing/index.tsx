@@ -16,15 +16,7 @@ import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { preloadPages } from '@/pages'
-import {
-  currentChapterAtom,
-  currentDictIdAtom,
-  currentDictInfoAtom,
-  infoPanelStateAtom,
-  isReviewModeAtom,
-  randomConfigAtom,
-  reviewModeInfoAtom,
-} from '@/store'
+import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { isPracticeListId } from '@/store/wordBookAtom'
 import { isLegal } from '@/utils'
@@ -33,9 +25,12 @@ import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useEffect } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
+
+/** In milliseconds. */
+const MAX_TICK_DELAY = 5000
 
 const App: React.FC = () => {
   const { t } = useTranslation()
@@ -55,7 +50,6 @@ const App: React.FC = () => {
   const saveChapterRecord = useSaveChapterRecord()
   const getSavedProgress = useChapterProgress(chapterWords, state)
 
-  const reviewModeInfo = useAtomValue(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
   // 在组件挂载和currentDictId改变时，检查当前字典是否存在，如果不存在，则将其重置为默认值
@@ -83,7 +77,8 @@ const App: React.FC = () => {
     if (isInfoPanelOpen) dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
   }, [isInfoPanelOpen, dispatch])
 
-  useEffect(() => {
+  // A layout effect, so that a key counts from the moment the word is on show.
+  useLayoutEffect(() => {
     // The result screen owns Enter and Space. A letter there must not resume the timer.
     if (state.isTyping || state.isFinished) return
 
@@ -99,7 +94,9 @@ const App: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [state.isTyping, state.isFinished, isLoading, dispatch])
 
-  useEffect(() => {
+  // A layout effect, so that the words of the previous chapter are never on show for the new one: a key in between
+  // would go to the wrong word, or be lost when the new words arrive.
+  useLayoutEffect(() => {
     if (words !== undefined) {
       const savedProgress = getSavedProgress()
       if (savedProgress) {
@@ -110,11 +107,9 @@ const App: React.FC = () => {
         return
       }
 
-      const initialIndex = isReviewMode && reviewModeInfo.reviewRecord?.index ? reviewModeInfo.reviewRecord.index : 0
-
       dispatch({
         type: TypingStateActionType.SETUP_CHAPTER,
-        payload: { words, shouldShuffle: randomConfig.isOpen, initialIndex },
+        payload: { words, shouldShuffle: randomConfig.isOpen },
       })
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -130,15 +125,27 @@ const App: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.isFinished, state.isSavingRecord])
 
+  // The part of a second that a pause cuts off counts after it. Many short pauses would raise the speed otherwise.
+  const unfinishedSecondRef = useRef(0)
   useEffect(() => {
     // 启动计时器
-    let intervalId: number
-    if (state.isTyping) {
-      intervalId = window.setInterval(() => {
+    if (!state.isTyping) return
+    let lastTick = Date.now() - unfinishedSecondRef.current
+    let timer = 0
+    const wait = () => {
+      timer = window.setTimeout(() => {
+        const now = Date.now()
+        // A late timer catches up. After the computer slept, it does not.
+        lastTick = now - lastTick > MAX_TICK_DELAY ? now : lastTick + 1000
         dispatch({ type: TypingStateActionType.TICK_TIMER })
-      }, 1000)
+        wait()
+      }, Math.max(0, lastTick + 1000 - Date.now()))
     }
-    return () => clearInterval(intervalId)
+    wait()
+    return () => {
+      window.clearTimeout(timer)
+      unfinishedSecondRef.current = Math.min(Math.max(Date.now() - lastTick, 0), 999)
+    }
   }, [state.isTyping, dispatch])
 
   useEffect(() => {

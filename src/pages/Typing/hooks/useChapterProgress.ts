@@ -1,8 +1,15 @@
 import type { TypingState } from '../store/type'
-import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
-import type { WordWithIndex } from '@/typings'
-import { useAtom, useAtomValue, useStore } from 'jotai'
-import { useCallback, useEffect } from 'react'
+import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { readStoredValue } from '@/store/readStoredValue'
+import type { ChapterProgress, WordWithIndex } from '@/typings'
+import { useAtom, useAtomValue } from 'jotai'
+import { useCallback, useEffect, useRef } from 'react'
+
+/** The words in the saved order, or null when the order does not fit them. */
+function toOrder(words: WordWithIndex[], order: number[]): WordWithIndex[] | null {
+  const isValid = new Set(order).size === order.length && order.every((i) => i in words)
+  return isValid ? order.map((i) => words[i]) : null
+}
 
 /**
  * Remember the word the user stopped at, so that a refresh continues the chapter.
@@ -10,10 +17,9 @@ import { useCallback, useEffect } from 'react'
  * and a chapter without the known words would come back without the ones marked since.
  */
 export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingState) {
-  const store = useStore()
   const dictId = useAtomValue(currentDictIdAtom)
   const chapter = useAtomValue(currentChapterAtom)
-  const isReviewMode = useAtomValue(isReviewModeAtom)
+  const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
   const [, setProgress] = useAtom(chapterProgressAtom)
 
   const { index, words: practiceWords, wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds } = state.chapterData
@@ -39,18 +45,42 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, practiceWords, isFinished, wrongCount, wordRecordIds])
 
+  // The time on the current word is saved when the user stops or leaves the page. Without it, the speed would be too high.
+  const timeRef = useRef(0)
+  timeRef.current = state.timerData.time
+  const { isTyping } = state
+  useEffect(() => {
+    if (!isTyping || isReviewMode) return
+    const saveTime = () =>
+      setProgress((old) =>
+        old?.stats && old.dictId === dictId && old.chapter === chapter && timeRef.current > old.stats.time
+          ? { ...old, stats: { ...old.stats, time: timeRef.current } }
+          : old,
+      )
+    // A refresh does not unmount anything.
+    window.addEventListener('pagehide', saveTime)
+    return () => {
+      window.removeEventListener('pagehide', saveTime)
+      saveTime()
+    }
+  }, [isTyping, isReviewMode, dictId, chapter, setProgress])
+
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
   return useCallback(() => {
-    // Read the store: the value of the first render is not loaded from localStorage yet.
-    const progress = store.get(chapterProgressAtom)
-    if (isReviewMode || !progress || progress.dictId !== dictId || progress.chapter !== chapter) return null
+    if (isReviewMode) {
+      // The review saves its own place. One from an older version has no order, and goes on in the order of its list.
+      const { index = 0, order } = reviewRecord ?? {}
+      const words = order?.length === chapterWords.length ? toOrder(chapterWords, order) : chapterWords
+      return index > 0 && words && index in words ? { words, index, stats: undefined } : null
+    }
+
+    // Read localStorage: the words are set up before the atom has loaded it, and another tab may have saved since.
+    const progress = readStoredValue<ChapterProgress | null>('chapterProgress', null)
+    if (!progress || progress.dictId !== dictId || progress.chapter !== chapter) return null
 
     const { order, index, stats } = progress
-    const isSameChapter =
-      (progress.chapterLength ?? order.length) === chapterWords.length &&
-      new Set(order).size === order.length &&
-      order.every((i) => i in chapterWords)
-    if (!isSameChapter || !(index in order)) return null
-    return { words: order.map((i) => chapterWords[i]), index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
-  }, [store, isReviewMode, dictId, chapter, chapterWords])
+    const words = (progress.chapterLength ?? order.length) === chapterWords.length ? toOrder(chapterWords, order) : null
+    if (!words || !(index in words)) return null
+    return { words, index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
+  }, [isReviewMode, reviewRecord, dictId, chapter, chapterWords])
 }

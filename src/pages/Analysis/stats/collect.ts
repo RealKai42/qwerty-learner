@@ -1,0 +1,250 @@
+import { Histogram } from './Histogram'
+import { idDictionaryMap } from '@/resources/dictionary'
+import type { LanguageType } from '@/typings'
+import { db } from '@/utils/db'
+import type { IChapterRecord, IWordRecord } from '@/utils/db/record'
+import type { WordSchedule } from '@/utils/review/schedule'
+import { addRecord, getScheduleKey, toDay } from '@/utils/review/schedule'
+
+/** How many records are read at once. Reading all of them would stop the page for long-time users. */
+const CHUNK_LENGTH = 5000
+/** Longer than this between two letters is a break, in milliseconds. Older records can have hours of it. */
+const MAX_LETTER_TIME = 2000
+/** A chapter with more time than this for each word was left open, in seconds. */
+const MAX_WORD_TIME = 30
+
+/** How well a word is remembered: 0 is new, 1 was right on a later day, 2 was right after a week or more. */
+export type Stage = 0 | 1 | 2
+
+export function getStage({ step }: Pick<WordSchedule, 'step'>): Stage {
+  if (step === 0) return 0
+  // The fourth step is reached after an interval of 7 days.
+  return step < 4 ? 1 : 2
+}
+
+export type DayStats = {
+  words: Set<string>
+  /** How many words were practiced for the first time. */
+  newWordCount: number
+  /** Only finished chapters have a time. */
+  seconds: number
+  /** The chapters of each dictionary. A review has the chapter -1. */
+  chapters: Map<string, Set<number>>
+  mistakes: Map<string, number>
+}
+
+export type WeekStats = { words: number; seconds: number; correct: number; wrong: number }
+
+export type LetterStats = { typed: number; missed: number; times: Histogram }
+
+/** The days between two practices of a word, up to and including the number. */
+export const GAP_LIMITS = [1, 3, 7, 15, 30, Infinity]
+
+export type Stats = {
+  /** In the order in which they were practiced first. */
+  words: WordSchedule[]
+  days: Map<number, DayStats>
+  /** The first number is the day of the week, from Monday. */
+  hours: number[][]
+  /** The key is the Monday. */
+  weeks: Map<number, WeekStats>
+  /** How many words were in each stage at the end of a week with practice. */
+  growth: { day: number; stages: [number, number, number] }[]
+  /** For each of GAP_LIMITS: how often a word was practiced again, and how often it was right. */
+  recall: { total: number; right: number }[]
+  /** The share of words that were right at once, for each finished chapter of each dictionary. */
+  chapters: Map<string, Map<number, number>>
+  letters: Map<string, LetterStats>
+  /** The time from the first letter to the second one. */
+  pairs: Map<string, Histogram>
+  /** The key is the right letter and the typed one. */
+  mixUps: Map<string, number>
+  /** The time before each letter but the first. */
+  rhythms: Map<string, { sums: number[]; count: number }>
+  /** The letters of the finished words. The records do not tell which ones were typed again after a mistake. */
+  letterCount: number
+  /** The time of the finished chapters. */
+  seconds: number
+}
+
+const createStats = (): Stats => ({
+  words: [],
+  days: new Map(),
+  hours: Array.from({ length: 7 }, () => Array(24).fill(0)),
+  weeks: new Map(),
+  growth: [],
+  recall: GAP_LIMITS.map(() => ({ total: 0, right: 0 })),
+  chapters: new Map(),
+  letters: new Map(),
+  pairs: new Map(),
+  mixUps: new Map(),
+  rhythms: new Map(),
+  letterCount: 0,
+  seconds: 0,
+})
+
+function getOrCreate<K, V>(map: Map<K, V>, key: K, create: () => V): V {
+  let value = map.get(key)
+  if (value === undefined) {
+    value = create()
+    map.set(key, value)
+  }
+  return value
+}
+
+const increase = <K>(map: Map<K, number>, key: K, by = 1) => map.set(key, (map.get(key) ?? 0) + by)
+
+/** Day 0 was a Thursday. */
+export const getWeekday = (day: number) => (day + 3) % 7
+export const getMonday = (day: number) => day - getWeekday(day)
+
+const getDay = (stats: Stats, day: number) =>
+  getOrCreate(stats.days, day, () => ({ words: new Set(), newWordCount: 0, seconds: 0, chapters: new Map(), mistakes: new Map() }))
+
+const isLetter = (letter: string | undefined): letter is string =>
+  letter !== undefined && letter >= 'a' && letter <= 'z' && letter.length === 1
+
+function addKeys(stats: Stats, { word, timing, mistakes }: IWordRecord) {
+  const letters = word.toLowerCase()
+  // A skipped word has fewer times than letters. Romaji can be typed in another spelling than the recorded one.
+  const isComplete = timing.length === letters.length - 1
+  stats.letterCount += isComplete ? letters.length : timing.length
+
+  for (let i = 0; i < letters.length; i++) {
+    const letter = letters[i]
+    if (!isLetter(letter)) continue
+
+    // With "continue" after a mistake, one missed letter makes all later ones wrong. Only the first one says something.
+    const wrongKeys = mistakes[i - 1]?.length ? [] : mistakes[i] ?? []
+    // The right letter without Shift is not a mix-up of two keys.
+    const mixedUp = wrongKeys.map((key) => key.toLowerCase()).filter((key) => key !== letter)
+    if (!isComplete && mixedUp.length === 0) continue
+
+    const letterStats = getOrCreate(stats.letters, letter, () => ({ typed: 0, missed: 0, times: new Histogram(MAX_LETTER_TIME) }))
+    letterStats.missed += mixedUp.length
+    mixedUp.forEach((key) => isLetter(key) && increase(stats.mixUps, letter + key))
+    if (!isComplete) continue
+
+    letterStats.typed += 1
+    if (i === 0) continue
+    letterStats.times.add(timing[i - 1])
+    if (isLetter(letters[i - 1])) getOrCreate(stats.pairs, letters[i - 1] + letter, () => new Histogram(MAX_LETTER_TIME)).add(timing[i - 1])
+  }
+
+  if (isComplete && /^[a-z]{7,}$/.test(letters)) {
+    const rhythm = getOrCreate(stats.rhythms, word, () => ({ sums: Array(timing.length).fill(0), count: 0 }))
+    rhythm.count += 1
+    timing.forEach((time, i) => (rhythm.sums[i] += Math.min(time, MAX_LETTER_TIME)))
+  }
+}
+
+/** One broken record must not hide all others. The app has always saved every field, but an import can bring anything. */
+function repairWordRecord(record: Partial<IWordRecord>): IWordRecord | undefined {
+  const { word, dict, timeStamp, timing, mistakes, wrongCount } = record
+  if (typeof word !== 'string' || word === '' || !Number.isFinite(timeStamp)) return undefined
+  return {
+    ...record,
+    word,
+    dict: dict ?? '',
+    chapter: record.chapter ?? null,
+    timeStamp: timeStamp as number,
+    timing: Array.isArray(timing) ? timing : [],
+    mistakes: mistakes ?? {},
+    wrongCount: wrongCount || 0,
+  }
+}
+
+/** Follows the words through the records, which must come oldest first. */
+class WordCollector {
+  private words = new Map<string, WordSchedule>()
+  private stages: [number, number, number] = [0, 0, 0]
+  private week?: number
+
+  constructor(private stats: Stats) {}
+
+  add(record: IWordRecord) {
+    const { stats } = this
+    const { word, dict, chapter, timeStamp, wrongCount, isPeeked } = record
+    const time = new Date(timeStamp * 1000)
+    const day = toDay(time)
+
+    const dayStats = getDay(stats, day)
+    dayStats.words.add(word)
+    getOrCreate(dayStats.chapters, dict, () => new Set()).add(chapter ?? -1)
+    if (wrongCount > 0) increase(dayStats.mistakes, word, wrongCount)
+    stats.hours[getWeekday(day)][time.getHours()] += 1
+    addKeys(stats, record)
+
+    const week = getMonday(day)
+    if (this.week !== undefined && week > this.week) this.finishWeek()
+    this.week = Math.max(week, this.week ?? week)
+
+    // A dictionary that was removed has no language any more. Its words stay with the English ones, as in the error book.
+    const language: LanguageType = idDictionaryMap[dict]?.language ?? 'en'
+    const key = getScheduleKey(language, word)
+    const old = this.words.get(key)
+    if (old && day > old.lastDay) {
+      const recall = stats.recall[GAP_LIMITS.findIndex((limit) => day - old.lastDay <= limit)]
+      recall.total += 1
+      if (wrongCount === 0 && !isPeeked) recall.right += 1
+    }
+    if (!old) dayStats.newWordCount += 1
+    const schedule = addRecord(old, record, language)
+    this.words.set(key, schedule)
+    if (old) this.stages[getStage(old)] -= 1
+    this.stages[getStage(schedule)] += 1
+  }
+
+  private finishWeek() {
+    if (this.week !== undefined) this.stats.growth.push({ day: this.week + 6, stages: [...this.stages] })
+  }
+
+  finish() {
+    this.finishWeek()
+    this.stats.words = Array.from(this.words.values())
+  }
+}
+
+function addChapter(stats: Stats, { dict, chapter, timeStamp, time, wordCount, correctCount, wrongCount, ...record }: IChapterRecord) {
+  // Every word was skipped, or the record is broken.
+  if (!(wordCount > 0 && time > 0 && Number.isFinite(timeStamp))) return
+  const day = toDay(new Date(timeStamp * 1000))
+
+  const seconds = Math.min(time, wordCount * MAX_WORD_TIME)
+  stats.seconds += seconds
+  getDay(stats, day).seconds += seconds
+  if (seconds === time) {
+    const week = getOrCreate(stats.weeks, getMonday(day), () => ({ words: 0, seconds: 0, correct: 0, wrong: 0 }))
+    week.words += wordCount
+    week.seconds += time
+    week.correct += correctCount || 0
+    week.wrong += wrongCount || 0
+  }
+
+  const dictionary = idDictionaryMap[dict]
+  if (!dictionary || chapter === null || chapter < 0 || chapter >= dictionary.chapterCount) return
+  const share = record.wordNumber > 0 ? (record.correctWordIndexes?.length ?? 0) / record.wordNumber : 0
+  const chapters = getOrCreate(stats.chapters, dict, () => new Map<number, number>())
+  // After a refresh a record only knows the rest of the chapter, so the best one counts.
+  chapters.set(chapter, Math.max(share, chapters.get(chapter) ?? 0))
+}
+
+/** Reads all practice records once, and works out everything that the page shows. */
+export async function collectStats(): Promise<Stats> {
+  const stats = createStats()
+  const collector = new WordCollector(stats)
+
+  for (let lastId = 0; ; ) {
+    const records = (await db.wordRecords.where(':id').above(lastId).limit(CHUNK_LENGTH).toArray()) as (IWordRecord & { id: number })[]
+    records.forEach((record) => {
+      const repaired = repairWordRecord(record)
+      if (repaired) collector.add(repaired)
+    })
+    if (records.length < CHUNK_LENGTH) break
+    lastId = records[records.length - 1].id
+  }
+  collector.finish()
+
+  await db.chapterRecords.each((record) => addChapter(stats, record))
+  return stats
+}

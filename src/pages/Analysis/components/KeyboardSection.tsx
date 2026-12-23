@@ -1,0 +1,231 @@
+import { formatNumber, formatPercent, formatSeconds } from '../format'
+import type { Stats } from '../stats/collect'
+import type { KeyStat } from '../stats/summarize'
+import { getFingerStats, getKeyStats, getMistakenWords, getMixUps, getWorst } from '../stats/summarize'
+import Bars from './Bars'
+import { useShowTip } from './HoverTips'
+import { Figure, Section, Switch } from './Section'
+import { SECONDARY_BUTTON } from '@/components/ui/styles'
+import { useListPractice } from '@/hooks/useListPractice'
+import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import { currentDictInfoAtom } from '@/store'
+import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
+import type { WordSchedule } from '@/utils/review/schedule'
+import { useAtomValue } from 'jotai'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+
+const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
+const ROW_INDENTS = ['0%', '4%', '11%']
+const MIN_KEYS = 8
+const MIX_UP_COUNT = 6
+const PRACTICE_LENGTH = 20
+
+type Mode = 'missRate' | 'time'
+
+function Keyboard({ keys, mode }: { keys: Map<string, KeyStat>; mode: Mode }) {
+  const { t } = useTranslation()
+  const values = Array.from(keys.values(), (key) => key[mode])
+  const max = Math.max(...values)
+  // Every key takes some time, so the fastest one is the lightest.
+  const min = mode === 'time' ? Math.min(...values) : 0
+
+  return (
+    <div className="space-y-1.5">
+      {ROWS.map((row, i) => (
+        <div key={row} className="flex gap-1.5" style={{ paddingLeft: ROW_INDENTS[i] }}>
+          {Array.from(row).map((letter) => {
+            const key = keys.get(letter)
+            const name = letter.toUpperCase()
+            const strength = key && max > min ? ((key[mode] - min) / (max - min)) ** 1.3 : 0
+            const tip = key
+              ? t('analysis.keys.tip', {
+                  total: formatNumber(key.typed),
+                  rate: formatPercent(key.missRate, 1),
+                  time: formatSeconds(key.time),
+                })
+              : t('analysis.keys.rare')
+            return (
+              <span
+                key={letter}
+                data-tip={`${name}\n${tip}`}
+                className={`relative flex aspect-square w-[9%] select-none items-center justify-center overflow-hidden rounded-md bg-gray-100 text-sm dark:bg-gray-800 ${
+                  strength > 0.8 ? 'text-white dark:text-gray-900' : 'text-gray-900 dark:text-gray-100'
+                }`}
+              >
+                <span className="absolute inset-0" style={{ background: 'var(--accent)', opacity: strength }} />
+                <span className="relative">{name}</span>
+              </span>
+            )
+          })}
+        </div>
+      ))}
+    </div>
+  )
+}
+
+function Fingers({ fingers, mode, worst }: { fingers: (KeyStat | undefined)[]; mode: Mode; worst?: number }) {
+  const { t } = useTranslation()
+  const names = t('analysis.fingers', { returnObjects: true }) as string[]
+  const format = mode === 'missRate' ? (value: number) => formatPercent(value, 1) : formatSeconds
+  const max = Math.max(...fingers.map((finger) => finger?.[mode] ?? 0))
+  return (
+    <div className="mt-5 grid grid-cols-2 gap-x-5">
+      {[0, 1].map((hand) => (
+        <div key={hand}>
+          <div className="flex gap-1.5">
+            {fingers.slice(hand * 4, hand * 4 + 4).map((finger, i) => (
+              <div
+                key={i}
+                data-tip={`${t(`analysis.hands.${hand as 0 | 1}`)}${names[hand * 4 + i]}\n${
+                  finger ? format(finger[mode]) : t('analysis.keys.rare')
+                }`}
+                className="flex h-[88px] flex-1 flex-col justify-end text-center text-xs leading-5 text-gray-500 dark:text-gray-400"
+              >
+                <span
+                  className="rounded-t"
+                  style={{
+                    height: finger && max > 0 ? (finger[mode] / max) * 64 : 0,
+                    background: `var(--stage-${hand * 4 + i === worst ? 2 : 1})`,
+                  }}
+                />
+                {names[hand * 4 + i]}
+              </div>
+            ))}
+          </div>
+          <p className="mt-0.5 border-t border-gray-200 pt-0.5 text-center text-xs leading-5 text-gray-500 dark:border-gray-700 dark:text-gray-400">
+            {t(`analysis.hands.${hand as 0 | 1}`)}
+          </p>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+function MistakenWords({ words }: { words: WordSchedule[] }) {
+  const { t } = useTranslation()
+  const showTip = useShowTip()
+  const { start } = useListPractice()
+  const [isPreparing, setIsPreparing] = useState(false)
+  // The dictionaries can take a while. A practice must not open after the user has left.
+  const isOpenRef = useRef(true)
+  useEffect(() => {
+    isOpenRef.current = true
+    return () => {
+      isOpenRef.current = false
+    }
+  }, [])
+
+  const startPractice = async () => {
+    setIsPreparing(true)
+    try {
+      const practiceWords = await loadPracticeWords(words)
+      if (!isOpenRef.current) return
+      if (practiceWords.length > 0) start(ERROR_BOOK_ID, practiceWords)
+      else alert(t('errorBook.nothingToPractice'))
+    } catch (error) {
+      console.error('Failed to start the practice:', error)
+      if (isOpenRef.current) alert(t('errorBook.practiceFailed'))
+    } finally {
+      setIsPreparing(false)
+    }
+  }
+
+  return (
+    <div className="mt-9">
+      <Figure title={t('analysis.mistakes.title')} note={t('analysis.mistakes.note')}>
+        <ul className="flex flex-wrap gap-2">
+          {words.map((word) => (
+            <li
+              key={word.word}
+              onPointerMove={(event) =>
+                showTip(event, { title: word.word, word, detail: t('analysis.mistakes.tip', { total: word.mistakeCount }) })
+              }
+              className="max-w-full cursor-default truncate rounded-lg bg-indigo-50 px-3 py-1.5 text-base text-gray-900 dark:bg-indigo-500/20 dark:text-gray-100"
+            >
+              {word.word}
+            </li>
+          ))}
+        </ul>
+        <button type="button" className={`mt-4 ${SECONDARY_BUTTON}`} disabled={isPreparing} onClick={startPractice}>
+          {isPreparing ? t('errorBook.preparing') : t('analysis.mistakes.practice', { total: words.length })}
+        </button>
+      </Figure>
+    </div>
+  )
+}
+
+export const hasKeyboardStats = (stats: Stats) => getKeyStats(stats).size >= MIN_KEYS
+
+/** Which keys and words need practice. Without enough practice there is nothing to say. */
+export default function KeyboardSection({ stats }: { stats: Stats }) {
+  const { t } = useTranslation()
+  const [mode, setMode] = useState<Mode>('missRate')
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const keys = useMemo(() => getKeyStats(stats), [stats])
+  const fingers = useMemo(() => getFingerStats(stats), [stats])
+  const mixUps = useMemo(() => getMixUps(stats, MIX_UP_COUNT), [stats])
+  const words = useMemo(() => getMistakenWords(stats, language, PRACTICE_LENGTH), [stats, language])
+
+  const mistakenWords = words.length > 0 && <MistakenWords words={words} />
+  if (keys.size < MIN_KEYS) return mistakenWords ? <div className="pb-8">{mistakenWords}</div> : null
+
+  const worstKey = getWorst(Array.from(keys), mode)
+  const worstFinger = getWorst(Array.from(fingers.entries()), mode)?.key
+  const fingerNames = t('analysis.fingers', { returnObjects: true }) as string[]
+  const finger = worstFinger !== undefined && `${t(`analysis.hands.${worstFinger < 4 ? 0 : 1}`)}${fingerNames[worstFinger]}`
+
+  let title = t('analysis.keys.fewMistakes')
+  let note = t('analysis.keys.fewMistakesNote')
+  if (worstKey) {
+    const letter = worstKey.key.toUpperCase()
+    if (mode === 'time') {
+      title = t('analysis.keys.slowest', { letter })
+      note = t('analysis.keys.slowestNote', { time: formatSeconds(worstKey.value) })
+    } else {
+      title = t('analysis.keys.missed', { letter })
+      note = t('analysis.keys.missedNote', { total: Math.max(1, Math.round(worstKey.value * 100)) })
+    }
+    if (finger) note += t(mode === 'time' ? 'analysis.keys.slowestFinger' : 'analysis.keys.missedFinger', { finger })
+  }
+
+  return (
+    <Section
+      id="stats-keyboard"
+      title={title}
+      note={note}
+      actions={
+        <Switch
+          label={t('analysis.keys.mode')}
+          value={mode}
+          options={[
+            { value: 'missRate', name: t('analysis.keys.missRate') },
+            { value: 'time', name: t('analysis.keys.time') },
+          ]}
+          onChange={setMode}
+        />
+      }
+    >
+      <div className="mt-6 grid grid-cols-1 gap-x-12 gap-y-9 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+        <div>
+          <Keyboard keys={keys} mode={mode} />
+          <Fingers fingers={fingers} mode={mode} worst={worstFinger} />
+        </div>
+        {mixUps.length > 0 && (
+          <Figure title={t('analysis.mixUps.title')} note={t('analysis.mixUps.note')}>
+            <Bars
+              bars={mixUps.map(({ expected, typed, count }) => ({
+                name: `${expected.toUpperCase()} → ${typed.toUpperCase()}`,
+                value: count,
+                text: t('analysis.mixUps.count', { total: formatNumber(count) }),
+              }))}
+              max={mixUps[0].count}
+              color="var(--stage-1)"
+            />
+          </Figure>
+        )}
+      </div>
+      {mistakenWords}
+    </Section>
+  )
+}

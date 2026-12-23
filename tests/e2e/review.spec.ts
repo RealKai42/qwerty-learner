@@ -74,3 +74,95 @@ test('words typed correctly since their last mistake come last', async ({ page }
   await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
   await expect(page.getByRole('button', { name: /^再复习/ })).toBeHidden()
 })
+
+test.describe('in random order', () => {
+  const words = cet4.filter((word) => /^[a-z]{3,7}$/.test(word)).slice(40, 48)
+
+  test.beforeEach(async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('randomConfig', '{"isOpen":true}'))
+    await openReview(
+      page,
+      words.map((word, i) => ({ word, wrongCount: i + 1 })),
+    )
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+  })
+
+  /** Types the words that come up, and returns them. */
+  async function typeWords(page: Page, count: number): Promise<string[]> {
+    const typed: string[] = []
+    for (let i = 0; i < count; i += 1) {
+      const word = await readWord(page)
+      await page.keyboard.type(word, { delay: 40 })
+      typed.push(word)
+      // The last word stays until the results.
+      if (typed.length < count) await expect.poll(() => readWord(page)).not.toBe(word)
+    }
+    return typed
+  }
+
+  async function goOn(page: Page, last: string) {
+    await expect.poll(() => readWord(page)).not.toBe(last)
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+  }
+
+  test('a refresh keeps the order, so that every word comes up once', async ({ page }) => {
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    const next = await readWord(page)
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(next)
+    await goOn(page, typed[2])
+    typed.push(...(await typeWords(page, 2)))
+    await expect.poll(() => readWord(page)).not.toBe(typed[4])
+    await page.reload()
+    await goOn(page, typed[4])
+    typed.push(...(await typeWords(page, 3)))
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    expect([...typed].sort()).toEqual([...words].sort())
+  })
+
+  test('the review goes on in the same order after a restart and a visit to the dictionaries', async ({ page }) => {
+    await typeWords(page, 2)
+    await page.getByRole('button', { name: '暂停' }).hover()
+    await page.getByRole('button', { name: '重新开始' }).click()
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    const next = await readWord(page)
+
+    await page.goto('/gallery')
+    await page
+      .getByRole('button', { name: /^CET-4 大学/ })
+      .first()
+      .click()
+    await page.getByRole('radio', { name: '错题复习' }).click()
+    await page.getByRole('button', { name: '继续当前进度' }).click()
+    await expect.poll(() => readWord(page)).toBe(next)
+    await goOn(page, typed[2])
+    typed.push(...(await typeWords(page, 5)))
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    expect([...typed].sort()).toEqual([...words].sort())
+  })
+
+  test('goes on with a review from a version that did not save the order', async ({ page }) => {
+    await typeWords(page, 1)
+    await page.evaluate(() => {
+      const info = JSON.parse(localStorage.getItem('reviewModeInfo') ?? '{}')
+      delete info.reviewRecord.order
+      info.reviewRecord.index = 3
+      localStorage.setItem('reviewModeInfo', JSON.stringify(info))
+    })
+    await page.reload()
+    // Later refreshes keep this place.
+    const order = [...words].reverse()
+    await expect.poll(() => readWord(page)).toBe(order[3])
+    await goOn(page, '')
+    await typeWord(page, order[3])
+    await expect.poll(() => readWord(page)).toBe(order[4])
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(order[4])
+  })
+})

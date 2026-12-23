@@ -8,7 +8,7 @@ export const WordBookPage = lazyPage(() => import('./WordBook'))
 export const AboutPage = lazyPage(() => import('./About'))
 export const EnglishAboutPage = lazyPage(() => import('./About/EnglishPage'))
 
-/** Gets the small pages next to the practice, so that they open without a loading screen. The charts of the analysis are too large for that. */
+/** Gets the small pages next to the practice, so that they open without a loading screen. The analysis is opened less often. */
 export function preloadPages() {
   const { connection } = navigator as Navigator & { connection?: { saveData?: boolean } }
   if (connection?.saveData) return
