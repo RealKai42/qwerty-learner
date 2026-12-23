@@ -1,13 +1,9 @@
 import { pronunciationConfigAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
-import { addHowlListener } from '@/utils'
 import { kanaReading } from '@/utils/kana'
-import noop from '@/utils/noop'
-import type { Howl } from 'howler'
+import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
-import { useEffect, useMemo, useState } from 'react'
-import useSound from 'use-sound'
-import type { HookOptions } from 'use-sound/dist/types'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 
 const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
@@ -72,37 +68,54 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
   const notationSrc = generateWordSoundSrc(word, pronunciationConfig.type, notation)
   const src = notationSrc === rejectedSrc ? generateWordSoundSrc(word, pronunciationConfig.type) : notationSrc
 
-  const [play, { stop, sound }] = useSound(src, {
-    html5: true,
-    format: ['mp3'],
-    loop,
-    volume: pronunciationConfig.volume,
-    rate: pronunciationConfig.rate,
-  } as HookOptions)
+  const [sound, setSound] = useState<Howl | null>(null)
+
+  // Every word gets its sound at once. Waiting for the first one to load would leave
+  // the page silent when that request is slow or fails.
+  useEffect(() => {
+    if (!src) return
+
+    const howl = new Howl({
+      src: [src],
+      html5: true,
+      format: ['mp3'],
+      loop,
+      volume: pronunciationConfig.volume,
+      rate: pronunciationConfig.rate,
+      onplay: () => setIsPlaying(true),
+      onend: () => setIsPlaying(false),
+      onpause: () => setIsPlaying(false),
+      onstop: () => setIsPlaying(false),
+      onplayerror: () => setIsPlaying(false),
+      onloaderror: () => src === notationSrc && setRejectedSrc(src),
+    })
+    setSound(howl)
+
+    return () => {
+      howl.off()
+      howl.unload()
+      setSound(null)
+      setIsPlaying(false)
+    }
+    // The settings are applied to the existing sound below.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [src])
 
   useEffect(() => {
-    if (!sound) return
-    sound.loop(loop)
-    return noop
+    sound?.loop(loop)
   }, [loop, sound])
 
   useEffect(() => {
-    if (!sound) return
-    const unListens: Array<() => void> = []
+    sound?.volume(pronunciationConfig.volume)
+    sound?.rate(pronunciationConfig.rate)
+  }, [pronunciationConfig.volume, pronunciationConfig.rate, sound])
 
-    unListens.push(addHowlListener(sound, 'play', () => setIsPlaying(true)))
-    unListens.push(addHowlListener(sound, 'end', () => setIsPlaying(false)))
-    unListens.push(addHowlListener(sound, 'pause', () => setIsPlaying(false)))
-    unListens.push(addHowlListener(sound, 'playerror', () => setIsPlaying(false)))
-    unListens.push(addHowlListener(sound, 'loaderror', () => src === notationSrc && setRejectedSrc(src)))
+  const play = useCallback(() => {
+    sound?.play()
+  }, [sound])
 
-    return () => {
-      setIsPlaying(false)
-      unListens.forEach((unListen) => unListen())
-      ;(sound as Howl).unload()
-    }
-    // `sound` is recreated for every src.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+  const stop = useCallback(() => {
+    sound?.stop()
   }, [sound])
 
   return { play, stop, isPlaying }
