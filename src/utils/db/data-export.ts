@@ -1,5 +1,6 @@
 import { db } from '.'
 import { getCurrentDate, recordDataAction } from '..'
+import { replaceWordBook, wordBookDB } from './word-book'
 
 export type ExportProgress = {
   totalRows?: number
@@ -23,7 +24,8 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   })
   const [wordCount, chapterCount] = await Promise.all([db.wordRecords.count(), db.chapterRecords.count()])
 
-  const json = await blob.text()
+  // The word book travels as an extra field, which older versions ignore.
+  const json = JSON.stringify({ ...JSON.parse(await blob.text()), wordBook: await wordBookDB.words.toArray() })
   const compressed = pako.gzip(json)
   const compressedBlob = new Blob([compressed])
   const currentDate = getCurrentDate()
@@ -58,6 +60,10 @@ export async function importDatabase(onStart: () => void, callback: (importProgr
         return callback({ totalRows, completedRows, done })
       },
     })
+
+    // A backup from before the word book has none. Keep the current words then.
+    const { wordBook } = JSON.parse(json)
+    if (Array.isArray(wordBook)) await replaceWordBook(wordBook)
 
     const [wordCount, chapterCount] = await Promise.all([db.wordRecords.count(), db.chapterRecords.count()])
     recordDataAction({ type: 'import', size: file.size, wordCount, chapterCount })

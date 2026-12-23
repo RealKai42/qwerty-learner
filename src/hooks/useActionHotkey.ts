@@ -6,7 +6,7 @@ import { useEffect, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 
 /** Run the callback when the user presses the hotkey of the action. */
-export function useActionHotkey(action: HotkeyAction, callback: () => void) {
+export function useActionHotkey(action: HotkeyAction, callback: (event: KeyboardEvent) => void) {
   const hotkey = useAtomValue(hotkeyConfigAtom)[action]
   useHotkeys(hotkey, callback, { enabled: hotkey !== '', enableOnFormTags: true, preventDefault: true, ignoreEventWhen: isDialogOpen }, [
     callback,

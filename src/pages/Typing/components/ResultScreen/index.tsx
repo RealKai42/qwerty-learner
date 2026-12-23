@@ -16,6 +16,7 @@ import {
   reviewModeInfoAtom,
   wordDictationConfigAtom,
 } from '@/store'
+import { WORD_BOOK_ID } from '@/store/wordBookAtom'
 import type { InfoPanelType } from '@/typings'
 import { getChapterName, recordOpenInfoPanelAction } from '@/utils'
 import { isDialogOpen } from '@/utils/hotkeys'
@@ -41,6 +42,7 @@ const ResultScreen = () => {
 
   const setWordDictationConfig = useSetAtom(wordDictationConfigAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
+  const isWordBook = currentDictInfo.id === WORD_BOOK_ID
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const setInfoPanelState = useSetAtom(infoPanelStateAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
@@ -159,8 +161,10 @@ const ResultScreen = () => {
     if (!isLastChapter) {
       setCurrentChapter((old) => old + 1)
       dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
+    } else if (isWordBook) {
+      navigate('/word-book')
     }
-  }, [dispatch, isLastChapter, isReviewMode, setCurrentChapter, setWordDictationConfig])
+  }, [dispatch, isLastChapter, isReviewMode, isWordBook, navigate, setCurrentChapter, setWordDictationConfig])
 
   const exitButtonHandler = useCallback(() => {
     if (isReviewMode) {
@@ -326,6 +330,13 @@ const ResultScreen = () => {
                     </button>
                   </Tooltip>
                 </>
+              )}
+              {isLastChapter && isWordBook && (
+                <Tooltip content="快捷键：enter">
+                  <button className="my-btn-primary h-12 text-base font-bold" type="button" onClick={nextButtonHandler}>
+                    返回生词本
+                  </button>
+                </Tooltip>
               )}
               {!isLastChapter && !isReviewMode && (
                 <Tooltip content="快捷键：enter">

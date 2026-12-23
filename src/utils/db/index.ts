@@ -3,6 +3,7 @@ import { ChapterRecord, ReviewRecord, WordRecord } from './record'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
+import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useAtomValue } from 'jotai'
@@ -82,6 +83,8 @@ export function useSaveWordRecord() {
   const currentChapter = useAtomValue(currentChapterAtom)
   const dictID = useAtomValue(currentDictIdAtom)
 
+  const wordBookPractice = useAtomValue(wordBookPracticeAtom)
+
   const { dispatch } = useContext(TypingContext) ?? {}
 
   const saveWordRecord = useCallback(
@@ -102,7 +105,17 @@ export function useSaveWordRecord() {
         timing.push(diff)
       }
 
-      const wordRecord = new WordRecord(word, dictID, isRevision ? -1 : currentChapter, timing, wrongCount, letterMistake)
+      // Word book practice counts for the dictionary of the word, so mistakes
+      // show up in its error book and review. Like a review, it has no chapter.
+      const sourceDict = dictID === WORD_BOOK_ID ? wordBookPractice.words.find((item) => item.name === word)?.dict : undefined
+      const wordRecord = new WordRecord(
+        word,
+        sourceDict ?? dictID,
+        isRevision || sourceDict ? -1 : currentChapter,
+        timing,
+        wrongCount,
+        letterMistake,
+      )
 
       let dbID = -1
       try {
@@ -115,7 +128,7 @@ export function useSaveWordRecord() {
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
       }
     },
-    [currentChapter, dictID, dispatch, isRevision],
+    [currentChapter, dictID, dispatch, isRevision, wordBookPractice.words],
   )
 
   return saveWordRecord

@@ -1,5 +1,5 @@
 import { getUTCUnixTimestamp } from '../index'
-import type { Word } from '@/typings'
+import type { LanguageCategoryType, LanguageType, Word } from '@/typings'
 
 export interface IWordRecord {
   word: string
@@ -183,4 +183,16 @@ export class RevisionWordRecord implements IRevisionWordRecord {
     this.dict = dict
     this.errorCount = errorCount
   }
+}
+
+/** A word the user saved. It holds the whole word, because a dictionary can change or be removed later. */
+export interface IWordBookEntry extends Word {
+  // '' instead of a missing notation, because it is part of the key
+  notation: string
+  language: LanguageType
+  languageCategory: LanguageCategoryType
+  // the dictionary the word was saved from
+  dict: string
+  // 单位为 ms
+  addedAt: number
 }

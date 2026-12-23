@@ -4,6 +4,7 @@ import { CTRL } from '@/utils'
 export const hotkeyActions = [
   { id: 'peek', name: '按住显示单词和释义', defaultHotkey: 'tab' },
   { id: 'pronounce', name: '播放发音', defaultHotkey: 'ctrl+j' },
+  { id: 'toggleWordBook', name: '加入或移出生词本', defaultHotkey: 'ctrl+b' },
   { id: 'toggleDictation', name: '开关默写模式', defaultHotkey: 'ctrl+v' },
   { id: 'toggleTranslation', name: '开关释义显示', defaultHotkey: 'ctrl+shift+v' },
   { id: 'prevWord', name: '上一个单词', defaultHotkey: 'ctrl+shift+arrowleft' },
