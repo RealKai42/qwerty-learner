@@ -166,3 +166,62 @@ test('the word book and a review do not lose the place from before them', async 
   await page.getByRole('button', { name: '继续练习 第 7 章' }).click()
   await expect.poll(() => readWord(page)).toBe(word)
 })
+
+test('switching between the error book, a review, the word book, and dictionaries keeps every place', async ({ page }) => {
+  const startPractice = async (list: string) => {
+    await page.getByRole('button', { name: `查看${list}` }).click()
+    await page.getByRole('button', { name: '开始练习' }).click()
+    await expect(page.getByRole('link', { name: list })).toBeVisible()
+    await expect(page.getByText(/按任意键/)).toBeVisible()
+  }
+  await setStorage(page, { currentChapter: 6 })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.press('Control+b')
+  await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
+  // Two mistaken words, so that the practice of the error book has a place of its own.
+  for (let i = 0; i < 2; i += 1) {
+    await page.keyboard.type('0')
+    await page.waitForTimeout(400)
+    const word = await readWord(page)
+    await page.keyboard.type(word, { delay: 60 })
+    await expect.poll(() => readWord(page)).not.toBe(word)
+  }
+  const cet4Word = await readWord(page)
+
+  await startPractice('错题本')
+  const secondMistake = await typeWords(page, 1)
+  await reload(page)
+  await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe(secondMistake)
+
+  await startPractice('生词本')
+  await openDictionary(page, 'CET-4')
+  await page.getByRole('radio', { name: '错题复习' }).click()
+  await page.getByRole('button', { name: '开始复习' }).click()
+  await expect(page.getByRole('link', { name: /错题复习/ })).toBeVisible()
+  await startPractice('错题本')
+  await expect.poll(() => readWord(page)).not.toBe(secondMistake)
+
+  await openDictionary(page, 'CET-6')
+  await chapterButton(page, 4).click()
+  await expect(page.getByRole('button', { name: '第 4 章' })).toBeVisible()
+  const cet6Word = await typeWords(page, 1)
+  await startPractice('错题本')
+  await reload(page)
+  await startPractice('生词本')
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('button', { name: '回到 CET-6 第 4 章' }).click()
+  await expect.poll(() => readWord(page)).toBe(cet6Word)
+
+  await openDictionary(page, 'CET-4')
+  await page.getByRole('button', { name: '继续练习 第 7 章' }).click()
+  await expect.poll(() => readWord(page)).toBe(cet4Word)
+  await reload(page)
+  await expect.poll(() => readWord(page)).toBe(cet4Word)
+  await openDictionary(page, 'CET-6')
+  await page.getByRole('button', { name: '继续练习 第 4 章' }).click()
+  await expect.poll(() => readWord(page)).toBe(cet6Word)
+})
