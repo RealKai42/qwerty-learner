@@ -48,7 +48,7 @@
   {
       "name": "she is",
       "trans": [
-          "无"
+          "她是（缩略形式为 she's）"
       ]
   },
   {
@@ -224,7 +224,7 @@
   {
       "name": "do not",
       "trans": [
-          "无"
+          "不（用于构成否定句，缩略形式为 don't）"
       ]
   },
   {
@@ -402,12 +402,13 @@
       "ukphone": "[ðeɪ]"
   },
   {
-      "name": "they're"
+      "name": "they're",
+      "trans": ["他们是；她们是；它们是（等于 they are）"]
   },
   {
       "name": "they are",
       "trans": [
-          "无"
+          "他们是；她们是；它们是（缩略形式为 they're）"
       ]
   },
   {
@@ -647,7 +648,7 @@
   {
       "name": "are not",
       "trans": [
-          "无"
+          "不是（缩略形式为 aren't）"
       ]
   },
   {
