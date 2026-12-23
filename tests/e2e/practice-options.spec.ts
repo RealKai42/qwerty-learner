@@ -196,3 +196,25 @@ test.describe('keys on the results', () => {
     await expect(results(page)).toBeAttached()
   })
 })
+
+test.describe('letters that an English keyboard cannot type', () => {
+  for (const [name, typed] of [
+    ['a plain letter', 'cafe'],
+    ['the accented letter', 'café'],
+  ]) {
+    test(`café accepts ${name}`, async ({ page }) => {
+      await setStorage(page, { currentDict: 'waiyan8', currentChapter: 12 })
+      await page.route('**/dicts/WaiYanSheGaoZhong_2_T.json', async (route) => {
+        const words = JSON.parse(readFileSync('public/dicts/WaiYanSheGaoZhong_2_T.json', 'utf-8')) as { name: string }[]
+        const cafe = words.filter((word) => word.name === 'café')
+        await route.fulfill({ json: [...words.slice(0, 240), ...cafe, ...words.slice(240)] })
+      })
+      await start(page, 'café')
+      await type(page, typed.slice(0, 3))
+      // Playwright has no key for é, so its keydown is sent by hand.
+      await page.evaluate((key) => window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true })), typed[3])
+      await expect.poll(() => readWord(page)).not.toBe('café')
+      await expect(wrongLetters(page)).toHaveCount(0)
+    })
+  }
+})
