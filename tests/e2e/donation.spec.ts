@@ -64,16 +64,28 @@ test('says goodbye without a donation and stays out of the way', async ({ page }
   await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
   const heading = page.getByRole('heading', { name: '为小镇添一盏灯' })
   await expect(heading).toBeVisible()
-  await expect(page.getByText('坚持开源、无广告、无商业化')).toBeVisible()
-  const use = page.getByRole('button', { name: '捐款用在哪里' })
-  await use.click()
-  await expect(use).toHaveAttribute('aria-expanded', 'true')
-  await expect(page.getByText('捐款会用来支付网站的运营成本')).toBeVisible()
+  await expect(page.getByText(/开源、非盈利/)).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(heading).toBeHidden()
   const goodbye = page.getByText('没关系，小镇的灯会给你留着。')
   await expect(goodbye).toBeVisible()
   await expect(goodbye).toBeHidden()
+})
+
+test('gives another reason every time', async ({ page }) => {
+  await page.goto('/')
+  const reason = page.getByRole('dialog').getByText(/开源、非盈利/)
+  let last = ''
+  for (let i = 0; i < 6; i += 1) {
+    await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+    const text = await reason.innerText()
+    expect(text).not.toBe(last)
+    // Someone without practice has nothing on the receipt.
+    expect(text).not.toContain('小票')
+    last = text
+    await page.keyboard.press('Escape')
+    await expect(reason).toBeHidden()
+  }
 })
 
 /** Finishes a chapter with two mistakes from the error book, after five chapters and some more words. */
@@ -125,6 +137,14 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
   await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
 
+test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
+  // The receipt is the first of the reasons.
+  await page.addInitScript(() => (Math.random = () => 0))
+  await finishErrorBook(page, 500)
+  await expect(page.getByText('你的小票是 0 元，因为 Qwerty 开源、非盈利。')).toBeVisible()
+  await expect(page.getByText(/^练了 5\d\d 个词$/)).toBeVisible()
+})
+
 for (const { days, isInvited } of [
   { days: 29, isInvited: false },
   { days: 30, isInvited: true },
@@ -141,6 +161,7 @@ for (const { days, isInvited } of [
     const heading = page.getByRole('heading', { name: '个词，亮起一座小镇' })
     if (isInvited) {
       await expect(heading).toBeVisible()
+      await expect(page.getByText('从你上次支持到现在，Qwerty 又免费开了 30 天。')).toBeVisible()
     } else {
       // Longer than the results stay alone.
       await page.waitForTimeout(4000)

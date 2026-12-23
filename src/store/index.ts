@@ -1,7 +1,7 @@
 import atomForConfig from './atomForConfig'
 import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
-import { isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
+import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
 import { DISMISS_START_CARD_DATE_KEY, defaultFontSizeConfig } from '@/constants'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { correctSoundResources, keySoundResources, wrongSoundResources } from '@/resources/soundResource'
@@ -17,7 +17,7 @@ import type {
   WordDictationType,
 } from '@/typings'
 import type { ReviewRecord } from '@/utils/db/record'
-import { defaultHotkeyConfig } from '@/utils/hotkeys'
+import { defaultsBeside } from '@/utils/hotkeys'
 import { atom } from 'jotai'
 import { atomWithStorage } from 'jotai/utils'
 
@@ -95,7 +95,7 @@ export const wordCompletionPauseConfigAtom = atomForConfig('wordCompletionPauseC
   isOpenPronunciation: true,
 })
 
-export const hotkeyConfigAtom = atomForConfig('hotkeyConfig', defaultHotkeyConfig)
+export const hotkeyConfigAtom = atomForConfig('hotkeyConfig', defaultsBeside(readStoredValue('hotkeyConfig', {})))
 
 export const isTextSelectableAtom = atomWithStorage('isTextSelectable', false)
 
@@ -130,6 +130,25 @@ export const wordDictationConfigAtom = atomForConfig('wordDictationConfig', {
   type: 'hideAll' as WordDictationType,
   openBy: 'auto' as WordDictationOpenBy,
 })
+
+/** A review has a switch of its own: typing a word that is in view does not show that the user remembers it. */
+export const dailyReviewConfigAtom = atomForConfig('dailyReviewConfig', {
+  isDictation: true,
+})
+
+/** The dictation as it applies to the current practice. */
+export const activeDictationConfigAtom = atom(
+  (get) => {
+    const config = get(wordDictationConfigAtom)
+    return get(currentDictIdAtom) === DAILY_REVIEW_ID ? { ...config, isOpen: get(dailyReviewConfigAtom).isDictation } : config
+  },
+  (get, set, isOpen: boolean) => {
+    if (get(currentDictIdAtom) === DAILY_REVIEW_ID) set(dailyReviewConfigAtom, (old) => ({ ...old, isDictation: isOpen }))
+    else set(wordDictationConfigAtom, (old) => (isOpen ? { ...old, isOpen, openBy: 'user' } : { ...old, isOpen }))
+  },
+)
+
+export const hasSeenReviewIntroAtom = atomWithStorage('hasSeenReviewIntro', readStoredValue('hasSeenReviewIntro', false))
 
 export const dismissStartCardDateAtom = atomWithStorage<Date | null>(DISMISS_START_CARD_DATE_KEY, null)
 

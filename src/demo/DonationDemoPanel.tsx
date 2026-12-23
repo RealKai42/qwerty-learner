@@ -1,5 +1,5 @@
 import type { DemoRun } from './donationDemo'
-import { demoDecisionAtom, demoEventsAtom, demoRunAtom, demoStatsAtom } from './donationDemo'
+import { demoDecisionAtom, demoEventsAtom, demoReasonAtom, demoRunAtom, demoStatsAtom } from './donationDemo'
 import type { ChapterResult, DonationHistory, PracticeStats } from '@/components/Donation/rules'
 import { EMPTY_HISTORY } from '@/components/Donation/rules'
 import { donationHistoryAtom } from '@/components/Donation/store'
@@ -34,7 +34,15 @@ const USERS: Record<string, () => DonationHistory> = {
   '70天前捐过': () => ({ ...EMPTY_HISTORY, supports: [{ at: Date.now() - 70 * DAY, amount: 12 }], lastShownAt: Date.now() - 70 * DAY }),
 }
 
+const REASONS = [
+  { reason: undefined, name: '随机' },
+  { reason: 'receipt', name: '0 元小票' },
+  { reason: 'server', name: '服务器' },
+  { reason: 'light', name: '一盏灯' },
+] as const
+
 export default function DonationDemoPanel() {
+  const [demoReason, setDemoReason] = useAtom(demoReasonAtom)
   // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
   const [isOpen, setIsOpen] = useState(false)
@@ -170,6 +178,13 @@ export default function DonationDemoPanel() {
               setDecision('')
             }}
           >
+            {name}
+          </Chip>
+        ))}
+      </Group>
+      <Group name="邀请的说法">
+        {REASONS.map(({ reason, name }) => (
+          <Chip key={name} isOn={reason === demoReason} onClick={() => setDemoReason(reason)}>
             {name}
           </Chip>
         ))}

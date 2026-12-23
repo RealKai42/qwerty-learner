@@ -1,6 +1,6 @@
 import { TypingContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
-import { currentDictInfoAtom, hotkeyConfigAtom, wordDictationConfigAtom } from '@/store'
+import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom } from '@/store'
 import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useMemo } from 'react'
@@ -13,7 +13,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
 
-  const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const wordDictationConfig = useAtomValue(activeDictationConfigAtom)
   const newIndex = useMemo(() => state.chapterData.index + (type === 'prev' ? -1 : 1), [state.chapterData.index, type])
   const word = state.chapterData.words[newIndex]
   const hotkey = useAtomValue(hotkeyConfigAtom)[type === 'prev' ? 'prevWord' : 'nextWord']

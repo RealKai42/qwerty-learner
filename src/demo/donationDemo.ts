@@ -1,3 +1,4 @@
+import type { Reason } from '@/components/Donation/reasons'
 import type { ChapterResult, PracticeStats } from '@/components/Donation/rules'
 import { atom } from 'jotai'
 
@@ -10,6 +11,8 @@ export type DemoRun = {
   forcedType?: string
 }
 
+/** Shows this reason instead of a random one. */
+export const demoReasonAtom = atom<Reason | undefined>(undefined)
 export const demoRunAtom = atom<DemoRun | null>(null)
 export const demoDecisionAtom = atom('')
 export const demoEventsAtom = atom<string[]>([])

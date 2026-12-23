@@ -3,7 +3,30 @@
   font-family: Qserif, Qtitle, serif;
 }
 
+/* 小票下边的锯齿 */
+.paper {
+  --tooth: 10px;
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--tooth) / 2 + 1px) no-repeat,
+    conic-gradient(from -45deg at bottom, #000 90deg, #0000 0) bottom / var(--tooth) calc(var(--tooth) / 2) repeat-x;
+}
+
+.running {
+  box-shadow: 0 0 0 4px rgb(46 166 111 / 0.2);
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .receipt {
+    animation: print 0.9s 0.25s cubic-bezier(0.3, 0.7, 0.3, 1) backwards;
+  }
+  .running {
+    animation: running 2.4s ease-out infinite;
+  }
+  .reason :global(.ring) {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ring 2.4s ease-out infinite;
+  }
+
   .play :global(.lamp) {
     animation: lamp 0.5s backwards;
     animation-delay: calc(0.5s + var(--i) * 26ms);
@@ -38,6 +61,30 @@
   }
 }
 
+@keyframes print {
+  from {
+    transform: translateY(-101%);
+  }
+}
+@keyframes running {
+  from {
+    box-shadow: 0 0 0 0 rgb(46 166 111 / 0.45);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 8px rgb(46 166 111 / 0);
+  }
+}
+@keyframes ring {
+  from {
+    opacity: 0.8;
+  }
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
 @keyframes lamp {
   from {
     opacity: 0;

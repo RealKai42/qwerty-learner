@@ -76,7 +76,7 @@ const PronunciationSwitcher = () => {
           <span className="hidden md:inline">
             {pronunciationConfig.isOpen ? t(`accent.${pronunciationConfig.type}`) : t('pronunciation.closed')}
           </span>
-          <IconChevronDown className="h-3.5 w-3.5 text-gray-400" />
+          <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
         </>
       }
     >

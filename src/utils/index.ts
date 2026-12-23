@@ -66,20 +66,6 @@ export function withoutAccent(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 }
 
-export const IsDesktop = () => {
-  const userAgentInfo = navigator.userAgent
-  const Agents = ['Android', 'iPhone', 'SymbianOS', 'Windows Phone', 'iPad', 'iPod']
-
-  let flag = true
-  for (let v = 0; v < Agents.length; v++) {
-    if (userAgentInfo.indexOf(Agents[v]) > 0) {
-      flag = false
-      break
-    }
-  }
-  return flag
-}
-
 export const IS_MAC_OS = navigator.userAgent.indexOf('Macintosh') !== -1
 
 export const CTRL = IS_MAC_OS ? 'Control' : 'Ctrl'
@@ -128,11 +114,6 @@ export function splitChapters(chapters: DictionaryChapter[]): DictionarySection[
 
 export function getChapterName(dictionary: Pick<Dictionary, 'sections'>, index: number): string {
   return dictionary.sections?.[index]?.name ?? i18n.t('chapter.name', { number: index + 1 })
-}
-
-export function findCommonValues<T>(xs: T[], ys: T[]): T[] {
-  const set = new Set(ys)
-  return xs.filter((x) => set.has(x))
 }
 
 export function toFixedNumber(number: number, fractionDigits: number) {

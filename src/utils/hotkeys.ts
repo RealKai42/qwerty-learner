@@ -6,6 +6,7 @@ export const hotkeyActions = [
   { id: 'peek', defaultHotkey: 'tab' },
   { id: 'pronounce', defaultHotkey: 'ctrl+j' },
   { id: 'toggleWordBook', defaultHotkey: 'ctrl+b' },
+  { id: 'toggleKnown', defaultHotkey: 'ctrl+k' },
   { id: 'toggleDictation', defaultHotkey: 'ctrl+v' },
   { id: 'toggleTranslation', defaultHotkey: 'ctrl+shift+v' },
   { id: 'prevWord', defaultHotkey: 'ctrl+shift+arrowleft' },
@@ -17,6 +18,14 @@ export type HotkeyAction = (typeof hotkeyActions)[number]['id']
 export type HotkeyConfig = Record<HotkeyAction, string>
 
 export const defaultHotkeyConfig = Object.fromEntries(hotkeyActions.map(({ id, defaultHotkey }) => [id, defaultHotkey])) as HotkeyConfig
+
+/** The defaults for the actions that a saved config does not have yet. A key that the user gave to another action stays there. */
+export function defaultsBeside(saved: Partial<HotkeyConfig>): HotkeyConfig {
+  const used = Object.values(saved)
+  return Object.fromEntries(
+    Object.entries(defaultHotkeyConfig).map(([id, hotkey]) => [id, !(id in saved) && used.includes(hotkey) ? '' : hotkey]),
+  ) as HotkeyConfig
+}
 
 const MODIFIER_KEYS = ['Control', 'Shift', 'Alt', 'Meta', 'AltGraph', 'OS']
 const keyNames: Record<string, string> = {

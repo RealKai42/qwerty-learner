@@ -20,11 +20,47 @@
     "reload": "刷新"
   },
   "donate": {
-    "principle": "Qwerty 坚持开源、无广告、无商业化，已经 {{days, number}} 天。",
-    "cost": "目前项目的运营成本仍由开发者个人承担，Qwerty 的长期运营需要你的一份力量。",
-    "askAgain": "上次谢谢你，你点的那盏灯还亮着。\n如果还愿意，可以再为小镇添一盏。",
-    "use": "捐款用在哪里",
-    "useDetail": "随着越来越多的同学加入，服务器和维护成本也在不断增长。捐款会用来支付网站的运营成本，改进网站的功能和设计。哪怕是一杯咖啡的金额，都能帮助 Qwerty 继续陪伴更多学习者成长。",
+    "reasons": {
+      "receipt": {
+        "title": "你的小票是 0 元，因为 Qwerty 开源、非盈利。",
+        "detail": "服务器的钱由我自己付，维护也是免费在做。你的这一份，能让下一个来练单词的人，也收到 0 元的小票。",
+        "thanks": "下一个来练单词的人，小票也还是 0 元。\n这里面，有你的一份。",
+        "about": "开源 · 非盈利",
+        "words": "练了 {{words, number}} 个词",
+        "free": "0 元",
+        "membership": "会员费",
+        "ads": "看广告",
+        "noAds": "0 条",
+        "server": "服务器",
+        "developer": "开发者付",
+        "total": "你要付"
+      },
+      "server": {
+        "title": "开源、非盈利，但服务器每天都要花钱。",
+        "detail": "这笔钱现在由我自己付，维护也是免费在做。你的支持会先用在服务器上，让它一直开下去。",
+        "thanks": "你的这一份，会先用来付服务器的费用。\n这张图是为你画的，下次可能又不一样。",
+        "running": "Qwerty 正在运行，第 {{days, number}} 天",
+        "server": "服务器",
+        "developer": "开发者自己付",
+        "upkeep": "日常维护",
+        "spareTime": "业余时间，不收钱",
+        "income": "广告和会员收入",
+        "none": "0 元"
+      },
+      "light": {
+        "title": "Qwerty 开源、非盈利，灯靠大家一起点。",
+        "detail": "维护是我免费在做，服务器的钱也是我自己付。多一个人支持，它就能多亮一阵。",
+        "thanks": "留给你的那一盏，已经亮起来了。\n这张图是为你画的，下次可能又不一样。",
+        "label": "有一盏，留给你"
+      },
+      "again": {
+        "title": "从你上次支持到现在，Qwerty 又免费开了 {{days, number}} 天。",
+        "titleToday": "谢谢你的支持，你点的那盏灯还亮着。",
+        "detail": "谢谢你。它还是开源、非盈利，服务器也还是我自己在付。如果还愿意，可以再为小镇添一盏灯。",
+        "detailToday": "Qwerty 还是开源、非盈利，服务器也还是我自己在付。",
+        "thanks": "有你一直在，真好。\n这张图是为你画的，下次可能又不一样。"
+      }
+    },
     "manual": {
       "title": "为小镇添一盏灯",
       "detail": "开始练习后，小镇会慢慢长大。"
@@ -79,7 +115,6 @@
     "confirm": "我已支持",
     "mute": "{{days}} 天内不再提醒",
     "thanks": "灯亮了，谢谢你",
-    "thanksDetail": "你的支持会用在服务器和后续维护上。\n这张图是为你画的，下次可能又不一样。",
     "saveCard": "保存图片",
     "done": "完成",
     "openCard": "查看我的纪念图片",
@@ -194,11 +229,8 @@
   },
   "gallery": {
     "continue": "继续练习 {{name}}",
-    "empty": "当前分类下没有可用的词典",
-    "practiced": "练习 {{times}} 次",
-    "notPracticed": "未练习",
-    "inProgress": "练到第 {{word}} 词",
-    "loading": "加载中...",
+    "practiced": "{{times}} 次",
+    "inProgress": "第 {{word}} 词",
     "mistypedLetters": "易错字母",
     "loadFailed": "好像遇到错误啦！尝试刷新下",
     "noMistakes": "暂无数据, 快去练习吧！",
@@ -214,15 +246,13 @@
     "reviewMistakeCount": "这本词典有 {{total}} 个错词",
     "startReview": "开始复习",
     "startNewReview": "开始新的复习",
-    "reviewDescription": "按历史练习数据、错误次数和练习时间生成复习列表。生成方式还在实验阶段，会逐步完善。",
+    "reviewDescription": "每次复习 {{total}} 个词。错得多、最近打错的先来，已经打对的排到后面。",
     "continueReview": "继续当前进度",
     "disclaimer": "本项目的词典数据来自多个开源项目以及社区贡献者的无偿提供。我们深感感激并尊重每一位贡献者的知识产权。 这些数据仅供个人学习和研究使用，严禁用于任何商业目的。如果你是数据的版权所有者，并且认为我们的使用方式侵犯了你的权利，请通过网站底部的电子邮件与我们联系。一旦收到有效的版权投诉，我们将在最短的时间内删除相关内容或寻求必要的许可。 同时，我们也鼓励所有使用这些数据的人尊重版权所有者的权利，并且在使用这些数据时遵守所有相关的法律和规定。 请注意，虽然我们尽力确保所有数据的合法性和准确性，但我们不能对任何数据的准确性、完整性、合法性或可靠性做出任何保证。使用这些数据的风险完全由用户自己承担。",
     "title": "词库",
-    "category": "分类",
     "content": "内容",
     "current": "正在练习",
     "progress": "已练习 {{done}} / {{total}} 章",
-    "detail": "{{description}} · {{words}} 词，{{chapters}} 章",
     "search": {
       "label": "搜索词典",
       "placeholder": "搜索词典，例如 雅思、红宝书、人教版三年级",
@@ -234,7 +264,27 @@
       "tryKnownName": "可以试试只搜其中的一部分：",
       "tryExample": "可以试试考试、教材或出版社的名称：",
       "examples": "雅思|四级|红宝书|人教版"
-    }
+    },
+    "start": "开始练习",
+    "startAgain": "再练一遍",
+    "finished": "练完了",
+    "words": "{{words}} 词，{{chapters}} 章",
+    "firstWords": "开头几个词：",
+    "next": {
+      "volume": "下一册 {{name}}",
+      "day": "下一天 {{name}}",
+      "level": "下一级 {{name}}"
+    },
+    "recent": {
+      "label": "最近练习",
+      "continue": "继续",
+      "continueName": "继续 {{name}}"
+    },
+    "tabs": "在学什么",
+    "shelves": "分类",
+    "disclaimerTitle": "词典来源与版权说明",
+    "wordSeparator": "、",
+    "nameWithNote": "{{name}}（{{note}}）"
   },
   "language": {
     "en": "英语",
@@ -299,6 +349,7 @@
     "repeat": "重复本章",
     "next": "下一章",
     "others": "练习其他章节",
+    "reviewMore": "再复习 {{total}} 词",
     "label": "练习结果",
     "otherDictionary": "选择其他词典",
     "space": "空格",
@@ -338,7 +389,7 @@
       "showHintDescriptionWithHotkey": "鼠标移到单词上，或按住 {{key}}"
     },
     "data": {
-      "exportDescription": "练习记录和生词本只保存在这台设备的浏览器里，建议定期备份。换设备或浏览器时，可以导入备份。请不要修改导出的文件。",
+      "exportDescription": "练习记录、生词本和熟词只保存在这台设备的浏览器里，建议定期备份。换设备或浏览器时，可以导入备份。请不要修改导出的文件。",
       "importDescription": "导入会<strong>完全覆盖</strong>当前的数据，无法撤销。",
       "exportButton": "导出数据",
       "importButton": "导入数据",
@@ -349,6 +400,8 @@
       "confirmRecords": "单词练习记录：现在 {{current}} 条，备份里 {{backup}} 条。",
       "confirmWordBook": "生词本：现在 {{current}} 词，备份里 {{backup}} 词。",
       "confirmNoWordBook": "备份里没有生词本，现在的生词会保留。",
+      "confirmKnownWords": "熟词：现在 {{current}} 词，备份里 {{backup}} 词。",
+      "confirmNoKnownWords": "备份里没有熟词，现在的熟词会保留。",
       "confirmImport": "导入并覆盖",
       "cancel": "取消",
       "imported": "导入完成",
@@ -481,12 +534,25 @@
     "toggle": "默写模式",
     "mode": "隐藏方式"
   },
+  "keyboard": {
+    "title": "练习需要键盘",
+    "detail": "接上外接键盘，按任意键就能开始。没有键盘的话，请在电脑上打开。",
+    "computerTitle": "练习需要键盘，请在电脑上打开",
+    "computerDetail": "把链接发给自己，再到电脑上点开。",
+    "rotate": "已经接上外接键盘？把屏幕横过来就能练习。",
+    "wideTitle": "窗口太窄了",
+    "wideDetail": "把窗口拉宽，就能开始练习。",
+    "browse": "先翻看单词",
+    "copyLink": "复制链接，到电脑上打开",
+    "copyShort": "复制链接",
+    "copied": "已复制",
+    "copyFailed": "请长按网址复制"
+  },
   "practice": {
     "readTranslation": "朗读释义",
     "showWord": "按住 {{key}} 显示完整单词",
     "start": "按任意键开始",
     "continue": "按任意键继续",
-    "desktopOnly": " Qwerty Learner 目的为提高键盘工作者的英语输入效率，目前暂未适配移动端，希望您使用桌面端浏览器访问。如您使用的是 Ipad 等平板电脑设备，可以使用外接键盘使用本软件。",
     "skip": "跳过该词",
     "showWordOnHover": "鼠标移到单词上显示完整单词",
     "correctMistake": "有字母输错了，按退格键修改",
@@ -512,7 +578,8 @@
       "toggleTranslation": "开关释义显示",
       "prevWord": "上一个单词",
       "nextWord": "下一个单词",
-      "toggleWordBook": "加入或移出生词本"
+      "toggleWordBook": "加入或移出生词本",
+      "toggleKnown": "标为熟悉或取消"
     },
     "error": {
       "fixed": "这个按键有固定用途，请换一个",
@@ -566,6 +633,44 @@
       "xlsx": "Excel（.xlsx）",
       "csv": "CSV（.csv）"
     }
+  },
+  "knownWords": {
+    "title": "熟词",
+    "add": "标为熟悉",
+    "addHint": "标为熟悉，以后跳过",
+    "remove": "取消熟悉",
+    "added": "已标为熟悉「{{word}}」，以后的章节会跳过",
+    "removed": "已取消熟悉「{{word}}」",
+    "skipped": "本章 {{total}} 词，跳过 {{skipped}} 个熟词",
+    "allKnown": "这一章的 {{total}} 个词你都熟悉了",
+    "allKnownDetail": "可以直接去下一章，也可以再练一遍。",
+    "practiceAnyway": "仍然练习本章",
+    "count_one": "{{count}} 词，所有词典的章节都会跳过",
+    "count_other": "{{count}} 词，所有词典的章节都会跳过",
+    "empty": "还没有熟词",
+    "emptyDetail": "练习时点击单词旁的对勾图标，以后所有词典都会跳过这个词。",
+    "emptyDetailWithHotkey": "练习时点击单词旁的对勾图标，或按 {{key}}，以后所有词典都会跳过这个词。",
+    "unavailable": "无法读取熟词"
+  },
+  "dailyReview": {
+    "start": "今日复习 {{total}} 词",
+    "back": "返回章节",
+    "tooltip": "练过的词，今天该复习 {{total}} 个",
+    "note": "看释义默写。想不起来就按住 {{key}} 看答案，这个词明天会再来",
+    "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案，这个词明天会再来",
+    "introTitle": "现在每天可以复习学过的词",
+    "introDetail": "练过的词会隔 {{days}} 天再来，打错或看过答案就从头开始。每次最多 20 个，看着释义默写。以前的练习记录也算在内。",
+    "introKnown": "已经很熟的词，点单词旁的对勾，以后就不再出现。",
+    "introClose": "知道了",
+    "separator": "、",
+    "comma": "，",
+    "failed": "{{total}} 个明天再来",
+    "later": "{{total}} 个 {{days}} 天后再见",
+    "laterRange": "{{total}} 个 {{min}}–{{max}} 天后再见",
+    "learned": "{{total}} 个已经记牢",
+    "left": "{{total}} 个还没复习",
+    "today": "今天练了 {{total}} 词 · 连续 {{days}} 天",
+    "continue": "继续 {{name}}"
   },
   "phonetic": {
     "us": "美",

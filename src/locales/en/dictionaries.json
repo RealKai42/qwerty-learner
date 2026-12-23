@@ -156,6 +156,10 @@
       "name": "College-to-bachelor degree",
       "description": "English for the college-to-bachelor degree exam"
     },
+    "adult-bachelor-english": {
+      "name": "Adult bachelor English",
+      "description": "Syllabus vocabulary for the adult bachelor degree English test"
+    },
     "Oxford5000": {
       "name": "Oxford 5000",
       "description": "Oxford 5000"
@@ -632,6 +636,54 @@
       "name": "New Concept (new ed.) 4",
       "description": "New Concept English (new edition), Book 4"
     },
+    "nce-junior-starter-a": {
+      "name": "New Concept Junior Starter A",
+      "description": "New Concept English for Juniors, Starter A"
+    },
+    "nce-junior-starter-b": {
+      "name": "New Concept Junior Starter B",
+      "description": "New Concept English for Juniors, Starter B"
+    },
+    "nce-junior-1a": {
+      "name": "New Concept Junior 1A",
+      "description": "New Concept English for Juniors, Book 1A"
+    },
+    "nce-junior-1b": {
+      "name": "New Concept Junior 1B",
+      "description": "New Concept English for Juniors, Book 1B"
+    },
+    "nce-junior-2a": {
+      "name": "New Concept Junior 2A",
+      "description": "New Concept English for Juniors, Book 2A"
+    },
+    "nce-junior-2b": {
+      "name": "New Concept Junior 2B",
+      "description": "New Concept English for Juniors, Book 2B"
+    },
+    "nce-junior-3a": {
+      "name": "New Concept Junior 3A",
+      "description": "New Concept English for Juniors, Book 3A"
+    },
+    "nce-junior-3b": {
+      "name": "New Concept Junior 3B",
+      "description": "New Concept English for Juniors, Book 3B"
+    },
+    "nce-junior-4a": {
+      "name": "New Concept Junior 4A",
+      "description": "New Concept English for Juniors, Book 4A"
+    },
+    "nce-junior-4b": {
+      "name": "New Concept Junior 4B",
+      "description": "New Concept English for Juniors, Book 4B"
+    },
+    "nce-junior-5a": {
+      "name": "New Concept Junior 5A",
+      "description": "New Concept English for Juniors, Book 5A"
+    },
+    "nce-junior-5b": {
+      "name": "New Concept Junior 5B",
+      "description": "New Concept English for Juniors, Book 5B"
+    },
     "SHjuniormiddleOxford": {
       "name": "Shanghai Oxford (junior)",
       "description": "Oxford textbook words for Shanghai junior high schools"
@@ -796,6 +848,34 @@
       "name": "Senior High Elective 11",
       "description": "PEP Senior High Elective 11"
     },
+    "pep-2019-bixiu1": {
+      "name": "High Compulsory 1 (new)",
+      "description": "PEP Senior High Compulsory 1, 2019 edition"
+    },
+    "pep-2019-bixiu2": {
+      "name": "High Compulsory 2 (new)",
+      "description": "PEP Senior High Compulsory 2, 2019 edition"
+    },
+    "pep-2019-bixiu3": {
+      "name": "High Compulsory 3 (new)",
+      "description": "PEP Senior High Compulsory 3, 2019 edition"
+    },
+    "pep-2019-xuanbi1": {
+      "name": "High Elective Compulsory 1 (new)",
+      "description": "PEP Senior High Elective Compulsory 1, 2019 edition"
+    },
+    "pep-2019-xuanbi2": {
+      "name": "High Elective Compulsory 2 (new)",
+      "description": "PEP Senior High Elective Compulsory 2, 2019 edition"
+    },
+    "pep-2019-xuanbi3": {
+      "name": "High Elective Compulsory 3 (new)",
+      "description": "PEP Senior High Elective Compulsory 3, 2019 edition"
+    },
+    "pep-2019-xuanbi4": {
+      "name": "High Elective Compulsory 4 (new)",
+      "description": "PEP Senior High Elective Compulsory 4, 2019 edition"
+    },
     "waiyan1": {
       "name": "FLTRP Grade 7 Vol. 1",
       "description": "FLTRP Grade 7 Vol. 1"
@@ -834,7 +914,23 @@
     },
     "waiyan8": {
       "name": "FLTRP High Compulsory 2",
-      "description": "FLTRP Senior High Compulsory 2"
+      "description": "Lacks 91 words, the full edition has them"
+    },
+    "fltrp-2019-bixiu2": {
+      "name": "FLTRP High Compulsory 2 (complete)",
+      "description": "FLTRP Senior High Compulsory 2, 2019 edition, full word list"
+    },
+    "fltrp-2019-bixiu3": {
+      "name": "FLTRP High Compulsory 3 (new)",
+      "description": "FLTRP Senior High Compulsory 3, 2019 edition"
+    },
+    "fltrp-2019-xuanbi1": {
+      "name": "FLTRP High Elective Compulsory 1 (new)",
+      "description": "FLTRP Senior High Elective Compulsory 1, 2019 edition"
+    },
+    "fltrp-2019-xuanbi2": {
+      "name": "FLTRP High Elective Compulsory 2 (new)",
+      "description": "FLTRP Senior High Elective Compulsory 2, 2019 edition"
     },
     "waiyan9": {
       "name": "FLTRP Grade 1 Vol. 1",
@@ -979,6 +1075,30 @@
     "beishi11": {
       "name": "Senior High Elective 11",
       "description": "BNU Senior High Elective 11"
+    },
+    "bnu-2019-bixiu1": {
+      "name": "High Compulsory 1 (new)",
+      "description": "BNU Senior High Compulsory 1, 2019 edition"
+    },
+    "bnu-2019-bixiu2": {
+      "name": "High Compulsory 2 (new)",
+      "description": "BNU Senior High Compulsory 2, 2019 edition"
+    },
+    "bnu-2019-bixiu3": {
+      "name": "High Compulsory 3 (new)",
+      "description": "BNU Senior High Compulsory 3, 2019 edition"
+    },
+    "bnu-2019-xuanbi1": {
+      "name": "High Elective Compulsory 1 (new)",
+      "description": "BNU Senior High Elective Compulsory 1, 2019 edition"
+    },
+    "bnu-2019-xuanbi2": {
+      "name": "High Elective Compulsory 2 (new)",
+      "description": "BNU Senior High Elective Compulsory 2, 2019 edition"
+    },
+    "bnu-2019-xuanbi3": {
+      "name": "High Elective Compulsory 3 (new)",
+      "description": "BNU Senior High Elective Compulsory 3, 2019 edition"
     },
     "jijiao1": {
       "name": "Jijiao Grade 3 Vol. 1",
@@ -1431,9 +1551,124 @@
       "name": "Mistake book",
       "description": "Words you mistyped"
     },
+    "daily-review": {
+      "name": "Today's review",
+      "description": "Words that are due today"
+    },
     "word-book": {
       "name": "Saved words",
       "description": "Words you saved"
     }
+  },
+  "shelves": {
+    "中小学": "School",
+    "小学": "Primary school",
+    "初中": "Middle school",
+    "高中": "High school",
+    "课本从 {n} 年秋季起陆续换新。拿不准是哪一版，就点开和课本对一对开头几个词。": "Textbooks have been changing since autumn {n}. If you are not sure which edition you have, open one and compare the first words.",
+    "人教版 旧版": "PEP, old edition",
+    "外研版 旧版": "FLTRP, old edition",
+    "冀教版 旧版": "Jijiao, old edition",
+    "北师大版 旧版": "BNU, old edition",
+    "译林版 新教材": "Yilin, new edition",
+    "外研版 新教材": "FLTRP, new edition",
+    "上海 新教材": "Shanghai, new edition",
+    "译林版": "Yilin",
+    "三年级起点": "From grade 3",
+    "一年级起点": "From grade 1",
+    "九年级": "Grade 9",
+    "必修 {n}": "Required {n}",
+    "选修 {n}": "Elective {n}",
+    "选必 {n}": "Selective {n}",
+    "人教版 新教材": "PEP, new edition",
+    "北师大版 新教材": "BNU, new edition",
+    "新概念英语 青少版": "New Concept English Junior",
+    "入门级 A": "Starter A",
+    "入门级 B": "Starter B",
+    "四六级 · 考研": "College exams",
+    "四六级": "CET",
+    "考研": "Kaoyan",
+    "考研 hongbaoshu": "Kaoyan hongbaoshu",
+    "考研闪过": "Kaoyan Shanguo",
+    "{n} 上": "{n}, part 1",
+    "{n} 下": "{n}, part 2",
+    "专四专八": "TEM",
+    "专升本 · 自考": "Adult exams",
+    "公共英语": "PETS",
+    "雅思 · 托福": "Study abroad",
+    "雅思": "IELTS",
+    "托福": "TOEFL",
+    "雅思 real 词汇": "IELTS real words",
+    "按考过的次数分": "By times tested",
+    "高频": "Frequent",
+    "{n} 次": "{n} times",
+    "雅思wang 听力语料库": "IELTS Wang listening",
+    "第 {n} 章": "Chapter {n}",
+    "雅思听力词汇 {n} 天": "IELTS listening in {n} days",
+    "第 {n} 天": "Day {n}",
+    "xdf 雅思中级直通车": "xdf IELTS intermediate",
+    "听力": "Listening",
+    "商务 · 托业": "Business · TOEIC",
+    "多邻国": "Duolingo",
+    "多邻国分级词汇": "Duolingo by level",
+    "日常英语": "Everyday English",
+    "常用词": "Common words",
+    "超频单词": "Very common words",
+    "按词性分的高频词": "By part of speech",
+    "全部": "All",
+    "名词": "Nouns",
+    "动词": "Verbs",
+    "形容词": "Adjectives",
+    "副词": "Adverbs",
+    "代词": "Pronouns",
+    "介词": "Prepositions",
+    "新概念": "New Concept",
+    "新概念英语": "New Concept English",
+    "新概念英语 新版": "New Concept English, new edition",
+    "第一册": "Book 1",
+    "第二册": "Book 2",
+    "第三册": "Book 3",
+    "第四册": "Book 4",
+    "分级阅读": "Graded reading",
+    "RAZ 分级阅读": "RAZ",
+    "EF 等级": "EF levels",
+    "词根词缀": "Roots and affixes",
+    "专业词汇": "Professional",
+    "编程": "Code",
+    "关键字": "Keywords",
+    "内建函数": "Built-in",
+    "小写": "Lower case",
+    "大写": "Upper case",
+    "少儿编程": "Coding for kids",
+    "日语": "Japanese",
+    "五十音": "Kana",
+    "平假名": "Hiragana",
+    "片假名": "Katakana",
+    "中文释义": "Chinese meanings",
+    "英文释义": "English meanings",
+    "其他语言": "Other languages",
+    "德语": "German",
+    "哈萨克语": "Kazakh",
+    "印尼语": "Indonesian",
+    "一上": "1A",
+    "一下": "1B",
+    "二上": "2A",
+    "二下": "2B",
+    "三上": "3A",
+    "三下": "3B",
+    "四上": "4A",
+    "四下": "4B",
+    "五上": "5A",
+    "五下": "5B",
+    "六上": "6A",
+    "六下": "6B",
+    "七上": "7A",
+    "七下": "7B",
+    "八上": "8A",
+    "八下": "8B",
+    "九上": "9A",
+    "九下": "9B",
+    "日语单词": "Japanese words",
+    "日语高频单词": "Frequent Japanese words"
   }
 }

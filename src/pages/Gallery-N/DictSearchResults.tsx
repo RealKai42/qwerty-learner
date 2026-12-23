@@ -1,7 +1,8 @@
-import DictionaryComponent from './DictionaryWithoutCover'
+import DictionaryCard, { getOwnDescription } from './DictionaryCard'
+import type { DictPractice } from './hooks/useDictPractices'
 import { findKnownNames } from './searchDictionaries'
 import { SECONDARY_BUTTON } from '@/components/ui/styles'
-import { getDictionaryDescription, getDictionaryName, getTagName } from '@/i18n/dictionary'
+import { getDictionaryName, getTagName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import type { KeyboardEvent } from 'react'
 import { forwardRef } from 'react'
@@ -15,12 +16,15 @@ type DictSearchResultsProps = {
   results: Dictionary[]
   /** Enter in the search box opens the first result, so mark it. */
   isFirstMarked: boolean
+  practices: Map<string, DictPractice>
+  currentDictId: string
+  onOpen: (dictId: string) => void
   onSearch: (query: string) => void
   onMoveToInput: () => void
 }
 
 const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(function DictSearchResults(
-  { query, results, isFirstMarked, onSearch, onMoveToInput },
+  { query, results, isFirstMarked, practices, currentDictId, onOpen, onSearch, onMoveToInput },
   ref,
 ) {
   const { t } = useTranslation()
@@ -28,7 +32,7 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
   // The gallery shows a dictionary under its language and tag. A result has to say them itself.
   const describe = (dictionary: Dictionary): string => {
     const { languageCategory, tags } = dictionary
-    const description = getDictionaryDescription(dictionary)
+    const description = getOwnDescription(dictionary)
     const isTagShown = languageCategory === 'en' || languageCategory === 'code'
     const tag = isTagShown ? tags.find((item) => !VAGUE_TAGS.includes(item)) : undefined
     const label = tag ? getTagName(tag) : languageCategory === 'en' ? '' : t(`language.${languageCategory}`)
@@ -90,10 +94,13 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
       {/* The arrow keys move between the cards, which are buttons themselves. */}
       <div ref={ref} onKeyDown={onKeyDown} className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-3">
         {results.map((dictionary, position) => (
-          <DictionaryComponent
+          <DictionaryCard
             key={dictionary.id}
             dictionary={dictionary}
             description={describe(dictionary)}
+            practice={practices.get(dictionary.id)}
+            isCurrent={dictionary.id === currentDictId}
+            onOpen={onOpen}
             isMarked={isFirstMarked && position === 0}
           />
         ))}

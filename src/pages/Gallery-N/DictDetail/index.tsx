@@ -1,24 +1,26 @@
 import { useDeleteWordRecord } from '../../../utils/db'
-import Chapter from '../Chapter'
+import ChapterList from '../ChapterList'
+import { getOwnDescription } from '../DictionaryCard'
 import { ErrorTable } from '../ErrorTable'
 import { getRowsFromErrorWordData } from '../ErrorTable/columns'
 import { ReviewDetail } from '../ReviewDetail'
-import { useDictPlace } from '../hooks/useDictPlace'
+import { getStartOfNextVolume, useDictPlace } from '../hooks/useDictPlace'
 import useErrorWordData from '../hooks/useErrorWords'
+import useOpenChapter from '../hooks/useOpenChapter'
+import { getNeighbor } from '../shelves'
 import { DialogTitle } from '@/components/ui/dialog'
-import { ScrollArea } from '@/components/ui/scroll-area'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { GHOST_BUTTON, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
-import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
-import { openChapterAtom } from '@/store/dictPlaceAtom'
+import { getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
-import range from '@/utils/range'
-import { useSetAtom } from 'jotai'
+import { wordListFetcher } from '@/utils/wordListFetcher'
 import { useCallback, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
+import useSWR from 'swr'
+import IconChevronLeft from '~icons/tabler/chevron-left'
+import IconChevronRight from '~icons/tabler/chevron-right'
 
 enum Tab {
   Chapters = 'chapters',
@@ -32,17 +34,25 @@ const tabs = [
   { value: Tab.Review, name: 'gallery.review' },
 ] as const
 
-export default function DictDetail({ dictionary: dict }: { dictionary: Dictionary }) {
+type DictDetailProps = {
+  dictionary: Dictionary
+  /** Shows another volume of the set. */
+  onOpen: (dictId: string) => void
+}
+
+export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps) {
   const { t } = useTranslation()
-  const { place, isLoading: isPlaceLoading } = useDictPlace(dict)
-  const openChapter = useSetAtom(openChapterAtom)
+  const { place, isAtEnd, isPracticed, isLoading: isPlaceLoading } = useDictPlace(dict)
+  const openChapter = useOpenChapter()
   const [curTab, setCurTab] = useState<Tab>(Tab.Chapters)
-  const navigate = useNavigate()
   const { deleteWordRecord } = useDeleteWordRecord()
   const [reload, setReload] = useState(false)
 
+  const previous = getNeighbor(dict.id, -1)
+  const next = getNeighbor(dict.id, 1)
+  const nextPractice = useDictPlace(next?.dictionary ?? dict)
   // No chapter is marked until the place is known, so that the list does not jump.
-  const chapter = place?.chapter ?? (isPlaceLoading ? undefined : 0)
+  const chapter = isPracticed && !isAtEnd ? place?.chapter : undefined
   const { errorWordData, isLoading, error } = useErrorWordData(dict, reload)
 
   const tableData = useMemo(() => {
@@ -57,13 +67,8 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
     [deleteWordRecord, dict.id],
   )
 
-  const onChangeChapter = useCallback(
-    (index: number) => {
-      openChapter({ dictId: dict.id, chapter: index, progress: place?.progress ?? null })
-      navigate('/')
-    },
-    [dict.id, navigate, openChapter, place?.progress],
-  )
+  const start = (index: number) => openChapter(dict.id, { chapter: index, progress: place?.progress ?? null })
+  const hasTabs = errorWordData.length > 0
 
   const handleTabChange = useCallback(
     (value: Tab) => {
@@ -76,13 +81,42 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
 
   return (
     <div className="flex flex-col text-gray-800 dark:text-gray-300">
-      <DialogTitle className="pr-10 text-[22px] font-semibold leading-8 text-gray-900 dark:text-gray-100">
-        {getDictionaryName(dict)}
-      </DialogTitle>
+      <div className="flex flex-wrap items-start gap-x-3 pr-8">
+        <DialogTitle className="mr-auto text-[22px] font-semibold leading-8 text-gray-900 dark:text-gray-100">
+          {getDictionaryName(dict)}
+        </DialogTitle>
+        {(previous || next) && (
+          <div className="-my-0.5 flex">
+            {previous && (
+              <button
+                type="button"
+                className={`!gap-1 !px-2 ${GHOST_BUTTON}`}
+                title={getDictionaryName(previous.dictionary)}
+                onClick={() => onOpen(previous.dictionary.id)}
+              >
+                <IconChevronLeft className="h-4 w-4" aria-hidden />
+                {previous.name}
+              </button>
+            )}
+            {next && (
+              <button
+                type="button"
+                className={`!gap-1 !px-2 ${GHOST_BUTTON}`}
+                title={getDictionaryName(next.dictionary)}
+                onClick={() => onOpen(next.dictionary.id)}
+              >
+                {next.name}
+                <IconChevronRight className="h-4 w-4" aria-hidden />
+              </button>
+            )}
+          </div>
+        )}
+      </div>
       <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">
-        {t('gallery.detail', { description: getDictionaryDescription(dict), words: dict.length, chapters: dict.chapterCount })}
+        {[getOwnDescription(dict), t('gallery.words', { words: dict.length, chapters: dict.chapterCount })].filter(Boolean).join(' · ')}
       </p>
-      <div className="mb-4 mt-5 flex items-center justify-between gap-3">
+      <FirstWords dictionary={dict} />
+      <div className="mb-3.5 mt-4 flex items-center justify-between gap-3">
         <ToggleGroup
           type="single"
           value={curTab}
@@ -90,7 +124,7 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
           aria-label={t('gallery.content')}
           className="shrink-0 justify-start gap-1"
         >
-          {(errorWordData.length > 0 ? tabs : tabs.slice(0, 1)).map(({ value, name }) => (
+          {(hasTabs ? tabs : tabs.slice(0, 1)).map(({ value, name }) => (
             <ToggleGroupItem
               key={value}
               value={value}
@@ -101,39 +135,73 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
             </ToggleGroupItem>
           ))}
         </ToggleGroup>
-        {place && curTab === Tab.Chapters && (
-          <button type="button" className={`min-w-0 ${PRIMARY_BUTTON}`} onClick={() => onChangeChapter(place.chapter)}>
-            <span className="truncate">{t('gallery.continue', { name: getChapterName(dict, place.chapter) })}</span>
-          </button>
+        {!isPlaceLoading && curTab === Tab.Chapters && (
+          <div className="flex min-w-0 gap-2">
+            {isAtEnd && (
+              <button type="button" className={next ? SECONDARY_BUTTON : PRIMARY_BUTTON} onClick={() => start(0)}>
+                {t('gallery.startAgain')}
+              </button>
+            )}
+            {isAtEnd && next && (
+              <button
+                type="button"
+                className={PRIMARY_BUTTON}
+                onClick={() => openChapter(next.dictionary.id, getStartOfNextVolume(nextPractice))}
+              >
+                {t(`gallery.next.${next.kind}`, { name: next.name })}
+              </button>
+            )}
+            {!isAtEnd && (
+              <button type="button" className={`min-w-0 ${PRIMARY_BUTTON}`} onClick={() => start(place?.chapter ?? 0)}>
+                <span className="truncate">
+                  {isPracticed || place?.chapter
+                    ? t('gallery.continue', { name: getChapterName(dict, place?.chapter ?? 0) })
+                    : t('gallery.start')}
+                </span>
+              </button>
+            )}
+          </div>
         )}
       </div>
-      <div className="flex">
-        <Tabs value={curTab} className="h-[min(30rem,60vh)] w-full ">
-          <TabsContent value={Tab.Chapters} className="h-full ">
-            <ScrollArea className="h-[min(30rem,60vh)] ">
-              <div className="grid w-full grid-cols-4 gap-2.5 pr-3 lg:grid-cols-5">
-                {range(0, dict.chapterCount, 1).map((index) => (
-                  <Chapter
-                    key={`${dict.id}-${index}`}
-                    index={index}
-                    checked={chapter === index}
-                    dictID={dict.id}
-                    name={getChapterName(dict, index)}
-                    wordInProgress={place?.progress?.chapter === index ? place.progress.index + 1 : undefined}
-                    onChange={onChangeChapter}
-                  />
-                ))}
-              </div>
-            </ScrollArea>
-          </TabsContent>
-          <TabsContent value={Tab.Errors} className="h-full">
-            <ErrorTable data={tableData} isLoading={isLoading} error={error} onDelete={onDelete} />
-          </TabsContent>
-          <TabsContent value={Tab.Review} className="h-full">
-            <ReviewDetail errorData={errorWordData} dict={dict} />
-          </TabsContent>
-        </Tabs>
-      </div>
+      {/* With tabs, the height stays the same in each of them. */}
+      <Tabs value={curTab} className={`w-full ${hasTabs ? 'h-[min(30rem,60vh)]' : ''}`}>
+        <TabsContent value={Tab.Chapters} className="mt-0 h-full">
+          <ChapterList
+            dictionary={dict}
+            current={chapter}
+            progress={place?.progress}
+            className={hasTabs ? 'max-h-full' : 'max-h-[min(30rem,60vh)]'}
+            onOpen={start}
+          />
+        </TabsContent>
+        <TabsContent value={Tab.Errors} className="mt-0 h-full">
+          <ErrorTable data={tableData} isLoading={isLoading} error={error} onDelete={onDelete} />
+        </TabsContent>
+        <TabsContent value={Tab.Review} className="mt-0 h-full">
+          <ReviewDetail errorData={errorWordData} dict={dict} />
+        </TabsContent>
+      </Tabs>
     </div>
+  )
+}
+
+/** Tells how hard the words are, and in which order they come. The practice loads the same file. */
+function FirstWords({ dictionary: { url } }: { dictionary: Dictionary }) {
+  const { t } = useTranslation()
+  const { data: words } = useSWR(url, wordListFetcher)
+  const text = words
+    ?.slice(0, 8)
+    .map(({ name, notation }) => notation || name)
+    .join(t('gallery.wordSeparator'))
+
+  return (
+    <p className="mt-2 h-5 truncate text-sm leading-5 text-gray-700 dark:text-gray-200">
+      {text && (
+        <>
+          <span className="text-gray-500 dark:text-gray-400">{t('gallery.firstWords')}</span>
+          {text}
+        </>
+      )}
+    </p>
   )
 }

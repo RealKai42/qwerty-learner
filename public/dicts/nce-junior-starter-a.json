@@ -1,0 +1,880 @@
+[
+  {
+    "name": "ball",
+    "trans": [
+      "n. 球；舞会",
+      "vt. 捏成球形",
+      "vi. 成团块"
+    ],
+    "usphone": "bɔːl",
+    "ukphone": "bɔːl"
+  },
+  {
+    "name": "cat",
+    "trans": [
+      "n. 猫，猫科动物"
+    ],
+    "usphone": "kæt",
+    "ukphone": "kæt"
+  },
+  {
+    "name": "dog",
+    "trans": [
+      "n. 狗；卑鄙的人；(俚)朋友",
+      "vt. 跟踪；尾随"
+    ],
+    "usphone": "dɔːɡ",
+    "ukphone": "dɒɡ"
+  },
+  {
+    "name": "fish",
+    "trans": [
+      "n. 鱼，鱼类",
+      "vt. 钓鱼，捕鱼；搜寻",
+      "vi. 捕鱼，钓鱼；用钩捞取"
+    ],
+    "usphone": "fɪʃ",
+    "ukphone": "fɪʃ"
+  },
+  {
+    "name": "apple",
+    "trans": [
+      "n. 苹果，苹果树，苹果似的东西"
+    ],
+    "usphone": "ˈæpl",
+    "ukphone": "ˈæp(ə)l"
+  },
+  {
+    "name": "egg",
+    "trans": [
+      "n. 蛋；卵子；家伙；鸡蛋",
+      "vt. 煽动；怂恿"
+    ],
+    "usphone": "eɡ",
+    "ukphone": "eɡ"
+  },
+  {
+    "name": "girl",
+    "trans": [
+      "n. 女孩；姑娘，未婚女子；女职员，女演员；（男人的）女朋友",
+      "n. （捷）吉尔"
+    ],
+    "usphone": "ɡɜːrl",
+    "ukphone": "ɡɜːl"
+  },
+  {
+    "name": "hat",
+    "trans": [
+      "n. 帽子",
+      "vt. 给……戴上帽子",
+      "vi. 供应帽子；制造帽子"
+    ],
+    "usphone": "hæt",
+    "ukphone": "hæt"
+  },
+  {
+    "name": "insect",
+    "trans": [
+      "n. 昆虫；卑鄙的人"
+    ],
+    "usphone": "ˈɪnsekt",
+    "ukphone": "ˈɪnsekt"
+  },
+  {
+    "name": "jelly",
+    "trans": [
+      "n. 果冻；胶状物",
+      "vi. 成胶状",
+      "vt. 使结冻"
+    ],
+    "usphone": "ˈdʒeli",
+    "ukphone": "ˈdʒeli"
+  },
+  {
+    "name": "kite",
+    "trans": [
+      "n. 风筝",
+      "vi. 使用空头支票；像风筝一样飞；轻快地移动",
+      "vt. 骗钱；涂改（支票）"
+    ],
+    "usphone": "kaɪt",
+    "ukphone": "kaɪt"
+  },
+  {
+    "name": "green",
+    "trans": [
+      "n. 绿色；青春",
+      "adj. 绿色的；青春的",
+      "vt. 使…变绿色",
+      "vi. 变绿色"
+    ],
+    "usphone": "ɡriːn",
+    "ukphone": "ɡriːn"
+  },
+  {
+    "name": "red",
+    "trans": [
+      "n. 红色，红颜料；赤字",
+      "adj. 红色的；红肿的，充血的"
+    ],
+    "usphone": "red",
+    "ukphone": "red"
+  },
+  {
+    "name": "blue",
+    "trans": [
+      "adj. 蓝色的；沮丧的，忧郁的",
+      "n. 蓝色；[复数]（美国海、陆、空三军穿的）蓝色制服；蓝颜料",
+      "vi. 变成蓝色，呈蓝色",
+      "vt. 把…染成蓝色；使成蓝色；给…用上蓝剂"
+    ],
+    "usphone": "bluː",
+    "ukphone": "bluː"
+  },
+  {
+    "name": "leg",
+    "trans": [
+      "n. 腿；支柱"
+    ],
+    "usphone": "leɡ",
+    "ukphone": "leɡ"
+  },
+  {
+    "name": "mouth",
+    "trans": [
+      "n. 口，嘴；河口",
+      "vt. 做作地说，装腔作势地说；喃喃地说出",
+      "vi. 装腔作势说话"
+    ],
+    "usphone": "maʊθ",
+    "ukphone": "maʊθ"
+  },
+  {
+    "name": "nose",
+    "trans": [
+      "n. 鼻子；嗅觉；突出的部分；探问",
+      "vt. 嗅；用鼻子触",
+      "vi. 小心探索着前进；探问"
+    ],
+    "usphone": "noʊz",
+    "ukphone": "nəʊz"
+  },
+  {
+    "name": "yellow",
+    "trans": [
+      "n. 黄色；黄种人；黄色颜料",
+      "adj. 黄色的；黄皮肤的",
+      "vt. 使变黄或发黄",
+      "vi. 变黄或发黄"
+    ],
+    "usphone": "ˈjeloʊ",
+    "ukphone": "ˈjeləʊ"
+  },
+  {
+    "name": "orange",
+    "trans": [
+      "adj. 橙色的；橘色的",
+      "n. 橙；橙色；桔子"
+    ],
+    "usphone": "ˈɔrɪndʒ",
+    "ukphone": "ˈɒrɪndʒ"
+  },
+  {
+    "name": "pig",
+    "trans": [
+      "n. 猪；猪肉",
+      "vi. 生小猪；像猪一样过活"
+    ],
+    "usphone": "pɪɡ",
+    "ukphone": "pɪɡ"
+  },
+  {
+    "name": "boy",
+    "trans": [
+      "n. 男孩；男人"
+    ],
+    "usphone": "bɔɪ",
+    "ukphone": "bɔɪ"
+  },
+  {
+    "name": "sun",
+    "trans": [
+      "n. 太阳",
+      "vt. 使晒",
+      "vi. 晒太阳"
+    ],
+    "usphone": "sʌn",
+    "ukphone": "sʌn"
+  },
+  {
+    "name": "table",
+    "trans": [
+      "n. 桌子；表格；平地层",
+      "vt. 制表；搁置；嵌合",
+      "adj. 桌子的"
+    ],
+    "usphone": "ˈteɪbl",
+    "ukphone": "ˈteɪb(ə)l"
+  },
+  {
+    "name": "umbrella",
+    "trans": [
+      "n. 雨伞；保护伞；庇护；伞形结构"
+    ],
+    "usphone": "ʌmˈbrelə",
+    "ukphone": "ʌmˈbrelə"
+  },
+  {
+    "name": "king",
+    "trans": [
+      "n. 国王；最有势力者；王棋",
+      "vi. 统治；做国王",
+      "vt. 立…为王",
+      "adj. 主要的，最重要的，最大的"
+    ],
+    "usphone": "kɪŋ",
+    "ukphone": "kɪŋ"
+  },
+  {
+    "name": "queen",
+    "trans": [
+      "n. 女王，王后；（纸牌中的）皇后；（蜜蜂等的）蜂王",
+      "vt. 使…成为女王或王后",
+      "vi. 做女王"
+    ],
+    "usphone": "kwiːn",
+    "ukphone": "kwiːn"
+  },
+  {
+    "name": "monkey",
+    "trans": [
+      "n. 猴子；顽童",
+      "vi. 胡闹；捣蛋",
+      "vt. 嘲弄"
+    ],
+    "usphone": "ˈmʌŋki",
+    "ukphone": "ˈmʌŋki"
+  },
+  {
+    "name": "panda",
+    "trans": [
+      "n. 熊猫；猫熊"
+    ],
+    "usphone": "ˈpændə",
+    "ukphone": "ˈpændə"
+  },
+  {
+    "name": "zebra",
+    "trans": [
+      "n. [脊椎] 斑马",
+      "adj. 有斑纹的"
+    ],
+    "usphone": "ˈziːbrə",
+    "ukphone": "ˈzebrə"
+  },
+  {
+    "name": "zoo",
+    "trans": [
+      "n. 动物园"
+    ],
+    "usphone": "zuː",
+    "ukphone": "zuː"
+  },
+  {
+    "name": "violin",
+    "trans": [
+      "n. 小提琴；小提琴手"
+    ],
+    "usphone": "ˌvaɪəˈlɪn",
+    "ukphone": "ˌvaɪəˈlɪn"
+  },
+  {
+    "name": "window",
+    "trans": [
+      "n. 窗；窗口；窗户"
+    ],
+    "usphone": "ˈwɪndoʊ",
+    "ukphone": "ˈwɪndəʊ"
+  },
+  {
+    "name": "xylophone",
+    "trans": [
+      "n. 木琴"
+    ],
+    "usphone": "ˈzaɪləfoʊn",
+    "ukphone": "ˈzaɪləfəʊn"
+  },
+  {
+    "name": "family",
+    "trans": [
+      "n. 家庭；亲属；家族；子女；[生]科；语族；[化]族",
+      "adj. 家庭的；家族的；适合于全家的"
+    ],
+    "usphone": "ˈfæməli",
+    "ukphone": "ˈfæməli"
+  },
+  {
+    "name": "mum",
+    "trans": [
+      "adj. 沉默的",
+      "n. 妈妈（口语）；沉默；菊花",
+      "vi. 演哑剧",
+      "int. 别说话"
+    ],
+    "usphone": "mʌm",
+    "ukphone": "mʌm"
+  },
+  {
+    "name": "dad",
+    "trans": [
+      "n. 爸爸；爹爹"
+    ],
+    "usphone": "dæd",
+    "ukphone": "dæd"
+  },
+  {
+    "name": "sister",
+    "trans": [
+      "n. 姐妹；（称志同道合者）姐妹；修女；护士",
+      "adj. 姐妹般的；同类型的"
+    ],
+    "usphone": "ˈsɪstər",
+    "ukphone": "ˈsɪstə(r)"
+  },
+  {
+    "name": "brother",
+    "trans": [
+      "n. 兄弟；同事；战友",
+      "int. 我的老兄！"
+    ],
+    "usphone": "ˈbrʌðər",
+    "ukphone": "ˈbrʌðə(r)"
+  },
+  {
+    "name": "friend",
+    "trans": [
+      "n. 朋友；助手；赞助者"
+    ],
+    "usphone": "frend",
+    "ukphone": "frend"
+  },
+  {
+    "name": "bike",
+    "trans": [
+      "n. 自行车；脚踏车",
+      "vi. 骑自行车（或摩托车）"
+    ],
+    "usphone": "baɪk",
+    "ukphone": "baɪk"
+  },
+  {
+    "name": "car",
+    "trans": [
+      "n. 汽车；车厢"
+    ],
+    "usphone": "kɑːr",
+    "ukphone": "kɑː(r)"
+  },
+  {
+    "name": "doll",
+    "trans": [
+      "n. 洋娃娃；玩偶；无头脑的美丽女人",
+      "vt. 把…打扮得花枝招展"
+    ],
+    "usphone": "dɑːl",
+    "ukphone": "dɒl"
+  },
+  {
+    "name": "robot",
+    "trans": [
+      "n. 机器人；遥控设备，自动机械；机械般工作的人"
+    ],
+    "usphone": "ˈroʊbɑːt",
+    "ukphone": "ˈrəʊbɒt"
+  },
+  {
+    "name": "train",
+    "trans": [
+      "n. 火车；行列；长队；裙裾",
+      "v. 培养；训练；瞄准"
+    ],
+    "usphone": "treɪn",
+    "ukphone": "treɪn"
+  },
+  {
+    "name": "van",
+    "trans": [
+      "n. 先锋；厢式货车；增值网",
+      "vt. 用车搬运"
+    ],
+    "usphone": "væn",
+    "ukphone": "væn"
+  },
+  {
+    "name": "book",
+    "trans": [
+      "n. 书籍；卷；帐簿；名册；工作簿",
+      "vt. 预订；登记"
+    ],
+    "usphone": "bʊk",
+    "ukphone": "bʊk"
+  },
+  {
+    "name": "pen",
+    "trans": [
+      "n. 钢笔；作家；围栏",
+      "vt. 写；关入栏中"
+    ],
+    "usphone": "pen",
+    "ukphone": "pen"
+  },
+  {
+    "name": "pencil",
+    "trans": [
+      "n. 铅笔；笔状物",
+      "vt. 用铅笔写；用眉笔涂",
+      "vi. 成铅笔状"
+    ],
+    "usphone": "ˈpensl",
+    "ukphone": "ˈpens(ə)l"
+  },
+  {
+    "name": "pencil case",
+    "trans": [
+      "n. 铅笔盒；铅笔袋"
+    ],
+    "usphone": "ˈpensl keɪs",
+    "ukphone": "ˈpensl keɪs"
+  },
+  {
+    "name": "rubber",
+    "trans": [
+      "n. 橡胶；橡皮；合成橡胶；按摩师",
+      "adj. 橡胶制成的",
+      "vt. 涂橡胶于；用橡胶制造",
+      "vi. 扭转脖子看；好奇地引颈而望"
+    ],
+    "usphone": "ˈrʌbər",
+    "ukphone": "ˈrʌbə(r)"
+  },
+  {
+    "name": "ruler",
+    "trans": [
+      "n. 尺；统治者；[测] 划线板，划线的人"
+    ],
+    "usphone": "ˈruːlər",
+    "ukphone": "ˈruːlə(r)"
+  },
+  {
+    "name": "school bag",
+    "trans": [
+      "书包"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "bone",
+    "trans": [
+      "n. 骨；骨骼",
+      "vt. 剔去...的骨；施骨肥于",
+      "vi. 苦学；专心致志"
+    ],
+    "usphone": "boʊn",
+    "ukphone": "bəʊn"
+  },
+  {
+    "name": "hamburger",
+    "trans": [
+      "n. 汉堡包，火腿汉堡；牛肉饼，肉饼；碎牛肉"
+    ],
+    "usphone": "ˈhæmbɜːrɡər",
+    "ukphone": "ˈhæmbɜːɡə(r)"
+  },
+  {
+    "name": "salad",
+    "trans": [
+      "n. 色拉；尤指莴苣"
+    ],
+    "usphone": "ˈsæləd",
+    "ukphone": "ˈsæləd"
+  },
+  {
+    "name": "sausage",
+    "trans": [
+      "n. 香肠；腊肠；装香肠的碎肉"
+    ],
+    "usphone": "ˈsɔːsɪdʒ",
+    "ukphone": "ˈsɒsɪdʒ"
+  },
+  {
+    "name": "tomato",
+    "trans": [
+      "n. 番茄，西红柿"
+    ],
+    "usphone": "təˈmeɪtoʊ",
+    "ukphone": "təˈmɑːtəʊ"
+  },
+  {
+    "name": "pizza",
+    "trans": [
+      "n. 比萨饼（一种涂有乳酪核番茄酱的意大利式有馅烘饼）"
+    ],
+    "usphone": "ˈpiːtsə",
+    "ukphone": "ˈpiːtsə"
+  },
+  {
+    "name": "one",
+    "trans": [
+      "pron. 一个人；任何人",
+      "adj. 一的；唯一的",
+      "n. 一",
+      "num. 一；一个"
+    ],
+    "usphone": "wʌn",
+    "ukphone": "wʌn"
+  },
+  {
+    "name": "two",
+    "trans": [
+      "num. 二",
+      "n. 两个",
+      "adj. 两个的"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
+  },
+  {
+    "name": "three",
+    "trans": [
+      "num. 三",
+      "n. 三，三个",
+      "adj. 三的，三个的"
+    ],
+    "usphone": "θriː",
+    "ukphone": "θriː"
+  },
+  {
+    "name": "four",
+    "trans": [
+      "num. 四；四个",
+      "adj. 四的；四个的"
+    ],
+    "usphone": "fɔːr",
+    "ukphone": "fɔː(r)"
+  },
+  {
+    "name": "five",
+    "trans": [
+      "num. 五，五个",
+      "n. 五，五个；五美元钞票",
+      "adj. 五的；五个的"
+    ],
+    "usphone": "faɪv",
+    "ukphone": "faɪv"
+  },
+  {
+    "name": "six",
+    "trans": [
+      "num. 六，六个",
+      "n. 六，六个"
+    ],
+    "usphone": "sɪks",
+    "ukphone": "sɪks"
+  },
+  {
+    "name": "seven",
+    "trans": [
+      "num. 七个，七",
+      "n. 七个，七",
+      "adj. 七的；七个的"
+    ],
+    "usphone": "ˈsev(ə)n",
+    "ukphone": "ˈsev(ə)n"
+  },
+  {
+    "name": "eight",
+    "trans": [
+      "num. 八；八个；第八",
+      "n. 八字形",
+      "adj. 八的"
+    ],
+    "usphone": "eɪt",
+    "ukphone": "eɪt"
+  },
+  {
+    "name": "nine",
+    "trans": [
+      "n. 九，九个",
+      "num. 九；九个",
+      "adj. 九的，九个的"
+    ],
+    "usphone": "naɪn",
+    "ukphone": "naɪn"
+  },
+  {
+    "name": "ten",
+    "trans": [
+      "num. 十个，十"
+    ],
+    "usphone": "ten",
+    "ukphone": "ten"
+  },
+  {
+    "name": "tall",
+    "trans": [
+      "adj. 高的；长的；过分的；夸大的",
+      "adv. 夸大地"
+    ],
+    "usphone": "tɔːl",
+    "ukphone": "tɔːl"
+  },
+  {
+    "name": "short",
+    "trans": [
+      "n. 短；缺乏；短路；短裤",
+      "adj. 短的；不足的；矮的，低的",
+      "adv. 不足；突然；唐突地"
+    ],
+    "usphone": "ʃɔːrt",
+    "ukphone": "ʃɔːt"
+  },
+  {
+    "name": "big",
+    "trans": [
+      "adj. 大的；重要的；量大的",
+      "adv. 大量地；顺利；夸大地"
+    ],
+    "usphone": "bɪɡ",
+    "ukphone": "bɪɡ"
+  },
+  {
+    "name": "little",
+    "trans": [
+      "adj. 小的；很少的；短暂的；小巧可爱的",
+      "adv. 完全不",
+      "n. 少许；没有多少；短时间"
+    ],
+    "usphone": "ˈlɪtl",
+    "ukphone": "ˈlɪt(ə)l"
+  },
+  {
+    "name": "fat",
+    "trans": [
+      "n. 脂肪，肥肉",
+      "adj. 肥的，胖的；油腻的；丰满的",
+      "vt. 养肥；在…中加入脂肪",
+      "vi. 长肥"
+    ],
+    "usphone": "fæt",
+    "ukphone": "fæt"
+  },
+  {
+    "name": "thin",
+    "trans": [
+      "n. 细小部分",
+      "adj. 薄的；瘦的；稀薄的；微弱的",
+      "vt. 使瘦；使淡；使稀疏",
+      "vi. 变薄；变瘦；变淡",
+      "adv. 稀疏地；微弱地"
+    ],
+    "usphone": "θɪn",
+    "ukphone": "θɪn"
+  },
+  {
+    "name": "dancer",
+    "trans": [
+      "n. 舞蹈家；舞蹈演员；舞女；跳舞者"
+    ],
+    "usphone": "ˈdænsər",
+    "ukphone": "ˈdɑːnsə(r)"
+  },
+  {
+    "name": "doctor",
+    "trans": [
+      "vt. 修理；篡改，伪造；为…治病；授以博士学位",
+      "n. 医生；博士",
+      "vi. 就医；行医"
+    ],
+    "usphone": "ˈdɑːktər",
+    "ukphone": "ˈdɒktə(r)"
+  },
+  {
+    "name": "nurse",
+    "trans": [
+      "vt. 看护，护理；照顾；培养；给…喂奶",
+      "vi. 照料，护理；喂奶；当保姆",
+      "n. 护士；奶妈，保姆"
+    ],
+    "usphone": "nɜːrs",
+    "ukphone": "nɜːs"
+  },
+  {
+    "name": "policeman",
+    "trans": [
+      "n. 警察，警员；[分化] 淀帚（橡皮头玻璃搅棒）"
+    ],
+    "usphone": "pəˈliːsmən",
+    "ukphone": "pəˈliːsmən"
+  },
+  {
+    "name": "policewoman",
+    "trans": [
+      "n. 女警察；女警官"
+    ],
+    "usphone": "pəˈliːswʊmən",
+    "ukphone": "pəˈliːswʊmən"
+  },
+  {
+    "name": "postman",
+    "trans": [
+      "n. 邮递员；邮差"
+    ],
+    "usphone": "ˈpoʊstmən",
+    "ukphone": "ˈpəʊstmən"
+  },
+  {
+    "name": "teacher",
+    "trans": [
+      "n. 教师；导师"
+    ],
+    "usphone": "ˈtiːtʃər",
+    "ukphone": "ˈtiːtʃə(r)"
+  },
+  {
+    "name": "frog",
+    "trans": [
+      "n. 青蛙；[铁路] 辙叉；饰扣",
+      "vi. 捕蛙"
+    ],
+    "usphone": "frɑːɡ",
+    "ukphone": "frɒɡ"
+  },
+  {
+    "name": "mouse",
+    "trans": [
+      "n. 鼠标；老鼠；胆小羞怯的人",
+      "vt. 探出",
+      "vi. 捕鼠；窥探"
+    ],
+    "usphone": "maʊs",
+    "ukphone": "maʊs"
+  },
+  {
+    "name": "parrot",
+    "trans": [
+      "n. 鹦鹉；学舌者，应声虫；机械模仿别人的人",
+      "vt. 机械地模仿"
+    ],
+    "usphone": "ˈpærət",
+    "ukphone": "ˈpærət"
+  },
+  {
+    "name": "rabbit",
+    "trans": [
+      "n. 兔子，野兔",
+      "vt. 让…见鬼去吧",
+      "vi. 猎兔"
+    ],
+    "usphone": "ˈræbɪt",
+    "ukphone": "ˈræbɪt"
+  },
+  {
+    "name": "tortoise",
+    "trans": [
+      "n. 龟，[脊椎] 乌龟（等于testudo）；迟缓的人"
+    ],
+    "usphone": "ˈtɔːrtəs",
+    "ukphone": "ˈtɔːtəs"
+  },
+  {
+    "name": "anorak",
+    "trans": [
+      "n. 厚夹克；防水布；滑雪衫"
+    ],
+    "usphone": "ˈænəræk",
+    "ukphone": "ˈænəræk"
+  },
+  {
+    "name": "cap",
+    "trans": [
+      "n. 盖；帽子",
+      "vt. 覆盖；胜过；给…戴帽；加盖于",
+      "vi. 脱帽致意"
+    ],
+    "usphone": "kæp",
+    "ukphone": "kæp"
+  },
+  {
+    "name": "T-shirt",
+    "trans": [
+      "n. 短袖圆领汗衫"
+    ],
+    "usphone": "ˈtiː ʃɜːrt",
+    "ukphone": "ˈtiː ʃɜːt"
+  },
+  {
+    "name": "shirt",
+    "trans": [
+      "n. 衬衫；汗衫，内衣"
+    ],
+    "usphone": "ʃɜːrt",
+    "ukphone": "ʃɜːt"
+  },
+  {
+    "name": "sweater",
+    "trans": [
+      "n. 毛线衣，运动衫；大量出汗的人，发汗剂"
+    ],
+    "usphone": "ˈswetər",
+    "ukphone": "ˈswetə(r)"
+  },
+  {
+    "name": "behind",
+    "trans": [
+      "prep. 落后于；支持；晚于",
+      "adv. 在后地；在原处"
+    ],
+    "usphone": "bɪˈhaɪnd",
+    "ukphone": "bɪˈhaɪnd"
+  },
+  {
+    "name": "in",
+    "trans": [
+      "prep. 按照（表示方式）；从事于；在…之内",
+      "n. 执政者；门路；知情者",
+      "adj. 在里面的；时髦的",
+      "adv. 进入；当选；（服装等）时髦；在屋里"
+    ],
+    "usphone": "ɪn",
+    "ukphone": "ɪn"
+  },
+  {
+    "name": "in front of",
+    "trans": [
+      "在…的前面"
+    ],
+    "usphone": "ɪn frʌnt ʌv",
+    "ukphone": "ɪn frʌnt əv"
+  },
+  {
+    "name": "on",
+    "trans": [
+      "adv. 向前地；作用中，行动中；继续着",
+      "prep. 向，朝……；关于；在……之上；在……时候",
+      "adj. 开着的；发生着的，正在进行中"
+    ],
+    "usphone": "ɑːn",
+    "ukphone": "ɒn"
+  },
+  {
+    "name": "under",
+    "trans": [
+      "prep. 低于，少于；在...之下",
+      "adj. 下面的；从属的",
+      "adv. 在下面；在下方"
+    ],
+    "usphone": "ˈʌndər",
+    "ukphone": "ˈʌndə(r)"
+  }
+]
