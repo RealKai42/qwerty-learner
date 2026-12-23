@@ -20,7 +20,18 @@ const sumWeeks = (weeks: WeekStats[]) =>
     wrong: sum.wrong + week.wrong,
   }))
 
-export type Trend = { weeks: (WeekStats & { day: number })[]; first: WeekStats; recent: WeekStats }
+/** Weeks differ by about this much anyway, in words per minute and in the share of right keys. */
+const MIN_SPEED_GAIN = 2
+const MIN_ACCURACY_GAIN = 0.005
+
+export type Trend = {
+  weeks: (WeekStats & { day: number })[]
+  first: WeekStats
+  recent: WeekStats
+  length: number
+  isFaster: boolean
+  isMoreAccurate: boolean
+}
 
 /** The weeks with practice, and the first and the last month of them. */
 export function getTrend({ weeks: weekMap }: Stats): Trend | undefined {
@@ -28,7 +39,16 @@ export function getTrend({ weeks: weekMap }: Stats): Trend | undefined {
   if (weeks.length < MIN_WEEKS) return undefined
   // The two do not overlap.
   const length = Math.min(4, Math.floor(weeks.length / 2))
-  return { weeks, first: sumWeeks(weeks.slice(0, length)), recent: sumWeeks(weeks.slice(-length)) }
+  const first = sumWeeks(weeks.slice(0, length))
+  const recent = sumWeeks(weeks.slice(-length))
+  return {
+    weeks,
+    first,
+    recent,
+    length,
+    isFaster: Math.round(getSpeed(recent)) - Math.round(getSpeed(first)) >= MIN_SPEED_GAIN,
+    isMoreAccurate: getAccuracy(recent) - getAccuracy(first) >= MIN_ACCURACY_GAIN,
+  }
 }
 
 export type KeyStat = { typed: number; missRate: number; time: number }

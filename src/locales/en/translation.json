@@ -164,23 +164,24 @@
     },
     "dotsLabel": "A dot for every word you have practiced",
     "stage": {
-      "0": "New",
+      "0": "To review",
       "1": "Learning",
       "2": "Learned"
     },
     "stageDetail": {
-      "0": "Not yet right again on a later day",
-      "1": "Right again after 1 to 4 days",
-      "2": "Right again after 7 days or more"
+      "0": "Not yet right again on a later day, or mistyped since",
+      "1": "Right again on a later day, not learned yet",
+      "2": "Right again after 1, 2, 4 and 7 days in turn"
     },
     "words": {
       "title": "Words practiced: {{total}}",
       "remembered": "{{total}} were right again on a later day. ",
-      "note": "Every dot is a word, in the order you first practiced them."
+      "note": "Every dot is a word, in the order you first practiced them.",
+      "stages": "A word is learned once it was right at once after 1, 2, 4 and 7 days in turn. A mistake or a look at the answer starts it over. Typing a word you can see counts too."
     },
     "totals": {
-      "keys": "Keys typed",
-      "time": "Typing time",
+      "letters": "Letters typed",
+      "time": "Time in finished chapters",
       "hours": "hours",
       "minutes": "minutes",
       "clean": "Words never mistyped"
@@ -193,7 +194,7 @@
     },
     "recall": {
       "title": "After {{gap}}, {{share}} are still right",
-      "note": "Your forgetting curve: words typed right at once after some days without them.",
+      "note": "How often a word was right at once after some days without it, typed by sight or from memory.",
       "gaps": ["1 day", "2 to 3 days", "4 to 7 days", "8 to 15 days", "16 to 30 days", "over a month"],
       "shortGaps": ["1 d", "2–3 d", "4–7 d", "8–15 d", "16–30 d", "30+ d"],
       "tip": "After {{gap}}\n{{share}} of {{total}} were right at once"
@@ -207,26 +208,28 @@
       "showAll": "Show all {{total}}"
     },
     "calendar": {
-      "label": "Practice calendar",
+      "label": "Practice calendar, choose a day with the arrow keys",
       "words": "Words practiced: {{total}}",
       "none": "No practice"
     },
     "day": {
       "today": "Today",
       "words": "Words: {{total}}",
-      "minutes": ", {{total}} min",
+      "minutes": ", {{total}} min in finished chapters",
       "review": "{{name}} (review)",
       "chapters": "{{name}}, {{total}} chapters",
       "mistakes": "Mistyped"
     },
     "practice": {
       "title": "Days with practice: {{total}}",
-      "note": "Since {{date}}. Days in the past week: {{days}}.",
+      "note": "Since {{date}}.",
+      "recent": " Days in the past week: {{days}}.",
       "range": "Time range",
       "pastYear": "Past year"
     },
     "hours": {
-      "title": "You mostly practice from {{start}} to {{end}}",
+      "mostly": "You mostly practice from {{start}} to {{end}}",
+      "most": "Your busiest hours: {{start}} to {{end}}",
       "note": "{{share}} of your words are from these hours. A larger circle means more words.",
       "words": "Words typed: {{total}}"
     },
@@ -235,7 +238,7 @@
       "emptyNote": "After a few more weeks, your progress will show up here.",
       "faster": "{{value}} WPM faster than at first",
       "recent": "Your recent speed is {{value}} WPM",
-      "change": "{{first}} at first, {{recent}} now. ",
+      "change": "{{first}} on average in your first {{weeks}} weeks, {{recent}} in the latest {{weeks}}. ",
       "note": "WPM is words per minute, as on the results screen.",
       "weekly": "Speed by week",
       "best": "Your best week had {{value}} WPM.",
@@ -243,18 +246,19 @@
     },
     "accuracy": {
       "title": "Accuracy",
-      "better": "Your accuracy went up too",
-      "note": "{{first}} at first, {{recent}} now."
+      "better": "Your accuracy went up",
+      "betterToo": "Your accuracy went up too",
+      "note": "{{first}} on average in your first {{weeks}} weeks, {{recent}} in the latest {{weeks}}."
     },
     "pairs": {
       "title": "Fastest pair: {{fast}}, slowest pair: {{slow}}",
-      "note": "The time from the first letter to the second one.",
+      "note": "The usual time from the first letter to the second one.",
       "fast": "Fastest",
       "slow": "Slowest"
     },
     "pauses": {
       "title": "You pause inside these words",
-      "note": "A longer line is a longer pause, often where the spelling is not firm yet.",
+      "note": "A longer line is a longer pause. Only longer words that you practiced at least twice.",
       "tip": "{{time}} on average"
     },
     "hands": {
@@ -269,10 +273,10 @@
       "missed": "{{letter}} is your most mistyped key",
       "missedNote": "About {{total}} in 100 are wrong. Most mistakes: {{finger}}.",
       "slowest": "{{letter}} is your slowest key",
-      "slowestNote": "It takes {{time}} on average. Slowest finger: {{finger}}.",
+      "slowestNote": "It usually takes {{time}} after the letter before it. Slowest finger: {{finger}}.",
       "perfect": "No mistakes yet",
       "perfectNote": "Letters you mistype will be marked here.",
-      "tip": "Typed {{total}} times\n{{rate}} wrong, {{time}} on average",
+      "tip": "{{total}} times in your words\nAbout {{rate}} wrong, usually {{time}}",
       "rare": "Not typed often enough yet"
     },
     "mixUps": {

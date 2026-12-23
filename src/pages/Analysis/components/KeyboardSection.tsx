@@ -20,7 +20,6 @@ const ROW_INDENTS = ['0%', '4%', '11%']
 const MIN_KEYS = 8
 const MIX_UP_COUNT = 6
 const PRACTICE_LENGTH = 20
-const SHOWN_WORDS = 14
 
 type Mode = 'missRate' | 'time'
 
@@ -134,7 +133,7 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
     <div className="mt-9">
       <Figure title={t('analysis.mistakes.title')} note={t('analysis.mistakes.note')}>
         <ul className="flex flex-wrap gap-2">
-          {words.slice(0, SHOWN_WORDS).map((word) => (
+          {words.map((word) => (
             <li
               key={word.word}
               onPointerMove={(event) =>

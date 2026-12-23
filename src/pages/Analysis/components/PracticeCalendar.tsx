@@ -1,13 +1,17 @@
 import { formatDay, toDate } from '../format'
+import { useElementWidth } from '../hooks/useElementWidth'
 import { getMonthNames } from '../monthNames'
 import type { Stats } from '../stats/collect'
 import { getMonday, getWeekday } from '../stats/collect'
+import type { KeyboardEvent } from 'react'
+import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
-const CELL = 16
-const TOP = 20
+const MAX_CELL = 20
+const TOP = 22
+const STEPS: Record<string, number> = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }
 
-/** A chapter has 20 words. The darkest colour is for a day with five chapters. */
+/** A chapter has 20 words. The strongest colour is for a day with five chapters. */
 const getLevel = (count: number) => (count === 0 ? 0 : count < 20 ? 1 : count < 50 ? 2 : count < 100 ? 3 : 4)
 
 type PracticeCalendarProps = {
@@ -21,45 +25,61 @@ type PracticeCalendarProps = {
 
 export default function PracticeCalendar({ days, range: [first, last], today, selectedDay, onSelect }: PracticeCalendarProps) {
   const { t } = useTranslation()
+  const ref = useRef<HTMLDivElement>(null)
+  const width = useElementWidth(ref)
   const start = getMonday(first)
   const getColumn = (day: number) => Math.floor((day - start) / 7)
-  const columns = getColumn(last) + 1
+  const cell = Math.min(MAX_CELL, width / (getColumn(last) + 1))
+  const size = cell * 0.82
+
+  const onKeyDown = (event: KeyboardEvent) => {
+    const step = STEPS[event.key]
+    if (!step || event.metaKey || event.ctrlKey || event.altKey) return
+    event.preventDefault()
+    const day = selectedDay + step
+    if (day >= start && day <= last) onSelect(day)
+  }
 
   return (
-    <svg
-      role="img"
+    <div
+      ref={ref}
+      // One stop for the keyboard instead of one for each day. The details beside it are read out when they change.
+      role="application"
       aria-label={t('analysis.calendar.label')}
-      viewBox={`0 0 ${columns * CELL - 3} ${TOP + 7 * CELL - 3}`}
-      className="block w-full overflow-visible"
-      // A short calendar must not have larger squares than a long one.
-      style={{ maxWidth: columns < 40 ? columns * 20 : undefined }}
+      tabIndex={0}
+      onKeyDown={onKeyDown}
+      className="rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-4 dark:focus-visible:ring-offset-gray-900"
+      style={{ height: TOP + 7 * cell }}
     >
-      {getMonthNames(start, last - 14, 12).map(({ x, text }) => (
-        <text key={x} x={Math.ceil((x - start) / 7) * CELL} y={11}>
-          {text}
-        </text>
-      ))}
-      {Array.from({ length: last - start + 1 }, (_, i) => start + i).map((day) => {
-        const count = days.get(day)?.words.size ?? 0
-        const date = formatDay(day, toDate(day).getUTCFullYear() === toDate(today).getUTCFullYear() ? day : today)
-        return (
-          <rect
-            key={day}
-            x={getColumn(day) * CELL}
-            y={TOP + getWeekday(day) * CELL}
-            width={CELL - 3}
-            height={CELL - 3}
-            rx={3}
-            fill={`var(--level-${getLevel(count)})`}
-            stroke={day === selectedDay ? 'var(--accent)' : 'transparent'}
-            strokeWidth={2}
-            data-day={day}
-            data-tip={`${date}\n${count > 0 ? t('analysis.calendar.words', { total: count }) : t('analysis.calendar.none')}`}
-            className="cursor-pointer"
-            onClick={() => onSelect(day)}
-          />
-        )
-      })}
-    </svg>
+      <svg width={width} height={TOP + 7 * cell} className="block overflow-visible">
+        {/* The month of the first day has a name too when it starts with it. */}
+        {getMonthNames(start - 1, last - 14, 12).map(({ x, text }) => (
+          <text key={x} x={Math.ceil((x - start) / 7) * cell} y={12}>
+            {text}
+          </text>
+        ))}
+        {Array.from({ length: last - start + 1 }, (_, i) => start + i).map((day) => {
+          const count = days.get(day)?.words.size ?? 0
+          const date = formatDay(day, toDate(day).getUTCFullYear() === toDate(today).getUTCFullYear() ? day : today)
+          return (
+            <rect
+              key={day}
+              x={getColumn(day) * cell}
+              y={TOP + getWeekday(day) * cell}
+              width={size}
+              height={size}
+              rx={size * 0.22}
+              fill={`var(--level-${getLevel(count)})`}
+              stroke={day === selectedDay ? 'var(--accent)' : 'transparent'}
+              strokeWidth={2}
+              data-day={day}
+              data-tip={`${date}\n${count > 0 ? t('analysis.calendar.words', { total: count }) : t('analysis.calendar.none')}`}
+              className="cursor-pointer"
+              onClick={() => onSelect(day)}
+            />
+          )
+        })}
+      </svg>
+    </div>
   )
 }

@@ -1,3 +1,5 @@
+import Plot from './Plot'
+
 type Point = { x: number; y: number; tip: string; label?: string }
 
 type LineChartProps = {
@@ -9,33 +11,41 @@ type LineChartProps = {
   names: { x: number; text: string }[]
 }
 
-const WIDTH = 440
-const HEIGHT = 170
+const HEIGHT = 180
 const LEFT = 42
 const RIGHT = 16
 const TOP = 18
 const BOTTOM = 26
 
-export default function LineChart({ label, points, range: [min, max], formatValue, names }: LineChartProps) {
+export default function LineChart({ label, ...props }: LineChartProps) {
+  return (
+    <Plot label={label} height={HEIGHT}>
+      {(width) => <Lines width={width} {...props} />}
+    </Plot>
+  )
+}
+
+function Lines({ width, points, range: [min, max], formatValue, names }: Omit<LineChartProps, 'label'> & { width: number }) {
   const start = points[0].x
   const length = points[points.length - 1].x - start || 1
-  const toX = (x: number) => LEFT + ((WIDTH - LEFT - RIGHT) * (x - start)) / length
+  const toX = (x: number) => LEFT + ((width - LEFT - RIGHT) * (x - start)) / length
   const toY = (y: number) => TOP + (HEIGHT - TOP - BOTTOM) * (1 - (y - min) / (max - min))
   const last = points[points.length - 1]
   const hasMarks = points.length <= 8
 
   return (
-    <svg role="img" aria-label={label} viewBox={`0 0 ${WIDTH} ${HEIGHT}`} className="block w-full overflow-visible">
+    <>
       {[min, (min + max) / 2, max].map((value) => (
         <g key={value}>
-          <line x1={LEFT} x2={WIDTH - RIGHT} y1={toY(value)} y2={toY(value)} stroke="var(--line)" />
+          <line x1={LEFT} x2={width - RIGHT} y1={toY(value)} y2={toY(value)} stroke="var(--line)" />
           <text x={LEFT - 8} y={toY(value) + 4} textAnchor="end">
             {formatValue(value)}
           </text>
         </g>
       ))}
       {names.map(({ x, text }) => (
-        <text key={x} x={toX(x)} y={HEIGHT - 4} textAnchor="middle">
+        // A name below the last point has no space on its right.
+        <text key={x} x={x === last.x ? width : toX(x)} y={HEIGHT - 4} textAnchor={x === last.x ? 'end' : 'middle'}>
           {text}
         </text>
       ))}
@@ -63,6 +73,6 @@ export default function LineChart({ label, points, range: [min, max], formatValu
         const right = i === points.length - 1 ? toX(x) + 8 : (toX(points[i + 1].x) + toX(x)) / 2
         return <rect key={x} x={left} y={0} width={right - left} height={HEIGHT - BOTTOM} fill="transparent" data-tip={tip} />
       })}
-    </svg>
+    </>
   )
 }

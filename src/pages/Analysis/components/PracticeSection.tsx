@@ -20,7 +20,7 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
     const count = thisYear - toDate(first).getUTCFullYear()
     return {
       first,
-      last: Math.max(...practiced),
+      last: Math.max(...practiced.filter((day) => day <= today), first),
       years: today - first > YEAR ? Array.from({ length: count }, (_, i) => thisYear - 1 - i) : [],
       recentCount: practiced.filter((day) => day > today - 7 && day <= today).length,
     }
@@ -29,23 +29,33 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
   /** 0 is the past year. */
   const [year, setYear] = useState(0)
   const [selectedDay, setSelectedDay] = useState(Math.min(last, today))
-  const range: [number, number] =
+  const getRange = (year: number): [number, number] =>
     year > 0
       ? [Date.UTC(year, 0, 1) / 86_400_000, Date.UTC(year, 11, 31) / 86_400_000]
       : [today - (today - first < HALF_YEAR ? HALF_YEAR : YEAR), today]
+  const range = getRange(year)
+
+  const selectYear = (year: number) => {
+    const [start, end] = getRange(year)
+    setYear(year)
+    // The last day with practice, or an empty one in a year without any.
+    setSelectedDay(Math.max(...Array.from(days.keys()).filter((day) => day <= end), start))
+  }
 
   return (
     <Section
       id="stats-practice"
       title={t('analysis.practice.title', { total: formatNumber(days.size) })}
-      note={t('analysis.practice.note', { date: formatDay(first, today), days: recentCount })}
+      note={`${t('analysis.practice.note', { date: formatDay(first, today) })}${
+        recentCount > 0 ? t('analysis.practice.recent', { days: recentCount }) : ''
+      }`}
       actions={
         years.length > 0 && (
           <Switch
             label={t('analysis.practice.range')}
             value={year}
             options={[{ value: 0, name: t('analysis.practice.pastYear') }, ...years.map((value) => ({ value, name: `${value}` }))]}
-            onChange={setYear}
+            onChange={selectYear}
           />
         )
       }

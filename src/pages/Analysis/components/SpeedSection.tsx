@@ -70,8 +70,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
   const weeks = trend.weeks.slice(-MAX_WEEKS)
   const [firstSpeed, recentSpeed] = [trend.first, trend.recent].map((week) => Math.round(getSpeed(week)))
   const [firstAccuracy, recentAccuracy] = [trend.first, trend.recent].map(getAccuracy)
-  const isFaster = recentSpeed > firstSpeed
-  const isMoreAccurate = Math.round(recentAccuracy * 1000) > Math.round(firstAccuracy * 1000)
+  const { isFaster, isMoreAccurate, length } = trend
   const maxSpeed = Math.ceil(Math.max(...weeks.map(getSpeed)) / 10) * 10
   const minAccuracy = Math.max(0, Math.min(0.95, Math.floor(Math.min(...weeks.map(getAccuracy)) * 20) / 20))
   const names = getMonthNames(weeks[0].day, weeks[weeks.length - 1].day, 6)
@@ -83,10 +82,13 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
       title={
         isFaster ? t('analysis.speed.faster', { value: recentSpeed - firstSpeed }) : t('analysis.speed.recent', { value: recentSpeed })
       }
-      note={`${isFaster ? t('analysis.speed.change', { first: firstSpeed, recent: recentSpeed }) : ''}${t('analysis.speed.note')}`}
+      note={`${t('analysis.speed.change', { weeks: length, first: firstSpeed, recent: recentSpeed })}${t('analysis.speed.note')}`}
     >
       <Columns>
-        <Figure title={t('analysis.speed.weekly')} note={t('analysis.speed.best', { value: Math.round(Math.max(...weeks.map(getSpeed))) })}>
+        <Figure
+          title={t('analysis.speed.weekly')}
+          note={t('analysis.speed.best', { value: Math.round(Math.max(...trend.weeks.map(getSpeed))) })}
+        >
           <LineChart
             label={t('analysis.speed.weekly')}
             range={[0, maxSpeed]}
@@ -100,8 +102,12 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
           />
         </Figure>
         <Figure
-          title={t(isMoreAccurate ? 'analysis.accuracy.better' : 'analysis.accuracy.title')}
-          note={t('analysis.accuracy.note', { first: formatPercent(firstAccuracy, 1), recent: formatPercent(recentAccuracy, 1) })}
+          title={t(!isMoreAccurate ? 'analysis.accuracy.title' : isFaster ? 'analysis.accuracy.betterToo' : 'analysis.accuracy.better')}
+          note={t('analysis.accuracy.note', {
+            weeks: length,
+            first: formatPercent(firstAccuracy, 1),
+            recent: formatPercent(recentAccuracy, 1),
+          })}
         >
           <LineChart
             label={t('analysis.accuracy.title')}
