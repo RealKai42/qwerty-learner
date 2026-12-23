@@ -105,7 +105,9 @@ test('the English interface has its own introduction', async ({ page }) => {
 test('the introduction invites to donate, and Escape only closes the invitation', async ({ page }) => {
   await page.goto('/about')
   const confirm = page.getByRole('button', { name: '我已支持' })
-  for (const button of await page.getByRole('main').getByRole('button', { name: '支持我们' }).all()) {
+  const buttons = page.getByRole('main').getByRole('button', { name: '支持我们' })
+  await expect(buttons).toHaveCount(2)
+  for (const button of await buttons.all()) {
     await button.click()
     await expect(confirm).toBeVisible()
     // On a computer the codes are enough.
