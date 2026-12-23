@@ -33,7 +33,7 @@ const UNDO_DURATION = 6000
 // A dictionary that was removed has no language any more. Its mistakes stay with the English ones.
 const getLanguage = ({ dict }: groupedWordRecords): LanguageType => idDictionaryMap[dict]?.language ?? 'en'
 
-export function ErrorBook() {
+export default function ErrorBook() {
   const { t } = useTranslation()
   const [groupedRecords, setGroupedRecords] = useState<groupedWordRecords[]>()
 

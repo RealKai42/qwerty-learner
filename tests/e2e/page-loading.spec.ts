@@ -1,0 +1,111 @@
+import { type Page, expect, readWord, test } from './setup'
+import { readFileSync } from 'node:fs'
+
+/** Resolves when the pages next to the practice have been downloaded in the background. */
+async function openPractice(page: Page) {
+  const scripts: string[] = []
+  page.on('requestfinished', (request) => {
+    if (/\/assets\/.*\.js$/.test(request.url())) scripts.push(request.url())
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expect.poll(() => scripts.length).toBeGreaterThanOrEqual(4)
+  await page.waitForTimeout(500)
+}
+
+/** Counts how often the loading screen is put on the page. */
+async function watchLoadingScreen(page: Page) {
+  await page.evaluate(() => {
+    const target = window as Window & { __loadingScreens?: number }
+    target.__loadingScreens = 0
+    new MutationObserver((changes) => {
+      for (const { addedNodes } of changes) {
+        for (const node of addedNodes) {
+          if (node instanceof Element && node.matches('.fixed.inset-0') && node.querySelector('[role="status"]')) {
+            target.__loadingScreens = (target.__loadingScreens ?? 0) + 1
+          }
+        }
+      }
+    }).observe(document.body, { childList: true, subtree: true })
+  })
+  return () => page.evaluate(() => (window as Window & { __loadingScreens?: number }).__loadingScreens)
+}
+
+test('the pages next to the practice open without a loading screen, also without a connection', async ({ page }) => {
+  await openPractice(page)
+  const loadingScreens = await watchLoadingScreen(page)
+  await page.context().setOffline(true)
+
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('button', { name: '查看生词本' }).click()
+  await expect(page.getByRole('heading', { name: '生词本' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('link', { name: 'CET-4' }).click()
+  await expect(page.getByRole('button', { name: /^CET-6 大学/ })).toBeVisible()
+  expect(await loadingScreens()).toBe(0)
+})
+
+test('the error book is loaded again when its download in the background has failed', async ({ page }) => {
+  await page.goto('/')
+  // The script of the practice is there. Everything after it fails.
+  let isMissing = true
+  let failures = 0
+  await page.route('**/assets/*.js', (route) => {
+    if (!isMissing) return route.continue()
+    failures += 1
+    return route.abort()
+  })
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expect.poll(() => failures).toBeGreaterThanOrEqual(3)
+  isMissing = false
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await expect(page.getByText('还没有错词')).toBeVisible()
+})
+
+test('exports the error book, and says so when the export cannot be loaded', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await page.keyboard.type('z')
+  await page.waitForTimeout(400)
+  await page.keyboard.type('cancel', { delay: 60 })
+  await expect.poll(() => readWord(page)).toBe('explosive')
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await expect(page.getByText('cancel', { exact: true })).toBeVisible()
+  const exportAs = async (format: RegExp) => {
+    await page.getByRole('button', { name: '导出' }).click()
+    await page.getByRole('menuitem', { name: format }).click()
+  }
+
+  const messages: string[] = []
+  page.on('dialog', (dialog) => {
+    messages.push(dialog.message())
+    return dialog.accept()
+  })
+  const pattern = '**/assets/xlsx-*.js'
+  await page.route(pattern, (route) => route.abort())
+  await exportAs(/CSV/i)
+  await expect.poll(() => messages).toEqual(['导出失败，请重试'])
+
+  // Some browsers remember that a script has failed until the page is refreshed.
+  await page.unroute(pattern)
+  await page.reload()
+  await expect(page.getByText('cancel', { exact: true })).toBeVisible()
+  const download = page.waitForEvent('download')
+  await exportAs(/CSV/i)
+  const csv = readFileSync(await (await download).path(), 'utf8')
+  expect(csv).toContain('cancel')
+  expect(csv).toContain('CET-4')
+})
+
+test('a phone gets its own page', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/')
+  await expect(page).toHaveURL(/mobile/)
+  await expect(page.getByRole('heading', { name: 'Qwerty Learner' }).first()).toBeVisible()
+})
