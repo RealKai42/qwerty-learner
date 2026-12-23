@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>预览数据统计页</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;max-width:34rem;margin:12vh auto;padding:0 1.5rem;color:#1f1f23;background:#fff}
+h1{font-size:1.6rem;margin:0 0 .3rem}p{color:#6b6b75;margin:.3rem 0 1.2rem}
+button{display:block;width:100%;text-align:left;font:inherit;padding:.9rem 1.1rem;margin:.6rem 0;border:1px solid #e6e6ea;border-radius:.7rem;background:#fff;color:inherit;cursor:pointer}
+button:hover{background:#f6f6f8}button:disabled{opacity:.5;cursor:default}b{display:block}small{color:#6b6b75;font-size:.9rem}label{display:block;margin:1rem 0}
+#own{display:none;padding:.8rem 1.1rem;border-radius:.7rem;background:#fff6e5}
+@media(prefers-color-scheme:dark){body,button{background:#191919;color:#eee}button{border-color:#3a3a3f}button:hover{background:#242427}#own{background:#3a2f18}}
+</style>
+<h1>预览数据统计页</h1>
+<p>选一种用户，写入模拟的练习记录，然后打开数据统计。想换一种，再回到这个页面。</p>
+<div id="own"><span></span><label><input type="checkbox"> 可以替换掉这些记录</label></div>
+<button data-user="new"><b>刚用了几天</b><small>数据还少，不够的图不显示</small></button>
+<button data-user="mid"><b>练了 8 个月</b><small>全部的图都有</small></button>
+<button data-user="long"><b>练了两年</b><small>可以切换往年的日历</small></button>
+<button data-user="none"><b>还没有练过</b><small>空页面</small></button>
+<p id="status" role="status"></p>
+<script>
+const USERS={new:[4,{p:1,perDay:1}],mid:[240,{}],long:[720,{p:.46,perDay:1.5}]};
+const MARK='previewSeed';
+let s=7;const R=()=>(s=(s*1103515245+12345)&0x7fffffff)/0x7fffffff;
+const hash=x=>[...x].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+const F={};['qaz','wsx','edc','rfvtgb','yhnujm','ik','ol','p'].forEach((k,i)=>[...k].forEach(l=>F[l]=i));const slow=[1.45,1.25,1,.9,.92,1,1.12,1.4];
+const pair=(a,b)=>{const f=F[a],g=F[b];if(f==null||g==null)return 1.2;let m=slow[g];if(a===b)m*=.8;else if(f===g)m*=1.4;else if((f<4)!==(g<4))m*=.85;return m*(.88+hash(a+b)%25/100)};
+const clean=async f=>(await(await fetch('/dicts/'+f)).json()).filter(w=>/^[a-z]+$/i.test(w.name));
+async function simulate(days,{perDay=2,now=new Date(),p=.62}={}){
+ s=7;
+ const cet=await clean('CET4_T.json'),ky=await clean('KaoYan_2024.json');
+ const snaps=[];const wr=[],cr=[];const seen=new Map();let ci=0,ki=0;
+ const conf={e:'rw',i:'ou',a:'se',r:'et',t:'ry',n:'mb',m:'n',c:'vx',v:'cb',o:'ip',s:'ad',u:'iy',l:'k;',h:'gj',p:'o',b:'vn',y:'tu',g:'fh',f:'dg',w:'eq',q:'w',x:'cz',z:'x',j:'hk',k:'jl',d:'sf'};
+ const hard={v:3,b:2.6,x:2.5,q:2,p:1.8,y:1.6,c:1.5,i:1.4,z:2,m:1.3};
+ for(let d=days;d>=0;d--){
+  if(d%7===0){const c=[0,0,0];for(const x of seen.values())c[x.step>=4?2:x.step>=1?1:0]++;const q=new Date(now-d*864e5);snaps.push([q.getTime(),...c])}
+  const day=new Date(now-d*864e5);const k=1-d/days;
+  const wk=[0,6].includes(day.getDay());const gap=(d>150&&d<166)||(d>62&&d<71);
+  if(gap||(d>0&&R()>(wk?p-.12:p)))continue;
+  const wkd=[0,6].includes(day.getDay());const hr=d===0?Math.max(0,now.getHours()-1):R()<.62?20+Math.floor(R()*3):wkd&&R()<.6?10+Math.floor(R()*2):R()<.5?12:[8,15,17,18,19,23][Math.floor(R()*6)];let t=Math.floor(new Date(day.getFullYear(),day.getMonth(),day.getDate(),hr,Math.floor(R()*50)).getTime()/1e3);
+  const n=d===0?2:1+Math.floor(R()*perDay*1.7);const chs=[];
+  for(let c=0;c<n;c++){const useK=(ci+1)*20>cet.length;const dict=useK?'kaoyan_2024':'cet4';const L=useK?ky:cet;const i=useK?ki++:ci++;chs.push({dict,ch:i,words:L.slice(i*20,i*20+20)})}
+  // review of words that are due
+  const td=Math.floor(day/864e5);const due=[...seen.values()].filter(x=>x.due<=td&&x.due<1e8).sort((a,b)=>b.due-a.due).slice(0,20);
+  if(due.length&&R()<(d<60?.8:.35))chs.push({dict:due[0].dict,ch:-1,words:due.map(x=>x.w)});
+  for(const c of chs){let ok=0,bad=0,time=0,first=0;
+   for(const w of c.words){const m={};let wc=0;const T=[];
+    const o0=seen.get(w.name),gapD=o0?td-o0.last:0,fg=o0?1+.75*Math.log2(1+gapD):1.35,hp=hash(w.name)%5===0&&w.name.length>6?2+hash(w.name+'x')%(w.name.length-3):-1;[...w.name].forEach((l,i)=>{const lo=l.toLowerCase();const pe=.017*(hard[lo]||1)*(1.7-k)*(w.name.length>8?1.5:1)*fg*.62;if(R()<pe){wc++;const o=conf[lo]||'e';m[i]=[o[Math.floor(R()*o.length)]]}
+     if(i)T.push(Math.round((330-150*Math.sqrt(k))*(.6+R()*.9)*pair(w.name[i-1].toLowerCase(),lo)+(i===hp?380+R()*420:0)))});
+    time+=T.reduce((a,b)=>a+b,0)/1e3+1.1-.4*k+wc*2;ok+=w.name.length;bad+=wc;if(!wc)first++;
+    wr.push({word:w.name,timeStamp:t+Math.round(time),dict:c.dict,chapter:c.ch,timing:T,wrongCount:wc,mistakes:m});
+    const old=seen.get(w.name);const IV=[1,2,4,7,15,30];let step=0;if(old&&!wc){step=td>=old.due?old.step+1:old.step}
+    seen.set(w.name,{w,dict:c.dict,step,due:old&&!wc&&td<old.due?old.due:(step>5?1e9:td+IV[step]),bad:(old?.bad||0)+wc,last:td});}
+   cr.push({dict:c.dict,chapter:c.ch,timeStamp:t+Math.round(time),time:Math.round(time),correctCount:ok,wrongCount:bad,wordCount:c.words.length,correctWordIndexes:Array.from({length:first},(_,i)=>i),wordNumber:c.words.length,wordRecordIds:[]});
+   t+=Math.round(time)+40}
+ }
+ return{wr,cr}}
+
+const $=q=>document.querySelector(q),buttons=[...document.querySelectorAll('button')];
+const say=t=>{$('#status').textContent=t};
+const wait=q=>new Promise((s,j)=>{q.onsuccess=()=>s(q.result);q.onerror=()=>j(q.error)});
+// Only the app creates the database, so that its version is right.
+async function openDb(){
+ const has=async()=>(await indexedDB.databases()).some(d=>d.name==='RecordDB');
+ if(!await has()){
+  const f=document.createElement('iframe');f.src='/error-book';f.style.cssText='position:fixed;left:0;top:0;width:900px;height:600px;opacity:0;pointer-events:none';document.body.append(f);
+  for(let i=0;i<300&&!await has();i++)await new Promise(s=>setTimeout(s,100));
+  await new Promise(s=>setTimeout(s,500));f.remove();
+  if(!await has())throw Error('没能打开网站，请先打开首页再回来');
+ }
+ return wait(indexedDB.open('RecordDB'));
+}
+const STORES=['wordRecords','chapterRecords'];
+async function check(){
+ const db=await openDb();const n=await wait(db.transaction('wordRecords').objectStore('wordRecords').count());db.close();
+ const isOwn=n>0&&!localStorage.getItem(MARK);
+ $('#own').style.display=isOwn?'block':'none';$('#own span').textContent=`这个网址里已经有 ${n} 条练习记录，不是示例数据。写入示例会把它们删掉。`;
+ buttons.forEach(b=>b.disabled=isOwn&&!$('#own input').checked);
+}
+$('#own input').addEventListener('change',()=>check());
+buttons.forEach(b=>b.disabled=true);
+buttons.forEach(b=>b.addEventListener('click',async()=>{
+ buttons.forEach(x=>x.disabled=true);say('正在写入…');
+ try{
+  const user=b.dataset.user;const {wr,cr}=user==='none'?{wr:[],cr:[]}:await simulate(...USERS[user]);
+  const db=await openDb();const t=db.transaction(STORES,'readwrite');
+  STORES.forEach((n,i)=>{const o=t.objectStore(n);o.clear();[wr,cr][i].forEach(x=>o.add(x))});
+  await new Promise((s,j)=>{t.oncomplete=s;t.onerror=()=>j(t.error)});db.close();
+  localStorage.setItem(MARK,user);localStorage.removeItem('dailyReview');location.href='/analysis';
+ }catch(e){say('没有写入：'+e.message);check()}
+}));
+// Coming back with the back button shows the page as it was.
+addEventListener('pageshow',()=>{say('');check().catch(e=>say(e.message))});
+</script>
+</html>
