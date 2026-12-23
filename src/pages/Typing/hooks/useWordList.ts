@@ -1,6 +1,6 @@
 import { CHAPTER_LENGTH } from '@/constants'
 import { currentChapterAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
-import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
+import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { Word, WordWithIndex } from '@/typings/index'
 import { toTransList, wordListFetcher } from '@/utils/wordListFetcher'
 import { useAtom, useAtomValue } from 'jotai'
@@ -27,14 +27,14 @@ export function useWordList(): UseWordListResult {
     setCurrentChapter(0)
   }
 
-  const { words: wordBookWords } = useAtomValue(wordBookPracticeAtom)
-  const isWordBook = currentDictInfo.id === WORD_BOOK_ID
+  const { words: listWords } = useAtomValue(wordBookPracticeAtom)
+  const isPracticeList = isPracticeListId(currentDictInfo.id)
 
   const isFirstChapter = !isReviewMode && currentDictInfo.id === 'cet4' && currentChapter === 0
-  const { data: dictWordList, error, isLoading, mutate } = useSWR(isWordBook ? null : currentDictInfo.url, wordListFetcher)
+  const { data: dictWordList, error, isLoading, mutate } = useSWR(isPracticeList ? null : currentDictInfo.url, wordListFetcher)
   // These words do not come from the dictionary. Its arrival must not restart a chapter that the user already types.
   const hasOwnWords = isFirstChapter || isReviewMode
-  const wordList = hasOwnWords ? undefined : isWordBook ? wordBookWords : dictWordList
+  const wordList = hasOwnWords ? undefined : isPracticeList ? listWords : dictWordList
 
   const words: WordWithIndex[] = useMemo(() => {
     let newWords: Word[]

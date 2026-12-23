@@ -92,6 +92,10 @@
     "dictionary": "Dictionary"
   },
   "errorBook": {
+    "back": "Back to mistake book",
+    "preparing": "Preparing...",
+    "practiceFailed": "A dictionary could not be loaded. Check your connection and try again",
+    "nothingToPractice": "These words are no longer in their dictionaries, so they can't be practiced",
     "exportFailed": "Export failed. Please try again",
     "exporting": "Exporting...",
     "export": "Export",
