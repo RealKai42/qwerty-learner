@@ -171,17 +171,17 @@
     "stageDetail": {
       "0": "Not yet right again on a later day, or mistyped since",
       "1": "Right again on a later day, not learned yet",
-      "2": "Right again after 1, 2, 4 and 7 days in turn"
+      "2": "Right again after at least 1, 2, 4 and 7 days in turn"
     },
     "words": {
       "title": "Words practiced: {{total}}",
       "remembered": "{{total}} were right again on a later day. ",
       "note": "Every dot is a word, in the order you first practiced them.",
-      "stages": "A word is learned once it was right at once after 1, 2, 4 and 7 days in turn. A mistake or a look at the answer starts it over. Typing a word you can see counts too."
+      "stages": "A word is learned once it was right at once after at least 1, 2, 4 and 7 days in turn. A mistake or a look at the answer starts it over. Typing a word you can see counts too."
     },
     "totals": {
       "letters": "Letters typed",
-      "time": "Time in finished chapters",
+      "time": "Time in finished practice",
       "hours": "hours",
       "minutes": "minutes",
       "clean": "Words never mistyped"
@@ -215,7 +215,7 @@
     "day": {
       "today": "Today",
       "words": "Words: {{total}}",
-      "minutes": ", {{total}} min in finished chapters",
+      "minutes": ", {{total}} min in finished practice",
       "review": "{{name}} (review)",
       "chapters": "{{name}}, {{total}} chapters",
       "mistakes": "Mistyped"

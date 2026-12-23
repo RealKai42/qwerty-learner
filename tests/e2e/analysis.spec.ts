@@ -187,7 +187,7 @@ test('the calendar opens a day, first the last one with practice', async ({ page
     return Math.floor(now.getTime() / 86_400_000 - now.getTimezoneOffset() / 1440)
   })
   await practice.locator(`[data-day="${day - 5}"]`).click()
-  await expect(detail).toContainText('2 个单词，练完的章节用了 2 分钟')
+  await expect(detail).toContainText('2 个单词，练完的部分用了 2 分钟')
   await expect(detail).toContainText('CET-4 第 1 章')
   await expect(detail.getByRole('listitem')).toHaveText(['cancel'])
   await practice.locator(`[data-day="${day}"]`).click()
@@ -197,6 +197,10 @@ test('the calendar opens a day, first the last one with practice', async ({ page
   await page.keyboard.press('ArrowUp')
   await page.keyboard.press('ArrowUp')
   await expect(detail).toContainText('1 个单词')
+  // Enter leaves the page, but not from the calendar.
+  await page.keyboard.press('Enter')
+  await page.waitForTimeout(300)
+  await expect(detail).toBeVisible()
 })
 
 test('the speed is the one of the results screen, and only a gain is a headline', async ({ page }) => {
