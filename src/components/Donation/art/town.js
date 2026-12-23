@@ -505,11 +505,13 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
       // 汉字占一个字宽，字母约占半个。
       const w = [...spot.label].reduce((sum, c) => sum + (c > '⺀' ? 1 : 0.53), 0) * size + 48
       const top = Y - u * 1.95
+      // 月亮在右边，所以标签靠左，但仍盖住指向窗户的线。
+      const right = Math.max(X + 24, Math.min(X + 80, ox + 190))
       s += `<g fill="none" stroke="#fff" stroke-width="4"><path d="M${X} ${Y - 18}V${
         top + 30
-      }"/><circle cx="${X}" cy="${Y}" r="18"/><circle class="ring" cx="${X}" cy="${Y}" r="18"/></g><rect x="${X - w / 2}" y="${
+      }"/><circle cx="${X}" cy="${Y}" r="18"/><circle class="ring" cx="${X}" cy="${Y}" r="18"/></g><rect x="${right - w}" y="${
         top - 30
-      }" width="${w}" height="66" rx="22" fill="#fff"/><text x="${X}" y="${
+      }" width="${w}" height="66" rx="22" fill="#fff"/><text x="${right - w / 2}" y="${
         top + 14
       }" font-size="${size}" font-weight="500" text-anchor="middle" fill="#23255A">${spot.label}</text>`
     }

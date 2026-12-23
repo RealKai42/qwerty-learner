@@ -237,9 +237,9 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                         <IconX className="h-5 w-5" />
                       </button>
                     </div>
-                    <div className="grid min-h-[548px] overflow-hidden rounded-[22px] min-[850px]:grid-cols-[340px_460px]">
+                    <div className="grid min-h-[548px] min-[850px]:grid-cols-[340px_460px]">
                       <ReasonPicture reason={reason} stats={stats} town={town} isSpecial={isSpecialAmount(amount)} />
-                      <div className="flex flex-col px-8 pb-5 pt-[26px]">
+                      <div className="flex flex-col px-8 pt-[26px]">
                         <Dialog.Title
                           className={`text-[25px] font-semibold leading-[1.35] min-[850px]:pr-6 ${
                             // The font of the title only has the characters of the fixed texts.
@@ -292,7 +292,8 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                         </div>
                         <p className="mt-2 text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t('donate.hint')}</p>
 
-                        <div className="mt-auto flex items-center pt-2">
+                        {/* It stays in view too. */}
+                        <div className="sticky bottom-0 mt-auto flex items-center rounded-b-[22px] bg-white pb-5 pt-2 dark:bg-gray-800">
                           <button ref={laterRef} type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
                             {t(scene ? 'donate.later' : 'common.close')}
                           </button>
