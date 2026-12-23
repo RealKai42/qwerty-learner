@@ -232,3 +232,18 @@ test.describe('letters that an English keyboard cannot type', () => {
     })
   }
 })
+
+test('Backspace never leaves the practice', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await page.evaluate(() => {
+    const target = window as Window & { __prevented?: boolean }
+    // Runs after the listener of the page.
+    window.addEventListener('keydown', (event) => setTimeout(() => (target.__prevented = event.defaultPrevented)))
+  })
+  await page.keyboard.press('Backspace')
+  await expect.poll(() => page.evaluate(() => (window as Window & { __prevented?: boolean }).__prevented)).toBe(true)
+  await expect.poll(() => readWord(page)).toBe('cancel')
+})
