@@ -1,0 +1,52 @@
+.ring {
+  animation: ring 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s backwards;
+}
+
+@keyframes ring {
+  from {
+    stroke-dasharray: 0 100;
+  }
+}
+
+.chip {
+  animation: chip 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+@keyframes chip {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}
+
+.shake {
+  animation: shake 1.5s ease-in-out 1s 2;
+}
+
+@keyframes shake {
+  10%,
+  20% {
+    transform: scale(0.9) rotate(-3deg);
+  }
+
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: scale(1.1) rotate(3deg);
+  }
+
+  40%,
+  60%,
+  80% {
+    transform: scale(1.1) rotate(-3deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring,
+  .chip,
+  .shake {
+    animation: none;
+  }
+}
