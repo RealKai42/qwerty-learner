@@ -2,15 +2,16 @@ import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
-import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
+import type { PracticeListId, PracticeWord } from '@/store/wordBookAtom'
+import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { ChapterProgress } from '@/typings'
 import { getChapterName } from '@/utils'
-import type { IWordBookEntry } from '@/utils/db/record'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
 
-export function useWordBookPractice() {
+/** Practices the words of the word book or the error book, and goes back to the dictionary from before. */
+export function useListPractice() {
   const [practice, setPractice] = useAtom(wordBookPracticeAtom)
   const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
   const setCurrentChapter = useSetAtom(currentChapterAtom)
@@ -19,8 +20,7 @@ export function useWordBookPractice() {
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const navigate = useNavigate()
 
-  const isPracticing = currentDictId === WORD_BOOK_ID
-  const previous = isPracticing ? practice.previous : undefined
+  const previous = isPracticeListId(currentDictId) ? practice.previous : undefined
 
   const open = useCallback(
     (dictId: string, chapter: number, progress: ChapterProgress | null) => {
@@ -35,11 +35,12 @@ export function useWordBookPractice() {
   )
 
   const start = useCallback(
-    (words: IWordBookEntry[]) => {
+    (listId: PracticeListId, words: PracticeWord[]) => {
       const dict = currentPlace && idDictionaryMap[currentPlace.dictId]
+      // From one list to the other, the way back still leads to the dictionary.
       const previous = dict && { ...currentPlace, name: `${getDictionaryName(dict)} ${getChapterName(dict, currentPlace.chapter)}` }
       setPractice({ words, previous })
-      open(WORD_BOOK_ID, 0, null)
+      open(listId, 0, null)
     },
     [currentPlace, open, setPractice],
   )

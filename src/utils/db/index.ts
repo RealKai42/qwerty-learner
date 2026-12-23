@@ -3,7 +3,7 @@ import { ChapterRecord, ReviewRecord, WordRecord } from './record'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
-import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
+import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useAtomValue } from 'jotai'
@@ -105,9 +105,9 @@ export function useSaveWordRecord() {
         timing.push(diff)
       }
 
-      // Word book practice counts for the dictionary of the word, so mistakes
+      // Practice of the word book or the error book counts for the dictionary of the word, so mistakes
       // show up in its error book and review. Like a review, it has no chapter.
-      const sourceDict = dictID === WORD_BOOK_ID ? wordBookPractice.words.find((item) => item.name === word)?.dict : undefined
+      const sourceDict = isPracticeListId(dictID) ? wordBookPractice.words.find((item) => item.name === word)?.dict : undefined
       const wordRecord = new WordRecord(
         word,
         sourceDict ?? dictID,

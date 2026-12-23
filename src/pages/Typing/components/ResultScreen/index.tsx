@@ -18,7 +18,7 @@ import {
   reviewModeInfoAtom,
   wordDictationConfigAtom,
 } from '@/store'
-import { WORD_BOOK_ID } from '@/store/wordBookAtom'
+import { ERROR_BOOK_ID, WORD_BOOK_ID } from '@/store/wordBookAtom'
 import type { InfoPanelType } from '@/typings'
 import { formatDuration, getChapterName, recordOpenInfoPanelAction } from '@/utils'
 import { isDialogOpen } from '@/utils/hotkeys'
@@ -53,6 +53,12 @@ const panels = [
   { type: 'community', icon: IconWechat, className: 'h-[18px] w-[18px]', color: 'hover:text-green-500 dark:hover:text-green-400' },
 ] as const
 
+/** The page and the button text to go back to a list after its last chapter. */
+const LIST_PAGES: Record<string, { path: string; back: string } | undefined> = {
+  [WORD_BOOK_ID]: { path: '/word-book', back: 'wordBook.back' },
+  [ERROR_BOOK_ID]: { path: '/error-book', back: 'errorBook.back' },
+}
+
 /** The buttons below the results are larger than the ones in the settings. */
 const LARGE = '!h-10 !px-5 !text-[15px]'
 
@@ -64,7 +70,7 @@ const ResultScreen = () => {
 
   const setWordDictationConfig = useSetAtom(wordDictationConfigAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
-  const isWordBook = currentDictInfo.id === WORD_BOOK_ID
+  const listPage = LIST_PAGES[currentDictInfo.id]
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const setInfoPanelState = useSetAtom(infoPanelStateAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
@@ -170,12 +176,12 @@ const ResultScreen = () => {
     if (!isLastChapter) {
       setCurrentChapter((old) => old + 1)
       dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
-    } else if (isWordBook) {
-      navigate('/word-book')
+    } else if (listPage) {
+      navigate(listPage.path)
     } else {
       navigate('/gallery')
     }
-  }, [dispatch, isLastChapter, isReviewMode, isWordBook, navigate, setCurrentChapter, closeAutoDictation])
+  }, [dispatch, isLastChapter, isReviewMode, listPage, navigate, setCurrentChapter, closeAutoDictation])
 
   const leaveReview = useCallback(() => {
     if (returnTo) setCurrentDictId(returnTo.dictId)
@@ -375,14 +381,14 @@ const ResultScreen = () => {
                   {t('result.others')}
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
-              ) : isLastChapter && isWordBook ? (
+              ) : isLastChapter && listPage ? (
                 <button
                   className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
                   type="button"
                   onClick={nextButtonHandler}
-                  aria-label={t('wordBook.back')}
+                  aria-label={t(listPage.back)}
                 >
-                  {t('wordBook.back')}
+                  {t(listPage.back)}
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
               ) : isLastChapter ? (
