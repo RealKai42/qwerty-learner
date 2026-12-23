@@ -1,8 +1,9 @@
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
+import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
-import { AnalysisPage, EnglishMobilePage, ErrorBookPage, GalleryPage, KnownWordsPage, MobilePage, WordBookPage } from './pages'
+import { AboutPage, AnalysisPage, EnglishAboutPage, ErrorBookPage, GalleryPage, KnownWordsPage, WordBookPage } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { loadPolyfills } from './utils/polyfills'
@@ -12,7 +13,7 @@ import 'animate.css'
 import { useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import process from 'process'
-import React, { Suspense, useEffect, useState } from 'react'
+import React, { Suspense, useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
@@ -32,18 +33,8 @@ function Root() {
     darkMode ? document.documentElement.classList.add('dark') : document.documentElement.classList.remove('dark')
   }, [darkMode])
 
-  const [isMobile, setIsMobile] = useState(window.innerWidth <= 600)
-
-  useEffect(() => {
-    const handleResize = () => {
-      // Routes already switch on this flag. Reloading here drops the
-      // current practice and, on GitHub Pages, leaves the basename.
-      setIsMobile(window.innerWidth <= 600)
-    }
-
-    window.addEventListener('resize', handleResize)
-    return () => window.removeEventListener('resize', handleResize)
-  }, [])
+  const isPhoneWidth = useIsPhoneWidth()
+  const aboutPage = i18n.language === 'en' ? <EnglishAboutPage /> : <AboutPage />
 
   return (
     <React.StrictMode>
@@ -51,7 +42,7 @@ function Root() {
         <PageErrorBoundary>
           <Suspense fallback={<Loading />}>
             <Routes>
-              {isMobile ? (
+              {isPhoneWidth ? (
                 <Route path="/*" element={<Navigate to="/mobile" replace />} />
               ) : (
                 <>
@@ -65,10 +56,9 @@ function Root() {
                   <Route path="/*" element={<Navigate to="/" />} />
                 </>
               )}
-              <Route
-                path="/mobile"
-                element={isMobile ? i18n.language === 'en' ? <EnglishMobilePage /> : <MobilePage /> : <Navigate to="/" replace />}
-              />
+              <Route path="/about" element={aboutPage} />
+              {/* Where phones land. Unlike /about, it makes room for the practice once the window is wide enough. */}
+              <Route path="/mobile" element={isPhoneWidth ? aboutPage : <Navigate to="/" replace />} />
             </Routes>
           </Suspense>
         </PageErrorBoundary>

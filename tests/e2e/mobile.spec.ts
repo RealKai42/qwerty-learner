@@ -44,7 +44,7 @@ test('the phone page copies the link for a computer', async ({ page, baseURL }) 
   // A phone always comes back to this page from the home page, so no link may go there.
   const links = await page.locator('a').evaluateAll((elements) => elements.map((element) => (element as HTMLAnchorElement).href))
   expect(links.length).toBeGreaterThan(0)
-  for (const link of links) expect(link).toMatch(/^https:\/\/(github\.com|marketplace\.visualstudio\.com)\//)
+  for (const link of links) expect(link).toMatch(/^https:\/\/(github\.com|marketplace\.visualstudio\.com|beian\.miit\.gov\.cn)\//)
 })
 
 test('the phone page shows the address when copying fails', async ({ page, baseURL }) => {
@@ -182,7 +182,7 @@ test('a touch laptop with a mouse can start with a click', async ({ page }) => {
 
 test('turning the phone moves between its page and practice', async ({ page }) => {
   await openOnTouchDevice(page, phone)
-  await expect(page.getByText('把屏幕横过来就能练习').first()).toBeVisible()
+  await expect(page.getByRole('button', { name: COPY_BUTTON }).first()).toBeVisible()
 
   await page.setViewportSize(landscapePhone)
   await expect(page.getByRole('heading', { name: '练习需要键盘', exact: true })).toBeVisible()
@@ -194,7 +194,8 @@ test('turning the phone moves between its page and practice', async ({ page }) =
 test('a narrow window on a computer asks for more width, not for another computer', async ({ page }) => {
   await page.setViewportSize({ width: 560, height: 800 })
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: '窗口太窄了' }).first()).toBeVisible()
+  await expect(page.getByText('窗口太窄了').first()).toBeVisible()
+  await expect(page.getByRole('link', { name: '开始练习' })).toHaveCount(0)
   await expect(page.getByRole('button', { name: COPY_BUTTON })).toHaveCount(0)
 
   await page.setViewportSize({ width: 1000, height: 800 })

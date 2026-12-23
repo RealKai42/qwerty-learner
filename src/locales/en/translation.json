@@ -46,6 +46,7 @@
     "communityTitle": "User community",
     "redBookTitle": "Xiaohongshu community",
     "links": {
+      "about": "About Qwerty Learner",
       "redBook": "Xiaohongshu",
       "community": "WeChat group",
       "vsc": "VS Code extension",
@@ -442,12 +443,12 @@
     "toggle": "Dictation mode",
     "mode": "Mode"
   },
+  "about": {
+    "start": "Start practicing"
+  },
   "keyboard": {
     "title": "Practice needs a keyboard",
     "detail": "Connect one and press any key to start, or open this site on a computer.",
-    "computerTitle": "Practice needs a keyboard, so open this site on a computer",
-    "computerDetail": "Send yourself the link, then open it there.",
-    "rotate": "Already have a keyboard connected? Turn your screen sideways to practice.",
     "wideTitle": "This window is too narrow",
     "wideDetail": "Make it wider to start practicing.",
     "browse": "Browse words",
