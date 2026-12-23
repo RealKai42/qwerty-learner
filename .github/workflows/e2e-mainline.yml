@@ -18,6 +18,8 @@ jobs:
           cache: yarn
       - name: Install dependencies
         run: yarn install --frozen-lockfile
+      - name: Check the dictionaries
+        run: yarn check:dicts
       - name: Install Chromium
         run: yarn playwright install --with-deps chromium
       - name: Run the mainline test

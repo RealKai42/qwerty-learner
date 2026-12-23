@@ -1,0 +1,60 @@
+// Check every dictionary registered in src/resources/dictionary.ts.
+// A word without a name crashes the typing page, so catch it before deploying.
+const fs = require('fs')
+const path = require('path')
+const ts = require('typescript')
+
+const root = path.join(__dirname, '..')
+const sourcePath = path.join(root, 'src', 'resources', 'dictionary.ts')
+const source = ts.createSourceFile(sourcePath, fs.readFileSync(sourcePath, 'utf-8'), ts.ScriptTarget.Latest, true)
+
+const entries = []
+const visit = (node) => {
+  if (ts.isObjectLiteralExpression(node)) {
+    const entry = {}
+    node.properties.forEach((property) => {
+      if (ts.isPropertyAssignment(property) && ts.isLiteralExpression(property.initializer)) {
+        entry[property.name.getText()] = property.initializer.text
+      }
+    })
+    if (entry.id && entry.url) entries.push({ ...entry, length: Number(entry.length) })
+  }
+  ts.forEachChild(node, visit)
+}
+visit(source)
+
+const errors = []
+const urlById = new Map()
+
+entries.forEach(({ id, url, length }) => {
+  // The same dictionary may be listed under two categories.
+  if (urlById.has(id) && urlById.get(id) !== url) errors.push(`${id}: the id is used by two different dictionaries`)
+  urlById.set(id, url)
+
+  let words
+  try {
+    words = JSON.parse(fs.readFileSync(path.join(root, 'public', url), 'utf-8').replace(/^\uFEFF/, ''))
+  } catch (error) {
+    errors.push(`${id}: cannot read ${url} (${error.message})`)
+    return
+  }
+  if (!Array.isArray(words)) {
+    errors.push(`${id}: ${url} is not a list of words`)
+    return
+  }
+
+  if (words.length !== length) errors.push(`${id}: length is ${length}, but ${url} has ${words.length} words`)
+  words.forEach((word, index) => {
+    const position = `${id}: word ${index + 1} in ${url}`
+    if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
+  })
+})
+
+if (entries.length === 0) errors.push('no dictionaries found')
+
+if (errors.length > 0) {
+  console.error(errors.join('\n'))
+  process.exitCode = 1
+} else {
+  console.log(`${entries.length} dictionaries are valid`)
+}
