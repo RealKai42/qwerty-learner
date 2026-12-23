@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         # Pull requests get a fast answer from Chromium. The other engines run after the merge.
-        browser: ${{ fromJSON(github.event_name == 'pull_request' && '["chromium", "firefox", "webkit"]' || '["chromium", "firefox", "webkit"]') }}
+        browser: ${{ fromJSON(github.event_name == 'pull_request' && '["chromium"]' || '["chromium", "firefox", "webkit"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
