@@ -24,6 +24,9 @@ export default function KeyEventHandler({
 
     const onKeydown = (e: KeyboardEvent) => {
       if (e.key === 'Backspace' && !e.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey) {
+        // Some browsers go back a page on this key. An IME (229) and a text field keep their own use of it.
+        const isInField = e.target instanceof HTMLElement && e.target.matches('input, textarea, [contenteditable]')
+        if (e.keyCode !== 229 && !isInField) e.preventDefault()
         handlersRef.current.updateInput({ type: 'delete', length: 1 })
         return
       }

@@ -32,6 +32,8 @@ export default function TextAreaHandler({ updateInput }: { updateInput: (updateO
   const onKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
     // The textarea is always empty, so Backspace fires no input event.
     if (e.key === 'Backspace' && !e.nativeEvent.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey) {
+      // Some browsers go back a page when there is nothing to delete. An IME (229) keeps its own use of the key.
+      if (e.keyCode !== 229) e.preventDefault()
       updateInput({ type: 'delete', length: 1 })
     }
   }
