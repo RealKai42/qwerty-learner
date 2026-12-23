@@ -63,9 +63,12 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
 
   const updateReviewRecord = useCallback(
     (state: TypingState) => {
+      const { index, words } = state.chapterData
+      // A shuffled review would come back in another order, and the index would lead to another word.
+      const order = words.map((word) => word.index)
       setReviewModeInfo((old) => ({
         ...old,
-        reviewRecord: old.reviewRecord ? { ...old.reviewRecord, index: state.chapterData.index } : undefined,
+        reviewRecord: old.reviewRecord ? { ...old.reviewRecord, index, order } : undefined,
       }))
     },
     [setReviewModeInfo],
