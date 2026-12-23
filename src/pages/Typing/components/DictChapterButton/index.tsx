@@ -45,7 +45,7 @@ export const DictChapterButton = () => {
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
         <NavLink className={CHIP} to="/gallery">
-          <span className="max-w-[8rem] truncate lg:max-w-[16rem]">{getDictionaryName(currentDictInfo)}</span>
+          <span className="max-w-[9rem] truncate lg:max-w-[16rem]">{getDictionaryName(currentDictInfo)}</span>
           {isReviewMode && <span className="shrink-0">{t('header.reviewMode')}</span>}
           <IconChevronDown className="h-3.5 w-3.5 shrink-0 text-gray-400" />
         </NavLink>

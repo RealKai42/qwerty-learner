@@ -835,3 +835,20 @@ export const dictionaryTabs: DictionaryTab[] = [
     ],
   },
 ]
+
+/** The set of each volume, and its position there. */
+export const dictionaryVolumes = new Map<string, { set: DictionarySet; index: number }>()
+const setNames = new Set<string>()
+/** Sets that share their name with an earlier one, so that only their note tells them apart. */
+export const setsWithUsedName = new Set<DictionarySet>()
+
+dictionaryTabs.forEach(({ shelves }) =>
+  shelves.forEach(({ items }) =>
+    items.forEach((item) => {
+      if (typeof item === 'string') return
+      if (setNames.has(item.name)) setsWithUsedName.add(item)
+      setNames.add(item.name)
+      item.volumes.forEach(([id], index) => dictionaryVolumes.set(id, { set: item, index }))
+    }),
+  ),
+)

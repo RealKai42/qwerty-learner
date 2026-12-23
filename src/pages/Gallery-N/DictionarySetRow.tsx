@@ -1,6 +1,5 @@
 import type { DictPractice } from './hooks/useDictPractices'
-import { getFullName } from './shelves'
-import { getShelfText } from '@/i18n/dictionary'
+import { getDictionaryName, getShelfText } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { DictionarySet } from '@/resources/dictionaryShelves'
 import type { KeyboardEvent } from 'react'
@@ -54,7 +53,7 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
           const dictionary = idDictionaryMap[id]
           const practice = practices.get(id)
           const isCurrent = id === currentDictId && !!practice
-          const details = [getFullName(dictionary), t('common.wordCount', { total: dictionary.length })]
+          const details = [getDictionaryName(dictionary), t('common.wordCount', { total: dictionary.length })]
           if (practice) {
             const progress = { done: practice.practicedChapterCount, total: dictionary.chapterCount }
             details.push(practice.isFinished ? t('gallery.finished') : t('gallery.progress', progress))

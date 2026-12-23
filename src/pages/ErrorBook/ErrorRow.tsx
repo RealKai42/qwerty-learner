@@ -40,7 +40,7 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
         <span className="line-clamp-2 min-w-0 flex-1 text-sm text-gray-600 dark:text-gray-300">
           {word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
         </span>
-        <span className="w-28 shrink-0 truncate text-right text-sm text-gray-500 dark:text-gray-400">
+        <span className="line-clamp-2 w-36 shrink-0 text-right text-sm text-gray-500 dark:text-gray-400">
           {dictInfo && getDictionaryName(dictInfo)}
         </span>
         <span className="w-24 shrink-0 text-right text-sm tabular-nums text-gray-500 dark:text-gray-400">

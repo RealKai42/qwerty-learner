@@ -57,7 +57,7 @@ export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
         </button>
       </span>
       <span className="min-w-0 flex-1 break-words text-sm text-gray-600 dark:text-gray-300">{entry.trans.join('；')}</span>
-      <span className="w-32 shrink-0 truncate text-right text-sm text-gray-500 dark:text-gray-400">
+      <span className="line-clamp-2 w-36 shrink-0 text-right text-sm text-gray-500 dark:text-gray-400">
         {dict ? getDictionaryName(dict) : entry.dict}
       </span>
       <span className="w-24 shrink-0 text-right text-sm tabular-nums text-gray-500 dark:text-gray-400">
