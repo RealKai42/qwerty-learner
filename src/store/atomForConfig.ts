@@ -1,3 +1,4 @@
+import { readStoredValue } from './readStoredValue'
 import type { WritableAtom } from 'jotai'
 import { atom } from 'jotai'
 import { atomWithStorage } from 'jotai/utils'
@@ -9,7 +10,7 @@ export default function atomForConfig<T extends Record<string, unknown>>(
   key: string,
   defaultValue: T,
 ): WritableAtom<T, [SetStateActionWithReset<T>], void> {
-  const storageAtom = atomWithStorage(key, defaultValue)
+  const storageAtom = atomWithStorage(key, readStoredValue(key, defaultValue))
   return atom((get) => {
     // Get the underlying object
     const config = get(storageAtom)

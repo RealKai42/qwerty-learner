@@ -1,4 +1,5 @@
 import atomForConfig from './atomForConfig'
+import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
 import { WORD_BOOK_ID, wordBookDictAtom } from './wordBookAtom'
 import { DISMISS_START_CARD_DATE_KEY, defaultFontSizeConfig } from '@/constants'
@@ -78,7 +79,7 @@ export const randomConfigAtom = atomForConfig('randomConfig', {
 
 export const isShowPrevAndNextWordAtom = atomWithStorage('isShowPrevAndNextWord', true)
 
-export const isIgnoreCaseAtom = atomWithStorage('isIgnoreCase', true)
+export const isIgnoreCaseAtom = atomWithStorage('isIgnoreCase', readStoredValue('isIgnoreCase', true))
 
 export const isShowAnswerOnHoverAtom = atomWithStorage('isShowAnswerOnHover', true)
 
@@ -99,7 +100,7 @@ export const hotkeyConfigAtom = atomForConfig('hotkeyConfig', defaultHotkeyConfi
 export const isTextSelectableAtom = atomWithStorage('isTextSelectable', false)
 
 // Display preference only; both spelling systems are always accepted as input.
-export const isKunreiShikiEnabledAtom = atomWithStorage('isKunreiShikiEnabled', false)
+export const isKunreiShikiEnabledAtom = atomWithStorage('isKunreiShikiEnabled', readStoredValue('isKunreiShikiEnabled', false))
 
 export const reviewModeInfoAtom = reviewInfoAtom({
   isReviewMode: false,
