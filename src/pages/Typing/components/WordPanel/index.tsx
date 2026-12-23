@@ -2,11 +2,13 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
+import KeyboardNotice from './components/KeyboardNotice'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
+import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { currentDictInfoAtom, isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, reviewModeInfoAtom } from '@/store'
 import type { Word } from '@/typings'
@@ -19,6 +21,7 @@ export default function WordPanel() {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
   const isShowPrevAndNextWord = useAtomValue(isShowPrevAndNextWordAtom)
+  const isWaitingForKeyboard = useNeedsKeyboard() && !state.isTyping
   const [wordComponentKey, setWordComponentKey] = useState(0)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
@@ -121,8 +124,9 @@ export default function WordPanel() {
         )}
       </div>
       <div className="flex w-full flex-grow flex-col items-center justify-center">
+        {isWaitingForKeyboard && <KeyboardNotice />}
         {currentWord && (
-          <div className="relative flex w-full justify-center">
+          <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
             {!state.isTyping && (
               <div className="absolute flex h-full w-full justify-center">
                 <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-sm dark:bg-gray-900/60">

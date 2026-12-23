@@ -2,8 +2,10 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
 import UndoToast from '@/components/UndoToast'
 import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
-import { currentChapterAtom, currentDictIdAtom, randomConfigAtom } from '@/store'
+import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
+import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, randomConfigAtom } from '@/store'
 import { isDialogOpen } from '@/utils/hotkeys'
+import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -19,6 +21,10 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const needsKeyboard = useNeedsKeyboard()
+  // A tap cannot start words that only a keyboard can type. A text area may still open the on-screen keyboard.
+  const isWaitingForKeyboard = needsKeyboard && !usesTextArea(language)
   const label = t(state.isTyping ? 'start.pause' : 'start.start')
 
   const onToggleIsTyping = useCallback(() => {
@@ -59,6 +65,7 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
         <button
           className={`w-16 ${state.isTyping ? SECONDARY_BUTTON : PRIMARY_BUTTON}`}
           type="button"
+          disabled={isWaitingForKeyboard && !state.isTyping}
           onClick={(e) => {
             onToggleIsTyping()
             e.currentTarget.blur()

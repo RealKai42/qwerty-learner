@@ -1,3 +1,4 @@
+import OpenOnComputer from './OpenOnComputer'
 import logo from '@/assets/logo.svg'
 
 const FEATURES = [
@@ -10,24 +11,27 @@ const FEATURES = [
 /** A short introduction for phones, where practice is not available yet. */
 export default function EnglishMobilePage() {
   return (
-    <main className="flex min-h-screen w-full flex-col items-center gap-8 bg-white px-6 py-12 text-center">
-      <img src={logo} className="h-20 w-20" alt="Qwerty Learner Logo" />
+    <main className="flex min-h-screen w-full flex-col items-center gap-8 bg-white px-5 py-12 text-center dark:bg-gray-900">
+      <img src={logo} className="h-16 w-16" alt="Qwerty Learner Logo" />
       <div>
-        <h1 className="text-3xl font-bold text-indigo-500">Qwerty Learner</h1>
-        <p className="mt-3 text-gray-600">Learn vocabulary and build typing muscle memory at the same time.</p>
+        <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100">Qwerty Learner</h1>
+        <p className="mt-3 text-gray-600 dark:text-gray-300">Learn vocabulary and build typing muscle memory at the same time.</p>
       </div>
-      <p className="w-full rounded-xl bg-indigo-50 px-5 py-4 font-medium text-indigo-600">
-        Practice needs a keyboard. Open this site in a desktop browser to start.
-      </p>
-      <ul className="flex w-full flex-col gap-4 text-left">
+      <OpenOnComputer />
+      <ul className="flex w-full flex-col gap-5 text-left">
         {FEATURES.map(({ title, description }) => (
-          <li key={title} className="rounded-xl bg-gray-50 px-5 py-4">
-            <h2 className="font-semibold text-gray-900">{title}</h2>
-            <p className="mt-1 text-sm text-gray-600">{description}</p>
+          <li key={title}>
+            <h2 className="font-semibold text-gray-900 dark:text-gray-100">{title}</h2>
+            <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">{description}</p>
           </li>
         ))}
       </ul>
-      <a className="text-sm text-indigo-500 underline" href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
+      <a
+        className="text-sm text-indigo-600 underline underline-offset-4 dark:text-indigo-300"
+        href="https://github.com/RealKai42/qwerty-learner"
+        target="_blank"
+        rel="noreferrer"
+      >
         View the project on GitHub
       </a>
     </main>

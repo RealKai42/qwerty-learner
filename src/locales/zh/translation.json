@@ -412,12 +412,24 @@
     "toggle": "默写模式",
     "mode": "隐藏方式"
   },
+  "keyboard": {
+    "title": "练习需要键盘",
+    "detail": "接上外接键盘，按任意键就能开始。没有键盘的话，请在电脑上打开。",
+    "computerTitle": "练习需要键盘，请在电脑上打开",
+    "computerDetail": "把链接发给自己，再到电脑上点开。",
+    "rotate": "已经接上外接键盘？把屏幕横过来就能练习。",
+    "wideTitle": "窗口太窄了",
+    "wideDetail": "把窗口拉宽，就能开始练习。",
+    "copyLink": "复制链接，到电脑上打开",
+    "copyShort": "复制链接",
+    "copied": "已复制",
+    "copyFailed": "请长按网址复制"
+  },
   "practice": {
     "readTranslation": "朗读释义",
     "showWord": "按住 {{key}} 显示完整单词",
     "start": "按任意键开始",
     "continue": "按任意键继续",
-    "desktopOnly": " Qwerty Learner 目的为提高键盘工作者的英语输入效率，目前暂未适配移动端，希望您使用桌面端浏览器访问。如您使用的是 Ipad 等平板电脑设备，可以使用外接键盘使用本软件。",
     "skip": "跳过该词",
     "showWordOnHover": "鼠标移到单词上显示完整单词",
     "correctMistake": "有字母输错了，按退格键修改",
