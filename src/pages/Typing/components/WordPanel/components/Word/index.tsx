@@ -26,13 +26,23 @@ import {
 import type { Word } from '@/typings'
 import { CTRL, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
 import { useSaveWordRecord } from '@/utils/db'
-import { formatRomajiDisplay, matchRomajiInput } from '@/utils/kana'
+import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useImmer } from 'use-immer'
 
 const vowelLetters = ['A', 'E', 'I', 'O', 'U']
+
+function getHeadword(word: Word, isKunreiShiki: boolean): string {
+  try {
+    const headword = word.name.replace(/ /g, EXPLICIT_SPACE).replace(/…/g, '..')
+    return isKunreiShiki ? hepburnToKunreiShiki(headword) : headword
+  } catch (e) {
+    console.error('word.name is not a string', word)
+    return ''
+  }
+}
 
 export default function WordComponent({ word, onFinish }: { word: Word; onFinish: () => void }) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
@@ -127,16 +137,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
 
   useEffect(() => {
     // run only when word changes
-    let headword = ''
-    try {
-      headword = word.name.replace(new RegExp(' ', 'g'), EXPLICIT_SPACE)
-      headword = headword.replace(new RegExp('…', 'g'), '..')
-      if (currentLanguage === 'romaji') headword = formatRomajiDisplay(headword, isKunreiShikiEnabled)
-    } catch (e) {
-      console.error('word.name is not a string', word)
-      headword = ''
-    }
-
+    const headword = getHeadword(word, currentLanguage === 'romaji' && isKunreiShikiEnabled)
     const newWordState = structuredClone(initialWordState)
     newWordState.displayWord = headword
     newWordState.letterStates = new Array(headword.length).fill('normal')
@@ -283,14 +284,9 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
       isEqual = isIgnoreCase ? inputChar.toLowerCase() === correctChar.toLowerCase() : inputChar === correctChar
     }
 
+    // Match against the word itself. The displayed word follows the spelling typed so far.
     const matchedSpelling =
-      currentLanguage === 'romaji'
-        ? matchRomajiInput(
-            formatRomajiDisplay(word.name.replace(/ /g, EXPLICIT_SPACE).replace(/…/g, '..'), isKunreiShikiEnabled),
-            wordState.inputWord,
-            isIgnoreCase,
-          )
-        : null
+      currentLanguage === 'romaji' ? matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), wordState.inputWord, isIgnoreCase) : null
     if (currentLanguage === 'romaji') isEqual = matchedSpelling !== null
     const displayWord = matchedSpelling ?? wordState.displayWord
 
