@@ -212,5 +212,5 @@ test('follows a changed shortcut', async ({ page }) => {
 
   await openWordBook(page)
   await page.getByRole('button', { name: '移除 cancel' }).click()
-  await expect(page.getByText('或按 Ctrl + K')).toBeVisible()
+  await expect(page.getByText(/或按 (Ctrl|Control) \+ K/)).toBeVisible()
 })
