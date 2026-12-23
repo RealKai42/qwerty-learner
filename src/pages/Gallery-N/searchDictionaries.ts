@@ -1,3 +1,4 @@
+import { compareShelfOrder, getSearchName } from './shelves'
 import english from '@/locales/en/dictionaries.json'
 import { dictionaries } from '@/resources/dictionary'
 import { dictionaryAliases } from '@/resources/dictionaryAliases'
@@ -55,6 +56,7 @@ function createIndex(): IndexedDictionary[] {
     }
 
     add(name, 4)
+    add(getSearchName(id), 4)
     add(englishTexts[id]?.name, 4)
     // 「三年级起点七年级上」 is a book for grade 7.
     add(description.replace('三年级起点', '三起点'), 2)
@@ -149,7 +151,7 @@ export function searchDictionaries(query: string): Dictionary[] {
       return { dictionary, isMatch, score: scores.reduce((sum, score) => sum + (score?.score ?? 0), 0) }
     })
     .filter(({ isMatch }) => isMatch)
-    .sort((a, b) => b.score - a.score)
+    .sort((a, b) => b.score - a.score || compareShelfOrder(a.dictionary.id, b.dictionary.id))
     .map(({ dictionary }) => dictionary)
 }
 

@@ -137,11 +137,8 @@
   },
   "gallery": {
     "continue": "Continue {{name}}",
-    "empty": "No dictionaries in this category",
-    "practiced": "Practiced {{times}}×",
-    "notPracticed": "Not practiced",
-    "inProgress": "At word {{word}}",
-    "loading": "Loading...",
+    "practiced": "{{times}}×",
+    "inProgress": "Word {{word}}",
     "mistypedLetters": "Mistyped letters",
     "loadFailed": "Something went wrong. Try refreshing the page",
     "noMistakes": "No data yet. Go and practice!",
@@ -161,11 +158,9 @@
     "continueReview": "Continue",
     "disclaimer": "The dictionaries in this project come from open source projects and community contributors, free of charge. We are grateful to every contributor and respect their intellectual property. The data is for personal study and research only, and any commercial use is strictly prohibited. If you own the copyright to any of it and believe our use infringes your rights, please contact us at the email address at the bottom of the site. Once we receive a valid complaint, we will remove the content or seek permission as quickly as possible. We also ask everyone who uses the data to respect the rights of copyright holders and follow all applicable laws. We do our best to keep the data lawful and accurate, but we cannot guarantee its accuracy, completeness, legality or reliability. You use it at your own risk.",
     "title": "Dictionaries",
-    "category": "Category",
     "content": "Content",
     "current": "Practicing",
     "progress": "{{done}} of {{total}} chapters practiced",
-    "detail": "{{description}} · Words: {{words}}, chapters: {{chapters}}",
     "search": {
       "label": "Search dictionaries",
       "placeholder": "Search dictionaries, such as IELTS or CET-4",
@@ -177,7 +172,27 @@
       "tryKnownName": "Try a part of it:",
       "tryExample": "Try the name of an exam, a textbook or a publisher:",
       "examples": "IELTS|TOEFL|CET-4|Python"
-    }
+    },
+    "start": "Start practice",
+    "startAgain": "Practice again",
+    "finished": "Finished",
+    "words": "Words: {{words}}, chapters: {{chapters}}",
+    "firstWords": "First words: ",
+    "next": {
+      "volume": "Next: {{name}}",
+      "day": "Next: {{name}}",
+      "level": "Next: {{name}}"
+    },
+    "recent": {
+      "label": "Recent practice",
+      "continue": "Continue",
+      "continueName": "Continue {{name}}"
+    },
+    "tabs": "What you learn",
+    "shelves": "Category",
+    "disclaimerTitle": "Sources and copyright of the dictionaries",
+    "wordSeparator": ", ",
+    "nameWithNote": "{{name}} ({{note}})"
   },
   "language": {
     "en": "English",

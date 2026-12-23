@@ -1,0 +1,93 @@
+import type { DictPractice } from './hooks/useDictPractices'
+import { getFullName } from './shelves'
+import { getShelfText } from '@/i18n/dictionary'
+import { idDictionaryMap } from '@/resources/dictionary'
+import type { DictionarySet } from '@/resources/dictionaryShelves'
+import type { KeyboardEvent } from 'react'
+import { useId, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import IconCheck from '~icons/tabler/check'
+
+type DictionarySetRowProps = {
+  set: DictionarySet
+  practices: Map<string, DictPractice>
+  currentDictId: string
+  onOpen: (dictId: string) => void
+}
+
+/** The volumes of a set. They take one stop of the Tab key, and the arrow keys move between them. */
+export default function DictionarySetRow({ set, practices, currentDictId, onOpen }: DictionarySetRowProps) {
+  const { t } = useTranslation()
+  const headingId = useId()
+  const [focusedIndex, setFocusedIndex] = useState(() =>
+    Math.max(
+      set.volumes.findIndex(([id]) => id === currentDictId),
+      0,
+    ),
+  )
+
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
+    const buttons = Array.from(event.currentTarget.children) as HTMLElement[]
+    const nextRow = buttons.findIndex((button) => button.offsetTop > buttons[0].offsetTop)
+    const columns = nextRow < 0 ? buttons.length : nextRow
+    const steps: Record<string, number | undefined> = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -columns, ArrowDown: columns }
+    const step = steps[event.key]
+    if (!step) return
+    event.preventDefault()
+    buttons[buttons.indexOf(event.target as HTMLElement) + step]?.focus()
+  }
+
+  return (
+    <div className="grid gap-x-4 gap-y-2.5 border-t border-gray-200 py-4 first:border-t-0 dark:border-gray-700 lg:grid-cols-[10.5rem_minmax(0,1fr)]">
+      <div id={headingId} className="flex items-baseline gap-2 lg:block lg:pt-2">
+        <h3 className="text-[15px] font-medium leading-[1.375rem] text-gray-900 dark:text-gray-100">{getShelfText(set.name)}</h3>
+        {set.note && <p className="text-[13px] text-gray-500 dark:text-gray-400">{getShelfText(set.note)}</p>}
+      </div>
+      <div
+        role="group"
+        aria-labelledby={headingId}
+        onKeyDown={onKeyDown}
+        className="grid grid-cols-5 gap-2 sm:grid-cols-6 md:grid-cols-7 lg:grid-cols-8 [&:lang(en)]:grid-cols-4 lg:[&:lang(en)]:grid-cols-6"
+      >
+        {set.volumes.map(([id, name], index) => {
+          const dictionary = idDictionaryMap[id]
+          const practice = practices.get(id)
+          const isCurrent = id === currentDictId && !!practice
+          const details = [getFullName(dictionary), t('common.wordCount', { total: dictionary.length })]
+          if (practice) {
+            const progress = { done: practice.practicedChapterCount, total: dictionary.chapterCount }
+            details.push(practice.isFinished ? t('gallery.finished') : t('gallery.progress', progress))
+          }
+          const label = details.join(' · ')
+          return (
+            <button
+              key={id}
+              type="button"
+              title={label}
+              aria-label={label}
+              aria-current={isCurrent}
+              tabIndex={index === focusedIndex ? 0 : -1}
+              onFocus={() => setFocusedIndex(index)}
+              onClick={() => onOpen(id)}
+              className={`relative flex h-[2.375rem] items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
+                isCurrent
+                  ? 'border-indigo-300 font-medium text-indigo-700 dark:border-indigo-500/60 dark:text-indigo-200'
+                  : 'border-gray-200 text-gray-800 dark:border-gray-700 dark:text-gray-200'
+              }`}
+            >
+              {practice?.isFinished && <IconCheck className="h-3.5 w-3.5 shrink-0 text-indigo-600 dark:text-indigo-300" aria-hidden />}
+              <span className="truncate">{getShelfText(name)}</span>
+              {practice && !practice.isFinished && (
+                <span
+                  className="absolute bottom-0 left-0 h-[3px] bg-indigo-600 dark:bg-indigo-400"
+                  style={{ width: `${(practice.practicedChapterCount / dictionary.chapterCount) * 100}%` }}
+                />
+              )}
+            </button>
+          )
+        })}
+      </div>
+    </div>
+  )
+}

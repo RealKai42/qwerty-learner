@@ -10,37 +10,33 @@ test.beforeEach(async ({ page }) => {
 })
 
 const searches: [query: string, first: string, total?: number][] = [
-  ['红宝书', '2026考研英语 hongbaoshu', 4],
-  ['考研红宝书 2026', '2026考研英语 hongbaoshu', 1],
+  ['红宝书', '考研 hongbaoshu 2026', 4],
+  ['考研红宝书 2026', '考研 hongbaoshu 2026', 1],
   ['雅思', 'IELTS'],
   ['四级', 'CET-4'],
   ['CET4', 'CET-4', 3],
   ['六级单词', 'CET-6'],
   ['四级 单词', 'CET-4'],
   ['托福', 'TOEFL'],
-  ['人教版三年级', '三年级上', 6],
-  ['人教版七下', '七年级下', 2],
-  ['七下新教材', '七年级下(新教材)', 1],
-  ['新教材', '三年级上(新教材)', 22],
-  ['外研初一', '外研七年级上册'],
-  ['高二', '高中必修4'],
+  ['人教版三年级', '人教版 新教材 三上', 6],
+  ['人教版七下', '人教版 新教材 七下', 2],
+  ['七下新教材', '人教版 新教材 七下', 2],
+  ['旧版 三上', '人教版 旧版 三上'],
+  ['外研初一', '外研版 新教材 七上'],
+  ['高二', '译林版 新教材 选必 2'],
   ['高三', '高考 3500 词'],
-  ['动词', 'Top 1000 Verbs'],
-  ['新概念2', '新概念英语-2', 4],
-  ['新概念青少年版 3A', '新概念青少版3A', 1],
-  ['高一', '高中必修1', 19],
-  ['选必1', '高中选择性必修1(新教材)', 3],
-  ['学位英语', '成人学士学位英语', 2],
-  ['日语 N2', 'N2', 3],
-  ['Ｃ＃', 'C#关键字', 3],
-  ['java', 'Java: ArrayList'],
+  ['动词', 'Top words 动词'],
+  ['新概念2', '新概念英语 新版 第二册', 2],
+  ['日语 N2', '日语单词 N2', 3],
+  ['Ｃ＃', 'C# 关键字', 3],
+  ['java', 'Java String'],
 ]
 
 test('finds dictionaries of every language by their common names', async ({ page }) => {
   for (const [query, first, total] of searches) {
     await test.step(query, async () => {
       await searchBox(page).fill(query)
-      await expect(cards(page).first().locator('p').first()).toHaveText(first)
+      await expect(cards(page).first().locator('span').first()).toHaveText(first)
       if (total) await expect(count(page)).toHaveText(`${total} 本词典`)
       await expect(count(page)).toHaveText(`${await cards(page).count()} 本词典`)
     })
@@ -49,16 +45,12 @@ test('finds dictionaries of every language by their common names', async ({ page
 
 test('tells the publisher of dictionaries with the same name', async ({ page }) => {
   await searchBox(page).fill('高中必修1')
-  for (const publisher of ['人教版', '译林版', '北师大']) {
-    await expect(
-      cards(page)
-        .filter({ hasText: publisher })
-        .filter({ has: page.getByText('高中必修1', { exact: true }) }),
-    ).toHaveCount(1)
+  for (const publisher of ['人教版 旧版', '译林版 新教材', '北师大版 旧版']) {
+    await expect(cards(page).filter({ hasText: `${publisher} 必修 1` })).toHaveCount(1)
   }
 })
 
-test('hides the languages during a search, and keeps the chosen category', async ({ page }) => {
+test('hides the categories during a search, and keeps the chosen category', async ({ page }) => {
   const category = page.getByRole('radio', { name: '考研', exact: true })
   await category.click()
   await searchBox(page).fill('python')
@@ -84,7 +76,7 @@ test('works with the keyboard from the search to the practice', async ({ page })
   // Enter in the search box opens the first result.
   await page.keyboard.press('Enter')
   const dialog = page.getByRole('dialog')
-  await expect(dialog.getByRole('heading', { name: '2026考研英语 hongbaoshu' })).toBeVisible()
+  await expect(dialog.getByRole('heading', { name: '考研 hongbaoshu 2026' })).toBeVisible()
   await expect(dialog.locator(':focus')).toHaveCount(1)
   await page.keyboard.press('Escape')
   await expect(dialog).toBeHidden()
@@ -139,7 +131,7 @@ test('suggests names that have results', async ({ page }) => {
   await expect(page.getByRole('button', { name: '红宝书', exact: true })).toBeVisible()
   // Spaces and punctuation are not a search.
   await searchBox(page).fill(' ，')
-  await expect(page.getByRole('radio', { name: '英语', exact: true })).toBeVisible()
+  await expect(page.getByRole('radio', { name: '四六级', exact: true })).toBeVisible()
 })
 
 test('waits for the input method before it searches', async ({ page, browserName }) => {

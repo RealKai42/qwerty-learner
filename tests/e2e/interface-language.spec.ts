@@ -11,7 +11,7 @@ test.describe('with an English browser', () => {
     await expect(page.getByRole('button', { name: 'Chapter 1', exact: true })).toBeVisible()
 
     await page.getByText('CET-4').click()
-    await expect(page.getByRole('radio', { name: 'College English', exact: true })).toBeChecked()
+    await expect(page.getByRole('radio', { name: 'College exams', exact: true })).toBeChecked()
     await expect(page.getByRole('button', { name: /CET-6 memory tricks/ })).toBeVisible()
   })
 
