@@ -1104,13 +1104,13 @@
         ]
     },
     {
-        "name": "Broyden–Fletcher–Goldfarb–Shanno",
+        "name": "Broyden-Fletcher-Goldfarb-Shanno",
         "trans": [
             "BFGS（算法）"
         ]
     },
     {
-        "name": "Buchwald−Hartwig Cross-Coupling",
+        "name": "Buchwald-Hartwig Cross-Coupling",
         "trans": [
             "Buchwald–Hartwig 偶联（反应）"
         ]
@@ -1650,7 +1650,7 @@
         ]
     },
     {
-        "name": "Exchange–Correlation",
+        "name": "Exchange-Correlation",
         "trans": [
             "交换关联（的能量/泛函）"
         ]
