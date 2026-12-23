@@ -377,7 +377,7 @@ function Thanks({ stats, onSave, onClose }: ThanksProps) {
           {t('donate.thanks')}
         </Dialog.Title>
         <p className="mt-3 whitespace-pre-line text-[15px] leading-[1.75] text-white/90">{t('donate.thanksDetail')}</p>
-        <div className="mt-auto pt-[18px]">
+        <div className="mt-5">
           {saving === 'failed' && (
             <p role="alert" className="mb-2 text-sm text-[#FFD261]">
               {t('donate.saveFailed')}
