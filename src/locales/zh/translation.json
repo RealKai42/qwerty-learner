@@ -165,7 +165,19 @@
     "content": "内容",
     "current": "正在练习",
     "progress": "已练习 {{done}} / {{total}} 章",
-    "detail": "{{description}} · {{words}} 词，{{chapters}} 章"
+    "detail": "{{description}} · {{words}} 词，{{chapters}} 章",
+    "search": {
+      "label": "搜索词典",
+      "placeholder": "搜索词典，例如 雅思、红宝书、人教版三年级",
+      "clear": "Esc 清空",
+      "count_one": "{{count}} 本词典",
+      "count_other": "{{count}} 本词典",
+      "keys": "方向键选择，Enter 打开",
+      "noResults": "没有找到「{{query}}」",
+      "tryKnownName": "可以试试只搜其中的一部分：",
+      "tryExample": "可以试试考试、教材或出版社的名称：",
+      "examples": "雅思|四级|红宝书|人教版"
+    }
   },
   "language": {
     "en": "英语",

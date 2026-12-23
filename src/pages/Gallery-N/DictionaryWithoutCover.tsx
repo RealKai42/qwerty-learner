@@ -12,9 +12,13 @@ import { useTranslation } from 'react-i18next'
 
 interface Props {
   dictionary: Dictionary
+  /** Replaces the description of the dictionary on the card. */
+  description?: string
+  /** Looks focused, while the focus is in the search box. */
+  isMarked?: boolean
 }
 
-export default function DictionaryComponent({ dictionary }: Props) {
+export default function DictionaryComponent({ dictionary, description = getDictionaryDescription(dictionary), isMarked }: Props) {
   const { t } = useTranslation()
   const currentDictID = useAtomValue(currentDictIdAtom)
 
@@ -38,7 +42,7 @@ export default function DictionaryComponent({ dictionary }: Props) {
             isSelected
               ? 'border-indigo-300 bg-indigo-50 dark:border-indigo-500/60 dark:bg-indigo-500/20'
               : 'border-gray-200 hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-800'
-          }`}
+          } ${isMarked ? 'ring-2 ring-indigo-400' : ''}`}
           role="button"
           tabIndex={0}
           aria-current={isSelected}
@@ -51,8 +55,8 @@ export default function DictionaryComponent({ dictionary }: Props) {
           <p className="w-full truncate text-[15px] font-medium text-gray-900 dark:text-gray-100" title={getDictionaryName(dictionary)}>
             {getDictionaryName(dictionary)}
           </p>
-          <p className="mt-0.5 w-full truncate text-[13px] text-gray-500 dark:text-gray-400" title={getDictionaryDescription(dictionary)}>
-            {getDictionaryDescription(dictionary)}
+          <p className="mt-0.5 w-full truncate text-[13px] text-gray-500 dark:text-gray-400" title={description}>
+            {description}
           </p>
           <div className="mt-auto flex items-center gap-3 text-[13px] tabular-nums text-gray-500 dark:text-gray-400">
             <span>{t('common.wordCount', { total: dictionary.length })}</span>

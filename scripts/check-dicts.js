@@ -16,6 +16,9 @@ const visit = (node) => {
       if (ts.isPropertyAssignment(property) && ts.isLiteralExpression(property.initializer)) {
         entry[property.name.getText()] = property.initializer.text
       }
+      if (ts.isPropertyAssignment(property) && property.name.getText() === 'tags' && ts.isArrayLiteralExpression(property.initializer)) {
+        entry.tags = property.initializer.elements.map((element) => element.text)
+      }
       if (ts.isPropertyAssignment(property) && property.name.getText() === 'chapters') {
         entry.chapterLengths = [...property.initializer.getText().matchAll(/length: (\d+)/g)].map((match) => Number(match[1]))
       }
@@ -55,6 +58,21 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
   })
+})
+
+// The search aliases only name dictionaries, tags and categories that exist.
+const aliasSource = fs.readFileSync(path.join(root, 'src', 'resources', 'dictionaryAliases.ts'), 'utf-8')
+const aliasModule = { exports: {} }
+new Function('module', 'exports', ts.transpile(aliasSource, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 }))(
+  aliasModule,
+  aliasModule.exports,
+)
+aliasModule.exports.dictionaryAliases.forEach(({ words, ids = [], tags = [], categories = [], text }) => {
+  const report = (kind, value) => errors.push(`search alias ${words[0]}: no dictionary has the ${kind} ${value}`)
+  ids.filter((id) => !urlById.has(id)).forEach((id) => report('id', id))
+  tags.filter((tag) => !entries.some((entry) => entry.tags?.includes(tag))).forEach((tag) => report('tag', tag))
+  categories.filter((category) => !entries.some((entry) => entry.category === category)).forEach((name) => report('category', name))
+  if (text && !entries.some(({ name, description }) => text.test(`${name} ${description}`))) report('text', text)
 })
 
 if (entries.length === 0) errors.push('no dictionaries found')
