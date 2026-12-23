@@ -1265,7 +1265,7 @@ const internationalExam: DictionaryResource[] = [
     language: 'en',
     languageCategory: 'en',
   },
-   {
+  {
     id: 'toeflad',
     name: 'TOEFL学术讨论',
     description: '简单好拼的学术讨论写作词汇',
