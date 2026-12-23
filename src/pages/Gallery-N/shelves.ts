@@ -1,8 +1,7 @@
-import i18n from '@/i18n'
-import { getDictionaryName, getShelfText } from '@/i18n/dictionary'
+import { getShelfText } from '@/i18n/dictionary'
 import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
 import type { DictionarySet, DictionaryTab } from '@/resources/dictionaryShelves'
-import { dictionaryTabs } from '@/resources/dictionaryShelves'
+import { dictionaryTabs, dictionaryVolumes } from '@/resources/dictionaryShelves'
 import type { Dictionary } from '@/typings'
 
 /** Dictionaries in a grid of cards, or the volumes of a set. */
@@ -11,10 +10,7 @@ export type ArrangedShelf = { name: string; hint?: string; blocks: ShelfBlock[] 
 export type ArrangedTab = Omit<DictionaryTab, 'shelves'> & { shelves: ArrangedShelf[] }
 export type ShelfPosition = { tab: number; shelf: number }
 
-type Volume = { set: DictionarySet; index: number }
-
 const positions = new Map<string, ShelfPosition>()
-const volumes = new Map<string, Volume>()
 
 function arrangeTabs(): ArrangedTab[] {
   dictionaryTabs.forEach(({ shelves }, tab) =>
@@ -24,10 +20,7 @@ function arrangeTabs(): ArrangedTab[] {
           positions.set(item, { tab, shelf })
           return
         }
-        item.volumes.forEach(([id], index) => {
-          positions.set(id, { tab, shelf })
-          volumes.set(id, { set: item, index })
-        })
+        item.volumes.forEach(([id]) => positions.set(id, { tab, shelf }))
       }),
     ),
   )
@@ -76,27 +69,10 @@ export function getShelfPosition(dictId: string): ShelfPosition {
   return positions.get(dictId) ?? { tab: 0, shelf: 0 }
 }
 
-/** The name with its set, because 三上 or Array says too little outside of it. */
-export function getFullName(dictionary: Dictionary): string {
-  const volume = volumes.get(dictionary.id)
-  if (!volume) return getDictionaryName(dictionary)
-  const { set, index } = volume
-  const name = `${getShelfText(set.name)} ${getShelfText(set.volumes[index][1])}`
-  return set.note && isSecondOfItsName(set) ? i18n.t('gallery.nameWithNote', { name, note: getShelfText(set.note) }) : name
-}
-
 /** The Chinese name with its set, for the search. */
 export function getSearchName(dictId: string): string | undefined {
-  const volume = volumes.get(dictId)
+  const volume = dictionaryVolumes.get(dictId)
   return volume && `${volume.set.name} ${volume.set.volumes[volume.index][1]}`
-}
-
-const allSets = arrangedTabs.flatMap(({ shelves }) =>
-  shelves.flatMap(({ blocks }) => blocks.flatMap((block) => ('set' in block ? [block.set] : []))),
-)
-
-function isSecondOfItsName(set: DictionarySet): boolean {
-  return allSets.find(({ name }) => name === set.name) !== set
 }
 
 /** Compares two dictionaries by their order in the gallery. */
@@ -108,7 +84,7 @@ export type Neighbor = { dictionary: Dictionary; name: string; kind: NonNullable
 
 /** The volume before or after this one, if the set has an order and none is missing between them. */
 export function getNeighbor(dictId: string, step: -1 | 1): Neighbor | undefined {
-  const volume = volumes.get(dictId)
+  const volume = dictionaryVolumes.get(dictId)
   if (!volume?.set.next) return undefined
   const { set, index } = volume
   const neighbor = set.volumes[index + step]

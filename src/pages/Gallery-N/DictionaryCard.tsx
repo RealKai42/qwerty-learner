@@ -1,6 +1,5 @@
 import type { DictPractice } from './hooks/useDictPractices'
-import { getFullName } from './shelves'
-import { getDictionaryDescription } from '@/i18n/dictionary'
+import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
@@ -19,7 +18,7 @@ type DictionaryCardProps = {
 export default function DictionaryCard({ dictionary, practice, isCurrent, description, isMarked, onOpen }: DictionaryCardProps) {
   const { t } = useTranslation()
   const { chapterCount } = dictionary
-  const name = getFullName(dictionary)
+  const name = getDictionaryName(dictionary)
   const shownDescription = description ?? getOwnDescription(dictionary)
   const progress = practice ? Math.ceil((practice.practicedChapterCount / chapterCount) * 100) : 0
 

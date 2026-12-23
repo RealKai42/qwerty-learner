@@ -100,7 +100,7 @@ test('leads from a finished textbook to the next volume', async ({ page }) => {
   await recent(page)
     .getByRole('button', { name: /下一册 三下$/ })
     .click()
-  await expect(page.getByText('三年级下')).toBeVisible()
+  await expect(page.getByRole('link', { name: '人教版 旧版 三下' })).toBeVisible()
   await expect(page.getByRole('button', { name: '第 1 章', exact: true })).toBeVisible()
 })
 
@@ -141,4 +141,12 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
     }
   }
   expect(total).toBe(424)
+})
+
+test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {
+  await page.goto('/gallery')
+  await page.getByRole('radio', { name: '中小学' }).click()
+  await page.getByRole('button', { name: /^人教版 新教材 三上/ }).click()
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect(page.getByRole('link', { name: '人教版 新教材 三上' })).toBeVisible()
 })
