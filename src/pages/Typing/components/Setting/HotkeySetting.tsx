@@ -5,11 +5,13 @@ import type { HotkeyAction } from '@/utils/hotkeys'
 import { defaultHotkeyConfig, formatHotkey, hotkeyActions, readHotkey } from '@/utils/hotkeys'
 import { useAtom } from 'jotai'
 import { useEffect, useState } from 'react'
+import IconX from '~icons/tabler/x'
 
 export default function HotkeySetting() {
   const [hotkeyConfig, setHotkeyConfig] = useAtom(hotkeyConfigAtom)
   const [recordingAction, setRecordingAction] = useState<HotkeyAction | null>(null)
   const [error, setError] = useState('')
+  const isDefault = hotkeyActions.every(({ id, defaultHotkey }) => hotkeyConfig[id] === defaultHotkey)
 
   useEffect(() => {
     if (!recordingAction) return
@@ -53,50 +55,57 @@ export default function HotkeySetting() {
       <div className={styles.tabContent}>
         <div className={styles.section}>
           <span className={styles.sectionLabel}>练习页快捷键</span>
-          <span className={styles.sectionDescription}>
-            点击快捷键后按下新的组合，按 Esc 取消。部分组合会被浏览器占用，无法使用。Enter 和章节结算页的快捷键不能修改
-          </span>
-          {hotkeyActions.map(({ id, name }) => {
-            const isRecording = recordingAction === id
-            return (
-              <div key={id} className={styles.block}>
-                <div className="flex w-full items-center justify-between">
-                  <span className={styles.blockLabel}>{name}</span>
-                  <div className="flex items-center gap-3">
-                    <button
-                      type="button"
-                      className="text-xs text-gray-400 hover:text-indigo-500 disabled:invisible"
-                      disabled={hotkeyConfig[id] === ''}
-                      onClick={() => setHotkeyConfig((old) => ({ ...old, [id]: '' }))}
-                      aria-label={`清除快捷键：${name}`}
-                    >
-                      清除
-                    </button>
-                    <button
-                      type="button"
-                      className={`h-8 min-w-[11rem] rounded-md border px-3 text-sm outline-none ${
-                        isRecording
-                          ? 'border-indigo-500 text-indigo-500'
-                          : 'border-gray-300 text-gray-600 hover:border-indigo-400 dark:border-gray-600'
-                      }`}
-                      onClick={() => startRecording(id)}
-                      onBlur={() => setRecordingAction((old) => (old === id ? null : old))}
-                      aria-label={`修改快捷键：${name}`}
-                    >
-                      {isRecording ? '请按下新的快捷键' : formatHotkey(hotkeyConfig[id])}
-                    </button>
+          <span className={styles.sectionDescription}>点击快捷键，再按下新的组合。按 Esc 取消</span>
+          <ul className="flex w-full flex-col divide-y divide-gray-100 pl-4 dark:divide-gray-700">
+            {hotkeyActions.map(({ id, name }) => {
+              const isRecording = recordingAction === id
+              return (
+                <li key={id} className="flex flex-col py-2.5">
+                  <div className="flex w-full items-center justify-between">
+                    <span className="text-sm text-gray-600 dark:text-gray-300">{name}</span>
+                    <div className="flex items-center gap-1">
+                      <button
+                        type="button"
+                        className="rounded-md p-1.5 text-gray-400 outline-none transition-colors hover:bg-gray-100 hover:text-gray-600 focus-visible:ring-2 focus-visible:ring-indigo-400 disabled:invisible dark:hover:bg-gray-700 dark:hover:text-gray-200"
+                        disabled={hotkeyConfig[id] === ''}
+                        onClick={() => setHotkeyConfig((old) => ({ ...old, [id]: '' }))}
+                        title="清除"
+                        aria-label={`清除快捷键：${name}`}
+                      >
+                        <IconX className="h-3.5 w-3.5" />
+                      </button>
+                      <button
+                        type="button"
+                        className={`h-8 min-w-[10rem] rounded-md px-3 text-sm outline-none transition-colors focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                          isRecording
+                            ? 'bg-indigo-50 text-indigo-600 ring-2 ring-indigo-400 dark:bg-indigo-900/40 dark:text-indigo-200'
+                            : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
+                        }`}
+                        onClick={() => startRecording(id)}
+                        onBlur={() => setRecordingAction((old) => (old === id ? null : old))}
+                        aria-label={`修改快捷键：${name}，当前为 ${formatHotkey(hotkeyConfig[id])}`}
+                      >
+                        {isRecording ? '请按下新的快捷键' : formatHotkey(hotkeyConfig[id])}
+                      </button>
+                    </div>
                   </div>
-                </div>
-                {isRecording && error && (
-                  <span role="alert" className="self-end text-xs text-red-500">
-                    {error}
-                  </span>
-                )}
-              </div>
-            )
-          })}
+                  {isRecording && error && (
+                    <span role="alert" className="mt-1.5 self-end text-xs text-red-500 dark:text-red-400">
+                      {error}
+                    </span>
+                  )}
+                </li>
+              )
+            })}
+          </ul>
+          <span className={styles.sectionDescription}>Enter 和章节结算页的快捷键是固定的</span>
         </div>
-        <button className="my-btn-primary ml-4" type="button" onClick={() => setHotkeyConfig({ ...defaultHotkeyConfig })}>
+        <button
+          className="ml-4 rounded-md px-3 py-1.5 text-sm text-indigo-500 outline-none transition-colors hover:bg-indigo-50 focus-visible:ring-2 focus-visible:ring-indigo-400 disabled:cursor-default disabled:text-gray-400 disabled:hover:bg-transparent dark:text-indigo-300 dark:hover:bg-gray-700 dark:disabled:text-gray-500"
+          type="button"
+          disabled={isDefault}
+          onClick={() => setHotkeyConfig({ ...defaultHotkeyConfig })}
+        >
           恢复默认快捷键
         </button>
       </div>

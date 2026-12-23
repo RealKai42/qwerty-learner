@@ -27,6 +27,7 @@ export const initialState: TypingState = {
   isTransVisible: true,
   isLoopSingleWord: false,
   isSavingRecord: false,
+  isWordOnShow: false,
 }
 
 export const initialUserInputLog: UserInputLog = {
@@ -56,6 +57,7 @@ export enum TypingStateActionType {
   TICK_TIMER = 'TICK_TIMER',
   ADD_WORD_RECORD_ID = 'ADD_WORD_RECORD_ID',
   SET_IS_SAVING_RECORD = 'SET_IS_SAVING_RECORD',
+  SET_IS_WORD_ON_SHOW = 'SET_IS_WORD_ON_SHOW',
   SET_IS_LOOP_SINGLE_WORD = 'SET_IS_LOOP_SINGLE_WORD',
   TOGGLE_IS_LOOP_SINGLE_WORD = 'TOGGLE_IS_LOOP_SINGLE_WORD',
   SET_REVISION_INDEX = 'SET_REVISION_INDEX',
@@ -84,6 +86,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.TICK_TIMER; addTime?: number }
   | { type: TypingStateActionType.ADD_WORD_RECORD_ID; payload: number }
   | { type: TypingStateActionType.SET_IS_SAVING_RECORD; payload: boolean }
+  | { type: TypingStateActionType.SET_IS_WORD_ON_SHOW; payload: boolean }
   | { type: TypingStateActionType.SET_IS_LOOP_SINGLE_WORD; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
 
@@ -197,6 +200,8 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       state.isTransVisible = !state.isTransVisible
       break
     case TypingStateActionType.TICK_TIMER: {
+      // Showing a finished word is not typing time. Counting it would lower the speed.
+      if (state.isWordOnShow) break
       const increment = action.addTime === undefined ? 1 : action.addTime
       const newTime = state.timerData.time + increment
       const typedCount = state.chapterData.correctCount + state.chapterData.wrongCount
@@ -214,6 +219,10 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.SET_IS_SAVING_RECORD: {
       state.isSavingRecord = action.payload
+      break
+    }
+    case TypingStateActionType.SET_IS_WORD_ON_SHOW: {
+      state.isWordOnShow = action.payload
       break
     }
     case TypingStateActionType.SET_IS_LOOP_SINGLE_WORD: {

@@ -8,6 +8,7 @@ import {
   isShowAnswerOnHoverAtom,
   isShowPrevAndNextWordAtom,
   isTextSelectableAtom,
+  pronunciationIsOpenAtom,
   randomConfigAtom,
   wordCompletionPauseConfigAtom,
 } from '@/store'
@@ -25,6 +26,7 @@ export default function AdvancedSetting() {
   const [isKunreiShikiEnabled, setIsKunreiShikiEnabled] = useAtom(isKunreiShikiEnabledAtom)
   const [errorHandleConfig, setErrorHandleConfig] = useAtom(errorHandleConfigAtom)
   const [completionPauseConfig, setCompletionPauseConfig] = useAtom(wordCompletionPauseConfigAtom)
+  const isPronunciationOpen = useAtomValue(pronunciationIsOpenAtom)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
 
   const onToggleRandom = useCallback(
@@ -163,15 +165,19 @@ export default function AdvancedSetting() {
                     </Slider.Track>
                     <Slider.Thumb aria-label="停顿时长" />
                   </Slider.Root>
-                  <span className="ml-4 w-10 text-xs font-normal text-gray-600">{completionPauseConfig.duration / 1000} 秒</span>
+                  <span className="ml-4 w-10 text-xs font-normal text-gray-600 dark:text-gray-400">
+                    {completionPauseConfig.duration / 1000} 秒
+                  </span>
                 </div>
               </div>
               <div className={styles.block}>
                 <span className={styles.blockLabel}>停顿时再读一遍单词</span>
+                {!isPronunciationOpen && <span className="text-xs text-gray-600 dark:text-gray-400">单词发音已关闭，打开发音后生效</span>}
               </div>
               <div className={styles.switchBlock}>
                 <Switch
                   checked={completionPauseConfig.isOpenPronunciation}
+                  disabled={!isPronunciationOpen}
                   onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpenPronunciation: checked }))}
                   aria-label="停顿时再读一遍单词"
                   className="switch-root"
