@@ -4,6 +4,7 @@ import type { FC } from 'react'
 import React from 'react'
 import type { Activity } from 'react-activity-calendar'
 import ActivityCalendar from 'react-activity-calendar'
+import { useTranslation } from 'react-i18next'
 import { Tooltip as ReactTooltip } from 'react-tooltip'
 import 'react-tooltip/dist/react-tooltip.css'
 
@@ -13,6 +14,7 @@ interface HeatmapChartsProps {
 }
 
 const HeatmapCharts: FC<HeatmapChartsProps> = ({ data, title }) => {
+  const { t } = useTranslation()
   const [isOpenDarkMode] = useAtom(isOpenDarkModeAtom)
 
   return (
@@ -35,17 +37,17 @@ const HeatmapCharts: FC<HeatmapChartsProps> = ({ data, title }) => {
         renderBlock={(block, activity) =>
           React.cloneElement(block, {
             'data-tooltip-id': 'react-tooltip',
-            'data-tooltip-html': `${activity.date} 练习 ${activity.count} 次`,
+            'data-tooltip-html': t('analysis.dayTooltip', { date: activity.date, times: activity.count }),
           })
         }
         showWeekdayLabels={true}
         labels={{
-          months: ['一月', '二月', '三月', '四月', '五月', '六月', '七月', '八月', '九月', '十月', '十一月', '十二月'],
-          weekdays: ['日', '一', '二', '三', '四', '五', '六'],
-          totalCount: '过去一年总计 {{count}} 次',
+          months: t('analysis.months', { returnObjects: true }) as string[],
+          weekdays: t('analysis.weekdays', { returnObjects: true }) as string[],
+          totalCount: t('analysis.yearTotal', { skipInterpolation: true }),
           legend: {
-            less: '少',
-            more: '多',
+            less: t('analysis.less'),
+            more: t('analysis.more'),
           },
         }}
       />

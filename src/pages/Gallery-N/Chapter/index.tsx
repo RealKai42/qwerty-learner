@@ -1,6 +1,7 @@
 import { useChapterStats } from '../hooks/useChapterStats'
 import useIntersectionObserver from '@/hooks/useIntersectionObserver'
 import { useEffect, useRef } from 'react'
+import { useTranslation } from 'react-i18next'
 import IconCheckCircle from '~icons/heroicons/check-circle-solid'
 
 export default function Chapter({
@@ -16,6 +17,7 @@ export default function Chapter({
   name: string
   onChange: (index: number) => void
 }) {
+  const { t } = useTranslation()
   const ref = useRef<HTMLTableRowElement>(null)
 
   const entry = useIntersectionObserver(ref, {})
@@ -43,7 +45,11 @@ export default function Chapter({
         {name}
       </h1>
       <p className="pt-[2px] text-xs text-slate-600">
-        {chapterStatus ? (chapterStatus.exerciseCount > 0 ? `练习 ${chapterStatus.exerciseCount} 次` : '未练习') : '加载中...'}
+        {chapterStatus
+          ? chapterStatus.exerciseCount > 0
+            ? t('gallery.practiced', { times: chapterStatus.exerciseCount })
+            : t('gallery.notPracticed')
+          : t('gallery.loading')}
       </p>
       {checked && (
         <IconCheckCircle className="absolute -bottom-4 -right-4 h-18 w-18 text-6xl text-green-500 opacity-40 dark:text-green-300" />

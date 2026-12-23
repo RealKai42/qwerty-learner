@@ -1,5 +1,7 @@
+import { getTagName } from '@/i18n/dictionary'
 import { RadioGroup } from '@headlessui/react'
 import { useCallback } from 'react'
+import { useTranslation } from 'react-i18next'
 
 type Props = {
   tagList: string[]
@@ -8,6 +10,7 @@ type Props = {
 }
 
 export default function DictTagSwitcher({ tagList, currentTag, onChangeCurrentTag }: Props) {
+  useTranslation()
   const onChangeTag = useCallback(
     (tag: string) => {
       onChangeCurrentTag(tag)
@@ -17,7 +20,7 @@ export default function DictTagSwitcher({ tagList, currentTag, onChangeCurrentTa
 
   return (
     <RadioGroup value={currentTag} onChange={onChangeTag}>
-      <div className="flex items-center space-x-4">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         {tagList.map((option) => (
           <RadioGroup.Option
             key={option}
@@ -28,7 +31,7 @@ export default function DictTagSwitcher({ tagList, currentTag, onChangeCurrentTa
               } ${!checked && 'hover:bg-indigo-100 dark:hover:bg-gray-600'}`
             }
           >
-            <p className={`font-normal `}>{option}</p>
+            <p className={`font-normal `}>{getTagName(option)}</p>
           </RadioGroup.Option>
         ))}
       </div>

@@ -1,4 +1,5 @@
 import type { groupedWordRecords } from './type'
+import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word } from '@/typings'
 import { wordListFetcher } from '@/utils/wordListFetcher'
@@ -6,15 +7,17 @@ import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import { saveAs } from 'file-saver'
 import type { FC } from 'react'
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import * as XLSX from 'xlsx'
 
 type DropdownProps = {
   renderRecords: groupedWordRecords[]
 }
 
-type ExportRow = { 单词: string; 释义: string; 错误次数: number; 词典: string }
+type ExportRow = { word: string; translation: string; mistakes: number; dictionary: string }
 
 const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
+  const { t } = useTranslation()
   const [isExporting, setIsExporting] = useState(false)
 
   const formatTimestamp = (date: Date) => {
@@ -68,20 +71,27 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
         }
 
         ExportData.push({
-          单词: item.word,
-          释义: translation,
-          错误次数: item.wrongCount,
-          词典: dictInfo?.name || item.dict,
+          word: item.word,
+          translation,
+          mistakes: item.wrongCount,
+          dictionary: dictInfo ? getDictionaryName(dictInfo) : item.dict,
         })
       })
 
       let blob: Blob
 
       if (bookType === 'txt') {
-        const content = ExportData.map((item) => `${item.单词}: ${item.释义}`).join('\n')
+        const content = ExportData.map((item) => `${item.word}: ${item.translation}`).join('\n')
         blob = new Blob([content], { type: 'text/plain' })
       } else {
-        const worksheet = XLSX.utils.json_to_sheet(ExportData)
+        const worksheet = XLSX.utils.json_to_sheet(
+          ExportData.map((row) => ({
+            [t('word.word')]: row.word,
+            [t('word.translation')]: row.translation,
+            [t('word.mistakes')]: row.mistakes,
+            [t('word.dictionary')]: row.dictionary,
+          })),
+        )
         const workbook = XLSX.utils.book_new()
         XLSX.utils.book_append_sheet(workbook, worksheet, 'Sheet1')
         const excelBuffer = XLSX.write(workbook, { bookType: bookType as XLSX.BookType, type: 'array' })
@@ -96,7 +106,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
       }
     } catch (error) {
       console.error('Export failed:', error)
-      alert('导出失败，请重试')
+      alert(t('errorBook.exportFailed'))
     } finally {
       setIsExporting(false)
     }
@@ -107,7 +117,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
       <DropdownMenu.Root>
         <DropdownMenu.Trigger asChild>
           <button className="my-btn-primary h-8 shadow transition hover:bg-indigo-600 disabled:opacity-50" disabled={isExporting}>
-            {isExporting ? '导出中...' : '导出'}
+            {isExporting ? t('errorBook.exporting') : t('errorBook.export')}
           </button>
         </DropdownMenu.Trigger>
         <DropdownMenu.Content className="mt-1 rounded bg-indigo-500 text-white shadow-lg">

@@ -1,6 +1,7 @@
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import type { FC } from 'react'
 import { useCallback } from 'react'
+import { useTranslation } from 'react-i18next'
 import PhWarning from '~icons/ph/warning'
 
 export type ITipAlert = {
@@ -11,13 +12,8 @@ export type ITipAlert = {
   description?: string
 }
 
-export const TipAlert: FC<ITipAlert> = ({
-  className,
-  show,
-  setShow,
-  title = '插件冲突！',
-  description = '如果多次输入失败，可能是与本地浏览器插件冲突，请关闭相关插件或切换浏览器试试',
-}) => {
+export const TipAlert: FC<ITipAlert> = ({ className, show, setShow, title, description }) => {
+  const { t } = useTranslation()
   const onClose = useCallback(() => {
     setShow(false)
   }, [setShow])
@@ -28,8 +24,8 @@ export const TipAlert: FC<ITipAlert> = ({
         <div className={`alert z-10 w-fit cursor-pointer pr-5 ${className}`} onClick={onClose}>
           <Alert variant="destructive" className="relative">
             <PhWarning className="h-4 w-4" />
-            <AlertTitle>{title}</AlertTitle>
-            <AlertDescription>{description}</AlertDescription>
+            <AlertTitle>{title ?? t('practice.conflictTitle')}</AlertTitle>
+            <AlertDescription>{description ?? t('practice.conflictDescription')}</AlertDescription>
           </Alert>
         </div>
       )}

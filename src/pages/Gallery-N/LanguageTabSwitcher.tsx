@@ -8,23 +8,25 @@ import kkFlag from '@/assets/flags/kk.png'
 import type { LanguageCategoryType } from '@/typings'
 import { RadioGroup } from '@headlessui/react'
 import { useCallback, useContext } from 'react'
+import { useTranslation } from 'react-i18next'
 
 export type LanguageTabOption = {
   id: LanguageCategoryType
-  name: string
+
   flag: string
 }
 
 const options: LanguageTabOption[] = [
-  { id: 'en', name: '英语', flag: enFlag },
-  { id: 'ja', name: '日语', flag: jpFlag },
-  { id: 'de', name: '德语', flag: deFlag },
-  { id: 'kk', name: '哈萨克语', flag: kkFlag },
-  { id: 'id', name: '印尼语', flag: idFlag },
-  { id: 'code', name: 'Code', flag: codeFlag },
+  { id: 'en', flag: enFlag },
+  { id: 'ja', flag: jpFlag },
+  { id: 'de', flag: deFlag },
+  { id: 'kk', flag: kkFlag },
+  { id: 'id', flag: idFlag },
+  { id: 'code', flag: codeFlag },
 ]
 
 export function LanguageTabSwitcher() {
+  const { t } = useTranslation()
   // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
   const { state, setState } = useContext(GalleryContext)!
 
@@ -45,7 +47,7 @@ export function LanguageTabSwitcher() {
             {({ checked }) => (
               <div className={`flex items-center border-b-2 px-2 pb-1 ${checked ? 'border-indigo-500' : 'border-transparent'}`}>
                 <img src={option.flag} className="mr-1.5 h-7 w-7" />
-                <p className={`text-lg font-medium text-gray-700 dark:text-gray-200`}>{option.name}</p>
+                <p className={`text-lg font-medium text-gray-700 dark:text-gray-200`}>{t(`language.${option.id}`)}</p>
               </div>
             )}
           </RadioGroup.Option>

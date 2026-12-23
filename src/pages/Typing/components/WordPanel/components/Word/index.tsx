@@ -32,6 +32,7 @@ import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
+import { useTranslation } from 'react-i18next'
 import { useImmer } from 'use-immer'
 
 const vowelLetters = ['A', 'E', 'I', 'O', 'U']
@@ -47,6 +48,7 @@ function getHeadword(word: Word, isKunreiShiki: boolean): string {
 }
 
 export default function WordComponent({ word, onFinish }: { word: Word; onFinish: () => void }) {
+  const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
@@ -459,7 +461,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           className={`tooltip-info relative w-fit bg-transparent p-0 leading-normal shadow-none dark:bg-transparent ${
             wordDictationConfig.isOpen ? 'tooltip' : ''
           }`}
-          data-tip="按 Tab 快捷键显示完整单词"
+          data-tip={t('practice.showWord')}
         >
           <div
             onMouseEnter={() => handleHoverWord(true)}
@@ -472,7 +474,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           </div>
           {pronunciationIsOpen && (
             <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">
-              <Tooltip content={`快捷键${CTRL} + J`}>
+              <Tooltip content={t('practice.pronounce', { key: `${CTRL} + J` })}>
                 <WordPronunciationIcon
                   word={word}
                   lang={currentLanguage}
@@ -490,8 +492,8 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
         className="fixed bottom-10 left-4"
         show={showImeTip}
         setShow={setShowImeTip}
-        title="请关闭输入法"
-        description="这次输入已忽略，不计错，练习也不会暂停。"
+        title={t('practice.imeTitle')}
+        description={t('practice.imeDescription')}
       />
     </>
   )

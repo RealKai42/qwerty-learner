@@ -1,5 +1,6 @@
 import range from './range'
 import { CHAPTER_LENGTH } from '@/constants'
+import i18n from '@/i18n'
 import type { Dictionary, DictionaryChapter, DictionarySection } from '@/typings'
 import type { Howl } from 'howler'
 
@@ -128,7 +129,7 @@ export function splitChapters(chapters: DictionaryChapter[]): DictionarySection[
 }
 
 export function getChapterName(dictionary: Pick<Dictionary, 'sections'>, index: number): string {
-  return dictionary.sections?.[index]?.name ?? `第 ${index + 1} 章`
+  return dictionary.sections?.[index]?.name ?? i18n.t('chapter.name', { number: index + 1 })
 }
 
 export function findCommonValues<T>(xs: T[], ys: T[]): T[] {
