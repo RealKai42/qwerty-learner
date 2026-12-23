@@ -21,12 +21,16 @@ const searches: [query: string, first: string, total?: number][] = [
   ['人教版三年级', '三年级上', 6],
   ['人教版七下', '七年级下', 2],
   ['七下新教材', '七年级下(新教材)', 1],
-  ['新教材', '三年级上(新教材)', 5],
+  ['新教材', '三年级上(新教材)', 22],
   ['外研初一', '外研七年级上册'],
   ['高二', '高中必修4'],
   ['高三', '高考 3500 词'],
   ['动词', 'Top 1000 Verbs'],
-  ['新概念2', '新概念英语-2', 2],
+  ['新概念2', '新概念英语-2', 4],
+  ['新概念青少年版 3A', '新概念青少版3A', 1],
+  ['高一', '高中必修1', 19],
+  ['选必1', '高中选择性必修1(新教材)', 3],
+  ['学位英语', '成人学士学位英语', 2],
   ['日语 N2', 'N2', 3],
   ['Ｃ＃', 'C#关键字', 3],
   ['java', 'Java: ArrayList'],
@@ -46,7 +50,11 @@ test('finds dictionaries of every language by their common names', async ({ page
 test('tells the publisher of dictionaries with the same name', async ({ page }) => {
   await searchBox(page).fill('高中必修1')
   for (const publisher of ['人教版', '译林版', '北师大']) {
-    await expect(cards(page).filter({ hasText: publisher }).filter({ hasText: '高中必修1' })).toHaveCount(1)
+    await expect(
+      cards(page)
+        .filter({ hasText: publisher })
+        .filter({ has: page.getByText('高中必修1', { exact: true }) }),
+    ).toHaveCount(1)
   }
 })
 
