@@ -1,35 +1,37 @@
-name: Qwerty E2E Workflows
+name: E2E
+
 on:
+  pull_request:
   push:
     branches:
       - master
-      - dev/e2e
+
 jobs:
   e2e:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        # Pull requests get a fast answer from Chromium. The other engines run after the merge.
+        browser: ${{ fromJSON(github.event_name == 'pull_request' && '["chromium"]' || '["chromium", "firefox", "webkit"]') }}
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Cache node modules
-        uses: actions/cache@v3
-        with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
+          cache: yarn
       - name: Install dependencies
-        run: npm i
-      - name: Install Playwright Browsers
-        run: npx playwright install --with-deps
-      - name: Run all workflows
-        run: npm run test:e2e || echo "status=failure" >> $GITHUB_ENV
-        continue-on-error: true
+        run: yarn install --frozen-lockfile
+      - name: Check the dictionaries
+        run: yarn check:dicts
+      - name: Install the browser
+        run: yarn playwright install --with-deps ${{ matrix.browser }}
+      - name: Run the tests
+        run: yarn test:e2e --project=${{ matrix.browser }}
       - uses: actions/upload-artifact@v4
+        if: failure()
         with:
-          name: playwright-report
+          name: playwright-report-${{ matrix.browser }}
           path: playwright-report/
-          retention-days: 30
-      - name: Check workflows status
-        run: if [ "$status" = "failure" ]; then exit 1; fi
+          retention-days: 14

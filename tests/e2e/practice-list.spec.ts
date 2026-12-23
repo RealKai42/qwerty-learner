@@ -1,26 +1,17 @@
-import { test, expect, Page } from '@playwright/test'
+import { expect, test } from './setup'
 
-test.describe('Practice List', () => {
-  test.beforeEach(async ({ page }) => {
-    test.slow()
-    await page.goto('/')
-    await page.getByLabel('关闭提示').click()
-    await page.waitForTimeout(1000)
+test.beforeEach(async ({ page }) => {
+  await page.goto('/')
+  await page.locator('#root > div .fixed svg').last().click()
+})
 
-    // should use testId
-    await page.locator('#root > div').locator('.fixed').locator('svg').last().click()
-    await page.waitForTimeout(1000)
-  })
+test('opens the list of the words in the chapter', async ({ page }) => {
+  await expect(page.getByRole('heading', { name: 'CET-4 第 1 章' })).toBeVisible()
+  await expect(page.locator('#headlessui-portal-root').getByText('cancel', { exact: true })).toBeVisible()
+})
 
-  test('Practice list button click to open the list ', async ({ page }) => {
-    await expect(await page.getByRole('heading', { name: 'CET-4 第 1 章' }).isVisible()).toBeTruthy()
-    // should use testId
-    await page.locator('#headlessui-portal-root').locator('div > p', { hasText: 'cancel' }).click()
-  })
-
-  test('Close practice list', async ({ page }) => {
-    await page.getByRole('heading', { name: 'CET-4 第 1 章' }).getByRole('img').click()
-    await page.waitForTimeout(1000)
-    await expect(await page.locator('h3', { hasText: 'CET-4 第 1 章' }).isVisible()).not.toBeTruthy()
-  })
+test('closes the list', async ({ page }) => {
+  const heading = page.getByRole('heading', { name: 'CET-4 第 1 章' })
+  await heading.getByRole('img').click()
+  await expect(heading).toBeHidden()
 })

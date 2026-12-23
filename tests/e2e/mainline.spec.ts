@@ -1,7 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
-import { readFileSync } from 'node:fs'
-
-const silentAudio = readFileSync('tests/e2e/fixtures/silent.m4a')
+import { type Page, expect, test } from './setup'
 
 // CET-4 chapter 1 is fixed in useWordList. The screen is still read back
 // before each word, so a changed chapter fails on the word that is showing.
@@ -43,50 +40,6 @@ async function typeWord(page: Page, word: string) {
     await page.keyboard.press(letter)
   }
 }
-
-test.beforeEach(async ({ page }) => {
-  await page.addInitScript(() => {
-    const store = (key: string, value: unknown) => localStorage.setItem(key, JSON.stringify(value))
-    store('currentDict', 'cet4')
-    store('currentChapter', 0)
-    store('randomConfig', { isOpen: false })
-    store('pronunciation', {
-      isOpen: true,
-      volume: 1,
-      type: 'us',
-      name: '美音',
-      isLoop: false,
-      isTransRead: false,
-      transVolume: 1,
-      rate: 1,
-    })
-    store('wordDictationConfig', { isOpen: false, type: 'hideAll', openBy: 'auto' })
-    store('dismissStartCardDate', '2020-01-01T00:00:00.000Z')
-    store('hasSeenEnhancedPromotion', true)
-
-    const plays: string[] = []
-    ;(window as Window & { __pronPlays?: string[] }).__pronPlays = plays
-    const originalPlay = HTMLAudioElement.prototype.play
-    HTMLAudioElement.prototype.play = function play(this: HTMLAudioElement) {
-      const src = this.currentSrc || this.src
-      if (src.includes('dictvoice')) {
-        plays.push(new URL(src).searchParams.get('audio') ?? '')
-      }
-      const pending = originalPlay.call(this)
-      pending.catch(() => undefined)
-      return pending
-    }
-  })
-
-  // Prefetch downloads the next word without playing it. Count play() calls.
-  await page.route('**/dict.youdao.com/**', (route) =>
-    route.fulfill({
-      status: 200,
-      contentType: 'audio/mp4',
-      body: silentAudio,
-    }),
-  )
-})
 
 test('types a chapter, marks a mistake, reads each new word, and opens the next chapter', async ({ page }) => {
   await page.goto('/')
@@ -219,3 +172,17 @@ for (const { title, dict, chapter, word, spoken, rejected } of [
     await expect.poll(() => playsOf(page, spoken)).toBe(1)
   })
 }
+
+test('counts the input, the correct letters, and the accuracy after a mistake', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+
+  await typeWord(page, 'canca')
+
+  const statistic = (label: string) => page.getByText(label, { exact: true }).locator('xpath=preceding-sibling::span')
+  await expect(statistic('输入数')).toHaveText('5')
+  await expect(statistic('正确数')).toHaveText('4')
+  await expect(statistic('正确率')).toHaveText('80')
+})
