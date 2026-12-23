@@ -4,7 +4,7 @@ import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/sto
 import type { Dictionary } from '@/typings'
 import { timeStamp2String } from '@/utils'
 import type { ReviewRecord } from '@/utils/db/record'
-import { generateNewWordReviewRecord, useGetLatestReviewRecord } from '@/utils/db/review-record'
+import { REVIEW_LENGTH, generateNewWordReviewRecord, useGetLatestReviewRecord } from '@/utils/db/review-record'
 import * as Progress from '@radix-ui/react-progress'
 import { useAtom, useSetAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
@@ -36,7 +36,7 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
   return (
     <div className="mx-auto flex h-full max-w-md flex-col items-center justify-center gap-5 pb-10 text-center">
       <p className="text-lg font-medium text-gray-900 dark:text-gray-100">{t('gallery.reviewMistakeCount', { total: errorData.length })}</p>
-      <p className="text-sm leading-relaxed text-gray-500 dark:text-gray-400">{t('gallery.reviewDescription')}</p>
+      <p className="text-sm leading-relaxed text-gray-500 dark:text-gray-400">{t('gallery.reviewDescription', { total: REVIEW_LENGTH })}</p>
       {latestReviewRecord && (
         <div className="flex w-full flex-col items-center gap-2 text-[13px] tabular-nums text-gray-500 dark:text-gray-400">
           <div className="flex w-full items-center gap-3">
