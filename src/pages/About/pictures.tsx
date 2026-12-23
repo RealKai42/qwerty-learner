@@ -222,10 +222,12 @@ const HEAT_WEEKS = [
   '0210213102310232334424',
 ]
 
+const HEAT_DAYS = HEAT_WEEKS.join('').replace(/0/g, '').length
+
 export function HeatmapPicture() {
   return (
     <div className={`${PICTURE} px-3.5 pb-3.5 pt-5 lg:p-6`}>
-      <p className={PICTURE_TITLE}>练习词数</p>
+      <p className={PICTURE_TITLE}>一共练了 {HEAT_DAYS} 天</p>
       <svg className="mb-3 mt-[18px] w-full" viewBox="0 0 327 102" aria-hidden>
         {HEAT_WEEKS.map((levels, day) =>
           levels
