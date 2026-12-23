@@ -53,7 +53,7 @@ export default function DonationDemoPanel() {
   const [events, setEvents] = useAtom(demoEventsAtom)
   const [demoRun, setDemoRun] = useAtom(demoRunAtom)
   const setDemoStats = useSetAtom(demoStatsAtom)
-  const setHistory = useSetAtom(donationHistoryAtom)
+  const [history, setHistory] = useAtom(donationHistoryAtom)
   const words = state.chapterData.words
 
   useEffect(() => {
@@ -184,7 +184,18 @@ export default function DonationDemoPanel() {
       </Group>
       <Group name="邀请的说法">
         {REASONS.map(({ reason, name }) => (
-          <Chip key={name} isOn={reason === demoReason} onClick={() => setDemoReason(reason)}>
+          <Chip
+            key={name}
+            isOn={reason === demoReason}
+            onClick={() => {
+              setDemoReason(reason)
+              // Supporters do not see the reasons.
+              if (history.supports.length > 0) {
+                setUser('没捐过')
+                setHistory(USERS['没捐过'])
+              }
+            }}
+          >
             {name}
           </Chip>
         ))}
