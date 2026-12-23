@@ -56,9 +56,9 @@ export function recordErrorBookAction(type: errorBookType) {
   mixpanel.track('error-book', props)
 }
 
-export type DonationSource = 'invite' | 'footer' | 'resultScreen' | 'badge'
+export type DonationSource = 'invite' | 'footer' | 'resultScreen'
 export type DonationEvent = {
-  action: 'show' | 'amount' | 'confirm' | 'close' | 'mute' | 'save-card'
+  action: 'show' | 'amount' | 'confirm' | 'close' | 'mute' | 'save-card' | 'open-card'
   source: DonationSource
   /** The moment of the invitation, such as words:1000. It never names a word or a dictionary. */
   scene?: string

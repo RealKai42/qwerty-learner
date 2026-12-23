@@ -19,7 +19,7 @@ export const AMOUNTS: Amount[] = [6, 12, 36, 50, 66, 'custom']
 export const DEFAULT_AMOUNT: Amount = 12
 /** For the moments that take months to reach. */
 export const MILESTONE_AMOUNT: Amount = 50
-const GOLD_FROM = 50
+const SPECIAL_FROM = 50
 
 /** [Alipay, WeChat] */
 export const QR_CODES: Record<Amount, [string, string]> = {
@@ -31,5 +31,5 @@ export const QR_CODES: Record<Amount, [string, string]> = {
   custom: [alipay, weChat],
 }
 
-/** The keycap is only decoration. An unknown amount gets the golden one, because nobody has to prove a payment. */
-export const isGoldAmount = (amount?: Amount) => amount === 'custom' || (amount !== undefined && amount >= GOLD_FROM)
+/** The site never learns a custom amount, so it gets the standard picture. Otherwise 1 yuan would get more than 36. */
+export const isSpecialAmount = (amount?: Amount) => typeof amount === 'number' && amount >= SPECIAL_FROM

@@ -10,7 +10,7 @@ import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
-import { SupporterBadge, donationDialogAtom, useDonationInvite } from '@/components/Donation'
+import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import DonationDemoPanel from '@/demo/DonationDemoPanel'
@@ -153,7 +153,6 @@ const App: React.FC = () => {
       <DonationDemoPanel />
       <Layout>
         <Header>
-          <SupporterBadge />
           <DictChapterButton />
           <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">
             <Switcher />

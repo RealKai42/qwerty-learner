@@ -1,29 +1,32 @@
-import styles from './index.module.css'
 import type { PracticeStats } from './rules'
-import gold from '@/assets/keycap-gold.svg'
-import mint from '@/assets/keycap-mint.svg'
+import logo from '@/assets/logo.svg'
 import dayjs from 'dayjs'
 import { forwardRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
-type SupporterCardProps = {
-  isGold: boolean
+export type KeepsakeCardProps = {
+  /** 'special' is for donations from 50 yuan. */
+  edition: 'standard' | 'special'
   /** The time of the donation. */
   date: number
+  /** Missing until the records are read. */
   stats?: PracticeStats
 }
 
-/** A keepsake to save or share. It never shows the amount. It looks the same in the dark, because it is a picture. */
-const SupporterCard = forwardRef<HTMLDivElement, SupporterCardProps>(({ isGold, date, stats }, ref) => {
+/**
+ * The picture that thanks for a donation. The dialog saves this element as a PNG.
+ * It never shows the amount, and it looks the same in the dark, because it is a picture.
+ * This is a plain placeholder. The final design replaces the content and keeps the props and the ref.
+ */
+const KeepsakeCard = forwardRef<HTMLDivElement, KeepsakeCardProps>(({ edition, date, stats }, ref) => {
   const { t } = useTranslation()
   return (
     <div
       ref={ref}
-      className={`w-72 overflow-hidden rounded-2xl px-6 pb-5 pt-6 text-center text-gray-900 ${
-        isGold ? 'bg-gradient-to-b from-amber-100 to-amber-50' : 'bg-gradient-to-b from-emerald-100 to-emerald-50'
-      }`}
+      data-edition={edition}
+      className={`w-72 rounded-2xl px-6 pb-5 pt-6 text-center text-gray-900 ${edition === 'special' ? 'bg-amber-100' : 'bg-indigo-50'}`}
     >
-      <img src={isGold ? gold : mint} alt="" className={`mx-auto h-24 w-24 ${styles.drop}`} />
+      <img src={logo} alt="" className="mx-auto h-16 w-16" />
       <p className="mt-3 text-lg font-semibold">{t('donate.supporter')}</p>
       <p className="mt-0.5 text-xs text-gray-600">{dayjs(date).format('YYYY.MM.DD')}</p>
       {stats && stats.words > 0 && (
@@ -36,7 +39,7 @@ const SupporterCard = forwardRef<HTMLDivElement, SupporterCardProps>(({ isGold, 
     </div>
   )
 })
-SupporterCard.displayName = 'SupporterCard'
+KeepsakeCard.displayName = 'KeepsakeCard'
 
 function Figure({ value, name }: { value: number; name: string }) {
   return (
@@ -47,4 +50,4 @@ function Figure({ value, name }: { value: number; name: string }) {
   )
 }
 
-export default SupporterCard
+export default KeepsakeCard

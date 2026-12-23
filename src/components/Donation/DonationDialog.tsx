@@ -1,14 +1,12 @@
-import SupporterCard from './SupporterCard'
+import KeepsakeCard from './KeepsakeCard'
 import type { Amount } from './amounts'
-import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, isGoldAmount } from './amounts'
+import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, isSpecialAmount } from './amounts'
 import styles from './index.module.css'
 import type { PracticeStats } from './rules'
 import { RULES } from './rules'
 import { readPracticeStats } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
-import gold from '@/assets/keycap-gold.svg'
-import mint from '@/assets/keycap-mint.svg'
 import { GHOST_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
@@ -50,7 +48,7 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
   const { t } = useTranslation()
   const [history, setHistory] = useAtom(donationHistoryAtom)
   const [stats, setStats] = useState<PracticeStats | undefined>(knownStats)
-  const [isThanks, setIsThanks] = useState(source === 'badge')
+  const [isThanks, setIsThanks] = useState(false)
   // The dialog keeps its words when the user becomes a supporter in it.
   const [{ isSupporter, defaultAmount, offersMute }] = useState(() => ({
     isSupporter: history.supports.length > 0,
@@ -80,7 +78,7 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
     // Strict mode runs effects twice.
     if (isRecordedRef.current) return
     isRecordedRef.current = true
-    if (source !== 'badge') record('show')
+    record('show')
     if (!knownStats) readPracticeStats().then(setStats)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
@@ -110,7 +108,7 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
     setIsSaving(true)
     try {
       const [{ toPng }, { saveAs }] = await Promise.all([import('html-to-image'), import('file-saver')])
-      saveAs(await toPng(cardRef.current, { pixelRatio: 3 }), 'Qwerty-Learner-supporter.png')
+      saveAs(await toPng(cardRef.current, { pixelRatio: 3 }), 'Qwerty-Learner-thanks.png')
       record('save-card')
     } finally {
       setIsSaving(false)
@@ -129,7 +127,7 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
     }
   }
 
-  const isGold = isThanks ? history.supports.some((support) => isGoldAmount(support.amount)) : isGoldAmount(amount)
+  const edition = history.supports.some((support) => isSpecialAmount(support.amount)) ? 'special' : 'standard'
 
   return (
     <Transition.Root appear show={isOpen} as={Fragment} afterLeave={onLeft}>
@@ -166,7 +164,7 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
                   <div className="flex flex-col items-center text-center">
                     <Dialog.Title className="text-[22px] font-semibold leading-8">{t('donate.thanks')}</Dialog.Title>
                     <p className="mb-5 mt-1 whitespace-pre-line text-sm text-gray-600 dark:text-gray-300">{t('donate.thanksDetail')}</p>
-                    <SupporterCard ref={cardRef} isGold={isGold} date={history.supports.at(-1)?.at ?? Date.now()} stats={stats} />
+                    <KeepsakeCard ref={cardRef} edition={edition} date={history.supports.at(-1)?.at ?? Date.now()} stats={stats} />
                     <div className="mt-6 flex gap-3">
                       <button type="button" className={OUTLINE_BUTTON} onClick={onSaveCard} disabled={isSaving}>
                         {t('donate.saveCard')}
@@ -202,7 +200,7 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
                           key={option}
                           value={option}
                           className={({ checked }) =>
-                            `${styles.keycap} ${
+                            `${styles.key} ${
                               checked
                                 ? `${styles.pressed} bg-indigo-500 text-white`
                                 : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
@@ -232,11 +230,22 @@ function DialogContent({ source, scene, stats: knownStats, isOpen, close, onLeft
                       <button ref={laterRef} type="button" className={`-ml-3 ${GHOST_BUTTON}`} onClick={onClose}>
                         {t(scene ? 'donate.later' : 'common.close')}
                       </button>
-                      <button type="button" className={`!h-10 gap-2 !px-4 ${PRIMARY_BUTTON}`} onClick={onConfirm}>
-                        <img src={isGold ? gold : mint} alt="" className="h-5 w-5" />
+                      <button type="button" className={`!h-10 !px-4 ${PRIMARY_BUTTON}`} onClick={onConfirm}>
                         {t('donate.confirm')}
                       </button>
                     </div>
+                    {isSupporter && !scene && (
+                      <button
+                        type="button"
+                        className="mx-auto mt-3 block rounded text-xs text-gray-500 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-400 dark:hover:text-gray-100"
+                        onClick={() => {
+                          record('open-card')
+                          setIsThanks(true)
+                        }}
+                      >
+                        {t('donate.openCard')}
+                      </button>
+                    )}
                     {offersMute && (
                       <button
                         type="button"

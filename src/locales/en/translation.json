@@ -66,25 +66,25 @@
       "6": "¥6, a soda",
       "12": "¥12, a coffee",
       "36": "¥36, a lunch",
-      "50": "¥50, a vocabulary book. Comes with a golden keycap",
-      "66": "¥66, a lucky number. Comes with a golden keycap",
+      "50": "¥50, a vocabulary book. Comes with the special picture",
+      "66": "¥66, a lucky number. Comes with the special picture",
       "custom": "You choose the amount"
     },
     "alipay": "Alipay",
     "weChat": "WeChat",
     "later": "Not now",
-    "confirm": "I donated, get my keycap",
+    "confirm": "I donated, get my picture",
     "mute": "Do not remind me for {{days}} days",
     "thanks": "Thank you!",
-    "thanksDetail": "Your support goes to the server and future maintenance.\nThis keycap is for you. It stays in the top left corner.",
+    "thanksDetail": "Your support goes to the server and future maintenance.\nThis picture is for you.",
     "supporter": "Qwerty supporter",
     "card": {
       "days": "days of practice",
       "words": "words"
     },
-    "saveCard": "Save the card",
+    "saveCard": "Save the picture",
     "done": "Done",
-    "badge": "Supporter, thank you"
+    "openCard": "View my picture"
   },
   "footer": {
     "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",
