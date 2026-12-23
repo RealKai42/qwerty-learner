@@ -139,7 +139,7 @@ test('old and broken records do not stop the page', async ({ page }) => {
   await expect(group(page, 'practice').getByRole('status')).toContainText('1 个单词')
 })
 
-test('a word that is forgotten again, a long break and scattered hours are described as they are', async ({ page }) => {
+test('a word that is forgotten again and a long break are described as they are', async ({ page }) => {
   await openWithRecords(page, [
     { word: 'cancel', daysAgo: 63, hour: 1 },
     { word: 'cancel', daysAgo: 62, hour: 6 },
@@ -150,10 +150,62 @@ test('a word that is forgotten again, a long break and scattered hours are descr
   await words.getByRole('button', { name: /待巩固/ }).hover()
   await expect(tip(page)).toContainText('或者后来又打错了')
   await expect(words.getByRole('button', { name: /待巩固/ })).toContainText('2')
-  await expect(page.getByRole('heading', { name: /练得最多/ })).toBeVisible()
-  await expect(page.getByRole('heading', { name: /多半在/ })).toBeHidden()
+  // Four days are no habit.
+  await expect(page.getByRole('heading', { name: /练得最多|多半在/ })).toBeHidden()
   // Nobody needs to read that they did not practice.
   await expect(group(page, 'practice').getByText(/最近 7 天/)).toBeHidden()
+})
+
+test('the usual hours are only called so when most words are from them', async ({ page }) => {
+  // Three of eight days are from 9 to 12 o'clock.
+  await openWithRecords(
+    page,
+    [9, 10, 11, 1, 5, 14, 18, 22].map((hour, i) => ({ word: 'cancel', daysAgo: 10 - i, hour })),
+  )
+  await expect(page.getByRole('heading', { name: '9:00 到 12:00 练得最多' })).toBeVisible()
+  await expect(page.getByText('38% 的单词是这段时间打的')).toBeVisible()
+})
+
+test('the new words of four weeks are the ones of the last 28 days', async ({ page }) => {
+  const words = ['cancel', 'explosive', 'numerous', 'govern', 'analyse', 'discourage', 'resemble', 'remote', 'salary', 'pollution']
+  await openWithRecords(
+    page,
+    words.map((word, i) => ({ word, daysAgo: [60, 40, 34, 30, 29, 28, 27, 14, 7, 0][i] })),
+  )
+  await expect(page.getByRole('heading', { name: '最近四周多了 4 个单词' })).toBeVisible()
+})
+
+test('a few letters or one quick word do not decide what is worst or best', async ({ page }) => {
+  const weeks = [35, 28, 21, 14, 7]
+  await openWithRecords(
+    page,
+    [
+      ...Array.from(
+        { length: 40 },
+        (_, i): WordRecord => ({
+          word: 'cancel',
+          daysAgo: 35 - (i % 5) * 7,
+          ...(i < 4 ? { wrongCount: 1, mistakes: { 0: ['v'] } } : {}),
+        }),
+      ),
+      ...Array.from({ length: 40 }, (): WordRecord => ({ word: 'sadfghjkrtyuio', daysAgo: 7 })),
+      { word: 'pop', daysAgo: 7, wrongCount: 1, mistakes: { 0: ['o'] } },
+    ],
+    [
+      ...weeks.map((daysAgo) => ({ daysAgo, chapter: 0, time: 60 })),
+      // 60 words per minute, but only one word.
+      { daysAgo: 0, chapter: 1, time: 1, wordCount: 1 },
+    ],
+  )
+  await expect(page.getByText('最快的一周是 20 WPM')).toBeVisible()
+  const keyboard = group(page, 'keyboard')
+  await expect(keyboard).toContainText('按标准指法算，左手中指最容易打错')
+  // Scrolling to the finger hides the tip again.
+  await expect(async () => {
+    await page.mouse.move(0, 0)
+    await keyboard.getByText('小指').last().hover()
+    await expect(tip(page)).toContainText('打得还不多', { timeout: 500 })
+  }).toPass()
 })
 
 test('the text in the charts keeps its size in a narrow window', async ({ page }) => {
@@ -166,6 +218,34 @@ test('the text in the charts keeps its size in a narrow window', async ({ page }
     .locator('svg text')
     .evaluateAll((texts) => texts.map((text) => text.getBoundingClientRect().height))
   expect(Math.min(...heights)).toBeGreaterThan(12)
+})
+
+test('records without some fields are repaired or left out', async ({ page }) => {
+  const errors = await openWithRecords(page, [{ word: 'cancel', daysAgo: 1 }])
+  await expect(page.getByRole('heading', { name: '练过 1 个单词' })).toBeVisible()
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction(['wordRecords', 'chapterRecords'], 'readwrite')
+          const timeStamp = Math.floor(Date.now() / 1000)
+          transaction.objectStore('wordRecords').add({ word: 'govern', dict: 'cet4', chapter: 0, timeStamp })
+          transaction.objectStore('wordRecords').add({ word: 'remote', dict: 'cet4', chapter: 0, timing: [], mistakes: {}, wrongCount: 0 })
+          transaction.objectStore('wordRecords').add({ dict: 'cet4', chapter: 0, timeStamp, timing: [], mistakes: {}, wrongCount: 0 })
+          transaction.objectStore('chapterRecords').add({ dict: 'cet4', chapter: 0, timeStamp, time: 60, wordCount: 20, wordNumber: 20 })
+          transaction.objectStore('chapterRecords').add({ dict: 'cet4', chapter: 0, time: 60, wordCount: 20 })
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+  )
+  await page.reload()
+  await expect(page.getByRole('heading', { name: '练过 2 个单词' })).toBeVisible()
+  await expect(page.getByText('NaN')).toHaveCount(0)
+  expect(errors).toEqual([])
 })
 
 test('the calendar opens a day, first the last one with practice', async ({ page }) => {

@@ -5,6 +5,8 @@ import type { WordSchedule } from '@/utils/review/schedule'
 
 /** A trend needs this many weeks with practice. */
 const MIN_WEEKS = 4
+/** One quick word would make the fastest week. A chapter has 20 words. */
+const MIN_WEEK_WORDS = 20
 /** Rarer than this, a letter says little about the typing. */
 const MIN_LETTERS = 30
 const MIN_MISTAKES = 3
@@ -33,9 +35,11 @@ export type Trend = {
   isMoreAccurate: boolean
 }
 
-/** The weeks with practice, and the first and the last month of them. */
+/** The weeks with enough practice, and the first and the last month of them. */
 export function getTrend({ weeks: weekMap }: Stats): Trend | undefined {
-  const weeks = Array.from(weekMap, ([day, week]) => ({ day, ...week })).sort((a, b) => a.day - b.day)
+  const weeks = Array.from(weekMap, ([day, week]) => ({ day, ...week }))
+    .filter(({ words }) => words >= MIN_WEEK_WORDS)
+    .sort((a, b) => a.day - b.day)
   if (weeks.length < MIN_WEEKS) return undefined
   // The two do not overlap.
   const length = Math.min(4, Math.floor(weeks.length / 2))
@@ -51,26 +55,37 @@ export function getTrend({ weeks: weekMap }: Stats): Trend | undefined {
   }
 }
 
-export type KeyStat = { typed: number; missRate: number; time: number }
+export type KeyStat = { typed: number; missed: number; missRate: number; time: number }
 
 export function getKeyStats({ letters }: Stats): Map<string, KeyStat> {
   return new Map(
     Array.from(letters)
       .filter(([, { typed }]) => typed >= MIN_LETTERS)
-      .map(([letter, { typed, missed, times }]) => [letter, { typed, missRate: missed / (typed + missed), time: times.median }]),
+      .map(([letter, { typed, missed, times }]) => [letter, { typed, missed, missRate: missed / (typed + missed), time: times.median }]),
   )
 }
 
 export const FINGERS = ['qaz', 'wsx', 'edc', 'rfvtgb', 'yhnujm', 'ik', 'ol', 'p']
 
-export function getFingerStats({ letters }: Stats): KeyStat[] {
+/** By the usual touch typing. The records do not know the real finger. A finger with too few letters has no stats. */
+export function getFingerStats({ letters }: Stats): (KeyStat | undefined)[] {
   return FINGERS.map((keys) => {
     const stats = Array.from(keys).flatMap((key) => letters.get(key) ?? [])
     const typed = stats.reduce((sum, item) => sum + item.typed, 0)
     const missed = stats.reduce((sum, item) => sum + item.missed, 0)
     const time = stats.reduce((sum, item) => sum + item.times.median * item.typed, 0)
-    return { typed, missRate: typed > 0 ? missed / (typed + missed) : 0, time: typed > 0 ? time / typed : 0 }
+    return typed < MIN_LETTERS ? undefined : { typed, missed, missRate: missed / (typed + missed), time: time / typed }
   })
+}
+
+/** The one with the most mistakes for its use, or the slowest one. One or two mistakes are chance. */
+export function getWorst<K>(stats: [K, KeyStat | undefined][], mode: 'missRate' | 'time'): { key: K; value: number } | undefined {
+  let worst: { key: K; value: number } | undefined
+  for (const [key, stat] of stats) {
+    if (!stat || (mode === 'missRate' && stat.missed < MIN_MISTAKES)) continue
+    if (!worst || stat[mode] > worst.value) worst = { key, value: stat[mode] }
+  }
+  return worst
 }
 
 export function getMixUps({ mixUps }: Stats, length: number) {
@@ -126,6 +141,9 @@ export function getMistakenWords({ words }: Stats, preferred: LanguageType, leng
   const language = mistaken.some((item) => item.language === preferred) ? preferred : mistaken[0]?.language
   return mistaken.filter((item) => item.language === language).slice(0, length)
 }
+
+/** Before this many days with practice, the hours are no habit. */
+export const MIN_HABIT_DAYS = 7
 
 /** The three hours in a row with the most words. */
 export function getUsualHours({ hours }: Stats) {

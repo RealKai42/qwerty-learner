@@ -95,7 +95,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
 
       {(hasGrowth || recallPoints) && (
         <Columns>
-          {hasGrowth && <GrowthChart growth={growth} today={today} />}
+          {hasGrowth && <GrowthChart stats={stats} today={today} />}
           {recallPoints && <RecallChart points={recallPoints} />}
         </Columns>
       )}

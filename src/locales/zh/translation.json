@@ -241,7 +241,7 @@
       "change": "头 {{weeks}} 周平均 {{first}}，最近练的 {{weeks}} 周平均 {{recent}}。",
       "note": "WPM 是每分钟打的单词数，和结算页的算法一样。",
       "weekly": "每周的速度",
-      "best": "最快的一周是 {{value}} WPM。",
+      "best": "最快的一周是 {{value}} WPM。不到 20 个词的周不算。",
       "week": "{{date}}那一周"
     },
     "accuracy": {
@@ -271,11 +271,13 @@
       "missRate": "容易打错",
       "time": "打得慢",
       "missed": "{{letter}} 最容易打错",
-      "missedNote": "每打 100 次大约错 {{total}} 次。八根手指里，{{finger}}错得最多。",
+      "missedNote": "每打 100 次大约错 {{total}} 次。",
+      "missedFinger": "按标准指法算，{{finger}}最容易打错。",
       "slowest": "{{letter}} 找得最慢",
-      "slowestNote": "从上一个字母到它，通常要 {{time}}。八根手指里，{{finger}}最慢。",
-      "perfect": "还没有打错过",
-      "perfectNote": "以后打错的字母会在这里标出来。",
+      "slowestNote": "从上一个字母到它，通常要 {{time}}。",
+      "slowestFinger": "按标准指法算，{{finger}}最慢。",
+      "fewMistakes": "打错得很少",
+      "fewMistakesNote": "哪个字母打错 3 次以上，会在这里标出来。",
       "tip": "在练过的单词里出现 {{total}} 次\n大约打错 {{rate}}，通常要 {{time}}",
       "rare": "打得还不多"
     },
@@ -285,7 +287,7 @@
       "count": "{{total}} 次"
     },
     "mistakes": {
-      "title": "这些词常打错",
+      "title": "打错过的词",
       "note": "错得最多的排在前面，已经记牢的不算。",
       "tip": "错过 {{total}} 次",
       "practice": "练这 {{total}} 个词"

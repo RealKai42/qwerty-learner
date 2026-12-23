@@ -24,6 +24,8 @@ export function getStage({ step }: Pick<WordSchedule, 'step'>): Stage {
 
 export type DayStats = {
   words: Set<string>
+  /** How many words were practiced for the first time. */
+  newWordCount: number
   /** Only finished chapters have a time. */
   seconds: number
   /** The chapters of each dictionary. A review has the chapter -1. */
@@ -97,7 +99,7 @@ export const getWeekday = (day: number) => (day + 3) % 7
 export const getMonday = (day: number) => day - getWeekday(day)
 
 const getDay = (stats: Stats, day: number) =>
-  getOrCreate(stats.days, day, () => ({ words: new Set(), seconds: 0, chapters: new Map(), mistakes: new Map() }))
+  getOrCreate(stats.days, day, () => ({ words: new Set(), newWordCount: 0, seconds: 0, chapters: new Map(), mistakes: new Map() }))
 
 const isLetter = (letter: string | undefined): letter is string =>
   letter !== undefined && letter >= 'a' && letter <= 'z' && letter.length === 1
@@ -136,6 +138,22 @@ function addKeys(stats: Stats, { word, timing, mistakes }: IWordRecord) {
   }
 }
 
+/** One broken record must not hide all others. The app has always saved every field, but an import can bring anything. */
+function repairWordRecord(record: Partial<IWordRecord>): IWordRecord | undefined {
+  const { word, dict, timeStamp, timing, mistakes, wrongCount } = record
+  if (typeof word !== 'string' || word === '' || !Number.isFinite(timeStamp)) return undefined
+  return {
+    ...record,
+    word,
+    dict: dict ?? '',
+    chapter: record.chapter ?? null,
+    timeStamp: timeStamp as number,
+    timing: Array.isArray(timing) ? timing : [],
+    mistakes: mistakes ?? {},
+    wrongCount: wrongCount || 0,
+  }
+}
+
 /** Follows the words through the records, which must come oldest first. */
 class WordCollector {
   private words = new Map<string, WordSchedule>()
@@ -170,6 +188,7 @@ class WordCollector {
       recall.total += 1
       if (wrongCount === 0 && !isPeeked) recall.right += 1
     }
+    if (!old) dayStats.newWordCount += 1
     const schedule = addRecord(old, record, language)
     this.words.set(key, schedule)
     if (old) this.stages[getStage(old)] -= 1
@@ -187,9 +206,9 @@ class WordCollector {
 }
 
 function addChapter(stats: Stats, { dict, chapter, timeStamp, time, wordCount, correctCount, wrongCount, ...record }: IChapterRecord) {
+  // Every word was skipped, or the record is broken.
+  if (!(wordCount > 0 && time > 0 && Number.isFinite(timeStamp))) return
   const day = toDay(new Date(timeStamp * 1000))
-  // Every word was skipped, or a record of the first versions lacks a number.
-  if (!(wordCount > 0 && time > 0)) return
 
   const seconds = Math.min(time, wordCount * MAX_WORD_TIME)
   stats.seconds += seconds
@@ -198,13 +217,13 @@ function addChapter(stats: Stats, { dict, chapter, timeStamp, time, wordCount, c
     const week = getOrCreate(stats.weeks, getMonday(day), () => ({ words: 0, seconds: 0, correct: 0, wrong: 0 }))
     week.words += wordCount
     week.seconds += time
-    week.correct += correctCount
-    week.wrong += wrongCount
+    week.correct += correctCount || 0
+    week.wrong += wrongCount || 0
   }
 
   const dictionary = idDictionaryMap[dict]
   if (!dictionary || chapter === null || chapter < 0 || chapter >= dictionary.chapterCount) return
-  const share = record.wordNumber > 0 ? record.correctWordIndexes.length / record.wordNumber : 0
+  const share = record.wordNumber > 0 ? (record.correctWordIndexes?.length ?? 0) / record.wordNumber : 0
   const chapters = getOrCreate(stats.chapters, dict, () => new Map<number, number>())
   // After a refresh a record only knows the rest of the chapter, so the best one counts.
   chapters.set(chapter, Math.max(share, chapters.get(chapter) ?? 0))
@@ -217,7 +236,10 @@ export async function collectStats(): Promise<Stats> {
 
   for (let lastId = 0; ; ) {
     const records = (await db.wordRecords.where(':id').above(lastId).limit(CHUNK_LENGTH).toArray()) as (IWordRecord & { id: number })[]
-    records.forEach((record) => collector.add(record))
+    records.forEach((record) => {
+      const repaired = repairWordRecord(record)
+      if (repaired) collector.add(repaired)
+    })
     if (records.length < CHUNK_LENGTH) break
     lastId = records[records.length - 1].id
   }
