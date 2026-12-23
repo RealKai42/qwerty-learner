@@ -13,6 +13,8 @@ import { TypingContext, TypingStateActionType, initialState, typingReducer } fro
 import { SupporterBadge, donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import DonationDemoPanel from '@/demo/DonationDemoPanel'
+import { demoRunAtom } from '@/demo/donationDemo'
 import i18n from '@/i18n'
 import { currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
@@ -121,7 +123,8 @@ const App: React.FC = () => {
 
   useEffect(() => {
     // 当用户完成章节后且完成 word Record 数据保存，记录 chapter Record 数据,
-    if (state.isFinished && !state.isSavingRecord) {
+    // The results of the demo panel are made up. They must not go into the records.
+    if (state.isFinished && !state.isSavingRecord && !demoRun) {
       chapterLogUploader()
       saveChapterRecord(state)
     }
@@ -142,10 +145,12 @@ const App: React.FC = () => {
 
   useConfetti(state.isFinished && state.chapterData.correctCount > 0)
   useDonationInvite(state)
+  const demoRun = useAtomValue(demoRunAtom)
 
   return (
     <TypingContext.Provider value={{ state: state, dispatch }}>
-      {state.isFinished && <ResultScreen />}
+      {state.isFinished && <ResultScreen key={demoRun?.id} />}
+      <DonationDemoPanel />
       <Layout>
         <Header>
           <SupporterBadge />
