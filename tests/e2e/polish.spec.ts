@@ -355,3 +355,95 @@ test('skipping every word is not called all correct, and closing the results doe
   await page.waitForTimeout(1300)
   await expect(page.getByText('00:00')).toBeVisible()
 })
+
+test.describe('a review that goes on after a refresh', () => {
+  const NOTE = '成绩只算继续练习后的单词'
+
+  /** Starts a review of the first words of the chapter, and refreshes after one of them. */
+  async function continueReview(page: Page, wordCount: number) {
+    await makeMistakes(page, Array(wordCount).fill(1))
+    // The mistake is saved in the background.
+    await page.waitForTimeout(300)
+    await page.goto('/gallery')
+    await page
+      .getByRole('button', { name: /^CET-4 大学/ })
+      .first()
+      .click()
+    await page.getByRole('radio', { name: '错题复习' }).click()
+    await page.getByRole('button', { name: '开始复习' }).click()
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    const first = await readWord(page)
+    await type(page, first)
+    await expect.poll(() => readWord(page)).not.toBe(first)
+    const second = await readWord(page)
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(second)
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+  }
+
+  /** Types the rest of the review, with a mistake in the first words. */
+  async function finishReview(page: Page, wordCount: number, wrongCount: number) {
+    for (let i = 0; i < wordCount; i += 1) {
+      const word = await readWord(page)
+      if (i < wrongCount) {
+        await type(page, 'z')
+        await page.waitForTimeout(400)
+      }
+      await type(page, word)
+      if (i < wordCount - 1) await expect.poll(() => readWord(page)).not.toBe(word)
+    }
+  }
+
+  const summary = (page: Page) => page.getByRole('region', { name: '练习结果' })
+
+  test('says so without a mistake', async ({ page }) => {
+    await continueReview(page, 2)
+    await finishReview(page, 1, 0)
+    await expect(summary(page)).toContainText('继续练习后打了 1 个单词，没有打错')
+  })
+
+  test('says so when the rest is skipped', async ({ page }) => {
+    await continueReview(page, 2)
+    await page.keyboard.press('Control+Shift+ArrowRight')
+    await expect(summary(page)).toContainText('继续练习后没有输入单词，没有成绩')
+  })
+
+  for (const { typed, text } of [
+    { typed: 1, text: '这一章有点难，再练一次会更好！' },
+    { typed: 4, text: '有些小问题哦，下一次可以做得更好！' },
+    { typed: 7, text: '表现不错！只错了 1 个单词' },
+  ]) {
+    test(`says so with a mistake in ${typed} words`, async ({ page }) => {
+      await continueReview(page, typed + 1)
+      await finishReview(page, typed, 1)
+      await expect(summary(page)).toContainText(text)
+      await expect(summary(page)).toContainText(NOTE)
+    })
+  }
+})
+
+for (const input of ['mouse', 'keyboard']) {
+  test(`another chapter chosen with the ${input} while typing can be typed at once`, async ({ page }) => {
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    await type(page, 'ca')
+    await page.getByRole('button', { name: '第 1 章' }).click()
+    await expect(page.getByText(/按任意键/)).toBeVisible()
+    if (input === 'mouse') {
+      await page.getByRole('option', { name: '第 2 章' }).click()
+    } else {
+      await page.keyboard.press('ArrowDown')
+      await page.keyboard.press('Enter')
+    }
+    await expect(page.getByRole('listbox')).toHaveCount(0)
+    await expect.poll(() => readWord(page)).not.toBe('cancel')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    const word = await readWord(page)
+    await type(page, word)
+    await expect.poll(() => readWord(page)).not.toBe(word)
+  })
+}

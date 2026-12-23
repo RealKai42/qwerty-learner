@@ -121,12 +121,15 @@ const ResultScreen = () => {
 
   const wordCount = state.chapterData.words.length
   const practicedCount = state.chapterData.userInputLogs.filter((log) => log.correctCount > 0 || log.wrongCount > 0).length
-  const correctRate = wordCount === 0 ? 1 : (wordCount - wrongWords.length) / wordCount
+  // After a refresh, the words from before it are neither right nor wrong here.
+  const isPartial = state.isMissingStats && practicedCount < wordCount
+  const countedWords = isPartial ? practicedCount : wordCount
+  const correctRate = countedWords === 0 ? 1 : (countedWords - wrongWords.length) / countedWords
   const [SummaryIcon, summary] =
     practicedCount === 0
-      ? [IconSkip, t('result.allSkipped')]
+      ? [IconSkip, t(isPartial ? 'result.allSkippedAfterResume' : 'result.allSkipped')]
       : practicedCount < wordCount && wrongWords.length === 0
-      ? [IconHeart, t('result.noMistakes', { total: practicedCount })]
+      ? [IconHeart, t(isPartial ? 'result.noMistakesAfterResume' : 'result.noMistakes', { total: practicedCount })]
       : wrongWords.length === 0
       ? [IconHeart, t('result.allCorrect')]
       : correctRate >= 0.85
@@ -291,9 +294,14 @@ const ResultScreen = () => {
                     <SummaryIcon className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
                   </div>
                 )}
-                <p className="flex h-11 shrink-0 items-center gap-2 bg-indigo-200 px-5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
+                <p className="flex min-h-[2.75rem] shrink-0 items-center gap-2 bg-indigo-200 px-5 py-2 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
                   <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
-                  {summary}
+                  <span className="flex flex-wrap items-baseline gap-x-2">
+                    {summary}
+                    {isPartial && wrongWords.length > 0 && (
+                      <span className="text-[13px] font-normal">{t('result.countedAfterResume')}</span>
+                    )}
+                  </span>
                 </p>
               </div>
 

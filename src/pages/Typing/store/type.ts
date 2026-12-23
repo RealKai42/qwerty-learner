@@ -57,4 +57,6 @@ export type TypingState = {
   isSavingRecord: boolean
   /** A finished word stays on show before the next one. */
   isWordOnShow: boolean
+  /** The chapter goes on after a refresh, and the results from before it are not known. */
+  isMissingStats: boolean
 }
