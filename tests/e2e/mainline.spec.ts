@@ -1,18 +1,9 @@
-import { type Page, expect, test } from './setup'
+import { type Page, expect, readWord, test } from './setup'
 
 // CET-4 chapter 1 is fixed in useWordList. The screen is still read back
 // before each word, so a changed chapter fails on the word that is showing.
 const FIRST_WORD = 'cancel'
 const SECOND_WORD = 'explosive'
-
-async function readWord(page: Page): Promise<string> {
-  return page.evaluate(() => {
-    return [...document.querySelectorAll('span.font-mono')]
-      .filter((span) => Number.parseFloat(getComputedStyle(span).fontSize) >= 40)
-      .map((span) => (span.textContent === '\u2423' ? ' ' : span.textContent ?? ''))
-      .join('')
-  })
-}
 
 async function letterClass(page: Page, index: number): Promise<string> {
   return page.evaluate((letterIndex) => {

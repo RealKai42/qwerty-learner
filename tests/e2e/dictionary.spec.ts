@@ -1,4 +1,4 @@
-import { type Page, expect, test } from './setup'
+import { type Page, expect, readWord, test } from './setup'
 
 async function openGallery(page: Page) {
   await page.getByText('CET-4').click()
@@ -66,4 +66,19 @@ test('switches the chapter on the practice page', async ({ page }) => {
   await page.getByRole('button', { name: '第 1 章', exact: true }).click()
   await page.getByRole('option', { name: '第 2 章', exact: true }).click()
   await expect(page.getByRole('button', { name: '第 2 章', exact: true })).toBeVisible()
+})
+
+test('groups the sections by the chapters of the book', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', JSON.stringify('ielts-leonwang-22'))
+    // Chapter 1 has 227 words, so its 12th section holds the last 7.
+    localStorage.setItem('currentChapter', JSON.stringify(11))
+  })
+  await page.reload()
+  await expect(page.getByRole('button', { name: '1. 时间与存在 (12/12)' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('natural')
+
+  await page.getByRole('button', { name: '1. 时间与存在 (12/12)' }).click()
+  await page.getByRole('option', { name: '2. 植物研究 (1/7)' }).click()
+  await expect.poll(() => readWord(page)).toBe('photosynthesis')
 })
