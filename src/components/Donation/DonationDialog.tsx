@@ -21,14 +21,16 @@ import dayjs from 'dayjs'
 import { useAtom } from 'jotai'
 import type { KeyboardEvent } from 'react'
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
+import IconChevronDown from '~icons/tabler/chevron-down'
 import IconX from '~icons/tabler/x'
 
 /** Enter and Space do nothing for this long after an invitation appears, in milliseconds. */
 const KEY_GRACE_TIME = 600
 const GOODBYE_TIME = 2400
+const PROJECT_START = '2021-01-21'
 
 const NO_STATS: PracticeStats = { chapters: 0, words: 0, practiceDays: 0, streak: 0 }
 
@@ -235,9 +237,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                         {t(`${texts}.title`, values)}
                       </Dialog.Title>
                       <p className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{t(`${texts}.detail`, values)}</p>
-                      <p className="mt-3 whitespace-pre-line text-[15px] leading-[1.65]">
-                        {t(isSupporter ? 'donate.askAgain' : 'donate.ask')}
-                      </p>
+                      <Reasons isSupporter={isSupporter} />
 
                       <RadioGroup
                         value={amount}
@@ -314,6 +314,33 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
         </div>
       </Dialog>
     </Transition.Root>
+  )
+}
+
+/** Why the project needs donations, in the words of its author. */
+function Reasons({ isSupporter }: { isSupporter: boolean }) {
+  const { t } = useTranslation()
+  const [isOpen, setIsOpen] = useState(false)
+  const ask = <Trans i18nKey="donate.ask" values={{ days: dayjs().diff(PROJECT_START, 'day') }} components={{ strong: <strong /> }} />
+  return (
+    <div className="mt-3 text-[15px] leading-[1.6]">
+      <p className="whitespace-pre-line">{isSupporter ? t('donate.askAgain') : ask}</p>
+      <button
+        type="button"
+        aria-expanded={isOpen}
+        className="mt-1 flex items-center gap-0.5 rounded text-[13px] leading-5 text-gray-600 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-300 dark:hover:text-gray-100"
+        onClick={() => setIsOpen((old) => !old)}
+      >
+        {t('donate.use')}
+        <IconChevronDown className={`h-3.5 w-3.5 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+      </button>
+      {isOpen && (
+        <div className="mt-1 space-y-1 text-[13px] leading-[1.7] text-gray-600 dark:text-gray-300">
+          {isSupporter && <p className="whitespace-pre-line">{ask}</p>}
+          <p>{t('donate.useDetail')}</p>
+        </div>
+      )}
+    </div>
   )
 }
 
