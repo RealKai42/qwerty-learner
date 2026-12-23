@@ -1,0 +1,207 @@
+import { type Page, expect, readWord, test } from './setup'
+import { readFileSync } from 'node:fs'
+
+type Mistake = { word: string; dict: string; wrongCount: number; chapter?: number }
+
+const wordsOf = (file: string): string[] =>
+  JSON.parse(readFileSync(`public/dicts/${file}`, 'utf8')).map(({ name }: { name: string }) => name)
+
+/** Runs on every load after the fixture, which would otherwise put the page back to CET-4. */
+async function setStorage(page: Page, values: Record<string, unknown>) {
+  await page.addInitScript((entries) => {
+    Object.entries(entries).forEach(([key, value]) => localStorage.setItem(key, JSON.stringify(value)))
+  }, values)
+}
+
+/** Opens the error book with these mistakes from earlier practice. */
+async function openErrorBook(page: Page, mistakes: Mistake[]) {
+  // This visit creates the database.
+  await page.goto('/error-book')
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await page.evaluate(
+    (records) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('wordRecords', 'readwrite')
+          const store = transaction.objectStore('wordRecords')
+          records.forEach((record, i) => store.add({ chapter: 0, timing: [100, 100], mistakes: {}, timeStamp: 1700000000 + i, ...record }))
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+          transaction.onerror = () => reject(transaction.error)
+        }
+      }),
+    mistakes,
+  )
+  await page.reload()
+  await expect(page.getByRole('listitem').first()).toBeVisible()
+}
+
+async function readMistakes(page: Page): Promise<string[]> {
+  return page.evaluate(
+    () =>
+      new Promise((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const all = open.result.transaction('wordRecords').objectStore('wordRecords').getAll()
+          all.onsuccess = () => {
+            open.result.close()
+            resolve(all.result.filter((item) => item.wrongCount > 0).map((item) => `${item.word} ${item.dict} ${item.chapter}`))
+          }
+        }
+      }),
+  )
+}
+
+const startButton = (page: Page) => page.getByRole('button', { name: '开始练习' })
+
+async function startTyping(page: Page, firstWord: string) {
+  await expect.poll(() => readWord(page)).toBe(firstWord)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+}
+
+async function typeWord(page: Page, word: string) {
+  await expect.poll(() => readWord(page)).toBe(word)
+  await page.keyboard.type(word, { delay: 40 })
+}
+
+test('practices the mistakes of all dictionaries in the order of the list', async ({ page }) => {
+  await openErrorBook(page, [
+    { word: 'cancel', dict: 'cet4', wrongCount: 1 },
+    { word: 'numerous', dict: 'cet6', wrongCount: 3 },
+    // The same word from another dictionary is practiced once.
+    { word: 'numerous', dict: 'cet4', wrongCount: 2 },
+    // An older version had this dictionary.
+    { word: 'ghost', dict: 'removed-dictionary', wrongCount: 9 },
+  ])
+  await expect(page.getByRole('listitem')).toHaveCount(4)
+  await startButton(page).click()
+
+  await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
+  await startTyping(page, 'numerous')
+  await page.keyboard.type('x')
+  await page.waitForTimeout(400)
+  await typeWord(page, 'numerous')
+  await typeWord(page, 'cancel')
+  await expect(page.getByRole('button', { name: '返回错题本' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '下一章' })).toBeHidden()
+
+  // The new mistake counts for the dictionary of the word.
+  expect((await readMistakes(page)).slice(4)).toEqual(['numerous cet6 -1'])
+
+  await page.keyboard.press('Enter')
+  await page.waitForURL('**/error-book')
+  await expect(page.getByRole('listitem').filter({ hasText: 'CET-6' })).toContainText('错 4 次')
+  await page.getByRole('button', { name: '回到 CET-4 第 1 章' }).click()
+  await expect(page.getByRole('link', { name: 'CET-4' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+})
+
+test('splits many mistakes into chapters, and continues after a refresh', async ({ page }) => {
+  const words = Array.from(new Set(wordsOf('CET4_T.json'))).slice(40, 65)
+  await openErrorBook(
+    page,
+    words.map((word, i) => ({ word, dict: 'cet4', wrongCount: 100 - i })),
+  )
+  await startButton(page).click()
+  await startTyping(page, words[0])
+  await typeWord(page, words[0])
+  await typeWord(page, words[1])
+  await expect.poll(() => readWord(page)).toBe(words[2])
+
+  await setStorage(page, { currentDict: 'error-book' })
+  await page.reload()
+  await startTyping(page, words[2])
+  for (const word of words.slice(2, 20)) await typeWord(page, word)
+  await page.getByRole('button', { name: '下一章' }).click()
+  await expect(page.getByRole('button', { name: '第 2 章' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe(words[20])
+
+  // A new practice starts over.
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await startButton(page).click()
+  await expect(page.getByRole('button', { name: '第 1 章' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe(words[0])
+})
+
+test('keeps the languages apart', async ({ page }) => {
+  const [japanese] = wordsOf('Japanesebasicword.json')
+  await openErrorBook(page, [
+    { word: japanese, dict: 'japanese001', wrongCount: 5 },
+    { word: 'cancel', dict: 'cet4', wrongCount: 1 },
+  ])
+  // The language of the current dictionary comes first.
+  await expect(page.getByRole('button', { name: '英语' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await expect(page.getByRole('listitem')).toContainText('cancel')
+
+  await page.getByRole('button', { name: '日语（罗马音）' }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await startButton(page).click()
+  await startTyping(page, japanese)
+  await typeWord(page, japanese)
+  await expect(page.getByRole('button', { name: '返回错题本' })).toBeVisible()
+})
+
+test('offers no practice without a word to practice', async ({ page }) => {
+  await page.goto('/error-book')
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await expect(startButton(page)).toBeHidden()
+
+  await openErrorBook(page, [{ word: 'ghost', dict: 'removed-dictionary', wrongCount: 1 }])
+  await expect(startButton(page)).toBeDisabled()
+})
+
+test('stays on the page when a dictionary fails to load, and can try again', async ({ page }) => {
+  await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
+  await page.route('**/dicts/CET4_T.json', (route) => route.abort())
+  const dialog = page.waitForEvent('dialog')
+  const click = startButton(page).click()
+  expect((await dialog).message()).toContain('词典加载失败')
+  await (await dialog).accept()
+  await click
+  await expect(page).toHaveURL(/error-book/)
+
+  await page.unroute('**/dicts/CET4_T.json')
+  await startButton(page).click()
+  await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
+})
+
+test('leaving while the words load cancels the practice', async ({ page }) => {
+  await openErrorBook(page, [{ word: 'numerous', dict: 'cet6', wrongCount: 1 }])
+  await page.route('**/dicts/CET6_T.json', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 1000))
+    await route.continue()
+  })
+  const loaded = page.waitForResponse('**/dicts/CET6_T.json')
+  await startButton(page).click()
+  await expect(page.getByRole('button', { name: '准备中...' })).toBeDisabled()
+  await page.keyboard.press('Escape')
+  await loaded
+  await page.waitForTimeout(300)
+  await expect(page.getByRole('link', { name: 'CET-4' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+})
+
+test('goes back to the chapter from before a review, also after the word book', async ({ page }) => {
+  await setStorage(page, {
+    currentChapter: -1,
+    reviewModeInfo: { isReviewMode: true, returnTo: { dictId: 'cet6', chapter: 4 } },
+  })
+  await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
+  await startButton(page).click()
+  await startTyping(page, 'cancel')
+  await page.keyboard.press('Control+b')
+  await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
+
+  await page.getByRole('button', { name: '查看生词本' }).click()
+  await startButton(page).click()
+  await expect(page.getByRole('link', { name: '生词本' })).toBeVisible()
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('button', { name: '回到 CET-6 第 5 章' }).click()
+  await expect(page.getByRole('link', { name: 'CET-6' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '第 5 章' })).toBeVisible()
+})

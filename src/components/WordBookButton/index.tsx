@@ -1,8 +1,8 @@
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { currentDictInfoAtom } from '@/store'
-import { WORD_BOOK_ID } from '@/store/wordBookAtom'
+import type { PracticeWord } from '@/store/wordBookAtom'
+import { isPracticeListId } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
-import type { IWordBookEntry } from '@/utils/db/record'
 import { useIsInWordBook, useToggleWordBook } from '@/utils/db/word-book'
 import { useAtomValue } from 'jotai'
 import { useTranslation } from 'react-i18next'
@@ -12,8 +12,8 @@ import IconBookmarkFilled from '~icons/tabler/bookmark-filled'
 /** The saved state of a word of the current practice, and a function to change it. */
 export function useWordBookToggle(word: Word) {
   const { id, language, languageCategory } = useAtomValue(currentDictInfoAtom)
-  // A word practiced from the word book keeps the dictionary it came from.
-  const dict = id === WORD_BOOK_ID ? (word as Word & Partial<IWordBookEntry>).dict ?? id : id
+  // A word practiced from the word book or the error book keeps the dictionary it came from.
+  const dict = isPracticeListId(id) ? (word as Word & Partial<PracticeWord>).dict ?? id : id
 
   const isSaved = useIsInWordBook(word, language)
   const toggle = useToggleWordBook(word, { id: dict, language, languageCategory })

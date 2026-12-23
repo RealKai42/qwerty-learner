@@ -1,11 +1,14 @@
 import ExportButton from './ExportButton'
 import WordBookRow from './WordBookRow'
-import { useWordBookPractice } from './useWordBookPractice'
+import BackToDictionaryButton from '@/components/BackToDictionaryButton'
+import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import UndoToast from '@/components/UndoToast'
-import { GHOST_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useListPractice } from '@/hooks/useListPractice'
 import Pagination, { ITEM_PER_PAGE } from '@/pages/ErrorBook/Pagination'
 import { hotkeyConfigAtom } from '@/store'
+import { WORD_BOOK_ID } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
 import type { IWordBookEntry } from '@/utils/db/record'
 import { removeFromWordBook, restoreToWordBook, useWordBook } from '@/utils/db/word-book'
@@ -23,7 +26,7 @@ export default function WordBookPage() {
   const allEntries = useWordBook()
   const navigate = useNavigate()
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleWordBook
-  const { start, previous, goBack } = useWordBookPractice()
+  const { start, previous, goBack } = useListPractice()
 
   // Pronunciation and typing rules belong to a language, so each language is a list of its own.
   const languages = useMemo(() => Array.from(new Set(allEntries?.map((entry) => entry.language))), [allEntries])
@@ -67,15 +70,11 @@ export default function WordBookPage() {
       meta={entries.length > 0 ? t('wordBook.count', { count: entries.length }) : undefined}
       actions={
         <>
-          {previous && (
-            <button type="button" className={GHOST_BUTTON} onClick={goBack}>
-              {t('wordBook.backTo', { name: previous.name })}
-            </button>
-          )}
+          {previous && <BackToDictionaryButton name={previous.name} onClick={goBack} />}
           {entries.length > 0 && (
             <>
               <ExportButton entries={entries} />
-              <button type="button" className={PRIMARY_BUTTON} onClick={() => start(entries)}>
+              <button type="button" className={PRIMARY_BUTTON} onClick={() => start(WORD_BOOK_ID, entries)}>
                 {t('wordBook.practice')}
               </button>
             </>
@@ -84,32 +83,14 @@ export default function WordBookPage() {
       }
       onClose={close}
     >
-      {languages.length > 1 && (
-        <div
-          role="group"
-          aria-label={t('wordBook.language')}
-          className="mt-4 flex w-fit gap-0.5 rounded-lg bg-gray-100 p-0.5 dark:bg-gray-800"
-        >
-          {languages.map((item) => (
-            <button
-              key={item}
-              type="button"
-              aria-pressed={item === language}
-              onClick={() => {
-                setSelectedLanguage(item)
-                setPage(1)
-              }}
-              className={`rounded-md px-3 py-1 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
-                item === language
-                  ? 'bg-white font-medium text-gray-900 shadow-sm dark:bg-gray-600 dark:text-white'
-                  : 'text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
-              }`}
-            >
-              {t(`wordBook.languages.${item}`)}
-            </button>
-          ))}
-        </div>
-      )}
+      <LanguageTabs
+        languages={languages}
+        value={language}
+        onChange={(item) => {
+          setSelectedLanguage(item)
+          setPage(1)
+        }}
+      />
 
       {allEntries === null && <EmptyMessage title={t('wordBook.unavailable')} detail={t('wordBook.unavailableDetail')} />}
       {allEntries?.length === 0 && (
