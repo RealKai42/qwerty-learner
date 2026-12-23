@@ -5,7 +5,9 @@ import { DISMISS_START_CARD_DATE_KEY, defaultFontSizeConfig } from '@/constants'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { correctSoundResources, keySoundResources, wrongSoundResources } from '@/resources/soundResource'
 import type {
+  ChapterProgress,
   Dictionary,
+  ErrorHandleType,
   InfoPanelState,
   LoopWordTimesOption,
   PhoneticType,
@@ -29,6 +31,8 @@ export const currentDictInfoAtom = atom<Dictionary>((get) => {
 })
 
 export const currentChapterAtom = atomWithStorage('currentChapter', 0)
+
+export const chapterProgressAtom = atomWithStorage<ChapterProgress | null>('chapterProgress', null)
 
 export const loopWordConfigAtom = atomForConfig<{ times: LoopWordTimesOption }>('loopWordConfig', {
   times: 1,
@@ -76,6 +80,18 @@ export const isShowPrevAndNextWordAtom = atomWithStorage('isShowPrevAndNextWord'
 export const isIgnoreCaseAtom = atomWithStorage('isIgnoreCase', true)
 
 export const isShowAnswerOnHoverAtom = atomWithStorage('isShowAnswerOnHover', true)
+
+// 'clear' starts the word over after a mistake. 'continue' keeps the input for the user to correct.
+export const errorHandleConfigAtom = atomForConfig('errorHandleConfig', {
+  type: 'clear' as ErrorHandleType,
+})
+
+export const wordCompletionPauseConfigAtom = atomForConfig('wordCompletionPauseConfig', {
+  isOpen: false,
+  /** milliseconds */
+  duration: 1000,
+  isOpenPronunciation: true,
+})
 
 export const isTextSelectableAtom = atomWithStorage('isTextSelectable', false)
 

@@ -15,6 +15,11 @@ export default function KeyEventHandler({
 
   const onKeydown = useCallback(
     (e: KeyboardEvent) => {
+      if (e.key === 'Backspace' && !e.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey) {
+        updateInput({ type: 'delete', length: 1 })
+        return
+      }
+
       // Composition and auto-repeat are not committed letters.
       if (e.isComposing || e.keyCode === 229 || e.repeat) return
 

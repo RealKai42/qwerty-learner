@@ -7,6 +7,7 @@ import StartButton from './components/StartButton'
 import Switcher from './components/Switcher'
 import WordList from './components/WordList'
 import WordPanel from './components/WordPanel'
+import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
@@ -33,6 +34,7 @@ const App: React.FC = () => {
   const randomConfig = useAtomValue(randomConfigAtom)
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
+  const getSavedProgress = useChapterProgress(words, state)
 
   const reviewModeInfo = useAtomValue(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
@@ -94,6 +96,15 @@ const App: React.FC = () => {
 
   useEffect(() => {
     if (words !== undefined) {
+      const savedProgress = getSavedProgress()
+      if (savedProgress) {
+        dispatch({
+          type: TypingStateActionType.SETUP_CHAPTER,
+          payload: { words: savedProgress.words, shouldShuffle: false, initialIndex: savedProgress.index },
+        })
+        return
+      }
+
       const initialIndex = isReviewMode && reviewModeInfo.reviewRecord?.index ? reviewModeInfo.reviewRecord.index : 0
 
       dispatch({
