@@ -1,7 +1,7 @@
 import { pronunciationConfigAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { addHowlListener } from '@/utils'
-import { notationToKana, romajiToHiragana } from '@/utils/kana'
+import { kanaReading } from '@/utils/kana'
 import noop from '@/utils/noop'
 import type { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -37,9 +37,7 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
   const source = word.split('/')[0]
   const cleaned = spokenWord(source)
   if (!cleaned) return ''
-  // Romaji loses information: "sukaato" becomes すかあと, which Youdao rejects,
-  // and "kinyoubi" becomes きにょうび. The notation has the real spelling.
-  const spoken = pronunciation === 'romaji' ? notationToKana(notation) || romajiToHiragana(cleaned) : cleaned
+  const spoken = pronunciation === 'romaji' ? kanaReading(cleaned, notation) : cleaned
 
   switch (pronunciation) {
     case 'uk':
@@ -69,7 +67,12 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
   const loop = useMemo(() => (typeof isLoop === 'boolean' ? isLoop : pronunciationConfig.isLoop), [isLoop, pronunciationConfig.isLoop])
   const [isPlaying, setIsPlaying] = useState(false)
 
-  const [play, { stop, sound }] = useSound(generateWordSoundSrc(word, pronunciationConfig.type, notation), {
+  // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
+  const [rejectedSrc, setRejectedSrc] = useState('')
+  const notationSrc = generateWordSoundSrc(word, pronunciationConfig.type, notation)
+  const src = notationSrc === rejectedSrc ? generateWordSoundSrc(word, pronunciationConfig.type) : notationSrc
+
+  const [play, { stop, sound }] = useSound(src, {
     html5: true,
     format: ['mp3'],
     loop,
@@ -91,12 +94,15 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
     unListens.push(addHowlListener(sound, 'end', () => setIsPlaying(false)))
     unListens.push(addHowlListener(sound, 'pause', () => setIsPlaying(false)))
     unListens.push(addHowlListener(sound, 'playerror', () => setIsPlaying(false)))
+    unListens.push(addHowlListener(sound, 'loaderror', () => src === notationSrc && setRejectedSrc(src)))
 
     return () => {
       setIsPlaying(false)
       unListens.forEach((unListen) => unListen())
       ;(sound as Howl).unload()
     }
+    // `sound` is recreated for every src.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sound])
 
   return { play, stop, isPlaying }
