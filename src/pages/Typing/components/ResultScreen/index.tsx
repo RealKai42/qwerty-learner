@@ -70,7 +70,7 @@ const ResultScreen = () => {
         const ws = utils.json_to_sheet(exportData)
         const wb = utils.book_new()
         utils.book_append_sheet(wb, ws, 'Data')
-        writeFileXLSX(wb, `${currentDictInfo.name} ${getChapterName(currentDictInfo, currentChapter).replace('/', '-')}.xlsx`)
+        writeFileXLSX(wb, `${currentDictInfo.name} ${getChapterName(currentDictInfo, currentChapter)}.xlsx`)
       })
       .catch(() => {
         console.log('写入 xlsx 模块导入失败')

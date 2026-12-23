@@ -75,10 +75,10 @@ test('groups the sections by the chapters of the book', async ({ page }) => {
     localStorage.setItem('currentChapter', JSON.stringify(11))
   })
   await page.reload()
-  await expect(page.getByRole('button', { name: '1. 时间与存在 (12/12)' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '1.12 时间与存在' })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe('natural')
 
-  await page.getByRole('button', { name: '1. 时间与存在 (12/12)' }).click()
-  await page.getByRole('option', { name: '2. 植物研究 (1/7)' }).click()
+  await page.getByRole('button', { name: '1.12 时间与存在' }).click()
+  await page.getByRole('option', { name: '2.1 植物研究' }).click()
   await expect.poll(() => readWord(page)).toBe('photosynthesis')
 })

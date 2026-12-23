@@ -39,7 +39,7 @@ export const DictChapterButton = () => {
               {getChapterName(currentDictInfo, currentChapter)}
             </Listbox.Button>
             <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-              <Listbox.Options className={`listbox-options z-10 ${currentDictInfo.sections ? 'w-56' : 'w-32'}`}>
+              <Listbox.Options className={`listbox-options z-10 ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
                 {range(0, chapterCount, 1).map((index) => (
                   <Listbox.Option key={index} value={index}>
                     {({ selected }) => (

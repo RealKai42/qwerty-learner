@@ -119,9 +119,8 @@ export function splitChapters(chapters: DictionaryChapter[]): DictionarySection[
   return chapters.flatMap(({ title, length }, chapterIndex) => {
     const start = chapterStart
     chapterStart += length
-    const count = calcChapterCount(length)
-    return range(0, count, 1).map((index) => ({
-      name: `${chapterIndex + 1}. ${title}${count > 1 ? ` (${index + 1}/${count})` : ''}`,
+    return range(0, calcChapterCount(length), 1).map((index) => ({
+      name: `${chapterIndex + 1}.${index + 1} ${title}`,
       start: start + index * CHAPTER_LENGTH,
       end: start + Math.min((index + 1) * CHAPTER_LENGTH, length),
     }))
