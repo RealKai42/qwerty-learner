@@ -45,12 +45,18 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
   const { isTyping } = state
   useEffect(() => {
     if (!isTyping || isReviewMode) return
-    return () =>
+    const saveTime = () =>
       setProgress((old) =>
         old?.stats && old.dictId === dictId && old.chapter === chapter && timeRef.current > old.stats.time
           ? { ...old, stats: { ...old.stats, time: timeRef.current } }
           : old,
       )
+    // A refresh does not unmount anything.
+    window.addEventListener('pagehide', saveTime)
+    return () => {
+      window.removeEventListener('pagehide', saveTime)
+      saveTime()
+    }
   }, [isTyping, isReviewMode, dictId, chapter, setProgress])
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */

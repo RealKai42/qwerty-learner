@@ -241,7 +241,7 @@
       "change": "{{first}} on average in your first {{weeks}} weeks, {{recent}} in the latest {{weeks}}. ",
       "note": "WPM is words per minute, as on the results screen.",
       "weekly": "Speed by week",
-      "best": "Your best week had {{value}} WPM.",
+      "best": "Your best week had {{value}} WPM. Weeks with fewer than 20 words are left out.",
       "week": "Week of {{date}}"
     },
     "accuracy": {
@@ -271,11 +271,13 @@
       "missRate": "Mistakes",
       "time": "Slow keys",
       "missed": "{{letter}} is your most mistyped key",
-      "missedNote": "About {{total}} in 100 are wrong. Most mistakes: {{finger}}.",
+      "missedNote": "About {{total}} in 100 are wrong. ",
+      "missedFinger": "By standard touch typing, the finger that slips most often: {{finger}}.",
       "slowest": "{{letter}} is your slowest key",
-      "slowestNote": "It usually takes {{time}} after the letter before it. Slowest finger: {{finger}}.",
-      "perfect": "No mistakes yet",
-      "perfectNote": "Letters you mistype will be marked here.",
+      "slowestNote": "It usually takes {{time}} after the letter before it. ",
+      "slowestFinger": "By standard touch typing, the slowest finger: {{finger}}.",
+      "fewMistakes": "Very few mistakes",
+      "fewMistakesNote": "A letter with 3 or more mistakes will be marked here.",
       "tip": "{{total}} times in your words\nAbout {{rate}} wrong, usually {{time}}",
       "rare": "Not typed often enough yet"
     },
@@ -285,7 +287,7 @@
       "count": "{{total}}×"
     },
     "mistakes": {
-      "title": "Words you often mistype",
+      "title": "Words you mistyped",
       "note": "Most mistakes first, without the words you have learned.",
       "tip": "Mistakes: {{total}}",
       "practice": "Practice these {{total}}"

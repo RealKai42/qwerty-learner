@@ -1,5 +1,6 @@
 import { formatDay, formatNumber, toDate } from '../format'
 import type { Stats } from '../stats/collect'
+import { MIN_HABIT_DAYS } from '../stats/summarize'
 import DayDetail from './DayDetail'
 import HoursChart from './HoursChart'
 import PracticeCalendar from './PracticeCalendar'
@@ -64,7 +65,7 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
         <PracticeCalendar days={days} range={range} today={today} selectedDay={selectedDay} onSelect={setSelectedDay} />
         <DayDetail day={selectedDay} today={today} stats={days.get(selectedDay)} />
       </div>
-      <HoursChart stats={stats} />
+      {days.size >= MIN_HABIT_DAYS && <HoursChart stats={stats} />}
     </Section>
   )
 }

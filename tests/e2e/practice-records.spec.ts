@@ -122,6 +122,18 @@ test('the time on a word counts when the user leaves it for another page', async
   expect(await shownSeconds(page)).toBeGreaterThanOrEqual(4)
 })
 
+test('the time on a word counts when the page is refreshed', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'salary'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('remote')
+  await expect.poll(() => shownSeconds(page), { timeout: 10_000 }).toBeGreaterThanOrEqual(4)
+  await page.reload()
+  await expect.poll(() => readWord(page)).toBe('remote')
+  expect(await shownSeconds(page)).toBeGreaterThanOrEqual(4)
+})
+
 test('many short pauses do not lose time', async ({ page }) => {
   await openWords(page, ['cancel', 'remote'])
   await expect.poll(() => readWord(page)).toBe('cancel')

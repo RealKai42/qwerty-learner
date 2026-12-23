@@ -10,8 +10,6 @@ import { useTranslation } from 'react-i18next'
 
 const PAIR_COUNT = 5
 const WORD_COUNT = 5
-/** The charts show about a year. */
-const MAX_WEEKS = 53
 
 export default function SpeedSection({ stats, today }: { stats: Stats; today: number }) {
   const { t } = useTranslation()
@@ -67,10 +65,9 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
     )
   }
 
-  const weeks = trend.weeks.slice(-MAX_WEEKS)
   const [firstSpeed, recentSpeed] = [trend.first, trend.recent].map((week) => Math.round(getSpeed(week)))
   const [firstAccuracy, recentAccuracy] = [trend.first, trend.recent].map(getAccuracy)
-  const { isFaster, isMoreAccurate, length } = trend
+  const { weeks, isFaster, isMoreAccurate, length } = trend
   const maxSpeed = Math.ceil(Math.max(...weeks.map(getSpeed)) / 10) * 10
   const minAccuracy = Math.max(0, Math.min(0.95, Math.floor(Math.min(...weeks.map(getAccuracy)) * 20) / 20))
   const names = getMonthNames(weeks[0].day, weeks[weeks.length - 1].day, 6)
@@ -85,10 +82,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
       note={`${t('analysis.speed.change', { weeks: length, first: firstSpeed, recent: recentSpeed })}${t('analysis.speed.note')}`}
     >
       <Columns>
-        <Figure
-          title={t('analysis.speed.weekly')}
-          note={t('analysis.speed.best', { value: Math.round(Math.max(...trend.weeks.map(getSpeed))) })}
-        >
+        <Figure title={t('analysis.speed.weekly')} note={t('analysis.speed.best', { value: Math.round(Math.max(...weeks.map(getSpeed))) })}>
           <LineChart
             label={t('analysis.speed.weekly')}
             range={[0, maxSpeed]}
