@@ -640,13 +640,25 @@
       "name": "Grade 3 Vol. 1",
       "description": "PEP Grade 3 Vol. 1"
     },
+    "pep-2024-san1": {
+      "name": "Grade 3 Vol. 1 (new)",
+      "description": "PEP Grade 3 Vol. 1, new edition from autumn 2024"
+    },
     "san2": {
       "name": "Grade 3 Vol. 2",
       "description": "PEP Grade 3 Vol. 2"
     },
+    "pep-2024-san2": {
+      "name": "Grade 3 Vol. 2 (new)",
+      "description": "PEP Grade 3 Vol. 2, new edition from spring 2025"
+    },
     "si1": {
       "name": "Grade 4 Vol. 1",
       "description": "PEP Grade 4 Vol. 1"
+    },
+    "pep-2024-si1": {
+      "name": "Grade 4 Vol. 1 (new)",
+      "description": "PEP Grade 4 Vol. 1, new edition from autumn 2025"
     },
     "si2": {
       "name": "Grade 4 Vol. 2",
@@ -723,6 +735,10 @@
     "qi2": {
       "name": "Grade 7 Vol. 2",
       "description": "PEP Grade 7 Vol. 2"
+    },
+    "pep-2024-qi2": {
+      "name": "Grade 7 Vol. 2 (new)",
+      "description": "PEP Grade 7 Vol. 2, new edition from spring 2025"
     },
     "ba1": {
       "name": "Grade 8 Vol. 1",
