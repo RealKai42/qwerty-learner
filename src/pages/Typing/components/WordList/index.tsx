@@ -2,6 +2,7 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import WordCard from './WordCard'
 import Drawer from '@/components/Drawer'
 import Tooltip from '@/components/Tooltip'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { getChapterName } from '@/utils'
 import { Dialog } from '@headlessui/react'
@@ -44,20 +45,26 @@ export default function WordList() {
         <button
           type="button"
           onClick={openModal}
-          className="fixed left-0 top-[50%] z-20 rounded-lg rounded-l-none bg-indigo-50 px-2 py-3 text-lg hover:bg-indigo-200 focus:outline-none dark:bg-indigo-900 dark:hover:bg-indigo-800"
+          aria-label="单词列表"
+          className="fixed left-0 top-[50%] z-20 rounded-r-lg border border-l-0 border-gray-200 bg-white px-1.5 py-3 text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
         >
-          <ListIcon className="h-6 w-6 text-lg text-indigo-500 dark:text-white" />
+          <ListIcon className="h-5 w-5" />
         </button>
       </Tooltip>
 
-      <Drawer open={isOpen} onClose={closeModal} classNames="bg-stone-50 dark:bg-gray-900">
-        <Dialog.Title as="h3" className="flex items-center justify-between p-4 text-lg font-medium leading-6 dark:text-gray-50">
+      <Drawer open={isOpen} onClose={closeModal} classNames="bg-white dark:bg-gray-800">
+        <Dialog.Title
+          as="h3"
+          className="flex items-center justify-between py-3 pl-5 pr-3 text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-100"
+        >
           {currentDictTitleValue}
-          <IconX onClick={closeModal} className="cursor-pointer" />
+          <button type="button" onClick={closeModal} aria-label="关闭单词列表" title="关闭（Esc）" className={ICON_BUTTON}>
+            <IconX className="h-5 w-5" />
+          </button>
         </Dialog.Title>
         <ScrollArea.Root className="flex-1 select-none overflow-y-auto ">
           <ScrollArea.Viewport className="h-full w-full px-3">
-            <div className="flex h-full w-full flex-col gap-1">
+            <div className="flex h-full w-full flex-col ">
               {state.chapterData.words?.map((word, index) => {
                 return <WordCard word={word} key={`${word.name}_${index}`} isActive={state.chapterData.index === index} />
               })}

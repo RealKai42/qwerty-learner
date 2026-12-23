@@ -6,6 +6,19 @@ module.exports = {
     extend: {
       colors: {
         primary: '#6366f1',
+        // Without the blue tint of the default gray, surfaces stay neutral in both themes.
+        gray: {
+          50: '#fafafa',
+          100: '#f3f3f5',
+          200: '#e6e6ea',
+          300: '#d0d0d6',
+          400: '#9b9ba4',
+          500: '#6b6b75',
+          600: '#4b4b54',
+          700: '#3a3a3f',
+          800: '#242427',
+          900: '#191919',
+        },
       },
       keyframes: {
         'accordion-down': {

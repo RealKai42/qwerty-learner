@@ -150,7 +150,7 @@ test.describe('progress in the chapter', () => {
     await expect.poll(() => readWord(page)).toBe('explosive')
     await skipToResults(page, 19)
     await expect(page.getByText('只错了 1 个单词')).toBeVisible()
-    await expect(page.getByText('86%')).toBeVisible()
+    await expect(page.getByText('86%').first()).toBeVisible()
   })
 })
 

@@ -14,13 +14,9 @@ function Phonetic({ word }: PhoneticProps) {
   const ukphone = word.ukphone?.trim()
 
   return (
-    <div
-      className={`space-x-5 text-center text-sm font-normal text-gray-600 transition-colors duration-300 dark:text-gray-400 ${
-        isTextSelectable && 'select-text'
-      }`}
-    >
-      {phoneticConfig.type === 'us' && usphone && <span>{`AmE: [${usphone}]`}</span>}
-      {phoneticConfig.type === 'uk' && ukphone && <span>{`BrE: [${ukphone}]`}</span>}
+    <div className={`text-center text-[15px] font-normal text-gray-500 dark:text-gray-400 ${isTextSelectable && 'select-text'}`}>
+      {phoneticConfig.type === 'us' && usphone && <span>{`美 [${usphone}]`}</span>}
+      {phoneticConfig.type === 'uk' && ukphone && <span>{`英 [${ukphone}]`}</span>}
     </div>
   )
 }

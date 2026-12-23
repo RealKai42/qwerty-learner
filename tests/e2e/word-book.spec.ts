@@ -137,7 +137,7 @@ test('keeps the words when an older backup is imported', async ({ page }) => {
   })
 
   await page.getByRole('button', { name: '打开设置对话框' }).click()
-  await page.getByRole('tab', { name: '数据设置' }).click()
+  await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
   await page.getByRole('button', { name: '导入数据' }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: Buffer.from(backup) })
@@ -163,7 +163,7 @@ test('keeps the words when an older backup is imported', async ({ page }) => {
 test('restores the words from a backup', async ({ page }) => {
   await saveTwoWords(page)
   await page.getByRole('button', { name: '打开设置对话框' }).click()
-  await page.getByRole('tab', { name: '数据设置' }).click()
+  await page.getByRole('tab', { name: '数据' }).click()
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: '导出数据' }).click()
   const backup = await (await download).path()
@@ -175,7 +175,7 @@ test('restores the words from a backup', async ({ page }) => {
 
   await page.goto('/')
   await page.getByRole('button', { name: '打开设置对话框' }).click()
-  await page.getByRole('tab', { name: '数据设置' }).click()
+  await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
   await page.getByRole('button', { name: '导入数据' }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: readFileSync(backup) })

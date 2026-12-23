@@ -41,24 +41,22 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
         <Tooltip content={withHotkey(type === 'prev' ? '上一个单词' : '下一个单词', hotkey)}>
           <div
             onClick={onClickWord}
-            className="flex max-w-xs cursor-pointer select-none items-center text-gray-700 opacity-60 duration-200 ease-in-out hover:opacity-100 dark:text-gray-400"
+            className="flex max-w-xs cursor-pointer select-none items-center text-gray-500 transition-colors hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100"
           >
-            {type === 'prev' && <IconPrev className="mr-4 shrink-0 grow-0 text-2xl" />}
+            {type === 'prev' && <IconPrev className="mr-3 shrink-0 grow-0 text-xl" />}
 
             <div className={`grow-1 flex w-full flex-col ${type === 'next' ? 'items-end text-right' : ''}`}>
               <p
                 title={headWord}
-                className={`line-clamp-1 break-all font-mono text-2xl font-normal text-gray-700 dark:text-gray-400 ${
+                className={`line-clamp-1 break-all font-mono text-xl font-normal ${
                   !wordDictationConfig.isOpen ? 'tracking-normal' : 'tracking-wider'
                 }`}
               >
                 {headWord}
               </p>
-              {state.isTransVisible && (
-                <p className="line-clamp-1 max-w-full text-sm font-normal text-gray-600 dark:text-gray-500">{word.trans.join('；')}</p>
-              )}
+              {state.isTransVisible && <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>}
             </div>
-            {type === 'next' && <IconNext className="ml-4 shrink-0 grow-0 text-2xl" />}
+            {type === 'next' && <IconNext className="ml-3 shrink-0 grow-0 text-xl" />}
           </div>
         </Tooltip>
       ) : (

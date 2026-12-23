@@ -1,5 +1,6 @@
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
+import Phonetic from '../Phonetic'
 import Letter from './Letter'
 import Notation from './Notation'
 import SaveWord from './SaveWord'
@@ -10,6 +11,7 @@ import type { WordState } from './type'
 import Tooltip from '@/components/Tooltip'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { EXPLICIT_SPACE } from '@/constants'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySounds from '@/hooks/useKeySounds'
@@ -24,6 +26,7 @@ import {
   isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
+  phoneticConfigAtom,
   pronunciationConfigAtom,
   pronunciationIsOpenAtom,
   wordCompletionPauseConfigAtom,
@@ -72,6 +75,7 @@ function getHeadword(word: Word, isKunreiShiki: boolean): string {
 export default function WordComponent({ word, onFinish }: { word: Word; onFinish: () => void }) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
+  const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
@@ -546,24 +550,23 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
               </span>
             ))}
           </div>
+        </div>
+        <div className="flex min-h-[2rem] items-center justify-center gap-1.5">
+          {phoneticConfig.isOpen && <Phonetic word={word} />}
           {pronunciationIsOpen && (
-            <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">
-              <Tooltip content={withHotkey('播放发音', hotkeyConfig.pronounce)}>
-                <WordPronunciationIcon
-                  word={word}
-                  lang={currentLanguage}
-                  autoPlay={state.isTyping}
-                  ref={wordPronunciationIconRef}
-                  className="h-full w-full"
-                />
-              </Tooltip>
-            </div>
+            <Tooltip content={withHotkey('播放发音', hotkeyConfig.pronounce)}>
+              <WordPronunciationIcon
+                word={word}
+                lang={currentLanguage}
+                autoPlay={state.isTyping}
+                ref={wordPronunciationIconRef}
+                label="播放发音"
+                className={ICON_BUTTON}
+                iconClassName="h-[18px] w-[18px]"
+              />
+            </Tooltip>
           )}
-          <SaveWord
-            word={word}
-            isTyping={state.isTyping}
-            className={`absolute ${pronunciationIsOpen ? '-right-[5.5rem]' : '-right-12'} top-1/2 h-9 w-9 -translate-y-1/2 transform`}
-          />
+          <SaveWord word={word} isTyping={state.isTyping} />
         </div>
       </div>
       {isWaitingForCorrection && (

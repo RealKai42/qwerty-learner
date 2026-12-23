@@ -15,8 +15,8 @@ export function getPronunciationText(word: Word, lang: string): string {
 
 export const WordPronunciationIcon = React.forwardRef<
   WordPronunciationIconRef,
-  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean }
->(({ word, lang, className, iconClassName, autoPlay = false }, ref) => {
+  { word: Word; lang: string; className?: string; iconClassName?: string; autoPlay?: boolean; label?: string }
+>(({ word, lang, className, iconClassName, autoPlay = false, label }, ref) => {
   const { play, stop, isPlaying } = usePronunciationSound(getPronunciationText(word, lang), undefined, word.notation)
 
   const playSound = useCallback(() => {
@@ -48,8 +48,9 @@ export const WordPronunciationIcon = React.forwardRef<
     <SoundIcon
       animated={isPlaying}
       onClick={playSound}
-      className={`cursor-pointer text-gray-600 ${className}`}
+      className={`cursor-pointer text-gray-500 ${className}`}
       iconClassName={iconClassName}
+      label={label}
     />
   )
 })

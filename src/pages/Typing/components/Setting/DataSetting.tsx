@@ -1,5 +1,6 @@
 import SettingScroll from './SettingScroll'
-import styles from './index.module.css'
+import { SettingGroup, SettingRow } from '@/components/ui/setting-row'
+import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import type { ExportProgress, ImportProgress } from '@/utils/db/data-export'
 import { exportDatabase, importDatabase } from '@/utils/db/data-export'
 import * as Progress from '@radix-ui/react-progress'
@@ -55,67 +56,41 @@ export default function DataSetting() {
 
   return (
     <SettingScroll>
-      <div className={styles.tabContent}>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>数据导出</span>
-          <span className={styles.sectionDescription}>
-            目前，用户的练习数据<strong>仅保存在本地</strong>。如果您需要在不同的设备、浏览器或者其他非官方部署上使用 Qwerty Learner，
-            您需要手动进行数据同步和保存。为了保留您的练习进度，以及使用近期即将上线的数据分析和智能训练功能， 我们建议您及时备份您的数据。
-          </span>
-          <span className="pl-4 text-left text-sm font-bold leading-tight text-red-500">为了您的数据安全，请不要修改导出的数据文件。</span>
-          <div className="flex h-3 w-full items-center justify-start px-5">
-            <Progress.Root
-              className="translate-z-0 relative h-2 w-11/12 transform  overflow-hidden rounded-full bg-gray-200"
-              value={exportProgress}
-            >
-              <Progress.Indicator
-                className="cubic-bezier(0.65, 0, 0.35, 1) h-full w-full bg-indigo-400 transition-transform duration-500 ease-out"
-                style={{ transform: `translateX(-${100 - exportProgress}%)` }}
-              />
-            </Progress.Root>
-            <span className="ml-4 w-10 text-xs font-normal text-gray-600">{`${exportProgress}%`}</span>
-          </div>
-
-          <button
-            className="my-btn-primary ml-4 disabled:bg-gray-300"
-            type="button"
-            onClick={onClickExport}
-            disabled={isExporting}
-            title="导出数据"
-          >
+      <SettingGroup title="备份">
+        <SettingRow
+          label="导出数据"
+          description="练习记录只保存在这台设备的浏览器里，建议定期备份。换设备或浏览器时，可以导入备份。请不要修改导出的文件。"
+        >
+          <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={onClickExport} disabled={isExporting}>
             导出数据
           </button>
-        </div>
-        <div className={styles.section}>
-          <span className={styles.sectionLabel}>数据导入</span>
-          <span className={styles.sectionDescription}>
-            请注意，导入数据将<strong className="text-sm font-bold text-red-500"> 完全覆盖 </strong>当前数据。请谨慎操作。
-          </span>
-
-          <div className="flex h-3 w-full items-center justify-start px-5">
-            <Progress.Root
-              className="translate-z-0 relative h-2 w-11/12 transform  overflow-hidden rounded-full bg-gray-200"
-              value={importProgress}
-            >
-              <Progress.Indicator
-                className="cubic-bezier(0.65, 0, 0.35, 1) h-full w-full bg-indigo-400 transition-transform duration-500 ease-out"
-                style={{ transform: `translateX(-${100 - importProgress}%)` }}
-              />
-            </Progress.Root>
-            <span className="ml-4 w-10 text-xs font-normal text-gray-600">{`${importProgress}%`}</span>
-          </div>
-
-          <button
-            className="my-btn-primary ml-4 disabled:bg-gray-300"
-            type="button"
-            onClick={onClickImport}
-            disabled={isImporting}
-            title="导入数据"
-          >
+        </SettingRow>
+        {exportProgress > 0 && <ProgressRow label="导出进度" progress={exportProgress} />}
+        <SettingRow
+          label="导入数据"
+          description={
+            <>
+              导入会<strong className="font-semibold text-red-600 dark:text-red-400">完全覆盖</strong>当前的练习记录，无法撤销。
+            </>
+          }
+        >
+          <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={onClickImport} disabled={isImporting}>
             导入数据
           </button>
-        </div>
-      </div>
+        </SettingRow>
+        {(isImporting || importProgress > 0) && <ProgressRow label="导入进度" progress={importProgress} />}
+      </SettingGroup>
     </SettingScroll>
+  )
+}
+
+function ProgressRow({ label, progress }: { label: string; progress: number }) {
+  return (
+    <div className="flex items-center gap-4 py-3">
+      <Progress.Root aria-label={label} value={progress} className="h-1 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+        <Progress.Indicator className="h-full rounded-full bg-indigo-500 transition-all duration-500" style={{ width: `${progress}%` }} />
+      </Progress.Root>
+      <span className="w-10 text-right text-[13px] tabular-nums text-gray-500 dark:text-gray-400">{progress}%</span>
+    </div>
   )
 }

@@ -1,6 +1,5 @@
 import Layout from '../../components/Layout'
 import { DictChapterButton } from './components/DictChapterButton'
-import PronunciationSwitcher from './components/PronunciationSwitcher'
 import ResultScreen from './components/ResultScreen'
 import Speed from './components/Speed'
 import StartButton from './components/StartButton'
@@ -13,7 +12,7 @@ import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
 import { DonateCard } from '@/components/DonateCard'
 import Header from '@/components/Header'
-import Tooltip from '@/components/Tooltip'
+import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
 import { IsDesktop, isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
@@ -21,7 +20,7 @@ import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useCallback, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useImmerReducer } from 'use-immer'
 
 const App: React.FC = () => {
@@ -60,10 +59,6 @@ const App: React.FC = () => {
       return
     }
   }, [currentDictId, currentDictInfoId, setCurrentChapter, setCurrentDictId])
-
-  const skipWord = useCallback(() => {
-    dispatch({ type: TypingStateActionType.SKIP_WORD })
-  }, [dispatch])
 
   useEffect(() => {
     const onBlur = () => {
@@ -147,28 +142,19 @@ const App: React.FC = () => {
       <Layout>
         <Header>
           <DictChapterButton />
-          <PronunciationSwitcher />
-          <Switcher />
-          <StartButton isLoading={isLoading} />
-          <Tooltip content="跳过该词">
-            <button
-              className={`${
-                state.isShowSkip ? 'bg-orange-400' : 'invisible w-0 bg-gray-300 px-0 opacity-0'
-              } my-btn-primary transition-all duration-300 `}
-              onClick={skipWord}
-            >
-              跳过
-            </button>
-          </Tooltip>
+          <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">
+            <Switcher />
+            <StartButton isLoading={isLoading} />
+          </div>
         </Header>
-        <div className="container mx-auto flex h-full flex-1 flex-col items-center justify-center pb-5">
-          <div className="container relative mx-auto flex h-full flex-col items-center">
-            <div className="container flex flex-grow items-center justify-center">
+        <div className="flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
+          <div className="relative flex h-full w-full flex-col items-center">
+            <div className="flex w-full flex-grow items-center justify-center">
               {isLoading && error ? (
                 <div role="alert" className="flex flex-col items-center gap-2 text-center">
                   <p className="text-lg font-medium text-gray-700 dark:text-gray-200">词典加载失败</p>
                   <p className="text-sm text-gray-500 dark:text-gray-400">请检查网络，然后重试。</p>
-                  <button type="button" className="my-btn-primary mt-2 bg-indigo-500 text-base" onClick={retry}>
+                  <button type="button" className={`mt-2 ${PRIMARY_BUTTON}`} onClick={retry}>
                     重试
                   </button>
                 </div>
