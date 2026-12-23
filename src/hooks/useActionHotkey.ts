@@ -1,0 +1,37 @@
+import { hotkeyConfigAtom } from '@/store'
+import type { HotkeyAction } from '@/utils/hotkeys'
+import { useAtomValue } from 'jotai'
+import { useEffect, useRef } from 'react'
+import { useHotkeys } from 'react-hotkeys-hook'
+
+/** Run the callback when the user presses the hotkey of the action. */
+export function useActionHotkey(action: HotkeyAction, callback: () => void) {
+  const hotkey = useAtomValue(hotkeyConfigAtom)[action]
+  useHotkeys(hotkey, callback, { enabled: hotkey !== '', enableOnFormTags: true, preventDefault: true }, [callback])
+}
+
+/** Report true while the hotkey is held, and false once any of its keys is released. */
+export function useHoldHotkey(action: HotkeyAction, onChange: (isHeld: boolean) => void) {
+  const isHeldRef = useRef(false)
+  const onChangeRef = useRef(onChange)
+  onChangeRef.current = onChange
+
+  useActionHotkey(action, () => {
+    isHeldRef.current = true
+    onChangeRef.current(true)
+  })
+
+  useEffect(() => {
+    const release = () => {
+      if (!isHeldRef.current) return
+      isHeldRef.current = false
+      onChangeRef.current(false)
+    }
+    window.addEventListener('keyup', release)
+    window.addEventListener('blur', release)
+    return () => {
+      window.removeEventListener('keyup', release)
+      window.removeEventListener('blur', release)
+    }
+  }, [])
+}

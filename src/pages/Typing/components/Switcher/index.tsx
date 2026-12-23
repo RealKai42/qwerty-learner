@@ -7,11 +7,11 @@ import Setting from '../Setting'
 import SoundSwitcher from '../SoundSwitcher'
 import WordDictationSwitcher from '../WordDictationSwitcher'
 import Tooltip from '@/components/Tooltip'
-import { isOpenDarkModeAtom } from '@/store'
-import { CTRL } from '@/utils'
-import { useAtom } from 'jotai'
+import { useActionHotkey } from '@/hooks/useActionHotkey'
+import { hotkeyConfigAtom, isOpenDarkModeAtom } from '@/store'
+import { withHotkey } from '@/utils/hotkeys'
+import { useAtom, useAtomValue } from 'jotai'
 import { useContext } from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
 import IconMoon from '~icons/heroicons/moon-solid'
 import IconSun from '~icons/heroicons/sun-solid'
 import IconLanguage from '~icons/tabler/language'
@@ -19,6 +19,7 @@ import IconLanguageOff from '~icons/tabler/language-off'
 
 export default function Switcher() {
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)
+  const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
   const { state, dispatch } = useContext(TypingContext) ?? {}
 
   const changeDarkModeState = () => {
@@ -31,14 +32,7 @@ export default function Switcher() {
     }
   }
 
-  useHotkeys(
-    'ctrl+shift+v',
-    () => {
-      changeTransVisibleState()
-    },
-    { enableOnFormTags: true, preventDefault: true },
-    [],
-  )
+  useActionHotkey('toggleTranslation', changeTransVisibleState)
 
   return (
     <div className="flex items-center justify-center gap-2">
@@ -50,10 +44,10 @@ export default function Switcher() {
         <LoopWordSwitcher />
       </Tooltip>
 
-      <Tooltip className="h-7 w-7" content={`开关默写模式（${CTRL} + V）`}>
+      <Tooltip className="h-7 w-7" content={withHotkey('开关默写模式', hotkeyConfig.toggleDictation)}>
         <WordDictationSwitcher />
       </Tooltip>
-      <Tooltip className="h-7 w-7" content={`开关释义显示（${CTRL} + Shift + V）`}>
+      <Tooltip className="h-7 w-7" content={withHotkey('开关释义显示', hotkeyConfig.toggleTranslation)}>
         <button
           className={`p-[2px] ${state?.isTransVisible ? 'text-indigo-500' : 'text-gray-500'} text-lg focus:outline-none`}
           type="button"
@@ -61,7 +55,7 @@ export default function Switcher() {
             changeTransVisibleState()
             e.currentTarget.blur()
           }}
-          aria-label={`开关释义显示（${CTRL} + Shift + V）`}
+          aria-label={withHotkey('开关释义显示', hotkeyConfig.toggleTranslation)}
         >
           {state?.isTransVisible ? <IconLanguage /> : <IconLanguageOff />}
         </button>

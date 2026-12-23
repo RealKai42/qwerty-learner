@@ -10,6 +10,7 @@ import Tooltip from '@/components/Tooltip'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { EXPLICIT_SPACE } from '@/constants'
+import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySounds from '@/hooks/useKeySounds'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
@@ -17,6 +18,7 @@ import {
   currentChapterAtom,
   currentDictInfoAtom,
   errorHandleConfigAtom,
+  hotkeyConfigAtom,
   isIgnoreCaseAtom,
   isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
@@ -26,12 +28,12 @@ import {
   wordDictationConfigAtom,
 } from '@/store'
 import type { Word } from '@/typings'
-import { CTRL, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
+import { getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
 import { useSaveWordRecord } from '@/utils/db'
+import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useRef, useState } from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
 import { useImmer } from 'use-immer'
 
 const vowelLetters = ['A', 'E', 'I', 'O', 'U']
@@ -57,6 +59,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const canCorrectInput = useAtomValue(errorHandleConfigAtom).type === 'continue'
   const completionPauseConfig = useAtomValue(wordCompletionPauseConfigAtom)
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
+  const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
   const saveWordRecord = useSaveWordRecord()
   // const wordLogUploader = useMixPanelWordLogUploader(state)
   const [playKeySound, playBeepSound, playHintSound] = useKeySounds()
@@ -239,33 +242,10 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     setIsHoveringWord(checked)
   }, [])
 
-  useHotkeys(
-    'tab',
-    () => {
-      handleHoverWord(true)
-    },
-    { enableOnFormTags: true, preventDefault: true },
-    [],
-  )
-
-  useHotkeys(
-    'tab',
-    () => {
-      handleHoverWord(false)
-    },
-    { enableOnFormTags: true, keyup: true, preventDefault: true },
-    [],
-  )
-  useHotkeys(
-    'ctrl+j',
-    () => {
-      if (state.isTyping) {
-        wordPronunciationIconRef.current?.play()
-      }
-    },
-    [state.isTyping],
-    { enableOnFormTags: true, preventDefault: true },
-  )
+  useHoldHotkey('peek', handleHoverWord)
+  useActionHotkey('pronounce', () => {
+    if (state.isTyping) wordPronunciationIconRef.current?.play()
+  })
 
   const getLetterVisible = useCallback(
     (index: number) => {
@@ -459,7 +439,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           className={`tooltip-info relative w-fit bg-transparent p-0 leading-normal shadow-none dark:bg-transparent ${
             wordDictationConfig.isOpen ? 'tooltip' : ''
           }`}
-          data-tip="按 Tab 快捷键显示完整单词"
+          data-tip={hotkeyConfig.peek ? `按住 ${formatHotkey(hotkeyConfig.peek)} 显示完整单词` : '鼠标移到单词上显示完整单词'}
         >
           <div
             onMouseEnter={() => handleHoverWord(true)}
@@ -472,7 +452,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           </div>
           {pronunciationIsOpen && (
             <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">
-              <Tooltip content={`快捷键${CTRL} + J`}>
+              <Tooltip content={withHotkey('播放发音', hotkeyConfig.pronounce)}>
                 <WordPronunciationIcon
                   word={word}
                   lang={currentLanguage}
