@@ -1,6 +1,7 @@
+import { createSameValueStorage } from './sameValueStorage'
 import type { ChapterProgress, Dictionary, LanguageCategoryType, LanguageType, Word } from '@/typings'
 import { calcChapterCount } from '@/utils'
-import { atomWithStorage, createJSONStorage } from 'jotai/utils'
+import { atomWithStorage } from 'jotai/utils'
 
 /** The value of `currentDictIdAtom` while the word book is practiced. */
 export const WORD_BOOK_ID = 'word-book'
@@ -34,11 +35,11 @@ type WordBookPractice = {
 
 const STORAGE_KEY = 'wordBookPractice'
 const EMPTY_PRACTICE: WordBookPractice = { words: [] }
-const storage = createJSONStorage<WordBookPractice>(() => localStorage)
+const storage = createSameValueStorage<WordBookPractice>()
 
 // Read at once instead of on mount. An empty first render would look like a
 // dictionary without chapters and reset the current chapter.
-export const wordBookPracticeAtom = atomWithStorage(STORAGE_KEY, storage.getItem(STORAGE_KEY, EMPTY_PRACTICE) as WordBookPractice, storage)
+export const wordBookPracticeAtom = atomWithStorage(STORAGE_KEY, storage.getItem(STORAGE_KEY, EMPTY_PRACTICE), storage)
 
 const LIST_INFO = {
   [WORD_BOOK_ID]: { name: '生词本', description: '收藏的单词', category: '生词本' },
