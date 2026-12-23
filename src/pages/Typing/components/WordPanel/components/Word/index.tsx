@@ -18,6 +18,7 @@ import {
   currentChapterAtom,
   currentDictInfoAtom,
   isIgnoreCaseAtom,
+  isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
   pronunciationIsOpenAtom,
@@ -26,12 +27,23 @@ import {
 import type { Word } from '@/typings'
 import { CTRL, getUtcStringForMixpanel, isImeText, straightenQuotes } from '@/utils'
 import { useSaveWordRecord } from '@/utils/db'
+import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useImmer } from 'use-immer'
 
 const vowelLetters = ['A', 'E', 'I', 'O', 'U']
+
+function getHeadword(word: Word, isKunreiShiki: boolean): string {
+  try {
+    const headword = word.name.replace(/ /g, EXPLICIT_SPACE).replace(/…/g, '..')
+    return isKunreiShiki ? hepburnToKunreiShiki(headword) : headword
+  } catch (e) {
+    console.error('word.name is not a string', word)
+    return ''
+  }
+}
 
 export default function WordComponent({ word, onFinish }: { word: Word; onFinish: () => void }) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
@@ -49,6 +61,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const [isHoveringWord, setIsHoveringWord] = useState(false)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
+  const isKunreiShikiEnabled = useAtomValue(isKunreiShikiEnabledAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
 
   const [showTipAlert, setShowTipAlert] = useState(false)
@@ -125,22 +138,14 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
 
   useEffect(() => {
     // run only when word changes
-    let headword = ''
-    try {
-      headword = word.name.replace(new RegExp(' ', 'g'), EXPLICIT_SPACE)
-      headword = headword.replace(new RegExp('…', 'g'), '..')
-    } catch (e) {
-      console.error('word.name is not a string', word)
-      headword = ''
-    }
-
+    const headword = getHeadword(word, currentLanguage === 'romaji' && isKunreiShikiEnabled)
     const newWordState = structuredClone(initialWordState)
     newWordState.displayWord = headword
     newWordState.letterStates = new Array(headword.length).fill('normal')
     newWordState.startTime = getUtcStringForMixpanel()
     newWordState.randomLetterVisible = headword.split('').map(() => Math.random() > 0.4)
     setWordState(newWordState)
-  }, [word, setWordState])
+  }, [word, setWordState, currentLanguage, isKunreiShikiEnabled])
 
   const updateInput = useCallback(
     (updateAction: WordUpdateAction) => {
@@ -280,14 +285,27 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
       isEqual = isIgnoreCase ? inputChar.toLowerCase() === correctChar.toLowerCase() : inputChar === correctChar
     }
 
+    // Match against the word itself. The displayed word follows the spelling typed so far.
+    const matchedSpelling =
+      currentLanguage === 'romaji' ? matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), wordState.inputWord, isIgnoreCase) : null
+    if (currentLanguage === 'romaji') isEqual = matchedSpelling !== null
+    const displayWord = matchedSpelling ?? wordState.displayWord
+
     if (isEqual) {
       // 输入正确时
       setWordState((state) => {
+        if (matchedSpelling !== null) {
+          state.displayWord = matchedSpelling
+          state.letterStates = matchedSpelling.split('').map((_, index) => (index < inputLength ? 'correct' : 'normal'))
+          while (state.randomLetterVisible.length < matchedSpelling.length) {
+            state.randomLetterVisible.push(Math.random() > 0.4)
+          }
+        }
         state.letterTimeArray.push(Date.now())
         state.correctCount += 1
       })
 
-      if (inputLength >= wordState.displayWord.length) {
+      if (inputLength >= displayWord.length) {
         // 完成输入时
         setWordState((state) => {
           state.letterStates[inputLength - 1] = 'correct'

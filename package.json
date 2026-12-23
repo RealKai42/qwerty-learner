@@ -63,6 +63,7 @@
     "build": "cross-env CI=false vite build --base=./",
     "test": "echo \"No tests\"",
     "check:dicts": "node scripts/check-dicts.js",
+    "test:romaji": "node tests/romaji-input.cjs",
     "test:e2e": "playwright test",
     "lint": "eslint .",
     "lint:src": "eslint src --max-warnings 0",
