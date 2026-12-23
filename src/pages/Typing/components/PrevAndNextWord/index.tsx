@@ -1,7 +1,7 @@
 import { TypingContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
-import { currentDictInfoAtom, wordDictationConfigAtom } from '@/store'
-import { CTRL } from '@/utils'
+import { currentDictInfoAtom, hotkeyConfigAtom, wordDictationConfigAtom } from '@/store'
+import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -16,7 +16,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
   const newIndex = useMemo(() => state.chapterData.index + (type === 'prev' ? -1 : 1), [state.chapterData.index, type])
   const word = state.chapterData.words[newIndex]
-  const shortCutKey = useMemo(() => (type === 'prev' ? `${CTRL} + Shift + ArrowLeft` : `${CTRL} + Shift + ArrowRight`), [type])
+  const hotkey = useAtomValue(hotkeyConfigAtom)[type === 'prev' ? 'prevWord' : 'nextWord']
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
 
   const onClickWord = useCallback(() => {
@@ -40,7 +40,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
   return (
     <>
       {word ? (
-        <Tooltip content={t('header.shortcut', { key: shortCutKey })}>
+        <Tooltip content={withHotkey(t(type === 'prev' ? 'hotkeys.actions.prevWord' : 'hotkeys.actions.nextWord'), hotkey)}>
           <div
             onClick={onClickWord}
             className="flex max-w-xs cursor-pointer select-none items-center text-gray-700 opacity-60 duration-200 ease-in-out hover:opacity-100 dark:text-gray-400"

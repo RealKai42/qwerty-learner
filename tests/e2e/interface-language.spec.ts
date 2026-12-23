@@ -52,6 +52,19 @@ test('switches to English without losing the current practice', async ({ page })
   await expect(typed).toHaveText('4')
 })
 
+test('shows and changes the shortcuts in English', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en'))
+  await page.goto('/')
+  await page.getByTitle('Open settings').click()
+  await page.getByRole('tab', { name: 'Shortcuts' }).click()
+  const recorder = page.getByRole('button', { name: 'Change shortcut: Dictation mode' })
+  await recorder.click()
+  await page.keyboard.press('Control+j')
+  await expect(page.getByRole('alert')).toContainText('is already used for “Play pronunciation”')
+  await page.keyboard.press('Alt+d')
+  await expect(recorder).toHaveText('Alt + D')
+})
+
 test('switches the language from the settings', async ({ page }) => {
   await page.goto('/')
   await page.getByTitle('打开设置对话框').click()

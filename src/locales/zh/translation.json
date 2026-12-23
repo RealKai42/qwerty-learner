@@ -195,12 +195,9 @@
     "fingerPositionTitle": "推荐打字指法图示",
     "loopTimes": "选择单词的循环次数",
     "loopInfinite": "无限",
-    "shortcut": "快捷键: {{key}}",
     "toggleSound": "音效设置",
     "keySound": "开关按键音",
     "effectSound": "开关效果音",
-    "dictation": "开关默写模式（{{key}}）",
-    "translation": "开关释义显示（{{key}}）",
     "loop": "设置单个单词循环",
     "errorBook": "错题本",
     "darkMode": "开关深色模式",
@@ -271,7 +268,8 @@
       "pauseDescription": "开启后，输入正确会停顿一会儿再进入下一个单词，按空格可以直接继续",
       "pauseDuration": "停顿时长",
       "pauseRead": "停顿时再读一遍单词",
-      "seconds": "{{seconds}} 秒"
+      "seconds": "{{seconds}} 秒",
+      "pauseReadDisabled": "单词发音已关闭，打开发音后生效"
     },
     "data": {
       "export": "数据导出",
@@ -303,7 +301,8 @@
       "sound": "音效设置",
       "advanced": "高级设置",
       "view": "显示设置",
-      "data": "数据设置"
+      "data": "数据设置",
+      "hotkeys": "快捷键"
     },
     "title": "设置"
   },
@@ -409,13 +408,40 @@
     "readTranslation": "朗读释义",
     "conflictTitle": "插件冲突！",
     "conflictDescription": "如果多次输入失败，可能是与本地浏览器插件冲突，请关闭相关插件或切换浏览器试试",
-    "pronounce": "快捷键{{key}}",
-    "showWord": "按 Tab 快捷键显示完整单词",
+    "showWord": "按住 {{key}} 显示完整单词",
     "imeTitle": "请关闭输入法",
     "imeDescription": "这次输入已忽略，不计错，练习也不会暂停。",
     "start": "按任意键开始",
     "continue": "按任意键继续",
     "desktopOnly": " Qwerty Learner 目的为提高键盘工作者的英语输入效率，目前暂未适配移动端，希望您使用桌面端浏览器访问。如您使用的是 Ipad 等平板电脑设备，可以使用外接键盘使用本软件。",
-    "skip": "跳过该词"
+    "skip": "跳过该词",
+    "showWordOnHover": "鼠标移到单词上显示完整单词",
+    "correctMistake": "有字母输错了，按退格键修改"
+  },
+  "hotkeys": {
+    "title": "练习页快捷键",
+    "description": "点击快捷键，再按下新的组合。按 Esc 取消",
+    "fixedNote": "Enter 和章节结算页的快捷键是固定的",
+    "recording": "请按下新的快捷键",
+    "none": "未设置",
+    "clear": "清除",
+    "clearAction": "清除快捷键：{{action}}",
+    "changeAction": "修改快捷键：{{action}}，当前为 {{key}}",
+    "reset": "恢复默认快捷键",
+    "tooltip": "{{text}}（{{key}}）",
+    "actions": {
+      "peek": "按住显示单词和释义",
+      "pronounce": "播放发音",
+      "toggleDictation": "开关默写模式",
+      "toggleTranslation": "开关释义显示",
+      "prevWord": "上一个单词",
+      "nextWord": "下一个单词"
+    },
+    "error": {
+      "fixed": "这个按键有固定用途，请换一个",
+      "needsModifier": "字母、数字和符号需要搭配 {{ctrl}}、{{alt}} 或 {{meta}}",
+      "browser": "这个组合由浏览器使用，请换一个",
+      "used": "{{key}} 已用于「{{action}}」"
+    }
   }
 }

@@ -1,6 +1,7 @@
 import { TypingContext, TypingStateActionType } from '../../store'
 import AdvancedSetting from './AdvancedSetting'
 import DataSetting from './DataSetting'
+import HotkeySetting from './HotkeySetting'
 import SoundSetting from './SoundSetting'
 import ViewSetting from '@/pages/Typing/components/Setting/ViewSetting'
 import { Dialog, Tab, Transition } from '@headlessui/react'
@@ -12,6 +13,7 @@ import IconEye from '~icons/heroicons/eye-solid'
 import IconAdjustmentsHorizontal from '~icons/tabler/adjustments-horizontal'
 import IconDatabaseCog from '~icons/tabler/database-cog'
 import IconEar from '~icons/tabler/ear'
+import IconKeyboard from '~icons/tabler/keyboard'
 import IconX from '~icons/tabler/x'
 
 export default function Setting() {
@@ -70,7 +72,7 @@ export default function Setting() {
               >
                 <Dialog.Panel className="flex w-200 flex-col overflow-hidden rounded-2xl bg-white p-0 shadow-xl dark:bg-gray-800">
                   <div className="relative flex h-22 items-end justify-between rounded-t-lg border-b border-neutral-100 bg-stone-50 px-6 py-3 dark:border-neutral-700 dark:bg-gray-900">
-                    <span className="text-3xl font-bold text-gray-600">{t('settings.title')}</span>
+                    <span className="text-3xl font-bold text-gray-600 dark:text-gray-200">{t('settings.title')}</span>
                     <button type="button" onClick={() => setIsOpen(false)} title={t('common.closeDialog')}>
                       <IconX className="absolute right-7 top-5 cursor-pointer text-gray-400" />
                     </button>
@@ -120,6 +122,17 @@ export default function Setting() {
                             )
                           }
                         >
+                          <IconKeyboard className="mr-2 text-neutral-500  dark:text-neutral-300" />
+                          <span className="text-neutral-500 dark:text-neutral-300">{t('settings.tabs.hotkeys')}</span>
+                        </Tab>
+                        <Tab
+                          className={({ selected }) =>
+                            classNames(
+                              'flex h-14 w-full cursor-pointer items-center gap-2 rounded-lg px-4 py-2 ring-0 focus:outline-none',
+                              selected && 'bg-gray-200 bg-opacity-50 dark:bg-gray-800',
+                            )
+                          }
+                        >
                           <IconDatabaseCog className="mr-2 text-neutral-500  dark:text-neutral-300" />
                           <span className="text-neutral-500 dark:text-neutral-300">{t('settings.tabs.data')}</span>
                         </Tab>
@@ -134,6 +147,9 @@ export default function Setting() {
                         </Tab.Panel>
                         <Tab.Panel className="flex h-full min-h-0 w-full focus:outline-none">
                           <ViewSetting />
+                        </Tab.Panel>
+                        <Tab.Panel className="flex h-full min-h-0 w-full focus:outline-none">
+                          <HotkeySetting />
                         </Tab.Panel>
                         <Tab.Panel className="flex h-full min-h-0 w-full focus:outline-none">
                           <DataSetting />

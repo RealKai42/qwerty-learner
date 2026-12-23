@@ -195,12 +195,9 @@
     "fingerPositionTitle": "Recommended finger positions",
     "loopTimes": "Times to repeat each word",
     "loopInfinite": "Unlimited",
-    "shortcut": "Shortcut: {{key}}",
     "toggleSound": "Sound settings",
     "keySound": "Key sounds",
     "effectSound": "Sound effects",
-    "dictation": "Dictation mode ({{key}})",
-    "translation": "Show translation ({{key}})",
     "loop": "Repeat each word",
     "errorBook": "Mistake book",
     "darkMode": "Toggle dark mode",
@@ -213,7 +210,7 @@
     "toggleTranslation": "Read translation aloud",
     "toggleLoop": "Repeat pronunciation",
     "accent": "Accent",
-    "tip": "Tip: Press {{key}} to hear the word",
+    "tip": "Shortcut to hear the word: {{key}}",
     "title": "Pronunciation and phonetics"
   },
   "accent": {
@@ -271,7 +268,8 @@
       "pauseDescription": "Pause for a moment after a correct word. Press Space to continue right away",
       "pauseDuration": "Pause length",
       "pauseRead": "Read the word again during the pause",
-      "seconds": "{{seconds}} s"
+      "seconds": "{{seconds}} s",
+      "pauseReadDisabled": "Word pronunciation is off. Turn it on to use this"
     },
     "data": {
       "export": "Export data",
@@ -303,7 +301,8 @@
       "sound": "Sound",
       "advanced": "Advanced",
       "view": "Display",
-      "data": "Data"
+      "data": "Data",
+      "hotkeys": "Shortcuts"
     },
     "title": "Settings"
   },
@@ -409,13 +408,40 @@
     "readTranslation": "Read translation aloud",
     "conflictTitle": "Extension conflict!",
     "conflictDescription": "If your typing keeps failing, a browser extension may be interfering. Try turning it off or using another browser",
-    "pronounce": "Shortcut: {{key}}",
-    "showWord": "Press Tab to show the whole word",
+    "showWord": "Hold {{key}} to show the whole word",
     "imeTitle": "Turn off your input method (IME)",
     "imeDescription": "That input was ignored. It does not count as a mistake, and practice keeps running.",
     "start": "Press any key to start",
     "continue": "Press any key to continue",
     "desktopOnly": "Qwerty Learner helps keyboard workers type English faster. It is not yet designed for mobile, so please use a desktop browser. On a tablet such as an iPad, you can use an external keyboard.",
-    "skip": "Skip this word"
+    "skip": "Skip this word",
+    "showWordOnHover": "Hover over the word to show it",
+    "correctMistake": "Some letters are wrong. Press Backspace to fix them"
+  },
+  "hotkeys": {
+    "title": "Practice page shortcuts",
+    "description": "Click a shortcut, then press the new keys. Press Esc to cancel",
+    "fixedNote": "Enter and the shortcuts on the results page cannot be changed",
+    "recording": "Press the new keys",
+    "none": "Not set",
+    "clear": "Clear",
+    "clearAction": "Clear shortcut: {{action}}",
+    "changeAction": "Change shortcut: {{action}}, now {{key}}",
+    "reset": "Restore default shortcuts",
+    "tooltip": "{{text}} ({{key}})",
+    "actions": {
+      "peek": "Hold to show word and translation",
+      "pronounce": "Play pronunciation",
+      "toggleDictation": "Dictation mode",
+      "toggleTranslation": "Show translation",
+      "prevWord": "Previous word",
+      "nextWord": "Next word"
+    },
+    "error": {
+      "fixed": "This key has a fixed use. Choose another one",
+      "needsModifier": "Combine letters, numbers and symbols with {{ctrl}}, {{alt}} or {{meta}}",
+      "browser": "Your browser uses this shortcut. Choose another one",
+      "used": "{{key}} is already used for “{{action}}”"
+    }
   }
 }

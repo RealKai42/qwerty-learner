@@ -1,9 +1,9 @@
+import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { wordDictationConfigAtom } from '@/store'
 import type { WordDictationType } from '@/typings'
 import { Listbox, Popover, Switch, Transition } from '@headlessui/react'
 import { useAtom } from 'jotai'
 import { Fragment, useLayoutEffect, useState } from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import IconEyeSlash from '~icons/heroicons/eye-slash-solid'
 import IconEye from '~icons/heroicons/eye-solid'
@@ -37,14 +37,7 @@ export default function WordDictationSwitcher() {
     setCurrentType(wordDictationTypeList.find((type) => type === wordDictationConfig.type) || wordDictationTypeList[0])
   }, [wordDictationConfig.type])
 
-  useHotkeys(
-    'ctrl+v',
-    () => {
-      onToggleWordDictation()
-    },
-    { enableOnFormTags: true, preventDefault: true },
-    [],
-  )
+  useActionHotkey('toggleDictation', onToggleWordDictation)
 
   return (
     <Popover className="relative">

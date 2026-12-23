@@ -29,9 +29,11 @@ test.describe('keeping the input after a mistake', () => {
     await expect(wrongLetters(page)).toHaveCount(1)
     await page.waitForTimeout(500)
     expect(await readWord(page)).toBe('cancel')
+    await expect(page.getByText('按退格键修改')).toBeVisible()
 
     for (let i = 0; i < 5; i += 1) await page.keyboard.press('Backspace')
     await expect(wrongLetters(page)).toHaveCount(0)
+    await expect(page.getByText('按退格键修改')).toBeHidden()
     await type(page, 'ancel')
     await expect.poll(() => readWord(page)).toBe('explosive')
   })
@@ -68,6 +70,33 @@ test.describe('pause after a word', () => {
     await expect.poll(() => readWord(page)).toBe('explosive')
     await type(page, 'e')
     await expect(wrongLetters(page)).toHaveCount(0)
+  })
+
+  test('does not count a late Space as a mistake', async ({ page }) => {
+    await setStorage(page, { wordCompletionPauseConfig: { isOpen: true, duration: 500, isOpenPronunciation: false } })
+    await start(page, 'cancel')
+    await type(page, 'cancel')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+    await page.keyboard.press('Space')
+    await type(page, 'e')
+    await expect(page.locator('span.font-mono.text-green-600')).toHaveCount(1)
+    await expect(wrongLetters(page)).toHaveCount(0)
+  })
+
+  test('keeps the finished word while practice is paused, without counting the time', async ({ page }) => {
+    await setStorage(page, { wordCompletionPauseConfig: { isOpen: true, duration: 2500, isOpenPronunciation: false } })
+    await start(page, 'cancel')
+    await type(page, 'cancel')
+    const time = page.getByText(/^\d+:\d\d$/)
+    const shown = await time.textContent()
+    await page.waitForTimeout(1500)
+    await expect(time).toHaveText(shown ?? '')
+
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(3000)
+    expect(await readWord(page)).toBe('cancel')
+    await page.keyboard.press('Enter')
+    await expect.poll(() => readWord(page)).toBe('explosive')
   })
 })
 
@@ -109,5 +138,62 @@ test.describe('progress in the chapter', () => {
     await page.getByRole('option', { name: '第 2 章' }).click()
     await expect(page.getByRole('button', { name: '第 2 章' })).toBeVisible()
     await expect.poll(() => readWord(page)).toBe(cet4[20].name)
+  })
+  test('keeps the results after a refresh', async ({ page }) => {
+    await start(page, 'cancel')
+    await type(page, 'x')
+    await page.waitForTimeout(400)
+    await type(page, 'cancel')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe('explosive')
+    await skipToResults(page, 19)
+    await expect(page.getByText('只错了 1 个单词')).toBeVisible()
+    await expect(page.getByText('86%')).toBeVisible()
+  })
+})
+
+async function skipToResults(page: Page, count: number) {
+  for (let i = 0; i < count; i += 1) await page.keyboard.press('Control+Shift+ArrowRight')
+  await expect(results(page)).toBeVisible()
+}
+
+const results = (page: Page) => page.getByText('章节耗时')
+
+test.describe('keys on the results', () => {
+  test('a Space meant for the last word does not restart the chapter', async ({ page }) => {
+    await start(page, 'cancel')
+    await skipToResults(page, 20)
+    await page.keyboard.press('Space')
+    await page.waitForTimeout(700)
+    await expect(results(page)).toBeVisible()
+    await page.keyboard.press('Space')
+    await expect(results(page)).toBeHidden()
+  })
+
+  test('Enter does not start the timer after the last chapter', async ({ page }) => {
+    await setStorage(page, { currentChapter: Math.ceil(cet4.length / 20) - 1 })
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    await skipToResults(page, cet4.length % 20 || 20)
+    await page.keyboard.press('Enter')
+    await expect(page.getByRole('button', { name: '开始', exact: true })).toBeAttached()
+    await expect(page.getByRole('button', { name: '暂停', exact: true })).toHaveCount(0)
+  })
+
+  test('Space and Enter stay in a dialog above the results', async ({ page }) => {
+    await start(page, 'cancel')
+    await skipToResults(page, 20)
+    await page.waitForTimeout(700)
+    await page.getByTitle('捐赠我们的项目').click()
+    await expect(page.getByRole('heading', { name: 'Buy us a coffee' })).toBeVisible()
+    await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+    await page.keyboard.press('Space')
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(300)
+    await expect(results(page)).toBeAttached()
   })
 })

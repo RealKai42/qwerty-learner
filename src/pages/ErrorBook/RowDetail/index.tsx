@@ -7,6 +7,7 @@ import DataTag from './DataTag'
 import RowPagination from './RowPagination'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { useActionHotkey } from '@/hooks/useActionHotkey'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import Letter from '@/pages/Typing/components/WordPanel/components/Word/Letter'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -58,14 +59,7 @@ const RowDetail: React.FC<RowDetailProps> = ({ currentRowDetail, allRecords }) =
     { preventDefault: true },
   )
 
-  useHotkeys(
-    'ctrl+j',
-    () => {
-      wordPronunciationIconRef.current?.play()
-    },
-    [],
-    { enableOnFormTags: true, preventDefault: true },
-  )
+  useActionHotkey('pronounce', () => wordPronunciationIconRef.current?.play())
 
   return (
     <div className="absolute inset-0 flex  flex-col items-center  justify-center ">

@@ -8,6 +8,7 @@ import {
   isShowAnswerOnHoverAtom,
   isShowPrevAndNextWordAtom,
   isTextSelectableAtom,
+  pronunciationIsOpenAtom,
   randomConfigAtom,
   wordCompletionPauseConfigAtom,
 } from '@/store'
@@ -27,6 +28,7 @@ export default function AdvancedSetting() {
   const [isKunreiShikiEnabled, setIsKunreiShikiEnabled] = useAtom(isKunreiShikiEnabledAtom)
   const [errorHandleConfig, setErrorHandleConfig] = useAtom(errorHandleConfigAtom)
   const [completionPauseConfig, setCompletionPauseConfig] = useAtom(wordCompletionPauseConfigAtom)
+  const isPronunciationOpen = useAtomValue(pronunciationIsOpenAtom)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
 
   const onToggleRandom = useCallback(
@@ -163,17 +165,21 @@ export default function AdvancedSetting() {
                     </Slider.Track>
                     <Slider.Thumb aria-label={t('settings.advanced.pauseDuration')} />
                   </Slider.Root>
-                  <span className="ml-4 w-10 text-xs font-normal text-gray-600">
+                  <span className="ml-4 w-10 text-xs font-normal text-gray-600 dark:text-gray-400">
                     {t('settings.advanced.seconds', { seconds: completionPauseConfig.duration / 1000 })}
                   </span>
                 </div>
               </div>
               <div className={styles.block}>
                 <span className={styles.blockLabel}>{t('settings.advanced.pauseRead')}</span>
+                {!isPronunciationOpen && (
+                  <span className="text-xs text-gray-600 dark:text-gray-400">{t('settings.advanced.pauseReadDisabled')}</span>
+                )}
               </div>
               <div className={styles.switchBlock}>
                 <Switch
                   checked={completionPauseConfig.isOpenPronunciation}
+                  disabled={!isPronunciationOpen}
                   onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpenPronunciation: checked }))}
                   aria-label={t('settings.advanced.pauseRead')}
                   className="switch-root"
