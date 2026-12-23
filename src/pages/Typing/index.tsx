@@ -14,20 +14,13 @@ import { DonateCard } from '@/components/DonateCard'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import i18n from '@/i18n'
-import {
-  currentChapterAtom,
-  currentDictIdAtom,
-  currentDictInfoAtom,
-  infoPanelStateAtom,
-  isReviewModeAtom,
-  randomConfigAtom,
-  reviewModeInfoAtom,
-} from '@/store'
+import { currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
+import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { IsDesktop, isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
-import { useAtom, useAtomValue, useSetAtom } from 'jotai'
+import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -39,9 +32,10 @@ const App: React.FC = () => {
   const [isLoading, setIsLoading] = useState<boolean>(true)
   const { words, error, retry } = useWordList()
 
-  const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
+  const currentDictId = useAtomValue(currentDictIdAtom)
   const currentDictInfoId = useAtomValue(currentDictInfoAtom).id
-  const setCurrentChapter = useSetAtom(currentChapterAtom)
+  const getSavedPlace = useAtomValue(savedPlaceAtom)
+  const openChapter = useSetAtom(openChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
@@ -63,11 +57,9 @@ const App: React.FC = () => {
   useEffect(() => {
     // currentDictInfoAtom 找不到词典时会返回 cet4，此时两个 id 不一致
     if (currentDictInfoId !== currentDictId) {
-      setCurrentDictId('cet4')
-      setCurrentChapter(0)
-      return
+      openChapter({ dictId: 'cet4', chapter: 0, progress: null, ...getSavedPlace('cet4') })
     }
-  }, [currentDictId, currentDictInfoId, setCurrentChapter, setCurrentDictId])
+  }, [currentDictId, currentDictInfoId, getSavedPlace, openChapter])
 
   useEffect(() => {
     const onBlur = () => {

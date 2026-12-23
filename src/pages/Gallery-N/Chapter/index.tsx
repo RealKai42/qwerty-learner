@@ -1,7 +1,5 @@
 import { useChapterStats } from '../hooks/useChapterStats'
 import useIntersectionObserver from '@/hooks/useIntersectionObserver'
-import { chapterProgressAtom } from '@/store'
-import { useAtomValue } from 'jotai'
 import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -10,12 +8,15 @@ export default function Chapter({
   checked,
   dictID,
   name,
+  wordInProgress,
   onChange,
 }: {
   index: number
   checked: boolean
   dictID: string
   name: string
+  /** The number of the word that the user stopped at in this chapter. */
+  wordInProgress?: number
   onChange: (index: number) => void
 }) {
   const { t } = useTranslation()
@@ -24,8 +25,6 @@ export default function Chapter({
   const entry = useIntersectionObserver(ref, {})
   const isVisible = !!entry?.isIntersecting
   const chapterStatus = useChapterStats(index, dictID, isVisible)
-  const progress = useAtomValue(chapterProgressAtom)
-  const isInProgress = progress?.dictId === dictID && progress.chapter === index
 
   useEffect(() => {
     if (checked && ref.current !== null) {
@@ -54,8 +53,8 @@ export default function Chapter({
         {name}
       </span>
       <span className="pt-0.5 text-xs text-gray-500 dark:text-gray-400">
-        {isInProgress
-          ? t('gallery.inProgress', { word: progress.index + 1 })
+        {wordInProgress
+          ? t('gallery.inProgress', { word: wordInProgress })
           : !chapterStatus
           ? t('gallery.loading')
           : chapterStatus.exerciseCount > 0
