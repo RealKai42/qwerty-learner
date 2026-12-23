@@ -4,6 +4,7 @@ import { FeatureCard, FeatureGroup, LEAD, PANEL_COLOR, PHRASES, SECTION_TITLE, S
 import PracticeDemo from './PracticeDemo'
 import ReviewMetadata from './ReviewMetadata'
 import StartPractice from './StartPractice'
+import { SupportButton, SupportDialog, SupportLink } from './Support'
 import { AboutFooter, AboutHeader } from './frame'
 import {
   DictationPicture,
@@ -79,7 +80,14 @@ const QUESTIONS = [
   { question: '打字很慢，能用吗？', answer: '能。没有时间限制，慢慢打对就好。不熟悉键盘，可以打开指法图示。' },
   { question: '换电脑了，记录怎么办？', answer: '在设置里导出数据，到新电脑上导入就行。导入会覆盖新电脑上原有的记录。' },
   { question: '没有我要的词典怎么办？', answer: '可以到 GitHub 上告诉我们，也可以自己贡献一本。' },
-  { question: '真的免费吗？', answer: '是的，所有功能都免费，代码也是开源的。如果它帮到了你，欢迎捐赠，支持服务器和日常维护。' },
+  {
+    question: '真的免费吗？',
+    answer: (
+      <>
+        是的，所有功能都免费，代码也是开源的。如果它帮到了你，欢迎<SupportLink>支持我们</SupportLink>，一起分担服务器和日常维护。
+      </>
+    ),
+  },
 ]
 
 const WRAPPER = 'mx-auto max-w-[1080px] px-5 md:px-6'
@@ -224,6 +232,10 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
+            <p className={`mt-8 text-[15px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mt-11 md:text-base ${PHRASES}`}>
+              没有广告，也没有会员收入，服务器的费用由开发者自己付。
+            </p>
+            <SupportButton />
           </section>
 
           <section className="pt-[84px] md:pt-32">
@@ -248,6 +260,7 @@ export default function AboutPage() {
       </main>
 
       <AboutFooter className={WRAPPER} />
+      <SupportDialog />
     </div>
   )
 }

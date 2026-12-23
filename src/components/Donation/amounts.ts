@@ -31,5 +31,15 @@ export const QR_CODES: Record<Amount, [string, string]> = {
   custom: [alipay, weChat],
 }
 
+/** What the Alipay codes above say. A phone cannot scan its own screen, but it can open the link. Change both together. */
+export const ALIPAY_LINKS: Record<Amount, string> = {
+  6: 'https://qr.alipay.com/fkx11660leiot2zensw8sb2',
+  12: 'https://qr.alipay.com/fkx14678mrldbcuukzcjl01',
+  36: 'https://qr.alipay.com/fkx18402yvppwpng56jbv9c',
+  50: 'https://qr.alipay.com/fkx19476vufz7veyoqfri7f',
+  66: 'https://qr.alipay.com/fkx18707sdt8ivya47mkwbf',
+  custom: 'https://qr.alipay.com/03613139n5ojtglcbhxapd5',
+}
+
 /** The site never learns a custom amount, so it gets the standard picture. Otherwise 1 yuan would get more than 36. */
 export const isSpecialAmount = (amount?: Amount) => typeof amount === 'number' && amount >= SPECIAL_FROM

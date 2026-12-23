@@ -34,7 +34,9 @@ export async function toPng(picture: string): Promise<Blob> {
   const faces = await Promise.all(
     families.map(async (family) => {
       const { url, weight } = FONTS[family]
-      return `@font-face{font-family:${family};font-weight:${weight};src:url(${await toDataUrl(url)}) format("woff2")}`
+      const response = await fetch(url)
+      if (!response.ok) throw new Error(`Font ${response.status}`)
+      return `@font-face{font-family:${family};font-weight:${weight};src:url(${await toDataUrl(await response.blob())}) format("woff2")}`
     }),
   )
   // An image takes only well-formed XML, while the page also takes the drawings as they are. The parser of the page makes them fit.
@@ -72,10 +74,7 @@ export async function toPng(picture: string): Promise<Blob> {
   }
 }
 
-async function toDataUrl(url: string): Promise<string> {
-  const response = await fetch(url)
-  if (!response.ok) throw new Error(`Font ${response.status}`)
-  const blob = await response.blob()
+export function toDataUrl(blob: Blob): Promise<string> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader()
     reader.onload = () => resolve(reader.result as string)

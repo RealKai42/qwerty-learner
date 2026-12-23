@@ -121,7 +121,14 @@
     "hint": "You get a picture to keep. It may be different every time.",
     "goodbye": "No problem. The town keeps a light on for you.",
     "picture": "Picture to keep",
-    "saveFailed": "The picture was not saved. Please try again."
+    "saveFailed": "The picture was not saved. Please try again.",
+    "longPress": "Press and hold the picture to save it.",
+    "phone": {
+      "payWithAlipay": "Pay ¥{{amount}} with Alipay",
+      "openAlipay": "Open Alipay and enter an amount",
+      "weChat": "For WeChat, open this link on a computer and scan the code there. WeChat may not accept a code from your photos.",
+      "scan": "Or scan with another phone:"
+    }
   },
   "footer": {
     "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",

@@ -39,10 +39,17 @@ type CopyLinkButtonProps = {
   compact?: boolean
   /** The size of the large button. */
   className?: string
+  url?: string
+  onCopy?: () => void
 }
 
-/** Copies the address of the home page. */
-export function CopyLinkButton({ compact = false, className = '!h-11 min-w-[15rem] !rounded-lg !px-5 !text-base' }: CopyLinkButtonProps) {
+/** Copies the address of the home page, or another one. */
+export function CopyLinkButton({
+  compact = false,
+  className = '!h-11 min-w-[15rem] !rounded-lg !px-5 !text-base',
+  url = SITE_URL,
+  onCopy,
+}: CopyLinkButtonProps) {
   const { t } = useTranslation()
   const [result, setResult] = useState<'copied' | 'failed'>()
 
@@ -64,7 +71,10 @@ export function CopyLinkButton({ compact = false, className = '!h-11 min-w-[15re
     <button
       type="button"
       className={`gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} ${className}`}`}
-      onClick={async () => setResult((await copy(SITE_URL)) ? 'copied' : 'failed')}
+      onClick={async () => {
+        onCopy?.()
+        setResult((await copy(url)) ? 'copied' : 'failed')
+      }}
     >
       <Icon className={`shrink-0 ${compact ? 'h-4 w-4' : 'h-5 w-5'}`} aria-hidden />
       <span aria-live="polite">{label}</span>
