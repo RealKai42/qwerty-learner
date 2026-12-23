@@ -16,6 +16,9 @@ const visit = (node) => {
       if (ts.isPropertyAssignment(property) && ts.isLiteralExpression(property.initializer)) {
         entry[property.name.getText()] = property.initializer.text
       }
+      if (ts.isPropertyAssignment(property) && property.name.getText() === 'chapters') {
+        entry.chapterLengths = [...property.initializer.getText().matchAll(/length: (\d+)/g)].map((match) => Number(match[1]))
+      }
     })
     if (entry.id && entry.url) entries.push({ ...entry, length: Number(entry.length) })
   }
@@ -26,7 +29,7 @@ visit(source)
 const errors = []
 const urlById = new Map()
 
-entries.forEach(({ id, url, length }) => {
+entries.forEach(({ id, url, length, chapterLengths }) => {
   // The same dictionary may be listed under two categories.
   if (urlById.has(id) && urlById.get(id) !== url) errors.push(`${id}: the id is used by two different dictionaries`)
   urlById.set(id, url)
@@ -44,6 +47,10 @@ entries.forEach(({ id, url, length }) => {
   }
 
   if (words.length !== length) errors.push(`${id}: length is ${length}, but ${url} has ${words.length} words`)
+  if (chapterLengths) {
+    const total = chapterLengths.reduce((sum, chapterLength) => sum + chapterLength, 0)
+    if (total !== length) errors.push(`${id}: the chapters add up to ${total} words, not ${length}`)
+  }
   words.forEach((word, index) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)

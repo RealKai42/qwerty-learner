@@ -9,6 +9,7 @@ import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
 import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import type { Dictionary } from '@/typings'
+import { getChapterName } from '@/utils'
 import range from '@/utils/range'
 import { useAtom, useSetAtom } from 'jotai'
 import { useCallback, useMemo, useState } from 'react'
@@ -117,6 +118,7 @@ export default function DictDetail({ dictionary: dict }: { dictionary: Dictionar
                     index={index}
                     checked={chapter === index}
                     dictID={dict.id}
+                    name={getChapterName(dict, index)}
                     onChange={onChangeChapter}
                   />
                 ))}

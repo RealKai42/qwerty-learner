@@ -3,6 +3,7 @@ import WordCard from './WordCard'
 import Drawer from '@/components/Drawer'
 import Tooltip from '@/components/Tooltip'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
+import { getChapterName } from '@/utils'
 import { Dialog } from '@headlessui/react'
 import * as ScrollArea from '@radix-ui/react-scroll-area'
 import { atom, useAtomValue } from 'jotai'
@@ -16,7 +17,8 @@ const currentDictTitle = atom((get) => {
   if (isReviewMode) {
     return `${get(currentDictInfoAtom).name} 错题复习`
   } else {
-    return `${get(currentDictInfoAtom).name} 第 ${get(currentChapterAtom) + 1} 章`
+    const dictInfo = get(currentDictInfoAtom)
+    return `${dictInfo.name} ${getChapterName(dictInfo, get(currentChapterAtom))}`
   }
 })
 

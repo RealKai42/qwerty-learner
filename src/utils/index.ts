@@ -1,4 +1,6 @@
+import range from './range'
 import { CHAPTER_LENGTH } from '@/constants'
+import type { Dictionary, DictionaryChapter, DictionarySection } from '@/typings'
 import type { Howl } from 'howler'
 
 export * from './mixpanel'
@@ -106,6 +108,28 @@ export function getCurrentDate() {
 
 export function calcChapterCount(length: number) {
   return Math.ceil(length / CHAPTER_LENGTH)
+}
+
+/**
+ * Splits each chapter of a book into sections of at most CHAPTER_LENGTH words.
+ * A section never crosses into the next chapter.
+ */
+export function splitChapters(chapters: DictionaryChapter[]): DictionarySection[] {
+  let chapterStart = 0
+  return chapters.flatMap(({ title, length }, chapterIndex) => {
+    const start = chapterStart
+    chapterStart += length
+    const count = calcChapterCount(length)
+    return range(0, count, 1).map((index) => ({
+      name: `${chapterIndex + 1}. ${title}${count > 1 ? ` (${index + 1}/${count})` : ''}`,
+      start: start + index * CHAPTER_LENGTH,
+      end: start + Math.min((index + 1) * CHAPTER_LENGTH, length),
+    }))
+  })
+}
+
+export function getChapterName(dictionary: Pick<Dictionary, 'sections'>, index: number): string {
+  return dictionary.sections?.[index]?.name ?? `第 ${index + 1} 章`
 }
 
 export function findCommonValues<T>(xs: T[], ys: T[]): T[] {

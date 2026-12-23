@@ -35,14 +35,17 @@ export function useWordList(): UseWordListResult {
     } else if (isReviewMode) {
       newWords = reviewRecord?.words ?? []
     } else if (wordList) {
-      newWords = wordList.slice(currentChapter * CHAPTER_LENGTH, (currentChapter + 1) * CHAPTER_LENGTH)
+      const section = currentDictInfo.sections?.[currentChapter]
+      newWords = section
+        ? wordList.slice(section.start, section.end)
+        : wordList.slice(currentChapter * CHAPTER_LENGTH, (currentChapter + 1) * CHAPTER_LENGTH)
     } else {
       newWords = []
     }
 
     // 记录原始 index, 并对 word.trans 做兜底处理
     return newWords.map((word, index) => ({ ...word, index, trans: toTransList(word.trans) }))
-  }, [isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter])
+  }, [isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter, currentDictInfo.sections])
 
   return { words, isLoading, error }
 }
