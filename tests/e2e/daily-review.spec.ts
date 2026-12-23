@@ -212,7 +212,7 @@ test('a review on a tablet asks for a keyboard, without the hint for hidden word
   })
   await page.setViewportSize({ width: 820, height: 1180 })
   await openWithRecords(page, [{ word: 'explosive', daysAgo: 3 }])
-  const notice = page.getByRole('heading', { name: '练习需要键盘' })
+  const notice = page.getByRole('heading', { name: '练习需要键盘', exact: true })
   await expect(page.getByRole('button', { name: '先翻看单词' })).toBeVisible()
 
   // A click of the mouse would count as a computer.
