@@ -5,6 +5,7 @@ import './index.css'
 import { AnalysisPage, EnglishMobilePage, ErrorBookPage, GalleryPage, MobilePage, WordBookPage } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
+import { loadPolyfills } from './utils/polyfills'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
@@ -12,7 +13,6 @@ import { useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import process from 'process'
 import React, { Suspense, useEffect, useState } from 'react'
-import 'react-app-polyfill/stable'
 import { createRoot } from 'react-dom/client'
 import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
@@ -79,4 +79,6 @@ function Root() {
 
 const container = document.getElementById('root')
 
-container && createRoot(container).render(<Root />)
+loadPolyfills().then(() => {
+  container && createRoot(container).render(<Root />)
+})
