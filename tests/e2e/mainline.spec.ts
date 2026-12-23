@@ -189,7 +189,8 @@ for (const { title, status } of [
         if (status) await route.fulfill({ status })
       },
     )
-    await page.goto('/')
+    // Firefox holds the load event until the audio request ends.
+    await page.goto('/', { waitUntil: 'domcontentloaded' })
     await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
     await page.keyboard.press('Enter')
     await expect(page.getByText('按任意键开始')).toBeHidden()
