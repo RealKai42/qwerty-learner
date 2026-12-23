@@ -33,9 +33,12 @@ import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
+
+/** In milliseconds. */
+const MAX_TICK_DELAY = 5000
 
 const App: React.FC = () => {
   const { t } = useTranslation()
@@ -130,15 +133,27 @@ const App: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.isFinished, state.isSavingRecord])
 
+  // The part of a second that a pause cuts off counts after it. Many short pauses would raise the speed otherwise.
+  const unfinishedSecondRef = useRef(0)
   useEffect(() => {
     // 启动计时器
-    let intervalId: number
-    if (state.isTyping) {
-      intervalId = window.setInterval(() => {
+    if (!state.isTyping) return
+    let lastTick = Date.now() - unfinishedSecondRef.current
+    let timer = 0
+    const wait = () => {
+      timer = window.setTimeout(() => {
+        const now = Date.now()
+        // A late timer catches up. After the computer slept, it does not.
+        lastTick = now - lastTick > MAX_TICK_DELAY ? now : lastTick + 1000
         dispatch({ type: TypingStateActionType.TICK_TIMER })
-      }, 1000)
+        wait()
+      }, Math.max(0, lastTick + 1000 - Date.now()))
     }
-    return () => clearInterval(intervalId)
+    wait()
+    return () => {
+      window.clearTimeout(timer)
+      unfinishedSecondRef.current = Math.min(Math.max(Date.now() - lastTick, 0), 999)
+    }
   }, [state.isTyping, dispatch])
 
   useEffect(() => {
