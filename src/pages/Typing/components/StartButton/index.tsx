@@ -1,3 +1,4 @@
+import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { TypingContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
 import UndoToast from '@/components/UndoToast'
@@ -19,6 +20,7 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const repeatChapter = useRepeatChapter()
   const label = t(state.isTyping ? 'start.pause' : 'start.start')
 
   const onToggleIsTyping = useCallback(() => {
@@ -27,8 +29,8 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
 
   const onClickRestart = useCallback(() => {
     if (state.timerData.time > 0 || state.chapterData.index > 0) setBeforeRestart(state)
-    dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [dispatch, randomConfig.isOpen, state])
+    repeatChapter(randomConfig.isOpen)
+  }, [repeatChapter, randomConfig.isOpen, state])
 
   useEffect(() => {
     if (!beforeRestart) return

@@ -270,7 +270,7 @@
       "showHintDescriptionWithHotkey": "Hover over the word, or hold {{key}}"
     },
     "data": {
-      "exportDescription": "Your practice records and saved words are only stored in this browser, so back them up regularly. Import the backup to move to another device or browser. Please do not edit the exported file.",
+      "exportDescription": "Your practice records, saved words and known words are only stored in this browser, so back them up regularly. Import the backup to move to another device or browser. Please do not edit the exported file.",
       "importDescription": "Importing <strong>completely replaces</strong> your current data and cannot be undone.",
       "exportButton": "Export",
       "importButton": "Import",
@@ -281,6 +281,8 @@
       "confirmRecords": "Word records: {{current}} now, {{backup}} in the backup.",
       "confirmWordBook": "Saved words: {{current}} now, {{backup}} in the backup.",
       "confirmNoWordBook": "The backup has no saved words, so your current ones are kept.",
+      "confirmKnownWords": "Known words: {{current}} now, {{backup}} in the backup.",
+      "confirmNoKnownWords": "The backup has no known words, so your current ones are kept.",
       "confirmImport": "Replace and import",
       "cancel": "Cancel",
       "imported": "Import complete",
@@ -444,7 +446,8 @@
       "toggleTranslation": "Show translation",
       "prevWord": "Previous word",
       "nextWord": "Next word",
-      "toggleWordBook": "Save or remove word"
+      "toggleWordBook": "Save or remove word",
+      "toggleKnown": "Mark word as known or not"
     },
     "error": {
       "fixed": "This key has a fixed use. Choose another one",
@@ -498,6 +501,24 @@
       "xlsx": "Excel (.xlsx)",
       "csv": "CSV (.csv)"
     }
+  },
+  "knownWords": {
+    "title": "Known words",
+    "add": "Mark as known",
+    "addHint": "Mark as known and skip from now on",
+    "remove": "No longer known",
+    "added": "Marked “{{word}}” as known. Later chapters will skip it",
+    "removed": "“{{word}}” is no longer known",
+    "skipped": "{{total}} words, {{skipped}} known ones skipped",
+    "allKnown": "You know all {{total}} words in this chapter",
+    "allKnownDetail": "Go on to the next chapter, or practice this one again.",
+    "practiceAnyway": "Practice anyway",
+    "count_one": "{{count}} word, skipped in all dictionaries",
+    "count_other": "{{count}} words, skipped in all dictionaries",
+    "empty": "No known words yet",
+    "emptyDetail": "While you practice, click the check mark next to a word. All dictionaries will skip it from then on.",
+    "emptyDetailWithHotkey": "While you practice, click the check mark next to a word or press {{key}}. All dictionaries will skip it from then on.",
+    "unavailable": "Your known words could not be loaded"
   },
   "phonetic": {
     "us": "US",

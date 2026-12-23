@@ -1,4 +1,5 @@
 import { TypingContext, TypingStateActionType } from '../../store'
+import SkippedNote from '../SkippedNote'
 import WordCard from './WordCard'
 import Drawer from '@/components/Drawer'
 import Tooltip from '@/components/Tooltip'
@@ -14,7 +15,7 @@ import { useTranslation } from 'react-i18next'
 import ListIcon from '~icons/tabler/list'
 import IconX from '~icons/tabler/x'
 
-export default function WordList() {
+export default function WordList({ skippedCount }: { skippedCount: number }) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
@@ -65,6 +66,13 @@ export default function WordList() {
             <IconX className="h-5 w-5" />
           </button>
         </Dialog.Title>
+        {skippedCount > 0 && (
+          <SkippedNote
+            className="-mt-1 mb-2 ml-5 w-fit"
+            total={state.chapterData.words.length + skippedCount}
+            skippedCount={skippedCount}
+          />
+        )}
         <ScrollArea.Root className="flex-1 select-none overflow-y-auto ">
           <ScrollArea.Viewport className="h-full w-full px-3">
             <div className="flex h-full w-full flex-col ">

@@ -62,6 +62,8 @@ export type ChapterProgress = {
   index: number
   /** 章节内单词的练习顺序，元素是单词在章节中的原始 index */
   order: number[]
+  /** 章节的单词总数，包括跳过的熟词。旧版本保存的进度没有这一项，那时不会跳过单词 */
+  chapterLength?: number
   /** 到目前为止的成绩 */
   stats?: ChapterStats
 }
