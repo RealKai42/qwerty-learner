@@ -20,11 +20,47 @@
     "reload": "Refresh"
   },
   "donate": {
-    "principle": "Qwerty has been open source, ad-free and non-commercial for {{days, number}} days.",
-    "cost": "The developer still pays the running costs. To keep going, Qwerty needs your help.",
-    "askAgain": "Thank you for last time. Your light is still on.\nIf you like, you can add another one.",
-    "use": "Where donations go",
-    "useDetail": "As more learners join, the costs of the servers and maintenance keep growing. Donations pay the running costs and improve the features and design of the site. Even the price of a coffee helps Qwerty stay with more learners.",
+    "reasons": {
+      "receipt": {
+        "title": "Your total: ¥0. Open source and non-profit.",
+        "detail": "I pay for the servers and maintain it for free. Your support helps the next learner get a ¥0 receipt.",
+        "thanks": "The next learner's receipt will still say ¥0.\nYou are part of that.",
+        "about": "Open source · Non-profit",
+        "words": "{{words, number}} words",
+        "free": "¥0",
+        "membership": "Membership",
+        "ads": "Ads watched",
+        "noAds": "0",
+        "server": "Servers",
+        "developer": "Developer pays",
+        "total": "Your total"
+      },
+      "server": {
+        "title": "Open source and non-profit, not free to run.",
+        "detail": "I pay for the servers and maintain it for free. Your support goes to the servers first.",
+        "thanks": "Your support goes to the servers first.\nThis picture was made for you. The next one may be different.",
+        "running": "Qwerty is running, day {{days, number}}",
+        "server": "Servers",
+        "developer": "Paid by the developer",
+        "upkeep": "Maintenance",
+        "spareTime": "Spare time, unpaid",
+        "income": "Ads and memberships",
+        "none": "¥0"
+      },
+      "light": {
+        "title": "Open source, non-profit, lit by its users.",
+        "detail": "I pay for the servers and maintain it for free. With each supporter, it stays lit a little longer.",
+        "thanks": "The light we kept for you is on.\nThis picture was made for you. The next one may be different.",
+        "label": "This one is for you"
+      },
+      "again": {
+        "title": "Qwerty has stayed free for {{days, number}} more days since your support.",
+        "titleToday": "Thank you for your support. Your light is still on.",
+        "detail": "Thank you. It is still open source and non-profit, and I still pay for the servers. If you like, you can add another light.",
+        "detailToday": "Qwerty is still open source and non-profit, and I still pay for the servers.",
+        "thanks": "It is good to have you here.\nThis picture was made for you. The next one may be different."
+      }
+    },
     "manual": {
       "title": "Add a light to the town",
       "detail": "The town grows as you practice."
@@ -79,7 +115,6 @@
     "confirm": "I donated",
     "mute": "Do not remind me for {{days}} days",
     "thanks": "The light is on. Thank you!",
-    "thanksDetail": "Your support goes to the server and future maintenance.\nThis picture was drawn for you. The next one may be different.",
     "saveCard": "Save the picture",
     "done": "Done",
     "openCard": "View my picture",

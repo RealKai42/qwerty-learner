@@ -1,4 +1,5 @@
 import type { Keepsake } from './keepsake'
+import type { Reason } from './reasons'
 import dayjs from 'dayjs'
 
 /** All practice so far, including the chapter that was just finished. */
@@ -43,6 +44,8 @@ export type DonationHistory = {
   /** Results left before the invitation appeared. */
   deferrals: number
   mutedUntil?: number
+  /** The next invitation gives another reason. */
+  lastReason?: Reason
 }
 
 export const EMPTY_HISTORY: DonationHistory = { supports: [], shown: {}, dismissals: 0, deferrals: 0 }

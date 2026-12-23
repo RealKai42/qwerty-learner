@@ -143,7 +143,10 @@ const themeOf = (d, special) => {
 const ROWS = ['QWERTYUIOP', 'ASDFGHJKL;', 'ZXCVBNM,./']
 const OFF = [0, 0.28, 0.72]
 
-export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beacon = special } = {}) {
+/**
+ * spot 是留给捐赠者的那扇窗：{ label } 让它黑着，旁边写上 label；{ on: true } 让它最后一个亮起来。
+ */
+export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beacon = special, spot } = {}) {
   const P = themeOf(data, special)
   const pt = (x, y, z) => [p2(ox + (x - y) * C * u), p2(oy + (x + y) * S * u - z * u)]
   const poly = (pts, fill, extra = '') =>
@@ -250,7 +253,8 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
     }
     return s
   }
-  const house = (x, y, floors, ci, flip) => {
+  let spotAt
+  const house = (x, y, floors, ci, flip, hasSpot) => {
     const w = 0.66,
       d = 0.62,
       X = x + 0.17,
@@ -260,7 +264,11 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
     let s = box(X, Y, z, w, d, h, P.wall[ci], P.wallL[ci], P.wall[ci])
     for (let f = 0; f < floors; f++)
       for (let i = 0; i < 2; i++) {
-        s += winL(X + 0.1 + i * 0.28, Y + d, z + 0.24 + f * 0.3, 0.17, 0.18, rand() < lit * 0.86)
+        const isLit = rand() < lit * 0.86
+        const isSpot = hasSpot && f === Math.min(floors, 2) - 1 && i === 0
+        const at = [X + 0.1 + i * 0.28, Y + d, z + 0.24 + f * 0.3, 0.17, 0.18]
+        s += winL(...at, isLit && !isSpot)
+        if (isSpot) spotAt = { center: pt(X + 0.185, Y + d, z + 0.33 + f * 0.3), at }
         s += winR(X + w, Y + 0.09 + i * 0.27, z + 0.24 + f * 0.3, 0.16, 0.18, rand() < lit * 0.62)
       }
     const e = 0.07,
@@ -409,6 +417,13 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
     q.flip = rand() < 0.5
     q.t = rand()
   })
+  // 留给捐赠者的窗在最靠后的房子上，前面没有东西挡住。
+  const spotHouse =
+    spot &&
+    order
+      .slice(0, count)
+      .filter((q) => q.kind === 'house')
+      .sort((a, b) => a.x + a.y - b.x - b.y)[0]
   let s = ''
   const bw = 10.95
   s +=
@@ -462,7 +477,8 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
     for (const { q } of items.filter((i) => i.q.y === r)) {
       const isQ = q.ch === 'Q'
       s += isQ ? key(q.x, q.y, 1, P.q, P.qL, P.qR, 'Q', '#fff') : key(q.x, q.y, 1, P.top, P.left, P.right, q.kind ? '' : q.ch, P.letter)
-      if (q.kind === 'house') s += `<g class="grow" style="--g:${order.indexOf(q)}">${house(q.x, q.y, q.f, q.c, q.flip)}</g>`
+      if (q.kind === 'house')
+        s += `<g class="grow" style="--g:${order.indexOf(q)}">${house(q.x, q.y, q.f, q.c, q.flip, q === spotHouse)}</g>`
       if (q.kind === 'tree')
         s += `<g class="grow" style="--g:${order.indexOf(q)}">${
           tree(q.x + 0.34, q.y + 0.4, 0.8 + q.t * 0.3, q.c % 3, q.flip) +
@@ -477,6 +493,27 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
   if (days >= 14) s += tree(1.0, 3.5, 0.8, 1, false)
   if (days >= 30) s += tree(4.0, 3.45, 0.7, 0, true) + tree(4.5, 3.6, 0.55, 2, false)
   if (days >= 60) s += lamp(6.9, 3.5)
+  if (spotAt) {
+    const [X, Y] = spotAt.center
+    if (spot.on) {
+      k = 70
+      s +=
+        `<circle cx="${X}" cy="${Y}" r="${u * 0.42}" fill="${P.glow}" opacity=".32" class="lamp" style="--i:${k}"/>` +
+        winL(...spotAt.at, true)
+    } else {
+      const size = 30
+      // 汉字占一个字宽，字母约占半个。
+      const w = [...spot.label].reduce((sum, c) => sum + (c > '⺀' ? 1 : 0.53), 0) * size + 48
+      const top = Y - u * 1.95
+      s += `<g fill="none" stroke="#fff" stroke-width="4"><path d="M${X} ${Y - 18}V${
+        top + 30
+      }"/><circle cx="${X}" cy="${Y}" r="18"/><circle class="ring" cx="${X}" cy="${Y}" r="18"/></g><rect x="${X - w / 2}" y="${
+        top - 30
+      }" width="${w}" height="66" rx="22" fill="#fff"/><text x="${X}" y="${
+        top + 14
+      }" font-size="${size}" font-weight="500" text-anchor="middle" fill="#23255A">${spot.label}</text>`
+    }
+  }
   return s
 }
 export function townSky(data, special, { w = W, h = H, discX = 806, discY = 588, r = 136, stars = 46, clear = [700, 390] } = {}) {

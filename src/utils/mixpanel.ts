@@ -66,6 +66,8 @@ export type DonationEvent = {
   /** The amount was preselected and the user kept it. */
   isDefaultAmount?: boolean
   isSupporter: boolean
+  /** How the dialog explained the need. None for supporters. */
+  reason?: string
 }
 
 export function recordDonationAction(event: DonationEvent) {

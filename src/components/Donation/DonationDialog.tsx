@@ -1,4 +1,5 @@
 import KeepsakeCard from './KeepsakeCard'
+import ReasonPicture from './ReasonPicture'
 import type { Amount } from './amounts'
 import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, isSpecialAmount } from './amounts'
 import { townArt, townNight } from './art/dialog.js'
@@ -8,6 +9,8 @@ import { loadDonationFonts } from './fonts'
 import styles from './index.module.css'
 import type { Keepsake } from './keepsake'
 import { keepsakeOf, pickDesign, randomSeed } from './keepsake'
+import type { Reason } from './reasons'
+import { pickReason } from './reasons'
 import type { PracticeStats } from './rules'
 import { RULES } from './rules'
 import { readPracticeStats, readPracticedWords } from './stats'
@@ -24,14 +27,12 @@ import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
-import IconChevronDown from '~icons/tabler/chevron-down'
 import IconX from '~icons/tabler/x'
 
 /** Enter and Space do nothing for this long after an invitation appears, in milliseconds. */
 const KEY_GRACE_TIME = 600
 const GOODBYE_TIME = 2400
 const PREPARE_DELAY = 500
-const PROJECT_START = '2021-01-21'
 
 const NO_STATS: PracticeStats = { chapters: 0, words: 0, practiceDays: 0, streak: 0 }
 
@@ -102,8 +103,10 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
   const [history, setHistory] = useAtom(donationHistoryAtom)
   const [isThanks, setIsThanks] = useState(false)
   // The dialog keeps its words when the user becomes a supporter in it.
-  const [{ isSupporter, defaultAmount, offersMute }] = useState(() => ({
+  const [{ isSupporter, supportedDays, reason, defaultAmount, offersMute }] = useState(() => ({
     isSupporter: history.supports.length > 0,
+    supportedDays: dayjs().diff(history.supports.at(-1)?.at, 'day'),
+    reason: history.supports.length > 0 ? undefined : pickReason(history.lastReason, stats),
     defaultAmount: history.supports.at(-1)?.amount ?? (scene?.isMajor ? MILESTONE_AMOUNT : DEFAULT_AMOUNT),
     offersMute: scene !== undefined && history.dismissals >= RULES.offerMuteAfter,
   }))
@@ -132,6 +135,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
       amount: currentAmount,
       isDefaultAmount: currentAmount === defaultAmount,
       isSupporter,
+      reason,
     })
 
   useEffect(() => {
@@ -139,6 +143,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
     if (isRecordedRef.current) return
     isRecordedRef.current = true
     record('show')
+    if (reason) setHistory((old) => ({ ...old, lastReason: reason }))
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -185,8 +190,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
     }
   }
 
-  const isNight = isSpecialAmount(amount)
-  const art = useMemo(() => townArt(toTown(stats), isNight), [stats, isNight])
+  const town = useMemo(() => toTown(stats), [stats])
   const manualTexts = stats.words > 0 ? 'donate.scenes.words' : 'donate.manual'
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
   const values = scene?.values ?? { words: stats.words, days: stats.practiceDays }
@@ -219,7 +223,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
             >
               <Dialog.Panel className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]">
                 {isThanks ? (
-                  <Thanks stats={stats} onSave={() => record('save-card')} onClose={onClose} />
+                  <Thanks stats={stats} reason={reason} onSave={() => record('save-card')} onClose={onClose} />
                 ) : (
                   <>
                     {/* It stays in view when a low window scrolls the dialog. */}
@@ -234,11 +238,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                       </button>
                     </div>
                     <div className="grid min-h-[548px] overflow-hidden rounded-[22px] min-[850px]:grid-cols-[340px_460px]">
-                      <div
-                        aria-hidden
-                        className="relative h-24 overflow-hidden min-[850px]:h-full [&>svg]:absolute [&>svg]:h-full [&>svg]:w-full"
-                        dangerouslySetInnerHTML={{ __html: art }}
-                      />
+                      <ReasonPicture reason={reason} stats={stats} town={town} isSpecial={isSpecialAmount(amount)} />
                       <div className="flex flex-col px-8 pb-5 pt-[26px]">
                         <Dialog.Title
                           className={`text-[25px] font-semibold leading-[1.35] min-[850px]:pr-6 ${
@@ -249,7 +249,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                           {t(`${texts}.title`, values)}
                         </Dialog.Title>
                         <p className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{t(`${texts}.detail`, values)}</p>
-                        <Reasons isSupporter={isSupporter} />
+                        <ReasonText reason={reason} supportedDays={supportedDays} />
 
                         <RadioGroup
                           value={amount}
@@ -331,51 +331,21 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
 }
 
 /** Why the project needs donations, in the words of its author. */
-function Reasons({ isSupporter }: { isSupporter: boolean }) {
+function ReasonText({ reason, supportedDays }: { reason?: Reason; supportedDays: number }) {
   const { t } = useTranslation()
-  const [isOpen, setIsOpen] = useState(false)
-  const principle = t('donate.principle', { days: dayjs().diff(PROJECT_START, 'day') })
-  const toggle = (
-    <button
-      type="button"
-      aria-expanded={isOpen}
-      className="inline-flex items-center gap-0.5 whitespace-nowrap rounded align-baseline text-[13px] text-gray-500 underline decoration-gray-300 underline-offset-4 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-400 dark:decoration-gray-600 dark:hover:text-gray-100"
-      onClick={() => setIsOpen((old) => !old)}
-    >
-      {t('donate.use')}
-      <IconChevronDown className={`h-3.5 w-3.5 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
-    </button>
-  )
+  const today = !reason && supportedDays < 1 ? 'Today' : ''
+  const texts = `donate.reasons.${reason ?? 'again'}`
   return (
-    <div className="mt-3 text-[15px] leading-[1.6]">
-      {isSupporter ? (
-        <p className="whitespace-pre-line">
-          {t('donate.askAgain')} {toggle}
-        </p>
-      ) : (
-        <>
-          <p className="font-medium tabular-nums">{principle}</p>
-          <p className="mt-1.5 text-gray-600 dark:text-gray-300">
-            {t('donate.cost')} {toggle}
-          </p>
-        </>
-      )}
-      {isOpen && (
-        <div className="mt-2 space-y-1 rounded-lg bg-gray-100 px-3 py-2 text-[13px] leading-[1.7] text-gray-600 dark:bg-gray-700 dark:text-gray-200">
-          {isSupporter && (
-            <>
-              <p>{principle}</p>
-              <p>{t('donate.cost')}</p>
-            </>
-          )}
-          <p>{t('donate.useDetail')}</p>
-        </div>
-      )}
+    <div className="mt-3">
+      <p className="text-[17px] font-semibold leading-[1.5]">{t(`${texts}.title${today}`, { days: supportedDays })}</p>
+      <p className="mt-1 text-[15px] leading-[1.65] text-gray-600 dark:text-gray-300">{t(`${texts}.detail${today}`)}</p>
     </div>
   )
 }
 
 type ThanksProps = {
+  /** None for people who were supporters before. */
+  reason?: Reason
   stats: PracticeStats
   onSave: () => void
   onClose: () => void
@@ -385,7 +355,7 @@ const NIGHT_BUTTON =
   'flex h-10 items-center justify-center whitespace-nowrap rounded-[10px] px-[18px] text-[15px] font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC94D] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1B1D4F] disabled:opacity-60'
 
 /** The town at night lights up its windows, and the picture of the last donation comes in. */
-function Thanks({ stats, onSave, onClose }: ThanksProps) {
+function Thanks({ reason, stats, onSave, onClose }: ThanksProps) {
   const { t } = useTranslation()
   const [history] = useAtom(donationHistoryAtom)
   const [saving, setSaving] = useState<'no' | 'yes' | 'failed'>('no')
@@ -394,7 +364,10 @@ function Thanks({ stats, onSave, onClose }: ThanksProps) {
 
   const support = history.supports.at(-1)
   const isSpecial = isSpecialAmount(support?.amount)
-  const night = useMemo(() => townNight(toTown(stats), isSpecial), [stats, isSpecial])
+  const night = useMemo(
+    () => townNight(toTown(stats), isSpecial, reason === 'light' ? { on: true } : undefined),
+    [stats, isSpecial, reason],
+  )
   const card = useMemo(() => {
     if (!support) return null
     const keepsake = keepsakeOf(support, stats)
@@ -436,7 +409,9 @@ function Thanks({ stats, onSave, onClose }: ThanksProps) {
         <Dialog.Title className={`text-[38px] font-semibold leading-[1.35] [&:lang(en)]:text-[28px] ${styles.title}`}>
           {t('donate.thanks')}
         </Dialog.Title>
-        <p className="mt-3 whitespace-pre-line text-[15px] leading-[1.75] text-white/90">{t('donate.thanksDetail')}</p>
+        <p className="mt-3 whitespace-pre-line text-[15px] leading-[1.75] text-white/90">
+          {t(`donate.reasons.${reason ?? 'again'}.thanks`)}
+        </p>
         <div className="mt-5">
           {saving === 'failed' && (
             <p role="alert" className="mb-2 text-sm text-[#FFD261]">
@@ -471,7 +446,7 @@ function Thanks({ stats, onSave, onClose }: ThanksProps) {
 /** A short word for people who leave without a donation. It does not take the focus or the keys. */
 function Goodbye({ stats }: { stats: PracticeStats }) {
   const { t } = useTranslation()
-  const art = useMemo(() => townArt(toTown(stats), true), [stats])
+  const art = useMemo(() => townArt(toTown(stats), { night: true, beacon: true }), [stats])
   return (
     <div className="pointer-events-none fixed inset-x-0 bottom-6 z-50 flex justify-center px-4">
       <div
