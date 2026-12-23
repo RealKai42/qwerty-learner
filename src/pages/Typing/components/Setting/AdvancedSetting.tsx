@@ -16,8 +16,10 @@ import { Switch } from '@headlessui/react'
 import * as Slider from '@radix-ui/react-slider'
 import { useAtom, useAtomValue } from 'jotai'
 import { useCallback } from 'react'
+import { useTranslation } from 'react-i18next'
 
 export default function AdvancedSetting() {
+  const { t } = useTranslation()
   const [randomConfig, setRandomConfig] = useAtom(randomConfigAtom)
   const [isShowPrevAndNextWord, setIsShowPrevAndNextWord] = useAtom(isShowPrevAndNextWordAtom)
   const [isIgnoreCase, setIsIgnoreCase] = useAtom(isIgnoreCaseAtom)
@@ -70,87 +72,85 @@ export default function AdvancedSetting() {
     <SettingScroll>
       <div className={styles.tabContent}>
         <div className={styles.section}>
-          <span className={styles.sectionLabel}>章节乱序</span>
-          <span className={styles.sectionDescription}>开启后，每次练习章节中单词会随机排序。下一章节生效</span>
+          <span className={styles.sectionLabel}>{t('settings.advanced.random')}</span>
+          <span className={styles.sectionDescription}>{t('settings.advanced.randomDescription')}</span>
           <div className={styles.switchBlock}>
             <Switch checked={randomConfig.isOpen} onChange={onToggleRandom} className="switch-root">
               <span aria-hidden="true" className="switch-thumb" />
             </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`随机已${
-              randomConfig.isOpen ? '开启' : '关闭'
-            }`}</span>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">
+              {t(randomConfig.isOpen ? 'status.random.on' : 'status.random.off')}
+            </span>
           </div>
           {currentLanguage === 'romaji' && (
             <div className={styles.section}>
-              <span className={styles.sectionLabel}>罗马音注音显示</span>
-              <span className={styles.sectionDescription}>
-                切换平文式（shi、chi、tsu）或训令式（si、ti、tu）注音显示。两种输入始终兼容，也可混用。
-              </span>
+              <span className={styles.sectionLabel}>{t('settings.advanced.romaji')}</span>
+              <span className={styles.sectionDescription}>{t('settings.advanced.romajiDescription')}</span>
               <div className={styles.switchBlock}>
                 <Switch
                   checked={isKunreiShikiEnabled}
                   onChange={setIsKunreiShikiEnabled}
-                  aria-label="使用训令式注音显示"
+                  aria-label={t('settings.advanced.useKunrei')}
                   className="switch-root"
                 >
                   <span aria-hidden="true" className="switch-thumb" />
                 </Switch>
                 <span className="text-right text-xs font-normal leading-tight text-gray-600">
-                  {isKunreiShikiEnabled ? '训令式' : '平文式'}
+                  {t(isKunreiShikiEnabled ? 'settings.advanced.kunrei' : 'settings.advanced.hepburn')}
                 </span>
               </div>
             </div>
           )}
         </div>
         <div className={styles.section}>
-          <span className={styles.sectionLabel}>练习时展示上一个/下一个单词</span>
-          <span className={styles.sectionDescription}>开启后，练习中会在上方展示上一个/下一个单词</span>
+          <span className={styles.sectionLabel}>{t('settings.advanced.neighbors')}</span>
+          <span className={styles.sectionDescription}>{t('settings.advanced.neighborsDescription')}</span>
           <div className={styles.switchBlock}>
             <Switch checked={isShowPrevAndNextWord} onChange={onToggleLastAndNextWord} className="switch-root">
               <span aria-hidden="true" className="switch-thumb" />
             </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`展示单词已${
-              isShowPrevAndNextWord ? '开启' : '关闭'
-            }`}</span>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">
+              {t(isShowPrevAndNextWord ? 'status.showWords.on' : 'status.showWords.off')}
+            </span>
           </div>
         </div>
         <div className={styles.section}>
-          <span className={styles.sectionLabel}>输错后保留输入</span>
-          <span className={styles.sectionDescription}>开启后，输错时不会清空，可以按退格键修改，全部正确后进入下一个单词</span>
+          <span className={styles.sectionLabel}>{t('settings.advanced.keepInput')}</span>
+          <span className={styles.sectionDescription}>{t('settings.advanced.keepInputDescription')}</span>
           <div className={styles.switchBlock}>
             <Switch
               checked={errorHandleConfig.type === 'continue'}
               onChange={(checked: boolean) => setErrorHandleConfig((old) => ({ ...old, type: checked ? 'continue' : 'clear' }))}
-              aria-label="输错后保留输入"
+              aria-label={t('settings.advanced.keepInput')}
               className="switch-root"
             >
               <span aria-hidden="true" className="switch-thumb" />
             </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`保留输入已${
-              errorHandleConfig.type === 'continue' ? '开启' : '关闭'
-            }`}</span>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">
+              {t(errorHandleConfig.type === 'continue' ? 'status.keepInput.on' : 'status.keepInput.off')}
+            </span>
           </div>
         </div>
         <div className={styles.section}>
-          <span className={styles.sectionLabel}>完成单词后停顿</span>
-          <span className={styles.sectionDescription}>开启后，输入正确会停顿一会儿再进入下一个单词，按空格可以直接继续</span>
+          <span className={styles.sectionLabel}>{t('settings.advanced.pause')}</span>
+          <span className={styles.sectionDescription}>{t('settings.advanced.pauseDescription')}</span>
           <div className={styles.switchBlock}>
             <Switch
               checked={completionPauseConfig.isOpen}
               onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpen: checked }))}
-              aria-label="完成单词后停顿"
+              aria-label={t('settings.advanced.pause')}
               className="switch-root"
             >
               <span aria-hidden="true" className="switch-thumb" />
             </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`停顿已${
-              completionPauseConfig.isOpen ? '开启' : '关闭'
-            }`}</span>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">
+              {t(completionPauseConfig.isOpen ? 'status.pause.on' : 'status.pause.off')}
+            </span>
           </div>
           {completionPauseConfig.isOpen && (
             <>
               <div className={styles.block}>
-                <span className={styles.blockLabel}>停顿时长</span>
+                <span className={styles.blockLabel}>{t('settings.advanced.pauseDuration')}</span>
                 <div className="flex h-5 w-full items-center justify-between">
                   <Slider.Root
                     value={[completionPauseConfig.duration]}
@@ -163,68 +163,70 @@ export default function AdvancedSetting() {
                     <Slider.Track>
                       <Slider.Range />
                     </Slider.Track>
-                    <Slider.Thumb aria-label="停顿时长" />
+                    <Slider.Thumb aria-label={t('settings.advanced.pauseDuration')} />
                   </Slider.Root>
                   <span className="ml-4 w-10 text-xs font-normal text-gray-600 dark:text-gray-400">
-                    {completionPauseConfig.duration / 1000} 秒
+                    {t('settings.advanced.seconds', { seconds: completionPauseConfig.duration / 1000 })}
                   </span>
                 </div>
               </div>
               <div className={styles.block}>
-                <span className={styles.blockLabel}>停顿时再读一遍单词</span>
-                {!isPronunciationOpen && <span className="text-xs text-gray-600 dark:text-gray-400">单词发音已关闭，打开发音后生效</span>}
+                <span className={styles.blockLabel}>{t('settings.advanced.pauseRead')}</span>
+                {!isPronunciationOpen && (
+                  <span className="text-xs text-gray-600 dark:text-gray-400">{t('settings.advanced.pauseReadDisabled')}</span>
+                )}
               </div>
               <div className={styles.switchBlock}>
                 <Switch
                   checked={completionPauseConfig.isOpenPronunciation}
                   disabled={!isPronunciationOpen}
                   onChange={(checked: boolean) => setCompletionPauseConfig((old) => ({ ...old, isOpenPronunciation: checked }))}
-                  aria-label="停顿时再读一遍单词"
+                  aria-label={t('settings.advanced.pauseRead')}
                   className="switch-root"
                 >
                   <span aria-hidden="true" className="switch-thumb" />
                 </Switch>
-                <span className="text-right text-xs font-normal leading-tight text-gray-600">{`朗读已${
-                  completionPauseConfig.isOpenPronunciation ? '开启' : '关闭'
-                }`}</span>
+                <span className="text-right text-xs font-normal leading-tight text-gray-600">
+                  {t(completionPauseConfig.isOpenPronunciation ? 'status.readAgain.on' : 'status.readAgain.off')}
+                </span>
               </div>
             </>
           )}
         </div>
         <div className={styles.section}>
-          <span className={styles.sectionLabel}>是否忽略大小写</span>
-          <span className={styles.sectionDescription}>开启后，输入时不区分大小写，如输入“hello”和“Hello”都会被认为是正确的</span>
+          <span className={styles.sectionLabel}>{t('settings.advanced.ignoreCase')}</span>
+          <span className={styles.sectionDescription}>{t('settings.advanced.ignoreCaseDescription')}</span>
           <div className={styles.switchBlock}>
             <Switch checked={isIgnoreCase} onChange={onToggleIgnoreCase} className="switch-root">
               <span aria-hidden="true" className="switch-thumb" />
             </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`忽略大小写已${
-              isIgnoreCase ? '开启' : '关闭'
-            }`}</span>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">
+              {t(isIgnoreCase ? 'status.ignoreCase.on' : 'status.ignoreCase.off')}
+            </span>
           </div>
         </div>
         <div className={styles.section}>
-          <span className={styles.sectionLabel}>是否允许选择文本</span>
-          <span className={styles.sectionDescription}>开启后，可以通过鼠标选择文本 </span>
+          <span className={styles.sectionLabel}>{t('settings.advanced.selectText')}</span>
+          <span className={styles.sectionDescription}>{t('settings.advanced.selectTextDescription')} </span>
           <div className={styles.switchBlock}>
             <Switch checked={isTextSelectable} onChange={onToggleTextSelectable} className="switch-root">
               <span aria-hidden="true" className="switch-thumb" />
             </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`选择文本已${
-              isTextSelectable ? '开启' : '关闭'
-            }`}</span>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">
+              {t(isTextSelectable ? 'status.selectText.on' : 'status.selectText.off')}
+            </span>
           </div>
         </div>
         <div className={styles.section}>
-          <span className={styles.sectionLabel}>是否允许默写模式下显示提示</span>
-          <span className={styles.sectionDescription}>开启后，可以通过鼠标 hover 单词显示正确答案 </span>
+          <span className={styles.sectionLabel}>{t('settings.advanced.showHint')}</span>
+          <span className={styles.sectionDescription}>{t('settings.advanced.showHintDescription')} </span>
           <div className={styles.switchBlock}>
             <Switch checked={isShowAnswerOnHover} onChange={onToggleShowAnswerOnHover} className="switch-root">
               <span aria-hidden="true" className="switch-thumb" />
             </Switch>
-            <span className="text-right text-xs font-normal leading-tight text-gray-600">{`显示提示已${
-              isShowAnswerOnHover ? '开启' : '关闭'
-            }`}</span>
+            <span className="text-right text-xs font-normal leading-tight text-gray-600">
+              {t(isShowAnswerOnHover ? 'status.showHint.on' : 'status.showHint.off')}
+            </span>
           </div>
         </div>
       </div>

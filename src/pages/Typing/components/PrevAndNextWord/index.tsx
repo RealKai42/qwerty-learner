@@ -4,10 +4,12 @@ import { currentDictInfoAtom, hotkeyConfigAtom, wordDictationConfigAtom } from '
 import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useMemo } from 'react'
+import { useTranslation } from 'react-i18next'
 import IconPrev from '~icons/tabler/arrow-narrow-left'
 import IconNext from '~icons/tabler/arrow-narrow-right'
 
 export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
+  const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
 
@@ -38,7 +40,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
   return (
     <>
       {word ? (
-        <Tooltip content={withHotkey(type === 'prev' ? '上一个单词' : '下一个单词', hotkey)}>
+        <Tooltip content={withHotkey(t(type === 'prev' ? 'hotkeys.actions.prevWord' : 'hotkeys.actions.nextWord'), hotkey)}>
           <div
             onClick={onClickWord}
             className="flex max-w-xs cursor-pointer select-none items-center text-gray-700 opacity-60 duration-200 ease-in-out hover:opacity-100 dark:text-gray-400"

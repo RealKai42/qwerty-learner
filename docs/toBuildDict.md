@@ -110,6 +110,8 @@
 `length` 是词典的单词数量（可以通过运行脚本 `scripts/update-dict-size.js` 来自动计算）  
 `language` 表示词典的语言
 
+界面切换为英文时，会显示 `src/locales/en/dictionaries.json` 中的英文名称和描述。你可以在其中用词典的 `id` 添加 `name` 和 `description`，不添加则显示原文。
+
 ### 1.4 测试 🧪
 
 使用 yarn 指令安装依赖，然后使用 yarn dev 启动开发服务器，访问 "http://localhost:5173"

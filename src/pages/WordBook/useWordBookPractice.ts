@@ -1,3 +1,4 @@
+import { getDictionaryName } from '@/i18n/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
 import { WORD_BOOK_ID, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { ChapterProgress } from '@/typings'
@@ -39,7 +40,7 @@ export function useWordBookPractice() {
         dictId: currentDictId,
         chapter,
         progress,
-        name: `${currentDictInfo.name} ${getChapterName(currentDictInfo, chapter)}`,
+        name: `${getDictionaryName(currentDictInfo)} ${getChapterName(currentDictInfo, chapter)}`,
       }
       setPractice((old) => ({ words, previous: isPracticing ? old.previous : place }))
       open(WORD_BOOK_ID, 0, null)

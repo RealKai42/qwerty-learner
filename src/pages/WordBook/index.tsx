@@ -11,6 +11,7 @@ import { formatHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useEffect, useMemo, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
+import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconPrev from '~icons/tabler/chevron-left'
 import IconNext from '~icons/tabler/chevron-right'
@@ -19,19 +20,8 @@ import IconX from '~icons/tabler/x'
 const ITEM_PER_PAGE = 20
 const UNDO_DURATION = 6000
 
-const LANGUAGE_NAMES: Record<LanguageType, string> = {
-  en: '英语',
-  code: 'Code',
-  romaji: '日语（罗马音）',
-  ja: '日语',
-  zh: '中文',
-  de: '德语',
-  kk: '哈萨克语',
-  hapin: '哈萨克语（哈拼）',
-  id: '印尼语',
-}
-
 export default function WordBookPage() {
+  const { t } = useTranslation()
   const allEntries = useWordBook()
   const navigate = useNavigate()
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleWordBook
@@ -77,30 +67,42 @@ export default function WordBookPage() {
     <Layout>
       <div className="relative flex w-full max-w-5xl flex-1 flex-col overflow-hidden px-8 pb-2 pt-10">
         <div className="flex items-center gap-3 px-2">
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">生词本</h1>
-          {entries.length > 0 && <span className="text-sm text-gray-500 dark:text-gray-400">{entries.length} 词</span>}
+          <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">{t('wordBook.title')}</h1>
+          {entries.length > 0 && (
+            <span className="text-sm text-gray-500 dark:text-gray-400">{t('wordBook.count', { count: entries.length })}</span>
+          )}
           <div className="ml-auto flex items-center gap-1">
             {previous && (
               <button type="button" className={TEXT_BUTTON} onClick={goBack}>
-                回到 {previous.name}
+                {t('wordBook.backTo', { name: previous.name })}
               </button>
             )}
             {entries.length > 0 && (
               <>
                 <ExportButton entries={entries} />
                 <button type="button" className={PRIMARY_BUTTON} onClick={() => start(entries)}>
-                  开始练习
+                  {t('wordBook.practice')}
                 </button>
               </>
             )}
-            <button type="button" aria-label="关闭生词本" title="关闭（Esc）" onClick={close} className={`ml-2 ${ICON_BUTTON}`}>
+            <button
+              type="button"
+              aria-label={t('wordBook.close')}
+              title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
+              onClick={close}
+              className={`ml-2 ${ICON_BUTTON}`}
+            >
               <IconX className="h-5 w-5" />
             </button>
           </div>
         </div>
 
         {languages.length > 1 && (
-          <div role="group" aria-label="语言" className="mx-2 mt-4 flex w-fit gap-0.5 rounded-lg bg-gray-200/60 p-0.5 dark:bg-gray-800">
+          <div
+            role="group"
+            aria-label={t('wordBook.language')}
+            className="mx-2 mt-4 flex w-fit gap-0.5 rounded-lg bg-gray-200/60 p-0.5 dark:bg-gray-800"
+          >
             {languages.map((item) => (
               <button
                 key={item}
@@ -116,17 +118,17 @@ export default function WordBookPage() {
                     : 'text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
                 }`}
               >
-                {LANGUAGE_NAMES[item]}
+                {t(`wordBook.languages.${item}`)}
               </button>
             ))}
           </div>
         )}
 
-        {allEntries === null && <Message title="无法读取生词本" detail="请检查浏览器是否允许本站存储数据，然后刷新页面。" />}
+        {allEntries === null && <Message title={t('wordBook.unavailable')} detail={t('wordBook.unavailableDetail')} />}
         {allEntries?.length === 0 && (
           <Message
-            title="还没有收藏单词"
-            detail={`练习时点击单词旁的书签图标${hotkey && `，或按 ${formatHotkey(hotkey)}`}，就能把单词加进来。`}
+            title={t('wordBook.empty')}
+            detail={hotkey ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) }) : t('wordBook.emptyDetail')}
           />
         )}
 
@@ -142,8 +144,17 @@ export default function WordBookPage() {
               ))}
             </ul>
             {totalPages > 1 && (
-              <nav aria-label="分页" className="flex items-center justify-center gap-2 pt-2 text-sm text-gray-600 dark:text-gray-300">
-                <button type="button" aria-label="上一页" disabled={page === 1} onClick={() => setPage(page - 1)} className={ICON_BUTTON}>
+              <nav
+                aria-label={t('wordBook.pagination')}
+                className="flex items-center justify-center gap-2 pt-2 text-sm text-gray-600 dark:text-gray-300"
+              >
+                <button
+                  type="button"
+                  aria-label={t('wordBook.previousPage')}
+                  disabled={page === 1}
+                  onClick={() => setPage(page - 1)}
+                  className={ICON_BUTTON}
+                >
                   <IconPrev />
                 </button>
                 <span className="tabular-nums">
@@ -151,7 +162,7 @@ export default function WordBookPage() {
                 </span>
                 <button
                   type="button"
-                  aria-label="下一页"
+                  aria-label={t('wordBook.nextPage')}
                   disabled={page === totalPages}
                   onClick={() => setPage(page + 1)}
                   className={ICON_BUTTON}
@@ -166,13 +177,13 @@ export default function WordBookPage() {
         <div role="status" className="pointer-events-none absolute inset-x-0 bottom-14 flex justify-center">
           {removed && (
             <div className="pointer-events-auto flex max-w-md items-center gap-3 rounded-lg bg-gray-800 py-2 pl-4 pr-2 text-sm text-white shadow-lg dark:bg-gray-700">
-              <span className="truncate">已移出「{removed.name}」</span>
+              <span className="truncate">{t('wordBook.removed', { word: removed.name })}</span>
               <button
                 type="button"
                 onClick={undo}
                 className="shrink-0 rounded-md px-2 py-1 font-medium text-indigo-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
               >
-                撤销
+                {t('wordBook.undo')}
               </button>
             </div>
           )}

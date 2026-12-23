@@ -1,0 +1,1419 @@
+{
+  "tags": {
+    "其他": "Other",
+    "人教版": "PEP",
+    "冀教版": "Jijiao",
+    "北师大": "BNU",
+    "上海版": "Shanghai",
+    "专业英语": "Professional English",
+    "基础": "Basic",
+    "五十音": "Kana",
+    "平假名": "Hiragana",
+    "片假名": "Katakana",
+    "基础词汇": "Basic vocabulary",
+    "外研版": "FLTRP",
+    "大学英语": "College English",
+    "少儿编程": "Coding for kids",
+    "新概念英语": "New Concept",
+    "牛津版": "Oxford",
+    "生物": "Biology",
+    "老文字": "Arabic script",
+    "哈拼": "Hapin",
+    "考研": "Kaoyan",
+    "自考英语二": "Self-study exam English II",
+    "航空": "Aviation",
+    "西里尔字母": "Cyrillic script",
+    "译林版": "Yilin",
+    "课外词汇": "Extracurricular",
+    "通用": "General",
+    "机考SAT": "Digital SAT",
+    "真题词汇": "Past papers"
+  },
+  "dictionaries": {
+    "926": {
+      "name": "Kaoyan 926 words",
+      "description": "926 core words"
+    },
+    "cet4": {
+      "description": "College English Test Band 4 (CET-4)"
+    },
+    "cet6": {
+      "description": "College English Test Band 6 (CET-6)"
+    },
+    "cet6-high-freq": {
+      "name": "CET-6 high-frequency words",
+      "description": "High-frequency words from past CET-6 papers, most frequent first"
+    },
+    "xinghuoqiaoji_4": {
+      "name": "CET-4 memory tricks",
+      "description": "CET-4 memory tricks"
+    },
+    "xinghuoqiaoji_6": {
+      "name": "CET-6 memory tricks",
+      "description": "CET-6 memory tricks"
+    },
+    "cet4-sub": {
+      "description": "Vocabulary by Subtraction: CET-4"
+    },
+    "cet6-sub": {
+      "description": "Vocabulary by Subtraction: CET-6"
+    },
+    "kaoyan": {
+      "name": "Kaoyan",
+      "description": "Vocabulary for China's graduate entrance exam (Kaoyan)"
+    },
+    "kaoyan_2024": {
+      "name": "Kaoyan 2024",
+      "description": "Vocabulary for China's 2024 graduate entrance exam (Kaoyan)"
+    },
+    "kaoyanshanguo_2023": {
+      "name": "Kaoyan Shanguo 2023",
+      "description": "High, medium and low frequency words, 2023"
+    },
+    "dancimimi_1": {
+      "name": "Secrets of Words: Eng. I",
+      "description": "Secrets of Words: English I"
+    },
+    "dancimimi_2": {
+      "name": "Secrets of Words: Eng. II",
+      "description": "Secrets of Words: English II"
+    },
+    "2024HongBao T1": {
+      "name": "Kaoyan 2024 hongbaoshu (1)",
+      "description": "Must-know words from the 2024 hongbaoshu, part 1"
+    },
+    "2024HongBao T2": {
+      "name": "Kaoyan 2024 hongbaoshu (2)",
+      "description": "Must-know words from the 2024 hongbaoshu, part 2"
+    },
+    "hongbaoshu-2026": {
+      "name": "Kaoyan 2026 hongbaoshu",
+      "description": "Kaoyan 2026: must-know, basic and extra words"
+    },
+    "English_II": {
+      "name": "English II word book",
+      "description": "Word book for Kaoyan English II"
+    },
+    "kaoyanshanguo2025": {
+      "name": "Kaoyan shanguo 2025",
+      "description": "Kaoyan shanguo 2025"
+    },
+    "level4": {
+      "name": "TEM-4",
+      "description": "Test for English Majors Band 4"
+    },
+    "level8": {
+      "name": "TEM-8",
+      "description": "Test for English Majors Band 8"
+    },
+    "archVocabulary": {
+      "name": "Architecture English",
+      "description": "Vocabulary for university architecture courses"
+    },
+    "Geophysics1988": {
+      "name": "Geophysics terms",
+      "description": "Geophysics terms, 1988"
+    },
+    "itVocabulary": {
+      "name": "Computer science English",
+      "description": "Vocabulary for university computer science courses"
+    },
+    "pets3": {
+      "description": "Common words in the Public English Test System"
+    },
+    "pets3-2023": {
+      "description": "Common words in the Public English Test System"
+    },
+    "self-study_English1": {
+      "name": "Self-study exam 1800",
+      "description": "1800 frequent words for the self-study exam"
+    },
+    "self-study_English2": {
+      "name": "English II frequent words",
+      "description": "Frequent words for self-study exam English II"
+    },
+    "self-study_English3": {
+      "name": "English II all words",
+      "description": "Complete word book for self-study exam English II (00015)"
+    },
+    "coca_20000": {
+      "name": "COCA 20000",
+      "description": "COCA 20000"
+    },
+    "common5000": {
+      "name": "5000 common English words",
+      "description": "The 5000 most common words in the COCA corpus, with Chinese translations"
+    },
+    "adult self-study examination": {
+      "name": "College-to-bachelor exam",
+      "description": "College-to-bachelor exam"
+    },
+    "zhuan-cha-ben-ying-yu": {
+      "name": "Zhuanchaben English",
+      "description": "Vocabulary for Guangdong's college-to-bachelor exam"
+    },
+    "zhuan-sheng-ben-xue-shi": {
+      "name": "College-to-bachelor degree",
+      "description": "English for the college-to-bachelor degree exam"
+    },
+    "Oxford5000": {
+      "name": "Oxford 5000",
+      "description": "Oxford 5000"
+    },
+    "Merriam_Webster_sVocabularyBuilder": {
+      "name": "Merriam-Webster word roots",
+      "description": "Merriam-Webster word roots"
+    },
+    "tingshuokaoshi": {
+      "name": "Listening & speaking exam",
+      "description": "Common words from 16 listening and speaking exam scenarios"
+    },
+    "TOEFL_ZhangHongYan": {
+      "name": "TOEFL by ZhangHongYan",
+      "description": "TOEFL words by ZhangHongYan, grouped by topic"
+    },
+    "2025KaoYanHongBaoShu": {
+      "name": "Kaoyan 2025 hongbaoshu",
+      "description": "Kaoyan 2025 hongbaoshu"
+    },
+    "3000_ClassRoom_English_Words": {
+      "name": "College-to-bachelor 3000",
+      "description": "Vocabulary for the college-to-bachelor exam"
+    },
+    "frequently_used_words01": {
+      "name": "Top words, level 1",
+      "description": "Very frequent words, level 1"
+    },
+    "frequently_used_words02": {
+      "name": "Top words, level 2",
+      "description": "Very frequent words, level 2"
+    },
+    "frequently_used_words03": {
+      "name": "Top words, level 3",
+      "description": "Very frequent words, level 3"
+    },
+    "roger": {
+      "description": "Everyday English for study and work"
+    },
+    "pet-2024": {
+      "description": "Cambridge English, 2024"
+    },
+    "gmat": {
+      "description": "GMAT vocabulary"
+    },
+    "gre": {
+      "description": "GRE vocabulary"
+    },
+    "gre1500": {
+      "name": "GRE 1500 key words by fen",
+      "description": "High-frequency words shared by GRE and TEM-8"
+    },
+    "gre3000": {
+      "description": "GRE 3000 vocabulary"
+    },
+    "GRE-computer-based-test": {
+      "name": "GRE recalled test words",
+      "description": "GRE recalled test words"
+    },
+    "ZaiYaoNiMing_GRE3000": {
+      "name": "GRE 3000 (Zai Yao Ni Ming)",
+      "description": "GRE 3000 (Zai Yao Ni Ming), new edition with parts of speech"
+    },
+    "GRE_equivalent": {
+      "name": "GRE equivalent words",
+      "description": "GRE equivalent words"
+    },
+    "GRE_ciyileiji": {
+      "name": "GRE words by topic",
+      "description": "GRE words by topic"
+    },
+    "biomedical-terms": {
+      "name": "Biomedical English",
+      "description": "Biomedical English"
+    },
+    "aviation": {
+      "name": "Aviation English",
+      "description": "Aviation, travel and airport words, covering security, service, customs and quarantine"
+    },
+    "IELTS_tinglichangjing": {
+      "name": "IELTS Listening scenarios",
+      "description": "IELTS Listening scenarios"
+    },
+    "liuxialai-ielts-listening-highfreq": {
+      "name": "IELTS Listening: Liu Xialai",
+      "description": "IELTS Listening frequent words by Liu Xialai"
+    },
+    "ielts_disorder": {
+      "name": "IELTS complete, shuffled",
+      "description": "IELTS complete, shuffled"
+    },
+    "ielts_order": {
+      "name": "IELTS complete, in order",
+      "description": "IELTS complete, in order"
+    },
+    "ielts": {
+      "description": "IELTS vocabulary"
+    },
+    "heqiong": {
+      "name": "IELTS Listening: heQiong",
+      "description": "IELTS Listening must-know words by heQiong (mixed test)"
+    },
+    "ieltsWang3": {
+      "name": "IELTS wang C3",
+      "description": "IELTS Listening corpus: special nouns"
+    },
+    "ieltsWang4": {
+      "name": "IELTS wang C4",
+      "description": "IELTS Listening corpus: adjectives and adverbs"
+    },
+    "ieltsWang5": {
+      "name": "IELTS wang C5",
+      "description": "Corpus for practicing elision and linking"
+    },
+    "ieltsWang11": {
+      "name": "IELTS wang C11",
+      "description": "Mixed test"
+    },
+    "DuckCircle_IELTS": {
+      "name": "IELTS core: DuckCircle",
+      "description": "IELTS core words by DuckCircle"
+    },
+    "IELTSVocabularyBible": {
+      "name": "IELTS Vocabulary Bible",
+      "description": "IELTS Vocabulary Bible"
+    },
+    "ielts-leonwang-22": {
+      "name": "IELTS Bible by chapter",
+      "description": "IELTS Vocabulary Bible, following the 22 topics of the book in sections of 20 words"
+    },
+    "ielts-reading-test-points": {
+      "name": "IELTS Reading key words",
+      "description": "High-frequency IELTS Reading words and their synonyms"
+    },
+    "IELTS-807": {
+      "name": "IELTS wanglu 807",
+      "description": "IELTS wanglu 807"
+    },
+    "ielts-real-high": {
+      "name": "IELTS real words, frequent",
+      "description": "IELTS real words (high frequency)"
+    },
+    "ielts-real-5": {
+      "name": "IELTS real words 5",
+      "description": "IELTS real words (seen 5 times, and variants)"
+    },
+    "ielts-real-4": {
+      "name": "IELTS real words 4",
+      "description": "IELTS real words (seen 4 times, and variants)"
+    },
+    "ielts-real-3": {
+      "name": "IELTS real words 3",
+      "description": "IELTS real words (seen 3 times, and variants)"
+    },
+    "ielts-real-2": {
+      "name": "IELTS real words 2",
+      "description": "IELTS real words (seen twice, and variants)"
+    },
+    "ielts-real-1": {
+      "name": "IELTS real words 1",
+      "description": "IELTS real words (seen once, and variants)"
+    },
+    "IELTS9988wangyong": {
+      "name": "IELTS 9988 wangyong",
+      "description": "IELTS 9988 wangyong"
+    },
+    "IELTSKingLu807": {
+      "name": "IELTS wanglu807, 2nd ed.",
+      "description": "IELTS Listening wanglu807, 2nd edition"
+    },
+    "IELTSXDF7000": {
+      "name": "IELTS 7000 in 100 sentences",
+      "description": "Word list of the XDF book “7000 IELTS words in 100 sentences”"
+    },
+    "IELTS-oral-900": {
+      "name": "IELTS Speaking 900 (beta)",
+      "description": "900 IELTS Speaking sentences. Make the word font smaller in Settings first"
+    },
+    "IELTS-listening-NeworientalDirect-Task1": {
+      "name": "XDF Listening, day 1",
+      "description": "XDF IELTS Listening, intermediate, day 1"
+    },
+    "IELTS-listening-NeworientalDirect-Task2": {
+      "name": "XDF Listening, day 2",
+      "description": "XDF IELTS Listening, intermediate, day 2"
+    },
+    "IELTS-listening-NeworientalDirect-Task3": {
+      "name": "XDF Listening, day 3",
+      "description": "XDF IELTS Listening, intermediate, day 3"
+    },
+    "IELTS-listening-NeworientalDirect-Task4": {
+      "name": "XDF Listening, day 4",
+      "description": "XDF IELTS Listening, intermediate, day 4"
+    },
+    "IELTS-listening-NeworientalDirect-Task5": {
+      "name": "XDF Listening, day 5",
+      "description": "XDF IELTS Listening, intermediate, day 5"
+    },
+    "IELTS-listening-NeworientalDirect-Task6": {
+      "name": "XDF Listening, day 6",
+      "description": "XDF IELTS Listening, intermediate, day 6"
+    },
+    "IELTS-listening-NeworientalDirect-Task7": {
+      "name": "XDF Listening, day 7",
+      "description": "XDF IELTS Listening, intermediate, day 7"
+    },
+    "IELTS-listening-NeworientalDirect-Task8": {
+      "name": "XDF Listening, day 8",
+      "description": "XDF IELTS Listening, intermediate, day 8"
+    },
+    "IELTS-listening-NeworientalDirect-Task9": {
+      "name": "XDF Listening, day 9",
+      "description": "XDF IELTS Listening, intermediate, day 9"
+    },
+    "IELTS-listening-NeworientalDirect-Task10": {
+      "name": "XDF Listening, day 10",
+      "description": "XDF IELTS Listening, intermediate, day 10"
+    },
+    "IELTS-listening-NeworientalDirect-Task11": {
+      "name": "XDF Listening, day 11",
+      "description": "XDF IELTS Listening, intermediate, day 11"
+    },
+    "IELTS-listening-NeworientalDirect-Task12": {
+      "name": "XDF Listening, day 12",
+      "description": "XDF IELTS Listening, intermediate, day 12"
+    },
+    "IELTS-listening-NeworientalDirect-Task13": {
+      "name": "XDF Listening, day 13",
+      "description": "XDF IELTS Listening, intermediate, day 13"
+    },
+    "IELTS-listening-NeworientalDirect-Task14": {
+      "name": "XDF Listening, day 14",
+      "description": "XDF IELTS Listening, intermediate, day 14"
+    },
+    "IELTS-listening-NeworientalDirect-Task15": {
+      "name": "XDF Listening, day 15",
+      "description": "XDF IELTS Listening, intermediate, day 15"
+    },
+    "IELTS-listening-NeworientalDirect-Task16": {
+      "name": "XDF Listening, day 16",
+      "description": "XDF IELTS Listening, intermediate, day 16"
+    },
+    "IELTS-listening-NeworientalDirect-Task17": {
+      "name": "XDF Listening, day 17",
+      "description": "XDF IELTS Listening, intermediate, day 17"
+    },
+    "IELTS-listening-NeworientalDirect-Task18": {
+      "name": "XDF Listening, day 18",
+      "description": "XDF IELTS Listening, intermediate, day 18"
+    },
+    "IELTS-listening-NeworientalDirect-Task19": {
+      "name": "XDF Listening, day 19",
+      "description": "XDF IELTS Listening, intermediate, day 19"
+    },
+    "IELTS-listening-18-days-1": {
+      "name": "IELTS Listening, day 1/18",
+      "description": "IELTS Listening in 18 days, day 1"
+    },
+    "IELTS-listening-18-days-2": {
+      "name": "IELTS Listening, day 2/18",
+      "description": "IELTS Listening in 18 days, day 2"
+    },
+    "IELTS-listening-18-days-3": {
+      "name": "IELTS Listening, day 3/18",
+      "description": "IELTS Listening in 18 days, day 3"
+    },
+    "IELTS-listening-18-days-4": {
+      "name": "IELTS Listening, day 4/18",
+      "description": "IELTS Listening in 18 days, day 4"
+    },
+    "IELTS-listening-18-days-5": {
+      "name": "IELTS Listening, day 5/18",
+      "description": "IELTS Listening in 18 days, day 5"
+    },
+    "toeflad": {
+      "name": "TOEFL Academic Discussion",
+      "description": "Easy-to-spell words for Academic Discussion writing"
+    },
+    "IELTS-listening-18-days-6": {
+      "name": "IELTS Listening, day 6/18",
+      "description": "IELTS Listening in 18 days, day 6"
+    },
+    "IELTS-listening-18-days-7": {
+      "name": "IELTS Listening, day 7/18",
+      "description": "IELTS Listening in 18 days, day 7"
+    },
+    "IELTS-listening-18-days-8": {
+      "name": "IELTS Listening, day 8/18",
+      "description": "IELTS Listening in 18 days, day 8"
+    },
+    "IELTS-listening-18-days-9": {
+      "name": "IELTS Listening, day 9/18",
+      "description": "IELTS Listening in 18 days, day 9"
+    },
+    "IELTS-listening-18-days-10": {
+      "name": "IELTS Listening, day 10/18",
+      "description": "IELTS Listening in 18 days, day 10"
+    },
+    "IELTS-listening-18-days-11": {
+      "name": "IELTS Listening, day 11/18",
+      "description": "IELTS Listening in 18 days, day 11"
+    },
+    "IELTS-listening-18-days-12": {
+      "name": "IELTS Listening, day 12/18",
+      "description": "IELTS Listening in 18 days, day 12"
+    },
+    "IELTS-listening-18-days-13": {
+      "name": "IELTS Listening, day 13/18",
+      "description": "IELTS Listening in 18 days, day 13"
+    },
+    "IELTS-listening-18-days-14": {
+      "name": "IELTS Listening, day 14/18",
+      "description": "IELTS Listening in 18 days, day 14"
+    },
+    "IELTS-listening-18-days-15": {
+      "name": "IELTS Listening, day 15/18",
+      "description": "IELTS Listening in 18 days, day 15"
+    },
+    "IELTS-listening-18-days-16": {
+      "name": "IELTS Listening, day 16/18",
+      "description": "IELTS Listening in 18 days, day 16"
+    },
+    "IELTS-listening-18-days-17": {
+      "name": "IELTS Listening, day 17/18",
+      "description": "IELTS Listening in 18 days, day 17"
+    },
+    "IELTS-listening-18-days-18": {
+      "name": "IELTS Listening, day 18/18",
+      "description": "IELTS Listening in 18 days, day 18"
+    },
+    "ket": {
+      "description": "KET 2021 words"
+    },
+    "sat": {
+      "description": "Vocabulary for the SAT"
+    },
+    "SATen": {
+      "description": "SAT, English to English"
+    },
+    "sat-1700-2025-day-grouped": {
+      "description": "1700 words from digital SAT papers, 2025 edition, in the order of the book. Translations show phonetics, part of speech and Chinese"
+    },
+    "toefl": {
+      "description": "Common TOEFL words"
+    },
+    "toefl-order": {
+      "name": "TOEFL, A to Z",
+      "description": "Common TOEFL words in alphabetical order"
+    },
+    "toefl-writing": {
+      "name": "TOEFL Writing words",
+      "description": "Frequent TOEFL Writing words: linking words, argument verbs, evaluative adjectives and common topics"
+    },
+    "bec2": {
+      "name": "Business English",
+      "description": "Common business English words"
+    },
+    "bec3": {
+      "description": "Common BEC words"
+    },
+    "PTE_junior": {
+      "name": "PTE basic words"
+    },
+    "WFD": {
+      "name": "WFD mistakes, February",
+      "description": "PTE WFD mistakes, February"
+    },
+    "PTE_senior": {
+      "name": "PTE advanced words"
+    },
+    "PTE_FIB_R_junior": {
+      "name": "Reading FIB, basic"
+    },
+    "PTE_FIB_R_senior": {
+      "name": "Reading FIB, advanced"
+    },
+    "PTE_WFD": {
+      "name": "WFD recalled words"
+    },
+    "PTE_FIB_L": {
+      "name": "Listening FIB"
+    },
+    "PTE_Basic_apeuni": {
+      "name": "PTE basic words, xingji"
+    },
+    "PTE_Advanced_apeuni.json": {
+      "name": "PTE advanced words, xingji"
+    },
+    "PTE_Read_apeuni.json": {
+      "name": "PTE Reading FIB, xingji"
+    },
+    "PTE_Listening_apeuni.json": {
+      "name": "PTE Listening FIB, xingji"
+    },
+    "TOEIC": {
+      "name": "TOEIC words"
+    },
+    "Duolingo_Vocabulary_B1": {
+      "name": "Duolingo vocabulary B1",
+      "description": "Duolingo vocabulary B1"
+    },
+    "Duolingo_Vocabulary_B2": {
+      "name": "Duolingo vocabulary B2",
+      "description": "Duolingo vocabulary B2"
+    },
+    "Duolingo_Vocabulary_C1": {
+      "name": "Duolingo vocabulary C1",
+      "description": "Duolingo vocabulary C1"
+    },
+    "Oxford3000": {
+      "name": "Oxford 3000",
+      "description": "Oxford 3000"
+    },
+    "voa": {
+      "name": "VOA basic words",
+      "description": "VOA basic words"
+    },
+    "Common-Phrases-PTE-Unofficial": {
+      "name": "PTE phrases (unofficial)",
+      "description": "PTE common phrases"
+    },
+    "Common-Phrases-FCE-Unofficial": {
+      "name": "FCE phrases (unofficial)",
+      "description": "FCE common phrases"
+    },
+    "Categorized_TOEFL_Vocabulary_by_Zhanghongyan": {
+      "description": "TOEFL words by topic 2021, by ZhangHongYan (with the book's definitions, memory tips and word numbers)"
+    },
+    "gaokao3500": {
+      "name": "Gaokao 3500 words",
+      "description": "3500 common words in China's college entrance exam (Gaokao)"
+    },
+    "gaokaozhentihexin": {
+      "name": "Gaokao past paper words",
+      "description": "Core high-frequency words from past Gaokao papers"
+    },
+    "gaokao-yuedu-gaopin": {
+      "name": "Gaokao Reading words",
+      "description": "High-frequency words in Gaokao Reading"
+    },
+    "zhongkaohexin": {
+      "name": "Zhongkao core words",
+      "description": "Core words for China's senior high entrance exam (Zhongkao)"
+    },
+    "nce1": {
+      "name": "New Concept English 1",
+      "description": "New Concept English, Book 1"
+    },
+    "nce2": {
+      "name": "New Concept English 2",
+      "description": "New Concept English, Book 2"
+    },
+    "nce3": {
+      "name": "New Concept English 3",
+      "description": "New Concept English, Book 3"
+    },
+    "nce4": {
+      "name": "New Concept English 4",
+      "description": "New Concept English, Book 4"
+    },
+    "nce-new-1": {
+      "name": "New Concept (new ed.) 1",
+      "description": "New Concept English (new edition), Book 1"
+    },
+    "nce-new-2": {
+      "name": "New Concept (new ed.) 2",
+      "description": "New Concept English (new edition), Book 2"
+    },
+    "nce-new-3": {
+      "name": "New Concept (new ed.) 3",
+      "description": "New Concept English (new edition), Book 3"
+    },
+    "nce-new-4": {
+      "name": "New Concept (new ed.) 4",
+      "description": "New Concept English (new edition), Book 4"
+    },
+    "SHjuniormiddleOxford": {
+      "name": "Shanghai Oxford (junior)",
+      "description": "Oxford textbook words for Shanghai junior high schools"
+    },
+    "san1": {
+      "name": "Grade 3 Vol. 1",
+      "description": "PEP Grade 3 Vol. 1"
+    },
+    "san2": {
+      "name": "Grade 3 Vol. 2",
+      "description": "PEP Grade 3 Vol. 2"
+    },
+    "si1": {
+      "name": "Grade 4 Vol. 1",
+      "description": "PEP Grade 4 Vol. 1"
+    },
+    "si2": {
+      "name": "Grade 4 Vol. 2",
+      "description": "PEP Grade 4 Vol. 2"
+    },
+    "wu1": {
+      "name": "Grade 5 Vol. 1",
+      "description": "PEP Grade 5 Vol. 1"
+    },
+    "wu2": {
+      "name": "Grade 5 Vol. 2",
+      "description": "PEP Grade 5 Vol. 2"
+    },
+    "liu1": {
+      "name": "Grade 6 Vol. 1",
+      "description": "PEP Grade 6 Vol. 1"
+    },
+    "liu2": {
+      "name": "Grade 6 Vol. 2",
+      "description": "PEP Grade 6 Vol. 2"
+    },
+    "pep-sl-yi1": {
+      "name": "PEP New Start G1 Vol. 1",
+      "description": "PEP Grade 1 Vol. 1"
+    },
+    "pep-sl-yi2": {
+      "name": "PEP New Start G1 Vol. 2",
+      "description": "PEP Grade 1 Vol. 2"
+    },
+    "pep-sl-er1": {
+      "name": "PEP New Start G2 Vol. 1",
+      "description": "PEP Grade 2 Vol. 1"
+    },
+    "pep-sl-er2": {
+      "name": "PEP New Start G2 Vol. 2",
+      "description": "PEP Grade 2 Vol. 2"
+    },
+    "pep-sl-san1": {
+      "name": "PEP New Start G3 Vol. 1",
+      "description": "PEP Grade 3 Vol. 1"
+    },
+    "pep-sl-san2": {
+      "name": "PEP New Start G3 Vol. 2",
+      "description": "PEP Grade 3 Vol. 2"
+    },
+    "pep-sl-si1": {
+      "name": "PEP New Start G4 Vol. 1",
+      "description": "PEP Grade 4 Vol. 1"
+    },
+    "pep-sl-si2": {
+      "name": "PEP New Start G4 Vol. 2",
+      "description": "PEP Grade 4 Vol. 2"
+    },
+    "pep-sl-wu1": {
+      "name": "PEP New Start G5 Vol. 1",
+      "description": "PEP Grade 5 Vol. 1"
+    },
+    "pep-sl-wu2": {
+      "name": "PEP New Start G5 Vol. 2",
+      "description": "PEP Grade 5 Vol. 2"
+    },
+    "pep-sl-liu1": {
+      "name": "PEP New Start G6 Vol. 1",
+      "description": "PEP Grade 6 Vol. 1"
+    },
+    "pep-sl-liu2": {
+      "name": "PEP New Start G6 Vol. 2",
+      "description": "PEP Grade 6 Vol. 2"
+    },
+    "qi1": {
+      "name": "Grade 7 Vol. 1",
+      "description": "PEP Grade 7 Vol. 1"
+    },
+    "qi2": {
+      "name": "Grade 7 Vol. 2",
+      "description": "PEP Grade 7 Vol. 2"
+    },
+    "ba1": {
+      "name": "Grade 8 Vol. 1",
+      "description": "PEP Grade 8 Vol. 1"
+    },
+    "ba2": {
+      "name": "Grade 8 Vol. 2",
+      "description": "PEP Grade 8 Vol. 2"
+    },
+    "jiu": {
+      "name": "Grade 9",
+      "description": "PEP Grade 9"
+    },
+    "renjiaogaozhong1": {
+      "name": "High Compulsory 1",
+      "description": "PEP Senior High Compulsory 1"
+    },
+    "renjiaogaozhong2": {
+      "name": "High Compulsory 2",
+      "description": "PEP Senior High Compulsory 2"
+    },
+    "renjiaogaozhong3": {
+      "name": "High Compulsory 3",
+      "description": "PEP Senior High Compulsory 3"
+    },
+    "renjiaogaozhong4": {
+      "name": "High Compulsory 4",
+      "description": "PEP Senior High Compulsory 4"
+    },
+    "renjiaogaozhong5": {
+      "name": "High Compulsory 5",
+      "description": "PEP Senior High Compulsory 5"
+    },
+    "renjiaogaozhong6": {
+      "name": "Senior High Elective 6",
+      "description": "PEP Senior High Elective 6"
+    },
+    "renjiaogaozhong7": {
+      "name": "Senior High Elective 7",
+      "description": "PEP Senior High Elective 7"
+    },
+    "renjiaogaozhong8": {
+      "name": "Senior High Elective 8",
+      "description": "PEP Senior High Elective 8"
+    },
+    "renjiaogaozhong9": {
+      "name": "Senior High Elective 9",
+      "description": "PEP Senior High Elective 9"
+    },
+    "renjiaogaozhong10": {
+      "name": "Senior High Elective 10",
+      "description": "PEP Senior High Elective 10"
+    },
+    "renjiaogaozhong11": {
+      "name": "Senior High Elective 11",
+      "description": "PEP Senior High Elective 11"
+    },
+    "waiyan1": {
+      "name": "FLTRP Grade 7 Vol. 1",
+      "description": "FLTRP Grade 7 Vol. 1"
+    },
+    "new-waiyan1": {
+      "name": "New FLTRP Grade 7 Vol. 1",
+      "description": "New FLTRP Grade 7 Vol. 1"
+    },
+    "new-waiyan2": {
+      "name": "New FLTRP Grade 7 Vol. 2",
+      "description": "New FLTRP Grade 7 Vol. 2"
+    },
+    "waiyan2": {
+      "name": "FLTRP Grade 7 Vol. 2",
+      "description": "FLTRP Grade 7 Vol. 2"
+    },
+    "waiyan3": {
+      "name": "FLTRP Grade 8 Vol. 1",
+      "description": "FLTRP Grade 8 Vol. 1"
+    },
+    "waiyan4": {
+      "name": "FLTRP Grade 8 Vol. 2",
+      "description": "FLTRP Grade 8 Vol. 2"
+    },
+    "waiyan5": {
+      "name": "FLTRP Grade 9 Vol. 1",
+      "description": "FLTRP Grade 9 Vol. 1"
+    },
+    "waiyan6": {
+      "name": "FLTRP Grade 9 Vol. 2",
+      "description": "FLTRP Grade 9 Vol. 2"
+    },
+    "waiyan7": {
+      "name": "FLTRP High Compulsory 1",
+      "description": "FLTRP Senior High Compulsory 1"
+    },
+    "waiyan8": {
+      "name": "FLTRP High Compulsory 2",
+      "description": "FLTRP Senior High Compulsory 2"
+    },
+    "waiyan9": {
+      "name": "FLTRP Grade 1 Vol. 1",
+      "description": "FLTRP Grade 1 Vol. 1"
+    },
+    "waiyan10": {
+      "name": "FLTRP Grade 1 Vol. 2",
+      "description": "FLTRP Grade 1 Vol. 2"
+    },
+    "waiyan11": {
+      "name": "FLTRP Grade 2 Vol. 1",
+      "description": "FLTRP Grade 2 Vol. 1"
+    },
+    "waiyan12": {
+      "name": "FLTRP Grade 2 Vol. 2",
+      "description": "FLTRP Grade 2 Vol. 2"
+    },
+    "waiyan13": {
+      "name": "FLTRP Grade 3 Vol. 1",
+      "description": "FLTRP Grade 3 Vol. 1"
+    },
+    "waiyan14": {
+      "name": "FLTRP Grade 3 Vol. 2",
+      "description": "FLTRP Grade 3 Vol. 2"
+    },
+    "waiyan15": {
+      "name": "FLTRP Grade 4 Vol. 1",
+      "description": "FLTRP Grade 4 Vol. 1"
+    },
+    "waiyan16": {
+      "name": "FLTRP Grade 4 Vol. 2",
+      "description": "FLTRP Grade 4 Vol. 2"
+    },
+    "waiyan17": {
+      "name": "FLTRP Grade 5 Vol. 1",
+      "description": "FLTRP Grade 5 Vol. 1"
+    },
+    "waiyan18": {
+      "name": "FLTRP Grade 5 Vol. 2",
+      "description": "FLTRP Grade 5 Vol. 2"
+    },
+    "waiyan19": {
+      "name": "FLTRP Grade 6 Vol. 1",
+      "description": "FLTRP Grade 6 Vol. 1"
+    },
+    "waiyan20": {
+      "name": "FLTRP Grade 6 Vol. 2",
+      "description": "FLTRP Grade 6 Vol. 2"
+    },
+    "waiyan3-1": {
+      "name": "FLTRP New Start G3 Vol. 1",
+      "description": "FLTRP New Start Grade 3 Vol. 1"
+    },
+    "waiyan3-2": {
+      "name": "FLTRP New Start G3 Vol. 2",
+      "description": "FLTRP New Start Grade 3 Vol. 2"
+    },
+    "waiyan4-1": {
+      "name": "FLTRP New Start G4 Vol. 1",
+      "description": "FLTRP New Start Grade 4 Vol. 1"
+    },
+    "waiyan4-2": {
+      "name": "FLTRP New Start G4 Vol. 2",
+      "description": "FLTRP New Start Grade 4 Vol. 2"
+    },
+    "waiyan5-1": {
+      "name": "FLTRP New Start G5 Vol. 1",
+      "description": "FLTRP New Start Grade 5 Vol. 1"
+    },
+    "waiyan5-2": {
+      "name": "FLTRP New Start G5 Vol. 2",
+      "description": "FLTRP New Start Grade 5 Vol. 2"
+    },
+    "waiyan6-1": {
+      "name": "FLTRP New Start G6 Vol. 1",
+      "description": "FLTRP New Start Grade 6 Vol. 1"
+    },
+    "waiyan6-2": {
+      "name": "FLTRP New Start G6 Vol. 2",
+      "description": "FLTRP New Start Grade 6 Vol. 2"
+    },
+    "shanghai-6-2word": {
+      "name": "Shanghai (new) G6 Vol. 2",
+      "description": "Shanghai (new edition) Grade 6 Vol. 2"
+    },
+    "Yilin1": {
+      "name": "High Compulsory 1",
+      "description": "Yilin Senior High Compulsory 1"
+    },
+    "Yilin2": {
+      "name": "High Compulsory 2",
+      "description": "Yilin Senior High Compulsory 2"
+    },
+    "Yilin3": {
+      "name": "High Compulsory 3",
+      "description": "Yilin Senior High Compulsory 3"
+    },
+    "Yilin4_2": {
+      "name": "Yilin Grade 4 Vol. 2",
+      "description": "Yilin Grade 4 Vol. 2"
+    },
+    "beishi1": {
+      "name": "High Compulsory 1",
+      "description": "BNU Senior High Compulsory 1"
+    },
+    "beishi2": {
+      "name": "High Compulsory 2",
+      "description": "BNU Senior High Compulsory 2"
+    },
+    "beishi3": {
+      "name": "High Compulsory 3",
+      "description": "BNU Senior High Compulsory 3"
+    },
+    "beishi4": {
+      "name": "High Compulsory 4",
+      "description": "BNU Senior High Compulsory 4"
+    },
+    "beishi5": {
+      "name": "High Compulsory 5",
+      "description": "BNU Senior High Compulsory 5"
+    },
+    "beishi6": {
+      "name": "Senior High Elective 6",
+      "description": "BNU Senior High Elective 6"
+    },
+    "beishi7": {
+      "name": "Senior High Elective 7",
+      "description": "BNU Senior High Elective 7"
+    },
+    "beishi8": {
+      "name": "Senior High Elective 8",
+      "description": "BNU Senior High Elective 8"
+    },
+    "beishi9": {
+      "name": "Senior High Elective 9",
+      "description": "BNU Senior High Elective 9"
+    },
+    "beishi10": {
+      "name": "Senior High Elective 10",
+      "description": "BNU Senior High Elective 10"
+    },
+    "beishi11": {
+      "name": "Senior High Elective 11",
+      "description": "BNU Senior High Elective 11"
+    },
+    "jijiao1": {
+      "name": "Jijiao Grade 3 Vol. 1",
+      "description": "Jijiao Grade 3 Vol. 1"
+    },
+    "jijiao2": {
+      "name": "Jijiao Grade 3 Vol. 2",
+      "description": "Jijiao Grade 3 Vol. 2"
+    },
+    "jijiao3": {
+      "name": "Jijiao Grade 4 Vol. 1",
+      "description": "Jijiao Grade 4 Vol. 1"
+    },
+    "jijiao4": {
+      "name": "Jijiao Grade 4 Vol. 2",
+      "description": "Jijiao Grade 4 Vol. 2"
+    },
+    "jijiao5": {
+      "name": "Jijiao Grade 5 Vol. 1",
+      "description": "Jijiao Grade 5 Vol. 1"
+    },
+    "jijiao6": {
+      "name": "Jijiao Grade 5 Vol. 2",
+      "description": "Jijiao Grade 5 Vol. 2"
+    },
+    "jijiao7": {
+      "name": "Jijiao Grade 6 Vol. 1",
+      "description": "Jijiao Grade 6 Vol. 1"
+    },
+    "jijiao8": {
+      "name": "Jijiao Grade 6 Vol. 2",
+      "description": "Jijiao Grade 6 Vol. 2"
+    },
+    "jijiao9": {
+      "name": "Jijiao Grade 7 Vol. 1",
+      "description": "Jijiao Grade 7 Vol. 1"
+    },
+    "jijiao10": {
+      "name": "Jijiao Grade 7 Vol. 2",
+      "description": "Jijiao Grade 7 Vol. 2"
+    },
+    "jijiao11": {
+      "name": "Jijiao Grade 8 Vol. 1",
+      "description": "Jijiao Grade 8 Vol. 1"
+    },
+    "jijiao12": {
+      "name": "Jijiao Grade 8 Vol. 2",
+      "description": "Jijiao Grade 8 Vol. 2"
+    },
+    "jijiao13": {
+      "name": "Jijiao Grade 9",
+      "description": "Jijiao Grade 9"
+    },
+    "BJJuniorHigh": {
+      "name": "Beijing Junior High",
+      "description": "Beijing Junior High"
+    },
+    "eflevel1": {
+      "description": "EF level 1"
+    },
+    "eflevel2": {
+      "description": "EF level 2"
+    },
+    "eflevel3": {
+      "description": "EF level 3"
+    },
+    "eflevel4": {
+      "description": "EF level 4"
+    },
+    "eflevel5": {
+      "description": "EF level 5"
+    },
+    "eflevel6": {
+      "description": "EF level 6"
+    },
+    "eflevel7": {
+      "description": "EF level 7"
+    },
+    "eflevel8": {
+      "description": "EF level 8"
+    },
+    "eflevel9": {
+      "description": "EF level 9"
+    },
+    "eflevel10": {
+      "description": "EF level 10"
+    },
+    "eflevel11": {
+      "description": "EF level 11"
+    },
+    "eflevel12": {
+      "description": "EF level 12"
+    },
+    "eflevel13": {
+      "description": "EF level 13"
+    },
+    "eflevel14": {
+      "description": "EF level 14"
+    },
+    "eflevel15": {
+      "description": "EF level 15"
+    },
+    "eflevel16": {
+      "description": "EF level 16"
+    },
+    "ReadingExplorer3": {
+      "description": "Word list from Reading Explorer 3, Third Edition"
+    },
+    "Macmillan7000": {
+      "name": "Macmillan 7000",
+      "description": "Macmillan 7000"
+    },
+    "raz-AA": {
+      "name": "RAZ readers AA",
+      "description": "RAZ graded readers AA"
+    },
+    "raz-A": {
+      "name": "RAZ readers A",
+      "description": "RAZ graded readers A"
+    },
+    "raz-B": {
+      "name": "RAZ readers B",
+      "description": "RAZ graded readers B"
+    },
+    "raz-C": {
+      "name": "RAZ readers C",
+      "description": "RAZ graded readers C"
+    },
+    "raz-D": {
+      "name": "RAZ readers D",
+      "description": "RAZ graded readers D"
+    },
+    "raz-E": {
+      "name": "RAZ readers E",
+      "description": "RAZ graded readers E"
+    },
+    "raz-F": {
+      "name": "RAZ readers F",
+      "description": "RAZ graded readers F"
+    },
+    "raz-G": {
+      "name": "RAZ readers G",
+      "description": "RAZ graded readers G"
+    },
+    "raz-H": {
+      "name": "RAZ readers H",
+      "description": "RAZ graded readers H"
+    },
+    "raz-I": {
+      "name": "RAZ readers I",
+      "description": "RAZ graded readers I"
+    },
+    "raz-J": {
+      "name": "RAZ readers J",
+      "description": "RAZ graded readers J"
+    },
+    "raz-K": {
+      "name": "RAZ readers K",
+      "description": "RAZ graded readers K"
+    },
+    "raz-L": {
+      "name": "RAZ readers L",
+      "description": "RAZ graded readers L"
+    },
+    "raz-M": {
+      "name": "RAZ readers M",
+      "description": "RAZ graded readers M"
+    },
+    "raz-N": {
+      "name": "RAZ readers N",
+      "description": "RAZ graded readers N"
+    },
+    "raz-O": {
+      "name": "RAZ readers O",
+      "description": "RAZ graded readers O"
+    },
+    "raz-P": {
+      "name": "RAZ readers P",
+      "description": "RAZ graded readers P"
+    },
+    "raz-Q": {
+      "name": "RAZ readers Q",
+      "description": "RAZ graded readers Q"
+    },
+    "raz-R": {
+      "name": "RAZ readers R",
+      "description": "RAZ graded readers R"
+    },
+    "raz-S": {
+      "name": "RAZ readers S",
+      "description": "RAZ graded readers S"
+    },
+    "raz-T": {
+      "name": "RAZ readers T",
+      "description": "RAZ graded readers T"
+    },
+    "raz-U": {
+      "name": "RAZ readers U",
+      "description": "RAZ graded readers U"
+    },
+    "raz-V": {
+      "name": "RAZ readers V",
+      "description": "RAZ graded readers V"
+    },
+    "raz-W": {
+      "name": "RAZ readers W",
+      "description": "RAZ graded readers W"
+    },
+    "raz-X": {
+      "name": "RAZ readers X",
+      "description": "RAZ graded readers X"
+    },
+    "raz-Y": {
+      "name": "RAZ readers Y",
+      "description": "RAZ graded readers Y"
+    },
+    "raz-Z": {
+      "name": "RAZ readers Z",
+      "description": "RAZ graded readers Z"
+    },
+    "raz-Z1": {
+      "name": "RAZ readers Z1",
+      "description": "RAZ graded readers Z1"
+    },
+    "raz-Z2": {
+      "name": "RAZ readers Z2",
+      "description": "RAZ graded readers Z2"
+    },
+    "raz-all": {
+      "name": "RAZ readers: all words",
+      "description": "RAZ graded readers: all words"
+    },
+    "Cambridge_JOIN_IN": {
+      "name": "Cambridge JOIN IN",
+      "description": "Primary school English course by FLTRP and Cambridge University Press"
+    },
+    "coder": {
+      "description": "Common words for programmers"
+    },
+    "childCode": {
+      "name": "Python for kids",
+      "description": "Common words for kids learning Python"
+    },
+    "childCode002": {
+      "name": "Python Turtle for kids",
+      "description": "Common words for kids learning Python Turtle"
+    },
+    "childCode003": {
+      "name": "C++ for kids",
+      "description": "Common words for kids learning C++"
+    },
+    "oi-xcpc": {
+      "name": "OI / XCPC contest words",
+      "description": "OI / XCPC contest words"
+    },
+    "childCode004": {
+      "description": "Common Arduino words"
+    },
+    "jsArray": {
+      "description": "JavaScript API"
+    },
+    "jsDate": {
+      "description": "JavaScript API"
+    },
+    "jsGlobal": {
+      "description": "JavaScript API"
+    },
+    "jsMapSet": {
+      "description": "JavaScript API"
+    },
+    "jsMath": {
+      "description": "JavaScript API"
+    },
+    "jsNumber": {
+      "description": "JavaScript API"
+    },
+    "jsObject": {
+      "description": "JavaScript API"
+    },
+    "jsPromise": {
+      "description": "JavaScript API"
+    },
+    "jsString": {
+      "description": "JavaScript API"
+    },
+    "javeArrayList": {
+      "description": "Java API"
+    },
+    "javaCharacter": {
+      "description": "Java API"
+    },
+    "javaHashmap": {
+      "description": "Java API"
+    },
+    "javaLinkedList": {
+      "description": "Java API"
+    },
+    "javaString": {
+      "description": "Java API"
+    },
+    "javaStringBuffer": {
+      "description": "Java API"
+    },
+    "csharpKeywords": {
+      "name": "C# keywords",
+      "description": "C# keywords and what they do"
+    },
+    "sql-lower-case": {
+      "name": "SQL: lower case",
+      "description": "Common SQL statements in lower case"
+    },
+    "sql-upper-case": {
+      "name": "SQL: upper case",
+      "description": "Common SQL statements in upper case"
+    },
+    "ai-machine-learning": {
+      "name": "AI: machine learning",
+      "description": "Common machine learning terms"
+    },
+    "ai-ai-for-science": {
+      "name": "AI: AI for Science",
+      "description": "Common AI for Science terms"
+    },
+    "go_keyword": {
+      "description": "Go keywords"
+    },
+    "go_builtin": {
+      "description": "Go built-in functions and types"
+    },
+    "rustKeyword": {
+      "description": "Rust keywords"
+    },
+    "rustString": {
+      "description": "Common methods of the Rust String type"
+    },
+    "rustVector": {
+      "description": "Common methods of the Rust Vector type"
+    },
+    "rustHashMap": {
+      "description": "Common methods of the Rust HashMap type"
+    },
+    "SoundSfxKey": {
+      "description": "Common game sound effect words: UCS SubCategory"
+    },
+    "SoundSfxKey2": {
+      "description": "Common game sound effect words: UCS Category"
+    },
+    "japanese-hiragana": {
+      "name": "Hiragana",
+      "description": "Hiragana practice"
+    },
+    "japanese-katakana": {
+      "name": "Katakana",
+      "description": "Katakana practice"
+    },
+    "japanese001": {
+      "name": "Common Japanese words",
+      "description": "With English translations"
+    },
+    "japanese001-zh": {
+      "name": "Common Japanese words",
+      "description": "With Chinese translations"
+    },
+    "japanese002": {
+      "description": "With English translations"
+    },
+    "japanese002-zh": {
+      "description": "With Chinese translations"
+    },
+    "japanese003": {
+      "description": "With English translations"
+    },
+    "japanese003-zh": {
+      "description": "With Chinese translations"
+    },
+    "japanese004": {
+      "description": "With English translations"
+    },
+    "japanese004-zh": {
+      "description": "With Chinese translations"
+    },
+    "japanese005": {
+      "description": "With English translations"
+    },
+    "japanese005-zh": {
+      "description": "With Chinese translations"
+    },
+    "japanese006": {
+      "description": "With English translations"
+    },
+    "japanese006-zh": {
+      "description": "With Chinese translations"
+    },
+    "japanese007": {
+      "name": "High-frequency words: N1",
+      "description": "High-frequency words: Japanese N1"
+    },
+    "japanese008": {
+      "name": "High-frequency words: N2",
+      "description": "High-frequency words: Japanese N2"
+    },
+    "japanese009": {
+      "name": "High-frequency words: N3",
+      "description": "High-frequency words: Japanese N3"
+    },
+    "japanese0010": {
+      "name": "High-frequency words: N4N5",
+      "description": "High-frequency words: Japanese N4N5"
+    },
+    "german2en": {
+      "name": "German to English",
+      "description": "German words with English translations"
+    },
+    "en2german": {
+      "name": "English to German",
+      "description": "English words with German translations"
+    },
+    "NewGenerationCollegeGerman1": {
+      "name": "New College German 1",
+      "description": "New Generation College German 1, with Chinese translations"
+    },
+    "NewGenerationCollegeGerman2": {
+      "name": "New College German 2",
+      "description": "New Generation College German 2, with Chinese translations"
+    },
+    "kazakh_basic_3000_arabic_hapin": {
+      "name": "3000 basic words (Arabic)",
+      "description": "3000 basic Kazakh words (Hapin, Arabic script)"
+    },
+    "kazakh_basic_3000_cyrillic_hapin": {
+      "name": "3000 basic words (Cyrillic)",
+      "description": "3000 basic Kazakh words (Hapin, Cyrillic script)"
+    },
+    "indonesian_highFrequency_3043": {
+      "name": "Frequent Indonesian words",
+      "description": "Common Indonesian words with Chinese translations"
+    },
+    "english-2818": {
+      "description": "2818 English words with parts of speech and Chinese translations"
+    },
+    "zero_to_talk": {
+      "name": "From zero to conversation",
+      "description": "Core words for everyday conversation, for beginners"
+    },
+    "yilin-xuanbi2": {
+      "name": "Yilin Elective 2 (U1-4)",
+      "description": "Yilin senior high English, Elective Compulsory Book 2, Wordlist 1, Units 1-4, with phrases"
+    },
+    "word-book": {
+      "name": "Saved words",
+      "description": "Words you saved"
+    }
+  }
+}

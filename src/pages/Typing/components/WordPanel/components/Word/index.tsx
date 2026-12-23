@@ -36,6 +36,7 @@ import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { useImmer } from 'use-immer'
 
 /** How long a finished word waits for its pronunciation to end, on top of the pause, in milliseconds. */
@@ -54,6 +55,7 @@ function getHeadword(word: Word, isKunreiShiki: boolean): string {
 }
 
 export default function WordComponent({ word, onFinish }: { word: Word; onFinish: () => void }) {
+  const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
@@ -503,7 +505,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           className={`tooltip-info relative w-fit bg-transparent p-0 leading-normal shadow-none dark:bg-transparent ${
             wordDictationConfig.isOpen && isShowAnswerOnHover ? 'tooltip' : ''
           }`}
-          data-tip={hotkeyConfig.peek ? `按住 ${formatHotkey(hotkeyConfig.peek)} 显示完整单词` : '鼠标移到单词上显示完整单词'}
+          data-tip={hotkeyConfig.peek ? t('practice.showWord', { key: formatHotkey(hotkeyConfig.peek) }) : t('practice.showWordOnHover')}
         >
           <div
             onMouseEnter={() => handleHoverWord(true)}
@@ -516,7 +518,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           </div>
           {pronunciationIsOpen && (
             <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">
-              <Tooltip content={withHotkey('播放发音', hotkeyConfig.pronounce)}>
+              <Tooltip content={withHotkey(t('hotkeys.actions.pronounce'), hotkeyConfig.pronounce)}>
                 <WordPronunciationIcon
                   word={word}
                   lang={currentLanguage}
@@ -540,7 +542,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           role="status"
           className="absolute left-1/2 top-full mt-4 -translate-x-1/2 whitespace-nowrap text-sm text-gray-500 dark:text-gray-400"
         >
-          有字母输错了，按退格键修改
+          {t('practice.correctMistake')}
         </p>
       )}
       <TipAlert className="fixed bottom-10 right-3" show={showTipAlert} setShow={setShowTipAlert} />
@@ -548,8 +550,8 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
         className="fixed bottom-10 left-4"
         show={showImeTip}
         setShow={setShowImeTip}
-        title="请关闭输入法"
-        description="这次输入已忽略，不计错，练习也不会暂停。"
+        title={t('practice.imeTitle')}
+        description={t('practice.imeDescription')}
       />
     </>
   )

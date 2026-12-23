@@ -1,8 +1,10 @@
 import Loading from './components/Loading'
+import './i18n'
 import './index.css'
 import { ErrorBook } from './pages/ErrorBook'
 import { FriendLinks } from './pages/FriendLinks'
 import MobilePage from './pages/Mobile'
+import EnglishMobilePage from './pages/Mobile/EnglishPage'
 import TypingPage from './pages/Typing'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
@@ -13,6 +15,7 @@ import process from 'process'
 import React, { Suspense, lazy, useEffect, useState } from 'react'
 import 'react-app-polyfill/stable'
 import { createRoot } from 'react-dom/client'
+import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
 const AnalysisPage = lazy(() => import('./pages/Analysis'))
@@ -28,6 +31,7 @@ if (process.env.NODE_ENV === 'production') {
 }
 
 function Root() {
+  const { i18n } = useTranslation()
   const darkMode = useAtomValue(isOpenDarkModeAtom)
   useEffect(() => {
     darkMode ? document.documentElement.classList.add('dark') : document.documentElement.classList.remove('dark')
@@ -64,7 +68,10 @@ function Root() {
                 <Route path="/*" element={<Navigate to="/" />} />
               </>
             )}
-            <Route path="/mobile" element={isMobile ? <MobilePage /> : <Navigate to="/" replace />} />
+            <Route
+              path="/mobile"
+              element={isMobile ? i18n.language === 'en' ? <EnglishMobilePage /> : <MobilePage /> : <Navigate to="/" replace />}
+            />
           </Routes>
         </Suspense>
       </BrowserRouter>

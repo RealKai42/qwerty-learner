@@ -11,8 +11,10 @@ import { isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, phonet
 import type { Word } from '@/typings'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
 export default function WordPanel() {
+  const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
@@ -124,7 +126,7 @@ export default function WordPanel() {
               <div className="absolute flex h-full w-full justify-center">
                 <div className="z-10 flex w-full items-center backdrop-blur-sm">
                   <p className="w-full select-none text-center text-xl text-gray-600 dark:text-gray-50">
-                    按任意键{state.timerData.time || state.chapterData.index > 0 ? '继续' : '开始'}
+                    {t(state.timerData.time || state.chapterData.index > 0 ? 'practice.continue' : 'practice.start')}
                   </p>
                 </div>
               </div>

@@ -4,17 +4,20 @@ import bookCover from '@/assets/book-cover.png'
 import { Dialog, DialogContent, DialogTrigger } from '@/components/ui/dialog'
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
 import useIntersectionObserver from '@/hooks/useIntersectionObserver'
+import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
 import { currentDictIdAtom } from '@/store'
 import type { Dictionary } from '@/typings'
 import * as Progress from '@radix-ui/react-progress'
 import { useAtomValue } from 'jotai'
 import { useMemo, useRef } from 'react'
+import { useTranslation } from 'react-i18next'
 
 interface Props {
   dictionary: Dictionary
 }
 
 export default function DictionaryComponent({ dictionary }: Props) {
+  const { t } = useTranslation()
   const currentDictID = useAtomValue(currentDictIdAtom)
 
   const divRef = useRef<HTMLDivElement>(null)
@@ -45,7 +48,7 @@ export default function DictionaryComponent({ dictionary }: Props) {
                 isSelected ? 'text-white' : 'text-gray-800 group-hover:text-indigo-400 dark:text-gray-200'
               }`}
             >
-              {dictionary.name}
+              {getDictionaryName(dictionary)}
             </h1>
             <TooltipProvider>
               <Tooltip delayDuration={400}>
@@ -55,16 +58,18 @@ export default function DictionaryComponent({ dictionary }: Props) {
                       isSelected ? 'text-white' : 'textdelayDuration-gray-600 dark:text-gray-200'
                     } whitespace-nowrap`}
                   >
-                    {dictionary.description}
+                    {getDictionaryDescription(dictionary)}
                   </p>
                 </TooltipTrigger>
                 <TooltipContent>
-                  <p>{`${dictionary.description}`}</p>
+                  <p>{getDictionaryDescription(dictionary)}</p>
                 </TooltipContent>
               </Tooltip>
             </TooltipProvider>
 
-            <p className={`mb-0.5 font-bold  ${isSelected ? 'text-white' : 'text-gray-600 dark:text-gray-200'}`}>{dictionary.length} 词</p>
+            <p className={`mb-0.5 font-bold  ${isSelected ? 'text-white' : 'text-gray-600 dark:text-gray-200'}`}>
+              {t('common.wordCount', { total: dictionary.length })}
+            </p>
             <div className=" flex w-full items-center pt-2">
               {progress > 0 && (
                 <Progress.Root

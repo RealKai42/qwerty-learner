@@ -4,6 +4,7 @@ import useSpeech from '@/hooks/useSpeech'
 import { fontSizeConfigAtom, isTextSelectableAtom, pronunciationConfigAtom } from '@/store'
 import { useAtomValue } from 'jotai'
 import { useCallback, useMemo } from 'react'
+import { useTranslation } from 'react-i18next'
 
 export type TranslationProps = {
   trans: string
@@ -13,6 +14,7 @@ export type TranslationProps = {
 }
 
 export default function Translation({ trans, showTrans = true, onMouseEnter, onMouseLeave }: TranslationProps) {
+  const { t } = useTranslation()
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
   const isShowTransRead = window.speechSynthesis && pronunciationConfig.isTransRead
@@ -35,7 +37,7 @@ export default function Translation({ trans, showTrans = true, onMouseEnter, onM
         {showTrans ? trans : '\u00A0'}
       </span>
       {isShowTransRead && showTrans && (
-        <Tooltip content="朗读释义" className="ml-3 h-5 w-5 cursor-pointer leading-7">
+        <Tooltip content={t('practice.readTranslation')} className="ml-3 h-5 w-5 cursor-pointer leading-7">
           <SoundIcon animated={speaking} onClick={handleClickSoundIcon} className="h-5 w-5" />
         </Tooltip>
       )}

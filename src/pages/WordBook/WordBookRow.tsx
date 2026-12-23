@@ -1,12 +1,14 @@
 import { ICON_BUTTON } from './styles'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { generateWordSoundSrc } from '@/hooks/usePronunciation'
+import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
 import { pronunciationConfigAtom } from '@/store'
 import type { IWordBookEntry } from '@/utils/db/record'
 import dayjs from 'dayjs'
 import { useAtomValue } from 'jotai'
+import { useTranslation } from 'react-i18next'
 import IconTrash from '~icons/tabler/trash'
 import IconVolume from '~icons/tabler/volume'
 
@@ -19,6 +21,8 @@ type WordBookRowProps = {
 let audio: HTMLAudioElement | undefined
 
 export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
+  const { t } = useTranslation()
+  const dict = idDictionaryMap[entry.dict]
   const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
 
   // Load the sound on click. A page of rows would otherwise request 20 files.
@@ -42,18 +46,30 @@ export default function WordBookRow({ entry, onRemove }: WordBookRowProps) {
           {entry.name}
           {entry.notation && <span className="ml-2 text-sm font-normal text-gray-500 dark:text-gray-400">{entry.notation}</span>}
         </span>
-        <button type="button" onClick={play} aria-label={`播放 ${entry.name} 的发音`} title="播放发音" className={ICON_BUTTON}>
+        <button
+          type="button"
+          onClick={play}
+          aria-label={t('wordBook.playWord', { word: entry.name })}
+          title={t('hotkeys.actions.pronounce')}
+          className={ICON_BUTTON}
+        >
           <IconVolume />
         </button>
       </span>
       <span className="min-w-0 flex-1 break-words text-sm">{entry.trans.join('；')}</span>
       <span className="w-32 shrink-0 break-words text-xs text-gray-500 dark:text-gray-400">
-        {idDictionaryMap[entry.dict]?.name ?? entry.dict}
+        {dict ? getDictionaryName(dict) : entry.dict}
       </span>
       <span className="w-20 shrink-0 text-xs tabular-nums text-gray-500 dark:text-gray-400">
         {dayjs(entry.addedAt).format('YYYY-MM-DD')}
       </span>
-      <button type="button" onClick={onRemove} aria-label={`移除 ${entry.name}`} title="移出生词本" className={ICON_BUTTON}>
+      <button
+        type="button"
+        onClick={onRemove}
+        aria-label={t('wordBook.removeWord', { word: entry.name })}
+        title={t('wordBook.remove')}
+        className={ICON_BUTTON}
+      >
         <IconTrash />
       </button>
     </li>

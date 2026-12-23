@@ -1,4 +1,5 @@
 import type { IWordBookEntry } from './record'
+import i18n from '@/i18n'
 import type { Dictionary, LanguageType, Word } from '@/typings'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
@@ -78,7 +79,7 @@ export function useToggleWordBook(word: Word, source: Pick<Dictionary, 'id' | 'l
       })
     } catch (error) {
       console.error('更新生词本时出错：', error)
-      alert('没有保存成功，请检查浏览器是否允许本站存储数据')
+      alert(i18n.t('wordBook.saveFailed'))
     }
   }, [word, id, language, languageCategory])
 }

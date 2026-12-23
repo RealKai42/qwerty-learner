@@ -1,14 +1,15 @@
+import i18n from '@/i18n'
 import { CTRL } from '@/utils'
 
-/** Practice page actions with a hotkey that the user can change. Enter and the result page keys are fixed. */
+/** Practice page actions with a hotkey that the user can change. Their names are in the translations. Enter and the result page keys are fixed. */
 export const hotkeyActions = [
-  { id: 'peek', name: '按住显示单词和释义', defaultHotkey: 'tab' },
-  { id: 'pronounce', name: '播放发音', defaultHotkey: 'ctrl+j' },
-  { id: 'toggleWordBook', name: '加入或移出生词本', defaultHotkey: 'ctrl+b' },
-  { id: 'toggleDictation', name: '开关默写模式', defaultHotkey: 'ctrl+v' },
-  { id: 'toggleTranslation', name: '开关释义显示', defaultHotkey: 'ctrl+shift+v' },
-  { id: 'prevWord', name: '上一个单词', defaultHotkey: 'ctrl+shift+arrowleft' },
-  { id: 'nextWord', name: '下一个单词', defaultHotkey: 'ctrl+shift+arrowright' },
+  { id: 'peek', defaultHotkey: 'tab' },
+  { id: 'pronounce', defaultHotkey: 'ctrl+j' },
+  { id: 'toggleWordBook', defaultHotkey: 'ctrl+b' },
+  { id: 'toggleDictation', defaultHotkey: 'ctrl+v' },
+  { id: 'toggleTranslation', defaultHotkey: 'ctrl+shift+v' },
+  { id: 'prevWord', defaultHotkey: 'ctrl+shift+arrowleft' },
+  { id: 'nextWord', defaultHotkey: 'ctrl+shift+arrowright' },
 ] as const
 
 export type HotkeyAction = (typeof hotkeyActions)[number]['id']
@@ -44,7 +45,7 @@ function modifierNames(): Record<string, string> {
 }
 
 export function formatHotkey(hotkey: string): string {
-  if (!hotkey) return '未设置'
+  if (!hotkey) return i18n.t('hotkeys.none')
   return hotkey
     .split('+')
     .map((key) => modifierNames()[key] ?? keyNames[key] ?? key[0].toUpperCase() + key.slice(1))
@@ -53,7 +54,7 @@ export function formatHotkey(hotkey: string): string {
 
 /** Add the hotkey to a tooltip, or leave the tooltip alone when there is none. */
 export function withHotkey(text: string, hotkey: string): string {
-  return hotkey ? `${text}（${formatHotkey(hotkey)}）` : text
+  return hotkey ? i18n.t('hotkeys.tooltip', { text, key: formatHotkey(hotkey) }) : text
 }
 
 /** Keys that browsers keep for tabs, reload and the address bar, or that would be missed if a page took them. */
@@ -69,16 +70,16 @@ export function readHotkey(event: KeyboardEvent): { hotkey: string } | { error: 
   if (MODIFIER_KEYS.includes(event.key) || event.isComposing || !event.code) return null
 
   const key = event.code.replace(/^(Key|Digit|Numpad(?=\d))/, '').toLowerCase()
-  if (['enter', 'numpadenter', 'space', 'escape', 'backspace'].includes(key)) return { error: '这个按键有固定用途，请换一个' }
+  if (['enter', 'numpadenter', 'space', 'escape', 'backspace'].includes(key)) return { error: i18n.t('hotkeys.error.fixed') }
 
   // A character without Ctrl, Alt or Meta is typed into the word.
   const isCharacter = event.key.length === 1 || event.key === 'Dead'
   if (isCharacter && !event.ctrlKey && !event.altKey && !event.metaKey) {
     const { ctrl, alt, meta } = modifierNames()
-    return { error: `字母、数字和符号需要搭配 ${ctrl}、${alt} 或 ${meta}` }
+    return { error: i18n.t('hotkeys.error.needsModifier', { ctrl, alt, meta }) }
   }
 
-  if (key === 'f5' || ((event.ctrlKey || event.metaKey) && BROWSER_KEYS.includes(key))) return { error: '这个组合由浏览器使用，请换一个' }
+  if (key === 'f5' || ((event.ctrlKey || event.metaKey) && BROWSER_KEYS.includes(key))) return { error: i18n.t('hotkeys.error.browser') }
 
   const modifiers = [event.ctrlKey && 'ctrl', event.altKey && 'alt', event.shiftKey && 'shift', event.metaKey && 'meta'].filter(Boolean)
   return { hotkey: [...modifiers, key].join('+') }

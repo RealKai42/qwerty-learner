@@ -3,27 +3,28 @@ import ezbdc from '@/assets/friendlinks/ezbdc.jpg'
 import kk from '@/assets/friendlinks/kk.jpg'
 import web_worker from '@/assets/friendlinks/web-worker.png'
 import type React from 'react'
+import { useTranslation } from 'react-i18next'
 
 export const FriendLinks: React.FC = () => {
+  const { t } = useTranslation()
   const links = [
     {
-      title: 'ez背单词',
+      title: t('friendLinks.items.ez.title'),
       href: 'https://ezbdc.dashu.ai',
       imgSrc: ezbdc,
-      description: '一款极简的英文单词学习应用，可以非常方便高效地学习英文，具有有挑战性的单词背诵模式，无需注册，下载即用',
+      description: t('friendLinks.items.ez.description'),
     },
     {
       title: 'Kai',
       href: 'https://kaiyi.cool/',
       imgSrc: kk,
-      description: 'Kai 的个人博客，记录了一些技术文章，生活感悟，以及一些有趣的小项目',
+      description: t('friendLinks.items.kai.description'),
     },
     {
-      title: 'Web Worker-前端程序员都爱听',
+      title: t('friendLinks.items.webWorker.title'),
       href: 'https://www.xiaoyuzhoufm.com/podcast/613753ef23c82a9a1ccfdf35',
       imgSrc: web_worker,
-      description:
-        'Web Worker 播客是几个前端程序员闲聊的前端中文音频播客节目。节目围绕程序员领域瞎聊，聊资讯、聊职场、聊技术选型……只要是和 web 开发有关的都可以聊。',
+      description: t('friendLinks.items.webWorker.description'),
     },
   ]
 
@@ -31,7 +32,7 @@ export const FriendLinks: React.FC = () => {
     <Layout>
       <div className="flex w-full flex-1 flex-col items-center px-4 pt-20">
         <div className="flex w-full max-w-md flex-grow flex-col items-center">
-          <div className="mt-5 text-center text-lg font-bold dark:text-gray-50">友情链接</div>
+          <div className="mt-5 text-center text-lg font-bold dark:text-gray-50">{t('friendLinks.title')}</div>
           <div className="links flex w-full flex-col items-center gap-y-8 py-5">
             {links.map((link, index) => (
               <a
@@ -54,7 +55,7 @@ export const FriendLinks: React.FC = () => {
           </div>
         </div>
         <div className="mt-auto pb-5 text-center text-sm text-gray-500">
-          想要添加友链？请联系邮箱：
+          {t('friendLinks.contact')}
           <a href="mailto:me@kaiyi.cool" className="text-blue-500">
             me@kaiyi.cool
           </a>
