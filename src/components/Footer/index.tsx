@@ -10,7 +10,7 @@ import { recordOpenInfoPanelAction } from '@/utils'
 import { useAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import type React from 'react'
-import { useCallback } from 'react'
+import { useCallback, useEffect } from 'react'
 import { Trans, useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
@@ -36,6 +36,9 @@ const Footer: React.FC = () => {
   const { t } = useTranslation()
   const [infoPanelState, setInfoPanelState] = useAtom(infoPanelStateAtom)
   const navigate = useNavigate()
+
+  // Going back in the browser leaves the page with its panel. The next page must not open with it.
+  useEffect(() => () => setInfoPanelState({ donate: false, vsc: false, community: false, redBook: false }), [setInfoPanelState])
 
   const handleOpenInfoPanel = useCallback(
     (modalType: InfoPanelType) => {

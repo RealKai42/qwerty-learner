@@ -14,7 +14,15 @@ import { DonateCard } from '@/components/DonateCard'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import i18n from '@/i18n'
-import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
+import {
+  currentChapterAtom,
+  currentDictIdAtom,
+  currentDictInfoAtom,
+  infoPanelStateAtom,
+  isReviewModeAtom,
+  randomConfigAtom,
+  reviewModeInfoAtom,
+} from '@/store'
 import { IsDesktop, isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isDialogOpen } from '@/utils/hotkeys'
@@ -71,6 +79,11 @@ const App: React.FC = () => {
       window.removeEventListener('blur', onBlur)
     }
   }, [dispatch])
+
+  const isInfoPanelOpen = Object.values(useAtomValue(infoPanelStateAtom)).some(Boolean)
+  useEffect(() => {
+    if (isInfoPanelOpen) dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
+  }, [isInfoPanelOpen, dispatch])
 
   useEffect(() => {
     state.chapterData.words?.length > 0 ? setIsLoading(false) : setIsLoading(true)
@@ -134,7 +147,7 @@ const App: React.FC = () => {
     return () => clearInterval(intervalId)
   }, [state.isTyping, dispatch])
 
-  useConfetti(state.isFinished)
+  useConfetti(state.isFinished && state.chapterData.correctCount > 0)
 
   return (
     <TypingContext.Provider value={{ state: state, dispatch }}>

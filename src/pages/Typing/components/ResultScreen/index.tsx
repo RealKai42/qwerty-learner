@@ -29,6 +29,7 @@ import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconFire from '~icons/heroicons/fire-solid'
+import IconSkip from '~icons/heroicons/forward-solid'
 import IconThumbUp from '~icons/heroicons/hand-thumb-up-solid'
 import IconHeart from '~icons/heroicons/heart-solid'
 import IconXiaoHongShu from '~icons/my-icons/xiaohongshu-outline'
@@ -119,9 +120,14 @@ const ResultScreen = () => {
   }, [currentChapter, currentDictInfo])
 
   const wordCount = state.chapterData.words.length
+  const practicedCount = state.chapterData.userInputLogs.filter((log) => log.correctCount > 0 || log.wrongCount > 0).length
   const correctRate = wordCount === 0 ? 1 : (wordCount - wrongWords.length) / wordCount
   const [SummaryIcon, summary] =
-    wrongWords.length === 0
+    practicedCount === 0
+      ? [IconSkip, t('result.allSkipped')]
+      : practicedCount < wordCount && wrongWords.length === 0
+      ? [IconHeart, t('result.noMistakes', { total: practicedCount })]
+      : wrongWords.length === 0
       ? [IconHeart, t('result.allCorrect')]
       : correctRate >= 0.85
       ? [IconHeart, t('result.onlyWrong', { total: wrongWords.length })]
@@ -129,21 +135,19 @@ const ResultScreen = () => {
       ? [IconThumbUp, t('result.someMistakes')]
       : [IconFire, t('result.manyMistakes')]
 
+  /** Dictation from the results is for one chapter only. */
+  const closeAutoDictation = useCallback(() => {
+    setWordDictationConfig((old) => (old.isOpen && old.openBy === 'auto' ? { ...old, isOpen: false } : old))
+  }, [setWordDictationConfig])
+
   const repeatButtonHandler = useCallback(async () => {
     if (isReviewMode) {
       return
     }
 
-    setWordDictationConfig((old) => {
-      if (old.isOpen) {
-        if (old.openBy === 'auto') {
-          return { ...old, isOpen: false }
-        }
-      }
-      return old
-    })
+    closeAutoDictation()
     dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
+  }, [isReviewMode, closeAutoDictation, dispatch, randomConfig.isOpen])
 
   const dictationButtonHandler = useCallback(async () => {
     if (isReviewMode) {
@@ -159,14 +163,7 @@ const ResultScreen = () => {
       return
     }
 
-    setWordDictationConfig((old) => {
-      if (old.isOpen) {
-        if (old.openBy === 'auto') {
-          return { ...old, isOpen: false }
-        }
-      }
-      return old
-    })
+    closeAutoDictation()
     if (!isLastChapter) {
       setCurrentChapter((old) => old + 1)
       dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
@@ -175,7 +172,7 @@ const ResultScreen = () => {
     } else {
       navigate('/gallery')
     }
-  }, [dispatch, isLastChapter, isReviewMode, isWordBook, navigate, setCurrentChapter, setWordDictationConfig])
+  }, [dispatch, isLastChapter, isReviewMode, isWordBook, navigate, setCurrentChapter, closeAutoDictation])
 
   const leaveReview = useCallback(() => {
     if (returnTo) setCurrentDictId(returnTo.dictId)
@@ -187,9 +184,12 @@ const ResultScreen = () => {
     if (isReviewMode) {
       leaveReview()
     } else {
+      closeAutoDictation()
       dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: false })
+      // Closing is not a start: the time begins with the first key.
+      dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
     }
-  }, [dispatch, isReviewMode, leaveReview])
+  }, [closeAutoDictation, dispatch, isReviewMode, leaveReview])
 
   const onNavigateToGallery = useCallback(() => {
     leaveReview()
@@ -270,7 +270,11 @@ const ResultScreen = () => {
             {/* In a low window the words and the rings shrink, so that the buttons below stay in view. */}
             <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem),23rem)]">
               <dl className="flex shrink-0 flex-col justify-between gap-3">
-                <RemarkRing value={`${state.timerData.accuracy}%`} name={t('result.accuracy')} percentage={state.timerData.accuracy} />
+                <RemarkRing
+                  value={practicedCount === 0 ? '–' : `${state.timerData.accuracy}%`}
+                  name={t('result.accuracy')}
+                  percentage={practicedCount === 0 ? 0 : state.timerData.accuracy}
+                />
                 <RemarkRing value={formatDuration(state.timerData.time)} name={t('result.time')} />
                 <RemarkRing value={`${state.timerData.wpm}`} name="WPM" />
               </dl>
@@ -284,7 +288,7 @@ const ResultScreen = () => {
                   </ul>
                 ) : (
                   <div className="flex flex-1 items-center justify-center">
-                    <IconHeart className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
+                    <SummaryIcon className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
                   </div>
                 )}
                 <p className="flex h-11 shrink-0 items-center gap-2 bg-indigo-200 px-5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
