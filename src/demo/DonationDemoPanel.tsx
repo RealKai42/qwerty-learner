@@ -12,7 +12,7 @@ import { useContext, useEffect, useState } from 'react'
 const DAY = 24 * 60 * 60 * 1000
 
 const PRESETS: Record<string, PracticeStats> = {
-  新用户: { chapters: 6, words: 124, practiceDays: 3, streak: 3 },
+  新用户: { chapters: 6, words: 124, practiceDays: 1, streak: 1 },
   练了一个月: { chapters: 58, words: 1186, practiceDays: 23, streak: 9 },
   老用户: { chapters: 640, words: 12480, practiceDays: 168, streak: 31 },
 }

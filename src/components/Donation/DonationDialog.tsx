@@ -12,7 +12,7 @@ import { keepsakeOf, pickDesign, randomSeed } from './keepsake'
 import type { Reason } from './reasons'
 import { pickReason } from './reasons'
 import type { PracticeStats } from './rules'
-import { RULES } from './rules'
+import { RULES, daysBetween } from './rules'
 import { readPracticeStats, readPracticedWords } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
@@ -110,7 +110,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
   // The dialog keeps its words when the user becomes a supporter in it.
   const [{ isSupporter, supportedDays, reason, defaultAmount, offersMute }] = useState(() => ({
     isSupporter: history.supports.length > 0,
-    supportedDays: dayjs().diff(history.supports.at(-1)?.at, 'day'),
+    supportedDays: daysBetween(history.supports.at(-1)?.at ?? Date.now(), Date.now()),
     reason: history.supports.length > 0 ? undefined : demoReason ?? pickReason(history.lastReason, stats),
     defaultAmount: history.supports.at(-1)?.amount ?? (scene?.isMajor ? MILESTONE_AMOUNT : DEFAULT_AMOUNT),
     offersMute: scene !== undefined && history.dismissals >= RULES.offerMuteAfter,
@@ -242,7 +242,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                         <IconX className="h-5 w-5" />
                       </button>
                     </div>
-                    <div className="grid min-h-[548px] min-[850px]:grid-cols-[340px_460px]">
+                    <div className="grid min-h-[548px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[340px_460px]">
                       <ReasonPicture reason={reason} stats={stats} town={town} isSpecial={isSpecialAmount(amount)} />
                       <div className="flex flex-col px-8 pt-[26px]">
                         <Dialog.Title
@@ -298,7 +298,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                         <p className="mt-2 text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t('donate.hint')}</p>
 
                         {/* It stays in view too. */}
-                        <div className="sticky bottom-0 mt-auto flex items-center rounded-b-[22px] bg-white pb-5 pt-2 dark:bg-gray-800">
+                        <div className="sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-2 dark:bg-gray-800">
                           <button ref={laterRef} type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
                             {t(scene ? 'donate.later' : 'common.close')}
                           </button>
