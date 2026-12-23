@@ -37,8 +37,8 @@ function goToNextWord(state: State): State {
 function typeLetter(state: State, letter: string): State {
   // A fast typist does not wait for the next word to appear.
   if (state.phase === 'correct' && state.wordIndex < WORDS.length - 1) return typeLetter(goToNextWord(state), letter)
-  // The reader pressed the lit key just after the page had pressed it.
-  if (state.phase === 'opening' && state.typed.endsWith(letter)) return { ...state, phase: 'typing', startedAt: Date.now() }
+  // The reader is a little behind the page, and presses a letter that the page has typed already.
+  if (state.phase === 'opening' && state.typed.includes(letter)) return { ...state, startedAt: state.startedAt ?? Date.now() }
   // The first letter starts the word again without waiting. The others belong to the word that just failed.
   if (state.phase === 'wrong' && letter === WORDS[state.wordIndex].name[0])
     return typeLetter({ ...state, phase: 'typing', typed: '' }, letter)
@@ -181,6 +181,15 @@ export default function TryKeyboard({ sound }: TryKeyboardProps) {
     )
     return () => window.clearTimeout(timer)
   }, [phase])
+
+  // A mouse can leave the key before its button goes up, and then only the window hears about it.
+  useEffect(() => {
+    const onPointerUp = (e: globalThis.PointerEvent) => {
+      if (held.current?.pointerId === e.pointerId) held.current = undefined
+    }
+    window.addEventListener('pointerup', onPointerUp)
+    return () => window.removeEventListener('pointerup', onPointerUp)
+  }, [])
 
   // A narrow window on a computer shows this page too, and there the real keys should work.
   useEffect(() => {

@@ -212,11 +212,12 @@ test('the phone page keeps the order of overlapping thumbs and forgives an early
   const send = (letter: string, type: string, pointerId: number) =>
     device.getByRole('button', { name: letter, exact: true }).dispatchEvent(type, { pointerId, clientX: 10, clientY: 10, bubbles: true })
 
-  // The page types s last. The reader's own tap on s right after it is not a mistake.
+  // The page types s last. A reader who is behind and still taps those letters makes no mistake.
   await device.evaluate(async (element) => {
     const find = (letter: string) => [...element.querySelectorAll('button')].find((button) => button.textContent === letter)
     while (find('c')?.tabIndex !== 0) await new Promise(requestAnimationFrame)
-    for (const type of ['pointerdown', 'pointerup']) find('s')?.dispatchEvent(new PointerEvent(type, { pointerId: 1, bubbles: true }))
+    for (const letter of 'mus')
+      for (const type of ['pointerdown', 'pointerup']) find(letter)?.dispatchEvent(new PointerEvent(type, { pointerId: 1, bubbles: true }))
   })
   await expect(device.locator('button[tabindex="0"]', { hasText: 'c' })).toBeVisible()
 
@@ -225,6 +226,20 @@ test('the phone page keeps the order of overlapping thumbs and forgives an early
   await send('l', 'pointerup', 2)
   await send('c', 'pointerup', 1)
   await expect(device.locator('button[tabindex="0"]', { hasText: 'e' })).toBeVisible()
+})
+
+test('a mouse that leaves a key does not type it', async ({ page }) => {
+  await page.setViewportSize({ width: 560, height: 800 })
+  await page.goto('/')
+  const device = page.getByRole('region', { name: '试打一个单词' })
+  await expect(device.locator('button[tabindex="0"]', { hasText: 'c' })).toBeVisible()
+
+  await device.getByRole('button', { name: 'x', exact: true }).hover()
+  await page.mouse.down()
+  await page.mouse.move(280, 90)
+  await page.mouse.up()
+  await device.getByRole('button', { name: 'c', exact: true }).click()
+  await expect(device.locator('button[tabindex="0"]', { hasText: 'l' })).toBeVisible()
 })
 
 test('the small copy button shows the address when copying fails', async ({ page, baseURL }) => {

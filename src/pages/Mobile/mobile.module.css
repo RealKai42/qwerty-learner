@@ -107,6 +107,22 @@
   transition: border-color 0.2s;
 }
 
+/* With large text the name does not fit beside the button. It then wraps below the edge, and the logo stands alone. */
+.name {
+  display: flex;
+  height: 1.6em;
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.name::before {
+  width: 1px;
+  height: 100%;
+  content: '';
+}
+
 .headerRaised {
   border-color: var(--line);
 }
@@ -137,7 +153,8 @@
   align-items: center;
   gap: 6px;
   height: 34px;
-  margin-left: auto;
+  flex: none;
+  white-space: nowrap;
   padding: 0 14px;
   border-radius: 17px;
   background: var(--signal);
