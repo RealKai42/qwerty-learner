@@ -164,23 +164,24 @@
     },
     "dotsLabel": "单词图，每个点是一个练过的单词",
     "stage": {
-      "0": "刚学",
+      "0": "待巩固",
       "1": "在记",
       "2": "记牢"
     },
     "stageDetail": {
-      "0": "练过，还没有隔天再打对",
-      "1": "隔 1 到 4 天还能打对",
-      "2": "隔 7 天以上还能打对"
+      "0": "还没有隔天再打对，或者后来又打错了",
+      "1": "隔天再练打对过，还没到记牢",
+      "2": "先后隔 1、2、4、7 天再练都打对了"
     },
     "words": {
       "title": "练过 {{total}} 个单词",
       "remembered": "其中 {{total}} 个隔天还能打对。",
-      "note": "每个点是一个单词，按第一次练的先后排列。"
+      "note": "每个点是一个单词，按第一次练的先后排列。",
+      "stages": "先后隔 1、2、4、7 天再练，每次都一次打对，算记牢。打错或看了答案，就回到待巩固。看着单词打的也算。"
     },
     "totals": {
-      "keys": "一共敲键",
-      "time": "打字时间",
+      "letters": "打过的字母",
+      "time": "练完的章节用时",
       "hours": "小时",
       "minutes": "分钟",
       "clean": "从没打错的词"
@@ -193,7 +194,7 @@
     },
     "recall": {
       "title": "隔了{{gap}}，还能一次打对 {{share}}",
-      "note": "你的遗忘曲线：隔几天再练同一个词，一次打对的比例。",
+      "note": "隔几天再练同一个词，一次打对的比例。看着打和默写都算。",
       "gaps": ["1 天", "2 到 3 天", "4 到 7 天", "8 到 15 天", "16 到 30 天", "一个月以上"],
       "shortGaps": ["1 天", "2–3 天", "4–7 天", "8–15 天", "16–30 天", "一个月+"],
       "tip": "隔了{{gap}}\n{{total}} 次里有 {{share}} 一次打对"
@@ -207,26 +208,28 @@
       "showAll": "显示全部 {{total}} 本"
     },
     "calendar": {
-      "label": "练习日历",
+      "label": "练习日历，用方向键选一天",
       "words": "练了 {{total}} 个单词",
       "none": "没有练习"
     },
     "day": {
       "today": "今天",
       "words": "{{total}} 个单词",
-      "minutes": "，{{total}} 分钟",
+      "minutes": "，练完的章节用了 {{total}} 分钟",
       "review": "{{name}}（复习）",
       "chapters": "{{name}}，{{total}} 章",
       "mistakes": "打错过"
     },
     "practice": {
       "title": "一共练了 {{total}} 天",
-      "note": "从{{date}}开始。最近 7 天练了 {{days}} 天。",
+      "note": "从{{date}}开始。",
+      "recent": "最近 7 天练了 {{days}} 天。",
       "range": "时间范围",
       "pastYear": "近一年"
     },
     "hours": {
-      "title": "多半在 {{start}} 到 {{end}} 练",
+      "mostly": "多半在 {{start}} 到 {{end}} 练",
+      "most": "{{start}} 到 {{end}} 练得最多",
       "note": "{{share}} 的单词是这段时间打的。圆越大，打得越多。",
       "words": "打了 {{total}} 个单词"
     },
@@ -235,7 +238,7 @@
       "emptyNote": "再练几周，这里会画出你的变化。",
       "faster": "比刚开始快了 {{value}} WPM",
       "recent": "最近的速度是 {{value}} WPM",
-      "change": "最初 {{first}}，最近 {{recent}}。",
+      "change": "头 {{weeks}} 周平均 {{first}}，最近练的 {{weeks}} 周平均 {{recent}}。",
       "note": "WPM 是每分钟打的单词数，和结算页的算法一样。",
       "weekly": "每周的速度",
       "best": "最快的一周是 {{value}} WPM。",
@@ -243,18 +246,19 @@
     },
     "accuracy": {
       "title": "正确率",
-      "better": "正确率也高了一点",
-      "note": "最初 {{first}}，最近 {{recent}}。"
+      "better": "正确率高了一点",
+      "betterToo": "正确率也高了一点",
+      "note": "头 {{weeks}} 周平均 {{first}}，最近练的 {{weeks}} 周平均 {{recent}}。"
     },
     "pairs": {
       "title": "{{fast}} 打得最顺，{{slow}} 最卡",
-      "note": "打完第一个字母，到打出第二个字母的时间。",
+      "note": "打完第一个字母，到打出第二个字母，通常要多久。",
       "fast": "最顺的",
       "slow": "最卡的"
     },
     "pauses": {
       "title": "这些词，你会在中间停一下",
-      "note": "横线越长，停得越久。多半是拼写没记牢的地方。",
+      "note": "横线越长，停得越久。只看至少练过两次的长单词。",
       "tip": "平均停 {{time}}"
     },
     "hands": {
@@ -269,10 +273,10 @@
       "missed": "{{letter}} 最容易打错",
       "missedNote": "每打 100 次大约错 {{total}} 次。八根手指里，{{finger}}错得最多。",
       "slowest": "{{letter}} 找得最慢",
-      "slowestNote": "平均要 {{time}}。八根手指里，{{finger}}最慢。",
+      "slowestNote": "从上一个字母到它，通常要 {{time}}。八根手指里，{{finger}}最慢。",
       "perfect": "还没有打错过",
       "perfectNote": "以后打错的字母会在这里标出来。",
-      "tip": "打过 {{total}} 次\n打错 {{rate}}，平均 {{time}}",
+      "tip": "在练过的单词里出现 {{total}} 次\n大约打错 {{rate}}，通常要 {{time}}",
       "rare": "打得还不多"
     },
     "mixUps": {

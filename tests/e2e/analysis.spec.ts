@@ -87,7 +87,7 @@ test('every word is a dot with its stage, and the stages can be told apart', asy
   const words = group(page, 'words')
   await expect(words.getByRole('heading', { name: '练过 3 个单词' })).toBeVisible()
   await expect(words).toContainText('其中 2 个隔天还能打对')
-  await expect(words.getByRole('button', { name: /刚学/ })).toContainText('1')
+  await expect(words.getByRole('button', { name: /待巩固/ })).toContainText('1')
   await expect(words.getByRole('button', { name: /在记/ })).toContainText('1')
   await expect(words.getByRole('button', { name: /记牢/ })).toContainText('1')
 
@@ -104,7 +104,7 @@ test('every word is a dot with its stage, and the stages can be told apart', asy
 test('with a few words, the charts that need more practice are left out', async ({ page }) => {
   const errors = await openWithRecords(page, [{ word: 'cancel', daysAgo: 0 }], [{ daysAgo: 0, chapter: 0, time: 60 }])
   await expect(page.getByRole('heading', { name: '练过 1 个单词' })).toBeVisible()
-  await expect(page.getByText('你的遗忘曲线')).toBeHidden()
+  await expect(page.getByText('看着打和默写都算')).toBeHidden()
   await expect(page.getByText('再练几周，这里会画出你的变化')).toBeVisible()
   await expect(group(page, 'keyboard')).toBeHidden()
   await expect(page.getByRole('button', { name: '手指' })).toBeHidden()
@@ -136,6 +136,36 @@ test('old and broken records do not stop the page', async ({ page }) => {
   const range = group(page, 'practice').getByRole('group', { name: '时间范围' })
   await range.getByRole('button').last().click()
   await expect(range.getByRole('button').last()).toHaveAttribute('aria-pressed', 'true')
+  await expect(group(page, 'practice').getByRole('status')).toContainText('1 个单词')
+})
+
+test('a word that is forgotten again, a long break and scattered hours are described as they are', async ({ page }) => {
+  await openWithRecords(page, [
+    { word: 'cancel', daysAgo: 63, hour: 1 },
+    { word: 'cancel', daysAgo: 62, hour: 6 },
+    { word: 'cancel', daysAgo: 61, hour: 11, wrongCount: 1, mistakes: { 0: ['v'] } },
+    { word: 'govern', daysAgo: 60, hour: 16 },
+  ])
+  const words = group(page, 'words')
+  await words.getByRole('button', { name: /待巩固/ }).hover()
+  await expect(tip(page)).toContainText('或者后来又打错了')
+  await expect(words.getByRole('button', { name: /待巩固/ })).toContainText('2')
+  await expect(page.getByRole('heading', { name: /练得最多/ })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /多半在/ })).toBeHidden()
+  // Nobody needs to read that they did not practice.
+  await expect(group(page, 'practice').getByText(/最近 7 天/)).toBeHidden()
+})
+
+test('the text in the charts keeps its size in a narrow window', async ({ page }) => {
+  await page.setViewportSize({ width: 620, height: 800 })
+  await openWithRecords(page, [
+    { word: 'cancel', daysAgo: 300 },
+    { word: 'cancel', daysAgo: 1 },
+  ])
+  const heights = await group(page, 'practice')
+    .locator('svg text')
+    .evaluateAll((texts) => texts.map((text) => text.getBoundingClientRect().height))
+  expect(Math.min(...heights)).toBeGreaterThan(12)
 })
 
 test('the calendar opens a day, first the last one with practice', async ({ page }) => {
@@ -157,11 +187,16 @@ test('the calendar opens a day, first the last one with practice', async ({ page
     return Math.floor(now.getTime() / 86_400_000 - now.getTimezoneOffset() / 1440)
   })
   await practice.locator(`[data-day="${day - 5}"]`).click()
-  await expect(detail).toContainText('2 个单词，2 分钟')
+  await expect(detail).toContainText('2 个单词，练完的章节用了 2 分钟')
   await expect(detail).toContainText('CET-4 第 1 章')
   await expect(detail.getByRole('listitem')).toHaveText(['cancel'])
   await practice.locator(`[data-day="${day}"]`).click()
   await expect(detail).toContainText('没有练习')
+  // The arrow keys go to the day before.
+  await practice.getByRole('application').focus()
+  await page.keyboard.press('ArrowUp')
+  await page.keyboard.press('ArrowUp')
+  await expect(detail).toContainText('1 个单词')
 })
 
 test('the speed is the one of the results screen, and only a gain is a headline', async ({ page }) => {
@@ -174,7 +209,7 @@ test('the speed is the one of the results screen, and only a gain is a headline'
     weeks.map((daysAgo, i) => ({ daysAgo, chapter: 0, time: i < 4 ? 60 : 30 })),
   )
   await expect(page.getByRole('heading', { name: '比刚开始快了 20 WPM' })).toBeVisible()
-  await expect(group(page, 'speed')).toContainText('最初 20，最近 40')
+  await expect(group(page, 'speed')).toContainText('头 4 周平均 20，最近练的 4 周平均 40')
 })
 
 test('the keyboard marks the key that should have been pressed, by how often it is missed', async ({ page }) => {

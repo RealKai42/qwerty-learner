@@ -59,7 +59,9 @@ export type Stats = {
   mixUps: Map<string, number>
   /** The time before each letter but the first. */
   rhythms: Map<string, { sums: number[]; count: number }>
-  keyCount: number
+  /** The letters of the finished words. The records do not tell which ones were typed again after a mistake. */
+  letterCount: number
+  /** The time of the finished chapters. */
   seconds: number
 }
 
@@ -75,7 +77,7 @@ const createStats = (): Stats => ({
   pairs: new Map(),
   mixUps: new Map(),
   rhythms: new Map(),
-  keyCount: 0,
+  letterCount: 0,
   seconds: 0,
 })
 
@@ -100,11 +102,11 @@ const getDay = (stats: Stats, day: number) =>
 const isLetter = (letter: string | undefined): letter is string =>
   letter !== undefined && letter >= 'a' && letter <= 'z' && letter.length === 1
 
-function addKeys(stats: Stats, { word, timing, mistakes, wrongCount }: IWordRecord) {
+function addKeys(stats: Stats, { word, timing, mistakes }: IWordRecord) {
   const letters = word.toLowerCase()
   // A skipped word has fewer times than letters. Romaji can be typed in another spelling than the recorded one.
   const isComplete = timing.length === letters.length - 1
-  stats.keyCount += isComplete ? letters.length + wrongCount : timing.length + 1 + wrongCount
+  stats.letterCount += isComplete ? letters.length : timing.length
 
   for (let i = 0; i < letters.length; i++) {
     const letter = letters[i]

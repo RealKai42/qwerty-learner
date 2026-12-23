@@ -47,7 +47,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
 
   const hours = stats.seconds / 3600
   const totals = [
-    { name: t('analysis.totals.keys'), value: formatNumber(stats.keyCount) },
+    { name: t('analysis.totals.letters'), value: formatNumber(stats.letterCount) },
     hours >= 1
       ? { name: t('analysis.totals.time'), value: hours.toFixed(1), unit: t('analysis.totals.hours') }
       : { name: t('analysis.totals.time'), value: `${Math.round(stats.seconds / 60)}`, unit: t('analysis.totals.minutes') },
@@ -79,6 +79,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
           </button>
         ))}
       </div>
+      <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">{t('analysis.words.stages')}</p>
 
       <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-3">
         {totals.map(({ name, value, unit }) => (
