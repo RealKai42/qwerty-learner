@@ -104,6 +104,19 @@ test('leads from a finished textbook to the next volume', async ({ page }) => {
   await expect(page.getByRole('button', { name: '第 1 章', exact: true })).toBeVisible()
 })
 
+test('opens a next volume that is finished as well at its first chapter', async ({ page }) => {
+  await setStorage(page, { currentDict: 'san1', currentChapter: 3 })
+  await addFinishedChapters(page, [...chapters('san2', 4, 1000), ...chapters('san1', 4, 2000)])
+  await page.getByRole('button', { name: /^人教版 旧版 三上 · / }).click()
+  await expect(dialog(page).getByRole('button', { name: /^下一册/ })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await recent(page)
+    .getByRole('button', { name: /三上 下一册 三下$/ })
+    .click()
+  await expect(page.getByRole('link', { name: '人教版 旧版 三下' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '第 1 章', exact: true })).toBeVisible()
+})
+
 test('offers no next volume where the set has no order', async ({ page }) => {
   await setStorage(page, { currentDict: 'jsArray', currentChapter: 1 })
   await addFinishedChapters(page, chapters('jsArray', 2, 1000))

@@ -1,3 +1,4 @@
+import { getStartOfNextVolume } from './hooks/useDictPlace'
 import type { DictPractice } from './hooks/useDictPractices'
 import useOpenChapter from './hooks/useOpenChapter'
 import { getNeighbor } from './shelves'
@@ -33,7 +34,7 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
           const status = startsAgain ? t('gallery.finished') : [getChapterName(dictionary, place.chapter), stop].filter(Boolean).join(' · ')
 
           const onContinue = () => {
-            if (next) openChapter(next.dictionary.id, practices.get(next.dictionary.id)?.place ?? { chapter: 0, progress: null })
+            if (next) openChapter(next.dictionary.id, getStartOfNextVolume(practices.get(next.dictionary.id)))
             else openChapter(id, startsAgain ? { chapter: 0, progress: null } : place)
           }
           const action = next

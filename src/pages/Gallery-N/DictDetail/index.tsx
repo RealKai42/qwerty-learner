@@ -4,7 +4,7 @@ import { getOwnDescription } from '../DictionaryCard'
 import { ErrorTable } from '../ErrorTable'
 import { getRowsFromErrorWordData } from '../ErrorTable/columns'
 import { ReviewDetail } from '../ReviewDetail'
-import { useDictPlace } from '../hooks/useDictPlace'
+import { getStartOfNextVolume, useDictPlace } from '../hooks/useDictPlace'
 import useErrorWordData from '../hooks/useErrorWords'
 import useOpenChapter from '../hooks/useOpenChapter'
 import { getNeighbor } from '../shelves'
@@ -50,7 +50,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
 
   const previous = getNeighbor(dict.id, -1)
   const next = getNeighbor(dict.id, 1)
-  const { place: nextPlace } = useDictPlace(next?.dictionary ?? dict)
+  const nextPractice = useDictPlace(next?.dictionary ?? dict)
   // No chapter is marked until the place is known, so that the list does not jump.
   const chapter = isPracticed && !isAtEnd ? place?.chapter : undefined
   const { errorWordData, isLoading, error } = useErrorWordData(dict, reload)
@@ -146,7 +146,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
               <button
                 type="button"
                 className={PRIMARY_BUTTON}
-                onClick={() => openChapter(next.dictionary.id, nextPlace ?? { chapter: 0, progress: null })}
+                onClick={() => openChapter(next.dictionary.id, getStartOfNextVolume(nextPractice))}
               >
                 {t(`gallery.next.${next.kind}`, { name: next.name })}
               </button>
