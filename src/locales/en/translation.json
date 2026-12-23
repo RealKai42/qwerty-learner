@@ -14,7 +14,10 @@
     "previous": "Previous",
     "next": "Next",
     "playPronunciation": "Play pronunciation",
-    "pronunciationFailed": "The pronunciation could not be loaded. Check your connection"
+    "pronunciationFailed": "The pronunciation could not be loaded. Check your connection",
+    "pageFailed": "This page could not be loaded",
+    "pageFailedDetail": "Check your connection, then refresh. Your practice records are safe.",
+    "reload": "Refresh"
   },
   "donate": {
     "progress": "Qwerty Learner has been with you for <num>{{days}}</num> days. Together we have practiced <num>{{words}}</num> words and corrected <num>{{mistakes}}</num> typing mistakes. Every session is proof that you are getting better",
