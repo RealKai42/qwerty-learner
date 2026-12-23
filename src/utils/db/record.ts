@@ -133,6 +133,8 @@ export interface IReviewRecord {
   isFinished: boolean
   // 单词列表, 根据复习算法生成和修改，可能会有重复值
   words: Word[]
+  // 单词的练习顺序，元素是单词在 words 中的 index。和 index 一起保存，旧版本保存的复习没有这一项
+  order?: number[]
 }
 
 export class ReviewRecord implements IReviewRecord {
@@ -142,6 +144,7 @@ export class ReviewRecord implements IReviewRecord {
   createTime: number
   isFinished: boolean
   words: Word[]
+  order?: number[]
 
   constructor(dict: string, words: Word[]) {
     this.dict = dict

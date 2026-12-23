@@ -16,15 +16,7 @@ import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { preloadPages } from '@/pages'
-import {
-  currentChapterAtom,
-  currentDictIdAtom,
-  currentDictInfoAtom,
-  infoPanelStateAtom,
-  isReviewModeAtom,
-  randomConfigAtom,
-  reviewModeInfoAtom,
-} from '@/store'
+import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { isPracticeListId } from '@/store/wordBookAtom'
 import { isLegal } from '@/utils'
@@ -58,7 +50,6 @@ const App: React.FC = () => {
   const saveChapterRecord = useSaveChapterRecord()
   const getSavedProgress = useChapterProgress(chapterWords, state)
 
-  const reviewModeInfo = useAtomValue(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
   // 在组件挂载和currentDictId改变时，检查当前字典是否存在，如果不存在，则将其重置为默认值
@@ -116,11 +107,9 @@ const App: React.FC = () => {
         return
       }
 
-      const initialIndex = isReviewMode && reviewModeInfo.reviewRecord?.index ? reviewModeInfo.reviewRecord.index : 0
-
       dispatch({
         type: TypingStateActionType.SETUP_CHAPTER,
-        payload: { words, shouldShuffle: randomConfig.isOpen, initialIndex },
+        payload: { words, shouldShuffle: randomConfig.isOpen },
       })
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
