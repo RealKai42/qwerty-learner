@@ -2790,7 +2790,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan8',
     name: '外研高中必修2',
-    description: '外研高中必修2',
+    description: '少 91 个词，新学请用完整版',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheGaoZhong_2_T.json',
