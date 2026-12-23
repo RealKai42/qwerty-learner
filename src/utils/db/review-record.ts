@@ -1,7 +1,6 @@
 import { db } from '.'
 import { ReviewRecord } from './record'
 import type { TErrorWordData } from '@/pages/Gallery-N/hooks/useErrorWords'
-import type { Word } from '@/typings'
 import { useEffect, useState } from 'react'
 
 export function useGetLatestReviewRecord(dictID: string) {
@@ -26,40 +25,54 @@ async function getReviewRecords(dictID: string): Promise<ReviewRecord | undefine
   return latestRecord && (latestRecord.isFinished ? undefined : latestRecord)
 }
 
-type TRankedErrorWordData = TErrorWordData & {
-  errorCountScore: number
-  latestErrorTimeScore: number
+/** How many words one review has. */
+export const REVIEW_LENGTH = 20
+
+/** The words that the user has not typed without a mistake since their last mistake. The others come after them. */
+async function splitByCorrection(dictID: string, errorData: TErrorWordData[]) {
+  const latestCorrectTimes = new Map<string, number>()
+  await db.wordRecords
+    .where('dict')
+    .equals(dictID)
+    .each(({ word, wrongCount, timeStamp }) => {
+      if (wrongCount === 0) latestCorrectTimes.set(word, Math.max(latestCorrectTimes.get(word) ?? 0, timeStamp))
+    })
+
+  const correctTimeOf = ({ word }: TErrorWordData) => latestCorrectTimes.get(word) ?? 0
+  const isCorrected = (item: TErrorWordData) => correctTimeOf(item) >= item.latestErrorTime && correctTimeOf(item) > 0
+  return {
+    pending: errorData.filter((item) => !isCorrected(item)),
+    // The one that was typed longest ago comes first.
+    corrected: errorData.filter(isCorrected).sort((a, b) => correctTimeOf(a) - correctTimeOf(b)),
+  }
 }
 
-export async function generateNewWordReviewRecord(dictID: string, errorData: TErrorWordData[]) {
-  const errorCountRankings = [...errorData].sort((a, b) => a.errorCount - b.errorCount)
-  const latestErrorTimeRankings = [...errorData].sort((a, b) => a.latestErrorTime - b.latestErrorTime)
-
-  // 计算每个对象的排名得分
-  const errorDataWithRank: TRankedErrorWordData[] = errorData.map((item) => ({
-    ...item,
-    errorCountScore: errorCountRankings.indexOf(item) + 1,
-    latestErrorTimeScore: latestErrorTimeRankings.indexOf(item) + 1,
-  }))
-
-  // 根据加权排名进行排序
+/** Many and recent mistakes first. */
+function sortByMistakes(errorData: TErrorWordData[]): TErrorWordData[] {
   const errorCountWeight = 0.6
   const latestErrorTimeWeight = 0.4
 
-  const sortedWords: Word[] = errorDataWithRank
-    .sort((a, b) => {
-      // 计算 a 和 b 的得分
-      const scoreA = a.errorCountScore * errorCountWeight + a.latestErrorTimeScore * latestErrorTimeWeight
-      const scoreB = b.errorCountScore * errorCountWeight + b.latestErrorTimeScore * latestErrorTimeWeight
+  const scores = new Map(errorData.map((item) => [item, 0]))
+  const addRanks = (weight: number, compare: (a: TErrorWordData, b: TErrorWordData) => number) =>
+    [...errorData].sort(compare).forEach((item, rank) => scores.set(item, (scores.get(item) ?? 0) + rank * weight))
+  addRanks(errorCountWeight, (a, b) => a.errorCount - b.errorCount)
+  addRanks(latestErrorTimeWeight, (a, b) => a.latestErrorTime - b.latestErrorTime)
 
-      // 根据得分进行排序
-      return scoreA - scoreB
-    })
-    .map((item) => item.originData)
+  return [...errorData].sort((a, b) => (scores.get(b) ?? 0) - (scores.get(a) ?? 0))
+}
 
-  const record = new ReviewRecord(dictID, sortedWords)
+export async function countPendingReviewWords(dictID: string, errorData: TErrorWordData[]) {
+  return (await splitByCorrection(dictID, errorData)).pending.length
+}
 
-  await db.reviewRecords.put(record)
+export async function generateNewWordReviewRecord(dictID: string, errorData: TErrorWordData[], { isPendingOnly = false } = {}) {
+  // By mistakes alone, every review would have the same words.
+  const { pending, corrected } = await splitByCorrection(dictID, errorData)
+  const candidates = isPendingOnly ? sortByMistakes(pending) : [...sortByMistakes(pending), ...corrected]
+  const words = candidates.slice(0, REVIEW_LENGTH).map((item) => item.originData)
+  const record = new ReviewRecord(dictID, words)
+
+  record.id = await db.reviewRecords.add(record)
   return record
 }
 

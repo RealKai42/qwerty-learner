@@ -2,6 +2,7 @@ import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { TypingContext, TypingStateActionType } from '../../store'
 import ShareButton from '../ShareButton'
 import RemarkRing from './RemarkRing'
+import ReviewMoreButton from './ReviewMoreButton'
 import WordChip from './WordChip'
 import styles from './index.module.css'
 import kai from '@/assets/kai.jpg'
@@ -371,6 +372,7 @@ const ResultScreen = () => {
                   </Tooltip>
                 </>
               )}
+              {isReviewMode && <ReviewMoreButton className={`${OUTLINE_BUTTON} ${LARGE}`} />}
               {isReviewMode ? (
                 <button
                   className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
