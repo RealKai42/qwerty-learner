@@ -4,6 +4,16 @@ export function isKanji(ch: string) {
 }
 
 /**
+ * Returns the reading of a notation, such as "スカート" or "金曜日(きんようび)".
+ * Only the first of several spellings is read. Returns '' when some part has no reading.
+ */
+export function notationToKana(notation: string | undefined): string {
+  const first = (notation ?? '').split('/')[0]
+  const reading = first.replace(/[\u4e00-\u9fff\u3400-\u4dbf々〆ヶ]+[(（]([\u3040-\u30ffー]+)[)）]/g, '$1').replace(/[\s・~～〜]/g, '')
+  return /^[\u3041-\u3096\u30a1-\u30faー]+$/.test(reading) ? reading : ''
+}
+
+/**
  * source: https://github.com/andree-surya/moji4j
  */
 export function romajiToHiragana(romaji: string): string {

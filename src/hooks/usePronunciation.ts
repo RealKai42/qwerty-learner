@@ -1,7 +1,7 @@
 import { pronunciationConfigAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { addHowlListener } from '@/utils'
-import { romajiToHiragana } from '@/utils/kana'
+import { notationToKana, romajiToHiragana } from '@/utils/kana'
 import noop from '@/utils/noop'
 import type { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -14,7 +14,8 @@ const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 // Youdao returns HTTP 500 for parentheses, quotation marks, and an encoded "&".
 // Apostrophes inside a word, as in "don't", still pronounce.
 function spokenWord(word: string): string {
-  const withoutAmpersand = word.replace(/&/g, ' and ')
+  // Youdao has "b and b" but rejects "B and B".
+  const withoutAmpersand = word.includes('&') ? word.replace(/&/g, ' and ').toLowerCase() : word
   const withoutMarks = withoutAmpersand.replace(/[()（）「」"“”]/g, '')
   const withoutLooseQuotes = withoutMarks.replace(/['‘’]+/g, (marks, offset, text) => {
     const before = text[offset - 1] ?? ''
@@ -30,13 +31,15 @@ function spokenWord(word: string): string {
     .trim()
 }
 
-export function generateWordSoundSrc(word: string, pronunciation: Exclude<PronunciationType, false>): string {
+export function generateWordSoundSrc(word: string, pronunciation: Exclude<PronunciationType, false>, notation?: string): string {
   // Youdao rejects a slash. television/TV and aus/sprechen both 500.
   // Read the first spelling. The headword on screen is unchanged.
   const source = word.split('/')[0]
   const cleaned = spokenWord(source)
   if (!cleaned) return ''
-  const spoken = pronunciation === 'romaji' ? romajiToHiragana(cleaned) : cleaned
+  // Romaji loses information: "sukaato" becomes すかあと, which Youdao rejects,
+  // and "kinyoubi" becomes きにょうび. The notation has the real spelling.
+  const spoken = pronunciation === 'romaji' ? notationToKana(notation) || romajiToHiragana(cleaned) : cleaned
 
   switch (pronunciation) {
     case 'uk':
@@ -61,12 +64,12 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
   }
 }
 
-export default function usePronunciationSound(word: string, isLoop?: boolean) {
+export default function usePronunciationSound(word: string, isLoop?: boolean, notation?: string) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const loop = useMemo(() => (typeof isLoop === 'boolean' ? isLoop : pronunciationConfig.isLoop), [isLoop, pronunciationConfig.isLoop])
   const [isPlaying, setIsPlaying] = useState(false)
 
-  const [play, { stop, sound }] = useSound(generateWordSoundSrc(word, pronunciationConfig.type), {
+  const [play, { stop, sound }] = useSound(generateWordSoundSrc(word, pronunciationConfig.type, notation), {
     html5: true,
     format: ['mp3'],
     loop,
@@ -99,13 +102,13 @@ export default function usePronunciationSound(word: string, isLoop?: boolean) {
   return { play, stop, isPlaying }
 }
 
-export function usePrefetchPronunciationSound(word: string | undefined) {
+export function usePrefetchPronunciationSound(word: string | undefined, notation?: string) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
 
   useEffect(() => {
     if (!word) return
 
-    const soundUrl = generateWordSoundSrc(word, pronunciationConfig.type)
+    const soundUrl = generateWordSoundSrc(word, pronunciationConfig.type, notation)
     if (soundUrl === '') return
 
     const head = document.head
@@ -126,5 +129,5 @@ export function usePrefetchPronunciationSound(word: string | undefined) {
         head.removeChild(audio)
       }
     }
-  }, [pronunciationConfig.type, word])
+  }, [notation, pronunciationConfig.type, word])
 }

@@ -30,7 +30,7 @@ export default function WordPanel() {
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
-  usePrefetchPronunciationSound(nextWord?.name)
+  usePrefetchPronunciationSound(nextWord?.name, nextWord?.notation)
 
   const reloadCurrentWordComponent = useCallback(() => {
     setWordComponentKey((old) => old + 1)
