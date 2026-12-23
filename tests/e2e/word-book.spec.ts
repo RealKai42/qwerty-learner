@@ -82,8 +82,8 @@ test('practices only the saved words and returns to the dictionary', async ({ pa
   await typeWord(page)
   await expect.poll(() => readWord(page)).toBe('cancel')
   await typeWord(page)
-  await expect(page.getByRole('button', { name: '重复本章节' })).toBeVisible()
-  await expect(page.getByRole('button', { name: '下一章节' })).toBeHidden()
+  await expect(page.getByRole('button', { name: '重复本章' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '下一章' })).toBeHidden()
 
   // The mistake belongs to CET-4, where the word came from.
   const dicts = await page.evaluate(

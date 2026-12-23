@@ -169,7 +169,7 @@ const App: React.FC = () => {
                 !state.isFinished && <WordPanel />
               )}
             </div>
-            <Speed />
+            {!state.isFinished && <Speed />}
           </div>
         </div>
       </Layout>

@@ -2,6 +2,7 @@ import { DonatingCard } from '../DonatingCard'
 import { StickerButton } from '../DonatingCard/components/StickerButton'
 import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
+import { TEXT_LINK } from '@/components/ui/styles'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
@@ -13,8 +14,6 @@ import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconCoffee from '~icons/tabler/coffee'
 import IconTerminal2 from '~icons/tabler/terminal-2'
-
-const LINK = 'rounded hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:text-gray-100'
 
 const panels: { type: InfoPanelType; name: string }[] = [
   { type: 'redBook', name: '小红书' },
@@ -148,14 +147,14 @@ const Footer: React.FC = () => {
       </InfoPanel>
 
       <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
-        <a className={LINK} href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
+        <a className={TEXT_LINK} href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
           GitHub
         </a>
         {panels.map(({ type, name }) => (
           <button
             key={type}
             type="button"
-            className={LINK}
+            className={TEXT_LINK}
             onClick={(e) => {
               handleOpenInfoPanel(type)
               e.currentTarget.blur()
@@ -164,19 +163,19 @@ const Footer: React.FC = () => {
             {name}
           </button>
         ))}
-        <a className={LINK} href="https://twitter.com/real_kai42" target="_blank" rel="noreferrer">
+        <a className={TEXT_LINK} href="https://twitter.com/real_kai42" target="_blank" rel="noreferrer">
           X
         </a>
-        <a className={LINK} href="mailto:me@kaiyi.cool" target="_blank" rel="noreferrer">
+        <a className={TEXT_LINK} href="mailto:me@kaiyi.cool" target="_blank" rel="noreferrer">
           邮件
         </a>
-        <button type="button" className={LINK} onClick={() => navigate('/friend-links')}>
+        <button type="button" className={TEXT_LINK} onClick={() => navigate('/friend-links')}>
           友情链接
         </button>
-        <a className={LINK} href="https://kaiyiwing.gitee.io/qwerty-learner" target="_self">
+        <a className={TEXT_LINK} href="https://kaiyiwing.gitee.io/qwerty-learner" target="_self">
           国内镜像
         </a>
-        <a className={LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">
+        <a className={TEXT_LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">
           鲁ICP备2022030649号
         </a>
         <span className="select-none">

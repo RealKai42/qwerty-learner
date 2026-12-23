@@ -150,7 +150,7 @@ test.describe('progress in the chapter', () => {
     await expect.poll(() => readWord(page)).toBe('explosive')
     await skipToResults(page, 19)
     await expect(page.getByText('只错了 1 个单词')).toBeVisible()
-    await expect(page.getByText('86%').first()).toBeVisible()
+    await expect(results(page).getByText('86%')).toBeVisible()
   })
 })
 
@@ -159,7 +159,7 @@ async function skipToResults(page: Page, count: number) {
   await expect(results(page)).toBeVisible()
 }
 
-const results = (page: Page) => page.getByText('章节耗时')
+const results = (page: Page) => page.locator('section[aria-label="练习结果"]')
 
 test.describe('keys on the results', () => {
   test('a Space meant for the last word does not restart the chapter', async ({ page }) => {
@@ -188,7 +188,7 @@ test.describe('keys on the results', () => {
     await start(page, 'cancel')
     await skipToResults(page, 20)
     await page.waitForTimeout(700)
-    await page.getByTitle('捐赠我们的项目').click()
+    await results(page).getByRole('button', { name: '支持我们' }).click()
     await expect(page.getByRole('heading', { name: 'Buy us a coffee' })).toBeVisible()
     await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
     await page.keyboard.press('Space')

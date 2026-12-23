@@ -1,12 +1,10 @@
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { TypingContext, TypingStateActionType } from '../../store'
 import ShareButton from '../ShareButton'
-import { AuthorButton } from './AuthorButton'
-import ConclusionBar from './ConclusionBar'
-import RemarkRing from './RemarkRing'
-import WordChip from './WordChip'
-import styles from './index.module.css'
+import WrongWordRow from './WrongWordRow'
+import kai from '@/assets/kai.jpg'
 import Tooltip from '@/components/Tooltip'
+import { GHOST_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import {
   currentChapterAtom,
   currentDictInfoAtom,
@@ -25,15 +23,16 @@ import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useNavigate } from 'react-router-dom'
-import IexportWords from '~icons/icon-park-outline/excel'
-import IconCoffee from '~icons/mdi/coffee'
-import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
-import IconGithub from '~icons/simple-icons/github'
-import IconWechat from '~icons/simple-icons/wechat'
 import IconX from '~icons/tabler/x'
 
 /** Space does nothing for this long after the results appear, in milliseconds. */
 const SPACE_GRACE_TIME = 600
+
+const panels: { type: InfoPanelType; name: string }[] = [
+  { type: 'redBook', name: '小红书' },
+  { type: 'community', name: '微信群' },
+  { type: 'donate', name: '支持我们' },
+]
 
 const ResultScreen = () => {
   const shownAtRef = useRef(Date.now())
@@ -87,29 +86,19 @@ const ResultScreen = () => {
   const wrongWords = useMemo(() => {
     return state.chapterData.userInputLogs
       .filter((log) => log.wrongCount > 0)
-      .map((log) => state.chapterData.words[log.index])
-      .filter((word) => word !== undefined)
+      .map((log) => ({ word: state.chapterData.words[log.index], wrongCount: log.wrongCount }))
+      .filter(({ word }) => word !== undefined)
+      .sort((a, b) => b.wrongCount - a.wrongCount)
   }, [state.chapterData.userInputLogs, state.chapterData.words])
 
   const isLastChapter = useMemo(() => {
     return currentChapter >= currentDictInfo.chapterCount - 1
   }, [currentChapter, currentDictInfo])
 
-  const correctRate = useMemo(() => {
-    const chapterLength = state.chapterData.words.length
-    const correctCount = chapterLength - wrongWords.length
-    return Math.floor((correctCount / chapterLength) * 100)
-  }, [state.chapterData.words.length, wrongWords.length])
-
-  const mistakeLevel = useMemo(() => {
-    if (correctRate >= 85) {
-      return 0
-    } else if (correctRate >= 70) {
-      return 1
-    } else {
-      return 2
-    }
-  }, [correctRate])
+  const wordCount = state.chapterData.words.length
+  const isMostlyCorrect = wordCount - wrongWords.length >= wordCount * 0.85
+  const summary =
+    wrongWords.length === 0 ? '全对了！' : isMostlyCorrect ? `只错了 ${wrongWords.length} 个单词` : `${wrongWords.length} 个需要再练`
 
   const timeString = useMemo(() => {
     const seconds = state.timerData.time
@@ -226,145 +215,121 @@ const ResultScreen = () => {
 
   return (
     <div className="fixed inset-0 z-30 overflow-y-auto">
-      <div className="fixed inset-0 bg-gray-300 opacity-80 dark:bg-gray-600"></div>
-      <Transition
-        show={true}
-        enter="ease-in duration-300"
-        enterFrom="opacity-0"
-        enterTo="opacity-100"
-        leave="ease-out duration-100"
-        leaveFrom="opacity-100"
-        leaveTo="opacity-0"
-      >
-        <div className="relative flex min-h-screen items-center justify-center py-4">
-          <div className="my-card relative flex w-[90vw] max-w-6xl flex-col overflow-hidden rounded-3xl bg-white pb-14 pl-10 pr-5 pt-10 shadow-lg dark:bg-gray-800 md:w-4/5 lg:w-3/5">
-            <div className="text-center font-sans text-xl font-normal text-gray-900 dark:text-gray-400 md:text-2xl">
-              {`${currentDictInfo.name} ${isReviewMode ? '错题复习' : getChapterName(currentDictInfo, currentChapter)}`}
-            </div>
-            <button className="absolute right-7 top-5" onClick={exitButtonHandler}>
-              <IconX className="text-gray-400" />
+      <div className="fixed inset-0 bg-black/25 dark:bg-black/50"></div>
+      <Transition show={true} appear enter="ease-out duration-200" enterFrom="opacity-0 scale-[0.98]" enterTo="opacity-100 scale-100">
+        <div className="relative flex min-h-screen items-center justify-center p-4">
+          <section
+            aria-label="练习结果"
+            className="relative w-full max-w-2xl rounded-xl bg-white px-9 pb-6 pt-8 text-gray-900 shadow-2xl dark:bg-gray-800 dark:text-gray-100"
+          >
+            <button
+              type="button"
+              className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+              onClick={exitButtonHandler}
+              aria-label="关闭"
+              title={isReviewMode ? '退出错题复习' : '关闭，从本章开头继续'}
+            >
+              <IconX className="h-5 w-5" />
             </button>
-            <div className="mt-10 flex flex-row gap-2 overflow-hidden">
-              <div className="flex flex-shrink-0 flex-grow-0 flex-col gap-3 px-4 sm:px-1 md:px-2 lg:px-4">
-                <RemarkRing remark={`${state.timerData.accuracy}%`} caption="正确率" percentage={state.timerData.accuracy} />
-                <RemarkRing remark={timeString} caption="章节耗时" />
-                <RemarkRing remark={state.timerData.wpm + ''} caption="WPM" />
-              </div>
-              <div className="z-10 ml-6 flex-1 overflow-visible rounded-xl bg-indigo-50 dark:bg-gray-700">
-                <div className="customized-scrollbar z-20 ml-8 mr-1 flex h-80 flex-row flex-wrap content-start gap-4 overflow-y-auto overflow-x-hidden pr-7 pt-9">
-                  {wrongWords.map((word, index) => (
-                    <WordChip key={`${index}-${word.name}`} word={word} />
-                  ))}
-                </div>
-                <div className="align-center flex w-full flex-row justify-start rounded-b-xl bg-indigo-200 px-4 dark:bg-indigo-400">
-                  <ConclusionBar mistakeLevel={mistakeLevel} mistakeCount={wrongWords.length} />
-                </div>
-              </div>
-              <div className="ml-2 flex flex-col items-center justify-end gap-3 text-xl">
-                <AuthorButton />
-                {!isReviewMode && (
-                  <>
-                    <ShareButton />
-                    <IexportWords fontSize={18} className="cursor-pointer text-gray-500" onClick={exportWords}></IexportWords>
-                  </>
-                )}
-                <IconXiaoHongShu
-                  fontSize={15}
-                  className="cursor-pointer text-gray-500 hover:text-red-500 focus:outline-none"
-                  onClick={(e) => {
-                    handleOpenInfoPanel('redBook')
-                    e.currentTarget.blur()
-                  }}
-                />
 
-                <button
-                  onClick={(e) => {
-                    handleOpenInfoPanel('donate')
-                    e.currentTarget.blur()
-                  }}
-                  className="cursor-pointer"
-                  type="button"
-                  title="捐赠我们的项目"
-                >
-                  <IconCoffee fontSize={17} className={`text-gray-500 hover:text-amber-500  focus:outline-none ${styles.imgShake}`} />
-                </button>
+            <h2 className="text-[22px] font-semibold leading-8">
+              {isReviewMode ? '错题复习已完成' : `${getChapterName(currentDictInfo, currentChapter)}已完成`}
+            </h2>
+            <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">
+              {`${currentDictInfo.name} · ${wordCount} 个单词，`}
+              <span>{summary}</span>
+            </p>
 
-                <button
-                  onClick={(e) => {
-                    handleOpenInfoPanel('community')
-                    e.currentTarget.blur()
-                  }}
-                  className="cursor-pointer text-gray-500 dark:text-gray-400"
-                  type="button"
-                  title="加入我们的社区"
-                >
-                  <IconWechat fontSize={16} className="text-gray-500 hover:text-green-500 focus:outline-none" />
-                </button>
+            <dl className="mt-6 flex gap-12">
+              <Metric value={`${state.timerData.accuracy}%`} name="正确率" />
+              <Metric value={timeString} name="用时" />
+              <Metric value={`${state.timerData.wpm}`} name="WPM" />
+            </dl>
 
-                <a href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer" className="leading-[0px]">
-                  <IconGithub fontSize={16} className="text-gray-500 hover:text-green-800 focus:outline-none" />
-                </a>
-              </div>
-            </div>
-            <div className="mt-10 flex w-full justify-center gap-5 px-5 text-xl">
+            {wrongWords.length > 0 && (
+              <ul className="customized-scrollbar -mx-2.5 mt-6 max-h-[min(17rem,35vh)] divide-y divide-gray-200 overflow-y-auto border-y border-gray-200 px-2.5 dark:divide-gray-700 dark:border-gray-700">
+                {wrongWords.map(({ word, wrongCount }, index) => (
+                  <WrongWordRow key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} />
+                ))}
+              </ul>
+            )}
+
+            <div className="mt-6 flex flex-wrap items-center gap-2">
               {!isReviewMode && (
                 <>
-                  <Tooltip content="快捷键：shift + enter">
-                    <button
-                      className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
-                      type="button"
-                      onClick={dictationButtonHandler}
-                      title="默写本章节"
-                    >
-                      默写本章节
+                  <Tooltip content="空格">
+                    <button className={OUTLINE_BUTTON} type="button" onClick={repeatButtonHandler}>
+                      重复本章
                     </button>
                   </Tooltip>
-                  <Tooltip content="快捷键：space">
-                    <button
-                      className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
-                      type="button"
-                      onClick={repeatButtonHandler}
-                      title="重复本章节"
-                    >
-                      重复本章节
+                  <Tooltip content="Shift + Enter">
+                    <button className={OUTLINE_BUTTON} type="button" onClick={dictationButtonHandler}>
+                      默写本章
                     </button>
                   </Tooltip>
+                  <ShareButton />
+                  <button className={GHOST_BUTTON} type="button" onClick={exportWords}>
+                    导出
+                  </button>
                 </>
               )}
-              {isLastChapter && isWordBook && (
-                <Tooltip content="快捷键：enter">
-                  <button className="my-btn-primary h-12 text-base font-bold" type="button" onClick={nextButtonHandler}>
+              <div className="ml-auto">
+                {isReviewMode ? (
+                  <button className={PRIMARY_BUTTON} type="button" onClick={onNavigateToGallery}>
+                    练习其他章节
+                  </button>
+                ) : isLastChapter && isWordBook ? (
+                  <button className={`gap-2 ${PRIMARY_BUTTON}`} type="button" onClick={nextButtonHandler} aria-label="返回生词本">
                     返回生词本
+                    <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                   </button>
-                </Tooltip>
-              )}
-              {!isLastChapter && !isReviewMode && (
-                <Tooltip content="快捷键：enter">
-                  <button
-                    className={`${isLastChapter ? 'cursor-not-allowed opacity-50' : ''} my-btn-primary h-12 text-base font-bold`}
-                    type="button"
-                    onClick={nextButtonHandler}
-                    title="下一章节"
-                  >
-                    下一章节
+                ) : isLastChapter ? (
+                  <button className={PRIMARY_BUTTON} type="button" onClick={() => navigate('/gallery')}>
+                    选择其他词典
                   </button>
-                </Tooltip>
-              )}
-
-              {isReviewMode && (
-                <button
-                  className="my-btn-primary h-12 text-base font-bold"
-                  type="button"
-                  onClick={onNavigateToGallery}
-                  title="练习其他章节"
-                >
-                  练习其他章节
-                </button>
-              )}
+                ) : (
+                  <button className={`gap-2 ${PRIMARY_BUTTON}`} type="button" onClick={nextButtonHandler} aria-label="下一章">
+                    下一章
+                    <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
+                  </button>
+                )}
+              </div>
             </div>
-          </div>
+
+            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-500 dark:text-gray-400">
+              <a className={`flex items-center gap-1.5 ${TEXT_LINK}`} href="https://kaiyi.cool" target="_blank" rel="noreferrer">
+                <img src={kai} alt="" className="h-5 w-5 rounded-full" />
+                了解作者和更多作品
+              </a>
+              {panels.map(({ type, name }) => (
+                <button
+                  key={type}
+                  type="button"
+                  className={TEXT_LINK}
+                  onClick={(e) => {
+                    handleOpenInfoPanel(type)
+                    e.currentTarget.blur()
+                  }}
+                >
+                  {name}
+                </button>
+              ))}
+              <a className={TEXT_LINK} href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+            </div>
+          </section>
         </div>
       </Transition>
+    </div>
+  )
+}
+
+function Metric({ value, name }: { value: string; name: string }) {
+  return (
+    <div className="flex flex-col-reverse">
+      <dt className="mt-0.5 text-sm text-gray-500 dark:text-gray-400">{name}</dt>
+      <dd className="text-[32px] font-semibold tabular-nums leading-10">{value}</dd>
     </div>
   )
 }

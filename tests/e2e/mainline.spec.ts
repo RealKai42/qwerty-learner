@@ -76,23 +76,23 @@ test('types a chapter, marks a mistake, reads each new word, and opens the next 
   await expect.poll(() => readWord(page)).not.toBe(SECOND_WORD)
 
   for (let guard = 0; guard < 20; guard += 1) {
-    if (await page.getByRole('button', { name: '下一章节' }).isVisible()) break
+    if (await page.getByRole('button', { name: '下一章' }).isVisible()) break
 
     const word = await readWord(page)
     expect(word).not.toBe('')
     await typeWord(page, word)
     await expect
       .poll(async () => {
-        if (await page.getByRole('button', { name: '下一章节' }).isVisible()) return 'done'
+        if (await page.getByRole('button', { name: '下一章' }).isVisible()) return 'done'
         return readWord(page)
       })
       .not.toBe(word)
   }
 
-  const nextChapter = page.getByRole('button', { name: '下一章节' })
+  const nextChapter = page.getByRole('button', { name: '下一章' })
   await expect(nextChapter).toBeVisible()
   await expect(page.getByTitle(`朗读 ${FIRST_WORD}`)).toBeVisible()
-  await expect(page.getByText(/^\d+%$/).first()).not.toHaveText('100%')
+  await expect(page.getByText(/^\d+%$/)).not.toHaveText('100%')
 
   await nextChapter.click()
   await expect(page.getByRole('button', { name: '第 2 章' })).toBeVisible()

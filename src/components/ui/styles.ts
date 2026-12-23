@@ -12,6 +12,8 @@ const BUTTON = `flex h-8 items-center justify-center whitespace-nowrap rounded-m
 export const PRIMARY_BUTTON = `${BUTTON} bg-indigo-600 text-white enabled:hover:bg-indigo-700 dark:bg-indigo-500 dark:enabled:hover:bg-indigo-400`
 export const SECONDARY_BUTTON = `${BUTTON} bg-gray-100 text-gray-700 enabled:hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-200 dark:enabled:hover:bg-gray-700`
 export const OUTLINE_BUTTON = `${BUTTON} border border-gray-200 text-gray-700 enabled:hover:bg-gray-100 dark:border-gray-700 dark:text-gray-200 dark:enabled:hover:bg-gray-700`
+export const GHOST_BUTTON = `${BUTTON} text-gray-600 enabled:hover:bg-gray-100 dark:text-gray-300 dark:enabled:hover:bg-gray-700`
+export const TEXT_LINK = `rounded hover:text-gray-900 dark:hover:text-gray-100 ${FOCUS_RING}`
 
 export const PANEL = 'rounded-xl border border-gray-200 bg-white shadow-lg dark:border-gray-700 dark:bg-gray-800'
 export const MENU_ITEM =
