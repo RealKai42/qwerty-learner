@@ -115,3 +115,63 @@ test('a pause keeps the sound that was loaded ahead', async ({ page }) => {
   await expect.poll(async () => (await playedWords(page)).at(-1)).toBe('explosive')
   expect(count(requests, 'explosive')).toBe(1)
 })
+
+test('a switch never plays the sound that was loaded ahead for another word', async ({ page }) => {
+  const requests = await recordRequests(page)
+  await start(page)
+  const shown = ['cancel']
+
+  /** Practices two words, and leaves while the sound of a third one is loaded ahead. */
+  const typeTwoWords = async () => {
+    for (let i = 0; i < 2; i += 1) {
+      const word = await readWord(page)
+      if (shown.at(-1) !== word) shown.push(word)
+      await expect.poll(() => playedWords(page)).toEqual(shown)
+      await page.keyboard.type(word, { delay: 30 })
+      await expect.poll(() => readWord(page)).not.toBe(word)
+    }
+    shown.push(await readWord(page))
+    await expect.poll(() => playedWords(page)).toEqual(shown)
+    // The third word is on screen, and the one after it is loaded ahead.
+    await expect.poll(() => new Set(requests).size).toBeGreaterThan(new Set(shown).size)
+    await page.waitForTimeout(500)
+    expect(await playedWords(page)).toEqual(shown)
+  }
+  const begin = async () => {
+    await expect.poll(() => readWord(page)).not.toBe('')
+    if (await page.getByText('按任意键').isVisible()) await page.keyboard.press('Enter')
+    await expect(page.getByText('按任意键')).toBeHidden()
+  }
+
+  // A mistake in the first word, for the error book.
+  await page.keyboard.type('0')
+  await page.waitForTimeout(400)
+  await typeTwoWords()
+
+  await page.getByRole('button', { name: '第 1 章' }).click()
+  await page.getByRole('option', { name: '第 5 章' }).click()
+  await expect.poll(() => readWord(page)).not.toBe(shown.at(-1))
+  // The practice goes on by itself after a chapter is chosen.
+  await expect(page.getByText('按任意键')).toBeHidden()
+  await typeTwoWords()
+
+  await page.locator('header a[href$="/gallery"]').click()
+  await page.getByRole('button', { name: /^CET-6 大学/ }).click()
+  await page
+    .getByRole('dialog')
+    .getByRole('button', { name: /^第 4 章/ })
+    .click()
+  await expect(page.getByRole('link', { name: 'CET-6' })).toBeVisible()
+  await begin()
+  await typeTwoWords()
+
+  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await begin()
+  shown.push('cancel')
+  await expect.poll(() => playedWords(page)).toEqual(shown)
+  await page.waitForTimeout(500)
+  expect(await playedWords(page)).toEqual(shown)
+})
