@@ -26,10 +26,10 @@ export default function Analysis() {
   const onBack = useCallback(() => navigate('/'), [navigate])
   useHotkeys('ctrl+d', () => setIsOpenDarkMode((old) => !old), { enableOnFormTags: true, preventDefault: true })
   useHotkeys('esc', onBack, { preventDefault: true })
-  // Enter also presses the button that has the focus.
+  // Enter also presses the button that has the focus, and is easily pressed after a day is chosen in the calendar.
   useHotkeys('enter', onBack, {
     preventDefault: true,
-    ignoreEventWhen: (event) => event.target instanceof Element && event.target.closest('button, a') !== null,
+    ignoreEventWhen: (event) => event.target instanceof Element && event.target.closest('button, a, [role="application"]') !== null,
   })
 
   const showGroup = (group: string) => {
