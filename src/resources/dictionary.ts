@@ -727,6 +727,17 @@ const internationalExam: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+    id: 'aviation',
+    name: '航空机场英语',
+    description: '航空、旅行及机场常用词汇，涵盖安全、服务、海关、检疫等场景',
+    category: '专业词汇',
+    tags: ['航空'],
+    url: '/dicts/aviation_dict.json',
+    length: 278,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
     id: 'IELTS_tinglichangjing',
     name: '雅思听力场景词汇',
     description: '雅思听力场景词汇',
