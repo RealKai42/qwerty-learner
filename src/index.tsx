@@ -2,7 +2,7 @@ import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
 import './i18n'
 import './index.css'
-import { AnalysisPage, EnglishMobilePage, ErrorBookPage, GalleryPage, MobilePage, WordBookPage } from './pages'
+import { AnalysisPage, EnglishMobilePage, ErrorBookPage, GalleryPage, KnownWordsPage, MobilePage, WordBookPage } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { loadPolyfills } from './utils/polyfills'
@@ -60,6 +60,7 @@ function Root() {
                   <Route path="/analysis" element={<AnalysisPage />} />
                   <Route path="/error-book" element={<ErrorBookPage />} />
                   <Route path="/word-book" element={<WordBookPage />} />
+                  <Route path="/known-words" element={<KnownWordsPage />} />
                   <Route path="/friend-links" element={<FriendLinks />} />
                   <Route path="/*" element={<Navigate to="/" />} />
                 </>

@@ -1,3 +1,4 @@
+import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { TypingContext, TypingStateActionType } from '../../store'
 import ShareButton from '../ShareButton'
@@ -145,6 +146,8 @@ const ResultScreen = () => {
       ? [IconThumbUp, t('result.someMistakes')]
       : [IconFire, t('result.manyMistakes')]
 
+  const repeatChapter = useRepeatChapter()
+
   /** Dictation from the results is for one chapter only. */
   const closeAutoDictation = useCallback(() => {
     setWordDictationConfig((old) => (old.isOpen && old.openBy === 'auto' ? { ...old, isOpen: false } : old))
@@ -156,8 +159,8 @@ const ResultScreen = () => {
     }
 
     closeAutoDictation()
-    dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, closeAutoDictation, dispatch, randomConfig.isOpen])
+    repeatChapter(randomConfig.isOpen)
+  }, [isReviewMode, closeAutoDictation, repeatChapter, randomConfig.isOpen])
 
   const dictationButtonHandler = useCallback(async () => {
     if (isReviewMode) {
@@ -165,8 +168,8 @@ const ResultScreen = () => {
     }
 
     setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
-    dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
+    repeatChapter(randomConfig.isOpen)
+  }, [isReviewMode, setWordDictationConfig, repeatChapter, randomConfig.isOpen])
 
   const nextButtonHandler = useCallback(() => {
     if (isReviewMode) {
@@ -195,11 +198,11 @@ const ResultScreen = () => {
       leaveReview()
     } else {
       closeAutoDictation()
-      dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: false })
+      repeatChapter(false)
       // Closing is not a start: the time begins with the first key.
       dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
     }
-  }, [closeAutoDictation, dispatch, isReviewMode, leaveReview])
+  }, [closeAutoDictation, dispatch, isReviewMode, leaveReview, repeatChapter])
 
   const onNavigateToGallery = useCallback(() => {
     leaveReview()

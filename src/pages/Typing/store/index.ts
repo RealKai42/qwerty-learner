@@ -85,7 +85,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.FINISH_CHAPTER }
   | { type: TypingStateActionType.SKIP_WORD }
   | { type: TypingStateActionType.STEP_WORD; direction: 'prev' | 'next' }
-  | { type: TypingStateActionType.REPEAT_CHAPTER; shouldShuffle: boolean }
+  | { type: TypingStateActionType.REPEAT_CHAPTER; shouldShuffle: boolean; words: WordWithIndex[] }
   | { type: TypingStateActionType.RESTORE_CHAPTER; state: TypingState }
   | { type: TypingStateActionType.NEXT_CHAPTER }
   | { type: TypingStateActionType.TOGGLE_TRANS_VISIBLE }
@@ -206,9 +206,9 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.REPEAT_CHAPTER: {
       const newState = structuredClone(initialState)
-      newState.chapterData.userInputLogs = state.chapterData.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
+      newState.chapterData.userInputLogs = action.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
-      newState.chapterData.words = action.shouldShuffle ? shuffle(state.chapterData.words) : state.chapterData.words
+      newState.chapterData.words = action.shouldShuffle ? shuffle(action.words) : action.words
       newState.isTransVisible = state.isTransVisible
       return newState
     }

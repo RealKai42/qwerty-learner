@@ -1,4 +1,5 @@
 import Layout from '../../components/Layout'
+import AllKnown from './components/AllKnown'
 import { DictChapterButton } from './components/DictChapterButton'
 import ResultScreen from './components/ResultScreen'
 import Speed from './components/Speed'
@@ -15,7 +16,15 @@ import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import i18n from '@/i18n'
 import { preloadPages } from '@/pages'
-import { currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom, reviewModeInfoAtom } from '@/store'
+import {
+  currentChapterAtom,
+  currentDictIdAtom,
+  currentDictInfoAtom,
+  infoPanelStateAtom,
+  isReviewModeAtom,
+  randomConfigAtom,
+  reviewModeInfoAtom,
+} from '@/store'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { IsDesktop, isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
@@ -31,16 +40,17 @@ const App: React.FC = () => {
   const { t } = useTranslation()
   const [state, dispatch] = useImmerReducer(typingReducer, structuredClone(initialState))
   const [isLoading, setIsLoading] = useState<boolean>(true)
-  const { words, isLoading: isLoadingDict, error, retry } = useWordList()
+  const { words, chapterWords, isLoading: isLoadingDict, error, retry } = useWordList()
 
   const currentDictId = useAtomValue(currentDictIdAtom)
+  const currentChapter = useAtomValue(currentChapterAtom)
   const currentDictInfoId = useAtomValue(currentDictInfoAtom).id
   const getSavedPlace = useAtomValue(savedPlaceAtom)
   const openChapter = useSetAtom(openChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
-  const getSavedProgress = useChapterProgress(words, state)
+  const getSavedProgress = useChapterProgress(chapterWords, state)
 
   const reviewModeInfo = useAtomValue(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
@@ -149,6 +159,11 @@ const App: React.FC = () => {
 
   useConfetti(state.isFinished && state.chapterData.correctCount > 0)
 
+  const { words: practiceWords } = state.chapterData
+  const isAllKnown = chapterWords.length > 0 && words.length === 0 && practiceWords.length === 0
+  // Right after a switch, the state still holds the words of the previous chapter.
+  const skippedCount = chapterWords.includes(practiceWords[0]) ? chapterWords.length - practiceWords.length : 0
+
   return (
     <TypingContext.Provider value={{ state: state, dispatch }}>
       {state.isFinished && <DonateCard />}
@@ -164,7 +179,9 @@ const App: React.FC = () => {
         <div className="flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
           <div className="relative flex w-full flex-1 flex-col items-center">
             <div className="flex w-full flex-grow items-center justify-center">
-              {isLoading && error ? (
+              {isAllKnown ? (
+                <AllKnown key={currentChapter} total={chapterWords.length} />
+              ) : isLoading && error ? (
                 <div role="alert" className="flex flex-col items-center gap-2 text-center">
                   <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('practice.loadFailed')}</p>
                   <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
@@ -180,14 +197,14 @@ const App: React.FC = () => {
                   ></div>
                 </div>
               ) : (
-                !state.isFinished && <WordPanel />
+                !state.isFinished && <WordPanel skippedCount={skippedCount} />
               )}
             </div>
             {!state.isFinished && <Speed />}
           </div>
         </div>
       </Layout>
-      <WordList />
+      <WordList skippedCount={skippedCount} />
     </TypingContext.Provider>
   )
 }

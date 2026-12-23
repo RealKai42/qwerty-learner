@@ -1,6 +1,7 @@
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import Phonetic from '../Phonetic'
+import KnownWord from './KnownWord'
 import Letter from './Letter'
 import Notation from './Notation'
 import SaveWord from './SaveWord'
@@ -71,7 +72,13 @@ function getHeadword(word: Word, isKunreiShiki: boolean): string {
   }
 }
 
-export default function WordComponent({ word, onFinish }: { word: Word; onFinish: () => void }) {
+type WordComponentProps = {
+  word: Word
+  onFinish: () => void
+  onMarkedKnown: (word: Word) => void
+}
+
+export default function WordComponent({ word, onFinish, onMarkedKnown }: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
@@ -578,6 +585,7 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
             />
           )}
           <SaveWord word={word} isTyping={state.isTyping} />
+          <KnownWord word={word} isTyping={state.isTyping} onMarked={onMarkedKnown} />
         </div>
       </div>
       {hint && (

@@ -6,9 +6,10 @@ import { useCallback, useEffect } from 'react'
 
 /**
  * Remember the word the user stopped at, so that a refresh continues the chapter.
- * The order of the words is saved too, because a shuffled chapter would come back in another order.
+ * The order of the words is saved too, because a shuffled chapter would come back in another order,
+ * and a chapter without the known words would come back without the ones marked since.
  */
-export function useChapterProgress(words: WordWithIndex[], state: TypingState) {
+export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingState) {
   const store = useStore()
   const dictId = useAtomValue(currentDictIdAtom)
   const chapter = useAtomValue(currentChapterAtom)
@@ -20,7 +21,7 @@ export function useChapterProgress(words: WordWithIndex[], state: TypingState) {
 
   useEffect(() => {
     // Right after a switch, the state still holds the words of the previous chapter.
-    if (isReviewMode || words.length === 0 || !practiceWords.includes(words[0])) return
+    if (isReviewMode || !chapterWords.includes(practiceWords[0])) return
 
     if (index > 0 && !isFinished) {
       setProgress({
@@ -28,6 +29,7 @@ export function useChapterProgress(words: WordWithIndex[], state: TypingState) {
         chapter,
         index,
         order: practiceWords.map((word) => word.index),
+        chapterLength: chapterWords.length,
         stats: { wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds, time: state.timerData.time },
       })
     } else {
@@ -44,8 +46,11 @@ export function useChapterProgress(words: WordWithIndex[], state: TypingState) {
     if (isReviewMode || !progress || progress.dictId !== dictId || progress.chapter !== chapter) return null
 
     const { order, index, stats } = progress
-    const isSameChapter = order.length === words.length && new Set(order).size === words.length && order.every((i) => i in words)
-    if (!isSameChapter || !(index in words)) return null
-    return { words: order.map((i) => words[i]), index, stats: stats?.userInputLogs.length === words.length ? stats : undefined }
-  }, [store, isReviewMode, dictId, chapter, words])
+    const isSameChapter =
+      (progress.chapterLength ?? order.length) === chapterWords.length &&
+      new Set(order).size === order.length &&
+      order.every((i) => i in chapterWords)
+    if (!isSameChapter || !(index in order)) return null
+    return { words: order.map((i) => chapterWords[i]), index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
+  }, [store, isReviewMode, dictId, chapter, chapterWords])
 }

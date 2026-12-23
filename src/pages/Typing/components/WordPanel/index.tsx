@@ -2,19 +2,29 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
+import SkippedNote from '../SkippedNote'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
+import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { currentDictInfoAtom, isReviewModeAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom, reviewModeInfoAtom } from '@/store'
-import type { Word } from '@/typings'
+import type { Word, WordWithIndex } from '@/typings'
+import { removeKnownWord } from '@/utils/db/known-words'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
-export default function WordPanel() {
+const UNDO_DURATION = 6000
+
+type WordPanelProps = {
+  /** How many words of the chapter are left out, because the user knows them. */
+  skippedCount: number
+}
+
+export default function WordPanel({ skippedCount }: WordPanelProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
@@ -95,6 +105,27 @@ export default function WordPanel() {
     [dispatch],
   )
 
+  const [marked, setMarked] = useState<{ word: Word; index: number; words: WordWithIndex[] }>()
+  useEffect(() => {
+    if (!marked) return
+    const timer = window.setTimeout(() => setMarked(undefined), UNDO_DURATION)
+    return () => window.clearTimeout(timer)
+  }, [marked])
+
+  const { index, words } = state.chapterData
+  const onMarkedKnown = (word: Word) => {
+    // The word was saved in the background. The user may have gone on by now.
+    if (word === currentWord) onSkipWord('next')
+    setMarked({ word, index, words })
+  }
+
+  const undoMarked = async () => {
+    if (!marked) return
+    setMarked(undefined)
+    await removeKnownWord(marked.word, currentLanguage)
+    if (marked.words === words && index === marked.index + 1) onSkipWord('prev')
+  }
+
   useActionHotkey('prevWord', () => onSkipWord('prev'))
   useActionHotkey('nextWord', () => onSkipWord('next'))
 
@@ -133,7 +164,7 @@ export default function WordPanel() {
               </div>
             )}
             <div className="relative max-w-full px-12">
-              <WordComponent word={currentWord} onFinish={onFinish} key={wordComponentKey} />
+              <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
               <Translation
                 trans={currentWord.trans.join('；')}
                 showTrans={shouldShowTranslation}
@@ -144,12 +175,19 @@ export default function WordPanel() {
           </div>
         )}
       </div>
-      <div className="flex h-12 shrink-0 items-start justify-center">
+      <div className="flex h-12 shrink-0 items-start justify-center gap-3">
         {state.isShowSkip && (
           <button type="button" className={OUTLINE_BUTTON} onClick={() => dispatch({ type: TypingStateActionType.SKIP_WORD })}>
             {t('practice.skip')}
           </button>
         )}
+        {/* The next word at the top can be long, so the note is down here. */}
+        {index === 0 && !state.isShowSkip && !marked && skippedCount > 0 && (
+          <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />
+        )}
+        <div role="status" className="z-20">
+          {marked && <UndoToast text={t('knownWords.added', { word: marked.word.name })} onUndo={undoMarked} />}
+        </div>
       </div>
       <Progress className={`mb-6 mt-auto ${state.isTyping ? 'opacity-100' : 'opacity-0'}`} />
     </div>
