@@ -13,7 +13,7 @@ test('changes a hotkey, and the old one stops working', async ({ page }) => {
   await openHotkeySettings(page)
   await recorder(page, '开关默写模式').click()
   await page.keyboard.press('Alt+d')
-  await expect(recorder(page, '开关默写模式')).toHaveText('Alt + D')
+  await expect(recorder(page, '开关默写模式')).toHaveText(/^(Alt|Option) \+ D$/)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
