@@ -1,5 +1,6 @@
 import Layout from '../../components/Layout'
 import AllKnown from './components/AllKnown'
+import DailyReviewButton from './components/DailyReview'
 import { DictChapterButton } from './components/DictChapterButton'
 import ResultScreen from './components/ResultScreen'
 import Speed from './components/Speed'
@@ -26,6 +27,7 @@ import {
   reviewModeInfoAtom,
 } from '@/store'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
+import { isPracticeListId } from '@/store/wordBookAtom'
 import { IsDesktop, isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isDialogOpen } from '@/utils/hotkeys'
@@ -171,6 +173,7 @@ const App: React.FC = () => {
       <Layout>
         <Header>
           <DictChapterButton />
+          {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
           <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">
             <Switcher />
             <StartButton isLoading={isLoading} />

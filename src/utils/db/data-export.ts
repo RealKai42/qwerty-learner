@@ -3,6 +3,7 @@ import { getCurrentDate, recordDataAction } from '..'
 import { knownWordsDB, replaceKnownWords } from './known-words'
 import type { IWordBookEntry } from './record'
 import { replaceWordBook, wordBookDB } from './word-book'
+import { resetSchedule } from '@/utils/review'
 
 /** The library expects a global `regeneratorRuntime`, which no browser has. */
 async function loadExportImport() {
@@ -109,6 +110,8 @@ export async function importBackup({ json, size, wordBook, knownWords }: Backup,
       return callback({ totalRows, completedRows, done })
     },
   })
+
+  resetSchedule()
 
   // Keep the current words when the backup has none.
   if (wordBook) await replaceWordBook(wordBook)

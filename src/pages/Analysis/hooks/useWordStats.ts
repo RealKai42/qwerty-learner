@@ -27,11 +27,12 @@ function getDatesBetween(start: number, end: number) {
   return dates
 }
 
+/** A chapter has 20 words. The darkest colour is for a day with five chapters. */
 function getLevel(value: number) {
   if (value === 0) return 0
-  else if (value < 4) return 1
-  else if (value < 8) return 2
-  else if (value < 12) return 3
+  else if (value < 20) return 1
+  else if (value < 50) return 2
+  else if (value < 100) return 3
   else return 4
 }
 

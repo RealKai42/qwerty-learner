@@ -14,6 +14,8 @@ export interface IWordRecord {
   wrongCount: number
   // 每个字母被错误输入成什么, index 为字母的索引, 数组内为错误的 e.key
   mistakes: LetterMistakes
+  // 默写时看过答案。没有索引，不需要升级数据库版本，旧版本会忽略
+  isPeeked?: boolean
 }
 
 export interface LetterMistakes {
@@ -29,6 +31,7 @@ export class WordRecord implements IWordRecord {
   timing: number[]
   wrongCount: number
   mistakes: LetterMistakes
+  isPeeked?: boolean
 
   constructor(word: string, dict: string, chapter: number | null, timing: number[], wrongCount: number, mistakes: LetterMistakes) {
     this.word = word

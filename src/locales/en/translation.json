@@ -532,6 +532,26 @@
     "emptyDetailWithHotkey": "While you practice, click the check mark next to a word or press {{key}}. All dictionaries will skip it from then on.",
     "unavailable": "Your known words could not be loaded"
   },
+  "dailyReview": {
+    "start": "Review {{total}} words",
+    "back": "Back",
+    "tooltip": "Words you have practiced, due today: {{total}}",
+    "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
+    "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
+    "introTitle": "Review what you have learned",
+    "introDetail": "Words you have practiced come back after {{days}} days, and start over after a mistake or a look at the answer. Each review has up to 20 words, typed from their meaning. Your earlier practice counts too.",
+    "introKnown": "For a word you know well, click the check mark next to it, and it will not come back.",
+    "introClose": "Got it",
+    "separator": ", ",
+    "comma": ", ",
+    "failed": "{{total}} back tomorrow",
+    "later": "{{total}} back in {{days}} days",
+    "laterRange": "{{total}} back in {{min}}–{{max}} days",
+    "learned": "{{total}} learned",
+    "left": "{{total}} not reviewed yet",
+    "today": "Words today: {{total}} · Days in a row: {{days}}",
+    "continue": "Continue {{name}}"
+  },
   "phonetic": {
     "us": "US",
     "uk": "UK"

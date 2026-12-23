@@ -93,11 +93,13 @@ export function useSaveWordRecord() {
       wrongCount,
       letterTimeArray,
       letterMistake,
+      isPeeked = false,
     }: {
       word: string
       wrongCount: number
       letterTimeArray: number[]
       letterMistake: LetterMistakes
+      isPeeked?: boolean
     }) => {
       const timing = []
       for (let i = 1; i < letterTimeArray.length; i++) {
@@ -105,7 +107,7 @@ export function useSaveWordRecord() {
         timing.push(diff)
       }
 
-      // Practice of the word book or the error book counts for the dictionary of the word, so mistakes
+      // Practice of a word list, such as the word book, counts for the dictionary of the word, so mistakes
       // show up in its error book and review. Like a review, it has no chapter.
       const sourceDict = isPracticeListId(dictID) ? wordBookPractice.words.find((item) => item.name === word)?.dict : undefined
       const wordRecord = new WordRecord(
@@ -116,6 +118,7 @@ export function useSaveWordRecord() {
         wrongCount,
         letterMistake,
       )
+      if (isPeeked) wordRecord.isPeeked = true
 
       let dbID = -1
       try {
