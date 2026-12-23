@@ -173,3 +173,49 @@ test('opens the error book for a dictionary that stores a translation as one str
   await expect(page.getByText('北京初中')).toBeVisible()
   await expect(page.getByText(word, { exact: true })).toBeVisible()
 })
+
+for (const { title, dict, chapter, word, spoken, rejected } of [
+  { title: 'reads a katakana word by its notation', dict: 'japanese002', chapter: 2, word: 'teepu', spoken: 'テープ' },
+  {
+    title: 'falls back to romaji when the notation is rejected',
+    dict: 'japanese002',
+    chapter: 2,
+    word: 'teepu',
+    spoken: 'てえぷ',
+    rejected: 'テープ',
+  },
+  { title: 'reads an ampersand between capital letters', dict: 'IELTS9988wangyong', chapter: 61, word: 'B&B', spoken: 'b and b' },
+]) {
+  test(title, async ({ page }) => {
+    await page.addInitScript(
+      ({ dict, chapter }) => {
+        localStorage.setItem('currentDict', JSON.stringify(dict))
+        localStorage.setItem('currentChapter', JSON.stringify(chapter))
+        const type = dict.startsWith('japanese') ? 'romaji' : 'us'
+        const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+        localStorage.setItem('pronunciation', JSON.stringify({ ...config, type }))
+      },
+      { dict, chapter },
+    )
+    if (rejected) {
+      await page.route(
+        (url) => url.searchParams.get('audio') === rejected,
+        (route) => route.fulfill({ status: 500 }),
+      )
+    }
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText('按任意键开始')).toBeHidden()
+
+    for (let guard = 0; guard < 20; guard += 1) {
+      const current = await readWord(page)
+      if (current === word) break
+      await typeWord(page, current)
+      await expect.poll(() => readWord(page)).not.toBe(current)
+    }
+
+    expect(await readWord(page)).toBe(word)
+    await expect.poll(() => playsOf(page, spoken)).toBe(1)
+  })
+}

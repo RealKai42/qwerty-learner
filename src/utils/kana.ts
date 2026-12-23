@@ -4,6 +4,42 @@ export function isKanji(ch: string) {
 }
 
 /**
+ * Returns the reading of a notation, such as "スカート" or "金曜日(きんようび)".
+ * Only the first of several spellings is read. Returns '' when some part has no reading.
+ */
+function notationToKana(notation: string | undefined): string {
+  const first = (notation ?? '').split('/')[0]
+  const reading = first.replace(/[\u4e00-\u9fff\u3400-\u4dbf々〆ヶ]+[(（]([\u3040-\u30ffー]+)[)）]/g, '$1').replace(/[\s・~～〜]/g, '')
+  return /^[\u3041-\u3096\u30a1-\u30faー]+$/.test(reading) ? reading : ''
+}
+
+/**
+ * Drops what romaji cannot tell apart: long vowels, ず/づ, じ/ぢ, and
+ * whether "n" ends a syllable, as in きんよう and きにょう.
+ */
+function looseKana(kana: string): string {
+  return kana
+    .replace(/づ/g, 'ず')
+    .replace(/ぢ/g, 'じ')
+    .replace(/[なにぬねの]/g, 'ん')
+    .replace(/[ゃゅょ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 1))
+    .replace(/[あいうえおー]/g, '')
+}
+
+/**
+ * Returns the kana to pronounce. Romaji loses information: "sukaato" becomes
+ * すかあと, which Youdao rejects, and "kinyoubi" becomes きにょうび. The notation
+ * has the real spelling, but some entries carry a wrong reading, as in 対立(たつ).
+ * A hiragana reading must therefore agree with the romaji.
+ */
+export function kanaReading(romaji: string, notation?: string): string {
+  const fromRomaji = romajiToHiragana(romaji)
+  const reading = notationToKana(notation)
+  if (/[ァ-ヺ]/.test(reading)) return reading
+  return reading && looseKana(reading) === looseKana(fromRomaji) ? reading : fromRomaji
+}
+
+/**
  * source: https://github.com/andree-surya/moji4j
  */
 export function romajiToHiragana(romaji: string): string {
