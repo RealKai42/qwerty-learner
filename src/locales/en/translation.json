@@ -149,30 +149,143 @@
     }
   },
   "analysis": {
-    "empty": "No practice data yet",
-    "exerciseHeatmap": "Words typed",
-    "wordHeatmap": "Unique words",
-    "accuracyTrend": "Accuracy",
-    "accuracy": "Accuracy (%)",
-    "keyMistakes": "Mistakes by key",
-    "mistakes": "Mistakes",
-    "dayTooltip": {
-      "times": "{{date}}: {{count}} typed",
-      "words": "{{date}}: {{count}} words"
-    },
-    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-    "weekdays": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-    "yearTotal": {
-      "times": "{{count}} typed in the past year",
-      "words": "{{count}} words in the past year"
-    },
-    "less": "Less",
-    "more": "More",
-    "showBarChart": "Show as bar chart",
-    "showKeyboard": "Show as keyboard heatmap",
     "title": "Statistics",
-    "range": "Past year",
-    "emptyDetail": "Finish a chapter to see how much you practice, your speed and your accuracy here."
+    "empty": "No practice data yet",
+    "emptyDetail": "Finish a chapter to see your words, your speed and your accuracy here.",
+    "loading": "Reading your practice records…",
+    "loadFailedDetail": "Refresh the page to try again.",
+    "seconds": "{{value}} s",
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "groups": {
+      "words": "Words",
+      "practice": "Practice",
+      "speed": "Speed",
+      "keyboard": "Keyboard"
+    },
+    "dotsLabel": "A dot for every word you have practiced",
+    "stage": {
+      "0": "New",
+      "1": "Learning",
+      "2": "Learned"
+    },
+    "stageDetail": {
+      "0": "Not yet right again on a later day",
+      "1": "Right again after 1 to 4 days",
+      "2": "Right again after 7 days or more"
+    },
+    "words": {
+      "title": "Words practiced: {{total}}",
+      "remembered": "{{total}} were right again on a later day. ",
+      "note": "Every dot is a word, in the order you first practiced them."
+    },
+    "totals": {
+      "keys": "Keys typed",
+      "time": "Typing time",
+      "hours": "hours",
+      "minutes": "minutes",
+      "clean": "Words never mistyped"
+    },
+    "growth": {
+      "title": "How your words added up",
+      "added": "New words in the past four weeks: {{total}}",
+      "note": "The lower layer is the words that were right again on a later day.",
+      "tip": "{{date}}\nPracticed: {{total}}\nLearning: {{learning}}, learned: {{remembered}}"
+    },
+    "recall": {
+      "title": "After {{gap}}, {{share}} are still right",
+      "note": "Your forgetting curve: words typed right at once after some days without them.",
+      "gaps": ["1 day", "2 to 3 days", "4 to 7 days", "8 to 15 days", "16 to 30 days", "over a month"],
+      "shortGaps": ["1 d", "2–3 d", "4–7 d", "8–15 d", "16–30 d", "30+ d"],
+      "tip": "After {{gap}}\n{{share}} of {{total}} were right at once"
+    },
+    "chapters": {
+      "title": "Your dictionaries",
+      "note": "Every square is a chapter. The stronger the color, the more words were right at once. Click one to practice it.",
+      "count": "{{done}} / {{total}} chapters",
+      "unfinished": "Not finished yet",
+      "share": "{{share}} of the words right at once",
+      "showAll": "Show all {{total}}"
+    },
+    "calendar": {
+      "label": "Practice calendar",
+      "words": "Words practiced: {{total}}",
+      "none": "No practice"
+    },
+    "day": {
+      "today": "Today",
+      "words": "Words: {{total}}",
+      "minutes": ", {{total}} min",
+      "review": "{{name}} (review)",
+      "chapters": "{{name}}, {{total}} chapters",
+      "mistakes": "Mistyped"
+    },
+    "practice": {
+      "title": "Days with practice: {{total}}",
+      "note": "Since {{date}}. Days in the past week: {{days}}.",
+      "range": "Time range",
+      "pastYear": "Past year"
+    },
+    "hours": {
+      "title": "You mostly practice from {{start}} to {{end}}",
+      "note": "{{share}} of your words are from these hours. A larger circle means more words.",
+      "words": "Words typed: {{total}}"
+    },
+    "speed": {
+      "empty": "Speed and accuracy",
+      "emptyNote": "After a few more weeks, your progress will show up here.",
+      "faster": "{{value}} WPM faster than at first",
+      "recent": "Your recent speed is {{value}} WPM",
+      "change": "{{first}} at first, {{recent}} now. ",
+      "note": "WPM is words per minute, as on the results screen.",
+      "weekly": "Speed by week",
+      "best": "Your best week had {{value}} WPM.",
+      "week": "Week of {{date}}"
+    },
+    "accuracy": {
+      "title": "Accuracy",
+      "better": "Your accuracy went up too",
+      "note": "{{first}} at first, {{recent}} now."
+    },
+    "pairs": {
+      "title": "Fastest pair: {{fast}}, slowest pair: {{slow}}",
+      "note": "The time from the first letter to the second one.",
+      "fast": "Fastest",
+      "slow": "Slowest"
+    },
+    "pauses": {
+      "title": "You pause inside these words",
+      "note": "A longer line is a longer pause, often where the spelling is not firm yet.",
+      "tip": "{{time}} on average"
+    },
+    "hands": {
+      "0": "Left ",
+      "1": "Right "
+    },
+    "fingers": ["pinky", "ring", "middle", "index", "index", "middle", "ring", "pinky"],
+    "keys": {
+      "mode": "What the keyboard shows",
+      "missRate": "Mistakes",
+      "time": "Slow keys",
+      "missed": "{{letter}} is your most mistyped key",
+      "missedNote": "About {{total}} in 100 are wrong. Most mistakes: {{finger}}.",
+      "slowest": "{{letter}} is your slowest key",
+      "slowestNote": "It takes {{time}} on average. Slowest finger: {{finger}}.",
+      "perfect": "No mistakes yet",
+      "perfectNote": "Letters you mistype will be marked here.",
+      "tip": "Typed {{total}} times\n{{rate}} wrong, {{time}} on average",
+      "rare": "Not typed often enough yet"
+    },
+    "mixUps": {
+      "title": "Keys you mix up",
+      "note": "The right key is on the left, the one you hit on the right.",
+      "count": "{{total}}×"
+    },
+    "mistakes": {
+      "title": "Words you often mistype",
+      "note": "Most mistakes first, without the words you have learned.",
+      "tip": "Mistakes: {{total}}",
+      "practice": "Practice these {{total}}"
+    }
   },
   "word": {
     "word": "Word",
