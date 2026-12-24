@@ -27,7 +27,8 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       type="button"
       aria-current={isCurrent}
       onClick={() => onOpen(dictionary.id)}
-      className={`flex h-[5.75rem] flex-col rounded-lg border border-gray-200 px-4 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-700 dark:hover:bg-gray-800 ${
+      // A search can find hundreds. The ones out of view are not laid out until they are scrolled to.
+      className={`flex h-[5.75rem] flex-col rounded-lg border border-gray-200 px-4 py-3 text-left transition-colors [content-visibility:auto] hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-700 dark:hover:bg-gray-800 ${
         isMarked ? 'ring-2 ring-indigo-400' : ''
       }`}
     >

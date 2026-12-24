@@ -7,7 +7,7 @@ import ShelfBrowser from './ShelfBrowser'
 import type { DictPractice } from './hooks/useDictPractices'
 import { useDictPractices } from './hooks/useDictPractices'
 import { useIsForSentences } from './hooks/useOpenChapter'
-import { hasSearchText, searchDictionaries } from './searchDictionaries'
+import { hasSearchText, prepareSearch, searchDictionaries } from './searchDictionaries'
 import type { ShelfPosition } from './shelves'
 import { getShelfPosition, isListed } from './shelves'
 import PageFrame from '@/components/PageFrame'
@@ -54,6 +54,18 @@ export default function GalleryPage() {
     () => searchDictionaries(query).filter(({ id }) => isListed(id, practices ?? NO_PRACTICES, currentDictId)),
     [query, practices, currentDictId],
   )
+
+  const isReady = practices !== undefined
+  useEffect(() => {
+    if (!isReady) return
+    // Safari has no idle callback.
+    if (!window.requestIdleCallback) {
+      const timer = window.setTimeout(prepareSearch, 200)
+      return () => window.clearTimeout(timer)
+    }
+    const handle = window.requestIdleCallback(prepareSearch, { timeout: 1000 })
+    return () => window.cancelIdleCallback(handle)
+  }, [isReady])
 
   const search = useCallback((text: string) => {
     setSearchText(text)
