@@ -258,6 +258,33 @@ test.describe('hints', () => {
     await expect(translation).toBeVisible()
   })
 
+  test('a sentence is read once, whatever comes before the first letter', async ({ page }) => {
+    // Playwright counts as a user, so the browser would let the page play from the start.
+    await page.addInitScript(() => {
+      let hasBeenActive = false
+      for (const type of ['keydown', 'pointerdown']) window.addEventListener(type, () => (hasBeenActive = true), true)
+      Object.defineProperty(navigator, 'userActivation', { get: () => ({ hasBeenActive }) })
+    })
+    const readPlays = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays)
+    const [first, second] = SENTENCES
+    for (const { act, text, plays } of [
+      { act: () => page.keyboard.press('ArrowDown'), text: second, plays: [second] },
+      { act: () => page.getByTestId('sentence').nth(1).click(), text: second, plays: [second] },
+      { act: () => page.keyboard.press('Control+j'), text: first, plays: [first] },
+      { act: () => page.getByRole('button', { name: /^朗读/ }).click(), text: first, plays: [first] },
+    ]) {
+      await open(page)
+      expect(await readPlays()).toEqual([])
+      await act()
+      await expect.poll(readPlays).toEqual(plays)
+      await type(page, text.slice(0, 5), 100)
+      // A second one would start within this time.
+      await page.waitForTimeout(700)
+      expect(await readPlays()).toEqual(plays)
+      await page.evaluate(() => ['sentenceSessions', 'sentencePlaces'].forEach((key) => localStorage.removeItem(key)))
+    }
+  })
+
   test('sentences are read aloud', async ({ page }) => {
     await open(page)
     await type(page, 'I')

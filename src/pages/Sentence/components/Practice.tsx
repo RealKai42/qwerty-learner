@@ -29,8 +29,6 @@ type PracticeProps = {
   onFinish: (session: Session) => void
 }
 
-const hasBeenActive = () => (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive ?? true
-
 /** Types the sentences of one session. A new session needs a new key. */
 export default function Practice({ session: initialSession, sentences, readAloud, onRecord, onFinish }: PracticeProps) {
   const { t } = useTranslation()
@@ -41,7 +39,6 @@ export default function Practice({ session: initialSession, sentences, readAloud
   const [typed, setTyped] = useState<ReadonlySet<number>>(new Set())
   const [items] = useState(() => getItems(initialSession))
   const [isAway, setIsAway] = useState(() => !document.hasFocus())
-  const shouldReadRef = useRef(false)
 
   const update = (change: Partial<Session>) => {
     sessionRef.current = { ...sessionRef.current, ...change }
@@ -58,9 +55,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
     readAloud.setCurrent(en)
     // The other ways would give the answer away.
     const isRead = mode === 'dictation' || (mode === 'copy' && config.isReadAloud)
-    // Before the first key, browsers do not play anything.
-    if (isRead && !hasBeenActive()) shouldReadRef.current = true
-    else if (isRead) readAloud.read(en)
+    if (isRead) readAloud.readWhenAllowed(en)
     else readAloud.stop()
     const next = sentences[line + 1]
     if (next && (config.isReadAloud || items[line + 1].mode === 'dictation')) readAloud.preload(next.en)
@@ -150,10 +145,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
     event.preventDefault()
     // A key that is held down is typed once.
     if (event.repeat) return
-    if (shouldReadRef.current) {
-      shouldReadRef.current = false
-      readAloud.read(sentences[typer.line].en)
-    }
+    readAloud.readPending()
     if (character) typer.type(character)
     else skip()
   }
