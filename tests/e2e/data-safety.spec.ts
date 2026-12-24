@@ -1,3 +1,4 @@
+import { closeData, merge, openData, rowsOf, saveBackup } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 type Row = Record<string, unknown>
@@ -230,8 +231,61 @@ test('tabs that cannot save a kept mistake keep it once and do not hand it to ea
   expect(await readKept()).toEqual([])
 })
 
+test('a mistake is saved at once, in the record that the word gets at its end', async ({ page, context }) => {
+  // Some browsers close the last page without saving what it writes at that moment.
+  await context.addInitScript(() => window.addEventListener('pagehide', (event) => event.stopImmediatePropagation(), { capture: true }))
+  const read = async (from: Page) => (await readTable(from, 'wordRecords')).map(({ id, word, wrongCount }) => [id, word, wrongCount])
+  await page.goto('/')
+  await start(page, 'cancel')
+  await page.keyboard.press('z')
+  await expect.poll(() => read(page)).toEqual([[1, 'cancel', 1]])
+  await page.waitForTimeout(500)
+  await mistype(page)
+  await expect.poll(() => read(page)).toEqual([[1, 'cancel', 2]])
+  await typeWord(page, 'cancel')
+  await typeWord(page, 'explosive')
+  await expect.poll(() => readWord(page)).toBe('numerous')
+  await mistype(page)
+  await page.close()
+
+  const next = await context.newPage()
+  await next.goto('/error-book')
+  await expect(next.getByRole('listitem')).toHaveCount(2)
+  expect(await read(next)).toEqual([
+    [1, 'cancel', 2],
+    [2, 'explosive', 0],
+    [3, 'numerous', 1],
+  ])
+  expect((await readTable(next, 'wordRecords'))[0]).toMatchObject({ mistakes: { 0: ['z', 'z'] }, timing: { length: 5 } })
+})
+
+test('a backup leaves out the word that is not finished', async ({ page }) => {
+  await page.goto('/')
+  await start(page, 'cancel')
+  await mistype(page)
+  await openData(page)
+  const backup = await saveBackup(page)
+  expect(rowsOf(backup, 'wordRecords')).toEqual([])
+  await closeData(page)
+  await start(page, 'cancel')
+  await typeWord(page, 'cancel')
+  await expect.poll(async () => (await readTable(page, 'wordRecords'))[0]?.timing).toHaveLength(5)
+  await openData(page)
+  expect(rowsOf(await saveBackup(page), 'wordRecords')).toMatchObject([{ word: 'cancel', wrongCount: 1 }])
+  await merge(page, backup)
+  expect(await readTable(page, 'wordRecords')).toHaveLength(1)
+})
+
 test('a word that goes on after the page comes back is recorded once', async ({ page, context }) => {
   await page.goto('/')
+  // The database is full, so that the mistake is only kept while the page is hidden.
+  await page.evaluate(() => {
+    const { put } = IDBObjectStore.prototype
+    IDBObjectStore.prototype.put = function (...args) {
+      if (!document.title.startsWith('free')) throw new DOMException('full', 'QuotaExceededError')
+      return put.apply(this, args)
+    }
+  })
   await start(page, 'cancel')
   const book = await context.newPage()
   await book.goto('/error-book')
@@ -242,6 +296,7 @@ test('a word that goes on after the page comes back is recorded once', async ({ 
   await expect(book.getByRole('listitem')).toHaveCount(1)
   await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })))
   await expect.poll(() => readTable(page, 'wordRecords')).toEqual([])
+  await page.evaluate(() => (document.title = 'free'))
   await typeWord(page, 'cancel')
   await expect
     .poll(async () => (await readTable(page, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount]))
@@ -292,7 +347,7 @@ test('a chapter is recorded when the next one is opened before the last word is 
 
 test('the practice says when records are not saved', async ({ page }) => {
   await page.addInitScript(() => {
-    IDBObjectStore.prototype.add = () => {
+    IDBObjectStore.prototype.add = IDBObjectStore.prototype.put = () => {
       throw new DOMException('full', 'QuotaExceededError')
     }
   })

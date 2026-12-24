@@ -2,6 +2,7 @@ import { forgetInterruptedWord, saveInterruptedWords, watchInterruptedWords } fr
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
 import { ChapterRecord, ReviewRecord, WordRecord } from './record'
 import { countFailedWord } from './saveFailure'
+import type { WordDraft } from './wordDraft'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
@@ -91,12 +92,16 @@ export function subscribeToLateMistakes(listener: () => void) {
   }
 }
 
-/** Takes back the mistakes that were kept when the page was hidden, because the word goes on. */
-export async function takeBackInterruptedWord(record: IWordRecord) {
+/**
+ * Takes back the mistakes that were kept when the page was hidden, because the word goes on. Its own record stays: the end
+ * of the word changes that one.
+ */
+export async function takeBackInterruptedWord(record: IWordRecord, draft: WordDraft) {
   if (forgetInterruptedWord(record)) return
   try {
+    const ownId = await draft.getId()
     await db.transaction('rw', db.wordRecords, async () => {
-      const [saved] = (await findSameRecords([record])) as SavedRecord[]
+      const saved = ((await findSameRecords([record])) as SavedRecord[]).find(({ id }) => id !== ownId)
       if (saved) await db.wordRecords.delete(saved.id)
     })
   } catch (error) {
@@ -104,7 +109,7 @@ export async function takeBackInterruptedWord(record: IWordRecord) {
   }
 }
 
-type SavedRecord = IWordRecord & { id: number }
+export type SavedRecord = IWordRecord & { id: number }
 
 /** The words that the database has not confirmed yet. Each gives its id, or `undefined` when it was not saved. */
 const savingWords = new Set<Promise<number | undefined>>()
@@ -206,8 +211,8 @@ export function useSaveWordRecord() {
   const { dispatch } = useContext(TypingContext) ?? {}
 
   return useCallback(
-    async (wordRecord: WordRecord) => {
-      const saving = db.wordRecords.add(wordRecord).catch((error) => {
+    async (wordRecord: WordRecord, draft: WordDraft) => {
+      const saving = draft.finish(wordRecord).catch((error) => {
         console.error('保存单词记录时出错：', error)
         countFailedWord()
         return undefined

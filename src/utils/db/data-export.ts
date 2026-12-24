@@ -9,6 +9,7 @@ import type { IWordBookEntry } from './record'
 import type { ISentenceRecord } from './sentences'
 import { addMissingSentences, findMissingSentences, parseSentences, readAllSentences, removeSentences } from './sentences'
 import { addMissingWords, entryKey, removeAddedWords, wordBookDB } from './word-book'
+import { countOpenDrafts, isOpenDraft } from './wordDraft'
 import { getRecordedPlace } from '@/pages/Gallery-N/hooks/useDictPlace'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
 import type { BackupState } from '@/store/backupStateAtom'
@@ -53,6 +54,8 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   const [pako, { saveAs }] = await Promise.all([import('pako'), import('file-saver'), loadExportImport()])
 
   const blob = await db.export({
+    // A word that is not finished still changes. Merging the backup later would bring back its first mistakes as another word.
+    filter: (table, row) => table !== 'wordRecords' || !isOpenDraft(row.id),
     progressCallback: ({ totalRows, completedRows, done }) => {
       return callback({ totalRows, completedRows, done })
     },
@@ -163,7 +166,7 @@ export async function previewMerge({ records, wordBook, knownWords, sentences }:
     countMissing(knownWordsDB.words, knownWords),
     findMissingSentences(sentences),
   ])
-  return { ...counts, isEmpty: total === 0, newSavedWords, newKnownWords, newSentences: missingSentences.length }
+  return { ...counts, isEmpty: total === countOpenDrafts(), newSavedWords, newKnownWords, newSentences: missingSentences.length }
 }
 
 export type MergeResult = {
