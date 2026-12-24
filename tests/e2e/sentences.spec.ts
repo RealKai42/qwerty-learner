@@ -84,6 +84,39 @@ async function goToNextDay(page: Page, days = 1) {
   await expect(current(page)).toBeVisible()
 }
 
+/** One that was typed three days ago. */
+const sentence = (id: string, more: Record<string, unknown> = {}) => ({
+  id,
+  word: 'cancel',
+  dict: 'cet4',
+  mode: 'cloze',
+  timeStamp: Math.floor(Date.now() / 1000) - 3 * DAY,
+  time: 9000,
+  correctCount: 60,
+  wrongCount: 0,
+  mistakes: [],
+  ...more,
+})
+
+/** Adds records, as if the user had practiced for longer. */
+async function addRecords(page: Page, records: ReturnType<typeof sentence>[]) {
+  await page.evaluate(
+    (records) =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('SentenceDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('records', 'readwrite')
+          records.forEach((record) => transaction.objectStore('records').put(record))
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+    records,
+  )
+}
+
 test.describe('typing', () => {
   test('no letter is lost, and the space leads to the next sentence', async ({ page }) => {
     await open(page)
@@ -297,18 +330,54 @@ test.describe('a group', () => {
     await expect.poll(() => readSentence(page)).toBe(SENTENCES[20])
   })
 
-  test('the last group leads to another dictionary', async ({ page }) => {
-    await open(page, { hint: 'copy' })
+  /** Leaves the first group for the last one, and skips it with a key that stays down at the end. */
+  async function skipLastGroup(page: Page) {
     await page.getByRole('button', { name: '第 1 组' }).click()
     await page.getByRole('option').last().click()
     await expect(page.getByRole('listbox')).toBeHidden()
     await expect.poll(() => readSentence(page)).not.toBe(FIRST)
-    for (let left = await page.getByTestId('sentence').count(); left > 0; left--) await page.keyboard.press('Enter')
+    for (let left = await page.getByTestId('sentence').count(); left > 1; left--) await page.keyboard.press('Enter')
+    for (let i = 0; i < 4; i++) await page.keyboard.down('Enter')
+    await page.keyboard.up('Enter')
+  }
+
+  test('after the last group come the ones before that were left out', async ({ page }) => {
+    await open(page, { hint: 'copy' })
+    await skipLastGroup(page)
+    await expect(page.getByText('前面还有没打过的')).toBeVisible()
+    await expect(page.getByText('这本词典的例句都打过了')).toBeHidden()
+    await page.keyboard.press('Enter')
+    await expect.poll(() => readSentence(page)).toBe(FIRST)
+  })
+
+  test('the last group leads to another dictionary once all is typed', async ({ page }) => {
+    await open(page, { hint: 'copy' })
+    await addRecords(
+      page,
+      words.map((word, i) => sentence(`0-${i}`, { word, mode: 'copy' })),
+    )
+    await page.reload()
+    await expect(current(page)).toBeVisible()
+    await page.getByRole('button', { name: /第 \d+ 组/ }).click()
+    await page.getByRole('option').first().click()
+    await expect.poll(() => readSentence(page)).toBe(FIRST)
+    await skipLastGroup(page)
     await expect(page.getByText('这本词典的例句都打过了')).toBeVisible()
     await page.reload()
     await expect(page.getByText('这本词典的例句都打过了')).toBeVisible()
     await page.getByRole('button', { name: '从第 1 组再打' }).click()
     await expect.poll(() => readSentence(page)).toBe(FIRST)
+  })
+
+  test('a look at another way to type does not start the group over', async ({ page }) => {
+    await open(page)
+    await type(page, `${group.slice(0, 3).join(' ')} `)
+    for (const name of ['只看中文', '自动']) {
+      await page.getByRole('button', { name: /^提示/ }).click()
+      await page.getByRole('menuitemradio', { name: new RegExp(`^${name}`) }).click()
+      await expect.poll(() => readSentence(page)).toBe(name === '自动' ? group[3] : FIRST)
+    }
+    await expect(dots(page, 'right')).toHaveCount(3)
   })
 })
 
@@ -328,6 +397,31 @@ test.describe('records', () => {
         [[], 0],
         [[{ word: 'police', count: 1 }], 1],
       ])
+  })
+
+  test('a refresh before the space goes on with the next sentence', async ({ page }) => {
+    await open(page)
+    await type(page, FIRST)
+    await page.reload()
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[1])
+    expect(await readRecords(page)).toHaveLength(1)
+    const once = SENTENCES.slice(0, 10)
+    await type(page, `${once.slice(1).join(' ')} ${once.join(' ')}`)
+    await expect.poll(async () => (await readRecords(page)).length).toBe(20)
+    await page.reload()
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[10])
+  })
+
+  test('another dictionary for the words, in another tab, does not change the sentences on show', async ({ page, context }) => {
+    await open(page)
+    await type(page, 'I had to')
+    const other = await context.newPage()
+    await other.goto('/gallery')
+    await other.evaluate(() => localStorage.setItem('currentDict', JSON.stringify('cet6')))
+    await page.waitForTimeout(500)
+    expect(await readSentence(page)).toBe(FIRST)
+    await type(page, FIRST.slice('I had to'.length))
+    await expect.poll(async () => (await readRecords(page)).map(({ dict }) => dict)).toEqual(['cet4'])
   })
 
   test('a failed write is shown, and tried again', async ({ page }) => {
@@ -423,45 +517,13 @@ test.describe('records', () => {
     await type(page, `${[...SENTENCES.slice(0, 10), ...SENTENCES.slice(0, 10)].join(' ')} `)
     await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
     await goToNextDay(page, -400)
-    // Today counts instead, so that nothing is due today, and all of it tomorrow.
-    await expect(page.getByTestId('dot')).toHaveCount(20)
+    // The real day is not known, so all of it is due. After that, the days count as always.
+    await expect(page.getByTestId('dot')).toHaveCount(30)
+    for (let i = 0; i < 10; i++) await type(page, `${await readSentence(page)} `)
     await type(page, `${[...SENTENCES.slice(10, 20), ...SENTENCES.slice(10, 20)].join(' ')} `)
-    await expect(page.getByText('明天先复习 20 句')).toBeVisible()
+    await expect(page.getByText('明天先复习 10 句')).toBeVisible()
   })
 })
-
-const sentence = (id: string, more: Record<string, unknown> = {}) => ({
-  id,
-  word: 'cancel',
-  dict: 'cet4',
-  mode: 'cloze',
-  timeStamp: Math.floor(Date.now() / 1000) - 3 * DAY,
-  time: 9000,
-  correctCount: 60,
-  wrongCount: 0,
-  mistakes: [],
-  ...more,
-})
-
-/** Adds sentences typed three days ago, as if the user had practiced for longer. */
-async function addRecords(page: Page, count: number) {
-  await page.evaluate(
-    (records) =>
-      new Promise<void>((resolve) => {
-        const open = indexedDB.open('SentenceDB')
-        open.onsuccess = () => {
-          const transaction = open.result.transaction('records', 'readwrite')
-          records.forEach((record) => transaction.objectStore('records').put(record))
-          transaction.oncomplete = () => {
-            open.result.close()
-            resolve()
-          }
-        }
-      }),
-    // Copied sentences do not come back for a review.
-    Array.from({ length: count }, (_, i) => sentence(`0-${i}`, { mode: 'copy' })),
-  )
-}
 
 test.describe('backup', () => {
   for (const [count, isShown] of [
@@ -473,7 +535,11 @@ test.describe('backup', () => {
       const donation = { supports: [], shown: {}, lastShownAt: Date.now() - DAY * 1000, dismissals: 3, deferrals: 0 }
       await page.addInitScript((donation) => localStorage.setItem('donation', JSON.stringify(donation)), donation)
       await open(page)
-      await addRecords(page, count)
+      // Copied sentences do not come back for a review.
+      await addRecords(
+        page,
+        Array.from({ length: count }, (_, i) => sentence(`0-${i}`, { mode: 'copy' })),
+      )
       await type(page, `${[...SENTENCES.slice(0, 10), ...SENTENCES.slice(0, 10)].join(' ')} `)
       await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
       const reminder = page.getByText('200 条练习记录只存在这个浏览器里')

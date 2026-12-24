@@ -146,7 +146,8 @@ export default function DataSetting() {
                     date: new Date(pending.backup.exportedAt).toLocaleDateString(i18n.language, { dateStyle: 'long' }),
                   })}
             </p>
-            <MergeTable preview={pending.preview} />
+            {/* Without any words, all of it would be zero. */}
+            {(pending.preview.current > 0 || pending.preview.backup > 0) && <MergeTable preview={pending.preview} />}
             <p className="mt-3 text-[13px] leading-relaxed text-gray-500 dark:text-gray-400">
               {pending.preview.newSavedWords > 0 && `${t('settings.data.newSavedWords', { total: pending.preview.newSavedWords })} `}
               {pending.preview.newKnownWords > 0 && `${t('settings.data.newKnownWords', { total: pending.preview.newKnownWords })} `}
@@ -180,6 +181,8 @@ export default function DataSetting() {
               {lastMerge.addedCount > 0
                 ? t('settings.data.imported', { total: lastMerge.addedCount.toLocaleString() })
                 : t('settings.data.importedOther')}
+              {lastMerge.addedSentenceCount > 0 &&
+                ` ${t('settings.data.importedSentences', { total: lastMerge.addedSentenceCount.toLocaleString() })}`}
             </p>
             <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={onUndo} disabled={isBusy}>
               {t('wordBook.undo')}

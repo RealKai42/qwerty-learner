@@ -1,5 +1,5 @@
 import type { WordSchedule } from './schedule'
-import { addRecord, sortDueWords, toDay } from './schedule'
+import { addRecord, correctTime, sortDueWords, toDay } from './schedule'
 import type { ISentenceRecord } from '@/utils/db/sentences'
 
 /** What the records say about the sentences. A sentence goes by its word, because it is the same in every dictionary. */
@@ -29,8 +29,8 @@ export function toHistory(records: ISentenceRecord[]): SentenceHistory {
     lastWords: new Map(),
   }
 
-  // A clock that was wrong for a while must not put a review years ahead.
-  const sorted = records.map((record) => ({ ...record, timeStamp: Math.min(record.timeStamp, now) }))
+  // The clock was wrong for a while. Nothing tells the real time, so these count as long ago, and the sentence is due.
+  const sorted = records.map((record) => ({ ...record, timeStamp: Math.min(correctTime(record.timeStamp, 0) ?? 0, now) }))
   // Records of another device come in between.
   sorted.sort((a, b) => a.timeStamp - b.timeStamp || (a.id < b.id ? -1 : 1))
 

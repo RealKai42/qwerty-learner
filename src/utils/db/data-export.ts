@@ -168,6 +168,7 @@ export async function previewMerge({ records, wordBook, knownWords, sentences }:
 
 export type MergeResult = {
   addedCount: number
+  addedSentenceCount: number
   /** Missing when the backup has nothing new. */
   undo?: () => Promise<void>
 }
@@ -240,7 +241,7 @@ export async function mergeBackup(
       undos.push(() => store.set(backupInfoAtom, { backupAt, backupCount }))
     }
     recordDataAction({ type: 'import', size: backup.size, wordCount, chapterCount })
-    return { addedCount: addedIds.wordRecords.length, undo: undos.length > 0 ? undo : undefined }
+    return { addedCount: addedIds.wordRecords.length, addedSentenceCount: addedSentences.length, undo: undos.length > 0 ? undo : undefined }
   } catch (error) {
     await undo()
     throw error

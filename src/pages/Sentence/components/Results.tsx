@@ -19,12 +19,14 @@ type ResultsProps = {
   dueTomorrow: number | undefined
   /** Whether the dictionary has another group. */
   hasMore: boolean
+  /** Whether that is one from before, which the user has left out. */
+  isBackToEarlier: boolean
   onNext: () => void
   onRestart: () => void
   onRetry: (items: { word: string; dict: string }[]) => void
 }
 
-export default function Results({ session, title, dueTomorrow, hasMore, onNext, onRestart, onRetry }: ResultsProps) {
+export default function Results({ session, title, dueTomorrow, hasMore, isBackToEarlier, onNext, onRestart, onRetry }: ResultsProps) {
   const { t } = useTranslation()
   const { count, cleanCount, wpm, accuracy } = getTotals(session)
   const troubleWords = useMemo(() => getTroubleWords(session).slice(0, MAX_TROUBLE_WORDS), [session])
@@ -38,6 +40,8 @@ export default function Results({ session, title, dueTomorrow, hasMore, onNext, 
     (event) => {
       if (isControlFocused()) return
       event.preventDefault()
+      // Still held down from the last sentence.
+      if (event.repeat) return
       onNext()
     },
     { ignoreEventWhen: isDialogOpen },
@@ -88,6 +92,7 @@ export default function Results({ session, title, dueTomorrow, hasMore, onNext, 
           </>
         )}
         <div className="mt-7 min-h-[1.5rem] text-[15px] text-gray-700 dark:text-gray-300">
+          {isBackToEarlier && <p>{t('sentence.result.earlier')}</p>}
           {!hasMore && <p>{t('sentence.result.finishedDictionary')}</p>}
           {!!dueTomorrow && <p>{t('sentence.result.tomorrow', { total: dueTomorrow })}</p>}
         </div>

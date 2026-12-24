@@ -50,7 +50,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
   }
 
   const onEnterLine = (line: number) => {
-    update({ index: line })
+    update({ index: line, isLineTyped: false })
     // Another round for a sentence that is typed already.
     setTyped((old) => (old.has(line) ? new Set(Array.from(old).filter((other) => other !== line)) : old))
     const { mode } = items[line]
@@ -73,7 +73,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
     if (config.isReadAloud && (mode === 'cloze' || mode === 'translation')) readAloud.read(sentences[line].en)
 
     onRecord({ word, dict, mode, ...result })
-    update({ results: { ...sessionRef.current.results, [key]: { ...result, slowWords: getSlowWords(words) } } })
+    update({ results: { ...sessionRef.current.results, [key]: { ...result, slowWords: getSlowWords(words) } }, isLineTyped: true })
     saveDraft(undefined)
     // Later in this session, the words with a mistake are hidden as well.
     const missed = result.mistakes.map((mistake) => mistake.word.toLowerCase())

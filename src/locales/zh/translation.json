@@ -559,6 +559,7 @@
       "cancel": "取消",
       "imported": "已合并，多了 {{total}} 条记录。",
       "importedOther": "已合并。",
+      "importedSentences": "句子练习多了 {{total}} 条记录。",
       "nothingNew": "备份里的内容这里都已经有了，没有改变。",
       "undone": "已恢复到合并之前。",
       "undoFailed": "撤销没有完成，请再试一次。",
@@ -927,7 +928,8 @@
       "restart": "从第 1 组再打",
       "others": "换一本词典",
       "retry": "再打出错的 {{total}} 句",
-      "finishedDictionary": "这本词典的例句都打过了。"
+      "finishedDictionary": "这本词典的例句都打过了。",
+      "earlier": "这是最后一组。前面还有没打过的，接着打那些。"
     }
   }
 }

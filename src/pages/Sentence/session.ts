@@ -32,6 +32,8 @@ export type Session = {
   results: Record<string, SentenceResult | undefined>
   /** The place in all parts together. */
   index: number
+  /** Whether the sentence there is typed, and only waits for the space after it. */
+  isLineTyped?: boolean
   /** Whether it only repeats sentences of another session, and is not kept. */
   isRetry?: boolean
   /** Words to hide because of an earlier session, by the word of the sentence. */
@@ -136,27 +138,30 @@ function write(getStorage: () => typeof safeStorage, key: string, value: unknown
 const local = () => safeStorage
 const ofThisTab = () => sessionStorage
 
+/** Each way to type has a session of its own, so that a look at another one does not start this one over. */
+const sessionKey = ({ dictId, hint }: Pick<Session, 'dictId' | 'hint'>) => `${dictId}/${hint}`
 const readSessions = () => read<Record<string, Session | undefined>>(local, SESSIONS_KEY) ?? {}
 
-/** The unfinished session of today, unless the user has changed how it goes. */
+/** The unfinished session of today. */
 export function readSession(dictId: string, hint: SentenceHint): Session | undefined {
-  const session = readSessions()[dictId]
+  const session = readSessions()[sessionKey({ dictId, hint })]
   if (!session?.parts?.length || !session.results || !Array.isArray(session.group)) return undefined
-  return session.day === toDay(new Date()) && session.hint === hint ? session : undefined
+  return session.day === toDay(new Date()) ? session : undefined
 }
 
 export function saveSession(session: Session) {
   const sessions = readSessions()
-  const saved = sessions[session.dictId]
+  const saved = sessions[sessionKey(session)]
   // Another tab can be in the same session.
   const results = saved?.id === session.id ? { ...saved.results, ...session.results } : session.results
   const others = Object.entries(sessions).filter(([, other]) => other?.day === session.day)
-  write(local, SESSIONS_KEY, { ...Object.fromEntries(others), [session.dictId]: { ...session, results } })
+  write(local, SESSIONS_KEY, { ...Object.fromEntries(others), [sessionKey(session)]: { ...session, results } })
 }
 
-export function endSession({ dictId, id }: Session) {
+export function endSession(session: Session) {
   const sessions = readSessions()
-  if (sessions[dictId]?.id === id) write(local, SESSIONS_KEY, { ...sessions, [dictId]: undefined })
+  const key = sessionKey(session)
+  if (sessions[key]?.id === session.id) write(local, SESSIONS_KEY, { ...sessions, [key]: undefined })
 }
 
 /** The first word of the group that comes next. Groups go by a word, because a dictionary gets more sentences over time. */

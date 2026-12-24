@@ -38,7 +38,13 @@ export default function SentencePage() {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const location = useLocation()
-  const [dictId, setDictId] = useAtom(sentenceDictIdAtom)
+  const [chosenDictId, chooseDict] = useAtom(sentenceDictIdAtom)
+  // Another tab can change the dictionary of the words. The sentences on show stay until the next visit.
+  const [dictId, setDictId] = useState(chosenDictId)
+  const openDict = (id: string) => {
+    chooseDict(id)
+    setDictId(id)
+  }
   const config = useAtomValue(sentenceConfigAtom)
   // A setting from a backup can be anything.
   const hint = SENTENCE_HINTS.includes(config.hint) ? config.hint : 'auto'
@@ -53,7 +59,7 @@ export default function SentencePage() {
   }, [location.state, navigate])
 
   const { book, hasFailed, retry: reload } = useSentenceBook(dictId)
-  const { state, goToGroup, finish, retry } = useSession({ dictId, book, hint, chosenChapter })
+  const { state, nextGroup, goToGroup, finish, retry } = useSession({ dictId, book, hint, chosenChapter })
   const readAloud = useReadAloud()
 
   const [result, setResult] = useState<{ session: Session; dueTomorrow?: number }>()
@@ -91,7 +97,7 @@ export default function SentencePage() {
   const openGallery = () => navigate('/gallery', { state: { isForSentences: true } })
 
   const group = state && book && state.group < book.groups.length ? state.group : undefined
-  const hasMore = !!book && !!state && (session?.group.length ? state.group + 1 : state.group) < book.groups.length
+  const hasMore = !!book && nextGroup !== undefined && nextGroup < book.groups.length
   const isEmpty = book && book.groups.length === 0
   const isFinished = session && getItems(session).length === 0
   const readAloudLabel = withHotkey(t('sentence.readAloud'), hotkeyConfig.pronounce)
@@ -162,7 +168,7 @@ export default function SentencePage() {
               <button type="button" className={PRIMARY_BUTTON} onClick={openGallery}>
                 {t('sentence.chooseDictionary')}
               </button>
-              <button type="button" className={OUTLINE_BUTTON} onClick={() => (isEmpty ? setDictId('cet4') : goToGroup(0))}>
+              <button type="button" className={OUTLINE_BUTTON} onClick={() => (isEmpty ? openDict('cet4') : goToGroup(0))}>
                 {t(isEmpty ? 'sentence.openDefault' : 'sentence.result.restart')}
               </button>
             </div>
@@ -181,7 +187,8 @@ export default function SentencePage() {
               .join(' · ')}
             dueTomorrow={shownResult.dueTomorrow}
             hasMore={hasMore}
-            onNext={() => (hasMore ? goToGroup(session.group.length ? state.group + 1 : state.group) : openGallery())}
+            isBackToEarlier={hasMore && nextGroup < state.group}
+            onNext={() => (hasMore ? goToGroup(nextGroup) : openGallery())}
             onRestart={() => goToGroup(0)}
             onRetry={(items) => retry(shownResult.session, items)}
           />
