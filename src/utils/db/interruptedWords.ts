@@ -25,11 +25,20 @@ export function keepInterruptedWord(record: IWordRecord) {
   write([...read(), record])
 }
 
-/** The page came back as it was, so the word goes on and is saved at its end. */
-export function forgetInterruptedWord(record: IWordRecord) {
+/**
+ * The page came back as it was, so the word goes on and is saved at its end.
+ * Returns whether the mistakes were still here. If not, another tab has made a record of them.
+ */
+export function forgetInterruptedWord(record: IWordRecord): boolean {
   const json = JSON.stringify(record)
-  write(read().filter((item) => JSON.stringify(item) !== json))
+  const records = read()
+  const others = records.filter((item) => JSON.stringify(item) !== json)
+  if (others.length === records.length) return false
+  write(others)
+  return true
 }
+
+let hasFailed = false
 
 /** Saves the kept words with `save`. They stay for the next visit when that fails. */
 export async function saveInterruptedWords(save: (records: IWordRecord[]) => Promise<unknown>) {
@@ -40,7 +49,19 @@ export async function saveInterruptedWords(save: (records: IWordRecord[]) => Pro
   try {
     await save(records)
   } catch (error) {
+    hasFailed = true
     console.error('保存上次没打完的单词时出错：', error)
     write([...records, ...read()])
   }
+}
+
+/**
+ * Calls `onKept` when another tab keeps a word while this one is open. A page can still be closing when the next one
+ * opens, and then its mistakes come after this page has looked for them.
+ */
+export function watchInterruptedWords(onKept: () => void) {
+  window.addEventListener('storage', ({ key, newValue }) => {
+    // Putting the words back after a failure tells the other tabs too. They would hand them to each other for ever.
+    if (key === STORAGE_KEY && newValue && !hasFailed) onKept()
+  })
 }
