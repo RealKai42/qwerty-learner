@@ -72,6 +72,19 @@ test('says goodbye without a donation and stays out of the way', async ({ page }
   await expect(goodbye).toBeHidden()
 })
 
+test('does not say goodbye to supporters as if they had not donated', async ({ page }) => {
+  await page.goto('/')
+  await page.evaluate(() => localStorage.setItem('donation', JSON.stringify({ supports: [{ at: Date.now(), amount: 12 }] })))
+  await page.reload()
+  await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  await expect(page.getByText('谢谢你的支持，你点的那盏灯还亮着。')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await page.waitForTimeout(300)
+  // It would be gone before an assertion that waits fails.
+  expect(await page.getByText('没关系，小镇的灯会给你留着。').count()).toBe(0)
+})
+
 test('gives another reason every time', async ({ page }) => {
   await page.goto('/')
   const reason = page.getByRole('dialog').getByText(/开源、非盈利/)

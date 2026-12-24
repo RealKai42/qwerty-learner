@@ -146,11 +146,16 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
+  const sayGoodbye = () => {
+    // "No problem" would sound as if a supporter had not donated.
+    if (!isSupporter) onLeaveWithoutSupport()
+  }
+
   const onClose = () => {
     if (!isThanks) {
       record('close')
       if (source === 'invite') setHistory((old) => ({ ...old, dismissals: old.dismissals + 1 }))
-      onLeaveWithoutSupport()
+      sayGoodbye()
     }
     close()
   }
@@ -158,7 +163,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   const onMute = () => {
     record('mute')
     setHistory((old) => ({ ...old, mutedUntil: dayjs().add(RULES.muteDays, 'day').valueOf() }))
-    onLeaveWithoutSupport()
+    sayGoodbye()
     close()
   }
 
