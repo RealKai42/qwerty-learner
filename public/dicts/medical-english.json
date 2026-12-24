@@ -741,16 +741,16 @@
     "trans": [
       "n. 乙酰胆碱酯酶"
     ],
-    "usphone": "əˌsitlˌkoləˈnestəˌres",
-    "ukphone": "əˈsiːtaɪl"
+    "usphone": "əˌsiːtlˌkoʊlɪˈnestəreɪs",
+    "ukphone": "ˌæsɪtaɪlˌkəʊlɪˈnestəreɪz"
   },
   {
     "name": "acetylsalicylic",
     "trans": [
       "乙酰水杨酸"
     ],
-    "usphone": "əˈsetl",
-    "ukphone": "əˈsiːtɪl"
+    "usphone": "əˌsiːtlˌsælɪˈsɪlɪk",
+    "ukphone": "ˌæsɪtaɪlˌsælɪˈsɪlɪk"
   },
   {
     "name": "acetyltransferase",
@@ -1330,7 +1330,7 @@
   {
     "name": "adenoiditis",
     "trans": [
-      "增殖腺炎"
+      "n. 腺样体炎，增殖腺炎"
     ],
     "usphone": "ædɪnɔɪˈdaɪtɪs",
     "ukphone": "ædɪnɔɪˈdaɪtɪs"
@@ -1370,7 +1370,7 @@
   {
     "name": "adenomyosis",
     "trans": [
-      "子宫内膜异位"
+      "n. 子宫腺肌病"
     ],
     "usphone": "ˌædnoʊmaɪˈoʊsɪs",
     "ukphone": "ˌædnəʊmaɪˈəʊsɪs"
@@ -3196,7 +3196,7 @@
   {
     "name": "amensalism",
     "trans": [
-      "无害寄生"
+      "n. 偏害共生"
     ],
     "usphone": "əˈmensəlɪzəm",
     "ukphone": "əˈmensəlɪzəm"
@@ -3544,8 +3544,8 @@
     "trans": [
       "n. 肌萎缩"
     ],
-    "usphone": "əmaɪətˈrɑːfi",
-    "ukphone": "ˌæmɪˈɒtrəfi"
+    "usphone": "ˌæmiˈɑːtrəfi",
+    "ukphone": "ˌæmiˈɒtrəfi"
   },
   {
     "name": "anabolic",
@@ -3965,8 +3965,8 @@
     "trans": [
       "心绞痛"
     ],
-    "usphone": "ˈpektəris",
-    "ukphone": "ˈpektəris"
+    "usphone": "ænˌdʒaɪnə ˈpektərɪs",
+    "ukphone": "ænˌdʒaɪnə ˈpektərɪs"
   },
   {
     "name": "anginal",
@@ -4401,8 +4401,8 @@
     "trans": [
       "n. 抗凝作用"
     ],
-    "usphone": "ˈæntikəu",
-    "ukphone": "ˈæntɪkəʊ"
+    "usphone": "ˌæntikoʊˌæɡjuˈleɪʃn",
+    "ukphone": "ˌæntikəʊˌæɡjuˈleɪʃn"
   },
   {
     "name": "anticodon",
@@ -4534,8 +4534,8 @@
     "trans": [
       "n. 抗代谢物"
     ],
-    "usphone": "ˈæntɪ",
-    "ukphone": "ˌæntɪmɪˈtæbəlaɪt"
+    "usphone": "ˌæntiməˈtæbəlaɪt",
+    "ukphone": "ˌæntiməˈtæbəlaɪt"
   },
   {
     "name": "antimicrobial",
@@ -4559,8 +4559,8 @@
     "trans": [
       "adj. & n. 抗肿瘤的（药）；抗肿瘤药；抗恶性增生"
     ],
-    "usphone": "ˈæntɪ",
-    "ukphone": "ˌæntɪˌniːəʊˈplæstɪk"
+    "usphone": "ˌæntiˌniːoʊˈplæstɪk",
+    "ukphone": "ˌæntiˌniːəʊˈplæstɪk"
   },
   {
     "name": "antineutrino",
@@ -4951,7 +4951,7 @@
   {
     "name": "apoptotic",
     "trans": [
-      "凋亡"
+      "adj. 凋亡的"
     ],
     "usphone": "æpɔpˈtɔtɪk",
     "ukphone": "æpɒpˈtɒtɪk"
@@ -6205,7 +6205,7 @@
   {
     "name": "asystole",
     "trans": [
-      "无收缩，心脏停搏"
+      "n. 心搏停止"
     ],
     "usphone": "əˈsɪstəlɪ",
     "ukphone": "əˈsɪstəlɪ"
@@ -6931,8 +6931,8 @@
     "trans": [
       "n. 自动射线照相术，射线自显迹法"
     ],
-    "usphone": "ˌɔtəˌredɪˈɑɡrəfi",
-    "ukphone": "ˈɔːtəʊ"
+    "usphone": "ˌɔːtoʊˌreɪdiˈɑːɡrəfi",
+    "ukphone": "ˌɔːtəʊˌreɪdiˈɒɡrəfi"
   },
   {
     "name": "autosomal",
@@ -7103,8 +7103,7 @@
   {
     "name": "awareness",
     "trans": [
-      "n. 意识，认识；明白，知道",
-      "n. 人群对品牌或产品的认知"
+      "n. 意识，认识；明白，知道"
     ],
     "usphone": "əˈwernəs",
     "ukphone": "əˈweənəs"
@@ -8187,7 +8186,7 @@
     "trans": [
       "生物工程师"
     ],
-    "usphone": "ˈbaiəu",
+    "usphone": "ˌbaɪoʊˌendʒɪˈnɪr",
     "ukphone": "ˌbaɪəʊˌendʒɪˈnɪə(r)"
   },
   {
@@ -8308,8 +8307,8 @@
       "n. 生物药品",
       "adj. 生物制药的"
     ],
-    "usphone": "ˈbaiəu",
-    "ukphone": "ˈbaɪəʊ"
+    "usphone": "ˌbaɪoʊˌfɑːrməˈsuːtɪkl",
+    "ukphone": "ˌbaɪəʊˌfɑːməˈsjuːtɪkl"
   },
   {
     "name": "biopsy",
@@ -9832,7 +9831,7 @@
   {
     "name": "cancer",
     "trans": [
-      "[天] 巨蟹座"
+      "n. 癌症，恶性肿瘤；（Cancer）巨蟹座"
     ],
     "usphone": "ˈkænsər",
     "ukphone": "ˈkænsə(r)"
@@ -10138,8 +10137,8 @@
     "trans": [
       "n. 癌扩散；癌病"
     ],
-    "usphone": "ˈkɑːsi",
-    "ukphone": "ˌkɑːsɪnəʊməˈtəʊsɪs"
+    "usphone": "ˌkɑːrsɪˌnoʊməˈtoʊsɪs",
+    "ukphone": "ˌkɑːsɪˌnəʊməˈtəʊsɪs"
   },
   {
     "name": "cardia",
@@ -11240,7 +11239,7 @@
   {
     "name": "Chernobyl",
     "trans": [
-      "[经] 车诺比"
+      "n. 切尔诺贝利（乌克兰地名，1986 年发生核事故）"
     ],
     "usphone": "tʃiəˈnɔːbil",
     "ukphone": "tʃɜːˈnəʊb(ə)l"
@@ -11274,7 +11273,7 @@
   {
     "name": "chicken-pox",
     "trans": [
-      "【医】鸡痘"
+      "n. 水痘"
     ],
     "usphone": "ˈtʃɪkɪnpɑːks",
     "ukphone": "ˈtʃɪkɪnpɒks"
@@ -14924,8 +14923,7 @@
     "trans": [
       "n. 逆行，逆向；倒；相反的事物",
       "adj. 相反的，逆向的；颠倒的",
-      "vi. 交谈，谈话；认识",
-      "n. 匡威（服装品牌）"
+      "vi. 交谈，谈话；认识"
     ],
     "usphone": "kənˈvɜːrs",
     "ukphone": "kənˈvɜːs"
@@ -15347,7 +15345,7 @@
   {
     "name": "cosmesis",
     "trans": [
-      "美容术"
+      "n. 美容；美观效果"
     ],
     "usphone": "ˈkɑːzəmɪsɪs",
     "ukphone": "kɒzˈmiːsɪs"
@@ -15984,7 +15982,7 @@
   {
     "name": "culdocentesis",
     "trans": [
-      "后穹窿穿 刺术"
+      "n. 后穹窿穿刺术"
     ],
     "usphone": "kʌldəsenˈtiːsɪs",
     "ukphone": "kʌldəsenˈtiːsɪs"
@@ -17483,7 +17481,7 @@
   {
     "name": "dendrimers",
     "trans": [
-      "树突状聚合物一种精确纳米结构的多聚体，可装载DNA注入组织，以细胞内吞作用进入细胞，DNA释放后进入细胞核，行基因整合"
+      "n. 树状大分子（dendrimer 的复数）"
     ],
     "usphone": "ˈdendrɪmərz",
     "ukphone": "ˈdendrɪməz"
@@ -17722,8 +17720,8 @@
     "trans": [
       "n. 去极；去偏极"
     ],
-    "usphone": "ˈdi",
-    "ukphone": "ˈdɪ"
+    "usphone": "diːˌpoʊlərəˈzeɪʃn",
+    "ukphone": "diːˌpəʊləraɪˈzeɪʃn"
   },
   {
     "name": "deposit",
@@ -18613,7 +18611,7 @@
   {
     "name": "diaschisis",
     "trans": [
-      "双价染色体分离"
+      "n. 神经机能联系失能"
     ],
     "usphone": "daɪˈæskɪsɪs",
     "ukphone": "daɪˈæskɪsɪs"
@@ -18841,7 +18839,7 @@
   {
     "name": "digitalisation",
     "trans": [
-      "数字化"
+      "n. 洋地黄化；数字化"
     ],
     "usphone": "ˌdɪdʒɪtələˈzeɪʃn",
     "ukphone": "ˌdɪdʒɪtəlaɪˈzeɪʃən"
@@ -19261,7 +19259,7 @@
   {
     "name": "discitis",
     "trans": [
-      "关节盘炎"
+      "n. 椎间盘炎"
     ],
     "usphone": "dɪˈsaɪtɪs",
     "ukphone": "dɪˈsaɪtɪs"
@@ -21411,7 +21409,7 @@
   {
     "name": "electrode",
     "trans": [
-      "顽皮雷弹"
+      "n. 电极"
     ],
     "usphone": "ɪˈlektroʊd",
     "ukphone": "ɪˈlektrəʊd"
@@ -21493,8 +21491,8 @@
     "trans": [
       "n. [化学] 电负性；[化学] 电负度"
     ],
-    "usphone": "iˈlektrəu",
-    "ukphone": "ɪˌlektrəʊˌneɡəˈtɪvɪti"
+    "usphone": "ɪˌlektroʊˌneɡəˈtɪvəti",
+    "ukphone": "ɪˌlektrəʊˌneɡəˈtɪvəti"
   },
   {
     "name": "electronic",
@@ -22006,8 +22004,8 @@
     "trans": [
       "n. 乳化，乳化作用"
     ],
-    "usphone": "ɪˌmʌlsəfəˈkeɪʃn",
-    "ukphone": "ɪˈmʌlsɪ"
+    "usphone": "ɪˌmʌlsɪfɪˈkeɪʃn",
+    "ukphone": "ɪˌmʌlsɪfɪˈkeɪʃn"
   },
   {
     "name": "emulsify",
@@ -22653,13 +22651,13 @@
     "trans": [
       "adj. 致肠病的"
     ],
-    "usphone": "ˈentərəu",
-    "ukphone": "ˈentərəʊ"
+    "usphone": "ˌentəroʊˌpæθəˈdʒenɪk",
+    "ukphone": "ˌentərəʊˌpæθəˈdʒenɪk"
   },
   {
     "name": "enteroscopy",
     "trans": [
-      "肠寄生物"
+      "n. 小肠镜检查"
     ],
     "usphone": "enˈtərəskəpɪ",
     "ukphone": "enˈtərəskəpi"
@@ -22699,7 +22697,7 @@
   {
     "name": "enthesis",
     "trans": [
-      "填补法"
+      "n. （肌腱、韧带的）附着点"
     ],
     "usphone": "ˈenθɪsɪs",
     "ukphone": "ˈenθɪsɪs"
@@ -22836,7 +22834,7 @@
   {
     "name": "ependymoma",
     "trans": [
-      "室鼓膜瘤"
+      "n. 室管膜瘤"
     ],
     "usphone": "ependɪˈmoʊmə",
     "ukphone": "ependɪˈməʊmə"
@@ -22949,7 +22947,7 @@
   {
     "name": "epigenetics",
     "trans": [
-      "实验胚胎学"
+      "n. 表观遗传学"
     ],
     "usphone": "ˌepɪdʒˈnetɪks",
     "ukphone": "ˈepɪdʒəˈnetɪks"
@@ -23614,8 +23612,8 @@
     "trans": [
       "n. 发病机理"
     ],
-    "usphone": "ˈɪtɪoʊ",
-    "ukphone": "ˈiːtɪəʊ"
+    "usphone": "ˌiːtioʊˌpæθəˈdʒenəsɪs",
+    "ukphone": "ˌiːtiəʊˌpæθəˈdʒenəsɪs"
   },
   {
     "name": "eubacteria",
@@ -26000,7 +25998,7 @@
   {
     "name": "flavivirus",
     "trans": [
-      "黄〔热病〕病毒：披膜病毒的一个亚类"
+      "n. 黄病毒"
     ],
     "usphone": "fləvɪˈvaɪrəs",
     "ukphone": "ˈfleɪvɪˌvaɪrəs"
@@ -26728,7 +26726,7 @@
   {
     "name": "freshener",
     "trans": [
-      "洁净爽肤水"
+      "n. 清新剂"
     ],
     "usphone": "ˈfreʃnər",
     "ukphone": "ˈfreʃnə(r)"
@@ -29084,7 +29082,7 @@
   {
     "name": "hemangioblastoma",
     "trans": [
-      "成血管细胞瘤"
+      "n. 血管母细胞瘤"
     ],
     "usphone": "hiːmændʒɪoʊblæsˈtoʊmə",
     "ukphone": "hiːmændʒiəʊblæsˈtəʊmə"
@@ -29181,7 +29179,7 @@
   {
     "name": "hematopoietin",
     "trans": [
-      "促红细胞生成素"
+      "n. 造血细胞生长因子"
     ],
     "usphone": "hiːmətoʊpɔɪˈetɪn",
     "ukphone": "ˌhiːmətəʊpɔɪˈetɪn"
@@ -29768,7 +29766,7 @@
   {
     "name": "hiatal",
     "trans": [
-      "非等粒的"
+      "adj. 裂孔的（如 hiatal hernia 食管裂孔疝）"
     ],
     "usphone": "haɪˈeɪtəl",
     "ukphone": "haɪˈeɪtəl"
@@ -29946,8 +29944,8 @@
     "trans": [
       "adj. 组织病理学说的"
     ],
-    "usphone": "ˌhɪstopæθəˈlɑdʒɪkəl",
-    "ukphone": "ˈhɪstə"
+    "usphone": "ˌhɪstoʊˌpæθəˈlɑːdʒɪkl",
+    "ukphone": "ˌhɪstəʊˌpæθəˈlɒdʒɪkl"
   },
   {
     "name": "histopathology",
@@ -30145,7 +30143,7 @@
   {
     "name": "homoplasmy",
     "trans": [
-      "同型异源性"
+      "n. 同质性（细胞内线粒体基因组完全相同）"
     ],
     "usphone": "ˈhoʊməplæzmɪ",
     "ukphone": "ˈhəʊməʊˌplæzmi"
@@ -31167,13 +31165,13 @@
     "trans": [
       "n. 使敏感度减弱，消除过敏"
     ],
-    "usphone": "ˈhaɪpo",
-    "ukphone": "ˈhaɪpəʊ"
+    "usphone": "ˌhaɪpoʊˌsensətəˈzeɪʃn",
+    "ukphone": "ˌhaɪpəʊˌsensətaɪˈzeɪʃn"
   },
   {
     "name": "hypospermia",
     "trans": [
-      "精子减少症"
+      "n. 精液过少"
     ],
     "usphone": "haɪpoʊˈspɜːrmiə",
     "ukphone": "haɪˈpɒspərmɪə"
@@ -31846,7 +31844,7 @@
     "trans": [
       "n. 免疫细胞化学"
     ],
-    "usphone": "ˈɪmjʊnoʊ",
+    "usphone": "ˌɪmjənoʊˌsaɪtoʊˈkemɪstri",
     "ukphone": "ˌɪmjʊnəʊˌsaɪtəʊˈkemɪstri"
   },
   {
@@ -31870,16 +31868,16 @@
     "trans": [
       "n. [免疫] 免疫荧光；萤光免疫检验法"
     ],
-    "usphone": "ˌɪmjənoˌflʊəˈresəns",
-    "ukphone": "ɪˈmjuːnəʊ"
+    "usphone": "ˌɪmjənoʊflʊˈresns",
+    "ukphone": "ˌɪmjʊnəʊflʊəˈresns"
   },
   {
     "name": "immunofluorescent",
     "trans": [
       "adj. 萤光免疫检验法的"
     ],
-    "usphone": "ˌɪmjənoˌflʊəˈresənt",
-    "ukphone": "ɪˈmjuːnəʊ"
+    "usphone": "ˌɪmjənoʊflʊˈresnt",
+    "ukphone": "ˌɪmjʊnəʊflʊəˈresnt"
   },
   {
     "name": "immunogen",
@@ -32426,8 +32424,7 @@
   {
     "name": "inception",
     "trans": [
-      "n. 起初；获得学位",
-      "n. （电影名）"
+      "n. 起初；获得学位"
     ],
     "usphone": "ɪnˈsepʃn",
     "ukphone": "ɪnˈsepʃn"
@@ -34160,7 +34157,7 @@
   {
     "name": "integrin",
     "trans": [
-      "整联蛋白"
+      "n. 整合素"
     ],
     "usphone": "ɪnˈteɡrɪn",
     "ukphone": "ɪnˈteɡrɪn"
@@ -34457,8 +34454,8 @@
     "trans": [
       "adj. 个人与个人之间的"
     ],
-    "usphone": "ˈintər",
-    "ukphone": "ˈɪntər"
+    "usphone": "ˌɪntərˌɪndɪˈvɪdʒuəl",
+    "ukphone": "ˌɪntərˌɪndɪˈvɪdʒuəl"
   },
   {
     "name": "interior",
@@ -34842,7 +34839,7 @@
   {
     "name": "intraarticular",
     "trans": [
-      "关节内的，节间的"
+      "adj. 关节内的"
     ],
     "usphone": "ɪntrəˈarˌtɪkjʊlər",
     "ukphone": "ɪntrəˈtɪkjʊlə(r)"
@@ -36578,7 +36575,8 @@
   {
     "name": "labour",
     "trans": [
-      "n. （英国）工党"
+      "n. 劳动；劳动力，劳工；分娩；（Labour）英国工党",
+      "v. 劳动；努力干"
     ],
     "usphone": "ˈleɪbər",
     "ukphone": "ˈleɪbə(r)"
@@ -36943,7 +36941,7 @@
   {
     "name": "lecithine",
     "trans": [
-      "[建] 卵磷脂"
+      "n. 卵磷脂"
     ],
     "usphone": "lɪsaɪˈðaɪn",
     "ukphone": "lɪsaɪˈðaɪn"
@@ -37207,8 +37205,8 @@
     "trans": [
       "脑白质病"
     ],
-    "usphone": "luˈkoʊen",
-    "ukphone": "luːˈkəʊnkefələpəθi"
+    "usphone": "ˌluːkoʊenˌsefəˈlɑːpəθi",
+    "ukphone": "ˌluːkəʊenˌsefəˈlɒpəθi"
   },
   {
     "name": "leukopenia",
@@ -38147,7 +38145,7 @@
   {
     "name": "luteum",
     "trans": [
-      "（拉）黄色，黄体酮，己酸孕酮"
+      "n. 黄体（用于 corpus luteum）"
     ],
     "usphone": "luːˈtiːəm",
     "ukphone": "ˈluːtɪəm"
@@ -38179,7 +38177,7 @@
   {
     "name": "lymphadenectomy",
     "trans": [
-      "淋巴切除术"
+      "n. 淋巴结切除术"
     ],
     "usphone": "lɪmfədˈnektəmi",
     "ukphone": "lɪmfədˈnektəmi"
@@ -39255,7 +39253,7 @@
   {
     "name": "median",
     "trans": [
-      "n. n. 中值，中位数；三角形中线；梯形中位线",
+      "n. 中值，中位数；三角形中线；梯形中位线",
       "adj. 中值的；中央的"
     ],
     "usphone": "ˈmiːdiən",
@@ -39407,7 +39405,7 @@
   {
     "name": "megaloblastic",
     "trans": [
-      "有巨胚红血球的"
+      "adj. 巨幼红细胞的"
     ],
     "usphone": "meɡəloʊˈblæstɪk",
     "ukphone": "ˌmeɡələʊˈblæstɪk"
@@ -39692,7 +39690,7 @@
   {
     "name": "mercury",
     "trans": [
-      "n. 水星"
+      "n. 水银，汞；（Mercury）水星"
     ],
     "usphone": "ˈmɜːrkjəri",
     "ukphone": "ˈmɜːkjəri"
@@ -39784,8 +39782,8 @@
     "trans": [
       "n. [肿瘤] 间皮瘤"
     ],
-    "usphone": "ˈmezo",
-    "ukphone": "mesəʊθiːlɪˈəʊmə"
+    "usphone": "ˌmezoʊˌθiːliˈoʊmə",
+    "ukphone": "ˌmiːzəʊˌθiːliˈəʊmə"
   },
   {
     "name": "mesothelium",
@@ -39867,8 +39865,8 @@
     "trans": [
       "n. 后囊蚴"
     ],
-    "usphone": "ˈkeərɪr",
-    "ukphone": "ˌmetəsɜːˈkærɪə"
+    "usphone": "ˌmetəsərˈkeriə",
+    "ukphone": "ˌmetəsəˈkeəriə"
   },
   {
     "name": "metal",
@@ -39917,7 +39915,7 @@
   {
     "name": "metaplastic",
     "trans": [
-      "后成质的， [组织]转化的，化生的"
+      "adj. 化生的"
     ],
     "usphone": "meˈtəplæstɪk",
     "ukphone": "ˌmetəˈplæstɪk"
@@ -40013,8 +40011,7 @@
   {
     "name": "methodologically",
     "trans": [
-      "方法学",
-      "在方法论上"
+      "adv. 在方法论上"
     ],
     "usphone": "ˌmeθədəˈlɑːdʒɪkli",
     "ukphone": "ˌmeθədəˈlɒdʒɪkli"
@@ -40233,7 +40230,7 @@
   {
     "name": "microbiota",
     "trans": [
-      "微生物丛，微生物区"
+      "n. 微生物群"
     ],
     "usphone": "ˌmaikrəubaiˈəutə",
     "ukphone": "ˌmaɪkrəʊbaɪˈəʊtə"
@@ -40251,8 +40248,8 @@
     "trans": [
       "n. 微循环（指毛细血管或小血管中的血液循环），微循环系统"
     ],
-    "usphone": "ˈmaikrəu",
-    "ukphone": "maɪkrəʊsɜːkjʊˈleɪʃən"
+    "usphone": "ˌmaɪkroʊˌsɜːrkjəˈleɪʃn",
+    "ukphone": "ˌmaɪkrəʊˌsɜːkjəˈleɪʃn"
   },
   {
     "name": "microclimate",
@@ -40265,7 +40262,7 @@
   {
     "name": "microculture",
     "trans": [
-      "显微培养，小文化区，微型培养皿"
+      "n. 微量培养"
     ],
     "usphone": "ˈmaɪkrəkəltʃər",
     "ukphone": "ˈmaɪkrəʊˌkʌltʃə(r)"
@@ -40283,8 +40280,8 @@
     "trans": [
       "[化] 微囊包封"
     ],
-    "usphone": "ˈmaikrəuin",
-    "ukphone": "ˈmaɪkrəʊɪn"
+    "usphone": "ˌmaɪkroʊɪnˌkæpsəˈleɪʃn",
+    "ukphone": "ˌmaɪkrəʊɪnˌkæpsjuˈleɪʃn"
   },
   {
     "name": "microenvironment",
@@ -40452,7 +40449,7 @@
     "trans": [
       "n. [细胞] 微管"
     ],
-    "usphone": "ˈmaɪ",
+    "usphone": "ˌmaɪkroʊˈtuːbjuːl",
     "ukphone": "ˌmaɪkrəʊˈtjuːbjuːl"
   },
   {
@@ -41421,7 +41418,7 @@
   {
     "name": "mosaicism",
     "trans": [
-      "镶嵌性"
+      "n. 嵌合现象，镶嵌性"
     ],
     "usphone": "moʊˈzeɪɪˌsɪzəm",
     "ukphone": "məʊˈzeɪɪˌsɪzəm"
@@ -41594,7 +41591,7 @@
   {
     "name": "mucositis",
     "trans": [
-      "粘膜炎；卡他"
+      "n. 黏膜炎"
     ],
     "usphone": "mˈjukɒsaɪtɪs",
     "ukphone": "ˈmuːkɒsaɪtis"
@@ -42508,8 +42505,8 @@
     "trans": [
       "n. 新血管形成，新血管化"
     ],
-    "usphone": "ˈnio",
-    "ukphone": "ˈniːəʊ"
+    "usphone": "ˌniːoʊˌvæskjələrəˈzeɪʃn",
+    "ukphone": "ˌniːəʊˌvæskjələraɪˈzeɪʃn"
   },
   {
     "name": "nephrectomy",
@@ -42734,7 +42731,7 @@
   {
     "name": "neurohumoral",
     "trans": [
-      "神经介质的"
+      "adj. 神经体液的"
     ],
     "usphone": "ˈnʊroʊhjumərəl",
     "ukphone": "ˌnjʊərəʊˈhjuːmərəl"
@@ -42816,8 +42813,8 @@
     "trans": [
       "n. 神经药理学"
     ],
-    "usphone": "ˌnʊroˌfɑrməˈkɑlədʒi",
-    "ukphone": "ˈnjʊərəʊ"
+    "usphone": "ˌnʊroʊˌfɑːrməˈkɑːlədʒi",
+    "ukphone": "ˌnjʊərəʊˌfɑːməˈkɒlədʒi"
   },
   {
     "name": "neuropsychology",
@@ -42929,7 +42926,7 @@
   {
     "name": "neutrophilia",
     "trans": [
-      "嗜中性，中性白细胞增多，中性白细胞增多症"
+      "n. 中性粒细胞增多"
     ],
     "usphone": "njuːtrəˈfɪlɪr",
     "ukphone": "njuːtrəˈfɪlɪə"
@@ -43214,7 +43211,7 @@
   {
     "name": "nonoperative",
     "trans": [
-      "adj. 不工作的，无效的"
+      "adj. 非手术的"
     ],
     "usphone": "ˈnɑːnˈɑːpərətɪv",
     "ukphone": "ˌnɒnˈɒpərətɪv"
@@ -44083,7 +44080,7 @@
   {
     "name": "oligomenorrhea",
     "trans": [
-      "月经稀发；经量异常"
+      "n. 月经稀发"
     ],
     "usphone": "ɒlɪɡɒmɪnɔːˈrɪə",
     "ukphone": "ɒlɪɡɒmɪnɔːˈrɪə"
@@ -44757,8 +44754,8 @@
     "trans": [
       "adj. 口咽的"
     ],
-    "usphone": "ˌɔrofəˈrɪndʒɪəl",
-    "ukphone": "ˈɔːrəʊ"
+    "usphone": "ˌɔːroʊfəˈrɪndʒiəl",
+    "ukphone": "ˌɔːrəʊfəˈrɪndʒiəl"
   },
   {
     "name": "oropharynx",
@@ -44795,7 +44792,7 @@
   {
     "name": "orthotopic",
     "trans": [
-      "常位的，正位的"
+      "adj. 原位的"
     ],
     "usphone": "ɔːrðəˈtɑːpɪk",
     "ukphone": "ˌɔːθəˈtɒpɪk"
@@ -45648,7 +45645,7 @@
   {
     "name": "palindromic",
     "trans": [
-      "复发的，再发的"
+      "adj. 复发的；回文的"
     ],
     "usphone": "ˌpælinˈdrɔmik",
     "ukphone": "ˌpælɪnˈdrɒmɪk"
@@ -46115,7 +46112,7 @@
   {
     "name": "parasomnia",
     "trans": [
-      "深眠状态"
+      "n. 异态睡眠"
     ],
     "usphone": "ˌpærəˈsɑmniə",
     "ukphone": "ˌpærəˈsɔmniːə"
@@ -47392,10 +47389,7 @@
   {
     "name": "PET",
     "trans": [
-      "n. 宠物；生气；受宠爱的人",
-      "adj. 宠爱的",
-      "vt. 宠爱",
-      "vi. 生气；爱抚"
+      "abbr. 正电子发射断层显像（positron emission tomography）"
     ],
     "usphone": "pet",
     "ukphone": "pet"
@@ -47658,8 +47652,8 @@
     "trans": [
       "n. [泌尿] 苯丙酮尿；[泌尿] 苯丙酮酸尿"
     ],
-    "usphone": "ˈfinɪl",
-    "ukphone": "ˌfiːnaɪlˌkiːtə(ʊ)ˈnjʊərɪə"
+    "usphone": "ˌfenlˌkiːtoʊˈnʊriə",
+    "ukphone": "ˌfiːnaɪlˌkiːtəʊˈnjʊəriə"
   },
   {
     "name": "phenytoin",
@@ -48173,7 +48167,7 @@
   {
     "name": "pituicyte",
     "trans": [
-      "细胞垂体后叶"
+      "n. 垂体（后叶）细胞"
     ],
     "usphone": "pɪˈtʊɪˌsaɪt",
     "ukphone": "pɪˈtjuːɪsaɪt"
@@ -48656,8 +48650,8 @@
     "trans": [
       "n. [高分子] 聚丙烯酰胺"
     ],
-    "usphone": "ˈpɔli",
-    "ukphone": "ˌpɒlɪəˈkrɪləˌmaɪd"
+    "usphone": "ˌpɑːliəˈkrɪləmaɪd",
+    "ukphone": "ˌpɒliəˈkrɪləmaɪd"
   },
   {
     "name": "polyclonal",
@@ -50587,7 +50581,7 @@
   {
     "name": "promyelocyte",
     "trans": [
-      "前髓细胞, 早幼粒细胞"
+      "n. 早幼粒细胞"
     ],
     "usphone": "proʊˈmaɪəloʊsaɪt",
     "ukphone": "prəʊˈmaɪələʊsaɪt"
@@ -51751,7 +51745,7 @@
   {
     "name": "pyonephrosis",
     "trans": [
-      "脓性肾病"
+      "n. 肾积脓"
     ],
     "usphone": "paɪənɪˈfroʊsɪs",
     "ukphone": "paɪənɪˈfrəʊsɪs"
@@ -52218,8 +52212,8 @@
     "trans": [
       "n. 放射性免疫测定"
     ],
-    "usphone": "ˈredi",
-    "ukphone": "ˌreɪdɪəʊɪˌmjʊnəʊæˈseɪ"
+    "usphone": "ˌreɪdioʊˌɪmjənoʊˈæseɪ",
+    "ukphone": "ˌreɪdiəʊˌɪmjʊnəʊˈæseɪ"
   },
   {
     "name": "radioiodine",
@@ -52936,8 +52930,7 @@
   {
     "name": "referral",
     "trans": [
-      "n. n. 参照；提及；被推举的人；转诊病人",
-      "n. 引荐来源(指给某个网站带来了流量的其他网站）"
+      "n. 参照；提及；被推举的人；转诊病人"
     ],
     "usphone": "rɪˈfɜːrəl",
     "ukphone": "rɪˈfɜːrəl"
@@ -53652,8 +53645,8 @@
     "trans": [
       "n. 复极化，恢复极化"
     ],
-    "usphone": "ˈri",
-    "ukphone": "ˈriː"
+    "usphone": "riːˌpoʊlərəˈzeɪʃn",
+    "ukphone": "riːˌpəʊləraɪˈzeɪʃn"
   },
   {
     "name": "represent",
@@ -54671,16 +54664,16 @@
     "trans": [
       "核糖核酸"
     ],
-    "usphone": "ˌraibəunjuːˈkliːik",
-    "ukphone": "ˌraibəunjuːˈkliːik"
+    "usphone": "ˌraɪboʊnuːˌkliːɪk ˈæsɪd",
+    "ukphone": "ˌraɪbəʊnjuːˌkliːɪk ˈæsɪd"
   },
   {
     "name": "ribonucleoprotein",
     "trans": [
       "[生化]核蛋白( 略作RNP)"
     ],
-    "usphone": "ˈraɪbo",
-    "ukphone": "ˈraɪbəʊ"
+    "usphone": "ˌraɪboʊˌnuːklioʊˈproʊtiːn",
+    "ukphone": "ˌraɪbəʊˌnjuːkliəʊˈprəʊtiːn"
   },
   {
     "name": "ribosomal",
@@ -56261,7 +56254,7 @@
   {
     "name": "sella",
     "trans": [
-      "鞍"
+      "n. 蝶鞍"
     ],
     "usphone": "ˈselə",
     "ukphone": "ˈselə"
@@ -56523,7 +56516,7 @@
   {
     "name": "separate",
     "trans": [
-      "n. .分开；抽印本",
+      "n. 分开；抽印本",
       "adj. 单独的；分开的；不同的；各自的",
       "vt. 使分离；使分开；使分居",
       "vi. 分开；隔开；分居"
@@ -56699,8 +56692,8 @@
     "trans": [
       "adj. 含血清素的，血清素激活的"
     ],
-    "usphone": "ˈserə",
-    "ukphone": "ˈsɪərə"
+    "usphone": "ˌserəˌtoʊnɪˈnɜːrdʒɪk",
+    "ukphone": "ˌserəˌtəʊnɪˈnɜːdʒɪk"
   },
   {
     "name": "serotype",
@@ -56887,7 +56880,7 @@
     "trans": [
       "n. 壳，贝壳；炮弹；外形",
       "vt. 剥皮；炮轰",
-      "vi. 剥落；设定命令行解释器的位置"
+      "vi. 剥落"
     ],
     "usphone": "ʃel",
     "ukphone": "ʃel"
@@ -57170,7 +57163,8 @@
   {
     "name": "signet-ring",
     "trans": [
-      "图章戒指"
+      "n. 印戒",
+      "adj. 印戒状的（如 signet-ring cell 印戒细胞）"
     ],
     "usphone": "ˈsɪɡnət rɪŋ",
     "ukphone": "ˈsɪɡnət rɪŋ"
@@ -58335,7 +58329,7 @@
     "trans": [
       "n. 球形红细胞（贫血）症"
     ],
-    "usphone": "ˈsfɪərə",
+    "usphone": "ˌsfɪroʊsaɪˈtoʊsɪs",
     "ukphone": "ˌsfɪərəʊsaɪˈtəʊsɪs"
   },
   {
@@ -59123,7 +59117,7 @@
   {
     "name": "sterilization",
     "trans": [
-      "[食品] 杀菌；使不孕；无用状态"
+      "n. 灭菌，消毒；绝育"
     ],
     "usphone": "ˌsterələˈzeɪʃn",
     "ukphone": "ˌsterəlaɪˈzeɪʃn"
@@ -60474,8 +60468,8 @@
     "trans": [
       "n. 排卵过度，超数排卵，排卵过速"
     ],
-    "usphone": "ˈsjʊpər",
-    "ukphone": "ˈsjuːpər"
+    "usphone": "ˌsuːpərˌɑːvjəˈleɪʃn",
+    "ukphone": "ˌsuːpərˌɒvjuˈleɪʃn"
   },
   {
     "name": "superoxide dismutase",
@@ -61182,7 +61176,7 @@
   {
     "name": "synonymously",
     "trans": [
-      "同义"
+      "adv. 同义地"
     ],
     "usphone": "sɪˈnɑːnɪməsli",
     "ukphone": "sɪˈnɒnɪməsli"
@@ -62292,8 +62286,8 @@
     "trans": [
       "n. 温度调节"
     ],
-    "usphone": "ˌθɜːrmoˌreɡjəˈleʃən",
-    "ukphone": "ˈθɜːməʊ"
+    "usphone": "ˌθɜːrmoʊˌreɡjəˈleɪʃn",
+    "ukphone": "ˌθɜːməʊˌreɡjəˈleɪʃn"
   },
   {
     "name": "thermostat",
@@ -63493,7 +63487,7 @@
   {
     "name": "transcriptome",
     "trans": [
-      "转录物组"
+      "n. 转录组"
     ],
     "usphone": "trænˈskrɪptɒm",
     "ukphone": "trænˈskrɪptəʊm"
@@ -64340,8 +64334,7 @@
   {
     "name": "Tween",
     "trans": [
-      "adv. 中间地",
-      "prep. 在两者之间"
+      "n. 吐温（一种表面活性剂）"
     ],
     "usphone": "twiːn",
     "ukphone": "twiːn"
@@ -65914,7 +65907,7 @@
   {
     "name": "vascularize",
     "trans": [
-      "血管化"
+      "v. （使）血管化"
     ],
     "usphone": "ˈvæskjələˌraɪz",
     "ukphone": "ˈvæskjʊləˌraɪz"
@@ -66697,7 +66690,7 @@
   {
     "name": "vision",
     "trans": [
-      "n. 视力；美景；眼力；幻象；想象力；幻视（漫威漫画旗下超级英雄）",
+      "n. 视力；美景；眼力；幻象；想象力",
       "vt. 想象；显现；梦见"
     ],
     "usphone": "ˈvɪʒn",
@@ -66787,8 +66780,7 @@
   {
     "name": "vivo",
     "trans": [
-      "adj. 生动的；活泼的；充满活力的（等于vivace）",
-      "adv. 活泼地；生动地（等于vivace）"
+      "（用于 in vivo）活体内"
     ],
     "usphone": "ˈviːvoʊ",
     "ukphone": "ˈviːvəʊ"
@@ -67079,8 +67071,8 @@
     "trans": [
       "adj. 可溶于水的"
     ],
-    "usphone": "ˈwɔːtər ˈsɑːljəbl",
-    "ukphone": "ˈwɔːtə"
+    "usphone": "ˈwɔːtər sɑːljəbl",
+    "ukphone": "ˈwɔːtə sɒljəbl"
   },
   {
     "name": "wavelet",
@@ -67205,10 +67197,10 @@
   {
     "name": "WHO",
     "trans": [
-      "pron. 谁；什么人"
+      "abbr. 世界卫生组织（World Health Organization）"
     ],
-    "usphone": "huː",
-    "ukphone": "huː"
+    "usphone": "ˌdʌbljuː eɪtʃ ˈoʊ",
+    "ukphone": "ˌdʌbljuː eɪtʃ ˈəʊ"
   },
   {
     "name": "wholesome",
@@ -67630,7 +67622,7 @@
   {
     "name": "zein",
     "trans": [
-      "[人名] 蔡恩"
+      "n. 玉米醇溶蛋白"
     ],
     "usphone": "ˈziɪn",
     "ukphone": "ˈziːɪn"
@@ -67647,8 +67639,8 @@
   {
     "name": "zone",
     "trans": [
-      "n. 地带；区域；（时）区",
-      "v. 把…划为（某种区域）"
+      "n. 地区，区域；（划分的）区；地带",
+      "v. 把…划为特定区域"
     ],
     "usphone": "zoʊn",
     "ukphone": "zəʊn"

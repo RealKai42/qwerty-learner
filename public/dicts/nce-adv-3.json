@@ -248,8 +248,8 @@
   {
     "name": "zone",
     "trans": [
-      "n. 地带；区域；（时）区",
-      "v. 把…划为（某种区域）"
+      "n. 地区，区域；（划分的）区；地带",
+      "v. 把…划为特定区域"
     ],
     "usphone": "zoʊn",
     "ukphone": "zəʊn"
@@ -551,7 +551,8 @@
   {
     "name": "labour",
     "trans": [
-      "n. （英国）工党"
+      "n. 劳动；劳动力，劳工；分娩；（Labour）英国工党",
+      "v. 劳动；努力干"
     ],
     "usphone": "ˈleɪbər",
     "ukphone": "ˈleɪbə(r)"
@@ -2914,7 +2915,7 @@
     "ukphone": ""
   },
   {
-    "name": "put ... in to perspective",
+    "name": "put ... into perspective",
     "trans": [
       "正确看待…；全面看待…"
     ],
@@ -3106,7 +3107,7 @@
   {
     "name": "deal-breaker",
     "trans": [
-      "血色交易（电影名）"
+      "n. 导致交易告吹的因素；不可接受的条件"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3358,7 +3359,7 @@
   {
     "name": "woot",
     "trans": [
-      "与“耶！”或“噢吼！”等感叹词类似"
+      "int. 耶（表示高兴）"
     ],
     "usphone": "wuːt",
     "ukphone": "wuːt"
@@ -6096,7 +6097,7 @@
   {
     "name": "shock-absorbent",
     "trans": [
-      "吸震的；鞋业进入吸震"
+      "adj. 减震的，吸震的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6157,8 +6158,7 @@
     "trans": [
       "n. 教练；旅客车厢；长途公车；四轮大马车",
       "vt. 训练；指导",
-      "vi. 作指导；接受辅导；坐马车旅行",
-      "n. 蔻驰（皮革品牌）"
+      "vi. 作指导；接受辅导；坐马车旅行"
     ],
     "usphone": "koʊtʃ",
     "ukphone": "kəʊtʃ"
@@ -6510,7 +6510,7 @@
   {
     "name": "mm",
     "trans": [
-      "n. 缅甸的域名"
+      "abbr. 毫米（millimetre）"
     ],
     "usphone": "m",
     "ukphone": "əm əm"

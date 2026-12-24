@@ -155,8 +155,7 @@
   {
     "name": "ingenuity",
     "trans": [
-      "n. 心灵手巧，独创性；精巧；精巧的装置",
-      "n. 西门子公司将其品牌宣言“Ingenuity for life” 诠释为“博大精深 同心致远”"
+      "n. 心灵手巧，独创性；精巧；精巧的装置"
     ],
     "usphone": "ˌɪndʒəˈnuːəti",
     "ukphone": "ˌɪndʒəˈnjuːəti"
@@ -734,10 +733,10 @@
   {
     "name": "R&D",
     "trans": [
-      "suf. 表示\"第三\""
+      "abbr. 研究与开发（research and development）"
     ],
-    "usphone": "ɑːr",
-    "ukphone": "ɑː(r)"
+    "usphone": "ˌɑːr ən ˈdiː",
+    "ukphone": "ˌɑːr ən ˈdiː"
   },
   {
     "name": "Research & Development",
@@ -3477,7 +3476,7 @@
   {
     "name": "drafty",
     "trans": [
-      "adj. 通风良好的"
+      "adj. 有穿堂风的，漏风的"
     ],
     "usphone": "ˈdræfti",
     "ukphone": "ˈdrɑːfti"
@@ -4692,7 +4691,7 @@
   {
     "name": "LOL",
     "trans": [
-      "n. 英雄联盟（League of Legends）"
+      "abbr. 大笑（laughing out loud 的缩写，网络用语）"
     ],
     "usphone": "ˌel oʊ ˈel",
     "ukphone": "ˌel əʊ ˈel"
@@ -4708,7 +4707,7 @@
   {
     "name": "emoji",
     "trans": [
-      "表情符号，来自日语词汇“絵文字”（假名为“えもじ”，读音即emoji）"
+      "n. 表情符号"
     ],
     "usphone": "ɪˈmoʊdʒi",
     "ukphone": "ɪˈməʊdʒi"
@@ -5388,7 +5387,7 @@
   {
     "name": "ever-evolving",
     "trans": [
-      "时刻演进；不断演进；永远处於发展变化之中的"
+      "adj. 不断演变的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5533,7 +5532,7 @@
   {
     "name": "in-person",
     "trans": [
-      "亲自；外貌上"
+      "adj. 亲自的，面对面的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6326,7 +6325,7 @@
   {
     "name": "skill-intensive",
     "trans": [
-      "技术密集型"
+      "adj. 技术密集型的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6354,14 +6353,6 @@
     ],
     "usphone": "ˌbluː ˈkɑːlər",
     "ukphone": "ˌbluː ˈkɒlə(r)"
-  },
-  {
-    "name": "the dust settle",
-    "trans": [
-      "尘埃落定；混乱平息"
-    ],
-    "usphone": "",
-    "ukphone": ""
   },
   {
     "name": "the dust settles",
