@@ -34,7 +34,7 @@
     {
         "name": "a period of time",
         "trans": [
-            "—段时间"
+            "段时间"
         ],
         "usphone": null,
         "ukphone": null
@@ -50,7 +50,7 @@
     {
         "name": "a series of",
         "trans": [
-            "—系列的"
+            "系列的"
         ],
         "usphone": null,
         "ukphone": null
@@ -58,7 +58,7 @@
     {
         "name": "a serious person",
         "trans": [
-            "—个严肃的人"
+            "一个严肃的人"
         ],
         "usphone": null,
         "ukphone": null
@@ -162,7 +162,7 @@
     {
         "name": "admission card",
         "trans": [
-            "借书卡"
+            "入场券"
         ],
         "usphone": null,
         "ukphone": null
@@ -506,7 +506,7 @@
     {
         "name": "assistant professor",
         "trans": [
-            "助教；副教授"
+            "助理教授"
         ],
         "usphone": "əˈsɪstənt prəˈfɛsər",
         "ukphone": "əˈsɪstᵊnt prəˈfɛsə"
@@ -882,7 +882,7 @@
     {
         "name": "book reservation",
         "trans": [
-            "预订书"
+            "预订图书"
         ],
         "usphone": null,
         "ukphone": null
@@ -1098,7 +1098,7 @@
     {
         "name": "call slip",
         "trans": [
-            "借书证"
+            "索书单"
         ],
         "usphone": "kɔl slɪp",
         "ukphone": "kɔːl slɪp"
@@ -2930,7 +2930,7 @@
     {
         "name": "extra charge",
         "trans": [
-            "小费"
+            "额外费用"
         ],
         "usphone": "ˈɛkstrə ʧɑrʤ",
         "ukphone": "ˈɛkstrə ʧɑːʤ"
@@ -2938,7 +2938,7 @@
     {
         "name": "extra workload",
         "trans": [
-            "额外工量"
+            "额外工作量"
         ],
         "usphone": null,
         "ukphone": null
@@ -3138,7 +3138,7 @@
     {
         "name": "field trip",
         "trans": [
-            "实习"
+            "实地考察；校外参观"
         ],
         "usphone": null,
         "ukphone": null
@@ -3786,7 +3786,7 @@
     {
         "name": "give confirmation",
         "trans": [
-            "发出确认信"
+            "确认；给予确认"
         ],
         "usphone": null,
         "ukphone": null
@@ -3874,7 +3874,7 @@
     {
         "name": "good shoes",
         "trans": [
-            "运动鞋"
+            "好鞋子"
         ],
         "usphone": null,
         "ukphone": null
@@ -3970,7 +3970,7 @@
     {
         "name": "green waste",
         "trans": [
-            "可回收垃圾"
+            "园林垃圾；绿色垃圾"
         ],
         "usphone": null,
         "ukphone": null
@@ -4058,7 +4058,7 @@
     {
         "name": "hand pump",
         "trans": [
-            "手提式灭火器"
+            "手压泵；手摇泵"
         ],
         "usphone": null,
         "ukphone": null
@@ -4506,7 +4506,7 @@
     {
         "name": "in circles",
         "trans": [
-            "在剧场中圆形位置"
+            "绕圈子；（徒劳地）兜圈子"
         ],
         "usphone": null,
         "ukphone": null
@@ -4634,7 +4634,7 @@
     {
         "name": "insects haunting",
         "trans": [
-            "闹昆虫"
+            "昆虫出没"
         ],
         "usphone": null,
         "ukphone": null
@@ -4762,7 +4762,7 @@
     {
         "name": "Internet access",
         "trans": [
-            "互联网接口"
+            "互联网接入；上网"
         ],
         "usphone": null,
         "ukphone": null
@@ -6586,7 +6586,7 @@
     {
         "name": "palm tree",
         "trans": [
-            "棕桐树"
+            "棕榈树"
         ],
         "usphone": null,
         "ukphone": null
@@ -6594,7 +6594,7 @@
     {
         "name": "paper jam",
         "trans": [
-            "卷纸现象"
+            "卡纸"
         ],
         "usphone": null,
         "ukphone": null
@@ -6706,7 +6706,7 @@
     {
         "name": "permit required",
         "trans": [
-            "查许可证"
+            "需要许可证"
         ],
         "usphone": null,
         "ukphone": null
@@ -7481,12 +7481,12 @@
         "ukphone": null
     },
     {
-        "name": "reading hits",
+        "name": "reading tips",
         "trans": [
             "阅读技巧"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "",
+        "ukphone": ""
     },
     {
         "name": "reading list",
@@ -7579,7 +7579,7 @@
     {
         "name": "Red Flag",
         "trans": [
-            "—家保险公司的名称"
+            "红旗（保险公司名）"
         ],
         "usphone": "ˌred ˈflæɡ",
         "ukphone": "ˌred ˈflæɡ"
@@ -8987,7 +8987,7 @@
     {
         "name": "still water",
         "trans": [
-            "纯净水"
+            "无气泡水"
         ],
         "usphone": null,
         "ukphone": null
@@ -9091,7 +9091,7 @@
     {
         "name": "stretching movements",
         "trans": [
-            "拉伸移动"
+            "伸展运动"
         ],
         "usphone": null,
         "ukphone": null
@@ -9195,7 +9195,7 @@
     {
         "name": "studio apartment",
         "trans": [
-            "筒子楼"
+            "单间公寓"
         ],
         "usphone": null,
         "ukphone": null
@@ -10451,7 +10451,7 @@
     {
         "name": "weekly return",
         "trans": [
-            "—周往返"
+            "周往返"
         ],
         "usphone": null,
         "ukphone": null
@@ -10923,7 +10923,7 @@
     {
         "name": "annual",
         "trans": [
-            "—年的"
+            "年的"
         ],
         "usphone": "ˈænjuəl",
         "ukphone": "ˈænjuəl"

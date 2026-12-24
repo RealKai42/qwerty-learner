@@ -211,7 +211,7 @@
         "name": "address",
         "trans": [
             "n. 地址；演讲；致辞；说话的技巧；称呼",
-            "vt. 演说；从事；忙于；写姓名地址；向…致辞；与…说话；提出；处理"
+            "vt. 演说；在……上写地址事；忙于；写姓名地址；向…致辞；与…说话；提出；处理"
         ],
         "usphone": "[əˈdres; ˈædres]",
         "ukphone": "[əˈdres]"
@@ -634,7 +634,7 @@
     {
         "name": "artificial",
         "trans": [
-            "adj. 人造的；仿造的；虚伪的；非原产地的；武断的"
+            "adj. 人造的；仿造的；虚伪的；非原产地的"
         ],
         "usphone": "[ˌɑːrtɪˈfɪʃ(ə)l]",
         "ukphone": "[ˌɑːtɪˈfɪʃl]"
@@ -2742,7 +2742,7 @@
     {
         "name": "deadline",
         "trans": [
-            "n.最后期限,截止期限,死线,原稿截止时间vt.通过设定一时间期限来统治"
+            "n.最后期限,截止期限,死线,原稿截止时间"
         ],
         "usphone": "[ˈdedlaɪn]",
         "ukphone": "[ˈdedlaɪn]"
@@ -3582,7 +3582,7 @@
     {
         "name": "economist",
         "trans": [
-            "n. 经济学者；节俭的人"
+            "n. 经济学者"
         ],
         "usphone": "[ɪˈkɑːnəmɪst]",
         "ukphone": "[ɪˈkɒnəmɪst]"
@@ -4983,7 +4983,7 @@
     {
         "name": "gender",
         "trans": [
-            "n. 性；性别；性交"
+            "n. 性；性别"
         ],
         "usphone": "[ˈdʒendər]",
         "ukphone": "[ˈdʒendə(r)]"
@@ -5837,7 +5837,7 @@
         "name": "industrial",
         "trans": [
             "n. 工业股票；工业工人",
-            "adj. 工业的，产业的；从事工业的；供工业用的；来自勤劳的"
+            "adj. 工业的，产业的；从事工业的；供工业用的"
         ],
         "usphone": "[ɪnˈdʌstriəl]",
         "ukphone": "[ɪnˈdʌstriəl]"
@@ -8799,7 +8799,7 @@
         "trans": [
             "n. 抗议者；反对者；持异议者"
         ],
-        "usphone": "[prəˈtestərˌˈproʊtestər]",
+        "usphone": "prə'tɛstɚ",
         "ukphone": "[prəˈtestə(r); ˈprəʊtestə(r)]"
     },
     {
@@ -9571,7 +9571,7 @@
     {
         "name": "risky",
         "trans": [
-            "adj. 危险的；冒险的；（作品等）有伤风化的"
+            "adj. 危险的；冒险的"
         ],
         "usphone": "[ˈrɪski]",
         "ukphone": "[ˈrɪski]"
@@ -10235,7 +10235,7 @@
     {
         "name": "sibling",
         "trans": [
-            "n. 兄弟姊妹；民族成员"
+            "n. 兄弟姊妹"
         ],
         "usphone": "[ˈsɪblɪŋ]",
         "ukphone": "[ˈsɪblɪŋ]"
@@ -10243,7 +10243,7 @@
     {
         "name": "signature",
         "trans": [
-            "n. 署名；签名；信号"
+            "n. 署名；签名"
         ],
         "usphone": "[ˈsɪɡnətʃər]",
         "ukphone": "[ˈsɪɡnətʃə(r)]"
@@ -10554,7 +10554,7 @@
     {
         "name": "spite",
         "trans": [
-            "n. 不顾；恶意；怨恨",
+            "n.恶意；怨恨",
             "vt. 刁难；使恼怒"
         ],
         "usphone": "[spaɪt]",
@@ -12298,8 +12298,7 @@
     {
         "name": "whoever",
         "trans": [
-            "pron. 无论谁；任何人",
-            "n. 《爱谁谁》（电影名）"
+            "pron. 无论谁；任何人"
         ],
         "usphone": "[huːˈevər]",
         "ukphone": "[huːˈevə(r)]"

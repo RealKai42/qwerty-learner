@@ -325,7 +325,7 @@
     "name": "address",
     "trans": [
       "n. 地址；演讲；致辞；说话的技巧；称呼",
-      "vt. 演说；从事；忙于；写姓名地址；向…致辞；与…说话；提出；处理"
+      "vt. 演说；在……上写地址事；忙于；写姓名地址；向…致辞；与…说话；提出；处理"
     ],
     "usphone": "əˈdres",
     "ukphone": "əˈdres"
@@ -822,7 +822,6 @@
   {
     "name": "also",
     "trans": [
-      "conj. 并且；另外",
       "adv. 也；而且；同样"
     ],
     "usphone": "ˈɔːlsoʊ",
@@ -1058,7 +1057,7 @@
   {
     "name": "another",
     "trans": [
-      "prep. 另一个；另一个人",
+      "pron. 另一个；另一个人",
       "adj. 又一，另一；另外的；不同的",
       "pron. 另一个；又一个"
     ],
@@ -3792,9 +3791,8 @@
   {
     "name": "camel",
     "trans": [
-      "n. [畜牧][脊椎] 骆驼；打捞浮筒；工作作风官僚",
-      "adj. 驼色的；暗棕色的",
-      "vi. 工作刻板平庸"
+      "n. [畜牧][脊椎] 骆驼",
+      "adj. 驼色的；暗棕色的"
     ],
     "usphone": "ˈkæm(ə)l",
     "ukphone": "ˈkæm(ə)l"
@@ -5218,7 +5216,6 @@
   {
     "name": "comfortable",
     "trans": [
-      "n. 盖被",
       "adj. 舒适的，舒服的"
     ],
     "usphone": "ˈkʌmftəbl",
@@ -5907,7 +5904,6 @@
   {
     "name": "cordless",
     "trans": [
-      "n. 不用电线的",
       "adj. 无线的（副词cordlessly）"
     ],
     "usphone": "ˈkɔːrdləs",
@@ -15008,7 +15004,7 @@
   {
     "name": "lay",
     "trans": [
-      "vt. 躺下；产卵；搁放；放置",
+      "vt. 产卵；搁放；放置",
       "adj. 世俗的；外行的；没有经验的",
       "n. 位置；短诗；花纹方向；叙事诗",
       "vi. 下蛋；打赌",
@@ -17587,7 +17583,7 @@
   {
     "name": "myself",
     "trans": [
-      "pron. 我自己；我亲自；我的正常的健康状况和正常情绪"
+      "pron. 我自己；我亲自"
     ],
     "usphone": "maɪˈself",
     "ukphone": "maɪˈself"
@@ -23556,7 +23552,7 @@
   {
     "name": "risky",
     "trans": [
-      "adj. 危险的；冒险的；（作品等）有伤风化的"
+      "adj. 危险的；冒险的"
     ],
     "usphone": "ˈrɪski",
     "ukphone": "ˈrɪski"
@@ -25015,7 +25011,7 @@
   {
     "name": "shaver",
     "trans": [
-      "n. 理发师；电动剃刀"
+      "n. 电动剃刀；刮脸的人"
     ],
     "usphone": "ˈʃeɪvər",
     "ukphone": "ˈʃeɪvə(r)"
@@ -25411,7 +25407,7 @@
   {
     "name": "signature",
     "trans": [
-      "n. 署名；签名；信号"
+      "n. 署名；签名"
     ],
     "usphone": "ˈsɪɡnətʃər",
     "ukphone": "ˈsɪɡnətʃə(r)"
@@ -26643,7 +26639,7 @@
   {
     "name": "spite",
     "trans": [
-      "n. 不顾；恶意；怨恨",
+      "n.恶意；怨恨",
       "vt. 刁难；使恼怒"
     ],
     "usphone": "spaɪt",
@@ -33652,7 +33648,7 @@
   {
     "name": "sibling",
     "trans": [
-      "n. 兄弟姊妹；民族成员"
+      "n. 兄弟姊妹"
     ],
     "usphone": "ˈsɪblɪŋ",
     "ukphone": "ˈsɪblɪŋ"
@@ -33875,7 +33871,6 @@
   {
     "name": "twilight",
     "trans": [
-      "adj. 黎明，黄昏；薄暮；衰退期；朦胧状态",
       "n. 黄昏；薄暮；衰退期；朦胧状态"
     ],
     "usphone": "ˈtwaɪlaɪt",
@@ -34516,7 +34511,7 @@
     "trans": [
       "n. 偷窃者；偷干者"
     ],
-    "usphone": "ˈsinˌstilər",
+    "usphone": "ˈstiːlə",
     "ukphone": "ˈstiːlə"
   },
   {
@@ -35281,7 +35276,7 @@
   {
     "name": "inconsequential",
     "trans": [
-      "adj. 不重要的；不合理的；不合逻辑的"
+      "adj. 不重要的"
     ],
     "usphone": "ɪnˌkɑːnsɪˈkwenʃl",
     "ukphone": "ɪnˌkɒnsɪˈkwenʃl"

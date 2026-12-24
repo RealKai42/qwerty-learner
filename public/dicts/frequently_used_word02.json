@@ -1723,7 +1723,7 @@
         "name": "complain",
         "trans": [
             "vi.抱怨",
-            "拆苦",
+            "诉苦",
             "控告"
         ],
         "pron": "[kәm'plein]",
@@ -1974,8 +1974,7 @@
     {
         "name": "credit",
         "trans": [
-            "n.信用",
-            "分数"
+            "n.信用；赊购；赞扬；学分"
         ],
         "pron": "['kredit]",
         "usphone": "ˈkredɪt",
@@ -2401,7 +2400,7 @@
     {
         "name": "desire",
         "trans": [
-            "vt.相望",
+            "vt.渴望",
             "要求 n.愿望"
         ],
         "pron": "[di'zaiә]",
@@ -6179,7 +6178,7 @@
     {
         "name": "original",
         "trans": [
-            "a.最初的;新颖的n.创新"
+            "a.最初的;新颖的n."
         ],
         "pron": "[ә'ridʒәnәl]",
         "usphone": "əˈrɪdʒənl",
@@ -6937,7 +6936,7 @@
     {
         "name": "purchase",
         "trans": [
-            "vt.购买n.购买；赃物"
+            "vt.购买n.购买"
         ],
         "pron": "['pә:tʃәs]",
         "usphone": "ˈpɜːrtʃəs",
@@ -8174,7 +8173,7 @@
     {
         "name": "sixth",
         "trans": [
-            "num.第十六"
+            "num.第六"
         ],
         "pron": "[siksθ]",
         "usphone": "sɪksθ",
@@ -8812,10 +8811,7 @@
     {
         "name": "supposed",
         "trans": [
-            "adj. 1> a. 想像的",
-            "假定的",
-            "传闻的;b.→ suppose 1 c",
-            "1 d"
+            "adj. 假定的；据说的；应当的"
         ],
         "pron": "[sә'pәuzd]",
         "usphone": "səˈpoʊzd",
@@ -9787,7 +9783,7 @@
     {
         "name": "we'll",
         "trans": [
-            "n. 我们将"
+            "我们将（we will 的缩写）"
         ],
         "pron": "[]",
         "usphone": "wɪl",
@@ -9796,7 +9792,7 @@
     {
         "name": "weren't",
         "trans": [
-            "prep. 不 是"
+            "v. 不是（were not 的缩写）"
         ],
         "pron": "[]"
     },
@@ -9837,7 +9833,7 @@
     {
         "name": "who's",
         "trans": [
-            "who is [has",
+            "who is",
             "does] 之 略"
         ],
         "pron": "[]"

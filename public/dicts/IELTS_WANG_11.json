@@ -1258,7 +1258,7 @@
     {
         "name": "snow boarding",
         "trans": [
-            "滑雪板"
+            "单板滑雪"
         ],
         "usphone": "ˈsnoʊbɔːrdɪŋ",
         "ukphone": "ˈsnəʊbɔːdɪŋ"
@@ -2441,12 +2441,12 @@
         "ukphone": "dʌst bæɡ"
     },
     {
-        "name": "golf court",
+        "name": "golf course",
         "trans": [
             "高尔夫球场"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "",
+        "ukphone": ""
     },
     {
         "name": "rock climbing",
@@ -2587,7 +2587,7 @@
     {
         "name": "new opera",
         "trans": [
-            "新戏剧"
+            "新歌剧"
         ],
         "usphone": null,
         "ukphone": null
@@ -2667,7 +2667,7 @@
     {
         "name": "International Express",
         "trans": [
-            "（公司名称）"
+            "国际快递（公司名称）"
         ],
         "usphone": null,
         "ukphone": null
@@ -3027,7 +3027,7 @@
     {
         "name": "lock-up",
         "trans": [
-            "带领的"
+            "上锁的；监禁；拘留所"
         ],
         "usphone": null,
         "ukphone": null
@@ -3706,12 +3706,12 @@
         "ukphone": "ˌekspəˈdɪʃn"
     },
     {
-        "name": "maths=math",
+        "name": "maths",
         "trans": [
             "数学"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "mæθs",
+        "ukphone": "mæθs"
     },
     {
         "name": "phonebook",
@@ -3778,12 +3778,12 @@
         "ukphone": "ˈbeɪkəri"
     },
     {
-        "name": "advisor=adviser",
+        "name": "advisor",
         "trans": [
             "顾问"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "ædˈvaɪzər",
+        "ukphone": "ədˈvaɪzə"
     },
     {
         "name": "vehicle",
@@ -4164,7 +4164,7 @@
     {
         "name": "urban garden",
         "trans": [
-            "城市公园"
+            "城市花园；城市菜园"
         ],
         "usphone": null,
         "ukphone": null
@@ -4236,7 +4236,7 @@
     {
         "name": "room services",
         "trans": [
-            "客房照务"
+            "客房服务"
         ],
         "usphone": null,
         "ukphone": null
@@ -4244,7 +4244,7 @@
     {
         "name": "after formality",
         "trans": [
-            "寒暄后"
+            "办完手续后"
         ],
         "usphone": null,
         "ukphone": null
@@ -4509,7 +4509,7 @@
     {
         "name": "garden pots",
         "trans": [
-            "洒水壶；花 园罐子"
+            "花盆"
         ],
         "usphone": null,
         "ukphone": null
@@ -4877,7 +4877,7 @@
     {
         "name": "budget trip",
         "trans": [
-            "预订旅行"
+            "廉价旅行"
         ],
         "usphone": null,
         "ukphone": null
@@ -5376,7 +5376,7 @@
     {
         "name": "coach trip",
         "trans": [
-            "训练旅程"
+            "乘长途汽车旅行"
         ],
         "usphone": null,
         "ukphone": null
@@ -6176,7 +6176,7 @@
     {
         "name": "heavy stuff",
         "trans": [
-            "亶的东西"
+            "重的东西"
         ],
         "usphone": null,
         "ukphone": null
@@ -6328,7 +6328,7 @@
     {
         "name": "reflective",
         "trans": [
-            "反馈的"
+            "反射的；沉思的；反映的"
         ],
         "usphone": "rɪˈflektɪv",
         "ukphone": "rɪˈflektɪv"
@@ -6358,12 +6358,12 @@
         "ukphone": "praɪˈɒrəti"
     },
     {
-        "name": "verbalisation=verbalization",
+        "name": "verbalisation",
         "trans": [
             "冗长"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "",
+        "ukphone": ""
     },
     {
         "name": "nest",
@@ -6816,7 +6816,7 @@
     {
         "name": "informative",
         "trans": [
-            "告知的"
+            "adj. 提供信息的；增长见闻的"
         ],
         "usphone": "ɪnˈfɔːrmətɪv",
         "ukphone": "ɪnˈfɔːmətɪv"
@@ -8048,7 +8048,7 @@
     {
         "name": "personal identity",
         "trans": [
-            "个人验证"
+            "个人身份；个人认同"
         ],
         "usphone": null,
         "ukphone": null
@@ -8136,7 +8136,7 @@
     {
         "name": "cash machine",
         "trans": [
-            "验钞机"
+            "自动取款机"
         ],
         "usphone": "ˈkæʃ məʃiːn",
         "ukphone": "ˈkæʃ məʃiːn"
@@ -8480,7 +8480,7 @@
     {
         "name": "renewable energy",
         "trans": [
-            "再生资源"
+            "可再生能源"
         ],
         "usphone": null,
         "ukphone": null
@@ -9272,7 +9272,7 @@
     {
         "name": "concentrated",
         "trans": [
-            "注意的"
+            "集中的；浓缩的"
         ],
         "usphone": "ˈkɑːnsntreɪtɪd",
         "ukphone": "ˈkɒnsntreɪtɪd"
@@ -11566,12 +11566,12 @@
         "ukphone": "spreɪ"
     },
     {
-        "name": "evaporation=evapouration",
+        "name": "evaporation",
         "trans": [
             "蒸发"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "ɪˌvæpəˈreɪʃn",
+        "ukphone": "ɪˌvæpəˈreɪʃn"
     },
     {
         "name": "stability",
@@ -11598,12 +11598,12 @@
         "ukphone": "ɪˈklɪps"
     },
     {
-        "name": "rumour=rumor",
+        "name": "rumour",
         "trans": [
             "谣言"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "ˈruːmər",
+        "ukphone": "ˈruːmə(r)"
     },
     {
         "name": "frustration",
@@ -12342,12 +12342,12 @@
         "ukphone": "əˈdʒendə"
     },
     {
-        "name": "rumour=rumor",
+        "name": "rumour",
         "trans": [
             "谣言"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "ˈruːmər",
+        "ukphone": "ˈruːmə(r)"
     },
     {
         "name": "pavement",
@@ -13160,7 +13160,7 @@
     {
         "name": "reflective practice",
         "trans": [
-            "应激训练"
+            "反思性实践"
         ],
         "usphone": null,
         "ukphone": null

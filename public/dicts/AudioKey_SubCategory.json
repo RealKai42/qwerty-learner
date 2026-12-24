@@ -41,7 +41,7 @@
   },
   {
     "name": "interior",
-    "trans": ["航空舱"],
+    "trans": ["内部；内部的"],
     "usphone": "ɪnˈtɪriər",
     "ukphone": "ɪnˈtɪəriə(r)"
   },
@@ -71,7 +71,7 @@
   },
   {
     "name": "radio controlled",
-    "trans": ["塔台"]
+    "trans": ["无线电控制的；遥控的"]
   },
   {
     "name": "rocket",
@@ -185,7 +185,7 @@
   },
   {
     "name": "historical",
-    "trans": ["历史年代"],
+    "trans": ["历史的；有关历史的"],
     "usphone": "hɪˈstɔːrɪkl",
     "ukphone": "hɪˈstɒrɪkl"
   },
@@ -404,7 +404,7 @@
     "ukphone": "dɒɡ"
   },
   {
-    "name": "dog wild",
+    "name": "wild dog",
     "trans": ["犬科动物"]
   },
   {
@@ -449,7 +449,7 @@
   },
   {
     "name": "bounce",
-    "trans": ["导出"],
+    "trans": ["弹起；反弹"],
     "usphone": "baʊns",
     "ukphone": "bauns"
   },
@@ -473,7 +473,7 @@
   },
   {
     "name": "production",
-    "trans": ["现场对白"],
+    "trans": ["生产；产量"],
     "usphone": "prəˈdʌkʃn",
     "ukphone": "prəˈdʌkʃn"
   },
@@ -501,7 +501,7 @@
   },
   {
     "name": "trademarked",
-    "trans": ["商标音"]
+    "trans": ["注册了商标的"]
   },
   {
     "name": "work in progress",
@@ -509,7 +509,7 @@
   },
   {
     "name": "wtf",
-    "trans": ["未确认素材"]
+    "trans": ["int. 搞什么（粗俗语，表示惊讶或不满）"]
   },
   {
     "name": "appliance",
@@ -529,7 +529,7 @@
   },
   {
     "name": "medical",
-    "trans": ["医疗器械"],
+    "trans": ["医学的；医疗的"],
     "usphone": "ˈmedɪkl",
     "ukphone": "ˈmedɪkl"
   },
@@ -591,7 +591,7 @@
   },
   {
     "name": "sea",
-    "trans": ["海鸟"],
+    "trans": ["海；海洋"],
     "usphone": "siː",
     "ukphone": "siː"
   },
@@ -743,7 +743,7 @@
   },
   {
     "name": "pop",
-    "trans": ["道具"],
+    "trans": ["流行音乐；爆裂声"],
     "usphone": "pɑːp",
     "ukphone": "pɒp"
   },
@@ -823,7 +823,7 @@
   },
   {
     "name": "friction",
-    "trans": ["挤压"],
+    "trans": ["摩擦；摩擦力"],
     "usphone": "ˈfrɪkʃn",
     "ukphone": "ˈfrɪkʃ(ə)n"
   },
@@ -981,7 +981,7 @@
   },
   {
     "name": "avian",
-    "trans": ["奇幻禽类"],
+    "trans": ["鸟的；鸟类的"],
     "usphone": "ˈeɪviən",
     "ukphone": "ˈeɪviən"
   },
@@ -1017,7 +1017,7 @@
   },
   {
     "name": "ethereal",
-    "trans": ["鬼魂"],
+    "trans": ["轻飘的；超凡的；缥缈的"],
     "usphone": "ɪˈθɪriəl",
     "ukphone": "ɪˈθɪəriəl"
   },
@@ -1029,7 +1029,7 @@
   },
   {
     "name": "insectoid",
-    "trans": ["巨型昆虫"]
+    "trans": ["昆虫状的"]
   },
   {
     "name": "monster",
@@ -1049,7 +1049,7 @@
   },
   {
     "name": "source",
-    "trans": ["人声包"],
+    "trans": ["来源；源头"],
     "usphone": "sɔrs",
     "ukphone": "sɔːs"
   },
@@ -1101,7 +1101,7 @@
   },
   {
     "name": "loop group",
-    "trans": ["循环群杂"]
+    "trans": ["循环群"]
   },
   {
     "name": "panic",
@@ -1177,7 +1177,7 @@
   },
   {
     "name": "morph",
-    "trans": ["合成器"],
+    "trans": ["变形；渐变"],
     "usphone": "mɔːrf",
     "ukphone": "mɔːf"
   },
@@ -1247,13 +1247,13 @@
   },
   {
     "name": "composite",
-    "trans": ["特殊材料"],
+    "trans": ["合成的；复合材料"],
     "usphone": "kəmˈpɑːzət",
     "ukphone": "ˈkɒmpəzɪt"
   },
   {
     "name": "dungeon",
-    "trans": ["传统大门"],
+    "trans": ["地牢"],
     "usphone": "ˈdʌndʒən",
     "ukphone": "ˈdʌndʒən"
   },
@@ -1287,7 +1287,7 @@
   },
   {
     "name": "metal",
-    "trans": ["金属门"],
+    "trans": ["金属"],
     "usphone": "ˈmetl",
     "ukphone": "ˈmetl"
   },
@@ -1313,7 +1313,7 @@
   },
   {
     "name": "stone",
-    "trans": ["石门"],
+    "trans": ["石头；石子"],
     "usphone": "stoʊn",
     "ukphone": "stəʊn"
   },
@@ -1325,7 +1325,7 @@
   },
   {
     "name": "wood",
-    "trans": ["木门"],
+    "trans": ["木头；木材"],
     "usphone": "wʊd",
     "ukphone": "wʊd"
   },
@@ -1367,7 +1367,7 @@
   },
   {
     "name": "tactical",
-    "trans": ["军事装备"],
+    "trans": ["战术的；策略上的"],
     "usphone": "ˈtæktɪkl",
     "ukphone": "ˈtæktɪkl"
   },
@@ -1383,7 +1383,7 @@
   },
   {
     "name": "cloth",
-    "trans": ["衣服"],
+    "trans": ["布；织物"],
     "usphone": "klɔːθ",
     "ukphone": "klɒθ"
   },
@@ -1529,7 +1529,7 @@
   },
   {
     "name": "board",
-    "trans": ["桌游"],
+    "trans": ["木板；董事会；登上（船、车或飞机）"],
     "usphone": "bɔrd",
     "ukphone": "bɔːd"
   },
@@ -1541,13 +1541,13 @@
   },
   {
     "name": "video",
-    "trans": ["单机"],
+    "trans": ["视频；录像"],
     "usphone": "ˈvɪdioʊ",
     "ukphone": "ˈvɪdiəʊ"
   },
   {
     "name": "fumarole",
-    "trans": ["热浆"]
+    "trans": ["（火山区的）喷气孔"]
   },
   {
     "name": "geyser",
@@ -1603,7 +1603,7 @@
   },
   {
     "name": "squish",
-    "trans": ["血浆"],
+    "trans": ["挤压；压扁"],
     "usphone": "skwɪʃ",
     "ukphone": "skwɪʃ"
   },
@@ -1645,7 +1645,7 @@
   },
   {
     "name": "mechanism",
-    "trans": ["机枪"],
+    "trans": ["机制；机械装置"],
     "usphone": "ˈmekənɪzəm",
     "ukphone": "ˈmekənɪzəm"
   },
@@ -1669,7 +1669,7 @@
   },
   {
     "name": "suppressed",
-    "trans": ["消音枪"]
+    "trans": ["被压制的；（枪）装有消音器的"]
   },
   {
     "name": "air powered",
@@ -1889,7 +1889,7 @@
   },
   {
     "name": "relay",
-    "trans": ["传动"],
+    "trans": ["接力；转播；传递"],
     "usphone": "ˈriːleɪ",
     "ukphone": "ˈriːleɪ"
   },
@@ -1907,7 +1907,7 @@
   },
   {
     "name": "combustion",
-    "trans": ["内燃机"],
+    "trans": ["燃烧"],
     "usphone": "kəmˈbʌstʃən",
     "ukphone": "kəmˈbʌstʃən"
   },
@@ -1929,7 +1929,7 @@
   },
   {
     "name": "presence",
-    "trans": ["状态"],
+    "trans": ["出席；在场；存在"],
     "usphone": "ˈprezns",
     "ukphone": "ˈprezns"
   },
@@ -1963,7 +1963,7 @@
   },
   {
     "name": "instrument",
-    "trans": ["器乐"],
+    "trans": ["乐器；仪器，工具"],
     "usphone": "ˈɪnstrəmənt",
     "ukphone": "ˈɪnstrəmənt"
   },
@@ -2027,7 +2027,7 @@
   },
   {
     "name": "synthesized",
-    "trans": ["合成器"]
+    "trans": ["合成的"]
   },
   {
     "name": "toy",
@@ -2059,7 +2059,7 @@
   },
   {
     "name": "tsunami",
-    "trans": ["热带风暴"],
+    "trans": ["海啸"],
     "usphone": "tsuːˈnɑːmi",
     "ukphone": "tsuːˈnɑːmi"
   },
@@ -2101,13 +2101,13 @@
   },
   {
     "name": "fashion",
-    "trans": ["花园"],
+    "trans": ["时尚；流行样式"],
     "usphone": "ˈfæʃn",
     "ukphone": "ˈfæʃn"
   },
   {
     "name": "furniture",
-    "trans": ["健身房"],
+    "trans": ["家具"],
     "usphone": "ˈfɜːrnɪtʃər",
     "ukphone": "ˈfɜːnɪtʃə"
   },
@@ -2175,19 +2175,19 @@
   },
   {
     "name": "friction",
-    "trans": ["碰撞"],
+    "trans": ["摩擦；摩擦力"],
     "usphone": "ˈfrɪkʃn",
     "ukphone": "ˈfrɪkʃ(ə)n"
   },
   {
     "name": "handle",
-    "trans": ["手持噪音"],
+    "trans": ["处理；操作；把手"],
     "usphone": "ˈhændl",
     "ukphone": "ˈhændl"
   },
   {
     "name": "impact",
-    "trans": ["摩擦"],
+    "trans": ["影响；冲击"],
     "usphone": "ˈɪmpækt",
     "ukphone": "ˈɪmpækt"
   },
@@ -2247,7 +2247,7 @@
   },
   {
     "name": "efforts",
-    "trans": ["呼喝"]
+    "trans": ["努力；尝试"]
   },
   {
     "name": "female",
@@ -2257,7 +2257,7 @@
   },
   {
     "name": "futzed",
-    "trans": ["音响化"]
+    "trans": ["鬼混；瞎摆弄（futz 的过去式）"]
   },
   {
     "name": "historical",
@@ -2403,7 +2403,7 @@
   },
   {
     "name": "siege",
-    "trans": ["投石机"],
+    "trans": ["围攻；包围"],
     "usphone": "siːdʒ",
     "ukphone": "siːdʒ"
   },

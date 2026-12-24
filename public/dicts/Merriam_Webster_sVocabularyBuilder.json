@@ -284,7 +284,7 @@
   {
     "name": "probate",
     "trans": [
-      "vt. 遗嘱认证；处以缓刑；加以监护；在遗嘱认证法庭证明…精神失常",
+      "vt. 遗嘱认证；加以监护；在遗嘱认证法庭证明…精神失常",
       "n. 遗嘱检验；经认证的遗嘱；遗嘱认证法院管辖范围内的一切事项",
       "adj. 遗嘱认证的",
       "时态:probated, probating, probates"
@@ -334,7 +334,7 @@
   {
     "name": "gravitate",
     "trans": [
-      "vi. ①受重力作用被吸引被吸引到；受吸引而转向",
+      "vi. 受重力作用；被吸引到；受吸引而转向",
       "时态:gravitated, gravitating, gravitates"
     ],
     "usphone": "ˈɡrævɪteɪt",
@@ -415,7 +415,7 @@
     "trans": [
       "vi. 威吓；愚弄",
       "n. 虚张声势的人；威吓者；恃强凌弱的人",
-      "vt. 威吓；欺凌Hector赫克托(①男子名 ②荷马史诗《伊利亚特》中的一勇士名)",
+      "vt. 威吓；欺凌",
       "时态:hectored, hectoring, hectors"
     ],
     "usphone": "ˈhektər",
@@ -501,14 +501,13 @@
     "trans": [
       "n. 极端利己主义者,极端自我主义者,自大狂"
     ],
-    "usphone": "ˌɛɡo'menjæk",
-    "ukphone": "ˌɛɡo'menjæk"
+    "usphone": "ˌiːɡoʊˈmeɪniæk",
+    "ukphone": "ˌiːɡəʊˈmeɪniæk"
   },
   {
     "name": "psyche",
     "trans": [
-      "n. 灵魂；心智Psyche",
-      "n. 灵魂,心灵,精神"
+      "n. 灵魂；心智"
     ],
     "usphone": "ˈsaɪki",
     "ukphone": "ˈsaɪki"
@@ -768,7 +767,7 @@
   {
     "name": "jovial",
     "trans": [
-      "adj. 天性快活的；主神朱庇特的JOVIALJOVIAL语言",
+      "adj. 天性快活的；主神朱庇特的",
       "名 词:joviality",
       "副 词:jovially"
     ],
@@ -1012,7 +1011,7 @@
   {
     "name": "primer",
     "trans": [
-      "n. 初级读本；识字课本；原始物"
+      "n. 初级读本；识字课本"
     ],
     "usphone": "'praɪmɚ",
     "ukphone": "'praɪmə"
@@ -1110,10 +1109,9 @@
   {
     "name": "ad hominem",
     "trans": [
-      "从个人偏好出发；个人的推论",
-      "副 词:ad hominem"
+      "adj. & adv. 诉诸个人的；（攻击）针对人身的"
     ],
-    "usphone": "ˈhɑməˌnɛm",
+    "usphone": "ˌæd ˈhɑːmɪnem",
     "ukphone": "æd'hɔminem"
   },
   {
@@ -1121,8 +1119,8 @@
     "trans": [
       "n. 密友；个性的另一面；至交"
     ],
-    "usphone": "ˈegəu",
-    "ukphone": "ˈegəu"
+    "usphone": "ˌɔːltər ˈiːɡoʊ",
+    "ukphone": "ˌɔːltər ˈiːɡəʊ"
   },
   {
     "name": "de facto",
@@ -1145,24 +1143,24 @@
     "trans": [
       "事后的(地),追溯的(地)"
     ],
-    "usphone": "ˈfækto",
-    "ukphone": "ˈfækto"
+    "usphone": "ˌeks poʊst ˈfæktoʊ",
+    "ukphone": "ˌeks pəʊst ˈfæktəʊ"
   },
   {
     "name": "modus operandi",
     "trans": [
       "n. 做法,惯技"
     ],
-    "usphone": "ˌɑpəˈrændi",
-    "ukphone": "ˌɑpəˈrændi"
+    "usphone": "ˌmoʊdəs ˌɑːpəˈrændi",
+    "ukphone": "ˌməʊdəs ˌɒpəˈrændi"
   },
   {
     "name": "modus vivendi",
     "trans": [
       "生活方式；临时协定；过渡办法"
     ],
-    "usphone": "ˌvɪˈvɛndi",
-    "ukphone": "ˌvɪˈvɛndi"
+    "usphone": "ˌmoʊdəs vɪˈvendi",
+    "ukphone": "ˌməʊdəs vɪˈvendi"
   },
   {
     "name": "carnivorous",
@@ -1467,7 +1465,7 @@
   {
     "name": "palladium",
     "trans": [
-      "n. 钯Palladium希腊智慧女神帕拉斯(Pallas)的神像"
+      "n. 钯"
     ],
     "usphone": "pəˈlediəm",
     "ukphone": "pəˈleidiəm"
@@ -1703,7 +1701,7 @@
   {
     "name": "rectilinear",
     "trans": [
-      "adj. ①直线的；形成直线的②；用直线围着的；有直线的"
+      "adj. 直线的；形成直线的；用直线围着的"
     ],
     "usphone": "'rɛktə'lɪnɪɚ",
     "ukphone": "ˌrektɪ'lɪnɪə"
@@ -1756,7 +1754,7 @@
   {
     "name": "dystopia",
     "trans": [
-      "n. 异位；非理想化的地方，糟透的社会；地狱般的处境"
+      "n. 反乌托邦；非理想化的地方，糟透的社会"
     ],
     "usphone": "dɪsˈtopiə",
     "ukphone": "dɪs'təʊpɪə"
@@ -1811,8 +1809,8 @@
       "adj. 真诚的；善意的；真实的",
       "adv. 真实地；真诚地；善意地"
     ],
-    "usphone": "ˌfaɪd",
-    "ukphone": "ˌfaɪd"
+    "usphone": ",bəunə'faidi, 'bɔ:nəfaid",
+    "ukphone": "ˌbounə 'faɪd"
   },
   {
     "name": "carpe diem",
@@ -2167,13 +2165,13 @@
     "trans": [
       "n. 付出极大代价而获得的胜利；惨胜"
     ],
-    "usphone": "ˈvɪktərɪ",
-    "ukphone": "ˈvɪktərɪ"
+    "usphone": "ˌpɪrɪk ˈvɪktəri",
+    "ukphone": "ˌpɪrɪk ˈvɪktəri"
   },
   {
     "name": "Stygian",
     "trans": [
-      "adj. 地狱的；阴暗的，幽暗的Stygian",
+      "adj. 地狱的；阴暗的，幽暗的",
       "adj. 冥界的, 阴森森的"
     ],
     "usphone": "'stɪdʒɪən",
@@ -2265,7 +2263,7 @@
   {
     "name": "phonics",
     "trans": [
-      "n. 声学；声音基础教学法"
+      "n. 自然拼读法；声学"
     ],
     "usphone": "'fɑnɪks",
     "ukphone": "'fəʊnɪks"
@@ -2467,8 +2465,7 @@
   {
     "name": "cyclopean",
     "trans": [
-      "蛮石Cyclopean",
-      "adj. 巨大的，庞大的"
+      "蛮石"
     ],
     "usphone": "ˌsaɪkləˈpiən",
     "ukphone": "ˌsaɪkləˈpi:ən"
@@ -2492,8 +2489,7 @@
   {
     "name": "nemesis",
     "trans": [
-      "n. 报应；给与惩罚的人；天罚Nemesis",
-      "n. 报应,复仇女神"
+      "n. 报应；给与惩罚的人；天罚"
     ],
     "usphone": "ˈneməsɪs",
     "ukphone": "ˈneməsɪs"
@@ -2582,7 +2578,7 @@
   {
     "name": "pandemonium",
     "trans": [
-      "n. 喧嚣, 嘈杂大混乱大混乱的场面, 嘈杂, 无序的地方Pandemonium",
+      "n. 喧嚣, 大混乱的场面, 嘈杂, 无序的地方",
       "n. 混战场,喧哗吵闹",
       "形容词:pandemoniac"
     ],
@@ -2595,7 +2591,7 @@
       "n. 泛神论",
       "名 词:pantheist"
     ],
-    "usphone": "'pænθɪɪzəm",
+    "usphone": "'pænθiːɪz(ə)m",
     "ukphone": "'pænθiːɪz(ə)m"
   },
   {
@@ -2652,8 +2648,7 @@
   {
     "name": "photovoltaic",
     "trans": [
-      "n. 光电的",
-      "名 词:photovoltaic"
+      "adj. 光电的；光伏的"
     ],
     "usphone": "ˌfotovɑl'teɪk",
     "ukphone": "ˌfəʊtəʊvɒl'teɪɪk"
@@ -2661,7 +2656,7 @@
   {
     "name": "photon",
     "trans": [
-      "n. [物]光子；辐射量子；[医]见光度（等于light quantum）",
+      "n. [物]光子；辐射量子；[医]光量子（等于light quantum）",
       "形容词:photonic"
     ],
     "usphone": "'fotɑn",
@@ -2700,7 +2695,7 @@
   {
     "name": "lucubration",
     "trans": [
-      "n. ①挑灯攻读;钻研；文学作品"
+      "n. 挑灯攻读;钻研；文学作品"
     ],
     "usphone": "ˌlukjʊˈbreʃən",
     "ukphone": "ˌluːkjʊ'breɪʃ(ə)n"
@@ -3164,7 +3159,7 @@
     "name": "calliope",
     "trans": [
       "n. 汽笛风琴；卡利欧琵汽笛Calliope",
-      "n. 〈希神〉卡利俄铂(司辩论、史诗的女神)，〈美〉气笛风琴，蒸气风琴"
+      "n. 〈希神〉卡利俄珀(司辩论、史诗的女神)，〈美〉气笛风琴，蒸气风琴"
     ],
     "usphone": "kəˈlaɪəˌpi",
     "ukphone": "kə'laɪəpɪ"
@@ -3189,8 +3184,7 @@
   {
     "name": "flora",
     "trans": [
-      "n. (某地区或某时期的)植物群;植物区系; 植物志Flora",
-      "n. 弗洛拉（女子名）"
+      "n. (某地区或某时期的)植物群;植物区系; 植物志"
     ],
     "usphone": "ˈflɔrə",
     "ukphone": "ˈflɔ:rə"
@@ -3198,8 +3192,7 @@
   {
     "name": "herculean",
     "trans": [
-      "adj. (H-)赫拉克勒斯的力大无比的；骁勇无比的艰巨的；费力的Herculean",
-      "adj. 大力神的，力大无比的，费力的"
+      "adj. (H-)赫拉克勒斯的力大无比的；骁勇无比的艰巨的；费力的"
     ],
     "usphone": "ˌhə..kjəˈliən",
     "ukphone": "ˌhə:kju'li:ən"
@@ -3316,10 +3309,7 @@
   {
     "name": "choreography",
     "trans": [
-      "n. 舞台舞蹈设计",
-      "n. 舞蹈动作的设计者",
-      "adj. 舞蹈艺术的",
-      "形容词:choreographic"
+      "n. 编舞；舞蹈设计"
     ],
     "usphone": "ˌkɔrɪ'ɑɡrəfi",
     "ukphone": "ˌkɒrɪ'ɒgrəfɪ"
@@ -3352,7 +3342,7 @@
   {
     "name": "aquamarine",
     "trans": [
-      "n. 绿玉,碧绿色"
+      "n. 海蓝宝石；水绿色"
     ],
     "usphone": "ˌækwəmə'rin",
     "ukphone": "ˌækwəmə'riːn"
@@ -3975,7 +3965,7 @@
   {
     "name": "umbrage",
     "trans": [
-      "n. 生气，不愉快树荫；(成荫的)簇叶愤怒，生气；(常指无故)不快，生气"
+      "n. 生气，不快；树荫"
     ],
     "usphone": "ˈʌmbrɪdʒ",
     "ukphone": "ˈʌmbrɪdʒ"
@@ -4086,8 +4076,8 @@
   {
     "name": "urbane",
     "trans": [
-      "adj. 都市化的；彬彬有礼的；温文尔雅的",
-      "adv. 都市化地；彬彬有礼地；温文尔雅地",
+      "adj.彬彬有礼的；温文尔雅的",
+      "adv.彬彬有礼地；温文尔雅地",
       "比较级:urbaner，urbanest",
       "副 词:urbanely"
     ],
@@ -4205,8 +4195,7 @@
   {
     "name": "populist",
     "trans": [
-      "n. 平民主义者, 平民论者；平民党党员Populist",
-      "n. (美史)平民党员,平民论者,民粹主义者"
+      "n. 平民主义者, 平民论者；平民党党员"
     ],
     "usphone": "ˈpɑpjəlɪst",
     "ukphone": "'pɒpjʊlɪst"
@@ -4232,8 +4221,8 @@
     "trans": [
       "n. 舆论,人民的心声"
     ],
-    "usphone": "ˈpɑpjəˌlaɪ",
-    "ukphone": "ˈpɔpjulaɪ"
+    "usphone": "ˌvɑːks ˈpɑːpjəlaɪ",
+    "ukphone": "ˌvɒks ˈpɒpjʊlaɪ"
   },
   {
     "name": "aquiline",
@@ -4246,7 +4235,7 @@
   {
     "name": "asinine",
     "trans": [
-      "adj. 驴的；驴子似的；愚蠢的，固执的Asinine驴的,驴子一样的"
+      "adj. 驴的；驴子似的；愚蠢的，固执的"
     ],
     "usphone": "ˈæsɪnaɪn",
     "ukphone": "ˈæsɪnaɪn"
@@ -4368,8 +4357,8 @@
     "trans": [
       "我应负的责任；我的过失"
     ],
-    "usphone": "ˈkʌlpə",
-    "ukphone": "ˈkʌlpə"
+    "usphone": "ˌmeɪə ˈkʊlpə",
+    "ukphone": "ˌmeɪə ˈkʊlpə"
   },
   {
     "name": "culpable",
@@ -4730,7 +4719,7 @@
   {
     "name": "abstraction",
     "trans": [
-      "n. 抽象,抽取抽象化；抽象过程抽象概念；抽象名称抽象性，抽象的特征出神；心不在焉不切实际的想法，空想；幻想的事物(艺术上的)抽象主义抽象，抽离；抽离运符偷窃"
+      "n. 抽象,抽取抽象化；抽象过程抽象概念；抽象名称抽象性，抽象的特征出神；心不在焉不切实际的想法，空想；幻想的事物(艺术上的)抽象主义抽象，抽离；抽离；提取"
     ],
     "usphone": "æb'strækʃən",
     "ukphone": "əb'strækʃ(ə)n"
@@ -5421,7 +5410,7 @@
     "name": "utopian",
     "trans": [
       "adj. 空想的；乌托邦的；理想化的",
-      "n. 空想家；乌托邦的居民Utopian",
+      "n. 空想家；乌托邦的居民",
       "adj. 理想而不实际的, 乌托邦的"
     ],
     "usphone": "juːˈtoʊpiən",
@@ -5569,8 +5558,7 @@
   {
     "name": "holocene",
     "trans": [
-      "adj. [地质]全新统的；全新世的Holocene",
-      "adj.,",
+      "adj. [地质]全新统的；全新世的",
       "n. (地)全新世(的),全新统(的)"
     ],
     "usphone": "'hɔləsi:n",
@@ -5718,7 +5706,7 @@
   {
     "name": "triceratops",
     "trans": [
-      "n. 三角恐龙Triceratops三角龙属"
+      "n. 三角恐龙"
     ],
     "usphone": "traɪ'sɛrətɑps",
     "ukphone": "traɪ'serətɒps"
@@ -5847,7 +5835,7 @@
     "name": "millennium",
     "trans": [
       "n. 一千年，千年期；千禧年，全人类未来的幸福时代，太平盛世",
-      "Millennium白蜜，大白圆粒(葡萄品种名)",
+      "Millennium",
       "形容词:millennial",
       "名 词:millennialist"
     ],
@@ -6142,7 +6130,6 @@
     "trans": [
       "vt. 杀头",
       "n. 斩首,杀头",
-      "n. 刽子手",
       "时态:decapitated, decapitating, decapitates",
       "名 词:decapitation",
       "名 词:decapitator"
@@ -6449,7 +6436,7 @@
   {
     "name": "quintet",
     "trans": [
-      "n. 五重奏，五重唱；男子篮球队；五位字节"
+      "n. 五重奏，五重唱；五位字节"
     ],
     "usphone": "kwɪn'tɛt",
     "ukphone": "kwɪn'tet"
@@ -6482,7 +6469,7 @@
   {
     "name": "biodegradable",
     "trans": [
-      "adj. 能进行生物降解的,能起生物递解分解作用的",
+      "adj. 能进行生物降解的,能起生物降解作用的",
       "名 词:biodegradability",
       "名 词:biodegradation",
       "动 词:biodegrade"
@@ -7429,7 +7416,7 @@
   {
     "name": "contravene",
     "trans": [
-      "vt. 取消,违反",
+      "vt.违反",
       "时态:contravened, contravening, contravenes"
     ],
     "usphone": "ˌkɑːntrəˈviːn",
@@ -7440,8 +7427,8 @@
     "trans": [
       "n. 〈拉〉巨著,杰作,代表作,主要作品"
     ],
-    "usphone": "ˈəupəs",
-    "ukphone": "ˈəupəs"
+    "usphone": "ˌmæɡnəm ˈoʊpəs",
+    "ukphone": "ˌmæɡnəm ˈəʊpəs"
   },
   {
     "name": "memento mori",
@@ -7465,16 +7452,16 @@
       "死后僵直rigor mortis",
       "n. 尸僵"
     ],
-    "usphone": "ˈmɔːtɪs",
-    "ukphone": "ˈmɔːtɪs"
+    "usphone": "ˌrɪɡər ˈmɔːrtɪs",
+    "ukphone": "ˌrɪɡə ˈmɔːtɪs"
   },
   {
     "name": "sine qua non",
     "trans": [
       "n. 必要条件,要素"
     ],
-    "usphone": "ˈnɑn",
-    "ukphone": "ˈnɑn"
+    "usphone": "ˌsɪneɪ kwɑː ˈnoʊn",
+    "ukphone": "ˌsɪneɪ kwɑː ˈnəʊn"
   },
   {
     "name": "tabula rasa",
@@ -7612,9 +7599,7 @@
   {
     "name": "proprietary",
     "trans": [
-      "控股公司",
-      "proprietary",
-      "adj. 私有的；专利的, 有专利权的, 独占的业主的"
+      "adj. 私有的；专利的，有专利权的；独占的"
     ],
     "usphone": "prə'praɪətɛri",
     "ukphone": "prə'praɪət(ə)rɪ"
@@ -7662,9 +7647,7 @@
   {
     "name": "extort",
     "trans": [
-      "vt. 敲诈曲解",
-      "时态:extorted, extorting, extorts",
-      "形容词:extortive"
+      "vt. 敲诈；勒索"
     ],
     "usphone": "ɪkˈstɔːrt",
     "ukphone": "ɪkˈstɔːt"
@@ -7703,7 +7686,7 @@
   {
     "name": "bon vivant",
     "trans": [
-      "n. 〈法〉喜锦衣玉食者"
+      "n. 〈法〉讲究吃喝、生活享乐的人"
     ],
     "usphone": "viˈvɑŋ",
     "ukphone": "viˈvɑŋ"
@@ -7834,8 +7817,8 @@
     "trans": [
       "n. 民众,大众"
     ],
-    "usphone": "pəˈlɔɪ",
-    "ukphone": "pəˈlɔɪ"
+    "usphone": "ˌhɔɪ pəˈlɔɪ",
+    "ukphone": "ˌhɔɪ pəˈlɔɪ"
   },
   {
     "name": "kudos",
@@ -8685,7 +8668,7 @@
   {
     "name": "eponymous",
     "trans": [
-      "adj. 齐名的"
+      "adj. （人物）与作品同名的；以自己名字命名的"
     ],
     "usphone": "ɪ'pɑnɪməs",
     "ukphone": "iˈpɔniməs"
@@ -9349,7 +9332,7 @@
   {
     "name": "nullity",
     "trans": [
-      "n. ①(尤指婚姻)法律上无效无,不存在无足轻重的人"
+      "n. (尤指婚姻)法律上无效；无足轻重的人或物"
     ],
     "usphone": "'nʌləti",
     "ukphone": "'nʌlɪtɪ"
@@ -9374,7 +9357,7 @@
   {
     "name": "armada",
     "trans": [
-      "n. （西班牙的）无敌舰队armada",
+      "n. （西班牙的）无敌舰队",
       "n. 舰队(16世纪西班牙的)无敌舰队(飞机)机群,(车辆)大编队大队(行进的东西)"
     ],
     "usphone": "ɑrˈmɑdə",
@@ -9601,7 +9584,7 @@
   {
     "name": "mediocrity",
     "trans": [
-      "n. 平庸，第二流；平庸人动 词:mediocritize"
+      "n. 平庸，第二流；平庸人"
     ],
     "usphone": "ˌmidiˈɑkrɪti",
     "ukphone": "miːdɪ'ɒkrɪtɪ"
@@ -9672,7 +9655,7 @@
   {
     "name": "oscilloscope",
     "trans": [
-      "n. 示波镜"
+      "n. 示波器"
     ],
     "usphone": "ə'sɪləskop",
     "ukphone": "ə'sɪləskəʊp"
@@ -9939,7 +9922,7 @@
   {
     "name": "necropsy",
     "trans": [
-      "n. 验尸动 词:necropsy"
+      "n. 验尸"
     ],
     "usphone": "'nɛkrɑpsi",
     "ukphone": "'nekrɒpsɪ"
@@ -10268,8 +10251,7 @@
   {
     "name": "gorgon",
     "trans": [
-      "n. 蛇发女怪（希腊神话中的一个形象）；丑陋女人Gorgon",
-      "n. 〈希神〉 蛇发女怪,可怕的女人,丑妇",
+      "n. 蛇发女怪（希腊神话中的一个形象）；丑陋女人",
       "形容词:Gorgonian"
     ],
     "usphone": "ˈɡɔrɡən",
