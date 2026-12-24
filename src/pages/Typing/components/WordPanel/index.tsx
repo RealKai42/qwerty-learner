@@ -202,7 +202,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
                 </div>
               </div>
             )}
-            <div className="relative max-w-full px-12 max-md:[&:lang(en)]:px-14">
+            <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
               <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
               <Translation
                 trans={currentWord.trans.join('；')}

@@ -87,3 +87,25 @@ test('a page from the sidebar leads back to the practice it was opened from', as
   await page.getByRole('button', { name: '返回练习' }).click()
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
+
+test('a long phrase does not reach under the sidebar', async ({ page }) => {
+  const phrase = 'a piece of cake as far as I know'
+  await page.route('**/dicts/CET4_T.json', (route) =>
+    route.fulfill({ json: [{ name: phrase, trans: ['小菜一碟'], usphone: '', ukphone: '' }] }),
+  )
+  for (const foreignFont of [48, 96]) {
+    await page.addInitScript((foreignFont) => {
+      localStorage.setItem('fontsize', JSON.stringify({ foreignFont, translateFont: 18 }))
+    }, foreignFont)
+    await page.goto('/')
+    await expect(page.locator('span.font-mono').first()).toBeVisible()
+    for (const width of [640, 1024, 1152, 1280]) {
+      await page.setViewportSize({ width, height: 720 })
+      const right = await sidebar(page).evaluate((element) => element.getBoundingClientRect().right)
+      const left = await page
+        .locator('span.font-mono')
+        .evaluateAll((letters) => Math.min(...letters.map((l) => l.getBoundingClientRect().left)))
+      expect(left, `${foreignFont} px at ${width}`).toBeGreaterThanOrEqual(right)
+    }
+  }
+})
