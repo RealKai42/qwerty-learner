@@ -37,6 +37,8 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
   words.forEach((word, index) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
+    // The practice page shows these as they are, so a definition must not end up here.
+    if (/[\u4e00-\u9fff]/.test(`${word?.usphone ?? ''}${word?.ukphone ?? ''}`)) errors.push(`${position} has Chinese text as its phonetic`)
   })
 })
 
