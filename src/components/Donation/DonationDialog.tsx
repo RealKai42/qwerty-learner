@@ -24,15 +24,12 @@ import type { DonationEvent } from '@/utils'
 import { Dialog, RadioGroup, Transition } from '@headlessui/react'
 import dayjs from 'dayjs'
 import { useAtom } from 'jotai'
-import type { KeyboardEvent } from 'react'
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconX from '~icons/tabler/x'
 
-/** Enter and Space do nothing for this long after an invitation appears, in milliseconds. */
-const KEY_GRACE_TIME = 600
 const GOODBYE_TIME = 2400
 const PREPARE_DELAY = 500
 
@@ -125,8 +122,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
     return { seed, picks }
   })
 
-  const laterRef = useRef<HTMLButtonElement>(null)
-  const shownAtRef = useRef(Date.now())
+  const panelRef = useRef<HTMLDivElement>(null)
   const isRecordedRef = useRef(false)
   const isConfirmedRef = useRef(false)
 
@@ -185,14 +181,6 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
     setIsThanks(true)
   }
 
-  const onKeyDownCapture = (e: KeyboardEvent) => {
-    // This key was meant for the results, which the invitation has just covered.
-    if (scene && (e.key === 'Enter' || e.key === ' ') && Date.now() - shownAtRef.current < KEY_GRACE_TIME) {
-      e.preventDefault()
-      e.stopPropagation()
-    }
-  }
-
   const town = useMemo(() => toTown(stats), [stats])
   // Most phones cannot practice, so their visitors have no town yet.
   const emptyTexts = isTouchDevice ? 'donate.manualOnPhone' : 'donate.manual'
@@ -202,7 +190,8 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
 
   return (
     <Transition.Root appear show={isOpen} as={Fragment} afterLeave={onLeft}>
-      <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={laterRef} onKeyDownCapture={onKeyDownCapture}>
+      {/* No button has the focus at first, because Enter and Space can be meant for the results that an invitation covers. */}
+      <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={panelRef}>
         <Transition.Child
           as={Fragment}
           enter="ease-out duration-200"
@@ -226,7 +215,11 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
               leaveFrom="opacity-100 scale-100"
               leaveTo="opacity-0 scale-[0.98]"
             >
-              <Dialog.Panel className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]">
+              <Dialog.Panel
+                ref={panelRef}
+                tabIndex={-1}
+                className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl focus:outline-none dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]"
+              >
                 {isThanks ? (
                   <Thanks stats={stats} reason={reason} onSave={() => record('save-card')} onClose={onClose} />
                 ) : (
@@ -300,7 +293,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
 
                         {/* It stays in view too. */}
                         <div className="sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-2 dark:bg-gray-800">
-                          <button ref={laterRef} type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
+                          <button type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
                             {t(scene ? 'donate.later' : 'common.close')}
                           </button>
                           {isSupporter && !scene && (

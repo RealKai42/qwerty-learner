@@ -153,6 +153,34 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
   await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
 
+test('Enter and Space for the results do not close an invitation, and the keyboard still can', async ({ page }) => {
+  await finishErrorBook(page)
+  const dialog = page.getByRole('dialog')
+  const readDismissals = () => page.evaluate(() => JSON.parse(localStorage.getItem('donation') ?? '{}').dismissals)
+  await expect(page.getByRole('heading', { name: '练完 6 章，小镇又大了些' })).toBeVisible()
+  // The results say that Enter goes on. Someone can press it at any time after the invitation covers them.
+  for (const wait of [0, 1000]) {
+    await page.waitForTimeout(wait)
+    await page.keyboard.press('Enter')
+    await page.keyboard.press('Space')
+  }
+  // Longer than the dialog takes to fade out.
+  await page.waitForTimeout(500)
+  await expect(dialog.getByRole('button', { name: '下次再说' })).toBeVisible()
+  expect(await readDismissals()).toBe(0)
+
+  // Tab goes through the controls in order, and Enter presses the one that was chosen.
+  await page.keyboard.press('Tab')
+  await expect(dialog.getByRole('button', { name: '关闭' })).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(dialog.getByRole('radio', { name: '12' })).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(dialog.getByRole('button', { name: '下次再说' })).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(dialog).toHaveCount(0)
+  expect(await readDismissals()).toBe(1)
+})
+
 test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
   // The receipt is the first of the reasons.
   await page.addInitScript(() => (Math.random = () => 0))
