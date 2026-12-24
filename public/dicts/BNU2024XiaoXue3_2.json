@@ -1,0 +1,810 @@
+[
+  {
+    "name": "Happy birthday",
+    "trans": [
+      "生日快乐"
+    ],
+    "usphone": "ˈhæpi ˈbɜːrθdeɪ",
+    "ukphone": "ˈhæpi ˈbɜːθdeɪ"
+  },
+  {
+    "name": "how old",
+    "trans": [
+      "几岁；多大"
+    ],
+    "usphone": "haʊ oʊld",
+    "ukphone": "haʊ əʊld"
+  },
+  {
+    "name": "grandpa",
+    "trans": [
+      "爷爷；外公"
+    ],
+    "usphone": "ˈɡrænpɑː",
+    "ukphone": "ˈɡrænpɑː"
+  },
+  {
+    "name": "grandma",
+    "trans": [
+      "奶奶；外婆"
+    ],
+    "usphone": "ˈɡrænmɑː",
+    "ukphone": "ˈɡrænmɑː"
+  },
+  {
+    "name": "one",
+    "trans": [
+      "一；（同类中的）一个"
+    ],
+    "usphone": "wʌn",
+    "ukphone": "wʌn"
+  },
+  {
+    "name": "two",
+    "trans": [
+      "二"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
+  },
+  {
+    "name": "three",
+    "trans": [
+      "三"
+    ],
+    "usphone": "θriː",
+    "ukphone": "θriː"
+  },
+  {
+    "name": "four",
+    "trans": [
+      "四"
+    ],
+    "usphone": "fɔːr",
+    "ukphone": "fɔː(r)"
+  },
+  {
+    "name": "five",
+    "trans": [
+      "五"
+    ],
+    "usphone": "faɪv",
+    "ukphone": "faɪv"
+  },
+  {
+    "name": "six",
+    "trans": [
+      "六"
+    ],
+    "usphone": "sɪks",
+    "ukphone": "sɪks"
+  },
+  {
+    "name": "seven",
+    "trans": [
+      "七"
+    ],
+    "usphone": "ˈsevn",
+    "ukphone": "ˈsevn"
+  },
+  {
+    "name": "eight",
+    "trans": [
+      "八"
+    ],
+    "usphone": "eɪt",
+    "ukphone": "eɪt"
+  },
+  {
+    "name": "nine",
+    "trans": [
+      "九"
+    ],
+    "usphone": "naɪn",
+    "ukphone": "naɪn"
+  },
+  {
+    "name": "ten",
+    "trans": [
+      "十"
+    ],
+    "usphone": "ten",
+    "ukphone": "ten"
+  },
+  {
+    "name": "he",
+    "trans": [
+      "他"
+    ],
+    "usphone": "hiː",
+    "ukphone": "hiː"
+  },
+  {
+    "name": "colour",
+    "trans": [
+      "颜色；给……涂色"
+    ],
+    "usphone": "ˈkʌlər",
+    "ukphone": "ˈkʌlə(r)"
+  },
+  {
+    "name": "red",
+    "trans": [
+      "红色；红色的"
+    ],
+    "usphone": "red",
+    "ukphone": "red"
+  },
+  {
+    "name": "blue",
+    "trans": [
+      "蓝色；蓝色的"
+    ],
+    "usphone": "bluː",
+    "ukphone": "bluː"
+  },
+  {
+    "name": "yellow",
+    "trans": [
+      "黄色；黄色的"
+    ],
+    "usphone": "ˈjeloʊ",
+    "ukphone": "ˈjeləʊ"
+  },
+  {
+    "name": "white",
+    "trans": [
+      "白色；白色的"
+    ],
+    "usphone": "waɪt",
+    "ukphone": "waɪt"
+  },
+  {
+    "name": "black",
+    "trans": [
+      "黑色；黑色的"
+    ],
+    "usphone": "blæk",
+    "ukphone": "blæk"
+  },
+  {
+    "name": "storybook",
+    "trans": [
+      "故事书"
+    ],
+    "usphone": "ˈstɔːribʊk",
+    "ukphone": "ˈstɔːribʊk"
+  },
+  {
+    "name": "play sport",
+    "trans": [
+      "做运动"
+    ],
+    "usphone": "pleɪ spɔːrt",
+    "ukphone": "pleɪ spɔːt"
+  },
+  {
+    "name": "run",
+    "trans": [
+      "跑；奔跑"
+    ],
+    "usphone": "rʌn",
+    "ukphone": "rʌn"
+  },
+  {
+    "name": "swim",
+    "trans": [
+      "游泳"
+    ],
+    "usphone": "swɪm",
+    "ukphone": "swɪm"
+  },
+  {
+    "name": "dance",
+    "trans": [
+      "跳舞；舞蹈"
+    ],
+    "usphone": "dæns",
+    "ukphone": "dɑːns"
+  },
+  {
+    "name": "plant flowers",
+    "trans": [
+      "种花"
+    ],
+    "usphone": "plænt ˈflaʊərz",
+    "ukphone": "plɑːnt ˈflaʊəz"
+  },
+  {
+    "name": "ride bikes",
+    "trans": [
+      "骑自行车"
+    ],
+    "usphone": "raɪd baɪks",
+    "ukphone": "raɪd baɪks"
+  },
+  {
+    "name": "aunt",
+    "trans": [
+      "姑姑；姨妈；伯母；舅妈"
+    ],
+    "usphone": "ænt",
+    "ukphone": "ɑːnt"
+  },
+  {
+    "name": "uncle",
+    "trans": [
+      "叔叔；伯伯；舅舅；姑父；姨父"
+    ],
+    "usphone": "ˈʌŋkl",
+    "ukphone": "ˈʌŋkl"
+  },
+  {
+    "name": "cousin",
+    "trans": [
+      "堂（表）兄弟；堂（表）姐妹"
+    ],
+    "usphone": "ˈkʌzn",
+    "ukphone": "ˈkʌzn"
+  },
+  {
+    "name": "she",
+    "trans": [
+      "她"
+    ],
+    "usphone": "ʃiː",
+    "ukphone": "ʃiː"
+  },
+  {
+    "name": "job",
+    "trans": [
+      "工作；职业；任务"
+    ],
+    "usphone": "dʒɑːb",
+    "ukphone": "dʒɒb"
+  },
+  {
+    "name": "doctor",
+    "trans": [
+      "医生"
+    ],
+    "usphone": "ˈdɑːktər",
+    "ukphone": "ˈdɒktə(r)"
+  },
+  {
+    "name": "worker",
+    "trans": [
+      "工人"
+    ],
+    "usphone": "ˈwɜːrkər",
+    "ukphone": "ˈwɜːkə(r)"
+  },
+  {
+    "name": "farmer",
+    "trans": [
+      "农场主；农民"
+    ],
+    "usphone": "ˈfɑːrmər",
+    "ukphone": "ˈfɑːmə(r)"
+  },
+  {
+    "name": "driver",
+    "trans": [
+      "司机"
+    ],
+    "usphone": "ˈdraɪvər",
+    "ukphone": "ˈdraɪvə(r)"
+  },
+  {
+    "name": "What's wrong",
+    "trans": [
+      "怎么了？"
+    ],
+    "usphone": "wʌts rɔːŋ",
+    "ukphone": "wɒts rɒŋ"
+  },
+  {
+    "name": "happy",
+    "trans": [
+      "高兴的；快乐的；幸福的"
+    ],
+    "usphone": "ˈhæpi",
+    "ukphone": "ˈhæpi"
+  },
+  {
+    "name": "angry",
+    "trans": [
+      "生气的"
+    ],
+    "usphone": "ˈæŋɡri",
+    "ukphone": "ˈæŋɡri"
+  },
+  {
+    "name": "tired",
+    "trans": [
+      "疲倦的；累的"
+    ],
+    "usphone": "ˈtaɪərd",
+    "ukphone": "ˈtaɪəd"
+  },
+  {
+    "name": "sad",
+    "trans": [
+      "难过的；伤心的；悲哀的"
+    ],
+    "usphone": "sæd",
+    "ukphone": "sæd"
+  },
+  {
+    "name": "farm",
+    "trans": [
+      "农场"
+    ],
+    "usphone": "fɑːrm",
+    "ukphone": "fɑːm"
+  },
+  {
+    "name": "animal",
+    "trans": [
+      "动物"
+    ],
+    "usphone": "ˈænɪml",
+    "ukphone": "ˈænɪml"
+  },
+  {
+    "name": "chicken",
+    "trans": [
+      "鸡；鸡肉"
+    ],
+    "usphone": "ˈtʃɪkɪn",
+    "ukphone": "ˈtʃɪkɪn"
+  },
+  {
+    "name": "sheep",
+    "trans": [
+      "羊；绵羊"
+    ],
+    "usphone": "ʃiːp",
+    "ukphone": "ʃiːp"
+  },
+  {
+    "name": "horse",
+    "trans": [
+      "马"
+    ],
+    "usphone": "hɔːrs",
+    "ukphone": "hɔːs"
+  },
+  {
+    "name": "cow",
+    "trans": [
+      "奶牛；母牛"
+    ],
+    "usphone": "kaʊ",
+    "ukphone": "kaʊ"
+  },
+  {
+    "name": "let's",
+    "trans": [
+      "让我们；咱们（let us 的缩写）"
+    ],
+    "usphone": "lets",
+    "ukphone": "lets"
+  },
+  {
+    "name": "go over",
+    "trans": [
+      "越过；翻过"
+    ],
+    "usphone": "ɡoʊ ˈoʊvər",
+    "ukphone": "ɡəʊ ˈəʊvə(r)"
+  },
+  {
+    "name": "hill",
+    "trans": [
+      "小山"
+    ],
+    "usphone": "hɪl",
+    "ukphone": "hɪl"
+  },
+  {
+    "name": "river",
+    "trans": [
+      "河；江"
+    ],
+    "usphone": "ˈrɪvər",
+    "ukphone": "ˈrɪvə(r)"
+  },
+  {
+    "name": "lake",
+    "trans": [
+      "湖"
+    ],
+    "usphone": "leɪk",
+    "ukphone": "leɪk"
+  },
+  {
+    "name": "forest",
+    "trans": [
+      "森林"
+    ],
+    "usphone": "ˈfɔːrɪst",
+    "ukphone": "ˈfɒrɪst"
+  },
+  {
+    "name": "boat",
+    "trans": [
+      "小船"
+    ],
+    "usphone": "boʊt",
+    "ukphone": "bəʊt"
+  },
+  {
+    "name": "spring",
+    "trans": [
+      "春天；春季"
+    ],
+    "usphone": "sprɪŋ",
+    "ukphone": "sprɪŋ"
+  },
+  {
+    "name": "summer",
+    "trans": [
+      "夏天；夏季"
+    ],
+    "usphone": "ˈsʌmər",
+    "ukphone": "ˈsʌmə(r)"
+  },
+  {
+    "name": "autumn",
+    "trans": [
+      "秋天；秋季"
+    ],
+    "usphone": "ˈɔːtəm",
+    "ukphone": "ˈɔːtəm"
+  },
+  {
+    "name": "winter",
+    "trans": [
+      "冬天；冬季"
+    ],
+    "usphone": "ˈwɪntər",
+    "ukphone": "ˈwɪntə(r)"
+  },
+  {
+    "name": "favourite",
+    "trans": [
+      "最喜欢的"
+    ],
+    "usphone": "ˈfeɪvərɪt",
+    "ukphone": "ˈfeɪvərɪt"
+  },
+  {
+    "name": "season",
+    "trans": [
+      "季节"
+    ],
+    "usphone": "ˈsiːzn",
+    "ukphone": "ˈsiːzn"
+  },
+  {
+    "name": "fly kites",
+    "trans": [
+      "放风筝"
+    ],
+    "usphone": "flaɪ kaɪts",
+    "ukphone": "flaɪ kaɪts"
+  },
+  {
+    "name": "travel",
+    "trans": [
+      "旅行；行进"
+    ],
+    "usphone": "ˈtrævl",
+    "ukphone": "ˈtrævl"
+  },
+  {
+    "name": "safe",
+    "trans": [
+      "安全的"
+    ],
+    "usphone": "seɪf",
+    "ukphone": "seɪf"
+  },
+  {
+    "name": "park",
+    "trans": [
+      "公园"
+    ],
+    "usphone": "pɑːrk",
+    "ukphone": "pɑːk"
+  },
+  {
+    "name": "by bus",
+    "trans": [
+      "乘公共汽车"
+    ],
+    "usphone": "baɪ bʌs",
+    "ukphone": "baɪ bʌs"
+  },
+  {
+    "name": "on foot",
+    "trans": [
+      "步行"
+    ],
+    "usphone": "ɑːn fʊt",
+    "ukphone": "ɒn fʊt"
+  },
+  {
+    "name": "fast",
+    "trans": [
+      "快的；快速地"
+    ],
+    "usphone": "fæst",
+    "ukphone": "fɑːst"
+  },
+  {
+    "name": "on the way",
+    "trans": [
+      "在路上"
+    ],
+    "usphone": "ɑːn ðə weɪ",
+    "ukphone": "ɒn ðə weɪ"
+  },
+  {
+    "name": "we",
+    "trans": [
+      "我们"
+    ],
+    "usphone": "wiː",
+    "ukphone": "wiː"
+  },
+  {
+    "name": "plane",
+    "trans": [
+      "飞机"
+    ],
+    "usphone": "pleɪn",
+    "ukphone": "pleɪn"
+  },
+  {
+    "name": "ship",
+    "trans": [
+      "大船；轮船"
+    ],
+    "usphone": "ʃɪp",
+    "ukphone": "ʃɪp"
+  },
+  {
+    "name": "far",
+    "trans": [
+      "远的；远"
+    ],
+    "usphone": "fɑːr",
+    "ukphone": "fɑː(r)"
+  },
+  {
+    "name": "close",
+    "trans": [
+      "关上；合上；靠近的（读作 /kləʊs/）"
+    ],
+    "usphone": "kloʊz",
+    "ukphone": "kləʊz"
+  },
+  {
+    "name": "water",
+    "trans": [
+      "水；给……浇水"
+    ],
+    "usphone": "ˈwɔːtər",
+    "ukphone": "ˈwɔːtə(r)"
+  },
+  {
+    "name": "excuse me",
+    "trans": [
+      "劳驾；打扰一下；对不起"
+    ],
+    "usphone": "ɪkˈskjuːz miː",
+    "ukphone": "ɪkˈskjuːz miː"
+  },
+  {
+    "name": "shop",
+    "trans": [
+      "商店；购物"
+    ],
+    "usphone": "ʃɑːp",
+    "ukphone": "ʃɒp"
+  },
+  {
+    "name": "walk along",
+    "trans": [
+      "沿着……走"
+    ],
+    "usphone": "wɔːk əˈlɔːŋ",
+    "ukphone": "wɔːk əˈlɒŋ"
+  },
+  {
+    "name": "street",
+    "trans": [
+      "街道；大街"
+    ],
+    "usphone": "striːt",
+    "ukphone": "striːt"
+  },
+  {
+    "name": "turn right",
+    "trans": [
+      "向右转"
+    ],
+    "usphone": "tɜːrn raɪt",
+    "ukphone": "tɜːn raɪt"
+  },
+  {
+    "name": "left",
+    "trans": [
+      "左边；左边的；向左"
+    ],
+    "usphone": "left",
+    "ukphone": "left"
+  },
+  {
+    "name": "love",
+    "trans": [
+      "喜爱；爱"
+    ],
+    "usphone": "lʌv",
+    "ukphone": "lʌv"
+  },
+  {
+    "name": "China",
+    "trans": [
+      "中国"
+    ],
+    "usphone": "ˈtʃaɪnə",
+    "ukphone": "ˈtʃaɪnə"
+  },
+  {
+    "name": "star",
+    "trans": [
+      "星星；明星"
+    ],
+    "usphone": "stɑːr",
+    "ukphone": "stɑː(r)"
+  },
+  {
+    "name": "sea",
+    "trans": [
+      "海；海洋"
+    ],
+    "usphone": "siː",
+    "ukphone": "siː"
+  },
+  {
+    "name": "sky",
+    "trans": [
+      "天空"
+    ],
+    "usphone": "skaɪ",
+    "ukphone": "skaɪ"
+  },
+  {
+    "name": "green",
+    "trans": [
+      "绿色；绿色的"
+    ],
+    "usphone": "ɡriːn",
+    "ukphone": "ɡriːn"
+  },
+  {
+    "name": "pink",
+    "trans": [
+      "粉红色；粉红色的"
+    ],
+    "usphone": "pɪŋk",
+    "ukphone": "pɪŋk"
+  },
+  {
+    "name": "Mrs",
+    "trans": [
+      "夫人；太太"
+    ],
+    "usphone": "ˈmɪsɪz",
+    "ukphone": "ˈmɪsɪz"
+  },
+  {
+    "name": "some",
+    "trans": [
+      "一些"
+    ],
+    "usphone": "sʌm",
+    "ukphone": "sʌm"
+  },
+  {
+    "name": "fish",
+    "trans": [
+      "鱼；鱼肉"
+    ],
+    "usphone": "fɪʃ",
+    "ukphone": "fɪʃ"
+  },
+  {
+    "name": "meat",
+    "trans": [
+      "肉"
+    ],
+    "usphone": "miːt",
+    "ukphone": "miːt"
+  },
+  {
+    "name": "tofu",
+    "trans": [
+      "豆腐"
+    ],
+    "usphone": "ˈtoʊfuː",
+    "ukphone": "ˈtəʊfuː"
+  },
+  {
+    "name": "vegetable",
+    "trans": [
+      "蔬菜"
+    ],
+    "usphone": "ˈvedʒtəbl",
+    "ukphone": "ˈvedʒtəbl"
+  },
+  {
+    "name": "Chinese",
+    "trans": [
+      "语文；中文；中国的；中国人的"
+    ],
+    "usphone": "ˌtʃaɪˈniːz",
+    "ukphone": "ˌtʃaɪˈniːz"
+  },
+  {
+    "name": "food",
+    "trans": [
+      "食物；食品"
+    ],
+    "usphone": "fuːd",
+    "ukphone": "fuːd"
+  },
+  {
+    "name": "homeland",
+    "trans": [
+      "祖国；家乡"
+    ],
+    "usphone": "ˈhoʊmlænd",
+    "ukphone": "ˈhəʊmlænd"
+  },
+  {
+    "name": "the Great Wall",
+    "trans": [
+      "长城"
+    ],
+    "usphone": "ðə ɡreɪt wɔːl",
+    "ukphone": "ðə ɡreɪt wɔːl"
+  },
+  {
+    "name": "city",
+    "trans": [
+      "城市"
+    ],
+    "usphone": "ˈsɪti",
+    "ukphone": "ˈsɪti"
+  },
+  {
+    "name": "place",
+    "trans": [
+      "地方；场所"
+    ],
+    "usphone": "pleɪs",
+    "ukphone": "pleɪs"
+  },
+  {
+    "name": "lots of",
+    "trans": [
+      "许多；大量"
+    ],
+    "usphone": "lɑːts əv",
+    "ukphone": "lɒts əv"
+  }
+]

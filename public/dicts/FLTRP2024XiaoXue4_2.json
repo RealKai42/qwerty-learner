@@ -1,0 +1,890 @@
+[
+  {
+    "name": "doctor",
+    "trans": [
+      "医生"
+    ],
+    "usphone": "ˈdɑːktər",
+    "ukphone": "ˈdɒktə(r)"
+  },
+  {
+    "name": "fireman",
+    "trans": [
+      "消防员"
+    ],
+    "usphone": "ˈfaɪərmən",
+    "ukphone": "ˈfaɪəmən"
+  },
+  {
+    "name": "farmer",
+    "trans": [
+      "农场主；农民"
+    ],
+    "usphone": "ˈfɑːrmər",
+    "ukphone": "ˈfɑːmə(r)"
+  },
+  {
+    "name": "cook",
+    "trans": [
+      "做饭；烹饪；厨师"
+    ],
+    "usphone": "kʊk",
+    "ukphone": "kʊk"
+  },
+  {
+    "name": "police",
+    "trans": [
+      "警察；警方"
+    ],
+    "usphone": "pəˈliːs",
+    "ukphone": "pəˈliːs"
+  },
+  {
+    "name": "police officer",
+    "trans": [
+      "警察；警员"
+    ],
+    "usphone": "pəˈliːs ˈɑːfɪsər",
+    "ukphone": "pəˈliːs ˈɒfɪsə(r)"
+  },
+  {
+    "name": "station",
+    "trans": [
+      "站；车站；局"
+    ],
+    "usphone": "ˈsteɪʃn",
+    "ukphone": "ˈsteɪʃ(ə)n"
+  },
+  {
+    "name": "police station",
+    "trans": [
+      "警察局；派出所"
+    ],
+    "usphone": "pəˈliːs ˈsteɪʃn",
+    "ukphone": "pəˈliːs ˈsteɪʃ(ə)n"
+  },
+  {
+    "name": "often",
+    "trans": [
+      "经常；常常"
+    ],
+    "usphone": "ˈɔːfn",
+    "ukphone": "ˈɒfn"
+  },
+  {
+    "name": "field",
+    "trans": [
+      "田地；田野；场地"
+    ],
+    "usphone": "fiːld",
+    "ukphone": "fiːld"
+  },
+  {
+    "name": "painter",
+    "trans": [
+      "画家"
+    ],
+    "usphone": "ˈpeɪntər",
+    "ukphone": "ˈpeɪntə(r)"
+  },
+  {
+    "name": "use",
+    "trans": [
+      "使用；利用"
+    ],
+    "usphone": "juːz",
+    "ukphone": "juːz"
+  },
+  {
+    "name": "brush",
+    "trans": [
+      "刷子；画笔；刷"
+    ],
+    "usphone": "brʌʃ",
+    "ukphone": "brʌʃ"
+  },
+  {
+    "name": "scientist",
+    "trans": [
+      "科学家"
+    ],
+    "usphone": "ˈsaɪəntɪst",
+    "ukphone": "ˈsaɪəntɪst"
+  },
+  {
+    "name": "writer",
+    "trans": [
+      "作家；作者"
+    ],
+    "usphone": "ˈraɪtər",
+    "ukphone": "ˈraɪtə(r)"
+  },
+  {
+    "name": "worker",
+    "trans": [
+      "工人"
+    ],
+    "usphone": "ˈwɜːrkər",
+    "ukphone": "ˈwɜːkə(r)"
+  },
+  {
+    "name": "aunt",
+    "trans": [
+      "姑姑；姨妈；伯母；舅妈"
+    ],
+    "usphone": "ænt",
+    "ukphone": "ɑːnt"
+  },
+  {
+    "name": "night",
+    "trans": [
+      "夜晚；晚上"
+    ],
+    "usphone": "naɪt",
+    "ukphone": "naɪt"
+  },
+  {
+    "name": "owl",
+    "trans": [
+      "猫头鹰"
+    ],
+    "usphone": "aʊl",
+    "ukphone": "aʊl"
+  },
+  {
+    "name": "night owl",
+    "trans": [
+      "夜猫子（喜欢熬夜的人）"
+    ],
+    "usphone": "naɪt aʊl",
+    "ukphone": "naɪt aʊl"
+  },
+  {
+    "name": "driver",
+    "trans": [
+      "司机"
+    ],
+    "usphone": "ˈdraɪvər",
+    "ukphone": "ˈdraɪvə(r)"
+  },
+  {
+    "name": "taxi",
+    "trans": [
+      "出租车"
+    ],
+    "usphone": "ˈtæksi",
+    "ukphone": "ˈtæksi"
+  },
+  {
+    "name": "safe",
+    "trans": [
+      "安全的"
+    ],
+    "usphone": "seɪf",
+    "ukphone": "seɪf"
+  },
+  {
+    "name": "nurse",
+    "trans": [
+      "护士"
+    ],
+    "usphone": "nɜːrs",
+    "ukphone": "nɜːs"
+  },
+  {
+    "name": "light",
+    "trans": [
+      "光；灯；照亮；轻的"
+    ],
+    "usphone": "laɪt",
+    "ukphone": "laɪt"
+  },
+  {
+    "name": "uncle",
+    "trans": [
+      "叔叔；伯伯；舅舅；姑父；姨父"
+    ],
+    "usphone": "ˈʌŋkl",
+    "ukphone": "ˈʌŋkl"
+  },
+  {
+    "name": "bake",
+    "trans": [
+      "烘烤；焙"
+    ],
+    "usphone": "beɪk",
+    "ukphone": "beɪk"
+  },
+  {
+    "name": "bee",
+    "trans": [
+      "蜜蜂"
+    ],
+    "usphone": "biː",
+    "ukphone": "biː"
+  },
+  {
+    "name": "same",
+    "trans": [
+      "相同的"
+    ],
+    "usphone": "seɪm",
+    "ukphone": "seɪm"
+  },
+  {
+    "name": "sound",
+    "trans": [
+      "声音；听起来"
+    ],
+    "usphone": "saʊnd",
+    "ukphone": "saʊnd"
+  },
+  {
+    "name": "postman",
+    "trans": [
+      "邮递员"
+    ],
+    "usphone": "ˈpoʊstmən",
+    "ukphone": "ˈpəʊs(t)mən"
+  },
+  {
+    "name": "life",
+    "trans": [
+      "生活；生命"
+    ],
+    "usphone": "laɪf",
+    "ukphone": "laɪf"
+  },
+  {
+    "name": "mountain",
+    "trans": [
+      "山；高山"
+    ],
+    "usphone": "ˈmaʊntn",
+    "ukphone": "ˈmaʊntən"
+  },
+  {
+    "name": "laugh",
+    "trans": [
+      "笑；大笑"
+    ],
+    "usphone": "læf",
+    "ukphone": "lɑːf"
+  },
+  {
+    "name": "sad",
+    "trans": [
+      "难过的；伤心的；悲哀的"
+    ],
+    "usphone": "sæd",
+    "ukphone": "sæd"
+  },
+  {
+    "name": "scared",
+    "trans": [
+      "害怕的；恐惧的"
+    ],
+    "usphone": "skerd",
+    "ukphone": "skeəd"
+  },
+  {
+    "name": "angry",
+    "trans": [
+      "生气的"
+    ],
+    "usphone": "ˈæŋɡri",
+    "ukphone": "ˈæŋɡri"
+  },
+  {
+    "name": "excited",
+    "trans": [
+      "兴奋的；激动的"
+    ],
+    "usphone": "ɪkˈsaɪtɪd",
+    "ukphone": "ɪkˈsaɪtɪd"
+  },
+  {
+    "name": "opera",
+    "trans": [
+      "歌剧"
+    ],
+    "usphone": "ˈɑːprə",
+    "ukphone": "ˈɒprə"
+  },
+  {
+    "name": "next",
+    "trans": [
+      "下一个的；接下来的"
+    ],
+    "usphone": "nekst",
+    "ukphone": "nekst"
+  },
+  {
+    "name": "cough",
+    "trans": [
+      "咳嗽"
+    ],
+    "usphone": "kɔːf",
+    "ukphone": "kɒf"
+  },
+  {
+    "name": "better",
+    "trans": [
+      "更好的；（健康状况）好转的"
+    ],
+    "usphone": "ˈbetər",
+    "ukphone": "ˈbetə(r)"
+  },
+  {
+    "name": "gift",
+    "trans": [
+      "礼物"
+    ],
+    "usphone": "ɡɪft",
+    "ukphone": "ɡɪft"
+  },
+  {
+    "name": "model",
+    "trans": [
+      "模型；模特"
+    ],
+    "usphone": "ˈmɑːdl",
+    "ukphone": "ˈmɒdl"
+  },
+  {
+    "name": "shout",
+    "trans": [
+      "喊叫；大声说"
+    ],
+    "usphone": "ʃaʊt",
+    "ukphone": "ʃaʊt"
+  },
+  {
+    "name": "should",
+    "trans": [
+      "应该；应当"
+    ],
+    "usphone": "ʃʊd",
+    "ukphone": "ʃʊd"
+  },
+  {
+    "name": "feeling",
+    "trans": [
+      "感觉；感情"
+    ],
+    "usphone": "ˈfiːlɪŋ",
+    "ukphone": "ˈfiːlɪŋ"
+  },
+  {
+    "name": "huge",
+    "trans": [
+      "巨大的"
+    ],
+    "usphone": "hjuːdʒ",
+    "ukphone": "hjuːdʒ"
+  },
+  {
+    "name": "worried",
+    "trans": [
+      "担心的；焦虑的"
+    ],
+    "usphone": "ˈwɜːrid",
+    "ukphone": "ˈwʌrid"
+  },
+  {
+    "name": "street",
+    "trans": [
+      "街道；大街"
+    ],
+    "usphone": "striːt",
+    "ukphone": "striːt"
+  },
+  {
+    "name": "hit",
+    "trans": [
+      "打；击；碰撞"
+    ],
+    "usphone": "hɪt",
+    "ukphone": "hɪt"
+  },
+  {
+    "name": "talent",
+    "trans": [
+      "天赋；才能"
+    ],
+    "usphone": "ˈtælənt",
+    "ukphone": "ˈtælənt"
+  },
+  {
+    "name": "act",
+    "trans": [
+      "扮演；表演；行动"
+    ],
+    "usphone": "ækt",
+    "ukphone": "ækt"
+  },
+  {
+    "name": "magic",
+    "trans": [
+      "魔术；魔法"
+    ],
+    "usphone": "ˈmædʒɪk",
+    "ukphone": "ˈmædʒɪk"
+  },
+  {
+    "name": "shine",
+    "trans": [
+      "发光；闪耀；表现出众"
+    ],
+    "usphone": "ʃaɪn",
+    "ukphone": "ʃaɪn"
+  },
+  {
+    "name": "puzzle",
+    "trans": [
+      "拼图；谜题"
+    ],
+    "usphone": "ˈpʌzl",
+    "ukphone": "ˈpʌz(ə)l"
+  },
+  {
+    "name": "dancer",
+    "trans": [
+      "舞蹈演员；跳舞的人"
+    ],
+    "usphone": "ˈdænsər",
+    "ukphone": "ˈdɑːnsə(r)"
+  },
+  {
+    "name": "win",
+    "trans": [
+      "赢；获胜"
+    ],
+    "usphone": "wɪn",
+    "ukphone": "wɪn"
+  },
+  {
+    "name": "just",
+    "trans": [
+      "只是；就；刚刚"
+    ],
+    "usphone": "dʒʌst",
+    "ukphone": "dʒʌst"
+  },
+  {
+    "name": "boy",
+    "trans": [
+      "男孩；儿子"
+    ],
+    "usphone": "bɔɪ",
+    "ukphone": "bɔɪ"
+  },
+  {
+    "name": "slowly",
+    "trans": [
+      "慢慢地；缓慢地"
+    ],
+    "usphone": "ˈsloʊli",
+    "ukphone": "ˈsləʊli"
+  },
+  {
+    "name": "seed",
+    "trans": [
+      "种子"
+    ],
+    "usphone": "siːd",
+    "ukphone": "siːd"
+  },
+  {
+    "name": "earth",
+    "trans": [
+      "泥土；土壤；地球"
+    ],
+    "usphone": "ɜːrθ",
+    "ukphone": "ɜːθ"
+  },
+  {
+    "name": "root",
+    "trans": [
+      "根"
+    ],
+    "usphone": "ruːt",
+    "ukphone": "ruːt"
+  },
+  {
+    "name": "stem",
+    "trans": [
+      "（植物的）茎；梗"
+    ],
+    "usphone": "stem",
+    "ukphone": "stem"
+  },
+  {
+    "name": "thin",
+    "trans": [
+      "瘦的；细的；薄的"
+    ],
+    "usphone": "θɪn",
+    "ukphone": "θɪn"
+  },
+  {
+    "name": "leaf",
+    "trans": [
+      "叶子（复数 leaves）"
+    ],
+    "usphone": "liːf",
+    "ukphone": "liːf"
+  },
+  {
+    "name": "dig",
+    "trans": [
+      "挖；掘"
+    ],
+    "usphone": "dɪɡ",
+    "ukphone": "dɪɡ"
+  },
+  {
+    "name": "sunflower",
+    "trans": [
+      "向日葵"
+    ],
+    "usphone": "ˈsʌnflaʊər",
+    "ukphone": "ˈsʌnflaʊə(r)"
+  },
+  {
+    "name": "plant",
+    "trans": [
+      "植物；种植"
+    ],
+    "usphone": "plænt",
+    "ukphone": "plɑːnt"
+  },
+  {
+    "name": "dream",
+    "trans": [
+      "梦；梦想"
+    ],
+    "usphone": "driːm",
+    "ukphone": "driːm"
+  },
+  {
+    "name": "sleep",
+    "trans": [
+      "睡觉；睡眠"
+    ],
+    "usphone": "sliːp",
+    "ukphone": "sliːp"
+  },
+  {
+    "name": "will",
+    "trans": [
+      "将；将要；会"
+    ],
+    "usphone": "wɪl",
+    "ukphone": "wɪl"
+  },
+  {
+    "name": "true",
+    "trans": [
+      "真的；真实的"
+    ],
+    "usphone": "truː",
+    "ukphone": "truː"
+  },
+  {
+    "name": "come true",
+    "trans": [
+      "实现，成为现实"
+    ],
+    "usphone": "kʌm truː",
+    "ukphone": "kʌm truː"
+  },
+  {
+    "name": "paper",
+    "trans": [
+      "纸"
+    ],
+    "usphone": "ˈpeɪpər",
+    "ukphone": "ˈpeɪpə(r)"
+  },
+  {
+    "name": "drama",
+    "trans": [
+      "戏剧"
+    ],
+    "usphone": "ˈdrɑːmə",
+    "ukphone": "ˈdrɑːmə"
+  },
+  {
+    "name": "trip",
+    "trans": [
+      "旅行；出行"
+    ],
+    "usphone": "trɪp",
+    "ukphone": "trɪp"
+  },
+  {
+    "name": "fair",
+    "trans": [
+      "集市；义卖会；公平的"
+    ],
+    "usphone": "fer",
+    "ukphone": "feə(r)"
+  },
+  {
+    "name": "festival",
+    "trans": [
+      "节日；（艺术等的）会演"
+    ],
+    "usphone": "ˈfestəvl",
+    "ukphone": "ˈfestəvl"
+  },
+  {
+    "name": "horn",
+    "trans": [
+      "（动物的）角；喇叭"
+    ],
+    "usphone": "hɔːrn",
+    "ukphone": "hɔːn"
+  },
+  {
+    "name": "dot",
+    "trans": [
+      "点；小圆点"
+    ],
+    "usphone": "dɑːt",
+    "ukphone": "dɒt"
+  },
+  {
+    "name": "raindrop",
+    "trans": [
+      "雨点；雨滴"
+    ],
+    "usphone": "ˈreɪndrɑːp",
+    "ukphone": "ˈreɪndrɒp"
+  },
+  {
+    "name": "more",
+    "trans": [
+      "更多的；更多"
+    ],
+    "usphone": "mɔːr",
+    "ukphone": "mɔː(r)"
+  },
+  {
+    "name": "special",
+    "trans": [
+      "特殊的；特别的"
+    ],
+    "usphone": "ˈspeʃl",
+    "ukphone": "ˈspeʃ(ə)l"
+  },
+  {
+    "name": "keeper",
+    "trans": [
+      "看守人；饲养员"
+    ],
+    "usphone": "ˈkiːpər",
+    "ukphone": "ˈkiːpə(r)"
+  },
+  {
+    "name": "hey",
+    "trans": [
+      "嘿；喂"
+    ],
+    "usphone": "heɪ",
+    "ukphone": "heɪ"
+  },
+  {
+    "name": "lovely",
+    "trans": [
+      "可爱的；美好的"
+    ],
+    "usphone": "ˈlʌvli",
+    "ukphone": "ˈlʌvli"
+  },
+  {
+    "name": "student",
+    "trans": [
+      "学生"
+    ],
+    "usphone": "ˈstuːdnt",
+    "ukphone": "ˈstjuːdnt"
+  },
+  {
+    "name": "culture",
+    "trans": [
+      "文化"
+    ],
+    "usphone": "ˈkʌltʃər",
+    "ukphone": "ˈkʌltʃə(r)"
+  },
+  {
+    "name": "hour",
+    "trans": [
+      "小时"
+    ],
+    "usphone": "ˈaʊər",
+    "ukphone": "ˈaʊə(r)"
+  },
+  {
+    "name": "note",
+    "trans": [
+      "笔记；便条"
+    ],
+    "usphone": "noʊt",
+    "ukphone": "nəʊt"
+  },
+  {
+    "name": "vote",
+    "trans": [
+      "选票；投票"
+    ],
+    "usphone": "voʊt",
+    "ukphone": "vəʊt"
+  },
+  {
+    "name": "design",
+    "trans": [
+      "设计"
+    ],
+    "usphone": "dɪˈzaɪn",
+    "ukphone": "dɪˈzaɪn"
+  },
+  {
+    "name": "hometown",
+    "trans": [
+      "家乡；故乡"
+    ],
+    "usphone": "ˈhoʊmtaʊn",
+    "ukphone": "ˈhəʊmtaʊn"
+  },
+  {
+    "name": "T-shirt",
+    "trans": [
+      "T恤衫"
+    ],
+    "usphone": "ˈtiː ʃɜːrt",
+    "ukphone": "ˈtiː ʃɜːt"
+  },
+  {
+    "name": "skirt",
+    "trans": [
+      "裙子；半身裙"
+    ],
+    "usphone": "skɜːrt",
+    "ukphone": "skɜːt"
+  },
+  {
+    "name": "shorts",
+    "trans": [
+      "短裤"
+    ],
+    "usphone": "ʃɔːrts",
+    "ukphone": "ʃɔːts"
+  },
+  {
+    "name": "shirt",
+    "trans": [
+      "衬衫"
+    ],
+    "usphone": "ʃɜːrt",
+    "ukphone": "ʃɜːt"
+  },
+  {
+    "name": "trousers",
+    "trans": [
+      "裤子"
+    ],
+    "usphone": "ˈtraʊzərz",
+    "ukphone": "ˈtraʊzəz"
+  },
+  {
+    "name": "scarf",
+    "trans": [
+      "围巾"
+    ],
+    "usphone": "skɑːrf",
+    "ukphone": "skɑːf"
+  },
+  {
+    "name": "sweater",
+    "trans": [
+      "毛衣"
+    ],
+    "usphone": "ˈswetər",
+    "ukphone": "ˈswetə(r)"
+  },
+  {
+    "name": "dress",
+    "trans": [
+      "连衣裙"
+    ],
+    "usphone": "dres",
+    "ukphone": "dres"
+  },
+  {
+    "name": "party",
+    "trans": [
+      "聚会；派对"
+    ],
+    "usphone": "ˈpɑːrti",
+    "ukphone": "ˈpɑːti"
+  },
+  {
+    "name": "dressmaker",
+    "trans": [
+      "裁缝"
+    ],
+    "usphone": "ˈdresmeɪkər",
+    "ukphone": "ˈdresmeɪkə(r)"
+  },
+  {
+    "name": "wrong",
+    "trans": [
+      "错误的；不正确的；有问题的"
+    ],
+    "usphone": "rɔːŋ",
+    "ukphone": "rɒŋ"
+  },
+  {
+    "name": "clever",
+    "trans": [
+      "聪明的"
+    ],
+    "usphone": "ˈklevər",
+    "ukphone": "ˈklevə(r)"
+  },
+  {
+    "name": "whale",
+    "trans": [
+      "鲸"
+    ],
+    "usphone": "weɪl",
+    "ukphone": "weɪl"
+  },
+  {
+    "name": "Mr",
+    "trans": [
+      "先生"
+    ],
+    "usphone": "ˈmɪstər",
+    "ukphone": "ˈmɪstə(r)"
+  },
+  {
+    "name": "uniform",
+    "trans": [
+      "制服；校服"
+    ],
+    "usphone": "ˈjuːnɪfɔːrm",
+    "ukphone": "ˈjuːnɪfɔːm"
+  },
+  {
+    "name": "robe",
+    "trans": [
+      "长袍"
+    ],
+    "usphone": "roʊb",
+    "ukphone": "rəʊb"
+  }
+]

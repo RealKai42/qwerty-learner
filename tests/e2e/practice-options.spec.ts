@@ -251,7 +251,7 @@ test('Backspace never leaves the practice', async ({ page }) => {
 test.describe('part of speech in CET-4', () => {
   test('every meaning has one, also in the built-in first chapter', async ({ page }) => {
     const words: { name: string; trans: string[] }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8'))
-    expect(words.filter(({ trans }) => !trans.every((meaning) => / \([a-z]+(&[a-z]+)*\.\)$/.test(meaning)))).toEqual([])
+    expect(words.filter(({ trans }) => !trans.every((meaning) => /^[a-z]+\.( & [a-z]+\.)* \S/.test(meaning)))).toEqual([])
 
     await start(page, 'cancel')
     await expect(page.getByText(words[0].trans.join('；'), { exact: true }).first()).toBeVisible()
@@ -278,7 +278,7 @@ test.describe('part of speech in CET-4', () => {
     await start(page, 'cancel')
     await type(page, 'cancel')
     await expect.poll(() => readWord(page)).toBe('explosive')
-    await page.getByText('爆炸的； 极易引起争论的 (adj.)；炸药 (n.)', { exact: true }).locator('..').getByRole('button').click()
+    await page.getByText('adj. 爆炸的； 极易引起争论的；n. 炸药', { exact: true }).locator('..').getByRole('button').click()
     const spoken = () => page.evaluate(() => (window as Window & { __spoken?: string[] }).__spoken?.at(-1))
     await expect.poll(spoken).toBe('爆炸的； 极易引起争论的；炸药')
   })

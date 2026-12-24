@@ -3,6 +3,7 @@ import HintSwitcher from './components/HintSwitcher'
 import Practice from './components/Practice'
 import Results from './components/Results'
 import SentenceSetting from './components/SentenceSetting'
+import VoiceNotice from './components/VoiceNotice'
 import type { Session } from './session'
 import { getItems } from './session'
 import { useReadAloud } from './useReadAloud'
@@ -29,7 +30,7 @@ import { saveSentence, saveUnsavedSentences } from '@/utils/db/sentences'
 import { withHotkey } from '@/utils/hotkeys'
 import { countDueTomorrow } from '@/utils/review/sentences'
 import { useAtom, useAtomValue } from 'jotai'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocation, useNavigate } from 'react-router-dom'
 import IconVolume from '~icons/tabler/volume'
@@ -60,7 +61,18 @@ export default function SentencePage() {
 
   const { book, hasFailed, retry: reload } = useSentenceBook(dictId)
   const { state, nextGroup, goToGroup, finish, retry } = useSession({ dictId, book, hint, chosenChapter })
-  const readAloud = useReadAloud()
+  const voice = useReadAloud()
+  const [hasAskedForVoice, setHasAskedForVoice] = useState(false)
+  const readAloud = useMemo(
+    () => ({
+      ...voice,
+      readCurrent: () => {
+        setHasAskedForVoice(true)
+        voice.readCurrent()
+      },
+    }),
+    [voice],
+  )
 
   const [result, setResult] = useState<{ session: Session; dueTomorrow?: number }>()
   const session = state?.prepared.session
@@ -87,7 +99,7 @@ export default function SentencePage() {
   }
 
   const onFinish = async (finished: Session) => {
-    readAloud.stop()
+    readAloud.stopSentence()
     finish(finished)
     setResult({ session: finished })
     const dueTomorrow = countDueTomorrow(await readHistory())
@@ -146,6 +158,7 @@ export default function SentencePage() {
       )}
       {/* The records matter more than the place. */}
       {!hasSaveFailed && <SaveFailureNotice />}
+      {isTyping && <VoiceNotice isAsked={hasAskedForVoice} onClose={() => setHasAskedForVoice(false)} />}
       <div className="relative flex min-h-0 w-full flex-1 flex-col items-center">
         <PracticeSidebar />
         {hasFailed ? (
