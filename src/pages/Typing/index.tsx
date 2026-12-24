@@ -24,6 +24,7 @@ import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
+import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
 import { useEffect, useLayoutEffect, useRef } from 'react'
@@ -152,7 +153,10 @@ const App: React.FC = () => {
   useEffect(() => {
     if (isLoadingDict) return
     // The practice comes first: its words are there, and the first pronunciation has had time to start.
-    const timer = window.setTimeout(preloadPages, 1000)
+    const timer = window.setTimeout(() => {
+      preloadPages()
+      moveMisfiledRecords().catch((error) => console.error('整理练习记录时出错：', error))
+    }, 1000)
     return () => window.clearTimeout(timer)
   }, [isLoadingDict])
 
