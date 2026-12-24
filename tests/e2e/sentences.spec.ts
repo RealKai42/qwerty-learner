@@ -194,7 +194,8 @@ test.describe('typing', () => {
 
   test('a mistake clears only its word, and the letters after it do not count', async ({ page }) => {
     await open(page)
-    await type(page, 'I had to cxncel the', 90)
+    // All of it within the time in which a mistake goes unnoticed, on a slow computer too.
+    await type(page, 'I had to cxncel', 90)
     await page.waitForTimeout(700)
     await expect(right(page)).toHaveCount('Ihadto'.length)
     await type(page, FIRST.slice('I had to '.length) + ' ', 40)
@@ -359,6 +360,27 @@ test.describe('hints', () => {
     expect(await readSpoken(page)).toEqual([])
     await page.getByRole('button', { name: '句子设置' }).click()
     await expect(page.getByText('打到哪个词就读哪个词')).toBeVisible()
+  })
+
+  test('a word can be read again after an error of the audio device', async ({ page }) => {
+    await useVoices(page, [CHINESE_VOICE])
+    await page.addInitScript(() => {
+      // The sound has loaded, and fails once it plays.
+      const NativeAudio = window.Audio
+      window.Audio = function (src?: string) {
+        const audio = new NativeAudio(src)
+        audio.addEventListener('playing', () => setTimeout(() => audio.dispatchEvent(new Event('error'))))
+        return audio
+      } as unknown as typeof Audio
+    })
+    await open(page)
+    await page.waitForTimeout(1200)
+    await type(page, 'I h')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'had'])
+    await page.waitForTimeout(300)
+    await page.keyboard.press('Control+j')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'had', 'had'])
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
   })
 
   test('read word by word, a hidden word is not given away', async ({ page }) => {

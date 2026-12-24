@@ -66,6 +66,12 @@ function getClip(word: string, isBritish: boolean): Clip {
     if (waiting?.clip === clip) waiting.onSettled()
   }
   audio.onerror = () => {
+    // It has loaded, so Youdao has the word, but the audio device fails. The element is of no use until it loads again.
+    if (clip.isLoaded) {
+      if (playing === clip) playing = undefined
+      release(clip)
+      return
+    }
     clip.isLoaded = false
     clip.failedAt = Date.now()
     if (waiting?.clip === clip) waiting.onSettled()
@@ -130,7 +136,8 @@ export function playWord(word: string, { volume, rate, isBritish }: PlayOptions,
     if (last && index === 0 && last !== clip && !last.audio.paused) {
       const timer = window.setTimeout(() => {
         endTimers.delete(timer)
-        if (playing !== last) rewind(last)
+        // The element may belong to another word by now.
+        if (playing !== last && clips.get(last.key) === last) rewind(last)
       }, OVERLAP / rate)
       endTimers.add(timer)
     }
