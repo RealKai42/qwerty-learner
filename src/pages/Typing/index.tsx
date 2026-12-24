@@ -117,15 +117,13 @@ const App: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [words])
 
-  useEffect(() => {
-    // 当用户完成章节后且完成 word Record 数据保存，记录 chapter Record 数据,
-    if (state.isFinished && !state.isSavingRecord) {
-      chapterLogUploader()
-      saveChapterRecord(state)
-    }
-
+  // A layout effect, so that Enter right after the last letter does not open the next chapter first.
+  useLayoutEffect(() => {
+    if (!state.isFinished) return
+    saveChapterRecord(state)
+    chapterLogUploader()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.isFinished, state.isSavingRecord])
+  }, [state.isFinished])
 
   // The part of a second that a pause cuts off counts after it. Many short pauses would raise the speed otherwise.
   const unfinishedSecondRef = useRef(0)

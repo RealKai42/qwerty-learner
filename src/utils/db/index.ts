@@ -46,6 +46,18 @@ db.reviewRecords.mapToClass(ReviewRecord)
 // All queries wait for this, so that the error book and the review see these mistakes at once.
 db.on('ready', () => saveInterruptedWords((records) => db.wordRecords.bulkAdd(records)))
 
+/** The words that the database has not confirmed yet. Each gives its id, or `undefined` when it was not saved. */
+const savingWords = new Set<Promise<number | undefined>>()
+
+async function addChapterRecord(record: ChapterRecord) {
+  // Not after the last words: the user can go on or close the page before they are confirmed.
+  const words = Array.from(savingWords)
+  const id = await db.chapterRecords.add(record)
+  const wordIds = (await Promise.all(words)).filter((wordId): wordId is number => wordId !== undefined)
+  const newIds = wordIds.filter((wordId) => !record.wordRecordIds.includes(wordId))
+  if (newIds.length > 0) await db.chapterRecords.update(id, { wordRecordIds: [...record.wordRecordIds, ...newIds] })
+}
+
 export function useSaveChapterRecord() {
   const currentChapter = useAtomValue(currentChapterAtom)
   const isRevision = useAtomValue(isReviewModeAtom)
@@ -70,7 +82,7 @@ export function useSaveChapterRecord() {
         words.length,
         wordRecordIds ?? [],
       )
-      db.chapterRecords.add(chapterRecord)
+      addChapterRecord(chapterRecord).catch((error) => console.error('保存章节记录时出错：', error))
     },
     [currentChapter, dictID, isRevision],
   )
@@ -135,14 +147,15 @@ export function useSaveWordRecord() {
 
   return useCallback(
     async (wordRecord: WordRecord) => {
-      let dbID = -1
-      try {
-        dbID = await db.wordRecords.add(wordRecord)
-      } catch (e) {
-        console.error(e)
-      }
+      const saving = db.wordRecords.add(wordRecord).catch((error) => {
+        console.error('保存单词记录时出错：', error)
+        return undefined
+      })
+      savingWords.add(saving)
+      const id = await saving
+      savingWords.delete(saving)
       if (dispatch) {
-        dbID > 0 && dispatch({ type: TypingStateActionType.ADD_WORD_RECORD_ID, payload: dbID })
+        if (id !== undefined) dispatch({ type: TypingStateActionType.ADD_WORD_RECORD_ID, payload: id })
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
       }
     },
