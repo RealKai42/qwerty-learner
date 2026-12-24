@@ -2,11 +2,13 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON } from '@/components/ui/styles'
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryNameParts } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
+import { blurUnlessTabbed } from '@/utils/hotkeys'
 import range from '@/utils/range'
 import { Listbox, Transition } from '@headlessui/react'
 import { useAtom, useAtomValue } from 'jotai'
@@ -31,6 +33,7 @@ export const DictChapterButton = () => {
   const isDailyReview = currentDictInfo.id === DAILY_REVIEW_ID
   const { previous, goBack } = useListPractice()
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const nextPageState = useNextPageState()
 
   const chooseChapter = (chapter: number) => {
     setCurrentChapter(chapter)
@@ -50,7 +53,7 @@ export const DictChapterButton = () => {
   return (
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
-        <NavLink className={CHIP} to="/gallery">
+        <NavLink className={CHIP} to="/gallery" state={nextPageState}>
           <span className="flex min-w-0 max-w-[9rem] whitespace-pre lg:max-w-[16rem]">
             <span className="min-w-0 truncate">{set}</span>
             {volume && <span className="shrink-0">{volume}</span>}
@@ -60,8 +63,7 @@ export const DictChapterButton = () => {
           <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
         </NavLink>
       </Tooltip>
-      {/* The review has one chapter, and no page of its own that leads back. */}
-      {isDailyReview && previous && <BackToDictionaryButton name={previous.name} shortText={t('dailyReview.back')} onClick={goBack} />}
+      {previous && <BackToDictionaryButton name={previous.name} shortText={t('dailyReview.back')} onClick={goBack} />}
       {!isReviewMode && !isDailyReview && (
         <Tooltip content={t('header.switchChapter')} placement="bottom" className="shrink-0">
           <Listbox value={currentChapter} onChange={chooseChapter}>
@@ -69,7 +71,7 @@ export const DictChapterButton = () => {
               <>
                 {open && <PausePractice wasTypingRef={wasTypingRef} />}
                 {/* A focused button would take the next Space or Enter from the practice. */}
-                <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
+                <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => blurUnlessTabbed(e.target)} className={CHIP}>
                   <span>{getChapterName(currentDictInfo, currentChapter)}</span>
                   <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
                 </Listbox.Button>

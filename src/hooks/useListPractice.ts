@@ -1,6 +1,7 @@
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { keepChapterPlace } from '@/store/chapterPlaces'
 import { currentPlaceAtom, saveCurrentPlaceAtom } from '@/store/dictPlaceAtom'
 import type { PracticeListId, PracticeWord } from '@/store/wordBookAtom'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
@@ -28,6 +29,7 @@ export function useListPractice() {
       setReviewModeInfo((old) => ({ ...old, isReviewMode: false }))
       setCurrentDictId(dictId)
       setCurrentChapter(chapter)
+      keepChapterPlace(progress)
       // Without this, a new practice would continue at the position of the last one.
       setProgress(progress)
       navigate('/')
@@ -48,9 +50,19 @@ export function useListPractice() {
     [currentPlace, open, saveCurrentPlace, setPractice],
   )
 
+  // On a page, the progress is read from the storage after the first render.
+  const progress = useAtomValue(chapterProgressAtom)
+  const currentChapter = useAtomValue(currentChapterAtom)
+  /** Whether the user is in the middle of the words of this list. */
+  const isUnfinished = useCallback(
+    (listId: PracticeListId) => currentDictId === listId && (currentChapter > 0 || (progress?.dictId === listId && progress.index > 0)),
+    [currentChapter, currentDictId, progress],
+  )
+  const goOn = useCallback(() => navigate('/'), [navigate])
+
   const goBack = useCallback(() => {
     if (previous) open(previous.dictId, previous.chapter, previous.progress)
   }, [open, previous])
 
-  return { start, previous, goBack }
+  return { start, isUnfinished, goOn, previous, goBack }
 }

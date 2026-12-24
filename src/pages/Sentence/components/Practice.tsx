@@ -16,7 +16,7 @@ import InfoBox from '@/pages/Typing/components/Speed/InfoBox'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { formatDuration } from '@/utils'
 import type { ISentenceRecord } from '@/utils/db/sentences'
-import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
+import { isControlChosenByKeyboard, isControlFocused, isDialogOpen, leaveControl } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -95,6 +95,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
   const eventsRef = useRef(events)
   eventsRef.current = events
 
+  const hasTypedRef = useRef(false)
   const isMountedRef = useRef(false)
   const [typer] = useState(() => {
     const lines = items.map(({ mode, word }, index) => ({
@@ -172,6 +173,8 @@ export default function Practice({ session: initialSession, sentences, readAloud
     const character = event.key === 'Enter' ? '' : getCharacter(event)
     if (!character && event.key !== 'Enter') return
     event.preventDefault()
+    leaveControl()
+    if (character) hasTypedRef.current = true
     // A key that is held down is typed once.
     if (event.repeat) return
     readAloud.readPending()
@@ -188,7 +191,13 @@ export default function Practice({ session: initialSession, sentences, readAloud
     return () => window.removeEventListener('keydown', listener)
   }, [])
 
-  useHoldHotkey('peek', (isHeld) => typer.setPeeking(isHeld))
+  // Tab shows the hidden words, also before the first key. Without any, it goes to the buttons until the user types.
+  // From a button it always goes on.
+  useHoldHotkey(
+    'peek',
+    (isHeld) => typer.setPeeking(isHeld),
+    () => !isControlChosenByKeyboard() && (hasTypedRef.current || items[typer.line].mode !== 'copy'),
+  )
   useActionHotkey('pronounce', readAloud.readCurrent)
   useActionHotkey('prevWord', () => step(-1))
   useActionHotkey('nextWord', () => step(1))

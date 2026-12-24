@@ -22,6 +22,7 @@ import {
   parseBackupState,
   readSettings,
 } from '@/store/backupStateAtom'
+import { rememberChapterPlaces } from '@/store/chapterPlaces'
 import { resetSchedule } from '@/utils/review'
 import { getDefaultStore } from 'jotai'
 
@@ -225,11 +226,12 @@ export async function mergeBackup(
 
     if (backup.state) {
       const state = withNewIds(backup.state, wordIds)
+      const restoreChapterPlaces = rememberChapterPlaces()
       const undoPlaces = store.set(mergePlacesAtom, state)
-      if (undoPlaces) undos.push(undoPlaces)
+      if (undoPlaces) undos.push(undoPlaces, restoreChapterPlaces)
       if (isTakingState) {
         const undoPlace = store.set(applyPlaceAtom, state)
-        if (undoPlace) undos.push(undoPlace)
+        if (undoPlace) undos.push(undoPlace, restoreChapterPlaces)
         undos.push(store.set(applySettingsAtom, state))
       }
     }

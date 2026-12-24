@@ -7,6 +7,8 @@ import { useStats } from './hooks/useStats'
 import styles from './index.module.css'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
+import { useScrollMemory } from '@/hooks/usePageMemory'
 import { isOpenDarkModeAtom } from '@/store'
 import { toDay } from '@/utils/review/schedule'
 import { useSetAtom } from 'jotai'
@@ -23,13 +25,9 @@ export default function Analysis() {
   const [today] = useState(() => toDay(new Date()))
 
   const onBack = useBackToPractice()
+  const scrollRef = useScrollMemory<HTMLDivElement>('analysis')
   useHotkeys('ctrl+d', () => setIsOpenDarkMode((old) => !old), { enableOnFormTags: true, preventDefault: true })
-  useHotkeys('esc', onBack, { preventDefault: true })
-  // Enter also presses the button that has the focus, and is easily pressed after a day is chosen in the calendar.
-  useHotkeys('enter', onBack, {
-    preventDefault: true,
-    ignoreEventWhen: (event) => event.target instanceof Element && event.target.closest('button, a, [role="application"]') !== null,
-  })
+  useLeaveOnEscape(onBack)
 
   const showGroup = (group: string) => {
     const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
@@ -75,7 +73,9 @@ export default function Analysis() {
       {stats && !isEmpty && (
         <HoverTips>
           <div
-            className={`${styles.page} customized-scrollbar -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 dark:divide-gray-700 dark:border-gray-700`}
+            ref={scrollRef}
+            tabIndex={-1}
+            className={`${styles.page} customized-scrollbar -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
           >
             <WordsSection stats={stats} today={today} />
             <PracticeSection stats={stats} today={today} />

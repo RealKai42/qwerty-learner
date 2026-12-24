@@ -6,7 +6,7 @@
   QWERTY Learner
 </h1>
 <p align="center">
-  Design for people want to memorize words and practice typings.
+  Words learning and English muscle memory training software designed for keyboard workers
 </p>
 
 <p align="center">
@@ -31,7 +31,6 @@ We have deployed QWERTY Learner on many platforms. You can try QWERTY Learner in
 
 - Vercel: <https://qwerty.kaiyi.cool/>, or <https://qwerty-learner.vercel.app/>.
 - GitHub Pages: <https://realkai42.github.io/qwerty-learner/>.
-- Gitee Pages (recommended for people in mainland China): <https://kaiyiwing.gitee.io/qwerty-learner/>.
 
 QWERTY Learner also has a Visual Studio Code plugin. With a single click and you will be able to practice anytime.
 

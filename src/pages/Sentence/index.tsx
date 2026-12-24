@@ -15,6 +15,8 @@ import { EmptyMessage } from '@/components/PageFrame'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import Tooltip from '@/components/Tooltip'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
+import { useNextPageState } from '@/hooks/useBackToPractice'
+import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { getDictionaryName } from '@/i18n/dictionary'
 import type { SentenceLocationState } from '@/pages/Gallery-N/hooks/useOpenChapter'
@@ -38,7 +40,9 @@ import IconVolume from '~icons/tabler/volume'
 export default function SentencePage() {
   const { t } = useTranslation()
   const navigate = useNavigate()
+  const nextPageState = useNextPageState()
   const location = useLocation()
+  useDocumentTitle(t('sentence.switch.sentences'))
   const [chosenDictId, chooseDict] = useAtom(sentenceDictIdAtom)
   // Another tab can change the dictionary of the words. The sentences on show stay until the next visit.
   const [dictId, setDictId] = useState(chosenDictId)
@@ -106,7 +110,7 @@ export default function SentencePage() {
     setResult((old) => (old?.session === finished ? { ...old, dueTomorrow } : old))
   }
 
-  const openGallery = () => navigate('/gallery', { state: { isForSentences: true } })
+  const openGallery = () => navigate('/gallery', { state: nextPageState })
 
   const group = state && book && state.group < book.groups.length ? state.group : undefined
   const hasMore = !!book && nextGroup !== undefined && nextGroup < book.groups.length

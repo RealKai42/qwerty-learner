@@ -2,16 +2,15 @@ import ezbdc from '@/assets/friendlinks/ezbdc.jpg'
 import kk from '@/assets/friendlinks/kk.jpg'
 import web_worker from '@/assets/friendlinks/web-worker.png'
 import PageFrame from '@/components/PageFrame'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import type React from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 
 export const FriendLinks: React.FC = () => {
   const { t } = useTranslation()
-  const navigate = useNavigate()
-  const onBack = () => navigate('/')
-  useHotkeys('esc', onBack)
+  const onBack = useBackToPractice()
+  useLeaveOnEscape(onBack)
   const links = [
     {
       title: t('friendLinks.items.ez.title'),

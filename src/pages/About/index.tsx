@@ -19,6 +19,7 @@ import {
 } from './pictures'
 import { useLeaveWithEscape } from './useLeaveWithEscape'
 import logo from '@/assets/logo.svg'
+import Slogan from '@/components/Slogan'
 import IconShuffle from '~icons/tabler/arrows-shuffle'
 import IconBookmark from '~icons/tabler/bookmark'
 import IconBrandVscode from '~icons/tabler/brand-vscode'
@@ -98,15 +99,13 @@ export default function AboutPage() {
       <main>
         <div className={WRAPPER}>
           <section className="pt-9 text-center md:pt-[76px]">
-            <h1 className={`text-[min(12vw,50px)] font-bold leading-[1.15] tracking-tight md:text-[52px] lg:text-[64px] ${PHRASES}`}>
-              一边打字，一边背单词
+            <h1 className={`text-[min(5.8vw,30px)] font-bold leading-[1.25] tracking-tight md:text-[42px] lg:text-[54px] ${PHRASES}`}>
+              <Slogan />
             </h1>
             <p
               className={`mb-6 mt-3 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mb-8 md:mt-[18px] md:text-xl ${PHRASES}`}
             >
-              为键盘工作者设计的
-              <wbr />
-              背单词网站。免费，开源，打开就能用。
+              免费，开源，打开就能用。
             </p>
             <StartPractice />
             <PracticeDemo />

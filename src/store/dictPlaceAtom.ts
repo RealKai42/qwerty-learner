@@ -1,3 +1,4 @@
+import { keepChapterPlace } from './chapterPlaces'
 import { readStoredValue } from './readStoredValue'
 import { isPracticeListId, wordBookPracticeAtom } from './wordBookAtom'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -118,5 +119,7 @@ export const openChapterAtom = atom(null, (get, set, { dictId, chapter, progress
   set(reviewModeInfoAtom, (old) => ({ ...old, isReviewMode: false }))
   set(currentDictIdAtom, dictId)
   set(currentChapterAtom, chapter)
-  if (progress) set(chapterProgressAtom, progress)
+  if (!progress) return
+  keepChapterPlace(progress)
+  set(chapterProgressAtom, progress)
 })

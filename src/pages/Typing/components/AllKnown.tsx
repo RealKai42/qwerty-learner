@@ -1,13 +1,16 @@
 import { usePracticeWholeChapter } from '../hooks/useIsSkippingKnown'
 import { TypingContext, TypingStateActionType } from '../store'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
-import { isDialogOpen } from '@/utils/hotkeys'
+import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
+
+const isEnterIgnored = (event: KeyboardEvent) => isDialogOpen() || isKeyForControl(event)
 
 /** In place of the word, when the user knows every word of the chapter. */
 export default function AllKnown({ total }: { total: number }) {
@@ -18,6 +21,7 @@ export default function AllKnown({ total }: { total: number }) {
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const practiceWholeChapter = usePracticeWholeChapter()
   const navigate = useNavigate()
+  const nextPageState = useNextPageState()
   const isLastChapter = currentChapter >= chapterCount - 1
 
   // Coming from the last chapter, the practice would go on without a word.
@@ -27,13 +31,13 @@ export default function AllKnown({ total }: { total: number }) {
 
   const goOn = () => {
     if (isLastChapter) {
-      navigate('/gallery')
+      navigate('/gallery', { state: nextPageState })
       return
     }
     setCurrentChapter(currentChapter + 1)
     dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
   }
-  useHotkeys('enter', goOn, { preventDefault: true, ignoreEventWhen: isDialogOpen }, [goOn])
+  useHotkeys('enter', goOn, { preventDefault: true, ignoreEventWhen: isEnterIgnored }, [goOn])
 
   const practiceAnyway = () => {
     practiceWholeChapter()

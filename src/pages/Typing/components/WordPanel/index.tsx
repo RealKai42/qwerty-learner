@@ -25,6 +25,7 @@ import {
 } from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { removeKnownWord } from '@/utils/db/known-words'
+import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
@@ -173,7 +174,8 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
     setIsHoveringTranslation(checked)
   }, [])
 
-  useHoldHotkey('peek', handleShowTranslation)
+  // In dictation, the answer can be shown before the first key too.
+  useHoldHotkey('peek', handleShowTranslation, () => state.isTyping || (isDictation && !isControlChosenByKeyboard()))
 
   const shouldShowTranslation = useMemo(() => {
     return isShowTranslation || state.isTransVisible

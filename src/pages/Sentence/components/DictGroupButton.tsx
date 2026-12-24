@@ -1,9 +1,11 @@
 import type { SentenceBook } from '../useSentences'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON } from '@/components/ui/styles'
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { getDictionaryNameParts } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
+import { blurUnlessTabbed } from '@/utils/hotkeys'
 import { Listbox, Transition } from '@headlessui/react'
 import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -25,12 +27,13 @@ type DictGroupButtonProps = {
 /** The dictionary and the group of the sentences, as the words have a dictionary and a chapter. */
 export default function DictGroupButton({ dictionary, book, group, seen, onChange }: DictGroupButtonProps) {
   const { t } = useTranslation()
+  const nextPageState = useNextPageState()
   const { set, volume, note } = getDictionaryNameParts(dictionary)
 
   return (
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
-        <NavLink className={CHIP} to="/gallery" state={{ isForSentences: true }}>
+        <NavLink className={CHIP} to="/gallery" state={nextPageState}>
           <span className="flex min-w-0 max-w-[9rem] whitespace-pre lg:max-w-[16rem]">
             <span className="min-w-0 truncate">{set}</span>
             {volume && <span className="shrink-0">{volume}</span>}
@@ -43,7 +46,7 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
         <Tooltip content={t('sentence.switchGroup')} placement="bottom" className="shrink-0">
           <Listbox value={group} onChange={onChange}>
             {/* A focused button would take the next Space or Enter from the practice. */}
-            <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
+            <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => blurUnlessTabbed(e.target)} className={CHIP}>
               <span>{t('sentence.group', { number: group + 1 })}</span>
               <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
             </Listbox.Button>

@@ -1,6 +1,6 @@
 {
   "app": {
-    "pageTitle": "Qwerty Learner 官网 — 为键盘工作者设计的单词与肌肉记忆锻炼软件"
+    "pageTitle": "Qwerty Learner 官网 — 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件"
   },
   "chapter": {
     "name": "第 {{number}} 章"
@@ -156,8 +156,7 @@
       "vsc": "VS Code 插件",
       "donate": "支持我们",
       "email": "邮件",
-      "friendLinks": "友情链接",
-      "chinaMirror": "国内镜像"
+      "friendLinks": "友情链接"
     }
   },
   "analysis": {
@@ -669,7 +668,6 @@
       }
     ],
     "save": "保存",
-    "slogan": "为键盘工作者设计的单词与肌肉记忆锻炼软件",
     "button": "分享你的成绩给朋友"
   },
   "speed": {
@@ -681,7 +679,9 @@
     "start": "开始",
     "pause": "暂停",
     "restart": "重新开始",
-    "restarted": "已重新开始本章"
+    "restarted": "已重新开始本章",
+    "resumed": "从第 {{number}} 个词继续",
+    "fromBeginning": "从头开始"
   },
   "dictation": {
     "hideAll": "全部隐藏",
@@ -693,7 +693,7 @@
   },
   "about": {
     "start": "开始练习",
-    "slogan": "一边打字，一边背单词",
+    "slogan": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件",
     "freeFor": "开源、非盈利，已经免费开了 {{days, number}} 天。"
   },
   "keyboard": {
@@ -759,6 +759,7 @@
     "remove": "移出生词本",
     "back": "返回生词本",
     "backTo": "回到 {{name}}",
+    "goOn": "继续练习",
     "practice": "开始练习",
     "count_one": "{{count}} 词",
     "count_other": "{{count}} 词",
@@ -849,6 +850,7 @@
     "uk": "英"
   },
   "sidebar": {
+    "pages": "我的记录",
     "errorBook": "错题本",
     "wordBook": "生词本",
     "statistics": "统计",
