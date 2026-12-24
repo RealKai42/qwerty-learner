@@ -7,9 +7,13 @@ import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample } from '@/typings'
 import { examplesFetcher } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
+import { useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import useSWR from 'swr'
 import IconEyeOff from '~icons/tabler/eye-off'
+
+/** The largest translations leave no room for a sentence of the same size. */
+const MAX_FONT_SIZE = 24
 
 type ExampleProps = {
   word: Word
@@ -31,13 +35,37 @@ export default function Example({ word, words, showTrans, isWordHidden, onHide }
   const { data: examples } = useSWR(exampleUrl ?? null, examplesFetcher, { revalidateOnFocus: false })
   const example = exampleUrl ? examples?.[word.name] : undefined
 
+  // A low window, a large font or a long translation can leave no room for the sentence. It then stays out, before it covers what is below.
+  const containerRef = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    const fit = () => {
+      const container = containerRef.current
+      if (!container) return
+      container.style.display = ''
+      const { scrollHeight, clientHeight } = document.documentElement
+      if (scrollHeight > clientHeight) container.style.display = 'none'
+    }
+    fit()
+    // The word above can also change its size, or come on show later.
+    const observer = new ResizeObserver(fit)
+    if (containerRef.current?.parentElement) observer.observe(containerRef.current.parentElement)
+    window.addEventListener('resize', fit)
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', fit)
+    }
+  }, [word, example, showTrans, translateFont])
+
   // The place is kept while the examples load, and for the words of a mixed list, so that the word does not move.
   const hasExamples = exampleUrl || words.some((item) => idDictionaryMap[(item as Partial<PracticeWord>).dict ?? '']?.exampleUrl)
   if (!hasExamples) return null
 
-  // A low window has room for the word and its translation only.
   return (
-    <div className="mx-auto h-[4.75em] w-[42rem] max-w-full [@media(max-height:579px)]:hidden" style={{ fontSize: translateFont }}>
+    <div
+      ref={containerRef}
+      className="mx-auto min-h-[4.75em] w-[42rem] max-w-full"
+      style={{ fontSize: Math.min(translateFont, MAX_FONT_SIZE) }}
+    >
       {example && (
         <div data-testid="example" className={`group relative text-center ${isTextSelectable ? 'select-text' : ''}`}>
           <p lang="en" className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300">
@@ -47,7 +75,7 @@ export default function Example({ word, words, showTrans, isWordHidden, onHide }
             {showTrans && <span className="mr-2.5">{example.zh}</span>}
             <Source example={example} />
           </p>
-          <div className="absolute -right-10 -top-0.5 opacity-0 transition-opacity focus-within:opacity-100 group-hover:opacity-100">
+          <div className="absolute -right-10 -top-0.5 opacity-0 transition-opacity focus-within:opacity-100 group-hover:opacity-100 [@media(hover:none)]:opacity-100">
             {/* Reaches over the gap, so that the pointer can get to the button. */}
             <span aria-hidden="true" className="absolute inset-y-0 -left-3 w-3" />
             <button type="button" onClick={onHide} aria-label={t('example.hide')} title={t('example.hide')} className={ICON_BUTTON}>

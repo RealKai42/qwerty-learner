@@ -72,13 +72,64 @@ test('the word stays in place when the examples arrive', async ({ page }) => {
 test('a low window leaves the example out, so that nothing overlaps', async ({ page }) => {
   await page.goto('/')
   await expect(example(page)).toBeVisible()
-  await page.setViewportSize({ width: 1024, height: 580 })
+  await page.setViewportSize({ width: 1024, height: 600 })
   await expect(example(page)).toBeVisible()
   const icon = await page.locator('footer').getByRole('button', { name: '小红书' }).boundingBox()
   const count = await page.getByText('输入数', { exact: true }).boundingBox()
   expect(icon?.y).toBeGreaterThan((count?.y ?? Infinity) + (count?.height ?? 0))
   await page.setViewportSize({ width: 1024, height: 560 })
   await expect(example(page)).toBeHidden()
+})
+
+test('a large translation font never lets the example cover what is below it', async ({ page }) => {
+  // The sentence of "ensure" is one of the longest, and "reverse" has one of the longest translations.
+  const open = async (word: string, translateFont: number) => {
+    const index = cet4Words.findIndex(({ name }) => name === word)
+    await page.addInitScript(
+      ({ chapter, translateFont }) => {
+        localStorage.setItem('currentChapter', String(chapter))
+        localStorage.setItem('fontsize', JSON.stringify({ foreignFont: 48, translateFont }))
+      },
+      { chapter: Math.floor(index / 20), translateFont },
+    )
+    await page.goto('/')
+    // The second visit goes on at the word itself.
+    await expect.poll(() => readWord(page)).toMatch(/./)
+    await page.keyboard.press('Enter')
+    await expect(async () => {
+      if ((await readWord(page)) !== word) await page.keyboard.press('Control+Shift+ArrowRight')
+      expect(await readWord(page)).toBe(word)
+    }).toPass({ intervals: [50] })
+  }
+  const overflow = () => page.evaluate(() => document.documentElement.scrollHeight - document.documentElement.clientHeight)
+
+  for (const width of [640, 1280]) {
+    await page.setViewportSize({ width, height: 720 })
+    await open('ensure', 60)
+    const sentence = await example(page).boundingBox()
+    const count = await page.getByText('输入数', { exact: true }).boundingBox()
+    expect((sentence?.y ?? Infinity) + (sentence?.height ?? 0)).toBeLessThan((count?.y ?? 0) - 40)
+    expect(await overflow()).toBe(0)
+  }
+
+  // There is no room left for a sentence, until the window grows.
+  await page.setViewportSize({ width: 640, height: 720 })
+  await open('reverse', 38)
+  await expect(example(page)).toBeHidden()
+  expect(await overflow()).toBe(0)
+  await page.setViewportSize({ width: 1280, height: 900 })
+  await expect(example(page)).toBeVisible()
+})
+
+test.describe('on a touch screen', () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 1180, height: 820 } })
+  test.skip(({ browserName }) => browserName === 'firefox', 'Firefox has no mobile emulation')
+
+  test('the button that hides the example can be seen', async ({ page }) => {
+    await start(page)
+    const button = example(page).getByRole('button')
+    await expect(button.locator('..')).toHaveCSS('opacity', '1')
+  })
 })
 
 test('dictation takes the word out of the example', async ({ page }) => {

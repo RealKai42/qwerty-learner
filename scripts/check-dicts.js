@@ -48,6 +48,8 @@ const checkExamples = (id, exampleUrl, words) => {
     if (!en || !zh) errors.push(`${position} is incomplete`)
     else if (!en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)) {
       errors.push(`${position} does not contain ${form}`)
+    } else if (zh.split(/[^A-Za-z-]+/).some((part) => [name.toLowerCase(), form].includes(part.toLowerCase()))) {
+      errors.push(`${position} gives the word away in its translation, which dictation shows`)
     }
     if (tatoeba && !(tatoeba.id && tatoeba.author && tatoeba.zhId && tatoeba.zhAuthor)) errors.push(`${position} has no complete source`)
   })
