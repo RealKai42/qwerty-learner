@@ -383,6 +383,52 @@ test('a chapter is recorded when the next one is opened before the last word is 
   expect((await readTable(page, 'chapterRecords'))[0]).toMatchObject({ dict: 'cet6', chapter: 0, wordCount: 20 })
 })
 
+test('a chapter has the word that the database confirms right before its last letter', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', '"cet6"')
+    // The test decides when the database confirms something.
+    const held: (() => void)[] = []
+    const control = { isHolding: false, held }
+    Object.assign(window, { __control: control })
+    const property = Object.getOwnPropertyDescriptor(IDBTransaction.prototype, 'oncomplete')
+    if (!property?.set) return
+    const { set } = property
+    Object.defineProperty(IDBTransaction.prototype, 'oncomplete', {
+      ...property,
+      set(this: IDBTransaction, handler: ((event: Event) => void) | null) {
+        set.call(this, (event: Event) => {
+          if (control.isHolding) held.push(() => handler?.call(this, event))
+          else handler?.call(this, event)
+        })
+      },
+    })
+  })
+  type Control = { __control: { isHolding: boolean; held: (() => void)[] } }
+  const words = ['worda', 'wordb', 'wordc']
+  await page.route('**/dicts/CET6_T.json', (route) => route.fulfill({ json: words.map((name) => ({ name, trans: ['释义'] })) }))
+  await page.goto('/')
+  await start(page, words[0])
+  await typeWord(page, words[0])
+  await page.waitForTimeout(300)
+  await page.evaluate(() => ((window as unknown as Control).__control.isHolding = true))
+  await typeWord(page, words[1])
+  await page.keyboard.type('word')
+  await expect.poll(() => page.evaluate(() => (window as unknown as Control).__control.held.length)).toBeGreaterThan(0)
+  // The confirmation and the last letter come in one task, before the page can render the id.
+  await page.evaluate(async () => {
+    const { __control: control } = window as unknown as Control
+    control.isHolding = false
+    control.held.forEach((confirm) => confirm())
+    for (let i = 0; i < 100; i++) await Promise.resolve()
+    ;(document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', { key: 'c', code: 'KeyC', bubbles: true }))
+  })
+  await expect(page.getByText('下一章').or(page.getByText('重复本章')).first()).toBeVisible()
+  await page.waitForTimeout(500)
+  const ids = (await readTable(page, 'wordRecords')).map(({ id }) => id)
+  expect(ids).toHaveLength(3)
+  expect((await readTable(page, 'chapterRecords')).map(({ wordRecordIds }) => wordRecordIds)).toEqual([ids])
+})
+
 test('the practice says when records are not saved', async ({ page }) => {
   await page.addInitScript(() => {
     IDBObjectStore.prototype.add = IDBObjectStore.prototype.put = () => {

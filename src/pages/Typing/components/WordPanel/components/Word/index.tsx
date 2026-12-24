@@ -87,7 +87,7 @@ type WordComponentProps = {
 export default function WordComponent({ word, onFinish, onMarkedKnown }: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
+  const { practiceId, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
@@ -142,6 +142,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const pendingRecordRef = useRef({
     word,
     createRecord: createWordRecord,
+    practiceId,
     wrongCount: 0,
     letterTimeArray: [] as number[],
     letterMistake: {} as WordState['letterMistake'],
@@ -164,7 +165,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     if (!record) return
     const pending = pendingRecordRef.current
     pending.saved = true
-    saveWordRecord(record, pending.draft ?? createWordDraft())
+    saveWordRecord(record, pending.draft ?? createWordDraft(), pending.practiceId)
   }, [createPendingRecord, saveWordRecord])
 
   // A refresh or closing the page does not unmount anything. The mistakes are in the database by then, unless it is slow or full.
@@ -198,6 +199,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       pendingRecordRef.current = {
         word,
         createRecord: createWordRecord,
+        practiceId,
         wrongCount: 0,
         letterTimeArray: [],
         letterMistake: {},
@@ -210,6 +212,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     pendingRecordRef.current = {
       word,
       createRecord: pending.createRecord,
+      practiceId,
       wrongCount: wordState.wrongCount,
       letterTimeArray: wordState.letterTimeArray,
       letterMistake: wordState.letterMistake,
@@ -609,6 +612,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
         }),
         pending.draft ?? createWordDraft(),
+        pending.practiceId,
       )
     }
     if (!completionPauseConfig.isOpen) {

@@ -109,12 +109,15 @@ export async function takeBackInterruptedWord(record: IWordRecord, draft: WordDr
 
 export type SavedRecord = IWordRecord & { id: number }
 
-/** The words that the database has not confirmed yet. Each gives its id, or `undefined` when it was not saved. */
-const savingWords = new Set<Promise<number | undefined>>()
+/**
+ * The words of the current practice. Each gives its id, or `undefined` when it was not saved. The state of the page gets
+ * an id only with a later render, so it can miss the last ones when the chapter ends.
+ */
+let savedWords: { practiceId: number; ids: Promise<number | undefined>[] } = { practiceId: 0, ids: [] }
 
-async function addChapterRecord(record: ChapterRecord) {
+async function addChapterRecord(record: ChapterRecord, practiceId: number) {
   // Not after the last words: the user can go on or close the page before they are confirmed.
-  const words = Array.from(savingWords)
+  const words = savedWords.practiceId === practiceId ? savedWords.ids.slice() : []
   const id = await db.chapterRecords.add(record)
   const wordIds = (await Promise.all(words)).filter((wordId): wordId is number => wordId !== undefined)
   const newIds = wordIds.filter((wordId) => !record.wordRecordIds.includes(wordId))
@@ -131,6 +134,7 @@ export function useSaveChapterRecord() {
       const {
         chapterData: { correctCount, wrongCount, userInputLogs, wordCount, words, wordRecordIds },
         timerData: { time },
+        practiceId,
       } = typingState
       const correctWordIndexes = userInputLogs.filter((log) => log.correctCount > 0 && log.wrongCount === 0).map((log) => log.index)
 
@@ -145,7 +149,7 @@ export function useSaveChapterRecord() {
         words.length,
         wordRecordIds ?? [],
       )
-      addChapterRecord(chapterRecord).catch((error) => console.error('保存章节记录时出错：', error))
+      addChapterRecord(chapterRecord, practiceId).catch((error) => console.error('保存章节记录时出错：', error))
     },
     [currentChapter, dictID, isRevision],
   )
@@ -209,17 +213,17 @@ export function useSaveWordRecord() {
   const dispatch = useContext(TypingDispatchContext)
 
   return useCallback(
-    async (wordRecord: WordRecord, draft: WordDraft) => {
+    async (wordRecord: WordRecord, draft: WordDraft, practiceId: number) => {
       const saving = draft.finish(wordRecord).catch((error) => {
         console.error('保存单词记录时出错：', error)
         countFailedWord()
         return undefined
       })
-      savingWords.add(saving)
+      if (savedWords.practiceId !== practiceId) savedWords = { practiceId, ids: [] }
+      savedWords.ids.push(saving)
       const id = await saving
-      savingWords.delete(saving)
       if (dispatch) {
-        if (id !== undefined) dispatch({ type: TypingStateActionType.ADD_WORD_RECORD_ID, payload: id })
+        if (id !== undefined) dispatch({ type: TypingStateActionType.ADD_WORD_RECORD_ID, payload: { id, practiceId } })
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
       }
     },

@@ -7,6 +7,7 @@ import shuffle from '@/utils/shuffle'
 import { createContext } from 'react'
 
 export const initialState: TypingState = {
+  practiceId: 0,
   chapterData: {
     words: [],
     index: 0,
@@ -29,6 +30,16 @@ export const initialState: TypingState = {
   isSavingRecord: false,
   isWordOnShow: false,
   isMissingStats: false,
+}
+
+let lastPracticeId = 0
+/** React can run the reducer again for the same action, and the chapter must keep its number then. */
+const practiceIds = new WeakMap<TypingStateAction, number>()
+
+function createState(action: TypingStateAction): TypingState {
+  const practiceId = practiceIds.get(action) ?? ++lastPracticeId
+  practiceIds.set(action, practiceId)
+  return { ...structuredClone(initialState), practiceId }
 }
 
 export const initialUserInputLog: UserInputLog = {
@@ -90,7 +101,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.NEXT_CHAPTER }
   | { type: TypingStateActionType.TOGGLE_TRANS_VISIBLE }
   | { type: TypingStateActionType.TICK_TIMER; addTime?: number }
-  | { type: TypingStateActionType.ADD_WORD_RECORD_ID; payload: number }
+  | { type: TypingStateActionType.ADD_WORD_RECORD_ID; payload: { id: number; practiceId: number } }
   | { type: TypingStateActionType.SET_IS_SAVING_RECORD; payload: boolean }
   | { type: TypingStateActionType.SET_IS_WORD_ON_SHOW; payload: boolean }
   | { type: TypingStateActionType.SET_IS_LOOP_SINGLE_WORD; payload: boolean }
@@ -111,7 +122,7 @@ function updateSpeedAndAccuracy(state: TypingState) {
 export const typingReducer = (state: TypingState, action: TypingStateAction) => {
   switch (action.type) {
     case TypingStateActionType.SETUP_CHAPTER: {
-      const newState = structuredClone(initialState)
+      const newState = createState(action)
       const words = action.payload.shouldShuffle ? shuffle(action.payload.words) : action.payload.words
       let initialIndex = action.payload.initialIndex ?? 0
       if (initialIndex >= words.length) {
@@ -207,7 +218,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       break
     }
     case TypingStateActionType.REPEAT_CHAPTER: {
-      const newState = structuredClone(initialState)
+      const newState = createState(action)
       newState.chapterData.userInputLogs = action.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
       newState.chapterData.words = action.shouldShuffle ? shuffle(action.words) : action.words
@@ -217,7 +228,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     case TypingStateActionType.RESTORE_CHAPTER:
       return { ...action.state, isTyping: false }
     case TypingStateActionType.NEXT_CHAPTER: {
-      const newState = structuredClone(initialState)
+      const newState = createState(action)
       newState.chapterData.userInputLogs = state.chapterData.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
       newState.isTransVisible = state.isTransVisible
@@ -234,7 +245,8 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       break
     }
     case TypingStateActionType.ADD_WORD_RECORD_ID: {
-      state.chapterData.wordRecordIds.push(action.payload)
+      // The user can be in another chapter before the database confirms the word.
+      if (action.payload.practiceId === state.practiceId) state.chapterData.wordRecordIds.push(action.payload.id)
       break
     }
     case TypingStateActionType.SET_IS_SAVING_RECORD: {
@@ -276,6 +288,7 @@ export const PracticeStatusContext = createContext<PracticeStatus | null>(null)
 
 /** What the word on show depends on. It changes with the word, not with its letters. */
 export type CurrentWordState = Pick<TypingState, 'isTyping' | 'startKey' | 'isFinished' | 'isTransVisible' | 'isShowSkip'> & {
+  practiceId: number
   words: WordWithIndex[]
   index: number
   /** There is something to continue. */
