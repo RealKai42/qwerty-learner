@@ -331,7 +331,7 @@
     },
     "empty": "还没有错词",
     "emptyDetail": "练习时输错的单词会自动记录在这里。",
-    "deleted": "已删除「{{word}}」的练习记录",
+    "deleted": "已删除「{{word}}」的错误记录",
     "openDetail": "查看 {{word}} 的详细记录",
     "detail": "{{word}} 的详细记录",
     "mistakeCount_one": "错 {{count}} 次",
@@ -705,6 +705,11 @@
     "copyShort": "复制链接",
     "copied": "已复制",
     "copyFailed": "请长按网址复制"
+  },
+  "saveFailure": {
+    "words": "{{total}} 条练习记录没有保存",
+    "place": "设置和练习位置没有保存，关掉页面后会丢失",
+    "detail": "请检查浏览器的存储权限和磁盘空间。"
   },
   "practice": {
     "readTranslation": "朗读释义",

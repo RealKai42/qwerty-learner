@@ -4,6 +4,7 @@ import type { ISentenceRecord, SentenceMistake, SentenceMode } from '@/utils/db/
 import { toDay } from '@/utils/review/schedule'
 import type { SentenceHistory } from '@/utils/review/sentences'
 import { getDueSentences } from '@/utils/review/sentences'
+import { safeStorage } from '@/utils/safeStorage'
 
 /** How many sentences one part has. */
 export const GROUP_LENGTH = 10
@@ -115,7 +116,7 @@ const SESSIONS_KEY = 'sentenceSessions'
 const PLACES_KEY = 'sentencePlaces'
 const DRAFT_KEY = 'sentenceDraft'
 
-function read<T>(getStorage: () => Storage, key: string): T | undefined {
+function read<T>(getStorage: () => typeof safeStorage, key: string): T | undefined {
   try {
     return JSON.parse(getStorage().getItem(key) ?? 'null') ?? undefined
   } catch {
@@ -123,16 +124,16 @@ function read<T>(getStorage: () => Storage, key: string): T | undefined {
   }
 }
 
-function write(getStorage: () => Storage, key: string, value: unknown) {
+function write(getStorage: () => typeof safeStorage, key: string, value: unknown) {
   try {
     if (value === undefined) getStorage().removeItem(key)
     else getStorage().setItem(key, JSON.stringify(value))
   } catch {
-    // The storage is blocked or full. After a refresh, the group starts over.
+    // The storage of the tab is blocked or full. After a refresh, the sentence starts over.
   }
 }
 
-const local = () => localStorage
+const local = () => safeStorage
 const ofThisTab = () => sessionStorage
 
 const readSessions = () => read<Record<string, Session | undefined>>(local, SESSIONS_KEY) ?? {}

@@ -29,6 +29,16 @@ export function toDay(time: Date): number {
   return Math.floor(time.getTime() / 86_400_000 - time.getTimezoneOffset() / 1440)
 }
 
+/**
+ * The time of a record, in seconds. When it lies in the future, the clock was wrong, and the word would stay out of the
+ * reviews until that day. The records are in the order of the practice, so the one before it is the best guess.
+ * Returns `undefined` when there is none.
+ */
+export function correctTime(timeStamp: number, previous: number | undefined): number | undefined {
+  // Up to a day ahead can be a small correction of the clock.
+  return timeStamp * 1000 > Date.now() + 86_400_000 ? previous : timeStamp
+}
+
 export function getScheduleKey(language: LanguageType, word: string): string {
   return `${language}/${word}`
 }

@@ -127,6 +127,20 @@ test.describe('records', () => {
     expect((await readData(page)).wordRecords).toHaveLength(6)
   })
 
+  test('a mistake that was moved to its dictionary does not come back from an older backup', async ({ browser }) => {
+    const mistake = { wrongCount: 1, mistakes: { 0: ['x'] }, chapter: -1 }
+    const records = [wordRecord('cancel', START), wordRecord('explosive', START + 1, { ...mistake, dict: 'daily-review' })]
+    const page = await openDevice(browser)
+    await writeData(page, { wordRecords: records })
+    const older = await makeBackup(browser, { wordRecords: records })
+    rowsOf(older, 'wordRecords')[1].dict = 'daily-review'
+    await expect.poll(async () => (await readData(page)).wordRecords[1].dict).toBe('cet4')
+    await openData(page)
+    await merge(page, older)
+    await expect(page.getByText('这里都已经有了')).toBeVisible()
+    expect((await readData(page)).wordRecords).toHaveLength(2)
+  })
+
   test('both ways lead to the same records', async ({ browser }) => {
     const a = { ...practice(120, START), wordBook: [entry('a')] }
     const b = { ...practice(80, START + 10 * 3600 + 7), knownWords: [entry('b')] }

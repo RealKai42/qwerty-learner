@@ -1,11 +1,11 @@
 import atomForConfig from './atomForConfig'
+import atomWithSafeStorage from './atomWithSafeStorage'
 import { currentPlaceAtom } from './dictPlaceAtom'
 import { readStoredValue } from './readStoredValue'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { ErrorHandleType } from '@/typings'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { atom } from 'jotai'
-import { atomWithStorage } from 'jotai/utils'
 
 /** 'auto' types new sentences twice, and shows only the translation in a review. The others stay the same all the time. */
 export type SentenceHint = 'auto' | SentenceMode
@@ -21,7 +21,7 @@ export const sentenceConfigAtom = atomForConfig('sentenceConfig', {
 type ChosenDict = { dictId: string; wordDictId: string }
 
 const CHOSEN_KEY = 'sentenceDict'
-const chosenDictAtom = atomWithStorage<ChosenDict | null>(CHOSEN_KEY, readStoredValue<ChosenDict | null>(CHOSEN_KEY, null))
+const chosenDictAtom = atomWithSafeStorage<ChosenDict | null>(CHOSEN_KEY, readStoredValue<ChosenDict | null>(CHOSEN_KEY, null))
 
 /**
  * The dictionary whose sentences are practiced: the one of the words, until the user chooses another. It is kept

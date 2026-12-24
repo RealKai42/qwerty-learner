@@ -402,6 +402,22 @@ test.describe('records', () => {
     await expect(page.getByRole('alert')).toBeVisible()
   })
 
+  test('without a storage for the place, the practice goes on and says so', async ({ page }) => {
+    await page.addInitScript(() => {
+      Storage.prototype.setItem = () => {
+        throw new DOMException('full', 'QuotaExceededError')
+      }
+    })
+    await open(page)
+    await type(page, `${SENTENCES[0]} ${SENTENCES[1]}`)
+    await expect(page.getByRole('alert')).toBeVisible()
+    await expect.poll(async () => (await readRecords(page)).length).toBe(2)
+    await page.getByRole('alert').getByRole('button', { name: '关闭' }).click()
+    await type(page, ` ${SENTENCES[2]}`)
+    await expect.poll(async () => (await readRecords(page)).length).toBe(3)
+    await expect(page.getByRole('alert')).toBeHidden()
+  })
+
   test('a record from the future does not put off the review', async ({ page }) => {
     await open(page)
     await type(page, `${[...SENTENCES.slice(0, 10), ...SENTENCES.slice(0, 10)].join(' ')} `)

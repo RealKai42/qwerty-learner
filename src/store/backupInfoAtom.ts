@@ -1,3 +1,4 @@
+import { safeStorage } from '@/utils/safeStorage'
 import { atom } from 'jotai'
 
 /** What the site remembers about backups, for the settings and for the reminder on the results page. */
@@ -15,11 +16,11 @@ const STORAGE_KEY = 'backupInfo'
 /** The current value, which another tab may have changed. */
 export function readBackupInfo(): BackupInfo {
   try {
-    const { backupAt, backupCount, remindAfter } = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
+    const { backupAt, backupCount, remindAfter } = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
     const toNumber = (value: unknown) => (typeof value === 'number' ? value : undefined)
     return { backupAt: toNumber(backupAt), backupCount: toNumber(backupCount), remindAfter: toNumber(remindAfter) }
   } catch {
-    // The browser blocks the storage, or the value is broken.
+    // The value is broken.
     return {}
   }
 }
@@ -31,10 +32,6 @@ export const backupInfoAtom = atom(
   (_get, set, update: BackupInfo) => {
     const info = { ...readBackupInfo(), ...update }
     set(infoAtom, info)
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(info))
-    } catch {
-      // Without storage the info lasts until the page is closed.
-    }
+    safeStorage.setItem(STORAGE_KEY, JSON.stringify(info))
   },
 )

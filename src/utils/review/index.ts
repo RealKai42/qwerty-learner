@@ -1,5 +1,5 @@
 import type { WordSchedule } from './schedule'
-import { addRecord, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
+import { addRecord, correctTime, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { PracticeWord } from '@/store/wordBookAtom'
@@ -7,6 +7,7 @@ import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
 import { isKnownWord } from '@/utils/db/known-words'
 import type { IWordRecord } from '@/utils/db/record'
+import { safeStorage } from '@/utils/safeStorage'
 
 /** How many words one review has. */
 export const DAILY_REVIEW_LENGTH = 20
@@ -22,6 +23,7 @@ type Schedule = {
   words: Map<string, WordSchedule>
   practiceDays: Set<number>
   lastId: number
+  lastTime?: number
   recordCount: number
 }
 
@@ -41,11 +43,14 @@ async function readNewRecords() {
     records.forEach((record) => {
       schedule.recordCount += 1
       schedule.lastId = record.id
-      schedule.practiceDays.add(toDay(new Date(record.timeStamp * 1000)))
+      const timeStamp = correctTime(record.timeStamp, schedule.lastTime)
+      if (timeStamp === undefined) return
+      schedule.lastTime = timeStamp
+      schedule.practiceDays.add(toDay(new Date(timeStamp * 1000)))
       const language = idDictionaryMap[record.dict]?.language
       if (!language) return
       const key = getScheduleKey(language, record.word)
-      schedule.words.set(key, addRecord(schedule.words.get(key), record, language))
+      schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, timeStamp }, language))
     })
     if (records.length < CHUNK_LENGTH) return
   }
@@ -75,7 +80,7 @@ type SavedReview = {
 
 function readSavedReview(today: number): SavedReview {
   try {
-    const saved: Partial<SavedReview> = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
+    const saved: Partial<SavedReview> = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
     return { day: today, words: saved.day === today ? saved.words ?? {} : {}, missing: saved.missing ?? [] }
   } catch {
     return { day: today, words: {}, missing: [] }
@@ -83,11 +88,7 @@ function readSavedReview(today: number): SavedReview {
 }
 
 function saveReview(review: SavedReview) {
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(review))
-  } catch {
-    // The storage is blocked or full. Then the button offers a new review instead of the rest of this one.
-  }
+  safeStorage.setItem(STORAGE_KEY, JSON.stringify(review))
 }
 
 async function getDueWords(language: LanguageType) {

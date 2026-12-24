@@ -19,6 +19,7 @@ import { getDictionaryName } from '@/i18n/dictionary'
 import type { SentenceLocationState } from '@/pages/Gallery-N/hooks/useOpenChapter'
 import BrandMenu from '@/pages/Typing/components/BrandMenu'
 import MoreMenu from '@/pages/Typing/components/MoreMenu'
+import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import KeyboardNotice from '@/pages/Typing/components/WordPanel/components/KeyboardNotice'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { hotkeyConfigAtom } from '@/store'
@@ -138,6 +139,8 @@ export default function SentencePage() {
           </button>
         </div>
       )}
+      {/* The records matter more than the place. */}
+      {!hasSaveFailed && <SaveFailureNotice />}
       <div className="flex min-h-0 w-full flex-1 flex-col items-center">
         {hasFailed ? (
           <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">

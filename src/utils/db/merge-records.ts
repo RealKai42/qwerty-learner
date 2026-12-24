@@ -13,9 +13,12 @@ type TableName = keyof BackupRecords
 
 const TABLE_NAMES = ['wordRecords', 'chapterRecords', 'reviewRecords'] as const
 
-/** What makes two records the same. The id is only a number within one browser. */
+/**
+ * What makes two records the same. The id is only a number within one browser. The dictionary and the chapter of a word
+ * are left out: the site moves mistakes that were filed under a review, and an older backup has them from before that.
+ */
 const KEYS: Record<TableName, string[]> = {
-  wordRecords: ['word', 'dict', 'timeStamp', 'chapter', 'timing', 'wrongCount'],
+  wordRecords: ['word', 'timeStamp', 'timing', 'wrongCount'],
   chapterRecords: ['dict', 'chapter', 'timeStamp', 'time', 'correctCount', 'wrongCount', 'wordCount', 'correctWordIndexes', 'wordNumber'],
   reviewRecords: ['dict', 'createTime'],
 }
