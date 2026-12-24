@@ -1,5 +1,6 @@
 import { useListPractice } from '@/hooks/useListPractice'
 import { currentDictInfoAtom } from '@/store'
+import { showNotice } from '@/store/noticeAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { countTodaysReview, startTodaysReview } from '@/utils/review'
 import { useAtomValue } from 'jotai'
@@ -51,7 +52,7 @@ export function useStartReview() {
         return words.length > 0
       } catch (error) {
         console.error('Failed to start the review:', error)
-        alert(t('errorBook.practiceFailed'))
+        showNotice(t('errorBook.practiceFailed'))
         return true
       } finally {
         isLoadingRef.current = false

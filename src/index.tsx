@@ -10,6 +10,7 @@ import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
+import Notice from '@/components/Notice'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
@@ -81,6 +82,7 @@ function Root() {
           </Suspense>
         </PageErrorBoundary>
       </BrowserRouter>
+      <Notice />
       <Analytics />
     </React.StrictMode>
   )

@@ -1,12 +1,13 @@
 import { isDialogOpen } from '@/utils/hotkeys'
-import { useEffect, useRef } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 
 /** Esc closes the menu or dialog on top first, and leaves the page after that. */
 export function useLeaveOnEscape(onLeave: () => void) {
   const onLeaveRef = useRef(onLeave)
   onLeaveRef.current = onLeave
 
-  useEffect(() => {
+  // A layout effect, so that the key counts from the moment the page is on show.
+  useLayoutEffect(() => {
     let wasDialogOpen = false
     // A dialog can be gone before the key gets to the page, so the page looks for it first.
     const onCapture = (event: KeyboardEvent) => {

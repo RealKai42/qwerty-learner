@@ -9,6 +9,7 @@ import WordPanel from './components/WordPanel'
 import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
+import { showChapter } from './shownChapter'
 import { TypingStateActionType, initialState, typingReducer } from './store'
 import TypingProvider from './store/TypingProvider'
 import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
@@ -16,7 +17,7 @@ import PracticeSidebar from '@/components/PracticeSidebar'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
-import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, randomConfigAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
 import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { isLegal } from '@/utils'
@@ -47,6 +48,7 @@ const App: React.FC = () => {
   const getSavedPlace = useAtomValue(savedPlaceAtom)
   const openChapter = useSetAtom(openChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const isReviewMode = useAtomValue(isReviewModeAtom)
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
   const getSavedProgress = useChapterProgress(chapterWords, state)
@@ -107,7 +109,9 @@ const App: React.FC = () => {
   useLayoutEffect(() => {
     if (words !== undefined) {
       const savedProgress = getSavedProgress()
-      setResumedIndex(savedProgress?.isFromOtherChapter ? savedProgress.index : undefined)
+      const isFromOtherChapter = showChapter(isReviewMode ? 'review' : `${currentDictId}/${currentChapter}`)
+      // The words of the same chapter can be set up again while the message is on show.
+      setResumedIndex((old) => (isFromOtherChapter || old === savedProgress?.index ? savedProgress?.index : undefined))
       if (savedProgress) {
         dispatch({
           type: TypingStateActionType.SETUP_CHAPTER,

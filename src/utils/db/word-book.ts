@@ -1,5 +1,6 @@
 import type { IWordBookEntry } from './record'
 import i18n from '@/i18n'
+import { showNotice } from '@/store/noticeAtom'
 import type { Dictionary, LanguageType, Word } from '@/typings'
 import { getAllSpellings, getCurrentSpelling } from '@/utils/renamedWords'
 import type { Table } from 'dexie'
@@ -147,7 +148,7 @@ export function useToggleWordBook(word: Word, source: WordSource) {
       })
     } catch (error) {
       console.error('更新生词本时出错：', error)
-      alert(i18n.t('wordBook.saveFailed'))
+      showNotice(i18n.t('wordBook.saveFailed'))
     }
   }, [word, id, language, languageCategory])
 }
