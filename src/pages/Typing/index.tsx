@@ -13,6 +13,7 @@ import WordPanel from './components/WordPanel'
 import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
+import { showChapter } from './shownChapter'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
 import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
@@ -112,7 +113,9 @@ const App: React.FC = () => {
   useLayoutEffect(() => {
     if (words !== undefined) {
       const savedProgress = getSavedProgress()
-      setResumedIndex(savedProgress?.isFromOtherChapter ? savedProgress.index : undefined)
+      const isFromOtherChapter = showChapter(isReviewMode ? 'review' : `${currentDictId}/${currentChapter}`)
+      // The words of the same chapter can be set up again while the message is on show.
+      setResumedIndex((old) => (isFromOtherChapter || old === savedProgress?.index ? savedProgress?.index : undefined))
       if (savedProgress) {
         dispatch({
           type: TypingStateActionType.SETUP_CHAPTER,

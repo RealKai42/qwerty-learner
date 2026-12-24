@@ -3,6 +3,7 @@ import { useWordSource } from '@/components/WordBookButton'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { hotkeyConfigAtom } from '@/store'
+import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
 import { addKnownWord, removeKnownWord, useIsKnownWord } from '@/utils/db/known-words'
 import { withHotkey } from '@/utils/hotkeys'
@@ -40,7 +41,7 @@ export default function KnownWord({ word, isTyping, onMarked }: KnownWordProps) 
       }
     } catch (error) {
       console.error('更新熟词时出错：', error)
-      alert(t('wordBook.saveFailed'))
+      showNotice(t('wordBook.saveFailed'))
     } finally {
       isSavingRef.current = false
     }

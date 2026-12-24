@@ -9,6 +9,7 @@ import { SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useListPractice } from '@/hooks/useListPractice'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
 import { currentDictInfoAtom } from '@/store'
+import { showNotice } from '@/store/noticeAtom'
 import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { useAtomValue } from 'jotai'
@@ -122,10 +123,10 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
       const practiceWords = await loadPracticeWords(words)
       if (!isOpenRef.current) return
       if (practiceWords.length > 0) start(ERROR_BOOK_ID, practiceWords)
-      else alert(t('errorBook.nothingToPractice'))
+      else showNotice(t('errorBook.nothingToPractice'))
     } catch (error) {
       console.error('Failed to start the practice:', error)
-      if (isOpenRef.current) alert(t('errorBook.practiceFailed'))
+      if (isOpenRef.current) showNotice(t('errorBook.practiceFailed'))
     } finally {
       setIsPreparing(false)
     }

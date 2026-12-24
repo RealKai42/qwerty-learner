@@ -9,6 +9,7 @@ import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
+import Notice from '@/components/Notice'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
@@ -81,6 +82,7 @@ function Root() {
           </Suspense>
         </PageErrorBoundary>
       </BrowserRouter>
+      <Notice />
       <Analytics />
     </React.StrictMode>
   )

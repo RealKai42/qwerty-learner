@@ -17,6 +17,7 @@ import { useListPractice } from '@/hooks/useListPractice'
 import { usePageMemory, useScrollMemory } from '@/hooks/usePageMemory'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
+import { showNotice } from '@/store/noticeAtom'
 import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
 import { db, subscribeToLateMistakes, useDeleteMistakes } from '@/utils/db'
@@ -185,10 +186,10 @@ export default function ErrorBook() {
       const words = await loadPracticeWords(sortedRecords)
       if (!isOpenRef.current) return
       if (words.length > 0) start(ERROR_BOOK_ID, words)
-      else alert(t('errorBook.nothingToPractice'))
+      else showNotice(t('errorBook.nothingToPractice'))
     } catch (error) {
       console.error('Failed to start the practice:', error)
-      if (isOpenRef.current) alert(t('errorBook.practiceFailed'))
+      if (isOpenRef.current) showNotice(t('errorBook.practiceFailed'))
     } finally {
       setIsPreparing(false)
     }

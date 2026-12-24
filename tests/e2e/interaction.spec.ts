@@ -206,8 +206,18 @@ test('the statistics scroll with the keys, and stay where they were', async ({ p
   const readTop = () => page.locator('.customized-scrollbar').evaluate((element) => element.scrollTop)
   await page.keyboard.press('PageDown')
   await expect.poll(readTop).toBeGreaterThan(100)
-  await page.waitForTimeout(500)
-  const top = await readTop()
+  // The browser scrolls smoothly, and takes its time on a slow machine.
+  let top = 0
+  await expect
+    .poll(
+      async () => {
+        const last = top
+        top = await readTop()
+        return top - last
+      },
+      { intervals: [300] },
+    )
+    .toBe(0)
   await practiceLink(page, '单词').click()
   await expect(page).toHaveTitle(/^Qwerty Learner/)
   await page.getByRole('link', { name: '查看数据统计' }).click()
@@ -295,4 +305,40 @@ test('Tab goes to every button above the word, and stays there after a closed pa
   await page.getByRole('option', { name: '第 2 章', exact: true }).click()
   await expect(page.getByRole('listbox')).toHaveCount(0)
   await expect(page.locator('body')).toBeFocused()
+})
+
+test('a menu that was opened with the keyboard gives the focus back to its button', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const menu = page.getByRole('menu')
+  for (const name of ['Qwerty Learner', '更多']) {
+    const button = page.locator('header').getByRole('button', { name, exact: true })
+    const isFocused = () => button.evaluate((element) => element === document.activeElement)
+    for (let i = 0; i < 20 && !(await isFocused()); i += 1) await page.keyboard.press('Tab')
+    await page.keyboard.press('Enter')
+    await expect(menu).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(menu).toHaveCount(0)
+    await expect(button).toBeFocused()
+
+    // After a click, the next key goes to the practice.
+    await button.click()
+    await expect(menu).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(menu).toHaveCount(0)
+    await expect(page.locator('body')).toBeFocused()
+  }
+
+  // A dialog that opens from the menu keeps the focus.
+  const brand = page.locator('header').getByRole('button', { name: 'Qwerty Learner', exact: true })
+  for (let i = 0; i < 20 && !(await brand.evaluate((element) => element === document.activeElement)); i += 1) {
+    await page.keyboard.press('Tab')
+  }
+  await page.keyboard.press('Enter')
+  await page.getByRole('menuitem', { name: '支持我们' }).focus()
+  await page.keyboard.press('Enter')
+  const dialog = page.getByRole('dialog')
+  await expect(dialog).toHaveCount(1)
+  await page.waitForTimeout(500)
+  expect(await dialog.evaluate((element) => element.contains(document.activeElement))).toBe(true)
 })

@@ -194,15 +194,13 @@ test('no page reaches under the sidebar or out of the window', async ({ page }) 
   }
 })
 
-test('the sidebar is there while a page loads, and when it cannot be loaded', async ({ page }) => {
+test('the sidebar is there while a page loads', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
   const shell = await readShell(page)
-  let isMissing = false
   let release = () => undefined as void
   const wait = new Promise<void>((resolve) => (release = resolve))
   await page.route('**/assets/index-*.js', async (route) => {
-    if (isMissing) return route.abort()
     await wait
     return route.continue()
   })
@@ -211,12 +209,16 @@ test('the sidebar is there while a page loads, and when it cannot be loaded', as
   expect(await readShell(page)).toEqual(shell)
   release()
   await expect(page.getByRole('heading', { name: '数据统计', exact: true })).toBeVisible()
+})
 
-  // A page that fails again right after a reload shows a message.
+// In a test of its own, because Firefox keeps a script that it has loaded, and does not ask for it again.
+test('the sidebar is there when a page cannot be loaded', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
+  const shell = await readShell(page)
+  // A page that fails again right after a reload shows a message.
   await page.evaluate(() => sessionStorage.setItem('pageReloadedAt', String(Date.now())))
-  isMissing = true
+  await page.route('**/assets/index-*.js', (route) => route.abort())
   await page.getByRole('link', { name: '查看数据统计' }).click()
   await expect(page.getByRole('alert')).toBeVisible()
   expect(await readShell(page)).toEqual(shell)
