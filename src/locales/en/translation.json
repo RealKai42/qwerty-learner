@@ -679,7 +679,9 @@
     "start": "Start",
     "pause": "Pause",
     "restart": "Restart",
-    "restarted": "Chapter restarted"
+    "restarted": "Chapter restarted",
+    "resumed": "Continuing at word {{number}}",
+    "fromBeginning": "Start over"
   },
   "dictation": {
     "hideAll": "Hide all",

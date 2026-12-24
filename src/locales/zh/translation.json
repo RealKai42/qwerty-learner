@@ -679,7 +679,9 @@
     "start": "开始",
     "pause": "暂停",
     "restart": "重新开始",
-    "restarted": "已重新开始本章"
+    "restarted": "已重新开始本章",
+    "resumed": "从第 {{number}} 个词继续",
+    "fromBeginning": "从头开始"
   },
   "dictation": {
     "hideAll": "全部隐藏",

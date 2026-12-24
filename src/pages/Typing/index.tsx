@@ -30,7 +30,7 @@ import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useEffect, useLayoutEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
 
@@ -54,6 +54,9 @@ const App: React.FC = () => {
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
   const getSavedProgress = useChapterProgress(chapterWords, state)
+
+  // The word that a chapter goes on with, when the user has come back to it from another one.
+  const [resumedIndex, setResumedIndex] = useState<number>()
 
   const isReviewMode = useAtomValue(isReviewModeAtom)
   const restoreCount = useAtomValue(restoreCountAtom)
@@ -109,6 +112,7 @@ const App: React.FC = () => {
   useLayoutEffect(() => {
     if (words !== undefined) {
       const savedProgress = getSavedProgress()
+      setResumedIndex(savedProgress?.isFromOtherChapter ? savedProgress.index : undefined)
       if (savedProgress) {
         dispatch({
           type: TypingStateActionType.SETUP_CHAPTER,
@@ -203,7 +207,7 @@ const App: React.FC = () => {
           {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
           <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">
             <Switcher />
-            <StartButton isLoading={isLoading} />
+            <StartButton isLoading={isLoading} resumedIndex={resumedIndex} />
           </div>
         </Header>
         <div className="relative flex h-full w-full flex-1 flex-col items-center justify-center pb-4">

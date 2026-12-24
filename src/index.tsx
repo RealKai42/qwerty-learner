@@ -7,6 +7,7 @@ import './index.css'
 import { AboutPage, AnalysisPage, EnglishAboutPage, ErrorBookPage, GalleryPage, KnownWordsPage, SentencePage, WordBookPage } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
+import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
@@ -88,5 +89,6 @@ function Root() {
 const container = document.getElementById('root')
 
 loadPolyfills().then(() => {
+  dropFinishedChapterPlaces()
   container && createRoot(container).render(<Root />)
 })

@@ -1,6 +1,7 @@
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { keepChapterPlace } from '@/store/chapterPlaces'
 import { currentPlaceAtom, saveCurrentPlaceAtom } from '@/store/dictPlaceAtom'
 import type { PracticeListId, PracticeWord } from '@/store/wordBookAtom'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
@@ -28,6 +29,7 @@ export function useListPractice() {
       setReviewModeInfo((old) => ({ ...old, isReviewMode: false }))
       setCurrentDictId(dictId)
       setCurrentChapter(chapter)
+      keepChapterPlace(progress)
       // Without this, a new practice would continue at the position of the last one.
       setProgress(progress)
       navigate('/')
