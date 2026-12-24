@@ -22,9 +22,12 @@ const GRADES = '一二三四五六七八九'.split('')
 
 export const dictionaryAliases: DictionaryAlias[] = [
   // 国内考试
-  { words: ['四级', '英语四级', '大学英语四级', 'siji'], ids: ['cet4', 'cet4-sub', 'xinghuoqiaoji_4'] },
-  { words: ['六级', '英语六级', '大学英语六级', 'liuji'], ids: ['cet6', 'cet6-high-freq', 'cet6-sub', 'xinghuoqiaoji_6'] },
-  { words: ['四六级', 'CET'], ids: ['cet4', 'cet6', 'cet6-high-freq', 'cet4-sub', 'cet6-sub', 'xinghuoqiaoji_4', 'xinghuoqiaoji_6'] },
+  { words: ['四级', '英语四级', '大学英语四级', 'siji'], ids: ['cet4', 'cet4-outline', 'cet4-sub', 'xinghuoqiaoji_4'] },
+  { words: ['六级', '英语六级', '大学英语六级', 'liuji'], ids: ['cet6', 'cet6-outline', 'cet6-high-freq', 'cet6-sub', 'xinghuoqiaoji_6'] },
+  {
+    words: ['四六级', 'CET'],
+    ids: ['cet4', 'cet6', 'cet4-outline', 'cet6-outline', 'cet6-high-freq', 'cet4-sub', 'cet6-sub', 'xinghuoqiaoji_4', 'xinghuoqiaoji_6'],
+  },
   { words: ['星火', '星火英语'], ids: ['xinghuoqiaoji_4', 'xinghuoqiaoji_6'] },
   { words: ['专四', '专业四级', '英专四级', 'TEM4'], ids: ['level4'] },
   { words: ['专八', '专业八级', '英专八级', 'TEM8'], ids: ['level8'] },
@@ -34,13 +37,20 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['英语二', '考研英语二'], ids: ['English_II', 'dancimimi_2'] },
   { words: ['考研闪过', '闪过'], ids: ['kaoyanshanguo2025', 'kaoyanshanguo_2023'] },
   { words: ['自考', '自学考试'], tags: ['自考英语二'] },
-  { words: ['公共英语', '公共英语三级', 'PETS3'], ids: ['pets3-2023', 'pets3'] },
+  { words: ['恋词', '恋练有词', '考研5500', '考研真题'], ids: ['kaoyan-exam-words'] },
+  { words: ['公共英语', 'PETS'], ids: ['pets1', 'pets2', 'pets3-2023', 'pets3'] },
+  { words: ['公共英语一级', 'PETS1'], ids: ['pets1'] },
+  { words: ['公共英语二级', 'PETS2'], ids: ['pets2'] },
+  { words: ['公共英语三级', 'PETS3'], ids: ['pets3-2023', 'pets3'] },
+  { words: ['AB级', 'A级', 'B级', '应用能力考试', '高职英语', 'PRETCO'], ids: ['english-ab'] },
+  { words: ['大英赛', '英语竞赛', 'NECCS'], ids: ['neccs-c'] },
   { words: ['学位英语', '成人英语', '成人学位', '成考英语'], ids: ['adult-bachelor-english', 'zhuan-sheng-ben-xue-shi'] },
   { words: ['高考', 'gaokao'], ids: ['gaokao3500', 'gaokaozhentihexin', 'gaokao-yuedu-gaopin'] },
   { words: ['中考', 'zhongkao'], ids: ['zhongkaohexin'] },
 
   // 留学和国际考试
   { words: ['雅思', 'IELTS', 'yasi'], ids: ['ielts'], tags: ['IELTS'] },
+  { words: ['学术英语', '学术词汇', 'Academic Word List', 'AWL'], ids: ['awl'] },
   { words: ['雅思王', '王陆', '王陆语料库', '雅思王听力'], text: /雅思wang|wanglu/i },
   { words: ['新东方'], text: /xdf/i },
   { words: ['何琼'], ids: ['heqiong'] },
