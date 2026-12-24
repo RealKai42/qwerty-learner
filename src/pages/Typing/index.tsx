@@ -15,7 +15,7 @@ import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
 import { showChapter } from './shownChapter'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
-import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
+import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
@@ -193,7 +193,7 @@ const App: React.FC = () => {
   }, [isLoadingDict])
 
   useConfetti(state.isFinished && state.chapterData.correctCount > 0)
-  useDonationInvite(state)
+  useChapterInvite(state)
 
   const { words: practiceWords } = state.chapterData
   const isAllKnown = chapterWords.length > 0 && words.length === 0 && practiceWords.length === 0

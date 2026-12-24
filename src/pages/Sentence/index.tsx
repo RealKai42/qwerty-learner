@@ -9,6 +9,7 @@ import { getItems } from './session'
 import { useReadAloud } from './useReadAloud'
 import { useSentenceBook } from './useSentences'
 import { readHistory, useSession } from './useSession'
+import { useSentenceInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import { EmptyMessage } from '@/components/PageFrame'
@@ -82,6 +83,8 @@ export default function SentencePage() {
   const session = state?.prepared.session
   // The result belongs to the session on show. A new one takes its place.
   const shownResult = result?.session.id === session?.id ? result : undefined
+
+  useSentenceInvite(shownResult?.session)
 
   const [hasSaveFailed, setHasSaveFailed] = useState(false)
   const track = (saving: Promise<unknown>) =>

@@ -1,20 +1,26 @@
 import type { ChapterResult, PracticeStats } from './rules'
+import type { Session } from '@/pages/Sentence/session'
+import { getItems } from '@/pages/Sentence/session'
+import { getTotals } from '@/pages/Sentence/totals'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Dictionary } from '@/typings'
 import { db } from '@/utils/db'
+import { readSentences } from '@/utils/db/sentences'
 import dayjs from 'dayjs'
 
 export async function readPracticeStats(): Promise<PracticeStats> {
-  const [chapters, words, timeStamps] = await Promise.all([
+  const [chapters, words, timeStamps, allSentences] = await Promise.all([
     db.chapterRecords.count(),
     db.wordRecords.count(),
     db.wordRecords.orderBy('timeStamp').keys(),
+    readSentences(),
   ])
   const days = new Set<string>()
-  // Finding the day is slow for tens of thousands of words, so look at one word per hour.
+  // Finding the day is slow for tens of thousands of words, so look at one of them per hour.
   let lastHour = -1
-  for (const timeStamp of timeStamps as number[]) {
+  const sentences = allSentences.filter(({ isSkipped }) => !isSkipped)
+  for (const timeStamp of [...(timeStamps as number[]), ...sentences.map(({ timeStamp }) => timeStamp)]) {
     const hour = Math.floor(timeStamp / 3600)
     if (hour === lastHour) continue
     lastHour = hour
@@ -24,7 +30,7 @@ export async function readPracticeStats(): Promise<PracticeStats> {
   let streak = 0
   for (let day = dayjs(); days.has(day.format('YYYY-MM-DD')); day = day.subtract(1, 'day')) streak += 1
 
-  return { chapters, words, practiceDays: days.size, streak }
+  return { chapters, words, sentences: sentences.length, practiceDays: days.size, streak }
 }
 
 /** Call this after the chapter is saved. */
@@ -64,6 +70,18 @@ export async function readChapterResult(
     }
   }
   return result
+}
+
+export function toSentenceResult(session: Session): ChapterResult {
+  const { count, cleanCount, accuracy, wpm } = getTotals(session)
+  return {
+    isSentences: true,
+    words: getItems(session).length,
+    practicedWords: count,
+    wrongWords: count - cleanCount,
+    accuracy,
+    wpm,
+  }
 }
 
 /** Words from the built-in dictionaries that were practiced last. They go into the picture. */

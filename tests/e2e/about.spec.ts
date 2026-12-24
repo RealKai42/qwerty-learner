@@ -131,11 +131,31 @@ test.describe('on a phone', () => {
   test.use({ viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true, permissions: ['clipboard-read', 'clipboard-write'] })
   test.skip(({ browserName }) => browserName !== 'chromium', 'Only Chromium emulates a phone with a clipboard.')
 
+  test('the button to pay is in view at once, and the amount is not asked twice', async ({ page }) => {
+    // An iPhone SE while Safari shows its bars.
+    await page.setViewportSize({ width: 375, height: 553 })
+    await page.goto('/')
+    const dialog = page.getByRole('dialog')
+    for (const amount of ['6 元', '50 元', '随意']) {
+      await page.getByRole('group', { name: '选择金额' }).getByRole('button', { name: amount, exact: true }).click()
+      await expect(dialog.getByRole('link', { name: /^打开支付宝/ })).toBeInViewport({ ratio: 1 })
+      await expect(dialog.getByRole('radio')).toHaveCount(0)
+      await dialog.getByRole('button', { name: '关闭' }).first().click()
+      await expect(dialog).toHaveCount(0)
+    }
+    // The link in the text names no amount.
+    await page.getByRole('main').getByRole('button', { name: '支持我们' }).click()
+    await expect(dialog.getByRole('radio', { name: '12' })).toBeChecked()
+    await expect(dialog.getByRole('link', { name: '打开支付宝，付 12 元' })).toBeInViewport({ ratio: 1 })
+  })
+
   test('people can pay without scanning their own screen, and save the picture', async ({ page, context }) => {
     await page.goto('/')
     await page.getByRole('main').getByRole('button', { name: '36 元' }).click()
     const dialog = page.getByRole('dialog')
     await expect(dialog.getByRole('link', { name: '打开支付宝，付 36 元' })).toBeVisible()
+    await dialog.getByRole('button', { name: '换个金额' }).click()
+    await expect(dialog.getByRole('radio', { name: '36' })).toBeFocused()
 
     const links = new Set<string | null>()
     for (const amount of ['6', '12', '36', '50', '66', '随意']) {
