@@ -20,7 +20,6 @@ import IconGithub from '~icons/tabler/brand-github'
 import IconVscode from '~icons/tabler/brand-vscode'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconBrandX from '~icons/tabler/brand-x'
-import IconFlag from '~icons/tabler/flag-3'
 import IconInfo from '~icons/tabler/info-circle'
 import IconLink from '~icons/tabler/link'
 import IconMail from '~icons/tabler/mail'
@@ -151,13 +150,6 @@ const Footer: React.FC = () => {
             icon={IconLink}
             onClick={() => navigate('/friend-links', { state: { from: practicePath } })}
           />
-          <FooterIcon
-            name={t('footer.links.chinaMirror')}
-            icon={IconFlag}
-            color="hover:text-red-500 dark:hover:text-red-400"
-            href="https://kaiyiwing.gitee.io/qwerty-learner"
-            target="_self"
-          />
         </div>
         <a className={TEXT_LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">
           鲁ICP备2022030649号
@@ -176,24 +168,16 @@ type FooterIconProps = {
   color?: string
   onClick?: () => void
   href?: string
-  target?: string
 }
 
-function FooterIcon({
-  name,
-  icon: Icon,
-  color = 'hover:text-indigo-600 dark:hover:text-indigo-300',
-  onClick,
-  href,
-  target = '_blank',
-}: FooterIconProps) {
+function FooterIcon({ name, icon: Icon, color = 'hover:text-indigo-600 dark:hover:text-indigo-300', onClick, href }: FooterIconProps) {
   // A control that keeps the focus after a click would take the next Space or Enter from the practice.
   const className = `${COLORED_ICON_BUTTON} ${color}`
   const icon = <Icon className="h-[18px] w-[18px]" />
   return (
     <Tooltip content={name}>
       {href ? (
-        <a className={className} href={href} target={target} rel="noreferrer" aria-label={name} onClick={(e) => e.currentTarget.blur()}>
+        <a className={className} href={href} target="_blank" rel="noreferrer" aria-label={name} onClick={(e) => e.currentTarget.blur()}>
           {icon}
         </a>
       ) : (
