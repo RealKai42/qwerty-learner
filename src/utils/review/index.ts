@@ -1,5 +1,5 @@
 import type { WordSchedule } from './schedule'
-import { addRecord, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
+import { addRecord, correctTime, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { PracticeWord } from '@/store/wordBookAtom'
@@ -23,6 +23,7 @@ type Schedule = {
   words: Map<string, WordSchedule>
   practiceDays: Set<number>
   lastId: number
+  lastTime?: number
   recordCount: number
 }
 
@@ -42,11 +43,14 @@ async function readNewRecords() {
     records.forEach((record) => {
       schedule.recordCount += 1
       schedule.lastId = record.id
-      schedule.practiceDays.add(toDay(new Date(record.timeStamp * 1000)))
+      const timeStamp = correctTime(record.timeStamp, schedule.lastTime)
+      if (timeStamp === undefined) return
+      schedule.lastTime = timeStamp
+      schedule.practiceDays.add(toDay(new Date(timeStamp * 1000)))
       const language = idDictionaryMap[record.dict]?.language
       if (!language) return
       const key = getScheduleKey(language, record.word)
-      schedule.words.set(key, addRecord(schedule.words.get(key), record, language))
+      schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, timeStamp }, language))
     })
     if (records.length < CHUNK_LENGTH) return
   }
