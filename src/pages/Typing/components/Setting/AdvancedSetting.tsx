@@ -7,6 +7,7 @@ import {
   isIgnoreCaseAtom,
   isKunreiShikiEnabledAtom,
   isShowAnswerOnHoverAtom,
+  isShowExampleAtom,
   isShowPrevAndNextWordAtom,
   isTextSelectableAtom,
   pronunciationConfigAtom,
@@ -21,6 +22,7 @@ export default function AdvancedSetting() {
   const { t } = useTranslation()
   const [randomConfig, setRandomConfig] = useAtom(randomConfigAtom)
   const [isShowPrevAndNextWord, setIsShowPrevAndNextWord] = useAtom(isShowPrevAndNextWordAtom)
+  const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
   const [isIgnoreCase, setIsIgnoreCase] = useAtom(isIgnoreCaseAtom)
   const [isTextSelectable, setIsTextSelectable] = useAtom(isTextSelectableAtom)
   const [isShowAnswerOnHover, setIsShowAnswerOnHover] = useAtom(isShowAnswerOnHoverAtom)
@@ -74,6 +76,12 @@ export default function AdvancedSetting() {
       </SettingGroup>
 
       <SettingGroup title={t('settings.advanced.display')}>
+        <SettingSwitch
+          label={t('settings.advanced.example')}
+          description={t('settings.advanced.exampleDescription')}
+          checked={isShowExample}
+          onChange={setIsShowExample}
+        />
         <SettingSwitch label={t('settings.advanced.neighbors')} checked={isShowPrevAndNextWord} onChange={setIsShowPrevAndNextWord} />
         <SettingSwitch
           label={t('settings.advanced.showHint')}

@@ -290,6 +290,11 @@ GitHub Pages: <https://realkai42.github.io/qwerty-learner/>
 一个非常酷的开源项目，使用 ts 实现，可以在练习打字的同时练习 js 内置 api，项目中添加代码 api 的想法便来源自此项目。
 <br/><br/>
 
+### 例句
+
+有出处的例句来自 [Tatoeba](https://tatoeba.org) 的贡献者，按 [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) 使用，其余由 AI 生成。每句的来源和改动见 [public/examples](./public/examples/README.md)。
+<br/><br/>
+
 ### 开源项目
 
 [React](https://github.com/facebook/react) & [CRA](https://github.com/facebook/create-react-app)

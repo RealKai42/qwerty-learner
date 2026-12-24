@@ -1,0 +1,101 @@
+import Tooltip from '@/components/Tooltip'
+import { useWordSource } from '@/components/WordBookButton'
+import { ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { idDictionaryMap } from '@/resources/dictionary'
+import { fontSizeConfigAtom, isTextSelectableAtom } from '@/store'
+import type { PracticeWord } from '@/store/wordBookAtom'
+import type { Word, WordExample } from '@/typings'
+import { examplesFetcher } from '@/utils/wordListFetcher'
+import { useAtomValue } from 'jotai'
+import { useTranslation } from 'react-i18next'
+import useSWR from 'swr'
+import IconEyeOff from '~icons/tabler/eye-off'
+
+type ExampleProps = {
+  word: Word
+  /** The words of the chapter. */
+  words: Word[]
+  showTrans: boolean
+  /** In dictation, the sentence must not give the word away. */
+  isWordHidden: boolean
+  onHide: () => void
+}
+
+/** A sentence with the word, under its translation. Words without an example show nothing. */
+export default function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps) {
+  const { t } = useTranslation()
+  const { translateFont } = useAtomValue(fontSizeConfigAtom)
+  const isTextSelectable = useAtomValue(isTextSelectableAtom)
+  const dictId = useWordSource(word).id
+  const exampleUrl = idDictionaryMap[dictId]?.exampleUrl
+  const { data: examples } = useSWR(exampleUrl ?? null, examplesFetcher, { revalidateOnFocus: false })
+  const example = exampleUrl ? examples?.[word.name] : undefined
+
+  // The place is kept while the examples load, and for the words of a mixed list, so that the word does not move.
+  const hasExamples = exampleUrl || words.some((item) => idDictionaryMap[(item as Partial<PracticeWord>).dict ?? '']?.exampleUrl)
+  if (!hasExamples) return null
+
+  // A low window has room for the word and its translation only.
+  return (
+    <div className="mx-auto h-[4.75em] w-[42rem] max-w-full [@media(max-height:579px)]:hidden" style={{ fontSize: translateFont }}>
+      {example && (
+        <div data-testid="example" className={`group relative text-center ${isTextSelectable ? 'select-text' : ''}`}>
+          <p lang="en" className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300">
+            <Sentence example={example} word={word.name} isWordHidden={isWordHidden} />
+          </p>
+          <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 dark:text-gray-400">
+            {showTrans && <span className="mr-2.5">{example.zh}</span>}
+            <Source example={example} />
+          </p>
+          <div className="absolute -right-10 -top-0.5 opacity-0 transition-opacity focus-within:opacity-100 group-hover:opacity-100">
+            {/* Reaches over the gap, so that the pointer can get to the button. */}
+            <span aria-hidden="true" className="absolute inset-y-0 -left-3 w-3" />
+            <button type="button" onClick={onHide} aria-label={t('example.hide')} title={t('example.hide')} className={ICON_BUTTON}>
+              <IconEyeOff className="h-[18px] w-[18px]" />
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function Sentence({ example, word, isWordHidden }: { example: WordExample; word: string; isWordHidden: boolean }) {
+  const form = example.form ?? word.toLowerCase()
+  return (
+    <>
+      {example.en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).map((part, index) => {
+        if (part.toLowerCase() !== form) return part
+        if (isWordHidden) return <span key={index} className="mx-0.5 inline-block w-[4em] border-b border-current" />
+        return (
+          <strong key={index} className="font-semibold text-gray-900 dark:text-white">
+            {part}
+          </strong>
+        )
+      })}
+    </>
+  )
+}
+
+function Source({ example: { tatoeba } }: { example: WordExample }) {
+  const { t } = useTranslation()
+  return (
+    <Tooltip
+      content={
+        tatoeba
+          ? t(tatoeba.edited ? 'example.tatoebaEdited' : 'example.tatoeba', { author: tatoeba.author, zhAuthor: tatoeba.zhAuthor })
+          : t('example.aiDetail')
+      }
+      placement="bottom"
+      className="inline-block whitespace-nowrap text-xs"
+    >
+      {tatoeba ? (
+        <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>
+          Tatoeba · {tatoeba.author}
+        </a>
+      ) : (
+        <span>{t('example.ai')}</span>
+      )}
+    </Tooltip>
+  )
+}

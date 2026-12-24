@@ -501,6 +501,8 @@
   },
   "settings": {
     "advanced": {
+      "example": "例句",
+      "exampleDescription": "显示在释义下面，目前支持 CET-4",
       "random": "打乱单词顺序",
       "randomDescription": "从下一章开始生效",
       "neighbors": "上一个 / 下一个单词",
@@ -793,6 +795,14 @@
       "xlsx": "Excel（.xlsx）",
       "csv": "CSV（.csv）"
     }
+  },
+  "example": {
+    "hide": "隐藏例句",
+    "hidden": "已隐藏例句，可以在「设置 - 练习」里重新打开",
+    "ai": "AI 生成",
+    "aiDetail": "这句话由 AI 生成，可能有错",
+    "tatoeba": "来自 Tatoeba：英文 {{author}}，中文 {{zhAuthor}}（CC BY 2.0 FR）",
+    "tatoebaEdited": "来自 Tatoeba：英文 {{author}}，中文 {{zhAuthor}}（CC BY 2.0 FR，有修改）"
   },
   "knownWords": {
     "title": "熟词",
