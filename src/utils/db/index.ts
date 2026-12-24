@@ -1,6 +1,7 @@
 import { saveInterruptedWords } from './interruptedWords'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
 import { ChapterRecord, ReviewRecord, WordRecord } from './record'
+import { countFailedWord } from './saveFailure'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
@@ -149,6 +150,7 @@ export function useSaveWordRecord() {
     async (wordRecord: WordRecord) => {
       const saving = db.wordRecords.add(wordRecord).catch((error) => {
         console.error('保存单词记录时出错：', error)
+        countFailedWord()
         return undefined
       })
       savingWords.add(saving)

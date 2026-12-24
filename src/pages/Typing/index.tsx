@@ -4,6 +4,7 @@ import BrandMenu from './components/BrandMenu'
 import DailyReviewButton from './components/DailyReview'
 import { DictChapterButton } from './components/DictChapterButton'
 import ResultScreen from './components/ResultScreen'
+import SaveFailureNotice from './components/SaveFailureNotice'
 import Speed from './components/Speed'
 import StartButton from './components/StartButton'
 import Switcher from './components/Switcher'
@@ -169,6 +170,7 @@ const App: React.FC = () => {
   return (
     <TypingContext.Provider value={{ state: state, dispatch }}>
       {state.isFinished && <ResultScreen />}
+      <SaveFailureNotice />
       <Layout>
         <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
           <DictChapterButton />
