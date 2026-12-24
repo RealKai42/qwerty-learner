@@ -373,6 +373,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   ielts_order: {
     'ball-pointpen': 'ball-point pen',
+    le: 'lead',
     papercutting: 'paper-cutting',
     salution: 'salutation',
     unemloyment: 'unemployment',
