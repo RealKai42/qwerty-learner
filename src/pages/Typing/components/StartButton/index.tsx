@@ -4,6 +4,7 @@ import type { TypingState } from '../../store/type'
 import UndoToast from '@/components/UndoToast'
 import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
+import { useStableCallback } from '@/hooks/useStableCallback'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, randomConfigAtom } from '@/store'
 import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
@@ -71,6 +72,7 @@ export default function StartButton({ isLoading, resumedIndex }: StartButtonProp
     setBeforeRestart(undefined)
   }
 
+  const isIgnored = useStableCallback((event: KeyboardEvent) => isDialogOpen() || (!state.isTyping && isKeyForControl(event)))
   // The result screen owns Enter once the chapter is finished.
   useHotkeys(
     'enter',
@@ -79,7 +81,7 @@ export default function StartButton({ isLoading, resumedIndex }: StartButtonProp
       enabled: !state.isFinished,
       enableOnFormTags: true,
       preventDefault: true,
-      ignoreEventWhen: (event) => isDialogOpen() || (!state.isTyping && isKeyForControl(event)),
+      ignoreEventWhen: isIgnored,
     },
     [onToggleIsTyping],
   )

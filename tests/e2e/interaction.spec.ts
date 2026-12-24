@@ -213,3 +213,86 @@ test('the statistics scroll with the keys, and stay where they were', async ({ p
   await page.getByRole('link', { name: '查看数据统计' }).click()
   await expect.poll(readTop).toBe(top)
 })
+
+test('in dictation, the word shows while Tab is held', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Control+v')
+  await expect.poll(() => readWord(page)).toBe('______')
+  const peek = async () => {
+    // Every time, not only the first one.
+    for (let i = 0; i < 3; i += 1) {
+      await page.keyboard.down('Tab')
+      await expect.poll(() => readWord(page)).toBe('cancel')
+      await page.keyboard.up('Tab')
+      await expect.poll(() => readWord(page)).toBe('______')
+    }
+  }
+  await peek()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await peek()
+})
+
+test('leaving a page twice goes back only once', async ({ page }) => {
+  await page.goto('/friend-links')
+  await expect(title(page, '友情链接')).toBeVisible()
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const pressEscapeTwice = () =>
+    page.evaluate(() => {
+      for (let i = 0; i < 2; i += 1) window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))
+    })
+  const clickCloseTwice = () =>
+    page.getByRole('button', { name: '返回练习' }).evaluate((button: HTMLButtonElement) => {
+      button.click()
+      button.click()
+    })
+  for (const leaveTwice of [pressEscapeTwice, clickCloseTwice]) {
+    // The second time, the first one must not have blocked it.
+    await page.getByRole('link', { name: '查看错题本' }).click()
+    await expect(title(page, '错题本')).toBeVisible()
+    await leaveTwice()
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    await page.waitForTimeout(500)
+    await expect(page).toHaveURL(/4173\/$/)
+  }
+
+  // The dialog of a dictionary has its own place in the history.
+  await page.getByRole('link', { name: 'CET-4' }).click()
+  await page
+    .getByRole('button', { name: /^CET-6 / })
+    .first()
+    .click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.waitForTimeout(400)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(title(page, '词库')).toBeVisible()
+})
+
+const DICTATION = '默写模式'
+
+test('Tab goes to every button above the word, and stays there after a closed panel', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const isFocused = (name: string) =>
+    page
+      .locator('header')
+      .getByRole('button', { name })
+      .evaluate((element) => element === document.activeElement)
+  for (const name of ['第 1 章', '发音及音标切换', '单词循环次数', DICTATION]) {
+    for (let i = 0; i < 20 && !(await isFocused(name)); i += 1) await page.keyboard.press('Tab')
+    expect(await isFocused(name), name).toBe(true)
+  }
+  await page.keyboard.press('Enter')
+  await page.waitForTimeout(400)
+  await page.keyboard.press('Escape')
+  await expect.poll(() => isFocused(DICTATION)).toBe(true)
+
+  // After a click, the next Space goes to the practice.
+  await page.locator('header').getByRole('button', { name: '第 1 章' }).click()
+  await page.getByRole('option', { name: '第 2 章', exact: true }).click()
+  await expect(page.getByRole('listbox')).toHaveCount(0)
+  await expect(page.locator('body')).toBeFocused()
+})

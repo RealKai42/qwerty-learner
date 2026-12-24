@@ -8,6 +8,7 @@ import { getDictionaryNameParts } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
+import { blurUnlessTabbed } from '@/utils/hotkeys'
 import range from '@/utils/range'
 import { Listbox, Transition } from '@headlessui/react'
 import { useAtom, useAtomValue } from 'jotai'
@@ -70,7 +71,7 @@ export const DictChapterButton = () => {
               <>
                 {open && <PausePractice wasTypingRef={wasTypingRef} />}
                 {/* A focused button would take the next Space or Enter from the practice. */}
-                <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
+                <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => blurUnlessTabbed(e.target)} className={CHIP}>
                   <span>{getChapterName(currentDictInfo, currentChapter)}</span>
                   <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
                 </Listbox.Button>

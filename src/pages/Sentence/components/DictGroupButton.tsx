@@ -5,6 +5,7 @@ import { useNextPageState } from '@/hooks/useBackToPractice'
 import { getDictionaryNameParts } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
+import { blurUnlessTabbed } from '@/utils/hotkeys'
 import { Listbox, Transition } from '@headlessui/react'
 import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -45,7 +46,7 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
         <Tooltip content={t('sentence.switchGroup')} placement="bottom" className="shrink-0">
           <Listbox value={group} onChange={onChange}>
             {/* A focused button would take the next Space or Enter from the practice. */}
-            <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
+            <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => blurUnlessTabbed(e.target)} className={CHIP}>
               <span>{t('sentence.group', { number: group + 1 })}</span>
               <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
             </Listbox.Button>

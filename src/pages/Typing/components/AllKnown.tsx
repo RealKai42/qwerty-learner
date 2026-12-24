@@ -10,6 +10,8 @@ import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
+const isEnterIgnored = (event: KeyboardEvent) => isDialogOpen() || isKeyForControl(event)
+
 /** In place of the word, when the user knows every word of the chapter. */
 export default function AllKnown({ total }: { total: number }) {
   const { t } = useTranslation()
@@ -35,7 +37,7 @@ export default function AllKnown({ total }: { total: number }) {
     setCurrentChapter(currentChapter + 1)
     dispatch({ type: TypingStateActionType.NEXT_CHAPTER })
   }
-  useHotkeys('enter', goOn, { preventDefault: true, ignoreEventWhen: (event) => isDialogOpen() || isKeyForControl(event) }, [goOn])
+  useHotkeys('enter', goOn, { preventDefault: true, ignoreEventWhen: isEnterIgnored }, [goOn])
 
   const practiceAnyway = () => {
     practiceWholeChapter()

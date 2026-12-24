@@ -1,3 +1,4 @@
+import { useStableCallback } from './useStableCallback'
 import { hotkeyConfigAtom } from '@/store'
 import type { HotkeyAction } from '@/utils/hotkeys'
 import { isDialogOpen } from '@/utils/hotkeys'
@@ -12,6 +13,7 @@ export function useActionHotkey(
   isIgnored?: (event: KeyboardEvent) => boolean,
 ) {
   const hotkey = useAtomValue(hotkeyConfigAtom)[action]
+  const ignoreEventWhen = useStableCallback((event: KeyboardEvent) => isDialogOpen() || !!isIgnored?.(event))
   useHotkeys(
     hotkey,
     callback,
@@ -19,9 +21,9 @@ export function useActionHotkey(
       enabled: hotkey !== '',
       enableOnFormTags: true,
       preventDefault: true,
-      ignoreEventWhen: (event) => isDialogOpen() || !!isIgnored?.(event),
+      ignoreEventWhen,
     },
-    [callback, isIgnored],
+    [callback],
   )
 }
 

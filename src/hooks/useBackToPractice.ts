@@ -1,3 +1,4 @@
+import { goBack } from '@/utils/goBack'
 import { useCallback } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
@@ -37,7 +38,7 @@ export function useBackToPractice() {
   const path = usePracticePath()
   const depth = (state as PageLocationState | null)?.depth
   return useCallback(() => {
-    if (depth) navigate(-depth)
+    if (depth) goBack(navigate, depth)
     else navigate(path, { replace: true })
   }, [depth, navigate, path])
 }

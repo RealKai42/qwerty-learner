@@ -108,6 +108,14 @@ export function isControlChosenByKeyboard(): boolean {
   return isControlFocused() && document.activeElement !== null && tabbedControls.has(document.activeElement)
 }
 
+/**
+ * Takes the focus off a button that got it from a click or from a dialog that was closed, because it would take the
+ * next Space from the word. Whoever goes there with Tab stays on it.
+ */
+export function blurUnlessTabbed(element: HTMLElement) {
+  if (!isTabbing && !tabbedControls.has(element)) element.blur()
+}
+
 /** Whether the key presses the control that the user went to with the keyboard. Space does nothing on a link. */
 export function isKeyForControl({ key }: KeyboardEvent): boolean {
   if (key !== 'Enter' && key !== ' ') return false

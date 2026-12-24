@@ -17,6 +17,7 @@ import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { currentDictInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import { sentenceDictIdAtom } from '@/store/sentenceAtom'
+import { goBack } from '@/utils/goBack'
 import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
@@ -97,7 +98,7 @@ export default function GalleryPage() {
   const nextPageState = useNextPageState()
   const openedDictId = (state as GalleryLocationState | null)?.openedDictId
   const showDictionary = (dictId: string | undefined) => {
-    if (!dictId) navigate(-1)
+    if (!dictId) goBack(navigate, 1)
     // Another volume takes the place of the one on show.
     else navigate(pathname, { replace: true, state: { ...state, openedDictId: dictId } })
   }
