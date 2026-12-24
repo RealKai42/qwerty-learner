@@ -7,6 +7,7 @@ import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
 import { isKnownWord } from '@/utils/db/known-words'
 import type { IWordRecord } from '@/utils/db/record'
+import { getCurrentName } from '@/utils/renamedWords'
 import { safeStorage } from '@/utils/safeStorage'
 
 /** How many words one review has. */
@@ -49,8 +50,9 @@ async function readNewRecords() {
       schedule.practiceDays.add(toDay(new Date(timeStamp * 1000)))
       const language = idDictionaryMap[record.dict]?.language
       if (!language) return
-      const key = getScheduleKey(language, record.word)
-      schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, timeStamp }, language))
+      const word = getCurrentName(record.dict, record.word)
+      const key = getScheduleKey(language, word)
+      schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, word, timeStamp }, language))
     })
     if (records.length < CHUNK_LENGTH) return
   }

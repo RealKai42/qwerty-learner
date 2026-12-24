@@ -22,8 +22,9 @@ type EntryListProps = {
   /** The name of the button that removes a word. */
   removeText: string
   getRemovedText: (word: string) => string
-  onRemove: (entry: IWordBookEntry) => Promise<void>
-  onRestore: (entry: IWordBookEntry) => Promise<void>
+  /** Returns what was removed, for `onRestore`. */
+  onRemove: (entry: IWordBookEntry) => Promise<IWordBookEntry[]>
+  onRestore: (entries: IWordBookEntry[]) => Promise<void>
 }
 
 /** The pages of a word list. A removed word can be put back for a while. */
@@ -36,7 +37,7 @@ export default function EntryList({ entries, language, removeText, getRemovedTex
   const page = Math.min(selected.language === language ? selected.page : 1, totalPages)
   const pageEntries = entries.slice((page - 1) * ITEM_PER_PAGE, page * ITEM_PER_PAGE)
 
-  const [removed, setRemoved] = useState<IWordBookEntry>()
+  const [removed, setRemoved] = useState<{ name: string; entries: IWordBookEntry[] }>()
   useEffect(() => {
     if (!removed) return
     const timer = window.setTimeout(() => setRemoved(undefined), UNDO_DURATION)
@@ -44,13 +45,12 @@ export default function EntryList({ entries, language, removeText, getRemovedTex
   }, [removed])
 
   const remove = async (entry: IWordBookEntry) => {
-    await onRemove(entry)
-    setRemoved(entry)
+    setRemoved({ name: entry.name, entries: await onRemove(entry) })
   }
 
   const undo = async () => {
     if (!removed) return
-    await onRestore(removed)
+    await onRestore(removed.entries)
     setRemoved(undefined)
   }
 

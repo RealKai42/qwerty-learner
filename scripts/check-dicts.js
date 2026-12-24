@@ -11,6 +11,7 @@ const entries = listDictionaries()
 
 const errors = []
 const urlById = new Map()
+const namesById = new Map()
 
 entries.forEach(({ id, url, length, chapterLengths }) => {
   // A dictionary that is listed twice is also counted twice.
@@ -29,6 +30,7 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
     return
   }
 
+  namesById.set(id, new Set(words.map((word) => word?.name)))
   if (words.length !== length) errors.push(`${id}: length is ${length}, but ${url} has ${words.length} words`)
   if (chapterLengths) {
     const total = chapterLengths.reduce((sum, chapterLength) => sum + chapterLength, 0)
@@ -90,6 +92,18 @@ const loadResource = (name) => {
   )
   return compiled.exports
 }
+
+// Practice records find a corrected word under its new spelling. The old one must be gone, or its records would move too.
+Object.entries(loadResource('renamedWords.ts').renamedWords).forEach(([id, renames]) => {
+  const names = namesById.get(id)
+  if (!names) errors.push(`renamed words: no dictionary has the id ${id}`)
+  else {
+    Object.entries(renames).forEach(([oldName, name]) => {
+      if (names.has(oldName)) errors.push(`renamed words: ${id} still has ${oldName}`)
+      if (!names.has(name)) errors.push(`renamed words: ${id} does not have ${name}`)
+    })
+  }
+})
 
 // The search aliases only name dictionaries, tags and categories that exist.
 loadResource('dictionaryAliases.ts').dictionaryAliases.forEach(({ words, ids = [], tags = [], categories = [], text }) => {
