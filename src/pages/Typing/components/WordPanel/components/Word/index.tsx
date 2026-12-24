@@ -33,7 +33,7 @@ import {
 } from '@/store'
 import type { Word } from '@/typings'
 import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
-import { useSaveWordRecord } from '@/utils/db'
+import { useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
 import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
@@ -92,6 +92,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const completionPauseConfig = useAtomValue(wordCompletionPauseConfigAtom)
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
   const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
+  const createWordRecord = useCreateWordRecord()
   const saveWordRecord = useSaveWordRecord()
   // const wordLogUploader = useMixPanelWordLogUploader(state)
   const [playKeySound, playBeepSound, playHintSound] = useKeySounds()
@@ -130,10 +131,9 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const finishPauseRef = useRef<(() => void) | null>(null)
   const onFinishRef = useRef(onFinish)
   onFinishRef.current = onFinish
-  const saveWordRecordRef = useRef(saveWordRecord)
-  saveWordRecordRef.current = saveWordRecord
   const pendingRecordRef = useRef({
     word,
+    createRecord: createWordRecord,
     wrongCount: 0,
     letterTimeArray: [] as number[],
     letterMistake: {} as WordState['letterMistake'],
@@ -143,12 +143,14 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     const pending = pendingRecordRef.current
     if (pending.saved || pending.wrongCount <= 0) return
     pending.saved = true
-    saveWordRecordRef.current({
-      word: pending.word.name,
-      wrongCount: pending.wrongCount,
-      letterTimeArray: pending.letterTimeArray.slice(),
-      letterMistake: structuredClone(pending.letterMistake),
-    })
+    saveWordRecord(
+      pending.createRecord({
+        word: pending.word.name,
+        wrongCount: pending.wrongCount,
+        letterTimeArray: pending.letterTimeArray.slice(),
+        letterMistake: structuredClone(pending.letterMistake),
+      }),
+    )
   }
 
   // From here on, everything that a key changes is a layout effect. It settles before the next key:
@@ -159,6 +161,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     if (pending.word !== word) {
       pendingRecordRef.current = {
         word,
+        createRecord: createWordRecord,
         wrongCount: 0,
         letterTimeArray: [],
         letterMistake: {},
@@ -169,6 +172,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
 
     pendingRecordRef.current = {
       word,
+      createRecord: pending.createRecord,
       wrongCount: wordState.wrongCount,
       letterTimeArray: wordState.letterTimeArray,
       letterMistake: wordState.letterMistake,
@@ -503,14 +507,16 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     const pending = pendingRecordRef.current
     if (!pending.saved) {
       pending.saved = true
-      saveWordRecord({
-        word: word.name,
-        wrongCount: wordState.wrongCount,
-        letterTimeArray: wordState.letterTimeArray,
-        letterMistake: wordState.letterMistake,
-        isPeeked: isPeekedRef.current,
-        dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
-      })
+      saveWordRecord(
+        pending.createRecord({
+          word: word.name,
+          wrongCount: wordState.wrongCount,
+          letterTimeArray: wordState.letterTimeArray,
+          letterMistake: wordState.letterMistake,
+          isPeeked: isPeekedRef.current,
+          dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
+        }),
+      )
     }
     if (!completionPauseConfig.isOpen) {
       onFinish()

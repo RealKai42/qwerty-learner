@@ -79,31 +79,28 @@ export type WordKeyLogger = {
   letterMistake: LetterMistakes
 }
 
-export function useSaveWordRecord() {
+type WordResult = {
+  word: string
+  wrongCount: number
+  letterTimeArray: number[]
+  letterMistake: LetterMistakes
+  isPeeked?: boolean
+  dictation?: WordDictationType
+}
+
+/**
+ * Makes the record of a word in the current dictionary. A word keeps the function from its start: the user can go on
+ * to another dictionary before the word is saved, and its mistakes still belong to the first one.
+ */
+export function useCreateWordRecord() {
   const isRevision = useAtomValue(isReviewModeAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const dictID = useAtomValue(currentDictIdAtom)
 
   const wordBookPractice = useAtomValue(wordBookPracticeAtom)
 
-  const { dispatch } = useContext(TypingContext) ?? {}
-
-  const saveWordRecord = useCallback(
-    async ({
-      word,
-      wrongCount,
-      letterTimeArray,
-      letterMistake,
-      isPeeked = false,
-      dictation,
-    }: {
-      word: string
-      wrongCount: number
-      letterTimeArray: number[]
-      letterMistake: LetterMistakes
-      isPeeked?: boolean
-      dictation?: WordDictationType
-    }) => {
+  return useCallback(
+    ({ word, wrongCount, letterTimeArray, letterMistake, isPeeked = false, dictation }: WordResult): WordRecord => {
       const timing = []
       for (let i = 1; i < letterTimeArray.length; i++) {
         const diff = letterTimeArray[i] - letterTimeArray[i - 1]
@@ -123,7 +120,17 @@ export function useSaveWordRecord() {
       )
       if (isPeeked) wordRecord.isPeeked = true
       if (dictation) wordRecord.dictation = dictation
+      return wordRecord
+    },
+    [currentChapter, dictID, isRevision, wordBookPractice.words],
+  )
+}
 
+export function useSaveWordRecord() {
+  const { dispatch } = useContext(TypingContext) ?? {}
+
+  return useCallback(
+    async (wordRecord: WordRecord) => {
       let dbID = -1
       try {
         dbID = await db.wordRecords.add(wordRecord)
@@ -135,10 +142,8 @@ export function useSaveWordRecord() {
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
       }
     },
-    [currentChapter, dictID, dispatch, isRevision, wordBookPractice.words],
+    [dispatch],
   )
-
-  return saveWordRecord
 }
 
 export function useDeleteMistakes() {
