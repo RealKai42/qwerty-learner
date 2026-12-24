@@ -99,9 +99,26 @@ export async function restoreToWordBook(entry: IWordBookEntry) {
   await wordBookDB.words.put(entry)
 }
 
-export async function replaceWordBook(entries: IWordBookEntry[]) {
-  await wordBookDB.transaction('rw', wordBookDB.words, async () => {
-    await wordBookDB.words.clear()
-    await wordBookDB.words.bulkPut(entries)
+/** Adds the words that are not in the list yet, and returns them. The others stay as they are. */
+export async function addMissingWords(table: Table<IWordBookEntry, [string, string, string]>, entries: IWordBookEntry[]) {
+  return table.db.transaction('rw', table, async () => {
+    const keys = new Set((await table.toCollection().primaryKeys()).map((key) => JSON.stringify(key)))
+    const missing = entries.filter((entry) => {
+      const key = JSON.stringify(entryKey(entry.language, entry))
+      if (keys.has(key)) return false
+      keys.add(key)
+      return true
+    })
+    await table.bulkAdd(missing)
+    return missing
+  })
+}
+
+/** Takes added words away again, except for the ones that the user has removed and saved anew. */
+export async function removeAddedWords(table: Table<IWordBookEntry, [string, string, string]>, entries: IWordBookEntry[]) {
+  await table.db.transaction('rw', table, async () => {
+    const keys = entries.map((entry) => entryKey(entry.language, entry))
+    const current = await table.bulkGet(keys)
+    await table.bulkDelete(keys.filter((_, index) => current[index]?.addedAt === entries[index].addedAt))
   })
 }

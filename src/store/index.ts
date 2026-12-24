@@ -1,4 +1,5 @@
 import atomForConfig from './atomForConfig'
+import atomWithSafeStorage from './atomWithSafeStorage'
 import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
 import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
@@ -19,11 +20,10 @@ import type {
 import type { ReviewRecord } from '@/utils/db/record'
 import { defaultsBeside } from '@/utils/hotkeys'
 import { atom } from 'jotai'
-import { atomWithStorage } from 'jotai/utils'
 
 // The first render needs the saved place. Otherwise the word of another chapter shows for a moment, and the words
 // are set up again when the place arrives, which loses the letters typed until then.
-export const currentDictIdAtom = atomWithStorage('currentDict', readStoredValue('currentDict', 'cet4'))
+export const currentDictIdAtom = atomWithSafeStorage('currentDict', readStoredValue('currentDict', 'cet4'))
 export const currentDictInfoAtom = atom<Dictionary>((get) => {
   const id = get(currentDictIdAtom)
   let dict = isPracticeListId(id) ? toPracticeListDictionary(id, get(wordBookPracticeAtom).words) : idDictionaryMap[id]
@@ -34,9 +34,9 @@ export const currentDictInfoAtom = atom<Dictionary>((get) => {
   return dict
 })
 
-export const currentChapterAtom = atomWithStorage('currentChapter', readStoredValue('currentChapter', 0))
+export const currentChapterAtom = atomWithSafeStorage('currentChapter', readStoredValue('currentChapter', 0))
 
-export const chapterProgressAtom = atomWithStorage<ChapterProgress | null>('chapterProgress', null)
+export const chapterProgressAtom = atomWithSafeStorage<ChapterProgress | null>('chapterProgress', null)
 
 export const loopWordConfigAtom = atomForConfig<{ times: LoopWordTimesOption }>('loopWordConfig', {
   times: 1,
@@ -79,11 +79,11 @@ export const randomConfigAtom = atomForConfig('randomConfig', {
   isOpen: false,
 })
 
-export const isShowPrevAndNextWordAtom = atomWithStorage('isShowPrevAndNextWord', true)
+export const isShowPrevAndNextWordAtom = atomWithSafeStorage('isShowPrevAndNextWord', true)
 
-export const isIgnoreCaseAtom = atomWithStorage('isIgnoreCase', readStoredValue('isIgnoreCase', true))
+export const isIgnoreCaseAtom = atomWithSafeStorage('isIgnoreCase', readStoredValue('isIgnoreCase', true))
 
-export const isShowAnswerOnHoverAtom = atomWithStorage('isShowAnswerOnHover', true)
+export const isShowAnswerOnHoverAtom = atomWithSafeStorage('isShowAnswerOnHover', true)
 
 // 'clear' starts the word over after a mistake. 'continue' keeps the input for the user to correct.
 export const errorHandleConfigAtom = atomForConfig('errorHandleConfig', {
@@ -99,10 +99,10 @@ export const wordCompletionPauseConfigAtom = atomForConfig('wordCompletionPauseC
 
 export const hotkeyConfigAtom = atomForConfig('hotkeyConfig', defaultsBeside(readStoredValue('hotkeyConfig', {})))
 
-export const isTextSelectableAtom = atomWithStorage('isTextSelectable', false)
+export const isTextSelectableAtom = atomWithSafeStorage('isTextSelectable', false)
 
 // Display preference only; both spelling systems are always accepted as input.
-export const isKunreiShikiEnabledAtom = atomWithStorage('isKunreiShikiEnabled', readStoredValue('isKunreiShikiEnabled', false))
+export const isKunreiShikiEnabledAtom = atomWithSafeStorage('isKunreiShikiEnabled', readStoredValue('isKunreiShikiEnabled', false))
 
 export const reviewModeInfoAtom = reviewInfoAtom({
   isReviewMode: false,
@@ -115,7 +115,7 @@ export const phoneticConfigAtom = atomForConfig('phoneticConfig', {
   type: 'us' as PhoneticType,
 })
 
-export const isOpenDarkModeAtom = atomWithStorage('isOpenDarkModeAtom', window.matchMedia('(prefers-color-scheme: dark)').matches)
+export const isOpenDarkModeAtom = atomWithSafeStorage('isOpenDarkModeAtom', window.matchMedia('(prefers-color-scheme: dark)').matches)
 
 export const isShowSkipAtom = atom(false)
 
@@ -150,12 +150,12 @@ export const activeDictationConfigAtom = atom(
   },
 )
 
-export const hasSeenReviewIntroAtom = atomWithStorage('hasSeenReviewIntro', readStoredValue('hasSeenReviewIntro', false))
+export const hasSeenReviewIntroAtom = atomWithSafeStorage('hasSeenReviewIntro', readStoredValue('hasSeenReviewIntro', false))
 
-export const dismissStartCardDateAtom = atomWithStorage<Date | null>(DISMISS_START_CARD_DATE_KEY, null)
+export const dismissStartCardDateAtom = atomWithSafeStorage<Date | null>(DISMISS_START_CARD_DATE_KEY, null)
 
 // Enhanced version promotion popup state
-export const hasSeenEnhancedPromotionAtom = atomWithStorage('hasSeenEnhancedPromotion', false)
+export const hasSeenEnhancedPromotionAtom = atomWithSafeStorage('hasSeenEnhancedPromotion', false)
 
 // for dev test
 //   dismissStartCardDateAtom = atom<Date | null>(new Date())

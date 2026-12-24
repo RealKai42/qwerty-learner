@@ -1,12 +1,13 @@
 import { useIsSkippingKnown } from './useIsSkippingKnown'
 import { CHAPTER_LENGTH } from '@/constants'
 import { currentChapterAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
+import { OTHER_TAB_DELAY, isOtherTabOpeningChapter } from '@/store/otherTab'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { Word, WordWithIndex } from '@/typings/index'
 import { isKnownWord, useAreKnownWordsReady } from '@/utils/db/known-words'
 import { toTransList, wordListFetcher } from '@/utils/wordListFetcher'
 import { useAtom, useAtomValue } from 'jotai'
-import { useMemo } from 'react'
+import { useEffect, useMemo } from 'react'
 import useSWR from 'swr'
 
 export type UseWordListResult = {
@@ -28,9 +29,16 @@ export function useWordList(): UseWordListResult {
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
 
   // Reset current chapter to 0, when currentChapter is greater than chapterCount, or is still -1 after a review.
-  if (currentChapter >= currentDictInfo.chapterCount || (currentChapter < 0 && !isReviewMode)) {
+  const isOutOfRange = currentChapter >= currentDictInfo.chapterCount || (currentChapter < 0 && !isReviewMode)
+  if (isOutOfRange && !isOtherTabOpeningChapter()) {
     setCurrentChapter(0)
   }
+  // The other tab gets this value too. Setting it before the right chapter arrives would move that tab to chapter 1.
+  useEffect(() => {
+    if (!isOutOfRange) return
+    const timer = window.setTimeout(() => setCurrentChapter(0), OTHER_TAB_DELAY)
+    return () => window.clearTimeout(timer)
+  }, [isOutOfRange, setCurrentChapter])
 
   const { words: listWords } = useAtomValue(wordBookPracticeAtom)
   const isPracticeList = isPracticeListId(currentDictInfo.id)

@@ -1,4 +1,5 @@
-import { createJSONStorage } from 'jotai/utils'
+import { createSafeJSONStorage } from './atomWithSafeStorage'
+import { safeStorage } from '@/utils/safeStorage'
 
 /**
  * A storage for one atom that keeps the identity of its value. An atom reads the storage again when a page starts to
@@ -6,13 +7,13 @@ import { createJSONStorage } from 'jotai/utils'
  * copy counts as another list: it restarts the word that is already on show, and the letters typed until then are lost.
  */
 export function createSameValueStorage<T>() {
-  const storage = createJSONStorage<T>(() => localStorage)
+  const storage = createSafeJSONStorage<T>()
   let last: { json: string; value: T } | undefined
 
   return {
     ...storage,
     getItem: (key: string, initialValue: T): T => {
-      const json = localStorage.getItem(key)
+      const json = safeStorage.getItem(key)
       if (last && json === last.json) return last.value
       const value = storage.getItem(key, initialValue)
       if (json !== null) last = { json, value }

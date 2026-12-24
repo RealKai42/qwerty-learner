@@ -1,5 +1,7 @@
+import { saveInterruptedWords } from './interruptedWords'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
 import { ChapterRecord, ReviewRecord, WordRecord } from './record'
+import { countFailedWord } from './saveFailure'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
@@ -42,6 +44,45 @@ db.wordRecords.mapToClass(WordRecord)
 db.chapterRecords.mapToClass(ChapterRecord)
 db.reviewRecords.mapToClass(ReviewRecord)
 
+/**
+ * Two records with the same content are the same attempt. The dictionary and the chapter are left out, like in the merge
+ * of a backup: a mistake may have been filed under a review at first.
+ */
+function getContent({ word, timeStamp, timing, wrongCount }: IWordRecord) {
+  return JSON.stringify([word, timeStamp, timing, wrongCount])
+}
+
+// All queries wait for this, so that the error book and the review see these mistakes at once.
+db.on('ready', () =>
+  saveInterruptedWords((records) =>
+    // Tabs that open at the same time all have these records. The first one saves them, and the others find them here.
+    db.transaction('rw', db.wordRecords, async () => {
+      const contents = new Set(records.map(getContent))
+      const saved = await db.wordRecords
+        .where('word')
+        .anyOf(records.map(({ word }) => word))
+        .filter((record) => contents.has(getContent(record)))
+        .toArray()
+      const savedContents = new Set(saved.map(getContent))
+      await db.wordRecords.bulkAdd(records.filter((record) => !savedContents.has(getContent(record))))
+    }),
+  ),
+)
+
+type SavedRecord = IWordRecord & { id: number }
+
+/** The words that the database has not confirmed yet. Each gives its id, or `undefined` when it was not saved. */
+const savingWords = new Set<Promise<number | undefined>>()
+
+async function addChapterRecord(record: ChapterRecord) {
+  // Not after the last words: the user can go on or close the page before they are confirmed.
+  const words = Array.from(savingWords)
+  const id = await db.chapterRecords.add(record)
+  const wordIds = (await Promise.all(words)).filter((wordId): wordId is number => wordId !== undefined)
+  const newIds = wordIds.filter((wordId) => !record.wordRecordIds.includes(wordId))
+  if (newIds.length > 0) await db.chapterRecords.update(id, { wordRecordIds: [...record.wordRecordIds, ...newIds] })
+}
+
 export function useSaveChapterRecord() {
   const currentChapter = useAtomValue(currentChapterAtom)
   const isRevision = useAtomValue(isReviewModeAtom)
@@ -66,7 +107,7 @@ export function useSaveChapterRecord() {
         words.length,
         wordRecordIds ?? [],
       )
-      db.chapterRecords.add(chapterRecord)
+      addChapterRecord(chapterRecord).catch((error) => console.error('保存章节记录时出错：', error))
     },
     [currentChapter, dictID, isRevision],
   )
@@ -79,31 +120,28 @@ export type WordKeyLogger = {
   letterMistake: LetterMistakes
 }
 
-export function useSaveWordRecord() {
+type WordResult = {
+  word: string
+  wrongCount: number
+  letterTimeArray: number[]
+  letterMistake: LetterMistakes
+  isPeeked?: boolean
+  dictation?: WordDictationType
+}
+
+/**
+ * Makes the record of a word in the current dictionary. A word keeps the function from its start: the user can go on
+ * to another dictionary before the word is saved, and its mistakes still belong to the first one.
+ */
+export function useCreateWordRecord() {
   const isRevision = useAtomValue(isReviewModeAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const dictID = useAtomValue(currentDictIdAtom)
 
   const wordBookPractice = useAtomValue(wordBookPracticeAtom)
 
-  const { dispatch } = useContext(TypingContext) ?? {}
-
-  const saveWordRecord = useCallback(
-    async ({
-      word,
-      wrongCount,
-      letterTimeArray,
-      letterMistake,
-      isPeeked = false,
-      dictation,
-    }: {
-      word: string
-      wrongCount: number
-      letterTimeArray: number[]
-      letterMistake: LetterMistakes
-      isPeeked?: boolean
-      dictation?: WordDictationType
-    }) => {
+  return useCallback(
+    ({ word, wrongCount, letterTimeArray, letterMistake, isPeeked = false, dictation }: WordResult): WordRecord => {
       const timing = []
       for (let i = 1; i < letterTimeArray.length; i++) {
         const diff = letterTimeArray[i] - letterTimeArray[i - 1]
@@ -123,36 +161,78 @@ export function useSaveWordRecord() {
       )
       if (isPeeked) wordRecord.isPeeked = true
       if (dictation) wordRecord.dictation = dictation
+      return wordRecord
+    },
+    [currentChapter, dictID, isRevision, wordBookPractice.words],
+  )
+}
 
-      let dbID = -1
-      try {
-        dbID = await db.wordRecords.add(wordRecord)
-      } catch (e) {
-        console.error(e)
-      }
+export function useSaveWordRecord() {
+  const { dispatch } = useContext(TypingContext) ?? {}
+
+  return useCallback(
+    async (wordRecord: WordRecord) => {
+      const saving = db.wordRecords.add(wordRecord).catch((error) => {
+        console.error('保存单词记录时出错：', error)
+        countFailedWord()
+        return undefined
+      })
+      savingWords.add(saving)
+      const id = await saving
+      savingWords.delete(saving)
       if (dispatch) {
-        dbID > 0 && dispatch({ type: TypingStateActionType.ADD_WORD_RECORD_ID, payload: dbID })
+        if (id !== undefined) dispatch({ type: TypingStateActionType.ADD_WORD_RECORD_ID, payload: id })
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: false })
       }
     },
-    [currentChapter, dictID, dispatch, isRevision, wordBookPractice.words],
+    [dispatch],
   )
-
-  return saveWordRecord
 }
 
-export function useDeleteWordRecord() {
-  const deleteWordRecord = useCallback(async (word: string, dict: string) => {
+export function useDeleteMistakes() {
+  /** Deletes the attempts with a mistake and returns them. The others still count for the reviews and the statistics. */
+  const deleteMistakes = useCallback(async (word: string, dict: string): Promise<IWordRecord[]> => {
     try {
-      const deletedCount = await db.wordRecords.where({ word, dict }).delete()
-      return deletedCount
+      return await db.transaction('rw', db.wordRecords, async () => {
+        const mistakes = db.wordRecords.where({ word, dict }).filter(({ wrongCount }) => wrongCount > 0)
+        const records = await mistakes.toArray()
+        await mistakes.delete()
+        return records
+      })
     } catch (error) {
       console.error(`删除单词记录时出错：`, error)
+      return []
     }
   }, [])
 
-  /** Put back deleted records under their old ids, which chapter records refer to. */
-  const restoreWordRecords = useCallback((records: IWordRecord[]) => db.wordRecords.bulkPut(records), [])
+  /**
+   * Puts back deleted records under their old ids, which chapter records refer to. A backup that another tab merged in
+   * the meantime may have brought the same records, or taken an id for another record.
+   */
+  const restoreWordRecords = useCallback(
+    (records: IWordRecord[]) =>
+      db.transaction('rw', db.wordRecords, async () => {
+        // Equal records are separate attempts, so each one needs a copy of its own.
+        const restoredIds = new Set<number>()
+        for (const record of records as SavedRecord[]) {
+          let { id } = record
+          const content = getContent(record)
+          const copies = db.wordRecords.where({ word: record.word }).filter((other) => getContent(other) === content)
+          const copy = ((await copies.toArray()) as SavedRecord[]).find((other) => !restoredIds.has(other.id))
+          // Undoing the merge deletes the copy, and must not take this record with it.
+          if (copy) await db.wordRecords.delete(copy.id)
 
-  return { deleteWordRecord, restoreWordRecords }
+          if (await db.wordRecords.get(id)) {
+            // Right after the other record, so the order of the practice stays.
+            const next = (await db.wordRecords.where(':id').above(id).first()) as { id: number } | undefined
+            id = next ? (id + next.id) / 2 : id + 1
+          }
+          await db.wordRecords.add({ ...record, id } as SavedRecord)
+          restoredIds.add(id)
+        }
+      }),
+    [],
+  )
+
+  return { deleteMistakes, restoreWordRecords }
 }
