@@ -32,7 +32,8 @@ export default function Switcher() {
   useActionHotkey('toggleTranslation', changeTransVisibleState)
 
   return (
-    <div className="flex items-center gap-0.5 lg:gap-1.5">
+    // In a narrow window, the name of the dictionary needs the space more.
+    <div className="flex items-center md:gap-0.5 lg:gap-1.5 max-lg:[&_button]:min-w-[1.75rem] max-lg:[&_button]:px-1">
       <PronunciationSwitcher />
       <LoopWordSwitcher />
       <WordDictationSwitcher />
@@ -51,7 +52,7 @@ export default function Switcher() {
           <span className={TOOL_LABEL}>{t('header.translation')}</span>
         </button>
       </Tooltip>
-      <span aria-hidden="true" className="mx-1 h-4 w-px bg-gray-200 dark:bg-gray-700" />
+      <span aria-hidden="true" className="mx-1 hidden h-4 w-px bg-gray-200 dark:bg-gray-700 lg:block" />
       <Tooltip content={t('header.errorBook')} placement="bottom">
         <ErrorBookButton />
       </Tooltip>
