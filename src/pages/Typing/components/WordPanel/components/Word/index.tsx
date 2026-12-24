@@ -33,8 +33,8 @@ import {
 } from '@/store'
 import type { Word } from '@/typings'
 import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
-import { useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
-import { forgetInterruptedWord, keepInterruptedWord } from '@/utils/db/interruptedWords'
+import { takeBackInterruptedWord, useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
+import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
@@ -167,7 +167,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       if (kept) keepInterruptedWord(kept)
     }
     const onPageShow = () => {
-      if (kept) forgetInterruptedWord(kept)
+      if (kept) takeBackInterruptedWord(kept)
       kept = undefined
     }
     window.addEventListener('pagehide', onPageHide)

@@ -1,5 +1,5 @@
 import type { Dictionary, Word } from '@/typings'
-import { db } from '@/utils/db'
+import { db, subscribeToLateMistakes } from '@/utils/db'
 import type { WordRecord } from '@/utils/db/record'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import { useEffect, useState } from 'react'
@@ -23,6 +23,9 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
   const { data: wordList, error, isLoading } = useSWR(dict?.url, wordListFetcher)
 
   const [errorWordData, setErrorData] = useState<TErrorWordData[]>([])
+
+  const [lateCount, setLateCount] = useState(0)
+  useEffect(() => subscribeToLateMistakes(() => setLateCount((count) => count + 1)), [])
 
   useEffect(() => {
     if (!wordList) return
@@ -82,7 +85,7 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
 
         setErrorData(res)
       })
-  }, [dict.id, wordList, reload])
+  }, [dict.id, wordList, reload, lateCount])
 
   return { errorWordData, isLoading, error }
 }

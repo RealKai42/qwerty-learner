@@ -172,6 +172,64 @@ test('a mistake is kept when the page is refreshed or closed in the middle of th
   expect((await read(next)).slice(3)).toEqual([['numerous', 1]])
 })
 
+test('a mistake that a closing page keeps late is saved by the page that is open already', async ({ page, context }) => {
+  await page.goto('/')
+  await addRecords(page, [toRecord('salary', 3, 1)])
+  await expect.poll(() => readWord(page)).not.toBe('')
+  const { origin } = new URL(page.url())
+  const book = await context.newPage()
+  await book.goto('/error-book')
+  await expect(book.getByRole('listitem')).toHaveCount(1)
+  await page.goto(`${origin}/926.json`)
+  await page.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), toRecord('cancel', 1, 1))
+  await expect(book.getByRole('listitem')).toHaveCount(2)
+  expect((await readTable(book, 'wordRecords')).map(({ word }) => word)).toEqual(['salary', 'cancel'])
+  expect(await book.evaluate(() => localStorage.getItem('interruptedWords'))).toBeNull()
+})
+
+test('tabs do not hand a kept mistake to each other for ever when it cannot be saved', async ({ page, context }) => {
+  await context.addInitScript(() => {
+    IDBObjectStore.prototype.add = () => {
+      throw new DOMException('full', 'QuotaExceededError')
+    }
+    const { setItem } = Storage.prototype
+    Storage.prototype.setItem = function (key, value) {
+      if (key === 'interruptedWords') sessionStorage.setItem('writes', `${Number(sessionStorage.getItem('writes')) + 1}`)
+      setItem.call(this, key, value)
+    }
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).not.toBe('')
+  const { origin } = new URL(page.url())
+  const tabs = [page, await context.newPage()]
+  await tabs[1].goto('/error-book')
+  await expect(tabs[1].getByText('还没有错词')).toBeVisible()
+  const closing = await context.newPage()
+  await closing.goto(`${origin}/926.json`)
+  await closing.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), toRecord('cancel', 1, 1))
+  await closing.waitForTimeout(1000)
+  for (const tab of tabs) expect(Number(await tab.evaluate(() => sessionStorage.getItem('writes')))).toBeLessThanOrEqual(2)
+  expect(await closing.evaluate(() => localStorage.getItem('interruptedWords'))).toContain('cancel')
+})
+
+test('a word that goes on after the page comes back is recorded once', async ({ page, context }) => {
+  await page.goto('/')
+  await start(page, 'cancel')
+  const book = await context.newPage()
+  await book.goto('/error-book')
+  await expect(book.getByText('还没有错词')).toBeVisible()
+  await page.bringToFront()
+  await mistype(page)
+  await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true })))
+  await expect(book.getByRole('listitem')).toHaveCount(1)
+  await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })))
+  await expect.poll(() => readTable(page, 'wordRecords')).toEqual([])
+  await typeWord(page, 'cancel')
+  await expect
+    .poll(async () => (await readTable(page, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount]))
+    .toEqual([['cancel', 1]])
+})
+
 test('tabs that open at the same time save a kept mistake once', async ({ page, context }) => {
   await page.goto('/')
   await addRecords(page, [toRecord('salary', 3)])

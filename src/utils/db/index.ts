@@ -1,4 +1,4 @@
-import { saveInterruptedWords } from './interruptedWords'
+import { forgetInterruptedWord, saveInterruptedWords, watchInterruptedWords } from './interruptedWords'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
 import { ChapterRecord, ReviewRecord, WordRecord } from './record'
 import { countFailedWord } from './saveFailure'
@@ -52,22 +52,55 @@ function getContent({ word, timeStamp, timing, wrongCount }: IWordRecord) {
   return JSON.stringify([word, timeStamp, timing, wrongCount])
 }
 
-// All queries wait for this, so that the error book and the review see these mistakes at once.
-db.on('ready', () =>
+const saveKeptWords = () =>
   saveInterruptedWords((records) =>
     // Tabs that open at the same time all have these records. The first one saves them, and the others find them here.
     db.transaction('rw', db.wordRecords, async () => {
-      const contents = new Set(records.map(getContent))
-      const saved = await db.wordRecords
-        .where('word')
-        .anyOf(records.map(({ word }) => word))
-        .filter((record) => contents.has(getContent(record)))
-        .toArray()
+      const saved = await findSameRecords(records)
       const savedContents = new Set(saved.map(getContent))
       await db.wordRecords.bulkAdd(records.filter((record) => !savedContents.has(getContent(record))))
     }),
-  ),
-)
+  )
+
+function findSameRecords(records: IWordRecord[]) {
+  const contents = new Set(records.map(getContent))
+  return db.wordRecords
+    .where('word')
+    .anyOf(records.map(({ word }) => word))
+    .filter((record) => contents.has(getContent(record)))
+    .toArray()
+}
+
+// All queries wait for this, so that the error book and the review see these mistakes at once.
+db.on('ready', saveKeptWords)
+
+const lateMistakeListeners = new Set<() => void>()
+
+watchInterruptedWords(async () => {
+  await saveKeptWords()
+  lateMistakeListeners.forEach((listener) => listener())
+})
+
+/** Calls `listener` when mistakes from a page that has just closed were saved after this page had opened. */
+export function subscribeToLateMistakes(listener: () => void) {
+  lateMistakeListeners.add(listener)
+  return () => {
+    lateMistakeListeners.delete(listener)
+  }
+}
+
+/** Takes back the mistakes that were kept when the page was hidden, because the word goes on. */
+export async function takeBackInterruptedWord(record: IWordRecord) {
+  if (forgetInterruptedWord(record)) return
+  try {
+    await db.transaction('rw', db.wordRecords, async () => {
+      const [saved] = (await findSameRecords([record])) as SavedRecord[]
+      if (saved) await db.wordRecords.delete(saved.id)
+    })
+  } catch (error) {
+    console.error('取回没打完的单词时出错：', error)
+  }
+}
 
 type SavedRecord = IWordRecord & { id: number }
 
