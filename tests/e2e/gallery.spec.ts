@@ -153,7 +153,7 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
       total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
     }
   }
-  expect(total).toBe(466)
+  expect(total).toBe(473)
 })
 
 test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {

@@ -62,10 +62,15 @@ export const dictionaryTabs: DictionaryTab[] = [
             name: '人教版 新教材',
             note: '三年级起点',
             next: 'volume',
+            // 五下 is not out yet.
+            gapsBefore: ['pep-2024-liu1'],
             volumes: [
               ['pep-2024-san1', '三上'],
               ['pep-2024-san2', '三下'],
               ['pep-2024-si1', '四上'],
+              ['pep-2024-si2', '四下'],
+              ['pep-2024-wu1', '五上'],
+              ['pep-2024-liu1', '六上'],
             ],
           },
           { name: '译林版', volumes: [['Yilin4_2', '四下']] },
@@ -160,7 +165,17 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: textbook(/[七八九]年级|初中|中考/),
         hint: TEXTBOOK_HINT,
         items: [
-          { name: '人教版 新教材', volumes: [['pep-2024-qi2', '七下']] },
+          {
+            name: '人教版 新教材',
+            next: 'volume',
+            volumes: [
+              ['pep-2024-qi1', '七上'],
+              ['pep-2024-qi2', '七下'],
+              ['pep-2024-ba1', '八上'],
+              ['pep-2024-ba2', '八下'],
+              ['pep-2024-jiu1', '九上'],
+            ],
+          },
           {
             name: '外研版 新教材',
             next: 'volume',
