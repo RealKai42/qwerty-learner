@@ -169,7 +169,7 @@
     },
     "tongdeng-xueli": {
       "name": "Equivalent degree exam words",
-      "description": "English exam for a master\u2019s degree with equivalent qualifications"
+      "description": "English exam for a master’s degree with equivalent qualifications"
     },
     "kaoyan-outline": {
       "name": "Kaoyan syllabus words",
@@ -885,9 +885,17 @@
       "name": "Grade 4 Vol. 2",
       "description": "PEP Grade 4 Vol. 2"
     },
+    "pep-2024-si2": {
+      "name": "Grade 4 Vol. 2 (new)",
+      "description": "PEP Grade 4 Vol. 2, new edition from spring 2026"
+    },
     "wu1": {
       "name": "Grade 5 Vol. 1",
       "description": "PEP Grade 5 Vol. 1"
+    },
+    "pep-2024-wu1": {
+      "name": "Grade 5 Vol. 1 (new)",
+      "description": "PEP Grade 5 Vol. 1, new edition from autumn 2026"
     },
     "wu2": {
       "name": "Grade 5 Vol. 2",
@@ -896,6 +904,10 @@
     "liu1": {
       "name": "Grade 6 Vol. 1",
       "description": "PEP Grade 6 Vol. 1"
+    },
+    "pep-2024-liu1": {
+      "name": "Grade 6 Vol. 1 (new)",
+      "description": "PEP Grade 6 Vol. 1, new edition from autumn 2026"
     },
     "liu2": {
       "name": "Grade 6 Vol. 2",
@@ -953,6 +965,10 @@
       "name": "Grade 7 Vol. 1",
       "description": "PEP Grade 7 Vol. 1"
     },
+    "pep-2024-qi1": {
+      "name": "Grade 7 Vol. 1 (new)",
+      "description": "PEP Grade 7 Vol. 1, new edition from autumn 2024"
+    },
     "qi2": {
       "name": "Grade 7 Vol. 2",
       "description": "PEP Grade 7 Vol. 2"
@@ -965,13 +981,25 @@
       "name": "Grade 8 Vol. 1",
       "description": "PEP Grade 8 Vol. 1"
     },
+    "pep-2024-ba1": {
+      "name": "Grade 8 Vol. 1 (new)",
+      "description": "PEP Grade 8 Vol. 1, new edition from autumn 2025"
+    },
     "ba2": {
       "name": "Grade 8 Vol. 2",
       "description": "PEP Grade 8 Vol. 2"
     },
+    "pep-2024-ba2": {
+      "name": "Grade 8 Vol. 2 (new)",
+      "description": "PEP Grade 8 Vol. 2, new edition from spring 2026"
+    },
     "jiu": {
       "name": "Grade 9",
       "description": "PEP Grade 9"
+    },
+    "pep-2024-jiu1": {
+      "name": "Grade 9 Vol. 1 (new)",
+      "description": "PEP Grade 9 Vol. 1, new edition from autumn 2026"
     },
     "renjiaogaozhong1": {
       "name": "High Compulsory 1",
