@@ -1,11 +1,10 @@
 import Tooltip from '@/components/Tooltip'
 import { useWordSource } from '@/components/WordBookButton'
 import { ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
-import { idDictionaryMap } from '@/resources/dictionary'
 import { fontSizeConfigAtom, isTextSelectableAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample } from '@/typings'
-import { examplesFetcher } from '@/utils/wordListFetcher'
+import { examplesFetcher, getExampleUrl } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -30,8 +29,7 @@ export default function Example({ word, words, showTrans, isWordHidden, onHide }
   const { t } = useTranslation()
   const { translateFont } = useAtomValue(fontSizeConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
-  const dictId = useWordSource(word).id
-  const exampleUrl = idDictionaryMap[dictId]?.exampleUrl
+  const exampleUrl = getExampleUrl(useWordSource(word).id)
   const { data: examples } = useSWR(exampleUrl ?? null, examplesFetcher, { revalidateOnFocus: false })
   const example = exampleUrl ? examples?.[word.name] : undefined
 
@@ -58,7 +56,7 @@ export default function Example({ word, words, showTrans, isWordHidden, onHide }
   }, [word, example, showTrans, translateFont])
 
   // The place is kept while the examples load, and for the words of a mixed list, so that the word does not move.
-  const hasExamples = exampleUrl || words.some((item) => idDictionaryMap[(item as Partial<PracticeWord>).dict ?? '']?.exampleUrl)
+  const hasExamples = exampleUrl || words.some((item) => getExampleUrl((item as Partial<PracticeWord>).dict ?? ''))
   if (!hasExamples) return null
 
   return (
