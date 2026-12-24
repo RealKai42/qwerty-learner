@@ -113,10 +113,3 @@ export async function removeKnownWord(word: Word, language: LanguageType) {
   keys.delete(keyOf(word, language))
   update(keys)
 }
-
-export async function replaceKnownWords(entries: IWordBookEntry[]) {
-  await knownWordsDB.transaction('rw', knownWordsDB.words, async () => {
-    await knownWordsDB.words.clear()
-    await knownWordsDB.words.bulkPut(entries)
-  })
-}

@@ -2,6 +2,7 @@ import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { TypingContext, TypingStateActionType } from '../../store'
 import ShareButton from '../ShareButton'
+import BackupReminder from './BackupReminder'
 import MoreReviewButton from './MoreReviewButton'
 import RemarkRing from './RemarkRing'
 import ReviewMoreButton from './ReviewMoreButton'
@@ -449,6 +450,7 @@ const ResultScreen = () => {
                 </button>
               )}
             </div>
+            <BackupReminder />
           </section>
         </div>
       </Transition>

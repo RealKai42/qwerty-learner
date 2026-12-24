@@ -8,7 +8,7 @@ import { atom } from 'jotai'
 
 const STORAGE_KEY = 'donation'
 
-function readHistory(): DonationHistory {
+export function readHistory(): DonationHistory {
   try {
     const saved = localStorage.getItem(STORAGE_KEY)
     if (saved) return { ...EMPTY_HISTORY, ...JSON.parse(saved) }

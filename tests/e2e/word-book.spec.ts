@@ -139,24 +139,10 @@ test('keeps the words when an older backup is imported', async ({ page }) => {
   await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
-  await page.getByRole('button', { name: '导入数据' }).click()
+  await page.getByRole('button', { name: '选择文件' }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: Buffer.from(backup) })
-  await expect(page.getByText('备份里没有生词本')).toBeVisible()
-  await page.getByRole('button', { name: '导入并覆盖' }).click()
-  await expect
-    .poll(() =>
-      page.evaluate(
-        () =>
-          new Promise<number>((resolve) => {
-            const open = indexedDB.open('RecordDB')
-            open.onsuccess = () => {
-              const records = open.result.transaction('wordRecords').objectStore('wordRecords').count()
-              records.onsuccess = () => resolve(records.result)
-            }
-          }),
-      ),
-    )
-    .toBe(0)
+  await page.getByRole('button', { name: '合并', exact: true }).click()
+  await expect(page.getByText('备份里的内容这里都已经有了')).toBeVisible()
 
   await page.goto('/word-book')
   await expect(page.getByRole('listitem')).toHaveCount(2)
@@ -167,7 +153,7 @@ test('restores the words from a backup', async ({ page }) => {
   await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '数据' }).click()
   const download = page.waitForEvent('download')
-  await page.getByRole('button', { name: '导出数据' }).click()
+  await page.getByRole('button', { name: '存一份' }).click()
   const backup = await (await download).path()
 
   await page.goto('/word-book')
@@ -179,11 +165,11 @@ test('restores the words from a backup', async ({ page }) => {
   await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
-  await page.getByRole('button', { name: '导入数据' }).click()
+  await page.getByRole('button', { name: '选择文件' }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: readFileSync(backup) })
-  await expect(page.getByText('现在 1 词，备份里 2 词')).toBeVisible()
-  await page.getByRole('button', { name: '导入并覆盖' }).click()
-  await expect(page.getByText('导入完成')).toBeVisible()
+  await expect(page.getByText('生词本会多 1 词')).toBeVisible()
+  await page.getByRole('button', { name: '合并', exact: true }).click()
+  await expect(page.getByText('已合并')).toBeVisible()
 
   await page.goto('/word-book')
   await expect(rows).toHaveCount(2)
@@ -194,11 +180,11 @@ test('a wrong file or a cancelled import changes nothing', async ({ page }) => {
   await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '数据' }).click()
   const download = page.waitForEvent('download')
-  await page.getByRole('button', { name: '导出数据' }).click()
+  await page.getByRole('button', { name: '存一份' }).click()
   const backup = readFileSync(await (await download).path())
   const chooseFile = async (buffer: Buffer) => {
     const chooser = page.waitForEvent('filechooser')
-    await page.getByRole('button', { name: '导入数据' }).click()
+    await page.getByRole('button', { name: '选择文件' }).click()
     await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer })
   }
 
@@ -208,12 +194,12 @@ test('a wrong file or a cancelled import changes nothing', async ({ page }) => {
   // Only the first half of the file was downloaded.
   await chooseFile(backup.subarray(0, backup.length / 2))
   await expect(page.getByRole('alert')).toBeVisible()
-  await expect(page.getByRole('button', { name: '导入并覆盖' })).toBeHidden()
+  await expect(page.getByRole('button', { name: '合并', exact: true })).toBeHidden()
 
   await chooseFile(backup)
   await expect(page.getByRole('alert')).toBeHidden()
   await page.getByRole('button', { name: '取消', exact: true }).click()
-  await expect(page.getByRole('button', { name: '导入并覆盖' })).toBeHidden()
+  await expect(page.getByRole('button', { name: '合并', exact: true })).toBeHidden()
 
   await page.goto('/word-book')
   await expect(page.getByRole('listitem')).toHaveCount(2)

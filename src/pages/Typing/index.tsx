@@ -18,6 +18,7 @@ import Header from '@/components/Header'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { preloadPages } from '@/pages'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
+import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { isPracticeListId } from '@/store/wordBookAtom'
 import { isLegal } from '@/utils'
@@ -52,6 +53,7 @@ const App: React.FC = () => {
   const getSavedProgress = useChapterProgress(chapterWords, state)
 
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const restoreCount = useAtomValue(restoreCountAtom)
 
   // 在组件挂载和currentDictId改变时，检查当前字典是否存在，如果不存在，则将其重置为默认值
   useEffect(() => {
@@ -114,7 +116,7 @@ const App: React.FC = () => {
       })
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [words])
+  }, [words, restoreCount])
 
   useEffect(() => {
     // 当用户完成章节后且完成 word Record 数据保存，记录 chapter Record 数据,

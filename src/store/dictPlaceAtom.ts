@@ -13,12 +13,12 @@ export type DictPlace = {
   progress: ChapterProgress | null
 }
 
-type SavedPlace = DictPlace & {
+export type SavedPlace = DictPlace & {
   /** When the user left the dictionary, in seconds like the time of the practice records. */
   leftAt: number
 }
 
-type SavedPlaces = Record<string, SavedPlace | undefined>
+export type SavedPlaces = Record<string, SavedPlace | undefined>
 
 const STORAGE_KEY = 'dictPlaces'
 
@@ -89,21 +89,29 @@ export const savedPlaceAtom = atom((get) => {
   }
 })
 
+/** The saved places, and a way to change some of them. */
+export const allPlacesAtom = atom(
+  (get) => withStoredPlaces(get(savedPlacesAtom)),
+  (get, set, update: (places: SavedPlaces) => SavedPlaces) => {
+    // Another tab may have saved a place since this page was opened.
+    const places = update(withStoredPlaces(get(savedPlacesAtom)))
+    set(savedPlacesAtom, places)
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(places))
+    } catch {
+      // The storage is blocked or full. The places still last until the page is closed.
+    }
+  },
+)
+
 /** Remember the place in the dictionary that the user leaves. */
 export const saveCurrentPlaceAtom = atom(null, (get, set) => {
   const left = get(currentPlaceAtom)
   if (!left) return
-  // Another tab may have saved a place since this page was opened.
-  const places: SavedPlaces = {
-    ...withStoredPlaces(get(savedPlacesAtom)),
+  set(allPlacesAtom, (places) => ({
+    ...places,
     [left.dictId]: { chapter: left.chapter, progress: left.progress, leftAt: getUTCUnixTimestamp() },
-  }
-  set(savedPlacesAtom, places)
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(places))
-  } catch {
-    // The storage is blocked or full. The places still last until the page is closed.
-  }
+  }))
 })
 
 /** Go to a chapter, and remember the place in the dictionary that the user leaves. */

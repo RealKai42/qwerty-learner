@@ -33,8 +33,8 @@ let schedule = createSchedule()
 let pendingRead: Promise<unknown> = Promise.resolve()
 
 async function readNewRecords() {
-  // Deleted records or an import. The schedule cannot be turned back, so it starts over.
-  if ((await db.wordRecords.count()) < schedule.recordCount) schedule = createSchedule()
+  // Deleted records, or older ones from a backup, also in another tab. The schedule cannot be turned back, so it starts over.
+  if ((await db.wordRecords.where(':id').belowOrEqual(schedule.lastId).count()) !== schedule.recordCount) schedule = createSchedule()
 
   for (;;) {
     const records = (await db.wordRecords.where(':id').above(schedule.lastId).limit(CHUNK_LENGTH).toArray()) as SavedRecord[]
@@ -60,7 +60,7 @@ async function getSchedule(): Promise<Schedule> {
   return schedule
 }
 
-/** Call after the records are replaced. */
+/** Call after records are merged or taken away. */
 export function resetSchedule() {
   schedule = createSchedule()
 }
