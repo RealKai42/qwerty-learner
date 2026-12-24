@@ -552,6 +552,7 @@
       "newSavedWords": "生词本会多 {{total}} 词。",
       "newKnownWords": "熟词会多 {{total}} 词。",
       "newSentences": "句子练习会多 {{total}} 条记录。",
+      "newArticles": "会多 {{total}} 篇自己贴的文章。",
       "deletedComeBack": "以前删掉的错题或单词，如果备份里还有，也会回来。",
       "takeState": "也换成备份里的设置和正在练的词典",
       "confirmImport": "合并",
@@ -559,6 +560,7 @@
       "imported": "已合并，多了 {{total}} 条记录。",
       "importedOther": "已合并。",
       "importedSentences": "句子练习多了 {{total}} 条记录。",
+      "importedArticles": "多了 {{total}} 篇自己贴的文章。",
       "nothingNew": "备份里的内容这里都已经有了，没有改变。",
       "undone": "已恢复到合并之前。",
       "undoFailed": "撤销没有完成，请再试一次。",
@@ -860,7 +862,8 @@
     "switch": {
       "label": "练习内容",
       "words": "单词",
-      "sentences": "句子"
+      "sentences": "句子",
+      "articles": "文章"
     },
     "group": "第 {{number}} 组",
     "switchGroup": "切换组",
@@ -919,6 +922,7 @@
     "noVoice": "现在读不出这一句。请检查网络，也可以在系统设置里添加英语语音，没有网络时也能听。",
     "noVoiceForDictation": "现在读不出这一句，没法听写。请检查网络，也可以先换个方式接着打。",
     "useTranslation": "换成「只看中文」",
+    "useCopy": "换成「看着打」",
     "space": "空格",
     "nextLine": "下一句",
     "showResult": "看结果",
@@ -944,6 +948,110 @@
       "retry": "再打出错的 {{total}} 句",
       "finishedDictionary": "这本词典的例句都打过了。",
       "earlier": "这是最后一组。前面还有没打过的，接着打那些。"
+    }
+  },
+  "article": {
+    "intro": "挑一篇，或者贴一段自己想打的英文。",
+    "goOn": "接着打",
+    "own": "我贴的",
+    "showAll": "全部 {{total}} 篇",
+    "library": "文章库",
+    "kind": "题材",
+    "kinds": {
+      "all": "全部",
+      "fable": "寓言",
+      "life": "健康与生活",
+      "classic": "名著选段",
+      "poem": "诗",
+      "speech": "演讲"
+    },
+    "levels": {
+      "1": "简单",
+      "2": "中等",
+      "3": "较难"
+    },
+    "part": "第 {{number}} 段",
+    "partOf": "第 {{number}} / {{total}} 段",
+    "sentenceOf": "第 {{number}} / {{total}} 句",
+    "notStarted": "还没打",
+    "done": "打完了",
+    "switchPart": "切换段落",
+    "others": "换一篇",
+    "back": "回到文章",
+    "restart": "从头打",
+    "editText": "改文字",
+    "rename": "改名",
+    "delete": "删除",
+    "more": "{{name}}：更多",
+    "name": "文章名",
+    "deleted": "删掉了「{{name}}」。",
+    "sources": "文章库里都是没有版权限制的作品，打完会显示出处。中文由 AI 翻译。",
+    "repositories": "原文来自 {{total}} 个开源仓库",
+    "ai": "中文由 AI 翻译",
+    "separator": "、",
+    "loadFailed": "文章加载失败",
+    "saveFailed": "文章和刚才的成绩没能存进浏览器，可能是空间不足或浏览器禁止保存。先不要关闭页面。",
+    "partDone": "第 {{number}} 段打完了",
+    "stuck": "卡住",
+    "nextPart": "下一段",
+    "box": {
+      "label": "英文",
+      "placeholder": "按 {{key}} 贴上自己的英文，直接开始打",
+      "start": "开始打",
+      "empty": "还没有文字。",
+      "nothing": "里面没有能打的英文。中文、网址和表情都不会留下。"
+    },
+    "edit": {
+      "title": "改文字",
+      "detail": "一行是一句。改完从刚才那一句接着打。",
+      "save": "改好了，接着打",
+      "cancel": "不改了"
+    },
+    "exercise": {
+      "untyped": "打没打的句子",
+      "missed": "再打一遍"
+    },
+    "settings": {
+      "title": "文章设置",
+      "translation": "显示中文",
+      "translationDetail": "文章库里的文章都有中文",
+      "noTranslation": "自己贴的文章没有中文"
+    },
+    "removed": {
+      "chinese": "中文",
+      "links": "{{total}} 个网址",
+      "times": "{{total}} 个时间",
+      "bullets": "{{total}} 个列表符号",
+      "footnotes": "{{total}} 个注释编号",
+      "emoji": "{{total}} 个表情",
+      "symbols": "{{total}} 个打不出的符号"
+    },
+    "notice": {
+      "resumed": "接着第 {{number}} 句打。",
+      "pastedBeforeAt": "这篇以前贴过，接着第 {{number}} 句打。",
+      "pastedBefore": "这篇以前贴过。",
+      "pasted": "共 {{words}} 词，分成 {{sentences}} 句。",
+      "removed": "去掉了{{list}}。",
+      "code": "看起来是代码，一行算一句，符号可以不打。",
+      "cut": "文字太长，只留了前面约 5 万词。",
+      "discard": "不打这篇",
+      "unsavedEdit": "刚才的改动没有保存。",
+      "editAgain": "接着改"
+    },
+    "result": {
+      "finished": "整篇打完了",
+      "exercise": "又打了一遍",
+      "open": "还有 {{total}} 句没打",
+      "skipped": "这一遍都跳过了",
+      "skippedSome": "，跳过了 {{total}} 句",
+      "before": "上次 {{value}}",
+      "typeRest": "打剩下的 {{total}} 句",
+      "typeSkipped": "补打跳过的 {{total}} 句",
+      "next": "下一篇：{{name}}",
+      "again": "再打一遍",
+      "againCloze": "挖空再打一遍",
+      "source": "出处：{{by}}。原文来自",
+      "original": "作者的原文"
     }
   }
 }

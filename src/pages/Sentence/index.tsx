@@ -1,7 +1,9 @@
 import DictGroupButton from './components/DictGroupButton'
 import HintSwitcher from './components/HintSwitcher'
 import Practice from './components/Practice'
+import ReadAloudButton from './components/ReadAloudButton'
 import Results from './components/Results'
+import SaveFailed from './components/SaveFailed'
 import SentenceSetting from './components/SentenceSetting'
 import VoiceNotice from './components/VoiceNotice'
 import type { Session } from './session'
@@ -13,8 +15,7 @@ import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import { EmptyMessage } from '@/components/PageFrame'
 import PracticeSidebar from '@/components/PracticeSidebar'
-import Tooltip from '@/components/Tooltip'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
+import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
@@ -25,17 +26,15 @@ import MoreMenu from '@/pages/Typing/components/MoreMenu'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import KeyboardNotice from '@/pages/Typing/components/WordPanel/components/KeyboardNotice'
 import { idDictionaryMap } from '@/resources/dictionary'
-import { hotkeyConfigAtom } from '@/store'
+import type { SentenceHint } from '@/store/sentenceAtom'
 import { SENTENCE_HINTS, sentenceConfigAtom, sentenceDictIdAtom } from '@/store/sentenceAtom'
 import type { ISentenceRecord } from '@/utils/db/sentences'
 import { saveSentence, saveUnsavedSentences } from '@/utils/db/sentences'
-import { withHotkey } from '@/utils/hotkeys'
 import { countDueTomorrow } from '@/utils/review/sentences'
-import { useAtom, useAtomValue } from 'jotai'
+import { useAtom } from 'jotai'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocation, useNavigate } from 'react-router-dom'
-import IconVolume from '~icons/tabler/volume'
 
 export default function SentencePage() {
   const { t } = useTranslation()
@@ -50,10 +49,10 @@ export default function SentencePage() {
     chooseDict(id)
     setDictId(id)
   }
-  const config = useAtomValue(sentenceConfigAtom)
+  const [config, setConfig] = useAtom(sentenceConfigAtom)
   // A setting from a backup can be anything.
   const hint = SENTENCE_HINTS.includes(config.hint) ? config.hint : 'auto'
-  const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
+  const setHint = (hint: SentenceHint) => setConfig((old) => ({ ...old, hint }))
   const needsKeyboard = useNeedsKeyboard()
   const dictionary = idDictionaryMap[dictId]
 
@@ -116,7 +115,6 @@ export default function SentencePage() {
   const hasMore = !!book && nextGroup !== undefined && nextGroup < book.groups.length
   const isEmpty = book && book.groups.length === 0
   const isFinished = session && getItems(session).length === 0
-  const readAloudLabel = withHotkey(t('sentence.readAloud'), hotkeyConfig.pronounce)
   const isTyping = !!state && !isEmpty && !isFinished && !shownResult && !needsKeyboard
 
   return (
@@ -130,39 +128,24 @@ export default function SentencePage() {
           onChange={(index) => index !== group && goToGroup(index)}
         />
         <div className="ml-auto flex shrink-0 items-center gap-0.5 lg:gap-1.5">
-          <HintSwitcher />
-          <Tooltip content={readAloudLabel} placement="bottom">
-            <button
-              type="button"
-              disabled={!isTyping}
-              className={`${TOOL_BUTTON} ${TOOL_OFF} disabled:pointer-events-none disabled:opacity-40`}
-              aria-label={readAloudLabel}
-              onClick={(e) => {
-                e.currentTarget.blur()
-                readAloud.readCurrent()
-              }}
-            >
-              <IconVolume className={TOOL_ICON} />
-            </button>
-          </Tooltip>
-          <SentenceSetting />
+          <HintSwitcher hints={SENTENCE_HINTS} value={hint} onChange={setHint} />
+          <ReadAloudButton isDisabled={!isTyping} onClick={readAloud.readCurrent} />
+          <SentenceSetting label={t('sentence.settings.title')} />
           <MoreMenu />
         </div>
       </Header>
-      {hasSaveFailed && (
-        <div
-          role="alert"
-          className="flex w-full items-center justify-center gap-4 bg-amber-50 px-6 py-2 text-sm text-amber-900 dark:bg-amber-900 dark:text-amber-50"
-        >
-          <span>{t('sentence.saveFailed')}</span>
-          <button type="button" className="shrink-0 font-medium underline" onClick={() => track(saveUnsavedSentences())}>
-            {t('sentence.saveAgain')}
-          </button>
-        </div>
-      )}
+      {hasSaveFailed && <SaveFailed text={t('sentence.saveFailed')} onRetry={() => track(saveUnsavedSentences())} />}
       {/* The records matter more than the place. */}
       {!hasSaveFailed && <SaveFailureNotice />}
-      {isTyping && <VoiceNotice isAsked={hasAskedForVoice} onClose={() => setHasAskedForVoice(false)} />}
+      {isTyping && (
+        <VoiceNotice
+          isDictation={hint === 'dictation'}
+          isAsked={hasAskedForVoice}
+          way="translation"
+          onClose={() => setHasAskedForVoice(false)}
+          onLeaveDictation={() => setHint('translation')}
+        />
+      )}
       <div className="relative flex min-h-0 w-full flex-1 flex-col items-center">
         <PracticeSidebar />
         {hasFailed ? (

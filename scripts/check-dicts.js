@@ -179,13 +179,33 @@ Object.entries(shelves.supersededDictionaries).forEach((ids) => {
   if (ids[1] in shelves.supersededDictionaries) errors.push(`superseded dictionaries: ${ids[1]} is one itself`)
 })
 
+// The articles. The practice records tell a sentence by its number, so a text with other lines needs a new id.
+const { libraryArticles } = loadResource('articles.ts')
+const textsDir = path.join(root, 'public', 'article-texts')
+const textFiles = new Set(fs.readdirSync(textsDir))
+libraryArticles.forEach(({ id, lineCount, wordCount }) => {
+  const report = (problem) => errors.push(`article ${id}: ${problem}`)
+  if (!textFiles.delete(`${id}.json`)) return report('has no text')
+  const lines = JSON.parse(fs.readFileSync(path.join(textsDir, `${id}.json`), 'utf-8')).flat()
+  const words = lines.flatMap(({ en }) => en.split(' ')).filter((word) => /[a-z0-9]/i.test(word))
+  if (lines.length !== lineCount) report(`has ${lines.length} lines, not ${lineCount}`)
+  if (words.length !== wordCount) report(`has ${words.length} words, not ${wordCount}`)
+  lines.forEach(({ en, zh }) => {
+    // Letters with an accent are typed without it.
+    if (!en || /[^\x20-\x7e\u00c0-\u017f]| {2}|^ | $/.test(en)) report(`cannot be typed: ${en}`)
+    if (!/[\u4e00-\u9fff]/.test(zh ?? '')) report(`has no translation: ${en}`)
+  })
+})
+textFiles.forEach((file) => errors.push(`articles: ${file} belongs to no article`))
+if (new Set(libraryArticles.map(({ id }) => id)).size !== libraryArticles.length) errors.push('articles: two have the same id')
+
 if (entries.length === 0) errors.push('no dictionaries found')
 
 if (errors.length > 0) {
   console.error(errors.join('\n'))
   process.exitCode = 1
 } else {
-  console.log(`${entries.length} dictionaries are valid`)
+  console.log(`${entries.length} dictionaries and ${libraryArticles.length} articles are valid`)
   const unlisted = [...urlById.keys()].filter((id) => !shelvedIds.has(id))
   if (unlisted.length > 0) console.log(`Not in dictionaryShelves.ts, so placed by their tags: ${unlisted.join(', ')}`)
 }

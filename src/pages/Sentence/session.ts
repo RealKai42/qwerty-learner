@@ -1,4 +1,5 @@
 import type { LineDraft } from './SentenceTyper'
+import type { LineScore } from './totals'
 import type { SentenceHint } from '@/store/sentenceAtom'
 import type { ISentenceRecord, SentenceMistake, SentenceMode } from '@/utils/db/sentences'
 import { toDay } from '@/utils/review/schedule'
@@ -89,7 +90,11 @@ export function getMissedWords({ results, missedBefore }: Session, word: string)
 export type TroubleWord = SentenceMistake & { isSlow?: boolean }
 
 /** The words that the user did not get at once, worst first. */
-export function getTroubleWords({ results }: Pick<Session, 'results'>): TroubleWord[] {
+export function getTroubleWords({
+  results,
+}: {
+  results: Record<string, (LineScore & { slowWords?: string[] }) | undefined>
+}): TroubleWord[] {
   const words = new Map<string, TroubleWord>()
   Object.values(results).forEach((result) => {
     result?.mistakes.forEach(({ word, count, isPeeked }) => {
@@ -98,7 +103,7 @@ export function getTroubleWords({ results }: Pick<Session, 'results'>): TroubleW
     })
   })
   Object.values(results).forEach((result) =>
-    result?.slowWords.forEach((word) => {
+    result?.slowWords?.forEach((word) => {
       if (!words.has(word.toLowerCase())) words.set(word.toLowerCase(), { word, count: 0, isSlow: true })
     }),
   )

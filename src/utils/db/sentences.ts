@@ -1,4 +1,5 @@
 import { getUTCUnixTimestamp } from '..'
+import { createId } from './createId'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -35,6 +36,8 @@ export interface ISentenceRecord {
 
 const isCount = (value: unknown) => typeof value === 'number' && Number.isFinite(value) && value >= 0
 const isMistake = (value: Partial<SentenceMistake> | null) => typeof value?.word === 'string' && isCount(value.count)
+export const isMistakeList = (value: unknown): value is SentenceMistake[] => Array.isArray(value) && value.every(isMistake)
+export const isSentenceMode = (value: unknown): value is SentenceMode => MODES.includes(value)
 
 /** Whether a value from a backup can be saved and read again. */
 export function isSentenceRecord(value: unknown): value is ISentenceRecord {
@@ -43,10 +46,9 @@ export function isSentenceRecord(value: unknown): value is ISentenceRecord {
     typeof record === 'object' &&
     record !== null &&
     [record.id, record.word, record.dict].every((part) => typeof part === 'string' && part !== '') &&
-    MODES.includes(record.mode) &&
+    isSentenceMode(record.mode) &&
     [record.timeStamp, record.time, record.correctCount, record.wrongCount].every(isCount) &&
-    Array.isArray(record.mistakes) &&
-    record.mistakes.every(isMistake)
+    isMistakeList(record.mistakes)
   )
 }
 
@@ -61,11 +63,6 @@ class SentenceDB extends Dexie {
 }
 
 export const sentenceDB = new SentenceDB()
-
-function createId(): string {
-  const random = crypto.getRandomValues(new Uint32Array(2))
-  return `${Date.now().toString(36).padStart(9, '0')}-${Array.from(random, (part) => part.toString(36).padStart(7, '0')).join('')}`
-}
 
 const UNSAVED_KEY = 'unsavedSentences'
 
