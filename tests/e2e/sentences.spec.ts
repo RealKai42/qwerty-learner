@@ -427,7 +427,56 @@ const sentence = (id: string, more: Record<string, unknown> = {}) => ({
   ...more,
 })
 
+/** Adds sentences typed three days ago, as if the user had practiced for longer. */
+async function addRecords(page: Page, count: number) {
+  await page.evaluate(
+    (records) =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('SentenceDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('records', 'readwrite')
+          records.forEach((record) => transaction.objectStore('records').put(record))
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+    // Copied sentences do not come back for a review.
+    Array.from({ length: count }, (_, i) => sentence(`0-${i}`, { mode: 'copy' })),
+  )
+}
+
 test.describe('backup', () => {
+  for (const [count, isShown] of [
+    [180, true],
+    [179, false],
+  ] as const) {
+    test(`the results ${isShown ? 'offer' : 'do not offer'} a copy after ${count + 20} sentences`, async ({ page }) => {
+      // No invitation to donate can come today.
+      const donation = { supports: [], shown: {}, lastShownAt: Date.now() - DAY * 1000, dismissals: 3, deferrals: 0 }
+      await page.addInitScript((donation) => localStorage.setItem('donation', JSON.stringify(donation)), donation)
+      await open(page)
+      await addRecords(page, count)
+      await type(page, `${[...SENTENCES.slice(0, 10), ...SENTENCES.slice(0, 10)].join(' ')} `)
+      await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
+      const reminder = page.getByText('200 条练习记录只存在这个浏览器里')
+      if (!isShown) {
+        await page.waitForTimeout(1000)
+        await expect(reminder).toBeHidden()
+        return
+      }
+      await expect(reminder).toBeVisible()
+      const download = page.waitForEvent('download')
+      await page.getByRole('button', { name: '存一份' }).click()
+      await download
+      await expect(page.getByText('已存好')).toBeVisible()
+      expect(await page.evaluate(() => JSON.parse(localStorage.getItem('backupInfo') ?? '{}').backupCount)).toBe(200)
+      await page.keyboard.press('Enter')
+      await expect.poll(() => readSentence(page)).toBe(SENTENCES[10])
+    })
+  }
+
   test('the records move to another browser, once, and can be taken back', async ({ page, browser }) => {
     await open(page)
     await type(page, `${SENTENCES.slice(0, 2).join(' ')} `)

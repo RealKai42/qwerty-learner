@@ -4,7 +4,7 @@ import { atom } from 'jotai'
 export type BackupInfo = {
   /** The time of the last backup, in milliseconds. */
   backupAt?: number
-  /** How many word records it has. */
+  /** How many practiced words and sentences it has. */
   backupCount?: number
   /** The reminder stays away until this time. */
   remindAfter?: number

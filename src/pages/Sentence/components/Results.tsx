@@ -2,6 +2,7 @@ import type { Session } from '../session'
 import { getItems, getTroubleWords } from '../session'
 import { getTotals } from '../totals'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useMemo } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -106,6 +107,7 @@ export default function Results({ session, title, dueTomorrow, hasMore, onNext, 
             </button>
           )}
         </div>
+        <BackupReminder className="mt-7" />
       </section>
     </div>
   )

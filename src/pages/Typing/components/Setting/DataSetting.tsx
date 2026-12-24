@@ -2,7 +2,7 @@ import SettingScroll from './SettingScroll'
 import { SettingGroup, SettingRow } from '@/components/ui/setting-row'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
-import { db } from '@/utils/db'
+import { countRecords } from '@/utils/db/count'
 import type { Backup, MergePreview, MergeResult } from '@/utils/db/data-export'
 import { exportDatabase, mergeBackup, pickBackupFile, previewMerge, readBackup } from '@/utils/db/data-export'
 import { orFallback } from '@/utils/db/word-book'
@@ -23,7 +23,7 @@ const scrollIntoView = (element: HTMLElement | null) => element?.scrollIntoView(
 
 export default function DataSetting() {
   const { t, i18n } = useTranslation()
-  const recordCount = useLiveQuery(() => orFallback(() => db.wordRecords.count(), 0), [])
+  const recordCount = useLiveQuery(() => orFallback(countRecords, 0), [])
   const { backupAt } = useAtomValue(backupInfoAtom)
 
   const [exportProgress, setExportProgress] = useState<number>()
@@ -59,7 +59,7 @@ export default function DataSetting() {
       const backup = await readBackup(file)
       const preview = await previewMerge(backup)
       // In a new browser, the user wants to go on where they were.
-      setPending({ backup, preview, isTakingState: preview.current === 0 })
+      setPending({ backup, preview, isTakingState: preview.isEmpty })
     } catch (error) {
       console.error('Failed to read the backup:', error)
       setMessage({ text: t('settings.data.invalidFile', { file: file.name }), isError: true })
