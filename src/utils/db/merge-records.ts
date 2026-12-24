@@ -1,5 +1,6 @@
 import { db } from '.'
 import type { IChapterRecord, IReviewRecord, IWordRecord } from './record'
+import { getWordContent } from './record'
 import type { Table } from 'dexie'
 
 /** How many records are read or written at once. */
@@ -14,16 +15,16 @@ type TableName = keyof BackupRecords
 const TABLE_NAMES = ['wordRecords', 'chapterRecords', 'reviewRecords'] as const
 
 /**
- * What makes two records the same. The id is only a number within one browser. The dictionary and the chapter of a word
- * are left out: the site moves mistakes that were filed under a review, and an older backup has them from before that.
+ * What makes two records the same, apart from the words, which have `getWordContent`. The id is only a number within one
+ * browser.
  */
-const KEYS: Record<TableName, string[]> = {
-  wordRecords: ['word', 'timeStamp', 'timing', 'wrongCount'],
+const KEYS: Record<Exclude<TableName, 'wordRecords'>, string[]> = {
   chapterRecords: ['dict', 'chapter', 'timeStamp', 'time', 'correctCount', 'wrongCount', 'wordCount', 'correctWordIndexes', 'wordNumber'],
   reviewRecords: ['dict', 'createTime'],
 }
 
-const getKey = (name: TableName, row: Row) => JSON.stringify(KEYS[name].map((field) => row[field]))
+const getKey = (name: TableName, row: Row) =>
+  name === 'wordRecords' ? getWordContent(row) : JSON.stringify(KEYS[name].map((field) => row[field]))
 
 /**
  * Gives the time of each record, for records in the order of their ids. A time in the future comes from a wrong clock,
