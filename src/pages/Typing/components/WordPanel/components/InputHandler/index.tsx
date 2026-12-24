@@ -19,16 +19,16 @@ export default function InputHandler({
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state } = useContext(TypingContext)!
   // An input method works only in a text field. Without one, its keys arrive as letters.
-  const [isAvoidingIme, setIsAvoidingIme] = useState(false)
+  const [avoidedIme, setAvoidedIme] = useState<{ readKeys: number }>()
   // The text area comes back after a pause, because other keyboards need it for some characters.
   useEffect(() => {
-    if (!state.isTyping) setIsAvoidingIme(false)
+    if (!state.isTyping) setAvoidedIme(undefined)
   }, [state.isTyping, language])
 
-  if (usesTextArea(language) && !isAvoidingIme) {
-    return <TextAreaHandler updateInput={updateInput} onImeStart={() => setIsAvoidingIme(true)} />
+  if (usesTextArea(language) && !avoidedIme) {
+    return <TextAreaHandler updateInput={updateInput} onImeStart={(readKeys) => setAvoidedIme({ readKeys })} />
   }
-  return <KeyEventHandler updateInput={updateInput} onImeText={onImeText} />
+  return <KeyEventHandler readKeys={avoidedIme?.readKeys} updateInput={updateInput} onImeText={onImeText} />
 }
 export type WordUpdateAction = WordAddAction | WordDeleteAction | WordCompositionAction
 

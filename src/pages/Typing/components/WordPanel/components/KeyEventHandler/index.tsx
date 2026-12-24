@@ -8,9 +8,12 @@ import { useAtomValue } from 'jotai'
 import { useContext, useLayoutEffect, useRef } from 'react'
 
 export default function KeyEventHandler({
+  readKeys = 0,
   updateInput,
   onImeText,
 }: {
+  /** How many of the next key presses were already read from the input method. */
+  readKeys?: number
   updateInput: (updateObj: WordUpdateAction) => void
   onImeText?: () => void
 }) {
@@ -19,6 +22,7 @@ export default function KeyEventHandler({
 
   const { language } = useAtomValue(currentDictInfoAtom)
   const isLatin = canReadKeys(language)
+  const readKeysRef = useRef(readKeys)
 
   // The listeners stay in place while the word changes, and always call the latest handlers.
   const handlersRef = useRef({ updateInput, onImeText })
@@ -45,6 +49,10 @@ export default function KeyEventHandler({
       if (isTaken && (!isLatin || e.key === 'Dead' || (e.target instanceof HTMLElement && e.target.matches('input, textarea')))) return
 
       const char = isTaken ? getCharacter(e) : e.key
+      if (isTaken && char && readKeysRef.current > 0) {
+        readKeysRef.current -= 1
+        return
+      }
 
       if (isLegal(char) && !e.altKey && !e.ctrlKey && !e.metaKey) {
         // Firefox uses these unmodified keys for find-as-you-type.

@@ -1,5 +1,6 @@
 import type { WordUpdateAction } from '../InputHandler'
 import { hasTypedInTextAreaAtom, useHasKeyboard } from '@/hooks/useNeedsKeyboard'
+import { getCharacter } from '@/pages/Sentence/keys'
 import { TypingContext } from '@/pages/Typing/store'
 import { currentDictInfoAtom } from '@/store'
 import { isImeText } from '@/utils'
@@ -16,7 +17,8 @@ export default function TextAreaHandler({
   onImeStart,
 }: {
   updateInput: (updateObj: WordUpdateAction) => void
-  onImeStart: () => void
+  /** Safari tells the text of a key before its key press. The count is of the key presses still to come. */
+  onImeStart: (readKeys: number) => void
 }) {
   const textareaRef = useRef<HTMLTextAreaElement>(null)
   const setHasTypedInTextArea = useSetAtom(hasTypedInTextAreaAtom)
@@ -37,6 +39,7 @@ export default function TextAreaHandler({
   }, [state.isTyping])
 
   const composedRef = useRef({ data: '', letters: 0 })
+  const readKeysRef = useRef(0)
   const isLeavingImeRef = useRef(false)
   const leaveTimerRef = useRef(0)
   useEffect(() => () => window.clearTimeout(leaveTimerRef.current), [])
@@ -52,14 +55,17 @@ export default function TextAreaHandler({
     // An accent key also composes, but not from a letter. It keeps the text area.
     if (!isNewLetter && !isImeText(data)) return
 
-    if (isNewLetter || isImeText(data.slice(-1))) updateInput({ type: 'add', value: isNewLetter ? key : data.slice(-1), event })
+    if (isNewLetter || isImeText(data.slice(-1))) {
+      readKeysRef.current += 1
+      updateInput({ type: 'add', value: isNewLetter ? key : data.slice(-1), event })
+    }
     if (leaveTimerRef.current) return
     // The next key can already be on its way to the input method. After that, the field loses focus before it goes away,
     // or Safari keeps the letters for the next text field.
     leaveTimerRef.current = window.setTimeout(() => {
       isLeavingImeRef.current = true
       textareaRef.current?.blur()
-      onImeStart()
+      onImeStart(Math.max(0, readKeysRef.current))
     }, LEAVE_DELAY)
   }
 
@@ -81,6 +87,7 @@ export default function TextAreaHandler({
   }
 
   const onKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
+    if ((e.keyCode === 229 || e.key === 'Process') && getCharacter(e.nativeEvent)) readKeysRef.current -= 1
     // The textarea is always empty, so Backspace fires no input event.
     if (e.key === 'Backspace' && !e.nativeEvent.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey) {
       // Some browsers go back a page when there is nothing to delete. An IME (229) keeps its own use of the key.

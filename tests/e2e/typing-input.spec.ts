@@ -78,10 +78,13 @@ test('编程词典开着中文输入法也能打', async ({ page }) => {
   expect(word).toBe('Array.from()')
   // What the browser sends for the first key of an input method.
   await page.locator('textarea').evaluate((field) => {
+    const press = (code: string) => field.dispatchEvent(new KeyboardEvent('keydown', { key: 'Process', code, bubbles: true }))
+    press('KeyA')
     field.dispatchEvent(new CompositionEvent('compositionstart', { bubbles: true }))
     field.dispatchEvent(new InputEvent('input', { bubbles: true, data: 'A', isComposing: true, inputType: 'insertCompositionText' }))
     // The next key comes before the field is gone, and some browsers tell the same text twice.
     window.setTimeout(() => {
+      press('KeyR')
       for (let i = 0; i < 2; i++) {
         field.dispatchEvent(new InputEvent('input', { bubbles: true, data: 'A r', isComposing: true, inputType: 'insertCompositionText' }))
       }
@@ -98,6 +101,21 @@ test('编程词典开着中文输入法也能打', async ({ page }) => {
       window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }))
     }, key)
   }
+  await expect.poll(() => readWord(page)).not.toBe('Array.from()')
+  await expect.poll(() => wrongCounts(page)).toEqual([0])
+})
+
+test('Safari 先给字母再给按键，同一个字母只算一次', async ({ page }) => {
+  await openDict(page, 'jsArray')
+  await page.keyboard.press('Enter')
+  await expect(page.locator('textarea')).toBeFocused()
+  await page.locator('textarea').evaluate((field) => {
+    field.dispatchEvent(new CompositionEvent('compositionstart', { bubbles: true }))
+    field.dispatchEvent(new InputEvent('input', { bubbles: true, data: 'A', isComposing: true, inputType: 'insertCompositionText' }))
+  })
+  await expect(page.locator('textarea')).toHaveCount(0)
+  await page.evaluate(() => window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Process', code: 'KeyA', bubbles: true })))
+  await page.keyboard.type('rray.from()', { delay: 40 })
   await expect.poll(() => readWord(page)).not.toBe('Array.from()')
   await expect.poll(() => wrongCounts(page)).toEqual([0])
 })
