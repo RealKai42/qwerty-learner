@@ -194,6 +194,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   const emptyTexts = isTouchDevice ? 'donate.manualOnPhone' : 'donate.manual'
   const manualTexts = stats.words > 0 ? 'donate.scenes.words' : emptyTexts
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
+  const amountText = t(`donate.amounts.${amount}`)
   const values = scene?.values ?? { words: stats.words, days: stats.practiceDays }
 
   return (
@@ -285,10 +286,18 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                           </RadioGroup>
                         )}
                         {showsAmounts ? (
-                          <p className="mt-[7px] text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t(`donate.amounts.${amount}`)}</p>
+                          <p
+                            className={`mt-[7px] leading-5 ${
+                              isTouchDevice ? 'text-[13px] text-gray-600 dark:text-gray-300' : 'text-sm font-medium'
+                            }`}
+                          >
+                            {isTouchDevice
+                              ? amountText
+                              : t(amount === 'custom' ? 'donate.scanCustom' : 'donate.scan', { amount: amountText })}
+                          </p>
                         ) : (
                           <div className="mt-3 flex items-center justify-between gap-3">
-                            <p className="text-[15px] font-medium">{t(`donate.amounts.${amount}`)}</p>
+                            <p className="text-[15px] font-medium">{amountText}</p>
                             <button
                               type="button"
                               className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`}

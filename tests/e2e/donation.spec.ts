@@ -9,8 +9,13 @@ test('thanks with a picture, which supporters can open again', async ({ page }) 
 
   await open()
   await expect(page.getByRole('button', { name: '查看我的纪念图片' })).toBeHidden()
+  // The codes are for a phone, and each amount has its own.
+  await expect(dialog.getByText('用手机扫码付 12 元，点亮一扇窗')).toBeVisible()
+  await page.getByRole('radio', { name: '50' }).click()
+  await expect(dialog.getByText('用手机扫码付 50 元，点亮一座灯塔，送特别版图片')).toBeVisible()
   // The site does not know how much this is, so it is not the special one.
   await page.getByRole('radio', { name: '随意' }).click()
+  await expect(dialog.getByText('用手机扫码，付款时自己填金额')).toBeVisible()
   await page.getByRole('button', { name: '我已支持' }).click()
   await expect(picture).toHaveAttribute('data-edition', 'standard')
   const firstDesign = await picture.getAttribute('data-design')

@@ -110,6 +110,8 @@
       "66": "¥66, a lighthouse and a special picture",
       "custom": "Enter the amount when you pay"
     },
+    "scan": "Scan to pay {{amount}}",
+    "scanCustom": "Scan with your phone. {{amount}}",
     "alipay": "Alipay",
     "weChat": "WeChat",
     "later": "Not now",
