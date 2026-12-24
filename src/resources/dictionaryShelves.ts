@@ -310,7 +310,17 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '四六级',
         accepts: hasTag('大学英语'),
-        items: ['cet4', 'cet6', 'cet6-high-freq', 'xinghuoqiaoji_4', 'xinghuoqiaoji_6', 'cet4-sub', 'cet6-sub'],
+        items: [
+          'cet4',
+          'cet4-outline',
+          'cet6',
+          'cet6-outline',
+          'cet6-high-freq',
+          'xinghuoqiaoji_4',
+          'xinghuoqiaoji_6',
+          'cet4-sub',
+          'cet6-sub',
+        ],
       },
       {
         name: '考研',
@@ -318,6 +328,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: [
           'kaoyan_2024',
           'kaoyan',
+          'kaoyan-exam-words',
           '926',
           'dancimimi_1',
           'dancimimi_2',
@@ -355,7 +366,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           'self-study_English3',
         ],
       },
-      { name: '公共英语', items: ['pets3-2023', 'pets3'] },
+      { name: '公共英语', items: ['pets1', 'pets2', 'pets3-2023', 'pets3'] },
+      { name: '其他考试', items: ['neccs-c', 'english-ab'] },
     ],
   },
   {
@@ -369,6 +381,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'ielts',
           'IELTSVocabularyBible',
           'ielts-leonwang-22',
+          'awl',
           'IELTS_tinglichangjing',
           'liuxialai-ielts-listening-highfreq',
           'ielts_disorder',

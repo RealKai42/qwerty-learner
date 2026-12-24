@@ -45,7 +45,7 @@ test('the pages next to the practice open without a loading screen, also without
   await page.keyboard.press('Escape')
   await expect.poll(() => readWord(page)).toBe('cancel')
   await page.getByRole('link', { name: 'CET-4' }).click()
-  await expect(page.getByRole('button', { name: /^CET-6 大学/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^CET-6 六级/ })).toBeVisible()
   expect(await loadingScreens()).toBe(0)
 })
 

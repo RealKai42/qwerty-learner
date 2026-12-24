@@ -156,7 +156,7 @@ test('a switch never plays the sound that was loaded ahead for another word', as
   await typeTwoWords()
 
   await page.locator('header a[href$="/gallery"]').click()
-  await page.getByRole('button', { name: /^CET-6 大学/ }).click()
+  await page.getByRole('button', { name: /^CET-6 六级/ }).click()
   await page
     .getByRole('dialog')
     .getByRole('button', { name: /^第 4 章/ })
