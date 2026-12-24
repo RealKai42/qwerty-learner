@@ -1,0 +1,280 @@
+import { type Page, expect, readWord, test } from './setup'
+
+type Row = Record<string, unknown>
+
+const DAY = 86_400
+const daysAgo = (days: number) => Math.floor(Date.now() / 1000) - days * DAY
+
+const readTable = (page: Page, name: 'wordRecords' | 'chapterRecords') =>
+  page.evaluate(
+    (name) =>
+      new Promise<Row[]>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const request = open.result.transaction(name).objectStore(name).getAll()
+          request.onsuccess = () => {
+            open.result.close()
+            resolve(request.result)
+          }
+        }
+      }),
+    name,
+  )
+
+/** Adds records to the database, which the page has created before, and opens the page again. */
+async function addRecords(page: Page, records: Row[]) {
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await expect.poll(async () => (await page.evaluate(() => indexedDB.databases())).map(({ name }) => name)).toContain('RecordDB')
+  await page.evaluate(
+    (records) =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('wordRecords', 'readwrite')
+          records.forEach((record) => transaction.objectStore('wordRecords').add(record))
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+    records,
+  )
+  await page.reload()
+}
+
+const toRecord = (word: string, days: number, wrongCount = 0): Row => ({
+  word,
+  dict: 'cet4',
+  chapter: 0,
+  timeStamp: daysAgo(days),
+  timing: Array(word.length - 1).fill(100),
+  wrongCount,
+  mistakes: wrongCount ? { 0: ['z'] } : {},
+})
+
+async function start(page: Page, word: string) {
+  await expect.poll(() => readWord(page)).toBe(word)
+  await page.keyboard.press('Enter')
+}
+
+async function typeWord(page: Page, word: string) {
+  await expect.poll(() => readWord(page)).toBe(word)
+  await page.keyboard.type(word, { delay: 40 })
+}
+
+async function mistype(page: Page) {
+  await page.keyboard.press('z')
+  await page.waitForTimeout(500)
+}
+
+/** A tab loses the focus when the user goes to another one. Playwright keeps it. */
+const leave = (page: Page) => page.evaluate(() => window.dispatchEvent(new Event('blur')))
+
+const reviewButton = (page: Page) => page.getByRole('button', { name: /^今日复习/ })
+
+test('deleting a word from the error book keeps its attempts without a mistake', async ({ page }) => {
+  await page.goto('/')
+  await addRecords(page, [toRecord('govern', 9, 1), toRecord('govern', 7), toRecord('govern', 5), toRecord('salary', 5, 1)])
+  await page.goto('/error-book')
+  await page.getByRole('button', { name: '删除 govern 的错误记录' }).click()
+  await expect(page.getByText('已删除「govern」的错误记录')).toBeVisible()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  const read = async () => (await readTable(page, 'wordRecords')).map(({ id, word, wrongCount }) => [id, word, wrongCount])
+  expect(await read()).toEqual([
+    [2, 'govern', 0],
+    [3, 'govern', 0],
+    [4, 'salary', 1],
+  ])
+
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(2)
+  expect(await read()).toContainEqual([1, 'govern', 1])
+})
+
+test('a mistake before the daily review belongs to its dictionary', async ({ page }) => {
+  await page.goto('/')
+  await addRecords(page, [toRecord('salary', 3)])
+  await start(page, 'cancel')
+  await mistype(page)
+  await reviewButton(page).click()
+  // The review hides its word.
+  await expect.poll(() => readWord(page)).toBe('______')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(2)
+  expect((await readTable(page, 'wordRecords'))[1]).toMatchObject({ word: 'cancel', dict: 'cet4', chapter: 0, wrongCount: 1 })
+})
+
+test('mistakes that were filed under the daily review go back to their dictionary', async ({ page }) => {
+  await page.goto('/')
+  await addRecords(page, [
+    toRecord('salary', 3),
+    { ...toRecord('diagnose', 1, 2), dict: 'daily-review' },
+    { ...toRecord('notinthedictionary', 1, 1), dict: 'daily-review' },
+  ])
+  const read = async () => (await readTable(page, 'wordRecords')).map(({ word, dict, chapter }) => [word, dict, chapter])
+  await expect.poll(async () => (await read())[1]).toEqual(['diagnose', 'cet4', 100])
+  // Its dictionary is not known, so it stays.
+  expect((await read())[2]).toEqual(['notinthedictionary', 'daily-review', 0])
+})
+
+test('a mistake is kept when the page is refreshed or closed in the middle of the word', async ({ page, context }) => {
+  await page.goto('/')
+  await start(page, 'cancel')
+  await mistype(page)
+  await mistype(page)
+  await page.reload()
+  await start(page, 'cancel')
+  await typeWord(page, 'cancel')
+  await typeWord(page, 'explosive')
+  const read = async (from: Page) => (await readTable(from, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount])
+  await expect
+    .poll(() => read(page))
+    .toEqual([
+      ['cancel', 2],
+      ['cancel', 0],
+      ['explosive', 0],
+    ])
+
+  await expect.poll(() => readWord(page)).toBe('numerous')
+  await mistype(page)
+  await page.close({ runBeforeUnload: true })
+  const next = await context.newPage()
+  await next.goto('/error-book')
+  await expect(next.getByRole('listitem')).toHaveCount(2)
+  expect((await read(next)).slice(3)).toEqual([['numerous', 1]])
+})
+
+test('a chapter is recorded when the next one is opened before the last word is saved', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', '"cet6"')
+    // A slow disk. The database confirms everything half a second late.
+    const property = Object.getOwnPropertyDescriptor(IDBTransaction.prototype, 'oncomplete')
+    if (!property?.set) return
+    const { set } = property
+    Object.defineProperty(IDBTransaction.prototype, 'oncomplete', {
+      ...property,
+      set(this: IDBTransaction, handler: ((event: Event) => void) | null) {
+        set.call(this, handler && ((event: Event) => setTimeout(() => handler.call(this, event), 500)))
+      },
+    })
+  })
+  const words = Array.from({ length: 21 }, (_, index) => `word${'abcdefghijklmnopqrstu'[index]}`)
+  await page.route('**/dicts/CET6_T.json', (route) => route.fulfill({ json: words.map((name) => ({ name, trans: ['释义'] })) }))
+  await page.goto('/')
+  await start(page, words[0])
+  for (const word of words.slice(0, 20)) await typeWord(page, word)
+  await page.keyboard.press('Enter')
+  await expect.poll(() => readWord(page)).toBe(words[20])
+  await expect
+    .poll(async () => (await readTable(page, 'chapterRecords')).map((record) => (record.wordRecordIds as number[]).length))
+    .toEqual([20])
+  expect((await readTable(page, 'chapterRecords'))[0]).toMatchObject({ dict: 'cet6', chapter: 0, wordCount: 20 })
+})
+
+test('the practice says when records are not saved', async ({ page }) => {
+  await page.addInitScript(() => {
+    IDBObjectStore.prototype.add = () => {
+      throw new DOMException('full', 'QuotaExceededError')
+    }
+  })
+  await page.goto('/')
+  await start(page, 'cancel')
+  await expect(page.getByRole('alert')).toHaveCount(0)
+  await typeWord(page, 'cancel')
+  await expect(page.getByRole('alert')).toContainText('1 条练习记录没有保存')
+  await typeWord(page, 'explosive')
+  await expect(page.getByRole('alert')).toContainText('2 条练习记录没有保存')
+  const download = page.waitForEvent('download')
+  await page.getByRole('alert').getByRole('button', { name: '导出数据' }).click()
+  await download
+  await page.getByRole('alert').getByRole('button', { name: '关闭' }).click()
+  await typeWord(page, 'numerous')
+  await expect(page.getByRole('alert')).toHaveCount(0)
+})
+
+for (const [name, breakStorage] of [
+  [
+    'blocked',
+    () =>
+      Object.defineProperty(window, 'localStorage', {
+        get() {
+          throw new DOMException('denied', 'SecurityError')
+        },
+      }),
+  ],
+  [
+    'full',
+    () => {
+      Storage.prototype.setItem = () => {
+        throw new DOMException('full', 'QuotaExceededError')
+      }
+    },
+  ],
+] as const) {
+  test(`the practice works when the local storage is ${name}`, async ({ context }) => {
+    // The other tests save settings before the page opens, which is not possible here.
+    const page = await context.newPage()
+    await page.addInitScript(breakStorage)
+    await page.goto('/')
+    await expect(page.getByRole('alert')).toContainText('设置和练习位置没有保存')
+    await start(page, 'cancel')
+    await typeWord(page, 'cancel')
+    await typeWord(page, 'explosive')
+    await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(2)
+  })
+}
+
+test('a tab goes on where another tab has stopped in the same chapter', async ({ context }) => {
+  const first = await context.newPage()
+  await first.goto('/')
+  await start(first, 'cancel')
+  await typeWord(first, 'cancel')
+  await leave(first)
+
+  const second = await context.newPage()
+  await second.goto('/')
+  await start(second, 'explosive')
+  for (const word of ['explosive', 'numerous', 'govern']) await typeWord(second, word)
+  await expect.poll(() => readWord(second)).toBe('analyse')
+  await leave(second)
+
+  await expect.poll(() => readWord(first)).toBe('analyse')
+  await start(first, 'analyse')
+  await typeWord(first, 'analyse')
+  await expect.poll(() => readWord(first)).toBe('discourage')
+  await first.reload()
+  await expect.poll(() => readWord(first)).toBe('discourage')
+})
+
+test('a tab in the background does not change the chapter that another tab opens', async ({ context }) => {
+  const first = await context.newPage()
+  await first.goto('/')
+  await first.evaluate(() => localStorage.setItem('currentChapter', '100'))
+  await first.reload()
+  await expect.poll(() => readWord(first)).toBe('tropical')
+
+  const second = await context.newPage()
+  await second.goto('/gallery')
+  // The two values arrive one after the other. In between, the dictionary has no such chapter.
+  await second.evaluate(() => localStorage.setItem('currentDict', '"jsArray"'))
+  await first.waitForTimeout(200)
+  expect(await second.evaluate(() => localStorage.getItem('currentChapter'))).toBe('100')
+  await second.evaluate(() => localStorage.setItem('currentChapter', '1'))
+  await first.waitForTimeout(1500)
+  expect(await second.evaluate(() => localStorage.getItem('currentChapter'))).toBe('1')
+  await expect(first.getByText('第 2 章', { exact: true })).toBeVisible()
+})
+
+test('a record from a clock that was ahead does not keep a word out of the review', async ({ page }) => {
+  await page.goto('/')
+  await addRecords(page, [
+    // The first one has no other record to tell its time.
+    toRecord('govern', -400),
+    toRecord('govern', 3, 1),
+    toRecord('salary', 3),
+    toRecord('kettle', -400),
+  ])
+  await expect(reviewButton(page)).toContainText('3')
+  await page.goto('/analysis')
+  await expect(page.getByRole('heading', { name: '练过 3 个单词' })).toBeVisible()
+})
