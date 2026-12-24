@@ -165,9 +165,12 @@ export function useSaveWordRecord() {
   )
 }
 
-/** Two records with the same content are the same attempt. */
-function getContent({ word, dict, timeStamp, chapter, timing, wrongCount }: IWordRecord) {
-  return JSON.stringify([word, dict, timeStamp, chapter, timing, wrongCount])
+/**
+ * Two records with the same content are the same attempt. The dictionary and the chapter are left out, like in the merge
+ * of a backup: a mistake may have been filed under a review at first.
+ */
+function getContent({ word, timeStamp, timing, wrongCount }: IWordRecord) {
+  return JSON.stringify([word, timeStamp, timing, wrongCount])
 }
 
 export function useDeleteMistakes() {
@@ -195,9 +198,8 @@ export function useDeleteMistakes() {
       db.transaction('rw', db.wordRecords, async () => {
         for (const record of records) {
           const content = getContent(record)
-          const { word, dict } = record
           const copy = await db.wordRecords
-            .where({ word, dict })
+            .where({ word: record.word })
             .filter((other) => getContent(other) === content)
             .first()
           if (copy) continue

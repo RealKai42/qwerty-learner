@@ -103,9 +103,10 @@ test('undo keeps the records that another tab merged after the deletion', async 
   await page.goto('/error-book')
   await page.getByRole('button', { name: '删除 govern 的错误记录' }).click()
   await expect(page.getByText('已删除「govern」的错误记录')).toBeVisible()
-  // The first record comes back under another id, and another word takes the id of the second one.
+  // The first record comes back under another id, from before it was moved out of the daily review. Another word takes
+  // the id of the second one.
   await insertRecords(page, [
-    { ...first, id: 0.5 },
+    { ...first, id: 0.5, dict: 'daily-review', chapter: -1 },
     { ...toRecord('kettle', 8), id: 2 },
   ])
 
@@ -230,7 +231,7 @@ test('the practice offers no export when the browser blocks the database', async
   await typeWord(page, 'cancel')
   await typeWord(page, 'explosive')
   await expect(page.getByRole('alert')).toContainText('2 条练习记录没有保存')
-  await expect(page.getByRole('alert').getByRole('button', { name: '导出数据' })).toHaveCount(0)
+  await expect(page.getByRole('alert').getByRole('button', { name: '存一份' })).toHaveCount(0)
 })
 
 for (const [name, breakStorage] of [
