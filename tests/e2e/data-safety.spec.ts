@@ -187,10 +187,12 @@ test('a mistake that a closing page keeps late is saved by the page that is open
   expect(await book.evaluate(() => localStorage.getItem('interruptedWords'))).toBeNull()
 })
 
-test('tabs do not hand a kept mistake to each other for ever when it cannot be saved', async ({ page, context }) => {
+test('tabs that cannot save a kept mistake keep it once and do not hand it to each other for ever', async ({ page, context }) => {
   await context.addInitScript(() => {
-    IDBObjectStore.prototype.add = () => {
-      throw new DOMException('full', 'QuotaExceededError')
+    const { add } = IDBObjectStore.prototype
+    IDBObjectStore.prototype.add = function (...args) {
+      if (localStorage.getItem('isDiskFull')) throw new DOMException('full', 'QuotaExceededError')
+      return add.apply(this, args)
     }
     const { setItem } = Storage.prototype
     Storage.prototype.setItem = function (key, value) {
@@ -201,15 +203,31 @@ test('tabs do not hand a kept mistake to each other for ever when it cannot be s
   await page.goto('/')
   await expect.poll(() => readWord(page)).not.toBe('')
   const { origin } = new URL(page.url())
-  const tabs = [page, await context.newPage()]
-  await tabs[1].goto('/error-book')
-  await expect(tabs[1].getByText('还没有错词')).toBeVisible()
+  await page.evaluate(() => localStorage.setItem('isDiskFull', '1'))
+  const books = await Promise.all([1, 2, 3, 4].map(() => context.newPage()))
+  await Promise.all(books.map((book) => book.goto('/error-book')))
+  for (const book of books) await expect(book.getByText('还没有错词')).toBeVisible()
+
   const closing = await context.newPage()
   await closing.goto(`${origin}/926.json`)
-  await closing.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), toRecord('cancel', 1, 1))
+  const record = toRecord('cancel', 1, 1)
+  await closing.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), record)
   await closing.waitForTimeout(1000)
-  for (const tab of tabs) expect(Number(await tab.evaluate(() => sessionStorage.getItem('writes')))).toBeLessThanOrEqual(2)
-  expect(await closing.evaluate(() => localStorage.getItem('interruptedWords'))).toContain('cancel')
+  for (const tab of [page, ...books]) {
+    expect(Number(await tab.evaluate(() => sessionStorage.getItem('writes')))).toBeLessThanOrEqual(2)
+  }
+  const readKept = () => closing.evaluate(() => JSON.parse(localStorage.getItem('interruptedWords') ?? '[]'))
+  expect(await readKept()).toEqual([record])
+
+  // Copies are saved once, too.
+  await closing.evaluate((record) => {
+    localStorage.setItem('interruptedWords', JSON.stringify([record, record]))
+    localStorage.removeItem('isDiskFull')
+  }, record)
+  await books[0].reload()
+  await expect(books[0].getByRole('listitem')).toHaveCount(1)
+  expect((await readTable(books[0], 'wordRecords')).map(({ word }) => word)).toEqual(['cancel'])
+  expect(await readKept()).toEqual([])
 })
 
 test('a word that goes on after the page comes back is recorded once', async ({ page, context }) => {

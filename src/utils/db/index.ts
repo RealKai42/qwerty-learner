@@ -56,9 +56,10 @@ const saveKeptWords = () =>
   saveInterruptedWords((records) =>
     // Tabs that open at the same time all have these records. The first one saves them, and the others find them here.
     db.transaction('rw', db.wordRecords, async () => {
+      const newRecords = new Map(records.map((record) => [getContent(record), record]))
       const saved = await findSameRecords(records)
-      const savedContents = new Set(saved.map(getContent))
-      await db.wordRecords.bulkAdd(records.filter((record) => !savedContents.has(getContent(record))))
+      saved.forEach((record) => newRecords.delete(getContent(record)))
+      await db.wordRecords.bulkAdd(Array.from(newRecords.values()))
     }),
   )
 
