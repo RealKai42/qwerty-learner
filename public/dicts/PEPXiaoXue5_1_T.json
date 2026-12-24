@@ -2,7 +2,7 @@
     {
         "name": "old",
         "trans": [
-            "老的"
+            "adj. 老的"
         ],
         "usphone": "old",
         "ukphone": "əʊld"
@@ -10,7 +10,7 @@
     {
         "name": "young",
         "trans": [
-            "年轻的"
+            "adj. 年轻的"
         ],
         "usphone": "jʌŋ",
         "ukphone": "jʌŋ"
@@ -18,7 +18,7 @@
     {
         "name": "funny",
         "trans": [
-            "滑稽的"
+            "adj. 滑稽的"
         ],
         "usphone": "'fʌni",
         "ukphone": "'fʌnɪ"
@@ -26,7 +26,7 @@
     {
         "name": "kind",
         "trans": [
-            "体贴的"
+            "adj. 体贴的"
         ],
         "usphone": "kaɪnd",
         "ukphone": "kaɪnd"
@@ -34,7 +34,7 @@
     {
         "name": "strict",
         "trans": [
-            "严厉的"
+            "adj. 严厉的"
         ],
         "usphone": "strɪkt",
         "ukphone": "strɪkt"
@@ -42,7 +42,7 @@
     {
         "name": "polite",
         "trans": [
-            "有礼貌的"
+            "adj. 有礼貌的"
         ],
         "usphone": "pə'laɪt",
         "ukphone": "pə'laɪt"
@@ -50,7 +50,7 @@
     {
         "name": "hard-working",
         "trans": [
-            "努力的"
+            "adj. 努力的"
         ],
         "usphone": "ˌhɑːrd ˈwɜːrkɪŋ",
         "ukphone": "ˈhɑːdˈwɜːkɪŋ"
@@ -58,7 +58,7 @@
     {
         "name": "helpful",
         "trans": [
-            "有用的"
+            "adj. 有用的"
         ],
         "usphone": "'hɛlpfl",
         "ukphone": "'helpfʊl; -f(ə)l"
@@ -66,7 +66,7 @@
     {
         "name": "clever",
         "trans": [
-            "聪明的"
+            "adj. 聪明的"
         ],
         "usphone": "'klɛvɚ",
         "ukphone": "'klevə"
@@ -74,7 +74,7 @@
     {
         "name": "shy",
         "trans": [
-            "羞怯的"
+            "adj. 羞怯的"
         ],
         "usphone": "ʃaɪ",
         "ukphone": "ʃaɪ"
@@ -82,7 +82,7 @@
     {
         "name": "know",
         "trans": [
-            "知道"
+            "v. 知道"
         ],
         "usphone": "no",
         "ukphone": "nəʊ"
@@ -90,7 +90,7 @@
     {
         "name": "our",
         "trans": [
-            "我们的"
+            "adj. 我们的"
         ],
         "usphone": "aʊr",
         "ukphone": "aʊə"
@@ -98,7 +98,7 @@
     {
         "name": "Ms",
         "trans": [
-            "女士"
+            "n. 女士"
         ],
         "usphone": "mɪz",
         "ukphone": "mɪz"
@@ -106,7 +106,7 @@
     {
         "name": "will",
         "trans": [
-            "将要"
+            "v. 将要"
         ],
         "usphone": "wɪl",
         "ukphone": "wɪl"
@@ -114,7 +114,7 @@
     {
         "name": "sometimes",
         "trans": [
-            "有时"
+            "adv. 有时"
         ],
         "usphone": "'sʌmtaɪmz",
         "ukphone": "'sʌmtaɪmz"
@@ -122,7 +122,7 @@
     {
         "name": "robot",
         "trans": [
-            "机器人"
+            "n. 机器人"
         ],
         "usphone": "'robɑt",
         "ukphone": "'rəʊbɒt"
@@ -130,7 +130,7 @@
     {
         "name": "him",
         "trans": [
-            "他"
+            "pron. 他"
         ],
         "usphone": "hɪm",
         "ukphone": "hɪm"
@@ -138,7 +138,7 @@
     {
         "name": "speak",
         "trans": [
-            "会说"
+            "v. 会说"
         ],
         "usphone": "spik",
         "ukphone": "spiːk"
@@ -146,7 +146,7 @@
     {
         "name": "finish",
         "trans": [
-            "完成"
+            "v. 完成"
         ],
         "usphone": "'fɪnɪʃ",
         "ukphone": "'fɪnɪʃ"
@@ -154,7 +154,7 @@
     {
         "name": "Monday",
         "trans": [
-            "星期一"
+            "n. 星期一"
         ],
         "usphone": "ˈmʌnde; ˈmʌndɪ",
         "ukphone": "ˈmʌndeɪ; ˈmʌndi"
@@ -162,7 +162,7 @@
     {
         "name": "Tuesday",
         "trans": [
-            "星期二"
+            "n. 星期二"
         ],
         "usphone": "ˈtuzdɪ;-de",
         "ukphone": "'tjuːzdeɪ; -dɪ"
@@ -170,7 +170,7 @@
     {
         "name": "Wednesday",
         "trans": [
-            "星期三"
+            "n. 星期三"
         ],
         "usphone": "ˈwɛnzdɪ",
         "ukphone": "ˈwenzdɪ"
@@ -178,7 +178,7 @@
     {
         "name": "Thursday",
         "trans": [
-            "星期四"
+            "n. 星期四"
         ],
         "usphone": "ˈθɝzde; ˈθɝzdɪ",
         "ukphone": "'θɜːzdeɪ; -dɪ"
@@ -186,7 +186,7 @@
     {
         "name": "Friday",
         "trans": [
-            "星期五"
+            "n. 星期五"
         ],
         "usphone": "ˈfraɪdeɪ",
         "ukphone": "ˈfraɪdeɪ"
@@ -194,7 +194,7 @@
     {
         "name": "Saturday",
         "trans": [
-            "星期六"
+            "n. 星期六"
         ],
         "usphone": "sætɚdɪ; -de",
         "ukphone": "ˈsætədɪ; -deɪ"
@@ -202,7 +202,7 @@
     {
         "name": "Sunday",
         "trans": [
-            "星期日"
+            "n. 星期日"
         ],
         "usphone": "ˈsʌnde; ˈsʌndi",
         "ukphone": "ˈsʌndeɪ; ˈsʌndi"
@@ -210,7 +210,7 @@
     {
         "name": "weekend",
         "trans": [
-            "周末"
+            "n. 周末"
         ],
         "usphone": "ˈwikend",
         "ukphone": "wiːkˈɛnd"
@@ -218,7 +218,7 @@
     {
         "name": "wash",
         "trans": [
-            "洗"
+            "n. & v. 洗"
         ],
         "usphone": "wɔʃ",
         "ukphone": "wɒʃ"
@@ -234,7 +234,7 @@
     {
         "name": "watch",
         "trans": [
-            "看"
+            "v. 看"
         ],
         "usphone": "wɑtʃ",
         "ukphone": "wɒtʃ"
@@ -250,7 +250,7 @@
     {
         "name": "do",
         "trans": [
-            "做"
+            "v. 做"
         ],
         "usphone": "du",
         "ukphone": "duː"
@@ -266,7 +266,7 @@
     {
         "name": "read",
         "trans": [
-            "看"
+            "v. 看"
         ],
         "usphone": "rid; rɛd",
         "ukphone": "ri:d;red"
@@ -282,7 +282,7 @@
     {
         "name": "play",
         "trans": [
-            "玩"
+            "v. 玩"
         ],
         "usphone": "ple",
         "ukphone": "pleɪ"
@@ -298,7 +298,7 @@
     {
         "name": "cooking",
         "trans": [
-            "烹饪"
+            "n. 烹饪"
         ],
         "usphone": "'kʊkɪŋ",
         "ukphone": "'kʊkɪŋ"
@@ -306,7 +306,7 @@
     {
         "name": "often",
         "trans": [
-            "时常"
+            "adv. 时常"
         ],
         "usphone": "ˈɔ:fn; ɔfən",
         "ukphone": "'ɒf(tə)n"
@@ -314,7 +314,7 @@
     {
         "name": "park",
         "trans": [
-            "公园"
+            "n. 公园"
         ],
         "usphone": "pɑrk",
         "ukphone": "pɑːk"
@@ -322,7 +322,7 @@
     {
         "name": "tired",
         "trans": [
-            "疲倦的"
+            "adj. 疲倦的"
         ],
         "usphone": "ˈtaɪrd",
         "ukphone": "taɪəd"
@@ -330,7 +330,7 @@
     {
         "name": "sport",
         "trans": [
-            "体育运动"
+            "n. 体育运动"
         ],
         "usphone": "spɔrt",
         "ukphone": "spɔːt"
@@ -346,7 +346,7 @@
     {
         "name": "should",
         "trans": [
-            "应该"
+            "v. 应该"
         ],
         "usphone": "ʃəd; strong form ʃʊd",
         "ukphone": "ʃəd; strong form ʃʊd"
@@ -354,7 +354,7 @@
     {
         "name": "every",
         "trans": [
-            "每一个"
+            "adj. 每一个"
         ],
         "usphone": "'ɛvri",
         "ukphone": "'evrɪ"
@@ -362,7 +362,7 @@
     {
         "name": "day",
         "trans": [
-            "一天"
+            "n. 一天"
         ],
         "usphone": "de",
         "ukphone": "deɪ"
@@ -370,7 +370,7 @@
     {
         "name": "schedule",
         "trans": [
-            "工作计划"
+            "n. 工作计划"
         ],
         "usphone": "ˈskedʒʊl; skɛdʒʊl",
         "ukphone": "ˈʃedju:l"
@@ -378,7 +378,7 @@
     {
         "name": "sandwich",
         "trans": [
-            "三明治"
+            "n. 三明治"
         ],
         "usphone": "'sænwɪtʃ",
         "ukphone": "'sæn(d)wɪdʒ; -wɪtʃ"
@@ -386,7 +386,7 @@
     {
         "name": "salad",
         "trans": [
-            "沙拉"
+            "n. 沙拉"
         ],
         "usphone": "'sæləd",
         "ukphone": "'sæləd"
@@ -394,7 +394,7 @@
     {
         "name": "hamburger",
         "trans": [
-            "汉堡包"
+            "n. 汉堡包"
         ],
         "usphone": "hæmbɝ​ɡɚ",
         "ukphone": "ˈhæmbɜ:gə"
@@ -410,7 +410,7 @@
     {
         "name": "tea",
         "trans": [
-            "茶"
+            "n. 茶"
         ],
         "usphone": "ti",
         "ukphone": "tiː"
@@ -418,7 +418,7 @@
     {
         "name": "fresh",
         "trans": [
-            "新鲜的"
+            "adj. 新鲜的"
         ],
         "usphone": "frɛʃ",
         "ukphone": "freʃ"
@@ -426,7 +426,7 @@
     {
         "name": "healthy",
         "trans": [
-            "健康的"
+            "adj. 健康的"
         ],
         "usphone": "'hɛlθi",
         "ukphone": "'helθɪ"
@@ -434,7 +434,7 @@
     {
         "name": "delicious",
         "trans": [
-            "美味的"
+            "adj. 美味的"
         ],
         "usphone": "dɪ'lɪʃəs",
         "ukphone": "dɪ'lɪʃəs"
@@ -442,7 +442,7 @@
     {
         "name": "hot",
         "trans": [
-            "辣的"
+            "adj. 辣的"
         ],
         "usphone": "hɑt",
         "ukphone": "hɒt"
@@ -450,7 +450,7 @@
     {
         "name": "sweet",
         "trans": [
-            "甜的"
+            "adj. 甜的"
         ],
         "usphone": "swit",
         "ukphone": "swiːt"
@@ -458,7 +458,7 @@
     {
         "name": "drink",
         "trans": [
-            "喝"
+            "v. 喝"
         ],
         "usphone": "drɪŋk",
         "ukphone": "drɪŋk"
@@ -466,7 +466,7 @@
     {
         "name": "thirsty",
         "trans": [
-            "渴的"
+            "adj. 渴的"
         ],
         "usphone": "'θɝsti",
         "ukphone": "'θɜːstɪ"
@@ -474,7 +474,7 @@
     {
         "name": "favourite",
         "trans": [
-            "特别喜欢的"
+            "adj. 特别喜欢的"
         ],
         "usphone": "'fevərɪt",
         "ukphone": "'feɪv(ə)rɪt"
@@ -482,7 +482,7 @@
     {
         "name": "food",
         "trans": [
-            "食物"
+            "n. 食物"
         ],
         "usphone": "fud",
         "ukphone": "fuːd"
@@ -490,7 +490,7 @@
     {
         "name": "Dear",
         "trans": [
-            "亲爱的"
+            "adj. 亲爱的"
         ],
         "usphone": "dɪr",
         "ukphone": "dɪə"
@@ -498,7 +498,7 @@
     {
         "name": "onion",
         "trans": [
-            "洋葱"
+            "n. 洋葱"
         ],
         "usphone": "'ʌnjən",
         "ukphone": "'ʌnjən"
@@ -506,7 +506,7 @@
     {
         "name": "sing",
         "trans": [
-            "唱"
+            "v. 唱"
         ],
         "usphone": "sɪŋ",
         "ukphone": "sɪŋ"
@@ -514,7 +514,7 @@
     {
         "name": "song",
         "trans": [
-            "歌曲"
+            "n. 歌曲"
         ],
         "usphone": "sɔŋ",
         "ukphone": "sɒŋ"
@@ -554,7 +554,7 @@
     {
         "name": "dance",
         "trans": [
-            "跳舞"
+            "v. 跳舞"
         ],
         "usphone": "dæns",
         "ukphone": "dɑːns"
@@ -562,7 +562,7 @@
     {
         "name": "draw",
         "trans": [
-            "画"
+            "vt. 画"
         ],
         "usphone": "drɔ",
         "ukphone": "drɔː"
@@ -570,7 +570,7 @@
     {
         "name": "cartoon",
         "trans": [
-            "漫画"
+            "n. 漫画"
         ],
         "usphone": "kɑr'tun",
         "ukphone": "kɑː'tuːn"
@@ -586,7 +586,7 @@
     {
         "name": "cook",
         "trans": [
-            "烹饪"
+            "n. & v. 烹饪"
         ],
         "usphone": "kʊk",
         "ukphone": "kʊk"
@@ -594,7 +594,7 @@
     {
         "name": "swim",
         "trans": [
-            "游泳"
+            "v. 游泳"
         ],
         "usphone": "swɪm",
         "ukphone": "swɪm"
@@ -610,7 +610,7 @@
     {
         "name": "ping-pong",
         "trans": [
-            "乒乓球"
+            "n. 乒乓球"
         ],
         "usphone": "ˈpɪŋ pɑːŋ",
         "ukphone": "ˈpɪŋ pɒŋ"
@@ -642,7 +642,7 @@
     {
         "name": "party",
         "trans": [
-            "聚会"
+            "n. 聚会"
         ],
         "usphone": "'pɑrti",
         "ukphone": "'pɑːtɪ"
@@ -650,7 +650,7 @@
     {
         "name": "next",
         "trans": [
-            "下一个的"
+            "adj. 下一个的"
         ],
         "usphone": "nɛkst",
         "ukphone": "nekst"
@@ -658,7 +658,7 @@
     {
         "name": "wonderful",
         "trans": [
-            "极好的"
+            "adj. 极好的"
         ],
         "usphone": "ˈwʌndɚfəl",
         "ukphone": "ˈwʌndə(r)fl"
@@ -666,7 +666,7 @@
     {
         "name": "learn",
         "trans": [
-            "学习"
+            "v. 学习"
         ],
         "usphone": "lɝn",
         "ukphone": "lɜːn"
@@ -674,7 +674,7 @@
     {
         "name": "any",
         "trans": [
-            "任何的"
+            "adj. 任何的"
         ],
         "usphone": "'ɛni",
         "ukphone": "'enɪ"
@@ -682,7 +682,7 @@
     {
         "name": "problem",
         "trans": [
-            "问题；难题"
+            "n. 问题；难题"
         ],
         "usphone": "'prɑbləm",
         "ukphone": "'prɒbləm"
@@ -698,7 +698,7 @@
     {
         "name": "want",
         "trans": [
-            "要"
+            "v. 要"
         ],
         "usphone": "wɔ:nt; wɔnt",
         "ukphone": "wɒnt"
@@ -706,7 +706,7 @@
     {
         "name": "send",
         "trans": [
-            "邮寄"
+            "v. 邮寄"
         ],
         "usphone": "sɛnd",
         "ukphone": "send"
@@ -714,7 +714,7 @@
     {
         "name": "email",
         "trans": [
-            "电子邮件"
+            "n. 电子邮件"
         ],
         "usphone": "'imel",
         "ukphone": "'iːmeɪl"
@@ -722,7 +722,7 @@
     {
         "name": "at",
         "trans": [
-            "（接邮件地址）"
+            "prep. （接邮件地址）"
         ],
         "usphone": "æt; ət",
         "ukphone": "æt; ət"
@@ -730,7 +730,7 @@
     {
         "name": "clock",
         "trans": [
-            "时钟"
+            "n. 时钟"
         ],
         "usphone": "klɑk",
         "ukphone": "klɒk"
@@ -738,7 +738,7 @@
     {
         "name": "plant",
         "trans": [
-            "植物"
+            "n. 植物"
         ],
         "usphone": "plænt",
         "ukphone": "plɑːnt"
@@ -746,7 +746,7 @@
     {
         "name": "bottle",
         "trans": [
-            "瓶子"
+            "n. 瓶子"
         ],
         "usphone": "'bɑtl",
         "ukphone": "'bɒt(ə)l"
@@ -762,7 +762,7 @@
     {
         "name": "bike",
         "trans": [
-            "自行车"
+            "n. 自行车"
         ],
         "usphone": "baɪk",
         "ukphone": "baɪk"
@@ -770,7 +770,7 @@
     {
         "name": "photo",
         "trans": [
-            "照片"
+            "n. 照片"
         ],
         "usphone": "'foto",
         "ukphone": "'fəʊtəʊ"
@@ -778,7 +778,7 @@
     {
         "name": "front",
         "trans": [
-            "正面"
+            "n. 正面"
         ],
         "usphone": "frʌnt",
         "ukphone": "frʌnt"
@@ -794,7 +794,7 @@
     {
         "name": "between",
         "trans": [
-            "在⋯⋯中间"
+            "prep. 在⋯⋯中间"
         ],
         "usphone": "bəˈtwin",
         "ukphone": "bɪ'twiːn"
@@ -802,7 +802,7 @@
     {
         "name": "above",
         "trans": [
-            "在⋯⋯上面"
+            "prep. 在⋯⋯上面"
         ],
         "usphone": "ə'bʌv",
         "ukphone": "ə'bʌv"
@@ -810,7 +810,7 @@
     {
         "name": "beside",
         "trans": [
-            "在旁边"
+            "prep. 在旁边"
         ],
         "usphone": "bɪ'saɪd",
         "ukphone": "bɪ'saɪd"
@@ -818,7 +818,7 @@
     {
         "name": "behind",
         "trans": [
-            "在⋯⋯后面"
+            "prep. 在⋯⋯后面"
         ],
         "usphone": "bɪ'haɪnd",
         "ukphone": "bɪ'haɪnd"
@@ -826,7 +826,7 @@
     {
         "name": "there",
         "trans": [
-            "（存在或发生）"
+            "pron. （存在或发生）"
         ],
         "usphone": "ðɛr",
         "ukphone": "ðeə; ðə"
@@ -834,7 +834,7 @@
     {
         "name": "grandparent",
         "trans": [
-            "（外）祖父母"
+            "n. （外）祖父母"
         ],
         "usphone": "'græn'pɛrənt",
         "ukphone": "'græn(d)peər(ə)nt"
@@ -842,7 +842,7 @@
     {
         "name": "their",
         "trans": [
-            "他们的"
+            "pron. 他们的"
         ],
         "usphone": "ðɛr",
         "ukphone": "ðeə"
@@ -850,7 +850,7 @@
     {
         "name": "house",
         "trans": [
-            "房子"
+            "n. 房子"
         ],
         "usphone": "haʊs",
         "ukphone": "haʊs"
@@ -858,7 +858,7 @@
     {
         "name": "lot",
         "trans": [
-            "大量"
+            "n. 大量"
         ],
         "usphone": "lɑt",
         "ukphone": "lɒt"
@@ -874,7 +874,7 @@
     {
         "name": "flower",
         "trans": [
-            "花"
+            "n. 花"
         ],
         "usphone": "'flaʊɚ",
         "ukphone": "'flaʊə"
@@ -882,7 +882,7 @@
     {
         "name": "move",
         "trans": [
-            "搬家"
+            "v. 搬家"
         ],
         "usphone": "muv",
         "ukphone": "muːv"
@@ -890,7 +890,7 @@
     {
         "name": "dirty",
         "trans": [
-            "肮脏的"
+            "adj. 肮脏的"
         ],
         "usphone": "ˈdɝ​tɪ",
         "ukphone": "'dɜːtɪ"
@@ -898,7 +898,7 @@
     {
         "name": "everywhere",
         "trans": [
-            "处处"
+            "adv. 处处"
         ],
         "usphone": "'ɛvrɪwɛr",
         "ukphone": "'evrɪweə"
@@ -906,7 +906,7 @@
     {
         "name": "mouse",
         "trans": [
-            "老鼠"
+            "n. 老鼠"
         ],
         "usphone": "maʊs",
         "ukphone": "maʊs"
@@ -914,7 +914,7 @@
     {
         "name": "live",
         "trans": [
-            "住"
+            "v. 住"
         ],
         "usphone": "laɪv；lɪv",
         "ukphone": "laɪv；lɪv"
@@ -922,7 +922,7 @@
     {
         "name": "nature",
         "trans": [
-            "自然界"
+            "n. 自然界"
         ],
         "usphone": "'netʃɚ",
         "ukphone": "'neɪtʃə"
@@ -930,7 +930,7 @@
     {
         "name": "forest",
         "trans": [
-            "森林"
+            "n. 森林"
         ],
         "usphone": "'fɔrɪst",
         "ukphone": "'fɒrɪst"
@@ -938,7 +938,7 @@
     {
         "name": "river",
         "trans": [
-            "河"
+            "n. 河"
         ],
         "usphone": "'rɪvɚ",
         "ukphone": "'rɪvə"
@@ -946,7 +946,7 @@
     {
         "name": "lake",
         "trans": [
-            "湖"
+            "n. 湖"
         ],
         "usphone": "lek",
         "ukphone": "leɪk"
@@ -954,7 +954,7 @@
     {
         "name": "mountain",
         "trans": [
-            "山"
+            "n. 山"
         ],
         "usphone": "ˈmaʊntn",
         "ukphone": "ˈmaʊntən"
@@ -962,7 +962,7 @@
     {
         "name": "hill",
         "trans": [
-            "小山"
+            "n. 小山"
         ],
         "usphone": "hɪl",
         "ukphone": "hɪl"
@@ -970,7 +970,7 @@
     {
         "name": "tree",
         "trans": [
-            "树"
+            "n. 树"
         ],
         "usphone": "tri",
         "ukphone": "triː"
@@ -978,7 +978,7 @@
     {
         "name": "bridge",
         "trans": [
-            "桥"
+            "n. 桥"
         ],
         "usphone": "brɪdʒ",
         "ukphone": "brɪdʒ"
@@ -986,7 +986,7 @@
     {
         "name": "building",
         "trans": [
-            "建筑"
+            "n. 建筑"
         ],
         "usphone": "'bɪldɪŋ",
         "ukphone": "'bɪldɪŋ"
@@ -994,7 +994,7 @@
     {
         "name": "village",
         "trans": [
-            "村庄"
+            "n. 村庄"
         ],
         "usphone": "'vɪlɪdʒ",
         "ukphone": "'vɪlɪdʒ"
@@ -1002,7 +1002,7 @@
     {
         "name": "house.",
         "trans": [
-            "房屋"
+            "n. 房屋"
         ],
         "usphone": "haʊs",
         "ukphone": "haʊs"
@@ -1010,7 +1010,7 @@
     {
         "name": "boating",
         "trans": [
-            "划船"
+            "n. 划船"
         ],
         "usphone": "'bəutiŋ",
         "ukphone": "'bəʊtɪŋ"
@@ -1034,7 +1034,7 @@
     {
         "name": "rabbit",
         "trans": [
-            "兔"
+            "n. 兔"
         ],
         "usphone": "'ræbɪt",
         "ukphone": "'ræbɪt"
@@ -1042,7 +1042,7 @@
     {
         "name": "high",
         "trans": [
-            "高的"
+            "adj. 高的"
         ],
         "usphone": "haɪ",
         "ukphone": "haɪ"
