@@ -1,5 +1,5 @@
 import { usePracticeWholeChapter } from '../hooks/useIsSkippingKnown'
-import { TypingContext, TypingStateActionType } from '../store'
+import { TypingDispatchContext, TypingStateActionType } from '../store'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
@@ -16,7 +16,7 @@ const isEnterIgnored = (event: KeyboardEvent) => isDialogOpen() || isKeyForContr
 export default function AllKnown({ total }: { total: number }) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { dispatch } = useContext(TypingContext)!
+  const dispatch = useContext(TypingDispatchContext)!
   const { chapterCount } = useAtomValue(currentDictInfoAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const practiceWholeChapter = usePracticeWholeChapter()

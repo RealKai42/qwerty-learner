@@ -233,7 +233,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
               enterTo="opacity-100 translate-y-0 scale-100"
               leave="ease-in duration-150"
               leaveFrom="opacity-100 scale-100"
-              leaveTo="opacity-0 scale-[0.98]"
+              leaveTo="opacity-0 motion-safe:scale-[0.98]"
             >
               <Dialog.Panel
                 ref={panelRef}

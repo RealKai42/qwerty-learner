@@ -6,7 +6,7 @@ import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample } from '@/typings'
 import { examplesFetcher, getExampleUrl } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
-import { useLayoutEffect, useRef } from 'react'
+import { memo, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import useSWR from 'swr'
 import IconEyeOff from '~icons/tabler/eye-off'
@@ -25,7 +25,7 @@ type ExampleProps = {
 }
 
 /** A sentence with the word, under its translation. Words without an example show nothing. */
-export default function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps) {
+function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps) {
   const { t } = useTranslation()
   const { translateFont } = useAtomValue(fontSizeConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
@@ -127,3 +127,5 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
     </Tooltip>
   )
 }
+
+export default memo(Example)

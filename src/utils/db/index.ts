@@ -3,7 +3,7 @@ import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, L
 import { ChapterRecord, ReviewRecord, WordRecord, getWordContent } from './record'
 import { countFailedWord } from './saveFailure'
 import type { WordDraft } from './wordDraft'
-import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
+import { TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
@@ -206,7 +206,7 @@ export function useCreateWordRecord() {
 }
 
 export function useSaveWordRecord() {
-  const { dispatch } = useContext(TypingContext) ?? {}
+  const dispatch = useContext(TypingDispatchContext)
 
   return useCallback(
     async (wordRecord: WordRecord, draft: WordDraft) => {

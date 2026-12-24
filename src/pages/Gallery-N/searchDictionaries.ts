@@ -46,13 +46,16 @@ function createIndex(): IndexedDictionary[] {
   const englishTexts: Record<string, { name?: string; description?: string } | undefined> = english.dictionaries
   const englishTags: Record<string, string | undefined> = english.tags
   // Some dictionaries are listed under two categories.
-  const unique = dictionaries.filter(({ id }, position) => dictionaries.findIndex((other) => other.id === id) === position)
+  const ids = new Set<string>()
+  const unique = dictionaries.filter(({ id }) => !ids.has(id) && ids.add(id))
+  // An alias can belong to a hundred dictionaries.
+  const aliases = dictionaryAliases.map(({ words, ...alias }) => ({ ...alias, texts: words.map(toSearchText) }))
 
   return unique.map((dictionary) => {
     const { id, name, description, category, tags } = dictionary
     const fields: SearchField[] = []
-    const add = (source: string | undefined, weight: number, isAlias = false) => {
-      if (source) fields.push({ ...toSearchText(source), weight, isAlias })
+    const add = (source: string | undefined, weight: number) => {
+      if (source) fields.push({ ...toSearchText(source), weight, isAlias: false })
     }
 
     add(name, 4)
@@ -66,17 +69,23 @@ function createIndex(): IndexedDictionary[] {
       add(tag, 3)
       add(englishTags[tag], 3)
     })
-    dictionaryAliases.forEach(({ words, ids, tags: aliasTags, categories, text }) => {
+    aliases.forEach(({ texts, ids, tags: aliasTags, categories, text }) => {
       const position = ids?.indexOf(id) ?? -1
       const isMatch = aliasTags?.some((tag) => tags.includes(tag)) || categories?.includes(category) || text?.test(`${name} ${description}`)
       if (position < 0 && !isMatch) return
-      words.forEach((word) => add(word, position < 0 ? 3.9 : 4 - position / 1000, true))
+      const weight = position < 0 ? 3.9 : 4 - position / 1000
+      texts.forEach((text) => fields.push({ ...text, weight, isAlias: true }))
     })
     return { dictionary, fields }
   })
 }
 
 let index: IndexedDictionary[] | undefined
+
+/** Takes a moment, which the first letter of a search would have to wait for. */
+export function prepareSearch() {
+  index ??= createIndex()
+}
 
 function scorePiece(piece: string, fields: SearchField[], isWholeWordOfQuery: boolean): number {
   const isSingleDigit = /^\d$/.test(piece)

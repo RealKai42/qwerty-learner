@@ -28,7 +28,7 @@ export default function Notice() {
       // Not a click outside of the dialog, which would close it.
       onPointerDown={(e) => e.stopPropagation()}
     >
-      <div className="pointer-events-auto flex max-w-md items-center gap-2 rounded-lg bg-gray-800 py-2 pl-4 pr-2 text-sm text-white shadow-lg dark:bg-gray-700">
+      <div className="pointer-events-auto flex max-w-md items-center gap-2 rounded-lg bg-gray-800 py-2 pl-4 pr-2 text-sm text-white shadow-lg animate-in fade-in duration-150 dark:bg-gray-700">
         <span>{notice.text}</span>
         <button
           type="button"

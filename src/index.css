@@ -10,7 +10,6 @@ body {
   -moz-osx-font-smoothing: grayscale;
   background-color: #fff;
   color: #000;
-  @apply transition-colors duration-300;
   user-select: none;
 }
 
@@ -28,6 +27,13 @@ html {
 
 html.dark {
   color-scheme: dark;
+}
+
+/* For the frame in which the theme changes: every color changes at once. A switch still slides. */
+html.theme-changing *,
+html.theme-changing *::before,
+html.theme-changing *::after {
+  transition-property: transform, opacity !important;
 }
 
 code {

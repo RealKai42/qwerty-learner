@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../store'
+import { TypingDispatchContext, TypingStateActionType } from '../store'
 import { donationDialogAtom } from '@/components/Donation'
 import Slogan from '@/components/Slogan'
 import { MENU_ITEM, PANEL } from '@/components/ui/styles'
@@ -22,7 +22,7 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
-  const { dispatch } = useContext(TypingContext) ?? {}
+  const dispatch = useContext(TypingDispatchContext)
   const setDonationDialog = useSetAtom(donationDialogAtom)
 
   const triggerRef = useRef<HTMLButtonElement>(null)

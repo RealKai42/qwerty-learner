@@ -1,29 +1,25 @@
 import Layout from '../../components/Layout'
 import AllKnown from './components/AllKnown'
-import BrandMenu from './components/BrandMenu'
-import DailyReviewButton from './components/DailyReview'
-import { DictChapterButton } from './components/DictChapterButton'
+import PracticeHeader from './components/PracticeHeader'
 import ResultScreen from './components/ResultScreen'
 import SaveFailureNotice from './components/SaveFailureNotice'
 import Speed from './components/Speed'
-import StartButton from './components/StartButton'
-import Switcher from './components/Switcher'
 import WordList from './components/WordList'
 import WordPanel from './components/WordPanel'
 import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
 import { useWordList } from './hooks/useWordList'
 import { showChapter } from './shownChapter'
-import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
+import { TypingStateActionType, initialState, typingReducer } from './store'
+import TypingProvider from './store/TypingProvider'
 import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
-import Header from '@/components/Header'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
 import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
-import { isPracticeListId } from '@/store/wordBookAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
@@ -31,7 +27,7 @@ import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
 
@@ -52,6 +48,7 @@ const App: React.FC = () => {
   const getSavedPlace = useAtomValue(savedPlaceAtom)
   const openChapter = useSetAtom(openChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const isReviewMode = useAtomValue(isReviewModeAtom)
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
   const getSavedProgress = useChapterProgress(chapterWords, state)
@@ -59,7 +56,6 @@ const App: React.FC = () => {
   // The word that a chapter goes on with, when the user has come back to it from another one.
   const [resumedIndex, setResumedIndex] = useState<number>()
 
-  const isReviewMode = useAtomValue(isReviewModeAtom)
   const restoreCount = useAtomValue(restoreCountAtom)
 
   // 在组件挂载和currentDictId改变时，检查当前字典是否存在，如果不存在，则将其重置为默认值
@@ -200,23 +196,25 @@ const App: React.FC = () => {
   // Right after a switch, the state still holds the words of the previous chapter.
   const skippedCount = chapterWords.includes(practiceWords[0]) ? chapterWords.length - practiceWords.length : 0
 
+  const getState = useStableCallback(() => state)
+  // The same element, so that a key does not render the sidebar.
+  const sidebar = useMemo(
+    () => (
+      <PracticeSidebar>
+        <WordList skippedCount={skippedCount} />
+      </PracticeSidebar>
+    ),
+    [skippedCount],
+  )
+
   return (
-    <TypingContext.Provider value={{ state: state, dispatch }}>
+    <TypingProvider state={state} dispatch={dispatch}>
       {state.isFinished && <ResultScreen />}
       <SaveFailureNotice />
       <Layout>
-        <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
-          <DictChapterButton />
-          {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
-          <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">
-            <Switcher />
-            <StartButton isLoading={isLoading} resumedIndex={resumedIndex} />
-          </div>
-        </Header>
+        <PracticeHeader isLoading={isLoading} getState={getState} resumedIndex={resumedIndex} />
         <div className="relative flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
-          <PracticeSidebar>
-            <WordList skippedCount={skippedCount} />
-          </PracticeSidebar>
+          {sidebar}
           <div className="relative flex w-full flex-1 flex-col items-center">
             <div className="flex w-full flex-grow items-center justify-center">
               {isAllKnown ? (
@@ -244,7 +242,7 @@ const App: React.FC = () => {
           </div>
         </div>
       </Layout>
-    </TypingContext.Provider>
+    </TypingProvider>
   )
 }
 

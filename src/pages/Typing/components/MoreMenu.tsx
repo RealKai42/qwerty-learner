@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../store'
+import { TypingDispatchContext, TypingStateActionType } from '../store'
 import HandPositionIllustration from './HandPositionIllustration'
 import Tooltip from '@/components/Tooltip'
 import { MENU_ITEM, PANEL, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
@@ -30,7 +30,7 @@ export default function MoreMenu() {
     i18n.language === 'en' ? ({ id: 'zh', label: '切换为中文' } as const) : ({ id: 'en', label: 'Switch to English' } as const)
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
-  const { dispatch } = useContext(TypingContext) ?? {}
+  const dispatch = useContext(TypingDispatchContext)
   const [keySoundsConfig, setKeySoundsConfig] = useAtom(keySoundsConfigAtom)
   const [hintSoundsConfig, setHintSoundsConfig] = useAtom(hintSoundsConfigAtom)
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)

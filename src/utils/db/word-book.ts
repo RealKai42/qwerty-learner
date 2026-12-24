@@ -32,16 +32,20 @@ export function entryKey(language: LanguageType, word: Word): [LanguageType, str
 
 type WordTable = Table<IWordBookEntry, [string, string, string]>
 
+/** Its own key comes first. The others are from before its spelling was corrected. */
+const getAllKeys = (language: LanguageType, word: Word) =>
+  getAllSpellings(word).map((spelling) => entryKey(language, { ...word, ...spelling }))
+
+/** Another word can have the old spelling of this one as its own. */
+function isEntryOf(entry: IWordBookEntry, language: LanguageType, ownKey: string): boolean {
+  return [entry, { ...entry, ...getCurrentSpelling(entry.dict, entry) }].some((saved) => String(entryKey(language, saved)) === ownKey)
+}
+
 /** The entries of a word: its own, and the ones from before its spelling was corrected. They stay as they were saved. */
 export async function findEntries(table: WordTable, language: LanguageType, word: Word): Promise<IWordBookEntry[]> {
-  const keys = getAllSpellings(word).map((spelling) => entryKey(language, { ...word, ...spelling }))
-  const [ownKey] = keys
+  const keys = getAllKeys(language, word)
   const entries = await table.bulkGet(keys)
-  return entries.filter((entry): entry is IWordBookEntry => {
-    if (!entry) return false
-    const savedKeys = [entry, { ...entry, ...getCurrentSpelling(entry.dict, entry) }].map((saved) => String(entryKey(language, saved)))
-    return savedKeys.includes(String(ownKey))
-  })
+  return entries.filter((entry): entry is IWordBookEntry => !!entry && isEntryOf(entry, language, String(keys[0])))
 }
 
 /** Removes a word, and returns its entries, to put them back as they were. */
@@ -109,6 +113,28 @@ export function useIsInWordBook(word: Word, language: LanguageType): boolean {
     false,
   )
 }
+
+/** The saved ones among the words, with one query for all of them. */
+export function useWordsInWordBook(words: Word[], language: LanguageType): ReadonlySet<Word> {
+  return useLiveQuery(
+    () =>
+      orFallback(async () => {
+        const keys = words.map((word) => getAllKeys(language, word))
+        const entries = await wordBookDB.words.bulkGet(keys.flat())
+        let start = 0
+        return new Set(
+          words.filter((_, index) => {
+            const own = entries.slice(start, (start += keys[index].length))
+            return own.some((entry) => entry && isEntryOf(entry, language, String(keys[index][0])))
+          }),
+        )
+      }, NO_WORDS),
+    [words, language],
+    NO_WORDS,
+  )
+}
+
+const NO_WORDS: ReadonlySet<Word> = new Set()
 
 export function useToggleWordBook(word: Word, source: WordSource) {
   const { id, language, languageCategory } = source
