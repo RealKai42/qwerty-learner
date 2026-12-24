@@ -135,8 +135,8 @@
         "trans": [
             "食堂"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ˈdaɪnɪŋ hɔːl",
+        "ukphone": "ˈdaɪnɪŋ hɔːl"
     },
     {
         "name": "lab",
@@ -459,8 +459,8 @@
             "当然",
             "自然"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "əvˈkɔːs",
+        "ukphone": "əvˈkɔːs"
     },
     {
         "name": "together",
@@ -519,8 +519,8 @@
         "trans": [
             "小学"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ˈpraɪmeri skuːl",
+        "ukphone": "ˈpraɪməri skuːl"
     },
     {
         "name": "protect",
@@ -1685,7 +1685,9 @@
         "trans": [
             "病人",
             "患者"
-        ]
+        ],
+        "usphone": "ˈpeɪʃnt",
+        "ukphone": "ˈpeɪʃnt"
     },
     {
         "name": "situation",
@@ -1920,8 +1922,8 @@
         "trans": [
             "迷路"
         ],
-        "usphone": null,
-        "ukphone": null
+        "usphone": "ɡɛt lɔst",
+        "ukphone": "ɡɛt lɒst"
     },
     {
         "name": "speed",

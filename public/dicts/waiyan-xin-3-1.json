@@ -2,806 +2,1062 @@
   {
     "name": "I",
     "trans": [
-      "adv.我"
-    ]
+      "我"
+    ],
+    "usphone": "aɪ",
+    "ukphone": "aɪ"
   },
   {
-    "name": "am(I'm=I am)",
+    "name": "am",
     "trans": [
-      "adv.是（我是）"
-    ]
+      "是（我是）（I'm = I am）"
+    ],
+    "usphone": "əm",
+    "ukphone": "əm"
   },
   {
     "name": "aah",
     "trans": [
-      "adv.啊"
-    ]
+      "啊"
+    ],
+    "usphone": "'e 'e 'etʃ",
+    "ukphone": "ɑː"
   },
   {
     "name": "hello",
     "trans": [
-      "adv.你好"
-    ]
+      "你好"
+    ],
+    "usphone": "həˈloʊ",
+    "ukphone": "həˈləʊ"
   },
   {
     "name": "ooh",
     "trans": [
-      "adv.嗬"
+      "嗬"
     ]
   },
   {
     "name": "goodbye",
     "trans": [
-      "adv.再见"
-    ]
+      "再见"
+    ],
+    "usphone": "ˌɡʊdˈbaɪ",
+    "ukphone": "ˌɡʊdˈbaɪ"
   },
   {
     "name": "are",
     "trans": [
-      "adv.是"
-    ]
+      "是"
+    ],
+    "usphone": "ɑr",
+    "ukphone": "ɑː"
   },
   {
     "name": "How are you?",
     "trans": [
-      "adv.你好么？"
-    ]
+      "你好么？"
+    ],
+    "usphone": "haʊ ɑr ju",
+    "ukphone": "haʊ ɑr ju"
   },
   {
     "name": "good",
     "trans": [
-      "adv.好的"
-    ]
+      "好的"
+    ],
+    "usphone": "ɡʊd",
+    "ukphone": "ɡʊd"
   },
   {
     "name": "morning",
     "trans": [
-      "adv.早晨，上午"
-    ]
+      "早晨，上午"
+    ],
+    "usphone": "ˈmɔːrnɪŋ",
+    "ukphone": "ˈmɔːnɪŋ"
   },
   {
     "name": "fine",
     "trans": [
-      "adv.健康的"
-    ]
+      "健康的"
+    ],
+    "usphone": "faɪn",
+    "ukphone": "faɪn"
   },
   {
     "name": "thank",
     "trans": [
-      "adv.谢谢"
-    ]
+      "谢谢"
+    ],
+    "usphone": "θæŋk",
+    "ukphone": "θæŋk"
   },
   {
     "name": "you",
     "trans": [
-      "adv.你；你们"
-    ]
+      "你；你们"
+    ],
+    "usphone": "juː",
+    "ukphone": "juː"
   },
   {
     "name": "Ms",
     "trans": [
-      "adv.女士"
-    ]
+      "女士"
+    ],
+    "usphone": "mɪz",
+    "ukphone": "mɪz"
   },
   {
     "name": "boy",
     "trans": [
-      "adv.男孩"
-    ]
+      "男孩"
+    ],
+    "usphone": "bɔɪ",
+    "ukphone": "bɔɪ"
   },
   {
     "name": "girl",
     "trans": [
-      "adv.女孩"
-    ]
+      "女孩"
+    ],
+    "usphone": "ɡɜːrl",
+    "ukphone": "ɡɜːl"
   },
   {
-    "name": "whoqps",
+    "name": "whoops",
     "trans": [
-      "adv.哎哟"
-    ]
+      "哎哟"
+    ],
+    "usphone": "wʊps",
+    "ukphone": "wʊps"
   },
   {
     "name": "and",
     "trans": [
-      "adv.那么；和"
-    ]
+      "那么；和"
+    ],
+    "usphone": "ænd",
+    "ukphone": "ænd"
   },
   {
     "name": "too",
     "trans": [
-      "adv.也"
-    ]
+      "也"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
   },
   {
     "name": "ha ha",
     "trans": [
-      "adv.哈哈"
+      "哈哈"
     ]
   },
   {
     "name": "what",
     "trans": [
-      "adv.什么"
-    ]
+      "什么"
+    ],
+    "usphone": "wʌt",
+    "ukphone": "wɒt"
   },
   {
-    "name": "is(what's=what is",
+    "name": "is",
     "trans": [
-      "adv.是（是什么）"
-    ]
+      "是（是什么）（what's = what is）"
+    ],
+    "usphone": "ɪz",
+    "ukphone": "ɪz"
   },
   {
     "name": "your",
     "trans": [
-      "adv.你的；你们的"
-    ]
+      "你的；你们的"
+    ],
+    "usphone": "jʊr",
+    "ukphone": "jɔː"
   },
   {
     "name": "name",
     "trans": [
-      "adv.名字"
-    ]
+      "名字"
+    ],
+    "usphone": "neɪm",
+    "ukphone": "neɪm"
   },
   {
     "name": "please",
     "trans": [
-      "adv.请"
-    ]
+      "请"
+    ],
+    "usphone": "pliːz",
+    "ukphone": "pliːz"
   },
   {
     "name": "afternoon",
     "trans": [
-      "adv.下午"
-    ]
+      "下午"
+    ],
+    "usphone": "ˌæftərˈnuːn",
+    "ukphone": "ˌɑːftəˈnuːn"
   },
   {
     "name": "Mr",
     "trans": [
-      "adv.先生"
-    ]
+      "先生"
+    ],
+    "usphone": "ˈmɪstər",
+    "ukphone": "ˈmɪstə"
   },
   {
     "name": "point",
     "trans": [
-      "adv.指"
-    ]
+      "指"
+    ],
+    "usphone": "pɔɪnt",
+    "ukphone": "pɔɪnt"
   },
   {
     "name": "to",
     "trans": [
-      "adv.向......"
-    ]
+      "向......"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
   },
   {
     "name": "the",
     "trans": [
-      "adv.这(那)个，这(那)些"
-    ]
+      "这(那)个，这(那)些"
+    ],
+    "usphone": "ðə",
+    "ukphone": "ðə"
   },
   {
     "name": "door",
     "trans": [
-      "adv.门"
-    ]
+      "门"
+    ],
+    "usphone": "dɔr",
+    "ukphone": "dɔː"
   },
   {
     "name": "sit",
     "trans": [
-      "adv.坐"
-    ]
+      "坐"
+    ],
+    "usphone": "sɪt",
+    "ukphone": "sɪt"
   },
   {
     "name": "down",
     "trans": [
-      "adv.向下"
-    ]
+      "向下"
+    ],
+    "usphone": "daʊn",
+    "ukphone": "daʊn"
   },
   {
     "name": "stand",
     "trans": [
-      "adv.站"
-    ]
+      "站"
+    ],
+    "usphone": "stænd",
+    "ukphone": "stænd"
   },
   {
     "name": "up",
     "trans": [
-      "adv.向上"
-    ]
+      "向上"
+    ],
+    "usphone": "ʌp",
+    "ukphone": "ʌp"
   },
   {
     "name": "window",
     "trans": [
-      "adv.窗户"
-    ]
+      "窗户"
+    ],
+    "usphone": "ˈwɪndoʊ",
+    "ukphone": "ˈwɪndəʊ"
   },
   {
     "name": "blackboard",
     "trans": [
-      "adv.黑板"
-    ]
+      "黑板"
+    ],
+    "usphone": "ˈblækbɔːrd",
+    "ukphone": "ˈblækbɔːd"
   },
   {
     "name": "bird",
     "trans": [
-      "adv.鸟"
-    ]
+      "鸟"
+    ],
+    "usphone": "bɜːrd",
+    "ukphone": "bɜːd"
   },
   {
     "name": "tweet",
     "trans": [
-      "adv.鸟(啾啾的声音)"
-    ]
+      "鸟(啾啾的声音)"
+    ],
+    "usphone": "twiːt",
+    "ukphone": "twiːt"
   },
   {
     "name": "desk",
     "trans": [
-      "adv.书桌"
-    ]
+      "书桌"
+    ],
+    "usphone": "dɛsk",
+    "ukphone": "desk"
   },
   {
     "name": "chair",
     "trans": [
-      "adv.椅子"
-    ]
+      "椅子"
+    ],
+    "usphone": "tʃer",
+    "ukphone": "tʃeə(r)"
   },
   {
     "name": "it",
     "trans": [
-      "adv.它"
-    ]
+      "它"
+    ],
+    "usphone": "ɪt",
+    "ukphone": "ɪt"
   },
   {
-    "name": "it's=it is",
+    "name": "it's",
     "trans": [
-      "adv.它是"
-    ]
+      "它是（= it is）"
+    ],
+    "usphone": "ɪts",
+    "ukphone": "ɪts"
   },
   {
     "name": "red",
     "trans": [
-      "adv.红色的"
-    ]
+      "红色的"
+    ],
+    "usphone": "rɛd",
+    "ukphone": "red"
   },
   {
     "name": "look",
     "trans": [
-      "adv.看"
-    ]
+      "看"
+    ],
+    "usphone": "lʊk",
+    "ukphone": "lʊk"
   },
   {
     "name": "wow",
     "trans": [
-      "adv.呀，哇"
-    ]
+      "呀，哇"
+    ],
+    "usphone": "waʊ",
+    "ukphone": "waʊ"
   },
   {
     "name": "yellow",
     "trans": [
-      "adv.黄色的"
-    ]
+      "黄色的"
+    ],
+    "usphone": "ˈjeloʊ",
+    "ukphone": "ˈjeləʊ"
   },
   {
     "name": "blue",
     "trans": [
-      "adv.蓝色的"
-    ]
+      "蓝色的"
+    ],
+    "usphone": "bluː",
+    "ukphone": "bluː"
   },
   {
     "name": "a",
     "trans": [
-      "adv.一个，一",
+      "一个，一",
       "也作 an"
-    ]
+    ],
+    "usphone": "eɪ",
+    "ukphone": "eɪ"
   },
   {
     "name": "chameleon",
     "trans": [
-      "adv.变色龙"
-    ]
+      "变色龙"
+    ],
+    "usphone": "kəˈmiljən",
+    "ukphone": "kəˈmiːlɪən"
   },
   {
     "name": "my",
     "trans": [
-      "adv.我的"
-    ]
+      "我的"
+    ],
+    "usphone": "maɪ",
+    "ukphone": "maɪ"
   },
   {
     "name": "panda",
     "trans": [
-      "adv.熊猫"
-    ]
+      "熊猫"
+    ],
+    "usphone": "ˈpændə",
+    "ukphone": "ˈpændə"
   },
   {
     "name": "now",
     "trans": [
-      "adv.现在"
-    ]
+      "现在"
+    ],
+    "usphone": "naʊ",
+    "ukphone": "naʊ"
   },
   {
     "name": "green",
     "trans": [
-      "adv.绿色的"
-    ]
+      "绿色的"
+    ],
+    "usphone": "ɡriːn",
+    "ukphone": "ɡriːn"
   },
   {
     "name": "black",
     "trans": [
-      "adv.黑色的"
-    ]
+      "黑色的"
+    ],
+    "usphone": "blæk",
+    "ukphone": "blæk"
   },
   {
     "name": "dog",
     "trans": [
-      "adv.狗"
-    ]
+      "狗"
+    ],
+    "usphone": "dɔːɡ",
+    "ukphone": "dɒɡ"
   },
   {
     "name": "cat",
     "trans": [
-      "adv.猫"
-    ]
+      "猫"
+    ],
+    "usphone": "kæt",
+    "ukphone": "kæt"
   },
   {
     "name": "cap",
     "trans": [
-      "adv.帽子"
-    ]
+      "帽子"
+    ],
+    "usphone": "kæp",
+    "ukphone": "kæp"
   },
   {
     "name": "how many",
     "trans": [
-      "adv.多少"
+      "多少"
     ]
   },
   {
     "name": "one",
     "trans": [
-      "adv.一"
-    ]
+      "一"
+    ],
+    "usphone": "wʌn",
+    "ukphone": "wʌn"
   },
   {
     "name": "two",
     "trans": [
-      "adv.二"
-    ]
+      "二"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
   },
   {
     "name": "three",
     "trans": [
-      "adv.三"
-    ]
+      "三"
+    ],
+    "usphone": "θriː",
+    "ukphone": "θriː"
   },
   {
     "name": "four",
     "trans": [
-      "adv.四"
-    ]
+      "四"
+    ],
+    "usphone": "fɔr",
+    "ukphone": "fɔː"
   },
   {
     "name": "five",
     "trans": [
-      "adv.五"
-    ]
+      "五"
+    ],
+    "usphone": "faɪv",
+    "ukphone": "faɪv"
   },
   {
     "name": "six",
     "trans": [
-      "adv.六"
-    ]
+      "六"
+    ],
+    "usphone": "sɪks",
+    "ukphone": "sɪks"
   },
   {
     "name": "seven",
     "trans": [
-      "adv.七"
-    ]
+      "七"
+    ],
+    "usphone": "ˈsevn",
+    "ukphone": "ˈsevn"
   },
   {
     "name": "eight",
     "trans": [
-      "adv.八"
-    ]
+      "八"
+    ],
+    "usphone": "eɪt",
+    "ukphone": "eɪt"
   },
   {
     "name": "nine",
     "trans": [
-      "adv.九"
-    ]
+      "九"
+    ],
+    "usphone": "naɪn",
+    "ukphone": "naɪn"
   },
   {
     "name": "oh",
     "trans": [
-      "adv.哦，噢"
-    ]
+      "哦，噢"
+    ],
+    "usphone": "oʊ",
+    "ukphone": "əʊ"
   },
   {
     "name": "ten",
     "trans": [
-      "adv.十"
-    ]
+      "十"
+    ],
+    "usphone": "tɛn",
+    "ukphone": "ten"
   },
   {
     "name": "eleven",
     "trans": [
-      "adv.十一"
-    ]
+      "十一"
+    ],
+    "usphone": "ɪˈlevn",
+    "ukphone": "ɪˈlevn"
   },
   {
     "name": "twelve",
     "trans": [
-      "adv.十二"
-    ]
+      "十二"
+    ],
+    "usphone": "twelv",
+    "ukphone": "twelv"
   },
   {
     "name": "happy",
     "trans": [
-      "adv.快乐的"
-    ]
+      "快乐的"
+    ],
+    "usphone": "ˈhæpi",
+    "ukphone": "ˈhæpi"
   },
   {
     "name": "birthday",
     "trans": [
-      "adv.生日"
-    ]
+      "生日"
+    ],
+    "usphone": "ˈbɜːrθdeɪ",
+    "ukphone": "ˈbɜːθdeɪ"
   },
   {
     "name": "here",
     "trans": [
-      "adv.这里"
-    ]
+      "这里"
+    ],
+    "usphone": "hɪr",
+    "ukphone": "hɪə"
   },
   {
     "name": "present",
     "trans": [
-      "adv.礼物"
-    ]
+      "礼物"
+    ],
+    "usphone": "ˈpreznt",
+    "ukphone": "ˈpreznt"
   },
   {
     "name": "this",
     "trans": [
-      "adv.这个"
-    ]
+      "这个"
+    ],
+    "usphone": "ðɪs",
+    "ukphone": "ðɪs"
   },
   {
     "name": "pencil",
     "trans": [
-      "adv.铅笔"
-    ]
+      "铅笔"
+    ],
+    "usphone": "ˈpensl",
+    "ukphone": "ˈpensl"
   },
   {
     "name": "pen",
     "trans": [
-      "adv.钢笔"
-    ]
+      "钢笔"
+    ],
+    "usphone": "pɛn",
+    "ukphone": "pen"
   },
   {
     "name": "cake",
     "trans": [
-      "adv.蛋糕"
-    ]
+      "蛋糕"
+    ],
+    "usphone": "keɪk",
+    "ukphone": "keɪk"
   },
   {
     "name": "old",
     "trans": [
-      "adv.岁的"
-    ]
+      "岁的"
+    ],
+    "usphone": "oʊld",
+    "ukphone": "əʊld"
   },
   {
     "name": "how old",
     "trans": [
-      "adv.多大"
-    ]
+      "多大"
+    ],
+    "usphone": "haʊ oʊld",
+    "ukphone": "haʊ əʊld"
   },
   {
     "name": "yes",
     "trans": [
-      "adv.是的"
-    ]
+      "是的"
+    ],
+    "usphone": "jes",
+    "ukphone": "jes"
   },
   {
-    "name": "you're=you are",
+    "name": "you're",
     "trans": [
-      "adv.你是"
+      "你是（= you are）"
     ]
   },
   {
     "name": "teacher",
     "trans": [
-      "adv.教师"
-    ]
+      "教师"
+    ],
+    "usphone": "ˈtiːtʃər",
+    "ukphone": "ˈtiːtʃə(r)"
   },
   {
     "name": "pupil",
     "trans": [
-      "adv.小学生"
-    ]
+      "小学生"
+    ],
+    "usphone": "ˈpjuːpl",
+    "ukphone": "ˈpjuːpl"
   },
   {
     "name": "school",
     "trans": [
-      "adv.学校"
-    ]
+      "学校"
+    ],
+    "usphone": "skuːl",
+    "ukphone": "skuːl"
   },
   {
     "name": "classroom",
     "trans": [
-      "adv.教室"
-    ]
+      "教室"
+    ],
+    "usphone": "ˈklæsruːm",
+    "ukphone": "ˈklɑːsruːm"
   },
   {
     "name": "English",
     "trans": [
-      "adv.英语"
-    ]
+      "英语"
+    ],
+    "usphone": "ˈɪŋɡlɪʃ",
+    "ukphone": "ˈɪŋɡlɪʃ"
   },
   {
     "name": "that",
     "trans": [
-      "adv.那个"
-    ]
+      "那个"
+    ],
+    "usphone": "ðæt",
+    "ukphone": "ðæt"
   },
   {
     "name": "say",
     "trans": [
-      "adv.说"
-    ]
+      "说"
+    ],
+    "usphone": "seɪ",
+    "ukphone": "seɪ"
   },
   {
     "name": "again",
     "trans": [
-      "adv.再一次"
-    ]
+      "再一次"
+    ],
+    "usphone": "əˈɡen",
+    "ukphone": "əˈɡen"
   },
   {
     "name": "schoolbag",
     "trans": [
-      "adv.书包"
-    ]
+      "书包"
+    ],
+    "usphone": "ˈskuːlˌbæɡ",
+    "ukphone": "ˈskuːlbæɡ"
   },
   {
     "name": "ball",
     "trans": [
-      "adv.球"
-    ]
+      "球"
+    ],
+    "usphone": "bɔːl",
+    "ukphone": "bɔːl"
   },
   {
     "name": "book",
     "trans": [
-      "adv.书"
-    ]
+      "书"
+    ],
+    "usphone": "bʊk",
+    "ukphone": "bʊk"
   },
   {
     "name": "monster",
     "trans": [
-      "adv.怪物"
-    ]
+      "怪物"
+    ],
+    "usphone": "ˈmɑːnstər",
+    "ukphone": "ˈmɒnstə(r)"
   },
   {
     "name": "new",
     "trans": [
-      "adv.新的"
-    ]
+      "新的"
+    ],
+    "usphone": "nuː",
+    "ukphone": "njuː"
   },
   {
     "name": "kite",
     "trans": [
-      "adv.风筝"
-    ]
+      "风筝"
+    ],
+    "usphone": "kaɪt",
+    "ukphone": "kaɪt"
   },
   {
     "name": "or",
     "trans": [
-      "adv.或者"
-    ]
+      "或者"
+    ],
+    "usphone": "ɔr",
+    "ukphone": "ɔː"
   },
   {
-    "name": "don't=do not",
+    "name": "don't",
     "trans": [
-      "adv.不"
+      "不（= do not）"
     ]
   },
   {
     "name": "know",
     "trans": [
-      "adv.知道"
-    ]
+      "知道"
+    ],
+    "usphone": "noʊ",
+    "ukphone": "nəʊ"
   },
   {
     "name": "no",
     "trans": [
-      "adv.不"
-    ]
+      "不"
+    ],
+    "usphone": "noʊ",
+    "ukphone": "nəʊ"
   },
   {
-    "name": "not(isn't=is not)",
+    "name": "not",
     "trans": [
-      "adv.不(不是）"
-    ]
+      "不(不是）（isn't = is not）"
+    ],
+    "usphone": "nɑːt",
+    "ukphone": "nɒt"
   },
   {
     "name": "help",
     "trans": [
-      "adv.救命(呼救用语）"
-    ]
+      "救命(呼救用语）"
+    ],
+    "usphone": "hɛlp",
+    "ukphone": "help"
   },
   {
     "name": "where",
     "trans": [
-      "adv.哪里"
-    ]
+      "哪里"
+    ],
+    "usphone": "wer",
+    "ukphone": "weə(r)"
   },
   {
     "name": "in",
     "trans": [
-      "adv.在......里"
-    ]
+      "在......里"
+    ],
+    "usphone": "ɪn",
+    "ukphone": "ɪn"
   },
   {
     "name": "bag",
     "trans": [
-      "adv.包"
-    ]
+      "包"
+    ],
+    "usphone": "bæɡ",
+    "ukphone": "bæɡ"
   },
   {
     "name": "mother",
     "trans": [
-      "adv.母亲"
-    ]
+      "母亲"
+    ],
+    "usphone": "ˈmʌðər",
+    "ukphone": "ˈmʌðə"
   },
   {
     "name": "father",
     "trans": [
-      "adv.父亲"
-    ]
+      "父亲"
+    ],
+    "usphone": "ˈfɑːðər",
+    "ukphone": "ˈfɑːðə(r)"
   },
   {
     "name": "sister",
     "trans": [
-      "adv.姐妹"
-    ]
+      "姐妹"
+    ],
+    "usphone": "ˈsɪstər",
+    "ukphone": "ˈsɪstə"
   },
   {
     "name": "brother",
     "trans": [
-      "adv.兄弟"
-    ]
+      "兄弟"
+    ],
+    "usphone": "ˈbrʌðər",
+    "ukphone": "ˈbrʌðə"
   },
   {
     "name": "she",
     "trans": [
-      "adv.她"
-    ]
+      "她"
+    ],
+    "usphone": "ʃi",
+    "ukphone": "ʃi"
   },
   {
     "name": "grandpa",
     "trans": [
-      "adv.祖父；外祖父"
-    ]
+      "祖父；外祖父"
+    ],
+    "usphone": "ˈɡrænpɑː",
+    "ukphone": "ˈɡrænpɑː"
   },
   {
     "name": "grandma",
     "trans": [
-      "adv.祖母；外祖母"
-    ]
+      "祖母；外祖母"
+    ],
+    "usphone": "ˈɡrænmɑː",
+    "ukphone": "ˈɡrænmɑː"
   },
   {
-    "name": "that's=that is",
+    "name": "that's",
     "trans": [
-      "adv.那是"
+      "那是（= that is）"
     ]
   },
   {
     "name": "me",
     "trans": [
-      "adv.我"
-    ]
+      "我"
+    ],
+    "usphone": "miː",
+    "ukphone": "miː"
   },
   {
-    "name": "he(he's=he is)",
+    "name": "he",
     "trans": [
-      "adv.他(他是)"
-    ]
+      "他(他是)（he's = he is）"
+    ],
+    "usphone": "hiː",
+    "ukphone": "hiː"
   },
   {
     "name": "doctor",
     "trans": [
-      "adv.医生"
-    ]
+      "医生"
+    ],
+    "usphone": "ˈdɑːktər",
+    "ukphone": "ˈdɒktə"
   },
   {
     "name": "policeman",
     "trans": [
-      "adv.警察"
-    ]
+      "警察"
+    ],
+    "usphone": "pəˈliːsmən",
+    "ukphone": "pəˈliːsmən"
   },
   {
     "name": "nurse",
     "trans": [
-      "adv.护士"
-    ]
+      "护士"
+    ],
+    "usphone": "nɜːrs",
+    "ukphone": "nɜːs"
   },
   {
     "name": "driver",
     "trans": [
-      "adv.司机"
-    ]
+      "司机"
+    ],
+    "usphone": "ˈdraɪvər",
+    "ukphone": "ˈdraɪvə"
   },
   {
     "name": "farmer",
     "trans": [
-      "adv.农民"
-    ]
+      "农民"
+    ],
+    "usphone": "ˈfɑːrmər",
+    "ukphone": "ˈfɑːmə(r)"
   },
   {
     "name": "his",
     "trans": [
-      "adv.他的"
-    ]
+      "他的"
+    ],
+    "usphone": "hɪz",
+    "ukphone": "hɪz"
   },
   {
     "name": "head",
     "trans": [
-      "adv.头"
-    ]
+      "头"
+    ],
+    "usphone": "hed",
+    "ukphone": "hed"
   },
   {
     "name": "leg",
     "trans": [
-      "adv.腿"
-    ]
+      "腿"
+    ],
+    "usphone": "leɡ",
+    "ukphone": "leɡ"
   },
   {
     "name": "foot",
     "trans": [
-      "adv.脚"
-    ]
+      "脚"
+    ],
+    "usphone": "fʊt",
+    "ukphone": "fʊt"
   },
   {
     "name": "on",
     "trans": [
-      "adv.在......上"
-    ]
+      "在......上"
+    ],
+    "usphone": "ɑːn",
+    "ukphone": "ɒn"
   },
   {
     "name": "arm",
     "trans": [
-      "adv.胳膊"
-    ]
+      "胳膊"
+    ],
+    "usphone": "ɑːrm",
+    "ukphone": "ɑːm"
   },
   {
     "name": "hand",
     "trans": [
-      "adv.手"
-    ]
+      "手"
+    ],
+    "usphone": "hænd",
+    "ukphone": "hænd"
   },
   {
     "name": "her",
     "trans": [
-      "adv.她的"
-    ]
+      "她的"
+    ],
+    "usphone": "hɜːr",
+    "ukphone": "hɜː(r)"
   },
   {
     "name": "nose",
     "trans": [
-      "adv.鼻子"
-    ]
+      "鼻子"
+    ],
+    "usphone": "noʊz",
+    "ukphone": "nəʊz"
   },
   {
     "name": "eye",
     "trans": [
-      "adv.眼睛"
-    ]
+      "眼睛"
+    ],
+    "usphone": "aɪ",
+    "ukphone": "aɪ"
   },
   {
     "name": "mouth",
     "trans": [
-      "adv.嘴"
-    ]
+      "嘴"
+    ],
+    "usphone": "maʊθ",
+    "ukphone": "maʊθ"
   },
   {
     "name": "ear",
     "trans": [
-      "adv.耳朵"
-    ]
+      "耳朵"
+    ],
+    "usphone": "ɪr",
+    "ukphone": "ɪə"
   }
 ]

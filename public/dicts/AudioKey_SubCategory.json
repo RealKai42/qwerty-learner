@@ -1,15 +1,21 @@
 [
   {
     "name": "blow",
-    "trans": ["吹"]
+    "trans": ["吹"],
+    "usphone": "bloʊ",
+    "ukphone": "bləʊ"
   },
   {
     "name": "burst",
-    "trans": ["爆发"]
+    "trans": ["爆发"],
+    "usphone": "bɜːrst",
+    "ukphone": "bɜːst"
   },
   {
     "name": "hiss",
-    "trans": ["嘶嘶声"]
+    "trans": ["嘶嘶声"],
+    "usphone": "hɪs",
+    "ukphone": "hɪs"
   },
   {
     "name": "misc",
@@ -17,35 +23,51 @@
   },
   {
     "name": "suction",
-    "trans": ["抽吸"]
+    "trans": ["抽吸"],
+    "usphone": "ˈsʌkʃn",
+    "ukphone": "ˈsʌkʃn"
   },
   {
     "name": "door",
-    "trans": ["门"]
+    "trans": ["门"],
+    "usphone": "dɔr",
+    "ukphone": "dɔː"
   },
   {
     "name": "helicopter",
-    "trans": ["直升机"]
+    "trans": ["直升机"],
+    "usphone": "ˈhelɪkɑːptər",
+    "ukphone": "ˈhelɪkɒptə(r)"
   },
   {
     "name": "interior",
-    "trans": ["航空舱"]
+    "trans": ["航空舱"],
+    "usphone": "ɪnˈtɪriər",
+    "ukphone": "ɪnˈtɪəriə(r)"
   },
   {
     "name": "jet",
-    "trans": ["喷气式飞机"]
+    "trans": ["喷气式飞机"],
+    "usphone": "dʒet",
+    "ukphone": "dʒet"
   },
   {
     "name": "mechanism",
-    "trans": ["机械"]
+    "trans": ["机械"],
+    "usphone": "ˈmekənɪzəm",
+    "ukphone": "ˈmekənɪzəm"
   },
   {
     "name": "military",
-    "trans": ["军用"]
+    "trans": ["军用"],
+    "usphone": "ˈmɪləteri",
+    "ukphone": "ˈmɪlətri"
   },
   {
     "name": "prop",
-    "trans": ["螺旋桨飞机"]
+    "trans": ["螺旋桨飞机"],
+    "usphone": "prɑːp",
+    "ukphone": "prɒp"
   },
   {
     "name": "radio controlled",
@@ -53,39 +75,57 @@
   },
   {
     "name": "rocket",
-    "trans": ["火箭"]
+    "trans": ["火箭"],
+    "usphone": "ˈrɑːkɪt",
+    "ukphone": "ˈrɒkɪt"
   },
   {
     "name": "bell",
-    "trans": ["警铃"]
+    "trans": ["警铃"],
+    "usphone": "bel",
+    "ukphone": "bel"
   },
   {
     "name": "buzzer",
-    "trans": ["蜂鸣器"]
+    "trans": ["蜂鸣器"],
+    "usphone": "ˈbʌzər",
+    "ukphone": "ˈbʌzə(r)"
   },
   {
     "name": "clock",
-    "trans": ["钟表"]
+    "trans": ["钟表"],
+    "usphone": "klɑːk",
+    "ukphone": "klɒk"
   },
   {
     "name": "electronic",
-    "trans": ["电器"]
+    "trans": ["电器"],
+    "usphone": "ɪˌlekˈtrɑːnɪk",
+    "ukphone": "ɪˌlekˈtrɒnɪk"
   },
   {
     "name": "siren",
-    "trans": ["警报"]
+    "trans": ["警报"],
+    "usphone": "ˈsaɪrən",
+    "ukphone": "ˈsaɪrən"
   },
   {
     "name": "air",
-    "trans": ["空气"]
+    "trans": ["空气"],
+    "usphone": "er",
+    "ukphone": "eə"
   },
   {
     "name": "alpine",
-    "trans": ["高山"]
+    "trans": ["高山"],
+    "usphone": "ˈælpaɪn",
+    "ukphone": "ˈælpaɪn"
   },
   {
     "name": "amusement",
-    "trans": ["娱乐"]
+    "trans": ["娱乐"],
+    "usphone": "əˈmjuːzmənt",
+    "ukphone": "əˈmjuːzmənt"
   },
   {
     "name": "birdsong",
@@ -93,15 +133,21 @@
   },
   {
     "name": "celebration",
-    "trans": ["庆典"]
+    "trans": ["庆典"],
+    "usphone": "ˌselɪˈbreɪʃn",
+    "ukphone": "ˌselɪˈbreɪʃn"
   },
   {
     "name": "construction",
-    "trans": ["施工"]
+    "trans": ["施工"],
+    "usphone": "kənˈstrʌkʃn",
+    "ukphone": "kənˈstrʌkʃn"
   },
   {
     "name": "desert",
-    "trans": ["沙漠"]
+    "trans": ["沙漠"],
+    "usphone": "ˈdezərt",
+    "ukphone": "ˈdezət"
   },
   {
     "name": "designed",
@@ -109,27 +155,39 @@
   },
   {
     "name": "emergency",
-    "trans": ["紧急"]
+    "trans": ["紧急"],
+    "usphone": "ɪˈmɜːrdʒənsi",
+    "ukphone": "ɪˈmɜːdʒənsi"
   },
   {
     "name": "fantasy",
-    "trans": ["奇幻"]
+    "trans": ["奇幻"],
+    "usphone": "ˈfæntəsi",
+    "ukphone": "ˈfæntəsi"
   },
   {
     "name": "farm",
-    "trans": ["农场"]
+    "trans": ["农场"],
+    "usphone": "fɑːrm",
+    "ukphone": "fɑːm"
   },
   {
     "name": "forest",
-    "trans": ["森林"]
+    "trans": ["森林"],
+    "usphone": "ˈfɔːrɪst",
+    "ukphone": "ˈfɒrɪst"
   },
   {
     "name": "grassland",
-    "trans": ["草地"]
+    "trans": ["草地"],
+    "usphone": "ˈɡrɑːslænd",
+    "ukphone": "ˈɡrɑːslænd"
   },
   {
     "name": "historical",
-    "trans": ["历史年代"]
+    "trans": ["历史年代"],
+    "usphone": "hɪˈstɔːrɪkl",
+    "ukphone": "hɪˈstɒrɪkl"
   },
   {
     "name": "hitech",
@@ -137,43 +195,63 @@
   },
   {
     "name": "hospital",
-    "trans": ["医院"]
+    "trans": ["医院"],
+    "usphone": "ˈhɑːspɪtl",
+    "ukphone": "ˈhɒspɪtl"
   },
   {
     "name": "industrial",
-    "trans": ["工业"]
+    "trans": ["工业"],
+    "usphone": "ɪnˈdʌstriəl",
+    "ukphone": "ɪnˈdʌstriəl"
   },
   {
     "name": "insect",
-    "trans": ["昆虫"]
+    "trans": ["昆虫"],
+    "usphone": "ˈɪnsekt",
+    "ukphone": "ˈɪnsekt"
   },
   {
     "name": "lakeside",
-    "trans": ["湖岸"]
+    "trans": ["湖岸"],
+    "usphone": "ˈleɪksaɪd",
+    "ukphone": "ˈleɪksaɪd"
   },
   {
     "name": "market",
-    "trans": ["市场"]
+    "trans": ["市场"],
+    "usphone": "ˈmɑːrkɪt",
+    "ukphone": "ˈmɑːkɪt"
   },
   {
     "name": "nautical",
-    "trans": ["航海"]
+    "trans": ["航海"],
+    "usphone": "ˈnɔːtɪkl",
+    "ukphone": "ˈnɔːtɪk(ə)l"
   },
   {
     "name": "office",
-    "trans": ["办公室"]
+    "trans": ["办公室"],
+    "usphone": "ˈɑːfɪs",
+    "ukphone": "ˈɒfɪs"
   },
   {
     "name": "park",
-    "trans": ["公园"]
+    "trans": ["公园"],
+    "usphone": "pɑːrk",
+    "ukphone": "pɑːk"
   },
   {
     "name": "prison",
-    "trans": ["监狱"]
+    "trans": ["监狱"],
+    "usphone": "ˈprɪzn",
+    "ukphone": "ˈprɪzn"
   },
   {
     "name": "protest",
-    "trans": ["游行"]
+    "trans": ["游行"],
+    "usphone": "ˈproʊtest",
+    "ukphone": "ˈprəʊtest"
   },
   {
     "name": "public place",
@@ -181,11 +259,15 @@
   },
   {
     "name": "religious",
-    "trans": ["宗教场所"]
+    "trans": ["宗教场所"],
+    "usphone": "rɪˈlɪdʒəs",
+    "ukphone": "rɪˈlɪdʒəs"
   },
   {
     "name": "residential",
-    "trans": ["住宅区"]
+    "trans": ["住宅区"],
+    "usphone": "ˌrezɪˈdenʃl",
+    "ukphone": "ˌrezɪˈdenʃl"
   },
   {
     "name": "restaurant & bar",
@@ -197,11 +279,15 @@
   },
   {
     "name": "rural",
-    "trans": ["农村"]
+    "trans": ["农村"],
+    "usphone": "ˈrʊrəl",
+    "ukphone": "ˈrʊərəl"
   },
   {
     "name": "school",
-    "trans": ["校园"]
+    "trans": ["校园"],
+    "usphone": "skuːl",
+    "ukphone": "skuːl"
   },
   {
     "name": "scifi",
@@ -209,67 +295,99 @@
   },
   {
     "name": "seaside",
-    "trans": ["海边"]
+    "trans": ["海边"],
+    "usphone": "ˈsiːsaɪd",
+    "ukphone": "ˈsiːsaɪd"
   },
   {
     "name": "sport",
-    "trans": ["运动场"]
+    "trans": ["运动场"],
+    "usphone": "spɔrt",
+    "ukphone": "spɔːt"
   },
   {
     "name": "suburban",
-    "trans": ["郊区"]
+    "trans": ["郊区"],
+    "usphone": "səˈbɜːrbən",
+    "ukphone": "səˈbɜːbən"
   },
   {
     "name": "swamp",
-    "trans": ["沼泽地"]
+    "trans": ["沼泽地"],
+    "usphone": "swɑmp",
+    "ukphone": "swɒmp"
   },
   {
     "name": "town",
-    "trans": ["小镇"]
+    "trans": ["小镇"],
+    "usphone": "taʊn",
+    "ukphone": "taʊn"
   },
   {
     "name": "traffic",
-    "trans": ["交通"]
+    "trans": ["交通"],
+    "usphone": "ˈtræfɪk",
+    "ukphone": "ˈtræfɪk"
   },
   {
     "name": "transportation",
-    "trans": ["交通工具"]
+    "trans": ["交通工具"],
+    "usphone": "ˌtrænspɔːrˈteɪʃn",
+    "ukphone": "ˌtrænspɔːˈteɪʃn"
   },
   {
     "name": "tropical",
-    "trans": ["热带"]
+    "trans": ["热带"],
+    "usphone": "ˈtrɑpɪkəl",
+    "ukphone": "ˈtrɒpɪkəl"
   },
   {
     "name": "tundra",
-    "trans": ["冻土"]
+    "trans": ["冻土"],
+    "usphone": "ˈtʌndrə",
+    "ukphone": "ˈtʌndrə"
   },
   {
     "name": "underground",
-    "trans": ["地下"]
+    "trans": ["地下"],
+    "usphone": "ˌʌndərˈɡraʊnd",
+    "ukphone": "ˌʌndəˈɡraʊnd"
   },
   {
     "name": "underwater",
-    "trans": ["水下"]
+    "trans": ["水下"],
+    "usphone": "ˌʌndərˈwɔːtər",
+    "ukphone": "ˌʌndəˈwɔːtə(r)"
   },
   {
     "name": "urban",
-    "trans": ["城市"]
+    "trans": ["城市"],
+    "usphone": "ˈɜːrbən",
+    "ukphone": "ˈɜːbən"
   },
   {
     "name": "warfare",
-    "trans": ["战争"]
+    "trans": ["战争"],
+    "usphone": "ˈwɔːrfer",
+    "ukphone": "ˈwɔːfeə(r)"
   },
   {
     "name": "amphibian",
-    "trans": ["两栖动物"]
+    "trans": ["两栖动物"],
+    "usphone": "æmˈfɪbiən",
+    "ukphone": "æmˈfɪbiən"
   },
   {
     "name": "aquatic",
-    "trans": ["水生动物"]
+    "trans": ["水生动物"],
+    "usphone": "əˈkwɑːtɪk",
+    "ukphone": "əˈkwætɪk"
   },
   {
     "name": "bat",
-    "trans": ["蝙蝠"]
+    "trans": ["蝙蝠"],
+    "usphone": "bæt",
+    "ukphone": "bæt"
   },
   {
     "name": "cat domestic",
@@ -281,7 +399,9 @@
   },
   {
     "name": "dog",
-    "trans": ["狗"]
+    "trans": ["狗"],
+    "usphone": "dɔːɡ",
+    "ukphone": "dɒɡ"
   },
   {
     "name": "dog wild",
@@ -289,23 +409,33 @@
   },
   {
     "name": "horse",
-    "trans": ["马"]
+    "trans": ["马"],
+    "usphone": "hɔːrs",
+    "ukphone": "hɔːs"
   },
   {
     "name": "primate",
-    "trans": ["灵长类"]
+    "trans": ["灵长类"],
+    "usphone": "ˈpraɪmeɪt",
+    "ukphone": "ˈpraɪmeɪt"
   },
   {
     "name": "reptile",
-    "trans": ["爬行动物"]
+    "trans": ["爬行动物"],
+    "usphone": "ˈreptaɪl",
+    "ukphone": "ˈreptaɪl"
   },
   {
     "name": "rodent",
-    "trans": ["啮齿动物"]
+    "trans": ["啮齿动物"],
+    "usphone": "ˈroʊdnt",
+    "ukphone": "ˈrəʊdnt"
   },
   {
     "name": "wild",
-    "trans": ["野生动物"]
+    "trans": ["野生动物"],
+    "usphone": "waɪld",
+    "ukphone": "waɪld"
   },
   {
     "name": "adr",
@@ -313,11 +443,15 @@
   },
   {
     "name": "asset",
-    "trans": ["资源"]
+    "trans": ["资源"],
+    "usphone": "ˈæset",
+    "ukphone": "ˈæset"
   },
   {
     "name": "bounce",
-    "trans": ["导出"]
+    "trans": ["导出"],
+    "usphone": "baʊns",
+    "ukphone": "bauns"
   },
   {
     "name": "impulse response",
@@ -329,7 +463,9 @@
   },
   {
     "name": "mix",
-    "trans": ["混音"]
+    "trans": ["混音"],
+    "usphone": "mɪks",
+    "ukphone": "mɪks"
   },
   {
     "name": "pfx",
@@ -337,19 +473,27 @@
   },
   {
     "name": "production",
-    "trans": ["现场对白"]
+    "trans": ["现场对白"],
+    "usphone": "prəˈdʌkʃn",
+    "ukphone": "prəˈdʌkʃn"
   },
   {
     "name": "raw",
-    "trans": ["原始素材"]
+    "trans": ["原始素材"],
+    "usphone": "rɔ",
+    "ukphone": "rɔː"
   },
   {
     "name": "reference",
-    "trans": ["参考素材"]
+    "trans": ["参考素材"],
+    "usphone": "ˈrefrəns",
+    "ukphone": "ˈrefrəns"
   },
   {
     "name": "scene",
-    "trans": ["场景素材"]
+    "trans": ["场景素材"],
+    "usphone": "siːn",
+    "ukphone": "siːn"
   },
   {
     "name": "test tone",
@@ -369,11 +513,15 @@
   },
   {
     "name": "appliance",
-    "trans": ["电器"]
+    "trans": ["电器"],
+    "usphone": "əˈplaɪəns",
+    "ukphone": "əˈplaɪəns"
   },
   {
     "name": "general",
-    "trans": ["通用"]
+    "trans": ["通用"],
+    "usphone": "ˈdʒenrəl",
+    "ukphone": "ˈdʒenrəl"
   },
   {
     "name": "lofi",
@@ -381,27 +529,39 @@
   },
   {
     "name": "medical",
-    "trans": ["医疗器械"]
+    "trans": ["医疗器械"],
+    "usphone": "ˈmedɪkl",
+    "ukphone": "ˈmedɪkl"
   },
   {
     "name": "timer",
-    "trans": ["计时器"]
+    "trans": ["计时器"],
+    "usphone": "ˈtaɪmər",
+    "ukphone": "ˈtaɪmə(r)"
   },
   {
     "name": "vehicle",
-    "trans": ["车辆"]
+    "trans": ["车辆"],
+    "usphone": "ˈviːəkl",
+    "ukphone": "ˈviːəkl"
   },
   {
     "name": "animal",
-    "trans": ["动物"]
+    "trans": ["动物"],
+    "usphone": "ˈænɪml",
+    "ukphone": "ˈænɪml"
   },
   {
     "name": "doorbell",
-    "trans": ["门铃"]
+    "trans": ["门铃"],
+    "usphone": "ˈdɔːrbel",
+    "ukphone": "ˈdɔːbel"
   },
   {
     "name": "gong",
-    "trans": ["锣"]
+    "trans": ["锣"],
+    "usphone": "ɡɑŋ",
+    "ukphone": "gɒŋ"
   },
   {
     "name": "handbell",
@@ -409,7 +569,9 @@
   },
   {
     "name": "large",
-    "trans": ["大钟"]
+    "trans": ["大钟"],
+    "usphone": "lɑrdʒ",
+    "ukphone": "lɑːdʒ"
   },
   {
     "name": "bird of prey",
@@ -417,23 +579,33 @@
   },
   {
     "name": "crow",
-    "trans": ["乌鸦"]
+    "trans": ["乌鸦"],
+    "usphone": "kroʊ",
+    "ukphone": "krəʊ"
   },
   {
     "name": "fowl",
-    "trans": ["家禽"]
+    "trans": ["家禽"],
+    "usphone": "faʊl",
+    "ukphone": "faʊl"
   },
   {
     "name": "sea",
-    "trans": ["海鸟"]
+    "trans": ["海鸟"],
+    "usphone": "siː",
+    "ukphone": "siː"
   },
   {
     "name": "songbird",
-    "trans": ["鸣鸟"]
+    "trans": ["鸣鸟"],
+    "usphone": "'sɔŋbɝd",
+    "ukphone": "'sɔːŋbɜːrd"
   },
   {
     "name": "tropical",
-    "trans": ["热带"]
+    "trans": ["热带"],
+    "usphone": "ˈtrɑpɪkəl",
+    "ukphone": "ˈtrɒpɪkəl"
   },
   {
     "name": "wading",
@@ -449,15 +621,21 @@
   },
   {
     "name": "electric",
-    "trans": ["电动船"]
+    "trans": ["电动船"],
+    "usphone": "ɪˈlektrɪk",
+    "ukphone": "ɪˈlektrɪk"
   },
   {
     "name": "fishing",
-    "trans": ["捕鱼"]
+    "trans": ["捕鱼"],
+    "usphone": "ˈfɪʃɪŋ",
+    "ukphone": "ˈfɪʃɪŋ"
   },
   {
     "name": "horn",
-    "trans": ["船笛"]
+    "trans": ["船笛"],
+    "usphone": "hɔːrn",
+    "ukphone": "hɔːn"
   },
   {
     "name": "motorboat",
@@ -465,7 +643,9 @@
   },
   {
     "name": "racing",
-    "trans": ["赛艇"]
+    "trans": ["赛艇"],
+    "usphone": "ˈreɪsɪŋ",
+    "ukphone": "ˈreɪsɪŋ"
   },
   {
     "name": "rowboat",
@@ -477,23 +657,33 @@
   },
   {
     "name": "ship",
-    "trans": ["大船"]
+    "trans": ["大船"],
+    "usphone": "ʃɪp",
+    "ukphone": "ʃɪp"
   },
   {
     "name": "steam",
-    "trans": ["蒸汽船"]
+    "trans": ["蒸汽船"],
+    "usphone": "stiːm",
+    "ukphone": "stiːm"
   },
   {
     "name": "submarine",
-    "trans": ["潜艇"]
+    "trans": ["潜艇"],
+    "usphone": "ˌsʌbməˈriːn",
+    "ukphone": "ˌsʌbməˈriːn"
   },
   {
     "name": "by",
-    "trans": ["飞过"]
+    "trans": ["飞过"],
+    "usphone": "baɪ",
+    "ukphone": "baɪ"
   },
   {
     "name": "impact",
-    "trans": ["击中"]
+    "trans": ["击中"],
+    "usphone": "ˈɪmpækt",
+    "ukphone": "ˈɪmpækt"
   },
   {
     "name": "ricochet",
@@ -501,7 +691,9 @@
   },
   {
     "name": "shell",
-    "trans": ["弹壳"]
+    "trans": ["弹壳"],
+    "usphone": "ʃel",
+    "ukphone": "ʃel"
   },
   {
     "name": "boing",
@@ -509,55 +701,81 @@
   },
   {
     "name": "clang",
-    "trans": ["咣当"]
+    "trans": ["咣当"],
+    "usphone": "klæŋ",
+    "ukphone": "klæŋ"
   },
   {
     "name": "creak",
-    "trans": ["嘎吱"]
+    "trans": ["嘎吱"],
+    "usphone": "kriːk",
+    "ukphone": "kriːk"
   },
   {
     "name": "horn",
-    "trans": ["号"]
+    "trans": ["号"],
+    "usphone": "hɔːrn",
+    "ukphone": "hɔːn"
   },
   {
     "name": "impact",
-    "trans": ["打击"]
+    "trans": ["打击"],
+    "usphone": "ˈɪmpækt",
+    "ukphone": "ˈɪmpækt"
   },
   {
     "name": "machine",
-    "trans": ["机器"]
+    "trans": ["机器"],
+    "usphone": "məˈʃiːn",
+    "ukphone": "məˈʃiːn"
   },
   {
     "name": "musical",
-    "trans": ["音乐性"]
+    "trans": ["音乐性"],
+    "usphone": "ˈmjuːzɪkl",
+    "ukphone": "ˈmjuːzɪkl"
   },
   {
     "name": "pluck",
-    "trans": ["弹拨"]
+    "trans": ["弹拨"],
+    "usphone": "plʌk",
+    "ukphone": "plʌk"
   },
   {
     "name": "pop",
-    "trans": ["道具"]
+    "trans": ["道具"],
+    "usphone": "pɑːp",
+    "ukphone": "pɒp"
   },
   {
     "name": "shake",
-    "trans": ["摇晃"]
+    "trans": ["摇晃"],
+    "usphone": "ʃeɪk",
+    "ukphone": "ʃeɪk"
   },
   {
     "name": "splat",
-    "trans": ["啪嗒"]
+    "trans": ["啪嗒"],
+    "usphone": "splæt",
+    "ukphone": "splæt"
   },
   {
     "name": "squeak",
-    "trans": ["摩擦"]
+    "trans": ["摩擦"],
+    "usphone": "skwik",
+    "ukphone": "skwiːk"
   },
   {
     "name": "stretch",
-    "trans": ["伸缩"]
+    "trans": ["伸缩"],
+    "usphone": "stretʃ",
+    "ukphone": "stretʃ"
   },
   {
     "name": "swish",
-    "trans": ["嗖嗖"]
+    "trans": ["嗖嗖"],
+    "usphone": "swɪʃ",
+    "ukphone": "swɪʃ"
   },
   {
     "name": "twang",
@@ -565,27 +783,39 @@
   },
   {
     "name": "vehicle",
-    "trans": ["载具"]
+    "trans": ["载具"],
+    "usphone": "ˈviːəkl",
+    "ukphone": "ˈviːəkl"
   },
   {
     "name": "vocal",
-    "trans": ["语音"]
+    "trans": ["语音"],
+    "usphone": "ˈvoʊkl",
+    "ukphone": "ˈvəʊkl"
   },
   {
     "name": "warble",
-    "trans": ["颤音"]
+    "trans": ["颤音"],
+    "usphone": "ˈwɔːrbl",
+    "ukphone": "ˈwɔːbl"
   },
   {
     "name": "whistle",
-    "trans": ["哨子"]
+    "trans": ["哨子"],
+    "usphone": "ˈwɪsl",
+    "ukphone": "ˈwɪsl"
   },
   {
     "name": "zip",
-    "trans": ["拉链"]
+    "trans": ["拉链"],
+    "usphone": "zɪp",
+    "ukphone": "zɪp"
   },
   {
     "name": "break",
-    "trans": ["打破"]
+    "trans": ["打破"],
+    "usphone": "breɪk",
+    "ukphone": "breɪk"
   },
   {
     "name": "crash & debris",
@@ -593,23 +823,33 @@
   },
   {
     "name": "friction",
-    "trans": ["挤压"]
+    "trans": ["挤压"],
+    "usphone": "ˈfrɪkʃn",
+    "ukphone": "ˈfrɪkʃ(ə)n"
   },
   {
     "name": "handle",
-    "trans": ["抓取"]
+    "trans": ["抓取"],
+    "usphone": "ˈhændl",
+    "ukphone": "ˈhændl"
   },
   {
     "name": "movement",
-    "trans": ["移动"]
+    "trans": ["移动"],
+    "usphone": "ˈmuːvmənt",
+    "ukphone": "ˈmuːvmənt"
   },
   {
     "name": "tonal",
-    "trans": ["音乐性"]
+    "trans": ["音乐性"],
+    "usphone": "ˈtoʊnl",
+    "ukphone": "ˈtəʊnl"
   },
   {
     "name": "break",
-    "trans": ["断裂"]
+    "trans": ["断裂"],
+    "usphone": "breɪk",
+    "ukphone": "breɪk"
   },
   {
     "name": "hitech",
@@ -617,31 +857,45 @@
   },
   {
     "name": "acid",
-    "trans": ["腐蚀"]
+    "trans": ["腐蚀"],
+    "usphone": "ˈæsɪd",
+    "ukphone": "ˈæsɪd"
   },
   {
     "name": "reaction",
-    "trans": ["反应"]
+    "trans": ["反应"],
+    "usphone": "riˈækʃn",
+    "ukphone": "riˈækʃn"
   },
   {
     "name": "chime",
-    "trans": ["风铃"]
+    "trans": ["风铃"],
+    "usphone": "tʃaɪm",
+    "ukphone": "tʃaɪm"
   },
   {
     "name": "mechanics",
-    "trans": ["机械"]
+    "trans": ["机械"],
+    "usphone": "məˈkænɪks",
+    "ukphone": "məˈkænɪks"
   },
   {
     "name": "tick",
-    "trans": ["嘀嗒"]
+    "trans": ["嘀嗒"],
+    "usphone": "tɪk",
+    "ukphone": "tɪk"
   },
   {
     "name": "flap",
-    "trans": ["抖动"]
+    "trans": ["抖动"],
+    "usphone": "flæp",
+    "ukphone": "flæp"
   },
   {
     "name": "rip",
-    "trans": ["撕扯"]
+    "trans": ["撕扯"],
+    "usphone": "rɪp",
+    "ukphone": "rɪp"
   },
   {
     "name": "audio visual",
@@ -649,39 +903,57 @@
   },
   {
     "name": "camera",
-    "trans": ["照相机"]
+    "trans": ["照相机"],
+    "usphone": "ˈkæmərə",
+    "ukphone": "ˈkæmərə"
   },
   {
     "name": "cellphone",
-    "trans": ["手机"]
+    "trans": ["手机"],
+    "usphone": "ˈselfoʊn",
+    "ukphone": "ˈselˌfəʊn"
   },
   {
     "name": "microphone",
-    "trans": ["麦克风"]
+    "trans": ["麦克风"],
+    "usphone": "ˈmaɪkrəfoʊn",
+    "ukphone": "ˈmaɪkrəfəʊn"
   },
   {
     "name": "phonograph",
-    "trans": ["留声机"]
+    "trans": ["留声机"],
+    "usphone": "ˈfoʊnəˌɡræf",
+    "ukphone": "ˈfəʊnəɡrɑːf"
   },
   {
     "name": "radio",
-    "trans": ["收音机"]
+    "trans": ["收音机"],
+    "usphone": "ˈreɪdioʊ",
+    "ukphone": "ˈreɪdiəʊ"
   },
   {
     "name": "static",
-    "trans": ["干扰"]
+    "trans": ["干扰"],
+    "usphone": "ˈstætɪk",
+    "ukphone": "ˈstætɪk"
   },
   {
     "name": "telemetry",
-    "trans": ["无线电"]
+    "trans": ["无线电"],
+    "usphone": "tə'lɛmətri",
+    "ukphone": "tiˈlemitri"
   },
   {
     "name": "telephone",
-    "trans": ["电话"]
+    "trans": ["电话"],
+    "usphone": "ˈtelɪfoʊn",
+    "ukphone": "ˈtelɪfəʊn"
   },
   {
     "name": "television",
-    "trans": ["电视机"]
+    "trans": ["电视机"],
+    "usphone": "ˈtelɪvɪʒn",
+    "ukphone": "ˈtelɪvɪʒn"
   },
   {
     "name": "transceiver",
@@ -689,7 +961,9 @@
   },
   {
     "name": "typewriter",
-    "trans": ["打字机"]
+    "trans": ["打字机"],
+    "usphone": "ˈtaɪpraɪtər",
+    "ukphone": "ˈtaɪpraɪtə(r)"
   },
   {
     "name": "hard drive",
@@ -701,39 +975,57 @@
   },
   {
     "name": "aquatic",
-    "trans": ["水生"]
+    "trans": ["水生"],
+    "usphone": "əˈkwɑːtɪk",
+    "ukphone": "əˈkwætɪk"
   },
   {
     "name": "avian",
-    "trans": ["奇幻禽类"]
+    "trans": ["奇幻禽类"],
+    "usphone": "ˈeɪviən",
+    "ukphone": "ˈeɪviən"
   },
   {
     "name": "beast",
-    "trans": ["野兽"]
+    "trans": ["野兽"],
+    "usphone": "bist",
+    "ukphone": "biːst"
   },
   {
     "name": "blob",
-    "trans": ["黏体生物"]
+    "trans": ["黏体生物"],
+    "usphone": "blɑb",
+    "ukphone": "blɒb"
   },
   {
     "name": "dinosaur",
-    "trans": ["恐龙"]
+    "trans": ["恐龙"],
+    "usphone": "ˈdaɪnəsɔːr",
+    "ukphone": "ˈdaɪnəsɔː(r)"
   },
   {
     "name": "dragon",
-    "trans": ["龙"]
+    "trans": ["龙"],
+    "usphone": "ˈdræɡən",
+    "ukphone": "ˈdræɡən"
   },
   {
     "name": "elemental",
-    "trans": ["精灵生物"]
+    "trans": ["精灵生物"],
+    "usphone": "ˌelɪˈmentl",
+    "ukphone": "ˌelɪˈmentl"
   },
   {
     "name": "ethereal",
-    "trans": ["鬼魂"]
+    "trans": ["鬼魂"],
+    "usphone": "ɪˈθɪriəl",
+    "ukphone": "ɪˈθɪəriəl"
   },
   {
     "name": "humanoid",
-    "trans": ["类人动物"]
+    "trans": ["类人动物"],
+    "usphone": "ˈhjuːmənɔɪd",
+    "ukphone": "ˈhjuːmənɔɪd"
   },
   {
     "name": "insectoid",
@@ -741,7 +1033,9 @@
   },
   {
     "name": "monster",
-    "trans": ["怪兽"]
+    "trans": ["怪兽"],
+    "usphone": "ˈmɑːnstər",
+    "ukphone": "ˈmɒnstə(r)"
   },
   {
     "name": "reptilian",
@@ -749,27 +1043,39 @@
   },
   {
     "name": "small",
-    "trans": ["小型神话生物"]
+    "trans": ["小型神话生物"],
+    "usphone": "smɔːl",
+    "ukphone": "smɔːl"
   },
   {
     "name": "source",
-    "trans": ["人声包"]
+    "trans": ["人声包"],
+    "usphone": "sɔrs",
+    "ukphone": "sɔːs"
   },
   {
     "name": "angry",
-    "trans": ["愤怒"]
+    "trans": ["愤怒"],
+    "usphone": "ˈæŋɡri",
+    "ukphone": "ˈæŋɡri"
   },
   {
     "name": "applause",
-    "trans": ["喝彩"]
+    "trans": ["喝彩"],
+    "usphone": "əˈplɔːz",
+    "ukphone": "əˈplɔːz"
   },
   {
     "name": "battle",
-    "trans": ["打斗"]
+    "trans": ["打斗"],
+    "usphone": "ˈbætl",
+    "ukphone": "ˈbætl"
   },
   {
     "name": "celebration",
-    "trans": ["庆祝"]
+    "trans": ["庆祝"],
+    "usphone": "ˌselɪˈbreɪʃn",
+    "ukphone": "ˌselɪˈbreɪʃn"
   },
   {
     "name": "cheering",
@@ -777,15 +1083,21 @@
   },
   {
     "name": "children",
-    "trans": ["儿童"]
+    "trans": ["儿童"],
+    "usphone": "ˈtʃɪldrən",
+    "ukphone": "ˈtʃɪldrən"
   },
   {
     "name": "conversation",
-    "trans": ["谈话"]
+    "trans": ["谈话"],
+    "usphone": "ˌkɑːnvərˈseɪʃn",
+    "ukphone": "ˌkɒnvəˈseɪʃn"
   },
   {
     "name": "laughter",
-    "trans": ["笑"]
+    "trans": ["笑"],
+    "usphone": "ˈlæftər",
+    "ukphone": "ˈlɑːftə(r)"
   },
   {
     "name": "loop group",
@@ -793,19 +1105,27 @@
   },
   {
     "name": "panic",
-    "trans": ["恐惧"]
+    "trans": ["恐惧"],
+    "usphone": "ˈpænɪk",
+    "ukphone": "ˈpænɪk"
   },
   {
     "name": "quiet",
-    "trans": ["安静"]
+    "trans": ["安静"],
+    "usphone": "ˈkwaɪət",
+    "ukphone": "ˈkwaɪət"
   },
   {
     "name": "reaction",
-    "trans": ["反应"]
+    "trans": ["反应"],
+    "usphone": "riˈækʃn",
+    "ukphone": "riˈækʃn"
   },
   {
     "name": "singing",
-    "trans": ["歌唱"]
+    "trans": ["歌唱"],
+    "usphone": "ˈsɪŋɪŋ",
+    "ukphone": "ˈsɪŋɪŋ"
   },
   {
     "name": "walla",
@@ -817,7 +1137,9 @@
   },
   {
     "name": "boom",
-    "trans": ["低频轰鸣"]
+    "trans": ["低频轰鸣"],
+    "usphone": "buːm",
+    "ukphone": "buːm"
   },
   {
     "name": "braam",
@@ -825,27 +1147,39 @@
   },
   {
     "name": "distortion",
-    "trans": ["失真"]
+    "trans": ["失真"],
+    "usphone": "dɪˈstɔrʃən",
+    "ukphone": "dɪsˈtɔːʃᵊn"
   },
   {
     "name": "drone",
-    "trans": ["低音氛围"]
+    "trans": ["低音氛围"],
+    "usphone": "droʊn",
+    "ukphone": "drəʊn"
   },
   {
     "name": "eerie",
-    "trans": ["毛骨悚然"]
+    "trans": ["毛骨悚然"],
+    "usphone": "ˈɪəri",
+    "ukphone": "ˈɪəri"
   },
   {
     "name": "ethereal",
-    "trans": ["鬼魅飘渺"]
+    "trans": ["鬼魅飘渺"],
+    "usphone": "ɪˈθɪriəl",
+    "ukphone": "ɪˈθɪəriəl"
   },
   {
     "name": "granular",
-    "trans": ["粒状"]
+    "trans": ["粒状"],
+    "usphone": "ˈɡrænjələr",
+    "ukphone": "ˈɡrænjələ"
   },
   {
     "name": "morph",
-    "trans": ["合成器"]
+    "trans": ["合成器"],
+    "usphone": "mɔːrf",
+    "ukphone": "mɔːf"
   },
   {
     "name": "riser",
@@ -853,63 +1187,93 @@
   },
   {
     "name": "rumble",
-    "trans": ["次声波"]
+    "trans": ["次声波"],
+    "usphone": "ˈrʌmbl",
+    "ukphone": "ˈrʌmbl"
   },
   {
     "name": "rhythmic",
-    "trans": ["节奏性"]
+    "trans": ["节奏性"],
+    "usphone": "ˈrɪðmɪk",
+    "ukphone": "ˈrɪðmɪk"
   },
   {
     "name": "stinger",
-    "trans": ["重音强调"]
+    "trans": ["重音强调"],
+    "usphone": "'stɪŋə",
+    "ukphone": "'stɪŋə"
   },
   {
     "name": "synthetic",
-    "trans": ["电子合成"]
+    "trans": ["电子合成"],
+    "usphone": "sɪnˈθetɪk",
+    "ukphone": "sɪnˈθetɪk"
   },
   {
     "name": "vocal",
-    "trans": ["人声"]
+    "trans": ["人声"],
+    "usphone": "ˈvoʊkl",
+    "ukphone": "ˈvəʊkl"
   },
   {
     "name": "whoosh",
-    "trans": ["呼声"]
+    "trans": ["呼声"],
+    "usphone": "wʊʃ",
+    "ukphone": "wʊʃ"
   },
   {
     "name": "collapse",
-    "trans": ["倒塌"]
+    "trans": ["倒塌"],
+    "usphone": "kəˈlæps",
+    "ukphone": "kəˈlæps"
   },
   {
     "name": "dust",
-    "trans": ["灰尘"]
+    "trans": ["灰尘"],
+    "usphone": "dʌst",
+    "ukphone": "dʌst"
   },
   {
     "name": "antique",
-    "trans": ["古董"]
+    "trans": ["古董"],
+    "usphone": "ænˈtiːk",
+    "ukphone": "ænˈtiːk"
   },
   {
     "name": "cabinet",
-    "trans": ["箱柜"]
+    "trans": ["箱柜"],
+    "usphone": "ˈkæbɪnət",
+    "ukphone": "ˈkæbɪnət"
   },
   {
     "name": "composite",
-    "trans": ["特殊材料"]
+    "trans": ["特殊材料"],
+    "usphone": "kəmˈpɑːzət",
+    "ukphone": "ˈkɒmpəzɪt"
   },
   {
     "name": "dungeon",
-    "trans": ["传统大门"]
+    "trans": ["传统大门"],
+    "usphone": "ˈdʌndʒən",
+    "ukphone": "ˈdʌndʒən"
   },
   {
     "name": "gate",
-    "trans": ["大门"]
+    "trans": ["大门"],
+    "usphone": "ɡeɪt",
+    "ukphone": "ɡeɪt"
   },
   {
     "name": "glass",
-    "trans": ["玻璃门"]
+    "trans": ["玻璃门"],
+    "usphone": "ɡlæs",
+    "ukphone": "ɡlɑːs"
   },
   {
     "name": "hardware",
-    "trans": ["锁具"]
+    "trans": ["锁具"],
+    "usphone": "ˈhɑːrdwer",
+    "ukphone": "ˈhɑːdweə(r)"
   },
   {
     "name": "hydraulic & pneumatic",
@@ -917,19 +1281,27 @@
   },
   {
     "name": "knock",
-    "trans": ["敲门"]
+    "trans": ["敲门"],
+    "usphone": "nɑːk",
+    "ukphone": "nɒk"
   },
   {
     "name": "metal",
-    "trans": ["金属门"]
+    "trans": ["金属门"],
+    "usphone": "ˈmetl",
+    "ukphone": "ˈmetl"
   },
   {
     "name": "plastic",
-    "trans": ["塑料门"]
+    "trans": ["塑料门"],
+    "usphone": "ˈplæstɪk",
+    "ukphone": "ˈplæstɪk"
   },
   {
     "name": "prison",
-    "trans": ["牢门"]
+    "trans": ["牢门"],
+    "usphone": "ˈprɪzn",
+    "ukphone": "ˈprɪzn"
   },
   {
     "name": "revolving",
@@ -941,19 +1313,27 @@
   },
   {
     "name": "stone",
-    "trans": ["石门"]
+    "trans": ["石门"],
+    "usphone": "stoʊn",
+    "ukphone": "stəʊn"
   },
   {
     "name": "swinging",
-    "trans": ["双开门"]
+    "trans": ["双开门"],
+    "usphone": "ˈswɪŋɪŋ",
+    "ukphone": "ˈswɪŋɪŋ"
   },
   {
     "name": "wood",
-    "trans": ["木门"]
+    "trans": ["木门"],
+    "usphone": "wʊd",
+    "ukphone": "wʊd"
   },
   {
     "name": "arc",
-    "trans": ["电弧"]
+    "trans": ["电弧"],
+    "usphone": "ɑrk",
+    "ukphone": "ɑːk"
   },
   {
     "name": "buzz & hum",
@@ -961,7 +1341,9 @@
   },
   {
     "name": "electromagnetic",
-    "trans": ["电磁"]
+    "trans": ["电磁"],
+    "usphone": "ɪˌlektroʊmæɡˈnetɪk",
+    "ukphone": "ɪˌlektrəʊmæɡˈnetɪk"
   },
   {
     "name": "sparks",
@@ -969,7 +1351,9 @@
   },
   {
     "name": "zap",
-    "trans": ["漏电"]
+    "trans": ["漏电"],
+    "usphone": "zæp",
+    "ukphone": "zæp"
   },
   {
     "name": "bridle & tack",
@@ -977,15 +1361,21 @@
   },
   {
     "name": "recreational",
-    "trans": ["户外装备"]
+    "trans": ["户外装备"],
+    "usphone": "ˌrekriˈeɪʃənl",
+    "ukphone": "ˌrekriˈeɪʃənl"
   },
   {
     "name": "tactical",
-    "trans": ["军事装备"]
+    "trans": ["军事装备"],
+    "usphone": "ˈtæktɪkl",
+    "ukphone": "ˈtæktɪkl"
   },
   {
     "name": "real",
-    "trans": ["真实"]
+    "trans": ["真实"],
+    "usphone": "ˈriːəl",
+    "ukphone": "ˈriːəl"
   },
   {
     "name": "bodyfall",
@@ -993,51 +1383,75 @@
   },
   {
     "name": "cloth",
-    "trans": ["衣服"]
+    "trans": ["衣服"],
+    "usphone": "klɔːθ",
+    "ukphone": "klɒθ"
   },
   {
     "name": "grab",
-    "trans": ["抓握"]
+    "trans": ["抓握"],
+    "usphone": "ɡræb",
+    "ukphone": "græb"
   },
   {
     "name": "burning",
-    "trans": ["燃烧"]
+    "trans": ["燃烧"],
+    "usphone": "ˈbɜːrnɪŋ",
+    "ukphone": "ˈbɜːnɪŋ"
   },
   {
     "name": "crackle",
-    "trans": ["爆裂"]
+    "trans": ["爆裂"],
+    "usphone": "ˈkrækl",
+    "ukphone": "ˈkrækl"
   },
   {
     "name": "gas",
-    "trans": ["气体"]
+    "trans": ["气体"],
+    "usphone": "ɡæs",
+    "ukphone": "ɡæs"
   },
   {
     "name": "ignite",
-    "trans": ["点火"]
+    "trans": ["点火"],
+    "usphone": "ɪɡˈnaɪt",
+    "ukphone": "ɪɡˈnaɪt"
   },
   {
     "name": "sizzle",
-    "trans": ["滋滋声"]
+    "trans": ["滋滋声"],
+    "usphone": "ˈsɪzl",
+    "ukphone": "ˈsɪzl"
   },
   {
     "name": "torch",
-    "trans": ["火炬"]
+    "trans": ["火炬"],
+    "usphone": "tɔrtʃ",
+    "ukphone": "tɔːtʃ"
   },
   {
     "name": "turbulent",
-    "trans": ["汹涌火势"]
+    "trans": ["汹涌火势"],
+    "usphone": "ˈtɜːrbjələnt",
+    "ukphone": "ˈtɜːbjələnt"
   },
   {
     "name": "commercial",
-    "trans": ["商业表演"]
+    "trans": ["商业表演"],
+    "usphone": "kəˈmɜːrʃl",
+    "ukphone": "kəˈmɜːʃl"
   },
   {
     "name": "recreational",
-    "trans": ["自娱"]
+    "trans": ["自娱"],
+    "usphone": "ˌrekriˈeɪʃənl",
+    "ukphone": "ˌrekriˈeɪʃənl"
   },
   {
     "name": "feet",
-    "trans": ["脚步"]
+    "trans": ["脚步"],
+    "usphone": "fiːt",
+    "ukphone": "fiːt"
   },
   {
     "name": "hands",
@@ -1045,35 +1459,51 @@
   },
   {
     "name": "prop",
-    "trans": ["道具"]
+    "trans": ["道具"],
+    "usphone": "prɑːp",
+    "ukphone": "prɒp"
   },
   {
     "name": "cooking",
-    "trans": ["烹饪"]
+    "trans": ["烹饪"],
+    "usphone": "ˈkʊkɪŋ",
+    "ukphone": "ˈkʊkɪŋ"
   },
   {
     "name": "drinking",
-    "trans": ["喝"]
+    "trans": ["喝"],
+    "usphone": "ˈdrɪŋkɪŋ",
+    "ukphone": "ˈdrɪŋkɪŋ"
   },
   {
     "name": "eating",
-    "trans": ["吃东西"]
+    "trans": ["吃东西"],
+    "usphone": "ˈiːtɪŋ",
+    "ukphone": "ˈiːtɪŋ"
   },
   {
     "name": "glassware",
-    "trans": ["玻璃器皿"]
+    "trans": ["玻璃器皿"],
+    "usphone": "ˈɡlæswer",
+    "ukphone": "ˈɡlɑːsweə(r)"
   },
   {
     "name": "ingredients",
-    "trans": ["食材"]
+    "trans": ["食材"],
+    "usphone": "ɪnˈɡriːdiənts",
+    "ukphone": "ɪnˈɡriːdiənts"
   },
   {
     "name": "kitchenware",
-    "trans": ["厨具"]
+    "trans": ["厨具"],
+    "usphone": "'kɪtʃɪnwɛr",
+    "ukphone": "'kɪtʃɪnweə"
   },
   {
     "name": "pour",
-    "trans": ["泼洒"]
+    "trans": ["泼洒"],
+    "usphone": "pɔr",
+    "ukphone": "pɔː"
   },
   {
     "name": "tableware",
@@ -1081,27 +1511,39 @@
   },
   {
     "name": "creature",
-    "trans": ["怪物"]
+    "trans": ["怪物"],
+    "usphone": "ˈkriːtʃər",
+    "ukphone": "ˈkriːtʃə"
   },
   {
     "name": "human",
-    "trans": ["人类"]
+    "trans": ["人类"],
+    "usphone": "ˈhjuːmən",
+    "ukphone": "ˈhjuːmən"
   },
   {
     "name": "arcade",
-    "trans": ["街机游戏"]
+    "trans": ["街机游戏"],
+    "usphone": "ɑːrˈkeɪd",
+    "ukphone": "ɑːˈkeɪd"
   },
   {
     "name": "board",
-    "trans": ["桌游"]
+    "trans": ["桌游"],
+    "usphone": "bɔrd",
+    "ukphone": "bɔːd"
   },
   {
     "name": "casino",
-    "trans": ["赌场"]
+    "trans": ["赌场"],
+    "usphone": "kəˈsiːnoʊ",
+    "ukphone": "kəˈsiːnəʊ"
   },
   {
     "name": "video",
-    "trans": ["单机"]
+    "trans": ["单机"],
+    "usphone": "ˈvɪdioʊ",
+    "ukphone": "ˈvɪdiəʊ"
   },
   {
     "name": "fumarole",
@@ -1109,11 +1551,15 @@
   },
   {
     "name": "geyser",
-    "trans": ["间歇泉"]
+    "trans": ["间歇泉"],
+    "usphone": "ˈɡiːzə(r)",
+    "ukphone": "ˈɡiːzə(r)"
   },
   {
     "name": "lava",
-    "trans": ["岩浆"]
+    "trans": ["岩浆"],
+    "usphone": "ˈlɑːvə",
+    "ukphone": "ˈlɑːvə"
   },
   {
     "name": "mud pots",
@@ -1121,71 +1567,105 @@
   },
   {
     "name": "blood",
-    "trans": ["血流"]
+    "trans": ["血流"],
+    "usphone": "blʌd",
+    "ukphone": "blʌd"
   },
   {
     "name": "bone",
-    "trans": ["骨头"]
+    "trans": ["骨头"],
+    "usphone": "boʊn",
+    "ukphone": "bəʊn"
   },
   {
     "name": "burn",
-    "trans": ["燃烧"]
+    "trans": ["燃烧"],
+    "usphone": "bɜːrn",
+    "ukphone": "bɜːn"
   },
   {
     "name": "flesh",
-    "trans": ["血肉"]
+    "trans": ["血肉"],
+    "usphone": "fleʃ",
+    "ukphone": "fleʃ"
   },
   {
     "name": "ooze",
-    "trans": ["渗血"]
+    "trans": ["渗血"],
+    "usphone": "uːz",
+    "ukphone": "uːz"
   },
   {
     "name": "splat",
-    "trans": ["洒溅"]
+    "trans": ["洒溅"],
+    "usphone": "splæt",
+    "ukphone": "splæt"
   },
   {
     "name": "squish",
-    "trans": ["血浆"]
+    "trans": ["血浆"],
+    "usphone": "skwɪʃ",
+    "ukphone": "skwɪʃ"
   },
   {
     "name": "stab",
-    "trans": ["捅"]
+    "trans": ["捅"],
+    "usphone": "stæb",
+    "ukphone": "stæb"
   },
   {
     "name": "antique",
-    "trans": ["古董枪"]
+    "trans": ["古董枪"],
+    "usphone": "ænˈtiːk",
+    "ukphone": "ænˈtiːk"
   },
   {
     "name": "artillery",
-    "trans": ["火炮"]
+    "trans": ["火炮"],
+    "usphone": "ɑːrˈtɪləri",
+    "ukphone": "ɑːˈtɪləri"
   },
   {
     "name": "automatic",
-    "trans": ["自动化武器"]
+    "trans": ["自动化武器"],
+    "usphone": "ˌɔːtəˈmætɪk",
+    "ukphone": "ˌɔːtəˈmætɪk"
   },
   {
     "name": "cannon",
-    "trans": ["加农炮"]
+    "trans": ["加农炮"],
+    "usphone": "ˈkænən",
+    "ukphone": "ˈkænən"
   },
   {
     "name": "handle",
-    "trans": ["操作"]
+    "trans": ["操作"],
+    "usphone": "ˈhændl",
+    "ukphone": "ˈhændl"
   },
   {
     "name": "mechanism",
-    "trans": ["机枪"]
+    "trans": ["机枪"],
+    "usphone": "ˈmekənɪzəm",
+    "ukphone": "ˈmekənɪzəm"
   },
   {
     "name": "pistol",
-    "trans": ["手枪"]
+    "trans": ["手枪"],
+    "usphone": "ˈpɪstl",
+    "ukphone": "ˈpɪst(ə)l"
   },
   {
     "name": "rifle",
-    "trans": ["步枪"]
+    "trans": ["步枪"],
+    "usphone": "ˈraɪfl",
+    "ukphone": "ˈraɪfl"
   },
   {
     "name": "shotgun",
-    "trans": ["霰弹枪"]
+    "trans": ["霰弹枪"],
+    "usphone": "ˈʃɑːtɡʌn",
+    "ukphone": "ˈʃɒtɡʌn"
   },
   {
     "name": "suppressed",
@@ -1197,27 +1677,39 @@
   },
   {
     "name": "traditional",
-    "trans": ["传统"]
+    "trans": ["传统"],
+    "usphone": "trəˈdɪʃənl",
+    "ukphone": "trəˈdɪʃənl"
   },
   {
     "name": "breath",
-    "trans": ["呼吸"]
+    "trans": ["呼吸"],
+    "usphone": "breθ",
+    "ukphone": "breθ"
   },
   {
     "name": "burp",
-    "trans": ["打嗝"]
+    "trans": ["打嗝"],
+    "usphone": "bɜːp",
+    "ukphone": "bɜːp"
   },
   {
     "name": "cough",
-    "trans": ["咳嗽"]
+    "trans": ["咳嗽"],
+    "usphone": "kɔːf",
+    "ukphone": "kɒf"
   },
   {
     "name": "heartbeat",
-    "trans": ["心跳"]
+    "trans": ["心跳"],
+    "usphone": "ˈhɑːrtbiːt",
+    "ukphone": "ˈhɑːtbiːt"
   },
   {
     "name": "kiss",
-    "trans": ["接吻"]
+    "trans": ["接吻"],
+    "usphone": "kɪs",
+    "ukphone": "kɪs"
   },
   {
     "name": "pee",
@@ -1225,35 +1717,51 @@
   },
   {
     "name": "skin",
-    "trans": ["皮肤"]
+    "trans": ["皮肤"],
+    "usphone": "skɪn",
+    "ukphone": "skɪn"
   },
   {
     "name": "sneeze",
-    "trans": ["打喷嚏"]
+    "trans": ["打喷嚏"],
+    "usphone": "sniːz",
+    "ukphone": "sniːz"
   },
   {
     "name": "sniff",
-    "trans": ["闻"]
+    "trans": ["闻"],
+    "usphone": "snɪf",
+    "ukphone": "snɪf"
   },
   {
     "name": "snore",
-    "trans": ["打鼾"]
+    "trans": ["打鼾"],
+    "usphone": "snɔr",
+    "ukphone": "snɔː"
   },
   {
     "name": "spit",
-    "trans": ["吐"]
+    "trans": ["吐"],
+    "usphone": "spɪt",
+    "ukphone": "spɪt"
   },
   {
     "name": "vomit",
-    "trans": ["呕吐"]
+    "trans": ["呕吐"],
+    "usphone": "ˈvɑːmɪt",
+    "ukphone": "ˈvɒmɪt"
   },
   {
     "name": "beam",
-    "trans": ["光束"]
+    "trans": ["光束"],
+    "usphone": "bim",
+    "ukphone": "biːm"
   },
   {
     "name": "gun",
-    "trans": ["武器"]
+    "trans": ["武器"],
+    "usphone": "ɡʌn",
+    "ukphone": "ɡʌn"
   },
   {
     "name": "bubbles",
@@ -1261,27 +1769,39 @@
   },
   {
     "name": "suction",
-    "trans": ["抽吸"]
+    "trans": ["抽吸"],
+    "usphone": "ˈsʌkʃn",
+    "ukphone": "ˈsʌkʃn"
   },
   {
     "name": "elevator",
-    "trans": ["电梯"]
+    "trans": ["电梯"],
+    "usphone": "ˈelɪveɪtər",
+    "ukphone": "ˈelɪveɪtə"
   },
   {
     "name": "escalator",
-    "trans": ["自动扶梯"]
+    "trans": ["自动扶梯"],
+    "usphone": "ˈeskəleɪtər",
+    "ukphone": "ˈeskəleɪtə(r)"
   },
   {
     "name": "fan",
-    "trans": ["风扇"]
+    "trans": ["风扇"],
+    "usphone": "fæn",
+    "ukphone": "fæn"
   },
   {
     "name": "garden",
-    "trans": ["花园"]
+    "trans": ["花园"],
+    "usphone": "ˈɡɑːrdn",
+    "ukphone": "ˈɡɑːdn"
   },
   {
     "name": "gym",
-    "trans": ["健身房"]
+    "trans": ["健身房"],
+    "usphone": "dʒɪm",
+    "ukphone": "dʒɪm"
   },
   {
     "name": "hvac",
@@ -1289,19 +1809,27 @@
   },
   {
     "name": "pump",
-    "trans": ["泵"]
+    "trans": ["泵"],
+    "usphone": "pʌmp",
+    "ukphone": "pʌmp"
   },
   {
     "name": "angelic",
-    "trans": ["天使"]
+    "trans": ["天使"],
+    "usphone": "æn'dʒɛlɪk",
+    "ukphone": "æn'dʒelik"
   },
   {
     "name": "elemental",
-    "trans": ["元素"]
+    "trans": ["元素"],
+    "usphone": "ˌelɪˈmentl",
+    "ukphone": "ˌelɪˈmentl"
   },
   {
     "name": "evil",
-    "trans": ["邪恶"]
+    "trans": ["邪恶"],
+    "usphone": "ˈiːvl",
+    "ukphone": "ˈiːvl"
   },
   {
     "name": "poof",
@@ -1309,15 +1837,21 @@
   },
   {
     "name": "shimmer",
-    "trans": ["闪耀"]
+    "trans": ["闪耀"],
+    "usphone": "ˈʃɪmər",
+    "ukphone": "ˈʃɪmə(r)"
   },
   {
     "name": "spell",
-    "trans": ["咒语"]
+    "trans": ["咒语"],
+    "usphone": "spel",
+    "ukphone": "spel"
   },
   {
     "name": "click",
-    "trans": ["咔哒"]
+    "trans": ["咔哒"],
+    "usphone": "klɪk",
+    "ukphone": "klɪk"
   },
   {
     "name": "gears",
@@ -1325,39 +1859,57 @@
   },
   {
     "name": "latch",
-    "trans": ["插销"]
+    "trans": ["插销"],
+    "usphone": "lætʃ",
+    "ukphone": "lætʃ"
   },
   {
     "name": "lever",
-    "trans": ["操纵杆"]
+    "trans": ["操纵杆"],
+    "usphone": "ˈlevər",
+    "ukphone": "ˈliːvə"
   },
   {
     "name": "lock",
-    "trans": ["锁"]
+    "trans": ["锁"],
+    "usphone": "lɑːk",
+    "ukphone": "lɒk"
   },
   {
     "name": "pulley",
-    "trans": ["滑轮"]
+    "trans": ["滑轮"],
+    "usphone": "ˈpʊli",
+    "ukphone": "ˈpʊli"
   },
   {
     "name": "ratchet",
-    "trans": ["棘轮"]
+    "trans": ["棘轮"],
+    "usphone": "'rætʃɪt",
+    "ukphone": "'rætʃɪt"
   },
   {
     "name": "relay",
-    "trans": ["传动"]
+    "trans": ["传动"],
+    "usphone": "ˈriːleɪ",
+    "ukphone": "ˈriːleɪ"
   },
   {
     "name": "roller",
-    "trans": ["滚筒"]
+    "trans": ["滚筒"],
+    "usphone": "ˈroʊlər",
+    "ukphone": "ˈrəʊlə"
   },
   {
     "name": "switch",
-    "trans": ["开关"]
+    "trans": ["开关"],
+    "usphone": "swɪtʃ",
+    "ukphone": "swɪtʃ"
   },
   {
     "name": "combustion",
-    "trans": ["内燃机"]
+    "trans": ["内燃机"],
+    "usphone": "kəmˈbʌstʃən",
+    "ukphone": "kəmˈbʌstʃən"
   },
   {
     "name": "servo",
@@ -1365,15 +1917,21 @@
   },
   {
     "name": "turbine",
-    "trans": ["涡轮"]
+    "trans": ["涡轮"],
+    "usphone": "ˈtɜːrbaɪn",
+    "ukphone": "ˈtɜːbaɪn"
   },
   {
     "name": "activity",
-    "trans": ["活动"]
+    "trans": ["活动"],
+    "usphone": "ækˈtɪvəti",
+    "ukphone": "ækˈtɪvəti"
   },
   {
     "name": "presence",
-    "trans": ["状态"]
+    "trans": ["状态"],
+    "usphone": "ˈprezns",
+    "ukphone": "ˈprezns"
   },
   {
     "name": "bells",
@@ -1381,23 +1939,33 @@
   },
   {
     "name": "brass",
-    "trans": ["铜管"]
+    "trans": ["铜管"],
+    "usphone": "bræs",
+    "ukphone": "bræs"
   },
   {
     "name": "chime",
-    "trans": ["排铃"]
+    "trans": ["排铃"],
+    "usphone": "tʃaɪm",
+    "ukphone": "tʃaɪm"
   },
   {
     "name": "choral",
-    "trans": ["合唱"]
+    "trans": ["合唱"],
+    "usphone": "ˈkɔːrəl",
+    "ukphone": "ˈkɔːrəl"
   },
   {
     "name": "experimental",
-    "trans": ["实验"]
+    "trans": ["实验"],
+    "usphone": "ɪkˌsperɪˈmentl",
+    "ukphone": "ɪkˌsperɪˈmentl"
   },
   {
     "name": "instrument",
-    "trans": ["器乐"]
+    "trans": ["器乐"],
+    "usphone": "ˈɪnstrəmənt",
+    "ukphone": "ˈɪnstrəmənt"
   },
   {
     "name": "keyed",
@@ -1405,11 +1973,15 @@
   },
   {
     "name": "loop",
-    "trans": ["循环"]
+    "trans": ["循环"],
+    "usphone": "lup",
+    "ukphone": "luːp"
   },
   {
     "name": "percussion",
-    "trans": ["打击"]
+    "trans": ["打击"],
+    "usphone": "pərˈkʌʃn",
+    "ukphone": "pəˈkʌʃ(ə)n"
   },
   {
     "name": "percussion tuned",
@@ -1417,7 +1989,9 @@
   },
   {
     "name": "performance",
-    "trans": ["表演"]
+    "trans": ["表演"],
+    "usphone": "pərˈfɔːrməns",
+    "ukphone": "pəˈfɔːməns"
   },
   {
     "name": "plucked",
@@ -1425,11 +1999,15 @@
   },
   {
     "name": "sample",
-    "trans": ["采样"]
+    "trans": ["采样"],
+    "usphone": "ˈsæmpl",
+    "ukphone": "ˈsɑːmpl"
   },
   {
     "name": "shaken",
-    "trans": ["摇动"]
+    "trans": ["摇动"],
+    "usphone": "ˈʃeɪkən",
+    "ukphone": "ˈʃeɪkən"
   },
   {
     "name": "song & phrase",
@@ -1437,11 +2015,15 @@
   },
   {
     "name": "stinger",
-    "trans": ["重击音"]
+    "trans": ["重击音"],
+    "usphone": "'stɪŋə",
+    "ukphone": "'stɪŋə"
   },
   {
     "name": "stringed",
-    "trans": ["弦乐"]
+    "trans": ["弦乐"],
+    "usphone": "strɪŋd",
+    "ukphone": "ˈstrɪŋd"
   },
   {
     "name": "synthesized",
@@ -1449,7 +2031,9 @@
   },
   {
     "name": "toy",
-    "trans": ["玩具"]
+    "trans": ["玩具"],
+    "usphone": "tɔɪ",
+    "ukphone": "tɔɪ"
   },
   {
     "name": "woodwind",
@@ -1457,59 +2041,87 @@
   },
   {
     "name": "avalanche",
-    "trans": ["雪崩"]
+    "trans": ["雪崩"],
+    "usphone": "ˈævəlæntʃ",
+    "ukphone": "ˈævəlɑːnʃ"
   },
   {
     "name": "earthquake",
-    "trans": ["地震"]
+    "trans": ["地震"],
+    "usphone": "ˈɜːrθkweɪk",
+    "ukphone": "ˈɜːθkweɪk"
   },
   {
     "name": "tornado",
-    "trans": ["龙卷风"]
+    "trans": ["龙卷风"],
+    "usphone": "tɔːrˈneɪdoʊ",
+    "ukphone": "tɔːˈneɪdəʊ"
   },
   {
     "name": "tsunami",
-    "trans": ["热带风暴"]
+    "trans": ["热带风暴"],
+    "usphone": "tsuːˈnɑːmi",
+    "ukphone": "tsuːˈnɑːmi"
   },
   {
     "name": "typhoon",
-    "trans": ["台风"]
+    "trans": ["台风"],
+    "usphone": "taɪˈfuːn",
+    "ukphone": "taɪˈfuːn"
   },
   {
     "name": "volcano",
-    "trans": ["火山喷发"]
+    "trans": ["火山喷发"],
+    "usphone": "vɑːlˈkeɪnoʊ",
+    "ukphone": "vɒlˈkeɪnəʊ"
   },
   {
     "name": "bag",
-    "trans": ["袋子"]
+    "trans": ["袋子"],
+    "usphone": "bæɡ",
+    "ukphone": "bæɡ"
   },
   {
     "name": "book",
-    "trans": ["书籍"]
+    "trans": ["书籍"],
+    "usphone": "bʊk",
+    "ukphone": "bʊk"
   },
   {
     "name": "coin",
-    "trans": ["硬币"]
+    "trans": ["硬币"],
+    "usphone": "kɔɪn",
+    "ukphone": "kɔɪn"
   },
   {
     "name": "container",
-    "trans": ["箱盒"]
+    "trans": ["箱盒"],
+    "usphone": "kənˈteɪnər",
+    "ukphone": "kənˈteɪnə"
   },
   {
     "name": "fashion",
-    "trans": ["花园"]
+    "trans": ["花园"],
+    "usphone": "ˈfæʃn",
+    "ukphone": "ˈfæʃn"
   },
   {
     "name": "furniture",
-    "trans": ["健身房"]
+    "trans": ["健身房"],
+    "usphone": "ˈfɜːrnɪtʃər",
+    "ukphone": "ˈfɜːnɪtʃə"
   },
   {
     "name": "household",
-    "trans": ["家用品"]
+    "trans": ["家用品"],
+    "usphone": "ˈhaʊshoʊld",
+    "ukphone": "ˈhaʊshəʊld"
   },
   {
     "name": "jewelry",
-    "trans": ["珠宝首饰"]
+    "trans": ["珠宝首饰"],
+    "usphone": "ˈdʒuːəlri",
+    "ukphone": "ˈdʒuːəlrɪ"
   },
   {
     "name": "keys",
@@ -1517,19 +2129,27 @@
   },
   {
     "name": "luggage",
-    "trans": ["行李"]
+    "trans": ["行李"],
+    "usphone": "ˈlʌɡɪdʒ",
+    "ukphone": "ˈlʌɡɪdʒ"
   },
   {
     "name": "packaging",
-    "trans": ["包装品"]
+    "trans": ["包装品"],
+    "usphone": "ˈpækɪdʒɪŋ",
+    "ukphone": "ˈpækɪdʒɪŋ"
   },
   {
     "name": "tape",
-    "trans": ["胶带制品"]
+    "trans": ["胶带制品"],
+    "usphone": "teɪp",
+    "ukphone": "teɪp"
   },
   {
     "name": "umbrella",
-    "trans": ["伞"]
+    "trans": ["伞"],
+    "usphone": "ʌmˈbrelə",
+    "ukphone": "ʌmˈbrelə"
   },
   {
     "name": "wheeled",
@@ -1537,63 +2157,93 @@
   },
   {
     "name": "writing",
-    "trans": ["书写用品"]
+    "trans": ["书写用品"],
+    "usphone": "ˈraɪtɪŋ",
+    "ukphone": "ˈraɪtɪŋ"
   },
   {
     "name": "zipper",
-    "trans": ["拉链"]
+    "trans": ["拉链"],
+    "usphone": "ˈzɪpər",
+    "ukphone": "ˈzɪpə"
   },
   {
     "name": "flutter",
-    "trans": ["抖动"]
+    "trans": ["抖动"],
+    "usphone": "ˈflʌtər",
+    "ukphone": "ˈflʌtə(r)"
   },
   {
     "name": "friction",
-    "trans": ["碰撞"]
+    "trans": ["碰撞"],
+    "usphone": "ˈfrɪkʃn",
+    "ukphone": "ˈfrɪkʃ(ə)n"
   },
   {
     "name": "handle",
-    "trans": ["手持噪音"]
+    "trans": ["手持噪音"],
+    "usphone": "ˈhændl",
+    "ukphone": "ˈhændl"
   },
   {
     "name": "impact",
-    "trans": ["摩擦"]
+    "trans": ["摩擦"],
+    "usphone": "ˈɪmpækt",
+    "ukphone": "ˈɪmpækt"
   },
   {
     "name": "concrete",
-    "trans": ["水泥"]
+    "trans": ["水泥"],
+    "usphone": "ˈkɑːnkriːt",
+    "ukphone": "ˈkɒŋkriːt"
   },
   {
     "name": "general",
-    "trans": ["通用"]
+    "trans": ["通用"],
+    "usphone": "ˈdʒenrəl",
+    "ukphone": "ˈdʒenrəl"
   },
   {
     "name": "vegetation",
-    "trans": ["植物"]
+    "trans": ["植物"],
+    "usphone": "ˌvedʒəˈteɪʃn",
+    "ukphone": "ˌvedʒəˈteɪʃn"
   },
   {
     "name": "water",
-    "trans": ["水"]
+    "trans": ["水"],
+    "usphone": "ˈwɔːtər",
+    "ukphone": "ˈwɔːtə"
   },
   {
     "name": "alien",
-    "trans": ["外星人"]
+    "trans": ["外星人"],
+    "usphone": "ˈeɪliən",
+    "ukphone": "ˈeɪliən"
   },
   {
     "name": "baby",
-    "trans": ["婴儿"]
+    "trans": ["婴儿"],
+    "usphone": "ˈbeɪbi",
+    "ukphone": "ˈbeɪbi"
   },
   {
     "name": "cheer",
-    "trans": ["欢呼"]
+    "trans": ["欢呼"],
+    "usphone": "tʃɪr",
+    "ukphone": "tʃɪə"
   },
   {
     "name": "child",
-    "trans": ["儿童"]
+    "trans": ["儿童"],
+    "usphone": "tʃaɪld",
+    "ukphone": "tʃaɪld"
   },
   {
     "name": "crying",
-    "trans": ["哭泣"]
+    "trans": ["哭泣"],
+    "usphone": "ˈkraɪɪŋ",
+    "ukphone": "ˈkraɪɪŋ"
   },
   {
     "name": "efforts",
@@ -1601,7 +2251,9 @@
   },
   {
     "name": "female",
-    "trans": ["女性"]
+    "trans": ["女性"],
+    "usphone": "ˈfiːmeɪl",
+    "ukphone": "ˈfiːmeɪl"
   },
   {
     "name": "futzed",
@@ -1609,95 +2261,141 @@
   },
   {
     "name": "historical",
-    "trans": ["历史感"]
+    "trans": ["历史感"],
+    "usphone": "hɪˈstɔːrɪkl",
+    "ukphone": "hɪˈstɒrɪkl"
   },
   {
     "name": "laugh",
-    "trans": ["笑"]
+    "trans": ["笑"],
+    "usphone": "læf",
+    "ukphone": "lɑːf"
   },
   {
     "name": "male",
-    "trans": ["男性"]
+    "trans": ["男性"],
+    "usphone": "mel",
+    "ukphone": "meɪl"
   },
   {
     "name": "scream",
-    "trans": ["尖叫"]
+    "trans": ["尖叫"],
+    "usphone": "skrim",
+    "ukphone": "skriːm"
   },
   {
     "name": "whisper",
-    "trans": ["窃语"]
+    "trans": ["窃语"],
+    "usphone": "ˈwɪspər",
+    "ukphone": "ˈwɪspə"
   },
   {
     "name": "drain",
-    "trans": ["排水"]
+    "trans": ["排水"],
+    "usphone": "dren",
+    "ukphone": "dreɪn"
   },
   {
     "name": "drip",
-    "trans": ["滴"]
+    "trans": ["滴"],
+    "usphone": "drɪp",
+    "ukphone": "drɪp"
   },
   {
     "name": "fizz",
-    "trans": ["气泡"]
+    "trans": ["气泡"],
+    "usphone": "fɪz",
+    "ukphone": "fɪz"
   },
   {
     "name": "flow",
-    "trans": ["水流"]
+    "trans": ["水流"],
+    "usphone": "floʊ",
+    "ukphone": "fləʊ"
   },
   {
     "name": "fountain",
-    "trans": ["喷泉"]
+    "trans": ["喷泉"],
+    "usphone": "ˈfaʊntn",
+    "ukphone": "ˈfaʊntən"
   },
   {
     "name": "lap",
-    "trans": ["拍浪"]
+    "trans": ["拍浪"],
+    "usphone": "læp",
+    "ukphone": "læp"
   },
   {
     "name": "plumbing",
-    "trans": ["水管道"]
+    "trans": ["水管道"],
+    "usphone": "ˈplʌmɪŋ",
+    "ukphone": "ˈplʌmɪŋ"
   },
   {
     "name": "spray",
-    "trans": ["水花"]
+    "trans": ["水花"],
+    "usphone": "spreɪ",
+    "ukphone": "spreɪ"
   },
   {
     "name": "steam",
-    "trans": ["蒸汽"]
+    "trans": ["蒸汽"],
+    "usphone": "stiːm",
+    "ukphone": "stiːm"
   },
   {
     "name": "surf",
-    "trans": ["浪花拍岸"]
+    "trans": ["浪花拍岸"],
+    "usphone": "sɜːrf",
+    "ukphone": "sɜːf"
   },
   {
     "name": "waterfall",
-    "trans": ["瀑布"]
+    "trans": ["瀑布"],
+    "usphone": "ˈwɔːtərfɔːl",
+    "ukphone": "ˈwɔːtəfɔːl"
   },
   {
     "name": "wave",
-    "trans": ["波浪"]
+    "trans": ["波浪"],
+    "usphone": "weɪv",
+    "ukphone": "weɪv"
   },
   {
     "name": "armor",
-    "trans": ["护甲"]
+    "trans": ["护甲"],
+    "usphone": "ˈɑːrmər",
+    "ukphone": "ˈɑːmə(r)"
   },
   {
     "name": "arrow",
-    "trans": ["箭"]
+    "trans": ["箭"],
+    "usphone": "ˈæroʊ",
+    "ukphone": "ˈærəʊ"
   },
   {
     "name": "axe",
-    "trans": ["斧"]
+    "trans": ["斧"],
+    "usphone": "æks",
+    "ukphone": "æks"
   },
   {
     "name": "blunt",
-    "trans": ["钝器"]
+    "trans": ["钝器"],
+    "usphone": "blʌnt",
+    "ukphone": "blʌnt"
   },
   {
     "name": "bow",
-    "trans": ["弓"]
+    "trans": ["弓"],
+    "usphone": "baʊ",
+    "ukphone": "bəʊ"
   },
   {
     "name": "knife",
-    "trans": ["刀"]
+    "trans": ["刀"],
+    "usphone": "naɪf",
+    "ukphone": "naɪf"
   },
   {
     "name": "polearm",
@@ -1705,42 +2403,62 @@
   },
   {
     "name": "siege",
-    "trans": ["投石机"]
+    "trans": ["投石机"],
+    "usphone": "siːdʒ",
+    "ukphone": "siːdʒ"
   },
   {
     "name": "sword",
-    "trans": ["剑"]
+    "trans": ["剑"],
+    "usphone": "sɔːrd",
+    "ukphone": "sɔːd"
   },
   {
     "name": "whip",
-    "trans": ["鞭"]
+    "trans": ["鞭"],
+    "usphone": "wɪp",
+    "ukphone": "wɪp"
   },
   {
     "name": "hail",
-    "trans": ["冰雹"]
+    "trans": ["冰雹"],
+    "usphone": "heɪl",
+    "ukphone": "heɪl"
   },
   {
     "name": "storm",
-    "trans": ["风暴"]
+    "trans": ["风暴"],
+    "usphone": "stɔrm",
+    "ukphone": "stɔːm"
   },
   {
     "name": "thunder",
-    "trans": ["雷"]
+    "trans": ["雷"],
+    "usphone": "ˈθʌndər",
+    "ukphone": "ˈθʌndə"
   },
   {
     "name": "gust",
-    "trans": ["阵风"]
+    "trans": ["阵风"],
+    "usphone": "ɡʌst",
+    "ukphone": "ɡʌst"
   },
   {
     "name": "covering",
-    "trans": ["遮挡物"]
+    "trans": ["遮挡物"],
+    "usphone": "ˈkʌvərɪŋ",
+    "ukphone": "ˈkʌvərɪŋ"
   },
   {
     "name": "hardware",
-    "trans": ["窗具"]
+    "trans": ["窗具"],
+    "usphone": "ˈhɑːrdwer",
+    "ukphone": "ˈhɑːdweə(r)"
   },
   {
     "name": "knock",
-    "trans": ["敲窗"]
+    "trans": ["敲窗"],
+    "usphone": "nɑːk",
+    "ukphone": "nɒk"
   }
 ]

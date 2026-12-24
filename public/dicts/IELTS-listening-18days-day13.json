@@ -1,107 +1,159 @@
 [
     {
         "name": "referee",
-        "trans": ["证明人"]
+        "trans": ["证明人"],
+        "usphone": "ˌrefəˈriː",
+        "ukphone": "ˌrefəˈriː"
     },
     {
         "name": "puzzling",
-        "trans": ["莫名其妙的"]
+        "trans": ["莫名其妙的"],
+        "usphone": "ˈpʌzlɪŋ",
+        "ukphone": "ˈpʌzlɪŋ"
     },
     {
         "name": "perspective",
-        "trans": ["观点"]
+        "trans": ["观点"],
+        "usphone": "pərˈspektɪv",
+        "ukphone": "pəˈspektɪv"
     },
     {
         "name": "path",
-        "trans": ["小路"]
+        "trans": ["小路"],
+        "usphone": "pæθ",
+        "ukphone": "pɑːθ"
     },
     {
         "name": "representative",
-        "trans": ["有代表性的"]
+        "trans": ["有代表性的"],
+        "usphone": "ˌreprɪˈzentətɪv",
+        "ukphone": "ˌreprɪˈzentətɪv"
     },
     {
         "name": "discontinue",
-        "trans": ["终止"]
+        "trans": ["终止"],
+        "usphone": "ˌdɪskənˈtɪnju",
+        "ukphone": "dɪskənˈtɪnjuː"
     },
     {
         "name": "accounting",
-        "trans": ["会记学"]
+        "trans": ["会记学"],
+        "usphone": "əˈkaʊntɪŋ",
+        "ukphone": "əˈkaʊntɪŋ"
     },
     {
         "name": "satellite",
-        "trans": ["卫星"]
+        "trans": ["卫星"],
+        "usphone": "ˈsætəlaɪt",
+        "ukphone": "ˈsætəlaɪt"
     },
     {
         "name": "permission",
-        "trans": ["允许"]
+        "trans": ["允许"],
+        "usphone": "pərˈmɪʃn",
+        "ukphone": "pəˈmɪʃn"
     },
     {
         "name": "variation",
-        "trans": ["变化"]
+        "trans": ["变化"],
+        "usphone": "ˌveriˈeɪʃn",
+        "ukphone": "ˌveəriˈeɪʃn"
     },
     {
         "name": "innovation",
-        "trans": ["创新"]
+        "trans": ["创新"],
+        "usphone": "ˌɪnəˈveɪʃn",
+        "ukphone": "ˌɪnəˈveɪʃn"
     },
     {
         "name": "divide",
-        "trans": ["划分"]
+        "trans": ["划分"],
+        "usphone": "dɪˈvaɪd",
+        "ukphone": "dɪˈvaɪd"
     },
     {
         "name": "diet",
-        "trans": ["饮食"]
+        "trans": ["饮食"],
+        "usphone": "ˈdaɪət",
+        "ukphone": "ˈdaɪət"
     },
     {
         "name": "partly",
-        "trans": ["部分地"]
+        "trans": ["部分地"],
+        "usphone": "ˈpɑːrtli",
+        "ukphone": "ˈpɑːtli"
     },
     {
         "name": "stimulating",
-        "trans": ["刺激的"]
+        "trans": ["刺激的"],
+        "usphone": "ˈstɪmjuleɪtɪŋ",
+        "ukphone": "ˈstɪmjuleɪtɪŋ"
     },
     {
         "name": "master",
-        "trans": ["硕士"]
+        "trans": ["硕士"],
+        "usphone": "ˈmæstər",
+        "ukphone": "ˈmɑːstə"
     },
     {
         "name": "microbiology",
-        "trans": ["微生物学"]
+        "trans": ["微生物学"],
+        "usphone": "ˌmaɪkroʊbaɪˈɑːlədʒi",
+        "ukphone": "ˌmaɪkrəʊbaɪˈɒlədʒi"
     },
     {
         "name": "essay",
-        "trans": ["论文"]
+        "trans": ["论文"],
+        "usphone": "ˈeseɪ",
+        "ukphone": "ˈeseɪ"
     },
     {
         "name": "strategy",
-        "trans": ["战略"]
+        "trans": ["战略"],
+        "usphone": "ˈstrætədʒi",
+        "ukphone": "ˈstrætədʒi"
     },
     {
         "name": "cosmetics",
-        "trans": ["化妆品"]
+        "trans": ["化妆品"],
+        "usphone": "kɑːzˈmetɪks",
+        "ukphone": "kɒzˈmetɪks"
     },
     {
         "name": "extension",
-        "trans": ["延期"]
+        "trans": ["延期"],
+        "usphone": "ɪkˈstenʃn",
+        "ukphone": "ɪkˈstenʃn"
     },
     {
         "name": "record",
-        "trans": ["记录"]
+        "trans": ["记录"],
+        "usphone": "ˈrekərd",
+        "ukphone": "ˈrekɔːd"
     },
     {
         "name": "bibliography",
-        "trans": ["参考书目"]
+        "trans": ["参考书目"],
+        "usphone": "ˌbɪbliˈɑːɡrəfi",
+        "ukphone": "ˌbɪbliˈɒɡrəfi"
     },
     {
         "name": "incorrect",
-        "trans": ["错误的"]
+        "trans": ["错误的"],
+        "usphone": "ˌɪnkəˈrekt",
+        "ukphone": "ˌɪnkəˈrekt"
     },
     {
         "name": "thorough",
-        "trans": ["彻底的"]
+        "trans": ["彻底的"],
+        "usphone": "ˈθɜːroʊ",
+        "ukphone": "ˈθʌrə"
     },
     {
         "name": "definition",
-        "trans": ["定义"]
+        "trans": ["定义"],
+        "usphone": "ˌdefɪˈnɪʃn",
+        "ukphone": "ˌdefɪˈnɪʃn"
     },
     {
         "name": "connective",
@@ -109,147 +161,219 @@
     },
     {
         "name": "solution",
-        "trans": ["解决方案"]
+        "trans": ["解决方案"],
+        "usphone": "səˈluːʃn",
+        "ukphone": "səˈluːʃn"
     },
     {
         "name": "leisure",
-        "trans": ["闲暇"]
+        "trans": ["闲暇"],
+        "usphone": "ˈliːʒər",
+        "ukphone": "ˈleʒə"
     },
     {
         "name": "decisive",
-        "trans": ["果断的"]
+        "trans": ["果断的"],
+        "usphone": "dɪˈsaɪsɪv",
+        "ukphone": "dɪˈsaɪsɪv"
     },
     {
         "name": "ambitious",
-        "trans": ["野心勃勃的"]
+        "trans": ["野心勃勃的"],
+        "usphone": "æmˈbɪʃəs",
+        "ukphone": "æmˈbɪʃəs"
     },
     {
         "name": "specialised",
-        "trans": ["专业的"]
+        "trans": ["专业的"],
+        "usphone": "'speʃəlaɪzd",
+        "ukphone": "'speʃəlaɪzd"
     },
     {
         "name": "observe",
-        "trans": ["观察"]
+        "trans": ["观察"],
+        "usphone": "əbˈzɜːrv",
+        "ukphone": "əbˈzɜːv"
     },
     {
         "name": "dominance",
-        "trans": ["支配"]
+        "trans": ["支配"],
+        "usphone": "ˈdɑːmɪnəns",
+        "ukphone": "ˈdɒmɪnəns"
     },
     {
         "name": "stick",
-        "trans": ["刺"]
+        "trans": ["刺"],
+        "usphone": "stɪk",
+        "ukphone": "stɪk"
     },
     {
         "name": "imaginable",
-        "trans": ["可想象的"]
+        "trans": ["可想象的"],
+        "usphone": "ɪˈmædʒɪnəbl",
+        "ukphone": "ɪˈmædʒɪnəbl"
     },
     {
         "name": "worthy",
-        "trans": ["值得的"]
+        "trans": ["值得的"],
+        "usphone": "ˈwɜːrði",
+        "ukphone": "ˈwɜːði"
     },
     {
         "name": "interpersonal",
-        "trans": ["人际的"]
+        "trans": ["人际的"],
+        "usphone": "ˌɪntərˈpɜːrsənl",
+        "ukphone": "ˌɪntəˈpɜːsənl"
     },
     {
         "name": "accessible",
-        "trans": ["可接近的"]
+        "trans": ["可接近的"],
+        "usphone": "əkˈsesəbl",
+        "ukphone": "əkˈsesəbl"
     },
     {
         "name": "regrettable",
-        "trans": ["令人遗憾的"]
+        "trans": ["令人遗憾的"],
+        "usphone": "rɪˈɡretəbl",
+        "ukphone": "rɪˈɡretəbl"
     },
     {
         "name": "wind",
-        "trans": ["风"]
+        "trans": ["风"],
+        "usphone": "wɪnd",
+        "ukphone": "wɪnd"
     },
     {
         "name": "economics",
-        "trans": ["经济学"]
+        "trans": ["经济学"],
+        "usphone": "ˌiːkəˈnɑːmɪks",
+        "ukphone": "ˌiːkəˈnɒmɪks"
     },
     {
         "name": "postgraduate",
-        "trans": ["研究生"]
+        "trans": ["研究生"],
+        "usphone": "ˌpoʊstˈɡrædʒuət",
+        "ukphone": "ˌpəʊstˈɡrædʒuət"
     },
     {
         "name": "management",
-        "trans": ["管理"]
+        "trans": ["管理"],
+        "usphone": "ˈmænɪdʒmənt",
+        "ukphone": "ˈmænɪdʒmənt"
     },
     {
         "name": "adviser",
-        "trans": ["顾问"]
+        "trans": ["顾问"],
+        "usphone": "ədˈvaɪzər",
+        "ukphone": "ədˈvaɪzə"
     },
     {
         "name": "folder",
-        "trans": ["文件夹"]
+        "trans": ["文件夹"],
+        "usphone": "ˈfoʊldər",
+        "ukphone": "ˈfəʊldə"
     },
     {
         "name": "identify",
-        "trans": ["辨认出"]
+        "trans": ["辨认出"],
+        "usphone": "aɪˈdentɪfaɪ",
+        "ukphone": "aɪˈdentɪfaɪ"
     },
     {
         "name": "worksheet",
-        "trans": ["练习册"]
+        "trans": ["练习册"],
+        "usphone": "ˈwɜːrkʃiːt",
+        "ukphone": "ˈwɜːkʃiːt"
     },
     {
         "name": "access",
-        "trans": ["接近"]
+        "trans": ["接近"],
+        "usphone": "ˈækses",
+        "ukphone": "ˈækses"
     },
     {
         "name": "profit",
-        "trans": ["利益"]
+        "trans": ["利益"],
+        "usphone": "ˈprɑːfɪt",
+        "ukphone": "ˈprɒfɪt"
     },
     {
         "name": "cultivate",
-        "trans": ["培养"]
+        "trans": ["培养"],
+        "usphone": "ˈkʌltɪveɪt",
+        "ukphone": "ˈkʌltɪveɪt"
     },
     {
         "name": "highlight",
-        "trans": ["精彩部分"]
+        "trans": ["精彩部分"],
+        "usphone": "ˈhaɪlaɪt",
+        "ukphone": "ˈhaɪlaɪt"
     },
     {
         "name": "diploma",
-        "trans": ["文凭"]
+        "trans": ["文凭"],
+        "usphone": "dɪˈploʊmə",
+        "ukphone": "dɪˈpləʊmə"
     },
     {
         "name": "tutorial",
-        "trans": ["指导"]
+        "trans": ["指导"],
+        "usphone": "tuːˈtɔːriəl",
+        "ukphone": "tjuːˈtɔːriəl"
     },
     {
         "name": "assessment",
-        "trans": ["评定"]
+        "trans": ["评定"],
+        "usphone": "əˈsesmənt",
+        "ukphone": "əˈsesmənt"
     },
     {
         "name": "brand",
-        "trans": ["牌子"]
+        "trans": ["牌子"],
+        "usphone": "brænd",
+        "ukphone": "brænd"
     },
     {
         "name": "image",
-        "trans": ["图像"]
+        "trans": ["图像"],
+        "usphone": "ˈɪmɪdʒ",
+        "ukphone": "ˈɪmɪdʒ"
     },
     {
         "name": "residential",
-        "trans": ["住宅的"]
+        "trans": ["住宅的"],
+        "usphone": "ˌrezɪˈdenʃl",
+        "ukphone": "ˌrezɪˈdenʃl"
     },
     {
         "name": "intimacy",
-        "trans": ["亲密行为"]
+        "trans": ["亲密行为"],
+        "usphone": "ˈɪntɪməsi",
+        "ukphone": "ˈɪntɪməsi"
     },
     {
         "name": "inappropriate",
-        "trans": ["不合适的"]
+        "trans": ["不合适的"],
+        "usphone": "ˌɪnəˈproʊpriət",
+        "ukphone": "ˌɪnəˈprəʊpriət"
     },
     {
         "name": "underline",
-        "trans": ["强调"]
+        "trans": ["强调"],
+        "usphone": "ˌʌndərˈlaɪn",
+        "ukphone": "ˌʌndəˈlaɪn"
     },
     {
         "name": "analyse",
-        "trans": ["分析"]
+        "trans": ["分析"],
+        "usphone": "ˈænəlaɪz",
+        "ukphone": "ˈænəlaɪz"
     },
     {
         "name": "quote",
-        "trans": ["引述"]
+        "trans": ["引述"],
+        "usphone": "kwoʊt",
+        "ukphone": "kwəʊt"
     },
     {
         "name": "sub-topic",
@@ -257,58 +381,86 @@
     },
     {
         "name": "frustrated",
-        "trans": ["挫败的"]
+        "trans": ["挫败的"],
+        "usphone": "ˈfrʌstreɪtɪd",
+        "ukphone": "frʌˈstreɪtɪd"
     },
     {
         "name": "premise",
-        "trans": ["前提"]
+        "trans": ["前提"],
+        "usphone": "ˈpremɪs",
+        "ukphone": "ˈpremɪs"
     },
     {
         "name": "intelligent",
-        "trans": ["聪明的"]
+        "trans": ["聪明的"],
+        "usphone": "ɪnˈtelɪdʒənt",
+        "ukphone": "ɪnˈtelɪdʒənt"
     },
     {
         "name": "sector",
-        "trans": ["部门"]
+        "trans": ["部门"],
+        "usphone": "ˈsektər",
+        "ukphone": "ˈsektə"
     },
     {
         "name": "transcription",
-        "trans": ["抄写"]
+        "trans": ["抄写"],
+        "usphone": "ˌtrænˈskrɪpʃən",
+        "ukphone": "trænsˈkrɪpʃᵊn"
     },
     {
         "name": "chimpanzee",
-        "trans": ["黑猩猩"]
+        "trans": ["黑猩猩"],
+        "usphone": "ˌtʃɪmpænˈziː",
+        "ukphone": "ˌtʃɪmpænˈziː"
     },
     {
         "name": "imitate",
-        "trans": ["模仿"]
+        "trans": ["模仿"],
+        "usphone": "ˈɪmɪteɪt",
+        "ukphone": "ˈɪmɪteɪt"
     },
     {
         "name": "nutshell",
-        "trans": ["坚果的外壳"]
+        "trans": ["坚果的外壳"],
+        "usphone": "ˈnʌtʃel",
+        "ukphone": "ˈnʌtʃel"
     },
     {
         "name": "invalid",
-        "trans": ["无效的"]
+        "trans": ["无效的"],
+        "usphone": "ɪnˈvælɪd",
+        "ukphone": "ɪnˈvælɪd"
     },
     {
         "name": "ability",
-        "trans": ["能力"]
+        "trans": ["能力"],
+        "usphone": "əˈbɪləti",
+        "ukphone": "əˈbɪləti"
     },
     {
         "name": "leadership",
-        "trans": ["领导能力"]
+        "trans": ["领导能力"],
+        "usphone": "ˈliːdərʃɪp",
+        "ukphone": "ˈliːdəʃɪp"
     },
     {
         "name": "majority",
-        "trans": ["多数"]
+        "trans": ["多数"],
+        "usphone": "məˈdʒɔːrəti",
+        "ukphone": "məˈdʒɒrəti"
     },
     {
         "name": "seat belt",
-        "trans": ["安全带"]
+        "trans": ["安全带"],
+        "usphone": "ˈsiːt belt",
+        "ukphone": "ˈsiːt belt"
     },
     {
         "name": "theory",
-        "trans": ["理论"]
+        "trans": ["理论"],
+        "usphone": "ˈθiːəri",
+        "ukphone": "ˈθɪəri"
     }
 ]

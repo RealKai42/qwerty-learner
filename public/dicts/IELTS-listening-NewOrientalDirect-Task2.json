@@ -3,13 +3,17 @@
         "name": "dictionary",
         "trans": [
             "n. 词典"
-        ]
+        ],
+        "usphone": "ˈdɪkʃəneri",
+        "ukphone": "ˈdɪkʃənri"
     },
     {
         "name": "encyclopedia",
         "trans": [
             "n. 百科全书"
-        ]
+        ],
+        "usphone": "ɪnˌsaɪkləˈpiːdiə",
+        "ukphone": "ɪnˌsaɪkləˈpiːdiə"
     },
     {
         "name": "reference book",
@@ -21,133 +25,177 @@
         "name": "textbook",
         "trans": [
             "n. 课本"
-        ]
+        ],
+        "usphone": "ˈtekstbʊk",
+        "ukphone": "ˈtekstbʊk"
     },
     {
         "name": "handout",
         "trans": [
             "n. 讲义"
-        ]
+        ],
+        "usphone": "ˈhændaʊt",
+        "ukphone": "ˈhændaʊt"
     },
     {
         "name": "paper",
         "trans": [
             "n. 论文"
-        ]
+        ],
+        "usphone": "ˈpeɪpər",
+        "ukphone": "ˈpeɪpə"
     },
     {
         "name": "online",
         "trans": [
             "adj. 在线的"
-        ]
+        ],
+        "usphone": "ˌɑːnˈlaɪn",
+        "ukphone": "ˌɒnˈlaɪn"
     },
     {
         "name": "internet",
         "trans": [
             "n. 互联网"
-        ]
+        ],
+        "usphone": "ˈɪntərnet",
+        "ukphone": "ˈɪntənet"
     },
     {
         "name": "database",
         "trans": [
             "n. 数据库"
-        ]
+        ],
+        "usphone": "ˈdeɪtəbeɪs",
+        "ukphone": "ˈdeɪtəbeɪs"
     },
     {
         "name": "digital",
         "trans": [
             "adj. 电子的，数码的"
-        ]
+        ],
+        "usphone": "ˈdɪdʒɪtl",
+        "ukphone": "ˈdɪdʒɪtl"
     },
     {
         "name": "physical",
         "trans": [
             "adj. 实体的"
-        ]
+        ],
+        "usphone": "ˈfɪzɪkl",
+        "ukphone": "ˈfɪzɪkl"
     },
     {
         "name": "video",
         "trans": [
             "n. 视频"
-        ]
+        ],
+        "usphone": "ˈvɪdioʊ",
+        "ukphone": "ˈvɪdiəʊ"
     },
     {
         "name": "CD-ROM",
         "trans": [
             "n. 只读光盘"
-        ]
+        ],
+        "usphone": "ˌsiː diː ˈrɑːm",
+        "ukphone": "ˌsiː diː ˈrɒm"
     },
     {
         "name": "DVD",
         "trans": [
             "n. 数字化视频光盘"
-        ]
+        ],
+        "usphone": "ˌdiː viː ˈdiː",
+        "ukphone": "ˌdiː viː ˈdiː"
     },
     {
         "name": "periodical",
         "trans": [
             "n. 期刊"
-        ]
+        ],
+        "usphone": "ˌpɪriˈɑːdɪkl",
+        "ukphone": "ˌpɪəriˈɒdɪkl"
     },
     {
         "name": "journal",
         "trans": [
             "n. 学报"
-        ]
+        ],
+        "usphone": "ˈdʒɜːrnl",
+        "ukphone": "ˈdʒɜːnl"
     },
     {
         "name": "current",
         "trans": [
             "adj. 现在的"
-        ]
+        ],
+        "usphone": "ˈkɜːrənt",
+        "ukphone": "ˈkʌrənt"
     },
     {
         "name": "back",
         "trans": [
             "adj. 过去的"
-        ]
+        ],
+        "usphone": "bæk",
+        "ukphone": "bæk"
     },
     {
         "name": "issue",
         "trans": [
             "n. 刊物"
-        ]
+        ],
+        "usphone": "ˈɪʃuː",
+        "ukphone": "ˈɪʃuː"
     },
     {
         "name": "leaflet",
         "trans": [
             "n. 传单"
-        ]
+        ],
+        "usphone": "ˈliːflət",
+        "ukphone": "ˈliːflət"
     },
     {
         "name": "booklet",
         "trans": [
             "n. 小册子"
-        ]
+        ],
+        "usphone": "ˈbʊklət",
+        "ukphone": "ˈbʊklət"
     },
     {
         "name": "magazine",
         "trans": [
             "n. 杂志"
-        ]
+        ],
+        "usphone": "ˈmæɡəziːn",
+        "ukphone": "ˌmæɡəˈziːn"
     },
     {
         "name": "newspaper",
         "trans": [
             "n. 报纸"
-        ]
+        ],
+        "usphone": "ˈnuːzpeɪpər",
+        "ukphone": "ˈnjuːzpeɪpə(r)"
     },
     {
         "name": "novel",
         "trans": [
             "n. 小说"
-        ]
+        ],
+        "usphone": "ˈnɑːvl",
+        "ukphone": "ˈnɒvl"
     },
     {
         "name": "fiction",
         "trans": [
             "n. 虚构小说"
-        ]
+        ],
+        "usphone": "ˈfɪkʃn",
+        "ukphone": "ˈfɪkʃn"
     },
     {
         "name": "non - fiction",
@@ -160,7 +208,9 @@
         "trans": [
             "n. 询问，调查",
             "也作 inquiry"
-        ]
+        ],
+        "usphone": "ˈɪnkwəri",
+        "ukphone": "ɪnˈkwaɪəri"
     },
     {
         "name": "delivery desk",
@@ -172,14 +222,18 @@
         "name": "circulation desk",
         "trans": [
             "n. 还书处"
-        ]
+        ],
+        "usphone": "ˈsɜrkjəˌleɪʃən dɛsk",
+        "ukphone": "ˌsɜːkjəˈleɪʃᵊn dɛsk"
     },
     {
         "name": "open shelf",
         "trans": [
             "n. 开架",
             "adj. 开架的"
-        ]
+        ],
+        "usphone": "ˈoʊpən ʃɛlf",
+        "ukphone": "ˈəʊpᵊn ʃɛlf"
     },
     {
         "name": "closed shelf",
@@ -193,12 +247,16 @@
         "trans": [
             "n. 影印本",
             "v. 复印"
-        ]
+        ],
+        "usphone": "ˈfoʊtoʊkɑːpi",
+        "ukphone": "ˈfəʊtəʊkɒpi"
     },
     {
         "name": "scanner",
         "trans": [
             "n. 扫描仪"
-        ]
+        ],
+        "usphone": "ˈskænər",
+        "ukphone": "ˈskænə(r)"
     }
 ]

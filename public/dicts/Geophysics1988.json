@@ -9,7 +9,9 @@
         "name": "seismology",
         "trans": [
             "地震学"
-        ]
+        ],
+        "usphone": "saɪzˈmɑːlədʒi",
+        "ukphone": "saɪzˈmɒlədʒi"
     },
     {
         "name": "historical seismology",
@@ -141,7 +143,9 @@
         "name": "earthquake",
         "trans": [
             "地震"
-        ]
+        ],
+        "usphone": "ˈɜːrθkweɪk",
+        "ukphone": "ˈɜːθkweɪk"
     },
     {
         "name": "moonquake",
@@ -297,7 +301,9 @@
         "name": "aftershock",
         "trans": [
             "余震"
-        ]
+        ],
+        "usphone": "ˈæftərʃɑːk",
+        "ukphone": "ˈɑːftəʃɒk"
     },
     {
         "name": "pseudo-aftershock",
@@ -873,7 +879,9 @@
         "name": "impetus",
         "trans": [
             "锐始"
-        ]
+        ],
+        "usphone": "ˈɪmpɪtəs",
+        "ukphone": "ˈɪmpɪtəs"
     },
     {
         "name": "emersio",
@@ -951,7 +959,9 @@
         "name": "coda",
         "trans": [
             "尾波"
-        ]
+        ],
+        "usphone": "ˈkoʊdə",
+        "ukphone": "ˈkəʊdə"
     },
     {
         "name": "seismic sounding",
@@ -1287,7 +1297,9 @@
         "name": "cusp",
         "trans": [
             "尖点"
-        ]
+        ],
+        "usphone": "kʌsp",
+        "ukphone": "kʌsp"
     },
     {
         "name": "Cagniard method",
@@ -1551,7 +1563,9 @@
         "name": "retrograde",
         "trans": [
             "倒转"
-        ]
+        ],
+        "usphone": "ˈretrəɡreɪd",
+        "ukphone": "ˈretrəɡreɪd"
     },
     {
         "name": "symmetrical mode",
@@ -1983,7 +1997,9 @@
         "name": "rake",
         "trans": [
             "滑动角"
-        ]
+        ],
+        "usphone": "reɪk",
+        "ukphone": "reɪk"
     },
     {
         "name": "multiple earthquake",
@@ -2157,7 +2173,9 @@
         "name": "precursor",
         "trans": [
             "前兆"
-        ]
+        ],
+        "usphone": "priˈkɜːrsər",
+        "ukphone": "priˈkɜːsə(r)"
     },
     {
         "name": "seismicity pattern",
@@ -2361,13 +2379,17 @@
         "name": "Earth",
         "trans": [
             "地球"
-        ]
+        ],
+        "usphone": "ɜːθ",
+        "ukphone": "ɜːθ"
     },
     {
         "name": "crust",
         "trans": [
             "地壳"
-        ]
+        ],
+        "usphone": "krʌst",
+        "ukphone": "krʌst"
     },
     {
         "name": "Mohorovi?i? discontinuity, M discontinuity,Moho",
@@ -2379,7 +2401,9 @@
         "name": "mantle",
         "trans": [
             "地幔"
-        ]
+        ],
+        "usphone": "ˈmæntl",
+        "ukphone": "ˈmæntl"
     },
     {
         "name": "upper mantle",
@@ -2427,7 +2451,9 @@
         "name": "lithosphere",
         "trans": [
             "岩石层"
-        ]
+        ],
+        "usphone": "ˈlɪθəsfɪr",
+        "ukphone": "ˈlɪθəʊsfɪə"
     },
     {
         "name": "asthenosohere",
@@ -2643,7 +2669,9 @@
         "name": "gravity",
         "trans": [
             "重力"
-        ]
+        ],
+        "usphone": "ˈɡrævəti",
+        "ukphone": "ˈɡrævəti"
     },
     {
         "name": "gravity acceleration",
@@ -2973,7 +3001,9 @@
         "name": "susceptibility",
         "trans": [
             "磁化率"
-        ]
+        ],
+        "usphone": "səˌseptəˈbɪləti",
+        "ukphone": "səˌseptəˈbɪləti"
     },
     {
         "name": "primary magnetization",
@@ -4251,7 +4281,9 @@
         "name": "stiffness",
         "trans": [
             "劲度"
-        ]
+        ],
+        "usphone": "ˈstɪfnəs",
+        "ukphone": "ˈstɪfnəs"
     },
     {
         "name": "stress trajectory",
@@ -4263,7 +4295,9 @@
         "name": "creep",
         "trans": [
             "蠕变"
-        ]
+        ],
+        "usphone": "krip",
+        "ukphone": "kriːp"
     },
     {
         "name": "transient creep",
@@ -4389,13 +4423,17 @@
         "name": "seismometer",
         "trans": [
             "地震计"
-        ]
+        ],
+        "usphone": "saɪzˈmɑːmətər",
+        "ukphone": "saɪzˈmɒmɪtə(r)"
     },
     {
         "name": "seismograph",
         "trans": [
             "地震仪"
-        ]
+        ],
+        "usphone": "ˈsaɪzməɡræf",
+        "ukphone": "ˈsaɪzməɡrɑːf"
     },
     {
         "name": "electromagnetic seismograph",
@@ -4905,13 +4943,17 @@
         "name": "profile",
         "trans": [
             "剖面"
-        ]
+        ],
+        "usphone": "ˈproʊfaɪl",
+        "ukphone": "ˈprəʊfaɪl"
     },
     {
         "name": "section",
         "trans": [
             "断面"
-        ]
+        ],
+        "usphone": "ˈsekʃn",
+        "ukphone": "ˈsekʃn"
     },
     {
         "name": "profile map",
@@ -4941,7 +4983,9 @@
         "name": "data processing",
         "trans": [
             "数据处理"
-        ]
+        ],
+        "usphone": "ˈdeɪtə ˈprɑsɛsɪŋ",
+        "ukphone": "ˈdeɪtə ˈprəʊsɛsɪŋ"
     },
     {
         "name": "data interpretation",
@@ -5649,7 +5693,9 @@
         "name": "offset",
         "trans": [
             "偏移距"
-        ]
+        ],
+        "usphone": "ˈɔːfset",
+        "ukphone": "ˈɒfset"
     },
     {
         "name": "time [record] section",
@@ -5709,7 +5755,9 @@
         "name": "streamer",
         "trans": [
             "海洋地震拖缆"
-        ]
+        ],
+        "usphone": "ˈstriːmə(r)",
+        "ukphone": "ˈstriːmə(r)"
     },
     {
         "name": "bay cable",
@@ -5733,7 +5781,9 @@
         "name": "spread",
         "trans": [
             "[检波器]排列"
-        ]
+        ],
+        "usphone": "spred",
+        "ukphone": "spred"
     },
     {
         "name": "layout, recording geometry",
@@ -5745,7 +5795,9 @@
         "name": "ringing",
         "trans": [
             "鸣震"
-        ]
+        ],
+        "usphone": "'rɪŋɪŋ",
+        "ukphone": "'rɪŋɪŋ"
     },
     {
         "name": "side swipe",
@@ -5781,7 +5833,9 @@
         "name": "mixer",
         "trans": [
             "混波器"
-        ]
+        ],
+        "usphone": "ˈmɪksər",
+        "ukphone": "ˈmɪksə(r)"
     },
     {
         "name": "multiple coverage",
@@ -5811,7 +5865,9 @@
         "name": "mute",
         "trans": [
             "消减[噪声]"
-        ]
+        ],
+        "usphone": "mjuːt",
+        "ukphone": "mjuːt"
     },
     {
         "name": "dynamic equalization",
@@ -5853,7 +5909,9 @@
         "name": "migration",
         "trans": [
             "偏移"
-        ]
+        ],
+        "usphone": "maɪˈɡreɪʃn",
+        "ukphone": "maɪˈɡreɪʃn"
     },
     {
         "name": "migration velocity analysis",
@@ -6147,7 +6205,9 @@
         "name": "swath",
         "trans": [
             "测线束法"
-        ]
+        ],
+        "usphone": "sweð",
+        "ukphone": "swɒθ"
     },
     {
         "name": "inline",
@@ -6255,7 +6315,9 @@
         "name": "log",
         "trans": [
             "测井图"
-        ]
+        ],
+        "usphone": "lɔːɡ",
+        "ukphone": "lɒɡ"
     },
     {
         "name": "electrical logging",

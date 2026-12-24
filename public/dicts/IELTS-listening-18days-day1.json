@@ -1,11 +1,15 @@
 [
     {
         "name": "beginner",
-        "trans": ["n. 初学者"]
+        "trans": ["n. 初学者"],
+        "usphone": "bɪˈɡɪnər",
+        "ukphone": "bɪˈɡɪnə"
     },
     {
         "name": "account",
-        "trans": ["n. 账户"]
+        "trans": ["n. 账户"],
+        "usphone": "əˈkaʊnt",
+        "ukphone": "əˈkaʊnt"
     },
     {
         "name": "leather shoes",
@@ -13,103 +17,153 @@
     },
     {
         "name": "garage",
-        "trans": ["n. 车库"]
+        "trans": ["n. 车库"],
+        "usphone": "ɡəˈrɑːʒ",
+        "ukphone": "ˈɡærɑːʒ"
     },
     {
         "name": "wheel",
-        "trans": ["n. 轮子"]
+        "trans": ["n. 轮子"],
+        "usphone": "wiːl",
+        "ukphone": "wiːl"
     },
     {
         "name": "moderate",
-        "trans": ["adj. 温和的：适度的"]
+        "trans": ["adj. 温和的：适度的"],
+        "usphone": "ˈmɑːdərət",
+        "ukphone": "ˈmɒdərət"
     },
     {
         "name": "waterfall",
-        "trans": ["n. 瀑布"]
+        "trans": ["n. 瀑布"],
+        "usphone": "ˈwɔːtərfɔːl",
+        "ukphone": "ˈwɔːtəfɔːl"
     },
     {
         "name": "express",
-        "trans": ["n. 快递"]
+        "trans": ["n. 快递"],
+        "usphone": "ɪkˈspres",
+        "ukphone": "ɪkˈspres"
     },
     {
         "name": "code",
-        "trans": ["n. 代码编码"]
+        "trans": ["n. 代码编码"],
+        "usphone": "koʊd",
+        "ukphone": "kəʊd"
     },
     {
         "name": "avenue",
-        "trans": ["n. （南北向）街道"]
+        "trans": ["n. （南北向）街道"],
+        "usphone": "ˈævənuː",
+        "ukphone": "ˈævənjuː"
     },
     {
         "name": "drama",
-        "trans": ["n. 戏剧"]
+        "trans": ["n. 戏剧"],
+        "usphone": "ˈdrɑːmə",
+        "ukphone": "ˈdrɑːmə"
     },
     {
         "name": "gas",
-        "trans": ["n. 气体"]
+        "trans": ["n. 气体"],
+        "usphone": "ɡæs",
+        "ukphone": "ɡæs"
     },
     {
         "name": "fluent",
-        "trans": ["adj. 流畅的"]
+        "trans": ["adj. 流畅的"],
+        "usphone": "ˈfluːənt",
+        "ukphone": "ˈfluːənt"
     },
     {
         "name": "shower",
-        "trans": ["n. 淋浴"]
+        "trans": ["n. 淋浴"],
+        "usphone": "ˈʃaʊər",
+        "ukphone": "ˈʃaʊə"
     },
     {
         "name": "minibus",
-        "trans": ["n. 面包车"]
+        "trans": ["n. 面包车"],
+        "usphone": "ˈmɪnibʌs",
+        "ukphone": "ˈmɪnibʌs"
     },
     {
         "name": "plant",
-        "trans": ["n. 工厂"]
+        "trans": ["n. 工厂"],
+        "usphone": "plænt",
+        "ukphone": "plɑːnt"
     },
     {
         "name": "transit",
-        "trans": ["n. 运送"]
+        "trans": ["n. 运送"],
+        "usphone": "ˈtrænzɪt",
+        "ukphone": "ˈtrænzɪt"
     },
     {
         "name": "cookery",
-        "trans": ["n. 烹饪"]
+        "trans": ["n. 烹饪"],
+        "usphone": "ˈkʊkəri",
+        "ukphone": "ˈkʊkəri"
     },
     {
         "name": "cinema",
-        "trans": ["n. 电影：电影院"]
+        "trans": ["n. 电影：电影院"],
+        "usphone": "ˈsɪnəmə",
+        "ukphone": "ˈsɪnəmə"
     },
     {
         "name": "tank",
-        "trans": ["n. 坦克；水槽；水池"]
+        "trans": ["n. 坦克；水槽；水池"],
+        "usphone": "tæŋk",
+        "ukphone": "tæŋk"
     },
     {
         "name": "enjoyable",
-        "trans": ["adj. 快乐的：有乐趣"]
+        "trans": ["adj. 快乐的：有乐趣"],
+        "usphone": "ɪnˈdʒɔɪəbl",
+        "ukphone": "ɪnˈdʒɔɪəbl"
     },
     {
         "name": "warehouse",
-        "trans": ["n. 仓库"]
+        "trans": ["n. 仓库"],
+        "usphone": "ˈwerhaʊs",
+        "ukphone": "ˈweəhaʊs"
     },
     {
         "name": "yoga",
-        "trans": ["n. 瑜伽"]
+        "trans": ["n. 瑜伽"],
+        "usphone": "ˈjoʊɡə",
+        "ukphone": "ˈjəʊɡə"
     },
     {
         "name": "mat",
-        "trans": ["n. 垫子"]
+        "trans": ["n. 垫子"],
+        "usphone": "mæt",
+        "ukphone": "mæt"
     },
     {
         "name": "Asian",
-        "trans": ["n. 亚洲人"]
+        "trans": ["n. 亚洲人"],
+        "usphone": "ˈeɪʒ(ə)n",
+        "ukphone": "ˈeɪʒ(ə)n"
     },
     {
         "name": "knife",
-        "trans": ["n. 刀子"]
+        "trans": ["n. 刀子"],
+        "usphone": "naɪf",
+        "ukphone": "naɪf"
     },
     {
         "name": "container",
-        "trans": ["n. 集装箱：容器"]
+        "trans": ["n. 集装箱：容器"],
+        "usphone": "kənˈteɪnər",
+        "ukphone": "kənˈteɪnə"
     },
     {
         "name": "mirror",
-        "trans": ["n. 镜子"]
+        "trans": ["n. 镜子"],
+        "usphone": "ˈmɪrər",
+        "ukphone": "ˈmɪrə(r)"
     },
     {
         "name": "first aid",
@@ -117,159 +171,237 @@
     },
     {
         "name": "campaign",
-        "trans": ["n. 活动"]
+        "trans": ["n. 活动"],
+        "usphone": "kæmˈpeɪn",
+        "ukphone": "kæmˈpeɪn"
     },
     {
         "name": "conference",
-        "trans": ["n. 会议，协商"]
+        "trans": ["n. 会议，协商"],
+        "usphone": "ˈkɑːnfərəns",
+        "ukphone": "ˈkɒnfərəns"
     },
     {
         "name": "limited",
-        "trans": ["adj. 有限的"]
+        "trans": ["adj. 有限的"],
+        "usphone": "ˈlɪmɪtɪd",
+        "ukphone": "ˈlɪmɪtɪd"
     },
     {
         "name": "exterior",
-        "trans": ["adj. 外部的"]
+        "trans": ["adj. 外部的"],
+        "usphone": "ɪkˈstɪriər",
+        "ukphone": "ɪkˈstɪəriə(r)"
     },
     {
         "name": "basis",
-        "trans": ["n. 基础"]
+        "trans": ["n. 基础"],
+        "usphone": "ˈbeɪsɪs",
+        "ukphone": "ˈbeɪsɪs"
     },
     {
         "name": "internet",
-        "trans": ["n. 因特网"]
+        "trans": ["n. 因特网"],
+        "usphone": "ˈɪntərnet",
+        "ukphone": "ˈɪntənet"
     },
     {
         "name": "resume",
-        "trans": ["n. 履历，简历"]
+        "trans": ["n. 履历，简历"],
+        "usphone": "rɪˈzuːm",
+        "ukphone": "rɪˈzjuːm"
     },
     {
         "name": "type",
-        "trans": ["n. 类型"]
+        "trans": ["n. 类型"],
+        "usphone": "taɪp",
+        "ukphone": "taɪp"
     },
     {
         "name": "layout",
-        "trans": ["n. 布局"]
+        "trans": ["n. 布局"],
+        "usphone": "ˈleɪaʊt",
+        "ukphone": "ˈleɪaʊt"
     },
     {
         "name": "correction",
-        "trans": ["n. 改正，修正"]
+        "trans": ["n. 改正，修正"],
+        "usphone": "kəˈrekʃn",
+        "ukphone": "kəˈrekʃn"
     },
     {
         "name": "experience",
-        "trans": ["n. 经验"]
+        "trans": ["n. 经验"],
+        "usphone": "ɪkˈspɪriəns",
+        "ukphone": "ɪkˈspɪəriəns"
     },
     {
         "name": "avoid",
-        "trans": ["v. 避免"]
+        "trans": ["v. 避免"],
+        "usphone": "əˈvɔɪd",
+        "ukphone": "əˈvɔɪd"
     },
     {
         "name": "bakery",
-        "trans": ["n. 面包店"]
+        "trans": ["n. 面包店"],
+        "usphone": "ˈbeɪkəri",
+        "ukphone": "ˈbeɪkəri"
     },
     {
         "name": "reference",
-        "trans": ["n. 参考"]
+        "trans": ["n. 参考"],
+        "usphone": "ˈrefrəns",
+        "ukphone": "ˈrefrəns"
     },
     {
         "name": "agency",
-        "trans": ["n. 代理"]
+        "trans": ["n. 代理"],
+        "usphone": "ˈeɪdʒənsi",
+        "ukphone": "ˈeɪdʒənsi"
     },
     {
         "name": "manufacture",
-        "trans": ["v. 制造"]
+        "trans": ["v. 制造"],
+        "usphone": "ˌmænjuˈfæktʃər",
+        "ukphone": "ˌmænjuˈfæktʃə"
     },
     {
         "name": "tutor",
-        "trans": ["n. 导师"]
+        "trans": ["n. 导师"],
+        "usphone": "ˈtuːtər",
+        "ukphone": "ˈtjuːtə(r)"
     },
     {
         "name": "kid",
-        "trans": ["n. 小孩子"]
+        "trans": ["n. 小孩子"],
+        "usphone": "kɪd",
+        "ukphone": "kɪd"
     },
     {
         "name": "example",
-        "trans": ["n. 例子"]
+        "trans": ["n. 例子"],
+        "usphone": "ɪɡˈzæmpl",
+        "ukphone": "ɪɡˈzɑːmpl"
     },
     {
         "name": "private",
-        "trans": ["adj. 私人的"]
+        "trans": ["adj. 私人的"],
+        "usphone": "ˈpraɪvət",
+        "ukphone": "ˈpraɪvət"
     },
     {
         "name": "screen",
-        "trans": ["n. 屏幕"]
+        "trans": ["n. 屏幕"],
+        "usphone": "skrin",
+        "ukphone": "skriːn"
     },
     {
         "name": "manager",
-        "trans": ["n. 经理"]
+        "trans": ["n. 经理"],
+        "usphone": "ˈmænɪdʒər",
+        "ukphone": "ˈmænɪdʒə(r)"
     },
     {
         "name": "choice",
-        "trans": ["n. 选择"]
+        "trans": ["n. 选择"],
+        "usphone": "tʃɔɪs",
+        "ukphone": "tʃɔɪs"
     },
     {
         "name": "available",
-        "trans": ["adj. 可利用的"]
+        "trans": ["adj. 可利用的"],
+        "usphone": "əˈveɪləbl",
+        "ukphone": "əˈveɪləbl"
     },
     {
         "name": "instruction",
-        "trans": ["n. 说明"]
+        "trans": ["n. 说明"],
+        "usphone": "ɪnˈstrʌkʃn",
+        "ukphone": "ɪnˈstrʌkʃn"
     },
     {
         "name": "freezer",
-        "trans": ["n. 冰箱"]
+        "trans": ["n. 冰箱"],
+        "usphone": "ˈfriːzər",
+        "ukphone": "ˈfriːzə"
     },
     {
         "name": "financial",
-        "trans": ["adj. 金融的"]
+        "trans": ["adj. 金融的"],
+        "usphone": "faɪˈnænʃl",
+        "ukphone": "faɪˈnænʃl"
     },
     {
         "name": "camping",
-        "trans": ["n. 露营度假"]
+        "trans": ["n. 露营度假"],
+        "usphone": "ˈkæmpɪŋ",
+        "ukphone": "ˈkæmpɪŋ"
     },
     {
         "name": "block",
-        "trans": ["n. 街区"]
+        "trans": ["n. 街区"],
+        "usphone": "blɑːk",
+        "ukphone": "blɒk"
     },
     {
         "name": "climbing",
-        "trans": ["n. 爬山"]
+        "trans": ["n. 爬山"],
+        "usphone": "ˈklaɪmɪŋ",
+        "ukphone": "ˈklaɪmɪŋ"
     },
     {
         "name": "free",
-        "trans": ["adj. 免费的"]
+        "trans": ["adj. 免费的"],
+        "usphone": "friː",
+        "ukphone": "friː"
     },
     {
         "name": "view",
-        "trans": ["n. 视野"]
+        "trans": ["n. 视野"],
+        "usphone": "vjuː",
+        "ukphone": "vjuː"
     },
     {
         "name": "include",
-        "trans": ["v. 包括"]
+        "trans": ["v. 包括"],
+        "usphone": "ɪnˈkluːd",
+        "ukphone": "ɪnˈkluːd"
     },
     {
         "name": "cancel",
-        "trans": ["v. 取消"]
+        "trans": ["v. 取消"],
+        "usphone": "ˈkænsl",
+        "ukphone": "ˈkænsl"
     },
     {
         "name": "performer",
-        "trans": ["n. 演奏者"]
+        "trans": ["n. 演奏者"],
+        "usphone": "pərˈfɔːrmər",
+        "ukphone": "pəˈfɔːmə(r)"
     },
     {
         "name": "suitable",
-        "trans": ["adj. 适当的"]
+        "trans": ["adj. 适当的"],
+        "usphone": "ˈsuːtəbl",
+        "ukphone": "ˈsuːtəbl"
     },
     {
         "name": "opera",
-        "trans": ["n. 歌剧院"]
+        "trans": ["n. 歌剧院"],
+        "usphone": "ˈɑːprə",
+        "ukphone": "ˈɒprə"
     },
     {
         "name": "theatre",
-        "trans": ["n. 戏院"]
+        "trans": ["n. 戏院"],
+        "usphone": "ˈθiːətər",
+        "ukphone": "ˈθɪətə"
     },
     {
         "name": "library",
-        "trans": ["n. 图书馆"]
+        "trans": ["n. 图书馆"],
+        "usphone": "ˈlaɪbreri",
+        "ukphone": "ˈlaɪbrəri"
     },
     {
         "name": "townhall",
@@ -277,22 +409,32 @@
     },
     {
         "name": "studio",
-        "trans": ["n. 工作室"]
+        "trans": ["n. 工作室"],
+        "usphone": "ˈstuːdioʊ",
+        "ukphone": "ˈstjuːdiəʊ"
     },
     {
         "name": "interview",
-        "trans": ["v. 采访"]
+        "trans": ["v. 采访"],
+        "usphone": "ˈɪntərvjuː",
+        "ukphone": "ˈɪntəvjuː"
     },
     {
         "name": "select",
-        "trans": ["v. 选择"]
+        "trans": ["v. 选择"],
+        "usphone": "sɪˈlekt",
+        "ukphone": "sɪˈlekt"
     },
     {
         "name": "edit",
-        "trans": ["v. 编辑"]
+        "trans": ["v. 编辑"],
+        "usphone": "ˈedɪt",
+        "ukphone": "ˈedɪt"
     },
     {
         "name": "parking",
-        "trans": ["n. 停车"]
+        "trans": ["n. 停车"],
+        "usphone": "ˈpɑːrkɪŋ",
+        "ukphone": "ˈpɑːkɪŋ"
     }
 ]

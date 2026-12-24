@@ -2035,7 +2035,9 @@
         "name": "bay",
         "trans": [
             "n.海湾"
-        ]
+        ],
+        "usphone": "be",
+        "ukphone": "beɪ"
     },
     {
         "name": "be",
@@ -2321,7 +2323,9 @@
         "name": "bible",
         "trans": [
             "n.圣经"
-        ]
+        ],
+        "usphone": "ˈbaɪbl",
+        "ukphone": "ˈbaɪbl"
     },
     {
         "name": "bicycle",
@@ -3047,7 +3051,9 @@
         "name": "bush",
         "trans": [
             "n.灌木"
-        ]
+        ],
+        "usphone": "bʊʃ",
+        "ukphone": "bʊʃ"
     },
     {
         "name": "business",
@@ -4046,7 +4052,9 @@
         "name": "Christmas",
         "trans": [
             "n.圣诞节🎄"
-        ]
+        ],
+        "usphone": "ˈkrɪsməs",
+        "ukphone": "ˈkrɪsməs"
     },
     {
         "name": "church",
@@ -4068,7 +4076,9 @@
         "name": "cigaret",
         "trans": [
             "n.香烟🚬"
-        ]
+        ],
+        "usphone": "ˌsɪɡəˈret",
+        "ukphone": "ˌsɪɡəˈret"
     },
     {
         "name": "cigarette",
@@ -4698,7 +4708,9 @@
         "name": "Complaint",
         "trans": [
             "n.抱怨"
-        ]
+        ],
+        "usphone": "kəmˈpleɪnt",
+        "ukphone": "kəmˈpleɪnt"
     },
     {
         "name": "complete",
@@ -6641,7 +6653,9 @@
         "trans": [
             "n.对话",
             "也作 dialogue"
-        ]
+        ],
+        "usphone": "ˈdaɪəlɔːɡ",
+        "ukphone": "ˈdaɪəlɒɡ"
     },
     {
         "name": "diamond",
@@ -7583,7 +7597,9 @@
         "name": "earnest",
         "trans": [
             "adj.真诚的"
-        ]
+        ],
+        "usphone": "ˈɜːrnɪst",
+        "ukphone": "ˈɜːnɪst"
     },
     {
         "name": "earth",
@@ -8261,7 +8277,9 @@
         "name": "envelope",
         "trans": [
             "n.信封✉️"
-        ]
+        ],
+        "usphone": "ˈenvəloʊp",
+        "ukphone": "ˈenvələʊp"
     },
     {
         "name": "environment",
@@ -8379,7 +8397,9 @@
         "name": "eve",
         "trans": [
             "n.前夕"
-        ]
+        ],
+        "usphone": "iːv",
+        "ukphone": "iːv"
     },
     {
         "name": "even",
@@ -8834,15 +8854,15 @@
         "trans": [
             "n.&v.出口"
         ],
-        "usphone": "ˈekspɔːrt；ɪkˈ-",
-        "ukphone": "ˈekspɔːt；ɪkˈ-"
+        "usphone": "ɪkˈspɔːrt",
+        "ukphone": "ɪkˈspɔːt"
     },
     {
         "name": "expose",
         "trans": [
             "v.暴露"
         ],
-        "usphone": "ɪk'spoz；ek-",
+        "usphone": "ɪkˈspoʊz",
         "ukphone": "ɪk'spouz"
     },
     {
@@ -9266,14 +9286,18 @@
         "trans": [
             "adj.赞同的",
             "也作 favourable"
-        ]
+        ],
+        "usphone": "ˈfeɪvərəbl",
+        "ukphone": "ˈfeɪvərəb(ə)l"
     },
     {
         "name": "favorite",
         "trans": [
             "adj.最喜欢的",
             "也作 favourite"
-        ]
+        ],
+        "usphone": "ˈfeɪvərɪt",
+        "ukphone": "ˈfeɪvərɪt"
     },
     {
         "name": "fax",
@@ -10279,7 +10303,9 @@
         "name": "Friday",
         "trans": [
             "n.星期五"
-        ]
+        ],
+        "usphone": "ˈfraɪdeɪ",
+        "ukphone": "ˈfraɪdeɪ"
     },
     {
         "name": "friend",
@@ -10382,7 +10408,9 @@
         "trans": [
             "v.履行",
             "也作 fulfill"
-        ]
+        ],
+        "usphone": "fʊlˈfɪl",
+        "ukphone": "fʊlˈfɪl"
     },
     {
         "name": "full",
@@ -10924,7 +10952,9 @@
         "name": "goodbye",
         "trans": [
             "n.再见👋"
-        ]
+        ],
+        "usphone": "ˌɡʊdˈbaɪ",
+        "ukphone": "ˌɡʊdˈbaɪ"
     },
     {
         "name": "goodness",
@@ -11614,7 +11644,9 @@
         "name": "hay",
         "trans": [
             "n.干草"
-        ]
+        ],
+        "usphone": "heɪ",
+        "ukphone": "heɪ"
     },
     {
         "name": "hazard",
@@ -13492,7 +13524,9 @@
         "name": "jeans",
         "trans": [
             "n.牛仔裤👖"
-        ]
+        ],
+        "usphone": "dʒiːnz",
+        "ukphone": "dʒiːnz"
     },
     {
         "name": "jet",
@@ -13514,7 +13548,9 @@
         "name": "job",
         "trans": [
             "n.工作"
-        ]
+        ],
+        "usphone": "dʒɑːb",
+        "ukphone": "dʒɒb"
     },
     {
         "name": "join",
@@ -13696,7 +13732,9 @@
         "name": "key",
         "trans": [
             "n.钥匙🔑;关键"
-        ]
+        ],
+        "usphone": "kiː",
+        "ukphone": "kiː"
     },
     {
         "name": "keyboard",
@@ -13742,7 +13780,9 @@
         "name": "kilogramme",
         "trans": [
             "n.千克"
-        ]
+        ],
+        "usphone": "ˈkɪləɡræm",
+        "ukphone": "ˈkɪləɡræm"
     },
     {
         "name": "kilometer",
@@ -14420,7 +14460,9 @@
         "name": "lie",
         "trans": [
             "v.&n.卧;平躺;说谎;谎言"
-        ]
+        ],
+        "usphone": "laɪ",
+        "ukphone": "laɪ"
     },
     {
         "name": "life",
@@ -14826,7 +14868,9 @@
         "name": "low",
         "trans": [
             "adj.低的"
-        ]
+        ],
+        "usphone": "loʊ",
+        "ukphone": "ləʊ"
     },
     {
         "name": "lower",
@@ -15000,7 +15044,9 @@
         "name": "main",
         "trans": [
             "adj.主要的"
-        ]
+        ],
+        "usphone": "meɪn",
+        "ukphone": "meɪn"
     },
     {
         "name": "mainland",
@@ -15158,7 +15204,9 @@
         "name": "mark",
         "trans": [
             "n.标记"
-        ]
+        ],
+        "usphone": "mɑːrk",
+        "ukphone": "mɑːk"
     },
     {
         "name": "market",
@@ -15436,7 +15484,9 @@
         "name": "media",
         "trans": [
             "n.媒体"
-        ]
+        ],
+        "usphone": "ˈmiːdiə",
+        "ukphone": "ˈmiːdiə"
     },
     {
         "name": "medical",
@@ -17842,7 +17892,9 @@
         "name": "page",
         "trans": [
             "n.页码"
-        ]
+        ],
+        "usphone": "peɪdʒ",
+        "ukphone": "peɪdʒ"
     },
     {
         "name": "painful",
@@ -20056,7 +20108,9 @@
         "name": "punch",
         "trans": [
             "v.打"
-        ]
+        ],
+        "usphone": "pʌntʃ",
+        "ukphone": "pʌntʃ"
     },
     {
         "name": "provoke",
@@ -20790,7 +20844,9 @@
         "name": "recognise",
         "trans": [
             "v.认识到"
-        ]
+        ],
+        "usphone": "ˈrekəɡnaɪz",
+        "ukphone": "ˈrekəɡnaɪz"
     },
     {
         "name": "recommend",
@@ -21660,7 +21716,9 @@
         "name": "resume",
         "trans": [
             "v.&n.重新开始"
-        ]
+        ],
+        "usphone": "rɪˈzuːm",
+        "ukphone": "rɪˈzjuːm"
     },
     {
         "name": "retail",
@@ -22906,7 +22964,9 @@
         "name": "self",
         "trans": [
             "n.自己"
-        ]
+        ],
+        "usphone": "sɛlf",
+        "ukphone": "self"
     },
     {
         "name": "selfish",
@@ -23168,7 +23228,9 @@
         "name": "sex",
         "trans": [
             "n.性别"
-        ]
+        ],
+        "usphone": "seks",
+        "ukphone": "seks"
     },
     {
         "name": "sexual",
@@ -23831,7 +23893,7 @@
         "trans": [
             "adj.有技巧的"
         ],
-        "usphone": "'skilful",
+        "usphone": "ˈskɪlfl",
         "ukphone": "'skɪlfʊl; -f(ə)l"
     },
     {
@@ -24678,7 +24740,9 @@
         "name": "spokesman",
         "trans": [
             "n.代言人"
-        ]
+        ],
+        "usphone": "ˈspoʊksmən",
+        "ukphone": "ˈspəʊksmən"
     },
     {
         "name": "sponsor",
@@ -26164,7 +26228,9 @@
         "name": "tell",
         "trans": [
             "v.告诉;辨别"
-        ]
+        ],
+        "usphone": "tel",
+        "ukphone": "tel"
     },
     {
         "name": "terror",
@@ -27810,7 +27876,9 @@
         "name": "useless",
         "trans": [
             "adj.无用的"
-        ]
+        ],
+        "usphone": "ˈjuːsləs",
+        "ukphone": "ˈjuːsləs"
     },
     {
         "name": "user",

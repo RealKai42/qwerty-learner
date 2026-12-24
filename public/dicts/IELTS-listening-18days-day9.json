@@ -5,35 +5,51 @@
     },
     {
         "name": "ban",
-        "trans": ["禁止"]
+        "trans": ["禁止"],
+        "usphone": "bæn",
+        "ukphone": "bæn"
     },
     {
         "name": "filter",
-        "trans": ["过滤器"]
+        "trans": ["过滤器"],
+        "usphone": "ˈfɪltər",
+        "ukphone": "ˈfɪltə"
     },
     {
         "name": "standard",
-        "trans": ["标准"]
+        "trans": ["标准"],
+        "usphone": "ˈstændərd",
+        "ukphone": "ˈstændəd"
     },
     {
         "name": "operate",
-        "trans": ["操作"]
+        "trans": ["操作"],
+        "usphone": "ˈɑːpəreɪt",
+        "ukphone": "ˈɒpəreɪt"
     },
     {
         "name": "feedback",
-        "trans": ["反馈"]
+        "trans": ["反馈"],
+        "usphone": "ˈfiːdbæk",
+        "ukphone": "ˈfiːdbæk"
     },
     {
         "name": "brush",
-        "trans": ["刷子"]
+        "trans": ["刷子"],
+        "usphone": "brʌʃ",
+        "ukphone": "brʌʃ"
     },
     {
         "name": "captain",
-        "trans": ["队长"]
+        "trans": ["队长"],
+        "usphone": "ˈkæptɪn",
+        "ukphone": "ˈkæptɪn"
     },
     {
         "name": "display",
-        "trans": ["显示"]
+        "trans": ["显示"],
+        "usphone": "dɪˈspleɪ",
+        "ukphone": "dɪˈspleɪ"
     },
     {
         "name": "TV surveillance",
@@ -41,7 +57,9 @@
     },
     {
         "name": "button",
-        "trans": ["按钮"]
+        "trans": ["按钮"],
+        "usphone": "ˈbʌtn",
+        "ukphone": "ˈbʌtn"
     },
     {
         "name": "blinded",
@@ -49,247 +67,369 @@
     },
     {
         "name": "characteristic",
-        "trans": ["特色"]
+        "trans": ["特色"],
+        "usphone": "ˌkærəktəˈrɪstɪk",
+        "ukphone": "ˌkærəktəˈrɪstɪk"
     },
     {
         "name": "fixed",
-        "trans": ["固定的"]
+        "trans": ["固定的"],
+        "usphone": "fɪkst",
+        "ukphone": "fɪkst"
     },
     {
         "name": "mathematics",
-        "trans": ["数学"]
+        "trans": ["数学"],
+        "usphone": "ˌmæθəˈmætɪks",
+        "ukphone": "ˌmæθəˈmætɪks"
     },
     {
         "name": "academic",
-        "trans": ["学术的"]
+        "trans": ["学术的"],
+        "usphone": "ˌækəˈdemɪk",
+        "ukphone": "ˌækəˈdemɪk"
     },
     {
         "name": "scoring",
-        "trans": ["得分"]
+        "trans": ["得分"],
+        "usphone": "ˈskɔːrɪŋ",
+        "ukphone": "ˈskɔːrɪŋ"
     },
     {
         "name": "heroine",
-        "trans": ["女主角"]
+        "trans": ["女主角"],
+        "usphone": "ˈheroʊɪn",
+        "ukphone": "ˈherəʊɪn"
     },
     {
         "name": "Town Hall",
-        "trans": ["市政厅"]
+        "trans": ["市政厅"],
+        "usphone": "ˌtaʊn ˈhɔːl",
+        "ukphone": "ˌtaʊn ˈhɔːl"
     },
     {
         "name": "spare",
-        "trans": ["节约"]
+        "trans": ["节约"],
+        "usphone": "sper",
+        "ukphone": "speə"
     },
     {
         "name": "altitude",
-        "trans": ["海拔"]
+        "trans": ["海拔"],
+        "usphone": "ˈæltɪtuːd",
+        "ukphone": "ˈæltɪtjuːd"
     },
     {
         "name": "scenery",
-        "trans": ["景色"]
+        "trans": ["景色"],
+        "usphone": "ˈsiːnəri",
+        "ukphone": "ˈsiːnəri"
     },
     {
         "name": "fishery",
-        "trans": ["渔业"]
+        "trans": ["渔业"],
+        "usphone": "ˈfɪʃəri",
+        "ukphone": "ˈfɪʃəri"
     },
     {
         "name": "certificate",
-        "trans": ["证书"]
+        "trans": ["证书"],
+        "usphone": "sərˈtɪfɪkət",
+        "ukphone": "səˈtɪfɪkət"
     },
     {
         "name": "injure",
-        "trans": ["受伤"]
+        "trans": ["受伤"],
+        "usphone": "ˈɪndʒər",
+        "ukphone": "ˈɪndʒə"
     },
     {
         "name": "strike",
-        "trans": ["撞击"]
+        "trans": ["撞击"],
+        "usphone": "straɪk",
+        "ukphone": "straɪk"
     },
     {
         "name": "luggage",
-        "trans": ["行李"]
+        "trans": ["行李"],
+        "usphone": "ˈlʌɡɪdʒ",
+        "ukphone": "ˈlʌɡɪdʒ"
     },
     {
         "name": "fringe",
-        "trans": ["边缘"]
+        "trans": ["边缘"],
+        "usphone": "frɪndʒ",
+        "ukphone": "frɪndʒ"
     },
     {
         "name": "badge",
-        "trans": ["徽章"]
+        "trans": ["徽章"],
+        "usphone": "bædʒ",
+        "ukphone": "bædʒ"
     },
     {
         "name": "cooperative",
-        "trans": ["合作的"]
+        "trans": ["合作的"],
+        "usphone": "koʊˈɑːpərətɪv",
+        "ukphone": "kəʊˈɒpərətɪv"
     },
     {
         "name": "donkey",
-        "trans": ["驴"]
+        "trans": ["驴"],
+        "usphone": "ˈdɑːŋki",
+        "ukphone": "ˈdɒŋki"
     },
     {
         "name": "riverside",
-        "trans": ["河边"]
+        "trans": ["河边"],
+        "usphone": "ˈrɪvərsaɪd",
+        "ukphone": "ˈrɪvəsaɪd"
     },
     {
         "name": "humid",
-        "trans": ["湿润的"]
+        "trans": ["湿润的"],
+        "usphone": "ˈhjuːmɪd",
+        "ukphone": "ˈhjuːmɪd"
     },
     {
         "name": "escape",
-        "trans": ["逃脱"]
+        "trans": ["逃脱"],
+        "usphone": "ɪˈskeɪp",
+        "ukphone": "ɪˈskeɪp"
     },
     {
         "name": "seek",
-        "trans": ["寻找"]
+        "trans": ["寻找"],
+        "usphone": "siːk",
+        "ukphone": "siːk"
     },
     {
         "name": "accompany",
-        "trans": ["陪伴"]
+        "trans": ["陪伴"],
+        "usphone": "əˈkʌmpəni",
+        "ukphone": "əˈkʌmpəni"
     },
     {
         "name": "limb",
-        "trans": ["四肢"]
+        "trans": ["四肢"],
+        "usphone": "lɪm",
+        "ukphone": "lɪm"
     },
     {
         "name": "quiz",
-        "trans": ["小型考试"]
+        "trans": ["小型考试"],
+        "usphone": "kwɪz",
+        "ukphone": "kwɪz"
     },
     {
         "name": "multimedia",
-        "trans": ["多媒体"]
+        "trans": ["多媒体"],
+        "usphone": "ˌmʌltiˈmiːdiə",
+        "ukphone": "ˌmʌltiˈmiːdiə"
     },
     {
         "name": "championship",
-        "trans": ["冠军地位"]
+        "trans": ["冠军地位"],
+        "usphone": "ˈtʃæmpiənʃɪp",
+        "ukphone": "ˈtʃæmpiənʃɪp"
     },
     {
         "name": "influential",
-        "trans": ["有影响力的"]
+        "trans": ["有影响力的"],
+        "usphone": "ˌɪnfluˈenʃl",
+        "ukphone": "ˌɪnfluˈenʃl"
     },
     {
         "name": "regulation",
-        "trans": ["规则"]
+        "trans": ["规则"],
+        "usphone": "ˌreɡjuˈleɪʃn",
+        "ukphone": "ˌreɡjuˈleɪʃn"
     },
     {
         "name": "certificate",
-        "trans": ["证明…"]
+        "trans": ["证明…"],
+        "usphone": "sərˈtɪfɪkət",
+        "ukphone": "səˈtɪfɪkət"
     },
     {
         "name": "statement",
-        "trans": ["声明"]
+        "trans": ["声明"],
+        "usphone": "ˈsteɪtmənt",
+        "ukphone": "ˈsteɪtmənt"
     },
     {
         "name": "calculate",
-        "trans": ["计算"]
+        "trans": ["计算"],
+        "usphone": "ˈkælkjuleɪt",
+        "ukphone": "ˈkælkjuleɪt"
     },
     {
         "name": "assume",
-        "trans": ["假定"]
+        "trans": ["假定"],
+        "usphone": "əˈsuːm",
+        "ukphone": "əˈsjuːm"
     },
     {
         "name": "emergency",
-        "trans": ["紧急事件"]
+        "trans": ["紧急事件"],
+        "usphone": "ɪˈmɜːrdʒənsi",
+        "ukphone": "ɪˈmɜːdʒənsi"
     },
     {
         "name": "sign",
-        "trans": ["记号"]
+        "trans": ["记号"],
+        "usphone": "saɪn",
+        "ukphone": "saɪn"
     },
     {
         "name": "disabled",
-        "trans": ["残疾的"]
+        "trans": ["残疾的"],
+        "usphone": "dɪsˈeɪbld",
+        "ukphone": "dɪsˈeɪb(ə)ld"
     },
     {
         "name": "chain",
-        "trans": ["链"]
+        "trans": ["链"],
+        "usphone": "tʃeɪn",
+        "ukphone": "tʃeɪn"
     },
     {
         "name": "cafeteria",
-        "trans": ["自助餐厅"]
+        "trans": ["自助餐厅"],
+        "usphone": "ˌkæfəˈtɪriə",
+        "ukphone": "ˌkæfəˈtɪəriə"
     },
     {
         "name": "chess",
-        "trans": ["国际象棋"]
+        "trans": ["国际象棋"],
+        "usphone": "tʃes",
+        "ukphone": "tʃes"
     },
     {
         "name": "president",
-        "trans": ["总统"]
+        "trans": ["总统"],
+        "usphone": "ˈprezɪdənt",
+        "ukphone": "ˈprezɪdənt"
     },
     {
         "name": "transport",
-        "trans": ["运输"]
+        "trans": ["运输"],
+        "usphone": "ˈtrænspɔːrt",
+        "ukphone": "ˈtrænspɔːt"
     },
     {
         "name": "senior",
-        "trans": ["高级的"]
+        "trans": ["高级的"],
+        "usphone": "ˈsiːniər",
+        "ukphone": "ˈsiːniə"
     },
     {
         "name": "direction",
-        "trans": ["方向"]
+        "trans": ["方向"],
+        "usphone": "dəˈrekʃn",
+        "ukphone": "dəˈrekʃn"
     },
     {
         "name": "political",
-        "trans": ["政治的"]
+        "trans": ["政治的"],
+        "usphone": "pəˈlɪtɪkl",
+        "ukphone": "pəˈlɪtɪkl"
     },
     {
         "name": "landmark",
-        "trans": ["地标性建筑"]
+        "trans": ["地标性建筑"],
+        "usphone": "ˈlændmɑːrk",
+        "ukphone": "ˈlændmɑːk"
     },
     {
         "name": "submit",
-        "trans": ["上交"]
+        "trans": ["上交"],
+        "usphone": "səbˈmɪt",
+        "ukphone": "səbˈmɪt"
     },
     {
         "name": "specific",
-        "trans": ["具体的", "特定的"]
+        "trans": ["具体的", "特定的"],
+        "usphone": "spəˈsɪfɪk",
+        "ukphone": "spəˈsɪfɪk"
     },
     {
         "name": "assess",
-        "trans": ["评估"]
+        "trans": ["评估"],
+        "usphone": "əˈses",
+        "ukphone": "əˈses"
     },
     {
         "name": "junction",
-        "trans": ["交叉路口"]
+        "trans": ["交叉路口"],
+        "usphone": "ˈdʒʌŋkʃn",
+        "ukphone": "ˈdʒʌŋkʃn"
     },
     {
         "name": "assistance",
-        "trans": ["帮助"]
+        "trans": ["帮助"],
+        "usphone": "əˈsɪstəns",
+        "ukphone": "əˈsɪstəns"
     },
     {
         "name": "ambulance",
-        "trans": ["救护车"]
+        "trans": ["救护车"],
+        "usphone": "ˈæmbjələns",
+        "ukphone": "ˈæmbjələns"
     },
     {
         "name": "harbour",
-        "trans": ["港湾"]
+        "trans": ["港湾"],
+        "usphone": "ˈhɑːrbər",
+        "ukphone": "ˈhɑːbə"
     },
     {
         "name": "category",
-        "trans": ["类别"]
+        "trans": ["类别"],
+        "usphone": "ˈkætəɡɔːri",
+        "ukphone": "ˈkætəɡəri"
     },
     {
         "name": "sufficient",
-        "trans": ["足够的"]
+        "trans": ["足够的"],
+        "usphone": "səˈfɪʃnt",
+        "ukphone": "səˈfɪʃnt"
     },
     {
         "name": "orchard",
-        "trans": ["果园"]
+        "trans": ["果园"],
+        "usphone": "ˈɔːrtʃərd",
+        "ukphone": "ˈɔːtʃəd"
     },
     {
         "name": "adjust",
-        "trans": ["适应"]
+        "trans": ["适应"],
+        "usphone": "əˈdʒʌst",
+        "ukphone": "əˈdʒʌst"
     },
     {
         "name": "climate",
-        "trans": ["天气"]
+        "trans": ["天气"],
+        "usphone": "ˈklaɪmət",
+        "ukphone": "ˈklaɪmət"
     },
     {
         "name": "previous",
-        "trans": ["之前的"]
+        "trans": ["之前的"],
+        "usphone": "ˈpriːviəs",
+        "ukphone": "ˈpriːviəs"
     },
     {
         "name": "routine",
-        "trans": ["日常的"]
+        "trans": ["日常的"],
+        "usphone": "ruːˈtiːn",
+        "ukphone": "ruːˈtiːn"
     },
     {
         "name": "illustration",
-        "trans": ["说明", "图解"]
+        "trans": ["说明", "图解"],
+        "usphone": "ˌɪləˈstreɪʃn",
+        "ukphone": "ˌɪləˈstreɪʃn"
     },
     {
         "name": "carer",
@@ -297,10 +437,14 @@
     },
     {
         "name": "stretch",
-        "trans": ["伸展"]
+        "trans": ["伸展"],
+        "usphone": "stretʃ",
+        "ukphone": "stretʃ"
     },
     {
         "name": "career",
-        "trans": ["生涯", "职业"]
+        "trans": ["生涯", "职业"],
+        "usphone": "kəˈrɪr",
+        "ukphone": "kəˈrɪə"
     }
 ]

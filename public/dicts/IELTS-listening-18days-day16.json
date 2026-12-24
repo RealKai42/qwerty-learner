@@ -1,71 +1,105 @@
 [
     {
         "name": "real",
-        "trans": ["真实的"]
+        "trans": ["真实的"],
+        "usphone": "ˈriːəl",
+        "ukphone": "ˈriːəl"
     },
     {
         "name": "activity",
-        "trans": ["活动"]
+        "trans": ["活动"],
+        "usphone": "ækˈtɪvəti",
+        "ukphone": "ækˈtɪvəti"
     },
     {
         "name": "impact",
-        "trans": ["影响"]
+        "trans": ["影响"],
+        "usphone": "ˈɪmpækt",
+        "ukphone": "ˈɪmpækt"
     },
     {
         "name": "sociable",
-        "trans": ["社交的"]
+        "trans": ["社交的"],
+        "usphone": "ˈsoʊʃəbl",
+        "ukphone": "ˈsəʊʃəbl"
     },
     {
         "name": "focus on",
-        "trans": ["聚焦于"]
+        "trans": ["聚焦于"],
+        "usphone": "ˈfoʊkəs ɑːn",
+        "ukphone": "ˈfəʊkəs ɒn"
     },
     {
         "name": "realistic",
-        "trans": ["现实的"]
+        "trans": ["现实的"],
+        "usphone": "ˌriːəˈlɪstɪk",
+        "ukphone": "ˌriːəˈlɪstɪk"
     },
     {
         "name": "bungalow",
-        "trans": ["平房"]
+        "trans": ["平房"],
+        "usphone": "ˈbʌŋɡəloʊ",
+        "ukphone": "ˈbʌŋɡələʊ"
     },
     {
         "name": "pest",
-        "trans": ["害虫"]
+        "trans": ["害虫"],
+        "usphone": "pɛst",
+        "ukphone": "pest"
     },
     {
         "name": "polish",
-        "trans": ["打磨"]
+        "trans": ["打磨"],
+        "usphone": "ˈpoʊlɪʃ",
+        "ukphone": "ˈpəʊlɪʃ"
     },
     {
         "name": "paddle",
-        "trans": ["划桨"]
+        "trans": ["划桨"],
+        "usphone": "ˈpædl",
+        "ukphone": "ˈpædl"
     },
     {
         "name": "speed",
-        "trans": ["速度"]
+        "trans": ["速度"],
+        "usphone": "spiːd",
+        "ukphone": "spiːd"
     },
     {
         "name": "resistant",
-        "trans": ["反抗的"]
+        "trans": ["反抗的"],
+        "usphone": "rɪˈzɪstənt",
+        "ukphone": "rɪˈzɪstənt"
     },
     {
         "name": "contest",
-        "trans": ["争辩"]
+        "trans": ["争辩"],
+        "usphone": "ˈkɑːntest",
+        "ukphone": "ˈkɒntest"
     },
     {
         "name": "survive",
-        "trans": ["幸存"]
+        "trans": ["幸存"],
+        "usphone": "sərˈvaɪv",
+        "ukphone": "səˈvaɪv"
     },
     {
         "name": "sailor",
-        "trans": ["水手"]
+        "trans": ["水手"],
+        "usphone": "ˈseɪlər",
+        "ukphone": "ˈseɪlə(r)"
     },
     {
         "name": "rival",
-        "trans": ["对手"]
+        "trans": ["对手"],
+        "usphone": "ˈraɪvl",
+        "ukphone": "ˈraɪvl"
     },
     {
         "name": "humidity",
-        "trans": ["湿度"]
+        "trans": ["湿度"],
+        "usphone": "hjuːˈmɪdəti",
+        "ukphone": "hjuːˈmɪdəti"
     },
     {
         "name": "acid rainfall",
@@ -73,23 +107,33 @@
     },
     {
         "name": "movement",
-        "trans": ["活动"]
+        "trans": ["活动"],
+        "usphone": "ˈmuːvmənt",
+        "ukphone": "ˈmuːvmənt"
     },
     {
         "name": "appearance",
-        "trans": ["外观"]
+        "trans": ["外观"],
+        "usphone": "əˈpɪrəns",
+        "ukphone": "əˈpɪərəns"
     },
     {
         "name": "herbivorous",
-        "trans": ["食草的"]
+        "trans": ["食草的"],
+        "usphone": "ɜːrˈbɪvərəs",
+        "ukphone": "hɜːˈbɪvərəs"
     },
     {
         "name": "organ",
-        "trans": ["器官"]
+        "trans": ["器官"],
+        "usphone": "ˈɔːrɡən",
+        "ukphone": "ˈɔːɡən"
     },
     {
         "name": "tongue",
-        "trans": ["舌头"]
+        "trans": ["舌头"],
+        "usphone": "tʌŋ",
+        "ukphone": "tʌŋ"
     },
     {
         "name": "self defence",
@@ -97,87 +141,129 @@
     },
     {
         "name": "varied",
-        "trans": ["多变的"]
+        "trans": ["多变的"],
+        "usphone": "ˈverid",
+        "ukphone": "ˈveərid"
     },
     {
         "name": "physical",
-        "trans": ["身体的"]
+        "trans": ["身体的"],
+        "usphone": "ˈfɪzɪkl",
+        "ukphone": "ˈfɪzɪkl"
     },
     {
         "name": "destruction",
-        "trans": ["破坏"]
+        "trans": ["破坏"],
+        "usphone": "dɪˈstrʌkʃn",
+        "ukphone": "dɪˈstrʌkʃn"
     },
     {
         "name": "subsidy",
-        "trans": ["津贴"]
+        "trans": ["津贴"],
+        "usphone": "ˈsʌbsədi",
+        "ukphone": "ˈsʌbsədi"
     },
     {
         "name": "income",
-        "trans": ["收入"]
+        "trans": ["收入"],
+        "usphone": "ˈɪnkʌm",
+        "ukphone": "ˈɪnkʌm"
     },
     {
         "name": "charge",
-        "trans": ["要价"]
+        "trans": ["要价"],
+        "usphone": "tʃɑrdʒ",
+        "ukphone": "tʃɑːdʒ"
     },
     {
         "name": "calculator",
-        "trans": ["计算器"]
+        "trans": ["计算器"],
+        "usphone": "ˈkælkjuleɪtər",
+        "ukphone": "ˈkælkjuleɪtə(r)"
     },
     {
         "name": "caterpillar",
-        "trans": ["毛虫"]
+        "trans": ["毛虫"],
+        "usphone": "ˈkætəˌpɪlər",
+        "ukphone": "ˈkætəpɪlə"
     },
     {
         "name": "antifreeze",
-        "trans": ["防冻剂"]
+        "trans": ["防冻剂"],
+        "usphone": "ˈæntifriːz",
+        "ukphone": "ˈæntifriːz"
     },
     {
         "name": "concentration",
-        "trans": ["专心"]
+        "trans": ["专心"],
+        "usphone": "ˌkɑːnsnˈtreɪʃn",
+        "ukphone": "ˌkɒns(ə)nˈtreɪʃ(ə)n"
     },
     {
         "name": "pepper",
-        "trans": ["胡椒"]
+        "trans": ["胡椒"],
+        "usphone": "ˈpepər",
+        "ukphone": "ˈpepə(r)"
     },
     {
         "name": "mood",
-        "trans": ["心情"]
+        "trans": ["心情"],
+        "usphone": "mud",
+        "ukphone": "muːd"
     },
     {
         "name": "domestic",
-        "trans": ["国内的"]
+        "trans": ["国内的"],
+        "usphone": "dəˈmestɪk",
+        "ukphone": "dəˈmestɪk"
     },
     {
         "name": "nursery",
-        "trans": ["幼儿园"]
+        "trans": ["幼儿园"],
+        "usphone": "ˈnɜːrsəri",
+        "ukphone": "ˈnɜːsəri"
     },
     {
         "name": "melt",
-        "trans": ["熔化"]
+        "trans": ["熔化"],
+        "usphone": "mɛlt",
+        "ukphone": "melt"
     },
     {
         "name": "quantity",
-        "trans": ["数量"]
+        "trans": ["数量"],
+        "usphone": "ˈkwɑːntəti",
+        "ukphone": "ˈkwɒntəti"
     },
     {
         "name": "pause",
-        "trans": ["暂停"]
+        "trans": ["暂停"],
+        "usphone": "pɔːz",
+        "ukphone": "pɔːz"
     },
     {
         "name": "happiness",
-        "trans": ["幸福"]
+        "trans": ["幸福"],
+        "usphone": "ˈhæpinəs",
+        "ukphone": "ˈhæpinəs"
     },
     {
         "name": "negative",
-        "trans": ["消极的"]
+        "trans": ["消极的"],
+        "usphone": "ˈneɡətɪv",
+        "ukphone": "ˈneɡətɪv"
     },
     {
         "name": "human",
-        "trans": ["人类"]
+        "trans": ["人类"],
+        "usphone": "ˈhjuːmən",
+        "ukphone": "ˈhjuːmən"
     },
     {
         "name": "goal",
-        "trans": ["目标"]
+        "trans": ["目标"],
+        "usphone": "ɡoʊl",
+        "ukphone": "ɡəʊl"
     },
     {
         "name": "suppressing",
@@ -185,126 +271,188 @@
     },
     {
         "name": "wax",
-        "trans": ["蜡"]
+        "trans": ["蜡"],
+        "usphone": "waks",
+        "ukphone": "wæks"
     },
     {
         "name": "dragonfly",
-        "trans": ["蜻蜓"]
+        "trans": ["蜻蜓"],
+        "usphone": "ˈdræɡənflaɪ",
+        "ukphone": "ˈdræɡənflaɪ"
     },
     {
         "name": "malaria",
-        "trans": ["疟疾"]
+        "trans": ["疟疾"],
+        "usphone": "məˈleriə",
+        "ukphone": "məˈleəriə"
     },
     {
         "name": "weakness",
-        "trans": ["弱点"]
+        "trans": ["弱点"],
+        "usphone": "ˈwiːknəs",
+        "ukphone": "ˈwiːknəs"
     },
     {
         "name": "contaminate",
-        "trans": ["污染"]
+        "trans": ["污染"],
+        "usphone": "kənˈtæmɪneɪt",
+        "ukphone": "kənˈtæmɪneɪt"
     },
     {
         "name": "reinforce",
-        "trans": ["加强"]
+        "trans": ["加强"],
+        "usphone": "ˌriːɪnˈfɔːrs",
+        "ukphone": "ˌriːɪnˈfɔːs"
     },
     {
         "name": "distance",
-        "trans": ["距离"]
+        "trans": ["距离"],
+        "usphone": "ˈdɪstəns",
+        "ukphone": "ˈdɪstəns"
     },
     {
         "name": "pump",
-        "trans": ["抽水"]
+        "trans": ["抽水"],
+        "usphone": "pʌmp",
+        "ukphone": "pʌmp"
     },
     {
         "name": "competitor",
-        "trans": ["竞争者"]
+        "trans": ["竞争者"],
+        "usphone": "kəmˈpetɪtər",
+        "ukphone": "kəmˈpetɪtə"
     },
     {
         "name": "skyscraper",
-        "trans": ["摩天大楼"]
+        "trans": ["摩天大楼"],
+        "usphone": "ˈskaɪskreɪpər",
+        "ukphone": "ˈskaɪskreɪpə(r)"
     },
     {
         "name": "construction",
-        "trans": ["建设"]
+        "trans": ["建设"],
+        "usphone": "kənˈstrʌkʃn",
+        "ukphone": "kənˈstrʌkʃn"
     },
     {
         "name": "guideline",
-        "trans": ["指导方针"]
+        "trans": ["指导方针"],
+        "usphone": "ˈɡaɪdlaɪn",
+        "ukphone": "ˈɡaɪdlaɪn"
     },
     {
         "name": "carnivorous",
-        "trans": ["食肉的"]
+        "trans": ["食肉的"],
+        "usphone": "kɑːrˈnɪvərəs",
+        "ukphone": "kɑːˈnɪvərəs"
     },
     {
         "name": "prey",
-        "trans": ["捕食者"]
+        "trans": ["捕食者"],
+        "usphone": "pre",
+        "ukphone": "preɪ"
     },
     {
         "name": "evolve",
-        "trans": ["进化"]
+        "trans": ["进化"],
+        "usphone": "ɪˈvɑːlv",
+        "ukphone": "ɪˈvɒlv"
     },
     {
         "name": "sting",
-        "trans": ["刺"]
+        "trans": ["刺"],
+        "usphone": "stɪŋ",
+        "ukphone": "stɪŋ"
     },
     {
         "name": "scent",
-        "trans": ["气味"]
+        "trans": ["气味"],
+        "usphone": "sent",
+        "ukphone": "sent"
     },
     {
         "name": "cure",
-        "trans": ["治愈"]
+        "trans": ["治愈"],
+        "usphone": "kjʊr",
+        "ukphone": "kjʊə"
     },
     {
         "name": "particular",
-        "trans": ["特别的"]
+        "trans": ["特别的"],
+        "usphone": "pərˈtɪkjələr",
+        "ukphone": "pəˈtɪkjələ"
     },
     {
         "name": "planet",
-        "trans": ["行星"]
+        "trans": ["行星"],
+        "usphone": "ˈplænɪt",
+        "ukphone": "ˈplænɪt"
     },
     {
         "name": "supplement",
-        "trans": ["补充"]
+        "trans": ["补充"],
+        "usphone": "ˈsʌplɪmənt",
+        "ukphone": "ˈsʌplɪmənt"
     },
     {
         "name": "dentist",
-        "trans": ["牙医"]
+        "trans": ["牙医"],
+        "usphone": "ˈdentɪst",
+        "ukphone": "ˈdentɪst"
     },
     {
         "name": "personality",
-        "trans": ["品格"]
+        "trans": ["品格"],
+        "usphone": "ˌpɜːrsəˈnæləti",
+        "ukphone": "ˌpɜːsəˈnæləti"
     },
     {
         "name": "hibernate",
-        "trans": ["冬眠"]
+        "trans": ["冬眠"],
+        "usphone": "ˈhaɪbərneɪt",
+        "ukphone": "ˈhaɪbəneɪt"
     },
     {
         "name": "substance",
-        "trans": ["物质"]
+        "trans": ["物质"],
+        "usphone": "ˈsʌbstəns",
+        "ukphone": "ˈsʌbstəns"
     },
     {
         "name": "bark",
-        "trans": ["树皮"]
+        "trans": ["树皮"],
+        "usphone": "bɑːrk",
+        "ukphone": "bɑːk"
     },
     {
         "name": "surface",
-        "trans": ["表面"]
+        "trans": ["表面"],
+        "usphone": "ˈsɜːrfɪs",
+        "ukphone": "ˈsɜːfɪs"
     },
     {
         "name": "wealth",
-        "trans": ["财富"]
+        "trans": ["财富"],
+        "usphone": "welθ",
+        "ukphone": "welθ"
     },
     {
         "name": "exploration",
-        "trans": ["探测"]
+        "trans": ["探测"],
+        "usphone": "ˌekspləˈreɪʃn",
+        "ukphone": "ˌekspləˈreɪʃn"
     },
     {
         "name": "boost",
-        "trans": ["促进"]
+        "trans": ["促进"],
+        "usphone": "bʊst",
+        "ukphone": "buːst"
     },
     {
         "name": "immigration",
-        "trans": ["移居"]
+        "trans": ["移居"],
+        "usphone": "ˌɪmɪˈɡreɪʃn",
+        "ukphone": "ˌɪmɪˈɡreɪʃn"
     }
 ]
