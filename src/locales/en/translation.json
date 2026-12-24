@@ -1,6 +1,6 @@
 {
   "app": {
-    "pageTitle": "Qwerty Learner — Vocabulary and typing practice for keyboard workers"
+    "pageTitle": "Qwerty Learner — Words learning and English muscle memory training software designed for keyboard workers"
   },
   "chapter": {
     "name": "Chapter {{number}}"
@@ -669,7 +669,6 @@
       }
     ],
     "save": "Save",
-    "slogan": "Vocabulary and typing practice for keyboard workers",
     "button": "Share your result with friends"
   },
   "speed": {
@@ -693,7 +692,7 @@
   },
   "about": {
     "start": "Start practicing",
-    "slogan": "Learn words as you type",
+    "slogan": "Words learning and English muscle memory training software designed for keyboard workers",
     "freeFor": "Open source, non-profit, and free for {{days, number}} days."
   },
   "keyboard": {

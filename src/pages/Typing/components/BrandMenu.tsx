@@ -1,5 +1,6 @@
 import { TypingContext, TypingStateActionType } from '../store'
 import { donationDialogAtom } from '@/components/Donation'
+import Slogan from '@/components/Slogan'
 import { MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { PROJECT_START } from '@/constants'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -38,13 +39,15 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
         <DropdownMenu.Content
           align="start"
           sideOffset={8}
-          className={`${PANEL} z-40 w-72 p-1.5`}
+          className={`${PANEL} z-40 w-80 p-1.5`}
           // Focus on the button would take the next Space from the word.
           onCloseAutoFocus={(e) => e.preventDefault()}
         >
           <DropdownMenu.Label className="px-2.5 pb-1 pt-2">
-            <p className="text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('about.slogan')}</p>
-            <p className="mt-0.5 text-sm font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+            <p className="text-[15px] font-semibold leading-snug text-gray-900 dark:text-gray-100">
+              <Slogan />
+            </p>
+            <p className="mt-0.5 text-sm font-normal leading-relaxed text-gray-600 [text-wrap:balance] dark:text-gray-300">
               {t('about.freeFor', { days: dayjs().diff(PROJECT_START, 'day') })}
             </p>
           </DropdownMenu.Label>

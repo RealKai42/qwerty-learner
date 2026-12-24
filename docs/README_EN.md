@@ -6,7 +6,7 @@
   QWERTY Learner
 </h1>
 <p align="center">
-  Design for people want to memorize words and practice typings.
+  Words learning and English muscle memory training software designed for keyboard workers
 </p>
 
 <p align="center">

@@ -2,6 +2,7 @@ import StartPractice from './StartPractice'
 import { AboutFooter, AboutHeader } from './frame'
 import { useLeaveWithEscape } from './useLeaveWithEscape'
 import logo from '@/assets/logo.svg'
+import Slogan from '@/components/Slogan'
 
 const FEATURES = [
   { title: 'Phonetics and pronunciation', description: 'Learn how each word sounds along with its phonetic symbols.' },
@@ -24,7 +25,7 @@ export default function EnglishAboutPage() {
           <img src={logo} className="mx-auto h-16 w-16" alt="" />
           <h1 className="mt-4 text-3xl font-bold md:text-5xl">Qwerty Learner</h1>
           <p className="mb-7 mt-3 text-gray-600 [text-wrap:balance] dark:text-gray-300 md:text-lg">
-            Learn vocabulary and build typing muscle memory at the same time.
+            <Slogan />
           </p>
           <StartPractice />
         </section>

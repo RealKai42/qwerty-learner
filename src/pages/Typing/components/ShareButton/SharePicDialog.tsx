@@ -9,6 +9,7 @@ import shareImage7 from '@/assets/sharePic/image-7.png'
 import shareImage8 from '@/assets/sharePic/image-8.png'
 import shareImage9 from '@/assets/sharePic/image-9.png'
 import keyboardSvg from '@/assets/sharePic/keyBackground.svg'
+import Slogan from '@/components/Slogan'
 import { ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
@@ -171,7 +172,9 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
             </div>
             <div className="mb-3 ml-5 mt-auto">
               <div className="text-xs">Qwerty.kaiyi.cool</div>
-              <div className="mt-1 text-xs font-normal text-gray-400">{t('share.slogan')}</div>
+              <div className="mt-1 text-xs font-normal text-gray-400">
+                <Slogan />
+              </div>
             </div>
             <div className="absolute -right-9 bottom-10 ">
               <img src={shareImage} className="w-48" width={186} height={122} />

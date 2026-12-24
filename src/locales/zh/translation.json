@@ -1,6 +1,6 @@
 {
   "app": {
-    "pageTitle": "Qwerty Learner 官网 — 为键盘工作者设计的单词与肌肉记忆锻炼软件"
+    "pageTitle": "Qwerty Learner 官网 — 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件"
   },
   "chapter": {
     "name": "第 {{number}} 章"
@@ -669,7 +669,6 @@
       }
     ],
     "save": "保存",
-    "slogan": "为键盘工作者设计的单词与肌肉记忆锻炼软件",
     "button": "分享你的成绩给朋友"
   },
   "speed": {
@@ -693,7 +692,7 @@
   },
   "about": {
     "start": "开始练习",
-    "slogan": "一边打字，一边背单词",
+    "slogan": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件",
     "freeFor": "开源、非盈利，已经免费开了 {{days, number}} 天。"
   },
   "keyboard": {
