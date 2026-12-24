@@ -1,6 +1,6 @@
-import type { VoiceStatus } from '@/utils/englishVoice'
-import { getVoiceStatus, subscribeToVoiceStatus } from '@/utils/englishVoice'
+import type { VoiceStatus } from '@/utils/sentenceVoice'
+import { getVoiceStatus, subscribeToVoiceStatus } from '@/utils/sentenceVoice'
 import { useSyncExternalStore } from 'react'
 
-/** Whether this computer can read English. It is unknown until the first sentence, unless there is no English voice. */
+/** Whether the last sentence could be read aloud. */
 export const useVoiceStatus = (): VoiceStatus => useSyncExternalStore(subscribeToVoiceStatus, getVoiceStatus)

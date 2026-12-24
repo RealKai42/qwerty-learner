@@ -893,14 +893,14 @@
       "translationDetail": "Come up with the whole sentence",
       "dictation": "Dictation",
       "dictationDetail": "Listen only. The translation comes at the end",
-      "dictationNoVoice": "This computer cannot read English aloud"
+      "dictationNoVoice": "Sentences cannot be read aloud right now"
     },
     "settings": {
       "title": "Sentence settings",
       "readAloud": "Read aloud",
       "readAloudHint": "Press {{key}} to listen at any time",
       "readAloudHintNoKey": "The speaker at the top reads it too",
-      "readAloudNoVoice": "This computer cannot read English aloud. An English voice can be added in the system settings",
+      "readAloudNoVoice": "Sentences cannot be read aloud right now. Check the network, or add an English voice in the system settings",
       "keep": "Keep input after a mistake",
       "keepOff": "A mistake now clears the word",
       "keepOn": "Correct it with Backspace, or go on with Space",
@@ -913,8 +913,8 @@
       "skip": "Skip the sentence"
     },
     "readAloud": "Read the sentence aloud",
-    "noVoice": "This computer cannot read English aloud. It may not have an English voice. Add one in the system settings, then open the browser again.",
-    "noVoiceForDictation": "This computer cannot read English aloud, so there is nothing to write down. Type from the translation, or add an English voice in the system settings.",
+    "noVoice": "This sentence cannot be read aloud right now. Check the network. With an English voice from the system settings, it also works offline.",
+    "noVoiceForDictation": "This sentence cannot be read aloud right now, so there is nothing to write down. Check the network, or type from the translation for now.",
     "useTranslation": "Type from the translation",
     "space": "Space",
     "nextLine": "Next",

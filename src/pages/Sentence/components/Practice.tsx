@@ -57,6 +57,10 @@ export default function Practice({ session: initialSession, sentences, readAloud
     const isRead = mode === 'dictation' || (mode === 'copy' && config.isReadAloud)
     if (isRead) readAloud.readWhenAllowed(en)
     else readAloud.stop()
+    // The other ways read the sentence once it is typed.
+    if (!isRead && config.isReadAloud) readAloud.preload(en)
+    const next = sentences[line + 1]
+    if (next && (config.isReadAloud || items[line + 1].mode === 'dictation')) readAloud.preload(next.en)
   }
 
   const onLineTyped = (line: number, { words, ...result }: LineResult) => {
@@ -165,8 +169,13 @@ export default function Practice({ session: initialSession, sentences, readAloud
   useActionHotkey('prevWord', () => step(-1))
   useActionHotkey('nextWord', () => step(1))
 
+  const stopRef = useRef(readAloud.stop)
+  stopRef.current = readAloud.stop
   useEffect(() => {
-    const onChange = () => setIsAway(!document.hasFocus())
+    const onChange = () => {
+      setIsAway(!document.hasFocus())
+      if (!document.hasFocus()) stopRef.current()
+    }
     window.addEventListener('focus', onChange)
     window.addEventListener('blur', onChange)
     return () => {

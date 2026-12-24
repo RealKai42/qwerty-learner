@@ -9,6 +9,7 @@ const words: string[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf
 /** The sentences of CET-4 in order. */
 const SENTENCES = words.filter((word) => library[word]).map((word) => library[word].en)
 const FIRST = SENTENCES[0]
+const UNREADABLE = '现在读不出这一句'
 
 const current = (page: Page) => page.locator('[data-testid="sentence"][aria-current]')
 const right = (page: Page) => current(page).locator('[data-state="right"]')
@@ -49,6 +50,39 @@ const useVoices = (page: Page, voices: FakeVoice[] = [SAMANTHA]) =>
   }, voices)
 const readSpoken = (page: Page) => page.evaluate(() => (window as Window & { __spoken?: Spoken[] }).__spoken ?? [])
 const readSpokenTexts = async (page: Page) => (await readSpoken(page)).map(({ text }) => text)
+
+/** Youdao does not have these words, or cannot be reached at all. */
+const loseWords = (page: Page, isMissing: (word: string) => boolean = () => true) =>
+  page.route('**/dict.youdao.com/**', (route) => {
+    const word = new URL(route.request().url()).searchParams.get('audio') ?? ''
+    return isMissing(word) ? route.fulfill({ status: 500, body: '{}' }) : route.fallback()
+  })
+/** One second of silence, which is about as long as a word of Youdao. The usual sound of these tests is over at once. */
+function useLongWords(page: Page) {
+  const size = 8000
+  const body = Buffer.alloc(44 + size, 128)
+  body.write('RIFF', 0)
+  body.writeUInt32LE(36 + size, 4)
+  body.write('WAVEfmt ', 8)
+  body.writeUInt32LE(16, 16)
+  body.writeUInt16LE(1, 20)
+  body.writeUInt16LE(1, 22)
+  body.writeUInt32LE(8000, 24)
+  body.writeUInt32LE(8000, 28)
+  body.writeUInt16LE(1, 32)
+  body.writeUInt16LE(8, 34)
+  body.write('data', 36)
+  body.writeUInt32LE(size, 40)
+  return page.route('**/dict.youdao.com/**', (route) => route.fulfill({ status: 200, contentType: 'audio/wav', body }))
+}
+/** The words that were played. */
+const readPlayedWords = (page: Page) => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+const toWords = (sentence: string) =>
+  sentence
+    .toLowerCase()
+    .replace(/[.,!?]/g, '')
+    .split(' ')
+    .map((word) => (word === 'i' ? 'I' : word))
 
 const type = (page: Page, text: string, delay = 0) => page.keyboard.type(text, { delay })
 
@@ -284,41 +318,88 @@ test.describe('hints', () => {
   })
 
   test('a sentence is read once, whatever comes before the first letter', async ({ page }) => {
-    await useVoices(page)
     // Playwright counts as a user, so the browser would let the page play from the start.
     await page.addInitScript(() => {
       let hasBeenActive = false
       for (const type of ['keydown', 'pointerdown']) window.addEventListener(type, () => (hasBeenActive = true), true)
       Object.defineProperty(navigator, 'userActivation', { get: () => ({ hasBeenActive }) })
     })
-    const readPlays = () => readSpokenTexts(page)
     const [first, second] = SENTENCES
     for (const { act, text, plays } of [
-      { act: () => page.keyboard.press('ArrowDown'), text: second, plays: [second] },
-      { act: () => page.getByTestId('sentence').nth(1).click(), text: second, plays: [second] },
-      { act: () => page.keyboard.press('Control+j'), text: first, plays: [first] },
-      { act: () => page.getByRole('button', { name: /^朗读/ }).click(), text: first, plays: [first] },
+      { act: () => page.keyboard.press('ArrowDown'), text: second, plays: toWords(second) },
+      { act: () => page.getByTestId('sentence').nth(1).click(), text: second, plays: toWords(second) },
+      { act: () => page.keyboard.press('Control+j'), text: first, plays: toWords(first) },
+      { act: () => page.getByRole('button', { name: /^朗读/ }).click(), text: first, plays: toWords(first) },
     ]) {
       await open(page)
-      expect(await readPlays()).toEqual([])
+      expect(await readPlayedWords(page)).toEqual([])
       await act()
-      await expect.poll(readPlays).toEqual(plays)
+      await expect.poll(() => readPlayedWords(page)).toEqual(plays)
       await type(page, text.slice(0, 5), 100)
       // A second one would start within this time.
       await page.waitForTimeout(700)
-      expect(await readPlays()).toEqual(plays)
+      expect(await readPlayedWords(page)).toEqual(plays)
       await page.evaluate(() => ['sentenceSessions', 'sentencePlaces'].forEach((key) => localStorage.removeItem(key)))
     }
   })
 
-  test('sentences are read aloud without waiting for Youdao, which does not have them', async ({ page }) => {
+  test('the words of Youdao are read in order, each of them loaded once', async ({ page }) => {
     await useVoices(page)
+    const requests: string[] = []
+    page.on('request', (request) => {
+      const url = new URL(request.url())
+      if (url.host === 'dict.youdao.com') requests.push(`${url.searchParams.get('audio')} ${url.searchParams.get('type')}`)
+    })
+    await open(page)
+    await type(page, 'I')
+    await expect.poll(() => readPlayedWords(page)).toEqual(toWords(FIRST))
+    await page.keyboard.press('Control+j')
+    await expect.poll(() => readPlayedWords(page)).toEqual([...toWords(FIRST), ...toWords(FIRST)])
+    expect(await readSpoken(page)).toEqual([])
+    // This sentence and the next.
+    const words = new Set(SENTENCES.slice(0, 2).flatMap(toWords))
+    expect([...requests].sort()).toEqual([...words].map((word) => `${word} 2`).sort())
+  })
+
+  test('another sentence, or another window, stops the words at once', async ({ page }) => {
+    await useLongWords(page)
+    await open(page)
+    await type(page, 'I')
+    await expect.poll(async () => (await readPlayedWords(page)).length).toBeGreaterThan(1)
+    await page.keyboard.press('ArrowDown')
+    await expect.poll(async () => (await readPlayedWords(page)).join(' ')).toContain(toWords(SENTENCES[1]).join(' '))
+    const words = await readPlayedWords(page)
+    const count = words.length - toWords(SENTENCES[1]).length
+    expect(count).toBeLessThan(toWords(FIRST).length)
+    expect(words).toEqual([...toWords(FIRST).slice(0, count), ...toWords(SENTENCES[1])])
+
+    await page.keyboard.press('Control+j')
+    await expect.poll(async () => (await readPlayedWords(page)).length).toBeGreaterThan(words.length)
+    await page.evaluate(() => {
+      document.hasFocus = () => false
+      window.dispatchEvent(new Event('blur'))
+    })
+    const stopped = (await readPlayedWords(page)).length
+    await page.waitForTimeout(1000)
+    expect(await readPlayedWords(page)).toHaveLength(stopped)
+  })
+
+  test('a sentence with a word that Youdao does not have is read by the system', async ({ page }) => {
+    await useVoices(page)
+    await loseWords(page, (word) => word === 'cancel')
     await open(page)
     await type(page, 'I')
     await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST])
+    expect(await readPlayedWords(page)).toEqual([])
+  })
+
+  test('without a voice of the system, only the missing word is left out', async ({ page }) => {
+    await useVoices(page, [{ name: 'Tingting', lang: 'zh-CN' }])
+    await loseWords(page, (word) => word === 'cancel')
+    await open(page)
     await page.keyboard.press('Control+j')
-    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST, FIRST])
-    expect(await page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays)).toEqual([])
+    await expect.poll(() => readPlayedWords(page)).toEqual(toWords(FIRST).filter((word) => word !== 'cancel'))
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
   })
 
   for (const { accent, voice } of [
@@ -326,6 +407,7 @@ test.describe('hints', () => {
     { accent: 'uk', voice: 'Daniel' },
   ]) {
     test(`the ${accent} voice is not one of the old synthetic ones`, async ({ page }) => {
+      await loseWords(page)
       await useVoices(page, [
         { name: 'Tingting', lang: 'zh-CN' },
         { name: 'Flo (English (United Kingdom))', lang: 'en-GB' },
@@ -349,6 +431,7 @@ test.describe('hints', () => {
 
   for (const failure of [{ error: 'network' }, { isSilent: true }]) {
     test(`an online voice that ${failure.error ? 'fails' : 'never starts'} gives way to one of the system`, async ({ page }) => {
+      await loseWords(page)
       await useVoices(page, [
         { name: 'Microsoft David - English (United States)' },
         { name: 'Microsoft Aria Online (Natural) - English (United States)', isOnline: true, ...failure },
@@ -364,11 +447,13 @@ test.describe('hints', () => {
   }
 
   test('without an English voice, dictation says so and leads to another way', async ({ page }) => {
+    await loseWords(page)
     await useVoices(page, [{ name: 'Microsoft Huihui - Chinese (Simplified, PRC)', lang: 'zh-CN' }])
     await open(page, { hint: 'dictation' })
-    await expect(page.getByText('这台电脑读不出英语，没法听写')).toBeVisible()
+    await type(page, 'x')
+    await expect(page.getByText(`${UNREADABLE}，没法听写`)).toBeVisible()
     await page.getByRole('button', { name: '换成「只看中文」' }).click()
-    await expect(page.getByText('这台电脑读不出英语')).toBeHidden()
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
     await expect(current(page).getByTestId('translation')).toBeVisible()
     await type(page, `${FIRST} `)
     await expect(dots(page, 'right')).toHaveCount(1)
@@ -376,24 +461,60 @@ test.describe('hints', () => {
   })
 
   test('without an English voice, the other ways stay quiet until the user wants to listen', async ({ page }) => {
+    await loseWords(page)
     await useVoices(page, [{ name: 'Microsoft Huihui - Chinese (Simplified, PRC)', lang: 'zh-CN' }])
     await open(page)
     await type(page, 'I ')
-    await expect(page.getByText('这台电脑读不出英语')).toBeHidden()
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
     await page.keyboard.press('Control+j')
-    await expect(page.getByText('这台电脑读不出英语')).toBeVisible()
+    await expect(page.getByText(UNREADABLE)).toBeVisible()
     await page.getByRole('button', { name: '关闭', exact: true }).click()
-    await expect(page.getByText('这台电脑读不出英语')).toBeHidden()
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
     // The keys still go to the sentence.
     await type(page, 'had')
     await expect(right(page).last()).toHaveText('d')
   })
 
   test('a voice that never starts is not waited for in dictation', async ({ page }) => {
+    await loseWords(page)
     await useVoices(page, [{ ...SAMANTHA, isSilent: true }])
     await open(page, { hint: 'dictation' })
     await type(page, 'I')
-    await expect(page.getByText('这台电脑读不出英语，没法听写')).toBeVisible()
+    await expect(page.getByText(`${UNREADABLE}，没法听写`)).toBeVisible()
+  })
+
+  test('the only English voice, from the internet, is tried again after a failure', async ({ page }) => {
+    await loseWords(page)
+    const google = { name: 'Google US English', isOnline: true }
+    await useVoices(page, [{ ...google, error: 'network' }])
+    await open(page)
+    for (const count of [1, 2, 3]) {
+      await page.keyboard.press('Control+j')
+      await expect.poll(() => readSpoken(page)).toHaveLength(count)
+      await expect(page.getByText(UNREADABLE)).toBeVisible()
+    }
+  })
+
+  test('an English voice that is listed late still reads the first sentence', async ({ page }) => {
+    await loseWords(page)
+    await useVoices(page, [{ name: 'Tingting', lang: 'zh-CN' }, SAMANTHA])
+    await page.addInitScript(() => {
+      const all = window.speechSynthesis.getVoices()
+      let voices = all.slice(0, 1)
+      window.speechSynthesis.getVoices = () => voices
+      Object.assign(window, {
+        __addVoices: () => {
+          voices = all
+          window.speechSynthesis.dispatchEvent(new Event('voiceschanged'))
+        },
+      })
+    })
+    await open(page)
+    await type(page, 'I')
+    await page.waitForTimeout(400)
+    expect(await readSpoken(page)).toEqual([])
+    await page.evaluate(() => (window as unknown as { __addVoices: () => void }).__addVoices())
+    await expect.poll(() => readSpoken(page)).toEqual([{ text: FIRST, voice: 'Samantha' }])
   })
 })
 

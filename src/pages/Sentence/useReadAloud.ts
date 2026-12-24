@@ -1,9 +1,10 @@
 import { pronunciationConfigAtom } from '@/store'
-import { speakEnglish, stopSpeaking } from '@/utils/englishVoice'
+import { preloadSentence, readSentence, stopSentence, unloadSentences } from '@/utils/sentenceVoice'
+import { unlockWordSounds } from '@/utils/wordSounds'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef } from 'react'
 
-/** Reads one sentence at a time. Youdao, which reads the words, has almost no sentences, so this is a voice of the system. */
+/** Reads one sentence at a time. */
 export type ReadAloud = {
   read: (text: string) => void
   /** Before the first key or click, browsers do not play anything. Then `readPending` reads it, unless something else was read. */
@@ -13,6 +14,8 @@ export type ReadAloud = {
   setCurrent: (text: string) => void
   readCurrent: () => void
   stop: () => void
+  /** Gets the sounds of the next sentence, so that it starts without a delay. */
+  preload: (text: string) => void
 }
 
 const hasBeenActive = () =>
@@ -28,25 +31,42 @@ export function useReadAloud(): ReadAloud {
 
   const stop = useCallback(() => {
     pendingRef.current = undefined
-    stopSpeaking()
+    stopSentence()
   }, [])
   const read = useCallback((text: string) => {
     pendingRef.current = undefined
-    speakEnglish(text, configRef.current)
+    readSentence(text, configRef.current)
   }, [])
+  const preload = useCallback((text: string) => preloadSentence(text, configRef.current.isBritish), [])
   const readWhenAllowed = useCallback(
     (text: string) => {
       if (hasBeenActive()) return read(text)
       stop()
       pendingRef.current = text
+      preload(text)
     },
-    [read, stop],
+    [preload, read, stop],
   )
   const readPending = useCallback(() => {
     if (pendingRef.current) read(pendingRef.current)
   }, [read])
 
-  useEffect(() => stop, [type, stop])
+  // Another accent has other sounds.
+  useEffect(() => unloadSentences, [type])
+  useEffect(() => {
+    // Before the listeners of the page, which may read a sentence at once.
+    const unlock = () => {
+      unlockWordSounds()
+      removeListeners()
+    }
+    const removeListeners = () => {
+      window.removeEventListener('keydown', unlock, true)
+      window.removeEventListener('pointerup', unlock, true)
+    }
+    window.addEventListener('keydown', unlock, true)
+    window.addEventListener('pointerup', unlock, true)
+    return removeListeners
+  }, [])
 
   const setCurrent = useCallback((text: string) => {
     currentRef.current = text
@@ -56,7 +76,7 @@ export function useReadAloud(): ReadAloud {
   }, [read])
 
   return useMemo(
-    () => ({ read, readWhenAllowed, readPending, setCurrent, readCurrent, stop }),
-    [read, readCurrent, readPending, readWhenAllowed, setCurrent, stop],
+    () => ({ read, readWhenAllowed, readPending, setCurrent, readCurrent, stop, preload }),
+    [preload, read, readCurrent, readPending, readWhenAllowed, setCurrent, stop],
   )
 }

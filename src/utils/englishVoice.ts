@@ -1,6 +1,4 @@
-export type VoiceStatus = 'unknown' | 'available' | 'unavailable'
-
-type SpeakOptions = { volume: number; rate: number; isBritish: boolean }
+type SpeakOptions = { volume: number; rate: number; isBritish: boolean; onStart?: () => void; onFailure?: () => void }
 
 /** The effects and the old synthetic voices of macOS. Safari and Firefox list some of them first. */
 const POOR_VOICES =
@@ -8,6 +6,8 @@ const POOR_VOICES =
 
 /** In milliseconds. A voice of the system starts at once, but one from the internet may never come. */
 const START_TIMEOUT = 3000
+/** In milliseconds. Without another voice, a slow one is worth waiting for. */
+const LAST_START_TIMEOUT = 10000
 /** In milliseconds. Browsers fill the list of voices only some time after it is asked for. */
 const VOICES_TIMEOUT = 1000
 
@@ -34,43 +34,7 @@ export function sortEnglishVoices(voices: SpeechSynthesisVoice[], isBritish: boo
     .map(({ voice }) => voice)
 }
 
-let status: VoiceStatus = 'unknown'
-let isWatching = false
-const listeners = new Set<() => void>()
-
-function setStatus(next: VoiceStatus) {
-  if (status === next) return
-  status = next
-  listeners.forEach((listener) => listener())
-}
-
-function checkVoices() {
-  const voices = getSynth()?.getVoices() ?? []
-  // Some browsers have no list and speak anyway.
-  if (voices.length === 0) return
-  const hasEnglish = sortEnglishVoices(voices, false).length > 0
-  if (!hasEnglish) setStatus('unavailable')
-  else if (status === 'unavailable') setStatus('unknown')
-}
-
-/** Tells whether this computer can read English. Asking also makes the browser load its voices. */
-export function subscribeToVoiceStatus(listener: () => void) {
-  listeners.add(listener)
-  if (!isWatching) {
-    isWatching = true
-    const synth = getSynth()
-    if (synth) {
-      // Old versions of Safari do not have this event.
-      synth.addEventListener?.('voiceschanged', checkVoices)
-      checkVoices()
-    } else setStatus('unavailable')
-  }
-  return () => void listeners.delete(listener)
-}
-
-export const getVoiceStatus = () => status
-
-/** A voice from the internet that did not work is not tried again. */
+/** Voices from the internet that did not work the last time. The voices of the system come before them. */
 const brokenVoices = new Set<string>()
 let reading = 0
 let timer = 0
@@ -87,13 +51,15 @@ export function stopSpeaking() {
 /** Reads an English text with a voice of the system, instead of the one before. */
 export function speakEnglish(text: string, options: SpeakOptions) {
   const synth = getSynth()
-  if (!synth) return setStatus('unavailable')
+  if (!synth) return options.onFailure?.()
   const isBusy = synth.speaking || synth.pending
   stopSpeaking()
   const id = reading
 
   const speakWith = (voices: SpeechSynthesisVoice[]) => {
     const [voice, ...others] = voices
+    // Another voice from the internet would most likely fail as well.
+    const next = voice?.localService ? [] : others.filter(({ localService }) => localService)
     const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = voice?.lang ?? (options.isBritish ? 'en-GB' : 'en-US')
     if (voice) utterance.voice = voice
@@ -104,42 +70,49 @@ export function speakEnglish(text: string, options: SpeakOptions) {
       if (current !== utterance) return
       window.clearTimeout(timer)
       if (voice && !voice.localService) brokenVoices.add(voice.voiceURI)
-      // The other voices of the system would fail as well.
-      const next = voice?.localService ? [] : others.filter(({ localService }) => localService)
-      if (next.length === 0) return setStatus('unavailable')
+      if (next.length === 0) {
+        stopSpeaking()
+        return options.onFailure?.()
+      }
       synth.cancel()
       timer = window.setTimeout(() => speakWith(next), 0)
     }
     utterance.onstart = () => {
       if (current !== utterance) return
       window.clearTimeout(timer)
-      setStatus('available')
+      if (voice) brokenVoices.delete(voice.voiceURI)
+      options.onStart?.()
     }
     utterance.onerror = ({ error }) => {
       // Before the first key or click, a browser may refuse. That says nothing about the voices.
       if (error !== 'canceled' && error !== 'interrupted' && error !== 'not-allowed') onFailure()
     }
     current = utterance
-    timer = window.setTimeout(onFailure, START_TIMEOUT)
+    const isLastSlow = voice && !voice.localService && next.length === 0
+    timer = window.setTimeout(onFailure, isLastSlow ? LAST_START_TIMEOUT : START_TIMEOUT)
     synth.speak(utterance)
   }
 
-  const start = () => {
+  const start = (isLastTry: boolean) => {
     if (reading !== id) return
-    window.clearTimeout(timer)
-    synth.removeEventListener?.('voiceschanged', start)
     const all = synth.getVoices()
-    const voices = sortEnglishVoices(all, options.isBritish).filter(({ voiceURI }) => !brokenVoices.has(voiceURI))
+    const voices = sortEnglishVoices(all, options.isBritish)
+    // The list can be empty at first, or have only some of the voices.
+    if (voices.length === 0 && !isLastTry) return
+    window.clearTimeout(timer)
+    synth.removeEventListener?.('voiceschanged', onVoices)
     // A Chinese voice spells the words out.
-    if (all.length > 0 && voices.length === 0) return setStatus('unavailable')
-    speakWith(voices)
+    if (all.length > 0 && voices.length === 0) return options.onFailure?.()
+    const isBroken = ({ voiceURI }: SpeechSynthesisVoice) => brokenVoices.has(voiceURI)
+    speakWith([...voices.filter((voice) => !isBroken(voice)), ...voices.filter(isBroken)])
   }
+  const onVoices = () => start(false)
 
-  if (synth.getVoices().length === 0 && status === 'unknown') {
-    synth.addEventListener?.('voiceschanged', start)
-    timer = window.setTimeout(start, VOICES_TIMEOUT)
+  if (sortEnglishVoices(synth.getVoices(), options.isBritish).length === 0) {
+    synth.addEventListener?.('voiceschanged', onVoices)
+    timer = window.setTimeout(() => start(true), VOICES_TIMEOUT)
   } else if (isBusy) {
     // Some browsers drop what is said in the same turn as `cancel`.
-    timer = window.setTimeout(start, 0)
-  } else start()
+    timer = window.setTimeout(() => start(true), 0)
+  } else start(true)
 }
