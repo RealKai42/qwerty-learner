@@ -2,7 +2,7 @@ import { type Page, expect, readWord, test } from './setup'
 import { readFileSync } from 'node:fs'
 
 const cet4Words: { name: string }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf8'))
-const cet4Examples: Record<string, { en: string }> = JSON.parse(readFileSync('public/examples/CET4_T.json', 'utf8'))
+const library: Record<string, { en: string }> = JSON.parse(readFileSync('examples/en.json', 'utf8'))
 
 const example = (page: Page) => page.getByTestId('example')
 
@@ -33,7 +33,7 @@ async function watchExamples(page: Page) {
 async function readWordsWithExample(page: Page): Promise<string[]> {
   const seen = await page.evaluate(() => [...((window as Window & { seenExamples?: Set<string> }).seenExamples ?? [])])
   const words = seen.map((line) => line.split(': ')[0])
-  expect(seen).toEqual(words.map((word) => `${word}: ${cet4Examples[word]?.en}`))
+  expect(seen).toEqual(words.map((word) => `${word}: ${library[word]?.en}`))
   return words
 }
 
@@ -54,7 +54,7 @@ test('a word shows an example with its source', async ({ page }) => {
 })
 
 test('the word stays in place when the examples arrive', async ({ page }) => {
-  let release = () => {}
+  let release: () => void = () => undefined
   const isReleased = new Promise<void>((resolve) => (release = resolve))
   await page.route('**/examples/*.json', async (route) => {
     await isReleased
@@ -188,9 +188,9 @@ test('the practice goes on when the examples fail to load', async ({ page }) => 
 })
 
 test('a dictionary without examples looks as before', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('cet6')))
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('IELTS-oral-900')))
   await page.goto('/')
-  await expect.poll(() => readWord(page)).not.toBe('')
+  await expect(page.locator('span.font-mono').first()).toBeVisible()
   await expect(example(page)).toHaveCount(0)
 })
 
@@ -199,6 +199,7 @@ test('a word of the word book shows the example of its dictionary', async ({ pag
     const word = { trans: ['释义'], usphone: '', ukphone: '', language: 'en', languageCategory: 'en' }
     const words = [
       { ...word, name: 'govern', dict: 'cet4' },
+      { ...word, name: 'cancel', dict: 'IELTS-oral-900' },
       { ...word, name: 'abandon', dict: 'cet6' },
     ]
     localStorage.setItem('wordBookPractice', JSON.stringify({ words }))
@@ -209,8 +210,11 @@ test('a word of the word book shows the example of its dictionary', async ({ pag
   await expect(example(page).locator('strong')).toHaveText('governed')
   await page.keyboard.press('Enter')
   await typeWord(page, 'govern')
-  await expect.poll(() => readWord(page)).toBe('abandon')
+  await expect.poll(() => readWord(page)).toBe('cancel')
   await expect(example(page)).toHaveCount(0)
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('abandon')
+  await expect(example(page).locator('strong')).toHaveText('abandoned')
 })
 
 test('fast typing, a refresh and another chapter never show the example of another word', async ({ page }) => {
@@ -247,12 +251,12 @@ test('another dictionary does not show the examples of the last one', async ({ p
   // Both dictionaries start with the same word, so this opens another chapter.
   await page.getByRole('button', { name: '第 2 章' }).first().click()
   await expect.poll(() => readWord(page)).not.toMatch(/^(cancel)?$/)
-  await page.waitForTimeout(500)
-  expect(await readWordsWithExample(page)).toEqual(['cancel'])
+  await expect(example(page)).toBeVisible()
+  expect(await readWordsWithExample(page)).toEqual(['cancel', await readWord(page)])
 })
 
 test('typing goes on while the examples load, and the word of that moment gets its own', async ({ page }) => {
-  let release = () => {}
+  let release: () => void = () => undefined
   const isReleased = new Promise<void>((resolve) => (release = resolve))
   await page.route('**/examples/*.json', async (route) => {
     await isReleased

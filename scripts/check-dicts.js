@@ -3,66 +3,23 @@
 const fs = require('fs')
 const path = require('path')
 const ts = require('typescript')
+const { listDictionaries, readJson, readWords } = require('./dictionaries')
+const { LIBRARY, listEnglishDictionaries } = require('./examples')
 
 const root = path.join(__dirname, '..')
-const sourcePath = path.join(root, 'src', 'resources', 'dictionary.ts')
-const source = ts.createSourceFile(sourcePath, fs.readFileSync(sourcePath, 'utf-8'), ts.ScriptTarget.Latest, true)
-
-const entries = []
-const visit = (node) => {
-  if (ts.isObjectLiteralExpression(node)) {
-    const entry = {}
-    node.properties.forEach((property) => {
-      if (ts.isPropertyAssignment(property) && ts.isLiteralExpression(property.initializer)) {
-        entry[property.name.getText()] = property.initializer.text
-      }
-      if (ts.isPropertyAssignment(property) && property.name.getText() === 'tags' && ts.isArrayLiteralExpression(property.initializer)) {
-        entry.tags = property.initializer.elements.map((element) => element.text)
-      }
-      if (ts.isPropertyAssignment(property) && property.name.getText() === 'chapters') {
-        entry.chapterLengths = [...property.initializer.getText().matchAll(/length: (\d+)/g)].map((match) => Number(match[1]))
-      }
-    })
-    if (entry.id && entry.url) entries.push({ ...entry, length: Number(entry.length) })
-  }
-  ts.forEachChild(node, visit)
-}
-visit(source)
+const entries = listDictionaries()
 
 const errors = []
 const urlById = new Map()
 
-/** A word that the sentence does not have would not be highlighted, and dictation would give it away. */
-const checkExamples = (id, exampleUrl, words) => {
-  let examples
-  try {
-    examples = JSON.parse(fs.readFileSync(path.join(root, 'public', exampleUrl), 'utf-8'))
-  } catch (error) {
-    errors.push(`${id}: cannot read ${exampleUrl} (${error.message})`)
-    return
-  }
-  const names = new Set(words.map((word) => word.name))
-  Object.entries(examples).forEach(([name, { en, zh, form = name.toLowerCase(), tatoeba }]) => {
-    const position = `${id}: the example of ${name} in ${exampleUrl}`
-    if (!names.has(name)) errors.push(`${position} belongs to no word`)
-    if (!en || !zh) errors.push(`${position} is incomplete`)
-    else if (!en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)) {
-      errors.push(`${position} does not contain ${form}`)
-    } else if (zh.split(/[^A-Za-z-]+/).some((part) => [name.toLowerCase(), form].includes(part.toLowerCase()))) {
-      errors.push(`${position} gives the word away in its translation, which dictation shows`)
-    }
-    if (tatoeba && !(tatoeba.id && tatoeba.author && tatoeba.zhId && tatoeba.zhAuthor)) errors.push(`${position} has no complete source`)
-  })
-}
-
-entries.forEach(({ id, url, exampleUrl, length, chapterLengths }) => {
+entries.forEach(({ id, url, length, chapterLengths }) => {
   // A dictionary that is listed twice is also counted twice.
   if (urlById.has(id)) errors.push(`${id}: the id is listed twice`)
   urlById.set(id, url)
 
   let words
   try {
-    words = JSON.parse(fs.readFileSync(path.join(root, 'public', url), 'utf-8').replace(/^\uFEFF/, ''))
+    words = readWords(url)
   } catch (error) {
     errors.push(`${id}: cannot read ${url} (${error.message})`)
     return
@@ -72,7 +29,6 @@ entries.forEach(({ id, url, exampleUrl, length, chapterLengths }) => {
     return
   }
 
-  if (exampleUrl) checkExamples(id, exampleUrl, words)
   if (words.length !== length) errors.push(`${id}: length is ${length}, but ${url} has ${words.length} words`)
   if (chapterLengths) {
     const total = chapterLengths.reduce((sum, chapterLength) => sum + chapterLength, 0)
@@ -82,6 +38,20 @@ entries.forEach(({ id, url, exampleUrl, length, chapterLengths }) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
   })
+})
+
+// A word that the sentence does not have would not be highlighted, and dictation would give it away.
+const exampleNames = new Set(listEnglishDictionaries().flatMap(({ url }) => readWords(url).map(({ name }) => name)))
+Object.entries(readJson(LIBRARY)).forEach(([name, { en, zh, form = name.toLowerCase(), tatoeba }]) => {
+  const position = `the example of ${name} in ${LIBRARY}`
+  if (!exampleNames.has(name)) errors.push(`${position} belongs to no word`)
+  if (!en || !zh) errors.push(`${position} is incomplete`)
+  else if (!en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)) {
+    errors.push(`${position} does not contain ${form}`)
+  } else if (zh.split(/[^A-Za-z-]+/).some((part) => [name.toLowerCase(), form].includes(part.toLowerCase()))) {
+    errors.push(`${position} gives the word away in its translation, which dictation shows`)
+  }
+  if (tatoeba && !(tatoeba.id && tatoeba.author && tatoeba.zhId && tatoeba.zhAuthor)) errors.push(`${position} has no complete source`)
 })
 
 /** Runs a file of src/resources that imports only types. */

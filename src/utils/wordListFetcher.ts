@@ -1,3 +1,4 @@
+import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExamples } from '@/typings'
 
 // Some dictionaries store trans as one string, or leave it out.
@@ -13,6 +14,12 @@ async function fetchJson<T>(url: string): Promise<T> {
   const response = await fetch(URL_PREFIX + url)
   if (!response.ok) throw new Error(`Failed to load ${url}: ${response.status}`)
   return response.json()
+}
+
+/** The example sentences of a dictionary. The build makes these files, see examples/README.md. */
+export function getExampleUrl(dictId: string): string | undefined {
+  if (idDictionaryMap[dictId]?.language !== 'en' || EXAMPLES.without.includes(dictId)) return undefined
+  return `/examples/${encodeURIComponent(dictId)}.${EXAMPLES.version}.json`
 }
 
 export const examplesFetcher = (url: string) => fetchJson<WordExamples>(url)

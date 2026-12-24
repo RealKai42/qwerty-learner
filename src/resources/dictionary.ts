@@ -10,7 +10,6 @@ const chinaExam: DictionaryResource[] = [
     category: '中国考试',
     tags: ['大学英语'],
     url: '/dicts/CET4_T.json',
-    exampleUrl: '/examples/CET4_T.json',
     length: 2607,
     language: 'en',
     languageCategory: 'en',
