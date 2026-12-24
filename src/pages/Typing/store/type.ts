@@ -49,6 +49,8 @@ export type TypingState = {
   chapterData: ChapterData
   timerData: TimerData
   isTyping: boolean
+  /** The key that started practice. It can also be the letter that comes next. */
+  startKey?: string
   isFinished: boolean
   isShowSkip: boolean
   isTransVisible: boolean

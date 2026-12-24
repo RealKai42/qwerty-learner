@@ -21,6 +21,13 @@ const hasKeyboardAtom = atom(false)
 /** Set once a text area receives text. The on-screen keyboard only helps the dictionaries that use a text area. */
 export const hasTypedInTextAreaAtom = atom(false)
 
+/** Whether the letters come from a keyboard, not from the screen. */
+export function useHasKeyboard(): boolean {
+  const isTouchDevice = useIsTouchDevice()
+  const hasKeyboard = useAtomValue(hasKeyboardAtom)
+  return !isTouchDevice || hasKeyboard
+}
+
 /** Browsers do not say whether a keyboard is connected, so a touch device needs one until the first key press. */
 export function useNeedsKeyboard(): boolean {
   const isTouchDevice = useIsTouchDevice()

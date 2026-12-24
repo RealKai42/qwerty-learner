@@ -71,7 +71,7 @@ export type TypingStateAction =
       payload: { words: WordWithIndex[]; shouldShuffle: boolean; initialIndex?: number; stats?: ChapterStats }
     }
   | { type: TypingStateActionType.SET_IS_SKIP; payload: boolean }
-  | { type: TypingStateActionType.SET_IS_TYPING; payload: boolean }
+  | { type: TypingStateActionType.SET_IS_TYPING; payload: boolean; key?: string }
   | { type: TypingStateActionType.TOGGLE_IS_TYPING }
   | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes } }
   | { type: TypingStateActionType.REPORT_CORRECT_WORD }
@@ -138,10 +138,12 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       break
     case TypingStateActionType.SET_IS_TYPING:
       state.isTyping = action.payload
+      state.startKey = action.key
       break
 
     case TypingStateActionType.TOGGLE_IS_TYPING:
       state.isTyping = !state.isTyping
+      state.startKey = undefined
       break
     case TypingStateActionType.REPORT_CORRECT_WORD: {
       state.chapterData.correctCount += 1
