@@ -495,8 +495,9 @@
     {
         "name": "all",
         "trans": [
-            "adj. 一切的，所有的；全部的，总的，整个的尽量的，极度的pron. 全部；一切",
-            "adv. 完全地，很ALL"
+            "adj. 一切的，所有的；全部的，总的，整个的；尽量的，极度的",
+            "pron. 全部；一切",
+            "adv. 完全地，很"
         ],
         "usphone": "ɔl",
         "ukphone": "ɔːl"
@@ -795,7 +796,8 @@
     {
         "name": "another",
         "trans": [
-            "adj. 又一个, 再一个；另一的, 其他一种pron. 另一个, 别个；再一个"
+            "adj. 又一个, 再一个；另一的, 其他一种",
+            "pron. 另一个, 别个；再一个"
         ],
         "usphone": "ə'nʌðɚ",
         "ukphone": "ə'nʌðə"
@@ -829,7 +831,8 @@
     {
         "name": "any",
         "trans": [
-            "adj. 任何的；所有的；丝毫pron. 任何；任何一个；若干",
+            "adj. 任何的；所有的；丝毫",
+            "pron. 任何；任何一个；若干",
             "adv. 稍微；少许"
         ],
         "usphone": "'ɛni",
@@ -923,7 +926,7 @@
     {
         "name": "appear",
         "trans": [
-            "vi. 出现, 显现产生, 出版link ",
+            "vi. 出现, 显现产生, 出版link",
             "v. 显得, 似乎",
             "时态:appeared, appearing, appears"
         ],
@@ -1701,7 +1704,7 @@
     {
         "name": "become",
         "trans": [
-            "link ",
+            "link",
             "v. 变为, 成为",
             "vt. 适合",
             "时态:became become, becoming, becomes"
@@ -2318,7 +2321,8 @@
         "name": "both",
         "trans": [
             "adj. 两者的；两个的",
-            "adv. 又；并；两者皆pron. 两者都；双方都",
+            "adv. 又；并；两者皆",
+            "pron. 两者都；双方都",
             "conj. 既…且…"
         ],
         "usphone": "boθ",
@@ -2995,8 +2999,8 @@
     {
         "name": "camp",
         "trans": [
-            "n. 营地；阵营 ",
-            " vi. 扎营；露营"
+            "n. 营地；阵营",
+            "vi. 扎营；露营"
         ],
         "usphone": "kæmp",
         "ukphone": "kæmp"
@@ -3352,7 +3356,8 @@
     {
         "name": "certain",
         "trans": [
-            "adj. 肯定的，无疑的；有把握的；确定的（不提及细节时用）；某事，某人，某种 （与人名连用，表示说话者不识其人）某某，某位，一位叫…的轻微的；微小的；显而易见却难以描述的pron. （不提及人或事物的名称时用）某些，一些，若干"
+            "adj. 肯定的，无疑的；有把握的；确定的（不提及细节时用）；某事，某人，某种 （与人名连用，表示说话者不识其人）某某，某位，一位叫…的轻微的；微小的；显而易见却难以描述的",
+            "pron. （不提及人或事物的名称时用）某些，一些，若干"
         ],
         "usphone": "ˈsɜːrtn",
         "ukphone": "ˈsɜːtn"
@@ -4201,7 +4206,8 @@
         "name": "come",
         "trans": [
             "vi. 来；出现；到达；变成；开始；发生",
-            "vt. 做；假装；将满（…岁）int. 嗨！",
+            "vt. 做；假装；将满（…岁）",
+            "int. 嗨！",
             "时态:came come, coming, comes"
         ],
         "usphone": "kʌm",
@@ -5505,7 +5511,8 @@
         "name": "dear",
         "trans": [
             "adj. 亲爱的；昂贵的；尊敬的",
-            "adv. 高价地；疼爱地int. 哎呀",
+            "adv. 高价地；疼爱地",
+            "int. 哎呀",
             "n. 亲爱的人",
             "比较级:dearer, dearest",
             "副 词:dearly",
@@ -6609,7 +6616,8 @@
     {
         "name": "each",
         "trans": [
-            "adj. 每一, 各个的pron. 每个",
+            "adj. 每一, 各个的",
+            "pron. 每个",
             "adv. 每, 各自"
         ],
         "usphone": "itʃ",
@@ -7383,7 +7391,8 @@
         "name": "evening",
         "trans": [
             "n. 傍晚；晚上；后期；（联欢性的）晚会",
-            "adj. 在晚上的；为晚上的；晚上用的int. 晚上好（等于good evening）"
+            "adj. 在晚上的；为晚上的；晚上用的",
+            "int. 晚上好（等于good evening）"
         ],
         "usphone": "'ivnɪŋ",
         "ukphone": "'iːv(ə)nɪŋ"
@@ -7815,7 +7824,7 @@
         "name": "fall",
         "trans": [
             "vi. 降落，落下跌倒降低，减退来临，降临失势，垮台；沦陷，失守下垂；倾斜",
-            "vi. & link ",
+            "vi. & link",
             "v. 成为，变为；进入…状态",
             "n. 跌落，下落；下降，降低，减少掉落的距离，落差陷落；垮台；灭亡；没落堕落，沦落瀑布〈美〉秋天",
             "时态:fell fallen falling，falls"
@@ -8049,7 +8058,7 @@
         "name": "feel",
         "trans": [
             "vt. 触, 摸",
-            "vt. & vi. & link ",
+            "vt. & vi. & link",
             "v. 由触摸而得知[感觉到]觉得, 认为",
             "n. 感觉, 手感触, 摸直觉",
             "时态:felt feeling, feels"
@@ -8121,7 +8130,8 @@
     {
         "name": "few",
         "trans": [
-            "adj. 很少的；几乎没有的pron. 很少",
+            "adj. 很少的；几乎没有的",
+            "pron. 很少",
             "n. 很少数",
             "比较级:fewer, fewest",
             "名 词:fewness"
@@ -9522,7 +9532,7 @@
     {
         "name": "go",
         "trans": [
-            "vi. 去；走；行；驶进行，运行，运转放，置伸展，通往；消失，丢失垮下来，死花费，销售行，有效据说，流传link ",
+            "vi. 去；走；行；驶进行，运行，运转放，置伸展，通往；消失，丢失垮下来，死花费，销售行，有效据说，流传link",
             "v. 发出…声音；变得，成为，处于…状态",
             "n. 轮到机会精力，干劲",
             "时态:went gone going，goes"
@@ -10600,7 +10610,8 @@
     {
         "name": "here",
         "trans": [
-            "adv. 在这里；此时int. 嘿！；喂！",
+            "adv. 在这里；此时",
+            "int. 嘿！；喂！",
             "n. 这里"
         ],
         "usphone": "hɪr",
@@ -11377,7 +11388,8 @@
     {
         "name": "indeed",
         "trans": [
-            "adv. 真正地；的确；甚至；实在int. 真的（表示惊讶、怀疑、讽刺等）"
+            "adv. 真正地；的确；甚至；实在",
+            "int. 真的（表示惊讶、怀疑、讽刺等）"
         ],
         "usphone": "ɪnˈdiːd",
         "ukphone": "ɪnˈdiːd"
@@ -12437,7 +12449,8 @@
         "name": "later",
         "trans": [
             "adv. 晚些时候；过些时间",
-            "adj. 晚一些的；稍后的；在快结束的时候；在（某人）生命的晚期；较现代；相对近期的int.再见！（道别的一种方式）（同Laters）"
+            "adj. 晚一些的；稍后的；在快结束的时候；在（某人）生命的晚期；较现代；相对近期的",
+            "int.再见！（道别的一种方式）（同Laters）"
         ],
         "usphone": "ˈleɪtər",
         "ukphone": "ˈleɪtə(r)"
@@ -12957,7 +12970,8 @@
     {
         "name": "little",
         "trans": [
-            "adj. 小的, 幼小的, 矮小的(时间、距离)短的琐碎的, 微不足道的pron. 少量, 些许",
+            "adj. 小的, 幼小的, 矮小的(时间、距离)短的琐碎的, 微不足道的",
+            "pron. 少量, 些许",
             "adv. 少到几乎没有, 毫不, 难得, 很少",
             "比较级:littler, less；also lesserlittlest, least",
             "名 词:littleness"
@@ -13342,7 +13356,8 @@
         "trans": [
             "n. 份额；许多；命运；阄",
             "adv. （与形容词和副词连用）很，非常；（与动词连用）非常",
-            "vi. 抽签；抓阄pron. 大量，许多",
+            "vi. 抽签；抓阄",
+            "pron. 大量，许多",
             "vt. 分组，把…划分（常与out连用）；把（土地）划分成块",
             "vi. 抽签，拈阄",
             "时态:lotted, lotting, lots"
@@ -14182,7 +14197,7 @@
     {
         "name": "might",
         "trans": [
-            "aux ",
+            "aux",
             "v. 表示许可表示可能表示询问情况用于婉转的请求或吁请",
             "n. 力气, 力量, 威力, 权力"
         ],
@@ -14282,7 +14297,8 @@
         "name": "mine",
         "trans": [
             "n. 矿山，矿井；矿，矿藏；地雷，水雷",
-            "v.（在某地）开矿，采矿埋雷于；布雷于；用雷炸毁（车辆）pron. 我的（第一人称单数所有格代词）",
+            "v.（在某地）开矿，采矿埋雷于；布雷于；用雷炸毁（车辆）",
+            "pron. 我的（第一人称单数所有格代词）",
             "时态:mined, mining, mines"
         ],
         "usphone": "maɪn",
@@ -14593,7 +14609,8 @@
         "name": "more",
         "trans": [
             "adv. 更, 更加",
-            "adj. 更多的pron. 更多的量"
+            "adj. 更多的",
+            "pron. 更多的量"
         ],
         "usphone": "mɔr",
         "ukphone": "mɔː"
@@ -14609,7 +14626,8 @@
     {
         "name": "most",
         "trans": [
-            "adv. 最很，非常pron. 大多数，大部分；最高额；最大值",
+            "adv. 最；很，非常",
+            "pron. 大多数，大部分；最高额；最大值",
             "adj. 最大的，最多的"
         ],
         "usphone": "most",
@@ -14794,7 +14812,8 @@
         "name": "much",
         "trans": [
             "adv. 非常, 很, 十分；差不多, 几乎很多地, 很大地, 程度极高地很大程度上, 常常",
-            "adj. 许多的, 大量的pron. 很多, 大量, 很大程度很好的东西more most"
+            "adj. 许多的, 大量的",
+            "pron. 很多, 大量, 很大程度很好的东西more most"
         ],
         "usphone": "mʌtʃ",
         "ukphone": "mʌtʃ"
@@ -14889,7 +14908,8 @@
     {
         "name": "my",
         "trans": [
-            "pron. 我的int. 哎呀（表示惊奇等）；喔唷"
+            "pron. 我的",
+            "int. 哎呀（表示惊奇等）；喔唷"
         ],
         "usphone": "maɪ",
         "ukphone": "maɪ"
@@ -15118,7 +15138,8 @@
         "trans": [
             "conj. 既不；也不",
             "adv. 两个都不；既不……也不",
-            "adj. 两者都不的pron. 两者都不"
+            "adj. 两者都不的",
+            "pron. 两者都不"
         ],
         "usphone": "'niðɚ",
         "ukphone": "'naɪðə"
@@ -20245,7 +20266,8 @@
     {
         "name": "rather",
         "trans": [
-            "adv. 宁可，宁愿；相当int. 当然啦（回答问题时用）"
+            "adv. 宁可，宁愿；相当",
+            "int. 当然啦（回答问题时用）"
         ],
         "usphone": "ˈræðər",
         "ukphone": "ˈrɑːðə(r)"
@@ -22911,7 +22933,8 @@
     {
         "name": "same",
         "trans": [
-            "adj. 相同的；同一的；无变化的；上述的（通常与the连用）pron. 同样的事物或人（通常与the连用）",
+            "adj. 相同的；同一的；无变化的；上述的（通常与the连用）",
+            "pron. 同样的事物或人（通常与the连用）",
             "adv. 同样地（通常与the连用）"
         ],
         "usphone": "sem",
@@ -23230,7 +23253,7 @@
             "n. 比率，率(运动、变化等的)速度；进度；费用，价格；房地产税，市政服务税；等级，水准",
             "vt. 估价；评估征税现值",
             "vt. & vi. 认为；把…算作",
-            "vt.，link ",
+            "vt.，link",
             "v. 定级",
             "时态:rated，rating，rates"
         ],
@@ -23607,7 +23630,7 @@
     {
         "name": "seem",
         "trans": [
-            "link ",
+            "link",
             "v. 好像；仿佛",
             "时态:seemed，seeming，seems"
         ],
@@ -26223,7 +26246,7 @@
         "name": "smell",
         "trans": [
             "n. 嗅觉嗅，闻气味；臭味",
-            "vt. & vi.&link ",
+            "vt. & vi.&link",
             "v. 嗅；闻",
             "vt. 闻到；嗅出",
             "时态:smelled，smeltsmelling，smells"
@@ -26414,7 +26437,8 @@
         "name": "so",
         "trans": [
             "adv. 如此，这么；确是如此",
-            "conj. 所以；因此pron. 这样"
+            "conj. 所以；因此",
+            "pron. 这样"
         ],
         "usphone": "so",
         "ukphone": "səʊ"
@@ -26636,7 +26660,8 @@
     {
         "name": "some",
         "trans": [
-            "adj. 一些；大约；某一pron. 一些；若干"
+            "adj. 一些；大约；某一",
+            "pron. 一些；若干"
         ],
         "usphone": "səm",
         "ukphone": "sʌm"
@@ -26655,7 +26680,8 @@
     {
         "name": "somebody",
         "trans": [
-            "n. 大人物；重要人物pron. 某人；有人"
+            "n. 大人物；重要人物",
+            "pron. 某人；有人"
         ],
         "usphone": "'sʌmbədi",
         "ukphone": "'sʌmbədɪ"
@@ -27751,8 +27777,8 @@
             "vi. 坐落，位于维持原状；保持效力停着",
             "vt. 竖放；忍耐；忍受；经得起，受得起",
             "vt. & vi. 站立，(使)直立，站着",
-            "vi. & link ",
-            "v. 处于某种状态link ",
+            "vi. & link",
+            "v. 处于某种状态link",
             "v. 高度为…",
             "时态:stood standing，stands",
             "名 词:stander"
@@ -28047,7 +28073,7 @@
         "name": "stay",
         "trans": [
             "vt. & vi. 停留；停止",
-            "vi.&link ",
+            "vi.&link",
             "v. 继续处于某种状态",
             "时态:stayed，staying，stays"
         ],
@@ -28972,7 +28998,8 @@
     {
         "name": "such",
         "trans": [
-            "adj. 这样的; 如此的；这么大的; 非常的pron. 这样的；事物[人]"
+            "adj. 这样的; 如此的；这么大的; 非常的",
+            "pron. 这样的；事物[人]"
         ],
         "usphone": "sʌtʃ",
         "ukphone": "sʌtʃ"
@@ -30180,7 +30207,7 @@
     {
         "name": "keep",
         "trans": [
-            "vt. & vi. & link ",
+            "vt. & vi. & link",
             "v. (使)保持；(使)继续",
             "vi. (食品)保持新鲜",
             "vt. 保有，保存，保留；阻止，防止，耽搁履行，遵守",
@@ -30592,7 +30619,8 @@
     {
         "name": "there",
         "trans": [
-            "adv. 在那里；在那点上；在那边int. 你瞧",
+            "adv. 在那里；在那点上；在那边",
+            "int. 你瞧",
             "n. 那个地方"
         ],
         "usphone": "ðɛr",
@@ -33749,7 +33777,7 @@
         "trans": [
             "n. 剩余物；残余；残骸；遗体；遗迹，遗址，废墟",
             "vi. 留下，逗留；剩下，余留；留待",
-            "vi. & link ",
+            "vi. & link",
             "v. 仍然是，依旧是",
             "时态:remained，remaining，remains"
         ],
@@ -34720,7 +34748,8 @@
     {
         "name": "several",
         "trans": [
-            "adj. 几个的；各自的pron. 几个；数个",
+            "adj. 几个的；各自的",
+            "pron. 几个；数个",
             "副 词:severally"
         ],
         "usphone": "'sɛvrəl",
@@ -35110,7 +35139,7 @@
     {
         "name": "weigh",
         "trans": [
-            "vt. & vi. 称…的重量link ",
+            "vt. & vi. 称…的重量link",
             "v. 重达",
             "vt. 权衡；考虑",
             "时态:weighed，weighing，weighs",
@@ -35148,7 +35177,8 @@
         "trans": [
             "adj. 受欢迎的",
             "n. 欢迎",
-            "vt. 欢迎int. 欢迎",
+            "vt. 欢迎",
+            "int. 欢迎",
             "时态:welcomed, welcoming, welcomes",
             "名 词:welcomer"
         ],
@@ -35223,7 +35253,8 @@
         "trans": [
             "pron. 什么；多么；多少",
             "adj. 什么；多么；何等",
-            "adv. 到什么程度，在哪一方面int. 什么；多么"
+            "adv. 到什么程度，在哪一方面",
+            "int. 什么；多么"
         ],
         "usphone": "wɑt",
         "ukphone": "wɒt"
@@ -35231,7 +35262,8 @@
     {
         "name": "whatever",
         "trans": [
-            "adj. 不管什么样的pron. 无论什么；诸如此类",
+            "adj. 不管什么样的",
+            "pron. 无论什么；诸如此类",
             "conj. 无论什么"
         ],
         "usphone": "wət'ɛvɚ",
@@ -35252,7 +35284,8 @@
         "name": "when",
         "trans": [
             "adv. 什么时候；在那时, 其时",
-            "conj. 在…时, 当时；如果, 要是既然, 考虑到pron. 什么时候；那时"
+            "conj. 在…时, 当时；如果, 要是既然, 考虑到",
+            "pron. 什么时候；那时"
         ],
         "usphone": "wɛn",
         "ukphone": "wen"
@@ -35278,7 +35311,8 @@
     {
         "name": "where",
         "trans": [
-            "adv. 在哪里pron. 哪里",
+            "adv. 在哪里",
+            "pron. 哪里",
             "conj. 在…的地方",
             "n. 地点"
         ],
@@ -35496,7 +35530,8 @@
     {
         "name": "why",
         "trans": [
-            "adv. 为什么int. 呵唷, 哎呀, 嗨"
+            "adv. 为什么",
+            "int. 呵唷, 哎呀, 嗨"
         ],
         "usphone": "waɪ",
         "ukphone": "waɪ"
@@ -36251,7 +36286,7 @@
         "trans": [
             "vi. 写，写字；写作，作曲；写信",
             "vt. 写，书写；著述；写信给",
-            "时态:wrote written ",
+            "时态:wrote written",
             "also writwriting, writes"
         ],
         "usphone": "raɪt",
@@ -36405,7 +36440,8 @@
     {
         "name": "yeah",
         "trans": [
-            "adv. [口]是int. 是"
+            "adv. [口]是",
+            "int. 是"
         ],
         "usphone": "jɛə",
         "ukphone": "jeə"
@@ -36536,7 +36572,8 @@
         "name": "well",
         "trans": [
             "adv. 好，对，满意地；友好地，和蔼地；彻底地，完全地夸奖地，称赞地有理由地，恰当地很，相当",
-            "adj. 健康的；痊愈的良好的；正常的；令人满意的int. (用于表示惊讶，疑虑，接受等)",
+            "adj. 健康的；痊愈的良好的；正常的；令人满意的",
+            "int. (用于表示惊讶，疑虑，接受等)",
             "n. 井，水井泉；源泉",
             "vi. (液体)涌出；流出；涌流",
             "时态:welled，welling，wells"
@@ -43668,7 +43705,8 @@
     {
         "name": "goodness",
         "trans": [
-            "n. 良好, 善良, 优良；精华, 精髓；上帝int. 天哪"
+            "n. 良好, 善良, 优良；精华, 精髓；上帝",
+            "int. 天哪"
         ],
         "usphone": "ˈɡʊdnəs",
         "ukphone": "ˈɡʊdnəs"
@@ -43900,7 +43938,8 @@
         "trans": [
             "n. 冰雹；致敬；招呼；一阵",
             "vt. 招呼；猛发；致敬；向...欢呼；使像下雹样落下（过去式hailed，过去分词hailed，现在分词hailing，第三人称单数hails）",
-            "vi. 下雹；招呼int. 欢迎；万岁",
+            "vi. 下雹；招呼",
+            "int. 欢迎；万岁",
             "时态:hailed, hailing, hails"
         ],
         "usphone": "heɪl",
@@ -55037,7 +55076,8 @@
         "name": "well",
         "trans": [
             "adv. 好，对，满意地；友好地，和蔼地；彻底地，完全地夸奖地，称赞地有理由地，恰当地很，相当",
-            "adj. 健康的；痊愈的良好的；正常的；令人满意的int. (用于表示惊讶，疑虑，接受等)",
+            "adj. 健康的；痊愈的良好的；正常的；令人满意的",
+            "int. (用于表示惊讶，疑虑，接受等)",
             "n. 井，水井泉；源泉",
             "vi. (液体)涌出；流出；涌流",
             "时态:welled，welling，wells"
