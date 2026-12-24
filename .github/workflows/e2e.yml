@@ -14,7 +14,8 @@ jobs:
     container:
       image: mcr.microsoft.com/playwright:v1.65.1-resolute
       options: --user 1001 --ipc=host
-    timeout-minutes: 20
+    # WebKit is the slowest, with more than 20 minutes for 380 tests.
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
