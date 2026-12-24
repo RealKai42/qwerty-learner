@@ -21,11 +21,9 @@ const readTable = (page: Page, name: 'wordRecords' | 'chapterRecords') =>
     name,
   )
 
-/** Adds records to the database, which the page has created before, and opens the page again. */
-async function addRecords(page: Page, records: Row[]) {
-  await expect.poll(() => readWord(page)).not.toBe('')
-  await expect.poll(async () => (await page.evaluate(() => indexedDB.databases())).map(({ name }) => name)).toContain('RecordDB')
-  await page.evaluate(
+/** Adds records to the database, like another tab does. */
+const insertRecords = (page: Page, records: Row[]) =>
+  page.evaluate(
     (records) =>
       new Promise<void>((resolve) => {
         const open = indexedDB.open('RecordDB')
@@ -40,6 +38,12 @@ async function addRecords(page: Page, records: Row[]) {
       }),
     records,
   )
+
+/** Adds records to the database, which the page has created before, and opens the page again. */
+async function addRecords(page: Page, records: Row[]) {
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await expect.poll(async () => (await page.evaluate(() => indexedDB.databases())).map(({ name }) => name)).toContain('RecordDB')
+  await insertRecords(page, records)
   await page.reload()
 }
 
@@ -90,6 +94,29 @@ test('deleting a word from the error book keeps its attempts without a mistake',
   await page.getByRole('button', { name: '撤销' }).click()
   await expect(page.getByRole('listitem')).toHaveCount(2)
   expect(await read()).toContainEqual([1, 'govern', 1])
+})
+
+test('undo keeps the records that another tab merged after the deletion', async ({ page }) => {
+  await page.goto('/')
+  const [first, second, last] = [toRecord('govern', 9, 1), toRecord('govern', 8, 2), toRecord('salary', 5, 1)]
+  await addRecords(page, [first, second, last])
+  await page.goto('/error-book')
+  await page.getByRole('button', { name: '删除 govern 的错误记录' }).click()
+  await expect(page.getByText('已删除「govern」的错误记录')).toBeVisible()
+  // The first record comes back under another id, and another word takes the id of the second one.
+  await insertRecords(page, [
+    { ...first, id: 0.5 },
+    { ...toRecord('kettle', 8), id: 2 },
+  ])
+
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(2)
+  expect((await readTable(page, 'wordRecords')).map(({ id, word, wrongCount }) => [id, word, wrongCount])).toEqual([
+    [0.5, 'govern', 1],
+    [2, 'kettle', 0],
+    [2.5, 'govern', 2],
+    [3, 'salary', 1],
+  ])
 })
 
 test('a mistake before the daily review belongs to its dictionary', async ({ page }) => {

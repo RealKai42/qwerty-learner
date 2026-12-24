@@ -165,6 +165,11 @@ export function useSaveWordRecord() {
   )
 }
 
+/** Two records with the same content are the same attempt. */
+function getContent({ word, dict, timeStamp, chapter, timing, wrongCount }: IWordRecord) {
+  return JSON.stringify([word, dict, timeStamp, chapter, timing, wrongCount])
+}
+
 export function useDeleteMistakes() {
   /** Deletes the attempts with a mistake and returns them. The others still count for the reviews and the statistics. */
   const deleteMistakes = useCallback(async (word: string, dict: string): Promise<IWordRecord[]> => {
@@ -181,8 +186,33 @@ export function useDeleteMistakes() {
     }
   }, [])
 
-  /** Put back deleted records under their old ids, which chapter records refer to. */
-  const restoreWordRecords = useCallback((records: IWordRecord[]) => db.wordRecords.bulkPut(records), [])
+  /**
+   * Puts back deleted records under their old ids, which chapter records refer to. A backup that another tab merged in
+   * the meantime may have brought the same records, or taken an id for another record.
+   */
+  const restoreWordRecords = useCallback(
+    (records: IWordRecord[]) =>
+      db.transaction('rw', db.wordRecords, async () => {
+        for (const record of records) {
+          const content = getContent(record)
+          const { word, dict } = record
+          const copy = await db.wordRecords
+            .where({ word, dict })
+            .filter((other) => getContent(other) === content)
+            .first()
+          if (copy) continue
+
+          let id = (record as IWordRecord & { id: number }).id
+          if (await db.wordRecords.get(id)) {
+            // Right after the other record, so the order of the practice stays.
+            const next = (await db.wordRecords.where(':id').above(id).first()) as { id: number } | undefined
+            id = next ? (id + next.id) / 2 : id + 1
+          }
+          await db.wordRecords.add({ ...record, id } as unknown as IWordRecord)
+        }
+      }),
+    [],
+  )
 
   return { deleteMistakes, restoreWordRecords }
 }
