@@ -8,7 +8,7 @@
     {
         "name": "Object.create()",
         "trans": [
-            "Object.create()方法创建一个新对象，使用现有的对象来提供新创建的对象的__proto__。 （请查看浏览器控制台以获取视觉证据。）"
+            "Object.create() 方法创建一个新对象，使用现有的对象来提供新创建的对象的 __proto__。"
         ]
     },
     {
@@ -26,7 +26,7 @@
     {
         "name": "Object.entries()",
         "trans": [
-            "The source for this interactive example is stored in a GitHub repository. If you'd like to contribute to the interactive examples project, please clone https://github.com/mdn/interactive-examples and send us a pull request."
+            "Object.entries() 方法返回一个数组，元素是对象自身可枚举属性的键值对。"
         ]
     },
     {
@@ -38,7 +38,7 @@
     {
         "name": "Object.getNotifier()",
         "trans": [
-            "Object.getNotifer() 方法用于创建可人工触发 change 事件的对象，但该方法在浏览器中已被废弃。"
+            "Object.getNotifier() 方法用于创建可人工触发 change 事件的对象，但该方法在浏览器中已被废弃。"
         ]
     },
     {
@@ -170,13 +170,13 @@
     {
         "name": "watch()",
         "trans": [
-            ""
+            "watch() 方法监视属性被赋值，赋值时运行一个函数。非标准，已废弃。"
         ]
     },
     {
         "name": "Object.seal()",
         "trans": [
-            "The source for this interactive example is stored in a GitHub repository. If you'd like to contribute to the interactive examples project, please clone https://github.com/mdn/interactive-examples and send us a pull request."
+            "Object.seal() 方法封闭一个对象，不能再添加或删除属性，已有属性的值仍然可以修改。"
         ]
     },
     {

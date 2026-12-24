@@ -1,7 +1,7 @@
 import type { IWordBookEntry } from './record'
 import i18n from '@/i18n'
 import type { Dictionary, LanguageType, Word } from '@/typings'
-import { getAllNames, getCurrentName } from '@/utils/renamedWords'
+import { getAllSpellings, getCurrentSpelling } from '@/utils/renamedWords'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -33,12 +33,14 @@ type WordTable = Table<IWordBookEntry, [string, string, string]>
 
 /** The entries of a word: its own, and the ones from before its spelling was corrected. They stay as they were saved. */
 export async function findEntries(table: WordTable, language: LanguageType, word: Word): Promise<IWordBookEntry[]> {
-  const keys = getAllNames(word.name).map((name) => entryKey(language, { ...word, name }))
+  const keys = getAllSpellings(word).map((spelling) => entryKey(language, { ...word, ...spelling }))
+  const [ownKey] = keys
   const entries = await table.bulkGet(keys)
-  return entries.filter(
-    (entry): entry is IWordBookEntry =>
-      entry !== undefined && (entry.name === word.name || getCurrentName(entry.dict, entry.name) === word.name),
-  )
+  return entries.filter((entry): entry is IWordBookEntry => {
+    if (!entry) return false
+    const savedKeys = [entry, { ...entry, ...getCurrentSpelling(entry.dict, entry) }].map((saved) => String(entryKey(language, saved)))
+    return savedKeys.includes(String(ownKey))
+  })
 }
 
 /** Removes a word, and returns its entries, to put them back as they were. */
@@ -54,9 +56,8 @@ export async function removeEntries(table: WordTable, language: LanguageType, wo
 export function toCurrentEntries(entries: IWordBookEntry[]): IWordBookEntry[] {
   const names = new Set(entries.map((entry) => JSON.stringify(entryKey(entry.language, entry))))
   return entries.flatMap((entry) => {
-    const name = getCurrentName(entry.dict, entry.name)
-    if (name === entry.name) return entry
-    const renamed = { ...entry, name }
+    const renamed = { ...entry, ...getCurrentSpelling(entry.dict, entry) }
+    if (renamed.name === entry.name && renamed.notation === entry.notation) return entry
     const key = JSON.stringify(entryKey(entry.language, renamed))
     if (names.has(key)) return []
     names.add(key)

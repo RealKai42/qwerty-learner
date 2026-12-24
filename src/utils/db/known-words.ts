@@ -1,7 +1,7 @@
 import type { IWordBookEntry } from './record'
 import { entryKey, orFallback, removeEntries, toCurrentEntries, toEntry } from './word-book'
 import type { Dictionary, LanguageType, Word } from '@/typings'
-import { getCurrentName, isOldName } from '@/utils/renamedWords'
+import { getCurrentSpelling, isOldName } from '@/utils/renamedWords'
 import { safeStorage } from '@/utils/safeStorage'
 import type { Table } from 'dexie'
 import Dexie, { liveQuery } from 'dexie'
@@ -58,7 +58,7 @@ async function readKeys() {
   if (oldKeys.length === 0) return keys
   const entries = await knownWordsDB.words.bulkGet(oldKeys)
   return keys.concat(
-    entries.flatMap((entry) => (entry ? [entryKey(entry.language, { ...entry, name: getCurrentName(entry.dict, entry.name) })] : [])),
+    entries.flatMap((entry) => (entry ? [entryKey(entry.language, { ...entry, ...getCurrentSpelling(entry.dict, entry) })] : [])),
   )
 }
 

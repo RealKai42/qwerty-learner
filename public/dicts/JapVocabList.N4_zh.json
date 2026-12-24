@@ -37,7 +37,7 @@
     {
         "name": "yoshuu",
         "trans": [
-            "备课"
+            "预习"
         ],
         "notation": "予習(よしゅう)"
     },
@@ -105,11 +105,11 @@
         "notation": "運転(うんてん)"
     },
     {
-        "name": "hyou",
+        "name": "omote",
         "trans": [
-            "正面"
+            "正面；表面"
         ],
-        "notation": "表(ひょう)"
+        "notation": "表(おもて)"
     },
     {
         "name": "kuukou",
@@ -121,7 +121,7 @@
     {
         "name": "hiruma",
         "trans": [
-            "白天，白天"
+            "白天"
         ],
         "notation": "昼間(ひるま)"
     },
@@ -163,14 +163,14 @@
     {
         "name": "suberu",
         "trans": [
-            "滑动，滑动"
+            "滑；滑行"
         ],
         "notation": "滑(すべ)る"
     },
     {
         "name": "aa",
         "trans": [
-            "诸如此类"
+            "啊；哎呀"
         ],
         "notation": "ああ"
     },
@@ -212,7 +212,7 @@
     {
         "name": "amerika",
         "trans": [
-            "美洲"
+            "美国"
         ],
         "notation": "アメリカ"
     },
@@ -247,7 +247,7 @@
     {
         "name": "sumi",
         "trans": [
-            "角落，角落"
+            "角落"
         ],
         "notation": "隅(すみ)"
     },
@@ -261,7 +261,7 @@
     {
         "name": "kawari",
         "trans": [
-            "替补，替补"
+            "替代；替补"
         ],
         "notation": "代(か)わり"
     },
@@ -359,7 +359,7 @@
     {
         "name": "warau",
         "trans": [
-            "笑，笑"
+            "笑；嘲笑"
         ],
         "notation": "笑(わら)う"
     },
@@ -380,7 +380,7 @@
     {
         "name": "reji",
         "trans": [
-            "注册"
+            "收银台；收银"
         ],
         "notation": "レジ"
     },
@@ -408,7 +408,7 @@
     {
         "name": "shikaru",
         "trans": [
-            "一个特定的"
+            "责备，训斥"
         ],
         "notation": "しかる"
     },
@@ -427,11 +427,11 @@
         "notation": "社長(しゃちょう)"
     },
     {
-        "name": "rakumu",
+        "name": "tanoshimu",
         "trans": [
-            "尽情享受"
+            "楽(たの)しむ"
         ],
-        "notation": "楽(らく)む"
+        "notation": "楽(たの)しむ"
     },
     {
         "name": "konsaato",
@@ -506,7 +506,7 @@
     {
         "name": "naosu",
         "trans": [
-            "修复，修复"
+            "修理；改正"
         ],
         "notation": "直(なお)す"
     },
@@ -534,14 +534,14 @@
     {
         "name": "ningyou",
         "trans": [
-            "娃娃， 数字"
+            "娃娃；玩偶"
         ],
         "notation": "人形(にんぎょう)"
     },
     {
         "name": "fukuzatsu",
         "trans": [
-            "复杂性、复杂性"
+            "复杂"
         ],
         "notation": "複雑(ふくざつ)"
     },
@@ -562,7 +562,7 @@
     {
         "name": "anshin",
         "trans": [
-            "救济"
+            "安心；放心"
         ],
         "notation": "安心(あんしん)"
     },
@@ -583,14 +583,14 @@
     {
         "name": "tekisuto",
         "trans": [
-            "教科书，教科书"
+            "课本；教科书"
         ],
         "notation": "テキスト"
     },
     {
         "name": "zannen",
         "trans": [
-            "失望"
+            "可惜；遗憾"
         ],
         "notation": "残念(ざんねん)"
     },
@@ -625,7 +625,7 @@
     {
         "name": "kougi",
         "trans": [
-            "演讲"
+            "讲义；讲课"
         ],
         "notation": "講義(こうぎ)"
     },
@@ -646,7 +646,7 @@
     {
         "name": "purezento",
         "trans": [
-            "目前"
+            "礼物"
         ],
         "notation": "プレゼント"
     },
@@ -681,7 +681,7 @@
     {
         "name": "dansei",
         "trans": [
-            "雄"
+            "男性；男人"
         ],
         "notation": "男性(だんせい)"
     },
@@ -777,11 +777,11 @@
         "notation": "けんか・する"
     },
     {
-        "name": "juufun",
+        "name": "juubun",
         "trans": [
             "足够"
         ],
-        "notation": "十(じゅう)分(ふん)"
+        "notation": "十分(じゅうぶん)"
     },
     {
         "name": "renraku",
@@ -800,7 +800,7 @@
     {
         "name": "nureru",
         "trans": [
-            "弄湿"
+            "淋湿（不及物）"
         ],
         "notation": "ぬれる"
     },
@@ -842,14 +842,14 @@
     {
         "name": "okoru",
         "trans": [
-            "生气，生气"
+            "生气；发怒"
         ],
         "notation": "怒(おこ)る"
     },
     {
         "name": "suutsu",
         "trans": [
-            "适合"
+            "西装；套装"
         ],
         "notation": "スーツ"
     },
@@ -898,7 +898,7 @@
     {
         "name": "kimi",
         "trans": [
-            "（非正式）你（男人对女人使用）"
+            "你（男性对同辈或晚辈使用）"
         ],
         "notation": "君(きみ)"
     },
@@ -1017,7 +1017,7 @@
     {
         "name": "to",
         "trans": [
-            "大主教"
+            "都（日本行政区划）；首都"
         ],
         "notation": "都(と)"
     },
@@ -1038,7 +1038,7 @@
     {
         "name": "mousu",
         "trans": [
-            "（谦卑）被召唤，说"
+            "说；叫作（谦让语）"
         ],
         "notation": "申(もう)す"
     },
@@ -1094,14 +1094,14 @@
     {
         "name": "nikki",
         "trans": [
-            "杂志"
+            "日记"
         ],
         "notation": "日記(にっき)"
     },
     {
         "name": "bungaku",
         "trans": [
-            "文献"
+            "文学"
         ],
         "notation": "文学(ぶんがく)"
     },
@@ -1150,7 +1150,7 @@
     {
         "name": "koshou",
         "trans": [
-            "分解"
+            "故障"
         ],
         "notation": "故障(こしょう)"
     },
@@ -1178,7 +1178,7 @@
     {
         "name": "wariai",
         "trans": [
-            "比率，比率，百分比"
+            "比率，百分比"
         ],
         "notation": "割合(わりあい)"
     },
@@ -1248,7 +1248,7 @@
     {
         "name": "gijutsu",
         "trans": [
-            "艺术、技术、技能"
+            "技术；工艺"
         ],
         "notation": "技術(ぎじゅつ)"
     },
@@ -1269,7 +1269,7 @@
     {
         "name": "oideninaru",
         "trans": [
-            "（恭敬）成为"
+            "（敬语）来；去；在"
         ],
         "notation": "おいでになる"
     },
@@ -1374,7 +1374,7 @@
     {
         "name": "chuugakkou",
         "trans": [
-            "初中、初中"
+            "初中"
         ],
         "notation": "中学校(ちゅうがっこう)"
     },
@@ -1409,7 +1409,7 @@
     {
         "name": "sou",
         "trans": [
-            "真"
+            "这样；是的"
         ],
         "notation": "そう"
     },
@@ -1451,7 +1451,7 @@
     {
         "name": "okonau",
         "trans": [
-            "去做"
+            "实行；举行"
         ],
         "notation": "行(おこな)う"
     },
@@ -1507,7 +1507,7 @@
     {
         "name": "kokoro",
         "trans": [
-            "核心，心脏"
+            "心；内心"
         ],
         "notation": "心(こころ)"
     },
@@ -1542,7 +1542,7 @@
     {
         "name": "gasu",
         "trans": [
-            "汽油"
+            "煤气；燃气"
         ],
         "notation": "ガス"
     },
@@ -1563,28 +1563,28 @@
     {
         "name": "nakunaru",
         "trans": [
-            "去死"
+            "去世（委婉说法）"
         ],
         "notation": "亡(な)くなる"
     },
     {
         "name": "sorehodo",
         "trans": [
-            "在某种程度上"
+            "那么；（后接否定）没那么"
         ],
         "notation": "それほど"
     },
     {
         "name": "naoru",
         "trans": [
-            "被治愈，被治愈"
+            "治愈；痊愈"
         ],
         "notation": "治(なお)る"
     },
     {
         "name": "kenkyuushitsu",
         "trans": [
-            "书房、实验室"
+            "研究室；实验室"
         ],
         "notation": "研究(けんきゅう)室(しつ)"
     },
@@ -1652,18 +1652,18 @@
         "notation": "線(せん)"
     },
     {
-        "name": "yogiru",
+        "name": "sugiru",
         "trans": [
-            "超过。"
+            "超过；经过"
         ],
-        "notation": "過(よ)ぎる"
+        "notation": "過(す)ぎる"
     },
     {
-        "name": "ken/kata/katai",
+        "name": "katai",
         "trans": [
             "硬"
         ],
-        "notation": "堅(けん)/硬(かた)/固(かた)い"
+        "notation": "堅(かた)い"
     },
     {
         "name": "kuuki",
@@ -1738,14 +1738,14 @@
     {
         "name": "suku",
         "trans": [
-            "打开，变成空"
+            "变空；空闲"
         ],
         "notation": "空(す)く"
     },
     {
         "name": "kondo",
         "trans": [
-            "现在，下次"
+            "这次；下次"
         ],
         "notation": "今度(こんど)"
     },
@@ -1759,7 +1759,7 @@
     {
         "name": "uchi",
         "trans": [
-            "在"
+            "家；家里；…之内"
         ],
         "notation": "うち"
     },
@@ -1780,14 +1780,14 @@
     {
         "name": "yasashii",
         "trans": [
-            "类"
+            "温柔；和蔼"
         ],
         "notation": "優(やさ)しい"
     },
     {
         "name": "ijimeru",
         "trans": [
-            "挑逗"
+            "欺负；欺凌"
         ],
         "notation": "いじめる"
     },
@@ -1815,14 +1815,14 @@
     {
         "name": "taoreru",
         "trans": [
-            "分解"
+            "倒下；垮台"
         ],
         "notation": "倒(たお)れる"
     },
     {
         "name": "yahari/yappari",
         "trans": [
-            "正如我所想的，绝对"
+            "果然；还是"
         ],
         "notation": "やはり/やっぱり"
     },
@@ -1927,14 +1927,14 @@
     {
         "name": "yoroshii",
         "trans": [
-            "（恭敬）好的，好的"
+            "好的；可以（敬语）"
         ],
         "notation": "よろしい"
     },
     {
         "name": "majime",
         "trans": [
-            "严重"
+            "认真；正经"
         ],
         "notation": "まじめ"
     },
@@ -2025,7 +2025,7 @@
     {
         "name": "asai",
         "trans": [
-            "浅，浅"
+            "浅"
         ],
         "notation": "浅(あさ)い"
     },
@@ -2102,7 +2102,7 @@
     {
         "name": "otsuri",
         "trans": [
-            "从购买、余额更改"
+            "找零；零钱"
         ],
         "notation": "おつり"
     },
@@ -2116,7 +2116,7 @@
     {
         "name": "moushiageru",
         "trans": [
-            "（谦虚）说，说"
+            "说；讲（谦让语）"
         ],
         "notation": "申(もう)し上(あ)げる"
     },
@@ -2130,7 +2130,7 @@
     {
         "name": "kudaru",
         "trans": [
-            "下山，下山"
+            "下山；下去"
         ],
         "notation": "下(くだ)る"
     },
@@ -2165,7 +2165,7 @@
     {
         "name": "nuru",
         "trans": [
-            "去画，去抹灰"
+            "涂；抹（颜料）"
         ],
         "notation": "塗(ぬ)る"
     },
@@ -2186,7 +2186,7 @@
     {
         "name": "tokuni",
         "trans": [
-            "特别是，特别是"
+            "特别；尤其"
         ],
         "notation": "特(とく)に"
     },
@@ -2228,7 +2228,7 @@
     {
         "name": "hayashi",
         "trans": [
-            "伍兹，护林员"
+            "树林；林地"
         ],
         "notation": "林(はやし)"
     },
@@ -2256,7 +2256,7 @@
     {
         "name": "konogoro",
         "trans": [
-            "如今，如今"
+            "如今；近来"
         ],
         "notation": "このごろ"
     },
@@ -2270,7 +2270,7 @@
     {
         "name": "yogoreru",
         "trans": [
-            "弄脏"
+            "变脏（不及物）"
         ],
         "notation": "汚(よご)れる"
     },
@@ -2284,7 +2284,7 @@
     {
         "name": "nasaru",
         "trans": [
-            "（恭敬）去做"
+            "（敬语）做"
         ],
         "notation": "なさる"
     },
@@ -2298,7 +2298,7 @@
     {
         "name": "tateru",
         "trans": [
-            "站起来"
+            "立起；竖起（及物）"
         ],
         "notation": "立(た)てる"
     },
@@ -2310,11 +2310,11 @@
         "notation": "久(ひさ)しぶり"
     },
     {
-        "name": "bei",
+        "name": "kome",
         "trans": [
-            "米"
+            "米，大米"
         ],
-        "notation": "米(べい)"
+        "notation": "米(こめ)"
     },
     {
         "name": "keeki",
@@ -2394,16 +2394,16 @@
         "notation": "もちろん"
     },
     {
-        "name": "kimi",
+        "name": "kun",
         "trans": [
-            "熟悉的年轻男性的后缀"
+            "（接在男性名字后）君"
         ],
-        "notation": "君(きみ)"
+        "notation": "君(くん)"
     },
     {
         "name": "rusu",
         "trans": [
-            "缺席"
+            "不在家；看家"
         ],
         "notation": "留守(るす)"
     },
@@ -2424,7 +2424,7 @@
     {
         "name": "nageru",
         "trans": [
-            "扔掉或扔掉"
+            "扔；投掷"
         ],
         "notation": "投(な)げる"
     },
@@ -2445,14 +2445,14 @@
     {
         "name": "odoroku",
         "trans": [
-            "令人惊讶"
+            "吃惊；惊讶"
         ],
         "notation": "驚(おどろ)く"
     },
     {
         "name": "kawaru",
         "trans": [
-            "更改"
+            "改变；变化（不及物）"
         ],
         "notation": "変(か)わる"
     },
@@ -2473,7 +2473,7 @@
     {
         "name": "tsureru",
         "trans": [
-            "领导"
+            "带（人）同行；领"
         ],
         "notation": "連(つ)れる"
     },
@@ -2536,14 +2536,14 @@
     {
         "name": "wareru",
         "trans": [
-            "打破"
+            "碎；裂（不及物）"
         ],
         "notation": "割(わ)れる"
     },
     {
         "name": "yoru",
         "trans": [
-            "参观"
+            "靠近；顺路去"
         ],
         "notation": "寄(よ)る"
     },
@@ -2569,11 +2569,11 @@
         "notation": "尋(たず)ねる"
     },
     {
-        "name": "mou",
+        "name": "ke",
         "trans": [
             "毛发或毛皮"
         ],
-        "notation": "毛(もう)"
+        "notation": "毛(け)"
     },
     {
         "name": "sukkari",
@@ -2648,7 +2648,7 @@
     {
         "name": "kangaeru",
         "trans": [
-            "要考虑"
+            "思考；考虑"
         ],
         "notation": "考(かんが)える"
     },
@@ -2725,21 +2725,21 @@
     {
         "name": "saigo",
         "trans": [
-            "上一页，完"
+            "最后；最终"
         ],
         "notation": "最後(さいご)"
     },
     {
         "name": "uketsuke",
         "trans": [
-            "收据"
+            "服务台；接待处"
         ],
         "notation": "受付(うけつけ)"
     },
     {
         "name": "tsuzuku",
         "trans": [
-            "未完待续"
+            "继续；持续"
         ],
         "notation": "続(つづ)く"
     },
@@ -2760,14 +2760,14 @@
     {
         "name": "todokeru",
         "trans": [
-            "达到"
+            "送达；送交；报告"
         ],
         "notation": "届(とど)ける"
     },
     {
         "name": "ijou",
         "trans": [
-            "不仅如此，仅此而已"
+            "以上；上述"
         ],
         "notation": "以上(いじょう)"
     },
@@ -2877,11 +2877,11 @@
         "notation": "地理(ちり)"
     },
     {
-        "name": "kowata",
+        "name": "momen",
         "trans": [
             "棉花"
         ],
-        "notation": "木綿(こわた)"
+        "notation": "木綿(もめん)"
     },
     {
         "name": "shiai",
@@ -2900,7 +2900,7 @@
     {
         "name": "boku",
         "trans": [
-            "I（男性使用）"
+            "我（男性用）"
         ],
         "notation": "僕(ぼく)"
     },
@@ -3040,7 +3040,7 @@
     {
         "name": "itasu",
         "trans": [
-            "（谦虚）去做"
+            "（谦让）做"
         ],
         "notation": "致(いた)す"
     },
@@ -3054,7 +3054,7 @@
     {
         "name": "kimaru",
         "trans": [
-            "待定"
+            "决定；确定"
         ],
         "notation": "決(きま)る"
     },
@@ -3068,21 +3068,21 @@
     {
         "name": "zenzen",
         "trans": [
-            "不完全（用于否定句）"
+            "完全（不）；一点也不"
         ],
         "notation": "ぜんぜん"
     },
     {
         "name": "kanai",
         "trans": [
-            "家庭 主妇"
+            "（自己的）妻子"
         ],
         "notation": "家内(かない)"
     },
     {
         "name": "ten",
         "trans": [
-            "点，点"
+            "点；分数"
         ],
         "notation": "点(てん)"
     },
@@ -3201,7 +3201,7 @@
     {
         "name": "kyuukou",
         "trans": [
-            "快速，快递"
+            "快车；急行列车"
         ],
         "notation": "急行(きゅうこう)"
     },
@@ -3334,7 +3334,7 @@
     {
         "name": "saraigetsu",
         "trans": [
-            "后月再度"
+            "下下个月"
         ],
         "notation": "さ来月(らいげつ)"
     },
@@ -3348,7 +3348,7 @@
     {
         "name": "mitsukaru",
         "trans": [
-            "有待发现"
+            "被找到；被发现"
         ],
         "notation": "見(み)つかる"
     },
@@ -3390,7 +3390,7 @@
     {
         "name": "miso",
         "trans": [
-            "豆瓣酱"
+            "味噌；大豆酱"
         ],
         "notation": "味噌(みそ)"
     },
@@ -3432,7 +3432,7 @@
     {
         "name": "kikoeru",
         "trans": [
-            "被倾听"
+            "听得见；听到"
         ],
         "notation": "聞(き)こえる"
     },
@@ -3460,7 +3460,7 @@
     {
         "name": "tekitou",
         "trans": [
-            "适用性"
+            "适当；恰当；随便"
         ],
         "notation": "適当(てきとう)"
     },
@@ -3495,7 +3495,7 @@
     {
         "name": "shinsetsu",
         "trans": [
-            "恩"
+            "亲切；热情"
         ],
         "notation": "親切(しんせつ)"
     },
@@ -3565,7 +3565,7 @@
     {
         "name": "anna",
         "trans": [
-            "这样"
+            "那样的；那种"
         ],
         "notation": "あんな"
     },
@@ -3600,7 +3600,7 @@
     {
         "name": "sodateru",
         "trans": [
-            "要养育，要养育"
+            "养育；培养"
         ],
         "notation": "育(そだ)てる"
     },
@@ -3621,7 +3621,7 @@
     {
         "name": "kou",
         "trans": [
-            "这边"
+            "这样；这么"
         ],
         "notation": "こう"
     },
@@ -3635,7 +3635,7 @@
     {
         "name": "tsuku",
         "trans": [
-            "待附"
+            "附着；粘上"
         ],
         "notation": "付(つ)く"
     },
@@ -3740,7 +3740,7 @@
     {
         "name": "nakanaka",
         "trans": [
-            "大大"
+            "相当；很（否定时不轻易）"
         ],
         "notation": "中々(なかなか)"
     },
@@ -3789,14 +3789,14 @@
     {
         "name": "tazuneru",
         "trans": [
-            "参观"
+            "拜访；访问"
         ],
         "notation": "訪(たず)ねる"
     },
     {
         "name": "omoidasu",
         "trans": [
-            "要记住"
+            "想起；回忆起"
         ],
         "notation": "思(おも)い出(だ)す"
     },
@@ -3831,7 +3831,7 @@
     {
         "name": "naoru",
         "trans": [
-            "待修复，待修复"
+            "修好；痊愈；改正"
         ],
         "notation": "直(なお)る"
     },
@@ -3845,7 +3845,7 @@
     {
         "name": "kowareru",
         "trans": [
-            "被打破"
+            "坏；损坏（不及物）"
         ],
         "notation": "壊(こわ)れる"
     },
@@ -3950,7 +3950,7 @@
     {
         "name": "hotondo",
         "trans": [
-            "主要"
+            "几乎；大部分"
         ],
         "notation": "ほとんど"
     },
@@ -4004,16 +4004,16 @@
         "notation": "特急(とっきゅう)"
     },
     {
-        "name": "o/kanemochi",
+        "name": "okanemochi",
         "trans": [
             "有钱人"
         ],
-        "notation": "お・金持(かねも)ち"
+        "notation": "お金持(かねも)ち"
     },
     {
         "name": "hiraku",
         "trans": [
-            "打开事件"
+            "开；开放；召开"
         ],
         "notation": "開(ひら)く"
     },
@@ -4174,7 +4174,7 @@
     {
         "name": "fukushuu",
         "trans": [
-            "校订"
+            "复习"
         ],
         "notation": "復習(ふくしゅう)"
     },
@@ -4188,7 +4188,7 @@
     {
         "name": "kawaku",
         "trans": [
-            "晾干"
+            "变干（不及物）"
         ],
         "notation": "乾(かわ)く"
     },
@@ -4202,7 +4202,7 @@
     {
         "name": "tomaru",
         "trans": [
-            "寄宿地点"
+            "住宿；停泊"
         ],
         "notation": "泊(と)まる"
     },
@@ -4230,7 +4230,7 @@
     {
         "name": "eda",
         "trans": [
-            "树枝， 树枝"
+            "树枝"
         ],
         "notation": "枝(えだ)"
     },
@@ -4340,11 +4340,11 @@
         "notation": "会議(かいぎ)室(しつ)"
     },
     {
-        "name": "ooita",
+        "name": "daibu",
         "trans": [
-            "大大"
+            "很，相当"
         ],
-        "notation": "大分(おおいた)"
+        "notation": "大分(だいぶ)"
     },
     {
         "name": "shougakkou",

@@ -138,3 +138,25 @@ test('a known word is still skipped after the correction, and can be taken back'
   await expect.poll(() => readWord(page)).not.toBe('')
   await expect(page.getByRole('link', { name: /个熟词/ })).toBeHidden()
 })
+
+test('a saved word is found after the reading of its kanji was corrected', async ({ browser }) => {
+  // This dictionary once had the reading "kaku" for the corner, "kado", and still has another word with that name.
+  const saved = [
+    entry('kaku', { dict: 'japanese002-zh', language: 'romaji', notation: '角(かく)', addedAt: 2 }),
+    entry('kaku', { dict: 'japanese002-zh', language: 'romaji', notation: '書(か)く', addedAt: 1 }),
+  ]
+  const page = await openWith(browser, { wordBook: saved, knownWords: saved })
+  const rows = page.getByRole('listitem')
+  await page.goto('/known-words')
+  await expect(rows).toHaveCount(2)
+  await expect(rows.first()).toContainText('kado')
+  await page.goto('/word-book')
+  await expect(rows).toHaveCount(2)
+  await expect(rows.last()).toContainText('kaku')
+  await page.getByRole('button', { name: '移除 kado' }).click()
+  await expect(rows).toHaveCount(1)
+  expect((await readData(page)).wordBook).toEqual([saved[1]])
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect(rows).toHaveCount(2)
+  expect((await readData(page)).wordBook).toEqual(expect.arrayContaining(saved))
+})

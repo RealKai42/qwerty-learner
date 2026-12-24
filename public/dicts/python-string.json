@@ -129,7 +129,7 @@
   },
   {
     "name": "splitlines()",
-    "trans": ["按照行分隔，返回一个包含各行作为元素的列表，如果 num 指定则仅切片 num 个行."]
+    "trans": ["按照行分隔，返回一个包含各行作为元素的列表。参数 keepends 为 True 时保留换行符。"]
   },
   {
     "name": "startswith()",

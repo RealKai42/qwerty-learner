@@ -12,6 +12,7 @@ const entries = listDictionaries()
 const errors = []
 const urlById = new Map()
 const namesById = new Map()
+const spellingsById = new Map()
 
 entries.forEach(({ id, url, length, chapterLengths }) => {
   // A dictionary that is listed twice is also counted twice.
@@ -31,6 +32,7 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
   }
 
   namesById.set(id, new Set(words.map((word) => word?.name)))
+  spellingsById.set(id, new Set(words.map((word) => JSON.stringify([word?.name, word?.notation]))))
   if (words.length !== length) errors.push(`${id}: length is ${length}, but ${url} has ${words.length} words`)
   if (chapterLengths) {
     const total = chapterLengths.reduce((sum, chapterLength) => sum + chapterLength, 0)
@@ -103,6 +105,15 @@ Object.entries(loadResource('renamedWords.ts').renamedWords).forEach(([id, renam
       if (!names.has(name)) errors.push(`renamed words: ${id} does not have ${name}`)
     })
   }
+})
+
+// The same for the notations.
+Object.entries(loadResource('renamedNotations.ts').renamedNotations).forEach(([id, rows]) => {
+  const words = spellingsById.get(id) ?? new Set()
+  rows.forEach(([name, notation, newName, newNotation]) => {
+    if (words.has(JSON.stringify([name, notation]))) errors.push(`renamed notations: ${id} still has ${notation}`)
+    if (!words.has(JSON.stringify([newName, newNotation]))) errors.push(`renamed notations: ${id} does not have ${newNotation}`)
+  })
 })
 
 // The search aliases only name dictionaries, tags and categories that exist.

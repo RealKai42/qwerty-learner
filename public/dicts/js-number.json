@@ -8,7 +8,7 @@
     {
         "name": "Number.MAX_SAFE_INTEGER",
         "trans": [
-            "Number.MAX_SAFE_INTEGER 常量表示在 JavaScript 中最大的安全整数（maxinum safe integer)（253 - 1）。"
+            "Number.MAX_SAFE_INTEGER 常量表示在 JavaScript 中最大的安全整数（2 的 53 次方减 1）。"
         ]
     },
     {
@@ -20,7 +20,7 @@
     {
         "name": "Number.MIN_SAFE_INTEGER",
         "trans": [
-            "Number.MIN_SAFE_INTEGER 代表在 JavaScript中最小的安全的integer型数字 (-(253 - 1))."
+            "Number.MIN_SAFE_INTEGER 常量表示在 JavaScript 中最小的安全整数，即 -(2 的 53 次方减 1)。"
         ]
     },
     {
@@ -68,7 +68,7 @@
     {
         "name": "Number.isSafeInteger()",
         "trans": [
-            "Number.isSafeInteger() 方法用来判断传入的参数值是否是一个“安全整数”（safe integer）。一个安全整数是一个符合下面条件的整数："
+            "Number.isSafeInteger() 方法用来判断传入的参数值是否是一个“安全整数”。"
         ]
     },
     {
