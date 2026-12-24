@@ -114,7 +114,7 @@ test('a large translation font never lets the example cover what is below it', a
 
   // There is no room left for a sentence, until the window grows.
   await page.setViewportSize({ width: 640, height: 720 })
-  await open('reverse', 38)
+  await open('reverse', 36)
   await expect(example(page)).toBeHidden()
   expect(await overflow()).toBe(0)
   await page.setViewportSize({ width: 1280, height: 900 })
