@@ -11,7 +11,7 @@ import { readHistory, useSession } from './useSession'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import { EmptyMessage } from '@/components/PageFrame'
-import PracticeSwitch from '@/components/PracticeSwitch'
+import PracticeSidebar from '@/components/PracticeSidebar'
 import Tooltip from '@/components/Tooltip'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
@@ -106,7 +106,6 @@ export default function SentencePage() {
   return (
     <Layout>
       <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
-        <PracticeSwitch />
         <DictGroupButton
           dictionary={dictionary}
           book={book}
@@ -147,7 +146,8 @@ export default function SentencePage() {
       )}
       {/* The records matter more than the place. */}
       {!hasSaveFailed && <SaveFailureNotice />}
-      <div className="flex min-h-0 w-full flex-1 flex-col items-center">
+      <div className="relative flex min-h-0 w-full flex-1 flex-col items-center">
+        <PracticeSidebar />
         {hasFailed ? (
           <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
             <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('sentence.loadFailed')}</p>

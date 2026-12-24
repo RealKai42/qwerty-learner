@@ -1,4 +1,7 @@
 import { type Page, expect, readWord, test } from './setup'
+import { readFileSync } from 'node:fs'
+
+const cet4Words: { name: string }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8'))
 
 type PracticeRecord = { word: string; daysAgo: number; wrongCount?: number; dict?: string }
 
@@ -192,6 +195,35 @@ test('someone without anything to review sees nothing new', async ({ page }) => 
   await expect(anyReviewButton(page)).toBeHidden()
   await expect(page.getByText('现在每天可以复习学过的词')).toBeHidden()
 })
+
+for (const language of ['zh', 'en']) {
+  test(`nothing in the header overlaps in a narrow window (${language})`, async ({ page }) => {
+    const words = Array.from(cet4Words.slice(0, 20), ({ name }) => ({ word: name, daysAgo: 2, wrongCount: 1 }))
+    await openWithRecords(page, words, { interfaceLanguage: language })
+    await page.evaluate((language) => localStorage.setItem('interfaceLanguage', language), language)
+    await page.reload()
+    await expect(page.getByRole('button', { name: /^(今日复习|Review) .*20/ })).toBeVisible()
+    // The longer the number, the less space is left.
+    await page.getByRole('button', { name: /^(第 1 章|Chapter 1)$/ }).click()
+    await page.getByRole('option', { name: /\b100\b/ }).click()
+    await expect(page.getByRole('listbox')).toBeHidden()
+    for (const width of [640, 660, 700, 767, 768, 800, 1024]) {
+      await page.setViewportSize({ width, height: 720 })
+      const overlaps = await page.evaluate(() => {
+        const items = Array.from(document.querySelectorAll('header a, header button'), (item) => ({
+          name: item.getAttribute('aria-label') ?? item.textContent,
+          ...item.getBoundingClientRect().toJSON(),
+        }))
+          // The button to start over opens below the header.
+          .filter(({ bottom }) => bottom <= 56)
+          .sort((a, b) => a.left - b.left)
+        return items.slice(1).flatMap((item, i) => (item.left < items[i].right - 0.5 ? [`${items[i].name} / ${item.name}`] : []))
+      })
+      expect(overlaps, `at ${width}`).toEqual([])
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+    }
+  })
+}
 
 test('the place in the dictionary is saved when a review starts', async ({ page }) => {
   await openWithRecords(page, [{ word: 'remote', daysAgo: 1 }])

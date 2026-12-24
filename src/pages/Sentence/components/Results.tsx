@@ -58,7 +58,7 @@ export default function Results({ session, title, dueTomorrow, hasMore, isBackTo
     count === 0 ? 'skipped' : session.isRetry ? 'retryTitle' : cleanCount === count ? ('perfect' as const) : ('title' as const)
 
   return (
-    <div className="flex w-full flex-1 overflow-y-auto px-8">
+    <div className="flex w-full flex-1 overflow-y-auto px-16">
       <section aria-label={t('result.label')} className="m-auto w-full max-w-2xl py-6">
         <h2 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{t(`sentence.result.${heading}`)}</h2>
         <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{title}</p>

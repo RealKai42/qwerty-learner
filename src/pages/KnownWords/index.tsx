@@ -1,5 +1,6 @@
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
 import EntryList, { useEntryLanguage } from '@/pages/WordBook/EntryList'
 import { hotkeyConfigAtom } from '@/store'
 import { removeKnownWord, restoreKnownWord, useKnownWords } from '@/utils/db/known-words'
@@ -7,17 +8,15 @@ import { formatHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 
 /** The words that the chapters skip. */
 export default function KnownWordsPage() {
   const { t } = useTranslation()
   const allEntries = useKnownWords()
-  const navigate = useNavigate()
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleKnown
   const { entries, languages, language, setSelectedLanguage } = useEntryLanguage(allEntries)
 
-  const close = () => navigate('/')
+  const close = useBackToPractice()
   useHotkeys('esc', close)
 
   return (

@@ -16,7 +16,7 @@ import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
 import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
-import PracticeSwitch from '@/components/PracticeSwitch'
+import PracticeSidebar from '@/components/PracticeSidebar'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { preloadPages } from '@/pages'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
@@ -195,7 +195,6 @@ const App: React.FC = () => {
       <SaveFailureNotice />
       <Layout>
         <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
-          <PracticeSwitch />
           <DictChapterButton />
           {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
           <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">
@@ -203,7 +202,10 @@ const App: React.FC = () => {
             <StartButton isLoading={isLoading} />
           </div>
         </Header>
-        <div className="flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
+        <div className="relative flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
+          <PracticeSidebar>
+            <WordList skippedCount={skippedCount} />
+          </PracticeSidebar>
           <div className="relative flex w-full flex-1 flex-col items-center">
             <div className="flex w-full flex-grow items-center justify-center">
               {isAllKnown ? (
@@ -231,7 +233,6 @@ const App: React.FC = () => {
           </div>
         </div>
       </Layout>
-      <WordList skippedCount={skippedCount} />
     </TypingContext.Provider>
   )
 }

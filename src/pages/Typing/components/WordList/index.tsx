@@ -2,7 +2,7 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import SkippedNote from '../SkippedNote'
 import WordCard from './WordCard'
 import Drawer from '@/components/Drawer'
-import Tooltip from '@/components/Tooltip'
+import { SidebarButton } from '@/components/PracticeSidebar'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
@@ -39,16 +39,7 @@ export default function WordList({ skippedCount }: { skippedCount: number }) {
 
   return (
     <>
-      <Tooltip content={t('header.wordList')} placement="top" className="!absolute left-5 top-[50%] z-20">
-        <button
-          type="button"
-          onClick={openModal}
-          aria-label={t('header.wordList')}
-          className="fixed left-0 top-[50%] z-20 rounded-r-lg border border-l-0 border-gray-200 bg-white px-1.5 py-3 text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
-        >
-          <ListIcon className="h-5 w-5" />
-        </button>
-      </Tooltip>
+      <SidebarButton Icon={ListIcon} text={t('sidebar.wordList')} label={t('header.wordList')} onClick={openModal} />
 
       <Drawer open={isOpen} onClose={closeModal} classNames="bg-white dark:bg-gray-800">
         <Dialog.Title

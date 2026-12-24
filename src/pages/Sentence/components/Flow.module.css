@@ -29,9 +29,15 @@
 
 .flow {
   position: relative;
-  width: min(100% - 64px, 960px);
+  /* As wide as the sidebar on both sides, so that the sentences stay in the middle of the window. */
+  width: min(100% - 128px, 960px);
   margin: 0 auto;
   transition: transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+@media (min-width: 1024px) {
+  .flow {
+    width: min(100% - 184px, 960px);
+  }
 }
 .still {
   transition: none;

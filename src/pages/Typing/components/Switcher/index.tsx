@@ -1,11 +1,8 @@
 import { TypingContext, TypingStateActionType } from '../../store'
-import AnalysisButton from '../AnalysisButton'
-import ErrorBookButton from '../ErrorBookButton'
 import LoopWordSwitcher from '../LoopWordSwitcher'
 import MoreMenu from '../MoreMenu'
 import PronunciationSwitcher from '../PronunciationSwitcher'
 import Setting from '../Setting'
-import WordBookEntryButton from '../WordBookEntryButton'
 import WordDictationSwitcher from '../WordDictationSwitcher'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
@@ -32,7 +29,8 @@ export default function Switcher() {
   useActionHotkey('toggleTranslation', changeTransVisibleState)
 
   return (
-    <div className="flex items-center gap-0.5 lg:gap-1.5">
+    // In a narrow window, the name of the dictionary needs the space more.
+    <div className="flex items-center gap-0.5 max-md:gap-0 lg:gap-1.5 max-md:[&_button]:min-w-[1.75rem] max-md:[&_button]:px-1">
       <PronunciationSwitcher />
       <LoopWordSwitcher />
       <WordDictationSwitcher />
@@ -51,16 +49,7 @@ export default function Switcher() {
           <span className={TOOL_LABEL}>{t('header.translation')}</span>
         </button>
       </Tooltip>
-      <span aria-hidden="true" className="mx-1 h-4 w-px bg-gray-200 dark:bg-gray-700" />
-      <Tooltip content={t('header.errorBook')} placement="bottom">
-        <ErrorBookButton />
-      </Tooltip>
-      <Tooltip content={t('wordBook.title')} placement="bottom">
-        <WordBookEntryButton />
-      </Tooltip>
-      <Tooltip content={t('analysis.title')} placement="bottom">
-        <AnalysisButton />
-      </Tooltip>
+      <span aria-hidden="true" className="mx-1 hidden h-4 w-px bg-gray-200 dark:bg-gray-700 md:block" />
       <MoreMenu />
       <Tooltip content={t('settings.title')} placement="bottom">
         <Setting />

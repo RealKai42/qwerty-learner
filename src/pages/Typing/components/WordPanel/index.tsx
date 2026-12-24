@@ -181,7 +181,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
-      <div className="flex h-20 w-full shrink-0 grow-0 justify-between px-6 pt-5 lg:px-10">
+      <div className="flex h-20 w-full shrink-0 grow-0 justify-between pl-16 pr-6 pt-5 lg:pl-24 lg:pr-10">
         {isShowPrevAndNextWord && state.isTyping && (
           <>
             <PrevAndNextWord type="prev" />
@@ -202,7 +202,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
                 </div>
               </div>
             )}
-            <div className="relative max-w-full px-12">
+            <div className="relative max-w-full px-12 max-md:[&:lang(en)]:px-14">
               <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
               <Translation
                 trans={currentWord.trans.join('；')}

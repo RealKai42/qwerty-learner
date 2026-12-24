@@ -11,6 +11,7 @@ import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import UndoToast from '@/components/UndoToast'
 import SelectBox from '@/components/ui/select-box'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
@@ -22,7 +23,6 @@ import { useAtom, useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 
 type ISortType = 'asc' | 'desc' | 'none'
 
@@ -50,16 +50,13 @@ export default function ErrorBook() {
   const [currentPage, setCurrentPage] = useState(1)
   const totalPages = Math.ceil(languageRecords.length / ITEM_PER_PAGE)
   const [sortType, setSortType] = useState<ISortType>('desc')
-  const navigate = useNavigate()
   const [currentRowDetail, setCurrentRowDetail] = useAtom(currentRowDetailAtom)
   // Going back in the browser leaves the page with its details. They must not be open on the next visit.
   useEffect(() => () => setCurrentRowDetail(null), [setCurrentRowDetail])
   const { deleteMistakes, restoreWordRecords } = useDeleteMistakes()
   const [deleted, setDeleted] = useState<{ group: groupedWordRecords; records: IWordRecord[] }>()
 
-  const onBack = useCallback(() => {
-    navigate('/')
-  }, [navigate])
+  const onBack = useBackToPractice()
 
   useHotkeys('esc', (event) => {
     // The export menu and the word details close themselves on the same key.
