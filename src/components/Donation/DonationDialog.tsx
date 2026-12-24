@@ -224,7 +224,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
               enterTo="opacity-100 translate-y-0 scale-100"
               leave="ease-in duration-150"
               leaveFrom="opacity-100 scale-100"
-              leaveTo="opacity-0 scale-[0.98]"
+              leaveTo="opacity-0 motion-safe:scale-[0.98]"
             >
               <Dialog.Panel className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]">
                 {isThanks ? (

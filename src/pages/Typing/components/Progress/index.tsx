@@ -10,7 +10,7 @@ export default function Progress({ className }: { className?: string }) {
     <div className={`h-1 w-1/3 max-w-lg overflow-hidden rounded-full bg-gray-200 transition-opacity dark:bg-gray-700 ${className}`}>
       <div
         style={{ width: `${progress}%` }}
-        className="h-full rounded-full bg-indigo-600 transition-all duration-300 dark:bg-indigo-400"
+        className="h-full rounded-full bg-indigo-600 transition-[width] duration-300 motion-reduce:transition-none dark:bg-indigo-400"
       ></div>
     </div>
   )

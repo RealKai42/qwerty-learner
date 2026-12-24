@@ -11,6 +11,7 @@ import shareImage9 from '@/assets/sharePic/image-9.png'
 import keyboardSvg from '@/assets/sharePic/keyBackground.svg'
 import Slogan from '@/components/Slogan'
 import { ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
 import { formatDuration, getChapterName, recordShareAction } from '@/utils'
@@ -80,29 +81,13 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
     <>
       <Transition.Root show={showState}>
         <Dialog as="div" className="relative z-50" onClose={handleClose} initialFocus={dialogFocusRef}>
-          <Transition.Child
-            as={Fragment}
-            enter="ease-out duration-300"
-            enterFrom="opacity-0"
-            enterTo="opacity-100"
-            leave="ease-in duration-200"
-            leaveFrom="opacity-100"
-            leaveTo="opacity-0"
-          >
+          <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
             <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />
           </Transition.Child>
 
           <div className="fixed inset-0 z-10 overflow-y-auto">
             <div className="flex min-h-full items-center justify-center p-4 text-center">
-              <Transition.Child
-                as={Fragment}
-                enter="ease-out duration-300"
-                enterFrom="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
-                enterTo="opacity-100 translate-y-0 sm:scale-100"
-                leave="ease-in duration-200"
-                leaveFrom="opacity-100 translate-y-0 sm:scale-100"
-                leaveTo="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
-              >
+              <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
                 <Dialog.Panel className="relative transform overflow-hidden rounded-xl bg-white text-left shadow-2xl dark:bg-gray-800">
                   <div className="flex flex-col items-center justify-center px-10 pb-7 pt-12">
                     <button

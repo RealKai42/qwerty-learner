@@ -22,7 +22,7 @@ export default function WordChip({ word, wrongCount, index }: WordChipProps) {
     <li className={`max-w-full ${styles.chip}`} style={{ animationDelay: `${150 + Math.min(index, MAX_DELAYED_CARDS) * 40}ms` }}>
       <button
         type="button"
-        className="flex max-w-full flex-col items-start rounded-lg border-2 border-indigo-300 bg-white px-3.5 py-2 text-left transition duration-150 hover:-translate-y-0.5 hover:border-indigo-400 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 active:translate-y-0 active:shadow-none dark:border-gray-600 dark:bg-gray-800 dark:hover:border-indigo-400"
+        className="flex max-w-full flex-col items-start rounded-lg border-2 border-indigo-300 bg-white px-3.5 py-2 text-left transition duration-150 hover:border-indigo-400 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 active:translate-y-0 active:shadow-none motion-safe:hover:-translate-y-0.5 dark:border-gray-600 dark:bg-gray-800 dark:hover:border-indigo-400"
         title={t('result.readWord', { word: word.name })}
         onClick={(e) => {
           stop()
