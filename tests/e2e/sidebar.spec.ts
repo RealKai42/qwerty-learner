@@ -207,11 +207,15 @@ test('the sidebar is there while a page loads', async ({ page }) => {
   await page.getByRole('link', { name: '查看数据统计' }).click()
   await expect(page.getByRole('status')).toBeVisible()
   expect(await readShell(page)).toEqual(shell)
+  // The way back does not wait for the page.
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('link', { name: '查看数据统计' }).click()
   release()
   await expect(page.getByRole('heading', { name: '数据统计', exact: true })).toBeVisible()
 })
 
-// In a test of its own, because Firefox keeps a script that it has loaded, and does not ask for it again.
+// In a test of its own: with the mouse still on the link from the visit before, Firefox gets the page ahead of the click.
 test('the sidebar is there when a page cannot be loaded', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')

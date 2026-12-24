@@ -342,3 +342,26 @@ test('a menu that was opened with the keyboard gives the focus back to its butto
   await page.waitForTimeout(500)
   expect(await dialog.evaluate((element) => element.contains(document.activeElement))).toBe(true)
 })
+
+test('a message about a failure can be read and closed over an open dialog', async ({ page }) => {
+  await page.addInitScript(() => {
+    const add = IDBObjectStore.prototype.add
+    IDBObjectStore.prototype.add = function (...args) {
+      if (this.transaction.db.name !== 'RecordDB') throw new DOMException('full', 'QuotaExceededError')
+      return add.apply(this, args)
+    }
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('button', { name: '单词列表' }).click()
+  const list = page.getByRole('dialog')
+  await expect(list.getByText('explosive')).toBeVisible()
+  await page.waitForTimeout(400)
+  await list.getByRole('button', { name: '加入生词本' }).nth(1).click()
+  // By its role, so it is not hidden from screen readers.
+  const notice = page.getByRole('alert')
+  await expect(notice).toContainText('没有保存成功')
+  await notice.getByRole('button', { name: '关闭' }).click()
+  await expect(notice).toHaveCount(0)
+  await expect(list.getByText('explosive')).toBeVisible()
+})
