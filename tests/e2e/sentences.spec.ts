@@ -397,6 +397,60 @@ test.describe('hints', () => {
     await expect.poll(() => readPlayedWords(page)).toEqual(['cancel'])
   })
 
+  test('a lost network in the middle of dictation is noticed, although some words are loaded', async ({ page }) => {
+    await useVoices(page, [CHINESE_VOICE])
+    await loseWords(page, (word) => ['had', 'to'].includes(word))
+    await open(page, { hint: 'dictation' })
+    await page.waitForTimeout(1200)
+    await type(page, 'I ')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
+    // One missing word can be a gap of Youdao.
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
+    await type(page, 'had ')
+    await expect(page.getByText(UNREADABLE)).toBeVisible()
+    await type(page, 'to ')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'cancel'])
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
+  })
+
+  test('a voice that comes late does not speak over the words', async ({ page }) => {
+    await useVoices(page, [CHINESE_VOICE])
+    await open(page)
+    await page.waitForTimeout(1200)
+    await type(page, 'I')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
+    await page.evaluate(() => {
+      const isPlaying: boolean[] = []
+      Object.assign(window, { __isPlayingAtStart: isPlaying })
+      const audios = new Set<HTMLAudioElement>()
+      const play = HTMLAudioElement.prototype.play
+      HTMLAudioElement.prototype.play = function () {
+        audios.add(this)
+        // The sound of these tests is over at once.
+        this.loop = true
+        return play.call(this)
+      }
+      const voice = { name: 'Samantha', lang: 'en-US', voiceURI: 'Samantha', localService: true } as SpeechSynthesisVoice
+      window.speechSynthesis.getVoices = () => [voice]
+      window.speechSynthesis.speak = (utterance) => {
+        setTimeout(() => {
+          const wasPlaying = Array.from(audios).some(({ paused }) => !paused)
+          utterance.onstart?.({} as SpeechSynthesisEvent)
+          isPlaying.push(
+            wasPlaying,
+            Array.from(audios).some(({ paused }) => !paused),
+          )
+        }, 500)
+      }
+    })
+    await page.keyboard.press('ArrowDown')
+    await type(page, 'T')
+    // The word was on, and the sentence has stopped it.
+    await expect
+      .poll(() => page.evaluate(() => (window as Window & { __isPlayingAtStart?: boolean[] }).__isPlayingAtStart))
+      .toEqual([true, false])
+  })
+
   test('the words take over from a voice without a sound', async ({ page }) => {
     await useVoices(page, [{ ...SAMANTHA, endsAtOnce: true }])
     await open(page, { hint: 'dictation' })

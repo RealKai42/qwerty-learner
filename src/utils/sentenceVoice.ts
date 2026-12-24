@@ -16,6 +16,8 @@ const RETRY_AFTER = 5 * 60 * 1000
 
 let mode: VoiceMode = 'unknown'
 let failedAt: number | undefined
+/** How many words in a row had no sound. */
+let missedCount = 0
 let isPrepared = false
 const listeners = new Set<() => void>()
 
@@ -64,6 +66,8 @@ export function readSentence(text: string, options: ReadOptions, onNoVoice: () =
   speakEnglish(text, {
     ...options,
     onStart: () => {
+      // While a slow voice was on its way, the user may have typed some words.
+      stopWord()
       failedAt = undefined
       setMode('sentences')
     },
@@ -80,8 +84,9 @@ export function readSentence(text: string, options: ReadOptions, onNoVoice: () =
 export function readWord(word: string, options: ReadOptions) {
   if (!isByWord()) return
   playWord(word, options, (hasSound) => {
+    missedCount = hasSound ? 0 : missedCount + 1
     if (hasSound) setMode('words')
-    // Youdao lacks few words, so without any of them, the network is gone.
-    else if (!hasLoadedWords()) setMode('unavailable')
+    // Youdao lacks few words, so the network is gone.
+    else if (missedCount >= 2 || !navigator.onLine || !hasLoadedWords()) setMode('unavailable')
   })
 }
