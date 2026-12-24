@@ -90,7 +90,9 @@ test('编程词典开着中文输入法也能打', async ({ page }) => {
   await expect.poll(() => progress(page)).toBe('Array.from() 2')
   // Without a text field the input method gives letters, and full-width punctuation on a Mac.
   await expect(page.locator('textarea')).toHaveCount(0)
-  await page.keyboard.type('ray.from', { delay: 40 })
+  // A key that was still on its way to the input method.
+  await page.evaluate(() => window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Process', code: 'KeyR', bubbles: true })))
+  await page.keyboard.type('ay.from', { delay: 40 })
   for (const key of ['（', '）']) {
     await page.evaluate((key) => {
       window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }))

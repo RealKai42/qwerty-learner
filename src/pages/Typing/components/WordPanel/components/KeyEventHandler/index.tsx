@@ -1,6 +1,10 @@
 import type { WordUpdateAction } from '../InputHandler'
+import { getCharacter } from '@/pages/Sentence/keys'
 import { TypingContext } from '@/pages/Typing/store'
+import { currentDictInfoAtom } from '@/store'
 import { isImeText, isLegal } from '@/utils'
+import { canReadKeys } from '@/utils/inputMethod'
+import { useAtomValue } from 'jotai'
 import { useContext, useLayoutEffect, useRef } from 'react'
 
 export default function KeyEventHandler({
@@ -12,6 +16,9 @@ export default function KeyEventHandler({
 }) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state } = useContext(TypingContext)!
+
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const isLatin = canReadKeys(language)
 
   // The listeners stay in place while the word changes, and always call the latest handlers.
   const handlersRef = useRef({ updateInput, onImeText })
@@ -32,9 +39,12 @@ export default function KeyEventHandler({
       }
 
       // Composition and auto-repeat are not committed letters.
-      if (e.isComposing || e.keyCode === 229 || e.repeat) return
+      if (e.isComposing || e.repeat) return
+      const isTaken = e.keyCode === 229 || e.key === 'Process'
+      // The input method took this key for the text area just before it went away. It types nothing now.
+      if (isTaken && (!isLatin || e.key === 'Dead' || (e.target instanceof HTMLElement && e.target.matches('input, textarea')))) return
 
-      const char = e.key
+      const char = isTaken ? getCharacter(e) : e.key
 
       if (isLegal(char) && !e.altKey && !e.ctrlKey && !e.metaKey) {
         // Firefox uses these unmodified keys for find-as-you-type.
@@ -54,7 +64,7 @@ export default function KeyEventHandler({
       window.removeEventListener('keydown', onKeydown)
       window.removeEventListener('compositionend', onCompositionEnd)
     }
-  }, [state.isTyping])
+  }, [state.isTyping, isLatin])
 
   return <></>
 }
