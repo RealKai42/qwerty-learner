@@ -80,11 +80,17 @@ test('编程词典开着中文输入法也能打', async ({ page }) => {
   await page.locator('textarea').evaluate((field) => {
     field.dispatchEvent(new CompositionEvent('compositionstart', { bubbles: true }))
     field.dispatchEvent(new InputEvent('input', { bubbles: true, data: 'A', isComposing: true, inputType: 'insertCompositionText' }))
+    // The next key comes before the field is gone, and some browsers tell the same text twice.
+    window.setTimeout(() => {
+      for (let i = 0; i < 2; i++) {
+        field.dispatchEvent(new InputEvent('input', { bubbles: true, data: 'A r', isComposing: true, inputType: 'insertCompositionText' }))
+      }
+    }, 40)
   })
-  await expect.poll(() => progress(page)).toBe('Array.from() 1')
+  await expect.poll(() => progress(page)).toBe('Array.from() 2')
   // Without a text field the input method gives letters, and full-width punctuation on a Mac.
   await expect(page.locator('textarea')).toHaveCount(0)
-  await page.keyboard.type('rray.from', { delay: 40 })
+  await page.keyboard.type('ray.from', { delay: 40 })
   for (const key of ['（', '）']) {
     await page.evaluate((key) => {
       window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }))

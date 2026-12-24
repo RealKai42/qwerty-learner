@@ -8,6 +8,9 @@ import { useAtomValue, useSetAtom } from 'jotai'
 import type { FormEvent, KeyboardEvent } from 'react'
 import { useCallback, useContext, useEffect, useRef } from 'react'
 
+/** In milliseconds, about the time between two keys. */
+const LEAVE_DELAY = 100
+
 export default function TextAreaHandler({
   updateInput,
   onImeStart,
@@ -33,16 +36,39 @@ export default function TextAreaHandler({
     }
   }, [state.isTyping])
 
+  const composedRef = useRef({ data: '', letters: 0 })
+  const isLeavingImeRef = useRef(false)
+  const leaveTimerRef = useRef(0)
+  useEffect(() => () => window.clearTimeout(leaveTimerRef.current), [])
+
+  /** An input method shows the keys pressed so far, such as "ma p". The last one is new. */
+  const readComposition = (data: string, event: FormEvent<HTMLTextAreaElement>) => {
+    // Some browsers tell the same text twice.
+    if (data === composedRef.current.data) return
+    const key = data.slice(-1).normalize('NFKC')
+    const letters = data.normalize('NFKC').replace(/[^a-z]/gi, '').length
+    const isNewLetter = /[a-z]/i.test(key) && letters > composedRef.current.letters
+    composedRef.current = { data, letters }
+    // An accent key also composes, but not from a letter. It keeps the text area.
+    if (!isNewLetter && !isImeText(data)) return
+
+    if (isNewLetter || isImeText(data.slice(-1))) updateInput({ type: 'add', value: isNewLetter ? key : data.slice(-1), event })
+    if (leaveTimerRef.current) return
+    // The next key can already be on its way to the input method. After that, the field loses focus before it goes away,
+    // or Safari keeps the letters for the next text field.
+    leaveTimerRef.current = window.setTimeout(() => {
+      isLeavingImeRef.current = true
+      textareaRef.current?.blur()
+      onImeStart()
+    }, LEAVE_DELAY)
+  }
+
   const onInput = (e: FormEvent<HTMLTextAreaElement>) => {
     const nativeEvent = e.nativeEvent as InputEvent
-    // The first text of an input method is the key itself. An accent key also composes, but not from a letter.
+    if (isLeavingImeRef.current) return
     if (nativeEvent.isComposing && canLeaveIme && nativeEvent.data) {
-      const text = nativeEvent.data.normalize('NFKC')
-      if (/^[a-z]$/i.test(text) || isImeText(nativeEvent.data)) {
-        updateInput({ type: 'add', value: /^[a-z]$/i.test(text) ? text : nativeEvent.data, event: e })
-        onImeStart()
-        return
-      }
+      readComposition(nativeEvent.data, e)
+      return
     }
     if (!nativeEvent.isComposing && nativeEvent.data !== null) {
       setHasTypedInTextArea(true)
@@ -64,7 +90,7 @@ export default function TextAreaHandler({
   }
 
   const onBlur = useCallback(() => {
-    if (!textareaRef.current) return
+    if (!textareaRef.current || isLeavingImeRef.current) return
 
     if (state.isTyping) {
       textareaRef.current.focus()
