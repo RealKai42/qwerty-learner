@@ -17,8 +17,9 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
 import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
-import { db, useDeleteMistakes } from '@/utils/db'
+import { db, subscribeToLateMistakes, useDeleteMistakes } from '@/utils/db'
 import type { IWordRecord, WordRecord } from '@/utils/db/record'
+import { getCurrentName } from '@/utils/renamedWords'
 import { useAtom, useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -113,7 +114,7 @@ export default function ErrorBook() {
     }
   }, [currentPage, totalPages])
 
-  useEffect(() => {
+  const loadRecords = useCallback(() => {
     db.wordRecords
       .where('wrongCount')
       .above(0)
@@ -122,10 +123,11 @@ export default function ErrorBook() {
         const groupsByKey = new Map<string, groupedWordRecords>()
 
         records.forEach((record) => {
-          const key = JSON.stringify([record.word, record.dict])
+          const word = getCurrentName(record.dict, record.word)
+          const key = JSON.stringify([word, record.dict])
           let group = groupsByKey.get(key)
           if (!group) {
-            group = { word: record.word, dict: record.dict, records: [], wrongCount: 0 }
+            group = { word, dict: record.dict, records: [], wrongCount: 0 }
             groupsByKey.set(key, group)
           }
           group.records.push(record as WordRecord)
@@ -143,19 +145,24 @@ export default function ErrorBook() {
       })
   }, [])
 
+  useEffect(() => {
+    loadRecords()
+    return subscribeToLateMistakes(loadRecords)
+  }, [loadRecords])
+
   const handleDelete = async (group: groupedWordRecords) => {
     const { word, dict } = group
     const records = await deleteMistakes(word, dict)
     if (records.length === 0) return
 
-    setGroupedRecords((prev) => prev?.filter((record) => record !== group))
+    setGroupedRecords((prev) => prev?.filter((record) => record.word !== word || record.dict !== dict))
     setDeleted({ group, records })
   }
 
   const undoDelete = async () => {
     if (!deleted) return
     await restoreWordRecords(deleted.records)
-    setGroupedRecords((prev) => [...(prev ?? []), deleted.group])
+    loadRecords()
     setDeleted(undefined)
   }
 

@@ -3,7 +3,9 @@
         "name": "pulse",
         "trans": [
             "n. 脉搏"
-        ]
+        ],
+        "usphone": "pʌls",
+        "ukphone": "pʌls"
     },
     {
         "name": "take one's temperature",
@@ -15,7 +17,9 @@
         "name": "blood pressure",
         "trans": [
             "n. 血压"
-        ]
+        ],
+        "usphone": "ˈblʌd preʃə(r)",
+        "ukphone": "ˈblʌd preʃə(r)"
     },
     {
         "name": "have a blood analysis",
@@ -33,7 +37,9 @@
         "name": "asthma",
         "trans": [
             "n. 哮喘"
-        ]
+        ],
+        "usphone": "ˈæzmə",
+        "ukphone": "ˈæsmə"
     },
     {
         "name": "heart disease",
@@ -45,145 +51,193 @@
         "name": "obesity",
         "trans": [
             "n. 肥胖症"
-        ]
+        ],
+        "usphone": "oʊˈbisəti",
+        "ukphone": "əʊˈbiːsɪti"
     },
     {
         "name": "overweight",
         "trans": [
             "n. 超重；adj. 超重的"
-        ]
+        ],
+        "usphone": "ˌoʊvərˈweɪt",
+        "ukphone": "ˌəʊvəˈweɪt"
     },
     {
         "name": "depression",
         "trans": [
             "n. 抑郁"
-        ]
+        ],
+        "usphone": "dɪˈpreʃn",
+        "ukphone": "dɪˈpreʃn"
     },
     {
         "name": "Yellow Fever",
         "trans": [
             "n. 黄热病"
-        ]
+        ],
+        "usphone": "ˈjɛloʊ ˈfivər",
+        "ukphone": "ˈjɛləʊ ˈfiːvə"
     },
     {
         "name": "diabetes",
         "trans": [
             "n. 糖尿病"
-        ]
+        ],
+        "usphone": "ˌdaɪəˈbiːtiːz",
+        "ukphone": "ˌdaɪəˈbiːtiːz"
     },
     {
         "name": "diabetic",
         "trans": [
             "n. 糖尿病人；adj. 患糖尿病的"
-        ]
+        ],
+        "usphone": "ˌdaɪəˈbetɪk",
+        "ukphone": "ˌdaɪəˈbetɪk"
     },
     {
         "name": "treatment",
         "trans": [
             "n. 治疗"
-        ]
+        ],
+        "usphone": "ˈtriːtmənt",
+        "ukphone": "ˈtriːtmənt"
     },
     {
         "name": "remedy",
         "trans": [
             "n. 治疗"
-        ]
+        ],
+        "usphone": "ˈremədi",
+        "ukphone": "ˈremədi"
     },
     {
         "name": "therapy",
         "trans": [
             "n. 治疗"
-        ]
+        ],
+        "usphone": "ˈθerəpi",
+        "ukphone": "ˈθerəpi"
     },
     {
         "name": "massage",
         "trans": [
             "n. 按摩"
-        ]
+        ],
+        "usphone": "məˈsɑːʒ",
+        "ukphone": "ˈmæsɑːʒ"
     },
     {
         "name": "message",
         "trans": [
             "n. 信息"
-        ]
+        ],
+        "usphone": "ˈmesɪdʒ",
+        "ukphone": "ˈmesɪdʒ"
     },
     {
         "name": "acupuncture",
         "trans": [
             "n. 针灸治疗"
-        ]
+        ],
+        "usphone": "ˈækjupʌŋktʃər",
+        "ukphone": "ˈækjupʌŋktʃə"
     },
     {
         "name": "operate",
         "trans": [
             "v. 做手术"
-        ]
+        ],
+        "usphone": "ˈɑːpəreɪt",
+        "ukphone": "ˈɒpəreɪt"
     },
     {
         "name": "vaccinate",
         "trans": [
             "v. 接种疫苗"
-        ]
+        ],
+        "usphone": "ˈvæksɪneɪt",
+        "ukphone": "ˈvæksɪneɪt"
     },
     {
         "name": "prescribe",
         "trans": [
             "v. 开处方"
-        ]
+        ],
+        "usphone": "prɪˈskraɪb",
+        "ukphone": "prɪˈskraɪb"
     },
     {
         "name": "pharmacy",
         "trans": [
             "n. 药店"
-        ]
+        ],
+        "usphone": "ˈfɑːrməsi",
+        "ukphone": "ˈfɑːməsi"
     },
     {
         "name": "tablet",
         "trans": [
             "n. 药片"
-        ]
+        ],
+        "usphone": "ˈtæblət",
+        "ukphone": "ˈtæblət"
     },
     {
         "name": "pill",
         "trans": [
             "n. 药片"
-        ]
+        ],
+        "usphone": "pɪl",
+        "ukphone": "pɪl"
     },
     {
         "name": "capsule",
         "trans": [
             "n. 胶囊"
-        ]
+        ],
+        "usphone": "ˈkæpsl",
+        "ukphone": "ˈkæpsjuːl"
     },
     {
         "name": "antibiotic",
         "trans": [
             "n. 抗生素"
-        ]
+        ],
+        "usphone": "ˌæntibaɪˈɑːtɪk",
+        "ukphone": "ˌæntibaɪˈɒtɪk"
     },
     {
         "name": "painkiller",
         "trans": [
             "n. 止痛药"
-        ]
+        ],
+        "usphone": "ˈpeɪnkɪlər",
+        "ukphone": "ˈpeɪnkɪlə(r)"
     },
     {
         "name": "aspirin",
         "trans": [
             "n. 阿司匹林"
-        ]
+        ],
+        "usphone": "ˈæsprɪn",
+        "ukphone": "ˈæsprɪn"
     },
     {
         "name": "penicillin",
         "trans": [
             "n. 青霉素"
-        ]
+        ],
+        "usphone": "ˌpenɪˈsɪlɪn",
+        "ukphone": "ˌpenɪˈsɪlɪn"
     },
     {
         "name": "vitamin",
         "trans": [
             "n. 维他命"
-        ]
+        ],
+        "usphone": "ˈvaɪtəmɪn",
+        "ukphone": "ˈvɪtəmɪn"
     },
     {
         "name": "side effect",

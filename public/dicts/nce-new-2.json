@@ -1025,7 +1025,8 @@
     {
         "name": "ticket",
         "trans": [
-            "vt. 加标签于；指派；对…开出交通违规罚单"
+            "n. 票，券；（交通违规的）罚单",
+            "vt. 给…贴标签；给…开罚单"
         ],
         "usphone": "ˈtɪkɪt",
         "ukphone": "ˈtɪkɪt"
@@ -1168,7 +1169,7 @@
     {
         "name": "ticket office",
         "trans": [
-            "na. 票房"
+            "票房"
         ]
     },
     {
@@ -1599,7 +1600,7 @@
         "trans": [
             "n. 帐篷；住处；帷幕",
             "vt. 用帐篷遮盖；使在帐篷里住宿",
-            "vi. 住帐蓬；暂时居住"
+            "vi. 住帐篷；暂时居住"
         ],
         "usphone": "tent",
         "ukphone": "tent"
@@ -1654,12 +1655,13 @@
         "name": "sleeping bag",
         "trans": [
             "n. 睡袋"
-        ]
+        ],
+        "usphone": "ˈsliːpɪŋ bæɡ",
+        "ukphone": "ˈsliːpɪŋ bæɡ"
     },
     {
         "name": "comfortable",
         "trans": [
-            "n. 盖被",
             "adj. 舒适的，舒服的"
         ],
         "usphone": "ˈkʌmftəbl; ˈkʌmfərtəbl",
@@ -1668,7 +1670,7 @@
     {
         "name": "soundly",
         "trans": [
-            "adv. 健全地；完全地；稳健地；彻底地；牢固地"
+            "adv. （睡得）酣畅地；彻底地；合理地；牢固地"
         ],
         "usphone": "ˈsaʊndli",
         "ukphone": "ˈsaʊndli"
@@ -1784,13 +1786,17 @@
         "name": "Medusa",
         "trans": [
             "n. 水母；水母体"
-        ]
+        ],
+        "usphone": "məˈduːsə",
+        "ukphone": "məˈdjuːzə"
     },
     {
         "name": "Gorgon",
         "trans": [
             "n. 蛇发女怪（希腊神话中的一个形象）；丑陋女人"
-        ]
+        ],
+        "usphone": "ˈɡɔːrɡən",
+        "ukphone": "ˈɡɔːɡən"
     },
     {
         "name": "taxi",
@@ -1900,7 +1906,9 @@
         "name": "Wayle",
         "trans": [
             " 威尔；威尔河"
-        ]
+        ],
+        "usphone": "weɪl",
+        "ukphone": "weɪl"
     },
     {
         "name": "cut",
@@ -3087,7 +3095,9 @@
         "trans": [
             "adj. 每一百中",
             "n. 百分之…"
-        ]
+        ],
+        "usphone": "pər ˈsent",
+        "ukphone": "pə ˈsent"
     },
     {
         "name": "unload",
@@ -3791,7 +3801,6 @@
         "name": "persuade",
         "trans": [
             "vt. 说服，劝说；使某人相信；劝某人做（不做）某事",
-            "adj. 空闲的，有闲的",
             "vi. 说服；被说服"
         ],
         "usphone": "pərˈsweɪd",
@@ -4038,12 +4047,14 @@
         "trans": [
             "n. 劳斯莱斯",
             "adj. 最佳的"
-        ]
+        ],
+        "usphone": "ˌroʊlz ˈrɔɪs",
+        "ukphone": "ˌrəʊlz ˈrɔɪs"
     },
     {
         "name": "Benz",
         "trans": [
-            "n. 奔驰（世界著名汽车品牌）"
+            "n. 奔驰（汽车品牌）"
         ],
         "usphone": "[benz]",
         "ukphone": "[benz]"
@@ -4092,7 +4103,7 @@
         "trans": [
             "n. 速度，速率；迅速，快速；昌盛，繁荣",
             "vt. 加快…的速度；使成功，使繁荣",
-            "vi. 超速，加速；加速，迅速前行；兴隆"
+            "vi. 超速，加速，迅速前行；兴隆"
         ],
         "usphone": "spiːd",
         "ukphone": "spiːd"
@@ -4535,7 +4546,9 @@
             "n. 尽力，竭力",
             "vi. 竭力；企图",
             "vt. 竭力做到，试图或力图（做某事）"
-        ]
+        ],
+        "usphone": "ɪnˈdevər",
+        "ukphone": "ɪnˈdevə"
     },
     {
         "name": "robot-arm",
@@ -4572,9 +4585,7 @@
     {
         "name": "galaxy",
         "trans": [
-            "n. 银河；[天] 星系；银河系；一群显赫的人",
-            "n. 三星智能手机品牌 2015年三星中国公布Galaxy的中文名称为“盖乐世”（Galaxy）",
-            "[ 复数galaxies ]"
+            "n. 银河；[天] 星系；银河系；一群显赫的人"
         ],
         "usphone": "ˈɡæləksi",
         "ukphone": "ˈɡæləksi"
@@ -4671,7 +4682,9 @@
         "name": "grass-seed",
         "trans": [
             "草籽"
-        ]
+        ],
+        "usphone": "ˈɡræs siːd",
+        "ukphone": "ˈɡrɑːs siːd"
     },
     {
         "name": "spray",
@@ -4960,8 +4973,7 @@
     {
         "name": "ought",
         "trans": [
-            "aux. 应该，应当；大概",
-            "vi. 应该，应当；大概"
+            "aux. 应该，应当；大概"
         ],
         "usphone": "ɔːt",
         "ukphone": "ɔːt"
@@ -4969,7 +4981,6 @@
     {
         "name": "weigh",
         "trans": [
-            "n. 权衡；称重量",
             "vt. 权衡；考虑；称…重量",
             "vi. 重量为…；具有重要性；成为…的重荷；起锚"
         ],
@@ -5200,7 +5211,9 @@
         "name": "Kituro",
         "trans": [
             "基图罗火山（位于刚果）"
-        ]
+        ],
+        "usphone": "kɪˈtʊroʊ",
+        "ukphone": "kɪˈtʊərəʊ"
     },
     {
         "name": "erupt",
@@ -5793,7 +5806,7 @@
     {
         "name": "sheriff",
         "trans": [
-            "n. 州长；郡治安官；执行吏"
+            "n.郡治安官；执行吏"
         ],
         "usphone": "ˈʃerɪf",
         "ukphone": "ˈʃerɪf"
@@ -5981,7 +5994,7 @@
     {
         "name": "Signor",
         "trans": [
-            "n. 先生（意大利用语）；绅士；已婚男性"
+            "n. 先生（意大利用语）；绅士"
         ],
         "usphone": "[siˈnjɔ]",
         "ukphone": "[ˈsiːnjɔː(r)]"
@@ -6045,8 +6058,7 @@
         "trans": [
             "n. 标志；马克；符号；痕迹；分数",
             "vi. 作记号",
-            "vt. .标志；做标记于；打分数",
-            "n. . 标志；做标记于；打分数"
+            "vt. 标志；做标记于；打分数"
         ],
         "usphone": "[mɑːrk]",
         "ukphone": "[mɑːk]"
@@ -6457,7 +6469,8 @@
     {
         "name": "march",
         "trans": [
-            "n. 三月"
+            "n. 行进，行军；游行；进行曲；（March）三月",
+            "v. 行进，行军；游行"
         ],
         "usphone": "mɑːrtʃ",
         "ukphone": "mɑːtʃ"
@@ -6929,7 +6942,7 @@
     {
         "name": "water ski",
         "trans": [
-            "na. 【体】(用汽艇拖的)滑水橇"
+            "【体】(用汽艇拖的)滑水橇"
         ]
     },
     {
@@ -7581,8 +7594,10 @@
     {
         "name": "Los Angeles",
         "trans": [
-            "na. 洛杉矶"
-        ]
+            "洛杉矶"
+        ],
+        "usphone": "lɔːs ˈændʒələs",
+        "ukphone": "lɒs ˈændʒəliːz"
     },
     {
         "name": "reluctant",
@@ -7669,7 +7684,9 @@
         "name": "Escalopia",
         "trans": [
             "埃斯卡罗比亚（课文中虚构的国名）"
-        ]
+        ],
+        "usphone": "ˌeskəˈloʊpiə",
+        "ukphone": "ˌeskəˈləʊpiə"
     },
     {
         "name": "frightful",

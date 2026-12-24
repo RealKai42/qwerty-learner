@@ -9,6 +9,7 @@ import type { IWordBookEntry } from './record'
 import type { ISentenceRecord } from './sentences'
 import { addMissingSentences, findMissingSentences, parseSentences, readAllSentences, removeSentences } from './sentences'
 import { addMissingWords, entryKey, removeAddedWords, wordBookDB } from './word-book'
+import { countOpenDrafts } from './wordDraft'
 import { getRecordedPlace } from '@/pages/Gallery-N/hooks/useDictPlace'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
 import type { BackupState } from '@/store/backupStateAtom'
@@ -163,7 +164,7 @@ export async function previewMerge({ records, wordBook, knownWords, sentences }:
     countMissing(knownWordsDB.words, knownWords),
     findMissingSentences(sentences),
   ])
-  return { ...counts, isEmpty: total === 0, newSavedWords, newKnownWords, newSentences: missingSentences.length }
+  return { ...counts, isEmpty: total === countOpenDrafts(), newSavedWords, newKnownWords, newSentences: missingSentences.length }
 }
 
 export type MergeResult = {

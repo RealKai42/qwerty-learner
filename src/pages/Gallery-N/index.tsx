@@ -9,7 +9,7 @@ import { useDictPractices } from './hooks/useDictPractices'
 import { useIsForSentences } from './hooks/useOpenChapter'
 import { hasSearchText, searchDictionaries } from './searchDictionaries'
 import type { ShelfPosition } from './shelves'
-import { getShelfPosition } from './shelves'
+import { getShelfPosition, isListed } from './shelves'
 import PageFrame from '@/components/PageFrame'
 import { currentDictInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
@@ -47,7 +47,10 @@ export default function GalleryPage() {
   const scrollRef = useRef<HTMLDivElement>(null)
   const resultsRef = useRef<HTMLDivElement>(null)
   const isSearching = hasSearchText(query)
-  const results = useMemo(() => searchDictionaries(query), [query])
+  const results = useMemo(
+    () => searchDictionaries(query).filter(({ id }) => isListed(id, practices ?? NO_PRACTICES, currentDictId)),
+    [query, practices, currentDictId],
+  )
 
   const search = useCallback((text: string) => {
     setSearchText(text)

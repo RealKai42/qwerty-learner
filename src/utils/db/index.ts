@@ -1,12 +1,14 @@
-import { saveInterruptedWords } from './interruptedWords'
+import { forgetInterruptedWord, saveInterruptedWords, watchInterruptedWords } from './interruptedWords'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
-import { ChapterRecord, ReviewRecord, WordRecord } from './record'
+import { ChapterRecord, ReviewRecord, WordRecord, getWordContent } from './record'
 import { countFailedWord } from './saveFailure'
+import type { WordDraft } from './wordDraft'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { WordDictationType } from '@/typings'
+import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useAtomValue } from 'jotai'
@@ -44,32 +46,68 @@ db.wordRecords.mapToClass(WordRecord)
 db.chapterRecords.mapToClass(ChapterRecord)
 db.reviewRecords.mapToClass(ReviewRecord)
 
-/**
- * Two records with the same content are the same attempt. The dictionary and the chapter are left out, like in the merge
- * of a backup: a mistake may have been filed under a review at first.
- */
-function getContent({ word, timeStamp, timing, wrongCount }: IWordRecord) {
-  return JSON.stringify([word, timeStamp, timing, wrongCount])
-}
-
-// All queries wait for this, so that the error book and the review see these mistakes at once.
-db.on('ready', () =>
+const saveKeptWords = () =>
   saveInterruptedWords((records) =>
     // Tabs that open at the same time all have these records. The first one saves them, and the others find them here.
     db.transaction('rw', db.wordRecords, async () => {
-      const contents = new Set(records.map(getContent))
-      const saved = await db.wordRecords
-        .where('word')
-        .anyOf(records.map(({ word }) => word))
-        .filter((record) => contents.has(getContent(record)))
-        .toArray()
-      const savedContents = new Set(saved.map(getContent))
-      await db.wordRecords.bulkAdd(records.filter((record) => !savedContents.has(getContent(record))))
+      const newRecords = new Map(records.map((record) => [getWordContent(record), record]))
+      const saved = (await findSameRecords(records)) as SavedRecord[]
+      for (const record of saved) {
+        const content = getWordContent(record)
+        const newer = newRecords.get(content)
+        // The last mistake did not get into the database before the page closed.
+        if (newer && newer.wrongCount > record.wrongCount) await db.wordRecords.put({ ...newer, id: record.id } as SavedRecord)
+        newRecords.delete(content)
+      }
+      await db.wordRecords.bulkAdd(Array.from(newRecords.values()))
     }),
-  ),
-)
+  )
 
-type SavedRecord = IWordRecord & { id: number }
+function findSameRecords(records: IWordRecord[]) {
+  const contents = new Set(records.map(getWordContent))
+  return db.wordRecords
+    .where('word')
+    .anyOf(records.map(({ word }) => word))
+    .filter((record) => contents.has(getWordContent(record)))
+    .toArray()
+}
+
+// All queries wait for this, so that the error book and the review see these mistakes at once.
+db.on('ready', saveKeptWords)
+
+const lateMistakeListeners = new Set<() => void>()
+
+watchInterruptedWords(async () => {
+  await saveKeptWords()
+  lateMistakeListeners.forEach((listener) => listener())
+})
+
+/** Calls `listener` when mistakes from a page that has just closed were saved after this page had opened. */
+export function subscribeToLateMistakes(listener: () => void) {
+  lateMistakeListeners.add(listener)
+  return () => {
+    lateMistakeListeners.delete(listener)
+  }
+}
+
+/**
+ * Takes back the mistakes that were kept when the page was hidden, because the word goes on. Its own record stays: the end
+ * of the word changes that one.
+ */
+export async function takeBackInterruptedWord(record: IWordRecord, draft: WordDraft) {
+  if (forgetInterruptedWord(record)) return
+  try {
+    const ownId = await draft.getId()
+    await db.transaction('rw', db.wordRecords, async () => {
+      const saved = ((await findSameRecords([record])) as SavedRecord[]).find(({ id }) => id !== ownId)
+      if (saved) await db.wordRecords.delete(saved.id)
+    })
+  } catch (error) {
+    console.error('取回没打完的单词时出错：', error)
+  }
+}
+
+export type SavedRecord = IWordRecord & { id: number }
 
 /** The words that the database has not confirmed yet. Each gives its id, or `undefined` when it was not saved. */
 const savingWords = new Set<Promise<number | undefined>>()
@@ -171,8 +209,8 @@ export function useSaveWordRecord() {
   const { dispatch } = useContext(TypingContext) ?? {}
 
   return useCallback(
-    async (wordRecord: WordRecord) => {
-      const saving = db.wordRecords.add(wordRecord).catch((error) => {
+    async (wordRecord: WordRecord, draft: WordDraft) => {
+      const saving = draft.finish(wordRecord).catch((error) => {
         console.error('保存单词记录时出错：', error)
         countFailedWord()
         return undefined
@@ -190,13 +228,19 @@ export function useSaveWordRecord() {
 }
 
 export function useDeleteMistakes() {
-  /** Deletes the attempts with a mistake and returns them. The others still count for the reviews and the statistics. */
+  /**
+   * Deletes the attempts with a mistake and returns them, also the ones from before the spelling of the word was
+   * corrected. The others still count for the reviews and the statistics.
+   */
   const deleteMistakes = useCallback(async (word: string, dict: string): Promise<IWordRecord[]> => {
     try {
       return await db.transaction('rw', db.wordRecords, async () => {
-        const mistakes = db.wordRecords.where({ word, dict }).filter(({ wrongCount }) => wrongCount > 0)
-        const records = await mistakes.toArray()
-        await mistakes.delete()
+        const records = (await db.wordRecords
+          .where('word')
+          .anyOf(getAllNames(word))
+          .filter((record) => record.wrongCount > 0 && record.dict === dict && getCurrentName(dict, record.word) === word)
+          .toArray()) as SavedRecord[]
+        await db.wordRecords.bulkDelete(records.map(({ id }) => id))
         return records
       })
     } catch (error) {
@@ -216,9 +260,14 @@ export function useDeleteMistakes() {
         const restoredIds = new Set<number>()
         for (const record of records as SavedRecord[]) {
           let { id } = record
-          const content = getContent(record)
-          const copies = db.wordRecords.where({ word: record.word }).filter((other) => getContent(other) === content)
+          const content = getWordContent(record)
+          const copies = db.wordRecords.where({ word: record.word }).filter((other) => getWordContent(other) === content)
           const copy = ((await copies.toArray()) as SavedRecord[]).find((other) => !restoredIds.has(other.id))
+          // The word was not finished when it was deleted, and has gone on since then.
+          if (copy?.id === id) {
+            restoredIds.add(id)
+            continue
+          }
           // Undoing the merge deletes the copy, and must not take this record with it.
           if (copy) await db.wordRecords.delete(copy.id)
 

@@ -3,25 +3,33 @@
         "name": "tour",
         "trans": [
             "n. 参观；游历，观光"
-        ]
+        ],
+        "usphone": "tʊr",
+        "ukphone": "tʊə"
     },
     {
         "name": "tourism",
         "trans": [
             "n. 旅游业"
-        ]
+        ],
+        "usphone": "ˈtʊrɪzəm",
+        "ukphone": "ˈtʊərɪzəm"
     },
     {
         "name": "travel",
         "trans": [
             "v. （通常指长途）旅行"
-        ]
+        ],
+        "usphone": "ˈtrævl",
+        "ukphone": "ˈtrævl"
     },
     {
         "name": "trip",
         "trans": [
             "n. （通常指短途的）旅行，行程"
-        ]
+        ],
+        "usphone": "trɪp",
+        "ukphone": "trɪp"
     },
     {
         "name": "self-drive tour",
@@ -33,31 +41,41 @@
         "name": "cruise",
         "trans": [
             "n. 航游，乘船游览"
-        ]
+        ],
+        "usphone": "krʊz",
+        "ukphone": "kruːz"
     },
     {
         "name": "excursion",
         "trans": [
             "n. （常指结伴同行的）远足，短途旅行"
-        ]
+        ],
+        "usphone": "ɪkˈskɜːrʒn",
+        "ukphone": "ɪkˈskɜːʃn"
     },
     {
         "name": "tourist",
         "trans": [
             "n. 旅游者，游客"
-        ]
+        ],
+        "usphone": "ˈtʊrɪst",
+        "ukphone": "ˈtʊərɪst"
     },
     {
         "name": "traveler",
         "trans": [
             "n. 旅行者；游客"
-        ]
+        ],
+        "usphone": "ˈtrævələr",
+        "ukphone": "ˈtrævələ"
     },
     {
         "name": "visitor",
         "trans": [
             "n. 访问者；参观者；游客"
-        ]
+        ],
+        "usphone": "ˈvɪzɪtər",
+        "ukphone": "ˈvɪzɪtə(r)"
     },
     {
         "name": "holiday maker",
@@ -75,7 +93,9 @@
         "name": "accommodation",
         "trans": [
             "n. 住处；工作场所；停留处"
-        ]
+        ],
+        "usphone": "əˌkɑːməˈdeɪʃn",
+        "ukphone": "əˌkɒməˈdeɪʃn"
     },
     {
         "name": "car hire",
@@ -105,43 +125,57 @@
         "name": "flight",
         "trans": [
             "n. 空中航行，航程"
-        ]
+        ],
+        "usphone": "flaɪt",
+        "ukphone": "flaɪt"
     },
     {
         "name": "meal",
         "trans": [
             "n. 进餐；餐，一顿饭"
-        ]
+        ],
+        "usphone": "miːl",
+        "ukphone": "miːl"
     },
     {
         "name": "book",
         "trans": [
             "n. (纸版或电子版的)书"
-        ]
+        ],
+        "usphone": "bʊk",
+        "ukphone": "bʊk"
     },
     {
         "name": "booking",
         "trans": [
             "n. 预订；预约"
-        ]
+        ],
+        "usphone": "ˈbʊkɪŋ",
+        "ukphone": "ˈbʊkɪŋ"
     },
     {
         "name": "reserve",
         "trans": [
             "v. 把…专门留给；把…留作；保留"
-        ]
+        ],
+        "usphone": "rɪˈzɜːrv",
+        "ukphone": "rɪˈzɜːv"
     },
     {
         "name": "reservation",
         "trans": [
             "n. 预订；预约"
-        ]
+        ],
+        "usphone": "ˌrezərˈveɪʃn",
+        "ukphone": "ˌrezəˈveɪʃn"
     },
     {
         "name": "travel agency",
         "trans": [
             "n. 旅行社"
-        ]
+        ],
+        "usphone": "ˈtrævəl ˈeɪʤənsi",
+        "ukphone": "ˈtrævᵊl ˈeɪʤᵊnsi"
     },
     {
         "name": "in advance",
@@ -153,19 +187,25 @@
         "name": "available",
         "trans": [
             "adj. 可获得的；可用的"
-        ]
+        ],
+        "usphone": "əˈveɪləbl",
+        "ukphone": "əˈveɪləbl"
     },
     {
         "name": "cancel",
         "trans": [
             "v. 取消；终止；撤销"
-        ]
+        ],
+        "usphone": "ˈkænsl",
+        "ukphone": "ˈkænsl"
     },
     {
         "name": "cancellation",
         "trans": [
             "n. 取消"
-        ]
+        ],
+        "usphone": "ˌkænsə'leʃən",
+        "ukphone": "ˌkænsə'leɪʃ(ə)n"
     },
     {
         "name": "full refund",
@@ -177,19 +217,25 @@
         "name": "cost",
         "trans": [
             "n. 价格；费用；成本"
-        ]
+        ],
+        "usphone": "kɔːst",
+        "ukphone": "kɒst"
     },
     {
         "name": "charge",
         "trans": [
             "v. （尤指对某一服务或活动）收费，要价，开价"
-        ]
+        ],
+        "usphone": "tʃɑrdʒ",
+        "ukphone": "tʃɑːdʒ"
     },
     {
         "name": "extra charge",
         "trans": [
             "n. 额外费用"
-        ]
+        ],
+        "usphone": "ˈɛkstrə ʧɑrʤ",
+        "ukphone": "ˈɛkstrə ʧɑːʤ"
     },
     {
         "name": "adult fare",
@@ -207,43 +253,57 @@
         "name": "cash",
         "trans": [
             "n. 现金；现款"
-        ]
+        ],
+        "usphone": "kæʃ",
+        "ukphone": "kæʃ"
     },
     {
         "name": "credit card",
         "trans": [
             "n. 信用卡"
-        ]
+        ],
+        "usphone": "ˈkrɛdət kɑrd",
+        "ukphone": "ˈkrɛdɪt kɑːd"
     },
     {
         "name": "brochure",
         "trans": [
             "n. 小册子；资料（或广告）手册"
-        ]
+        ],
+        "usphone": "broʊˈʃʊr",
+        "ukphone": "ˈbrəʊʃə"
     },
     {
         "name": "map",
         "trans": [
             "n. 地图"
-        ]
+        ],
+        "usphone": "mæp",
+        "ukphone": "mæp"
     },
     {
         "name": "passport",
         "trans": [
             "n. 护照"
-        ]
+        ],
+        "usphone": "ˈpæspɔːrt",
+        "ukphone": "ˈpɑːspɔːt"
     },
     {
         "name": "visa",
         "trans": [
             "n. 签证"
-        ]
+        ],
+        "usphone": "ˈviːzə",
+        "ukphone": "ˈviːzə"
     },
     {
         "name": "driving license",
         "trans": [
             "n. 驾驶证"
-        ]
+        ],
+        "usphone": "ˈdraɪvɪŋ ˈlaɪsəns",
+        "ukphone": "ˈdraɪvɪŋ ˈlaɪsᵊns"
     },
     {
         "name": "first-aid kit",
@@ -261,7 +321,9 @@
         "name": "helmet",
         "trans": [
             "n. 头盔，安全帽"
-        ]
+        ],
+        "usphone": "ˈhelmɪt",
+        "ukphone": "ˈhelmɪt"
     },
     {
         "name": "life jacket",
@@ -285,12 +347,16 @@
         "name": "tent",
         "trans": [
             "n. 帐篷"
-        ]
+        ],
+        "usphone": "tɛnt",
+        "ukphone": "tent"
     },
     {
         "name": "sleeping bag",
         "trans": [
             "n. 睡袋"
-        ]
+        ],
+        "usphone": "ˈsliːpɪŋ bæɡ",
+        "ukphone": "ˈsliːpɪŋ bæɡ"
     }
 ]

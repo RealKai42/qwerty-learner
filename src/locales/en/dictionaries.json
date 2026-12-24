@@ -13,6 +13,7 @@
     "基础词汇": "Basic vocabulary",
     "外研版": "FLTRP",
     "大学英语": "College English",
+    "大学教材": "College textbook",
     "少儿编程": "Coding for kids",
     "新概念英语": "New Concept",
     "牛津版": "Oxford",
@@ -32,13 +33,21 @@
   "dictionaries": {
     "926": {
       "name": "Kaoyan 926 words",
-      "description": "926 core words"
+      "description": "926 core words from A to Z, for when time is short"
+    },
+    "cet4-outline": {
+      "name": "CET-4 syllabus words",
+      "description": "All the words of the CET-4 syllabus from A to Z, basic words included"
     },
     "cet4": {
-      "description": "College English Test Band 4 (CET-4)"
+      "description": "Common CET-4 words in random order, without basic words"
+    },
+    "cet6-outline": {
+      "name": "CET-6 syllabus words",
+      "description": "All the words of the CET-6 syllabus from A to Z, CET-4 and basic words included"
     },
     "cet6": {
-      "description": "College English Test Band 6 (CET-6)"
+      "description": "Common CET-6 words in random order; almost half are also in CET-4"
     },
     "cet6-high-freq": {
       "name": "CET-6 high-frequency words",
@@ -46,25 +55,133 @@
     },
     "xinghuoqiaoji_4": {
       "name": "CET-4 memory tricks",
-      "description": "CET-4 memory tricks"
+      "description": "CET-4 words with the same root listed together"
     },
     "xinghuoqiaoji_6": {
       "name": "CET-6 memory tricks",
-      "description": "CET-6 memory tricks"
+      "description": "CET-6 words with the same root listed together, CET-4 and basic words included"
     },
     "cet4-sub": {
-      "description": "Vocabulary by Subtraction: CET-4"
+      "description": "Vocabulary by Subtraction: CET-4, a short list with the most common words first"
+    },
+    "advanced-english3-2": {
+      "name": "Advanced English 2",
+      "description": "Advanced English for English majors 2, 3rd edition"
+    },
+    "advanced-english3-1": {
+      "name": "Advanced English 1",
+      "description": "Advanced English for English majors 1, 3rd edition"
+    },
+    "nce-major2-6": {
+      "name": "New Century 6",
+      "description": "New Century integrated course for English majors 6, 2nd edition"
+    },
+    "nce-major2-5": {
+      "name": "New Century 5",
+      "description": "New Century integrated course for English majors 5, 2nd edition"
+    },
+    "nce-major2-4": {
+      "name": "New Century 4",
+      "description": "New Century integrated course for English majors 4, 2nd edition"
+    },
+    "nce-major2-3": {
+      "name": "New Century 3",
+      "description": "New Century integrated course for English majors 3, 2nd edition"
+    },
+    "nce-major2-2": {
+      "name": "New Century 2",
+      "description": "New Century integrated course for English majors 2, 2nd edition"
+    },
+    "nce-major2-1": {
+      "name": "New Century 1",
+      "description": "New Century integrated course for English majors 1, 2nd edition"
+    },
+    "nsce2-4": {
+      "name": "New Standard 4",
+      "description": "New Standard College English, integrated course 4, 2nd edition"
+    },
+    "nsce2-3": {
+      "name": "New Standard 3",
+      "description": "New Standard College English, integrated course 3, 2nd edition"
+    },
+    "nsce2-2": {
+      "name": "New Standard 2",
+      "description": "New Standard College English, integrated course 2, 2nd edition"
+    },
+    "nsce2-1": {
+      "name": "New Standard 1",
+      "description": "New Standard College English, integrated course 1, 2nd edition"
+    },
+    "nce-adv-4": {
+      "name": "College English Progressive 4",
+      "description": "New College English Progressive, integrated course 4"
+    },
+    "nce-adv-3": {
+      "name": "College English Progressive 3",
+      "description": "New College English Progressive, integrated course 3"
+    },
+    "nce-adv-2": {
+      "name": "College English Progressive 2",
+      "description": "New College English Progressive, integrated course 2"
+    },
+    "nce-adv-1": {
+      "name": "College English Progressive 1",
+      "description": "New College English Progressive, integrated course 1"
+    },
+    "nhce3-4": {
+      "name": "New Horizon 4",
+      "description": "New Horizon College English, reading and writing 4, 3rd edition"
+    },
+    "nhce3-3": {
+      "name": "New Horizon 3",
+      "description": "New Horizon College English, reading and writing 3, 3rd edition"
+    },
+    "nhce3-2": {
+      "name": "New Horizon 2",
+      "description": "New Horizon College English, reading and writing 2, 3rd edition"
+    },
+    "nhce3-1": {
+      "name": "New Horizon 1",
+      "description": "New Horizon College English, reading and writing 1, 3rd edition"
+    },
+    "english-ab": {
+      "name": "PRETCO levels A and B",
+      "description": "Practical English Test for vocational colleges"
+    },
+    "neccs-c": {
+      "name": "NECCS level C",
+      "description": "Core words for the National English Competition for College Students, level C"
+    },
+    "cet-phrases": {
+      "name": "CET phrases",
+      "description": "Common phrases and collocations in CET-4 and CET-6"
     },
     "cet6-sub": {
-      "description": "Vocabulary by Subtraction: CET-6"
+      "description": "Vocabulary by Subtraction: CET-6, a short list with the most common words first"
+    },
+    "kaoyan-exam-words": {
+      "name": "Kaoyan past paper words",
+      "description": "Words and phrases from past papers, related words together"
+    },
+    "doctoral-words": {
+      "name": "Doctoral entrance exam words",
+      "description": "Words of doctoral entrance exams, harder than Kaoyan"
+    },
+    "tongdeng-xueli": {
+      "name": "Equivalent degree exam words",
+      "description": "English exam for a master’s degree with equivalent qualifications"
+    },
+    "kaoyan-outline": {
+      "name": "Kaoyan syllabus words",
+      "description": "All the words of the Kaoyan English I syllabus, in alphabetical order"
     },
     "kaoyan": {
       "name": "Kaoyan",
-      "description": "Vocabulary for China's graduate entrance exam (Kaoyan)"
+      "description": "Common Kaoyan words in random order, without basic words"
     },
     "kaoyan_2024": {
       "name": "Kaoyan 2024",
-      "description": "Vocabulary for China's 2024 graduate entrance exam (Kaoyan)"
+      "description": "Common Kaoyan words, those with the same root listed together, without basic words"
     },
     "kaoyanshanguo_2023": {
       "name": "Kaoyan Shanguo 2023",
@@ -90,17 +207,41 @@
       "name": "Kaoyan 2026 hongbaoshu",
       "description": "Kaoyan 2026: must-know, basic and extra words"
     },
+    "pets5": {
+      "name": "PETS level 5",
+      "description": "Public English Test System, level 5"
+    },
+    "pets4": {
+      "name": "PETS level 4",
+      "description": "Public English Test System, level 4"
+    },
+    "pets2": {
+      "name": "PETS level 2",
+      "description": "Public English Test System level 2, level 1 included"
+    },
+    "pets1": {
+      "name": "PETS level 1",
+      "description": "Public English Test System level 1, about middle school level"
+    },
     "English_II": {
       "name": "English II word book",
-      "description": "Word book for Kaoyan English II"
+      "description": "Kaoyan English II from A to Z, with basic words and about 800 phrases"
     },
     "kaoyanshanguo2025": {
       "name": "Kaoyan shanguo 2025",
       "description": "Kaoyan shanguo 2025"
     },
+    "tem4-outline": {
+      "name": "TEM-4 syllabus words",
+      "description": "The words of the TEM-4 syllabus, basic words included"
+    },
     "level4": {
       "name": "TEM-4",
       "description": "Test for English Majors Band 4"
+    },
+    "tem8-words": {
+      "name": "TEM-8 core words",
+      "description": "Key words, less than half as many as TEM-8"
     },
     "level8": {
       "name": "TEM-8",
@@ -119,10 +260,10 @@
       "description": "Vocabulary for university computer science courses"
     },
     "pets3": {
-      "description": "Common words in the Public English Test System"
+      "description": "About 1,900 common words in the Public English Test System, from A to Z"
     },
     "pets3-2023": {
-      "description": "Common words in the Public English Test System"
+      "description": "Public English Test System level 3 in random order, basic words included"
     },
     "self-study_English1": {
       "name": "Self-study exam 1800",
@@ -131,6 +272,10 @@
     "self-study_English2": {
       "name": "English II frequent words",
       "description": "Frequent words for self-study exam English II"
+    },
+    "self-taught-english1": {
+      "name": "Self-study English I",
+      "description": "Words of the self-study exam course English I"
     },
     "self-study_English3": {
       "name": "English II all words",
@@ -146,23 +291,31 @@
     },
     "adult self-study examination": {
       "name": "College-to-bachelor exam",
-      "description": "College-to-bachelor exam"
+      "description": "College-to-bachelor words, about 700 more than College-to-bachelor 3000"
     },
     "zhuan-cha-ben-ying-yu": {
       "name": "Zhuanchaben English",
-      "description": "Vocabulary for Guangdong's college-to-bachelor exam"
+      "description": "Words for Guangdong's college-to-bachelor exam, from Z to A"
     },
     "zhuan-sheng-ben-xue-shi": {
       "name": "College-to-bachelor degree",
-      "description": "English for the college-to-bachelor degree exam"
+      "description": "College-to-bachelor degree exam, about 900 key words only"
     },
     "adult-bachelor-english": {
       "name": "Adult bachelor English",
       "description": "Syllabus vocabulary for the adult bachelor degree English test"
     },
+    "ielts-reading-words": {
+      "name": "IELTS reading words",
+      "description": "The 801 words tested most in IELTS reading, most frequent first"
+    },
+    "awl": {
+      "name": "Academic Word List",
+      "description": "The 570 most common words in academic English, most frequent first"
+    },
     "Oxford5000": {
       "name": "Oxford 5000",
-      "description": "Oxford 5000"
+      "description": "About 2,000 more words than Oxford 3000, with phrases"
     },
     "Merriam_Webster_sVocabularyBuilder": {
       "name": "Merriam-Webster word roots",
@@ -178,11 +331,11 @@
     },
     "2025KaoYanHongBaoShu": {
       "name": "Kaoyan 2025 hongbaoshu",
-      "description": "Kaoyan 2025 hongbaoshu"
+      "description": "Kaoyan 2025, the most complete Kaoyan list here, basic words included"
     },
     "3000_ClassRoom_English_Words": {
       "name": "College-to-bachelor 3000",
-      "description": "Vocabulary for the college-to-bachelor exam"
+      "description": "College-to-bachelor words from A to Z, basic words included"
     },
     "frequently_used_words01": {
       "name": "Top words, level 1",
@@ -213,7 +366,7 @@
       "description": "High-frequency words shared by GRE and TEM-8"
     },
     "gre3000": {
-      "description": "GRE 3000 vocabulary"
+      "description": "Core GRE words in random order"
     },
     "GRE-computer-based-test": {
       "name": "GRE recalled test words",
@@ -230,6 +383,10 @@
     "GRE_ciyileiji": {
       "name": "GRE words by topic",
       "description": "GRE words by topic"
+    },
+    "medical-english": {
+      "name": "Medical English",
+      "description": "Diseases, anatomy, medicines and tests, in alphabetical order"
     },
     "biomedical-terms": {
       "name": "Biomedical English",
@@ -249,14 +406,14 @@
     },
     "ielts_disorder": {
       "name": "IELTS complete, shuffled",
-      "description": "IELTS complete, shuffled"
+      "description": "The most complete IELTS list, basic words included, in random order"
     },
     "ielts_order": {
       "name": "IELTS complete, in order",
-      "description": "IELTS complete, in order"
+      "description": "The most complete IELTS list, basic words included, from A to Z"
     },
     "ielts": {
-      "description": "IELTS vocabulary"
+      "description": "Common IELTS words in random order, without basic words"
     },
     "heqiong": {
       "name": "IELTS Listening: heQiong",
@@ -284,7 +441,7 @@
     },
     "IELTSVocabularyBible": {
       "name": "IELTS Vocabulary Bible",
-      "description": "IELTS Vocabulary Bible"
+      "description": "Grouped by topic, without basic words"
     },
     "ielts-leonwang-22": {
       "name": "IELTS Bible by chapter",
@@ -493,6 +650,10 @@
     "ket": {
       "description": "KET 2021 words"
     },
+    "act-words": {
+      "name": "ACT",
+      "description": "Core words for the American ACT exam"
+    },
     "sat": {
       "description": "Vocabulary for the SAT"
     },
@@ -503,7 +664,7 @@
       "description": "1700 words from digital SAT papers, 2025 edition, in the order of the book. Translations show phonetics, part of speech and Chinese"
     },
     "toefl": {
-      "description": "Common TOEFL words"
+      "description": "Common TOEFL words in random order, the same words as TOEFL, A to Z"
     },
     "toefl-order": {
       "name": "TOEFL, A to Z",
@@ -515,47 +676,58 @@
     },
     "bec2": {
       "name": "Business English",
-      "description": "Common business English words"
+      "description": "Common business English words, almost the same as BEC"
     },
     "bec3": {
       "description": "Common BEC words"
     },
     "PTE_junior": {
-      "name": "PTE basic words"
+      "name": "PTE basic words",
+      "description": "Common basic PTE words, with their forms"
     },
     "WFD": {
       "name": "WFD mistakes, February",
       "description": "PTE WFD mistakes, February"
     },
     "PTE_senior": {
-      "name": "PTE advanced words"
+      "name": "PTE advanced words",
+      "description": "Common advanced PTE words, with their forms"
     },
     "PTE_FIB_R_junior": {
-      "name": "Reading FIB, basic"
+      "name": "Reading FIB, basic",
+      "description": "Basic words of PTE Reading: Fill in the Blanks"
     },
     "PTE_FIB_R_senior": {
-      "name": "Reading FIB, advanced"
+      "name": "Reading FIB, advanced",
+      "description": "Harder words of PTE Reading: Fill in the Blanks"
     },
     "PTE_WFD": {
-      "name": "WFD recalled words"
+      "name": "WFD recalled words",
+      "description": "Words of PTE Listening: Write from Dictation"
     },
     "PTE_FIB_L": {
-      "name": "Listening FIB"
+      "name": "Listening FIB",
+      "description": "Words of PTE Listening: Fill in the Blanks"
     },
     "PTE_Basic_apeuni": {
-      "name": "PTE basic words, xingji"
+      "name": "PTE basic words, short definitions",
+      "description": "Common basic PTE words, xingji list"
     },
     "PTE_Advanced_apeuni.json": {
-      "name": "PTE advanced words, xingji"
+      "name": "PTE advanced words, short definitions",
+      "description": "Common advanced PTE words, xingji list"
     },
     "PTE_Read_apeuni.json": {
-      "name": "PTE Reading FIB, xingji"
+      "name": "PTE Reading FIB",
+      "description": "Words of Reading: Fill in the Blanks, all levels, xingji list"
     },
     "PTE_Listening_apeuni.json": {
-      "name": "PTE Listening FIB, xingji"
+      "name": "PTE Listening FIB",
+      "description": "Words of Listening: Fill in the Blanks, xingji list"
     },
     "TOEIC": {
-      "name": "TOEIC words"
+      "name": "TOEIC words",
+      "description": "Common TOEIC words"
     },
     "Duolingo_Vocabulary_B1": {
       "name": "Duolingo vocabulary B1",
@@ -571,7 +743,7 @@
     },
     "Oxford3000": {
       "name": "Oxford 3000",
-      "description": "Oxford 3000"
+      "description": "The core words of English, basic words included"
     },
     "voa": {
       "name": "VOA basic words",
@@ -587,6 +759,14 @@
     },
     "Categorized_TOEFL_Vocabulary_by_Zhanghongyan": {
       "description": "TOEFL words by topic 2021, by ZhangHongYan (with the book's definitions, memory tips and word numbers)"
+    },
+    "junior-phrases": {
+      "name": "Middle school phrases",
+      "description": "Common phrases in middle school"
+    },
+    "senior-phrases": {
+      "name": "High school phrases",
+      "description": "Common phrases and sentence patterns in high school"
     },
     "gaokao3500": {
       "name": "Gaokao 3500 words",
@@ -716,9 +896,17 @@
       "name": "Grade 4 Vol. 2",
       "description": "PEP Grade 4 Vol. 2"
     },
+    "pep-2024-si2": {
+      "name": "Grade 4 Vol. 2 (new)",
+      "description": "PEP Grade 4 Vol. 2, new edition from spring 2026"
+    },
     "wu1": {
       "name": "Grade 5 Vol. 1",
       "description": "PEP Grade 5 Vol. 1"
+    },
+    "pep-2024-wu1": {
+      "name": "Grade 5 Vol. 1 (new)",
+      "description": "PEP Grade 5 Vol. 1, new edition from autumn 2026"
     },
     "wu2": {
       "name": "Grade 5 Vol. 2",
@@ -727,6 +915,10 @@
     "liu1": {
       "name": "Grade 6 Vol. 1",
       "description": "PEP Grade 6 Vol. 1"
+    },
+    "pep-2024-liu1": {
+      "name": "Grade 6 Vol. 1 (new)",
+      "description": "PEP Grade 6 Vol. 1, new edition from autumn 2026"
     },
     "liu2": {
       "name": "Grade 6 Vol. 2",
@@ -784,6 +976,10 @@
       "name": "Grade 7 Vol. 1",
       "description": "PEP Grade 7 Vol. 1"
     },
+    "pep-2024-qi1": {
+      "name": "Grade 7 Vol. 1 (new)",
+      "description": "PEP Grade 7 Vol. 1, new edition from autumn 2024"
+    },
     "qi2": {
       "name": "Grade 7 Vol. 2",
       "description": "PEP Grade 7 Vol. 2"
@@ -796,13 +992,25 @@
       "name": "Grade 8 Vol. 1",
       "description": "PEP Grade 8 Vol. 1"
     },
+    "pep-2024-ba1": {
+      "name": "Grade 8 Vol. 1 (new)",
+      "description": "PEP Grade 8 Vol. 1, new edition from autumn 2025"
+    },
     "ba2": {
       "name": "Grade 8 Vol. 2",
       "description": "PEP Grade 8 Vol. 2"
     },
+    "pep-2024-ba2": {
+      "name": "Grade 8 Vol. 2 (new)",
+      "description": "PEP Grade 8 Vol. 2, new edition from spring 2026"
+    },
     "jiu": {
       "name": "Grade 9",
       "description": "PEP Grade 9"
+    },
+    "pep-2024-jiu1": {
+      "name": "Grade 9 Vol. 1 (new)",
+      "description": "PEP Grade 9 Vol. 1, new edition from autumn 2026"
     },
     "renjiaogaozhong1": {
       "name": "High Compulsory 1",
@@ -1595,6 +1803,17 @@
     "专四专八": "TEM",
     "专升本 · 自考": "Adult exams",
     "公共英语": "PETS",
+    "其他考试": "Other exams",
+    "大学教材": "College textbooks",
+    "新视野 读写教程": "New Horizon, reading and writing",
+    "大学进阶英语 综合教程": "College English Progressive",
+    "新标准 综合教程": "New Standard, integrated course",
+    "新世纪 综合教程": "New Century, integrated course",
+    "英语专业，第二版": "For English majors, 2nd edition",
+    "英语专业 高级英语": "Advanced English for majors",
+    "全新版": "New edition",
+    "第二版": "2nd edition",
+    "第三版": "3rd edition",
     "雅思 · 托福": "Study abroad",
     "雅思": "IELTS",
     "托福": "TOEFL",
@@ -1629,6 +1848,8 @@
     "第二册": "Book 2",
     "第三册": "Book 3",
     "第四册": "Book 4",
+    "第五册": "Book 5",
+    "第六册": "Book 6",
     "分级阅读": "Graded reading",
     "RAZ 分级阅读": "RAZ",
     "EF 等级": "EF levels",

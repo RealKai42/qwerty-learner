@@ -62,10 +62,15 @@ export const dictionaryTabs: DictionaryTab[] = [
             name: '人教版 新教材',
             note: '三年级起点',
             next: 'volume',
+            // 五下 is not out yet.
+            gapsBefore: ['pep-2024-liu1'],
             volumes: [
               ['pep-2024-san1', '三上'],
               ['pep-2024-san2', '三下'],
               ['pep-2024-si1', '四上'],
+              ['pep-2024-si2', '四下'],
+              ['pep-2024-wu1', '五上'],
+              ['pep-2024-liu1', '六上'],
             ],
           },
           { name: '译林版', volumes: [['Yilin4_2', '四下']] },
@@ -160,7 +165,17 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: textbook(/[七八九]年级|初中|中考/),
         hint: TEXTBOOK_HINT,
         items: [
-          { name: '人教版 新教材', volumes: [['pep-2024-qi2', '七下']] },
+          {
+            name: '人教版 新教材',
+            next: 'volume',
+            volumes: [
+              ['pep-2024-qi1', '七上'],
+              ['pep-2024-qi2', '七下'],
+              ['pep-2024-ba1', '八上'],
+              ['pep-2024-ba2', '八下'],
+              ['pep-2024-jiu1', '九上'],
+            ],
+          },
           {
             name: '外研版 新教材',
             next: 'volume',
@@ -205,6 +220,7 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           'zhongkaohexin',
+          'junior-phrases',
           'SHjuniormiddleOxford',
           'BJJuniorHigh',
         ],
@@ -216,6 +232,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'gaokao3500',
           'gaokaozhentihexin',
           'gaokao-yuedu-gaopin',
+          'senior-phrases',
           {
             name: '人教版 新教材',
             next: 'volume',
@@ -310,7 +327,18 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '四六级',
         accepts: hasTag('大学英语'),
-        items: ['cet4', 'cet6', 'cet6-high-freq', 'xinghuoqiaoji_4', 'xinghuoqiaoji_6', 'cet4-sub', 'cet6-sub'],
+        items: [
+          'cet4',
+          'cet4-outline',
+          'cet6',
+          'cet6-outline',
+          'cet6-high-freq',
+          'xinghuoqiaoji_4',
+          'xinghuoqiaoji_6',
+          'cet4-sub',
+          'cet6-sub',
+          'cet-phrases',
+        ],
       },
       {
         name: '考研',
@@ -318,6 +346,8 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: [
           'kaoyan_2024',
           'kaoyan',
+          'kaoyan-outline',
+          'kaoyan-exam-words',
           '926',
           'dancimimi_1',
           'dancimimi_2',
@@ -338,9 +368,11 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['kaoyanshanguo_2023', '2023'],
             ],
           },
+          'tongdeng-xueli',
+          'doctoral-words',
         ],
       },
-      { name: '专四专八', items: ['level4', 'level8'] },
+      { name: '专四专八', items: ['level4', 'tem4-outline', 'level8', 'tem8-words'] },
       {
         name: '专升本 · 自考',
         accepts: (dict) => hasTag('自考英语二')(dict) || /专升本|专插本|自考|学位/.test(textOf(dict)),
@@ -350,12 +382,75 @@ export const dictionaryTabs: DictionaryTab[] = [
           'adult-bachelor-english',
           'zhuan-cha-ben-ying-yu',
           'zhuan-sheng-ben-xue-shi',
+          'self-taught-english1',
           'self-study_English1',
           'self-study_English2',
           'self-study_English3',
         ],
       },
-      { name: '公共英语', items: ['pets3-2023', 'pets3'] },
+      { name: '公共英语', items: ['pets1', 'pets2', 'pets3-2023', 'pets3', 'pets4', 'pets5'] },
+      { name: '其他考试', items: ['neccs-c', 'english-ab'] },
+      {
+        name: '大学教材',
+        accepts: hasTag('大学教材'),
+        items: [
+          {
+            name: '新视野 读写教程',
+            note: '第三版',
+            next: 'volume',
+            volumes: [
+              ['nhce3-1', '第一册'],
+              ['nhce3-2', '第二册'],
+              ['nhce3-3', '第三册'],
+              ['nhce3-4', '第四册'],
+            ],
+          },
+          {
+            name: '大学进阶英语 综合教程',
+            note: '全新版',
+            next: 'volume',
+            volumes: [
+              ['nce-adv-1', '第一册'],
+              ['nce-adv-2', '第二册'],
+              ['nce-adv-3', '第三册'],
+              ['nce-adv-4', '第四册'],
+            ],
+          },
+          {
+            name: '新标准 综合教程',
+            note: '第二版',
+            next: 'volume',
+            volumes: [
+              ['nsce2-1', '第一册'],
+              ['nsce2-2', '第二册'],
+              ['nsce2-3', '第三册'],
+              ['nsce2-4', '第四册'],
+            ],
+          },
+          {
+            name: '新世纪 综合教程',
+            note: '英语专业，第二版',
+            next: 'volume',
+            volumes: [
+              ['nce-major2-1', '第一册'],
+              ['nce-major2-2', '第二册'],
+              ['nce-major2-3', '第三册'],
+              ['nce-major2-4', '第四册'],
+              ['nce-major2-5', '第五册'],
+              ['nce-major2-6', '第六册'],
+            ],
+          },
+          {
+            name: '英语专业 高级英语',
+            note: '第三版',
+            next: 'volume',
+            volumes: [
+              ['advanced-english3-1', '第一册'],
+              ['advanced-english3-2', '第二册'],
+            ],
+          },
+        ],
+      },
     ],
   },
   {
@@ -369,6 +464,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           'ielts',
           'IELTSVocabularyBible',
           'ielts-leonwang-22',
+          'awl',
+          'ielts-reading-words',
           'IELTS_tinglichangjing',
           'liuxialai-ielts-listening-highfreq',
           'ielts_disorder',
@@ -462,13 +559,15 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: 'GRE · GMAT',
         accepts: hasTag('GRE', 'GMAT'),
-        items: ['gre', 'gre3000', 'gmat', 'gre1500', 'GRE-computer-based-test', 'ZaiYaoNiMing_GRE3000', 'GRE_equivalent', 'GRE_ciyileiji'],
+        items: ['gre', 'ZaiYaoNiMing_GRE3000', 'gre3000', 'gmat', 'gre1500', 'GRE-computer-based-test', 'GRE_equivalent', 'GRE_ciyileiji'],
       },
-      { name: 'SAT', accepts: hasTag('SAT'), items: ['sat-1700-2025-day-grouped', 'sat', 'SATen'] },
+      { name: 'SAT · ACT', accepts: hasTag('SAT'), items: ['sat-1700-2025-day-grouped', 'sat', 'SATen', 'act-words'] },
       {
         name: 'PTE',
         accepts: hasTag('PTE'),
         items: [
+          'PTE_Basic_apeuni',
+          'PTE_Advanced_apeuni.json',
           'PTE_junior',
           'PTE_senior',
           'WFD',
@@ -476,15 +575,13 @@ export const dictionaryTabs: DictionaryTab[] = [
           'PTE_FIB_R_senior',
           'PTE_WFD',
           'PTE_FIB_L',
-          'PTE_Basic_apeuni',
-          'PTE_Advanced_apeuni.json',
           'PTE_Read_apeuni.json',
           'PTE_Listening_apeuni.json',
           'Common-Phrases-PTE-Unofficial',
         ],
       },
       { name: 'KET · PET', accepts: hasTag('KET', 'PET', 'FCE'), items: ['ket', 'pet-2024', 'Common-Phrases-FCE-Unofficial'] },
-      { name: '商务 · 托业', accepts: hasTag('BEC', 'TOEIC'), items: ['bec2', 'bec3', 'TOEIC'] },
+      { name: '商务 · 托业', accepts: hasTag('BEC', 'TOEIC'), items: ['bec3', 'bec2', 'TOEIC'] },
       {
         name: '多邻国',
         items: [
@@ -659,7 +756,7 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '专业词汇',
         accepts: (dict) => hasTag('专业英语')(dict) || dict.category === '专业词汇',
-        items: ['itVocabulary', 'archVocabulary', 'Geophysics1988', 'biomedical-terms', 'aviation'],
+        items: ['itVocabulary', 'archVocabulary', 'Geophysics1988', 'biomedical-terms', 'medical-english', 'aviation'],
       },
     ],
   },
@@ -852,3 +949,16 @@ dictionaryTabs.forEach(({ shelves }) =>
     }),
   ),
 )
+
+/**
+ * Dictionaries that have nearly the same words as a better one, which is named after each of them.
+ * The gallery shows them only to those who have practiced them.
+ */
+export const supersededDictionaries: Record<string, string> = {
+  // These have no parts of speech, or repeat the forms of each word in the definition.
+  gre3000: 'ZaiYaoNiMing_GRE3000',
+  PTE_junior: 'PTE_Basic_apeuni',
+  PTE_senior: 'PTE_Advanced_apeuni.json',
+  // All of its words are in the other one, which has 72 more.
+  bec2: 'bec3',
+}

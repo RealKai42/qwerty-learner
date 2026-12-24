@@ -20,37 +20,37 @@
     {
         "name": "Math.abs()",
         "trans": [
-            "Math.abs(x) 函数返回指定数字 “x“ 的绝对值。如下："
+            "Math.abs(x) 函数返回指定数字 x 的绝对值。"
         ]
     },
     {
         "name": "Math.acos()",
         "trans": [
-            "Math.acos() 返回一个数的反余弦值（单位为弧度），即："
+            "Math.acos() 返回一个数的反余弦值（单位为弧度）。"
         ]
     },
     {
         "name": "Math.acosh()",
         "trans": [
-            "Math.acosh()返回一个数字的反双曲余弦值，即："
+            "Math.acosh() 返回一个数字的反双曲余弦值。"
         ]
     },
     {
         "name": "Math.asin()",
         "trans": [
-            "Math.asin() 方法返回一个数值的反正弦（单位为弧度），即："
+            "Math.asin() 方法返回一个数值的反正弦（单位为弧度）。"
         ]
     },
     {
         "name": "Math.asinh()",
         "trans": [
-            "Math.asinh() 函数返回给定数字的反双曲正弦值, 即："
+            "Math.asinh() 函数返回给定数字的反双曲正弦值。"
         ]
     },
     {
         "name": "Math.atan()",
         "trans": [
-            "Math.atan() 函数返回一个数值的反正切（以弧度为单位），即："
+            "Math.atan() 函数返回一个数值的反正切（以弧度为单位）。"
         ]
     },
     {
@@ -62,7 +62,7 @@
     {
         "name": "Math.atanh()",
         "trans": [
-            "Math.atanh() 函数返回一个数值反双曲正切值, 即："
+            "Math.atanh() 函数返回一个数值的反双曲正切值。"
         ]
     },
     {
@@ -92,7 +92,7 @@
     {
         "name": "Math.cosh()",
         "trans": [
-            "Math.cosh() 函数返回数值的双曲余弦函数, 可用 constant e 表示:"
+            "Math.cosh() 函数返回数值的双曲余弦值。"
         ]
     },
     {
@@ -122,7 +122,7 @@
     {
         "name": "Math.hypot()",
         "trans": [
-            "Math.hypot() 函数返回它的所有参数的平方和的平方根，即："
+            "Math.hypot() 函数返回它的所有参数的平方和的平方根。"
         ]
     },
     {
@@ -134,7 +134,7 @@
     {
         "name": "Math.log()",
         "trans": [
-            "Math.log() 函数返回一个数的自然对数，即："
+            "Math.log() 函数返回一个数的自然对数。"
         ]
     },
     {
@@ -176,7 +176,7 @@
     {
         "name": "Math.random()",
         "trans": [
-            "Math.random() 函数返回一个浮点,  伪随机数在范围[0，1)，也就是说，从0（包括0）往上，但是不包括1（排除1），然后您可以缩放到所需的范围。实现将初始种子选择到随机数生成算法;它不能被用户选择或重置。他不能被用户选择或重置。"
+            "Math.random() 函数返回一个范围在 [0, 1) 的伪随机浮点数，包括 0，不包括 1。"
         ]
     },
     {
@@ -200,13 +200,13 @@
     {
         "name": "Math.sinh()",
         "trans": [
-            "Math.sinh() 函数返回一个数字(单位为角度)的双曲正弦值."
+            "Math.sinh() 函数返回一个数值的双曲正弦值。"
         ]
     },
     {
         "name": "Math.sqrt()",
         "trans": [
-            "Math.sqrt() 函数返回一个数的平方根，即："
+            "Math.sqrt() 函数返回一个数的平方根。"
         ]
     },
     {
@@ -218,7 +218,7 @@
     {
         "name": "Math.tanh()",
         "trans": [
-            "Math.tanh() 函数将会返回一个数的双曲正切函数值，计算如下:"
+            "Math.tanh() 函数返回一个数的双曲正切值。"
         ]
     },
     {

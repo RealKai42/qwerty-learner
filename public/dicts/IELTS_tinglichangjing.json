@@ -26,7 +26,7 @@
     {
         "name": "emergency",
         "trans": [
-            "紧急出口"
+            "紧急情况；突发事件"
         ],
         "ukphone": "ɪˈmɜːʤᵊnsi",
         "usphone": "ɪˈmɜrʤənsi"
@@ -436,8 +436,8 @@
         "trans": [
             "卧室兼起居室"
         ],
-        "ukphone": "bedsit",
-        "usphone": "bedsit"
+        "ukphone": "ˈbedsɪt",
+        "usphone": "ˈbedsɪt"
     },
     {
         "name": "bedroom",
@@ -1002,7 +1002,7 @@
     {
         "name": "minimum rent",
         "trans": [
-            "最底房租"
+            "最低房租"
         ],
         "ukphone": "ˈmɪnɪməm rɛnt",
         "usphone": "ˈmɪnəməm rɛnt"
@@ -1042,7 +1042,7 @@
     {
         "name": "blinder",
         "trans": [
-            "百叶窗"
+            "眼罩；使人目眩的东西"
         ],
         "ukphone": "ˈblaɪndə",
         "usphone": "ˈblaɪndər"
@@ -1061,12 +1061,12 @@
             "器皿"
         ],
         "ukphone": "juːˈtɛnsᵊl",
-        "usphone": "utensil"
+        "usphone": "juːˈtensl"
     },
     {
         "name": "scuba-diving",
         "trans": [
-            "深水潜水"
+            "水肺潜水"
         ],
         "ukphone": "ˈskuːbə-ˈdaɪvɪŋ",
         "usphone": "ˈskubə-ˈdaɪvɪŋ"
@@ -1098,7 +1098,7 @@
     {
         "name": "water skiing",
         "trans": [
-            "划水"
+            "滑水（运动）"
         ],
         "ukphone": "ˈwɔːtə ˈskiːɪŋ",
         "usphone": "ˈwɔtər ˈskiɪŋ"
@@ -1188,7 +1188,7 @@
         "trans": [
             "太阳镜"
         ],
-        "ukphone": "sunglass",
+        "ukphone": "ˈsʌnˌɡlæs",
         "usphone": "ˈsʌnˌɡlæs"
     },
     {
@@ -1197,7 +1197,7 @@
             "沙滩浴巾"
         ],
         "ukphone": "biːʧ ˈtaʊəl",
-        "usphone": "biʧ ˈtaʊəl"
+        "usphone": "biːtʃ ˈtaʊəl"
     },
     {
         "name": "tent",
@@ -1506,7 +1506,7 @@
     {
         "name": "economy class",
         "trans": [
-            "经济仓"
+            "经济舱"
         ],
         "ukphone": "iˈkɒnəmi klɑːs",
         "usphone": "ɪˈkɑnəmi klæs"
@@ -1570,7 +1570,7 @@
     {
         "name": "Stonehenge",
         "trans": [
-            "巨石镇"
+            "巨石阵（英国史前遗迹）"
         ],
         "ukphone": "ˈstəʊnhɛnʤ",
         "usphone": "ˈstoʊnˌhɛnʤ"
@@ -2178,7 +2178,7 @@
     {
         "name": "water skiing",
         "trans": [
-            "划水"
+            "滑水（运动）"
         ],
         "ukphone": "ˈwɔːtə ˈskiːɪŋ",
         "usphone": "ˈwɔtər ˈskiɪŋ"
@@ -2482,7 +2482,7 @@
     {
         "name": "canoeing",
         "trans": [
-            "独木舟"
+            "划独木舟（运动）"
         ],
         "ukphone": "kəˈnuːɪŋ",
         "usphone": "kəˈnuɪŋ"
@@ -2498,7 +2498,7 @@
     {
         "name": "drowsiness",
         "trans": [
-            "嗜睡的"
+            "嗜睡；困倦"
         ],
         "ukphone": "ˈdraʊzɪnəs",
         "usphone": "ˈdraʊzinəs"
@@ -2954,7 +2954,7 @@
     {
         "name": "hiccup",
         "trans": [
-            "打隔"
+            "打嗝"
         ],
         "ukphone": "ˈhɪkʌp",
         "usphone": "ˈhɪkəp"
@@ -3037,7 +3037,7 @@
             "支票"
         ],
         "ukphone": "ʧɛk",
-        "usphone": "cheque"
+        "usphone": "tʃek"
     },
     {
         "name": "chequebook",
@@ -3045,7 +3045,7 @@
             "支票本"
         ],
         "ukphone": "ˈʧɛkbʊk",
-        "usphone": "chequebook"
+        "usphone": "'tʃekbuk"
     },
     {
         "name": "traveler's cheque",
@@ -3293,7 +3293,7 @@
             "食堂"
         ],
         "ukphone": "rɪˈfɛktəri",
-        "usphone": "refectory"
+        "usphone": "rɪˈfektəri"
     },
     {
         "name": "buffet",
@@ -3322,7 +3322,7 @@
     {
         "name": "candy bar",
         "trans": [
-            "糖果店"
+            "块状糖；巧克力棒"
         ],
         "ukphone": "ˈkændi bɑː",
         "usphone": "ˈkændi bɑr"
@@ -3357,7 +3357,7 @@
             "辣椒"
         ],
         "ukphone": "ˈʧɪli",
-        "usphone": "chilli"
+        "usphone": "ˈtʃɪli"
     },
     {
         "name": "sweet",
@@ -3653,7 +3653,7 @@
             "茄子"
         ],
         "ukphone": "ˈəʊbəʤiːn",
-        "usphone": "aubergine"
+        "usphone": "ˈoʊbərʒiːn"
     },
     {
         "name": "egg plant",
@@ -3690,7 +3690,7 @@
     {
         "name": "rape",
         "trans": [
-            "油菜"
+            "n. 强奸；油菜"
         ],
         "ukphone": "reɪp",
         "usphone": "reɪp"
@@ -3770,7 +3770,7 @@
     {
         "name": "exemption",
         "trans": [
-            "免休"
+            "免除；豁免"
         ],
         "ukphone": "ɪɡˈzɛmpʃᵊn",
         "usphone": "ɪɡˈzɛmpʃən"
@@ -3834,7 +3834,7 @@
     {
         "name": "distinction",
         "trans": [
-            "良好"
+            "优秀（成绩等级）；差别"
         ],
         "ukphone": "dɪsˈtɪŋkʃᵊn",
         "usphone": "dɪˈstɪŋkʃən"
@@ -3842,7 +3842,7 @@
     {
         "name": "credit",
         "trans": [
-            "合格"
+            "良好（成绩等级）；学分"
         ],
         "ukphone": "ˈkrɛdɪt",
         "usphone": "ˈkrɛdət"
@@ -4050,7 +4050,7 @@
     {
         "name": "credit",
         "trans": [
-            "学分"
+            "良好（成绩等级）；学分"
         ],
         "ukphone": "ˈkrɛdɪt",
         "usphone": "ˈkrɛdət"
@@ -4338,7 +4338,7 @@
     {
         "name": "student union office",
         "trans": [
-            "学生会办公室学"
+            "学生会办公室"
         ],
         "ukphone": "ˈstjuːdᵊnt ˈjuːnjən ˈɒfɪs",
         "usphone": "ˈstudənt ˈjunjən ˈɔfəs"
@@ -4437,7 +4437,7 @@
             "研究生"
         ],
         "ukphone": "ˌpəʊstˈɡræʤuət",
-        "usphone": "postgraduate"
+        "usphone": "ˌpoʊstˈɡrædʒuət"
     },
     {
         "name": "Bachelor",
@@ -4450,7 +4450,7 @@
     {
         "name": "Master",
         "trans": [
-            "硕士"
+            "万事达卡"
         ],
         "ukphone": "ˈmɑːstə",
         "usphone": "ˈmæstər"
@@ -4466,7 +4466,7 @@
     {
         "name": "alumnus",
         "trans": [
-            "男／女校友"
+            "男校友；校友"
         ],
         "ukphone": "əˈlʌmnəs",
         "usphone": "əˈlʌmnəs"
@@ -4474,7 +4474,7 @@
     {
         "name": "alumna",
         "trans": [
-            "男／女校友"
+            "女校友"
         ],
         "ukphone": "əˈlʌmnə",
         "usphone": "əˈlʌmnə"
@@ -4594,7 +4594,7 @@
     {
         "name": "dean",
         "trans": [
-            "学校分院长，系主任"
+            "学院院长，系主任"
         ],
         "ukphone": "diːn",
         "usphone": "din"
@@ -4736,12 +4736,12 @@
         "usphone": "ˈprɛzəˌdɛnt"
     },
     {
-        "name": "cupellation",
+        "name": "coeducation",
         "trans": [
-            "男女生同校制度"
+            "男女同校制度"
         ],
-        "ukphone": "cupellation",
-        "usphone": "cupellation"
+        "ukphone": "",
+        "usphone": ""
     },
     {
         "name": "term",
@@ -4850,7 +4850,7 @@
     {
         "name": "discipline",
         "trans": [
-            "科目书"
+            "纪律；学科"
         ],
         "ukphone": "ˈdɪsɪplɪn",
         "usphone": "ˈdɪsəplən"
@@ -5466,7 +5466,7 @@
     {
         "name": "touch-screen information service",
         "trans": [
-            "触摸屏"
+            "触摸屏信息服务"
         ],
         "ukphone": "tʌʧ-skriːn ˌɪnfəˈmeɪʃᵊn ˈsɜːvɪs",
         "usphone": "tʌʧ-skrin ˌɪnfərˈmeɪʃən ˈsɜrvəs"
@@ -5522,7 +5522,7 @@
     {
         "name": "author",
         "trans": [
-            "书名目录／著者目录"
+            "作者；著者"
         ],
         "ukphone": "ˈɔːθə",
         "usphone": "ˈɔθər"
@@ -5538,7 +5538,7 @@
     {
         "name": "non-fiction",
         "trans": [
-            "小说类／非小说类"
+            "非小说类"
         ],
         "ukphone": "nɒn-ˈfɪkʃᵊn",
         "usphone": "nɑn-ˈfɪkʃən"
@@ -5589,7 +5589,7 @@
             "消磁"
         ],
         "ukphone": "ˌdiːˈmæɡnətaɪz",
-        "usphone": "demagnetize"
+        "usphone": ""
     },
     {
         "name": "available",
@@ -5602,7 +5602,7 @@
     {
         "name": "in stock",
         "trans": [
-            "有存货图书馆有"
+            "有存货"
         ],
         "ukphone": "ɪn stɒk",
         "usphone": "ɪn stɑk"
@@ -5618,7 +5618,7 @@
     {
         "name": "open shelf",
         "trans": [
-            "耳开架书"
+            "开架（书库）"
         ],
         "ukphone": "ˈəʊpᵊn ʃɛlf",
         "usphone": "ˈoʊpən ʃɛlf"
@@ -5772,8 +5772,8 @@
         "trans": [
             "缩微"
         ],
-        "ukphone": "microform",
-        "usphone": "microform"
+        "ukphone": "",
+        "usphone": ""
     },
     {
         "name": "borrow",
@@ -5898,7 +5898,7 @@
     {
         "name": "back issues",
         "trans": [
-            "即期／过期刊物"
+            "过期刊物"
         ],
         "ukphone": "bæk ˈɪʃuːz",
         "usphone": "bæk ˈɪʃuz"
@@ -6338,7 +6338,7 @@
     {
         "name": "invalid",
         "trans": [
-            "有效的／无效的"
+            "无效的；病弱者"
         ],
         "ukphone": "ˈɪnvəlɪd",
         "usphone": "ˈɪnvəlɪd"
@@ -6722,7 +6722,7 @@
     {
         "name": "season",
         "trans": [
-            "风化"
+            "季节；给…调味；风化"
         ],
         "ukphone": "ˈsiːzᵊn",
         "usphone": "ˈsizən"
@@ -6922,7 +6922,7 @@
     {
         "name": "shark",
         "trans": [
-            "鳖鱼"
+            "鲨鱼"
         ],
         "ukphone": "ʃɑːk",
         "usphone": "ʃɑrk"
@@ -7394,7 +7394,7 @@
     {
         "name": "contact lenses",
         "trans": [
-            "隐型眼镜"
+            "隐形眼镜"
         ],
         "ukphone": "ˈkɒntækt ˈlɛnzɪz",
         "usphone": "ˈkɑnˌtækt ˈlɛnzəz"
@@ -7586,7 +7586,7 @@
     {
         "name": "be in tie",
         "trans": [
-            "戴领带"
+            "打着领带"
         ],
         "ukphone": "biː ɪn taɪ",
         "usphone": "bi ɪn taɪ"
@@ -7613,7 +7613,7 @@
             "套头毛衣"
         ],
         "ukphone": "ˈpʊlˌəʊvə",
-        "usphone": "pullover"
+        "usphone": "ˈpʊloʊvər"
     },
     {
         "name": "sweater",
@@ -7957,7 +7957,7 @@
             "遮阳板"
         ],
         "ukphone": "ˈsʌnʃeɪd",
-        "usphone": "sunshade"
+        "usphone": ""
     },
     {
         "name": "windscreen",
@@ -7965,7 +7965,7 @@
             "挡风玻璃"
         ],
         "ukphone": "ˈwɪndskriːn",
-        "usphone": "windscreen"
+        "usphone": "ˈwɪndskriːn"
     },
     {
         "name": "wheel",
@@ -8592,19 +8592,19 @@
         "usphone": "sərˈvaɪvər"
     },
     {
-        "name": "toll-free numb",
+        "name": "toll-free number",
         "trans": [
             "免费电话号码"
         ],
-        "ukphone": "təʊl-friː nʌm",
-        "usphone": "toʊl-fri nʌm"
+        "ukphone": "",
+        "usphone": ""
     },
     {
         "name": "hotline",
         "trans": [
             "热线电话"
         ],
-        "ukphone": "hotline",
+        "ukphone": "ˈhɒtlaɪn",
         "usphone": "ˈhɑtˌlaɪn"
     },
     {
@@ -9587,7 +9587,7 @@
         "trans": [
             "洛杉矶"
         ],
-        "ukphone": "Los ˈeɪnʤᵊlz",
+        "ukphone": "lɒs ˈændʒəliːz",
         "usphone": "loʊs ˈænʤəlɪs"
     },
     {
@@ -9607,12 +9607,12 @@
         "usphone": "ˌfɪləˈdɛlfiə"
     },
     {
-        "name": "San Franciso",
+        "name": "San Francisco",
         "trans": [
             "旧金山"
         ],
-        "ukphone": "sæn Franciso",
-        "usphone": "sæn frænˈsisoʊ"
+        "ukphone": "",
+        "usphone": ""
     },
     {
         "name": "Seattle",

@@ -275,7 +275,9 @@
         "name": "thought-provoking",
         "trans": [
             "发人深思的,令人深思的"
-        ]
+        ],
+        "usphone": "ˈθɔːt prəvoʊkɪŋ",
+        "ukphone": "ˈθɔːt prəvəʊkɪŋ"
     },
     {
         "name": "audience",
@@ -541,8 +543,8 @@
     },
     {
         "name": "affordable",
-        "usphone": "É™ËˆfÉ”ËrdÉ™bl",
-        "ukphone": "É™ËˆfÉ”ËdÉ™bl",
+        "usphone": "əˈfɔːrdəbl",
+        "ukphone": "əˈfɔːdəbl",
         "trans": [
             "价格实惠"
         ]
@@ -687,7 +689,9 @@
         "name": "hands-on",
         "trans": [
             "动手"
-        ]
+        ],
+        "usphone": "ˌhændz ˈɑːn",
+        "ukphone": "ˌhændz ˈɒn"
     },
     {
         "name": "on-demand",

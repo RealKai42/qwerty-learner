@@ -91,8 +91,7 @@
     {
         "name": "it",
         "trans": [
-            "abbr. 信息技术information technology",
-            "abbr. 意大利Italy；意大利的Italian"
+            "pron. 它；这（指代时间、天气、距离等）"
         ],
         "usphone": "[ɪt]",
         "ukphone": "[ɪt]"
@@ -129,7 +128,9 @@
         "trans": [
             "n. 女士，小姐，年轻未婚女子",
             "vt. 错过，想念，缺（勤）"
-        ]
+        ],
+        "usphone": "mɪs",
+        "ukphone": "mɪs"
     },
     {
         "name": "dress",
@@ -393,7 +394,7 @@
     {
         "name": "play with",
         "trans": [
-            "na. 玩弄(火等)；以…自娱"
+            "玩弄(火等)；以…自娱"
         ],
         "usphone": "[pleɪ wɪð]",
         "ukphone": "[pleɪ wɪð]"
@@ -473,7 +474,7 @@
     {
         "name": "far from",
         "trans": [
-            "na. 远离；决不"
+            "远离；决不"
         ]
     },
     {
@@ -594,7 +595,9 @@
         "name": "let's",
         "trans": [
             "让我们（let us的简写）"
-        ]
+        ],
+        "usphone": "lets",
+        "ukphone": "lets"
     },
     {
         "name": "let us",
@@ -616,7 +619,7 @@
     {
         "name": "go shopping",
         "trans": [
-            "na. 去买东西"
+            "去买东西"
         ]
     },
     {

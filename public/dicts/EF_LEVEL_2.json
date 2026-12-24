@@ -27,7 +27,9 @@
         "name": "excuse me",
         "trans": [
             "劳驾，对不起；（没听清时）请再说一遍"
-        ]
+        ],
+        "usphone": "ɪkˈskjuːz mi",
+        "ukphone": "ɪk'skjʊs mi"
     },
     {
         "name": "late",
@@ -215,7 +217,9 @@
         "name": "computer game",
         "trans": [
             "电脑玩具,电脑游戏"
-        ]
+        ],
+        "usphone": "kəmˈpjuːtə ɡeim",
+        "ukphone": "kəmˈpjuːtə ɡeɪm"
     },
     {
         "name": "dance",
@@ -377,7 +381,9 @@
         "name": "police officer",
         "trans": [
             "警官"
-        ]
+        ],
+        "usphone": "pəˈlis ˈfəsər",
+        "ukphone": "pəˈliːs ˈɒfɪsə"
     },
     {
         "name": "police station",
@@ -423,7 +429,9 @@
         "name": "get up",
         "trans": [
             "站起； 起来"
-        ]
+        ],
+        "usphone": "ɡet ʌp",
+        "ukphone": "ɡet ʌp"
     },
     {
         "name": "a.m.",
@@ -1009,7 +1017,9 @@
         "name": "ice hockey",
         "trans": [
             "冰球"
-        ]
+        ],
+        "usphone": "aɪs ˈhɑki",
+        "ukphone": "aɪs ˈhɒki"
     },
     {
         "name": "karate",
@@ -1063,7 +1073,9 @@
         "name": "table tennis",
         "trans": [
             "乒乓球"
-        ]
+        ],
+        "usphone": "ˈteɪbəl ˈtɛnəs",
+        "ukphone": "ˈteɪbᵊl ˈtɛnɪs"
     },
     {
         "name": "volleyball",
@@ -2071,7 +2083,9 @@
         "name": "bus stop",
         "trans": [
             "公交站,巴士站"
-        ]
+        ],
+        "usphone": "bʌs stɑːp",
+        "ukphone": "ˈbʌs stɒp"
     },
     {
         "name": "coffee shop",
@@ -2105,7 +2119,9 @@
         "name": "next to",
         "trans": [
             "靠近, 贴近"
-        ]
+        ],
+        "usphone": "nɛkst tu",
+        "ukphone": "nɛkst tu"
     },
     {
         "name": "parking lot",
@@ -2118,7 +2134,7 @@
         "usphone": "pleɪs",
         "ukphone": "pleɪs",
         "trans": [
-            "城﹑ 镇﹑ 建筑"
+            "地方；位置；城镇，建筑"
         ]
     },
     {
@@ -2227,14 +2243,16 @@
         "name": "swimming pool",
         "trans": [
             "游泳池"
-        ]
+        ],
+        "usphone": "ˈswɪmɪŋ puːl",
+        "ukphone": "ˈswɪmɪŋ puːl"
     },
     {
         "name": "there",
         "usphone": "ðer",
         "ukphone": "ðeə(r)",
         "trans": [
-            "表示存在"
+            "在那里；表示存在"
         ]
     },
     {
@@ -2599,7 +2617,9 @@
         "name": "dining room",
         "trans": [
             "饭厅"
-        ]
+        ],
+        "usphone": "ˈdaɪnɪŋ rum",
+        "ukphone": "ˈdaɪnɪŋ ruːm"
     },
     {
         "name": "drawer",
@@ -2701,7 +2721,9 @@
         "name": "coffee table",
         "trans": [
             "咖啡茶几;放咖啡及摆杂志的小而长的矮桌"
-        ]
+        ],
+        "usphone": "ˈkɑfi ˈteɪbəl",
+        "ukphone": "ˈkɒfi ˈteɪbᵊl"
     },
     {
         "name": "decorate",

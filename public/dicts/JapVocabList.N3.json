@@ -119,11 +119,11 @@
         "notation": "船(ふね)"
     },
     {
-        "name": "ue",
+        "name": "jou",
         "trans": [
             "(1) first volume,(2) superior quality,(3) governmental"
         ],
-        "notation": "上(うえ)"
+        "notation": "上(じょう)"
     },
     {
         "name": "senjitsu",
@@ -322,11 +322,11 @@
         "notation": "影響(えいきょう)"
     },
     {
-        "name": "katagata",
+        "name": "houbou",
         "trans": [
-            "persons,this and that,here and there,everywhere"
+            "here and there, everywhere"
         ],
-        "notation": "方々(かたがた)"
+        "notation": "方々(ほうぼう)"
     },
     {
         "name": "menkyo",
@@ -464,7 +464,7 @@
     {
         "name": "moto",
         "trans": [
-            "prime"
+            "source, raw material, base"
         ],
         "notation": "素(もと)"
     },
@@ -480,7 +480,7 @@
         "trans": [
             "to give into custody,to entrust,to deposit"
         ],
-        "notation": "預(あづ)ける"
+        "notation": "預(あず)ける"
     },
     {
         "name": "keikaku",
@@ -609,11 +609,11 @@
         "notation": "腹(はら)"
     },
     {
-        "name": "nijuu",
+        "name": "hatachi",
         "trans": [
-            "20 years old,20th year"
+            "20 years old"
         ],
-        "notation": "二(に)十(じゅう)"
+        "notation": "二十(はたち)"
     },
     {
         "name": "chuushin",
@@ -637,11 +637,11 @@
         "notation": "活動(かつどう)"
     },
     {
-        "name": "ki",
+        "name": "rai",
         "trans": [
             ",for (10 days),next (year)"
         ],
-        "notation": "来(き)"
+        "notation": "来(らい)"
     },
     {
         "name": "saabisu",
@@ -987,11 +987,11 @@
         "notation": "頭痛(ずつう)"
     },
     {
-        "name": "tadashi",
+        "name": "sei",
         "trans": [
             "(logical) true,regular"
         ],
-        "notation": "正(ただし)"
+        "notation": "正(せい)"
     },
     {
         "name": "ken",
@@ -1157,7 +1157,7 @@
     {
         "name": "katagata",
         "trans": [
-            "persons,this and that,here and there,everywhere"
+            "persons, people (polite)"
         ],
         "notation": "方々(かたがた)"
     },
@@ -1225,11 +1225,11 @@
         "notation": "具体(ぐたい)"
     },
     {
-        "name": "chon",
+        "name": "zen",
         "trans": [
             "all,whole,entire,complete,overall,pan"
         ],
-        "notation": "全(ちょん)"
+        "notation": "全(ぜん)"
     },
     {
         "name": "wain",
@@ -1290,7 +1290,7 @@
     {
         "name": "kyouryoku",
         "trans": [
-            "herculean strength,mountain carrier-guide"
+            "powerful, strong"
         ],
         "notation": "強力(きょうりょく)"
     },
@@ -1463,16 +1463,16 @@
         "notation": "両替(りょうがえ)"
     },
     {
-        "name": "kimu",
+        "name": "kin",
         "trans": [
             "(1) gold,(2) gold general (shogi) (abbr)"
         ],
-        "notation": "金(きむ)"
+        "notation": "金(きん)"
     },
     {
         "name": "ninki",
         "trans": [
-            "sign of life"
+            "popularity"
         ],
         "notation": "人気(にんき)"
     },
@@ -1759,7 +1759,7 @@
     {
         "name": "henka",
         "trans": [
-            "goblin,ghost,apparition,bugbear"
+            "change, variation"
         ],
         "notation": "変化(へんか)"
     },
@@ -1813,11 +1813,11 @@
         "notation": "轢(ひ)く"
     },
     {
-        "name": "hobo",
+        "name": "ara",
         "trans": [
             "defect,flaw,blemish,weak point"
         ],
-        "notation": "粗(ほぼ)"
+        "notation": "粗(あら)"
     },
     {
         "name": "sukeeto",
@@ -2212,11 +2212,11 @@
         "notation": "販売(はんばい)"
     },
     {
-        "name": "sasaeru",
+        "name": "tsukaeru",
         "trans": [
             "to be blocked,to choke,to be obstructed"
         ],
-        "notation": "支(ささ)える"
+        "notation": "支(つか)える"
     },
     {
         "name": "raketto",
@@ -2814,11 +2814,11 @@
         "notation": "営業(えいぎょう)"
     },
     {
-        "name": "tai",
+        "name": "tsui",
         "trans": [
             "pair,couple,set"
         ],
-        "notation": "対(たい)"
+        "notation": "対(つい)"
     },
     {
         "name": "tabun",
@@ -3003,11 +3003,11 @@
         "notation": "至(いた)る"
     },
     {
-        "name": "shi",
+        "name": "uji",
         "trans": [
             "family name,lineage,birth"
         ],
-        "notation": "氏(し)"
+        "notation": "氏(うじ)"
     },
     {
         "name": "arata",
@@ -3136,11 +3136,11 @@
         "notation": "夜明(よあ)け"
     },
     {
-        "name": "men",
+        "name": "wata",
         "trans": [
             "cotton,padding"
         ],
-        "notation": "綿(めん)"
+        "notation": "綿(わた)"
     },
     {
         "name": "otokonohito",
@@ -3318,11 +3318,11 @@
         "notation": "幅(はば)"
     },
     {
-        "name": "tadashi",
+        "name": "jika",
         "trans": [
-            "earnestly,immediately,exactly"
+            "directly, in person"
         ],
-        "notation": "直(ただし)"
+        "notation": "直(じか)"
     },
     {
         "name": "juutaku",
@@ -3472,11 +3472,11 @@
         "notation": "ダイヤ"
     },
     {
-        "name": "wareru",
+        "name": "waru",
         "trans": [
             "to divide,to cut,to break,to halve"
         ],
-        "notation": "割(われ)る"
+        "notation": "割(わ)る"
     },
     {
         "name": "urusai",
@@ -3535,11 +3535,11 @@
         "notation": "機関(きかん)"
     },
     {
-        "name": "hane",
+        "name": "wa",
         "trans": [
             "counter for birds,counter for rabbits"
         ],
-        "notation": "羽(はね)"
+        "notation": "羽(わ)"
     },
     {
         "name": "susumeru",
@@ -3703,11 +3703,11 @@
         "notation": "腐(くさ)る"
     },
     {
-        "name": "gaku",
+        "name": "hitai",
         "trans": [
             "forehead,brow"
         ],
-        "notation": "額(がく)"
+        "notation": "額(ひたい)"
     },
     {
         "name": "shinzou",
@@ -3794,11 +3794,11 @@
         "notation": "誤(あやま)り"
     },
     {
-        "name": "kusai",
+        "name": "nioi",
         "trans": [
             "odour,scent,smell,stench"
         ],
-        "notation": "臭(くさ)い"
+        "notation": "臭(にお)い"
     },
     {
         "name": "zu",
@@ -4375,11 +4375,11 @@
         "notation": "九(きゅう)"
     },
     {
-        "name": "riku",
+        "name": "roku",
         "trans": [
             "six (used in legal documents)"
         ],
-        "notation": "陸(りく)"
+        "notation": "陸(ろく)"
     },
     {
         "name": "hodou",
@@ -4713,7 +4713,7 @@
     {
         "name": "sue",
         "trans": [
-            "the end of,powder"
+            "the end of"
         ],
         "notation": "末(すえ)"
     },
@@ -4753,11 +4753,11 @@
         "notation": "競技(きょうぎ)"
     },
     {
-        "name": "kazu",
+        "name": "suu",
         "trans": [
             "number,figure"
         ],
-        "notation": "数(かず)"
+        "notation": "数(すう)"
     },
     {
         "name": "kumu",
@@ -5341,11 +5341,11 @@
         "notation": "勝(か)ち"
     },
     {
-        "name": "akira",
+        "name": "shou",
         "trans": [
             "(1) chapter,section,(2) medal"
         ],
-        "notation": "章(あきら)"
+        "notation": "章(しょう)"
     },
     {
         "name": "juusu",
@@ -5369,11 +5369,11 @@
         "notation": "党(とう)"
     },
     {
-        "name": "nanidemo",
+        "name": "nandemo",
         "trans": [
             "by all means,everything"
         ],
-        "notation": "何(なに)でも"
+        "notation": "何(なん)でも"
     },
     {
         "name": "tekido",
@@ -5572,11 +5572,11 @@
         "notation": "尻(しり)"
     },
     {
-        "name": "gaku",
+        "name": "hitai",
         "trans": [
             "forehead,brow"
         ],
-        "notation": "額(がく)"
+        "notation": "額(ひたい)"
     },
     {
         "name": "aite",
@@ -5789,11 +5789,11 @@
         "notation": "息(いき)"
     },
     {
-        "name": "e",
+        "name": "tsuka",
         "trans": [
             "hilt (of a sword),haft (of a dagger),handgrip"
         ],
-        "notation": "柄(え)"
+        "notation": "柄(つか)"
     },
     {
         "name": "koto",
@@ -6671,11 +6671,11 @@
         "notation": "主婦(しゅふ)"
     },
     {
-        "name": "kimi",
+        "name": "gimi",
         "trans": [
             "-like,-looking,-looked"
         ],
-        "notation": "気味(きみ)"
+        "notation": "気味(ぎみ)"
     },
     {
         "name": "kurashi",
@@ -7184,7 +7184,7 @@
     {
         "name": "bin",
         "trans": [
-            "way,means"
+            "flight, (postal) service"
         ],
         "notation": "便(びん)"
     },
@@ -7436,7 +7436,7 @@
     {
         "name": "kouri",
         "trans": [
-            "ice,hail"
+            "ice"
         ],
         "notation": "氷(こおり)"
     },
@@ -7455,11 +7455,11 @@
         "notation": "随分(ずいぶん)"
     },
     {
-        "name": "ichininichinin",
+        "name": "hitorihitori",
         "trans": [
             "one by one,each,one at a time"
         ],
-        "notation": "一(いち)人(にん)一(いち)人(にん)"
+        "notation": "一人一人(ひとりひとり)"
     },
     {
         "name": "bunya",
@@ -7588,11 +7588,11 @@
         "notation": "海外(かいがい)"
     },
     {
-        "name": "futsu",
+        "name": "hotoke",
         "trans": [
             "Buddha,merciful person,Buddhist image,the dead"
         ],
-        "notation": "仏(ふつ)"
+        "notation": "仏(ほとけ)"
     },
     {
         "name": "oya",
@@ -8085,11 +8085,11 @@
         "notation": "肩(かた)"
     },
     {
-        "name": "katari",
+        "name": "go",
         "trans": [
             "language,word"
         ],
-        "notation": "語(かたり)"
+        "notation": "語(ご)"
     },
     {
         "name": "teiryuujo",
@@ -8491,11 +8491,11 @@
         "notation": "出発(しゅっぱつ)"
     },
     {
-        "name": "hokasu",
+        "name": "hanasu",
         "trans": [
             "to separate,to set free"
         ],
-        "notation": "放(ほか)す"
+        "notation": "放(はな)す"
     },
     {
         "name": "sekiyu",
@@ -8722,11 +8722,11 @@
         "notation": "腰(こし)"
     },
     {
-        "name": "ooya",
+        "name": "taika",
         "trans": [
             "rich family,distinguished family"
         ],
-        "notation": "大家(おおや)"
+        "notation": "大家(たいか)"
     },
     {
         "name": "kanashimu",
@@ -8806,11 +8806,11 @@
         "notation": "クリスマス"
     },
     {
-        "name": "nichichuu",
+        "name": "nicchuu",
         "trans": [
             "daytime,broad daylight"
         ],
-        "notation": "日(にち)中(ちゅう)"
+        "notation": "日中(にっちゅう)"
     },
     {
         "name": "omoni",
@@ -9095,7 +9095,7 @@
     {
         "name": "en",
         "trans": [
-            "a means, e.g. of living"
+            "fate, connection, relation"
         ],
         "notation": "縁(えん)"
     },
@@ -9282,18 +9282,18 @@
         "notation": "予報(よほう)"
     },
     {
-        "name": "ue",
+        "name": "jou",
         "trans": [
             "(1) first volume,(2) superior quality,(3) governmental"
         ],
-        "notation": "上(うえ)"
+        "notation": "上(じょう)"
     },
     {
         "name": "jojoni",
         "trans": [
             "slowly,little by little,gradually,steadily,quietly"
         ],
-        "notation": "徐々に(じょじょに)"
+        "notation": "徐々(じょじょ)に"
     },
     {
         "name": "kichinto",
@@ -9303,11 +9303,11 @@
         "notation": "きちんと"
     },
     {
-        "name": "toori",
+        "name": "doori",
         "trans": [
             "in accordance with ~,following ~,~ Street,~ Avenue"
         ],
-        "notation": "通(とお)り"
+        "notation": "通(どお)り"
     },
     {
         "name": "mettani",
@@ -9998,7 +9998,7 @@
     {
         "name": "kiji",
         "trans": [
-            "birthplace"
+            "cloth, material, dough"
         ],
         "notation": "生地(きじ)"
     },
@@ -10838,7 +10838,7 @@
     {
         "name": "douka",
         "trans": [
-            "copper coin"
+            "please, try to"
         ],
         "notation": "どうか"
     },
@@ -10969,11 +10969,11 @@
         "notation": "不満(ふまん)"
     },
     {
-        "name": "tama",
+        "name": "guu",
         "trans": [
             "even number,couple,man and wife,friend"
         ],
-        "notation": "偶(たま)"
+        "notation": "偶(ぐう)"
     },
     {
         "name": "iin",
@@ -11102,11 +11102,11 @@
         "notation": "逮捕(たいほ)"
     },
     {
-        "name": "hitoshi",
+        "name": "nado",
         "trans": [
             "et cetera,etc.,and the like"
         ],
-        "notation": "等(ひとし)"
+        "notation": "等(など)"
     },
     {
         "name": "negau",
@@ -11160,7 +11160,7 @@
     {
         "name": "inochi",
         "trans": [
-            "command,decree,life,destiny"
+            "life"
         ],
         "notation": "命(いのち)"
     },
@@ -11622,7 +11622,7 @@
     {
         "name": "seibutsu",
         "trans": [
-            "raw food"
+            "living things, creature"
         ],
         "notation": "生物(せいぶつ)"
     },
@@ -12082,11 +12082,11 @@
         "notation": "出会(であ)い"
     },
     {
-        "name": "fuzu",
+        "name": "futo",
         "trans": [
             "suddenly,casually,accidentally,incidentally,unexpectedly,unintentionally"
         ],
-        "notation": "不(ふ)図(ず)"
+        "notation": "不図(ふと)"
     },
     {
         "name": "mono",
@@ -12222,11 +12222,11 @@
         "notation": "大半(たいはん)"
     },
     {
-        "name": "shuu",
+        "name": "su",
         "trans": [
             "sandbank"
         ],
-        "notation": "州(しゅう)"
+        "notation": "州(す)"
     },
     {
         "name": "butai",
@@ -12322,7 +12322,7 @@
     {
         "name": "taba",
         "trans": [
-            "handbreadth,bundle"
+            "bundle, bunch"
         ],
         "notation": "束(たば)"
     },
@@ -12362,11 +12362,11 @@
         "notation": "今(いま)にも"
     },
     {
-        "name": "kimu",
+        "name": "kin",
         "trans": [
             "(1) gold,(2) gold general (shogi) (abbr)"
         ],
-        "notation": "金(きむ)"
+        "notation": "金(きん)"
     },
     {
         "name": "hei",
@@ -12446,11 +12446,11 @@
         "notation": "次第(しだい)"
     },
     {
-        "name": "satsu",
+        "name": "fuda",
         "trans": [
             "(1) token,label,(2) ticket,(3) charm"
         ],
-        "notation": "札(さつ)"
+        "notation": "札(ふだ)"
     },
     {
         "name": "en",
@@ -12523,11 +12523,11 @@
         "notation": "奪(うば)う"
     },
     {
-        "name": "men",
+        "name": "wata",
         "trans": [
             "cotton,padding"
         ],
-        "notation": "綿(めん)"
+        "notation": "綿(わた)"
     },
     {
         "name": "na",

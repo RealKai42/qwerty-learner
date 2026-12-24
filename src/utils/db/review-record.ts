@@ -3,6 +3,7 @@ import { isKnownWord } from './known-words'
 import { ReviewRecord } from './record'
 import type { TErrorWordData } from '@/pages/Gallery-N/hooks/useErrorWords'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { getCurrentName } from '@/utils/renamedWords'
 import { useEffect, useState } from 'react'
 
 export function useGetLatestReviewRecord(dictID: string) {
@@ -38,7 +39,8 @@ async function splitByCorrection(dictID: string, allErrorData: TErrorWordData[])
   await db.wordRecords
     .where('dict')
     .equals(dictID)
-    .each(({ word, wrongCount, timeStamp }) => {
+    .each(({ word: savedWord, wrongCount, timeStamp }) => {
+      const word = getCurrentName(dictID, savedWord)
       if (wrongCount === 0) latestCorrectTimes.set(word, Math.max(latestCorrectTimes.get(word) ?? 0, timeStamp))
     })
 

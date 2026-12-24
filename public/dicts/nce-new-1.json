@@ -74,8 +74,7 @@
     {
         "name": "it",
         "trans": [
-            "abbr. 信息技术information technology",
-            "abbr. 意大利Italy；意大利的Italian"
+            "pron. 它；这（指代时间、天气、距离等）"
         ],
         "usphone": "ɪt",
         "ukphone": "ɪt"
@@ -230,7 +229,8 @@
     {
         "name": "ticket",
         "trans": [
-            "vt. 加标签于；指派；对…开出交通违规罚单"
+            "n. 票，券；（交通违规的）罚单",
+            "vt. 给…贴标签；给…开罚单"
         ],
         "usphone": "ˈtɪkɪt",
         "ukphone": "ˈtɪkɪt"
@@ -355,7 +355,9 @@
         "trans": [
             "n. 女士，小姐，年轻未婚女子",
             "vt. 错过，想念，缺（勤）"
-        ]
+        ],
+        "usphone": "mɪs",
+        "ukphone": "mɪs"
     },
     {
         "name": "new",
@@ -508,7 +510,7 @@
     {
         "name": "Mercedes",
         "trans": [
-            "n. 梅赛德斯（公司名）；梅塞德斯（人名）"
+            "n. 梅赛德斯（公司名）；"
         ]
     },
     {
@@ -541,15 +543,18 @@
             "n. 浅滩；Ford：福特汽车公司",
             "vt. 涉过；徒涉",
             "vi. 涉水而过"
-        ]
+        ],
+        "usphone": "fɔːrd",
+        "ukphone": "fɔːd"
     },
     {
         "name": "Fiat",
         "trans": [
             "n. 命令；许可；政法",
-            "vt. 批准；颁布",
-            "n. 菲亚特（意大利汽车品牌）"
-        ]
+            "vt. 批准；颁布"
+        ],
+        "usphone": "ˈfiːɑːt",
+        "ukphone": "ˈfiːæt"
     },
     {
         "name": "I",
@@ -665,7 +670,9 @@
         "name": "taxi driver",
         "trans": [
             "n. 计程车司机"
-        ]
+        ],
+        "usphone": "ˈtæksi ˈdraɪvər",
+        "ukphone": "ˈtæksi ˈdraɪvə"
     },
     {
         "name": "air hostess",
@@ -949,7 +956,7 @@
     {
         "name": "blue",
         "trans": [
-            "adj. 蓝色的；沮丧的，忧郁的；下流的",
+            "adj. 蓝色的；沮丧的，忧郁的",
             "n. 蓝色；[复数]（美国海、陆、空三军穿的）蓝色制服；蓝颜料；[the blue(s)][用作单数或复数]布鲁斯（歌曲）（一种伤感的美国黑人民歌",
             "vi. 变成蓝色，呈蓝色",
             "vt. 把…染成蓝色；使成蓝色；给…用上蓝剂；用上蓝剂于"
@@ -1344,7 +1351,7 @@
     {
         "name": "sales rep",
         "trans": [
-            "un. 销售代理人"
+            "销售代理人"
         ]
     },
     {
@@ -1429,7 +1436,7 @@
     {
         "name": "sit down",
         "trans": [
-            "na. 坐下；住定；占有；(坐下来)开始工作(谈判等)"
+            "坐下；住定；占有；(坐下来)开始工作(谈判等)"
         ],
         "usphone": "[ˈsɪt daʊn]",
         "ukphone": "[ˈsɪt daʊn]"
@@ -1874,7 +1881,7 @@
     {
         "name": "Mrs.",
         "trans": [
-            "n. 先生"
+            "n. 夫人；太太"
         ],
         "usphone": "ˈmɪsɪz",
         "ukphone": "ˈmɪsɪz"
@@ -2203,7 +2210,7 @@
     {
         "name": "put on",
         "trans": [
-            "na. 假话"
+            "假话"
         ],
         "usphone": "pʊt ɑːn",
         "ukphone": "pʊt ɒn"
@@ -2219,7 +2226,7 @@
     {
         "name": "turn on",
         "trans": [
-            "na. 转向；对…进行突击"
+            "转向；对…进行突击"
         ],
         "usphone": "tɜːrn ɑːn",
         "ukphone": "tɜ:n ɒn"
@@ -2696,7 +2703,7 @@
     {
         "name": "another",
         "trans": [
-            "prep. 另一个；另一个人",
+            "pron. 另一个；另一个人",
             "adj. 又一，另一；另外的；不同的",
             "pron. 另一个；又一个"
         ],
@@ -2915,7 +2922,7 @@
     {
         "name": "in front of",
         "trans": [
-            "na. 在…的前面"
+            "在…的前面"
         ],
         "usphone": "ɪn frʌnt ʌv",
         "ukphone": "ɪn frʌnt əv"
@@ -3093,8 +3100,10 @@
     {
         "name": "of course",
         "trans": [
-            "na. 当然"
-        ]
+            "当然"
+        ],
+        "usphone": "əvˈkɔːs",
+        "ukphone": "əvˈkɔːs"
     },
     {
         "name": "kettle",
@@ -3117,8 +3126,7 @@
     {
         "name": "teapot",
         "trans": [
-            "n. 茶壶",
-            "小题大做"
+            "n. 茶壶"
         ],
         "usphone": "ˈtiːpɑːt",
         "ukphone": "ˈtiːpɒt"
@@ -3360,7 +3368,7 @@
     {
         "name": "Scotch whisky",
         "trans": [
-            "na. 苏格兰威士忌酒"
+            "苏格兰威士忌酒"
         ]
     },
     {
@@ -3901,7 +3909,7 @@
     {
         "name": "mild",
         "trans": [
-            "adj. 温和的；轻微的；淡味的；文雅的；不含有害物质的的",
+            "adj. 温和的；轻微的；淡味的；文雅的；不含有害物质的",
             "n. （英国的一种）淡味麦芽啤酒"
         ],
         "usphone": "maɪld",
@@ -4210,10 +4218,8 @@
     {
         "name": "Polish",
         "trans": [
-            "n. 磨光，擦亮；上光剂，擦亮剂；优雅，精良",
-            "vi. 擦亮，变光滑",
-            "vt. 磨光，使发亮",
-            "adj. 波兰的"
+            "adj. 波兰的；波兰人的；波兰语的",
+            "n. 波兰语"
         ],
         "usphone": "ˈpoʊlɪʃ",
         "ukphone": "ˈpəʊlɪʃ"
@@ -4381,7 +4387,7 @@
     {
         "name": "writing paper",
         "trans": [
-            "na. 信纸；书写用纸"
+            "信纸；书写用纸"
         ]
     },
     {
@@ -4672,7 +4678,7 @@
     {
         "name": "get up",
         "trans": [
-            "na. 起床；起身；站起来；叫…起床"
+            "起床；起身；站起来；叫…起床"
         ],
         "usphone": "[ɡet ʌp]",
         "ukphone": "[ɡet ʌp]"
@@ -4881,7 +4887,7 @@
     {
         "name": "myself",
         "trans": [
-            "pron. 我自己；我亲自；我的正常的健康状况和正常情绪"
+            "pron. 我自己；我亲自"
         ],
         "usphone": "maɪˈself",
         "ukphone": "maɪˈself"
@@ -5247,8 +5253,7 @@
     {
         "name": "again",
         "trans": [
-            "adv. 又，此外；再一次；再说；增加",
-            "n. （英、保）阿盖恩"
+            "adv. 又，此外；再一次；再说；增加"
         ],
         "usphone": "əˈɡen; əˈɡeɪn",
         "ukphone": "əˈɡen"
@@ -5290,7 +5295,9 @@
         "name": "bus stop",
         "trans": [
             "n. 公共汽车停靠站"
-        ]
+        ],
+        "usphone": "bʌs stɑːp",
+        "ukphone": "ˈbʌs stɒp"
     },
     {
         "name": "smile",
@@ -6014,7 +6021,7 @@
     {
         "name": "neighbour",
         "trans": [
-            "n. n. 邻居;同胞；仁慈的人",
+            "n. 邻居；同胞；仁慈的人",
             "vt. 邻接",
             "vi. 住在邻近；毗邻；友善，和睦",
             "adj. 邻居的；邻近的"
@@ -6072,7 +6079,9 @@
         "name": "New York",
         "trans": [
             "n. 【城】纽约州"
-        ]
+        ],
+        "usphone": "nu jɔrk",
+        "ukphone": "njuː jɔːk"
     },
     {
         "name": "Tokyo",
@@ -6396,7 +6405,7 @@
     {
         "name": "stand up",
         "trans": [
-            "na. 站起来；持久；露头角；〔美俚〕背约"
+            "站起来；持久；露头角；〔美俚〕背约"
         ],
         "usphone": "[ˈstænd ʌp]",
         "ukphone": "[ˈstænd ʌp]"
@@ -6414,7 +6423,7 @@
     {
         "name": "at once",
         "trans": [
-            "na. 立刻；同时"
+            "立刻；同时"
         ],
         "usphone": "[æt wʌns]",
         "ukphone": "[æt wʌns]"
@@ -6599,8 +6608,7 @@
         "trans": [
             "n. 标志；马克；符号；痕迹；分数",
             "vi. 作记号",
-            "vt. .标志；做标记于；打分数",
-            "n. . 标志；做标记于；打分数"
+            "vt. 标志；做标记于；打分数"
         ],
         "usphone": "[mɑːrk]",
         "ukphone": "[mɑːk]"
@@ -6897,7 +6905,7 @@
     {
         "name": "as well",
         "trans": [
-            "na. 也；同样"
+            "也；同样"
         ],
         "usphone": "[æz wel]",
         "ukphone": "[æz wel]"
@@ -6958,7 +6966,7 @@
     {
         "name": "a few",
         "trans": [
-            "na. 几个；〔反语〕很多；〈俚〉一点点"
+            "几个；〔反语〕很多；〈俚〉一点点"
         ]
     },
     {
@@ -7160,7 +7168,7 @@
     {
         "name": "get off",
         "trans": [
-            "na. 下车；脱下(衣服等)；脱(衣)；下(马)"
+            "下车；脱下(衣服等)；脱(衣)；下(马)"
         ]
     },
     {
@@ -7299,7 +7307,9 @@
         "name": "dining room",
         "trans": [
             "n. 饭厅；餐厅"
-        ]
+        ],
+        "usphone": "ˈdaɪnɪŋ rum",
+        "ukphone": "ˈdaɪnɪŋ ruːm"
     },
     {
         "name": "coin",
@@ -7436,7 +7446,9 @@
         "name": "exercise book",
         "trans": [
             "n. 练习本；练习册；作业本"
-        ]
+        ],
+        "usphone": "ˈɛksərsaɪz bʊk",
+        "ukphone": "ˈɛksəsaɪz bʊk"
     },
     {
         "name": "customer",
@@ -7557,8 +7569,7 @@
         "trans": [
             "n. 猜测；推测",
             "vi. 猜；推测；猜中",
-            "vt. 猜测；认为；推测；猜中",
-            "n. 盖尔斯（美国服装品牌）"
+            "vt. 猜测；认为；推测；猜中"
         ],
         "usphone": "ɡes",
         "ukphone": "ɡes"
@@ -7677,8 +7688,10 @@
     {
         "name": "at least",
         "trans": [
-            "na. 至少"
-        ]
+            "至少"
+        ],
+        "usphone": "ət list",
+        "ukphone": "ət liːst"
     },
     {
         "name": "actor",
@@ -7855,7 +7868,7 @@
     {
         "name": "get married",
         "trans": [
-            "na. 结婚"
+            "结婚"
         ],
         "usphone": "[ɡet ˈmærid]",
         "ukphone": "[ɡet ˈmærid]"
@@ -8001,7 +8014,7 @@
     {
         "name": "get on",
         "trans": [
-            "na. 上马；安上；过日子；相投 (with together)"
+            "上马；安上；过日子；相投 (with together)"
         ]
     },
     {
@@ -8145,7 +8158,9 @@
         "name": "beauty spot",
         "trans": [
             "n. 风景点；名胜；美人痣；美人斑"
-        ]
+        ],
+        "usphone": "ˈbjuti spɑt",
+        "ukphone": "ˈbjuːti spɒt"
     },
     {
         "name": "hundred",

@@ -1,10 +1,10 @@
 [
     {
-        "name": "kazuhide",
+        "name": "waei",
         "trans": [
             "Japanese-English"
         ],
-        "notation": "和英(かずひで)"
+        "notation": "和英(わえい)"
     },
     {
         "name": "teire",
@@ -86,7 +86,7 @@
     {
         "name": "konsento",
         "trans": [
-            "(1) consent,(2) concentric"
+            "outlet, socket"
         ],
         "notation": "コンセント"
     },
@@ -301,11 +301,11 @@
         "notation": "しっぽ"
     },
     {
-        "name": "mukou",
+        "name": "mukau",
         "trans": [
             "(v5u) to face,to go towards"
         ],
-        "notation": "向(むこ)う"
+        "notation": "向(む)かう"
     },
     {
         "name": "minoru",
@@ -378,11 +378,11 @@
         "notation": "追加(ついか)"
     },
     {
-        "name": "shoutousan",
+        "name": "ojisan",
         "trans": [
             "middle-aged gentleman,uncle"
         ],
-        "notation": "小(しょう)父(とう)さん"
+        "notation": "小父(おじ)さん"
     },
     {
         "name": "tadashi",
@@ -469,11 +469,11 @@
         "notation": "かじる"
     },
     {
-        "name": "kisu",
+        "name": "kaesu",
         "trans": [
             "to send back"
         ],
-        "notation": "帰(き)す"
+        "notation": "帰(かえ)す"
     },
     {
         "name": "suiso",
@@ -856,7 +856,7 @@
     {
         "name": "makkura",
         "trans": [
-            "total darkness,shortsightedness,pitch dark"
+            "total darkness, pitch dark"
         ],
         "notation": "真(ま)っ暗(くら)"
     },
@@ -1106,11 +1106,11 @@
         "notation": "下車(げしゃ)"
     },
     {
-        "name": "sujiru",
+        "name": "nejiru",
         "trans": [
             "to twist"
         ],
-        "notation": "捩(すじ)る"
+        "notation": "捩(ねじ)る"
     },
     {
         "name": "mochi",
@@ -1122,7 +1122,7 @@
     {
         "name": "kakou",
         "trans": [
-            "a burner,origin of a fire"
+            "crater"
         ],
         "notation": "火口(かこう)"
     },
@@ -1306,7 +1306,7 @@
         "trans": [
             "youthful,young"
         ],
-        "notation": "若々しい(わかわかしい)"
+        "notation": "若々(わかわか)しい"
     },
     {
         "name": "kouin",
@@ -2114,11 +2114,11 @@
         "notation": "カバー"
     },
     {
-        "name": "sakizakitsuki",
+        "name": "sensengetsu",
         "trans": [
             "month before last"
         ],
-        "notation": "先々(さきざき)月(つき)"
+        "notation": "先々月(せんせんげつ)"
     },
     {
         "name": "shakkuri",
@@ -2695,11 +2695,11 @@
         "notation": "恨(うら)み"
     },
     {
-        "name": "gojigi",
+        "name": "ojigi",
         "trans": [
             "bow"
         ],
-        "notation": "御(ご)辞儀(じぎ)"
+        "notation": "御辞儀(おじぎ)"
     },
     {
         "name": "kakitori",
@@ -3150,11 +3150,11 @@
         "notation": "創作(そうさく)"
     },
     {
-        "name": "rakuchakuku",
+        "name": "ochitsuku",
         "trans": [
             "to calm down,to settle down"
         ],
-        "notation": "落着(らくちゃく)く"
+        "notation": "落着(おちつ)く"
     },
     {
         "name": "koushiki",
@@ -3248,11 +3248,11 @@
         "notation": "例外(れいがい)"
     },
     {
-        "name": "akaki",
+        "name": "aki",
         "trans": [
             "room,time to spare,emptiness"
         ],
-        "notation": "明(あか)き"
+        "notation": "明(あ)き"
     },
     {
         "name": "nairon",
@@ -3999,7 +3999,7 @@
     {
         "name": "tomaru",
         "trans": [
-            "(1) to be fixed,(2) to abide,to stay (in the one place)"
+            "to be fixed, to perch"
         ],
         "notation": "留(と)まる"
     },
@@ -4431,11 +4431,11 @@
         "notation": "含(ふく)める"
     },
     {
-        "name": "ahira",
+        "name": "ahiru",
         "trans": [
-            ""
+            "duck"
         ],
-        "notation": "あひら"
+        "notation": "あひる"
     },
     {
         "name": "maku",
@@ -5432,11 +5432,11 @@
         "notation": "学会(がっかい)"
     },
     {
-        "name": "tenkeru",
+        "name": "tsukeru",
         "trans": [
             "to turn on,to switch on,to light up"
         ],
-        "notation": "点(てん)ける"
+        "notation": "点(つ)ける"
     },
     {
         "name": "tsurusu",
@@ -5803,11 +5803,11 @@
         "notation": "閉会(へいかい)"
     },
     {
-        "name": "hikiwakeke",
+        "name": "hikiwake",
         "trans": [
             "a draw (in competition),tie game"
         ],
-        "notation": "引分(ひきわけ)け"
+        "notation": "引分(ひきわ)け"
     },
     {
         "name": "kogoeru",
@@ -5985,11 +5985,11 @@
         "notation": "乾電池(かんでんち)"
     },
     {
-        "name": "wareru",
+        "name": "yabureru",
         "trans": [
             "to get torn,to wear out"
         ],
-        "notation": "破(わ)れる"
+        "notation": "破(やぶ)れる"
     },
     {
         "name": "zurasu",
@@ -6489,11 +6489,11 @@
         "notation": "社説(しゃせつ)"
     },
     {
-        "name": "tomaru",
+        "name": "todomaru",
         "trans": [
             "(1) to be fixed,(2) to abide,to stay (in the one place)"
         ],
-        "notation": "留(と)まる"
+        "notation": "留(とど)まる"
     },
     {
         "name": "niwaka",
@@ -7119,11 +7119,11 @@
         "notation": "成立(せいりつ)"
     },
     {
-        "name": "nanibun",
+        "name": "nanpun",
         "trans": [
             "what minute?,how many minutes?"
         ],
-        "notation": "何分(なにぶん)"
+        "notation": "何分(なんぷん)"
     },
     {
         "name": "hanabi",
@@ -7550,7 +7550,7 @@
         "trans": [
             "figure"
         ],
-        "notation": "図形(づけい)"
+        "notation": "図形(ずけい)"
     },
     {
         "name": "tsumazuku",
@@ -7826,11 +7826,11 @@
         "notation": "こちらこそ"
     },
     {
-        "name": "iitsukeru",
+        "name": "kotozukeru",
         "trans": [
             "to send word,to send a message"
         ],
-        "notation": "言付(いいつ)ける"
+        "notation": "言付(ことづ)ける"
     },
     {
         "name": "kousu",
@@ -8313,7 +8313,7 @@
         "trans": [
             "noisy,boisterous"
         ],
-        "notation": "騒々しい(そうぞうしい)"
+        "notation": "騒々(そうぞう)しい"
     },
     {
         "name": "hassou",
@@ -8631,11 +8631,11 @@
         "notation": "力強(ちからづよ)い"
     },
     {
-        "name": "sukisuki",
+        "name": "sukizuki",
         "trans": [
             "matter of taste"
         ],
-        "notation": "好(す)き好(す)き"
+        "notation": "好(す)き好(ず)き"
     },
     {
         "name": "gejun",
@@ -8845,7 +8845,7 @@
         "trans": [
             "confrontation,opposition,antagonism"
         ],
-        "notation": "対立(たつ)"
+        "notation": "対立(たいりつ)"
     },
     {
         "name": "sensu",
@@ -8974,11 +8974,11 @@
         "notation": "通訳(つうやく)"
     },
     {
-        "name": "shirizokeru",
+        "name": "dokeru",
         "trans": [
             "to remove,to take away,to dislodge,to put something out of the way"
         ],
-        "notation": "退(しりぞ)ける"
+        "notation": "退(ど)ける"
     },
     {
         "name": "shinsei",
@@ -9527,11 +9527,11 @@
         "notation": "コーラス"
     },
     {
-        "name": "outotsu",
+        "name": "dekoboko",
         "trans": [
             "unevenness,roughness,ruggedness"
         ],
-        "notation": "凸凹(おうとつ)"
+        "notation": "凸凹(でこぼこ)"
     },
     {
         "name": "yatarani",
@@ -9653,11 +9653,11 @@
         "notation": "長方形(ちょうほうけい)"
     },
     {
-        "name": "katamukeraka",
+        "name": "nadaraka",
         "trans": [
-            ""
+            "gently sloping, smooth"
         ],
-        "notation": "傾(かたむ)けらか"
+        "notation": "なだらか"
     },
     {
         "name": "urouro",
@@ -10668,11 +10668,11 @@
         "notation": "開通(かいつう)"
     },
     {
-        "name": "okurikamei",
+        "name": "okurigana",
         "trans": [
             "part of word written in kana"
         ],
-        "notation": "送(おく)り仮名(かめい)"
+        "notation": "送(おく)り仮名(がな)"
     },
     {
         "name": "mekkiri",
@@ -10745,11 +10745,11 @@
         "notation": "斜(なな)め"
     },
     {
-        "name": "ooita",
+        "name": "daibu",
         "trans": [
             "considerably,greatly,a lot"
         ],
-        "notation": "大分(おおいた)"
+        "notation": "大分(だいぶ)"
     },
     {
         "name": "hamigaki",
@@ -10992,7 +10992,7 @@
     {
         "name": "kufuu",
         "trans": [
-            "labourer,worker"
+            "device, scheme, ingenuity"
         ],
         "notation": "工夫(くふう)"
     },
@@ -11179,11 +11179,11 @@
         "notation": "薄(うす)める"
     },
     {
-        "name": "kayoichou",
+        "name": "tsuuchou",
         "trans": [
             "passbook"
         ],
-        "notation": "通帳(かよいちょう)"
+        "notation": "通帳(つうちょう)"
     },
     {
         "name": "nittei",
@@ -11347,11 +11347,11 @@
         "notation": "ストッキング"
     },
     {
-        "name": "hisha",
+        "name": "hizashi",
         "trans": [
             "sunlight,rays of the sun"
         ],
-        "notation": "陽(ひ)射(しゃ)"
+        "notation": "陽射(ひざ)し"
     },
     {
         "name": "meishi",
@@ -11433,7 +11433,7 @@
     {
         "name": "shoumen",
         "trans": [
-            "the front,honesty"
+            "the front"
         ],
         "notation": "正面(しょうめん)"
     },
@@ -11487,11 +11487,11 @@
         "notation": "透(す)き通(とお)る"
     },
     {
-        "name": "kin",
+        "name": "koto",
         "trans": [
             "Koto (Japanese harp)"
         ],
-        "notation": "琴(きん)"
+        "notation": "琴(こと)"
     },
     {
         "name": "deiriguchi",
@@ -11585,11 +11585,11 @@
         "notation": "堅(かた)い"
     },
     {
-        "name": "furikamei",
+        "name": "furigana",
         "trans": [
             ",pronunciation key"
         ],
-        "notation": "振(ふ)り仮名(かめい)"
+        "notation": "振(ふ)り仮名(がな)"
     },
     {
         "name": "ichiryuu",
@@ -11704,11 +11704,11 @@
         "notation": "小便(しょうべん)"
     },
     {
-        "name": "tabo",
+        "name": "tanbo",
         "trans": [
             "paddy field,farm"
         ],
-        "notation": "田(た)ぼ"
+        "notation": "田(たん)ぼ"
     },
     {
         "name": "chuujun",
@@ -11886,11 +11886,11 @@
         "notation": "なにしろ"
     },
     {
-        "name": "omoikakenai",
+        "name": "omoigakenai",
         "trans": [
             "unexpected,casual"
         ],
-        "notation": "思(おも)い掛(か)けない"
+        "notation": "思(おも)い掛(が)けない"
     },
     {
         "name": "sashitsukae",
@@ -12138,11 +12138,11 @@
         "notation": "凹(へこ)む"
     },
     {
-        "name": "netsusuru",
+        "name": "nessuru",
         "trans": [
             "to heat"
         ],
-        "notation": "熱(ねつ)する"
+        "notation": "熱(ねっ)する"
     },
     {
         "name": "isamashii",
@@ -12306,11 +12306,11 @@
         "notation": "見送(みおく)る"
     },
     {
-        "name": "musata",
+        "name": "busata",
         "trans": [
             "neglecting to stay in contact"
         ],
-        "notation": "無(む)沙汰(さた)"
+        "notation": "無沙汰(ぶさた)"
     },
     {
         "name": "nibui",
@@ -12425,11 +12425,11 @@
         "notation": "モデル"
     },
     {
-        "name": "sotsutadashi",
+        "name": "socchoku",
         "trans": [
             "frankness,candour,openheartedness"
         ],
-        "notation": "卒(そつ)直(ただし)"
+        "notation": "卒直(そっちょく)"
     },
     {
         "name": "hedateru",

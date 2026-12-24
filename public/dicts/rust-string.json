@@ -44,7 +44,7 @@
     {
         "name": "String::remove()",
         "trans": [
-            "String 并没有 `remove()` 方法。这个方法的描述是错误的。移除字符的方法通常使用索引或切片的方式。"
+            "String::remove() 方法移除并返回指定字节位置的字符。"
         ]
     },
     {

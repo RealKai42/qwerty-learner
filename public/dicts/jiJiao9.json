@@ -606,7 +606,7 @@
     {
         "name": "neighbour",
         "trans": [
-            "n. n. 邻居;同胞；仁慈的人",
+            "n. 邻居；同胞；仁慈的人",
             "vt. 邻接",
             "vi. 住在邻近；毗邻；友善，和睦",
             "adj. 邻居的；邻近的"
@@ -2304,7 +2304,9 @@
         "name": "DNA",
         "trans": [
             "abbr. 脱氧核糖核酸（deoxyribonucleic acid）；（美国）国防部核子局 （Defense Nuclear Agency）"
-        ]
+        ],
+        "usphone": "ˌdiː en ˈeɪ",
+        "ukphone": "ˌdiː en ˈeɪ"
     },
     {
         "name": "blueprint",
@@ -2435,7 +2437,9 @@
         "name": "mobile phone",
         "trans": [
             "n. 手机；移动电话"
-        ]
+        ],
+        "usphone": "ˈmoʊbəl foʊn",
+        "ukphone": "ˈməʊbaɪl fəʊn"
     },
     {
         "name": "discovery",
@@ -2557,7 +2561,7 @@
     {
         "name": "Bruce Lee",
         "trans": [
-            " 李小龙；布鲁斯李；李小龙传"
+            "李小龙"
         ]
     },
     {
@@ -2899,8 +2903,8 @@
     {
         "name": "separate",
         "trans": [
-            "n. .分开；抽印本",
-            "adj. 单独的；分开的；不同的；各自的；",
+            "n. 分开；抽印本",
+            "adj. 单独的；分开的；不同的；各自的",
             "vt. 使分离；使分开；使分居",
             "vi. 分开；隔开；分居"
         ],
@@ -3327,7 +3331,6 @@
         "name": "though",
         "trans": [
             "conj. 虽然；尽管",
-            "prep. 但",
             "adv. 可是，虽然；不过；然而"
         ],
         "usphone": "[ðoʊ]",
@@ -3447,7 +3450,9 @@
         "name": "according to",
         "trans": [
             "prep. 根据；按照；据（…所说）；按（…所报道）"
-        ]
+        ],
+        "usphone": "əˈkɔːrdɪŋ tu",
+        "ukphone": "əˈkɔːdɪŋ tə"
     },
     {
         "name": "official",
@@ -3490,7 +3495,7 @@
     {
         "name": "noisy",
         "trans": [
-            "adj. .嘈杂的；喧闹的；聒噪的"
+            "adj. 嘈杂的；喧闹的；聒噪的"
         ],
         "usphone": "[ˈnɔɪzi]",
         "ukphone": "[ˈnɔɪzi]"
@@ -4086,13 +4091,13 @@
     {
         "name": "have no choice but to ...",
         "trans": [
-            "na. 除…外别无他法"
+            "除…外别无他法"
         ]
     },
     {
         "name": "right away",
         "trans": [
-            "na. 立刻"
+            "立刻"
         ]
     },
     {
@@ -4122,7 +4127,7 @@
     {
         "name": "as a result of",
         "trans": [
-            "na. (作)为…的结果"
+            "(作)为…的结果"
         ]
     },
     {
@@ -4134,13 +4139,13 @@
     {
         "name": "take a risk",
         "trans": [
-            "na. 冒险；【保险】承保…的险；承受保险"
+            "冒险；【保险】承保…的险；承受保险"
         ]
     },
     {
         "name": "get into the habit of ...",
         "trans": [
-            "na. 养成某种习惯"
+            "养成某种习惯"
         ]
     },
     {
@@ -4172,13 +4177,13 @@
     {
         "name": "take out",
         "trans": [
-            "na. 取出；带出(散步等)；除去(污点等)；取得(专卖权等)"
+            "取出；带出(散步等)；除去(污点等)；取得(专卖权等)"
         ]
     },
     {
         "name": "now that",
         "trans": [
-            "na. 由于"
+            "由于"
         ]
     },
     {
@@ -4202,14 +4207,16 @@
     {
         "name": "Theory of Relativity",
         "trans": [
-            "na. 相对论"
+            "相对论"
         ]
     },
     {
         "name": "go on",
         "trans": [
-            "na. 往前走；继续…下去 (with； doing)；日子过得"
-        ]
+            "往前走；继续…下去 (with； doing)；日子过得"
+        ],
+        "usphone": "ɡoʊ ɑn",
+        "ukphone": "ɡəʊ ɒn"
     },
     {
         "name": "in the field of ...",
@@ -4220,13 +4227,13 @@
     {
         "name": "the Nobel Prize",
         "trans": [
-            "na. 诺贝尔奖"
+            "诺贝尔奖"
         ]
     },
     {
         "name": "pass away",
         "trans": [
-            "na. 消失；Vi. 经过；去；终止"
+            "消失；Vi. 经过；去；终止"
         ]
     },
     {
@@ -4244,13 +4251,13 @@
     {
         "name": "since then",
         "trans": [
-            "na. 以后；从此一直"
+            "以后；从此一直"
         ]
     },
     {
         "name": "together with ...",
         "trans": [
-            "na. 和…一起[合起来]"
+            "和…一起[合起来]"
         ]
     },
     {
@@ -4298,13 +4305,13 @@
     {
         "name": "day after day",
         "trans": [
-            "na. 天天；一天又一天"
+            "天天；一天又一天"
         ]
     },
     {
         "name": "set up",
         "trans": [
-            "na. 建立；创立；发起；开办"
+            "建立；创立；发起；开办"
         ],
         "usphone": "[set ʌp]",
         "ukphone": "[ˈset ʌp]"
@@ -4312,19 +4319,19 @@
     {
         "name": "crossword puzzle",
         "trans": [
-            "na. 纵横字谜"
+            "纵横字谜"
         ]
     },
     {
         "name": "based on ...",
         "trans": [
-            "un. 基准样式"
+            "以……为基础；根据"
         ]
     },
     {
         "name": "jump up",
         "trans": [
-            "na. 同“jump”"
+            "同“jump”"
         ],
         "usphone": "[dʒʌmp ʌp]",
         "ukphone": "[dʒʌmp ʌp]"
@@ -4332,13 +4339,13 @@
     {
         "name": "in time",
         "trans": [
-            "na. 经过一段时间以后；早晚；在恰好的时候；和…合拍"
+            "经过一段时间以后；早晚；在恰好的时候；和…合拍"
         ]
     },
     {
         "name": "run after",
         "trans": [
-            "na. 〈非正式〉追求；追赶；追捕"
+            "〈非正式〉追求；追赶；追捕"
         ]
     },
     {
@@ -4350,14 +4357,16 @@
     {
         "name": "all of a sudden",
         "trans": [
-            "na. “all at once”的变体；突然"
+            "“all at once”的变体；突然"
         ]
     },
     {
         "name": "go down",
         "trans": [
-            "na. 下去；(飞机)坠落；继续到  (风,浪等)平静下来；消退"
-        ]
+            "下去；(飞机)坠落；继续到  (风,浪等)平静下来；消退"
+        ],
+        "usphone": "ɡoʊ daʊn",
+        "ukphone": "ɡəʊ daʊn"
     },
     {
         "name": "so ... that ...",
@@ -4402,7 +4411,7 @@
     {
         "name": "baking soda",
         "trans": [
-            "na. 小苏打；碳酸氢钠"
+            "小苏打；碳酸氢钠"
         ],
         "usphone": "[ˈbeɪkɪŋ səʊdə]",
         "ukphone": "[ˈbeɪkɪŋ səʊdə]"
@@ -4428,25 +4437,25 @@
     {
         "name": "pull over",
         "trans": [
-            "na. (把衣裳)从头上套下来穿；推翻(桌子等)；〈口〉把(车)靠拢路边"
+            "(把衣裳)从头上套下来穿；推翻(桌子等)；〈口〉把(车)靠拢路边"
         ]
     },
     {
         "name": "keep an eye out for",
         "trans": [
-            "na. 记住"
+            "记住"
         ]
     },
     {
         "name": "bring down",
         "trans": [
-            "na. 降低；击落；削减；使落下[跌落]"
+            "降低；击落；削减；使落下[跌落]"
         ]
     },
     {
         "name": "compared with ...",
         "trans": [
-            "na. 和…比起来"
+            "和…比起来"
         ]
     },
     {
@@ -4464,7 +4473,7 @@
     {
         "name": "dive into ...",
         "trans": [
-            "na. 探察(某人秘密)"
+            "一头扎进；投入"
         ]
     },
     {
@@ -4476,25 +4485,27 @@
     {
         "name": "once upon a time",
         "trans": [
-            "na. 从前；很久很久以前；古时候"
+            "从前；很久很久以前；古时候"
         ]
     },
     {
         "name": "run away",
         "trans": [
-            "na. 私奔；逃；弄不好"
-        ]
+            "私奔；逃；弄不好"
+        ],
+        "usphone": "rʌn əˈweɪ",
+        "ukphone": "rʌn əˈweɪ"
     },
     {
         "name": "no longer",
         "trans": [
-            "na. 不再"
+            "不再"
         ]
     },
     {
         "name": "pass by",
         "trans": [
-            "na. 经过；不过问；打…旁边过去；通用(…这个名字)"
+            "经过；不过问；打…旁边过去；通用(…这个名字)"
         ],
         "usphone": "[pæs baɪ]",
         "ukphone": "['pa:sbai]"
@@ -4502,13 +4513,15 @@
     {
         "name": "knock down",
         "trans": [
-            "na. 打倒；拆除；拆卸；(拍卖时)敲槌卖出"
-        ]
+            "打倒；拆除；拆卸；(拍卖时)敲槌卖出"
+        ],
+        "usphone": "nɑk daʊn",
+        "ukphone": "nɒk daʊn"
     },
     {
         "name": "at once",
         "trans": [
-            "na. 立刻；同时"
+            "立刻；同时"
         ],
         "usphone": "[æt wʌns]",
         "ukphone": "[æt wʌns]"
@@ -4522,13 +4535,13 @@
     {
         "name": "stretch out",
         "trans": [
-            "na. 伸手；开始大踏步走；同“stretch”"
+            "伸手；开始大踏步走；同“stretch”"
         ]
     },
     {
         "name": "ever since ...",
         "trans": [
-            "na. 从…以来"
+            "从…以来"
         ]
     },
     {
@@ -4564,7 +4577,7 @@
     {
         "name": "use up",
         "trans": [
-            "na. 用完；耗尽"
+            "用完；耗尽"
         ]
     },
     {
@@ -4577,36 +4590,38 @@
         "name": "solar system",
         "trans": [
             "n. 太阳系；类太阳系"
-        ]
+        ],
+        "usphone": "",
+        "ukphone": "ˈsəʊlə sɪstəm"
     },
     {
         "name": "at night",
         "trans": [
-            "na. 在黄昏时候；晚上"
+            "在黄昏时候；晚上"
         ]
     },
     {
         "name": "even if",
         "trans": [
-            "na. 即使…也"
+            "即使…也"
         ]
     },
     {
         "name": "in general",
         "trans": [
-            "na. 一般；大体上"
+            "一般；大体上"
         ]
     },
     {
         "name": "except for",
         "trans": [
-            "na. 只有"
+            "只有"
         ]
     },
     {
         "name": "be related to",
         "trans": [
-            "na. 和…有(亲戚)关系"
+            "和…有(亲戚)关系"
         ]
     },
     {
@@ -4618,7 +4633,7 @@
     {
         "name": "turn ... over",
         "trans": [
-            "na. ￡ 500 a week 每星期卖得五百镑"
+            "￡ 500 a week 每星期卖得五百镑"
         ]
     },
     {
@@ -4633,19 +4648,19 @@
     {
         "name": "push down",
         "trans": [
-            "na. 【航】推下；【自】后进先出存储器"
+            "【航】推下；【自】后进先出存储器"
         ]
     },
     {
         "name": "in place",
         "trans": [
-            "na. 得其所；适当的"
+            "得其所；适当的"
         ]
     },
     {
         "name": "be involved in",
         "trans": [
-            "na. 被包入；被卷入漩涡"
+            "被包入；被卷入漩涡"
         ]
     },
     {
@@ -4685,25 +4700,25 @@
     {
         "name": "be on",
         "trans": [
-            "un. 坏；进展顺利"
+            "（机器等）开着；（活动）进行中；上演"
         ]
     },
     {
         "name": "go off",
         "trans": [
-            "na. 进行得 (well； badly)；(话等)冒出"
+            "进行得 (well； badly)；(话等)冒出"
         ]
     },
     {
         "name": "in order to",
         "trans": [
-            "na. 为了；从而；以便"
+            "为了；从而；以便"
         ]
     },
     {
         "name": "put on",
         "trans": [
-            "na. 假话"
+            "假话"
         ],
         "usphone": "[pʊt ɑːn]",
         "ukphone": "[pʊt ɒn]"
@@ -4717,7 +4732,7 @@
     {
         "name": "the day before yesterday",
         "trans": [
-            "na. 前天"
+            "前天"
         ]
     },
     {
@@ -4737,19 +4752,19 @@
     {
         "name": "jump in",
         "trans": [
-            "un. 倒退；投入；从中间插话；打圆场"
+            "投入；跳进去；从中间插话"
         ]
     },
     {
         "name": "Me neither.",
         "trans": [
-            " 我也是；我也不；我也不是"
+            "我也不；我也不是"
         ]
     },
     {
         "name": "student council",
         "trans": [
-            "na. (大学与中学中之)学生会"
+            "(大学与中学中之)学生会"
         ]
     },
     {
@@ -4761,7 +4776,7 @@
     {
         "name": "in the end",
         "trans": [
-            "na. 终于"
+            "终于"
         ]
     },
     {
@@ -4773,7 +4788,7 @@
     {
         "name": "take ... as ...",
         "trans": [
-            "un. 剖析；视为"
+            "剖析；视为"
         ]
     },
     {
@@ -4785,13 +4800,15 @@
     {
         "name": "World War II",
         "trans": [
-            "na. 第二次世界大战(1939-1945)"
-        ]
+            "第二次世界大战(1939-1945)"
+        ],
+        "usphone": "wɚld wɔr tu",
+        "ukphone": ""
     },
     {
         "name": "the United Nations",
         "trans": [
-            "na. (第二次大战后成立的)联合国"
+            "(第二次大战后成立的)联合国"
         ],
         "usphone": "[ðə juˌnaɪtɪd ˈneɪʃnz]",
         "ukphone": "[ðə juˌnaɪtɪd ˈneɪʃ(ə)nz]"
@@ -4817,19 +4834,19 @@
     {
         "name": "permanent member",
         "trans": [
-            "un. 永久成员"
+            "永久成员"
         ]
     },
     {
         "name": "agree on",
         "trans": [
-            "na. 对…意见一致"
+            "对…意见一致"
         ]
     },
     {
         "name": "in silence",
         "trans": [
-            "na. 沉默着"
+            "沉默着"
         ]
     },
     {
@@ -4847,7 +4864,7 @@
     {
         "name": "after all",
         "trans": [
-            "na. 毕竟；终究；最后"
+            "毕竟；终究；最后"
         ]
     },
     {
@@ -4859,7 +4876,7 @@
     {
         "name": "hold a meeting",
         "trans": [
-            "na. 开会"
+            "开会"
         ]
     },
     {
@@ -4871,7 +4888,7 @@
     {
         "name": "rather than",
         "trans": [
-            "na. 而不"
+            "而不是"
         ]
     },
     {
@@ -4897,19 +4914,19 @@
     {
         "name": "in common",
         "trans": [
-            "un. 和…有相通之处；公有"
+            "和…有相通之处；公有"
         ]
     },
     {
         "name": "be similar to",
         "trans": [
-            "na. 像"
+            "像"
         ]
     },
     {
         "name": "other than",
         "trans": [
-            "na. 与…不同；除了"
+            "与…不同；除了"
         ]
     },
     {
@@ -4917,12 +4934,14 @@
         "trans": [
             "adj. 人的；有人性的；显示人类特点的",
             "n. 人类"
-        ]
+        ],
+        "usphone": "ˈhjuːmən ˈbiːɪŋ",
+        "ukphone": "ˈhjuːmən ˈbiːɪŋ"
     },
     {
         "name": "take turns",
         "trans": [
-            "na. 替换"
+            "替换"
         ]
     },
     {
@@ -4956,7 +4975,7 @@
     {
         "name": "get along with",
         "trans": [
-            "na. (工作)进行"
+            "(工作)进行"
         ]
     },
     {
@@ -4968,7 +4987,7 @@
     {
         "name": "in the open",
         "trans": [
-            "na. 露天"
+            "露天"
         ]
     },
     {
@@ -4980,7 +4999,7 @@
     {
         "name": "move on",
         "trans": [
-            "na. 继续前进；(使)继续前进；〔交通警察命令〕向前!"
+            "继续前进；(使)继续前进；〔交通警察命令〕向前!"
         ]
     },
     {
@@ -4998,13 +5017,13 @@
     {
         "name": "keep one's promise",
         "trans": [
-            "na. 遵守诺言；守约"
+            "遵守诺言；守约"
         ]
     },
     {
         "name": "on time",
         "trans": [
-            "na. 按时；及时"
+            "按时；及时"
         ],
         "usphone": "[ɑːn 'taɪm]",
         "ukphone": "[ɒn 'taɪm]"
@@ -5020,13 +5039,13 @@
     {
         "name": "figure out",
         "trans": [
-            "na. 估计；解决；了解；〈口〉确定"
+            "估计；解决；了解；〈口〉确定"
         ]
     },
     {
         "name": "cool down",
         "trans": [
-            "na. 使…变凉；〈非正式〉冷静下来"
+            "使…变凉；〈非正式〉冷静下来"
         ],
         "usphone": "[kuːl daʊn]",
         "ukphone": "['ku:l,daun]"
@@ -5034,7 +5053,7 @@
     {
         "name": "dining hall",
         "trans": [
-            "na. 大餐厅"
+            "大餐厅"
         ],
         "usphone": "[ˈdaɪnɪŋ hɔːl]",
         "ukphone": "[ˈdaɪnɪŋ hɔːl]"
@@ -5042,19 +5061,19 @@
     {
         "name": "adapt to",
         "trans": [
-            "na. 使(自己行动)配合(同伴)"
+            "使(自己行动)配合(同伴)"
         ]
     },
     {
         "name": "be absent from",
         "trans": [
-            "na. 不在(家)；缺(工)"
+            "不在(家)；缺(工)"
         ]
     },
     {
         "name": "so far",
         "trans": [
-            "na. 就是那么些；到现在为止；到目前(此地)为止；就此范围来说"
+            "就是那么些；到现在为止；到目前(此地)为止；就此范围来说"
         ]
     },
     {
@@ -5066,43 +5085,45 @@
     {
         "name": "do one's part",
         "trans": [
-            "na. 尽自己本分"
+            "尽自己本分"
         ]
     },
     {
         "name": "run into",
         "trans": [
-            "na. 冲进；(河)注入(海)；撞上；到达"
-        ]
+            "冲进；(河)注入(海)；撞上；到达"
+        ],
+        "usphone": "rʌn ˈɪntuː",
+        "ukphone": "rʌn ˈɪntuː"
     },
     {
         "name": "hear from",
         "trans": [
-            "na. 得到…的消息"
+            "得到…的消息"
         ]
     },
     {
         "name": "as for",
         "trans": [
-            "na. 至于"
+            "至于"
         ]
     },
     {
         "name": "on top of ...",
         "trans": [
-            "na. 在…之上；逼近；胜任(工作等)；掌握(情况等)"
+            "在…之上；逼近；胜任(工作等)；掌握(情况等)"
         ]
     },
     {
         "name": "fall asleep",
         "trans": [
-            "na. 入睡"
+            "入睡"
         ]
     },
     {
         "name": "senior high",
         "trans": [
-            "na. 〈美〉高级中学(10--12年级)"
+            "〈美〉高级中学(10--12年级)"
         ]
     },
     {
@@ -5121,18 +5142,20 @@
         "name": "junior high school",
         "trans": [
             "n. （美国）初级中学"
-        ]
+        ],
+        "usphone": "ˈʤunjər haɪ skul",
+        "ukphone": "ˈʤuːniə haɪ skuːl"
     },
     {
         "name": "go by",
         "trans": [
-            "na. 走过；以…为根据(作判断)；〈美〉顺道访问；受…所控制"
+            "走过；以…为根据(作判断)；〈美〉顺道访问；受…所控制"
         ]
     },
     {
         "name": "fall down",
         "trans": [
-            "na. (向下游)流下；〔美俚〕失败；跌倒；同“fall”"
+            "(向下游)流下；〔美俚〕失败；跌倒；同“fall”"
         ]
     },
     {
@@ -5144,13 +5167,13 @@
     {
         "name": "on behalf of",
         "trans": [
-            "na. 替；为…的利益"
+            "替；为…的利益"
         ]
     },
     {
         "name": "hold out",
         "trans": [
-            "na. 伸出；提出；维持；制止"
+            "伸出；提出；维持；制止"
         ]
     },
     {

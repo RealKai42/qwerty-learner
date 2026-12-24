@@ -105,11 +105,11 @@
         "notation": "運転(うんてん)"
     },
     {
-        "name": "hyou",
+        "name": "omote",
         "trans": [
             "the front"
         ],
-        "notation": "表(ひょう)"
+        "notation": "表(おもて)"
     },
     {
         "name": "kuukou",
@@ -427,11 +427,11 @@
         "notation": "社長(しゃちょう)"
     },
     {
-        "name": "rakumu",
+        "name": "tanoshimu",
         "trans": [
             "to enjoy oneself"
         ],
-        "notation": "楽(らく)む"
+        "notation": "楽(たの)しむ"
     },
     {
         "name": "konsaato",
@@ -777,11 +777,11 @@
         "notation": "けんか・する"
     },
     {
-        "name": "juufun",
+        "name": "juubun",
         "trans": [
             "enough"
         ],
-        "notation": "十(じゅう)分(ふん)"
+        "notation": "十分(じゅうぶん)"
     },
     {
         "name": "renraku",
@@ -1652,18 +1652,18 @@
         "notation": "線(せん)"
     },
     {
-        "name": "yogiru",
+        "name": "sugiru",
         "trans": [
             "to exceed"
         ],
-        "notation": "過(よ)ぎる"
+        "notation": "過(す)ぎる"
     },
     {
-        "name": "ken/kata/katai",
+        "name": "katai",
         "trans": [
             "hard"
         ],
-        "notation": "堅(けん)/硬(かた)/固(かた)い"
+        "notation": "堅(かた)い"
     },
     {
         "name": "kuuki",
@@ -2310,11 +2310,11 @@
         "notation": "久(ひさ)しぶり"
     },
     {
-        "name": "bei",
+        "name": "kome",
         "trans": [
             "uncooked rice"
         ],
-        "notation": "米(べい)"
+        "notation": "米(こめ)"
     },
     {
         "name": "keeki",
@@ -2394,11 +2394,11 @@
         "notation": "もちろん"
     },
     {
-        "name": "kimi",
+        "name": "kun",
         "trans": [
             "suffix for familiar young male"
         ],
-        "notation": "君(きみ)"
+        "notation": "君(くん)"
     },
     {
         "name": "rusu",
@@ -2569,11 +2569,11 @@
         "notation": "尋(たず)ねる"
     },
     {
-        "name": "mou",
+        "name": "ke",
         "trans": [
             "hair or fur"
         ],
-        "notation": "毛(もう)"
+        "notation": "毛(け)"
     },
     {
         "name": "sukkari",
@@ -2877,11 +2877,11 @@
         "notation": "地理(ちり)"
     },
     {
-        "name": "kowata",
+        "name": "momen",
         "trans": [
             "cotton"
         ],
-        "notation": "木綿(こわた)"
+        "notation": "木綿(もめん)"
     },
     {
         "name": "shiai",
@@ -4004,11 +4004,11 @@
         "notation": "特急(とっきゅう)"
     },
     {
-        "name": "o/kanemochi",
+        "name": "okanemochi",
         "trans": [
             "rich man"
         ],
-        "notation": "お・金持(かねも)ち"
+        "notation": "お金持(かねも)ち"
     },
     {
         "name": "hiraku",
@@ -4340,11 +4340,11 @@
         "notation": "会議(かいぎ)室(しつ)"
     },
     {
-        "name": "ooita",
+        "name": "daibu",
         "trans": [
             "greatly"
         ],
-        "notation": "大分(おおいた)"
+        "notation": "大分(だいぶ)"
     },
     {
         "name": "shougakkou",

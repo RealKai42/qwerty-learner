@@ -283,7 +283,7 @@
     {
         "name": "the Alps",
         "trans": [
-            "na. 阿尔卑斯山(脉)"
+            "阿尔卑斯山(脉)"
         ]
     },
     {
@@ -497,7 +497,9 @@
         "name": "cliché",
         "trans": [
             "n. 陈词滥调，老生常谈"
-        ]
+        ],
+        "usphone": "kliːˈʃeɪ",
+        "ukphone": "ˈkliːʃeɪ"
     },
     {
         "name": "goodwill",
@@ -618,7 +620,7 @@
     {
         "name": "bat",
         "trans": [
-            "n. 蝙蝠；球棒；球拍；批处理文件的扩展名",
+            "n. 蝙蝠；球棒；球拍",
             "vt. 用球棒击球；击球率达…",
             "vi. 轮到击球；用球棒击球"
         ],
@@ -830,7 +832,7 @@
     {
         "name": "hammer out",
         "trans": [
-            "na. 苦心想出；推敲出；敲出(音调等)；锤薄"
+            "苦心想出；推敲出；敲出(音调等)；锤薄"
         ]
     },
     {
@@ -1133,7 +1135,9 @@
         "name": "Macintosh",
         "trans": [
             "n. 苹果公司生产的一种型号的计算机；Apple公司于1984年推出的一种系列微机；麦金托什机"
-        ]
+        ],
+        "usphone": "ˈmækənˌtɔʃ",
+        "ukphone": "ˈmækɪntɒʃ"
     },
     {
         "name": "penalize",
@@ -1230,7 +1234,7 @@
     {
         "name": "AT&T",
         "trans": [
-            "[计] 美国电话电报公司"
+            "美国电话电报公司"
         ]
     },
     {
@@ -1541,7 +1545,7 @@
     {
         "name": "cutting bit",
         "trans": [
-            "un. 截齿"
+            "截齿"
         ]
     },
     {
@@ -1555,7 +1559,7 @@
     {
         "name": "coring bit",
         "trans": [
-            "un. 取岩心钻头"
+            "取岩心钻头"
         ]
     },
     {
@@ -1847,7 +1851,7 @@
     {
         "name": "artificial",
         "trans": [
-            "adj. 人造的；仿造的；虚伪的；非原产地的；武断的"
+            "adj. 人造的；仿造的；虚伪的；非原产地的"
         ],
         "usphone": "ˌɑːrtɪˈfɪʃ(ə)l",
         "ukphone": "ˌɑːtɪˈfɪʃl"
@@ -1992,7 +1996,9 @@
         "name": "Antipodes",
         "trans": [
             "n. 地球上处于正相对应的两个地区，尤指（与欧洲形成对跖地的）澳大拉西亚"
-        ]
+        ],
+        "usphone": "ænˈtɪpəˌdiːz",
+        "ukphone": "ænˈtɪpəˌdiːz"
     },
     {
         "name": "promiscuous",
@@ -2412,7 +2418,7 @@
     {
         "name": "electrode",
         "trans": [
-            "顽皮雷弹"
+            "n. 电极"
         ],
         "usphone": "ɪˈlektroʊd",
         "ukphone": "ɪˈlektrəʊd"
@@ -3401,7 +3407,9 @@
         "name": "Siberian",
         "trans": [
             "adj. 西伯利亚（人）的；来自西伯利亚的"
-        ]
+        ],
+        "usphone": "saɪˈbɪriən",
+        "ukphone": "saɪˈbɪəriən"
     },
     {
         "name": "palaeontological",
@@ -4198,8 +4206,7 @@
     {
         "name": "bulrush",
         "trans": [
-            "n. 芦苇；灯心草",
-            "vt. 防御"
+            "n. 芦苇；灯心草"
         ],
         "usphone": "[ˈbʊlrʌʃ]",
         "ukphone": "[ˈbʊlrʌʃ]"
@@ -5240,7 +5247,7 @@
     {
         "name": "signature",
         "trans": [
-            "n. 署名；签名；信号"
+            "n. 署名；签名"
         ],
         "usphone": "ˈsɪɡnətʃər",
         "ukphone": "ˈsɪɡnətʃə(r)"
@@ -5781,7 +5788,7 @@
     {
         "name": "radio astronomer",
         "trans": [
-            " 射电天文学家；射电天方学家；唯一地"
+            "射电天文学家"
         ]
     },
     {
@@ -5804,7 +5811,7 @@
     {
         "name": "radio frequency",
         "trans": [
-            "na. 【无线】射(电)频(率)"
+            "【无线】射(电)频(率)"
         ],
         "usphone": "[,reidiəu-'fri:kwənsi]",
         "ukphone": "[,reidiəu-'fri:kwənsi]"
@@ -5813,7 +5820,9 @@
         "name": "cm",
         "trans": [
             "abbr. 厘米（centimeter）；普通格律（common meter）；军事法庭（court-martial）"
-        ]
+        ],
+        "usphone": "ˈsentɪmiːtər",
+        "ukphone": "ˈsentɪmiːtə(r)"
     },
     {
         "name": "megacycle",
@@ -5959,7 +5968,7 @@
         "name": "proposition",
         "trans": [
             "n. [数] 命题；提议；主题；议题",
-            "vt. 向…提议；向…求欢"
+            "vt. 向…提议"
         ],
         "usphone": "ˌprɑːpəˈzɪʃn",
         "ukphone": "ˌprɒpəˈzɪʃ(ə)n"
@@ -6510,7 +6519,9 @@
         "name": "package tour",
         "trans": [
             "n. 包价旅游（费用固定、一切由旅行社代办的度假旅游）"
-        ]
+        ],
+        "usphone": "ˈpækəʤ tʊr",
+        "ukphone": "ˈpækɪʤ tʊə"
     },
     {
         "name": "insularity",
@@ -6589,7 +6600,7 @@
     {
         "name": "municipality",
         "trans": [
-            "n. 市民；市政当局；自治市或区"
+            "n.市政当局；自治市或区"
         ],
         "usphone": "mjuːˌnɪsɪˈpæləti",
         "ukphone": "mjuːˌnɪsɪˈpæləti"
@@ -6747,7 +6758,7 @@
     {
         "name": "heady",
         "trans": [
-            "adj. 兴奋的；任性的；性急的；顽固的；使人头晕的；令人陶醉的"
+            "adj. 兴奋的；性急的；使人头晕的；令人陶醉的"
         ],
         "usphone": "[ˈhedi]",
         "ukphone": "[ˈhedi]"

@@ -75,13 +75,17 @@
         "name": "thank you",
         "trans": [
             "phr.感谢你(们)"
-        ]
+        ],
+        "usphone": "ˈθæŋk juː",
+        "ukphone": "ˈθæŋk juː"
     },
     {
         "name": "very much",
         "trans": [
             "phr.非常地"
-        ]
+        ],
+        "usphone": "ˈveri mʌtʃ",
+        "ukphone": "ˈveri mʌtʃ"
     },
     {
         "name": "pen",
@@ -310,7 +314,7 @@
     {
         "name": "Miss",
         "usphone": "mis",
-        "ukphone": "",
+        "ukphone": "mɪs",
         "trans": [
             "n.小姐"
         ]
@@ -334,7 +338,7 @@
     {
         "name": "French",
         "usphone": "frentʃ",
-        "ukphone": "",
+        "ukphone": "frentʃ",
         "trans": [
             "a.& n.法国人"
         ]
@@ -342,7 +346,7 @@
     {
         "name": "German",
         "usphone": "'dʒə:mən",
-        "ukphone": "",
+        "ukphone": "ˈdʒɜːmən",
         "trans": [
             "a.& n.德国人"
         ]
@@ -382,7 +386,7 @@
     {
         "name": "Chinese",
         "usphone": "ˌtʃai'ni:z",
-        "ukphone": "",
+        "ukphone": "ˌtʃaɪˈniːz",
         "trans": [
             "a.& n.中国人"
         ]
@@ -406,7 +410,7 @@
     {
         "name": "Swedish",
         "usphone": "'swi:diʃ",
-        "ukphone": "",
+        "ukphone": "ˈswiːdɪʃ",
         "trans": [
             "a.瑞典的"
         ]
@@ -468,21 +472,23 @@
     {
         "name": "Daewoo",
         "trans": [
-            "n.大宇"
-        ]
+            "n.大宇（韩国公司名）"
+        ],
+        "usphone": "´da:wu:",
+        "ukphone": "´da:wu:"
     },
     {
         "name": "Mini",
         "usphone": "'mini",
-        "ukphone": "",
+        "ukphone": "ˈmɪni",
         "trans": [
             "n.迷你"
         ]
     },
     {
         "name": "Ford",
-        "usphone": "fɔ:d",
-        "ukphone": "",
+        "usphone": "fɔːrd",
+        "ukphone": "fɔːd",
         "trans": [
             "n.福特"
         ]
@@ -490,7 +496,7 @@
     {
         "name": "Fiat",
         "usphone": "'faiæt, -ət",
-        "ukphone": "",
+        "ukphone": "ˈfiːæt",
         "trans": [
             "n.菲亚特"
         ]
@@ -498,7 +504,7 @@
     {
         "name": "I",
         "usphone": "ai",
-        "ukphone": "",
+        "ukphone": "aɪ",
         "trans": [
             "pron.我"
         ]
@@ -545,8 +551,8 @@
     },
     {
         "name": "job",
-        "usphone": "dʒɔb",
-        "ukphone": "",
+        "usphone": "dʒɑːb",
+        "ukphone": "dʒɒb",
         "trans": [
             "n.工作"
         ]
@@ -595,7 +601,9 @@
         "name": "taxi driver",
         "trans": [
             "n.出租汽车司机"
-        ]
+        ],
+        "usphone": "ˈtæksi ˈdraɪvər",
+        "ukphone": "ˈtæksi ˈdraɪvə"
     },
     {
         "name": "air hostess",
@@ -710,7 +718,7 @@
     {
         "name": "goodbye",
         "usphone": "ˌgud'bai",
-        "ukphone": "",
+        "ukphone": "ˌɡʊdˈbaɪ",
         "trans": [
             "int.再见"
         ]
@@ -1022,7 +1030,7 @@
     {
         "name": "Customs",
         "usphone": "'kʌstəmz",
-        "ukphone": "",
+        "ukphone": "ˈkʌstəmz",
         "trans": [
             "n. 海关"
         ]
@@ -1053,7 +1061,7 @@
     },
     {
         "name": "friend",
-        "usphone": "friend",
+        "usphone": "frend",
         "ukphone": "frend",
         "trans": [
             "n. 朋友"
@@ -1166,7 +1174,7 @@
     {
         "name": "hard-working",
         "usphone": "'hɑ:dwə:kiŋ",
-        "ukphone": "",
+        "ukphone": "ˌhɑːd ˈwɜːkɪŋ",
         "trans": [
             "a. 勤奋的"
         ]
@@ -1252,7 +1260,7 @@
     {
         "name": "sit down",
         "usphone": "ˌsit'daun",
-        "ukphone": "",
+        "ukphone": "ˈsɪt daʊn",
         "trans": [
             "坐下"
         ]
@@ -1573,7 +1581,9 @@
         "name": "dressing table",
         "trans": [
             "梳妆台"
-        ]
+        ],
+        "usphone": "ˈdresɪŋ teɪbl",
+        "ukphone": "ˈdresɪŋ teɪbl"
     },
     {
         "name": "magazine",
@@ -1899,7 +1909,9 @@
         "name": "take off",
         "trans": [
             "脱掉"
-        ]
+        ],
+        "usphone": "ˈteɪk ɔːf",
+        "ukphone": "ˈteɪk ɒf"
     },
     {
         "name": "turn on",
@@ -2640,7 +2652,7 @@
     {
         "name": "of course",
         "usphone": "əv'kɔ:s",
-        "ukphone": "",
+        "ukphone": "əvˈkɔːs",
         "trans": [
             "当然"
         ]
@@ -2974,7 +2986,7 @@
     {
         "name": "tell",
         "usphone": "tel",
-        "ukphone": "",
+        "ukphone": "tel",
         "trans": [
             "v.告诉"
         ]
@@ -3070,7 +3082,7 @@
     {
         "name": "Greece",
         "usphone": "gri:s",
-        "ukphone": "",
+        "ukphone": "ɡriːs",
         "trans": [
             "n.希腊"
         ]
@@ -3308,7 +3320,7 @@
     {
         "name": "France",
         "usphone": "'fræns",
-        "ukphone": "",
+        "ukphone": "frɑːns",
         "trans": [
             "n.法国"
         ]
@@ -3508,7 +3520,7 @@
     {
         "name": "Australian",
         "usphone": "ɔ'streiliən",
-        "ukphone": "",
+        "ukphone": "ɒˈstreɪliən",
         "trans": [
             "n.澳大利亚人"
         ]
@@ -3516,7 +3528,7 @@
     {
         "name": "Austria",
         "usphone": "'ɔstriə",
-        "ukphone": "",
+        "ukphone": "ˈɒstriə",
         "trans": [
             "n.奥地利"
         ]
@@ -3524,7 +3536,7 @@
     {
         "name": "Austrian",
         "usphone": "'ɔstriən",
-        "ukphone": "",
+        "ukphone": "ˈɒstriən",
         "trans": [
             "n.奥地利人"
         ]
@@ -3548,7 +3560,7 @@
     {
         "name": "China",
         "usphone": "'tʃainə",
-        "ukphone": "",
+        "ukphone": "ˈtʃaɪnə",
         "trans": [
             "n.中国"
         ]
@@ -3556,7 +3568,7 @@
     {
         "name": "Finland",
         "usphone": "'finlənd",
-        "ukphone": "",
+        "ukphone": "ˈfɪnlənd",
         "trans": [
             "n.芬兰"
         ]
@@ -3596,7 +3608,7 @@
     {
         "name": "Nigeria",
         "usphone": "nai'dʒiəriə",
-        "ukphone": "",
+        "ukphone": "naɪˈdʒɪəriə",
         "trans": [
             "n.尼日利亚"
         ]
@@ -3604,7 +3616,7 @@
     {
         "name": "Nigerian",
         "usphone": "nai'dʒiəriən",
-        "ukphone": "",
+        "ukphone": "naɪˈdʒɪəriən",
         "trans": [
             "n.尼日利亚人"
         ]
@@ -3620,7 +3632,7 @@
     {
         "name": "Turkish",
         "usphone": "'tə:kiʃ",
-        "ukphone": "",
+        "ukphone": "ˈtɜːkɪʃ",
         "trans": [
             "n.土耳其人"
         ]
@@ -3643,8 +3655,8 @@
     },
     {
         "name": "Poland",
-        "usphone": "'pəulənd",
-        "ukphone": "",
+        "usphone": "ˈpoʊlənd",
+        "ukphone": "ˈpəʊlənd",
         "trans": [
             "n.波兰"
         ]
@@ -3758,7 +3770,7 @@
         "usphone": "ə'klɔk",
         "ukphone": "ə'klɒk",
         "trans": [
-            "ad.点钟"
+            "ad....点钟"
         ]
     },
     {
@@ -3779,8 +3791,8 @@
     },
     {
         "name": "envelope",
-        "usphone": "'envələup",
-        "ukphone": "",
+        "usphone": "ˈenvəloʊp",
+        "ukphone": "ˈenvələʊp",
         "trans": [
             "n.信封"
         ]
@@ -3795,7 +3807,9 @@
         "name": "shop assistant",
         "trans": [
             "售货员"
-        ]
+        ],
+        "usphone": "ˈʃɑːp əsɪstənt",
+        "ukphone": "ˈʃɒp əsɪstənt"
     },
     {
         "name": "size",
@@ -3967,7 +3981,7 @@
     },
     {
         "name": "dentist",
-        "usphone": "'dentist",
+        "usphone": "ˈdentɪst",
         "ukphone": "'dentɪst",
         "trans": [
             "n.牙医"
@@ -4040,7 +4054,7 @@
     {
         "name": "get up",
         "usphone": "get ʌp",
-        "ukphone": "",
+        "ukphone": "ɡet ʌp",
         "trans": [
             "起床"
         ]
@@ -4150,7 +4164,7 @@
     {
         "name": "Dad",
         "usphone": "dæd",
-        "ukphone": "",
+        "ukphone": "dæd",
         "trans": [
             "n.爸(儿语)"
         ]
@@ -4158,7 +4172,7 @@
     {
         "name": "key",
         "usphone": "ki:",
-        "ukphone": "",
+        "ukphone": "kiː",
         "trans": [
             "n.钥匙"
         ]
@@ -4221,7 +4235,7 @@
     },
     {
         "name": "himself",
-        "usphone": "him'self",
+        "usphone": "hɪmˈself",
         "ukphone": "hɪm'self",
         "trans": [
             "pron.他自己"
@@ -4310,7 +4324,7 @@
     {
         "name": "Friday",
         "usphone": "'fraidi",
-        "ukphone": "",
+        "ukphone": "ˈfraɪdeɪ",
         "trans": [
             "n.星期五"
         ]
@@ -4558,7 +4572,7 @@
     {
         "name": "bus stop",
         "usphone": "'bʌstɔp",
-        "ukphone": "",
+        "ukphone": "ˈbʌs stɒp",
         "trans": [
             "公共汽车车站"
         ]
@@ -4574,7 +4588,7 @@
     {
         "name": "pleasantly",
         "usphone": "'plezntli",
-        "ukphone": "",
+        "ukphone": "ˈplezntli",
         "trans": [
             "ad.愉快地"
         ]
@@ -4615,7 +4629,9 @@
         "name": "phrasebook",
         "trans": [
             "n.短语手册， 常用语手册"
-        ]
+        ],
+        "usphone": "ˈfreɪzbʊk",
+        "ukphone": "ˈfreizbuk"
     },
     {
         "name": "phrase",
@@ -4636,7 +4652,7 @@
     {
         "name": "hurriedly",
         "usphone": "'hʌridli",
-        "ukphone": "",
+        "ukphone": "ˈhʌrɪdli",
         "trans": [
             "ad.匆忙地"
         ]
@@ -4652,7 +4668,7 @@
     {
         "name": "thirstily",
         "usphone": "'θə:stili",
-        "ukphone": "",
+        "ukphone": "ˈθɜːstɪli",
         "trans": [
             "ad.口渴地"
         ]
@@ -4838,7 +4854,7 @@
         "usphone": "'kemist",
         "ukphone": "'kemɪst",
         "trans": [
-            "n.化剂师，化学"
+            "n.化学家；药剂师"
         ]
     },
     {
@@ -5051,8 +5067,8 @@
     },
     {
         "name": "lamp-post",
-        "usphone": "læmp pəust",
-        "ukphone": "",
+        "usphone": "ˈlæmp poʊst",
+        "ukphone": "ˈlæmp pəʊst",
         "trans": [
             "灯杆"
         ]
@@ -5241,8 +5257,8 @@
     },
     {
         "name": "New York",
-        "usphone": "'nju: 'jɔ:k",
-        "ukphone": "",
+        "usphone": "nu jɔrk",
+        "ukphone": "njuː jɔːk",
         "trans": [
             "n.纽约"
         ]
@@ -5258,7 +5274,7 @@
     {
         "name": "Madrid",
         "usphone": "mə'drid",
-        "ukphone": "",
+        "ukphone": "məˈdrɪd",
         "trans": [
             "n.马德里"
         ]
@@ -5289,8 +5305,8 @@
     },
     {
         "name": "Bombay",
-        "usphone": "bɔm'bei",
-        "ukphone": "",
+        "usphone": "bɑːmˈbeɪ",
+        "ukphone": "bɒmˈbeɪ",
         "trans": [
             "n.孟买"
         ]
@@ -5298,7 +5314,7 @@
     {
         "name": "Geneva",
         "usphone": "dʒi'ni:və",
-        "ukphone": "",
+        "ukphone": "dʒɪˈniːvə",
         "trans": [
             "n.日内瓦"
         ]
@@ -5321,8 +5337,8 @@
     },
     {
         "name": "Seoul",
-        "usphone": "səul",
-        "ukphone": "",
+        "usphone": "ˈsjɜːrʊl",
+        "ukphone": "səʊl",
         "trans": [
             "n.汉城(首尔)"
         ]
@@ -5330,7 +5346,7 @@
     {
         "name": "Stockholm",
         "usphone": "'stɔkhoum",
-        "ukphone": "",
+        "ukphone": "ˈstɒkhəʊm",
         "trans": [
             "n.斯德哥尔摩"
         ]
@@ -5458,7 +5474,7 @@
     {
         "name": "pence",
         "usphone": "pens",
-        "ukphone": "",
+        "ukphone": "pens",
         "trans": [
             "n.penny的复数形式"
         ]
@@ -5474,7 +5490,7 @@
     {
         "name": "ow",
         "usphone": "au",
-        "ukphone": "",
+        "ukphone": "aʊ",
         "trans": [
             "int.哎哟"
         ]
@@ -5523,7 +5539,9 @@
         "name": "stand up",
         "trans": [
             "起立， 站起来"
-        ]
+        ],
+        "usphone": "ˈstænd ʌp",
+        "ukphone": "ˈstænd ʌp"
     },
     {
         "name": "help",
@@ -5536,7 +5554,7 @@
     {
         "name": "at once",
         "usphone": "ət 'wʌns",
-        "ukphone": "",
+        "ukphone": "æt wʌns",
         "trans": [
             "立即"
         ]
@@ -5554,7 +5572,7 @@
         "usphone": "'eksrei",
         "ukphone": "'eksreɪ",
         "trans": [
-            "n.X光透"
+            "n.X光；X射线"
         ]
     },
     {
@@ -5687,8 +5705,8 @@
     },
     {
         "name": "mark",
-        "usphone": "mɑ:k",
-        "ukphone": "",
+        "usphone": "mɑːrk",
+        "ukphone": "mɑːk",
         "trans": [
             "n.分数"
         ]
@@ -5719,8 +5737,8 @@
     },
     {
         "name": "low",
-        "usphone": "ləu",
-        "ukphone": "",
+        "usphone": "loʊ",
+        "ukphone": "ləʊ",
         "trans": [
             "a.低的"
         ]
@@ -5799,8 +5817,8 @@
     },
     {
         "name": "low",
-        "usphone": "ləu",
-        "ukphone": "",
+        "usphone": "loʊ",
+        "ukphone": "ləʊ",
         "trans": [
             "a.低的，矮的"
         ]
@@ -5921,7 +5939,9 @@
         "name": "as well",
         "trans": [
             "同样"
-        ]
+        ],
+        "usphone": "æz wel",
+        "ukphone": "æz wel"
     },
     {
         "name": "suit",
@@ -5956,7 +5976,7 @@
     {
         "name": "teaspoonful",
         "usphone": "'ti:spu:nful",
-        "ukphone": "",
+        "ukphone": "ˈtiːspuːnfʊl",
         "trans": [
             "n.一满茶匙"
         ]
@@ -6265,7 +6285,9 @@
         "name": "dining room",
         "trans": [
             "饭厅"
-        ]
+        ],
+        "usphone": "ˈdaɪnɪŋ rum",
+        "ukphone": "ˈdaɪnɪŋ ruːm"
     },
     {
         "name": "coin",
@@ -6383,7 +6405,9 @@
         "name": "exercise book",
         "trans": [
             "练习"
-        ]
+        ],
+        "usphone": "ˈɛksərsaɪz bʊk",
+        "ukphone": "ˈɛksəsaɪz bʊk"
     },
     {
         "name": "customer",
@@ -6475,8 +6499,8 @@
     },
     {
         "name": "job",
-        "usphone": "dʒɔb",
-        "ukphone": "",
+        "usphone": "dʒɑːb",
+        "ukphone": "dʒɒb",
         "trans": [
             "n.工作"
         ]
@@ -6589,7 +6613,9 @@
         "name": "at least",
         "trans": [
             "至少 "
-        ]
+        ],
+        "usphone": "ət list",
+        "ukphone": "ət liːst"
     },
     {
         "name": "actor",
@@ -6604,7 +6630,7 @@
         "usphone": "ri:d",
         "ukphone": "ri:d;red",
         "trans": [
-            "v.通过阅读得"
+            "v.阅读；通过阅读得知"
         ]
     },
     {
@@ -6666,7 +6692,7 @@
     {
         "name": "driving licence",
         "usphone": "'draiviŋ 'laisəns",
-        "ukphone": "",
+        "ukphone": "ˈdraɪvɪŋ laɪs(ə)ns",
         "trans": [
             "驾驶执照"
         ]
@@ -6747,7 +6773,9 @@
         "name": "get married",
         "trans": [
             "结婚 "
-        ]
+        ],
+        "usphone": "ɡet ˈmærid",
+        "ukphone": "ɡet ˈmærid"
     },
     {
         "name": "hotel",
@@ -6886,7 +6914,7 @@
     {
         "name": "middle-aged",
         "usphone": "'midl'eidʒid",
-        "ukphone": "",
+        "ukphone": "ˌmɪdl ˈeɪdʒd",
         "trans": [
             "a.中年的"
         ]
@@ -6950,9 +6978,9 @@
     {
         "name": "amused",
         "usphone": "ə'mju:zd",
-        "ukphone": "",
+        "ukphone": "əˈmjuːzd",
         "trans": [
-            "a.有趣的"
+            "a. 觉得好笑的；愉快的"
         ]
     },
     {
@@ -7007,7 +7035,9 @@
         "name": "beauty spot",
         "trans": [
             "风景点 "
-        ]
+        ],
+        "usphone": "ˈbjuti spɑt",
+        "ukphone": "ˈbjuːti spɒt"
     },
     {
         "name": "hundred",

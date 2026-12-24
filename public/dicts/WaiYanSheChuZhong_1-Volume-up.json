@@ -19,9 +19,9 @@
   {
       "name": "aah",
       "trans": [
-          "先进攻击直升机（Advanced Attack Helicopter）；不典型增生改变；美国催眠治疗师学会（American Institute of Hypnotherapy）"
+          "int. 啊（表示惊讶、高兴、恐惧等）"
       ],
-      "usphone": "['e 'e 'etʃ]",
+      "usphone": "ɑː",
       "ukphone": "[ɑː]"
   },
   {
@@ -220,7 +220,7 @@
   {
       "name": "ha ha",
       "trans": [
-          "n. (造在花园界沟里不遮挡视线的)隐篱；哈哈的笑声；哈哈的笑声；〔美俚〕(对某人的)嘲笑",
+          "n. (造在花园界沟里不遮挡视线的)隐篱；哈哈的笑声；〔美俚〕(对某人的)嘲笑",
           "int. 哈哈；哈哈!〔表示嘲笑等〕"
       ]
   },
@@ -245,7 +245,7 @@
   {
       "name": "Ms",
       "trans": [
-          "abbr. 存贮系统（Memory System）；主存储器（Main Storage）；主程序装置（Master Sequecer）；中速，平均速度（Medium Speed）；主（总）开关（Master Switch）"
+          "abbr. 女士（用于女子姓氏或姓名前，不指明婚否）"
       ],
       "usphone": "[mɪz]",
       "ukphone": "[mɪz]"
@@ -469,8 +469,7 @@
   {
       "name": "it",
       "trans": [
-          "abbr. 信息技术information technology",
-          "abbr. 意大利Italy；意大利的Italian"
+          "pron. 它；这（指代时间、天气、距离等）"
       ],
       "usphone": "[ɪt]",
       "ukphone": "[ɪt]"
@@ -478,8 +477,10 @@
   {
       "name": "it's",
       "trans": [
-          "abbr. 它的（it has）；它是（it is）"
-      ]
+          "abbr. 它有（it has）；它是（it is）"
+      ],
+      "usphone": "ɪts",
+      "ukphone": "ɪts"
   },
   {
       "name": "it is",
@@ -507,7 +508,7 @@
   {
       "name": "blue",
       "trans": [
-          "adj. 蓝色的；沮丧的，忧郁的；下流的",
+          "adj. 蓝色的；沮丧的，忧郁的",
           "n. 蓝色；[复数]（美国海、陆、空三军穿的）蓝色制服；蓝颜料；[the blue(s)][用作单数或复数]布鲁斯（歌曲）（一种伤感的美国黑人民歌",
           "vi. 变成蓝色，呈蓝色",
           "vt. 把…染成蓝色；使成蓝色；给…用上蓝剂；用上蓝剂于"
@@ -518,7 +519,7 @@
   {
       "name": "wow",
       "trans": [
-          "n. 极大的成功；一鸣惊人之举；魔兽世界(World of Warcraft)；失真",
+          "n. 极大的成功；一鸣惊人之举；失真",
           "int. （表示极大的惊奇或钦佩）哇，呀"
       ],
       "usphone": "[waʊ]",
@@ -835,7 +836,9 @@
       "name": "isn't",
       "trans": [
           "不是（等于is not）"
-      ]
+      ],
+      "usphone": "ˈɪznt",
+      "ukphone": "ˈɪznt"
   },
   {
       "name": "is not",
@@ -893,7 +896,7 @@
   {
       "name": "how many",
       "trans": [
-          "na. 多少"
+          "多少"
       ]
   },
   {
@@ -1067,7 +1070,9 @@
       "name": "how old",
       "trans": [
           "conj. 多少岁"
-      ]
+      ],
+      "usphone": "haʊ oʊld",
+      "ukphone": "haʊ əʊld"
   },
   {
       "name": "are",

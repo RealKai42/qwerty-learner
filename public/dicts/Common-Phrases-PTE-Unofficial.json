@@ -1071,7 +1071,9 @@
         "name": "be good at",
         "trans": [
             "phrase. 善于……"
-        ]
+        ],
+        "usphone": "bi ɡʊd æt",
+        "ukphone": "bi ɡʊd ət"
     },
     {
         "name": "be mad at",
@@ -1167,7 +1169,9 @@
         "name": "be late for",
         "trans": [
             "phrase. 迟到"
-        ]
+        ],
+        "usphone": "bi leɪt fɔːr",
+        "ukphone": "bi leɪt fɔː(r)"
     },
     {
         "name": "be necessary for",
@@ -1221,7 +1225,9 @@
         "name": "be far from",
         "trans": [
             "phrase. 离……远，远远不"
-        ]
+        ],
+        "usphone": "bi fɑr frʌm",
+        "ukphone": "biː fɑː frɒm"
     },
     {
         "name": "be free from",
@@ -1290,7 +1296,7 @@
         ]
     },
     {
-        "name": "be lack in",
+        "name": "be lacking in",
         "trans": [
             "phrase. 缺乏"
         ]
@@ -1323,7 +1329,9 @@
         "name": "be afraid of",
         "trans": [
             "phrase. 害怕"
-        ]
+        ],
+        "usphone": "bi əˈfreɪd əv",
+        "ukphone": "bi əˈfreɪd əv"
     },
     {
         "name": "be ashamed of",

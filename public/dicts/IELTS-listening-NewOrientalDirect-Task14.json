@@ -3,19 +3,25 @@
         "name": "ferry",
         "trans": [
             "n. （尤指定期的）渡船，轮渡"
-        ]
+        ],
+        "usphone": "ˈferi",
+        "ukphone": "ˈferi"
     },
     {
         "name": "boat",
         "trans": [
             "n. 艇；小船"
-        ]
+        ],
+        "usphone": "boʊt",
+        "ukphone": "bəʊt"
     },
     {
         "name": "ship",
         "trans": [
             "n. （尤指航海的）大船，海轮，轮船，舰"
-        ]
+        ],
+        "usphone": "ʃɪp",
+        "ukphone": "ʃɪp"
     },
     {
         "name": "steam ship",
@@ -27,61 +33,81 @@
         "name": "harbor",
         "trans": [
             "n. 港口，港湾"
-        ]
+        ],
+        "usphone": "ˈhɑːrbər",
+        "ukphone": "ˈhɑːbə(r)"
     },
     {
         "name": "fly",
         "trans": [
             "v. （鸟、昆虫或飞机）飞，飞行"
-        ]
+        ],
+        "usphone": "flaɪ",
+        "ukphone": "flaɪ"
     },
     {
         "name": "airport",
         "trans": [
             "n. 航空站，航空港，机场"
-        ]
+        ],
+        "usphone": "ˈerpɔːrt",
+        "ukphone": "ˈeəpɔːt"
     },
     {
         "name": "terminal",
         "trans": [
             "n. 航空站，终点站"
-        ]
+        ],
+        "usphone": "ˈtɜːrmɪnl",
+        "ukphone": "ˈtɜːmɪnl"
     },
     {
         "name": "train",
         "trans": [
             "n. 火车，列车"
-        ]
+        ],
+        "usphone": "treɪn",
+        "ukphone": "treɪn"
     },
     {
         "name": "tram",
         "trans": [
             "n. （通常在市内运营的）有轨电车"
-        ]
+        ],
+        "usphone": "træm",
+        "ukphone": "træm"
     },
     {
         "name": "coach",
         "trans": [
             "n. 教练；辅导老师；私人教师；家庭教师"
-        ]
+        ],
+        "usphone": "koʊtʃ",
+        "ukphone": "kəʊtʃ"
     },
     {
         "name": "minibus",
         "trans": [
             "n. 小型公共汽车；中巴车"
-        ]
+        ],
+        "usphone": "ˈmɪnibʌs",
+        "ukphone": "ˈmɪnibʌs"
     },
     {
         "name": "attraction",
         "trans": [
             "n. 吸引（力）；有吸引力的事物"
-        ]
+        ],
+        "usphone": "əˈtrækʃn",
+        "ukphone": "əˈtrækʃn"
     },
     {
         "name": "places of interest",
         "trans": [
             "n. 名胜古迹"
-        ]
+        ],
+        "usphone": "ˈpleɪsɪz ʌv ˈɪntrəst",
+        "ukphone": "ˈpleɪsɪz ʌv ˈɪntrəst"
     },
     {
         "name": "theme park",
@@ -93,43 +119,57 @@
         "name": "campsite",
         "trans": [
             "n. 度假营地；野营地，宿营地"
-        ]
+        ],
+        "usphone": "ˈkæmpsaɪt",
+        "ukphone": "ˈkæmpsaɪt"
     },
     {
         "name": "castle",
         "trans": [
             "n. 城堡；堡垒"
-        ]
+        ],
+        "usphone": "ˈkæsl",
+        "ukphone": "ˈkɑːsl"
     },
     {
         "name": "desert",
         "trans": [
             "n. 沙漠，荒漠"
-        ]
+        ],
+        "usphone": "ˈdezərt",
+        "ukphone": "ˈdezət"
     },
     {
         "name": "mountain",
         "trans": [
             "n. （高）山，山岳"
-        ]
+        ],
+        "usphone": "ˈmaʊntn",
+        "ukphone": "ˈmaʊntən"
     },
     {
         "name": "forest",
         "trans": [
             "n. 森林；林区"
-        ]
+        ],
+        "usphone": "ˈfɔːrɪst",
+        "ukphone": "ˈfɒrɪst"
     },
     {
         "name": "lake",
         "trans": [
             "n. 湖，湖泊"
-        ]
+        ],
+        "usphone": "leɪk",
+        "ukphone": "leɪk"
     },
     {
         "name": "waterfall",
         "trans": [
             "n. 瀑布"
-        ]
+        ],
+        "usphone": "ˈwɔːtərfɔːl",
+        "ukphone": "ˈwɔːtəfɔːl"
     },
     {
         "name": "botanic garden",
@@ -141,25 +181,33 @@
         "name": "sea",
         "trans": [
             "n. 海，海洋"
-        ]
+        ],
+        "usphone": "siː",
+        "ukphone": "siː"
     },
     {
         "name": "ocean",
         "trans": [
             "n. 海洋，大洋；大海"
-        ]
+        ],
+        "usphone": "ˈoʊʃn",
+        "ukphone": "ˈəʊʃn"
     },
     {
         "name": "coast",
         "trans": [
             "n. 海岸；沿海地区"
-        ]
+        ],
+        "usphone": "koʊst",
+        "ukphone": "kəʊst"
     },
     {
         "name": "beach",
         "trans": [
             "n. 海滨，湖滨；海滩，沙滩"
-        ]
+        ],
+        "usphone": "biːtʃ",
+        "ukphone": "biːtʃ"
     },
     {
         "name": "island/isle",
@@ -171,19 +219,25 @@
         "name": "museum",
         "trans": [
             "n. 博物馆，博物院"
-        ]
+        ],
+        "usphone": "mjuˈziːəm",
+        "ukphone": "mjuˈziːəm"
     },
     {
         "name": "gallery",
         "trans": [
             "n. （艺术作品）陈列馆；美术馆；画廊"
-        ]
+        ],
+        "usphone": "ˈɡæləri",
+        "ukphone": "ˈɡæləri"
     },
     {
         "name": "sculpture",
         "trans": [
             "n. 雕塑，雕刻；塑像，雕塑品，雕刻品"
-        ]
+        ],
+        "usphone": "ˈskʌlptʃər",
+        "ukphone": "ˈskʌlptʃə"
     },
     {
         "name": "heritage site",
@@ -201,7 +255,9 @@
         "name": "circus",
         "trans": [
             "n. 马戏团；马戏演员；马戏表演"
-        ]
+        ],
+        "usphone": "ˈsɜːrkəs",
+        "ukphone": "ˈsɜːkəs"
     },
     {
         "name": "whale watch",
@@ -213,7 +269,9 @@
         "name": "bush walking",
         "trans": [
             "n. 在丛林中徒步"
-        ]
+        ],
+        "usphone": "bʊʃ ˈwɔkɪŋ",
+        "ukphone": "bʊʃ ˈwɔːkɪŋ"
     },
     {
         "name": "trekking",
@@ -225,13 +283,17 @@
         "name": "hiking",
         "trans": [
             "n. （在乡村的）长途徒步旅行，远足，健行"
-        ]
+        ],
+        "usphone": "ˈhaɪkɪŋ",
+        "ukphone": "ˈhaɪkɪŋ"
     },
     {
         "name": "fishing",
         "trans": [
             "n. 钓鱼；捕鱼"
-        ]
+        ],
+        "usphone": "ˈfɪʃɪŋ",
+        "ukphone": "ˈfɪʃɪŋ"
     },
     {
         "name": "kite surfing",
@@ -243,13 +305,17 @@
         "name": "surfing",
         "trans": [
             "n. 冲浪运动"
-        ]
+        ],
+        "usphone": "ˈsɜːrfɪŋ",
+        "ukphone": "ˈsɜːfɪŋ"
     },
     {
         "name": "water skiing",
         "trans": [
             "n. 滑水"
-        ]
+        ],
+        "usphone": "ˈwɔtər ˈskiɪŋ",
+        "ukphone": "ˈwɔːtə ˈskiːɪŋ"
     },
     {
         "name": "scuba diving",
@@ -261,18 +327,24 @@
         "name": "sunbathe",
         "trans": [
             "v. （为使皮肤变黑而）晒太阳，沐日光浴"
-        ]
+        ],
+        "usphone": "ˈsʌnbeɪð",
+        "ukphone": "ˈsʌnbeɪð"
     },
     {
         "name": "skiing",
         "trans": [
             "n. 滑雪；滑雪运动"
-        ]
+        ],
+        "usphone": "ˈskiːɪŋ",
+        "ukphone": "ˈskiːɪŋ"
     },
     {
         "name": "recreation",
         "trans": [
             "n. 娱乐；消遣（方式）"
-        ]
+        ],
+        "usphone": "ˌriːkriˈeɪʃn",
+        "ukphone": "ˌriːkriˈeɪʃn"
     }
 ]

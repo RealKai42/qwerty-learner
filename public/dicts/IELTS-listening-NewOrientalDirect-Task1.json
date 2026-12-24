@@ -3,51 +3,67 @@
         "name": "accommodation",
         "trans": [
             "n. 住宿"
-        ]
+        ],
+        "usphone": "əˌkɑːməˈdeɪʃn",
+        "ukphone": "əˌkɒməˈdeɪʃn"
     },
     {
         "name": "rent",
         "trans": [
             "n. 租金",
             "v. 出租；租用"
-        ]
+        ],
+        "usphone": "rɛnt",
+        "ukphone": "rent"
     },
     {
         "name": "let",
         "trans": [
             "v. 出租",
             "n. 租赁"
-        ]
+        ],
+        "usphone": "lɛt",
+        "ukphone": "let"
     },
     {
         "name": "hire",
         "trans": [
             "v. 租用；聘用"
-        ]
+        ],
+        "usphone": "ˈhaɪər",
+        "ukphone": "ˈhaɪə"
     },
     {
         "name": "apartment",
         "trans": [
             "n. 公寓"
-        ]
+        ],
+        "usphone": "əˈpɑːrtmənt",
+        "ukphone": "əˈpɑːtmənt"
     },
     {
         "name": "flat",
         "trans": [
             "n. 公寓"
-        ]
+        ],
+        "usphone": "flæt",
+        "ukphone": "flæt"
     },
     {
         "name": "house",
         "trans": [
             "n. 住宅"
-        ]
+        ],
+        "usphone": "haʊs",
+        "ukphone": "haʊs"
     },
     {
         "name": "bungalow",
         "trans": [
             "n. 平房"
-        ]
+        ],
+        "usphone": "ˈbʌŋɡəloʊ",
+        "ukphone": "ˈbʌŋɡələʊ"
     },
     {
         "name": "terraced house",
@@ -59,25 +75,33 @@
         "name": "homestay",
         "trans": [
             "n. 寄宿家庭"
-        ]
+        ],
+        "usphone": "'homste",
+        "ukphone": "'həumsteɪ"
     },
     {
         "name": "host family",
         "trans": [
             "n. 寄宿家庭"
-        ]
+        ],
+        "usphone": "hoʊst ˈfæməli",
+        "ukphone": "həʊst ˈfæmɪli"
     },
     {
         "name": "dormitory",
         "trans": [
             "n. 宿舍"
-        ]
+        ],
+        "usphone": "ˈdɔːrmətɔːri",
+        "ukphone": "ˈdɔːmətri"
     },
     {
         "name": "hall of residence",
         "trans": [
             "n. 学校公寓"
-        ]
+        ],
+        "usphone": "hɔl ʌv ˈrɛzɪdəns",
+        "ukphone": "hɔːl ɒv ˈrɛzɪdᵊns"
     },
     {
         "name": "en-suite facility",
@@ -97,19 +121,25 @@
             "adj. 市中心（的）",
             "adv. 往市中心；在市中心",
             "n. 市中心"
-        ]
+        ],
+        "usphone": "ˌdaʊnˈtaʊn",
+        "ukphone": "ˌdaʊnˈtaʊn"
     },
     {
         "name": "urban",
         "trans": [
             "adj. 城市的"
-        ]
+        ],
+        "usphone": "ˈɜːrbən",
+        "ukphone": "ˈɜːbən"
     },
     {
         "name": "outskirts",
         "trans": [
             "n. 市郊"
-        ]
+        ],
+        "usphone": "ˈaʊtskɜːrts",
+        "ukphone": "ˈaʊtskɜːts"
     },
     {
         "name": "uptown",
@@ -117,73 +147,97 @@
             "adj. 市郊住宅区（的）",
             "adv. 在市郊住宅区",
             "n. 市郊住宅区"
-        ]
+        ],
+        "usphone": "ˌʌpˈtaʊn",
+        "ukphone": "ˌʌpˈtaʊn"
     },
     {
         "name": "suburb",
         "trans": [
             "n. 郊区"
-        ]
+        ],
+        "usphone": "ˈsʌbɜːrb",
+        "ukphone": "ˈsʌbɜːb"
     },
     {
         "name": "countryside",
         "trans": [
             "n. 农村，乡下"
-        ]
+        ],
+        "usphone": "ˈkʌntrisaɪd",
+        "ukphone": "ˈkʌntrisaɪd"
     },
     {
         "name": "community",
         "trans": [
             "n. 社区"
-        ]
+        ],
+        "usphone": "kəˈmjuːnəti",
+        "ukphone": "kəˈmjuːnəti"
     },
     {
         "name": "neighbourhood",
         "trans": [
             "n. 邻里；周围"
-        ]
+        ],
+        "usphone": "ˈneɪbərhʊd",
+        "ukphone": "ˈneɪbəhʊd"
     },
     {
         "name": "surrounding",
         "trans": [
             "adj. 周围的，附近的"
-        ]
+        ],
+        "usphone": "səˈraʊndɪŋ",
+        "ukphone": "səˈraʊndɪŋ"
     },
     {
         "name": "dining room",
         "trans": [
             "n. 餐厅"
-        ]
+        ],
+        "usphone": "ˈdaɪnɪŋ rum",
+        "ukphone": "ˈdaɪnɪŋ ruːm"
     },
     {
         "name": "living room",
         "trans": [
             "n. 客厅"
-        ]
+        ],
+        "usphone": "ˈlɪvɪŋ ruːm",
+        "ukphone": "ˈlɪvɪŋ ruːm"
     },
     {
         "name": "study",
         "trans": [
             "n. 书房；研究，课题"
-        ]
+        ],
+        "usphone": "ˈstʌdi",
+        "ukphone": "ˈstʌdi"
     },
     {
         "name": "laundry room",
         "trans": [
             "n. 洗衣房"
-        ]
+        ],
+        "usphone": "ˈlɔndri rum",
+        "ukphone": "ˈlɔːndri ruːm"
     },
     {
         "name": "cloakroom",
         "trans": [
             "n. 衣帽寄放处；行李寄存处"
-        ]
+        ],
+        "usphone": "'klokrum",
+        "ukphone": "'kləukruːm"
     },
     {
         "name": "shared kitchen",
         "trans": [
             "n. 共享厨房"
-        ]
+        ],
+        "usphone": "ʃɛrd ˈkɪʧən",
+        "ukphone": "ʃeəd ˈkɪʧɪn"
     },
     {
         "name": "shared bathroom",
@@ -195,31 +249,41 @@
         "name": "separate",
         "trans": [
             "adj. 分开的；单独的"
-        ]
+        ],
+        "usphone": "ˈseprət",
+        "ukphone": "ˈseprət"
     },
     {
         "name": "foyer",
         "trans": [
             "n. 休息室；大厅"
-        ]
+        ],
+        "usphone": "ˈfɔɪər",
+        "ukphone": "ˈfɔɪeɪ"
     },
     {
         "name": "garage",
         "trans": [
             "n. 车库"
-        ]
+        ],
+        "usphone": "ɡəˈrɑːʒ",
+        "ukphone": "ˈɡærɑːʒ"
     },
     {
         "name": "yard",
         "trans": [
             "n. 院子"
-        ]
+        ],
+        "usphone": "jɑːrd",
+        "ukphone": "jɑːd"
     },
     {
         "name": "garden",
         "trans": [
             "n. 花园"
-        ]
+        ],
+        "usphone": "ˈɡɑːrdn",
+        "ukphone": "ˈɡɑːdn"
     },
     {
         "name": "shared swimming pool",
@@ -231,13 +295,17 @@
         "name": "advisor",
         "trans": [
             "n. 顾问"
-        ]
+        ],
+        "usphone": "ædˈvaɪzər",
+        "ukphone": "ədˈvaɪzə"
     },
     {
         "name": "real estate agency",
         "trans": [
             "n. 房地产公司"
-        ]
+        ],
+        "usphone": "riəl ɪˈsteɪt ˈeɪʤənsi",
+        "ukphone": "rɪəl ɪsˈteɪt ˈeɪʤᵊnsi"
     },
     {
         "name": "estate agency",
@@ -249,24 +317,32 @@
         "name": "estate agent",
         "trans": [
             "n. 房地产经纪人"
-        ]
+        ],
+        "usphone": "ɪˈsteɪt eɪdʒənt",
+        "ukphone": "ɪˈsteɪt eɪdʒənt"
     },
     {
         "name": "landlord",
         "trans": [
             "n. 房东"
-        ]
+        ],
+        "usphone": "ˈlændlɔːrd",
+        "ukphone": "ˈlændlɔːd"
     },
     {
         "name": "landlady",
         "trans": [
             "n. 女房东"
-        ]
+        ],
+        "usphone": "ˈlændleɪdi",
+        "ukphone": "ˈlændleɪdi"
     },
     {
         "name": "tenant",
         "trans": [
             "n. 承租人；房客"
-        ]
+        ],
+        "usphone": "ˈtenənt",
+        "ukphone": "ˈtenənt"
     }
 ]

@@ -1,7 +1,7 @@
 import { getShelfText } from '@/i18n/dictionary'
 import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
 import type { DictionarySet, DictionaryTab } from '@/resources/dictionaryShelves'
-import { dictionaryTabs, dictionaryVolumes } from '@/resources/dictionaryShelves'
+import { dictionaryTabs, dictionaryVolumes, supersededDictionaries } from '@/resources/dictionaryShelves'
 import type { Dictionary } from '@/typings'
 
 /** Dictionaries in a grid of cards, or the volumes of a set. */
@@ -90,4 +90,9 @@ export function getNeighbor(dictId: string, step: -1 | 1): Neighbor | undefined 
   const neighbor = set.volumes[index + step]
   if (!neighbor || !set.next || set.gapsBefore?.includes(step > 0 ? neighbor[0] : dictId)) return undefined
   return { dictionary: idDictionaryMap[neighbor[0]], name: getShelfText(neighbor[1]), kind: set.next }
+}
+
+/** Whether to list a dictionary. One with a better twin is only there for those who have practiced it. */
+export function isListed(dictId: string, practices: ReadonlyMap<string, unknown>, currentDictId: string): boolean {
+  return !(dictId in supersededDictionaries) || practices.has(dictId) || dictId === currentDictId
 }

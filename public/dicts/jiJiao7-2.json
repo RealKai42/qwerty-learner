@@ -327,7 +327,7 @@
     {
         "name": "another",
         "trans": [
-            "prep. 另一个；另一个人",
+            "pron. 另一个；另一个人",
             "adj. 又一，另一；另外的；不同的",
             "pron. 另一个；又一个"
         ],
@@ -384,15 +384,14 @@
     {
         "name": "Marco Polo",
         "trans": [
-            "na. 马可波罗"
+            "马可波罗"
         ]
     },
     {
         "name": "camel",
         "trans": [
-            "n. [畜牧][脊椎] 骆驼；打捞浮筒；工作作风官僚",
-            "adj. 驼色的；暗棕色的",
-            "vi. 工作刻板平庸"
+            "n. [畜牧][脊椎] 骆驼",
+            "adj. 驼色的；暗棕色的"
         ],
         "usphone": "[ˈkæm(ə)l]",
         "ukphone": "[ˈkæm(ə)l]"
@@ -919,7 +918,7 @@
     {
         "name": "Monica",
         "trans": [
-            "n. 机尾警戒雷达"
+            "n. 莫妮卡（女子名）"
         ],
         "usphone": "[ˈmɑːnɪkə]",
         "ukphone": "[ˈmɒnɪkə]"
@@ -1115,7 +1114,7 @@
     {
         "name": "myself",
         "trans": [
-            "pron. 我自己；我亲自；我的正常的健康状况和正常情绪"
+            "pron. 我自己；我亲自"
         ],
         "usphone": "[maɪˈself]",
         "ukphone": "[maɪˈself]"
@@ -1208,7 +1207,7 @@
     {
         "name": "silk worm",
         "trans": [
-            " 蚕；蚕式；联合大作战"
+            "蚕"
         ]
     },
     {
@@ -1402,7 +1401,6 @@
     {
         "name": "comfortable",
         "trans": [
-            "n. 盖被",
             "adj. 舒适的，舒服的"
         ],
         "usphone": "[ˈkʌmftəbl; ˈkʌmfərtəbl]",
@@ -2147,7 +2145,7 @@
     {
         "name": "Hong Kong",
         "trans": [
-            "na. 香港"
+            "香港"
         ]
     },
     {
@@ -2769,7 +2767,9 @@
         "name": "Ben",
         "trans": [
             "n. 本（男子名）；（苏格兰）内室"
-        ]
+        ],
+        "usphone": "ben",
+        "ukphone": "ben"
     },
     {
         "name": "Tim",
@@ -2866,8 +2866,8 @@
             "vt. 度过，消磨（时光）；花费；浪费；用尽",
             "vi. 花钱；用尽，耗尽"
         ],
-        "usphone": "[spend]",
-        "ukphone": "[spend]"
+        "usphone": "spɛnd",
+        "ukphone": "spend"
     },
     {
         "name": "natural",
@@ -3225,7 +3225,7 @@
     {
         "name": "climb up",
         "trans": [
-            "na. 攀登"
+            "攀登"
         ]
     },
     {
@@ -3267,7 +3267,7 @@
     {
         "name": "fall off",
         "trans": [
-            "na. 下降；(从马上)掉下来；扫兴颓丧；离开"
+            "下降；(从马上)掉下来；扫兴颓丧；离开"
         ]
     },
     {
@@ -3282,7 +3282,7 @@
     {
         "name": "a few",
         "trans": [
-            "na. 几个；〔反语〕很多；〈俚〉一点点"
+            "几个；〔反语〕很多；〈俚〉一点点"
         ]
     },
     {
@@ -3294,31 +3294,35 @@
     {
         "name": "places of interest",
         "trans": [
-            "un. 名胜"
-        ]
+            "名胜"
+        ],
+        "usphone": "ˈpleɪsɪz ʌv ˈɪntrəst",
+        "ukphone": "ˈpleɪsɪz ʌv ˈɪntrəst"
     },
     {
         "name": "talk about",
         "trans": [
-            "na. 讲(某事)"
-        ]
+            "讲(某事)"
+        ],
+        "usphone": "tɔːk əˈʊt",
+        "ukphone": "tɔːk əˈbaʊt"
     },
     {
         "name": "make a joke",
         "trans": [
-            "na. 说笑话"
+            "说笑话"
         ]
     },
     {
         "name": "work on",
         "trans": [
-            "na. 对…有效[有作用]；动(人,感情等)；向…做工作；左右"
+            "对…有效[有作用]；动(人,感情等)；向…做工作；左右"
         ]
     },
     {
         "name": "at the age of ...",
         "trans": [
-            "na. 在…岁时"
+            "在…岁时"
         ]
     },
     {
@@ -3330,7 +3334,7 @@
     {
         "name": "try one's best",
         "trans": [
-            "na. 尽全力"
+            "尽全力"
         ]
     },
     {
@@ -3356,13 +3360,13 @@
     {
         "name": "make ... from ...",
         "trans": [
-            "na. 用…做材料[样子]制造"
+            "用…做材料[样子]制造"
         ]
     },
     {
         "name": "think about",
         "trans": [
-            "un. 思考；探讨；为…费心思；想像"
+            "思考；探讨；为…费心思；想像"
         ]
     },
     {
@@ -3386,13 +3390,15 @@
     {
         "name": "take part in",
         "trans": [
-            "na. 参加；贡献"
-        ]
+            "参加；贡献"
+        ],
+        "usphone": "teɪk pɑːt ɪn",
+        "ukphone": "teɪk pɑːt ɪn"
     },
     {
         "name": "get back",
         "trans": [
-            "na. 取回；回来；送回；〈俚〉报复"
+            "取回；回来；送回；〈俚〉报复"
         ],
         "usphone": "[ɡet bæk]",
         "ukphone": "[ɡet bæk]"
@@ -3406,14 +3412,16 @@
     {
         "name": "sports meet",
         "trans": [
-            "un. 运动会"
+            "运动会"
         ]
     },
     {
         "name": "twice a week",
         "trans": [
             " 一周两次；每周两次；一星期两次"
-        ]
+        ],
+        "usphone": "twaɪs ə wik",
+        "ukphone": "twaɪs ə wiːk"
     },
     {
         "name": "twice a year",
@@ -3437,54 +3445,60 @@
         "name": "be good at",
         "trans": [
             "v. 善于"
-        ]
+        ],
+        "usphone": "bi ɡʊd æt",
+        "ukphone": "bi ɡʊd ət"
     },
     {
         "name": "social studies",
         "trans": [
-            "na. 社会学科"
+            "社会学科"
         ]
     },
     {
         "name": "by oneself",
         "trans": [
-            "na. 单独；独自；独力"
+            "单独；独自；独力"
         ]
     },
     {
         "name": "on one's own",
         "trans": [
-            "na. 独自地；独立地；凭自己力量；主动地"
+            "独自地；独立地；凭自己力量；主动地"
         ]
     },
     {
         "name": "make a difference",
         "trans": [
-            "na. 发生差别；使…有差别；(结果等)是重要的"
+            "发生差别；使…有差别；(结果等)是重要的"
         ]
     },
     {
         "name": "give up",
         "trans": [
-            "na. 放弃；断绝；投降；自首"
-        ]
+            "放弃；断绝；投降；自首"
+        ],
+        "usphone": "ɡɪv ʌp",
+        "ukphone": "ɡɪv ʌp"
     },
     {
         "name": "drop out of school",
         "trans": [
-            "un. 从…退出；辍学"
+            "从…退出；辍学"
         ]
     },
     {
         "name": "in the future",
         "trans": [
             "adv. 今后"
-        ]
+        ],
+        "usphone": "ɪn ði ˈfjutʃər",
+        "ukphone": "ɪn ðə ˈfjuːtʃə"
     },
     {
         "name": "come up with",
         "trans": [
-            "na. 想出(一个主意或计划)；提出；提供；筹措"
+            "想出(一个主意或计划)；提出；提供；筹措"
         ]
     },
     {
@@ -3532,7 +3546,7 @@
     {
         "name": "come over",
         "trans": [
-            "na. 渡过来；(从敌方)过来；变挂；〔口语〕欺骗"
+            "渡过来；(从敌方)过来；变挂；〔口语〕欺骗"
         ]
     },
     {
@@ -3550,7 +3564,7 @@
     {
         "name": "at the same time",
         "trans": [
-            "na. 同时；另一方面；与此同时"
+            "同时；另一方面；与此同时"
         ]
     },
     {
@@ -3568,7 +3582,7 @@
     {
         "name": "add up ...",
         "trans": [
-            "na. 合计；符合预期的数目"
+            "合计；符合预期的数目"
         ]
     },
     {
@@ -3592,7 +3606,7 @@
     {
         "name": "for example",
         "trans": [
-            "na. 例如"
+            "例如"
         ],
         "usphone": "[fɔr ɪɡˈzæmpəl]",
         "ukphone": "[fɔ: iɡˈzɑ:mpl]"
@@ -3632,7 +3646,7 @@
     {
         "name": "on the phone",
         "trans": [
-            "un. 正在打电话"
+            "正在打电话"
         ]
     },
     {
@@ -3674,19 +3688,19 @@
     {
         "name": "be proud of ...",
         "trans": [
-            "na. 以…自豪"
+            "以…自豪"
         ]
     },
     {
         "name": "in fact",
         "trans": [
-            "na. 事实上；总之"
+            "事实上；总之"
         ]
     },
     {
         "name": "dig in",
         "trans": [
-            "na. 挖进；戳进；苦学；坚持主张"
+            "挖进；戳进；苦学；坚持主张"
         ]
     },
     {
@@ -3698,13 +3712,13 @@
     {
         "name": "enjoy oneself",
         "trans": [
-            "na. 过得快乐"
+            "过得快乐"
         ]
     },
     {
         "name": "in class",
         "trans": [
-            "na. 在上课；在上课中"
+            "在上课；在上课中"
         ]
     },
     {
@@ -3716,13 +3730,13 @@
     {
         "name": "be afraid to do ...",
         "trans": [
-            "na. 怕"
+            "怕"
         ]
     },
     {
         "name": "make a mistake",
         "trans": [
-            "na. 犯错误"
+            "犯错误"
         ]
     },
     {
@@ -3734,13 +3748,13 @@
     {
         "name": "laugh at",
         "trans": [
-            "na. 嘲笑；付之一笑；因…而发笑"
+            "嘲笑；付之一笑；因…而发笑"
         ]
     },
     {
         "name": "right now",
         "trans": [
-            "na. 目前；方才"
+            "目前；方才"
         ]
     },
     {
@@ -3758,13 +3772,13 @@
     {
         "name": "ask for",
         "trans": [
-            "na. 要(价)；来找"
+            "要(价)；来找"
         ]
     },
     {
         "name": "connect ... with ...",
         "trans": [
-            "na. 和…有关系"
+            "和…有关系"
         ]
     },
     {
@@ -3782,7 +3796,7 @@
     {
         "name": "play chess",
         "trans": [
-            "na. 下象棋"
+            "下象棋"
         ],
         "usphone": "[pleɪ tʃes]",
         "ukphone": "[pleɪ tʃes]"
@@ -3796,13 +3810,13 @@
     {
         "name": "look forward to ...",
         "trans": [
-            "na. 盼望"
+            "盼望"
         ]
     },
     {
         "name": "wake up",
         "trans": [
-            "na. 同“wake”；叫醒；醒来；振作起来"
+            "同“wake”；叫醒；醒来；振作起来"
         ],
         "usphone": "[ˈweɪk ˌʌp]",
         "ukphone": "[ˈweɪk ˌʌp]"
@@ -3810,13 +3824,13 @@
     {
         "name": "go away",
         "trans": [
-            "na. 离开；带走"
+            "离开；带走"
         ]
     },
     {
         "name": "go swimming",
         "trans": [
-            "na. 去游泳"
+            "去游泳"
         ]
     },
     {
@@ -3829,7 +3843,9 @@
         "name": "go skating",
         "trans": [
             " 去滑冰；去溜冰；滑雪"
-        ]
+        ],
+        "usphone": "ɡoʊ ˈskeɪtɪŋ",
+        "ukphone": "ɡəʊ ˈskeɪtɪŋ"
     },
     {
         "name": "have snowball fights",
@@ -3840,7 +3856,7 @@
     {
         "name": "Good work!",
         "trans": [
-            "na. 好事"
+            "干得好"
         ]
     },
     {
@@ -3852,8 +3868,10 @@
     {
         "name": "wait for",
         "trans": [
-            "na. 等；等待"
-        ]
+            "等；等待"
+        ],
+        "usphone": "weɪt fɔr",
+        "ukphone": "weɪt fɔː"
     },
     {
         "name": "do some research",
@@ -3864,7 +3882,7 @@
     {
         "name": "get ... together",
         "trans": [
-            "na. 聚集；集合；汇齐；积累"
+            "聚集；集合；汇齐；积累"
         ]
     },
     {
@@ -3882,7 +3900,7 @@
     {
         "name": "play catch",
         "trans": [
-            " 少爷威威；作传球的游戏；玩投接球"
+            "作传球的游戏；玩投接球"
         ]
     },
     {
@@ -3897,7 +3915,9 @@
         "name": "have a picnic",
         "trans": [
             " 举行野餐；去野餐；吃野餐"
-        ]
+        ],
+        "usphone": "hæv ə ˈpɪknɪk",
+        "ukphone": "hæv ə ˈpɪknɪk"
     },
     {
         "name": "G'day mates!",
@@ -3908,7 +3928,7 @@
     {
         "name": "be different from ...",
         "trans": [
-            "na. 和…不同"
+            "和…不同"
         ]
     },
     {
@@ -3950,7 +3970,7 @@
     {
         "name": "get in the way",
         "trans": [
-            "na. 妨碍"
+            "妨碍"
         ]
     },
     {
@@ -3982,12 +4002,14 @@
         "name": "couch potato",
         "trans": [
             "n. 老泡在电视机前的人"
-        ]
+        ],
+        "usphone": "kaʊtʃ pəˈteɪtoʊ",
+        "ukphone": "kaʊtʃ pəˈteɪtəʊ"
     },
     {
         "name": "get out",
         "trans": [
-            "na. 摆脱；走出；〔命令语气〕出去!"
+            "摆脱；走出；〔命令语气〕出去!"
         ],
         "usphone": "[ɡet aʊt]",
         "ukphone": "[ˈɡet aʊt]"
@@ -3995,7 +4017,7 @@
     {
         "name": "in the sun",
         "trans": [
-            "na. 在阳光下；〔美国〕喝醉"
+            "在阳光下；〔美国〕喝醉"
         ]
     },
     {
@@ -4008,12 +4030,14 @@
         "name": "go fishing",
         "trans": [
             " 去钓鱼；垂钓；我以前常去钓鱼"
-        ]
+        ],
+        "usphone": "ɡoʊ ˈfɪʃɪŋ",
+        "ukphone": "ɡəʊ ˈfɪʃɪŋ"
     },
     {
         "name": "go hunting",
         "trans": [
-            "na. 打猎去"
+            "打猎去"
         ]
     },
     {
@@ -4031,13 +4055,13 @@
     {
         "name": "make a fire",
         "trans": [
-            "na. 生火"
+            "生火"
         ]
     },
     {
         "name": "get up",
         "trans": [
-            "na. 起床；起身；站起来；叫…起床"
+            "起床；起身；站起来；叫…起床"
         ],
         "usphone": "[ɡet ʌp]",
         "ukphone": "[ɡet ʌp]"
@@ -4051,7 +4075,7 @@
     {
         "name": "make one's bed",
         "trans": [
-            "na. 自作自受"
+            "自作自受"
         ]
     },
     {
@@ -4075,7 +4099,7 @@
     {
         "name": "play basketball",
         "trans": [
-            " 打篮球；玩篮球；篮球锻炼知多少"
+            "打篮球"
         ]
     },
     {
@@ -4093,7 +4117,7 @@
     {
         "name": "take care of",
         "trans": [
-            "na. 照看；处理；清除"
+            "照看；处理；清除"
         ]
     },
     {
@@ -4105,7 +4129,7 @@
     {
         "name": "leave ... alone",
         "trans": [
-            "na. 丢下不管；不要管"
+            "丢下不管；不要管"
         ]
     },
     {
@@ -4123,7 +4147,7 @@
     {
         "name": "take ... out",
         "trans": [
-            "na. 取出；带出(散步等)；除去(污点等)；取得(专卖权等)"
+            "取出；带出(散步等)；除去(污点等)；取得(专卖权等)"
         ]
     },
     {
@@ -4135,7 +4159,7 @@
     {
         "name": "at noon",
         "trans": [
-            "na. 在中午"
+            "在中午"
         ]
     },
     {
@@ -4153,7 +4177,7 @@
     {
         "name": "take classes",
         "trans": [
-            " 上课；选课；迷失"
+            "上课；选课"
         ]
     },
     {
@@ -4171,7 +4195,7 @@
     {
         "name": "share ... with ...",
         "trans": [
-            "un. 合伙；合住；承担；跟…看法一致"
+            "合伙；合住；承担；跟…看法一致"
         ]
     }
 ]

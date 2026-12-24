@@ -52,7 +52,7 @@
     {
         "name": "agree",
         "trans": [
-            "vi. vi. 同意，意见一致；约定，商定",
+            "vi. 同意，意见一致；约定，商定",
             "vt. 同意，赞成；承认；约定，商定"
         ],
         "usphone": "[əˈɡriː]",
@@ -116,7 +116,7 @@
     {
         "name": "pizza",
         "trans": [
-            "n. 比萨饼（一种涂有乳酪核番茄酱的意大利式有馅烘饼）"
+            "n. 比萨饼（一种涂有乳酪和番茄酱的意大利式有馅烘饼）"
         ],
         "usphone": "[ˈpiːtsə]",
         "ukphone": "[ˈpiːtsə]"
@@ -166,7 +166,9 @@
             "n. 拨款；[法] 授予物",
             "vt. 授予；允许；承认",
             "vi. 同意"
-        ]
+        ],
+        "usphone": "ɡrænt",
+        "ukphone": "ɡrænt"
     },
     {
         "name": "pea",
@@ -489,14 +491,18 @@
         "name": "Lisa",
         "trans": [
             "n. 丽莎（女子名）"
-        ]
+        ],
+        "usphone": "ˈliːsə",
+        "ukphone": "ˈliːsə"
     },
     {
         "name": "Bill",
         "trans": [
             "n. [法] 法案；广告；账单；[金融] 票据；钞票；清单",
             "vt. 宣布；开账单；用海报宣传"
-        ]
+        ],
+        "usphone": "bɪl",
+        "ukphone": "bɪl"
     },
     {
         "name": "download",
@@ -880,7 +886,7 @@
     {
         "name": "turkey",
         "trans": [
-            "n. 土耳其（横跨欧亚两洲的国家）"
+            "n. 火鸡；火鸡肉；（Turkey）土耳其"
         ],
         "usphone": "[ˈtɜːrki]",
         "ukphone": "[ˈtɜːki]"
@@ -1809,7 +1815,7 @@
         "trans": [
             "n. 速度，速率；迅速，快速；昌盛，繁荣",
             "vt. 加快…的速度；使成功，使繁荣",
-            "vi. 超速，加速；加速，迅速前行；兴隆"
+            "vi. 超速，加速，迅速前行；兴隆"
         ],
         "usphone": "[spiːd]",
         "ukphone": "[spiːd]"
@@ -2168,7 +2174,8 @@
     {
         "name": "ticket",
         "trans": [
-            "vt. 加标签于；指派；对…开出交通违规罚单"
+            "n. 票，券；（交通违规的）罚单",
+            "vt. 给…贴标签；给…开罚单"
         ],
         "usphone": "[ˈtɪkɪt]",
         "ukphone": "[ˈtɪkɪt]"
@@ -2661,10 +2668,7 @@
     {
         "name": "Peter",
         "trans": [
-            "n. 麻醉品；保险箱",
-            "vi. 使…精疲力竭",
-            "vt. 逐渐消失；耗尽",
-            "n. 彼得(男子名)"
+            "n. 彼得（男子名）"
         ],
         "usphone": "[ˈpiːtər]",
         "ukphone": "[ˈpiːtə(r)]"
@@ -2755,26 +2759,28 @@
     {
         "name": "be up to ...",
         "trans": [
-            "un. 面对；在干；居心"
+            "面对；在干；居心"
         ]
     },
     {
         "name": "agree with ...",
         "trans": [
-            "na. 适合；赞同；与…一致"
+            "适合；赞同；与…一致"
         ]
     },
     {
         "name": "go ahead",
         "trans": [
-            "na. 取得进展"
+            "取得进展"
         ]
     },
     {
         "name": "play the violin",
         "trans": [
             " 拉小提琴；弹小提琴；演奏小提琴"
-        ]
+        ],
+        "usphone": "pleɪ ðə vaɪəˈlɪn",
+        "ukphone": "pleɪ ðə vaɪəˈlɪn"
     },
     {
         "name": "two peas in a pod",
@@ -2821,7 +2827,7 @@
     {
         "name": "play the piano",
         "trans": [
-            "na. 弹钢琴"
+            "弹钢琴"
         ]
     },
     {
@@ -2879,7 +2885,7 @@
     {
         "name": "not ... at all",
         "trans": [
-            "na. 毫无(=〔美国英语〕 You are welcome)"
+            "一点也不；不客气(=〔美国英语〕 You are welcome)"
         ]
     },
     {
@@ -2903,14 +2909,18 @@
     {
         "name": "Mother's Day",
         "trans": [
-            "na. (美国和加拿大的)母亲节"
-        ]
+            "(美国和加拿大的)母亲节"
+        ],
+        "usphone": "ˈmʌðərz deɪ",
+        "ukphone": "ˈmʌðəz deɪ"
     },
     {
         "name": "Father's Day",
         "trans": [
-            "na. 〈美〉父亲节(每年六月的第三个星期日)"
-        ]
+            "〈美〉父亲节(每年六月的第三个星期日)"
+        ],
+        "usphone": "ˈfɑðəz",
+        "ukphone": "ˈfɑðəz"
     },
     {
         "name": "remind ... of ...",
@@ -2928,7 +2938,7 @@
     {
         "name": "such as",
         "trans": [
-            "un. 例如；像；象…这样；诸如…之类"
+            "例如；像；象…这样；诸如…之类"
         ],
         "usphone": "[sʌtʃ æz]",
         "ukphone": "[sʌtʃ æz]"
@@ -2942,13 +2952,13 @@
     {
         "name": "add ... to ...",
         "trans": [
-            "na. 增加"
+            "增加"
         ]
     },
     {
         "name": "face to face",
         "trans": [
-            "na. 面对面"
+            "面对面"
         ],
         "usphone": "[ˌfeɪs tə ˈfeɪs]",
         "ukphone": "[ˌfeɪs tə ˈfeɪs]"
@@ -2968,7 +2978,7 @@
     {
         "name": "try on",
         "trans": [
-            "na. 试穿；〈非正式〉搞恶作剧(以试探能否被容忍)；〈非正式〉耍花招"
+            "试穿；〈非正式〉搞恶作剧(以试探能否被容忍)；〈非正式〉耍花招"
         ]
     },
     {
@@ -2986,25 +2996,25 @@
     {
         "name": "on the top of",
         "trans": [
-            "na. 在…之上；逼近；胜任(工作等)；掌握(情况等)"
+            "在…之上；逼近；胜任(工作等)；掌握(情况等)"
         ]
     },
     {
         "name": "All ready!",
         "trans": [
-            "na. 一切就绪"
+            "一切就绪"
         ]
     },
     {
         "name": "have no luck",
         "trans": [
-            "na. 运气不好"
+            "运气不好"
         ]
     },
     {
         "name": "in fashion",
         "trans": [
-            "na. 时新的"
+            "时新的"
         ]
     },
     {
@@ -3026,19 +3036,19 @@
     {
         "name": "blow out",
         "trans": [
-            "na. 取消；停止鼓风；(吹)胀；吹破"
+            "取消；停止鼓风；(吹)胀；吹破"
         ]
     },
     {
         "name": "go past ...",
         "trans": [
-            "na. 打旁边走过"
+            "打旁边走过"
         ]
     },
     {
         "name": "go by ...",
         "trans": [
-            "na. 走过；以…为根据(作判断)；〈美〉顺道访问；受…所控制"
+            "走过；以…为根据(作判断)；〈美〉顺道访问；受…所控制"
         ]
     },
     {
@@ -3058,7 +3068,9 @@
         "trans": [
             "int. 〈口〉滚开；别烦我",
             "v. 迷路；迷失；陷入…而忽略了…"
-        ]
+        ],
+        "usphone": "ɡɛt lɔst",
+        "ukphone": "ɡɛt lɒst"
     },
     {
         "name": "Can you tell me the way to ...?",
@@ -3093,7 +3105,7 @@
     {
         "name": "be busy doing ...",
         "trans": [
-            "na. 忙着干(某事)"
+            "忙着干(某事)"
         ]
     },
     {
@@ -3117,8 +3129,10 @@
     {
         "name": "across from",
         "trans": [
-            "na. 在…的正对面"
-        ]
+            "在…的正对面"
+        ],
+        "usphone": "əˈkrɔs frʌm",
+        "ukphone": "əˈkrɒs frɒm"
     },
     {
         "name": "give a talk",
@@ -3135,7 +3149,7 @@
     {
         "name": "grow up",
         "trans": [
-            "na. 长大"
+            "长大"
         ],
         "usphone": "[ɡroʊ ʌp]",
         "ukphone": "[ɡrəʊ ʌp]"
@@ -3155,13 +3169,13 @@
     {
         "name": "stop ... from doing ...",
         "trans": [
-            "un. 妨碍；阻止:"
+            "妨碍；阻止:"
         ]
     },
     {
         "name": "take steps to ...",
         "trans": [
-            "un. 采取措施"
+            "采取措施"
         ]
     },
     {
@@ -3179,19 +3193,21 @@
     {
         "name": "no matter what ...",
         "trans": [
-            "na. 不管怎什么"
+            "不管怎什么"
         ]
     },
     {
         "name": "on foot",
         "trans": [
-            "na. 步行；在进行中；徒步"
-        ]
+            "步行；在进行中；徒步"
+        ],
+        "usphone": "",
+        "ukphone": "ɒn fʊt"
     },
     {
         "name": "steam engine",
         "trans": [
-            "na. 蒸汽机"
+            "蒸汽机"
         ]
     },
     {
@@ -3203,31 +3219,33 @@
     {
         "name": "get on",
         "trans": [
-            "na. 上马；安上；过日子；相投 (with together)"
+            "上马；安上；过日子；相投 (with together)"
         ]
     },
     {
         "name": "get off",
         "trans": [
-            "na. 下车；脱下(衣服等)；脱(衣)；下(马)"
+            "下车；脱下(衣服等)；脱(衣)；下(马)"
         ]
     },
     {
         "name": "be able to",
         "trans": [
             "v. 能够"
-        ]
+        ],
+        "usphone": "bi ˈeɪbl tu",
+        "ukphone": "bi ˈeɪbl tu"
     },
     {
         "name": "stay up late",
         "trans": [
-            "un. 整晚不睡；守着；迟睡"
+            "整晚不睡；守着；迟睡"
         ]
     },
     {
         "name": "turn on",
         "trans": [
-            "na. 转向；对…进行突击"
+            "转向；对…进行突击"
         ],
         "usphone": "[tɜːrn ɑːn]",
         "ukphone": "[tɜ:n ɒn]"
@@ -3241,19 +3259,19 @@
     {
         "name": "all the time",
         "trans": [
-            "na. 始终；〔美国〕老是"
+            "始终；〔美国〕老是"
         ]
     },
     {
         "name": "from now on",
         "trans": [
-            "na. 从今以后"
+            "从今以后"
         ]
     },
     {
         "name": "think of",
         "trans": [
-            "na. 想起"
+            "想起"
         ]
     },
     {
@@ -3265,7 +3283,7 @@
     {
         "name": "more than",
         "trans": [
-            "na. …以上；比…更"
+            "…以上；比…更"
         ],
         "usphone": "[mɔr ðæn]",
         "ukphone": "[mɔː ðæn]"
@@ -3291,7 +3309,7 @@
     {
         "name": "all kinds of",
         "trans": [
-            "na. 种种"
+            "种种"
         ]
     },
     {
@@ -3303,7 +3321,7 @@
     {
         "name": "take up",
         "trans": [
-            "na. 拿起；举起；拾起；给搭(火车等)"
+            "拿起；举起；拾起；给搭(火车等)"
         ],
         "usphone": "[ˈteɪk ʌp]",
         "ukphone": "[ˈteɪk ʌp]"
@@ -3329,7 +3347,7 @@
     {
         "name": "be made of ...",
         "trans": [
-            "na. …制的"
+            "…制的"
         ]
     },
     {
@@ -3341,7 +3359,7 @@
     {
         "name": "up and down",
         "trans": [
-            "na. 忽上忽下；各处；来来去去；升降浮沉"
+            "忽上忽下；各处；来来去去；升降浮沉"
         ],
         "usphone": "[ʌp ənd daʊn]",
         "ukphone": "[ʌp ən daʊn]"
@@ -3361,7 +3379,7 @@
     {
         "name": "go through",
         "trans": [
-            "na. 认真检查；仔细地搜；(提案或法案)通过；被批准"
+            "认真检查；仔细地搜；(提案或法案)通过；被批准"
         ]
     },
     {
@@ -3382,13 +3400,13 @@
     {
         "name": "be supposed to",
         "trans": [
-            "na. …(在职务上)要；〈口〉不许"
+            "…(在职务上)要；〈口〉不许"
         ]
     },
     {
         "name": "make sense",
         "trans": [
-            "na. (话等)有意义；合理；有道理；讲得通"
+            "(话等)有意义；合理；有道理；讲得通"
         ]
     },
     {
@@ -3436,7 +3454,7 @@
     {
         "name": "by oneself",
         "trans": [
-            "na. 单独；独自；独力"
+            "单独；独自；独力"
         ]
     },
     {
@@ -3448,7 +3466,7 @@
     {
         "name": "because of",
         "trans": [
-            "na. 因"
+            "因"
         ]
     },
     {
