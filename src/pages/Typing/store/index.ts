@@ -33,10 +33,13 @@ export const initialState: TypingState = {
 }
 
 let lastPracticeId = 0
+/** React can run the reducer again for the same action, and the chapter must keep its number then. */
+const practiceIds = new WeakMap<TypingStateAction, number>()
 
-function createState(): TypingState {
-  lastPracticeId += 1
-  return { ...structuredClone(initialState), practiceId: lastPracticeId }
+function createState(action: TypingStateAction): TypingState {
+  const practiceId = practiceIds.get(action) ?? ++lastPracticeId
+  practiceIds.set(action, practiceId)
+  return { ...structuredClone(initialState), practiceId }
 }
 
 export const initialUserInputLog: UserInputLog = {
@@ -119,7 +122,7 @@ function updateSpeedAndAccuracy(state: TypingState) {
 export const typingReducer = (state: TypingState, action: TypingStateAction) => {
   switch (action.type) {
     case TypingStateActionType.SETUP_CHAPTER: {
-      const newState = createState()
+      const newState = createState(action)
       const words = action.payload.shouldShuffle ? shuffle(action.payload.words) : action.payload.words
       let initialIndex = action.payload.initialIndex ?? 0
       if (initialIndex >= words.length) {
@@ -215,7 +218,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       break
     }
     case TypingStateActionType.REPEAT_CHAPTER: {
-      const newState = createState()
+      const newState = createState(action)
       newState.chapterData.userInputLogs = action.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
       newState.chapterData.words = action.shouldShuffle ? shuffle(action.words) : action.words
@@ -225,7 +228,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     case TypingStateActionType.RESTORE_CHAPTER:
       return { ...action.state, isTyping: false }
     case TypingStateActionType.NEXT_CHAPTER: {
-      const newState = createState()
+      const newState = createState(action)
       newState.chapterData.userInputLogs = state.chapterData.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
       newState.isTransVisible = state.isTransVisible
