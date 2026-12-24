@@ -25,12 +25,12 @@ import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { isPracticeListId } from '@/store/wordBookAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
-import { isDialogOpen } from '@/utils/hotkeys'
+import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
-import { useEffect, useLayoutEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
 
@@ -54,6 +54,9 @@ const App: React.FC = () => {
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
   const getSavedProgress = useChapterProgress(chapterWords, state)
+
+  // The word that a chapter goes on with, when the user has come back to it from another one.
+  const [resumedIndex, setResumedIndex] = useState<number>()
 
   const isReviewMode = useAtomValue(isReviewModeAtom)
   const restoreCount = useAtomValue(restoreCountAtom)
@@ -89,7 +92,7 @@ const App: React.FC = () => {
     if (state.isTyping || state.isFinished) return
 
     const onKeyDown = (e: KeyboardEvent) => {
-      if (isDialogOpen()) return
+      if (isDialogOpen() || isKeyForControl(e)) return
       if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true, key: e.key })
@@ -100,11 +103,16 @@ const App: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [state.isTyping, state.isFinished, isLoading, dispatch])
 
+  useLayoutEffect(() => {
+    if (state.isTyping) leaveControl()
+  }, [state.isTyping])
+
   // A layout effect, so that the words of the previous chapter are never on show for the new one: a key in between
   // would go to the wrong word, or be lost when the new words arrive.
   useLayoutEffect(() => {
     if (words !== undefined) {
       const savedProgress = getSavedProgress()
+      setResumedIndex(savedProgress?.isFromOtherChapter ? savedProgress.index : undefined)
       if (savedProgress) {
         dispatch({
           type: TypingStateActionType.SETUP_CHAPTER,
@@ -199,7 +207,7 @@ const App: React.FC = () => {
           {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
           <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">
             <Switcher />
-            <StartButton isLoading={isLoading} />
+            <StartButton isLoading={isLoading} resumedIndex={resumedIndex} />
           </div>
         </Header>
         <div className="relative flex h-full w-full flex-1 flex-col items-center justify-center pb-4">

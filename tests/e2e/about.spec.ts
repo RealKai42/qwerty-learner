@@ -1,6 +1,6 @@
 import { type Page, expect, readWord, test } from './setup'
 
-const heading = (page: Page) => page.getByRole('heading', { name: '一边打字，一边背单词', level: 1 })
+const heading = (page: Page) => page.getByRole('heading', { name: '为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件', level: 1 })
 const demo = (page: Page) => page.getByRole('img', { name: /^练习界面/ })
 /** The letters of the demo that are typed, and the ones that are left. */
 const readDemo = (page: Page) =>

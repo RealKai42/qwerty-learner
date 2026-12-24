@@ -1,3 +1,4 @@
+import { useStableCallback } from './useStableCallback'
 import { hotkeyConfigAtom } from '@/store'
 import type { HotkeyAction } from '@/utils/hotkeys'
 import { isDialogOpen } from '@/utils/hotkeys'
@@ -6,23 +7,43 @@ import { useEffect, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 
 /** Run the callback when the user presses the hotkey of the action. */
-export function useActionHotkey(action: HotkeyAction, callback: (event: KeyboardEvent) => void) {
+export function useActionHotkey(
+  action: HotkeyAction,
+  callback: (event: KeyboardEvent) => void,
+  isIgnored?: (event: KeyboardEvent) => boolean,
+) {
   const hotkey = useAtomValue(hotkeyConfigAtom)[action]
-  useHotkeys(hotkey, callback, { enabled: hotkey !== '', enableOnFormTags: true, preventDefault: true, ignoreEventWhen: isDialogOpen }, [
+  const ignoreEventWhen = useStableCallback((event: KeyboardEvent) => isDialogOpen() || !!isIgnored?.(event))
+  useHotkeys(
+    hotkey,
     callback,
-  ])
+    {
+      enabled: hotkey !== '',
+      enableOnFormTags: true,
+      preventDefault: true,
+      ignoreEventWhen,
+    },
+    [callback],
+  )
 }
 
-/** Report true while the hotkey is held, and false once any of its keys is released. */
-export function useHoldHotkey(action: HotkeyAction, onChange: (isHeld: boolean) => void) {
+/**
+ * Report true while the hotkey is held, and false once any of its keys is released. Tab goes to the next control of
+ * the page unless `needsTab` returns true.
+ */
+export function useHoldHotkey(action: HotkeyAction, onChange: (isHeld: boolean) => void, needsTab: () => boolean) {
   const isHeldRef = useRef(false)
   const onChangeRef = useRef(onChange)
   onChangeRef.current = onChange
 
-  useActionHotkey(action, () => {
-    isHeldRef.current = true
-    onChangeRef.current(true)
-  })
+  useActionHotkey(
+    action,
+    () => {
+      isHeldRef.current = true
+      onChangeRef.current(true)
+    },
+    (event) => event.key === 'Tab' && !needsTab(),
+  )
 
   useEffect(() => {
     const release = () => {

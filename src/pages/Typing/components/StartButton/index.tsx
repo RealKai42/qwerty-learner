@@ -4,8 +4,9 @@ import type { TypingState } from '../../store/type'
 import UndoToast from '@/components/UndoToast'
 import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
+import { useStableCallback } from '@/hooks/useStableCallback'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, randomConfigAtom } from '@/store'
-import { isDialogOpen } from '@/utils/hotkeys'
+import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useState } from 'react'
@@ -14,7 +15,13 @@ import { useTranslation } from 'react-i18next'
 
 const UNDO_DURATION = 6000
 
-export default function StartButton({ isLoading }: { isLoading: boolean }) {
+type StartButtonProps = {
+  isLoading: boolean
+  /** The word that the chapter goes on with, when the user has come back from another chapter. */
+  resumedIndex: number | undefined
+}
+
+export default function StartButton({ isLoading, resumedIndex }: StartButtonProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
@@ -49,17 +56,33 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
   // Another chapter has its own words, and the old progress does not belong to it.
   useEffect(() => setBeforeRestart(undefined), [currentDictId, currentChapter])
 
+  const [isResumeShown, setIsResumeShown] = useState(false)
+  const { words } = state.chapterData
+  useEffect(() => {
+    setIsResumeShown(resumedIndex !== undefined)
+    if (resumedIndex === undefined) return
+    const timer = window.setTimeout(() => setIsResumeShown(false), UNDO_DURATION)
+    return () => window.clearTimeout(timer)
+    // The same word can be the place in two chapters.
+  }, [resumedIndex, currentDictId, currentChapter])
+
   const undoRestart = () => {
     if (!beforeRestart) return
     dispatch({ type: TypingStateActionType.RESTORE_CHAPTER, state: beforeRestart })
     setBeforeRestart(undefined)
   }
 
+  const isIgnored = useStableCallback((event: KeyboardEvent) => isDialogOpen() || (!state.isTyping && isKeyForControl(event)))
   // The result screen owns Enter once the chapter is finished.
   useHotkeys(
     'enter',
     onToggleIsTyping,
-    { enabled: !state.isFinished, enableOnFormTags: true, preventDefault: true, ignoreEventWhen: isDialogOpen },
+    {
+      enabled: !state.isFinished,
+      enableOnFormTags: true,
+      preventDefault: true,
+      ignoreEventWhen: isIgnored,
+    },
     [onToggleIsTyping],
   )
 
@@ -101,6 +124,21 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
         )}
       </div>
       <div role="status" className="pointer-events-none fixed inset-x-0 top-16 z-20 flex justify-center">
+        {isResumeShown &&
+          !beforeRestart &&
+          !isLoading &&
+          !state.isFinished &&
+          resumedIndex !== undefined &&
+          resumedIndex < words.length && (
+            <UndoToast
+              text={t('start.resumed', { number: resumedIndex + 1 })}
+              action={t('start.fromBeginning')}
+              onUndo={() => {
+                setIsResumeShown(false)
+                onClickRestart()
+              }}
+            />
+          )}
         {beforeRestart && !state.isFinished && <UndoToast text={t('start.restarted')} onUndo={undoRestart} />}
       </div>
     </>

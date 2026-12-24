@@ -218,7 +218,7 @@ test('a page that cannot be loaded says so, and leads back to the practice', asy
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
   await page.context().setOffline(true)
-  await page.getByRole('button', { name: '查看数据统计' }).click()
+  await page.getByRole('link', { name: '查看数据统计' }).click()
   await expect(page.getByRole('alert')).toContainText('页面加载失败')
   await page.context().setOffline(false)
   await page.getByRole('button', { name: '返回练习' }).click()
@@ -237,7 +237,7 @@ test('a tab from before a release gets the new files by itself, once', async ({ 
     isMissing = false
     return route.continue()
   })
-  await page.getByRole('button', { name: '查看数据统计' }).click()
+  await page.getByRole('link', { name: '查看数据统计' }).click()
   await expect(page.getByRole('heading', { name: '数据统计' })).toBeVisible()
   await page.waitForTimeout(500)
   expect(loads).toBe(1)
@@ -254,7 +254,7 @@ test('the footer names its icons for the mouse and the keyboard', async ({ page 
   await page.mouse.move(0, 0)
   await expect(name).toHaveCSS('opacity', '0')
   // Tab shows the word on the practice page, so the keyboard is tried on another one.
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await footer.getByRole('button', { name: '小红书' }).focus()
   await page.keyboard.press('Tab')
   await expect(name).toHaveCSS('opacity', '1')
@@ -313,7 +313,7 @@ test.describe('something open above the practice', () => {
     await page.keyboard.press('Escape')
     await expect(page.getByRole('dialog')).toHaveCount(0)
 
-    await page.getByRole('button', { name: '查看错题本' }).click()
+    await page.getByRole('link', { name: '查看错题本' }).click()
     await page.getByRole('button', { name: '支持我们' }).click()
     await expect(page.getByRole('dialog')).toHaveCount(1)
     await page.goBack()
@@ -324,14 +324,14 @@ test.describe('something open above the practice', () => {
 
 test('the details of a mistake are closed on the next visit', async ({ page }) => {
   await makeMistakes(page, [1])
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByText('cancel', { exact: true }).click()
-  await expect(page.getByRole('region', { name: /cancel/ })).toBeVisible()
+  await expect(page.getByRole('dialog', { name: /cancel/ })).toBeVisible()
   await page.goBack()
   await expect.poll(() => readWord(page)).not.toBe('')
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await expect(page.getByText('cancel', { exact: true })).toBeVisible()
-  await expect(page.getByRole('region', { name: /cancel/ })).toHaveCount(0)
+  await expect(page.getByRole('dialog', { name: /cancel/ })).toHaveCount(0)
 })
 
 test('skipping every word is not called all correct, and closing the results does not start the time', async ({ page }) => {

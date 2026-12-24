@@ -26,7 +26,7 @@ async function saveTwoWords(page: Page) {
 }
 
 async function openWordBook(page: Page) {
-  await page.getByRole('button', { name: '查看生词本' }).click()
+  await page.getByRole('link', { name: '查看生词本' }).click()
   await page.waitForURL('**/word-book')
 }
 
@@ -69,7 +69,7 @@ test('practices only the saved words and returns to the dictionary', async ({ pa
   await openWordBook(page)
   await page.getByRole('button', { name: '开始练习' }).click()
 
-  await expect(page.getByRole('link', { name: '生词本' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '生词本', exact: true })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe('explosive')
   await page.keyboard.press('Enter')
   await page.keyboard.type('x')

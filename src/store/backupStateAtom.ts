@@ -1,3 +1,4 @@
+import { keepChapterPlace, removeChapterPlace } from './chapterPlaces'
 import type { SavedPlace } from './dictPlaceAtom'
 import { allPlacesAtom, currentPlaceAtom, openChapterAtom } from './dictPlaceAtom'
 import { sentenceConfigAtom } from './sentenceAtom'
@@ -139,6 +140,8 @@ export const mergePlacesAtom = atom(null, (get, set, { places }: BackupState) =>
   if (newer.length === 0) return undefined
 
   set(allPlacesAtom, (stored) => ({ ...stored, ...Object.fromEntries(newer) }))
+  // The place in the backup is at the start of this chapter.
+  newer.forEach(([id, { chapter, progress }]) => !progress && removeChapterPlace({ dictId: id, chapter }, true))
   return () =>
     set(allPlacesAtom, (stored) => {
       const restored = { ...stored }
@@ -171,7 +174,11 @@ export const applyPlaceAtom = atom(null, (get, set, { dictId, places }: BackupSt
   }
 
   set(openChapterAtom, { dictId, chapter, progress })
-  if (!progress) set(chapterProgressAtom, null)
+  if (!progress) {
+    keepChapterPlace(null)
+    removeChapterPlace({ dictId, chapter }, true)
+    set(chapterProgressAtom, null)
+  }
   setUpAgain(old)
 
   const applied = JSON.stringify(readPlace())

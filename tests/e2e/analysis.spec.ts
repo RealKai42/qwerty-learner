@@ -277,7 +277,7 @@ test('the calendar opens a day, first the last one with practice', async ({ page
   await page.keyboard.press('ArrowUp')
   await page.keyboard.press('ArrowUp')
   await expect(detail).toContainText('1 个单词')
-  // Enter leaves the page, but not from the calendar.
+  // Enter does nothing in the calendar.
   await page.keyboard.press('Enter')
   await page.waitForTimeout(300)
   await expect(detail).toBeVisible()
@@ -324,7 +324,6 @@ test('the words with mistakes can be practiced from here', async ({ page }) => {
   ])
   const button = page.getByRole('button', { name: '练这 2 个词' })
   await button.focus()
-  // Enter leaves the page, but not from a button.
   await page.keyboard.press('Enter')
   await expect.poll(() => readWord(page)).toBe('explosive')
 })
@@ -349,7 +348,7 @@ test('the review starts from here, and Escape goes back to the practice', async 
   await page.getByRole('navigation', { name: '数据统计' }).getByRole('button', { name: '坚持' }).click()
   await page.keyboard.press('Escape')
   await expect(page).toHaveURL(/\/$/)
-  await page.getByRole('button', { name: '查看数据统计' }).click()
+  await page.getByRole('link', { name: '查看数据统计' }).click()
   await page.getByRole('button', { name: '今日复习 1 词' }).click()
   await expect(page.getByText('看释义默写')).toBeVisible()
 })

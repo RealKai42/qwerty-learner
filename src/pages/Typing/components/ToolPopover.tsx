@@ -2,6 +2,7 @@ import { TypingContext, TypingStateActionType } from '../store'
 import Tooltip from '@/components/Tooltip'
 import { PANEL, TOOL_BUTTON, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { classNames } from '@/utils'
+import { blurUnlessTabbed } from '@/utils/hotkeys'
 import { Popover, Transition } from '@headlessui/react'
 import type { ReactNode } from 'react'
 import { Fragment, useContext, useEffect } from 'react'
@@ -27,7 +28,7 @@ export default function ToolPopover({ label, button, isOn = false, align = 'cent
             <Popover.Button
               className={classNames(TOOL_BUTTON, isOn ? TOOL_ON : TOOL_OFF, open ? 'bg-gray-100 dark:bg-gray-800' : '')}
               // A focused button would take the next Space from the word.
-              onFocus={(e) => e.target.blur()}
+              onFocus={(e) => blurUnlessTabbed(e.currentTarget)}
               aria-label={label}
             >
               {button}

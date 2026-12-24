@@ -13,6 +13,7 @@ import kai from '@/assets/kai.jpg'
 import { donationDialogAtom } from '@/components/Donation'
 import Tooltip from '@/components/Tooltip'
 import { COLORED_ICON_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
 import {
@@ -87,6 +88,7 @@ const ResultScreen = () => {
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const navigate = useNavigate()
+  const nextPageState = useNextPageState()
 
   const [{ returnTo }, setReviewModeInfo] = useAtom(reviewModeInfoAtom)
   const setCurrentDictId = useSetAtom(currentDictIdAtom)
@@ -195,11 +197,25 @@ const ResultScreen = () => {
     } else if (isDailyReview && previous) {
       goBack()
     } else if (listPage) {
-      navigate(listPage.path)
+      // The list is done. Its page offers to start it again, not to go on.
+      setCurrentChapter(0)
+      navigate(listPage.path, { state: nextPageState })
     } else {
-      navigate('/gallery')
+      navigate('/gallery', { state: nextPageState })
     }
-  }, [dispatch, goBack, isDailyReview, isLastChapter, isReviewMode, listPage, navigate, previous, setCurrentChapter, closeAutoDictation])
+  }, [
+    dispatch,
+    goBack,
+    isDailyReview,
+    isLastChapter,
+    isReviewMode,
+    listPage,
+    navigate,
+    nextPageState,
+    previous,
+    setCurrentChapter,
+    closeAutoDictation,
+  ])
 
   const leaveReview = useCallback(() => {
     if (returnTo) setCurrentDictId(returnTo.dictId)
@@ -222,8 +238,8 @@ const ResultScreen = () => {
 
   const onNavigateToGallery = useCallback(() => {
     leaveReview()
-    navigate('/gallery')
-  }, [leaveReview, navigate])
+    navigate('/gallery', { state: nextPageState })
+  }, [leaveReview, navigate, nextPageState])
 
   useHotkeys(
     'enter',

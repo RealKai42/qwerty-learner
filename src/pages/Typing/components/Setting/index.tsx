@@ -5,6 +5,7 @@ import HotkeySetting from './HotkeySetting'
 import SoundSetting from './SoundSetting'
 import { ICON_BUTTON, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import ViewSetting from '@/pages/Typing/components/Setting/ViewSetting'
+import { blurUnlessTabbed } from '@/utils/hotkeys'
 import { Dialog, Tab, Transition } from '@headlessui/react'
 import classNames from 'classnames'
 import { Fragment, useContext, useRef, useState } from 'react'
@@ -52,7 +53,7 @@ export default function Setting() {
         onClick={openModal}
         onFocus={(e) => {
           // The closed dialog gives its focus back. On the button it would take the next Space from the word.
-          if (isClosingRef.current) e.currentTarget.blur()
+          if (isClosingRef.current) blurUnlessTabbed(e.currentTarget)
           isClosingRef.current = false
         }}
         className={`${TOOL_BUTTON} ${TOOL_OFF}`}

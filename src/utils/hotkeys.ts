@@ -79,6 +79,55 @@ export function isControlFocused(): boolean {
   return document.activeElement?.matches('button, a[href], input, textarea, select, [role="button"], [role="radio"]') ?? false
 }
 
+/** The controls that the user went to with Tab since the last click. */
+let tabbedControls = new WeakSet<EventTarget>()
+let isTabbing = false
+window.addEventListener(
+  'keydown',
+  ({ key }) => {
+    isTabbing = key === 'Tab'
+  },
+  true,
+)
+window.addEventListener('keyup', () => (isTabbing = false), true)
+window.addEventListener(
+  'pointerdown',
+  () => {
+    isTabbing = false
+    tabbedControls = new WeakSet()
+  },
+  true,
+)
+window.addEventListener('focusin', ({ target }) => isTabbing && target && tabbedControls.add(target))
+
+/**
+ * Whether the user went to a button or link with Tab. One that has the focus for another reason, such as the button of
+ * a dialog that was just closed, must not take keys from the practice.
+ */
+export function isControlChosenByKeyboard(): boolean {
+  return isControlFocused() && document.activeElement !== null && tabbedControls.has(document.activeElement)
+}
+
+/**
+ * Takes the focus off a button that got it from a click or from a dialog that was closed, because it would take the
+ * next Space from the word. Whoever goes there with Tab stays on it.
+ */
+export function blurUnlessTabbed(element: HTMLElement) {
+  if (!isTabbing && !tabbedControls.has(element)) element.blur()
+}
+
+/** Whether the key presses the control that the user went to with the keyboard. Space does nothing on a link. */
+export function isKeyForControl({ key }: KeyboardEvent): boolean {
+  if (key !== 'Enter' && key !== ' ') return false
+  return isControlChosenByKeyboard() && !(key === ' ' && document.activeElement?.matches('a'))
+}
+
+/** Typing goes to the practice. A button that keeps the focus would take Space, Enter and Tab from it. */
+export function leaveControl() {
+  const element = document.activeElement
+  if (element instanceof HTMLElement && element.matches('button, a[href], [role="button"]')) element.blur()
+}
+
 /** Read the hotkey from a key press. Returns null while only modifiers are down. */
 export function readHotkey(event: KeyboardEvent): { hotkey: string } | { error: string } | null {
   if (MODIFIER_KEYS.includes(event.key) || event.isComposing || !event.code) return null

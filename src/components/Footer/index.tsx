@@ -3,6 +3,7 @@ import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
 import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
@@ -19,7 +20,6 @@ import IconGithub from '~icons/tabler/brand-github'
 import IconVscode from '~icons/tabler/brand-vscode'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconBrandX from '~icons/tabler/brand-x'
-import IconFlag from '~icons/tabler/flag-3'
 import IconInfo from '~icons/tabler/info-circle'
 import IconLink from '~icons/tabler/link'
 import IconMail from '~icons/tabler/mail'
@@ -37,6 +37,7 @@ const Footer: React.FC = () => {
   const [infoPanelState, setInfoPanelState] = useAtom(infoPanelStateAtom)
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const navigate = useNavigate()
+  const nextPageState = useNextPageState()
 
   // Going back in the browser leaves the page with its panel. The next page must not open with it.
   useEffect(() => () => setInfoPanelState({ vsc: false, community: false, redBook: false }), [setInfoPanelState])
@@ -127,7 +128,7 @@ const Footer: React.FC = () => {
 
       <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
         <div className="flex items-center gap-0.5">
-          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={() => navigate('/about')} />
+          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={() => navigate('/about', { state: nextPageState })} />
           <FooterIcon
             name="GitHub"
             icon={IconGithub}
@@ -144,13 +145,10 @@ const Footer: React.FC = () => {
             href="https://twitter.com/real_kai42"
           />
           <FooterIcon name={t('footer.links.email')} icon={IconMail} href="mailto:me@kaiyi.cool" />
-          <FooterIcon name={t('footer.links.friendLinks')} icon={IconLink} onClick={() => navigate('/friend-links')} />
           <FooterIcon
-            name={t('footer.links.chinaMirror')}
-            icon={IconFlag}
-            color="hover:text-red-500 dark:hover:text-red-400"
-            href="https://kaiyiwing.gitee.io/qwerty-learner"
-            target="_self"
+            name={t('footer.links.friendLinks')}
+            icon={IconLink}
+            onClick={() => navigate('/friend-links', { state: nextPageState })}
           />
         </div>
         <a className={TEXT_LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">
@@ -170,24 +168,16 @@ type FooterIconProps = {
   color?: string
   onClick?: () => void
   href?: string
-  target?: string
 }
 
-function FooterIcon({
-  name,
-  icon: Icon,
-  color = 'hover:text-indigo-600 dark:hover:text-indigo-300',
-  onClick,
-  href,
-  target = '_blank',
-}: FooterIconProps) {
+function FooterIcon({ name, icon: Icon, color = 'hover:text-indigo-600 dark:hover:text-indigo-300', onClick, href }: FooterIconProps) {
   // A control that keeps the focus after a click would take the next Space or Enter from the practice.
   const className = `${COLORED_ICON_BUTTON} ${color}`
   const icon = <Icon className="h-[18px] w-[18px]" />
   return (
     <Tooltip content={name}>
       {href ? (
-        <a className={className} href={href} target={target} rel="noreferrer" aria-label={name} onClick={(e) => e.currentTarget.blur()}>
+        <a className={className} href={href} target="_blank" rel="noreferrer" aria-label={name} onClick={(e) => e.currentTarget.blur()}>
           {icon}
         </a>
       ) : (

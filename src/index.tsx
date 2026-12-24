@@ -1,11 +1,13 @@
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
+import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
 import { AboutPage, AnalysisPage, EnglishAboutPage, ErrorBookPage, GalleryPage, KnownWordsPage, SentencePage, WordBookPage } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
+import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
@@ -47,13 +49,28 @@ function Root() {
               ) : (
                 <>
                   <Route index element={<TypingPage />} />
-                  <Route path="/sentences" element={<SentencePage />} />
-                  <Route path="/gallery" element={<GalleryPage />} />
-                  <Route path="/analysis" element={<AnalysisPage />} />
-                  <Route path="/error-book" element={<ErrorBookPage />} />
-                  <Route path="/word-book" element={<WordBookPage />} />
-                  <Route path="/known-words" element={<KnownWordsPage />} />
-                  <Route path="/friend-links" element={<FriendLinks />} />
+                  <Route
+                    path="/sentences"
+                    element={
+                      <Suspense
+                        fallback={
+                          <PageShell>
+                            <PageLoading />
+                          </PageShell>
+                        }
+                      >
+                        <SentencePage />
+                      </Suspense>
+                    }
+                  />
+                  <Route element={<PageShellRoute />}>
+                    <Route path="/gallery" element={<GalleryPage />} />
+                    <Route path="/analysis" element={<AnalysisPage />} />
+                    <Route path="/error-book" element={<ErrorBookPage />} />
+                    <Route path="/word-book" element={<WordBookPage />} />
+                    <Route path="/known-words" element={<KnownWordsPage />} />
+                    <Route path="/friend-links" element={<FriendLinks />} />
+                  </Route>
                   <Route path="/*" element={<Navigate to="/" />} />
                 </>
               )}
@@ -72,5 +89,6 @@ function Root() {
 const container = document.getElementById('root')
 
 loadPolyfills().then(() => {
+  dropFinishedChapterPlaces()
   container && createRoot(container).render(<Root />)
 })

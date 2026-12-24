@@ -3,15 +3,15 @@ import ExportButton from './ExportButton'
 import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import PracticeListButtons from '@/components/PracticeListButtons'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useListPractice } from '@/hooks/useListPractice'
 import { hotkeyConfigAtom } from '@/store'
 import { WORD_BOOK_ID } from '@/store/wordBookAtom'
 import { removeFromWordBook, restoreToWordBook, useWordBook } from '@/utils/db/word-book'
 import { formatHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
-import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 
 export default function WordBookPage() {
@@ -24,10 +24,7 @@ export default function WordBookPage() {
   const { entries, languages, language, setSelectedLanguage } = useEntryLanguage(allEntries)
 
   const close = useBackToPractice()
-  useHotkeys('esc', (e) => {
-    // The export menu closes itself on the same key.
-    if (!e.defaultPrevented) close()
-  })
+  useLeaveOnEscape(close)
 
   return (
     <PageFrame
@@ -39,9 +36,7 @@ export default function WordBookPage() {
           {entries.length > 0 && (
             <>
               <ExportButton entries={entries} />
-              <button type="button" className={PRIMARY_BUTTON} onClick={() => start(WORD_BOOK_ID, entries)}>
-                {t('wordBook.practice')}
-              </button>
+              <PracticeListButtons listId={WORD_BOOK_ID} onStart={() => start(WORD_BOOK_ID, entries)} />
             </>
           )}
         </>
@@ -59,6 +54,7 @@ export default function WordBookPage() {
       )}
 
       <EntryList
+        name="word-book"
         entries={entries}
         language={language}
         removeText={t('wordBook.remove')}

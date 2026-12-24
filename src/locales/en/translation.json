@@ -1,6 +1,6 @@
 {
   "app": {
-    "pageTitle": "Qwerty Learner — Vocabulary and typing practice for keyboard workers"
+    "pageTitle": "Qwerty Learner — Words learning and English muscle memory training software designed for keyboard workers"
   },
   "chapter": {
     "name": "Chapter {{number}}"
@@ -156,8 +156,7 @@
       "vsc": "VS Code extension",
       "donate": "Support us",
       "email": "Email",
-      "friendLinks": "Friend links",
-      "chinaMirror": "China mirror"
+      "friendLinks": "Friend links"
     }
   },
   "analysis": {
@@ -669,7 +668,6 @@
       }
     ],
     "save": "Save",
-    "slogan": "Vocabulary and typing practice for keyboard workers",
     "button": "Share your result with friends"
   },
   "speed": {
@@ -681,7 +679,9 @@
     "start": "Start",
     "pause": "Pause",
     "restart": "Restart",
-    "restarted": "Chapter restarted"
+    "restarted": "Chapter restarted",
+    "resumed": "Continuing at word {{number}}",
+    "fromBeginning": "Start over"
   },
   "dictation": {
     "hideAll": "Hide all",
@@ -693,7 +693,7 @@
   },
   "about": {
     "start": "Start practicing",
-    "slogan": "Learn words as you type",
+    "slogan": "Words learning and English muscle memory training software designed for keyboard workers",
     "freeFor": "Open source, non-profit, and free for {{days, number}} days."
   },
   "keyboard": {
@@ -759,6 +759,7 @@
     "remove": "Remove from saved words",
     "back": "Back to saved words",
     "backTo": "Back to {{name}}",
+    "goOn": "Continue",
     "practice": "Practice",
     "count_one": "{{count}} word",
     "count_other": "{{count}} words",
@@ -849,6 +850,7 @@
     "uk": "UK"
   },
   "sidebar": {
+    "pages": "My records",
     "errorBook": "Mistakes",
     "wordBook": "Saved",
     "statistics": "Stats",
