@@ -118,6 +118,25 @@ const App: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [words])
 
+  // The user went on with this chapter in another tab. Going on from the old word here would lose that place.
+  const followOtherTabRef = useRef<() => void>()
+  followOtherTabRef.current = () => {
+    if (state.isTyping || state.isFinished) return
+    const saved = getSavedProgress()
+    if (!saved) return
+    dispatch({
+      type: TypingStateActionType.SETUP_CHAPTER,
+      payload: { words: saved.words, shouldShuffle: false, initialIndex: saved.index, stats: saved.stats },
+    })
+  }
+  useEffect(() => {
+    const onStorage = ({ key }: StorageEvent) => {
+      if (key === 'chapterProgress') followOtherTabRef.current?.()
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
+
   // A layout effect, so that Enter right after the last letter does not open the next chapter first.
   useLayoutEffect(() => {
     if (!state.isFinished) return
