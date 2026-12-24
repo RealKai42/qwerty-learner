@@ -111,6 +111,23 @@ test('each chapter goes on where it was left, with its counts, and its records a
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
 
+test('a word with a mistake that is left for another chapter is not counted there', async ({ page }) => {
+  await page.goto('/')
+  await start(page)
+  await typeWords(page, 1)
+  await page.keyboard.type('0')
+  await page.waitForTimeout(400)
+  await chooseChapter(page, 2)
+  await expect.poll(async () => (await readRecords(page, 'wordRecords')).length).toBe(2)
+  await typeWords(page, 1)
+  await expect.poll(async () => (await readStorage(page, 'chapterProgress'))?.stats.wordRecordIds.length).toBeGreaterThan(0)
+  await page.waitForTimeout(300)
+  const words = await readRecords(page, 'wordRecords')
+  const { chapter, stats } = await readStorage(page, 'chapterProgress')
+  expect(chapter).toBe(1)
+  expect(stats.wordRecordIds).toEqual(words.filter((word) => word.chapter === 1).map(({ id }) => id))
+})
+
 test('the message comes only after a change of the chapter, and starting over can be taken back', async ({ page }) => {
   await page.goto('/')
   await start(page)

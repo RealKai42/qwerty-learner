@@ -8,7 +8,7 @@ type TypingProviderProps = { state: TypingState; dispatch: TypingDispatch; child
 
 /** Splits the state by how often it changes. Typing a letter must not render the header, the sidebar and the footer. */
 export default function TypingProvider({ state, dispatch, children }: TypingProviderProps) {
-  const { isTyping, startKey, isFinished, isTransVisible, isShowSkip } = state
+  const { practiceId, isTyping, startKey, isFinished, isTransVisible, isShowSkip } = state
   const { words, index } = state.chapterData
   const isSavingLastWord = isFinished && state.isSavingRecord
   const hasStarted = state.timerData.time > 0 || index > 0
@@ -19,8 +19,8 @@ export default function TypingProvider({ state, dispatch, children }: TypingProv
     [isTyping, isFinished, isTransVisible, words, isSavingLastWord],
   )
   const currentWord = useMemo(
-    () => ({ isTyping, startKey, isFinished, isTransVisible, isShowSkip, words, index, hasStarted }),
-    [isTyping, startKey, isFinished, isTransVisible, isShowSkip, words, index, hasStarted],
+    () => ({ practiceId, isTyping, startKey, isFinished, isTransVisible, isShowSkip, words, index, hasStarted }),
+    [practiceId, isTyping, startKey, isFinished, isTransVisible, isShowSkip, words, index, hasStarted],
   )
 
   return (
