@@ -1,6 +1,8 @@
 import { TypingContext } from '../../store'
 import { currentDictInfoAtom } from '@/store'
+import type { PracticeWord } from '@/store/wordBookAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
+import { getCurrentName } from '@/utils/renamedWords'
 import type { ReviewResult } from '@/utils/review'
 import { getReviewResult } from '@/utils/review'
 import { useAtomValue } from 'jotai'
@@ -19,10 +21,9 @@ export function useReviewResult(): ReviewResult | undefined {
   useEffect(() => {
     if (id !== DAILY_REVIEW_ID || isSavingRecord) return
     let isStale = false
-    getReviewResult(
-      words.map(({ name }) => name),
-      language,
-    )
+    // The words were copied when the review started, maybe before the spelling of one was corrected.
+    const names = (words as Partial<PracticeWord>[]).map(({ name = '', dict = '' }) => getCurrentName(dict, name))
+    getReviewResult(names, language)
       .then((newResult) => {
         if (!isStale) setResult(newResult)
       })

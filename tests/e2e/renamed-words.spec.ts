@@ -63,6 +63,26 @@ test('the daily review asks for the corrected word, once', async ({ browser }) =
   await expect.poll(async () => (await readRecords(page)).map(({ word }) => word)).toEqual(['achive', 'achieve', 'achieve'])
 })
 
+test('a daily review from before the correction ends as finished', async ({ browser }) => {
+  const page = await openWith(browser, { wordRecords: [current()] })
+  await page.getByRole('button', { name: '今日复习 1 词' }).click()
+  await expect.poll(() => readWord(page)).toBe('_'.repeat('achieve'.length))
+  await page.evaluate(() =>
+    ['wordBookPractice', 'dailyReview'].forEach((key) =>
+      localStorage.setItem(key, (localStorage.getItem(key) ?? '').replaceAll('"achieve"', '"achive"')),
+    ),
+  )
+  await page.reload()
+  await expect.poll(() => readWord(page)).toBe('_'.repeat('achive'.length))
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type('achive', { delay: 40 })
+  const result = page.getByRole('region', { name: '练习结果' })
+  await expect(result).toContainText('今天练了 1 词')
+  await expect(result).not.toContainText('还没复习')
+  await expect(result.getByRole('button', { name: /再复习/ })).toHaveCount(0)
+})
+
 test('a backup from before the correction adds nothing the second time', async ({ browser }) => {
   const records = [old(), old({ timeStamp: START }), current()]
   const other = await openWith(browser, { wordRecords: records, wordBook: [entry('achive', { dict: DICT })] })

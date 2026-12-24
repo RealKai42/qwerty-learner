@@ -7,7 +7,7 @@ import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
 import { isKnownWord } from '@/utils/db/known-words'
 import type { IWordRecord } from '@/utils/db/record'
-import { getCurrentName } from '@/utils/renamedWords'
+import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import { safeStorage } from '@/utils/safeStorage'
 
 /** How many words one review has. */
@@ -107,7 +107,10 @@ async function getDueWords(language: LanguageType) {
   const due = sortDueWords(Array.from(words.values()).filter(isDue))
   const started = saved.words[language]
   const startedWords = started && new Set(started)
-  return { saved, due, rest: startedWords && due.filter(({ word }) => startedWords.has(word)) }
+  // The review may have been started before the spelling of a word was corrected.
+  const isStarted = ({ word, dict }: WordSchedule) =>
+    getAllNames(word).some((name) => startedWords?.has(name) && getCurrentName(dict, name) === word)
+  return { saved, due, rest: startedWords && due.filter(isStarted) }
 }
 
 /** How many words are left for today. Once the review is done, no more words are offered until tomorrow. */

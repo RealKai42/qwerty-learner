@@ -370,7 +370,7 @@
     {
         "name": "do",
         "trans": [
-            "v.做，干"
+            "v.做，干；n.循环"
         ],
         "usphone": "du",
         "ukphone": "duː"
@@ -1128,7 +1128,7 @@
     {
         "name": "shift",
         "trans": [
-            "v.换档，移位"
+            "v.转义，换档，移位"
         ],
         "usphone": "ʃɪft",
         "ukphone": "ʃɪft"
@@ -1997,7 +1997,7 @@
     {
         "name": "numeric",
         "trans": [
-            "n.&a.数字的"
+            "n.&a.数字的，分数"
         ],
         "usphone": "nu'merɪk",
         "ukphone": "njuː'merɪk"
@@ -2037,7 +2037,7 @@
     {
         "name": "entire",
         "trans": [
-            "n.完全的；总体"
+            "a.& n.完全的；总体"
         ],
         "usphone": "ɛnˈtaɪr",
         "ukphone": "ɪn'taɪə; en-"
@@ -2084,7 +2084,7 @@
     {
         "name": "out",
         "trans": [
-            "adv.在外；向外；出去"
+            "n.&a.输出，在外"
         ],
         "usphone": "aʊt",
         "ukphone": "aʊt"
@@ -2370,7 +2370,7 @@
     {
         "name": "now",
         "trans": [
-            "n.此刻，现在"
+            "ad.& n.此刻，现在"
         ],
         "usphone": "naʊ",
         "ukphone": "naʊ"
@@ -2935,7 +2935,7 @@
     {
         "name": "release",
         "trans": [
-            "n.释放，核发；版本"
+            "vt.& n.释放，核发；版本"
         ],
         "usphone": "rɪ'lis",
         "ukphone": "rɪ'liːs"
@@ -2951,7 +2951,7 @@
     {
         "name": "recall",
         "trans": [
-            "vt.回忆；召回；撤消"
+            "vt.撤消，恢复，检索"
         ],
         "usphone": "rɪˈkɔl",
         "ukphone": "rɪ'kɔːl"
@@ -3875,8 +3875,8 @@
         "trans": [
             "n.宏命令(指令)"
         ],
-        "usphone": "'mækrɒs",
-        "ukphone": "'mækrɔs"
+        "usphone": "'mækrɔs",
+        "ukphone": "'mækrɒs"
     },
     {
         "name": "table",
@@ -4420,7 +4420,7 @@
     {
         "name": "true",
         "trans": [
-            "n.真，实，选中"
+            "a.& n.真，实，选中"
         ],
         "usphone": "tru",
         "ukphone": "truː"
@@ -6052,7 +6052,7 @@
     {
         "name": "applied",
         "trans": [
-            "a.适用的"
+            "a.适用的，外加的"
         ],
         "usphone": "əˈplaɪd",
         "ukphone": "əˈplaɪd"
@@ -7527,7 +7527,7 @@
     {
         "name": "fastback",
         "trans": [
-            "n.斜背式车身；斜背式汽车"
+            "n.快速返回"
         ],
         "usphone": "'fɑstbæk"
     },
@@ -7605,7 +7605,7 @@
     {
         "name": "trim",
         "trans": [
-            "n.修剪，微调"
+            "n.区标，微调；修剪"
         ],
         "usphone": "trɪm",
         "ukphone": "trɪm"
@@ -7906,7 +7906,7 @@
     {
         "name": "meet",
         "trans": [
-            "v.遇见；会面；符合，满足"
+            "v.“与”，符合，满足；遇见"
         ],
         "usphone": "mit",
         "ukphone": "miːt"
@@ -7970,7 +7970,7 @@
     {
         "name": "eliminate",
         "trans": [
-            "vt.除去，消除"
+            "vt.除去，消除，切断"
         ],
         "usphone": "ɪˈlɪməˌnet",
         "ukphone": "ɪ'lɪmɪneɪt"
@@ -8361,7 +8361,7 @@
     {
         "name": "derelict",
         "trans": [
-            "adj. 荒废的，被弃置的 n. 被社会遗弃的人；无家可归者"
+            "vt.中途淘汰；a.荒废的，被弃置的"
         ],
         "usphone": "ˈdɛrəˌlɪkt",
         "ukphone": "'derilikt"
@@ -8901,7 +8901,7 @@
     {
         "name": "alpha",
         "trans": [
-            "n.希腊字母,α"
+            "n.希腊字母,α，未知数"
         ],
         "usphone": "'ælfə",
         "ukphone": "'ælfə"
@@ -10162,7 +10162,7 @@
     {
         "name": "snapshot",
         "trans": [
-            "n.快照；抓拍"
+            "n.抽点打印；快照"
         ],
         "usphone": "ˈsnæpʃɑt",
         "ukphone": "'snæpʃɒt"
@@ -10389,7 +10389,7 @@
     {
         "name": "restricting",
         "trans": [
-            "n.&a.限制(的),,"
+            "n.&a.限制(的)"
         ],
         "usphone": "rɪs'trɪktɪŋ"
     },
@@ -10857,7 +10857,7 @@
     {
         "name": "touch",
         "trans": [
-            "n.按，揿，触；触觉"
+            "v.& n.按，揿，触；触觉"
         ],
         "usphone": "tʌtʃ",
         "ukphone": "tʌtʃ"
@@ -12139,7 +12139,7 @@
     {
         "name": "terminating",
         "trans": [
-            "n.终止，终结"
+            "n.终止，终结，收信"
         ],
         "usphone": "'tɜmɪneɪtɪŋ"
     },
@@ -12439,7 +12439,7 @@
     {
         "name": "turnkey",
         "trans": [
-            "adj.（工程等）可立即使用的，交钥匙的 n.监狱看守"
+            "a.（系统等）可立即使用的，交钥匙的；n.总控钥匙"
         ],
         "usphone": "ˈtɜrnki"
     },
@@ -12626,7 +12626,7 @@
     {
         "name": "cad",
         "trans": [
-            "无赖；粗鄙的人"
+            "计算机辅助设计"
         ],
         "usphone": "kæd",
         "ukphone": "kæd"
@@ -12674,7 +12674,7 @@
     {
         "name": "blast",
         "trans": [
-            "v.&n.爆炸"
+            "v.&n.清除；爆炸"
         ],
         "usphone": "blæst",
         "ukphone": "blæst"

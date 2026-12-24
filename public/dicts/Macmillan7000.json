@@ -630,7 +630,7 @@
     {
         "name": "address",
         "trans": [
-            "n. 地址；演讲；致辞；说话的技巧；称呼 vt. 演说；在……上写地址事；忙于；写姓名地址；向…致辞；与…说话；提出；处理"
+            "n. 地址；演讲；致辞；说话的技巧；称呼 vt. 演说；从事；忙于；写姓名地址；向…致辞；与…说话；提出；处理"
         ],
         "usphone": "əˈdrɛs;(for n)ˈædres; ædrɛs",
         "ukphone": "ə'dres"
@@ -1432,7 +1432,7 @@
     {
         "name": "also",
         "trans": [
-            "adv. 也；而且；同样"
+            "conj. 并且；另外 adv. 也；而且；同样"
         ],
         "usphone": "'ɔlso",
         "ukphone": "'ɔːlsəʊ"
@@ -2541,7 +2541,7 @@
             "n. 工艺品；人工制品，加工品"
         ],
         "usphone": "ˈɑːrtɪˌfækt",
-        "ukphone": "ˈɑrtɪˌfækt"
+        "ukphone": "ˈɑːtɪfækt"
     },
     {
         "name": "article",
@@ -3176,7 +3176,7 @@
     {
         "name": "August",
         "trans": [
-            "n. 八月（简写为Aug）令人敬畏的"
+            "n. 八月（简写为Aug） adj. 威严的；令人敬畏的"
         ],
         "usphone": "ɔˈgʌst",
         "ukphone": "ˈɔːɡəst"
@@ -3784,7 +3784,7 @@
     {
         "name": "bark",
         "trans": [
-            "深青棕色；毛皮；皮肤；狗叫 vt. 狗叫；尖叫；剥皮"
+            "n. 树皮；深青棕色；毛皮；皮肤；狗叫 vt. 狗叫；尖叫；剥皮"
         ],
         "usphone": "bɑrk",
         "ukphone": "bɑːrk"
@@ -5118,7 +5118,7 @@
         "trans": [
             "n. 剽窃者，借用人"
         ],
-        "usphone": "ˈbɒrəʊə(r)",
+        "usphone": "ˈbɑ:roʊə(r)",
         "ukphone": "ˈbɒrəʊə(r)"
     },
     {
@@ -6423,7 +6423,7 @@
             "[无化] 二氧化碳"
         ],
         "usphone": "ˌkɑrbən daɪˈɑksaɪd",
-        "ukphone": "ˌkɑːrbən daɪˈɒksaɪd"
+        "ukphone": "ˈkɑːbən daɪˈɒksaɪd"
     },
     {
         "name": "card",
@@ -9224,7 +9224,7 @@
     {
         "name": "cone",
         "trans": [
-            "n. 圆锥体，圆锥形；[植] 球果"
+            "n. 圆锥体，圆锥形；[植] 球果 vt. 使成锥形"
         ],
         "usphone": "kon",
         "ukphone": "kəʊn"
@@ -11002,7 +11002,7 @@
     {
         "name": "crouch",
         "trans": [
-            "n. 蹲伏屈膝 vi. 蹲伏，蜷伏；卑躬屈膝"
+            "n. 蹲伏 vt. 低头；屈膝 vi. 蹲伏，蜷伏；卑躬屈膝"
         ],
         "usphone": "kraʊtʃ",
         "ukphone": "kraʊtʃ"
@@ -11202,7 +11202,7 @@
     {
         "name": "curl",
         "trans": [
-            "n. 卷曲；卷发；螺旋状物使卷起来 vi. 卷曲；盘绕"
+            "n. 卷曲；卷发；螺旋状物 vt. 使…卷曲；使卷起来 vi. 卷曲；盘绕"
         ],
         "usphone": "kɝl",
         "ukphone": "kɜːrl"
@@ -14304,7 +14304,7 @@
     {
         "name": "dub",
         "trans": [
-            "n. 笨蛋；鼓声轻点；打击；授予称号"
+            "n. 笨蛋；鼓声 vt. 配音；轻点；打击；授予称号"
         ],
         "usphone": "dʌb",
         "ukphone": "dʌb"
@@ -19006,7 +19006,7 @@
     {
         "name": "furry",
         "trans": [
-            "盖着毛皮的；似毛皮的"
+            "adj. 毛皮的；盖着毛皮的；似毛皮的"
         ],
         "usphone": "ˈfɜri",
         "ukphone": "'fɜːri"
@@ -19354,7 +19354,7 @@
     {
         "name": "genre",
         "trans": [
-            "n. 类型；种类；体裁；样式；流派；风俗画以日常情景为主题的"
+            "n. 类型；种类；体裁；样式；流派；风俗画 adj. 风俗画的；以日常情景为主题的"
         ],
         "usphone": "'ʒɑnrə",
         "ukphone": "'ʒɑːnrə"
@@ -19602,7 +19602,7 @@
         "trans": [
             "全球变暖"
         ],
-        "usphone": "ˌɡləʊbl ˈwɔːmɪŋ",
+        "usphone": "",
         "ukphone": "ˌɡləʊbl ˈwɔːmɪŋ"
     },
     {
@@ -19804,7 +19804,7 @@
     {
         "name": "goodnight",
         "trans": [
-            "再见"
+            "int. 晚安；再见"
         ]
     },
     {
@@ -20416,7 +20416,7 @@
     {
         "name": "guts",
         "trans": [
-            "n. 内脏；飞碟游戏（比赛双方每组5人，相距15码，互相掷接飞碟）；狭道；贪食者（gut的复数） v. 取出…的内脏；毁坏…的内部；贪婪地吃（gut的第三人称单数）决心"
+            "n. 内脏；飞碟游戏（比赛双方每组5人，相距15码，互相掷接飞碟）；狭道；贪食者（gut的复数） v. 取出…的内脏；毁坏…的内部；贪婪地吃（gut的第三人称单数） n. （俚语）勇气；决心"
         ],
         "usphone": "ɡʌts",
         "ukphone": "ɡʌts"
@@ -20938,7 +20938,7 @@
         "trans": [
             "[医] 卫生保健"
         ],
-        "usphone": "helθ keə",
+        "usphone": "",
         "ukphone": "helθ keə"
     },
     {
@@ -21066,7 +21066,7 @@
     {
         "name": "hedge",
         "trans": [
-            "避免作正面答复 n. 对冲，套期保值；树篱；障碍"
+            "v. 用树篱笆围住；避免作正面答复 n. 对冲，套期保值；树篱；障碍"
         ],
         "usphone": "hɛdʒ",
         "ukphone": "hedʒ"
@@ -21502,7 +21502,7 @@
     {
         "name": "hold",
         "trans": [
-            "n. 控制；保留 vi. 支持；有效；持续 vt. 持有；拥有；保存；拘留；约束或控制局。 [ 过去式 held 过去分词 held或holden 现在分词 holding ]"
+            "n. 控制；保留 vi. 支持；有效；持续 vt. 持有；拥有；保存；拘留；约束或控制。 [ 过去式 held 过去分词 held或holden 现在分词 holding ]"
         ],
         "usphone": "hold",
         "ukphone": "həʊld"
@@ -22546,7 +22546,7 @@
     {
         "name": "Inch",
         "trans": [
-            "n. 英寸；身高；少许"
+            "n. 英寸；身高；少许 vt. 使缓慢地移动 vi. 慢慢前进"
         ],
         "usphone": "ɪntʃ",
         "ukphone": "ɪntʃ"
@@ -24058,7 +24058,7 @@
     {
         "name": "it",
         "trans": [
-            "pron. [指无生命的东西、动物、植物]它；这这；这那 pron. 指已提到或将提及的事物、活动、经验、抽象观念等 pron. 在不分性别或情况不详时指代 pron. 作无人称动词的主语，表示天气、时日、距离、状态、温度等等 abbr. 信息技术information technology"
+            "pron. [指无生命的东西、动物、植物]它；这；那 pron. 指已提到或将提及的事物、活动、经验、抽象观念等 pron. 在不分性别或情况不详时指代 pron. 作无人称动词的主语，表示天气、时日、距离、状态、温度等等 abbr. 信息技术information technology"
         ],
         "usphone": "ɪt",
         "ukphone": "ɪt"
@@ -24672,7 +24672,7 @@
     {
         "name": "kitten",
         "trans": [
-            "n. 小猫；小动物"
+            "n. 小猫；小动物 vi. 产小猫"
         ],
         "usphone": "'kɪtn",
         "ukphone": "'kɪt(ə)n"
@@ -26142,7 +26142,7 @@
     {
         "name": "loo",
         "trans": [
-            "n. 厕所，洗手间；赌金；卢牌戏（一种纸牌赌博）"
+            "n. 厕所，洗手间；赌金；卢牌戏（一种纸牌赌博） vt. 使罚赌金"
         ]
     },
     {
@@ -26276,7 +26276,7 @@
     {
         "name": "lover",
         "trans": [
-            "n. 爱人，恋人；爱好者第三者"
+            "n. 爱人，恋人；爱好者"
         ],
         "usphone": "'lʌvɚ",
         "ukphone": "'lʌvə"
@@ -28834,7 +28834,7 @@
     {
         "name": "mutter",
         "trans": [
-            "n. 咕哝；喃喃低语抱怨地说；低声含糊地说 vi. 咕哝；喃喃自语"
+            "n. 咕哝；喃喃低语 vt. 咕哝；抱怨地说；低声含糊地说 vi. 咕哝；喃喃自语"
         ],
         "usphone": "'mʌtɚ",
         "ukphone": "'mʌtə"
@@ -29705,7 +29705,7 @@
             "n. 布告栏；警告牌"
         ],
         "usphone": "ˈnoʊtɪsbɔrd",
-        "ukphone": "ˈnəʊtɪsbɔːrd"
+        "ukphone": "ˈnəʊtɪsbɔːd"
     },
     {
         "name": "notify",
@@ -32430,7 +32430,7 @@
         "trans": [
             "电话号码"
         ],
-        "usphone": "ˈfəʊn nʌmbər",
+        "usphone": "",
         "ukphone": "ˈfəʊn nʌmbə(r)"
     },
     {
@@ -35220,7 +35220,7 @@
     {
         "name": "punk",
         "trans": [
-            "n. 废物；小阿飞；年轻无知的人无用的，低劣的"
+            "n. 废物；小阿飞；年轻无知的人 adj. 朋客，崩客；无用的，低劣的"
         ],
         "usphone": "pʌŋk",
         "ukphone": "pʌŋk"
@@ -35744,7 +35744,7 @@
         "trans": [
             "n. （热带）雨林"
         ],
-        "usphone": "ˈreɪnfɒrɪst",
+        "usphone": "ˈreɪnfɔːrɪst",
         "ukphone": "ˈreɪnfɒrɪst"
     },
     {
@@ -36904,7 +36904,7 @@
         "trans": [
             "n. 遥控；遥控装置"
         ],
-        "usphone": "rɪˌməʊt kənˈtrəʊl",
+        "usphone": "",
         "ukphone": "rɪˌməʊt kənˈtrəʊl"
     },
     {
@@ -37081,7 +37081,7 @@
             "n. 报告；报导 adj. 报告的"
         ],
         "usphone": "rɪ'pɔrtɪŋ",
-        "ukphone": "rɪ'pɔrtɪŋ"
+        "ukphone": "rɪˈpɔ:tɪŋ"
     },
     {
         "name": "represent",
@@ -38752,7 +38752,7 @@
     {
         "name": "scarf",
         "trans": [
-            "n. 围巾；嵌接，嵌接处；头巾领巾用围巾围"
+            "n. 围巾；嵌接，嵌接处；头巾领巾 vt. 披嵌接；用围巾围"
         ],
         "usphone": "skɑrf",
         "ukphone": "skɑːf"
@@ -39064,7 +39064,7 @@
         "trans": [
             "搜索引擎"
         ],
-        "usphone": "ˈsɜːtʃ endʒɪn",
+        "usphone": "",
         "ukphone": "ˈsɜːtʃ endʒɪn"
     },
     {
@@ -39260,7 +39260,7 @@
     {
         "name": "select",
         "trans": [
-            "n. 被挑选者；精华 adj. 精选的；挑选出来的；极好的 vt. 挑选；选拔 vi. 挑选"
+            "n. 被挑选者adj. 精选的；挑选出来的；极好的 vt. 挑选；选拔 vi. 挑选"
         ],
         "usphone": "sə'lɛkt",
         "ukphone": "sɪ'lekt"
@@ -40200,7 +40200,7 @@
     {
         "name": "sick",
         "trans": [
-            "adj. 厌恶的；病态的；不舒服；渴望的；恶心的 ；生病的 n. 病人呕吐；追击"
+            "adj. 厌恶的；病态的；不舒服；渴望的；恶心的 ；生病的 n. 病人 vt. 使狗去咬；呕吐；追击"
         ],
         "usphone": "sɪk",
         "ukphone": "sɪk"
@@ -41180,7 +41180,7 @@
         "trans": [
             "[天] 太阳系"
         ],
-        "usphone": "ˈsəʊlə sɪstəm",
+        "usphone": "",
         "ukphone": "ˈsəʊlə sɪstəm"
     },
     {
@@ -42610,7 +42610,7 @@
     {
         "name": "strain",
         "trans": [
-            "n. 张力；拉紧；负担；扭伤；血缘 vt. 拉紧；滥用；滤去；竭力 vi. 拉紧；尽力种类"
+            "n. 张力；拉紧；负担；扭伤；血缘 vt. 拉紧；滥用；滤去；竭力 vi. 拉紧；尽力 n. （植物、动物的）品种；种类"
         ],
         "usphone": "stren",
         "ukphone": "streɪn"
@@ -42746,7 +42746,7 @@
     {
         "name": "stretch",
         "trans": [
-            "使竭尽所能；使全力以赴； n. 伸展，延伸 vi. 伸展；足够买（或支付）"
+            "vt. 伸展,张开；（大量地）使用，消耗（金钱，时间）；使竭尽所能；使全力以赴 n. 伸展，延伸 vi. 伸展；足够买（或支付）"
         ],
         "usphone": "strɛtʃ",
         "ukphone": "stretʃ"
@@ -43902,7 +43902,7 @@
     {
         "name": "swift",
         "trans": [
-            "n. 褐雨燕 adj. 快的；迅速的；敏捷的；立刻的 adv. 迅速地及以上的应用程序"
+            "n. 褐雨燕 adj. 快的；迅速的；敏捷的；立刻的 adv. 迅速地"
         ],
         "usphone": "swɪft",
         "ukphone": "swɪft"
@@ -44182,7 +44182,7 @@
     {
         "name": "tap",
         "trans": [
-            "n. 水龙头；轻打 vt. 轻敲；轻打；装上嘴子 vi. 轻拍；轻击；轻叩"
+            "n. 水龙头；轻打 vt. 轻敲；轻打；装上嘴子 vi. 轻拍；轻击；轻叩 vt. 采用，利用"
         ],
         "usphone": "tæp",
         "ukphone": "tæp"
@@ -49164,7 +49164,7 @@
     {
         "name": "wit",
         "trans": [
-            "n. 智慧；才智；智力即"
+            "n. 智慧；才智；智力 v. （古）知道；即"
         ],
         "usphone": "wɪt",
         "ukphone": "wɪt"

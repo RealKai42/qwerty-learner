@@ -71,7 +71,7 @@
   },
   {
     "name": "radio controlled",
-    "trans": ["无线电控制的；遥控的"]
+    "trans": ["塔台"]
   },
   {
     "name": "rocket",
@@ -185,7 +185,7 @@
   },
   {
     "name": "historical",
-    "trans": ["历史的；有关历史的"],
+    "trans": ["历史年代"],
     "usphone": "hɪˈstɔːrɪkl",
     "ukphone": "hɪˈstɒrɪkl"
   },
@@ -449,7 +449,7 @@
   },
   {
     "name": "bounce",
-    "trans": ["弹起；反弹"],
+    "trans": ["导出"],
     "usphone": "baʊns",
     "ukphone": "bauns"
   },
@@ -473,7 +473,7 @@
   },
   {
     "name": "production",
-    "trans": ["生产；产量"],
+    "trans": ["现场对白"],
     "usphone": "prəˈdʌkʃn",
     "ukphone": "prəˈdʌkʃn"
   },
@@ -501,7 +501,7 @@
   },
   {
     "name": "trademarked",
-    "trans": ["注册了商标的"]
+    "trans": ["商标音"]
   },
   {
     "name": "work in progress",
@@ -509,7 +509,7 @@
   },
   {
     "name": "wtf",
-    "trans": ["int. 搞什么（粗俗语，表示惊讶或不满）"]
+    "trans": ["未确认素材"]
   },
   {
     "name": "appliance",
@@ -529,7 +529,7 @@
   },
   {
     "name": "medical",
-    "trans": ["医学的；医疗的"],
+    "trans": ["医疗器械"],
     "usphone": "ˈmedɪkl",
     "ukphone": "ˈmedɪkl"
   },
@@ -591,7 +591,7 @@
   },
   {
     "name": "sea",
-    "trans": ["海；海洋"],
+    "trans": ["海鸟"],
     "usphone": "siː",
     "ukphone": "siː"
   },
@@ -599,7 +599,7 @@
     "name": "songbird",
     "trans": ["鸣鸟"],
     "usphone": "'sɔŋbɝd",
-    "ukphone": "'sɔːŋbɜːrd"
+    "ukphone": "ˈsɒŋbɜ:d"
   },
   {
     "name": "tropical",
@@ -743,7 +743,7 @@
   },
   {
     "name": "pop",
-    "trans": ["流行音乐；爆裂声"],
+    "trans": ["道具"],
     "usphone": "pɑːp",
     "ukphone": "pɒp"
   },
@@ -981,7 +981,7 @@
   },
   {
     "name": "avian",
-    "trans": ["鸟的；鸟类的"],
+    "trans": ["奇幻禽类"],
     "usphone": "ˈeɪviən",
     "ukphone": "ˈeɪviən"
   },
@@ -1017,7 +1017,7 @@
   },
   {
     "name": "ethereal",
-    "trans": ["轻飘的；超凡的；缥缈的"],
+    "trans": ["鬼魂"],
     "usphone": "ɪˈθɪriəl",
     "ukphone": "ɪˈθɪəriəl"
   },
@@ -1029,7 +1029,7 @@
   },
   {
     "name": "insectoid",
-    "trans": ["昆虫状的"]
+    "trans": ["巨型昆虫"]
   },
   {
     "name": "monster",
@@ -1049,7 +1049,7 @@
   },
   {
     "name": "source",
-    "trans": ["来源；源头"],
+    "trans": ["人声包"],
     "usphone": "sɔrs",
     "ukphone": "sɔːs"
   },
@@ -1101,7 +1101,7 @@
   },
   {
     "name": "loop group",
-    "trans": ["循环群"]
+    "trans": ["循环群杂"]
   },
   {
     "name": "panic",
@@ -1177,7 +1177,7 @@
   },
   {
     "name": "morph",
-    "trans": ["变形；渐变"],
+    "trans": ["合成器"],
     "usphone": "mɔːrf",
     "ukphone": "mɔːf"
   },
@@ -1200,7 +1200,7 @@
   {
     "name": "stinger",
     "trans": ["重音强调"],
-    "usphone": "'stɪŋə",
+    "usphone": "'stɪŋɚ",
     "ukphone": "'stɪŋə"
   },
   {
@@ -1247,13 +1247,13 @@
   },
   {
     "name": "composite",
-    "trans": ["合成的；复合材料"],
+    "trans": ["特殊材料"],
     "usphone": "kəmˈpɑːzət",
     "ukphone": "ˈkɒmpəzɪt"
   },
   {
     "name": "dungeon",
-    "trans": ["地牢"],
+    "trans": ["传统大门"],
     "usphone": "ˈdʌndʒən",
     "ukphone": "ˈdʌndʒən"
   },
@@ -1287,7 +1287,7 @@
   },
   {
     "name": "metal",
-    "trans": ["金属"],
+    "trans": ["金属门"],
     "usphone": "ˈmetl",
     "ukphone": "ˈmetl"
   },
@@ -1313,7 +1313,7 @@
   },
   {
     "name": "stone",
-    "trans": ["石头；石子"],
+    "trans": ["石门"],
     "usphone": "stoʊn",
     "ukphone": "stəʊn"
   },
@@ -1325,7 +1325,7 @@
   },
   {
     "name": "wood",
-    "trans": ["木头；木材"],
+    "trans": ["木门"],
     "usphone": "wʊd",
     "ukphone": "wʊd"
   },
@@ -1367,7 +1367,7 @@
   },
   {
     "name": "tactical",
-    "trans": ["战术的；策略上的"],
+    "trans": ["军事装备"],
     "usphone": "ˈtæktɪkl",
     "ukphone": "ˈtæktɪkl"
   },
@@ -1383,7 +1383,7 @@
   },
   {
     "name": "cloth",
-    "trans": ["布；织物"],
+    "trans": ["衣服"],
     "usphone": "klɔːθ",
     "ukphone": "klɒθ"
   },
@@ -1529,7 +1529,7 @@
   },
   {
     "name": "board",
-    "trans": ["木板；董事会；登上（船、车或飞机）"],
+    "trans": ["桌游"],
     "usphone": "bɔrd",
     "ukphone": "bɔːd"
   },
@@ -1541,7 +1541,7 @@
   },
   {
     "name": "video",
-    "trans": ["视频；录像"],
+    "trans": ["单机"],
     "usphone": "ˈvɪdioʊ",
     "ukphone": "ˈvɪdiəʊ"
   },
@@ -1645,7 +1645,7 @@
   },
   {
     "name": "mechanism",
-    "trans": ["机制；机械装置"],
+    "trans": ["机枪"],
     "usphone": "ˈmekənɪzəm",
     "ukphone": "ˈmekənɪzəm"
   },
@@ -1669,7 +1669,7 @@
   },
   {
     "name": "suppressed",
-    "trans": ["被压制的；（枪）装有消音器的"]
+    "trans": ["消音枪"]
   },
   {
     "name": "air powered",
@@ -1690,7 +1690,7 @@
   {
     "name": "burp",
     "trans": ["打嗝"],
-    "usphone": "bɜːp",
+    "usphone": "",
     "ukphone": "bɜːp"
   },
   {
@@ -1889,7 +1889,7 @@
   },
   {
     "name": "relay",
-    "trans": ["接力；转播；传递"],
+    "trans": ["传动"],
     "usphone": "ˈriːleɪ",
     "ukphone": "ˈriːleɪ"
   },
@@ -1907,7 +1907,7 @@
   },
   {
     "name": "combustion",
-    "trans": ["燃烧"],
+    "trans": ["内燃机"],
     "usphone": "kəmˈbʌstʃən",
     "ukphone": "kəmˈbʌstʃən"
   },
@@ -1929,7 +1929,7 @@
   },
   {
     "name": "presence",
-    "trans": ["出席；在场；存在"],
+    "trans": ["状态"],
     "usphone": "ˈprezns",
     "ukphone": "ˈprezns"
   },
@@ -1963,7 +1963,7 @@
   },
   {
     "name": "instrument",
-    "trans": ["乐器；仪器，工具"],
+    "trans": ["器乐"],
     "usphone": "ˈɪnstrəmənt",
     "ukphone": "ˈɪnstrəmənt"
   },
@@ -2016,7 +2016,7 @@
   {
     "name": "stinger",
     "trans": ["重击音"],
-    "usphone": "'stɪŋə",
+    "usphone": "'stɪŋɚ",
     "ukphone": "'stɪŋə"
   },
   {
@@ -2027,7 +2027,7 @@
   },
   {
     "name": "synthesized",
-    "trans": ["合成的"]
+    "trans": ["合成器"]
   },
   {
     "name": "toy",
@@ -2181,7 +2181,7 @@
   },
   {
     "name": "handle",
-    "trans": ["处理；操作；把手"],
+    "trans": ["手持噪音"],
     "usphone": "ˈhændl",
     "ukphone": "ˈhændl"
   },
@@ -2247,7 +2247,7 @@
   },
   {
     "name": "efforts",
-    "trans": ["努力；尝试"]
+    "trans": ["呼喝"]
   },
   {
     "name": "female",
@@ -2257,7 +2257,7 @@
   },
   {
     "name": "futzed",
-    "trans": ["鬼混；瞎摆弄（futz 的过去式）"]
+    "trans": ["音响化"]
   },
   {
     "name": "historical",
@@ -2403,7 +2403,7 @@
   },
   {
     "name": "siege",
-    "trans": ["围攻；包围"],
+    "trans": ["投石机"],
     "usphone": "siːdʒ",
     "ukphone": "siːdʒ"
   },
