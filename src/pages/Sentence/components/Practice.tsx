@@ -56,8 +56,10 @@ export default function Practice({ session: initialSession, sentences, readAloud
     readAloud.setCurrent(en, () => typer.word.text)
     // The other ways would give the answer away.
     if (mode === 'dictation') readAloud.readWhenAllowed(en, () => typer.line === line && readAloud.readWord(typer.word.text))
-    else if (mode === 'copy' && config.isReadAloud) readAloud.readWhenAllowed(en)
-    else readAloud.stopSentence()
+    else if (mode === 'copy' && config.isReadAloud) {
+      // The voice can fail after the user has begun to type.
+      readAloud.readWhenAllowed(en, () => typer.line === line && typer.word.position > 0 && readAloud.readWord(typer.word.text))
+    } else readAloud.stopSentence()
   }
 
   // Without a voice for sentences, each word is read as the user types it.
