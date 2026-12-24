@@ -219,6 +219,20 @@ test('the practice says when records are not saved', async ({ page }) => {
   await expect(page.getByRole('alert')).toHaveCount(0)
 })
 
+test('the practice offers no export when the browser blocks the database', async ({ page }) => {
+  await page.addInitScript(() => {
+    IDBFactory.prototype.open = () => {
+      throw new DOMException('denied', 'SecurityError')
+    }
+  })
+  await page.goto('/')
+  await start(page, 'cancel')
+  await typeWord(page, 'cancel')
+  await typeWord(page, 'explosive')
+  await expect(page.getByRole('alert')).toContainText('2 条练习记录没有保存')
+  await expect(page.getByRole('alert').getByRole('button', { name: '导出数据' })).toHaveCount(0)
+})
+
 for (const [name, breakStorage] of [
   [
     'blocked',
