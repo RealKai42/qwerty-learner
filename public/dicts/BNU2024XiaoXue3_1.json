@@ -1,0 +1,802 @@
+[
+  {
+    "name": "family",
+    "trans": [
+      "家；家庭"
+    ],
+    "usphone": "ˈfæməli",
+    "ukphone": "ˈfæməli"
+  },
+  {
+    "name": "I'm",
+    "trans": [
+      "我是（I am 的缩写）"
+    ],
+    "usphone": "aɪm",
+    "ukphone": "aɪm"
+  },
+  {
+    "name": "hello",
+    "trans": [
+      "你好；喂"
+    ],
+    "usphone": "həˈloʊ",
+    "ukphone": "həˈləʊ"
+  },
+  {
+    "name": "hi",
+    "trans": [
+      "嗨；你好"
+    ],
+    "usphone": "haɪ",
+    "ukphone": "haɪ"
+  },
+  {
+    "name": "Nice to meet you",
+    "trans": [
+      "很高兴认识你"
+    ],
+    "usphone": "naɪs tuː miːt juː",
+    "ukphone": "naɪs tuː miːt juː"
+  },
+  {
+    "name": "What's your name",
+    "trans": [
+      "你叫什么名字？"
+    ],
+    "usphone": "wʌts jʊr neɪm",
+    "ukphone": "wɒts jɔː(r) neɪm"
+  },
+  {
+    "name": "my",
+    "trans": [
+      "我的"
+    ],
+    "usphone": "maɪ",
+    "ukphone": "maɪ"
+  },
+  {
+    "name": "this",
+    "trans": [
+      "这；这个"
+    ],
+    "usphone": "ðɪs",
+    "ukphone": "ðɪs"
+  },
+  {
+    "name": "that",
+    "trans": [
+      "那；那个"
+    ],
+    "usphone": "ðæt",
+    "ukphone": "ðæt"
+  },
+  {
+    "name": "dad",
+    "trans": [
+      "爸爸"
+    ],
+    "usphone": "dæd",
+    "ukphone": "dæd"
+  },
+  {
+    "name": "mum",
+    "trans": [
+      "妈妈"
+    ],
+    "usphone": "mʌm",
+    "ukphone": "mʌm"
+  },
+  {
+    "name": "brother",
+    "trans": [
+      "哥哥；弟弟"
+    ],
+    "usphone": "ˈbrʌðər",
+    "ukphone": "ˈbrʌðə(r)"
+  },
+  {
+    "name": "sister",
+    "trans": [
+      "姐姐；妹妹"
+    ],
+    "usphone": "ˈsɪstər",
+    "ukphone": "ˈsɪstə(r)"
+  },
+  {
+    "name": "who",
+    "trans": [
+      "谁；什么人"
+    ],
+    "usphone": "huː",
+    "ukphone": "huː"
+  },
+  {
+    "name": "no",
+    "trans": [
+      "不；没有"
+    ],
+    "usphone": "noʊ",
+    "ukphone": "nəʊ"
+  },
+  {
+    "name": "come in",
+    "trans": [
+      "进来"
+    ],
+    "usphone": "kʌm ɪn",
+    "ukphone": "kʌm ɪn"
+  },
+  {
+    "name": "his",
+    "trans": [
+      "他的"
+    ],
+    "usphone": "hɪz",
+    "ukphone": "hɪz"
+  },
+  {
+    "name": "our",
+    "trans": [
+      "我们的"
+    ],
+    "usphone": "aʊr",
+    "ukphone": "aʊə(r)"
+  },
+  {
+    "name": "school",
+    "trans": [
+      "学校"
+    ],
+    "usphone": "skuːl",
+    "ukphone": "skuːl"
+  },
+  {
+    "name": "hurry up",
+    "trans": [
+      "快点；赶快"
+    ],
+    "usphone": "ˈhɜːri ʌp",
+    "ukphone": "ˈhʌri ʌp"
+  },
+  {
+    "name": "yes",
+    "trans": [
+      "是；对"
+    ],
+    "usphone": "jes",
+    "ukphone": "jes"
+  },
+  {
+    "name": "it",
+    "trans": [
+      "它"
+    ],
+    "usphone": "ɪt",
+    "ukphone": "ɪt"
+  },
+  {
+    "name": "pen",
+    "trans": [
+      "钢笔"
+    ],
+    "usphone": "pen",
+    "ukphone": "pen"
+  },
+  {
+    "name": "pencil",
+    "trans": [
+      "铅笔"
+    ],
+    "usphone": "ˈpensl",
+    "ukphone": "ˈpensl"
+  },
+  {
+    "name": "pencil case",
+    "trans": [
+      "笔袋；铅笔盒"
+    ],
+    "usphone": "ˈpensl keɪs",
+    "ukphone": "ˈpensl keɪs"
+  },
+  {
+    "name": "ruler",
+    "trans": [
+      "尺子；直尺"
+    ],
+    "usphone": "ˈruːlər",
+    "ukphone": "ˈruːlə(r)"
+  },
+  {
+    "name": "book",
+    "trans": [
+      "书；书籍"
+    ],
+    "usphone": "bʊk",
+    "ukphone": "bʊk"
+  },
+  {
+    "name": "schoolbag",
+    "trans": [
+      "书包"
+    ],
+    "usphone": "ˈskuːlbæɡ",
+    "ukphone": "ˈskuːlbæɡ"
+  },
+  {
+    "name": "Mr",
+    "trans": [
+      "先生"
+    ],
+    "usphone": "ˈmɪstər",
+    "ukphone": "ˈmɪstə(r)"
+  },
+  {
+    "name": "classroom",
+    "trans": [
+      "教室"
+    ],
+    "usphone": "ˈklæsruːm",
+    "ukphone": "ˈklɑːsruːm"
+  },
+  {
+    "name": "garden",
+    "trans": [
+      "花园；做园艺"
+    ],
+    "usphone": "ˈɡɑːrdn",
+    "ukphone": "ˈɡɑːdn"
+  },
+  {
+    "name": "playground",
+    "trans": [
+      "操场；游乐场"
+    ],
+    "usphone": "ˈpleɪɡraʊnd",
+    "ukphone": "ˈpleɪɡraʊnd"
+  },
+  {
+    "name": "teacher",
+    "trans": [
+      "老师；教师"
+    ],
+    "usphone": "ˈtiːtʃər",
+    "ukphone": "ˈtiːtʃə(r)"
+  },
+  {
+    "name": "go",
+    "trans": [
+      "去；走；开始"
+    ],
+    "usphone": "ɡoʊ",
+    "ukphone": "ɡəʊ"
+  },
+  {
+    "name": "art room",
+    "trans": [
+      "美术教室"
+    ],
+    "usphone": "ɑːrt ruːm",
+    "ukphone": "ɑːt ruːm"
+  },
+  {
+    "name": "play ping-pong",
+    "trans": [
+      "打乒乓球"
+    ],
+    "usphone": "pleɪ ˈpɪŋ pɑːŋ",
+    "ukphone": "pleɪ ˈpɪŋ pɒŋ"
+  },
+  {
+    "name": "draw a picture",
+    "trans": [
+      "画画；画一幅画"
+    ],
+    "usphone": "drɔː ə ˈpɪktʃər",
+    "ukphone": "drɔː ə ˈpɪktʃə(r)"
+  },
+  {
+    "name": "write",
+    "trans": [
+      "写；写字"
+    ],
+    "usphone": "raɪt",
+    "ukphone": "raɪt"
+  },
+  {
+    "name": "do",
+    "trans": [
+      "做；干（也用来构成疑问句和否定句）"
+    ],
+    "usphone": "duː",
+    "ukphone": "duː"
+  },
+  {
+    "name": "maths",
+    "trans": [
+      "数学"
+    ],
+    "usphone": "mæθs",
+    "ukphone": "mæθs"
+  },
+  {
+    "name": "Chinese",
+    "trans": [
+      "语文；中文；中国的；中国人的"
+    ],
+    "usphone": "ˌtʃaɪˈniːz",
+    "ukphone": "ˌtʃaɪˈniːz"
+  },
+  {
+    "name": "English",
+    "trans": [
+      "英语；英语的"
+    ],
+    "usphone": "ˈɪŋɡlɪʃ",
+    "ukphone": "ˈɪŋɡlɪʃ"
+  },
+  {
+    "name": "PE",
+    "trans": [
+      "体育（课）"
+    ],
+    "usphone": "ˌpiː ˈiː",
+    "ukphone": "ˌpiː ˈiː"
+  },
+  {
+    "name": "interesting",
+    "trans": [
+      "有趣的"
+    ],
+    "usphone": "ˈɪntrəstɪŋ",
+    "ukphone": "ˈɪntrəstɪŋ"
+  },
+  {
+    "name": "hard",
+    "trans": [
+      "困难的；努力地"
+    ],
+    "usphone": "hɑːrd",
+    "ukphone": "hɑːd"
+  },
+  {
+    "name": "not",
+    "trans": [
+      "不；没有"
+    ],
+    "usphone": "nɑːt",
+    "ukphone": "nɒt"
+  },
+  {
+    "name": "learn",
+    "trans": [
+      "学习；学会"
+    ],
+    "usphone": "lɜːrn",
+    "ukphone": "lɜːn"
+  },
+  {
+    "name": "read",
+    "trans": [
+      "阅读"
+    ],
+    "usphone": "riːd",
+    "ukphone": "riːd"
+  },
+  {
+    "name": "listen",
+    "trans": [
+      "听；倾听；听从"
+    ],
+    "usphone": "ˈlɪsn",
+    "ukphone": "ˈlɪsn"
+  },
+  {
+    "name": "sing",
+    "trans": [
+      "唱（歌）；演唱"
+    ],
+    "usphone": "sɪŋ",
+    "ukphone": "sɪŋ"
+  },
+  {
+    "name": "let",
+    "trans": [
+      "让；允许"
+    ],
+    "usphone": "let",
+    "ukphone": "let"
+  },
+  {
+    "name": "cut",
+    "trans": [
+      "切；剪；割"
+    ],
+    "usphone": "kʌt",
+    "ukphone": "kʌt"
+  },
+  {
+    "name": "stick",
+    "trans": [
+      "粘贴；木棍；拐杖"
+    ],
+    "usphone": "stɪk",
+    "ukphone": "stɪk"
+  },
+  {
+    "name": "show",
+    "trans": [
+      "展示；给……看；表演；表示"
+    ],
+    "usphone": "ʃoʊ",
+    "ukphone": "ʃəʊ"
+  },
+  {
+    "name": "friend",
+    "trans": [
+      "朋友"
+    ],
+    "usphone": "frend",
+    "ukphone": "frend"
+  },
+  {
+    "name": "look",
+    "trans": [
+      "看；看起来"
+    ],
+    "usphone": "lʊk",
+    "ukphone": "lʊk"
+  },
+  {
+    "name": "eye",
+    "trans": [
+      "眼睛"
+    ],
+    "usphone": "aɪ",
+    "ukphone": "aɪ"
+  },
+  {
+    "name": "mouth",
+    "trans": [
+      "嘴"
+    ],
+    "usphone": "maʊθ",
+    "ukphone": "maʊθ"
+  },
+  {
+    "name": "ear",
+    "trans": [
+      "耳朵"
+    ],
+    "usphone": "ɪr",
+    "ukphone": "ɪə(r)"
+  },
+  {
+    "name": "nose",
+    "trans": [
+      "鼻子"
+    ],
+    "usphone": "noʊz",
+    "ukphone": "nəʊz"
+  },
+  {
+    "name": "hair",
+    "trans": [
+      "头发"
+    ],
+    "usphone": "her",
+    "ukphone": "heə(r)"
+  },
+  {
+    "name": "big",
+    "trans": [
+      "大的"
+    ],
+    "usphone": "bɪɡ",
+    "ukphone": "bɪɡ"
+  },
+  {
+    "name": "small",
+    "trans": [
+      "小的"
+    ],
+    "usphone": "smɔːl",
+    "ukphone": "smɔːl"
+  },
+  {
+    "name": "short",
+    "trans": [
+      "短的；矮的"
+    ],
+    "usphone": "ʃɔːrt",
+    "ukphone": "ʃɔːt"
+  },
+  {
+    "name": "long",
+    "trans": [
+      "长的"
+    ],
+    "usphone": "lɔːŋ",
+    "ukphone": "lɒŋ"
+  },
+  {
+    "name": "like",
+    "trans": [
+      "喜欢；像；例如"
+    ],
+    "usphone": "laɪk",
+    "ukphone": "laɪk"
+  },
+  {
+    "name": "fruit",
+    "trans": [
+      "水果；果实"
+    ],
+    "usphone": "fruːt",
+    "ukphone": "fruːt"
+  },
+  {
+    "name": "banana",
+    "trans": [
+      "香蕉"
+    ],
+    "usphone": "bəˈnænə",
+    "ukphone": "bəˈnɑːnə"
+  },
+  {
+    "name": "orange",
+    "trans": [
+      "橙子；橙色；橙色的"
+    ],
+    "usphone": "ˈɔːrɪndʒ",
+    "ukphone": "ˈɒrɪndʒ"
+  },
+  {
+    "name": "grape",
+    "trans": [
+      "葡萄"
+    ],
+    "usphone": "ɡreɪp",
+    "ukphone": "ɡreɪp"
+  },
+  {
+    "name": "apple",
+    "trans": [
+      "苹果"
+    ],
+    "usphone": "ˈæpl",
+    "ukphone": "ˈæpl"
+  },
+  {
+    "name": "juice",
+    "trans": [
+      "果汁"
+    ],
+    "usphone": "dʒuːs",
+    "ukphone": "dʒuːs"
+  },
+  {
+    "name": "ice cream",
+    "trans": [
+      "冰激凌"
+    ],
+    "usphone": "aɪs kriːm",
+    "ukphone": "aɪs kriːm"
+  },
+  {
+    "name": "cake",
+    "trans": [
+      "蛋糕"
+    ],
+    "usphone": "keɪk",
+    "ukphone": "keɪk"
+  },
+  {
+    "name": "arm",
+    "trans": [
+      "手臂；胳膊"
+    ],
+    "usphone": "ɑːrm",
+    "ukphone": "ɑːm"
+  },
+  {
+    "name": "leg",
+    "trans": [
+      "腿"
+    ],
+    "usphone": "leɡ",
+    "ukphone": "leɡ"
+  },
+  {
+    "name": "head",
+    "trans": [
+      "头"
+    ],
+    "usphone": "hed",
+    "ukphone": "hed"
+  },
+  {
+    "name": "foot",
+    "trans": [
+      "脚（复数 feet）"
+    ],
+    "usphone": "fʊt",
+    "ukphone": "fʊt"
+  },
+  {
+    "name": "hurt",
+    "trans": [
+      "疼痛；受伤；伤害"
+    ],
+    "usphone": "hɜːrt",
+    "ukphone": "hɜːt"
+  },
+  {
+    "name": "home",
+    "trans": [
+      "家；住所；在家；到家"
+    ],
+    "usphone": "hoʊm",
+    "ukphone": "həʊm"
+  },
+  {
+    "name": "table",
+    "trans": [
+      "桌子"
+    ],
+    "usphone": "ˈteɪbl",
+    "ukphone": "ˈteɪbl"
+  },
+  {
+    "name": "bed",
+    "trans": [
+      "床"
+    ],
+    "usphone": "bed",
+    "ukphone": "bed"
+  },
+  {
+    "name": "chair",
+    "trans": [
+      "椅子"
+    ],
+    "usphone": "tʃer",
+    "ukphone": "tʃeə(r)"
+  },
+  {
+    "name": "clean",
+    "trans": [
+      "干净的；打扫"
+    ],
+    "usphone": "kliːn",
+    "ukphone": "kliːn"
+  },
+  {
+    "name": "desk",
+    "trans": [
+      "书桌；课桌"
+    ],
+    "usphone": "desk",
+    "ukphone": "desk"
+  },
+  {
+    "name": "welcome",
+    "trans": [
+      "欢迎"
+    ],
+    "usphone": "ˈwelkəm",
+    "ukphone": "ˈwelkəm"
+  },
+  {
+    "name": "where",
+    "trans": [
+      "在哪里；去哪里"
+    ],
+    "usphone": "wer",
+    "ukphone": "weə(r)"
+  },
+  {
+    "name": "he",
+    "trans": [
+      "他"
+    ],
+    "usphone": "hiː",
+    "ukphone": "hiː"
+  },
+  {
+    "name": "kitchen",
+    "trans": [
+      "厨房"
+    ],
+    "usphone": "ˈkɪtʃɪn",
+    "ukphone": "ˈkɪtʃɪn"
+  },
+  {
+    "name": "bedroom",
+    "trans": [
+      "卧室"
+    ],
+    "usphone": "ˈbedruːm",
+    "ukphone": "ˈbedruːm"
+  },
+  {
+    "name": "bathroom",
+    "trans": [
+      "浴室；卫生间"
+    ],
+    "usphone": "ˈbæθruːm",
+    "ukphone": "ˈbɑːθruːm"
+  },
+  {
+    "name": "living room",
+    "trans": [
+      "客厅；起居室"
+    ],
+    "usphone": "ˈlɪvɪŋ ruːm",
+    "ukphone": "ˈlɪvɪŋ ruːm"
+  },
+  {
+    "name": "toy",
+    "trans": [
+      "玩具"
+    ],
+    "usphone": "tɔɪ",
+    "ukphone": "tɔɪ"
+  },
+  {
+    "name": "a",
+    "trans": [
+      "一（个、件等）"
+    ],
+    "usphone": "ə",
+    "ukphone": "ə"
+  },
+  {
+    "name": "an",
+    "trans": [
+      "一（个、件等，用在元音音素前）"
+    ],
+    "usphone": "ən",
+    "ukphone": "ən"
+  },
+  {
+    "name": "doll",
+    "trans": [
+      "玩偶；玩具娃娃"
+    ],
+    "usphone": "dɑːl",
+    "ukphone": "dɒl"
+  },
+  {
+    "name": "robot",
+    "trans": [
+      "机器人"
+    ],
+    "usphone": "ˈroʊbɑːt",
+    "ukphone": "ˈrəʊbɒt"
+  },
+  {
+    "name": "car",
+    "trans": [
+      "小汽车；轿车"
+    ],
+    "usphone": "kɑːr",
+    "ukphone": "kɑː(r)"
+  },
+  {
+    "name": "ball",
+    "trans": [
+      "球"
+    ],
+    "usphone": "bɔːl",
+    "ukphone": "bɔːl"
+  },
+  {
+    "name": "train",
+    "trans": [
+      "火车；训练"
+    ],
+    "usphone": "treɪn",
+    "ukphone": "treɪn"
+  }
+]

@@ -28,7 +28,8 @@
     "课外词汇": "Extracurricular",
     "通用": "General",
     "机考SAT": "Digital SAT",
-    "真题词汇": "Past papers"
+    "真题词汇": "Past papers",
+    "沪教版": "Shanghai Education"
   },
   "dictionaries": {
     "926": {
@@ -1236,6 +1237,102 @@
       "name": "High Compulsory 3",
       "description": "Yilin Senior High Compulsory 3"
     },
+    "yilin-2024-san1": {
+      "name": "Yilin Grade 3 Vol. 1 (new)",
+      "description": "Yilin Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "yilin-2024-san2": {
+      "name": "Yilin Grade 3 Vol. 2 (new)",
+      "description": "Yilin Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "yilin-2024-si1": {
+      "name": "Yilin Grade 4 Vol. 1 (new)",
+      "description": "Yilin Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "yilin-2024-si2": {
+      "name": "Yilin Grade 4 Vol. 2 (new)",
+      "description": "Yilin Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "yilin-2024-wu1": {
+      "name": "Yilin Grade 5 Vol. 1 (new)",
+      "description": "Yilin Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "yilin-2024-liu1": {
+      "name": "Yilin Grade 6 Vol. 1 (new)",
+      "description": "Yilin Grade 6 Vol. 1, new edition from autumn 2026"
+    },
+    "hujiao-2024-san1": {
+      "name": "Shanghai Education Grade 3 Vol. 1 (new)",
+      "description": "Shanghai Education Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "hujiao-2024-san2": {
+      "name": "Shanghai Education Grade 3 Vol. 2 (new)",
+      "description": "Shanghai Education Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "hujiao-2024-si1": {
+      "name": "Shanghai Education Grade 4 Vol. 1 (new)",
+      "description": "Shanghai Education Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "hujiao-2024-si2": {
+      "name": "Shanghai Education Grade 4 Vol. 2 (new)",
+      "description": "Shanghai Education Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "hujiao-2024-wu1": {
+      "name": "Shanghai Education Grade 5 Vol. 1 (new)",
+      "description": "Shanghai Education Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "hujiao-2024-liu1": {
+      "name": "Shanghai Education Grade 6 Vol. 1 (new)",
+      "description": "Shanghai Education Grade 6 Vol. 1, new edition from autumn 2026"
+    },
+    "bnu-2024-san1": {
+      "name": "BNU Grade 3 Vol. 1 (new)",
+      "description": "BNU Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "bnu-2024-san2": {
+      "name": "BNU Grade 3 Vol. 2 (new)",
+      "description": "BNU Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "bnu-2024-si1": {
+      "name": "BNU Grade 4 Vol. 1 (new)",
+      "description": "BNU Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "bnu-2024-si2": {
+      "name": "BNU Grade 4 Vol. 2 (new)",
+      "description": "BNU Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "bnu-2024-wu1": {
+      "name": "BNU Grade 5 Vol. 1 (new)",
+      "description": "BNU Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "bnu-2024-liu1": {
+      "name": "BNU Grade 6 Vol. 1 (new)",
+      "description": "BNU Grade 6 Vol. 1, new edition from autumn 2026"
+    },
+    "fltrp-2024-san1": {
+      "name": "FLTRP Grade 3 Vol. 1 (new)",
+      "description": "FLTRP (editor Sun Youzhong) Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "fltrp-2024-san2": {
+      "name": "FLTRP Grade 3 Vol. 2 (new)",
+      "description": "FLTRP (editor Sun Youzhong) Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "fltrp-2024-si1": {
+      "name": "FLTRP Grade 4 Vol. 1 (new)",
+      "description": "FLTRP (editor Sun Youzhong) Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "fltrp-2024-si2": {
+      "name": "FLTRP Grade 4 Vol. 2 (new)",
+      "description": "FLTRP (editor Sun Youzhong) Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "fltrp-2024-wu1": {
+      "name": "FLTRP Grade 5 Vol. 1 (new)",
+      "description": "FLTRP (editor Sun Youzhong) Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "fltrp-2024-liu1": {
+      "name": "FLTRP Grade 6 Vol. 1 (new)",
+      "description": "FLTRP (editor Sun Youzhong) Grade 6 Vol. 1, new edition from autumn 2026"
+    },
     "Yilin4_2": {
       "name": "Yilin Grade 4 Vol. 2",
       "description": "Yilin Grade 4 Vol. 2"
@@ -1781,7 +1878,6 @@
     "译林版 新教材": "Yilin, new edition",
     "外研版 新教材": "FLTRP, new edition",
     "上海 新教材": "Shanghai, new edition",
-    "译林版": "Yilin",
     "三年级起点": "From grade 3",
     "一年级起点": "From grade 1",
     "九年级": "Grade 9",
@@ -1890,6 +1986,9 @@
     "九上": "9A",
     "九下": "9B",
     "日语单词": "Japanese words",
-    "日语高频单词": "Frequent Japanese words"
+    "日语高频单词": "Frequent Japanese words",
+    "译林版 旧版": "Yilin, old edition",
+    "沪教版 新教材": "Shanghai Education, new edition",
+    "三年级起点，孙有中主编": "From grade 3, editor Sun Youzhong"
   }
 }
