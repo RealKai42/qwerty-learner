@@ -326,12 +326,12 @@ test('the details of a mistake are closed on the next visit', async ({ page }) =
   await makeMistakes(page, [1])
   await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByText('cancel', { exact: true }).click()
-  await expect(page.getByRole('region', { name: /cancel/ })).toBeVisible()
+  await expect(page.getByRole('dialog', { name: /cancel/ })).toBeVisible()
   await page.goBack()
   await expect.poll(() => readWord(page)).not.toBe('')
   await page.getByRole('link', { name: '查看错题本' }).click()
   await expect(page.getByText('cancel', { exact: true })).toBeVisible()
-  await expect(page.getByRole('region', { name: /cancel/ })).toHaveCount(0)
+  await expect(page.getByRole('dialog', { name: /cancel/ })).toHaveCount(0)
 })
 
 test('skipping every word is not called all correct, and closing the results does not start the time', async ({ page }) => {

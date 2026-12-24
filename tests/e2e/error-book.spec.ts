@@ -80,7 +80,7 @@ test('practices the mistakes of all dictionaries in the order of the list', asyn
   await expect(page.getByRole('listitem')).toHaveCount(4)
   await startButton(page).click()
 
-  await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '错题本', exact: true })).toBeVisible()
   await startTyping(page, 'numerous')
   await page.keyboard.type('x')
   await page.waitForTimeout(400)
@@ -122,7 +122,7 @@ test('splits many mistakes into chapters, and continues after a refresh', async 
 
   // A new practice starts over.
   await page.getByRole('link', { name: '查看错题本' }).click()
-  await startButton(page).click()
+  await page.getByRole('button', { name: '重新开始' }).click()
   await expect(page.getByRole('button', { name: '第 1 章' })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe(words[0])
 })
@@ -167,7 +167,7 @@ test('stays on the page when a dictionary fails to load, and can try again', asy
 
   await page.unroute('**/dicts/CET4_T.json')
   await startButton(page).click()
-  await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '错题本', exact: true })).toBeVisible()
 })
 
 test('leaving while the words load cancels the practice', async ({ page }) => {
@@ -199,7 +199,7 @@ test('goes back to the chapter from before a review, also after the word book', 
 
   await page.getByRole('link', { name: '查看生词本' }).click()
   await startButton(page).click()
-  await expect(page.getByRole('link', { name: '生词本' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '生词本', exact: true })).toBeVisible()
   await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByRole('button', { name: '回到 CET-6 第 5 章' }).click()
   await expect(page.getByRole('link', { name: 'CET-6' })).toBeVisible()

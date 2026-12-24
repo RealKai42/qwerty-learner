@@ -1,10 +1,10 @@
 import Loading, { LoadingUI } from './Loading'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
-import { usePracticePath } from '@/hooks/useBackToPractice'
+import { useBackToPractice, usePracticePath } from '@/hooks/useBackToPractice'
 import type { ReactNode } from 'react'
 import { Component } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useLocation, useNavigate } from 'react-router-dom'
+import { useLocation } from 'react-router-dom'
 
 const RELOADED_AT_KEY = 'pageReloadedAt'
 /** A page that fails again this soon after a reload is not fixed by another one, in milliseconds. */
@@ -73,7 +73,7 @@ class Boundary extends Component<BoundaryProps, BoundaryState> {
 function PageError({ isInShell }: { isInShell: boolean }) {
   const { t } = useTranslation()
   const { pathname } = useLocation()
-  const navigate = useNavigate()
+  const goBack = useBackToPractice()
   const practicePath = usePracticePath()
   return (
     <div
@@ -87,7 +87,7 @@ function PageError({ isInShell }: { isInShell: boolean }) {
           {t('common.reload')}
         </button>
         {pathname !== practicePath && (
-          <button type="button" className={OUTLINE_BUTTON} onClick={() => navigate(practicePath)}>
+          <button type="button" className={OUTLINE_BUTTON} onClick={goBack}>
             {t('common.backToPractice')}
           </button>
         )}

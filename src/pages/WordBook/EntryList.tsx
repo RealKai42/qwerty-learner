@@ -1,5 +1,6 @@
 import WordBookRow from './WordBookRow'
 import UndoToast from '@/components/UndoToast'
+import { usePageMemory, useScrollMemory } from '@/hooks/usePageMemory'
 import Pagination, { ITEM_PER_PAGE } from '@/pages/ErrorBook/Pagination'
 import type { LanguageType } from '@/typings'
 import type { IWordBookEntry } from '@/utils/db/record'
@@ -17,6 +18,8 @@ export function useEntryLanguage(allEntries: IWordBookEntry[] | null | undefined
 }
 
 type EntryListProps = {
+  /** Remembers the place in the list by this name. */
+  name: string
   entries: IWordBookEntry[]
   language: LanguageType | undefined
   /** The name of the button that removes a word. */
@@ -28,13 +31,14 @@ type EntryListProps = {
 }
 
 /** The pages of a word list. A removed word can be put back for a while. */
-export default function EntryList({ entries, language, removeText, getRemovedText, onRemove, onRestore }: EntryListProps) {
+export default function EntryList({ name, entries, language, removeText, getRemovedText, onRemove, onRestore }: EntryListProps) {
   // Another language starts at its first page.
-  const [selected, setSelected] = useState({ language, page: 1 })
+  const [selected, setSelected] = usePageMemory(`${name}/page`, { language, page: 1 })
   const setPage = (page: number) => setSelected({ language, page })
   const totalPages = Math.max(Math.ceil(entries.length / ITEM_PER_PAGE), 1)
   // Removing the last word of the last page leaves that page.
   const page = Math.min(selected.language === language ? selected.page : 1, totalPages)
+  const scrollRef = useScrollMemory<HTMLUListElement>(name, `${language}-${page}`)
   const pageEntries = entries.slice((page - 1) * ITEM_PER_PAGE, page * ITEM_PER_PAGE)
 
   const [removed, setRemoved] = useState<{ name: string; entries: IWordBookEntry[] }>()
@@ -61,7 +65,9 @@ export default function EntryList({ entries, language, removeText, getRemovedTex
           {/* The key returns to the top when the page changes. */}
           <ul
             key={`${language}-${page}`}
-            className="customized-scrollbar -mx-2.5 mt-5 flex-1 select-text divide-y divide-gray-200 overflow-y-auto border-t border-gray-200 dark:divide-gray-800 dark:border-gray-800"
+            ref={scrollRef}
+            tabIndex={-1}
+            className="customized-scrollbar -mx-2.5 mt-5 flex-1 select-text divide-y divide-gray-200 overflow-y-auto border-t border-gray-200 outline-none dark:divide-gray-800 dark:border-gray-800"
           >
             {pageEntries.map((entry) => (
               <WordBookRow key={`${entry.name}-${entry.notation}`} entry={entry} removeText={removeText} onRemove={() => remove(entry)} />

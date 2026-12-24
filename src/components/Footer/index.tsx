@@ -3,7 +3,7 @@ import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
 import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
-import { usePracticePath } from '@/hooks/useBackToPractice'
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
@@ -37,7 +37,7 @@ const Footer: React.FC = () => {
   const [infoPanelState, setInfoPanelState] = useAtom(infoPanelStateAtom)
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const navigate = useNavigate()
-  const practicePath = usePracticePath()
+  const nextPageState = useNextPageState()
 
   // Going back in the browser leaves the page with its panel. The next page must not open with it.
   useEffect(() => () => setInfoPanelState({ vsc: false, community: false, redBook: false }), [setInfoPanelState])
@@ -128,7 +128,7 @@ const Footer: React.FC = () => {
 
       <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
         <div className="flex items-center gap-0.5">
-          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={() => navigate('/about')} />
+          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={() => navigate('/about', { state: nextPageState })} />
           <FooterIcon
             name="GitHub"
             icon={IconGithub}
@@ -148,7 +148,7 @@ const Footer: React.FC = () => {
           <FooterIcon
             name={t('footer.links.friendLinks')}
             icon={IconLink}
-            onClick={() => navigate('/friend-links', { state: { from: practicePath } })}
+            onClick={() => navigate('/friend-links', { state: nextPageState })}
           />
         </div>
         <a className={TEXT_LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">

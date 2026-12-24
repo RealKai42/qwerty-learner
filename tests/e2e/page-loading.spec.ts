@@ -107,7 +107,7 @@ test('a phone gets its own page', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
   await expect(page).toHaveURL(/mobile/)
-  await expect(page.getByRole('heading', { name: '一边打字，一边背单词', level: 1 })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件', level: 1 })).toBeVisible()
 })
 
 test('an old browser gets the features it lacks, and a new one does not download them', async ({ page }) => {

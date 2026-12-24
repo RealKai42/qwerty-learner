@@ -143,7 +143,7 @@ test('the word book and a review do not lose the place from before them', async 
   // From the word book to another dictionary.
   await page.getByRole('link', { name: '查看生词本' }).click()
   await page.getByRole('button', { name: '开始练习' }).click()
-  await expect(page.getByRole('link', { name: '生词本' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '生词本', exact: true })).toBeVisible()
   await openDictionary(page, 'CET-6')
   await chapterButton(page, 4).click()
   await openDictionary(page, 'CET-4')
@@ -169,9 +169,9 @@ test('the word book and a review do not lose the place from before them', async 
 
 test('switching between the error book, a review, the word book, and dictionaries keeps every place', async ({ page }) => {
   const startPractice = async (list: string) => {
-    await page.getByRole('button', { name: `查看${list}` }).click()
+    await page.getByRole('link', { name: `查看${list}` }).click()
     await page.getByRole('button', { name: '开始练习' }).click()
-    await expect(page.getByRole('link', { name: list })).toBeVisible()
+    await expect(page.getByRole('link', { name: list, exact: true })).toBeVisible()
     await expect(page.getByText(/按任意键/)).toBeVisible()
   }
   await setStorage(page, { currentChapter: 6 })
@@ -194,7 +194,7 @@ test('switching between the error book, a review, the word book, and dictionarie
   await startPractice('错题本')
   const secondMistake = await typeWords(page, 1)
   await reload(page)
-  await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '错题本', exact: true })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe(secondMistake)
 
   await startPractice('生词本')

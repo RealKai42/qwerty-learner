@@ -277,7 +277,7 @@ test('the calendar opens a day, first the last one with practice', async ({ page
   await page.keyboard.press('ArrowUp')
   await page.keyboard.press('ArrowUp')
   await expect(detail).toContainText('1 个单词')
-  // Enter leaves the page, but not from the calendar.
+  // Enter does nothing in the calendar.
   await page.keyboard.press('Enter')
   await page.waitForTimeout(300)
   await expect(detail).toBeVisible()
@@ -324,7 +324,6 @@ test('the words with mistakes can be practiced from here', async ({ page }) => {
   ])
   const button = page.getByRole('button', { name: '练这 2 个词' })
   await button.focus()
-  // Enter leaves the page, but not from a button.
   await page.keyboard.press('Enter')
   await expect.poll(() => readWord(page)).toBe('explosive')
 })

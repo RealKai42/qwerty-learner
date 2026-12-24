@@ -6,7 +6,7 @@ test.describe('with an English browser', () => {
   test('shows the interface in English', async ({ page }) => {
     await page.goto('/')
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
-    await expect(page).toHaveTitle(/Vocabulary and typing practice/)
+    await expect(page).toHaveTitle(/Words learning and English muscle memory training software/)
     await expect(page.getByText('Press any key to start')).toBeVisible()
     await expect(page.getByRole('button', { name: 'Chapter 1', exact: true })).toBeVisible()
 
@@ -64,11 +64,11 @@ test('saves and practices words in English', async ({ page }) => {
   await expect.poll(() => readWord(page)).toBe('cancel')
   await page.keyboard.press('Enter')
   await page.getByRole('button', { name: 'Save word', exact: true }).click()
-  await page.getByRole('button', { name: 'View saved words' }).click()
+  await page.getByRole('link', { name: 'View saved words' }).click()
   await expect(page.getByRole('heading', { name: 'Saved words' })).toBeVisible()
   await expect(page.getByText('1 word', { exact: true })).toBeVisible()
   await page.getByRole('button', { name: 'Practice', exact: true }).click()
-  await expect(page.getByRole('link', { name: 'Saved words' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Saved words', exact: true })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
 

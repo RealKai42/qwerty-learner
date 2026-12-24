@@ -3,7 +3,7 @@ import ExportButton from './ExportButton'
 import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import PracticeListButtons from '@/components/PracticeListButtons'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useListPractice } from '@/hooks/useListPractice'
@@ -36,9 +36,7 @@ export default function WordBookPage() {
           {entries.length > 0 && (
             <>
               <ExportButton entries={entries} />
-              <button type="button" className={PRIMARY_BUTTON} onClick={() => start(WORD_BOOK_ID, entries)}>
-                {t('wordBook.practice')}
-              </button>
+              <PracticeListButtons listId={WORD_BOOK_ID} onStart={() => start(WORD_BOOK_ID, entries)} />
             </>
           )}
         </>
@@ -56,6 +54,7 @@ export default function WordBookPage() {
       )}
 
       <EntryList
+        name="word-book"
         entries={entries}
         language={language}
         removeText={t('wordBook.remove')}

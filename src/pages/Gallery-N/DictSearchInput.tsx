@@ -36,9 +36,8 @@ const DictSearchInput = forwardRef<HTMLInputElement, DictSearchInputProps>(funct
       value ? onClear() : onClose()
     } else if (event.key === 'Enter') {
       event.preventDefault()
-      // A held Enter must not leave the page that it has just opened.
-      if (event.repeat) return
-      hasSearchText(value) ? onOpenFirst() : onClose()
+      // A held Enter must not press the first result over and over.
+      if (!event.repeat && hasSearchText(value)) onOpenFirst()
     } else if (event.key === 'ArrowDown' && hasSearchText(value)) {
       event.preventDefault()
       onMoveToResults()

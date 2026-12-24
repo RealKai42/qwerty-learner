@@ -1,4 +1,4 @@
-import { usePracticePath } from '@/hooks/useBackToPractice'
+import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { AnalysisPage, ErrorBookPage, SentencePage, WordBookPage } from '@/pages'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import type { ComponentType, ReactNode } from 'react'
@@ -58,8 +58,9 @@ const PRACTICE_SUBPAGES = ['/gallery', '/known-words']
  */
 export default function PracticeSidebar({ children }: { children?: ReactNode }) {
   const { t } = useTranslation()
-  const { pathname } = useLocation()
+  const { pathname, state } = useLocation()
   const practicePath = usePracticePath()
+  const nextPageState = useNextPageState()
 
   return (
     <div className="absolute inset-y-0 left-0 z-20 flex w-12 flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 [scrollbar-width:none] lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
@@ -85,8 +86,8 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
             text={t(text)}
             label={t(label)}
             current={pathname === path ? 'page' : undefined}
-            // The page that opens leads back to this practice.
-            state={{ from: practicePath }}
+            // The page that opens leads back to this practice. The page on show keeps its own way.
+            state={pathname === path ? state : nextPageState}
             preload={preload}
             onClick={pathname === path ? undefined : record}
           />

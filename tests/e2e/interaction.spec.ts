@@ -1,0 +1,215 @@
+import { type Page, expect, readWord, test } from './setup'
+
+const practiceLink = (page: Page, name: string) => page.getByRole('navigation', { name: '练习内容' }).getByRole('link', { name })
+const title = (page: Page, name: string) => page.getByRole('heading', { name, exact: true })
+
+async function makeMistakes(page: Page, count: number) {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  for (let i = 0; i < count; i += 1) {
+    const word = await readWord(page)
+    await page.keyboard.type(word[0] === 'z' ? 'q' : 'z')
+    await page.waitForTimeout(400)
+    await page.keyboard.type(word, { delay: 50 })
+    await expect.poll(() => readWord(page)).not.toBe(word)
+  }
+}
+
+test('Esc closes a panel of the footer and leaves the page open', async ({ page }) => {
+  for (const [path, name] of [
+    ['/analysis', '数据统计'],
+    ['/error-book', '错题本'],
+    ['/word-book', '生词本'],
+    ['/known-words', '熟词'],
+    ['/friend-links', '友情链接'],
+    ['/gallery', '词库'],
+  ]) {
+    await page.goto(path)
+    await expect(title(page, name)).toBeVisible()
+    for (const panel of await page.locator('footer button').all()) {
+      const label = await panel.getAttribute('aria-label')
+      if (label?.startsWith('关于') || label === '友情链接') continue
+      await panel.click()
+      await expect(page.getByRole('dialog')).toHaveCount(1)
+      await page.waitForTimeout(350)
+      await page.keyboard.press('Escape')
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+      await expect(page).toHaveURL(new RegExp(`${path}$`))
+    }
+    await page.keyboard.press('Escape')
+    await expect(page).toHaveURL(/4173\/$/)
+  }
+})
+
+test('the details of a mistake keep the focus, and give it back', async ({ page }) => {
+  await makeMistakes(page, 2)
+  await page.getByRole('link', { name: '查看错题本' }).click()
+  const row = page.getByRole('button', { name: /cancel/ }).first()
+  await row.focus()
+  await page.keyboard.press('Enter')
+  const dialog = page.getByRole('dialog', { name: /cancel/ })
+  await expect(dialog).toBeVisible()
+  for (let i = 0; i < 8; i += 1) {
+    await page.keyboard.press('Tab')
+    expect(await dialog.evaluate((element) => element.contains(document.activeElement))).toBe(true)
+  }
+  await page.keyboard.press('ArrowRight')
+  await expect(page.getByRole('dialog', { name: /explosive/ })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(title(page, '错题本')).toBeVisible()
+  await expect(row).toBeFocused()
+})
+
+test('closing a page goes back in the history, and never out of the site', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const length = await page.evaluate(() => history.length)
+  await page.getByRole('link', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看数据统计' }).click()
+  await expect(title(page, '数据统计')).toBeVisible()
+  await page.reload()
+  await expect(title(page, '数据统计')).toBeVisible()
+  await page.goBack()
+  await expect(title(page, '错题本')).toBeVisible()
+  await page.goForward()
+  await expect(title(page, '数据统计')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  // The practice is in its old place, so a new page takes the place of the closed ones.
+  await page.getByRole('link', { name: '查看生词本' }).click()
+  await expect(title(page, '生词本')).toBeVisible()
+  expect(await page.evaluate(() => history.length)).toBe(length + 1)
+  await page.getByRole('button', { name: '返回练习' }).click()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+
+  // With an address that was typed in, and in a new tab, there is nothing to go back to.
+  const context = page.context()
+  const tab = await context.newPage()
+  await tab.goto('/analysis')
+  await expect(title(tab, '数据统计')).toBeVisible()
+  await tab.getByRole('link', { name: '查看错题本' }).click()
+  await tab.keyboard.press('Escape')
+  await expect(tab).toHaveURL(/4173\/$/)
+  await tab.close()
+  const [opened] = await Promise.all([
+    context.waitForEvent('page'),
+    page.getByRole('link', { name: '查看错题本' }).click({ modifiers: ['ControlOrMeta'] }),
+  ])
+  await expect(title(opened, '错题本')).toBeVisible()
+  await opened.keyboard.press('Escape')
+  await expect(opened).toHaveURL(/4173\/$/)
+})
+
+test('the introduction and the links lead back to the sentences', async ({ page }) => {
+  await page.goto('/sentences')
+  for (const name of ['关于 Qwerty Learner', '友情链接']) {
+    await page.locator('footer').getByRole('button', { name }).click()
+    await expect(page).toHaveURL(/about|friend-links/)
+    await expect(page.getByRole('heading', { level: 1, name: /友情链接|键盘工作者/ })).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page).toHaveURL(/\/sentences$/)
+  }
+})
+
+test('the back button of the browser only closes an open dictionary', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('link', { name: 'CET-4' }).click()
+  await page.getByRole('button', { name: /^CET-6 六级/ }).click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.goBack()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(title(page, '词库')).toBeVisible()
+  await page.getByRole('button', { name: /^CET-6 六级/ }).click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await page.waitForTimeout(300)
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/4173\/$/)
+})
+
+test('Enter does not leave a page', async ({ page }) => {
+  for (const [path, name] of [
+    ['/analysis', '数据统计'],
+    ['/gallery', '词库'],
+    ['/error-book', '错题本'],
+  ]) {
+    await page.goto(path)
+    await expect(title(page, name)).toBeVisible()
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(200)
+    await expect(page).toHaveURL(new RegExp(`${path}$`))
+  }
+})
+
+test('with the keyboard, the sidebar opens a page, and typing still goes to the word', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const isOn = (name: string) => page.getByRole('link', { name }).evaluate((element) => element === document.activeElement)
+  const goTo = async (name: string) => {
+    for (let i = 0; i < 40 && !(await isOn(name)); i += 1) await page.keyboard.press('Tab')
+    expect(await isOn(name)).toBe(true)
+  }
+  await goTo('查看数据统计')
+  await page.keyboard.press('Enter')
+  await expect(title(page, '数据统计')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+
+  // The practice takes the focus from the link with the first key, and Tab shows the answer again.
+  await goTo('查看数据统计')
+  await page.keyboard.press('c')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await expect(page.locator('body')).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(page.locator('body')).toBeFocused()
+  await page.keyboard.type('cancel', { delay: 50 })
+  await expect.poll(() => readWord(page)).toBe('explosive')
+})
+
+test('the practice of the mistakes leads back to the dictionary, and can go on from the error book', async ({ page }) => {
+  await makeMistakes(page, 3)
+  await page.getByRole('link', { name: '查看错题本' }).click()
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect(page.locator('header').getByRole('button', { name: /^回到 CET-4/ })).toBeVisible()
+  await page.keyboard.press('Enter')
+  const word = await readWord(page)
+  await page.keyboard.type(word, { delay: 50 })
+  await expect.poll(() => readWord(page)).not.toBe(word)
+  const next = await readWord(page)
+
+  await page.getByRole('link', { name: '查看错题本' }).click()
+  await page.getByRole('button', { name: '继续练习' }).click()
+  await expect.poll(() => readWord(page)).toBe(next)
+  await page.getByRole('link', { name: '查看错题本' }).click()
+  await page.getByRole('button', { name: '重新开始' }).click()
+  await expect.poll(() => readWord(page)).toBe(word)
+
+  await page
+    .locator('header')
+    .getByRole('button', { name: /^回到 CET-4/ })
+    .click()
+  await expect(page.locator('header').getByRole('link', { name: 'CET-4' })).toBeVisible()
+  await page.getByRole('link', { name: '查看错题本' }).click()
+  await expect(page.getByRole('button', { name: '开始练习' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '继续练习' })).toBeHidden()
+})
+
+test('the statistics scroll with the keys, and stay where they were', async ({ page }) => {
+  await makeMistakes(page, 2)
+  await page.setViewportSize({ width: 1280, height: 480 })
+  await page.getByRole('link', { name: '查看数据统计' }).click()
+  await expect(page.getByText(/练过 \d 个单词/)).toBeVisible()
+  await expect(page).toHaveTitle('数据统计 · Qwerty Learner')
+  const readTop = () => page.locator('.customized-scrollbar').evaluate((element) => element.scrollTop)
+  await page.keyboard.press('PageDown')
+  await expect.poll(readTop).toBeGreaterThan(100)
+  await page.waitForTimeout(500)
+  const top = await readTop()
+  await practiceLink(page, '单词').click()
+  await expect(page).toHaveTitle(/^Qwerty Learner/)
+  await page.getByRole('link', { name: '查看数据统计' }).click()
+  await expect.poll(readTop).toBe(top)
+})

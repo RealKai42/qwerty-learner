@@ -5,7 +5,7 @@ import UndoToast from '@/components/UndoToast'
 import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, randomConfigAtom } from '@/store'
-import { isDialogOpen } from '@/utils/hotkeys'
+import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useState } from 'react'
@@ -59,7 +59,12 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
   useHotkeys(
     'enter',
     onToggleIsTyping,
-    { enabled: !state.isFinished, enableOnFormTags: true, preventDefault: true, ignoreEventWhen: isDialogOpen },
+    {
+      enabled: !state.isFinished,
+      enableOnFormTags: true,
+      preventDefault: true,
+      ignoreEventWhen: (event) => isDialogOpen() || (!state.isTyping && isKeyForControl(event)),
+    },
     [onToggleIsTyping],
   )
 

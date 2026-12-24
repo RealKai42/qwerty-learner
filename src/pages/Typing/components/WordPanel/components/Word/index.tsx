@@ -38,7 +38,7 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
-import { formatHotkey, withHotkey } from '@/utils/hotkeys'
+import { formatHotkey, isControlChosenByKeyboard, withHotkey } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
@@ -442,7 +442,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     })
   }, [state.isTyping, setWordState])
 
-  useHoldHotkey('peek', handleHoverWord)
+  useHoldHotkey('peek', handleHoverWord, () => state.isTyping || (wordDictationConfig.isOpen && !isControlChosenByKeyboard()))
   useActionHotkey('pronounce', () => {
     if (state.isTyping) wordPronunciationIconRef.current?.play()
   })

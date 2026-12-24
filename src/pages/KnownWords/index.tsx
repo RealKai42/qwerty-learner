@@ -34,6 +34,7 @@ export default function KnownWordsPage() {
         />
       )}
       <EntryList
+        name="known-words"
         entries={entries}
         language={language}
         removeText={t('knownWords.remove')}

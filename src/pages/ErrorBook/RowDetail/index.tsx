@@ -1,4 +1,3 @@
-/* eslint-disable react/prop-types */
 import { LoadingWordUI } from '../LoadingWordUI'
 import useGetWord from '../hooks/useGetWord'
 import { currentRowDetailAtom } from '../store'
@@ -6,24 +5,52 @@ import type { groupedWordRecords } from '../type'
 import RowPagination from './RowPagination'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { useSetAtom } from 'jotai'
-import { useCallback, useMemo, useRef } from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
+import { useMemo, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconX from '~icons/tabler/x'
 
 type RowDetailProps = {
-  currentRowDetail: groupedWordRecords
+  currentRowDetail: groupedWordRecords | null
   allRecords: groupedWordRecords[]
 }
 
-const RowDetail: React.FC<RowDetailProps> = ({ currentRowDetail, allRecords }) => {
+/** The records of one word, over the list. */
+export default function RowDetail({ currentRowDetail, allRecords }: RowDetailProps) {
   const { t } = useTranslation()
   const setCurrentRowDetail = useSetAtom(currentRowDetailAtom)
+  const openerRef = useRef<Element | null>(null)
+  // The content stays while the dialog fades out.
+  const shownRef = useRef(currentRowDetail)
+  if (currentRowDetail) shownRef.current = currentRowDetail
+  const shown = shownRef.current
+
+  return (
+    <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && setCurrentRowDetail(null)}>
+      <DialogContent
+        aria-describedby={undefined}
+        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12"
+        onOpenAutoFocus={() => (openerRef.current = document.activeElement)}
+        onCloseAutoFocus={(event) => {
+          event.preventDefault()
+          if (openerRef.current instanceof HTMLElement) openerRef.current.focus({ preventScroll: true })
+        }}
+      >
+        <DialogTitle className="sr-only">{shown && t('errorBook.detail', { word: shown.word })}</DialogTitle>
+        {shown && <Details currentRowDetail={shown} allRecords={allRecords} />}
+      </DialogContent>
+    </Dialog>
+  )
+}
+
+type DetailsProps = RowDetailProps & { currentRowDetail: groupedWordRecords }
+
+function Details({ currentRowDetail, allRecords }: DetailsProps) {
+  const { t } = useTranslation()
 
   const dictInfo = idDictionaryMap[currentRowDetail.dict]
   const { word, isLoading, hasError } = useGetWord(currentRowDetail.word, dictInfo)
@@ -41,65 +68,37 @@ const RowDetail: React.FC<RowDetailProps> = ({ currentRowDetail, allRecords }) =
     return { time: timeStr, sumCount, correctCount, wrongCount }
   }, [currentRowDetail.records, currentRowDetail.wrongCount])
 
-  const onClose = useCallback(() => {
-    setCurrentRowDetail(null)
-  }, [setCurrentRowDetail])
-
-  useHotkeys(
-    'esc',
-    (e) => {
-      onClose()
-      e.stopPropagation()
-    },
-    { preventDefault: true },
-  )
-
   useActionHotkey('pronounce', () => wordPronunciationIconRef.current?.play())
 
   return (
-    <div className="fixed inset-0 z-40 flex items-center justify-center p-4">
-      <div className="absolute inset-0 bg-black/25 dark:bg-black/50" onClick={onClose}></div>
-      <section
-        aria-label={t('errorBook.detail', { word: currentRowDetail.word })}
-        className="relative flex max-h-full w-full max-w-xl select-text flex-col items-center overflow-y-auto rounded-xl bg-white px-8 pb-5 pt-12 shadow-2xl dark:bg-gray-800"
-      >
-        <button
-          type="button"
-          aria-label={t('common.close')}
-          title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
-          className={`absolute right-3 top-3 ${ICON_BUTTON}`}
-          onClick={onClose}
-        >
-          <IconX className="h-5 w-5" />
-        </button>
-        <p className="max-w-full break-words text-center font-mono text-4xl text-gray-900 dark:text-gray-100">{currentRowDetail.word}</p>
-        <div className="mt-2 flex min-h-[2rem] items-center gap-1.5">
-          {word ? (
-            <>
-              <Phonetic word={word} />
-              <WordPronunciationIcon
-                lang={dictInfo.language}
-                word={word}
-                label={t('common.playPronunciation')}
-                className={ICON_BUTTON}
-                iconClassName="h-[18px] w-[18px]"
-                ref={wordPronunciationIconRef}
-              />
-            </>
-          ) : (
-            <LoadingWordUI isLoading={isLoading} hasError={hasError} />
-          )}
-        </div>
-        {word && <p className="mt-2 text-center text-gray-700 dark:text-gray-200">{word.trans.join('；')}</p>}
-        <dl className="mt-8 grid w-full grid-cols-4 border-t border-gray-200 pt-5 dark:border-gray-700">
-          <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
-          <Metric name={t('errorBook.correctCount')} value={rowDetailData.correctCount} />
-          <Metric name={t('errorBook.practiceCount')} value={rowDetailData.sumCount} />
-          <Metric name={t('errorBook.averageTime')} value={t('settings.advanced.seconds', { seconds: rowDetailData.time })} />
-        </dl>
-        <RowPagination className="mt-6" allRecords={allRecords} />
-      </section>
-    </div>
+    <>
+      <p className="max-w-full break-words text-center font-mono text-4xl text-gray-900 dark:text-gray-100">{currentRowDetail.word}</p>
+      <div className="mt-2 flex min-h-[2rem] items-center gap-1.5">
+        {word ? (
+          <>
+            <Phonetic word={word} />
+            <WordPronunciationIcon
+              lang={dictInfo.language}
+              word={word}
+              label={t('common.playPronunciation')}
+              className={ICON_BUTTON}
+              iconClassName="h-[18px] w-[18px]"
+              ref={wordPronunciationIconRef}
+            />
+          </>
+        ) : (
+          <LoadingWordUI isLoading={isLoading} hasError={hasError} />
+        )}
+      </div>
+      {word && <p className="mt-2 text-center text-gray-700 dark:text-gray-200">{word.trans.join('；')}</p>}
+      <dl className="mt-8 grid w-full grid-cols-4 border-t border-gray-200 pt-5 dark:border-gray-700">
+        <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
+        <Metric name={t('errorBook.correctCount')} value={rowDetailData.correctCount} />
+        <Metric name={t('errorBook.practiceCount')} value={rowDetailData.sumCount} />
+        <Metric name={t('errorBook.averageTime')} value={t('settings.advanced.seconds', { seconds: rowDetailData.time })} />
+      </dl>
+      <RowPagination className="mt-6" allRecords={allRecords} />
+    </>
   )
 }
 
@@ -118,5 +117,3 @@ type RowDetailData = {
   correctCount: number
   wrongCount: number
 }
-
-export default RowDetail
