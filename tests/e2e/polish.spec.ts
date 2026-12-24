@@ -51,7 +51,7 @@ test('a failed dictionary can be loaded again', async ({ page }) => {
 
 test('the dictionary list works with the keyboard, and Escape closes one layer at a time', async ({ page }) => {
   await page.goto('/gallery')
-  const card = page.getByRole('button', { name: /^CET-6 大学/ })
+  const card = page.getByRole('button', { name: /^CET-6 六级/ })
   await card.focus()
   await page.keyboard.press('Enter')
   // The dialog takes the keyboard once the focus is inside.
@@ -94,7 +94,7 @@ test('a review of mistakes goes back to the chapter from before it', async ({ pa
   await setStorage(page, { currentChapter: 4 })
   await page.goto('/gallery')
   await page
-    .getByRole('button', { name: /^CET-4 大学/ })
+    .getByRole('button', { name: /^CET-4 四级/ })
     .first()
     .click()
   await page.getByRole('radio', { name: '错题复习' }).click()
@@ -115,7 +115,7 @@ test('a review that continues after a refresh still goes back to the chapter fro
   const openReview = async (button: string) => {
     await page.goto('/gallery')
     await page
-      .getByRole('button', { name: /^CET-4 大学/ })
+      .getByRole('button', { name: /^CET-4 四级/ })
       .first()
       .click()
     await page.getByRole('radio', { name: '错题复习' }).click()
@@ -366,7 +366,7 @@ test.describe('a review that goes on after a refresh', () => {
     await page.waitForTimeout(300)
     await page.goto('/gallery')
     await page
-      .getByRole('button', { name: /^CET-4 大学/ })
+      .getByRole('button', { name: /^CET-4 四级/ })
       .first()
       .click()
     await page.getByRole('radio', { name: '错题复习' }).click()

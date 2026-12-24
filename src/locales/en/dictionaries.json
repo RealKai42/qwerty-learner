@@ -32,13 +32,21 @@
   "dictionaries": {
     "926": {
       "name": "Kaoyan 926 words",
-      "description": "926 core words"
+      "description": "926 core words from A to Z, for when time is short"
+    },
+    "cet4-outline": {
+      "name": "CET-4 syllabus words",
+      "description": "All the words of the CET-4 syllabus from A to Z, basic words included"
     },
     "cet4": {
-      "description": "College English Test Band 4 (CET-4)"
+      "description": "Common CET-4 words in random order, without basic words"
+    },
+    "cet6-outline": {
+      "name": "CET-6 syllabus words",
+      "description": "All the words of the CET-6 syllabus from A to Z, CET-4 and basic words included"
     },
     "cet6": {
-      "description": "College English Test Band 6 (CET-6)"
+      "description": "Common CET-6 words in random order; almost half are also in CET-4"
     },
     "cet6-high-freq": {
       "name": "CET-6 high-frequency words",
@@ -46,25 +54,37 @@
     },
     "xinghuoqiaoji_4": {
       "name": "CET-4 memory tricks",
-      "description": "CET-4 memory tricks"
+      "description": "CET-4 words with the same root listed together"
     },
     "xinghuoqiaoji_6": {
       "name": "CET-6 memory tricks",
-      "description": "CET-6 memory tricks"
+      "description": "CET-6 words with the same root listed together, CET-4 and basic words included"
     },
     "cet4-sub": {
-      "description": "Vocabulary by Subtraction: CET-4"
+      "description": "Vocabulary by Subtraction: CET-4, a short list with the most common words first"
+    },
+    "english-ab": {
+      "name": "PRETCO levels A and B",
+      "description": "Practical English Test for vocational colleges"
+    },
+    "neccs-c": {
+      "name": "NECCS level C",
+      "description": "Core words for the National English Competition for College Students, level C"
     },
     "cet6-sub": {
-      "description": "Vocabulary by Subtraction: CET-6"
+      "description": "Vocabulary by Subtraction: CET-6, a short list with the most common words first"
+    },
+    "kaoyan-exam-words": {
+      "name": "Kaoyan past paper words",
+      "description": "Words and phrases from past papers, related words together"
     },
     "kaoyan": {
       "name": "Kaoyan",
-      "description": "Vocabulary for China's graduate entrance exam (Kaoyan)"
+      "description": "Common Kaoyan words in random order, without basic words"
     },
     "kaoyan_2024": {
       "name": "Kaoyan 2024",
-      "description": "Vocabulary for China's 2024 graduate entrance exam (Kaoyan)"
+      "description": "Common Kaoyan words, those with the same root listed together, without basic words"
     },
     "kaoyanshanguo_2023": {
       "name": "Kaoyan Shanguo 2023",
@@ -90,9 +110,17 @@
       "name": "Kaoyan 2026 hongbaoshu",
       "description": "Kaoyan 2026: must-know, basic and extra words"
     },
+    "pets2": {
+      "name": "PETS level 2",
+      "description": "Public English Test System level 2, level 1 included"
+    },
+    "pets1": {
+      "name": "PETS level 1",
+      "description": "Public English Test System level 1, about middle school level"
+    },
     "English_II": {
       "name": "English II word book",
-      "description": "Word book for Kaoyan English II"
+      "description": "Kaoyan English II from A to Z, with basic words and about 800 phrases"
     },
     "kaoyanshanguo2025": {
       "name": "Kaoyan shanguo 2025",
@@ -119,10 +147,10 @@
       "description": "Vocabulary for university computer science courses"
     },
     "pets3": {
-      "description": "Common words in the Public English Test System"
+      "description": "About 1,900 common words in the Public English Test System, from A to Z"
     },
     "pets3-2023": {
-      "description": "Common words in the Public English Test System"
+      "description": "Public English Test System level 3 in random order, basic words included"
     },
     "self-study_English1": {
       "name": "Self-study exam 1800",
@@ -146,23 +174,27 @@
     },
     "adult self-study examination": {
       "name": "College-to-bachelor exam",
-      "description": "College-to-bachelor exam"
+      "description": "College-to-bachelor words, about 700 more than College-to-bachelor 3000"
     },
     "zhuan-cha-ben-ying-yu": {
       "name": "Zhuanchaben English",
-      "description": "Vocabulary for Guangdong's college-to-bachelor exam"
+      "description": "Words for Guangdong's college-to-bachelor exam, from Z to A"
     },
     "zhuan-sheng-ben-xue-shi": {
       "name": "College-to-bachelor degree",
-      "description": "English for the college-to-bachelor degree exam"
+      "description": "College-to-bachelor degree exam, about 900 key words only"
     },
     "adult-bachelor-english": {
       "name": "Adult bachelor English",
       "description": "Syllabus vocabulary for the adult bachelor degree English test"
     },
+    "awl": {
+      "name": "Academic Word List",
+      "description": "The 570 most common words in academic English, most frequent first"
+    },
     "Oxford5000": {
       "name": "Oxford 5000",
-      "description": "Oxford 5000"
+      "description": "About 2,000 more words than Oxford 3000, with phrases"
     },
     "Merriam_Webster_sVocabularyBuilder": {
       "name": "Merriam-Webster word roots",
@@ -178,11 +210,11 @@
     },
     "2025KaoYanHongBaoShu": {
       "name": "Kaoyan 2025 hongbaoshu",
-      "description": "Kaoyan 2025 hongbaoshu"
+      "description": "Kaoyan 2025, the most complete Kaoyan list here, basic words included"
     },
     "3000_ClassRoom_English_Words": {
       "name": "College-to-bachelor 3000",
-      "description": "Vocabulary for the college-to-bachelor exam"
+      "description": "College-to-bachelor words from A to Z, basic words included"
     },
     "frequently_used_words01": {
       "name": "Top words, level 1",
@@ -213,7 +245,7 @@
       "description": "High-frequency words shared by GRE and TEM-8"
     },
     "gre3000": {
-      "description": "GRE 3000 vocabulary"
+      "description": "Core GRE words in random order"
     },
     "GRE-computer-based-test": {
       "name": "GRE recalled test words",
@@ -249,14 +281,14 @@
     },
     "ielts_disorder": {
       "name": "IELTS complete, shuffled",
-      "description": "IELTS complete, shuffled"
+      "description": "The most complete IELTS list, basic words included, in random order"
     },
     "ielts_order": {
       "name": "IELTS complete, in order",
-      "description": "IELTS complete, in order"
+      "description": "The most complete IELTS list, basic words included, from A to Z"
     },
     "ielts": {
-      "description": "IELTS vocabulary"
+      "description": "Common IELTS words in random order, without basic words"
     },
     "heqiong": {
       "name": "IELTS Listening: heQiong",
@@ -284,7 +316,7 @@
     },
     "IELTSVocabularyBible": {
       "name": "IELTS Vocabulary Bible",
-      "description": "IELTS Vocabulary Bible"
+      "description": "Grouped by topic, without basic words"
     },
     "ielts-leonwang-22": {
       "name": "IELTS Bible by chapter",
@@ -503,7 +535,7 @@
       "description": "1700 words from digital SAT papers, 2025 edition, in the order of the book. Translations show phonetics, part of speech and Chinese"
     },
     "toefl": {
-      "description": "Common TOEFL words"
+      "description": "Common TOEFL words in random order, the same words as TOEFL, A to Z"
     },
     "toefl-order": {
       "name": "TOEFL, A to Z",
@@ -515,7 +547,7 @@
     },
     "bec2": {
       "name": "Business English",
-      "description": "Common business English words"
+      "description": "Common business English words, almost the same as BEC"
     },
     "bec3": {
       "description": "Common BEC words"
@@ -571,7 +603,7 @@
     },
     "Oxford3000": {
       "name": "Oxford 3000",
-      "description": "Oxford 3000"
+      "description": "The core words of English, basic words included"
     },
     "voa": {
       "name": "VOA basic words",
@@ -1595,6 +1627,7 @@
     "专四专八": "TEM",
     "专升本 · 自考": "Adult exams",
     "公共英语": "PETS",
+    "其他考试": "Other exams",
     "雅思 · 托福": "Study abroad",
     "雅思": "IELTS",
     "托福": "TOEFL",

@@ -41,7 +41,7 @@ const dialog = (page: Page) => page.getByRole('dialog')
 
 test('a new user sees no recent practice, and starts a dictionary with one button', async ({ page }) => {
   await page.goto('/gallery')
-  await expect(page.getByRole('button', { name: /^CET-4 大学/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toBeVisible()
   await expect(recent(page)).toHaveCount(0)
   await expect(page.getByText('正在练习')).toHaveCount(0)
 
@@ -153,7 +153,7 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
       total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
     }
   }
-  expect(total).toBe(424)
+  expect(total).toBe(432)
 })
 
 test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {
