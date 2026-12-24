@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../../store'
+import { CurrentWordContext, PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import SkippedNote from '../SkippedNote'
 import WordCard from './WordCard'
 import Drawer from '@/components/Drawer'
@@ -18,7 +18,9 @@ import IconX from '~icons/tabler/x'
 export default function WordList({ skippedCount }: { skippedCount: number }) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state, dispatch } = useContext(TypingContext)!
+  const dispatch = useContext(TypingDispatchContext)!
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const { words } = useContext(PracticeStatusContext)!
 
   const [isOpen, setIsOpen] = useState(false)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
@@ -58,23 +60,30 @@ export default function WordList({ skippedCount }: { skippedCount: number }) {
           </button>
         </Dialog.Title>
         {skippedCount > 0 && (
-          <SkippedNote
-            className="-mt-1 mb-2 ml-5 w-fit"
-            total={state.chapterData.words.length + skippedCount}
-            skippedCount={skippedCount}
-          />
+          <SkippedNote className="-mt-1 mb-2 ml-5 w-fit" total={words.length + skippedCount} skippedCount={skippedCount} />
         )}
         <ScrollArea.Root className="flex-1 select-none overflow-y-auto ">
           <ScrollArea.Viewport className="h-full w-full px-3">
             <div className="flex h-full w-full flex-col ">
-              {state.chapterData.words?.map((word, index) => {
-                return <WordCard word={word} key={`${word.name}_${index}`} isActive={state.chapterData.index === index} />
-              })}
+              <WordCards />
             </div>
           </ScrollArea.Viewport>
           <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent " orientation="vertical"></ScrollArea.Scrollbar>
         </ScrollArea.Root>
       </Drawer>
+    </>
+  )
+}
+
+/** Only the open list follows the practice. */
+function WordCards() {
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const { words, index: currentIndex } = useContext(CurrentWordContext)!
+  return (
+    <>
+      {words.map((word, index) => (
+        <WordCard word={word} key={`${word.name}_${index}`} isActive={currentIndex === index} />
+      ))}
     </>
   )
 }

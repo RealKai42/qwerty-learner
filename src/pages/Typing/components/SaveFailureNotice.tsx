@@ -3,13 +3,13 @@ import { db } from '@/utils/db'
 import { exportDatabase } from '@/utils/db/data-export'
 import { useFailedWordCount } from '@/utils/db/saveFailure'
 import { isStorageFailing, subscribeToStorageFailure } from '@/utils/safeStorage'
-import { useEffect, useState, useSyncExternalStore } from 'react'
+import { memo, useEffect, useState, useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAlert from '~icons/tabler/alert-triangle'
 import IconX from '~icons/tabler/x'
 
 /** Says that the browser does not save the practice. The user can go on typing below it. */
-export default function SaveFailureNotice() {
+function SaveFailureNotice() {
   const { t } = useTranslation()
   const failedWordCount = useFailedWordCount()
   const isPlaceLost = useSyncExternalStore(subscribeToStorageFailure, isStorageFailing)
@@ -75,3 +75,5 @@ export default function SaveFailureNotice() {
     </div>
   )
 }
+
+export default memo(SaveFailureNotice)

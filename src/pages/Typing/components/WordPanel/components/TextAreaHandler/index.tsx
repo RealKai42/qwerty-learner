@@ -1,7 +1,7 @@
 import type { WordUpdateAction } from '../InputHandler'
 import { hasTypedInTextAreaAtom, useHasKeyboard } from '@/hooks/useNeedsKeyboard'
 import { getCharacter } from '@/pages/Sentence/keys'
-import { TypingContext } from '@/pages/Typing/store'
+import { CurrentWordContext } from '@/pages/Typing/store'
 import { currentDictInfoAtom } from '@/store'
 import { isImeText } from '@/utils'
 import { canReadKeys } from '@/utils/inputMethod'
@@ -26,17 +26,17 @@ export default function TextAreaHandler({
   // An on-screen keyboard composes too, and it needs the text area.
   const canLeaveIme = useHasKeyboard() && canReadKeys(language)
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state } = useContext(TypingContext)!
+  const { isTyping } = useContext(CurrentWordContext)!
 
   useEffect(() => {
     if (!textareaRef.current) return
 
-    if (state.isTyping) {
+    if (isTyping) {
       textareaRef.current.focus()
     } else {
       textareaRef.current.blur()
     }
-  }, [state.isTyping])
+  }, [isTyping])
 
   const composedRef = useRef({ data: '', letters: 0 })
   const readKeysRef = useRef(0)
@@ -99,10 +99,10 @@ export default function TextAreaHandler({
   const onBlur = useCallback(() => {
     if (!textareaRef.current || isLeavingImeRef.current) return
 
-    if (state.isTyping) {
+    if (isTyping) {
       textareaRef.current.focus()
     }
-  }, [state.isTyping])
+  }, [isTyping])
 
   return (
     <textarea

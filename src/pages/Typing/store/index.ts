@@ -96,7 +96,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SET_IS_LOOP_SINGLE_WORD; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
 
-type Dispatch = (action: TypingStateAction) => void
+export type TypingDispatch = (action: TypingStateAction) => void
 
 function updateSpeedAndAccuracy(state: TypingState) {
   const { time } = state.timerData
@@ -259,4 +259,27 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
   }
 }
 
-export const TypingContext = createContext<{ state: TypingState; dispatch: Dispatch } | null>(null)
+/** Everything about the practice. It changes with every key and every second, so only what shows the numbers reads it. */
+export const TypingContext = createContext<{ state: TypingState; dispatch: TypingDispatch } | null>(null)
+
+/** Never changes, so that a button which only dispatches does not render with every key. */
+export const TypingDispatchContext = createContext<TypingDispatch | null>(null)
+
+/** What changes when the practice starts, stops or gets other words. */
+export type PracticeStatus = Pick<TypingState, 'isTyping' | 'isFinished' | 'isTransVisible'> & {
+  words: WordWithIndex[]
+  /** The chapter is over, and its last word is not in the database yet. */
+  isSavingLastWord: boolean
+}
+
+export const PracticeStatusContext = createContext<PracticeStatus | null>(null)
+
+/** What the word on show depends on. It changes with the word, not with its letters. */
+export type CurrentWordState = Pick<TypingState, 'isTyping' | 'startKey' | 'isFinished' | 'isTransVisible' | 'isShowSkip'> & {
+  words: WordWithIndex[]
+  index: number
+  /** There is something to continue. */
+  hasStarted: boolean
+}
+
+export const CurrentWordContext = createContext<CurrentWordState | null>(null)

@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../../store'
+import { TypingDispatchContext, TypingStateActionType } from '../../store'
 import AdvancedSetting from './AdvancedSetting'
 import DataSetting from './DataSetting'
 import HotkeySetting from './HotkeySetting'
@@ -30,7 +30,7 @@ export default function Setting() {
   const { t } = useTranslation()
   const [isOpen, setIsOpen] = useState(false)
   const isClosingRef = useRef(false)
-  const { dispatch } = useContext(TypingContext) ?? {}
+  const dispatch = useContext(TypingDispatchContext)
 
   function closeModal() {
     isClosingRef.current = true

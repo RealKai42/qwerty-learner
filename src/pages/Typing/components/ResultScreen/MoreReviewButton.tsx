@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../../store'
+import { TypingDispatchContext, TypingStateActionType } from '../../store'
 import { useStartReview } from '../DailyReview/useDailyReview'
 import { useContext } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next'
 export default function MoreReviewButton({ total, className }: { total: number; className: string }) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { dispatch } = useContext(TypingContext)!
+  const dispatch = useContext(TypingDispatchContext)!
   const startReview = useStartReview()
 
   const reviewMore = async () => {

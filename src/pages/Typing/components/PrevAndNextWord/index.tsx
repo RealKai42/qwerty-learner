@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../../store'
+import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
 import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom } from '@/store'
 import { withHotkey } from '@/utils/hotkeys'
@@ -11,11 +11,13 @@ import IconNext from '~icons/tabler/arrow-narrow-right'
 export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state, dispatch } = useContext(TypingContext)!
+  const { words, index, isTransVisible } = useContext(CurrentWordContext)!
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const dispatch = useContext(TypingDispatchContext)!
 
   const wordDictationConfig = useAtomValue(activeDictationConfigAtom)
-  const newIndex = useMemo(() => state.chapterData.index + (type === 'prev' ? -1 : 1), [state.chapterData.index, type])
-  const word = state.chapterData.words[newIndex]
+  const newIndex = index + (type === 'prev' ? -1 : 1)
+  const word = words[newIndex]
   const hotkey = useAtomValue(hotkeyConfigAtom)[type === 'prev' ? 'prevWord' : 'nextWord']
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
 
@@ -56,7 +58,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
               >
                 {headWord}
               </p>
-              {state.isTransVisible && <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>}
+              {isTransVisible && <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>}
             </div>
             {type === 'next' && <IconNext className="ml-3 shrink-0 grow-0 text-xl" />}
           </div>

@@ -10,7 +10,7 @@ import { recordOpenInfoPanelAction } from '@/utils'
 import { useAtom, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import type React from 'react'
-import { useCallback, useEffect } from 'react'
+import { memo, useCallback, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconDonationHouse from '~icons/my-icons/donation-house'
@@ -197,4 +197,5 @@ function FooterIcon({ name, icon: Icon, color = 'hover:text-indigo-600 dark:hove
   )
 }
 
-export default Footer
+/** It has nothing of the practice in it, and must not render with every key. */
+export default memo(Footer)

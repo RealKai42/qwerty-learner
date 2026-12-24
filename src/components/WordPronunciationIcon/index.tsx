@@ -15,7 +15,8 @@ export function getPronunciationText(word: Word, lang: string): string {
   return word.trans[2]
 }
 
-export const WordPronunciationIcon = React.forwardRef<
+/** Its props stay the same while a word is typed, so that a letter does not render the icon. */
+const Icon = React.forwardRef<
   WordPronunciationIconRef,
   {
     word: Word
@@ -75,7 +76,9 @@ export const WordPronunciationIcon = React.forwardRef<
   return tooltip ? <Tooltip content={hasFailed ? t('common.pronunciationFailed') : tooltip}>{icon}</Tooltip> : icon
 })
 
-WordPronunciationIcon.displayName = 'WordPronunciationIcon'
+Icon.displayName = 'WordPronunciationIcon'
+
+export const WordPronunciationIcon = React.memo(Icon)
 
 export type WordPronunciationIconRef = {
   play: () => void

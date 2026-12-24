@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../../store'
+import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import LoopWordSwitcher from '../LoopWordSwitcher'
 import MoreMenu from '../MoreMenu'
 import PronunciationSwitcher from '../PronunciationSwitcher'
@@ -17,7 +17,8 @@ import IconLanguage from '~icons/tabler/language'
 export default function Switcher() {
   const { t } = useTranslation()
   const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
-  const { state, dispatch } = useContext(TypingContext) ?? {}
+  const dispatch = useContext(TypingDispatchContext)
+  const status = useContext(PracticeStatusContext)
   const translationLabel = withHotkey(t('hotkeys.actions.toggleTranslation'), hotkeyConfig.toggleTranslation)
 
   const changeTransVisibleState = () => {
@@ -36,13 +37,13 @@ export default function Switcher() {
       <WordDictationSwitcher />
       <Tooltip content={translationLabel} placement="bottom">
         <button
-          className={`${TOOL_BUTTON} ${state?.isTransVisible ? TOOL_ON : TOOL_OFF}`}
+          className={`${TOOL_BUTTON} ${status?.isTransVisible ? TOOL_ON : TOOL_OFF}`}
           type="button"
           onClick={(e) => {
             changeTransVisibleState()
             e.currentTarget.blur()
           }}
-          aria-pressed={state?.isTransVisible}
+          aria-pressed={status?.isTransVisible}
           aria-label={translationLabel}
         >
           <IconLanguage className={TOOL_ICON} />

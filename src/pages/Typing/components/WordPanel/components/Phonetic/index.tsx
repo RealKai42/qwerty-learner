@@ -1,6 +1,7 @@
 import { isTextSelectableAtom, phoneticConfigAtom } from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { useAtomValue } from 'jotai'
+import { memo } from 'react'
 import { useTranslation } from 'react-i18next'
 
 export type PhoneticProps = {
@@ -23,4 +24,4 @@ function Phonetic({ word }: PhoneticProps) {
   )
 }
 
-export default Phonetic
+export default memo(Phonetic)
