@@ -111,6 +111,9 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
     offersMute: scene !== undefined && history.dismissals >= RULES.offerMuteAfter,
   }))
   const [amount, setAmount] = useState<Amount>(chosenAmount ?? defaultAmount)
+  // The introduction has given the reasons. On a phone, repeating them would push the button to pay out of view.
+  const isShort = isTouchDevice && source === 'about'
+  const [showsAmounts, setShowsAmounts] = useState(!isShort || chosenAmount === undefined)
   // Choosing the words takes a moment, so it happens before the thanks need them, and after the dialog has faded in.
   const [prepared] = useState(() => {
     const seed = randomSeed()
@@ -241,7 +244,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                       </button>
                     </div>
                     <div className="grid min-h-[548px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[340px_460px]">
-                      <ReasonPicture reason={reason} stats={stats} town={town} isSpecial={isSpecialAmount(amount)} />
+                      <ReasonPicture reason={isShort ? undefined : reason} stats={stats} town={town} isSpecial={isSpecialAmount(amount)} />
                       <div className="flex min-w-0 flex-col px-5 pt-[26px] min-[480px]:px-8">
                         <Dialog.Title
                           className={`text-[25px] font-semibold leading-[1.35] min-[850px]:pr-6 ${
@@ -252,34 +255,49 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                           {t(`${texts}.title`, values)}
                         </Dialog.Title>
                         <p className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{t(`${texts}.detail`, values)}</p>
-                        <ReasonText reason={reason} supportedDays={supportedDays} />
+                        {!isShort && <ReasonText reason={reason} supportedDays={supportedDays} />}
 
-                        <RadioGroup
-                          value={amount}
-                          onChange={(value: Amount) => {
-                            setAmount(value)
-                            record('amount', value)
-                          }}
-                          className="mt-[15px] grid grid-cols-6 gap-[7px]"
-                        >
-                          <RadioGroup.Label className="sr-only">{t('donate.chooseAmount')}</RadioGroup.Label>
-                          {AMOUNTS.map((option) => (
-                            <RadioGroup.Option
-                              key={option}
-                              value={option}
-                              className={({ checked }) =>
-                                `${
-                                  checked
-                                    ? 'bg-[#FFC94D] text-[#3a2a00] shadow-[0_0_0_4px_#ffc94d40,0_0_24px_#ffc94d90]'
-                                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                                } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
-                              }
+                        {showsAmounts && (
+                          <RadioGroup
+                            value={amount}
+                            onChange={(value: Amount) => {
+                              setAmount(value)
+                              record('amount', value)
+                            }}
+                            className="mt-[15px] grid grid-cols-6 gap-[7px]"
+                          >
+                            <RadioGroup.Label className="sr-only">{t('donate.chooseAmount')}</RadioGroup.Label>
+                            {AMOUNTS.map((option) => (
+                              <RadioGroup.Option
+                                key={option}
+                                value={option}
+                                className={({ checked }) =>
+                                  `${
+                                    checked
+                                      ? 'bg-[#FFC94D] text-[#3a2a00] shadow-[0_0_0_4px_#ffc94d40,0_0_24px_#ffc94d90]'
+                                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
+                                  } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
+                                }
+                              >
+                                {option === 'custom' ? t('donate.custom') : option}
+                              </RadioGroup.Option>
+                            ))}
+                          </RadioGroup>
+                        )}
+                        {showsAmounts ? (
+                          <p className="mt-[7px] text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t(`donate.amounts.${amount}`)}</p>
+                        ) : (
+                          <div className="mt-3 flex items-center justify-between gap-3">
+                            <p className="text-[15px] font-medium">{t(`donate.amounts.${amount}`)}</p>
+                            <button
+                              type="button"
+                              className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`}
+                              onClick={() => setShowsAmounts(true)}
                             >
-                              {option === 'custom' ? t('donate.custom') : option}
-                            </RadioGroup.Option>
-                          ))}
-                        </RadioGroup>
-                        <p className="mt-[7px] text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t(`donate.amounts.${amount}`)}</p>
+                              {t('donate.changeAmount')}
+                            </button>
+                          </div>
+                        )}
 
                         {isTouchDevice && <PayOnPhone amount={amount} onAction={record} />}
                         <div className="mt-2 flex gap-5">
