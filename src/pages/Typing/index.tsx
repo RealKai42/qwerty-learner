@@ -15,6 +15,7 @@ import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
 import { donationDialogAtom, useDonationInvite } from '@/components/Donation'
 import Header from '@/components/Header'
+import PracticeSwitch from '@/components/PracticeSwitch'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { preloadPages } from '@/pages'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
@@ -171,6 +172,7 @@ const App: React.FC = () => {
       {state.isFinished && <ResultScreen />}
       <Layout>
         <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
+          <PracticeSwitch />
           <DictChapterButton />
           {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
           <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">

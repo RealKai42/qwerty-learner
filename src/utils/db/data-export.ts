@@ -5,6 +5,8 @@ import { knownWordsDB } from './known-words'
 import type { BackupRecords, RecordCounts } from './merge-records'
 import { countNewRecords, mergeRecords, removeRecords, toNewIds } from './merge-records'
 import type { IWordBookEntry } from './record'
+import type { ISentenceRecord } from './sentences'
+import { addMissingSentences, findMissingSentences, parseSentences, readAllSentences, removeSentences } from './sentences'
 import { addMissingWords, entryKey, removeAddedWords, wordBookDB } from './word-book'
 import { getRecordedPlace } from '@/pages/Gallery-N/hooks/useDictPlace'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
@@ -57,12 +59,18 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   const [wordCount, chapterCount] = await Promise.all([db.wordRecords.count(), db.chapterRecords.count()])
 
   // Everything that is not in the database of the records travels as extra fields, which older versions ignore.
-  const [wordBook, knownWords, places] = await Promise.all([wordBookDB.words.toArray(), knownWordsDB.words.toArray(), readPlaces()])
+  const [wordBook, knownWords, sentences, places] = await Promise.all([
+    wordBookDB.words.toArray(),
+    knownWordsDB.words.toArray(),
+    readAllSentences(),
+    readPlaces(),
+  ])
   const exportedAt = Date.now()
   const json = JSON.stringify({
     ...JSON.parse(await blob.text()),
     wordBook,
     knownWords,
+    sentences,
     ...places,
     settings: readSettings(),
     exportedAt,
@@ -81,6 +89,7 @@ export type Backup = {
   records: BackupRecords
   wordBook: IWordBookEntry[]
   knownWords: IWordBookEntry[]
+  sentences: ISentenceRecord[]
   /** Missing in a backup from before the places and settings were part of it. */
   state?: BackupState
   /** In milliseconds. Missing in an older backup. */
@@ -126,25 +135,27 @@ export async function readBackup(file: File): Promise<Backup> {
     records: { wordRecords: rowsOf('wordRecords'), chapterRecords: rowsOf('chapterRecords'), reviewRecords: rowsOf('reviewRecords') },
     wordBook: readWords(content.wordBook),
     knownWords: readWords(content.knownWords),
+    sentences: parseSentences(content.sentences),
     state: parseBackupState(content),
     exportedAt: typeof content.exportedAt === 'number' ? content.exportedAt : undefined,
   }
 }
 
-export type MergePreview = RecordCounts & { newSavedWords: number; newKnownWords: number }
+export type MergePreview = RecordCounts & { newSavedWords: number; newKnownWords: number; newSentences: number }
 
 /** What the backup would bring, without changing anything. */
-export async function previewMerge({ records, wordBook, knownWords }: Backup): Promise<MergePreview> {
+export async function previewMerge({ records, wordBook, knownWords, sentences }: Backup): Promise<MergePreview> {
   const countMissing = async (table: typeof wordBookDB.words, entries: IWordBookEntry[]) => {
     const keys = new Set((await table.toCollection().primaryKeys()).map((key) => JSON.stringify(key)))
     return new Set(entries.map((entry) => JSON.stringify(entryKey(entry.language, entry))).filter((key) => !keys.has(key))).size
   }
-  const [counts, newSavedWords, newKnownWords] = await Promise.all([
+  const [counts, newSavedWords, newKnownWords, missingSentences] = await Promise.all([
     countNewRecords(records),
     countMissing(wordBookDB.words, wordBook),
     countMissing(knownWordsDB.words, knownWords),
+    findMissingSentences(sentences),
   ])
-  return { ...counts, newSavedWords, newKnownWords }
+  return { ...counts, newSavedWords, newKnownWords, newSentences: missingSentences.length }
 }
 
 export type MergeResult = {
@@ -198,6 +209,9 @@ export async function mergeBackup(
       const added = await addMissingWords(table, entries)
       if (added.length > 0) undos.push(() => removeAddedWords(table, added))
     }
+
+    const addedSentences = await addMissingSentences(backup.sentences)
+    if (addedSentences.length > 0) undos.push(() => removeSentences(addedSentences))
 
     if (backup.state) {
       const state = withNewIds(backup.state, wordIds)

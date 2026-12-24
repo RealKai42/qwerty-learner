@@ -150,6 +150,7 @@ export default function DataSetting() {
             <p className="mt-3 text-[13px] leading-relaxed text-gray-500 dark:text-gray-400">
               {pending.preview.newSavedWords > 0 && `${t('settings.data.newSavedWords', { total: pending.preview.newSavedWords })} `}
               {pending.preview.newKnownWords > 0 && `${t('settings.data.newKnownWords', { total: pending.preview.newKnownWords })} `}
+              {pending.preview.newSentences > 0 && `${t('settings.data.newSentences', { total: pending.preview.newSentences })} `}
               {t('settings.data.deletedComeBack')}
             </p>
             {pending.backup.state && (

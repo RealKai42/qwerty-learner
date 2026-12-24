@@ -1,0 +1,232 @@
+/* The sentences move up like the lines of a song. The current one always stays at the same height. */
+.port {
+  --wait: #75757f;
+  --soft: #6b6b75;
+  --mid: #3a3a3f;
+  --ink: #191919;
+  --rule: #d0d0d6;
+  --brand: #4f46e5;
+  --right: #15803d;
+  --wrong: #dc2626;
+  --wrong-surface: #fee2e2;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(transparent, #000 80px, #000 calc(100% - 90px), transparent);
+  mask-image: linear-gradient(transparent, #000 80px, #000 calc(100% - 90px), transparent);
+}
+:global(.dark) .port {
+  --wait: #8d8d97;
+  --soft: #9b9ba4;
+  --mid: #d0d0d6;
+  --ink: #ececef;
+  --rule: #55555e;
+  --brand: #a5b4fc;
+  --right: #4ade80;
+  --wrong: #f87171;
+  --wrong-surface: #4c1d1d;
+}
+
+.flow {
+  position: relative;
+  width: min(100% - 64px, 960px);
+  margin: 0 auto;
+  transition: transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+.still {
+  transition: none;
+}
+
+.line {
+  padding: 18px 0 20px;
+  transform: scale(0.74);
+  transform-origin: 0 50%;
+  opacity: 0.45;
+  cursor: pointer;
+  transition: transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1), opacity 0.4s;
+}
+.line:hover {
+  opacity: 0.75;
+}
+.far {
+  opacity: 0.2;
+}
+.gone {
+  opacity: 0;
+  visibility: hidden;
+}
+.now,
+.now:hover {
+  transform: none;
+  opacity: 1;
+  cursor: default;
+}
+
+.part {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--brand);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.now .part {
+  opacity: 1;
+}
+
+.sentence {
+  position: relative;
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  font-size: clamp(23px, 2.5vw, 32px);
+  line-height: 1.6;
+  text-wrap: balance;
+}
+.translation {
+  margin-top: 4px;
+  font-size: clamp(16px, 1.5vw, 19px);
+  line-height: 1.6;
+  color: var(--soft);
+}
+.now .leading {
+  color: var(--ink);
+}
+.secret {
+  visibility: hidden;
+}
+
+/* It keeps its place, so that nothing moves when it comes on show. */
+.note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 28px;
+  margin-top: 6px;
+  overflow: hidden;
+  font-size: 14px;
+  white-space: nowrap;
+  color: var(--soft);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity 0.25s, transform 0.25s;
+}
+.now .noteShown {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+
+.word {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+.character {
+  color: var(--wait);
+}
+.now .current .character {
+  color: var(--mid);
+}
+.finished .character {
+  color: var(--ink);
+  transition: color 0.35s;
+}
+.now .current .right {
+  color: var(--right);
+}
+.finished .target {
+  color: var(--brand);
+}
+.port .wrong,
+.now .current .wrong {
+  color: var(--wrong);
+}
+.current .wrong {
+  background: var(--wrong-surface);
+  border-radius: 4px;
+}
+.broken {
+  text-decoration: underline;
+  text-decoration-color: var(--wrong);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.28em;
+}
+.blank {
+  border-bottom: 2px solid var(--rule);
+}
+.current .blank {
+  border-color: var(--brand);
+}
+.port .line .word .empty {
+  color: transparent;
+}
+.now .current .hint {
+  color: var(--wait);
+}
+
+.caret {
+  position: absolute;
+  top: 0;
+  left: -1px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--brand);
+  pointer-events: none;
+}
+.moving {
+  transition: transform 0.09s ease-out;
+}
+.idle {
+  animation: blink 1.1s steps(1) infinite;
+}
+.paused {
+  opacity: 0.25;
+  animation: none;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.shake {
+  animation: shake 0.26s;
+}
+@keyframes shake {
+  25% {
+    transform: translateX(-4px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+  75% {
+    transform: translateX(-2px);
+  }
+}
+/* Two of the same, so that a second key starts it again. */
+.bumpA {
+  animation: bumpA 0.18s;
+}
+.bumpB {
+  animation: bumpB 0.18s;
+}
+@keyframes bumpA {
+  40% {
+    transform: translateX(3px);
+  }
+}
+@keyframes bumpB {
+  40% {
+    transform: translateX(3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .port,
+  .port * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
