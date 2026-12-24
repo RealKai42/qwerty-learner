@@ -892,13 +892,16 @@
       "translation": "Translation only",
       "translationDetail": "Come up with the whole sentence",
       "dictation": "Dictation",
-      "dictationDetail": "Listen only. The translation comes at the end"
+      "dictationDetail": "Listen only. The translation comes at the end",
+      "dictationNoVoice": "Sentences cannot be read aloud right now"
     },
     "settings": {
       "title": "Sentence settings",
       "readAloud": "Read aloud",
       "readAloudHint": "Press {{key}} to listen at any time",
       "readAloudHintNoKey": "The speaker at the top reads it too",
+      "readAloudWords": "This computer cannot read whole sentences, so each word is read as you type it. An English voice from the system settings reads whole sentences",
+      "readAloudNoVoice": "Sentences cannot be read aloud right now. Check the network, or add an English voice in the system settings",
       "keep": "Keep input after a mistake",
       "keepOff": "A mistake now clears the word",
       "keepOn": "Correct it with Backspace, or go on with Space",
@@ -911,6 +914,9 @@
       "skip": "Skip the sentence"
     },
     "readAloud": "Read the sentence aloud",
+    "noVoice": "This sentence cannot be read aloud right now. Check the network. With an English voice from the system settings, it also works offline.",
+    "noVoiceForDictation": "This sentence cannot be read aloud right now, so there is nothing to write down. Check the network, or type from the translation for now.",
+    "useTranslation": "Type from the translation",
     "space": "Space",
     "nextLine": "Next",
     "showResult": "See the results",

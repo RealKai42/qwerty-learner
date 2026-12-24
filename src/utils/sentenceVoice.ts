@@ -1,0 +1,92 @@
+import { hasEnglishVoice, speakEnglish, stopSpeaking } from './englishVoice'
+import { hasLoadedWords, playWord, stopWord, unloadWords } from './wordSounds'
+
+/**
+ * How sentences are read: as a whole by a voice of the system, or else word by word with the sounds
+ * of Youdao, which does not have sentences. It is unknown until the first sentence.
+ */
+export type VoiceMode = 'unknown' | 'sentences' | 'words' | 'unavailable'
+
+type ReadOptions = { volume: number; rate: number; isBritish: boolean }
+
+/** In milliseconds. Browsers fill the list of voices only some time after it is asked for. */
+const VOICES_TIMEOUT = 1000
+/** In milliseconds. A voice that failed, most likely one from the internet, may work again later. */
+const RETRY_AFTER = 5 * 60 * 1000
+
+let mode: VoiceMode = 'unknown'
+let failedAt: number | undefined
+/** How many words in a row had no sound. */
+let missedCount = 0
+let isPrepared = false
+const listeners = new Set<() => void>()
+
+function setMode(next: VoiceMode) {
+  if (mode === next) return
+  mode = next
+  listeners.forEach((listener) => listener())
+}
+
+const isByWord = () => mode === 'words' || mode === 'unavailable'
+
+/** Also makes the browser load its voices. */
+export function subscribeToVoiceMode(listener: () => void) {
+  listeners.add(listener)
+  if (!isPrepared) {
+    isPrepared = true
+    hasEnglishVoice()
+    window.setTimeout(() => {
+      if (mode === 'unknown' && hasEnglishVoice() === false) setMode('words')
+    }, VOICES_TIMEOUT)
+  }
+  return () => void listeners.delete(listener)
+}
+export const getVoiceMode = () => mode
+
+/** Stops a sentence. A single word is over soon. */
+export const stopSentence = stopSpeaking
+
+export function stopReading() {
+  stopSpeaking()
+  stopWord()
+}
+
+/** Frees the sounds as well. */
+export function unloadSounds() {
+  stopReading()
+  unloadWords()
+}
+
+/** Reads a sentence, instead of the one before. `onNoVoice` is called when it has to be read word by word. */
+export function readSentence(text: string, options: ReadOptions, onNoVoice: () => void) {
+  stopSpeaking()
+  const canRetry = hasEnglishVoice() === true && (failedAt === undefined || Date.now() - failedAt > RETRY_AFTER)
+  if (isByWord() && !canRetry) return onNoVoice()
+  stopWord()
+  speakEnglish(text, {
+    ...options,
+    onStart: () => {
+      // While a slow voice was on its way, the user may have typed some words.
+      stopWord()
+      failedAt = undefined
+      setMode('sentences')
+    },
+    onFailure: () => {
+      // Without any voice, one that is added later can be used at once.
+      if (hasEnglishVoice() !== false) failedAt = Date.now()
+      setMode('words')
+      onNoVoice()
+    },
+  })
+}
+
+/** Reads one word of a sentence, if sentences cannot be read as a whole. */
+export function readWord(word: string, options: ReadOptions) {
+  if (!isByWord()) return
+  playWord(word, options, (hasSound) => {
+    missedCount = hasSound ? 0 : missedCount + 1
+    if (hasSound) setMode('words')
+    // Youdao lacks few words, so the network is gone.
+    else if (missedCount >= 2 || !navigator.onLine || !hasLoadedWords()) setMode('unavailable')
+  })
+}

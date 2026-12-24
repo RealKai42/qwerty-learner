@@ -56,6 +56,12 @@ export type LineDraft = { wrongCount: number; words: { index: number; mistakeCou
 type TyperEvents = {
   onKey?: (isRight: boolean) => void
   onEnterLine?: (line: number) => void
+  /** The space leads to the next word of the same sentence. */
+  onEnterWord?: (word: TyperWord) => void
+  /** The first letter of a word is typed. */
+  onStartWord?: (word: TyperWord) => void
+  /** The last letter of a word is typed. */
+  onWordTyped?: (word: TyperWord) => void
   /** The last letter is typed. The sentence stays until the space after it. */
   onLineTyped?: (line: number, result: LineResult) => void
   onMistake?: (line: number, draft: LineDraft) => void
@@ -321,9 +327,13 @@ export class SentenceTyper {
 
   private accept(word: TyperWord, position: number) {
     this.countKey(true)
+    const isStart = word.position === 0
+    const wasComplete = this.isComplete(word)
     for (let i = word.position; i <= position; i++) word.marks[i] = 'right'
     word.position = position + 1
     word.version++
+    if (isStart) this.events.onStartWord?.(word)
+    if (!wasComplete && this.isComplete(word)) this.events.onWordTyped?.(word)
     this.checkLine()
     this.notify()
   }
@@ -372,7 +382,7 @@ export class SentenceTyper {
       // The sentence can be ahead already, when the user went back to an earlier one.
       if (next.position > 0 || next.isFinished || this.lines[next.line].isTyped) return this.goToLine(next.line)
       this.events.onEnterLine?.(next.line)
-    }
+    } else this.events.onEnterWord?.(next)
     this.notify()
   }
 
@@ -395,9 +405,12 @@ export class SentenceTyper {
         this.finishWord()
         return
       }
+      const isStart = word.position === 0
       word.marks[word.position] = { typed: character }
       word.position++
       word.version++
+      if (isStart) this.events.onStartWord?.(word)
+      if (this.isComplete(word)) this.events.onWordTyped?.(word)
       this.checkLine()
       this.notify()
       return

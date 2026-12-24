@@ -1,151 +1,88 @@
 import { pronunciationConfigAtom } from '@/store'
-import { Howl } from 'howler'
+import { readSentence, readWord, stopReading, stopSentence, unloadSounds } from '@/utils/sentenceVoice'
+import { preloadWords, unlockWordSounds } from '@/utils/wordSounds'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef } from 'react'
 
-const API = 'https://dict.youdao.com/dictvoice?audio='
-
-/** Youdao returns an error for quotation marks and parentheses. */
-const getSource = (text: string, isBritish: boolean) =>
-  `${API}${encodeURIComponent(text.replace(/["“”()]/g, ''))}&type=${isBritish ? 1 : 2}`
-
-/** The voice of the system, for the sentences that Youdao does not have. */
-function speakWithSystem(text: string, { volume, rate, isBritish }: { volume: number; rate: number; isBritish: boolean }) {
-  const synth = window.speechSynthesis
-  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return
-  const voices = synth.getVoices()
-  const locale = isBritish ? 'en-GB' : 'en-US'
-  const voice = voices.find(({ lang }) => lang.replace('_', '-') === locale) ?? voices.find(({ lang }) => lang.startsWith('en'))
-  // A Chinese voice spells the words out.
-  if (voices.length > 0 && !voice) return
-  const utterance = new SpeechSynthesisUtterance(text)
-  utterance.lang = voice?.lang ?? locale
-  if (voice) utterance.voice = voice
-  utterance.volume = volume
-  utterance.rate = rate
-  synth.speak(utterance)
-}
-
-/** Reads one sentence at a time. `preload` gets the next one, so that it starts without a delay. */
+/** Reads one sentence at a time, or one word if this computer cannot read sentences. */
 export type ReadAloud = {
-  read: (text: string) => void
+  /** `onNoVoice` is called when the sentence has to be read word by word. */
+  read: (text: string, onNoVoice?: () => void) => void
   /** Before the first key or click, browsers do not play anything. Then `readPending` reads it, unless something else was read. */
-  readWhenAllowed: (text: string) => void
+  readWhenAllowed: (text: string, onNoVoice?: () => void) => void
   readPending: () => void
-  /** Which sentence `readCurrent` reads. */
-  setCurrent: (text: string) => void
+  /** Does nothing where sentences are read as a whole. */
+  readWord: (word: string) => void
+  /** What `readCurrent` reads. */
+  setCurrent: (text: string, getWord: () => string) => void
   readCurrent: () => void
+  /** Stops the sentence, but lets a single word end. */
+  stopSentence: () => void
   stop: () => void
+  /** Gets the sounds of the words, so that they start without a delay. */
   preload: (text: string) => void
 }
 
-const hasBeenActive = () => (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive ?? true
+const hasBeenActive = () =>
+  (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive ?? false
 
 export function useReadAloud(): ReadAloud {
   const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
   const configRef = useRef({ volume, rate, isBritish: type === 'uk' })
   configRef.current = { volume, rate, isBritish: type === 'uk' }
-  const soundsRef = useRef(new Map<string, Howl>())
-  const playingRef = useRef<string>()
-  /** The sentence that plays as soon as it has loaded. */
-  const waitingRef = useRef<string>()
   /** The sentence for `readPending`. */
-  const pendingRef = useRef<string>()
+  const pendingRef = useRef<() => void>()
+  const currentRef = useRef<{ text: string; getWord: () => string }>()
 
-  const play = useCallback((sound: Howl) => {
-    sound.volume(configRef.current.volume)
-    sound.rate(configRef.current.rate)
-    sound.play()
-  }, [])
-
-  const stop = useCallback(() => {
-    playingRef.current = undefined
-    waitingRef.current = undefined
-    pendingRef.current = undefined
-    soundsRef.current.forEach((sound) => sound.stop())
-    window.speechSynthesis?.cancel()
-  }, [])
-
-  const load = useCallback(
-    (text: string) => {
-      const sounds = soundsRef.current
-      const old = sounds.get(text)
-      if (old) return old
-      const sound = new Howl({ src: [getSource(text, configRef.current.isBritish)], html5: true, format: ['mp3'] })
-      sound.on('loaderror', () => {
-        // Howler also reports errors of the audio device here, after the file has loaded.
-        if (sound.state() === 'loaded') return
-        if (playingRef.current === text) speakWithSystem(text, configRef.current)
-        sound.unload()
-        sounds.delete(text)
-      })
-      // Howler can start a sound twice that is told to play before it has loaded, so `read` leaves that to this.
-      sound.on('load', () => {
-        if (waitingRef.current !== text) return
-        waitingRef.current = undefined
-        if (!sound.playing()) play(sound)
-      })
-      // It could not be stopped while it was loading.
-      sound.on('play', () => {
-        if (playingRef.current !== text) sound.stop()
-      })
-      sounds.set(text, sound)
-      // The current one and the next are enough.
-      Array.from(sounds.entries())
-        .slice(0, -3)
-        .forEach(([key, unused]) => {
-          if (key === playingRef.current) return
-          unused.unload()
-          sounds.delete(key)
-        })
-      return sound
-    },
-    [play],
-  )
-
-  const read = useCallback(
-    (text: string) => {
-      stop()
-      playingRef.current = text
-      const sound = load(text)
-      if (sound.state() === 'loaded') play(sound)
-      else waitingRef.current = text
-    },
-    [load, play, stop],
-  )
-
-  const readWhenAllowed = useCallback(
-    (text: string) => {
-      if (hasBeenActive()) return read(text)
-      stop()
-      pendingRef.current = text
-    },
-    [read, stop],
-  )
-  const readPending = useCallback(() => {
-    if (pendingRef.current) read(pendingRef.current)
-  }, [read])
-
-  // Another accent has other files.
+  // Another accent has other sounds.
+  useEffect(() => unloadSounds, [type])
   useEffect(() => {
-    const sounds = soundsRef.current
-    return () => {
-      stop()
-      sounds.forEach((sound) => sound.unload())
-      sounds.clear()
+    // Before the listeners of the page, which may read something at once.
+    const unlock = () => {
+      unlockWordSounds()
+      removeListeners()
     }
-  }, [type, stop])
-
-  const currentRef = useRef('')
-  const setCurrent = useCallback((text: string) => {
-    currentRef.current = text
+    const removeListeners = () => {
+      window.removeEventListener('keydown', unlock, true)
+      window.removeEventListener('pointerup', unlock, true)
+    }
+    window.addEventListener('keydown', unlock, true)
+    window.addEventListener('pointerup', unlock, true)
+    return removeListeners
   }, [])
-  const readCurrent = useCallback(() => {
-    if (currentRef.current) read(currentRef.current)
-  }, [read])
+
+  const read = useCallback((text: string, onNoVoice: () => void = () => undefined) => {
+    pendingRef.current = undefined
+    readSentence(text, configRef.current, onNoVoice)
+  }, [])
 
   return useMemo(
-    () => ({ read, readWhenAllowed, readPending, setCurrent, readCurrent, stop, preload: load }),
-    [load, read, readCurrent, readPending, readWhenAllowed, setCurrent, stop],
+    () => ({
+      read,
+      readWhenAllowed: (text, onNoVoice) => {
+        if (hasBeenActive()) return read(text, onNoVoice)
+        stopReading()
+        pendingRef.current = () => read(text, onNoVoice)
+      },
+      readPending: () => pendingRef.current?.(),
+      readWord: (word) => readWord(word, configRef.current),
+      setCurrent: (text, getWord) => {
+        currentRef.current = { text, getWord }
+      },
+      readCurrent: () => {
+        const { current } = currentRef
+        if (current) read(current.text, () => readWord(current.getWord(), configRef.current))
+      },
+      stopSentence: () => {
+        pendingRef.current = undefined
+        stopSentence()
+      },
+      stop: () => {
+        pendingRef.current = undefined
+        stopReading()
+      },
+      preload: (text) => preloadWords(text, configRef.current.isBritish),
+    }),
+    [read],
   )
 }
