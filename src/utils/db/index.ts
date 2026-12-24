@@ -44,8 +44,32 @@ db.wordRecords.mapToClass(WordRecord)
 db.chapterRecords.mapToClass(ChapterRecord)
 db.reviewRecords.mapToClass(ReviewRecord)
 
+/**
+ * Two records with the same content are the same attempt. The dictionary and the chapter are left out, like in the merge
+ * of a backup: a mistake may have been filed under a review at first.
+ */
+function getContent({ word, timeStamp, timing, wrongCount }: IWordRecord) {
+  return JSON.stringify([word, timeStamp, timing, wrongCount])
+}
+
 // All queries wait for this, so that the error book and the review see these mistakes at once.
-db.on('ready', () => saveInterruptedWords((records) => db.wordRecords.bulkAdd(records)))
+db.on('ready', () =>
+  saveInterruptedWords((records) =>
+    // Tabs that open at the same time all have these records. The first one saves them, and the others find them here.
+    db.transaction('rw', db.wordRecords, async () => {
+      const contents = new Set(records.map(getContent))
+      const saved = await db.wordRecords
+        .where('word')
+        .anyOf(records.map(({ word }) => word))
+        .filter((record) => contents.has(getContent(record)))
+        .toArray()
+      const savedContents = new Set(saved.map(getContent))
+      await db.wordRecords.bulkAdd(records.filter((record) => !savedContents.has(getContent(record))))
+    }),
+  ),
+)
+
+type SavedRecord = IWordRecord & { id: number }
 
 /** The words that the database has not confirmed yet. Each gives its id, or `undefined` when it was not saved. */
 const savingWords = new Set<Promise<number | undefined>>()
@@ -165,14 +189,6 @@ export function useSaveWordRecord() {
   )
 }
 
-/**
- * Two records with the same content are the same attempt. The dictionary and the chapter are left out, like in the merge
- * of a backup: a mistake may have been filed under a review at first.
- */
-function getContent({ word, timeStamp, timing, wrongCount }: IWordRecord) {
-  return JSON.stringify([word, timeStamp, timing, wrongCount])
-}
-
 export function useDeleteMistakes() {
   /** Deletes the attempts with a mistake and returns them. The others still count for the reviews and the statistics. */
   const deleteMistakes = useCallback(async (word: string, dict: string): Promise<IWordRecord[]> => {
@@ -196,21 +212,23 @@ export function useDeleteMistakes() {
   const restoreWordRecords = useCallback(
     (records: IWordRecord[]) =>
       db.transaction('rw', db.wordRecords, async () => {
-        for (const record of records) {
+        // Equal records are separate attempts, so each one needs a copy of its own.
+        const restoredIds = new Set<number>()
+        for (const record of records as SavedRecord[]) {
+          let { id } = record
           const content = getContent(record)
-          const copy = await db.wordRecords
-            .where({ word: record.word })
-            .filter((other) => getContent(other) === content)
-            .first()
-          if (copy) continue
+          const copies = db.wordRecords.where({ word: record.word }).filter((other) => getContent(other) === content)
+          const copy = ((await copies.toArray()) as SavedRecord[]).find((other) => !restoredIds.has(other.id))
+          // Undoing the merge deletes the copy, and must not take this record with it.
+          if (copy) await db.wordRecords.delete(copy.id)
 
-          let id = (record as IWordRecord & { id: number }).id
           if (await db.wordRecords.get(id)) {
             // Right after the other record, so the order of the practice stays.
             const next = (await db.wordRecords.where(':id').above(id).first()) as { id: number } | undefined
             id = next ? (id + next.id) / 2 : id + 1
           }
-          await db.wordRecords.add({ ...record, id } as unknown as IWordRecord)
+          await db.wordRecords.add({ ...record, id } as SavedRecord)
+          restoredIds.add(id)
         }
       }),
     [],

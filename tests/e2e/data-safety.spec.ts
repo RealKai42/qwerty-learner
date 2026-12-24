@@ -103,7 +103,7 @@ test('undo keeps the records that another tab merged after the deletion', async 
   await page.goto('/error-book')
   await page.getByRole('button', { name: '删除 govern 的错误记录' }).click()
   await expect(page.getByText('已删除「govern」的错误记录')).toBeVisible()
-  // The first record comes back under another id, from before it was moved out of the daily review. Another word takes
+  // A copy of the first record from before it was moved out of the daily review. It gives way to the original. Another word takes
   // the id of the second one.
   await insertRecords(page, [
     { ...first, id: 0.5, dict: 'daily-review', chapter: -1 },
@@ -113,7 +113,7 @@ test('undo keeps the records that another tab merged after the deletion', async 
   await page.getByRole('button', { name: '撤销' }).click()
   await expect(page.getByRole('listitem')).toHaveCount(2)
   expect((await readTable(page, 'wordRecords')).map(({ id, word, wrongCount }) => [id, word, wrongCount])).toEqual([
-    [0.5, 'govern', 1],
+    [1, 'govern', 1],
     [2, 'kettle', 0],
     [2.5, 'govern', 2],
     [3, 'salary', 1],
@@ -170,6 +170,21 @@ test('a mistake is kept when the page is refreshed or closed in the middle of th
   await next.goto('/error-book')
   await expect(next.getByRole('listitem')).toHaveCount(2)
   expect((await read(next)).slice(3)).toEqual([['numerous', 1]])
+})
+
+test('tabs that open at the same time save a kept mistake once', async ({ page, context }) => {
+  await page.goto('/')
+  await addRecords(page, [toRecord('salary', 3)])
+  const { origin } = new URL(page.url())
+  const record = toRecord('cancel', 1, 1)
+  // A page of the site that does not open the database.
+  await page.goto(`${origin}/926.json`)
+  await page.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), record)
+  const tabs = await Promise.all([1, 2, 3, 4].map(() => context.newPage()))
+  await Promise.all(tabs.map((tab) => tab.goto(origin)))
+  for (const tab of tabs) await expect.poll(() => readWord(tab)).not.toBe('')
+  await tabs[0].waitForTimeout(1000)
+  expect((await readTable(tabs[0], 'wordRecords')).map(({ word }) => word)).toEqual(['salary', 'cancel'])
 })
 
 test('a chapter is recorded when the next one is opened before the last word is saved', async ({ page }) => {

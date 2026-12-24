@@ -780,6 +780,28 @@ test.describe('undo', () => {
     expect(await readData(page)).toEqual(before)
   })
 
+  test('a deletion and a merge in two tabs can both be undone', async ({ browser }) => {
+    const mistake = { wrongCount: 1, mistakes: { 0: ['x'] } }
+    // Two equal attempts, and another one.
+    const twin = wordRecord('conceal', START + 1, mistake)
+    const wordRecords = [wordRecord('own', START), twin, twin, wordRecord('conceal', START + 9, mistake)]
+    const page = await openWith(browser, { wordRecords })
+    const before = await readData(page)
+    const backup = await saveBackup(page)
+    const errorBook = await page.context().newPage()
+    await errorBook.goto('/error-book')
+    await errorBook.getByRole('button', { name: '删除 conceal 的错误记录' }).click()
+    await expect(errorBook.getByText('已删除「conceal」的错误记录')).toBeVisible()
+    await merge(page, backup)
+    await expect(page.getByText('已合并，多了 3 条记录')).toBeVisible()
+    await errorBook.getByRole('button', { name: '撤销' }).click()
+    await expect(errorBook.getByRole('listitem')).toHaveCount(1)
+    expect((await readData(page)).wordRecords).toEqual(before.wordRecords)
+    await undoButton(page).click()
+    await expect(page.getByText('已恢复到合并之前')).toBeVisible()
+    expect((await readData(page)).wordRecords).toEqual(before.wordRecords)
+  })
+
   test('only the last of two merges is undone', async ({ browser }) => {
     const page = await openWith(browser, { wordRecords: [wordRecord('own', START)] })
     await merge(page, await makeBackup(browser, { wordRecords: [wordRecord('first', START + 1)] }))
