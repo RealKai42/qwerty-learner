@@ -1,23 +1,30 @@
-import { WordBookButton, useWordBookToggle } from '@/components/WordBookButton'
+import { WordBookButton, useWordSource } from '@/components/WordBookButton'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { currentDictInfoAtom } from '@/store'
 import type { Word } from '@/typings'
+import { useToggleWordBook } from '@/utils/db/word-book'
 import { useAtomValue } from 'jotai'
-import { useCallback, useRef } from 'react'
+import { memo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
-export default function WordCard({ word, isActive }: { word: Word; isActive: boolean }) {
+type WordCardProps = { word: Word; isActive: boolean; isSaved: boolean }
+
+function WordCard({ word, isActive, isSaved }: WordCardProps) {
   const { t } = useTranslation()
   const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
+  // Loading the sounds of all words would slow down the opening of the list. The pointer comes before the click.
+  const [sound, setSound] = useState<'none' | 'loaded' | 'playing'>('none')
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
 
-  const { isSaved, toggle } = useWordBookToggle(word)
+  const toggle = useToggleWordBook(word, useWordSource(word))
 
-  const handlePlay = useCallback(() => {
-    wordPronunciationIconRef.current?.play()
-  }, [])
+  const loadSound = () => setSound((old) => (old === 'none' ? 'loaded' : old))
+  const handlePlay = () => {
+    if (sound === 'none') setSound('playing')
+    else wordPronunciationIconRef.current?.play()
+  }
 
   return (
     <div
@@ -25,6 +32,7 @@ export default function WordCard({ word, isActive }: { word: Word; isActive: boo
         isActive ? 'bg-indigo-50 dark:bg-indigo-500/20' : 'hover:bg-gray-100 dark:hover:bg-gray-700'
       }`}
       key={word.name}
+      onPointerEnter={loadSound}
       onClick={handlePlay}
     >
       <div className="flex-1">
@@ -37,6 +45,8 @@ export default function WordCard({ word, isActive }: { word: Word; isActive: boo
       <WordPronunciationIcon
         word={word}
         lang={currentLanguage}
+        canLoad={sound !== 'none'}
+        autoPlay={sound === 'playing'}
         className={ICON_BUTTON}
         iconClassName="h-[18px] w-[18px]"
         label={t('wordBook.playWord', { word: word.name })}
@@ -45,3 +55,5 @@ export default function WordCard({ word, isActive }: { word: Word; isActive: boo
     </div>
   )
 }
+
+export default memo(WordCard)

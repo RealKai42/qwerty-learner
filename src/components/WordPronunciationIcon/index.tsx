@@ -25,13 +25,15 @@ const Icon = React.forwardRef<
     iconClassName?: string
     autoPlay?: boolean
     canUsePreloaded?: boolean
+    /** Whether to load the sound already. A long list waits until the user gets to the word. */
+    canLoad?: boolean
     label?: string
     tooltip?: string
   }
->(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, label, tooltip }, ref) => {
+>(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, canLoad = true, label, tooltip }, ref) => {
   const { t } = useTranslation()
   const { play, stop, isPlaying, hasFailed, reload } = usePronunciationSound(
-    getPronunciationText(word, lang),
+    canLoad ? getPronunciationText(word, lang) : '',
     undefined,
     word.notation,
     canUsePreloaded,

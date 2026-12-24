@@ -7,10 +7,11 @@ import { ICON_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { getChapterName } from '@/utils'
+import { useWordsInWordBook } from '@/utils/db/word-book'
 import { Dialog } from '@headlessui/react'
 import * as ScrollArea from '@radix-ui/react-scroll-area'
 import { useAtomValue } from 'jotai'
-import { useContext, useState } from 'react'
+import { useContext, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import ListIcon from '~icons/tabler/list'
 import IconX from '~icons/tabler/x'
@@ -64,9 +65,7 @@ export default function WordList({ skippedCount }: { skippedCount: number }) {
         )}
         <ScrollArea.Root className="flex-1 select-none overflow-y-auto ">
           <ScrollArea.Viewport className="h-full w-full px-3">
-            <div className="flex h-full w-full flex-col ">
-              <WordCards />
-            </div>
+            <WordCards />
           </ScrollArea.Viewport>
           <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent " orientation="vertical"></ScrollArea.Scrollbar>
         </ScrollArea.Root>
@@ -79,11 +78,26 @@ export default function WordList({ skippedCount }: { skippedCount: number }) {
 function WordCards() {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { words, index: currentIndex } = useContext(CurrentWordContext)!
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const savedWords = useWordsInWordBook(words, language)
+  const containerRef = useRef<HTMLDivElement>(null)
+
+  // The list opens at the current word. A layout effect is too early: the dialog is not on the page yet, and has no size.
+  useEffect(() => {
+    const list = containerRef.current?.closest('[data-radix-scroll-area-viewport]')
+    const card = containerRef.current?.children[currentIndex]
+    if (!list || !card) return
+    const listBox = list.getBoundingClientRect()
+    const cardBox = card.getBoundingClientRect()
+    list.scrollTop += cardBox.top + cardBox.height / 2 - (listBox.top + listBox.height / 2)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
   return (
-    <>
+    <div ref={containerRef} className="flex h-full w-full flex-col">
       {words.map((word, index) => (
-        <WordCard word={word} key={`${word.name}_${index}`} isActive={currentIndex === index} />
+        <WordCard word={word} key={`${word.name}_${index}`} isActive={currentIndex === index} isSaved={savedWords.has(word)} />
       ))}
-    </>
+    </div>
   )
 }
