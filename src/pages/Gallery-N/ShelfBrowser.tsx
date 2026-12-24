@@ -2,7 +2,7 @@ import DictionaryCard from './DictionaryCard'
 import DictionarySetRow from './DictionarySetRow'
 import type { DictPractice } from './hooks/useDictPractices'
 import type { ArrangedShelf, ShelfPosition } from './shelves'
-import { arrangedTabs } from './shelves'
+import { arrangedTabs, isListed } from './shelves'
 import { getShelfText } from '@/i18n/dictionary'
 import type { DictionaryTab } from '@/resources/dictionaryShelves'
 import { RadioGroup } from '@headlessui/react'
@@ -136,15 +136,17 @@ function ShelfContent({ shelf: { hint, blocks }, practices, currentDictId, onOpe
             />
           ) : (
             <div key={block.dictionaries[0].id} className="grid grid-cols-2 gap-3 py-3 first:pt-0 lg:grid-cols-3">
-              {block.dictionaries.map((dictionary) => (
-                <DictionaryCard
-                  key={dictionary.id}
-                  dictionary={dictionary}
-                  practice={practices.get(dictionary.id)}
-                  isCurrent={dictionary.id === currentDictId}
-                  onOpen={onOpen}
-                />
-              ))}
+              {block.dictionaries
+                .filter(({ id }) => isListed(id, practices, currentDictId))
+                .map((dictionary) => (
+                  <DictionaryCard
+                    key={dictionary.id}
+                    dictionary={dictionary}
+                    practice={practices.get(dictionary.id)}
+                    isCurrent={dictionary.id === currentDictId}
+                    onOpen={onOpen}
+                  />
+                ))}
             </div>
           ),
         )}

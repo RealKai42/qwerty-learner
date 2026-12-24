@@ -682,41 +682,52 @@
       "description": "Common BEC words"
     },
     "PTE_junior": {
-      "name": "PTE basic words"
+      "name": "PTE basic words",
+      "description": "Common basic PTE words, with their forms"
     },
     "WFD": {
       "name": "WFD mistakes, February",
       "description": "PTE WFD mistakes, February"
     },
     "PTE_senior": {
-      "name": "PTE advanced words"
+      "name": "PTE advanced words",
+      "description": "Common advanced PTE words, with their forms"
     },
     "PTE_FIB_R_junior": {
-      "name": "Reading FIB, basic"
+      "name": "Reading FIB, basic",
+      "description": "Basic words of PTE Reading: Fill in the Blanks"
     },
     "PTE_FIB_R_senior": {
-      "name": "Reading FIB, advanced"
+      "name": "Reading FIB, advanced",
+      "description": "Harder words of PTE Reading: Fill in the Blanks"
     },
     "PTE_WFD": {
-      "name": "WFD recalled words"
+      "name": "WFD recalled words",
+      "description": "Words of PTE Listening: Write from Dictation"
     },
     "PTE_FIB_L": {
-      "name": "Listening FIB"
+      "name": "Listening FIB",
+      "description": "Words of PTE Listening: Fill in the Blanks"
     },
     "PTE_Basic_apeuni": {
-      "name": "PTE basic words, xingji"
+      "name": "PTE basic words, short definitions",
+      "description": "Common basic PTE words, xingji list"
     },
     "PTE_Advanced_apeuni.json": {
-      "name": "PTE advanced words, xingji"
+      "name": "PTE advanced words, short definitions",
+      "description": "Common advanced PTE words, xingji list"
     },
     "PTE_Read_apeuni.json": {
-      "name": "PTE Reading FIB, xingji"
+      "name": "PTE Reading FIB",
+      "description": "Words of Reading: Fill in the Blanks, all levels, xingji list"
     },
     "PTE_Listening_apeuni.json": {
-      "name": "PTE Listening FIB, xingji"
+      "name": "PTE Listening FIB",
+      "description": "Words of Listening: Fill in the Blanks, xingji list"
     },
     "TOEIC": {
-      "name": "TOEIC words"
+      "name": "TOEIC words",
+      "description": "Common TOEIC words"
     },
     "Duolingo_Vocabulary_B1": {
       "name": "Duolingo vocabulary B1",

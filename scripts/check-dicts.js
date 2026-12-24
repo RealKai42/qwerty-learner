@@ -126,12 +126,13 @@ loadResource('dictionaryAliases.ts').dictionaryAliases.forEach(({ words, ids = [
 })
 
 // The shelves of the gallery name every dictionary at most once. One that is missing there goes to a shelf by its tags.
+const shelves = loadResource('dictionaryShelves.ts')
 const shelfTexts = JSON.parse(fs.readFileSync(path.join(root, 'src', 'locales', 'en', 'dictionaries.json'), 'utf-8')).shelves
 const checkShelfText = (text) => {
   if (text && /[\u4e00-\u9fff]/.test(text) && !shelfTexts[text.replace(/\d+/g, '{n}')]) errors.push(`shelves: no English text for ${text}`)
 }
 const shelvedIds = new Set()
-loadResource('dictionaryShelves.ts').dictionaryTabs.forEach((tab) => {
+shelves.dictionaryTabs.forEach((tab) => {
   checkShelfText(tab.name)
   tab.shelves.forEach((shelf) => {
     checkShelfText(shelf.name)
@@ -147,6 +148,11 @@ loadResource('dictionaryShelves.ts').dictionaryTabs.forEach((tab) => {
       })
     })
   })
+})
+
+Object.entries(shelves.supersededDictionaries).forEach((ids) => {
+  ids.filter((id) => !urlById.has(id)).forEach((id) => errors.push(`superseded dictionaries: no dictionary has the id ${id}`))
+  if (ids[1] in shelves.supersededDictionaries) errors.push(`superseded dictionaries: ${ids[1]} is one itself`)
 })
 
 if (entries.length === 0) errors.push('no dictionaries found')

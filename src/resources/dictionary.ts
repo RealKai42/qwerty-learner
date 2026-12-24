@@ -1974,7 +1974,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'PTE_junior',
     name: 'PTE 基础词汇',
-    description: '',
+    description: 'PTE 常见基础词，释义附词形变化',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_junior.json',
@@ -2007,7 +2007,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'PTE_senior',
     name: 'PTE 高阶词汇',
-    description: '',
+    description: 'PTE 常见高阶词，释义附词形变化',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_senior.json',
@@ -2018,7 +2018,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'PTE_FIB_R_junior',
     name: '阅读 FIB 基础机经词汇',
-    description: '',
+    description: 'PTE 阅读填空题（Fill in the Blanks）的基础词',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_FIB_R_junior.json',
@@ -2029,7 +2029,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'PTE_FIB_R_senior',
     name: '阅读 FIB 高阶机经词汇',
-    description: '',
+    description: 'PTE 阅读填空题（Fill in the Blanks）的较难词',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_FIB_R_senior.json',
@@ -2040,7 +2040,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'PTE_WFD',
     name: 'WFD 机经词汇',
-    description: '',
+    description: 'PTE 听写句子题（Write from Dictation）的词',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_WFD.json',
@@ -2051,7 +2051,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'PTE_FIB_L',
     name: '听力 FIB 机经词汇',
-    description: '',
+    description: 'PTE 听力填空题（Fill in the Blanks）的词',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_FIB_L.json',
@@ -2061,8 +2061,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'PTE_Basic_apeuni',
-    name: 'PTE 基础词汇 xingji',
-    description: '',
+    name: 'PTE 基础词汇（简明释义）',
+    description: 'PTE 常见基础词，xingji 词表',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_Basic_apeuni.json',
@@ -2072,8 +2072,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'PTE_Advanced_apeuni.json',
-    name: 'PTE 高阶词汇 xingji',
-    description: '',
+    name: 'PTE 高阶词汇（简明释义）',
+    description: 'PTE 常见高阶词，xingji 词表',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_Advanced_apeuni.json',
@@ -2083,8 +2083,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'PTE_Read_apeuni.json',
-    name: 'PTE 阅读FIB机经词汇 xingji',
-    description: '',
+    name: 'PTE 阅读 FIB 机经词汇',
+    description: '阅读填空题（Fill in the Blanks）的词，不分难度，xingji 词表',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_Read_apeuni.json',
@@ -2094,8 +2094,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'PTE_Listening_apeuni.json',
-    name: 'PTE 听力FIB机经词汇 xingji',
-    description: '',
+    name: 'PTE 听力 FIB 机经词汇',
+    description: '听力填空题（Fill in the Blanks）的词，xingji 词表',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/PTE_Listening_apeuni.json',
@@ -2106,7 +2106,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'TOEIC',
     name: 'TOEIC 词汇',
-    description: '',
+    description: '托业考试常见词',
     category: '国际考试',
     tags: ['TOEIC'],
     url: '/dicts/TOEIC.json',

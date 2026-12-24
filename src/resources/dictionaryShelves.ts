@@ -559,13 +559,15 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: 'GRE · GMAT',
         accepts: hasTag('GRE', 'GMAT'),
-        items: ['gre', 'gre3000', 'gmat', 'gre1500', 'GRE-computer-based-test', 'ZaiYaoNiMing_GRE3000', 'GRE_equivalent', 'GRE_ciyileiji'],
+        items: ['gre', 'ZaiYaoNiMing_GRE3000', 'gre3000', 'gmat', 'gre1500', 'GRE-computer-based-test', 'GRE_equivalent', 'GRE_ciyileiji'],
       },
       { name: 'SAT · ACT', accepts: hasTag('SAT'), items: ['sat-1700-2025-day-grouped', 'sat', 'SATen', 'act-words'] },
       {
         name: 'PTE',
         accepts: hasTag('PTE'),
         items: [
+          'PTE_Basic_apeuni',
+          'PTE_Advanced_apeuni.json',
           'PTE_junior',
           'PTE_senior',
           'WFD',
@@ -573,15 +575,13 @@ export const dictionaryTabs: DictionaryTab[] = [
           'PTE_FIB_R_senior',
           'PTE_WFD',
           'PTE_FIB_L',
-          'PTE_Basic_apeuni',
-          'PTE_Advanced_apeuni.json',
           'PTE_Read_apeuni.json',
           'PTE_Listening_apeuni.json',
           'Common-Phrases-PTE-Unofficial',
         ],
       },
       { name: 'KET · PET', accepts: hasTag('KET', 'PET', 'FCE'), items: ['ket', 'pet-2024', 'Common-Phrases-FCE-Unofficial'] },
-      { name: '商务 · 托业', accepts: hasTag('BEC', 'TOEIC'), items: ['bec2', 'bec3', 'TOEIC'] },
+      { name: '商务 · 托业', accepts: hasTag('BEC', 'TOEIC'), items: ['bec3', 'bec2', 'TOEIC'] },
       {
         name: '多邻国',
         items: [
@@ -949,3 +949,16 @@ dictionaryTabs.forEach(({ shelves }) =>
     }),
   ),
 )
+
+/**
+ * Dictionaries that have nearly the same words as a better one, which is named after each of them.
+ * The gallery shows them only to those who have practiced them.
+ */
+export const supersededDictionaries: Record<string, string> = {
+  // These have no parts of speech, or repeat the forms of each word in the definition.
+  gre3000: 'ZaiYaoNiMing_GRE3000',
+  PTE_junior: 'PTE_Basic_apeuni',
+  PTE_senior: 'PTE_Advanced_apeuni.json',
+  // All of its words are in the other one, which has 72 more.
+  bec2: 'bec3',
+}

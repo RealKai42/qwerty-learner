@@ -163,3 +163,24 @@ test('a volume has the same name in the gallery and on the practice page', async
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect(page.getByRole('link', { name: '人教版 新教材 三上' })).toBeVisible()
 })
+
+test('a dictionary with a better twin is only listed for those who have practiced it', async ({ page }) => {
+  const twin = page.getByRole('button', { name: /^GRE3000/ })
+  const shelf = async () => {
+    await page.getByRole('radio', { name: '出国' }).click()
+    await page.getByRole('radio', { name: 'GRE · GMAT' }).click()
+    await expect(page.getByRole('button', { name: /^再要你命GRE3000/ })).toBeVisible()
+  }
+  await page.goto('/gallery')
+  await shelf()
+  await expect(twin).toHaveCount(0)
+  await page.getByRole('searchbox').fill('gre3000')
+  await expect(page.getByRole('button', { name: /^再要你命GRE3000/ })).toBeVisible()
+  await expect(twin).toHaveCount(0)
+
+  await addFinishedChapters(page, chapters('gre3000', 2, 1000))
+  await shelf()
+  await expect(twin.last()).toBeVisible()
+  await page.getByRole('searchbox').fill('gre3000')
+  await expect(twin).toHaveCount(1)
+})
