@@ -8,19 +8,23 @@ on:
 
 jobs:
   e2e:
+    name: e2e (${{ matrix.name || matrix.browser }})
     runs-on: ubuntu-latest
     # The browsers and their system packages are in the image. Installing the packages with apt took up to 20 minutes.
     # Change the version together with @playwright/test in yarn.lock. The tests cannot find the browsers otherwise.
     container:
       image: mcr.microsoft.com/playwright:v1.65.1-resolute
       options: --user 1001 --ipc=host
-    # WebKit is the slowest, with more than 20 minutes for 380 tests.
-    timeout-minutes: 40
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
         # Pull requests get a fast answer from Chromium. The other engines run after the merge.
-        browser: ${{ fromJSON(github.event_name == 'pull_request' && '["chromium"]' || '["chromium", "firefox", "webkit"]') }}
+        # WebKit runs in two halves, on two machines. In one run, its machine stopped after about 300 tests.
+        include: >-
+          ${{ fromJSON(github.event_name == 'pull_request'
+          && '[{"browser":"chromium"}]'
+          || '[{"browser":"chromium"},{"browser":"firefox"},{"browser":"webkit","name":"webkit 1","shard":"1/2"},{"browser":"webkit","name":"webkit 2","shard":"2/2"}]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,10 +36,10 @@ jobs:
       - name: Check the dictionaries
         run: yarn check:dicts
       - name: Run the tests
-        run: yarn test:e2e --project=${{ matrix.browser }}
+        run: yarn test:e2e --project=${{ matrix.browser }} --shard=${{ matrix.shard || '1/1' }}
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: playwright-report-${{ matrix.browser }}
+          name: playwright-report-${{ matrix.name || matrix.browser }}
           path: playwright-report/
           retention-days: 14
