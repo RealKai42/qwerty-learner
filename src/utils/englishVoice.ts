@@ -6,8 +6,6 @@ const POOR_VOICES =
 
 /** In milliseconds. A voice of the system starts at once, but one from the internet may never come. */
 const START_TIMEOUT = 3000
-/** In milliseconds. Without another voice, a slow one is worth waiting for. */
-const LAST_START_TIMEOUT = 10000
 /** In milliseconds. Browsers fill the list of voices only some time after it is asked for. */
 const VOICES_TIMEOUT = 1000
 
@@ -32,6 +30,14 @@ export function sortEnglishVoices(voices: SpeechSynthesisVoice[], isBritish: boo
     .map((voice) => ({ voice, score: getScore(voice) }))
     .sort((a, b) => b.score - a.score)
     .map(({ voice }) => voice)
+}
+
+/** Undefined if the browser does not tell. Some speak without a list of voices. */
+export function hasEnglishVoice(): boolean | undefined {
+  const synth = getSynth()
+  if (!synth) return false
+  const voices = synth.getVoices()
+  return voices.length === 0 ? undefined : sortEnglishVoices(voices, false).length > 0
 }
 
 /** Voices from the internet that did not work the last time. The voices of the system come before them. */
@@ -88,8 +94,7 @@ export function speakEnglish(text: string, options: SpeakOptions) {
       if (error !== 'canceled' && error !== 'interrupted' && error !== 'not-allowed') onFailure()
     }
     current = utterance
-    const isLastSlow = voice && !voice.localService && next.length === 0
-    timer = window.setTimeout(onFailure, isLastSlow ? LAST_START_TIMEOUT : START_TIMEOUT)
+    timer = window.setTimeout(onFailure, START_TIMEOUT)
     synth.speak(utterance)
   }
 

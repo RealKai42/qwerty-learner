@@ -1,5 +1,5 @@
 import { MENU_ITEM, PANEL, TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
-import { useVoiceStatus } from '@/hooks/useVoiceStatus'
+import { useVoiceMode } from '@/hooks/useVoiceMode'
 import type { SentenceHint } from '@/store/sentenceAtom'
 import { SENTENCE_HINTS, sentenceConfigAtom } from '@/store/sentenceAtom'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -12,7 +12,7 @@ import IconEye from '~icons/tabler/eye'
 export default function HintSwitcher() {
   const { t } = useTranslation()
   const [{ hint }, setConfig] = useAtom(sentenceConfigAtom)
-  const hasNoVoice = useVoiceStatus() === 'unavailable'
+  const hasNoVoice = useVoiceMode() === 'unavailable'
   const label = t('sentence.hint.button', { name: t(`sentence.hint.${hint}`) })
 
   return (

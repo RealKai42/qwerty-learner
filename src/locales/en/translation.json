@@ -900,6 +900,7 @@
       "readAloud": "Read aloud",
       "readAloudHint": "Press {{key}} to listen at any time",
       "readAloudHintNoKey": "The speaker at the top reads it too",
+      "readAloudWords": "This computer cannot read whole sentences, so each word is read as you type it. An English voice from the system settings reads whole sentences",
       "readAloudNoVoice": "Sentences cannot be read aloud right now. Check the network, or add an English voice in the system settings",
       "keep": "Keep input after a mistake",
       "keepOff": "A mistake now clears the word",

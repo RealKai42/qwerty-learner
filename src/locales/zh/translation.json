@@ -900,6 +900,7 @@
       "readAloud": "自动朗读",
       "readAloudHint": "随时可以按 {{key}} 听",
       "readAloudHintNoKey": "也可以点顶部的喇叭听",
+      "readAloudWords": "这台电脑读不了整句，打到哪个词就读哪个词。在系统设置里添加英语语音后，可以听整句",
       "readAloudNoVoice": "现在读不出句子，请检查网络，或者在系统设置里添加英语语音",
       "keep": "打错后保留输入",
       "keepOff": "现在打错会清空这个词，从头打",

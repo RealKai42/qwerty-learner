@@ -1,4 +1,4 @@
-import type { LineResult } from '../SentenceTyper'
+import type { LineResult, TyperWord } from '../SentenceTyper'
 import { SentenceTyper } from '../SentenceTyper'
 import { getCharacter } from '../keys'
 import type { Session } from '../session'
@@ -11,6 +11,7 @@ import Flow from './Flow'
 import SessionDots from './SessionDots'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySound from '@/hooks/useKeySounds'
+import { useVoiceMode } from '@/hooks/useVoiceMode'
 import InfoBox from '@/pages/Typing/components/Speed/InfoBox'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { formatDuration } from '@/utils'
@@ -52,15 +53,23 @@ export default function Practice({ session: initialSession, sentences, readAloud
     setTyped((old) => (old.has(line) ? new Set(Array.from(old).filter((other) => other !== line)) : old))
     const { mode } = items[line]
     const { en } = sentences[line]
-    readAloud.setCurrent(en)
+    readAloud.setCurrent(en, () => typer.word.text)
     // The other ways would give the answer away.
-    const isRead = mode === 'dictation' || (mode === 'copy' && config.isReadAloud)
-    if (isRead) readAloud.readWhenAllowed(en)
-    else readAloud.stop()
-    // The other ways read the sentence once it is typed.
-    if (!isRead && config.isReadAloud) readAloud.preload(en)
-    const next = sentences[line + 1]
-    if (next && (config.isReadAloud || items[line + 1].mode === 'dictation')) readAloud.preload(next.en)
+    if (mode === 'dictation') readAloud.readWhenAllowed(en, () => typer.line === line && readAloud.readWord(typer.word.text))
+    else if (mode === 'copy' && config.isReadAloud) readAloud.readWhenAllowed(en)
+    else readAloud.stopSentence()
+  }
+
+  // Without a voice for sentences, each word is read as the user types it.
+  const onEnterWord = ({ line, text }: TyperWord) => {
+    if (items[line].mode === 'dictation') readAloud.readWord(text)
+  }
+  const onStartWord = (word: TyperWord) => {
+    if (config.isReadAloud && items[word.line].mode !== 'dictation' && !typer.isHidden(word)) readAloud.readWord(word.text)
+  }
+  /** A hidden word is not given away before. */
+  const onWordTyped = (word: TyperWord) => {
+    if (config.isReadAloud && items[word.line].mode !== 'dictation' && typer.isHidden(word)) readAloud.readWord(word.text)
   }
 
   const onLineTyped = (line: number, { words, ...result }: LineResult) => {
@@ -80,8 +89,9 @@ export default function Practice({ session: initialSession, sentences, readAloud
   }
 
   // The typer keeps the first functions it gets, so they look up the latest ones.
-  const eventsRef = useRef({ onEnterLine, onLineTyped, onFinish, playKeySound, playWrongSound, config })
-  eventsRef.current = { onEnterLine, onLineTyped, onFinish, playKeySound, playWrongSound, config }
+  const events = { onEnterLine, onEnterWord, onStartWord, onWordTyped, onLineTyped, onFinish, playKeySound, playWrongSound, config }
+  const eventsRef = useRef(events)
+  eventsRef.current = events
 
   const isMountedRef = useRef(false)
   const [typer] = useState(() => {
@@ -94,6 +104,9 @@ export default function Practice({ session: initialSession, sentences, readAloud
       onKey: (isRight) => (isRight ? eventsRef.current.playKeySound() : eventsRef.current.playWrongSound()),
       // The first line is entered once the page shows it. Otherwise it would be read twice.
       onEnterLine: (line) => isMountedRef.current && eventsRef.current.onEnterLine(line),
+      onEnterWord: (word) => eventsRef.current.onEnterWord(word),
+      onStartWord: (word) => eventsRef.current.onStartWord(word),
+      onWordTyped: (word) => eventsRef.current.onWordTyped(word),
       onLineTyped: (line, result) => eventsRef.current.onLineTyped(line, result),
       onMistake: (line, draft) => {
         if (!sessionRef.current.isRetry) saveDraft({ ...draft, sessionId: sessionRef.current.id, index: line })
@@ -110,6 +123,15 @@ export default function Practice({ session: initialSession, sentences, readAloud
     eventsRef.current.onEnterLine(typer.line)
     return () => typer.destroy()
   }, [typer])
+
+  const voiceMode = useVoiceMode()
+  const isByWord = voiceMode === 'words' || voiceMode === 'unavailable'
+  useEffect(() => {
+    if (!isByWord) return
+    ;[session.index, session.index + 1]
+      .filter((line) => items[line] && (config.isReadAloud || items[line].mode === 'dictation'))
+      .forEach((line) => readAloud.preload(sentences[line].en))
+  }, [isByWord, session.index, config.isReadAloud, items, sentences, readAloud])
 
   const goTo = (line: number) => {
     if (items[line] && line !== typer.line) typer.goToLine(line)

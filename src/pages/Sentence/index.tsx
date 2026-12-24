@@ -99,7 +99,7 @@ export default function SentencePage() {
   }
 
   const onFinish = async (finished: Session) => {
-    readAloud.stop()
+    readAloud.stopSentence()
     finish(finished)
     setResult({ session: finished })
     const dueTomorrow = countDueTomorrow(await readHistory())

@@ -1,7 +1,7 @@
 import { Key } from './Flow'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { TOOL_ICON } from '@/components/ui/styles'
-import { useVoiceStatus } from '@/hooks/useVoiceStatus'
+import { useVoiceMode } from '@/hooks/useVoiceMode'
 import ToolPopover from '@/pages/Typing/components/ToolPopover'
 import { hotkeyConfigAtom } from '@/store'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
@@ -14,7 +14,7 @@ export default function SentenceSetting() {
   const { t } = useTranslation()
   const [{ isReadAloud, onMistake, isStrict }, setConfig] = useAtom(sentenceConfigAtom)
   const { peek, pronounce } = useAtomValue(hotkeyConfigAtom)
-  const hasNoVoice = useVoiceStatus() === 'unavailable'
+  const voiceMode = useVoiceMode()
   const isKept = onMistake === 'continue'
 
   const keys = [
@@ -29,8 +29,10 @@ export default function SentenceSetting() {
         <SettingSwitch
           label={t('sentence.settings.readAloud')}
           description={
-            hasNoVoice
+            voiceMode === 'unavailable'
               ? t('sentence.settings.readAloudNoVoice')
+              : voiceMode === 'words'
+              ? t('sentence.settings.readAloudWords')
               : pronounce
               ? t('sentence.settings.readAloudHint', { key: formatHotkey(pronounce) })
               : t('sentence.settings.readAloudHintNoKey')

@@ -1,17 +1,12 @@
-import type { SpokenWord } from './spokenWords'
-import { getWordTiming } from './wordTimings'
+import { getSpokenWords } from './spokenWords'
 
 /** The sound of one word from Youdao. */
 type Clip = {
   key: string
-  word: string
   audio: HTMLAudioElement
-  /** Whether it can be played. */
-  ready: Promise<boolean>
-  giveUp: () => void
-  isLoaded: boolean
-  /** Undefined unless it failed. */
-  failedAt?: number
+  /** Undefined while it loads. */
+  isLoaded?: boolean
+  failedAt: number
 }
 type PlayOptions = { volume: number; rate: number; isBritish: boolean }
 
@@ -20,22 +15,15 @@ const API = 'https://dict.youdao.com/dictvoice?audio='
 const MAX_CLIPS = 48
 /** In milliseconds. The network may be back by then. */
 const RETRY_AFTER = 5000
-/** In milliseconds, at normal speed. Single words fade out slowly, so the next one may begin during that. */
-const OVERLAP = 40
-/** In milliseconds. The end of a word can be a little later than estimated. */
-const TAIL = 150
-/** In milliseconds. A word that has not started by then is left out. */
-const START_TIMEOUT = 1500
-
-/** In milliseconds. */
-const BUSY_INTERVAL = 10
+/** In milliseconds. Youdao's sounds begin with some silence, in which the word before can end. */
+const OVERLAP = 300
 
 /** The word that was used last is at the end. */
 const clips = new Map<string, Clip>()
 /** Elements that may play without a key or a click, which Safari allows for each of them separately. */
 const freeAudios: HTMLAudioElement[] = []
 
-/** Makes the elements usable for the words that start by a timer. To be called during the first key or click. */
+/** Makes the elements usable for words that do not start with a key. To be called during the first key or click. */
 export function unlockWordSounds() {
   if (!navigator.vendor?.startsWith('Apple')) return
   clips.forEach(({ audio }) => {
@@ -51,133 +39,113 @@ export function unlockWordSounds() {
   }
 }
 
-function release(clip: Clip) {
-  clips.delete(clip.key)
-  clip.audio.pause()
-  clip.audio.oncanplaythrough = null
-  clip.audio.onerror = null
-  clip.giveUp()
+function release({ key, audio }: Clip) {
+  clips.delete(key)
+  audio.pause()
+  audio.oncanplaythrough = audio.onerror = audio.onended = null
   // Also ends a download.
-  clip.audio.removeAttribute('src')
-  clip.audio.load()
-  freeAudios.push(clip.audio)
+  audio.removeAttribute('src')
+  audio.load()
+  freeAudios.push(audio)
 }
 
 function getClip(word: string, isBritish: boolean): Clip {
   const key = `${isBritish ? 1 : 2}:${word}`
   const old = clips.get(key)
-  if (old && !(old.failedAt && Date.now() - old.failedAt > RETRY_AFTER)) {
+  if (old && !(old.isLoaded === false && Date.now() - old.failedAt > RETRY_AFTER)) {
     clips.delete(key)
     clips.set(key, old)
     return old
   }
   if (old) release(old)
   const audio = freeAudios.pop() ?? new Audio()
-  let settle: (isReady: boolean) => void = () => undefined
-  const ready = new Promise<boolean>((resolve) => (settle = resolve))
-  const clip: Clip = { key, word, audio, ready, giveUp: () => settle(false), isLoaded: false }
+  const clip: Clip = { key, audio, failedAt: 0 }
   audio.oncanplaythrough = () => {
+    if (clip.isLoaded) return
     clip.isLoaded = true
-    settle(true)
+    if (waiting?.clip === clip) waiting.onSettled()
   }
   audio.onerror = () => {
+    clip.isLoaded = false
     clip.failedAt = Date.now()
-    settle(false)
+    if (waiting?.clip === clip) waiting.onSettled()
   }
   audio.preload = 'auto'
   audio.src = `${API}${encodeURIComponent(word)}&type=${isBritish ? 1 : 2}`
   audio.load()
   clips.set(key, clip)
+  Array.from(clips.values()).slice(0, -MAX_CLIPS).forEach(release)
   return clip
 }
 
-/** Loads the words, each of them once. Tells for each word whether it can be played. */
-export function loadWords(words: SpokenWord[], isBritish: boolean): Promise<boolean[]> {
-  const loading = words.map(({ word }) => getClip(word, isBritish).ready)
-  Array.from(clips.values()).slice(0, -MAX_CLIPS).forEach(release)
-  return Promise.all(loading)
+/** Loads the words of a sentence, so that each of them plays without a delay. */
+export function preloadWords(sentence: string, isBritish: boolean) {
+  sentence.split(/\s+/).forEach((word) => getSpokenWords(word).forEach((part) => getClip(part, isBritish)))
 }
 
-export function unloadWords() {
-  stopWords()
-  Array.from(clips.values()).forEach(release)
-}
+export const hasLoadedWords = () => Array.from(clips.values()).some(({ isLoaded }) => isLoaded)
 
-let playing = 0
-const timers = new Set<number>()
+/** The clip that plays as soon as it has loaded. */
+let waiting: { clip: Clip; onSettled: () => void } | undefined
+let playing: Clip | undefined
+let playId = 0
+const endTimers = new Set<number>()
 
-function wait(milliseconds: number, action: () => void) {
-  const timer = window.setTimeout(() => {
-    timers.delete(timer)
-    action()
-  }, Math.max(0, milliseconds))
-  timers.add(timer)
-  return timer
-}
-
-function rewind(audio: HTMLAudioElement) {
+function rewind({ audio }: Clip) {
   audio.pause()
   if (audio.readyState > 0) audio.currentTime = 0
 }
 
-export function stopWords() {
-  playing += 1
-  timers.forEach((timer) => window.clearTimeout(timer))
-  timers.clear()
-  clips.forEach(({ audio }) => {
-    audio.onplaying = null
-    if (!audio.paused) rewind(audio)
-  })
+export function stopWord() {
+  playId += 1
+  waiting = undefined
+  playing = undefined
+  endTimers.forEach((timer) => window.clearTimeout(timer))
+  endTimers.clear()
+  clips.forEach((clip) => !clip.audio.paused && rewind(clip))
 }
 
-/**
- * Plays the loaded words one after another, and leaves out the others. Returns false if there are none.
- *
- * Every file has silence around the word. Browsers can neither cut Youdao's files nor start in the
- * middle of them, so each word starts early enough that its silence is over when the word before ends.
- */
-export function playWords(words: SpokenWord[], { volume, rate, isBritish }: PlayOptions, onStart?: () => void) {
-  stopWords()
-  const id = playing
-  const queue = words.map(({ word, pause }) => ({ clip: getClip(word, isBritish), pause })).filter(({ clip }) => clip.isLoaded)
+/** Plays a word of a sentence. The word before gets a moment to end. `onSettled` tells whether Youdao has the word. */
+export function playWord(word: string, { volume, rate, isBritish }: PlayOptions, onSettled: (hasSound: boolean) => void) {
+  playId += 1
+  const id = playId
+  const parts = getSpokenWords(word)
+  const last = playing
+  if (last) last.audio.onended = null
+  playing = undefined
+  waiting = undefined
 
   const playFrom = (index: number): void => {
-    const item = queue[index]
-    if (!item || playing !== id) return
-    const { audio, word } = item.clip
-    // The same word may still be at its end, and it has only one element.
-    if (!audio.paused) return void wait(BUSY_INTERVAL, () => playFrom(index))
-    const { trail, gain } = getWordTiming(word, isBritish, audio.duration * 1000)
-    let isStarted = false
-
-    const onPlaying = () => {
-      if (isStarted || playing !== id) return
-      isStarted = true
-      window.clearTimeout(timeout)
-      timers.delete(timeout)
-      if (index === 0) onStart?.()
-      const end = audio.duration * 1000 - trail
-      const elapsed = audio.currentTime * 1000
-      const next = queue[index + 1]
-      wait((end + TAIL - elapsed) / rate, () => rewind(audio))
-      if (!next) return
-      const nextLead = getWordTiming(next.clip.word, isBritish, next.clip.audio.duration * 1000).lead
-      wait((end + item.pause - OVERLAP - nextLead - elapsed) / rate, () => playFrom(index + 1))
+    if (index >= parts.length || playId !== id) return
+    const clip = getClip(parts[index], isBritish)
+    const { audio } = clip
+    if (clip.isLoaded === undefined) {
+      waiting = { clip, onSettled: () => playFrom(index) }
+      return
     }
-    const timeout = wait(START_TIMEOUT, () => {
-      isStarted = true
-      rewind(audio)
-      playFrom(index + 1)
-    })
+    waiting = undefined
+    onSettled(clip.isLoaded)
+    if (!clip.isLoaded) return playFrom(index + 1)
 
-    audio.volume = Math.min(1, volume * gain)
+    if (last && index === 0 && last !== clip && !last.audio.paused) {
+      const timer = window.setTimeout(() => {
+        endTimers.delete(timer)
+        if (playing !== last) rewind(last)
+      }, OVERLAP / rate)
+      endTimers.add(timer)
+    }
+    // The same word once more starts over.
+    if (!audio.paused || audio.currentTime > 0) rewind(clip)
+    playing = clip
+    audio.volume = volume
     audio.playbackRate = rate
-    audio.onplaying = onPlaying
-    audio.play().catch((error: DOMException) => {
-      // Before the first key or click, nothing may play. The words after it would not either.
-      if (playing === id && error.name === 'NotAllowedError') stopWords()
-    })
+    audio.onended = () => playFrom(index + 1)
+    audio.play().catch(() => undefined)
   }
   playFrom(0)
-  return queue.length > 0
+}
+
+export function unloadWords() {
+  stopWord()
+  Array.from(clips.values()).forEach(release)
 }

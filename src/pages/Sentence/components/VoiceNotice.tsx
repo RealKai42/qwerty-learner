@@ -1,4 +1,4 @@
-import { useVoiceStatus } from '@/hooks/useVoiceStatus'
+import { useVoiceMode } from '@/hooks/useVoiceMode'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { useAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
@@ -12,10 +12,10 @@ type VoiceNoticeProps = {
 /** Says why there is no sound, and leads out of dictation, which cannot be done without. */
 export default function VoiceNotice({ isAsked, onClose }: VoiceNoticeProps) {
   const { t } = useTranslation()
-  const status = useVoiceStatus()
+  const mode = useVoiceMode()
   const [{ hint }, setConfig] = useAtom(sentenceConfigAtom)
   const isDictation = hint === 'dictation'
-  if (status !== 'unavailable' || !(isDictation || isAsked)) return null
+  if (mode !== 'unavailable' || !(isDictation || isAsked)) return null
 
   return (
     <div
