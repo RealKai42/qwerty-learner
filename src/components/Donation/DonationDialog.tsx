@@ -1,9 +1,10 @@
 import KeepsakeCard from './KeepsakeCard'
+import PayOnPhone from './PayOnPhone'
 import ReasonPicture from './ReasonPicture'
 import type { Amount } from './amounts'
 import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, isSpecialAmount } from './amounts'
 import { townArt, townNight } from './art/dialog.js'
-import { drawKeepsake, toPng } from './art/picture'
+import { drawKeepsake, toDataUrl, toPng } from './art/picture'
 import { pickWords } from './art/words.js'
 import { loadDonationFonts } from './fonts'
 import styles from './index.module.css'
@@ -16,7 +17,8 @@ import { RULES, daysBetween } from './rules'
 import { readPracticeStats, readPracticedWords } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
-import { GHOST_BUTTON, ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { GHOST_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
 import { Dialog, RadioGroup, Transition } from '@headlessui/react'
@@ -100,6 +102,7 @@ type DialogContentProps = DonationDialogState & {
 
 function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupport, onLeft }: DialogContentProps) {
   const { t } = useTranslation()
+  const isTouchDevice = useIsTouchDevice()
   const [history, setHistory] = useAtom(donationHistoryAtom)
   const [isThanks, setIsThanks] = useState(false)
   // The dialog keeps its words when the user becomes a supporter in it.
@@ -191,7 +194,9 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
   }
 
   const town = useMemo(() => toTown(stats), [stats])
-  const manualTexts = stats.words > 0 ? 'donate.scenes.words' : 'donate.manual'
+  // Most phones cannot practice, so their visitors have no town yet.
+  const emptyTexts = isTouchDevice ? 'donate.manualOnPhone' : 'donate.manual'
+  const manualTexts = stats.words > 0 ? 'donate.scenes.words' : emptyTexts
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
   const values = scene?.values ?? { words: stats.words, days: stats.practiceDays }
 
@@ -239,7 +244,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                     </div>
                     <div className="grid min-h-[548px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[340px_460px]">
                       <ReasonPicture reason={reason} stats={stats} town={town} isSpecial={isSpecialAmount(amount)} />
-                      <div className="flex flex-col px-8 pt-[26px]">
+                      <div className="flex min-w-0 flex-col px-5 pt-[26px] min-[480px]:px-8">
                         <Dialog.Title
                           className={`text-[25px] font-semibold leading-[1.35] min-[850px]:pr-6 ${
                             // The font of the title only has the characters of the fixed texts.
@@ -269,7 +274,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                                   checked
                                     ? 'bg-[#FFC94D] text-[#3a2a00] shadow-[0_0_0_4px_#ffc94d40,0_0_24px_#ffc94d90]'
                                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                                } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800`
+                                } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
                               }
                             >
                               {option === 'custom' ? t('donate.custom') : option}
@@ -278,6 +283,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                         </RadioGroup>
                         <p className="mt-[7px] text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t(`donate.amounts.${amount}`)}</p>
 
+                        {isTouchDevice && <PayOnPhone amount={amount} onAction={record} />}
                         <div className="mt-2 flex gap-5">
                           <QrCode
                             image={QR_CODES[amount][0]}
@@ -314,7 +320,11 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
                               {t('donate.mute', { days: RULES.muteDays })}
                             </button>
                           )}
-                          <button type="button" className={`ml-auto !h-10 !px-5 !text-[15px] ${PRIMARY_BUTTON}`} onClick={onConfirm}>
+                          <button
+                            type="button"
+                            className={`ml-auto !h-10 !px-5 !text-[15px] ${isTouchDevice ? OUTLINE_BUTTON : PRIMARY_BUTTON}`}
+                            onClick={onConfirm}
+                          >
                             {t('donate.confirm')}
                           </button>
                         </div>
@@ -359,6 +369,8 @@ const NIGHT_BUTTON =
 function Thanks({ reason, stats, onSave, onClose }: ThanksProps) {
   const { t } = useTranslation()
   const [history] = useAtom(donationHistoryAtom)
+  const isTouchDevice = useIsTouchDevice()
+  const [pngUrl, setPngUrl] = useState<string>()
   const [saving, setSaving] = useState<'no' | 'yes' | 'failed'>('no')
   const doneRef = useRef<HTMLButtonElement>(null)
   useEffect(() => doneRef.current?.focus(), [])
@@ -379,8 +391,13 @@ function Thanks({ reason, stats, onSave, onClose }: ThanksProps) {
     if (!card) return
     setSaving('yes')
     try {
-      const [png, { saveAs }] = await Promise.all([toPng(card.picture), import('file-saver')])
-      saveAs(png, 'Qwerty-Learner-thanks.png')
+      if (isTouchDevice) {
+        // The browsers inside other apps cannot download, but every phone can save an image with a long press.
+        setPngUrl(await toDataUrl(await toPng(card.picture)))
+      } else {
+        const [png, { saveAs }] = await Promise.all([toPng(card.picture), import('file-saver')])
+        saveAs(png, 'Qwerty-Learner-thanks.png')
+      }
       onSave()
       setSaving('no')
     } catch {
@@ -406,8 +423,8 @@ function Thanks({ reason, stats, onSave, onClose }: ThanksProps) {
         <IconX className="h-5 w-5" />
       </button>
 
-      <div className="relative flex flex-col px-10 pb-[22px] pt-10 min-[850px]:pb-[34px] min-[850px]:pr-0">
-        <Dialog.Title className={`text-[38px] font-semibold leading-[1.35] [&:lang(en)]:text-[28px] ${styles.title}`}>
+      <div className="relative flex flex-col px-7 pb-[22px] pt-10 min-[480px]:px-10 min-[850px]:pb-[34px] min-[850px]:pr-0">
+        <Dialog.Title className={`text-[min(10vw,38px)] font-semibold leading-[1.35] [&:lang(en)]:text-[28px] ${styles.title}`}>
           {t('donate.thanks')}
         </Dialog.Title>
         <p className="mt-3 whitespace-pre-line text-[15px] leading-[1.75] text-white/90">
@@ -419,15 +436,22 @@ function Thanks({ reason, stats, onSave, onClose }: ThanksProps) {
               {t('donate.saveFailed')}
             </p>
           )}
+          {pngUrl && (
+            <p role="status" className="mb-2 text-[15px] text-[#FFD261]">
+              {t('donate.longPress')}
+            </p>
+          )}
           <div className="flex gap-2.5">
-            <button
-              type="button"
-              className={`${NIGHT_BUTTON} bg-white text-gray-900 hover:bg-gray-200`}
-              onClick={onSaveCard}
-              disabled={saving === 'yes'}
-            >
-              {t('donate.saveCard')}
-            </button>
+            {!pngUrl && (
+              <button
+                type="button"
+                className={`${NIGHT_BUTTON} bg-white text-gray-900 hover:bg-gray-200`}
+                onClick={onSaveCard}
+                disabled={saving === 'yes'}
+              >
+                {t('donate.saveCard')}
+              </button>
+            )}
             <button ref={doneRef} type="button" className={`${NIGHT_BUTTON} bg-white/20 hover:bg-white/30`} onClick={onClose}>
               {t('donate.done')}
             </button>
@@ -437,7 +461,7 @@ function Thanks({ reason, stats, onSave, onClose }: ThanksProps) {
 
       {card && (
         <div className={`${styles.picture} relative mx-auto mb-7 self-center min-[850px]:mb-0 min-[850px]:ml-0`}>
-          <KeepsakeCard {...card} edition={isSpecial ? 'special' : 'standard'} />
+          <KeepsakeCard {...card} pngUrl={pngUrl} edition={isSpecial ? 'special' : 'standard'} />
         </div>
       )}
     </div>
@@ -467,10 +491,10 @@ function Goodbye({ stats }: { stats: PracticeStats }) {
 
 function QrCode({ image, name, icon }: { image: string; name: string; icon: JSX.Element }) {
   return (
-    <figure className="flex flex-col items-center gap-[5px]">
+    <figure className="flex min-w-0 flex-col items-center gap-[5px]">
       {/* The codes need a white edge to scan, also in the dark. */}
       <div className="rounded-[14px] border border-gray-200 bg-white p-[7px] dark:border-transparent">
-        <img src={image} alt={name} className="h-40 w-40" />
+        <img src={image} alt={name} className="aspect-square w-40" />
       </div>
       <figcaption className="flex items-center gap-1.5 text-[13px] leading-[18px] text-gray-600 dark:text-gray-300">
         {icon}

@@ -1,4 +1,5 @@
 import useKeySounds from '@/hooks/useKeySounds'
+import { isDialogOpen } from '@/utils/hotkeys'
 import type { RefObject } from 'react'
 import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 
@@ -79,7 +80,7 @@ export function usePracticeDemo(container: RefObject<HTMLElement>) {
   useEffect(() => {
     if (!isVisible) return
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing || e.repeat) return
+      if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing || e.repeat || isDialogOpen()) return
       if (/^[a-z]$/i.test(e.key)) press(e.key.toLowerCase())
     }
     window.addEventListener('keydown', onKeyDown)

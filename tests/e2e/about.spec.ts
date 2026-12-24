@@ -101,3 +101,75 @@ test('the English interface has its own introduction', async ({ page }) => {
   await page.getByRole('link', { name: 'Start practicing' }).first().click()
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
+
+test('the introduction invites to donate, and Escape only closes the invitation', async ({ page }) => {
+  await page.goto('/about')
+  const confirm = page.getByRole('button', { name: '我已支持' })
+  const buttons = page.getByRole('main').getByRole('button', { name: '支持我们' })
+  await expect(buttons).toHaveCount(2)
+  for (const button of await buttons.all()) {
+    await button.click()
+    await expect(confirm).toBeVisible()
+    // On a computer the codes are enough.
+    await expect(page.getByRole('link', { name: /打开支付宝/ })).toBeHidden()
+    await page.keyboard.press('Escape')
+    // It takes the keys until it has faded out.
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(heading(page)).toBeVisible()
+  }
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+})
+
+test.describe('on a phone', () => {
+  test.use({ viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true, permissions: ['clipboard-read', 'clipboard-write'] })
+  test.skip(({ browserName }) => browserName !== 'chromium', 'Only Chromium emulates a phone with a clipboard.')
+
+  test('people can pay without scanning their own screen, and save the picture', async ({ page, context }) => {
+    await page.goto('/')
+    await page.getByRole('main').getByRole('button', { name: '支持我们' }).first().click()
+    const dialog = page.getByRole('dialog')
+
+    const links = new Set<string | null>()
+    for (const amount of ['6', '12', '36', '50', '66', '随意']) {
+      await dialog.getByRole('radio', { name: amount, exact: true }).click()
+      const name = amount === '随意' ? '打开支付宝，自己填金额' : `打开支付宝，付 ${amount} 元`
+      const link = dialog.getByRole('link', { name })
+      await expect(link).toHaveAttribute('href', /^https:\/\/qr\.alipay\.com\/\w+$/)
+      links.add(await link.getAttribute('href'))
+    }
+    expect(links.size).toBe(6)
+    const outside = await dialog.locator('a, button, img, p').evaluateAll(
+      (elements) =>
+        elements.filter((element) => {
+          const { left, right } = element.getBoundingClientRect()
+          return left < 0 || right > window.innerWidth
+        }).length,
+    )
+    expect(outside).toBe(0)
+
+    // The copied link opens the invitation on a computer.
+    await dialog.getByRole('button', { name: '复制链接' }).click()
+    await expect(dialog.getByRole('button', { name: '已复制' })).toBeVisible()
+    const url = await page.evaluate(() => navigator.clipboard.readText())
+    const other = await context.newPage()
+    await other.goto(url)
+    await expect(other.getByRole('button', { name: '我已支持' })).toBeVisible()
+    await expect(other).toHaveURL(/\/about$/)
+    await other.close()
+
+    // Without the clipboard, the address is there to copy by hand.
+    await expect(dialog.getByText(/about\?support$/)).toBeHidden()
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = () => Promise.reject(new Error('refused'))
+      document.execCommand = () => false
+    })
+    await dialog.getByRole('button', { name: '复制链接' }).click()
+    await expect(dialog.getByText(/about\?support$/)).toBeVisible()
+
+    await dialog.getByRole('button', { name: '我已支持' }).click()
+    await dialog.getByRole('button', { name: '保存图片' }).click()
+    await expect(dialog.getByText('长按图片，保存到手机。')).toBeVisible()
+    await expect(dialog.getByRole('img', { name: '纪念图片' })).toHaveAttribute('src', /^data:image\/png/)
+  })
+})
