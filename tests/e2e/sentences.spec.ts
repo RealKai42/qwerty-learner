@@ -858,6 +858,62 @@ test.describe('records', () => {
   })
 })
 
+test.describe('invitation to donate', () => {
+  const later = (page: Page) => page.getByRole('dialog').getByRole('button', { name: '下次再说' })
+  /** Types the first group without a mistake, after `count` sentences from other days. */
+  async function finishGroup(page: Page, count: number, donation?: Record<string, unknown>) {
+    if (donation) await page.addInitScript((donation) => localStorage.setItem('donation', JSON.stringify(donation)), donation)
+    await open(page)
+    await addRecords(
+      page,
+      Array.from({ length: count }, (_, i) => sentence(`0-${i}`, { mode: 'copy' })),
+    )
+    await type(page, `${[...SENTENCES.slice(0, 10), ...SENTENCES.slice(0, 10)].join(' ')} `)
+    await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
+  }
+
+  test('comes after a group, once a day, and leaves the keys to the results', async ({ page }) => {
+    await finishGroup(page, 80)
+    await expect(page.getByRole('heading', { name: '这一组，一个都没错' })).toBeVisible()
+    await expect(page.getByText('20 句，全部一次打对。')).toBeVisible()
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(500)
+    await expect(later(page)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+
+    await page.keyboard.press('Enter')
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[10])
+    await type(page, `${[...SENTENCES.slice(10, 20), ...SENTENCES.slice(10, 20)].join(' ')} `)
+    await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
+    // Longer than the results stay alone.
+    await page.waitForTimeout(4000)
+    await expect(later(page)).toBeHidden()
+  })
+
+  test('counts the sentences', async ({ page }) => {
+    await finishGroup(page, 180)
+    await expect(page.getByRole('heading', { name: '200 个句子，亮起一座小镇' })).toBeVisible()
+  })
+
+  const history = { supports: [], shown: {}, dismissals: 0, deferrals: 0 }
+  for (const { name, count, donation } of [
+    { name: 'someone new', count: 79 },
+    { name: 'someone who was invited after words today', count: 180, donation: { ...history, lastShownAt: Date.now() } },
+    {
+      name: 'someone who donated 29 days ago',
+      count: 180,
+      donation: { ...history, supports: [{ at: Date.now() - 29 * DAY * 1000, amount: 12 }] },
+    },
+  ]) {
+    test(`does not come for ${name}`, async ({ page }) => {
+      await finishGroup(page, count, donation)
+      await page.waitForTimeout(4000)
+      await expect(later(page)).toBeHidden()
+    })
+  }
+})
+
 test.describe('backup', () => {
   for (const [count, isShown] of [
     [180, true],

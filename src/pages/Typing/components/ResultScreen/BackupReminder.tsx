@@ -31,7 +31,7 @@ function isBackupDue(count: number, { backupAt, backupCount = 0, remindAfter }: 
 function isInvitationDay(history: Parameters<typeof chooseInvite>[2], now: number): boolean {
   if (history.lastShownAt !== undefined && daysBetween(history.lastShownAt, now) === 0) return true
   // With the most practice possible, only the time since the last invitation or donation can still prevent one.
-  const stats = { chapters: Number.MAX_SAFE_INTEGER, words: 0, practiceDays: 0, streak: 0 }
+  const stats = { chapters: Number.MAX_SAFE_INTEGER, words: 0, sentences: 0, practiceDays: 0, streak: 0 }
   const chapter = { words: 1, practicedWords: 1, wrongWords: 0, accuracy: 100, wpm: 0 }
   const decision = chooseInvite(stats, chapter, history, dayjs(now).endOf('day').valueOf())
   return !('reason' in decision) || !['muted', 'supported', 'interval'].includes(decision.reason)

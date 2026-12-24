@@ -97,6 +97,22 @@
       "chapters": {
         "title": "{{chapters, number}} chapters done",
         "detail": "You typed every one of them."
+      },
+      "sentences": {
+        "title": "{{sentences, number}} sentences lit up a town",
+        "detail": "You typed them word by word."
+      },
+      "sentenceDays": {
+        "title": "Day {{days, number}} of practice",
+        "detail": "You have typed {{sentences, number}} sentences so far."
+      },
+      "perfectSentences": {
+        "title": "Not a single mistake",
+        "detail": "All {{words}} sentences right the first time."
+      },
+      "sentenceSteps": {
+        "title": "{{sentences, number}} sentences done",
+        "detail": "You typed every one of them."
       }
     },
     "chooseAmount": "Choose an amount (RMB)",

@@ -97,6 +97,22 @@
       "chapters": {
         "title": "练完 {{chapters, number}} 章，小镇又大了些",
         "detail": "一章一章，都是你敲出来的。"
+      },
+      "sentences": {
+        "title": "{{sentences, number}} 个句子，亮起一座小镇",
+        "detail": "一个词一个词，都是你敲出来的。"
+      },
+      "sentenceDays": {
+        "title": "第 {{days, number}} 天，小镇又热闹了些",
+        "detail": "到今天，你已经敲过 {{sentences, number}} 个句子。"
+      },
+      "perfectSentences": {
+        "title": "这一组，一个都没错",
+        "detail": "{{words}} 句，全部一次打对。"
+      },
+      "sentenceSteps": {
+        "title": "打完 {{sentences, number}} 个句子，小镇又大了些",
+        "detail": "一句一句，都是你敲出来的。"
       }
     },
     "chooseAmount": "选择金额（元）",

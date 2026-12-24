@@ -33,7 +33,7 @@ import IconX from '~icons/tabler/x'
 const GOODBYE_TIME = 2400
 const PREPARE_DELAY = 500
 
-const NO_STATS: PracticeStats = { chapters: 0, words: 0, practiceDays: 0, streak: 0 }
+const NO_STATS: PracticeStats = { chapters: 0, words: 0, sentences: 0, practiceDays: 0, streak: 0 }
 
 /** The town in the dialog only grows with practice. The pictures are the ones that change every time. */
 const toTown = ({ practiceDays, words }: PracticeStats) => ({ days: practiceDays, words, theme: 0, seed: 'you' })
@@ -192,10 +192,11 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   const town = useMemo(() => toTown(stats), [stats])
   // Most phones cannot practice, so their visitors have no town yet.
   const emptyTexts = isTouchDevice ? 'donate.manualOnPhone' : 'donate.manual'
-  const manualTexts = stats.words > 0 ? 'donate.scenes.words' : emptyTexts
+  const practicedTexts = stats.words > 0 ? 'donate.scenes.words' : 'donate.scenes.sentences'
+  const manualTexts = stats.words + stats.sentences > 0 ? practicedTexts : emptyTexts
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
   const amountText = t(`donate.amounts.${amount}`)
-  const values = scene?.values ?? { words: stats.words, days: stats.practiceDays }
+  const values = scene?.values ?? { words: stats.words, sentences: stats.sentences, days: stats.practiceDays }
 
   return (
     <Transition.Root appear show={isOpen} as={Fragment} afterLeave={onLeft}>
