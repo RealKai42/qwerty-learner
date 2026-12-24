@@ -31,6 +31,8 @@ async function typeWords(page: Page, count: number) {
 }
 
 async function chooseChapter(page: Page, number: number) {
+  // On a slow machine, a click while the list still fades out can close it again.
+  await expect(page.getByRole('listbox')).toHaveCount(0)
   await page
     .locator('header')
     .getByRole('button', { name: /^第 \d+ 章$/ })
