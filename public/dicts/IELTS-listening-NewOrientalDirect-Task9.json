@@ -21,7 +21,9 @@
         "name": "surname",
         "trans": [
             "n. 姓"
-        ]
+        ],
+        "usphone": "ˈsɜːrneɪm",
+        "ukphone": "ˈsɜːneɪm"
     },
     {
         "name": "first name",
@@ -39,7 +41,9 @@
         "name": "title",
         "trans": [
             "n. 称谓"
-        ]
+        ],
+        "usphone": "ˈtaɪtl",
+        "ukphone": "ˈtaɪtl"
     },
     {
         "name": "country of origin",
@@ -51,25 +55,33 @@
         "name": "nationality",
         "trans": [
             "n. 国籍"
-        ]
+        ],
+        "usphone": "ˌnæʃəˈnæləti",
+        "ukphone": "ˌnæʃəˈnæləti"
     },
     {
         "name": "occupation",
         "trans": [
             "n. 职业"
-        ]
+        ],
+        "usphone": "ˌɑːkjuˈpeɪʃn",
+        "ukphone": "ˌɒkjuˈpeɪʃn"
     },
     {
         "name": "dentist",
         "trans": [
             "n. 牙医"
-        ]
+        ],
+        "usphone": "ˈdentɪst",
+        "ukphone": "ˈdentɪst"
     },
     {
         "name": "surgeon",
         "trans": [
             "n. 外科医生"
-        ]
+        ],
+        "usphone": "ˈsɜːrdʒən",
+        "ukphone": "ˈsɜːdʒən"
     },
     {
         "name": "interior designer",
@@ -87,13 +99,17 @@
         "name": "glasses",
         "trans": [
             "pl. n. 眼镜"
-        ]
+        ],
+        "usphone": "ˈɡlæsɪz",
+        "ukphone": "ˈɡlɑːsɪz"
     },
     {
         "name": "asthma",
         "trans": [
             "n. 哮喘"
-        ]
+        ],
+        "usphone": "ˈæzmə",
+        "ukphone": "ˈæsmə"
     },
     {
         "name": "heart disease",
@@ -105,37 +121,49 @@
         "name": "address",
         "trans": [
             "n. 地址"
-        ]
+        ],
+        "usphone": "əˈdres",
+        "ukphone": "əˈdres"
     },
     {
         "name": "road",
         "trans": [
             "n. 路"
-        ]
+        ],
+        "usphone": "roʊd",
+        "ukphone": "rəʊd"
     },
     {
         "name": "street",
         "trans": [
             "n. 街"
-        ]
+        ],
+        "usphone": "strit",
+        "ukphone": "striːt"
     },
     {
         "name": "avenue",
         "trans": [
             "n. 大街"
-        ]
+        ],
+        "usphone": "ˈævənuː",
+        "ukphone": "ˈævənjuː"
     },
     {
         "name": "lane",
         "trans": [
             "n. 小路"
-        ]
+        ],
+        "usphone": "len",
+        "ukphone": "leɪn"
     },
     {
         "name": "postcode",
         "trans": [
             "n. 【英】邮政编码"
-        ]
+        ],
+        "usphone": "ˈpoʊstkoʊd",
+        "ukphone": "ˈpəʊstkəʊd"
     },
     {
         "name": "zip code",
@@ -147,19 +175,25 @@
         "name": "emergency",
         "trans": [
             "n. 紧急情况"
-        ]
+        ],
+        "usphone": "ɪˈmɜːrdʒənsi",
+        "ukphone": "ɪˈmɜːdʒənsi"
     },
     {
         "name": "diet",
         "trans": [
             "n. 饮食"
-        ]
+        ],
+        "usphone": "ˈdaɪət",
+        "ukphone": "ˈdaɪət"
     },
     {
         "name": "vegetarian",
         "trans": [
             "n. 素食主义者"
-        ]
+        ],
+        "usphone": "ˌvedʒəˈteriən",
+        "ukphone": "ˌvedʒəˈteəriən"
     },
     {
         "name": "no red meat",
@@ -171,97 +205,129 @@
         "name": "elementary",
         "trans": [
             "adj. 基础的，初级的"
-        ]
+        ],
+        "usphone": "ˌelɪˈmentri",
+        "ukphone": "ˌelɪˈmentri"
     },
     {
         "name": "basic",
         "trans": [
             "adj. 基础的，初级的"
-        ]
+        ],
+        "usphone": "ˈbeɪsɪk",
+        "ukphone": "ˈbeɪsɪk"
     },
     {
         "name": "intermediate",
         "trans": [
             "adj. 中级的"
-        ]
+        ],
+        "usphone": "ˌɪntərˈmiːdiət",
+        "ukphone": "ˌɪntəˈmiːdiət"
     },
     {
         "name": "advanced",
         "trans": [
             "adj. 高级的"
-        ]
+        ],
+        "usphone": "ədˈvænst",
+        "ukphone": "ədˈvɑːnst"
     },
     {
         "name": "membership",
         "trans": [
             "n. 会员资格"
-        ]
+        ],
+        "usphone": "ˈmembərʃɪp",
+        "ukphone": "ˈmembəʃɪp"
     },
     {
         "name": "apply",
         "trans": [
             "v. 申请"
-        ]
+        ],
+        "usphone": "əˈplaɪ",
+        "ukphone": "əˈplaɪ"
     },
     {
         "name": "entitlement",
         "trans": [
             "n. 权利"
-        ]
+        ],
+        "usphone": "ɪnˈtaɪtlmənt",
+        "ukphone": "ɪnˈtaɪtlmənt"
     },
     {
         "name": "facilities",
         "trans": [
             "pl. n. 设施"
-        ]
+        ],
+        "usphone": "fəˈsɪlətiz",
+        "ukphone": "fəˈsɪlətiz"
     },
     {
         "name": "restricted",
         "trans": [
             "adj. 限制的"
-        ]
+        ],
+        "usphone": "rɪˈstrɪktɪd",
+        "ukphone": "rɪˈstrɪktɪd"
     },
     {
         "name": "swimming pool",
         "trans": [
             "n. 游泳池"
-        ]
+        ],
+        "usphone": "ˈswɪmɪŋ puːl",
+        "ukphone": "ˈswɪmɪŋ puːl"
     },
     {
         "name": "studio",
         "trans": [
             "n. 工作室"
-        ]
+        ],
+        "usphone": "ˈstuːdioʊ",
+        "ukphone": "ˈstjuːdiəʊ"
     },
     {
         "name": "preference",
         "trans": [
             "n. 偏好，偏爱"
-        ]
+        ],
+        "usphone": "ˈprefrəns",
+        "ukphone": "ˈprefrəns"
     },
     {
         "name": "priority",
         "trans": [
             "n. 优先权，优先做的事"
-        ]
+        ],
+        "usphone": "praɪˈɔːrəti",
+        "ukphone": "praɪˈɒrəti"
     },
     {
         "name": "session",
         "trans": [
             "n. 一段时间"
-        ]
+        ],
+        "usphone": "ˈseʃn",
+        "ukphone": "ˈseʃn"
     },
     {
         "name": "assess",
         "trans": [
             "v. 评价，评估"
-        ]
+        ],
+        "usphone": "əˈses",
+        "ukphone": "əˈses"
     },
     {
         "name": "restaurant",
         "trans": [
             "n. 餐厅"
-        ]
+        ],
+        "usphone": "ˈrestrɑːnt",
+        "ukphone": "ˈrestrɒnt"
     },
     {
         "name": "changing room",
@@ -273,6 +339,8 @@
         "name": "fee",
         "trans": [
             "n. 费用"
-        ]
+        ],
+        "usphone": "fi",
+        "ukphone": "fiː"
     }
 ]

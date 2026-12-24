@@ -80,7 +80,7 @@
     },
     {
         "name": "flint",
-        "usphone": "flint",
+        "usphone": "flɪnt",
         "ukphone": "flɪnt",
         "trans": [
             "n.燧石"
@@ -137,7 +137,7 @@
     {
         "name": "alpinist",
         "usphone": "['ælpinist]",
-        "ukphone": "",
+        "ukphone": "ˈælpɪnɪst",
         "trans": [
             "n.登山运动员"
         ]
@@ -209,7 +209,7 @@
     {
         "name": "Alpine",
         "usphone": "['ælpain]",
-        "ukphone": "",
+        "ukphone": "ˈælpaɪn",
         "trans": [
             "a.阿尔卑斯山的"
         ]
@@ -240,7 +240,7 @@
     {
         "name": "parishioner",
         "usphone": "[pә'riʃәnә]",
-        "ukphone": "",
+        "ukphone": "pəˈrɪʃənə(r)",
         "trans": [
             "n.教区居民"
         ]
@@ -280,7 +280,7 @@
     {
         "name": "Ulyanovsk",
         "usphone": "[u:'lja:nɔfsk]",
-        "ukphone": "",
+        "ukphone": "u:l'jɑ:nɔfsk",
         "trans": [
             "n.乌里扬诺夫斯克"
         ]
@@ -304,7 +304,7 @@
     {
         "name": "lotto",
         "usphone": "['lɔtou]",
-        "ukphone": "",
+        "ukphone": "ˈlɒtəʊ",
         "trans": [
             "n.一种有编号的纸牌"
         ]
@@ -320,7 +320,7 @@
     {
         "name": "blindfold",
         "usphone": "['blaindfәuld]",
-        "ukphone": "",
+        "ukphone": "ˈblaɪndfəʊld",
         "trans": [
             "a..被蒙上眼睛的"
         ]
@@ -350,7 +350,7 @@
     },
     {
         "name": "splendid",
-        "usphone": "'splendid",
+        "usphone": "ˈsplendɪd",
         "ukphone": "'splendɪd",
         "trans": [
             "a.灿烂的"
@@ -454,7 +454,7 @@
     {
         "name": "cliche",
         "usphone": "['kli:ʃei]",
-        "ukphone": "",
+        "ukphone": "ˈkliːʃeɪ",
         "trans": [
             "n.陈词滥调"
         ]
@@ -621,7 +621,7 @@
     {
         "name": "hull",
         "usphone": "[hʌl]",
-        "ukphone": "",
+        "ukphone": "hʌl",
         "trans": [
             "n.船体"
         ]
@@ -725,7 +725,7 @@
     {
         "name": "dialysis",
         "usphone": "[dai'ælisis]",
-        "ukphone": "",
+        "ukphone": "ˌdaɪˈæləsɪs",
         "trans": [
             "n.分离，分解；透析，渗析"
         ]
@@ -779,11 +779,12 @@
     },
     {
         "name": "espionage",
-        "ukphone": "",
+        "ukphone": "ˈespiənɑːʒ",
         "trans": [
             "n.间谍活动",
             "也作 title"
-        ]
+        ],
+        "usphone": "ˈespiənɑːʒ"
     },
     {
         "name": "Danish",
@@ -804,7 +805,7 @@
     {
         "name": "wandering",
         "usphone": "['wɔndәriŋ]",
-        "ukphone": "",
+        "ukphone": "ˈwɒndərɪŋ",
         "trans": [
             "a.漫游的"
         ]
@@ -836,7 +837,7 @@
     {
         "name": "conjuring",
         "usphone": "['kʌndʒәriŋ]",
-        "ukphone": "",
+        "ukphone": "ˈkʌndʒərɪŋ",
         "trans": [
             "n.魔术"
         ]
@@ -858,7 +859,7 @@
     {
         "name": "thither",
         "usphone": "['ðiðә]",
-        "ukphone": "",
+        "ukphone": "ˈðɪðə(r)",
         "trans": [
             "ad.向那里"
         ]
@@ -866,7 +867,7 @@
     {
         "name": "Dane",
         "usphone": "[dein]",
-        "ukphone": "",
+        "ukphone": "deɪn",
         "trans": [
             "n.丹麦人"
         ]
@@ -1017,10 +1018,11 @@
     },
     {
         "name": "workstation",
-        "ukphone": "",
+        "ukphone": "ˈwɜːksteɪʃn",
         "trans": [
             "n.工作站"
-        ]
+        ],
+        "usphone": "ˈwɜːrksteɪʃn"
     },
     {
         "name": "chip",
@@ -1040,10 +1042,11 @@
     },
     {
         "name": "Macintosh",
-        "ukphone": "",
+        "ukphone": "ˈmækɪntɒʃ",
         "trans": [
             "n.苹果机，一种个人电脑"
-        ]
+        ],
+        "usphone": "ˈmækənˌtɔʃ"
     },
     {
         "name": "penalize",
@@ -1135,7 +1138,7 @@
     {
         "name": "Kansas",
         "usphone": "['kænzәs]",
-        "ukphone": "",
+        "ukphone": "ˈkænzəs",
         "trans": [
             "n.堪萨斯(美国州名)"
         ]
@@ -1167,7 +1170,7 @@
     {
         "name": "justifiably",
         "usphone": "[-faiәbli]",
-        "ukphone": "",
+        "ukphone": "ˌdʒʌstɪˈfaɪəbli",
         "trans": [
             "ad.无可非议地"
         ]
@@ -1230,17 +1233,19 @@
     },
     {
         "name": "passionately",
-        "ukphone": "",
+        "ukphone": "ˈpæʃənətli",
         "trans": [
             "a..激昂地"
-        ]
+        ],
+        "usphone": "ˈpæʃənɪtli"
     },
     {
         "name": "painlessly",
-        "ukphone": "",
+        "ukphone": "ˈpeɪnləsli",
         "trans": [
             "a..毫无痛苦地"
-        ]
+        ],
+        "usphone": "ˈpeɪnləsli"
     },
     {
         "name": "vitality",
@@ -1253,7 +1258,7 @@
     {
         "name": "weariness",
         "usphone": "[wiәrinis]",
-        "ukphone": "",
+        "ukphone": "ˈwɪərinəs",
         "trans": [
             "n.疲惫感"
         ]
@@ -1324,7 +1329,7 @@
     },
     {
         "name": "debit",
-        "usphone": "'debit",
+        "usphone": "ˈdebɪt",
         "ukphone": "'debɪt",
         "trans": [
             "v.把…记入借方"
@@ -1443,7 +1448,7 @@
     {
         "name": "strata",
         "usphone": "['streitә]",
-        "ukphone": "",
+        "ukphone": "ˈstrɑːtə",
         "trans": [
             "n.岩层［复］(［单］stratum)"
         ]
@@ -1522,10 +1527,11 @@
     },
     {
         "name": "dust devil",
-        "ukphone": "",
+        "ukphone": "ˈdʌst devl",
         "trans": [
             "小尘暴，尘旋风"
-        ]
+        ],
+        "usphone": "ˈdʌst devl"
     },
     {
         "name": "squall",
@@ -1578,7 +1584,7 @@
     {
         "name": "Princeton",
         "usphone": "['prinstәn]",
-        "ukphone": "",
+        "ukphone": "ˈprɪnstən",
         "trans": [
             "n.普林斯顿(美国城市名)"
         ]
@@ -1608,11 +1614,12 @@
     },
     {
         "name": "secrecy",
-        "ukphone": "",
+        "ukphone": "ˈsiːkrəsi",
         "trans": [
             "n.秘密",
             "也作 title"
-        ]
+        ],
+        "usphone": "ˈsiːkrəsi"
     },
     {
         "name": "effectiveness",
@@ -1793,7 +1800,7 @@
     {
         "name": "ceaselessly",
         "usphone": "['si:slisli]",
-        "ukphone": "",
+        "ukphone": "ˈsiːsləsli",
         "trans": [
             "ad.不停地"
         ]
@@ -1833,7 +1840,7 @@
     {
         "name": "Antipodes",
         "usphone": "[æn'tipәdi:z]",
-        "ukphone": "",
+        "ukphone": "ænˈtɪpəˌdiːz",
         "trans": [
             "n.(the～)新西兰和澳大利亚(英)"
         ]
@@ -1897,7 +1904,7 @@
     {
         "name": "myxomatosis",
         "usphone": "['miksәmә'tәusis]",
-        "ukphone": "",
+        "ukphone": "ˌmɪksəməˈtəʊsɪs",
         "trans": [
             "n.多发性粘液瘤"
         ]
@@ -1992,11 +1999,12 @@
     },
     {
         "name": "porpoise",
-        "ukphone": "",
+        "ukphone": "ˈpɔːpəs",
         "trans": [
             "n.海豚",
             "也作 title"
-        ]
+        ],
+        "usphone": "ˈpɔːrpəs"
     },
     {
         "name": "mariner",
@@ -2056,10 +2064,11 @@
     },
     {
         "name": "waterlogged",
-        "ukphone": "",
+        "ukphone": "ˈwɔːtəlɒɡd",
         "trans": [
             "a.浸满水的"
-        ]
+        ],
+        "usphone": "ˈwɔːtərlɔːɡd"
     },
     {
         "name": "scent",
@@ -2112,7 +2121,7 @@
     {
         "name": "aquaplane",
         "usphone": "['ækwәplein]",
-        "ukphone": "",
+        "ukphone": "ˈækwəpleɪn",
         "trans": [
             "n.驾浪滑水板"
         ]
@@ -2120,7 +2129,7 @@
     {
         "name": "oceanarium",
         "usphone": "['ouʃәn'ʒәri-әm]",
-        "ukphone": "",
+        "ukphone": "ˌəʊʃəˈneəriəm",
         "trans": [
             "n.水族馆"
         ]
@@ -2215,10 +2224,11 @@
     },
     {
         "name": "electroencephalograph",
-        "ukphone": "",
+        "ukphone": "ɪˌlektrəʊɪnˈsef(ə)ləgrɑːf",
         "trans": [
             "n.脑电图仪"
-        ]
+        ],
+        "usphone": "ɪˈlektroenˈsefələɡræf"
     },
     {
         "name": "electrode",
@@ -2231,7 +2241,7 @@
     {
         "name": "scaly",
         "usphone": "['skeili]",
-        "ukphone": "",
+        "ukphone": "ˈskeɪli",
         "trans": [
             "n.头发"
         ]
@@ -2391,7 +2401,7 @@
     {
         "name": "strychnine",
         "usphone": "['striknin]",
-        "ukphone": "",
+        "ukphone": "ˈstrɪkniːn",
         "trans": [
             "n.马钱子碱"
         ]
@@ -2399,7 +2409,7 @@
     {
         "name": "mamba",
         "usphone": "['mɔmbә]",
-        "ukphone": "",
+        "ukphone": "ˈmæmbə",
         "trans": [
             "n.树眼镜蛇"
         ]
@@ -2423,7 +2433,7 @@
     {
         "name": "neurotoxic",
         "usphone": "['njuәrou'tɔksik, 'nu-]",
-        "ukphone": "",
+        "ukphone": "ˌnjʊərəʊˈtɒksɪk",
         "trans": [
             "a.毒害神经的"
         ]
@@ -2431,7 +2441,7 @@
     {
         "name": "viper",
         "usphone": "['vaipә]",
-        "ukphone": "",
+        "ukphone": "ˈvaɪpə",
         "trans": [
             "n.蝰蛇"
         ]
@@ -2446,15 +2456,16 @@
     },
     {
         "name": "haemolytic",
-        "ukphone": "",
+        "ukphone": "ˌhiːməʊˈlɪtɪk",
         "trans": [
             "a.溶血性的"
-        ]
+        ],
+        "usphone": "hiːmoʊˈlɪtɪk"
     },
     {
         "name": "viperine",
         "usphone": "['vaipәrin]",
-        "ukphone": "",
+        "ukphone": "ˈvaɪpəˌraɪn",
         "trans": [
             "a.毒蛇的"
         ]
@@ -2485,10 +2496,11 @@
     },
     {
         "name": "framed",
-        "ukphone": "",
+        "ukphone": "freɪmd",
         "trans": [
             "a.遭到陷害的"
-        ]
+        ],
+        "usphone": "freɪmd"
     },
     {
         "name": "vicious",
@@ -2508,15 +2520,16 @@
     },
     {
         "name": "vanished",
-        "ukphone": "",
+        "ukphone": "ˈvænɪʃd",
         "trans": [
             "a.消失了的"
-        ]
+        ],
+        "usphone": "ˈvænɪʃt"
     },
     {
         "name": "absurdly",
         "usphone": "[әb'sә:dli]",
-        "ukphone": "",
+        "ukphone": "əbˈsɜːdli",
         "trans": [
             "ad.荒诞地"
         ]
@@ -2531,10 +2544,11 @@
     },
     {
         "name": "encroaching",
-        "ukphone": "",
+        "ukphone": "ɪnˈkrəʊtʃɪŋ",
         "trans": [
             "a.渐渐渗入的"
-        ]
+        ],
+        "usphone": "in'krəutʃiŋ"
     },
     {
         "name": "Indian",
@@ -2570,8 +2584,8 @@
     },
     {
         "name": "disinherit",
-        "usphone": "['disin'herit]",
-        "ukphone": "",
+        "usphone": "ˌdɪsɪnˈherɪt",
+        "ukphone": "ˌdɪsɪnˈherɪt",
         "trans": [
             "v.剥夺…继承权"
         ]
@@ -2579,7 +2593,7 @@
     {
         "name": "undeclared",
         "usphone": "['ʌndi'klєәd]",
-        "ukphone": "",
+        "ukphone": "ˌʌndɪˈkleəd",
         "trans": [
             "a.未经宣布的"
         ]
@@ -2611,7 +2625,7 @@
     {
         "name": "immolation",
         "usphone": "imәu'leiʃәn",
-        "ukphone": "",
+        "ukphone": "ˌɪməˈleɪʃn",
         "trans": [
             "n.杀戮"
         ]
@@ -2707,7 +2721,7 @@
     {
         "name": "indifferently",
         "usphone": "[in'difrәntli]",
-        "ukphone": "",
+        "ukphone": "ɪnˈdɪfrəntli",
         "trans": [
             "ad.不在乎地"
         ]
@@ -2747,7 +2761,7 @@
     {
         "name": "albatross",
         "usphone": "['ælbәtrɔs]",
-        "ukphone": "",
+        "ukphone": "ˈælbətrɒs",
         "trans": [
             "n.信天翁"
         ]
@@ -2819,7 +2833,7 @@
     {
         "name": "propulsion",
         "usphone": "[prә'pʌlʃәn]",
-        "ukphone": "",
+        "ukphone": "prəˈpʌlʃn",
         "trans": [
             "n.推进力"
         ]
@@ -2931,14 +2945,14 @@
     {
         "name": "unutterable",
         "usphone": "[ʌn'ʌtәrәbl]",
-        "ukphone": "",
+        "ukphone": "ʌnˈʌtərəbl",
         "trans": [
             "a.不可言传的"
         ]
     },
     {
         "name": "invest",
-        "usphone": "in'vest",
+        "usphone": "ɪnˈvest",
         "ukphone": "ɪn'vest",
         "trans": [
             "v.赋予"
@@ -3123,7 +3137,7 @@
     {
         "name": "crevasse",
         "usphone": "[kri'væs]",
-        "ukphone": "",
+        "ukphone": "krəˈvæs",
         "trans": [
             "n.缝隙"
         ]
@@ -3131,7 +3145,7 @@
     {
         "name": "Siberian",
         "usphone": "[sai'biәriәn]",
-        "ukphone": "",
+        "ukphone": "saɪˈbɪəriən",
         "trans": [
             "a.西伯利亚的"
         ]
@@ -3167,10 +3181,11 @@
     },
     {
         "name": "bogged",
-        "ukphone": "",
+        "ukphone": "bɒɡd",
         "trans": [
             "a.陷入泥沼的，陷于困境的"
-        ]
+        ],
+        "usphone": "bɑːɡd"
     },
     {
         "name": "galleon",
@@ -3183,7 +3198,7 @@
     {
         "name": "Stockholm",
         "usphone": "['stɔkhәum]",
-        "ukphone": "",
+        "ukphone": "ˈstɒkhəʊm",
         "trans": [
             "n.斯德哥尔摩"
         ]
@@ -3263,7 +3278,7 @@
     {
         "name": "cherub",
         "usphone": "['tʃerәb]",
-        "ukphone": "",
+        "ukphone": "ˈtʃerəb",
         "trans": [
             "n.小天使"
         ]
@@ -3294,10 +3309,11 @@
     },
     {
         "name": "drifting",
-        "ukphone": "",
+        "ukphone": "ˈdrɪftɪŋ",
         "trans": [
             "a.弥漫的"
-        ]
+        ],
+        "usphone": "ˈdrɪftɪŋ"
     },
     {
         "name": "churn",
@@ -3446,7 +3462,7 @@
     {
         "name": "steepen",
         "usphone": "['sti:pәn]",
-        "ukphone": "",
+        "ukphone": "ˈstiːpən",
         "trans": [
             "v.变得更陡峭"
         ]
@@ -3462,7 +3478,7 @@
     {
         "name": "inrush",
         "usphone": "['inrʌʃ]",
-        "ukphone": "",
+        "ukphone": "ˈɪnrʌʃ",
         "trans": [
             "n.水的涌入"
         ]
@@ -3485,15 +3501,16 @@
     },
     {
         "name": "forefathers",
-        "ukphone": "",
+        "ukphone": "ˈfɔːˌfɑːðəz",
         "trans": [
             "n.祖先"
-        ]
+        ],
+        "usphone": "ˈfɔːrˌfɑːðərz"
     },
     {
         "name": "fervently",
         "usphone": "['fә:vәntli]",
-        "ukphone": "",
+        "ukphone": "ˈfɜːvəntli",
         "trans": [
             "ad.热情地"
         ]
@@ -3549,7 +3566,7 @@
     {
         "name": "indisposition",
         "usphone": "[in'dispә'ziʃәn]",
-        "ukphone": "",
+        "ukphone": "ˌɪndɪspəˈzɪʃn",
         "trans": [
             "n.小病"
         ]
@@ -3573,7 +3590,7 @@
     {
         "name": "hovercraft",
         "usphone": "'hɔvәkra:ft",
-        "ukphone": "",
+        "ukphone": "ˈhɒvəkrɑːft",
         "trans": [
             "n.气垫船"
         ]
@@ -3649,10 +3666,11 @@
     },
     {
         "name": "sounding",
-        "ukphone": "",
+        "ukphone": "ˈsaʊndɪŋ",
         "trans": [
             "n.水深度"
-        ]
+        ],
+        "usphone": "ˈsaʊndɪŋ"
     },
     {
         "name": "porcupine",
@@ -3840,15 +3858,16 @@
     },
     {
         "name": "ladybird",
-        "ukphone": "",
+        "ukphone": "ˈleɪdibɜːd",
         "trans": [
             "n.瓢虫"
-        ]
+        ],
+        "usphone": "ˈleɪdibɜːrd"
     },
     {
         "name": "bulrush",
         "usphone": "['bulrʌʃ]",
-        "ukphone": "",
+        "ukphone": "ˈbʊlrʌʃ",
         "trans": [
             "n.芦苇"
         ]
@@ -3880,7 +3899,7 @@
     {
         "name": "Inquisition",
         "usphone": "[inkwi'ziʃәn]",
-        "ukphone": "",
+        "ukphone": "ˌɪŋkwɪˈzɪʃn",
         "trans": [
             "n.(罗马天主教的)宗教法庭"
         ]
@@ -3912,7 +3931,7 @@
     {
         "name": "undercurrent",
         "usphone": "['ʌndә'kʌrәnt]",
-        "ukphone": "",
+        "ukphone": "ˈʌndəkʌrənt",
         "trans": [
             "n.潜流"
         ]
@@ -3960,7 +3979,7 @@
     {
         "name": "Aristotelian",
         "usphone": "[æristә'ti:liәn]",
-        "ukphone": "",
+        "ukphone": "ˌærɪstəˈtiːliən",
         "trans": [
             "n.亚里士多德学派的人"
         ]
@@ -3968,7 +3987,7 @@
     {
         "name": "Aristotle",
         "usphone": "['æristɔtl]",
-        "ukphone": "",
+        "ukphone": "ˈærəstɒt(ə)l",
         "trans": [
             "n.亚里士多德(古希腊哲学家)"
         ]
@@ -4007,7 +4026,7 @@
     {
         "name": "contrivance",
         "usphone": "[kәn'traivәns]",
-        "ukphone": "",
+        "ukphone": "kənˈtraɪvəns",
         "trans": [
             "n.器械"
         ]
@@ -4039,7 +4058,7 @@
     {
         "name": "preacher",
         "usphone": "['pri:tʃә]",
-        "ukphone": "",
+        "ukphone": "ˈpriːtʃə(r)",
         "trans": [
             "n.传教士"
         ]
@@ -4198,7 +4217,7 @@
     },
     {
         "name": "disillusionment",
-        "usphone": "-mәnt",
+        "usphone": "ˌdɪsɪˈluːʒnmənt",
         "ukphone": "ˌdɪsɪ'luːʒnmənt",
         "trans": [
             "n.幻灭感"
@@ -4215,7 +4234,7 @@
     {
         "name": "Infallibility",
         "usphone": "[n'fælә'bilәti]",
-        "ukphone": "",
+        "ukphone": "ɪnˌfæləˈbɪləti",
         "trans": [
             "n.一贯正确"
         ]
@@ -4239,7 +4258,7 @@
     {
         "name": "victorian",
         "usphone": "[vik'tɔ:riәn]",
-        "ukphone": "",
+        "ukphone": "vɪkˈtɔːriən",
         "trans": [
             "a.维多利亚式的"
         ]
@@ -4255,7 +4274,7 @@
     {
         "name": "unreasoning",
         "usphone": "[ʌn'ri:zәniŋ]",
-        "ukphone": "",
+        "ukphone": "ʌnˈriːzənɪŋ",
         "trans": [
             "a.不凭理智的"
         ]
@@ -4303,7 +4322,7 @@
     {
         "name": "Apollo",
         "usphone": "[ә'pɔlәu]",
-        "ukphone": "",
+        "ukphone": "əˈpɒləʊ",
         "trans": [
             "n.阿波罗"
         ]
@@ -4365,10 +4384,11 @@
     },
     {
         "name": "disunited",
-        "ukphone": "",
+        "ukphone": "ˌdɪsjuˈnaɪtɪd",
         "trans": [
             "a.分裂的"
-        ]
+        ],
+        "usphone": "ˌdɪsjuˈnaɪtɪd"
     },
     {
         "name": "correspondingly",
@@ -4420,10 +4440,11 @@
     },
     {
         "name": "overheads",
-        "ukphone": "",
+        "ukphone": "ˈəʊvəhedz",
         "trans": [
             "n.一般费用"
-        ]
+        ],
+        "usphone": "ˈoʊvərhedz"
     },
     {
         "name": "initiative",
@@ -4435,10 +4456,11 @@
     },
     {
         "name": "checker",
-        "ukphone": "",
+        "ukphone": "ˈtʃekə(r)",
         "trans": [
             "n.检查人员"
-        ]
+        ],
+        "usphone": "ˈtʃekər"
     },
     {
         "name": "foreman",
@@ -4450,7 +4472,7 @@
     },
     {
         "name": "dividend",
-        "usphone": "'dividend",
+        "usphone": "ˈdɪvɪdend",
         "ukphone": "'dɪvɪdend",
         "trans": [
             "n.红利"
@@ -4530,10 +4552,11 @@
     },
     {
         "name": "ageing",
-        "ukphone": "",
+        "ukphone": "ˈeɪdʒɪŋ",
         "trans": [
             "n.老化"
-        ]
+        ],
+        "usphone": "ˈeɪdʒɪŋ"
     },
     {
         "name": "odds",
@@ -4554,17 +4577,18 @@
     {
         "name": "moot",
         "usphone": "[mu:t]",
-        "ukphone": "",
+        "ukphone": "muːt",
         "trans": [
             "a.争论未决的"
         ]
     },
     {
         "name": "run-down",
-        "ukphone": "",
+        "ukphone": "'rʌn'daun",
         "trans": [
             "a.破旧的"
-        ]
+        ],
+        "usphone": "ˌrʌn ˈdaʊn"
     },
     {
         "name": "friction",
@@ -4616,10 +4640,11 @@
     },
     {
         "name": "carbonated",
-        "ukphone": "",
+        "ukphone": "ˈkɑːbəneɪtɪd",
         "trans": [
             "a.碳化的，碳酸的"
-        ]
+        ],
+        "usphone": "ˈkɑːrbəneɪtɪd"
     },
     {
         "name": "acidic",
@@ -4664,7 +4689,7 @@
     {
         "name": "bactericidal",
         "usphone": "[bæktirә'saidl]",
-        "ukphone": "",
+        "ukphone": "bækˌtɪərɪˈsaɪdl",
         "trans": [
             "a.杀菌的"
         ]
@@ -4703,7 +4728,7 @@
     {
         "name": "Kashmir",
         "usphone": "['kæʃ'miә]",
-        "ukphone": "",
+        "ukphone": "ˌkæʃˈmɪə(r)",
         "trans": [
             "n.克什米尔"
         ]
@@ -4766,10 +4791,11 @@
     },
     {
         "name": "interminably",
-        "ukphone": "",
+        "ukphone": "ɪnˈtɜːmɪnəbli",
         "trans": [
             "a..没完没了地"
-        ]
+        ],
+        "usphone": "ɪnˈtɜːrmɪnəbli"
     },
     {
         "name": "winkle",
@@ -4870,7 +4896,7 @@
     {
         "name": "phenomena",
         "usphone": "[fi'nɔminә]",
-        "ukphone": "",
+        "ukphone": "fəˈnɒmɪnə",
         "trans": [
             "n.现象"
         ]
@@ -4998,7 +5024,7 @@
     {
         "name": "mahout",
         "usphone": "[mә'haut]",
-        "ukphone": "",
+        "ukphone": "məˈhaʊt",
         "trans": [
             "n.驯象的人"
         ]
@@ -5077,10 +5103,11 @@
     },
     {
         "name": "alarming",
-        "ukphone": "",
+        "ukphone": "əˈlɑːmɪŋ",
         "trans": [
             "a.引起惊恐的"
-        ]
+        ],
+        "usphone": "əˈlɑːrmɪŋ"
     },
     {
         "name": "accompaniment",
@@ -5180,10 +5207,11 @@
     },
     {
         "name": "ninepin",
-        "ukphone": "",
+        "ukphone": "ˈnaɪnˌpɪn",
         "trans": [
             "n.九柱戏中的木柱"
-        ]
+        ],
+        "usphone": "ˈnaɪnˌpɪn"
     },
     {
         "name": "rigid",
@@ -5204,22 +5232,23 @@
     {
         "name": "seismometer",
         "usphone": "[saiz'mɔmitә]",
-        "ukphone": "",
+        "ukphone": "saɪzˈmɒmɪtə(r)",
         "trans": [
             "n.地震仪"
         ]
     },
     {
         "name": "penholder",
-        "ukphone": "",
+        "ukphone": "ˈpenˌhəʊldə(r)",
         "trans": [
             "n.笔杆"
-        ]
+        ],
+        "usphone": "ˈpenˌhoʊldər"
     },
     {
         "name": "legibly",
         "usphone": "['ledʒәbli]",
-        "ukphone": "",
+        "ukphone": "ˈledʒəbli",
         "trans": [
             "ad.字迹清楚地"
         ]
@@ -5243,7 +5272,7 @@
     {
         "name": "bluebottle",
         "usphone": "['blu:bɔtl]",
-        "ukphone": "",
+        "ukphone": "ˈbluːbɒtl",
         "trans": [
             "n.绿头苍蝇"
         ]
@@ -5283,7 +5312,7 @@
     {
         "name": "Mercury",
         "usphone": "['mә:kjuri]",
-        "ukphone": "",
+        "ukphone": "ˈmɜːkjəri",
         "trans": [
             "n.水星"
         ]
@@ -5329,15 +5358,16 @@
     },
     {
         "name": "cm",
-        "ukphone": "",
+        "ukphone": "ˈsentɪmiːtə(r)",
         "trans": [
             "n.厘米(=centimetre)"
-        ]
+        ],
+        "usphone": "ˈsentɪmiːtər"
     },
     {
         "name": "megacycle",
         "usphone": "['megәsaikl]",
-        "ukphone": "",
+        "ukphone": "ˈmeɡəˌsaɪkəl",
         "trans": [
             "n.兆周"
         ]
@@ -5601,7 +5631,7 @@
     {
         "name": "Morocco",
         "usphone": "[mә'rɔkәu]",
-        "ukphone": "",
+        "ukphone": "məˈrɒkəʊ",
         "trans": [
             "n.摩洛哥"
         ]
@@ -5697,7 +5727,7 @@
     {
         "name": "convulsive",
         "usphone": "[kәn'vʌlsiv]",
-        "ukphone": "",
+        "ukphone": "kənˈvʌlsɪv",
         "trans": [
             "a.起痉挛的"
         ]
@@ -5729,7 +5759,7 @@
     {
         "name": "recuperation",
         "usphone": "[ri'kju:pә'reiʃәn]",
-        "ukphone": "",
+        "ukphone": "rɪˌkuːpəˈreɪʃn",
         "trans": [
             "n.休息"
         ]
@@ -5744,10 +5774,11 @@
     },
     {
         "name": "sedulously",
-        "ukphone": "",
+        "ukphone": "ˈsedʒələsli",
         "trans": [
             "ad.孜孜不倦地"
-        ]
+        ],
+        "usphone": "ˈsedʒələsli"
     },
     {
         "name": "vivify",
@@ -5768,7 +5799,7 @@
     {
         "name": "trifling",
         "usphone": "['traifliŋ]",
-        "ukphone": "",
+        "ukphone": "ˈtraɪflɪŋ",
         "trans": [
             "a.微小的"
         ]
@@ -5792,7 +5823,7 @@
     {
         "name": "satiation",
         "usphone": "'seiʃi'eiʃәn",
-        "ukphone": "",
+        "ukphone": "ˌseɪʃiˈeɪʃn",
         "trans": [
             "n.满足"
         ]
@@ -5856,7 +5887,7 @@
     {
         "name": "absorbing",
         "usphone": "[әb'sɔ:biŋ]",
-        "ukphone": "",
+        "ukphone": "əbˈzɔːbɪŋ",
         "trans": [
             "a.引人入胜的"
         ]
@@ -5935,10 +5966,11 @@
     },
     {
         "name": "chambermaid",
-        "ukphone": "",
+        "ukphone": "ˈtʃeɪmbəmeɪd",
         "trans": [
             "n.女招待员"
-        ]
+        ],
+        "usphone": "ˈtʃeɪmbərmeɪd"
     },
     {
         "name": "boo",
@@ -5989,10 +6021,11 @@
     },
     {
         "name": "package tour",
-        "ukphone": "",
+        "ukphone": "ˈpækɪʤ tʊə",
         "trans": [
             "n.由旅行社安排一切的一揽子旅游"
-        ]
+        ],
+        "usphone": "ˈpækəʤ tʊr"
     },
     {
         "name": "insularity",
@@ -6045,7 +6078,7 @@
     {
         "name": "sauerkraut",
         "usphone": "['sauәkraut]",
-        "ukphone": "",
+        "ukphone": "ˈsaʊəkraʊt",
         "trans": [
             "n.泡菜"
         ]
@@ -6109,7 +6142,7 @@
     {
         "name": "tipster",
         "usphone": "['tipstә]",
-        "ukphone": "",
+        "ukphone": "ˈtɪpstə(r)",
         "trans": [
             "n.(提供证券投机等消息为生的)情报贩子"
         ]
@@ -6197,7 +6230,7 @@
     {
         "name": "heady",
         "usphone": "['hedi]",
-        "ukphone": "",
+        "ukphone": "ˈhedi",
         "trans": [
             "a.令人陶醉的"
         ]

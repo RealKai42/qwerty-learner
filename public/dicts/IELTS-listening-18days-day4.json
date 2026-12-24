@@ -1,91 +1,135 @@
 [
     {
         "name": "trousers",
-        "trans": ["n. 裤子"]
+        "trans": ["n. 裤子"],
+        "usphone": "ˈtraʊzərz",
+        "ukphone": "ˈtraʊzəz"
     },
     {
         "name": "service",
-        "trans": ["n. 服务"]
+        "trans": ["n. 服务"],
+        "usphone": "ˈsɜːrvɪs",
+        "ukphone": "ˈsɜːvɪs"
     },
     {
         "name": "viewpoint",
-        "trans": ["n. 观点"]
+        "trans": ["n. 观点"],
+        "usphone": "ˈvjuːpɔɪnt",
+        "ukphone": "ˈvjuːpɔɪnt"
     },
     {
         "name": "freezer",
-        "trans": ["n. 制冷"]
+        "trans": ["n. 制冷"],
+        "usphone": "ˈfriːzər",
+        "ukphone": "ˈfriːzə"
     },
     {
         "name": "zoom",
-        "trans": ["n. 急速上升"]
+        "trans": ["n. 急速上升"],
+        "usphone": "zuːm",
+        "ukphone": "zuːm"
     },
     {
         "name": "financial",
-        "trans": ["adj. 金融的"]
+        "trans": ["adj. 金融的"],
+        "usphone": "faɪˈnænʃl",
+        "ukphone": "faɪˈnænʃl"
     },
     {
         "name": "buffet",
-        "trans": ["n. 自助餐"]
+        "trans": ["n. 自助餐"],
+        "usphone": "bəˈfeɪ",
+        "ukphone": "ˈbʌfeɪ"
     },
     {
         "name": "manager",
-        "trans": ["n. 经理"]
+        "trans": ["n. 经理"],
+        "usphone": "ˈmænɪdʒər",
+        "ukphone": "ˈmænɪdʒə(r)"
     },
     {
         "name": "expense",
-        "trans": ["n. 开支"]
+        "trans": ["n. 开支"],
+        "usphone": "ɪkˈspens",
+        "ukphone": "ɪkˈspens"
     },
     {
         "name": "college",
-        "trans": ["n. 大学"]
+        "trans": ["n. 大学"],
+        "usphone": "ˈkɑːlɪdʒ",
+        "ukphone": "ˈkɒlɪdʒ"
     },
     {
         "name": "opposite",
-        "trans": ["adj. 相反的"]
+        "trans": ["adj. 相反的"],
+        "usphone": "ˈɑːpəzɪt",
+        "ukphone": "ˈɒpəzɪt"
     },
     {
         "name": "cheque",
-        "trans": ["n. 支票"]
+        "trans": ["n. 支票"],
+        "usphone": "tʃek",
+        "ukphone": "tʃek"
     },
     {
         "name": "supervisor",
-        "trans": ["n. 监督人"]
+        "trans": ["n. 监督人"],
+        "usphone": "ˈsuːpərvaɪzər",
+        "ukphone": "ˈsuːpəvaɪzə"
     },
     {
         "name": "refrigerator",
-        "trans": ["n. 冰箱"]
+        "trans": ["n. 冰箱"],
+        "usphone": "rɪˈfrɪdʒəreɪtər",
+        "ukphone": "rɪˈfrɪdʒəreɪtə(r)"
     },
     {
         "name": "science",
-        "trans": ["n. 科学"]
+        "trans": ["n. 科学"],
+        "usphone": "ˈsaɪəns",
+        "ukphone": "ˈsaɪəns"
     },
     {
         "name": "collection",
-        "trans": ["n. 采集"]
+        "trans": ["n. 采集"],
+        "usphone": "kəˈlekʃn",
+        "ukphone": "kəˈlekʃn"
     },
     {
         "name": "collect",
-        "trans": ["v. 收集"]
+        "trans": ["v. 收集"],
+        "usphone": "kəˈlekt",
+        "ukphone": "kəˈlekt"
     },
     {
         "name": "literature",
-        "trans": ["n. 文学"]
+        "trans": ["n. 文学"],
+        "usphone": "ˈlɪtrətʃər",
+        "ukphone": "ˈlɪtrətʃə"
     },
     {
         "name": "bank",
-        "trans": ["n. 银行"]
+        "trans": ["n. 银行"],
+        "usphone": "bæŋk",
+        "ukphone": "bæŋk"
     },
     {
         "name": "state",
-        "trans": ["n. 情形"]
+        "trans": ["n. 情形"],
+        "usphone": "steɪt",
+        "ukphone": "steɪt"
     },
     {
         "name": "item",
-        "trans": ["n. 项目"]
+        "trans": ["n. 项目"],
+        "usphone": "ˈaɪtəm",
+        "ukphone": "ˈaɪtəm"
     },
     {
         "name": "snake",
-        "trans": ["n. 蛇"]
+        "trans": ["n. 蛇"],
+        "usphone": "sneɪk",
+        "ukphone": "sneɪk"
     },
     {
         "name": "phone bill",
@@ -93,51 +137,75 @@
     },
     {
         "name": "wildlife",
-        "trans": ["n. 野生动植物"]
+        "trans": ["n. 野生动植物"],
+        "usphone": "ˈwaɪldlaɪf",
+        "ukphone": "ˈwaɪldlaɪf"
     },
     {
         "name": "photocopy",
-        "trans": ["n. 复印件"]
+        "trans": ["n. 复印件"],
+        "usphone": "ˈfoʊtoʊkɑːpi",
+        "ukphone": "ˈfəʊtəʊkɒpi"
     },
     {
         "name": "camera",
-        "trans": ["n. 照相机"]
+        "trans": ["n. 照相机"],
+        "usphone": "ˈkæmərə",
+        "ukphone": "ˈkæmərə"
     },
     {
         "name": "reservation",
-        "trans": ["n. 预约"]
+        "trans": ["n. 预约"],
+        "usphone": "ˌrezərˈveɪʃn",
+        "ukphone": "ˌrezəˈveɪʃn"
     },
     {
         "name": "hold",
-        "trans": ["v. 持有"]
+        "trans": ["v. 持有"],
+        "usphone": "hoʊld",
+        "ukphone": "həʊld"
     },
     {
         "name": "catalogue",
-        "trans": ["n. 目录"]
+        "trans": ["n. 目录"],
+        "usphone": "ˈkætəlɔːɡ",
+        "ukphone": "ˈkætəlɒɡ"
     },
     {
         "name": "book",
-        "trans": ["v. 预订"]
+        "trans": ["v. 预订"],
+        "usphone": "bʊk",
+        "ukphone": "bʊk"
     },
     {
         "name": "noisy",
-        "trans": ["adj. 吵闹的"]
+        "trans": ["adj. 吵闹的"],
+        "usphone": "ˈnɔɪzi",
+        "ukphone": "ˈnɔɪzi"
     },
     {
         "name": "deposit",
-        "trans": ["n. 押金"]
+        "trans": ["n. 押金"],
+        "usphone": "dɪˈpɑːzɪt",
+        "ukphone": "dɪˈpɒzɪt"
     },
     {
         "name": "transfer",
-        "trans": ["v. 转让"]
+        "trans": ["v. 转让"],
+        "usphone": "trænsˈfɜːr",
+        "ukphone": "trænsˈfɜː(r)"
     },
     {
         "name": "uniform",
-        "trans": ["n. 制服"]
+        "trans": ["n. 制服"],
+        "usphone": "ˈjuːnɪfɔːrm",
+        "ukphone": "ˈjuːnɪfɔːm"
     },
     {
         "name": "tropical",
-        "trans": ["adj. 热带的"]
+        "trans": ["adj. 热带的"],
+        "usphone": "ˈtrɑpɪkəl",
+        "ukphone": "ˈtrɒpɪkəl"
     },
     {
         "name": "preferred",
@@ -145,51 +213,75 @@
     },
     {
         "name": "firework",
-        "trans": ["n. 烟花"]
+        "trans": ["n. 烟花"],
+        "usphone": "ˈfaɪərwɜːrk",
+        "ukphone": "ˈfaɪəwɜːk"
     },
     {
         "name": "loan",
-        "trans": ["n. 贷款"]
+        "trans": ["n. 贷款"],
+        "usphone": "loʊn",
+        "ukphone": "ləʊn"
     },
     {
         "name": "coach",
-        "trans": ["n. 教练"]
+        "trans": ["n. 教练"],
+        "usphone": "koʊtʃ",
+        "ukphone": "kəʊtʃ"
     },
     {
         "name": "identification",
-        "trans": ["n. 身份证明"]
+        "trans": ["n. 身份证明"],
+        "usphone": "aɪˌdentɪfɪˈkeɪʃn",
+        "ukphone": "aɪˌdentɪfɪˈkeɪʃn"
     },
     {
         "name": "beach",
-        "trans": ["n. 海滩"]
+        "trans": ["n. 海滩"],
+        "usphone": "biːtʃ",
+        "ukphone": "biːtʃ"
     },
     {
         "name": "statement",
-        "trans": ["n. 清单"]
+        "trans": ["n. 清单"],
+        "usphone": "ˈsteɪtmənt",
+        "ukphone": "ˈsteɪtmənt"
     },
     {
         "name": "expire",
-        "trans": ["v. 期满"]
+        "trans": ["v. 期满"],
+        "usphone": "ɪkˈspaɪər",
+        "ukphone": "ɪkˈspaɪə"
     },
     {
         "name": "librarian",
-        "trans": ["n. 图书管理员"]
+        "trans": ["n. 图书管理员"],
+        "usphone": "laɪˈbreriən",
+        "ukphone": "laɪˈbreəriən"
     },
     {
         "name": "nationality",
-        "trans": ["n. 国籍"]
+        "trans": ["n. 国籍"],
+        "usphone": "ˌnæʃəˈnæləti",
+        "ukphone": "ˌnæʃəˈnæləti"
     },
     {
         "name": "guidance",
-        "trans": ["n. 指导"]
+        "trans": ["n. 指导"],
+        "usphone": "ˈɡaɪdns",
+        "ukphone": "ˈɡaɪdns"
     },
     {
         "name": "gift",
-        "trans": ["n. 礼物"]
+        "trans": ["n. 礼物"],
+        "usphone": "ɡɪft",
+        "ukphone": "ɡɪft"
     },
     {
         "name": "rule",
-        "trans": ["n. 规则"]
+        "trans": ["n. 规则"],
+        "usphone": "ruːl",
+        "ukphone": "ruːl"
     },
     {
         "name": "side door",
@@ -197,47 +289,69 @@
     },
     {
         "name": "fix",
-        "trans": ["v. 修理"]
+        "trans": ["v. 修理"],
+        "usphone": "fɪks",
+        "ukphone": "fɪks"
     },
     {
         "name": "theme",
-        "trans": ["n. 主题"]
+        "trans": ["n. 主题"],
+        "usphone": "θim",
+        "ukphone": "θiːm"
     },
     {
         "name": "normal",
-        "trans": ["adj. 正常的"]
+        "trans": ["adj. 正常的"],
+        "usphone": "ˈnɔːrml",
+        "ukphone": "ˈnɔːml"
     },
     {
         "name": "benefit",
-        "trans": ["n. 好处"]
+        "trans": ["n. 好处"],
+        "usphone": "ˈbenɪfɪt",
+        "ukphone": "ˈbenɪfɪt"
     },
     {
         "name": "tennis",
-        "trans": ["n. 网球"]
+        "trans": ["n. 网球"],
+        "usphone": "ˈtenɪs",
+        "ukphone": "ˈtenɪs"
     },
     {
         "name": "interest rate",
-        "trans": ["n. 利率"]
+        "trans": ["n. 利率"],
+        "usphone": "ˈɪntrəst reɪt",
+        "ukphone": "ˈɪntrɛst reɪt"
     },
     {
         "name": "cable car",
-        "trans": ["n. 缆车"]
+        "trans": ["n. 缆车"],
+        "usphone": "ˈkeɪbl kɑː(r)",
+        "ukphone": "ˈkeɪbl kɑː(r)"
     },
     {
         "name": "online",
-        "trans": ["adj. 在线的"]
+        "trans": ["adj. 在线的"],
+        "usphone": "ˌɑːnˈlaɪn",
+        "ukphone": "ˌɒnˈlaɪn"
     },
     {
         "name": "source",
-        "trans": ["n. 来源"]
+        "trans": ["n. 来源"],
+        "usphone": "sɔrs",
+        "ukphone": "sɔːs"
     },
     {
         "name": "branch",
-        "trans": ["n. 分支"]
+        "trans": ["n. 分支"],
+        "usphone": "bræntʃ",
+        "ukphone": "brɑːntʃ"
     },
     {
         "name": "Canadian",
-        "trans": ["n. 加拿大人"]
+        "trans": ["n. 加拿大人"],
+        "usphone": "kəˈneɪdiən",
+        "ukphone": "kəˈneɪdiən"
     },
     {
         "name": "reference number",
@@ -245,50 +359,74 @@
     },
     {
         "name": "amount",
-        "trans": ["n. 数量"]
+        "trans": ["n. 数量"],
+        "usphone": "əˈmaʊnt",
+        "ukphone": "əˈmaʊnt"
     },
     {
         "name": "automatically",
-        "trans": ["adv. 自动地"]
+        "trans": ["adv. 自动地"],
+        "usphone": "ˌɔːtəˈmætɪkli",
+        "ukphone": "ˌɔːtəˈmætɪkli"
     },
     {
         "name": "basement",
-        "trans": ["n. 地下室"]
+        "trans": ["n. 地下室"],
+        "usphone": "ˈbeɪsmənt",
+        "ukphone": "ˈbeɪsmənt"
     },
     {
         "name": "wet",
-        "trans": ["adj. 潮湿的"]
+        "trans": ["adj. 潮湿的"],
+        "usphone": "wɛt",
+        "ukphone": "wet"
     },
     {
         "name": "action movie",
-        "trans": ["n. 动作片"]
+        "trans": ["n. 动作片"],
+        "usphone": "ˈækʃn muːvi",
+        "ukphone": "ˈækʃ(ə)n muːvi"
     },
     {
         "name": "engineer",
-        "trans": ["n. 工程师"]
+        "trans": ["n. 工程师"],
+        "usphone": "ˌendʒɪˈnɪr",
+        "ukphone": "ˌendʒɪˈnɪə"
     },
     {
         "name": "signature",
-        "trans": ["n. 署名"]
+        "trans": ["n. 署名"],
+        "usphone": "ˈsɪɡnətʃər",
+        "ukphone": "ˈsɪɡnətʃə"
     },
     {
         "name": "payment",
-        "trans": ["n. 支付"]
+        "trans": ["n. 支付"],
+        "usphone": "ˈpeɪmənt",
+        "ukphone": "ˈpeɪmənt"
     },
     {
         "name": "minimum",
-        "trans": ["n. 最小值"]
+        "trans": ["n. 最小值"],
+        "usphone": "ˈmɪnɪməm",
+        "ukphone": "ˈmɪnɪməm"
     },
     {
         "name": "relaxation",
-        "trans": ["n. 放松"]
+        "trans": ["n. 放松"],
+        "usphone": "ˌriːlækˈseɪʃn",
+        "ukphone": "ˌriːlækˈseɪʃn"
     },
     {
         "name": "scheme",
-        "trans": ["n. 计划：体系"]
+        "trans": ["n. 计划：体系"],
+        "usphone": "skim",
+        "ukphone": "skiːm"
     },
     {
         "name": "racket",
-        "trans": ["n. 球拍"]
+        "trans": ["n. 球拍"],
+        "usphone": "ˈrækɪt",
+        "ukphone": "ˈrækɪt"
     }
 ]

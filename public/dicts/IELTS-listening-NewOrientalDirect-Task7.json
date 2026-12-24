@@ -9,37 +9,49 @@
         "name": "agent",
         "trans": [
             "n. 代理人，中介人"
-        ]
+        ],
+        "usphone": "ˈeɪdʒənt",
+        "ukphone": "ˈeɪdʒənt"
     },
     {
         "name": "recruit",
         "trans": [
             "v. 招聘，征募"
-        ]
+        ],
+        "usphone": "rɪˈkruːt",
+        "ukphone": "rɪˈkruːt"
     },
     {
         "name": "available",
         "trans": [
             "adj. 可提供的，可获得的"
-        ]
+        ],
+        "usphone": "əˈveɪləbl",
+        "ukphone": "əˈveɪləbl"
     },
     {
         "name": "vacant",
         "trans": [
             "adj. 空缺的"
-        ]
+        ],
+        "usphone": "ˈveɪkənt",
+        "ukphone": "ˈveɪkənt"
     },
     {
         "name": "applicant",
         "trans": [
             "n. 申请人，求职者"
-        ]
+        ],
+        "usphone": "ˈæplɪkənt",
+        "ukphone": "ˈæplɪkənt"
     },
     {
         "name": "personnel",
         "trans": [
             "n. 人事部门，人员"
-        ]
+        ],
+        "usphone": "ˌpɜːrsəˈnel",
+        "ukphone": "ˌpɜːsəˈnel"
     },
     {
         "name": "job description",
@@ -51,79 +63,105 @@
         "name": "vouch",
         "trans": [
             "v. 担保，证明"
-        ]
+        ],
+        "usphone": "vaʊtʃ",
+        "ukphone": "vaʊtʃ"
     },
     {
         "name": "referee",
         "trans": [
             "n. 介绍人；v. 裁判"
-        ]
+        ],
+        "usphone": "ˌrefəˈriː",
+        "ukphone": "ˌrefəˈriː"
     },
     {
         "name": "shift",
         "trans": [
             "n. 轮班；v. 转换"
-        ]
+        ],
+        "usphone": "ʃɪft",
+        "ukphone": "ʃɪft"
     },
     {
         "name": "commute",
         "trans": [
             "n. 通勤；v. 通勤"
-        ]
+        ],
+        "usphone": "kəˈmjuːt",
+        "ukphone": "kəˈmjuːt"
     },
     {
         "name": "CV",
         "trans": [
             "n. 简历"
-        ]
+        ],
+        "usphone": "ˌsiː ˈviː",
+        "ukphone": "ˌsiː ˈviː"
     },
     {
         "name": "résumé",
         "trans": [
             "n. 简历"
-        ]
+        ],
+        "usphone": "ˈrezəmeɪ",
+        "ukphone": "ˈrezjumeɪ"
     },
     {
         "name": "interview",
         "trans": [
             "n. 面试"
-        ]
+        ],
+        "usphone": "ˈɪntərvjuː",
+        "ukphone": "ˈɪntəvjuː"
     },
     {
         "name": "candidate",
         "trans": [
             "n. 候选人"
-        ]
+        ],
+        "usphone": "ˈkændɪdət",
+        "ukphone": "ˈkændɪdət"
     },
     {
         "name": "offer",
         "trans": [
             "n. 录用通知；v. 提供"
-        ]
+        ],
+        "usphone": "ˈɔːfər",
+        "ukphone": "ˈɒfə"
     },
     {
         "name": "employer",
         "trans": [
             "n. 雇主"
-        ]
+        ],
+        "usphone": "ɪmˈplɔɪər",
+        "ukphone": "ɪmˈplɔɪə"
     },
     {
         "name": "employee",
         "trans": [
             "n. 雇员"
-        ]
+        ],
+        "usphone": "ɪmˈplɔɪiː",
+        "ukphone": "ɪmˈplɔɪiː"
     },
     {
         "name": "certificate",
         "trans": [
             "n. 证书"
-        ]
+        ],
+        "usphone": "sərˈtɪfɪkət",
+        "ukphone": "səˈtɪfɪkət"
     },
     {
         "name": "licence",
         "trans": [
             "n. 执照"
-        ]
+        ],
+        "usphone": "ˈlaɪsns",
+        "ukphone": "ˈlaɪsns"
     },
     {
         "name": "work permit",
@@ -135,19 +173,25 @@
         "name": "experience",
         "trans": [
             "n. 经验"
-        ]
+        ],
+        "usphone": "ɪkˈspɪriəns",
+        "ukphone": "ɪkˈspɪəriəns"
     },
     {
         "name": "quality",
         "trans": [
             "n. 品质"
-        ]
+        ],
+        "usphone": "ˈkwɑːləti",
+        "ukphone": "ˈkwɒləti"
     },
     {
         "name": "personality",
         "trans": [
             "n. 个性，人格特质"
-        ]
+        ],
+        "usphone": "ˌpɜːrsəˈnæləti",
+        "ukphone": "ˌpɜːsəˈnæləti"
     },
     {
         "name": "education background",
@@ -159,78 +203,104 @@
         "name": "degree",
         "trans": [
             "n. 学位"
-        ]
+        ],
+        "usphone": "dɪˈɡriː",
+        "ukphone": "dɪˈɡriː"
     },
     {
         "name": "major",
         "trans": [
             "n. 主修科目"
-        ]
+        ],
+        "usphone": "ˈmeɪdʒər",
+        "ukphone": "ˈmeɪdʒə"
     },
     {
         "name": "bachelor",
         "trans": [
             "n. 学士"
-        ]
+        ],
+        "usphone": "ˈbætʃələr",
+        "ukphone": "ˈbætʃələ"
     },
     {
         "name": "master",
         "trans": [
             "n. 硕士"
-        ]
+        ],
+        "usphone": "ˈmæstər",
+        "ukphone": "ˈmɑːstə"
     },
     {
         "name": "suit",
         "trans": [
             "n. 套装"
-        ]
+        ],
+        "usphone": "suːt",
+        "ukphone": "suːt"
     },
     {
         "name": "uniform",
         "trans": [
             "n. 制服"
-        ]
+        ],
+        "usphone": "ˈjuːnɪfɔːrm",
+        "ukphone": "ˈjuːnɪfɔːm"
     },
     {
         "name": "smart",
         "trans": [
             "adj. 讲究时髦的"
-        ]
+        ],
+        "usphone": "smɑrt",
+        "ukphone": "smɑːt"
     },
     {
         "name": "casual",
         "trans": [
             "adj. 休闲的"
-        ]
+        ],
+        "usphone": "ˈkæʒuəl",
+        "ukphone": "ˈkæʒuəl"
     },
     {
         "name": "salary",
         "trans": [
             "n. 薪水"
-        ]
+        ],
+        "usphone": "ˈsæləri",
+        "ukphone": "ˈsæləri"
     },
     {
         "name": "tip",
         "trans": [
             "n. 小费；n. 建议；v. 给小费"
-        ]
+        ],
+        "usphone": "tɪp",
+        "ukphone": "tɪp"
     },
     {
         "name": "pension",
         "trans": [
             "n. 退休金，津贴"
-        ]
+        ],
+        "usphone": "ˈpenʃən",
+        "ukphone": "ˈpenʃ(ə)n"
     },
     {
         "name": "welfare",
         "trans": [
             "n. 福利"
-        ]
+        ],
+        "usphone": "ˈwelfer",
+        "ukphone": "ˈwelfeə"
     },
     {
         "name": "insurance",
         "trans": [
             "n. 保险"
-        ]
+        ],
+        "usphone": "ɪnˈʃʊrəns",
+        "ukphone": "ɪnˈʃʊərəns"
     }
 ]

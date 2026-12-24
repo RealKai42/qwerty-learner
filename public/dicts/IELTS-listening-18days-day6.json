@@ -1,75 +1,111 @@
 [
     {
         "name": "deliver",
-        "trans": ["v. 递送"]
+        "trans": ["v. 递送"],
+        "usphone": "dɪˈlɪvər",
+        "ukphone": "dɪˈlɪvə"
     },
     {
         "name": "purse",
-        "trans": ["n. 钱包"]
+        "trans": ["n. 钱包"],
+        "usphone": "pɜːrs",
+        "ukphone": "pɜːs"
     },
     {
         "name": "suit",
-        "trans": ["n. 套装"]
+        "trans": ["n. 套装"],
+        "usphone": "suːt",
+        "ukphone": "suːt"
     },
     {
         "name": "brick",
-        "trans": ["n. 砖块"]
+        "trans": ["n. 砖块"],
+        "usphone": "brɪk",
+        "ukphone": "brɪk"
     },
     {
         "name": "assignment",
-        "trans": ["n. 作业"]
+        "trans": ["n. 作业"],
+        "usphone": "əˈsaɪnmənt",
+        "ukphone": "əˈsaɪnmənt"
     },
     {
         "name": "register",
-        "trans": ["v. 注册"]
+        "trans": ["v. 注册"],
+        "usphone": "ˈredʒɪstər",
+        "ukphone": "ˈredʒɪstə"
     },
     {
         "name": "research",
-        "trans": ["n./v. 研究"]
+        "trans": ["n./v. 研究"],
+        "usphone": "ˈriːsɜːrtʃ",
+        "ukphone": "rɪˈsɜːtʃ"
     },
     {
         "name": "soil",
-        "trans": ["n. 土壤"]
+        "trans": ["n. 土壤"],
+        "usphone": "sɔɪl",
+        "ukphone": "sɔɪl"
     },
     {
         "name": "residence",
-        "trans": ["n. 住处，住宅"]
+        "trans": ["n. 住处，住宅"],
+        "usphone": "ˈrezɪdəns",
+        "ukphone": "ˈrezɪdəns"
     },
     {
         "name": "designer",
-        "trans": ["n. 设计师"]
+        "trans": ["n. 设计师"],
+        "usphone": "dɪˈzaɪnər",
+        "ukphone": "dɪˈzaɪnə(r)"
     },
     {
         "name": "board game",
-        "trans": ["n. 桌游"]
+        "trans": ["n. 桌游"],
+        "usphone": "ˈbɔːd ɡeɪm",
+        "ukphone": "ˈbɔːd ɡeɪm"
     },
     {
         "name": "locker",
-        "trans": ["n. 储物柜"]
+        "trans": ["n. 储物柜"],
+        "usphone": "ˈlɑːkər",
+        "ukphone": "ˈlɒkə(r)"
     },
     {
         "name": "century",
-        "trans": ["n. 世纪"]
+        "trans": ["n. 世纪"],
+        "usphone": "ˈsentʃəri",
+        "ukphone": "ˈsentʃəri"
     },
     {
         "name": "agriculture",
-        "trans": ["n. 农业"]
+        "trans": ["n. 农业"],
+        "usphone": "ˈæɡrɪkʌltʃər",
+        "ukphone": "ˈæɡrɪkʌltʃə"
     },
     {
         "name": "fair",
-        "trans": ["n. 展览会"]
+        "trans": ["n. 展览会"],
+        "usphone": "fer",
+        "ukphone": "feə"
     },
     {
         "name": "region",
-        "trans": ["n. 地区"]
+        "trans": ["n. 地区"],
+        "usphone": "ˈriːdʒən",
+        "ukphone": "ˈriːdʒən"
     },
     {
         "name": "website",
-        "trans": ["n. 网站"]
+        "trans": ["n. 网站"],
+        "usphone": "ˈwebsaɪt",
+        "ukphone": "ˈwebsaɪt"
     },
     {
         "name": "formal",
-        "trans": ["adj. 正式的"]
+        "trans": ["adj. 正式的"],
+        "usphone": "ˈfɔːrml",
+        "ukphone": "ˈfɔːml"
     },
     {
         "name": "log in",
@@ -77,234 +113,350 @@
     },
     {
         "name": "cover",
-        "trans": ["v. 包括"]
+        "trans": ["v. 包括"],
+        "usphone": "ˈkʌvər",
+        "ukphone": "ˈkʌvə"
     },
     {
         "name": "development",
-        "trans": ["n. 发展"]
+        "trans": ["n. 发展"],
+        "usphone": "dɪˈveləpmənt",
+        "ukphone": "dɪˈveləpmənt"
     },
     {
         "name": "shelf",
-        "trans": ["n. 架子"]
+        "trans": ["n. 架子"],
+        "usphone": "ʃelf",
+        "ukphone": "ʃelf"
     },
     {
         "name": "save",
-        "trans": ["v. 节省"]
+        "trans": ["v. 节省"],
+        "usphone": "seɪv",
+        "ukphone": "seɪv"
     },
     {
         "name": "audience",
-        "trans": ["n. 观众"]
+        "trans": ["n. 观众"],
+        "usphone": "ˈɔːdiəns",
+        "ukphone": "ˈɔːdiəns"
     },
     {
         "name": "heat",
-        "trans": ["n. 高温"]
+        "trans": ["n. 高温"],
+        "usphone": "hiːt",
+        "ukphone": "hiːt"
     },
     {
         "name": "indicator",
-        "trans": ["n. 指标"]
+        "trans": ["n. 指标"],
+        "usphone": "ˈɪndɪkeɪtər",
+        "ukphone": "ˈɪndɪkeɪtə"
     },
     {
         "name": "kilogram",
-        "trans": ["n. 公斤"]
+        "trans": ["n. 公斤"],
+        "usphone": "ˈkɪləɡræm",
+        "ukphone": "ˈkɪləɡræm"
     },
     {
         "name": "specially",
-        "trans": ["adv. 特别地"]
+        "trans": ["adv. 特别地"],
+        "usphone": "ˈspeʃəli",
+        "ukphone": "ˈspeʃəli"
     },
     {
         "name": "traditional",
-        "trans": ["adj. 传统的"]
+        "trans": ["adj. 传统的"],
+        "usphone": "trəˈdɪʃənl",
+        "ukphone": "trəˈdɪʃənl"
     },
     {
         "name": "refund",
-        "trans": ["v. 退还"]
+        "trans": ["v. 退还"],
+        "usphone": "ˈrifʌnd",
+        "ukphone": "ˈriːfʌnd"
     },
     {
         "name": "trip",
-        "trans": ["n. 旅行"]
+        "trans": ["n. 旅行"],
+        "usphone": "trɪp",
+        "ukphone": "trɪp"
     },
     {
         "name": "sick",
-        "trans": ["n. 病人"]
+        "trans": ["n. 病人"],
+        "usphone": "sɪk",
+        "ukphone": "sɪk"
     },
     {
         "name": "tap water",
-        "trans": ["n. 自来水"]
+        "trans": ["n. 自来水"],
+        "usphone": "ˈtæp wɔːtər",
+        "ukphone": "ˈtæp wɔːtə(r)"
     },
     {
         "name": "destination",
-        "trans": ["n. 目的地"]
+        "trans": ["n. 目的地"],
+        "usphone": "ˌdestɪˈneɪʃn",
+        "ukphone": "ˌdestɪˈneɪʃn"
     },
     {
         "name": "advance",
-        "trans": ["n. 发展"]
+        "trans": ["n. 发展"],
+        "usphone": "ədˈvæns",
+        "ukphone": "ədˈvɑːns"
     },
     {
         "name": "match",
-        "trans": ["v. 比赛"]
+        "trans": ["v. 比赛"],
+        "usphone": "mætʃ",
+        "ukphone": "mætʃ"
     },
     {
         "name": "length",
-        "trans": ["n. 长度"]
+        "trans": ["n. 长度"],
+        "usphone": "leŋθ",
+        "ukphone": "leŋθ"
     },
     {
         "name": "remove",
-        "trans": ["v. 移除"]
+        "trans": ["v. 移除"],
+        "usphone": "rɪˈmuːv",
+        "ukphone": "rɪˈmuːv"
     },
     {
         "name": "change",
-        "trans": ["v. 改变"]
+        "trans": ["v. 改变"],
+        "usphone": "tʃeɪndʒ",
+        "ukphone": "tʃeɪndʒ"
     },
     {
         "name": "tools",
-        "trans": ["n. 工具"]
+        "trans": ["n. 工具"],
+        "usphone": "tuːlz",
+        "ukphone": "tuːlz"
     },
     {
         "name": "garden",
-        "trans": ["n. 花园"]
+        "trans": ["n. 花园"],
+        "usphone": "ˈɡɑːrdn",
+        "ukphone": "ˈɡɑːdn"
     },
     {
         "name": "overfill",
-        "trans": ["v. 装满"]
+        "trans": ["v. 装满"],
+        "usphone": "ˈoʊvəˈfɪl",
+        "ukphone": "ˈəʊvəˈfɪl"
     },
     {
         "name": "ferry",
-        "trans": ["n. 渡轮"]
+        "trans": ["n. 渡轮"],
+        "usphone": "ˈferi",
+        "ukphone": "ˈferi"
     },
     {
         "name": "plastic",
-        "trans": ["adj. 塑料的"]
+        "trans": ["adj. 塑料的"],
+        "usphone": "ˈplæstɪk",
+        "ukphone": "ˈplæstɪk"
     },
     {
         "name": "waterproof",
-        "trans": ["adj. 防水的"]
+        "trans": ["adj. 防水的"],
+        "usphone": "ˈwɔːtərpruːf",
+        "ukphone": "ˈwɔːtəpruːf"
     },
     {
         "name": "station",
-        "trans": ["n. 车站"]
+        "trans": ["n. 车站"],
+        "usphone": "ˈsteɪʃn",
+        "ukphone": "ˈsteɪʃn"
     },
     {
         "name": "dancing",
-        "trans": ["n. 舞蹈"]
+        "trans": ["n. 舞蹈"],
+        "usphone": "ˈdænsɪŋ",
+        "ukphone": "ˈdɑːnsɪŋ"
     },
     {
         "name": "monitor",
-        "trans": ["v. 监视"]
+        "trans": ["v. 监视"],
+        "usphone": "ˈmɑːnɪtər",
+        "ukphone": "ˈmɒnɪtə"
     },
     {
         "name": "questionnaire",
-        "trans": ["n. 调查问卷"]
+        "trans": ["n. 调查问卷"],
+        "usphone": "ˌkwestʃəˈner",
+        "ukphone": "ˌkwestʃəˈneə"
     },
     {
         "name": "silver",
-        "trans": ["n. 银"]
+        "trans": ["n. 银"],
+        "usphone": "ˈsɪlvər",
+        "ukphone": "ˈsɪlvə(r)"
     },
     {
         "name": "experiment",
-        "trans": ["n. 实验"]
+        "trans": ["n. 实验"],
+        "usphone": "ɪkˈsperɪmənt",
+        "ukphone": "ɪkˈsperɪmənt"
     },
     {
         "name": "chip",
-        "trans": ["n. 芯片"]
+        "trans": ["n. 芯片"],
+        "usphone": "tʃɪp",
+        "ukphone": "tʃɪp"
     },
     {
         "name": "firewood",
-        "trans": ["n. 柴火"]
+        "trans": ["n. 柴火"],
+        "usphone": "ˈfaɪərwʊd",
+        "ukphone": "ˈfaɪəwʊd"
     },
     {
         "name": "information",
-        "trans": ["n. 信息"]
+        "trans": ["n. 信息"],
+        "usphone": "ˌɪnfərˈmeɪʃn",
+        "ukphone": "ˌɪnfəˈmeɪʃn"
     },
     {
         "name": "prize",
-        "trans": ["n. 奖品"]
+        "trans": ["n. 奖品"],
+        "usphone": "praɪz",
+        "ukphone": "praɪz"
     },
     {
         "name": "inspection",
-        "trans": ["n. 视察"]
+        "trans": ["n. 视察"],
+        "usphone": "ɪnˈspekʃn",
+        "ukphone": "ɪnˈspekʃn"
     },
     {
         "name": "fee",
-        "trans": ["n. 费用"]
+        "trans": ["n. 费用"],
+        "usphone": "fi",
+        "ukphone": "fiː"
     },
     {
         "name": "budget",
-        "trans": ["n. 预算"]
+        "trans": ["n. 预算"],
+        "usphone": "ˈbʌdʒɪt",
+        "ukphone": "ˈbʌdʒɪt"
     },
     {
         "name": "insurance",
-        "trans": ["n. 保险"]
+        "trans": ["n. 保险"],
+        "usphone": "ɪnˈʃʊrəns",
+        "ukphone": "ɪnˈʃʊərəns"
     },
     {
         "name": "health",
-        "trans": ["n. 健康"]
+        "trans": ["n. 健康"],
+        "usphone": "helθ",
+        "ukphone": "helθ"
     },
     {
         "name": "land",
-        "trans": ["n. 陆地"]
+        "trans": ["n. 陆地"],
+        "usphone": "lænd",
+        "ukphone": "lænd"
     },
     {
         "name": "labour",
-        "trans": ["n. 劳动力"]
+        "trans": ["n. 劳动力"],
+        "usphone": "ˈleɪbər",
+        "ukphone": "ˈleɪbə"
     },
     {
         "name": "furniture",
-        "trans": ["n. 家具"]
+        "trans": ["n. 家具"],
+        "usphone": "ˈfɜːrnɪtʃər",
+        "ukphone": "ˈfɜːnɪtʃə"
     },
     {
         "name": "feature",
-        "trans": ["n. 特色"]
+        "trans": ["n. 特色"],
+        "usphone": "ˈfiːtʃər",
+        "ukphone": "ˈfiːtʃə"
     },
     {
         "name": "art",
-        "trans": ["n. 艺术"]
+        "trans": ["n. 艺术"],
+        "usphone": "ɑːrt",
+        "ukphone": "ɑːt"
     },
     {
         "name": "participate",
-        "trans": ["v. 参与"]
+        "trans": ["v. 参与"],
+        "usphone": "pɑːrˈtɪsɪpeɪt",
+        "ukphone": "pɑːˈtɪsɪpeɪt"
     },
     {
         "name": "mixed",
-        "trans": ["adj. 混合的"]
+        "trans": ["adj. 混合的"],
+        "usphone": "mɪkst",
+        "ukphone": "mɪkst"
     },
     {
         "name": "attend",
-        "trans": ["v. 出席"]
+        "trans": ["v. 出席"],
+        "usphone": "əˈtend",
+        "ukphone": "əˈtend"
     },
     {
         "name": "assignment",
-        "trans": ["n. 作业"]
+        "trans": ["n. 作业"],
+        "usphone": "əˈsaɪnmənt",
+        "ukphone": "əˈsaɪnmənt"
     },
     {
         "name": "government",
-        "trans": ["n. 政府"]
+        "trans": ["n. 政府"],
+        "usphone": "ˈɡʌvərnmənt",
+        "ukphone": "ˈɡʌvənmənt"
     },
     {
         "name": "fund",
-        "trans": ["n. 资助"]
+        "trans": ["n. 资助"],
+        "usphone": "fʌnd",
+        "ukphone": "fʌnd"
     },
     {
         "name": "salary",
-        "trans": ["n. 工资"]
+        "trans": ["n. 工资"],
+        "usphone": "ˈsæləri",
+        "ukphone": "ˈsæləri"
     },
     {
         "name": "confidence",
-        "trans": ["n. 信心"]
+        "trans": ["n. 信心"],
+        "usphone": "ˈkɑːnfɪdəns",
+        "ukphone": "ˈkɒnfɪdəns"
     },
     {
         "name": "register",
-        "trans": ["v. 注册"]
+        "trans": ["v. 注册"],
+        "usphone": "ˈredʒɪstər",
+        "ukphone": "ˈredʒɪstə"
     },
     {
         "name": "flexible",
-        "trans": ["adj. 灵活的"]
+        "trans": ["adj. 灵活的"],
+        "usphone": "ˈfleksəbl",
+        "ukphone": "ˈfleksəbl"
     },
     {
         "name": "password",
-        "trans": ["n. 密码"]
+        "trans": ["n. 密码"],
+        "usphone": "ˈpæswɜːrd",
+        "ukphone": "ˈpɑːswɜːd"
     },
     {
         "name": "flat",
-        "trans": ["adj. 平的"]
+        "trans": ["adj. 平的"],
+        "usphone": "flæt",
+        "ukphone": "flæt"
     }
 ]

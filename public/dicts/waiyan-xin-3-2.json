@@ -2,937 +2,1221 @@
   {
     "name": "song",
     "trans": [
-      "adv.歌曲"
-    ]
+      "歌曲"
+    ],
+    "usphone": "sɔŋ",
+    "ukphone": "sɒŋ"
   },
   {
     "name": "TV",
     "trans": [
-      "adv.电视台"
-    ]
+      "电视台"
+    ],
+    "usphone": "ˌtiː ˈviː",
+    "ukphone": "ˌtiː ˈviː"
   },
   {
     "name": "favourite",
     "trans": [
-      "adv.最喜欢的"
-    ]
+      "最喜欢的"
+    ],
+    "usphone": "ˈfeɪvərɪt",
+    "ukphone": "ˈfeɪvərɪt"
   },
   {
     "name": "colour",
     "trans": [
-      "adv.颜色"
-    ]
+      "颜色"
+    ],
+    "usphone": "ˈkʌlər",
+    "ukphone": "ˈkʌlə(r)"
   },
   {
     "name": "here you are",
     "trans": [
-      "adv.给你"
+      "给你"
     ]
   },
   {
     "name": "they",
     "trans": [
-      "adv.他(她/它）们"
-    ]
+      "他(她/它）们"
+    ],
+    "usphone": "ðeɪ",
+    "ukphone": "ðeɪ"
   },
   {
-    "name": "they're=they are",
+    "name": "they're",
     "trans": [
-      "adv.他(她/它）们是"
+      "他(她/它）们是（= they are）"
     ]
   },
   {
     "name": "monkey",
     "trans": [
-      "adv.猴子"
-    ]
+      "猴子"
+    ],
+    "usphone": "ˈmʌŋki",
+    "ukphone": "ˈmʌŋki"
   },
   {
     "name": "baby",
     "trans": [
-      "adv.幼兽"
-    ]
+      "幼兽"
+    ],
+    "usphone": "ˈbeɪbi",
+    "ukphone": "ˈbeɪbi"
   },
   {
     "name": "all",
     "trans": [
-      "adv.每个，全体"
-    ]
+      "每个，全体"
+    ],
+    "usphone": "ɔːl",
+    "ukphone": "ɔːl"
   },
   {
     "name": "zoo",
     "trans": [
-      "adv.动物园"
-    ]
+      "动物园"
+    ],
+    "usphone": "zuː",
+    "ukphone": "zuː"
   },
   {
     "name": "tiger",
     "trans": [
-      "adv.老虎"
-    ]
+      "老虎"
+    ],
+    "usphone": "ˈtaɪɡər",
+    "ukphone": "ˈtaɪɡə"
   },
   {
     "name": "lion",
     "trans": [
-      "adv.狮子"
-    ]
+      "狮子"
+    ],
+    "usphone": "ˈlaɪən",
+    "ukphone": "ˈlaɪən"
   },
   {
     "name": "elephant",
     "trans": [
-      "adv.大象"
-    ]
+      "大象"
+    ],
+    "usphone": "ˈelɪfənt",
+    "ukphone": "ˈelɪfənt"
   },
   {
     "name": "fat",
     "trans": [
-      "adv.胖的"
-    ]
+      "胖的"
+    ],
+    "usphone": "fæt",
+    "ukphone": "fæt"
   },
   {
     "name": "man",
     "trans": [
-      "adv.人，男人"
-    ]
+      "人，男人"
+    ],
+    "usphone": "mæn",
+    "ukphone": "mæn"
   },
   {
     "name": "short",
     "trans": [
-      "adv.矮的"
-    ]
+      "矮的"
+    ],
+    "usphone": "ʃɔːrt",
+    "ukphone": "ʃɔːt"
   },
   {
     "name": "tall",
     "trans": [
-      "adv.高的"
-    ]
+      "高的"
+    ],
+    "usphone": "tɔːl",
+    "ukphone": "tɔːl"
   },
   {
     "name": "small",
     "trans": [
-      "adv.小的"
-    ]
+      "小的"
+    ],
+    "usphone": "smɔːl",
+    "ukphone": "smɔːl"
   },
   {
     "name": "thin",
     "trans": [
-      "adv.瘦的"
-    ]
+      "瘦的"
+    ],
+    "usphone": "θɪn",
+    "ukphone": "θɪn"
   },
   {
     "name": "big",
     "trans": [
-      "adv.大的"
-    ]
+      "大的"
+    ],
+    "usphone": "bɪɡ",
+    "ukphone": "bɪɡ"
   },
   {
     "name": "like",
     "trans": [
-      "adv.喜欢"
-    ]
+      "喜欢"
+    ],
+    "usphone": "laɪk",
+    "ukphone": "laɪk"
   },
   {
-    "name": "tootball",
+    "name": "football",
     "trans": [
-      "adv.足球"
-    ]
+      "足球"
+    ],
+    "usphone": "ˈfʊtbɔːl",
+    "ukphone": "ˈfʊtbɔːl"
   },
   {
     "name": "them",
     "trans": [
-      "adv.他(她/它）们"
-    ]
+      "他(她/它）们"
+    ],
+    "usphone": "ðəm",
+    "ukphone": "ðəm"
   },
   {
     "name": "ouch",
     "trans": [
-      "adv.哎哟"
-    ]
+      "哎哟"
+    ],
+    "usphone": "aʊtʃ",
+    "ukphone": "aʊtʃ"
   },
   {
     "name": "basketball",
     "trans": [
-      "adv.篮球"
-    ]
+      "篮球"
+    ],
+    "usphone": "ˈbæskɪtbɔːl",
+    "ukphone": "ˈbɑːskɪtbɔːl"
   },
   {
     "name": "table tennis",
     "trans": [
-      "adv.乒乓球"
-    ]
+      "乒乓球"
+    ],
+    "usphone": "ˈteɪbəl ˈtɛnəs",
+    "ukphone": "ˈteɪbᵊl ˈtɛnɪs"
   },
   {
     "name": "morning exercises",
     "trans": [
-      "adv.早操"
+      "早操"
     ]
   },
   {
     "name": "ride",
     "trans": [
-      "adv.骑"
-    ]
+      "骑"
+    ],
+    "usphone": "raɪd",
+    "ukphone": "raɪd"
   },
   {
     "name": "bike",
     "trans": [
-      "adv.自行车"
-    ]
+      "自行车"
+    ],
+    "usphone": "baɪk",
+    "ukphone": "baɪk"
   },
   {
     "name": "swim",
     "trans": [
-      "adv.游泳"
-    ]
+      "游泳"
+    ],
+    "usphone": "swɪm",
+    "ukphone": "swɪm"
   },
   {
     "name": "skip",
     "trans": [
-      "adv.跳绳"
-    ]
+      "跳绳"
+    ],
+    "usphone": "skɪp",
+    "ukphone": "skɪp"
   },
   {
     "name": "meat",
     "trans": [
-      "adv.肉"
-    ]
+      "肉"
+    ],
+    "usphone": "miːt",
+    "ukphone": "miːt"
   },
   {
     "name": "pass",
     "trans": [
-      "adv.传递"
-    ]
+      "传递"
+    ],
+    "usphone": "pæs",
+    "ukphone": "pɑːs"
   },
   {
     "name": "rice",
     "trans": [
-      "adv.米饭；米"
-    ]
+      "米饭；米"
+    ],
+    "usphone": "raɪs",
+    "ukphone": "raɪs"
   },
   {
     "name": "mum",
     "trans": [
-      "adv.妈妈"
-    ]
+      "妈妈"
+    ],
+    "usphone": "mʌm",
+    "ukphone": "mʌm"
   },
   {
     "name": "noodles",
     "trans": [
-      "adv.常复（面条）"
-    ]
+      "常复（面条）"
+    ],
+    "usphone": "ˈnudəlz",
+    "ukphone": "ˈnuːdlz"
   },
   {
     "name": "fish",
     "trans": [
-      "adv.鱼肉；鱼"
-    ]
+      "鱼肉；鱼"
+    ],
+    "usphone": "fɪʃ",
+    "ukphone": "fɪʃ"
   },
   {
     "name": "but",
     "trans": [
-      "adv.但是"
-    ]
+      "但是"
+    ],
+    "usphone": "bʌt",
+    "ukphone": "bʌt"
   },
   {
     "name": "milk",
     "trans": [
-      "adv.牛奶"
-    ]
+      "牛奶"
+    ],
+    "usphone": "mɪlk",
+    "ukphone": "mɪlk"
   },
   {
     "name": "does",
     "trans": [
-      "adv.do的第三人称单数形式"
-    ]
+      "do的第三人称单数形式"
+    ],
+    "usphone": "dʌz",
+    "ukphone": "dʌz"
   },
   {
     "name": "orange",
     "trans": [
-      "adv.橙；柑；橘"
-    ]
+      "橙；柑；橘"
+    ],
+    "usphone": "ˈɔrɪndʒ",
+    "ukphone": "ˈɒrɪndʒ"
   },
   {
     "name": "apple",
     "trans": [
-      "adv.苹果"
-    ]
+      "苹果"
+    ],
+    "usphone": "ˈæpl",
+    "ukphone": "ˈæpl"
   },
   {
     "name": "banana",
     "trans": [
-      "adv.香蕉"
-    ]
+      "香蕉"
+    ],
+    "usphone": "bəˈnænə",
+    "ukphone": "bəˈnɑːnə"
   },
   {
     "name": "pear",
     "trans": [
-      "adv.梨"
-    ]
+      "梨"
+    ],
+    "usphone": "per",
+    "ukphone": "peə(r)"
   },
   {
-    "name": "doesn't=does not",
+    "name": "doesn't",
     "trans": [
-      "adv.不"
+      "不（= does not）"
     ]
   },
   {
     "name": "goes",
     "trans": [
-      "adv.go的第三人称单数形式 去，到"
-    ]
+      "go的第三人称单数形式 去，到"
+    ],
+    "usphone": "ɡoʊz",
+    "ukphone": "ɡəʊz"
   },
   {
     "name": "on",
     "trans": [
-      "adv.在......的时候；"
-    ]
+      "在......的时候；"
+    ],
+    "usphone": "ɑːn",
+    "ukphone": "ɒn"
   },
   {
     "name": "Monday",
     "trans": [
-      "adv.星期一"
-    ]
+      "星期一"
+    ],
+    "usphone": "ˈmʌndeɪ",
+    "ukphone": "ˈmʌndeɪ"
   },
   {
     "name": "play",
     "trans": [
-      "adv.参加（体育活动、比赛等）"
-    ]
+      "参加（体育活动、比赛等）"
+    ],
+    "usphone": "pleɪ",
+    "ukphone": "pleɪ"
   },
   {
     "name": "phone",
     "trans": [
-      "adv.电话；电话机"
-    ]
+      "电话；电话机"
+    ],
+    "usphone": "foʊn",
+    "ukphone": "fəʊn"
   },
   {
     "name": "on the phone",
     "trans": [
-      "adv.通电话"
+      "通电话"
     ]
   },
   {
     "name": "with",
     "trans": [
-      "adv.与......在一起，同，跟，和"
-    ]
+      "与......在一起，同，跟，和"
+    ],
+    "usphone": "wɪð",
+    "ukphone": "wɪð"
   },
   {
     "name": "friend",
     "trans": [
-      "adv.朋友"
-    ]
+      "朋友"
+    ],
+    "usphone": "frend",
+    "ukphone": "frend"
   },
   {
     "name": "at",
     "trans": [
-      "adv.在......"
-    ]
+      "在......"
+    ],
+    "usphone": "æt",
+    "ukphone": "æt"
   },
   {
     "name": "home",
     "trans": [
-      "adv.家"
-    ]
+      "家"
+    ],
+    "usphone": "hoʊm",
+    "ukphone": "həʊm"
   },
   {
     "name": "at home",
     "trans": [
-      "adv.在家"
+      "在家"
     ]
   },
   {
     "name": "who",
     "trans": [
-      "adv.谁"
-    ]
+      "谁"
+    ],
+    "usphone": "huː",
+    "ukphone": "huː"
   },
   {
     "name": "only",
     "trans": [
-      "adv.只，仅仅"
-    ]
+      "只，仅仅"
+    ],
+    "usphone": "ˈoʊnli",
+    "ukphone": "ˈəʊnli"
   },
   {
     "name": "year",
     "trans": [
-      "adv.年龄，岁数"
-    ]
+      "年龄，岁数"
+    ],
+    "usphone": "jɪr",
+    "ukphone": "jɪə"
   },
   {
     "name": "work",
     "trans": [
-      "adv.工作地点"
-    ]
+      "工作地点"
+    ],
+    "usphone": "wɜːrk",
+    "ukphone": "wɜːk"
   },
   {
     "name": "go to work",
     "trans": [
-      "adv.上班"
+      "上班"
     ]
   },
   {
-    "name": "saturday",
+    "name": "Saturday",
     "trans": [
-      "adv.星期六"
-    ]
+      "星期六"
+    ],
+    "usphone": "ˈsætərdeɪ",
+    "ukphone": "ˈsætədeɪ"
   },
   {
     "name": "shopping",
     "trans": [
-      "adv.购物"
-    ]
+      "购物"
+    ],
+    "usphone": "ˈʃɑːpɪŋ",
+    "ukphone": "ˈʃɒpɪŋ"
   },
   {
     "name": "go shopping",
     "trans": [
-      "adv.去购物"
+      "去购物"
     ]
   },
   {
     "name": "dad",
     "trans": [
-      "adv.爸爸"
-    ]
+      "爸爸"
+    ],
+    "usphone": "dæd",
+    "ukphone": "dæd"
   },
   {
     "name": "do",
     "trans": [
-      "adv.做，干"
-    ]
+      "做，干"
+    ],
+    "usphone": "duː",
+    "ukphone": "duː"
   },
   {
-    "name": "sunday",
+    "name": "Sunday",
     "trans": [
-      "adv.星期日"
-    ]
+      "星期日"
+    ],
+    "usphone": "ˈsʌndeɪ",
+    "ukphone": "ˈsʌndeɪ"
   },
   {
     "name": "swimming",
     "trans": [
-      "adv.游泳(运动）"
-    ]
+      "游泳(运动）"
+    ],
+    "usphone": "ˈswɪmɪŋ",
+    "ukphone": "ˈswɪmɪŋ"
   },
   {
     "name": "go swimming",
     "trans": [
-      "adv.去游泳"
+      "去游泳"
     ]
   },
   {
     "name": "eat",
     "trans": [
-      "adv.吃"
-    ]
+      "吃"
+    ],
+    "usphone": "iːt",
+    "ukphone": "iːt"
   },
   {
     "name": "in",
     "trans": [
-      "adv.在......期间，在......时候"
-    ]
+      "在......期间，在......时候"
+    ],
+    "usphone": "ɪn",
+    "ukphone": "ɪn"
   },
   {
     "name": "sleep",
     "trans": [
-      "adv.睡觉"
-    ]
+      "睡觉"
+    ],
+    "usphone": "sliːp",
+    "ukphone": "sliːp"
   },
   {
     "name": "watch",
     "trans": [
-      "adv.观看"
-    ]
+      "观看"
+    ],
+    "usphone": "wɑːtʃ",
+    "ukphone": "wɒtʃ"
   },
   {
     "name": "watch TV",
     "trans": [
-      "adv.看电视"
+      "看电视"
     ]
   },
   {
     "name": "have",
     "trans": [
-      "adv.做，进行，从事"
-    ]
+      "做，进行，从事"
+    ],
+    "usphone": "hæv",
+    "ukphone": "hæv"
   },
   {
     "name": "class",
     "trans": [
-      "adv.课；班级"
-    ]
+      "课；班级"
+    ],
+    "usphone": "klæs",
+    "ukphone": "klɑːs"
   },
   {
     "name": "today",
     "trans": [
-      "adv.今天"
-    ]
+      "今天"
+    ],
+    "usphone": "təˈdeɪ",
+    "ukphone": "təˈdeɪ"
   },
   {
     "name": "music",
     "trans": [
-      "adv.音乐"
-    ]
+      "音乐"
+    ],
+    "usphone": "ˈmjuːzɪk",
+    "ukphone": "ˈmjuːzɪk"
   },
   {
     "name": "has",
     "trans": [
-      "adv.have的第三人称单数形式 进行，从事"
-    ]
+      "have的第三人称单数形式 进行，从事"
+    ],
+    "usphone": "hæz",
+    "ukphone": "hæz"
   },
   {
     "name": "Chinese",
     "trans": [
-      "adv.语文，汉语"
-    ]
+      "语文，汉语"
+    ],
+    "usphone": "ˌtʃaɪˈniːz",
+    "ukphone": "ˌtʃaɪˈniːz"
   },
   {
     "name": "maths",
     "trans": [
-      "adv.数学"
-    ]
+      "数学"
+    ],
+    "usphone": "mæθs",
+    "ukphone": "mæθs"
   },
   {
     "name": "art",
     "trans": [
-      "adv.美术"
-    ]
+      "美术"
+    ],
+    "usphone": "ɑːrt",
+    "ukphone": "ɑːt"
   },
   {
-    "name": "PE=physical education",
+    "name": "PE",
     "trans": [
-      "adv.体育"
-    ]
+      "体育（= physical education）"
+    ],
+    "usphone": "ˌpiːˈiː",
+    "ukphone": "ˌpiːˈiː"
   },
   {
     "name": "science",
     "trans": [
-      "adv.科学"
-    ]
+      "科学"
+    ],
+    "usphone": "ˈsaɪəns",
+    "ukphone": "ˈsaɪəns"
   },
   {
     "name": "we",
     "trans": [
-      "adv.我们"
-    ]
+      "我们"
+    ],
+    "usphone": "wiː",
+    "ukphone": "wiː"
   },
   {
     "name": "fly",
     "trans": [
-      "adv.放（风筝）"
-    ]
+      "放（风筝）"
+    ],
+    "usphone": "flaɪ",
+    "ukphone": "flaɪ"
   },
   {
     "name": "spring",
     "trans": [
-      "adv.春天"
-    ]
+      "春天"
+    ],
+    "usphone": "sprɪŋ",
+    "ukphone": "sprɪŋ"
   },
   {
     "name": "summer",
     "trans": [
-      "adv.夏天"
-    ]
+      "夏天"
+    ],
+    "usphone": "ˈsʌmər",
+    "ukphone": "ˈsʌmə"
   },
   {
     "name": "season",
     "trans": [
-      "adv.季节"
-    ]
+      "季节"
+    ],
+    "usphone": "ˈsiːzn",
+    "ukphone": "ˈsiːzn"
   },
   {
     "name": "nice",
     "trans": [
-      "adv.迷人的，令人愉快的"
-    ]
+      "迷人的，令人愉快的"
+    ],
+    "usphone": "naɪs",
+    "ukphone": "naɪs"
   },
   {
     "name": "warm",
     "trans": [
-      "adv.暖和的"
-    ]
+      "暖和的"
+    ],
+    "usphone": "wɔːrm",
+    "ukphone": "wɔːm"
   },
   {
     "name": "hot",
     "trans": [
-      "adv.热的"
-    ]
+      "热的"
+    ],
+    "usphone": "hɑːt",
+    "ukphone": "hɒt"
   },
   {
     "name": "autumn",
     "trans": [
-      "adv.秋天"
-    ]
+      "秋天"
+    ],
+    "usphone": "ˈɔːtəm",
+    "ukphone": "ˈɔːtəm"
   },
   {
     "name": "cool",
     "trans": [
-      "adv.凉爽的"
-    ]
+      "凉爽的"
+    ],
+    "usphone": "kuːl",
+    "ukphone": "kuːl"
   },
   {
     "name": "winter",
     "trans": [
-      "adv.冬天"
-    ]
+      "冬天"
+    ],
+    "usphone": "ˈwɪntər",
+    "ukphone": "ˈwɪntə(r)"
   },
   {
     "name": "cold",
     "trans": [
-      "adv.寒冷的"
-    ]
+      "寒冷的"
+    ],
+    "usphone": "koʊld",
+    "ukphone": "kəʊld"
   },
   {
     "name": "skating",
     "trans": [
-      "adv.滑冰"
-    ]
+      "滑冰"
+    ],
+    "usphone": "ˈskeɪtɪŋ",
+    "ukphone": "ˈskeɪtɪŋ"
   },
   {
     "name": "go skating",
     "trans": [
-      "adv.去滑冰"
-    ]
+      "去滑冰"
+    ],
+    "usphone": "ɡoʊ ˈskeɪtɪŋ",
+    "ukphone": "ɡəʊ ˈskeɪtɪŋ"
   },
   {
     "name": "play",
     "trans": [
-      "adv.玩，玩耍"
-    ]
+      "玩，玩耍"
+    ],
+    "usphone": "pleɪ",
+    "ukphone": "pleɪ"
   },
   {
     "name": "snow",
     "trans": [
-      "adv.学；下雪"
-    ]
+      "雪；下雪"
+    ],
+    "usphone": "snoʊ",
+    "ukphone": "snəʊ"
   },
   {
     "name": "rain",
     "trans": [
-      "adv.雨；下雨"
-    ]
+      "雨；下雨"
+    ],
+    "usphone": "reɪn",
+    "ukphone": "reɪn"
   },
   {
     "name": "sunny",
     "trans": [
-      "adv.晴朗的，阳光充足的"
-    ]
+      "晴朗的，阳光充足的"
+    ],
+    "usphone": "ˈsʌni",
+    "ukphone": "ˈsʌni"
   },
   {
     "name": "windy",
     "trans": [
-      "adv.有风的，刮风的"
-    ]
+      "有风的，刮风的"
+    ],
+    "usphone": "ˈwɪndi",
+    "ukphone": "ˈwɪndi"
   },
   {
     "name": "very",
     "trans": [
-      "adv.很，非常"
-    ]
+      "很，非常"
+    ],
+    "usphone": "ˈveri",
+    "ukphone": "ˈveri"
   },
   {
     "name": "toy",
     "trans": [
-      "adv.玩具"
-    ]
+      "玩具"
+    ],
+    "usphone": "tɔɪ",
+    "ukphone": "tɔɪ"
   },
   {
     "name": "under",
     "trans": [
-      "adv.在......下面"
-    ]
+      "在......下面"
+    ],
+    "usphone": "ˈʌndər",
+    "ukphone": "ˈʌndə"
   },
   {
     "name": "for",
     "trans": [
-      "adv.为，给，对"
-    ]
+      "为，给，对"
+    ],
+    "usphone": "fɔːr",
+    "ukphone": "fɔː(r)"
   },
   {
     "name": "box",
     "trans": [
-      "adv.盒子"
-    ]
+      "盒子"
+    ],
+    "usphone": "bɑːks",
+    "ukphone": "bɒks"
   },
   {
     "name": "behind",
     "trans": [
-      "adv.在......后面"
-    ]
+      "在......后面"
+    ],
+    "usphone": "bɪˈhaɪnd",
+    "ukphone": "bɪˈhaɪnd"
   },
   {
     "name": "bedroom",
     "trans": [
-      "adv.卧室"
-    ]
+      "卧室"
+    ],
+    "usphone": "ˈbedruːm",
+    "ukphone": "ˈbedruːm"
   },
   {
     "name": "flies",
     "trans": [
-      "adv.fly的第三人称单数形式"
-    ]
+      "fly的第三人称单数形式"
+    ],
+    "usphone": "flaɪz",
+    "ukphone": "flaɪz"
   },
   {
     "name": "park",
     "trans": [
-      "adv.公园"
-    ]
+      "公园"
+    ],
+    "usphone": "pɑːrk",
+    "ukphone": "pɑːk"
   },
   {
     "name": "lake",
     "trans": [
-      "adv.湖"
-    ]
+      "湖"
+    ],
+    "usphone": "leɪk",
+    "ukphone": "leɪk"
   },
   {
     "name": "tree",
     "trans": [
-      "adv.树"
-    ]
+      "树"
+    ],
+    "usphone": "triː",
+    "ukphone": "triː"
   },
   {
     "name": "fishing",
     "trans": [
-      "adv.捕鱼，钓鱼"
-    ]
+      "捕鱼，钓鱼"
+    ],
+    "usphone": "ˈfɪʃɪŋ",
+    "ukphone": "ˈfɪʃɪŋ"
   },
   {
     "name": "go fishing",
     "trans": [
-      "adv.去钓鱼"
-    ]
+      "去钓鱼"
+    ],
+    "usphone": "ɡoʊ ˈfɪʃɪŋ",
+    "ukphone": "ɡəʊ ˈfɪʃɪŋ"
   },
   {
     "name": "walk",
     "trans": [
-      "adv.行走，步行"
-    ]
+      "行走，步行"
+    ],
+    "usphone": "wɔːk",
+    "ukphone": "wɔːk"
   },
   {
     "name": "have got",
     "trans": [
-      "adv.有"
+      "有"
     ]
   },
   {
     "name": "sweater",
     "trans": [
-      "adv.毛绒衫"
-    ]
+      "毛绒衫"
+    ],
+    "usphone": "ˈswetər",
+    "ukphone": "ˈswetə(r)"
   },
   {
     "name": "bed",
     "trans": [
-      "adv.床"
-    ]
+      "床"
+    ],
+    "usphone": "bɛd",
+    "ukphone": "bed"
   },
   {
     "name": "line",
     "trans": [
-      "adv.线，金属丝"
-    ]
+      "线，金属丝"
+    ],
+    "usphone": "laɪn",
+    "ukphone": "laɪn"
   },
   {
     "name": "about",
     "trans": [
-      "adv.关于"
-    ]
+      "关于"
+    ],
+    "usphone": "əˈbaʊt",
+    "ukphone": "əˈbaʊt"
   },
   {
     "name": "animal",
     "trans": [
-      "adv.动物"
-    ]
+      "动物"
+    ],
+    "usphone": "ˈænɪml",
+    "ukphone": "ˈænɪml"
   },
   {
     "name": "sport",
     "trans": [
-      "adv.运动"
-    ]
+      "运动"
+    ],
+    "usphone": "spɔrt",
+    "ukphone": "spɔːt"
   },
   {
-    "name": "haven't(got)=have not)got)",
+    "name": "haven't got",
     "trans": [
-      "adv.没有"
+      "没有（= have not got）"
     ]
   },
   {
     "name": "dress",
     "trans": [
-      "adv.连衣裙"
-    ]
+      "连衣裙"
+    ],
+    "usphone": "dres",
+    "ukphone": "dres"
   },
   {
     "name": "coat",
     "trans": [
-      "adv.外套"
-    ]
+      "外套"
+    ],
+    "usphone": "koʊt",
+    "ukphone": "kəʊt"
   },
   {
     "name": "T-shirt",
     "trans": [
-      "adv.T恤衫"
-    ]
+      "T恤衫"
+    ],
+    "usphone": "ˈtiː ʃɜːrt",
+    "ukphone": "ˈtiː ʃɜːt"
   },
   {
     "name": "has got",
     "trans": [
-      "adv.have got的第三人称单数形式 有"
+      "have got的第三人称单数形式 有"
     ]
   },
   {
-    "name": "hasn't(got)=has not(got)",
+    "name": "hasn't got",
     "trans": [
-      "adv.没有"
+      "没有（= has not got）"
     ]
   },
   {
     "name": "by",
     "trans": [
-      "adv.乘（交通工具）"
-    ]
+      "乘（交通工具）"
+    ],
+    "usphone": "baɪ",
+    "ukphone": "baɪ"
   },
   {
     "name": "bus",
     "trans": [
-      "adv.公共汽车"
-    ]
+      "公共汽车"
+    ],
+    "usphone": "bʌs",
+    "ukphone": "bʌs"
   },
   {
     "name": "car",
     "trans": [
-      "adv.汽车，轿车"
-    ]
+      "汽车，轿车"
+    ],
+    "usphone": "kɑr",
+    "ukphone": "kɑː"
   },
   {
     "name": "hat",
     "trans": [
-      "adv.帽子"
-    ]
+      "帽子"
+    ],
+    "usphone": "hæt",
+    "ukphone": "hæt"
   },
   {
     "name": "come",
     "trans": [
-      "adv.来，来到"
-    ]
+      "来，来到"
+    ],
+    "usphone": "kʌm",
+    "ukphone": "kʌm"
   },
   {
     "name": "back",
     "trans": [
-      "adv.回到，返回"
-    ]
+      "回到，返回"
+    ],
+    "usphone": "bæk",
+    "ukphone": "bæk"
   },
   {
     "name": "come back",
     "trans": [
-      "adv.回来"
-    ]
+      "回来"
+    ],
+    "usphone": "kʌm bæk",
+    "ukphone": "kʌm bæk"
   },
   {
     "name": "clothes",
     "trans": [
-      "adv.(常复）衣服"
-    ]
+      "(常复）衣服"
+    ],
+    "usphone": "kloʊðz",
+    "ukphone": "kləʊðz"
   },
   {
     "name": "open",
     "trans": [
-      "adv.打开"
-    ]
+      "打开"
+    ],
+    "usphone": "ˈoʊpən",
+    "ukphone": "ˈəʊpən"
   },
   {
-    "name": "let's=let us",
+    "name": "let's",
     "trans": [
-      "adv.让我们"
-    ]
+      "让我们（= let us）"
+    ],
+    "usphone": "lets",
+    "ukphone": "lets"
   },
   {
     "name": "put on",
     "trans": [
-      "adv.穿上，戴上"
-    ]
+      "穿上，戴上"
+    ],
+    "usphone": "pʊt ɑːn",
+    "ukphone": "pʊt ɒn"
   },
   {
-    "name": "punny",
+    "name": "funny",
     "trans": [
-      "adv.滑稽的"
-    ]
+      "滑稽的"
+    ],
+    "usphone": "ˈfʌni",
+    "ukphone": "ˈfʌni"
   },
   {
     "name": "party",
     "trans": [
-      "adv.聚会"
-    ]
+      "聚会"
+    ],
+    "usphone": "ˈpɑːrti",
+    "ukphone": "ˈpɑːti"
   },
   {
     "name": "OK",
     "trans": [
-      "adv.好的"
-    ]
+      "好的"
+    ],
+    "usphone": "ˌoʊˈkeɪ",
+    "ukphone": "əʊˈkeɪ"
   },
   {
     "name": "brown",
     "trans": [
-      "adv.褐色的，棕色的"
-    ]
+      "褐色的，棕色的"
+    ],
+    "usphone": "braʊn",
+    "ukphone": "braʊn"
   },
   {
     "name": "trousers",
     "trans": [
-      "adv.(常复）裤子"
-    ]
+      "(常复）裤子"
+    ],
+    "usphone": "ˈtraʊzərz",
+    "ukphone": "ˈtraʊzəz"
   },
   {
     "name": "orange",
     "trans": [
-      "adv.橙色的，橘黄色的"
-    ]
+      "橙色的，橘黄色的"
+    ],
+    "usphone": "ˈɔrɪndʒ",
+    "ukphone": "ˈɒrɪndʒ"
   },
   {
     "name": "shirt",
     "trans": [
-      "adv.寸衫"
-    ]
+      "衬衫"
+    ],
+    "usphone": "ʃɜːrt",
+    "ukphone": "ʃɜːt"
   },
   {
     "name": "look at",
     "trans": [
-      "adv.看，朝......看"
-    ]
+      "看，朝......看"
+    ],
+    "usphone": "lʊk æt",
+    "ukphone": "lʊk æt"
   },
   {
     "name": "shoe",
     "trans": [
-      "adv.鞋子"
-    ]
+      "鞋子"
+    ],
+    "usphone": "ʃuː",
+    "ukphone": "ʃuː"
   },
   {
-    "name": "can't=can not",
+    "name": "can't",
     "trans": [
-      "adv.不能"
-    ]
+      "不能（= can not）"
+    ],
+    "usphone": "kænt",
+    "ukphone": "kɑːnt"
   },
   {
     "name": "turn",
     "trans": [
-      "adv.（多人依次轮流时）轮到的机会"
-    ]
+      "（多人依次轮流时）轮到的机会"
+    ],
+    "usphone": "tɜːrn",
+    "ukphone": "tɜːn"
   },
   {
     "name": "white",
     "trans": [
-      "adv.白色的"
-    ]
+      "白色的"
+    ],
+    "usphone": "waɪt",
+    "ukphone": "waɪt"
   },
   {
     "name": "photo",
     "trans": [
-      "adv.照片"
-    ]
+      "照片"
+    ],
+    "usphone": "ˈfoʊtoʊ",
+    "ukphone": "ˈfəʊtəʊ"
   },
   {
     "name": "skirt",
     "trans": [
-      "adv.女裙，裙子"
-    ]
+      "女裙，裙子"
+    ],
+    "usphone": "skɜːrt",
+    "ukphone": "skɜːt"
   }
 ]

@@ -9,7 +9,9 @@
         "name": "camera",
         "trans": [
             "n. 摄像机"
-        ]
+        ],
+        "usphone": "ˈkæmərə",
+        "ukphone": "ˈkæmərə"
     },
     {
         "name": "DVD player",
@@ -21,13 +23,17 @@
         "name": "laptop",
         "trans": [
             "n. 笔记本电脑"
-        ]
+        ],
+        "usphone": "ˈlæptɑːp",
+        "ukphone": "ˈlæptɒp"
     },
     {
         "name": "radio",
         "trans": [
             "n. 收音机"
-        ]
+        ],
+        "usphone": "ˈreɪdioʊ",
+        "ukphone": "ˈreɪdiəʊ"
     },
     {
         "name": "CD player",
@@ -45,25 +51,33 @@
         "name": "telephone",
         "trans": [
             "n. 电话"
-        ]
+        ],
+        "usphone": "ˈtelɪfoʊn",
+        "ukphone": "ˈtelɪfəʊn"
     },
     {
         "name": "cell phone",
         "trans": [
             "n. 手机"
-        ]
+        ],
+        "usphone": "'selfəun",
+        "ukphone": "'selfəun"
     },
     {
         "name": "electricity",
         "trans": [
             "n. 电力"
-        ]
+        ],
+        "usphone": "ɪˌlekˈtrɪsəti",
+        "ukphone": "ɪˌlekˈtrɪsəti"
     },
     {
         "name": "mobile phone",
         "trans": [
             "n. 移动电话"
-        ]
+        ],
+        "usphone": "ˈmoʊbəl foʊn",
+        "ukphone": "ˈməʊbaɪl fəʊn"
     },
     {
         "name": "television/TV",
@@ -75,13 +89,17 @@
         "name": "clock",
         "trans": [
             "n. 时钟"
-        ]
+        ],
+        "usphone": "klɑːk",
+        "ukphone": "klɒk"
     },
     {
         "name": "fridge",
         "trans": [
             "n. 冰箱"
-        ]
+        ],
+        "usphone": "frɪdʒ",
+        "ukphone": "frɪdʒ"
     },
     {
         "name": "MP3 player",
@@ -93,13 +111,17 @@
         "name": "video",
         "trans": [
             "n. 视频"
-        ]
+        ],
+        "usphone": "ˈvɪdioʊ",
+        "ukphone": "ˈvɪdiəʊ"
     },
     {
         "name": "computer",
         "trans": [
             "n. 电脑"
-        ]
+        ],
+        "usphone": "kəmˈpjuːtər",
+        "ukphone": "kəmˈpjuːtə(r)"
     },
     {
         "name": "gas oven",
@@ -111,25 +133,33 @@
         "name": "washing machine",
         "trans": [
             "n. 洗衣机"
-        ]
+        ],
+        "usphone": "ˈwɑʃɪŋ məˈʃin",
+        "ukphone": "ˈwɒʃɪŋ məˈʃiːn"
     },
     {
         "name": "cooker",
         "trans": [
             "n. 炉灶"
-        ]
+        ],
+        "usphone": "ˈkʊkər",
+        "ukphone": "ˈkʊkə(r)"
     },
     {
         "name": "heating",
         "trans": [
             "n. 暖气"
-        ]
+        ],
+        "usphone": "ˈhiːtɪŋ",
+        "ukphone": "ˈhiːtɪŋ"
     },
     {
         "name": "PC",
         "trans": [
             "n. 台式电脑"
-        ]
+        ],
+        "usphone": "ˈpiˈsi",
+        "ukphone": "piː-siː"
     },
     {
         "name": "digital camera",
@@ -141,41 +171,53 @@
         "name": "lamp",
         "trans": [
             "n. 台灯"
-        ]
+        ],
+        "usphone": "læmp",
+        "ukphone": "læmp"
     },
     {
         "name": "phone",
         "trans": [
             "n. 电话"
-        ]
+        ],
+        "usphone": "foʊn",
+        "ukphone": "fəʊn"
     },
     {
         "name": "bag",
         "trans": [
             "n. 包",
             "n. 袋"
-        ]
+        ],
+        "usphone": "bæɡ",
+        "ukphone": "bæɡ"
     },
     {
         "name": "fashion",
         "trans": [
             "n. 时尚",
             "adj. 时尚的"
-        ]
+        ],
+        "usphone": "ˈfæʃn",
+        "ukphone": "ˈfæʃn"
     },
     {
         "name": "purse",
         "trans": [
             "n. 钱包",
             "n. 手提包"
-        ]
+        ],
+        "usphone": "pɜːrs",
+        "ukphone": "pɜːs"
     },
     {
         "name": "swimsuit",
         "trans": [
             "n. 泳衣",
             "n. 游泳装"
-        ]
+        ],
+        "usphone": "ˈswɪmˌsut",
+        "ukphone": "ˈswɪmsuːt"
     },
     {
         "name": "bathing suit",
@@ -189,14 +231,18 @@
         "trans": [
             "v. 穿衣",
             "v. 装扮"
-        ]
+        ],
+        "usphone": "ɡet drest",
+        "ukphone": "ɡet drest"
     },
     {
         "name": "raincoat",
         "trans": [
             "n. 雨衣",
             "n. 雨披"
-        ]
+        ],
+        "usphone": "ˈreɪnkoʊt",
+        "ukphone": "ˈreɪnkəʊt"
     },
     {
         "name": "tie",
@@ -204,7 +250,9 @@
             "n. 领带",
             "v. 系",
             "v. 绑"
-        ]
+        ],
+        "usphone": "taɪ",
+        "ukphone": "taɪ"
     },
     {
         "name": "belt",
@@ -212,19 +260,25 @@
             "n. 腰带",
             "v. 系上",
             "v. 捆绑"
-        ]
+        ],
+        "usphone": "bɛlt",
+        "ukphone": "belt"
     },
     {
         "name": "glasses",
         "trans": [
             "n. 眼镜"
-        ]
+        ],
+        "usphone": "ˈɡlæsɪz",
+        "ukphone": "ˈɡlɑːsɪz"
     },
     {
         "name": "ring",
         "trans": [
             "n. 戒指"
-        ]
+        ],
+        "usphone": "rɪŋ",
+        "ukphone": "rɪŋ"
     },
     {
         "name": "tights",
@@ -238,71 +292,93 @@
         "trans": [
             "n. 女衬衫",
             "n. 女上衣"
-        ]
+        ],
+        "usphone": "blaʊs",
+        "ukphone": "blaʊz"
     },
     {
         "name": "glove",
         "trans": [
             "n. 手套"
-        ]
+        ],
+        "usphone": "ɡlʌv",
+        "ukphone": "glʌv"
     },
     {
         "name": "scarf",
         "trans": [
             "n. 围巾"
-        ]
+        ],
+        "usphone": "skɑrf",
+        "ukphone": "skɑːf"
     },
     {
         "name": "trainers",
         "trans": [
             "n. 运动鞋"
-        ]
+        ],
+        "usphone": "ˈtreɪnərz",
+        "ukphone": "ˈtreɪnəz"
     },
     {
         "name": "boot",
         "trans": [
             "n. 靴子",
             "v. 装载"
-        ]
+        ],
+        "usphone": "but",
+        "ukphone": "buːt"
     },
     {
         "name": "handbag",
         "trans": [
             "n. 手提包",
             "n. 女士手袋"
-        ]
+        ],
+        "usphone": "ˈhændbæɡ",
+        "ukphone": "ˈhændbæɡ"
     },
     {
         "name": "shirt",
         "trans": [
             "n. 衬衫",
             "n. 上衣"
-        ]
+        ],
+        "usphone": "ʃɜːrt",
+        "ukphone": "ʃɜːt"
     },
     {
         "name": "trousers",
         "trans": [
             "n. 裤子"
-        ]
+        ],
+        "usphone": "ˈtraʊzərz",
+        "ukphone": "ˈtraʊzəz"
     },
     {
         "name": "bracelet",
         "trans": [
             "n. 手链",
             "n. 腕带"
-        ]
+        ],
+        "usphone": "ˈbreɪslət",
+        "ukphone": "ˈbreɪslət"
     },
     {
         "name": "hat",
         "trans": [
             "n. 帽子"
-        ]
+        ],
+        "usphone": "hæt",
+        "ukphone": "hæt"
     },
     {
         "name": "shoes",
         "trans": [
             "n. 鞋子"
-        ]
+        ],
+        "usphone": "ʃuz",
+        "ukphone": "ʃuz"
     },
     {
         "name": "try on",
@@ -316,179 +392,233 @@
         "trans": [
             "n. 帽子",
             "n. 盖"
-        ]
+        ],
+        "usphone": "kæp",
+        "ukphone": "kæp"
     },
     {
         "name": "jacket",
         "trans": [
             "n. 夹克",
             "n. 短上衣"
-        ]
+        ],
+        "usphone": "ˈdʒækɪt",
+        "ukphone": "ˈdʒækɪt"
     },
     {
         "name": "shorts",
         "trans": [
             "n. 短裤"
-        ]
+        ],
+        "usphone": "ʃɔrts",
+        "ukphone": "ʃɔːts"
     },
     {
         "name": "T-shirt",
         "trans": [
             "n. T恤衫"
-        ]
+        ],
+        "usphone": "ˈtiː ʃɜːrt",
+        "ukphone": "ˈtiː ʃɜːt"
     },
     {
         "name": "chain",
         "trans": [
             "n. 链条",
             "n. 项链"
-        ]
+        ],
+        "usphone": "tʃeɪn",
+        "ukphone": "tʃeɪn"
     },
     {
         "name": "jeans",
         "trans": [
             "n. 牛仔裤"
-        ]
+        ],
+        "usphone": "dʒiːnz",
+        "ukphone": "dʒiːnz"
     },
     {
         "name": "skirt",
         "trans": [
             "n. 裙子"
-        ]
+        ],
+        "usphone": "skɜːrt",
+        "ukphone": "skɜːt"
     },
     {
         "name": "umbrella",
         "trans": [
             "n. 雨伞"
-        ]
+        ],
+        "usphone": "ʌmˈbrelə",
+        "ukphone": "ʌmˈbrelə"
     },
     {
         "name": "clothes",
         "trans": [
             "n. 衣服",
             "n. 服装"
-        ]
+        ],
+        "usphone": "kloʊðz",
+        "ukphone": "kləʊðz"
     },
     {
         "name": "jewellery",
         "trans": [
             "n. 珠宝",
             "n. 首饰"
-        ]
+        ],
+        "usphone": "ˈdʒuːəlri",
+        "ukphone": "ˈdʒuːəlri"
     },
     {
         "name": "jewelry",
         "trans": [
             "n. 珠宝",
             "n. 首饰"
-        ]
+        ],
+        "usphone": "ˈdʒuːəlri",
+        "ukphone": "ˈdʒuːəlrɪ"
     },
     {
         "name": "sock",
         "trans": [
             "n. 短袜",
             "n. 袜子"
-        ]
+        ],
+        "usphone": "sɑːk",
+        "ukphone": "sɒk"
     },
     {
         "name": "uniform",
         "trans": [
             "n. 制服",
             "adj. 统一的"
-        ]
+        ],
+        "usphone": "ˈjuːnɪfɔːrm",
+        "ukphone": "ˈjuːnɪfɔːm"
     },
     {
         "name": "coat",
         "trans": [
             "n. 外套",
             "n. 大衣"
-        ]
+        ],
+        "usphone": "koʊt",
+        "ukphone": "kəʊt"
     },
     {
         "name": "jumper",
         "trans": [
             "n. 毛衣",
             "n. 跳跃者"
-        ]
+        ],
+        "usphone": "ˈʤʌmpər",
+        "ukphone": "ˈʤʌmpə"
     },
     {
         "name": "suit",
         "trans": [
             "n. 套装",
             "n. 西装"
-        ]
+        ],
+        "usphone": "suːt",
+        "ukphone": "suːt"
     },
     {
         "name": "wallet",
         "trans": [
             "n. 钱包"
-        ]
+        ],
+        "usphone": "ˈwɑːlɪt",
+        "ukphone": "ˈwɒlɪt"
     },
     {
         "name": "costume",
         "trans": [
             "n. 服装，戏服",
             "n. 游泳装"
-        ]
+        ],
+        "usphone": "ˈkɑːstuːm",
+        "ukphone": "ˈkɒstjuːm"
     },
     {
         "name": "kit",
         "trans": [
             "n. 套件",
             "n. 工具箱"
-        ]
+        ],
+        "usphone": "kɪt",
+        "ukphone": "kɪt"
     },
     {
         "name": "sunglasses",
         "trans": [
             "n. 太阳镜"
-        ]
+        ],
+        "usphone": "ˈsʌnɡlæsɪz",
+        "ukphone": "ˈsʌnɡlɑːsɪz"
     },
     {
         "name": "watch",
         "trans": [
             "n. 手表",
             "v. 观看"
-        ]
+        ],
+        "usphone": "wɑːtʃ",
+        "ukphone": "wɒtʃ"
     },
     {
         "name": "dress",
         "trans": [
             "n. 连衣裙",
             "v. 穿着"
-        ]
+        ],
+        "usphone": "dres",
+        "ukphone": "dres"
     },
     {
         "name": "necklace",
         "trans": [
             "n. 项链"
-        ]
+        ],
+        "usphone": "ˈnekləs",
+        "ukphone": "ˈnekləs"
     },
     {
         "name": "sweater",
         "trans": [
             "n. 毛衣",
             "n. 圆领运动衫"
-        ]
+        ],
+        "usphone": "ˈswetər",
+        "ukphone": "ˈswetə(r)"
     },
     {
         "name": "wear",
         "trans": [
             "v. 穿着",
             "v. 戴着"
-        ]
+        ],
+        "usphone": "wer",
+        "ukphone": "weə"
     },
     {
         "name": "earring",
         "trans": [
             "n. 耳环"
-        ]
+        ],
+        "usphone": "ˈɪrɪŋ",
+        "ukphone": "ˈɪərɪŋ"
     },
     {
         "name": "pocket",
         "trans": [
             "n. 口袋"
-        ]
+        ],
+        "usphone": "ˈpɑːkɪt",
+        "ukphone": "ˈpɒkɪt"
     },
     {
         "name": "swimming costume",
@@ -501,127 +631,169 @@
         "name": "black",
         "trans": [
             "黑色"
-        ]
+        ],
+        "usphone": "blæk",
+        "ukphone": "blæk"
     },
     {
         "name": "golden",
         "trans": [
             "金色"
-        ]
+        ],
+        "usphone": "ˈɡoʊldən",
+        "ukphone": "ˈɡəʊldən"
     },
     {
         "name": "orange",
         "trans": [
             "橙色"
-        ]
+        ],
+        "usphone": "ˈɔrɪndʒ",
+        "ukphone": "ˈɒrɪndʒ"
     },
     {
         "name": "red",
         "trans": [
             "红色"
-        ]
+        ],
+        "usphone": "rɛd",
+        "ukphone": "red"
     },
     {
         "name": "blue",
         "trans": [
             "蓝色"
-        ]
+        ],
+        "usphone": "bluː",
+        "ukphone": "bluː"
     },
     {
         "name": "green",
         "trans": [
             "绿色"
-        ]
+        ],
+        "usphone": "ɡriːn",
+        "ukphone": "ɡriːn"
     },
     {
         "name": "pale",
         "trans": [
             "苍白的"
-        ]
+        ],
+        "usphone": "peɪl",
+        "ukphone": "peɪl"
     },
     {
         "name": "silver",
         "trans": [
             "银色"
-        ]
+        ],
+        "usphone": "ˈsɪlvər",
+        "ukphone": "ˈsɪlvə(r)"
     },
     {
         "name": "brown",
         "trans": [
             "棕色"
-        ]
+        ],
+        "usphone": "braʊn",
+        "ukphone": "braʊn"
     },
     {
         "name": "grey",
         "trans": [
             "灰色"
-        ]
+        ],
+        "usphone": "ɡreɪ",
+        "ukphone": "ɡreɪ"
     },
     {
         "name": "gray",
         "trans": [
             "灰色"
-        ]
+        ],
+        "usphone": "ɡreɪ",
+        "ukphone": "ɡreɪ"
     },
     {
         "name": "pink",
         "trans": [
             "粉色"
-        ]
+        ],
+        "usphone": "pɪŋk",
+        "ukphone": "pɪŋk"
     },
     {
         "name": "white",
         "trans": [
             "白色"
-        ]
+        ],
+        "usphone": "waɪt",
+        "ukphone": "waɪt"
     },
     {
         "name": "dark",
         "trans": [
             "深色"
-        ]
+        ],
+        "usphone": "dɑːrk",
+        "ukphone": "dɑːk"
     },
     {
         "name": "light",
         "trans": [
             "浅色"
-        ]
+        ],
+        "usphone": "laɪt",
+        "ukphone": "laɪt"
     },
     {
         "name": "purple",
         "trans": [
             "紫色"
-        ]
+        ],
+        "usphone": "ˈpɜːrpl",
+        "ukphone": "ˈpɜːpl"
     },
     {
         "name": "yellow",
         "trans": [
             "黄色"
-        ]
+        ],
+        "usphone": "ˈjeloʊ",
+        "ukphone": "ˈjeləʊ"
     },
     {
         "name": "address",
         "trans": [
             "地址"
-        ]
+        ],
+        "usphone": "əˈdres",
+        "ukphone": "əˈdres"
     },
     {
         "name": "digital",
         "trans": [
             "数字的"
-        ]
+        ],
+        "usphone": "ˈdɪdʒɪtl",
+        "ukphone": "ˈdɪdʒɪtl"
     },
     {
         "name": "laptop",
         "trans": [
             "笔记本电脑(计算机用词)"
-        ]
+        ],
+        "usphone": "ˈlæptɑːp",
+        "ukphone": "ˈlæptɒp"
     },
     {
         "name": "printer",
         "trans": [
             "打印机"
-        ]
+        ],
+        "usphone": "ˈprɪntər",
+        "ukphone": "ˈprɪntə(r)"
     },
     {
         "name": "at/@",
@@ -640,13 +812,17 @@
         "name": "mobile",
         "trans": [
             "移动电话 (phone)"
-        ]
+        ],
+        "usphone": "ˈmoʊbl",
+        "ukphone": "ˈməʊbaɪl"
     },
     {
         "name": "screen",
         "trans": [
             "屏幕"
-        ]
+        ],
+        "usphone": "skrin",
+        "ukphone": "skriːn"
     },
     {
         "name": "by post",
@@ -659,32 +835,42 @@
         "name": "dot",
         "trans": [
             "点"
-        ]
+        ],
+        "usphone": "dɑt",
+        "ukphone": "dɒt"
     },
     {
         "name": "mouse",
         "trans": [
             "鼠标"
-        ]
+        ],
+        "usphone": "maʊs",
+        "ukphone": "maʊs"
     },
     {
         "name": "software",
         "trans": [
             "软件"
-        ]
+        ],
+        "usphone": "ˈsɔːftwer",
+        "ukphone": "ˈsɒftweə(r)"
     },
     {
         "name": "call",
         "trans": [
             "v.拨打电话"
-        ]
+        ],
+        "usphone": "kɔːl",
+        "ukphone": "kɔːl"
     },
     {
         "name": "download",
         "trans": [
             "n.下载",
             "v.下载"
-        ]
+        ],
+        "usphone": "ˌdaʊnˈloʊd",
+        "ukphone": "ˌdaʊnˈləʊd"
     },
     {
         "name": "MP3 player",
@@ -696,13 +882,17 @@
         "name": "talk",
         "trans": [
             "交谈"
-        ]
+        ],
+        "usphone": "tɔːk",
+        "ukphone": "tɔːk"
     },
     {
         "name": "camera",
         "trans": [
             "相机"
-        ]
+        ],
+        "usphone": "ˈkæmərə",
+        "ukphone": "ˈkæmərə"
     },
     {
         "name": "DVD player",
@@ -714,13 +904,17 @@
         "name": "net",
         "trans": [
             "网络"
-        ]
+        ],
+        "usphone": "nɛt",
+        "ukphone": "net"
     },
     {
         "name": "telephone",
         "trans": [
             "电话"
-        ]
+        ],
+        "usphone": "ˈtelɪfoʊn",
+        "ukphone": "ˈtelɪfəʊn"
     },
     {
         "name": "CD player",
@@ -733,134 +927,178 @@
         "trans": [
             "n.电子邮件",
             "v.发送电子邮件"
-        ]
+        ],
+        "usphone": "ˈiːmeɪl",
+        "ukphone": "ˈiːmeɪl"
     },
     {
         "name": "online",
         "trans": [
             "在线的"
-        ]
+        ],
+        "usphone": "ˌɑːnˈlaɪn",
+        "ukphone": "ˌɒnˈlaɪn"
     },
     {
         "name": "text",
         "trans": [
             "n.文本",
             "v.发送短信"
-        ]
+        ],
+        "usphone": "tekst",
+        "ukphone": "tekst"
     },
     {
         "name": "cell phone",
         "trans": [
             "手机"
-        ]
+        ],
+        "usphone": "'selfəun",
+        "ukphone": "'selfəun"
     },
     {
         "name": "envelope",
         "trans": [
             "信封"
-        ]
+        ],
+        "usphone": "ˈenvəloʊp",
+        "ukphone": "ˈenvələʊp"
     },
     {
         "name": "password",
         "trans": [
             "密码"
-        ]
+        ],
+        "usphone": "ˈpæswɜːrd",
+        "ukphone": "ˈpɑːswɜːd"
     },
     {
         "name": "video",
         "trans": [
             "视频"
-        ]
+        ],
+        "usphone": "ˈvɪdioʊ",
+        "ukphone": "ˈvɪdiəʊ"
     },
     {
         "name": "chat",
         "trans": [
             "聊天"
-        ]
+        ],
+        "usphone": "tʃæt",
+        "ukphone": "tʃæt"
     },
     {
         "name": "file",
         "trans": [
             "文件"
-        ]
+        ],
+        "usphone": "faɪl",
+        "ukphone": "faɪl"
     },
     {
         "name": "PC",
         "trans": [
             "个人电脑"
-        ]
+        ],
+        "usphone": "ˈpiˈsi",
+        "ukphone": "piː-siː"
     },
     {
         "name": "web",
         "trans": [
             "网络"
-        ]
+        ],
+        "usphone": "wɛb",
+        "ukphone": "web"
     },
     {
         "name": "click",
         "trans": [
             "n.点击"
-        ]
+        ],
+        "usphone": "klɪk",
+        "ukphone": "klɪk"
     },
     {
         "name": "information",
         "trans": [
             "信息"
-        ]
+        ],
+        "usphone": "ˌɪnfərˈmeɪʃn",
+        "ukphone": "ˌɪnfəˈmeɪʃn"
     },
     {
         "name": "photograph",
         "trans": [
             "照片"
-        ]
+        ],
+        "usphone": "ˈfoʊtəɡræf",
+        "ukphone": "ˈfəʊtəɡrɑːf"
     },
     {
         "name": "web page",
         "trans": [
             "网页"
-        ]
+        ],
+        "usphone": "wɛb peɪʤ",
+        "ukphone": "wɛb peɪʤ"
     },
     {
         "name": "computer",
         "trans": [
             "计算机"
-        ]
+        ],
+        "usphone": "kəmˈpjuːtər",
+        "ukphone": "kəmˈpjuːtə(r)"
     },
     {
         "name": "internet",
         "trans": [
             "互联网"
-        ]
+        ],
+        "usphone": "ˈɪntərnet",
+        "ukphone": "ˈɪntənet"
     },
     {
         "name": "photography",
         "trans": [
             "摄影"
-        ]
+        ],
+        "usphone": "fəˈtɑːɡrəfi",
+        "ukphone": "fəˈtɒɡrəfi"
     },
     {
         "name": "website",
         "trans": [
             "网站"
-        ]
+        ],
+        "usphone": "ˈwebsaɪt",
+        "ukphone": "ˈwebsaɪt"
     },
     {
         "name": "conversation",
         "trans": [
             "对话"
-        ]
+        ],
+        "usphone": "ˌkɑːnvərˈseɪʃn",
+        "ukphone": "ˌkɒnvəˈseɪʃn"
     },
     {
         "name": "keyboard",
         "trans": [
             "键盘"
-        ]
+        ],
+        "usphone": "ˈkiːbɔːrd",
+        "ukphone": "ˈkiːbɔːd"
     },
     {
         "name": "phone",
         "trans": [
             "电话"
-        ]
+        ],
+        "usphone": "foʊn",
+        "ukphone": "fəʊn"
     },
     {
         "name": "ad/advertisement",
@@ -872,252 +1110,334 @@
         "name": "diary",
         "trans": [
             "日记"
-        ]
+        ],
+        "usphone": "ˈdaɪəri",
+        "ukphone": "ˈdaɪəri"
     },
     {
         "name": "magazine",
         "trans": [
             "杂志"
-        ]
+        ],
+        "usphone": "ˈmæɡəziːn",
+        "ukphone": "ˌmæɡəˈziːn"
     },
     {
         "name": "passport",
         "trans": [
             "护照"
-        ]
+        ],
+        "usphone": "ˈpæspɔːrt",
+        "ukphone": "ˈpɑːspɔːt"
     },
     {
         "name": "article",
         "trans": [
             "文章"
-        ]
+        ],
+        "usphone": "ˈɑːrtɪkl",
+        "ukphone": "ˈɑːtɪkl"
     },
     {
         "name": "diploma",
         "trans": [
             "文凭,毕业证书"
-        ]
+        ],
+        "usphone": "dɪˈploʊmə",
+        "ukphone": "dɪˈpləʊmə"
     },
     {
         "name": "menu",
         "trans": [
             "菜单"
-        ]
+        ],
+        "usphone": "ˈmenjuː",
+        "ukphone": "ˈmenjuː"
     },
     {
         "name": "postcard",
         "trans": [
             "明信片"
-        ]
+        ],
+        "usphone": "ˈpoʊstkɑːrd",
+        "ukphone": "ˈpəʊstkɑːd"
     },
     {
         "name": "bill",
         "trans": [
             "账单"
-        ]
+        ],
+        "usphone": "bɪl",
+        "ukphone": "bɪl"
     },
     {
         "name": "email",
         "trans": [
             "电子邮件"
-        ]
+        ],
+        "usphone": "ˈiːmeɪl",
+        "ukphone": "ˈiːmeɪl"
     },
     {
         "name": "message",
         "trans": [
             "消息"
-        ]
+        ],
+        "usphone": "ˈmesɪdʒ",
+        "ukphone": "ˈmesɪdʒ"
     },
     {
         "name": "project",
         "trans": [
             "项目"
-        ]
+        ],
+        "usphone": "ˈprɑːdʒekt",
+        "ukphone": "ˈprɒdʒekt"
     },
     {
         "name": "book",
         "trans": [
             "书籍"
-        ]
+        ],
+        "usphone": "bʊk",
+        "ukphone": "bʊk"
     },
     {
         "name": "form",
         "trans": [
             "表格"
-        ]
+        ],
+        "usphone": "fɔːrm",
+        "ukphone": "fɔːm"
     },
     {
         "name": "newspaper",
         "trans": [
             "报纸"
-        ]
+        ],
+        "usphone": "ˈnuːzpeɪpər",
+        "ukphone": "ˈnjuːzpeɪpə(r)"
     },
     {
         "name": "text",
         "trans": [
             "n.文本",
             "v.发送短信"
-        ]
+        ],
+        "usphone": "tekst",
+        "ukphone": "tekst"
     },
     {
         "name": "card",
         "trans": [
             "卡片"
-        ]
+        ],
+        "usphone": "kɑːrd",
+        "ukphone": "kɑːd"
     },
     {
         "name": "letter",
         "trans": [
             "信件"
-        ]
+        ],
+        "usphone": "ˈletər",
+        "ukphone": "ˈletə"
     },
     {
         "name": "note",
         "trans": [
             "便条"
-        ]
+        ],
+        "usphone": "noʊt",
+        "ukphone": "nəʊt"
     },
     {
         "name": "textbook",
         "trans": [
             "教科书"
-        ]
+        ],
+        "usphone": "ˈtekstbʊk",
+        "ukphone": "ˈtekstbʊk"
     },
     {
         "name": "comic",
         "trans": [
             "漫画"
-        ]
+        ],
+        "usphone": "ˈkɑːmɪk",
+        "ukphone": "ˈkɒmɪk"
     },
     {
         "name": "licence",
         "trans": [
             "执照"
-        ]
+        ],
+        "usphone": "ˈlaɪsns",
+        "ukphone": "ˈlaɪsns"
     },
     {
         "name": "notebook",
         "trans": [
             "笔记本"
-        ]
+        ],
+        "usphone": "ˈnoʊtbʊk",
+        "ukphone": "ˈnəʊtbʊk"
     },
     {
         "name": "ticket",
         "trans": [
             "票"
-        ]
+        ],
+        "usphone": "ˈtɪkɪt",
+        "ukphone": "ˈtɪkɪt"
     },
     {
         "name": "advanced",
         "trans": [
             "adj.高级的"
-        ]
+        ],
+        "usphone": "ədˈvænst",
+        "ukphone": "ədˈvɑːnst"
     },
     {
         "name": "course",
         "trans": [
             "n.课程"
-        ]
+        ],
+        "usphone": "kɔːrs",
+        "ukphone": "kɔːs"
     },
     {
         "name": "lesson",
         "trans": [
             "n.课程",
             "n.教训"
-        ]
+        ],
+        "usphone": "ˈlesn",
+        "ukphone": "ˈlesn"
     },
     {
         "name": "ruler",
         "trans": [
             "n.尺子"
-        ]
+        ],
+        "usphone": "ˈruːlər",
+        "ukphone": "ˈruːlə(r)"
     },
     {
         "name": "beginner",
         "trans": [
             "n.初学者"
-        ]
+        ],
+        "usphone": "bɪˈɡɪnər",
+        "ukphone": "bɪˈɡɪnə"
     },
     {
         "name": "desk",
         "trans": [
             "n.书桌"
-        ]
+        ],
+        "usphone": "dɛsk",
+        "ukphone": "desk"
     },
     {
         "name": "level",
         "trans": [
             "n.水平",
             "adj.水平的"
-        ]
+        ],
+        "usphone": "ˈlevl",
+        "ukphone": "ˈlevl"
     },
     {
         "name": "school",
         "trans": [
             "n.学校"
-        ]
+        ],
+        "usphone": "skuːl",
+        "ukphone": "skuːl"
     },
     {
         "name": "biology",
         "trans": [
             "n.生物学"
-        ]
+        ],
+        "usphone": "baɪˈɑːlədʒi",
+        "ukphone": "baɪˈɒlədʒi"
     },
     {
         "name": "dictionary",
         "trans": [
             "n.词典"
-        ]
+        ],
+        "usphone": "ˈdɪkʃəneri",
+        "ukphone": "ˈdɪkʃənri"
     },
     {
         "name": "library",
         "trans": [
             "n.图书馆"
-        ]
+        ],
+        "usphone": "ˈlaɪbreri",
+        "ukphone": "ˈlaɪbrəri"
     },
     {
         "name": "science",
         "trans": [
             "n.科学"
-        ]
+        ],
+        "usphone": "ˈsaɪəns",
+        "ukphone": "ˈsaɪəns"
     },
     {
         "name": "blackboard",
         "trans": [
             "n.黑板"
-        ]
+        ],
+        "usphone": "ˈblækbɔːrd",
+        "ukphone": "ˈblækbɔːd"
     },
     {
         "name": "diploma",
         "trans": [
             "n.毕业证书"
-        ]
+        ],
+        "usphone": "dɪˈploʊmə",
+        "ukphone": "dɪˈpləʊmə"
     },
     {
         "name": "mark",
         "trans": [
             "n.标记",
             "v.标记"
-        ]
+        ],
+        "usphone": "mɑːrk",
+        "ukphone": "mɑːk"
     },
     {
         "name": "student",
         "trans": [
             "n.学生"
-        ]
+        ],
+        "usphone": "ˈstuːdnt",
+        "ukphone": "ˈstjuːdnt"
     },
     {
         "name": "board",
         "trans": [
             "n.板",
             "n.委员会"
-        ]
+        ],
+        "usphone": "bɔrd",
+        "ukphone": "bɔːd"
     },
     {
         "name": "eraser",
         "trans": [
             "n.橡皮擦"
-        ]
+        ],
+        "usphone": "ɪˈreɪsər",
+        "ukphone": "ɪˈreɪzə"
     },
     {
         "name": "maths/mathematics studies",
@@ -1131,256 +1451,338 @@
         "trans": [
             "n.书籍",
             "v.预订"
-        ]
+        ],
+        "usphone": "bʊk",
+        "ukphone": "bʊk"
     },
     {
         "name": "exam",
         "trans": [
             "n.考试"
-        ]
+        ],
+        "usphone": "ɪɡˈzæm",
+        "ukphone": "ɪɡˈzæm"
     },
     {
         "name": "examination",
         "trans": [
             "n.考试,审查，调查（仔细的）"
-        ]
+        ],
+        "usphone": "ɪɡˌzæmɪˈneɪʃn",
+        "ukphone": "ɪɡˌzæmɪˈneɪʃ(ə)n"
     },
     {
         "name": "note",
         "trans": [
             "n.笔记"
-        ]
+        ],
+        "usphone": "noʊt",
+        "ukphone": "nəʊt"
     },
     {
         "name": "study",
         "trans": [
             "v.学习"
-        ]
+        ],
+        "usphone": "ˈstʌdi",
+        "ukphone": "ˈstʌdi"
     },
     {
         "name": "bookshelf",
         "trans": [
             "n.书架"
-        ]
+        ],
+        "usphone": "ˈbʊkʃelf",
+        "ukphone": "ˈbʊkʃelf"
     },
     {
         "name": "geography",
         "trans": [
             "n.地理学"
-        ]
+        ],
+        "usphone": "dʒiˈɑːɡrəfi",
+        "ukphone": "dʒiˈɒɡrəfi"
     },
     {
         "name": "physics",
         "trans": [
             "n.物理学"
-        ]
+        ],
+        "usphone": "ˈfɪzɪks",
+        "ukphone": "ˈfɪzɪks"
     },
     {
         "name": "subject",
         "trans": [
             "n.科目"
-        ]
+        ],
+        "usphone": "ˈsʌbdʒɪkt",
+        "ukphone": "ˈsʌbdʒɪkt"
     },
     {
         "name": "chemistry",
         "trans": [
             "n.化学"
-        ]
+        ],
+        "usphone": "ˈkemɪstri",
+        "ukphone": "ˈkemɪstri"
     },
     {
         "name": "history",
         "trans": [
             "n.历史"
-        ]
+        ],
+        "usphone": "ˈhɪstri",
+        "ukphone": "ˈhɪstri"
     },
     {
         "name": "practice",
         "trans": [
             "n.练习"
-        ]
+        ],
+        "usphone": "ˈpræktɪs",
+        "ukphone": "ˈpræktɪs"
     },
     {
         "name": "teach",
         "trans": [
             "v.教授"
-        ]
+        ],
+        "usphone": "tiːtʃ",
+        "ukphone": "tiːtʃ"
     },
     {
         "name": "class",
         "trans": [
             "n.班级",
             "n.课堂"
-        ]
+        ],
+        "usphone": "klæs",
+        "ukphone": "klɑːs"
     },
     {
         "name": "homework",
         "trans": [
             "n.家庭作业"
-        ]
+        ],
+        "usphone": "ˈhoʊmwɜːrk",
+        "ukphone": "ˈhəʊmwɜːk"
     },
     {
         "name": "practise",
         "trans": [
             "v.练习"
-        ]
+        ],
+        "usphone": "ˈpræktɪs",
+        "ukphone": "ˈpræktɪs"
     },
     {
         "name": "teacher",
         "trans": [
             "n.教师",
             "n.老师"
-        ]
+        ],
+        "usphone": "ˈtiːtʃər",
+        "ukphone": "ˈtiːtʃə(r)"
     },
     {
         "name": "classmate",
         "trans": [
             "n.同班同学"
-        ]
+        ],
+        "usphone": "ˈklæsmeɪt",
+        "ukphone": "ˈklɑːsmeɪt"
     },
     {
         "name": "information",
         "trans": [
             "n.信息"
-        ]
+        ],
+        "usphone": "ˌɪnfərˈmeɪʃn",
+        "ukphone": "ˌɪnfəˈmeɪʃn"
     },
     {
         "name": "project",
         "trans": [
             "n.项目"
-        ]
+        ],
+        "usphone": "ˈprɑːdʒekt",
+        "ukphone": "ˈprɒdʒekt"
     },
     {
         "name": "term",
         "trans": [
             "n.学期"
-        ]
+        ],
+        "usphone": "tɜːrm",
+        "ukphone": "tɜːm"
     },
     {
         "name": "classroom",
         "trans": [
             "n.教室"
-        ]
+        ],
+        "usphone": "ˈklæsruːm",
+        "ukphone": "ˈklɑːsruːm"
     },
     {
         "name": "instructions",
         "trans": [
             "n.指示"
-        ]
+        ],
+        "usphone": "ɪnˈstrʌkʃnz",
+        "ukphone": "ɪn'strʌkʃənz"
     },
     {
         "name": "pupil",
         "trans": [
             "n.学生",
             "n.小学生"
-        ]
+        ],
+        "usphone": "ˈpjuːpl",
+        "ukphone": "ˈpjuːpl"
     },
     {
         "name": "test",
         "trans": [
             "v.测试"
-        ]
+        ],
+        "usphone": "tɛst",
+        "ukphone": "test"
     },
     {
         "name": "clever",
         "trans": [
             "adj.聪明的"
-        ]
+        ],
+        "usphone": "ˈklevər",
+        "ukphone": "ˈklevə(r)"
     },
     {
         "name": "know",
         "trans": [
             "v.了解",
             "v.知道"
-        ]
+        ],
+        "usphone": "noʊ",
+        "ukphone": "nəʊ"
     },
     {
         "name": "read",
         "trans": [
             "v.阅读"
-        ]
+        ],
+        "usphone": "riːd",
+        "ukphone": "riːd"
     },
     {
         "name": "university",
         "trans": [
             "n.大学"
-        ]
+        ],
+        "usphone": "ˌjuːnɪˈvɜːrsəti",
+        "ukphone": "ˌjuːnɪˈvɜːsəti"
     },
     {
         "name": "coach",
         "trans": [
             "n.教练",
             "v.训练"
-        ]
+        ],
+        "usphone": "koʊtʃ",
+        "ukphone": "kəʊtʃ"
     },
     {
         "name": "language",
         "trans": [
             "n.语言"
-        ]
+        ],
+        "usphone": "ˈlæŋɡwɪdʒ",
+        "ukphone": "ˈlæŋɡwɪdʒ"
     },
     {
         "name": "remember",
         "trans": [
             "v.记得",
             "v.记住"
-        ]
+        ],
+        "usphone": "rɪˈmembər",
+        "ukphone": "rɪˈmembə"
     },
     {
         "name": "college",
         "trans": [
             "n.学院"
-        ]
+        ],
+        "usphone": "ˈkɑːlɪdʒ",
+        "ukphone": "ˈkɒlɪdʒ"
     },
     {
         "name": "learn",
         "trans": [
             "v.学习"
-        ]
+        ],
+        "usphone": "lɜːrn",
+        "ukphone": "lɜːn"
     },
     {
         "name": "rubber",
         "trans": [
             "n.橡皮擦"
-        ]
+        ],
+        "usphone": "ˈrʌbər",
+        "ukphone": "ˈrʌbə(r)"
     },
     {
         "name": "act",
         "trans": [
             "n.行为",
             "v.表演"
-        ]
+        ],
+        "usphone": "ækt",
+        "ukphone": "ækt"
     },
     {
         "name": "draw",
         "trans": [
             "v.画",
             "v.绘制"
-        ]
+        ],
+        "usphone": "drɔː",
+        "ukphone": "drɔː"
     },
     {
         "name": "magazine",
         "trans": [
             "n.杂志"
-        ]
+        ],
+        "usphone": "ˈmæɡəziːn",
+        "ukphone": "ˌmæɡəˈziːn"
     },
     {
         "name": "practise",
         "trans": [
             "v.练习"
-        ]
+        ],
+        "usphone": "ˈpræktɪs",
+        "ukphone": "ˈpræktɪs"
     },
     {
         "name": "actor",
         "trans": [
             "n.演员"
-        ]
+        ],
+        "usphone": "ˈæktər",
+        "ukphone": "ˈæktə(r)"
     },
     {
         "name": "drawing",
         "trans": [
             "n.画",
             "n.绘画"
-        ]
+        ],
+        "usphone": "ˈdrɔːɪŋ",
+        "ukphone": "ˈdrɔːɪŋ"
     },
     {
         "name": "MP3 player",
@@ -1393,61 +1795,81 @@
         "trans": [
             "n.节目",
             "n.计划"
-        ]
+        ],
+        "usphone": "ˈproʊɡræm",
+        "ukphone": "ˈprəʊɡræm"
     },
     {
         "name": "adventure",
         "trans": [
             "n.冒险"
-        ]
+        ],
+        "usphone": "ədˈventʃər",
+        "ukphone": "ədˈventʃə"
     },
     {
         "name": "disco",
         "trans": [
             "n.迪斯科舞厅"
-        ]
+        ],
+        "usphone": "ˈdɪskoʊ",
+        "ukphone": "ˈdɪskəʊ"
     },
     {
         "name": "museum",
         "trans": [
             "n.博物馆"
-        ]
+        ],
+        "usphone": "mjuˈziːəm",
+        "ukphone": "mjuˈziːəm"
     },
     {
         "name": "project",
         "trans": [
             "n.项目"
-        ]
+        ],
+        "usphone": "ˈprɑːdʒekt",
+        "ukphone": "ˈprɒdʒekt"
     },
     {
         "name": "advertisement",
         "trans": [
             "n.广告"
-        ]
+        ],
+        "usphone": "ˌædvərˈtaɪzmənt",
+        "ukphone": "ədˈvɜːtɪsmənt"
     },
     {
         "name": "drum",
         "trans": [
             "n.鼓"
-        ]
+        ],
+        "usphone": "drʌm",
+        "ukphone": "drʌm"
     },
     {
         "name": "music",
         "trans": [
             "n.音乐"
-        ]
+        ],
+        "usphone": "ˈmjuːzɪk",
+        "ukphone": "ˈmjuːzɪk"
     },
     {
         "name": "radio",
         "trans": [
             "n.收音机"
-        ]
+        ],
+        "usphone": "ˈreɪdioʊ",
+        "ukphone": "ˈreɪdiəʊ"
     },
     {
         "name": "art",
         "trans": [
             "n.艺术"
-        ]
+        ],
+        "usphone": "ɑːrt",
+        "ukphone": "ɑːt"
     },
     {
         "name": "DVD player",
@@ -1459,31 +1881,41 @@
         "name": "musician",
         "trans": [
             "n.音乐家"
-        ]
+        ],
+        "usphone": "mjuˈzɪʃn",
+        "ukphone": "mjuˈzɪʃn"
     },
     {
         "name": "read",
         "trans": [
             "v.阅读"
-        ]
+        ],
+        "usphone": "riːd",
+        "ukphone": "riːd"
     },
     {
         "name": "article",
         "trans": [
             "n.文章"
-        ]
+        ],
+        "usphone": "ˈɑːrtɪkl",
+        "ukphone": "ˈɑːtɪkl"
     },
     {
         "name": "exhibition",
         "trans": [
             "n.展览"
-        ]
+        ],
+        "usphone": "ˌeksɪˈbɪʃn",
+        "ukphone": "ˌeksɪˈbɪʃn"
     },
     {
         "name": "news",
         "trans": [
             "n.新闻"
-        ]
+        ],
+        "usphone": "nuːz",
+        "ukphone": "njuːz"
     },
     {
         "name": "rock concert",
@@ -1495,84 +1927,110 @@
         "name": "board game",
         "trans": [
             "n.桌游"
-        ]
+        ],
+        "usphone": "ˈbɔːd ɡeɪm",
+        "ukphone": "ˈbɔːd ɡeɪm"
     },
     {
         "name": "festival",
         "trans": [
             "n.节日"
-        ]
+        ],
+        "usphone": "ˈfestɪvl",
+        "ukphone": "ˈfestɪvl"
     },
     {
         "name": "newspaper",
         "trans": [
             "n.报纸"
-        ]
+        ],
+        "usphone": "ˈnuːzpeɪpər",
+        "ukphone": "ˈnjuːzpeɪpə(r)"
     },
     {
         "name": "screen",
         "trans": [
             "n.屏幕"
-        ]
+        ],
+        "usphone": "skrin",
+        "ukphone": "skriːn"
     },
     {
         "name": "book",
         "trans": [
             "n.书籍"
-        ]
+        ],
+        "usphone": "bʊk",
+        "ukphone": "bʊk"
     },
     {
         "name": "film",
         "trans": [
             "n.电影",
             "v.拍摄"
-        ]
+        ],
+        "usphone": "fɪlm",
+        "ukphone": "fɪlm"
     },
     {
         "name": "opera",
         "trans": [
             "n.歌剧"
-        ]
+        ],
+        "usphone": "ˈɑːprə",
+        "ukphone": "ˈɒprə"
     },
     {
         "name": "show",
         "trans": [
             "n.展示",
             "n.演出"
-        ]
+        ],
+        "usphone": "ʃoʊ",
+        "ukphone": "ʃəʊ"
     },
     {
         "name": "card",
         "trans": [
             "n.卡片"
-        ]
+        ],
+        "usphone": "kɑːrd",
+        "ukphone": "kɑːd"
     },
     {
         "name": "fun",
         "trans": [
             "n.娱乐",
             "adj.有趣的"
-        ]
+        ],
+        "usphone": "fʌn",
+        "ukphone": "fʌn"
     },
     {
         "name": "paint",
         "trans": [
             "v.绘画",
             "v.涂抹"
-        ]
+        ],
+        "usphone": "peɪnt",
+        "ukphone": "peɪnt"
     },
     {
         "name": "sing",
         "trans": [
             "v.唱歌"
-        ]
+        ],
+        "usphone": "sɪŋ",
+        "ukphone": "sɪŋ"
     },
     {
         "name": "cartoon",
         "trans": [
             "n.卡通",
             "n.动画片"
-        ]
+        ],
+        "usphone": "kɑːrˈtuːn",
+        "ukphone": "kɑːˈtuːn"
     },
     {
         "name": "go out",
@@ -1584,13 +2042,17 @@
         "name": "painter",
         "trans": [
             "n.画家"
-        ]
+        ],
+        "usphone": "ˈpeɪntər",
+        "ukphone": "ˈpeɪntə(r)"
     },
     {
         "name": "singer",
         "trans": [
             "n.歌手"
-        ]
+        ],
+        "usphone": "ˈsɪŋər",
+        "ukphone": "ˈsɪŋə(r)"
     },
     {
         "name": "CD player",
@@ -1603,38 +2065,50 @@
         "trans": [
             "n.团体",
             "n.组合"
-        ]
+        ],
+        "usphone": "ɡruːp",
+        "ukphone": "ɡruːp"
     },
     {
         "name": "photograph",
         "trans": [
             "n.照片",
             "v.拍照"
-        ]
+        ],
+        "usphone": "ˈfoʊtəɡræf",
+        "ukphone": "ˈfəʊtəɡrɑːf"
     },
     {
         "name": "song",
         "trans": [
             "n.歌曲"
-        ]
+        ],
+        "usphone": "sɔŋ",
+        "ukphone": "sɒŋ"
     },
     {
         "name": "chess",
         "trans": [
             "n.国际象棋"
-        ]
+        ],
+        "usphone": "tʃes",
+        "ukphone": "tʃes"
     },
     {
         "name": "guitar",
         "trans": [
             "n.吉他"
-        ]
+        ],
+        "usphone": "ɡɪˈtɑːr",
+        "ukphone": "ɡɪˈtɑː(r)"
     },
     {
         "name": "photographer",
         "trans": [
             "n.摄影师"
-        ]
+        ],
+        "usphone": "fəˈtɑːɡrəfər",
+        "ukphone": "fəˈtɒɡrəfə(r)"
     },
     {
         "name": "television/TV",
@@ -1646,25 +2120,33 @@
         "name": "cinema",
         "trans": [
             "n.电影院"
-        ]
+        ],
+        "usphone": "ˈsɪnəmə",
+        "ukphone": "ˈsɪnəmə"
     },
     {
         "name": "hip hop",
         "trans": [
             "n.嘻哈"
-        ]
+        ],
+        "usphone": "hɪp hɑp",
+        "ukphone": "hɪp hɒp"
     },
     {
         "name": "photography",
         "trans": [
             "n.摄影"
-        ]
+        ],
+        "usphone": "fəˈtɑːɡrəfi",
+        "ukphone": "fəˈtɒɡrəfi"
     },
     {
         "name": "theatre",
         "trans": [
             "n.剧院"
-        ]
+        ],
+        "usphone": "ˈθiːətər",
+        "ukphone": "ˈθɪətə"
     },
     {
         "name": "classical music",
@@ -1677,37 +2159,49 @@
         "name": "instrument",
         "trans": [
             "n.乐器"
-        ]
+        ],
+        "usphone": "ˈɪnstrəmənt",
+        "ukphone": "ˈɪnstrəmənt"
     },
     {
         "name": "piano",
         "trans": [
             "n.钢琴"
-        ]
+        ],
+        "usphone": "piˈænoʊ",
+        "ukphone": "piˈænəʊ"
     },
     {
         "name": "ticket",
         "trans": [
             "n.票"
-        ]
+        ],
+        "usphone": "ˈtɪkɪt",
+        "ukphone": "ˈtɪkɪt"
     },
     {
         "name": "competition",
         "trans": [
             "n.竞赛"
-        ]
+        ],
+        "usphone": "ˌkɑːmpəˈtɪʃn",
+        "ukphone": "ˌkɒmpəˈtɪʃn"
     },
     {
         "name": "keyboard",
         "trans": [
             "n.键盘"
-        ]
+        ],
+        "usphone": "ˈkiːbɔːrd",
+        "ukphone": "ˈkiːbɔːd"
     },
     {
         "name": "picture",
         "trans": [
             "n.图片"
-        ]
+        ],
+        "usphone": "ˈpɪktʃər",
+        "ukphone": "ˈpɪktʃə"
     },
     {
         "name": "video game",
@@ -1719,38 +2213,50 @@
         "name": "concert",
         "trans": [
             "n.音乐会"
-        ]
+        ],
+        "usphone": "ˈkɑːnsərt",
+        "ukphone": "ˈkɒnsət"
     },
     {
         "name": "laugh",
         "trans": [
             "v.笑"
-        ]
+        ],
+        "usphone": "læf",
+        "ukphone": "lɑːf"
     },
     {
         "name": "play",
         "trans": [
             "n.戏剧"
-        ]
+        ],
+        "usphone": "pleɪ",
+        "ukphone": "pleɪ"
     },
     {
         "name": "watch",
         "trans": [
             "v.观看"
-        ]
+        ],
+        "usphone": "wɑːtʃ",
+        "ukphone": "wɒtʃ"
     },
     {
         "name": "dance",
         "trans": [
             "n.舞蹈",
             "v.跳舞"
-        ]
+        ],
+        "usphone": "dæns",
+        "ukphone": "dɑːns"
     },
     {
         "name": "listen to",
         "trans": [
             "v.听"
-        ]
+        ],
+        "usphone": "ˈlɪsn tu",
+        "ukphone": "ˈlɪsn tʊ"
     },
     {
         "name": "pop music",
@@ -1762,13 +2268,17 @@
         "name": "dancer",
         "trans": [
             "n.舞者"
-        ]
+        ],
+        "usphone": "ˈdænsər",
+        "ukphone": "ˈdɑːnsə"
     },
     {
         "name": "look at",
         "trans": [
             "v.看"
-        ]
+        ],
+        "usphone": "lʊk æt",
+        "ukphone": "lʊk æt"
     },
     {
         "name": "look at practice",
@@ -1782,57 +2292,75 @@
         "trans": [
             "n.姑姑",
             "n.阿姨"
-        ]
+        ],
+        "usphone": "ænt",
+        "ukphone": "ɑːnt"
     },
     {
         "name": "girl",
         "trans": [
             "n.女孩"
-        ]
+        ],
+        "usphone": "ɡɜːrl",
+        "ukphone": "ɡɜːl"
     },
     {
         "name": "group",
         "trans": [
             "n.群体",
             "n.组"
-        ]
+        ],
+        "usphone": "ɡruːp",
+        "ukphone": "ɡruːp"
     },
     {
         "name": "mummy",
         "trans": [
             "n.妈妈"
-        ]
+        ],
+        "usphone": "ˈmʌmi",
+        "ukphone": "ˈmʌmi"
     },
     {
         "name": "boy",
         "trans": [
             "n.男孩"
-        ]
+        ],
+        "usphone": "bɔɪ",
+        "ukphone": "bɔɪ"
     },
     {
         "name": "grandchild",
         "trans": [
             "n.孙子",
             "n.孙女"
-        ]
+        ],
+        "usphone": "ˈɡræntʃaɪld",
+        "ukphone": "ˈɡræntʃaɪld"
     },
     {
         "name": "guest",
         "trans": [
             "n.客人"
-        ]
+        ],
+        "usphone": "ɡest",
+        "ukphone": "ɡest"
     },
     {
         "name": "neighbour",
         "trans": [
             "n.邻居"
-        ]
+        ],
+        "usphone": "ˈneɪbər",
+        "ukphone": "ˈneɪbə"
     },
     {
         "name": "brother",
         "trans": [
             "n.兄弟"
-        ]
+        ],
+        "usphone": "ˈbrʌðər",
+        "ukphone": "ˈbrʌðə"
     },
     {
         "name": "grandad/granddad",
@@ -1845,355 +2373,469 @@
         "name": "guy",
         "trans": [
             "n.家伙"
-        ]
+        ],
+        "usphone": "ɡai",
+        "ukphone": "gaɪ"
     },
     {
         "name": "parent",
         "trans": [
             "n.父母",
             "n.亲生父母"
-        ]
+        ],
+        "usphone": "ˈperənt",
+        "ukphone": "ˈpeərənt"
     },
     {
         "name": "child",
         "trans": [
             "n.孩子"
-        ]
+        ],
+        "usphone": "tʃaɪld",
+        "ukphone": "tʃaɪld"
     },
     {
         "name": "granddaughter",
         "trans": [
             "n.孙女"
-        ]
+        ],
+        "usphone": "ˈɡrændɔːtər",
+        "ukphone": "ˈɡrændɔːtə(r)"
     },
     {
         "name": "husband",
         "trans": [
             "n.丈夫"
-        ]
+        ],
+        "usphone": "ˈhʌzbənd",
+        "ukphone": "ˈhʌzbənd"
     },
     {
         "name": "pen-friend",
         "trans": [
             "n.笔友"
-        ]
+        ],
+        "usphone": "ˈpen frend",
+        "ukphone": "ˈpen frend"
     },
     {
         "name": "cousin",
         "trans": [
             "n.堂兄弟姐妹",
             "n.表兄弟姐妹"
-        ]
+        ],
+        "usphone": "ˈkʌzn",
+        "ukphone": "ˈkʌzn"
     },
     {
         "name": "grandfather",
         "trans": [
             "n.祖父",
             "n.外祖父"
-        ]
+        ],
+        "usphone": "ˈɡrænfɑːðər",
+        "ukphone": "ˈɡrænfɑːðə(r)"
     },
     {
         "name": "love",
         "trans": [
             "n.爱",
             "v.爱"
-        ]
+        ],
+        "usphone": "lʌv",
+        "ukphone": "lʌv"
     },
     {
         "name": "sister",
         "trans": [
             "n.姐妹"
-        ]
+        ],
+        "usphone": "ˈsɪstər",
+        "ukphone": "ˈsɪstə"
     },
     {
         "name": "daddy",
         "trans": [
             "n.爸爸"
-        ]
+        ],
+        "usphone": "ˈdædi",
+        "ukphone": "ˈdædi"
     },
     {
         "name": "grandma",
         "trans": [
             "n.奶奶",
             "n.外婆"
-        ]
+        ],
+        "usphone": "ˈɡrænmɑː",
+        "ukphone": "ˈɡrænmɑː"
     },
     {
         "name": "married",
         "trans": [
             "adj.已婚的"
-        ]
+        ],
+        "usphone": "ˈmærid",
+        "ukphone": "ˈmærid"
     },
     {
         "name": "son",
         "trans": [
             "n.儿子"
-        ]
+        ],
+        "usphone": "sʌn",
+        "ukphone": "sʌn"
     },
     {
         "name": "daughter",
         "trans": [
             "n.女儿"
-        ]
+        ],
+        "usphone": "ˈdɔːtər",
+        "ukphone": "ˈdɔːtə(r)"
     },
     {
         "name": "grandmother",
         "trans": [
             "n.祖母",
             "n.外祖母"
-        ]
+        ],
+        "usphone": "ˈɡrænmʌðər",
+        "ukphone": "ˈɡrænmʌðə(r)"
     },
     {
         "name": "Miss",
         "trans": [
             "n.小姐"
-        ]
+        ],
+        "usphone": "mɪs",
+        "ukphone": "mɪs"
     },
     {
         "name": "surname",
         "trans": [
             "n.姓氏"
-        ]
+        ],
+        "usphone": "ˈsɜːrneɪm",
+        "ukphone": "ˈsɜːneɪm"
     },
     {
         "name": "family",
         "trans": [
             "n.家庭"
-        ]
+        ],
+        "usphone": "ˈfæməli",
+        "ukphone": "ˈfæməli"
     },
     {
         "name": "grandpa",
         "trans": [
             "n.爷爷",
             "n.外公"
-        ]
+        ],
+        "usphone": "ˈɡrænpɑː",
+        "ukphone": "ˈɡrænpɑː"
     },
     {
         "name": "mother",
         "trans": [
             "n.母亲"
-        ]
+        ],
+        "usphone": "ˈmʌðər",
+        "ukphone": "ˈmʌðə"
     },
     {
         "name": "teenager",
         "trans": [
             "n.青少年"
-        ]
+        ],
+        "usphone": "ˈtiːneɪdʒər",
+        "ukphone": "ˈtiːneɪdʒə(r)"
     },
     {
         "name": "father",
         "trans": [
             "n.父亲"
-        ]
+        ],
+        "usphone": "ˈfɑːðər",
+        "ukphone": "ˈfɑːðə(r)"
     },
     {
         "name": "grandparent",
         "trans": [
             "n.祖父母",
             "n.外祖父母"
-        ]
+        ],
+        "usphone": "ˈɡrænperənt",
+        "ukphone": "ˈɡrænpeərənt"
     },
     {
         "name": "Mr",
         "trans": [
             "n.先生"
-        ]
+        ],
+        "usphone": "ˈmɪstər",
+        "ukphone": "ˈmɪstə"
     },
     {
         "name": "uncle",
         "trans": [
             "n.叔叔",
             "n.舅舅"
-        ]
+        ],
+        "usphone": "ˈʌŋkl",
+        "ukphone": "ˈʌŋkl"
     },
     {
         "name": "friend",
         "trans": [
             "n.朋友"
-        ]
+        ],
+        "usphone": "frend",
+        "ukphone": "frend"
     },
     {
         "name": "grandson",
         "trans": [
             "n.孙子"
-        ]
+        ],
+        "usphone": "ˈɡrænsʌn",
+        "ukphone": "ˈɡrænsʌn"
     },
     {
         "name": "Mrs",
         "trans": [
             "n.夫人"
-        ]
+        ],
+        "usphone": "ˈmɪsɪz",
+        "ukphone": "ˈmɪsɪz"
     },
     {
         "name": "wife",
         "trans": [
             "n.妻子"
-        ]
+        ],
+        "usphone": "waɪf",
+        "ukphone": "waɪf"
     },
     {
         "name": "friendly",
         "trans": [
             "adj.友好的"
-        ]
+        ],
+        "usphone": "ˈfrendli",
+        "ukphone": "ˈfrendli"
     },
     {
         "name": "granny",
         "trans": [
             "n.奶奶",
             "n.外婆"
-        ]
+        ],
+        "usphone": "ˈɡræni",
+        "ukphone": "ˈɡræni"
     },
     {
         "name": "Ms",
         "trans": [
             "n.女士"
-        ]
+        ],
+        "usphone": "mɪz",
+        "ukphone": "mɪz"
     },
     {
         "name": "apple",
         "trans": [
             "n.苹果"
-        ]
+        ],
+        "usphone": "ˈæpl",
+        "ukphone": "ˈæpl"
     },
     {
         "name": "chocolate",
         "trans": [
             "n.巧克力"
-        ]
+        ],
+        "usphone": "ˈtʃɔːklət",
+        "ukphone": "ˈtʃɒklət"
     },
     {
         "name": "hungry",
         "trans": [
             "adj.饥饿的"
-        ]
+        ],
+        "usphone": "ˈhʌŋɡri",
+        "ukphone": "ˈhʌŋɡri"
     },
     {
         "name": "pizza",
         "trans": [
             "n.比萨饼"
-        ]
+        ],
+        "usphone": "ˈpiːtsə",
+        "ukphone": "ˈpiːtsə"
     },
     {
         "name": "bake",
         "trans": [
             "v.烘焙"
-        ]
+        ],
+        "usphone": "bek",
+        "ukphone": "beɪk"
     },
     {
         "name": "coffee",
         "trans": [
             "n.咖啡"
-        ]
+        ],
+        "usphone": "ˈkɔːfi",
+        "ukphone": "ˈkɒfi"
     },
     {
         "name": "ice",
         "trans": [
             "n.冰"
-        ]
+        ],
+        "usphone": "aɪs",
+        "ukphone": "aɪs"
     },
     {
         "name": "plate",
         "trans": [
             "n.盘子"
-        ]
+        ],
+        "usphone": "pleɪt",
+        "ukphone": "pleɪt"
     },
     {
         "name": "banana",
         "trans": [
             "n.香蕉"
-        ]
+        ],
+        "usphone": "bəˈnænə",
+        "ukphone": "bəˈnɑːnə"
     },
     {
         "name": "cola",
         "trans": [
             "n.可乐"
-        ]
+        ],
+        "usphone": "ˈkoʊlə",
+        "ukphone": "ˈkəʊlə"
     },
     {
         "name": "ice cream",
         "trans": [
             "n.冰淇淋"
-        ]
+        ],
+        "usphone": "ˈaɪs kriːm",
+        "ukphone": "ˈaɪs kriːm"
     },
     {
         "name": "potato",
         "trans": [
             "n.土豆"
-        ]
+        ],
+        "usphone": "pəˈteɪtoʊ",
+        "ukphone": "pəˈteɪtəʊ"
     },
     {
         "name": "barbecue",
         "trans": [
             "n.烧烤"
-        ]
+        ],
+        "usphone": "ˈbɑːrbɪkjuː",
+        "ukphone": "ˈbɑːbɪkjuː"
     },
     {
         "name": "cook",
         "trans": [
             "n.厨师",
             "v.烹饪"
-        ]
+        ],
+        "usphone": "kʊk",
+        "ukphone": "kʊk"
     },
     {
         "name": "jam",
         "trans": [
             "n.果酱"
-        ]
+        ],
+        "usphone": "dʒæm",
+        "ukphone": "dʒæm"
     },
     {
         "name": "rice",
         "trans": [
             "n.米饭"
-        ]
+        ],
+        "usphone": "raɪs",
+        "ukphone": "raɪs"
     },
     {
         "name": "biscuit",
         "trans": [
             "n.饼干"
-        ]
+        ],
+        "usphone": "ˈbɪskɪt",
+        "ukphone": "ˈbɪskɪt"
     },
     {
         "name": "cooker",
         "trans": [
             "n.炊具"
-        ]
+        ],
+        "usphone": "ˈkʊkər",
+        "ukphone": "ˈkʊkə(r)"
     },
     {
         "name": "juice",
         "trans": [
             "n.果汁"
-        ]
+        ],
+        "usphone": "dʒuːs",
+        "ukphone": "dʒuːs"
     },
     {
         "name": "roast",
         "trans": [
             "v.烤",
             "adj.烤的"
-        ]
+        ],
+        "usphone": "roʊst",
+        "ukphone": "rəʊst"
     },
     {
         "name": "boil",
         "trans": [
             "v.煮沸"
-        ]
+        ],
+        "usphone": "bɔɪl",
+        "ukphone": "bɔɪl"
     },
     {
         "name": "cream",
         "trans": [
             "n.奶油"
-        ]
+        ],
+        "usphone": "kriːm",
+        "ukphone": "kriːm"
     },
     {
         "name": "kitchen",
         "trans": [
             "n.厨房"
-        ]
+        ],
+        "usphone": "ˈkɪtʃɪn",
+        "ukphone": "ˈkɪtʃɪn"
     },
     {
         "name": "salad",
         "trans": [
             "n.沙拉"
-        ]
+        ],
+        "usphone": "ˈsæləd",
+        "ukphone": "ˈsæləd"
     },
     {
         "name": "boiled",
@@ -2205,458 +2847,610 @@
         "name": "cup",
         "trans": [
             "n.杯子"
-        ]
+        ],
+        "usphone": "kʌp",
+        "ukphone": "kʌp"
     },
     {
         "name": "knife",
         "trans": [
             "n.刀"
-        ]
+        ],
+        "usphone": "naɪf",
+        "ukphone": "naɪf"
     },
     {
         "name": "salt",
         "trans": [
             "n.盐"
-        ]
+        ],
+        "usphone": "sɔːlt",
+        "ukphone": "sɔːlt"
     },
     {
         "name": "bottle",
         "trans": [
             "n.瓶子"
-        ]
+        ],
+        "usphone": "ˈbɑːtl",
+        "ukphone": "ˈbɒt(ə)l"
     },
     {
         "name": "curry",
         "trans": [
             "n.咖喱"
-        ]
+        ],
+        "usphone": "ˈkɜːri",
+        "ukphone": "ˈkʌri"
     },
     {
         "name": "lemon",
         "trans": [
             "n.柠檬"
-        ]
+        ],
+        "usphone": "ˈlemən",
+        "ukphone": "ˈlemən"
     },
     {
         "name": "sandwich",
         "trans": [
             "n.三明治"
-        ]
+        ],
+        "usphone": "ˈsænwɪtʃ",
+        "ukphone": "ˈsænwɪtʃ"
     },
     {
         "name": "bowl",
         "trans": [
             "n.碗"
-        ]
+        ],
+        "usphone": "boʊl",
+        "ukphone": "bəʊl"
     },
     {
         "name": "cut",
         "trans": [
             "n.切口"
-        ]
+        ],
+        "usphone": "kʌt",
+        "ukphone": "kʌt"
     },
     {
         "name": "lemonade",
         "trans": [
             "n.柠檬水"
-        ]
+        ],
+        "usphone": "ˌleməˈneɪd",
+        "ukphone": "ˌleməˈneɪd"
     },
     {
         "name": "sauce",
         "trans": [
             "n.酱汁"
-        ]
+        ],
+        "usphone": "sɔs",
+        "ukphone": "sɔːs"
     },
     {
         "name": "box",
         "trans": [
             "n.盒子"
-        ]
+        ],
+        "usphone": "bɑːks",
+        "ukphone": "bɒks"
     },
     {
         "name": "delicious",
         "trans": [
             "adj.美味的"
-        ]
+        ],
+        "usphone": "dɪˈlɪʃəs",
+        "ukphone": "dɪˈlɪʃəs"
     },
     {
         "name": "lunch",
         "trans": [
             "n.午餐"
-        ]
+        ],
+        "usphone": "lʌntʃ",
+        "ukphone": "lʌntʃ"
     },
     {
         "name": "sausage",
         "trans": [
             "n.香肠"
-        ]
+        ],
+        "usphone": "ˈsɔːsɪdʒ",
+        "ukphone": "ˈsɒsɪdʒ"
     },
     {
         "name": "bread",
         "trans": [
             "n.面包"
-        ]
+        ],
+        "usphone": "bred",
+        "ukphone": "bred"
     },
     {
         "name": "dessert",
         "trans": [
             "n.甜点"
-        ]
+        ],
+        "usphone": "dɪˈzɜːrt",
+        "ukphone": "dɪˈzɜːt"
     },
     {
         "name": "main course",
         "trans": [
             "n.主菜"
-        ]
+        ],
+        "usphone": "meɪn kɔrs",
+        "ukphone": "meɪn kɔːs"
     },
     {
         "name": "slice",
         "trans": [
             "n.薄片"
-        ]
+        ],
+        "usphone": "slaɪs",
+        "ukphone": "slaɪs"
     },
     {
         "name": "break",
         "trans": [
             "n.休息"
-        ]
+        ],
+        "usphone": "breɪk",
+        "ukphone": "breɪk"
     },
     {
         "name": "dinner",
         "trans": [
             "n.晚餐"
-        ]
+        ],
+        "usphone": "ˈdɪnər",
+        "ukphone": "ˈdɪnə"
     },
     {
         "name": "meal",
         "trans": [
             "n.饭"
-        ]
+        ],
+        "usphone": "miːl",
+        "ukphone": "miːl"
     },
     {
         "name": "snack",
         "trans": [
             "n.小吃"
-        ]
+        ],
+        "usphone": "snæk",
+        "ukphone": "snæk"
     },
     {
         "name": "breakfast",
         "trans": [
             "n.早餐"
-        ]
+        ],
+        "usphone": "ˈbrekfəst",
+        "ukphone": "ˈbrekfəst"
     },
     {
         "name": "dish",
         "trans": [
             "n.盘子"
-        ]
+        ],
+        "usphone": "dɪʃ",
+        "ukphone": "dɪʃ"
     },
     {
         "name": "meat",
         "trans": [
             "n.肉"
-        ]
+        ],
+        "usphone": "miːt",
+        "ukphone": "miːt"
     },
     {
         "name": "soup",
         "trans": [
             "n.汤"
-        ]
+        ],
+        "usphone": "suːp",
+        "ukphone": "suːp"
     },
     {
         "name": "burger",
         "trans": [
             "n.汉堡"
-        ]
+        ],
+        "usphone": "ˈbɜːrɡər",
+        "ukphone": "ˈbɜːɡə"
     },
     {
         "name": "drink",
         "trans": [
             "v.喝"
-        ]
+        ],
+        "usphone": "drɪŋk",
+        "ukphone": "drɪŋk"
     },
     {
         "name": "melon",
         "trans": [
             "n.瓜"
-        ]
+        ],
+        "usphone": "ˈmelən",
+        "ukphone": "ˈmelən"
     },
     {
         "name": "steak",
         "trans": [
             "n.牛排"
-        ]
+        ],
+        "usphone": "steɪk",
+        "ukphone": "steɪk"
     },
     {
         "name": "butter",
         "trans": [
             "n.黄油"
-        ]
+        ],
+        "usphone": "ˈbʌtər",
+        "ukphone": "ˈbʌtə(r)"
     },
     {
         "name": "eat",
         "trans": [
             "v.吃"
-        ]
+        ],
+        "usphone": "iːt",
+        "ukphone": "iːt"
     },
     {
         "name": "menu",
         "trans": [
             "n.菜单"
-        ]
+        ],
+        "usphone": "ˈmenjuː",
+        "ukphone": "ˈmenjuː"
     },
     {
         "name": "strawberry",
         "trans": [
             "n.草莓"
-        ]
+        ],
+        "usphone": "ˈstrɔːberi",
+        "ukphone": "ˈstrɔːbəri"
     },
     {
         "name": "cafe",
         "trans": [
             "n.咖啡馆"
-        ]
+        ],
+        "usphone": "kæˈfeɪ",
+        "ukphone": "ˈkæfeɪ"
     },
     {
         "name": "egg",
         "trans": [
             "n.鸡蛋"
-        ]
+        ],
+        "usphone": "eɡ",
+        "ukphone": "eɡ"
     },
     {
         "name": "milk",
         "trans": [
             "n.牛奶"
-        ]
+        ],
+        "usphone": "mɪlk",
+        "ukphone": "mɪlk"
     },
     {
         "name": "sugar",
         "trans": [
             "n.糖"
-        ]
+        ],
+        "usphone": "ˈʃʊɡər",
+        "ukphone": "ˈʃʊɡə(r)"
     },
     {
         "name": "cafeteria",
         "trans": [
             "n.自助餐厅"
-        ]
+        ],
+        "usphone": "ˌkæfəˈtɪriə",
+        "ukphone": "ˌkæfəˈtɪəriə"
     },
     {
         "name": "fish",
         "trans": [
             "n.鱼"
-        ]
+        ],
+        "usphone": "fɪʃ",
+        "ukphone": "fɪʃ"
     },
     {
         "name": "mineral water",
         "trans": [
             "矿泉水"
-        ]
+        ],
+        "usphone": "ˈmɪnərəl ˈwɔtər",
+        "ukphone": "ˈmɪnᵊrᵊl ˈwɔːtə"
     },
     {
         "name": "sweet",
         "trans": [
             "n.糖果",
             "adj.甜的"
-        ]
+        ],
+        "usphone": "swiːt",
+        "ukphone": "swiːt"
     },
     {
         "name": "cake",
         "trans": [
             "n.蛋糕"
-        ]
+        ],
+        "usphone": "keɪk",
+        "ukphone": "keɪk"
     },
     {
         "name": "food",
         "trans": [
             "n.食物"
-        ]
+        ],
+        "usphone": "fuːd",
+        "ukphone": "fuːd"
     },
     {
         "name": "mushroom",
         "trans": [
             "n.蘑菇"
-        ]
+        ],
+        "usphone": "ˈmʌʃrʊm",
+        "ukphone": "ˈmʌʃrʊm"
     },
     {
         "name": "tea",
         "trans": [
             "n.茶"
-        ]
+        ],
+        "usphone": "tiː",
+        "ukphone": "tiː"
     },
     {
         "name": "can",
         "trans": [
             "n.罐头"
-        ]
+        ],
+        "usphone": "kæn",
+        "ukphone": "kæn"
     },
     {
         "name": "fork",
         "trans": [
             "n.叉子"
-        ]
+        ],
+        "usphone": "fɔːrk",
+        "ukphone": "fɔːk"
     },
     {
         "name": "oil",
         "trans": [
             "n.油"
-        ]
+        ],
+        "usphone": "ɔɪl",
+        "ukphone": "ɔɪl"
     },
     {
         "name": "thirsty",
         "trans": [
             "adj.口渴的"
-        ]
+        ],
+        "usphone": "ˈθɜːrsti",
+        "ukphone": "ˈθɜːsti"
     },
     {
         "name": "candy",
         "trans": [
             "n.糖果"
-        ]
+        ],
+        "usphone": "ˈkændi",
+        "ukphone": "ˈkændi"
     },
     {
         "name": "fridge",
         "trans": [
             "n.冰箱"
-        ]
+        ],
+        "usphone": "frɪdʒ",
+        "ukphone": "frɪdʒ"
     },
     {
         "name": "omelette",
         "trans": [
             "n.煎蛋卷"
-        ]
+        ],
+        "usphone": "ˈɑːmlət",
+        "ukphone": "ˈɒmlət"
     },
     {
         "name": "toast",
         "trans": [
             "n.烤面包"
-        ]
+        ],
+        "usphone": "toʊst",
+        "ukphone": "təʊst"
     },
     {
         "name": "carrot",
         "trans": [
             "n.胡萝卜"
-        ]
+        ],
+        "usphone": "ˈkærət",
+        "ukphone": "ˈkærət"
     },
     {
         "name": "fried",
         "trans": [
             "adj.油炸的"
-        ]
+        ],
+        "usphone": "fraɪd",
+        "ukphone": "fraɪd"
     },
     {
         "name": "onion",
         "trans": [
             "n.洋葱"
-        ]
+        ],
+        "usphone": "ˈʌnjən",
+        "ukphone": "ˈʌnjən"
     },
     {
         "name": "tomato",
         "trans": [
             "n.番茄"
-        ]
+        ],
+        "usphone": "təˈmeɪtoʊ",
+        "ukphone": "təˈmɑːtəʊ"
     },
     {
         "name": "cereal",
         "trans": [
             "n.谷类食品"
-        ]
+        ],
+        "usphone": "ˈsɪriəl",
+        "ukphone": "ˈsɪəriəl"
     },
     {
         "name": "fruit",
         "trans": [
             "n.水果"
-        ]
+        ],
+        "usphone": "fruːt",
+        "ukphone": "fruːt"
     },
     {
         "name": "orange",
         "trans": [
             "n.橙子"
-        ]
+        ],
+        "usphone": "ˈɔrɪndʒ",
+        "ukphone": "ˈɒrɪndʒ"
     },
     {
         "name": "vegetable",
         "trans": [
             "n.蔬菜"
-        ]
+        ],
+        "usphone": "ˈvedʒtəbl",
+        "ukphone": "ˈvedʒtəbl"
     },
     {
         "name": "cheese",
         "trans": [
             "n.奶酪"
-        ]
+        ],
+        "usphone": "tʃiːz",
+        "ukphone": "tʃiːz"
     },
     {
         "name": "garlic",
         "trans": [
             "n.大蒜"
-        ]
+        ],
+        "usphone": "ˈɡɑːrlɪk",
+        "ukphone": "ˈɡɑːlɪk"
     },
     {
         "name": "pasta",
         "trans": [
             "n.面食"
-        ]
+        ],
+        "usphone": "ˈpɑːstə",
+        "ukphone": "ˈpæstə"
     },
     {
         "name": "waiter",
         "trans": [
             "n.服务员"
-        ]
+        ],
+        "usphone": "ˈweɪtər",
+        "ukphone": "ˈweɪtə(r)"
     },
     {
         "name": "chef",
         "trans": [
             "n.厨师"
-        ]
+        ],
+        "usphone": "ʃef",
+        "ukphone": "ʃef"
     },
     {
         "name": "glass",
         "trans": [
             "n.玻璃杯"
-        ]
+        ],
+        "usphone": "ɡlæs",
+        "ukphone": "ɡlɑːs"
     },
     {
         "name": "pear",
         "trans": [
             "n.梨"
-        ]
+        ],
+        "usphone": "per",
+        "ukphone": "peə(r)"
     },
     {
         "name": "waitress",
         "trans": [
             "n.女服务员"
-        ]
+        ],
+        "usphone": "ˈweɪtrəs",
+        "ukphone": "ˈweɪtrəs"
     },
     {
         "name": "chicken",
         "trans": [
             "n.鸡肉"
-        ]
+        ],
+        "usphone": "ˈtʃɪkɪn",
+        "ukphone": "ˈtʃɪkɪn"
     },
     {
         "name": "grape",
         "trans": [
             "n.葡萄"
-        ]
+        ],
+        "usphone": "ɡrep",
+        "ukphone": "greɪp"
     },
     {
         "name": "pepper",
         "trans": [
             "n.胡椒"
-        ]
+        ],
+        "usphone": "ˈpepər",
+        "ukphone": "ˈpepə(r)"
     },
     {
         "name": "wash up",
         "trans": [
             "洗碗"
-        ]
+        ],
+        "usphone": "ˈwɑːʃʌp",
+        "ukphone": "ˈwɒʃʌp"
     },
     {
         "name": "chilli",
         "trans": [
             "n.辣椒"
-        ]
+        ],
+        "usphone": "ˈtʃɪli",
+        "ukphone": "ˈtʃɪli"
     },
     {
         "name": "grilled",
@@ -2668,25 +3462,33 @@
         "name": "picnic",
         "trans": [
             "n.野餐"
-        ]
+        ],
+        "usphone": "ˈpɪknɪk",
+        "ukphone": "ˈpɪknɪk"
     },
     {
         "name": "yoghurt",
         "trans": [
             "n.酸奶"
-        ]
+        ],
+        "usphone": "ˈjoʊɡərt",
+        "ukphone": "ˈjɒɡət"
     },
     {
         "name": "chips",
         "trans": [
             "n.薯条"
-        ]
+        ],
+        "usphone": "tʃɪps",
+        "ukphone": "tʃɪps"
     },
     {
         "name": "honey",
         "trans": [
             "n.蜂蜜"
-        ]
+        ],
+        "usphone": "ˈhʌni",
+        "ukphone": "ˈhʌni"
     },
     {
         "name": "piece of cake",
@@ -2698,380 +3500,506 @@
         "name": "accident",
         "trans": [
             "n.事故"
-        ]
+        ],
+        "usphone": "ˈæksɪdənt",
+        "ukphone": "ˈæksɪdənt"
     },
     {
         "name": "danger",
         "trans": [
             "n.危险"
-        ]
+        ],
+        "usphone": "ˈdeɪndʒər",
+        "ukphone": "ˈdeɪndʒə"
     },
     {
         "name": "hair",
         "trans": [
             "n.头发"
-        ]
+        ],
+        "usphone": "her",
+        "ukphone": "heə(r)"
     },
     {
         "name": "problem",
         "trans": [
             "n.问题"
-        ]
+        ],
+        "usphone": "ˈprɑːbləm",
+        "ukphone": "ˈprɒbləm"
     },
     {
         "name": "ambulance",
         "trans": [
             "n.救护车"
-        ]
+        ],
+        "usphone": "ˈæmbjələns",
+        "ukphone": "ˈæmbjələns"
     },
     {
         "name": "dangerous",
         "trans": [
             "adj.危险的"
-        ]
+        ],
+        "usphone": "ˈdeɪndʒərəs",
+        "ukphone": "ˈdeɪndʒərəs"
     },
     {
         "name": "hand",
         "trans": [
             "n.手"
-        ]
+        ],
+        "usphone": "hænd",
+        "ukphone": "hænd"
     },
     {
         "name": "rest",
         "trans": [
             "n.休息"
-        ]
+        ],
+        "usphone": "rɛst",
+        "ukphone": "rest"
     },
     {
         "name": "appointment",
         "trans": [
             "n.约会"
-        ]
+        ],
+        "usphone": "əˈpɔɪntmənt",
+        "ukphone": "əˈpɔɪntmənt"
     },
     {
         "name": "dead",
         "trans": [
             "adj.死的"
-        ]
+        ],
+        "usphone": "ded",
+        "ukphone": "ded"
     },
     {
         "name": "head",
         "trans": [
             "n.头"
-        ]
+        ],
+        "usphone": "hed",
+        "ukphone": "hed"
     },
     {
         "name": "run",
         "trans": [
             "v.跑步"
-        ]
+        ],
+        "usphone": "rʌn",
+        "ukphone": "rʌn"
     },
     {
         "name": "arm",
         "trans": [
             "n.手臂"
-        ]
+        ],
+        "usphone": "ɑːrm",
+        "ukphone": "ɑːm"
     },
     {
         "name": "dentist",
         "trans": [
             "n.牙医"
-        ]
+        ],
+        "usphone": "ˈdentɪst",
+        "ukphone": "ˈdentɪst"
     },
     {
         "name": "health",
         "trans": [
             "n.健康"
-        ]
+        ],
+        "usphone": "helθ",
+        "ukphone": "helθ"
     },
     {
         "name": "sick",
         "trans": [
             "adj.生病的"
-        ]
+        ],
+        "usphone": "sɪk",
+        "ukphone": "sɪk"
     },
     {
         "name": "baby",
         "trans": [
             "n.婴儿"
-        ]
+        ],
+        "usphone": "ˈbeɪbi",
+        "ukphone": "ˈbeɪbi"
     },
     {
         "name": "die",
         "trans": [
             "v.死亡"
-        ]
+        ],
+        "usphone": "daɪ",
+        "ukphone": "daɪ"
     },
     {
         "name": "hear",
         "trans": [
             "v.听见"
-        ]
+        ],
+        "usphone": "hɪr",
+        "ukphone": "hɪə"
     },
     {
         "name": "soap",
         "trans": [
             "n.肥皂"
-        ]
+        ],
+        "usphone": "soʊp",
+        "ukphone": "səʊp"
     },
     {
         "name": "back",
         "trans": [
             "n.背部"
-        ]
+        ],
+        "usphone": "bæk",
+        "ukphone": "bæk"
     },
     {
         "name": "doctor",
         "trans": [
             "n.医生"
-        ]
+        ],
+        "usphone": "ˈdɑːktər",
+        "ukphone": "ˈdɒktə"
     },
     {
         "name": "heart",
         "trans": [
             "n.心脏"
-        ]
+        ],
+        "usphone": "hɑːrt",
+        "ukphone": "hɑːt"
     },
     {
         "name": "stomach",
         "trans": [
             "n.胃"
-        ]
+        ],
+        "usphone": "ˈstʌmək",
+        "ukphone": "ˈstʌmək"
     },
     {
         "name": "blood",
         "trans": [
             "n.血液"
-        ]
+        ],
+        "usphone": "blʌd",
+        "ukphone": "blʌd"
     },
     {
         "name": "hospital",
         "trans": [
             "n.医院"
-        ]
+        ],
+        "usphone": "ˈhɑːspɪtl",
+        "ukphone": "ˈhɒspɪtl"
     },
     {
         "name": "stomach ache",
         "trans": [
             "n.胃痛"
-        ]
+        ],
+        "usphone": "ˈstʌmək eɪk",
+        "ukphone": "ˈstʌmək eɪk"
     },
     {
         "name": "body",
         "trans": [
             "n.身体"
-        ]
+        ],
+        "usphone": "ˈbɑːdi",
+        "ukphone": "ˈbɒdi"
     },
     {
         "name": "ear",
         "trans": [
             "n.耳朵"
-        ]
+        ],
+        "usphone": "ɪr",
+        "ukphone": "ɪə"
     },
     {
         "name": "hurt",
         "trans": [
             "v.受伤"
-        ]
+        ],
+        "usphone": "hɜːrt",
+        "ukphone": "hɜːt"
     },
     {
         "name": "swim",
         "trans": [
             "v.游泳"
-        ]
+        ],
+        "usphone": "swɪm",
+        "ukphone": "swɪm"
     },
     {
         "name": "brain",
         "trans": [
             "大脑"
-        ]
+        ],
+        "usphone": "breɪn",
+        "ukphone": "breɪn"
     },
     {
         "name": "exercise",
         "trans": [
             "锻炼"
-        ]
+        ],
+        "usphone": "ˈeksərsaɪz",
+        "ukphone": "ˈeksəsaɪz"
     },
     {
         "name": "ill",
         "trans": [
             "生病的"
-        ]
+        ],
+        "usphone": "ɪl",
+        "ukphone": "ɪl"
     },
     {
         "name": "temperature",
         "trans": [
             "体温"
-        ]
+        ],
+        "usphone": "ˈtemprətʃər",
+        "ukphone": "ˈtemprətʃə"
     },
     {
         "name": "break",
         "trans": [
             "v.打破"
-        ]
+        ],
+        "usphone": "breɪk",
+        "ukphone": "breɪk"
     },
     {
         "name": "eye",
         "trans": [
             "眼睛"
-        ]
+        ],
+        "usphone": "aɪ",
+        "ukphone": "aɪ"
     },
     {
         "name": "leg",
         "trans": [
             "腿"
-        ]
+        ],
+        "usphone": "leɡ",
+        "ukphone": "leɡ"
     },
     {
         "name": "tired",
         "trans": [
             "疲劳的"
-        ]
+        ],
+        "usphone": "ˈtaɪərd",
+        "ukphone": "ˈtaɪəd"
     },
     {
         "name": "check",
         "trans": [
             "v.检查"
-        ]
+        ],
+        "usphone": "tʃek",
+        "ukphone": "tʃek"
     },
     {
         "name": "face",
         "trans": [
             "脸"
-        ]
+        ],
+        "usphone": "feɪs",
+        "ukphone": "feɪs"
     },
     {
         "name": "lie down",
         "trans": [
             "躺下"
-        ]
+        ],
+        "usphone": "ˌlaɪ ˈdaʊn",
+        "ukphone": "ˌlaɪ ˈdaʊn"
     },
     {
         "name": "tooth",
         "trans": [
             "牙齿"
-        ]
+        ],
+        "usphone": "tuːθ",
+        "ukphone": "tuːθ"
     },
     {
         "name": "chemist",
         "trans": [
             "化学家"
-        ]
+        ],
+        "usphone": "ˈkemɪst",
+        "ukphone": "ˈkemɪst"
     },
     {
         "name": "fall",
         "trans": [
             "v.摔倒"
-        ]
+        ],
+        "usphone": "fɔːl",
+        "ukphone": "fɔːl"
     },
     {
         "name": "medicine",
         "trans": [
             "药物"
-        ]
+        ],
+        "usphone": "ˈmedɪsn",
+        "ukphone": "ˈmedsn"
     },
     {
         "name": "toothache",
         "trans": [
             "牙痛"
-        ]
+        ],
+        "usphone": "ˈtuːθeɪk",
+        "ukphone": "ˈtuːθeɪk"
     },
     {
         "name": "clean",
         "trans": [
             "adj.干净的",
             "v.清洁"
-        ]
+        ],
+        "usphone": "kliːn",
+        "ukphone": "kliːn"
     },
     {
         "name": "feel",
         "trans": [
             "v.感觉"
-        ]
+        ],
+        "usphone": "fiːl",
+        "ukphone": "fiːl"
     },
     {
         "name": "neck",
         "trans": [
             "脖子"
-        ]
+        ],
+        "usphone": "nek",
+        "ukphone": "nek"
     },
     {
         "name": "toothbrush",
         "trans": [
             "牙刷"
-        ]
+        ],
+        "usphone": "ˈtuːθbrʌʃ",
+        "ukphone": "ˈtuːθbrʌʃ"
     },
     {
         "name": "cold",
         "trans": [
             "n.感冒"
-        ]
+        ],
+        "usphone": "koʊld",
+        "ukphone": "kəʊld"
     },
     {
         "name": "finger",
         "trans": [
             "手指"
-        ]
+        ],
+        "usphone": "ˈfɪŋɡər",
+        "ukphone": "ˈfɪŋɡə"
     },
     {
         "name": "nose",
         "trans": [
             "鼻子"
-        ]
+        ],
+        "usphone": "noʊz",
+        "ukphone": "nəʊz"
     },
     {
         "name": "walk",
         "trans": [
             "散步"
-        ]
+        ],
+        "usphone": "wɔːk",
+        "ukphone": "wɔːk"
     },
     {
         "name": "comb",
         "trans": [
             "n.梳子"
-        ]
+        ],
+        "usphone": "koʊm",
+        "ukphone": "kəʊm"
     },
     {
         "name": "fit",
         "trans": [
             "适合"
-        ]
+        ],
+        "usphone": "fɪt",
+        "ukphone": "fɪt"
     },
     {
         "name": "nurse",
         "trans": [
             "护士"
-        ]
+        ],
+        "usphone": "nɜːrs",
+        "ukphone": "nɜːs"
     },
     {
         "name": "well",
         "trans": [
             "adj.健康的"
-        ]
+        ],
+        "usphone": "wel",
+        "ukphone": "wel"
     },
     {
         "name": "cut",
         "trans": [
             "v.切割"
-        ]
+        ],
+        "usphone": "kʌt",
+        "ukphone": "kʌt"
     },
     {
         "name": "foot",
         "trans": [
             "脚"
-        ]
+        ],
+        "usphone": "fʊt",
+        "ukphone": "fʊt"
     },
     {
         "name": "pain",
         "trans": [
             "疼痛"
-        ]
+        ],
+        "usphone": "peɪn",
+        "ukphone": "peɪn"
     },
     {
         "name": "barbecue",
         "trans": [
             "n.烧烤"
-        ]
+        ],
+        "usphone": "ˈbɑːrbɪkjuː",
+        "ukphone": "ˈbɑːbɪkjuː"
     },
     {
         "name": "CD player",
@@ -3089,160 +4017,212 @@
         "name": "music",
         "trans": [
             "n.音乐"
-        ]
+        ],
+        "usphone": "ˈmjuːzɪk",
+        "ukphone": "ˈmjuːzɪk"
     },
     {
         "name": "beach",
         "trans": [
             "n.海滩"
-        ]
+        ],
+        "usphone": "biːtʃ",
+        "ukphone": "biːtʃ"
     },
     {
         "name": "club",
         "trans": [
             "n.俱乐部"
-        ]
+        ],
+        "usphone": "klʌb",
+        "ukphone": "klʌb"
     },
     {
         "name": "guitar",
         "trans": [
             "n.吉他"
-        ]
+        ],
+        "usphone": "ɡɪˈtɑːr",
+        "ukphone": "ɡɪˈtɑː(r)"
     },
     {
         "name": "musician",
         "trans": [
             "n.音乐家"
-        ]
+        ],
+        "usphone": "mjuˈzɪʃn",
+        "ukphone": "mjuˈzɪʃn"
     },
     {
         "name": "bicycle",
         "trans": [
             "n.自行车"
-        ]
+        ],
+        "usphone": "ˈbaɪsɪkl",
+        "ukphone": "ˈbaɪsɪkl"
     },
     {
         "name": "collect",
         "trans": [
             "v.收集"
-        ]
+        ],
+        "usphone": "kəˈlekt",
+        "ukphone": "kəˈlekt"
     },
     {
         "name": "hobby",
         "trans": [
             "n.爱好"
-        ]
+        ],
+        "usphone": "ˈhɑːbi",
+        "ukphone": "ˈhɒbi"
     },
     {
         "name": "paint",
         "trans": [
             "n.颜料",
             "v.绘画"
-        ]
+        ],
+        "usphone": "peɪnt",
+        "ukphone": "peɪnt"
     },
     {
         "name": "bike",
         "trans": [
             "n.自行车"
-        ]
+        ],
+        "usphone": "baɪk",
+        "ukphone": "baɪk"
     },
     {
         "name": "computer",
         "trans": [
             "n.计算机"
-        ]
+        ],
+        "usphone": "kəmˈpjuːtər",
+        "ukphone": "kəmˈpjuːtə(r)"
     },
     {
         "name": "holidays",
         "trans": [
             "n.假期"
-        ]
+        ],
+        "usphone": "ˈhɑːlədeɪz",
+        "ukphone": "'hɒlədeɪz"
     },
     {
         "name": "park",
         "trans": [
             "n.公园"
-        ]
+        ],
+        "usphone": "pɑːrk",
+        "ukphone": "pɑːk"
     },
     {
         "name": "book",
         "trans": [
             "n.书籍"
-        ]
+        ],
+        "usphone": "bʊk",
+        "ukphone": "bʊk"
     },
     {
         "name": "cycling",
         "trans": [
             "n.骑自行车"
-        ]
+        ],
+        "usphone": "ˈsaɪklɪŋ",
+        "ukphone": "ˈsaɪklɪŋ"
     },
     {
         "name": "join",
         "trans": [
             "v.加入"
-        ]
+        ],
+        "usphone": "dʒɔɪn",
+        "ukphone": "dʒɔɪn"
     },
     {
         "name": "party",
         "trans": [
             "n.聚会"
-        ]
+        ],
+        "usphone": "ˈpɑːrti",
+        "ukphone": "ˈpɑːti"
     },
     {
         "name": "camera",
         "trans": [
             "n.相机"
-        ]
+        ],
+        "usphone": "ˈkæmərə",
+        "ukphone": "ˈkæmərə"
     },
     {
         "name": "dance",
         "trans": [
             "n.舞蹈",
             "v.跳舞"
-        ]
+        ],
+        "usphone": "dæns",
+        "ukphone": "dɑːns"
     },
     {
         "name": "magazine",
         "trans": [
             "n.杂志"
-        ]
+        ],
+        "usphone": "ˈmæɡəziːn",
+        "ukphone": "ˌmæɡəˈziːn"
     },
     {
         "name": "photograph",
         "trans": [
             "n.照片",
             "v.拍照"
-        ]
+        ],
+        "usphone": "ˈfoʊtəɡræf",
+        "ukphone": "ˈfəʊtəɡrɑːf"
     },
     {
         "name": "camp",
         "trans": [
             "n.营地"
-        ]
+        ],
+        "usphone": "kæmp",
+        "ukphone": "kæmp"
     },
     {
         "name": "draw",
         "trans": [
             "v.画画"
-        ]
+        ],
+        "usphone": "drɔː",
+        "ukphone": "drɔː"
     },
     {
         "name": "member",
         "trans": [
             "n.成员"
-        ]
+        ],
+        "usphone": "ˈmembər",
+        "ukphone": "ˈmembə(r)"
     },
     {
         "name": "picnic",
         "trans": [
             "n.野餐"
-        ]
+        ],
+        "usphone": "ˈpɪknɪk",
+        "ukphone": "ˈpɪknɪk"
     },
     {
         "name": "camping",
         "trans": [
             "n.露营"
-        ]
+        ],
+        "usphone": "ˈkæmpɪŋ",
+        "ukphone": "ˈkæmpɪŋ"
     },
     {
         "name": "DVD player",
@@ -3260,31 +4240,41 @@
         "name": "quiz",
         "trans": [
             "n.测验"
-        ]
+        ],
+        "usphone": "kwɪz",
+        "ukphone": "kwɪz"
     },
     {
         "name": "campsite",
         "trans": [
             "n.露营地"
-        ]
+        ],
+        "usphone": "ˈkæmpsaɪt",
+        "ukphone": "ˈkæmpsaɪt"
     },
     {
         "name": "festival",
         "trans": [
             "n.节日"
-        ]
+        ],
+        "usphone": "ˈfestɪvl",
+        "ukphone": "ˈfestɪvl"
     },
     {
         "name": "museum",
         "trans": [
             "n.博物馆"
-        ]
+        ],
+        "usphone": "mjuˈziːəm",
+        "ukphone": "mjuˈziːəm"
     },
     {
         "name": "tent",
         "trans": [
             "n.帐篷"
-        ]
+        ],
+        "usphone": "tɛnt",
+        "ukphone": "tent"
     },
     {
         "name": "go out",
@@ -3302,247 +4292,329 @@
         "name": "address",
         "trans": [
             "n.地址"
-        ]
+        ],
+        "usphone": "əˈdres",
+        "ukphone": "əˈdres"
     },
     {
         "name": "clock",
         "trans": [
             "n.时钟"
-        ]
+        ],
+        "usphone": "klɑːk",
+        "ukphone": "klɒk"
     },
     {
         "name": "furniture",
         "trans": [
             "n.家具"
-        ]
+        ],
+        "usphone": "ˈfɜːrnɪtʃər",
+        "ukphone": "ˈfɜːnɪtʃə"
     },
     {
         "name": "oven",
         "trans": [
             "n.烤箱"
-        ]
+        ],
+        "usphone": "ˈʌvn",
+        "ukphone": "ˈʌvn"
     },
     {
         "name": "apartment",
         "trans": [
             "n.公寓"
-        ]
+        ],
+        "usphone": "əˈpɑːrtmənt",
+        "ukphone": "əˈpɑːtmənt"
     },
     {
         "name": "computer",
         "trans": [
             "n.计算机"
-        ]
+        ],
+        "usphone": "kəmˈpjuːtər",
+        "ukphone": "kəmˈpjuːtə(r)"
     },
     {
         "name": "garage",
         "trans": [
             "n.车库"
-        ]
+        ],
+        "usphone": "ɡəˈrɑːʒ",
+        "ukphone": "ˈɡærɑːʒ"
     },
     {
         "name": "pillow",
         "trans": [
             "n.枕头"
-        ]
+        ],
+        "usphone": "ˈpɪloʊ",
+        "ukphone": "ˈpɪləʊ"
     },
     {
         "name": "armchair",
         "trans": [
             "n.扶手椅"
-        ]
+        ],
+        "usphone": "ˈɑːrmtʃer",
+        "ukphone": "ˈɑːmtʃeə(r)"
     },
     {
         "name": "cooker",
         "trans": [
             "n.炊具"
-        ]
+        ],
+        "usphone": "ˈkʊkər",
+        "ukphone": "ˈkʊkə(r)"
     },
     {
         "name": "garden",
         "trans": [
             "n.花园"
-        ]
+        ],
+        "usphone": "ˈɡɑːrdn",
+        "ukphone": "ˈɡɑːdn"
     },
     {
         "name": "refrigerator",
         "trans": [
             "n.冰箱"
-        ]
+        ],
+        "usphone": "rɪˈfrɪdʒəreɪtər",
+        "ukphone": "rɪˈfrɪdʒəreɪtə(r)"
     },
     {
         "name": "bathtub",
         "trans": [
             "n.浴缸"
-        ]
+        ],
+        "usphone": "ˈbæθtʌb",
+        "ukphone": "ˈbɑːθtʌb"
     },
     {
         "name": "cupboard",
         "trans": [
             "n.橱柜"
-        ]
+        ],
+        "usphone": "ˈkʌbərd",
+        "ukphone": "ˈkʌbəd"
     },
     {
         "name": "gas",
         "trans": [
             "n.气体"
-        ]
+        ],
+        "usphone": "ɡæs",
+        "ukphone": "ɡæs"
     },
     {
         "name": "roof",
         "trans": [
             "n.屋顶"
-        ]
+        ],
+        "usphone": "ruːf",
+        "ukphone": "ruːf"
     },
     {
         "name": "bathroom",
         "trans": [
             "n.浴室"
-        ]
+        ],
+        "usphone": "ˈbæθruːm",
+        "ukphone": "ˈbɑːθruːm"
     },
     {
         "name": "curtain",
         "trans": [
             "n.窗帘"
-        ]
+        ],
+        "usphone": "ˈkɜːrtn",
+        "ukphone": "ˈkɜːtn"
     },
     {
         "name": "gate",
         "trans": [
             "n.大门"
-        ]
+        ],
+        "usphone": "ɡeɪt",
+        "ukphone": "ɡeɪt"
     },
     {
         "name": "room",
         "trans": [
             "n.房间"
-        ]
+        ],
+        "usphone": "ruːm",
+        "ukphone": "ruːm"
     },
     {
         "name": "bed",
         "trans": [
             "n.床"
-        ]
+        ],
+        "usphone": "bɛd",
+        "ukphone": "bed"
     },
     {
         "name": "desk",
         "trans": [
             "n.写字台"
-        ]
+        ],
+        "usphone": "dɛsk",
+        "ukphone": "desk"
     },
     {
         "name": "hall",
         "trans": [
             "n.大厅"
-        ]
+        ],
+        "usphone": "hɔːl",
+        "ukphone": "hɔːl"
     },
     {
         "name": "rubbish",
         "trans": [
             "n.垃圾"
-        ]
+        ],
+        "usphone": "ˈrʌbɪʃ",
+        "ukphone": "ˈrʌbɪʃ"
     },
     {
         "name": "bedroom",
         "trans": [
             "n.卧室"
-        ]
+        ],
+        "usphone": "ˈbedruːm",
+        "ukphone": "ˈbedruːm"
     },
     {
         "name": "dining room",
         "trans": [
             "n.餐厅"
-        ]
+        ],
+        "usphone": "ˈdaɪnɪŋ rum",
+        "ukphone": "ˈdaɪnɪŋ ruːm"
     },
     {
         "name": "heating",
         "trans": [
             "n.供暖"
-        ]
+        ],
+        "usphone": "ˈhiːtɪŋ",
+        "ukphone": "ˈhiːtɪŋ"
     },
     {
         "name": "safe",
         "trans": [
             "adj.安全的"
-        ]
+        ],
+        "usphone": "seɪf",
+        "ukphone": "seɪf"
     },
     {
         "name": "bin",
         "trans": [
             "n.垃圾箱"
-        ]
+        ],
+        "usphone": "bɪn",
+        "ukphone": "bɪn"
     },
     {
         "name": "door",
         "trans": [
             "n.门"
-        ]
+        ],
+        "usphone": "dɔr",
+        "ukphone": "dɔː"
     },
     {
         "name": "home",
         "trans": [
             "n.家"
-        ]
+        ],
+        "usphone": "hoʊm",
+        "ukphone": "həʊm"
     },
     {
         "name": "shelf",
         "trans": [
             "n.书架"
-        ]
+        ],
+        "usphone": "ʃelf",
+        "ukphone": "ʃelf"
     },
     {
         "name": "blanket",
         "trans": [
             "n.毯子"
-        ]
+        ],
+        "usphone": "ˈblæŋkɪt",
+        "ukphone": "ˈblæŋkɪt"
     },
     {
         "name": "downstairs",
         "trans": [
             "adv.楼下"
-        ]
+        ],
+        "usphone": "ˌdaʊnˈsterz",
+        "ukphone": "ˌdaʊnˈsteəz"
     },
     {
         "name": "house",
         "trans": [
             "n.房屋"
-        ]
+        ],
+        "usphone": "haʊs",
+        "ukphone": "haʊs"
     },
     {
         "name": "shower",
         "trans": [
             "n.淋浴"
-        ]
+        ],
+        "usphone": "ˈʃaʊər",
+        "ukphone": "ˈʃaʊə"
     },
     {
         "name": "bookcase",
         "trans": [
             "n.书柜"
-        ]
+        ],
+        "usphone": "ˈbʊkkeɪs",
+        "ukphone": "ˈbʊkkeɪs"
     },
     {
         "name": "drawer",
         "trans": [
             "n.抽屉"
-        ]
+        ],
+        "usphone": "drɔːr",
+        "ukphone": "drɔː(r)"
     },
     {
         "name": "key",
         "trans": [
             "n.钥匙"
-        ]
+        ],
+        "usphone": "kiː",
+        "ukphone": "kiː"
     },
     {
         "name": "sink",
         "trans": [
             "n.水槽"
-        ]
+        ],
+        "usphone": "sɪŋk",
+        "ukphone": "sɪŋk"
     },
     {
         "name": "bookshelf",
         "trans": [
             "n.书架"
-        ]
+        ],
+        "usphone": "ˈbʊkʃelf",
+        "ukphone": "ˈbʊkʃelf"
     },
     {
         "name": "DVD player",
@@ -3554,7 +4626,9 @@
         "name": "kitchen",
         "trans": [
             "n.厨房"
-        ]
+        ],
+        "usphone": "ˈkɪtʃɪn",
+        "ukphone": "ˈkɪtʃɪn"
     },
     {
         "name": "sitting room",
@@ -3566,103 +4640,137 @@
         "name": "bowl",
         "trans": [
             "n.碗"
-        ]
+        ],
+        "usphone": "boʊl",
+        "ukphone": "bəʊl"
     },
     {
         "name": "entrance",
         "trans": [
             "n.入口"
-        ]
+        ],
+        "usphone": "ˈentrəns",
+        "ukphone": "ˈentrəns"
     },
     {
         "name": "lamp",
         "trans": [
             "n.灯"
-        ]
+        ],
+        "usphone": "læmp",
+        "ukphone": "læmp"
     },
     {
         "name": "sofa",
         "trans": [
             "n.沙发"
-        ]
+        ],
+        "usphone": "ˈsoʊfə",
+        "ukphone": "ˈsəʊfə"
     },
     {
         "name": "box",
         "trans": [
             "n.盒子"
-        ]
+        ],
+        "usphone": "bɑːks",
+        "ukphone": "bɒks"
     },
     {
         "name": "flat",
         "trans": [
             "n.公寓"
-        ]
+        ],
+        "usphone": "flæt",
+        "ukphone": "flæt"
     },
     {
         "name": "light",
         "trans": [
             "n.灯光"
-        ]
+        ],
+        "usphone": "laɪt",
+        "ukphone": "laɪt"
     },
     {
         "name": "stay",
         "trans": [
             "v.停留"
-        ]
+        ],
+        "usphone": "steɪ",
+        "ukphone": "steɪ"
     },
     {
         "name": "carpet",
         "trans": [
             "n.地毯"
-        ]
+        ],
+        "usphone": "ˈkɑːrpɪt",
+        "ukphone": "ˈkɑːpɪt"
     },
     {
         "name": "floor",
         "trans": [
             "n.地板"
-        ]
+        ],
+        "usphone": "flɔr",
+        "ukphone": "flɔː"
     },
     {
         "name": "live",
         "trans": [
             "v.居住"
-        ]
+        ],
+        "usphone": "lɪv",
+        "ukphone": "lɪv"
     },
     {
         "name": "toilet",
         "trans": [
             "n.厕所"
-        ]
+        ],
+        "usphone": "ˈtɔɪlət",
+        "ukphone": "ˈtɔɪlət"
     },
     {
         "name": "chair",
         "trans": [
             "n.椅子"
-        ]
+        ],
+        "usphone": "tʃer",
+        "ukphone": "tʃeə(r)"
     },
     {
         "name": "fridge",
         "trans": [
             "n.冰箱"
-        ]
+        ],
+        "usphone": "frɪdʒ",
+        "ukphone": "frɪdʒ"
     },
     {
         "name": "living room",
         "trans": [
             "n.起居室"
-        ]
+        ],
+        "usphone": "ˈlɪvɪŋ ruːm",
+        "ukphone": "ˈlɪvɪŋ ruːm"
     },
     {
         "name": "towel",
         "trans": [
             "n.毛巾"
-        ]
+        ],
+        "usphone": "ˈtaʊəl",
+        "ukphone": "ˈtaʊəl"
     },
     {
         "name": "centimetre",
         "trans": [
             "n.厘米"
-        ]
+        ],
+        "usphone": "ˈsentɪmiːtər",
+        "ukphone": "ˈsentɪmiːtə(r)"
     },
     {
         "name": "half metre/meter",
@@ -3674,7 +4782,9 @@
         "name": "temperature",
         "trans": [
             "n.温度"
-        ]
+        ],
+        "usphone": "ˈtemprətʃər",
+        "ukphone": "ˈtemprətʃə"
     },
     {
         "name": "centimeter/cm",
@@ -3686,25 +4796,33 @@
         "name": "hour",
         "trans": [
             "n.小时"
-        ]
+        ],
+        "usphone": "ˈaʊər",
+        "ukphone": "ˈaʊə"
     },
     {
         "name": "minute",
         "trans": [
             "n.分钟"
-        ]
+        ],
+        "usphone": "ˈmɪnɪt",
+        "ukphone": "ˈmɪnɪt"
     },
     {
         "name": "week",
         "trans": [
             "n.周"
-        ]
+        ],
+        "usphone": "wiːk",
+        "ukphone": "wiːk"
     },
     {
         "name": "day",
         "trans": [
             "n.天"
-        ]
+        ],
+        "usphone": "deɪ",
+        "ukphone": "deɪ"
     },
     {
         "name": "kilogram/kg",
@@ -3722,19 +4840,25 @@
         "name": "moment",
         "trans": [
             "n.瞬间"
-        ]
+        ],
+        "usphone": "ˈmoʊmənt",
+        "ukphone": "ˈməʊmənt"
     },
     {
         "name": "year",
         "trans": [
             "n.年"
-        ]
+        ],
+        "usphone": "jɪr",
+        "ukphone": "jɪə"
     },
     {
         "name": "degree",
         "trans": [
             "n.度"
-        ]
+        ],
+        "usphone": "dɪˈɡriː",
+        "ukphone": "dɪˈɡriː"
     },
     {
         "name": "kilometre/km",
@@ -3752,13 +4876,17 @@
         "name": "quarter",
         "trans": [
             "n.四分之一"
-        ]
+        ],
+        "usphone": "ˈkwɔːrtər",
+        "ukphone": "ˈkwɔːtə"
     },
     {
         "name": "gramme",
         "trans": [
             "n.克"
-        ]
+        ],
+        "usphone": "ɡræm",
+        "ukphone": "ɡræm"
     },
     {
         "name": "litre/liter",
@@ -3770,451 +4898,601 @@
         "name": "second",
         "trans": [
             "n.秒"
-        ]
+        ],
+        "usphone": "ˈsekənd",
+        "ukphone": "ˈsekənd"
     },
     {
         "name": "able",
         "trans": [
             "adj.能够的"
-        ]
+        ],
+        "usphone": "ˈeɪbl",
+        "ukphone": "ˈeɪbl"
     },
     {
         "name": "difficult",
         "trans": [
             "adj.困难的"
-        ]
+        ],
+        "usphone": "ˈdɪfɪkəlt",
+        "ukphone": "ˈdɪfɪkəlt"
     },
     {
         "name": "kind",
         "trans": [
             "adj.友善的"
-        ]
+        ],
+        "usphone": "kaɪnd",
+        "ukphone": "kaɪnd"
     },
     {
         "name": "soft",
         "trans": [
             "adj.柔软的"
-        ]
+        ],
+        "usphone": "sɔːft",
+        "ukphone": "sɒft"
     },
     {
         "name": "afraid",
         "trans": [
             "adj.害怕的"
-        ]
+        ],
+        "usphone": "əˈfreɪd",
+        "ukphone": "əˈfreɪd"
     },
     {
         "name": "excellent",
         "trans": [
             "adj.优秀的"
-        ]
+        ],
+        "usphone": "ˈeksələnt",
+        "ukphone": "ˈeksələnt"
     },
     {
         "name": "lovely",
         "trans": [
             "adj.可爱的"
-        ]
+        ],
+        "usphone": "ˈlʌvli",
+        "ukphone": "ˈlʌvli"
     },
     {
         "name": "sorry",
         "trans": [
             "adj.抱歉的"
-        ]
+        ],
+        "usphone": "ˈsɑːri",
+        "ukphone": "ˈsɒri"
     },
     {
         "name": "alone",
         "trans": [
             "adj.独自的"
-        ]
+        ],
+        "usphone": "əˈloʊn",
+        "ukphone": "əˈləʊn"
     },
     {
         "name": "famous",
         "trans": [
             "adj.著名的"
-        ]
+        ],
+        "usphone": "ˈfeɪməs",
+        "ukphone": "ˈfeɪməs"
     },
     {
         "name": "lucky",
         "trans": [
             "adj.幸运的"
-        ]
+        ],
+        "usphone": "ˈlʌki",
+        "ukphone": "ˈlʌki"
     },
     {
         "name": "special",
         "trans": [
             "adj.特别的"
-        ]
+        ],
+        "usphone": "ˈspeʃl",
+        "ukphone": "ˈspeʃl"
     },
     {
         "name": "amazing",
         "trans": [
             "adj.令人惊叹的"
-        ]
+        ],
+        "usphone": "əˈmeɪzɪŋ",
+        "ukphone": "əˈmeɪzɪŋ"
     },
     {
         "name": "fast",
         "trans": [
             "adj.快的"
-        ]
+        ],
+        "usphone": "fæst",
+        "ukphone": "fɑːst"
     },
     {
         "name": "married",
         "trans": [
             "adj.已婚的"
-        ]
+        ],
+        "usphone": "ˈmærid",
+        "ukphone": "ˈmærid"
     },
     {
         "name": "strange",
         "trans": [
             "adj.奇怪的"
-        ]
+        ],
+        "usphone": "streɪndʒ",
+        "ukphone": "streɪndʒ"
     },
     {
         "name": "angry",
         "trans": [
             "adj.生气的"
-        ]
+        ],
+        "usphone": "ˈæŋɡri",
+        "ukphone": "ˈæŋɡri"
     },
     {
         "name": "favourite",
         "trans": [
             "adj.最喜欢的"
-        ]
+        ],
+        "usphone": "ˈfeɪvərɪt",
+        "ukphone": "ˈfeɪvərɪt"
     },
     {
         "name": "modern",
         "trans": [
             "adj.现代的"
-        ]
+        ],
+        "usphone": "ˈmɑːdərn",
+        "ukphone": "ˈmɒdn"
     },
     {
         "name": "strong",
         "trans": [
             "adj.强壮的"
-        ]
+        ],
+        "usphone": "strɔŋ",
+        "ukphone": "strɒŋ"
     },
     {
         "name": "bad",
         "trans": [
             "adj.糟糕的"
-        ]
+        ],
+        "usphone": "bæd",
+        "ukphone": "bæd"
     },
     {
         "name": "fine",
         "trans": [
             "adj.好的"
-        ]
+        ],
+        "usphone": "faɪn",
+        "ukphone": "faɪn"
     },
     {
         "name": "nice",
         "trans": [
             "adj.好的"
-        ]
+        ],
+        "usphone": "naɪs",
+        "ukphone": "naɪs"
     },
     {
         "name": "sure",
         "trans": [
             "adj.确信的"
-        ]
+        ],
+        "usphone": "ʃʊr",
+        "ukphone": "ʃʊə"
     },
     {
         "name": "beautiful",
         "trans": [
             "adj.美丽的"
-        ]
+        ],
+        "usphone": "ˈbjuːtɪfl",
+        "ukphone": "ˈbjuːtɪfl"
     },
     {
         "name": "free",
         "trans": [
             "adj.自由的"
-        ]
+        ],
+        "usphone": "friː",
+        "ukphone": "friː"
     },
     {
         "name": "noisy",
         "trans": [
             "adj.吵闹的"
-        ]
+        ],
+        "usphone": "ˈnɔɪzi",
+        "ukphone": "ˈnɔɪzi"
     },
     {
         "name": "sweet",
         "trans": [
             "adj.甜的"
-        ]
+        ],
+        "usphone": "swiːt",
+        "ukphone": "swiːt"
     },
     {
         "name": "better",
         "trans": [
             "adj.更好的"
-        ]
+        ],
+        "usphone": "ˈbetər",
+        "ukphone": "ˈbetə"
     },
     {
         "name": "friendly",
         "trans": [
             "adj.友好的"
-        ]
+        ],
+        "usphone": "ˈfrendli",
+        "ukphone": "ˈfrendli"
     },
     {
         "name": "old",
         "trans": [
             "adj.老的"
-        ]
+        ],
+        "usphone": "oʊld",
+        "ukphone": "əʊld"
     },
     {
         "name": "tall",
         "trans": [
             "adj.高的"
-        ]
+        ],
+        "usphone": "tɔːl",
+        "ukphone": "tɔːl"
     },
     {
         "name": "big",
         "trans": [
             "adj.大的"
-        ]
+        ],
+        "usphone": "bɪɡ",
+        "ukphone": "bɪɡ"
     },
     {
         "name": "funny",
         "trans": [
             "adj.滑稽的"
-        ]
+        ],
+        "usphone": "ˈfʌni",
+        "ukphone": "ˈfʌni"
     },
     {
         "name": "pleasant",
         "trans": [
             "adj.愉快的"
-        ]
+        ],
+        "usphone": "ˈpleznt",
+        "ukphone": "ˈpleznt"
     },
     {
         "name": "terrible",
         "trans": [
             "adj.糟糕的"
-        ]
+        ],
+        "usphone": "ˈterəbl",
+        "ukphone": "ˈterəbl"
     },
     {
         "name": "bored",
         "trans": [
             "adj.无聊的"
-        ]
+        ],
+        "usphone": "bɔːrd",
+        "ukphone": "bɔːd"
     },
     {
         "name": "good",
         "trans": [
             "adj.好的"
-        ]
+        ],
+        "usphone": "ɡʊd",
+        "ukphone": "ɡʊd"
     },
     {
         "name": "poor",
         "trans": [
             "adj.贫穷的"
-        ]
+        ],
+        "usphone": "pʊr",
+        "ukphone": "pɔː(r)"
     },
     {
         "name": "tired",
         "trans": [
             "adj.疲倦的"
-        ]
+        ],
+        "usphone": "ˈtaɪərd",
+        "ukphone": "ˈtaɪəd"
     },
     {
         "name": "boring",
         "trans": [
             "adj.无聊的"
-        ]
+        ],
+        "usphone": "ˈbɔːrɪŋ",
+        "ukphone": "ˈbɔːrɪŋ"
     },
     {
         "name": "great",
         "trans": [
             "adj.伟大的"
-        ]
+        ],
+        "usphone": "ɡreɪt",
+        "ukphone": "ɡreɪt"
     },
     {
         "name": "pretty",
         "trans": [
             "adj.漂亮的"
-        ]
+        ],
+        "usphone": "ˈprɪti",
+        "ukphone": "ˈprɪti"
     },
     {
         "name": "unhappy",
         "trans": [
             "adj.不快乐的"
-        ]
+        ],
+        "usphone": "ʌnˈhæpi",
+        "ukphone": "ʌnˈhæpi"
     },
     {
         "name": "brave",
         "trans": [
             "adj.勇敢的"
-        ]
+        ],
+        "usphone": "brev",
+        "ukphone": "breɪv"
     },
     {
         "name": "happy",
         "trans": [
             "adj.快乐的"
-        ]
+        ],
+        "usphone": "ˈhæpi",
+        "ukphone": "ˈhæpi"
     },
     {
         "name": "quick",
         "trans": [
             "adj.快的"
-        ]
+        ],
+        "usphone": "kwɪk",
+        "ukphone": "kwɪk"
     },
     {
         "name": "useful",
         "trans": [
             "adj.有用的"
-        ]
+        ],
+        "usphone": "ˈjuːsfl",
+        "ukphone": "ˈjuːsfl"
     },
     {
         "name": "brilliant",
         "trans": [
             "adj.出色的"
-        ]
+        ],
+        "usphone": "ˈbrɪliənt",
+        "ukphone": "ˈbrɪliənt"
     },
     {
         "name": "hard",
         "trans": [
             "adj.困难的"
-        ]
+        ],
+        "usphone": "hɑːrd",
+        "ukphone": "hɑːd"
     },
     {
         "name": "quiet",
         "trans": [
             "adj.安静的"
-        ]
+        ],
+        "usphone": "ˈkwaɪət",
+        "ukphone": "ˈkwaɪət"
     },
     {
         "name": "well",
         "trans": [
             "adj.好的"
-        ]
+        ],
+        "usphone": "wel",
+        "ukphone": "wel"
     },
     {
         "name": "busy",
         "trans": [
             "adj.忙碌的"
-        ]
+        ],
+        "usphone": "ˈbɪzi",
+        "ukphone": "ˈbɪzi"
     },
     {
         "name": "heavy",
         "trans": [
             "adj.重的"
-        ]
+        ],
+        "usphone": "ˈhevi",
+        "ukphone": "ˈhevi"
     },
     {
         "name": "ready",
         "trans": [
             "adj.准备好的"
-        ]
+        ],
+        "usphone": "ˈredi",
+        "ukphone": "ˈredi"
     },
     {
         "name": "worried",
         "trans": [
             "adj.担心的"
-        ]
+        ],
+        "usphone": "ˈwɜːrid",
+        "ukphone": "ˈwʌrid"
     },
     {
         "name": "careful",
         "trans": [
             "adj.小心的"
-        ]
+        ],
+        "usphone": "ˈkerfl",
+        "ukphone": "ˈkeəfl"
     },
     {
         "name": "high",
         "trans": [
             "adj.高的"
-        ]
+        ],
+        "usphone": "haɪ",
+        "ukphone": "haɪ"
     },
     {
         "name": "real",
         "trans": [
             "adj.真实的"
-        ]
+        ],
+        "usphone": "ˈriːəl",
+        "ukphone": "ˈriːəl"
     },
     {
         "name": "wrong",
         "trans": [
             "adj.错误的"
-        ]
+        ],
+        "usphone": "rɔːŋ",
+        "ukphone": "rɒŋ"
     },
     {
         "name": "clear",
         "trans": [
             "adj.清晰的"
-        ]
+        ],
+        "usphone": "klɪr",
+        "ukphone": "klɪə"
     },
     {
         "name": "hungry",
         "trans": [
             "adj.饥饿的"
-        ]
+        ],
+        "usphone": "ˈhʌŋɡri",
+        "ukphone": "ˈhʌŋɡri"
     },
     {
         "name": "rich",
         "trans": [
             "adj.富有的"
-        ]
+        ],
+        "usphone": "rɪtʃ",
+        "ukphone": "rɪtʃ"
     },
     {
         "name": "young",
         "trans": [
             "adj.年轻的"
-        ]
+        ],
+        "usphone": "jʌŋ",
+        "ukphone": "jʌŋ"
     },
     {
         "name": "clever",
         "trans": [
             "adj.聪明的"
-        ]
+        ],
+        "usphone": "ˈklevər",
+        "ukphone": "ˈklevə(r)"
     },
     {
         "name": "important",
         "trans": [
             "adj.重要的"
-        ]
+        ],
+        "usphone": "ɪmˈpɔːrtnt",
+        "ukphone": "ɪmˈpɔːtnt"
     },
     {
         "name": "right",
         "trans": [
             "adj.正确的"
-        ]
+        ],
+        "usphone": "raɪt",
+        "ukphone": "raɪt"
     },
     {
         "name": "cool",
         "trans": [
             "adj.酷的"
-        ]
+        ],
+        "usphone": "kuːl",
+        "ukphone": "kuːl"
     },
     {
         "name": "interested",
         "trans": [
             "adj.感兴趣的"
-        ]
+        ],
+        "usphone": "ˈɪntrəstɪd",
+        "ukphone": "ˈɪntrəstɪd"
     },
     {
         "name": "slow",
         "trans": [
             "adj.慢的"
-        ]
+        ],
+        "usphone": "sloʊ",
+        "ukphone": "sləʊ"
     },
     {
         "name": "different",
         "trans": [
             "adj.不同的"
-        ]
+        ],
+        "usphone": "ˈdɪfrənt",
+        "ukphone": "ˈdɪfrənt"
     },
     {
         "name": "interesting",
         "trans": [
             "adj.有趣的"
-        ]
+        ],
+        "usphone": "ˈɪntrəstɪŋ",
+        "ukphone": "ˈɪntrəstɪŋ"
     },
     {
         "name": "small",
         "trans": [
             "adj.小的"
-        ]
+        ],
+        "usphone": "smɔːl",
+        "ukphone": "smɔːl"
     },
     {
         "name": "apartment",
         "trans": [
             "公寓（楼）"
-        ]
+        ],
+        "usphone": "əˈpɑːrtmənt",
+        "ukphone": "əˈpɑːtmənt"
     },
     {
         "name": "department store",
@@ -4226,181 +5504,241 @@
         "name": "hotel",
         "trans": [
             "酒店"
-        ]
+        ],
+        "usphone": "hoʊˈtel",
+        "ukphone": "həʊˈtel"
     },
     {
         "name": "shop",
         "trans": [
             "商店"
-        ]
+        ],
+        "usphone": "ʃɑːp",
+        "ukphone": "ʃɒp"
     },
     {
         "name": "bank",
         "trans": [
             "银行"
-        ]
+        ],
+        "usphone": "bæŋk",
+        "ukphone": "bæŋk"
     },
     {
         "name": "disco",
         "trans": [
             "迪厅"
-        ]
+        ],
+        "usphone": "ˈdɪskoʊ",
+        "ukphone": "ˈdɪskəʊ"
     },
     {
         "name": "house",
         "trans": [
             "房屋"
-        ]
+        ],
+        "usphone": "haʊs",
+        "ukphone": "haʊs"
     },
     {
         "name": "sports centre",
         "trans": [
             "体育中心"
-        ]
+        ],
+        "usphone": "spɔrts ˈsɛntər",
+        "ukphone": "spɔːts ˈsɛntə"
     },
     {
         "name": "block",
         "trans": [
             "大楼"
-        ]
+        ],
+        "usphone": "blɑːk",
+        "ukphone": "blɒk"
     },
     {
         "name": "elevator",
         "trans": [
             "电梯"
-        ]
+        ],
+        "usphone": "ˈelɪveɪtər",
+        "ukphone": "ˈelɪveɪtə"
     },
     {
         "name": "library",
         "trans": [
             "图书馆"
-        ]
+        ],
+        "usphone": "ˈlaɪbreri",
+        "ukphone": "ˈlaɪbrəri"
     },
     {
         "name": "stadium",
         "trans": [
             "体育场"
-        ]
+        ],
+        "usphone": "ˈsteɪdiəm",
+        "ukphone": "ˈsteɪdiəm"
     },
     {
         "name": "bookshop",
         "trans": [
             "书店"
-        ]
+        ],
+        "usphone": "ˈbʊkʃɑːp",
+        "ukphone": "ˈbʊkʃɒp"
     },
     {
         "name": "entrance",
         "trans": [
             "入口"
-        ]
+        ],
+        "usphone": "ˈentrəns",
+        "ukphone": "ˈentrəns"
     },
     {
         "name": "lift",
         "trans": [
             "电梯"
-        ]
+        ],
+        "usphone": "lɪft",
+        "ukphone": "lɪft"
     },
     {
         "name": "supermarket",
         "trans": [
             "超市"
-        ]
+        ],
+        "usphone": "ˈsuːpərmɑːrkɪt",
+        "ukphone": "ˈsuːpəmɑːkɪt"
     },
     {
         "name": "bookstore",
         "trans": [
             "书店"
-        ]
+        ],
+        "usphone": "ˈbʊkˌstɔr",
+        "ukphone": "ˈbʊkstɔː"
     },
     {
         "name": "exit",
         "trans": [
             "出口"
-        ]
+        ],
+        "usphone": "ˈeksɪt",
+        "ukphone": "ˈeksɪt"
     },
     {
         "name": "museum",
         "trans": [
             "博物馆"
-        ]
+        ],
+        "usphone": "mjuˈziːəm",
+        "ukphone": "mjuˈziːəm"
     },
     {
         "name": "swimming pool",
         "trans": [
             "游泳池"
-        ]
+        ],
+        "usphone": "ˈswɪmɪŋ puːl",
+        "ukphone": "ˈswɪmɪŋ puːl"
     },
     {
         "name": "building",
         "trans": [
             "建筑物"
-        ]
+        ],
+        "usphone": "ˈbɪldɪŋ",
+        "ukphone": "ˈbɪldɪŋ"
     },
     {
         "name": "factory",
         "trans": [
             "工厂"
-        ]
+        ],
+        "usphone": "ˈfæktri",
+        "ukphone": "ˈfæktri"
     },
     {
         "name": "office",
         "trans": [
             "办公室"
-        ]
+        ],
+        "usphone": "ˈɑːfɪs",
+        "ukphone": "ˈɒfɪs"
     },
     {
         "name": "theatre",
         "trans": [
             "剧院"
-        ]
+        ],
+        "usphone": "ˈθiːətər",
+        "ukphone": "ˈθɪətə"
     },
     {
         "name": "cafe",
         "trans": [
             "咖啡馆"
-        ]
+        ],
+        "usphone": "kæˈfeɪ",
+        "ukphone": "ˈkæfeɪ"
     },
     {
         "name": "flat",
         "trans": [
             "公寓"
-        ]
+        ],
+        "usphone": "flæt",
+        "ukphone": "flæt"
     },
     {
         "name": "pharmacy",
         "trans": [
             "药店"
-        ]
+        ],
+        "usphone": "ˈfɑːrməsi",
+        "ukphone": "ˈfɑːməsi"
     },
     {
         "name": "university",
         "trans": [
             "大学"
-        ]
+        ],
+        "usphone": "ˌjuːnɪˈvɜːrsəti",
+        "ukphone": "ˌjuːnɪˈvɜːsəti"
     },
     {
         "name": "cafeteria",
         "trans": [
             "自助餐厅"
-        ]
+        ],
+        "usphone": "ˌkæfəˈtɪriə",
+        "ukphone": "ˌkæfəˈtɪəriə"
     },
     {
         "name": "garage",
         "trans": [
             "车库"
-        ]
+        ],
+        "usphone": "ɡəˈrɑːʒ",
+        "ukphone": "ˈɡærɑːʒ"
     },
     {
         "name": "police station",
         "trans": [
             "警察局"
-        ]
+        ],
+        "usphone": "pə'lis 'steʃən",
+        "ukphone": "pə'liːs 'steɪʃən"
     },
     {
         "name": "castle",
         "trans": [
             "城堡"
-        ]
+        ],
+        "usphone": "ˈkæsl",
+        "ukphone": "ˈkɑːsl"
     },
     {
         "name": "grocery store",
@@ -4412,13 +5750,17 @@
         "name": "post office",
         "trans": [
             "邮局"
-        ]
+        ],
+        "usphone": "ˈpost ɔfɪs",
+        "ukphone": "ˈpəust ɔfis"
     },
     {
         "name": "cinema",
         "trans": [
             "电影院"
-        ]
+        ],
+        "usphone": "ˈsɪnəmə",
+        "ukphone": "ˈsɪnəmə"
     },
     {
         "name": "guest-house",
@@ -4436,133 +5778,177 @@
         "name": "college",
         "trans": [
             "大学"
-        ]
+        ],
+        "usphone": "ˈkɑːlɪdʒ",
+        "ukphone": "ˈkɒlɪdʒ"
     },
     {
         "name": "hospital",
         "trans": [
             "医院"
-        ]
+        ],
+        "usphone": "ˈhɑːspɪtl",
+        "ukphone": "ˈhɒspɪtl"
     },
     {
         "name": "school",
         "trans": [
             "学校"
-        ]
+        ],
+        "usphone": "skuːl",
+        "ukphone": "skuːl"
     },
     {
         "name": "area",
         "trans": [
             "n.地区"
-        ]
+        ],
+        "usphone": "ˈeriə",
+        "ukphone": "ˈeəriə"
     },
     {
         "name": "forest",
         "trans": [
             "n.森林"
-        ]
+        ],
+        "usphone": "ˈfɔːrɪst",
+        "ukphone": "ˈfɒrɪst"
     },
     {
         "name": "path",
         "trans": [
             "n.小径"
-        ]
+        ],
+        "usphone": "pæθ",
+        "ukphone": "pɑːθ"
     },
     {
         "name": "sky",
         "trans": [
             "n.天空"
-        ]
+        ],
+        "usphone": "skaɪ",
+        "ukphone": "skaɪ"
     },
     {
         "name": "beach",
         "trans": [
             "n.海滩"
-        ]
+        ],
+        "usphone": "biːtʃ",
+        "ukphone": "biːtʃ"
     },
     {
         "name": "hill",
         "trans": [
             "n.小山"
-        ]
+        ],
+        "usphone": "hɪl",
+        "ukphone": "hɪl"
     },
     {
         "name": "railway",
         "trans": [
             "n.铁路"
-        ]
+        ],
+        "usphone": "ˈreɪlweɪ",
+        "ukphone": "ˈreɪlweɪ"
     },
     {
         "name": "village",
         "trans": [
             "n.村庄"
-        ]
+        ],
+        "usphone": "ˈvɪlɪdʒ",
+        "ukphone": "ˈvɪlɪdʒ"
     },
     {
         "name": "campsite",
         "trans": [
             "n.露营地"
-        ]
+        ],
+        "usphone": "ˈkæmpsaɪt",
+        "ukphone": "ˈkæmpsaɪt"
     },
     {
         "name": "island",
         "trans": [
             "n.岛屿"
-        ]
+        ],
+        "usphone": "ˈaɪlənd",
+        "ukphone": "ˈaɪlənd"
     },
     {
         "name": "rainforest",
         "trans": [
             "n.热带雨林"
-        ]
+        ],
+        "usphone": "ˈreɪnfɒrɪst",
+        "ukphone": "ˈreɪnfɒrɪst"
     },
     {
         "name": "wood",
         "trans": [
             "n.森林"
-        ]
+        ],
+        "usphone": "wʊd",
+        "ukphone": "wʊd"
     },
     {
         "name": "farm",
         "trans": [
             "n.农场"
-        ]
+        ],
+        "usphone": "fɑːrm",
+        "ukphone": "fɑːm"
     },
     {
         "name": "lake",
         "trans": [
             "n.湖泊"
-        ]
+        ],
+        "usphone": "leɪk",
+        "ukphone": "leɪk"
     },
     {
         "name": "river",
         "trans": [
             "n.河流"
-        ]
+        ],
+        "usphone": "ˈrɪvər",
+        "ukphone": "ˈrɪvə"
     },
     {
         "name": "field",
         "trans": [
             "n.田地"
-        ]
+        ],
+        "usphone": "fiːld",
+        "ukphone": "fiːld"
     },
     {
         "name": "mountain",
         "trans": [
             "n.山"
-        ]
+        ],
+        "usphone": "ˈmaʊntn",
+        "ukphone": "ˈmaʊntən"
     },
     {
         "name": "sea",
         "trans": [
             "n.海洋"
-        ]
+        ],
+        "usphone": "siː",
+        "ukphone": "siː"
     },
     {
         "name": "airport",
         "trans": [
             "n.机场"
-        ]
+        ],
+        "usphone": "ˈerpɔːrt",
+        "ukphone": "ˈeəpɔːt"
     },
     {
         "name": "city centre",
@@ -4574,37 +5960,49 @@
         "name": "petrol station",
         "trans": [
             "n.加油站"
-        ]
+        ],
+        "usphone": "ˈpetrəl steɪʃn",
+        "ukphone": "ˈpetrəl steɪʃ(ə)n"
     },
     {
         "name": "station",
         "trans": [
             "n.车站"
-        ]
+        ],
+        "usphone": "ˈsteɪʃn",
+        "ukphone": "ˈsteɪʃn"
     },
     {
         "name": "bridge",
         "trans": [
             "n.桥梁"
-        ]
+        ],
+        "usphone": "brɪdʒ",
+        "ukphone": "brɪdʒ"
     },
     {
         "name": "corner",
         "trans": [
             "n.街角"
-        ]
+        ],
+        "usphone": "ˈkɔːrnər",
+        "ukphone": "ˈkɔːnə(r)"
     },
     {
         "name": "playground",
         "trans": [
             "n.操场"
-        ]
+        ],
+        "usphone": "ˈpleɪɡraʊnd",
+        "ukphone": "ˈpleɪɡraʊnd"
     },
     {
         "name": "street",
         "trans": [
             "n.街道"
-        ]
+        ],
+        "usphone": "strit",
+        "ukphone": "striːt"
     },
     {
         "name": "bus station",
@@ -4616,43 +6014,57 @@
         "name": "market",
         "trans": [
             "n.市场"
-        ]
+        ],
+        "usphone": "ˈmɑːrkɪt",
+        "ukphone": "ˈmɑːkɪt"
     },
     {
         "name": "road",
         "trans": [
             "n.道路"
-        ]
+        ],
+        "usphone": "roʊd",
+        "ukphone": "rəʊd"
     },
     {
         "name": "town",
         "trans": [
             "n.城镇"
-        ]
+        ],
+        "usphone": "taʊn",
+        "ukphone": "taʊn"
     },
     {
         "name": "bus stop",
         "trans": [
             "n.公交车站"
-        ]
+        ],
+        "usphone": "ˈbʌs stɒp",
+        "ukphone": "ˈbʌs stɒp"
     },
     {
         "name": "motorway",
         "trans": [
             "n.高速公路"
-        ]
+        ],
+        "usphone": "ˈmoʊtərweɪ",
+        "ukphone": "ˈməʊtəweɪ"
     },
     {
         "name": "roundabout",
         "trans": [
             "n.环形交叉路口"
-        ]
+        ],
+        "usphone": "ˈraʊndəbaʊt",
+        "ukphone": "ˈraʊndəbaʊt"
     },
     {
         "name": "underground",
         "trans": [
             "n.地铁"
-        ]
+        ],
+        "usphone": "ˌʌndərˈɡraʊnd",
+        "ukphone": "ˌʌndəˈɡraʊnd"
     },
     {
         "name": "car park",
@@ -4664,67 +6076,89 @@
         "name": "park",
         "trans": [
             "n.公园"
-        ]
+        ],
+        "usphone": "pɑːrk",
+        "ukphone": "pɑːk"
     },
     {
         "name": "square",
         "trans": [
             "n.广场"
-        ]
+        ],
+        "usphone": "skwer",
+        "ukphone": "skweə(r)"
     },
     {
         "name": "zoo",
         "trans": [
             "n.动物园"
-        ]
+        ],
+        "usphone": "zuː",
+        "ukphone": "zuː"
     },
     {
         "name": "Services",
         "trans": [
             "服务设施"
-        ]
+        ],
+        "usphone": "ˈsɜːrvɪsɪz",
+        "ukphone": "ˈsɜːvɪsɪz"
     },
     {
         "name": "bank",
         "trans": [
             "n.银行"
-        ]
+        ],
+        "usphone": "bæŋk",
+        "ukphone": "bæŋk"
     },
     {
         "name": "doctor",
         "trans": [
             "n.医生"
-        ]
+        ],
+        "usphone": "ˈdɑːktər",
+        "ukphone": "ˈdɒktə"
     },
     {
         "name": "petrol station",
         "trans": [
             "n.加油站"
-        ]
+        ],
+        "usphone": "ˈpetrəl steɪʃn",
+        "ukphone": "ˈpetrəl steɪʃ(ə)n"
     },
     {
         "name": "theatre",
         "trans": [
             "n.剧院"
-        ]
+        ],
+        "usphone": "ˈθiːətər",
+        "ukphone": "ˈθɪətə"
     },
     {
         "name": "cafe",
         "trans": [
             "n.咖啡馆"
-        ]
+        ],
+        "usphone": "kæˈfeɪ",
+        "ukphone": "ˈkæfeɪ"
     },
     {
         "name": "garage",
         "trans": [
             "n.车库"
-        ]
+        ],
+        "usphone": "ɡəˈrɑːʒ",
+        "ukphone": "ˈɡærɑːʒ"
     },
     {
         "name": "post office",
         "trans": [
             "n.邮局"
-        ]
+        ],
+        "usphone": "ˈpost ɔfɪs",
+        "ukphone": "ˈpəust ɔfis"
     },
     {
         "name": "tourist information",
@@ -4736,55 +6170,73 @@
         "name": "cafeteria",
         "trans": [
             "n.自助餐厅"
-        ]
+        ],
+        "usphone": "ˌkæfəˈtɪriə",
+        "ukphone": "ˌkæfəˈtɪəriə"
     },
     {
         "name": "hotel",
         "trans": [
             "n.酒店"
-        ]
+        ],
+        "usphone": "hoʊˈtel",
+        "ukphone": "həʊˈtel"
     },
     {
         "name": "restaurant",
         "trans": [
             "n.餐厅"
-        ]
+        ],
+        "usphone": "ˈrestrɑːnt",
+        "ukphone": "ˈrestrɒnt"
     },
     {
         "name": "cinema",
         "trans": [
             "n.电影院"
-        ]
+        ],
+        "usphone": "ˈsɪnəmə",
+        "ukphone": "ˈsɪnəmə"
     },
     {
         "name": "library",
         "trans": [
             "n.图书馆"
-        ]
+        ],
+        "usphone": "ˈlaɪbreri",
+        "ukphone": "ˈlaɪbrəri"
     },
     {
         "name": "sports centre",
         "trans": [
             "n.体育中心"
-        ]
+        ],
+        "usphone": "spɔrts ˈsɛntər",
+        "ukphone": "spɔːts ˈsɛntə"
     },
     {
         "name": "dentist",
         "trans": [
             "n.牙医"
-        ]
+        ],
+        "usphone": "ˈdentɪst",
+        "ukphone": "ˈdentɪst"
     },
     {
         "name": "museum",
         "trans": [
             "n.博物馆"
-        ]
+        ],
+        "usphone": "mjuˈziːəm",
+        "ukphone": "mjuˈziːəm"
     },
     {
         "name": "swimming pool",
         "trans": [
             "n.游泳池"
-        ]
+        ],
+        "usphone": "ˈswɪmɪŋ puːl",
+        "ukphone": "ˈswɪmɪŋ puːl"
     },
     {
         "name": "ad/advertisement",
@@ -4796,31 +6248,41 @@
         "name": "cheque",
         "trans": [
             "支票"
-        ]
+        ],
+        "usphone": "tʃek",
+        "ukphone": "tʃek"
     },
     {
         "name": "expensive",
         "trans": [
             "昂贵的"
-        ]
+        ],
+        "usphone": "ɪkˈspensɪv",
+        "ukphone": "ɪkˈspensɪv"
     },
     {
         "name": "rent",
         "trans": [
             "租金"
-        ]
+        ],
+        "usphone": "rɛnt",
+        "ukphone": "rent"
     },
     {
         "name": "assistant",
         "trans": [
             "助手"
-        ]
+        ],
+        "usphone": "əˈsɪstənt",
+        "ukphone": "əˈsɪstənt"
     },
     {
         "name": "close",
         "trans": [
             "v.关闭"
-        ]
+        ],
+        "usphone": "kloʊz",
+        "ukphone": "kləʊz"
     },
     {
         "name": "for sale",
@@ -4832,19 +6294,25 @@
         "name": "shop",
         "trans": [
             "商店"
-        ]
+        ],
+        "usphone": "ʃɑːp",
+        "ukphone": "ʃɒp"
     },
     {
         "name": "bill",
         "trans": [
             "账单"
-        ]
+        ],
+        "usphone": "bɪl",
+        "ukphone": "bɪl"
     },
     {
         "name": "closed",
         "trans": [
             "关闭的"
-        ]
+        ],
+        "usphone": "kloʊzd",
+        "ukphone": "kləʊzd"
     },
     {
         "name": "go shopping",
@@ -4856,45 +6324,59 @@
         "name": "shop assistant",
         "trans": [
             "店员"
-        ]
+        ],
+        "usphone": "ˈʃɑːp əsɪstənt",
+        "ukphone": "ˈʃɒp əsɪstənt"
     },
     {
         "name": "bookshop",
         "trans": [
             "书店"
-        ]
+        ],
+        "usphone": "ˈbʊkʃɑːp",
+        "ukphone": "ˈbʊkʃɒp"
     },
     {
         "name": "cost",
         "trans": [
             "n.成本",
             "v.花费"
-        ]
+        ],
+        "usphone": "kɔːst",
+        "ukphone": "kɒst"
     },
     {
         "name": "open",
         "trans": [
             "v.打开",
             "adj.开放的"
-        ]
+        ],
+        "usphone": "ˈoʊpən",
+        "ukphone": "ˈəʊpən"
     },
     {
         "name": "shopper",
         "trans": [
             "购物者"
-        ]
+        ],
+        "usphone": "ˈʃɑːpər",
+        "ukphone": "ˈʃɒpə"
     },
     {
         "name": "buy",
         "trans": [
             "v.购买"
-        ]
+        ],
+        "usphone": "baɪ",
+        "ukphone": "baɪ"
     },
     {
         "name": "credit card",
         "trans": [
             "信用卡"
-        ]
+        ],
+        "usphone": "ˈkrɛdət kɑrd",
+        "ukphone": "ˈkrɛdɪt kɑːd"
     },
     {
         "name": "pay for",
@@ -4906,38 +6388,50 @@
         "name": "shopping",
         "trans": [
             "购物"
-        ]
+        ],
+        "usphone": "ˈʃɑːpɪŋ",
+        "ukphone": "ˈʃɒpɪŋ"
     },
     {
         "name": "cost",
         "trans": [
             "n.成本",
             "v.花费"
-        ]
+        ],
+        "usphone": "kɔːst",
+        "ukphone": "kɒst"
     },
     {
         "name": "customer",
         "trans": [
             "顾客"
-        ]
+        ],
+        "usphone": "ˈkʌstəmər",
+        "ukphone": "ˈkʌstəmə"
     },
     {
         "name": "penny",
         "trans": [
             "便士"
-        ]
+        ],
+        "usphone": "ˈpeni",
+        "ukphone": "ˈpeni"
     },
     {
         "name": "spend",
         "trans": [
             "花费"
-        ]
+        ],
+        "usphone": "spɛnd",
+        "ukphone": "spend"
     },
     {
         "name": "cent",
         "trans": [
             "美分"
-        ]
+        ],
+        "usphone": "sent",
+        "ukphone": "sent"
     },
     {
         "name": "department store",
@@ -4949,56 +6443,74 @@
         "name": "pound",
         "trans": [
             "英镑"
-        ]
+        ],
+        "usphone": "paʊnd",
+        "ukphone": "paʊnd"
     },
     {
         "name": "store",
         "trans": [
             "商店"
-        ]
+        ],
+        "usphone": "stɔːr",
+        "ukphone": "stɔː"
     },
     {
         "name": "change",
         "trans": [
             "n.变化",
             "v.改变"
-        ]
+        ],
+        "usphone": "tʃeɪndʒ",
+        "ukphone": "tʃeɪndʒ"
     },
     {
         "name": "dollar",
         "trans": [
             "美元"
-        ]
+        ],
+        "usphone": "ˈdɑːlər",
+        "ukphone": "ˈdɒlə(r)"
     },
     {
         "name": "price",
         "trans": [
             "价格"
-        ]
+        ],
+        "usphone": "praɪs",
+        "ukphone": "praɪs"
     },
     {
         "name": "supermarket",
         "trans": [
             "超市"
-        ]
+        ],
+        "usphone": "ˈsuːpərmɑːrkɪt",
+        "ukphone": "ˈsuːpəmɑːkɪt"
     },
     {
         "name": "cheap",
         "trans": [
             "便宜的"
-        ]
+        ],
+        "usphone": "tʃiːp",
+        "ukphone": "tʃiːp"
     },
     {
         "name": "euro",
         "trans": [
             "欧元"
-        ]
+        ],
+        "usphone": "ˈjʊroʊ",
+        "ukphone": "ˈjʊərəʊ"
     },
     {
         "name": "receipt",
         "trans": [
             "收据"
-        ]
+        ],
+        "usphone": "rɪˈsiːt",
+        "ukphone": "rɪˈsiːt"
     },
     {
         "name": "try on",
@@ -5010,31 +6522,41 @@
         "name": "ball",
         "trans": [
             "球"
-        ]
+        ],
+        "usphone": "bɔːl",
+        "ukphone": "bɔːl"
     },
     {
         "name": "football",
         "trans": [
             "足球"
-        ]
+        ],
+        "usphone": "ˈfʊtbɔːl",
+        "ukphone": "ˈfʊtbɔːl"
     },
     {
         "name": "riding",
         "trans": [
             "骑马"
-        ]
+        ],
+        "usphone": "ˈraɪdɪŋ",
+        "ukphone": "ˈraɪdɪŋ"
     },
     {
         "name": "swimming",
         "trans": [
             "游泳"
-        ]
+        ],
+        "usphone": "ˈswɪmɪŋ",
+        "ukphone": "ˈswɪmɪŋ"
     },
     {
         "name": "badminton",
         "trans": [
             "羽毛球"
-        ]
+        ],
+        "usphone": "ˈbædmɪntən",
+        "ukphone": "ˈbædmɪntən"
     },
     {
         "name": "football player",
@@ -5046,7 +6568,9 @@
         "name": "rugby",
         "trans": [
             "橄榄球"
-        ]
+        ],
+        "usphone": "ˈrʌɡbi",
+        "ukphone": "ˈrʌɡbi"
     },
     {
         "name": "swimming costume",
@@ -5058,73 +6582,97 @@
         "name": "baseball",
         "trans": [
             "棒球"
-        ]
+        ],
+        "usphone": "ˈbeɪsbɔːl",
+        "ukphone": "ˈbeɪsbɔːl"
     },
     {
         "name": "game",
         "trans": [
             "游戏"
-        ]
+        ],
+        "usphone": "ɡeɪm",
+        "ukphone": "ɡeɪm"
     },
     {
         "name": "run",
         "trans": [
             "v.跑步"
-        ]
+        ],
+        "usphone": "rʌn",
+        "ukphone": "rʌn"
     },
     {
         "name": "swimming pool",
         "trans": [
             "游泳池"
-        ]
+        ],
+        "usphone": "ˈswɪmɪŋ puːl",
+        "ukphone": "ˈswɪmɪŋ puːl"
     },
     {
         "name": "basketball",
         "trans": [
             "篮球"
-        ]
+        ],
+        "usphone": "ˈbæskɪtbɔːl",
+        "ukphone": "ˈbɑːskɪtbɔːl"
     },
     {
         "name": "goal",
         "trans": [
             "目标"
-        ]
+        ],
+        "usphone": "ɡoʊl",
+        "ukphone": "ɡəʊl"
     },
     {
         "name": "sailing",
         "trans": [
             "帆船运动"
-        ]
+        ],
+        "usphone": "ˈseɪlɪŋ",
+        "ukphone": "ˈseɪlɪŋ"
     },
     {
         "name": "swimsuit",
         "trans": [
             "泳衣"
-        ]
+        ],
+        "usphone": "ˈswɪmˌsut",
+        "ukphone": "ˈswɪmsuːt"
     },
     {
         "name": "bat",
         "trans": [
             "球拍"
-        ]
+        ],
+        "usphone": "bæt",
+        "ukphone": "bæt"
     },
     {
         "name": "golf",
         "trans": [
             "高尔夫球"
-        ]
+        ],
+        "usphone": "gɔlf",
+        "ukphone": "gɒlf"
     },
     {
         "name": "sea",
         "trans": [
             "海洋"
-        ]
+        ],
+        "usphone": "siː",
+        "ukphone": "siː"
     },
     {
         "name": "table tennis",
         "trans": [
             "乒乓球"
-        ]
+        ],
+        "usphone": "ˈteɪbəl ˈtɛnəs",
+        "ukphone": "ˈteɪbᵊl ˈtɛnɪs"
     },
     {
         "name": "bathing suit",
@@ -5136,61 +6684,81 @@
         "name": "hockey",
         "trans": [
             "曲棍球"
-        ]
+        ],
+        "usphone": "ˈhɑːki",
+        "ukphone": "ˈhɒki"
     },
     {
         "name": "skate",
         "trans": [
             "v.滑冰"
-        ]
+        ],
+        "usphone": "skeɪt",
+        "ukphone": "skeɪt"
     },
     {
         "name": "team",
         "trans": [
             "团队"
-        ]
+        ],
+        "usphone": "tiːm",
+        "ukphone": "tiːm"
     },
     {
         "name": "beach",
         "trans": [
             "海滩"
-        ]
+        ],
+        "usphone": "biːtʃ",
+        "ukphone": "biːtʃ"
     },
     {
         "name": "kit",
         "trans": [
             "装备"
-        ]
+        ],
+        "usphone": "kɪt",
+        "ukphone": "kɪt"
     },
     {
         "name": "skateboard",
         "trans": [
             "n.滑板"
-        ]
+        ],
+        "usphone": "ˈskeɪtbɔːrd",
+        "ukphone": "ˈskeɪtbɔːd"
     },
     {
         "name": "tennis",
         "trans": [
             "网球"
-        ]
+        ],
+        "usphone": "ˈtenɪs",
+        "ukphone": "ˈtenɪs"
     },
     {
         "name": "bicycle",
         "trans": [
             "自行车"
-        ]
+        ],
+        "usphone": "ˈbaɪsɪkl",
+        "ukphone": "ˈbaɪsɪkl"
     },
     {
         "name": "luck",
         "trans": [
             "运气"
-        ]
+        ],
+        "usphone": "lʌk",
+        "ukphone": "lʌk"
     },
     {
         "name": "ski",
         "trans": [
             "v.滑雪"
-        ]
+        ],
+        "usphone": "skiː",
+        "ukphone": "skiː"
     },
     {
         "name": "tennis player",
@@ -5202,37 +6770,49 @@
         "name": "bike",
         "trans": [
             "自行车"
-        ]
+        ],
+        "usphone": "baɪk",
+        "ukphone": "baɪk"
     },
     {
         "name": "member",
         "trans": [
             "成员"
-        ]
+        ],
+        "usphone": "ˈmembər",
+        "ukphone": "ˈmembə(r)"
     },
     {
         "name": "skiing",
         "trans": [
             "滑雪运动"
-        ]
+        ],
+        "usphone": "ˈskiːɪŋ",
+        "ukphone": "ˈskiːɪŋ"
     },
     {
         "name": "throw",
         "trans": [
             "v.投掷"
-        ]
+        ],
+        "usphone": "θroʊ",
+        "ukphone": "θrəʊ"
     },
     {
         "name": "boat",
         "trans": [
             "船"
-        ]
+        ],
+        "usphone": "boʊt",
+        "ukphone": "bəʊt"
     },
     {
         "name": "play",
         "trans": [
             "v.玩"
-        ]
+        ],
+        "usphone": "pleɪ",
+        "ukphone": "pleɪ"
     },
     {
         "name": "snowboard",
@@ -5244,43 +6824,57 @@
         "name": "ticket",
         "trans": [
             "票"
-        ]
+        ],
+        "usphone": "ˈtɪkɪt",
+        "ukphone": "ˈtɪkɪt"
     },
     {
         "name": "catch",
         "trans": [
             "v.接住"
-        ]
+        ],
+        "usphone": "kætʃ",
+        "ukphone": "kætʃ"
     },
     {
         "name": "player",
         "trans": [
             "运动员"
-        ]
+        ],
+        "usphone": "ˈpleɪər",
+        "ukphone": "ˈpleɪə(r)"
     },
     {
         "name": "snowboarding",
         "trans": [
             "滑雪板运动"
-        ]
+        ],
+        "usphone": "ˈsnoʊbɔːrdɪŋ",
+        "ukphone": "ˈsnəʊbɔːdɪŋ"
     },
     {
         "name": "tired",
         "trans": [
             "疲劳的"
-        ]
+        ],
+        "usphone": "ˈtaɪərd",
+        "ukphone": "ˈtaɪəd"
     },
     {
         "name": "climb",
         "trans": [
             "v.攀爬"
-        ]
+        ],
+        "usphone": "klaɪm",
+        "ukphone": "klaɪm"
     },
     {
         "name": "pool",
         "trans": [
             "n.游泳池"
-        ]
+        ],
+        "usphone": "puːl",
+        "ukphone": "puːl"
     },
     {
         "name": "soccer trainers",
@@ -5292,122 +6886,162 @@
         "name": "club",
         "trans": [
             "俱乐部"
-        ]
+        ],
+        "usphone": "klʌb",
+        "ukphone": "klʌb"
     },
     {
         "name": "practice",
         "trans": [
             "n.练习"
-        ]
+        ],
+        "usphone": "ˈpræktɪs",
+        "ukphone": "ˈpræktɪs"
     },
     {
         "name": "sport",
         "trans": [
             "运动"
-        ]
+        ],
+        "usphone": "spɔrt",
+        "ukphone": "spɔːt"
     },
     {
         "name": "versus",
         "trans": [
             "对"
-        ]
+        ],
+        "usphone": "ˈvɜːrsəs",
+        "ukphone": "ˈvɜːsəs"
     },
     {
         "name": "coach",
         "trans": [
             "n.教练"
-        ]
+        ],
+        "usphone": "koʊtʃ",
+        "ukphone": "kəʊtʃ"
     },
     {
         "name": "practise",
         "trans": [
             "v.练习"
-        ]
+        ],
+        "usphone": "ˈpræktɪs",
+        "ukphone": "ˈpræktɪs"
     },
     {
         "name": "sports centre",
         "trans": [
             "体育中心"
-        ]
+        ],
+        "usphone": "spɔrts ˈsɛntər",
+        "ukphone": "spɔːts ˈsɛntə"
     },
     {
         "name": "volleyball",
         "trans": [
             "排球"
-        ]
+        ],
+        "usphone": "ˈvɑːlibɔːl",
+        "ukphone": "ˈvɒlibɔːl"
     },
     {
         "name": "competition",
         "trans": [
             "比赛"
-        ]
+        ],
+        "usphone": "ˌkɑːmpəˈtɪʃn",
+        "ukphone": "ˌkɒmpəˈtɪʃn"
     },
     {
         "name": "prize",
         "trans": [
             "奖品"
-        ]
+        ],
+        "usphone": "praɪz",
+        "ukphone": "praɪz"
     },
     {
         "name": "stadium",
         "trans": [
             "体育场"
-        ]
+        ],
+        "usphone": "ˈsteɪdiəm",
+        "ukphone": "ˈsteɪdiəm"
     },
     {
         "name": "walk",
         "trans": [
             "v.散步"
-        ]
+        ],
+        "usphone": "wɔːk",
+        "ukphone": "wɔːk"
     },
     {
         "name": "cricket",
         "trans": [
             "板球"
-        ]
+        ],
+        "usphone": "ˈkrɪkɪt",
+        "ukphone": "ˈkrɪkɪt"
     },
     {
         "name": "race",
         "trans": [
             "n. 比赛",
             "v. 竞赛"
-        ]
+        ],
+        "usphone": "reɪs",
+        "ukphone": "reɪs"
     },
     {
         "name": "surf",
         "trans": [
             "冲浪"
-        ]
+        ],
+        "usphone": "sɜːrf",
+        "ukphone": "sɜːf"
     },
     {
         "name": "watch",
         "trans": [
             "v.观看"
-        ]
+        ],
+        "usphone": "wɑːtʃ",
+        "ukphone": "wɒtʃ"
     },
     {
         "name": "cycling",
         "trans": [
             "骑自行车"
-        ]
+        ],
+        "usphone": "ˈsaɪklɪŋ",
+        "ukphone": "ˈsaɪklɪŋ"
     },
     {
         "name": "racket",
         "trans": [
             "球拍"
-        ]
+        ],
+        "usphone": "ˈrækɪt",
+        "ukphone": "ˈrækɪt"
     },
     {
         "name": "surfboard",
         "trans": [
             "冲浪板"
-        ]
+        ],
+        "usphone": "ˈsɜːrfbɔːrd",
+        "ukphone": "ˈsɜːfbɔːd"
     },
     {
         "name": "win",
         "trans": [
             "v.赢得"
-        ]
+        ],
+        "usphone": "wɪn",
+        "ukphone": "wɪn"
     },
     {
         "name": "enter a competition",
@@ -5420,7 +7054,9 @@
         "trans": [
             "n.休息",
             "v.休息"
-        ]
+        ],
+        "usphone": "rɛst",
+        "ukphone": "rest"
     },
     {
         "name": "surfboarding",
@@ -5432,296 +7068,394 @@
         "name": "windsurfing",
         "trans": [
             "帆板运动"
-        ]
+        ],
+        "usphone": "ˈwɪndsɜːrfɪŋ",
+        "ukphone": "ˈwɪndsɜːfɪŋ"
     },
     {
         "name": "fishing",
         "trans": [
             "钓鱼"
-        ]
+        ],
+        "usphone": "ˈfɪʃɪŋ",
+        "ukphone": "ˈfɪʃɪŋ"
     },
     {
         "name": "ride",
         "trans": [
             "n.骑乘",
             "v.骑乘"
-        ]
+        ],
+        "usphone": "raɪd",
+        "ukphone": "raɪd"
     },
     {
         "name": "swim",
         "trans": [
             "游泳"
-        ]
+        ],
+        "usphone": "swɪm",
+        "ukphone": "swɪm"
     },
     {
         "name": "winner",
         "trans": [
             "获胜者"
-        ]
+        ],
+        "usphone": "ˈwɪnər",
+        "ukphone": "ˈwɪnə(r)"
     },
     {
         "name": "air",
         "trans": [
             "空气"
-        ]
+        ],
+        "usphone": "er",
+        "ukphone": "eə"
     },
     {
         "name": "fire",
         "trans": [
             "火"
-        ]
+        ],
+        "usphone": "ˈfaɪər",
+        "ukphone": "ˈfaɪə"
     },
     {
         "name": "moon",
         "trans": [
             "月亮"
-        ]
+        ],
+        "usphone": "muːn",
+        "ukphone": "muːn"
     },
     {
         "name": "spring",
         "trans": [
             "春天"
-        ]
+        ],
+        "usphone": "sprɪŋ",
+        "ukphone": "sprɪŋ"
     },
     {
         "name": "autumn",
         "trans": [
             "秋天"
-        ]
+        ],
+        "usphone": "ˈɔːtəm",
+        "ukphone": "ˈɔːtəm"
     },
     {
         "name": "flower",
         "trans": [
             "花朵"
-        ]
+        ],
+        "usphone": "ˈflaʊər",
+        "ukphone": "ˈflaʊə"
     },
     {
         "name": "mountain",
         "trans": [
             "山"
-        ]
+        ],
+        "usphone": "ˈmaʊntn",
+        "ukphone": "ˈmaʊntən"
     },
     {
         "name": "star",
         "trans": [
             "星星"
-        ]
+        ],
+        "usphone": "stɑr",
+        "ukphone": "stɑː"
     },
     {
         "name": "beach",
         "trans": [
             "海滩"
-        ]
+        ],
+        "usphone": "biːtʃ",
+        "ukphone": "biːtʃ"
     },
     {
         "name": "forest",
         "trans": [
             "森林"
-        ]
+        ],
+        "usphone": "ˈfɔːrɪst",
+        "ukphone": "ˈfɒrɪst"
     },
     {
         "name": "north",
         "trans": [
             "北方"
-        ]
+        ],
+        "usphone": "nɔːrθ",
+        "ukphone": "nɔːθ"
     },
     {
         "name": "summer",
         "trans": [
             "夏天"
-        ]
+        ],
+        "usphone": "ˈsʌmər",
+        "ukphone": "ˈsʌmə"
     },
     {
         "name": "bee",
         "trans": [
             "蜜蜂"
-        ]
+        ],
+        "usphone": "biː",
+        "ukphone": "biː"
     },
     {
         "name": "grass",
         "trans": [
             "草地"
-        ]
+        ],
+        "usphone": "ɡræs",
+        "ukphone": "ɡrɑːs"
     },
     {
         "name": "plant",
         "trans": [
             "植物"
-        ]
+        ],
+        "usphone": "plænt",
+        "ukphone": "plɑːnt"
     },
     {
         "name": "tree",
         "trans": [
             "树木"
-        ]
+        ],
+        "usphone": "triː",
+        "ukphone": "triː"
     },
     {
         "name": "country",
         "trans": [
             "乡村"
-        ]
+        ],
+        "usphone": "ˈkʌntri",
+        "ukphone": "ˈkʌntri"
     },
     {
         "name": "grow",
         "trans": [
             "生长"
-        ]
+        ],
+        "usphone": "ɡroʊ",
+        "ukphone": "ɡrəʊ"
     },
     {
         "name": "rabbit",
         "trans": [
             "兔子"
-        ]
+        ],
+        "usphone": "ˈræbɪt",
+        "ukphone": "ˈræbɪt"
     },
     {
         "name": "water",
         "trans": [
             "水"
-        ]
+        ],
+        "usphone": "ˈwɔːtər",
+        "ukphone": "ˈwɔːtə"
     },
     {
         "name": "countryside",
         "trans": [
             "乡村"
-        ]
+        ],
+        "usphone": "ˈkʌntrisaɪd",
+        "ukphone": "ˈkʌntrisaɪd"
     },
     {
         "name": "hill",
         "trans": [
             "山丘"
-        ]
+        ],
+        "usphone": "hɪl",
+        "ukphone": "hɪl"
     },
     {
         "name": "river",
         "trans": [
             "河流"
-        ]
+        ],
+        "usphone": "ˈrɪvər",
+        "ukphone": "ˈrɪvə"
     },
     {
         "name": "west",
         "trans": [
             "西方"
-        ]
+        ],
+        "usphone": "wɛst",
+        "ukphone": "west"
     },
     {
         "name": "desert",
         "trans": [
             "沙漠"
-        ]
+        ],
+        "usphone": "ˈdezərt",
+        "ukphone": "ˈdezət"
     },
     {
         "name": "hot",
         "trans": [
             "炎热的"
-        ]
+        ],
+        "usphone": "hɑːt",
+        "ukphone": "hɒt"
     },
     {
         "name": "sea",
         "trans": [
             "海洋"
-        ]
+        ],
+        "usphone": "siː",
+        "ukphone": "siː"
     },
     {
         "name": "winter",
         "trans": [
             "冬天"
-        ]
+        ],
+        "usphone": "ˈwɪntər",
+        "ukphone": "ˈwɪntə(r)"
     },
     {
         "name": "east",
         "trans": [
             "东方"
-        ]
+        ],
+        "usphone": "iːst",
+        "ukphone": "iːst"
     },
     {
         "name": "ice",
         "trans": [
             "冰"
-        ]
+        ],
+        "usphone": "aɪs",
+        "ukphone": "aɪs"
     },
     {
         "name": "sky",
         "trans": [
             "天空"
-        ]
+        ],
+        "usphone": "skaɪ",
+        "ukphone": "skaɪ"
     },
     {
         "name": "wood",
         "trans": [
             "树木"
-        ]
+        ],
+        "usphone": "wʊd",
+        "ukphone": "wʊd"
     },
     {
         "name": "explorer",
         "trans": [
             "探险家"
-        ]
+        ],
+        "usphone": "ɪkˈsplɔːrər",
+        "ukphone": "ɪkˈsplɔːrə(r)"
     },
     {
         "name": "island",
         "trans": [
             "岛屿"
-        ]
+        ],
+        "usphone": "ˈaɪlənd",
+        "ukphone": "ˈaɪlənd"
     },
     {
         "name": "south",
         "trans": [
             "南方"
-        ]
+        ],
+        "usphone": "saʊθ",
+        "ukphone": "saʊθ"
     },
     {
         "name": "wool",
         "trans": [
             "羊毛"
-        ]
+        ],
+        "usphone": "wʊl",
+        "ukphone": "wʊl"
     },
     {
         "name": "field",
         "trans": [
             "田野"
-        ]
+        ],
+        "usphone": "fiːld",
+        "ukphone": "fiːld"
     },
     {
         "name": "lake",
         "trans": [
             "湖泊"
-        ]
+        ],
+        "usphone": "leɪk",
+        "ukphone": "leɪk"
     },
     {
         "name": "space",
         "trans": [
             "太空"
-        ]
+        ],
+        "usphone": "speɪs",
+        "ukphone": "speɪs"
     },
     {
         "name": "world",
         "trans": [
             "世界"
-        ]
+        ],
+        "usphone": "wɜːrld",
+        "ukphone": "wɜːld"
     },
     {
         "name": "afternoon",
         "trans": [
             "下午"
-        ]
+        ],
+        "usphone": "ˌæftərˈnuːn",
+        "ukphone": "ˌɑːftəˈnuːn"
     },
     {
         "name": "evening",
         "trans": [
             "晚上"
-        ]
+        ],
+        "usphone": "ˈiːvnɪŋ",
+        "ukphone": "ˈiːvnɪŋ"
     },
     {
         "name": "morning",
         "trans": [
             "早上"
-        ]
+        ],
+        "usphone": "ˈmɔːrnɪŋ",
+        "ukphone": "ˈmɔːnɪŋ"
     },
     {
         "name": "tonight",
         "trans": [
             "今晚"
-        ]
+        ],
+        "usphone": "təˈnaɪt",
+        "ukphone": "təˈnaɪt"
     },
     {
         "name": "a.m./p.m.",
@@ -5740,133 +7474,177 @@
         "name": "night",
         "trans": [
             "夜晚"
-        ]
+        ],
+        "usphone": "naɪt",
+        "ukphone": "naɪt"
     },
     {
         "name": "week",
         "trans": [
             "周"
-        ]
+        ],
+        "usphone": "wiːk",
+        "ukphone": "wiːk"
     },
     {
         "name": "appointment",
         "trans": [
             "约会"
-        ]
+        ],
+        "usphone": "əˈpɔɪntmənt",
+        "ukphone": "əˈpɔɪntmənt"
     },
     {
         "name": "holidays",
         "trans": [
             "假期"
-        ]
+        ],
+        "usphone": "ˈhɑːlədeɪz",
+        "ukphone": "'hɒlədeɪz"
     },
     {
         "name": "noon",
         "trans": [
             "中午"
-        ]
+        ],
+        "usphone": "nuːn",
+        "ukphone": "nuːn"
     },
     {
         "name": "weekday",
         "trans": [
             "工作日"
-        ]
+        ],
+        "usphone": "ˈwiːkdeɪ",
+        "ukphone": "ˈwiːkdeɪ"
     },
     {
         "name": "autumn",
         "trans": [
             "秋天"
-        ]
+        ],
+        "usphone": "ˈɔːtəm",
+        "ukphone": "ˈɔːtəm"
     },
     {
         "name": "hour",
         "trans": [
             "小时"
-        ]
+        ],
+        "usphone": "ˈaʊər",
+        "ukphone": "ˈaʊə"
     },
     {
         "name": "o'clock",
         "trans": [
             "点钟"
-        ]
+        ],
+        "usphone": "əˈklɑːk",
+        "ukphone": "əˈklɒk"
     },
     {
         "name": "weekend",
         "trans": [
             "周末"
-        ]
+        ],
+        "usphone": "ˈwiːkend",
+        "ukphone": "ˌwiːkˈend"
     },
     {
         "name": "birthday",
         "trans": [
             "生日"
-        ]
+        ],
+        "usphone": "ˈbɜːrθdeɪ",
+        "ukphone": "ˈbɜːθdeɪ"
     },
     {
         "name": "January",
         "trans": [
             "一月"
-        ]
+        ],
+        "usphone": "ˈdʒænjueri",
+        "ukphone": "ˈdʒænjuəri"
     },
     {
         "name": "December",
         "trans": [
             "十二月"
-        ]
+        ],
+        "usphone": "dɪˈsembər",
+        "ukphone": "dɪˈsembə(r)"
     },
     {
         "name": "past",
         "trans": [
             "过去"
-        ]
+        ],
+        "usphone": "pæst",
+        "ukphone": "pɑːst"
     },
     {
         "name": "weekly",
         "trans": [
             "每周的"
-        ]
+        ],
+        "usphone": "ˈwiːkli",
+        "ukphone": "ˈwiːkli"
     },
     {
         "name": "calendar",
         "trans": [
             "日历"
-        ]
+        ],
+        "usphone": "ˈkælɪndər",
+        "ukphone": "ˈkælɪndə"
     },
     {
         "name": "meeting",
         "trans": [
             "会议"
-        ]
+        ],
+        "usphone": "ˈmiːtɪŋ",
+        "ukphone": "ˈmiːtɪŋ"
     },
     {
         "name": "quarter",
         "trans": [
             "一刻钟，四分之一"
-        ]
+        ],
+        "usphone": "ˈkwɔːrtər",
+        "ukphone": "ˈkwɔːtə"
     },
     {
         "name": "winter",
         "trans": [
             "冬天"
-        ]
+        ],
+        "usphone": "ˈwɪntər",
+        "ukphone": "ˈwɪntə(r)"
     },
     {
         "name": "century",
         "trans": [
             "世纪"
-        ]
+        ],
+        "usphone": "ˈsentʃəri",
+        "ukphone": "ˈsentʃəri"
     },
     {
         "name": "midnight",
         "trans": [
             "午夜"
-        ]
+        ],
+        "usphone": "ˈmɪdnaɪt",
+        "ukphone": "ˈmɪdnaɪt"
     },
     {
         "name": "second",
         "trans": [
             "秒"
-        ]
+        ],
+        "usphone": "ˈsekənd",
+        "ukphone": "ˈsekənd"
     },
     {
         "name": "working hours",
@@ -5878,109 +7656,145 @@
         "name": "clock",
         "trans": [
             "时钟"
-        ]
+        ],
+        "usphone": "klɑːk",
+        "ukphone": "klɒk"
     },
     {
         "name": "minute",
         "trans": [
             "分钟"
-        ]
+        ],
+        "usphone": "ˈmɪnɪt",
+        "ukphone": "ˈmɪnɪt"
     },
     {
         "name": "spring",
         "trans": [
             "春天"
-        ]
+        ],
+        "usphone": "sprɪŋ",
+        "ukphone": "sprɪŋ"
     },
     {
         "name": "year",
         "trans": [
             "年"
-        ]
+        ],
+        "usphone": "jɪr",
+        "ukphone": "jɪə"
     },
     {
         "name": "daily",
         "trans": [
             "每日的"
-        ]
+        ],
+        "usphone": "ˈdeɪli",
+        "ukphone": "ˈdeɪli"
     },
     {
         "name": "moment",
         "trans": [
             "瞬间"
-        ]
+        ],
+        "usphone": "ˈmoʊmənt",
+        "ukphone": "ˈməʊmənt"
     },
     {
         "name": "summer",
         "trans": [
             "夏天"
-        ]
+        ],
+        "usphone": "ˈsʌmər",
+        "ukphone": "ˈsʌmə"
     },
     {
         "name": "yesterday",
         "trans": [
             "昨天"
-        ]
+        ],
+        "usphone": "ˈjestərdeɪ",
+        "ukphone": "ˈjestədeɪ"
     },
     {
         "name": "date",
         "trans": [
             "日期"
-        ]
+        ],
+        "usphone": "deɪt",
+        "ukphone": "deɪt"
     },
     {
         "name": "Monday",
         "trans": [
             "星期一"
-        ]
+        ],
+        "usphone": "ˈmʌndeɪ",
+        "ukphone": "ˈmʌndeɪ"
     },
     {
         "name": "Sunday",
         "trans": [
             "星期日"
-        ]
+        ],
+        "usphone": "ˈsʌndeɪ",
+        "ukphone": "ˈsʌndeɪ"
     },
     {
         "name": "time",
         "trans": [
             "时间"
-        ]
+        ],
+        "usphone": "taɪm",
+        "ukphone": "taɪm"
     },
     {
         "name": "day",
         "trans": [
             "日"
-        ]
+        ],
+        "usphone": "deɪ",
+        "ukphone": "deɪ"
     },
     {
         "name": "month",
         "trans": [
             "月份"
-        ]
+        ],
+        "usphone": "mʌnθ",
+        "ukphone": "mʌnθ"
     },
     {
         "name": "today",
         "trans": [
             "今天"
-        ]
+        ],
+        "usphone": "təˈdeɪ",
+        "ukphone": "təˈdeɪ"
     },
     {
         "name": "diary",
         "trans": [
             "日记"
-        ]
+        ],
+        "usphone": "ˈdaɪəri",
+        "ukphone": "ˈdaɪəri"
     },
     {
         "name": "monthly",
         "trans": [
             "每月的"
-        ]
+        ],
+        "usphone": "ˈmʌnθli",
+        "ukphone": "ˈmʌnθli"
     },
     {
         "name": "tomorrow",
         "trans": [
             "明天"
-        ]
+        ],
+        "usphone": "təˈmɑːroʊ",
+        "ukphone": "təˈmɒrəʊ"
     },
     {
         "name": "aero plane",
@@ -5992,133 +7806,177 @@
         "name": "explorer",
         "trans": [
             "探险家"
-        ]
+        ],
+        "usphone": "ɪkˈsplɔːrər",
+        "ukphone": "ɪkˈsplɔːrə(r)"
     },
     {
         "name": "park",
         "trans": [
             "v.停放"
-        ]
+        ],
+        "usphone": "pɑːrk",
+        "ukphone": "pɑːk"
     },
     {
         "name": "street",
         "trans": [
             "街道"
-        ]
+        ],
+        "usphone": "strit",
+        "ukphone": "striːt"
     },
     {
         "name": "airport",
         "trans": [
             "机场"
-        ]
+        ],
+        "usphone": "ˈerpɔːrt",
+        "ukphone": "ˈeəpɔːt"
     },
     {
         "name": "far",
         "trans": [
             "远的"
-        ]
+        ],
+        "usphone": "fɑr",
+        "ukphone": "fɑː"
     },
     {
         "name": "passenger",
         "trans": [
             "乘客"
-        ]
+        ],
+        "usphone": "ˈpæsɪndʒər",
+        "ukphone": "ˈpæsɪndʒə(r)"
     },
     {
         "name": "suitcase",
         "trans": [
             "手提箱"
-        ]
+        ],
+        "usphone": "ˈsuːtkeɪs",
+        "ukphone": "ˈsuːtkeɪs"
     },
     {
         "name": "ambulance",
         "trans": [
             "救护车"
-        ]
+        ],
+        "usphone": "ˈæmbjələns",
+        "ukphone": "ˈæmbjələns"
     },
     {
         "name": "flight",
         "trans": [
             "航班"
-        ]
+        ],
+        "usphone": "flaɪt",
+        "ukphone": "flaɪt"
     },
     {
         "name": "passport",
         "trans": [
             "护照"
-        ]
+        ],
+        "usphone": "ˈpæspɔːrt",
+        "ukphone": "ˈpɑːspɔːt"
     },
     {
         "name": "taxi",
         "trans": [
             "出租车"
-        ]
+        ],
+        "usphone": "ˈtæksi",
+        "ukphone": "ˈtæksi"
     },
     {
         "name": "backpack",
         "trans": [
             "背包"
-        ]
+        ],
+        "usphone": "ˈbækpæk",
+        "ukphone": "ˈbækpæk"
     },
     {
         "name": "fly",
         "trans": [
             "飞行"
-        ]
+        ],
+        "usphone": "flaɪ",
+        "ukphone": "flaɪ"
     },
     {
         "name": "petrol",
         "trans": [
             "汽油"
-        ]
+        ],
+        "usphone": "ˈpetrəl",
+        "ukphone": "ˈpetrəl"
     },
     {
         "name": "ticket",
         "trans": [
             "票"
-        ]
+        ],
+        "usphone": "ˈtɪkɪt",
+        "ukphone": "ˈtɪkɪt"
     },
     {
         "name": "boat",
         "trans": [
             "船"
-        ]
+        ],
+        "usphone": "boʊt",
+        "ukphone": "bəʊt"
     },
     {
         "name": "garage",
         "trans": [
             "车库"
-        ]
+        ],
+        "usphone": "ɡəˈrɑːʒ",
+        "ukphone": "ˈɡærɑːʒ"
     },
     {
         "name": "petrol station",
         "trans": [
             "加油站"
-        ]
+        ],
+        "usphone": "ˈpetrəl steɪʃn",
+        "ukphone": "ˈpetrəl steɪʃ(ə)n"
     },
     {
         "name": "tour",
         "trans": [
             "n.旅行"
-        ]
+        ],
+        "usphone": "tʊr",
+        "ukphone": "tʊə"
     },
     {
         "name": "bridge",
         "trans": [
             "桥梁"
-        ]
+        ],
+        "usphone": "brɪdʒ",
+        "ukphone": "brɪdʒ"
     },
     {
         "name": "helicopter",
         "trans": [
             "直升机"
-        ]
+        ],
+        "usphone": "ˈhelɪkɑːptər",
+        "ukphone": "ˈhelɪkɒptə(r)"
     },
     {
         "name": "pilot",
         "trans": [
             "飞行员"
-        ]
+        ],
+        "usphone": "ˈpaɪlət",
+        "ukphone": "ˈpaɪlət"
     },
     {
         "name": "tour guide",
@@ -6130,25 +7988,33 @@
         "name": "bus",
         "trans": [
             "公共汽车"
-        ]
+        ],
+        "usphone": "bʌs",
+        "ukphone": "bʌs"
     },
     {
         "name": "journey",
         "trans": [
             "旅行"
-        ]
+        ],
+        "usphone": "ˈdʒɜːrni",
+        "ukphone": "ˈdʒɜːni"
     },
     {
         "name": "platform",
         "trans": [
             "站台"
-        ]
+        ],
+        "usphone": "ˈplætfɔːrm",
+        "ukphone": "ˈplætfɔːm"
     },
     {
         "name": "tourist",
         "trans": [
             "游客"
-        ]
+        ],
+        "usphone": "ˈtʊrɪst",
+        "ukphone": "ˈtʊərɪst"
     },
     {
         "name": "bus station",
@@ -6160,13 +8026,17 @@
         "name": "leave",
         "trans": [
             "离开"
-        ]
+        ],
+        "usphone": "liːv",
+        "ukphone": "liːv"
     },
     {
         "name": "railway",
         "trans": [
             "铁路"
-        ]
+        ],
+        "usphone": "ˈreɪlweɪ",
+        "ukphone": "ˈreɪlweɪ"
     },
     {
         "name": "tourist information centre",
@@ -6178,147 +8048,195 @@
         "name": "bus stop",
         "trans": [
             "公交车站"
-        ]
+        ],
+        "usphone": "ˈbʌs stɒp",
+        "ukphone": "ˈbʌs stɒp"
     },
     {
         "name": "left",
         "trans": [
             "左边"
-        ]
+        ],
+        "usphone": "lɛft",
+        "ukphone": "left"
     },
     {
         "name": "repair",
         "trans": [
             "v.修理"
-        ]
+        ],
+        "usphone": "rɪˈper",
+        "ukphone": "rɪˈpeə"
     },
     {
         "name": "traffic",
         "trans": [
             "交通"
-        ]
+        ],
+        "usphone": "ˈtræfɪk",
+        "ukphone": "ˈtræfɪk"
     },
     {
         "name": "car",
         "trans": [
             "汽车"
-        ]
+        ],
+        "usphone": "kɑr",
+        "ukphone": "kɑː"
     },
     {
         "name": "light",
         "trans": [
             "灯光"
-        ]
+        ],
+        "usphone": "laɪt",
+        "ukphone": "laɪt"
     },
     {
         "name": "return",
         "trans": [
             "n.返回",
             "v.返回"
-        ]
+        ],
+        "usphone": "rɪˈtɜːrn",
+        "ukphone": "rɪˈtɜːn"
     },
     {
         "name": "traffic light",
         "trans": [
             "红绿灯"
-        ]
+        ],
+        "usphone": "ˈtræfɪk laɪt",
+        "ukphone": "'træfɪk'laɪt"
     },
     {
         "name": "case",
         "trans": [
             "箱子"
-        ]
+        ],
+        "usphone": "keɪs",
+        "ukphone": "keɪs"
     },
     {
         "name": "luggage",
         "trans": [
             "行李"
-        ]
+        ],
+        "usphone": "ˈlʌɡɪdʒ",
+        "ukphone": "ˈlʌɡɪdʒ"
     },
     {
         "name": "ride",
         "trans": [
             "乘坐"
-        ]
+        ],
+        "usphone": "raɪd",
+        "ukphone": "raɪd"
     },
     {
         "name": "train",
         "trans": [
             "火车"
-        ]
+        ],
+        "usphone": "treɪn",
+        "ukphone": "treɪn"
     },
     {
         "name": "coach",
         "trans": [
             "长途汽车"
-        ]
+        ],
+        "usphone": "koʊtʃ",
+        "ukphone": "kəʊtʃ"
     },
     {
         "name": "machine",
         "trans": [
             "机器"
-        ]
+        ],
+        "usphone": "məˈʃiːn",
+        "ukphone": "məˈʃiːn"
     },
     {
         "name": "right",
         "trans": [
             "右边"
-        ]
+        ],
+        "usphone": "raɪt",
+        "ukphone": "raɪt"
     },
     {
         "name": "tram",
         "trans": [
             "有轨电车"
-        ]
+        ],
+        "usphone": "træm",
+        "ukphone": "træm"
     },
     {
         "name": "country",
         "trans": [
             "国家"
-        ]
+        ],
+        "usphone": "ˈkʌntri",
+        "ukphone": "ˈkʌntri"
     },
     {
         "name": "map",
         "trans": [
             "地图"
-        ]
+        ],
+        "usphone": "mæp",
+        "ukphone": "mæp"
     },
     {
         "name": "road",
         "trans": [
             "道路"
-        ]
+        ],
+        "usphone": "roʊd",
+        "ukphone": "rəʊd"
     },
     {
         "name": "travel",
         "trans": [
             "旅行"
-        ]
+        ],
+        "usphone": "ˈtrævl",
+        "ukphone": "ˈtrævl"
     },
     {
         "name": "delay",
         "trans": [
             "n.延迟",
             "v.延迟"
-        ]
+        ],
+        "usphone": "dɪˈleɪ",
+        "ukphone": "dɪˈleɪ"
     },
     {
         "name": "mechanic",
         "trans": [
             "机械师"
-        ]
+        ],
+        "usphone": "məˈkænɪk",
+        "ukphone": "məˈkænɪk"
     },
     {
         "name": "roundabout",
         "trans": [
             "环岛"
-        ]
+        ],
+        "usphone": "ˈraʊndəbaʊt",
+        "ukphone": "ˈraʊndəbaʊt"
     },
     {
         "name": "trip",
         "trans": [
             "旅行"
-        ]
+        ],
+        "usphone": "trɪp",
+        "ukphone": "trɪp"
     },
     {
         "name": "delayed",
@@ -6330,73 +8248,97 @@
         "name": "mirror",
         "trans": [
             "镜子"
-        ]
+        ],
+        "usphone": "ˈmɪrər",
+        "ukphone": "ˈmɪrə(r)"
     },
     {
         "name": "sailing",
         "trans": [
             "航行"
-        ]
+        ],
+        "usphone": "ˈseɪlɪŋ",
+        "ukphone": "ˈseɪlɪŋ"
     },
     {
         "name": "tyre",
         "trans": [
             "轮胎"
-        ]
+        ],
+        "usphone": "ˈtaɪər",
+        "ukphone": "ˈtaɪə(r)"
     },
     {
         "name": "drive",
         "trans": [
             "驾驶"
-        ]
+        ],
+        "usphone": "draɪv",
+        "ukphone": "draɪv"
     },
     {
         "name": "miss",
         "trans": [
             "v.错过"
-        ]
+        ],
+        "usphone": "mɪs",
+        "ukphone": "mɪs"
     },
     {
         "name": "seat",
         "trans": [
             "座位"
-        ]
+        ],
+        "usphone": "siːt",
+        "ukphone": "siːt"
     },
     {
         "name": "underground",
         "trans": [
             "n.地铁"
-        ]
+        ],
+        "usphone": "ˌʌndərˈɡraʊnd",
+        "ukphone": "ˌʌndəˈɡraʊnd"
     },
     {
         "name": "driver",
         "trans": [
             "司机"
-        ]
+        ],
+        "usphone": "ˈdraɪvər",
+        "ukphone": "ˈdraɪvə"
     },
     {
         "name": "motorbike",
         "trans": [
             "摩托车"
-        ]
+        ],
+        "usphone": "ˈmoʊtərbaɪk",
+        "ukphone": "ˈməʊtəbaɪk"
     },
     {
         "name": "ship",
         "trans": [
             "船"
-        ]
+        ],
+        "usphone": "ʃɪp",
+        "ukphone": "ʃɪp"
     },
     {
         "name": "visit",
         "trans": [
             "访问"
-        ]
+        ],
+        "usphone": "ˈvɪzɪt",
+        "ukphone": "ˈvɪzɪt"
     },
     {
         "name": "driving licence",
         "trans": [
             "驾驶执照"
-        ]
+        ],
+        "usphone": "ˈdraɪvɪŋ laɪsns",
+        "ukphone": "ˈdraɪvɪŋ laɪs(ə)ns"
     },
     {
         "name": "driver's licence",
@@ -6408,55 +8350,73 @@
         "name": "motorway",
         "trans": [
             "高速公路"
-        ]
+        ],
+        "usphone": "ˈmoʊtərweɪ",
+        "ukphone": "ˈməʊtəweɪ"
     },
     {
         "name": "station",
         "trans": [
             "车站"
-        ]
+        ],
+        "usphone": "ˈsteɪʃn",
+        "ukphone": "ˈsteɪʃn"
     },
     {
         "name": "visitor",
         "trans": [
             "访客"
-        ]
+        ],
+        "usphone": "ˈvɪzɪtər",
+        "ukphone": "ˈvɪzɪtə(r)"
     },
     {
         "name": "engine",
         "trans": [
             "引擎"
-        ]
+        ],
+        "usphone": "ˈendʒɪn",
+        "ukphone": "ˈendʒɪn"
     },
     {
         "name": "move",
         "trans": [
             "移动"
-        ]
+        ],
+        "usphone": "muːv",
+        "ukphone": "muːv"
     },
     {
         "name": "stop",
         "trans": [
             "停止"
-        ]
+        ],
+        "usphone": "stɑːp",
+        "ukphone": "stɒp"
     },
     {
         "name": "way",
         "trans": [
             "n.路线"
-        ]
+        ],
+        "usphone": "weɪ",
+        "ukphone": "weɪ"
     },
     {
         "name": "engineer",
         "trans": [
             "工程师"
-        ]
+        ],
+        "usphone": "ˌendʒɪˈnɪr",
+        "ukphone": "ˌendʒɪˈnɪə"
     },
     {
         "name": "oil",
         "trans": [
             "油"
-        ]
+        ],
+        "usphone": "ɔɪl",
+        "ukphone": "ɔɪl"
     },
     {
         "name": "straight on",
@@ -6468,266 +8428,354 @@
         "name": "wheel",
         "trans": [
             "车轮"
-        ]
+        ],
+        "usphone": "wiːl",
+        "ukphone": "wiːl"
     },
     {
         "name": "window",
         "trans": [
             "窗户"
-        ]
+        ],
+        "usphone": "ˈwɪndoʊ",
+        "ukphone": "ˈwɪndəʊ"
     },
     {
         "name": "cloud",
         "trans": [
             "云"
-        ]
+        ],
+        "usphone": "klaʊd",
+        "ukphone": "klaʊd"
     },
     {
         "name": "hot",
         "trans": [
             "炎热的"
-        ]
+        ],
+        "usphone": "hɑːt",
+        "ukphone": "hɒt"
     },
     {
         "name": "sun",
         "trans": [
             "太阳"
-        ]
+        ],
+        "usphone": "sʌn",
+        "ukphone": "sʌn"
     },
     {
         "name": "wet",
         "trans": [
             "潮湿的"
-        ]
+        ],
+        "usphone": "wɛt",
+        "ukphone": "wet"
     },
     {
         "name": "cloudy",
         "trans": [
             "多云的"
-        ]
+        ],
+        "usphone": "ˈklaʊdi",
+        "ukphone": "ˈklaʊdi"
     },
     {
         "name": "ice",
         "trans": [
             "冰"
-        ]
+        ],
+        "usphone": "aɪs",
+        "ukphone": "aɪs"
     },
     {
         "name": "sunny",
         "trans": [
             "晴朗的"
-        ]
+        ],
+        "usphone": "ˈsʌni",
+        "ukphone": "ˈsʌni"
     },
     {
         "name": "wind",
         "trans": [
             "风"
-        ]
+        ],
+        "usphone": "wɪnd",
+        "ukphone": "wɪnd"
     },
     {
         "name": "cold",
         "trans": [
             "寒冷的"
-        ]
+        ],
+        "usphone": "koʊld",
+        "ukphone": "kəʊld"
     },
     {
         "name": "rain",
         "trans": [
             "雨"
-        ]
+        ],
+        "usphone": "reɪn",
+        "ukphone": "reɪn"
     },
     {
         "name": "thunderstorm",
         "trans": [
             "雷雨"
-        ]
+        ],
+        "usphone": "ˈθʌndərstɔːrm",
+        "ukphone": "ˈθʌndəstɔːm"
     },
     {
         "name": "windy",
         "trans": [
             "多风的"
-        ]
+        ],
+        "usphone": "ˈwɪndi",
+        "ukphone": "ˈwɪndi"
     },
     {
         "name": "fog",
         "trans": [
             "雾"
-        ]
+        ],
+        "usphone": "fɔɡ",
+        "ukphone": "fɒg"
     },
     {
         "name": "snow",
         "trans": [
             "雪"
-        ]
+        ],
+        "usphone": "snoʊ",
+        "ukphone": "snəʊ"
     },
     {
         "name": "warm",
         "trans": [
             "温暖的"
-        ]
+        ],
+        "usphone": "wɔːrm",
+        "ukphone": "wɔːm"
     },
     {
         "name": "foggy",
         "trans": [
             "多雾的"
-        ]
+        ],
+        "usphone": "ˈfɑːɡi",
+        "ukphone": "ˈfɒɡi"
     },
     {
         "name": "storm",
         "trans": [
             "风暴"
-        ]
+        ],
+        "usphone": "stɔrm",
+        "ukphone": "stɔːm"
     },
     {
         "name": "weather",
         "trans": [
             "天气"
-        ]
+        ],
+        "usphone": "ˈweðər",
+        "ukphone": "ˈweðə"
     },
     {
         "name": "actor",
         "trans": [
             "演员"
-        ]
+        ],
+        "usphone": "ˈæktər",
+        "ukphone": "ˈæktə(r)"
     },
     {
         "name": "diploma",
         "trans": [
             "文凭"
-        ]
+        ],
+        "usphone": "dɪˈploʊmə",
+        "ukphone": "dɪˈpləʊmə"
     },
     {
         "name": "journalist",
         "trans": [
             "记者"
-        ]
+        ],
+        "usphone": "ˈdʒɜːrnəlɪst",
+        "ukphone": "ˈdʒɜːnəlɪst"
     },
     {
         "name": "secretary",
         "trans": [
             "秘书"
-        ]
+        ],
+        "usphone": "ˈsekrəteri",
+        "ukphone": "ˈsekrətri"
     },
     {
         "name": "artist",
         "trans": [
             "艺术家"
-        ]
+        ],
+        "usphone": "ˈɑːrtɪst",
+        "ukphone": "ˈɑːtɪst"
     },
     {
         "name": "doctor",
         "trans": [
             "医生"
-        ]
+        ],
+        "usphone": "ˈdɑːktər",
+        "ukphone": "ˈdɒktə"
     },
     {
         "name": "king",
         "trans": [
             "国王"
-        ]
+        ],
+        "usphone": "kɪŋ",
+        "ukphone": "kɪŋ"
     },
     {
         "name": "shop assistant",
         "trans": [
             "店员"
-        ]
+        ],
+        "usphone": "ˈʃɑːp əsɪstənt",
+        "ukphone": "ˈʃɒp əsɪstənt"
     },
     {
         "name": "boss",
         "trans": [
             "老板"
-        ]
+        ],
+        "usphone": "bɔːs",
+        "ukphone": "bɒs"
     },
     {
         "name": "Dr",
         "trans": [
             "博士"
-        ]
+        ],
+        "usphone": "ˈdɑːktər",
+        "ukphone": "ˈdɒktə"
     },
     {
         "name": "letter",
         "trans": [
             "信"
-        ]
+        ],
+        "usphone": "ˈletər",
+        "ukphone": "ˈletə"
     },
     {
         "name": "shopper",
         "trans": [
             "购物者"
-        ]
+        ],
+        "usphone": "ˈʃɑːpər",
+        "ukphone": "ˈʃɒpə"
     },
     {
         "name": "break",
         "trans": [
             "n.休息"
-        ]
+        ],
+        "usphone": "breɪk",
+        "ukphone": "breɪk"
     },
     {
         "name": "driver",
         "trans": [
             "司机"
-        ]
+        ],
+        "usphone": "ˈdraɪvər",
+        "ukphone": "ˈdraɪvə"
     },
     {
         "name": "manager",
         "trans": [
             "经理"
-        ]
+        ],
+        "usphone": "ˈmænɪdʒər",
+        "ukphone": "ˈmænɪdʒə(r)"
     },
     {
         "name": "singer",
         "trans": [
             "歌手"
-        ]
+        ],
+        "usphone": "ˈsɪŋər",
+        "ukphone": "ˈsɪŋə(r)"
     },
     {
         "name": "business",
         "trans": [
             "商业"
-        ]
+        ],
+        "usphone": "ˈbɪznəs",
+        "ukphone": "ˈbɪznəs"
     },
     {
         "name": "earn",
         "trans": [
             "赚取"
-        ]
+        ],
+        "usphone": "ɜːrn",
+        "ukphone": "ɜːn"
     },
     {
         "name": "mechanic",
         "trans": [
             "机械师"
-        ]
+        ],
+        "usphone": "məˈkænɪk",
+        "ukphone": "məˈkænɪk"
     },
     {
         "name": "staff",
         "trans": [
             "员工"
-        ]
+        ],
+        "usphone": "stæf",
+        "ukphone": "stæf"
     },
     {
         "name": "businessman",
         "trans": [
             "商人"
-        ]
+        ],
+        "usphone": "ˈbɪznəsmæn",
+        "ukphone": "ˈbɪznəsmæn"
     },
     {
         "name": "email",
         "trans": [
             "n.电子邮件",
             "v.发送电子邮件"
-        ]
+        ],
+        "usphone": "ˈiːmeɪl",
+        "ukphone": "ˈiːmeɪl"
     },
     {
         "name": "meeting",
         "trans": [
             "会议"
-        ]
+        ],
+        "usphone": "ˈmiːtɪŋ",
+        "ukphone": "ˈmiːtɪŋ"
     },
     {
         "name": "student",
         "trans": [
             "学生"
-        ]
+        ],
+        "usphone": "ˈstuːdnt",
+        "ukphone": "ˈstjuːdnt"
     },
     {
         "name": "businesswoman",
@@ -6739,37 +8787,49 @@
         "name": "engineer",
         "trans": [
             "工程师"
-        ]
+        ],
+        "usphone": "ˌendʒɪˈnɪr",
+        "ukphone": "ˌendʒɪˈnɪə"
     },
     {
         "name": "message",
         "trans": [
             "消息"
-        ]
+        ],
+        "usphone": "ˈmesɪdʒ",
+        "ukphone": "ˈmesɪdʒ"
     },
     {
         "name": "teacher",
         "trans": [
             "教师"
-        ]
+        ],
+        "usphone": "ˈtiːtʃər",
+        "ukphone": "ˈtiːtʃə(r)"
     },
     {
         "name": "chemist",
         "trans": [
             "化学家"
-        ]
+        ],
+        "usphone": "ˈkemɪst",
+        "ukphone": "ˈkemɪst"
     },
     {
         "name": "explorer",
         "trans": [
             "探险家"
-        ]
+        ],
+        "usphone": "ɪkˈsplɔːrər",
+        "ukphone": "ɪkˈsplɔːrə(r)"
     },
     {
         "name": "musician",
         "trans": [
             "音乐家"
-        ]
+        ],
+        "usphone": "mjuˈzɪʃn",
+        "ukphone": "mjuˈzɪʃn"
     },
     {
         "name": "tennis player",
@@ -6781,19 +8841,25 @@
         "name": "cleaner",
         "trans": [
             "清洁工"
-        ]
+        ],
+        "usphone": "ˈkliːnər",
+        "ukphone": "ˈkliːnə"
     },
     {
         "name": "factory",
         "trans": [
             "工厂"
-        ]
+        ],
+        "usphone": "ˈfæktri",
+        "ukphone": "ˈfæktri"
     },
     {
         "name": "nurse",
         "trans": [
             "护士"
-        ]
+        ],
+        "usphone": "nɜːrs",
+        "ukphone": "nɜːs"
     },
     {
         "name": "tour guide",
@@ -6805,86 +8871,114 @@
         "name": "coach",
         "trans": [
             "n.教练"
-        ]
+        ],
+        "usphone": "koʊtʃ",
+        "ukphone": "kəʊtʃ"
     },
     {
         "name": "farm",
         "trans": [
             "农场"
-        ]
+        ],
+        "usphone": "fɑːrm",
+        "ukphone": "fɑːm"
     },
     {
         "name": "occupation",
         "trans": [
             "职业"
-        ]
+        ],
+        "usphone": "ˌɑːkjuˈpeɪʃn",
+        "ukphone": "ˌɒkjuˈpeɪʃn"
     },
     {
         "name": "uniform",
         "trans": [
             "制服"
-        ]
+        ],
+        "usphone": "ˈjuːnɪfɔːrm",
+        "ukphone": "ˈjuːnɪfɔːm"
     },
     {
         "name": "company",
         "trans": [
             "公司"
-        ]
+        ],
+        "usphone": "ˈkʌmpəni",
+        "ukphone": "ˈkʌmpəni"
     },
     {
         "name": "farmer",
         "trans": [
             "农民"
-        ]
+        ],
+        "usphone": "ˈfɑːrmər",
+        "ukphone": "ˈfɑːmə(r)"
     },
     {
         "name": "office",
         "trans": [
             "办公室"
-        ]
+        ],
+        "usphone": "ˈɑːfɪs",
+        "ukphone": "ˈɒfɪs"
     },
     {
         "name": "waiter",
         "trans": [
             "服务员"
-        ]
+        ],
+        "usphone": "ˈweɪtər",
+        "ukphone": "ˈweɪtə(r)"
     },
     {
         "name": "waitress",
         "trans": [
             "女服务员"
-        ]
+        ],
+        "usphone": "ˈweɪtrəs",
+        "ukphone": "ˈweɪtrəs"
     },
     {
         "name": "computer",
         "trans": [
             "计算机"
-        ]
+        ],
+        "usphone": "kəmˈpjuːtər",
+        "ukphone": "kəmˈpjuːtə(r)"
     },
     {
         "name": "footballer",
         "trans": [
             "足球运动员"
-        ]
+        ],
+        "usphone": "ˈfʊtbɔːlər",
+        "ukphone": "ˈfʊtbɔːlə(r)"
     },
     {
         "name": "painter",
         "trans": [
             "画家"
-        ]
+        ],
+        "usphone": "ˈpeɪntər",
+        "ukphone": "ˈpeɪntə(r)"
     },
     {
         "name": "work",
         "trans": [
             "工作"
-        ]
+        ],
+        "usphone": "wɜːrk",
+        "ukphone": "wɜːk"
     },
     {
         "name": "cook",
         "trans": [
             "n.厨师",
             "v.烹饪"
-        ]
+        ],
+        "usphone": "kʊk",
+        "ukphone": "kʊk"
     },
     {
         "name": "football player",
@@ -6896,90 +8990,120 @@
         "name": "photographer",
         "trans": [
             "摄影师"
-        ]
+        ],
+        "usphone": "fəˈtɑːɡrəfər",
+        "ukphone": "fəˈtɒɡrəfə(r)"
     },
     {
         "name": "worker",
         "trans": [
             "工人"
-        ]
+        ],
+        "usphone": "ˈwɜːrkər",
+        "ukphone": "ˈwɜːkə(r)"
     },
     {
         "name": "customer",
         "trans": [
             "顾客"
-        ]
+        ],
+        "usphone": "ˈkʌstəmər",
+        "ukphone": "ˈkʌstəmə"
     },
     {
         "name": "guest",
         "trans": [
             "客人"
-        ]
+        ],
+        "usphone": "ɡest",
+        "ukphone": "ɡest"
     },
     {
         "name": "pilot",
         "trans": [
             "飞行员"
-        ]
+        ],
+        "usphone": "ˈpaɪlət",
+        "ukphone": "ˈpaɪlət"
     },
     {
         "name": "writer",
         "trans": [
             "作家"
-        ]
+        ],
+        "usphone": "ˈraɪtər",
+        "ukphone": "ˈraɪtə(r)"
     },
     {
         "name": "dentist",
         "trans": [
             "牙医"
-        ]
+        ],
+        "usphone": "ˈdentɪst",
+        "ukphone": "ˈdentɪst"
     },
     {
         "name": "guide",
         "trans": [
             "导游"
-        ]
+        ],
+        "usphone": "ɡaɪd",
+        "ukphone": "ɡaɪd"
     },
     {
         "name": "police officer",
         "trans": [
             "警察"
-        ]
+        ],
+        "usphone": "pəˈlis ˈfəsər",
+        "ukphone": "pəˈliːs ˈɒfɪsə"
     },
     {
         "name": "desk",
         "trans": [
             "桌子"
-        ]
+        ],
+        "usphone": "dɛsk",
+        "ukphone": "desk"
     },
     {
         "name": "instructions",
         "trans": [
             "说明"
-        ]
+        ],
+        "usphone": "ɪnˈstrʌkʃnz",
+        "ukphone": "ɪn'strʌkʃənz"
     },
     {
         "name": "queen",
         "trans": [
             "女王"
-        ]
+        ],
+        "usphone": "kwiːn",
+        "ukphone": "kwiːn"
     },
     {
         "name": "diary",
         "trans": [
             "日记"
-        ]
+        ],
+        "usphone": "ˈdaɪəri",
+        "ukphone": "ˈdaɪəri"
     },
     {
         "name": "job",
         "trans": [
             "工作"
-        ]
+        ],
+        "usphone": "dʒɑːb",
+        "ukphone": "dʒɒb"
     },
     {
         "name": "receptionist",
         "trans": [
             "接待员"
-        ]
+        ],
+        "usphone": "rɪˈsepʃənɪst",
+        "ukphone": "rɪˈsepʃənɪst"
     }
 ]

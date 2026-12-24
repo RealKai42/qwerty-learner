@@ -9,7 +9,9 @@
         "name": "Architecture",
         "trans": [
             "建筑学"
-        ]
+        ],
+        "usphone": "ˈɑrkəˌtɛkʧər",
+        "ukphone": "ˈɑːkɪtɛkʧə"
     },
     {
         "name": "Urban and Regional Planning",
@@ -101,13 +103,17 @@
         "name": "School",
         "trans": [
             "学院"
-        ]
+        ],
+        "usphone": "skuːl",
+        "ukphone": "skuːl"
     },
     {
         "name": "Department",
         "trans": [
             "系"
-        ]
+        ],
+        "usphone": "dɪˈpɑːrtmənt",
+        "ukphone": "dɪˈpɑːtmənt"
     },
     {
         "name": "Post-graduate student",
@@ -131,7 +137,9 @@
         "name": "assistant professor",
         "trans": [
             "助理教授"
-        ]
+        ],
+        "usphone": "əˈsɪstənt prəˈfɛsər",
+        "ukphone": "əˈsɪstᵊnt prəˈfɛsə"
     },
     {
         "name": "graduate school admission",
@@ -181,7 +189,9 @@
         "name": "Architecture",
         "trans": [
             "建筑"
-        ]
+        ],
+        "usphone": "ˈɑrkəˌtɛkʧər",
+        "ukphone": "ˈɑːkɪtɛkʧə"
     },
     {
         "name": "Landscape Architecture",
@@ -199,7 +209,9 @@
         "name": "Planning",
         "trans": [
             "规划"
-        ]
+        ],
+        "usphone": "ˈplænɪŋ",
+        "ukphone": "ˈplænɪŋ"
     },
     {
         "name": "term",
@@ -281,7 +293,9 @@
         "name": "Architect",
         "trans": [
             "建筑师"
-        ]
+        ],
+        "usphone": "ˈɑːrkɪtekt",
+        "ukphone": "ˈɑːkɪtekt"
     },
     {
         "name": "Drafting Technician",
@@ -457,7 +471,9 @@
         "name": "zoning",
         "trans": [
             "分区"
-        ]
+        ],
+        "usphone": "ˈzoʊnɪŋ",
+        "ukphone": "ˈzəʊnɪŋ"
     },
     {
         "name": "amenity",
@@ -881,7 +897,9 @@
         "name": "truss",
         "trans": [
             "桁架"
-        ]
+        ],
+        "usphone": "trʌs",
+        "ukphone": "trʌs"
     },
     {
         "name": "bearing wall",
@@ -925,7 +943,9 @@
         "name": "envelope",
         "trans": [
             "表皮"
-        ]
+        ],
+        "usphone": "ˈenvəloʊp",
+        "ukphone": "ˈenvələʊp"
     },
     {
         "name": "stud",
@@ -959,7 +979,9 @@
         "name": "facade",
         "trans": [
             "立面"
-        ]
+        ],
+        "usphone": "fəˈsɑːd",
+        "ukphone": "fəˈsɑːd"
     },
     {
         "name": "fenestration",
@@ -1268,7 +1290,9 @@
         "name": "modernist",
         "trans": [
             "现代主义者"
-        ]
+        ],
+        "usphone": "ˈmɑːdərnɪst",
+        "ukphone": "ˈmɒdənɪst"
     },
     {
         "name": "architectural language",
@@ -1304,7 +1328,9 @@
         "name": "shopping mall",
         "trans": [
             "大商场"
-        ]
+        ],
+        "usphone": "ˈʃɑː.pɪŋ mɔːl",
+        "ukphone": "ˈʃɒp.ɪŋ mɔːl"
     },
     {
         "name": "pedestrian zones/auto-free zones/car-free zones",
@@ -1514,7 +1540,9 @@
         "name": "surveying",
         "trans": [
             "测绘"
-        ]
+        ],
+        "usphone": "sɝ'veɪŋ",
+        "ukphone": "sə'veɪɪŋ"
     },
     {
         "name": "foundation",
@@ -1708,7 +1736,9 @@
         "name": "truss",
         "trans": [
             "桁架"
-        ]
+        ],
+        "usphone": "trʌs",
+        "ukphone": "trʌs"
     },
     {
         "name": "timber framing",
@@ -1782,7 +1812,9 @@
         "name": "plumbing",
         "trans": [
             "管道工程"
-        ]
+        ],
+        "usphone": "ˈplʌmɪŋ",
+        "ukphone": "ˈplʌmɪŋ"
     },
     {
         "name": "potable water",
@@ -2529,7 +2561,9 @@
         "name": "interaction",
         "trans": [
             "互动 ，交流"
-        ]
+        ],
+        "usphone": "ˌɪntərˈækʃən",
+        "ukphone": "ˌɪntəˈrækʃən"
     },
     {
         "name": "axonometric drawing",
@@ -2541,7 +2575,9 @@
         "name": "isometric",
         "trans": [
             "正等测"
-        ]
+        ],
+        "usphone": "ˌaɪsəˈmetrɪk",
+        "ukphone": "ˌaɪsəˈmetrɪk"
     },
     {
         "name": "site plan",
@@ -2709,7 +2745,9 @@
         "name": "curved",
         "trans": [
             "弯曲的"
-        ]
+        ],
+        "usphone": "kɜːrvd",
+        "ukphone": "kɜːvd"
     },
     {
         "name": "bent",
@@ -2947,13 +2985,17 @@
         "name": "bay",
         "trans": [
             "开间"
-        ]
+        ],
+        "usphone": "be",
+        "ukphone": "beɪ"
     },
     {
         "name": "layering",
         "trans": [
             "分层"
-        ]
+        ],
+        "usphone": "ˈleərɪŋ",
+        "ukphone": "ˈleɪərɪŋ"
     },
     {
         "name": "reinforce",
@@ -3037,7 +3079,9 @@
         "name": "deconstruction",
         "trans": [
             "解构"
-        ]
+        ],
+        "usphone": "ˌdikənˈstrʌkʃən",
+        "ukphone": "ˌdi:kən'strʌkʃən"
     },
     {
         "name": "postmodern",
@@ -3199,13 +3243,17 @@
         "name": "Renaissance",
         "trans": [
             "文艺复兴"
-        ]
+        ],
+        "usphone": "rɪˈneɪsns",
+        "ukphone": "rɪˈneɪsns"
     },
     {
         "name": "baroque",
         "trans": [
             "巴洛克风格"
-        ]
+        ],
+        "usphone": "bəˈroʊk",
+        "ukphone": "bəˈrɒk"
     },
     {
         "name": "Neo-Classicism",
@@ -3401,13 +3449,17 @@
         "name": "handrail",
         "trans": [
             "扶手/栏杆"
-        ]
+        ],
+        "usphone": "ˈhændreɪl",
+        "ukphone": "ˈhændreɪl"
     },
     {
         "name": "railing",
         "trans": [
             "扶手/栏杆"
-        ]
+        ],
+        "usphone": "ˈreɪlɪŋ",
+        "ukphone": "ˈreɪlɪŋ"
     },
     {
         "name": "Confucius Temple",
@@ -3571,7 +3623,9 @@
         "name": "retrofit",
         "trans": [
             "翻新"
-        ]
+        ],
+        "usphone": "'rɛtrofɪt",
+        "ukphone": "'retrəʊfɪt"
     },
     {
         "name": "townhouse",
@@ -3721,7 +3775,9 @@
         "name": "feet",
         "trans": [
             "英尺"
-        ]
+        ],
+        "usphone": "fiːt",
+        "ukphone": "fiːt"
     },
     {
         "name": "intersection",
@@ -3869,7 +3925,9 @@
         "name": "stairwell",
         "trans": [
             "楼梯间"
-        ]
+        ],
+        "usphone": "ˈsterwel",
+        "ukphone": "ˈsteəwel"
     },
     {
         "name": "code",
@@ -4231,7 +4289,9 @@
         "name": "greenhouse effect",
         "trans": [
             "温室效应"
-        ]
+        ],
+        "usphone": "ˈɡrinˌhaʊs ɪˈfɛkt",
+        "ukphone": "ˈɡriːnhaʊs ɪˈfɛkt"
     },
     {
         "name": "villa",
