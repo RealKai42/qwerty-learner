@@ -37,9 +37,11 @@ const useVoices = (page: Page, voices: FakeVoice[] = [SAMANTHA]) =>
     const spoken: Spoken[] = []
     Object.assign(window, { __spoken: spoken })
     const list = voices.map(({ name, lang = 'en-US', isOnline }) => ({ name, lang, voiceURI: name, localService: !isOnline }))
-    window.speechSynthesis.getVoices = () => list as SpeechSynthesisVoice[]
+    // Not on the object itself, which WebKit can make anew, and without them.
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.getVoices = () => list as SpeechSynthesisVoice[]
     Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { writable: true, value: null })
-    window.speechSynthesis.speak = (utterance) => {
+    synth.speak = (utterance) => {
       const voice = voices.find(({ name }) => name === utterance.voice?.name)
       spoken.push({ text: utterance.text, voice: voice?.name })
       if (voice?.isSilent) return
@@ -362,6 +364,17 @@ test.describe('hints', () => {
     await expect(page.getByText('打到哪个词就读哪个词')).toBeVisible()
   })
 
+  test('without an English voice, a user who begins at once hears each word once', async ({ page }) => {
+    await useVoices(page, [CHINESE_VOICE])
+    await open(page)
+    // The list of voices is given a second, and the first words are typed before that.
+    await page.waitForTimeout(600)
+    await type(page, 'I had to cancel', 300)
+    const words = await readPlayedWords(page)
+    expect(words).toEqual(['I', 'had', 'to', 'cancel'].slice(-words.length))
+    expect(words.length).toBeGreaterThanOrEqual(3)
+  })
+
   test('a word can be read again after an error of the audio device', async ({ page }) => {
     await useVoices(page, [CHINESE_VOICE])
     await page.addInitScript(() => {
@@ -444,24 +457,27 @@ test.describe('hints', () => {
     await page.evaluate(() => {
       const isPlaying: boolean[] = []
       Object.assign(window, { __isPlayingAtStart: isPlaying })
-      const audios = new Set<HTMLAudioElement>()
-      const play = HTMLAudioElement.prototype.play
-      HTMLAudioElement.prototype.play = function () {
+      // The sound of these tests is over at once, and a machine without an audio device does not play it at all.
+      const audios = new Set<HTMLMediaElement>()
+      HTMLAudioElement.prototype.play = async function () {
         audios.add(this)
-        // The sound of these tests is over at once.
-        this.loop = true
-        return play.call(this)
       }
+      HTMLAudioElement.prototype.pause = function () {
+        audios.delete(this)
+      }
+      Object.defineProperty(HTMLAudioElement.prototype, 'paused', {
+        get(this: HTMLAudioElement) {
+          return !audios.has(this)
+        },
+      })
       const voice = { name: 'Samantha', lang: 'en-US', voiceURI: 'Samantha', localService: true } as SpeechSynthesisVoice
-      window.speechSynthesis.getVoices = () => [voice]
-      window.speechSynthesis.speak = (utterance) => {
+      const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+      synth.getVoices = () => [voice]
+      synth.speak = (utterance) => {
         setTimeout(() => {
-          const wasPlaying = Array.from(audios).some(({ paused }) => !paused)
+          const wasPlaying = audios.size > 0
           utterance.onstart?.({} as SpeechSynthesisEvent)
-          isPlaying.push(
-            wasPlaying,
-            Array.from(audios).some(({ paused }) => !paused),
-          )
+          isPlaying.push(wasPlaying, audios.size > 0)
         }, 500)
       }
     })
@@ -583,7 +599,7 @@ test.describe('hints', () => {
     await page.addInitScript(() => {
       const all = window.speechSynthesis.getVoices()
       let voices = all.slice(0, 1)
-      window.speechSynthesis.getVoices = () => voices
+      Object.getPrototypeOf(window.speechSynthesis).getVoices = () => voices
       Object.assign(window, {
         __addVoices: () => {
           voices = all
