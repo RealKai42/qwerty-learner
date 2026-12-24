@@ -7,6 +7,7 @@ import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { WordDictationType } from '@/typings'
+import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useAtomValue } from 'jotai'
@@ -224,13 +225,19 @@ export function useSaveWordRecord() {
 }
 
 export function useDeleteMistakes() {
-  /** Deletes the attempts with a mistake and returns them. The others still count for the reviews and the statistics. */
+  /**
+   * Deletes the attempts with a mistake and returns them, also the ones from before the spelling of the word was
+   * corrected. The others still count for the reviews and the statistics.
+   */
   const deleteMistakes = useCallback(async (word: string, dict: string): Promise<IWordRecord[]> => {
     try {
       return await db.transaction('rw', db.wordRecords, async () => {
-        const mistakes = db.wordRecords.where({ word, dict }).filter(({ wrongCount }) => wrongCount > 0)
-        const records = await mistakes.toArray()
-        await mistakes.delete()
+        const records = (await db.wordRecords
+          .where('word')
+          .anyOf(getAllNames(word))
+          .filter((record) => record.wrongCount > 0 && record.dict === dict && getCurrentName(dict, record.word) === word)
+          .toArray()) as SavedRecord[]
+        await db.wordRecords.bulkDelete(records.map(({ id }) => id))
         return records
       })
     } catch (error) {

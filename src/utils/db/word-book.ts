@@ -1,6 +1,7 @@
 import type { IWordBookEntry } from './record'
 import i18n from '@/i18n'
 import type { Dictionary, LanguageType, Word } from '@/typings'
+import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -26,6 +27,41 @@ export const wordBookDB = new WordBookDB()
 // alike, so the notation is part of the key: "hana" is both 花 and 鼻.
 export function entryKey(language: LanguageType, word: Word): [LanguageType, string, string] {
   return [language, word.name, word.notation ?? '']
+}
+
+type WordTable = Table<IWordBookEntry, [string, string, string]>
+
+/** The entries of a word: its own, and the ones from before its spelling was corrected. They stay as they were saved. */
+export async function findEntries(table: WordTable, language: LanguageType, word: Word): Promise<IWordBookEntry[]> {
+  const keys = getAllNames(word.name).map((name) => entryKey(language, { ...word, name }))
+  const entries = await table.bulkGet(keys)
+  return entries.filter(
+    (entry): entry is IWordBookEntry =>
+      entry !== undefined && (entry.name === word.name || getCurrentName(entry.dict, entry.name) === word.name),
+  )
+}
+
+/** Removes a word, and returns its entries, to put them back as they were. */
+export async function removeEntries(table: WordTable, language: LanguageType, word: Word): Promise<IWordBookEntry[]> {
+  return table.db.transaction('rw', table, async () => {
+    const entries = await findEntries(table, language, word)
+    await table.bulkDelete(entries.map((entry) => entryKey(language, entry)))
+    return entries
+  })
+}
+
+/** The entries with the current spellings, in the same order. A word that was saved in both spellings is there once. */
+export function toCurrentEntries(entries: IWordBookEntry[]): IWordBookEntry[] {
+  const names = new Set(entries.map((entry) => JSON.stringify(entryKey(entry.language, entry))))
+  return entries.flatMap((entry) => {
+    const name = getCurrentName(entry.dict, entry.name)
+    if (name === entry.name) return entry
+    const renamed = { ...entry, name }
+    const key = JSON.stringify(entryKey(entry.language, renamed))
+    if (names.has(key)) return []
+    names.add(key)
+    return renamed
+  })
 }
 
 // useLiveQuery throws a failed query while rendering, which would blank the
@@ -57,13 +93,16 @@ export function toEntry(word: Word, { id, language, languageCategory }: WordSour
 
 /** The saved words, latest first. `undefined` while they load, `null` when they can't be read. */
 export function useWordBook(): IWordBookEntry[] | null | undefined {
-  return useLiveQuery(() => orFallback(() => wordBookDB.words.orderBy('addedAt').reverse().toArray(), null), [])
+  return useLiveQuery(
+    () => orFallback(async () => toCurrentEntries(await wordBookDB.words.orderBy('addedAt').reverse().toArray()), null),
+    [],
+  )
 }
 
 export function useIsInWordBook(word: Word, language: LanguageType): boolean {
   const { name, notation } = word
   return useLiveQuery(
-    () => orFallback(async () => Boolean(await wordBookDB.words.get(entryKey(language, word))), false),
+    () => orFallback(async () => (await findEntries(wordBookDB.words, language, word)).length > 0, false),
     [name, notation, language],
     false,
   )
@@ -73,14 +112,10 @@ export function useToggleWordBook(word: Word, source: WordSource) {
   const { id, language, languageCategory } = source
 
   return useCallback(async () => {
-    const key = entryKey(language, word)
     try {
       // One transaction, so two quick presses add and then remove the word.
       await wordBookDB.transaction('rw', wordBookDB.words, async () => {
-        if (await wordBookDB.words.get(key)) {
-          await wordBookDB.words.delete(key)
-          return
-        }
+        if ((await removeEntries(wordBookDB.words, language, word)).length > 0) return
         await wordBookDB.words.add(toEntry(word, { id, language, languageCategory }))
       })
     } catch (error) {
@@ -90,17 +125,15 @@ export function useToggleWordBook(word: Word, source: WordSource) {
   }, [word, id, language, languageCategory])
 }
 
-export async function removeFromWordBook(entry: IWordBookEntry) {
-  await wordBookDB.words.delete(entryKey(entry.language, entry))
-}
+export const removeFromWordBook = (entry: IWordBookEntry) => removeEntries(wordBookDB.words, entry.language, entry)
 
 /** Puts a removed word back at its old place in the list. */
-export async function restoreToWordBook(entry: IWordBookEntry) {
-  await wordBookDB.words.put(entry)
+export async function restoreToWordBook(entries: IWordBookEntry[]) {
+  await wordBookDB.words.bulkPut(entries)
 }
 
 /** Adds the words that are not in the list yet, and returns them. The others stay as they are. */
-export async function addMissingWords(table: Table<IWordBookEntry, [string, string, string]>, entries: IWordBookEntry[]) {
+export async function addMissingWords(table: WordTable, entries: IWordBookEntry[]) {
   return table.db.transaction('rw', table, async () => {
     const keys = new Set((await table.toCollection().primaryKeys()).map((key) => JSON.stringify(key)))
     const missing = entries.filter((entry) => {
@@ -115,7 +148,7 @@ export async function addMissingWords(table: Table<IWordBookEntry, [string, stri
 }
 
 /** Takes added words away again, except for the ones that the user has removed and saved anew. */
-export async function removeAddedWords(table: Table<IWordBookEntry, [string, string, string]>, entries: IWordBookEntry[]) {
+export async function removeAddedWords(table: WordTable, entries: IWordBookEntry[]) {
   await table.db.transaction('rw', table, async () => {
     const keys = entries.map((entry) => entryKey(entry.language, entry))
     const current = await table.bulkGet(keys)

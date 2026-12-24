@@ -4,6 +4,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { DAILY_REVIEW_ID, ERROR_BOOK_ID, WORD_BOOK_ID } from '@/store/wordBookAtom'
 import { db } from '@/utils/db'
 import type { IWordRecord } from '@/utils/db/record'
+import { getCurrentName } from '@/utils/renamedWords'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 
 /**
@@ -27,7 +28,8 @@ export async function moveMisfiledRecords() {
     if (!before) continue
 
     const { url, sections } = idDictionaryMap[before.dict]
-    const index = (await wordListFetcher(url)).findIndex(({ name }) => name === word)
+    const currentName = getCurrentName(before.dict, word)
+    const index = (await wordListFetcher(url)).findIndex(({ name }) => name === currentName)
     if (index === -1) continue
 
     const chapter = sections ? sections.findIndex(({ start, end }) => index >= start && index < end) : Math.floor(index / CHAPTER_LENGTH)

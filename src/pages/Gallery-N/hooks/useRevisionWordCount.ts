@@ -1,4 +1,5 @@
 import { db } from '@/utils/db'
+import { getCurrentName } from '@/utils/renamedWords'
 import { useEffect, useState } from 'react'
 
 export function useRevisionWordCount(dictID: string) {
@@ -25,10 +26,6 @@ async function getRevisionWordCount(dict: string): Promise<number> {
     .equals(dict)
     .and((wordRecord) => wordRecord.wrongCount > 0)
     .toArray()
-    .then((wordRecords) => {
-      const res = new Map()
-      const reducedRecords = wordRecords.filter((item) => !res.has(item['word'] + item['dict']) && res.set(item['word'] + item['dict'], 1))
-      return reducedRecords.length
-    })
+    .then((wordRecords) => new Set(wordRecords.map(({ word }) => getCurrentName(dict, word))).size)
   return wordCount
 }
