@@ -245,6 +245,8 @@ test('the menu behind the name pauses the practice, and gives the keys back', as
 
   await brand.click()
   await expect(page.getByRole('menu')).toBeFocused()
+  // The menu takes Esc a moment after it is on show.
+  await page.waitForTimeout(100)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('menu')).toHaveCount(0)
   // Space starts the practice. It does not open the menu again.

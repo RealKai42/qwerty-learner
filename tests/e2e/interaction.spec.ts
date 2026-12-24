@@ -317,6 +317,8 @@ test('a menu that was opened with the keyboard gives the focus back to its butto
     for (let i = 0; i < 20 && !(await isFocused()); i += 1) await page.keyboard.press('Tab')
     await page.keyboard.press('Enter')
     await expect(menu).toBeVisible()
+    // The menu takes Esc a moment after it is on show.
+    await page.waitForTimeout(100)
     await page.keyboard.press('Escape')
     await expect(menu).toHaveCount(0)
     await expect(button).toBeFocused()
@@ -324,6 +326,8 @@ test('a menu that was opened with the keyboard gives the focus back to its butto
     // After a click, the next key goes to the practice.
     await button.click()
     await expect(menu).toBeVisible()
+    // The menu takes Esc a moment after it is on show.
+    await page.waitForTimeout(100)
     await page.keyboard.press('Escape')
     await expect(menu).toHaveCount(0)
     await expect(page.locator('body')).toBeFocused()

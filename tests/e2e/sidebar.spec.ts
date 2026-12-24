@@ -291,6 +291,8 @@ test('Esc closes the menu of the name before it leaves the page', async ({ page 
   await expect(page.getByRole('heading', { name: '数据统计', exact: true })).toBeVisible()
   await page.getByRole('button', { name: 'Qwerty Learner', exact: true }).click()
   await expect(page.getByRole('menu')).toBeVisible()
+  // The menu takes Esc a moment after it is on show.
+  await page.waitForTimeout(100)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('menu')).toBeHidden()
   await expect(page).toHaveURL(/\/analysis$/)

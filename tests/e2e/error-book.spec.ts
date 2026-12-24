@@ -123,7 +123,7 @@ test('splits many mistakes into chapters, and continues after a refresh', async 
   // A new practice starts over.
   await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByRole('button', { name: '重新开始' }).click()
-  await expect(page.getByRole('button', { name: '第 1 章' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '第 1 章', exact: true })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe(words[0])
 })
 
