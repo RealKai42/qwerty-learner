@@ -2,8 +2,8 @@
 {
         "name": "Chinese",
         "trans": [
-            "语文",
-            "汉语（的）"
+            "n. 语文",
+            "adj. 汉语（的）"
         ],
         "usphone": "tʃaɪˈniz",
         "ukphone": "tʃaɪˈniːz"
@@ -11,7 +11,7 @@
     {
         "name": "English",
         "trans": [
-            "英语（的）"
+            "n. 英语（的）"
         ],
         "usphone": "ˈɪŋɡlɪʃ",
         "ukphone": "ˈɪŋɡlɪʃ"
@@ -19,7 +19,7 @@
     {
         "name": "science",
         "trans": [
-            "科学"
+            "n. 科学"
         ],
         "usphone": "ˈsaɪəns",
         "ukphone": "ˈsaɪəns"
@@ -27,7 +27,7 @@
     {
         "name": "PE",
         "trans": [
-            "体育"
+            "n. 体育"
         ],
         "usphone": "ˌpiːˈiː",
         "ukphone": "ˌpiːˈiː"
@@ -35,7 +35,7 @@
     {
         "name": "music",
         "trans": [
-            "音乐"
+            "n. 音乐"
         ],
         "usphone": "ˈmjuzɪk",
         "ukphone": "ˈmjuːzɪk"
@@ -43,7 +43,7 @@
     {
         "name": "maths",
         "trans": [
-            "数学"
+            "n. 数学"
         ],
         "usphone": "mæθs",
         "ukphone": "mæθs"
@@ -51,7 +51,7 @@
     {
         "name": "art",
         "trans": [
-            "美术"
+            "n. 美术"
         ],
         "usphone": "ɑrt",
         "ukphone": "ɑːt"
@@ -67,7 +67,7 @@
     {
         "name": "we",
         "trans": [
-            "我们"
+            "pron. 我们"
         ],
         "usphone": "wi",
         "ukphone": "wiː"
@@ -75,7 +75,7 @@
     {
         "name": "that",
         "trans": [
-            "那，那个"
+            "pron. 那，那个"
         ],
         "usphone": "ðæt",
         "ukphone": "ðæt"
@@ -83,7 +83,7 @@
     {
         "name": "classroom",
         "trans": [
-            "教室"
+            "n. 教室"
         ],
         "usphone": "ˈklæsˌrum",
         "ukphone": "ˈklɑːsruːm"
@@ -91,7 +91,7 @@
     {
         "name": "library",
         "trans": [
-            "图书馆"
+            "n. 图书馆"
         ],
         "usphone": "ˈlaɪˌbrɛri",
         "ukphone": "ˈlʌɪbrəri"
@@ -99,7 +99,7 @@
     {
         "name": "toilet",
         "trans": [
-            "厕所，洗手间"
+            "n. 厕所，洗手间"
         ],
         "usphone": "ˈtɔɪlət",
         "ukphone": "ˈtɔɪlət"
@@ -107,7 +107,7 @@
     {
         "name": "playground",
         "trans": [
-            "操场，运动场"
+            "n. 操场，运动场"
         ],
         "usphone": "ˈpleɪˌɡraʊnd",
         "ukphone": "ˈpleɪɡraʊnd"
@@ -115,7 +115,7 @@
     {
         "name": "first",
         "trans": [
-            "第一的"
+            "adj. 第一的"
         ],
         "usphone": "fɜrst",
         "ukphone": "fɜːst"
@@ -123,7 +123,7 @@
     {
         "name": "second",
         "trans": [
-            "第二的"
+            "adj. 第二的"
         ],
         "usphone": "ˈsɛkənd",
         "ukphone": "ˈsekənd"
@@ -131,7 +131,7 @@
     {
         "name": "third",
         "trans": [
-            "第三的"
+            "adj. 第三的"
         ],
         "usphone": "θɜrd",
         "ukphone": "θɜːd"
@@ -139,7 +139,7 @@
     {
         "name": "floor",
         "trans": [
-            "（楼）层"
+            "n. （楼）层"
         ],
         "usphone": "flɔr",
         "ukphone": "flɔː"
@@ -147,7 +147,7 @@
     {
         "name": "room",
         "trans": [
-            "房间"
+            "n. 房间"
         ],
         "usphone": "rum",
         "ukphone": "ruːm"
@@ -155,7 +155,7 @@
     {
         "name": "our",
         "trans": [
-            "我们的"
+            "adj. 我们的"
         ],
         "usphone": "aʊr",
         "ukphone": "aʊə"
@@ -163,7 +163,7 @@
     {
         "name": "they",
         "trans": [
-            "他们"
+            "pron. 他们"
         ],
         "usphone": "ðeɪ",
         "ukphone": "ðeɪ"
@@ -171,7 +171,7 @@
     {
         "name": "chair",
         "trans": [
-            "椅子"
+            "n. 椅子"
         ],
         "usphone": "tʃɛr",
         "ukphone": "tʃeər"
@@ -179,7 +179,7 @@
     {
         "name": "desk",
         "trans": [
-            "书桌；写字台"
+            "n. 书桌；写字台"
         ],
         "usphone": "dɛsk",
         "ukphone": "dɛsk"
@@ -187,7 +187,7 @@
     {
         "name": "blackboard",
         "trans": [
-            "黑板"
+            "n. 黑板"
         ],
         "usphone": "ˈblækˌbɔrd",
         "ukphone": "ˈblækˌbɔːd"
@@ -227,7 +227,7 @@
     {
         "name": "dance",
         "trans": [
-            "跳舞"
+            "v. 跳舞"
         ],
         "usphone": "dæns",
         "ukphone": "dɑːns"
@@ -251,7 +251,7 @@
     {
         "name": "really",
         "trans": [
-            "确实"
+            "adv. 确实"
         ],
         "usphone": "ˈrɪli",
         "ukphone": "ˈrɪəli"
@@ -259,7 +259,7 @@
     {
         "name": "tomorrow",
         "trans": [
-            "明天"
+            "n. & adv. 明天"
         ],
         "usphone": "təˈmɑroʊ",
         "ukphone": "təˈmɒrəʊ"
@@ -307,7 +307,7 @@
     {
         "name": "swim",
         "trans": [
-            "游泳"
+            "v. 游泳"
         ],
         "usphone": "swɪm",
         "ukphone": "swɪm"
@@ -331,7 +331,7 @@
     {
         "name": "family",
         "trans": [
-            "家庭"
+            "n. 家庭"
         ],
         "usphone": "ˈfæməli",
         "ukphone": "ˈfæməli"
@@ -339,7 +339,7 @@
     {
         "name": "uncle",
         "trans": [
-            "姑父；伯父；舅父；叔叔"
+            "n. 姑父；伯父；舅父；叔叔"
         ],
         "usphone": "ˈʌŋkəl",
         "ukphone": "ˈʌŋkl̩"
@@ -347,7 +347,7 @@
     {
         "name": "aunt",
         "trans": [
-            "姑母；伯母；舅妈；阿姨"
+            "n. 姑母；伯母；舅妈；阿姨"
         ],
         "usphone": "ænt",
         "ukphone": "ɑːnt"
@@ -355,7 +355,7 @@
     {
         "name": "cousin",
         "trans": [
-            "堂（或表）兄弟；堂（或表）姐妹"
+            "n. 堂（或表）兄弟；堂（或表）姐妹"
         ],
         "usphone": "ˈkʌzn",
         "ukphone": "ˈkʌzn"
@@ -363,7 +363,7 @@
     {
         "name": "handsome",
         "trans": [
-            "英俊的"
+            "adj. 英俊的"
         ],
         "usphone": "ˈhænsəm",
         "ukphone": "ˈhænsəm"
@@ -371,7 +371,7 @@
     {
         "name": "beautiful",
         "trans": [
-            "美丽的"
+            "adj. 美丽的"
         ],
         "usphone": "ˈbjutəfəl",
         "ukphone": "ˈbjuːtɪfʊl"
@@ -379,7 +379,7 @@
     {
         "name": "lost",
         "trans": [
-            "遗失"
+            "v. 遗失"
         ],
         "usphone": "lɔst",
         "ukphone": "lɒst"
@@ -395,7 +395,7 @@
     {
         "name": "know",
         "trans": [
-            "知道"
+            "v. 知道"
         ],
         "usphone": "noʊ",
         "ukphone": "nəʊ"
@@ -403,7 +403,7 @@
     {
         "name": "OK",
         "trans": [
-            "好的；行"
+            "adj. 好的；adv. 行"
         ],
         "usphone": "ˌoʊˈkeɪ",
         "ukphone": "ɒˈkeɪ"
@@ -411,7 +411,7 @@
     {
         "name": "much",
         "trans": [
-            "很多地；非常"
+            "adv. 很多地；非常"
         ],
         "usphone": "mʌtʃ",
         "ukphone": "mʌtʃ"
@@ -419,7 +419,7 @@
     {
         "name": "welcome",
         "trans": [
-            "受欢迎的"
+            "adj. 受欢迎的"
         ],
         "usphone": "ˈwɛlkəm",
         "ukphone": "ˈwɛlkəm"
@@ -427,7 +427,7 @@
     {
         "name": "grandfather",
         "trans": [
-            "（外）祖父"
+            "n. （外）祖父"
         ],
         "usphone": "ˈɡrændˌfɑðər",
         "ukphone": "ˈɡrænˌfɑːðər"
@@ -435,7 +435,7 @@
     {
         "name": "grandmother",
         "trans": [
-            "（外）祖母"
+            "n. （外）祖母"
         ],
         "usphone": "ˈɡrændˌmʌðər",
         "ukphone": "ˈɡrænˌmʌðər"
@@ -443,7 +443,7 @@
     {
         "name": "father",
         "trans": [
-            "父亲；爸爸"
+            "n. 父亲；爸爸"
         ],
         "usphone": "ˈfɑðər",
         "ukphone": "ˈfɑːðər"
@@ -451,7 +451,7 @@
     {
         "name": "mother",
         "trans": [
-            "母亲；妈妈"
+            "n. 母亲；妈妈"
         ],
         "usphone": "ˈmʌðər",
         "ukphone": "ˈmʌðər"
@@ -459,7 +459,7 @@
     {
         "name": "brother",
         "trans": [
-            "兄；弟"
+            "n. 兄；弟"
         ],
         "usphone": "ˈbrʌðər",
         "ukphone": "ˈbrʌðər"
@@ -467,7 +467,7 @@
     {
         "name": "sister",
         "trans": [
-            "姐；妹"
+            "n. 姐；妹"
         ],
         "usphone": "ˈsɪstər",
         "ukphone": "ˈsɪstər"
@@ -547,7 +547,7 @@
     {
         "name": "everyone",
         "trans": [
-            "每人，人人"
+            "pron. 每人，人人"
         ],
         "usphone": "ˈɛvrɪˌwʌn",
         "ukphone": "ˈevrɪˌwʌn"
@@ -555,7 +555,7 @@
     {
         "name": "children",
         "trans": [
-            "孩子们"
+            "n. 孩子们"
         ],
         "usphone": "ˈtʃɪldrən",
         "ukphone": "ˈtʃɪldrən"
@@ -563,7 +563,7 @@
     {
         "name": "run",
         "trans": [
-            "跑"
+            "v. 跑"
         ],
         "usphone": "rʌn",
         "ukphone": "rʌn"
@@ -571,7 +571,7 @@
     {
         "name": "home",
         "trans": [
-            "家；家庭"
+            "n. 家；家庭"
         ],
         "usphone": "hoʊm",
         "ukphone": "həʊm"
@@ -579,7 +579,7 @@
     {
         "name": "bedroom",
         "trans": [
-            "卧室"
+            "n. 卧室"
         ],
         "usphone": "ˈbɛdˌrum",
         "ukphone": "ˈbɛdˌruːm"
@@ -595,7 +595,7 @@
     {
         "name": "bathroom",
         "trans": [
-            "浴室"
+            "n. 浴室"
         ],
         "usphone": "ˈbæθˌrum",
         "ukphone": "ˈbɑːθˌruːm"
@@ -611,7 +611,7 @@
     {
         "name": "study",
         "trans": [
-            "书房"
+            "n. 书房"
         ],
         "usphone": "ˈstʌdi",
         "ukphone": "ˈstʌdi"
@@ -619,7 +619,7 @@
     {
         "name": "kitchen",
         "trans": [
-            "厨房"
+            "n. 厨房"
         ],
         "usphone": "ˈkɪtʃən",
             "ukphone": "ˈkɪtʃɪn"
@@ -635,7 +635,7 @@
         {
             "name": "sofa",
             "trans": [
-                "沙发"
+                "n. 沙发"
             ],
             "usphone": "ˈsoʊfə",
             "ukphone": "ˈsəʊfə"
@@ -643,7 +643,7 @@
         {
             "name": "light",
             "trans": [
-                "灯；发光体"
+                "n. 灯；发光体"
             ],
             "usphone": "laɪt",
             "ukphone": "laɪt"
@@ -651,7 +651,7 @@
         {
             "name": "bed",
             "trans": [
-                "床；床架；床垫"
+                "n. 床；床架；床垫"
             ],
             "usphone": "bɛd",
             "ukphone": "bɛd"
@@ -659,7 +659,7 @@
         {
             "name": "door",
             "trans": [
-                "门；出入口"
+                "n. 门；出入口"
             ],
             "usphone": "dɔr",
             "ukphone": "dɔːr"
@@ -667,7 +667,7 @@
         {
             "name": "box",
             "trans": [
-                "箱子；盒子"
+                "n. 箱子；盒子"
             ],
             "usphone": "bɑks",
             "ukphone": "bɒks"
