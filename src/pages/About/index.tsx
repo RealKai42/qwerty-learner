@@ -1,10 +1,11 @@
 import Awards from './Awards'
 import Dictionaries from './Dictionaries'
-import { FeatureCard, FeatureGroup, LEAD, PANEL_COLOR, PHRASES, SECTION_TITLE, SMALL_TITLE } from './FeatureCard'
+import { DETAIL, FeatureCard, FeatureGroup, LEAD, PANEL_COLOR, PHRASES, SECTION_TITLE, SMALL_TITLE } from './FeatureCard'
+import OpenSource from './OpenSource'
 import PracticeDemo from './PracticeDemo'
 import ReviewMetadata from './ReviewMetadata'
 import StartPractice from './StartPractice'
-import { SupportButton, SupportDialog, SupportLink } from './Support'
+import { SupportDialog, SupportLink } from './Support'
 import { AboutFooter, AboutHeader } from './frame'
 import {
   DictationPicture,
@@ -46,7 +47,6 @@ const MORE_FEATURES = [
 ]
 
 const NUMBERS = [
-  { value: '2.4 万', label: 'GitHub Star' },
   { value: '5 万+', label: 'VS Code 插件安装' },
   { value: '160+', label: '贡献者' },
 ]
@@ -68,12 +68,6 @@ const QUOTES = [
   { text: '打起来有点上瘾是怎么回事？', source: 'GitHub 用户' },
 ]
 
-const PROMISES = [
-  { title: '所有功能免费', description: '没有会员，也没有要付费才能用的词典。' },
-  { title: '代码全部公开', description: '160 多位贡献者一起写代码、补词典、改错字。' },
-  { title: '记录在你手里', description: '练习记录存在你自己的浏览器里，随时可以导出。' },
-]
-
 const QUESTIONS = [
   { question: '需要注册吗？', answer: '不用。打开网页，按任意键就能开始。' },
   { question: '手机上能用吗？', answer: '练习需要键盘，请在电脑上打开。平板接上键盘也可以。手机接上键盘后，把屏幕横过来就能练习。' },
@@ -91,7 +85,6 @@ const QUESTIONS = [
 ]
 
 const WRAPPER = 'mx-auto max-w-[1080px] px-5 md:px-6'
-const DETAIL = 'mt-1 [text-wrap:pretty] text-[15px] leading-relaxed text-gray-600 dark:text-gray-300 md:text-base md:leading-relaxed'
 
 /** What the site is and what it does. Phones land here, and the footer of the practice page links to it. */
 export default function AboutPage() {
@@ -217,26 +210,7 @@ export default function AboutPage() {
         </section>
 
         <div className={WRAPPER}>
-          <section className="pt-[84px] text-center md:pt-32">
-            <h2 className={SECTION_TITLE}>免费，开源</h2>
-            <p className={LEAD}>
-              一个业余时间做起来的
-              <wbr />
-              开源项目，靠大家一起维护到今天。
-            </p>
-            <ul className="mt-7 grid gap-3 text-left md:mt-11 md:grid-cols-3 md:gap-5 md:text-center">
-              {PROMISES.map(({ title, description }) => (
-                <li key={title} className={`rounded-[18px] px-[22px] py-5 md:px-6 md:py-7 ${PANEL_COLOR}`}>
-                  <h3 className={SMALL_TITLE}>{title}</h3>
-                  <p className={DETAIL}>{description}</p>
-                </li>
-              ))}
-            </ul>
-            <p className={`mt-8 text-[15px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mt-11 md:text-base ${PHRASES}`}>
-              没有广告，也没有会员收入，服务器的费用由开发者自己付。
-            </p>
-            <SupportButton />
-          </section>
+          <OpenSource className="pt-[84px] md:pt-32" />
 
           <section className="pt-[84px] md:pt-32">
             <h2 className={`text-center ${SECTION_TITLE}`}>常见问题</h2>

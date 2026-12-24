@@ -15,6 +15,7 @@ import IconCheck from '~icons/tabler/check'
 import IconKnown from '~icons/tabler/circle-check'
 import IconDots from '~icons/tabler/dots'
 import IconHandFinger from '~icons/tabler/hand-finger'
+import IconInfo from '~icons/tabler/info-circle'
 import IconKeyboard from '~icons/tabler/keyboard'
 import IconMoon from '~icons/tabler/moon'
 import IconLanguage from '~icons/tabler/world'
@@ -81,6 +82,10 @@ export default function MoreMenu() {
             <DropdownMenu.Item className={MENU_ITEM} lang={nextLanguage.id} onSelect={() => changeInterfaceLanguage(nextLanguage.id)}>
               <IconLanguage className="h-4 w-4 text-gray-500 dark:text-gray-400" />
               {nextLanguage.label}
+            </DropdownMenu.Item>
+            <DropdownMenu.Item className={`${MENU_ITEM} xl:hidden`} onSelect={() => navigate('/about')}>
+              <IconInfo className="h-4 w-4 text-gray-500 dark:text-gray-400" />
+              {t('footer.links.about')}
             </DropdownMenu.Item>
           </DropdownMenu.Content>
         </DropdownMenu.Portal>

@@ -173,3 +173,30 @@ test.describe('on a phone', () => {
     await expect(dialog.getByRole('img', { name: '纪念图片' })).toHaveAttribute('src', /^data:image\/png/)
   })
 })
+
+test('the introduction counts the days since the project became open source', async ({ page }) => {
+  await page.goto('/about')
+  const section = page.locator('section', { has: page.getByRole('heading', { name: '开源、非盈利，一直免费' }) })
+  // The date without its time, as the visitor sees it.
+  const days = Math.floor((Date.now() - new Date('2021-01-21T00:00').getTime()) / 86_400_000)
+  await expect(section.getByText(`${days.toLocaleString('en-US')}天`, { exact: true })).toBeVisible()
+  await expect(section.getByText(/^\d{2,},\d{3}$/)).toBeVisible()
+  await expect(section.getByRole('button', { name: '支持我们' })).toBeVisible()
+})
+
+test('the introduction can be found from the practice in every width', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 700 })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const link = page.locator('header').getByRole('link', { name: '关于', exact: true })
+  await link.click()
+  await expect(heading(page)).toBeVisible()
+
+  await page.goBack()
+  await page.setViewportSize({ width: 1100, height: 700 })
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expect(link).toBeHidden()
+  await page.getByRole('button', { name: '更多' }).click()
+  await page.getByRole('menuitem', { name: '关于 Qwerty Learner' }).click()
+  await expect(heading(page)).toBeVisible()
+})
