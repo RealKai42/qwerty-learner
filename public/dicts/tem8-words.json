@@ -110,7 +110,7 @@
   {
     "name": "sense",
     "trans": [
-      "n. 感觉，功能；观念；道理；理智",
+      "n. 感觉；意义；观念；道理；理智",
       "vt. 感觉到；检测"
     ],
     "usphone": "sens",
@@ -379,7 +379,7 @@
   {
     "name": "event",
     "trans": [
-      "n. 事件，大事；项目；结果"
+      "n. 事件，大事；活动；比赛项目；结果"
     ],
     "usphone": "ɪˈvent",
     "ukphone": "ɪˈvent"
@@ -878,7 +878,7 @@
     "name": "boost",
     "trans": [
       "n. 推动；帮助；宣扬",
-      "vi. 宣扬；偷窃",
+      "vi. 宣扬",
       "vt. 促进；增加；支援"
     ],
     "usphone": "buːst",
@@ -3635,8 +3635,7 @@
   {
     "name": "meager",
     "trans": [
-      "adj. 贫乏的；瘦的",
-      "n. 兆"
+      "adj. 贫乏的；微薄的；瘦的"
     ],
     "usphone": "ˈmiːɡər",
     "ukphone": "ˈmiːɡə(r)"
@@ -3855,7 +3854,7 @@
   {
     "name": "patchy",
     "trans": [
-      "adj. 不调和的；拼凑成的；有补丁的"
+      "adj. 零散的；分布不均的；参差不齐的；有补丁的"
     ],
     "usphone": "ˈpætʃi",
     "ukphone": "ˈpætʃi"
@@ -5782,10 +5781,8 @@
   {
     "name": "blanch",
     "trans": [
-      "n. 铅矿石",
-      "vi. 漂白；发白；变白",
-      "vt. 漂白；使变白",
-      "adj. 漂白的；银白色的"
+      "vi. （脸色）变苍白；变白",
+      "vt. 使变白；（用沸水）焯"
     ],
     "usphone": "blæntʃ",
     "ukphone": "blɑːntʃ"
@@ -10382,8 +10379,8 @@
   {
     "name": "husky",
     "trans": [
-      "adj. 声音沙哑的；有壳的；强壮的",
-      "n. 强壮结实之人；爱斯基摩人"
+      "adj. （声音）沙哑的；强壮的",
+      "n. 哈士奇，爱斯基摩犬"
     ],
     "usphone": "ˈhʌski",
     "ukphone": "ˈhʌski"
@@ -10391,7 +10388,7 @@
   {
     "name": "hype",
     "trans": [
-      "n. 大肆宣传；皮下注射",
+      "n. 大肆宣传；炒作",
       "vt. 大肆宣传；使…兴奋"
     ],
     "usphone": "haɪp",
@@ -12009,7 +12006,7 @@
   {
     "name": "juncture",
     "trans": [
-      "n. 接缝；连接；接合"
+      "n. 关头，时刻；接合点；连接"
     ],
     "usphone": "ˈdʒʌŋktʃər",
     "ukphone": "ˈdʒʌŋktʃə(r)"
@@ -12083,7 +12080,8 @@
   {
     "name": "lapse",
     "trans": [
-      "n. (一时的) 走神，判断错误"
+      "n. 小过失；走神，疏忽；（时间的）流逝；失效",
+      "vi. （时间）流逝；失效；陷入"
     ],
     "usphone": "læps",
     "ukphone": "læps"
@@ -12185,8 +12183,8 @@
   {
     "name": "literate",
     "trans": [
-      "adj. 受过教育的；精通文学的",
-      "n. 学者"
+      "adj. 有读写能力的；有文化修养的",
+      "n. 能读会写的人"
     ],
     "usphone": "ˈlɪtərət",
     "ukphone": "ˈlɪtərət"
@@ -12194,7 +12192,7 @@
   {
     "name": "livid",
     "trans": [
-      "adj. 铅色的；青灰色的；非常生气的"
+      "adj. 暴怒的；青灰色的，铅色的"
     ],
     "usphone": "ˈlɪvɪd",
     "ukphone": "ˈlɪvɪd"
@@ -13252,8 +13250,7 @@
   {
     "name": "optimise",
     "trans": [
-      "vt. 使优化；充分利用",
-      "vi. 表示乐观"
+      "vt. 使最优化；充分利用"
     ],
     "usphone": "ˈɑːptɪmaɪz",
     "ukphone": "ˈɒptɪmaɪz"
@@ -14393,9 +14390,9 @@
   {
     "name": "rap",
     "trans": [
-      "n. 轻敲",
-      "vi. 敲击；交谈",
-      "vt. 抢走；轻敲；敲击致使；使着迷"
+      "n. 说唱音乐；轻敲",
+      "vi. 敲击；说唱",
+      "vt. 轻敲；严厉批评"
     ],
     "usphone": "ræp",
     "ukphone": "ræp"
@@ -16172,8 +16169,7 @@
   {
     "name": "tatters",
     "trans": [
-      "n. 破衣服；梭织者；碎片（tatter的复数）",
-      "v. 撕碎；把…穿破（tatter的三单形式）"
+      "n. 破衣服；碎片（tatter 的复数）"
     ],
     "usphone": "ˈtætərz",
     "ukphone": "ˈtætəz"
@@ -17203,8 +17199,7 @@
   {
     "name": "zenith",
     "trans": [
-      "n. 顶峰；顶点；最高点",
-      "n. 真力时（瑞士名表）"
+      "n. 顶峰；顶点；最高点；天顶"
     ],
     "usphone": "ˈziːnɪθ",
     "ukphone": "ˈzenɪθ"
@@ -18463,7 +18458,7 @@
   {
     "name": "beeper",
     "trans": [
-      "n. 能发出哔哔声音的仪器；导弹遥控员"
+      "n. 寻呼机；能发出哔哔声的装置"
     ],
     "usphone": "ˈbiːpər",
     "ukphone": "ˈbiːpə(r)"
@@ -18682,8 +18677,7 @@
   {
     "name": "blues",
     "trans": [
-      "n. 忧郁布鲁斯歌曲；蓝色物（blue的复数）",
-      "v. 把…染成蓝色（blue的第三人称单数）"
+      "n. 忧郁，沮丧；布鲁斯音乐，蓝调"
     ],
     "usphone": "bluːz",
     "ukphone": "bluːz"
@@ -18729,8 +18723,8 @@
     "trans": [
       "真正的；真诚的"
     ],
-    "usphone": "ˌboʊnə ˈfaɪdi",
-    "ukphone": "ˌbəʊnə ˈfaɪdi"
+    "usphone": "",
+    "ukphone": ""
   },
   {
     "name": "bonfire",
@@ -18765,8 +18759,8 @@
     "trans": [
       "陷阱；饵雷"
     ],
-    "usphone": "ˈbuːbi træp",
-    "ukphone": "ˈbuːbi træp"
+    "usphone": "",
+    "ukphone": ""
   },
   {
     "name": "boon",
@@ -19291,7 +19285,7 @@
   {
     "name": "catwalk",
     "trans": [
-      "n. 猫步；狭小通道；桥上人行道"
+      "n. （时装表演的）T 台；（桥上或机器旁的）狭窄通道"
     ],
     "usphone": "ˈkætwɔːk",
     "ukphone": "ˈkætwɔːk"
@@ -19712,7 +19706,7 @@
   {
     "name": "colt",
     "trans": [
-      "n. 柯尔特式自动手枪；柯尔特公司（美著名制枪厂商）"
+      "n. 小马驹；新手；（Colt）柯尔特手枪"
     ],
     "usphone": "koʊlt",
     "ukphone": "kəʊlt"
@@ -20460,7 +20454,7 @@
   {
     "name": "demo",
     "trans": [
-      "n. 演示；样本唱片；示威；民主党员"
+      "n. 演示；样本唱片；示威"
     ],
     "usphone": "ˈdemoʊ",
     "ukphone": "ˈdeməʊ"
@@ -21041,10 +21035,9 @@
   {
     "name": "dope",
     "trans": [
-      "n. 笨蛋；麻醉药物；涂料",
-      "vt. 上涂料；服药",
-      "vi. 吸毒；吸毒成瘾",
-      "（俚）酷毙了"
+      "n. （俚）毒品；兴奋剂；笨蛋；内幕消息",
+      "vt. 给…服用兴奋剂或麻醉药",
+      "vi. 吸毒"
     ],
     "usphone": "doʊp",
     "ukphone": "dəʊp"
@@ -21135,8 +21128,7 @@
     "trans": [
       "n. 浅褐色；无生气；邋遢；小额",
       "adj. 单调的；土褐色的",
-      "vt. 使无生气",
-      "vi. 嫖妓"
+      "vt. 使无生气"
     ],
     "usphone": "dræb",
     "ukphone": "dræb"
@@ -22049,7 +22041,7 @@
   {
     "name": "exodus",
     "trans": [
-      "n. （第二卷）"
+      "n. （大批人的）离去，外出；（Exodus）《出埃及记》"
     ],
     "usphone": "ˈeksədəs",
     "ukphone": "ˈeksədəs"
@@ -22081,8 +22073,8 @@
   {
     "name": "exploit",
     "trans": [
-      "n. 勋绩；功绩",
-      "vt. 开发，开拓；剥削；开采"
+      "vt. 利用；开发，开采；剥削",
+      "n. 英勇的行为；功绩"
     ],
     "usphone": "ɪkˈsplɔɪt",
     "ukphone": "ɪkˈsplɔɪt"
@@ -22549,7 +22541,8 @@
   {
     "name": "fire-bomb",
     "trans": [
-      "燃烧弹"
+      "n. 燃烧弹",
+      "vt. 用燃烧弹袭击"
     ],
     "usphone": "ˈfaɪərbɑːm",
     "ukphone": "ˈfaɪəbɒm"
@@ -23081,8 +23074,8 @@
   {
     "name": "franchise",
     "trans": [
-      "n. 特权；公民权；经销权；管辖权",
-      "vt. 给…以特许（或特权）；赋予公民权"
+      "n. 特许经营权；特许经销店；选举权，公民权",
+      "vt. 给…以特许经营权"
     ],
     "usphone": "ˈfræntʃaɪz",
     "ukphone": "ˈfræntʃaɪz"
@@ -23263,7 +23256,7 @@
   {
     "name": "fur-lined",
     "trans": [
-      "衬毛皮的"
+      "adj. 衬毛皮的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -23505,7 +23498,7 @@
   {
     "name": "graffiti",
     "trans": [
-      "n. 墙上乱写乱画的东西（graffito的复数形式）"
+      "n. （公共场所墙上的）涂鸦（graffito 的复数）"
     ],
     "usphone": "ɡrəˈfiːti",
     "ukphone": "ɡrəˈfiːti"
@@ -24026,8 +24019,7 @@
   {
     "name": "haystack",
     "trans": [
-      "n. 干草堆",
-      "比喻如大海捞针般难找"
+      "n. 干草堆"
     ],
     "usphone": "ˈheɪstæk",
     "ukphone": "ˈheɪstæk"
@@ -24830,7 +24822,7 @@
   {
     "name": "hospice",
     "trans": [
-      "n. 收容所；旅客招待所；救济院"
+      "n. 临终关怀医院；安养院；（旧时的）旅客招待所"
     ],
     "usphone": "ˈhɑːspɪs",
     "ukphone": "ˈhɒspɪs"
@@ -25072,8 +25064,7 @@
   {
     "name": "hunk",
     "trans": [
-      "n. 大块，大片；厚块；（俚语）强壮",
-      "adj. 好的；行的"
+      "n. 大块，厚块；（俚）健壮的男子"
     ],
     "usphone": "hʌŋk",
     "ukphone": "hʌŋk"
@@ -25663,7 +25654,7 @@
   {
     "name": "iodide",
     "trans": [
-      "n. 碘负离子"
+      "n. 碘化物"
     ],
     "usphone": "ˈaɪədaɪd",
     "ukphone": "ˈaɪədaɪd"
@@ -26344,7 +26335,7 @@
   {
     "name": "lotus",
     "trans": [
-      "n. 莲花（汽车品牌）"
+      "n. 莲花；荷花"
     ],
     "usphone": "ˈloʊtəs",
     "ukphone": "ˈləʊtəs"
@@ -26858,7 +26849,7 @@
   {
     "name": "mayhem",
     "trans": [
-      "n. 故意的伤害罪；重伤罪；蓄意的破坏"
+      "n. 混乱，骚乱；故意伤害罪"
     ],
     "usphone": "ˈmeɪhem",
     "ukphone": "ˈmeɪhem"
@@ -27679,7 +27670,7 @@
   {
     "name": "nigger",
     "trans": [
-      "n. 黑鬼（蔑称）；社会地位低下的人"
+      "n. 黑鬼（极具冒犯性的蔑称，切勿使用）"
     ],
     "usphone": "ˈnɪɡər",
     "ukphone": "ˈnɪɡə(r)"
@@ -28234,7 +28225,7 @@
   {
     "name": "paddy",
     "trans": [
-      "n. 稻田"
+      "n. 稻田（复数 paddies）"
     ],
     "usphone": "ˈpædi",
     "ukphone": "ˈpædi"
@@ -29726,8 +29717,8 @@
   {
     "name": "recapture",
     "trans": [
-      "vt. 夺回；拿回；再体验；政府征收再经历",
-      "n. 夺回；取回；政府对公司超额收益或利润的征收"
+      "vt. 夺回；重新体验；再现",
+      "n. 夺回；取回"
     ],
     "usphone": "ˌriːˈkæptʃər",
     "ukphone": "ˌriːˈkæptʃə(r)"
@@ -31049,8 +31040,7 @@
   {
     "name": "self-annihilation",
     "trans": [
-      "自我消失(与神合为一体)",
-      "自毁，自杀"
+      "n. 自我毁灭；自我消失（与神合为一体）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -31074,7 +31064,7 @@
   {
     "name": "self-made",
     "trans": [
-      "adj. 自制的；自力更生的；自造的"
+      "adj. 靠自己奋斗成功的，白手起家的；自制的"
     ],
     "usphone": "ˌself ˈmeɪd",
     "ukphone": "ˌself ˈmeɪd"
@@ -31897,7 +31887,7 @@
   {
     "name": "snout",
     "trans": [
-      "n. 鼻子；猪嘴；烟草；鼻口部；口吻状物"
+      "n. 鼻子；猪嘴；鼻口部；口吻状物"
     ],
     "usphone": "snaʊt",
     "ukphone": "snaʊt"
@@ -33340,7 +33330,7 @@
   {
     "name": "tom",
     "trans": [
-      "n. 汤姆（男子名）"
+      "n. 雄性动物，（尤指）雄猫；（Tom）汤姆（男子名）"
     ],
     "usphone": "tɑːm",
     "ukphone": "tɒm"
@@ -34333,7 +34323,7 @@
   {
     "name": "ventricular",
     "trans": [
-      "adj. 心室的；脑室的；膨胀的；腹部的"
+      "adj. 心室的；脑室的"
     ],
     "usphone": "venˈtrɪkjələr",
     "ukphone": "venˈtrɪkjələ(r)"
@@ -40768,8 +40758,7 @@
     "name": "holy",
     "trans": [
       "n. 神圣的东西",
-      "adj. 圣洁的，神圣的；至善的",
-      "（俚）太棒了"
+      "adj. 圣洁的，神圣的；至善的"
     ],
     "usphone": "ˈhoʊli",
     "ukphone": "ˈhəʊli"
@@ -41456,8 +41445,8 @@
   {
     "name": "institute",
     "trans": [
-      "n. 学会，协会；学院",
-      "vt. 开始（调查）；制定；创立；提起（诉讼）"
+      "n. 研究所；学院；学会，协会",
+      "vt. 制定，建立；开始（调查）；提起（诉讼）"
     ],
     "usphone": "ˈɪnstɪtuːt",
     "ukphone": "ˈɪnstɪtjuːt"
@@ -43131,9 +43120,8 @@
   {
     "name": "phase",
     "trans": [
-      "n. 月相",
-      "n. （月亮的）盈亏",
-      "n. 时期"
+      "n. 阶段，时期；相位；（月亮的）盈亏",
+      "vt. 分阶段进行"
     ],
     "usphone": "feɪz",
     "ukphone": "feɪz"
