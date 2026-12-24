@@ -1,20 +1,20 @@
 import { useVoiceMode } from '@/hooks/useVoiceMode'
-import { sentenceConfigAtom } from '@/store/sentenceAtom'
-import { useAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
 
 type VoiceNoticeProps = {
+  isDictation: boolean
   /** Whether the user asked for the sentence. Without that, only dictation needs a voice. */
   isAsked: boolean
   onClose: () => void
+  /** What to type instead of a dictation, and how to change to it. */
+  way: 'translation' | 'copy'
+  onLeaveDictation: () => void
 }
 
 /** Says why there is no sound, and leads out of dictation, which cannot be done without. */
-export default function VoiceNotice({ isAsked, onClose }: VoiceNoticeProps) {
+export default function VoiceNotice({ isDictation, isAsked, way, onClose, onLeaveDictation }: VoiceNoticeProps) {
   const { t } = useTranslation()
   const mode = useVoiceMode()
-  const [{ hint }, setConfig] = useAtom(sentenceConfigAtom)
-  const isDictation = hint === 'dictation'
   if (mode !== 'unavailable' || !(isDictation || isAsked)) return null
 
   return (
@@ -29,11 +29,11 @@ export default function VoiceNotice({ isAsked, onClose }: VoiceNoticeProps) {
         onClick={(e) => {
           // Focus here would take the next Space from the sentence.
           e.currentTarget.blur()
-          if (isDictation) setConfig((old) => ({ ...old, hint: 'translation' }))
+          if (isDictation) onLeaveDictation()
           onClose()
         }}
       >
-        {t(isDictation ? 'sentence.useTranslation' : 'common.close')}
+        {t(!isDictation ? 'common.close' : way === 'copy' ? 'sentence.useCopy' : 'sentence.useTranslation')}
       </button>
     </div>
   )

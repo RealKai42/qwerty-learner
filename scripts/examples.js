@@ -1,10 +1,8 @@
 // All example sentences are in one library, examples/en.json. A dictionary that gives a word another meaning gets
 // its sentence from examples/other-meanings.json, or none. The app downloads only the sentences of the dictionary
 // in use, so a build writes one file for each dictionary. See examples/README.md.
-const { createHash } = require('crypto')
-const fs = require('fs')
-const path = require('path')
 const { listDictionaries, readJson, readWords } = require('./dictionaries')
+const { generatedFilesPlugin } = require('./generatedFiles')
 
 const LIBRARY = 'examples/en.json'
 const OTHER_MEANINGS = 'examples/other-meanings.json'
@@ -52,33 +50,7 @@ const examplesPlugin = () => {
     else without.push(dictionary.id)
   })
 
-  // Browsers keep a file for good, so its address changes whenever a sentence or a word list does.
-  const hash = createHash('sha256')
-  files.forEach((json, id) => hash.update(id).update(json))
-  const version = hash.digest('hex').slice(0, 10)
-
-  let outDir
-  return {
-    name: 'examples',
-    config: () => ({ define: { EXAMPLES: JSON.stringify({ version, without }) } }),
-    configResolved: (config) => {
-      outDir = path.resolve(config.root, config.build.outDir)
-    },
-    configureServer: (server) => {
-      server.middlewares.use('/examples', (request, response, next) => {
-        const id = decodeURIComponent(request.url.slice(1).split('?')[0]).replace(`.${version}.json`, '')
-        if (!files.has(id)) return next()
-        response.setHeader('Content-Type', 'application/json')
-        response.end(files.get(id))
-      })
-    },
-    // Written here instead of handed to Rollup, which would compress and list each of them.
-    writeBundle: () => {
-      const directory = path.join(outDir, 'examples')
-      fs.mkdirSync(directory, { recursive: true })
-      files.forEach((json, id) => fs.writeFileSync(path.join(directory, `${id}.${version}.json`), json))
-    },
-  }
+  return generatedFilesPlugin('examples', files, (version) => ({ EXAMPLES: JSON.stringify({ version, without }) }))
 }
 
 module.exports = { LIBRARY, OTHER_MEANINGS, meaningKey, listEnglishDictionaries, examplesPlugin }

@@ -152,6 +152,7 @@ export default function DataSetting() {
               {pending.preview.newSavedWords > 0 && `${t('settings.data.newSavedWords', { total: pending.preview.newSavedWords })} `}
               {pending.preview.newKnownWords > 0 && `${t('settings.data.newKnownWords', { total: pending.preview.newKnownWords })} `}
               {pending.preview.newSentences > 0 && `${t('settings.data.newSentences', { total: pending.preview.newSentences })} `}
+              {pending.preview.newArticles > 0 && `${t('settings.data.newArticles', { total: pending.preview.newArticles })} `}
               {t('settings.data.deletedComeBack')}
             </p>
             {pending.backup.state && (
@@ -183,6 +184,8 @@ export default function DataSetting() {
                 : t('settings.data.importedOther')}
               {lastMerge.addedSentenceCount > 0 &&
                 ` ${t('settings.data.importedSentences', { total: lastMerge.addedSentenceCount.toLocaleString() })}`}
+              {lastMerge.addedArticleCount > 0 &&
+                ` ${t('settings.data.importedArticles', { total: lastMerge.addedArticleCount.toLocaleString() })}`}
             </p>
             <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={onUndo} disabled={isBusy}>
               {t('wordBook.undo')}

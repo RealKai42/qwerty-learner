@@ -1,6 +1,6 @@
 import type { ErrorHandleType } from '@/typings'
 import { straightenQuotes, withoutAccent } from '@/utils'
-import type { SentenceMistake } from '@/utils/db/sentences'
+import type { SentenceMistake, SentenceMode } from '@/utils/db/sentences'
 
 export type TyperSettings = {
   /** 'clear' starts the word over after a mistake. 'continue' marks the letter, and the user goes on or corrects it. */
@@ -14,6 +14,14 @@ export type TyperLine = {
   /** Words to hide, in lower case. */
   blanks: string[]
   hides: 'nothing' | 'blanks' | 'all'
+}
+
+/** What each way to type hides. */
+export const HIDDEN: Record<SentenceMode, TyperLine['hides']> = {
+  copy: 'nothing',
+  cloze: 'blanks',
+  translation: 'all',
+  dictation: 'all',
 }
 
 /** A letter that was typed: right, left out, or another character in its place. */
@@ -216,7 +224,7 @@ export class SentenceTyper {
     }
 
     // One space too many is not a mistake.
-    if (character === ' ' && word.position === 0) return
+    if (character === ' ' && word.position === 0 && !this.isComplete(word)) return
 
     if (this.isComplete(word)) {
       if (character === ' ') this.finishWord()
@@ -340,7 +348,9 @@ export class SentenceTyper {
 
   private checkLine() {
     const word = this.word
-    const isLast = this.words[this.current + 1]?.line !== word.line
+    let next = this.current + 1
+    while (this.words[next] && this.isMark(this.words[next])) next++
+    const isLast = this.words[next]?.line !== word.line
     if (isLast && this.isComplete(word)) this.completeLine(word.line)
   }
 
@@ -360,9 +370,14 @@ export class SentenceTyper {
     })
   }
 
-  private finishWord() {
+  /** Whether it has no letters, such as a dash on its own. The space takes it along, and typing it is no mistake. */
+  private isMark(word: TyperWord): boolean {
+    return !this.getSettings().isStrict && !word.characters.some(isLetter)
+  }
+
+  private finishWord(isTakenAlong = false): void {
     const word = this.word
-    this.countKey(true)
+    if (!isTakenAlong) this.countKey(true)
     for (let i = word.position; i < word.characters.length; i++) word.marks[i] = isLetter(word.characters[i]) ? 'missed' : 'right'
     word.position = word.characters.length
     word.isFinished = true
@@ -378,6 +393,7 @@ export class SentenceTyper {
     }
     this.current++
     next.version++
+    if (next.line === word.line && this.isMark(next)) return this.finishWord(true)
     if (next.line !== word.line) {
       // The sentence can be ahead already, when the user went back to an earlier one.
       if (next.position > 0 || next.isFinished || this.lines[next.line].isTyped) return this.goToLine(next.line)

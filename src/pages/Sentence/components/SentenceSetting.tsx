@@ -7,10 +7,17 @@ import { hotkeyConfigAtom } from '@/store'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { formatHotkey } from '@/utils/hotkeys'
 import { useAtom, useAtomValue } from 'jotai'
+import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAdjustments from '~icons/tabler/adjustments-horizontal'
 
-export default function SentenceSetting() {
+type SentenceSettingProps = {
+  label: string
+  /** The settings that only this page has. */
+  children?: ReactNode
+}
+
+export default function SentenceSetting({ label, children }: SentenceSettingProps) {
   const { t } = useTranslation()
   const [{ isReadAloud, onMistake, isStrict }, setConfig] = useAtom(sentenceConfigAtom)
   const { peek, pronounce } = useAtomValue(hotkeyConfigAtom)
@@ -24,7 +31,7 @@ export default function SentenceSetting() {
   ]
 
   return (
-    <ToolPopover label={t('sentence.settings.title')} button={<IconAdjustments className={TOOL_ICON} />} align="end">
+    <ToolPopover label={label} button={<IconAdjustments className={TOOL_ICON} />} align="end">
       <SettingGroup>
         <SettingSwitch
           label={t('sentence.settings.readAloud')}
@@ -40,6 +47,7 @@ export default function SentenceSetting() {
           checked={isReadAloud}
           onChange={(isReadAloud) => setConfig((old) => ({ ...old, isReadAloud }))}
         />
+        {children}
         <SettingSwitch
           label={t('sentence.settings.keep')}
           description={t(isKept ? 'sentence.settings.keepOn' : 'sentence.settings.keepOff')}

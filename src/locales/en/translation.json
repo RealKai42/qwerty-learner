@@ -571,6 +571,7 @@
       "newSavedWords": "Adds {{total}} saved words.",
       "newKnownWords": "Adds {{total}} known words.",
       "newSentences": "Adds {{total}} sentence records.",
+      "newArticles": "Adds {{total}} pasted articles.",
       "deletedComeBack": "Mistakes or words that you have deleted come back if the backup still has them.",
       "takeState": "Also use the settings and the current dictionary of the backup",
       "confirmImport": "Merge",
@@ -578,6 +579,7 @@
       "imported": "Merged. {{total}} new records.",
       "importedOther": "Merged.",
       "importedSentences": "{{total}} new sentence records.",
+      "importedArticles": "{{total}} new pasted articles.",
       "nothingNew": "Everything in the backup is already here. Nothing has changed.",
       "undone": "Everything is as it was before the merge.",
       "undoFailed": "The merge is not completely undone. Please try again.",
@@ -879,7 +881,8 @@
     "switch": {
       "label": "What to practice",
       "words": "Words",
-      "sentences": "Sentences"
+      "sentences": "Sentences",
+      "articles": "Text"
     },
     "group": "Group {{number}}",
     "switchGroup": "Switch group",
@@ -938,6 +941,7 @@
     "noVoice": "This sentence cannot be read aloud right now. Check the network. With an English voice from the system settings, it also works offline.",
     "noVoiceForDictation": "This sentence cannot be read aloud right now, so there is nothing to write down. Check the network, or type from the translation for now.",
     "useTranslation": "Type from the translation",
+    "useCopy": "Copy instead",
     "space": "Space",
     "nextLine": "Next",
     "showResult": "See the results",
@@ -963,6 +967,110 @@
       "retry": "Retype {{total}} with mistakes",
       "finishedDictionary": "You have typed all sentences of this dictionary.",
       "earlier": "This is the last group. Next are the earlier sentences that you have not typed yet."
+    }
+  },
+  "article": {
+    "intro": "Choose an article, or paste some English of your own.",
+    "goOn": "Go on",
+    "own": "Pasted",
+    "showAll": "Show all {{total}}",
+    "library": "Library",
+    "kind": "Kind",
+    "kinds": {
+      "all": "All",
+      "fable": "Fables",
+      "life": "Health and life",
+      "classic": "Classics",
+      "poem": "Poems",
+      "speech": "Speeches"
+    },
+    "levels": {
+      "1": "Easy",
+      "2": "Medium",
+      "3": "Hard"
+    },
+    "part": "Part {{number}}",
+    "partOf": "Part {{number}} of {{total}}",
+    "sentenceOf": "Sentence {{number}} of {{total}}",
+    "notStarted": "Not started",
+    "done": "Finished",
+    "switchPart": "Switch part",
+    "others": "Other articles",
+    "back": "Back to the articles",
+    "restart": "Start over",
+    "editText": "Edit the text",
+    "rename": "Rename",
+    "delete": "Delete",
+    "more": "More for {{name}}",
+    "name": "Name of the article",
+    "deleted": "Deleted “{{name}}”.",
+    "sources": "Everything in the library is free of copyright. The source is shown at the end of an article. The Chinese is translated by AI.",
+    "repositories": "The texts come from {{total}} open source repositories",
+    "ai": "The Chinese is translated by AI",
+    "separator": ", ",
+    "loadFailed": "Couldn't load the article",
+    "saveFailed": "Your browser couldn't save the article or the last result. It may be out of space, or not allowed to save. Keep this page open.",
+    "partDone": "Part {{number}} finished",
+    "stuck": "Held up by",
+    "nextPart": "Next part",
+    "box": {
+      "label": "English text",
+      "placeholder": "Press {{key}} to paste your own English and start typing",
+      "start": "Start",
+      "empty": "There is no text yet.",
+      "nothing": "There is no English to type in it. Chinese, links and emoji are left out."
+    },
+    "edit": {
+      "title": "Edit the text",
+      "detail": "Each row is a sentence. You go on where you were.",
+      "save": "Save and go on",
+      "cancel": "Cancel"
+    },
+    "exercise": {
+      "untyped": "Sentences you left out",
+      "missed": "Once more"
+    },
+    "settings": {
+      "title": "Article settings",
+      "translation": "Show the Chinese",
+      "translationDetail": "Every article of the library has it",
+      "noTranslation": "Pasted articles have no Chinese"
+    },
+    "removed": {
+      "chinese": "Chinese",
+      "links": "links ({{total}})",
+      "times": "times ({{total}})",
+      "bullets": "list marks ({{total}})",
+      "footnotes": "note numbers ({{total}})",
+      "emoji": "emoji ({{total}})",
+      "symbols": "symbols without a key ({{total}})"
+    },
+    "notice": {
+      "resumed": "Going on at sentence {{number}}.",
+      "pastedBeforeAt": "You have pasted this before. Going on at sentence {{number}}.",
+      "pastedBefore": "You have pasted this before.",
+      "pasted": "{{words}} words in {{sentences}} sentences.",
+      "removed": "Left out: {{list}}.",
+      "code": "This looks like code. Each row is a sentence, and you can leave out the symbols.",
+      "cut": "The text is too long. Only the first 50,000 words or so are here.",
+      "discard": "Don't type this",
+      "unsavedEdit": "Your changes were not saved.",
+      "editAgain": "Go on editing"
+    },
+    "result": {
+      "finished": "Article finished",
+      "exercise": "Typed once more",
+      "open": "{{total}} sentences left",
+      "skipped": "You skipped everything",
+      "skippedSome": ", {{total}} left out",
+      "before": "Last time {{value}}",
+      "typeRest": "Type the other {{total}}",
+      "typeSkipped": "Type the {{total}} left out",
+      "next": "Next: {{name}}",
+      "again": "Type it again",
+      "againCloze": "Again with blanks",
+      "source": "By {{by}}. The text is from",
+      "original": "The original"
     }
   }
 }
