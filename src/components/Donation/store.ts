@@ -23,11 +23,21 @@ export function readHistory(): DonationHistory {
 }
 
 const historyAtom = atom<DonationHistory>(readHistory())
+// Another tab can invite, or thank for a donation.
+historyAtom.onMount = (setHistory) => {
+  const onStorage = ({ key }: StorageEvent) => {
+    if (key === STORAGE_KEY || key === null) setHistory(readHistory())
+  }
+  setHistory(readHistory())
+  window.addEventListener('storage', onStorage)
+  return () => window.removeEventListener('storage', onStorage)
+}
 
 export const donationHistoryAtom = atom(
   (get) => get(historyAtom),
-  (get, set, update: (old: DonationHistory) => DonationHistory) => {
-    const history = update(get(historyAtom))
+  (_get, set, update: (old: DonationHistory) => DonationHistory) => {
+    // The news from another tab may not have arrived yet, and a donation must not get lost.
+    const history = update(readHistory())
     set(historyAtom, history)
     safeStorage.setItem(STORAGE_KEY, JSON.stringify(history))
   },

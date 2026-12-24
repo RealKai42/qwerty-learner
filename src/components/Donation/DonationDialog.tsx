@@ -23,8 +23,9 @@ import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
 import { Dialog, RadioGroup, Transition } from '@headlessui/react'
 import dayjs from 'dayjs'
-import { useAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
@@ -42,6 +43,8 @@ type Content = { dialog: DonationDialogState; stats: PracticeStats }
 
 export default function DonationDialog() {
   const [dialog, setDialog] = useAtom(donationDialogAtom)
+  // Keeps up with other tabs while the dialog is closed.
+  useAtomValue(donationHistoryAtom)
   // The content stays while the dialog fades out.
   const [content, setContent] = useState<Content | null>(null)
   const [goodbye, setGoodbye] = useState<PracticeStats | null>(null)
@@ -125,6 +128,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
     return { seed, picks }
   })
 
+  const amountsRef = useRef<HTMLElement>(null)
   const panelRef = useRef<HTMLDivElement>(null)
   const isRecordedRef = useRef(false)
   const isConfirmedRef = useRef(false)
@@ -161,6 +165,12 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
       sayGoodbye()
     }
     close()
+  }
+
+  const onChangeAmount = () => {
+    // The amounts take the place of the button, and its focus.
+    flushSync(() => setShowsAmounts(true))
+    amountsRef.current?.querySelector<HTMLElement>('[aria-checked="true"]')?.focus()
   }
 
   const onMute = () => {
@@ -261,6 +271,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
 
                         {showsAmounts && (
                           <RadioGroup
+                            ref={amountsRef}
                             value={amount}
                             onChange={(value: Amount) => {
                               setAmount(value)
@@ -299,11 +310,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                         ) : (
                           <div className="mt-3 flex items-center justify-between gap-3">
                             <p className="text-[15px] font-medium">{amountText}</p>
-                            <button
-                              type="button"
-                              className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`}
-                              onClick={() => setShowsAmounts(true)}
-                            >
+                            <button type="button" className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`} onClick={onChangeAmount}>
                               {t('donate.changeAmount')}
                             </button>
                           </div>

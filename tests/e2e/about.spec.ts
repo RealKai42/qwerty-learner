@@ -155,6 +155,7 @@ test.describe('on a phone', () => {
     const dialog = page.getByRole('dialog')
     await expect(dialog.getByRole('link', { name: '打开支付宝，付 36 元' })).toBeVisible()
     await dialog.getByRole('button', { name: '换个金额' }).click()
+    await expect(dialog.getByRole('radio', { name: '36' })).toBeFocused()
 
     const links = new Set<string | null>()
     for (const amount of ['6', '12', '36', '50', '66', '随意']) {

@@ -2,7 +2,7 @@ import { loadDonationFonts } from './fonts'
 import type { ChapterResult, InviteScene, PracticeStats } from './rules'
 import { RULES, chooseInvite } from './rules'
 import { readChapterResult, readPracticeStats, toSentenceResult } from './stats'
-import { donationDialogAtom, donationHistoryAtom } from './store'
+import { donationDialogAtom, donationHistoryAtom, readHistory } from './store'
 import { getDictionaryName } from '@/i18n/dictionary'
 import type { Session } from '@/pages/Sentence/session'
 import type { TypingState } from '@/pages/Typing/store/type'
@@ -28,12 +28,11 @@ export function useSentenceInvite(finished: Session | undefined) {
 
 /** Invites to donate at a good moment, after the results have had some time for themselves. */
 function useDonationInvite(isFinished: boolean, readResult: () => Promise<ChapterResult> | ChapterResult | undefined) {
-  const history = useAtomValue(donationHistoryAtom)
   const setHistory = useSetAtom(donationHistoryAtom)
   const setDialog = useSetAtom(donationDialogAtom)
 
-  const latest = useRef({ history, readResult })
-  latest.current = { history, readResult }
+  const latestReadResult = useRef(readResult)
+  latestReadResult.current = readResult
 
   useEffect(() => {
     if (!isFinished) return
@@ -60,13 +59,12 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
       }))
     }
 
-    const delay = latest.current.history.deferrals > 0 ? RULES.shortDelay : RULES.delay
+    const delay = readHistory().deferrals > 0 ? RULES.shortDelay : RULES.delay
     // The records of the last word and the chapter are saved in the meantime.
     timer = window.setTimeout(async () => {
-      const { history, readResult } = latest.current
-      const [stats, chapter] = await Promise.all([readPracticeStats(), readResult()])
+      const [stats, chapter] = await Promise.all([readPracticeStats(), latestReadResult.current()])
       if (isGone || !chapter) return
-      const decision = chooseInvite(stats, chapter, history, Date.now())
+      const decision = chooseInvite(stats, chapter, readHistory(), Date.now())
       if (!('scene' in decision)) return
       loadDonationFonts()
       invite = { scene: decision.scene, stats }

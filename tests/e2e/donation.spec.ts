@@ -207,6 +207,25 @@ test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
   await expect(page.getByText(/^练了 5\d\d 个词$/)).toBeVisible()
 })
 
+test('a donation in one tab counts in the other', async ({ page, context }) => {
+  await page.goto('/')
+  const other = await context.newPage()
+  await other.goto('/')
+  const support = async (tab: Page) => {
+    await tab.locator('footer').getByRole('button', { name: '支持我们' }).click()
+    await tab.getByRole('button', { name: '我已支持' }).click()
+    await tab.getByRole('button', { name: '完成', exact: true }).click()
+    await expect(tab.getByRole('dialog')).toHaveCount(0)
+  }
+  await support(page)
+  await other.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  await expect(other.getByRole('button', { name: '查看我的纪念图片' })).toBeVisible()
+  await other.keyboard.press('Escape')
+  await expect(other.getByRole('dialog')).toHaveCount(0)
+  await support(other)
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('donation') ?? '{}').supports.length)).toBe(2)
+})
+
 for (const { days, isInvited } of [
   { days: 29, isInvited: false },
   { days: 30, isInvited: true },
