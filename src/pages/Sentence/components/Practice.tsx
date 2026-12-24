@@ -57,8 +57,6 @@ export default function Practice({ session: initialSession, sentences, readAloud
     const isRead = mode === 'dictation' || (mode === 'copy' && config.isReadAloud)
     if (isRead) readAloud.readWhenAllowed(en)
     else readAloud.stop()
-    const next = sentences[line + 1]
-    if (next && (config.isReadAloud || items[line + 1].mode === 'dictation')) readAloud.preload(next.en)
   }
 
   const onLineTyped = (line: number, { words, ...result }: LineResult) => {
@@ -81,6 +79,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
   const eventsRef = useRef({ onEnterLine, onLineTyped, onFinish, playKeySound, playWrongSound, config })
   eventsRef.current = { onEnterLine, onLineTyped, onFinish, playKeySound, playWrongSound, config }
 
+  const isMountedRef = useRef(false)
   const [typer] = useState(() => {
     const lines = items.map(({ mode, word }, index) => ({
       text: sentences[index].en,
@@ -89,7 +88,8 @@ export default function Practice({ session: initialSession, sentences, readAloud
     }))
     const typer = new SentenceTyper(lines, () => eventsRef.current.config, {
       onKey: (isRight) => (isRight ? eventsRef.current.playKeySound() : eventsRef.current.playWrongSound()),
-      onEnterLine: (line) => eventsRef.current.onEnterLine(line),
+      // The first line is entered once the page shows it. Otherwise it would be read twice.
+      onEnterLine: (line) => isMountedRef.current && eventsRef.current.onEnterLine(line),
       onLineTyped: (line, result) => eventsRef.current.onLineTyped(line, result),
       onMistake: (line, draft) => {
         if (!sessionRef.current.isRetry) saveDraft({ ...draft, sessionId: sessionRef.current.id, index: line })
@@ -102,6 +102,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
     return typer
   })
   useEffect(() => {
+    isMountedRef.current = true
     eventsRef.current.onEnterLine(typer.line)
     return () => typer.destroy()
   }, [typer])

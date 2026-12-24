@@ -892,13 +892,15 @@
       "translation": "只看中文",
       "translationDetail": "自己想出整句英文",
       "dictation": "听写",
-      "dictationDetail": "只听声音，打完才显示中文"
+      "dictationDetail": "只听声音，打完才显示中文",
+      "dictationNoVoice": "这台电脑读不出英语，暂时不能听写"
     },
     "settings": {
       "title": "句子设置",
       "readAloud": "自动朗读",
       "readAloudHint": "随时可以按 {{key}} 听",
       "readAloudHintNoKey": "也可以点顶部的喇叭听",
+      "readAloudNoVoice": "这台电脑读不出英语，可以先在系统设置里添加英语语音",
       "keep": "打错后保留输入",
       "keepOff": "现在打错会清空这个词，从头打",
       "keepOn": "用退格键修改，也可以按空格先往下打",
@@ -911,6 +913,9 @@
       "skip": "跳过这句"
     },
     "readAloud": "朗读这一句",
+    "noVoice": "这台电脑读不出英语，可能没有安装英语语音。在系统设置里添加后，重新打开浏览器就能听。",
+    "noVoiceForDictation": "这台电脑读不出英语，没法听写。可以换个方式接着打，或者在系统设置里添加英语语音。",
+    "useTranslation": "换成「只看中文」",
     "space": "空格",
     "nextLine": "下一句",
     "showResult": "看结果",

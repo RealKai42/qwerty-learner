@@ -892,13 +892,15 @@
       "translation": "Translation only",
       "translationDetail": "Come up with the whole sentence",
       "dictation": "Dictation",
-      "dictationDetail": "Listen only. The translation comes at the end"
+      "dictationDetail": "Listen only. The translation comes at the end",
+      "dictationNoVoice": "This computer cannot read English aloud"
     },
     "settings": {
       "title": "Sentence settings",
       "readAloud": "Read aloud",
       "readAloudHint": "Press {{key}} to listen at any time",
       "readAloudHintNoKey": "The speaker at the top reads it too",
+      "readAloudNoVoice": "This computer cannot read English aloud. An English voice can be added in the system settings",
       "keep": "Keep input after a mistake",
       "keepOff": "A mistake now clears the word",
       "keepOn": "Correct it with Backspace, or go on with Space",
@@ -911,6 +913,9 @@
       "skip": "Skip the sentence"
     },
     "readAloud": "Read the sentence aloud",
+    "noVoice": "This computer cannot read English aloud. It may not have an English voice. Add one in the system settings, then open the browser again.",
+    "noVoiceForDictation": "This computer cannot read English aloud, so there is nothing to write down. Type from the translation, or add an English voice in the system settings.",
+    "useTranslation": "Type from the translation",
     "space": "Space",
     "nextLine": "Next",
     "showResult": "See the results",

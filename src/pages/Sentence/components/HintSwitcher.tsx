@@ -1,4 +1,5 @@
 import { MENU_ITEM, PANEL, TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
+import { useVoiceStatus } from '@/hooks/useVoiceStatus'
 import type { SentenceHint } from '@/store/sentenceAtom'
 import { SENTENCE_HINTS, sentenceConfigAtom } from '@/store/sentenceAtom'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -11,6 +12,7 @@ import IconEye from '~icons/tabler/eye'
 export default function HintSwitcher() {
   const { t } = useTranslation()
   const [{ hint }, setConfig] = useAtom(sentenceConfigAtom)
+  const hasNoVoice = useVoiceStatus() === 'unavailable'
   const label = t('sentence.hint.button', { name: t(`sentence.hint.${hint}`) })
 
   return (
@@ -40,7 +42,7 @@ export default function HintSwitcher() {
                 <span className="flex-1">
                   <span className="block font-medium text-gray-900 dark:text-gray-100">{t(`sentence.hint.${value}`)}</span>
                   <span className="block text-[13px] leading-snug text-gray-500 dark:text-gray-400">
-                    {t(`sentence.hint.${value}Detail`)}
+                    {t(value === 'dictation' && hasNoVoice ? 'sentence.hint.dictationNoVoice' : `sentence.hint.${value}Detail`)}
                   </span>
                 </span>
                 <DropdownMenu.ItemIndicator>
