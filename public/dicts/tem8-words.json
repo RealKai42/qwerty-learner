@@ -775,7 +775,7 @@
   {
     "name": "lay",
     "trans": [
-      "vt. 躺下；产卵；搁放；放置",
+      "vt. 产卵；搁放；放置",
       "adj. 世俗的；外行的；没有经验的",
       "n. 位置；短诗；花纹方向；叙事诗",
       "vi. 下蛋；打赌",
@@ -2485,7 +2485,7 @@
   {
     "name": "communicable",
     "trans": [
-      "adj. 可传达的；会传染的；爱说话的"
+      "adj. 可传达的；会传染的"
     ],
     "usphone": "kəˈmjuːnɪkəbl",
     "ukphone": "kəˈmjuːnɪkəbl"
@@ -4049,7 +4049,7 @@
     "name": "proposition",
     "trans": [
       "n. [数] 命题；提议；主题；议题",
-      "vt. 向…提议；向…求欢"
+      "vt. 向…提议"
     ],
     "usphone": "ˌprɑːpəˈzɪʃn",
     "ukphone": "ˌprɒpəˈzɪʃ(ə)n"
@@ -4364,7 +4364,7 @@
   {
     "name": "spite",
     "trans": [
-      "n. 不顾；恶意；怨恨",
+      "n.恶意；怨恨",
       "vt. 刁难；使恼怒"
     ],
     "usphone": "spaɪt",
@@ -5501,7 +5501,6 @@
   {
     "name": "august",
     "trans": [
-      "n. 八月（简写为Aug）",
       "adj. 威严的；令人敬畏的"
     ],
     "usphone": "ɔːˈɡʌst",
@@ -6401,8 +6400,7 @@
       "n. 反对票；反对论",
       "vt. 精读；默记",
       "adv. 反面地",
-      "adj. 欺诈的",
-      "prep. 以…"
+      "adj. 欺诈的"
     ],
     "usphone": "kɑːn",
     "ukphone": "kɒn"
@@ -6817,7 +6815,7 @@
   {
     "name": "crux",
     "trans": [
-      "n. 关键；难题；十字架形，坩埚"
+      "n. 关键；难题；十字架形"
     ],
     "usphone": "krʌks",
     "ukphone": "krʌks"
@@ -8031,7 +8029,7 @@
   {
     "name": "empathy",
     "trans": [
-      "n. 神入；移情作用；执着",
+      "n. 神入；移情作用",
       "n. 感同身受；同感；共鸣"
     ],
     "usphone": "ˈempəθi",
@@ -8156,8 +8154,7 @@
   {
     "name": "enthrone",
     "trans": [
-      "vt. 使登基；立…为王；任为主教；崇拜",
-      "vi. 热心"
+      "vt. 使登基；立…为王；任为主教；崇拜"
     ],
     "usphone": "ɪnˈθroʊn",
     "ukphone": "ɪnˈθrəʊn"
@@ -10005,7 +10002,7 @@
   {
     "name": "heady",
     "trans": [
-      "adj. 兴奋的；任性的；性急的；顽固的；使人头晕的；令人陶醉的"
+      "adj. 兴奋的；性急的；使人头晕的；令人陶醉的"
     ],
     "usphone": "ˈhedi",
     "ukphone": "ˈhedi"
@@ -10438,7 +10435,7 @@
   {
     "name": "idolise",
     "trans": [
-      "vi. 把…当偶像崇拜；崇拜偶像；过度崇拜；偶像化"
+      "vt. 把…当偶像崇拜；崇拜偶像；过度崇拜；偶像化"
     ],
     "usphone": "ˈaɪdəlaɪz",
     "ukphone": "ˈaɪdəˌlaɪz"
@@ -12157,7 +12154,7 @@
   {
     "name": "levity",
     "trans": [
-      "n. 多变；轻浮；轻率；不稳定"
+      "n.轻浮；轻率"
     ],
     "usphone": "ˈlevəti",
     "ukphone": "ˈlevəti"
@@ -12625,7 +12622,7 @@
   {
     "name": "misbehave",
     "trans": [
-      "vi. 作弊；行为不礼貌",
+      "vi.行为不礼貌",
       "vt. 使举止失礼；使行为不端"
     ],
     "usphone": "ˌmɪsbɪˈheɪv",
@@ -12913,8 +12910,7 @@
     "name": "negate",
     "trans": [
       "vt. 否定；取消；使无效",
-      "vi. 否定；否认；无效",
-      "n. 对立面；反面"
+      "vi. 否定；否认；无效"
     ],
     "usphone": "nɪˈɡeɪt",
     "ukphone": "nɪˈɡeɪt"
@@ -13242,7 +13238,7 @@
     "name": "optimize",
     "trans": [
       "vt. 使最优化，使完善",
-      "vi. 优化；持乐观态度"
+      "vi. 优化"
     ],
     "usphone": "ˈɑːptɪmaɪz",
     "ukphone": "ˈɒptɪmaɪz"
@@ -14478,7 +14474,7 @@
   {
     "name": "recur",
     "trans": [
-      "vi. 复发；重现；采用；再来；循环；递归"
+      "vi. 复发；重现；再来；循环；递归"
     ],
     "usphone": "rɪˈkɜːr",
     "ukphone": "rɪˈkɜː(r)"
@@ -14587,7 +14583,6 @@
   {
     "name": "relent",
     "trans": [
-      "v. 再借给（relend的过去分词）",
       "vt. 使变温和；减轻",
       "vi. 变温和，变宽厚；减弱；缓和"
     ],
@@ -14726,7 +14721,7 @@
   {
     "name": "repudiate",
     "trans": [
-      "vt. 拒绝；否定；批判；与…断绝关系；拒付"
+      "vt. 拒绝；否定；与…断绝关系；拒付"
     ],
     "usphone": "rɪˈpjuːdieɪt",
     "ukphone": "rɪˈpjuːdieɪt"
@@ -15180,7 +15175,7 @@
   {
     "name": "scupper",
     "trans": [
-      "n. 排水口；水性杨花的女人",
+      "n. 排水口",
       "vt. 使船沉没；突袭"
     ],
     "usphone": "ˈskʌpər",
@@ -15361,7 +15356,7 @@
   {
     "name": "sidestep",
     "trans": [
-      "n. 台阶；横跨的一步",
+      "n. 横跨的一步",
       "vt. 回避；横跨一步躲避",
       "vi. 回避问题；侧向跨步"
     ],
@@ -16038,7 +16033,7 @@
     "name": "swirl",
     "trans": [
       "n. 漩涡；打旋；涡状形",
-      "vi. 盘绕；打旋；眩晕；大口喝酒",
+      "vi. 盘绕；打旋；眩晕",
       "vt. 使成漩涡"
     ],
     "usphone": "swɜːrl",
@@ -18196,7 +18191,7 @@
   {
     "name": "backdrop",
     "trans": [
-      "n. 背景；背景幕；交流声"
+      "n. 背景；背景幕"
     ],
     "usphone": "ˈbækdrɑːp",
     "ukphone": "ˈbækdrɒp"
@@ -18723,8 +18718,8 @@
     "trans": [
       "真正的；真诚的"
     ],
-    "usphone": "ˌfaɪd",
-    "ukphone": "ˌfaɪd"
+    "usphone": ",bəunə'faidi, 'bɔ:nəfaid",
+    "ukphone": "ˌbounə 'faɪd"
   },
   {
     "name": "bonfire",
@@ -23893,7 +23888,7 @@
     "name": "hardcore",
     "trans": [
       "n. 硬核；硬底层；碎砖垫层",
-      "adj. 赤裸裸描写性行为的"
+      "adj. 铁杆的；死硬的"
     ],
     "usphone": "ˈhɑrdˌkɔr",
     "ukphone": "ˈhɑːdkɔː(r)"
@@ -23901,7 +23896,7 @@
   {
     "name": "hardheaded",
     "trans": [
-      "adj. 脚踏实地的；冷静的；无懈可击的；顽固的"
+      "adj. 脚踏实地的；冷静的；顽固的"
     ],
     "usphone": "ˌhɑːrdˈhedɪd",
     "ukphone": "ˈhɑːdˈhedɪd"
@@ -26102,7 +26097,7 @@
   {
     "name": "leprosy",
     "trans": [
-      "n. 麻疯病；腐败"
+      "n. 麻疯病"
     ],
     "usphone": "ˈleprəsi",
     "ukphone": "ˈleprəsi"
@@ -27478,7 +27473,7 @@
   {
     "name": "municipality",
     "trans": [
-      "n. 市民；市政当局；自治市或区"
+      "n.市政当局；自治市或区"
     ],
     "usphone": "mjuːˌnɪsɪˈpæləti",
     "ukphone": "mjuːˌnɪsɪˈpæləti"
@@ -27555,7 +27550,7 @@
   {
     "name": "namesake",
     "trans": [
-      "n. 名义；同名物；同名的人"
+      "n.同名物；同名的人"
     ],
     "usphone": "ˈneɪmseɪk",
     "ukphone": "ˈneɪmseɪk"
@@ -28010,7 +28005,7 @@
   {
     "name": "opal",
     "trans": [
-      "n. 猫眼石，蛋白石；乳白玻璃"
+      "n.蛋白石；乳白玻璃"
     ],
     "usphone": "ˈoʊpl",
     "ukphone": "ˈəʊp(ə)l"
@@ -28735,7 +28730,7 @@
   {
     "name": "pigsty",
     "trans": [
-      "n. 猪舍；木垛；脏乱的地方"
+      "n. 猪舍；脏乱的地方"
     ],
     "usphone": "ˈpɪɡstaɪ",
     "ukphone": "ˈpɪɡstaɪ"
@@ -29430,7 +29425,7 @@
   {
     "name": "quintet",
     "trans": [
-      "n. 五重奏，五重唱；男子篮球队；[计] 五位字节"
+      "n. 五重奏，五重唱；[计] 五位字节"
     ],
     "usphone": "kwɪnˈtet",
     "ukphone": "kwɪnˈtet"
@@ -29516,7 +29511,7 @@
   {
     "name": "raffle",
     "trans": [
-      "n. 废物；抽彩售货",
+      "n.抽彩售货",
       "vt. 抽彩售货",
       "vi. 抽彩"
     ],
@@ -29891,7 +29886,7 @@
   {
     "name": "reminiscent",
     "trans": [
-      "n. 回忆录作者；回忆者",
+      "n.回忆者",
       "adj. 怀旧的，回忆往事的；耽于回想的"
     ],
     "usphone": "ˌremɪˈnɪsnt",
@@ -30352,10 +30347,7 @@
   {
     "name": "rouge",
     "trans": [
-      "n. 胭脂；口红；铁丹，红铁粉",
-      "vt. 擦口红；在…上搽胭脂",
-      "vi. 搽胭脂；涂口红",
-      "adj. 〈罕〉红的〔只用于： R- Croix 〔英国〕纹章局四属官之一"
+      "n. 胭脂，口红 v. 搽胭脂；涂口红"
     ],
     "usphone": "ruːʒ",
     "ukphone": "ruːʒ"
@@ -31492,7 +31484,7 @@
   {
     "name": "sibling",
     "trans": [
-      "n. 兄弟姊妹；民族成员"
+      "n. 兄弟姊妹"
     ],
     "usphone": "ˈsɪblɪŋ",
     "ukphone": "ˈsɪblɪŋ"
@@ -31525,7 +31517,6 @@
     "name": "sideline",
     "trans": [
       "n. 副业；球场边线；局外人的观点",
-      "adj. 倾斜的",
       "vt. 迫使退出"
     ],
     "usphone": "ˈsaɪdlaɪn",
@@ -31660,7 +31651,7 @@
   {
     "name": "sirloin",
     "trans": [
-      "n. 牛的上部腰肉；牛里脊肉"
+      "n. 牛的上部腰肉"
     ],
     "usphone": "ˈsɜːrlɔɪn",
     "ukphone": "ˈsɜːlɔɪn"
@@ -33807,7 +33798,7 @@
   {
     "name": "undergrowth",
     "trans": [
-      "n. 发育不全；生长在大树下的灌木；动物身上长在长毛下面的浓密绒毛"
+      "n.生长在大树下的灌木；动物身上长在长毛下面的浓密绒毛"
     ],
     "usphone": "ˈʌndərɡroʊθ",
     "ukphone": "ˈʌndəɡrəʊθ"
@@ -34790,7 +34781,7 @@
   {
     "name": "wording",
     "trans": [
-      "n. [语] 措辞；用语；语法",
+      "n. [语] 措辞；用语",
       "v. 用词语表达；讲话（word的ing形式）"
     ],
     "usphone": "ˈwɜːrdɪŋ",
@@ -35671,7 +35662,7 @@
   {
     "name": "artificial",
     "trans": [
-      "adj. 人造的；仿造的；虚伪的；非原产地的；武断的"
+      "adj. 人造的；仿造的；虚伪的；非原产地的"
     ],
     "usphone": "ˌɑːrtɪˈfɪʃ(ə)l",
     "ukphone": "ˌɑːtɪˈfɪʃl"
@@ -38124,7 +38115,6 @@
   {
     "name": "deploy",
     "trans": [
-      "n. 部署",
       "vt. 配置；展开；使疏开",
       "vi. 部署；展开"
     ],
@@ -39991,7 +39981,7 @@
   {
     "name": "ford",
     "trans": [
-      "n. 浅滩；Ford：福特汽车公司",
+      "n. 浅滩",
       "vt. 涉过；徒涉",
       "vi. 涉水而过"
     ],
@@ -43205,8 +43195,7 @@
     "trans": [
       "n. 磨光，擦亮；上光剂，擦亮剂；优雅，精良",
       "vi. 擦亮，变光滑",
-      "vt. 磨光，使发亮",
-      "adj. 波兰的"
+      "vt. 磨光，使发亮"
     ],
     "usphone": "ˈpoʊlɪʃ",
     "ukphone": "ˈpəʊlɪʃ"

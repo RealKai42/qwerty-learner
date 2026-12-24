@@ -373,7 +373,7 @@
     {
         "name": "carton",
         "trans": [
-            "纸板箱；靶心白点",
+            "纸板箱",
             "用盒包装",
             "制作纸箱"
         ],
@@ -668,7 +668,7 @@
     {
         "name": "cloak",
         "trans": [
-            "斗蓬；宽大外衣；托词",
+            "斗篷；宽大外衣；托词",
             "遮掩；隐匿"
         ],
         "usphone": "klok",
@@ -1123,9 +1123,7 @@
     {
         "name": "lute",
         "trans": [
-            "琵琶",
-            "弹诗琴",
-            "弹诗琴表达；用封泥封"
+            "鲁特琴；诗琴"
         ],
         "usphone": "lut",
         "ukphone": "luːt; ljuːt"
@@ -1800,7 +1798,7 @@
         "name": "envelop",
         "trans": [
             "包围；包封；遮盖",
-            "信封；包裹"
+            "包裹"
         ],
         "usphone": "ɪn'vɛləp",
         "ukphone": "ɪn'veləp; en-"
@@ -2543,7 +2541,7 @@
     {
         "name": "sweatshirt",
         "trans": [
-            "运动衫；T-恤衫"
+            "运动衫；长袖卫衣"
         ],
         "usphone": "'swɛtʃɝt",
         "ukphone": "'swetʃɜːt"
@@ -3791,7 +3789,7 @@
     {
         "name": "hippo",
         "trans": [
-            "河马；吐根"
+            "河马"
         ],
         "usphone": "'hɪpo",
         "ukphone": "'hɪpəʊ"
@@ -4927,7 +4925,7 @@
     {
         "name": "kiosk",
         "trans": [
-            "【网络】自助服务终端；一体机；Kiosk (KDE)；小卖部"
+            "自助服务终端；小卖部，售货亭"
         ],
         "usphone": "'kiɑsk",
         "ukphone": "'kiːɒsk"
@@ -7586,7 +7584,7 @@
     {
         "name": "eardrum",
         "trans": [
-            "鼓膜，耳膜；中耳"
+            "鼓膜，耳膜"
         ],
         "usphone": "'ɪrdrʌm",
         "ukphone": "'ɪədrʌm"
@@ -11668,7 +11666,7 @@
         "ukphone": "'kreɪd(ə)l"
     },
     {
-        "name": "springlock",
+        "name": "spring lock",
         "trans": [
             "弹簧锁"
         ],
@@ -12028,7 +12026,7 @@
     {
         "name": "extracurricular",
         "trans": [
-            "课外的；业余的；婚外的"
+            "课外的；业余的"
         ],
         "usphone": ",ɛkstrəkə'rɪkjəlɚ",
         "ukphone": "ekstrəkə'rɪkjʊlə"
@@ -13211,7 +13209,7 @@
     {
         "name": "bin",
         "trans": [
-            "箱子，容器；二进制",
+            "箱子，容器",
             "把…放入箱中"
         ],
         "usphone": "bɪn",
@@ -14963,7 +14961,7 @@
     {
         "name": "instructor",
         "trans": [
-            "指导书；教员；指导者"
+            "教员；指导者"
         ],
         "usphone": "ɪn'strʌktɚ",
         "ukphone": "ɪn'strʌktə"
@@ -15154,7 +15152,7 @@
     {
         "name": "inconsiderate",
         "trans": [
-            "轻率的；不顾别人的；无谋得"
+            "轻率的；不顾别人的；无谋的"
         ],
         "usphone": ",ɪnkən'sɪdərət",
         "ukphone": "ɪnkən'sɪd(ə)rət"
@@ -17164,7 +17162,7 @@
         "name": "downcast",
         "trans": [
             "沮丧的；低垂的；气馁的",
-            "倒台；俯视的目光；向下转换"
+            "俯视的目光"
         ],
         "usphone": "'daʊnkæst",
         "ukphone": "'daʊnkɑːst"
@@ -20686,7 +20684,7 @@
     {
         "name": "gender",
         "trans": [
-            "性；性别；性交",
+            "性；性别",
             "生（过去式gendered，过去分词gendered，现在分词gendering，第三人称单数genders，形容词genderless）"
         ],
         "usphone": "'dʒɛndɚ",
@@ -21276,7 +21274,7 @@
     {
         "name": "canary",
         "trans": [
-            "[鸟] 金丝雀；淡黄色"
+            "[鸟] 金丝雀"
         ],
         "usphone": "kə'nɛri",
         "ukphone": "kə'neərɪ"
@@ -22633,7 +22631,7 @@
     {
         "name": "artificial",
         "trans": [
-            "人造的；仿造的；虚伪的；非原产地的；武断的"
+            "人造的；仿造的；虚伪的；非原产地的"
         ],
         "usphone": ",ɑrtɪ'fɪʃl",
         "ukphone": "ɑːtɪ'fɪʃ(ə)l"
@@ -23547,7 +23545,7 @@
     {
         "name": "Gypsy",
         "trans": [
-            "吉卜赛人；吉卜赛语；像吉布赛的人；歌舞剧中的歌舞队员",
+            "吉卜赛人；吉卜赛语；像吉卜赛的人；歌舞剧中的歌舞队员",
             "象吉卜赛人的；吉卜赛人的；无照的",
             "流浪"
         ],
@@ -24014,7 +24012,7 @@
     {
         "name": "sheriff",
         "trans": [
-            "州长；郡治安官；执行吏"
+            "郡治安官；执行吏"
         ],
         "usphone": "'ʃɛrɪf",
         "ukphone": "'ʃerɪf"
@@ -25543,7 +25541,7 @@
     {
         "name": "redevelopment",
         "trans": [
-            "再开发；重点恢复"
+            "再开发；重建"
         ],
         "usphone": ",ridɪ'vɛləpmənt",
         "ukphone": "ˌriːdɪˈveləpmənt"
@@ -25965,7 +25963,7 @@
     {
         "name": "secureness",
         "trans": [
-            "停止工作"
+            "安全；牢固"
         ],
         "usphone": "",
         "ukphone": ""
@@ -26305,7 +26303,7 @@
     {
         "name": "spite",
         "trans": [
-            "不顾；恶意；怨恨",
+            "恶意；怨恨",
             "刁难；使恼怒"
         ],
         "usphone": "spaɪt",
@@ -26475,12 +26473,12 @@
         "ukphone": "ædə'les(ə)nt"
     },
     {
-        "name": "barometre",
+        "name": "barometer",
         "trans": [
             "气压表；晴雨表"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "bəˈrɑːmɪtər",
+        "ukphone": "bəˈrɒmɪtə(r)"
     },
     {
         "name": "renovate",
@@ -26968,7 +26966,7 @@
         "name": "prick",
         "trans": [
             "刺，戳；刺伤，刺痛；竖起",
-            "刺，扎；刺痛，刺伤；阴茎；锥",
+            "刺，扎；刺痛，刺伤；锥",
             "竖起的"
         ],
         "usphone": "prɪk",
@@ -27001,7 +26999,7 @@
     {
         "name": "lb",
         "trans": [
-            "救生船（Lifeboat）"
+            "磅（重量单位）"
         ],
         "usphone": "",
         "ukphone": ""
@@ -28214,7 +28212,7 @@
     {
         "name": "industrial",
         "trans": [
-            "工业的，产业的；从事工业的；供工业用的；来自勤劳的",
+            "工业的，产业的；从事工业的；供工业用的",
             "工业股票；工业工人"
         ],
         "usphone": "ɪn'dʌstrɪəl",
@@ -28376,7 +28374,7 @@
     {
         "name": "unplug",
         "trans": [
-            "去掉…的障碍物；拔去…的塞子或插头"
+            "拔去…的塞子或插头"
         ],
         "usphone": ",ʌn'plʌɡ",
         "ukphone": "ʌn'plʌg"
@@ -30085,7 +30083,7 @@
     {
         "name": "stateroom",
         "trans": [
-            "政府公寓；特等舱；包房"
+            "特等舱；包房"
         ],
         "usphone": "'stetrʊm",
         "ukphone": "'steɪtruːm; -rʊm"
@@ -30759,7 +30757,7 @@
         "trans": [
             "骗子；冒名顶替者"
         ],
-        "usphone": "'fetɚ",
+        "usphone": "'feɪtə",
         "ukphone": "'feɪtə"
     },
     {
@@ -30950,7 +30948,7 @@
     {
         "name": "ford",
         "trans": [
-            "浅滩；Ford：福特汽车公司",
+            "浅滩",
             "涉水而过"
         ],
         "usphone": "fɔrd",
@@ -31237,7 +31235,7 @@
     {
         "name": "takeaway",
         "trans": [
-            "外卖的；外吃的",
+            "外卖的；外带的",
             "外卖食品；外卖餐馆"
         ],
         "usphone": "'tekə'we",
@@ -31830,7 +31828,7 @@
     {
         "name": "runway",
         "trans": [
-            "跑道；河床；滑道"
+            "跑道；滑道"
         ],
         "usphone": "'rʌnwe",
         "ukphone": "'rʌnweɪ"
@@ -32540,7 +32538,7 @@
     {
         "name": "seed",
         "trans": [
-            "种子；根据；精液；萌芽；子孙；原由",
+            "种子；精液；萌芽；子孙；原由",
             "播种；结实；成熟；去…籽"
         ],
         "usphone": "sid",
