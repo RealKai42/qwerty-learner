@@ -9,15 +9,21 @@
     },
     {
         "name": "structure",
-        "trans": ["结构"]
+        "trans": ["结构"],
+        "usphone": "ˈstrʌktʃər",
+        "ukphone": "ˈstrʌktʃə"
     },
     {
         "name": "repetition",
-        "trans": ["重复"]
+        "trans": ["重复"],
+        "usphone": "ˌrepəˈtɪʃn",
+        "ukphone": "ˌrepəˈtɪʃn"
     },
     {
         "name": "invest",
-        "trans": ["投资"]
+        "trans": ["投资"],
+        "usphone": "ɪnˈvest",
+        "ukphone": "ɪnˈvest"
     },
     {
         "name": "framing",
@@ -25,75 +31,111 @@
     },
     {
         "name": "crime",
-        "trans": ["罪行"]
+        "trans": ["罪行"],
+        "usphone": "kraɪm",
+        "ukphone": "kraɪm"
     },
     {
         "name": "creative",
-        "trans": ["有创造力的"]
+        "trans": ["有创造力的"],
+        "usphone": "kriˈeɪtɪv",
+        "ukphone": "kriˈeɪtɪv"
     },
     {
         "name": "frame",
-        "trans": ["设计"]
+        "trans": ["设计"],
+        "usphone": "frem",
+        "ukphone": "freɪm"
     },
     {
         "name": "inspire",
-        "trans": ["鼓舞"]
+        "trans": ["鼓舞"],
+        "usphone": "ɪnˈspaɪər",
+        "ukphone": "ɪnˈspaɪə"
     },
     {
         "name": "handout",
-        "trans": ["讲义"]
+        "trans": ["讲义"],
+        "usphone": "ˈhændaʊt",
+        "ukphone": "ˈhændaʊt"
     },
     {
         "name": "disappoint",
-        "trans": ["使失望"]
+        "trans": ["使失望"],
+        "usphone": "ˌdɪsəˈpɔɪnt",
+        "ukphone": "ˌdɪsəˈpɔɪnt"
     },
     {
         "name": "independent",
-        "trans": ["独立的"]
+        "trans": ["独立的"],
+        "usphone": "ˌɪndɪˈpendənt",
+        "ukphone": "ˌɪndɪˈpendənt"
     },
     {
         "name": "external",
-        "trans": ["外部的"]
+        "trans": ["外部的"],
+        "usphone": "ɪkˈstɜːrnl",
+        "ukphone": "ɪkˈstɜːnl"
     },
     {
         "name": "obey",
-        "trans": ["遵守"]
+        "trans": ["遵守"],
+        "usphone": "əˈbeɪ",
+        "ukphone": "əˈbeɪ"
     },
     {
         "name": "procedure",
-        "trans": ["手续", "过程"]
+        "trans": ["手续", "过程"],
+        "usphone": "prəˈsiːdʒər",
+        "ukphone": "prəˈsiːdʒə"
     },
     {
         "name": "consumer",
-        "trans": ["消费者"]
+        "trans": ["消费者"],
+        "usphone": "kənˈsuːmər",
+        "ukphone": "kənˈsjuːmə"
     },
     {
         "name": "effect",
-        "trans": ["影响"]
+        "trans": ["影响"],
+        "usphone": "ɪˈfekt",
+        "ukphone": "ɪˈfekt"
     },
     {
         "name": "mineral",
-        "trans": ["矿物"]
+        "trans": ["矿物"],
+        "usphone": "ˈmɪnərəl",
+        "ukphone": "ˈmɪnərəl"
     },
     {
         "name": "stitch",
-        "trans": ["缝补"]
+        "trans": ["缝补"],
+        "usphone": "stɪtʃ",
+        "ukphone": "stɪtʃ"
     },
     {
         "name": "pure",
-        "trans": ["纯净的"]
+        "trans": ["纯净的"],
+        "usphone": "pjʊr",
+        "ukphone": "pjʊə"
     },
     {
         "name": "virus",
-        "trans": ["病毒"]
+        "trans": ["病毒"],
+        "usphone": "ˈvaɪrəs",
+        "ukphone": "ˈvaɪrəs"
     },
     {
         "name": "identity",
-        "trans": ["身份"]
+        "trans": ["身份"],
+        "usphone": "aɪˈdentəti",
+        "ukphone": "aɪˈdentəti"
     },
     {
         "name": "evaluation",
-        "trans": ["评估"]
+        "trans": ["评估"],
+        "usphone": "ɪˌvæljuˈeɪʃn",
+        "ukphone": "ɪˌvæljuˈeɪʃn"
     },
     {
         "name": "sound quality",
@@ -101,27 +143,39 @@
     },
     {
         "name": "case study",
-        "trans": ["案例分析"]
+        "trans": ["案例分析"],
+        "usphone": "keɪs ˈstʌdi",
+        "ukphone": "keɪs ˈstʌdi"
     },
     {
         "name": "coral",
-        "trans": ["珊瑚"]
+        "trans": ["珊瑚"],
+        "usphone": "ˈkɔːrəl",
+        "ukphone": "ˈkɒrəl"
     },
     {
         "name": "frog",
-        "trans": ["青蛙"]
+        "trans": ["青蛙"],
+        "usphone": "frɑːɡ",
+        "ukphone": "frɒɡ"
     },
     {
         "name": "bacteria",
-        "trans": ["细菌"]
+        "trans": ["细菌"],
+        "usphone": "bækˈtɪriə",
+        "ukphone": "bækˈtɪəriə"
     },
     {
         "name": "smooth",
-        "trans": ["光滑的"]
+        "trans": ["光滑的"],
+        "usphone": "smuːð",
+        "ukphone": "smuːð"
     },
     {
         "name": "chain",
-        "trans": ["连锁"]
+        "trans": ["连锁"],
+        "usphone": "tʃeɪn",
+        "ukphone": "tʃeɪn"
     },
     {
         "name": "optimisation",
@@ -129,131 +183,195 @@
     },
     {
         "name": "fibre",
-        "trans": ["纤维"]
+        "trans": ["纤维"],
+        "usphone": "ˈfaɪbər",
+        "ukphone": "ˈfaɪbə"
     },
     {
         "name": "stabilise",
-        "trans": ["使稳定", "使稳固"]
+        "trans": ["使稳定", "使稳固"],
+        "usphone": "ˈsteɪbəlaɪz",
+        "ukphone": "ˈsteɪbəlaɪz"
     },
     {
         "name": "bone",
-        "trans": ["骨头"]
+        "trans": ["骨头"],
+        "usphone": "boʊn",
+        "ukphone": "bəʊn"
     },
     {
         "name": "patterns",
-        "trans": ["模式"]
+        "trans": ["模式"],
+        "usphone": "ˈpætərn",
+        "ukphone": "ˈpætənz"
     },
     {
         "name": "robot",
-        "trans": ["机器人"]
+        "trans": ["机器人"],
+        "usphone": "ˈroʊbɑːt",
+        "ukphone": "ˈrəʊbɒt"
     },
     {
         "name": "attention",
-        "trans": ["注意力"]
+        "trans": ["注意力"],
+        "usphone": "əˈtenʃn",
+        "ukphone": "əˈtenʃn"
     },
     {
         "name": "smell",
-        "trans": ["嗅"]
+        "trans": ["嗅"],
+        "usphone": "smel",
+        "ukphone": "smel"
     },
     {
         "name": "delay",
-        "trans": ["延期"]
+        "trans": ["延期"],
+        "usphone": "dɪˈleɪ",
+        "ukphone": "dɪˈleɪ"
     },
     {
         "name": "accurate",
-        "trans": ["正确的"]
+        "trans": ["正确的"],
+        "usphone": "ˈækjərət",
+        "ukphone": "ˈækjərət"
     },
     {
         "name": "chapter",
-        "trans": ["章"]
+        "trans": ["章"],
+        "usphone": "ˈtʃæptər",
+        "ukphone": "ˈtʃæptə"
     },
     {
         "name": "darkroom",
-        "trans": ["暗室"]
+        "trans": ["暗室"],
+        "usphone": "ˈdɑrkˌrum",
+        "ukphone": "ˈdɑːkruːm"
     },
     {
         "name": "volume",
-        "trans": ["音量"]
+        "trans": ["音量"],
+        "usphone": "ˈvɑːljuːm",
+        "ukphone": "ˈvɒljuːm"
     },
     {
         "name": "craft",
-        "trans": ["手工"]
+        "trans": ["手工"],
+        "usphone": "kræft",
+        "ukphone": "kræft"
     },
     {
         "name": "packing",
-        "trans": ["包装"]
+        "trans": ["包装"],
+        "usphone": "ˈpækɪŋ",
+        "ukphone": "ˈpækɪŋ"
     },
     {
         "name": "appreciate",
-        "trans": ["感激"]
+        "trans": ["感激"],
+        "usphone": "əˈpriːʃieɪt",
+        "ukphone": "əˈpriːʃieɪt"
     },
     {
         "name": "accurate",
-        "trans": ["精确的"]
+        "trans": ["精确的"],
+        "usphone": "ˈækjərət",
+        "ukphone": "ˈækjərət"
     },
     {
         "name": "stimulate",
-        "trans": ["刺激"]
+        "trans": ["刺激"],
+        "usphone": "ˈstɪmjuleɪt",
+        "ukphone": "ˈstɪmjuleɪt"
     },
     {
         "name": "utility",
-        "trans": ["实用性"]
+        "trans": ["实用性"],
+        "usphone": "juːˈtɪləti",
+        "ukphone": "juːˈtɪləti"
     },
     {
         "name": "strict",
-        "trans": ["严格的"]
+        "trans": ["严格的"],
+        "usphone": "strɪkt",
+        "ukphone": "strɪkt"
     },
     {
         "name": "font",
-        "trans": ["字体"]
+        "trans": ["字体"],
+        "usphone": "fɑːnt",
+        "ukphone": "fɒnt"
     },
     {
         "name": "retail",
-        "trans": ["零售"]
+        "trans": ["零售"],
+        "usphone": "ˈriːteɪl",
+        "ukphone": "ˈriːteɪl"
     },
     {
         "name": "staircase",
-        "trans": ["楼梯间"]
+        "trans": ["楼梯间"],
+        "usphone": "ˈsterkeɪs",
+        "ukphone": "ˈsteəkeɪs"
     },
     {
         "name": "accumulate",
-        "trans": ["积累"]
+        "trans": ["积累"],
+        "usphone": "əˈkjuːmjəleɪt",
+        "ukphone": "əˈkjuːmjəleɪt"
     },
     {
         "name": "steam",
-        "trans": ["蒸汽"]
+        "trans": ["蒸汽"],
+        "usphone": "stiːm",
+        "ukphone": "stiːm"
     },
     {
         "name": "timber",
-        "trans": ["木材"]
+        "trans": ["木材"],
+        "usphone": "ˈtɪmbər",
+        "ukphone": "ˈtɪmbə"
     },
     {
         "name": "aggressive",
-        "trans": ["侵略的"]
+        "trans": ["侵略的"],
+        "usphone": "əˈɡresɪv",
+        "ukphone": "əˈɡresɪv"
     },
     {
         "name": "analysis",
-        "trans": ["分析"]
+        "trans": ["分析"],
+        "usphone": "əˈnæləsɪs",
+        "ukphone": "əˈnæləsɪs"
     },
     {
         "name": "additive",
-        "trans": ["添加剂"]
+        "trans": ["添加剂"],
+        "usphone": "ˈædətɪv",
+        "ukphone": "ˈædətɪv"
     },
     {
         "name": "proofread",
-        "trans": ["校对"]
+        "trans": ["校对"],
+        "usphone": "ˈpruːfriːd",
+        "ukphone": "ˈpruːfriːd"
     },
     {
         "name": "ignore",
-        "trans": ["忽略"]
+        "trans": ["忽略"],
+        "usphone": "ɪɡˈnɔːr",
+        "ukphone": "ɪɡˈnɔː"
     },
     {
         "name": "rural",
-        "trans": ["乡下的"]
+        "trans": ["乡下的"],
+        "usphone": "ˈrʊrəl",
+        "ukphone": "ˈrʊərəl"
     },
     {
         "name": "nitrogen",
-        "trans": ["氮气"]
+        "trans": ["氮气"],
+        "usphone": "ˈnaɪtrədʒən",
+        "ukphone": "ˈnaɪtrədʒən"
     },
     {
         "name": "ozone layer",
@@ -261,46 +379,68 @@
     },
     {
         "name": "sculpture",
-        "trans": ["雕刻"]
+        "trans": ["雕刻"],
+        "usphone": "ˈskʌlptʃər",
+        "ukphone": "ˈskʌlptʃə"
     },
     {
         "name": "moisture",
-        "trans": ["水分", "湿气"]
+        "trans": ["水分", "湿气"],
+        "usphone": "ˈmɔɪstʃər",
+        "ukphone": "ˈmɔɪstʃə"
     },
     {
         "name": "rubber",
-        "trans": ["橡胶轮胎"]
+        "trans": ["橡胶轮胎"],
+        "usphone": "ˈrʌbər",
+        "ukphone": "ˈrʌbə(r)"
     },
     {
         "name": "downhill",
-        "trans": ["下坡路"]
+        "trans": ["下坡路"],
+        "usphone": "ˌdaʊnˈhɪl",
+        "ukphone": "ˌdaʊnˈhɪl"
     },
     {
         "name": "roof",
-        "trans": ["房顶"]
+        "trans": ["房顶"],
+        "usphone": "ruːf",
+        "ukphone": "ruːf"
     },
     {
         "name": "condition",
-        "trans": ["条件", "状况"]
+        "trans": ["条件", "状况"],
+        "usphone": "kənˈdɪʃn",
+        "ukphone": "kənˈdɪʃn"
     },
     {
         "name": "fluid",
-        "trans": ["液体", "流体"]
+        "trans": ["液体", "流体"],
+        "usphone": "ˈfluːɪd",
+        "ukphone": "ˈfluːɪd"
     },
     {
         "name": "kidney",
-        "trans": ["肾", "肾脏"]
+        "trans": ["肾", "肾脏"],
+        "usphone": "ˈkɪdni",
+        "ukphone": "ˈkɪdni"
     },
     {
         "name": "machine",
-        "trans": ["机械"]
+        "trans": ["机械"],
+        "usphone": "məˈʃiːn",
+        "ukphone": "məˈʃiːn"
     },
     {
         "name": "eyesight",
-        "trans": ["视力"]
+        "trans": ["视力"],
+        "usphone": "ˈaɪsaɪt",
+        "ukphone": "ˈaɪsaɪt"
     },
     {
         "name": "camel",
-        "trans": ["骆驼"]
+        "trans": ["骆驼"],
+        "usphone": "ˈkæml",
+        "ukphone": "ˈkæml"
     }
 ]

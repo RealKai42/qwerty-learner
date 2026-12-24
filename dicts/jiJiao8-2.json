@@ -238,7 +238,9 @@
         "name": "Debbie",
         "trans": [
             "n. 黛比（女子名，等于Debby）"
-        ]
+        ],
+        "usphone": "ˈdebi",
+        "ukphone": "ˈdebi"
     },
     {
         "name": "bar",
@@ -722,7 +724,7 @@
     {
         "name": "seed",
         "trans": [
-            "n. 种子；根据；精液；萌芽；子孙；原由",
+            "n. 种子；精液；萌芽；子孙；原由",
             "vt. 播种；结实；成熟；去…籽",
             "vi. 播种；（植物）结实"
         ],
@@ -834,8 +836,7 @@
     {
         "name": "Zoe",
         "trans": [
-            "v. 指控某人逃漏税",
-            "abbr. zero energy 零能量; 零功率; 起始能量; zinc oxide-eugenol 氧化锌-丁香粉"
+            "n. 佐伊（女子名）"
         ],
         "usphone": "['zəui]",
         "ukphone": "['zəui]"
@@ -903,7 +904,7 @@
     {
         "name": "lay",
         "trans": [
-            "vt. 躺下；产卵；搁放；放置；铺放；涂，敷",
+            "vt. 产卵；搁放；放置；铺放；涂，敷",
             "adj. 世俗的；外行的；没有经验的",
             "n. 位置；短诗；花纹方向；叙事诗；性伙伴",
             "vi. 下蛋；打赌",
@@ -1228,7 +1229,7 @@
     {
         "name": "hippo",
         "trans": [
-            "n. 河马；吐根"
+            "n. 河马"
         ],
         "usphone": "[ˈhɪpoʊ]",
         "ukphone": "[ˈhɪpəʊ]"
@@ -1447,7 +1448,7 @@
     {
         "name": "cancer",
         "trans": [
-            "[天] 巨蟹座"
+            "n. 癌症，恶性肿瘤；（Cancer）巨蟹座"
         ],
         "usphone": "[ˈkænsər]",
         "ukphone": "[ˈkænsə(r)]"
@@ -2018,7 +2019,6 @@
     {
         "name": "weigh",
         "trans": [
-            "n. 权衡；称重量",
             "vt. 权衡；考虑；称…重量",
             "vi. 重量为…；具有重要性；成为…的重荷；起锚"
         ],
@@ -2053,7 +2053,7 @@
     {
         "name": "before Christ",
         "trans": [
-            "na. 公元前"
+            "公元前"
         ]
     },
     {
@@ -2279,8 +2279,7 @@
         "trans": [
             "n. 教练；旅客车厢；长途公车；四轮大马车",
             "vt. 训练；指导",
-            "vi. 作指导；接受辅导；坐马车旅行",
-            "n.  蔻驰（皮革品牌）"
+            "vi. 作指导；接受辅导；坐马车旅行"
         ],
         "usphone": "[koʊtʃ]",
         "ukphone": "[kəʊtʃ]"
@@ -2306,7 +2305,7 @@
     {
         "name": "push-up",
         "trans": [
-            "n. 俯卧撑；模面挤凹"
+            "n. 俯卧撑"
         ],
         "usphone": "[ˈpʊʃ ʌp]",
         "ukphone": "[ˈpʊʃ ʌp]"
@@ -2713,7 +2712,7 @@
         "ukphone": "[ˈtɜːki]"
     },
     {
-        "name": "Bosphorous",
+        "name": "Bosphorus",
         "trans": [
             "博斯普鲁斯海峡（通常拼作 Bosporus）"
         ]
@@ -3239,7 +3238,7 @@
     {
         "name": "weather report",
         "trans": [
-            "na. 气象通报；天气预报"
+            "气象通报；天气预报"
         ]
     },
     {
@@ -3275,7 +3274,7 @@
     {
         "name": "one by one",
         "trans": [
-            "na. 一个一个；一个一个地"
+            "一个一个；一个一个地"
         ]
     },
     {
@@ -3293,19 +3292,21 @@
     {
         "name": "plenty of",
         "trans": [
-            "na. 很多的"
-        ]
+            "很多的"
+        ],
+        "usphone": "ˈplɛni ʌv",
+        "ukphone": "ˈplɛni ʌv"
     },
     {
         "name": "hundreds of",
         "trans": [
-            "na. 好几百"
+            "好几百"
         ]
     },
     {
         "name": "turn around",
         "trans": [
-            "na. 转身；〈美〉使向好的方向转变"
+            "转身；〈美〉使向好的方向转变"
         ]
     },
     {
@@ -3317,13 +3318,13 @@
     {
         "name": "hold on",
         "trans": [
-            "na. 拉住；继续；坚持下去；(打电话时)不挂断"
+            "拉住；继续；坚持下去；(打电话时)不挂断"
         ]
     },
     {
         "name": "come down",
         "trans": [
-            "na. 败落；退步；(飞机的)下降"
+            "败落；退步；(飞机的)下降"
         ]
     },
     {
@@ -3335,13 +3336,13 @@
     {
         "name": "as ... as ...",
         "trans": [
-            " 砷；用法；和……一样"
+            "和……一样"
         ]
     },
     {
         "name": "below zero",
         "trans": [
-            "un. 零度以下"
+            "零度以下"
         ]
     },
     {
@@ -3359,7 +3360,7 @@
     {
         "name": "sugar bush",
         "trans": [
-            " 糖槭林；布什糖；糖枫"
+            "糖槭林；糖枫"
         ]
     },
     {
@@ -3371,14 +3372,16 @@
     {
         "name": "by the way",
         "trans": [
-            "na. 见 way 条"
+            "见 way 条"
         ]
     },
     {
         "name": "dust storm",
         "trans": [
             "n. 尘暴"
-        ]
+        ],
+        "usphone": "ˈdʌst stɔːm",
+        "ukphone": "ˈdʌst stɔːm"
     },
     {
         "name": "turn into",
@@ -3413,13 +3416,13 @@
     {
         "name": "in a word",
         "trans": [
-            "na. “in a few words”的变体"
+            "“in a few words”的变体"
         ]
     },
     {
         "name": "TV channel",
         "trans": [
-            "un. 电视通道"
+            "电视通道"
         ]
     },
     {
@@ -3437,7 +3440,7 @@
     {
         "name": "make sure",
         "trans": [
-            "na. 尽力做到；深信；务必；务请"
+            "尽力做到；深信；务必；务请"
         ],
         "usphone": "[meɪk ʃʊr]",
         "ukphone": "[meɪk ʃʊə(r)]"
@@ -3451,7 +3454,7 @@
     {
         "name": "best of all",
         "trans": [
-            "un. 起码；充其量；怎么也；最"
+            "起码；充其量；怎么也；最"
         ]
     },
     {
@@ -3463,13 +3466,13 @@
     {
         "name": "close up",
         "trans": [
-            "na. 靠紧；(伤)愈合；密闭；〔美国〕结束"
+            "靠紧；(伤)愈合；密闭；〔美国〕结束"
         ]
     },
     {
         "name": "open up",
         "trans": [
-            "na. (打)开；割开；开发(资源)；揭示"
+            "(打)开；割开；开发(资源)；揭示"
         ]
     },
     {
@@ -3481,13 +3484,13 @@
     {
         "name": "along with",
         "trans": [
-            "na. 与…一道；以外"
+            "与…一道；以外"
         ]
     },
     {
         "name": "in the middle of",
         "trans": [
-            "na. 正在…当中；在…的中途；在…的中央；在…的中部"
+            "正在…当中；在…的中途；在…的中央；在…的中部"
         ]
     },
     {
@@ -3499,7 +3502,7 @@
     {
         "name": "at the top of ...",
         "trans": [
-            "na. 在…最高地位；用最高[最大]的(速度,声音等)"
+            "在…最高地位；用最高[最大]的(速度,声音等)"
         ]
     },
     {
@@ -3511,7 +3514,7 @@
     {
         "name": "look after",
         "trans": [
-            "na. 照看；照顾；看管；对…负责"
+            "照看；照顾；看管；对…负责"
         ],
         "usphone": "[lʊk ˈæftər]",
         "ukphone": "[lʊk ˈɑːftə(r)]"
@@ -3525,8 +3528,10 @@
     {
         "name": "be afraid of",
         "trans": [
-            "na. 怕"
-        ]
+            "怕"
+        ],
+        "usphone": "bi əˈfreɪd əv",
+        "ukphone": "bi əˈfreɪd əv"
     },
     {
         "name": "be famous for",
@@ -3537,7 +3542,7 @@
     {
         "name": "up to",
         "trans": [
-            "na. 干(着)；到；胜任；…的责任"
+            "干(着)；到；胜任；…的责任"
         ]
     },
     {
@@ -3551,7 +3556,7 @@
     {
         "name": "wait a minute",
         "trans": [
-            "na. “wait a minute/second”的变体"
+            "“wait a minute/second”的变体"
         ]
     },
     {
@@ -3569,13 +3574,13 @@
     {
         "name": "at the beginning of ...",
         "trans": [
-            "un. 前奏；处于…的开端；起初"
+            "起初；在……的开始"
         ]
     },
     {
         "name": "drop to",
         "trans": [
-            "un. 弄虚作假；坠入"
+            "下降到；跌至"
         ]
     },
     {
@@ -3589,19 +3594,19 @@
     {
         "name": "in balance",
         "trans": [
-            "na. 总的来说"
+            "处于平衡状态"
         ]
     },
     {
         "name": "in danger",
         "trans": [
-            "na. 在危险中"
+            "在危险中"
         ]
     },
     {
         "name": "cut down",
         "trans": [
-            "na. 砍倒；削减；减价；夺去…活动力"
+            "砍倒；削减；减价；夺去…活动力"
         ],
         "usphone": "[ˌkʌt ˈdaʊn]",
         "ukphone": "[ˌkʌt ˈdaʊn]"
@@ -3609,7 +3614,7 @@
     {
         "name": "as well",
         "trans": [
-            "na. 也；同样"
+            "也；同样"
         ],
         "usphone": "[æz wel]",
         "ukphone": "[æz wel]"
@@ -3624,7 +3629,9 @@
         "name": "search engine",
         "trans": [
             "n. （计算机）搜索引擎"
-        ]
+        ],
+        "usphone": "",
+        "ukphone": "ˈsɜːtʃ endʒɪn"
     },
     {
         "name": "depend on",
@@ -3641,13 +3648,13 @@
     {
         "name": "pass on",
         "trans": [
-            "na. “pass away”的变体；递；传达；通过"
+            "“pass away”的变体；递；传达；通过"
         ]
     },
     {
         "name": "by hand",
         "trans": [
-            "na. 用手的；用手递交的；(婴儿)用牛奶抚养的"
+            "用手的；用手递交的；(婴儿)用牛奶抚养的"
         ]
     },
     {
@@ -3661,8 +3668,10 @@
     {
         "name": "keep on",
         "trans": [
-            "na. 继续；穿[戴]着不脱"
-        ]
+            "继续；穿[戴]着不脱"
+        ],
+        "usphone": "kip ɑn",
+        "ukphone": "kip ɑn"
     },
     {
         "name": "in seconds",
@@ -3685,7 +3694,7 @@
     {
         "name": "aside from",
         "trans": [
-            "na. 暂置不论；加之；除…外"
+            "暂置不论；加之；除…外"
         ],
         "usphone": "[əˈsaɪd frəm]",
         "ukphone": "[əˈsaɪd frəm]"
@@ -3693,7 +3702,7 @@
     {
         "name": "take up",
         "trans": [
-            "na. 拿起；举起；拾起；给搭(火车等)"
+            "拿起；举起；拾起；给搭(火车等)"
         ],
         "usphone": "[ˈteɪk ʌp]",
         "ukphone": "[ˈteɪk ʌp]"
@@ -3707,25 +3716,25 @@
     {
         "name": "make money",
         "trans": [
-            "na. 赚钱；发财"
+            "赚钱；发财"
         ]
     },
     {
         "name": "come up to",
         "trans": [
-            "na. 到达；不亚于；不负(期待)"
+            "到达；不亚于；不负(期待)"
         ]
     },
     {
         "name": "pay for",
         "trans": [
-            "na. 付开销；赔偿(损失)；(为某种过失)付出代价；吃亏"
+            "付开销；赔偿(损失)；(为某种过失)付出代价；吃亏"
         ]
     },
     {
         "name": "for sale",
         "trans": [
-            "na. 出售(的)"
+            "出售(的)"
         ]
     },
     {
@@ -3755,7 +3764,7 @@
     {
         "name": "move up",
         "trans": [
-            "na. 提上"
+            "提上"
         ]
     },
     {
@@ -3779,13 +3788,13 @@
     {
         "name": "stand out",
         "trans": [
-            "na. 突出；显著；不参加战争；抵抗到底"
+            "突出；显著；不参加战争；抵抗到底"
         ]
     },
     {
         "name": "catch one's eye",
         "trans": [
-            "un. 胡说；引起…的注意"
+            "引起某人的注意"
         ]
     },
     {
@@ -3823,7 +3832,7 @@
     {
         "name": "break a record",
         "trans": [
-            "un. 打破记录"
+            "打破记录"
         ]
     },
     {
@@ -3847,20 +3856,22 @@
     {
         "name": "take place",
         "trans": [
-            "na. 发生；举行"
+            "发生；举行"
         ]
     },
     {
         "name": "be amazed at ...",
         "trans": [
-            "na. 对…大为惊异"
+            "对…大为惊异"
         ]
     },
     {
         "name": "stand for",
         "trans": [
-            "na. 〈口〉忍耐；忍受；主张；拥护"
-        ]
+            "〈口〉忍耐；忍受；主张；拥护"
+        ],
+        "usphone": "",
+        "ukphone": "stænd fɔː"
     },
     {
         "name": "dream team",
@@ -3879,7 +3890,7 @@
     {
         "name": "time after time",
         "trans": [
-            "na. 常常；反复"
+            "常常；反复"
         ]
     },
     {
@@ -3891,19 +3902,19 @@
     {
         "name": "one third",
         "trans": [
-            " 是三分之一；三分之一英文是；三分一"
+            "三分之一"
         ]
     },
     {
         "name": "be covered with ...",
         "trans": [
-            "na. 盖满"
+            "盖满"
         ]
     },
     {
         "name": "two thirds",
         "trans": [
-            "na. 三分之二"
+            "三分之二"
         ]
     },
     {
@@ -3915,8 +3926,10 @@
     {
         "name": "go up",
         "trans": [
-            "na. 上升；上城市去；腾贵；烧起来"
-        ]
+            "上升；上城市去；腾贵；烧起来"
+        ],
+        "usphone": "ɡoʊ ʌp",
+        "ukphone": "ɡəʊ ʌp"
     },
     {
         "name": "in different ways",
@@ -3927,7 +3940,7 @@
     {
         "name": "shake hands",
         "trans": [
-            "na. 握手"
+            "握手"
         ],
         "usphone": "[ʃeɪk hændz]",
         "ukphone": "[,ʃeik'hændz]"
@@ -3935,7 +3948,7 @@
     {
         "name": "be known for ...",
         "trans": [
-            "un. 公认；闻名；以…著称"
+            "公认；闻名；以…著称"
         ]
     },
     {
@@ -3953,13 +3966,13 @@
     {
         "name": "The Great Lakes",
         "trans": [
-            "na. 北美洲五大湖"
+            "北美洲五大湖"
         ]
     },
     {
         "name": "clean up",
         "trans": [
-            "na. 收拾干净；【机械工程】改正；〔俚语〕赚厚利"
+            "收拾干净；【机械工程】改正；〔俚语〕赚厚利"
         ],
         "usphone": "[ˈkliːn ʌp]",
         "ukphone": "[ˈkliːn ʌp]"
@@ -3974,18 +3987,20 @@
         "name": "pick up",
         "trans": [
             "v. 拾起；探出；重新开始"
-        ]
+        ],
+        "usphone": "pɪk ʌp",
+        "ukphone": "pɪk ʌp"
     },
     {
         "name": "a bit of",
         "trans": [
-            "na. 一点儿"
+            "一点儿"
         ]
     },
     {
         "name": "throw away",
         "trans": [
-            "na. 抛弃；浪费；拒绝(劝告)；失去(机会)"
+            "抛弃；浪费；拒绝(劝告)；失去(机会)"
         ],
         "usphone": "['θrəuə,wei]",
         "ukphone": "['θrəuə,wei]"
@@ -3993,31 +4008,31 @@
     {
         "name": "shut down",
         "trans": [
-            "na. 关闭；关拢(窗等)；停业；禁止"
+            "关闭；关拢(窗等)；停业；禁止"
         ]
     },
     {
         "name": "again and again",
         "trans": [
-            "na. 再三再四"
+            "再三再四"
         ]
     },
     {
         "name": "start out",
         "trans": [
-            "na. 跳出；开始；〔俚语〕企图"
+            "跳出；开始；〔俚语〕企图"
         ]
     },
     {
         "name": "live off",
         "trans": [
-            "na. 住在…之外；以…为生"
+            "住在…之外；以…为生"
         ]
     },
     {
         "name": "die off",
         "trans": [
-            "na. 一个一个死去；顺次枯死"
+            "一个一个死去；顺次枯死"
         ]
     },
     {

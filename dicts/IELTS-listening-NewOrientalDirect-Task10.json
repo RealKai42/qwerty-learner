@@ -3,31 +3,41 @@
         "name": "reserve",
         "trans": [
             "v. 预定"
-        ]
+        ],
+        "usphone": "rɪˈzɜːrv",
+        "ukphone": "rɪˈzɜːv"
     },
     {
         "name": "book",
         "trans": [
             "v. 预定"
-        ]
+        ],
+        "usphone": "bʊk",
+        "ukphone": "bʊk"
     },
     {
         "name": "rent",
         "trans": [
             "v. 租"
-        ]
+        ],
+        "usphone": "rɛnt",
+        "ukphone": "rent"
     },
     {
         "name": "hire",
         "trans": [
             "v. 租"
-        ]
+        ],
+        "usphone": "ˈhaɪər",
+        "ukphone": "ˈhaɪə"
     },
     {
         "name": "room",
         "trans": [
             "n. 房间；空间"
-        ]
+        ],
+        "usphone": "ruːm",
+        "ukphone": "ruːm"
     },
     {
         "name": "in advance",
@@ -39,164 +49,218 @@
         "name": "event",
         "trans": [
             "n. 事由，事件"
-        ]
+        ],
+        "usphone": "ɪˈvent",
+        "ukphone": "ɪˈvent"
     },
     {
         "name": "ceremony",
         "trans": [
             "n. 仪式，典礼"
-        ]
+        ],
+        "usphone": "ˈserəmoʊni",
+        "ukphone": "ˈserəməni"
     },
     {
         "name": "conference",
         "trans": [
             "n. 会议"
-        ]
+        ],
+        "usphone": "ˈkɑːnfərəns",
+        "ukphone": "ˈkɒnfərəns"
     },
     {
         "name": "anniversary",
         "trans": [
             "n. 纪念日"
-        ]
+        ],
+        "usphone": "ˌænɪˈvɜːrsəri",
+        "ukphone": "ˌænɪˈvɜːsəri"
     },
     {
         "name": "facility",
         "trans": [
             "n. 设施"
-        ]
+        ],
+        "usphone": "fəˈsɪləti",
+        "ukphone": "fəˈsɪləti"
     },
     {
         "name": "hall",
         "trans": [
             "n. 礼堂"
-        ]
+        ],
+        "usphone": "hɔːl",
+        "ukphone": "hɔːl"
     },
     {
         "name": "projector",
         "trans": [
             "n. 投影仪"
-        ]
+        ],
+        "usphone": "prəˈdʒektər",
+        "ukphone": "prəˈdʒektə(r)"
     },
     {
         "name": "microphone",
         "trans": [
             "n. 话筒"
-        ]
+        ],
+        "usphone": "ˈmaɪkrəfoʊn",
+        "ukphone": "ˈmaɪkrəfəʊn"
     },
     {
         "name": "cater",
         "trans": [
             "v. 为……提供餐饮"
-        ]
+        ],
+        "usphone": "ˈkeɪtər",
+        "ukphone": "ˈkeɪtə"
     },
     {
         "name": "buffet",
         "trans": [
             "n. 自助餐"
-        ]
+        ],
+        "usphone": "bəˈfeɪ",
+        "ukphone": "ˈbʌfeɪ"
     },
     {
         "name": "entertainment",
         "trans": [
             "n. 娱乐"
-        ]
+        ],
+        "usphone": "ˌentərˈteɪnmənt",
+        "ukphone": "ˌentəˈteɪnmənt"
     },
     {
         "name": "gym",
         "trans": [
             "n. 健身房"
-        ]
+        ],
+        "usphone": "dʒɪm",
+        "ukphone": "dʒɪm"
     },
     {
         "name": "spa",
         "trans": [
             "n. 水疗"
-        ]
+        ],
+        "usphone": "spɑː",
+        "ukphone": "spɑː"
     },
     {
         "name": "live",
         "trans": [
             "adj. 现场的"
-        ]
+        ],
+        "usphone": "lɪv",
+        "ukphone": "lɪv"
     },
     {
         "name": "band",
         "trans": [
             "n. 乐队"
-        ]
+        ],
+        "usphone": "bænd",
+        "ukphone": "bænd"
     },
     {
         "name": "rooftop",
         "trans": [
             "n. 屋顶"
-        ]
+        ],
+        "usphone": "ˈruːftɑːp",
+        "ukphone": "ˈruːftɒp"
     },
     {
         "name": "gallery",
         "trans": [
             "n. 画廊"
-        ]
+        ],
+        "usphone": "ˈɡæləri",
+        "ukphone": "ˈɡæləri"
     },
     {
         "name": "payment",
         "trans": [
             "n. 付款"
-        ]
+        ],
+        "usphone": "ˈpeɪmənt",
+        "ukphone": "ˈpeɪmənt"
     },
     {
         "name": "charge",
         "trans": [
             "v. 收费"
-        ]
+        ],
+        "usphone": "tʃɑrdʒ",
+        "ukphone": "tʃɑːdʒ"
     },
     {
         "name": "discount",
         "trans": [
             "n. 折扣"
-        ]
+        ],
+        "usphone": "ˈdɪskaʊnt",
+        "ukphone": "ˈdɪskaʊnt"
     },
     {
         "name": "deposit",
         "trans": [
             "n. 定金, 存款"
-        ]
+        ],
+        "usphone": "dɪˈpɑːzɪt",
+        "ukphone": "dɪˈpɒzɪt"
     },
     {
         "name": "cash",
         "trans": [
             "n. 现金"
-        ]
+        ],
+        "usphone": "kæʃ",
+        "ukphone": "kæʃ"
     },
     {
         "name": "credit card",
         "trans": [
             "n. 信用卡"
-        ]
+        ],
+        "usphone": "ˈkrɛdət kɑrd",
+        "ukphone": "ˈkrɛdɪt kɑːd"
     },
     {
         "name": "check",
         "trans": [
             "n. 支票",
             "也作 cheque"
-        ]
+        ],
+        "usphone": "tʃek",
+        "ukphone": "tʃek"
     },
     {
         "name": "transport",
         "trans": [
             "n. 交通"
-        ]
+        ],
+        "usphone": "ˈtrænspɔːrt",
+        "ukphone": "ˈtrænspɔːt"
     },
     {
         "name": "flight",
         "trans": [
             "n. 飞机，航班"
-        ]
+        ],
+        "usphone": "flaɪt",
+        "ukphone": "flaɪt"
     },
     {
         "name": "shuttle",
         "trans": [
             "n. 通勤大巴"
-        ]
+        ],
+        "usphone": "ˈʃʌtl",
+        "ukphone": "ˈʃʌtl"
     },
     {
         "name": "door-to-door",
@@ -208,61 +272,81 @@
         "name": "departure",
         "trans": [
             "n. 出发"
-        ]
+        ],
+        "usphone": "dɪˈpɑːrtʃər",
+        "ukphone": "dɪˈpɑːtʃə"
     },
     {
         "name": "arrival",
         "trans": [
             "n. 到达"
-        ]
+        ],
+        "usphone": "əˈraɪvl",
+        "ukphone": "əˈraɪvl"
     },
     {
         "name": "transfer",
         "trans": [
             "v. 换乘"
-        ]
+        ],
+        "usphone": "trænsˈfɜːr",
+        "ukphone": "trænsˈfɜː(r)"
     },
     {
         "name": "connection",
         "trans": [
             "n. 联运，转机转车"
-        ]
+        ],
+        "usphone": "kəˈnekʃn",
+        "ukphone": "kəˈnekʃn"
     },
     {
         "name": "solar",
         "trans": [
             "adj. 太阳能的"
-        ]
+        ],
+        "usphone": "ˈsoʊlər",
+        "ukphone": "ˈsəʊlə"
     },
     {
         "name": "licence",
         "trans": [
             "n. 许可证",
             "也作 license"
-        ]
+        ],
+        "usphone": "ˈlaɪsns",
+        "ukphone": "ˈlaɪsns"
     },
     {
         "name": "taxi",
         "trans": [
             "n. 出租车"
-        ]
+        ],
+        "usphone": "ˈtæksi",
+        "ukphone": "ˈtæksi"
     },
     {
         "name": "cab",
         "trans": [
             "n. 出租车"
-        ]
+        ],
+        "usphone": "kæb",
+        "ukphone": "kæb"
     },
     {
         "name": "tram",
         "trans": [
             "n. 有轨电车"
-        ]
+        ],
+        "usphone": "træm",
+        "ukphone": "træm"
     },
     {
         "name": "helicopter",
         "trans": [
             "n. 直升机"
-        ]
+        ],
+        "usphone": "ˈhelɪkɑːptər",
+        "ukphone": "ˈhelɪkɒptə(r)"
     }
 ]

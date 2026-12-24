@@ -114,7 +114,7 @@
     {
         "name": "gender",
         "trans": [
-            "- n. 性；性别；性交\n- vt. 生（过去式gendered，过去分词gendered，现在分词gendering，第三人称单数genders，形容词genderless）\n\n\n时 态:  \ngendered, gendering, genders"
+            "- n. 性；性别\n- vt. 生（过去式gendered，过去分词gendered，现在分词gendering，第三人称单数genders，形容词genderless）\n\n\n时 态:  \ngendered, gendering, genders"
         ],
         "usphone": "ˈʤɛndər",
         "ukphone": "ˈʤɛndə"
@@ -204,7 +204,7 @@
         "trans": [
             "vt. 强调; 加强语气; 重读"
         ],
-        "usphone": "emphasise",
+        "usphone": "ˈemfəsaɪz",
         "ukphone": "ˈɛmfəsaɪz"
     },
     {
@@ -234,7 +234,7 @@
     {
         "name": "scholarship",
         "trans": [
-            "- n. 学问, 学识\n- 奖学金\nScholarshipn. 奖学金,学问，学识"
+            "- n. 学问, 学识\n- 奖学金"
         ],
         "usphone": "ˈskɑlərˌʃɪp",
         "ukphone": "ˈskɒləʃɪp"
@@ -356,7 +356,7 @@
         "trans": [
             "n. 播放列表，歌单"
         ],
-        "usphone": "playlist",
+        "usphone": "",
         "ukphone": "ˈpleɪˌlɪst"
     },
     {
@@ -540,7 +540,7 @@
         "trans": [
             "vi. 专门从事, 专攻"
         ],
-        "usphone": "specialise",
+        "usphone": "ˈspeʃəlaɪz",
         "ukphone": "ˈspɛʃᵊlaɪz"
     },
     {
@@ -618,7 +618,7 @@
     {
         "name": "pacific",
         "trans": [
-            "adj. 和平的；平静的；温和的\nn. 太平洋\nadj. 太平洋的\n\nPacific\n- n. 太平洋\n- adj. 太平洋的\n\n副 词:  \npacifically"
+            "adj. 和平的；平静的；温和的\nn. 太平洋\nadj. 太平洋的\n- n. 太平洋\n- adj. 太平洋的\n\n副 词:  \npacifically"
         ],
         "usphone": "pəˈsɪfɪk",
         "ukphone": "pəˈsɪfɪk"
@@ -956,7 +956,7 @@
         "trans": [
             "vt. & vi. 评论, 批评"
         ],
-        "usphone": "criticise",
+        "usphone": "ˈkrɪtɪsaɪz",
         "ukphone": "ˈkrɪtɪsaɪz"
     },
     {
@@ -1010,7 +1010,8 @@
     {
         "name": "step",
         "trans": [
-            "- n. 脚步，步\n- 一步的距离，短距离\n- 楼梯，台阶\n- 级别，等级；阶段\n- 步骤，措施\n- vt. & vi. 举步，行走，跨步\nSTEP\n- abbr. Scientific and Technical Exploitation Program 科学技术开发计划\n- Standard for the exchange of product model data 产品型号数据交换标准\nSTEPabbr. Scientific and Technical Exploitation Program 〈美〉科学技术开发计划\n\n时 态:  \nstepped，stepping，steps"
+            "n. 脚步；一步的距离；台阶；步骤，措施；级别",
+            "v. 走；跨步；踩"
         ],
         "usphone": "stɛp",
         "ukphone": "stɛp"
@@ -1300,7 +1301,7 @@
         "trans": [
             "vt. & vi. (使)工业化"
         ],
-        "usphone": "industrialise",
+        "usphone": "ɪnˈdʌstriəlaɪz",
         "ukphone": "ɪnˈdʌstrɪəlaɪz"
     },
     {
@@ -1516,7 +1517,7 @@
         "trans": [
             "- vi. 组织起来；组织工会\n- vt. 给予生机；有机化；组织（等于organize）"
         ],
-        "usphone": "organise",
+        "usphone": "ˈɔːrɡənaɪz",
         "ukphone": "ˈɔːɡənaɪz"
     },
     {
@@ -1612,7 +1613,7 @@
         "trans": [
             "n. 询问"
         ],
-        "usphone": "enquiry",
+        "usphone": "ˈɪnkwəri",
         "ukphone": "ɪnˈkwaɪəri"
     },
     {
@@ -1794,7 +1795,7 @@
     {
         "name": "mar",
         "trans": [
-            "vt. 毁坏；损坏；玷污\nMARabbr. Master of Arts in Religion 宗教硕士\nMar三月(March)\n\n时 态:  \nmarred，marring，mars"
+            "vt. 毁坏；损坏；玷污\n\n\n时 态:  \nmarred，marring，mars"
         ],
         "usphone": "mɑr",
         "ukphone": "mɑː"
@@ -1826,7 +1827,7 @@
     {
         "name": "exotic",
         "trans": [
-            "- adj. 由外国引进的, 非本地的\n- 奇异的, 醒目的, 吸引人的\nExoticadj. 外来的，外国来的"
+            "- adj. 由外国引进的, 非本地的\n- 奇异的, 醒目的, 吸引人的"
         ],
         "usphone": "ɪɡˈzɑtɪk",
         "ukphone": "ɪɡˈzɒtɪk"
@@ -1834,7 +1835,7 @@
     {
         "name": "devolution",
         "trans": [
-            "n. 委付；相传，转移；依次；落下\n\n\n名 词:  \ndevolutionist"
+            "n. （中央政府向地方的）权力下放；移交"
         ],
         "usphone": "ˌdɛvəˈluʃən",
         "ukphone": "ˌdiːvəˈluːʃᵊn"
@@ -1988,7 +1989,7 @@
         "trans": [
             "v. 做广告,通知"
         ],
-        "usphone": "advertize",
+        "usphone": "ˌædvərˈtaɪz",
         "ukphone": "ˈædvətaɪz"
     },
     {
@@ -2018,7 +2019,7 @@
     {
         "name": "highlighter",
         "trans": [
-            "n. 轮廓色崐"
+            "n. 荧光笔"
         ],
         "usphone": "ˈhaɪˌlaɪtər",
         "ukphone": "ˈhaɪˌlaɪtə"
@@ -2076,7 +2077,7 @@
         "trans": [
             "- vt. & vi. 练习; 实习\n- 积极从事"
         ],
-        "usphone": "practise",
+        "usphone": "ˈpræktɪs",
         "ukphone": "ˈpræktɪs"
     },
     {
@@ -2130,7 +2131,7 @@
     {
         "name": "bar",
         "trans": [
-            "- n. 酒吧；酒吧的吧台；铁栅栏；条状物；阻碍某事发生或发展的东西；（电炉上的）供热电阻丝；（音乐的）小节；乐谱的小节线\n- v. 阻挡，阻挠；防止，禁止；闩上；使紧闭\n- prep. 除…外\n\nBARabbr. Backup Address Register 后备地址寄存器\nBarn. 律师界，司法界，法律界;（能出席高级法庭的）大律师（the Bar）\n\n时 态:  \nbarred, barring, bars"
+            "- n. 酒吧；酒吧的吧台；铁栅栏；条状物；阻碍某事发生或发展的东西；（电炉上的）供热电阻丝；（音乐的）小节；乐谱的小节线\n- v. 阻挡，阻挠；防止，禁止；闩上；使紧闭\n- prep. 除…外\n\n\n\n时 态:  \nbarred, barring, bars"
         ],
         "usphone": "bɑr",
         "ukphone": "bɑː"
@@ -2186,7 +2187,7 @@
     {
         "name": "ray",
         "trans": [
-            "- n. 光束, 光线\n- 射线\n- 微量, 丝毫\nRay雷(姓氏, 男子名, Raymond的昵称)\n\n时 态:  \nrayed, raying, rays"
+            "- n. 光束, 光线\n- 射线\n- 微量, 丝毫\n\n时 态:  \nrayed, raying, rays"
         ],
         "usphone": "reɪ",
         "ukphone": "reɪ"
@@ -2300,7 +2301,7 @@
         "trans": [
             "vt. 分析, 分解, 解释"
         ],
-        "usphone": "analyse",
+        "usphone": "ˈænəlaɪz",
         "ukphone": "ˈænəlaɪz"
     },
     {
@@ -2314,7 +2315,7 @@
     {
         "name": "password",
         "trans": [
-            "- n. (进入房间、建筑或某个地区的)口令\n- (使用计算机操作系统的)密码\nPassword口令；口令(通行，保密)字(PW)"
+            "- n. (进入房间、建筑或某个地区的)口令\n- (使用计算机操作系统的)密码"
         ],
         "usphone": "ˈpæˌswɜrd",
         "ukphone": "ˈpɑːswɜːd"
@@ -2570,7 +2571,7 @@
     {
         "name": "root",
         "trans": [
-            "- n. 根；根源；祖先；词根\n- vi. 生根；根除\n- vt. 生根，固定；根源在于\n\nRoot鲁特(①姓氏 ②Elihu, 1845-1937, 美国法学家、政治家, 曾获1912年诺贝尔和平奖)\n\n时 态:  \nrooted, rooting, roots \n\n名 词:  \nrooter\n\n名 词:  \nrooter\n\n名 词:  \nrooter"
+            "- n. 根；根源；祖先；词根\n- vi. 生根；根除\n- vt. 生根，固定；根源在于\n\n时 态:  \nrooted, rooting, roots \n\n名 词:  \nrooter\n\n名 词:  \nrooter\n\n名 词:  \nrooter"
         ],
         "usphone": "rut",
         "ukphone": "ruːt"
@@ -2716,7 +2717,7 @@
         "trans": [
             "vt. 授权，批准；委托"
         ],
-        "usphone": "authorise",
+        "usphone": "ˈɔːθəraɪz",
         "ukphone": "ˈɔːθᵊraɪz"
     },
     {
@@ -2778,7 +2779,7 @@
     {
         "name": "pace",
         "trans": [
-            "- vt. & vi. 踱步于，走动\n- vt. 以步测量，步测\n- 为…定步速\n- n. 步速；计划进度\n- 一步，步子\n- 溜蹄，步法\nPACEabbr. Performance and Cost Evaluation 性能与成本估价\n\n时 态:  \npaced，pacing，paces \n\n副 词:  \npace"
+            "- vt. & vi. 踱步于，走动\n- vt. 以步测量，步测\n- 为…定步速\n- n. 步速；计划进度\n- 一步，步子\n- 溜蹄，步法\n\n\n时 态:  \npaced，pacing，paces \n\n副 词:  \npace"
         ],
         "usphone": "peɪs",
         "ukphone": "peɪs"
@@ -2914,7 +2915,7 @@
     {
         "name": "recent",
         "trans": [
-            "adj. 不久前的, 近来的\nRecent全新世\n\n副 词:  \nrecently"
+            "adj. 不久前的, 近来的\n\n副 词:  \nrecently"
         ],
         "usphone": "ˈrisənt",
         "ukphone": "ˈriːsnt"
@@ -2924,7 +2925,7 @@
         "trans": [
             "- vt. 认出，识别出某人〔某事物〕\n- 承认…有效〔属实〕；认可\n- 承认〔认清〕(某事物)；认识到"
         ],
-        "usphone": "recognise",
+        "usphone": "ˈrekəɡnaɪz",
         "ukphone": "ˈrɛkəɡnaɪz"
     },
     {
@@ -3338,7 +3339,7 @@
     {
         "name": "e-mail",
         "trans": [
-            "n. 电子邮件\nE-mailabbr. electronic-mail 电子函件,电子邮件"
+            "n. 电子邮件"
         ],
         "usphone": "i-meɪl",
         "ukphone": "iː-meɪl"
@@ -3354,7 +3355,7 @@
     {
         "name": "balance",
         "trans": [
-            "- n. 平衡；匀称；余额\n- vt. 使平衡；结算；使相称\n- vi. 保持平衡；相称；抵销\n\nBalance天秤星座\n\n时 态:  \nbalanced, balancing, balances"
+            "- n. 平衡；匀称；余额\n- vt. 使平衡；结算；使相称\n- vi. 保持平衡；相称；抵销\n\n时 态:  \nbalanced, balancing, balances"
         ],
         "usphone": "ˈbæləns",
         "ukphone": "ˈbæləns"
@@ -3370,7 +3371,7 @@
     {
         "name": "fund",
         "trans": [
-            "- n. 基金，专款\n- 现款；资金\n- 储备，蕴藏\n- vt. 为…提供资金，给…拨款\nFUNDabbr. International Monetary Fund(联合国)国际货币基金组织\nFUNDabbr. International Monetary Fund  （联合国）国际货币基金组织\n\n时 态:  \nfunded，funding，funds"
+            "- n. 基金，专款\n- 现款；资金\n- 储备，蕴藏\n- vt. 为…提供资金，给…拨款\n\n\n时 态:  \nfunded，funding，funds"
         ],
         "usphone": "fʌnd",
         "ukphone": "fʌnd"
@@ -3421,7 +3422,7 @@
             "n. 降级；降等；降职"
         ],
         "usphone": "dɪˈmoʊʃən",
-        "ukphone": "demotion"
+        "ukphone": ""
     },
     {
         "name": "demography",
@@ -3458,7 +3459,7 @@
     {
         "name": "tap",
         "trans": [
-            "- vt. 轻敲；轻打；装上嘴子\n- vi. 轻拍；轻击；轻叩\n- n. 水龙头；轻打\n\nTAPabbr. Technical Area Planning 技术区规划\n\n时 态:  \ntapped, tapping, taps"
+            "- vt. 轻敲；轻打；装上嘴子\n- vi. 轻拍；轻击；轻叩\n- n. 水龙头；轻打\n\n\n\n时 态:  \ntapped, tapping, taps"
         ],
         "usphone": "tæp",
         "ukphone": "tæp"
@@ -3466,7 +3467,7 @@
     {
         "name": "workshop",
         "trans": [
-            "n. 工场；车间；讲习班；研讨会\n\nWorkshop玉夫星座"
+            "n. 工场；车间；讲习班；研讨会"
         ],
         "usphone": "ˈwɜrkˌʃɑp",
         "ukphone": "ˈwɜːkʃɒp"
@@ -3706,7 +3707,7 @@
     {
         "name": "core",
         "trans": [
-            "- n. 核心；果心；要点；磁心\n- vt. 挖...的核\n\nCOREabbr. Congress of Racial Equality 争取种族平等大会\n\n时 态:  \ncored, coring, cores"
+            "- n. 核心；果心；要点；磁心\n- vt. 挖...的核\n\n\n\n时 态:  \ncored, coring, cores"
         ],
         "usphone": "kɔr",
         "ukphone": "kɔː"
@@ -3796,7 +3797,7 @@
         "trans": [
             "n. 人工制品，加工品"
         ],
-        "usphone": "artefact",
+        "usphone": "ˈɑːrtɪˌfækt",
         "ukphone": "ˈɑːtɪfækt"
     },
     {
@@ -3866,7 +3867,7 @@
     {
         "name": "edge",
         "trans": [
-            "- n. 边缘；刀刃；优势；锋利\n- vt. 使锐利；将…开刃；给…加上边\n- vi. 缓缓移动；侧着移动\n\nEDGEabbr. Electronic Data Gathering Equipment 电子数据采集设备\n\n时 态:  \nedged, edging, edges \n\n形容词:  \nedgeless"
+            "- n. 边缘；刀刃；优势；锋利\n- vt. 使锐利；将…开刃；给…加上边\n- vi. 缓缓移动；侧着移动\n\n\n\n时 态:  \nedged, edging, edges \n\n形容词:  \nedgeless"
         ],
         "usphone": "ɛʤ",
         "ukphone": "ɛʤ"
@@ -3882,7 +3883,7 @@
     {
         "name": "impact",
         "trans": [
-            "- vt. 撞击；冲突；影响；压紧\n- vi. 冲击；产生影响\n- n. 效果；影响；碰撞；冲击力\n\nIMPACTabbr. Implementation Planning and Control Technique (电子计算机)程序设计及操作控制技术\n\n时 态:  \nimpacted, impacting, impacts  \n\n名 词:  \nimpaction"
+            "- vt. 撞击；冲突；影响；压紧\n- vi. 冲击；产生影响\n- n. 效果；影响；碰撞；冲击力\n\n\n\n时 态:  \nimpacted, impacting, impacts  \n\n名 词:  \nimpaction"
         ],
         "usphone": "ˈɪmpækt",
         "ukphone": "ˈɪmpækt"
@@ -3890,7 +3891,7 @@
     {
         "name": "liner",
         "trans": [
-            "n. 班轮，班机；衬垫；画线者\n\nLiner低电离核区"
+            "n. 班轮，班机；衬垫；画线者"
         ],
         "usphone": "ˈlaɪnər",
         "ukphone": "ˈlaɪnə"
@@ -3954,7 +3955,7 @@
     {
         "name": "word",
         "trans": [
-            "- n. 单词；话语；消息；诺言；命令\n- vt. 用言辞表达\n\nWord微软公司生产的文字处理软件。\n\n时 态:  \nworded, wording, words"
+            "- n. 单词；话语；消息；诺言；命令\n- vt. 用言辞表达\n\n时 态:  \nworded, wording, words"
         ],
         "usphone": "wɜrd",
         "ukphone": "wɜːd"
@@ -3962,7 +3963,7 @@
     {
         "name": "mass",
         "trans": [
-            "- n. 大量，众多；群众，民众；块，团\n- adj. 大规模的，集中的；群众的，民众的\n- vi. 聚集起来，聚集\n- vt. 使集合\n\nMASSabbr. Manual Analysis Scan System 人工分析扫描系统\n\n时 态:  \nmassed, massing, masses"
+            "- n. 大量，众多；群众，民众；块，团\n- adj. 大规模的，集中的；群众的，民众的\n- vi. 聚集起来，聚集\n- vt. 使集合\n\n\n\n时 态:  \nmassed, massing, masses"
         ],
         "usphone": "mæs",
         "ukphone": "mæs"
@@ -4002,7 +4003,7 @@
     {
         "name": "press",
         "trans": [
-            "- n. 压；按；挤\n- 印刷机\n- 出版社；通讯社\n- 报刊，报界，新闻界\n- vt. 按，压\n- 逼迫，强迫\n- vi. 紧迫\nPRESSabbr. Pacific Range Electro-magnetic Signature Studies 太平洋区域电磁特征研究\n\n时 态:  \npressed，pressing，presses"
+            "- n. 压；按；挤\n- 印刷机\n- 出版社；通讯社\n- 报刊，报界，新闻界\n- vt. 按，压\n- 逼迫，强迫\n- vi. 紧迫\n\n\n时 态:  \npressed，pressing，presses"
         ],
         "usphone": "prɛs",
         "ukphone": "prɛs"
@@ -4010,7 +4011,7 @@
     {
         "name": "sea",
         "trans": [
-            "n. 海洋；海；许多；大量\n\nSEAabbr. special effect amplifier 特殊效果放大器"
+            "n. 海洋；海；许多；大量"
         ],
         "usphone": "si",
         "ukphone": "siː"
@@ -4106,10 +4107,10 @@
     {
         "name": "partway",
         "trans": [
-            "v. 到中途,到达一半"
+            "adv. 到中途,到达一半"
         ],
-        "usphone": "partway",
-        "ukphone": "partway"
+        "usphone": "",
+        "ukphone": ""
     },
     {
         "name": "major",
@@ -4154,9 +4155,9 @@
     {
         "name": "abidance",
         "trans": [
-            "n. 遵守；居住；持续"
+            "n. 遵守；持续"
         ],
-        "usphone": "abidance",
+        "usphone": "ə'baɪdns",
         "ukphone": "əˈbaɪdəns"
     },
     {
@@ -4226,7 +4227,7 @@
     {
         "name": "grant",
         "trans": [
-            "- v. 授予，允许；承认，同意\n- n. （政府）拨款，补助金；助学金，津贴；合法转让，正式授予\nGrant格兰特(①姓氏，男子名 ②Ulysses Simpson ，1822-1885，美国南北战争时北军总司令，第18任总统)\n\n时 态:  \ngranted，granting，grants \n\n名 词:  \ngranter"
+            "- v. 授予，允许；承认，同意\n- n. （政府）拨款，补助金；助学金，津贴；合法转让，正式授予\n\n时 态:  \ngranted，granting，grants \n\n名 词:  \ngranter"
         ],
         "usphone": "ɡrænt",
         "ukphone": "ɡrɑːnt"
@@ -4394,7 +4395,7 @@
     {
         "name": "teller",
         "trans": [
-            "- n. (银行)出纳员\n- (投票时的)计票员\n- 讲故事等的人, 讲述者\nTeller特勒(姓氏)\n\n名 词:  \ntellership"
+            "- n. (银行)出纳员\n- (投票时的)计票员\n- 讲故事等的人, 讲述者\n\n名 词:  \ntellership"
         ],
         "usphone": "ˈtɛlər",
         "ukphone": "ˈtɛlə"
@@ -4858,7 +4859,8 @@
     {
         "name": "access",
         "trans": [
-            "- n. 通道, 入口\n- 接近[取得]…的方法[权利等]\n- vt. 存取(计算机文件)\nACCESSabbr. Architects Central Constructional Engineering Surveying Service 建筑师中心建筑工程勘测服务(GLC)\nACCESSabbr. Architects Central Constructional Engineering Surveying Service 建筑师中心建筑工程勘测服务(〈英〉GLC)\nAccess微软公司生产的数据库软件\n\n时 态:  \naccessed, accessing, accesses"
+            "n. 通道，入口；接近或使用的机会、权利",
+            "vt. 存取（计算机文件）；进入；使用"
         ],
         "usphone": "ˈækˌsɛs",
         "ukphone": "ˈæksɛs"
@@ -4874,7 +4876,7 @@
     {
         "name": "male",
         "trans": [
-            "- adj. 男性的，雄的\n- 凸形的\n- n. 男人；雄性动物；雄性植物\nMale马累(马尔代夫首都)\n\n名 词:  \nmaleness"
+            "- adj. 男性的，雄的\n- 凸形的\n- n. 男人；雄性动物；雄性植物\n\n名 词:  \nmaleness"
         ],
         "usphone": "meɪl",
         "ukphone": "meɪl"
@@ -4954,7 +4956,7 @@
     {
         "name": "salt",
         "trans": [
-            "- n. 盐，食盐\n- 味道或外观等像盐的物质；药用盐类\n- 增添趣味[活跃气氛]的事物\n- vt. 加盐于…以调味；用盐腌\n- 撒盐于\n- 使更有趣\nSALTabbr. 限制战略武器会谈\n\n时 态:  \nsalted，salting，salts"
+            "- n. 盐，食盐\n- 味道或外观等像盐的物质；药用盐类\n- 增添趣味[活跃气氛]的事物\n- vt. 加盐于…以调味；用盐腌\n- 撒盐于\n- 使更有趣\n\n\n时 态:  \nsalted，salting，salts"
         ],
         "usphone": "sɔlt",
         "ukphone": "sɒlt"
@@ -5012,7 +5014,7 @@
         "trans": [
             "n. 化肥（等于fertilizer）"
         ],
-        "usphone": "fertiliser",
+        "usphone": "ˈfɜːrtəlaɪzər",
         "ukphone": "ˈfɜːtɪlaɪzə"
     },
     {
@@ -5122,7 +5124,7 @@
     {
         "name": "dip",
         "trans": [
-            "- vt. 浸，蘸\n- 洗药水浴\n- vt. & vi. (使)微降，(使)下沉\n- (使)向下再向上\n- n. 洗澡，泡水\n- 倾斜，凹陷处；下\nDIPabbr. Double In-line Package 双列直插式组装\n\n时 态:  \ndipped，dipping，dips"
+            "- vt. 浸，蘸\n- 洗药水浴\n- vt. & vi. (使)微降，(使)下沉\n- (使)向下再向上\n- n. 洗澡，泡水\n- 倾斜，凹陷处；下\n\n\n时 态:  \ndipped，dipping，dips"
         ],
         "usphone": "dɪp",
         "ukphone": "dɪp"
@@ -5178,7 +5180,7 @@
     {
         "name": "print",
         "trans": [
-            "- n. 印刷字体\n- 印成的图画, 图案, 版画\n- (由底片印出的)照片\n- vt. 印刷, 出版\n- vt. & vi. 用印刷体写\n- 冲洗(照片)\nPRINTabbr. Pre-edited Interpretive System 预先编辑的解释系统\n\n时 态:  \nprinted, printing, prints"
+            "- n. 印刷字体\n- 印成的图画, 图案, 版画\n- (由底片印出的)照片\n- vt. 印刷, 出版\n- vt. & vi. 用印刷体写\n- 冲洗(照片)\n\n\n时 态:  \nprinted, printing, prints"
         ],
         "usphone": "prɪnt",
         "ukphone": "prɪnt"
@@ -5484,7 +5486,7 @@
         "trans": [
             "- n.  （计入最终成绩的）课程作业"
         ],
-        "usphone": "coursework",
+        "usphone": "ˈkɔːrswɜːrk",
         "ukphone": "ˈkɔːswɜːk"
     },
     {
@@ -5570,7 +5572,7 @@
     {
         "name": "per",
         "trans": [
-            "- prep. 〈拉〉(表示关涉)通过, 由\n- (表示根据)依照, 根据\n- (表示比率)(尤指数量, 价格, 时间)每\nPERabbr. Phase Engineering Report 阶段工程报告"
+            "- prep. 〈拉〉(表示关涉)通过, 由\n- (表示根据)依照, 根据\n- (表示比率)(尤指数量, 价格, 时间)每"
         ],
         "usphone": "pɜr",
         "ukphone": "pɜː"
@@ -5618,7 +5620,7 @@
     {
         "name": "guest",
         "trans": [
-            "- n. 客人, 宾客\n- 旅客, 宿客\n- 客串演员\nGuest格斯特(姓氏)\n\n时 态:  \nguested, guesting, guests"
+            "- n. 客人, 宾客\n- 旅客, 宿客\n- 客串演员\n\n时 态:  \nguested, guesting, guests"
         ],
         "usphone": "ɡɛst",
         "ukphone": "ɡɛst"
@@ -5642,7 +5644,7 @@
     {
         "name": "risky",
         "trans": [
-            "adj. 危险的；冒险的；（作品等）有伤风化的\n\n\n比较级:  \nriskier, riskiest \n\n名 词:  \nriskiness"
+            "adj. 危险的；冒险的\n\n\n比较级:  \nriskier, riskiest \n\n名 词:  \nriskiness"
         ],
         "usphone": "ˈrɪski",
         "ukphone": "ˈrɪski"
@@ -5724,7 +5726,7 @@
         "trans": [
             "n. 家眷；侍从；食客（等于dependent）"
         ],
-        "usphone": "dependant",
+        "usphone": "dɪˈpendənt",
         "ukphone": "dɪˈpɛndənt"
     },
     {
@@ -5746,7 +5748,7 @@
     {
         "name": "focus",
         "trans": [
-            "- vt. & vi. (使)集中，(使)聚集\n- 调整(镜头，眼睛)焦点[焦距]以便看清\n- n. 焦点，焦距；中心\nFOCUSabbr. Forum of Control Users 控制数据公司用户论坛\nFOCUSabbr. Forum of Control Users 〈美〉控制数据公司用户论坛\n\n名 词:  \nfocuser\n\n复 数: \nfoci"
+            "- vt. & vi. (使)集中，(使)聚集\n- 调整(镜头，眼睛)焦点[焦距]以便看清\n- n. 焦点，焦距；中心\n\n\n名 词:  \nfocuser\n\n复 数: \nfoci"
         ],
         "usphone": "ˈfoʊkəs",
         "ukphone": "ˈfəʊkəs"
@@ -5762,7 +5764,7 @@
     {
         "name": "logo",
         "trans": [
-            "n. 商标，徽标；标识语\n\nLOGOLOGO语言"
+            "n. 商标，徽标；标识语\n\n"
         ],
         "usphone": "ˈloʊɡoʊ",
         "ukphone": "ˈləʊɡəʊ"
@@ -6004,7 +6006,7 @@
         "trans": [
             "n. 洗眼水,〈俚〉胡话,空话,拍马,奉承,骗局,表面文章"
         ],
-        "usphone": "eyewash",
+        "usphone": "ˈaɪwɑːʃ",
         "ukphone": "ˈaɪwɒʃ"
     },
     {
@@ -6124,7 +6126,7 @@
         "trans": [
             "- n. 登记,注册,入伍,入会\n- 注册,入会,入学等的人数"
         ],
-        "usphone": "enrolment",
+        "usphone": "ɪnˈroʊlmənt",
         "ukphone": "ɪnˈrəʊlmənt"
     },
     {
@@ -6212,7 +6214,7 @@
         "trans": [
             "n. 行为, 举止, 表现"
         ],
-        "usphone": "behaviour",
+        "usphone": "bɪˈheɪvjər",
         "ukphone": "bɪˈheɪvjə"
     },
     {
@@ -6426,7 +6428,7 @@
     {
         "name": "era",
         "trans": [
-            "n. 时代；年代；纪元\n\nERAabbr. Electrical Research Association 电气研究协会\nERAabbr. Electrical Research Association 〈英〉电气研究协会\nEra耐蚀耐热合金钢"
+            "n. 时代；年代；纪元"
         ],
         "usphone": "ˈɛrə",
         "ukphone": "ˈɪərə"
@@ -6508,8 +6510,8 @@
         "trans": [
             "n. 神经细胞,神经元"
         ],
-        "usphone": "neurone",
-        "ukphone": "neurone"
+        "usphone": "",
+        "ukphone": ""
     },
     {
         "name": "attendance",
@@ -6578,7 +6580,7 @@
     {
         "name": "labour",
         "trans": [
-            "- n. 劳动力，人工；分娩\n- vi. 分娩；费力地前进；劳动\n\nLabouradj. 支持工党的，与工党有关的"
+            "- n. 劳动力，人工；分娩\n- vi. 分娩；费力地前进；劳动"
         ],
         "usphone": "ˈleɪˌbaʊr",
         "ukphone": "ˈleɪbə"
@@ -6637,7 +6639,7 @@
             "n. 购房者"
         ],
         "usphone": "ˈhoʊmˌbaɪər",
-        "ukphone": "homebuyer"
+        "ukphone": ""
     },
     {
         "name": "single",
@@ -6661,12 +6663,12 @@
             "adj. 数学的,精确的"
         ],
         "usphone": "ˌmæθəˈmætɪk",
-        "ukphone": "mathematic"
+        "ukphone": "ˌmæθəˈmætɪk"
     },
     {
         "name": "aim",
         "trans": [
-            "- vt. & vi. (以…)瞄准；针对\n- vi. 以…为目标[目的]\n- n. 瞄准\n- 目标，目的\nAIMabbr. Aerial Intercept Missile 航空拦截导弹，空中拦截导弹\nAIMabbr. Aerial (Air) Intercept Missile 航空[空中]拦截导弹\n\n时 态:  \naimed，aiming，aims"
+            "- vt. & vi. (以…)瞄准；针对\n- vi. 以…为目标[目的]\n- n. 瞄准\n- 目标，目的\n\n\n时 态:  \naimed，aiming，aims"
         ],
         "usphone": "eɪm",
         "ukphone": "eɪm"
@@ -6770,7 +6772,7 @@
     {
         "name": "add",
         "trans": [
-            "- vi. 加；增加；加起来；做加法\n- vt. 增加，添加；补充说；计算…总和\n- n. 加法，加法运算\n\nADDabbr. Accessibility and Dissemination of Data 数据的可存取性与提供\n\n时 态:  \nadded, adding, adds"
+            "- vi. 加；增加；加起来；做加法\n- vt. 增加，添加；补充说；计算…总和\n- n. 加法，加法运算\n\n\n\n时 态:  \nadded, adding, adds"
         ],
         "usphone": "æd",
         "ukphone": "æd"
@@ -6810,7 +6812,7 @@
     {
         "name": "vie",
         "trans": [
-            "- vi. (为某事物)激烈竞争；争夺某事物\n- vt. 使竞争；使针锋相对\n- (常用于进行时)(为某事物)与…激烈竞争\nVIEabbr. Visual Indicator Equipment 视觉指示器设备\n\n时 态:  \nvied，vying \nvies"
+            "- vi. (为某事物)激烈竞争；争夺某事物\n- vt. 使竞争；使针锋相对\n- (常用于进行时)(为某事物)与…激烈竞争\n\n\n时 态:  \nvied，vying \nvies"
         ],
         "usphone": "vaɪ",
         "ukphone": "vaɪ"
@@ -6996,7 +6998,7 @@
         "trans": [
             "- v. 【英】（使）加入；注册；登记；招收（成员）；招（生）登记入学；注册（课程）（【美】enroll）"
         ],
-        "usphone": "enrol",
+        "usphone": "ɪnˈroʊl",
         "ukphone": "ɪnˈrəʊl"
     },
     {
@@ -7141,7 +7143,7 @@
             "n. 酋长国"
         ],
         "usphone": "ˈɛmərət",
-        "ukphone": "emirate"
+        "ukphone": "ˈemɪərət"
     },
     {
         "name": "academic",
@@ -7186,7 +7188,7 @@
     {
         "name": "aid",
         "trans": [
-            "- vt. 帮助, 援助\n- n. 帮助, 援助, 救助\n- 助手, 辅助物, 辅助手段\nAIDabbr. Aeronautical Inspection Directorate 航空检验局\nAIDabbr. Aeronautical Inspection Directorate 〈英〉航空检验局\n\n时 态:  \naided, aiding, aids \n\n名 词:  \naider"
+            "- vt. 帮助, 援助\n- n. 帮助, 援助, 救助\n- 助手, 辅助物, 辅助手段\n\n\n时 态:  \naided, aiding, aids \n\n名 词:  \naider"
         ],
         "usphone": "eɪd",
         "ukphone": "eɪd"
@@ -7218,7 +7220,7 @@
     {
         "name": "loss",
         "trans": [
-            "n. 遗失；亏损；失败；减少\n\nLOSSabbr. Landing Observer's Signal System 着陆观察员信号系统"
+            "n. 遗失；亏损；失败；减少"
         ],
         "usphone": "lɔs",
         "ukphone": "lɒs"
@@ -7330,7 +7332,7 @@
     {
         "name": "gas",
         "trans": [
-            "- n. 气体；汽油；毒气；瓦斯\n- vt. 毒（死）；加油\n- vi. 放出气体；加油；空谈\n\nGASabbr. Ghana Academy of Sciences 加纳科学院"
+            "- n. 气体；汽油；毒气；瓦斯\n- vt. 毒（死）；加油\n- vi. 放出气体；加油；空谈"
         ],
         "usphone": "ɡæs",
         "ukphone": "ɡæs"
@@ -7346,7 +7348,8 @@
     {
         "name": "worldwide",
         "trans": [
-            "adj. 全世界的, 世界范围的"
+            "adj. 全世界的, 世界范围的",
+            "adv. 在全世界"
         ],
         "usphone": "ˈwɜrlˈdwaɪd",
         "ukphone": "ˌwɜːldˈwaɪd"
@@ -7714,7 +7717,7 @@
     {
         "name": "sandwich",
         "trans": [
-            "- vt. 夹入；挤进；把...做成三明治\n- n. 三明治；夹心面包\n\nSandwich三维治(英国五港之一)\n\n时 态:  \nsandwiched, sandwiching, sandwiches"
+            "- vt. 夹入；挤进；把...做成三明治\n- n. 三明治；夹心面包\n\n时 态:  \nsandwiched, sandwiching, sandwiches"
         ],
         "usphone": "ˈsændwɪʧ",
         "ukphone": "ˈsænwɪʤ"
@@ -7772,7 +7775,7 @@
         "trans": [
             "n. 〈法〉前提"
         ],
-        "usphone": "premiss",
+        "usphone": "",
         "ukphone": "ˈprɛmɪs"
     },
     {
@@ -7786,7 +7789,7 @@
     {
         "name": "suffer",
         "trans": [
-            "- vt. 忍受；遭受；经历\n- vi. 受损害；受痛苦；遭受，忍受；经验\n\n\n时 态:  \nsuffered, suffering, suffers \n\n名 词:  \nsufferer"
+            "- vt. 忍受；遭受；经历\n- vi. 受损害；受痛苦；遭受，忍受\n\n\n时 态:  \nsuffered, suffering, suffers \n\n名 词:  \nsufferer"
         ],
         "usphone": "ˈsʌfər",
         "ukphone": "ˈsʌfə"
@@ -7856,12 +7859,12 @@
         "ukphone": "ˈɡləʊbəl"
     },
     {
-        "name": "advertizement",
+        "name": "advertisement",
         "trans": [
             "n. 广告,做广告"
         ],
-        "usphone": "advertizement",
-        "ukphone": "ˈædvətaɪzmənt"
+        "usphone": "ˌædvərˈtaɪzmənt",
+        "ukphone": "ədˈvɜːtɪsmənt"
     },
     {
         "name": "simplify",
@@ -7890,7 +7893,7 @@
     {
         "name": "eradicate",
         "trans": [
-            "- vt. 摧毁，完全根除\n- n. 摧毁，根除\n- n. 根除者；褪色灵\n\n时 态:  \neradicated，eradicating，eradicates \n\n形容词:  \neradicable\n\n名 词:  \neradication\n\n形容词:  \neradicative\n\n名 词:  \neradicator"
+            "- vt. 摧毁，完全根除\n- n. 摧毁，根除\n- n. 根除者\n\n时 态:  \neradicated，eradicating，eradicates \n\n形容词:  \neradicable\n\n名 词:  \neradication\n\n形容词:  \neradicative\n\n名 词:  \neradicator"
         ],
         "usphone": "ɪˈrædəˌkeɪt",
         "ukphone": "ɪˈrædɪkeɪt"
@@ -7916,7 +7919,7 @@
         "trans": [
             "vt. 利用；使用（等于utilize）"
         ],
-        "usphone": "utilise",
+        "usphone": "ˈjuːtəlaɪz",
         "ukphone": "ˈjuːtɪˌlaɪz"
     },
     {
@@ -8268,7 +8271,7 @@
         "trans": [
             "n. 智能手机"
         ],
-        "usphone": "smartphone",
+        "usphone": "ˈsmɑːrtfoʊn",
         "ukphone": "ˈsmɑːtfəʊn"
     },
     {
@@ -8826,7 +8829,7 @@
     {
         "name": "unsustainable",
         "trans": [
-            "adj. 不能证实的；不能成立的，不能支持的"
+            "adj.不可持续的，无法维持的"
         ],
         "usphone": "ˌʌnsəˈsteɪnəbəl",
         "ukphone": "ˌʌnsəsˈteɪnəbᵊl"
@@ -8842,7 +8845,7 @@
     {
         "name": "port",
         "trans": [
-            "- n. 港口，口岸；左舷；舱门；（计算机的）端口\n- vi. 转向左舷\n- vt. 左转舵；持（枪）\n\nPORTabbr. Photo Opitical Recorder Tracker 光电记录跟踪(系统)\nPort端口，通信口，进出口= PORTable,(修)便携式\n\n时 态:  \nported, porting, ports"
+            "- n. 港口，口岸；左舷；舱门；（计算机的）端口\n- vi. 转向左舷\n- vt. 左转舵；持（枪）\n\n\n\n时 态:  \nported, porting, ports"
         ],
         "usphone": "pɔrt",
         "ukphone": "pɔːt"
@@ -9428,7 +9431,7 @@
         "trans": [
             "- adj. 研究生的\n- n. 研究生"
         ],
-        "usphone": "postgraduate",
+        "usphone": "ˌpoʊstˈɡrædʒuət",
         "ukphone": "ˌpəʊstˈɡræʤuət"
     },
     {
@@ -9458,7 +9461,7 @@
     {
         "name": "heat",
         "trans": [
-            "- n. 热度；高温；压力；热烈\n- vt. 把…加热；使激动\n\nHEATabbr. High-Explosive Anti-Tank (Projective) 反坦克高爆(弹)\n\n时 态:  \nheated, heating, heats"
+            "- n. 热度；高温；压力；热烈\n- vt. 把…加热；使激动\n\n\n\n时 态:  \nheated, heating, heats"
         ],
         "usphone": "hit",
         "ukphone": "hiːt"
@@ -9634,7 +9637,7 @@
     {
         "name": "web",
         "trans": [
-            "- n. (蜘蛛等的)网\n- 周密的布置；网状物；圈套\nWeb环球网\n\n时 态:  \nwebbed，webbing，webs"
+            "- n. (蜘蛛等的)网\n- 周密的布置；网状物；圈套\n\n时 态:  \nwebbed，webbing，webs"
         ],
         "usphone": "wɛb",
         "ukphone": "wɛb"

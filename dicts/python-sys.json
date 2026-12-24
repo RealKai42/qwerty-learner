@@ -32,7 +32,7 @@
   {
     "name": "linesep",
     "trans": [
-      "输出当前平台使用的行终止符，win下为'\t\n',Linux下为'\n'。"
+      "当前平台使用的行终止符，Windows 下为 \\r\\n，Linux 下为 \\n。"
     ]
   },
   {
@@ -62,7 +62,7 @@
   {
     "name": "builtin_module_names",
     "trans": [
-      "链接c模块"
+      "所有编译进解释器的模块名称"
     ]
   },
   {
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "name": "check_-interval",
+    "name": "check_interval",
     "trans": [
       "信号检测频率"
     ]
@@ -80,7 +80,7 @@
   {
     "name": "exec_prefix",
     "trans": [
-      "根目录"
+      "与平台相关的 Python 文件所在的目录"
     ]
   },
   {

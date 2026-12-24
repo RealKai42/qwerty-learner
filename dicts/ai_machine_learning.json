@@ -452,7 +452,7 @@
   {
       "name": "Boosting",
       "trans": [
-          "Boosting（一种模型训练加速方式）"
+          "Boosting（提升，一种集成学习方法）"
       ]
   },
   {
@@ -1010,7 +1010,7 @@
   {
       "name": "Denoising Score Matching",
       "trans": [
-          "去躁分数匹配"
+          "去噪分数匹配"
       ]
   },
   {
@@ -1482,7 +1482,7 @@
       ]
   },
   {
-      "name": "Featured Learning",
+      "name": "Feature Learning",
       "trans": [
           "特征学习"
       ]
@@ -1502,7 +1502,7 @@
   {
       "name": "Few-Shot Learning",
       "trans": [
-          "少试学习"
+          "少样本学习"
       ]
   },
   {
@@ -1520,7 +1520,7 @@
   {
       "name": "Fluctuation",
       "trans": [
-          "振荡"
+          "波动"
       ]
   },
   {
@@ -2370,7 +2370,7 @@
       ]
   },
   {
-      "name": "Macron-R",
+      "name": "Macro-R",
       "trans": [
           "宏查全率"
       ]
@@ -2508,7 +2508,7 @@
       ]
   },
   {
-      "name": "Mean Filed",
+      "name": "Mean Field",
       "trans": [
           "平均场"
       ]
@@ -3840,7 +3840,7 @@
       ]
   },
   {
-      "name": "Surrogat Loss",
+      "name": "Surrogate Loss",
       "trans": [
           "替代损失"
       ]
@@ -3942,7 +3942,7 @@
       ]
   },
   {
-      "name": "Time Homogenous Markov Chain",
+      "name": "Time Homogeneous Markov Chain",
       "trans": [
           "时间齐次马尔可夫链"
       ]

@@ -4,7 +4,9 @@
         "trans": [
             "n. 热狗（香肠面包）；（滑雪、滑雪板运动或冲浪的）灵巧动作表演者",
             "adj. 〈美俚〉极好的"
-        ]
+        ],
+        "usphone": "",
+        "ukphone": "ˈhɒtˌdɒɡ"
     },
     {
         "name": "cashier",
@@ -434,7 +436,7 @@
     {
         "name": "seed",
         "trans": [
-            "n. 种子；根据；精液；萌芽；子孙；原由",
+            "n. 种子；精液；萌芽；子孙；原由",
             "vt. 播种；结实；成熟；去…籽",
             "vi. 播种；（植物）结实"
         ],
@@ -455,8 +457,8 @@
             "v. 花费（spend的过去分词）；浪费；耗费",
             "adj. 耗尽了的；精疲力尽的"
         ],
-        "usphone": "[spent]",
-        "ukphone": "[spent]"
+        "usphone": "spɛnt",
+        "ukphone": "spent"
     },
     {
         "name": "video",
@@ -618,7 +620,9 @@
         "name": "primary school",
         "trans": [
             "n. 小学"
-        ]
+        ],
+        "usphone": "ˈpraɪmeri skuːl",
+        "ukphone": "ˈpraɪməri skuːl"
     },
     {
         "name": "keep",
@@ -744,7 +748,7 @@
     {
         "name": "at the same time",
         "trans": [
-            "na. 同时；另一方面；与此同时"
+            "同时；另一方面；与此同时"
         ]
     },
     {
@@ -760,8 +764,10 @@
     {
         "name": "keep on",
         "trans": [
-            "na. 继续；穿[戴]着不脱"
-        ]
+            "继续；穿[戴]着不脱"
+        ],
+        "usphone": "kip ɑn",
+        "ukphone": "kip ɑn"
     },
     {
         "name": "sometime",

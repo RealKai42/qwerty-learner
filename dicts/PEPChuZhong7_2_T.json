@@ -100,7 +100,7 @@
         "trans": [
             "讲述；告诉"
         ],
-        "usphone": "",
+        "usphone": "tel",
         "ukphone": "tel"
     },
     {
@@ -206,8 +206,8 @@
         "trans": [
             "拉小提琴"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "pleɪ ðə vaɪəˈlɪn",
+        "ukphone": "pleɪ ðə vaɪəˈlɪn"
     },
     {
         "name": "also",
@@ -296,7 +296,7 @@
             "(在)周末"
         ],
         "usphone": "",
-        "ukphone": ""
+        "ukphone": "ɒn ðə ˈwiːkˌɛnd"
     },
     {
         "name": "teach",
@@ -327,8 +327,8 @@
         "trans": [
             "站起；起床"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ɡet ʌp",
+        "ukphone": "ɡet ʌp"
     },
     {
         "name": "dress",
@@ -344,8 +344,8 @@
         "trans": [
             "穿上衣服"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ɡet drest",
+        "ukphone": "ɡet drest"
     },
     {
         "name": "brush",
@@ -435,7 +435,7 @@
         "trans": [
             "工作；职业"
         ],
-        "usphone": "",
+        "usphone": "dʒɑːb",
         "ukphone": "dʒɒb"
     },
     {
@@ -707,8 +707,8 @@
         "trans": [
             "骑自行车"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "raɪd ə baɪk",
+        "ukphone": "raɪd ə baɪk"
     },
     {
         "name": "sixty",
@@ -796,8 +796,8 @@
         "trans": [
             "每天"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ˈɛvri deɪ",
+        "ukphone": "ˈɛvri deɪ"
     },
     {
         "name": "by",
@@ -812,8 +812,8 @@
         "trans": [
             "骑自行车"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "baɪ baɪk",
+        "ukphone": "baɪ baɪk"
     },
     {
         "name": "drive",
@@ -981,8 +981,8 @@
         "trans": [
             "实现；成为现实"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "kʌm truː",
+        "ukphone": "kʌm truː"
     },
     {
         "name": "rule",
@@ -1029,8 +1029,8 @@
         "trans": [
             "餐厅"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ˈdaɪnɪŋ hɔːl",
+        "ukphone": "ˈdaɪnɪŋ hɔːl"
     },
     {
         "name": "listen",
@@ -1545,8 +1545,8 @@
         "trans": [
             "迷路"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ɡɛt lɔst",
+        "ukphone": "ɡɛt lɒst"
     },
     {
         "name": "place",
@@ -1601,8 +1601,8 @@
         "trans": [
             "砍倒"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ˌkʌt ˈdaʊn",
+        "ukphone": "ˌkʌt ˈdaʊn"
     },
     {
         "name": "tree",
@@ -1649,8 +1649,8 @@
         "trans": [
             "朱莉（女名）"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ˈdʒuːli",
+        "ukphone": "ˈdʒuːli"
     },
     {
         "name": "Becky",
@@ -1793,7 +1793,7 @@
         "name": "tomorrow",
         "trans": [
             "在明天",
-            "明天；中文释义: 来日；未来 (尤指不久的将来)"
+            "明天；来日；未来 (尤指不久的将来)"
         ],
         "usphone": "tə'mɔro",
         "ukphone": "tə'mɒrəʊ"
@@ -1826,7 +1826,7 @@
     {
         "name": "man",
         "trans": [
-            "男人；成年男子；中文释义: 人 (尤用于正式场合或过去)"
+            "男人；成年男子；人 (尤用于正式场合或过去)"
         ],
         "usphone": "mæn",
         "ukphone": "mæn"
@@ -1850,8 +1850,8 @@
     {
         "name": "study",
         "trans": [
-            "研究 (对某一课题或问题的)；中文释义: 学习 (尤指在家里或放学后的)",
-            "中文释义: 学习，攻读"
+            "研究 (对某一课题或问题的)；学习 (尤指在家里或放学后的)",
+            "学习，攻读"
         ],
         "usphone": "'stʌdi",
         "ukphone": "'stʌdɪ"
@@ -1859,7 +1859,7 @@
     {
         "name": "state",
         "trans": [
-            "洲"
+            "状态；州；国家"
         ],
         "usphone": "stet",
         "ukphone": "steɪt"
@@ -2427,8 +2427,8 @@
         "trans": [
             "在……对面"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "əˈkrɔs frʌm",
+        "ukphone": "əˈkrɒs frɒm"
     },
     {
         "name": "front",
@@ -2901,7 +2901,7 @@
     {
         "name": "way",
         "trans": [
-            "方式；中文释义: 路线"
+            "方式；路线"
         ],
         "usphone": "we",
         "ukphone": "weɪ"
@@ -2959,8 +2959,8 @@
         "trans": [
             "牛仔裤"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "dʒiːnz",
+        "ukphone": "dʒiːnz"
     },
     {
         "name": "noodle",
@@ -3201,8 +3201,8 @@
         "trans": [
             "许愿"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "meɪk ə wɪʃ",
+        "ukphone": "meɪk ə wɪʃ"
     },
     {
         "name": "blow",
@@ -3241,8 +3241,8 @@
         "trans": [
             "英国"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ðə juː keɪ",
+        "ukphone": "ðə ju(ː) keɪ"
     },
     {
         "name": "candy",
@@ -3281,8 +3281,8 @@
         "trans": [
             "切碎"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "kʌt ʌp",
+        "ukphone": "kʌt ʌp"
     },
     {
         "name": "idea",
@@ -3498,7 +3498,7 @@
             "消防站"
         ],
         "usphone": "",
-        "ukphone": ""
+        "ukphone": "ˈfaɪə steɪʃ(ə)n"
     },
     {
         "name": "painting",
@@ -3738,8 +3738,8 @@
         "trans": [
             "跑开"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "rʌn əˈweɪ",
+        "ukphone": "rʌn əˈweɪ"
     },
     {
         "name": "mouse",
@@ -3778,8 +3778,8 @@
         "trans": [
             "（狗叫声）汪汪"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "wʊf",
+        "ukphone": "wʊf"
     },
     {
         "name": "language",
@@ -3810,8 +3810,8 @@
         "trans": [
             "放风筝"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "flaɪ ə kaɪt",
+        "ukphone": "flaɪ ə kaɪt"
     },
     {
         "name": "high",
@@ -3940,8 +3940,8 @@
         "trans": [
             "上上下下"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ʌp ənd daʊn",
+        "ukphone": "ʌp ən daʊn"
     },
     {
         "name": "wake",

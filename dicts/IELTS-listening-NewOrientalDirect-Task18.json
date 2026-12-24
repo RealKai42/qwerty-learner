@@ -3,13 +3,17 @@
         "name": "emperor",
         "trans": [
             "n. 皇帝"
-        ]
+        ],
+        "usphone": "ˈempərər",
+        "ukphone": "ˈempərə"
     },
     {
         "name": "colonist",
         "trans": [
             "n. 殖民者"
-        ]
+        ],
+        "usphone": "ˈkɑːlənɪst",
+        "ukphone": "ˈkɒlənɪst"
     },
     {
         "name": "the upper class",
@@ -22,93 +26,123 @@
         "name": "royal",
         "trans": [
             "adj. 王室的"
-        ]
+        ],
+        "usphone": "ˈrɔɪəl",
+        "ukphone": "ˈrɔɪəl"
     },
     {
         "name": "labor",
         "trans": [
             "n. 劳工",
             "也作 labour"
-        ]
+        ],
+        "usphone": "ˈleɪbər",
+        "ukphone": "ˈleɪbə"
     },
     {
         "name": "peasant",
         "trans": [
             "n. 贫农"
-        ]
+        ],
+        "usphone": "ˈpeznt",
+        "ukphone": "ˈpeznt"
     },
     {
         "name": "farmer",
         "trans": [
             "n. 农民，农场主"
-        ]
+        ],
+        "usphone": "ˈfɑːrmər",
+        "ukphone": "ˈfɑːmə(r)"
     },
     {
         "name": "slave",
         "trans": [
             "n. 奴隶"
-        ]
+        ],
+        "usphone": "sleɪv",
+        "ukphone": "sleɪv"
     },
     {
         "name": "plantation",
         "trans": [
             "n. 种植园"
-        ]
+        ],
+        "usphone": "plænˈteɪʃn",
+        "ukphone": "plænˈteɪʃn"
     },
     {
         "name": "settlement",
         "trans": [
             "n. 定居处"
-        ]
+        ],
+        "usphone": "ˈsetlmənt",
+        "ukphone": "ˈsetlmənt"
     },
     {
         "name": "site",
         "trans": [
             "n. 地址，现场"
-        ]
+        ],
+        "usphone": "saɪt",
+        "ukphone": "saɪt"
     },
     {
         "name": "remains",
         "trans": [
             "n. 遗址、遗迹、遗骸"
-        ]
+        ],
+        "usphone": "rɪˈmeɪnz",
+        "ukphone": "rɪˈmeɪnz"
     },
     {
         "name": "monument",
         "trans": [
             "n. 纪念碑、纪念馆"
-        ]
+        ],
+        "usphone": "ˈmɑːnjumənt",
+        "ukphone": "ˈmɒnjumənt"
     },
     {
         "name": "wreck",
         "trans": [
             "n. 严重损坏的交通工具(汽车或飞机等)"
-        ]
+        ],
+        "usphone": "rek",
+        "ukphone": "rek"
     },
     {
         "name": "aboriginal",
         "trans": [
             "adj. 土著的、原始的"
-        ]
+        ],
+        "usphone": "ˌæbəˈrɪdʒənl",
+        "ukphone": "ˌæbəˈrɪdʒɪnəl"
     },
     {
         "name": "custom",
         "trans": [
             "n. 风俗、惯例"
-        ]
+        ],
+        "usphone": "ˈkʌstəm",
+        "ukphone": "ˈkʌstəm"
     },
     {
         "name": "ritual",
         "trans": [
             "n. 仪式、老规矩"
-        ]
+        ],
+        "usphone": "ˈrɪtʃuəl",
+        "ukphone": "ˈrɪtʃuəl"
     },
     {
         "name": "artefact",
         "trans": [
             "n. 手工艺品",
             "也作 artifact"
-        ]
+        ],
+        "usphone": "ˈɑːrtɪˌfækt",
+        "ukphone": "ˈɑːtɪfækt"
     },
     {
         "name": "rock art",
@@ -120,108 +154,144 @@
         "name": "engraving",
         "trans": [
             "n. 雕刻"
-        ]
+        ],
+        "usphone": "ɪn'ɡrevɪŋ",
+        "ukphone": "ɪn'greɪvɪŋ"
     },
     {
         "name": "pattern",
         "trans": [
             "n. 图案"
-        ]
+        ],
+        "usphone": "ˈpætərn",
+        "ukphone": "ˈpætn"
     },
     {
         "name": "image",
         "trans": [
             "n. 图像"
-        ]
+        ],
+        "usphone": "ˈɪmɪdʒ",
+        "ukphone": "ˈɪmɪdʒ"
     },
     {
         "name": "figure",
         "trans": [
             "n. 人像、数字、身材"
-        ]
+        ],
+        "usphone": "ˈfɪɡjər",
+        "ukphone": "ˈfɪɡə"
     },
     {
         "name": "population",
         "trans": [
             "n. 人口"
-        ]
+        ],
+        "usphone": "ˌpɑːpjuˈleɪʃn",
+        "ukphone": "ˌpɒpjuˈleɪʃn"
     },
     {
         "name": "trade",
         "trans": [
             "n. 贸易"
-        ]
+        ],
+        "usphone": "treɪd",
+        "ukphone": "treɪd"
     },
     {
         "name": "goods",
         "trans": [
             "n. 货物"
-        ]
+        ],
+        "usphone": "ɡʊdz",
+        "ukphone": "ɡʊdz"
     },
     {
         "name": "crops",
         "trans": [
             "n. 农作物"
-        ]
+        ],
+        "usphone": "krɑːps",
+        "ukphone": "krɒps"
     },
     {
         "name": "livestock",
         "trans": [
             "n. 牲口、牲畜"
-        ]
+        ],
+        "usphone": "ˈlaɪvstɑːk",
+        "ukphone": "ˈlaɪvstɒk"
     },
     {
         "name": "archaeology",
         "trans": [
             "n. 考古学"
-        ]
+        ],
+        "usphone": "ˌɑːrkiˈɑːlədʒi",
+        "ukphone": "ˌɑːkiˈɒlədʒi"
     },
     {
         "name": "excavation",
         "trans": [
             "n. 挖掘"
-        ]
+        ],
+        "usphone": "ˌekskəˈveɪʃn",
+        "ukphone": "ˌekskəˈveɪʃn"
     },
     {
         "name": "technology",
         "trans": [
             "n. 技术"
-        ]
+        ],
+        "usphone": "tekˈnɑːlədʒi",
+        "ukphone": "tekˈnɒlədʒi"
     },
     {
         "name": "compass",
         "trans": [
             "n. 指南针"
-        ]
+        ],
+        "usphone": "ˈkʌmpəs",
+        "ukphone": "ˈkʌmpəs"
     },
     {
         "name": "map",
         "trans": [
             "n. 地图"
-        ]
+        ],
+        "usphone": "mæp",
+        "ukphone": "mæp"
     },
     {
         "name": "satellite",
         "trans": [
             "n. 人造卫星"
-        ]
+        ],
+        "usphone": "ˈsætəlaɪt",
+        "ukphone": "ˈsætəlaɪt"
     },
     {
         "name": "sensor",
         "trans": [
             "n. 传感器"
-        ]
+        ],
+        "usphone": "ˈsensər",
+        "ukphone": "ˈsensə(r)"
     },
     {
         "name": "sonar",
         "trans": [
             "n. 声呐"
-        ]
+        ],
+        "usphone": "ˈsoʊnɑːr",
+        "ukphone": "ˈsəʊnɑː(r)"
     },
     {
         "name": "radar",
         "trans": [
             "n. 雷达"
-        ]
+        ],
+        "usphone": "ˈreɪdɑːr",
+        "ukphone": "ˈreɪdɑː"
     }
 ]

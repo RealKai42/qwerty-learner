@@ -2901,7 +2901,7 @@
 	},
 	{
 		"usphone": "/blɛnd/",
-		"ukphone": "/blend/",
+		"ukphone": "blend",
 		"name": "blend",
 		"trans": [
 			"混合， 混合 (vt.)"
@@ -3196,7 +3196,7 @@
 		]
 	},
 	{
-		"usphone": "/ˌɪnflʊˈenzə/",
+		"usphone": "fluː",
 		"ukphone": "/ɪnfluˈenzə/",
 		"name": "flu",
 		"trans": [
@@ -6910,7 +6910,7 @@
 		"ukphone": "/ˈeni/",
 		"name": "any",
 		"trans": [
-			"任何的， 任意的 (pronoun)"
+			"任何的；任何一个"
 		]
 	},
 	{
@@ -9106,7 +9106,7 @@
 		"ukphone": "/naɪˈi:v/",
 		"name": "naive",
 		"trans": [
-			"天真的， 淘气的 (adj.)"
+			"天真的(adj.)"
 		]
 	},
 	{
@@ -11153,7 +11153,7 @@
 	},
 	{
 		"usphone": "/tɛmpt/",
-		"ukphone": "/tempt/",
+		"ukphone": "tempt",
 		"name": "tempt",
 		"trans": [
 			"诱惑， 诱使 (vt.)"
@@ -12182,7 +12182,7 @@
 		"ukphone": "/ˈkɪdnæp/",
 		"name": "kidnap",
 		"trans": [
-			"绑架， 抢劫 (vt.)"
+			"绑架(vt.)"
 		]
 	},
 	{
@@ -14610,7 +14610,7 @@
 		"ukphone": "/peɪst/",
 		"name": "paste",
 		"trans": [
-			"粘土，胶水 (noun)"
+			"糨糊；肉酱；粘贴 (noun, verb)"
 		]
 	},
 	{
@@ -15806,7 +15806,7 @@
 		]
 	},
 	{
-		"usphone": "/ˈtempo/",
+		"usphone": "ˈtempoʊ",
 		"ukphone": "/ˈtempəʊ/",
 		"name": "tempo",
 		"trans": [
@@ -19954,7 +19954,7 @@
 	},
 	{
 		"usphone": "/trɛnd/",
-		"ukphone": "/trend/",
+		"ukphone": "trend",
 		"name": "trend",
 		"trans": [
 			"趋势，潮流 (noun)"
@@ -21344,7 +21344,7 @@
 		"ukphone": "/kəmˈplaɪ/",
 		"name": "comply",
 		"trans": [
-			"遵守，服从 (vt.)"
+			"遵守，服从 (vi.)"
 		]
 	},
 	{
@@ -21608,7 +21608,7 @@
 		"ukphone": "/skeɪt/",
 		"name": "skate",
 		"trans": [
-			"滑冰，滑雪 (vt.), 滑板 (noun)"
+			"滑冰 (vt.), 滑板；冰鞋 (noun)"
 		]
 	},
 	{
@@ -21616,7 +21616,7 @@
 		"ukphone": "/ski:/",
 		"name": "ski",
 		"trans": [
-			"滑雪 (noun, vi.)"
+			"滑雪板 (noun); 滑雪 (vi.)"
 		]
 	},
 	{
@@ -22742,7 +22742,7 @@
 		]
 	},
 	{
-		"usphone": "/ˌmɛməˈrændəm/",
+		"usphone": "ˈmemoʊ",
 		"ukphone": "/ˌmeməˈrændəm/",
 		"name": "memo",
 		"trans": [
@@ -26126,7 +26126,7 @@
 	},
 	{
 		"usphone": "/ˈhɛlpfəl/",
-		"ukphone": "/ˈhelpful/",
+		"ukphone": "ˈhelpfl",
 		"name": "helpful",
 		"trans": [
 			"有帮助的 (adj.)"
@@ -27297,7 +27297,7 @@
 		"ukphone": "/stɔ:k/",
 		"name": "stalk",
 		"trans": [
-			"茎，徘徊 (noun, vi.)"
+			"茎；跟踪，潜近 (noun, vt.)"
 		]
 	},
 	{
@@ -27457,7 +27457,7 @@
 		"ukphone": "/ˈpɒlɪʃ/",
 		"name": "polish",
 		"trans": [
-			"抛光 (vt.), 波兰语 (noun)"
+			"抛光；擦亮 (vt.)"
 		]
 	},
 	{
@@ -32806,7 +32806,7 @@
 		]
 	},
 	{
-		"usphone": "/ˈstudio/",
+		"usphone": "ˈstuːdioʊ",
 		"ukphone": "/ˈstju:dɪəʊ/",
 		"name": "studio",
 		"trans": [
@@ -32946,7 +32946,7 @@
 		"ukphone": "/kəˈrɪkjuləm/",
 		"name": "curriculum",
 		"trans": [
-			"课程表 (n.) - 教育计划"
+			"课程；全部课程 (n.)"
 		]
 	},
 	{
@@ -33635,7 +33635,7 @@
 		"ukphone": "/ˈkrɪpl/",
 		"name": "cripple",
 		"trans": [
-			"残废 (adj.) - 残疾"
+			"（使）残废；严重削弱 (verb.)"
 		]
 	},
 	{
@@ -35756,7 +35756,7 @@
 		"ukphone": "/frɒɡ/",
 		"name": "frog",
 		"trans": [
-			"青蛙 (n.) - 放屁虫"
+			"青蛙 (n.)"
 		]
 	},
 	{
@@ -36405,8 +36405,8 @@
 		]
 	},
 	{
-		"usphone": "/ləˈbɒrətri/",
-		"ukphone": "/ləˈbɒrətri/",
+		"usphone": "læb",
+		"ukphone": "læb",
 		"name": "lab",
 		"trans": [
 			"实验室 (n.) - 实验场所",
@@ -36731,7 +36731,7 @@
 		"ukphone": "/ˈmelən/",
 		"name": "melon",
 		"trans": [
-			"西瓜 (n.) - 水果"
+			"瓜；甜瓜 (n.) - 水果"
 		]
 	},
 	{
@@ -36820,7 +36820,7 @@
 		"ukphone": "/ˈmʌʃrum/",
 		"name": "mushroom",
 		"trans": [
-			"蘑菇 (n.) - 地衣植物"
+			"蘑菇 (n.)"
 		]
 	},
 	{
