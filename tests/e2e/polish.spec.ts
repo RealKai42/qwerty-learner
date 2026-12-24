@@ -56,6 +56,8 @@ test('the dictionary list works with the keyboard, and Escape closes one layer a
   await page.keyboard.press('Enter')
   // The dialog takes the keyboard once the focus is inside.
   await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
+  // It takes Esc a moment after that.
+  await page.waitForTimeout(100)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toBeHidden()
   await expect(page).toHaveURL(/gallery/)
