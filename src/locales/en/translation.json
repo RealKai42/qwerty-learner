@@ -447,8 +447,7 @@
     "loopOff": "Once",
     "loopCount": "{{times}} times",
     "wordList": "Word list",
-    "closeWordList": "Close the word list",
-    "about": "About"
+    "closeWordList": "Close the word list"
   },
   "pronunciation": {
     "closed": "Sound off",
@@ -668,7 +667,9 @@
     "mode": "Mode"
   },
   "about": {
-    "start": "Start practicing"
+    "start": "Start practicing",
+    "slogan": "Learn words as you type",
+    "freeFor": "Open source, non-profit, and free for {{days, number}} days."
   },
   "keyboard": {
     "title": "Practice needs a keyboard",

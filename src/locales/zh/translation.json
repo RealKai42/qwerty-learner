@@ -447,8 +447,7 @@
     "loopOff": "不循环",
     "loopCount": "{{times}} 次",
     "wordList": "单词列表",
-    "closeWordList": "关闭单词列表",
-    "about": "关于"
+    "closeWordList": "关闭单词列表"
   },
   "pronunciation": {
     "closed": "发音关闭",
@@ -668,7 +667,9 @@
     "mode": "隐藏方式"
   },
   "about": {
-    "start": "开始练习"
+    "start": "开始练习",
+    "slogan": "一边打字，一边背单词",
+    "freeFor": "开源、非盈利，已经免费开了 {{days, number}} 天。"
   },
   "keyboard": {
     "title": "练习需要键盘",

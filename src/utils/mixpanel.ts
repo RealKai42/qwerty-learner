@@ -56,7 +56,7 @@ export function recordErrorBookAction(type: errorBookType) {
   mixpanel.track('error-book', props)
 }
 
-export type DonationSource = 'invite' | 'footer' | 'resultScreen' | 'about'
+export type DonationSource = 'invite' | 'footer' | 'header' | 'resultScreen' | 'about'
 export type DonationEvent = {
   action: 'show' | 'amount' | 'confirm' | 'close' | 'mute' | 'save-card' | 'open-card' | 'open-alipay' | 'copy-link'
   source: DonationSource

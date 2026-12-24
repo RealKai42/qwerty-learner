@@ -1,5 +1,6 @@
 import Layout from '../../components/Layout'
 import AllKnown from './components/AllKnown'
+import BrandMenu from './components/BrandMenu'
 import DailyReviewButton from './components/DailyReview'
 import { DictChapterButton } from './components/DictChapterButton'
 import ResultScreen from './components/ResultScreen'
@@ -167,7 +168,7 @@ const App: React.FC = () => {
     <TypingContext.Provider value={{ state: state, dispatch }}>
       {state.isFinished && <ResultScreen />}
       <Layout>
-        <Header>
+        <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
           <DictChapterButton />
           {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
           <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">

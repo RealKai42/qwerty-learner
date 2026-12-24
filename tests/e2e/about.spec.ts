@@ -80,8 +80,8 @@ for (const width of [320, 390, 620, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 800 })
     await page.goto('/about')
     await expect(heading(page)).toBeVisible()
-    // The page hides what sticks out at its sides, so the elements are measured instead of the page.
-    const outside = await page.locator('main *').evaluateAll((elements) =>
+    // The page hides what sticks out at its sides, as a picture does with its own, so the elements are measured instead of the page.
+    const outside = await page.locator('main *:not(svg *)').evaluateAll((elements) =>
       elements
         .filter((element) => {
           const { left, right, width } = element.getBoundingClientRect()
@@ -102,19 +102,25 @@ test('the English interface has its own introduction', async ({ page }) => {
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
 
-test('the introduction invites to donate, and Escape only closes the invitation', async ({ page }) => {
+test('the introduction offers the amounts, and Escape only closes the invitation', async ({ page }) => {
   await page.goto('/about')
-  const confirm = page.getByRole('button', { name: '我已支持' })
-  const buttons = page.getByRole('main').getByRole('button', { name: '支持我们' })
-  await expect(buttons).toHaveCount(2)
-  for (const button of await buttons.all()) {
+  const dialog = page.getByRole('dialog')
+  const amounts = page.getByRole('group', { name: '选择金额' }).getByRole('button')
+  await expect(amounts).toHaveText(['6 元', '12 元', '36 元', '50 元', '66 元', '随意'])
+  const link = page.getByRole('main').getByRole('button', { name: '支持我们' })
+  // The link does not name an amount, so it gets the usual one.
+  const cases = [
+    ...(await amounts.all()).map((button, i) => ({ button, amount: ['6', '12', '36', '50', '66', '随意'][i] })),
+    { button: link, amount: '12' },
+  ]
+  for (const { button, amount } of cases) {
     await button.click()
-    await expect(confirm).toBeVisible()
+    await expect(dialog.getByRole('radio', { name: amount, exact: true })).toBeChecked()
     // On a computer the codes are enough.
     await expect(page.getByRole('link', { name: /打开支付宝/ })).toBeHidden()
     await page.keyboard.press('Escape')
     // It takes the keys until it has faded out.
-    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(dialog).toHaveCount(0)
     await expect(heading(page)).toBeVisible()
   }
   await page.keyboard.press('Escape')
@@ -127,8 +133,9 @@ test.describe('on a phone', () => {
 
   test('people can pay without scanning their own screen, and save the picture', async ({ page, context }) => {
     await page.goto('/')
-    await page.getByRole('main').getByRole('button', { name: '支持我们' }).first().click()
+    await page.getByRole('main').getByRole('button', { name: '36 元' }).click()
     const dialog = page.getByRole('dialog')
+    await expect(dialog.getByRole('link', { name: '打开支付宝，付 36 元' })).toBeVisible()
 
     const links = new Set<string | null>()
     for (const amount of ['6', '12', '36', '50', '66', '随意']) {
@@ -181,22 +188,47 @@ test('the introduction counts the days since the project became open source', as
   const days = Math.floor((Date.now() - new Date('2021-01-21T00:00').getTime()) / 86_400_000)
   await expect(section.getByText(`${days.toLocaleString('en-US')}天`, { exact: true })).toBeVisible()
   await expect(section.getByText(/^\d{2,},\d{3}$/)).toBeVisible()
-  await expect(section.getByRole('button', { name: '支持我们' })).toBeVisible()
 })
 
-test('the introduction can be found from the practice in every width', async ({ page }) => {
-  await page.setViewportSize({ width: 1280, height: 700 })
+for (const width of [1280, 1000]) {
+  test(`the name and the menu open the introduction in a window of ${width} pixels`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 700 })
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    const brand = page.getByRole('button', { name: 'Qwerty Learner', exact: true })
+    await brand.click()
+    await expect(page.getByText(/^开源、非盈利，已经免费开了 \d,\d{3} 天。$/)).toBeVisible()
+    await page.getByRole('menuitem', { name: '关于 Qwerty Learner' }).click()
+    await expect(heading(page)).toBeVisible()
+
+    await page.goBack()
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    await page.getByRole('button', { name: '更多' }).click()
+    await page.getByRole('menuitem', { name: '关于 Qwerty Learner' }).click()
+    await expect(heading(page)).toBeVisible()
+  })
+}
+
+test('the menu behind the name pauses the practice, and gives the keys back', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
-  const link = page.locator('header').getByRole('link', { name: '关于', exact: true })
-  await link.click()
-  await expect(heading(page)).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
 
-  await page.goBack()
-  await page.setViewportSize({ width: 1100, height: 700 })
-  await expect.poll(() => readWord(page)).toBe('cancel')
-  await expect(link).toBeHidden()
-  await page.getByRole('button', { name: '更多' }).click()
-  await page.getByRole('menuitem', { name: '关于 Qwerty Learner' }).click()
-  await expect(heading(page)).toBeVisible()
+  const brand = page.getByRole('button', { name: 'Qwerty Learner', exact: true })
+  await brand.click()
+  await expect(page.getByText(/^按任意键/)).toBeVisible()
+  await page.getByRole('menuitem', { name: '支持我们' }).click()
+  await expect(page.getByRole('button', { name: '我已支持' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+
+  await brand.click()
+  await expect(page.getByRole('menu')).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('menu')).toHaveCount(0)
+  // Space starts the practice. It does not open the menu again.
+  await page.keyboard.press('Space')
+  await expect(page.getByText(/^按任意键/)).toBeHidden()
+  await expect(page.getByRole('menu')).toHaveCount(0)
 })

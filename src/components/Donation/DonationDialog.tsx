@@ -100,7 +100,7 @@ type DialogContentProps = DonationDialogState & {
   onLeft: () => void
 }
 
-function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupport, onLeft }: DialogContentProps) {
+function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, close, onLeaveWithoutSupport, onLeft }: DialogContentProps) {
   const { t } = useTranslation()
   const isTouchDevice = useIsTouchDevice()
   const [history, setHistory] = useAtom(donationHistoryAtom)
@@ -113,7 +113,7 @@ function DialogContent({ source, scene, stats, isOpen, close, onLeaveWithoutSupp
     defaultAmount: history.supports.at(-1)?.amount ?? (scene?.isMajor ? MILESTONE_AMOUNT : DEFAULT_AMOUNT),
     offersMute: scene !== undefined && history.dismissals >= RULES.offerMuteAfter,
   }))
-  const [amount, setAmount] = useState<Amount>(defaultAmount)
+  const [amount, setAmount] = useState<Amount>(chosenAmount ?? defaultAmount)
   // Choosing the words takes a moment, so it happens before the thanks need them, and after the dialog has faded in.
   const [prepared] = useState(() => {
     const seed = randomSeed()
