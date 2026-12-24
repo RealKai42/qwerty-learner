@@ -67,7 +67,8 @@ export default function Example({ word, words, showTrans, isWordHidden, onHide }
     >
       {example && (
         <div data-testid="example" className={`group relative text-center ${isTextSelectable ? 'select-text' : ''}`}>
-          <p lang="en" className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300">
+          {/* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */}
+          <p key={example.en} lang="en" translate="no" className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300">
             <Sentence example={example} word={word.name} isWordHidden={isWordHidden} />
           </p>
           <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 dark:text-gray-400">
@@ -118,7 +119,7 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
     >
       {tatoeba ? (
         <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>
-          Tatoeba · {tatoeba.author}
+          {`Tatoeba · ${tatoeba.author}`}
         </a>
       ) : (
         <span>{t('example.ai')}</span>

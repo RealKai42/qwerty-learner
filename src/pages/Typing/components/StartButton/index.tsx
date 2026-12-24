@@ -83,7 +83,7 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
           <div className="invisible absolute right-0 top-full z-30 pt-1.5 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
             <div className={`${PANEL} w-36 p-1.5 text-sm`}>
               <p className="flex items-center justify-between px-2.5 py-1.5 text-gray-500 dark:text-gray-400">
-                {label}
+                <span>{label}</span>
                 <kbd className="font-sans text-xs">Enter</kbd>
               </p>
               <button

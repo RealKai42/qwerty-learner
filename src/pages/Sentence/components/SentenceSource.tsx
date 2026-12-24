@@ -15,7 +15,7 @@ export default function SentenceSource({ tatoeba }: Pick<WordExample, 'tatoeba'>
       className="rounded hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
       onClick={(e) => e.currentTarget.blur()}
     >
-      Tatoeba · {author}
+      {`Tatoeba · ${author}`}
     </a>
   )
 }

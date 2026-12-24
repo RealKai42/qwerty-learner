@@ -38,7 +38,7 @@ export default function SessionDots({ session }: { session: Session }) {
               )
             })}
           </span>
-          {t(name === 'single' ? `sentence.parts.single.${mode}` : `sentence.parts.${name}`)}
+          <span>{t(name === 'single' ? `sentence.parts.single.${mode}` : `sentence.parts.${name}`)}</span>
         </li>
       ))}
     </ol>

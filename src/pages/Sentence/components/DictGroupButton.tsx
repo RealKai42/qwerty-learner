@@ -44,7 +44,7 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
           <Listbox value={group} onChange={onChange}>
             {/* A focused button would take the next Space or Enter from the practice. */}
             <Listbox.Button onFocus={(e: React.FocusEvent<HTMLButtonElement>) => e.target.blur()} className={CHIP}>
-              {t('sentence.group', { number: group + 1 })}
+              <span>{t('sentence.group', { number: group + 1 })}</span>
               <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
             </Listbox.Button>
             <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">

@@ -112,7 +112,7 @@ function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, 
       {part && (
         <p className={styles.part}>{t(part.name === 'single' ? `sentence.parts.single.${part.mode}` : `sentence.parts.${part.name}`)}</p>
       )}
-      <p ref={sentenceRef} lang="en" className={styles.sentence}>
+      <p ref={sentenceRef} lang="en" translate="no" className={styles.sentence}>
         {words.map((word, index) => (
           <span key={index}>
             {index > 0 && ' '}
@@ -136,13 +136,15 @@ function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, 
       </p>
       <div data-testid="note" className={classNames(styles.note, { [styles.noteShown]: isTyped })}>
         <span className="truncate">
-          <strong className="mr-2 font-mono text-[15px] font-semibold text-indigo-600 dark:text-indigo-300">{sentence.word.name}</strong>
+          <strong translate="no" className="mr-2 font-mono text-[15px] font-semibold text-indigo-600 dark:text-indigo-300">
+            {sentence.word.name}
+          </strong>
           {sentence.word.trans.join('；')}
         </span>
         <SentenceSource tatoeba={sentence.tatoeba} />
         <span className="flex items-center gap-1.5">
           <Key name={t('sentence.space')} />
-          {t(isLast ? 'sentence.showResult' : 'sentence.nextLine')}
+          <span>{t(isLast ? 'sentence.showResult' : 'sentence.nextLine')}</span>
         </span>
       </div>
     </div>

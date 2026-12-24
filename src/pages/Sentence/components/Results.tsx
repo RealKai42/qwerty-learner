@@ -78,7 +78,11 @@ export default function Results({ session, title, dueTomorrow, hasMore, isBackTo
             <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-2.5">
               {troubleWords.map(({ word, count, isPeeked }) => (
                 <li key={word} className="rounded-lg border border-gray-200 px-3.5 py-2.5 dark:border-gray-700">
-                  <span lang="en" className="block truncate font-mono text-[17px] font-semibold text-gray-900 dark:text-gray-100">
+                  <span
+                    lang="en"
+                    translate="no"
+                    className="block truncate font-mono text-[17px] font-semibold text-gray-900 dark:text-gray-100"
+                  >
                     {word}
                   </span>
                   <span className="mt-0.5 block text-[13px] text-gray-500 dark:text-gray-400">
