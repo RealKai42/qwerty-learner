@@ -463,13 +463,14 @@ test.describe('hints', () => {
     await open(page)
     await type(page, 'I')
     await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST])
-    await page.waitForTimeout(300)
+    // Whether the voice fails before the first letter or after it, the word is read.
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
     await type(page, ' h')
-    await expect.poll(() => readPlayedWords(page)).toEqual(['had'])
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'had'])
     // The next sentence does not wait for that voice again.
     await page.keyboard.press('ArrowDown')
     await type(page, 'T')
-    await expect.poll(() => readPlayedWords(page)).toEqual(['had', 'the'])
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'had', 'the'])
     expect(await readSpokenTexts(page)).toEqual([FIRST])
   })
 
