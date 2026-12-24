@@ -1,8 +1,9 @@
 import { ICON_BUTTON, OUTLINE_BUTTON, PANEL } from '@/components/ui/styles'
+import { db } from '@/utils/db'
 import { exportDatabase } from '@/utils/db/data-export'
 import { useFailedWordCount } from '@/utils/db/saveFailure'
 import { isStorageFailing, subscribeToStorageFailure } from '@/utils/safeStorage'
-import { useState, useSyncExternalStore } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAlert from '~icons/tabler/alert-triangle'
 import IconX from '~icons/tabler/x'
@@ -15,7 +16,21 @@ export default function SaveFailureNotice() {
   const [isClosed, setIsClosed] = useState(false)
   const [hasExportFailed, setHasExportFailed] = useState(false)
 
-  if (isClosed || (failedWordCount === 0 && !isPlaceLost)) return null
+  const hasFailedWords = failedWordCount > 0
+  // A full database can still be read. One that the browser blocks has nothing to export.
+  const [canExport, setCanExport] = useState(false)
+  useEffect(() => {
+    if (!hasFailedWords) return
+    db.wordRecords
+      .limit(1)
+      .count()
+      .then(
+        () => setCanExport(true),
+        () => setCanExport(false),
+      )
+  }, [hasFailedWords])
+
+  if (isClosed || (!hasFailedWords && !isPlaceLost)) return null
 
   const exportData = async () => {
     setHasExportFailed(false)
@@ -34,13 +49,13 @@ export default function SaveFailureNotice() {
         <IconAlert className="h-5 w-5 shrink-0 text-amber-500" aria-hidden />
         <div className="text-sm">
           <p className="font-medium text-gray-900 dark:text-gray-100">
-            {failedWordCount > 0 ? t('saveFailure.words', { total: failedWordCount }) : t('saveFailure.place')}
+            {hasFailedWords ? t('saveFailure.words', { total: failedWordCount }) : t('saveFailure.place')}
           </p>
           <p className="mt-0.5 text-gray-500 dark:text-gray-400">
             {t(hasExportFailed ? 'settings.data.exportFailed' : 'saveFailure.detail')}
           </p>
         </div>
-        {failedWordCount > 0 && (
+        {canExport && (
           <button
             type="button"
             className={`${OUTLINE_BUTTON} shrink-0`}
