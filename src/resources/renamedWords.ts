@@ -252,6 +252,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     'dog wild': 'wild dog',
   },
   Yilin2: {
+    'clear up ': 'clear up',
     devot: 'devote',
   },
   Yilin3: {
@@ -497,11 +498,13 @@ export const renamedWords: Record<string, Record<string, string>> = {
     wareru: 'waru',
   },
   japanese005: {
+    ahira: 'ahiru',
     akaki: 'aki',
     furikamei: 'furigana',
     gojigi: 'ojigi',
     hikiwakeke: 'hikiwake',
     hisha: 'hizashi',
+    katamukeraka: 'nadaraka',
     kayoichou: 'tsuuchou',
     kazuhide: 'waei',
     kin: 'koto',
@@ -526,11 +529,13 @@ export const renamedWords: Record<string, Record<string, string>> = {
     wareru: 'yabureru',
   },
   'japanese005-zh': {
+    ahira: 'ahiru',
     akaki: 'aki',
     furikamei: 'furigana',
     gojigi: 'ojigi',
     hikiwakeke: 'hikiwake',
     hisha: 'hizashi',
+    katamukeraka: 'nadaraka',
     kayoichou: 'tsuuchou',
     kazuhide: 'waei',
     kin: 'koto',

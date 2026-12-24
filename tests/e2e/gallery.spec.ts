@@ -153,7 +153,8 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
       total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
     }
   }
-  expect(total).toBe(473)
+  // 473 with the 4 that have a better twin.
+  expect(total).toBe(469)
 })
 
 test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {
@@ -167,8 +168,8 @@ test('a volume has the same name in the gallery and on the practice page', async
 test('a dictionary with a better twin is only listed for those who have practiced it', async ({ page }) => {
   const twin = page.getByRole('button', { name: /^GRE3000/ })
   const shelf = async () => {
-    await page.getByRole('radio', { name: '出国' }).click()
-    await page.getByRole('radio', { name: 'GRE · GMAT' }).click()
+    await page.getByRole('radio', { name: '雅思 · 托福' }).click()
+    await page.getByRole('radio', { name: 'GRE · GMAT', exact: true }).click()
     await expect(page.getByRole('button', { name: /^再要你命GRE3000/ })).toBeVisible()
   }
   await page.goto('/gallery')

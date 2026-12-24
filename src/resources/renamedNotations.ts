@@ -108,6 +108,8 @@ const japanese005: RenamedNotation[] = [
   ['netsusuru', '熱(ねつ)する', 'nessuru', '熱(ねっ)する'],
   ['musata', '無(む)沙汰(さた)', 'busata', '無沙汰(ぶさた)'],
   ['sotsutadashi', '卒(そつ)直(ただし)', 'socchoku', '卒直(そっちょく)'],
+  ['ahira', 'あひら', 'ahiru', 'あひる'],
+  ['katamukeraka', '傾(かたむ)けらか', 'nadaraka', 'なだらか'],
 ]
 
 const japanese006: RenamedNotation[] = [
