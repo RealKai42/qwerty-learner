@@ -6,6 +6,9 @@ import { useAtomValue } from 'jotai'
 import { useCallback, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
+/** A part of speech after a meaning, such as (n.) or (n&vt.). It is shown, but not read aloud. */
+const PART_OF_SPEECH = /\s*\([a-z]+(?:&[a-z]+)*\.\)/g
+
 export type TranslationProps = {
   trans: string
   showTrans?: boolean
@@ -19,7 +22,7 @@ export default function Translation({ trans, showTrans = true, onMouseEnter, onM
   const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
   const isShowTransRead = window.speechSynthesis && pronunciationConfig.isTransRead
   const speechOptions = useMemo(() => ({ volume: pronunciationConfig.transVolume }), [pronunciationConfig.transVolume])
-  const { speak, speaking } = useSpeech(trans, speechOptions)
+  const { speak, speaking } = useSpeech(trans.replace(PART_OF_SPEECH, ''), speechOptions)
 
   const handleClickSoundIcon = useCallback(() => {
     speak(true)
