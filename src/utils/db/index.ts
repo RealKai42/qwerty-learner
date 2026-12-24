@@ -1,6 +1,6 @@
 import { forgetInterruptedWord, saveInterruptedWords, watchInterruptedWords } from './interruptedWords'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
-import { ChapterRecord, ReviewRecord, WordRecord } from './record'
+import { ChapterRecord, ReviewRecord, WordRecord, getWordContent } from './record'
 import { countFailedWord } from './saveFailure'
 import type { WordDraft } from './wordDraft'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
@@ -46,31 +46,29 @@ db.wordRecords.mapToClass(WordRecord)
 db.chapterRecords.mapToClass(ChapterRecord)
 db.reviewRecords.mapToClass(ReviewRecord)
 
-/**
- * Two records with the same content are the same attempt. The dictionary and the chapter are left out, like in the merge
- * of a backup: a mistake may have been filed under a review at first.
- */
-function getContent({ word, timeStamp, timing, wrongCount }: IWordRecord) {
-  return JSON.stringify([word, timeStamp, timing, wrongCount])
-}
-
 const saveKeptWords = () =>
   saveInterruptedWords((records) =>
     // Tabs that open at the same time all have these records. The first one saves them, and the others find them here.
     db.transaction('rw', db.wordRecords, async () => {
-      const newRecords = new Map(records.map((record) => [getContent(record), record]))
-      const saved = await findSameRecords(records)
-      saved.forEach((record) => newRecords.delete(getContent(record)))
+      const newRecords = new Map(records.map((record) => [getWordContent(record), record]))
+      const saved = (await findSameRecords(records)) as SavedRecord[]
+      for (const record of saved) {
+        const content = getWordContent(record)
+        const newer = newRecords.get(content)
+        // The last mistake did not get into the database before the page closed.
+        if (newer && newer.wrongCount > record.wrongCount) await db.wordRecords.put({ ...newer, id: record.id } as SavedRecord)
+        newRecords.delete(content)
+      }
       await db.wordRecords.bulkAdd(Array.from(newRecords.values()))
     }),
   )
 
 function findSameRecords(records: IWordRecord[]) {
-  const contents = new Set(records.map(getContent))
+  const contents = new Set(records.map(getWordContent))
   return db.wordRecords
     .where('word')
     .anyOf(records.map(({ word }) => word))
-    .filter((record) => contents.has(getContent(record)))
+    .filter((record) => contents.has(getWordContent(record)))
     .toArray()
 }
 
@@ -262,9 +260,14 @@ export function useDeleteMistakes() {
         const restoredIds = new Set<number>()
         for (const record of records as SavedRecord[]) {
           let { id } = record
-          const content = getContent(record)
-          const copies = db.wordRecords.where({ word: record.word }).filter((other) => getContent(other) === content)
+          const content = getWordContent(record)
+          const copies = db.wordRecords.where({ word: record.word }).filter((other) => getWordContent(other) === content)
           const copy = ((await copies.toArray()) as SavedRecord[]).find((other) => !restoredIds.has(other.id))
+          // The word was not finished when it was deleted, and has gone on since then.
+          if (copy?.id === id) {
+            restoredIds.add(id)
+            continue
+          }
           // Undoing the merge deletes the copy, and must not take this record with it.
           if (copy) await db.wordRecords.delete(copy.id)
 

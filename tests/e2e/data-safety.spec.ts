@@ -1,4 +1,4 @@
-import { closeData, merge, openData, rowsOf, saveBackup } from './backup-helpers'
+import { merge, openData, rowsOf, saveBackup } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 type Row = Record<string, unknown>
@@ -259,21 +259,59 @@ test('a mistake is saved at once, in the record that the word gets at its end', 
   expect((await readTable(next, 'wordRecords'))[0]).toMatchObject({ mistakes: { 0: ['z', 'z'] }, timing: { length: 5 } })
 })
 
-test('a backup leaves out the word that is not finished', async ({ page }) => {
+test('a backup from the middle of a word brings nothing new after its end', async ({ page, context }) => {
   await page.goto('/')
   await start(page, 'cancel')
   await mistype(page)
-  await openData(page)
-  const backup = await saveBackup(page)
-  expect(rowsOf(backup, 'wordRecords')).toEqual([])
-  await closeData(page)
-  await start(page, 'cancel')
+  const other = await context.newPage()
+  await other.goto('/')
+  await expect.poll(() => readWord(other)).toBe('cancel')
+  await openData(other)
+  const backup = await saveBackup(other)
+  expect(rowsOf(backup, 'wordRecords')).toMatchObject([{ word: 'cancel', wrongCount: 1 }])
+  await page.bringToFront()
+  await mistype(page)
   await typeWord(page, 'cancel')
   await expect.poll(async () => (await readTable(page, 'wordRecords'))[0]?.timing).toHaveLength(5)
   await openData(page)
-  expect(rowsOf(await saveBackup(page), 'wordRecords')).toMatchObject([{ word: 'cancel', wrongCount: 1 }])
   await merge(page, backup)
-  expect(await readTable(page, 'wordRecords')).toHaveLength(1)
+  expect(await readTable(page, 'wordRecords')).toMatchObject([{ id: 1, word: 'cancel', wrongCount: 2 }])
+})
+
+test('undo in the error book does not add a word again that went on after the deletion', async ({ page, context }) => {
+  await page.goto('/')
+  await start(page, 'cancel')
+  await mistype(page)
+  const book = await context.newPage()
+  await book.goto('/error-book')
+  await book.getByRole('button', { name: '删除 cancel 的错误记录' }).click()
+  await expect.poll(() => readTable(book, 'wordRecords')).toEqual([])
+  await page.bringToFront()
+  await mistype(page)
+  await typeWord(page, 'cancel')
+  await expect.poll(async () => (await readTable(page, 'wordRecords'))[0]?.timing).toHaveLength(5)
+  await book.bringToFront()
+  await book.getByRole('button', { name: '撤销' }).click()
+  await expect(book.getByRole('listitem')).toHaveCount(1)
+  const records = await readTable(book, 'wordRecords')
+  expect(records).toMatchObject([{ id: 1, word: 'cancel', wrongCount: 2, timing: { length: 5 } }])
+})
+
+test('a mistake that the database did not take in time changes the record of the word', async ({ page }) => {
+  await page.goto('/')
+  await start(page, 'cancel')
+  await mistype(page)
+  await expect.poll(() => readTable(page, 'wordRecords')).toHaveLength(1)
+  await page.evaluate(() => {
+    IDBObjectStore.prototype.put = () => {
+      throw new DOMException('full', 'QuotaExceededError')
+    }
+  })
+  await mistype(page)
+  await page.reload()
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expect.poll(() => readTable(page, 'wordRecords')).toMatchObject([{ id: 1, word: 'cancel', wrongCount: 2 }])
+  expect(await page.evaluate(() => localStorage.getItem('interruptedWords'))).toBeNull()
 })
 
 test('a word that goes on after the page comes back is recorded once', async ({ page, context }) => {

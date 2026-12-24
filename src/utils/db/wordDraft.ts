@@ -4,9 +4,6 @@ import type { IWordRecord } from './record'
 
 /** The records of the words that are being typed on this page. */
 const openIds = new Set<number>()
-
-/** Whether the word of a record is still being typed on this page, so that the record is not the final one. */
-export const isOpenDraft = (id: unknown) => openIds.has(id as number)
 export const countOpenDrafts = () => openIds.size
 
 /**
@@ -14,6 +11,8 @@ export const countOpenDrafts = () => openIds.size
  * can close at any time, and not every browser saves what a closing page writes.
  */
 export function createWordDraft() {
+  /** The time of the first mistake. All versions of the record have it, so that they count as one attempt everywhere. */
+  let startedAt: number | undefined
   let id: number | undefined
   let latest: IWordRecord | undefined
   let savedRecord: IWordRecord | undefined
@@ -44,15 +43,17 @@ export function createWordDraft() {
     /** Saves the mistakes so far. */
     keep(record: IWordRecord) {
       if (isFinished) return
-      latest = record
+      startedAt ??= Date.now()
+      const kept = { ...record, startedAt }
+      latest = kept
       // Not when there is a newer one by then.
-      enqueue(async () => (latest === record ? put(record) : undefined)).catch((error) => console.error('保存没打完的单词时出错：', error))
+      enqueue(async () => (latest === kept ? put(kept) : undefined)).catch((error) => console.error('保存没打完的单词时出错：', error))
     },
     /** Saves the word at its end, and returns the id of its record. Throws when that fails. */
     finish(record: IWordRecord): Promise<number> {
       isFinished = true
       latest = undefined
-      return enqueue(() => put(record))
+      return enqueue(() => put(startedAt === undefined ? record : { ...record, startedAt }))
     },
     /** The mistakes so far, if the database has not confirmed them yet. */
     getUnsaved: () => (latest === savedRecord ? undefined : latest),
