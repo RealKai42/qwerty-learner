@@ -823,7 +823,7 @@
         "name": "animal",
         "trans": [
             "n. 动物",
-            "动物的"
+            "adj. 动物的"
         ],
         "usphone": "ˈænəməl",
         "ukphone": "ˈænɪmᵊl"
@@ -958,7 +958,7 @@
         "name": "bus",
         "trans": [
             "n. 公共汽车",
-            "乘公共汽车"
+            "v. 乘公共汽车"
         ],
         "usphone": "bʌs",
         "ukphone": "bʌs"
@@ -4254,7 +4254,7 @@
         "name": "dangerous",
         "trans": [
             "adj. 危险的",
-            "危险地"
+            "adv. 危险地"
         ],
         "usphone": "ˈdeɪnʤərəs",
         "ukphone": "ˈdeɪnʤrəs"
@@ -7744,10 +7744,10 @@
         "name": "beautiful",
         "trans": [
             "adj. 美丽的",
-            "出色地",
-            "出色的",
+            "adv. 出色地",
+            "adj. 出色的",
             "迷人的",
-            "迷人地"
+            "adv. 迷人地"
         ],
         "usphone": "ˈbjutəfəl",
         "ukphone": "ˈbjuːtəfʊl"
@@ -13524,7 +13524,7 @@
     {
         "name": "nothing",
         "trans": [
-            "neg. 没什么；毫不",
+            "pron. & adv. 没什么；毫不",
             "n. 无；零；不关紧要之事",
             "adv. 毫不；决不",
             "pron. 无事；无物",
@@ -15535,8 +15535,8 @@
         "name": "homeless",
         "trans": [
             "adj. 无家可归的",
-            "无家可归的人",
-            "无家可归"
+            "n. 无家可归的人",
+            "adj. 无家可归"
         ],
         "usphone": "ˈhoʊmləs",
         "ukphone": "ˈhəʊmləs"
@@ -19231,7 +19231,7 @@
         "name": "lifestyle",
         "trans": [
             "n. 生活方式",
-            "保健的"
+            "adj. 保健的"
         ],
         "usphone": "ˈlaɪfˌstaɪl",
         "ukphone": "ˈlaɪfˌstaɪl"

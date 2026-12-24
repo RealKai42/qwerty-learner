@@ -153,7 +153,7 @@
   {
     "name": "ahlan",
     "trans": [
-      "你好（阿拉伯语问候语）"
+      "int. 你好（阿拉伯语问候语）"
     ],
     "usphone": "ˈɑːhlən",
     "ukphone": "ˈɑːhlən"
@@ -937,7 +937,7 @@
   {
     "name": "shall",
     "trans": [
-      "modal v. （表示征求意见或提建议）要不要，好吗；将，会"
+      "aux. （表示征求意见或提建议）要不要，好吗；将，会"
     ],
     "usphone": "ʃæl",
     "ukphone": "ʃæl"
@@ -2764,7 +2764,7 @@
   {
     "name": "might",
     "trans": [
-      "modal v. 可能，也许"
+      "aux. 可能，也许"
     ],
     "usphone": "maɪt",
     "ukphone": "maɪt"
@@ -2788,7 +2788,7 @@
   {
     "name": "would",
     "trans": [
-      "modal v. 将，会；（表示意愿）想"
+      "aux. 将，会；（表示意愿）想"
     ],
     "usphone": "wʊd",
     "ukphone": "wʊd"
