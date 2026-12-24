@@ -4,7 +4,7 @@ const fs = require('fs')
 const path = require('path')
 const ts = require('typescript')
 const { listDictionaries, readJson, readWords } = require('./dictionaries')
-const { LIBRARY, listEnglishDictionaries } = require('./examples')
+const { LIBRARY, OTHER_MEANINGS, listEnglishDictionaries, meaningKey } = require('./examples')
 
 const root = path.join(__dirname, '..')
 const entries = listDictionaries()
@@ -40,18 +40,42 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
   })
 })
 
-// A word that the sentence does not have would not be highlighted, and dictation would give it away.
-const exampleNames = new Set(listEnglishDictionaries().flatMap(({ url }) => readWords(url).map(({ name }) => name)))
-Object.entries(readJson(LIBRARY)).forEach(([name, { en, zh, form = name.toLowerCase(), tatoeba }]) => {
-  const position = `the example of ${name} in ${LIBRARY}`
-  if (!exampleNames.has(name)) errors.push(`${position} belongs to no word`)
+/** The meanings that the English dictionaries give each word. */
+const meanings = new Map()
+listEnglishDictionaries().forEach(({ url }) =>
+  readWords(url).forEach(({ name, trans }) => meanings.set(name, (meanings.get(name) ?? new Set()).add(meaningKey(trans)))),
+)
+
+const checkExample = (position, name, { en, zh, form = name.toLowerCase(), tatoeba }) => {
+  // A word that the sentence does not have would not be highlighted, and dictation would give it away.
   if (!en || !zh) errors.push(`${position} is incomplete`)
   else if (!en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)) {
     errors.push(`${position} does not contain ${form}`)
   } else if (zh.split(/[^A-Za-z-]+/).some((part) => [name.toLowerCase(), form].includes(part.toLowerCase()))) {
     errors.push(`${position} gives the word away in its translation, which dictation shows`)
   }
+  // The app also lets people type the sentences.
+  if (en && !/^[ -~]+$/.test(en)) errors.push(`${position} has characters that are not on the keyboard`)
   if (tatoeba && !(tatoeba.id && tatoeba.author && tatoeba.zhId && tatoeba.zhAuthor)) errors.push(`${position} has no complete source`)
+}
+
+Object.entries(readJson(LIBRARY)).forEach(([name, example]) => {
+  const position = `the example of ${name} in ${LIBRARY}`
+  if (!meanings.has(name)) errors.push(`${position} belongs to no word`)
+  checkExample(position, name, example)
+})
+
+Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
+  const position = `the example of ${name} in ${OTHER_MEANINGS}`
+  const keys = others.flatMap((other) => other.for.map(meaningKey))
+  if (new Set(keys).size !== keys.length) errors.push(`${position} lists a meaning twice`)
+  others.forEach((other) => {
+    // The meaning of a word in a dictionary was changed, so whether a sentence fits it has to be looked at again.
+    other.for
+      .filter((text) => !meanings.get(name)?.has(meaningKey(text)))
+      .forEach((text) => errors.push(`${position} is for a meaning that no dictionary has: ${text}`))
+    if (other.en || other.zh) checkExample(position, name, other)
+  })
 })
 
 /** Runs a file of src/resources that imports only types. */
