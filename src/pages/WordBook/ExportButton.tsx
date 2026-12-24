@@ -1,6 +1,7 @@
 import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { showNotice } from '@/store/noticeAtom'
 import { getCurrentDate } from '@/utils'
 import type { IWordBookEntry } from '@/utils/db/record'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -37,7 +38,7 @@ export default function ExportButton({ entries }: { entries: IWordBookEntry[] })
       saveAs(new Blob([write(book, { bookType, type: 'array' })]), `${t('wordBook.title')}-${getCurrentDate()}.${bookType}`)
     } catch (error) {
       console.error('Export failed:', error)
-      alert(t('errorBook.exportFailed'))
+      showNotice(t('errorBook.exportFailed'))
     } finally {
       setIsExporting(false)
     }

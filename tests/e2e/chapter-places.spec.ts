@@ -259,3 +259,31 @@ test('with two tabs open, which are always in the same chapter, both places are 
   await chooseChapter(page, 1)
   await expect.poll(() => readWord(page)).toBe(first)
 })
+
+test('the message also comes without a word typed in between, and for the last chapter chosen in the gallery', async ({ page }) => {
+  await page.goto('/')
+  await start(page)
+  const first = await typeWords(page, 2)
+  await chooseChapter(page, 2)
+  await chooseChapter(page, 1)
+  await expect.poll(() => readWord(page)).toBe(first)
+  await expect(page.getByText('从第 3 个词继续')).toBeVisible()
+
+  // A refresh is no change of the chapter.
+  await reload(page)
+  await expect.poll(() => readWord(page)).toBe(first)
+  await expect(toast(page)).toBeHidden()
+
+  await page.locator('header').getByRole('link', { name: 'CET-4' }).click()
+  await page
+    .getByRole('button', { name: /^CET-4 / })
+    .first()
+    .click()
+  await page
+    .getByRole('dialog')
+    .getByRole('button', { name: /^第 1 章/ })
+    .click()
+  await expect.poll(() => readWord(page)).toBe(first)
+  await expect(page.getByText('从第 3 个词继续')).toBeVisible()
+  await typeWords(page, 1)
+})

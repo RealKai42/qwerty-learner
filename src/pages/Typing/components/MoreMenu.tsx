@@ -5,10 +5,11 @@ import { MENU_ITEM, PANEL, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { changeInterfaceLanguage } from '@/i18n'
 import { hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom } from '@/store'
+import { returnFocusIfTabbed } from '@/utils/hotkeys'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import { useAtom } from 'jotai'
 import type { ComponentType } from 'react'
-import { useContext, useState } from 'react'
+import { useContext, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconBell from '~icons/tabler/bell'
@@ -35,6 +36,7 @@ export default function MoreMenu() {
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)
   const [isHandPositionOpen, setIsHandPositionOpen] = useState(false)
 
+  const triggerRef = useRef<HTMLButtonElement>(null)
   const onOpenChange = (isOpen: boolean) => {
     // The menu takes the keyboard, so the timer must not run behind it.
     if (isOpen) dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
@@ -45,6 +47,7 @@ export default function MoreMenu() {
       <DropdownMenu.Root onOpenChange={onOpenChange}>
         <Tooltip content={t('header.more')} placement="bottom">
           <DropdownMenu.Trigger
+            ref={triggerRef}
             className={`${TOOL_BUTTON} ${TOOL_OFF} data-[state=open]:bg-gray-100 dark:data-[state=open]:bg-gray-800`}
             aria-label={t('header.more')}
           >
@@ -56,8 +59,7 @@ export default function MoreMenu() {
             align="end"
             sideOffset={6}
             className={`${PANEL} z-40 w-52 p-1.5`}
-            // Focus on the button would take the next Space from the word.
-            onCloseAutoFocus={(e) => e.preventDefault()}
+            onCloseAutoFocus={(e) => returnFocusIfTabbed(e, triggerRef.current)}
           >
             <ToggleItem
               label={t('header.keySound')}

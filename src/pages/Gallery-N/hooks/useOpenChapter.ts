@@ -1,4 +1,5 @@
 import { usePracticePath } from '@/hooks/useBackToPractice'
+import { chooseShownChapter } from '@/pages/Typing/shownChapter'
 import type { DictPlace } from '@/store/dictPlaceAtom'
 import { openChapterAtom } from '@/store/dictPlaceAtom'
 import { sentenceDictIdAtom } from '@/store/sentenceAtom'
@@ -28,6 +29,7 @@ export default function useOpenChapter() {
         navigate('/sentences', { state })
         return
       }
+      chooseShownChapter()
       openChapter({ dictId, chapter, progress })
       navigate('/')
     },
