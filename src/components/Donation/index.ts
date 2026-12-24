@@ -1,3 +1,5 @@
+export { AMOUNTS } from './amounts'
+export type { Amount } from './amounts'
 export { default as DonationDialog } from './DonationDialog'
 export { donationDialogAtom } from './store'
 export { useDonationInvite } from './useDonationInvite'

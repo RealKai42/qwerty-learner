@@ -13,6 +13,16 @@ export const townArt = (d, { night = false, beacon = false, drop = 0, spot } = {
       townScene(d, night, { u: 84, ox: 250, oy: 330 + drop, beacon, spot }),
     { vb: '0 0 800 1120', extra: 'preserveAspectRatio="xMidYMid slice"' },
   )
+/** 介绍页里的插画，横竖都能裁。 */
+export const townPage = (d, night) =>
+  svg(
+    townSky(d, night, { w: 470, h: 440, discX: 320, discY: 132, r: 40, stars: 40, clear: [0, 0] }) +
+      townScene(d, night, { u: 46, ox: 110, oy: 190, beacon: false }),
+    {
+      vb: '0 0 470 440',
+      extra: 'preserveAspectRatio="xMidYMid slice"',
+    },
+  )
 /** 感谢页的背景，窗户逐扇亮起来。special 时有灯塔。 */
 export const townNight = (d, special, spot) =>
   svg(

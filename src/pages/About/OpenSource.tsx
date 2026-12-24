@@ -1,5 +1,5 @@
 import { DETAIL, LEAD, PANEL_COLOR, PHRASES, SECTION_TITLE, SMALL_TITLE } from './FeatureCard'
-import { SupportButton } from './Support'
+import { SupportAmounts, SupportPicture } from './Support'
 import { PROJECT_START } from '@/constants'
 import dayjs from 'dayjs'
 
@@ -45,12 +45,24 @@ export default function OpenSource({ className }: { className: string }) {
           </li>
         ))}
       </ul>
-      <div className="mt-12 md:mt-[72px]">
-        <h3 className="text-[22px] font-bold leading-snug tracking-tight [text-wrap:balance] md:text-[30px]">
-          <span className={PHRASES}>让下一个来练单词的人，也不用花钱</span>
-        </h3>
-        <p className={LEAD}>服务器的费用由开发者自己付，维护用的是业余时间。如果它帮到了你，欢迎一起让它继续开下去。</p>
-        <SupportButton />
+      <div
+        className={`mt-12 overflow-hidden rounded-[20px] text-left md:mt-[72px] md:grid md:min-h-[400px] md:grid-cols-[42fr_58fr] md:rounded-3xl ${PANEL_COLOR}`}
+      >
+        <SupportPicture className="aspect-[470/250] md:relative md:aspect-auto md:[&>svg]:absolute" />
+        <div className="px-5 pb-6 pt-6 md:self-center md:px-8 md:py-10 lg:px-12">
+          <h3
+            className={`text-[min(6.5vw,23px)] font-bold leading-snug tracking-tight [text-wrap:balance] md:text-[23px] lg:text-[30px] ${PHRASES}`}
+          >
+            让下一个来练单词的人，也不用花钱
+          </h3>
+          <p className="mb-5 mt-2 text-base leading-relaxed text-gray-600 [text-wrap:pretty] dark:text-gray-300 md:mb-6 lg:text-[17px]">
+            服务器的费用由开发者自己付，维护用的是业余时间。如果它帮到了你，欢迎一起让它继续开下去。
+          </p>
+          <SupportAmounts />
+          <p className="mt-3 text-sm leading-relaxed text-gray-600 [text-wrap:pretty] dark:text-gray-300">
+            选一个金额，用微信或支付宝付款。不支持，也能用全部功能。
+          </p>
+        </div>
       </div>
     </section>
   )

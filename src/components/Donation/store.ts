@@ -1,3 +1,4 @@
+import type { Amount } from './amounts'
 import type { DonationHistory, InviteScene, PracticeStats } from './rules'
 import { EMPTY_HISTORY } from './rules'
 import { DONATE_DATE } from '@/constants'
@@ -40,6 +41,8 @@ export type DonationDialogState = {
   scene?: InviteScene
   /** Known for an invitation. Read from the records otherwise. */
   stats?: PracticeStats
+  /** Chosen before the dialog opened. */
+  amount?: Amount
 }
 
 export const donationDialogAtom = atom<DonationDialogState | null>(null)

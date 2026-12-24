@@ -83,7 +83,7 @@ export default function MoreMenu() {
               <IconLanguage className="h-4 w-4 text-gray-500 dark:text-gray-400" />
               {nextLanguage.label}
             </DropdownMenu.Item>
-            <DropdownMenu.Item className={`${MENU_ITEM} xl:hidden`} onSelect={() => navigate('/about')}>
+            <DropdownMenu.Item className={MENU_ITEM} onSelect={() => navigate('/about')}>
               <IconInfo className="h-4 w-4 text-gray-500 dark:text-gray-400" />
               {t('footer.links.about')}
             </DropdownMenu.Item>
