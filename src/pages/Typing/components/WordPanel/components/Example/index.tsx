@@ -42,8 +42,9 @@ export default function Example({ word, words, showTrans, isWordHidden, onHide }
       const container = containerRef.current
       if (!container) return
       container.style.display = ''
-      const { scrollHeight, clientHeight } = document.documentElement
-      if (scrollHeight > clientHeight) container.style.display = 'none'
+      // The footer is the first to be pushed out of the window. WebKit does not update the scroll height of the page in time.
+      const footer = document.querySelector('footer')
+      if (footer && footer.getBoundingClientRect().bottom + window.scrollY > window.innerHeight) container.style.display = 'none'
     }
     fit()
     // The word above can also change its size, or come on show later.
