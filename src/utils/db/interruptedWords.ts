@@ -51,7 +51,9 @@ export async function saveInterruptedWords(save: (records: IWordRecord[]) => Pro
   } catch (error) {
     hasFailed = true
     console.error('保存上次没打完的单词时出错：', error)
-    write([...records, ...read()])
+    // Other tabs may have failed with the same words, and have put them back already.
+    const kept = [...records, ...read()].map((record) => JSON.stringify(record))
+    write(Array.from(new Set(kept), (json) => JSON.parse(json)))
   }
 }
 
@@ -59,9 +61,12 @@ export async function saveInterruptedWords(save: (records: IWordRecord[]) => Pro
  * Calls `onKept` when another tab keeps a word while this one is open. A page can still be closing when the next one
  * opens, and then its mistakes come after this page has looked for them.
  */
-export function watchInterruptedWords(onKept: () => void) {
+export function watchInterruptedWords(onKept: () => Promise<void>) {
+  let pending = Promise.resolve()
   window.addEventListener('storage', ({ key, newValue }) => {
-    // Putting the words back after a failure tells the other tabs too. They would hand them to each other for ever.
-    if (key === STORAGE_KEY && newValue && !hasFailed) onKept()
+    if (key !== STORAGE_KEY || !newValue) return
+    // Putting the words back after a failure tells the other tabs too. They would hand them to each other for ever,
+    // so a tab stops after its first failure. One after the other, or it would not know yet that it has failed.
+    pending = pending.then(() => (hasFailed ? undefined : onKept()))
   })
 }
