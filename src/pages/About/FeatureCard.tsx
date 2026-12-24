@@ -5,6 +5,7 @@ export const PHRASES = 'break-keep [overflow-wrap:anywhere]'
 const HEADING = `font-bold tracking-tight text-gray-900 [text-wrap:balance] dark:text-gray-100 ${PHRASES}`
 export const SECTION_TITLE = `text-[29px] leading-tight md:text-[38px] ${HEADING}`
 /** The line below the title of a section. */
+export const DETAIL = 'mt-1 [text-wrap:pretty] text-[15px] leading-relaxed text-gray-600 dark:text-gray-300 md:text-base md:leading-relaxed'
 export const LEAD = `mt-2 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mt-3 md:text-[19px] ${PHRASES}`
 export const SMALL_TITLE = 'text-[17px] font-semibold text-gray-900 dark:text-gray-100 md:text-lg'
 export const PANEL_COLOR = 'bg-gray-100/60 dark:bg-gray-800/50'

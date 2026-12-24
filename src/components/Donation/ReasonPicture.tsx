@@ -2,11 +2,11 @@ import { townArt } from './art/dialog.js'
 import styles from './index.module.css'
 import type { Reason } from './reasons'
 import type { PracticeStats } from './rules'
+import { PROJECT_START } from '@/constants'
 import dayjs from 'dayjs'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
-const PROJECT_START = '2021-01-21'
 /** Moves the town out of the way of the receipt above it, or of the status below it, in units of the picture. */
 const DROP: Record<Reason, number> = { receipt: 380, server: -80, light: 0 }
 
