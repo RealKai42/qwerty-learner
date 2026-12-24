@@ -331,7 +331,7 @@
     },
     "empty": "No mistakes yet",
     "emptyDetail": "Words you mistype while you practice are saved here.",
-    "deleted": "Deleted the practice records of “{{word}}”",
+    "deleted": "Deleted the mistakes in “{{word}}”",
     "openDetail": "View the details of {{word}}",
     "detail": "Details of {{word}}",
     "mistakeCount_one": "{{count}} mistake",
@@ -702,6 +702,11 @@
     "copyShort": "Copy link",
     "copied": "Copied",
     "copyFailed": "Press and hold the address"
+  },
+  "saveFailure": {
+    "words": "Practice records not saved: {{total}}",
+    "place": "Your settings and place are not saved, and are lost when you close the page",
+    "detail": "Check that the browser lets this site store data, and that the disk has free space."
   },
   "practice": {
     "readTranslation": "Read translation aloud",

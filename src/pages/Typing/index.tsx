@@ -4,6 +4,7 @@ import BrandMenu from './components/BrandMenu'
 import DailyReviewButton from './components/DailyReview'
 import { DictChapterButton } from './components/DictChapterButton'
 import ResultScreen from './components/ResultScreen'
+import SaveFailureNotice from './components/SaveFailureNotice'
 import Speed from './components/Speed'
 import StartButton from './components/StartButton'
 import Switcher from './components/Switcher'
@@ -25,6 +26,7 @@ import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isDialogOpen } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
+import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
 import { useEffect, useLayoutEffect, useRef } from 'react'
@@ -118,15 +120,32 @@ const App: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [words, restoreCount])
 
+  // The user went on with this chapter in another tab. Going on from the old word here would lose that place.
+  const followOtherTabRef = useRef<() => void>()
+  followOtherTabRef.current = () => {
+    if (state.isTyping || state.isFinished) return
+    const saved = getSavedProgress()
+    if (!saved) return
+    dispatch({
+      type: TypingStateActionType.SETUP_CHAPTER,
+      payload: { words: saved.words, shouldShuffle: false, initialIndex: saved.index, stats: saved.stats },
+    })
+  }
   useEffect(() => {
-    // 当用户完成章节后且完成 word Record 数据保存，记录 chapter Record 数据,
-    if (state.isFinished && !state.isSavingRecord) {
-      chapterLogUploader()
-      saveChapterRecord(state)
+    const onStorage = ({ key }: StorageEvent) => {
+      if (key === 'chapterProgress') followOtherTabRef.current?.()
     }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
 
+  // A layout effect, so that Enter right after the last letter does not open the next chapter first.
+  useLayoutEffect(() => {
+    if (!state.isFinished) return
+    saveChapterRecord(state)
+    chapterLogUploader()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.isFinished, state.isSavingRecord])
+  }, [state.isFinished])
 
   // The part of a second that a pause cuts off counts after it. Many short pauses would raise the speed otherwise.
   const unfinishedSecondRef = useRef(0)
@@ -154,7 +173,10 @@ const App: React.FC = () => {
   useEffect(() => {
     if (isLoadingDict) return
     // The practice comes first: its words are there, and the first pronunciation has had time to start.
-    const timer = window.setTimeout(preloadPages, 1000)
+    const timer = window.setTimeout(() => {
+      preloadPages()
+      moveMisfiledRecords().catch((error) => console.error('整理练习记录时出错：', error))
+    }, 1000)
     return () => window.clearTimeout(timer)
   }, [isLoadingDict])
 
@@ -169,6 +191,7 @@ const App: React.FC = () => {
   return (
     <TypingContext.Provider value={{ state: state, dispatch }}>
       {state.isFinished && <ResultScreen />}
+      <SaveFailureNotice />
       <Layout>
         <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
           <DictChapterButton />

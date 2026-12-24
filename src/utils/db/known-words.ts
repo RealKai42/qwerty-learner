@@ -1,6 +1,7 @@
 import type { IWordBookEntry } from './record'
 import { entryKey, orFallback, toEntry } from './word-book'
 import type { Dictionary, LanguageType, Word } from '@/typings'
+import { safeStorage } from '@/utils/safeStorage'
 import type { Table } from 'dexie'
 import Dexie, { liveQuery } from 'dexie'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -24,19 +25,11 @@ const FLAG_KEY = 'hasKnownWords'
 const MAX_WAIT = 1500
 
 function hasFlag() {
-  try {
-    return localStorage.getItem(FLAG_KEY) !== null
-  } catch {
-    return false
-  }
+  return safeStorage.getItem(FLAG_KEY) !== null
 }
 
 function setFlag() {
-  try {
-    localStorage.setItem(FLAG_KEY, 'true')
-  } catch {
-    // The storage is blocked or full. The words are still known until the page is closed.
-  }
+  safeStorage.setItem(FLAG_KEY, 'true')
 }
 
 // All keys stay in memory, so that a chapter can be filtered without a query for each word.

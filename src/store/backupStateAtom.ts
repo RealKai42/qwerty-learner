@@ -29,6 +29,7 @@ import {
   wordDictationConfigAtom,
 } from '@/store'
 import type { ChapterProgress } from '@/typings'
+import { safeStorage } from '@/utils/safeStorage'
 import type { WritableAtom } from 'jotai'
 import { atom } from 'jotai'
 import { RESET } from 'jotai/utils'
@@ -71,14 +72,6 @@ const isObject = (value: unknown): value is Json => typeof value === 'object' &&
 const isIndex = (value: unknown): value is number => Number.isInteger(value) && (value as number) >= 0
 const isKnownDictionary = (id: unknown): id is string => typeof id === 'string' && Object.prototype.hasOwnProperty.call(idDictionaryMap, id)
 
-function readRaw(key: string): string | null {
-  try {
-    return localStorage.getItem(key)
-  } catch {
-    return null
-  }
-}
-
 /** The dictionary and the places as of now, without the time when the user practiced the current one last. */
 export const getBackupPlacesAtom = atom((get) => ({ current: get(currentPlaceAtom), places: get(allPlacesAtom) }))
 
@@ -87,7 +80,7 @@ export function readSettings(): BackupState['settings'] {
   const settings: BackupState['settings'] = { [LANGUAGE_KEY]: i18n.language }
   Object.keys(SETTINGS).forEach((key) => {
     try {
-      const raw = readRaw(key)
+      const raw = safeStorage.getItem(key)
       if (raw !== null) settings[key] = JSON.parse(raw)
     } catch {
       // A broken setting stays out of the backup.
@@ -204,12 +197,12 @@ export const applySettingsAtom = atom(null, (get, set, { settings }: BackupState
     const value = fitSetting(settings[key], get(settingAtom))
     if (value === undefined) return
 
-    const old = readRaw(key)
+    const old = safeStorage.getItem(key)
     const oldValue = get(settingAtom)
     set(settingAtom, value)
-    const applied = readRaw(key)
+    const applied = safeStorage.getItem(key)
     undos.push(() => {
-      if (readRaw(key) === applied) set(settingAtom, old === null ? RESET : oldValue)
+      if (safeStorage.getItem(key) === applied) set(settingAtom, old === null ? RESET : oldValue)
     })
   })
 

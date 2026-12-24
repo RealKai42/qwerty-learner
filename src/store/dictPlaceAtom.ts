@@ -4,6 +4,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import type { ChapterProgress } from '@/typings'
 import { getUTCUnixTimestamp } from '@/utils'
+import { safeStorage } from '@/utils/safeStorage'
 import { atom } from 'jotai'
 
 /** Where the user is in a dictionary. */
@@ -96,11 +97,7 @@ export const allPlacesAtom = atom(
     // Another tab may have saved a place since this page was opened.
     const places = update(withStoredPlaces(get(savedPlacesAtom)))
     set(savedPlacesAtom, places)
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(places))
-    } catch {
-      // The storage is blocked or full. The places still last until the page is closed.
-    }
+    safeStorage.setItem(STORAGE_KEY, JSON.stringify(places))
   },
 )
 
