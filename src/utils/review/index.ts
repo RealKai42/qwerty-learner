@@ -7,6 +7,7 @@ import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
 import { isKnownWord } from '@/utils/db/known-words'
 import type { IWordRecord } from '@/utils/db/record'
+import { safeStorage } from '@/utils/safeStorage'
 
 /** How many words one review has. */
 export const DAILY_REVIEW_LENGTH = 20
@@ -75,7 +76,7 @@ type SavedReview = {
 
 function readSavedReview(today: number): SavedReview {
   try {
-    const saved: Partial<SavedReview> = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
+    const saved: Partial<SavedReview> = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
     return { day: today, words: saved.day === today ? saved.words ?? {} : {}, missing: saved.missing ?? [] }
   } catch {
     return { day: today, words: {}, missing: [] }
@@ -83,11 +84,7 @@ function readSavedReview(today: number): SavedReview {
 }
 
 function saveReview(review: SavedReview) {
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(review))
-  } catch {
-    // The storage is blocked or full. Then the button offers a new review instead of the rest of this one.
-  }
+  safeStorage.setItem(STORAGE_KEY, JSON.stringify(review))
 }
 
 async function getDueWords(language: LanguageType) {

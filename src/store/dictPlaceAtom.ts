@@ -4,6 +4,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import type { ChapterProgress } from '@/typings'
 import { getUTCUnixTimestamp } from '@/utils'
+import { safeStorage } from '@/utils/safeStorage'
 import { atom } from 'jotai'
 
 /** Where the user is in a dictionary. */
@@ -99,11 +100,7 @@ export const saveCurrentPlaceAtom = atom(null, (get, set) => {
     [left.dictId]: { chapter: left.chapter, progress: left.progress, leftAt: getUTCUnixTimestamp() },
   }
   set(savedPlacesAtom, places)
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(places))
-  } catch {
-    // The storage is blocked or full. The places still last until the page is closed.
-  }
+  safeStorage.setItem(STORAGE_KEY, JSON.stringify(places))
 })
 
 /** Go to a chapter, and remember the place in the dictionary that the user leaves. */
