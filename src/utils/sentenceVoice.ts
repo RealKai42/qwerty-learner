@@ -62,6 +62,7 @@ export function readSentence(text: string, options: ReadOptions) {
   let isLoaded = false
   let isStarted = false
   let isWaitingForWords = false
+  let isWaitingForVoice = false
 
   // Most of the sentence is better than nothing.
   const playLoadedWords = () => {
@@ -76,10 +77,15 @@ export function readSentence(text: string, options: ReadOptions) {
     isStarted = true
     window.clearTimeout(timer)
     if (hasAllWords) return playLoadedWords()
+    isWaitingForVoice = true
     speakEnglish(text, {
       ...options,
-      onStart,
+      onStart: () => {
+        isWaitingForVoice = false
+        onStart()
+      },
       onFailure: () => {
+        isWaitingForVoice = false
         if (isLoaded) return playLoadedWords()
         isWaitingForWords = true
         timer = window.setTimeout(playLoadedWords, LAST_LOAD_TIMEOUT)
@@ -91,8 +97,12 @@ export function readSentence(text: string, options: ReadOptions) {
   sounds.then((areReady) => {
     isLoaded = true
     if (reading !== id) return
-    if (isWaitingForWords) playLoadedWords()
-    else start(areReady.length > 0 && areReady.every(Boolean))
+    const hasAllWords = areReady.length > 0 && areReady.every(Boolean)
+    if (!isStarted) return start(hasAllWords)
+    // A voice from the internet can take longer than the words.
+    if (hasAllWords && isWaitingForVoice) stopSpeaking()
+    else if (!isWaitingForWords) return
+    playLoadedWords()
   })
 }
 

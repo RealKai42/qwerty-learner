@@ -492,7 +492,9 @@ test.describe('hints', () => {
       await new Promise((resolve) => setTimeout(resolve, 4500))
       await route.fallback()
     })
-    await open(page)
+    // The sounds would hold up the load event.
+    await page.goto('/sentences', { waitUntil: 'commit' })
+    await expect(current(page)).toBeVisible()
     await type(page, 'I')
     await expect.poll(() => readPlayedWords(page), { timeout: 15000 }).toEqual(toWords(FIRST))
 
@@ -500,6 +502,20 @@ test.describe('hints', () => {
     const some = toWords(SENTENCES[1]).filter((word) => word !== 'explosive')
     await expect.poll(async () => (await readPlayedWords(page)).slice(toWords(FIRST).length), { timeout: 20000 }).toEqual(some)
     await expect(page.getByText(UNREADABLE)).toBeHidden()
+  })
+
+  test('slow words do not wait for a voice from the internet that never starts', async ({ page }) => {
+    await useVoices(page, [{ name: 'Google US English', isOnline: true, isSilent: true }])
+    await page.route('**/dict.youdao.com/**', async (route) => {
+      await new Promise((resolve) => setTimeout(resolve, 6000))
+      await route.fallback()
+    })
+    // The sounds would hold up the load event.
+    await page.goto('/sentences', { waitUntil: 'commit' })
+    await expect(current(page)).toBeVisible()
+    await type(page, 'I')
+    await expect.poll(() => readPlayedWords(page), { timeout: 10000 }).toEqual(toWords(FIRST))
+    expect(await readSpokenTexts(page)).toEqual([FIRST])
   })
 
   test('the only English voice, from the internet, is tried again after a failure', async ({ page }) => {
