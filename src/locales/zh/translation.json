@@ -331,7 +331,7 @@
     },
     "empty": "还没有错词",
     "emptyDetail": "练习时输错的单词会自动记录在这里。",
-    "deleted": "已删除「{{word}}」的练习记录",
+    "deleted": "已删除「{{word}}」的错误记录",
     "openDetail": "查看 {{word}} 的详细记录",
     "detail": "{{word}} 的详细记录",
     "mistakeCount_one": "错 {{count}} 次",

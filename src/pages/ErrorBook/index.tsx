@@ -16,7 +16,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
 import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
-import { db, useDeleteWordRecord } from '@/utils/db'
+import { db, useDeleteMistakes } from '@/utils/db'
 import type { IWordRecord, WordRecord } from '@/utils/db/record'
 import { useAtom, useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
@@ -54,7 +54,7 @@ export default function ErrorBook() {
   const [currentRowDetail, setCurrentRowDetail] = useAtom(currentRowDetailAtom)
   // Going back in the browser leaves the page with its details. They must not be open on the next visit.
   useEffect(() => () => setCurrentRowDetail(null), [setCurrentRowDetail])
-  const { deleteWordRecord, restoreWordRecords } = useDeleteWordRecord()
+  const { deleteMistakes, restoreWordRecords } = useDeleteMistakes()
   const [deleted, setDeleted] = useState<{ group: groupedWordRecords; records: IWordRecord[] }>()
 
   const onBack = useCallback(() => {
@@ -148,10 +148,8 @@ export default function ErrorBook() {
 
   const handleDelete = async (group: groupedWordRecords) => {
     const { word, dict } = group
-    // Deleting also removes the attempts without a mistake, which the group does not hold.
-    const records = await db.wordRecords.where({ word, dict }).toArray()
-    const deletedCount = await deleteWordRecord(word, dict)
-    if (!deletedCount) return
+    const records = await deleteMistakes(word, dict)
+    if (records.length === 0) return
 
     setGroupedRecords((prev) => prev?.filter((record) => record !== group))
     setDeleted({ group, records })

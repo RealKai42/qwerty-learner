@@ -141,18 +141,24 @@ export function useSaveWordRecord() {
   return saveWordRecord
 }
 
-export function useDeleteWordRecord() {
-  const deleteWordRecord = useCallback(async (word: string, dict: string) => {
+export function useDeleteMistakes() {
+  /** Deletes the attempts with a mistake and returns them. The others still count for the reviews and the statistics. */
+  const deleteMistakes = useCallback(async (word: string, dict: string): Promise<IWordRecord[]> => {
     try {
-      const deletedCount = await db.wordRecords.where({ word, dict }).delete()
-      return deletedCount
+      return await db.transaction('rw', db.wordRecords, async () => {
+        const mistakes = db.wordRecords.where({ word, dict }).filter(({ wrongCount }) => wrongCount > 0)
+        const records = await mistakes.toArray()
+        await mistakes.delete()
+        return records
+      })
     } catch (error) {
       console.error(`删除单词记录时出错：`, error)
+      return []
     }
   }, [])
 
   /** Put back deleted records under their old ids, which chapter records refer to. */
   const restoreWordRecords = useCallback((records: IWordRecord[]) => db.wordRecords.bulkPut(records), [])
 
-  return { deleteWordRecord, restoreWordRecords }
+  return { deleteMistakes, restoreWordRecords }
 }
