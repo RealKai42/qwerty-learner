@@ -131,7 +131,7 @@ export function stopWords() {
 }
 
 /**
- * Plays the loaded words one after another, and leaves out the others.
+ * Plays the loaded words one after another, and leaves out the others. Returns false if there are none.
  *
  * Every file has silence around the word. Browsers can neither cut Youdao's files nor start in the
  * middle of them, so each word starts early enough that its silence is over when the word before ends.
@@ -179,4 +179,5 @@ export function playWords(words: SpokenWord[], { volume, rate, isBritish }: Play
     })
   }
   playFrom(0)
+  return queue.length > 0
 }

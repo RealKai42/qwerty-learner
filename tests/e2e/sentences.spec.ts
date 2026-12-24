@@ -483,6 +483,25 @@ test.describe('hints', () => {
     await expect(page.getByText(`${UNREADABLE}，没法听写`)).toBeVisible()
   })
 
+  test('without a voice of the system, slow words are waited for', async ({ page }) => {
+    test.slow()
+    await useVoices(page, [{ name: 'Tingting', lang: 'zh-CN' }])
+    await page.route('**/dict.youdao.com/**', async (route) => {
+      // The first sentence has all of its words late, and the second never gets one of them.
+      if (route.request().url().includes('explosive')) return
+      await new Promise((resolve) => setTimeout(resolve, 4500))
+      await route.fallback()
+    })
+    await open(page)
+    await type(page, 'I')
+    await expect.poll(() => readPlayedWords(page), { timeout: 15000 }).toEqual(toWords(FIRST))
+
+    await page.keyboard.press('ArrowDown')
+    const some = toWords(SENTENCES[1]).filter((word) => word !== 'explosive')
+    await expect.poll(async () => (await readPlayedWords(page)).slice(toWords(FIRST).length), { timeout: 20000 }).toEqual(some)
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
+  })
+
   test('the only English voice, from the internet, is tried again after a failure', async ({ page }) => {
     await loseWords(page)
     const google = { name: 'Google US English', isOnline: true }

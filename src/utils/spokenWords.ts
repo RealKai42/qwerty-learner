@@ -21,7 +21,8 @@ export function getSpokenWords(text: string): SpokenWord[] {
   const words: SpokenWord[] = []
   text
     .replace(/[‘’]/g, "'")
-    .split(/\s+|—|–/)
+    .replace(/[—–]/g, ' — ')
+    .split(/\s+/)
     .forEach((token) => {
       const match = /^[^A-Za-z0-9$£€]*(.*?)([^A-Za-z0-9%]*)$/.exec(token)
       const [, core, marks] = match ?? ['', '', '', '']

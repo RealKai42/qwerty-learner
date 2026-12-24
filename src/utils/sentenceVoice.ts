@@ -8,6 +8,8 @@ type ReadOptions = { volume: number; rate: number; isBritish: boolean }
 
 /** In milliseconds. After that, a voice of the system reads the sentence, and the words keep loading for the next time. */
 const LOAD_TIMEOUT = 3000
+/** In milliseconds. Without such a voice, the words that have come by then are read. */
+const LAST_LOAD_TIMEOUT = 7000
 
 let status: VoiceStatus = 'unknown'
 const listeners = new Set<() => void>()
@@ -55,33 +57,42 @@ export function readSentence(text: string, options: ReadOptions) {
   const words = getSpokenWords(text)
   const onStart = () => setStatus('available')
 
-  let areReady = words.map(() => false)
-  const start = () => {
+  const sounds = loadWords(words, options.isBritish)
+  loading = sounds
+  let isLoaded = false
+  let isStarted = false
+  let isWaitingForWords = false
+
+  // Most of the sentence is better than nothing.
+  const playLoadedWords = () => {
     window.clearTimeout(timer)
-    if (areReady.length > 0 && areReady.every(Boolean)) return playWords(words, options, onStart)
+    const isPlaying = playWords(words, options, onStart)
+    // The first words may still come.
+    isWaitingForWords = !isPlaying && !isLoaded
+    if (!isPlaying) setStatus('unavailable')
+  }
+  const start = (hasAllWords: boolean) => {
+    if (isStarted || reading !== id) return
+    isStarted = true
+    window.clearTimeout(timer)
+    if (hasAllWords) return playLoadedWords()
     speakEnglish(text, {
       ...options,
       onStart,
       onFailure: () => {
-        // Most of the sentence is better than nothing.
-        if (areReady.some(Boolean)) playWords(words, options, onStart)
-        else setStatus('unavailable')
+        if (isLoaded) return playLoadedWords()
+        isWaitingForWords = true
+        timer = window.setTimeout(playLoadedWords, LAST_LOAD_TIMEOUT)
       },
     })
   }
 
-  const sounds = loadWords(words, options.isBritish)
-  loading = sounds
-  let isStarted = false
-  const startOnce = () => {
-    if (isStarted || reading !== id) return
-    isStarted = true
-    start()
-  }
-  timer = window.setTimeout(startOnce, LOAD_TIMEOUT)
-  sounds.then((result) => {
-    areReady = result
-    startOnce()
+  timer = window.setTimeout(() => start(false), LOAD_TIMEOUT)
+  sounds.then((areReady) => {
+    isLoaded = true
+    if (reading !== id) return
+    if (isWaitingForWords) playLoadedWords()
+    else start(areReady.length > 0 && areReady.every(Boolean))
   })
 }
 
