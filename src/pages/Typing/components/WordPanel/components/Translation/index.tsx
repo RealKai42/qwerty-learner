@@ -6,8 +6,15 @@ import { useAtomValue } from 'jotai'
 import { useCallback, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
-/** A part of speech after a meaning, such as (n.) or (n&vt.). It is shown, but not read aloud. */
-const PART_OF_SPEECH = /\s*\([a-z]+(?:&[a-z]+)*\.\)/g
+const LABEL = '(?:n|vt|vi|v|aux|modal|adj|adv|ad|a|prep|conj|pron|interj|int|num|art|det|abbr)'
+/**
+ * A part of speech ahead of a meaning, such as `n. ` or `n. & vt. `. It is shown, but not read aloud.
+ * Words that were added to the word book earlier may still have it behind the meaning, such as ` (n&vt.)`.
+ */
+const PART_OF_SPEECH = new RegExp(
+  `\\s*\\(${LABEL}(?:&${LABEL})*\\.\\)|\\b${LABEL}(?:\\.?\\s*[&/,，、]\\s*${LABEL})*\\.(?!\\s*m\\b)\\s*`,
+  'g',
+)
 
 export type TranslationProps = {
   trans: string
