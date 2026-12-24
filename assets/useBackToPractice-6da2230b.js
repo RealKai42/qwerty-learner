@@ -1,0 +1,1 @@
+import{q as c,an as s,r as o}from"./index-3c3f3fe0.js";globalThis.jotaiAtomCache=globalThis.jotaiAtomCache||{cache:new Map,get(a,e){return this.cache.has(a)?this.cache.get(a):(this.cache.set(a,e),e)}};function h(){const a=c(),{state:e}=s(),t=(e==null?void 0:e.from)==="/sentences"?"/sentences":"/";return o.useCallback(()=>a(t),[a,t])}export{h as u};
