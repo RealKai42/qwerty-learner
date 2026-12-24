@@ -20,8 +20,8 @@ const API = 'https://dict.youdao.com/dictvoice?audio='
 const MAX_CLIPS = 48
 /** In milliseconds. The network may be back by then. */
 const RETRY_AFTER = 5000
-/** In milliseconds, at normal speed. Words without any gap sound cut off. */
-const GAP = 30
+/** In milliseconds, at normal speed. Single words fade out slowly, so the next one may begin during that. */
+const OVERLAP = 40
 /** In milliseconds. The end of a word can be a little later than estimated. */
 const TAIL = 150
 /** In milliseconds. A word that has not started by then is left out. */
@@ -162,7 +162,7 @@ export function playWords(words: SpokenWord[], { volume, rate, isBritish }: Play
       wait((end + TAIL - elapsed) / rate, () => rewind(audio))
       if (!next) return
       const nextLead = getWordTiming(next.clip.word, isBritish, next.clip.audio.duration * 1000).lead
-      wait((end + item.pause + GAP - nextLead - elapsed) / rate, () => playFrom(index + 1))
+      wait((end + item.pause - OVERLAP - nextLead - elapsed) / rate, () => playFrom(index + 1))
     }
     const timeout = wait(START_TIMEOUT, () => {
       isStarted = true
