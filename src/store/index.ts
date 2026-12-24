@@ -118,7 +118,11 @@ export const phoneticConfigAtom = atomForConfig('phoneticConfig', {
   type: 'us' as PhoneticType,
 })
 
-export const isOpenDarkModeAtom = atomWithSafeStorage('isOpenDarkModeAtom', window.matchMedia('(prefers-color-scheme: dark)').matches)
+// `index.html` reads the same value before the app loads. Another first value here would flash.
+export const isOpenDarkModeAtom = atomWithSafeStorage(
+  'isOpenDarkModeAtom',
+  readStoredValue('isOpenDarkModeAtom', window.matchMedia('(prefers-color-scheme: dark)').matches),
+)
 
 export const isShowSkipAtom = atom(false)
 

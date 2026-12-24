@@ -54,15 +54,33 @@ test('the theme changes all colors in one frame', async ({ page }) => {
   ).toContain('color')
 })
 
-for (const isDark of [true, false]) {
-  test(`the page is ${isDark ? 'dark' : 'light'} before the app starts, whatever the system prefers`, async ({ page }) => {
-    await page.emulateMedia({ colorScheme: isDark ? 'light' : 'dark' })
-    await page.addInitScript((isDark) => localStorage.setItem('isOpenDarkModeAtom', String(isDark)), isDark)
-    // Without the scripts of the app, the page stays as it was at first.
-    await page.route('**/assets/*.js', (route) => route.abort())
-    await page.goto('/')
-    expect(await page.evaluate(() => document.documentElement.classList.contains('dark'))).toBe(isDark)
-  })
+for (const system of ['light', 'dark'] as const) {
+  for (const saved of ['true', 'false', null]) {
+    test(`the page keeps its color while the app starts, with ${system} in the system and ${saved} saved`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: system })
+      await page.addInitScript((saved) => {
+        if (saved) localStorage.setItem('isOpenDarkModeAtom', saved)
+        const colors = new Set<string>()
+        Object.assign(window, { __colors: colors })
+        const note = () => {
+          if (document.body) colors.add(getComputedStyle(document.body).backgroundColor)
+        }
+        const look = () => {
+          note()
+          requestAnimationFrame(look)
+        }
+        look()
+        // A change between two frames counts too: a slow computer can paint it.
+        new MutationObserver(note).observe(document, { subtree: true, attributeFilter: ['class'] })
+      }, saved)
+      await page.goto('/')
+      await expect(page.getByText('按任意键开始')).toBeVisible()
+
+      const isDark = saved ? saved === 'true' : system === 'dark'
+      expect(await page.evaluate(() => document.documentElement.classList.contains('dark'))).toBe(isDark)
+      expect(await page.evaluate(() => Array.from((window as unknown as { __colors: Set<string> }).__colors))).toHaveLength(1)
+    })
+  }
 }
 
 test('the word list opens at the current word', async ({ page }) => {

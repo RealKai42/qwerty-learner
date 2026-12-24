@@ -188,7 +188,7 @@
       ;(function () {
         // The choice of the user, so that the empty page before the app has the right color.
         var saved = localStorage.getItem('isOpenDarkModeAtom')
-        var isDark = saved ? saved === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches
+        var isDark = saved === 'true' || (saved !== 'false' && window.matchMedia('(prefers-color-scheme: dark)').matches)
         if (isDark) document.documentElement.classList.add('dark')
       })()
     </script>
