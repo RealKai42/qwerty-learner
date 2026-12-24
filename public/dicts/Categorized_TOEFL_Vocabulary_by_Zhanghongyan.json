@@ -15356,7 +15356,7 @@
     "name": "acquisitive",
     "trans": [
       "adj．渴求获得的；贪得无厌的",
-      "【记】 ac+quisit（得到）+ive→一再得到→可获得的"
+      "【记】 ac+quisit（得到）+ive→一再得到→渴求获得的"
     ],
     "ukphone": "əˋkwIzətIv",
     "usphone": "əˋkwIzətIv"
@@ -15806,7 +15806,8 @@
   {
     "name": "defer",
     "trans": [
-      "vi．服从，屈从（yield）；推迟，延期",
+      "vi．服从，屈从（yield）",
+      "vt．推迟，延期",
       "【记】 de（坏）+fer（带来）"
     ],
     "ukphone": "dIˋfɜ:r",
@@ -16902,7 +16903,8 @@
   {
     "name": "transpire",
     "trans": [
-      "vt．泄露；发生；蒸发"
+      "vt．泄露；蒸发",
+      "vi．发生"
     ],
     "ukphone": "trænˋspaIər",
     "usphone": "trænˋspaIər"
@@ -18689,7 +18691,8 @@
   {
     "name": "defer",
     "trans": [
-      "vt．延期（delay, postpone）；听从",
+      "vt．延期（delay, postpone）",
+      "vi．听从",
       "【记】 de（坏）+fer（带来）"
     ],
     "ukphone": "dIˋfɜ:r",
@@ -19546,7 +19549,8 @@
   {
     "name": "blunt",
     "trans": [
-      "adj．迟钝的 v．使变钝；钝的；直率的"
+      "adj．迟钝的；钝的；直率的",
+      "v．使变钝"
     ],
     "ukphone": "blʌnt",
     "usphone": "blʌnt"
@@ -33512,7 +33516,8 @@
   {
     "name": "forthright",
     "trans": [
-      "adv．直接地（frank, direct）；直率的"
+      "adv．直接地（frank, direct）",
+      "adj．直率的"
     ],
     "ukphone": "ˋfɔ:rθraIt",
     "usphone": "ˋfɔ:rθraIt"
