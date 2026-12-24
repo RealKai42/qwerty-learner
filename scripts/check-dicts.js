@@ -1,4 +1,4 @@
-// Check every dictionary registered in src/resources/dictionary.ts.
+// Check every dictionary registered in src/resources/dictionary.ts, and its example sentences.
 // A word without a name crashes the typing page, so catch it before deploying.
 const fs = require('fs')
 const path = require('path')
@@ -32,7 +32,28 @@ visit(source)
 const errors = []
 const urlById = new Map()
 
-entries.forEach(({ id, url, length, chapterLengths }) => {
+/** A word that the sentence does not have would not be highlighted, and dictation would give it away. */
+const checkExamples = (id, exampleUrl, words) => {
+  let examples
+  try {
+    examples = JSON.parse(fs.readFileSync(path.join(root, 'public', exampleUrl), 'utf-8'))
+  } catch (error) {
+    errors.push(`${id}: cannot read ${exampleUrl} (${error.message})`)
+    return
+  }
+  const names = new Set(words.map((word) => word.name))
+  Object.entries(examples).forEach(([name, { en, zh, form = name.toLowerCase(), tatoeba }]) => {
+    const position = `${id}: the example of ${name} in ${exampleUrl}`
+    if (!names.has(name)) errors.push(`${position} belongs to no word`)
+    if (!en || !zh) errors.push(`${position} is incomplete`)
+    else if (!en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)) {
+      errors.push(`${position} does not contain ${form}`)
+    }
+    if (tatoeba && !(tatoeba.id && tatoeba.author && tatoeba.zhId && tatoeba.zhAuthor)) errors.push(`${position} has no complete source`)
+  })
+}
+
+entries.forEach(({ id, url, exampleUrl, length, chapterLengths }) => {
   // A dictionary that is listed twice is also counted twice.
   if (urlById.has(id)) errors.push(`${id}: the id is listed twice`)
   urlById.set(id, url)
@@ -49,6 +70,7 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
     return
   }
 
+  if (exampleUrl) checkExamples(id, exampleUrl, words)
   if (words.length !== length) errors.push(`${id}: length is ${length}, but ${url} has ${words.length} words`)
   if (chapterLengths) {
     const total = chapterLengths.reduce((sum, chapterLength) => sum + chapterLength, 0)

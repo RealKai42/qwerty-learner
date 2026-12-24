@@ -497,6 +497,8 @@
   },
   "settings": {
     "advanced": {
+      "example": "Example sentences",
+      "exampleDescription": "Shown under the translation, for CET-4 at the moment",
       "random": "Shuffle words",
       "randomDescription": "Takes effect from the next chapter",
       "neighbors": "Previous and next words",
@@ -767,6 +769,14 @@
       "xlsx": "Excel (.xlsx)",
       "csv": "CSV (.csv)"
     }
+  },
+  "example": {
+    "hide": "Hide examples",
+    "hidden": "Examples hidden. Turn them on in Settings - Practice",
+    "ai": "AI-generated",
+    "aiDetail": "Written by AI, so it may contain mistakes",
+    "tatoeba": "From Tatoeba: English by {{author}}, Chinese by {{zhAuthor}} (CC BY 2.0 FR)",
+    "tatoebaEdited": "From Tatoeba: English by {{author}}, Chinese by {{zhAuthor}} (CC BY 2.0 FR, modified)"
   },
   "knownWords": {
     "title": "Known words",

@@ -81,6 +81,9 @@ export const randomConfigAtom = atomForConfig('randomConfig', {
 
 export const isShowPrevAndNextWordAtom = atomWithStorage('isShowPrevAndNextWord', true)
 
+/** An example sentence under the translation. */
+export const isShowExampleAtom = atomWithStorage('isShowExample', readStoredValue('isShowExample', true))
+
 export const isIgnoreCaseAtom = atomWithStorage('isIgnoreCase', readStoredValue('isIgnoreCase', true))
 
 export const isShowAnswerOnHoverAtom = atomWithStorage('isShowAnswerOnHover', true)

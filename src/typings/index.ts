@@ -29,6 +29,25 @@ export type Word = {
   notation?: string
 }
 
+export type WordExample = {
+  en: string
+  zh: string
+  /** How the word is written in the sentence, in lower case, when it is not the word itself. */
+  form?: string
+  /** Where the sentence comes from. Without it, the sentence is written by AI. */
+  tatoeba?: {
+    id: number
+    author: string
+    zhId: number
+    zhAuthor: string
+    /** Whether the sentence or its translation was changed here. */
+    edited?: boolean
+  }
+}
+
+/** The examples of a dictionary by word. */
+export type WordExamples = Record<string, WordExample | undefined>
+
 export type WordWithIndex = Word & {
   // 在 chapter 中的原始索引
   index: number

@@ -19,6 +19,8 @@ export type DictionaryResource = {
   category: string
   tags: string[]
   url: string
+  /** The example sentences of the words, for the dictionaries that have them. */
+  exampleUrl?: string
   length: number
   language: LanguageType
   languageCategory: LanguageCategoryType
@@ -35,6 +37,8 @@ export type Dictionary = {
   category: string
   tags: string[]
   url: string
+  /** The example sentences of the words, for the dictionaries that have them. */
+  exampleUrl?: string
   length: number
   language: LanguageType
   languageCategory: LanguageCategoryType
