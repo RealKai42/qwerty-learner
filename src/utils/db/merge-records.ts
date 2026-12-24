@@ -22,22 +22,33 @@ const KEYS: Record<TableName, string[]> = {
 
 const getKey = (name: TableName, row: Row) => JSON.stringify(KEYS[name].map((field) => row[field]))
 
-function getTime(name: TableName, row: Row): number {
-  const time = row[name === 'reviewRecords' ? 'createTime' : 'timeStamp']
-  return typeof time === 'number' && Number.isFinite(time) ? time : 0
+/**
+ * Gives the time of each record, for records in the order of their ids. A time in the future comes from a wrong clock,
+ * and then the record before it tells more. The saved time stays as it is.
+ */
+function createClock(name: TableName) {
+  // A small correction of the clock is fine.
+  const latest = Date.now() / 1000 + 86_400
+  let last = 0
+  return (row: Row): number => {
+    const time = row[name === 'reviewRecords' ? 'createTime' : 'timeStamp']
+    if (typeof time === 'number' && time <= latest) last = time
+    return last
+  }
 }
 
 type CurrentRows = { ids: number[]; times: number[]; idsByKey: Map<string, number[]> }
 
 async function readCurrent(name: TableName): Promise<CurrentRows> {
   const current: CurrentRows = { ids: [], times: [], idsByKey: new Map() }
+  const getTime = createClock(name)
   let lastId = -Infinity
   for (;;) {
     const rows = (await (db[name] as Table<RecordRow, number>).where(':id').above(lastId).limit(CHUNK_LENGTH).toArray()) as unknown as Row[]
     rows.forEach((row) => {
       lastId = row.id as number
       current.ids.push(lastId)
-      current.times.push(getTime(name, row))
+      current.times.push(getTime(row))
       const key = getKey(name, row)
       const ids = current.idsByKey.get(key)
       if (ids) ids.push(lastId)
@@ -76,18 +87,18 @@ function matchRows(name: TableName, rows: Row[], { idsByKey }: CurrentRows) {
  * from the backup gets an id between the ones of its neighbours, such as 5.5, and no current record has to change.
  * The others come after the last one, and the database gives them their ids.
  */
-function placeRows(name: TableName, rows: Row[], { ids, times }: CurrentRows): { row: Row; id?: number }[] {
-  const sorted = [...rows].sort((a, b) => getTime(name, a) - getTime(name, b))
+function placeRows(rows: Row[], timeOf: (row: Row) => number, { ids, times }: CurrentRows): { row: Row; id?: number }[] {
+  const sorted = [...rows].sort((a, b) => timeOf(a) - timeOf(b))
   const placed: { row: Row; id?: number }[] = []
   let position = 0
 
   for (let start = 0; start < sorted.length; ) {
-    const time = getTime(name, sorted[start])
+    const time = timeOf(sorted[start])
     while (position < ids.length && times[position] <= time) position += 1
     if (position === ids.length) return [...placed, ...sorted.slice(start).map((row) => ({ row }))]
 
     let end = start + 1
-    while (end < sorted.length && getTime(name, sorted[end]) < times[position]) end += 1
+    while (end < sorted.length && timeOf(sorted[end]) < times[position]) end += 1
 
     const before = position > 0 ? ids[position - 1] : 0
     // Never a whole number: a deleted record can come back under its old id.
@@ -136,7 +147,9 @@ export async function mergeRecords(backup: BackupRecords, onProgress: (progress:
     for (const name of TABLE_NAMES) {
       const current = await readCurrent(name)
       const { added, newIds } = matchRows(name, backup[name], current)
-      const placed = placeRows(name, added, current)
+      const getTime = createClock(name)
+      const backupTimes = new Map(backup[name].map((row) => [row, getTime(row)]))
+      const placed = placeRows(added, (row) => backupTimes.get(row) ?? 0, current)
 
       for (let start = 0; start < placed.length; start += CHUNK_LENGTH) {
         const chunk = placed.slice(start, start + CHUNK_LENGTH)

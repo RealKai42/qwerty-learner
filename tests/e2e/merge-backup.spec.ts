@@ -175,6 +175,23 @@ test.describe('records', () => {
     expect(names((await readData(page)).wordRecords).sort()).toEqual(['a', 'b', 'first', 'last'])
   })
 
+  test('a record from a wrong clock stays beside its neighbours', async ({ browser }) => {
+    const future = START + 5000 * DAY
+    const page = await openWith(browser, {
+      wordRecords: [
+        wordRecord('own1', START),
+        wordRecord('ownFuture', future),
+        wordRecord('own2', START + 20),
+        wordRecord('own3', START + 40),
+      ],
+    })
+    const wordRecords = [wordRecord('other1', START + 30), wordRecord('otherFuture', future + 1), wordRecord('other2', START + 50)]
+    await merge(page, await makeBackup(browser, { wordRecords }))
+    const data = await readData(page)
+    expect(names(data.wordRecords)).toEqual(['own1', 'ownFuture', 'own2', 'other1', 'otherFuture', 'own3', 'other2'])
+    expect(data.wordRecords[4].timeStamp).toBe(future + 1)
+  })
+
   test('a deleted record can come back under its old id', async ({ browser }) => {
     // 6 and 9 were deleted a moment ago.
     const page = await openWith(browser, {
