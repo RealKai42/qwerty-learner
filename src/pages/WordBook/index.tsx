@@ -4,6 +4,7 @@ import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { hotkeyConfigAtom } from '@/store'
 import { WORD_BOOK_ID } from '@/store/wordBookAtom'
@@ -12,19 +13,17 @@ import { formatHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 
 export default function WordBookPage() {
   const { t } = useTranslation()
   const allEntries = useWordBook()
-  const navigate = useNavigate()
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleWordBook
   const { start, previous, goBack } = useListPractice()
 
   // Pronunciation and typing rules belong to a language, so each language is a list of its own.
   const { entries, languages, language, setSelectedLanguage } = useEntryLanguage(allEntries)
 
-  const close = () => navigate('/')
+  const close = useBackToPractice()
   useHotkeys('esc', (e) => {
     // The export menu closes itself on the same key.
     if (!e.defaultPrevented) close()

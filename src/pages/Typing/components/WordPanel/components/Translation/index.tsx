@@ -6,6 +6,9 @@ import { useAtomValue } from 'jotai'
 import { useCallback, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
+/** A part of speech after a meaning, such as (n.) or (n&vt.). It is shown, but not read aloud. */
+const PART_OF_SPEECH = /\s*\([a-z]+(?:&[a-z]+)*\.\)/g
+
 export type TranslationProps = {
   trans: string
   showTrans?: boolean
@@ -19,7 +22,7 @@ export default function Translation({ trans, showTrans = true, onMouseEnter, onM
   const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
   const isShowTransRead = window.speechSynthesis && pronunciationConfig.isTransRead
   const speechOptions = useMemo(() => ({ volume: pronunciationConfig.transVolume }), [pronunciationConfig.transVolume])
-  const { speak, speaking } = useSpeech(trans, speechOptions)
+  const { speak, speaking } = useSpeech(trans.replace(PART_OF_SPEECH, ''), speechOptions)
 
   const handleClickSoundIcon = useCallback(() => {
     speak(true)
@@ -29,7 +32,10 @@ export default function Translation({ trans, showTrans = true, onMouseEnter, onM
   return (
     <div className={`flex items-center justify-center  pb-4 pt-5`} onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave}>
       <span
-        className={`max-w-4xl text-center font-sans transition-colors duration-300 dark:text-white dark:text-opacity-80 ${
+        // A new meaning starts at its top.
+        key={trans}
+        // The meanings of a few words are longer than the window. The word has to stay on the page.
+        className={`max-h-[35vh] max-w-4xl overflow-y-auto text-center font-sans transition-colors duration-300 dark:text-white dark:text-opacity-80 ${
           isShowTransRead && 'pl-8'
         } ${isTextSelectable && 'select-text'}`}
         style={{ fontSize: fontSizeConfig.translateFont.toString() + 'px' }}

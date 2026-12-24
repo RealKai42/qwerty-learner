@@ -1,5 +1,6 @@
 import type { SavedPlace } from './dictPlaceAtom'
 import { allPlacesAtom, currentPlaceAtom, openChapterAtom } from './dictPlaceAtom'
+import { sentenceConfigAtom } from './sentenceAtom'
 import type { InterfaceLanguage } from '@/i18n'
 import i18n, { changeInterfaceLanguage } from '@/i18n'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -17,6 +18,7 @@ import {
   isKunreiShikiEnabledAtom,
   isOpenDarkModeAtom,
   isShowAnswerOnHoverAtom,
+  isShowExampleAtom,
   isShowPrevAndNextWordAtom,
   isTextSelectableAtom,
   keySoundsConfigAtom,
@@ -57,6 +59,8 @@ const SETTINGS = {
   wordDictationConfig: wordDictationConfigAtom,
   dailyReviewConfig: dailyReviewConfigAtom,
   hasSeenReviewIntro: hasSeenReviewIntroAtom,
+  isShowExample: isShowExampleAtom,
+  sentenceConfig: sentenceConfigAtom,
 } as unknown as Record<string, SettingAtom>
 const LANGUAGE_KEY = 'interfaceLanguage'
 

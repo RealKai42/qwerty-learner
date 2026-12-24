@@ -1,4 +1,5 @@
 build
 node_modules
 public/dicts
+examples/*.json
 stats.html

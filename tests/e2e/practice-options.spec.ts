@@ -247,3 +247,39 @@ test('Backspace never leaves the practice', async ({ page }) => {
   await expect.poll(() => page.evaluate(() => (window as Window & { __prevented?: boolean }).__prevented)).toBe(true)
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
+
+test.describe('part of speech in CET-4', () => {
+  test('every meaning has one, also in the built-in first chapter', async ({ page }) => {
+    const words: { name: string; trans: string[] }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8'))
+    expect(words.filter(({ trans }) => !trans.every((meaning) => / \([a-z]+(&[a-z]+)*\.\)$/.test(meaning)))).toEqual([])
+
+    await start(page, 'cancel')
+    await expect(page.getByText(words[0].trans.join('；'), { exact: true }).first()).toBeVisible()
+    await type(page, 'cancel')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+    await expect(page.getByText(words[1].trans.join('；'), { exact: true }).first()).toBeVisible()
+  })
+
+  test('is not read aloud with the meaning', async ({ page }) => {
+    await page.addInitScript(() => {
+      const spoken: string[] = []
+      ;(window as Window & { __spoken?: string[] }).__spoken = spoken
+      window.speechSynthesis.getVoices = () => [{ lang: 'zh-CN' } as SpeechSynthesisVoice]
+      // A made-up voice cannot be assigned to a real utterance.
+      window.SpeechSynthesisUtterance = class extends EventTarget {
+        constructor(public text: string) {
+          super()
+        }
+      } as unknown as typeof SpeechSynthesisUtterance
+      window.speechSynthesis.speak = (utterance) => void spoken.push(utterance.text)
+      const pronunciation = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+      localStorage.setItem('pronunciation', JSON.stringify({ ...pronunciation, isTransRead: true }))
+    })
+    await start(page, 'cancel')
+    await type(page, 'cancel')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+    await page.getByText('爆炸的； 极易引起争论的 (adj.)；炸药 (n.)', { exact: true }).locator('..').getByRole('button').click()
+    const spoken = () => page.evaluate(() => (window as Window & { __spoken?: string[] }).__spoken?.at(-1))
+    await expect.poll(spoken).toBe('爆炸的； 极易引起争论的；炸药')
+  })
+})

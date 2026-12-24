@@ -37,6 +37,7 @@ import { useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
 import { forgetInterruptedWord, keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import { formatHotkey, withHotkey } from '@/utils/hotkeys'
+import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
@@ -235,6 +236,21 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     wordState.inputWord.length >= wordState.displayWord.length &&
     wordState.letterStates.includes('wrong')
 
+  /** Whether the text is right as the next letter, by the same rules as a typed letter. */
+  const isNextLetter = (text: string) => {
+    const { displayWord, inputWord, isFinished, hasWrong, letterStates } = wordState
+    const expected = displayWord[inputWord.length]
+    if (isFinished || hasWrong || expected === undefined) return false
+    if (currentLanguage === 'romaji' && !letterStates.includes('wrong')) {
+      return matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), inputWord + text, isIgnoreCase) !== null
+    }
+    const isSame = (letter: string) => (isIgnoreCase ? text.toLowerCase() === letter.toLowerCase() : text === letter)
+    return isSame(expected) || (currentLanguage === 'en' && isSame(withoutAccent(expected)))
+  }
+
+  /** The letter that both started practice and was typed, until another letter follows. */
+  const startLetterRef = useRef<string>()
+
   const updateInput = useCallback(
     (updateAction: WordUpdateAction) => {
       switch (updateAction.type) {
@@ -322,7 +338,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       }
 
       // Curly quotes still complete don't / it's. Other IME text is not a mistake.
-      const value = straightenQuotes(action.value)
+      const text = straightenQuotes(action.value)
+      const value = readImePunctuation(text, wordState.displayWord[wordState.inputWord.length]) ?? text
       if (isImeText(value)) {
         const start = wordState.inputWord.length
         const expected = wordState.displayWord.slice(start, start + value.length)
@@ -338,6 +355,35 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     },
     [guardImeNoise, isIgnoreCase, showImeTipForAWhile, updateInput, wordState.displayWord, wordState.inputWord.length],
   )
+
+  const typeLetter = (action: WordUpdateAction) => {
+    const startLetter = startLetterRef.current
+    startLetterRef.current = undefined
+    if (action.type === 'add' && startLetter !== undefined && action.value === startLetter) {
+      // The key was only meant to start, and now the word is typed from its first letter.
+      if (!isNextLetter(action.value)) return
+      startLetterRef.current = startLetter
+    }
+    handleUpdateInput(action)
+  }
+
+  // "Press any key" is often answered with the word itself. Losing its first letter would make the second one a mistake.
+  const wasTypingRef = useRef(state.isTyping)
+  useLayoutEffect(() => {
+    const isStarting = state.isTyping && !wasTypingRef.current
+    wasTypingRef.current = state.isTyping
+    if (!isStarting) return
+    startLetterRef.current = undefined
+    if (!state.startKey || state.startKey === ' ') return
+    const text = straightenQuotes(state.startKey)
+    const letter = readImePunctuation(text, wordState.displayWord[wordState.inputWord.length]) ?? text
+    if (!isNextLetter(letter)) return
+    startLetterRef.current = state.startKey
+    setWordState((state) => {
+      state.inputWord = state.inputWord + letter
+    })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.isTyping])
 
   const handleHoverWord = useCallback((checked: boolean) => {
     setIsHoveringWord(checked)
@@ -600,7 +646,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
 
   return (
     <>
-      <InputHandler updateInput={handleUpdateInput} onImeText={showImeTipForAWhile} />
+      <InputHandler updateInput={typeLetter} onImeText={showImeTipForAWhile} />
       <div
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
         className="flex flex-col items-center justify-center pb-1 pt-4"

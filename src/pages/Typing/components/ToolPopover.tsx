@@ -12,11 +12,13 @@ type ToolPopoverProps = {
   label: string
   button: ReactNode
   isOn?: boolean
+  /** 'end' is for a button at the end of the toolbar, where a centered panel would leave the window. */
+  align?: 'center' | 'end'
   children: ReactNode
 }
 
 /** A toolbar button that opens a small panel of settings. */
-export default function ToolPopover({ label, button, isOn = false, children }: ToolPopoverProps) {
+export default function ToolPopover({ label, button, isOn = false, align = 'center', children }: ToolPopoverProps) {
   return (
     <Popover className="relative">
       {({ open, close }) => (
@@ -41,7 +43,11 @@ export default function ToolPopover({ label, button, isOn = false, children }: T
             leaveFrom="opacity-100 translate-y-0"
             leaveTo="opacity-0 -translate-y-1"
           >
-            <Popover.Panel role="dialog" aria-label={label} className="absolute left-1/2 top-full z-30 mt-1.5 -translate-x-1/2">
+            <Popover.Panel
+              role="dialog"
+              aria-label={label}
+              className={`absolute top-full z-30 mt-1.5 ${align === 'end' ? 'right-0' : 'left-1/2 -translate-x-1/2'}`}
+            >
               <div className={`${PANEL} w-72 select-none px-4 py-1.5`}>{children}</div>
             </Popover.Panel>
           </Transition>

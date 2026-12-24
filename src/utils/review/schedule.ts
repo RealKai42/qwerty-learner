@@ -46,7 +46,7 @@ export function getScheduleKey(language: LanguageType, word: string): string {
 /** The schedule of a word after one more practice record. */
 export function addRecord(
   old: WordSchedule | undefined,
-  { word, dict, timeStamp, wrongCount, isPeeked }: IWordRecord,
+  { word, dict, timeStamp, wrongCount, isPeeked }: Pick<IWordRecord, 'word' | 'dict' | 'timeStamp' | 'wrongCount' | 'isPeeked'>,
   language: LanguageType,
 ): WordSchedule {
   const day = toDay(new Date(timeStamp * 1000))

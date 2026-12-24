@@ -1,0 +1,56 @@
+import { MENU_ITEM, PANEL, TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
+import type { SentenceHint } from '@/store/sentenceAtom'
+import { SENTENCE_HINTS, sentenceConfigAtom } from '@/store/sentenceAtom'
+import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
+import { useAtom } from 'jotai'
+import { useTranslation } from 'react-i18next'
+import IconCheck from '~icons/tabler/check'
+import IconEye from '~icons/tabler/eye'
+
+/** How much of the sentence is in view. */
+export default function HintSwitcher() {
+  const { t } = useTranslation()
+  const [{ hint }, setConfig] = useAtom(sentenceConfigAtom)
+  const label = t('sentence.hint.button', { name: t(`sentence.hint.${hint}`) })
+
+  return (
+    <DropdownMenu.Root>
+      <DropdownMenu.Trigger
+        className={`${TOOL_BUTTON} ${
+          hint === 'auto' ? TOOL_OFF : TOOL_ON
+        } data-[state=open]:bg-gray-100 dark:data-[state=open]:bg-gray-800`}
+        aria-label={label}
+        title={label}
+      >
+        <IconEye className={TOOL_ICON} />
+        <span className={TOOL_LABEL}>{label}</span>
+      </DropdownMenu.Trigger>
+      <DropdownMenu.Portal>
+        <DropdownMenu.Content
+          align="end"
+          sideOffset={6}
+          aria-label={t('sentence.hint.label')}
+          className={`${PANEL} z-40 w-72 p-1.5`}
+          // Focus on the button would take the next Space from the sentence.
+          onCloseAutoFocus={(e) => e.preventDefault()}
+        >
+          <DropdownMenu.RadioGroup value={hint} onValueChange={(value) => setConfig((old) => ({ ...old, hint: value as SentenceHint }))}>
+            {SENTENCE_HINTS.map((value) => (
+              <DropdownMenu.RadioItem key={value} value={value} className={`${MENU_ITEM} !h-auto py-2`}>
+                <span className="flex-1">
+                  <span className="block font-medium text-gray-900 dark:text-gray-100">{t(`sentence.hint.${value}`)}</span>
+                  <span className="block text-[13px] leading-snug text-gray-500 dark:text-gray-400">
+                    {t(`sentence.hint.${value}Detail`)}
+                  </span>
+                </span>
+                <DropdownMenu.ItemIndicator>
+                  <IconCheck className="h-4 w-4 text-indigo-600 dark:text-indigo-300" />
+                </DropdownMenu.ItemIndicator>
+              </DropdownMenu.RadioItem>
+            ))}
+          </DropdownMenu.RadioGroup>
+        </DropdownMenu.Content>
+      </DropdownMenu.Portal>
+    </DropdownMenu.Root>
+  )
+}

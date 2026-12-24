@@ -1,4 +1,5 @@
-import type { Word } from '@/typings'
+import { idDictionaryMap } from '@/resources/dictionary'
+import type { Word, WordExamples } from '@/typings'
 
 // Some dictionaries store trans as one string, or leave it out.
 export function toTransList(trans: unknown): string[] {
@@ -7,11 +8,23 @@ export function toTransList(trans: unknown): string[] {
   return [String(trans)]
 }
 
-export async function wordListFetcher(url: string): Promise<Word[]> {
+async function fetchJson<T>(url: string): Promise<T> {
   const URL_PREFIX: string = REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''
 
   const response = await fetch(URL_PREFIX + url)
   if (!response.ok) throw new Error(`Failed to load ${url}: ${response.status}`)
-  const words: Word[] = await response.json()
+  return response.json()
+}
+
+/** The example sentences of a dictionary. The build makes these files, see examples/README.md. */
+export function getExampleUrl(dictId: string): string | undefined {
+  if (idDictionaryMap[dictId]?.language !== 'en' || EXAMPLES.without.includes(dictId)) return undefined
+  return `/examples/${encodeURIComponent(dictId)}.${EXAMPLES.version}.json`
+}
+
+export const examplesFetcher = (url: string) => fetchJson<WordExamples>(url)
+
+export async function wordListFetcher(url: string): Promise<Word[]> {
+  const words = await fetchJson<Word[]>(url)
   return words.map((word) => ({ ...word, trans: toTransList(word.trans) }))
 }

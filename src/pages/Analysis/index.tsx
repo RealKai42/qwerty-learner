@@ -6,24 +6,23 @@ import WordsSection from './components/WordsSection'
 import { useStats } from './hooks/useStats'
 import styles from './index.module.css'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { isOpenDarkModeAtom } from '@/store'
 import { toDay } from '@/utils/review/schedule'
 import { useSetAtom } from 'jotai'
-import { useCallback, useState } from 'react'
+import { useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 
 const GROUPS = ['words', 'practice', 'speed', 'keyboard'] as const
 
 export default function Analysis() {
   const { t } = useTranslation()
-  const navigate = useNavigate()
   const setIsOpenDarkMode = useSetAtom(isOpenDarkModeAtom)
   const stats = useStats()
   const [today] = useState(() => toDay(new Date()))
 
-  const onBack = useCallback(() => navigate('/'), [navigate])
+  const onBack = useBackToPractice()
   useHotkeys('ctrl+d', () => setIsOpenDarkMode((old) => !old), { enableOnFormTags: true, preventDefault: true })
   useHotkeys('esc', onBack, { preventDefault: true })
   // Enter also presses the button that has the focus, and is easily pressed after a day is chosen in the calendar.

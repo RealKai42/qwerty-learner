@@ -3,7 +3,7 @@ import { readHistory } from '@/components/Donation/store'
 import { OUTLINE_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import type { BackupInfo } from '@/store/backupInfoAtom'
 import { backupInfoAtom, readBackupInfo } from '@/store/backupInfoAtom'
-import { db } from '@/utils/db'
+import { countRecords } from '@/utils/db/count'
 import { exportDatabase } from '@/utils/db/data-export'
 import dayjs from 'dayjs'
 import { useSetAtom } from 'jotai'
@@ -38,7 +38,7 @@ function isInvitationDay(history: Parameters<typeof chooseInvite>[2], now: numbe
 }
 
 /** One quiet line below the results. It never comes on a day that can have an invitation to donate. */
-export default function BackupReminder() {
+export default function BackupReminder({ className = 'mt-6 justify-center pr-4' }: { className?: string }) {
   const { t } = useTranslation()
   const setBackupInfo = useSetAtom(backupInfoAtom)
   const [count, setCount] = useState<number>()
@@ -48,8 +48,7 @@ export default function BackupReminder() {
     let isGone = false
     const now = Date.now()
     if (isInvitationDay(readHistory(), now)) return
-    db.wordRecords
-      .count()
+    countRecords()
       .then((total) => {
         if (!isGone && isBackupDue(total, readBackupInfo(), now)) setCount(total)
       })
@@ -74,10 +73,7 @@ export default function BackupReminder() {
 
   const Icon = status === 'saved' ? IconCircleCheck : IconDeviceFloppy
   return (
-    <div
-      role="status"
-      className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 pr-4 text-sm text-gray-500 dark:text-gray-400"
-    >
+    <div role="status" className={`flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-gray-500 dark:text-gray-400 ${className}`}>
       <Icon className="h-[18px] w-[18px] shrink-0" />
       <span>
         {status === 'saved'

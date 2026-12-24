@@ -9,7 +9,7 @@ import { useAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import { useContext, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 import IconBell from '~icons/tabler/bell'
 import IconCheck from '~icons/tabler/check'
 import IconKnown from '~icons/tabler/circle-check'
@@ -27,6 +27,7 @@ export default function MoreMenu() {
   const nextLanguage =
     i18n.language === 'en' ? ({ id: 'zh', label: '切换为中文' } as const) : ({ id: 'en', label: 'Switch to English' } as const)
   const navigate = useNavigate()
+  const { pathname } = useLocation()
   const { dispatch } = useContext(TypingContext) ?? {}
   const [keySoundsConfig, setKeySoundsConfig] = useAtom(keySoundsConfigAtom)
   const [hintSoundsConfig, setHintSoundsConfig] = useAtom(hintSoundsConfigAtom)
@@ -71,7 +72,7 @@ export default function MoreMenu() {
             />
             <ToggleItem label={t('header.darkMode')} icon={IconMoon} checked={isOpenDarkMode} onChange={setIsOpenDarkMode} />
             <DropdownMenu.Separator className="mx-2.5 my-1.5 h-px bg-gray-200 dark:bg-gray-700" />
-            <DropdownMenu.Item className={MENU_ITEM} onSelect={() => navigate('/known-words')}>
+            <DropdownMenu.Item className={MENU_ITEM} onSelect={() => navigate('/known-words', { state: { from: pathname } })}>
               <IconKnown className="h-4 w-4 text-gray-500 dark:text-gray-400" />
               {t('knownWords.title')}
             </DropdownMenu.Item>

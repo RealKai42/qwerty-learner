@@ -3,7 +3,7 @@ import PageErrorBoundary from './components/PageErrorBoundary'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
-import { AboutPage, AnalysisPage, EnglishAboutPage, ErrorBookPage, GalleryPage, KnownWordsPage, WordBookPage } from './pages'
+import { AboutPage, AnalysisPage, EnglishAboutPage, ErrorBookPage, GalleryPage, KnownWordsPage, SentencePage, WordBookPage } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { loadPolyfills } from './utils/polyfills'
@@ -47,6 +47,7 @@ function Root() {
               ) : (
                 <>
                   <Route index element={<TypingPage />} />
+                  <Route path="/sentences" element={<SentencePage />} />
                   <Route path="/gallery" element={<GalleryPage />} />
                   <Route path="/analysis" element={<AnalysisPage />} />
                   <Route path="/error-book" element={<ErrorBookPage />} />

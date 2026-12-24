@@ -4,6 +4,7 @@ import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
 import SkippedNote from '../SkippedNote'
+import Example from './components/Example'
 import KeyboardNotice from './components/KeyboardNotice'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
@@ -17,6 +18,7 @@ import {
   activeDictationConfigAtom,
   currentDictInfoAtom,
   isReviewModeAtom,
+  isShowExampleAtom,
   isShowPrevAndNextWordAtom,
   loopWordConfigAtom,
   reviewModeInfoAtom,
@@ -24,7 +26,7 @@ import {
 import type { Word, WordWithIndex } from '@/typings'
 import { removeKnownWord } from '@/utils/db/known-words'
 import { usesTextArea } from '@/utils/inputMethod'
-import { useAtomValue, useSetAtom } from 'jotai'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -132,6 +134,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
     // The word was saved in the background. The user may have gone on by now.
     if (word === currentWord) onSkipWord('next')
     setMarked({ word, index, words })
+    setIsExampleJustHidden(false)
   }
 
   const undoMarked = async () => {
@@ -139,6 +142,20 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
     setMarked(undefined)
     await removeKnownWord(marked.word, currentLanguage)
     if (marked.words === words && index === marked.index + 1) onSkipWord('prev')
+  }
+
+  const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
+  const [isExampleJustHidden, setIsExampleJustHidden] = useState(false)
+  useEffect(() => {
+    if (!isExampleJustHidden) return
+    const timer = window.setTimeout(() => setIsExampleJustHidden(false), UNDO_DURATION)
+    return () => window.clearTimeout(timer)
+  }, [isExampleJustHidden])
+
+  const toggleExample = (isShown: boolean) => {
+    setIsShowExample(isShown)
+    setIsExampleJustHidden(!isShown)
+    setMarked(undefined)
   }
 
   // Without a keyboard, people still read through the words with the arrows, unless dictation hides them.
@@ -164,7 +181,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
-      <div className="flex h-20 w-full shrink-0 grow-0 justify-between px-6 pt-5 lg:px-10">
+      <div className="flex h-20 w-full shrink-0 grow-0 justify-between pl-16 pr-6 pt-5 lg:pl-24 lg:pr-10">
         {isShowPrevAndNextWord && state.isTyping && (
           <>
             <PrevAndNextWord type="prev" />
@@ -185,7 +202,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
                 </div>
               </div>
             )}
-            <div className="relative max-w-full px-12">
+            <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
               <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
               <Translation
                 trans={currentWord.trans.join('；')}
@@ -193,6 +210,15 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
                 onMouseEnter={() => handleShowTranslation(true)}
                 onMouseLeave={() => handleShowTranslation(false)}
               />
+              {isShowExample && (
+                <Example
+                  word={currentWord}
+                  words={words}
+                  showTrans={shouldShowTranslation}
+                  isWordHidden={isDictation}
+                  onHide={() => toggleExample(false)}
+                />
+              )}
             </div>
           </div>
         )}
@@ -204,7 +230,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
           </button>
         )}
         {/* The next word at the top can be long, so the notes for the start are down here. */}
-        {index === 0 && !state.isShowSkip && !marked && (
+        {index === 0 && !state.isShowSkip && !marked && !isExampleJustHidden && (
           <>
             {!isWaitingForKeyboard && <ReviewNote className="px-6 text-center" />}
             {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
@@ -212,6 +238,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
         )}
         <div role="status" className="z-20">
           {marked && <UndoToast text={t('knownWords.added', { word: marked.word.name })} onUndo={undoMarked} />}
+          {isExampleJustHidden && <UndoToast text={t('example.hidden')} onUndo={() => toggleExample(true)} />}
         </div>
       </div>
       <Progress className={`mb-6 mt-auto ${state.isTyping ? 'opacity-100' : 'opacity-0'}`} />

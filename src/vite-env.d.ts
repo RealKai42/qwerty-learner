@@ -4,3 +4,5 @@ declare const LATEST_COMMIT_HASH: string
 declare const GITHUB_STARS: string
 declare module 'react-app-polyfill/stable'
 declare module 'regenerator-runtime/runtime'
+/** The version in the names of the example files, and the English dictionaries without any example. */
+declare const EXAMPLES: { version: string; without: string[] }
