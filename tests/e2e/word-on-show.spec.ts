@@ -81,7 +81,7 @@ test('a review does not start again after its first word is on show', async ({ p
   await useRandomOrder(page)
   await openWithMistakes(page, '/gallery')
   await page
-    .getByRole('button', { name: /^CET-4 大学/ })
+    .getByRole('button', { name: /^CET-4 四级/ })
     .first()
     .click()
   await page.getByRole('radio', { name: '错题复习' }).click()

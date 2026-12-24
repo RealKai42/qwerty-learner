@@ -92,7 +92,7 @@
     {
         "name": "Boosting",
         "trans": [
-            "Boosting（一种模型训练加速方式）"
+            "Boosting（提升，一种集成学习方法）"
         ]
     },
     {
@@ -884,7 +884,7 @@
     {
         "name": "Aberration-Corrected",
         "trans": [
-            "像差矫正"
+            "像差校正"
         ]
     },
     {
@@ -908,7 +908,7 @@
     {
         "name": "Admet Evaluation",
         "trans": [
-            "毒性评估"
+            "ADMET 评估（吸收、分布、代谢、排泄和毒性）"
         ]
     },
     {
@@ -956,7 +956,7 @@
     {
         "name": "Automating Synthetic Planning",
         "trans": [
-            "自动化综合规划"
+            "自动化合成规划"
         ]
     },
     {
@@ -1070,7 +1070,7 @@
     {
         "name": "Bit Collisions",
         "trans": [
-            "字节碰撞/冲突"
+            "比特碰撞/冲突"
         ]
     },
     {
@@ -1214,7 +1214,7 @@
     {
         "name": "Complex Data",
         "trans": [
-            "复合数据"
+            "复杂数据"
         ]
     },
     {
@@ -1268,7 +1268,7 @@
     {
         "name": "Core-Loss Spectrum",
         "trans": [
-            "（电子能量损失谱中的）高能区域"
+            "芯损失谱"
         ]
     },
     {
@@ -1340,7 +1340,7 @@
     {
         "name": "Data Curation",
         "trans": [
-            "数据监管"
+            "数据整理"
         ]
     },
     {
@@ -1352,7 +1352,7 @@
     {
         "name": "Data Dredging",
         "trans": [
-            "数据挖掘"
+            "数据捕捞；数据疏浚"
         ]
     },
     {
@@ -1604,13 +1604,13 @@
     {
         "name": "Energy Derivatives",
         "trans": [
-            "能源衍生品"
+            "能量导数"
         ]
     },
     {
         "name": "Energy Potentials",
         "trans": [
-            "能量潜力"
+            "能量势"
         ]
     },
     {
@@ -1658,7 +1658,7 @@
     {
         "name": "Excited-State Potentials",
         "trans": [
-            "激发态能量"
+            "激发态势能"
         ]
     },
     {
@@ -1778,7 +1778,7 @@
     {
         "name": "Findable",
         "trans": [
-            "Accessible"
+            "可查找"
         ]
     },
     {
@@ -1832,7 +1832,7 @@
     {
         "name": "Garbage In",
         "trans": [
-            "Garbage Out"
+            "垃圾进（，垃圾出）"
         ]
     },
     {
@@ -1910,7 +1910,7 @@
     {
         "name": "Graph-Based",
         "trans": [
-            "基于图形"
+            "基于图的"
         ]
     },
     {
@@ -2036,7 +2036,7 @@
     {
         "name": "Homogenization",
         "trans": [
-            "同质化"
+            "均匀化"
         ]
     },
     {
@@ -2076,7 +2076,7 @@
         ]
     },
     {
-        "name": "Hyperparameter Opimization",
+        "name": "Hyperparameter Optimization",
         "trans": [
             "超参数优化"
         ]
@@ -2360,7 +2360,7 @@
     {
         "name": "Local Recurrent",
         "trans": [
-            "本地卷积"
+            "局部循环"
         ]
     },
     {
@@ -2846,7 +2846,7 @@
     {
         "name": "Predicted Label",
         "trans": [
-            "预测值"
+            "预测标签"
         ]
     },
     {

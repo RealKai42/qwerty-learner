@@ -10,9 +10,34 @@ const root = path.join(__dirname, '..')
 const entries = listDictionaries()
 
 const errors = []
-const urlById = new Map()
 
-entries.forEach(({ id, url, length, chapterLengths }) => {
+const PLACEHOLDER = /^(?:not found|undefined|null|n\/a|无|-+)$/i
+const MARKUP = /&(?:amp|lt|gt|quot|nbsp|#\d+);|\ufffd|https?:\/\/|<(?:br|p|div|span)\b/i
+/** Whether a meaning is given twice in a row, as machine translations do. */
+const hasRepeat = (text) =>
+  text.split(/[，,、；;]/).some((part, index, parts) => /[\u4e00-\u9fff]/.test(part) && part.trim() === parts[index - 1]?.trim())
+
+const checkContent = (position, { id, languageCategory }, { name, trans, usphone, ukphone }) => {
+  if (name !== name.trim()) errors.push(`${position} has a space at the start or end of its name`)
+  const texts = [trans].flat().filter((text) => typeof text === 'string')
+  const text = texts.join('\n').trim()
+  // The kana are practiced without a meaning.
+  const isKana = ['japanese-hiragana', 'japanese-katakana'].includes(id)
+  // "Null" is a word in German.
+  if (!isKana && (!text || (PLACEHOLDER.test(text) && name !== 'zero'))) errors.push(`${position} has no definition`)
+  if (languageCategory !== 'code' && MARKUP.test(text)) errors.push(`${position} has markup or a link in its definition`)
+  ;[usphone, ukphone].forEach((phonetic) => {
+    if (phonetic?.length > 5 && phonetic.toLowerCase() === name.toLowerCase()) errors.push(`${position} has its spelling as its phonetic`)
+  })
+  if (texts.some(hasRepeat)) errors.push(`${position} has a meaning twice in a row`)
+}
+
+const urlById = new Map()
+const namesById = new Map()
+const spellingsById = new Map()
+
+entries.forEach((entry) => {
+  const { id, url, length, chapterLengths } = entry
   // A dictionary that is listed twice is also counted twice.
   if (urlById.has(id)) errors.push(`${id}: the id is listed twice`)
   urlById.set(id, url)
@@ -29,6 +54,8 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
     return
   }
 
+  namesById.set(id, new Set(words.map((word) => word?.name)))
+  spellingsById.set(id, new Set(words.map((word) => JSON.stringify([word?.name, word?.notation]))))
   if (words.length !== length) errors.push(`${id}: length is ${length}, but ${url} has ${words.length} words`)
   if (chapterLengths) {
     const total = chapterLengths.reduce((sum, chapterLength) => sum + chapterLength, 0)
@@ -37,6 +64,9 @@ entries.forEach(({ id, url, length, chapterLengths }) => {
   words.forEach((word, index) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
+    else checkContent(position, entry, word)
+    // The practice page shows these as they are, so a definition must not end up here.
+    if (/[\u4e00-\u9fff]/.test(`${word?.usphone ?? ''}${word?.ukphone ?? ''}`)) errors.push(`${position} has Chinese text as its phonetic`)
   })
 })
 
@@ -89,6 +119,27 @@ const loadResource = (name) => {
   return compiled.exports
 }
 
+// Practice records find a corrected word under its new spelling. The old one must be gone, or its records would move too.
+Object.entries(loadResource('renamedWords.ts').renamedWords).forEach(([id, renames]) => {
+  const names = namesById.get(id)
+  if (!names) errors.push(`renamed words: no dictionary has the id ${id}`)
+  else {
+    Object.entries(renames).forEach(([oldName, name]) => {
+      if (names.has(oldName)) errors.push(`renamed words: ${id} still has ${oldName}`)
+      if (!names.has(name)) errors.push(`renamed words: ${id} does not have ${name}`)
+    })
+  }
+})
+
+// The same for the notations.
+Object.entries(loadResource('renamedNotations.ts').renamedNotations).forEach(([id, rows]) => {
+  const words = spellingsById.get(id) ?? new Set()
+  rows.forEach(([name, notation, newName, newNotation]) => {
+    if (words.has(JSON.stringify([name, notation]))) errors.push(`renamed notations: ${id} still has ${notation}`)
+    if (!words.has(JSON.stringify([newName, newNotation]))) errors.push(`renamed notations: ${id} does not have ${newNotation}`)
+  })
+})
+
 // The search aliases only name dictionaries, tags and categories that exist.
 loadResource('dictionaryAliases.ts').dictionaryAliases.forEach(({ words, ids = [], tags = [], categories = [], text }) => {
   const report = (kind, value) => errors.push(`search alias ${words[0]}: no dictionary has the ${kind} ${value}`)
@@ -99,12 +150,13 @@ loadResource('dictionaryAliases.ts').dictionaryAliases.forEach(({ words, ids = [
 })
 
 // The shelves of the gallery name every dictionary at most once. One that is missing there goes to a shelf by its tags.
+const shelves = loadResource('dictionaryShelves.ts')
 const shelfTexts = JSON.parse(fs.readFileSync(path.join(root, 'src', 'locales', 'en', 'dictionaries.json'), 'utf-8')).shelves
 const checkShelfText = (text) => {
   if (text && /[\u4e00-\u9fff]/.test(text) && !shelfTexts[text.replace(/\d+/g, '{n}')]) errors.push(`shelves: no English text for ${text}`)
 }
 const shelvedIds = new Set()
-loadResource('dictionaryShelves.ts').dictionaryTabs.forEach((tab) => {
+shelves.dictionaryTabs.forEach((tab) => {
   checkShelfText(tab.name)
   tab.shelves.forEach((shelf) => {
     checkShelfText(shelf.name)
@@ -120,6 +172,11 @@ loadResource('dictionaryShelves.ts').dictionaryTabs.forEach((tab) => {
       })
     })
   })
+})
+
+Object.entries(shelves.supersededDictionaries).forEach((ids) => {
+  ids.filter((id) => !urlById.has(id)).forEach((id) => errors.push(`superseded dictionaries: no dictionary has the id ${id}`))
+  if (ids[1] in shelves.supersededDictionaries) errors.push(`superseded dictionaries: ${ids[1]} is one itself`)
 })
 
 if (entries.length === 0) errors.push('no dictionaries found')

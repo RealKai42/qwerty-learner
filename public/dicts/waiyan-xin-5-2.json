@@ -2,883 +2,1161 @@
   {
     "name": "still",
     "trans": [
-      "adv.还，ren然"
-    ]
+      "还，仍然"
+    ],
+    "usphone": "stɪl",
+    "ukphone": "stɪl"
   },
   {
     "name": "programme",
     "trans": [
-      "adv.（电视或广播）节目"
-    ]
+      "（电视或广播）节目"
+    ],
+    "usphone": "ˈproʊɡræm",
+    "ukphone": "ˈprəʊɡræm"
   },
   {
     "name": "lady",
     "trans": [
-      "adv.女士，夫人"
-    ]
+      "女士，夫人"
+    ],
+    "usphone": "ˈleɪdi",
+    "ukphone": "ˈleɪdi"
   },
   {
     "name": "life",
     "trans": [
-      "adv.生活"
-    ]
+      "生活"
+    ],
+    "usphone": "laɪf",
+    "ukphone": "laɪf"
   },
   {
     "name": "different",
     "trans": [
-      "adv.不同的"
-    ]
+      "不同的"
+    ],
+    "usphone": "ˈdɪfrənt",
+    "ukphone": "ˈdɪfrənt"
   },
   {
     "name": "ago",
     "trans": [
-      "adv.以前"
-    ]
+      "以前"
+    ],
+    "usphone": "əˈɡoʊ",
+    "ukphone": "əˈɡəʊ"
   },
   {
     "name": "interviewer",
     "trans": [
-      "adv.采访者"
-    ]
+      "采访者"
+    ],
+    "usphone": "ˈɪntərvjuːər",
+    "ukphone": "ˈɪntəvjuːə"
   },
   {
     "name": "enough",
     "trans": [
-      "adv.足够的"
-    ]
+      "足够的"
+    ],
+    "usphone": "ɪˈnʌf",
+    "ukphone": "ɪˈnʌf"
   },
   {
     "name": "television",
     "trans": [
-      "adv.电视机"
-    ]
+      "电视机"
+    ],
+    "usphone": "ˈtelɪvɪʒn",
+    "ukphone": "ˈtelɪvɪʒn"
   },
   {
     "name": "grandchildren",
     "trans": [
-      "adv.外孙子，外孙女"
+      "（外）孙子，（外）孙女"
     ]
   },
   {
     "name": "change",
     "trans": [
-      "adv.改变，变化"
-    ]
+      "改变，变化"
+    ],
+    "usphone": "tʃeɪndʒ",
+    "ukphone": "tʃeɪndʒ"
   },
   {
     "name": "night",
     "trans": [
-      "adv.夜晚，夜间"
-    ]
+      "夜晚，夜间"
+    ],
+    "usphone": "naɪt",
+    "ukphone": "naɪt"
   },
   {
     "name": "work",
     "trans": [
-      "adv.工作，劳动，干活"
-    ]
+      "工作，劳动，干活"
+    ],
+    "usphone": "wɜːrk",
+    "ukphone": "wɜːk"
   },
   {
     "name": "field",
     "trans": [
-      "adv.田地"
-    ]
+      "田地"
+    ],
+    "usphone": "fiːld",
+    "ukphone": "fiːld"
   },
   {
     "name": "fire",
     "trans": [
-      "adv.火，炉火"
-    ]
+      "火，炉火"
+    ],
+    "usphone": "ˈfaɪər",
+    "ukphone": "ˈfaɪə"
   },
   {
     "name": "or",
     "trans": [
-      "adv.（用于否定句中，也不，也没"
-    ]
+      "（用于否定句中）也不，也没"
+    ],
+    "usphone": "ɔr",
+    "ukphone": "ɔː"
   },
   {
     "name": "radio",
     "trans": [
-      "adv.收音机"
-    ]
+      "收音机"
+    ],
+    "usphone": "ˈreɪdioʊ",
+    "ukphone": "ˈreɪdiəʊ"
   },
   {
     "name": "telephone",
     "trans": [
-      "adv.电话"
-    ]
+      "电话"
+    ],
+    "usphone": "ˈtelɪfoʊn",
+    "ukphone": "ˈtelɪfəʊn"
   },
   {
-    "name": "couldn't=could not",
+    "name": "couldn't",
     "trans": [
-      "adv.不能"
+      "不能（= could not）"
     ]
   },
   {
     "name": "write",
     "trans": [
-      "adv.写"
-    ]
+      "写"
+    ],
+    "usphone": "raɪt",
+    "ukphone": "raɪt"
   },
   {
     "name": "hope",
     "trans": [
-      "adv.希望"
-    ]
+      "希望"
+    ],
+    "usphone": "hoʊp",
+    "ukphone": "həʊp"
   },
   {
     "name": "learnt",
     "trans": [
-      "adv.（learn的过去式）学习"
-    ]
+      "（learn的过去式）学习"
+    ],
+    "usphone": "lɜːrnt",
+    "ukphone": "lɜːnt"
   },
   {
     "name": "taught",
     "trans": [
-      "adv.（teach）的过去式教，讲授"
-    ]
+      "（teach）的过去式教，讲授"
+    ],
+    "usphone": "tɔːt",
+    "ukphone": "tɔːt"
   },
   {
     "name": "language",
     "trans": [
-      "adv.语言"
-    ]
+      "语言"
+    ],
+    "usphone": "ˈlæŋɡwɪdʒ",
+    "ukphone": "ˈlæŋɡwɪdʒ"
   },
   {
     "name": "wrote",
     "trans": [
-      "adv.（write的过去式）写"
-    ]
+      "（write的过去式）写"
+    ],
+    "usphone": "roʊt",
+    "ukphone": "rəʊt"
   },
   {
     "name": "dancer",
     "trans": [
-      "adv.舞蹈演员"
-    ]
+      "舞蹈演员"
+    ],
+    "usphone": "ˈdænsər",
+    "ukphone": "ˈdɑːnsə"
   },
   {
     "name": "foreign",
     "trans": [
-      "adv.外国的"
-    ]
+      "外国的"
+    ],
+    "usphone": "ˈfɔːrən",
+    "ukphone": "ˈfɒrən"
   },
   {
     "name": "studied",
     "trans": [
-      "adv.（study的过去式）学习"
-    ]
+      "（study的过去式）学习"
+    ],
+    "usphone": "ˈstʌdid",
+    "ukphone": "ˈstʌdid"
   },
   {
     "name": "hard",
     "trans": [
-      "adv.努力的"
-    ]
+      "努力的"
+    ],
+    "usphone": "hɑːrd",
+    "ukphone": "hɑːd"
   },
   {
     "name": "hamburger",
     "trans": [
-      "adv.汉堡包"
-    ]
+      "汉堡包"
+    ],
+    "usphone": "ˈhæmbɜːrɡər",
+    "ukphone": "ˈhæmbɜːɡə"
   },
   {
     "name": "English",
     "trans": [
-      "adv.英国（式）的"
-    ]
+      "英国（式）的"
+    ],
+    "usphone": "ˈɪŋɡlɪʃ",
+    "ukphone": "ˈɪŋɡlɪʃ"
   },
   {
     "name": "breakfast",
     "trans": [
-      "adv.早餐，早饭"
-    ]
+      "早餐，早饭"
+    ],
+    "usphone": "ˈbrekfəst",
+    "ukphone": "ˈbrekfəst"
   },
   {
     "name": "lunch",
     "trans": [
-      "adv.午餐，午饭"
-    ]
+      "午餐，午饭"
+    ],
+    "usphone": "lʌntʃ",
+    "ukphone": "lʌntʃ"
   },
   {
     "name": "sandwich",
     "trans": [
-      "adv.三明治"
-    ]
+      "三明治"
+    ],
+    "usphone": "ˈsænwɪtʃ",
+    "ukphone": "ˈsænwɪtʃ"
   },
   {
     "name": "fish and chips",
     "trans": [
-      "adv.炸鱼加炸薯条"
-    ]
+      "炸鱼加炸薯条"
+    ],
+    "usphone": "ˌfɪʃ ən ˈtʃɪps",
+    "ukphone": "ˌfɪʃ ən ˈtʃɪps"
   },
   {
     "name": "traditional",
     "trans": [
-      "adv.传统的"
-    ]
+      "传统的"
+    ],
+    "usphone": "trəˈdɪʃənl",
+    "ukphone": "trəˈdɪʃənl"
   },
   {
     "name": "dish",
     "trans": [
-      "adv.食品，菜肴"
-    ]
+      "食品，菜肴"
+    ],
+    "usphone": "dɪʃ",
+    "ukphone": "dɪʃ"
   },
   {
     "name": "very much",
     "trans": [
-      "adv.很，非常"
-    ]
+      "很，非常"
+    ],
+    "usphone": "ˈveri mʌtʃ",
+    "ukphone": "ˈveri mʌtʃ"
   },
   {
     "name": "gave",
     "trans": [
-      "adv.（give的过去式）给"
-    ]
+      "（give的过去式）给"
+    ],
+    "usphone": "ɡev",
+    "ukphone": "ɡeɪv"
   },
   {
     "name": "tonight",
     "trans": [
-      "adv.今夜，今晚"
-    ]
+      "今夜，今晚"
+    ],
+    "usphone": "təˈnaɪt",
+    "ukphone": "təˈnaɪt"
   },
   {
     "name": "library",
     "trans": [
-      "adv.图书馆"
-    ]
+      "图书馆"
+    ],
+    "usphone": "ˈlaɪbreri",
+    "ukphone": "ˈlaɪbrəri"
   },
   {
     "name": "student",
     "trans": [
-      "adv.学生"
-    ]
+      "学生"
+    ],
+    "usphone": "ˈstuːdnt",
+    "ukphone": "ˈstjuːdnt"
   },
   {
     "name": "sent",
     "trans": [
-      "adv.（send的过去式）发送，寄"
+      "（send的过去式）发送，寄"
     ]
   },
   {
     "name": "CD",
     "trans": [
-      "adv.激光唱片，光盘"
-    ]
+      "激光唱片，光盘"
+    ],
+    "usphone": "ˌsiː ˈdiː",
+    "ukphone": "ˌsiː ˈdiː"
   },
   {
     "name": "idea",
     "trans": [
-      "adv.主意，想法"
-    ]
+      "主意，想法"
+    ],
+    "usphone": "aɪˈdiːə",
+    "ukphone": "aɪˈdɪə"
   },
   {
     "name": "put",
     "trans": [
-      "adv.放，安放"
-    ]
+      "放，安放"
+    ],
+    "usphone": "pʊt",
+    "ukphone": "pʊt"
   },
   {
     "name": "shelf",
     "trans": [
-      "adv.架子"
-    ]
+      "架子"
+    ],
+    "usphone": "ʃelf",
+    "ukphone": "ʃelf"
   },
   {
     "name": "heavy",
     "trans": [
-      "adv.重的，沉的"
-    ]
+      "重的，沉的"
+    ],
+    "usphone": "ˈhevi",
+    "ukphone": "ˈhevi"
   },
   {
     "name": "dictionary",
     "trans": [
-      "adv.词典，字典"
-    ]
+      "词典，字典"
+    ],
+    "usphone": "ˈdɪkʃəneri",
+    "ukphone": "ˈdɪkʃənri"
   },
   {
     "name": "card",
     "trans": [
-      "adv.卡片"
-    ]
+      "卡片"
+    ],
+    "usphone": "kɑːrd",
+    "ukphone": "kɑːd"
   },
   {
     "name": "library card",
     "trans": [
-      "adv.图书卡，借书证"
-    ]
+      "图书卡，借书证"
+    ],
+    "usphone": "ˈlaɪˌbrɛri kɑrd",
+    "ukphone": "ˈlaɪbrəri kɑːd"
   },
   {
     "name": "ask",
     "trans": [
-      "adv.邀请"
-    ]
+      "邀请"
+    ],
+    "usphone": "æsk",
+    "ukphone": "ɑːsk"
   },
   {
     "name": "wrong",
     "trans": [
-      "adv.错误的"
-    ]
+      "错误的"
+    ],
+    "usphone": "rɔːŋ",
+    "ukphone": "rɒŋ"
   },
   {
     "name": "dear",
     "trans": [
-      "adv.哎呀"
-    ]
+      "哎呀"
+    ],
+    "usphone": "dɪr",
+    "ukphone": "dɪə"
   },
   {
     "name": "information",
     "trans": [
-      "adv.信息"
-    ]
+      "信息"
+    ],
+    "usphone": "ˌɪnfərˈmeɪʃn",
+    "ukphone": "ˌɪnfəˈmeɪʃn"
   },
   {
     "name": "e-book",
     "trans": [
-      "adv.电子书"
-    ]
+      "电子书"
+    ],
+    "usphone": "ˈiː bʊk",
+    "ukphone": "ˈiː bʊk"
   },
   {
     "name": "project",
     "trans": [
-      "adv.项目"
-    ]
+      "项目"
+    ],
+    "usphone": "ˈprɑːdʒekt",
+    "ukphone": "ˈprɒdʒekt"
   },
   {
     "name": "guide",
     "trans": [
-      "adv.介绍，指南，手册"
-    ]
+      "介绍，指南，手册"
+    ],
+    "usphone": "ɡaɪd",
+    "ukphone": "ɡaɪd"
   },
   {
     "name": "film",
     "trans": [
-      "adv.电影"
-    ]
+      "电影"
+    ],
+    "usphone": "fɪlm",
+    "ukphone": "fɪlm"
   },
   {
     "name": "as well",
     "trans": [
-      "adv.又，还，也"
-    ]
+      "又，还，也"
+    ],
+    "usphone": "æz wel",
+    "ukphone": "æz wel"
   },
   {
     "name": "way",
     "trans": [
-      "adv.方法，方式"
-    ]
+      "方法，方式"
+    ],
+    "usphone": "weɪ",
+    "ukphone": "weɪ"
   },
   {
     "name": "on",
     "trans": [
-      "adv.关于"
-    ]
+      "关于"
+    ],
+    "usphone": "ɑːn",
+    "ukphone": "ɒn"
   },
   {
     "name": "topic",
     "trans": [
-      "adv.话题"
-    ]
+      "话题"
+    ],
+    "usphone": "ˈtɑːpɪk",
+    "ukphone": "ˈtɒpɪk"
   },
   {
     "name": "light",
     "trans": [
-      "adv.轻的"
-    ]
+      "轻的"
+    ],
+    "usphone": "laɪt",
+    "ukphone": "laɪt"
   },
   {
     "name": "hard",
     "trans": [
-      "adv.困难，费力的"
-    ]
+      "困难，费力的"
+    ],
+    "usphone": "hɑːrd",
+    "ukphone": "hɑːd"
   },
   {
     "name": "broken",
     "trans": [
-      "adv.坏的，破的"
-    ]
+      "坏的，破的"
+    ],
+    "usphone": "ˈbroʊkən",
+    "ukphone": "ˈbrəʊkən"
   },
   {
     "name": "department store",
     "trans": [
-      "adv.百货商店"
+      "百货商店"
     ]
   },
   {
     "name": "pocket",
     "trans": [
-      "adv.口袋，兜"
-    ]
+      "口袋，兜"
+    ],
+    "usphone": "ˈpɑːkɪt",
+    "ukphone": "ˈpɒkɪt"
   },
   {
     "name": "umbrella",
     "trans": [
-      "adv.雨伞"
-    ]
+      "雨伞"
+    ],
+    "usphone": "ʌmˈbrelə",
+    "ukphone": "ʌmˈbrelə"
   },
   {
     "name": "sales assistant",
     "trans": [
-      "adv.售货员，营业员"
+      "售货员，营业员"
     ]
   },
   {
     "name": "wheel",
     "trans": [
-      "adv.轮子"
-    ]
+      "轮子"
+    ],
+    "usphone": "wiːl",
+    "ukphone": "wiːl"
   },
   {
     "name": "easy",
     "trans": [
-      "adv.容易的，不费力的"
-    ]
+      "容易的，不费力的"
+    ],
+    "usphone": "ˈiːzi",
+    "ukphone": "ˈiːzi"
   },
   {
     "name": "take",
     "trans": [
-      "adv.选择要，选择购买"
-    ]
+      "选择要，选择购买"
+    ],
+    "usphone": "teɪk",
+    "ukphone": "teɪk"
   },
   {
     "name": "too",
     "trans": [
-      "adv.太，过于"
-    ]
+      "太，过于"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
   },
   {
     "name": "try",
     "trans": [
-      "adv.试，尝试"
-    ]
+      "试，尝试"
+    ],
+    "usphone": "traɪ",
+    "ukphone": "traɪ"
   },
   {
     "name": "lovely",
     "trans": [
-      "adv.美丽的，可爱的，令人愉快的"
-    ]
+      "美丽的，可爱的，令人愉快的"
+    ],
+    "usphone": "ˈlʌvli",
+    "ukphone": "ˈlʌvli"
   },
   {
     "name": "get",
     "trans": [
-      "adv.到达"
-    ]
+      "到达"
+    ],
+    "usphone": "ɡet",
+    "ukphone": "ɡet"
   },
   {
     "name": "west",
     "trans": [
-      "adv.西，西部，西方，向西方"
-    ]
+      "西，西部，西方，向西方"
+    ],
+    "usphone": "wɛst",
+    "ukphone": "west"
   },
   {
     "name": "parent",
     "trans": [
-      "adv.母亲，父亲，家长"
-    ]
+      "母亲，父亲，家长"
+    ],
+    "usphone": "ˈperənt",
+    "ukphone": "ˈpeərənt"
   },
   {
     "name": "stay",
     "trans": [
-      "adv.停留"
-    ]
+      "停留"
+    ],
+    "usphone": "steɪ",
+    "ukphone": "steɪ"
   },
   {
-    "name": "july",
+    "name": "July",
     "trans": [
-      "adv.七月"
-    ]
+      "七月"
+    ],
+    "usphone": "dʒʊˈlaɪ",
+    "ukphone": "dʒʊˈlaɪ"
   },
   {
     "name": "south",
     "trans": [
-      "adv.南，南部，南方，向南方"
-    ]
+      "南，南部，南方，向南方"
+    ],
+    "usphone": "saʊθ",
+    "ukphone": "saʊθ"
   },
   {
     "name": "remember",
     "trans": [
-      "adv.记得"
-    ]
+      "记得"
+    ],
+    "usphone": "rɪˈmembər",
+    "ukphone": "rɪˈmembə"
   },
   {
     "name": "june",
     "trans": [
-      "adv.六月"
+      "六月"
     ]
   },
   {
     "name": "east",
     "trans": [
-      "adv.东，东部，东方，向东方"
-    ]
+      "东，东部，东方，向东方"
+    ],
+    "usphone": "iːst",
+    "ukphone": "iːst"
   },
   {
     "name": "best",
     "trans": [
-      "adv.最好的"
-    ]
+      "最好的"
+    ],
+    "usphone": "bɛst",
+    "ukphone": "best"
   },
   {
     "name": "north",
     "trans": [
-      "adv.北，北部，北方，向北方"
-    ]
+      "北，北部，北方，向北方"
+    ],
+    "usphone": "nɔːrθ",
+    "ukphone": "nɔːθ"
   },
   {
     "name": "rest",
     "trans": [
-      "adv.休息"
-    ]
+      "休息"
+    ],
+    "usphone": "rɛst",
+    "ukphone": "rest"
   },
   {
     "name": "have a rest",
     "trans": [
-      "adv.休息一下"
-    ]
+      "休息一下"
+    ],
+    "usphone": "hæv ərest",
+    "ukphone": "hæv ə rest"
   },
   {
     "name": "rode",
     "trans": [
-      "adv.（ride的过去式）骑"
-    ]
+      "（ride的过去式）骑"
+    ],
+    "usphone": "rod",
+    "ukphone": "rəʊd"
   },
   {
     "name": "evening",
     "trans": [
-      "adv.傍晚，晚上"
-    ]
+      "傍晚，晚上"
+    ],
+    "usphone": "ˈiːvnɪŋ",
+    "ukphone": "ˈiːvnɪŋ"
   },
   {
     "name": "late",
     "trans": [
-      "adv.近日暮的；近深夜的；时间不早的"
-    ]
+      "近日暮的；近深夜的；时间不早的"
+    ],
+    "usphone": "leɪt",
+    "ukphone": "leɪt"
   },
   {
     "name": "worker",
     "trans": [
-      "adv.工人"
-    ]
+      "工人"
+    ],
+    "usphone": "ˈwɜːrkər",
+    "ukphone": "ˈwɜːkə(r)"
   },
   {
     "name": "factory",
     "trans": [
-      "adv.制造厂，工厂"
-    ]
+      "制造厂，工厂"
+    ],
+    "usphone": "ˈfæktri",
+    "ukphone": "ˈfæktri"
   },
   {
     "name": "early",
     "trans": [
-      "adv.早的"
-    ]
+      "早的"
+    ],
+    "usphone": "ˈɜːrli",
+    "ukphone": "ˈɜːli"
   },
   {
     "name": "taxi",
     "trans": [
-      "adv.出租车，计程车"
-    ]
+      "出租车，计程车"
+    ],
+    "usphone": "ˈtæksi",
+    "ukphone": "ˈtæksi"
   },
   {
     "name": "quarter",
     "trans": [
-      "adv.一刻钟"
-    ]
+      "一刻钟"
+    ],
+    "usphone": "ˈkwɔːrtər",
+    "ukphone": "ˈkwɔːtə"
   },
   {
     "name": "to",
     "trans": [
-      "adv.（距整点）差"
-    ]
+      "（距整点）差"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
   },
   {
     "name": "worry",
     "trans": [
-      "adv.焦虑，担心"
-    ]
+      "焦虑，担心"
+    ],
+    "usphone": "ˈwɜːri",
+    "ukphone": "ˈwʌri"
   },
   {
     "name": "paper",
     "trans": [
-      "adv.纸"
-    ]
+      "纸"
+    ],
+    "usphone": "ˈpeɪpər",
+    "ukphone": "ˈpeɪpə"
   },
   {
     "name": "Chinese",
     "trans": [
-      "adv.中国人的"
-    ]
+      "中国人的"
+    ],
+    "usphone": "ˌtʃaɪˈniːz",
+    "ukphone": "ˌtʃaɪˈniːz"
   },
   {
     "name": "so",
     "trans": [
-      "adv.如此，这样"
-    ]
+      "如此，这样"
+    ],
+    "usphone": "soʊ",
+    "ukphone": "səʊ"
   },
   {
     "name": "word",
     "trans": [
-      "adv.词，字"
-    ]
+      "词，字"
+    ],
+    "usphone": "wɜːrd",
+    "ukphone": "wɜːd"
   },
   {
     "name": "drew",
     "trans": [
-      "adv.（drew的过去式）画"
-    ]
+      "（drew的过去式）画"
+    ],
+    "usphone": "druː",
+    "ukphone": "druː"
   },
   {
     "name": "cut",
     "trans": [
-      "adv.（cut的过去式）剪，切，割"
-    ]
+      "（cut的过去式）剪，切，割"
+    ],
+    "usphone": "kʌt",
+    "ukphone": "kʌt"
   },
   {
     "name": "piece",
     "trans": [
-      "adv.张，片，块"
-    ]
+      "张，片，块"
+    ],
+    "usphone": "piːs",
+    "ukphone": "piːs"
   },
   {
     "name": "paint",
     "trans": [
-      "adv.（用颜料）绘画，着色"
-    ]
+      "（用颜料）绘画，着色"
+    ],
+    "usphone": "peɪnt",
+    "ukphone": "peɪnt"
   },
   {
     "name": "put",
     "trans": [
-      "adv.（put的过去式）放，安放"
-    ]
+      "（put的过去式）放，安放"
+    ],
+    "usphone": "pʊt",
+    "ukphone": "pʊt"
   },
   {
     "name": "stick",
     "trans": [
-      "adv.小木棍，小木条"
-    ]
+      "小木棍，小木条"
+    ],
+    "usphone": "stɪk",
+    "ukphone": "stɪk"
   },
   {
     "name": "tied",
     "trans": [
-      "adv.（tie的过去式）扎上，系上"
-    ]
+      "（tie的过去式）扎上，系上"
+    ],
+    "usphone": "taɪd",
+    "ukphone": "taɪd"
   },
   {
     "name": "string",
     "trans": [
-      "adv.线，"
-    ]
+      "线，"
+    ],
+    "usphone": "strɪŋ",
+    "ukphone": "strɪŋ"
   },
   {
     "name": "laugh",
     "trans": [
-      "adv.笑"
-    ]
+      "笑"
+    ],
+    "usphone": "læf",
+    "ukphone": "lɑːf"
   },
   {
     "name": "wore",
     "trans": [
-      "adv.（wear的过去式）穿"
-    ]
+      "（wear的过去式）穿"
+    ],
+    "usphone": "wɔːr",
+    "ukphone": "wɔː(r)"
   },
   {
     "name": "letter",
     "trans": [
-      "adv.信，书信"
-    ]
+      "信，书信"
+    ],
+    "usphone": "ˈletər",
+    "ukphone": "ˈletə"
   },
   {
     "name": "theatre",
     "trans": [
-      "adv.剧院"
-    ]
+      "剧院"
+    ],
+    "usphone": "ˈθiːətər",
+    "ukphone": "ˈθɪətə"
   },
   {
     "name": "women",
     "trans": [
-      "adv.（woman的复数形式）女性，妇女"
-    ]
+      "（woman的复数形式）女性，妇女"
+    ],
+    "usphone": "ˈwɪmɪn",
+    "ukphone": "ˈwɪmɪn"
   },
   {
     "name": "actor",
     "trans": [
-      "adv.演员"
-    ]
+      "演员"
+    ],
+    "usphone": "ˈæktər",
+    "ukphone": "ˈæktə(r)"
   },
   {
     "name": "joke",
     "trans": [
-      "adv.笑话"
-    ]
+      "笑话"
+    ],
+    "usphone": "dʒoʊk",
+    "ukphone": "dʒəʊk"
   },
   {
     "name": "after",
     "trans": [
-      "adv.在......后"
-    ]
+      "在......后"
+    ],
+    "usphone": "ˈæftər",
+    "ukphone": "ˈɑːftə(r)"
   },
   {
     "name": "show",
     "trans": [
-      "adv.（尤指剧院的）演出，表演"
-    ]
+      "（尤指剧院的）演出，表演"
+    ],
+    "usphone": "ʃoʊ",
+    "ukphone": "ʃəʊ"
   },
   {
     "name": "restaurant",
     "trans": [
-      "adv.饭店，餐馆"
-    ]
+      "饭店，餐馆"
+    ],
+    "usphone": "ˈrestrɑːnt",
+    "ukphone": "ˈrestrɒnt"
   },
   {
     "name": "ready",
     "trans": [
-      "adv.准备好的"
-    ]
+      "准备好的"
+    ],
+    "usphone": "ˈredi",
+    "ukphone": "ˈredi"
   },
   {
     "name": "borrow",
     "trans": [
-      "adv.借入，借来"
-    ]
+      "借入，借来"
+    ],
+    "usphone": "ˈbɔːroʊ",
+    "ukphone": "ˈbɒrəʊ"
   },
   {
     "name": "read",
     "trans": [
-      "adv.（read的过去式）读"
-    ]
+      "（read的过去式）读"
+    ],
+    "usphone": "riːd",
+    "ukphone": "riːd"
   },
   {
     "name": "at all",
     "trans": [
-      "adv.一点都"
+      "一点都"
     ]
   },
   {
     "name": "in",
     "trans": [
-      "adv.在（将来一段时间）之后"
-    ]
+      "在（将来一段时间）之后"
+    ],
+    "usphone": "ɪn",
+    "ukphone": "ɪn"
   },
   {
     "name": "another",
     "trans": [
-      "adv.另一个"
-    ]
+      "另一个"
+    ],
+    "usphone": "əˈnʌðər",
+    "ukphone": "əˈnʌðə(r)"
   },
   {
     "name": "history",
     "trans": [
-      "adv.历史"
-    ]
+      "历史"
+    ],
+    "usphone": "ˈhɪstri",
+    "ukphone": "ˈhɪstri"
   },
   {
     "name": "ask",
     "trans": [
-      "adv.文，询问"
-    ]
+      "问，询问"
+    ],
+    "usphone": "æsk",
+    "ukphone": "ɑːsk"
   },
   {
     "name": "question",
     "trans": [
-      "adv.问题"
-    ]
+      "问题"
+    ],
+    "usphone": "ˈkwestʃən",
+    "ukphone": "ˈkwestʃən"
   },
   {
     "name": "forget",
     "trans": [
-      "adv.忘，忘记"
-    ]
+      "忘，忘记"
+    ],
+    "usphone": "fərˈɡet",
+    "ukphone": "fəˈɡet"
   },
   {
     "name": "bring",
     "trans": [
-      "adv.带来，拿来"
-    ]
+      "带来，拿来"
+    ],
+    "usphone": "brɪŋ",
+    "ukphone": "brɪŋ"
   },
   {
     "name": "soon",
     "trans": [
-      "adv.不久，很快"
-    ]
+      "不久，很快"
+    ],
+    "usphone": "suːn",
+    "ukphone": "suːn"
   },
   {
     "name": "when",
     "trans": [
-      "adv.在什么时候"
-    ]
+      "在什么时候"
+    ],
+    "usphone": "wen",
+    "ukphone": "wen"
   },
   {
     "name": "end",
     "trans": [
-      "adv.结束，终止"
-    ]
+      "结束，终止"
+    ],
+    "usphone": "ɛnd",
+    "ukphone": "end"
   },
   {
     "name": "nervous",
     "trans": [
-      "adv.紧张的，情绪不安的"
-    ]
+      "紧张的，情绪不安的"
+    ],
+    "usphone": "ˈnɜːrvəs",
+    "ukphone": "ˈnɜːvəs"
   },
   {
     "name": "all right",
     "trans": [
-      "adv.没事，没问题"
-    ]
+      "没事，没问题"
+    ],
+    "usphone": "ɔːl raɪt",
+    "ukphone": "ˌɔːl ˈraɪt"
   },
   {
     "name": "airport",
     "trans": [
-      "adv.机场"
-    ]
+      "机场"
+    ],
+    "usphone": "ˈerpɔːrt",
+    "ukphone": "ˈeəpɔːt"
   },
   {
     "name": "ticket",
     "trans": [
-      "adv.票"
-    ]
+      "票"
+    ],
+    "usphone": "ˈtɪkɪt",
+    "ukphone": "ˈtɪkɪt"
   },
   {
     "name": "passport",
     "trans": [
-      "adv.护照"
-    ]
+      "护照"
+    ],
+    "usphone": "ˈpæspɔːrt",
+    "ukphone": "ˈpɑːspɔːt"
   },
   {
     "name": "safe",
     "trans": [
-      "adv.安全，平安的"
-    ]
+      "安全，平安的"
+    ],
+    "usphone": "seɪf",
+    "ukphone": "seɪf"
   },
   {
     "name": "pet",
     "trans": [
-      "adv.宠物"
-    ]
+      "宠物"
+    ],
+    "usphone": "pɛt",
+    "ukphone": "pet"
   },
   {
     "name": "speak",
     "trans": [
-      "adv.说，讲"
-    ]
+      "说，讲"
+    ],
+    "usphone": "spiːk",
+    "ukphone": "spiːk"
   },
   {
     "name": "building",
     "trans": [
-      "adv.建筑物"
-    ]
+      "建筑物"
+    ],
+    "usphone": "ˈbɪldɪŋ",
+    "ukphone": "ˈbɪldɪŋ"
   },
   {
     "name": "American",
     "trans": [
-      "adv.美国的，美国人的，美国人"
-    ]
+      "美国的，美国人的，美国人"
+    ],
+    "usphone": "əˈmerɪkən",
+    "ukphone": "əˈmerɪkən"
   },
   {
     "name": "find out",
     "trans": [
-      "adv.发现，弄清"
+      "发现，弄清"
     ]
   },
   {
     "name": "more",
     "trans": [
-      "adv.更多的（量），较多的（量）"
-    ]
+      "更多的（量），较多的（量）"
+    ],
+    "usphone": "mɔr",
+    "ukphone": "mɔː"
   }
 ]

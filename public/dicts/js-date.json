@@ -104,7 +104,7 @@
     {
         "name": "setMilliseconds()",
         "trans": [
-            "setMilliseconds() 方法会根据本地时间设置一个日期对象的豪秒数。"
+            "setMilliseconds() 方法会根据本地时间设置一个日期对象的毫秒数。"
         ]
     },
     {

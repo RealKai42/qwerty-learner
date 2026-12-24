@@ -18,7 +18,7 @@
     {
         "name": "Danny",
         "trans": [
-            "n. 手（尤用于与幼儿说话时）；侦察用车"
+            "n. 丹尼（男子名）"
         ]
     },
     {
@@ -79,7 +79,7 @@
     {
         "name": "homeroom",
         "trans": [
-            "n. （美）年纪教室（学生定期接受导师指导的教室）"
+            "n. （美）年级教室（学生定期接受导师指导的教室）"
         ],
         "usphone": "[ˈhoʊmruːmˌˈhoʊmrʊm]",
         "ukphone": "[ˈhəʊmruːm; ˈhəʊmrʊm]"
@@ -196,8 +196,7 @@
         "trans": [
             "n. 猜测；推测",
             "vi. 猜；推测；猜中",
-            "vt. 猜测；认为；推测；猜中",
-            "n. 盖尔斯（美国服装品牌）"
+            "vt. 猜测；认为；推测；猜中"
         ],
         "usphone": "[ɡes]",
         "ukphone": "[ɡes]"
@@ -511,7 +510,9 @@
             "n. 短发；摆动；浮子；轻敲；悬挂的饰品",
             "vt. 剪短；敲击；使上下快速摆动",
             "vi. 上下跳动；振动"
-        ]
+        ],
+        "usphone": "bɑːb",
+        "ukphone": "bɒb"
     },
     {
         "name": "scarf",
@@ -687,7 +688,7 @@
     {
         "name": "wow",
         "trans": [
-            "n. 极大的成功；一鸣惊人之举；魔兽世界(World of Warcraft)；失真",
+            "n. 极大的成功；一鸣惊人之举；失真",
             "int. （表示极大的惊奇或钦佩）哇，呀"
         ],
         "usphone": "[waʊ]",
@@ -795,7 +796,9 @@
         "trans": [
             "n. 知更鸟",
             "鸫"
-        ]
+        ],
+        "usphone": "ˈrɑːbɪn",
+        "ukphone": "ˈrɒbɪn"
     },
     {
         "name": "robot",
@@ -1798,9 +1801,10 @@
     {
         "name": "Rover",
         "trans": [
-            "n. 漫游者；流浪者；漂泊者",
-            "n. 罗孚（汽车品牌）"
-        ]
+            "n. 漫游者；流浪者；漂泊者"
+        ],
+        "usphone": "ˈroʊvər",
+        "ukphone": "ˈrəʊvə(r)"
     },
     {
         "name": "tablecloth",
@@ -1936,8 +1940,10 @@
     {
         "name": "Fred",
         "trans": [
-            "abbr. 快速随机询问显示（Fast Random Enquiry Display）"
-        ]
+            "n. 弗雷德（男子名）"
+        ],
+        "usphone": "fred",
+        "ukphone": "fred"
     },
     {
         "name": "Heidi",
@@ -1948,7 +1954,7 @@
     {
         "name": "teacup",
         "trans": [
-            "n. 茶碗，茶杯；一茶杯容量；心理极其脆弱、不堪一击的人"
+            "n. 茶碗，茶杯；一茶杯容量"
         ],
         "usphone": "[ˈtiːkʌp]",
         "ukphone": "[ˈtiːkʌp]"
@@ -2521,8 +2527,7 @@
         "trans": [
             "n. 标志；马克；符号；痕迹；分数",
             "vi. 作记号",
-            "vt. .标志；做标记于；打分数",
-            "n. . 标志；做标记于；打分数"
+            "vt. 标志；做标记于；打分数"
         ],
         "usphone": "[mɑːrk]",
         "ukphone": "[mɑːk]"
@@ -3025,7 +3030,9 @@
         "name": "New Zealand",
         "trans": [
             "n. 【国】新西兰"
-        ]
+        ],
+        "usphone": "njuː ˈzi:lənd",
+        "ukphone": "njuː 'ziːlənd"
     },
     {
         "name": "grandparent",
@@ -3318,7 +3325,9 @@
         "name": "New York",
         "trans": [
             "n. 【城】纽约州"
-        ]
+        ],
+        "usphone": "nu jɔrk",
+        "ukphone": "njuː jɔːk"
     },
     {
         "name": "same",
@@ -3344,7 +3353,9 @@
         "name": "Big Ben",
         "trans": [
             "n. 英国伦敦议会大厦顶的大钟, 美国得州西南部的国立大本德公园(Big Bend National Park)"
-        ]
+        ],
+        "usphone": "bɪg bɛn",
+        "ukphone": "bɪg bɛn"
     },
     {
         "name": "tower",
@@ -3383,7 +3394,9 @@
         "name": "Sydney Opera House",
         "trans": [
             "n. 【地,旅】悉尼歌剧院"
-        ]
+        ],
+        "usphone": "ˈsɪdni ˈɑprə haʊs",
+        "ukphone": "ˈsɪdni ˈɒpərə haʊs"
     },
     {
         "name": "Singapore",
@@ -3410,7 +3423,7 @@
     {
         "name": "be from ...",
         "trans": [
-            "na. 从…来；生在(某处)"
+            "从…来；生在(某处)"
         ]
     },
     {
@@ -3460,7 +3473,7 @@
     {
         "name": "over there",
         "trans": [
-            "na. 在那边；〔美国〕在欧洲；〔大战用语〕在战地"
+            "在那边；〔美国〕在欧洲；〔大战用语〕在战地"
         ],
         "usphone": "[ˈəʊvər ðer]",
         "ukphone": "['əʊvə(r) ðeə(r)]"
@@ -3481,7 +3494,9 @@
         "name": "show ... around",
         "trans": [
             "v. 带…参观"
-        ]
+        ],
+        "usphone": "ʃoʊ əˈraʊnd",
+        "ukphone": "ʃəʊ əˈraʊnd"
     },
     {
         "name": "have lessons",
@@ -3493,12 +3508,14 @@
         "name": "play sports",
         "trans": [
             " 做运动；进行体育运动；进行体育活动"
-        ]
+        ],
+        "usphone": "pleɪ ˈspɔrts",
+        "ukphone": "pleɪ ˈspɔːts"
     },
     {
         "name": "have fun",
         "trans": [
-            "na. 作乐"
+            "作乐"
         ],
         "usphone": "[hæv fʌn]",
         "ukphone": "[hæv fʌn]"
@@ -3538,19 +3555,23 @@
     {
         "name": "What about ...?",
         "trans": [
-            "un. 不；…怎样"
-        ]
+            "不；…怎样"
+        ],
+        "usphone": "wʌt əˈbaʊt",
+        "ukphone": "wɒt əˈbaʊt"
     },
     {
         "name": "shopping list",
         "trans": [
             "n. 购物单；采购单"
-        ]
+        ],
+        "usphone": "ˈʃɑpɪŋ lɪst",
+        "ukphone": "ˈʃɒpɪŋ lɪst"
     },
     {
         "name": "light blue",
         "trans": [
-            "na. 淡青色"
+            "淡青色"
         ]
     },
     {
@@ -3568,7 +3589,7 @@
     {
         "name": "look at ...",
         "trans": [
-            "na. 看；考虑"
+            "看；考虑"
         ]
     },
     {
@@ -3580,19 +3601,19 @@
     {
         "name": "come out",
         "trans": [
-            "na. 出来"
+            "出来"
         ]
     },
     {
         "name": "in the sky",
         "trans": [
-            " 在空中；在天空中；中乃空"
+            "在空中；在天空中"
         ]
     },
     {
         "name": "just right",
         "trans": [
-            " 恰好, 正好; 不失毫厘; 不差毫发; 初写黄庭"
+            "恰好；正好"
         ]
     },
     {
@@ -3616,13 +3637,15 @@
     {
         "name": "go back",
         "trans": [
-            "na. “Come back”的变体；回来；追溯到；回顾"
-        ]
+            "“Come back”的变体；回来；追溯到；回顾"
+        ],
+        "usphone": "ɡoʊ bæk",
+        "ukphone": "ɡəʊ bæk"
     },
     {
         "name": "put on",
         "trans": [
-            "na. 假话"
+            "假话"
         ],
         "usphone": "[pʊt ɑːn]",
         "ukphone": "[pʊt ɒn]"
@@ -3648,13 +3671,13 @@
     {
         "name": "in black and white",
         "trans": [
-            "na. 白纸黑字；书面的"
+            "白纸黑字；书面的"
         ]
     },
     {
         "name": "go shopping",
         "trans": [
-            "na. 去买东西"
+            "去买东西"
         ]
     },
     {
@@ -3672,7 +3695,7 @@
     {
         "name": "play with",
         "trans": [
-            "na. 玩弄(火等)；以…自娱"
+            "玩弄(火等)；以…自娱"
         ],
         "usphone": "[pleɪ wɪð]",
         "ukphone": "[pleɪ wɪð]"
@@ -3694,7 +3717,7 @@
     {
         "name": "see red",
         "trans": [
-            "na. 勃然大怒"
+            "勃然大怒"
         ]
     },
     {
@@ -3724,7 +3747,7 @@
     {
         "name": "a bit",
         "trans": [
-            "na. 有点儿〔作副词用〕"
+            "有点儿〔作副词用〕"
         ]
     },
     {
@@ -3742,7 +3765,7 @@
     {
         "name": "stand against",
         "trans": [
-            "na. 反抗；靠在"
+            "反抗；靠在"
         ],
         "usphone": "[stænd əˈɡenst]",
         "ukphone": "[stænd əˈɡenst]"
@@ -3750,7 +3773,7 @@
     {
         "name": "stand upon",
         "trans": [
-            "na. 坚持；【航】向一个方向笔直航行"
+            "坚持；【航】向一个方向笔直航行"
         ]
     },
     {
@@ -3780,7 +3803,7 @@
     {
         "name": "see a doctor",
         "trans": [
-            "na. 去就医；去看医生"
+            "去就医；去看医生"
         ]
     },
     {
@@ -3822,7 +3845,7 @@
     {
         "name": "have a cold",
         "trans": [
-            "na. 伤风"
+            "伤风"
         ]
     },
     {
@@ -3914,7 +3937,7 @@
     {
         "name": "a cup of ...",
         "trans": [
-            " 一杯；一茶怀；一茶杯"
+            "一杯；一杯茶；一茶杯"
         ]
     },
     {
@@ -3935,7 +3958,7 @@
     {
         "name": "be full of ...",
         "trans": [
-            "na. 充满…(的)"
+            "充满…(的)"
         ]
     },
     {
@@ -3947,7 +3970,7 @@
     {
         "name": "write down",
         "trans": [
-            "na. 记下来；贬低；减低账面价值；把…拨作公积金"
+            "记下来；贬低；减低账面价值；把…拨作公积金"
         ],
         "usphone": "[raɪt daʊn]",
         "ukphone": "[ˈraɪt daʊn]"
@@ -3973,7 +3996,7 @@
     {
         "name": "How much are ...?",
         "trans": [
-            " 主语"
+            "……多少钱？（用于复数）"
         ]
     },
     {
@@ -4009,7 +4032,7 @@
     {
         "name": "corner store",
         "trans": [
-            "un. 住宅区附近的商店"
+            "住宅区附近的商店"
         ]
     },
     {
@@ -4027,7 +4050,7 @@
     {
         "name": "take down",
         "trans": [
-            "na. 扯下；卷起；记下；卸下"
+            "扯下；卷起；记下；卸下"
         ],
         "usphone": "[teɪk daʊn]",
         "ukphone": "['teikdaun]"
@@ -4041,7 +4064,7 @@
     {
         "name": "be away",
         "trans": [
-            "贮藏起来，搁好；离开；不在，缺席"
+            "离开；不在，缺席"
         ]
     },
     {
@@ -4059,8 +4082,10 @@
     {
         "name": "every day",
         "trans": [
-            "na. 每日"
-        ]
+            "每日"
+        ],
+        "usphone": "ˈɛvri deɪ",
+        "ukphone": "ˈɛvri deɪ"
     },
     {
         "name": "the Smith family",
@@ -4095,13 +4120,15 @@
     {
         "name": "play football",
         "trans": [
-            "na. 踢足球；对难办的事采取踢皮球的态度"
-        ]
+            "踢足球；对难办的事采取踢皮球的态度"
+        ],
+        "usphone": "pleɪ ˈfʊtˌbɔːl",
+        "ukphone": "pleɪ ˈfʊtˌbɔːl"
     },
     {
         "name": "be close to ...",
         "trans": [
-            "na. 接近；不离"
+            "接近；不离"
         ]
     },
     {
@@ -4119,7 +4146,7 @@
     {
         "name": "in front of ...",
         "trans": [
-            "na. 在…的前面"
+            "在…的前面"
         ]
     },
     {
@@ -4161,7 +4188,7 @@
     {
         "name": "How old are you?",
         "trans": [
-            "na. 你(今年)多大(年纪)"
+            "你(今年)多大(年纪)"
         ]
     },
     {
@@ -4197,7 +4224,7 @@
     {
         "name": "look out",
         "trans": [
-            "na. 挑选；注意；看外头；展望 (on；over)"
+            "挑选；注意；看外头；展望 (on；over)"
         ],
         "usphone": "[lʊk aʊt]",
         "ukphone": "[lʊk aʊt]"
@@ -4229,13 +4256,13 @@
     {
         "name": "Happy Birthday!",
         "trans": [
-            "un. 生日快乐"
+            "生日快乐"
         ]
     },
     {
         "name": "set the table",
         "trans": [
-            "na. “lay the table”的变体"
+            "“lay the table”的变体"
         ]
     },
     {
@@ -4253,7 +4280,7 @@
     {
         "name": "get off",
         "trans": [
-            "na. 下车；脱下(衣服等)；脱(衣)；下(马)"
+            "下车；脱下(衣服等)；脱(衣)；下(马)"
         ]
     },
     {
@@ -4261,12 +4288,14 @@
         "trans": [
             "int. 〈口〉滚开；别烦我",
             "v. 迷路；迷失；陷入…而忽略了…"
-        ]
+        ],
+        "usphone": "ɡɛt lɔst",
+        "ukphone": "ɡɛt lɒst"
     },
     {
         "name": "on the way to",
         "trans": [
-            "un. 在途中"
+            "在途中"
         ]
     },
     {
@@ -4286,7 +4315,7 @@
     {
         "name": "Good luck!",
         "trans": [
-            "na. 幸运"
+            "幸运"
         ]
     },
     {
@@ -4299,7 +4328,9 @@
         "name": "next to",
         "trans": [
             "prep. 紧邻；在…近旁；仅次于；紧接"
-        ]
+        ],
+        "usphone": "nɛkst tu",
+        "ukphone": "nɛkst tu"
     },
     {
         "name": "Yes? What can I do for you?",
@@ -4328,8 +4359,10 @@
     {
         "name": "of course",
         "trans": [
-            "na. 当然"
-        ]
+            "当然"
+        ],
+        "usphone": "əvˈkɔːs",
+        "ukphone": "əvˈkɔːs"
     },
     {
         "name": "on the farm",
@@ -4340,7 +4373,7 @@
     {
         "name": "Come on!",
         "trans": [
-            "na. (演员)出台；进行(很好)；(暴风雨等)起；(病,苦痛等)加深"
+            "(演员)出台；进行(很好)；(暴风雨等)起；(病,苦痛等)加深"
         ]
     },
     {
@@ -4353,12 +4386,14 @@
         "name": "by bike",
         "trans": [
             " 骑自行车；骑车；骑单车"
-        ]
+        ],
+        "usphone": "baɪ baɪk",
+        "ukphone": "baɪ baɪk"
     },
     {
         "name": "find out",
         "trans": [
-            "na. 查出；发现；看清…的面目；识破"
+            "查出；发现；看清…的面目；识破"
         ]
     },
     {
@@ -4370,20 +4405,22 @@
     {
         "name": "go swimming",
         "trans": [
-            "na. 去游泳"
+            "去游泳"
         ]
     },
     {
         "name": "have a good time",
         "trans": [
-            "na. 过得愉快；很愉快"
+            "过得愉快；很愉快"
         ]
     },
     {
         "name": "go skating",
         "trans": [
             " 去滑冰；去溜冰；滑雪"
-        ]
+        ],
+        "usphone": "ɡoʊ ˈskeɪtɪŋ",
+        "ukphone": "ɡəʊ ˈskeɪtɪŋ"
     },
     {
         "name": "Boxing Day",
@@ -4400,7 +4437,7 @@
     {
         "name": "count down",
         "trans": [
-            "na. (9,8,7,… 0 地)倒数；(火箭发射时)倒数秒数"
+            "(9,8,7,… 0 地)倒数；(火箭发射时)倒数秒数"
         ]
     },
     {
@@ -4436,32 +4473,40 @@
     {
         "name": "Children's Day",
         "trans": [
-            "na. 儿童节"
-        ]
+            "儿童节"
+        ],
+        "usphone": "ˈtʃɪldrənz deɪ",
+        "ukphone": "ˈtʃɪldrənz deɪ"
     },
     {
         "name": "Teachers' Day",
         "trans": [
             "n. 教师节"
-        ]
+        ],
+        "usphone": "ˈtiːtʃərz deɪ",
+        "ukphone": "ˈtiːtʃəz deɪ"
     },
     {
         "name": "National Day",
         "trans": [
-            "na. 国庆日"
-        ]
+            "国庆日"
+        ],
+        "usphone": "ˈnæʃənəl deɪ",
+        "ukphone": "ˈnæʃənəl deɪ"
     },
     {
         "name": "the Spring Festival",
         "trans": [
-            "un. 春节"
+            "春节"
         ]
     },
     {
         "name": "New Year's Day",
         "trans": [
-            "na. 元旦"
-        ]
+            "元旦"
+        ],
+        "usphone": "nu ˈjirz deɪ",
+        "ukphone": "nju ˈjɪəz deɪ"
     },
     {
         "name": "What do you like to do on holidays?",
@@ -4497,13 +4542,17 @@
         "name": "a lot of",
         "trans": [
             "det. 许多"
-        ]
+        ],
+        "usphone": "ə lɑːt əv",
+        "ukphone": "ə lɒt əv"
     },
     {
         "name": "the Great Wall",
         "trans": [
             " 长城；万里长城；中国万里长城"
-        ]
+        ],
+        "usphone": "ðə ɡreɪt wɔl",
+        "ukphone": "ðiː ɡreɪt wɔːl"
     },
     {
         "name": "the same ... as ...",
@@ -4514,7 +4563,7 @@
     {
         "name": "in the corner",
         "trans": [
-            "un. 山穷水尽；私下里"
+            "山穷水尽；私下里"
         ]
     },
     {

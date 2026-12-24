@@ -3,6 +3,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
 import type { IChapterRecord, IWordRecord } from '@/utils/db/record'
+import { getCurrentName } from '@/utils/renamedWords'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { addRecord, correctTime, getScheduleKey, toDay } from '@/utils/review/schedule'
 
@@ -164,7 +165,8 @@ class WordCollector {
 
   add(record: IWordRecord) {
     const { stats } = this
-    const { word, dict, chapter, timeStamp, wrongCount, isPeeked } = record
+    const { dict, chapter, timeStamp, wrongCount, isPeeked } = record
+    const word = getCurrentName(dict, record.word)
     const time = new Date(timeStamp * 1000)
     const day = toDay(time)
 
@@ -173,6 +175,7 @@ class WordCollector {
     getOrCreate(dayStats.chapters, dict, () => new Set()).add(chapter ?? -1)
     if (wrongCount > 0) increase(dayStats.mistakes, word, wrongCount)
     stats.hours[getWeekday(day)][time.getHours()] += 1
+    // The times and mistakes belong to the letters that were typed, so to the spelling in the record.
     addKeys(stats, record)
 
     const week = getMonday(day)
@@ -189,7 +192,7 @@ class WordCollector {
       if (wrongCount === 0 && !isPeeked) recall.right += 1
     }
     if (!old) dayStats.newWordCount += 1
-    const schedule = addRecord(old, record, language)
+    const schedule = addRecord(old, { ...record, word }, language)
     this.words.set(key, schedule)
     if (old) this.stages[getStage(old)] -= 1
     this.stages[getStage(schedule)] += 1

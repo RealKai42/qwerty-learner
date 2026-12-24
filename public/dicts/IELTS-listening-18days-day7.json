@@ -9,23 +9,33 @@
     },
     {
         "name": "file",
-        "trans": ["n. 文件"]
+        "trans": ["n. 文件"],
+        "usphone": "faɪl",
+        "ukphone": "faɪl"
     },
     {
         "name": "cabin",
-        "trans": ["n. 船舱"]
+        "trans": ["n. 船舱"],
+        "usphone": "ˈkæbɪn",
+        "ukphone": "ˈkæbɪn"
     },
     {
         "name": "bill",
-        "trans": ["n. 清单"]
+        "trans": ["n. 清单"],
+        "usphone": "bɪl",
+        "ukphone": "bɪl"
     },
     {
         "name": "neutral",
-        "trans": ["adj. 中立的"]
+        "trans": ["adj. 中立的"],
+        "usphone": "ˈnuːtrəl",
+        "ukphone": "ˈnjuːtrəl"
     },
     {
         "name": "luggage",
-        "trans": ["n. 行李"]
+        "trans": ["n. 行李"],
+        "usphone": "ˈlʌɡɪdʒ",
+        "ukphone": "ˈlʌɡɪdʒ"
     },
     {
         "name": "documentary film",
@@ -41,15 +51,21 @@
     },
     {
         "name": "comedy",
-        "trans": ["n. 喜剧"]
+        "trans": ["n. 喜剧"],
+        "usphone": "ˈkɑːmədi",
+        "ukphone": "ˈkɒmədi"
     },
     {
         "name": "campsite",
-        "trans": ["n. 营地"]
+        "trans": ["n. 营地"],
+        "usphone": "ˈkæmpsaɪt",
+        "ukphone": "ˈkæmpsaɪt"
     },
     {
         "name": "fiction",
-        "trans": ["n. 小说"]
+        "trans": ["n. 小说"],
+        "usphone": "ˈfɪkʃn",
+        "ukphone": "ˈfɪkʃn"
     },
     {
         "name": "metal paint",
@@ -57,7 +73,9 @@
     },
     {
         "name": "meadow",
-        "trans": ["n. 草地"]
+        "trans": ["n. 草地"],
+        "usphone": "ˈmedoʊ",
+        "ukphone": "ˈmedəʊ"
     },
     {
         "name": "metal detector",
@@ -69,95 +87,141 @@
     },
     {
         "name": "label",
-        "trans": ["n. 标签"]
+        "trans": ["n. 标签"],
+        "usphone": "ˈleɪbl",
+        "ukphone": "ˈleɪbl"
     },
     {
         "name": "ink",
-        "trans": ["n. 墨水"]
+        "trans": ["n. 墨水"],
+        "usphone": "ɪŋk",
+        "ukphone": "ɪŋk"
     },
     {
         "name": "statue",
-        "trans": ["n. 雕塑"]
+        "trans": ["n. 雕塑"],
+        "usphone": "ˈstætʃuː",
+        "ukphone": "ˈstætʃuː"
     },
     {
         "name": "seed",
-        "trans": ["n. 种子"]
+        "trans": ["n. 种子"],
+        "usphone": "siːd",
+        "ukphone": "siːd"
     },
     {
         "name": "award",
-        "trans": ["n. 奖品"]
+        "trans": ["n. 奖品"],
+        "usphone": "əˈwɔːrd",
+        "ukphone": "əˈwɔːd"
     },
     {
         "name": "vehicle",
-        "trans": ["n. 车辆"]
+        "trans": ["n. 车辆"],
+        "usphone": "ˈviːəkl",
+        "ukphone": "ˈviːəkl"
     },
     {
         "name": "herb",
-        "trans": ["n. 草药"]
+        "trans": ["n. 草药"],
+        "usphone": "ɜːrb",
+        "ukphone": "hɜːb"
     },
     {
         "name": "excursion",
-        "trans": ["n. 短途旅行"]
+        "trans": ["n. 短途旅行"],
+        "usphone": "ɪkˈskɜːrʒn",
+        "ukphone": "ɪkˈskɜːʃn"
     },
     {
         "name": "blanket",
-        "trans": ["n. 毛毯"]
+        "trans": ["n. 毛毯"],
+        "usphone": "ˈblæŋkɪt",
+        "ukphone": "ˈblæŋkɪt"
     },
     {
         "name": "extra",
-        "trans": ["adj. 额外的"]
+        "trans": ["adj. 额外的"],
+        "usphone": "ˈekstrə",
+        "ukphone": "ˈekstrə"
     },
     {
         "name": "coal",
-        "trans": ["n. 煤"]
+        "trans": ["n. 煤"],
+        "usphone": "koʊl",
+        "ukphone": "kəʊl"
     },
     {
         "name": "terrain",
-        "trans": ["n. 地形"]
+        "trans": ["n. 地形"],
+        "usphone": "təˈreɪn",
+        "ukphone": "təˈreɪn"
     },
     {
         "name": "aspect",
-        "trans": ["n. 方面"]
+        "trans": ["n. 方面"],
+        "usphone": "ˈæspekt",
+        "ukphone": "ˈæspekt"
     },
     {
         "name": "allow",
-        "trans": ["v. 允许"]
+        "trans": ["v. 允许"],
+        "usphone": "əˈlaʊ",
+        "ukphone": "əˈlaʊ"
     },
     {
         "name": "recommend",
-        "trans": ["v. 推荐"]
+        "trans": ["v. 推荐"],
+        "usphone": "ˌrekəˈmend",
+        "ukphone": "ˌrekəˈmend"
     },
     {
         "name": "mine",
-        "trans": ["n. 矿"]
+        "trans": ["n. 矿"],
+        "usphone": "maɪn",
+        "ukphone": "maɪn"
     },
     {
         "name": "reception",
-        "trans": ["n. 接待处"]
+        "trans": ["n. 接待处"],
+        "usphone": "rɪˈsepʃn",
+        "ukphone": "rɪˈsepʃn"
     },
     {
         "name": "technological",
-        "trans": ["adj. 科技的"]
+        "trans": ["adj. 科技的"],
+        "usphone": "ˌteknəˈlɑːdʒɪkl",
+        "ukphone": "ˌteknəˈlɒdʒɪkl"
     },
     {
         "name": "staff",
-        "trans": ["n. 职员"]
+        "trans": ["n. 职员"],
+        "usphone": "stæf",
+        "ukphone": "stæf"
     },
     {
         "name": "insight",
-        "trans": ["n. 洞察力"]
+        "trans": ["n. 洞察力"],
+        "usphone": "ˈɪnsaɪt",
+        "ukphone": "ˈɪnsaɪt"
     },
     {
         "name": "elevator",
-        "trans": ["n. 电梯"]
+        "trans": ["n. 电梯"],
+        "usphone": "ˈelɪveɪtər",
+        "ukphone": "ˈelɪveɪtə"
     },
     {
         "name": "underground",
-        "trans": ["n. 地铁"]
+        "trans": ["n. 地铁"],
+        "usphone": "ˌʌndərˈɡraʊnd",
+        "ukphone": "ˌʌndəˈɡraʊnd"
     },
     {
         "name": "employee",
-        "trans": ["n. 员工"]
+        "trans": ["n. 员工"],
+        "usphone": "ɪmˈplɔɪiː",
+        "ukphone": "ɪmˈplɔɪiː"
     },
     {
         "name": "notice board",
@@ -165,31 +229,45 @@
     },
     {
         "name": "supportive",
-        "trans": ["adj. 支持的"]
+        "trans": ["adj. 支持的"],
+        "usphone": "səˈpɔːrtɪv",
+        "ukphone": "səˈpɔːtɪv"
     },
     {
         "name": "budget",
-        "trans": ["n. 预算"]
+        "trans": ["n. 预算"],
+        "usphone": "ˈbʌdʒɪt",
+        "ukphone": "ˈbʌdʒɪt"
     },
     {
         "name": "responsibility",
-        "trans": ["n. 责任"]
+        "trans": ["n. 责任"],
+        "usphone": "rɪˌspɑːnsəˈbɪləti",
+        "ukphone": "rɪˌspɒnsəˈbɪləti"
     },
     {
         "name": "atmosphere",
-        "trans": ["n. 气氛"]
+        "trans": ["n. 气氛"],
+        "usphone": "ˈætməsfɪr",
+        "ukphone": "ˈætməsfɪə"
     },
     {
         "name": "guest",
-        "trans": ["n. 客人"]
+        "trans": ["n. 客人"],
+        "usphone": "ɡest",
+        "ukphone": "ɡest"
     },
     {
         "name": "screen",
-        "trans": ["n. 屏幕"]
+        "trans": ["n. 屏幕"],
+        "usphone": "skrin",
+        "ukphone": "skriːn"
     },
     {
         "name": "deliver",
-        "trans": ["v. 递送"]
+        "trans": ["v. 递送"],
+        "usphone": "dɪˈlɪvər",
+        "ukphone": "dɪˈlɪvə"
     },
     {
         "name": "store room",
@@ -201,27 +279,39 @@
     },
     {
         "name": "lobby",
-        "trans": ["n. 大厅"]
+        "trans": ["n. 大厅"],
+        "usphone": "ˈlɑːbi",
+        "ukphone": "ˈlɒbi"
     },
     {
         "name": "tax",
-        "trans": ["n. 税"]
+        "trans": ["n. 税"],
+        "usphone": "tæks",
+        "ukphone": "tæks"
     },
     {
         "name": "accountant",
-        "trans": ["n. 会计师"]
+        "trans": ["n. 会计师"],
+        "usphone": "əˈkaʊntənt",
+        "ukphone": "əˈkaʊntənt"
     },
     {
         "name": "architecture",
-        "trans": ["n. 建筑"]
+        "trans": ["n. 建筑"],
+        "usphone": "ˈɑːrkɪtektʃər",
+        "ukphone": "ˈɑːkɪtektʃə"
     },
     {
         "name": "waterfall",
-        "trans": ["n. 瀑布"]
+        "trans": ["n. 瀑布"],
+        "usphone": "ˈwɔːtərfɔːl",
+        "ukphone": "ˈwɔːtəfɔːl"
     },
     {
         "name": "rent",
-        "trans": ["n. 租金"]
+        "trans": ["n. 租金"],
+        "usphone": "rɛnt",
+        "ukphone": "rent"
     },
     {
         "name": "solar energy",
@@ -229,55 +319,81 @@
     },
     {
         "name": "villa",
-        "trans": ["n. 别墅"]
+        "trans": ["n. 别墅"],
+        "usphone": "ˈvɪlə",
+        "ukphone": "ˈvɪlə"
     },
     {
         "name": "picnic",
-        "trans": ["n. 野餐"]
+        "trans": ["n. 野餐"],
+        "usphone": "ˈpɪknɪk",
+        "ukphone": "ˈpɪknɪk"
     },
     {
         "name": "pond",
-        "trans": ["n. 池塘"]
+        "trans": ["n. 池塘"],
+        "usphone": "pɑnd",
+        "ukphone": "pɒnd"
     },
     {
         "name": "pool",
-        "trans": ["n. 游泳池"]
+        "trans": ["n. 游泳池"],
+        "usphone": "puːl",
+        "ukphone": "puːl"
     },
     {
         "name": "agent",
-        "trans": ["n. 中介"]
+        "trans": ["n. 中介"],
+        "usphone": "ˈeɪdʒənt",
+        "ukphone": "ˈeɪdʒənt"
     },
     {
         "name": "real estate",
-        "trans": ["n. 房地产"]
+        "trans": ["n. 房地产"],
+        "usphone": "ˈriəl",
+        "ukphone": "ˈri:əl"
     },
     {
         "name": "worthwhile",
-        "trans": ["adj. 值得的"]
+        "trans": ["adj. 值得的"],
+        "usphone": "ˌwɜːrθˈwaɪl",
+        "ukphone": "ˌwɜːθˈwaɪl"
     },
     {
         "name": "location",
-        "trans": ["n. 位置"]
+        "trans": ["n. 位置"],
+        "usphone": "loʊˈkeɪʃn",
+        "ukphone": "ləʊˈkeɪʃn"
     },
     {
         "name": "suitable",
-        "trans": ["adj. 适当的"]
+        "trans": ["adj. 适当的"],
+        "usphone": "ˈsuːtəbl",
+        "ukphone": "ˈsuːtəbl"
     },
     {
         "name": "decorate",
-        "trans": ["v. 装饰"]
+        "trans": ["v. 装饰"],
+        "usphone": "ˈdekəreɪt",
+        "ukphone": "ˈdekəreɪt"
     },
     {
         "name": "appointment",
-        "trans": ["n. 约定"]
+        "trans": ["n. 约定"],
+        "usphone": "əˈpɔɪntmənt",
+        "ukphone": "əˈpɔɪntmənt"
     },
     {
         "name": "single",
-        "trans": ["adj. 单一的"]
+        "trans": ["adj. 单一的"],
+        "usphone": "ˈsɪŋɡl",
+        "ukphone": "ˈsɪŋɡl"
     },
     {
         "name": "garage",
-        "trans": ["n. 车库"]
+        "trans": ["n. 车库"],
+        "usphone": "ɡəˈrɑːʒ",
+        "ukphone": "ˈɡærɑːʒ"
     },
     {
         "name": "spare room",
@@ -285,18 +401,26 @@
     },
     {
         "name": "shade",
-        "trans": ["n. 树荫"]
+        "trans": ["n. 树荫"],
+        "usphone": "ʃeɪd",
+        "ukphone": "ʃeɪd"
     },
     {
         "name": "string",
-        "trans": ["n. 线"]
+        "trans": ["n. 线"],
+        "usphone": "strɪŋ",
+        "ukphone": "strɪŋ"
     },
     {
         "name": "lettuce",
-        "trans": ["n. 生菜"]
+        "trans": ["n. 生菜"],
+        "usphone": "ˈletɪs",
+        "ukphone": "ˈletɪs"
     },
     {
         "name": "spoon",
-        "trans": ["n. 勺子"]
+        "trans": ["n. 勺子"],
+        "usphone": "spuːn",
+        "ukphone": "spuːn"
     }
 ]

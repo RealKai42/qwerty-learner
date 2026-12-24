@@ -1,6 +1,7 @@
 import type { Dictionary, Word } from '@/typings'
-import { db } from '@/utils/db'
+import { db, subscribeToLateMistakes } from '@/utils/db'
 import type { WordRecord } from '@/utils/db/record'
+import { getCurrentName } from '@/utils/renamedWords'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import { useEffect, useState } from 'react'
 import useSWR from 'swr'
@@ -14,7 +15,6 @@ export type TErrorWordData = {
   word: string
   originData: Word
   errorCount: number
-  errorLetters: Record<string, number>
   errorChar: string[]
   latestErrorTime: number
 }
@@ -23,6 +23,9 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
   const { data: wordList, error, isLoading } = useSWR(dict?.url, wordListFetcher)
 
   const [errorWordData, setErrorData] = useState<TErrorWordData[]>([])
+
+  const [lateCount, setLateCount] = useState(0)
+  useEffect(() => subscribeToLateMistakes(() => setLateCount((count) => count + 1)), [])
 
   useEffect(() => {
     if (!wordList) return
@@ -36,9 +39,10 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
         const groupRecords: groupRecord[] = []
 
         records.forEach((record) => {
-          let groupRecord = groupRecords.find((g) => g.word === record.word)
+          const word = getCurrentName(dict.id, record.word)
+          let groupRecord = groupRecords.find((g) => g.word === word)
           if (!groupRecord) {
-            groupRecord = { word: record.word, records: [] }
+            groupRecord = { word, records: [] }
             groupRecords.push(groupRecord)
           }
           groupRecord.records.push(record as WordRecord)
@@ -47,12 +51,15 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
         const res: TErrorWordData[] = []
 
         groupRecords.forEach((groupRecord) => {
-          const errorLetters = {} as Record<string, number>
+          // The positions belong to the spelling in the record, which may have been corrected since.
+          const errorLetters = new Map<string, { letter: string; index: number; count: number }>()
           groupRecord.records.forEach((record) => {
             for (const index in record.mistakes) {
               const mistakes = record.mistakes[index]
               if (mistakes.length > 0) {
-                errorLetters[index] = (errorLetters[index] ?? 0) + mistakes.length
+                const letter = record.word[Number(index)]
+                const old = errorLetters.get(index + letter)
+                errorLetters.set(index + letter, { letter, index: Number(index), count: (old?.count ?? 0) + mistakes.length })
               }
             }
           })
@@ -67,10 +74,9 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
               acc += cur.wrongCount
               return acc
             }, 0),
-            errorLetters,
-            errorChar: Object.entries(errorLetters)
-              .sort((a, b) => b[1] - a[1])
-              .map(([index]) => groupRecord.word[Number(index)]),
+            errorChar: Array.from(errorLetters.values())
+              .sort((a, b) => b.count - a.count || a.index - b.index)
+              .map(({ letter }) => letter),
 
             latestErrorTime: groupRecord.records.reduce((acc, cur) => {
               acc = Math.max(acc, cur.timeStamp)
@@ -82,7 +88,7 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
 
         setErrorData(res)
       })
-  }, [dict.id, wordList, reload])
+  }, [dict.id, wordList, reload, lateCount])
 
   return { errorWordData, isLoading, error }
 }

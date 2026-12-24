@@ -18,6 +18,17 @@ export interface IWordRecord {
   isPeeked?: boolean
   // 默写的方式，看着单词输入时没有。和 isPeeked 一样没有索引
   dictation?: WordDictationType
+  // 第一次打错的时间，单位为 ms，没打错时没有。打错后就存下记录，打完时再改，靠它认出是同一次。没有索引
+  startedAt?: number
+}
+
+/**
+ * Two records with the same content are the same attempt. The dictionary and the chapter are left out: the site moves
+ * mistakes that were filed under a review, and an older backup has them from before that. A record with a mistake is saved
+ * before the end of the word and still changes, but not the time of its first mistake.
+ */
+export function getWordContent({ word, timeStamp, timing, wrongCount, startedAt }: Partial<IWordRecord>) {
+  return JSON.stringify(startedAt === undefined ? [word, timeStamp, timing, wrongCount] : [word, startedAt])
 }
 
 export interface LetterMistakes {

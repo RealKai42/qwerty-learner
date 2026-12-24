@@ -37,7 +37,7 @@
     {
         "name": "sumimasen", 
         "trans": [
-            "对不起/对不起"
+            "对不起；劳驾"
         ], 
         "notation": "すみません"
     }, 
@@ -65,7 +65,7 @@
     {
         "name": "watashi", 
         "trans": [
-            "我/我"
+            "我"
         ], 
         "notation": "わたし"
     }, 
@@ -373,7 +373,7 @@
     {
         "name": "asa", 
         "trans": [
-            "上午"
+            "早上，早晨"
         ], 
         "notation": "朝(あさ)"
     }, 
@@ -464,7 +464,7 @@
     {
         "name": "mazui", 
         "trans": [
-            "可怕"
+            "难吃，不好吃"
         ], 
         "notation": "不味(まず)い"
     }, 
@@ -497,11 +497,11 @@
         "notation": "苦(にが)い"
     }, 
     {
-        "name": "tsurai", 
+        "name": "karai", 
         "trans": [
-            "辣/辣"
+            "辣"
         ], 
-        "notation": "辛(つら)い"
+        "notation": "辛(から)い"
     }, 
     {
         "name": "atsui", 
@@ -541,7 +541,7 @@
     {
         "name": "suru", 
         "trans": [
-            "去做"
+            "做"
         ], 
         "notation": "する"
     }, 
@@ -562,14 +562,14 @@
     {
         "name": "hanasu", 
         "trans": [
-            "说话/说话"
+            "说话"
         ], 
         "notation": "話(はな)す"
     }, 
     {
         "name": "iu", 
         "trans": [
-            "要说"
+            "说；叫作"
         ], 
         "notation": "言(い)う"
     }, 
@@ -604,7 +604,7 @@
     {
         "name": "hashiru", 
         "trans": [
-            "运行"
+            "跑"
         ], 
         "notation": "走(はし)る"
     }, 

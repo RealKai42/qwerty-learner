@@ -140,8 +140,10 @@
     {
         "name": "National Day",
         "trans": [
-            "na. 国庆日"
-        ]
+            "国庆日"
+        ],
+        "usphone": "ˈnæʃənəl deɪ",
+        "ukphone": "ˈnæʃənəl deɪ"
     },
     {
         "name": "stay",
@@ -409,7 +411,7 @@
     {
         "name": "have a good time",
         "trans": [
-            "na. 过得愉快；很愉快"
+            "过得愉快；很愉快"
         ]
     },
     {
@@ -448,7 +450,7 @@
     {
         "name": "at first",
         "trans": [
-            "na. 首先"
+            "首先"
         ]
     },
     {
@@ -465,7 +467,7 @@
     {
         "name": "fall over",
         "trans": [
-            "na. 倒了；落在地上；(计算机)程序停止运行；跌倒"
+            "倒了；落在地上；(计算机)程序停止运行；跌倒"
         ]
     },
     {
@@ -484,7 +486,9 @@
         "trans": [
             "n. 许多",
             "adv. 常"
-        ]
+        ],
+        "usphone": "ə lɑt",
+        "ukphone": "ə lɒt"
     },
     {
         "name": "able",
@@ -498,7 +502,9 @@
         "name": "be able to",
         "trans": [
             "v. 能够"
-        ]
+        ],
+        "usphone": "bi ˈeɪbl tu",
+        "ukphone": "bi ˈeɪbl tu"
     },
     {
         "name": "skate",
@@ -539,7 +545,7 @@
     {
         "name": "long ago",
         "trans": [
-            "na. 从前；老早"
+            "从前；老早"
         ]
     },
     {
@@ -717,7 +723,7 @@
             "conj. 考虑到；既然；当…时；在…时；如果",
             "n. 时间，时候；日期；场合",
             "adv. 什么时候，何时；（用于时间的表达方式之后）在那时；其时；当时",
-            "pron. 那时；什么时侯"
+            "pron. 那时；什么时候"
         ],
         "usphone": "[wen]",
         "ukphone": "[wen]"
@@ -806,7 +812,9 @@
         "trans": [
             "n. 许多",
             "adv. 常"
-        ]
+        ],
+        "usphone": "ə lɑt",
+        "ukphone": "ə lɒt"
     },
     {
         "name": "happen",
@@ -819,7 +827,7 @@
     {
         "name": "fall off",
         "trans": [
-            "na. 下降；(从马上)掉下来；扫兴颓丧；离开"
+            "下降；(从马上)掉下来；扫兴颓丧；离开"
         ]
     },
     {
@@ -971,7 +979,9 @@
         "name": "a lot of",
         "trans": [
             "det. 许多"
-        ]
+        ],
+        "usphone": "ə lɑːt əv",
+        "ukphone": "ə lɒt əv"
     },
     {
         "name": "exercise",

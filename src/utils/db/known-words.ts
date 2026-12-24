@@ -1,6 +1,7 @@
 import type { IWordBookEntry } from './record'
-import { entryKey, orFallback, toEntry } from './word-book'
+import { entryKey, orFallback, removeEntries, toCurrentEntries, toEntry } from './word-book'
 import type { Dictionary, LanguageType, Word } from '@/typings'
+import { getCurrentSpelling, isOldName } from '@/utils/renamedWords'
 import { safeStorage } from '@/utils/safeStorage'
 import type { Table } from 'dexie'
 import Dexie, { liveQuery } from 'dexie'
@@ -50,8 +51,19 @@ function subscribe(listener: () => void) {
   }
 }
 
+/** The key of each known word. One that was saved with a misspelling also has the key of the corrected word. */
+async function readKeys() {
+  const keys: string[][] = await knownWordsDB.words.toCollection().primaryKeys()
+  const oldKeys = keys.filter(([, name]) => isOldName(name)) as [string, string, string][]
+  if (oldKeys.length === 0) return keys
+  const entries = await knownWordsDB.words.bulkGet(oldKeys)
+  return keys.concat(
+    entries.flatMap((entry) => (entry ? [entryKey(entry.language, { ...entry, ...getCurrentSpelling(entry.dict, entry) })] : [])),
+  )
+}
+
 // Also follows the changes in other tabs.
-liveQuery(() => knownWordsDB.words.toCollection().primaryKeys()).subscribe({
+liveQuery(readKeys).subscribe({
   next: (keys) => {
     if (keys.length > 0) setFlag()
     update(new Set(keys.map((key) => JSON.stringify(key))))
@@ -87,22 +99,28 @@ export function useAreKnownWordsReady(): boolean {
 
 /** The known words, latest first. `undefined` while they load, `null` when they can't be read. */
 export function useKnownWords(): IWordBookEntry[] | null | undefined {
-  return useLiveQuery(() => orFallback(() => knownWordsDB.words.orderBy('addedAt').reverse().toArray(), null), [])
+  return useLiveQuery(
+    () => orFallback(async () => toCurrentEntries(await knownWordsDB.words.orderBy('addedAt').reverse().toArray()), null),
+    [],
+  )
 }
 
 /** Throws when the browser blocks the storage. */
 export async function addKnownWord(word: Word, source: Pick<Dictionary, 'id' | 'language' | 'languageCategory'>) {
-  await restoreKnownWord(toEntry(word, source))
+  await restoreKnownWord([toEntry(word, source)])
 }
 
-export async function restoreKnownWord(entry: IWordBookEntry) {
-  await knownWordsDB.words.put(entry)
-  update(new Set(knownKeys).add(keyOf(entry, entry.language)))
+export async function restoreKnownWord(entries: IWordBookEntry[]) {
+  await knownWordsDB.words.bulkPut(entries)
+  const keys = new Set(knownKeys)
+  entries.concat(toCurrentEntries(entries)).forEach((entry) => keys.add(keyOf(entry, entry.language)))
+  update(keys)
 }
 
 export async function removeKnownWord(word: Word, language: LanguageType) {
-  await knownWordsDB.words.delete(entryKey(language, word))
+  const entries = await removeEntries(knownWordsDB.words, language, word)
   const keys = new Set(knownKeys)
-  keys.delete(keyOf(word, language))
+  ;[word, ...entries].forEach((item) => keys.delete(keyOf(item, language)))
   update(keys)
+  return entries
 }

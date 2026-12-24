@@ -3,25 +3,33 @@
         "name": "administration",
         "trans": [
             "n. 行政，管理"
-        ]
+        ],
+        "usphone": "ədˌmɪnɪˈstreɪʃn",
+        "ukphone": "ədˌmɪnɪˈstreɪʃn"
     },
     {
         "name": "office",
         "trans": [
             "n. 办公室"
-        ]
+        ],
+        "usphone": "ˈɑːfɪs",
+        "ukphone": "ˈɒfɪs"
     },
     {
         "name": "clerical",
         "trans": [
             "adj. 文书的"
-        ]
+        ],
+        "usphone": "ˈklerɪkl",
+        "ukphone": "ˈklerɪkl"
     },
     {
         "name": "file",
         "trans": [
             "v. 归档；n. 文件夹"
-        ]
+        ],
+        "usphone": "faɪl",
+        "ukphone": "faɪl"
     },
     {
         "name": "computer-literate",
@@ -33,19 +41,25 @@
         "name": "teleconference",
         "trans": [
             "n. 电信会议"
-        ]
+        ],
+        "usphone": "ˈtelikɑːnfərəns",
+        "ukphone": "ˈtelikɒnfərəns"
     },
     {
         "name": "type",
         "trans": [
             "v. 打字；n. 类型"
-        ]
+        ],
+        "usphone": "taɪp",
+        "ukphone": "taɪp"
     },
     {
         "name": "spreadsheet",
         "trans": [
             "n. 电子数据表"
-        ]
+        ],
+        "usphone": "ˈsprɛdˌʃit",
+        "ukphone": "ˈsprɛdʃiːt"
     },
     {
         "name": "data entry",
@@ -57,133 +71,177 @@
         "name": "interpersonal",
         "trans": [
             "adj. 人际的"
-        ]
+        ],
+        "usphone": "ˌɪntərˈpɜːrsənl",
+        "ukphone": "ˌɪntəˈpɜːsənl"
     },
     {
         "name": "organisational",
         "trans": [
             "adj. 组织的"
-        ]
+        ],
+        "usphone": "ˌɔrɡənɪˈzeɪʃənᵊl",
+        "ukphone": "ˌɔːɡənaɪˈzeɪʃᵊnᵊl"
     },
     {
         "name": "communicate",
         "trans": [
             "v. 沟通"
-        ]
+        ],
+        "usphone": "kəˈmjuːnɪkeɪt",
+        "ukphone": "kəˈmjuːnɪkeɪt"
     },
     {
         "name": "flexible",
         "trans": [
             "adj. 灵活的，有弹性的"
-        ]
+        ],
+        "usphone": "ˈfleksəbl",
+        "ukphone": "ˈfleksəbl"
     },
     {
         "name": "overtime",
         "trans": [
             "adv. 超时地；adj. 超时的"
-        ]
+        ],
+        "usphone": "ˈoʊvərtaɪm",
+        "ukphone": "ˈəʊvətaɪm"
     },
     {
         "name": "position",
         "trans": [
             "n. 职位"
-        ]
+        ],
+        "usphone": "pəˈzɪʃn",
+        "ukphone": "pəˈzɪʃn"
     },
     {
         "name": "occupation",
         "trans": [
             "n. 职业"
-        ]
+        ],
+        "usphone": "ˌɑːkjuˈpeɪʃn",
+        "ukphone": "ˌɒkjuˈpeɪʃn"
     },
     {
         "name": "part-time",
         "trans": [
             "adj. 兼职的"
-        ]
+        ],
+        "usphone": "ˌpɑːrt ˈtaɪm",
+        "ukphone": "ˌpɑːt ˈtaɪm"
     },
     {
         "name": "full-time",
         "trans": [
             "adj. 全职的"
-        ]
+        ],
+        "usphone": "ˌfʊl ˈtaɪm",
+        "ukphone": "ˌfʊl ˈtaɪm"
     },
     {
         "name": "temporary",
         "trans": [
             "adj. 临时的，暂时的"
-        ]
+        ],
+        "usphone": "ˈtempəreri",
+        "ukphone": "ˈtemprəri"
     },
     {
         "name": "internship",
         "trans": [
             "n. 实习"
-        ]
+        ],
+        "usphone": "ˈɪntɜːrnʃɪp",
+        "ukphone": "ˈɪntɜːnʃɪp"
     },
     {
         "name": "intern",
         "trans": [
             "n. 实习生"
-        ]
+        ],
+        "usphone": "ˈɪntɜːrn",
+        "ukphone": "ɪnˈtɜːn"
     },
     {
         "name": "cleaner",
         "trans": [
             "n. 清洁工"
-        ]
+        ],
+        "usphone": "ˈkliːnər",
+        "ukphone": "ˈkliːnə"
     },
     {
         "name": "receptionist",
         "trans": [
             "n. 接待员"
-        ]
+        ],
+        "usphone": "rɪˈsepʃənɪst",
+        "ukphone": "rɪˈsepʃənɪst"
     },
     {
         "name": "secretary",
         "trans": [
             "n. 秘书"
-        ]
+        ],
+        "usphone": "ˈsekrəteri",
+        "ukphone": "ˈsekrətri"
     },
     {
         "name": "representative",
         "trans": [
             "n. 代表"
-        ]
+        ],
+        "usphone": "ˌreprɪˈzentətɪv",
+        "ukphone": "ˌreprɪˈzentətɪv"
     },
     {
         "name": "engineer",
         "trans": [
             "n. 工程师"
-        ]
+        ],
+        "usphone": "ˌendʒɪˈnɪr",
+        "ukphone": "ˌendʒɪˈnɪə"
     },
     {
         "name": "accountant",
         "trans": [
             "n. 会计师"
-        ]
+        ],
+        "usphone": "əˈkaʊntənt",
+        "ukphone": "əˈkaʊntənt"
     },
     {
         "name": "staff",
         "trans": [
             "n. 员工"
-        ]
+        ],
+        "usphone": "stæf",
+        "ukphone": "stæf"
     },
     {
         "name": "manager",
         "trans": [
             "n. 经理"
-        ]
+        ],
+        "usphone": "ˈmænɪdʒər",
+        "ukphone": "ˈmænɪdʒə(r)"
     },
     {
         "name": "freelancer",
         "trans": [
             "n. 自由职业者"
-        ]
+        ],
+        "usphone": "ˈfriːlænsər",
+        "ukphone": "ˈfriːlɑːnsə(r)"
     },
     {
         "name": "assistant",
         "trans": [
             "n. 助手，助理"
-        ]
+        ],
+        "usphone": "əˈsɪstənt",
+        "ukphone": "əˈsɪstənt"
     },
     {
         "name": "customer service",

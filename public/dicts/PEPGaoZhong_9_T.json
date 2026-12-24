@@ -34,7 +34,7 @@
     {
         "name": "jumping jack",
         "trans": [
-            "跳爆竹"
+            "开合跳"
         ],
         "usphone": "",
         "ukphone": ""
@@ -50,8 +50,7 @@
     {
         "name": "lunge",
         "trans": [
-            "刺",
-            "越近，前冲"
+            "刺；猛冲，扑"
         ],
         "usphone": "lʌndʒ",
         "ukphone": "lʌn(d)ʒ"
@@ -73,7 +72,7 @@
         "ukphone": ""
     },
     {
-        "name": "Guiness Book of World Records",
+        "name": "Guinness Book of World Records",
         "trans": [
             "《吉尼斯世界纪录大全》"
         ],
@@ -129,12 +128,12 @@
         "ukphone": ""
     },
     {
-        "name": "ajustment",
+        "name": "adjustment",
         "trans": [
             "调节，调整"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "əˈdʒʌstmənt",
+        "ukphone": "əˈdʒʌstmənt"
     },
     {
         "name": "tough",
@@ -166,13 +165,13 @@
         "trans": [
             "体操，体能训练"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "dʒɪmˈnæstɪks",
+        "ukphone": "dʒɪmˈnæstɪks"
     },
     {
         "name": "gymnastically",
         "trans": [
-            "体能训练方面"
+            "在体操方面；用体操动作"
         ],
         "usphone": "",
         "ukphone": ""
@@ -182,7 +181,7 @@
         "trans": [
             "不太健康的；不适宜的"
         ],
-        "usphone": "",
+        "usphone": "ʌnˈfɪt",
         "ukphone": "ʌn'fɪt"
     },
     {
@@ -374,8 +373,8 @@
         "trans": [
             "三项全能运动员"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "traɪˈæθliːt",
+        "ukphone": "traɪˈæθliːt"
     },
     {
         "name": "amateur",
@@ -1118,7 +1117,7 @@
     {
         "name": "set loose",
         "trans": [
-            "出发，开始"
+            "释放；放出"
         ],
         "usphone": "",
         "ukphone": ""
@@ -1256,8 +1255,8 @@
         "trans": [
             "大堡礁"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ɡreɪt ˈbæriər rif",
+        "ukphone": "ɡreɪt ˈbærɪə riːf"
     },
     {
         "name": "brochure",
@@ -1462,7 +1461,7 @@
     {
         "name": "Nullarbor",
         "trans": [
-            "纳拉伯平原（位于澳大利亚西南部，火箭制造基地和试验场）"
+            "纳拉伯平原（位于澳大利亚西南部）"
         ],
         "usphone": "",
         "ukphone": ""
@@ -1769,8 +1768,8 @@
         "trans": [
             "抢走"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "snætʃ",
+        "ukphone": "snætʃ"
     },
     {
         "name": "amongst",
@@ -1810,7 +1809,7 @@
             "虫媒"
         ],
         "usphone": "'pɑlɪnetɚ",
-        "ukphone": ""
+        "ukphone": "ˈpɒlɪneɪtə"
     },
     {
         "name": "courtyard",
@@ -1839,10 +1838,10 @@
     {
         "name": "date back to",
         "trans": [
-            "追述到，远在……年代"
+            "追溯到，远在……年代"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "deɪt bæk tə",
+        "ukphone": "deɪt bæk tə"
     },
     {
         "name": "distant",
@@ -1914,8 +1913,8 @@
         "trans": [
             "尽力，竭力"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ɪnˈdevər",
+        "ukphone": "ɪnˈdevə"
     },
     {
         "name": "anchor",
@@ -2092,7 +2091,7 @@
             "灌溉"
         ],
         "usphone": "ˌɪrɪˈɡeʃn",
-        "ukphone": ""
+        "ukphone": "ˌɪrɪˈɡeɪʃn"
     },
     {
         "name": "weed",
@@ -2159,7 +2158,7 @@
         "ukphone": ""
     },
     {
-        "name": "Raffesia arnoldii",
+        "name": "Rafflesia arnoldii",
         "trans": [
             "大王花"
         ],
@@ -2621,8 +2620,8 @@
         "trans": [
             "发言人"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "ˈspoʊksmən",
+        "ukphone": "ˈspəʊksmən"
     },
     {
         "name": "fluent",
@@ -2651,7 +2650,7 @@
     {
         "name": "appoint",
         "trans": [
-            "约定，约定；任命"
+            "约定；任命"
         ],
         "usphone": "ə'pɔɪnt",
         "ukphone": "ə'pɒɪnt"
@@ -2721,12 +2720,12 @@
         "ukphone": "mɪs'liːdɪŋ"
     },
     {
-        "name": "disonest",
+        "name": "dishonest",
         "trans": [
             "不诚实的"
         ],
-        "usphone": "",
-        "ukphone": ""
+        "usphone": "dɪs'ɑnɪst",
+        "ukphone": "dɪs'ɒnɪst"
     },
     {
         "name": "alcoholic",

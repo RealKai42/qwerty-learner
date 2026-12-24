@@ -266,7 +266,7 @@ test('another dictionary does not show the examples of the last one', async ({ p
   await expect(example(page)).toBeVisible()
   await page.getByRole('link', { name: 'CET-4' }).click()
   await page
-    .getByRole('button', { name: /^CET-6 大学/ })
+    .getByRole('button', { name: /^CET-6 六级/ })
     .first()
     .click()
   // Both dictionaries start with the same word, so this opens another chapter.

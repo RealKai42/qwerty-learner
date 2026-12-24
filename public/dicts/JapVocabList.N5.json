@@ -84,11 +84,11 @@
         "notation": "呼(よ)ぶ"
     },
     {
-        "name": "kakekakaru",
+        "name": "kakaru",
         "trans": [
             "to take time or money"
         ],
-        "notation": "掛(かけ)かかる"
+        "notation": "掛(か)かる"
     },
     {
         "name": "kouban",
@@ -133,11 +133,11 @@
         "notation": "毎月(まいつき)"
     },
     {
-        "name": "taisei",
+        "name": "oozei",
         "trans": [
             "great number of people"
         ],
-        "notation": "大勢(たいせい)"
+        "notation": "大勢(おおぜい)"
     },
     {
         "name": "marui/marui",
@@ -147,11 +147,11 @@
         "notation": "丸(まる)い/円(まる)い"
     },
     {
-        "name": "kaku",
+        "name": "kado",
         "trans": [
             "a corner"
         ],
-        "notation": "角(かく)"
+        "notation": "角(かど)"
     },
     {
         "name": "daisuki",
@@ -280,11 +280,11 @@
         "notation": "デパート"
     },
     {
-        "name": "nananichi",
+        "name": "nanoka",
         "trans": [
             "seven days,the seventh day"
         ],
-        "notation": "七(なな)日(にち)"
+        "notation": "七日(なのか)"
     },
     {
         "name": "kiru",
@@ -413,11 +413,11 @@
         "notation": "鍵(かぎ)"
     },
     {
-        "name": "ojunmawarisan",
+        "name": "omawarisan",
         "trans": [
             "friendly term for policeman"
         ],
-        "notation": "お巡(じゅん)まわりさん"
+        "notation": "お巡(まわ)りさん"
     },
     {
         "name": "jitensha",
@@ -875,11 +875,11 @@
         "notation": "英語(えいご)"
     },
     {
-        "name": "oru",
+        "name": "iru",
         "trans": [
             "to be, to have (used for people and animals)"
         ],
-        "notation": "居(お)る"
+        "notation": "居(い)る"
     },
     {
         "name": "ki",
@@ -1057,11 +1057,11 @@
         "notation": "ラジオ"
     },
     {
-        "name": "akai",
+        "name": "akarui",
         "trans": [
             "bright"
         ],
-        "notation": "明(あか)い"
+        "notation": "明(あか)るい"
     },
     {
         "name": "atsui",
@@ -1610,11 +1610,11 @@
         "notation": "切符(きっぷ)"
     },
     {
-        "name": "yonnichi",
+        "name": "yokka",
         "trans": [
             "four days, fouth day of the month"
         ],
-        "notation": "四(よん)日(にち)"
+        "notation": "四日(よっか)"
     },
     {
         "name": "tooi",
@@ -1680,11 +1680,11 @@
         "notation": "飛(と)ぶ"
     },
     {
-        "name": "hachinichi",
+        "name": "youka",
         "trans": [
             "eight days, eighth day of the month"
         ],
-        "notation": "八(はち)日(にち)"
+        "notation": "八日(ようか)"
     },
     {
         "name": "jibun",
@@ -1918,11 +1918,11 @@
         "notation": "来(く)る"
     },
     {
-        "name": "sannichi",
+        "name": "mikka",
         "trans": [
             "three days, third day of the month"
         ],
-        "notation": "三(さん)日(にち)"
+        "notation": "三日(みっか)"
     },
     {
         "name": "osoi",
@@ -2373,11 +2373,11 @@
         "notation": "伯父(おじ)/叔父(おじ)"
     },
     {
-        "name": "gonichi",
+        "name": "itsuka",
         "trans": [
             "five days, fifth day"
         ],
-        "notation": "五(ご)日(にち)"
+        "notation": "五日(いつか)"
     },
     {
         "name": "saku",
@@ -2464,11 +2464,11 @@
         "notation": "ある"
     },
     {
-        "name": "ideguchi",
+        "name": "deguchi",
         "trans": [
             "exit"
         ],
-        "notation": "出口(いでぐち)"
+        "notation": "出口(でぐち)"
     },
     {
         "name": "saki",
@@ -2884,11 +2884,11 @@
         "notation": "八(はち)"
     },
     {
-        "name": "ban",
+        "name": "man",
         "trans": [
             "ten thousand"
         ],
-        "notation": "万(ばん)"
+        "notation": "万(まん)"
     },
     {
         "name": "tatemono",
@@ -2933,11 +2933,11 @@
         "notation": "銀行(ぎんこう)"
     },
     {
-        "name": "kyuunichi",
+        "name": "kokonoka",
         "trans": [
             "nine days, ninth day"
         ],
-        "notation": "九(きゅう)日(にち)"
+        "notation": "九日(ここのか)"
     },
     {
         "name": "magaru",
@@ -2989,11 +2989,11 @@
         "notation": "座(すわ)る"
     },
     {
-        "name": "ninichi",
+        "name": "futsuka",
         "trans": [
             "two days, second day of the month"
         ],
-        "notation": "二(に)日(にち)"
+        "notation": "二日(ふつか)"
     },
     {
         "name": "gohan",
@@ -3381,11 +3381,11 @@
         "notation": "貸(か)す"
     },
     {
-        "name": "juunichi",
+        "name": "tooka",
         "trans": [
             "ten days,the tenth day"
         ],
-        "notation": "十(じゅう)日(にち)"
+        "notation": "十日(とおか)"
     },
     {
         "name": "shimeru",
@@ -3423,11 +3423,11 @@
         "notation": "奥(おく)さん"
     },
     {
-        "name": "rokunichi",
+        "name": "muika",
         "trans": [
             "six days, sixth day of the month"
         ],
-        "notation": "六(ろく)日(にち)"
+        "notation": "六日(むいか)"
     },
     {
         "name": "kousaten",
@@ -3990,11 +3990,11 @@
         "notation": "この"
     },
     {
-        "name": "nijuunichi",
+        "name": "hatsuka",
         "trans": [
             "twenty days,twentieth"
         ],
-        "notation": "二(に)十(じゅう)日(にち)"
+        "notation": "二十日(はつか)"
     },
     {
         "name": "saifu",
@@ -4501,11 +4501,11 @@
         "notation": "いちばん"
     },
     {
-        "name": "najiranai",
+        "name": "tsumaranai",
         "trans": [
             "boring"
         ],
-        "notation": "詰(なじ)らない"
+        "notation": "詰(つま)らない"
     },
     {
         "name": "hiku",
@@ -4676,10 +4676,10 @@
         "notation": "灰皿(はいざら)"
     },
     {
-        "name": "nijuusai",
+        "name": "hatachi",
         "trans": [
             "20 years old,20th year"
         ],
-        "notation": "二(に)十(じゅう)歳(さい)"
+        "notation": "二十歳(はたち)"
     }
 ]

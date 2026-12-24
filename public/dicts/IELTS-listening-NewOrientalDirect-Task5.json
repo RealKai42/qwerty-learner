@@ -15,61 +15,81 @@
         "name": "clinic",
         "trans": [
             "n. 诊所"
-        ]
+        ],
+        "usphone": "ˈklɪnɪk",
+        "ukphone": "ˈklɪnɪk"
     },
     {
         "name": "infirmary",
         "trans": [
             "n. 医务室"
-        ]
+        ],
+        "usphone": "ɪnˈfɜːrməri",
+        "ukphone": "ɪnˈfɜːməri"
     },
     {
         "name": "emergency",
         "trans": [
             "n. 紧急情况"
-        ]
+        ],
+        "usphone": "ɪˈmɜːrdʒənsi",
+        "ukphone": "ɪˈmɜːdʒənsi"
     },
     {
         "name": "outpatient",
         "trans": [
             "n. 门诊；门诊病人"
-        ]
+        ],
+        "usphone": "ˈaʊtˌpeɪʃənt",
+        "ukphone": "ˈaʊtˌpeɪʃənt"
     },
     {
         "name": "practitioner",
         "trans": [
             "n. （医学界或法律界的）从业人员"
-        ]
+        ],
+        "usphone": "prækˈtɪʃənər",
+        "ukphone": "prækˈtɪʃənə"
     },
     {
         "name": "dentist",
         "trans": [
             "n. 牙医"
-        ]
+        ],
+        "usphone": "ˈdentɪst",
+        "ukphone": "ˈdentɪst"
     },
     {
         "name": "veterinarian",
         "trans": [
             "n. 兽医"
-        ]
+        ],
+        "usphone": "ˌvetərɪˈneriən",
+        "ukphone": "ˌvetərɪˈneəriən"
     },
     {
         "name": "surgeon",
         "trans": [
             "n. 外科医生"
-        ]
+        ],
+        "usphone": "ˈsɜːrdʒən",
+        "ukphone": "ˈsɜːdʒən"
     },
     {
         "name": "physician",
         "trans": [
             "n. 内科医生"
-        ]
+        ],
+        "usphone": "fɪˈzɪʃn",
+        "ukphone": "fɪˈzɪʃn"
     },
     {
         "name": "physicist",
         "trans": [
             "n. 物理学家"
-        ]
+        ],
+        "usphone": "ˈfɪzɪsɪst",
+        "ukphone": "ˈfɪzɪsɪst"
     },
     {
         "name": "have a flu",
@@ -87,31 +107,41 @@
         "name": "infectious",
         "trans": [
             "adj. 传染的"
-        ]
+        ],
+        "usphone": "ɪnˈfekʃəs",
+        "ukphone": "ɪnˈfekʃəs"
     },
     {
         "name": "fever",
         "trans": [
             "n. 发烧；v. 发烧"
-        ]
+        ],
+        "usphone": "ˈfiːvər",
+        "ukphone": "ˈfiːvə(r)"
     },
     {
         "name": "headache",
         "trans": [
             "n. 头疼"
-        ]
+        ],
+        "usphone": "ˈhedeɪk",
+        "ukphone": "ˈhedeɪk"
     },
     {
         "name": "cough",
         "trans": [
             "n. 咳嗽；v. 咳嗽"
-        ]
+        ],
+        "usphone": "kɔːf",
+        "ukphone": "kɒf"
     },
     {
         "name": "sneeze",
         "trans": [
             "n. 喷嚏；v. 打喷嚏"
-        ]
+        ],
+        "usphone": "sniːz",
+        "ukphone": "sniːz"
     },
     {
         "name": "have a stuffed nose",
@@ -147,55 +177,73 @@
         "name": "shoulder",
         "trans": [
             "n. 肩膀"
-        ]
+        ],
+        "usphone": "ˈʃoʊldər",
+        "ukphone": "ˈʃəʊldə"
     },
     {
         "name": "back",
         "trans": [
             "n. 背"
-        ]
+        ],
+        "usphone": "bæk",
+        "ukphone": "bæk"
     },
     {
         "name": "wrist",
         "trans": [
             "n. 手腕"
-        ]
+        ],
+        "usphone": "rɪst",
+        "ukphone": "rɪst"
     },
     {
         "name": "elbow",
         "trans": [
             "n. 手肘"
-        ]
+        ],
+        "usphone": "ˈelboʊ",
+        "ukphone": "ˈelbəʊ"
     },
     {
         "name": "knee",
         "trans": [
             "n. 膝盖"
-        ]
+        ],
+        "usphone": "niː",
+        "ukphone": "niː"
     },
     {
         "name": "toe",
         "trans": [
             "n. 脚趾"
-        ]
+        ],
+        "usphone": "toʊ",
+        "ukphone": "təʊ"
     },
     {
         "name": "waist",
         "trans": [
             "n. 腰"
-        ]
+        ],
+        "usphone": "weɪst",
+        "ukphone": "weɪst"
     },
     {
         "name": "finger",
         "trans": [
             "n. 手指"
-        ]
+        ],
+        "usphone": "ˈfɪŋɡər",
+        "ukphone": "ˈfɪŋɡə"
     },
     {
         "name": "ankle",
         "trans": [
             "n. 脚踝"
-        ]
+        ],
+        "usphone": "ˈæŋkl",
+        "ukphone": "ˈæŋkl"
     },
     {
         "name": "get a pounding",
@@ -207,24 +255,32 @@
         "name": "sprain",
         "trans": [
             "n. 扭伤；v. 扭伤"
-        ]
+        ],
+        "usphone": "spren",
+        "ukphone": "spreɪn"
     },
     {
         "name": "insomnia",
         "trans": [
             "n. 失眠"
-        ]
+        ],
+        "usphone": "ɪnˈsɑːmniə",
+        "ukphone": "ɪnˈsɒmniə"
     },
     {
         "name": "vomit",
         "trans": [
             "n. 呕吐；v. 呕吐"
-        ]
+        ],
+        "usphone": "ˈvɑːmɪt",
+        "ukphone": "ˈvɒmɪt"
     },
     {
         "name": "allergy",
         "trans": [
             "n. 过敏"
-        ]
+        ],
+        "usphone": "ˈælərdʒi",
+        "ukphone": "ˈælədʒi"
     }
 ]

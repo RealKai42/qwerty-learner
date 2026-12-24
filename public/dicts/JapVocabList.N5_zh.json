@@ -84,11 +84,11 @@
         "notation": "呼(よ)ぶ"
     },
     {
-        "name": "kakekakaru",
+        "name": "kakaru",
         "trans": [
             "花费时间或金钱"
         ],
-        "notation": "掛(かけ)かかる"
+        "notation": "掛(か)かる"
     },
     {
         "name": "kouban",
@@ -133,11 +133,11 @@
         "notation": "毎月(まいつき)"
     },
     {
-        "name": "taisei",
+        "name": "oozei",
         "trans": [
-            "人数众多"
+            "许多人，人数众多"
         ],
-        "notation": "大勢(たいせい)"
+        "notation": "大勢(おおぜい)"
     },
     {
         "name": "marui/marui",
@@ -147,16 +147,16 @@
         "notation": "丸(まる)い/円(まる)い"
     },
     {
-        "name": "kaku",
+        "name": "kado",
         "trans": [
-            "角，拐角"
+            "拐角；角"
         ],
-        "notation": "角(かく)"
+        "notation": "角(かど)"
     },
     {
         "name": "daisuki",
         "trans": [
-            "非常讨人喜欢"
+            "非常喜欢"
         ],
         "notation": "大好(だいす)き"
     },
@@ -280,11 +280,11 @@
         "notation": "デパート"
     },
     {
-        "name": "nananichi",
+        "name": "nanoka",
         "trans": [
             "七天，第七天"
         ],
-        "notation": "七(なな)日(にち)"
+        "notation": "七日(なのか)"
     },
     {
         "name": "kiru",
@@ -338,7 +338,7 @@
     {
         "name": "hashiru",
         "trans": [
-            "运行"
+            "跑"
         ],
         "notation": "走(はし)る"
     },
@@ -387,7 +387,7 @@
     {
         "name": "osara",
         "trans": [
-            "盘子、盘子"
+            "盘子"
         ],
         "notation": "お皿(さら)"
     },
@@ -413,11 +413,11 @@
         "notation": "鍵(かぎ)"
     },
     {
-        "name": "ojunmawarisan",
+        "name": "omawarisan",
         "trans": [
             "警察的友好术语"
         ],
-        "notation": "お巡(じゅん)まわりさん"
+        "notation": "お巡(まわ)りさん"
     },
     {
         "name": "jitensha",
@@ -471,7 +471,7 @@
     {
         "name": "dasu",
         "trans": [
-            "放出"
+            "拿出，取出"
         ],
         "notation": "出(だ)す"
     },
@@ -618,14 +618,14 @@
     {
         "name": "kocchi",
         "trans": [
-            "这个人或方式"
+            "这边，这里"
         ],
         "notation": "こっち"
     },
     {
         "name": "sasu",
         "trans": [
-            "伸出双手，举起雨伞"
+            "撑（伞）；照射"
         ],
         "notation": "差(さ)す"
     },
@@ -639,7 +639,7 @@
     {
         "name": "choudo",
         "trans": [
-            "完全"
+            "正好，恰好"
         ],
         "notation": "ちょうど"
     },
@@ -702,7 +702,7 @@
     {
         "name": "yaru",
         "trans": [
-            "去做"
+            "做，干"
         ],
         "notation": "やる"
     },
@@ -856,7 +856,7 @@
     {
         "name": "daijoubu",
         "trans": [
-            "好吧"
+            "没关系，不要紧"
         ],
         "notation": "大丈夫(だいじょうぶ)"
     },
@@ -875,11 +875,11 @@
         "notation": "英語(えいご)"
     },
     {
-        "name": "oru",
+        "name": "iru",
         "trans": [
-            "to be， to have（用于人和动物）"
+            "（人、动物）在，有"
         ],
-        "notation": "居(お)る"
+        "notation": "居(い)る"
     },
     {
         "name": "ki",
@@ -898,7 +898,7 @@
     {
         "name": "motsu",
         "trans": [
-            "举行"
+            "拿着；持有"
         ],
         "notation": "持(も)つ"
     },
@@ -912,7 +912,7 @@
     {
         "name": "miru/miru",
         "trans": [
-            "去看，看"
+            "看，观看"
         ],
         "notation": "見(み)る/観(み)る"
     },
@@ -961,7 +961,7 @@
     {
         "name": "hontou",
         "trans": [
-            "真理"
+            "真的，真实"
         ],
         "notation": "本当(ほんとう)"
     },
@@ -1057,11 +1057,11 @@
         "notation": "ラジオ"
     },
     {
-        "name": "akai",
+        "name": "akarui",
         "trans": [
             "明亮"
         ],
-        "notation": "明(あか)い"
+        "notation": "明(あか)るい"
     },
     {
         "name": "atsui",
@@ -1402,7 +1402,7 @@
     {
         "name": "wakaru",
         "trans": [
-            "被理解"
+            "明白，懂得"
         ],
         "notation": "分(わ)かる"
     },
@@ -1423,7 +1423,7 @@
     {
         "name": "asa",
         "trans": [
-            "上午"
+            "早上，早晨"
         ],
         "notation": "朝(あさ)"
     },
@@ -1610,11 +1610,11 @@
         "notation": "切符(きっぷ)"
     },
     {
-        "name": "yonnichi",
+        "name": "yokka",
         "trans": [
             "四天，每月的第四天"
         ],
-        "notation": "四(よん)日(にち)"
+        "notation": "四日(よっか)"
     },
     {
         "name": "tooi",
@@ -1661,7 +1661,7 @@
     {
         "name": "itai",
         "trans": [
-            "痛苦"
+            "疼，疼痛"
         ],
         "notation": "痛(いた)い"
     },
@@ -1680,11 +1680,11 @@
         "notation": "飛(と)ぶ"
     },
     {
-        "name": "hachinichi",
+        "name": "youka",
         "trans": [
             "八天，每月八日"
         ],
-        "notation": "八(はち)日(にち)"
+        "notation": "八日(ようか)"
     },
     {
         "name": "jibun",
@@ -1696,7 +1696,7 @@
     {
         "name": "narau",
         "trans": [
-            "要了解"
+            "学习（技能）"
         ],
         "notation": "習(なら)う"
     },
@@ -1892,7 +1892,7 @@
     {
         "name": "kochira",
         "trans": [
-            "这个人或方式"
+            "这边，这里"
         ],
         "notation": "こちら"
     },
@@ -1918,11 +1918,11 @@
         "notation": "来(く)る"
     },
     {
-        "name": "sannichi",
+        "name": "mikka",
         "trans": [
             "三天，每月第三天"
         ],
-        "notation": "三(さん)日(にち)"
+        "notation": "三日(みっか)"
     },
     {
         "name": "osoi",
@@ -2039,7 +2039,7 @@
     {
         "name": "nigiyaka",
         "trans": [
-            "熙熙攘攘，熙熙攘"
+            "热闹，繁华"
         ],
         "notation": "賑(にぎ)やか"
     },
@@ -2067,7 +2067,7 @@
     {
         "name": "shimaru",
         "trans": [
-            "关闭，关闭"
+            "关闭"
         ],
         "notation": "閉(し)まる"
     },
@@ -2179,7 +2179,7 @@
     {
         "name": "okashi",
         "trans": [
-            "糖果，糖果"
+            "糖果"
         ],
         "notation": "お菓子(かし)"
     },
@@ -2312,7 +2312,7 @@
     {
         "name": "hoteru",
         "trans": [
-            "旅馆"
+            "宾馆；酒店"
         ],
         "notation": "ホテル"
     },
@@ -2354,7 +2354,7 @@
     {
         "name": "kiku",
         "trans": [
-            "去听，去听，去问"
+            "听；问"
         ],
         "notation": "聞(き)く"
     },
@@ -2368,16 +2368,16 @@
     {
         "name": "oji/oji",
         "trans": [
-            "爷爷，男性老人"
+            "叔叔；伯伯"
         ],
         "notation": "伯父(おじ)/叔父(おじ)"
     },
     {
-        "name": "gonichi",
+        "name": "itsuka",
         "trans": [
             "五天，第五天"
         ],
-        "notation": "五(ご)日(にち)"
+        "notation": "五日(いつか)"
     },
     {
         "name": "saku",
@@ -2459,16 +2459,16 @@
     {
         "name": "aru",
         "trans": [
-            "to be，to have（用于无生命的物体）"
+            "有；存在（指无生命物）"
         ],
         "notation": "ある"
     },
     {
-        "name": "ideguchi",
+        "name": "deguchi",
         "trans": [
-            "退出"
+            "出口"
         ],
-        "notation": "出口(いでぐち)"
+        "notation": "出口(でぐち)"
     },
     {
         "name": "saki",
@@ -2550,7 +2550,7 @@
     {
         "name": "shiru",
         "trans": [
-            "要知道"
+            "知道；懂得"
         ],
         "notation": "知(し)る"
     },
@@ -2788,7 +2788,7 @@
     {
         "name": "hosoi",
         "trans": [
-            "薄"
+            "细；窄"
         ],
         "notation": "細(ほそ)い"
     },
@@ -2844,7 +2844,7 @@
     {
         "name": "atari",
         "trans": [
-            "面积"
+            "附近，周围"
         ],
         "notation": "辺(あたり)"
     },
@@ -2884,11 +2884,11 @@
         "notation": "八(はち)"
     },
     {
-        "name": "ban",
+        "name": "man",
         "trans": [
             "万"
         ],
-        "notation": "万(ばん)"
+        "notation": "万(まん)"
     },
     {
         "name": "tatemono",
@@ -2914,7 +2914,7 @@
     {
         "name": "oku",
         "trans": [
-            "把"
+            "放，放置"
         ],
         "notation": "置(お)く"
     },
@@ -2933,11 +2933,11 @@
         "notation": "銀行(ぎんこう)"
     },
     {
-        "name": "kyuunichi",
+        "name": "kokonoka",
         "trans": [
             "九天，第九天"
         ],
-        "notation": "九(きゅう)日(にち)"
+        "notation": "九日(ここのか)"
     },
     {
         "name": "magaru",
@@ -2956,7 +2956,7 @@
     {
         "name": "bunshou",
         "trans": [
-            "句子，文本"
+            "文章；短文"
         ],
         "notation": "文章(ぶんしょう)"
     },
@@ -2989,11 +2989,11 @@
         "notation": "座(すわ)る"
     },
     {
-        "name": "ninichi",
+        "name": "futsuka",
         "trans": [
             "两天，每月的第二天"
         ],
-        "notation": "二(に)日(にち)"
+        "notation": "二日(ふつか)"
     },
     {
         "name": "gohan",
@@ -3103,7 +3103,7 @@
     {
         "name": "massugu",
         "trans": [
-            "直行，直行"
+            "直行；笔直"
         ],
         "notation": "真(ま)っ直(す)ぐ"
     },
@@ -3152,7 +3152,7 @@
     {
         "name": "suru",
         "trans": [
-            "去做"
+            "做"
         ],
         "notation": "する"
     },
@@ -3334,7 +3334,7 @@
     {
         "name": "kuchi",
         "trans": [
-            "嘴巴，张开"
+            "嘴巴；出入口"
         ],
         "notation": "口(くち)"
     },
@@ -3381,11 +3381,11 @@
         "notation": "貸(か)す"
     },
     {
-        "name": "juunichi",
+        "name": "tooka",
         "trans": [
             "十天，第十天"
         ],
-        "notation": "十(じゅう)日(にち)"
+        "notation": "十日(とおか)"
     },
     {
         "name": "shimeru",
@@ -3423,11 +3423,11 @@
         "notation": "奥(おく)さん"
     },
     {
-        "name": "rokunichi",
+        "name": "muika",
         "trans": [
             "六天，每月第六天"
         ],
-        "notation": "六(ろく)日(にち)"
+        "notation": "六日(むいか)"
     },
     {
         "name": "kousaten",
@@ -3488,7 +3488,7 @@
     {
         "name": "haru",
         "trans": [
-            "坚持"
+            "贴；粘"
         ],
         "notation": "貼(は)る"
     },
@@ -3691,7 +3691,7 @@
     {
         "name": "ano",
         "trans": [
-            "那边"
+            "那（修饰名词）"
         ],
         "notation": "あの"
     },
@@ -3705,7 +3705,7 @@
     {
         "name": "furu",
         "trans": [
-            "跌倒，例如下雨或下雪"
+            "下（雨、雪）"
         ],
         "notation": "降(ふ)る"
     },
@@ -3796,7 +3796,7 @@
     {
         "name": "onaka",
         "trans": [
-            "胃"
+            "肚子"
         ],
         "notation": "おなか"
     },
@@ -3824,7 +3824,7 @@
     {
         "name": "mada",
         "trans": [
-            "然而，仍然"
+            "还；仍然"
         ],
         "notation": "まだ"
     },
@@ -3859,7 +3859,7 @@
     {
         "name": "dekiru",
         "trans": [
-            "为了能够"
+            "能够；会"
         ],
         "notation": "できる"
     },
@@ -3873,7 +3873,7 @@
     {
         "name": "nekutai",
         "trans": [
-            "领带，领带"
+            "领带"
         ],
         "notation": "ネクタイ"
     },
@@ -3990,11 +3990,11 @@
         "notation": "この"
     },
     {
-        "name": "nijuunichi",
+        "name": "hatsuka",
         "trans": [
-            "二十天，二十天"
+            "二十天；二十日"
         ],
-        "notation": "二(に)十(じゅう)日(にち)"
+        "notation": "二十日(はつか)"
     },
     {
         "name": "saifu",
@@ -4230,7 +4230,7 @@
     {
         "name": "deha",
         "trans": [
-            "有了那个..."
+            "那么；那样的话"
         ],
         "notation": "では"
     },
@@ -4265,7 +4265,7 @@
     {
         "name": "sarainen",
         "trans": [
-            "年后"
+            "后年"
         ],
         "notation": "さ来年(らいねん)"
     },
@@ -4321,7 +4321,7 @@
     {
         "name": "tsukau",
         "trans": [
-            "要使用"
+            "使用"
         ],
         "notation": "使(つか)う"
     },
@@ -4384,7 +4384,7 @@
     {
         "name": "kekkou",
         "trans": [
-            "灿烂，足够了"
+            "相当；很好；足够"
         ],
         "notation": "結構(けっこう)"
     },
@@ -4501,11 +4501,11 @@
         "notation": "いちばん"
     },
     {
-        "name": "najiranai",
+        "name": "tsumaranai",
         "trans": [
             "无聊的"
         ],
-        "notation": "詰(なじ)らない"
+        "notation": "詰(つま)らない"
     },
     {
         "name": "hiku",
@@ -4517,7 +4517,7 @@
     {
         "name": "shinu",
         "trans": [
-            "去死"
+            "死亡；去世"
         ],
         "notation": "死(し)ぬ"
     },
@@ -4552,7 +4552,7 @@
     {
         "name": "yasashii",
         "trans": [
-            "简单，简单"
+            "简单；容易"
         ],
         "notation": "易(やさ)しい"
     },
@@ -4676,10 +4676,10 @@
         "notation": "灰皿(はいざら)"
     },
     {
-        "name": "nijuusai",
+        "name": "hatachi",
         "trans": [
-            "20岁，20岁"
+            "二十岁"
         ],
-        "notation": "二(に)十(じゅう)歳(さい)"
+        "notation": "二十歳(はたち)"
     }
 ]

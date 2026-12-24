@@ -33,9 +33,11 @@ import {
 } from '@/store'
 import type { Word } from '@/typings'
 import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
-import { useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
-import { forgetInterruptedWord, keepInterruptedWord } from '@/utils/db/interruptedWords'
+import { takeBackInterruptedWord, useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
+import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
+import type { WordDraft } from '@/utils/db/wordDraft'
+import { createWordDraft } from '@/utils/db/wordDraft'
 import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
@@ -141,6 +143,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     letterTimeArray: [] as number[],
     letterMistake: {} as WordState['letterMistake'],
     saved: false,
+    draft: undefined as WordDraft | undefined,
   })
   /** The mistakes in a word that is not finished. */
   const createPendingRecord = useCallback(() => {
@@ -156,19 +159,23 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const savePendingRecord = useCallback(() => {
     const record = createPendingRecord()
     if (!record) return
-    pendingRecordRef.current.saved = true
-    saveWordRecord(record)
+    const pending = pendingRecordRef.current
+    pending.saved = true
+    saveWordRecord(record, pending.draft ?? createWordDraft())
   }, [createPendingRecord, saveWordRecord])
 
-  // A refresh or closing the page does not unmount anything.
+  // A refresh or closing the page does not unmount anything. The mistakes are in the database by then, unless it is slow or full.
   useEffect(() => {
-    let kept: IWordRecord | undefined
+    let kept: { record: IWordRecord; draft: WordDraft } | undefined
     const onPageHide = () => {
-      kept = createPendingRecord()
-      if (kept) keepInterruptedWord(kept)
+      const { draft } = pendingRecordRef.current
+      const record = draft?.getUnsaved()
+      if (!draft || !record) return
+      kept = { record, draft }
+      keepInterruptedWord(record)
     }
     const onPageShow = () => {
-      if (kept) forgetInterruptedWord(kept)
+      if (kept) takeBackInterruptedWord(kept.record, kept.draft)
       kept = undefined
     }
     window.addEventListener('pagehide', onPageHide)
@@ -177,7 +184,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       window.removeEventListener('pagehide', onPageHide)
       window.removeEventListener('pageshow', onPageShow)
     }
-  }, [createPendingRecord])
+  }, [])
 
   // From here on, everything that a key changes is a layout effect. It settles before the next key:
   // a later effect would lose or misjudge a letter when the page renders slowly.
@@ -192,6 +199,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         letterTimeArray: [],
         letterMistake: {},
         saved: false,
+        draft: undefined,
       }
       return
     }
@@ -203,8 +211,18 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       letterTimeArray: wordState.letterTimeArray,
       letterMistake: wordState.letterMistake,
       saved: pending.saved,
+      draft: pending.draft,
     }
   })
+
+  // Every mistake is saved at once. A browser can close the page without saving what it writes at that moment.
+  useLayoutEffect(() => {
+    const record = createPendingRecord()
+    if (!record) return
+    const pending = pendingRecordRef.current
+    pending.draft ??= createWordDraft()
+    pending.draft.keep(record)
+  }, [wordState.wrongCount, createPendingRecord])
 
   useLayoutEffect(() => {
     return () => {
@@ -587,6 +605,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           isPeeked: isPeekedRef.current,
           dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
         }),
+        pending.draft ?? createWordDraft(),
       )
     }
     if (!completionPauseConfig.isOpen) {

@@ -180,13 +180,13 @@
     {
         "name": "once upon a time",
         "trans": [
-            "na. 从前；很久很久以前；古时候"
+            "从前；很久很久以前；古时候"
         ]
     },
     {
         "name": "look after",
         "trans": [
-            "na. 照看；照顾；看管；对…负责"
+            "照看；照顾；看管；对…负责"
         ],
         "usphone": "[lʊk ˈæftər]",
         "ukphone": "[lʊk ˈɑːftə(r)]"
@@ -298,8 +298,10 @@
     {
         "name": "run away",
         "trans": [
-            "na. 私奔；逃；弄不好"
-        ]
+            "私奔；逃；弄不好"
+        ],
+        "usphone": "rʌn əˈweɪ",
+        "ukphone": "rʌn əˈweɪ"
     },
     {
         "name": "concert",
@@ -386,8 +388,10 @@
     {
         "name": "Father's Day",
         "trans": [
-            "na. 〈美〉父亲节(每年六月的第三个星期日)"
-        ]
+            "〈美〉父亲节(每年六月的第三个星期日)"
+        ],
+        "usphone": "ˈfɑðəz",
+        "ukphone": "ˈfɑðəz"
     },
     {
         "name": "message",
@@ -482,7 +486,9 @@
         "name": "o'clock",
         "trans": [
             "abbr. …点钟（等于of the clock）"
-        ]
+        ],
+        "usphone": "əˈklɑːk",
+        "ukphone": "əˈklɒk"
     },
     {
         "name": "time",

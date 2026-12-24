@@ -41,7 +41,7 @@ const dialog = (page: Page) => page.getByRole('dialog')
 
 test('a new user sees no recent practice, and starts a dictionary with one button', async ({ page }) => {
   await page.goto('/gallery')
-  await expect(page.getByRole('button', { name: /^CET-4 大学/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toBeVisible()
   await expect(recent(page)).toHaveCount(0)
   await expect(page.getByText('正在练习')).toHaveCount(0)
 
@@ -153,7 +153,8 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
       total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
     }
   }
-  expect(total).toBe(424)
+  // 473 with the 4 that have a better twin.
+  expect(total).toBe(469)
 })
 
 test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {
@@ -162,4 +163,25 @@ test('a volume has the same name in the gallery and on the practice page', async
   await page.getByRole('button', { name: /^人教版 新教材 三上/ }).click()
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect(page.getByRole('link', { name: '人教版 新教材 三上' })).toBeVisible()
+})
+
+test('a dictionary with a better twin is only listed for those who have practiced it', async ({ page }) => {
+  const twin = page.getByRole('button', { name: /^GRE3000/ })
+  const shelf = async () => {
+    await page.getByRole('radio', { name: '雅思 · 托福' }).click()
+    await page.getByRole('radio', { name: 'GRE · GMAT', exact: true }).click()
+    await expect(page.getByRole('button', { name: /^再要你命GRE3000/ })).toBeVisible()
+  }
+  await page.goto('/gallery')
+  await shelf()
+  await expect(twin).toHaveCount(0)
+  await page.getByRole('searchbox').fill('gre3000')
+  await expect(page.getByRole('button', { name: /^再要你命GRE3000/ })).toBeVisible()
+  await expect(twin).toHaveCount(0)
+
+  await addFinishedChapters(page, chapters('gre3000', 2, 1000))
+  await shelf()
+  await expect(twin.last()).toBeVisible()
+  await page.getByRole('searchbox').fill('gre3000')
+  await expect(twin).toHaveCount(1)
 })

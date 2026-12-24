@@ -956,7 +956,7 @@
         "usphone": "ə'trækt",
         "ukphone": "ə'trækt",
         "trans": [
-            "v.吸引 n.标准，规范"
+            "v.吸引"
         ]
     },
     {
@@ -980,7 +980,8 @@
         "usphone": "ɑ'strelɪən",
         "trans": [
             "adj.澳大利亚的，澳洲区的；澳大利亚人的 n.澳大利亚人"
-        ]
+        ],
+        "ukphone": "ɒˈstreɪliən"
     },
     {
         "name": "author",
@@ -1115,7 +1116,7 @@
         "usphone": "ˈbɑːɡɪn",
         "ukphone": "ˈbɑːɡɪn",
         "trans": [
-            "n.特价商品，便宜货 v.认讲价还价；达成协议"
+            "n.特价商品，便宜货 v.讨价还价；达成协议"
         ]
     },
     {
@@ -1731,7 +1732,7 @@
         "usphone": "kə'pæsəti",
         "ukphone": "kə'pæsɪtɪ",
         "trans": [
-            "v.容量,容积；才能,能力；接受力"
+            "n.容量,容积；才能,能力；接受力"
         ]
     },
     {
@@ -2123,7 +2124,8 @@
         "ukphone": ",tʃai'ni:z",
         "trans": [
             "adj.中国的；中国人的,汉语的 n.中国人；汉语"
-        ]
+        ],
+        "usphone": "ˌtʃaɪˈniːz"
     },
     {
         "name": "chip",
@@ -2154,7 +2156,8 @@
         "ukphone": "ˈkrɪsməs",
         "trans": [
             "n.圣诞节"
-        ]
+        ],
+        "usphone": "ˈkrɪsməs"
     },
     {
         "name": "cigarette",
@@ -2225,7 +2228,7 @@
         "usphone": "'sɪvl",
         "ukphone": "'sɪv(ə)l; -ɪl",
         "trans": [
-            "adj.办公民的，市民的"
+            "adj.公民的，市民的"
         ]
     },
     {
@@ -2321,7 +2324,7 @@
         "usphone": "kləʊðz",
         "ukphone": "kloʊð",
         "trans": [
-            "n. 衣服"
+            "v. 给……穿衣"
         ]
     },
     {
@@ -5102,15 +5105,15 @@
     },
     {
         "name": "export",
-        "usphone": "ˈekspɔːrt；ɪkˈ-",
-        "ukphone": "ˈekspɔːt；ɪkˈ-",
+        "usphone": "ɪkˈspɔːrt",
+        "ukphone": "ɪkˈspɔːt",
         "trans": [
             "n.输出,出口；出口商品 v.输出，出口"
         ]
     },
     {
         "name": "expose",
-        "usphone": "ɪk'spoz；ek-",
+        "usphone": "ɪkˈspoʊz",
         "ukphone": "ɪk'spəʊz; ek-",
         "trans": [
             "v.(to) 使暴露；使曝光，揭露"
@@ -5873,7 +5876,8 @@
         "ukphone": "fren(t)ʃ",
         "trans": [
             "adj.法国的；法国人的 n.法语"
-        ]
+        ],
+        "usphone": "frentʃ"
     },
     {
         "name": "free",
@@ -5909,10 +5913,11 @@
     },
     {
         "name": "Friday",
-        "ukphone": "'fraɪdeɪ; (occas.,) ˈfraɪdi",
+        "ukphone": "ˈfraɪdeɪ",
         "trans": [
             "n.星期五"
-        ]
+        ],
+        "usphone": "'fraɪdeɪ; (occas.,) ˈfraɪdi"
     },
     {
         "name": "friend",
@@ -6071,7 +6076,8 @@
         "ukphone": "'dʒɜːmən",
         "trans": [
             "adj.德国(人)的;德语的 n.德国人;德语"
-        ]
+        ],
+        "usphone": "ˈdʒɜːrmən"
     },
     {
         "name": "Germany",
@@ -7454,7 +7460,8 @@
         "ukphone": "dʒɒb",
         "trans": [
             "n.工作"
-        ]
+        ],
+        "usphone": "dʒɑːb"
     },
     {
         "name": "join",
@@ -7549,7 +7556,8 @@
         "ukphone": "kiː",
         "trans": [
             "n.钥匙 adj. 关键的"
-        ]
+        ],
+        "usphone": "kiː"
     },
     {
         "name": "keyboard",
@@ -7900,7 +7908,8 @@
         "ukphone": "laɪ",
         "trans": [
             "v.躺，卧；平放"
-        ]
+        ],
+        "usphone": "laɪ"
     },
     {
         "name": "life",
@@ -8107,7 +8116,8 @@
         "ukphone": "ləʊ",
         "trans": [
             "adj.低的 .矮的"
-        ]
+        ],
+        "usphone": "loʊ"
     },
     {
         "name": "lower",
@@ -8178,7 +8188,8 @@
         "ukphone": "meɪn",
         "trans": [
             "adj.主要的"
-        ]
+        ],
+        "usphone": "meɪn"
     },
     {
         "name": "mainly",
@@ -8297,7 +8308,8 @@
         "ukphone": "mɑːk",
         "trans": [
             "n.标记，记号；分数 v.记分，打分"
-        ]
+        ],
+        "usphone": "mɑːrk"
     },
     {
         "name": "market",
@@ -8496,7 +8508,7 @@
         "usphone": "'mɛnju",
         "ukphone": "'menjuː",
         "trans": [
-            "n.莱单"
+            "n.菜单"
         ]
     },
     {
@@ -8776,7 +8788,7 @@
         "usphone": "'muvi",
         "ukphone": "'muːvɪ",
         "trans": [
-            "n.电梯"
+            "n.电影"
         ]
     },
     {
@@ -9632,7 +9644,8 @@
         "ukphone": "peɪdʒ",
         "trans": [
             "n.页，页面"
-        ]
+        ],
+        "usphone": "peɪdʒ"
     },
     {
         "name": "pain",
@@ -10183,7 +10196,7 @@
         "usphone": "'pɔɪzənəs",
         "ukphone": "'pɒɪzənəs",
         "trans": [
-            "n.有毒的；有害的"
+            "adj.有毒的；有害的"
         ]
     },
     {
@@ -12431,7 +12444,7 @@
         "usphone": "ʃrɪŋk",
         "ukphone": "ʃrɪŋk",
         "trans": [
-            "v.起皱；退缩"
+            "v.收缩；退缩"
         ]
     },
     {
@@ -13863,7 +13876,8 @@
         "ukphone": "tel",
         "trans": [
             "vt.告诉；吩咐"
-        ]
+        ],
+        "usphone": "tel"
     },
     {
         "name": "temperature",

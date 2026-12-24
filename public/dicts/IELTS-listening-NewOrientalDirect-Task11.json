@@ -3,13 +3,17 @@
         "name": "pedestrian",
         "trans": [
             "n. 行人"
-        ]
+        ],
+        "usphone": "pəˈdestriən",
+        "ukphone": "pəˈdestriən"
     },
     {
         "name": "safety",
         "trans": [
             "n. 安全"
-        ]
+        ],
+        "usphone": "ˈseɪfti",
+        "ukphone": "ˈseɪfti"
     },
     {
         "name": "traffic accident",
@@ -21,7 +25,9 @@
         "name": "traffic jam",
         "trans": [
             "n. 交通堵塞"
-        ]
+        ],
+        "usphone": "ˈtræfɪk dʒæm",
+        "ukphone": "ˈtræfɪk dʒæm"
     },
     {
         "name": "traffic congestion",
@@ -33,49 +39,65 @@
         "name": "pollution",
         "trans": [
             "n. 污染"
-        ]
+        ],
+        "usphone": "pəˈluːʃn",
+        "ukphone": "pəˈluːʃn"
     },
     {
         "name": "install",
         "trans": [
             "v. 安装"
-        ]
+        ],
+        "usphone": "ɪnˈstɔːl",
+        "ukphone": "ɪnˈstɔːl"
     },
     {
         "name": "traffic light",
         "trans": [
             "n. 交通信号灯"
-        ]
+        ],
+        "usphone": "ˈtræfɪk laɪt",
+        "ukphone": "'træfɪk'laɪt"
     },
     {
         "name": "crossroads",
         "trans": [
             "n. 十字路口"
-        ]
+        ],
+        "usphone": "ˈkrɔːsroʊdz",
+        "ukphone": "ˈkrɒsrəʊdz"
     },
     {
         "name": "intersection",
         "trans": [
             "n. 十字路口"
-        ]
+        ],
+        "usphone": "ˌɪntərˈsekʃn",
+        "ukphone": "ˌɪntəˈsekʃn"
     },
     {
         "name": "junction",
         "trans": [
             "n. 路口"
-        ]
+        ],
+        "usphone": "ˈdʒʌŋkʃn",
+        "ukphone": "ˈdʒʌŋkʃn"
     },
     {
         "name": "erect",
         "trans": [
             "v. 树立"
-        ]
+        ],
+        "usphone": "ɪˈrekt",
+        "ukphone": "ɪˈrekt"
     },
     {
         "name": "sign",
         "trans": [
             "n. 标志"
-        ]
+        ],
+        "usphone": "saɪn",
+        "ukphone": "saɪn"
     },
     {
         "name": "keep clear",
@@ -93,43 +115,57 @@
         "name": "pavement",
         "trans": [
             "n. 人行道"
-        ]
+        ],
+        "usphone": "ˈpeɪvmənt",
+        "ukphone": "ˈpeɪvmənt"
     },
     {
         "name": "footpath",
         "trans": [
             "n. 人行道"
-        ]
+        ],
+        "usphone": "ˈfʊtpɑːθ",
+        "ukphone": "ˈfʊtpɑːθ"
     },
     {
         "name": "widen",
         "trans": [
             "v. 使……变宽"
-        ]
+        ],
+        "usphone": "ˈwaɪdn",
+        "ukphone": "ˈwaɪd(ə)n"
     },
     {
         "name": "colour",
         "trans": [
             "v. 给……着色"
-        ]
+        ],
+        "usphone": "ˈkʌlər",
+        "ukphone": "ˈkʌlə(r)"
     },
     {
         "name": "mark",
         "trans": [
             "v. 做标记"
-        ]
+        ],
+        "usphone": "mɑːrk",
+        "ukphone": "mɑːk"
     },
     {
         "name": "bend",
         "trans": [
             "n. 转弯处"
-        ]
+        ],
+        "usphone": "bɛnd",
+        "ukphone": "bend"
     },
     {
         "name": "corner",
         "trans": [
             "n. 转弯处"
-        ]
+        ],
+        "usphone": "ˈkɔːrnər",
+        "ukphone": "ˈkɔːnə(r)"
     },
     {
         "name": "cycle path/ lane",
@@ -141,13 +177,17 @@
         "name": "separate",
         "trans": [
             "adj. 分开的，单独的"
-        ]
+        ],
+        "usphone": "ˈseprət",
+        "ukphone": "ˈseprət"
     },
     {
         "name": "parking",
         "trans": [
             "n. 停车"
-        ]
+        ],
+        "usphone": "ˈpɑːrkɪŋ",
+        "ukphone": "ˈpɑːkɪŋ"
     },
     {
         "name": "car park",
@@ -165,7 +205,9 @@
         "name": "disabled",
         "trans": [
             "adj. 残疾的"
-        ]
+        ],
+        "usphone": "dɪsˈeɪbld",
+        "ukphone": "dɪsˈeɪb(ə)ld"
     },
     {
         "name": "pay and display",
@@ -177,42 +219,56 @@
         "name": "regulation",
         "trans": [
             "n. 法规，规则"
-        ]
+        ],
+        "usphone": "ˌreɡjuˈleɪʃn",
+        "ukphone": "ˌreɡjuˈleɪʃn"
     },
     {
         "name": "regulate",
         "trans": [
             "v. 控制，调节"
-        ]
+        ],
+        "usphone": "ˈreɡjuleɪt",
+        "ukphone": "ˈreɡjuleɪt"
     },
     {
         "name": "restriction",
         "trans": [
             "n. 限制"
-        ]
+        ],
+        "usphone": "rɪˈstrɪkʃn",
+        "ukphone": "rɪˈstrɪkʃn"
     },
     {
         "name": "lorry",
         "trans": [
             "n. 卡车"
-        ]
+        ],
+        "usphone": "ˈlɔːri",
+        "ukphone": "ˈlɒri"
     },
     {
         "name": "load",
         "trans": [
             "v. 装载"
-        ]
+        ],
+        "usphone": "loʊd",
+        "ukphone": "ləʊd"
     },
     {
         "name": "obey",
         "trans": [
             "v. 遵守"
-        ]
+        ],
+        "usphone": "əˈbeɪ",
+        "ukphone": "əˈbeɪ"
     },
     {
         "name": "ban",
         "trans": [
             "v. 禁止"
-        ]
+        ],
+        "usphone": "bæn",
+        "ukphone": "bæn"
     }
 ]

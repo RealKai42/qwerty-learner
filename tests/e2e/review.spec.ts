@@ -31,7 +31,7 @@ async function openReview(page: Page, records: { word: string; wrongCount: numbe
   )
   await page.goto('/gallery')
   await page
-    .getByRole('button', { name: /^CET-4 大学/ })
+    .getByRole('button', { name: /^CET-4 四级/ })
     .first()
     .click()
   await page.getByRole('radio', { name: '错题复习' }).click()
@@ -135,7 +135,7 @@ test.describe('in random order', () => {
 
     await page.goto('/gallery')
     await page
-      .getByRole('button', { name: /^CET-4 大学/ })
+      .getByRole('button', { name: /^CET-4 四级/ })
       .first()
       .click()
     await page.getByRole('radio', { name: '错题复习' }).click()

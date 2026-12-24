@@ -3,14 +3,18 @@
         "name": "venue",
         "trans": [
             "n. 场所，场馆"
-        ]
+        ],
+        "usphone": "ˈvenjuː",
+        "ukphone": "ˈvenjuː"
     },
     {
         "name": "theatre",
         "trans": [
             "n. 剧院",
             "也作 theater"
-        ]
+        ],
+        "usphone": "ˈθiːətər",
+        "ukphone": "ˈθɪətə"
     },
     {
         "name": "concert hall",
@@ -22,19 +26,25 @@
         "name": "museum",
         "trans": [
             "n. 博物馆"
-        ]
+        ],
+        "usphone": "mjuˈziːəm",
+        "ukphone": "mjuˈziːəm"
     },
     {
         "name": "castle",
         "trans": [
             "n. 城堡"
-        ]
+        ],
+        "usphone": "ˈkæsl",
+        "ukphone": "ˈkɑːsl"
     },
     {
         "name": "unsafe",
         "trans": [
             "adj. 不安全的"
-        ]
+        ],
+        "usphone": "ʌnˈseɪf",
+        "ukphone": "ʌnˈseɪf"
     },
     {
         "name": "shabby-looking",
@@ -46,43 +56,57 @@
         "name": "damaged",
         "trans": [
             "adj. 被破坏的"
-        ]
+        ],
+        "usphone": "ˈdæmɪdʒd",
+        "ukphone": "ˈdæmɪdʒd"
     },
     {
         "name": "destroy",
         "trans": [
             "v. 毁坏"
-        ]
+        ],
+        "usphone": "dɪˈstrɔɪ",
+        "ukphone": "dɪˈstrɔɪ"
     },
     {
         "name": "bomb",
         "trans": [
             "n. 炸弹"
-        ]
+        ],
+        "usphone": "bɑːm",
+        "ukphone": "bɒm"
     },
     {
         "name": "demolition",
         "trans": [
             "n. 拆除"
-        ]
+        ],
+        "usphone": "ˌdeməˈlɪʃn",
+        "ukphone": "ˌdeməˈlɪʃn"
     },
     {
         "name": "reconstruct",
         "trans": [
             "v. 重建"
-        ]
+        ],
+        "usphone": "ˌriːkənˈstrʌkt",
+        "ukphone": "ˌriːkənˈstrʌkt"
     },
     {
         "name": "rebuild",
         "trans": [
             "v. 重建"
-        ]
+        ],
+        "usphone": "ˌriːˈbɪld",
+        "ukphone": "ˌriːˈbɪld"
     },
     {
         "name": "refurbish",
         "trans": [
             "v. 整修"
-        ]
+        ],
+        "usphone": "ˌriːˈfɜːrbɪʃ",
+        "ukphone": "ˌriːˈfɜːbɪʃ"
     },
     {
         "name": "redecorate",
@@ -94,97 +118,129 @@
         "name": "relocate",
         "trans": [
             "v. 搬迁"
-        ]
+        ],
+        "usphone": "ˌriːˈloʊkeɪt",
+        "ukphone": "ˌriːləʊˈkeɪt"
     },
     {
         "name": "reorient",
         "trans": [
             "v. 重定向，改变方向"
-        ]
+        ],
+        "usphone": "riˈɔːrient",
+        "ukphone": "riˈɔːrient"
     },
     {
         "name": "exterior",
         "trans": [
             "n. 外部"
-        ]
+        ],
+        "usphone": "ɪkˈstɪriər",
+        "ukphone": "ɪkˈstɪəriə(r)"
     },
     {
         "name": "repaint",
         "trans": [
             "v. 重新粉刷"
-        ]
+        ],
+        "usphone": "riˈpeɪnt",
+        "ukphone": "ˌriːˈpeɪnt"
     },
     {
         "name": "statue",
         "trans": [
             "n. 雕像，塑像"
-        ]
+        ],
+        "usphone": "ˈstætʃuː",
+        "ukphone": "ˈstætʃuː"
     },
     {
         "name": "sculpture",
         "trans": [
             "n. 雕塑，雕刻"
-        ]
+        ],
+        "usphone": "ˈskʌlptʃər",
+        "ukphone": "ˈskʌlptʃə"
     },
     {
         "name": "interior",
         "trans": [
             "n. 内部"
-        ]
+        ],
+        "usphone": "ɪnˈtɪriər",
+        "ukphone": "ɪnˈtɪəriə(r)"
     },
     {
         "name": "ceiling",
         "trans": [
             "n. 天花板"
-        ]
+        ],
+        "usphone": "ˈsiːlɪŋ",
+        "ukphone": "ˈsiːlɪŋ"
     },
     {
         "name": "light",
         "trans": [
             "n. 灯"
-        ]
+        ],
+        "usphone": "laɪt",
+        "ukphone": "laɪt"
     },
     {
         "name": "chandelier",
         "trans": [
             "n. 枝形吊灯"
-        ]
+        ],
+        "usphone": "ˌʃændəˈlɪr",
+        "ukphone": "ˌʃændəˈlɪə(r)"
     },
     {
         "name": "wall",
         "trans": [
             "n. 墙壁"
-        ]
+        ],
+        "usphone": "wɔːl",
+        "ukphone": "wɔːl"
     },
     {
         "name": "acoustic",
         "trans": [
             "adj. 音响的"
-        ]
+        ],
+        "usphone": "əˈkuːstɪk",
+        "ukphone": "əˈkuːstɪk"
     },
     {
         "name": "floor",
         "trans": [
             "n. 地板，楼层"
-        ]
+        ],
+        "usphone": "flɔr",
+        "ukphone": "flɔː"
     },
     {
         "name": "basement",
         "trans": [
             "n. 地下室"
-        ]
+        ],
+        "usphone": "ˈbeɪsmənt",
+        "ukphone": "ˈbeɪsmənt"
     },
     {
         "name": "ground floor",
         "trans": [
             "n. 【英】一层"
-        ]
+        ],
+        "usphone": "ɡraʊnd flɔr",
+        "ukphone": "ɡraʊnd flɔː"
     },
     {
         "name": "foyer",
         "trans": [
             "n. 门厅"
-        ]
+        ],
+        "usphone": "ˈfɔɪər",
+        "ukphone": "ˈfɔɪeɪ"
     },
     {
         "name": "box office",
@@ -196,19 +252,25 @@
         "name": "lift",
         "trans": [
             "n. 【英】电梯"
-        ]
+        ],
+        "usphone": "lɪft",
+        "ukphone": "lɪft"
     },
     {
         "name": "elevator",
         "trans": [
             "n. 【美】电梯"
-        ]
+        ],
+        "usphone": "ˈelɪveɪtər",
+        "ukphone": "ˈelɪveɪtə"
     },
     {
         "name": "escalator",
         "trans": [
             "n. 扶梯"
-        ]
+        ],
+        "usphone": "ˈeskəleɪtər",
+        "ukphone": "ˈeskəleɪtə(r)"
     },
     {
         "name": "dressing room",
@@ -220,25 +282,33 @@
         "name": "cloakroom",
         "trans": [
             "n. 衣帽寄存处"
-        ]
+        ],
+        "usphone": "'klokrum",
+        "ukphone": "'kləukruːm"
     },
     {
         "name": "stage",
         "trans": [
             "n. 舞台"
-        ]
+        ],
+        "usphone": "stedʒ",
+        "ukphone": "steɪdʒ"
     },
     {
         "name": "backstage",
         "trans": [
             "n. 后台"
-        ]
+        ],
+        "usphone": "ˌbækˈsteɪdʒ",
+        "ukphone": "ˌbækˈsteɪdʒ"
     },
     {
         "name": "auditorium",
         "trans": [
             "n. 观众席"
-        ]
+        ],
+        "usphone": "ˌɔːdɪˈtɔːriəm",
+        "ukphone": "ˌɔːdɪˈtɔːriəm"
     },
     {
         "name": "leg-room",
@@ -250,24 +320,32 @@
         "name": "funding",
         "trans": [
             "n. 资金"
-        ]
+        ],
+        "usphone": "ˈfʌndɪŋ",
+        "ukphone": "ˈfʌndɪŋ"
     },
     {
         "name": "government",
         "trans": [
             "n. 政府"
-        ]
+        ],
+        "usphone": "ˈɡʌvərnmənt",
+        "ukphone": "ˈɡʌvənmənt"
     },
     {
         "name": "council",
         "trans": [
             "n. 议会"
-        ]
+        ],
+        "usphone": "ˈkaʊnsl",
+        "ukphone": "ˈkaʊnsl"
     },
     {
         "name": "raise",
         "trans": [
             "v. 筹集（资金）"
-        ]
+        ],
+        "usphone": "reɪz",
+        "ukphone": "reɪz"
     }
 ]

@@ -16,7 +16,9 @@
         "trans": [
             "art.一个",
             "也作 an"
-        ]
+        ],
+        "usphone": "eɪ",
+        "ukphone": "eɪ"
     },
     {
         "name": "a great deal",
@@ -252,7 +254,9 @@
         "name": "according to",
         "trans": [
             "根据…"
-        ]
+        ],
+        "usphone": "əˈkɔːrdɪŋ tu",
+        "ukphone": "əˈkɔːdɪŋ tə"
     },
     {
         "name": "account",
@@ -298,7 +302,9 @@
         "name": "accurately",
         "trans": [
             "ad.准确的，精确地"
-        ]
+        ],
+        "usphone": "ˈækjərətli",
+        "ukphone": "ˈækjərətli"
     },
     {
         "name": "ache",
@@ -325,7 +331,7 @@
         "ukphone": "ə'tʃiːvm(ə)nt"
     },
     {
-        "name": "achive",
+        "name": "achieve",
         "trans": [
             "vt.完成，实现，达到，得到"
         ]
@@ -389,8 +395,10 @@
     {
         "name": "act as",
         "trans": [
-            "（林市）担任，充当，起…作用"
-        ]
+            "担任，充当，起……作用"
+        ],
+        "usphone": "ækt æz",
+        "ukphone": "ækt æz"
     },
     {
         "name": "act on",
@@ -455,8 +463,10 @@
     {
         "name": "AD",
         "trans": [
-            "（或A.D.）（=Anno Domini）[拉]公"
-        ]
+            "公元（=Anno Domini）"
+        ],
+        "usphone": "ˌeɪ ˈdiː",
+        "ukphone": "ˌeɪ ˈdiː"
     },
     {
         "name": "adapt",
@@ -808,7 +818,9 @@
         "name": "aggressiveness",
         "trans": [
             "n.侵犯，侵略；进取精神"
-        ]
+        ],
+        "usphone": "əˈɡresɪvnəs",
+        "ukphone": "əˈɡresɪvnəs"
     },
     {
         "name": "ago",
@@ -854,7 +866,9 @@
         "name": "ahead of",
         "trans": [
             "在…前"
-        ]
+        ],
+        "usphone": "əˈhed əv",
+        "ukphone": "əˈhed əv"
     },
     {
         "name": "aid",
@@ -914,7 +928,9 @@
         "name": "alarming",
         "trans": [
             "a.惊人的，吓人的"
-        ]
+        ],
+        "usphone": "əˈlɑːrmɪŋ",
+        "ukphone": "əˈlɑːmɪŋ"
     },
     {
         "name": "Alaska",
@@ -945,7 +961,7 @@
         ]
     },
     {
-        "name": "Alfrde Hutchinson",
+        "name": "Alfred Hutchinson",
         "trans": [
             "阿尔弗雷德·哈奇逊（南非作家）"
         ]
@@ -953,7 +969,7 @@
     {
         "name": "Alfred Whitehead",
         "trans": [
-            "阿尔福雷德·怀特里德"
+            "阿尔弗雷德·怀特海（英国数学家、哲学家）"
         ]
     },
     {
@@ -1053,7 +1069,9 @@
         "name": "alphabetize",
         "trans": [
             "vt.按字母顺序排列，用字母表示"
-        ]
+        ],
+        "usphone": "ˈælfəbətaɪz",
+        "ukphone": "ˈælfəbətaɪz"
     },
     {
         "name": "already",
@@ -1346,7 +1364,7 @@
     {
         "name": "antithesis",
         "trans": [
-            "n.对欧，（修辞学）对句，对立，对立面"
+            "n.对偶，（修辞学）对句，对立，对立面"
         ],
         "usphone": "æn'tɪθəsɪs",
         "ukphone": "æn'tɪθəsɪs"
@@ -1542,7 +1560,7 @@
     {
         "name": "apply oneself",
         "trans": [
-            "减少对…之消耗量"
+            "专心致志；努力"
         ]
     },
     {
@@ -1721,7 +1739,9 @@
         "name": "Aristotle",
         "trans": [
             "亚里士多德"
-        ]
+        ],
+        "usphone": "ˈærɪˌstɑːtl",
+        "ukphone": "ˈærəstɒt(ə)l"
     },
     {
         "name": "Arkansas",
@@ -1890,13 +1910,17 @@
         "name": "as well",
         "trans": [
             "也，又；同样地"
-        ]
+        ],
+        "usphone": "æz wel",
+        "ukphone": "æz wel"
     },
     {
         "name": "as well as",
         "trans": [
             "除…之外（也）；和"
-        ]
+        ],
+        "usphone": "æz wel əz",
+        "ukphone": "æz wel əz"
     },
     {
         "name": "as yet",
@@ -2117,19 +2141,25 @@
         "name": "at a guess",
         "trans": [
             "凭猜测"
-        ]
+        ],
+        "usphone": "æt ə ɡes",
+        "ukphone": "æt ə ɡes"
     },
     {
         "name": "at a stretch",
         "trans": [
             "连续不断地"
-        ]
+        ],
+        "usphone": "æt ə stretʃ",
+        "ukphone": "æt ə stretʃ"
     },
     {
         "name": "at best",
         "trans": [
             "至多，充其量"
-        ]
+        ],
+        "usphone": "æt best",
+        "ukphone": "æt best"
     },
     {
         "name": "at ease",
@@ -2147,7 +2177,9 @@
         "name": "at least",
         "trans": [
             "至少，起码；无论如何"
-        ]
+        ],
+        "usphone": "ət list",
+        "ukphone": "ət liːst"
     },
     {
         "name": "at present",
@@ -2171,12 +2203,14 @@
         "name": "at times",
         "trans": [
             "有时候"
-        ]
+        ],
+        "usphone": "æt taɪmz",
+        "ukphone": "æt taɪmz"
     },
     {
         "name": "Atlanta",
         "trans": [
-            "亚特兰大（美国州名）"
+            "亚特兰大（美国城市名）"
         ],
         "usphone": "æt'læntə",
         "ukphone": "ætˈlæntə"
@@ -2236,7 +2270,7 @@
     {
         "name": "attach...to",
         "trans": [
-            "是…与…相关，把…附加到"
+            "把……附加到；使……与……相关"
         ]
     },
     {
@@ -2251,7 +2285,9 @@
         "name": "attacker",
         "trans": [
             "n.攻击者"
-        ]
+        ],
+        "usphone": "əˈtækər",
+        "ukphone": "əˈtækə(r)"
     },
     {
         "name": "attain",
@@ -2361,7 +2397,7 @@
         "ukphone": "'ɔːdiəns"
     },
     {
-        "name": "Auguset",
+        "name": "August",
         "trans": [
             "n.八月"
         ]
@@ -2386,7 +2422,9 @@
         "name": "Austria",
         "trans": [
             "奥地利"
-        ]
+        ],
+        "usphone": "ˈɔːstriə",
+        "ukphone": "ˈɒstriə"
     },
     {
         "name": "author",
@@ -2558,13 +2596,17 @@
         "name": "babysitter",
         "trans": [
             "n.代人临时照看小孩的人"
-        ]
+        ],
+        "usphone": "ˈbeɪbisɪtər",
+        "ukphone": "ˈbeɪbisɪtə"
     },
     {
         "name": "Bach",
         "trans": [
             "巴赫（德国作曲家）"
-        ]
+        ],
+        "usphone": "bætʃ",
+        "ukphone": "bætʃ"
     },
     {
         "name": "back",
@@ -2639,7 +2681,7 @@
     {
         "name": "baker",
         "trans": [
-            "n.烘制面包的人，面包师傅）"
+            "n.烘制面包的人，面包师傅"
         ],
         "usphone": "'bekɚ",
         "ukphone": "'beɪkə"
@@ -2679,7 +2721,7 @@
     {
         "name": "band",
         "trans": [
-            "n.一棒，一群；带，带形物；波段"
+            "n.一帮，一群；乐队；带，带形物；波段"
         ],
         "usphone": "bænd",
         "ukphone": "bænd"
@@ -2814,19 +2856,25 @@
         "name": "bay",
         "trans": [
             "n.海湾，口岸，湾"
-        ]
+        ],
+        "usphone": "be",
+        "ukphone": "beɪ"
     },
     {
         "name": "BBC",
         "trans": [
             "英国广播公司"
-        ]
+        ],
+        "usphone": "ˌbiː biː ˈsiː",
+        "ukphone": "ˌbiː biː ˈsiː"
     },
     {
         "name": "BC",
         "trans": [
             "公元前（=Before Christ）"
-        ]
+        ],
+        "usphone": "ˌbiː ˈsiː",
+        "ukphone": "ˌbiː ˈsiː"
     },
     {
         "name": "be",
@@ -2845,7 +2893,7 @@
     {
         "name": "be alert to",
         "trans": [
-            "不能的，不会的"
+            "对……保持警觉"
         ]
     },
     {
@@ -2966,7 +3014,9 @@
         "name": "be far from",
         "trans": [
             "毫不；一点也不；远非"
-        ]
+        ],
+        "usphone": "bi fɑr frʌm",
+        "ukphone": "biː fɑː frɒm"
     },
     {
         "name": "be fed up with",
@@ -3043,7 +3093,7 @@
     {
         "name": "be opposed to",
         "trans": [
-            "英勇，勇敢；勇气"
+            "反对"
         ]
     },
     {
@@ -3163,7 +3213,7 @@
     {
         "name": "Beatles",
         "trans": [
-            "he Beatles]披头士摇滚乐队"
+            "披头士摇滚乐队"
         ]
     },
     {
@@ -3254,7 +3304,9 @@
         "name": "Beethoven",
         "trans": [
             "贝多芬（德国作曲家）"
-        ]
+        ],
+        "usphone": "ˈbeɪtoʊvən",
+        "ukphone": "ˈbeɪthəʊvən"
     },
     {
         "name": "before",
@@ -3289,7 +3341,7 @@
     {
         "name": "behave",
         "trans": [
-            "vi.举动，举止；表现淀粉质食物"
+            "vi.举动，举止；表现"
         ],
         "usphone": "bɪ'hev",
         "ukphone": "bɪ'heɪv"
@@ -3352,12 +3404,14 @@
         "name": "believer",
         "trans": [
             "n.相信者；信徒"
-        ]
+        ],
+        "usphone": "bɪˈliːvər",
+        "ukphone": "bɪˈliːvə(r)"
     },
     {
         "name": "bell",
         "trans": [
-            "v.铃"
+            "n.铃；钟"
         ],
         "usphone": "bɛl",
         "ukphone": "bel"
@@ -3379,14 +3433,16 @@
     {
         "name": "belong to",
         "trans": [
-            "俗语；是…的成员"
+            "是…的成员"
         ]
     },
     {
         "name": "belonging",
         "trans": [
             "n.[常pl.]所有物；行李"
-        ]
+        ],
+        "usphone": "bɪˈlɔːŋɪŋ",
+        "ukphone": "bɪˈlɒŋɪŋ"
     },
     {
         "name": "beloved",
@@ -3566,7 +3622,9 @@
         "name": "Birmingham",
         "trans": [
             "伯明翰（英格兰中部城市）"
-        ]
+        ],
+        "usphone": "ˈbɜːrmɪŋhæm",
+        "ukphone": "ˈbɜːmɪŋəm"
     },
     {
         "name": "birth",
@@ -3588,7 +3646,9 @@
         "name": "birthrate",
         "trans": [
             "n.出生率"
-        ]
+        ],
+        "usphone": "ˈbɜːrθˌret",
+        "ukphone": "ˈbɜːθreɪt"
     },
     {
         "name": "bit",
@@ -3678,7 +3738,9 @@
         "name": "blindfold",
         "trans": [
             "vt.蒙住…的眼睛 a.盲目的 ad.盲目地"
-        ]
+        ],
+        "usphone": "ˈblaɪndfoʊld",
+        "ukphone": "ˈblaɪndfəʊld"
     },
     {
         "name": "blindness",
@@ -3760,7 +3822,9 @@
         "name": "Bob",
         "trans": [
             "鲍勃（人名，Robert的昵称）"
-        ]
+        ],
+        "usphone": "bɑːb",
+        "ukphone": "bɒb"
     },
     {
         "name": "Bob Dylan",
@@ -3835,7 +3899,7 @@
     {
         "name": "border on",
         "trans": [
-            "接纾尤溃唤疲咏"
+            "与……接壤；近似于"
         ]
     },
     {
@@ -3967,7 +4031,7 @@
         "ukphone": "brɑːn(t)ʃ"
     },
     {
-        "name": "brauty",
+        "name": "beauty",
         "trans": [
             "n.漂亮"
         ]
@@ -4008,12 +4072,14 @@
         "name": "breadwinner",
         "trans": [
             "n.养家糊口的人"
-        ]
+        ],
+        "usphone": "ˈbredwɪnər",
+        "ukphone": "ˈbredwɪnə(r)"
     },
     {
         "name": "break",
         "trans": [
-            "v.打扰 n.休息"
+            "v. 打破，弄坏 n. 休息"
         ],
         "usphone": "brek",
         "ukphone": "breɪk"
@@ -4022,13 +4088,17 @@
         "name": "break into",
         "trans": [
             "分成（部分）"
-        ]
+        ],
+        "usphone": "breɪk ˈɪntə",
+        "ukphone": "breɪk ˈɪntə"
     },
     {
         "name": "break up",
         "trans": [
             "打碎；结束；驱散；散开；分解"
-        ]
+        ],
+        "usphone": "ˈbreɪk ʌp",
+        "ukphone": "ˈbreɪk ʌp"
     },
     {
         "name": "breakfast",
@@ -4122,7 +4192,9 @@
         "name": "bring about",
         "trans": [
             "导致，引起，使发生"
-        ]
+        ],
+        "usphone": "brɪŋ əˈbaut",
+        "ukphone": "brɪŋ əˈbaut"
     },
     {
         "name": "bring out",
@@ -4234,7 +4306,9 @@
         "name": "build up",
         "trans": [
             "建立，逐步树立；加强"
-        ]
+        ],
+        "usphone": "ˈbɪld ʌp",
+        "ukphone": "ˈbɪld ʌp"
     },
     {
         "name": "building",
@@ -4450,7 +4524,9 @@
         "name": "call up",
         "trans": [
             "打电话；使想起，使忆起"
-        ]
+        ],
+        "usphone": "kɔːl ʌp",
+        "ukphone": "ˈkɔːl ʌp"
     },
     {
         "name": "calm",
@@ -4464,7 +4540,9 @@
         "name": "calory",
         "trans": [
             "n.（或calorie）卡路里，卡（热量单位）"
-        ]
+        ],
+        "usphone": "ˈkæləri",
+        "ukphone": "ˈkæləri"
     },
     {
         "name": "Cambridge",
@@ -4593,7 +4671,7 @@
     {
         "name": "carbohydrate",
         "trans": [
-            "n.碳水化合物；[pl."
+            "n.碳水化合物"
         ],
         "usphone": ",kɑrbo'haɪdret",
         "ukphone": "ˌkɑːrbou'haɪdreɪt"
@@ -4678,13 +4756,17 @@
         "name": "carry on",
         "trans": [
             "经营，进行；继续"
-        ]
+        ],
+        "usphone": "",
+        "ukphone": "ˈkæri ɒn"
     },
     {
         "name": "carry out",
         "trans": [
             "实行；完成"
-        ]
+        ],
+        "usphone": "ˈkæri aʊt",
+        "ukphone": "ˈkæri aʊt"
     },
     {
         "name": "carry over",
@@ -4727,7 +4809,7 @@
         "trans": [
             "ad.偶然地，碰巧地；漫不经心地，随便地"
         ],
-        "usphone": "'kæʒjʊrlɪ",
+        "usphone": "ˈkæʒuəli",
         "ukphone": "'kæʒuəli"
     },
     {
@@ -4796,14 +4878,18 @@
         "name": "CD",
         "trans": [
             "激光唱盘"
-        ]
+        ],
+        "usphone": "ˌsiː ˈdiː",
+        "ukphone": "ˌsiː ˈdiː"
     },
     {
         "name": "CD",
         "trans": [
             "激光唱盘",
             "（compact disc）"
-        ]
+        ],
+        "usphone": "ˌsiː ˈdiː",
+        "ukphone": "ˌsiː ˈdiː"
     },
     {
         "name": "cease",
@@ -4844,7 +4930,7 @@
         "ukphone": "sel"
     },
     {
-        "name": "cellularphone",
+        "name": "cellular phone",
         "trans": [
             "n.移动电话"
         ]
@@ -5180,13 +5266,17 @@
         "name": "China",
         "trans": [
             "n.中国"
-        ]
+        ],
+        "usphone": "ˈtʃaɪnə",
+        "ukphone": "ˈtʃaɪnə"
     },
     {
         "name": "Chinese",
         "trans": [
             "n.中国人"
-        ]
+        ],
+        "usphone": "ˌtʃaɪˈniːz",
+        "ukphone": "ˌtʃaɪˈniːz"
     },
     {
         "name": "chip",
@@ -5233,7 +5323,9 @@
         "name": "Christmas",
         "trans": [
             "n.圣诞节"
-        ]
+        ],
+        "usphone": "ˈkrɪsməs",
+        "ukphone": "ˈkrɪsməs"
     },
     {
         "name": "Christopher Columbus",
@@ -5422,7 +5514,9 @@
         "name": "classless",
         "trans": [
             "a.无阶级的；不属于任何阶级的"
-        ]
+        ],
+        "usphone": "ˈklæsləs",
+        "ukphone": "ˈklɑːsləs"
     },
     {
         "name": "classroom",
@@ -5518,7 +5612,9 @@
         "name": "clipboard",
         "trans": [
             "n.带弹簧夹子的书写板"
-        ]
+        ],
+        "usphone": "ˈklɪpbɔːrd",
+        "ukphone": "ˈklɪpbɔːd"
     },
     {
         "name": "clock",
@@ -5580,7 +5676,9 @@
         "name": "cloudless",
         "trans": [
             "a.无云的，晴朗的"
-        ]
+        ],
+        "usphone": "ˈklaʊdləs",
+        "ukphone": "ˈklaʊdləs"
     },
     {
         "name": "club",
@@ -5731,7 +5829,9 @@
         "name": "collectively",
         "trans": [
             "ad.总体地；集体地"
-        ]
+        ],
+        "usphone": "kəˈlektɪvli",
+        "ukphone": "kəˈlektɪvli"
     },
     {
         "name": "college",
@@ -5754,7 +5854,9 @@
         "trans": [
             "a.艳丽的；丰富多彩的，吸引人的",
             "也作 colourful"
-        ]
+        ],
+        "usphone": "ˈkʌləfl",
+        "ukphone": "ˈkʌləfl"
     },
     {
         "name": "color",
@@ -5768,19 +5870,25 @@
         "name": "coloured",
         "trans": [
             "a.有色的"
-        ]
+        ],
+        "usphone": "ˈkʌlərd",
+        "ukphone": "ˈkʌləd"
     },
     {
         "name": "colourful",
         "trans": [
             "a.艳丽的；丰富多彩的，吸引人的"
-        ]
+        ],
+        "usphone": "ˈkʌlərfl",
+        "ukphone": "ˈkʌləf(ə)l"
     },
     {
         "name": "Columbus",
         "trans": [
             "哥伦布（意大利航海家，新大陆发现者）"
-        ]
+        ],
+        "usphone": "kəˈlʌmbəs",
+        "ukphone": "kəˈlʌmbəs"
     },
     {
         "name": "column",
@@ -5832,7 +5940,9 @@
         "name": "come about",
         "trans": [
             "发生"
-        ]
+        ],
+        "usphone": "kʌm əˈbaʊt",
+        "ukphone": "kʌm əˈbaʊt"
     },
     {
         "name": "come across",
@@ -5843,7 +5953,7 @@
     {
         "name": "come into contact with",
         "trans": [
-            "开始做某事，着手"
+            "接触；与……有联系"
         ]
     },
     {
@@ -5868,7 +5978,9 @@
         "name": "come up",
         "trans": [
             "出现"
-        ]
+        ],
+        "usphone": "kʌm ʌp",
+        "ukphone": "kʌm ʌp"
     },
     {
         "name": "come up with",
@@ -5897,7 +6009,9 @@
         "trans": [
             "a.正在到来的，即将来到的",
             "n.来到，到达"
-        ]
+        ],
+        "usphone": "ˈkʌmɪŋ",
+        "ukphone": "ˈkʌmɪŋ"
     },
     {
         "name": "command",
@@ -5941,7 +6055,9 @@
         "name": "commercially",
         "trans": [
             "ad.商业地，商务地"
-        ]
+        ],
+        "usphone": "kəˈmɜːrʃəli",
+        "ukphone": "kəˈmɜːʃəli"
     },
     {
         "name": "commit",
@@ -6002,7 +6118,9 @@
         "name": "communicator",
         "trans": [
             "n.传播者，传播工作者"
-        ]
+        ],
+        "usphone": "kəˈmjuːnɪkeɪtər",
+        "ukphone": "kəˈmjuːnɪkeɪtə(r)"
     },
     {
         "name": "community",
@@ -6140,7 +6258,9 @@
         "name": "completeness",
         "trans": [
             "n.完整，圆满；完成，结束"
-        ]
+        ],
+        "usphone": "kəmˈpliːtnəs",
+        "ukphone": "kəmˈpliːtnəs"
     },
     {
         "name": "completion",
@@ -6435,7 +6555,9 @@
         "name": "confusing",
         "trans": [
             "a.使人困惑的，令人费解的"
-        ]
+        ],
+        "usphone": "kənˈfjuːzɪŋ",
+        "ukphone": "kənˈfjuːzɪŋ"
     },
     {
         "name": "confusion",
@@ -6457,7 +6579,9 @@
         "name": "congressman",
         "trans": [
             "n.（[复]congressmen） （美）国会议员"
-        ]
+        ],
+        "usphone": "ˈkɑːŋɡrəsmən",
+        "ukphone": "ˈkɒŋɡrəsmən"
     },
     {
         "name": "connect",
@@ -6636,7 +6760,9 @@
         "name": "continued",
         "trans": [
             "a.继续的"
-        ]
+        ],
+        "usphone": "kənˈtɪnjuːd",
+        "ukphone": "kənˈtɪnjuːd"
     },
     {
         "name": "continuous",
@@ -6809,7 +6935,9 @@
         "name": "cope with",
         "trans": [
             "对付；处理"
-        ]
+        ],
+        "usphone": "",
+        "ukphone": "kəʊp wɪð"
     },
     {
         "name": "copy",
@@ -6872,7 +7000,9 @@
         "name": "correctness",
         "trans": [
             "n.正确，正确性"
-        ]
+        ],
+        "usphone": "kəˈrektnəs",
+        "ukphone": "kəˈrektnəs"
     },
     {
         "name": "correlation",
@@ -6902,7 +7032,9 @@
         "name": "cortisol",
         "trans": [
             "n.[生]皮质（甾）醇"
-        ]
+        ],
+        "usphone": "ˈkɔrtɪsɑl",
+        "ukphone": "ˈkɔːtɪsɒl"
     },
     {
         "name": "cost",
@@ -7399,7 +7531,7 @@
     {
         "name": "cut down on",
         "trans": [
-            "赶上；振作；遵守；继续，保持"
+            "削减；减少"
         ]
     },
     {
@@ -7484,13 +7616,17 @@
         "name": "darkness",
         "trans": [
             "n.黑暗；晦暗"
-        ]
+        ],
+        "usphone": "ˈdɑːrknəs",
+        "ukphone": "ˈdɑːknəs"
     },
     {
         "name": "date back to",
         "trans": [
-            "与…接触；自…时代存在至今"
-        ]
+            "追溯到；自…时代存在至今"
+        ],
+        "usphone": "deɪt bæk tə",
+        "ukphone": "deɪt bæk tə"
     },
     {
         "name": "datum",
@@ -7971,7 +8107,7 @@
     {
         "name": "density",
         "trans": [
-            "n.密集度，稠密度；[物"
+            "n.密集度，稠密度；密度"
         ],
         "usphone": "'dɛnsəti",
         "ukphone": "'densɪtɪ"
@@ -8024,7 +8160,9 @@
         "name": "dependency",
         "trans": [
             "n.从属；依赖（on）"
-        ]
+        ],
+        "usphone": "dɪˈpendənsi",
+        "ukphone": "dɪˈpendənsi"
     },
     {
         "name": "dependent",
@@ -8093,7 +8231,7 @@
     {
         "name": "des",
         "trans": [
-            ""
+            "法语冠词"
         ]
     },
     {
@@ -8113,17 +8251,18 @@
         "ukphone": "dɪ'skraɪb"
     },
     {
-        "name": "describle",
+        "name": "describe",
         "trans": [
-            "vt.描写",
-            "scrible n.抄写员，文书vt."
+            "vt.描写，描述"
         ]
     },
     {
         "name": "deserving",
         "trans": [
             "a. 值得的，应得的"
-        ]
+        ],
+        "usphone": "dɪˈzɜːrvɪŋ",
+        "ukphone": "dɪˈzɜːvɪŋ"
     },
     {
         "name": "design",
@@ -8354,7 +8493,9 @@
         "name": "dieter",
         "trans": [
             "n.节食者"
-        ]
+        ],
+        "usphone": "ˈdaɪətər",
+        "ukphone": "ˈdaɪətə(r)"
     },
     {
         "name": "differ",
@@ -8543,7 +8684,9 @@
         "name": "disaffection",
         "trans": [
             "n.不满"
-        ]
+        ],
+        "usphone": "ˌdɪsəˈfekʃn",
+        "ukphone": "ˌdɪsəˈfekʃn"
     },
     {
         "name": "disagree",
@@ -8715,7 +8858,9 @@
         "trans": [
             "vi.下马，下车",
             "vt.使下马；取下，卸下"
-        ]
+        ],
+        "usphone": "dɪsˈmaʊnt",
+        "ukphone": "dɪsˈmaʊnt"
     },
     {
         "name": "disorder",
@@ -8816,7 +8961,9 @@
         "name": "distractor",
         "trans": [
             "n.分散注意力的东西"
-        ]
+        ],
+        "usphone": "dɪˈstræktər",
+        "ukphone": "dɪˈstræktə(r)"
     },
     {
         "name": "distress",
@@ -8878,7 +9025,9 @@
         "name": "diversified",
         "trans": [
             "a.多样化的"
-        ]
+        ],
+        "usphone": "dɪˈvɜːrsɪfaɪd",
+        "ukphone": "daɪˈvɜːsɪfaɪd"
     },
     {
         "name": "diversity",
@@ -9159,13 +9308,17 @@
         "name": "dreamer",
         "trans": [
             "n.做梦的人；空想家"
-        ]
+        ],
+        "usphone": "ˈdriːmər",
+        "ukphone": "ˈdriːmə(r)"
     },
     {
         "name": "dreamlike",
         "trans": [
             "a.梦一般的，梦幻的"
-        ]
+        ],
+        "usphone": "ˈdriːmlaɪk",
+        "ukphone": "ˈdriːmlaɪk"
     },
     {
         "name": "dress",
@@ -9405,8 +9558,7 @@
     {
         "name": "earning",
         "trans": [
-            "n.警告；警报",
-            "a.警告的"
+            "n. 收入；所得"
         ],
         "usphone": "'ɝnɪŋ",
         "ukphone": "'ɜːnɪŋ"
@@ -9515,7 +9667,9 @@
         "name": "eclecticism",
         "trans": [
             "n.折衷主义"
-        ]
+        ],
+        "usphone": "ɪˈklektɪsɪzəm",
+        "ukphone": "ɪˈklektɪsɪzəm"
     },
     {
         "name": "economic",
@@ -9536,7 +9690,7 @@
     {
         "name": "economist",
         "trans": [
-            "n.经济学家，经济专家；节俭的人"
+            "n.经济学家，经济专家"
         ],
         "usphone": "ɪ'kɑnəmɪst",
         "ukphone": "ɪ'kɒnəmɪst"
@@ -9775,7 +9929,9 @@
         "name": "electoral",
         "trans": [
             "a.选举的"
-        ]
+        ],
+        "usphone": "ɪˈlektərəl",
+        "ukphone": "ɪˈlektərəl"
     },
     {
         "name": "electorate",
@@ -10083,7 +10239,9 @@
         "name": "end up with",
         "trans": [
             "以…结束；以…告终"
-        ]
+        ],
+        "usphone": "end ʌp wɪð",
+        "ukphone": "end ʌp wɪð"
     },
     {
         "name": "endanger",
@@ -10233,7 +10391,9 @@
         "trans": [
             "n.登记，接收，招生；招收人数，入学人数",
             "也作 enrollment"
-        ]
+        ],
+        "usphone": "ɪnˈroʊlmənt",
+        "ukphone": "ɪnˈrəʊlmənt"
     },
     {
         "name": "enrollment",
@@ -10496,7 +10656,9 @@
         "name": "etc.",
         "trans": [
             "（=et cetera）[缩][拉]以及其他，等等"
-        ]
+        ],
+        "usphone": "ˌet ˈsetərə",
+        "ukphone": "ˌet ˈsetərə"
     },
     {
         "name": "ethics",
@@ -10604,7 +10766,7 @@
         "ukphone": "'evə"
     },
     {
-        "name": "everincreasing",
+        "name": "ever-increasing",
         "trans": [
             "a.不断增长的，持续增长的"
         ]
@@ -10855,7 +11017,9 @@
         "name": "excretion",
         "trans": [
             "n.排泄；分泌"
-        ]
+        ],
+        "usphone": "ɪkˈskriːʃn",
+        "ukphone": "ɪkˈskriːʃn"
     },
     {
         "name": "excusable",
@@ -10996,7 +11160,9 @@
         "name": "experiential",
         "trans": [
             "a.经验的；凭经验的"
-        ]
+        ],
+        "usphone": "ɪkˌspɪriˈenʃl",
+        "ukphone": "ɪkˌspɪəriˈenʃl"
     },
     {
         "name": "experiment",
@@ -11094,15 +11260,15 @@
             "vt.输出，出口",
             "n.输出品，输出，出口"
         ],
-        "usphone": "ˈekspɔːrt；ɪkˈ-",
-        "ukphone": "ˈekspɔːt；ɪkˈ-"
+        "usphone": "ɪkˈspɔːrt",
+        "ukphone": "ɪkˈspɔːt"
     },
     {
         "name": "expose",
         "trans": [
             "vt.使暴露，使面临；揭露，揭发"
         ],
-        "usphone": "ɪk'spoz；ek-",
+        "usphone": "ɪkˈspoʊz",
         "ukphone": "ɪk'spouz"
     },
     {
@@ -11139,7 +11305,9 @@
         "name": "extended",
         "trans": [
             "a.展开的；延伸的，延续的；广泛的"
-        ]
+        ],
+        "usphone": "ɪkˈstendɪd",
+        "ukphone": "ɪkˈstendɪd"
     },
     {
         "name": "extension",
@@ -11358,7 +11526,9 @@
         "name": "fall apart",
         "trans": [
             "四分五裂；崩溃"
-        ]
+        ],
+        "usphone": "fɔl əˈpɑrt",
+        "ukphone": ""
     },
     {
         "name": "fall by the wayside",
@@ -11444,7 +11614,9 @@
         "name": "farfetched",
         "trans": [
             "a.牵强的；未必会的，靠不住的"
-        ]
+        ],
+        "usphone": "'fɑr'fɛtʃt",
+        "ukphone": "ˈfɑ:ˈfetʃt"
     },
     {
         "name": "fascinating",
@@ -11665,7 +11837,7 @@
         "trans": [
             "n.小提琴",
             "vi.拉提琴；不停拨弄，乱动",
-            "vt.使褪色"
+            "vt.篡改，伪造（账目等）"
         ],
         "usphone": "'fɪdl",
         "ukphone": "'fɪd(ə)l"
@@ -11738,7 +11910,9 @@
         "trans": [
             "n.菲律宾人（语）",
             "a.菲律宾人的；菲律宾的"
-        ]
+        ],
+        "usphone": "ˌfɪlɪˈpiːnoʊ",
+        "ukphone": "ˌfɪlɪˈpiːnəʊ"
     },
     {
         "name": "fill",
@@ -12042,7 +12216,7 @@
     {
         "name": "focal",
         "trans": [
-            "n.焦点的"
+            "adj.焦点的"
         ],
         "usphone": "'fokl",
         "ukphone": "'foukl"
@@ -12150,7 +12324,9 @@
         "name": "foolishness",
         "trans": [
             "n.愚蠢；可笑"
-        ]
+        ],
+        "usphone": "ˈfuːlɪʃnəs",
+        "ukphone": "ˈfuːlɪʃnəs"
     },
     {
         "name": "foolproof",
@@ -12172,7 +12348,9 @@
         "name": "footing",
         "trans": [
             "n.立足处；稳固的地位，基础"
-        ]
+        ],
+        "usphone": "ˈfʊtɪŋ",
+        "ukphone": "ˈfʊtɪŋ"
     },
     {
         "name": "for",
@@ -12186,7 +12364,9 @@
         "name": "for instance",
         "trans": [
             "例如，比如"
-        ]
+        ],
+        "usphone": "fə(r) ˈɪnstəns",
+        "ukphone": "fə(r) ˈɪnstəns"
     },
     {
         "name": "for short",
@@ -12217,8 +12397,10 @@
     {
         "name": "Ford",
         "trans": [
-            "（美国）福特汽车公司；福特牌汽车"
-        ]
+            "福特（汽车品牌）；浅滩"
+        ],
+        "usphone": "fɔːrd",
+        "ukphone": "fɔːd"
     },
     {
         "name": "fore",
@@ -12451,7 +12633,9 @@
         "name": "France",
         "trans": [
             "法兰西，法国"
-        ]
+        ],
+        "usphone": "fræns",
+        "ukphone": "frɑːns"
     },
     {
         "name": "Francis Bacon",
@@ -12515,7 +12699,9 @@
         "name": "French",
         "trans": [
             "a.法国的"
-        ]
+        ],
+        "usphone": "frentʃ",
+        "ukphone": "frentʃ"
     },
     {
         "name": "frequent",
@@ -12776,7 +12962,9 @@
         "name": "German",
         "trans": [
             "a.德国的"
-        ]
+        ],
+        "usphone": "ˈdʒɜːrmən",
+        "ukphone": "ˈdʒɜːmən"
     },
     {
         "name": "Germany",
@@ -12862,7 +13050,7 @@
     {
         "name": "Giuseppe Verdi",
         "trans": [
-            "威尔弟（意大利作曲家，作歌剧3余部）"
+            "朱塞佩·威尔第（意大利作曲家）"
         ]
     },
     {
@@ -12877,7 +13065,9 @@
         "name": "give up",
         "trans": [
             "交出，让出；放弃，抛弃，辞去"
-        ]
+        ],
+        "usphone": "ɡɪv ʌp",
+        "ukphone": "ɡɪv ʌp"
     },
     {
         "name": "given",
@@ -12973,7 +13163,9 @@
         "name": "go over",
         "trans": [
             "越过，渡过；仔细检查"
-        ]
+        ],
+        "usphone": "ɡoʊ ˈoʊvər",
+        "ukphone": "ɡəʊ ˈəʊvə(r)"
     },
     {
         "name": "go to hell",
@@ -13055,7 +13247,9 @@
         "name": "goodbye",
         "trans": [
             "int.再见"
-        ]
+        ],
+        "usphone": "ˌɡʊdˈbaɪ",
+        "ukphone": "ˌɡʊdˈbaɪ"
     },
     {
         "name": "government",
@@ -13118,7 +13312,9 @@
             "分等级的",
             "刻度的",
             "毕业的"
-        ]
+        ],
+        "usphone": "ˈɡrædʒueɪtɪd",
+        "ukphone": "ˈɡrædʒueɪtɪd"
     },
     {
         "name": "grain",
@@ -13140,7 +13336,9 @@
         "name": "grammarian",
         "trans": [
             "n.语法学家"
-        ]
+        ],
+        "usphone": "ɡrəˈmeriən",
+        "ukphone": "ɡrəˈmeəriən"
     },
     {
         "name": "Grand Banks",
@@ -13676,7 +13874,9 @@
             "挂断（电话）",
             "延迟",
             "拖延"
-        ]
+        ],
+        "usphone": "hæŋ ʌp",
+        "ukphone": "ˈhæŋ ʌp"
     },
     {
         "name": "happen",
@@ -13712,7 +13912,7 @@
         "ukphone": "hɑːd"
     },
     {
-        "name": "hardandfast",
+        "name": "hard-and-fast",
         "trans": [
             "a.明确的",
             "不容改变的",
@@ -13858,7 +14058,7 @@
     {
         "name": "have an edge",
         "trans": [
-            "应付过去"
+            "占优势；略胜一筹"
         ]
     },
     {
@@ -14009,7 +14209,9 @@
         "name": "heartbreaking",
         "trans": [
             "a.使人心碎的"
-        ]
+        ],
+        "usphone": "ˈhɑːrtbreɪkɪŋ",
+        "ukphone": "ˈhɑːtbreɪkɪŋ"
     },
     {
         "name": "heat",
@@ -14511,7 +14713,9 @@
         "name": "House",
         "trans": [
             "n.[英]议院"
-        ]
+        ],
+        "usphone": "haʊs",
+        "ukphone": "haʊs"
     },
     {
         "name": "household",
@@ -14608,7 +14812,7 @@
     {
         "name": "humanity",
         "trans": [
-            "n.个性，博爱，仁慈；人类"
+            "n.博爱，仁慈；人类"
         ],
         "usphone": "hjʊ'mænəti",
         "ukphone": "hjuː'mænəti"
@@ -14649,7 +14853,9 @@
         "name": "Hunter",
         "trans": [
             "亨特（人名）"
-        ]
+        ],
+        "usphone": "ˈhʌntər",
+        "ukphone": "ˈhʌntə(r)"
     },
     {
         "name": "Huntsville",
@@ -14717,7 +14923,9 @@
         "name": "I",
         "trans": [
             "pron.我"
-        ]
+        ],
+        "usphone": "aɪ",
+        "ukphone": "aɪ"
     },
     {
         "name": "ice",
@@ -14911,7 +15119,9 @@
         "name": "imitator",
         "trans": [
             "n.模仿者"
-        ]
+        ],
+        "usphone": "ˈɪmɪteɪtər",
+        "ukphone": "ˈɪmɪteɪtə(r)"
     },
     {
         "name": "immediate",
@@ -14957,7 +15167,9 @@
         "name": "immovable",
         "trans": [
             "a.固定的；不改变的，坚定不移的"
-        ]
+        ],
+        "usphone": "ɪˈmuːvəbl",
+        "ukphone": "ɪˈmuːvəbl"
     },
     {
         "name": "impact",
@@ -15065,13 +15277,17 @@
         "name": "imprecisely",
         "trans": [
             "ad.不准确地，不精确地"
-        ]
+        ],
+        "usphone": "ˌɪmprɪ'saɪzli",
+        "ukphone": "ˌɪmprɪ'saɪzlɪ"
     },
     {
         "name": "imprecision",
         "trans": [
             "n.不精确，不正确"
-        ]
+        ],
+        "usphone": "ˌɪmprɪˈsɪʒn",
+        "ukphone": "ˌɪmprɪˈsɪʒn"
     },
     {
         "name": "impress",
@@ -15151,7 +15367,9 @@
         "name": "in addition",
         "trans": [
             "另外，加之"
-        ]
+        ],
+        "usphone": "ɪn əˈdɪʃən",
+        "ukphone": "ɪn əˈdɪʃən"
     },
     {
         "name": "in addition to",
@@ -15288,7 +15506,7 @@
         ]
     },
     {
-        "name": "in reluctant to",
+        "name": "be reluctant to",
         "trans": [
             "不愿意"
         ]
@@ -15917,7 +16135,9 @@
         "name": "insistently",
         "trans": [
             "ad.坚持地"
-        ]
+        ],
+        "usphone": "ɪnˈsɪstəntli",
+        "ukphone": "ɪnˈsɪstəntli"
     },
     {
         "name": "inspect",
@@ -15971,7 +16191,9 @@
         "name": "instead of",
         "trans": [
             "代替；而不是…"
-        ]
+        ],
+        "usphone": "ɪnˈsted əv",
+        "ukphone": "ɪnˈsted əv"
     },
     {
         "name": "instinct",
@@ -16049,7 +16271,9 @@
         "name": "intelligently",
         "trans": [
             "ad.明智地，聪明地"
-        ]
+        ],
+        "usphone": "ɪnˈtelɪdʒəntli",
+        "ukphone": "ɪnˈtelɪdʒəntli"
     },
     {
         "name": "intend",
@@ -16101,7 +16325,9 @@
         "name": "interaction",
         "trans": [
             "n.相互作用，相互影响"
-        ]
+        ],
+        "usphone": "ˌɪntərˈækʃən",
+        "ukphone": "ˌɪntəˈrækʃən"
     },
     {
         "name": "interchangeable",
@@ -16217,7 +16443,9 @@
         "name": "interviewer",
         "trans": [
             "n.接见者；面谈者"
-        ]
+        ],
+        "usphone": "ˈɪntərvjuːər",
+        "ukphone": "ˈɪntəvjuːə"
     },
     {
         "name": "intimidate",
@@ -16341,7 +16569,9 @@
         "name": "Iowa",
         "trans": [
             "衣阿华（或译爱俄华）（美国州名）"
-        ]
+        ],
+        "usphone": "ˈaɪor",
+        "ukphone": "ˈaɪəwə"
     },
     {
         "name": "Iran",
@@ -16783,7 +17013,9 @@
         "name": "key",
         "trans": [
             "n.钥匙；关键"
-        ]
+        ],
+        "usphone": "kiː",
+        "ukphone": "kiː"
     },
     {
         "name": "kick",
@@ -16877,7 +17109,9 @@
         "name": "km",
         "trans": [
             "n.（=kilometer）公里；千公尺"
-        ]
+        ],
+        "usphone": "ˈkɪləmiːtər",
+        "ukphone": "ˈkɪləmiːtə(r)"
     },
     {
         "name": "knee",
@@ -16937,7 +17171,9 @@
         "name": "kwashiorkor",
         "trans": [
             "n.[医]恶性营养不良症"
-        ]
+        ],
+        "usphone": "ˌkwɑːʃiˈɔːrkər",
+        "ukphone": "ˌkwɒʃiˈɔːkɔː(r)"
     },
     {
         "name": "La Traviata",
@@ -17095,7 +17331,9 @@
         "name": "last but not least",
         "trans": [
             "最后但并不是最不重要的（一点）"
-        ]
+        ],
+        "usphone": "",
+        "ukphone": "læst bʌt nɒt liːst"
     },
     {
         "name": "lasting",
@@ -17408,7 +17646,7 @@
     {
         "name": "lessen",
         "trans": [
-            "vt.减少，减轻；缩小，贬低",
+            "vt.减少，减轻；缩小",
             "vi.变少"
         ],
         "usphone": "'lɛsn",
@@ -17418,7 +17656,9 @@
         "name": "lesser",
         "trans": [
             "a.较小的；更少的；次要的"
-        ]
+        ],
+        "usphone": "ˈlesər",
+        "ukphone": "ˈlesə(r)"
     },
     {
         "name": "lesson",
@@ -17500,13 +17740,17 @@
         "name": "lie",
         "trans": [
             "vi.平放"
-        ]
+        ],
+        "usphone": "laɪ",
+        "ukphone": "laɪ"
     },
     {
         "name": "lie in",
         "trans": [
             "在于"
-        ]
+        ],
+        "usphone": "ˌlaɪ ˈɪn",
+        "ukphone": "ˌlaɪ ˈɪn"
     },
     {
         "name": "life",
@@ -17520,7 +17764,9 @@
         "name": "lifeless",
         "trans": [
             "a.无生命的，死的；没有生气的，单调的"
-        ]
+        ],
+        "usphone": "ˈlaɪfləs",
+        "ukphone": "ˈlaɪfləs"
     },
     {
         "name": "lifetime",
@@ -17569,7 +17815,7 @@
         "ukphone": "'laɪtnɪŋ"
     },
     {
-        "name": "lightsensitive",
+        "name": "light-sensitive",
         "trans": [
             "a.光敏的"
         ]
@@ -17636,7 +17882,9 @@
         "name": "limitless",
         "trans": [
             "a.无限制的，无限的"
-        ]
+        ],
+        "usphone": "ˈlɪmɪtləs",
+        "ukphone": "ˈlɪmɪtləs"
     },
     {
         "name": "linen",
@@ -17891,7 +18139,9 @@
         "name": "look after",
         "trans": [
             "照顾；照看；照料"
-        ]
+        ],
+        "usphone": "lʊk ˈæftər",
+        "ukphone": "lʊk ˈɑːftə(r)"
     },
     {
         "name": "look ahead to",
@@ -17925,7 +18175,9 @@
         "name": "Los Angeles",
         "trans": [
             "洛杉矶（美国加州西南一港市）"
-        ]
+        ],
+        "usphone": "lɔːs ˈændʒələs",
+        "ukphone": "lɒs ˈændʒəliːz"
     },
     {
         "name": "lose",
@@ -18001,7 +18253,9 @@
         "name": "low",
         "trans": [
             "a.低"
-        ]
+        ],
+        "usphone": "loʊ",
+        "ukphone": "ləʊ"
     },
     {
         "name": "lower",
@@ -18089,10 +18343,12 @@
         "name": "macronutrient",
         "trans": [
             "n.[生]大量营养素"
-        ]
+        ],
+        "usphone": "ˌmækroʊˈnjutriənt",
+        "ukphone": "ˌmækrəʊˈnjuːtrɪənt"
     },
     {
-        "name": "macronutriment",
+        "name": "macronutrient",
         "trans": [
             "n.[生]大量营养素"
         ]
@@ -18158,7 +18414,9 @@
         "name": "main",
         "trans": [
             "n.主要部分"
-        ]
+        ],
+        "usphone": "meɪn",
+        "ukphone": "meɪn"
     },
     {
         "name": "mainly",
@@ -18250,13 +18508,17 @@
         "name": "make sure",
         "trans": [
             "查明，弄确实；确信"
-        ]
+        ],
+        "usphone": "meɪk ʃʊr",
+        "ukphone": "meɪk ʃʊə(r)"
     },
     {
         "name": "make up",
         "trans": [
             "（由部分）组成，构成（全体）；捏造，虚构"
-        ]
+        ],
+        "usphone": "ˈmeɪk ʌp",
+        "ukphone": "ˈmeɪkʌp"
     },
     {
         "name": "make up one's mind",
@@ -18268,7 +18530,9 @@
         "name": "make use of",
         "trans": [
             "利用"
-        ]
+        ],
+        "usphone": "meɪk juːz əv",
+        "ukphone": "meɪk juːz əv"
     },
     {
         "name": "maker",
@@ -18290,7 +18554,9 @@
         "name": "maladjustment",
         "trans": [
             "n.失调；不适应环境"
-        ]
+        ],
+        "usphone": "ˌmæləˈdʒʌstmənt",
+        "ukphone": "ˌmæləˈdʒʌstmənt"
     },
     {
         "name": "male",
@@ -18350,7 +18616,7 @@
         "ukphone": "mænə'dʒiːrɪəl"
     },
     {
-        "name": "maneating",
+        "name": "man-eating",
         "trans": [
             "n./a.食人；食人的"
         ]
@@ -18449,7 +18715,9 @@
         "name": "mark",
         "trans": [
             "n.&v.标志"
-        ]
+        ],
+        "usphone": "mɑːrk",
+        "ukphone": "mɑːk"
     },
     {
         "name": "marked",
@@ -18519,7 +18787,9 @@
         "name": "Massachusetts",
         "trans": [
             "马萨诸塞（美国州名）"
-        ]
+        ],
+        "usphone": "ˌmæsəˈtʃuːsɪts",
+        "ukphone": "ˌmæsəˈtʃuːsɪts"
     },
     {
         "name": "massive",
@@ -18940,7 +19210,9 @@
         "name": "microelectronics",
         "trans": [
             "n.微电子学，超小型电子学"
-        ]
+        ],
+        "usphone": "ˌmaɪkroʊɪˌlekˈtrɑːnɪks",
+        "ukphone": "ˌmaɪkrəʊɪˌlekˈtrɒnɪks"
     },
     {
         "name": "microscopic",
@@ -19223,7 +19495,9 @@
         "name": "Miss",
         "trans": [
             "n.小姐"
-        ]
+        ],
+        "usphone": "mɪs",
+        "ukphone": "mɪs"
     },
     {
         "name": "missing",
@@ -19478,7 +19752,9 @@
         "name": "mother-in-law",
         "trans": [
             "n.岳母；婆母"
-        ]
+        ],
+        "usphone": "ˈmʌðər ɪn lɔː",
+        "ukphone": "ˈmʌðərɪnlɔː"
     },
     {
         "name": "motion",
@@ -19585,7 +19861,9 @@
         "name": "mph",
         "trans": [
             "（=mile per hour）每小时英里数，英里"
-        ]
+        ],
+        "usphone": "ˌem piː ˈeɪtʃ",
+        "ukphone": "ˌem piː ˈeɪtʃ"
     },
     {
         "name": "Mr.",
@@ -19599,7 +19877,9 @@
         "name": "Mrs",
         "trans": [
             "n.夫人"
-        ]
+        ],
+        "usphone": "ˈmɪsɪz",
+        "ukphone": "ˈmɪsɪz"
     },
     {
         "name": "much",
@@ -19621,7 +19901,9 @@
         "name": "mullah",
         "trans": [
             "n.毛拉"
-        ]
+        ],
+        "usphone": "ˈmʌlə",
+        "ukphone": "ˈmʌlə"
     },
     {
         "name": "multimedia",
@@ -19709,7 +19991,9 @@
         "name": "musically",
         "trans": [
             "ad.在音乐方面；好听地；悦耳地"
-        ]
+        ],
+        "usphone": "ˈmjuːzɪkli",
+        "ukphone": "ˈmjuːzɪkli"
     },
     {
         "name": "musician",
@@ -20070,7 +20354,7 @@
     {
         "name": "never for a moment",
         "trans": [
-            "通常；多半"
+            "一刻也不；从不"
         ]
     },
     {
@@ -20153,7 +20437,9 @@
         "name": "Nile",
         "trans": [
             "尼罗河"
-        ]
+        ],
+        "usphone": "naɪl",
+        "ukphone": "naɪl"
     },
     {
         "name": "nine",
@@ -20336,7 +20622,9 @@
         "name": "Northern",
         "trans": [
             "北爱尔兰"
-        ]
+        ],
+        "usphone": "ˈnɔːrðərn",
+        "ukphone": "ˈnɔːðən"
     },
     {
         "name": "Northern Slope",
@@ -20348,7 +20636,9 @@
         "name": "northwestern",
         "trans": [
             "a.在西北的，向西北的；来自西北的"
-        ]
+        ],
+        "usphone": "ˌnɔːrθˈwestərn",
+        "ukphone": "'nɔ:θ'westən"
     },
     {
         "name": "Norwegian",
@@ -20378,8 +20668,7 @@
     {
         "name": "not for a moment",
         "trans": [
-            "通常；多半",
-            "也作 never"
+            "一刻也不；从不"
         ]
     },
     {
@@ -20465,13 +20754,13 @@
         "ukphone": "'nɜːrɪʃmənt"
     },
     {
-        "name": "nxiety",
+        "name": "anxiety",
         "trans": [
             "n.焦虑，挂念；渴望，热望"
         ]
     },
     {
-        "name": "o put...to use",
+        "name": "put...to use",
         "trans": [
             "使用；利用"
         ]
@@ -20761,13 +21050,17 @@
         "name": "Olympic Games",
         "trans": [
             "奥林匹克运动会"
-        ]
+        ],
+        "usphone": "əˈlɪmpɪk ɡeɪms",
+        "ukphone": "əˈlɪmpɪk ɡeɪms"
     },
     {
         "name": "Olympics",
         "trans": [
             "奥林匹克运动会比赛项目（=Olympic Game）"
-        ]
+        ],
+        "usphone": "oˈlɪmpɪks",
+        "ukphone": "əˈlɪmpɪks"
     },
     {
         "name": "on",
@@ -21283,7 +21576,9 @@
         "name": "overpopulated",
         "trans": [
             "a.使人口过密"
-        ]
+        ],
+        "usphone": "ˌoʊvərˈpɑːpjuleɪtɪd",
+        "ukphone": "ˌəʊvəˈpɒpjuleɪtɪd"
     },
     {
         "name": "overseas",
@@ -21370,7 +21665,9 @@
         "name": "Oxford",
         "trans": [
             "牛津（英格兰南部城市，牛津大学所在地）"
-        ]
+        ],
+        "usphone": "ˈɑːksfərd",
+        "ukphone": "ˈɒksfəd"
     },
     {
         "name": "oxide",
@@ -21399,7 +21696,9 @@
         "name": "Pacific",
         "trans": [
             "太平洋（=the Pacific Ocean）"
-        ]
+        ],
+        "usphone": "pəˈsɪfɪk",
+        "ukphone": "pəˈsɪfɪk"
     },
     {
         "name": "packet",
@@ -21414,7 +21713,9 @@
         "name": "page",
         "trans": [
             "n.页；记录"
-        ]
+        ],
+        "usphone": "peɪdʒ",
+        "ukphone": "peɪdʒ"
     },
     {
         "name": "pain",
@@ -21582,7 +21883,9 @@
         "name": "parenting",
         "trans": [
             "n.父母对孩子的养育"
-        ]
+        ],
+        "usphone": "ˈperəntɪŋ",
+        "ukphone": "ˈpeərəntɪŋ"
     },
     {
         "name": "park",
@@ -21678,7 +21981,7 @@
     {
         "name": "partner",
         "trans": [
-            "n.配偶；搭档，伙伙，合伙人"
+            "n.配偶；搭档，伙伴，合伙人"
         ],
         "usphone": "'pɑrtnɚ",
         "ukphone": "'pɑːtnə"
@@ -21750,7 +22053,9 @@
         "name": "paternalistic",
         "trans": [
             "a.家长式统治的；家长作风的"
-        ]
+        ],
+        "usphone": "pəˌtɜːrnəˈlɪstɪk",
+        "ukphone": "pəˌtɜːnəˈlɪstɪk"
     },
     {
         "name": "path",
@@ -21952,7 +22257,9 @@
         "name": "perchance",
         "trans": [
             "ad.[古]偶然，意外地；可能，或许"
-        ]
+        ],
+        "usphone": "pərˈtʃæns",
+        "ukphone": "pəˈtʃɑːns"
     },
     {
         "name": "perfect",
@@ -22014,8 +22321,10 @@
     {
         "name": "permanently",
         "trans": [
-            "a.长久地，永久地"
-        ]
+            "adv.长久地，永久地"
+        ],
+        "usphone": "ˈpɜːrmənəntli",
+        "ukphone": "ˈpɜːmənəntli"
     },
     {
         "name": "permissible",
@@ -22053,7 +22362,9 @@
         "name": "persistently",
         "trans": [
             "ad.坚持地；固执地"
-        ]
+        ],
+        "usphone": "pərˈsɪstəntli",
+        "ukphone": "pəˈsɪstəntli"
     },
     {
         "name": "person",
@@ -22149,7 +22460,9 @@
         "name": "pharmacological",
         "trans": [
             "a.药物学的，药理学的"
-        ]
+        ],
+        "usphone": "ˌfɑːrməkəˈlɑːdʒɪkl",
+        "ukphone": "ˌfɑːməkəˈlɒdʒɪkl"
     },
     {
         "name": "phenomenon",
@@ -22171,7 +22484,9 @@
         "name": "photochemical",
         "trans": [
             "a.光化作用的，光化学的"
-        ]
+        ],
+        "usphone": "ˌfoʊtoʊˈkemɪkl",
+        "ukphone": "ˌfəʊtəʊˈkemɪkl"
     },
     {
         "name": "photocopy",
@@ -22281,7 +22596,9 @@
         "name": "pile up",
         "trans": [
             "累积；（指若干车辆）碰撞在一起"
-        ]
+        ],
+        "usphone": "ˈpaɪl ʌp",
+        "ukphone": "ˈpaɪl ʌp"
     },
     {
         "name": "pin",
@@ -22328,7 +22645,9 @@
         "name": "Pittsburgh",
         "trans": [
             "匹兹堡"
-        ]
+        ],
+        "usphone": "ˈpɪtsbɜːrɡ",
+        "ukphone": "ˈpɪtsbɜːɡ"
     },
     {
         "name": "pity",
@@ -22416,7 +22735,7 @@
     {
         "name": "plateau",
         "trans": [
-            "n.（[复]plateaus或plateaux）高"
+            "n.（[复]plateaus或plateaux）高原；稳定期"
         ],
         "usphone": "plæ'to",
         "ukphone": "plæ'tou"
@@ -22503,7 +22822,9 @@
         "name": "plenty of",
         "trans": [
             "大量的；丰富的"
-        ]
+        ],
+        "usphone": "ˈplɛni ʌv",
+        "ukphone": "ˈplɛni ʌv"
     },
     {
         "name": "plus",
@@ -22543,7 +22864,9 @@
         "name": "point of view",
         "trans": [
             "观察点；观点"
-        ]
+        ],
+        "usphone": "ˌpɔɪnt əv ˈvjuː",
+        "ukphone": "ˌpɔɪnt əv ˈvjuː"
     },
     {
         "name": "poison",
@@ -22803,7 +23126,9 @@
         "name": "postindustrial",
         "trans": [
             "a.后工业化的"
-        ]
+        ],
+        "usphone": "ˌpoʊstɪnˈdʌstriəl",
+        "ukphone": "ˌpəʊstɪnˈdʌstrɪəl"
     },
     {
         "name": "pot",
@@ -22834,7 +23159,9 @@
         "name": "potentially",
         "trans": [
             "ad.可能地，潜在地"
-        ]
+        ],
+        "usphone": "pəˈtenʃəli",
+        "ukphone": "pəˈtenʃəli"
     },
     {
         "name": "pour",
@@ -23182,7 +23509,9 @@
         "name": "Princeton",
         "trans": [
             "（美国）普林斯顿大学"
-        ]
+        ],
+        "usphone": "ˈprɪnstən",
+        "ukphone": "ˈprɪnstən"
     },
     {
         "name": "principle",
@@ -23368,7 +23697,9 @@
         "name": "profitability",
         "trans": [
             "n.赚钱，获得"
-        ]
+        ],
+        "usphone": "ˌprɑfɪtəˈbɪlɪti",
+        "ukphone": "ˌprɒfɪtəˈbɪlɪti"
     },
     {
         "name": "profound",
@@ -23505,7 +23836,9 @@
         "name": "proportionately",
         "trans": [
             "ad.成适当比例地，相称地"
-        ]
+        ],
+        "usphone": "prəˈpɔːrʃənətli",
+        "ukphone": "prəˈpɔːʃənətli"
     },
     {
         "name": "prosecute",
@@ -23717,7 +24050,9 @@
         "name": "Ptolemy",
         "trans": [
             "托勒密（古希腊天文学家、地理学家及数学家）"
-        ]
+        ],
+        "usphone": "ˈtɑːləmi",
+        "ukphone": "'tɔlimi"
     },
     {
         "name": "public",
@@ -23761,7 +24096,9 @@
         "name": "pull down",
         "trans": [
             "拆除；推翻"
-        ]
+        ],
+        "usphone": "ˈpʊl daʊn",
+        "ukphone": "ˈpʊl daʊn"
     },
     {
         "name": "pumpkin",
@@ -23791,14 +24128,18 @@
         "name": "Punishment",
         "trans": [
             "n.处罚，罚，刑罚；折磨，损害"
-        ]
+        ],
+        "usphone": "ˈpʌnɪʃmənt",
+        "ukphone": "ˈpʌnɪʃmənt"
     },
     {
         "name": "punk",
         "trans": [
             "n.（俚）阿飞；朋克",
             "a.颓废派的"
-        ]
+        ],
+        "usphone": "pʌŋk",
+        "ukphone": "pʌŋk"
     },
     {
         "name": "pupil",
@@ -23910,7 +24251,9 @@
         "name": "put up with",
         "trans": [
             "忍受，容忍"
-        ]
+        ],
+        "usphone": "pʊt ʌp wɪð",
+        "ukphone": "pʊt ʌp wɪð"
     },
     {
         "name": "put......on record",
@@ -24132,7 +24475,9 @@
         "name": "radon",
         "trans": [
             "n.氡"
-        ]
+        ],
+        "usphone": "ˈreɪdɑːn",
+        "ukphone": "ˈreɪdɒn"
     },
     {
         "name": "railroad",
@@ -24162,7 +24507,9 @@
         "name": "rainforest",
         "trans": [
             "n.热带雨林"
-        ]
+        ],
+        "usphone": "ˈreɪnfɔːrɪst",
+        "ukphone": "ˈreɪnfɒrɪst"
     },
     {
         "name": "raise",
@@ -24742,7 +25089,9 @@
         "name": "regulatory",
         "trans": [
             "a.规章的；调节的"
-        ]
+        ],
+        "usphone": "ˈreɡjələtɔːri",
+        "ukphone": "ˈreɡjələtəri"
     },
     {
         "name": "reinforce",
@@ -24793,7 +25142,9 @@
         "name": "related",
         "trans": [
             "a.有关的，相关的（to）；有亲戚关系的"
-        ]
+        ],
+        "usphone": "rɪˈleɪtɪd",
+        "ukphone": "rɪˈleɪtɪd"
     },
     {
         "name": "relation",
@@ -24967,7 +25318,9 @@
         "name": "remarry",
         "trans": [
             "vt./vi.（使）再婚"
-        ]
+        ],
+        "usphone": "ˌriːˈmæri",
+        "ukphone": "ˌriːˈmæri"
     },
     {
         "name": "remedial",
@@ -25261,7 +25614,9 @@
         "name": "resettlement",
         "trans": [
             "n.重新定居，重新安置"
-        ]
+        ],
+        "usphone": "ˌriːˈsetlmənt",
+        "ukphone": "ˌriːˈsetlmənt"
     },
     {
         "name": "resistance",
@@ -25431,7 +25786,9 @@
         "name": "resume",
         "trans": [
             "n.摘要，梗概；个人简历"
-        ]
+        ],
+        "usphone": "rɪˈzuːm",
+        "ukphone": "rɪˈzjuːm"
     },
     {
         "name": "retention",
@@ -25469,7 +25826,9 @@
         "name": "Revere",
         "trans": [
             "里维尔（美国马萨诸塞州城市，避暑胜地）"
-        ]
+        ],
+        "usphone": "rɪˈvɪr",
+        "ukphone": "rɪˈvɪə(r)"
     },
     {
         "name": "review",
@@ -25531,7 +25890,9 @@
         "name": "rhythmic",
         "trans": [
             "a.有韵律的；有节奏的"
-        ]
+        ],
+        "usphone": "ˈrɪðmɪk",
+        "ukphone": "ˈrɪðmɪk"
     },
     {
         "name": "ribbon",
@@ -25683,7 +26044,9 @@
         "name": "robotics",
         "trans": [
             "n.机器人学，机器人技术"
-        ]
+        ],
+        "usphone": "roʊˈbɑːtɪks",
+        "ukphone": "rəʊˈbɒtɪks"
     },
     {
         "name": "rock",
@@ -25821,7 +26184,9 @@
         "name": "rower",
         "trans": [
             "n.桨手，划船人"
-        ]
+        ],
+        "usphone": "ˈroʊər",
+        "ukphone": "ˈrəʊə(r)"
     },
     {
         "name": "rub",
@@ -25905,7 +26270,9 @@
         "name": "run out",
         "trans": [
             "用尽"
-        ]
+        ],
+        "usphone": "ˈrʌn aʊt",
+        "ukphone": "ˈrʌn aʊt"
     },
     {
         "name": "running",
@@ -25991,13 +26358,14 @@
         "name": "salaried",
         "trans": [
             "a.拿薪水的，领工资的"
-        ]
+        ],
+        "usphone": "ˈsælərid",
+        "ukphone": "ˈsælərid"
     },
     {
         "name": "salary",
         "trans": [
-            "n.工资",
-            "vt.[常用被动语态"
+            "n.工资"
         ],
         "usphone": "'sæləri",
         "ukphone": "'sælərɪ"
@@ -26121,7 +26489,9 @@
         "name": "satisfying",
         "trans": [
             "a.令人满意的，使人满足的"
-        ]
+        ],
+        "usphone": "ˈsætɪsfaɪɪŋ",
+        "ukphone": "ˈsætɪsfaɪɪŋ"
     },
     {
         "name": "Saturday",
@@ -26136,7 +26506,9 @@
         "trans": [
             "n.沙特阿拉伯人",
             "a.沙特阿拉伯（人或语）的"
-        ]
+        ],
+        "usphone": "ˈsaʊdi",
+        "ukphone": "ˈsaʊdi"
     },
     {
         "name": "Sault Ste. Marie",
@@ -26255,7 +26627,9 @@
         "name": "schoolhouse",
         "trans": [
             "n.（小学或乡村学校）校舍"
-        ]
+        ],
+        "usphone": "ˈskuːlhaʊs",
+        "ukphone": "ˈskuːlhaʊs"
     },
     {
         "name": "science",
@@ -26449,7 +26823,9 @@
     },
     {
         "name": "Seine",
-        "trans": "塞纳河（法国北部河流，流经巴黎）"
+        "trans": "塞纳河（法国北部河流，流经巴黎）",
+        "usphone": "seɪn",
+        "ukphone": "seɪn"
     },
     {
         "name": "seismic",
@@ -26481,10 +26857,12 @@
     },
     {
         "name": "self",
-        "trans": "n.自己"
+        "trans": "n.自己",
+        "usphone": "sɛlf",
+        "ukphone": "self"
     },
     {
-        "name": "selfassurance",
+        "name": "self-assurance",
         "trans": "n.自信"
     },
     {
@@ -26531,7 +26909,9 @@
     },
     {
         "name": "sensibly",
-        "trans": "ad.感觉得到地；明智地，明白事理地"
+        "trans": "ad.感觉得到地；明智地，明白事理地",
+        "usphone": "ˈsensəbli",
+        "ukphone": "ˈsensəbli"
     },
     {
         "name": "sensitive",
@@ -26627,15 +27007,21 @@
     },
     {
         "name": "set aside",
-        "trans": "留出，拨出；忽视，不顾"
+        "trans": "留出，拨出；忽视，不顾",
+        "usphone": "set əˈsaɪd",
+        "ukphone": "ˈset əsaɪd"
     },
     {
         "name": "set out",
-        "trans": "出发，起程；宣布，发表；展示，陈列"
+        "trans": "出发，起程；宣布，发表；展示，陈列",
+        "usphone": "set aʊt",
+        "ukphone": "set aʊt"
     },
     {
         "name": "set up",
-        "trans": "设立，建立；建立，提出"
+        "trans": "设立，建立，提出",
+        "usphone": "set ʌp",
+        "ukphone": "ˈset ʌp"
     },
     {
         "name": "set......as objective",
@@ -26685,7 +27071,9 @@
     },
     {
         "name": "sex",
-        "trans": "n.性；性别"
+        "trans": "n.性；性别",
+        "usphone": "seks",
+        "ukphone": "seks"
     },
     {
         "name": "sexually",
@@ -26825,7 +27213,9 @@
     },
     {
         "name": "shocking",
-        "trans": "n.令人震惊的，骇人听闻的"
+        "trans": "adj.令人震惊的，骇人听闻的",
+        "usphone": "ˈʃɑːkɪŋ",
+        "ukphone": "ˈʃɒkɪŋ"
     },
     {
         "name": "shoe",
@@ -26877,7 +27267,9 @@
     },
     {
         "name": "shortness",
-        "trans": "n.短；缺乏，不足"
+        "trans": "n.短；缺乏，不足",
+        "usphone": "ˈʃɔːrtnəs",
+        "ukphone": "ˈʃɔːtnəs"
     },
     {
         "name": "shortsighted",
@@ -26939,11 +27331,13 @@
     },
     {
         "name": "shy away from",
-        "trans": "躲开，回避；赞成"
+        "trans": "躲开，回避"
     },
     {
         "name": "Siberia",
-        "trans": "西伯利亚"
+        "trans": "西伯利亚",
+        "usphone": "saɪˈbɪriə",
+        "ukphone": "saɪˈbɪəriə"
     },
     {
         "name": "sick",
@@ -27231,7 +27625,9 @@
     },
     {
         "name": "sleepwalk",
-        "trans": "vi./n.梦游，梦行"
+        "trans": "vi./n.梦游，梦行",
+        "usphone": "ˈsliːpwɔːk",
+        "ukphone": "ˈsliːpwɔːk"
     },
     {
         "name": "sleepwalker",
@@ -27256,7 +27652,7 @@
         "ukphone": "slɪm"
     },
     {
-        "name": "slimplify",
+        "name": "simplify",
         "trans": "vt.简化"
     },
     {
@@ -27351,7 +27747,7 @@
     },
     {
         "name": "snowstorm",
-        "trans": "n.暴风雨",
+        "trans": "n.暴风雪",
         "usphone": "'snostɔrm",
         "ukphone": "'snəʊstɔːm"
     },
@@ -27371,7 +27767,7 @@
     },
     {
         "name": "so long as",
-        "trans": "具有优势"
+        "trans": "只要"
     },
     {
         "name": "soap",
@@ -27410,7 +27806,7 @@
         "ukphone": "ˌsousi'ɑːlədʒi"
     },
     {
-        "name": "sodawater",
+        "name": "soda water",
         "trans": "n.苏打水，汽水"
     },
     {
@@ -27801,7 +28197,9 @@
     },
     {
         "name": "spokesman",
-        "trans": "n.发言人；代言人"
+        "trans": "n.发言人；代言人",
+        "usphone": "ˈspoʊksmən",
+        "ukphone": "ˈspəʊksmən"
     },
     {
         "name": "spontaneous",
@@ -28195,7 +28593,9 @@
     },
     {
         "name": "strategically",
-        "trans": "ad.战略上地，颇具策略地"
+        "trans": "ad.战略上地，颇具策略地",
+        "usphone": "strəˈtidʒɪkli",
+        "ukphone": "strəˈtiːdʒɪkəli"
     },
     {
         "name": "strategist",
@@ -28331,7 +28731,9 @@
     },
     {
         "name": "subconsciously",
-        "trans": "ad.下意识地，潜意识地"
+        "trans": "ad.下意识地，潜意识地",
+        "usphone": "ˌsʌbˈkɑːnʃəsli",
+        "ukphone": "ˌsʌbˈkɒnʃəsli"
     },
     {
         "name": "subject",
@@ -28347,7 +28749,9 @@
     },
     {
         "name": "submissiveness",
-        "trans": "n.服从，顺从"
+        "trans": "n.服从，顺从",
+        "usphone": "səbˈmɪsɪvnəs",
+        "ukphone": "səbˈmɪsɪvnəs"
     },
     {
         "name": "suboptimization",
@@ -28435,7 +28839,9 @@
     },
     {
         "name": "suck up",
-        "trans": "吸收，吸出，吸起"
+        "trans": "吸收，吸出，吸起",
+        "usphone": "sʌk ʌp",
+        "ukphone": "sʌk ʌp"
     },
     {
         "name": "sudden",
@@ -28627,7 +29033,9 @@
     },
     {
         "name": "surprisingly",
-        "trans": "ad.惊人地；出乎意料地"
+        "trans": "ad.惊人地；出乎意料地",
+        "usphone": "sərˈpraɪzɪŋli",
+        "ukphone": "səˈpraɪzɪŋli"
     },
     {
         "name": "surround",
@@ -28707,7 +29115,9 @@
     },
     {
         "name": "sweetener",
-        "trans": "n.使变甜的东西，甜味剂"
+        "trans": "n.使变甜的东西，甜味剂",
+        "usphone": "ˈswiːtnər",
+        "ukphone": "ˈswiːtnə(r)"
     },
     {
         "name": "swift",
@@ -28831,7 +29241,9 @@
     },
     {
         "name": "take over",
-        "trans": "接管，接任；把…从一处运到另一处"
+        "trans": "接管，接任；把…从一处运到另一处",
+        "usphone": "tek ˈovɚ",
+        "ukphone": ""
     },
     {
         "name": "take place",
@@ -28859,7 +29271,9 @@
     },
     {
         "name": "taker",
-        "trans": "n.取者；接受者，收受者"
+        "trans": "n.取者；接受者，收受者",
+        "usphone": "ˈteɪkər",
+        "ukphone": "ˈteɪkə(r)"
     },
     {
         "name": "tale",
@@ -28963,7 +29377,9 @@
     },
     {
         "name": "technologist",
-        "trans": "n.工艺学家；技术学家"
+        "trans": "n.工艺学家；技术学家",
+        "usphone": "tekˈnɑːlədʒɪst",
+        "ukphone": "tekˈnɒlədʒɪst"
     },
     {
         "name": "technology",
@@ -28991,7 +29407,9 @@
     },
     {
         "name": "tell",
-        "trans": "v.告诉"
+        "trans": "v.告诉",
+        "usphone": "tel",
+        "ukphone": "tel"
     },
     {
         "name": "temper",
@@ -29035,7 +29453,9 @@
     },
     {
         "name": "thinker",
-        "trans": "n.思想家；思考者"
+        "trans": "n.思想家；思考者",
+        "usphone": "ˈθɪŋkər",
+        "ukphone": "ˈθɪŋkə(r)"
     },
     {
         "name": "thinking",
@@ -29051,7 +29471,9 @@
     },
     {
         "name": "thirdly",
-        "trans": "ad.第三"
+        "trans": "ad.第三",
+        "usphone": "ˈθɜːrdli",
+        "ukphone": "ˈθɜːdli"
     },
     {
         "name": "thirteen",
@@ -29131,7 +29553,9 @@
     },
     {
         "name": "threatening",
-        "trans": "a.威胁（性）的，凶兆的"
+        "trans": "a.威胁（性）的，凶兆的",
+        "usphone": "ˈθretnɪŋ",
+        "ukphone": "ˈθretnɪŋ"
     },
     {
         "name": "three",
@@ -29217,7 +29641,7 @@
     },
     {
         "name": "timber",
-        "trans": "n.木材，木料；树林，树林",
+        "trans": "n.木材，木料；树林",
         "usphone": "'tɪmbɚ",
         "ukphone": "'tɪmbər"
     },
@@ -29241,7 +29665,9 @@
     },
     {
         "name": "timing",
-        "trans": "n.时间的选择；计时，定时"
+        "trans": "n.时间的选择；计时，定时",
+        "usphone": "ˈtaɪmɪŋ",
+        "ukphone": "ˈtaɪmɪŋ"
     },
     {
         "name": "tiny",
@@ -29999,7 +30425,7 @@
     },
     {
         "name": "to set up",
-        "trans": "设立，建立；建立，提出"
+        "trans": "设立，建立，提出"
     },
     {
         "name": "to set... as objective",
@@ -30397,7 +30823,9 @@
     },
     {
         "name": "toxicity",
-        "trans": "n.毒性"
+        "trans": "n.毒性",
+        "usphone": "tɑːkˈsɪsəti",
+        "ukphone": "tɒkˈsɪsəti"
     },
     {
         "name": "toy",
@@ -30441,7 +30869,9 @@
     },
     {
         "name": "traditionalist",
-        "trans": "n.传统主义者；因循守旧者"
+        "trans": "n.传统主义者；因循守旧者",
+        "usphone": "trəˈdɪʃənəlɪst",
+        "ukphone": "trəˈdɪʃənəlɪst"
     },
     {
         "name": "train",
@@ -30600,8 +31030,8 @@
         "ukphone": "trʌk"
     },
     {
-        "name": "ture",
-        "trans": "a.真实的"
+        "name": "true",
+        "trans": "a. 真实的；正确的"
     },
     {
         "name": "trust",
@@ -30611,7 +31041,9 @@
     },
     {
         "name": "truthfully",
-        "trans": "ad.说真话的，如实地"
+        "trans": "ad.说真话的，如实地",
+        "usphone": "ˈtruːθfəli",
+        "ukphone": "ˈtruːθfəli"
     },
     {
         "name": "try",
@@ -30717,7 +31149,7 @@
     },
     {
         "name": "twin",
-        "trans": "a./n.双胞胎（的）wins][天]双子座",
+        "trans": "a./n.双胞胎（的）；[天]双子座",
         "usphone": "twɪn",
         "ukphone": "twɪn"
     },
@@ -30759,7 +31191,7 @@
     },
     {
         "name": "unable",
-        "trans": "a.[后接动词不定式",
+        "trans": "a. 不能的，没有能力的",
         "usphone": "ʌn'ebl",
         "ukphone": "ʌn'eɪb(ə)l"
     },
@@ -30923,7 +31355,9 @@
     },
     {
         "name": "unhappiness",
-        "trans": "n.不幸福，不快乐；不幸，不祥"
+        "trans": "n.不幸福，不快乐；不幸，不祥",
+        "usphone": "ʌnˈhæpinəs",
+        "ukphone": "ʌnˈhæpinəs"
     },
     {
         "name": "unhappy",
@@ -31031,7 +31465,9 @@
     },
     {
         "name": "unnecessarily",
-        "trans": "ad.不必要地；不需地；未必"
+        "trans": "ad.不必要地；不需地；未必",
+        "usphone": "ˌʌnˌnesəˈserəli",
+        "ukphone": "ʌnˈnesəsərəli"
     },
     {
         "name": "unnecessary",
@@ -31059,7 +31495,9 @@
     },
     {
         "name": "unrelated",
-        "trans": "a.无关的，不相关的"
+        "trans": "a.无关的，不相关的",
+        "usphone": "ˌʌnrɪˈleɪtɪd",
+        "ukphone": "ˌʌnrɪˈleɪtɪd"
     },
     {
         "name": "unreliable",
@@ -31087,7 +31525,9 @@
     },
     {
         "name": "unwanted",
-        "trans": "a.没人要的；不需要的，无用的，多余的"
+        "trans": "a.没人要的；不需要的，无用的，多余的",
+        "usphone": "ˌʌnˈwɑːntɪd",
+        "ukphone": "ˌʌnˈwɒntɪd"
     },
     {
         "name": "unwilling",
@@ -31103,7 +31543,9 @@
     },
     {
         "name": "up to date",
-        "trans": "最新的，新式的；切合目前情况的"
+        "trans": "最新的，新式的；切合目前情况的",
+        "usphone": "ˌʌp tə ˈdeɪt",
+        "ukphone": "ˌʌp tə ˈdeɪt"
     },
     {
         "name": "upheaval",
@@ -31124,7 +31566,7 @@
         "ukphone": "ʌp'set"
     },
     {
-        "name": "uptodate",
+        "name": "up-to-date",
         "trans": "a.最新的，现代化的；直至目前的"
     },
     {
@@ -31175,7 +31617,9 @@
     },
     {
         "name": "useless",
-        "trans": "a.无用的；无价值的；无效的"
+        "trans": "a.无用的；无价值的；无效的",
+        "usphone": "ˈjuːsləs",
+        "ukphone": "ˈjuːsləs"
     },
     {
         "name": "user",
@@ -31225,7 +31669,9 @@
     },
     {
         "name": "Valentine's Day",
-        "trans": "n.情人节（月4日）"
+        "trans": "n.情人节（月4日）",
+        "usphone": "ˈvæləntaɪnzˌdeɪ",
+        "ukphone": "ˈvæləntaɪnzˌdeɪ"
     },
     {
         "name": "valley",
@@ -31437,7 +31883,9 @@
     },
     {
         "name": "visualization",
-        "trans": "n.想像，设想"
+        "trans": "n.想像，设想",
+        "usphone": "ˌvɪʒuələˈzeɪʃn",
+        "ukphone": "ˌvɪʒuəlaɪˈzeɪʃn"
     },
     {
         "name": "visualize",
@@ -31465,7 +31913,9 @@
     },
     {
         "name": "vividly",
-        "trans": "ad.鲜明地；生动地"
+        "trans": "ad.鲜明地；生动地",
+        "usphone": "ˈvɪvɪdli",
+        "ukphone": "ˈvɪvɪdli"
     },
     {
         "name": "vocabulary",
@@ -31553,11 +32003,15 @@
     },
     {
         "name": "wake up",
-        "trans": "醒，醒来；觉醒，醒悟"
+        "trans": "醒，醒来；觉醒，醒悟",
+        "usphone": "ˈweɪk ˌʌp",
+        "ukphone": "ˈweɪk ˌʌp"
     },
     {
         "name": "wakefulness",
-        "trans": "n.觉醒，不眠"
+        "trans": "n.觉醒，不眠",
+        "usphone": "ˈweɪkflnəs",
+        "ukphone": "ˈweɪkflnəs"
     },
     {
         "name": "Wales",
@@ -31573,7 +32027,9 @@
     },
     {
         "name": "Walkman",
-        "trans": "n.便携式收录机，随身听（原为商标名）"
+        "trans": "n.便携式收录机，随身听（原为商标名）",
+        "usphone": "ˈwɔkmən",
+        "ukphone": "ˈwɔːkmən"
     },
     {
         "name": "wall",
@@ -31833,18 +32289,20 @@
     },
     {
         "name": "wellbeing",
-        "trans": "n.健康；福利，幸福"
+        "trans": "n.健康；福利，幸福",
+        "usphone": "ˌwelˈbiːɪŋ",
+        "ukphone": "ˌwelˈbiːɪŋ"
     },
     {
-        "name": "wellestablished",
+        "name": "well-established",
         "trans": "a.固定下来的；得到确认的"
     },
     {
-        "name": "wellknown",
+        "name": "well-known",
         "trans": "a.有名的，出名的；众所周知的"
     },
     {
-        "name": "welltempered",
+        "name": "well-tempered",
         "trans": "脾气好的；（键盘乐器）调到平均律的"
     },
     {
@@ -32339,7 +32797,9 @@
     },
     {
         "name": "Yale",
-        "trans": "（美国）耶鲁大学"
+        "trans": "（美国）耶鲁大学",
+        "usphone": "jeɪl",
+        "ukphone": "jeɪl"
     },
     {
         "name": "yard",
