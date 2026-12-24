@@ -157,8 +157,14 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   useLayoutEffect(() => {
     const row = leftFrom && listRef.current?.querySelector(`[data-id="${CSS.escape(leftFrom.id)}"]`)
     const page = listRef.current?.closest('[data-scroll]')
-    if (row && page && leftFrom) page.scrollTop += row.getBoundingClientRect().top - leftFrom.top
+    const top = leftFrom?.top
     leftFrom = undefined
+    if (!row || !page || top === undefined) return
+    const moveBack = () => (page.scrollTop += row.getBoundingClientRect().top - top)
+    moveBack()
+    // Once more after `useScrollMemory`, which sets its own place again in the next frame.
+    const frame = requestAnimationFrame(moveBack)
+    return () => cancelAnimationFrame(frame)
   }, [])
 
   // Only when nothing has the focus. The box and the rows take the key themselves.

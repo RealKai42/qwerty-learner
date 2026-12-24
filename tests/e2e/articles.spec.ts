@@ -408,6 +408,7 @@ test.describe('the way through the pages', () => {
     await backToList(page)
     // The article is now at the top as well.
     await expect(goOnCard(page)).toContainText('傲慢与偏见')
+    await page.waitForTimeout(100)
     expect(Math.abs(((await target.boundingBox())?.y ?? 0) - before)).toBeLessThan(2)
   })
 
@@ -596,6 +597,25 @@ test.describe('a pasted text', () => {
     await page.reload()
     await expect(box(page)).toBeVisible()
     await expect(goOnCard(page)).toHaveCount(0)
+  })
+
+  test('its menu gives the focus back to the button for whoever came with Tab', async ({ page }) => {
+    await open(page)
+    await startPasted(page)
+    await backToList(page)
+    const more = page.getByRole('button', { name: /更多/ }).last()
+    const isFocused = () => more.evaluate((element) => element === document.activeElement)
+    for (let i = 0; i < 20 && !(await isFocused()); i += 1) await page.keyboard.press('Tab')
+    await page.keyboard.press('Enter')
+    await expect(page.getByRole('menu')).toBeVisible()
+    // The menu takes Esc a moment after it is on show.
+    await page.waitForTimeout(100)
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('menu')).toBeHidden()
+    expect(await isFocused()).toBe(true)
+    await page.keyboard.press('Enter')
+    await page.getByRole('menuitem', { name: '改名' }).click()
+    await expect(page.getByRole('textbox', { name: '文章名' })).toBeFocused()
   })
 
   test('can be as long as a book', async ({ page }) => {

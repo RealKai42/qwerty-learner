@@ -6,7 +6,7 @@ import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { formatHotkey } from '@/utils/hotkeys'
 import { tabStorage } from '@/utils/tabStorage'
-import { useEffect, useRef, useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const LARGE = '!h-10 !px-5 !text-[15px]'
@@ -38,7 +38,8 @@ export default function ArticleEditor({ article, onSave, onCancel }: ArticleEdit
   const [text, setText] = useState(() => readEditDraft(article.id) ?? original)
   const [hasNothing, setHasNothing] = useState(false)
   const areaRef = useRef<HTMLTextAreaElement>(null)
-  useEffect(() => areaRef.current?.focus({ preventScroll: true }), [])
+  // Before the page is on show, so that the first keys are not lost.
+  useLayoutEffect(() => areaRef.current?.focus({ preventScroll: true }), [])
 
   const change = (text: string) => {
     setText(text)
