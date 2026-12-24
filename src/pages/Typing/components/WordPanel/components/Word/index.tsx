@@ -34,6 +34,8 @@ import {
 import type { Word } from '@/typings'
 import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
 import { useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
+import { forgetInterruptedWord, keepInterruptedWord } from '@/utils/db/interruptedWords'
+import type { IWordRecord } from '@/utils/db/record'
 import { formatHotkey, withHotkey } from '@/utils/hotkeys'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
@@ -139,19 +141,42 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     letterMistake: {} as WordState['letterMistake'],
     saved: false,
   })
-  const savePendingRecord = () => {
-    const pending = pendingRecordRef.current
-    if (pending.saved || pending.wrongCount <= 0) return
-    pending.saved = true
-    saveWordRecord(
-      pending.createRecord({
-        word: pending.word.name,
-        wrongCount: pending.wrongCount,
-        letterTimeArray: pending.letterTimeArray.slice(),
-        letterMistake: structuredClone(pending.letterMistake),
-      }),
-    )
-  }
+  /** The mistakes in a word that is not finished. */
+  const createPendingRecord = useCallback(() => {
+    const { word, saved, createRecord, wrongCount, letterTimeArray, letterMistake } = pendingRecordRef.current
+    if (saved || wrongCount <= 0) return undefined
+    return createRecord({
+      word: word.name,
+      wrongCount,
+      letterTimeArray: letterTimeArray.slice(),
+      letterMistake: structuredClone(letterMistake),
+    })
+  }, [])
+  const savePendingRecord = useCallback(() => {
+    const record = createPendingRecord()
+    if (!record) return
+    pendingRecordRef.current.saved = true
+    saveWordRecord(record)
+  }, [createPendingRecord, saveWordRecord])
+
+  // A refresh or closing the page does not unmount anything.
+  useEffect(() => {
+    let kept: IWordRecord | undefined
+    const onPageHide = () => {
+      kept = createPendingRecord()
+      if (kept) keepInterruptedWord(kept)
+    }
+    const onPageShow = () => {
+      if (kept) forgetInterruptedWord(kept)
+      kept = undefined
+    }
+    window.addEventListener('pagehide', onPageHide)
+    window.addEventListener('pageshow', onPageShow)
+    return () => {
+      window.removeEventListener('pagehide', onPageHide)
+      window.removeEventListener('pageshow', onPageShow)
+    }
+  }, [createPendingRecord])
 
   // From here on, everything that a key changes is a layout effect. It settles before the next key:
   // a later effect would lose or misjudge a letter when the page renders slowly.
@@ -184,13 +209,13 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     return () => {
       savePendingRecord()
     }
-  }, [state.chapterData.index, word])
+  }, [state.chapterData.index, word, savePendingRecord])
 
   useLayoutEffect(() => {
     // Skipping the last word finishes the chapter without changing its name.
     if (!state.isFinished) return
     savePendingRecord()
-  }, [state.isFinished])
+  }, [state.isFinished, savePendingRecord])
 
   useLayoutEffect(() => {
     // run only when word changes

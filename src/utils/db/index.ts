@@ -1,3 +1,4 @@
+import { saveInterruptedWords } from './interruptedWords'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
 import { ChapterRecord, ReviewRecord, WordRecord } from './record'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
@@ -41,6 +42,9 @@ export const db = new RecordDB()
 db.wordRecords.mapToClass(WordRecord)
 db.chapterRecords.mapToClass(ChapterRecord)
 db.reviewRecords.mapToClass(ReviewRecord)
+
+// All queries wait for this, so that the error book and the review see these mistakes at once.
+db.on('ready', () => saveInterruptedWords((records) => db.wordRecords.bulkAdd(records)))
 
 export function useSaveChapterRecord() {
   const currentChapter = useAtomValue(currentChapterAtom)
