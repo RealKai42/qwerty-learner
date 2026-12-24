@@ -217,6 +217,27 @@ test('a word of the word book shows the example of its dictionary', async ({ pag
   await expect(example(page).locator('strong')).toHaveText('abandoned')
 })
 
+test('a word gets a sentence that fits what each dictionary says it means', async ({ page }) => {
+  await page.addInitScript(() => {
+    const word = { usphone: '', ukphone: '', language: 'en', languageCategory: 'en' }
+    const words = [
+      { ...word, name: 'turkey', trans: ['n. 火鸡'], dict: 'gaokao3500' },
+      { ...word, name: 'turkey', trans: ['n. 土耳其（横跨欧亚两洲的国家）'], dict: 'IELTSVocabularyBible' },
+      { ...word, name: 'delusion', trans: ['欺骗； 哄骗 (n.)'], dict: 'cet6' },
+    ]
+    localStorage.setItem('wordBookPractice', JSON.stringify({ words }))
+    localStorage.setItem('currentDict', JSON.stringify('word-book'))
+  })
+  await page.goto('/')
+  await expect(example(page)).toContainText('火鸡')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'turkey')
+  await expect(example(page)).toContainText('土耳其')
+  await typeWord(page, 'turkey')
+  await expect.poll(() => readWord(page)).toBe('delusion')
+  await expect(example(page)).toHaveCount(0)
+})
+
 test('fast typing, a refresh and another chapter never show the example of another word', async ({ page }) => {
   await watchExamples(page)
   await page.addInitScript(() => localStorage.setItem('randomConfig', '{"isOpen":true}'))
