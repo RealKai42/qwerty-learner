@@ -40,6 +40,10 @@
       "name": "CET-4 syllabus words",
       "description": "All the words of the CET-4 syllabus from A to Z, basic words included"
     },
+    "cet4-word-families": {
+      "name": "CET-4 word families",
+      "description": "CET-4 words with the same root or a similar meaning together, basic words included"
+    },
     "cet4": {
       "description": "Common CET-4 words in random order, without basic words"
     },
@@ -451,6 +455,10 @@
     "ielts-reading-test-points": {
       "name": "IELTS Reading key words",
       "description": "High-frequency IELTS Reading words and their synonyms"
+    },
+    "ielts-reading-topics": {
+      "name": "IELTS Reading topic words",
+      "description": "IELTS Reading key words, first by topic and then by word family"
     },
     "IELTS-807": {
       "name": "IELTS wanglu 807",

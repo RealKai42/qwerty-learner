@@ -413,6 +413,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: [
           'cet4',
           'cet4-outline',
+          'cet4-word-families',
           'cet6',
           'cet6-outline',
           'cet6-high-freq',
@@ -556,6 +557,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'heqiong',
           'DuckCircle_IELTS',
           'ielts-reading-test-points',
+          'ielts-reading-topics',
           'IELTS-807',
           'IELTS9988wangyong',
           'IELTSKingLu807',
