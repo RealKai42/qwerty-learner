@@ -1,5 +1,6 @@
 import { db } from '.'
 import { getCurrentDate, recordDataAction } from '..'
+import { readRows } from './backup-rows'
 import { knownWordsDB, replaceKnownWords } from './known-words'
 import type { IWordBookEntry } from './record'
 import { replaceWordBook, wordBookDB } from './word-book'
@@ -46,7 +47,7 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
 export type Backup = {
   fileName: string
   size: number
-  json: string
+  tables: ReturnType<typeof readRows>
   wordRecordCount: number
   /** Missing in a backup from before the word book. */
   wordBook?: IWordBookEntry[]
@@ -66,24 +67,32 @@ export function pickBackupFile(onPick: (file: File) => void) {
   input.click()
 }
 
+/** A word without its key can't be saved, and would stop the import after the records are replaced. */
+const isWordList = (words: unknown): words is IWordBookEntry[] =>
+  Array.isArray(words) && words.every((word) => [word?.language, word?.name, word?.notation].every((part) => typeof part === 'string'))
+
 /** Read and check a backup without changing any data. Throws when the file is not a complete backup. */
 export async function readBackup(file: File): Promise<Backup> {
   const pako = await import('pako')
   const json = pako.ungzip(await file.arrayBuffer(), { to: 'string' })
   const content = JSON.parse(json)
-  const tables = content?.data?.data
-  if (content?.formatName !== 'dexie' || content.data?.databaseName !== db.name || !Array.isArray(tables)) {
+  if (content?.formatName !== 'dexie' || content.data?.databaseName !== db.name || !Array.isArray(content.data.data)) {
     throw new Error('The file is not a backup of this site')
   }
+  const tables = readRows(content.data.data)
 
-  const rows = tables.find(({ tableName }: { tableName: string }) => tableName === 'wordRecords')?.rows ?? []
+  const { wordBook, knownWords } = content
+  if ([wordBook, knownWords].some((words) => Array.isArray(words) && !isWordList(words))) {
+    throw new Error('The backup has a broken word')
+  }
+
   return {
     fileName: file.name,
     size: file.size,
-    json,
-    wordRecordCount: rows.length,
-    wordBook: Array.isArray(content.wordBook) ? content.wordBook : undefined,
-    knownWords: Array.isArray(content.knownWords) ? content.knownWords : undefined,
+    tables,
+    wordRecordCount: tables.find(({ tableName }) => tableName === 'wordRecords')?.rows.length ?? 0,
+    wordBook: isWordList(wordBook) ? wordBook : undefined,
+    knownWords: isWordList(knownWords) ? knownWords : undefined,
   }
 }
 
@@ -96,20 +105,31 @@ export async function countCurrentData() {
   return { wordRecordCount, wordBookCount, knownWordCount }
 }
 
-/** Replace the current data with the backup. */
-export async function importBackup({ json, size, wordBook, knownWords }: Backup, callback: (importProgress: ImportProgress) => boolean) {
-  await loadExportImport()
-  await db.import(new Blob([json]), {
-    acceptVersionDiff: true,
-    acceptMissingTables: true,
-    acceptNameDiff: false,
-    acceptChangedPrimaryKey: false,
-    overwriteValues: true,
-    clearTablesBeforeImport: true,
-    progressCallback: ({ totalRows, completedRows, done }) => {
-      return callback({ totalRows, completedRows, done })
-    },
+/** How many records are written between two updates of the progress. */
+const CHUNK_LENGTH = 2000
+
+/** Replace the records in one transaction. A broken record, a full disk or a closed page leaves the current ones as they were. */
+async function replaceRecords(tables: Backup['tables'], callback: (importProgress: ImportProgress) => boolean) {
+  const totalRows = tables.reduce((total, { rows }) => total + rows.length, 0)
+  let completedRows = 0
+
+  await db.transaction('rw', db.tables, async () => {
+    for (const table of db.tables) {
+      await table.clear()
+      const rows = tables.find(({ tableName }) => tableName === table.name)?.rows ?? []
+      for (let start = 0; start < rows.length; start += CHUNK_LENGTH) {
+        const chunk = rows.slice(start, start + CHUNK_LENGTH)
+        await table.bulkPut(chunk)
+        completedRows += chunk.length
+        callback({ totalRows, completedRows, done: false })
+      }
+    }
   })
+}
+
+/** Replace the current data with the backup. */
+export async function importBackup({ tables, size, wordBook, knownWords }: Backup, callback: (importProgress: ImportProgress) => boolean) {
+  await replaceRecords(tables, callback)
 
   resetSchedule()
 
