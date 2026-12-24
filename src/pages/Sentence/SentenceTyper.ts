@@ -1,0 +1,456 @@
+import type { ErrorHandleType } from '@/typings'
+import { straightenQuotes, withoutAccent } from '@/utils'
+import type { SentenceMistake } from '@/utils/db/sentences'
+
+export type TyperSettings = {
+  /** 'clear' starts the word over after a mistake. 'continue' marks the letter, and the user goes on or corrects it. */
+  onMistake: ErrorHandleType
+  /** Whether capital letters and punctuation have to be typed too. */
+  isStrict: boolean
+}
+
+export type TyperLine = {
+  text: string
+  /** Words to hide, in lower case. */
+  blanks: string[]
+  hides: 'nothing' | 'blanks' | 'all'
+}
+
+/** A letter that was typed: right, left out, or another character in its place. */
+type Mark = 'right' | 'missed' | { typed: string }
+
+export type TyperWord = {
+  text: string
+  characters: string[]
+  /** The part between the punctuation around the word. */
+  start: number
+  end: number
+  line: number
+  /** How many characters are typed. */
+  position: number
+  marks: (Mark | undefined)[]
+  mistakeCount: number
+  isPeeked: boolean
+  isFinished: boolean
+  isBlank: boolean
+  /** Time spent on the word, in milliseconds. */
+  time: number
+  /** Changes whenever the word has to be drawn again. */
+  version: number
+  /** Changes with every key that does not fit after the word. */
+  bumpCount: number
+}
+
+export type LineResult = {
+  correctCount: number
+  wrongCount: number
+  time: number
+  mistakes: SentenceMistake[]
+  /** The time for each letter of each word, to find those that took long. */
+  words: { word: string; time: number }[]
+}
+
+/** The mistakes in a sentence that is not finished, kept over a refresh. */
+export type LineDraft = { wrongCount: number; words: { index: number; mistakeCount: number; isPeeked: boolean }[] }
+
+type TyperEvents = {
+  onKey?: (isRight: boolean) => void
+  onEnterLine?: (line: number) => void
+  /** The last letter is typed. The sentence stays until the space after it. */
+  onLineTyped?: (line: number, result: LineResult) => void
+  onMistake?: (line: number, draft: LineDraft) => void
+  /** The last sentence is typed, and so is the space after it. */
+  onFinish?: () => void
+}
+
+/** After a mistake the word stays for a moment, so that the user sees the wrong letter. In milliseconds. */
+const CLEAR_DELAY = 280
+/** For this long after a mistake, letters can still belong to the word that the fingers were typing. */
+const MAX_LEFTOVER_TIME = 900
+/** A longer pause is a pause, and does not count as typing. */
+const MAX_KEY_GAP = 2000
+const MAX_WORD_GAP = 6000
+/** After so many mistakes, a hidden word shows its first letter, and then all of it. */
+const MISTAKES_TO_HINT = 2
+const MISTAKES_TO_SHOW = 3
+
+const isLetter = (character: string) => /[a-z0-9]/i.test(withoutAccent(character))
+/** English keyboards have no key for é. */
+const toKey = (character: string) => straightenQuotes(withoutAccent(character))
+
+/** What happens with each key, without a page around it. The words tell when they change. */
+export class SentenceTyper {
+  readonly words: TyperWord[]
+  current = 0
+  isDone = false
+  isPeeking = false
+
+  private readonly lines: { correctCount: number; wrongCount: number; time: number; isTyped: boolean }[]
+  private readonly listeners = new Set<() => void>()
+  private lastKeyTime = 0
+  /** The usual time between two keys. */
+  private rhythm = 150
+  private leftover: { until: number; max: number; rest: string } | undefined
+  private clearTimer = 0
+
+  constructor(lines: TyperLine[], private readonly getSettings: () => TyperSettings, private readonly events: TyperEvents) {
+    this.lines = lines.map(() => ({ correctCount: 0, wrongCount: 0, time: 0, isTyped: false }))
+    this.hides = lines.map(({ hides }) => hides)
+    this.words = lines.flatMap(({ text, blanks }, line) =>
+      text
+        .split(/\s+/)
+        .filter(Boolean)
+        .map((part): TyperWord => {
+          const characters = Array.from(part)
+          const first = characters.findIndex(isLetter)
+          // Punctuation on its own, such as a dash, is a word without letters.
+          const start = Math.max(first, 0)
+          let end = characters.length
+          while (first >= 0 && !isLetter(characters[end - 1])) end--
+          return {
+            text: part,
+            characters,
+            start,
+            end,
+            line,
+            position: 0,
+            marks: [],
+            mistakeCount: 0,
+            isPeeked: false,
+            isFinished: false,
+            isBlank: blanks.includes(characters.slice(start, end).join('').toLowerCase()),
+            time: 0,
+            version: 0,
+            bumpCount: 0,
+          }
+        }),
+    )
+  }
+
+  private readonly hides: TyperLine['hides'][]
+
+  readonly subscribe = (listener: () => void) => {
+    this.listeners.add(listener)
+    return () => {
+      this.listeners.delete(listener)
+    }
+  }
+
+  /** Call when the page goes away. */
+  destroy() {
+    window.clearTimeout(this.clearTimer)
+    this.listeners.clear()
+  }
+
+  get word(): TyperWord {
+    return this.words[this.current]
+  }
+
+  get line(): number {
+    return this.word.line
+  }
+
+  /** Whether the current sentence only waits for the space after it. */
+  get isLineTyped(): boolean {
+    return this.lines[this.line].isTyped
+  }
+
+  /** The letters of a word without the punctuation around it. */
+  static coreOf({ characters, start, end }: TyperWord): string {
+    return characters.slice(start, end).join('')
+  }
+
+  isHidden(word: TyperWord): boolean {
+    const hides = this.hides[word.line]
+    return !word.isFinished && (hides === 'all' || (hides === 'blanks' && word.isBlank))
+  }
+
+  /** How many letters of a hidden word are in view: after some mistakes, or while the user peeks. */
+  getShownLength(word: TyperWord): number {
+    if (word !== this.word || this.isDone) return 0
+    if (this.isPeeking || word.mistakeCount >= MISTAKES_TO_SHOW) return word.characters.length
+    return word.mistakeCount >= MISTAKES_TO_HINT ? 1 : 0
+  }
+
+  /** Hides more words in the sentences after the current one. */
+  addBlanks(line: number, blanks: string[]) {
+    this.words.forEach((word) => {
+      if (word.line !== line || !blanks.includes(SentenceTyper.coreOf(word).toLowerCase())) return
+      word.isBlank = true
+      word.version++
+    })
+    this.notify()
+  }
+
+  restoreDraft(line: number, draft: LineDraft) {
+    const words = this.words.filter((word) => word.line === line)
+    this.lines[line].wrongCount = draft.wrongCount
+    draft.words.forEach(({ index, mistakeCount, isPeeked }) => {
+      if (words[index]) Object.assign(words[index], { mistakeCount, isPeeked, version: words[index].version + 1 })
+    })
+    this.notify()
+  }
+
+  /** Types one character. */
+  type(character: string) {
+    if (this.isDone) return
+    const now = performance.now()
+    const gap = now - this.lastKeyTime
+    this.lastKeyTime = now
+    if (gap < 600) this.rhythm = this.rhythm * 0.8 + gap * 0.2
+    if (this.isLeftover(character, gap, now)) return
+
+    const word = this.word
+    const line = this.lines[word.line]
+    const { isStrict } = this.getSettings()
+    const isFirstOfLine = word.position === 0 && this.words[this.current - 1]?.line !== word.line
+    if (!isFirstOfLine) {
+      if (!line.isTyped) line.time += Math.min(gap, MAX_KEY_GAP)
+      word.time += Math.min(gap, MAX_WORD_GAP)
+    }
+
+    // One space too many is not a mistake.
+    if (character === ' ' && word.position === 0) return
+
+    if (this.isComplete(word)) {
+      if (character === ' ') this.finishWord()
+      else if (word.position < word.characters.length && character === toKey(word.characters[word.position]))
+        this.accept(word, word.position)
+      else if (isStrict || isLetter(character)) this.bump(word)
+      return
+    }
+
+    const position = this.findMatch(word, character)
+    if (position >= 0) this.accept(word, position)
+    else if (isStrict || character === ' ' || isLetter(character)) this.miss(word, character, now)
+  }
+
+  /** `isWholeWord` is for Backspace together with Ctrl, Option or Command. */
+  deleteBackward(isWholeWord: boolean) {
+    if (this.isDone || (this.leftover && performance.now() < this.leftover.until)) return
+    this.leftover = undefined
+    this.clearWord()
+
+    let word = this.word
+    if (word.position > 0) word.position--
+    else {
+      // A word with a mistake can still be corrected after the space.
+      const previous = this.words[this.current - 1]
+      const canGoBack = this.getSettings().onMistake === 'continue' && previous?.line === word.line
+      if (!canGoBack || previous.marks.every((mark) => mark === 'right')) return
+      word.version++
+      this.current--
+      word = previous
+      word.isFinished = false
+      while (word.position > 0 && word.marks[word.position - 1] === 'missed') word.position--
+    }
+    if (isWholeWord) word.position = 0
+    word.marks.length = word.position
+    word.version++
+    this.notify()
+  }
+
+  setPeeking(isPeeking: boolean) {
+    if (this.isDone || this.isPeeking === isPeeking) return
+    this.isPeeking = isPeeking
+    if (isPeeking && this.isHidden(this.word)) {
+      this.word.isPeeked = true
+      this.reportDraft()
+    }
+    this.word.version++
+    this.notify()
+  }
+
+  /** Goes to the start of a sentence. */
+  goToLine(line: number) {
+    const start = this.words.findIndex((word) => word.line === line)
+    if (start < 0 || this.isDone) return
+    this.clearWord()
+    this.leftover = undefined
+    const from = this.line
+    this.words.forEach((word) => {
+      if (word.line !== line && word.line !== from) return
+      Object.assign(word, { position: 0, marks: [], isFinished: false, time: 0, version: word.version + 1 })
+      // Typed once more, the sentence counts anew. Until then, its mistakes stay.
+      if (word.line === line && this.lines[line].isTyped) Object.assign(word, { mistakeCount: 0, isPeeked: false })
+    })
+    if (this.lines[line].isTyped) this.lines[line] = { correctCount: 0, wrongCount: 0, time: 0, isTyped: false }
+    this.current = start
+    this.events.onEnterLine?.(line)
+    this.notify()
+  }
+
+  /** Goes on after a typed sentence, as the space does. */
+  goOn() {
+    if (!this.isLineTyped) return
+    // The user can have gone back to correct an earlier word.
+    const next = this.words.findIndex((word) => word.line > this.line)
+    this.current = next < 0 ? this.words.length - 1 : next - 1
+    this.finishWord()
+  }
+
+  private notify() {
+    this.listeners.forEach((listener) => listener())
+  }
+
+  private isComplete(word: TyperWord): boolean {
+    if (word.position >= word.characters.length) return true
+    if (this.getSettings().isStrict) return false
+    const hasLetters = word.start < word.end && isLetter(word.characters[word.start])
+    return (word.position > 0 || !hasLetters) && !word.characters.slice(word.position).some(isLetter)
+  }
+
+  /** The place in the word that the character fits, or -1. Without strict typing, punctuation can be left out. */
+  private findMatch({ characters, position }: TyperWord, character: string): number {
+    if (this.getSettings().isStrict) return toKey(characters[position]) === toKey(character) ? position : -1
+    const isSame = (other: string) => toKey(other).toLowerCase() === toKey(character).toLowerCase()
+    if (isSame(characters[position])) return position
+    // "well known" is as good as "well-known".
+    if (character === ' ' && characters[position] === '-') return position
+    let next = position
+    while (next < characters.length && !isLetter(characters[next])) next++
+    return next > position && next < characters.length && isSame(characters[next]) ? next : -1
+  }
+
+  private countKey(isRight: boolean) {
+    const line = this.lines[this.word.line]
+    // The keys after the last letter are not part of the result any more.
+    if (!line.isTyped) isRight ? line.correctCount++ : line.wrongCount++
+    this.events.onKey?.(isRight)
+  }
+
+  private accept(word: TyperWord, position: number) {
+    this.countKey(true)
+    for (let i = word.position; i <= position; i++) word.marks[i] = 'right'
+    word.position = position + 1
+    word.version++
+    this.checkLine()
+    this.notify()
+  }
+
+  private checkLine() {
+    const word = this.word
+    const isLast = this.words[this.current + 1]?.line !== word.line
+    if (isLast && this.isComplete(word)) this.completeLine(word.line)
+  }
+
+  private completeLine(line: number) {
+    const state = this.lines[line]
+    if (state.isTyped) return
+    state.isTyped = true
+    const words = this.words.filter((word) => word.line === line)
+    this.events.onLineTyped?.(line, {
+      correctCount: state.correctCount,
+      wrongCount: state.wrongCount,
+      time: Math.round(state.time),
+      mistakes: words
+        .filter(({ mistakeCount, isPeeked }) => mistakeCount > 0 || isPeeked)
+        .map((word) => ({ word: SentenceTyper.coreOf(word), count: word.mistakeCount, ...(word.isPeeked && { isPeeked: true }) })),
+      words: words.map((word) => ({ word: SentenceTyper.coreOf(word), time: word.time })),
+    })
+  }
+
+  private finishWord() {
+    const word = this.word
+    this.countKey(true)
+    for (let i = word.position; i < word.characters.length; i++) word.marks[i] = isLetter(word.characters[i]) ? 'missed' : 'right'
+    word.position = word.characters.length
+    word.isFinished = true
+    word.version++
+
+    const next = this.words[this.current + 1]
+    if (next?.line !== word.line) this.completeLine(word.line)
+    if (!next) {
+      this.isDone = true
+      this.notify()
+      this.events.onFinish?.()
+      return
+    }
+    this.current++
+    next.version++
+    if (next.line !== word.line) {
+      // The sentence can be ahead already, when the user went back to an earlier one.
+      if (next.position > 0 || next.isFinished || this.lines[next.line].isTyped) return this.goToLine(next.line)
+      this.events.onEnterLine?.(next.line)
+    }
+    this.notify()
+  }
+
+  /** A letter after the end of the word: the space is missing. */
+  private bump(word: TyperWord) {
+    this.countKey(false)
+    word.bumpCount++
+    word.version++
+    this.notify()
+  }
+
+  private miss(word: TyperWord, character: string, now: number) {
+    this.countKey(false)
+    word.mistakeCount++
+    if (word.mistakeCount >= MISTAKES_TO_SHOW && this.isHidden(word)) word.isPeeked = true
+    this.reportDraft()
+
+    if (this.getSettings().onMistake === 'continue') {
+      if (character === ' ') {
+        this.finishWord()
+        return
+      }
+      word.marks[word.position] = { typed: character }
+      word.position++
+      word.version++
+      this.checkLine()
+      this.notify()
+      return
+    }
+
+    // Before the user sees the mistake, the fingers often type some more letters. These are not further mistakes.
+    word.marks[word.position] = { typed: character === ' ' ? '_' : character }
+    const following = this.words.slice(this.current, this.current + 4).map(({ text }) => text)
+    const rest = toKey(following.join(' ')).slice(word.position + 1)
+    this.leftover = { until: now + CLEAR_DELAY, max: now + MAX_LEFTOVER_TIME, rest: rest.toLowerCase() }
+    word.position++
+    word.version++
+    this.clearTimer = window.setTimeout(() => this.clearWord(), CLEAR_DELAY)
+    this.notify()
+  }
+
+  /** Whether the word is on its way to be cleared. */
+  isClearing(word: TyperWord): boolean {
+    return this.clearTimer !== 0 && word === this.word
+  }
+
+  private clearWord() {
+    if (!this.clearTimer) return
+    window.clearTimeout(this.clearTimer)
+    this.clearTimer = 0
+    Object.assign(this.word, { position: 0, marks: [], version: this.word.version + 1 })
+    this.notify()
+  }
+
+  private isLeftover(character: string, gap: number, now: number): boolean {
+    const { leftover } = this
+    if (!leftover) return false
+    const key = toKey(character).toLowerCase()
+    const isExpected = leftover.rest[0] === key
+    if (isExpected) leftover.rest = leftover.rest.slice(1)
+    if (now < leftover.until) return true
+    this.clearWord()
+
+    const isRestart = toKey(this.word.characters[this.word.start]).toLowerCase() === key
+    // In the same rhythm as before, the user has not seen the mistake yet. A new start comes after a pause.
+    const hasSameRhythm = gap < Math.min(this.rhythm * 1.4, 320)
+    if (now < leftover.max && (gap < 160 || (isExpected && (hasSameRhythm || (!isRestart && gap < 450))))) return true
+    this.leftover = undefined
+    return false
+  }
+
+  private reportDraft() {
+    const { line } = this
+    if (this.lines[line].isTyped) return
+    const words = this.words
+      .filter((word) => word.line === line)
+      .map(({ mistakeCount, isPeeked }, index) => ({ index, mistakeCount, isPeeked }))
+      .filter(({ mistakeCount, isPeeked }) => mistakeCount > 0 || isPeeked)
+    this.events.onMistake?.(line, { wrongCount: this.lines[line].wrongCount, words })
+  }
+}

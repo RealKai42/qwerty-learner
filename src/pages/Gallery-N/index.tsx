@@ -6,12 +6,14 @@ import RecentDictionaries from './RecentDictionaries'
 import ShelfBrowser from './ShelfBrowser'
 import type { DictPractice } from './hooks/useDictPractices'
 import { useDictPractices } from './hooks/useDictPractices'
+import { useIsForSentences } from './hooks/useOpenChapter'
 import { hasSearchText, searchDictionaries } from './searchDictionaries'
 import type { ShelfPosition } from './shelves'
 import { getShelfPosition } from './shelves'
 import PageFrame from '@/components/PageFrame'
 import { currentDictInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
+import { sentenceDictIdAtom } from '@/store/sentenceAtom'
 import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
@@ -26,15 +28,17 @@ export default function GalleryPage() {
   const navigate = useNavigate()
   const currentPlace = useAtomValue(currentPlaceAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
-  const currentDictId = currentPlace?.dictId ?? currentDictInfo.id
+  const isForSentences = useIsForSentences()
+  const sentenceDictId = useAtomValue(sentenceDictIdAtom)
+  const currentDictId = isForSentences ? sentenceDictId : currentPlace?.dictId ?? currentDictInfo.id
   const practices = useDictPractices()
   // The current dictionary is read from the storage after the first render.
   const [chosenPosition, setChosenPosition] = useState<ShelfPosition>()
   const position = chosenPosition ?? getShelfPosition(currentDictId)
 
   const onBack = useCallback(() => {
-    navigate('/')
-  }, [navigate])
+    navigate(isForSentences ? '/sentences' : '/')
+  }, [isForSentences, navigate])
 
   const [searchText, setSearchText] = useState('')
   const [query, setQuery] = useState('')
