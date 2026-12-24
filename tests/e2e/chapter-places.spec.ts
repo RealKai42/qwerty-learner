@@ -87,6 +87,8 @@ test('each chapter goes on where it was left, with its counts, and its records a
   await chooseChapter(page, 2)
   await expect.poll(() => readWord(page)).toBe(second)
   await chooseChapter(page, 1)
+  // The list takes the keys until it has faded out.
+  await expect(page.getByRole('listbox')).toHaveCount(0)
 
   // The rest of the chapter.
   for (let i = 4; i < 20; i += 1) {
