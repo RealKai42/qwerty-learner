@@ -1,5 +1,6 @@
-import Loading from './Loading'
+import Loading, { LoadingUI } from './Loading'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { usePracticePath } from '@/hooks/useBackToPractice'
 import type { ReactNode } from 'react'
 import { Component } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -34,7 +35,7 @@ async function reloadForNewRelease(): Promise<boolean> {
   return true
 }
 
-type BoundaryProps = { path: string; children: ReactNode }
+type BoundaryProps = { path: string; isInShell: boolean; children: ReactNode }
 type BoundaryState = { status: 'ok' | 'reloading' | 'failed' }
 
 class Boundary extends Component<BoundaryProps, BoundaryState> {
@@ -57,35 +58,56 @@ class Boundary extends Component<BoundaryProps, BoundaryState> {
   }
 
   render() {
-    if (this.state.status === 'reloading') return <Loading />
-    return this.state.status === 'failed' ? <PageError /> : this.props.children
+    const { isInShell, children } = this.props
+    if (this.state.status === 'failed') return <PageError isInShell={isInShell} />
+    if (this.state.status === 'ok') return children
+    if (!isInShell) return <Loading />
+    return (
+      <div className="flex flex-1 items-center justify-center pb-16">
+        <LoadingUI />
+      </div>
+    )
   }
 }
 
-function PageError() {
+function PageError({ isInShell }: { isInShell: boolean }) {
   const { t } = useTranslation()
   const { pathname } = useLocation()
   const navigate = useNavigate()
+  const practicePath = usePracticePath()
   return (
-    <main role="alert" className="flex h-screen flex-col items-center justify-center gap-2 px-6 text-center">
+    <div
+      role="alert"
+      className={`flex flex-col items-center justify-center gap-2 px-6 text-center ${isInShell ? 'flex-1 pb-16' : 'h-screen'}`}
+    >
       <h1 className="text-lg font-medium text-gray-900 dark:text-gray-100">{t('common.pageFailed')}</h1>
       <p className="text-sm text-gray-500 dark:text-gray-400">{t('common.pageFailedDetail')}</p>
       <div className="mt-3 flex gap-2">
         <button type="button" className={PRIMARY_BUTTON} onClick={() => window.location.reload()}>
           {t('common.reload')}
         </button>
-        {pathname !== '/' && (
-          <button type="button" className={OUTLINE_BUTTON} onClick={() => navigate('/')}>
+        {pathname !== practicePath && (
+          <button type="button" className={OUTLINE_BUTTON} onClick={() => navigate(practicePath)}>
             {t('common.backToPractice')}
           </button>
         )}
       </div>
-    </main>
+    </div>
   )
 }
 
+type PageErrorBoundaryProps = {
+  /** Whether the message goes beside the sidebar. It takes the whole window otherwise. */
+  isInShell?: boolean
+  children: ReactNode
+}
+
 /** Keeps the app usable when a page cannot be loaded or shown. Another page clears the error. */
-export default function PageErrorBoundary({ children }: { children: ReactNode }) {
+export default function PageErrorBoundary({ isInShell = false, children }: PageErrorBoundaryProps) {
   const { pathname } = useLocation()
-  return <Boundary path={pathname}>{children}</Boundary>
+  return (
+    <Boundary path={pathname} isInShell={isInShell}>
+      {children}
+    </Boundary>
+  )
 }

@@ -115,7 +115,7 @@ test('the time on a word counts when the user leaves it for another page', async
   await typeWord(page, 'cancel')
   await expect.poll(() => readWord(page)).toBe('remote')
   await expect.poll(() => shownSeconds(page), { timeout: 10_000 }).toBeGreaterThanOrEqual(4)
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await expect(page.getByRole('heading', { name: '错题本' })).toBeVisible()
   await page.getByRole('button', { name: '返回练习' }).click()
   await expect.poll(() => readWord(page)).toBe('remote')

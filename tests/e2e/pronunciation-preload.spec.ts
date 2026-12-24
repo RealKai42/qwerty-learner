@@ -165,7 +165,7 @@ test('a switch never plays the sound that was loaded ahead for another word', as
   await begin()
   await typeTwoWords()
 
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect(page.getByRole('link', { name: '错题本' })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe('cancel')

@@ -36,11 +36,11 @@ test('the pages next to the practice open without a loading screen, also without
   const loadingScreens = await watchLoadingScreen(page)
   await page.context().setOffline(true)
 
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await expect(page.getByText('还没有错词')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect.poll(() => readWord(page)).toBe('cancel')
-  await page.getByRole('button', { name: '查看生词本' }).click()
+  await page.getByRole('link', { name: '查看生词本' }).click()
   await expect(page.getByRole('heading', { name: '生词本' })).toBeVisible()
   await page.keyboard.press('Escape')
   await expect.poll(() => readWord(page)).toBe('cancel')
@@ -62,7 +62,7 @@ test('the error book is loaded again when its download in the background has fai
   await expect.poll(() => readWord(page)).toBe('cancel')
   await expect.poll(() => failures).toBeGreaterThanOrEqual(3)
   isMissing = false
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await expect(page.getByText('还没有错词')).toBeVisible()
 })
 
@@ -75,7 +75,7 @@ test('exports the error book, and says so when the export cannot be loaded', asy
   await page.waitForTimeout(400)
   await page.keyboard.type('cancel', { delay: 60 })
   await expect.poll(() => readWord(page)).toBe('explosive')
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await expect(page.getByText('cancel', { exact: true })).toBeVisible()
   const exportAs = async (format: RegExp) => {
     await page.getByRole('button', { name: '导出' }).click()

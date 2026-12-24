@@ -3,6 +3,7 @@ import redBookCode from '@/assets/redBook-code.jpg'
 import InfoPanel from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
 import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { usePracticePath } from '@/hooks/useBackToPractice'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
@@ -37,6 +38,7 @@ const Footer: React.FC = () => {
   const [infoPanelState, setInfoPanelState] = useAtom(infoPanelStateAtom)
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const navigate = useNavigate()
+  const practicePath = usePracticePath()
 
   // Going back in the browser leaves the page with its panel. The next page must not open with it.
   useEffect(() => () => setInfoPanelState({ vsc: false, community: false, redBook: false }), [setInfoPanelState])
@@ -144,7 +146,11 @@ const Footer: React.FC = () => {
             href="https://twitter.com/real_kai42"
           />
           <FooterIcon name={t('footer.links.email')} icon={IconMail} href="mailto:me@kaiyi.cool" />
-          <FooterIcon name={t('footer.links.friendLinks')} icon={IconLink} onClick={() => navigate('/friend-links')} />
+          <FooterIcon
+            name={t('footer.links.friendLinks')}
+            icon={IconLink}
+            onClick={() => navigate('/friend-links', { state: { from: practicePath } })}
+          />
           <FooterIcon
             name={t('footer.links.chinaMirror')}
             icon={IconFlag}

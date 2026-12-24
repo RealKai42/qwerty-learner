@@ -11,6 +11,7 @@ import { hasSearchText, searchDictionaries } from './searchDictionaries'
 import type { ShelfPosition } from './shelves'
 import { getShelfPosition, isListed } from './shelves'
 import PageFrame from '@/components/PageFrame'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { currentDictInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import { sentenceDictIdAtom } from '@/store/sentenceAtom'
@@ -19,13 +20,11 @@ import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 
 const NO_PRACTICES = new Map<string, DictPractice>()
 
 export default function GalleryPage() {
   const { t } = useTranslation()
-  const navigate = useNavigate()
   const currentPlace = useAtomValue(currentPlaceAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const isForSentences = useIsForSentences()
@@ -36,9 +35,7 @@ export default function GalleryPage() {
   const [chosenPosition, setChosenPosition] = useState<ShelfPosition>()
   const position = chosenPosition ?? getShelfPosition(currentDictId)
 
-  const onBack = useCallback(() => {
-    navigate(isForSentences ? '/sentences' : '/')
-  }, [isForSentences, navigate])
+  const onBack = useBackToPractice()
 
   const [searchText, setSearchText] = useState('')
   const [query, setQuery] = useState('')

@@ -7,6 +7,7 @@ import { useStats } from './hooks/useStats'
 import styles from './index.module.css'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { isOpenDarkModeAtom } from '@/store'
 import { toDay } from '@/utils/review/schedule'
 import { useSetAtom } from 'jotai'
@@ -24,7 +25,7 @@ export default function Analysis() {
 
   const onBack = useBackToPractice()
   useHotkeys('ctrl+d', () => setIsOpenDarkMode((old) => !old), { enableOnFormTags: true, preventDefault: true })
-  useHotkeys('esc', onBack, { preventDefault: true })
+  useLeaveOnEscape(onBack)
   // Enter also presses the button that has the focus, and is easily pressed after a day is chosen in the calendar.
   useHotkeys('enter', onBack, {
     preventDefault: true,

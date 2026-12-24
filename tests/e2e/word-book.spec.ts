@@ -26,7 +26,7 @@ async function saveTwoWords(page: Page) {
 }
 
 async function openWordBook(page: Page) {
-  await page.getByRole('button', { name: '查看生词本' }).click()
+  await page.getByRole('link', { name: '查看生词本' }).click()
   await page.waitForURL('**/word-book')
 }
 

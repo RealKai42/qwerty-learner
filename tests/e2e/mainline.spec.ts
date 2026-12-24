@@ -112,7 +112,7 @@ test('opens the error book for a dictionary that stores a translation as one str
   await typeWord(page, word)
   await expect.poll(() => readWord(page)).not.toBe(word)
 
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await expect(page.getByText('北京初中')).toBeVisible()
   await expect(page.getByText(word, { exact: true })).toBeVisible()
 })

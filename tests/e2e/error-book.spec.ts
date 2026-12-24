@@ -121,7 +121,7 @@ test('splits many mistakes into chapters, and continues after a refresh', async 
   await expect.poll(() => readWord(page)).toBe(words[20])
 
   // A new practice starts over.
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await startButton(page).click()
   await expect(page.getByRole('button', { name: '第 1 章' })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe(words[0])
@@ -197,10 +197,10 @@ test('goes back to the chapter from before a review, also after the word book', 
   await page.keyboard.press('Control+b')
   await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
 
-  await page.getByRole('button', { name: '查看生词本' }).click()
+  await page.getByRole('link', { name: '查看生词本' }).click()
   await startButton(page).click()
   await expect(page.getByRole('link', { name: '生词本' })).toBeVisible()
-  await page.getByRole('button', { name: '查看错题本' }).click()
+  await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByRole('button', { name: '回到 CET-6 第 5 章' }).click()
   await expect(page.getByRole('link', { name: 'CET-6' })).toBeVisible()
   await expect(page.getByRole('button', { name: '第 5 章' })).toBeVisible()

@@ -349,7 +349,7 @@ test('the review starts from here, and Escape goes back to the practice', async 
   await page.getByRole('navigation', { name: '数据统计' }).getByRole('button', { name: '坚持' }).click()
   await page.keyboard.press('Escape')
   await expect(page).toHaveURL(/\/$/)
-  await page.getByRole('button', { name: '查看数据统计' }).click()
+  await page.getByRole('link', { name: '查看数据统计' }).click()
   await page.getByRole('button', { name: '今日复习 1 词' }).click()
   await expect(page.getByText('看释义默写')).toBeVisible()
 })

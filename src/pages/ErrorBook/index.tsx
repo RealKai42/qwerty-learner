@@ -12,6 +12,7 @@ import UndoToast from '@/components/UndoToast'
 import SelectBox from '@/components/ui/select-box'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useListPractice } from '@/hooks/useListPractice'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
@@ -22,7 +23,6 @@ import type { IWordRecord, WordRecord } from '@/utils/db/record'
 import { getCurrentName } from '@/utils/renamedWords'
 import { useAtom, useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 
 type ISortType = 'asc' | 'desc' | 'none'
@@ -59,11 +59,8 @@ export default function ErrorBook() {
 
   const onBack = useBackToPractice()
 
-  useHotkeys('esc', (event) => {
-    // The export menu and the word details close themselves on the same key.
-    if (event.defaultPrevented || currentRowDetail) return
-    onBack()
-  })
+  // The word details close themselves on the same key.
+  useLeaveOnEscape(() => !currentRowDetail && onBack())
 
   useEffect(() => {
     if (!deleted) return

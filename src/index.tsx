@@ -1,5 +1,6 @@
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
+import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
@@ -47,13 +48,28 @@ function Root() {
               ) : (
                 <>
                   <Route index element={<TypingPage />} />
-                  <Route path="/sentences" element={<SentencePage />} />
-                  <Route path="/gallery" element={<GalleryPage />} />
-                  <Route path="/analysis" element={<AnalysisPage />} />
-                  <Route path="/error-book" element={<ErrorBookPage />} />
-                  <Route path="/word-book" element={<WordBookPage />} />
-                  <Route path="/known-words" element={<KnownWordsPage />} />
-                  <Route path="/friend-links" element={<FriendLinks />} />
+                  <Route
+                    path="/sentences"
+                    element={
+                      <Suspense
+                        fallback={
+                          <PageShell>
+                            <PageLoading />
+                          </PageShell>
+                        }
+                      >
+                        <SentencePage />
+                      </Suspense>
+                    }
+                  />
+                  <Route element={<PageShellRoute />}>
+                    <Route path="/gallery" element={<GalleryPage />} />
+                    <Route path="/analysis" element={<AnalysisPage />} />
+                    <Route path="/error-book" element={<ErrorBookPage />} />
+                    <Route path="/word-book" element={<WordBookPage />} />
+                    <Route path="/known-words" element={<KnownWordsPage />} />
+                    <Route path="/friend-links" element={<FriendLinks />} />
+                  </Route>
                   <Route path="/*" element={<Navigate to="/" />} />
                 </>
               )}
