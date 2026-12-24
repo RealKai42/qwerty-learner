@@ -136,7 +136,7 @@ export default function DataSetting() {
         </SettingRow>
         {importProgress !== undefined && <ProgressRow label={t('settings.data.importProgress')} progress={importProgress} />}
         {pending && (
-          <div ref={scrollIntoView} role="group" aria-label={t('settings.data.confirm')} className="py-4">
+          <div ref={scrollIntoView} role="group" aria-label={t('settings.data.confirm')} className="scroll-mb-6 py-4">
             <p className="text-[15px] font-medium text-gray-900 dark:text-gray-100">{t('settings.data.confirm')}</p>
             <p className="mt-0.5 break-words text-[13px] text-gray-500 dark:text-gray-400">
               {pending.backup.exportedAt === undefined

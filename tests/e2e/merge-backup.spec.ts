@@ -216,6 +216,7 @@ test.describe('records', () => {
     for (const device of [together, page]) {
       await device.goto('/analysis')
       await expect(device.getByText('记牢').first()).toBeVisible()
+      await expect(device.getByRole('button', { name: /今日复习/ })).toBeVisible()
       results.push(await device.locator('main').innerText())
     }
     expect(results[1]).toBe(results[0])
@@ -243,12 +244,10 @@ test.describe('records', () => {
       { dict: 'cet6', index: 3 },
       { dict: 'cet4', index: 4 },
     ])
-    await closeData(page)
-    await page.goto('/gallery')
-    await page.goto('/')
-    await page.getByRole('link', { name: 'CET-4' }).waitFor()
-    await page.evaluate(() => undefined)
-    expect((await readData(page)).reviewRecords).toMatchObject([{ dict: 'cet6' }, { dict: 'cet4', index: 4 }])
+    // The site saves the review that it remembers under its id whenever a chapter is opened.
+    const { reviewRecord } = JSON.parse((await readStorage(page)).reviewModeInfo)
+    expect(reviewRecord).toMatchObject({ dict: 'cet4', index: 7 })
+    expect(reviewRecord.id).toBeUndefined()
   })
 })
 
@@ -617,7 +616,7 @@ test.describe('trouble on the way', () => {
     })
   }
 
-  test('closing or refreshing the page in the middle loses nothing, and the next try completes it', async ({ browser }) => {
+  test('a refresh in the middle loses nothing, and the next try completes it', async ({ browser }) => {
     const backup = await makeBackup(browser, practice(6000, START - 1))
     const page = await openWith(browser, practice(40, START))
     const { wordRecords: own } = await readData(page)
