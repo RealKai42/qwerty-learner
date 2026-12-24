@@ -26,7 +26,7 @@ async function open(page: Page, config?: Record<string, unknown>) {
   await expect(current(page)).toBeVisible()
 }
 
-type FakeVoice = { name: string; lang?: string; isOnline?: boolean; error?: string; isSilent?: boolean }
+type FakeVoice = { name: string; lang?: string; isOnline?: boolean; error?: string; isSilent?: boolean; endsAtOnce?: boolean }
 type Spoken = { text: string; voice?: string }
 const SAMANTHA: FakeVoice = { name: 'Samantha' }
 const CHINESE_VOICE: FakeVoice = { name: 'Tingting', lang: 'zh-CN' }
@@ -45,6 +45,7 @@ const useVoices = (page: Page, voices: FakeVoice[] = [SAMANTHA]) =>
       if (voice?.isSilent) return
       setTimeout(() => {
         if (voice?.error) utterance.onerror?.({ error: voice.error } as SpeechSynthesisErrorEvent)
+        else if (voice?.endsAtOnce) utterance.onend?.({} as SpeechSynthesisEvent)
         else utterance.onstart?.({} as SpeechSynthesisEvent)
       }, 20)
     }
@@ -394,6 +395,13 @@ test.describe('hints', () => {
     expect(requests).toBe(0)
     await page.keyboard.press('Control+j')
     await expect.poll(() => readPlayedWords(page)).toEqual(['cancel'])
+  })
+
+  test('the words take over from a voice without a sound', async ({ page }) => {
+    await useVoices(page, [{ ...SAMANTHA, endsAtOnce: true }])
+    await open(page, { hint: 'dictation' })
+    await type(page, 'I')
+    await expect.poll(() => readPlayedWords(page), { timeout: 2000 }).toEqual(['I'])
   })
 
   test('the words take over when the only voice, from the internet, does not work', async ({ page }) => {

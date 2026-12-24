@@ -72,6 +72,7 @@ export function speakEnglish(text: string, options: SpeakOptions) {
     utterance.volume = options.volume
     utterance.rate = options.rate
 
+    let hasStarted = false
     const onFailure = () => {
       if (current !== utterance) return
       window.clearTimeout(timer)
@@ -85,9 +86,14 @@ export function speakEnglish(text: string, options: SpeakOptions) {
     }
     utterance.onstart = () => {
       if (current !== utterance) return
+      hasStarted = true
       window.clearTimeout(timer)
       if (voice) brokenVoices.delete(voice.voiceURI)
       options.onStart?.()
+    }
+    // Some browsers have voices but no sound.
+    utterance.onend = () => {
+      if (!hasStarted) onFailure()
     }
     utterance.onerror = ({ error }) => {
       // Before the first key or click, a browser may refuse. That says nothing about the voices.
