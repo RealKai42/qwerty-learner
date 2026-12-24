@@ -9,6 +9,11 @@ on:
 jobs:
   e2e:
     runs-on: ubuntu-latest
+    # The browsers and their system packages are in the image. Installing the packages with apt took up to 20 minutes.
+    # Change the version together with @playwright/test in yarn.lock. The tests cannot find the browsers otherwise.
+    container:
+      image: mcr.microsoft.com/playwright:v1.65.1-resolute
+      options: --user 1001 --ipc=host
     timeout-minutes: 20
     strategy:
       fail-fast: false
@@ -25,8 +30,6 @@ jobs:
         run: yarn install --frozen-lockfile
       - name: Check the dictionaries
         run: yarn check:dicts
-      - name: Install the browser
-        run: yarn playwright install --with-deps ${{ matrix.browser }}
       - name: Run the tests
         run: yarn test:e2e --project=${{ matrix.browser }}
       - uses: actions/upload-artifact@v4
