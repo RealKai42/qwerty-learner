@@ -1,0 +1,166 @@
+import { db } from '.'
+import type { IChapterRecord, IReviewRecord, IWordRecord } from './record'
+import type { Table } from 'dexie'
+
+/** How many records are read or written at once. */
+const CHUNK_LENGTH = 2000
+
+type Row = Record<string, unknown>
+type RecordRow = IWordRecord | IChapterRecord | IReviewRecord
+
+export type BackupRecords = { wordRecords: Row[]; chapterRecords: Row[]; reviewRecords: Row[] }
+type TableName = keyof BackupRecords
+
+const TABLE_NAMES = ['wordRecords', 'chapterRecords', 'reviewRecords'] as const
+
+/** What makes two records the same. The id is only a number within one browser. */
+const KEYS: Record<TableName, string[]> = {
+  wordRecords: ['word', 'dict', 'timeStamp', 'chapter', 'timing', 'wrongCount'],
+  chapterRecords: ['dict', 'chapter', 'timeStamp', 'time', 'correctCount', 'wrongCount', 'wordCount', 'correctWordIndexes', 'wordNumber'],
+  reviewRecords: ['dict', 'createTime'],
+}
+
+const getKey = (name: TableName, row: Row) => JSON.stringify(KEYS[name].map((field) => row[field]))
+
+function getTime(name: TableName, row: Row): number {
+  const time = row[name === 'reviewRecords' ? 'createTime' : 'timeStamp']
+  return typeof time === 'number' && Number.isFinite(time) ? time : 0
+}
+
+type CurrentRows = { ids: number[]; times: number[]; idsByKey: Map<string, number[]> }
+
+async function readCurrent(name: TableName): Promise<CurrentRows> {
+  const current: CurrentRows = { ids: [], times: [], idsByKey: new Map() }
+  let lastId = -Infinity
+  for (;;) {
+    const rows = (await (db[name] as Table<RecordRow, number>).where(':id').above(lastId).limit(CHUNK_LENGTH).toArray()) as unknown as Row[]
+    rows.forEach((row) => {
+      lastId = row.id as number
+      current.ids.push(lastId)
+      current.times.push(getTime(name, row))
+      const key = getKey(name, row)
+      const ids = current.idsByKey.get(key)
+      if (ids) ids.push(lastId)
+      else current.idsByKey.set(key, [lastId])
+    })
+    if (rows.length < CHUNK_LENGTH) return current
+  }
+}
+
+/**
+ * Finds the records that are only in the backup. Two records with the same content are two records: each one of the
+ * backup needs its own partner.
+ */
+function matchRows(name: TableName, rows: Row[], { idsByKey }: CurrentRows) {
+  const usedCounts = new Map<string, number>()
+  const added: Row[] = []
+  /** From the ids in the backup to the ones in this browser. */
+  const newIds = new Map<unknown, number>()
+
+  rows.forEach((row) => {
+    const key = getKey(name, row)
+    const usedCount = usedCounts.get(key) ?? 0
+    const id = idsByKey.get(key)?.[usedCount]
+    if (id === undefined) {
+      added.push(row)
+      return
+    }
+    usedCounts.set(key, usedCount + 1)
+    newIds.set(row.id, id)
+  })
+  return { added, newIds }
+}
+
+/**
+ * The review, the statistics and the places read the records by id, and take that for the order in time. So a record
+ * from the backup gets an id between the ones of its neighbours, such as 5.5, and no current record has to change.
+ * The others come after the last one, and the database gives them their ids.
+ */
+function placeRows(name: TableName, rows: Row[], { ids, times }: CurrentRows): { row: Row; id?: number }[] {
+  const sorted = [...rows].sort((a, b) => getTime(name, a) - getTime(name, b))
+  const placed: { row: Row; id?: number }[] = []
+  let position = 0
+
+  for (let start = 0; start < sorted.length; ) {
+    const time = getTime(name, sorted[start])
+    while (position < ids.length && times[position] <= time) position += 1
+    if (position === ids.length) return [...placed, ...sorted.slice(start).map((row) => ({ row }))]
+
+    let end = start + 1
+    while (end < sorted.length && getTime(name, sorted[end]) < times[position]) end += 1
+
+    const before = position > 0 ? ids[position - 1] : 0
+    // Never a whole number: a deleted record can come back under its old id.
+    const after = Math.min(ids[position], Math.floor(before) + 1)
+    // Close together in the middle, so that there is room for another backup on both sides.
+    const first = before + (after - before) * 0.375
+    const step = (after - before) / 4 / (end - start)
+    let last = before
+    for (let i = start; i < end; i++) {
+      const id = first + step * (i - start + 0.5)
+      // Numbers have a limit to how close they can be. A record in the wrong order is better than a lost one.
+      const isFree = id > last && id < after
+      placed.push(isFree ? { row: sorted[i], id } : { row: sorted[i] })
+      if (isFree) last = id
+    }
+    start = end
+  }
+  return placed
+}
+
+export type RecordCounts = { current: number; backup: number; added: number }
+
+/** How many records of finished words a merge would bring. */
+export async function countNewRecords({ wordRecords }: BackupRecords): Promise<RecordCounts> {
+  const current = await readCurrent('wordRecords')
+  return { current: current.ids.length, backup: wordRecords.length, added: matchRows('wordRecords', wordRecords, current).added.length }
+}
+
+export type MergedRecords = {
+  /** The ids of the new records. */
+  addedIds: Record<TableName, number[]>
+  /** From the ids of the words in the backup to the ones in this browser. */
+  wordIds: Map<unknown, number>
+}
+
+/** The ids of the finished words, as they are in this browser. */
+export const toNewIds = (ids: unknown, wordIds: MergedRecords['wordIds']): number[] =>
+  Array.isArray(ids) ? ids.map((id) => wordIds.get(id)).filter((id): id is number => id !== undefined) : []
+
+/** Adds what is only in the backup, in one transaction. The current records are never changed. */
+export async function mergeRecords(backup: BackupRecords, onProgress: (progress: number) => void): Promise<MergedRecords> {
+  return db.transaction('rw', db.tables, async () => {
+    const addedIds: MergedRecords['addedIds'] = { wordRecords: [], chapterRecords: [], reviewRecords: [] }
+    let wordIds: MergedRecords['wordIds'] = new Map()
+
+    for (const name of TABLE_NAMES) {
+      const current = await readCurrent(name)
+      const { added, newIds } = matchRows(name, backup[name], current)
+      const placed = placeRows(name, added, current)
+
+      for (let start = 0; start < placed.length; start += CHUNK_LENGTH) {
+        const chunk = placed.slice(start, start + CHUNK_LENGTH)
+        const rows = chunk.map(({ row, id }) => {
+          const content = { ...row }
+          delete content.id
+          if (name === 'chapterRecords') content.wordRecordIds = toNewIds(content.wordRecordIds, wordIds)
+          return id === undefined ? content : { ...content, id }
+        })
+        // Adding fails when an id is taken, so that nothing can be overwritten.
+        const ids = await (db[name] as unknown as Table<Row, number>).bulkAdd(rows, { allKeys: true })
+        ids.forEach((id, index) => newIds.set(chunk[index].row.id, id))
+        addedIds[name].push(...ids)
+        if (name === 'wordRecords') onProgress((start + chunk.length) / placed.length)
+      }
+      if (name === 'wordRecords') wordIds = newIds
+    }
+    return { addedIds, wordIds }
+  })
+}
+
+/** Takes the records of a merge away again. Practice since then stays. */
+export async function removeRecords(addedIds: MergedRecords['addedIds']) {
+  await db.transaction('rw', db.tables, async () => {
+    for (const name of TABLE_NAMES) await db[name].bulkDelete(addedIds[name])
+  })
+}
