@@ -139,7 +139,7 @@ test('keeps the words when an older backup is imported', async ({ page }) => {
   await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
-  await page.getByRole('button', { name: '选择文件' }).click()
+  await page.getByRole('button', { name: '选择文件', exact: true }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: Buffer.from(backup) })
   await page.getByRole('button', { name: '合并', exact: true }).click()
   await expect(page.getByText('备份里的内容这里都已经有了')).toBeVisible()
@@ -165,7 +165,7 @@ test('restores the words from a backup', async ({ page }) => {
   await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '数据' }).click()
   const chooser = page.waitForEvent('filechooser')
-  await page.getByRole('button', { name: '选择文件' }).click()
+  await page.getByRole('button', { name: '选择文件', exact: true }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: readFileSync(backup) })
   await expect(page.getByText('生词本会多 1 词')).toBeVisible()
   await page.getByRole('button', { name: '合并', exact: true }).click()
@@ -184,7 +184,7 @@ test('a wrong file or a cancelled import changes nothing', async ({ page }) => {
   const backup = readFileSync(await (await download).path())
   const chooseFile = async (buffer: Buffer) => {
     const chooser = page.waitForEvent('filechooser')
-    await page.getByRole('button', { name: '选择文件' }).click()
+    await page.getByRole('button', { name: '选择文件', exact: true }).click()
     await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer })
   }
 
