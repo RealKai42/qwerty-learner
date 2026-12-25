@@ -10,7 +10,7 @@ import type { TypingState } from '@/pages/Typing/store/type'
 import { currentDictInfoAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
 import { isPracticeListId } from '@/store/wordBookAtom'
 import { isDialogOpen } from '@/utils/hotkeys'
-import { useAtomValue, useSetAtom } from 'jotai'
+import { useAtomValue, useSetAtom, useStore } from 'jotai'
 import { useEffect, useRef } from 'react'
 
 /** Invites after a chapter of words. */
@@ -38,6 +38,7 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
   const setHistory = useSetAtom(donationHistoryAtom)
   const setDialog = useSetAtom(donationDialogAtom)
   const setInviteState = useSetAtom(inviteStateAtom)
+  const store = useStore()
 
   const latestReadResult = useRef(readResult)
   latestReadResult.current = readResult
@@ -59,7 +60,7 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
       }
       const { scene, stats, chapter } = invite
       invite = undefined
-      // The user can have donated in the meantime, in that dialog or in another tab.
+      // The user can have donated in another tab in the meantime.
       if (!('scene' in chooseInvite(stats, chapter, readHistory(), Date.now()))) return setInviteState('none')
       setDialog({ source: 'invite', scene, stats })
       setHistory((old) => ({
@@ -83,12 +84,24 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
       timer = window.setTimeout(show, delay - RULES.shortDelay / 2)
     }, RULES.shortDelay / 2)
 
+    // Whoever opens the dialog on their own has seen all of it. These results do not invite any more, and as nobody was
+    // invited, the next ones still can.
+    const stopWatching = store.sub(donationDialogAtom, () => {
+      const dialog = store.get(donationDialogAtom)
+      if (!dialog || dialog.source === 'invite') return
+      isGone = true
+      window.clearTimeout(timer)
+      invite = undefined
+      setInviteState('none')
+    })
+
     return () => {
+      stopWatching()
       isGone = true
       window.clearTimeout(timer)
       setInviteState('none')
       // Someone who went on before the invitation sees it sooner after the next chapter.
       if (invite) setHistory((old) => ({ ...old, deferrals: old.deferrals + 1 }))
     }
-  }, [isFinished, setDialog, setHistory, setInviteState])
+  }, [isFinished, setDialog, setHistory, setInviteState, store])
 }

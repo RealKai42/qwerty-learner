@@ -304,6 +304,42 @@ test('someone who donates from the results is not invited right after it', async
   await expect(dialog).toHaveCount(0)
 })
 
+for (const { title, wait } of [
+  { title: 'before the invitation is chosen', wait: 0 },
+  { title: 'while the invitation is on its way', wait: 1200 },
+]) {
+  test(`someone who opens the dialog from the results ${title} and closes it is not invited there, and still can be later`, async ({
+    page,
+  }) => {
+    await finishErrorBook(page, 500)
+    const dialog = page.getByRole('dialog')
+    const support = page.locator('button:not(footer button)', { hasText: '支持我们' })
+    await expect(support).toBeAttached()
+    await page.waitForTimeout(wait)
+    await support.dispatchEvent('click')
+    // Not the invitation, which has another button to close it.
+    await expect(dialog.getByRole('button', { name: '我已支持' })).toBeVisible()
+    await expect(dialog.getByRole('button', { name: '下次再说' })).toHaveCount(0)
+    await page.waitForTimeout(2000)
+    await page.keyboard.press('Escape')
+    await expect(dialog).toHaveCount(0)
+    await page.waitForTimeout(3000)
+    await expect(dialog).toHaveCount(0)
+
+    // It does not count as an invitation, so the days without one do not start.
+    const history = await page.evaluate(() => JSON.parse(localStorage.getItem('donation') ?? '{}'))
+    expect(history.lastShownAt).toBeUndefined()
+    expect(history.shown ?? {}).toEqual({})
+    await page.getByRole('button', { name: '重复本章' }).click()
+    for (let i = 0; i < 2; i += 1) {
+      const word = await readWord(page)
+      await page.keyboard.type(word, { delay: 60 })
+      if (i === 0) await expect.poll(() => readWord(page)).not.toBe(word)
+    }
+    await expect(dialog.getByRole('button', { name: '下次再说' })).toBeVisible()
+  })
+}
+
 test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
   // The receipt is the first of the reasons.
   await page.addInitScript(() => (Math.random = () => 0))
