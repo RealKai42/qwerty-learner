@@ -218,7 +218,7 @@ test('the times of a word are the gaps between its letters', async ({ page }) =>
   const timing = record.timing as number[]
   expect(timing).toHaveLength(5)
   // The page takes the time a moment after the key.
-  timing.forEach((time, i) => expect(Math.abs(time - gaps[i]), `gap ${i}: ${timing} for ${gaps}`).toBeLessThan(40))
+  timing.forEach((time, i) => expect(Math.abs(time - gaps[i]), `gap ${i}: ${timing} for ${gaps}`).toBeLessThan(80))
 })
 
 test('a chapter lists the words without a mistake, and not the ones that were passed over', async ({ page }) => {

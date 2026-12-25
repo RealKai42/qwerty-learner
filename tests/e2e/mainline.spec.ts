@@ -190,6 +190,23 @@ for (const [type, youdaoType] of [
   })
 }
 
+test('with the loop on, the word is read again and again until the next word', async ({ page }) => {
+  await page.addInitScript(() => {
+    const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+    localStorage.setItem('pronunciation', JSON.stringify({ ...config, isLoop: true }))
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
+  await page.keyboard.press('Enter')
+  await expect.poll(() => playsOf(page, FIRST_WORD)).toBeGreaterThanOrEqual(3)
+  await typeWord(page, FIRST_WORD)
+  await expect.poll(() => playsOf(page, SECOND_WORD)).toBeGreaterThanOrEqual(2)
+  // The first word is over.
+  const plays = await playsOf(page, FIRST_WORD)
+  await page.waitForTimeout(1500)
+  expect(await playsOf(page, FIRST_WORD)).toBe(plays)
+})
+
 test('counts the accuracy after a mistake', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
