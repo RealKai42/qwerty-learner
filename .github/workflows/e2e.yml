@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - master
+      - release/articles
 
 jobs:
   e2e:
