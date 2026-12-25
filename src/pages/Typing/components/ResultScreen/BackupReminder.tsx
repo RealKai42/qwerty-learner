@@ -1,6 +1,6 @@
 import { autoSaveDialogAtom } from '@/components/BackupFolder/AutoSaveDialog'
-import { chooseInvite, daysBetween } from '@/components/Donation/rules'
-import { readHistory } from '@/components/Donation/store'
+import { daysBetween } from '@/components/Donation/rules'
+import { donationHistoryAtom, inviteStateAtom } from '@/components/Donation/store'
 import { OUTLINE_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import type { BackupInfo } from '@/store/backupInfoAtom'
 import { backupInfoAtom, readBackupInfo } from '@/store/backupInfoAtom'
@@ -28,16 +28,6 @@ const IS_SAFARI = /^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test
 function isBackupDue(count: number, { backupAt, backupCount = 0, remindAfter, isAutoDownload }: BackupInfo, now: number): boolean {
   if (isAutoDownload || count < MIN_RECORDS || (remindAfter !== undefined && now < remindAfter)) return false
   return backupAt === undefined || (daysBetween(backupAt, now) >= DAYS_AFTER_BACKUP && count - backupCount >= RECORDS_AFTER_BACKUP)
-}
-
-/** Whether the donation rules allow an invitation before the end of this day, or one was shown today. */
-function isInvitationDay(history: Parameters<typeof chooseInvite>[2], now: number): boolean {
-  if (history.lastShownAt !== undefined && daysBetween(history.lastShownAt, now) === 0) return true
-  // With the most practice possible, only the time since the last invitation or donation can still prevent one.
-  const stats = { chapters: Number.MAX_SAFE_INTEGER, words: 0, sentences: 0, practiceDays: 0, streak: 0 }
-  const chapter = { words: 1, practicedWords: 1, wrongWords: 0, accuracy: 100, wpm: 0 }
-  const decision = chooseInvite(stats, chapter, history, dayjs(now).endOf('day').valueOf())
-  return !('reason' in decision) || !['muted', 'supported', 'interval'].includes(decision.reason)
 }
 
 const LINE = 'flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-gray-500 dark:text-gray-400'
@@ -91,8 +81,8 @@ export default function BackupReminder({ className = 'mt-6 justify-center pr-4' 
 }
 
 /**
- * Offers to keep the records outside of the browser, once there are enough of them. It never comes on a day that can
- * have an invitation to donate.
+ * Offers to keep the records outside of the browser, once there are enough of them. It gives way to an invitation to
+ * donate: on a day with one, and while the results still may lead to one.
  */
 function Reminder({ className }: { className: string }) {
   const { t } = useTranslation()
@@ -101,11 +91,12 @@ function Reminder({ className }: { className: string }) {
   const [count, setCount] = useState<number>()
   const [status, setStatus] = useState<'idle' | 'saving' | 'saved' | 'failed'>('idle')
   const hasFolder = isFolderSupported()
+  const inviteState = useAtomValue(inviteStateAtom)
+  const { lastShownAt } = useAtomValue(donationHistoryAtom)
 
   useEffect(() => {
     let isGone = false
     const now = Date.now()
-    if (isInvitationDay(readHistory(), now)) return
     countRecords()
       .then((total) => {
         if (!isGone && isBackupDue(total, readBackupInfo(), now)) setCount(total)
@@ -116,7 +107,9 @@ function Reminder({ className }: { className: string }) {
     }
   }, [])
 
-  if (count === undefined) return null
+  // The invitation comes a moment after the results, and stays in the mind for the day.
+  const isInvited = inviteState !== 'none' || (lastShownAt !== undefined && daysBetween(lastShownAt, Date.now()) === 0)
+  if (count === undefined || (isInvited && status === 'idle')) return null
 
   /** From now on a backup every week, and the first one at once. */
   const turnOn = async () => {

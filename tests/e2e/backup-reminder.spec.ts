@@ -1,5 +1,5 @@
 import type { Row } from './backup-helpers'
-import { START, readStorage, wordRecord, writeData } from './backup-helpers'
+import { START, chapterRecord, readStorage, wordRecord, writeData } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 const now = Date.now()
@@ -10,7 +10,10 @@ const reminder = (page: Page) => page.getByText(/你的 [\d,]+ 条练习记录/)
 const QUIET = { supports: [], shown: {}, lastShownAt: now - DAY, dismissals: 1, deferrals: 0 }
 
 /** Finishes a chapter of two words from the error book. */
-async function finish(page: Page, { records = 250, donation = QUIET, backup }: { records?: number; donation?: Row | null; backup?: Row }) {
+async function finish(
+  page: Page,
+  { records = 250, donation = QUIET, backup, chapters = 0 }: { records?: number; donation?: Row | null; backup?: Row; chapters?: number },
+) {
   // As in the browsers that can't save to a folder. The others have their tests in auto-save.spec.ts.
   await page.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
   await page.goto('/')
@@ -24,6 +27,7 @@ async function finish(page: Page, { records = 250, donation = QUIET, backup }: {
   )
   const rows = Array.from({ length: records - 2 }, (_, i) => wordRecord('cancel', START + i))
   await writeData(page, {
+    chapterRecords: Array.from({ length: chapters }, (_, i) => chapterRecord(START + i, [])),
     wordRecords: [...rows, ...['cancel', 'explosive'].map((word) => wordRecord(word, START, { wrongCount: 1, mistakes: { 0: ['x'] } }))],
   })
   await page.goto('/error-book')
@@ -49,10 +53,11 @@ for (const [name, options, isShown] of [
   ['after the break', { backup: { remindAfter: now - 1000 } }, true],
   ['with a broken value', { backup: { backupAt: 'x', remindAfter: null } }, true],
   ['when the weekly backup is on', { backup: { isAutoDownload: true } }, false],
-  ['when an invitation could still come', { donation: null }, false],
-  ['three days after an invitation', { donation: { ...QUIET, lastShownAt: now - 3 * DAY } }, false],
+  // The invitations take a day only when one really comes.
+  ['when an invitation could come but does not', { donation: null }, true],
+  ['three days after an invitation, without a new one', { donation: { ...QUIET, lastShownAt: now - 3 * DAY } }, true],
   ['on the day of an invitation', { donation: { ...QUIET, lastShownAt: now } }, false],
-  ['when the break of the invitations ends today', { donation: { ...QUIET, lastShownAt: now - 3 * DAY, mutedUntil: now + 1000 } }, false],
+  ['when the break of the invitations ends today', { donation: { ...QUIET, lastShownAt: now - 3 * DAY, mutedUntil: now + 1000 } }, true],
   ['during the break of the invitations', { donation: { ...QUIET, lastShownAt: now - 3 * DAY, mutedUntil: now + 5 * DAY } }, true],
   ['after a donation', { donation: { ...QUIET, lastShownAt: now - 3 * DAY, supports: [{ at: now - 2 * DAY, amount: 12 }] } }, true],
 ] as [string, Parameters<typeof finish>[1], boolean][]) {
@@ -62,13 +67,27 @@ for (const [name, options, isShown] of [
       await expect(reminder(page)).toBeVisible()
       // Longer than an invitation needs to appear.
       await page.waitForTimeout(3500)
-      await expect(page.getByRole('dialog')).toBeHidden()
+      await expect(page.getByRole('dialog')).toHaveCount(0)
     } else {
       await page.waitForTimeout(1000)
       await expect(reminder(page)).toBeHidden()
     }
   })
 }
+
+test('the reminder gives way to an invitation that comes after these results, for the rest of the day', async ({ page }) => {
+  // The 500th word, which is a moment for an invitation.
+  await finish(page, { records: 498, chapters: 6, donation: null })
+  // The dialog itself has no size.
+  const invitation = page.getByRole('dialog')
+  await expect(invitation).toHaveCount(1)
+  // It was never there before the invitation either.
+  await expect(reminder(page)).toBeHidden()
+  await page.keyboard.press('Escape')
+  await expect(invitation).toHaveCount(0)
+  await page.waitForTimeout(500)
+  await expect(reminder(page)).toBeHidden()
+})
 
 test('turns the weekly backup on with the first one, and leaves the keys to the results', async ({ page }) => {
   await finish(page, {})
