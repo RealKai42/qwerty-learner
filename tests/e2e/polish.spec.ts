@@ -81,6 +81,19 @@ test('a dialog goes away although the browser does not tell the end of its leavi
   await expect(page.getByRole('dialog')).toBeVisible()
 })
 
+test('a dialog closes with Esc although the key does not get to the code that closes dialogs', async ({ page }) => {
+  // That code is ready a moment after the dialog is on show. On a busy computer the key came before, and nothing happened.
+  await page.goto('/gallery')
+  await page.evaluate(() => {
+    document.documentElement.addEventListener('keydown', (event) => event.key === 'Escape' && event.stopPropagation())
+  })
+  await page.getByRole('button', { name: /^CET-6 六级/ }).click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page).toHaveURL(/gallery/)
+})
+
 test.describe('error book', () => {
   test('puts the most mistaken word first, and can undo a deletion', async ({ page }) => {
     await makeMistakes(page, [1, 2])
