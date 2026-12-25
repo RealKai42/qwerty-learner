@@ -150,6 +150,21 @@ test.describe('in random order', () => {
   const readPlace = (page: Page) =>
     page.evaluate(() => JSON.parse(localStorage.getItem('reviewModeInfo') ?? '{}').reviewRecord.index as number)
 
+  const readSavedReview = (page: Page) =>
+    page.evaluate(
+      () =>
+        new Promise<{ index: number }>((resolve) => {
+          const open = indexedDB.open('RecordDB')
+          open.onsuccess = () => {
+            const request = open.result.transaction('reviewRecords').objectStore('reviewRecords').getAll()
+            request.onsuccess = () => {
+              open.result.close()
+              resolve(request.result[0])
+            }
+          }
+        }),
+    )
+
   /** The browser drops what is still being written to the database when the page closes. */
   const dropDatabaseWrites = (page: Page) =>
     page.evaluate(() => {
@@ -185,16 +200,40 @@ test.describe('in random order', () => {
     await expect.poll(() => readWord(page)).toBe(next)
   })
 
+  const fillStorage = () => {
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (this: Storage, key: string, value: string) {
+      if (key === 'reviewModeInfo') throw new DOMException('Full', 'QuotaExceededError')
+      setItem.call(this, key, value)
+    }
+  }
+
+  test('a refresh with a full storage goes on at the place in the database, and does not write over it', async ({ page }) => {
+    const typed = await typeWords(page, 1)
+    await expect.poll(() => readWord(page)).not.toBe(typed[0])
+    await page.evaluate(fillStorage)
+    await page.addInitScript(fillStorage)
+    typed.push(...(await typeWords(page, 3)))
+    await expect.poll(() => readWord(page)).not.toBe(typed[3])
+    const next = await readWord(page)
+    await expect.poll(() => readSavedReview(page)).toMatchObject({ index: 4 })
+    expect(await readPlace(page)).toBe(1)
+
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(next)
+    await goOn(page, typed[3])
+    typed.push(...(await typeWords(page, 1)))
+    await expect.poll(() => readSavedReview(page)).toMatchObject({ index: 5 })
+    await expect.poll(() => readWord(page)).not.toBe(typed[4])
+    typed.push(...(await typeWords(page, 3)))
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    expect([...typed].sort()).toEqual([...words].sort())
+  })
+
   test('the review goes on at the right word although the storage is full', async ({ page }) => {
     const typed = await typeWords(page, 1)
     await expect.poll(() => readWord(page)).not.toBe(typed[0])
-    await page.evaluate(() => {
-      const setItem = Storage.prototype.setItem
-      Storage.prototype.setItem = function (this: Storage, key: string, value: string) {
-        if (key === 'reviewModeInfo') throw new DOMException('Full', 'QuotaExceededError')
-        setItem.call(this, key, value)
-      }
-    })
+    await page.evaluate(fillStorage)
     const [, last] = await typeWords(page, 2)
     await expect.poll(() => readWord(page)).not.toBe(last)
     const next = await readWord(page)

@@ -8,6 +8,7 @@ import WordList from './components/WordList'
 import WordPanel from './components/WordPanel'
 import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
+import { useNewestReviewRecord } from './hooks/useNewestReviewRecord'
 import { useWordList } from './hooks/useWordList'
 import { showChapter } from './shownChapter'
 import { TypingStateActionType, initialState, typingReducer } from './store'
@@ -40,6 +41,7 @@ const MAX_TICK_DELAY = 5000
 const App: React.FC = () => {
   const { t } = useTranslation()
   const [state, dispatch] = useImmerReducer(typingReducer, structuredClone(initialState))
+  useNewestReviewRecord()
   const { words, chapterWords, isLoading: isLoadingDict, error, retry } = useWordList()
   // Right after a switch, the state still holds the words of the previous dictionary. A copy of this in another
   // state would lag behind, and a tap or key in between would be lost.
