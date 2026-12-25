@@ -9,7 +9,7 @@ import { Dialog } from '@headlessui/react'
 import dayjs from 'dayjs'
 import { useAtomValue } from 'jotai'
 import type { CSSProperties } from 'react'
-import { useMemo, useState } from 'react'
+import { Fragment, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Moves the town down, away from what stands above it, in units of the picture. */
@@ -114,12 +114,18 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
         }`}
       >
         <Dialog.Title
-          // Chinese only breaks after a comma or a space.
+          // Chinese only breaks after a comma or a space. WebKit does not break after the comma by itself.
           className={`break-keep text-2xl font-semibold leading-[1.35] [overflow-wrap:anywhere] [text-wrap:balance] ${
             hasName ? 'line-clamp-3' : `min-[850px]:text-[30px] min-[850px]:[&:lang(en)]:text-[26px] ${styles.title}`
           }`}
         >
-          {title}
+          {title.split('，').map((part, index) => (
+            <Fragment key={index}>
+              {index > 0 && '，'}
+              {index > 0 && <wbr />}
+              {part}
+            </Fragment>
+          ))}
         </Dialog.Title>
         {!isShort && (
           <p
