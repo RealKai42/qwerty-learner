@@ -246,6 +246,20 @@ test('the keys still scroll after a click on a button of a row', async ({ page }
   await expect(row(page, 2).getByRole('button', { name: '移出生词本' })).toHaveCount(1)
 })
 
+test('a sound button that was chosen with Tab keeps the focus, and plays again', async ({ page }) => {
+  const sound = row(page, 3).getByRole('button', { name: /播放/ })
+  for (let i = 0; i < 10 && !(await sound.evaluate((element) => element === document.activeElement)); i++) await page.keyboard.press('Tab')
+  await expect(sound).toBeFocused()
+  const readPlays = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays?.length ?? 0)
+  const before = await readPlays()
+  await page.keyboard.press('Enter')
+  await expect.poll(readPlays).toBe(before + 1)
+  await expect(sound).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect.poll(readPlays).toBe(before + 2)
+  await expect(sound).toBeFocused()
+})
+
 test('the keys scroll a list that opened before its words were there', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
   let load = (): void => undefined
