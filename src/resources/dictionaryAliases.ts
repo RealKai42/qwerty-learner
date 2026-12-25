@@ -28,11 +28,11 @@ export const dictionaryAliases: DictionaryAlias[] = [
   // 国内考试
   {
     words: ['四级', '英语四级', '大学英语四级', 'siji'],
-    ids: ['cet4', 'cet4-outline', 'cet4-frequent', 'cet4-word-families', 'cet4-sub', 'xinghuoqiaoji_4', 'cet-phrases'],
+    ids: ['cet4', 'cet4-outline', 'cet4-common', 'cet4-word-families', 'cet4-sub', 'xinghuoqiaoji_4', 'cet-phrases'],
   },
   {
     words: ['六级', '英语六级', '大学英语六级', 'liuji'],
-    ids: ['cet6', 'cet6-outline', 'cet6-frequent', 'cet6-high-freq', 'cet6-sub', 'xinghuoqiaoji_6', 'cet-phrases'],
+    ids: ['cet6', 'cet6-outline', 'cet6-common', 'cet6-high-freq', 'cet6-sub', 'xinghuoqiaoji_6', 'cet-phrases'],
   },
   {
     words: ['四六级', 'CET'],
@@ -40,10 +40,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
       'cet4',
       'cet6',
       'cet4-outline',
-      'cet4-frequent',
+      'cet4-common',
       'cet4-word-families',
       'cet6-outline',
-      'cet6-frequent',
+      'cet6-common',
       'cet6-high-freq',
       'cet4-sub',
       'cet6-sub',

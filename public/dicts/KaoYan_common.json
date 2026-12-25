@@ -11,7 +11,7 @@
   {
     "name": "defense",
     "trans": [
-      "n. 防御，保卫；辩护；国防"
+      "n. 防御，保卫；辩护；国防（英式拼写 defence）"
     ],
     "usphone": "dɪˈfens",
     "ukphone": "dɪˈfens"
@@ -32,14 +32,6 @@
     ],
     "usphone": "ɪɡˈzekjətɪv",
     "ukphone": "ɪɡˈzekjʊtɪv"
-  },
-  {
-    "name": "employee",
-    "trans": [
-      "n. 雇员，员工"
-    ],
-    "usphone": "ɪmˈplɔɪiː",
-    "ukphone": "ɪmˈplɔɪiː"
   },
   {
     "name": "directly",
@@ -148,14 +140,6 @@
     "ukphone": "ˌɒbzəˈveɪʃn"
   },
   {
-    "name": "payment",
-    "trans": [
-      "n. 付款，支付；付款额"
-    ],
-    "usphone": "ˈpeɪmənt",
-    "ukphone": "ˈpeɪmənt"
-  },
-  {
     "name": "definition",
     "trans": [
       "n. 定义，释义；清晰度"
@@ -178,14 +162,6 @@
     ],
     "usphone": "rɪˈdʌkʃn",
     "ukphone": "rɪˈdʌkʃn"
-  },
-  {
-    "name": "rarely",
-    "trans": [
-      "adv. 很少，难得"
-    ],
-    "usphone": "ˈrerli",
-    "ukphone": "ˈreəli"
   },
   {
     "name": "competitive",
@@ -315,14 +291,6 @@
     ],
     "usphone": "dʒəˈnetɪk",
     "ukphone": "dʒəˈnetɪk"
-  },
-  {
-    "name": "gently",
-    "trans": [
-      "adv. 轻柔地，温和地；平缓地"
-    ],
-    "usphone": "ˈdʒentli",
-    "ukphone": "ˈdʒentli"
   },
   {
     "name": "reflection",
@@ -623,14 +591,6 @@
     ],
     "usphone": "ˈprɑːmɪsɪŋ",
     "ukphone": "ˈprɒmɪsɪŋ"
-  },
-  {
-    "name": "elevator",
-    "trans": [
-      "n. 电梯；升降机"
-    ],
-    "usphone": "ˈelɪveɪtər",
-    "ukphone": "ˈelɪveɪtə(r)"
   },
   {
     "name": "pursuit",
@@ -975,7 +935,7 @@
   {
     "name": "favorable",
     "trans": [
-      "adj. 有利的，有益的；赞同的"
+      "adj. 有利的，有益的；赞同的（英式拼写 favourable）"
     ],
     "usphone": "ˈfeɪvərəbl",
     "ukphone": "ˈfeɪvərəbl"
@@ -1811,7 +1771,7 @@
   {
     "name": "marvelous",
     "trans": [
-      "adj. 绝妙的，非凡的，令人惊奇的"
+      "adj. 绝妙的，非凡的，令人惊奇的（英式拼写 marvellous）"
     ],
     "usphone": "ˈmɑːrvələs",
     "ukphone": "ˈmɑːvələs"
@@ -1884,7 +1844,7 @@
   {
     "name": "honorable",
     "trans": [
-      "adj. 值得尊敬的，正直的；体面的"
+      "adj. 值得尊敬的，正直的；体面的（英式拼写 honourable）"
     ],
     "usphone": "ˈɑːnərəbl",
     "ukphone": "ˈɒnərəbl"
@@ -2009,15 +1969,6 @@
     ],
     "usphone": "ˌɪmɪˈteɪʃn",
     "ukphone": "ˌɪmɪˈteɪʃn"
-  },
-  {
-    "name": "saw",
-    "trans": [
-      "n. 锯",
-      "v. 锯开；看见（see 的过去式）"
-    ],
-    "usphone": "sɔː",
-    "ukphone": "sɔː"
   },
   {
     "name": "presently",
@@ -2232,7 +2183,7 @@
   {
     "name": "plow",
     "trans": [
-      "n. 犁",
+      "n. 犁（英式拼写 plough）",
       "v. 犁，耕地"
     ],
     "usphone": "plaʊ",
@@ -2447,14 +2398,6 @@
     ],
     "usphone": "ˌsemikənˈdʌktər",
     "ukphone": "ˌsemikənˈdʌktə(r)"
-  },
-  {
-    "name": "slipper",
-    "trans": [
-      "n. 拖鞋"
-    ],
-    "usphone": "ˈslɪpər",
-    "ukphone": "ˈslɪpə(r)"
   },
   {
     "name": "freelance",
@@ -3342,13 +3285,5 @@
     ],
     "usphone": "ədˈvaɪzəbl",
     "ukphone": "ədˈvaɪzəbl"
-  },
-  {
-    "name": "mailman",
-    "trans": [
-      "n. 邮递员（美式）"
-    ],
-    "usphone": "ˈmeɪlmæn",
-    "ukphone": "ˈmeɪlmæn"
   }
 ]
