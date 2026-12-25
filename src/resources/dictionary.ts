@@ -2692,7 +2692,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'senior-words-shuffled',
-    name: '高中英语词汇 乱序版',
+    name: '高中英语词汇（乱序）',
     description: '高中阶段的词汇，顺序打乱，不按字母背',
     category: '青少年英语',
     tags: ['通用'],
