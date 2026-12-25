@@ -55,12 +55,10 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
   // The strip has no room for a label that stands higher.
   const [isWide] = useState(() => window.matchMedia('(min-width: 850px)').matches)
   const isNewTown = stats.practiceDays < NEW_TOWN_DAYS
-  const newTownDrop = reason === 'light' ? -NEW_TOWN_LIFT : NEW_TOWN_DROP
-  const drop =
-    DROP[reason ?? 'plain'] +
-    (isNewTown ? newTownDrop : 0) +
-    (hasName ? NAME_DROP : 0) -
-    (isSpecial && (hasName || reason === 'receipt') ? LIGHTHOUSE_LIFT : 0)
+  const showsLighthouse = isSpecial && (hasName || reason === 'receipt')
+  // One lift is enough: with both, the label would reach the words.
+  const newTownDrop = reason === 'light' && !showsLighthouse ? -NEW_TOWN_LIFT : NEW_TOWN_DROP
+  const drop = DROP[reason ?? 'plain'] + (isNewTown ? newTownDrop : 0) + (hasName ? NAME_DROP : 0) - (showsLighthouse ? LIGHTHOUSE_LIFT : 0)
   const stripTop = 330 + drop + (isNewTown ? 110 : 0) - (reason === 'light' ? 125 : 0)
   const art = useMemo(
     () =>
