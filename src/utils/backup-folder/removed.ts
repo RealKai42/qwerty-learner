@@ -2,7 +2,8 @@ import { safeStorage } from '@/utils/safeStorage'
 
 /**
  * The file in the folder is never replaced by one with fewer records, because records do not get fewer by themselves.
- * The few places where the user takes records away say so here, and only that many may be missing.
+ * The few places where the user takes records away say here how many are left afterwards, and only down to that
+ * number the file may shrink. What was added before the user took something away gives no room for a loss later.
  */
 export const RECORD_KINDS = ['words', 'chapters', 'sentences', 'articles'] as const
 export type RecordKind = (typeof RECORD_KINDS)[number]
@@ -11,31 +12,32 @@ export type RecordCounts = Record<RecordKind, number>
 const KEY = 'backupFolderRemoved'
 const META_KEY = 'backupFolder'
 
-export function readRemoved(): RecordCounts {
-  const removed: RecordCounts = { words: 0, chapters: 0, sentences: 0, articles: 0 }
+export type RecordFloors = Partial<RecordCounts>
+
+export function readFloors(): RecordFloors {
+  const floors: RecordFloors = {}
   try {
     const saved = JSON.parse(safeStorage.getItem(KEY) ?? '{}')
-    for (const kind of RECORD_KINDS) if (Number.isInteger(saved?.[kind]) && saved[kind] > 0) removed[kind] = saved[kind]
+    for (const kind of RECORD_KINDS) if (Number.isInteger(saved?.[kind]) && saved[kind] >= 0) floors[kind] = saved[kind]
   } catch {
     // Then nothing was removed, and a file too many is written.
   }
-  return removed
+  return floors
 }
 
-/** The user has taken this many records away. */
-export function noteRemoved(counts: Partial<RecordCounts>) {
+/** The user has taken records away, and this many are left. */
+export function noteRemaining(counts: RecordFloors) {
   // Without a folder, nobody would ever read it.
   if (safeStorage.getItem(META_KEY) === null) return
-  const removed = readRemoved()
-  for (const kind of RECORD_KINDS) removed[kind] += Math.max(0, counts[kind] ?? 0)
-  safeStorage.setItem(KEY, JSON.stringify(removed))
+  safeStorage.setItem(KEY, JSON.stringify({ ...readFloors(), ...counts }))
 }
 
-/** The file has been written without them. Without an argument, all of it is forgotten. */
-export function forgetRemoved(saved?: RecordCounts) {
+/** The file has been written with what was left then. Without an argument, all of it is forgotten. */
+export function forgetFloors(saved?: RecordFloors) {
   if (!saved) return safeStorage.removeItem(KEY)
-  const removed = readRemoved()
-  for (const kind of RECORD_KINDS) removed[kind] = Math.max(0, removed[kind] - saved[kind])
-  if (RECORD_KINDS.every((kind) => removed[kind] === 0)) safeStorage.removeItem(KEY)
-  else safeStorage.setItem(KEY, JSON.stringify(removed))
+  const floors = readFloors()
+  // What the user has taken away during the write still counts for the next one.
+  for (const kind of RECORD_KINDS) if (floors[kind] === saved[kind]) delete floors[kind]
+  if (Object.keys(floors).length === 0) safeStorage.removeItem(KEY)
+  else safeStorage.setItem(KEY, JSON.stringify(floors))
 }

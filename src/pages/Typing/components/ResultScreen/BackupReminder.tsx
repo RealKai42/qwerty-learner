@@ -65,7 +65,7 @@ function FolderLine({ className }: { className: string }) {
   }
 
   return (
-    <div role="status" className={`${LINE} ${className}`}>
+    <div role="status" data-backup-line className={`${LINE} ${className}`}>
       <IconFolder className="h-[18px] w-[18px] shrink-0" />
       <span>{t(status === 'paused' ? 'result.folderPaused' : 'result.folderFailed', { folder: folderName })}</span>
       <button
@@ -133,7 +133,7 @@ function Reminder({ className }: { className: string }) {
 
   const Icon = status === 'saved' ? IconCircleCheck : hasFolder ? IconFolder : IconDeviceFloppy
   return (
-    <div role="status" className={`${LINE} ${className}`}>
+    <div role="status" data-backup-line className={`${LINE} ${className}`}>
       <Icon className="h-[18px] w-[18px] shrink-0" />
       <span>
         {status === 'saved'

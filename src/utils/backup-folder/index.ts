@@ -1,7 +1,7 @@
 import type { SaveRequest, SaveResponse } from './files'
 import { NOTE, NOTE_NAME, isBackupFileName } from './files'
 import type { RecordCounts } from './removed'
-import { RECORD_KINDS, forgetRemoved, readRemoved } from './removed'
+import { RECORD_KINDS, forgetFloors, readFloors } from './removed'
 import { readSettings } from '@/store/backupStateAtom'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
@@ -272,11 +272,13 @@ async function save() {
     // A file without anything is of no use.
     if (isEmpty && meta.saved === undefined) return showMeta('on')
 
-    // Records do not get fewer by themselves. Fewer of them than the file has, beyond what the user has taken away,
-    // means that something went wrong here: the file from before stays, and a new one begins.
-    const removed = readRemoved()
+    // Records do not get fewer by themselves. Fewer of them than the file has, and fewer than the user has left when
+    // taking some away, means that something went wrong here: the file from before stays, and a new one begins.
+    const floors = readFloors()
     const { savedCounts } = meta
-    const isShrunk = savedCounts !== undefined && RECORD_KINDS.some((kind) => counts[kind] < (savedCounts[kind] ?? 0) - removed[kind])
+    const isShrunk =
+      savedCounts !== undefined &&
+      RECORD_KINDS.some((kind) => counts[kind] < (savedCounts[kind] ?? 0) && counts[kind] < (floors[kind] ?? Infinity))
 
     setState({ isSaving: true })
     const start = Date.now()
@@ -296,7 +298,7 @@ async function save() {
     // Another tab may have chosen another folder meanwhile.
     if (readMeta()?.fileId === meta.fileId) {
       writeMeta({ ...meta, fileId: saved.fileId, mark: saved.mark, savedAt, saved: description, savedCounts: counts, failures: 0 })
-      forgetRemoved(removed)
+      forgetFloors(floors)
     }
     showMeta('on')
   } catch (error) {
@@ -337,7 +339,7 @@ export async function connectFolder(folder: FileSystemDirectoryHandle) {
   const oldFolder = await readFolder().catch(() => undefined)
   const isSame = old !== undefined && oldFolder !== undefined && (await oldFolder.isSameEntry(folder).catch(() => false))
   await folderDB.folders.put(folder, FOLDER_KEY)
-  if (!isSame) forgetRemoved()
+  if (!isSame) forgetFloors()
   writeMeta(isSame ? old : { folderName: folder.name, fileId: createFileId() })
   showMeta('on')
   await saveToFolder()
@@ -365,7 +367,7 @@ export async function disconnectFolder() {
   // The folder first: a tab that opens right now must not take the copy of the state for a storage that was cleared.
   await folderDB.folders.bulkDelete([FOLDER_KEY, META_COPY_KEY]).catch(() => undefined)
   writeMeta(undefined)
-  forgetRemoved()
+  forgetFloors()
   showMeta()
 }
 

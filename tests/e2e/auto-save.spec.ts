@@ -13,7 +13,7 @@ import {
   writeFile,
 } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
-import { START, closeData, openData, readData, readStorage, rowsOf, wordRecord, writeData } from './backup-helpers'
+import { START, closeData, merge, openData, readData, readStorage, rowsOf, undoButton, wordRecord, writeData } from './backup-helpers'
 import { type Page, expect, test } from './setup'
 
 /** Saving to a folder is in the browsers with the engine of Chrome only. */
@@ -245,6 +245,38 @@ test('on the next visit the browser asks again, and one click goes on', async ({
   // Enter still leaves the results.
   await page.keyboard.press('Enter')
   await page.waitForURL('**/error-book')
+})
+
+test('the line that asks to go on does not wait for a day without an invitation to donate', async ({ page }) => {
+  await connected(page)
+  // Never invited: the offer to set up a backup would stay away today.
+  await page.evaluate(() => localStorage.setItem('donation', JSON.stringify({ supports: [], shown: {}, dismissals: 0, deferrals: 0 })))
+  await page.evaluate(() => Object.assign((window as never as { __folder: object }).__folder, { permission: 'prompt' }))
+  await stubPicker(page, { permission: 'prompt' })
+  await finishChapter(page)
+  await expect(page.getByText('自动保存需要你确认一次。')).toBeVisible()
+  await expect(page.getByRole('button', { name: '继续自动保存' })).toBeVisible()
+})
+
+test('what was added and taken away again while the folder waits gives no room for a loss', async ({ page }) => {
+  await connected(page, 300)
+  const [{ backup }] = await backupsIn(page)
+  const old = await readData(page)
+  await page.evaluate(() => Object.assign((window as never as { __folder: object }).__folder, { permission: 'prompt' }))
+  await stubPicker(page, { permission: 'prompt' })
+  const other = structuredClone(backup) as BackupFile
+  const table = other.data.data.find(({ tableName }) => tableName === 'wordRecords')
+  if (table) table.rows = Array.from({ length: 200 }, (_, i) => ({ ...wordRecord(`other${i}`, START - 50_000 + i), id: i + 1 })) as never
+  await openData(page)
+  await merge(page, other)
+  expect((await readData(page)).wordRecords).toHaveLength(500)
+  await undoButton(page).click()
+  await expect(page.getByText('已恢复到合并之前。')).toBeVisible()
+  // Half of the records go.
+  await writeData(page, { wordRecords: old.wordRecords.slice(150) })
+  await openData(page)
+  await page.getByRole('button', { name: '继续自动保存' }).click()
+  await expect.poll(() => sizesOf(page)).toEqual([150, 300])
 })
 
 test('when the user says no, the records stay in the browser and the line stays', async ({ page }) => {
@@ -590,6 +622,18 @@ test('a page that closes during the write leaves a whole file', async ({ page, c
   // The next write brings what a closed tab has left out.
   await page.reload()
   await expect.poll(async () => wordsIn((await backupsIn(page))[0].backup), { timeout: 30_000 }).toBe(20_003)
+})
+
+test('in a low window the line below the results is in view', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 600 })
+  await stubPicker(page)
+  await seed(page, 250)
+  await finishChapter(page)
+  const line = page.getByText(/只存在这个浏览器里/)
+  await expect(line).toBeVisible()
+  await expect.poll(async () => ((await line.boundingBox())?.y ?? 600) + ((await line.boundingBox())?.height ?? 0)).toBeLessThan(580)
+  const card = await page.getByRole('region', { name: '练习结果' }).boundingBox()
+  expect((card?.y ?? 0) + (card?.height ?? 600)).toBeLessThanOrEqual(600)
 })
 
 test('the reminder leads to the folder, and stays away once it saves', async ({ page }) => {
