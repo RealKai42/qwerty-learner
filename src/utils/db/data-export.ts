@@ -5,7 +5,7 @@ import { addMissingArticles, articleDB, countMissingArticles, parseArticles, rea
 import { readRows } from './backup-rows'
 import { countRecords } from './count'
 import type { CustomDictBackup, CustomDictPreview } from './custom-dict-db'
-import { parseCustomDicts, previewCustomDicts, readCustomDictBackup } from './custom-dict-db'
+import { parseCustomDicts, previewCustomDicts, readCustomDictBackup, uniteCustomDicts } from './custom-dict-db'
 import { mergeCustomDictBackup } from './custom-dicts'
 import { knownWordsDB } from './known-words'
 import type { BackupRecords, RecordCounts } from './merge-records'
@@ -310,6 +310,7 @@ export async function previewBackups(backups: Backup[]): Promise<MergePreview> {
       progress: [],
       records: uniqueById(backups.flatMap(({ articles }) => articles.records)),
     },
+    customDicts: uniteCustomDicts(backups.map(({ customDicts }) => customDicts)),
   })
 }
 

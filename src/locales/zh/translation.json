@@ -616,6 +616,8 @@
       "newKnownWords": "熟词会多 {{total}} 词。",
       "newSentences": "句子和文章的练习会多 {{total}} 条记录。",
       "newArticles": "会多 {{total}} 篇自己贴的文章。",
+      "newOwnDicts": "会多 {{total}} 本自己的词库。",
+      "changedOwnWords": "自己的词库有 {{total}} 处新增或改动。",
       "deletedComeBack": "以前删掉的错题或单词，如果备份里还有，也会回来。",
       "takeState": "也换成备份里的设置和正在练的词典",
       "confirmImport": "合并",

@@ -616,6 +616,8 @@
       "newKnownWords": "Adds {{total}} known words.",
       "newSentences": "Adds {{total}} records of sentences and articles.",
       "newArticles": "Adds {{total}} pasted articles.",
+      "newOwnDicts": "Adds {{total}} dictionaries of your own.",
+      "changedOwnWords": "{{total}} additions or changes in your own dictionaries.",
       "deletedComeBack": "Mistakes or words that you have deleted come back if the backup still has them.",
       "takeState": "Also use the settings and the current dictionary of the backup",
       "confirmImport": "Merge",

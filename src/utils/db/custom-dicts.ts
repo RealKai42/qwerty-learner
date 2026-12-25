@@ -1,6 +1,6 @@
 import { createId } from './createId'
 import type { CustomDictBackup, CustomDictPreview, ICustomDict, ICustomWord } from './custom-dict-db'
-import { CUSTOM_ID_PREFIX, customDictDB, mergeCustomDicts } from './custom-dict-db'
+import { CUSTOM_ID_PREFIX, customDictDB, mergeCustomDicts, noteCustomDictChange, notifyCustomDicts } from './custom-dict-db'
 import { CHAPTER_LENGTH } from '@/constants'
 import type { CustomDictEntry } from '@/resources/customDictionaryIndex'
 import { CUSTOM_URL, INDEX_KEY, readIndex, register } from '@/resources/customDictionaryIndex'
@@ -8,6 +8,8 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word } from '@/typings'
 import { safeStorage } from '@/utils/safeStorage'
 import { mutate } from 'swr'
+
+export { getCustomDictsVersion, subscribeToCustomDicts } from './custom-dict-db'
 
 const byPlace = (a: ICustomWord, b: ICustomWord) => a.chapter - b.chapter || a.order - b.order || (a.id < b.id ? -1 : 1)
 
@@ -24,23 +26,12 @@ async function toEntry(dict: ICustomDict): Promise<CustomDictEntry> {
   return { id, name, description, language, languageCategory, chapterNames, deletedAt, chapterLengths }
 }
 
-const listeners = new Set<() => void>()
-let version = 0
-
-/** For `useSyncExternalStore`: the pages that list the dictionaries of the user. */
-export const subscribeToCustomDicts = (listener: () => void) => {
-  listeners.add(listener)
-  return () => void listeners.delete(listener)
-}
-export const getCustomDictsVersion = () => version
-
 /** The copy that the pages read, and the words that a page may already have loaded. */
 function writeIndex(entries: CustomDictEntry[], changedIds: string[]) {
   safeStorage.setItem(INDEX_KEY, JSON.stringify(entries))
   register(idDictionaryMap, entries)
   changedIds.forEach((id) => void mutate(CUSTOM_URL + id))
-  version += 1
-  listeners.forEach((listener) => listener())
+  notifyCustomDicts()
 }
 
 /**
@@ -92,6 +83,7 @@ export async function createCustomDict(info: NewDict, words: NewWord[], now = Da
     order: index,
     updatedAt: now,
   }))
+  noteCustomDictChange()
   await customDictDB.transaction('rw', customDictDB.dicts, customDictDB.words, async () => {
     await customDictDB.dicts.add({ ...info, id, createdAt: now, updatedAt: now })
     await customDictDB.words.bulkAdd(rows)
@@ -105,17 +97,20 @@ export async function updateCustomDict(
   change: Partial<Pick<ICustomDict, 'name' | 'description' | 'chapterNames'>>,
   now = Date.now(),
 ) {
+  noteCustomDictChange()
   await customDictDB.dicts.update(id, { ...change, updatedAt: now })
   await refreshIndex([id])
 }
 
 /** The dictionary is not offered any more. Its words stay, so that the mistakes and statistics from it keep their meanings. */
 export async function deleteCustomDict(id: string, now = Date.now()) {
+  noteCustomDictChange()
   await customDictDB.dicts.update(id, { deletedAt: now, updatedAt: now })
   await refreshIndex([id])
 }
 
 export async function restoreCustomDict(id: string, now = Date.now()) {
+  noteCustomDictChange()
   await customDictDB.dicts
     .where('id')
     .equals(id)
@@ -133,15 +128,18 @@ export async function updateCustomWord(
 ) {
   const word = await customDictDB.words.get(id)
   if (!word) return
+  noteCustomDictChange()
   await customDictDB.words.update(id, { ...change, updatedAt: now })
   // The chapters keep their lengths, so the copy for the pages stays as it is.
   void mutate(CUSTOM_URL + word.dict)
+  notifyCustomDicts()
 }
 
 /** The row stays with a mark, so that a backup from before does not bring the word back. */
 export async function deleteCustomWord(id: string, now = Date.now()) {
   const word = await customDictDB.words.get(id)
   if (!word || word.deleted) return
+  noteCustomDictChange()
   await customDictDB.words.update(id, { deleted: true, updatedAt: now })
   await refreshIndex([word.dict])
 }
@@ -156,6 +154,7 @@ export async function addCustomWord(dictId: string, word: NewWord, now = Date.no
   // The time and a random part: two computers that both add a word must not give it the same id.
   const id = `${dictId}:${now.toString(36)}${createId().split('-')[1].slice(0, 6)}`
   const { name, trans, usphone, ukphone } = word
+  noteCustomDictChange()
   await customDictDB.words.add({ id, dict: dictId, name, trans, usphone, ukphone, chapter, order, updatedAt: now })
   await refreshIndex([dictId])
   return id
@@ -163,12 +162,14 @@ export async function addCustomWord(dictId: string, word: NewWord, now = Date.no
 
 /** Merges the dictionaries of a backup, and lets the pages know them. */
 export async function mergeCustomDictBackup(backup: CustomDictBackup): Promise<{ preview: CustomDictPreview; undo?: () => Promise<void> }> {
+  noteCustomDictChange()
   const { preview, undo } = await mergeCustomDicts(backup)
   if (!undo) return { preview }
   await refreshIndex()
   return {
     preview,
     undo: async () => {
+      noteCustomDictChange()
       await undo()
       await refreshIndex()
     },

@@ -53,6 +53,55 @@ export const customDictDB = new CustomDictDB()
 
 export type CustomDictBackup = { dicts: ICustomDict[]; words: ICustomWord[] }
 
+const listeners = new Set<() => void>()
+let version = 0
+
+/** For `useSyncExternalStore`, and for the saving outside of the browser: told after every change in this tab. */
+export const subscribeToCustomDicts = (listener: () => void) => {
+  listeners.add(listener)
+  return () => void listeners.delete(listener)
+}
+export const getCustomDictsVersion = () => version
+export function notifyCustomDicts() {
+  version += 1
+  listeners.forEach((listener) => listener())
+}
+
+const CHANGE_KEY = 'customDictsChange'
+
+/**
+ * Says that the dictionaries are about to change. A corrected meaning changes no count, so the saving outside of the
+ * browser looks at this to know whether the file already has what the browser has.
+ */
+export function noteCustomDictChange() {
+  try {
+    localStorage.setItem(CHANGE_KEY, `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`)
+  } catch {
+    // Without the storage, the change is saved with the next record.
+  }
+}
+
+export function readCustomDictChange(): string {
+  try {
+    return localStorage.getItem(CHANGE_KEY) ?? ''
+  } catch {
+    return ''
+  }
+}
+
+/** The dictionaries of several backups as one: of a row that is in more than one, the version that was changed last. */
+export function uniteCustomDicts(backups: CustomDictBackup[]): CustomDictBackup {
+  const latest = <T extends { id: string; updatedAt: number }>(rows: T[]): T[] => {
+    const byId = new Map<string, T>()
+    rows.forEach((row) => {
+      const other = byId.get(row.id)
+      if (!other || row.updatedAt > other.updatedAt) byId.set(row.id, row)
+    })
+    return Array.from(byId.values())
+  }
+  return { dicts: latest(backups.flatMap(({ dicts }) => dicts)), words: latest(backups.flatMap(({ words }) => words)) }
+}
+
 export async function readCustomDictBackup(): Promise<CustomDictBackup> {
   const [dicts, words] = await Promise.all([customDictDB.dicts.toArray(), customDictDB.words.toArray()])
   return { dicts, words }

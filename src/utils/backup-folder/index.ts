@@ -5,6 +5,7 @@ import { RECORD_KINDS, countUpTo, forgetFloors, readFloors } from './removed'
 import { readSettings } from '@/store/backupStateAtom'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
+import { customDictDB, readCustomDictChange } from '@/utils/db/custom-dict-db'
 import type { Backup } from '@/utils/db/data-export'
 import { readBackup, readBackupExtras, readPlaces } from '@/utils/db/data-export'
 import { knownWordsDB } from '@/utils/db/known-words'
@@ -202,12 +203,16 @@ async function describeRecords(): Promise<{ description: string; counts: RecordC
     knownWordsDB.words.count().catch(() => 0),
     readPlaces().catch(() => ({})),
   ])
-  const changing = [lastWord, articlePlaces, places, readSettings()].map((value) => hash(JSON.stringify(value) ?? ''))
+  // The dictionaries of the user: rows are only added, and a change to one leaves a note.
+  const [ownDicts, ownWords] = await Promise.all([customDictDB.dicts.count().catch(() => 0), customDictDB.words.count().catch(() => 0)])
+  const changing = [lastWord, articlePlaces, places, readSettings(), readCustomDictChange()].map((value) =>
+    hash(JSON.stringify(value) ?? ''),
+  )
   return {
-    description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ...changing].join(','),
+    description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ownDicts, ownWords, ...changing].join(','),
     counts: { words, chapters, sentences, articles },
     ends,
-    isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords === 0,
+    isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords + ownDicts === 0,
   }
 }
 
