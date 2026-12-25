@@ -18,7 +18,7 @@ const WORD_CLASS = new RegExp(
   `\\b(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|num|art)\\.(?=\\s*[&/，,]?\\s*(?:(?:n|v|vt|vi|adj|adv|prep|conj|pron)\\.\\s*)*[（(]?[${CJK}])`,
   'g',
 )
-const CJK_START = new RegExp(`^[\\s${CJK_MARKS}\\d]*[${CJK}]`)
+const CJK_START = new RegExp(`^[\\s${CJK_MARKS}\\d"'(\\[]*[${CJK}]`)
 const CJK_RUN = new RegExp(`[（《〈「『【“‘]*[${CJK}](?:[${CJK}${CJK_MARKS}\\d\\s]*[${CJK}])?[${CJK_MARKS}]*`, 'g')
 const LINK = /(?:https?:\/\/|www\.)[^\s<>"'，。）]+[^\s<>"'，。）.,!?;:)]/gi
 const EMAIL = /<?[\w.+-]+@[\w-]+\.[\w.-]*\w>?/g
@@ -92,6 +92,12 @@ const PLAIN: Record<string, string | undefined> = {
   '¼': '1/4',
   '¾': '3/4',
 }
+
+const toPlain = (text: string) =>
+  // The quote behind a full stop belongs to it.
+  Array.from(text.replace(/。(?=["'”’」』)）\]])/g, '.'), (character) => PLAIN[character] ?? character)
+    .join('')
+    .normalize('NFKC')
 
 /** What was left out, so that the user is told. */
 export type Removed = 'chinese' | 'links' | 'times' | 'bullets' | 'footnotes' | 'emoji' | 'symbols'
@@ -185,6 +191,38 @@ const looksLikeCode = (rows: string[]) => rows.length > 1 && rows.filter((row) =
 /** In subtitles. */
 const TIME_ROW = /-->|^\s*\(?\d{1,2}:\d{2}(:\d{2})?\)?\s*$/
 
+/** The English before the first Chinese of a row, and all from there on. */
+const ENGLISH_FIRST = new RegExp(`^[\\s${CJK_MARKS}"'(\\[]*(?:\\d{1,2}[.)、]\\s*)?([^${CJK}]*)([${CJK}].*)$`)
+const ENGLISH_WORD = /[a-z][a-z'’-]*/gi
+/** After a name without a space, one of these goes on with a sentence. The Chinese of a word list begins otherwise. */
+const SENTENCE_WORD = /^[的是在和与将让把被也都已不会能可有为从对向到给]/
+
+/**
+ * Whether a row is Chinese, also with some English words in it. What is left of it without the Chinese makes no sense.
+ * In "Time flies. 光阴似箭。" and "umbrella n. 雨伞" the Chinese explains the English, which stays.
+ */
+export function isChineseRow(text: string): boolean {
+  // "n. 雨伞" explains the word above, and "(wǒ ài nǐ)" is not English.
+  const row = text
+    .replace(PINYIN, '')
+    .replace(LINK, '')
+    .replace(/^\s*(?:(?:n|vt?|vi|adj|adv|prep|conj|pron|int|num|art|phr)\.\s*[&/，,]?\s*)+/i, '')
+  const count = countMatches(row, CJK_LETTER)
+  if (count === 0 || count < countMatches(row, ENGLISH_WORD) * 2) return false
+  if (CJK_START.test(row)) return true
+
+  // A Chinese sentence can begin with a name: "NASA的任务…", "React 让你…", "Tom：你好吗？"
+  const [, start = '', rest = ''] = row.match(ENGLISH_FIRST) ?? []
+  const name = start.replace(/[\s:：“”"'《》<>（）()]+$/, '')
+  const words = toWords(name)
+  if (words.length === 0 || words.length > 4 || /[.!?,;，；]$/.test(name) || /[.!?;]\s/.test(name)) return false
+  const isName = words.every((word) => /^\W*[A-Z\d]/.test(word))
+  const isSentence = /[。！？!?…][”’」』"')）\]]*\s*$/.test(rest)
+  if (/[a-z\d%]$/i.test(start))
+    return isSentence ? isName || count >= 6 : /[A-Z]/.test(name) && count >= 4 && SENTENCE_WORD.test(rest) && !/[；;]/.test(rest)
+  return isSentence && isName && (count >= 6 || /[:：]\s*$/.test(start))
+}
+
 /** Leaves out what cannot be typed, and replaces what a keyboard does not have. Counts it in `removed`. */
 function cleanRow(raw: string, removed: CleanText['removed'], isCode: boolean): string {
   let row = raw
@@ -226,6 +264,7 @@ function cleanRow(raw: string, removed: CleanText['removed'], isCode: boolean): 
     take(/\[(?:\d+(?:\s*[,–-]\s*\d+)*|[a-z]|citation needed|note \d+)\]/gi, 'footnotes', '')
     row = row.replace(TAG, ' ').replace(/(^|\s)-{2,}(?=\s)/g, '$1-')
   }
+  const isChinese = isChineseRow(row)
   if (CJK_LETTER_ONCE.test(row)) row = row.replace(WORD_CLASS, ' ')
   // "Read more at" says nothing without the link.
   const isBeforeLink = !isCode && new RegExp(`${LINK.source}\\W*$`, 'i').test(row)
@@ -233,20 +272,17 @@ function cleanRow(raw: string, removed: CleanText['removed'], isCode: boolean): 
   if (isBeforeLink && !/[.!?]["')]*\s*$/.test(row.replace(CJK_RUN, ' ')) && countMatches(row, /[a-z]+/gi) <= 4) return ''
   if (countMatches(row.replace(EMAIL, ' '), /[a-z]+/gi) < MIN_WORDS_AROUND_EMAIL) take(EMAIL, 'links')
 
-  const cjkCount = countMatches(row, CJK_LETTER)
-  if (cjkCount > 0) {
+  if (CJK_LETTER_ONCE.test(row)) {
     count('chinese')
-    // A Chinese sentence with a few English words makes no sense without the rest.
-    if (CJK_START.test(row) && cjkCount >= countMatches(row, /[a-z][a-z'’-]*/gi) * 2) return ''
+    // Without the rest, a few English words of a Chinese sentence make no sense.
+    if (isChinese) return ''
     // The English punctuation beside it can belong to the whole sentence.
     row = row.replace(PINYIN, ' ').replace(CJK_RUN, ' ').replace(/"\s*"/g, ' ')
   }
   row = row.replace(/\s*[—–―⸺]+\s*/g, (dash, at: number) =>
     /\d/.test(row[at - 1] ?? '') && /\d/.test(row[at + dash.length] ?? '') ? '-' : ' - ',
   )
-  row = Array.from(row, (character) => PLAIN[character] ?? character)
-    .join('')
-    .normalize('NFKC')
+  row = toPlain(row)
   take(/\p{Extended_Pictographic}(?:[\u{1f3fb}-\u{1f3ff}\p{Extended_Pictographic}]|\ufe0f|\u200d)*|[\u{1f1e6}-\u{1f1ff}]{2}/gu, 'emoji')
   // Only what is on the keyboard, and Latin letters with an accent.
   row = Array.from(row, (character) => {
@@ -322,6 +358,19 @@ function joinRows(rows: string[]): string[][] {
         words.filter((word) => FUNCTION_WORD.test(word)).length >= words.length * 0.3
       return isBare && getMedian(block.map((row) => toWords(row).length)) <= 3 ? [block.join(' ')] : block
     })
+}
+
+/** In subtitles, a sentence often goes on in the next one. Some have no full stops at all, but a capital letter at the start. */
+function joinSubtitles(rows: string[]): string[] {
+  const hasStops = rows.filter((row) => /[.!?]["')]*$/.test(row)).length >= rows.length / 3
+  if (hasStops) return [rows.join(' ')]
+  const sentences: string[] = []
+  rows.forEach((row, index) => {
+    const isNew = index === 0 || (/^\W*(?!I\b)[A-Z]/.test(row) && !/,$/.test(rows[index - 1]))
+    if (isNew) sentences.push(row)
+    else sentences[sentences.length - 1] += ` ${row}`
+  })
+  return sentences
 }
 
 /** A name or a number comes after these, not a new sentence. */
@@ -409,14 +458,6 @@ const toLine = (words: string[]) =>
     .join(' ')
     .replace(/(?: -)+$/g, '')
 
-/** Whether a row is Chinese, also with some English words in it. What is left of it without the Chinese makes no sense. */
-export function isChineseRow(text: string): boolean {
-  // "n. 雨伞" explains the word above, and "(wǒ ài nǐ)" is not English.
-  const row = text.replace(PINYIN, '').replace(/^\s*(?:(?:n|vt?|vi|adj|adv|prep|conj|pron|int|num|art|phr)\.\s*[&/，,]?\s*)+/i, '')
-  const count = countMatches(row, CJK_LETTER)
-  return count > 0 && CJK_START.test(row) && count >= countMatches(row, /[a-z][a-z'’-]*/gi) * 2
-}
-
 export function cleanText(input: string): CleanText {
   const removed: CleanText['removed'] = {}
   // Without the characters that nobody sees. One of them holds emoji together.
@@ -450,8 +491,7 @@ export function cleanText(input: string): CleanText {
   let paragraph = 0
   const lines = sections.flatMap(({ isCode, rows }) => {
     const typedRows = rows.filter(Boolean)
-    // In subtitles, a sentence often goes on in the next one.
-    const blocks = isCode ? [typedRows] : isSubtitle ? [[typedRows.join(' ')]] : joinRows(rows)
+    const blocks = isCode ? [typedRows] : isSubtitle ? [joinSubtitles(typedRows)] : joinRows(rows)
     return blocks.flatMap((block) => {
       const texts = block
         .flatMap((row) => (isCode ? splitLong(toWords(row)) : toSentences(row).flatMap(splitLong)).map(toLine))
@@ -471,10 +511,9 @@ export const UNTYPED = new RegExp(
 
 /** What is typed for a character, or nothing when no key fits. */
 const toKeyboard = (text: string) =>
-  Array.from(text.replace(/\s*[—–―⸺]+\s*/g, ' - '), (character) => PLAIN[character] ?? character)
-    .join('')
-    .normalize('NFKC')
-    .replace(/[^\x20-\x7e]/g, (character) => (/^[a-z][\u0300-\u036f]*$/i.test(character.normalize('NFD')) ? character : ' '))
+  toPlain(text.replace(/\s*[—–―⸺]+\s*/g, ' - ')).replace(/[^\x20-\x7e]/g, (character) =>
+    /^[a-z][\u0300-\u036f]*$/i.test(character.normalize('NFD')) ? character : ' ',
+  )
 
 /** A row that the user has seen and maybe changed. It keeps its words, only what cannot be typed goes. */
 export function cleanEditedRow(row: string, isTypedByHand = false): string[] {

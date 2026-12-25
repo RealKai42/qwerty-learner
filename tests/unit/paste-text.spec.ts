@@ -48,7 +48,69 @@ test.describe('only the English of a pasted text is left', () => {
   })
 })
 
+test('a Chinese sentence goes as a whole, also when it begins with a name', () => {
+  const sentences = [
+    'NASA的阿尔忒弥斯2号任务将四名宇航员送往月球轨道。',
+    '“AI将改变我们的工作方式，”OpenAI负责人Sam Altman说。',
+    'IBM和Google正在研究同样的问题。',
+    'GDP去年增长了5%。',
+    '"这是一个惊喜，"地质研究所（IGG）研究员胡森说。',
+    'React 让你用组件搭建界面。',
+    'Steve Jobs 出生于旧金山，后来创办了苹果公司。',
+    'iPhone的销量连续三年下降。',
+    '5G网络正在改变世界。',
+    'NASA的新任务',
+    'Tom：你好吗？',
+    '1. IBM和Google正在研究同样的问题。',
+  ]
+  for (const sentence of sentences) {
+    expect(clean(`This is one row of English.\n${sentence}`), sentence).toBe('This is one row of English.')
+    expect(parseDraft(sentence).lines, sentence).toEqual([])
+  }
+})
+
+test('English with its Chinese behind it stays', () => {
+  const rows: [string, string][] = [
+    ['Water 水 is good for you.', 'Water is good for you.'],
+    ['Kobe Bryant (科比) was a great player.', 'Kobe Bryant was a great player.'],
+    ['Unit 1 我的家庭 My Family', 'Unit 1 My Family'],
+    ['Time flies. 光阴似箭，日月如梭。', 'Time flies.'],
+    ['Time flies 光阴似箭，日月如梭。', 'Time flies'],
+    ['Hello! 你好，很高兴认识你。', 'Hello!'],
+    ['bead n. 珠子；水珠', 'bead'],
+    ['Umbrella n. 雨伞；一种下雨时用的工具。', 'Umbrella'],
+    ['Apple苹果；苹果树', 'Apple'],
+    ['abandon 放弃；抛弃', 'abandon'],
+    ['Monday 星期一', 'Monday'],
+    ['This is good. IBM和Google正在研究同样的问题。', 'This is good. IBM Google'],
+  ]
+  for (const [row, english] of rows) expect(clean(row).replace(/\n/g, ' ').replace(/\.$/, ''), row).toBe(english.replace(/\.$/, ''))
+})
+
 test.describe('what else goes, and what stays', () => {
+  test('a quote behind a Chinese full stop stays', () => {
+    expect(clean('"Yes。" He left the room.')).toBe('"Yes." He left the room.')
+  })
+
+  test('subtitles without full stops are parted at the capital letters', () => {
+    const rows = [
+      'Hi, my name is Tom',
+      'Nice to meet you',
+      'I come from a small town',
+      'in the north of England',
+      'We moved here when',
+      'I was ten',
+    ]
+    const subtitles = rows
+      .map((row, index) => `${index + 1}\n00:00:0${index},000 --> 00:00:0${index + 1},000\n中文字幕在这里\n${row}`)
+      .join('\n\n')
+    expect(clean(subtitles).split('\n')).toEqual([
+      'Hi, my name is Tom',
+      'Nice to meet you I come from a small town in the north of England',
+      'We moved here when I was ten',
+    ])
+  })
+
   test('the rows of a PDF file become sentences again', () => {
     const input =
       'Attention is all you need to under-\nstand how these models translate one sentence\ninto another. They read every word at the\nsame time, which makes them fast.'
