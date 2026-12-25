@@ -57,5 +57,6 @@ export function useSentenceBook(dictId: string) {
 
 /** The words to hide: the word that the sentence is for, in the form that it has there. */
 export function getTarget({ form, word }: Sentence): string {
-  return form ?? word.name.toLowerCase()
+  // A word to type ends at its last letter, so the period that ends a.m. is not part of it.
+  return (form ?? word.name.toLowerCase()).replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, '')
 }
