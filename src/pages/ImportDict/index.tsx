@@ -9,7 +9,7 @@ import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { chooseShownChapter } from '@/pages/Typing/shownChapter'
 import { openChapterAtom } from '@/store/dictPlaceAtom'
 import { useSetAtom } from 'jotai'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
@@ -57,21 +57,6 @@ export default function ImportDictPage() {
   const openChapter = useSetAtom(openChapterAtom)
   // On the second step, the key must not throw away what the user has corrected.
   useLeaveOnEscape(() => !list && close())
-  // Nor must a file that is dropped there, which the browser would open in place of the page. The first step reads it.
-  useEffect(() => {
-    if (!list) return
-    const refuseFile = (event: DragEvent) => {
-      if (!event.dataTransfer?.types.includes('Files')) return
-      event.preventDefault()
-      event.dataTransfer.dropEffect = 'none'
-    }
-    window.addEventListener('dragover', refuseFile)
-    window.addEventListener('drop', refuseFile)
-    return () => {
-      window.removeEventListener('dragover', refuseFile)
-      window.removeEventListener('drop', refuseFile)
-    }
-  }, [list])
 
   const onSaved = (dictId: string) => {
     saveDraft(undefined)

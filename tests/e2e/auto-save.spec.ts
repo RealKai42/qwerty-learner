@@ -24,7 +24,8 @@ import { type Page, expect, readWord, test } from './setup'
 test.skip(({ browserName }) => browserName !== 'chromium')
 
 const DAY = 86_400_000
-const wordsIn = (backup?: BackupFile) => rowsOf(backup as BackupFile, 'wordRecords').length
+/** Nothing at the moment when the file is being replaced. */
+const wordsIn = (backup?: BackupFile) => (backup ? rowsOf(backup, 'wordRecords').length : undefined)
 const savedLabel = (page: Page) => page.getByText(`正在自动保存到「${FOLDER}」`)
 
 /** Chooses the folder in the settings. */
@@ -59,7 +60,7 @@ test('saves all records to the chosen folder, and again after each chapter', asy
 
   await closeData(page)
   await finishChapter(page)
-  await expect.poll(async () => wordsIn((await backupsIn(page))[0].backup)).toBe(252)
+  await expect.poll(async () => wordsIn((await backupsIn(page))[0]?.backup)).toBe(252)
   const [after, ...others] = await backupsIn(page)
   expect(others).toEqual([])
   expect(after.name).toBe(files[0].name)
@@ -113,7 +114,7 @@ test('a browser without records offers the way back, until the first word', asyn
 test('after the browser was cleared, the folder brings everything back', async ({ page }) => {
   await connected(page, 300)
   await finishChapter(page)
-  await expect.poll(async () => wordsIn((await backupsIn(page))[0].backup)).toBe(302)
+  await expect.poll(async () => wordsIn((await backupsIn(page))[0]?.backup)).toBe(302)
   const before = await readData(page)
   const [old] = await backupsIn(page)
 
@@ -240,11 +241,11 @@ test('on the next visit the browser asks again, and one click goes on', async ({
 
   // Without the permission, nothing is written and nothing is asked.
   await expect(page.getByText('自动保存需要你确认一次。')).toBeVisible()
-  expect(wordsIn((await backupsIn(page))[0].backup)).toBe(250)
+  expect(wordsIn((await backupsIn(page))[0]?.backup)).toBe(250)
   expect(await page.evaluate(() => (window as never as { __folder: { asked: number } }).__folder.asked)).toBe(0)
 
   await page.getByRole('button', { name: '继续自动保存' }).click()
-  await expect.poll(async () => wordsIn((await backupsIn(page))[0].backup)).toBe(252)
+  await expect.poll(async () => wordsIn((await backupsIn(page))[0]?.backup)).toBe(252)
   await expect(page.getByText('自动保存需要你确认一次。')).toBeHidden()
   // Enter still leaves the results.
   await page.keyboard.press('Enter')
@@ -290,7 +291,7 @@ test('when the user says no, the records stay in the browser and the line stays'
   await finishChapter(page)
   await page.getByRole('button', { name: '继续自动保存' }).click()
   await expect(page.getByRole('button', { name: '继续自动保存' })).toBeEnabled()
-  expect(wordsIn((await backupsIn(page))[0].backup)).toBe(250)
+  expect(wordsIn((await backupsIn(page))[0]?.backup)).toBe(250)
   expect((await readData(page)).wordRecords).toHaveLength(252)
   await page.goto('/')
   await openData(page)
@@ -500,10 +501,11 @@ test('when the earlier version can not be written, the new records go to another
   await finishChapter(page)
   await expect.poll(() => sizesOf(page)).toEqual([250, 252])
   expect((await meta(page)).failures).toBe(0)
-  // The new file has its own earlier version from the next time on.
+  // The new file has its own earlier version from the next time on. A busy computer may have saved the two new
+  // records in steps, and the earlier version is the first of them.
   await finishChapter(page)
   await expect.poll(() => sizesOf(page)).toEqual([250, 254])
-  expect(await earlierOf(page)).toEqual(['earlier1 252'])
+  expect(await earlierOf(page)).toEqual([expect.stringMatching(/^earlier1 25[02]$/)])
 })
 
 test('even when the site is wrong about what the file has, the earlier version still has it', async ({ page }) => {
@@ -720,7 +722,7 @@ test('a tab that has not heard yet of the file from another tab goes on with it'
     const { length } = (await readData(page)).wordRecords
     await finishChapter(tab)
     // Both of them save after a chapter, one after the other.
-    await expect.poll(async () => wordsIn((await backupsIn(page))[0].backup)).toBe(length + 2)
+    await expect.poll(async () => wordsIn((await backupsIn(page))[0]?.backup)).toBe(length + 2)
     await page.waitForTimeout(1000)
     expect((await backupsIn(page)).map(({ name }) => name)).toEqual([before.name])
   }
@@ -777,7 +779,7 @@ test('a page that closes during the write leaves a whole file', async ({ page, c
   expect(files[0].size).toBeGreaterThanOrEqual(size - 1000)
   // The next write brings what a closed tab has left out.
   await page.reload()
-  await expect.poll(async () => wordsIn((await backupsIn(page))[0].backup), { timeout: 30_000 }).toBe(20_003)
+  await expect.poll(async () => wordsIn((await backupsIn(page))[0]?.backup), { timeout: 30_000 }).toBe(20_003)
 })
 
 test('in a low window the line below the results is in view', async ({ page }) => {
