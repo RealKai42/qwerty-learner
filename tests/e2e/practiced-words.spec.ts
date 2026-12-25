@@ -49,6 +49,17 @@ test.describe('the dictionaries', () => {
     await expect(line(page)).toHaveCount(0)
   })
 
+  test('do not move the chapters when the records take long to read', async ({ page }) => {
+    await openWithRecords(page, practice(Array.from({ length: 40 }, () => CET4.slice(0, 1000)).flat()))
+    await openDict(page, 'CET-6', CET6[0])
+    const chapter = page.getByRole('dialog').getByText('第 1 章', { exact: true })
+    await page.getByRole('dialog').evaluate((dialog) => Promise.all(dialog.getAnimations().map(({ finished }) => finished)))
+    await page.waitForTimeout(400)
+    const before = await chapter.boundingBox()
+    await expect(line(page)).toBeVisible()
+    expect(await chapter.boundingBox()).toEqual(before)
+  })
+
   test('say that every word was practiced', async ({ page }) => {
     await openWithRecords(page, practice(CET6))
     await openDict(page, 'CET-6', CET6[0])
@@ -145,6 +156,40 @@ test.describe('the articles', () => {
     await page.getByRole('link', { name: '句子', exact: true }).click()
     await visitList(page)
     await expect(picks(page)).toBeVisible()
+  })
+
+  test('are there on the next visit when there are many records', async ({ page }) => {
+    await openWithRecords(page, practice(Array.from({ length: 40 }, () => CET4.slice(0, 1000)).flat()))
+    // Loads the site again, so the records are read from the start.
+    await openList(page)
+    await expect.poll(() => page.evaluate(() => localStorage.getItem('articlePicks'))).not.toBeNull()
+    await openList(page)
+    await expect(rows(page)).toHaveCount(3)
+  })
+
+  test('do not come from an earlier visit once the records are gone', async ({ page }) => {
+    await page.addInitScript(() => {
+      if (!sessionStorage.getItem('isSet'))
+        localStorage.setItem(
+          'articlePicks',
+          JSON.stringify([
+            { id: 'twocities', words: ['a', 'b', 'c'] },
+            { id: 'no-such-article', words: [] },
+          ]),
+        )
+      sessionStorage.setItem('isSet', '1')
+    })
+    await openList(page)
+    await expect.poll(() => page.evaluate(() => localStorage.getItem('articlePicks'))).toBeNull()
+    await openList(page)
+    await expect(picks(page)).toHaveCount(0)
+  })
+
+  test('the list works when what is saved of the last visit is broken', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('articlePicks', '[{"id":"fox"},null]'))
+    await openList(page)
+    await expect(library(page).getByRole('listitem').first()).toContainText('狐狸和葡萄')
+    await expect(picks(page)).toHaveCount(0)
   })
 
   test('the list works without the file', async ({ page }) => {

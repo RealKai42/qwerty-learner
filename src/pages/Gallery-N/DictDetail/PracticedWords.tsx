@@ -1,21 +1,34 @@
 import type { Dictionary } from '@/typings'
+import { db } from '@/utils/db'
 import { readPracticedWords } from '@/utils/review'
 import { wordListFetcher } from '@/utils/wordListFetcher'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import useSWR from 'swr'
 
 /** Below this share, the number says nothing about how much of the dictionary is new. */
 const MIN_SHARE = 0.05
+/** While the dialog opens, the chapters below may still move. In milliseconds. */
+const SETTLE_TIME = 300
 
 /** How many words of the dictionary the user has typed before, in this one or in another. */
 export default function PracticedWords({ dictionary: { url, length, language } }: { dictionary: Dictionary }) {
   const { t } = useTranslation()
   const { data: words, error } = useSWR(url, wordListFetcher)
   const [practiced, setPracticed] = useState<ReadonlySet<string>>()
+  const [hasManyRecords, setHasManyRecords] = useState(false)
+  const openedAtRef = useRef(performance.now())
+  const hasRoomRef = useRef(false)
 
   useEffect(() => {
     let isStale = false
+    // Many records take seconds to read, but not to count.
+    db.wordRecords
+      .count()
+      .then((count) => {
+        if (!isStale) setHasManyRecords(count >= length * MIN_SHARE)
+      })
+      .catch(() => undefined)
     readPracticedWords(language)
       .then((result) => {
         if (!isStale) setPracticed(result)
@@ -25,15 +38,16 @@ export default function PracticedWords({ dictionary: { url, length, language } }
     return () => {
       isStale = true
     }
-  }, [language])
+  }, [language, length])
 
-  if (error || !practiced || practiced.size < length * MIN_SHARE) return null
-  // The line keeps its place until the words are there, so that the chapters below do not jump.
-  if (!words) return <div className="mt-3 h-5" />
-
-  const done = words.filter(({ name }) => practiced.has(name)).length
+  const isLoading = !error && (practiced ? !words && practiced.size >= length * MIN_SHARE : hasManyRecords)
+  const done = (practiced && words?.filter(({ name }) => practiced.has(name)).length) ?? 0
+  if (isLoading || !words || done === 0 || done < words.length * MIN_SHARE) {
+    // The user may be about to click a chapter, so it stays where it is, also when there is nothing to say in the end.
+    hasRoomRef.current = isLoading || (hasRoomRef.current && performance.now() - openedAtRef.current > SETTLE_TIME)
+    return hasRoomRef.current ? <div className="mt-3 h-5" /> : null
+  }
   const rest = words.length - done
-  if (words.length === 0 || done < words.length * MIN_SHARE) return null
 
   return (
     <div data-testid="practiced-words" className="mt-3 flex h-5 items-center gap-3 text-sm text-gray-700 dark:text-gray-200">

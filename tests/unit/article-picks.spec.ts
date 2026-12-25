@@ -51,8 +51,8 @@ test('more practiced words come first, and among as many, fewer others', () => {
   expect(pick({ a: [...known(5), ...other(20)], c: [...known(5), ...other(2)] })).toEqual(['c', 'a'])
 })
 
-test('there are three at most, each of another kind', () => {
-  expect(pick({ a: known(9), b: known(8), c: known(7), d: known(6), e: known(5) })).toEqual(['a', 'c', 'd'])
+test('there is one of each kind', () => {
+  expect(pick({ a: known(9), b: known(8), c: known(7), d: known(6), e: known(5) })).toEqual(['a', 'c', 'd', 'e'])
 })
 
 test('a word counts as it is written too', () => {
