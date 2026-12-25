@@ -13,6 +13,8 @@ const simplify = (text: string) =>
 
 /** People type 简单的故事 as well as 简单故事, and 马克吐温 as well as 马克·吐温. */
 const toChinese = (text: string) => text.replace(/[ 的]/g, '')
+/** Every article is English, so these words of a query say nothing: 「英文诗」 is a search for poems. */
+const withoutFillers = (text: string) => text.replace(/英文|英语/g, '') || text
 
 type Field = { words: string[]; chinese: string; weight: number }
 const toField = (source: string, weight: number): Field => {
@@ -27,7 +29,7 @@ export function getSearchWords(query: string): QueryWord[] {
   return (simplify(query).match(/[a-z]+|[0-9]+|[^a-z0-9 ]+/g) ?? []).flatMap((word): QueryWord[] => {
     if (/[a-z]/.test(word)) return [{ text: word, kind: 'latin' }]
     if (/[0-9]/.test(word)) return [{ text: word, kind: 'number' }]
-    const text = toChinese(word)
+    const text = withoutFillers(toChinese(word))
     return text ? [{ text, kind: 'chinese' }] : []
   })
 }
@@ -48,14 +50,17 @@ function hasLatin(words: string[], { text, kind }: QueryWord): boolean {
   })
 }
 
-/** The best weight of a field that has the piece of Chinese. */
-function getChineseWeight(fields: Field[], piece: string): number {
+/** The best weight of a field that has the piece of Chinese, or that is the piece. */
+function getChineseWeight(fields: Field[], piece: string, isWhole = false): number {
   let best = 0
-  for (const { chinese, weight } of fields) if (weight > best && chinese.includes(piece)) best = weight
+  for (const { chinese, weight } of fields) if (weight > best && (isWhole ? chinese === piece : chinese.includes(piece))) best = weight
   return best
 }
 
-/** A piece of a Chinese word that is cut is at least this long. One character would be found almost everywhere. */
+/**
+ * A piece of a Chinese word that is cut is at least this long. One character would be found almost everywhere, so it
+ * is a piece only where it is a whole name: 诗, 短, 长 and 难 in 「短诗」 and 「简单的诗」.
+ */
 const MIN_PIECE = 2
 /** A name that has the word in one piece comes before the articles that have its pieces in several places. */
 const CUT_PENALTY = 0.5
@@ -66,13 +71,13 @@ const CUT_PENALTY = 0.5
  */
 function getCutWeight(fields: Field[], word: string): number {
   const whole = getChineseWeight(fields, word)
-  if (whole > 0 || word.length < MIN_PIECE * 2) return whole
+  if (whole > 0 || word.length < 2) return whole
   // best[i] is the weight of the best way to cut the first i characters.
   const best = [Infinity, ...Array<number>(word.length).fill(0)]
-  for (let end = MIN_PIECE; end <= word.length; end++) {
-    for (let start = 0; start <= end - MIN_PIECE; start++) {
+  for (let end = 1; end <= word.length; end++) {
+    for (let start = 0; start < end; start++) {
       if (best[start] === 0) continue
-      const weight = getChineseWeight(fields, word.slice(start, end))
+      const weight = getChineseWeight(fields, word.slice(start, end), end - start < MIN_PIECE)
       if (weight > 0) best[end] = Math.max(best[end], Math.min(best[start], weight))
     }
   }
@@ -96,7 +101,7 @@ const KIND_NAMES: Record<LibraryArticle['kind'], string[]> = {
   fable: ['寓言', 'fable', 'fables'],
   life: ['健康与生活', '生活', '健康', '习惯', 'health', 'life'],
   classic: ['名著选段', '名著', '经典', '小说', '文学', 'classic', 'classics', 'novel'],
-  poem: ['诗', '诗歌', '英文诗', '英语诗', 'poem', 'poems', 'poetry'],
+  poem: ['诗', '诗歌', 'poem', 'poems', 'poetry'],
   speech: ['演讲', '演说', 'speech', 'speeches'],
   tech: ['技术', '编程', '程序员', '代码', '软件', 'tech', 'technology', 'programming'],
   story: ['故事', '儿童', 'story', 'stories'],

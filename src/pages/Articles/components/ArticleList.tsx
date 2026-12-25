@@ -396,7 +396,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
 
           <section aria-label={t('article.library')} className="mt-8">
             <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1">
-              <h2 className={HEADING}>{t('article.library')}</h2>
+              <h2 className={HEADING}>{t(isSearching ? 'article.search.results' : 'article.library')}</h2>
               {isSearching ? (
                 <p role="status" className="py-1 text-[13px] text-gray-500 dark:text-gray-400">
                   {found.length > 0

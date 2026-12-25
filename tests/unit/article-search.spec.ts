@@ -60,6 +60,14 @@ test('Chinese is found without spaces between its words', () => {
   expect(find('自私巨人')).toEqual(['giant'])
   // A name in one piece comes before the articles that only have its pieces.
   expect(find('彼得兔的故事')[0]).toBe('peter')
+  // One character is a piece where it is a whole name: a kind, a length or a level.
+  expect(find('简单的诗')).toEqual(ids(({ kind, level }) => kind === 'poem' && level === 1))
+  expect(find('短诗')).toEqual(ids(({ kind, wordCount }) => kind === 'poem' && wordCount <= 150))
+  expect(find('长故事')).toEqual(ids(({ kind, wordCount }) => kind === 'story' && wordCount >= 350))
+  // Every article is English.
+  expect(find('英文诗')).toEqual(find('诗'))
+  expect(find('简单英语')).toEqual(find('简单'))
+  expect(find('英语')).toEqual([])
   // Every piece has to be somewhere.
   expect(find('王尔德量子')).toEqual([])
   expect(find('量子力学')).toEqual([])
