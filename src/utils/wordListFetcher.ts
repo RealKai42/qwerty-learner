@@ -1,3 +1,4 @@
+import { CUSTOM_URL } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExamples } from '@/typings'
 
@@ -25,6 +26,8 @@ export function getExampleUrl(dictId: string): string | undefined {
 export const examplesFetcher = (url: string) => fetchJson<WordExamples>(url)
 
 export async function wordListFetcher(url: string): Promise<Word[]> {
+  // The words of a dictionary of the user are in this browser.
+  if (url.startsWith(CUSTOM_URL)) return (await import('./db/custom-dicts')).readCustomWords(url.slice(CUSTOM_URL.length))
   const words = await fetchJson<Word[]>(url)
   return words.map((word) => ({ ...word, trans: toTransList(word.trans) }))
 }

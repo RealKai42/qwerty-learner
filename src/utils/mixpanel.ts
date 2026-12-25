@@ -11,7 +11,8 @@ import {
 } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import type { PronunciationType } from '@/typings'
-import { useAtomValue } from 'jotai'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
+import { atom, useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import { useCallback } from 'react'
 
@@ -112,9 +113,15 @@ export type ChapterLogUpload = ModeInfo & {
   countTypo: number
 }
 
+const reportedDictNameAtom = atom((get) => {
+  const { id, name } = get(currentDictInfoAtom)
+  return isCustomDictId(id) ? 'custom' : name
+})
+
 export function useMixPanelWordLogUploader(typingState: TypingState) {
   const currentChapter = useAtomValue(currentChapterAtom)
-  const { name: dictName } = useAtomValue(currentDictInfoAtom)
+  // The name of a dictionary of the user is theirs, and stays in this browser.
+  const dictName = useAtomValue(reportedDictNameAtom)
   const isDarkMode = useAtomValue(isOpenDarkModeAtom)
   const keySoundsConfig = useAtomValue(keySoundsConfigAtom)
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
@@ -159,7 +166,8 @@ export function useMixPanelWordLogUploader(typingState: TypingState) {
 
 export function useMixPanelChapterLogUploader(typingState: TypingState) {
   const currentChapter = useAtomValue(currentChapterAtom)
-  const { name: dictName } = useAtomValue(currentDictInfoAtom)
+  // The name of a dictionary of the user is theirs, and stays in this browser.
+  const dictName = useAtomValue(reportedDictNameAtom)
   const isDarkMode = useAtomValue(isOpenDarkModeAtom)
   const keySoundsConfig = useAtomValue(keySoundsConfigAtom)
   const phoneticConfig = useAtomValue(phoneticConfigAtom)

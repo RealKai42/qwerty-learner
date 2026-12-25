@@ -4,6 +4,9 @@ import type { ArticleBackup } from './articles'
 import { addMissingArticles, articleDB, countMissingArticles, parseArticles, readArticleBackup } from './articles'
 import { readRows } from './backup-rows'
 import { countRecords } from './count'
+import type { CustomDictBackup, CustomDictPreview } from './custom-dict-db'
+import { parseCustomDicts, previewCustomDicts, readCustomDictBackup } from './custom-dict-db'
+import { mergeCustomDictBackup } from './custom-dicts'
 import { knownWordsDB } from './known-words'
 import type { BackupRecords, RecordCounts } from './merge-records'
 import { countNewRecords, mergeRecords, removeRecords, toNewIds } from './merge-records'
@@ -64,12 +67,13 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   const [backupCount, wordCount, chapterCount] = await Promise.all([countRecords(), db.wordRecords.count(), db.chapterRecords.count()])
 
   // Everything that is not in the database of the records travels as extra fields, which older versions ignore.
-  const [wordBook, knownWords, sentences, articles, places] = await Promise.all([
+  const [wordBook, knownWords, sentences, articles, places, customDicts] = await Promise.all([
     wordBookDB.words.toArray(),
     knownWordsDB.words.toArray(),
     readAllSentences(),
     readArticleBackup(),
     readPlaces(),
+    readCustomDictBackup(),
   ])
   const exportedAt = Date.now()
   const json = JSON.stringify({
@@ -78,6 +82,7 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
     knownWords,
     sentences,
     articles,
+    customDicts,
     ...places,
     settings: readSettings(),
     exportedAt,
@@ -98,6 +103,7 @@ export type Backup = {
   knownWords: IWordBookEntry[]
   sentences: ISentenceRecord[]
   articles: ArticleBackup
+  customDicts: CustomDictBackup
   /** Missing in a backup from before the places and settings were part of it. */
   state?: BackupState
   /** In milliseconds. Missing in an older backup. */
@@ -137,6 +143,8 @@ export async function readBackup(file: File): Promise<Backup> {
   const tables = readRows(content.data.data)
   const rowsOf = (name: keyof BackupRecords) => tables.find(({ tableName }) => tableName === name)?.rows ?? []
 
+  const customDicts = parseCustomDicts(content.customDicts)
+
   return {
     fileName: file.name,
     size: file.size,
@@ -145,7 +153,8 @@ export async function readBackup(file: File): Promise<Backup> {
     knownWords: readWords(content.knownWords),
     sentences: parseSentences(content.sentences),
     articles: parseArticles(content.articles),
-    state: parseBackupState(content),
+    customDicts,
+    state: parseBackupState(content, new Set(customDicts.dicts.map((dict) => dict.id))),
     exportedAt: typeof content.exportedAt === 'number' ? content.exportedAt : undefined,
   }
 }
@@ -159,10 +168,11 @@ export type MergePreview = RecordCounts & {
   newSentences: number
   /** The ones that the user has pasted. */
   newArticles: number
+  customDicts: CustomDictPreview
 }
 
 /** What the backup would bring, without changing anything. */
-export async function previewMerge({ records, wordBook, knownWords, sentences, articles }: Backup): Promise<MergePreview> {
+export async function previewMerge({ records, wordBook, knownWords, sentences, articles, customDicts }: Backup): Promise<MergePreview> {
   const countMissing = async (table: typeof wordBookDB.words, entries: IWordBookEntry[]) => {
     const keys = new Set((await table.toCollection().primaryKeys()).map((key) => JSON.stringify(key)))
     return new Set(entries.map((entry) => JSON.stringify(entryKey(entry.language, entry))).filter((key) => !keys.has(key))).size
@@ -183,6 +193,7 @@ export async function previewMerge({ records, wordBook, knownWords, sentences, a
     newKnownWords,
     newSentences: missingSentences.length + missingArticles.sentenceCount,
     newArticles: missingArticles.articleCount,
+    customDicts: await previewCustomDicts(customDicts),
   }
 }
 
@@ -245,6 +256,10 @@ export async function mergeBackup(
 
     const addedArticles = await addMissingArticles(backup.articles)
     if (addedArticles.undo) undos.push(addedArticles.undo)
+
+    // Before the places: a place in a dictionary that is not here yet would be dropped.
+    const mergedDicts = await mergeCustomDictBackup(backup.customDicts)
+    if (mergedDicts.undo) undos.push(mergedDicts.undo)
 
     if (backup.state) {
       const state = withNewIds(backup.state, wordIds)

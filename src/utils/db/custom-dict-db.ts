@@ -1,0 +1,184 @@
+import type { LanguageCategoryType, LanguageType } from '@/typings'
+import type { Table } from 'dexie'
+import Dexie from 'dexie'
+
+/** Every id of a dictionary of the user starts with this, so that it can never be the id of one of the site. */
+export const CUSTOM_ID_PREFIX = 'my-'
+export const isCustomDictId = (id: unknown): id is string => typeof id === 'string' && /^my-[a-z0-9]{6,20}$/.test(id)
+
+export interface ICustomDict {
+  id: string
+  name: string
+  description: string
+  language: LanguageType
+  languageCategory: LanguageCategoryType
+  chapterNames?: Record<number, string>
+  // 单位为 ms
+  createdAt: number
+  /** Of the name and so on, and of deleting or restoring. The words have their own. */
+  updatedAt: number
+  deletedAt?: number
+}
+
+export interface ICustomWord {
+  id: string
+  dict: string
+  name: string
+  trans: string[]
+  usphone: string
+  ukphone: string
+  notation?: string
+  /** Stays the same when other words come or go, so that the records of a chapter stay with its words. */
+  chapter: number
+  /** The place in the chapter. Not always a whole number: a word put between two others gets a number in between. */
+  order: number
+  // 单位为 ms
+  updatedAt: number
+  /** The row stays, so that a backup from before does not bring the word back. */
+  deleted?: boolean
+}
+
+/** A database of its own, for the same reason as the word book: older versions could not open a newer RecordDB. */
+class CustomDictDB extends Dexie {
+  dicts!: Table<ICustomDict, string>
+  words!: Table<ICustomWord, string>
+
+  constructor() {
+    super('CustomDictDB')
+    this.version(1).stores({ dicts: 'id', words: 'id,dict' })
+  }
+}
+
+export const customDictDB = new CustomDictDB()
+
+export type CustomDictBackup = { dicts: ICustomDict[]; words: ICustomWord[] }
+
+export async function readCustomDictBackup(): Promise<CustomDictBackup> {
+  const [dicts, words] = await Promise.all([customDictDB.dicts.toArray(), customDictDB.words.toArray()])
+  return { dicts, words }
+}
+
+const isText = (value: unknown): value is string => typeof value === 'string'
+const isTime = (value: unknown): value is number => typeof value === 'number' && Number.isFinite(value) && value >= 0
+
+/** The dictionaries of a backup. Throws when one is broken, before anything is changed. A backup from before has none. */
+export function parseCustomDicts(value: unknown): CustomDictBackup {
+  if (value === undefined || value === null) return { dicts: [], words: [] }
+  const { dicts, words } = value as Partial<CustomDictBackup>
+  if (!Array.isArray(dicts) || !Array.isArray(words)) throw new Error('The backup has broken dictionaries')
+  const isDict = (dict: ICustomDict) =>
+    isCustomDictId(dict?.id) && isText(dict.name) && isText(dict.language) && isText(dict.languageCategory) && isTime(dict.updatedAt)
+  const ids = new Set(dicts.map((dict) => dict?.id))
+  const isWord = (word: ICustomWord) =>
+    isText(word?.id) &&
+    ids.has(word.dict) &&
+    word.id.startsWith(`${word.dict}:`) &&
+    isText(word.name) &&
+    word.name.length > 0 &&
+    Array.isArray(word.trans) &&
+    word.trans.every(isText) &&
+    Number.isInteger(word.chapter) &&
+    word.chapter >= 0 &&
+    word.chapter < 100_000 &&
+    typeof word.order === 'number' &&
+    Number.isFinite(word.order) &&
+    isTime(word.updatedAt)
+  if (!dicts.every(isDict) || !words.every(isWord)) throw new Error('The backup has a broken dictionary')
+  if (ids.size !== dicts.length || new Set(words.map((word) => word.id)).size !== words.length) {
+    throw new Error('The backup has a dictionary twice')
+  }
+  return {
+    dicts: dicts.map((dict) => ({
+      ...dict,
+      description: isText(dict.description) ? dict.description : '',
+      createdAt: isTime(dict.createdAt) ? dict.createdAt : dict.updatedAt,
+    })),
+    words: words.map((word) => ({
+      ...word,
+      usphone: isText(word.usphone) ? word.usphone : '',
+      ukphone: isText(word.ukphone) ? word.ukphone : '',
+    })),
+  }
+}
+
+type Plan = {
+  newDicts: ICustomDict[]
+  changedDicts: ICustomDict[]
+  newWords: ICustomWord[]
+  changedWords: ICustomWord[]
+}
+
+/** A row of the backup wins only when it was changed later than the one here. With the same time, the one here stays. */
+async function plan(backup: CustomDictBackup): Promise<Plan> {
+  const [dicts, words] = await Promise.all([
+    customDictDB.dicts.bulkGet(backup.dicts.map((dict) => dict.id)),
+    customDictDB.words.bulkGet(backup.words.map((word) => word.id)),
+  ])
+  return {
+    newDicts: backup.dicts.filter((_, index) => !dicts[index]),
+    changedDicts: backup.dicts.filter((dict, index) => dicts[index] && dict.updatedAt > (dicts[index] as ICustomDict).updatedAt),
+    newWords: backup.words.filter((_, index) => !words[index]),
+    changedWords: backup.words.filter((word, index) => words[index] && word.updatedAt > (words[index] as ICustomWord).updatedAt),
+  }
+}
+
+export type CustomDictPreview = { newDicts: number; changedDicts: number; newWords: number; changedWords: number }
+
+export async function previewCustomDicts(backup: CustomDictBackup): Promise<CustomDictPreview> {
+  const { newDicts, changedDicts, newWords, changedWords } = await plan(backup)
+  const isSeen = (word: ICustomWord) => !word.deleted
+  const ofOldDicts = (word: ICustomWord) => !newDicts.some((dict) => dict.id === word.dict)
+  return {
+    newDicts: newDicts.filter((dict) => !dict.deletedAt).length,
+    changedDicts: changedDicts.length,
+    newWords: newWords.filter(isSeen).filter(ofOldDicts).length,
+    changedWords: changedWords.length,
+  }
+}
+
+const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
+
+/** Adds what the backup has more, and takes its version of what was changed later there. Returns how to take that back. */
+export async function mergeCustomDicts(backup: CustomDictBackup): Promise<{ preview: CustomDictPreview; undo?: () => Promise<void> }> {
+  const preview = await previewCustomDicts(backup)
+  const { dicts: dictTable, words: wordTable } = customDictDB
+  const done = await customDictDB.transaction('rw', dictTable, wordTable, async () => {
+    // Planned again inside the transaction: another tab may have changed a word since the preview.
+    const { newDicts, changedDicts, newWords, changedWords } = await plan(backup)
+    const oldDicts = (await dictTable.bulkGet(changedDicts.map((dict) => dict.id))) as ICustomDict[]
+    const oldWords = (await wordTable.bulkGet(changedWords.map((word) => word.id))) as ICustomWord[]
+    await dictTable.bulkPut([...newDicts, ...changedDicts])
+    await wordTable.bulkPut([...newWords, ...changedWords])
+    return { newDicts, changedDicts, newWords, changedWords, oldDicts, oldWords }
+  })
+  if ([done.newDicts, done.changedDicts, done.newWords, done.changedWords].every((rows) => rows.length === 0)) return { preview }
+
+  const undo = async () => {
+    await customDictDB.transaction('rw', dictTable, wordTable, async () => {
+      // Only what is still as the merge left it. A word that the user has changed since stays.
+      const put = async <T extends { id: string }>(table: Table<T, string>, written: T[], old?: T[]) => {
+        const now = await table.bulkGet(written.map((row) => row.id))
+        const untouched = written.map((row, index) => (same(now[index], row) ? index : -1)).filter((index) => index >= 0)
+        if (old) await table.bulkPut(untouched.map((index) => old[index]))
+        else await table.bulkDelete(untouched.map((index) => written[index].id))
+      }
+      await put(wordTable, done.changedWords, done.oldWords)
+      await put(wordTable, done.newWords)
+      await put(dictTable, done.changedDicts, done.oldDicts)
+      // A new dictionary goes only when none of its words stayed.
+      const left = new Set(
+        (
+          await wordTable
+            .where('dict')
+            .anyOf(done.newDicts.map((dict) => dict.id))
+            .toArray()
+        ).map((word) => word.dict),
+      )
+      await put(
+        dictTable,
+        done.newDicts.filter((dict) => !left.has(dict.id)),
+      )
+    })
+  }
+  return { preview, undo }
+}

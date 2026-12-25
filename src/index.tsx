@@ -111,3 +111,7 @@ loadPolyfills().then(() => {
   dropFinishedChapterPlaces()
   container && createRoot(container).render(<Root />)
 })
+
+// The dictionaries of the user as the database has them. The copy in localStorage can be older: another tab, or a
+// version from before, may have changed them.
+void import('@/utils/db/custom-dicts').then(({ refreshIndex }) => refreshIndex()).catch(() => undefined)
