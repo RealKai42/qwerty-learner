@@ -78,15 +78,20 @@ test('one click on the dictation button hides the word, and another shows it', a
   await start(page)
   const button = page.locator('header').getByRole('button', { name: /默写模式/ })
   await expect(button).toHaveAttribute('aria-pressed', 'false')
+  const others = () =>
+    Promise.all(['发音及音标切换', '开关释义显示（Ctrl + Shift + V）'].map((name) => page.getByRole('button', { name }).boundingBox()))
+  const before = await others()
   await button.click()
   await expect(button).toHaveAttribute('aria-pressed', 'true')
   await expect(page.getByRole('dialog')).toHaveCount(0)
+  // The buttons beside it stay where they are.
+  expect(await others()).toEqual(before)
   await expect.poll(() => readWord(page)).toBe('______')
   // The next key goes to the word, not to the button.
   await type(page, 'c')
   await expect.poll(() => readWord(page)).toBe('c_____')
 
-  // What to hide is a choice beside the button, only while the dictation is on.
+  // What to hide is a choice beside the button.
   await page.locator('header').getByRole('button', { name: '隐藏方式' }).click()
   await page.getByRole('radio', { name: '隐藏元音' }).click()
   await page.keyboard.press('Escape')
@@ -94,7 +99,7 @@ test('one click on the dictation button hides the word, and another shows it', a
 
   await button.click()
   await expect(button).toHaveAttribute('aria-pressed', 'false')
-  await expect(page.locator('header').getByRole('button', { name: '隐藏方式' })).toHaveCount(0)
+  expect(await others()).toEqual(before)
 })
 
 test('the list of chapters ends with a whole row', async ({ page }) => {
@@ -251,5 +256,28 @@ for (const [scheme, color] of [
     await page.goto('/')
     await expect.poll(() => readWord(page)).toBe('cancel')
     await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute('content', color)
+  })
+}
+
+for (const [path, title] of [
+  ['/error-book', '还没有错词'],
+  ['/word-book', '还没有收藏单词'],
+  ['/known-words', '还没有熟词'],
+  ['/analysis', '还没有练习数据'],
+]) {
+  test(`${path} with nothing in it has a picture for the theme and a way to the practice`, async ({ page }) => {
+    await page.goto(path)
+    await expect(page.getByText(title)).toBeVisible()
+    const shown = () => page.locator('main svg[viewBox="0 0 320 212"]:visible, #root svg[viewBox="0 0 320 212"]:visible')
+    await expect(shown()).toHaveCount(1)
+    const day = await shown().innerHTML()
+    await page.evaluate(() => document.documentElement.classList.add('dark'))
+    await expect(shown()).toHaveCount(1)
+    expect(await shown().innerHTML()).not.toBe(day)
+    // A picture, not content: nothing for a screen reader, and the button stays on the page in a low window.
+    expect(await shown().evaluate((svg) => svg.closest('[aria-hidden]') !== null)).toBe(true)
+    await page.setViewportSize({ width: 900, height: 480 })
+    await expect(shown()).toHaveCount(0)
+    await expect(page.getByRole('button', { name: '去练习' })).toBeInViewport({ ratio: 1 })
   })
 }

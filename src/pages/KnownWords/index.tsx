@@ -32,6 +32,7 @@ export default function KnownWordsPage() {
           title={t('knownWords.empty')}
           detail={hotkey ? t('knownWords.emptyDetailWithHotkey', { key: formatHotkey(hotkey) }) : t('knownWords.emptyDetail')}
           onPractice={close}
+          art="known"
         />
       )}
       <EntryList

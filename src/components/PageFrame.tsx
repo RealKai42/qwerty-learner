@@ -1,3 +1,5 @@
+import type { EmptyArtKind } from '@/components/emptyArt'
+import { drawEmptyArt } from '@/components/emptyArt'
 import { ICON_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import type { ReactNode } from 'react'
@@ -46,12 +48,29 @@ type EmptyMessageProps = {
   detail: string
   /** With it, the page offers the way to the practice that fills it. */
   onPractice?: () => void
+  /** The picture above the text. */
+  art?: EmptyArtKind
 }
 
-export function EmptyMessage({ title, detail, onPractice }: EmptyMessageProps) {
+export function EmptyMessage({ title, detail, onPractice, art }: EmptyMessageProps) {
   const { t } = useTranslation()
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
+      {art && (
+        // One picture for each theme, so that the right one is there before any script runs. It hides first in a low window.
+        <>
+          <div
+            aria-hidden
+            className="mb-2 dark:hidden [@media(max-height:520px)]:hidden"
+            dangerouslySetInnerHTML={{ __html: drawEmptyArt(art, false) }}
+          />
+          <div
+            aria-hidden
+            className="mb-2 hidden dark:block [@media(max-height:520px)]:!hidden"
+            dangerouslySetInnerHTML={{ __html: drawEmptyArt(art, true) }}
+          />
+        </>
+      )}
       <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{title}</p>
       <p className="text-sm text-gray-500 dark:text-gray-400">{detail}</p>
       {onPractice && (

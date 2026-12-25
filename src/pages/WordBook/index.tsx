@@ -51,6 +51,7 @@ export default function WordBookPage() {
           title={t('wordBook.empty')}
           detail={hotkey ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) }) : t('wordBook.emptyDetail')}
           onPractice={close}
+          art="words"
         />
       )}
 

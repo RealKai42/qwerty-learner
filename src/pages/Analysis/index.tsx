@@ -69,7 +69,7 @@ export default function Analysis() {
         </p>
       )}
       {stats === null && <EmptyMessage title={t('errorBook.loadFailed')} detail={t('analysis.loadFailedDetail')} />}
-      {isEmpty && <EmptyMessage title={t('analysis.empty')} detail={t('analysis.emptyDetail')} onPractice={onBack} />}
+      {isEmpty && <EmptyMessage title={t('analysis.empty')} detail={t('analysis.emptyDetail')} onPractice={onBack} art="stats" />}
       {stats && !isEmpty && (
         <HoverTips>
           <div

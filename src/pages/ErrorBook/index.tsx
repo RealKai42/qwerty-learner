@@ -229,7 +229,7 @@ export default function ErrorBook() {
           }}
         />
         {groupedRecords?.length === 0 && (
-          <EmptyMessage title={t('errorBook.empty')} detail={t('errorBook.emptyDetail')} onPractice={onBack} />
+          <EmptyMessage title={t('errorBook.empty')} detail={t('errorBook.emptyDetail')} onPractice={onBack} art="errors" />
         )}
         {renderRecords.length > 0 && (
           // The key returns to the top when the page changes.
