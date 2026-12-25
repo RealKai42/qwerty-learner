@@ -81,6 +81,49 @@ const mistype = async (page: Page, word: string) => {
   await page.waitForTimeout(1200)
 }
 
+test('a finished article invites to donate, but not again after a refresh', async ({ page }) => {
+  await open(page)
+  // As much practice as five chapters, of another article on another day.
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('ArticleDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('records', 'readwrite')
+          for (let i = 0; i < 100; i += 1) {
+            const timeStamp = Math.floor(Date.now() / 1000) - 86_400
+            const typed = { mode: 'copy', timeStamp, time: 9000, correctCount: 60, wrongCount: 0, mistakes: [] }
+            transaction.objectStore('records').add({ id: `0-${i}`, article: 'other', round: 'other', line: i, ...typed })
+          }
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+  )
+  await openArticle(page)
+  await type(page, FOX)
+  const heading = page.getByRole('heading', { name: '一篇文章，从头打到尾' })
+  await expect(heading).toBeVisible()
+  await expect(page.getByText('8 句，都是你敲出来的。')).toBeVisible()
+  await page.keyboard.press('Enter')
+  await page.waitForTimeout(500)
+  await expect(heading).toBeVisible()
+  await page.keyboard.press('Escape')
+  // Escape only closes the invitation, not the results.
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(results(page)).toContainText('整篇打完了')
+
+  // Even when the days would allow another one.
+  await page.evaluate(() => localStorage.removeItem('donation'))
+  await page.reload()
+  await expect(results(page)).toContainText('整篇打完了')
+  // Longer than the results stay alone.
+  await page.waitForTimeout(4000)
+  await expect(heading).toBeHidden()
+})
+
 test.describe('the library', () => {
   test('an article is typed from the first sentence to the results', async ({ page }) => {
     await open(page)

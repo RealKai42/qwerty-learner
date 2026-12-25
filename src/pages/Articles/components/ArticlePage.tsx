@@ -31,6 +31,7 @@ import ArticleEditor, { readEditDraft, saveEditDraft } from './ArticleEditor'
 import ArticlePractice from './ArticlePractice'
 import ArticleResults from './ArticleResults'
 import Notice from './Notice'
+import { useArticleInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import { PageLoading } from '@/components/PageShell'
@@ -99,6 +100,8 @@ export default function ArticlePage({ id }: { id: string }) {
   const [index, setIndex] = useState(0)
   /** The results for the page of results, which can be of a round that is over. */
   const [shown, setShown] = useState<{ round: string; results: Results }>()
+  /** The round that has ended in this visit. A refresh of its results is no reason to invite. */
+  const [endedRound, setEndedRound] = useState<string>()
   const goToRef = useRef<(index: number) => void>()
 
   /** Stays at this article, in the same place of the history. */
@@ -115,6 +118,7 @@ export default function ArticlePage({ id }: { id: string }) {
     setRest(undefined)
     setRound({ progress: end.progress, results: isOver ? NO_RESULTS : results })
     setShown({ round: progress.round, results })
+    setEndedRound(progress.round)
     show({ outcome: end.outcome })
   }
 
@@ -175,6 +179,8 @@ export default function ArticlePage({ id }: { id: string }) {
 
   const isTyping = status === 'ready' && !!article && !!round && !isEditing && (!outcome || !!exercise) && !needsKeyboard
   const isResult = !!outcome && !exercise && !isEditing
+  const isJustFinished = isResult && outcome.kind === 'finished' && outcome.round === endedRound && shown?.round === endedRound
+  useArticleInvite(isJustFinished && article ? { article, results: shown.results } : undefined)
   // The editor has an Esc of its own.
   useLeaveOnEscape(() => !isEditing && leave())
   const stopRef = useRef(readAloud.stop)

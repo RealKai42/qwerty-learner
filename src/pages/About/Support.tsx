@@ -1,6 +1,8 @@
 import { AMOUNTS, DonationDialog, donationDialogAtom } from '@/components/Donation'
 import type { Amount } from '@/components/Donation'
 import { townPage } from '@/components/Donation/art/dialog.js'
+import { TEXT_LINK } from '@/components/ui/styles'
+import { useIsPhoneWidth } from '@/hooks/useIsPhoneWidth'
 import { isOpenDarkModeAtom } from '@/store'
 import { useAtomValue, useSetAtom } from 'jotai'
 import type { PropsWithChildren } from 'react'
@@ -63,6 +65,21 @@ export function SupportLink({ children }: PropsWithChildren) {
       onClick={() => openDonation()}
     >
       {children}
+    </button>
+  )
+}
+
+/** For the top of the page on a phone, where the amounts are many screens down. */
+export function SupportHeaderButton() {
+  const openDonation = useOpenDonation()
+  if (!useIsPhoneWidth()) return null
+  return (
+    <button
+      type="button"
+      className={`h-11 whitespace-nowrap px-1 text-[15px] font-medium text-gray-700 dark:text-gray-200 ${TEXT_LINK}`}
+      onClick={() => openDonation()}
+    >
+      支持我们
     </button>
   )
 }
