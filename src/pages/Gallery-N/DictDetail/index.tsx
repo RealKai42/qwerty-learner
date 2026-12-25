@@ -7,6 +7,7 @@ import { getStartOfNextVolume, useDictPlace } from '../hooks/useDictPlace'
 import useErrorWordData from '../hooks/useErrorWords'
 import useOpenChapter from '../hooks/useOpenChapter'
 import { getNeighbor } from '../shelves'
+import PracticedWords from './PracticedWords'
 import { DialogTitle } from '@/components/ui/dialog'
 import { GHOST_BUTTON, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
@@ -123,6 +124,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
         {[getOwnDescription(dict), t('gallery.words', { words: dict.length, chapters: dict.chapterCount })].filter(Boolean).join(' · ')}
       </p>
       <FirstWords dictionary={dict} />
+      <PracticedWords dictionary={dict} />
       <div className="mb-3.5 mt-4 flex items-center justify-between gap-3">
         <ToggleGroup
           type="single"

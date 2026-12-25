@@ -37,4 +37,15 @@ const readJson = (file) => JSON.parse(fs.readFileSync(path.join(root, file), 'ut
 /** The words of a dictionary. */
 const readWords = (url) => readJson(path.join('public', url))
 
-module.exports = { listDictionaries, readJson, readWords }
+/** Runs a file of src/resources that imports only types. */
+const loadResource = (name) => {
+  const resource = fs.readFileSync(path.join(root, 'src', 'resources', name), 'utf-8')
+  const compiled = { exports: {} }
+  new Function('module', 'exports', ts.transpile(resource, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 }))(
+    compiled,
+    compiled.exports,
+  )
+  return compiled.exports
+}
+
+module.exports = { listDictionaries, loadResource, readJson, readWords }

@@ -559,6 +559,8 @@
     "startAgain": "再练一遍",
     "finished": "练完了",
     "words": "{{words}} 词，{{chapters}} 章",
+    "practicedWords": "你练过其中 {{done}} 个词，还有 {{rest}} 个没练过",
+    "allPracticed": "这些词你都练过",
     "firstWords": "开头几个词：",
     "next": {
       "volume": "下一册 {{name}}",
@@ -1223,6 +1225,8 @@
     "goOn": "接着打",
     "own": "我贴的",
     "showAll": "全部 {{total}} 篇",
+    "picks": "练过的词，在这些文章里",
+    "practicedWords": "{{total}} 个练过的词：{{words}}",
     "library": "文章库",
     "kind": "题材",
     "kinds": {

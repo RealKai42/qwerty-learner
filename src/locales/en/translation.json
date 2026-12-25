@@ -559,6 +559,8 @@
     "startAgain": "Practice again",
     "finished": "Finished",
     "words": "Words: {{words}}, chapters: {{chapters}}",
+    "practicedWords": "You have practiced {{done}} of these words, {{rest}} are left",
+    "allPracticed": "You have practiced all of these words",
     "firstWords": "First words: ",
     "next": {
       "volume": "Next: {{name}}",
@@ -1223,6 +1225,8 @@
     "goOn": "Go on",
     "own": "Pasted",
     "showAll": "Show all {{total}}",
+    "picks": "Articles with words you have practiced",
+    "practicedWords": "{{total}} practiced words: {{words}}",
     "library": "Library",
     "kind": "Kind",
     "kinds": {

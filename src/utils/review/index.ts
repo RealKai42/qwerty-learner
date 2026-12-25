@@ -73,6 +73,12 @@ export function resetSchedule() {
   schedule = createSchedule()
 }
 
+/** Every word that the user has practiced in any dictionary of the language, as the dictionary spells it now. */
+export async function readPracticedWords(language: LanguageType): Promise<Set<string>> {
+  const { words } = await getSchedule()
+  return new Set(Array.from(words.values()).flatMap((item) => (item.language === language ? [item.word] : [])))
+}
+
 type SavedReview = {
   day: number
   /** The words of the last review of today, for each language. */
