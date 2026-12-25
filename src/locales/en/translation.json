@@ -966,16 +966,12 @@
     }
   },
   "wordList": {
-    "total": "{{total}} words",
-    "progress": "{{total}} words, {{practiced}} practiced",
-    "practiced": "Practiced",
+    "place": "Word {{number}} of {{total}}",
+    "placeWithMistakes": "Word {{number}} of {{total}}, {{wrong}} with mistakes",
+    "oftenWrong": "Often wrong: {{wrong}} of the last {{total}} times",
+    "wrongLetters": "Mistake at letter {{numbers}}",
     "loading": "The words are still loading",
     "playWord": "Play the sound of word {{number}}",
-    "coverWords": "Cover words",
-    "showWords": "Show words",
-    "coverMeanings": "Cover meanings",
-    "showMeanings": "Show meanings",
-    "showWord": "Show word {{number}}",
-    "showMeaning": "Show the meaning of word {{number}}"
+    "showWord": "Show word {{number}}"
   }
 }

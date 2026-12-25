@@ -966,16 +966,12 @@
     }
   },
   "wordList": {
-    "total": "共 {{total}} 词",
-    "progress": "共 {{total}} 词，练了 {{practiced}} 个",
-    "practiced": "练过了",
+    "place": "第 {{number}} 个，共 {{total}} 个",
+    "placeWithMistakes": "第 {{number}} 个，共 {{total}} 个，错了 {{wrong}} 个",
+    "oftenWrong": "之前常打错，最近 {{total}} 次错 {{wrong}} 次",
+    "wrongLetters": "打错了第 {{numbers}} 个字母",
     "loading": "单词还在加载",
     "playWord": "播放第 {{number}} 个词的发音",
-    "coverWords": "遮住单词",
-    "showWords": "显示单词",
-    "coverMeanings": "遮住释义",
-    "showMeanings": "显示释义",
-    "showWord": "显示第 {{number}} 个单词",
-    "showMeaning": "显示第 {{number}} 个词的释义"
+    "showWord": "显示第 {{number}} 个单词"
   }
 }

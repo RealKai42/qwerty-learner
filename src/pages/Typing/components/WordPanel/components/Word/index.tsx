@@ -52,6 +52,9 @@ import { useImmer } from 'use-immer'
 /** How long a finished word waits for its pronunciation to end, on top of the pause, in milliseconds. */
 const MAX_SOUND_WAIT = 3000
 
+/** After a mistake, the fingers go on with the word for a moment. A longer break between two keys ends that, in milliseconds. */
+const MAX_RUN_ON_GAP = 350
+
 /** Sentences longer than this use smaller letters, so that they stay within a few lines. */
 const LONG_TEXT_LENGTH = 40
 
@@ -383,7 +386,19 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     [guardImeNoise, isIgnoreCase, showImeTipForAWhile, updateInput, wordState.displayWord, wordState.inputWord.length],
   )
 
+  const lastKeyTimeRef = useRef(0)
+  /** Set from a mistake to the first break. The keys until then were meant for the letters after the mistake. */
+  const isRunningOnRef = useRef(false)
+  useLayoutEffect(() => {
+    isRunningOnRef.current = false
+  }, [word])
+
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
+    if (action.type === 'add') {
+      const now = Date.now()
+      if (now - lastKeyTimeRef.current > MAX_RUN_ON_GAP) isRunningOnRef.current = false
+      lastKeyTimeRef.current = now
+    }
     const startLetter = startLetterRef.current
     startLetterRef.current = undefined
     if (action.type === 'add' && startLetter !== undefined && action.value === startLetter) {
@@ -554,6 +569,14 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     } else {
       // 出错时
       playBeepSound()
+      // A left out letter makes the next ones wrong too, and only the first of them is the mistake. When the word starts over,
+      // the letters that were on their way are wrong from its first letter on.
+      // Romaji can be longer or shorter than in the dictionary up to here, and is the same from here on.
+      const wrongLetter =
+        hasMistakeBefore || isRunningOnRef.current || (wordState.hasMadeInputWrong && !canCorrectInput && inputLength === 1)
+          ? undefined
+          : inputLength - 1 + getHeadword(word, currentLanguage === 'romaji' && isKunreiShikiEnabled).length - wordState.displayWord.length
+      isRunningOnRef.current = !canCorrectInput
       setWordState((state) => {
         state.letterStates[inputLength - 1] = 'wrong'
         state.hasMadeInputWrong = true
@@ -572,7 +595,10 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         }
 
         // Only the new mistake: the chapter adds it to the ones it already has.
-        dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: { [inputLength - 1]: [inputChar] } } })
+        dispatch({
+          type: TypingStateActionType.REPORT_WRONG_WORD,
+          payload: { letterMistake: { [inputLength - 1]: [inputChar] }, wrongLetter },
+        })
       })
 
       if (currentChapter === 0 && wordIndex === 0 && wordState.wrongCount >= 3) {

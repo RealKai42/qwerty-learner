@@ -1,16 +1,17 @@
 import { NotationText } from '../WordPanel/components/Word/Notation'
+import type { OftenWrong } from './useOftenWrong'
 import { WordBookButton, useWordSource } from '@/components/WordBookButton'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { ICON_BUTTON } from '@/components/ui/styles'
-import { currentDictInfoAtom, phoneticConfigAtom } from '@/store'
+import { currentDictInfoAtom, isKunreiShikiEnabledAtom, phoneticConfigAtom } from '@/store'
 import type { LanguageType, Word, WordWithIndex } from '@/typings'
 import { useToggleWordBook } from '@/utils/db/word-book'
+import { hepburnToKunreiShiki } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
 import { forwardRef, memo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconCheck from '~icons/tabler/check'
 
 /** Dictionaries with more meanings than this for a word have no line for each of them. */
 const MAX_MEANING_LINES = 3
@@ -31,16 +32,17 @@ type WordRowProps = {
   /** The meaning is under the word, and not beside it. */
   isStacked: boolean
   isCurrent: boolean
-  isPracticed: boolean
-  wrongCount: number
+  /** It went wrong in this practice. */
+  isWrong: boolean
+  wrongLetters?: number[]
+  oftenWrong?: OftenWrong
   isSaved: boolean
   isWordCovered: boolean
-  isMeaningCovered: boolean
   onShowWord: (word: WordWithIndex) => void
 }
 
 const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
-  { word, index, gridTemplateColumns, isStacked, isCurrent, isPracticed, wrongCount, isSaved, isWordCovered, isMeaningCovered, onShowWord },
+  { word, index, gridTemplateColumns, isStacked, isCurrent, isWrong, wrongLetters, oftenWrong, isSaved, isWordCovered, onShowWord },
   ref,
 ) {
   const { t } = useTranslation()
@@ -49,6 +51,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
   const [sound, setSound] = useState<'none' | 'loaded' | 'playing'>('none')
   const { language } = useAtomValue(currentDictInfoAtom)
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
+  const isKunreiShiki = useAtomValue(isKunreiShikiEnabledAtom)
 
   const toggle = useToggleWordBook(word, useWordSource(word))
 
@@ -64,7 +67,10 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
   const writtenWord = getWrittenWord(word, language)
   const isNotation = writtenWord !== word.name
   const phonetic = phoneticConfig.isOpen && (phoneticConfig.type === 'uk' ? word.ukphone : phoneticConfig.type === 'us' && word.usphone)
-  const reading = isNotation ? word.name : phonetic && phonetic.trim() && `[${phonetic.trim()}]`
+  const typedWord = (
+    <TypedWord text={language === 'romaji' && isKunreiShiki ? hepburnToKunreiShiki(word.name) : word.name} wrongLetters={wrongLetters} />
+  )
+  const reading = isNotation ? typedWord : phonetic && phonetic.trim() && `[${phonetic.trim()}]`
 
   return (
     <li
@@ -79,11 +85,12 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       onClick={handlePlay}
     >
       <div
-        className={`flex h-6 select-none items-center justify-center text-xs tabular-nums ${
+        className={`relative flex h-6 select-none items-center justify-center text-xs tabular-nums ${
           isCurrent ? 'font-semibold text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
         }`}
       >
-        {isPracticed && !isCurrent ? <IconCheck aria-label={t('wordList.practiced')} className="h-4 w-4" /> : index + 1}
+        {index + 1}
+        {isWrong && <span className="absolute -left-1.5 h-1.5 w-1.5 rounded-full bg-red-500 dark:bg-red-400" />}
       </div>
       <div className={isStacked ? 'flex min-w-0 flex-col gap-0.5' : 'contents'}>
         <Cell
@@ -94,22 +101,18 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
         >
           <div className={isStacked ? 'flex items-baseline gap-2.5' : ''}>
             <p className="break-words font-mono text-[17px] leading-6 text-gray-900 dark:text-gray-50">
-              {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : writtenWord}
+              {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : typedWord}
             </p>
             {reading && <p className="break-words text-[13px] leading-5 text-gray-500 dark:text-gray-400">{reading}</p>}
           </div>
         </Cell>
         <div className="min-w-0">
-          <Cell isCurrent={isCurrent} isCovered={isMeaningCovered} label={t('wordList.showMeaning', { number: index + 1 })}>
-            <div className="break-words text-sm leading-[22px] text-gray-600 dark:text-gray-300">
-              {!isStacked && word.trans.length <= MAX_MEANING_LINES
-                ? word.trans.map((line, i) => <p key={i}>{line}</p>)
-                : word.trans.join('；')}
-            </div>
-          </Cell>
-          {wrongCount > 0 && (
-            <p className="text-xs leading-5 text-red-600 dark:text-red-400">{t('errorBook.mistakeCount', { count: wrongCount })}</p>
-          )}
+          <div className="break-words text-sm leading-[22px] text-gray-600 dark:text-gray-300">
+            {!isStacked && word.trans.length <= MAX_MEANING_LINES
+              ? word.trans.map((line, i) => <p key={i}>{line}</p>)
+              : word.trans.join('；')}
+          </div>
+          {oftenWrong && <p className="text-xs leading-5 text-gray-500 dark:text-gray-400">{t('wordList.oftenWrong', oftenWrong)}</p>}
         </div>
       </div>
       <div className="-mx-1 -my-1 flex">
@@ -134,14 +137,33 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
   )
 })
 
+/** The word with the letters that went wrong in red. */
+function TypedWord({ text, wrongLetters = [] }: { text: string; wrongLetters?: number[] }) {
+  const { t } = useTranslation()
+  if (wrongLetters.length === 0) return <>{text}</>
+  const numbers = [...wrongLetters].sort((a, b) => a - b).map((index) => index + 1)
+  return (
+    <>
+      {text.split('').map((letter, index) =>
+        wrongLetters.includes(index) ? (
+          <span key={index} className={`font-bold text-red-600 dark:text-red-400 ${letter === ' ' ? 'underline' : ''}`}>
+            {letter}
+          </span>
+        ) : (
+          letter
+        ),
+      )}
+      <span className="sr-only">{t('wordList.wrongLetters', { numbers: numbers.join(', ') })}</span>
+    </>
+  )
+}
+
 type CellProps = { isCurrent: boolean; isCovered: boolean; label: string; onShow?: () => void; children: ReactNode }
 
-/** A covered cell keeps its size, so that the list does not move. A click shows this one. */
+/** A covered word keeps its size, so that the list does not move. A click shows it. */
 function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
   const [isShown, setIsShown] = useState(false)
   const cellRef = useRef<HTMLDivElement>(null)
-  // The next time that the column is covered, all of it is.
-  if (!isCovered && isShown) setIsShown(false)
 
   const isHidden = isCovered && !isShown
   return (

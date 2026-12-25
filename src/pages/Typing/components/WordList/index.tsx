@@ -2,9 +2,10 @@ import { markShown } from '../../shownWords'
 import { TypingContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import SkippedNote from '../SkippedNote'
 import WordRow, { getWrittenWord } from './WordRow'
+import { useOftenWrong } from './useOftenWrong'
 import Drawer from '@/components/Drawer'
 import { SidebarButton } from '@/components/PracticeSidebar'
-import { ICON_BUTTON, TOOL_ON } from '@/components/ui/styles'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { activeDictationConfigAtom, currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
@@ -17,8 +18,6 @@ import { useAtomValue } from 'jotai'
 import type { RefObject } from 'react'
 import { useContext, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconEye from '~icons/tabler/eye'
-import IconEyeOff from '~icons/tabler/eye-off'
 import ListIcon from '~icons/tabler/list'
 import IconX from '~icons/tabler/x'
 
@@ -97,11 +96,10 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
 
   // In dictation, the list must not give away the words that are still to come.
   const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
-  const [coveredWords, setCoveredWords] = useState<'none' | 'unpracticed' | 'all'>(isDictation ? 'unpracticed' : 'none')
-  const [areMeaningsCovered, setAreMeaningsCovered] = useState(false)
+  const oftenWrong = useOftenWrong(state.chapterData, language)
 
   const isPracticed = (index: number) => index !== currentIndex && userInputLogs[index]?.correctCount > 0
-  const practicedCount = words.filter((_, index) => isPracticed(index)).length
+  const wrongCount = userInputLogs.filter((log) => log.wrongCount > 0).length
 
   // The words that are on show at once were typed already, but going back to one is not typing it from memory.
   useEffect(() => {
@@ -116,23 +114,23 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
   const listRef = useRef<HTMLDivElement>(null)
   const isEmpty = words.length === 0
   const wasEmptyRef = useRef(isEmpty)
+  const centeredTopRef = useRef<number>()
   // The list opens at the current word. A layout effect is too early: the dialog is not on the page yet, and has no size.
   useEffect(() => {
     const list = listRef.current
     const row = focusRef.current
     if (!list || !row) return
+    // The notes about earlier mistakes can come late. Someone who scrolled in the meantime stays there.
+    if (centeredTopRef.current !== undefined && Math.abs(list.scrollTop - centeredTopRef.current) > 1) return
     const listBox = list.getBoundingClientRect()
     const rowBox = row.getBoundingClientRect()
     list.scrollTop += rowBox.top + rowBox.height / 2 - (listBox.top + listBox.height / 2)
+    centeredTopRef.current = list.scrollTop
     // The words came after the list had opened, and the focus went away with the message.
     if (wasEmptyRef.current) row.focus({ preventScroll: true })
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isEmpty])
+  }, [isEmpty, oftenWrong])
 
-  const showAllWords = () => {
-    if (isDictation) markShown(words, state.practiceId)
-    setCoveredWords('none')
-  }
   const onShowWord = useStableCallback((word: WordWithIndex) => {
     if (isDictation) markShown([word], state.practiceId)
   })
@@ -171,34 +169,20 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
   return (
     <>
       <div className="-mt-1.5 flex flex-wrap gap-x-3 px-5 text-sm text-gray-500 dark:text-gray-400">
-        <span>{t(practicedCount > 0 ? 'wordList.progress' : 'wordList.total', { total: words.length, practiced: practicedCount })}</span>
+        <span>
+          {t(wrongCount > 0 ? 'wordList.placeWithMistakes' : 'wordList.place', {
+            number: currentIndex + 1,
+            total: words.length,
+            wrong: wrongCount,
+          })}
+        </span>
         {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
       </div>
       <div
-        className={`mx-3 shrink-0 gap-x-3 border-b border-gray-200 px-2 pb-1.5 pt-3 dark:border-gray-700 ${
-          isStacked ? 'flex pl-11' : 'grid'
-        }`}
-        style={{ gridTemplateColumns }}
+        ref={listRef}
+        onClickCapture={keepFocus}
+        className="mt-3 min-h-0 flex-1 overflow-y-auto border-t border-gray-200 px-3 py-1.5 dark:border-gray-700"
       >
-        <CoverButton
-          isCovered={coveredWords !== 'none'}
-          text={t(coveredWords === 'none' ? 'wordList.coverWords' : 'wordList.showWords')}
-          onClick={() => {
-            coveredWords === 'none' ? setCoveredWords('all') : showAllWords()
-            focusList()
-          }}
-          className="col-start-2"
-        />
-        <CoverButton
-          isCovered={areMeaningsCovered}
-          text={t(areMeaningsCovered ? 'wordList.showMeanings' : 'wordList.coverMeanings')}
-          onClick={() => {
-            setAreMeaningsCovered(!areMeaningsCovered)
-            focusList()
-          }}
-        />
-      </div>
-      <div ref={listRef} onClickCapture={keepFocus} className="min-h-0 flex-1 overflow-y-auto px-3 py-1.5">
         <ol className="grid" style={{ gridTemplateColumns: '100%' }}>
           {words.map((word, index) => (
             <WordRow
@@ -209,11 +193,11 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
               gridTemplateColumns={gridTemplateColumns}
               isStacked={isStacked}
               isCurrent={currentIndex === index}
-              isPracticed={isPracticed(index)}
-              wrongCount={userInputLogs[index]?.wrongCount ?? 0}
+              isWrong={userInputLogs[index]?.wrongCount > 0}
+              wrongLetters={userInputLogs[index]?.wrongLetters}
+              oftenWrong={oftenWrong.get(word.name)}
               isSaved={savedWords.has(word)}
-              isWordCovered={coveredWords === 'all' || (coveredWords === 'unpracticed' && !isPracticed(index))}
-              isMeaningCovered={areMeaningsCovered}
+              isWordCovered={isDictation && !isPracticed(index)}
               onShowWord={onShowWord}
             />
           ))}
@@ -227,22 +211,4 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
 function getWidth(words: string[]) {
   const widths = words.map((word) => Array.from(word).reduce((width, char) => width + (char > '\u2e7f' ? 17 : 10.3), 0))
   return Math.ceil(Math.max(0, ...widths)) + 6
-}
-
-type CoverButtonProps = { isCovered: boolean; text: string; onClick: () => void; className?: string }
-
-function CoverButton({ isCovered, text, onClick, className = '' }: CoverButtonProps) {
-  const Icon = isCovered ? IconEye : IconEyeOff
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={`-ml-1.5 flex h-7 w-fit items-center gap-1 whitespace-nowrap rounded-md px-1.5 text-[13px] transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-700 ${
-        isCovered ? TOOL_ON : 'text-gray-500 dark:text-gray-400'
-      } ${className}`}
-    >
-      <Icon className="h-4 w-4" />
-      {text}
-    </button>
-  )
 }
