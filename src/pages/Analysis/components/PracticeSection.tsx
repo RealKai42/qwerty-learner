@@ -52,6 +52,7 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
   return (
     <Section
       id="stats-practice"
+      share="days"
       title={t('analysis.practice.title', { total: formatNumber(days.size) })}
       note={`${t('analysis.practice.note', { date: formatDay(first, today) })}${
         recentCount > 0 ? t('analysis.practice.recent', { days: recentCount }) : ''

@@ -1,7 +1,8 @@
 import { formatDay, formatPercent, formatSeconds } from '../format'
 import { getMonthNames } from '../monthNames'
 import type { Stats } from '../stats/collect'
-import { PAUSE_FACTOR, getAccuracy, getHesitantWords, getPairs, getSpeed, getTrend } from '../stats/summarize'
+import { isPause } from '../stats/levels'
+import { getAccuracy, getHesitantWords, getPairs, getSpeed, getTrend } from '../stats/summarize'
 import Bars from './Bars'
 import LineChart from './LineChart'
 import { Columns, Figure, Section } from './Section'
@@ -35,13 +36,13 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
         </Figure>
       )}
       {words.length > 0 && (
-        <Figure title={t('analysis.pauses.title')} note={t('analysis.pauses.note')}>
+        <Figure title={t('analysis.pauses.title')} note={t('analysis.pauses.note')} share="pauses">
           <ul className="text-[22px] leading-10 text-gray-900 dark:text-gray-100">
             {words.map(({ word, times, usual, longest }) => (
               <li key={word} data-tip={`${word}\n${t('analysis.pauses.tip', { time: formatSeconds(longest) })}`}>
                 {Array.from(word).map((letter, i) => (
                   <span key={i}>
-                    {i > 0 && times[i - 1] > 400 && times[i - 1] > usual * PAUSE_FACTOR && (
+                    {i > 0 && isPause(times[i - 1], usual) && (
                       <span
                         className="mx-1 inline-block h-[3px] rounded align-middle"
                         style={{ width: Math.min(times[i - 1] / 14, 80), background: 'var(--accent)' }}
@@ -88,6 +89,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
       title={
         isFaster ? t('analysis.speed.faster', { value: recentSpeed - firstSpeed }) : t('analysis.speed.recent', { value: recentSpeed })
       }
+      share="speed"
       note={`${t('analysis.speed.change', { weeks: length, first: firstSpeed, recent: recentSpeed })}${t('analysis.speed.note')}`}
     >
       <Columns>

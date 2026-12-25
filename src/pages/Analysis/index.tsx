@@ -1,27 +1,35 @@
 import ArticlesSection from './components/ArticlesSection'
 import HoverTips from './components/HoverTips'
-import KeyboardSection, { hasKeyboardStats } from './components/KeyboardSection'
+import KeyboardSection from './components/KeyboardSection'
 import PracticeSection from './components/PracticeSection'
 import SentencesSection from './components/SentencesSection'
 import SpeedSection from './components/SpeedSection'
 import WordsSection from './components/WordsSection'
 import { useStats } from './hooks/useStats'
 import styles from './index.module.css'
+import StatsShareDialog from './share/StatsShareDialog'
+import { getPosters } from './share/getPosters'
+import type { PosterKind } from './share/posters'
+import { ShareContext } from './share/shareContext'
+import { hasKeyboardStats } from './stats/summarize'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useScrollMemory } from '@/hooks/usePageMemory'
 import { isOpenDarkModeAtom } from '@/store'
+import { recordShareAction } from '@/utils'
 import { toDay } from '@/utils/review/schedule'
 import { useSetAtom } from 'jotai'
-import { useState } from 'react'
+import { useCallback, useMemo, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
+import IconShare from '~icons/tabler/share-2'
 
 const GROUPS = ['words', 'sentences', 'articles', 'practice', 'speed', 'keyboard'] as const
 
 export default function Analysis() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const setIsOpenDarkMode = useSetAtom(isOpenDarkModeAtom)
   const stats = useStats()
   const [today] = useState(() => toDay(new Date()))
@@ -30,6 +38,18 @@ export default function Analysis() {
   const scrollRef = useScrollMemory<HTMLDivElement>('analysis')
   useHotkeys('ctrl+d', () => setIsOpenDarkMode((old) => !old), { enableOnFormTags: true, preventDefault: true })
   useLeaveOnEscape(onBack)
+
+  const [sharing, setSharing] = useState<{ kind: PosterKind; dictId?: string }>()
+  const sharedDict = sharing?.dictId
+  const posters = useMemo(
+    () => (stats && stats.days.size > 0 ? getPosters(stats, today, t, i18n.language, sharedDict) : []),
+    [stats, today, t, i18n.language, sharedDict],
+  )
+  const openShare = useCallback((kind: PosterKind, dictId?: string) => {
+    recordShareAction('open', `stats-${kind}`)
+    setSharing({ kind, dictId })
+  }, [])
+  const share = useMemo(() => ({ kinds: new Set(posters.map(({ kind }) => kind)), open: openShare }), [posters, openShare])
 
   const showGroup = (group: string) => {
     const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
@@ -53,18 +73,26 @@ export default function Analysis() {
       actions={
         stats &&
         !isEmpty && (
-          <nav aria-label={t('analysis.title')} className="flex">
-            {groups.map((group) => (
-              <button
-                key={group}
-                type="button"
-                onClick={() => showGroup(group)}
-                className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-300 dark:hover:bg-gray-800"
-              >
-                {t(`analysis.groups.${group}`)}
+          <>
+            <nav aria-label={t('analysis.title')} className="flex">
+              {groups.map((group) => (
+                <button
+                  key={group}
+                  type="button"
+                  onClick={() => showGroup(group)}
+                  className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  {t(`analysis.groups.${group}`)}
+                </button>
+              ))}
+            </nav>
+            {posters.length > 0 && (
+              <button type="button" className={`ml-1 gap-1.5 !px-3 ${OUTLINE_BUTTON}`} onClick={() => openShare(posters[0].kind)}>
+                <IconShare className="h-4 w-4" />
+                {t('analysis.share.button')}
               </button>
-            ))}
-          </nav>
+            )}
+          </>
         )
       }
       onClose={onBack}
@@ -81,21 +109,24 @@ export default function Analysis() {
       {stats === null && <EmptyMessage title={t('errorBook.loadFailed')} detail={t('analysis.loadFailedDetail')} />}
       {isEmpty && <EmptyMessage title={t('analysis.empty')} detail={t('analysis.emptyDetail')} onPractice={onBack} art="stats" />}
       {stats && !isEmpty && (
-        <HoverTips>
-          <div
-            ref={scrollRef}
-            tabIndex={-1}
-            className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
-          >
-            {has.words && <WordsSection stats={stats} today={today} />}
-            {has.sentences && <SentencesSection texts={stats.texts} />}
-            {has.articles && <ArticlesSection texts={stats.texts} today={today} />}
-            <PracticeSection stats={stats} today={today} />
-            <SpeedSection stats={stats} today={today} />
-            <KeyboardSection stats={stats} />
-          </div>
-        </HoverTips>
+        <ShareContext.Provider value={share}>
+          <HoverTips>
+            <div
+              ref={scrollRef}
+              tabIndex={-1}
+              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
+            >
+              {has.words && <WordsSection stats={stats} today={today} />}
+              {has.sentences && <SentencesSection texts={stats.texts} />}
+              {has.articles && <ArticlesSection texts={stats.texts} today={today} />}
+              <PracticeSection stats={stats} today={today} />
+              <SpeedSection stats={stats} today={today} />
+              <KeyboardSection stats={stats} />
+            </div>
+          </HoverTips>
+        </ShareContext.Provider>
       )}
+      {sharing && <StatsShareDialog posters={posters} initialKind={sharing.kind} onClose={() => setSharing(undefined)} />}
     </PageFrame>
   )
 }
