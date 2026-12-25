@@ -1027,6 +1027,10 @@ test.describe('what is saved', () => {
     const articlesIn = async () => ((await backupsIn(page))[0]?.backup as Saved | undefined)?.articles
     await expect.poll(async () => (await articlesIn())?.records.length).toBe(4)
     expect((await articlesIn())?.texts).toHaveLength(1)
+    // How each word was typed is in the file too.
+    const keysIn = async () => ((await articlesIn())?.records as { keys?: unknown[] }[]).map(({ keys }) => keys?.length ?? 0)
+    const keys = await keysIn()
+    expect(keys.every((length) => length > 0)).toBe(true)
     await closeData(page)
 
     // One more sentence follows into the file when the tab is left.
@@ -1054,6 +1058,12 @@ test.describe('what is saved', () => {
     await expect(own(page)).toContainText('第 2 / 4 句')
     // The new file of this browser has them too, and the old one is as it was.
     await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => (backup as Saved).articles?.records.length)).toEqual([5, 5])
+    const files = await backupsIn(page)
+    const lengths = files.map(({ backup }) =>
+      ((backup as Saved).articles?.records as { keys?: unknown[] }[]).map(({ keys }) => keys?.length ?? 0).sort(),
+    )
+    expect(lengths[0].every((length) => length > 0)).toBe(true)
+    expect(lengths[1]).toEqual(lengths[0])
   })
 
   test('a backup brings the articles to another computer, and the merge can be undone', async ({ page, browser }) => {
