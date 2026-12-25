@@ -228,7 +228,9 @@ export default function ErrorBook() {
             setCurrentPage(1)
           }}
         />
-        {groupedRecords?.length === 0 && <EmptyMessage title={t('errorBook.empty')} detail={t('errorBook.emptyDetail')} />}
+        {groupedRecords?.length === 0 && (
+          <EmptyMessage title={t('errorBook.empty')} detail={t('errorBook.emptyDetail')} onPractice={onBack} />
+        )}
         {renderRecords.length > 0 && (
           // The key returns to the top when the page changes.
           <ul

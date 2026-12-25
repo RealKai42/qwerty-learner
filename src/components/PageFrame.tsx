@@ -1,4 +1,4 @@
-import { ICON_BUTTON } from '@/components/ui/styles'
+import { ICON_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -41,11 +41,24 @@ export default function PageFrame({ title, meta, actions, onClose, children }: P
   )
 }
 
-export function EmptyMessage({ title, detail }: { title: string; detail: string }) {
+type EmptyMessageProps = {
+  title: string
+  detail: string
+  /** With it, the page offers the way to the practice that fills it. */
+  onPractice?: () => void
+}
+
+export function EmptyMessage({ title, detail, onPractice }: EmptyMessageProps) {
+  const { t } = useTranslation()
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
       <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{title}</p>
       <p className="text-sm text-gray-500 dark:text-gray-400">{detail}</p>
+      {onPractice && (
+        <button type="button" onClick={onPractice} className={`mt-3 ${SECONDARY_BUTTON}`}>
+          {t('common.goPractice')}
+        </button>
+      )}
     </div>
   )
 }
