@@ -238,8 +238,8 @@
       "adj. 在线的，网上的",
       "adv. 在网上"
     ],
-    "usphone": "ˈɑːnˈlaɪn",
-    "ukphone": "ɒnˈlaɪn"
+    "usphone": "ˌɑːnˈlaɪn",
+    "ukphone": "ˌɒnˈlaɪn"
   },
   {
     "name": "mum",
@@ -932,7 +932,9 @@
   {
     "name": "outside",
     "trans": [
-      "adv. 在外面；在室外"
+      "prep. 在……外面",
+      "adv. 在外面",
+      "adj. 外面的"
     ],
     "usphone": "ˌaʊtˈsaɪd",
     "ukphone": "ˌaʊtˈsaɪd"
@@ -3111,7 +3113,8 @@
   {
     "name": "kick",
     "trans": [
-      "v. 踢；蹬"
+      "v. 踢；蹬",
+      "n. 踢"
     ],
     "usphone": "kɪk",
     "ukphone": "kɪk"
