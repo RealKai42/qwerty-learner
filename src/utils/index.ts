@@ -113,7 +113,8 @@ export function splitChapters(chapters: DictionaryChapter[]): DictionarySection[
 }
 
 export function getChapterName(dictionary: Pick<Dictionary, 'sections'>, index: number): string {
-  return dictionary.sections?.[index]?.name ?? i18n.t('chapter.name', { number: index + 1 })
+  // A chapter of the user's own dictionary can have an empty name.
+  return dictionary.sections?.[index]?.name || i18n.t('chapter.name', { number: index + 1 })
 }
 
 export function toFixedNumber(number: number, fractionDigits: number) {

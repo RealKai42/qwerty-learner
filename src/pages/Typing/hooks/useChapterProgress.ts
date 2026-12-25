@@ -1,8 +1,11 @@
-import type { TypingState } from '../store/type'
+import { initialUserInputLog } from '../store'
+import type { ChapterStats, TypingState } from '../store/type'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import { keepChapterPlace, readChapterPlace, removeChapterPlace } from '@/store/chapterPlaces'
 import { readStoredValue } from '@/store/readStoredValue'
 import type { ChapterProgress, WordWithIndex } from '@/typings'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
+import { getCurrentName } from '@/utils/renamedWords'
 import { useAtom, useAtomValue } from 'jotai'
 import { useCallback, useEffect, useRef } from 'react'
 
@@ -12,12 +15,62 @@ function toOrder(words: WordWithIndex[], order: number[]): WordWithIndex[] | nul
   return isValid ? order.map((i) => words[i]) : null
 }
 
+type SavedChapter = {
+  /** The words in their saved order. */
+  words: WordWithIndex[]
+  /** The word to continue from. */
+  index: number
+  stats?: ChapterStats
+  /** The user has added or removed words since. */
+  isChanged?: boolean
+}
+
+/**
+ * The saved progress in a chapter of the user's own dictionary, which may have other words by now. The removed ones
+ * are left out, and the new ones come last.
+ */
+function toChangedChapter(progress: ChapterProgress, chapterWords: WordWithIndex[], words: WordWithIndex[]): SavedChapter | null {
+  const { dictId, order, index, stats } = progress
+  if (!Array.isArray(progress.names)) return null
+  const names = progress.names.map((name) => getCurrentName(dictId, name))
+  const wordOf = new Map(chapterWords.map((word) => [word.name, word]))
+  // The places in the saved order whose words are still there.
+  const kept = order.flatMap((i, place) => {
+    const word = wordOf.get(names[i])
+    return word ? [{ word, place }] : []
+  })
+  const oldNames = new Set(names)
+  const added = words.filter(({ name }) => !oldNames.has(name))
+  const newWords = [...kept.map(({ word }) => word), ...added]
+  if (new Set(newWords).size !== newWords.length) return null
+
+  // When only the words after this one were removed, the last one is typed again, and the chapter can be finished.
+  const newIndex = Math.min(kept.filter(({ place }) => place < index).length, newWords.length - 1)
+  if (newIndex <= 0) return null
+
+  const logs = stats?.userInputLogs.length === order.length ? stats.userInputLogs : undefined
+  return {
+    words: newWords,
+    index: newIndex,
+    // What was typed of the removed words still counts, as the time does.
+    stats: stats &&
+      logs && {
+        ...stats,
+        userInputLogs: newWords.map((_, i) => ({
+          ...structuredClone(i < kept.length ? logs[kept[i].place] : initialUserInputLog),
+          index: i,
+        })),
+      },
+    isChanged: true,
+  }
+}
+
 /**
  * Remember the word the user stopped at, so that a refresh continues the chapter.
  * The order of the words is saved too, because a shuffled chapter would come back in another order,
  * and a chapter without the known words would come back without the ones marked since.
  */
-export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingState) {
+export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWithIndex[], state: TypingState) {
   const dictId = useAtomValue(currentDictIdAtom)
   const chapter = useAtomValue(currentChapterAtom)
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
@@ -38,6 +91,7 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
         index,
         order: practiceWords.map((word) => word.index),
         chapterLength: chapterWords.length,
+        ...(isCustomDictId(dictId) && { names: chapterWords.map(({ name }) => name) }),
         stats: { wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds, time: state.timerData.time },
       })
     } else {
@@ -69,12 +123,12 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
   }, [isTyping, isReviewMode, dictId, chapter, setProgress])
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
-  return useCallback(() => {
+  return useCallback((): SavedChapter | null => {
     if (isReviewMode) {
       // The review saves its own place. One from an older version has no order, and goes on in the order of its list.
       const { index = 0, order } = reviewRecord ?? {}
-      const words = order?.length === chapterWords.length ? toOrder(chapterWords, order) : chapterWords
-      return index > 0 && words && index in words ? { words, index, stats: undefined } : null
+      const reviewWords = order?.length === chapterWords.length ? toOrder(chapterWords, order) : chapterWords
+      return index > 0 && reviewWords && index in reviewWords ? { words: reviewWords, index } : null
     }
 
     // Read localStorage: the words are set up before the atom has loaded it, and another tab may have saved since.
@@ -83,8 +137,14 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
     if (!progress) return null
 
     const { order, index, stats } = progress
-    const words = (progress.chapterLength ?? order.length) === chapterWords.length ? toOrder(chapterWords, order) : null
-    if (!words || !(index in words)) return null
-    return { words, index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
-  }, [isReviewMode, reviewRecord, dictId, chapter, chapterWords])
+    if (isCustomDictId(dictId) && progress.names) {
+      const isSame =
+        progress.names.length === chapterWords.length &&
+        chapterWords.every(({ name }, i) => name === getCurrentName(dictId, progress.names?.[i] ?? ''))
+      if (!isSame) return toChangedChapter(progress, chapterWords, words)
+    }
+    const savedWords = (progress.chapterLength ?? order.length) === chapterWords.length ? toOrder(chapterWords, order) : null
+    if (!savedWords || !(index in savedWords)) return null
+    return { words: savedWords, index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
+  }, [isReviewMode, reviewRecord, dictId, chapter, words, chapterWords])
 }

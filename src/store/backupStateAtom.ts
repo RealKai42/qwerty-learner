@@ -100,13 +100,14 @@ export function readSettings(): BackupState['settings'] {
 function toProgress(value: unknown, dictId: string): ChapterProgress | null {
   if (!isObject(value) || value.dictId !== dictId || !isIndex(value.chapter) || !isIndex(value.index)) return null
   if (!Array.isArray(value.order) || !value.order.every(isIndex)) return null
-  const { stats, ...progress } = value
+  const { stats, names, ...progress } = value
   const hasStats =
     isObject(stats) &&
     ['wordCount', 'correctCount', 'wrongCount', 'time'].every((name) => typeof stats[name] === 'number') &&
     Array.isArray(stats.userInputLogs) &&
     stats.userInputLogs.every((log) => isObject(log) && isIndex(log.index) && isObject(log.LetterMistakes))
-  return (hasStats ? value : progress) as ChapterProgress
+  const hasNames = Array.isArray(names) && names.every((name) => typeof name === 'string')
+  return { ...progress, ...(hasNames && { names }), ...(hasStats && { stats }) } as ChapterProgress
 }
 
 /** The places and settings of a backup file, without the parts that are broken or not known here. */
