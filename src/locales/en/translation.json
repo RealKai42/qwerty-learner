@@ -291,7 +291,9 @@
       "fewMistakesNote": "A letter with 3 or more mistakes will be marked here.",
       "tip": "{{total}} times in your words\nAbout {{rate}} wrong, usually {{time}}",
       "rare": "Not typed often enough yet",
-      "wordsOnly": " Only from the word practice: sentences and texts do not record which key was wrong."
+      "withTexts": " Words typed from sight in sentences and texts count too.",
+      "textsSince": " Words typed from sight in sentences and texts count too, except those from before this was recorded.",
+      "textsLater": " Only from the word practice so far. Sentences and texts count from the next practice on."
     },
     "mixUps": {
       "title": "Keys you mix up",

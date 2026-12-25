@@ -1,7 +1,7 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
-import type { SentenceMistake, SentenceMode } from './sentences'
-import { isMistakeList, isSentenceMode } from './sentences'
+import type { SentenceMistake, SentenceMode, WordKeys } from './sentences'
+import { isMistakeList, isSentenceMode, withValidKeys, withoutKeys } from './sentences'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -74,6 +74,8 @@ export interface IArticleRecord {
   correctCount: number
   wrongCount: number
   mistakes: SentenceMistake[]
+  /** One for each word that was typed. */
+  keys?: WordKeys[]
 }
 
 /** A database of its own, for the same reason as the word book: older versions could not open a newer RecordDB. */
@@ -141,7 +143,7 @@ const readUnsavedCopy = (): Change[] => {
     const saved: unknown = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? '[]')
     if (!Array.isArray(saved)) return []
     return saved.flatMap((row: unknown): Change[] =>
-      isRecordRow(row) ? [toChange('records', row)] : isProgressRow(row) ? [toChange('progress', row)] : [],
+      isRecordRow(row) ? [toChange('records', withValidKeys(row))] : isProgressRow(row) ? [toChange('progress', row)] : [],
     )
   } catch {
     return []
@@ -152,7 +154,9 @@ const readUnsavedCopy = (): Change[] => {
 function updateUnsavedCopy({ added = [], removed = [] }: { added?: Change[]; removed?: Change[] }) {
   try {
     const others = readUnsavedCopy().filter((change) => ![...added, ...removed].some((other) => isSameRow(change, other)))
-    const rows = [...others, ...added].flatMap(({ table, row }) => (row && (table === 'records' || table === 'progress') ? row : []))
+    const rows = [...others, ...added].flatMap(({ table, row }) =>
+      row && table === 'records' ? withoutKeys(row) : row && table === 'progress' ? row : [],
+    )
     if (rows.length > 0) localStorage.setItem(UNSAVED_KEY, JSON.stringify(rows))
     else localStorage.removeItem(UNSAVED_KEY)
   } catch {
@@ -377,7 +381,8 @@ export function parseArticles(value: unknown): ArticleBackup {
   ) {
     throw new Error('The backup has a broken article')
   }
-  return value as ArticleBackup
+  const backup = value as ArticleBackup
+  return { ...backup, records: backup.records.map(withValidKeys) }
 }
 
 async function findMissing<T extends { id: string }>(table: Table<unknown, string>, rows: T[]): Promise<T[]> {

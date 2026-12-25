@@ -75,12 +75,12 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
     props.onEnterLine(indexes[line])
   }
 
-  const onLineTyped = (line: number, { correctCount, wrongCount, time, mistakes }: LineResult) => {
+  const onLineTyped = (line: number, { correctCount, wrongCount, time, mistakes, keys }: LineResult) => {
     setTyped((old) => new Set(old).add(line))
     playCorrectSound()
     voice.onLineTyped(line)
     tabStorage.write(DRAFT_KEY, undefined)
-    props.onLineTyped(indexes[line], { correctCount, wrongCount, time, mistakes })
+    props.onLineTyped(indexes[line], { correctCount, wrongCount, time, mistakes, keys })
   }
 
   // The typer keeps the first functions it gets, so they look up the latest ones.

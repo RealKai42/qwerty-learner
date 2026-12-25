@@ -1,6 +1,7 @@
 import type { ErrorHandleType } from '@/typings'
 import { straightenQuotes, withoutAccent } from '@/utils'
-import type { SentenceMistake, SentenceMode } from '@/utils/db/sentences'
+import type { LetterMistakes } from '@/utils/db/record'
+import type { SentenceMistake, SentenceMode, WordKeys } from '@/utils/db/sentences'
 
 export type TyperSettings = {
   /** 'clear' starts the word over after a mistake. 'continue' marks the letter, and the user goes on or corrects it. */
@@ -38,6 +39,10 @@ export type TyperWord = {
   position: number
   marks: (Mark | undefined)[]
   mistakeCount: number
+  /** The keys that were wrong, by the place of the right character. */
+  wrongKeys: LetterMistakes
+  /** The characters that are typed, in their order, each with the time since the key before it. */
+  typed: { position: number; gap: number }[]
   isPeeked: boolean
   isFinished: boolean
   isBlank: boolean
@@ -56,10 +61,15 @@ export type LineResult = {
   mistakes: SentenceMistake[]
   /** The time for each letter of each word, to find those that took long. */
   words: { word: string; time: number }[]
+  /** What the statistics need about the keys. */
+  keys: WordKeys[]
 }
 
 /** The mistakes in a sentence that is not finished, kept over a refresh. */
-export type LineDraft = { wrongCount: number; words: { index: number; mistakeCount: number; isPeeked: boolean }[] }
+export type LineDraft = {
+  wrongCount: number
+  words: { index: number; mistakeCount: number; isPeeked: boolean; wrongKeys?: LetterMistakes }[]
+}
 
 type TyperEvents = {
   onKey?: (isRight: boolean) => void
@@ -92,6 +102,26 @@ const isLetter = (character: string) => /[a-z0-9]/i.test(withoutAccent(character
 /** English keyboards have no key for é. */
 const toKey = (character: string) => straightenQuotes(withoutAccent(character))
 
+/** A draft comes from the storage, where anything can be. */
+const isLetterMistakes = (value: unknown): value is LetterMistakes =>
+  typeof value === 'object' &&
+  value !== null &&
+  Object.values(value).every((keys) => Array.isArray(keys) && keys.every((key) => typeof key === 'string'))
+
+/** The keys of a typed word, by the characters that were typed and not by those of the text. */
+function toWordKeys({ characters, typed, wrongKeys }: TyperWord, isHidden: boolean): WordKeys {
+  const mistakes: LetterMistakes = {}
+  typed.forEach(({ position }, index) => {
+    if (wrongKeys[position]?.length) mistakes[index] = wrongKeys[position]
+  })
+  return {
+    word: typed.map(({ position }) => toKey(characters[position])).join(''),
+    timing: typed.slice(1).map(({ gap }) => Math.round(Math.min(gap, MAX_WORD_GAP))),
+    ...(Object.keys(mistakes).length > 0 && { mistakes }),
+    ...(isHidden && { isHidden: true as const }),
+  }
+}
+
 /** What happens with each key, without a page around it. The words tell when they change. */
 export class SentenceTyper {
   readonly words: TyperWord[]
@@ -102,6 +132,7 @@ export class SentenceTyper {
   private readonly lines: { correctCount: number; wrongCount: number; time: number; isTyped: boolean }[]
   private readonly listeners = new Set<() => void>()
   private lastKeyTime = 0
+  private lastGap = 0
   /** The usual time between two keys. */
   private rhythm = 150
   private leftover: { until: number; max: number; rest: string } | undefined
@@ -130,6 +161,8 @@ export class SentenceTyper {
             position: 0,
             marks: [],
             mistakeCount: 0,
+            wrongKeys: {},
+            typed: [],
             isPeeked: false,
             isFinished: false,
             isBlank: blanks.includes(characters.slice(start, end).join('').toLowerCase()),
@@ -175,8 +208,13 @@ export class SentenceTyper {
   }
 
   isHidden(word: TyperWord): boolean {
+    return !word.isFinished && this.isCovered(word)
+  }
+
+  /** Whether the way to type hides the word, typed or not. */
+  private isCovered(word: TyperWord): boolean {
     const hides = this.hides[word.line]
-    return !word.isFinished && (hides === 'all' || (hides === 'blanks' && word.isBlank))
+    return hides === 'all' || (hides === 'blanks' && word.isBlank)
   }
 
   /** How many letters of a hidden word are in view: after some mistakes, or while the user peeks. */
@@ -199,8 +237,11 @@ export class SentenceTyper {
   restoreDraft(line: number, draft: LineDraft) {
     const words = this.words.filter((word) => word.line === line)
     this.lines[line].wrongCount = draft.wrongCount
-    draft.words.forEach(({ index, mistakeCount, isPeeked }) => {
-      if (words[index]) Object.assign(words[index], { mistakeCount, isPeeked, version: words[index].version + 1 })
+    draft.words.forEach(({ index, mistakeCount, isPeeked, wrongKeys }) => {
+      const word = words[index]
+      if (!word) return
+      Object.assign(word, { mistakeCount, isPeeked, version: word.version + 1 })
+      if (isLetterMistakes(wrongKeys)) word.wrongKeys = wrongKeys
     })
     this.notify()
   }
@@ -211,6 +252,7 @@ export class SentenceTyper {
     const now = performance.now()
     const gap = now - this.lastKeyTime
     this.lastKeyTime = now
+    this.lastGap = gap
     if (gap < 600) this.rhythm = this.rhythm * 0.8 + gap * 0.2
     if (this.isLeftover(character, gap, now)) return
 
@@ -260,6 +302,7 @@ export class SentenceTyper {
     }
     if (isWholeWord) word.position = 0
     word.marks.length = word.position
+    word.typed = word.typed.filter(({ position }) => position < word.position)
     word.version++
     this.notify()
   }
@@ -284,9 +327,9 @@ export class SentenceTyper {
     const from = this.line
     this.words.forEach((word) => {
       if (word.line !== line && word.line !== from) return
-      Object.assign(word, { position: 0, marks: [], isFinished: false, time: 0, version: word.version + 1 })
+      Object.assign(word, { position: 0, marks: [], typed: [], isFinished: false, time: 0, version: word.version + 1 })
       // Typed once more, the sentence counts anew. Until then, its mistakes stay.
-      if (word.line === line && this.lines[line].isTyped) Object.assign(word, { mistakeCount: 0, isPeeked: false })
+      if (word.line === line && this.lines[line].isTyped) Object.assign(word, { mistakeCount: 0, wrongKeys: {}, isPeeked: false })
     })
     if (this.lines[line].isTyped) this.lines[line] = { correctCount: 0, wrongCount: 0, time: 0, isTyped: false }
     this.current = start
@@ -338,6 +381,7 @@ export class SentenceTyper {
     const isStart = word.position === 0
     const wasComplete = this.isComplete(word)
     for (let i = word.position; i <= position; i++) word.marks[i] = 'right'
+    word.typed.push({ position, gap: this.lastGap })
     word.position = position + 1
     word.version++
     if (isStart) this.events.onStartWord?.(word)
@@ -367,6 +411,7 @@ export class SentenceTyper {
         .filter(({ mistakeCount, isPeeked }) => mistakeCount > 0 || isPeeked)
         .map((word) => ({ word: SentenceTyper.coreOf(word), count: word.mistakeCount, ...(word.isPeeked && { isPeeked: true }) })),
       words: words.map((word) => ({ word: SentenceTyper.coreOf(word), time: word.time })),
+      keys: words.filter(({ typed }) => typed.length > 0).map((word) => toWordKeys(word, this.isCovered(word))),
     })
   }
 
@@ -413,6 +458,8 @@ export class SentenceTyper {
   private miss(word: TyperWord, character: string, now: number) {
     this.countKey(false)
     word.mistakeCount++
+    // A space too early is not a key next to the right one. The word counts as wrong all the same.
+    if (character !== ' ') word.wrongKeys[word.position] = [...(word.wrongKeys[word.position] ?? []), character]
     if (word.mistakeCount >= MISTAKES_TO_SHOW && this.isHidden(word)) word.isPeeked = true
     this.reportDraft()
 
@@ -423,6 +470,7 @@ export class SentenceTyper {
       }
       const isStart = word.position === 0
       word.marks[word.position] = { typed: character }
+      word.typed.push({ position: word.position, gap: this.lastGap })
       word.position++
       word.version++
       if (isStart) this.events.onStartWord?.(word)
@@ -452,7 +500,7 @@ export class SentenceTyper {
     if (!this.clearTimer) return
     window.clearTimeout(this.clearTimer)
     this.clearTimer = 0
-    Object.assign(this.word, { position: 0, marks: [], version: this.word.version + 1 })
+    Object.assign(this.word, { position: 0, marks: [], typed: [], version: this.word.version + 1 })
     this.notify()
   }
 
@@ -478,7 +526,12 @@ export class SentenceTyper {
     if (this.lines[line].isTyped) return
     const words = this.words
       .filter((word) => word.line === line)
-      .map(({ mistakeCount, isPeeked }, index) => ({ index, mistakeCount, isPeeked }))
+      .map(({ mistakeCount, isPeeked, wrongKeys }, index) => ({
+        index,
+        mistakeCount,
+        isPeeked,
+        ...(Object.keys(wrongKeys).length > 0 && { wrongKeys }),
+      }))
       .filter(({ mistakeCount, isPeeked }) => mistakeCount > 0 || isPeeked)
     this.events.onMistake?.(line, { wrongCount: this.lines[line].wrongCount, words })
   }

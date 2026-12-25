@@ -1,5 +1,6 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
+import type { LetterMistakes } from './record'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -12,6 +13,21 @@ export type SentenceMistake = {
   count: number
   /** Whether the user looked at the word while it was hidden. */
   isPeeked?: boolean
+}
+
+/**
+ * The keys of one word of a sentence, in the form of the word records, for the statistics of keys and fingers.
+ * Records from before 2026-12 have none.
+ */
+export type WordKeys = {
+  /** The characters that were typed, so without the punctuation that the user left out. */
+  word: string
+  /** The time before each character after the first one, in milliseconds. */
+  timing: number[]
+  /** The wrong keys, by the place of the right one in `word`. */
+  mistakes?: LetterMistakes
+  /** The word was not in view. A mistake there is not a slip of the finger, and a pause is time to remember. */
+  isHidden?: true
 }
 
 /** One typed sentence. Records are only added, never changed, so that two devices or tabs cannot disagree about one. */
@@ -30,6 +46,8 @@ export interface ISentenceRecord {
   correctCount: number
   wrongCount: number
   mistakes: SentenceMistake[]
+  /** One for each word that was typed. */
+  keys?: WordKeys[]
   /** The user went on without typing it. */
   isSkipped?: boolean
 }
@@ -37,6 +55,32 @@ export interface ISentenceRecord {
 const isCount = (value: unknown) => typeof value === 'number' && Number.isFinite(value) && value >= 0
 const isMistake = (value: Partial<SentenceMistake> | null) => typeof value?.word === 'string' && isCount(value.count)
 export const isMistakeList = (value: unknown): value is SentenceMistake[] => Array.isArray(value) && value.every(isMistake)
+const isWordKeys = (value: Partial<WordKeys> | null) =>
+  typeof value === 'object' &&
+  value !== null &&
+  typeof value.word === 'string' &&
+  Array.isArray(value.timing) &&
+  value.timing.every(isCount) &&
+  (value.mistakes === undefined ||
+    (typeof value.mistakes === 'object' &&
+      value.mistakes !== null &&
+      Object.values(value.mistakes).every((keys) => Array.isArray(keys) && keys.every((key) => typeof key === 'string'))))
+
+/** The keys are an extra. Without them, or with broken ones from a file, the record itself is as good as before. */
+export function withValidKeys<T extends { keys?: unknown }>(record: T): T {
+  if (record.keys === undefined || (Array.isArray(record.keys) && record.keys.every(isWordKeys))) return record
+  const rest = { ...record }
+  delete rest.keys
+  return rest
+}
+
+/** The copy in the storage is for the result. The keys would fill it much sooner. */
+export function withoutKeys<T extends { keys?: unknown }>(record: T): T {
+  const rest = { ...record }
+  delete rest.keys
+  return rest
+}
+
 export const isSentenceMode = (value: unknown): value is SentenceMode => MODES.includes(value)
 
 /** Whether a value from a backup can be saved and read again. */
@@ -75,7 +119,7 @@ let unsaved: ISentenceRecord[] = readUnsaved()
 function readUnsaved(): ISentenceRecord[] {
   try {
     const saved = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? '[]')
-    return Array.isArray(saved) ? saved.filter(isSentenceRecord) : []
+    return Array.isArray(saved) ? saved.filter(isSentenceRecord).map(withValidKeys) : []
   } catch {
     return []
   }
@@ -85,7 +129,7 @@ function readUnsaved(): ISentenceRecord[] {
 function updateUnsavedCopy({ added = [], removed = [] }: { added?: ISentenceRecord[]; removed?: ISentenceRecord[] }) {
   const ids = new Set([...added, ...removed].map(({ id }) => id))
   try {
-    const records = [...readUnsaved().filter(({ id }) => !ids.has(id)), ...added]
+    const records = [...readUnsaved().filter(({ id }) => !ids.has(id)), ...added.map(withoutKeys)]
     if (records.length > 0) localStorage.setItem(UNSAVED_KEY, JSON.stringify(records))
     else localStorage.removeItem(UNSAVED_KEY)
   } catch {
@@ -141,7 +185,7 @@ export async function readSentences(): Promise<ISentenceRecord[]> {
 export function parseSentences(records: unknown): ISentenceRecord[] {
   if (records === undefined) return []
   if (!Array.isArray(records) || !records.every(isSentenceRecord)) throw new Error('The backup has a broken sentence')
-  return records
+  return records.map(withValidKeys)
 }
 
 /** The records that are not here yet. */

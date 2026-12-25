@@ -4,7 +4,7 @@ import { GROUP_LENGTH } from '@/pages/Sentence/session'
 import { libraryArticles } from '@/resources/articles'
 import type { IArticleProgress, IArticleRecord } from '@/utils/db/articles'
 import { readAllProgress, readArticleRecords, readArticleTexts } from '@/utils/db/articles'
-import type { ISentenceRecord, SentenceMistake, SentenceMode } from '@/utils/db/sentences'
+import type { ISentenceRecord, SentenceMistake, SentenceMode, WordKeys } from '@/utils/db/sentences'
 import { readAllSentences } from '@/utils/db/sentences'
 import { toDay } from '@/utils/review/schedule'
 import { getDueSentences, toHistory } from '@/utils/review/sentences'
@@ -44,6 +44,9 @@ export type ArticleStats = {
 export type TroubleWord = { word: string; count: number; isPeeked: boolean }
 
 export type TextStats = {
+  /** Whether some typed sentences have their keys, and whether some have none, as the first ones. */
+  hasKeys: boolean
+  hasNoKeys: boolean
   /** In the order in which they were practiced first. */
   sentences: SentenceItem[]
   /** How many sentences are due for a review. */
@@ -95,13 +98,20 @@ type DayContext = {
   getDay: (day: number) => DayStats
   hours: number[][]
   weeks: Map<number, KeyTotals>
+  /** For the statistics of keys and fingers. */
+  addKeys: (keys: WordKeys[]) => void
 }
 
 /** What every typed sentence adds, of a dictionary or of an article. Returns the day. */
 function addTyped(
-  { getDay, hours, weeks }: DayContext,
-  record: Pick<ISentenceRecord, 'timeStamp' | 'time' | 'correctCount' | 'wrongCount' | 'mistakes' | 'mode'>,
+  stats: TextStats,
+  { getDay, hours, weeks, addKeys: addWordKeys }: DayContext,
+  record: Pick<ISentenceRecord, 'timeStamp' | 'time' | 'correctCount' | 'wrongCount' | 'mistakes' | 'mode' | 'keys'>,
 ) {
+  if (record.keys) {
+    stats.hasKeys = true
+    addWordKeys(record.keys)
+  } else stats.hasNoKeys = true
   const time = new Date(record.timeStamp * 1000)
   const day = toDay(time)
   const dayStats = getDay(day)
@@ -137,7 +147,7 @@ function collectSentences(stats: TextStats, context: DayContext, records: ISente
   withTime(records).forEach((record) => {
     const { word, dict, mode, isSkipped } = record
     if (isSkipped) return
-    const { day, dayStats } = addTyped(context, record)
+    const { day, dayStats } = addTyped(stats, context, record)
     dayStats.sentences.add(word)
     addKeys(stats.sentenceTotals, record)
     if (mode === 'copy') addKeys(stats.sentenceCopy, record)
@@ -180,7 +190,7 @@ function collectArticles(
   /** The last record of each sentence in each round of each article. */
   const rounds = new Map<string, Map<string, Map<number, IArticleRecord>>>()
   withTime(records).forEach((record) => {
-    const { dayStats } = addTyped(context, record)
+    const { dayStats } = addTyped(stats, context, record)
     dayStats.articles.set(record.article, (dayStats.articles.get(record.article) ?? 0) + 1)
     addKeys(stats.articleTotals, record)
     if (record.mode === 'copy') addKeys(stats.articleCopy, record)
@@ -246,6 +256,8 @@ export async function collectTexts(context: Omit<DayContext, 'weeks'>): Promise<
     articleTotals: createTotals(),
     articleCopy: createTotals(),
     weeks: new Map(),
+    hasKeys: false,
+    hasNoKeys: false,
   }
   const [sentences, records, progress, texts] = await Promise.all([
     readAllSentences(),

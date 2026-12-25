@@ -4,7 +4,8 @@ import { collectTexts } from './collectTexts'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
-import type { IChapterRecord, IWordRecord } from '@/utils/db/record'
+import type { IChapterRecord, IWordRecord, LetterMistakes } from '@/utils/db/record'
+import type { WordKeys } from '@/utils/db/sentences'
 import { getCurrentName } from '@/utils/renamedWords'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { addRecord, correctTime, getScheduleKey, toDay } from '@/utils/review/schedule'
@@ -126,11 +127,10 @@ const getDay = (stats: Stats, day: number) => getOrCreate(stats.days, day, creat
 const isLetter = (letter: string | undefined): letter is string =>
   letter !== undefined && letter >= 'a' && letter <= 'z' && letter.length === 1
 
-function addKeys(stats: Stats, { word, timing, mistakes }: IWordRecord) {
+function addKeys(stats: Stats, { word, timing, mistakes }: Pick<IWordRecord, 'word' | 'timing' | 'mistakes'>) {
   const letters = word.toLowerCase()
   // A skipped word has fewer times than letters. Romaji can be typed in another spelling than the recorded one.
   const isComplete = timing.length === letters.length - 1
-  stats.letterCount += isComplete ? letters.length : timing.length
 
   for (let i = 0; i < letters.length; i++) {
     const letter = letters[i]
@@ -158,6 +158,26 @@ function addKeys(stats: Stats, { word, timing, mistakes }: IWordRecord) {
     rhythm.count += 1
     timing.forEach((time, i) => (rhythm.sums[i] += Math.min(time, MAX_LETTER_TIME)))
   }
+}
+
+/**
+ * The words of a sentence that the user could see, typed as the words of a dictionary are. A hidden word is left out:
+ * a mistake there is a gap in the memory, and a pause is time to think.
+ */
+function addTextKeys(stats: Stats, keys: WordKeys[]) {
+  keys.forEach(({ word, timing, mistakes, isHidden }) => {
+    if (isHidden || !Array.isArray(timing) || timing.length !== word.length - 1) return
+    // "(well," is the word "well". The keys around it have no finger in these statistics.
+    const letters = Array.from(word.toLowerCase(), isLetter)
+    const start = letters.indexOf(true)
+    const end = letters.lastIndexOf(true) + 1
+    if (start < 0) return
+    const ofLetters: LetterMistakes = {}
+    Object.entries(mistakes ?? {}).forEach(([index, wrongKeys]) => {
+      if (+index >= start && +index < end) ofLetters[+index - start] = wrongKeys
+    })
+    addKeys(stats, { word: word.slice(start, end), timing: timing.slice(start, end - 1), mistakes: ofLetters })
+  })
 }
 
 /** One broken record must not hide all others. The app has always saved every field, but an import can bring anything. */
@@ -199,6 +219,8 @@ class WordCollector {
     stats.hours[getWeekday(day)][time.getHours()] += word.length
     // The times and mistakes belong to the letters that were typed, so to the spelling in the record.
     addKeys(stats, record)
+    // A skipped word has fewer times than letters.
+    stats.letterCount += record.timing.length === record.word.length - 1 ? record.word.length : record.timing.length
 
     const week = getMonday(day)
     if (this.week !== undefined && week > this.week) this.finishWeek()
@@ -279,6 +301,10 @@ export async function collectStats(): Promise<Stats> {
     lastChapterTime = correctTime(record.timeStamp, lastChapterTime)
     if (lastChapterTime !== undefined) addChapter(stats, { ...record, timeStamp: lastChapterTime })
   })
-  stats.texts = await collectTexts({ getDay: (day) => getDay(stats, day), hours: stats.hours })
+  stats.texts = await collectTexts({
+    getDay: (day) => getDay(stats, day),
+    hours: stats.hours,
+    addKeys: (keys) => addTextKeys(stats, keys),
+  })
   return stats
 }
