@@ -1,0 +1,76 @@
+[
+ [
+  {
+   "en": "The most important thing to cover in a review is the overall design of the CL.",
+   "zh": "评审中最重要的，是看这个改动（CL）的整体设计。"
+  },
+  {
+   "en": "Do the interactions of various pieces of code in the CL make sense?",
+   "zh": "改动里各段代码之间的相互作用合理吗？"
+  },
+  {
+   "en": "Does this change belong in your codebase, or in a library?",
+   "zh": "这个改动应该放在你的代码库里，还是放在一个库里？"
+  },
+  {
+   "en": "Does it integrate well with the rest of your system?",
+   "zh": "它和系统的其余部分结合得好吗？"
+  },
+  {
+   "en": "Is now a good time to add this functionality?",
+   "zh": "现在是加这个功能的好时机吗？"
+  }
+ ],
+ [
+  {
+   "en": "Is the CL more complex than it should be?",
+   "zh": "这个改动是不是比它应有的更复杂？"
+  },
+  {
+   "en": "Check this at every level of the CL - are individual lines too complex?",
+   "zh": "在改动的每个层面都检查一下：单独的每一行是不是太复杂？"
+  },
+  {
+   "en": "Are functions too complex?",
+   "zh": "函数是不是太复杂？"
+  },
+  {
+   "en": "Are classes too complex?",
+   "zh": "类是不是太复杂？"
+  },
+  {
+   "en": "\"Too complex\" usually means \"can't be understood quickly by code readers.\"",
+   "zh": "“太复杂”通常是指“读代码的人没法很快看懂”。"
+  },
+  {
+   "en": "It can also mean \"developers are likely to introduce bugs when they try to call or modify this code.\"",
+   "zh": "也可以是指“开发者以后调用或修改这段代码时，很可能引入缺陷”。"
+  }
+ ],
+ [
+  {
+   "en": "A particular type of complexity is over-engineering, where developers have made the code more generic than it needs to be,",
+   "zh": "有一种特别的复杂叫过度设计：开发者把代码写得比需要的更通用，"
+  },
+  {
+   "en": "or added functionality that isn't presently needed by the system.",
+   "zh": "或者加上了系统眼下并不需要的功能。"
+  },
+  {
+   "en": "Reviewers should be especially vigilant about over-engineering.",
+   "zh": "评审者应该对过度设计格外警惕。"
+  },
+  {
+   "en": "Encourage developers to solve the problem they know needs to be solved now,",
+   "zh": "要鼓励开发者解决他们知道现在就得解决的问题，"
+  },
+  {
+   "en": "not the problem that the developer speculates might need to be solved in the future.",
+   "zh": "而不是开发者猜想将来可能要解决的问题。"
+  },
+  {
+   "en": "The future problem should be solved once it arrives and you can see its actual shape and requirements in the physical universe.",
+   "zh": "将来的问题，等它真的来了、你能在现实世界里看清它的样子和要求时，再去解决。"
+  }
+ ]
+]

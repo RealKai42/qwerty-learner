@@ -77,7 +77,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#818CF8" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="application-name" content="Qwerty Learner" />
     <meta name="msapplication-TileColor" content="#818CF8" />
     <meta name="msapplication-config" content="/browserconfig.xml" />
@@ -90,8 +90,6 @@
     <meta name="MobileOptimized" content="320" />
     <meta name="referrer" content="origin-when-cross-origin" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="dns-prefetch" href="https://qwerty.kaiyi.cool" />
     <link rel="source" href="https://github.com/RealKai42/qwerty-learner" />
     <link rel="source" href="https://qwerty.kaiyi.cool" />
@@ -194,11 +192,15 @@
           // The browser blocks the storage. The color of the system is still right.
         }
         var isDark = saved === 'true' || (saved !== 'false' && window.matchMedia('(prefers-color-scheme: dark)').matches)
-        if (isDark) document.documentElement.classList.add('dark')
+        if (isDark) {
+          document.documentElement.classList.add('dark')
+          // The bar of the browser, or of the window of the installed app, has the color of the page.
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#191919')
+        }
       })()
     </script>
-    <script type="module" crossorigin src="./assets/index-0d81788d.js"></script>
-    <link rel="stylesheet" href="./assets/index-acc668bc.css">
+    <script type="module" crossorigin src="./assets/index-4ab1ef21.js"></script>
+    <link rel="stylesheet" href="./assets/index-79d30b0e.css">
   </head>
   <body>
     <noscript>
