@@ -554,7 +554,7 @@
       "records": "{{total}} 条",
       "newSavedWords": "生词本会多 {{total}} 词。",
       "newKnownWords": "熟词会多 {{total}} 词。",
-      "newSentences": "句子练习会多 {{total}} 条记录。",
+      "newSentences": "句子和文章的练习会多 {{total}} 条记录。",
       "newArticles": "会多 {{total}} 篇自己贴的文章。",
       "deletedComeBack": "以前删掉的错题或单词，如果备份里还有，也会回来。",
       "takeState": "也换成备份里的设置和正在练的词典",
@@ -562,7 +562,7 @@
       "cancel": "取消",
       "imported": "已合并，多了 {{total}} 条记录。",
       "importedOther": "已合并。",
-      "importedSentences": "句子练习多了 {{total}} 条记录。",
+      "importedSentences": "句子和文章的练习多了 {{total}} 条记录。",
       "importedArticles": "多了 {{total}} 篇自己贴的文章。",
       "nothingNew": "备份里的内容这里都已经有了，没有改变。",
       "undone": "已恢复到合并之前。",
@@ -1004,6 +1004,15 @@
     "fromFileDescription": "以前在设置里存过的备份（.gz 文件）。和现在的记录合在一起，不会丢掉任何一边。",
     "restoreLabel": "从文件夹找回",
     "restoreDescription": "选中以前用来自动保存的文件夹。如果选择窗口已经打开在它里面，看起来是空的也没关系，直接点「选择文件夹」。"
+  },
+  "wordList": {
+    "place": "第 {{number}} 个，共 {{total}} 个",
+    "mistakes": "错了 {{wrong}} 个",
+    "oftenWrong": "之前常打错，最近 {{total}} 次错 {{wrong}} 次",
+    "wrongLetters": "打错了第 {{numbers}} 个字母",
+    "loading": "单词还在加载",
+    "playWord": "播放第 {{number}} 个词的发音",
+    "showWord": "显示第 {{number}} 个单词"
   },
   "article": {
     "intro": "挑一篇，或者贴一段自己想打的英文。",

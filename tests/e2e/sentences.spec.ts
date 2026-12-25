@@ -513,6 +513,22 @@ test.describe('hints', () => {
     await expect(page.getByText(UNREADABLE)).toBeHidden()
   })
 
+  test('a word that could not be loaded is tried again when the network is back', async ({ page }) => {
+    await useVoices(page, [CHINESE_VOICE])
+    let isOffline = true
+    await loseWords(page, () => isOffline)
+    await open(page)
+    await page.waitForTimeout(1200)
+    await type(page, 'I')
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
+    isOffline = false
+    // A failed word is left alone for five seconds.
+    await page.waitForTimeout(5500)
+    expect(await readPlayedWords(page)).toEqual([])
+    await page.keyboard.press('Control+j')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
+  })
+
   test('a voice that comes late does not speak over the words', async ({ page }) => {
     await useVoices(page, [CHINESE_VOICE])
     await open(page)
@@ -1051,7 +1067,7 @@ test.describe('backup', () => {
     const other = await openDevice(browser)
     await openData(other)
     await chooseBackup(other, backup)
-    await expect(other.getByText('句子练习会多 2 条记录')).toBeVisible()
+    await expect(other.getByText('句子和文章的练习会多 2 条记录')).toBeVisible()
     await other.getByRole('button', { name: '取消' }).click()
     await merge(other, backup)
     expect(await readRecords(other)).toEqual(records)

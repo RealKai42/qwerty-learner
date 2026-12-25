@@ -91,7 +91,7 @@ test('the word list opens at the current word', async ({ page }) => {
   for (let i = 0; i < 15; i++) await page.locator('p[title]').last().click()
 
   const firstPlace = page.evaluate(async () => {
-    const readBox = () => document.querySelector('[role="dialog"] .bg-indigo-50')?.getBoundingClientRect()
+    const readBox = () => document.querySelector('[role="dialog"] [aria-current]')?.getBoundingClientRect()
     // The list slides in from the left.
     while ((readBox()?.right ?? 0) <= 0) await new Promise(requestAnimationFrame)
     const { top, bottom } = readBox() as DOMRect

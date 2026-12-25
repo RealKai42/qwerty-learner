@@ -84,7 +84,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SET_IS_SKIP; payload: boolean }
   | { type: TypingStateActionType.SET_IS_TYPING; payload: boolean; key?: string }
   | { type: TypingStateActionType.TOGGLE_IS_TYPING }
-  | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes } }
+  | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes; wrongLetter?: number } }
   | { type: TypingStateActionType.REPORT_CORRECT_WORD }
   | {
       type: TypingStateActionType.NEXT_WORD
@@ -170,6 +170,10 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
       wordLog.wrongCount += 1
       wordLog.LetterMistakes = mergeLetterMistake(wordLog.LetterMistakes, letterMistake)
+      const { wrongLetter } = action.payload
+      if (wrongLetter !== undefined && !wordLog.wrongLetters?.includes(wrongLetter)) {
+        wordLog.wrongLetters = [...(wordLog.wrongLetters ?? []), wrongLetter]
+      }
       break
     }
     case TypingStateActionType.NEXT_WORD: {

@@ -554,7 +554,7 @@
       "records": "{{total}}",
       "newSavedWords": "Adds {{total}} saved words.",
       "newKnownWords": "Adds {{total}} known words.",
-      "newSentences": "Adds {{total}} sentence records.",
+      "newSentences": "Adds {{total}} records of sentences and articles.",
       "newArticles": "Adds {{total}} pasted articles.",
       "deletedComeBack": "Mistakes or words that you have deleted come back if the backup still has them.",
       "takeState": "Also use the settings and the current dictionary of the backup",
@@ -562,7 +562,7 @@
       "cancel": "Cancel",
       "imported": "Merged. {{total}} new records.",
       "importedOther": "Merged.",
-      "importedSentences": "{{total}} new sentence records.",
+      "importedSentences": "{{total}} new records of sentences and articles.",
       "importedArticles": "{{total}} new pasted articles.",
       "nothingNew": "Everything in the backup is already here. Nothing has changed.",
       "undone": "Everything is as it was before the merge.",
@@ -1004,6 +1004,15 @@
     "fromFileDescription": "A backup (.gz file) that you saved in the settings. It is merged with the records here, and nothing is lost on either side.",
     "restoreLabel": "Restore from a folder",
     "restoreDescription": "Choose the folder that you used for auto-save. If the picker opens inside it and it looks empty, just click \"Select Folder\"."
+  },
+  "wordList": {
+    "place": "Word {{number}} of {{total}}",
+    "mistakes": "{{wrong}} with mistakes",
+    "oftenWrong": "Often wrong: {{wrong}} of the last {{total}} times",
+    "wrongLetters": "Mistake at letter {{numbers}}",
+    "loading": "The words are still loading",
+    "playWord": "Play the sound of word {{number}}",
+    "showWord": "Show word {{number}}"
   },
   "article": {
     "intro": "Choose an article, or paste some English of your own.",
