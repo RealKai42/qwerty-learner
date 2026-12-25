@@ -1325,6 +1325,50 @@
       "name": "Ren'ai Grade 8 Vol. 2 (new)",
       "description": "Ren'ai Grade 8 Vol. 2, new edition from spring 2026"
     },
+    "renai-2024-jiu1": {
+      "name": "Ren'ai Grade 9 Vol. 1 (new)",
+      "description": "Ren'ai Grade 9 Vol. 1, new edition from autumn 2026"
+    },
+    "jijiao-2024-qi1": {
+      "name": "Hebei Education (Jijiao) Grade 7 Vol. 1 (new)",
+      "description": "Hebei Education (Jijiao) Grade 7 Vol. 1, new edition from autumn 2024"
+    },
+    "jijiao-2024-qi2": {
+      "name": "Hebei Education (Jijiao) Grade 7 Vol. 2 (new)",
+      "description": "Hebei Education (Jijiao) Grade 7 Vol. 2, new edition from spring 2025"
+    },
+    "jijiao-2024-ba1": {
+      "name": "Hebei Education (Jijiao) Grade 8 Vol. 1 (new)",
+      "description": "Hebei Education (Jijiao) Grade 8 Vol. 1, new edition from autumn 2025"
+    },
+    "jijiao-2024-ba2": {
+      "name": "Hebei Education (Jijiao) Grade 8 Vol. 2 (new)",
+      "description": "Hebei Education (Jijiao) Grade 8 Vol. 2, new edition from spring 2026"
+    },
+    "jijiao-2024-jiu1": {
+      "name": "Hebei Education (Jijiao) Grade 9 Vol. 1 (new)",
+      "description": "Hebei Education (Jijiao) Grade 9 Vol. 1, new edition from autumn 2026"
+    },
+    "bnu-2024-qi1": {
+      "name": "BNUP Grade 7 Vol. 1 (new)",
+      "description": "BNUP Grade 7 Vol. 1, new edition from autumn 2024"
+    },
+    "bnu-2024-qi2": {
+      "name": "BNUP Grade 7 Vol. 2 (new)",
+      "description": "BNUP Grade 7 Vol. 2, new edition from spring 2025"
+    },
+    "bnu-2024-ba1": {
+      "name": "BNUP Grade 8 Vol. 1 (new)",
+      "description": "BNUP Grade 8 Vol. 1, new edition from autumn 2025"
+    },
+    "bnu-2024-ba2": {
+      "name": "BNUP Grade 8 Vol. 2 (new)",
+      "description": "BNUP Grade 8 Vol. 2, new edition from spring 2026"
+    },
+    "bnu-2024-jiu1": {
+      "name": "BNUP Grade 9 Vol. 1 (new)",
+      "description": "BNUP Grade 9 Vol. 1, new edition from autumn 2026"
+    },
     "waiyan2": {
       "name": "FLTRP Grade 7 Vol. 2",
       "description": "FLTRP Grade 7 Vol. 2"
@@ -2118,6 +2162,7 @@
     "人教版 旧版": "PEP, old edition",
     "外研版 旧版": "FLTRP, old edition",
     "冀教版 旧版": "Jijiao, old edition",
+    "冀教版 新教材": "Jijiao, new edition",
     "北师大版 旧版": "BNU, old edition",
     "译林版 新教材": "Yilin, new edition",
     "外研版 新教材": "FLTRP, new edition",
