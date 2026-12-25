@@ -1,6 +1,8 @@
+import ArticlesSection from './components/ArticlesSection'
 import HoverTips from './components/HoverTips'
 import KeyboardSection, { hasKeyboardStats } from './components/KeyboardSection'
 import PracticeSection from './components/PracticeSection'
+import SentencesSection from './components/SentencesSection'
 import SpeedSection from './components/SpeedSection'
 import WordsSection from './components/WordsSection'
 import { useStats } from './hooks/useStats'
@@ -16,7 +18,7 @@ import { useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 
-const GROUPS = ['words', 'practice', 'speed', 'keyboard'] as const
+const GROUPS = ['words', 'sentences', 'articles', 'practice', 'speed', 'keyboard'] as const
 
 export default function Analysis() {
   const { t } = useTranslation()
@@ -34,9 +36,17 @@ export default function Analysis() {
     document.getElementById(`stats-${group}`)?.scrollIntoView({ behavior })
   }
 
-  const isEmpty = stats?.words.length === 0
-  // The keyboard needs some practice first.
-  const groups = GROUPS.filter((group) => group !== 'keyboard' || (stats && hasKeyboardStats(stats)))
+  const has = {
+    words: !!stats && stats.words.length > 0,
+    sentences: !!stats && stats.texts.sentences.length > 0,
+    articles: !!stats && stats.texts.articles.length > 0,
+    practice: true,
+    speed: true,
+    // The keyboard needs some practice first.
+    keyboard: !!stats && hasKeyboardStats(stats),
+  }
+  const isEmpty = !!stats && stats.days.size === 0
+  const groups = GROUPS.filter((group) => has[group])
   return (
     <PageFrame
       title={t('analysis.title')}
@@ -77,7 +87,9 @@ export default function Analysis() {
             tabIndex={-1}
             className={`${styles.page} customized-scrollbar -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
           >
-            <WordsSection stats={stats} today={today} />
+            {has.words && <WordsSection stats={stats} today={today} />}
+            {has.sentences && <SentencesSection texts={stats.texts} />}
+            {has.articles && <ArticlesSection texts={stats.texts} today={today} />}
             <PracticeSection stats={stats} today={today} />
             <SpeedSection stats={stats} today={today} />
             <KeyboardSection stats={stats} />

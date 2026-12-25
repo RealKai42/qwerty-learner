@@ -160,6 +160,7 @@ export const hasKeyboardStats = (stats: Stats) => getKeyStats(stats).size >= MIN
 
 /** Which keys and words need practice. Without enough practice there is nothing to say. */
 export default function KeyboardSection({ stats }: { stats: Stats }) {
+  const hasTexts = stats.texts.sentences.length > 0 || stats.texts.articles.length > 0
   const { t } = useTranslation()
   const [mode, setMode] = useState<Mode>('missRate')
   const { language } = useAtomValue(currentDictInfoAtom)
@@ -194,7 +195,7 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
     <Section
       id="stats-keyboard"
       title={title}
-      note={note}
+      note={`${note}${hasTexts ? t('analysis.keys.wordsOnly') : ''}`}
       actions={
         <Switch
           label={t('analysis.keys.mode')}
