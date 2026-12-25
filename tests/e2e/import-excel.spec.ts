@@ -92,6 +92,22 @@ test('dropping a file anywhere in the window reads it', async ({ page }) => {
   }
 })
 
+test('a file that is dropped while the words are looked through does not open in place of the page', async ({ page }) => {
+  await openImport(page)
+  await list(page).fill('cat 猫')
+  await page.getByRole('button', { name: '下一步' }).click()
+  await expect(list(page)).toBeHidden()
+  // The browser opens the file unless the page has prevented it.
+  const isLeftToBrowser = await page.evaluate(() => {
+    const dataTransfer = new DataTransfer()
+    dataTransfer.items.add(new File(['dog 狗'], 'words.txt'))
+    return ['dragover', 'drop'].map((type) =>
+      document.body.dispatchEvent(new DragEvent(type, { dataTransfer, bubbles: true, cancelable: true })),
+    )
+  })
+  expect(isLeftToBrowser).toEqual([false, false])
+})
+
 test('cells of every kind: parts in colours, readings, dates, numbers and marks that XML does not allow', async ({ page }) => {
   const sheet = `<x:worksheet xmlns:x="main"><x:sheetData>
     <x:row><x:c t="s"><x:v>0</x:v></x:c><x:c t="inlineStr"><x:is><x:t>释义</x:t></x:is></x:c><x:c t="inlineStr"><x:is><x:t>单元</x:t></x:is></x:c></x:row>
