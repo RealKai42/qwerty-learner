@@ -302,9 +302,9 @@ export function parseWordList(text: string): ParsedList {
   // Without a head, a comma parts columns when there is one of phonetics, or an empty one. Else it belongs to the meaning.
   const table = lines.filter((line) => isWithCells(clean(line))).map((line) => toCells(clean(line), separator))
   const width = table[0]?.length ?? 0
-  // The first row with cells can be the head of the table. An AI repeats it above every group.
-  const firstLine = lines.find((line) => clean(line) && (!HEAD.test(clean(line)) || isWithCells(clean(line)))) ?? ''
-  const isHead = isWithCells(clean(firstLine)) && isHeadRow(toCells(clean(firstLine), separator))
+  // The first row with cells can be the head of the table, also below what an AI says first. It repeats it above every group.
+  const firstLine = lines.find((line) => isWithCells(clean(line)) && !isRemark(clean(line))) ?? ''
+  const isHead = !!firstLine && isHeadRow(toCells(clean(firstLine), separator))
   const head = isHead ? clean(firstLine) : undefined
   const headCells = !isHead ? [] : separator === '\t' ? firstLine.split('\t').map(clean) : toCells(clean(firstLine), separator)
   /** The cells under a head that tabs part. Also the empty ones at both ends are cells. */
