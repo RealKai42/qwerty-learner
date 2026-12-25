@@ -1,8 +1,10 @@
-import type { Session } from './session'
+import type { SentenceResult } from './session'
+
+export type LineScore = Omit<SentenceResult, 'slowWords'>
 
 export type Totals = { count: number; cleanCount: number; keyCount: number; seconds: number; wpm: number; accuracy: number }
 
-export function getTotals({ results }: Pick<Session, 'results'>): Totals {
+export function getTotals({ results }: { results: Record<string, LineScore | undefined> }): Totals {
   const typed = Object.values(results).flatMap((result) => result ?? [])
   const sum = (getValue: (result: (typeof typed)[number]) => number) => typed.reduce((total, result) => total + getValue(result), 0)
   const correctCount = sum((result) => result.correctCount)

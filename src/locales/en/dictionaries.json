@@ -40,6 +40,10 @@
       "name": "CET-4 syllabus words",
       "description": "All the words of the CET-4 syllabus from A to Z, basic words included"
     },
+    "cet4-word-families": {
+      "name": "CET-4 word families",
+      "description": "CET-4 words with the same root or a similar meaning together, basic words included"
+    },
     "cet4": {
       "description": "Common CET-4 words in random order, without basic words"
     },
@@ -451,6 +455,10 @@
     "ielts-reading-test-points": {
       "name": "IELTS Reading key words",
       "description": "High-frequency IELTS Reading words and their synonyms"
+    },
+    "ielts-reading-topics": {
+      "name": "IELTS Reading topic words",
+      "description": "IELTS Reading key words, first by topic and then by word family"
     },
     "IELTS-807": {
       "name": "IELTS wanglu 807",
@@ -1096,6 +1104,66 @@
     "new-waiyan2": {
       "name": "New FLTRP Grade 7 Vol. 2",
       "description": "New FLTRP Grade 7 Vol. 2"
+    },
+    "fltrp-2024-qi1": {
+      "name": "FLTRP Grade 7 Vol. 1 (new)",
+      "description": "FLTRP Grade 7 Vol. 1, new edition from autumn 2024"
+    },
+    "fltrp-2024-qi2": {
+      "name": "FLTRP Grade 7 Vol. 2 (new)",
+      "description": "FLTRP Grade 7 Vol. 2, new edition from spring 2025"
+    },
+    "fltrp-2024-ba1": {
+      "name": "FLTRP Grade 8 Vol. 1 (new)",
+      "description": "FLTRP Grade 8 Vol. 1, new edition from autumn 2025"
+    },
+    "fltrp-2024-ba2": {
+      "name": "FLTRP Grade 8 Vol. 2 (new)",
+      "description": "FLTRP Grade 8 Vol. 2, new edition from spring 2026"
+    },
+    "fltrp-2024-jiu1": {
+      "name": "FLTRP Grade 9 Vol. 1 (new)",
+      "description": "FLTRP Grade 9 Vol. 1, new edition from autumn 2026"
+    },
+    "yilin-2024-qi1": {
+      "name": "Yilin Grade 7 Vol. 1 (new)",
+      "description": "Yilin Grade 7 Vol. 1, new edition from autumn 2024"
+    },
+    "yilin-2024-qi2": {
+      "name": "Yilin Grade 7 Vol. 2 (new)",
+      "description": "Yilin Grade 7 Vol. 2, new edition from spring 2025"
+    },
+    "yilin-2024-ba1": {
+      "name": "Yilin Grade 8 Vol. 1 (new)",
+      "description": "Yilin Grade 8 Vol. 1, new edition from autumn 2025"
+    },
+    "yilin-2024-ba2": {
+      "name": "Yilin Grade 8 Vol. 2 (new)",
+      "description": "Yilin Grade 8 Vol. 2, new edition from spring 2026"
+    },
+    "yilin-2024-jiu1": {
+      "name": "Yilin Grade 9 Vol. 1 (new)",
+      "description": "Yilin Grade 9 Vol. 1, new edition from autumn 2026"
+    },
+    "hujiao-2024-qi1": {
+      "name": "Shanghai Education Grade 7 Vol. 1 (new)",
+      "description": "Shanghai Education Grade 7 Vol. 1, new edition from autumn 2024"
+    },
+    "hujiao-2024-qi2": {
+      "name": "Shanghai Education Grade 7 Vol. 2 (new)",
+      "description": "Shanghai Education Grade 7 Vol. 2, new edition from spring 2025"
+    },
+    "hujiao-2024-ba1": {
+      "name": "Shanghai Education Grade 8 Vol. 1 (new)",
+      "description": "Shanghai Education Grade 8 Vol. 1, new edition from autumn 2025"
+    },
+    "hujiao-2024-ba2": {
+      "name": "Shanghai Education Grade 8 Vol. 2 (new)",
+      "description": "Shanghai Education Grade 8 Vol. 2, new edition from spring 2026"
+    },
+    "hujiao-2024-jiu1": {
+      "name": "Shanghai Education Grade 9 Vol. 1 (new)",
+      "description": "Shanghai Education Grade 9 Vol. 1, new edition from autumn 2026"
     },
     "waiyan2": {
       "name": "FLTRP Grade 7 Vol. 2",

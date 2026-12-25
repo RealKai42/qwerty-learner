@@ -1,37 +1,37 @@
 [
 {
   "name": "my",
-  "trans": ["我的"],
+  "trans": ["adj. 我的"],
   "usphone": "maɪ",
   "ukphone": "maɪ"
 },
 {
   "name": "your",
-  "trans": ["你的"],
+  "trans": ["pron. 你的"],
   "usphone": "jʊr",
   "ukphone": "jɔː"
 },
 {
   "name": "name",
-  "trans": ["名字", "姓名"],
+  "trans": ["n. 名字", "n. 姓名"],
   "usphone": "neɪm",
   "ukphone": "neɪm"
 },
 {
   "name": "new",
-  "trans": ["新的", "新来的"],
+  "trans": ["adj. 新的", "adj. 新来的"],
   "usphone": "nuː",
   "ukphone": "njuː"
 },
 {
   "name": "year",
-  "trans": ["年", "岁数"],
+  "trans": ["n. 年", "n. 岁数"],
   "usphone": "jɪr",
   "ukphone": "jɪər"
 },
 {
   "name": "old",
-  "trans": ["……岁的", "年老的"],
+  "trans": ["adj. ……岁的", "adj. 年老的"],
   "usphone": "oʊld",
   "ukphone": "əʊld"
 },
@@ -43,67 +43,67 @@
 },
 {
   "name": "class",
-  "trans": ["班级"],
+  "trans": ["n. 班级"],
   "usphone": "klæs",
   "ukphone": "klɑːs"
 },
 {
   "name": "grade",
-  "trans": ["年级"],
+  "trans": ["n. 年级"],
   "usphone": "ɡreɪd",
   "ukphone": "ɡreɪd"
 },
 {
   "name": "age",
-  "trans": ["年龄"],
+  "trans": ["n. 年龄"],
   "usphone": "eɪdʒ",
   "ukphone": "eɪdʒ"
 },
 {
   "name": "dear",
-  "trans": ["亲爱的（用于书信中，表示客气）"],
+  "trans": ["adj. 亲爱的（用于书信中，表示客气）"],
   "usphone": "dɪr",
   "ukphone": "dɪər"
 },
 {
   "name": "body",
-  "trans": ["身体"],
+  "trans": ["n. 身体"],
   "usphone": "ˈbɑːdi",
   "ukphone": "ˈbɒdi"
 },
 {
   "name": "head",
-  "trans": ["头"],
+  "trans": ["n. 头"],
   "usphone": "hɛd",
   "ukphone": "hɛd"
 },
 {
   "name": "hair",
-  "trans": ["头发"],
+  "trans": ["n. 头发"],
   "usphone": "hɛr",
   "ukphone": "hɛər"
 },
 {
   "name": "arm",
-  "trans": ["胳膊"],
+  "trans": ["n. 胳膊"],
   "usphone": "ɑːrm",
   "ukphone": "ɑːrm"
 },
 {
   "name": "hand",
-  "trans": ["手"],
+  "trans": ["n. 手"],
   "usphone": "hænd",
   "ukphone": "hænd"
 },
 {
   "name": "leg",
-  "trans": ["腿"],
+  "trans": ["n. 腿"],
   "usphone": "lɛɡ",
   "ukphone": "lɛɡ"
 },
 {
   "name": "foot",
-  "trans": ["脚", "也作 feet"],
+  "trans": ["n. 脚", "也作 feet"],
   "usphone": "fʊt (fiːt)",
   "ukphone": "fʊt (fiːt)"
 },
@@ -115,103 +115,103 @@
 },
 {
   "name": "hurt",
-  "trans": ["疼痛", "弄疼"],
+  "trans": ["n. 疼痛", "v. 弄疼"],
   "usphone": "hɜrt",
   "ukphone": "hɜːrt"
 },
 {
   "name": "help",
-  "trans": ["帮助"],
+  "trans": ["n. & v. 帮助"],
   "usphone": "hɛlp",
   "ukphone": "hɛlp"
 },
 {
   "name": "bad",
-  "trans": ["坏的", "糟糕"],
+  "trans": ["adj. 坏的", "adj. 糟糕"],
   "usphone": "bæd",
   "ukphone": "bæd"
 },
 {
   "name": "bite",
-  "trans": ["咬"],
+  "trans": ["v. 咬"],
   "usphone": "baɪt",
   "ukphone": "baɪt"
 },
 {
   "name": "tongue",
-  "trans": ["舌头"],
+  "trans": ["n. 舌头"],
   "usphone": "tʌŋ",
   "ukphone": "tʌŋ"
 },
 {
   "name": "kick",
-  "trans": ["踢"],
+  "trans": ["n. & v. 踢"],
   "usphone": "kɪk",
   "ukphone": "kɪk"
 },
 {
   "name": "morning",
-  "trans": ["早晨"],
+  "trans": ["n. 早晨"],
   "usphone": "ˈmɔrnɪŋ",
   "ukphone": "ˈmɔːrnɪŋ"
 },
 {
   "name": "afternoon",
-  "trans": ["下午"],
+  "trans": ["n. 下午"],
   "usphone": "ˌæftərˈnuːn",
   "ukphone": "ˌɑːftəˈnuːn"
 },
 {
   "name": "summary",
-  "trans": ["总结", "摘要"],
+  "trans": ["n. 总结", "n. 摘要"],
   "usphone": "ˈsʌməri",
   "ukphone": "ˈsʌməri"
 },
 {
   "name": "face",
-  "trans": ["脸"],
+  "trans": ["n. 脸"],
   "usphone": "feɪs",
   "ukphone": "feɪs"
 },
 {
   "name": "eye",
-  "trans": ["眼睛"],
+  "trans": ["n. 眼睛"],
   "usphone": "aɪ",
   "ukphone": "aɪ"
 },
 {
   "name": "nose",
-  "trans": ["鼻子"],
+  "trans": ["n. 鼻子"],
   "usphone": "noʊz",
   "ukphone": "nəʊz"
 },
 {
   "name": "mouth",
-  "trans": ["嘴巴"],
+  "trans": ["n. 嘴巴"],
   "usphone": "maʊθ",
   "ukphone": "maʊθ"
 },
 {
   "name": "ear",
-  "trans": ["耳朵"],
+  "trans": ["n. 耳朵"],
   "usphone": "ɪr",
   "ukphone": "ɪər"
 },
 {
   "name": "bread",
-  "trans": ["面包"],
+  "trans": ["n. 面包"],
   "usphone": "brɛd",
   "ukphone": "brɛd"
 },
 {
   "name": "cake",
-  "trans": ["蛋糕"],
+  "trans": ["n. 蛋糕"],
   "usphone": "keɪk",
   "ukphone": "keɪk"
 },
 {
   "name": "fruit",
-  "trans": ["水果"],
+  "trans": ["n. 水果"],
   "usphone": "frut",
   "ukphone": "fruːt"
 },
@@ -223,25 +223,25 @@
 },
 {
   "name": "potato",
-  "trans": ["土豆"],
+  "trans": ["n. 土豆"],
   "usphone": "pəˈteɪtoʊ",
   "ukphone": "pəˈteɪtəʊ"
 },
 {
   "name": "tomato",
-  "trans": ["西红柿"],
+  "trans": ["n. 西红柿"],
   "usphone": "təˈmeɪtoʊ",
   "ukphone": "təˈmeɪtəʊ"
 },
 {
   "name": "meat",
-  "trans": ["肉"],
+  "trans": ["n. 肉"],
   "usphone": "mit",
   "ukphone": "miːt"
 },
 {
   "name": "for",
-  "trans": ["当作", "作为"],
+  "trans": ["prep. 当作", "prep. 作为"],
   "usphone": "fɔr",
   "ukphone": "fɔːr"
 },
@@ -253,97 +253,97 @@
 },
 {
   "name": "cola",
-  "trans": ["可乐"],
+  "trans": ["n. 可乐"],
   "usphone": "ˈkoʊlə",
   "ukphone": "ˈkoʊlə"
 },
 {
   "name": "buy",
-  "trans": ["买"],
+  "trans": ["v. 买"],
   "usphone": "baɪ",
   "ukphone": "baɪ"
 },
 {
   "name": "rice",
-  "trans": ["米饭", "米"],
+  "trans": ["n. 米饭", "n. 米"],
   "usphone": "raɪs",
   "ukphone": "raɪs"
 },
 {
   "name": "noodles",
-  "trans": ["面条"],
+  "trans": ["n. 面条"],
   "usphone": "ˈnuːdəlz",
   "ukphone": "ˈnuːdlz"
 },
 {
   "name": "vegetables",
-  "trans": ["蔬菜"],
+  "trans": ["n. 蔬菜"],
   "usphone": "ˈvɛdʒtəbəlz",
   "ukphone": "ˈvɛdʒtəbəlz"
 },
 {
   "name": "fish",
-  "trans": ["鱼肉"],
+  "trans": ["n. 鱼肉"],
   "usphone": "fɪʃ",
   "ukphone": "fɪʃ"
 },
 {
   "name": "chicken",
-  "trans": ["鸡肉"],
+  "trans": ["n. 鸡肉"],
   "usphone": "ˈtʃɪkɪn",
   "ukphone": "ˈtʃɪkɪn"
 },
 {
   "name": "egg",
-  "trans": ["鸡蛋"],
+  "trans": ["n. 鸡蛋"],
   "usphone": "ɛɡ",
   "ukphone": "ɛɡ"
 },
 {
   "name": "duck",
-  "trans": ["鸭子"],
+  "trans": ["n. 鸭子"],
   "usphone": "dʌk",
   "ukphone": "dʌk"
 },
 {
   "name": "chicken",
-  "trans": ["小鸡"],
+  "trans": ["n. 小鸡"],
   "usphone": "ˈtʃɪkɪn",
   "ukphone": "ˈtʃɪkɪn"
 },
 {
   "name": "rabbit",
-  "trans": ["兔子"],
+  "trans": ["n. 兔子"],
   "usphone": "ˈræbɪt",
   "ukphone": "ˈræbɪt"
 },
 {
   "name": "pet",
-  "trans": ["宠物"],
+  "trans": ["n. 宠物"],
   "usphone": "pɛt",
   "ukphone": "pɛt"
 },
 {
   "name": "snake",
-  "trans": ["蛇"],
+  "trans": ["n. 蛇"],
   "usphone": "sneɪk",
   "ukphone": "sneɪk"
 },
 {
   "name": "turtle",
-  "trans": ["海龟"],
+  "trans": ["n. 海龟"],
   "usphone": "ˈtɜːrtl",
   "ukphone": "ˈtɜːrtl"
 },
 {
   "name": "small",
-  "trans": ["小的"],
+  "trans": ["adj. 小的"],
   "usphone": "smɔːl",
   "ukphone": "smɔːl"
 },
 {
   "name": "long",
-  "trans": ["长的"],
+  "trans": ["adj. 长的"],
   "usphone": "lɔːŋ",
   "ukphone": "lɒŋ"
 },
@@ -355,127 +355,127 @@
 },
 {
   "name": "tail",
-  "trans": ["尾巴"],
+  "trans": ["n. 尾巴"],
   "usphone": "teɪl",
   "ukphone": "teɪl"
 },
 {
   "name": "dance",
-  "trans": ["跳舞"],
+  "trans": ["v. 跳舞"],
   "usphone": "dæns",
   "ukphone": "dɑːns"
 },
 {
   "name": "cat",
-  "trans": ["猫"],
+  "trans": ["n. 猫"],
   "usphone": "kæt",
   "ukphone": "kæt"
 },
 {
   "name": "dog",
-  "trans": ["狗"],
+  "trans": ["n. 狗"],
   "usphone": "dɔːɡ",
   "ukphone": "dɒɡ"
 },
 {
   "name": "bird",
-  "trans": ["鸟"],
+  "trans": ["n. 鸟"],
   "usphone": "bɜːrd",
   "ukphone": "bɜːrd"
 },
 {
   "name": "fish",
-  "trans": ["鱼"],
+  "trans": ["n. 鱼"],
   "usphone": "fɪʃ",
   "ukphone": "fɪʃ"
 },
 {
   "name": "monkey",
-  "trans": ["猴子"],
+  "trans": ["n. 猴子"],
   "usphone": "ˈmʌŋki",
   "ukphone": "ˈmʌŋki"
 },
 {
   "name": "tiger",
-  "trans": ["老虎"],
+  "trans": ["n. 老虎"],
   "usphone": "ˈtaɪɡər",
   "ukphone": "ˈtaɪɡər"
 },
 {
   "name": "big",
-  "trans": ["大", "大的"],
+  "trans": ["adj. 大", "adj. 大的"],
   "usphone": "bɪɡ",
   "ukphone": "bɪɡ"
 },
 {
   "name": "short",
-  "trans": ["短", "短的"],
+  "trans": ["n. 短", "adj. 短的"],
   "usphone": "ʃɔːrt",
   "ukphone": "ʃɔːrt"
 },
 {
   "name": "cap",
-  "trans": ["帽子"],
+  "trans": ["n. 帽子"],
   "usphone": "kæp",
   "ukphone": "kæp"
 },
 {
   "name": "coat",
-  "trans": ["大衣"],
+  "trans": ["n. 大衣"],
   "usphone": "koʊt",
   "ukphone": "kəʊt"
 },
 {
   "name": "shoes",
-  "trans": ["鞋"],
+  "trans": ["n. 鞋"],
   "usphone": "ʃuz",
   "ukphone": "ʃuz"
 },
 {
   "name": "sweater",
-  "trans": ["毛衣"],
+  "trans": ["n. 毛衣"],
   "usphone": "ˈswɛtər",
   "ukphone": "ˈswɛtər"
 },
 {
   "name": "jacket",
-  "trans": ["夹克衫"],
+  "trans": ["n. 夹克衫"],
   "usphone": "ˈdʒækɪt",
   "ukphone": "ˈdʒækɪt"
 },
 {
   "name": "gloves",
-  "trans": ["手套"],
+  "trans": ["n. 手套"],
   "usphone": "ɡlʌvz",
   "ukphone": "ɡlʌvz"
 },
 {
   "name": "trousers",
-  "trans": ["裤子"],
+  "trans": ["n. 裤子"],
   "usphone": "ˈtraʊzərz",
   "ukphone": "ˈtraʊzərz"
 },
 {
   "name": "should",
-  "trans": ["应该"],
+  "trans": ["v. 应该"],
   "usphone": "ʃʊd",
   "ukphone": "ʃʊd"
 },
 {
   "name": "wear",
-  "trans": ["穿"],
+  "trans": ["vt. 穿"],
   "usphone": "wɛr",
   "ukphone": "wɛər"
 },
 {
   "name": "week",
-  "trans": ["星期"],
+  "trans": ["n. 星期"],
   "usphone": "wik",
   "ukphone": "wiːk"
 },
 {
   "name": "soon",
-  "trans": ["不久", "很快"],
+  "trans": ["adv. 不久", "adv. 很快"],
   "usphone": "sun",
   "ukphone": "suːn"
 },
@@ -487,133 +487,133 @@
 },
 {
   "name": "T-shirt",
-  "trans": ["T恤衫", "短袖圆领汗衫"],
+  "trans": ["n. T恤衫", "n. 短袖圆领汗衫"],
   "usphone": "ˈtiːˌʃɜrt",
   "ukphone": "ˈtiːˌʃɜːt"
 },
 {
   "name": "shorts",
-  "trans": ["短裤"],
+  "trans": ["n. 短裤"],
   "usphone": "ʃɔrts",
   "ukphone": "ʃɔːtz"
 },
 {
   "name": "socks",
-  "trans": ["短袜"],
+  "trans": ["n. 短袜"],
   "usphone": "sɑks",
   "ukphone": "sɒks"
 },
 {
   "name": "skirt",
-  "trans": ["裙子"],
+  "trans": ["n. 裙子"],
   "usphone": "skɜrt",
   "ukphone": "skɜːrt"
 },
 {
   "name": "dress",
-  "trans": ["连衣裙", "套裙"],
+  "trans": ["n. 连衣裙", "n. 套裙"],
   "usphone": "drɛs",
   "ukphone": "drɛs"
 },
 {
   "name": "shirt",
-  "trans": ["衬衫"],
+  "trans": ["n. 衬衫"],
   "usphone": "ʃɜrt",
   "ukphone": "ʃɜːt"
 },
 {
   "name": "January",
-  "trans": ["一月"],
+  "trans": ["n. 一月"],
   "usphone": "ˈdʒæn(j)uˌɛri",
   "ukphone": "ˈdʒan.jʊˌɛri"
 },
 {
   "name": "February",
-  "trans": ["二月"],
+  "trans": ["n. 二月"],
   "usphone": "ˈfɛb(j)uˌɛri",
   "ukphone": "ˈfɛbruːˌɛri"
 },
 {
   "name": "March",
-  "trans": ["三月"],
+  "trans": ["n. 三月"],
   "usphone": "mɑrtʃ",
   "ukphone": "mɑːrtʃ"
 },
 {
   "name": "April",
-  "trans": ["四月"],
+  "trans": ["n. 四月"],
   "usphone": "ˈeɪprəl",
   "ukphone": "ˈeɪprəl"
 },
 {
   "name": "May",
-  "trans": ["五月"],
+  "trans": ["n. 五月"],
   "usphone": "meɪ",
   "ukphone": "meɪ"
 },
 {
   "name": "June",
-  "trans": ["六月"],
+  "trans": ["n. 六月"],
   "usphone": "dʒun",
   "ukphone": "dʒuːn"
 },
 {
   "name": "July",
-  "trans": ["七月"],
+  "trans": ["n. 七月"],
   "usphone": "dʒʊˈlaɪ",
   "ukphone": "dʒʊˈlaɪ"
 },
 {
   "name": "August",
-  "trans": ["八月"],
+  "trans": ["n. 八月"],
   "usphone": "ɔːˈɡʌst",
   "ukphone": "ɔːˈɡʌst"
 },
 {
   "name": "September",
-  "trans": ["九月"],
+  "trans": ["n. 九月"],
   "usphone": "sɛpˈtɛmbər",
   "ukphone": "sɛpˈtɛmbər"
 },
 {
   "name": "October",
-  "trans": ["十月"],
+  "trans": ["n. 十月"],
   "usphone": "ɑkˈtoʊbər",
   "ukphone": "ɒkˈtoʊbər"
 },
 {
   "name": "November",
-  "trans": ["十一月"],
+  "trans": ["n. 十一月"],
   "usphone": "noʊˈvɛmbər",
   "ukphone": "noʊˈvɛmbər"
 },
 {
   "name": "December",
-  "trans": ["十二月"],
+  "trans": ["n. 十二月"],
   "usphone": "dɪˈsɛmbər",
   "ukphone": "dɪˈsɛmbər"
 },
 {
   "name": "birthday",
-  "trans": ["生日"],
+  "trans": ["n. 生日"],
   "usphone": "ˈbɜrθˌdeɪ",
   "ukphone": "ˈbɜːθˌdeɪ"
 },
 {
   "name": "first",
-  "trans": ["第一"],
+  "trans": ["num. 第一"],
   "usphone": "fɜrst",
   "ukphone": "fɜːst"
 },
 {
   "name": "party",
-  "trans": ["聚会"],
+  "trans": ["n. 聚会"],
   "usphone": "ˈpɑr.t̬i",
   "ukphone": "ˈpɑː.ti"
 },
 {
   "name": "delicious",
-  "trans": ["美味的"],
+  "trans": ["adj. 美味的"],
   "usphone": "dɪˈlɪʃəs",
   "ukphone": "dɪˈlɪʃəs"
 }

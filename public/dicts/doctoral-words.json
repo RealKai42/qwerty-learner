@@ -3755,9 +3755,9 @@
     "name": "clumsy",
     "trans": [
       "adj. 笨拙的",
-      "笨拙地",
-      "不得当的",
-      "不得当地"
+      "adv. 笨拙地",
+      "adj. 不得当的",
+      "adv. 不得当地"
     ],
     "usphone": "ˈklʌmzi",
     "ukphone": "ˈklʌmzi"
@@ -7035,7 +7035,7 @@
     "name": "disproportionate",
     "trans": [
       "adj. 不成比例的",
-      "不成比例地"
+      "adv. 不成比例地"
     ],
     "usphone": "ˌdɪsprəˈpɔːrʃənət",
     "ukphone": "ˌdɪsprəˈpɔːʃənət"
@@ -16609,7 +16609,7 @@
   {
     "name": "pumpability",
     "trans": [
-      "[化] 可泵抽性"
+      "n. [化] 可泵抽性"
     ],
     "usphone": "",
     "ukphone": ""
@@ -24153,7 +24153,7 @@
     "name": "anarchist",
     "trans": [
       "n. 无政府主义者",
-      "无政府主义的"
+      "adj. 无政府主义的"
     ],
     "usphone": "ˈænərkɪst",
     "ukphone": "ˈænəkɪst"
@@ -24490,7 +24490,7 @@
     "name": "archaeology",
     "trans": [
       "n. 考古学",
-      "考古学的"
+      "adj. 考古学的"
     ],
     "usphone": "ˌɑːrkiˈɑːlədʒi",
     "ukphone": "ˌɑːkiˈɒlədʒi"
@@ -24791,7 +24791,7 @@
     "name": "audible",
     "trans": [
       "adj. 听得见的",
-      "听得见地"
+      "adv. 听得见地"
     ],
     "usphone": "ˈɔːdəb(ə)l",
     "ukphone": "ˈɔːdəbl"
@@ -25296,8 +25296,8 @@
   {
     "name": "BCG",
     "trans": [
-      "卡介苗",
-      "[化] 卡介苗"
+      "n. 卡介苗",
+      "n. [化] 卡介苗"
     ],
     "usphone": "ˌbiː siː ˈdʒiː",
     "ukphone": "ˌbiː siː ˈdʒiː"
@@ -26767,7 +26767,7 @@
   {
     "name": "cartridge",
     "trans": [
-      "弹药筒，打印机的（墨盒）；[摄] 暗盒；笔芯；一卷软片"
+      "n. 弹药筒，打印机的（墨盒）；[摄] 暗盒；笔芯；一卷软片"
     ],
     "usphone": "ˈkɑːrtrɪdʒ",
     "ukphone": "ˈkɑːtrɪdʒ"
@@ -27774,7 +27774,7 @@
     "name": "coffin",
     "trans": [
       "n. 棺材",
-      "断送"
+      "v. 断送"
     ],
     "usphone": "ˈkɔːfɪn",
     "ukphone": "ˈkɒfɪn"
@@ -33556,7 +33556,7 @@
     "name": "gourmet",
     "trans": [
       "n. 美食家",
-      "菜肴精美的"
+      "adj. 菜肴精美的"
     ],
     "usphone": "ˈɡʊrmeɪ",
     "ukphone": "ˈɡʊəmeɪ"
@@ -33988,7 +33988,7 @@
   {
     "name": "hatchling",
     "trans": [
-      "刚孵化的小动物"
+      "n. 刚孵化的小动物"
     ],
     "usphone": "ˈhætʃlɪŋ",
     "ukphone": "ˈhætʃlɪŋ"
@@ -34413,7 +34413,7 @@
     "name": "hoarse",
     "trans": [
       "adj. 嘶哑的",
-      "嘶哑地"
+      "adv. 嘶哑地"
     ],
     "usphone": "hɔːrs",
     "ukphone": "hɔːs"
@@ -34975,9 +34975,9 @@
   {
     "name": "idyllic",
     "trans": [
-      "牧歌的",
-      "田园诗的",
-      "悠闲的"
+      "adj. 牧歌的",
+      "adj. 田园诗的",
+      "adj. 悠闲的"
     ],
     "usphone": "aɪˈdɪlɪk",
     "ukphone": "ɪˈdɪlɪk"
@@ -35539,7 +35539,7 @@
     "name": "inpatient",
     "trans": [
       "n. 住院病人",
-      "住院的"
+      "adj. 住院的"
     ],
     "usphone": "ˈɪnpeɪʃnt",
     "ukphone": "ˈɪnpeɪʃnt"
@@ -38397,7 +38397,7 @@
   {
     "name": "medicoathletics",
     "trans": [
-      "[用作单或复]医疗体育"
+      "n. [用作单或复]医疗体育"
     ],
     "usphone": "",
     "ukphone": ""
@@ -39853,7 +39853,7 @@
     "name": "navy",
     "trans": [
       "n. 海军",
-      "深蓝色的"
+      "adj. 深蓝色的"
     ],
     "usphone": "ˈneɪvi",
     "ukphone": "ˈneɪvi"
@@ -43938,7 +43938,7 @@
   {
     "name": "psychographic",
     "trans": [
-      "心理记录的"
+      "adj. 心理记录的"
     ],
     "usphone": "ˌsaɪkoˈɡræfɪk",
     "ukphone": "ˌsaɪkəʊˈɡræfɪk"
@@ -44342,7 +44342,7 @@
     "name": "racist",
     "trans": [
       "n. 种族主义者",
-      "种族主义的"
+      "adj. 种族主义的"
     ],
     "usphone": "ˈreɪsɪst",
     "ukphone": "ˈreɪsɪst"
@@ -53256,7 +53256,7 @@
   {
     "name": "xerox",
     "trans": [
-      "影印，静电印刷品",
+      "n. 影印，静电印刷品",
       "vt. 用静电复印法复印"
     ],
     "usphone": "ˈzɪrɑːks",
@@ -53275,7 +53275,7 @@
     "name": "yak",
     "trans": [
       "n. 牦牛",
-      "喋喋不休"
+      "v. 喋喋不休"
     ],
     "usphone": "jæk",
     "ukphone": "jæk"
@@ -55185,7 +55185,7 @@
     "name": "dangerous",
     "trans": [
       "adj. 危险的",
-      "危险地"
+      "adv. 危险地"
     ],
     "usphone": "ˈdeɪndʒərəs",
     "ukphone": "ˈdeɪndʒərəs"

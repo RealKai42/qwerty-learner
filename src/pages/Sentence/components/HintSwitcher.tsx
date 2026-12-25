@@ -1,17 +1,20 @@
 import { MENU_ITEM, PANEL, TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { useVoiceMode } from '@/hooks/useVoiceMode'
 import type { SentenceHint } from '@/store/sentenceAtom'
-import { SENTENCE_HINTS, sentenceConfigAtom } from '@/store/sentenceAtom'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
-import { useAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
 import IconEye from '~icons/tabler/eye'
 
-/** How much of the sentence is in view. */
-export default function HintSwitcher() {
+type HintSwitcherProps<Hint extends SentenceHint> = {
+  hints: Hint[]
+  value: Hint
+  onChange: (hint: Hint) => void
+}
+
+/** How much of the sentence is in view. The first of the hints is the usual one. */
+export default function HintSwitcher<Hint extends SentenceHint>({ hints, value: hint, onChange }: HintSwitcherProps<Hint>) {
   const { t } = useTranslation()
-  const [{ hint }, setConfig] = useAtom(sentenceConfigAtom)
   const hasNoVoice = useVoiceMode() === 'unavailable'
   const label = t('sentence.hint.button', { name: t(`sentence.hint.${hint}`) })
 
@@ -19,7 +22,7 @@ export default function HintSwitcher() {
     <DropdownMenu.Root>
       <DropdownMenu.Trigger
         className={`${TOOL_BUTTON} ${
-          hint === 'auto' ? TOOL_OFF : TOOL_ON
+          hint === hints[0] ? TOOL_OFF : TOOL_ON
         } data-[state=open]:bg-gray-100 dark:data-[state=open]:bg-gray-800`}
         aria-label={label}
         title={label}
@@ -36,8 +39,8 @@ export default function HintSwitcher() {
           // Focus on the button would take the next Space from the sentence.
           onCloseAutoFocus={(e) => e.preventDefault()}
         >
-          <DropdownMenu.RadioGroup value={hint} onValueChange={(value) => setConfig((old) => ({ ...old, hint: value as SentenceHint }))}>
-            {SENTENCE_HINTS.map((value) => (
+          <DropdownMenu.RadioGroup value={hint} onValueChange={(value) => onChange(value as Hint)}>
+            {hints.map((value) => (
               <DropdownMenu.RadioItem key={value} value={value} className={`${MENU_ITEM} !h-auto py-2`}>
                 <span className="flex-1">
                   <span className="block font-medium text-gray-900 dark:text-gray-100">{t(`sentence.hint.${value}`)}</span>

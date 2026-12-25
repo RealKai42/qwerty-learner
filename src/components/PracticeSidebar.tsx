@@ -1,13 +1,15 @@
 import SidebarMark from './SidebarMark'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
-import { AnalysisPage, ErrorBookPage, SentencePage, WordBookPage } from '@/pages'
+import { useLeaveArticle } from '@/hooks/useLeaveArticle'
+import { AnalysisPage, ArticlesPage, ErrorBookPage, SentencePage, WordBookPage } from '@/pages'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
-import type { ComponentType, ReactNode } from 'react'
+import type { ComponentType, MouseEvent, ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
 import IconSentences from '~icons/tabler/align-left'
 import IconBookmarks from '~icons/tabler/bookmarks'
 import IconChartBar from '~icons/tabler/chart-bar'
+import IconArticles from '~icons/tabler/file-text'
 import IconWords from '~icons/tabler/letter-case'
 import IconNotebook from '~icons/tabler/notebook'
 
@@ -21,6 +23,7 @@ const SEPARATOR = 'my-1 h-px w-8 shrink-0 bg-gray-200 dark:bg-gray-700'
 const PRACTICES = [
   { name: 'words', path: '/', Icon: IconWords, preload: undefined },
   { name: 'sentences', path: '/sentences', Icon: IconSentences, preload: SentencePage.preload },
+  { name: 'articles', path: '/articles', Icon: IconArticles, preload: ArticlesPage.preload },
 ] as const
 
 const PAGES = [
@@ -59,7 +62,9 @@ const PRACTICE_SUBPAGES = ['/gallery', '/known-words']
  */
 export default function PracticeSidebar({ children }: { children?: ReactNode }) {
   const { t } = useTranslation()
-  const { pathname, state } = useLocation()
+  const { pathname, search, state } = useLocation()
+  const isInArticle = pathname === '/articles' && search !== ''
+  const leaveArticle = useLeaveArticle()
   const practicePath = usePracticePath()
   const nextPageState = useNextPageState()
 
@@ -72,8 +77,16 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
             to={path}
             Icon={Icon}
             text={t(`sentence.switch.${name}`)}
-            current={pathname === path ? 'page' : practicePath === path && PRACTICE_SUBPAGES.includes(pathname) ? 'true' : undefined}
+            current={
+              pathname === path && !isInArticle
+                ? 'page'
+                : practicePath === path && (isInArticle || PRACTICE_SUBPAGES.includes(pathname))
+                ? 'true'
+                : undefined
+            }
             preload={preload}
+            // Back to the list, as Esc does, and not a second list in the history.
+            onClick={isInArticle && path === '/articles' ? leaveArticle : undefined}
           />
         ))}
       </nav>
@@ -110,7 +123,8 @@ type SidebarLinkProps = {
   current: 'page' | 'true' | undefined
   state?: object
   preload?: () => Promise<unknown>
-  onClick?: () => void
+  /** A click that opens a new tab does not call it. */
+  onClick?: (event: MouseEvent) => void
 }
 
 function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }: SidebarLinkProps) {
@@ -126,7 +140,7 @@ function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }
       onClick={(e) => {
         // The focus would take the next Space or Enter from the practice.
         e.currentTarget.blur()
-        onClick?.()
+        if (!(e.ctrlKey || e.metaKey || e.shiftKey)) onClick?.(e)
       }}
       className={`${ITEM} ${current ? ITEM_ON : ITEM_OFF}`}
     >

@@ -22,14 +22,28 @@ const GRADES = '一二三四五六七八九'.split('')
 
 export const dictionaryAliases: DictionaryAlias[] = [
   // 国内考试
-  { words: ['四级', '英语四级', '大学英语四级', 'siji'], ids: ['cet4', 'cet4-outline', 'cet4-sub', 'xinghuoqiaoji_4', 'cet-phrases'] },
+  {
+    words: ['四级', '英语四级', '大学英语四级', 'siji'],
+    ids: ['cet4', 'cet4-outline', 'cet4-word-families', 'cet4-sub', 'xinghuoqiaoji_4', 'cet-phrases'],
+  },
   {
     words: ['六级', '英语六级', '大学英语六级', 'liuji'],
     ids: ['cet6', 'cet6-outline', 'cet6-high-freq', 'cet6-sub', 'xinghuoqiaoji_6', 'cet-phrases'],
   },
   {
     words: ['四六级', 'CET'],
-    ids: ['cet4', 'cet6', 'cet4-outline', 'cet6-outline', 'cet6-high-freq', 'cet4-sub', 'cet6-sub', 'xinghuoqiaoji_4', 'xinghuoqiaoji_6'],
+    ids: [
+      'cet4',
+      'cet6',
+      'cet4-outline',
+      'cet4-word-families',
+      'cet6-outline',
+      'cet6-high-freq',
+      'cet4-sub',
+      'cet6-sub',
+      'xinghuoqiaoji_4',
+      'xinghuoqiaoji_6',
+    ],
   },
   { words: ['星火', '星火英语'], ids: ['xinghuoqiaoji_4', 'xinghuoqiaoji_6'] },
   { words: ['专四', '专业四级', '英专四级', 'TEM4'], ids: ['level4', 'tem4-outline'] },
@@ -63,7 +77,9 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['雅思王', '王陆', '王陆语料库', '雅思王听力'], ids: ['ielts-reading-words'], text: /雅思wang|wanglu/i },
   { words: ['新东方'], text: /xdf/i },
   { words: ['何琼'], ids: ['heqiong'] },
-  { words: ['刘洪波'], ids: ['ielts-leonwang-22', 'IELTSVocabularyBible', 'ielts-reading-test-points'] },
+  { words: ['刘洪波'], ids: ['ielts-leonwang-22', 'IELTSVocabularyBible', 'ielts-reading-test-points', 'ielts-reading-topics'] },
+  { words: ['538', '雅思538', '考点词真经', '阅读考点词'], ids: ['ielts-reading-topics', 'ielts-reading-test-points'] },
+  { words: ['刘晓艳', '刘晓燕'], ids: ['cet4-word-families'] },
   { words: ['托福', 'TOEFL', 'tuofu'], ids: ['toefl'], tags: ['TOEFL'] },
   { words: ['张红岩'], ids: ['TOEFL_ZhangHongYan', 'Categorized_TOEFL_Vocabulary_by_Zhanghongyan'] },
   { words: ['托业', 'tuoye'], tags: ['TOEIC'] },

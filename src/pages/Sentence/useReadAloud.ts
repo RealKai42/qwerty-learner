@@ -1,10 +1,11 @@
 import { pronunciationConfigAtom } from '@/store'
-import { readSentence, readWord, stopReading, stopSentence, unloadSounds } from '@/utils/sentenceVoice'
+import { sentenceConfigAtom } from '@/store/sentenceAtom'
+import { readSentence, readWord, setIsWordChosen, stopReading, stopSentence, unloadSounds } from '@/utils/sentenceVoice'
 import { preloadWords, unlockWordSounds } from '@/utils/wordSounds'
 import { useAtomValue } from 'jotai'
-import { useCallback, useEffect, useMemo, useRef } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef } from 'react'
 
-/** Reads one sentence at a time, or one word if this computer cannot read sentences. */
+/** Reads one sentence at a time, or one word if the user has chosen that, or this computer cannot read sentences. */
 export type ReadAloud = {
   /** `onNoVoice` is called when the sentence has to be read word by word. */
   read: (text: string, onNoVoice?: () => void) => void
@@ -33,6 +34,10 @@ export function useReadAloud(): ReadAloud {
   /** The sentence for `readPending`. */
   const pendingRef = useRef<() => void>()
   const currentRef = useRef<{ text: string; getWord: () => string }>()
+
+  const isWordChosen = useAtomValue(sentenceConfigAtom).readBy === 'word'
+  // Before the practice reads its first sentence.
+  useLayoutEffect(() => setIsWordChosen(isWordChosen), [isWordChosen])
 
   // Another accent has other sounds.
   useEffect(() => unloadSounds, [type])

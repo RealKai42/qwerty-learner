@@ -3,7 +3,7 @@ import { hasLoadedWords, playWord, stopWord, unloadWords } from './wordSounds'
 
 /**
  * How sentences are read: as a whole by a voice of the system, or else word by word with the sounds
- * of Youdao, which does not have sentences. It is unknown until the first sentence.
+ * of Youdao, which does not have sentences. The user can also choose the words. It is unknown until the first sentence.
  */
 export type VoiceMode = 'unknown' | 'sentences' | 'words' | 'unavailable'
 
@@ -19,6 +19,8 @@ let failedAt: number | undefined
 /** How many words in a row had no sound. */
 let missedCount = 0
 let isPrepared = false
+/** Whether the user has chosen to hear the words, also where a voice could read the sentences. */
+let isWordChosen = false
 /** For the sentence that still waits for a voice. */
 let onNoVoiceYet: (() => void) | undefined
 const listeners = new Set<() => void>()
@@ -50,6 +52,16 @@ export function subscribeToVoiceMode(listener: () => void) {
 }
 export const getVoiceMode = () => mode
 
+/** Chooses how to read from now on. */
+export function setIsWordChosen(isChosen: boolean) {
+  if (isWordChosen === isChosen) return
+  stopReading()
+  isWordChosen = isChosen
+  missedCount = 0
+  // The next sentence shows whether this computer can read it.
+  setMode(isChosen || failedAt !== undefined || hasEnglishVoice() === false ? 'words' : 'unknown')
+}
+
 /** Stops a sentence. A single word is over soon. */
 export function stopSentence() {
   onNoVoiceYet = undefined
@@ -71,7 +83,7 @@ export function unloadSounds() {
 export function readSentence(text: string, options: ReadOptions, onNoVoice: () => void) {
   stopSentence()
   const canRetry = hasEnglishVoice() === true && (failedAt === undefined || Date.now() - failedAt > RETRY_AFTER)
-  if (isByWord() && !canRetry) return onNoVoice()
+  if (isWordChosen || (isByWord() && !canRetry)) return onNoVoice()
   stopWord()
   onNoVoiceYet = onNoVoice
   speakEnglish(text, {
@@ -93,7 +105,7 @@ export function readSentence(text: string, options: ReadOptions, onNoVoice: () =
   })
 }
 
-/** Reads one word of a sentence, if sentences cannot be read as a whole. */
+/** Reads one word of a sentence, unless sentences are read as a whole. */
 export function readWord(word: string, options: ReadOptions) {
   if (!isByWord()) return
   playWord(word, options, (hasSound) => {

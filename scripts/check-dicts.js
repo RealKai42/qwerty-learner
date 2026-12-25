@@ -32,6 +32,32 @@ const checkContent = (position, { id, languageCategory }, { name, trans, usphone
   if (texts.some(hasRepeat)) errors.push(`${position} has a meaning twice in a row`)
 }
 
+/** These words are known to need another spelling. The check is for new ones. */
+const UNTYPEABLE = {
+  Geophysics1988: [
+    '20° discontinuity',
+    'τfunction',
+    'τmethod',
+    'γ-ray logging',
+    'γ-γ logging',
+    'scattered γ-ray logging',
+    'selective γ-γ logging',
+    'neutron-γ logging',
+    'γ spectrometer',
+    'α-track etch survey',
+    'γ-neutron method',
+  ],
+  'medical-english': ['cystathionine β-synthase'],
+  NewGenerationCollegeGerman1: ['nicht nur – sondern auch'],
+  NewGenerationCollegeGerman2: ['der Zugang, -\u0308 e'],
+}
+/** Practice stops at a character that no key gives. Letters with an accent are on the keyboards of their languages. The app replaces "…". */
+const hasKey = (character) => /^[ -~ß…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
+const checkKeys = (position, { id }, { name }) => {
+  const missing = [...name].filter((character) => !hasKey(character))
+  if (missing.length > 0 && !UNTYPEABLE[id]?.includes(name)) errors.push(`${position} cannot be typed: ${name} has ${missing.join(' ')}`)
+}
+
 const urlById = new Map()
 const namesById = new Map()
 const spellingsById = new Map()
@@ -64,7 +90,10 @@ entries.forEach((entry) => {
   words.forEach((word, index) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
-    else checkContent(position, entry, word)
+    else {
+      checkContent(position, entry, word)
+      checkKeys(position, entry, word)
+    }
     // The practice page shows these as they are, so a definition must not end up here.
     if (/[\u4e00-\u9fff]/.test(`${word?.usphone ?? ''}${word?.ukphone ?? ''}`)) errors.push(`${position} has Chinese text as its phonetic`)
   })
@@ -179,13 +208,33 @@ Object.entries(shelves.supersededDictionaries).forEach((ids) => {
   if (ids[1] in shelves.supersededDictionaries) errors.push(`superseded dictionaries: ${ids[1]} is one itself`)
 })
 
+// The articles. The practice records tell a sentence by its number, so a text with other lines needs a new id.
+const { libraryArticles } = loadResource('articles.ts')
+const textsDir = path.join(root, 'public', 'article-texts')
+const textFiles = new Set(fs.readdirSync(textsDir))
+libraryArticles.forEach(({ id, lineCount, wordCount }) => {
+  const report = (problem) => errors.push(`article ${id}: ${problem}`)
+  if (!textFiles.delete(`${id}.json`)) return report('has no text')
+  const lines = JSON.parse(fs.readFileSync(path.join(textsDir, `${id}.json`), 'utf-8')).flat()
+  const words = lines.flatMap(({ en }) => en.split(' ')).filter((word) => /[a-z0-9]/i.test(word))
+  if (lines.length !== lineCount) report(`has ${lines.length} lines, not ${lineCount}`)
+  if (words.length !== wordCount) report(`has ${words.length} words, not ${wordCount}`)
+  lines.forEach(({ en, zh }) => {
+    // Letters with an accent are typed without it.
+    if (!en || /[^\x20-\x7e\u00c0-\u017f]| {2}|^ | $/.test(en)) report(`cannot be typed: ${en}`)
+    if (!/[\u4e00-\u9fff]/.test(zh ?? '')) report(`has no translation: ${en}`)
+  })
+})
+textFiles.forEach((file) => errors.push(`articles: ${file} belongs to no article`))
+if (new Set(libraryArticles.map(({ id }) => id)).size !== libraryArticles.length) errors.push('articles: two have the same id')
+
 if (entries.length === 0) errors.push('no dictionaries found')
 
 if (errors.length > 0) {
   console.error(errors.join('\n'))
   process.exitCode = 1
 } else {
-  console.log(`${entries.length} dictionaries are valid`)
+  console.log(`${entries.length} dictionaries and ${libraryArticles.length} articles are valid`)
   const unlisted = [...urlById.keys()].filter((id) => !shelvedIds.has(id))
   if (unlisted.length > 0) console.log(`Not in dictionaryShelves.ts, so placed by their tags: ${unlisted.join(', ')}`)
 }

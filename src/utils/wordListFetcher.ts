@@ -8,7 +8,7 @@ export function toTransList(trans: unknown): string[] {
   return [String(trans)]
 }
 
-async function fetchJson<T>(url: string): Promise<T> {
+export async function fetchJson<T>(url: string): Promise<T> {
   const URL_PREFIX: string = REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''
 
   const response = await fetch(URL_PREFIX + url)
