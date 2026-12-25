@@ -159,7 +159,7 @@ export async function saveBackup(page: Page): Promise<BackupFile> {
 
 export async function chooseFile(page: Page, buffer: Buffer) {
   const chooser = page.waitForEvent('filechooser')
-  await page.getByRole('button', { name: '选择文件' }).click()
+  await page.getByRole('button', { name: '选择文件', exact: true }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer })
 }
 

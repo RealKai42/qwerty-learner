@@ -163,7 +163,7 @@ test('a backup brings the known words to another browser', async ({ page }) => {
   await page.goto('/')
   await openData()
   const chooser = page.waitForEvent('filechooser')
-  await page.getByRole('button', { name: '选择文件' }).click()
+  await page.getByRole('button', { name: '选择文件', exact: true }).click()
   await (await chooser).setFiles({ name: 'backup.gz', mimeType: 'application/gzip', buffer: backup })
   await expect(page.getByText('熟词会多 1 词')).toBeVisible()
   await page.getByRole('button', { name: '合并', exact: true }).click()

@@ -20,6 +20,8 @@ import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
+import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
+import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
@@ -99,6 +101,8 @@ function Root() {
           </Suspense>
         </PageErrorBoundary>
       </BrowserRouter>
+      <AutoSaveDialog />
+      <AutoSaveWatcher />
       <Notice />
       <Analytics />
     </React.StrictMode>

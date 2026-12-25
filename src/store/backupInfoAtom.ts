@@ -9,6 +9,8 @@ export type BackupInfo = {
   backupCount?: number
   /** The reminder stays away until this time. */
   remindAfter?: number
+  /** Whether the site downloads a backup by itself from time to time, in a browser that can't save to a folder. */
+  isAutoDownload?: boolean
 }
 
 const STORAGE_KEY = 'backupInfo'
@@ -16,9 +18,14 @@ const STORAGE_KEY = 'backupInfo'
 /** The current value, which another tab may have changed. */
 export function readBackupInfo(): BackupInfo {
   try {
-    const { backupAt, backupCount, remindAfter } = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
+    const { backupAt, backupCount, remindAfter, isAutoDownload } = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
     const toNumber = (value: unknown) => (typeof value === 'number' ? value : undefined)
-    return { backupAt: toNumber(backupAt), backupCount: toNumber(backupCount), remindAfter: toNumber(remindAfter) }
+    return {
+      backupAt: toNumber(backupAt),
+      backupCount: toNumber(backupCount),
+      remindAfter: toNumber(remindAfter),
+      isAutoDownload: isAutoDownload === true,
+    }
   } catch {
     // The value is broken.
     return {}
