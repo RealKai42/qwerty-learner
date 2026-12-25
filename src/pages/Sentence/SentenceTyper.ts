@@ -169,6 +169,13 @@ export class SentenceTyper {
     return this.lines[this.line].isTyped
   }
 
+  /** The keys and the time of the current sentence so far, while it is being typed. Its result comes with the last letter. */
+  get progress(): { line: number; correctCount: number; wrongCount: number; time: number } | undefined {
+    const { correctCount, wrongCount, time, isTyped } = this.lines[this.line]
+    if (isTyped || correctCount + wrongCount === 0) return undefined
+    return { line: this.line, correctCount, wrongCount, time: Math.round(time) }
+  }
+
   /** The letters of a word without the punctuation around it. */
   static coreOf({ characters, start, end }: TyperWord): string {
     return characters.slice(start, end).join('')

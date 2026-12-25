@@ -2,7 +2,6 @@ import type { LineResult } from '../SentenceTyper'
 import { HIDDEN, SentenceTyper } from '../SentenceTyper'
 import type { Session } from '../session'
 import { getItems, getMissedWords, getSlowWords, readDraft, saveDraft, saveSession } from '../session'
-import { getTotals } from '../totals'
 import { usePracticeKeys } from '../usePracticeKeys'
 import type { ReadAloud } from '../useReadAloud'
 import type { Sentence } from '../useSentences'
@@ -160,7 +159,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
       </div>
       <div className="flex w-full shrink-0 flex-col items-center gap-4 pb-5 pt-3">
         <SessionDots session={session} />
-        <TotalsRow totals={getTotals(session)} />
+        <TotalsRow results={session.results} typer={typer} getKey={(line) => items[line].key} />
       </div>
     </>
   )

@@ -204,7 +204,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
           results={results}
           label={label ?? (hasParts ? t('article.partOf', { number: part + 1, total: starts.length }) : t(`sentence.parts.single.${mode}`))}
         />
-        <TotalsRow totals={getTotals({ results: partResults })} />
+        <TotalsRow results={partResults} typer={typer} getKey={(line) => `${article.lines[indexes[line]].id}`} />
       </div>
     </>
   )
