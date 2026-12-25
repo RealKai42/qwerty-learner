@@ -428,19 +428,12 @@ test('a word with a hyphen is read part by part, in the accent and at the volume
     Object.assign(window, { __played: played })
     const play = HTMLAudioElement.prototype.play
     HTMLAudioElement.prototype.play = function (this: HTMLAudioElement) {
-      if (this.src.includes('dictvoice') && !this.muted) {
-        const { searchParams } = new URL(this.src)
-        played.push(`${searchParams.get('audio')} ${searchParams.get('type')} ${this.volume} ${this.playbackRate}`)
-      }
-      const playing = play.call(this)
-      // Not every test browser plays the silent file to its end.
-      if (this.src.includes('dictvoice') && !this.muted) {
-        setTimeout(() => {
-          this.pause()
-          this.dispatchEvent(new Event('ended'))
-        }, 100)
-      }
-      return playing
+      if (!this.src.includes('dictvoice') || this.muted) return play.call(this)
+      const { searchParams } = new URL(this.src)
+      played.push(`${searchParams.get('audio')} ${searchParams.get('type')} ${this.volume} ${this.playbackRate}`)
+      // The test browsers do not all play the stand-in file: Firefox gives up on it, and the rest of the word would stay unread.
+      setTimeout(() => this.dispatchEvent(new Event('ended')), 100)
+      return Promise.resolve()
     }
   })
   await open(page)
