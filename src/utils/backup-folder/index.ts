@@ -75,7 +75,10 @@ function writeMeta(meta: Meta | undefined) {
 
 const createFileId = () => Array.from(crypto.getRandomValues(new Uint8Array(4)), (part) => (part % 36).toString(36)).join('')
 
-const stateAtom = atom<FolderState>({ status: readMeta() ? 'paused' : 'off', folderName: readMeta()?.folderName })
+// Until the browser has said whether the site may write, a chosen folder counts as waiting for the user.
+const stateAtom = atom<FolderState>(
+  isFolderSupported() && readMeta() ? { status: 'paused', folderName: readMeta()?.folderName } : { status: 'off' },
+)
 export const folderStateAtom = atom((get) => get(stateAtom))
 
 const store = getDefaultStore()
@@ -93,32 +96,38 @@ async function readFolder(): Promise<FileSystemDirectoryHandle | undefined> {
   return readMeta() ? folderDB.folders.get(FOLDER_KEY) : undefined
 }
 
-/** Call this once when the site opens. */
+let isWatching = false
+
+/** Call this when the site opens. */
 export async function initFolderBackup() {
-  if (!isFolderSupported()) return
+  if (!isFolderSupported() || isWatching) return
+  isWatching = true
   // Another tab has chosen or left a folder, or has saved.
-  window.addEventListener('storage', ({ key }) => key === META_KEY && showMeta())
+  window.addEventListener('storage', ({ key }) => key === META_KEY && checkFolder())
   document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && isDue && saveToFolder())
-  await checkFolder()
+  // What was practiced while the site could not write goes to the file now.
+  if ((await checkFolder()) === 'on') requestSave(0)
 }
 
-/** Looks whether the site may still write to the folder, without asking the user. */
-async function checkFolder() {
+/** Looks whether the site may still write to the folder, without asking the user and without writing. */
+async function checkFolder(): Promise<FolderStatus | undefined> {
   try {
     const folder = await readFolder()
     if (!folder) {
       // The storage without the folder is of no use.
       if (readMeta()) writeMeta(undefined)
-      return showMeta()
+      showMeta()
+      return 'off'
     }
     const permission = await folder.queryPermission({ mode: 'readwrite' })
     const { status } = store.get(stateAtom)
     // An error stays until a write works again.
-    if (permission !== 'granted') showMeta('paused')
-    else showMeta(status === 'missing' || status === 'failed' ? status : 'on')
-    if (permission === 'granted') requestSave(0)
+    const next = permission !== 'granted' ? 'paused' : status === 'missing' || status === 'failed' ? status : 'on'
+    showMeta(next)
+    return next
   } catch (error) {
     console.error('Failed to read the backup folder:', error)
+    return undefined
   }
 }
 
