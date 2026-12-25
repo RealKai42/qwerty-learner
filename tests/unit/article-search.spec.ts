@@ -64,6 +64,7 @@ test('the Chinese classics are found by their authors, their first lines and the
   expect(find('静夜思')).toEqual(['tangjue'])
   expect(find('李白').sort()).toEqual(['moon', 'tangjue', 'tangqi'])
   expect(find('唐诗').sort()).toEqual(['moon', 'tangjue', 'tanglv', 'tangqi'])
+  expect(find('中国')).toEqual(expect.arrayContaining(classics.map(({ id }) => id)))
   expect(find('苏东坡')).toEqual(['shuidiao'])
   expect(find('论语').sort()).toEqual(['lunyuren', 'lunyuxue'])
   expect(find('古诗').sort()).toEqual(

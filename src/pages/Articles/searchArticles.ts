@@ -109,7 +109,7 @@ const KIND_NAMES: Record<LibraryArticle['kind'], string[]> = {
 }
 const CHINESE_CLASSIC_NAMES = {
   poem: ['古诗', '诗词', '古诗词', '中国古诗', '国学'],
-  text: ['古文', '文言文', '国学', '课文'],
+  text: ['中国古文', '古文', '文言文', '国学', '课文'],
 }
 const LEVEL_NAMES = {
   1: ['简单', '容易', '入门', '初级', 'easy'],
