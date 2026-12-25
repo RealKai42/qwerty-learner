@@ -1,0 +1,56 @@
+Qwerty Learner: licenses of the texts in the article library
+
+Most texts of the library are in the public domain. The texts below are used
+under a license that asks to name the author and the license. Links and marks
+of emphasis were removed from all of them, and some are abridged; the page of
+each article says which. The Chinese translations were made by AI for Qwerty
+Learner and are not by the authors.
+
+
+The Twelve-Factor App
+https://github.com/heroku/12factor
+
+Articles: One Codebase, Many Deploys; Store Config in the Environment;
+Declare Your Dependencies; Stateless Processes; Fast Startup, Graceful
+Shutdown; Keep Dev and Prod Alike; Treat Logs as Event
+Streams; Backing Services as Attached Resources.
+
+The MIT License (MIT)
+
+Copyright (c) 2012 Adam Wiggins
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Google Engineering Practices Documentation
+https://github.com/google/eng-practices
+By Google, used under the Creative Commons Attribution 3.0 license:
+https://creativecommons.org/licenses/by/3.0/
+
+
+Open Source Guides
+https://github.com/github/opensource.guide
+Content based on github.com/github/opensource.guide used under the CC-BY-4.0 license.
+https://creativecommons.org/licenses/by/4.0/
+
+
+Semantic Versioning 2.0.0
+https://github.com/semver/semver
+By Tom Preston-Werner, used under the Creative Commons Attribution 3.0
+license: https://creativecommons.org/licenses/by/3.0/

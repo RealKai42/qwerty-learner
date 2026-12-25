@@ -1,0 +1,100 @@
+[
+ [
+  {
+   "en": "Small, simple CLs are:",
+   "zh": "小而简单的改动："
+  }
+ ],
+ [
+  {
+   "en": "Reviewed more quickly.",
+   "zh": "评审得更快。"
+  },
+  {
+   "en": "It's easier for a reviewer to find five minutes several times to review small CLs than to set aside a 30 minute block to review one large CL.",
+   "zh": "评审者挤出几个五分钟来看几个小改动，比专门留出三十分钟看一个大改动容易。"
+  }
+ ],
+ [
+  {
+   "en": "Reviewed more thoroughly.",
+   "zh": "评审得更仔细。"
+  },
+  {
+   "en": "With large changes, reviewers and authors tend to get frustrated by large volumes of detailed commentary shifting back and forth -",
+   "zh": "改动一大，大量细碎的评论来来回回，评审者和作者都容易烦躁，"
+  },
+  {
+   "en": "sometimes to the point where important points get missed or dropped.",
+   "zh": "有时甚至会漏掉或丢掉重要的地方。"
+  }
+ ],
+ [
+  {
+   "en": "Less likely to introduce bugs.",
+   "zh": "更不容易引入缺陷。"
+  },
+  {
+   "en": "Since you're making fewer changes, it's easier for you and your reviewer",
+   "zh": "因为改得少，你和评审者都更容易"
+  },
+  {
+   "en": "to reason effectively about the impact of the CL and see if a bug has been introduced.",
+   "zh": "想清楚这个改动的影响，看出有没有引入缺陷。"
+  }
+ ],
+ [
+  {
+   "en": "Less wasted work if they are rejected.",
+   "zh": "被否决时浪费的功夫更少。"
+  },
+  {
+   "en": "If you write a huge CL and then your reviewer says that the overall direction is wrong, you've wasted a lot of work.",
+   "zh": "如果你写了一个巨大的改动，评审者却说整体方向错了，你就白费了很多功夫。"
+  }
+ ],
+ [
+  {
+   "en": "Easier to merge.",
+   "zh": "更容易合并。"
+  },
+  {
+   "en": "Working on a large CL takes a long time, so you will have lots of conflicts when you merge, and you will have to merge frequently.",
+   "zh": "做一个大改动要花很长时间，合并时会有很多冲突，而且得经常合并。"
+  }
+ ],
+ [
+  {
+   "en": "Easier to design well.",
+   "zh": "更容易设计好。"
+  },
+  {
+   "en": "It's a lot easier to polish the design and code health of a small change than it is to refine all the details of a large change.",
+   "zh": "打磨一个小改动的设计和代码质量，比理顺一个大改动的所有细节容易得多。"
+  }
+ ],
+ [
+  {
+   "en": "Less blocking on reviews.",
+   "zh": "更少被评审卡住。"
+  },
+  {
+   "en": "Sending self-contained portions of your overall change allows you to continue coding while you wait for your current CL in review.",
+   "zh": "把整个改动里能独立成立的部分先发出去，你就可以一边等评审，一边继续写代码。"
+  }
+ ],
+ [
+  {
+   "en": "Simpler to roll back.",
+   "zh": "回滚更简单。"
+  },
+  {
+   "en": "A large CL will more likely touch files that get updated between the initial CL submission and a rollback CL,",
+   "zh": "大改动更可能碰到那些在最初提交和回滚之间又被别人改过的文件，"
+  },
+  {
+   "en": "complicating the rollback (the intermediate CLs will probably need to be rolled back too).",
+   "zh": "让回滚变得复杂（中间那些改动多半也得一起回滚）。"
+  }
+ ]
+]
