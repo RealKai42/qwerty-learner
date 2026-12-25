@@ -79,7 +79,14 @@ const DraftEditor = forwardRef<DraftEditorHandle, DraftEditorProps>(function Dra
         spellCheck={false}
         autoCapitalize="off"
         aria-label={t('article.paste.text')}
-        onChange={(e) => onChange(e.target.value)}
+        onChange={(e) => {
+          const area = e.target
+          onChange(area.value)
+          // The undo of a big step selects the whole text, and the next letter would take its place.
+          const isUndo = (e.nativeEvent as InputEvent).inputType === 'historyUndo'
+          if (isUndo && area.selectionStart === 0 && area.selectionEnd === area.value.length)
+            area.setSelectionRange(area.value.length, area.value.length)
+        }}
         className={`${textStyle} absolute inset-0 block h-full w-full resize-none overflow-hidden border-0 bg-transparent pb-6 pt-1 text-transparent caret-gray-900 outline-none selection:bg-indigo-200/60 selection:text-transparent focus:ring-0 dark:caret-gray-100 dark:selection:bg-indigo-400/30`}
       />
     </div>
