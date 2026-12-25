@@ -449,7 +449,7 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
-            name: '考研闪过',
+            name: '考研 shanguo',
             volumes: [
               ['kaoyanshanguo2025', '2025'],
               ['kaoyanshanguo_2023', '2023'],
@@ -659,7 +659,7 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
-            name: '雅思wang 听力语料库',
+            name: '雅思 wang 听力语料库',
             volumes: [
               ['ieltsWang3', '第 3 章'],
               ['ieltsWang4', '第 4 章'],

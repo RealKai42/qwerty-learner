@@ -175,7 +175,7 @@ test('leaving while the words load cancels the practice', async ({ page }) => {
   })
   const loaded = page.waitForResponse('**/dicts/CET6_T.json')
   await startButton(page).click()
-  await expect(page.getByRole('button', { name: '准备中...' })).toBeDisabled()
+  await expect(page.getByRole('button', { name: '准备中…' })).toBeDisabled()
   await page.keyboard.press('Escape')
   await loaded
   await page.waitForTimeout(300)

@@ -10,8 +10,10 @@ import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { db } from '@/utils/db'
+import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import { useSetAtom } from 'jotai'
-import { useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type RowDetailProps = {
@@ -62,11 +64,27 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
         ? currentRowDetail.records.reduce((acc, cur) => acc + cur.totalTime, 0) / currentRowDetail.records.length
         : 0
     const timeStr = (time / 1000).toFixed(2)
-    const correctCount = currentRowDetail.records.length
-    const wrongCount = currentRowDetail.wrongCount
-    const sumCount = correctCount + wrongCount
-    return { time: timeStr, sumCount, correctCount, wrongCount }
+    return { time: timeStr, wrongCount: currentRowDetail.wrongCount }
   }, [currentRowDetail.records, currentRowDetail.wrongCount])
+
+  // Each record is one time through the word. The list only has the times with a mistake, so the others are counted here.
+  const [practice, setPractice] = useState<{ key: groupedWordRecords; count: number }>()
+  useEffect(() => {
+    let isCurrent = true
+    const { word, dict } = currentRowDetail
+    db.wordRecords
+      .where('word')
+      .anyOf(getAllNames(word))
+      .filter((record) => record.dict === dict && getCurrentName(dict, record.word) === word)
+      .count()
+      .then((count) => isCurrent && setPractice({ key: currentRowDetail, count }))
+      // Without the database, the times with a mistake are all that is known.
+      .catch(() => isCurrent && setPractice({ key: currentRowDetail, count: currentRowDetail.records.length }))
+    return () => {
+      isCurrent = false
+    }
+  }, [currentRowDetail])
+  const practiceCount = practice?.key === currentRowDetail ? practice.count : undefined
 
   useActionHotkey('pronounce', () => wordPronunciationIconRef.current?.play())
 
@@ -91,10 +109,9 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
         )}
       </div>
       {word && <p className="mt-2 text-center text-gray-700 dark:text-gray-200">{word.trans.join('；')}</p>}
-      <dl className="mt-8 grid w-full grid-cols-4 border-t border-gray-200 pt-5 dark:border-gray-700">
+      <dl className="mt-8 grid w-full grid-cols-3 border-t border-gray-200 pt-5 dark:border-gray-700">
         <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
-        <Metric name={t('errorBook.correctCount')} value={rowDetailData.correctCount} />
-        <Metric name={t('errorBook.practiceCount')} value={rowDetailData.sumCount} />
+        <Metric name={t('errorBook.practiceCount')} value={practiceCount ?? '–'} />
         <Metric name={t('errorBook.averageTime')} value={t('settings.advanced.seconds', { seconds: rowDetailData.time })} />
       </dl>
       <RowPagination className="mt-6" allRecords={allRecords} />
@@ -113,7 +130,5 @@ function Metric({ name, value }: { name: string; value: number | string }) {
 
 type RowDetailData = {
   time: string
-  sumCount: number
-  correctCount: number
   wrongCount: number
 }

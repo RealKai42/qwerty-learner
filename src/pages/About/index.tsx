@@ -8,6 +8,7 @@ import StartPractice from './StartPractice'
 import { SupportDialog, SupportHeaderButton, SupportLink } from './Support'
 import { AboutFooter, AboutHeader } from './frame'
 import {
+  ArticlePicture,
   DictationPicture,
   HeatmapPicture,
   KnownWordPicture,
@@ -16,6 +17,7 @@ import {
   ResultPicture,
   RetypePicture,
   ReviewPicture,
+  SentencePicture,
 } from './pictures'
 import { useLeaveWithEscape } from './useLeaveWithEscape'
 import logo from '@/assets/logo.svg'
@@ -101,7 +103,7 @@ export default function AboutPage() {
       <main>
         <div className={WRAPPER}>
           <section className="pt-9 text-center md:pt-[76px]">
-            <h1 className={`text-[min(5.8vw,30px)] font-bold leading-[1.25] tracking-tight md:text-[42px] lg:text-[54px] ${PHRASES}`}>
+            <h1 className={`text-[min(5.8vw,30px)] font-bold leading-[1.25] md:text-[42px] lg:text-[54px] ${PHRASES}`}>
               <Slogan />
             </h1>
             <p
@@ -152,6 +154,15 @@ export default function AboutPage() {
             </FeatureCard>
             <FeatureCard title="认识的词，直接跳过" description="点一下对勾标为熟词，所有词典都不再出现，时间留给不会的词。">
               <KnownWordPicture />
+            </FeatureCard>
+          </FeatureGroup>
+
+          <FeatureGroup title="从单词，到句子和文章" description="词记住了，放进句子里再打一遍，才知道它怎么用。">
+            <FeatureCard title="把单词放回句子里" description="每个词配一句例句。第一遍看着打，第二遍挖空，第二天只看中文。">
+              <SentencePicture />
+            </FeatureCard>
+            <FeatureCard title="整篇文章，一句一句打完" description="寓言、名著选段、演讲和诗，也可以贴进自己的英文文章来练。">
+              <ArticlePicture />
             </FeatureCard>
           </FeatureGroup>
 
@@ -227,7 +238,7 @@ export default function AboutPage() {
 
           <section className="pb-[72px] pt-20 text-center md:pb-[110px] md:pt-[120px]">
             <img src={logo} className="mx-auto mb-3.5 w-[76px] md:w-[92px]" alt="" />
-            <h2 className="text-[31px] font-bold leading-tight tracking-tight md:text-[44px]">现在就打几个词</h2>
+            <h2 className="text-[31px] font-bold leading-tight md:text-[44px]">现在就打几个词</h2>
             <p className={`mb-6 ${LEAD}`}>不用注册，不用下载。</p>
             <StartPractice />
           </section>

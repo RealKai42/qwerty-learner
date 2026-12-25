@@ -170,7 +170,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nhce3-1',
-    name: '新视野读写教程1',
+    name: '新视野读写教程 1',
     description: '新视野大学英语读写教程第一册，第三版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -181,7 +181,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nhce3-2',
-    name: '新视野读写教程2',
+    name: '新视野读写教程 2',
     description: '新视野大学英语读写教程第二册，第三版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -192,7 +192,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nhce3-3',
-    name: '新视野读写教程3',
+    name: '新视野读写教程 3',
     description: '新视野大学英语读写教程第三册，第三版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -203,7 +203,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nhce3-4',
-    name: '新视野读写教程4',
+    name: '新视野读写教程 4',
     description: '新视野大学英语读写教程第四册，第三版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -214,7 +214,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-adv-1',
-    name: '大学进阶英语1',
+    name: '大学进阶英语 1',
     description: '全新版大学进阶英语综合教程第一册',
     category: '中国考试',
     tags: ['大学教材'],
@@ -225,7 +225,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-adv-2',
-    name: '大学进阶英语2',
+    name: '大学进阶英语 2',
     description: '全新版大学进阶英语综合教程第二册',
     category: '中国考试',
     tags: ['大学教材'],
@@ -236,7 +236,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-adv-3',
-    name: '大学进阶英语3',
+    name: '大学进阶英语 3',
     description: '全新版大学进阶英语综合教程第三册',
     category: '中国考试',
     tags: ['大学教材'],
@@ -247,7 +247,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-adv-4',
-    name: '大学进阶英语4',
+    name: '大学进阶英语 4',
     description: '全新版大学进阶英语综合教程第四册',
     category: '中国考试',
     tags: ['大学教材'],
@@ -258,7 +258,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nsce2-1',
-    name: '新标准大学英语1',
+    name: '新标准大学英语 1',
     description: '新标准大学英语综合教程第一册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -269,7 +269,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nsce2-2',
-    name: '新标准大学英语2',
+    name: '新标准大学英语 2',
     description: '新标准大学英语综合教程第二册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -280,7 +280,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nsce2-3',
-    name: '新标准大学英语3',
+    name: '新标准大学英语 3',
     description: '新标准大学英语综合教程第三册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -291,7 +291,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nsce2-4',
-    name: '新标准大学英语4',
+    name: '新标准大学英语 4',
     description: '新标准大学英语综合教程第四册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -302,7 +302,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-major2-1',
-    name: '新世纪英专综合教程1',
+    name: '新世纪英专综合教程 1',
     description: '新世纪英语专业综合教程第一册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -313,7 +313,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-major2-2',
-    name: '新世纪英专综合教程2',
+    name: '新世纪英专综合教程 2',
     description: '新世纪英语专业综合教程第二册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -324,7 +324,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-major2-3',
-    name: '新世纪英专综合教程3',
+    name: '新世纪英专综合教程 3',
     description: '新世纪英语专业综合教程第三册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -335,7 +335,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-major2-4',
-    name: '新世纪英专综合教程4',
+    name: '新世纪英专综合教程 4',
     description: '新世纪英语专业综合教程第四册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -346,7 +346,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-major2-5',
-    name: '新世纪英专综合教程5',
+    name: '新世纪英专综合教程 5',
     description: '新世纪英语专业综合教程第五册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -357,7 +357,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'nce-major2-6',
-    name: '新世纪英专综合教程6',
+    name: '新世纪英专综合教程 6',
     description: '新世纪英语专业综合教程第六册，第二版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -368,7 +368,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'advanced-english3-1',
-    name: '高级英语1',
+    name: '高级英语 1',
     description: '英语专业高级英语第一册，第三版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -379,7 +379,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'advanced-english3-2',
-    name: '高级英语2',
+    name: '高级英语 2',
     description: '英语专业高级英语第二册，第三版',
     category: '中国考试',
     tags: ['大学教材'],
@@ -786,7 +786,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'kaoyanshanguo_2023',
-    name: '考研闪过 2023',
+    name: '考研 shanguo 2023',
     description: '2023 版，按高频、中频、低频分组',
     category: '中国考试',
     tags: ['考研'],
@@ -797,7 +797,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: '926',
-    name: '考研926词汇',
+    name: '考研 926 词',
     description: '只收 926 个核心词，按字母排列，适合时间紧时用',
     category: '中国考试',
     tags: ['考研'],
@@ -830,8 +830,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: '2024HongBao T1',
-    name: '2024考研英语hongbaoshu(上)',
-    description: '2024考研英语hongbaoshu必考词（上）',
+    name: '2024 考研英语 hongbaoshu（上）',
+    description: '2024 版考研必考词的上半部分，同根词排在一起',
     category: '中国考试',
     tags: ['考研'],
     url: '/dicts/2024HongBao_T1.json',
@@ -841,8 +841,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: '2024HongBao T2',
-    name: '2024考研英语hongbaoshu(下)',
-    description: '2024考研英语hongbaoshu必考词（下）',
+    name: '2024 考研英语 hongbaoshu（下）',
+    description: '2024 版考研必考词的下半部分，同根词排在一起',
     category: '中国考试',
     tags: ['考研'],
     url: '/dicts/2024HongBao_T2.json',
@@ -852,7 +852,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'hongbaoshu-2026',
-    name: '2026考研英语 hongbaoshu',
+    name: '2026 考研英语 hongbaoshu',
     description: '2026 考研词汇，先必考词，再基础词和超纲词',
     category: '中国考试',
     tags: ['考研'],
@@ -919,7 +919,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'kaoyanshanguo2025',
     name: '考研 shanguo 2025',
-    description: '考研 shanguo 2025',
+    description: '2025 版考研高频词，同根词排在一起，不含基础词',
     category: '中国考试',
     tags: ['考研'],
     url: '/dicts/kaoyanshanguo2025.json',
@@ -985,7 +985,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'Geophysics1988',
     name: '地球物理学名词',
-    description: '地球物理学名词1988',
+    description: '1988 年公布的地球物理学名词，多为短语，按学科分支排列',
     category: '中国考试',
     tags: ['专业英语'],
     url: '/dicts/Geophysics1988.json',
@@ -1028,8 +1028,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'self-study_English1',
-    name: '自考1800高频单词',
-    description: '自考1800高频单词',
+    name: '自考 1800 高频词',
+    description: '自考英语高频 1800 词，含基础词，按字母排列',
     category: '中国考试',
     tags: ['自考英语二'],
     url: '/dicts/self-study_English1.json',
@@ -1040,7 +1040,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'self-study_English2',
     name: '自考英语二高频悠悠单词',
-    description: '自考英语二高频悠悠单词',
+    description: '自考英语（二）高频词，含基础词，大致按字母排列',
     category: '中国考试',
     tags: ['自考英语二'],
     url: '/dicts/self-study_English2.json',
@@ -1050,8 +1050,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'self-study_English3',
-    name: '自考英语二完整单词',
-    description: '00015自考英语二完整单词书',
+    name: '自考英语二完整词表',
+    description: '自考英语（二）（课程代码 00015）的全部单词，含短语，按课本顺序',
     category: '中国考试',
     tags: ['自考英语二'],
     url: '/dicts/self-study_English3.json',
@@ -1072,8 +1072,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'coca_20000',
-    name: 'COCA20000词',
-    description: 'COCA20000词',
+    name: 'COCA 20000 词',
+    description: 'COCA 语料库最常用的 20000 词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/coca20000.json',
@@ -1083,7 +1083,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'common5000',
-    name: '常用英语5000词',
+    name: '常用英语 5000 词',
     description: 'COCA 语料库最常用 5000 词，带中文释义',
     category: '中国考试',
     tags: ['其他'],
@@ -1094,8 +1094,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: '4000_Essential_English_Words1',
-    name: 'Essential Words',
-    description: '4000 Essential English Words meaning',
+    name: 'Essential Words（英文释义）',
+    description: '4000 Essential English Words 的词，释义是英文解释',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/4000_Essential_English_Words-meaning.json',
@@ -1105,8 +1105,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: '4000_Essential_English_Words2',
-    name: 'Essential Words',
-    description: '4000 Essential English Words sentence',
+    name: 'Essential Words（例句）',
+    description: '4000 Essential English Words 的词，释义的位置放的是一句英文例句',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/4000_Essential_English_Words-sentence.json',
@@ -1116,8 +1116,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'longman_communication_3000_words',
-    name: 'Longman Communication 3000',
-    description: 'Most frequent words in both spoken and written English',
+    name: '朗文交际 3000 词',
+    description: '口语和书面语里最常用的 3000 词，含基础词，按字母排列',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Longman_Communication_3000.json',
@@ -1127,8 +1127,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'top_2000_English_Words',
-    name: 'Top 2000 words',
-    description: 'with highest frequency',
+    name: '最常用 2000 词',
+    description: '使用频率最高的单词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/top2000words.json',
@@ -1138,8 +1138,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'top_1500_nouns_Words',
-    name: 'Top 1500 Nouns',
-    description: 'with highest frequency',
+    name: '最常用 1500 名词',
+    description: '使用频率最高的名词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Top1500NounWords.json',
@@ -1149,8 +1149,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'top_1000_verb_Words',
-    name: 'Top 1000 Verbs',
-    description: 'with highest frequency',
+    name: '最常用 1000 动词',
+    description: '使用频率最高的动词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Top1000VerbWords.json',
@@ -1160,8 +1160,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'top_500_Adj_Words',
-    name: 'Top 500 adj.',
-    description: 'with highest frequency',
+    name: '最常用 500 形容词',
+    description: '使用频率最高的形容词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Top500AdjectiveWords.json',
@@ -1171,8 +1171,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'top_250_Adv_Words',
-    name: 'Top 250 adv.',
-    description: 'with highest frequency',
+    name: '最常用 250 副词',
+    description: '使用频率最高的副词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Top250AdverbWords.json',
@@ -1182,8 +1182,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'top_60_Pronouns',
-    name: 'Top 60 pron.',
-    description: 'with highest frequency',
+    name: '最常用 60 代词',
+    description: '使用频率最高的代词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Top60Pronouns.json',
@@ -1193,8 +1193,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'top_50_Prepositions',
-    name: 'Top 50 prep.',
-    description: 'with highest frequency',
+    name: '最常用 50 介词',
+    description: '使用频率最高的介词，从最常用的排起',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Top50Prepositions.json',
@@ -1204,8 +1204,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'suffix word',
-    name: 'suffix word',
-    description: 'common suffix',
+    name: '常见后缀',
+    description: '126 个后缀，每条是三个带这个后缀的词，释义是后缀的意思（英文）',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/suffix_word.json',
@@ -1215,8 +1215,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'word roots1',
-    name: 'word roots1',
-    description: 'common roots',
+    name: '常见词根和前缀',
+    description: '369 组词根和前缀，每条是几个同根的词，释义是词根的意思（英文）',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/word_roots1.json',
@@ -1228,7 +1228,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'adult self-study examination',
     name: '专升本词汇',
-    description: '专升本词汇，收词比「专升本3000词」多约 700 个',
+    description: '专升本词汇，收词比「专升本 3000 词」多约 700 个',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/adult-self-study-examination.json',
@@ -1272,7 +1272,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'Merriam_Webster_sVocabularyBuilder',
     name: '韦氏词根词典',
-    description: '韦氏词根词典',
+    description: '按词根分组排列，不含基础词',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Merriam_Webster_sVocabularyBuilder.json',
@@ -1282,8 +1282,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'tingshuokaoshi',
-    name: '听说考试常见词汇',
-    description: '听说考试16个场景常见词汇量',
+    name: '听说考试常见词',
+    description: '16 个生活场景的词和短语，按场景排列',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/tingshuokaoshi.json',
@@ -1293,8 +1293,8 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'TOEFL_ZhangHongYan',
-    name: 'ZhangHongYan的TOEFL词汇书',
-    description: 'ZhangHongYan的TOEFL词汇书-词以类记',
+    name: 'zhanghongyan TOEFL 词汇书',
+    description: '按学科和话题分类排列，不含基础词',
     category: '国际考试',
     tags: ['TOEFL'],
     url: '/dicts/TOEFL_ZhangHongYan.json',
@@ -1304,7 +1304,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: '2025KaoYanHongBaoShu',
-    name: '2025考研英语词汇hongbao书',
+    name: '2025 考研英语 hongbaoshu',
     description: '2025 考研词汇，考研词典里收词最全，含基础词',
     category: '中国考试',
     tags: ['考研'],
@@ -1315,7 +1315,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: '3000_ClassRoom_English_Words',
-    name: '专升本3000词',
+    name: '专升本 3000 词',
     description: '专升本词汇，含 a、the 等基础词，按字母排列',
     category: '中国考试',
     tags: ['大学英语'],
@@ -1327,8 +1327,8 @@ const chinaExam: DictionaryResource[] = [
 
   {
     id: 'frequently_used_words01',
-    name: '超频单词level 1',
-    description: '超频单词level 1',
+    name: '超高频词 第 1 级',
+    description: '最常用的词分成三级，这是第 1 级，按字母排列',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/frequently_used_word01.json',
@@ -1339,8 +1339,8 @@ const chinaExam: DictionaryResource[] = [
 
   {
     id: 'frequently_used_words02',
-    name: '超频单词level 2',
-    description: '超频单词level 2',
+    name: '超高频词 第 2 级',
+    description: '最常用的词分成三级，这是第 2 级，按字母排列',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/frequently_used_word02.json',
@@ -1351,8 +1351,8 @@ const chinaExam: DictionaryResource[] = [
 
   {
     id: 'frequently_used_words03',
-    name: '超频单词level 3',
-    description: '超频单词level 3',
+    name: '超高频词 第 3 级',
+    description: '最常用的词分成三级，这是第 3 级，按字母排列',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/frequently_used_word03.json',
@@ -1363,7 +1363,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'roger',
     name: "Roger's Words",
-    description: '学习、工作常用英语',
+    description: '学习和工作里常用的词，从 Z 到 A 排列',
     category: '英语词典',
     tags: ['课外词汇'],
     url: '/dicts/RogersWords.json',
@@ -1389,7 +1389,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'gmat',
     name: 'GMAT',
-    description: 'GMAT 词库',
+    description: 'GMAT 常考词，顺序打乱',
     category: '国际考试',
     tags: ['GMAT'],
     url: '/dicts/GMAT_3_T.json',
@@ -1400,7 +1400,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'gre',
     name: 'GRE',
-    description: 'GRE 词库',
+    description: 'GRE 常考词，收词多，顺序打乱',
     category: '国际考试',
     tags: ['GRE'],
     url: '/dicts/GRE_3_T.json',
@@ -1410,8 +1410,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'gre1500',
-    name: 'GRE重点1500词-fen哥',
-    description: 'GRE & TEM8 重叠高频词汇',
+    name: 'GRE 重点 1500 词（fen哥）',
+    description: 'GRE 和专八都常考的高频词，顺序打乱',
     category: '国际考试',
     tags: ['GRE'],
     url: '/dicts/GRE_1500.json',
@@ -1421,7 +1421,7 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'gre3000',
-    name: 'GRE3000',
+    name: 'GRE 3000',
     description: 'GRE 核心词，顺序打乱',
     category: '国际考试',
     tags: ['GRE'],
@@ -1432,8 +1432,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'GRE-computer-based-test',
-    name: 'GRE机经词汇',
-    description: 'GRE机经词汇',
+    name: 'GRE 机经词汇',
+    description: '机考常见词，释义先英文后中文，按字母排列',
     category: '国际考试',
     tags: ['GRE'],
     url: '/dicts/GRE-computer-based-test.json',
@@ -1443,8 +1443,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'ZaiYaoNiMing_GRE3000',
-    name: '再要你命GRE3000',
-    description: '再要你命GRE3000词库-有词性新版',
+    name: '再要你命 GRE 3000',
+    description: 'GRE 核心词，带词性，按字母排列',
     category: '国际考试',
     tags: ['GRE'],
     url: '/dicts/ZaiYaoNiMing_GRE3000.json',
@@ -1454,8 +1454,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'GRE_equivalent',
-    name: 'GRE等价词',
-    description: 'GRE等价词',
+    name: 'GRE 等价词',
+    description: '句子等价题常考的词，释义是它的同义词（英文）',
     category: '国际考试',
     tags: ['GRE'],
     url: '/dicts/GRE_equivalent.json',
@@ -1465,8 +1465,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'GRE_ciyileiji',
-    name: 'GRE词以类记',
-    description: 'GRE词以类记',
+    name: 'GRE 词以类记',
+    description: '按话题分类排列，GRE 词典里收词最多',
     category: '国际考试',
     tags: ['GRE'],
     url: '/dicts/gre-ciyileiji.json',
@@ -1476,8 +1476,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'biomedical-terms',
-    name: '生物医学专业英语词汇',
-    description: '生物医学专业英语词汇',
+    name: '生物医学专业词汇',
+    description: '生物医学专业英语的常见术语，含少量短语',
     category: '专业词汇',
     tags: ['生物'],
     url: '/dicts/BIOmedical.json',
@@ -1510,7 +1510,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'IELTS_tinglichangjing',
     name: '雅思听力场景词汇',
-    description: '雅思听力场景词汇',
+    description: '按租房、银行等听力场景排列，含短语',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_tinglichangjing.json',
@@ -1521,7 +1521,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'liuxialai-ielts-listening-highfreq',
     name: '刘夏来听力高频词',
-    description: '刘夏来听力高频词',
+    description: '雅思听力高频词，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/liuxialai_ielts_listening_highfreq.json',
@@ -1531,7 +1531,7 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'ielts_disorder',
-    name: 'IELTS乱序完整版',
+    name: 'IELTS 完整版（乱序）',
     description: '收词最全，含基础词，顺序打乱',
     category: '国际考试',
     tags: ['IELTS'],
@@ -1542,7 +1542,7 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'ielts_order',
-    name: 'IELTS顺序完整版',
+    name: 'IELTS 完整版（正序）',
     description: '收词最全，含基础词，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
@@ -1575,8 +1575,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'heqiong',
-    name: 'heQiong雅思听力必考词汇',
-    description: '综合测试',
+    name: 'heqiong 雅思听力必考词汇',
+    description: '雅思听力常考词，顺序打乱',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/HeQiong_IELTS.json',
@@ -1586,8 +1586,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'ieltsWang3',
-    name: '雅思wang C3',
-    description: '雅思听力特别名词语料库',
+    name: '雅思 wang C3',
+    description: '听力里的特别名词，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_WANG_3.json',
@@ -1597,8 +1597,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'ieltsWang4',
-    name: '雅思wang C4',
-    description: '雅思听力形容词副词语料库',
+    name: '雅思 wang C4',
+    description: '听力里的形容词和副词，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_WANG_4.json',
@@ -1608,8 +1608,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'ieltsWang5',
-    name: '雅思wang C5',
-    description: '吞音连读混合训练语料库',
+    name: '雅思 wang C5',
+    description: '吞音、连读的短语混合训练',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_WANG_5.json',
@@ -1619,8 +1619,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'ieltsWang11',
-    name: '雅思wang C11',
-    description: '综合测试',
+    name: '雅思 wang C11',
+    description: '综合测试，单词和短语混排',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_WANG_11.json',
@@ -1631,7 +1631,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'DuckCircle_IELTS',
     name: '鸭圈雅思核心词',
-    description: '鸭圈雅思核心词',
+    description: '雅思核心词，同一个词的各种词形和短语排在一起',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/DuckCircle_IELTS.json',
@@ -1710,7 +1710,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'IELTS-807',
     name: '雅思 wanglu 807',
-    description: '雅思 wanglu 807',
+    description: '雅思听力场景词和短语，按场景排列，条目比第 2 版那本多一倍',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/ielts-807.json',
@@ -1732,7 +1732,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ielts-real-5',
     name: '雅思 real 词汇 5',
-    description: '雅思 real 词汇 （5频词汇及变频）',
+    description: '按出现次数分成 5 本，这本是出现 5 次的词和它们的变形，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/ielts-real-5.json',
@@ -1743,7 +1743,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ielts-real-4',
     name: '雅思 real 词汇 4',
-    description: '雅思 real 词汇 （4频词汇及变频）',
+    description: '按出现次数分成 5 本，这本是出现 4 次的词和它们的变形，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/ielts-real-4.json',
@@ -1754,7 +1754,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ielts-real-3',
     name: '雅思 real 词汇 3',
-    description: '雅思 real 词汇 （3频词汇及变频）',
+    description: '按出现次数分成 5 本，这本是出现 3 次的词和它们的变形，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/ielts-real-3.json',
@@ -1765,7 +1765,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ielts-real-2',
     name: '雅思 real 词汇 2',
-    description: '雅思 real 词汇 （2频词汇及变频）',
+    description: '按出现次数分成 5 本，这本是出现 2 次的词和它们的变形，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/ielts-real-2.json',
@@ -1776,7 +1776,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ielts-real-1',
     name: '雅思 real 词汇 1',
-    description: '雅思 real 词汇 （1频词汇及变频）',
+    description: '按出现次数分成 5 本，这本是出现 1 次的词和它们的变形，按字母排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/ielts-real-1.json',
@@ -1786,8 +1786,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS9988wangyong',
-    name: '雅思9988wangyong',
-    description: '雅思9988wangyong',
+    name: '雅思 9988 wangyong',
+    description: '听力里要听写的电话号码、编号、单词和短语',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS9988wangyong.json',
@@ -1797,8 +1797,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTSKingLu807',
-    name: 'wanglu807雅思词汇听力第2版',
-    description: 'wanglu807雅思词汇听力第2版',
+    name: 'wanglu 807 雅思听力（第 2 版）',
+    description: '雅思听力场景词，按教育、住宿等场景排列',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTSKingLu807.json',
@@ -1808,8 +1808,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTSXDF7000',
-    name: '100个句子记完7000个雅思单词',
-    description: 'xdf 100个句子记完7000个雅思单词 词汇表',
+    name: '100 个句子记完 7000 个雅思单词',
+    description: 'xdf 的词汇表，按 100 个例句分组排列，释义带助记',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_XDF_7000.json',
@@ -1819,8 +1819,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-oral-900',
-    name: '雅思口语 900 beta版',
-    description: '雅思口语 900 句, 需在 qwerty 设置中调小英语字体',
+    name: '雅思口语 900 句',
+    description: '整句练习，句子较长，建议在设置里把字号调小',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-oral-900.json',
@@ -1830,8 +1830,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task1',
-    name: 'xdf听力 雅思中级直通车 day1',
-    description: 'xdf听力 雅思中级直通车 day1',
+    name: 'xdf 听力 雅思中级直通车 · 第 1 天',
+    description: '雅思听力场景词，共 19 天，这是第 1 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task1.json',
@@ -1841,8 +1841,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task2',
-    name: 'xdf听力 雅思中级直通车 day2',
-    description: 'xdf听力 雅思中级直通车 day2',
+    name: 'xdf 听力 雅思中级直通车 · 第 2 天',
+    description: '雅思听力场景词，共 19 天，这是第 2 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task2.json',
@@ -1852,8 +1852,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task3',
-    name: 'xdf听力 雅思中级直通车 day3',
-    description: 'xdf听力 雅思中级直通车 day3',
+    name: 'xdf 听力 雅思中级直通车 · 第 3 天',
+    description: '雅思听力场景词，共 19 天，这是第 3 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task3.json',
@@ -1863,8 +1863,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task4',
-    name: 'xdf听力 雅思中级直通车 day4',
-    description: 'xdf听力 雅思中级直通车 day4',
+    name: 'xdf 听力 雅思中级直通车 · 第 4 天',
+    description: '雅思听力场景词，共 19 天，这是第 4 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task4.json',
@@ -1874,8 +1874,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task5',
-    name: 'xdf听力 雅思中级直通车 day5',
-    description: 'xdf听力 雅思中级直通车 day5',
+    name: 'xdf 听力 雅思中级直通车 · 第 5 天',
+    description: '雅思听力场景词，共 19 天，这是第 5 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task5.json',
@@ -1885,8 +1885,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task6',
-    name: 'xdf听力 雅思中级直通车 day6',
-    description: 'xdf听力 雅思中级直通车 day6',
+    name: 'xdf 听力 雅思中级直通车 · 第 6 天',
+    description: '雅思听力场景词，共 19 天，这是第 6 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task6.json',
@@ -1896,8 +1896,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task7',
-    name: 'xdf听力 雅思中级直通车 day7',
-    description: 'xdf听力 雅思中级直通车 day7',
+    name: 'xdf 听力 雅思中级直通车 · 第 7 天',
+    description: '雅思听力场景词，共 19 天，这是第 7 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task7.json',
@@ -1907,8 +1907,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task8',
-    name: 'xdf听力 雅思中级直通车 day8',
-    description: 'xdf听力 雅思中级直通车 day8',
+    name: 'xdf 听力 雅思中级直通车 · 第 8 天',
+    description: '雅思听力场景词，共 19 天，这是第 8 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task8.json',
@@ -1918,8 +1918,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task9',
-    name: 'xdf听力 雅思中级直通车 day9',
-    description: 'xdf听力 雅思中级直通车 day9',
+    name: 'xdf 听力 雅思中级直通车 · 第 9 天',
+    description: '雅思听力场景词，共 19 天，这是第 9 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task9.json',
@@ -1929,8 +1929,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task10',
-    name: 'xdf听力 雅思中级直通车 day10',
-    description: 'xdf听力 雅思中级直通车 day10',
+    name: 'xdf 听力 雅思中级直通车 · 第 10 天',
+    description: '雅思听力场景词，共 19 天，这是第 10 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task10.json',
@@ -1940,8 +1940,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task11',
-    name: 'xdf听力 雅思中级直通车 day11',
-    description: 'xdf听力 雅思中级直通车 day11',
+    name: 'xdf 听力 雅思中级直通车 · 第 11 天',
+    description: '雅思听力场景词，共 19 天，这是第 11 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task11.json',
@@ -1951,8 +1951,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task12',
-    name: 'xdf听力 雅思中级直通车 day12',
-    description: 'xdf听力 雅思中级直通车 day12',
+    name: 'xdf 听力 雅思中级直通车 · 第 12 天',
+    description: '雅思听力场景词，共 19 天，这是第 12 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task12.json',
@@ -1962,8 +1962,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task13',
-    name: 'xdf听力 雅思中级直通车 day13',
-    description: 'xdf听力 雅思中级直通车 day13',
+    name: 'xdf 听力 雅思中级直通车 · 第 13 天',
+    description: '雅思听力场景词，共 19 天，这是第 13 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task13.json',
@@ -1973,8 +1973,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task14',
-    name: 'xdf听力 雅思中级直通车 day14',
-    description: 'xdf听力 雅思中级直通车 day14',
+    name: 'xdf 听力 雅思中级直通车 · 第 14 天',
+    description: '雅思听力场景词，共 19 天，这是第 14 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task14.json',
@@ -1984,8 +1984,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task15',
-    name: 'xdf听力 雅思中级直通车 day15',
-    description: 'xdf听力 雅思中级直通车 day15',
+    name: 'xdf 听力 雅思中级直通车 · 第 15 天',
+    description: '雅思听力场景词，共 19 天，这是第 15 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task15.json',
@@ -1995,8 +1995,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task16',
-    name: 'xdf听力 雅思中级直通车 day16',
-    description: 'xdf听力 雅思中级直通车 day16',
+    name: 'xdf 听力 雅思中级直通车 · 第 16 天',
+    description: '雅思听力场景词，共 19 天，这是第 16 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task16.json',
@@ -2006,8 +2006,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task17',
-    name: 'xdf听力 雅思中级直通车 day17',
-    description: 'xdf听力 雅思中级直通车 day17',
+    name: 'xdf 听力 雅思中级直通车 · 第 17 天',
+    description: '雅思听力场景词，共 19 天，这是第 17 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task17.json',
@@ -2017,8 +2017,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task18',
-    name: 'xdf听力 雅思中级直通车 day18',
-    description: 'xdf听力 雅思中级直通车 day18',
+    name: 'xdf 听力 雅思中级直通车 · 第 18 天',
+    description: '雅思听力场景词，共 19 天，这是第 18 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task18.json',
@@ -2028,8 +2028,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-NeworientalDirect-Task19',
-    name: 'xdf听力 雅思中级直通车 day19',
-    description: 'xdf听力 雅思中级直通车 day19',
+    name: 'xdf 听力 雅思中级直通车 · 第 19 天',
+    description: '雅思听力场景词，共 19 天，这是第 19 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-NewOrientalDirect-Task19.json',
@@ -2039,8 +2039,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-1',
-    name: '雅思听力词汇18天 day1',
-    description: '雅思听力词汇18天 day1',
+    name: '雅思听力词汇 18 天 · 第 1 天',
+    description: '雅思听力词汇，共 18 天，这是第 1 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day1.json',
@@ -2050,8 +2050,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-2',
-    name: '雅思听力词汇18天 day2',
-    description: '雅思听力词汇18天 day2',
+    name: '雅思听力词汇 18 天 · 第 2 天',
+    description: '雅思听力词汇，共 18 天，这是第 2 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day2.json',
@@ -2061,8 +2061,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-3',
-    name: '雅思听力词汇18天 day3',
-    description: '雅思听力词汇18天 day3',
+    name: '雅思听力词汇 18 天 · 第 3 天',
+    description: '雅思听力词汇，共 18 天，这是第 3 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day3.json',
@@ -2072,8 +2072,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-4',
-    name: '雅思听力词汇18天 day4',
-    description: '雅思听力词汇18天 day4',
+    name: '雅思听力词汇 18 天 · 第 4 天',
+    description: '雅思听力词汇，共 18 天，这是第 4 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day4.json',
@@ -2083,8 +2083,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-5',
-    name: '雅思听力词汇18天 day5',
-    description: '雅思听力词汇18天 day5',
+    name: '雅思听力词汇 18 天 · 第 5 天',
+    description: '雅思听力词汇，共 18 天，这是第 5 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day5.json',
@@ -2094,8 +2094,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'toeflad',
-    name: 'TOEFL学术讨论',
-    description: '简单好拼的学术讨论写作词汇',
+    name: 'TOEFL 学术讨论写作',
+    description: '学术讨论写作里好用又好拼的词，按「表达重要」「表达削弱」等用途分组',
     category: '国际考试',
     tags: ['TOEFL'],
     url: '/dicts/TOEFL-AcademicDiscussion.json',
@@ -2105,8 +2105,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-6',
-    name: '雅思听力词汇18天 day6',
-    description: '雅思听力词汇18天 day6',
+    name: '雅思听力词汇 18 天 · 第 6 天',
+    description: '雅思听力词汇，共 18 天，这是第 6 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day6.json',
@@ -2116,8 +2116,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-7',
-    name: '雅思听力词汇18天 day7',
-    description: '雅思听力词汇18天 day7',
+    name: '雅思听力词汇 18 天 · 第 7 天',
+    description: '雅思听力词汇，共 18 天，这是第 7 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day7.json',
@@ -2127,8 +2127,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-8',
-    name: '雅思听力词汇18天 day8',
-    description: '雅思听力词汇18天 day8',
+    name: '雅思听力词汇 18 天 · 第 8 天',
+    description: '雅思听力词汇，共 18 天，这是第 8 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day8.json',
@@ -2138,8 +2138,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-9',
-    name: '雅思听力词汇18天 day9',
-    description: '雅思听力词汇18天 day9',
+    name: '雅思听力词汇 18 天 · 第 9 天',
+    description: '雅思听力词汇，共 18 天，这是第 9 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day9.json',
@@ -2149,8 +2149,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-10',
-    name: '雅思听力词汇18天 day10',
-    description: '雅思听力词汇18天 day10',
+    name: '雅思听力词汇 18 天 · 第 10 天',
+    description: '雅思听力词汇，共 18 天，这是第 10 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day10.json',
@@ -2160,8 +2160,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-11',
-    name: '雅思听力词汇18天 day11',
-    description: '雅思听力词汇18天 day11',
+    name: '雅思听力词汇 18 天 · 第 11 天',
+    description: '雅思听力词汇，共 18 天，这是第 11 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day11.json',
@@ -2171,8 +2171,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-12',
-    name: '雅思听力词汇18天 day12',
-    description: '雅思听力词汇18天 day12',
+    name: '雅思听力词汇 18 天 · 第 12 天',
+    description: '雅思听力词汇，共 18 天，这是第 12 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day12.json',
@@ -2182,8 +2182,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-13',
-    name: '雅思听力词汇18天 day13',
-    description: '雅思听力词汇18天 day13',
+    name: '雅思听力词汇 18 天 · 第 13 天',
+    description: '雅思听力词汇，共 18 天，这是第 13 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day13.json',
@@ -2193,8 +2193,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-14',
-    name: '雅思听力词汇18天 day14',
-    description: '雅思听力词汇18天 day14',
+    name: '雅思听力词汇 18 天 · 第 14 天',
+    description: '雅思听力词汇，共 18 天，这是第 14 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day14.json',
@@ -2204,8 +2204,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-15',
-    name: '雅思听力词汇18天 day15',
-    description: '雅思听力词汇18天 day15',
+    name: '雅思听力词汇 18 天 · 第 15 天',
+    description: '雅思听力词汇，共 18 天，这是第 15 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day15.json',
@@ -2215,8 +2215,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-16',
-    name: '雅思听力词汇18天 day16',
-    description: '雅思听力词汇18天 day16',
+    name: '雅思听力词汇 18 天 · 第 16 天',
+    description: '雅思听力词汇，共 18 天，这是第 16 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day16.json',
@@ -2226,8 +2226,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-17',
-    name: '雅思听力词汇18天 day17',
-    description: '雅思听力词汇18天 day17',
+    name: '雅思听力词汇 18 天 · 第 17 天',
+    description: '雅思听力词汇，共 18 天，这是第 17 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day17.json',
@@ -2237,8 +2237,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'IELTS-listening-18-days-18',
-    name: '雅思听力词汇18天 day18',
-    description: '雅思听力词汇18天 day18',
+    name: '雅思听力词汇 18 天 · 第 18 天',
+    description: '雅思听力词汇，共 18 天，这是第 18 天',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS-listening-18days-day18.json',
@@ -2249,7 +2249,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ket',
     name: 'KET',
-    description: 'KET 2021单词',
+    description: 'KET 2021 版词表，按话题排列',
     category: '国际考试',
     tags: ['KET'],
     url: '/dicts/ket2021.json',
@@ -2260,7 +2260,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'sat',
     name: 'SAT',
-    description: '美国 SAT 考试词库',
+    description: 'SAT 常考词，顺序打乱',
     category: '国际考试',
     tags: ['SAT'],
     url: '/dicts/SAT_3_T.json',
@@ -2271,7 +2271,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'act-words',
     name: 'ACT',
-    description: '美国 ACT 考试核心词汇',
+    description: 'ACT 核心词，按字母排列',
     category: '国际考试',
     tags: ['SAT'],
     url: '/dicts/act-words.json',
@@ -2281,8 +2281,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'SATen',
-    name: 'SAT en-en',
-    description: 'SAT英英',
+    name: 'SAT（英文释义）',
+    description: 'SAT 词汇，释义是英文解释，顺序打乱',
     category: '国际考试',
     tags: ['SAT'],
     url: '/dicts/SATen.json',
@@ -2292,8 +2292,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'sat-1700-2025-day-grouped',
-    name: 'SAT 1700 2025',
-    description: '机考SAT真题1700词-2025版，保留原书 Day 顺序；释义仅包含音标、词性和中文释义。',
+    name: 'SAT 1700（2025）',
+    description: '机考 SAT 真题 1700 词，2025 版，按天分组',
     category: '英语学习',
     tags: ['SAT', '机考SAT', '真题词汇'],
     url: '/dicts/SAT_1700_2025_Day_Grouped.json',
@@ -2348,7 +2348,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'bec3',
     name: 'BEC',
-    description: 'BEC考试常见词',
+    description: '剑桥商务英语（BEC）常考词，顺序打乱',
     category: '国际考试',
     tags: ['BEC'],
     url: '/dicts/BEC_3_T.json',
@@ -2402,8 +2402,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'WFD',
-    name: 'WFD错题2月',
-    description: 'PTE WFD 2月错题',
+    name: 'PTE WFD 易错词',
+    description: 'PTE 听写句子题里容易写错的词',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/WFD01_1502.json',
@@ -2545,8 +2545,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Duolingo_Vocabulary_B1',
-    name: '多邻国分级词汇B1',
-    description: '多邻国分级词汇B1',
+    name: '多邻国分级词汇 B1',
+    description: '多邻国英语测试 B1 级词汇，按字母排列',
     category: '国际考试',
     tags: ['CEFR'],
     url: '/dicts/Duolingo_Vocabulary_B1.json',
@@ -2556,8 +2556,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Duolingo_Vocabulary_B2',
-    name: '多邻国分级词汇B2',
-    description: '多邻国分级词汇B2',
+    name: '多邻国分级词汇 B2',
+    description: '多邻国英语测试 B2 级词汇，按字母排列',
     category: '国际考试',
     tags: ['CEFR'],
     url: '/dicts/Duolingo_Vocabulary_B2.json',
@@ -2567,8 +2567,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Duolingo_Vocabulary_C1',
-    name: '多邻国分级词汇C1',
-    description: '多邻国分级词汇C1',
+    name: '多邻国分级词汇 C1',
+    description: '多邻国英语测试 C1 级词汇，按字母排列',
     category: '国际考试',
     tags: ['CEFR'],
     url: '/dicts/Duolingo_Vocabulary_C1.json',
@@ -2578,7 +2578,7 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Oxford3000',
-    name: '牛津3000词',
+    name: '牛津 3000 词',
     description: '最常用的约 3000 个核心词，含基础词',
     category: '国际考试',
     tags: ['牛津版'],
@@ -2589,8 +2589,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Oxford5000',
-    name: '牛津5000词',
-    description: '比牛津3000词多约 2000 词，并含短语',
+    name: '牛津 5000 词',
+    description: '比牛津 3000 词多约 2000 词，并含短语',
     category: '国际考试',
     tags: ['牛津版'],
     url: '/dicts/Oxford5000.json',
@@ -2623,7 +2623,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'voa',
     name: 'VOA 基础词库',
-    description: 'VOA 基础词库',
+    description: 'VOA 慢速英语使用的约 1500 个基础词，按字母排列',
     category: '国际考试',
     tags: ['其他'],
     url: '/dicts/voa.json',
@@ -2633,8 +2633,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Common-Phrases-PTE-Unofficial',
-    name: 'PTE 常用短语 (非官方)',
-    description: 'PTE 常用短语',
+    name: 'PTE 常用短语（非官方）',
+    description: 'PTE 常用的动词搭配和短语',
     category: '国际考试',
     tags: ['PTE'],
     url: '/dicts/Common-Phrases-PTE-Unofficial.json',
@@ -2644,8 +2644,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Common-Phrases-FCE-Unofficial',
-    name: 'FCE 常用短语 (非官方)',
-    description: 'FCE 常用短语',
+    name: 'FCE 常用短语（非官方）',
+    description: 'FCE 常用的搭配和短语',
     category: '国际考试',
     tags: ['FCE'],
     url: '/dicts/Common-Phrases-FCE-Unofficial.json',
@@ -2666,8 +2666,8 @@ const internationalExam: DictionaryResource[] = [
   },
   {
     id: 'Categorized_TOEFL_Vocabulary_by_Zhanghongyan',
-    name: 'Categorized Vocab.',
-    description: '词以类记 TOEFL 2021 by ZhangHongYan (原书释义和助记; 单词序号)',
+    name: 'zhanghongyan TOEFL（带助记）',
+    description: '和「zhanghongyan TOEFL 词汇书」收词相近，释义后面带助记',
     category: '国际考试',
     tags: ['TOEFL'],
     url: '/dicts/Categorized_TOEFL_Vocabulary_by_Zhanghongyan.json',
@@ -2682,7 +2682,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'gaokao3500',
     name: '高考 3500 词',
-    description: '高考常见词 3500',
+    description: '高考大纲词汇，含基础词，按字母排列',
     category: '青少年英语',
     tags: ['通用'],
     url: '/dicts/GaoKao_3500.json',
@@ -2725,8 +2725,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'gaokaozhentihexin',
-    name: '高考历年真题核心高频',
-    description: '高考历年真题核心高频',
+    name: '高考真题核心高频词',
+    description: '历年真题里的核心高频词，不含基础词',
     category: '青少年英语',
     tags: ['通用'],
     url: '/dicts/GaoKaoZhenTiHeXinGaoPin.json',
@@ -2736,8 +2736,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'gaokao-yuedu-gaopin',
-    name: '高考英语阅读高频词汇',
-    description: '高考英语阅读高频词汇',
+    name: '高考阅读高频词',
+    description: '高考阅读里的高频词，不含基础词',
     category: '青少年英语',
     tags: ['通用'],
     url: '/dicts/gaokao-yuedu-gaopin.json',
@@ -2748,7 +2748,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'zhongkaohexin',
     name: '中考核心词',
-    description: '中考核心词',
+    description: '中考核心词，含基础词，顺序打乱',
     category: '青少年英语',
     tags: ['通用'],
     url: '/dicts/ZhongKaoHeXin.json',
@@ -2802,7 +2802,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-new-1',
-    name: '新概念英语(新版)-1',
+    name: '新概念英语（新版）1',
     description: '新概念英语新版第一册',
     category: '青少年英语',
     tags: ['新概念英语'],
@@ -2813,7 +2813,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-new-2',
-    name: '新概念英语(新版)-2',
+    name: '新概念英语（新版）2',
     description: '新概念英语新版第二册',
     category: '青少年英语',
     tags: ['新概念英语'],
@@ -2824,7 +2824,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-new-3',
-    name: '新概念英语(新版)-3',
+    name: '新概念英语（新版）3',
     description: '新概念英语新版第三册',
     category: '青少年英语',
     tags: ['新概念英语'],
@@ -2835,7 +2835,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-new-4',
-    name: '新概念英语(新版)-4',
+    name: '新概念英语（新版）4',
     description: '新概念英语新版第四册',
     category: '青少年英语',
     tags: ['新概念英语'],
@@ -2846,8 +2846,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-starter-a',
-    name: '新概念青少版入门级A',
-    description: '新概念英语青少版入门级A',
+    name: '新概念青少版 入门级 A',
+    description: '新概念英语青少版入门级 A',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-starter-a.json',
@@ -2857,8 +2857,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-starter-b',
-    name: '新概念青少版入门级B',
-    description: '新概念英语青少版入门级B',
+    name: '新概念青少版 入门级 B',
+    description: '新概念英语青少版入门级 B',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-starter-b.json',
@@ -2868,8 +2868,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-1a',
-    name: '新概念青少版1A',
-    description: '新概念英语青少版1A',
+    name: '新概念青少版 1A',
+    description: '新概念英语青少版 1A',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-1a.json',
@@ -2879,8 +2879,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-1b',
-    name: '新概念青少版1B',
-    description: '新概念英语青少版1B',
+    name: '新概念青少版 1B',
+    description: '新概念英语青少版 1B',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-1b.json',
@@ -2890,8 +2890,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-2a',
-    name: '新概念青少版2A',
-    description: '新概念英语青少版2A',
+    name: '新概念青少版 2A',
+    description: '新概念英语青少版 2A',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-2a.json',
@@ -2901,8 +2901,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-2b',
-    name: '新概念青少版2B',
-    description: '新概念英语青少版2B',
+    name: '新概念青少版 2B',
+    description: '新概念英语青少版 2B',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-2b.json',
@@ -2912,8 +2912,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-3a',
-    name: '新概念青少版3A',
-    description: '新概念英语青少版3A',
+    name: '新概念青少版 3A',
+    description: '新概念英语青少版 3A',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-3a.json',
@@ -2923,8 +2923,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-3b',
-    name: '新概念青少版3B',
-    description: '新概念英语青少版3B',
+    name: '新概念青少版 3B',
+    description: '新概念英语青少版 3B',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-3b.json',
@@ -2934,8 +2934,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-4a',
-    name: '新概念青少版4A',
-    description: '新概念英语青少版4A',
+    name: '新概念青少版 4A',
+    description: '新概念英语青少版 4A',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-4a.json',
@@ -2945,8 +2945,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-4b',
-    name: '新概念青少版4B',
-    description: '新概念英语青少版4B',
+    name: '新概念青少版 4B',
+    description: '新概念英语青少版 4B',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-4b.json',
@@ -2956,8 +2956,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-5a',
-    name: '新概念青少版5A',
-    description: '新概念英语青少版5A',
+    name: '新概念青少版 5A',
+    description: '新概念英语青少版 5A',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-5a.json',
@@ -2967,8 +2967,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'nce-junior-5b',
-    name: '新概念青少版5B',
-    description: '新概念英语青少版5B',
+    name: '新概念青少版 5B',
+    description: '新概念英语青少版 5B',
     category: '青少年英语',
     tags: ['新概念英语'],
     url: '/dicts/nce-junior-5b.json',
@@ -2979,7 +2979,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'SHjuniormiddleOxford',
     name: '上海初中牛津词汇',
-    description: '上海初中牛津词汇',
+    description: '上海牛津版初中教材的词，含短语，按课本顺序',
     category: '青少年英语',
     tags: ['牛津版'],
     url: '/dicts/OxfordVocabulary_juniorMiddleSH.json',
@@ -3000,7 +3000,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-san1',
-    name: '三年级上(新教材)',
+    name: '三年级上（新教材）',
     description: '人教版三年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3030,7 +3030,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-san2',
-    name: '三年级下(新教材)',
+    name: '三年级下（新教材）',
     description: '人教版三年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3060,7 +3060,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-si1',
-    name: '四年级上(新教材)',
+    name: '四年级上（新教材）',
     description: '人教版四年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3090,7 +3090,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-si2',
-    name: '四年级下(新教材)',
+    name: '四年级下（新教材）',
     description: '人教版四年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3121,7 +3121,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-wu1',
-    name: '五年级上(新教材)',
+    name: '五年级上（新教材）',
     description: '人教版五年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3162,7 +3162,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-liu1',
-    name: '六年级上(新教材)',
+    name: '六年级上（新教材）',
     description: '人教版六年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3192,7 +3192,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-yi1',
-    name: '人教版(新起点)一年级上',
+    name: '人教版（新起点）一年级上',
     description: '人教版一年级上册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3203,7 +3203,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-yi2',
-    name: '人教版(新起点)一年级下',
+    name: '人教版（新起点）一年级下',
     description: '人教版一年级下册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3214,7 +3214,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-er1',
-    name: '人教版(新起点)二年级上',
+    name: '人教版（新起点）二年级上',
     description: '人教版二年级上册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3226,7 +3226,7 @@ const childrenEnglish: DictionaryResource[] = [
 
   {
     id: 'pep-sl-er2',
-    name: '人教版(新起点)二年级下',
+    name: '人教版（新起点）二年级下',
     description: '人教版二年级下册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3237,7 +3237,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-san1',
-    name: '人教版(新起点)三年级上',
+    name: '人教版（新起点）三年级上',
     description: '人教版三年级上册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3248,7 +3248,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-san2',
-    name: '人教版(新起点)三年级下',
+    name: '人教版（新起点）三年级下',
     description: '人教版三年级下册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3259,7 +3259,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-si1',
-    name: '人教版(新起点)四年级上',
+    name: '人教版（新起点）四年级上',
     description: '人教版四年级上册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3270,7 +3270,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-si2',
-    name: '人教版(新起点)四年级下',
+    name: '人教版（新起点）四年级下',
     description: '人教版四年级下册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3281,7 +3281,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-wu1',
-    name: '人教版(新起点)五年级上',
+    name: '人教版（新起点）五年级上',
     description: '人教版五年级上册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3292,7 +3292,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-wu2',
-    name: '人教版(新起点)五年级下',
+    name: '人教版（新起点）五年级下',
     description: '人教版五年级下册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3303,7 +3303,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-liu1',
-    name: '人教版(新起点)六年级上',
+    name: '人教版（新起点）六年级上',
     description: '人教版六年级上册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3314,7 +3314,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-sl-liu2',
-    name: '人教版(新起点)六年级下',
+    name: '人教版（新起点）六年级下',
     description: '人教版六年级下册',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3336,7 +3336,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-qi1',
-    name: '七年级上(新教材)',
+    name: '七年级上（新教材）',
     description: '人教版七年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3370,7 +3370,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-qi2',
-    name: '七年级下(新教材)',
+    name: '七年级下（新教材）',
     description: '人教版七年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3402,7 +3402,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-ba1',
-    name: '八年级上(新教材)',
+    name: '八年级上（新教材）',
     description: '人教版八年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3434,7 +3434,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-ba2',
-    name: '八年级下(新教材)',
+    name: '八年级下（新教材）',
     description: '人教版八年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3466,7 +3466,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2024-jiu1',
-    name: '九年级上(新教材)',
+    name: '九年级上（新教材）',
     description: '人教版九年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3487,8 +3487,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong1',
-    name: '高中必修1',
-    description: '人教版高中必修1',
+    name: '高中必修 1',
+    description: '人教版高中必修 1，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_1_T.json',
@@ -3498,8 +3498,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong2',
-    name: '高中必修2',
-    description: '人教版高中必修2',
+    name: '高中必修 2',
+    description: '人教版高中必修 2，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_2_T.json',
@@ -3509,8 +3509,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong3',
-    name: '高中必修3',
-    description: '人教版高中必修3',
+    name: '高中必修 3',
+    description: '人教版高中必修 3，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_3_T.json',
@@ -3520,8 +3520,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong4',
-    name: '高中必修4',
-    description: '人教版高中必修4',
+    name: '高中必修 4',
+    description: '人教版高中必修 4，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_4_T.json',
@@ -3531,8 +3531,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong5',
-    name: '高中必修5',
-    description: '人教版高中必修5',
+    name: '高中必修 5',
+    description: '人教版高中必修 5，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_5_T.json',
@@ -3542,8 +3542,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong6',
-    name: '高中选修6',
-    description: '人教版高中选修6',
+    name: '高中选修 6',
+    description: '人教版高中选修 6，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_6_T.json',
@@ -3553,8 +3553,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong7',
-    name: '高中选修7',
-    description: '人教版高中选修7',
+    name: '高中选修 7',
+    description: '人教版高中选修 7，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_7_T.json',
@@ -3564,8 +3564,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong8',
-    name: '高中选修8',
-    description: '人教版高中选修8',
+    name: '高中选修 8',
+    description: '人教版高中选修 8，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_8_T.json',
@@ -3575,8 +3575,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong9',
-    name: '高中选修9',
-    description: '人教版高中选修9',
+    name: '高中选修 9',
+    description: '人教版高中选修 9，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_9_T.json',
@@ -3586,8 +3586,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong10',
-    name: '高中选修10',
-    description: '人教版高中选修10',
+    name: '高中选修 10',
+    description: '人教版高中选修 10，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_10_T.json',
@@ -3597,8 +3597,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'renjiaogaozhong11',
-    name: '高中选修11',
-    description: '人教版高中选修11',
+    name: '高中选修 11',
+    description: '人教版高中选修 11，旧版教材',
     category: '青少年英语',
     tags: ['人教版'],
     url: '/dicts/PEPGaoZhong_11_T.json',
@@ -3608,7 +3608,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2019-bixiu1',
-    name: '高中必修1(新教材)',
+    name: '高中必修 1（新教材）',
     description: '人教版高中必修第一册，2019 年版新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3627,7 +3627,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2019-bixiu2',
-    name: '高中必修2(新教材)',
+    name: '高中必修 2（新教材）',
     description: '人教版高中必修第二册，2019 年版新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3645,7 +3645,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2019-bixiu3',
-    name: '高中必修3(新教材)',
+    name: '高中必修 3（新教材）',
     description: '人教版高中必修第三册，2019 年版新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3663,7 +3663,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2019-xuanbi1',
-    name: '高中选择性必修1(新教材)',
+    name: '高中选择性必修 1（新教材）',
     description: '人教版高中选择性必修第一册，2019 年版新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3681,7 +3681,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2019-xuanbi2',
-    name: '高中选择性必修2(新教材)',
+    name: '高中选择性必修 2（新教材）',
     description: '人教版高中选择性必修第二册，2019 年版新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3699,7 +3699,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2019-xuanbi3',
-    name: '高中选择性必修3(新教材)',
+    name: '高中选择性必修 3（新教材）',
     description: '人教版高中选择性必修第三册，2019 年版新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3717,7 +3717,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'pep-2019-xuanbi4',
-    name: '高中选择性必修4(新教材)',
+    name: '高中选择性必修 4（新教材）',
     description: '人教版高中选择性必修第四册，2019 年版新教材',
     category: '青少年英语',
     tags: ['人教版'],
@@ -3769,7 +3769,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-qi1',
-    name: '外研 七年级上(新教材)',
+    name: '外研 七年级上（新教材）',
     description: '外研版七年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -3790,7 +3790,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-qi2',
-    name: '外研 七年级下(新教材)',
+    name: '外研 七年级下（新教材）',
     description: '外研版七年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -3810,7 +3810,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-ba1',
-    name: '外研 八年级上(新教材)',
+    name: '外研 八年级上（新教材）',
     description: '外研版八年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -3830,7 +3830,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-ba2',
-    name: '外研 八年级下(新教材)',
+    name: '外研 八年级下（新教材）',
     description: '外研版八年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -3850,7 +3850,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-jiu1',
-    name: '外研 九年级上(新教材)',
+    name: '外研 九年级上（新教材）',
     description: '外研版九年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -3870,7 +3870,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-qi1',
-    name: '译林 七年级上(新教材)',
+    name: '译林 七年级上（新教材）',
     description: '译林版七年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -3892,7 +3892,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-qi2',
-    name: '译林 七年级下(新教材)',
+    name: '译林 七年级下（新教材）',
     description: '译林版七年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -3914,7 +3914,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-ba1',
-    name: '译林 八年级上(新教材)',
+    name: '译林 八年级上（新教材）',
     description: '译林版八年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -3936,7 +3936,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-ba2',
-    name: '译林 八年级下(新教材)',
+    name: '译林 八年级下（新教材）',
     description: '译林版八年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -3958,7 +3958,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-jiu1',
-    name: '译林 九年级上(新教材)',
+    name: '译林 九年级上（新教材）',
     description: '译林版九年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -3980,7 +3980,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-qi1',
-    name: '沪教 七年级上(新教材)',
+    name: '沪教 七年级上（新教材）',
     description: '沪教版七年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4002,7 +4002,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-qi2',
-    name: '沪教 七年级下(新教材)',
+    name: '沪教 七年级下（新教材）',
     description: '沪教版七年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4024,7 +4024,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-ba1',
-    name: '沪教 八年级上(新教材)',
+    name: '沪教 八年级上（新教材）',
     description: '沪教版八年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4046,7 +4046,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-ba2',
-    name: '沪教 八年级下(新教材)',
+    name: '沪教 八年级下（新教材）',
     description: '沪教版八年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4068,7 +4068,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-jiu1',
-    name: '沪教 九年级上(新教材)',
+    name: '沪教 九年级上（新教材）',
     description: '沪教版九年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4145,8 +4145,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'waiyan7',
-    name: '外研高中必修1',
-    description: '外研高中必修1',
+    name: '外研高中必修 1',
+    description: '外研版高中必修第一册，2019 年版新教材',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheGaoZhong_1_T.json',
@@ -4156,8 +4156,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'waiyan8',
-    name: '外研高中必修2',
-    description: '少 91 个词，新学请用完整版',
+    name: '外研高中必修 2（旧版）',
+    description: '外研版高中必修第二册的旧词表，比完整版少 91 个词，新学请用完整版',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheGaoZhong_2_T.json',
@@ -4167,7 +4167,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2019-bixiu2',
-    name: '外研高中必修2(完整版)',
+    name: '外研高中必修 2（完整版）',
     description: '外研版高中必修第二册，2019 年版新教材，收录全部单元词汇',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4186,7 +4186,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2019-bixiu3',
-    name: '外研高中必修3(新教材)',
+    name: '外研高中必修 3（新教材）',
     description: '外研版高中必修第三册，2019 年版新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4205,7 +4205,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2019-xuanbi1',
-    name: '外研高中选择性必修1(新教材)',
+    name: '外研高中选择性必修 1（新教材）',
     description: '外研版高中选择性必修第一册，2019 年版新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4224,7 +4224,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2019-xuanbi2',
-    name: '外研高中选择性必修2(新教材)',
+    name: '外研高中选择性必修 2（新教材）',
     description: '外研版高中选择性必修第二册，2019 年版新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4244,7 +4244,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan9',
     name: '外研一年级上册',
-    description: '外研一年级上册',
+    description: '外研版小学英语（一年级起点）一年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_1-Volume-up.json',
@@ -4255,7 +4255,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan10',
     name: '外研一年级下册',
-    description: '外研一年级下册',
+    description: '外研版小学英语（一年级起点）一年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_1-Volume-down.json',
@@ -4266,7 +4266,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan11',
     name: '外研二年级上册',
-    description: '外研二年级上册',
+    description: '外研版小学英语（一年级起点）二年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_2-Volume-top.json',
@@ -4277,7 +4277,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan12',
     name: '外研二年级下册',
-    description: '外研二年级下册',
+    description: '外研版小学英语（一年级起点）二年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_2-Volume-down.json',
@@ -4288,7 +4288,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan13',
     name: '外研三年级上册',
-    description: '外研三年级上册',
+    description: '外研版小学英语（一年级起点）三年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_3-Volume-top.json',
@@ -4299,7 +4299,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan14',
     name: '外研三年级下册',
-    description: '外研三年级下册',
+    description: '外研版小学英语（一年级起点）三年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_3-Volume-down.json',
@@ -4310,7 +4310,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan15',
     name: '外研四年级上册',
-    description: '外研四年级上册',
+    description: '外研版小学英语（一年级起点）四年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_4-Volume-top.json',
@@ -4321,7 +4321,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan16',
     name: '外研四年级下册',
-    description: '外研四年级下册',
+    description: '外研版小学英语（一年级起点）四年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_4-Volume-down.json',
@@ -4332,7 +4332,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan17',
     name: '外研五年级上册',
-    description: '外研五年级上册',
+    description: '外研版小学英语（一年级起点）五年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_5-Volume-top.json',
@@ -4343,7 +4343,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan18',
     name: '外研五年级下册',
-    description: '外研五年级下册',
+    description: '外研版小学英语（一年级起点）五年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_5-Volume-down.json',
@@ -4354,7 +4354,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan19',
     name: '外研六年级上册',
-    description: '外研六年级上册',
+    description: '外研版小学英语（一年级起点）六年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_6-Volume-top.json',
@@ -4365,7 +4365,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan20',
     name: '外研六年级下册',
-    description: '外研六年级下册',
+    description: '外研版小学英语（一年级起点）六年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheChuZhong_6-Volume-down.json',
@@ -4376,7 +4376,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan3-1',
     name: '外研新起点三年级上册',
-    description: '外研新起点三年级上册',
+    description: '外研版小学英语（三年级起点）三年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-3-1.json',
@@ -4387,7 +4387,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan3-2',
     name: '外研新起点三年级下册',
-    description: '外研新起点三年级下册',
+    description: '外研版小学英语（三年级起点）三年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-3-2.json',
@@ -4398,7 +4398,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan4-1',
     name: '外研新起点四年级上册',
-    description: '外研新起点四年级上册',
+    description: '外研版小学英语（三年级起点）四年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-4-1.json',
@@ -4409,7 +4409,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan4-2',
     name: '外研新起点四年级下册',
-    description: '外研新起点四年级下册',
+    description: '外研版小学英语（三年级起点）四年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-4-2.json',
@@ -4420,7 +4420,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan5-1',
     name: '外研新起点五年级上册',
-    description: '外研新起点五年级上册',
+    description: '外研版小学英语（三年级起点）五年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-5-1.json',
@@ -4431,7 +4431,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan5-2',
     name: '外研新起点五年级下册',
-    description: '外研新起点五年级下册',
+    description: '外研版小学英语（三年级起点）五年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-5-2.json',
@@ -4442,7 +4442,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan6-1',
     name: '外研新起点六年级上册',
-    description: '外研新起点六年级上册',
+    description: '外研版小学英语（三年级起点）六年级上册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-6-1.json',
@@ -4453,7 +4453,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'waiyan6-2',
     name: '外研新起点六年级下册',
-    description: '外研新起点六年级下册',
+    description: '外研版小学英语（三年级起点）六年级下册',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/waiyan-xin-6-2.json',
@@ -4463,8 +4463,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'shanghai-6-2word',
-    name: '上海新教材六年级下',
-    description: '上海新教材六年级下',
+    name: '上海新教材六年级下册',
+    description: '上海新教材六年级下册，按课本顺序',
     category: '青少年英语',
     tags: ['上海版'],
     url: '/dicts/shanghai-6-2-word.json',
@@ -4474,8 +4474,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'Yilin1',
-    name: '高中必修1',
-    description: '译林版高中必修1',
+    name: '高中必修 1',
+    description: '译林版高中必修 1',
     category: '青少年英语',
     tags: ['译林版'],
     url: '/dicts/YiLin_1.json',
@@ -4485,8 +4485,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'Yilin2',
-    name: '高中必修2',
-    description: '译林版高中必修2',
+    name: '高中必修 2',
+    description: '译林版高中必修 2',
     category: '青少年英语',
     tags: ['译林版'],
     url: '/dicts/YiLin_2.json',
@@ -4496,8 +4496,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'Yilin3',
-    name: '高中必修3',
-    description: '译林版高中必修3',
+    name: '高中必修 3',
+    description: '译林版高中必修 3',
     category: '青少年英语',
     tags: ['译林版'],
     url: '/dicts/YiLin_3.json',
@@ -4507,7 +4507,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-san1',
-    name: '译林 三年级上(新教材)',
+    name: '译林 三年级上（新教材）',
     description: '译林版三年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -4528,7 +4528,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-san2',
-    name: '译林 三年级下(新教材)',
+    name: '译林 三年级下（新教材）',
     description: '译林版三年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -4549,7 +4549,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-si1',
-    name: '译林 四年级上(新教材)',
+    name: '译林 四年级上（新教材）',
     description: '译林版四年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -4570,7 +4570,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-si2',
-    name: '译林 四年级下(新教材)',
+    name: '译林 四年级下（新教材）',
     description: '译林版四年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -4591,7 +4591,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-wu1',
-    name: '译林 五年级上(新教材)',
+    name: '译林 五年级上（新教材）',
     description: '译林版五年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -4612,7 +4612,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'yilin-2024-liu1',
-    name: '译林 六年级上(新教材)',
+    name: '译林 六年级上（新教材）',
     description: '译林版六年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['译林版'],
@@ -4633,7 +4633,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-san1',
-    name: '沪教 三年级上(新教材)',
+    name: '沪教 三年级上（新教材）',
     description: '沪教版三年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4655,7 +4655,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-san2',
-    name: '沪教 三年级下(新教材)',
+    name: '沪教 三年级下（新教材）',
     description: '沪教版三年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4678,7 +4678,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-si1',
-    name: '沪教 四年级上(新教材)',
+    name: '沪教 四年级上（新教材）',
     description: '沪教版四年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4701,7 +4701,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-si2',
-    name: '沪教 四年级下(新教材)',
+    name: '沪教 四年级下（新教材）',
     description: '沪教版四年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4722,7 +4722,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-wu1',
-    name: '沪教 五年级上(新教材)',
+    name: '沪教 五年级上（新教材）',
     description: '沪教版五年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4744,7 +4744,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'hujiao-2024-liu1',
-    name: '沪教 六年级上(新教材)',
+    name: '沪教 六年级上（新教材）',
     description: '沪教版六年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['沪教版'],
@@ -4764,7 +4764,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2024-san1',
-    name: '北师大 三年级上(新教材)',
+    name: '北师大 三年级上（新教材）',
     description: '北师大版三年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -4782,7 +4782,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2024-san2',
-    name: '北师大 三年级下(新教材)',
+    name: '北师大 三年级下（新教材）',
     description: '北师大版三年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -4800,7 +4800,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2024-si1',
-    name: '北师大 四年级上(新教材)',
+    name: '北师大 四年级上（新教材）',
     description: '北师大版四年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -4819,7 +4819,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2024-si2',
-    name: '北师大 四年级下(新教材)',
+    name: '北师大 四年级下（新教材）',
     description: '北师大版四年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -4837,7 +4837,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2024-wu1',
-    name: '北师大 五年级上(新教材)',
+    name: '北师大 五年级上（新教材）',
     description: '北师大版五年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -4856,7 +4856,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2024-liu1',
-    name: '北师大 六年级上(新教材)',
+    name: '北师大 六年级上（新教材）',
     description: '北师大版六年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -4874,7 +4874,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-san1',
-    name: '外研 三年级上(新教材)',
+    name: '外研 三年级上（新教材）',
     description: '外研版（孙有中主编）三年级上册，2024 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4894,7 +4894,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-san2',
-    name: '外研 三年级下(新教材)',
+    name: '外研 三年级下（新教材）',
     description: '外研版（孙有中主编）三年级下册，2025 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4913,7 +4913,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-si1',
-    name: '外研 四年级上(新教材)',
+    name: '外研 四年级上（新教材）',
     description: '外研版（孙有中主编）四年级上册，2025 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4932,7 +4932,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-si2',
-    name: '外研 四年级下(新教材)',
+    name: '外研 四年级下（新教材）',
     description: '外研版（孙有中主编）四年级下册，2026 年春季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4951,7 +4951,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-wu1',
-    name: '外研 五年级上(新教材)',
+    name: '外研 五年级上（新教材）',
     description: '外研版（孙有中主编）五年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4970,7 +4970,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'fltrp-2024-liu1',
-    name: '外研 六年级上(新教材)',
+    name: '外研 六年级上（新教材）',
     description: '外研版（孙有中主编）六年级上册，2026 年秋季起使用的新教材',
     category: '青少年英语',
     tags: ['外研版'],
@@ -4990,7 +4990,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'Yilin4_2',
     name: '译林版四年级下册',
-    description: '译林版四年级下册',
+    description: '译林版小学英语四年级下册，含课文句型',
     category: '青少年英语',
     tags: ['译林版'],
     url: '/dicts/YiLin4_2.json',
@@ -5000,8 +5000,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi1',
-    name: '高中必修1',
-    description: '北师大版高中必修1',
+    name: '高中必修 1',
+    description: '北师大版高中必修 1，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_1_T.json',
@@ -5011,8 +5011,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi2',
-    name: '高中必修2',
-    description: '北师大版高中必修2',
+    name: '高中必修 2',
+    description: '北师大版高中必修 2，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_2_T.json',
@@ -5022,8 +5022,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi3',
-    name: '高中必修3',
-    description: '北师大版高中必修3',
+    name: '高中必修 3',
+    description: '北师大版高中必修 3，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_3_T.json',
@@ -5033,8 +5033,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi4',
-    name: '高中必修4',
-    description: '北师大版高中必修4',
+    name: '高中必修 4',
+    description: '北师大版高中必修 4，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_4_T.json',
@@ -5044,8 +5044,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi5',
-    name: '高中必修5',
-    description: '北师大版高中必修5',
+    name: '高中必修 5',
+    description: '北师大版高中必修 5，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_5_T.json',
@@ -5055,8 +5055,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi6',
-    name: '高中选修6',
-    description: '北师大版高中选修6',
+    name: '高中选修 6',
+    description: '北师大版高中选修 6，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_6_T.json',
@@ -5066,8 +5066,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi7',
-    name: '高中选修7',
-    description: '北师大版高中选修7',
+    name: '高中选修 7',
+    description: '北师大版高中选修 7，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_7_T.json',
@@ -5077,8 +5077,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi8',
-    name: '高中选修8',
-    description: '北师大版高中选修8',
+    name: '高中选修 8',
+    description: '北师大版高中选修 8，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_8_T.json',
@@ -5088,8 +5088,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi9',
-    name: '高中选修9',
-    description: '北师大版高中选修9',
+    name: '高中选修 9',
+    description: '北师大版高中选修 9，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_9_T.json',
@@ -5099,8 +5099,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi10',
-    name: '高中选修10',
-    description: '北师大版高中选修10',
+    name: '高中选修 10',
+    description: '北师大版高中选修 10，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_10_T.json',
@@ -5110,8 +5110,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'beishi11',
-    name: '高中选修11',
-    description: '北师大版高中选修11',
+    name: '高中选修 11',
+    description: '北师大版高中选修 11，旧版教材',
     category: '青少年英语',
     tags: ['北师大'],
     url: '/dicts/BeiShiGaoZhong_11_T.json',
@@ -5121,7 +5121,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2019-bixiu1',
-    name: '高中必修1(新教材)',
+    name: '高中必修 1（新教材）',
     description: '北师大版高中必修第一册，2019 年版新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -5137,7 +5137,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2019-bixiu2',
-    name: '高中必修2(新教材)',
+    name: '高中必修 2（新教材）',
     description: '北师大版高中必修第二册，2019 年版新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -5153,7 +5153,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2019-bixiu3',
-    name: '高中必修3(新教材)',
+    name: '高中必修 3（新教材）',
     description: '北师大版高中必修第三册，2019 年版新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -5169,7 +5169,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2019-xuanbi1',
-    name: '高中选择性必修1(新教材)',
+    name: '高中选择性必修 1（新教材）',
     description: '北师大版高中选择性必修第一册，2019 年版新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -5185,7 +5185,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2019-xuanbi2',
-    name: '高中选择性必修2(新教材)',
+    name: '高中选择性必修 2（新教材）',
     description: '北师大版高中选择性必修第二册，2019 年版新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -5201,7 +5201,7 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'bnu-2019-xuanbi3',
-    name: '高中选择性必修3(新教材)',
+    name: '高中选择性必修 3（新教材）',
     description: '北师大版高中选择性必修第三册，2019 年版新教材',
     category: '青少年英语',
     tags: ['北师大'],
@@ -5360,8 +5360,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'BJJuniorHigh',
-    name: '北京初中',
-    description: '北京初中',
+    name: '北京初中词汇',
+    description: '北京初中阶段的词，含基础词',
     category: '青少年英语',
     tags: ['其他'],
     url: '/dicts/beijing_junior_high_school.json',
@@ -5371,8 +5371,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel1',
-    name: 'EF-LEVEL-1',
-    description: 'EF等级1',
+    name: 'EF Level 1',
+    description: 'EF 英孚课程第 1 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_1.json',
@@ -5382,8 +5382,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel2',
-    name: 'EF-LEVEL-2',
-    description: 'EF等级2',
+    name: 'EF Level 2',
+    description: 'EF 英孚课程第 2 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_2.json',
@@ -5393,8 +5393,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel3',
-    name: 'EF-LEVEL-3',
-    description: 'EF等级3',
+    name: 'EF Level 3',
+    description: 'EF 英孚课程第 3 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_3.json',
@@ -5404,8 +5404,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel4',
-    name: 'EF-LEVEL-4',
-    description: 'EF等级4',
+    name: 'EF Level 4',
+    description: 'EF 英孚课程第 4 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_4.json',
@@ -5415,8 +5415,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel5',
-    name: 'EF-LEVEL-5',
-    description: 'EF等级5',
+    name: 'EF Level 5',
+    description: 'EF 英孚课程第 5 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_5.json',
@@ -5426,8 +5426,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel6',
-    name: 'EF-LEVEL-6',
-    description: 'EF等级6',
+    name: 'EF Level 6',
+    description: 'EF 英孚课程第 6 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_6.json',
@@ -5437,8 +5437,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel7',
-    name: 'EF-LEVEL-7',
-    description: 'EF等级7',
+    name: 'EF Level 7',
+    description: 'EF 英孚课程第 7 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_7.json',
@@ -5448,8 +5448,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel8',
-    name: 'EF-LEVEL-8',
-    description: 'EF等级8',
+    name: 'EF Level 8',
+    description: 'EF 英孚课程第 8 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_8.json',
@@ -5459,8 +5459,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel9',
-    name: 'EF-LEVEL-9',
-    description: 'EF等级9',
+    name: 'EF Level 9',
+    description: 'EF 英孚课程第 9 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_9.json',
@@ -5470,8 +5470,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel10',
-    name: 'EF-LEVEL-10',
-    description: 'EF等级10',
+    name: 'EF Level 10',
+    description: 'EF 英孚课程第 10 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_10.json',
@@ -5481,8 +5481,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel11',
-    name: 'EF-LEVEL-11',
-    description: 'EF等级11',
+    name: 'EF Level 11',
+    description: 'EF 英孚课程第 11 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_11.json',
@@ -5492,8 +5492,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel12',
-    name: 'EF-LEVEL-12',
-    description: 'EF等级12',
+    name: 'EF Level 12',
+    description: 'EF 英孚课程第 12 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_12.json',
@@ -5503,8 +5503,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel13',
-    name: 'EF-LEVEL-13',
-    description: 'EF等级13',
+    name: 'EF Level 13',
+    description: 'EF 英孚课程第 13 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_13.json',
@@ -5514,8 +5514,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel14',
-    name: 'EF-LEVEL-14',
-    description: 'EF等级14',
+    name: 'EF Level 14',
+    description: 'EF 英孚课程第 14 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_14.json',
@@ -5525,8 +5525,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel15',
-    name: 'EF-LEVEL-15',
-    description: 'EF等级15',
+    name: 'EF Level 15',
+    description: 'EF 英孚课程第 15 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_15.json',
@@ -5536,8 +5536,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'eflevel16',
-    name: 'EF-LEVEL-16',
-    description: 'EF等级16',
+    name: 'EF Level 16',
+    description: 'EF 英孚课程第 16 级的词，共 16 级',
     category: '青少年英语',
     tags: ['EF'],
     url: '/dicts/EF_LEVEL_16.json',
@@ -5549,7 +5549,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'ReadingExplorer3',
     name: 'Reading Explorer 3',
-    description: '词汇表来自Reading Explorer 3, Third Edition',
+    description: 'Reading Explorer 3（第三版）的词汇表',
     category: '青少年英语',
     tags: ['其他'],
     url: '/dicts/ReadingExplorer3.json',
@@ -5559,8 +5559,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'Macmillan7000',
-    name: '麦克米伦7000',
-    description: '麦克米伦7000',
+    name: '麦克米伦 7000 词',
+    description: '麦克米伦高频 7000 词，含基础词，按字母排列',
     category: '中国考试',
     tags: ['其他'],
     url: '/dicts/Macmillan7000.json',
@@ -5572,7 +5572,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-AA',
     name: 'RAZ 分级阅读 AA',
-    description: 'RAZ 分级阅读 AA',
+    description: 'RAZ 分级读物 AA 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-AA.json',
@@ -5583,7 +5583,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-A',
     name: 'RAZ 分级阅读 A',
-    description: 'RAZ 分级阅读 A',
+    description: 'RAZ 分级读物 A 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-A.json',
@@ -5594,7 +5594,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-B',
     name: 'RAZ 分级阅读 B',
-    description: 'RAZ 分级阅读 B',
+    description: 'RAZ 分级读物 B 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-B.json',
@@ -5605,7 +5605,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-C',
     name: 'RAZ 分级阅读 C',
-    description: 'RAZ 分级阅读 C',
+    description: 'RAZ 分级读物 C 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-C.json',
@@ -5616,7 +5616,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-D',
     name: 'RAZ 分级阅读 D',
-    description: 'RAZ 分级阅读 D',
+    description: 'RAZ 分级读物 D 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-D.json',
@@ -5627,7 +5627,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-E',
     name: 'RAZ 分级阅读 E',
-    description: 'RAZ 分级阅读 E',
+    description: 'RAZ 分级读物 E 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-E.json',
@@ -5638,7 +5638,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-F',
     name: 'RAZ 分级阅读 F',
-    description: 'RAZ 分级阅读 F',
+    description: 'RAZ 分级读物 F 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-F.json',
@@ -5649,7 +5649,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-G',
     name: 'RAZ 分级阅读 G',
-    description: 'RAZ 分级阅读 G',
+    description: 'RAZ 分级读物 G 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-G.json',
@@ -5660,7 +5660,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-H',
     name: 'RAZ 分级阅读 H',
-    description: 'RAZ 分级阅读 H',
+    description: 'RAZ 分级读物 H 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-H.json',
@@ -5671,7 +5671,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-I',
     name: 'RAZ 分级阅读 I',
-    description: 'RAZ 分级阅读 I',
+    description: 'RAZ 分级读物 I 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-I.json',
@@ -5682,7 +5682,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-J',
     name: 'RAZ 分级阅读 J',
-    description: 'RAZ 分级阅读 J',
+    description: 'RAZ 分级读物 J 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-J.json',
@@ -5693,7 +5693,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-K',
     name: 'RAZ 分级阅读 K',
-    description: 'RAZ 分级阅读 K',
+    description: 'RAZ 分级读物 K 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-K.json',
@@ -5704,7 +5704,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-L',
     name: 'RAZ 分级阅读 L',
-    description: 'RAZ 分级阅读 L',
+    description: 'RAZ 分级读物 L 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-L.json',
@@ -5715,7 +5715,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-M',
     name: 'RAZ 分级阅读 M',
-    description: 'RAZ 分级阅读 M',
+    description: 'RAZ 分级读物 M 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-M.json',
@@ -5726,7 +5726,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-N',
     name: 'RAZ 分级阅读 N',
-    description: 'RAZ 分级阅读 N',
+    description: 'RAZ 分级读物 N 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-N.json',
@@ -5737,7 +5737,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-O',
     name: 'RAZ 分级阅读 O',
-    description: 'RAZ 分级阅读 O',
+    description: 'RAZ 分级读物 O 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-O.json',
@@ -5748,7 +5748,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-P',
     name: 'RAZ 分级阅读 P',
-    description: 'RAZ 分级阅读 P',
+    description: 'RAZ 分级读物 P 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-P.json',
@@ -5759,7 +5759,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-Q',
     name: 'RAZ 分级阅读 Q',
-    description: 'RAZ 分级阅读 Q',
+    description: 'RAZ 分级读物 Q 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-Q.json',
@@ -5770,7 +5770,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-R',
     name: 'RAZ 分级阅读 R',
-    description: 'RAZ 分级阅读 R',
+    description: 'RAZ 分级读物 R 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-R.json',
@@ -5781,7 +5781,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-S',
     name: 'RAZ 分级阅读 S',
-    description: 'RAZ 分级阅读 S',
+    description: 'RAZ 分级读物 S 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-S.json',
@@ -5792,7 +5792,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-T',
     name: 'RAZ 分级阅读 T',
-    description: 'RAZ 分级阅读 T',
+    description: 'RAZ 分级读物 T 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-T.json',
@@ -5803,7 +5803,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-U',
     name: 'RAZ 分级阅读 U',
-    description: 'RAZ 分级阅读 U',
+    description: 'RAZ 分级读物 U 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-U.json',
@@ -5814,7 +5814,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-V',
     name: 'RAZ 分级阅读 V',
-    description: 'RAZ 分级阅读 V',
+    description: 'RAZ 分级读物 V 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-V.json',
@@ -5825,7 +5825,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-W',
     name: 'RAZ 分级阅读 W',
-    description: 'RAZ 分级阅读 W',
+    description: 'RAZ 分级读物 W 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-W.json',
@@ -5836,7 +5836,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-X',
     name: 'RAZ 分级阅读 X',
-    description: 'RAZ 分级阅读 X',
+    description: 'RAZ 分级读物 X 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-X.json',
@@ -5847,7 +5847,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-Y',
     name: 'RAZ 分级阅读 Y',
-    description: 'RAZ 分级阅读 Y',
+    description: 'RAZ 分级读物 Y 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-Y.json',
@@ -5858,7 +5858,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-Z',
     name: 'RAZ 分级阅读 Z',
-    description: 'RAZ 分级阅读 Z',
+    description: 'RAZ 分级读物 Z 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-Z.json',
@@ -5869,7 +5869,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-Z1',
     name: 'RAZ 分级阅读 Z1',
-    description: 'RAZ 分级阅读 Z1',
+    description: 'RAZ 分级读物 Z1 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-Z1.json',
@@ -5880,7 +5880,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'raz-Z2',
     name: 'RAZ 分级阅读 Z2',
-    description: 'RAZ 分级阅读 Z2',
+    description: 'RAZ 分级读物 Z2 级的词，AA 最容易，Z2 最难',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-Z2.json',
@@ -5890,8 +5890,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'raz-all',
-    name: 'RAZ 分级阅读 所有词汇',
-    description: 'RAZ 分级阅读 所有词汇',
+    name: 'RAZ 分级阅读 全部词汇',
+    description: 'RAZ 分级读物 AA 到 Z2 各级的全部词，从容易的排起',
     category: '青少年英语',
     tags: ['RAZ'],
     url: '/dicts/raz-all.json',
@@ -5916,8 +5916,8 @@ const childrenEnglish: DictionaryResource[] = [
 const programming: DictionaryResource[] = [
   {
     id: 'coder',
-    name: 'Coder Dict',
-    description: '程序员常见单词词库',
+    name: '程序员常用词',
+    description: '编程里常见的英文单词，从最常见的排起',
     category: '代码练习',
     tags: ['通用'],
     url: '/dicts/it-words.json',
@@ -5961,7 +5961,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'oi-xcpc',
     name: 'OI / XCPC 竞赛词汇',
-    description: 'OI / XCPC 竞赛词汇',
+    description: '算法竞赛的代码和题面里常见的词',
     category: '代码练习',
     tags: ['C++'],
     url: '/dicts/OI_XCPC.json',
@@ -5972,7 +5972,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'childCode004',
     name: 'Arduino',
-    description: 'Arduino常见词',
+    description: 'Arduino 的常用函数和关键字',
     category: '代码练习',
     tags: ['少儿编程', 'Arduino'],
     url: '/dicts/arduino_keywords.json',
@@ -5983,7 +5983,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsArray',
     name: 'JS: Array',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Array 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-array.json',
@@ -5994,7 +5994,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsDate',
     name: 'JS: Date',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Date 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-date.json',
@@ -6005,7 +6005,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsGlobal',
     name: 'JS: Global',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Global 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-global.json',
@@ -6016,7 +6016,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsMapSet',
     name: 'JS: Map & Set',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Map & Set 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-map-set.json',
@@ -6027,7 +6027,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsMath',
     name: 'JS: Math',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Math 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-math.json',
@@ -6038,7 +6038,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsNumber',
     name: 'JS: Number',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Number 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-number.json',
@@ -6049,7 +6049,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsObject',
     name: 'JS: Object',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Object 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-object.json',
@@ -6060,7 +6060,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsPromise',
     name: 'JS: Promise',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript Promise 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-promise.json',
@@ -6071,7 +6071,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'jsString',
     name: 'JS: String',
-    description: 'JavaScript API 词典',
+    description: 'JavaScript String 的常用方法和属性名',
     category: '代码练习',
     tags: ['JavaScript'],
     url: '/dicts/js-string.json',
@@ -6082,7 +6082,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-builtin',
     name: 'Python: Built-in',
-    description: 'Python Built-in API',
+    description: 'Python 的内建函数',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-builtin.json',
@@ -6093,7 +6093,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-array',
     name: 'Python: array',
-    description: 'Python array API ',
+    description: 'Python array 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-array.json',
@@ -6104,7 +6104,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-date',
     name: 'Python: date',
-    description: 'Python date API ',
+    description: 'Python date 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-date.json',
@@ -6115,7 +6115,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-file',
     name: 'Python: file',
-    description: 'Python file API ',
+    description: 'Python file 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-file.json',
@@ -6126,7 +6126,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-class',
     name: 'Python: class',
-    description: 'Python class API ',
+    description: 'Python class 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-class.json',
@@ -6137,7 +6137,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-set',
     name: 'Python: set',
-    description: 'Python set API ',
+    description: 'Python set 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-set.json',
@@ -6148,7 +6148,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-math',
     name: 'Python: math',
-    description: 'Python math API ',
+    description: 'Python math 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-math.json',
@@ -6159,7 +6159,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-string',
     name: 'Python: string',
-    description: 'Python string API ',
+    description: 'Python string 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-string.json',
@@ -6170,7 +6170,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'python-system',
     name: 'Python: system',
-    description: 'Python system API ',
+    description: 'Python system 的常用方法和属性名',
     category: '代码练习',
     tags: ['Python'],
     url: '/dicts/python-sys.json',
@@ -6181,7 +6181,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javeArrayList',
     name: 'Java: ArrayList',
-    description: 'Java API 词典',
+    description: 'Java ArrayList 的常用方法和属性名',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-arraylist.json',
@@ -6192,7 +6192,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaCharacter',
     name: 'Java: Character',
-    description: 'Java API 词典',
+    description: 'Java Character 的常用方法和属性名',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-character.json',
@@ -6203,7 +6203,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaHashmap',
     name: 'Java: Hashmap',
-    description: 'Java API 词典',
+    description: 'Java Hashmap 的常用方法和属性名',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-hashmap.json',
@@ -6214,7 +6214,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaLinkedList',
     name: 'Java: LinkedList',
-    description: 'Java API 词典',
+    description: 'Java LinkedList 的常用方法和属性名',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-linkedlist.json',
@@ -6225,7 +6225,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaString',
     name: 'Java: String',
-    description: 'Java API 词典',
+    description: 'Java String 的常用方法和属性名',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-string.json',
@@ -6236,7 +6236,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'javaStringBuffer',
     name: 'Java: StringBuffer',
-    description: 'Java API 词典',
+    description: 'Java StringBuffer 的常用方法和属性名',
     category: '代码练习',
     tags: ['Java'],
     url: '/dicts/java-stringBuffer.json',
@@ -6246,8 +6246,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'linuxCommand',
-    name: 'Linux',
-    description: 'Linux Command',
+    name: 'Linux 命令',
+    description: '常用命令的名字，按字母排列',
     category: '代码练习',
     tags: ['Linux'],
     url: '/dicts/linux-command.json',
@@ -6257,8 +6257,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'csharpKeywords',
-    name: 'C#关键字',
-    description: 'C#关键字以及用途',
+    name: 'C#: 关键字',
+    description: 'C# 的关键字和用途',
     category: '代码练习',
     tags: ['C#'],
     url: '/dicts/csharp-keywords.json',
@@ -6269,7 +6269,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'csharpString',
     name: 'C#: String API',
-    description: 'C# String API',
+    description: 'C# String 的常用方法',
     category: '代码练习',
     tags: ['C#'],
     url: '/dicts/csharp-string.json',
@@ -6280,7 +6280,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'csharpList',
     name: 'C#: List API',
-    description: 'C# List API',
+    description: 'C# List 的常用方法',
     category: '代码练习',
     tags: ['C#'],
     url: '/dicts/csharp-list.json',
@@ -6290,8 +6290,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'sql-lower-case',
-    name: 'SQL: 常用语句 lower case',
-    description: 'SQL 常用语句 小写',
+    name: 'SQL: 常用语句（小写）',
+    description: 'SQL 常用语句，小写',
     category: '代码练习',
     tags: ['SQL'],
     url: '/dicts/SQL_statement_lower-case.json',
@@ -6301,8 +6301,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'sql-upper-case',
-    name: 'SQL: 常用语句 upper case',
-    description: 'SQL 常用语句 大写',
+    name: 'SQL: 常用语句（大写）',
+    description: 'SQL 常用语句，大写',
     category: '代码练习',
     tags: ['SQL'],
     url: '/dicts/SQL_statement_upper-case.json',
@@ -6313,7 +6313,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'ai-machine-learning',
     name: '人工智能: 机器学习',
-    description: 'AI机器学习 常用英语词汇',
+    description: '机器学习常用的英文词',
     category: '代码练习',
     tags: ['AI'],
     url: '/dicts/ai_machine_learning.json',
@@ -6334,8 +6334,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'go_keyword',
-    name: 'golang-keyword',
-    description: 'go语言关键字,',
+    name: 'Go: 关键字',
+    description: 'Go 的 25 个关键字',
     category: '代码练习',
     tags: ['golang'],
     url: '/dicts/go_keyword.json',
@@ -6345,8 +6345,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'go_builtin',
-    name: 'golang-builtin',
-    description: 'go语言内建函数和类型',
+    name: 'Go: 内建函数和类型',
+    description: 'Go 的内建函数和类型',
     category: '代码练习',
     tags: ['golang'],
     url: '/dicts/go_builtin.json',
@@ -6357,7 +6357,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'rustKeyword',
     name: 'Rust: Keyword',
-    description: 'Rust 关键字',
+    description: 'Rust 的关键字',
     category: '代码练习',
     tags: ['Rust'],
     url: '/dicts/rust-keyword.json',
@@ -6368,7 +6368,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'rustString',
     name: 'Rust: String',
-    description: 'Rust 标准库字符串类型常用方法',
+    description: 'Rust 标准库字符串类型的常用方法',
     category: '代码练习',
     tags: ['Rust'],
     url: '/dicts/rust-string.json',
@@ -6379,7 +6379,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'rustVector',
     name: 'Rust: Vector',
-    description: 'Rust 集合类型动态数组Vector常用方法',
+    description: 'Rust 的动态数组 Vector 常用方法',
     category: '代码练习',
     tags: ['Rust'],
     url: '/dicts/rust-vector.json',
@@ -6390,7 +6390,7 @@ const programming: DictionaryResource[] = [
   {
     id: 'rustHashMap',
     name: 'Rust: HashMap',
-    description: 'Rust 集合类型HashMap常用方法',
+    description: 'Rust 的 HashMap 常用方法',
     category: '代码练习',
     tags: ['Rust'],
     url: '/dicts/rust-hashmap.json',
@@ -6400,8 +6400,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'SoundSfxKey',
-    name: 'AudioKey_UCS-SubCategory',
-    description: '游戏音效常用单词-UCS-SubCategory',
+    name: '游戏音效 UCS 子类别',
+    description: '音效库通用分类法（UCS）的子类别名',
     category: '代码练习',
     tags: ['RAZ'],
     url: '/dicts/AudioKey_SubCategory.json',
@@ -6411,8 +6411,8 @@ const programming: DictionaryResource[] = [
   },
   {
     id: 'SoundSfxKey2',
-    name: 'AudioKey_UCS-Category',
-    description: '游戏音效常用单词-UCS-Category',
+    name: '游戏音效 UCS 类别',
+    description: '音效库通用分类法（UCS）的类别名，按字母排列',
     category: '代码练习',
     tags: ['RAZ'],
     url: '/dicts/AudioKey_Category.json',
@@ -6448,8 +6448,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese001',
-    name: '日语常见词',
-    description: '英语翻译',
+    name: '日语常见词（英文释义）',
+    description: '日语最常见的 100 个词，用罗马字输入，英文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Japanesebasicword.json',
@@ -6460,7 +6460,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'japanese001-zh',
     name: '日语常见词',
-    description: '中文翻译',
+    description: '日语最常见的 100 个词，用罗马字输入，中文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Japanesebasicword_zh.json',
@@ -6470,8 +6470,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese002',
-    name: 'N5',
-    description: '英语翻译',
+    name: 'N5（英文释义）',
+    description: 'JLPT N5 词汇，用罗马字输入，英文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N5.json',
@@ -6482,7 +6482,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'japanese002-zh',
     name: 'N5',
-    description: '中文翻译',
+    description: 'JLPT N5 词汇，用罗马字输入，中文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N5_zh.json',
@@ -6492,8 +6492,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese003',
-    name: 'N4',
-    description: '英语翻译',
+    name: 'N4（英文释义）',
+    description: 'JLPT N4 词汇，用罗马字输入，英文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N4.json',
@@ -6504,7 +6504,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'japanese003-zh',
     name: 'N4',
-    description: '中文翻译',
+    description: 'JLPT N4 词汇，用罗马字输入，中文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N4_zh.json',
@@ -6514,8 +6514,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese004',
-    name: 'N3',
-    description: '英语翻译',
+    name: 'N3（英文释义）',
+    description: 'JLPT N3 词汇，用罗马字输入，英文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N3.json',
@@ -6526,7 +6526,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'japanese004-zh',
     name: 'N3',
-    description: '中文翻译',
+    description: 'JLPT N3 词汇，用罗马字输入，中文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N3_zh.json',
@@ -6536,8 +6536,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese005',
-    name: 'N2',
-    description: '英语翻译',
+    name: 'N2（英文释义）',
+    description: 'JLPT N2 词汇，用罗马字输入，英文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N2.json',
@@ -6548,7 +6548,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'japanese005-zh',
     name: 'N2',
-    description: '中文翻译',
+    description: 'JLPT N2 词汇，用罗马字输入，中文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N2_zh.json',
@@ -6558,8 +6558,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese006',
-    name: 'N1',
-    description: '英语翻译',
+    name: 'N1（英文释义）',
+    description: 'JLPT N1 词汇，用罗马字输入，英文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N1.json',
@@ -6570,7 +6570,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'japanese006-zh',
     name: 'N1',
-    description: '中文翻译',
+    description: 'JLPT N1 词汇，用罗马字输入，中文释义',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/JapVocabList.N1_zh.json',
@@ -6580,8 +6580,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese007',
-    name: '高频单词_N1',
-    description: '高频单词_日语N1',
+    name: 'N1 高频词',
+    description: 'JLPT N1 高频词，用罗马字输入，中文释义带词性和声调',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Jap_High-Frequency_N1.json',
@@ -6591,8 +6591,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese008',
-    name: '高频单词_N2',
-    description: '高频单词_日语N2',
+    name: 'N2 高频词',
+    description: 'JLPT N2 高频词，用罗马字输入，中文释义带词性和声调',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Jap_High-Frequency_N2.json',
@@ -6602,8 +6602,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese009',
-    name: '高频单词_N3',
-    description: '高频单词_日语N3',
+    name: 'N3 高频词',
+    description: 'JLPT N3 高频词，用罗马字输入，中文释义带词性和声调',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Jap_High-Frequency_N3.json',
@@ -6613,8 +6613,8 @@ const japaneseExam: DictionaryResource[] = [
   },
   {
     id: 'japanese0010',
-    name: '高频单词_N4N5',
-    description: '高频单词_日语N4N5',
+    name: 'N4、N5 高频词',
+    description: 'JLPT N4、N5 高频词，用罗马字输入，中文释义带词性和声调',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Jap_High-Frequency_N4N5.json',
@@ -6628,8 +6628,8 @@ const japaneseExam: DictionaryResource[] = [
 const germanExam: DictionaryResource[] = [
   {
     id: 'german2en',
-    name: '德语 英译',
-    description: '德语词汇, 英语翻译',
+    name: '德语常用词（英文释义）',
+    description: '德语常用词，英文释义，按字母排列',
     category: '德语学习',
     tags: ['基础'],
     url: '/dicts/german2en.json',
@@ -6650,8 +6650,8 @@ const germanExam: DictionaryResource[] = [
   },
   {
     id: 'NewGenerationCollegeGerman1',
-    name: '新一代大学德语1',
-    description: '德语词汇, 中文翻译',
+    name: '新一代大学德语 1',
+    description: '《新一代大学德语》第 1 册的词，中文释义',
     category: '德语学习',
     tags: ['基础'],
     url: '/dicts/NewGenerationCollegeGerman1.json',
@@ -6661,8 +6661,8 @@ const germanExam: DictionaryResource[] = [
   },
   {
     id: 'NewGenerationCollegeGerman2',
-    name: '新一代大学德语2',
-    description: '德语词汇, 中文翻译',
+    name: '新一代大学德语 2',
+    description: '《新一代大学德语》第 2 册的词，中文释义',
     category: '德语学习',
     tags: ['基础'],
     url: '/dicts/NewGenerationCollegeGerman2.json',
@@ -6676,8 +6676,8 @@ const germanExam: DictionaryResource[] = [
 const kazakhHapinDicts: DictionaryResource[] = [
   {
     id: 'kazakh_basic_3000_arabic_hapin',
-    name: '基础3000词(老文字版)',
-    description: '哈萨克语基础3000词(哈拼老文字版)',
+    name: '基础 3000 词（老文字版）',
+    description: '哈萨克语基础 3000 词，用哈拼输入，显示老文字',
     category: '哈萨克语',
     tags: ['老文字', '哈拼'],
     url: '/dicts/kazakh_basic_3000_arabic_hapin.json',
@@ -6687,8 +6687,8 @@ const kazakhHapinDicts: DictionaryResource[] = [
   },
   {
     id: 'kazakh_basic_3000_cyrillic_hapin',
-    name: '基础3000词(西里尔字母版)',
-    description: '哈萨克语基础3000词(哈拼西里尔字母版)',
+    name: '基础 3000 词（西里尔字母版）',
+    description: '哈萨克语基础 3000 词，用哈拼输入，显示西里尔字母',
     category: '哈萨克语',
     tags: ['西里尔字母', '哈拼'],
     url: '/dicts/kazakh_basic_3000_cyrillic_hapin.json',
@@ -6752,8 +6752,8 @@ export const dictionaryResources: DictionaryResource[] = [
   },
   {
     id: 'zero_to_talk',
-    name: '0基础到能交流',
-    description: '零基础日常交流核心词汇',
+    name: '零基础到能交流',
+    description: '日常交流最需要的词，从代词和常用动词排起',
     category: '英语学习',
     tags: ['基础词汇'],
     url: '/dicts/zero_to_talk.json',
@@ -6763,8 +6763,8 @@ export const dictionaryResources: DictionaryResource[] = [
   },
   {
     id: 'yilin-xuanbi2',
-    name: '译林版选修二（Unit1-4）',
-    description: '译林版高中英语选择性必修第二册 Wordlist 1，Unit 1-4，含短语',
+    name: '译林版选择性必修 2（Unit 1–4）',
+    description: '译林版高中选择性必修第二册 Unit 1–4，含短语',
     category: '青少年英语',
     tags: ['译林版'],
     url: '/dicts/yilin-xuanbi2.json',

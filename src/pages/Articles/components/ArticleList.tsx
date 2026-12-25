@@ -24,9 +24,11 @@ import NameInput from './NameInput'
 import Notice from './Notice'
 import PasteBox from './PasteBox'
 import PageContent from '@/components/PageContent'
+import PageFrame from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { usePageMemory, useScrollMemory } from '@/hooks/usePageMemory'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
@@ -47,7 +49,7 @@ const MAX_OWN = 3
 const LEVELS = [1, 2, 3] as const
 const HEADING = 'text-[15px] font-semibold text-gray-900 dark:text-gray-100'
 const ROW =
-  'flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
+  '-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
 
 /** The article that the user opened, and how far down the window it was. It is there again on the way back. */
 let leftFrom: { id: string; top: number } | undefined
@@ -103,6 +105,10 @@ const isInProgress = ({ progress, text }: Item) => (progress ? isStarted(progres
 const getTime = ({ progress, text }: Item) => progress?.usedAt ?? text?.createdAt ?? 0
 
 function List({ texts, progress, isEnglish, onOpen }: ListProps) {
+  const navigate = useNavigate()
+  // The words are the practice that every other page goes back to.
+  const leave = () => navigate('/')
+  useLeaveOnEscape(leave)
   const { t } = useTranslation()
   const setNotice = useSetAtom(articleNoticeAtom)
   const [kind, setKind] = useState(readKind)
@@ -114,6 +120,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   const [message, setMessage] = useState<{ key: number; text: string; onUndo?: () => void }>()
   const areaRef = useRef<HTMLTextAreaElement>(null)
   const listRef = useRef<HTMLDivElement>(null)
+  const searchRef = useRef<HTMLDivElement>(null)
   const scrollRef = useScrollMemory<HTMLDivElement>('articles')
   const [boxKey, setBoxKey] = useState(0)
   const [shownBefore] = useState(() => leftFrom)
@@ -205,14 +212,19 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
     const target = event.target as HTMLElement
     if (target.matches('input:not([role="searchbox"]), [role="menu"], [role="menu"] *')) return
     const area = areaRef.current
-    if (event.key === 'Escape' && target !== area) return area?.focus()
+    if (event.key === 'Escape') {
+      // From a row the key first goes back to the box. A text in the box is not thrown away by it.
+      if (target !== area) area?.focus()
+      if (target !== area || area?.value) event.preventDefault()
+      return
+    }
     if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return
     // In a text, the arrows go to another row of it.
     if (target === area && area?.value) return
     const rows = [area, ...Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-row]') ?? [])]
     // The search is at the top, where it does not move. Its results are the rows below the box for a text, and the
     // arrows lead from one to the other.
-    const search = listRef.current?.querySelector<HTMLElement>('[role="searchbox"]')
+    const search = searchRef.current?.querySelector<HTMLElement>('[role="searchbox"]')
     const isDown = event.key === 'ArrowDown'
     const next =
       target === search
@@ -316,7 +328,26 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   }
 
   return (
-    <div className="relative flex min-h-0 w-full flex-1 flex-col">
+    <PageFrame
+      title={t('sentence.switch.articles')}
+      onClose={leave}
+      actions={
+        // Outside the part that scrolls, so that it is always there. Its keys lead to the list below.
+        <div ref={searchRef} onKeyDown={onKeyDown}>
+          <ArticleSearchInput
+            query={query}
+            onSearch={(query) => {
+              setQuery(query)
+              // The best results are at the top.
+              listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
+            }}
+            onOpenFirst={() => {
+              if (found[0]) open(found[0].id)
+            }}
+          />
+        </div>
+      }
+    >
       {message && (
         <Notice
           key={message.key}
@@ -330,21 +361,11 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
         ref={scrollRef}
         data-scroll
         tabIndex={-1}
-        className="min-h-0 w-full flex-1 overflow-y-auto px-4 outline-none"
+        className="scroll-fade -mx-2 mt-1 min-h-0 flex-1 overflow-y-auto px-2 outline-none"
         onKeyDown={onKeyDown}
       >
-        <div ref={listRef} className="mx-auto w-full max-w-2xl pb-10 pt-6">
-          <div className="flex items-center justify-between gap-4">
-            <h1 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{t('sentence.switch.articles')}</h1>
-            <ArticleSearchInput
-              query={query}
-              onSearch={setQuery}
-              onOpenFirst={() => {
-                if (found[0]) open(found[0].id)
-              }}
-            />
-          </div>
-          <p className="mb-5 mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.intro')}</p>
+        <div ref={listRef} className="w-full max-w-2xl pb-10">
+          <p className="mb-5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.intro')}</p>
           <PasteBox key={boxKey} areaRef={areaRef} onStart={start} onEmptyEnter={goOn} />
 
           {last && !isSearching && (
@@ -431,7 +452,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
               )}
             </div>
             {isSearching && found.length === 0 && (
-              <p className="px-2 text-[13px] text-gray-500 dark:text-gray-400">{t('article.search.noneHint')}</p>
+              <p className="text-[13px] text-gray-500 dark:text-gray-400">{t('article.search.noneHint')}</p>
             )}
             {isSearching || kind !== 'all' ? (
               <ul>{shownLibrary.map(renderRow)}</ul>
@@ -453,6 +474,6 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
           </section>
         </div>
       </div>
-    </div>
+    </PageFrame>
   )
 }

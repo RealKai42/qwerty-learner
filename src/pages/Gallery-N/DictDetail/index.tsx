@@ -1,8 +1,7 @@
 import { useDeleteMistakes } from '../../../utils/db'
 import ChapterList from '../ChapterList'
 import { getOwnDescription } from '../DictionaryCard'
-import { ErrorTable } from '../ErrorTable'
-import { getRowsFromErrorWordData } from '../ErrorTable/columns'
+import MistakeList from '../MistakeList'
 import { ReviewDetail } from '../ReviewDetail'
 import { getStartOfNextVolume, useDictPlace } from '../hooks/useDictPlace'
 import useErrorWordData from '../hooks/useErrorWords'
@@ -16,7 +15,7 @@ import { getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
 import { wordListFetcher } from '@/utils/wordListFetcher'
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import useSWR from 'swr'
 import IconChevronLeft from '~icons/tabler/chevron-left'
@@ -54,10 +53,6 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
   // No chapter is marked until the place is known, so that the list does not jump.
   const chapter = isPracticed && !isAtEnd ? place?.chapter : undefined
   const { errorWordData, isLoading, error } = useErrorWordData(dict, reload)
-
-  const tableData = useMemo(() => {
-    return getRowsFromErrorWordData(errorWordData)
-  }, [errorWordData])
 
   const onDelete = useCallback(
     async (word: string) => {
@@ -176,7 +171,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
           />
         </TabsContent>
         <TabsContent value={Tab.Errors} className="mt-0 h-full">
-          <ErrorTable data={tableData} isLoading={isLoading} error={error} onDelete={onDelete} />
+          <MistakeList dictionary={dict} words={errorWordData} isLoading={isLoading} error={error} onDelete={onDelete} />
         </TabsContent>
         <TabsContent value={Tab.Review} className="mt-0 h-full">
           <ReviewDetail errorData={errorWordData} dict={dict} />

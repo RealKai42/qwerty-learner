@@ -1,11 +1,19 @@
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExamples } from '@/typings'
 
+/**
+ * A full-width mark such as ， or ； has its own blank half. Many dictionaries put a space after it as well, and the gap
+ * shows: 「取消， 撤销； 删去」. The space after "vt." or between English words stays.
+ */
+export function tidyMeaning(meaning: string): string {
+  return meaning.replace(/\s*([，；。、：？！])\s*/g, '$1')
+}
+
 // Some dictionaries store trans as one string, or leave it out.
 export function toTransList(trans: unknown): string[] {
-  if (Array.isArray(trans)) return trans.filter((item) => typeof item === 'string')
+  if (Array.isArray(trans)) return trans.filter((item): item is string => typeof item === 'string').map(tidyMeaning)
   if (trans === null || trans === undefined || typeof trans === 'object') return []
-  return [String(trans)]
+  return [tidyMeaning(String(trans))]
 }
 
 export async function fetchJson<T>(url: string): Promise<T> {

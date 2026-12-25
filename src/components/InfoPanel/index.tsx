@@ -1,63 +1,62 @@
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { Dialog, Transition } from '@headlessui/react'
-import classNames from 'classnames'
-import type { ElementType, SVGProps } from 'react'
 import type React from 'react'
 import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
+import IconX from '~icons/tabler/x'
 
 type InfoPanelProps = {
   openState: boolean
   onClose: () => void
   title: string
-  icon: ElementType<SVGProps<SVGSVGElement>>
-  iconClassName: string
-  buttonClassName: string
   children: React.ReactNode
 }
 
-const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, icon: Icon, iconClassName, buttonClassName, children }) => {
+/** A small window with a title, a few lines and at most one picture. It looks like the settings window. */
+const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, children }) => {
   const { t } = useTranslation()
   return (
     <Transition.Root show={openState} as={Fragment}>
       <Dialog as="div" className="relative z-50" onClose={() => onClose()}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-          <div className="fixed inset-0 bg-gray-500 bg-opacity-75" />
+          <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />
         </Transition.Child>
 
-        <div className="fixed inset-0 z-10 overflow-y-auto">
-          <div className="flex min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0">
+        <div className="fixed inset-0 overflow-y-auto">
+          <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
-              <Dialog.Panel className="relative transform overflow-hidden rounded-lg bg-white text-left shadow-xl sm:my-8 sm:w-full sm:max-w-lg ">
-                <div className="bg-white px-4 pb-4 pt-5 dark:bg-gray-800 sm:p-6 sm:pb-4">
-                  <div className="sm:flex sm:items-start">
-                    <div
-                      className={classNames(
-                        iconClassName,
-                        `mx-auto flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full dark:bg-opacity-30 sm:mx-0 sm:h-10 sm:w-10`,
-                      )}
-                    >
-                      <Icon className="h-6 w-6 stroke-current dark:bg-opacity-100" />
-                    </div>
-                    <div className="mt-3 text-center sm:ml-4 sm:mt-0 sm:text-left">
-                      <Dialog.Title as="h3" className="text-base font-semibold leading-6 text-gray-900 dark:text-white">
-                        {title}
-                      </Dialog.Title>
-                      <div className="mt-2">{children}</div>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-gray-50 px-4 py-3 dark:bg-gray-700  sm:flex sm:flex-row-reverse sm:px-6">
-                  <button type="button" className={classNames(buttonClassName, 'my-btn-info-panel ')} onClick={() => onClose()}>
-                    {t('common.close')}
-                  </button>
-                </div>
+              <Dialog.Panel className="relative w-full max-w-sm rounded-xl bg-white px-6 pb-6 pt-5 text-left shadow-2xl dark:bg-gray-800">
+                <button
+                  type="button"
+                  onClick={() => onClose()}
+                  aria-label={t('common.closeDialog')}
+                  title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
+                  className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+                >
+                  <IconX className="h-5 w-5" />
+                </button>
+                <Dialog.Title as="h3" className="pr-8 text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-100">
+                  {title}
+                </Dialog.Title>
+                <div className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">{children}</div>
               </Dialog.Panel>
             </Transition.Child>
           </div>
         </div>
       </Dialog>
     </Transition.Root>
+  )
+}
+
+/** A code to scan, on white in both themes so that a phone can read it, with one line on how to scan it. */
+export function InfoPanelCode({ src, hint, className = 'w-44' }: { src: string; hint: string; className?: string }) {
+  return (
+    <div className="mt-4 flex flex-col items-center gap-2.5">
+      {/* The hint under it says what it is; without the picture a name here would only repeat it. */}
+      <img src={src} alt="" className={`${className} rounded-lg bg-white p-2 ring-1 ring-gray-200 dark:ring-0`} />
+      <p className="text-center text-xs leading-5 text-gray-500 dark:text-gray-400">{hint}</p>
+    </div>
   )
 }
 

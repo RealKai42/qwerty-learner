@@ -1,4 +1,4 @@
-const FOCUS_RING = 'focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400'
+export const FOCUS_RING = 'focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400'
 
 /** A quiet button in the toolbar. Add TOOL_ON when its feature is on. */
 export const TOOL_BUTTON = `flex h-8 min-w-[2rem] items-center justify-center gap-1.5 whitespace-nowrap rounded-md px-1.5 text-sm transition-colors hover:bg-gray-100 dark:hover:bg-gray-800 ${FOCUS_RING}`

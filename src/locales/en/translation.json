@@ -17,7 +17,8 @@
     "pronunciationFailed": "The pronunciation could not be loaded. Check your connection",
     "pageFailed": "This page could not be loaded",
     "pageFailedDetail": "Check your connection, then refresh. Your practice records are safe.",
-    "reload": "Refresh"
+    "reload": "Refresh",
+    "goPractice": "Go to practice"
   },
   "donate": {
     "reasons": {
@@ -132,19 +133,15 @@
     "scanWith": "Scan with {{name}}"
   },
   "footer": {
-    "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",
+    "vscodeDescription": "Start practicing in any file with one click. Words appear in the status bar, and the extension catches your typing, so your document is not changed.",
     "vscodeGithub": "GitHub project",
-    "vscodeMarketplace": "VS Code Marketplace",
-    "communityJoin": "In our user group you can talk to the developers, share your experience and suggestions, help us improve, and hear about updates early.",
-    "communityInvite": "Your feedback is what keeps us improving. Join the group and help us build a better Qwerty Learner!",
-    "communityThanks": "Thank you again for your support!",
-    "redBookFollow": "Follow us on Xiaohongshu for news and updates, and to share your experience and suggestions with us.",
-    "redBookInvite": "Your feedback is what keeps us improving. Follow our Xiaohongshu account and help us build a better Qwerty Learner!",
-    "redBookScan": "Tip: In Xiaohongshu, open “Me”, tap ☰ in the top left corner, then choose Scan",
-    "about": "Qwerty Learner is an open source project that aims to offer a reliable, high-quality typing practice tool.",
+    "vscodeMarketplace": "Marketplace",
+    "communityJoin": "Talk to the developers about your experience and ideas, and hear about updates first.",
+    "redBookFollow": "Follow us on Xiaohongshu to see updates first, and to tell us what you think.",
+    "redBookScan": "In Xiaohongshu, open “Me”, tap the menu in the top left corner, then choose Scan",
     "vscodeTitle": "VS Code extension",
-    "communityTitle": "User community",
-    "redBookTitle": "Xiaohongshu community",
+    "communityTitle": "WeChat group",
+    "redBookTitle": "Xiaohongshu",
     "links": {
       "about": "About Qwerty Learner",
       "redBook": "Xiaohongshu",
@@ -153,7 +150,8 @@
       "donate": "Support us",
       "email": "Email",
       "friendLinks": "Friend links"
-    }
+    },
+    "communityScan": "Scan with WeChat, and mention qwerty when you add us"
   },
   "analysis": {
     "title": "Statistics",
@@ -373,7 +371,6 @@
     "loadFailed": "Failed to load data",
     "averageTime": "Avg. time",
     "practiceCount": "Practiced",
-    "correctCount": "Correct",
     "sort": {
       "label": "Sort by",
       "desc": "Most mistakes",
@@ -415,15 +412,16 @@
     "practiced": "{{times}}×",
     "inProgress": "Word {{word}}",
     "mistypedLetters": "Mistyped letters",
-    "loadFailed": "Something went wrong. Try refreshing the page",
-    "noMistakes": "No data yet. Go and practice!",
+    "loadFailed": "This did not load. Please refresh the page.",
+    "noMistakes": "No mistakes in this dictionary yet.",
     "chapters": "Chapters",
     "mistakes": "Mistakes",
     "review": "Review",
     "request": {
-      "title": "Want to add more dictionaries?",
+      "title": "Want more dictionaries?",
       "button": "Find more dictionaries",
-      "description": "If you can code a little, follow our <guide>dictionary guide</guide> (in Chinese) to add a new dictionary to this open source project. Contributions are very welcome!"
+      "description": "If you can code a little, follow the guide (in Chinese) to add a new dictionary to this open source project.",
+      "guide": "Open the dictionary guide"
     },
     "reviewCreatedAt": "Created {{time}}",
     "reviewMistakeCount": "Mistyped words in this dictionary: {{total}}",
@@ -498,7 +496,16 @@
     "loopOff": "Once",
     "loopCount": "{{times}} times",
     "wordList": "Word list",
-    "closeWordList": "Close the word list"
+    "closeWordList": "Close the word list",
+    "finger": {
+      "picture": "Which finger presses each key",
+      "pinky": "Little finger",
+      "ring": "Ring finger",
+      "middle": "Middle finger",
+      "index": "Index finger",
+      "thumb": "Thumb",
+      "rest": "The deeper keys are where your fingers rest. F and J have a small ridge, so you can find them without looking."
+    }
   },
   "pronunciation": {
     "closed": "Sound off",
@@ -522,7 +529,6 @@
     "id": "Indonesian"
   },
   "result": {
-    "author": "About the author",
     "onlyWrong": "Nice work! Words missed: {{total}}",
     "allCorrect": "Nice work! All correct!",
     "readWord": "Pronounce {{word}}",
@@ -560,7 +566,7 @@
   "settings": {
     "advanced": {
       "example": "Example sentences",
-      "exampleDescription": "Shown under the translation, for CET-4 at the moment",
+      "exampleDescription": "Shown under the translation, for the words that have one",
       "random": "Shuffle words",
       "randomDescription": "Takes effect from the next chapter",
       "neighbors": "Previous and next words",
