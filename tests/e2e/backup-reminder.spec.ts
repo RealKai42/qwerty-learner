@@ -7,7 +7,7 @@ const DAY = 86_400_000
 const reminder = (page: Page) => page.getByText('条练习记录只存在这个浏览器里')
 
 /** No invitation can come today: the last one was yesterday, and the next one comes three days later. */
-const QUIET = { supports: [], shown: {}, lastShownAt: now - DAY, dismissals: 3, deferrals: 0 }
+const QUIET = { supports: [], shown: {}, lastShownAt: now - DAY, dismissals: 1, deferrals: 0 }
 
 /** Finishes a chapter of two words from the error book. */
 async function finish(page: Page, { records = 250, donation = QUIET, backup }: { records?: number; donation?: Row | null; backup?: Row }) {
@@ -47,11 +47,11 @@ for (const [name, options, isShown] of [
   ['after the break', { backup: { remindAfter: now - 1000 } }, true],
   ['with a broken value', { backup: { backupAt: 'x', remindAfter: null } }, true],
   ['when an invitation could still come', { donation: null }, false],
-  ['one day after an invitation', { donation: { ...QUIET, dismissals: 1 } }, false],
+  ['three days after an invitation', { donation: { ...QUIET, lastShownAt: now - 3 * DAY } }, false],
   ['on the day of an invitation', { donation: { ...QUIET, lastShownAt: now } }, false],
-  ['when the break of the invitations ends today', { donation: { ...QUIET, dismissals: 0, mutedUntil: now + 1000 } }, false],
-  ['during the break of the invitations', { donation: { ...QUIET, dismissals: 0, mutedUntil: now + 5 * DAY } }, true],
-  ['after a donation', { donation: { ...QUIET, supports: [{ at: now - 2 * DAY, amount: 12 }] } }, true],
+  ['when the break of the invitations ends today', { donation: { ...QUIET, lastShownAt: now - 3 * DAY, mutedUntil: now + 1000 } }, false],
+  ['during the break of the invitations', { donation: { ...QUIET, lastShownAt: now - 3 * DAY, mutedUntil: now + 5 * DAY } }, true],
+  ['after a donation', { donation: { ...QUIET, lastShownAt: now - 3 * DAY, supports: [{ at: now - 2 * DAY, amount: 12 }] } }, true],
 ] as [string, Parameters<typeof finish>[1], boolean][]) {
   test(`the reminder ${isShown ? 'comes' : 'stays away'} ${name}`, async ({ page }) => {
     await finish(page, options)

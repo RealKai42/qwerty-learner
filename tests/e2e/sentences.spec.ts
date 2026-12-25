@@ -888,7 +888,7 @@ test.describe('invitation to donate', () => {
     await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
   }
 
-  test('comes after a group, once a day, and leaves the keys to the results', async ({ page }) => {
+  test('comes after a group, not again on the same day, and leaves the keys to the results', async ({ page }) => {
     await finishGroup(page, 80)
     await expect(page.getByRole('heading', { name: '这一组，一个都没错' })).toBeVisible()
     await expect(page.getByText('20 句，全部一次打对。')).toBeVisible()
@@ -908,14 +908,19 @@ test.describe('invitation to donate', () => {
   })
 
   test('counts the sentences', async ({ page }) => {
-    await finishGroup(page, 180)
+    // Three days after the last invitation, another one can come.
+    await finishGroup(page, 180, { supports: [], shown: {}, dismissals: 1, deferrals: 0, lastShownAt: Date.now() - 3 * DAY * 1000 })
     await expect(page.getByRole('heading', { name: '200 个句子，亮起一座小镇' })).toBeVisible()
   })
 
   const history = { supports: [], shown: {}, dismissals: 0, deferrals: 0 }
   for (const { name, count, donation } of [
     { name: 'someone new', count: 79 },
-    { name: 'someone who was invited after words today', count: 180, donation: { ...history, lastShownAt: Date.now() } },
+    {
+      name: 'someone who was invited after words two days ago',
+      count: 180,
+      donation: { ...history, lastShownAt: Date.now() - 2 * DAY * 1000 },
+    },
     {
       name: 'someone who donated 29 days ago',
       count: 180,

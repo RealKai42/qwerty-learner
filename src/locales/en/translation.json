@@ -113,6 +113,10 @@
       "sentenceSteps": {
         "title": "{{sentences, number}} sentences done",
         "detail": "You typed every one of them."
+      },
+      "article": {
+        "title": "You typed a whole article",
+        "detail": "{{sentences}} sentences, one after another."
       }
     },
     "chooseAmount": "Choose an amount (RMB)",

@@ -137,7 +137,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
     recordDonationAction({
       action,
       source,
-      scene: scene?.key.startsWith('dictionary') ? 'dictionary' : scene?.key,
+      scene: scene?.type === 'dictionary' || scene?.type === 'article' ? scene.type : scene?.key,
       amount: currentAmount,
       isDefaultAmount: currentAmount === defaultAmount,
       isSupporter,

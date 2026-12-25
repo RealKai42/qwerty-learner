@@ -60,7 +60,7 @@ export type DonationSource = 'invite' | 'footer' | 'header' | 'resultScreen' | '
 export type DonationEvent = {
   action: 'show' | 'amount' | 'confirm' | 'close' | 'mute' | 'save-card' | 'open-card' | 'open-alipay' | 'copy-link'
   source: DonationSource
-  /** The moment of the invitation, such as words:1000. It never names a word or a dictionary. */
+  /** The moment of the invitation, such as words:1000. It never names a word, a dictionary or an article. */
   scene?: string
   amount?: number | 'custom'
   /** The amount was preselected and the user kept it. */

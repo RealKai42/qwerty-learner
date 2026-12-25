@@ -113,6 +113,10 @@
       "sentenceSteps": {
         "title": "打完 {{sentences, number}} 个句子，小镇又大了些",
         "detail": "一句一句，都是你敲出来的。"
+      },
+      "article": {
+        "title": "一篇文章，从头打到尾",
+        "detail": "{{sentences}} 句，都是你敲出来的。"
       }
     },
     "chooseAmount": "选择金额（元）",

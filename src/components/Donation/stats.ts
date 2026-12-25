@@ -1,4 +1,5 @@
 import type { ChapterResult, PracticeStats } from './rules'
+import type { Article, Results } from '@/pages/Articles/article'
 import type { Session } from '@/pages/Sentence/session'
 import { getItems } from '@/pages/Sentence/session'
 import { getTotals } from '@/pages/Sentence/totals'
@@ -6,20 +7,22 @@ import type { TypingState } from '@/pages/Typing/store/type'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Dictionary } from '@/typings'
 import { db } from '@/utils/db'
+import { readArticleRecords } from '@/utils/db/articles'
 import { readSentences } from '@/utils/db/sentences'
 import dayjs from 'dayjs'
 
 export async function readPracticeStats(): Promise<PracticeStats> {
-  const [chapters, words, timeStamps, allSentences] = await Promise.all([
+  const [chapters, words, timeStamps, examples, articleSentences] = await Promise.all([
     db.chapterRecords.count(),
     db.wordRecords.count(),
     db.wordRecords.orderBy('timeStamp').keys(),
     readSentences(),
+    readArticleRecords(),
   ])
   const days = new Set<string>()
   // Finding the day is slow for tens of thousands of words, so look at one of them per hour.
   let lastHour = -1
-  const sentences = allSentences.filter(({ isSkipped }) => !isSkipped)
+  const sentences = [...examples.filter(({ isSkipped }) => !isSkipped), ...articleSentences]
   for (const timeStamp of [...(timeStamps as number[]), ...sentences.map(({ timeStamp }) => timeStamp)]) {
     const hour = Math.floor(timeStamp / 3600)
     if (hour === lastHour) continue
@@ -82,6 +85,11 @@ export function toSentenceResult(session: Session): ChapterResult {
     accuracy,
     wpm,
   }
+}
+
+export function toArticleResult({ id, lines }: Article, results: Results): ChapterResult {
+  const { count, cleanCount, accuracy, wpm } = getTotals({ results: Object.fromEntries(results) })
+  return { isSentences: true, article: id, words: lines.length, practicedWords: count, wrongWords: count - cleanCount, accuracy, wpm }
 }
 
 /** Words from the built-in dictionaries that were practiced last. They go into the picture. */
