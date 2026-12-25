@@ -301,3 +301,75 @@ test('a merge that is taken back while its dictionary is in use goes back to one
   await expect.poll(() => currentDict(other)).toBe('cet4')
   await other.context().close()
 })
+
+test('a spelling that was corrected on one computer stays after a later change of the meaning on another', async ({ page, browser }) => {
+  // On this one the typo was corrected at 2000. On the other one, only the meaning was, at 3000.
+  const [first, ...rest] = words()
+  const corrected = { ...first, name: 'edema', oldNames: ['edemma'], nameAt: 2000, updatedAt: 2000 }
+  await writeDicts(page, { dicts: [dict()], words: [corrected, ...rest] })
+  const other = await openDevice(browser)
+  await writeDicts(other, { dicts: [dict()], words: [{ ...first, name: 'edemma', trans: ['水肿'], updatedAt: 3000 }, ...rest] })
+
+  const [mine, theirs] = [await save(page), await save(other)]
+  await mergeIn(page, theirs)
+  await mergeIn(other, mine)
+  const united = { name: 'edema', trans: ['水肿'], oldNames: ['edemma'], nameAt: 2000, updatedAt: 3000 }
+  expect((await readDicts(page)).words[0]).toMatchObject(united)
+  expect((await readDicts(other)).words[0]).toMatchObject(united)
+  expect((await readIndex(other))[0].renamed).toEqual({ edemma: 'edema' })
+  await other.context().close()
+})
+
+test('the same word that two computers have added is there once after merging, and taking it back works', async ({ page, browser }) => {
+  const added = (suffix: string, trans: string, updatedAt: number): Row => ({
+    ...{ ...words()[0], id: `${ID}:${suffix}`, name: 'stent', trans: [trans], chapter: 1, order: 5, updatedAt },
+  })
+  await writeDicts(page, { dicts: [dict()], words: [...words(), added('aaa', '支架', 2000)] })
+  const other = await openDevice(browser)
+  await writeDicts(other, { dicts: [dict()], words: [...words(), added('bbb', '血管支架', 3000)] })
+  const [mine, theirs] = [await save(page), await save(other)]
+  const before = await readDicts(page)
+
+  await mergeIn(other, mine)
+  await openData(page)
+  await merge(page, theirs)
+  const live = async (page: Page) => (await readDicts(page)).words.filter(({ name, deleted }) => name === 'stent' && !deleted)
+  expect(await live(page)).toMatchObject([{ trans: ['血管支架'] }])
+  expect(await readDicts(page)).toEqual(await readDicts(other))
+  await undoButton(page).click()
+  await expect.poll(() => readDicts(page)).toEqual(before)
+  await other.context().close()
+})
+
+test('a backup whose place is in a dictionary that was deleted here does not open it', async ({ browser }) => {
+  const source = await openDevice(browser)
+  await writeDicts(source, { dicts: [dict()], words: words() })
+  await source.evaluate((id) => localStorage.setItem('currentDict', JSON.stringify(id)), ID)
+  await source.reload()
+  const backup = await save(source)
+  await source.context().close()
+  expect(backup.currentDict).toBe(ID)
+
+  const other = await openDevice(browser)
+  await writeDicts(other, { dicts: [dict({ deletedAt: 3000, updatedAt: 3000 })], words: words() })
+  await mergeIn(other, backup)
+  expect(await currentDict(other)).not.toBe(ID)
+  await expect(other.getByRole('link', { name: 'CET-4' })).toBeVisible()
+  await other.context().close()
+})
+
+test('the records can be saved when the dictionaries can not be read, and the page says what is missing', async ({ page }) => {
+  await writeDicts(page, { dicts: [dict()], words: words() })
+  await page.addInitScript(() => {
+    const open = indexedDB.open.bind(indexedDB)
+    indexedDB.open = (name: string, version?: number) => {
+      if (name === 'CustomDictDB') throw new DOMException('Broken', 'UnknownError')
+      return open(name, version)
+    }
+  })
+  await page.reload()
+  const backup = await save(page)
+  expect(backup.data.data.map(({ tableName }) => tableName)).toContain('wordRecords')
+  expect(backup.customDicts).toBeUndefined()
+  await expect(page.getByText('这份备份里没有词库')).toBeVisible()
+})

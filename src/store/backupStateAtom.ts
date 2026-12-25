@@ -5,6 +5,7 @@ import { allPlacesAtom, currentPlaceAtom, openChapterAtom } from './dictPlaceAto
 import { sentenceConfigAtom } from './sentenceAtom'
 import type { InterfaceLanguage } from '@/i18n'
 import i18n, { changeInterfaceLanguage } from '@/i18n'
+import { isDeletedDict } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import {
   chapterProgressAtom,
@@ -160,7 +161,8 @@ export const mergePlacesAtom = atom(null, (get, set, { places }: BackupState) =>
 
 /** Opens the dictionary of the backup where the user left it. Returns a function that goes back. */
 export const applyPlaceAtom = atom(null, (get, set, { dictId, places }: BackupState) => {
-  if (dictId === undefined) return undefined
+  // The user has deleted the dictionary here since the backup.
+  if (dictId === undefined || isDeletedDict(dictId)) return undefined
   const readPlace = () => ({
     dictId: get(currentDictIdAtom),
     chapter: get(currentChapterAtom),

@@ -635,7 +635,8 @@
       "undone": "Everything is as it was before the merge.",
       "undoFailed": "The merge is not completely undone. Please try again.",
       "invalidFile": "“{{file}}” could not be read. Choose a backup file saved from here (.gz). Your current data has not changed.",
-      "importFailed": "The merge did not finish. Your records are all still here. Please try again."
+      "importFailed": "The merge did not finish. Your records are all still here. Please try again.",
+      "withoutDicts": "Your own dictionaries could not be read. This backup has your records, but not the dictionaries."
     },
     "sound": {
       "word": "Word pronunciation",

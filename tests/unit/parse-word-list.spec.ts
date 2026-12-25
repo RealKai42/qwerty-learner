@@ -196,3 +196,55 @@ test('rows that the user should look at', () => {
   expect(findIssue('the quick brown fox jumps over the lazy dog')).toBe('tooLong')
   expect(findIssue('abandon*')).toBe('symbol')
 })
+
+test.describe('a table with a head, such as the export of a dictionary', () => {
+  const full = (text: string) => parseWordList(text).rows.map(({ name, phone, trans }) => [name, phone, trans])
+
+  test('every row, also without phonetics or with ones that have no special letters', () => {
+    const text =
+      '\ufeff单词,音标,释义\r\nedema,/ɪˈdimə/,n. 水肿\r\nsuture,,缝合\r\nstent,/stent/,支架\r\nten,/ten/,num. 十\r\ncat,,"n. 猫, 猫科；""猫"""\r\nbare,,\r\nabhor,,"to hate, to loathe"'
+    expect(full(text)).toEqual([
+      ['edema', 'ɪˈdimə', 'n. 水肿'],
+      ['suture', '', '缝合'],
+      ['stent', 'stent', '支架'],
+      ['ten', 'ten', 'num. 十'],
+      ['cat', '', 'n. 猫, 猫科；"猫"'],
+      ['bare', '', ''],
+      ['abhor', '', 'to hate, to loathe'],
+    ])
+  })
+
+  test('without any phonetics, or without any meaning', () => {
+    expect(full('单词,音标,释义\ncat,,n. 猫\nedema,,水肿')).toEqual([
+      ['cat', '', 'n. 猫'],
+      ['edema', '', '水肿'],
+    ])
+    expect(full('单词,音标,释义\ncat,,\nedema,,')).toEqual([
+      ['cat', '', ''],
+      ['edema', '', ''],
+    ])
+  })
+
+  test('the columns in another order, with a number and the part of speech', () => {
+    expect(full('序号\t释义\t词性\t单词\t音标\n1\t十\tnum.\tten\tten\n2\t猫\tn.\tcat\tkæt')).toEqual([
+      ['ten', 'ten', '十；num.'],
+      ['cat', 'kæt', '猫；n.'],
+    ])
+  })
+
+  test('a comma more in the meaning, without quotes', () => {
+    expect(full('单词,释义\napple,苹果, 苹果树\ncat,猫')).toEqual([
+      ['apple', '', '苹果, 苹果树'],
+      ['cat', '', '猫'],
+    ])
+  })
+})
+
+test('a table without a head keeps its columns', () => {
+  const { rows } = parseWordList('ten,/ten/,num. 十\nstent,/stent/,支架\nsuture,,缝合')
+  expect(rows.map(({ name, phone, trans }) => [name, phone, trans])).toEqual([
+    ['ten', 'ten', 'num. 十'],
+    ['stent', 'stent', '支架'],
+    ['suture', '', '缝合'],
+  ])
+})

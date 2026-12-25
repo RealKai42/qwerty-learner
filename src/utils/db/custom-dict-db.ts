@@ -37,6 +37,11 @@ export interface ICustomWord {
   updatedAt: number
   /** The row stays, so that a backup from before does not bring the word back. */
   deleted?: boolean
+  /**
+   * In milliseconds, when the spelling was changed last. It counts by itself in a merge: another computer that has
+   * only corrected the meaning, but later, must not bring the old spelling back.
+   */
+  nameAt?: number
   /** Former spellings, for the records that were typed with them. */
   oldNames?: string[]
 }
@@ -56,6 +61,9 @@ class CustomDictDB extends Dexie {
 export const customDictDB = new CustomDictDB()
 
 export type CustomDictBackup = { dicts: ICustomDict[]; words: ICustomWord[] }
+
+/** Two spellings with the same key are the same word in a dictionary. */
+export const toNameKey = (name: string) => name.trim().toLowerCase().replace(/\s+/g, ' ')
 
 const listeners = new Set<() => void>()
 let version = 0
@@ -112,6 +120,17 @@ function readDescription(): Promise<{ note: string; rows: Record<string, number>
   })
 }
 
+const isNewerIn = (own: ICustomWord, other: ICustomWord) => other.updatedAt > own.updatedAt || (other.nameAt ?? 0) > (own.nameAt ?? 0)
+
+/** One word from two computers: the row that was changed last, with the spelling that was changed last. */
+function uniteWord(own: ICustomWord, other: ICustomWord): ICustomWord {
+  const row = other.updatedAt > own.updatedAt ? other : own
+  const nameAt = Math.max(own.nameAt ?? 0, other.nameAt ?? 0)
+  if ((row.nameAt ?? 0) === nameAt) return row
+  const { name, usphone, ukphone, oldNames } = row === own ? other : own
+  return { ...row, name, usphone, ukphone, oldNames, nameAt }
+}
+
 /** The dictionaries of several backups as one: of a row that is in more than one, the version that was changed last. */
 export function uniteCustomDicts(backups: CustomDictBackup[]): CustomDictBackup {
   const latest = <T extends { id: string; updatedAt: number }>(rows: T[]): T[] => {
@@ -122,7 +141,14 @@ export function uniteCustomDicts(backups: CustomDictBackup[]): CustomDictBackup 
     })
     return Array.from(byId.values())
   }
-  return { dicts: latest(backups.flatMap(({ dicts }) => dicts)), words: latest(backups.flatMap(({ words }) => words)) }
+  const words = new Map<string, ICustomWord>()
+  backups
+    .flatMap(({ words }) => words)
+    .forEach((word) => {
+      const other = words.get(word.id)
+      words.set(word.id, other ? uniteWord(other, word) : word)
+    })
+  return { dicts: latest(backups.flatMap(({ dicts }) => dicts)), words: Array.from(words.values()) }
 }
 
 export const readCustomDictBackup = (): Promise<CustomDictBackup> =>
@@ -174,6 +200,7 @@ export function parseCustomDicts(value: unknown): CustomDictBackup {
     })),
     words: words.map((word) => ({
       ...word,
+      nameAt: isTime(word.nameAt) ? word.nameAt : undefined,
       oldNames: Array.isArray(word.oldNames) ? word.oldNames.filter(isText) : undefined,
       usphone: isText(word.usphone) ? word.usphone : '',
       ukphone: isText(word.ukphone) ? word.ukphone : '',
@@ -198,7 +225,10 @@ async function plan(backup: CustomDictBackup): Promise<Plan> {
     newDicts: backup.dicts.filter((_, index) => !dicts[index]),
     changedDicts: backup.dicts.filter((dict, index) => dicts[index] && dict.updatedAt > (dicts[index] as ICustomDict).updatedAt),
     newWords: backup.words.filter((_, index) => !words[index]),
-    changedWords: backup.words.filter((word, index) => words[index] && word.updatedAt > (words[index] as ICustomWord).updatedAt),
+    changedWords: backup.words.flatMap((word, index) => {
+      const own = words[index]
+      return own && isNewerIn(own, word) ? [uniteWord(own, word)] : []
+    }),
   }
 }
 
@@ -233,7 +263,35 @@ export async function mergeCustomDicts(backup: CustomDictBackup): Promise<{ prev
     const oldWords = (await wordTable.bulkGet(changedWords.map((word) => word.id))) as ICustomWord[]
     await dictTable.bulkPut([...newDicts, ...changedDicts])
     await wordTable.bulkPut([...newWords, ...changedWords])
+    await removeTwins()
     return { newDicts, changedDicts, newWords, changedWords, oldDicts, oldWords }
+
+    /**
+     * Both computers may have added the same word. The one that was changed last stays. Both choose the same one, so
+     * that they still hold the same after merging each other.
+     */
+    async function removeTwins() {
+      const dictIds = Array.from(new Set([...newWords, ...changedWords].map((word) => word.dict)))
+      const rows = (await wordTable.where('dict').anyOf(dictIds).toArray()).filter((word) => !word.deleted)
+      rows.sort((a, b) => b.updatedAt - a.updatedAt || (a.id < b.id ? -1 : 1))
+      const seen = new Set<string>()
+      for (const row of rows) {
+        const key = `${row.dict}/${toNameKey(row.name)}`
+        if (!seen.has(key)) {
+          seen.add(key)
+          continue
+        }
+        const removed = { ...row, deleted: true, updatedAt: row.updatedAt + 1 }
+        await wordTable.put(removed)
+        // So that taking the merge back knows it.
+        const list = [newWords, changedWords].find((list) => list.some(({ id }) => id === row.id))
+        if (list) list[list.findIndex(({ id }) => id === row.id)] = removed
+        else {
+          changedWords.push(removed)
+          oldWords.push(row)
+        }
+      }
+    }
   })
   if ([done.newDicts, done.changedDicts, done.newWords, done.changedWords].every((rows) => rows.length === 0)) return { preview }
 

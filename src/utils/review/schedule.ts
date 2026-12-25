@@ -16,6 +16,8 @@ export type WordSchedule = Step & {
   language: LanguageType
   /** The dictionary where the word was practiced last. */
   dict: string
+  /** The other dictionaries where it was practiced, the last one first. */
+  otherDicts?: string[]
   lastDay: number
   /** Whether the last day had a mistake, or a look at the answer. */
   hasFailed: boolean
@@ -60,6 +62,7 @@ export function addRecord(
     word,
     language,
     dict,
+    otherDicts: old && old.dict !== dict ? [old.dict, ...(old.otherDicts ?? []).filter((other) => other !== dict)] : old?.otherDicts,
     lastDay,
     hasFailed,
     mistakeCount: (old?.mistakeCount ?? 0) + wrongCount,

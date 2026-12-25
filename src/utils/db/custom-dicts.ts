@@ -8,6 +8,7 @@ import {
   describeCustomDicts,
   mergeCustomDicts,
   notifyCustomDicts,
+  toNameKey,
 } from './custom-dict-db'
 import { CHAPTER_LENGTH } from '@/constants'
 import type { CustomDictEntry } from '@/resources/customDictionaryIndex'
@@ -21,7 +22,7 @@ import { safeStorage } from '@/utils/safeStorage'
 import { getDefaultStore } from 'jotai'
 import { mutate } from 'swr'
 
-export { getCustomDictsVersion, subscribeToCustomDicts } from './custom-dict-db'
+export { getCustomDictsVersion, subscribeToCustomDicts, toNameKey } from './custom-dict-db'
 
 const byPlace = (a: ICustomWord, b: ICustomWord) => a.chapter - b.chapter || a.order - b.order || (a.id < b.id ? -1 : 1)
 
@@ -199,39 +200,64 @@ export async function updateCustomWord(id: string, change: Partial<Pick<ICustomW
   notifyCustomDicts()
 }
 
-export const toNameKey = (name: string) => name.trim().toLowerCase().replace(/\s+/g, ' ')
+/** The word from before stays as a removed one, so that its records keep their meaning. */
+const leaveBehind = (word: ICustomWord, name: string, now: number, more: Partial<ICustomWord> = {}) =>
+  customDictDB.words.add({ ...word, ...more, id: createWordId(word.dict, now), name, deleted: true, updatedAt: now })
 
 /**
  * Changes the spelling of a word, and returns whether that was possible: a dictionary has each word once. After a
  * corrected typo, the records of the old spelling belong to the new one. Another word takes the place of the old one,
  * whose mistakes must not become its own.
  */
-export async function renameCustomWord(
-  id: string,
-  name: string,
-  phonetics: Pick<ICustomWord, 'usphone' | 'ukphone'>,
-  now = Date.now(),
-): Promise<boolean> {
+export async function renameCustomWord(id: string, name: string, now = Date.now()): Promise<boolean> {
   const dictId = await changeCustomDicts(async () => {
     const word = await customDictDB.words.get(id)
     if (!word || word.deleted) return undefined
     const others = await wordsOf(word.dict).toArray()
     if (others.some((other) => other.id !== id && !other.deleted && toNameKey(other.name) === toNameKey(name))) return undefined
     const time = timeAfter(word, now)
-    if (isCorrection(word.name, name)) {
-      const oldNames = Array.from(new Set([...(word.oldNames ?? []), word.name])).filter((oldName) => oldName !== name)
-      await customDictDB.words.put({ ...word, ...phonetics, name, oldNames, updatedAt: time })
-    } else {
-      const { trans, chapter, order } = word
-      await customDictDB.words.put({ ...word, deleted: true, updatedAt: time })
-      await customDictDB.words.add({
-        ...{ id: createWordId(word.dict, now), dict: word.dict, name, trans, ...phonetics, chapter, order, updatedAt: now },
-      })
-    }
+    const isTypo = isCorrection(word.name, name)
+    if (!isTypo) await leaveBehind(word, word.name, now)
+    const oldNames = isTypo ? Array.from(new Set([...(word.oldNames ?? []), word.name])).filter((oldName) => oldName !== name) : undefined
+    // The phonetics of the old word are wrong now. See `finishRename`.
+    const phonetics = toNameKey(word.name) === toNameKey(name) ? {} : { usphone: '', ukphone: '' }
+    await customDictDB.words.put({ ...word, ...phonetics, name, oldNames, nameAt: time, updatedAt: time })
     return word.dict
   })
   if (dictId) await showChange([dictId])
   return !!dictId
+}
+
+/**
+ * What the site knows about the two spellings. It comes after the new one is saved, because the network can take any
+ * time. Two words that both exist, such as "affect" and "effect", are no typo, however alike they are.
+ */
+export async function finishRename(
+  id: string,
+  { oldName, name, areBothWords, ...phonetics }: { oldName: string; name: string; areBothWords: boolean; usphone: string; ukphone: string },
+  now = Date.now(),
+) {
+  const dictId = await changeCustomDicts(async () => {
+    const word = await customDictDB.words.get(id)
+    // The user may have changed it again.
+    if (!word || word.deleted || word.name !== name) return undefined
+    const time = timeAfter(word, now)
+    const isOther = areBothWords && toNameKey(oldName) !== toNameKey(name) && !!word.oldNames?.includes(oldName)
+    if (isOther) {
+      await leaveBehind(word, oldName, now, { oldNames: word.oldNames?.filter((other) => other !== oldName), usphone: '', ukphone: '' })
+    }
+    const hasPhonetics = !word.usphone && !word.ukphone && !!(phonetics.usphone || phonetics.ukphone)
+    if (!isOther && !hasPhonetics) return undefined
+    await customDictDB.words.put({
+      ...word,
+      ...(isOther ? { oldNames: undefined } : {}),
+      ...(hasPhonetics ? phonetics : {}),
+      nameAt: time,
+      updatedAt: time,
+    })
+    return word.dict
+  })
+  if (dictId) await showChange([dictId])
 }
 
 /** The row stays with a mark, so that a backup from before does not bring the word back. */

@@ -250,6 +250,7 @@ test('the search of the gallery finds it by its new name', async ({ page }) => {
 test('what is exported can be imported again', async ({ page }) => {
   const rows = words()
   rows[0] = { ...rows[0], trans: ['n. 水肿, "浮肿"；积水'], usphone: 'ɪˈdimə' }
+  rows[2] = { ...rows[2], usphone: 'sutur' }
   await writeDicts(page, { dicts: [dict()], words: rows })
   await edit(page)
   const save = async (format: RegExp) => {
@@ -273,7 +274,18 @@ test('what is exported can be imported again', async ({ page }) => {
   await page.locator('input[type="file"]').setInputFiles({ name: '再来.csv', mimeType: 'text/csv', buffer: readFileSync(csv) })
   await page.getByRole('button', { name: '下一步' }).click()
   await expect(page.getByRole('button', { name: /^保存 5 个词/ })).toBeVisible()
-  await expect(meaning(page, 'edema')).toHaveValue('n. 水肿, "浮肿"；积水')
+  await page.getByRole('button', { name: /^保存 5 个词/ }).click()
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  const { dicts, words: saved } = await readDicts(page)
+  const copy = dicts.find(({ name }) => name === '再来')
+  expect(saved.filter((word) => word.dict === copy?.id).map(({ name, trans, usphone }) => [name, trans, usphone])).toEqual([
+    ['edema', ['n. 水肿, "浮肿"；积水'], 'ɪˈdimə'],
+    ['biopsy', ['释义 biopsy'], expect.any(String)],
+    // Said with letters that every word has.
+    ['suture', ['释义 suture'], 'sutur'],
+    ['sepsis', ['释义 sepsis'], expect.any(String)],
+    ['triage', ['释义 triage'], expect.any(String)],
+  ])
 })
 
 test('a second tab follows what the first one changes', async ({ page, context }) => {
@@ -345,4 +357,62 @@ test('a change to another chapter in a second tab does not restart the word that
   await page.keyboard.type('sis', { delay: 40 })
   await expect.poll(() => readWord(page)).toBe('triage')
   await expect.poll(async () => (await readData(page)).wordRecords).toMatchObject([{ word: 'sepsis', wrongCount: 0, chapter: 1 }])
+})
+
+test('the new spelling is saved before the site answers what it knows about the word', async ({ page }) => {
+  let answer: () => void = () => undefined
+  const isAnswered = new Promise<void>((resolve) => (answer = resolve))
+  await page.route('**/word-library/**', async (route) => {
+    await isAnswered
+    await route.continue()
+  })
+  await edit(page)
+  await field(page, 'edema').fill('hospital')
+  await field(page, 'edema').press('Enter')
+  await expect.poll(async () => (await rowOf(page, 'hospital'))?.chapter).toBe(0)
+  expect(await rowOf(page, 'edema')).toMatchObject({ deleted: true })
+  answer()
+  await expect.poll(async () => (await rowOf(page, 'hospital'))?.usphone).toBeTruthy()
+})
+
+test('two words that both exist are no typo of each other, however alike they are', async ({ page }) => {
+  const rows = words()
+  rows[1] = { ...rows[1], name: 'affect', trans: ['v. 影响'] }
+  await writeDicts(page, { dicts: [dict()], words: rows })
+  await writeData(page, { wordRecords: [mistake('affect')] })
+  await edit(page)
+  await field(page, 'affect').fill('effect')
+  await field(page, 'affect').press('Enter')
+  await expect.poll(async () => (await readIndex(page))[0].removed).toEqual(['affect'])
+  expect((await readIndex(page))[0].renamed).toBeUndefined()
+  expect(await rowOf(page, 'effect')).toMatchObject({ id: rows[1].id, chapter: 0, order: 1 })
+  await page.goto('/error-book')
+  await expect(page.getByText('affect', { exact: true })).toBeVisible()
+  await expect(page.getByText('v. 影响')).toBeVisible()
+  await expect(page.getByText('effect', { exact: true })).toBeHidden()
+})
+
+test('a word that is also practiced in a dictionary of the site is still reviewed after it is removed here', async ({ page }) => {
+  const own = words()
+  own[0] = { ...own[0], name: 'cancel' }
+  await writeDicts(page, { dicts: [dict()], words: own })
+  await writeData(page, {
+    wordRecords: [wordRecord('cancel', NOW - 4 * DAY, { wrongCount: 1, mistakes: { 0: ['x'] } }), mistake('cancel'), mistake('biopsy')],
+  })
+  await expect(page.getByRole('button', { name: '今日复习 2 词' })).toBeVisible()
+  await edit(page)
+  await page.getByRole('button', { name: '删除 cancel' }).click()
+  await expect(field(page, 'cancel')).toHaveCount(0)
+  await page.getByRole('button', { name: '返回练习' }).click()
+  await expect(page.getByRole('button', { name: '今日复习 2 词' })).toBeVisible()
+
+  // Without the whole dictionary, the one of the site is left, with the meaning from there.
+  await edit(page)
+  await page.getByRole('button', { name: '删除词库' }).click()
+  await page.getByRole('button', { name: '删除', exact: true }).click()
+  await expect(page).toHaveURL(/\/gallery/)
+  await page.getByRole('button', { name: '返回练习' }).click()
+  await page.getByRole('button', { name: '今日复习 1 词' }).click()
+  await expect.poll(() => readWord(page)).toBe('_'.repeat('cancel'.length))
+  await expect(page.getByText(/取消/).first()).toBeVisible()
 })

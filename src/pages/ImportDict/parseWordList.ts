@@ -21,8 +21,11 @@ const HAN = /[\u3400-\u9fff]/
 const HEAD =
   /^(#+\s*.+|(unit|day|lesson|chapter|list|module|week|part)\s*[-_]?\s*\d+\s*[^|\t]{0,30}|第\s*[\d一二三四五六七八九十百]+\s*[章单课天周].{0,30})$/i
 const POS = /(?:^|\s)(n|v|vt|vi|adj|adv|prep|conj|pron|int|phr|num|art|aux|det|abbr)(?:\.|(?=\s*[\u3400-\u9fff（(]))/i
-const HEADER_CELL =
-  /^(word|words|name|term|english|英文|英语|单词|词汇|词组|meaning|translation|trans|definition|chinese|中文|释义|意思|翻译|解释|phonetic|音标|序号|no\.?|#)$/i
+const WORD_HEAD = /^(word|words|name|term|english|英文|英语|单词|词汇|词组)$/i
+const PHONETIC_HEAD = /^(phonetic|phonetics|音标|英音|美音)$/i
+const NUMBER_HEAD = /^(序号|no\.?|#)$/i
+const MEANING_HEAD = /^(meaning|translation|trans|definition|chinese|pos|part of speech|词性|中文|释义|意思|翻译|解释)$/i
+const isHeadCell = (cell: string) => [WORD_HEAD, PHONETIC_HEAD, NUMBER_HEAD, MEANING_HEAD].some((head) => head.test(cell))
 const PHONETIC = /[/[]([^/[\]]*[ˈˌəɪʊɛæɑɔʌθðʃʒŋɜɒɐː:'][^/[\]]*)[/\]]/
 const PHONETIC_LETTER = /[ˈˌəɪʊɛæɑɔʌθðʃʒŋ]/
 
@@ -79,12 +82,16 @@ function csvCells(line: string, separator: string): string[] {
   return cells.map(clean)
 }
 
+const toCells = (line: string, separator: string) => (separator === ',' ? csvCells(line, separator) : line.split(separator).map(clean))
+const isHeadRow = (cells: string[]) => cells.length > 1 && cells.some(Boolean) && cells.every((cell) => !cell || isHeadCell(cell))
+
 /** The character between the columns, when most lines have one. */
-function findSeparator(allLines: string[]): string {
-  // The head of a table is in Chinese also where the words are not. In a short list that would count too much.
-  const isHead = (line: string) =>
-    /[\t|,，]/.test(line) && line.split(/[\t|,，]/).every((cell) => !clean(cell) || HEADER_CELL.test(clean(cell)))
-  const lines = allLines.length > 1 && isHead(allLines[0]) ? allLines.slice(1) : allLines
+function findSeparator(lines: string[]): string {
+  // The head tells the separator, also when the words have no meaning in Chinese.
+  if (lines.length > 1) {
+    const separator = ['\t', '|', ',', '，'].find((separator) => isHeadRow(toCells(lines[0], separator)))
+    if (separator && lines.filter((line) => line.includes(separator)).length >= lines.length * 0.8) return separator
+  }
   if (lines.length === 0) return ''
   const most = lines.length * 0.8
   for (const separator of ['\t', '|']) {
@@ -109,19 +116,35 @@ function findSeparator(allLines: string[]): string {
 
 type Found = Pick<ParsedRow, 'name' | 'trans' | 'phone'>
 
+/** /ten/ is said with letters that every word has. */
+const isPhonetic = (cell: string) =>
+  !HAN.test(cell) && (PHONETIC.test(cell) || PHONETIC_LETTER.test(cell) || /^(\/[^/]+\/|\[[^\]]+\])$/.test(cell))
+const toPhone = (cell: string) => cell.replace(/^[/[]|[/\]]$/g, '')
+
+/** "n." in a column of its own goes before the meaning. */
+const joinMeanings = (cells: string[]) =>
+  cells
+    .map((cell, index) => (/^[a-z]{1,4}\.?$/i.test(cell) && HAN.test(cells[index + 1] ?? '') ? cell.replace(/\.?$/, '. ') : `${cell}；`))
+    .join('')
+    .replace(/；$/, '')
+
 function fromCells(allCells: string[]): Found {
   const cells = allCells.filter((cell, index) => !(index === 0 && /^\d+[.、)]?$/.test(cell)))
   const nameAt = cells.findIndex((cell) => cell && !HAN.test(cell) && /[A-Za-z]/.test(cell) && !PHONETIC.test(cell))
   if (nameAt < 0) return { name: '', trans: cells.join(' ').trim(), phone: '' }
   const rest = cells.filter((cell, index) => index !== nameAt && cell)
-  const phone = rest.find((cell) => !HAN.test(cell) && (PHONETIC.test(cell) || PHONETIC_LETTER.test(cell))) ?? ''
-  const meanings = rest.filter((cell) => cell !== phone)
-  // "n." in a column of its own goes before the meaning.
-  const trans = meanings
-    .map((cell, index) => (/^[a-z]{1,4}\.?$/i.test(cell) && meanings[index + 1] ? cell.replace(/\.?$/, '. ') : `${cell}；`))
-    .join('')
-    .replace(/；$/, '')
-  return { name: toHalfWidth(cells[nameAt]), trans, phone: phone.replace(/^[/[]|[/\]]$/g, '') }
+  const phone = rest.find(isPhonetic) ?? ''
+  return { name: toHalfWidth(cells[nameAt]), trans: joinMeanings(rest.filter((cell) => cell !== phone)), phone: toPhone(phone) }
+}
+
+/** Under a head, each cell is what the head says. */
+function fromColumns(cells: string[], head: string[]): Found {
+  const under = (kind: RegExp) => cells.filter((cell, index) => cell && kind.test(head[index]))
+  return {
+    name: toHalfWidth(under(WORD_HEAD)[0] ?? ''),
+    trans: joinMeanings(under(MEANING_HEAD)),
+    phone: toPhone(under(PHONETIC_HEAD)[0] ?? ''),
+  }
 }
 
 function fromLine(raw: string): Found {
@@ -181,6 +204,7 @@ export function parseWordList(text: string): ParsedList {
   let title = ''
   // The first row with cells can be the head of the table. An AI repeats it above every group.
   let head: string | undefined
+  let headCells: string[] = []
   let isFirst = true
   const lines = joinCellLines(text.replace(/^\ufeff/, ''))
     .split(/\r\n|\r|\n|\u2028/)
@@ -191,6 +215,16 @@ export function parseWordList(text: string): ParsedList {
     .map((line) => (/^\s*\|.*\|\s*$/.test(line) ? line.trim().slice(1, -1) : line))
   const separator = findSeparator(lines.filter((line) => clean(line) && !HEAD.test(clean(line))))
   const isComma = separator === ',' || separator === '，'
+  const isWithCells = (line: string) => !!separator && toCells(line, separator).length > 1
+  // Without a head, a comma parts columns when there is one of phonetics, or an empty one. Else it belongs to the meaning.
+  const table = lines.filter((line) => isWithCells(clean(line))).map((line) => toCells(clean(line), separator))
+  const width = table[0]?.length ?? 0
+  const isTable =
+    width > 2 &&
+    table.filter((cells) => cells.length === width).length >= table.length * 0.8 &&
+    table[0].some(
+      (_, column) => column > 0 && table.filter((cells) => !cells[column] || isPhonetic(cells[column])).length >= table.length * 0.8,
+    )
 
   for (const raw of lines) {
     const line = clean(raw)
@@ -201,21 +235,25 @@ export function parseWordList(text: string): ParsedList {
       continue
     }
     let cells: string[] | undefined
-    if (separator && (separator === ',' ? csvCells(line, separator).length > 1 : line.includes(separator))) {
-      cells = separator === ',' ? csvCells(line, separator) : line.split(separator).map(clean)
-      // With a comma only the first one parts the columns, the others belong to the meaning.
+    if (isWithCells(line)) {
+      cells = toCells(line, separator)
+      if (isFirst && isHeadRow(cells)) {
+        head = line
+        headCells = cells
+      }
+      const isInTable = headCells.length > 0 ? cells.length === headCells.length : isTable && cells.length === width
       const afterFirst = line.slice(line.indexOf(separator) + 1)
-      if (isComma && cells.length > 2 && !/^"/.test(afterFirst.trim()) && !cells.slice(1).some((cell) => PHONETIC.test(cell))) {
+      if (isComma && cells.length > 2 && !isInTable && !/^"/.test(afterFirst.trim()) && !cells.slice(1).some(isPhonetic)) {
         cells = [clean(line.slice(0, line.indexOf(separator))), clean(afterFirst)]
       }
-      if (isFirst && cells.filter(Boolean).every((cell) => HEADER_CELL.test(cell))) head = line
     }
     isFirst = false
     if (line === head) continue
     // Only words, with commas between them.
     const parts = !cells && !HAN.test(line) && /[,，;；]/.test(line) ? line.split(/[,，;；]/).filter((part) => clean(part)) : [line]
     for (const part of parts) {
-      const found = cells ? fromCells(cells) : fromLine(part)
+      const isUnderHead = cells && cells.length === headCells.length && headCells.some((cell) => WORD_HEAD.test(cell))
+      const found = !cells ? fromLine(part) : isUnderHead ? fromColumns(cells, headCells) : fromCells(cells)
       found.name = normalizeName(found.name)
       const key = found.name.toLowerCase()
       const first = key ? seen.get(key) : undefined

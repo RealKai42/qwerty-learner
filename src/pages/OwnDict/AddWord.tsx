@@ -9,6 +9,10 @@ import type { FormEvent } from 'react'
 import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
+/** The word is added without what the site knows when the network takes longer, in milliseconds. */
+const LOOK_UP_TIMEOUT = 4000
+const wait = (time: number) => new Promise<undefined>((resolve) => window.setTimeout(resolve, time))
+
 const FIELD =
   'h-9 min-w-0 rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100'
 
@@ -36,7 +40,7 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
     setIsAdding(true)
     try {
       const clean = normalizeName(name)
-      const found = await lookUpWord(clean).catch(() => undefined)
+      const found = await Promise.race([lookUpWord(clean).catch(() => undefined), wait(LOOK_UP_TIMEOUT)])
       const own = trans.trim()
       await addCustomWord(dictId, {
         name: clean,

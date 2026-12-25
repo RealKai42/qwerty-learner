@@ -2,7 +2,7 @@ import { findIssue, normalizeName } from '../ImportDict/parseWordList'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { showNotice } from '@/store/noticeAtom'
 import type { ICustomWord } from '@/utils/db/custom-dict-db'
-import { renameCustomWord, updateCustomWord } from '@/utils/db/custom-dicts'
+import { finishRename, renameCustomWord, updateCustomWord } from '@/utils/db/custom-dicts'
 import { lookUpWord } from '@/utils/wordLibrary'
 import { memo, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -20,11 +20,10 @@ export function findBlockingIssue(name: string, isTaken: boolean) {
   return isTaken ? 'duplicate' : undefined
 }
 
-/** How the word is said, when the site has this very word. */
-export async function findPhonetics(name: string) {
+/** What the site has for this very word, and not for another form of it. */
+async function findWord(name: string) {
   const found = await lookUpWord(name).catch(() => undefined)
-  const { usphone = '', ukphone = '' } = found && !found.from ? found.word : {}
-  return { usphone, ukphone }
+  return found && !found.from ? found.word : undefined
 }
 
 type WordRowProps = {
@@ -60,7 +59,13 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
     }
     if (issue) return
     try {
-      if (!(await renameCustomWord(row.id, next, await findPhonetics(next)))) setName(row.name)
+      if (!(await renameCustomWord(row.id, next))) {
+        setName(row.name)
+        return
+      }
+      const [found, old] = await Promise.all([findWord(next), findWord(row.name)])
+      const { usphone = '', ukphone = '' } = found ?? {}
+      await finishRename(row.id, { oldName: row.name, name: next, areBothWords: !!found && !!old, usphone, ukphone })
     } catch {
       fail()
     }

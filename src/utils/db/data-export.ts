@@ -15,6 +15,7 @@ import type { ISentenceRecord } from './sentences'
 import { addMissingSentences, findMissingSentences, parseSentences, readAllSentences, removeSentences } from './sentences'
 import { addMissingWords, entryKey, removeAddedWords, wordBookDB } from './word-book'
 import { countOpenDrafts } from './wordDraft'
+import i18n from '@/i18n'
 import { getRecordedPlace } from '@/pages/Gallery-N/hooks/useDictPlace'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
 import type { BackupState } from '@/store/backupStateAtom'
@@ -28,6 +29,7 @@ import {
   readSettings,
 } from '@/store/backupStateAtom'
 import { rememberChapterPlaces } from '@/store/chapterPlaces'
+import { showNotice } from '@/store/noticeAtom'
 import { resetSchedule } from '@/utils/review'
 import { getDefaultStore } from 'jotai'
 
@@ -60,13 +62,15 @@ export async function readPlaces() {
  * Everything that is not in the database of the records. It travels as extra fields of the backup, which older
  * versions ignore.
  */
-export async function readBackupExtras() {
+export const readBackupExtras = () => readExtras(readCustomDictBackup)
+
+async function readExtras<T>(readDicts: () => Promise<T>) {
   const [wordBook, knownWords, sentences, articles, customDicts, places] = await Promise.all([
     wordBookDB.words.toArray(),
     knownWordsDB.words.toArray(),
     readAllSentences(),
     readArticleBackup(),
-    readCustomDictBackup(),
+    readDicts(),
     readPlaces(),
   ])
   return { wordBook, knownWords, sentences, articles, customDicts, ...places, settings: readSettings(), exportedAt: Date.now() }
@@ -82,12 +86,21 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   })
   const [backupCount, wordCount, chapterCount] = await Promise.all([countRecords(), db.wordRecords.count(), db.chapterRecords.count()])
 
-  const extras = await readBackupExtras()
+  // Dictionaries that can't be read must not keep the records from being saved, but the user has to know.
+  let areDictsMissing = false
+  const extras = await readExtras(() =>
+    readCustomDictBackup().catch((error) => {
+      console.error('The dictionaries could not be read:', error)
+      areDictsMissing = true
+      return undefined
+    }),
+  )
   const json = JSON.stringify({ ...JSON.parse(await blob.text()), ...extras })
   const compressed = pako.gzip(json)
   const compressedBlob = new Blob([compressed])
   const currentDate = getCurrentDate()
-  saveAs(compressedBlob, `Qwerty-Learner-User-Data-${currentDate}.gz`)
+  saveAs(compressedBlob, `Qwerty-Learner-User-Data-${currentDate}${areDictsMissing ? '-without-dictionaries' : ''}.gz`)
+  if (areDictsMissing) showNotice(i18n.t('settings.data.withoutDicts'))
   getDefaultStore().set(backupInfoAtom, { backupAt: extras.exportedAt, backupCount })
   recordDataAction({ type: 'export', size: compressedBlob.size, wordCount, chapterCount })
 }
