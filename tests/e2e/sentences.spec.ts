@@ -939,6 +939,8 @@ test.describe('backup', () => {
       // No invitation to donate can come today.
       const donation = { supports: [], shown: {}, lastShownAt: Date.now() - DAY * 1000, dismissals: 3, deferrals: 0 }
       await page.addInitScript((donation) => localStorage.setItem('donation', JSON.stringify(donation)), donation)
+      // As in the browsers that can't save to a folder. The folder has its tests in auto-save.spec.ts.
+      await page.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
       await open(page)
       // Copied sentences do not come back for a review.
       await addRecords(
@@ -947,7 +949,7 @@ test.describe('backup', () => {
       )
       await type(page, `${[...SENTENCES.slice(0, 10), ...SENTENCES.slice(0, 10)].join(' ')} `)
       await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
-      const reminder = page.getByText('200 条练习记录只存在这个浏览器里')
+      const reminder = page.getByText(/你的 200 条练习记录/)
       if (!isShown) {
         await page.waitForTimeout(1000)
         await expect(reminder).toBeHidden()
@@ -955,10 +957,13 @@ test.describe('backup', () => {
       }
       await expect(reminder).toBeVisible()
       const download = page.waitForEvent('download')
-      await page.getByRole('button', { name: '存一份' }).click()
+      await page.getByRole('button', { name: '开启' }).click()
       await download
-      await expect(page.getByText('已存好')).toBeVisible()
-      expect(await page.evaluate(() => JSON.parse(localStorage.getItem('backupInfo') ?? '{}').backupCount)).toBe(200)
+      await expect(page.getByText('已开启。第一份在浏览器的下载里，以后每周最多一份。')).toBeVisible()
+      expect(await page.evaluate(() => JSON.parse(localStorage.getItem('backupInfo') ?? '{}'))).toMatchObject({
+        backupCount: 200,
+        isAutoDownload: true,
+      })
       await page.keyboard.press('Enter')
       await expect.poll(() => readSentence(page)).toBe(SENTENCES[10])
     })
