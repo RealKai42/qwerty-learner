@@ -1,9 +1,9 @@
 import {
   FOLDER,
   autoSaveDialog,
-  dialogTitle,
   backupsIn,
   clearBrowser,
+  dialogTitle,
   finishChapter,
   meta,
   mistakes,
@@ -128,7 +128,7 @@ test('after the browser was cleared, the folder brings everything back', async (
   await expect(dialog.getByText(`已合并，并开始自动保存到「${FOLDER}」。`)).toBeVisible()
   const after = await readData(page)
   // In the order of their times, which the review and the statistics go by.
-  const contents = (rows: typeof after.wordRecords) => rows.map(({ id: _, ...row }) => JSON.stringify(row)).sort()
+  const contents = (rows: typeof after.wordRecords) => rows.map((row) => JSON.stringify({ ...row, id: undefined })).sort()
   expect(contents(after.wordRecords)).toEqual(contents(before.wordRecords))
   expect(after.wordRecords.map(({ timeStamp }) => timeStamp)).toEqual(
     [...after.wordRecords.map(({ timeStamp }) => Number(timeStamp))].sort((a, b) => a - b),

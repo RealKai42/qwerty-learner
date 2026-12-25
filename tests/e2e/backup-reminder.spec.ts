@@ -4,13 +4,15 @@ import { type Page, expect, readWord, test } from './setup'
 
 const now = Date.now()
 const DAY = 86_400_000
-const reminder = (page: Page) => page.getByText('条练习记录只存在这个浏览器里')
+const reminder = (page: Page) => page.getByText(/你的 [\d,]+ 条练习记录/)
 
 /** No invitation can come today: the last one was yesterday, and the next one comes three days later. */
 const QUIET = { supports: [], shown: {}, lastShownAt: now - DAY, dismissals: 3, deferrals: 0 }
 
 /** Finishes a chapter of two words from the error book. */
 async function finish(page: Page, { records = 250, donation = QUIET, backup }: { records?: number; donation?: Row | null; backup?: Row }) {
+  // As in the browsers that can't save to a folder. The others have their tests in auto-save.spec.ts.
+  await page.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
   await page.goto('/')
   await expect(page.getByText('按任意键开始')).toBeVisible()
   await page.evaluate(
@@ -46,6 +48,7 @@ for (const [name, options, isShown] of [
   ['before the end of the break', { backup: { remindAfter: now + 3_600_000 } }, false],
   ['after the break', { backup: { remindAfter: now - 1000 } }, true],
   ['with a broken value', { backup: { backupAt: 'x', remindAfter: null } }, true],
+  ['when the weekly backup is on', { backup: { isAutoDownload: true } }, false],
   ['when an invitation could still come', { donation: null }, false],
   ['one day after an invitation', { donation: { ...QUIET, dismissals: 1 } }, false],
   ['on the day of an invitation', { donation: { ...QUIET, lastShownAt: now } }, false],
@@ -67,13 +70,14 @@ for (const [name, options, isShown] of [
   })
 }
 
-test('saves a copy, and leaves the keys to the results', async ({ page }) => {
+test('turns the weekly backup on with the first one, and leaves the keys to the results', async ({ page }) => {
   await finish(page, {})
+  await expect(page.getByText('要每周自动下载一份备份吗？')).toBeVisible()
   const download = page.waitForEvent('download')
-  await page.getByRole('button', { name: '存一份' }).click()
+  await page.getByRole('button', { name: '开启' }).click()
   expect((await download).suggestedFilename()).toMatch(/\.gz$/)
-  await expect(page.getByText('已存好，在浏览器的下载里可以找到。换电脑时，用它就能接着练。')).toBeVisible()
-  expect(JSON.parse((await readStorage(page)).backupInfo)).toMatchObject({ backupCount: 252 })
+  await expect(page.getByText('已开启。第一份在浏览器的下载里，以后每周最多一份。')).toBeVisible()
+  expect(JSON.parse((await readStorage(page)).backupInfo)).toMatchObject({ backupCount: 252, isAutoDownload: true })
   await page.keyboard.press('Enter')
   await page.waitForURL('**/error-book')
 })
@@ -89,7 +93,7 @@ test('says when the copy could not be saved', async ({ page }) => {
       throw new Error('broken')
     }
   })
-  await page.getByRole('button', { name: '存一份' }).click()
+  await page.getByRole('button', { name: '开启' }).click()
   await expect(page.getByText('备份失败，请重试。')).toBeVisible()
   expect((await readStorage(page)).backupInfo).toBeUndefined()
 })
