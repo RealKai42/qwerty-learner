@@ -19,8 +19,11 @@ export type PendingMerge = {
   folder?: FileSystemDirectoryHandle
 }
 
-export const hasSomethingNew = ({ added, newSavedWords, newKnownWords, newSentences, newArticles }: MergePreview) =>
-  added + newSavedWords + newKnownWords + newSentences + newArticles > 0
+export const hasSomethingNew = ({ added, newSavedWords, newKnownWords, newSentences, newArticles, customDicts }: MergePreview) =>
+  added + newSavedWords + newKnownWords + newSentences + newArticles + countCustomDictChanges(customDicts) > 0
+
+export const countCustomDictChanges = ({ newDicts, changedDicts, newWords, changedWords }: MergePreview['customDicts']) =>
+  newDicts + changedDicts + newWords + changedWords
 
 /** The question before a merge, the merge, and taking it back. */
 export function useBackupMerge(mergeSource: MergeSource) {

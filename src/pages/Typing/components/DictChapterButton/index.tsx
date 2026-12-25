@@ -30,6 +30,11 @@ export const DictChapterButton = () => {
   const wasTypingRef = useRef(false)
   const shouldResumeRef = useRef(false)
   const chapterCount = currentDictInfo.chapterCount
+  // Only in a dictionary of the user, who has taken out all of its words.
+  const isEmptyChapter = (index: number) => {
+    const section = currentDictInfo.sections?.[index]
+    return !!section && section.start === section.end
+  }
   const { set, volume, note } = getDictionaryNameParts(currentDictInfo)
   const isDailyReview = currentDictInfo.id === DAILY_REVIEW_ID
   const { previous, goBack } = useListPractice()
@@ -79,7 +84,12 @@ export const DictChapterButton = () => {
                 <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
                   <Listbox.Options className={`listbox-options chapter-options z-30 ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
                     {range(0, chapterCount, 1).map((index) => (
-                      <Listbox.Option key={index} value={index}>
+                      <Listbox.Option
+                        key={index}
+                        value={index}
+                        disabled={isEmptyChapter(index)}
+                        className={isEmptyChapter(index) ? 'opacity-40' : ''}
+                      >
                         {({ selected }) => (
                           <div className="group flex cursor-pointer items-center justify-between">
                             {selected ? (

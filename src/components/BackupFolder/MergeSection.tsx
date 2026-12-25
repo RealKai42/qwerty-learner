@@ -24,6 +24,8 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
   const { t, i18n } = useTranslation()
   const { pending, setPending, progress, lastMerge } = merge
   const newest = pending && Math.max(...pending.backups.map(({ exportedAt }) => exportedAt ?? 0))
+  const ownDicts = pending?.preview.customDicts
+  const changedOwnWords = ownDicts ? ownDicts.changedDicts + ownDicts.newWords + ownDicts.changedWords : 0
 
   return (
     <>
@@ -48,6 +50,9 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
             {pending.preview.newKnownWords > 0 && `${t('settings.data.newKnownWords', { total: pending.preview.newKnownWords })} `}
             {pending.preview.newSentences > 0 && `${t('settings.data.newSentences', { total: pending.preview.newSentences })} `}
             {pending.preview.newArticles > 0 && `${t('settings.data.newArticles', { total: pending.preview.newArticles })} `}
+            {pending.preview.customDicts.newDicts > 0 &&
+              `${t('settings.data.newOwnDicts', { total: pending.preview.customDicts.newDicts })} `}
+            {changedOwnWords > 0 && `${t('settings.data.changedOwnWords', { total: changedOwnWords })} `}
             {t('settings.data.deletedComeBack')}
           </p>
           {pending.backups.some(({ state }) => state) && (

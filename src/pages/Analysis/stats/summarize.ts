@@ -1,4 +1,5 @@
 import type { Stats, WeekStats } from './collect'
+import { isPause } from './levels'
 import type { LanguageType } from '@/typings'
 import { isKnownWord } from '@/utils/db/known-words'
 import type { WordSchedule } from '@/utils/review/schedule'
@@ -67,6 +68,11 @@ export function getKeyStats({ letters }: Stats): Map<string, KeyStat> {
 
 export const FINGERS = ['qaz', 'wsx', 'edc', 'rfvtgb', 'yhnujm', 'ik', 'ol', 'p']
 
+const MIN_KEYS = 8
+
+/** With fewer keys than this, there is nothing to say about the fingers. */
+export const hasKeyboardStats = (stats: Stats) => getKeyStats(stats).size >= MIN_KEYS
+
 /** By the usual touch typing. The records do not know the real finger. A finger with too few letters has no stats. */
 export function getFingerStats({ letters }: Stats): (KeyStat | undefined)[] {
   return FINGERS.map((keys) => {
@@ -104,21 +110,18 @@ export function getPairs({ pairs }: Stats, length: number) {
   return sorted.length < length * 4 ? undefined : { fast: sorted.slice(0, length), slow: sorted.slice(-length).reverse() }
 }
 
-/** A pause is this many times longer than the usual time between two letters of the word. */
-export const PAUSE_FACTOR = 2
-
 export type Rhythm = { word: string; times: number[]; usual: number; longest: number }
 
-/** The words with the longest pause inside. */
-export function getHesitantWords({ rhythms }: Stats, length: number): Rhythm[] {
+/** The words with the longest pause inside. Without the private ones, they can be shared. */
+export function getHesitantWords({ rhythms }: Stats, length: number, { withPrivate = true } = {}): Rhythm[] {
   const words = Array.from(rhythms)
-    .filter(([, { count }]) => count >= 2)
+    .filter(([, { count, isPrivate }]) => count >= 2 && (withPrivate || !isPrivate))
     .map(([word, { sums, count }]) => {
       const times = sums.map((sum) => sum / count)
       const usual = [...times].sort((a, b) => a - b)[Math.floor(times.length / 2)]
       return { word, times, usual, longest: Math.max(...times) }
     })
-    .filter(({ usual, longest }) => longest > 400 && longest > usual * PAUSE_FACTOR)
+    .filter(({ usual, longest }) => isPause(longest, usual))
     .sort((a, b) => b.longest - b.usual - (a.longest - a.usual))
   // Words of one family, such as inferior and inferiority, share their pause.
   const starts = new Set<string>()
@@ -140,6 +143,13 @@ export function getMistakenWords({ words }: Stats, preferred: LanguageType, leng
     .sort((a, b) => b.mistakeCount - a.mistakeCount || b.lastDay - a.lastDay)
   const language = mistaken.some((item) => item.language === preferred) ? preferred : mistaken[0]?.language
   return mistaken.filter((item) => item.language === language).slice(0, length)
+}
+
+/** The dictionaries with finished chapters, the one practiced last first. */
+export function getPracticedDictionaries({ days, chapters }: Stats): string[] {
+  const lastDays = new Map<string, number>()
+  days.forEach(({ chapters }, day) => chapters.forEach((_, dict) => lastDays.set(dict, Math.max(day, lastDays.get(dict) ?? day))))
+  return Array.from(chapters.keys()).sort((a, b) => (lastDays.get(b) ?? 0) - (lastDays.get(a) ?? 0))
 }
 
 /** Before this many days with practice, the hours are no habit. */

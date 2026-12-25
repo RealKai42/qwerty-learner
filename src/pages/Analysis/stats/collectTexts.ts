@@ -41,6 +41,9 @@ export type ArticleStats = {
   lastTime: number
 }
 
+export const isFinishedArticle = ({ progress, rounds }: ArticleStats) =>
+  (progress?.finishCount ?? 0) > 0 || rounds.some(({ isComplete }) => isComplete)
+
 export type TroubleWord = { word: string; count: number; isPeeked: boolean }
 
 export type TextStats = {
@@ -99,7 +102,8 @@ type DayContext = {
   hours: number[][]
   weeks: Map<number, KeyTotals>
   /** For the statistics of keys and fingers. */
-  addKeys: (keys: WordKeys[]) => void
+  addKeys: (keys: WordKeys[], isPrivate: boolean) => void
+  isPrivateDict: (dict: string) => boolean
 }
 
 /** What every typed sentence adds, of a dictionary or of an article. Returns the day. */
@@ -107,10 +111,11 @@ function addTyped(
   stats: TextStats,
   { getDay, hours, weeks, addKeys: addWordKeys }: DayContext,
   record: Pick<ISentenceRecord, 'timeStamp' | 'time' | 'correctCount' | 'wrongCount' | 'mistakes' | 'mode' | 'keys'>,
+  isPrivate: boolean,
 ) {
   if (record.keys) {
     stats.hasKeys = true
-    addWordKeys(record.keys)
+    addWordKeys(record.keys, isPrivate)
   } else stats.hasNoKeys = true
   const time = new Date(record.timeStamp * 1000)
   const day = toDay(time)
@@ -147,7 +152,7 @@ function collectSentences(stats: TextStats, context: DayContext, records: ISente
   withTime(records).forEach((record) => {
     const { word, dict, mode, isSkipped } = record
     if (isSkipped) return
-    const { day, dayStats } = addTyped(stats, context, record)
+    const { day, dayStats } = addTyped(stats, context, record, context.isPrivateDict(dict))
     dayStats.sentences.add(word)
     addKeys(stats.sentenceTotals, record)
     if (mode === 'copy') addKeys(stats.sentenceCopy, record)
@@ -186,11 +191,12 @@ function collectArticles(
   names: Map<string, string>,
 ) {
   const mistakes = new Mistakes()
+  const libraryIds = new Set(libraryArticles.map(({ id }) => id))
   const progressOf = new Map(progress.map((item) => [item.id, item]))
   /** The last record of each sentence in each round of each article. */
   const rounds = new Map<string, Map<string, Map<number, IArticleRecord>>>()
   withTime(records).forEach((record) => {
-    const { dayStats } = addTyped(stats, context, record)
+    const { dayStats } = addTyped(stats, context, record, !libraryIds.has(record.article))
     dayStats.articles.set(record.article, (dayStats.articles.get(record.article) ?? 0) + 1)
     addKeys(stats.articleTotals, record)
     if (record.mode === 'copy') addKeys(stats.articleCopy, record)

@@ -104,10 +104,10 @@ test('says goodbye without a donation and stays out of the way', async ({ page }
   const heading = page.getByRole('heading', { name: '为小镇添一盏灯' })
   await expect(heading).toBeVisible()
   await expect(page.getByText(/开源、非盈利/)).toBeVisible()
-  await page.keyboard.press('Escape')
-  await expect(heading).toBeHidden()
   const goodbye = page.getByText('没关系，小镇的灯会给你留着。')
-  await expect(goodbye).toBeVisible()
+  // It is gone after 2.4 seconds, which a busy computer can need to notice that the dialog has closed.
+  await Promise.all([expect(goodbye).toBeVisible(), page.keyboard.press('Escape')])
+  await expect(heading).toBeHidden()
   await expect(goodbye).toBeHidden()
 })
 

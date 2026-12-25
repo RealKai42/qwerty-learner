@@ -1,3 +1,4 @@
+import { CUSTOM_URL, parseCustomUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExamples } from '@/typings'
 
@@ -26,13 +27,20 @@ export async function fetchJson<T>(url: string): Promise<T> {
 
 /** The example sentences of a dictionary. The build makes these files, see examples/README.md. */
 export function getExampleUrl(dictId: string): string | undefined {
-  if (idDictionaryMap[dictId]?.language !== 'en' || EXAMPLES.without.includes(dictId)) return undefined
+  const dictionary = idDictionaryMap[dictId]
+  // The dictionaries of the user are not in the build.
+  if (dictionary?.language !== 'en' || dictionary.url.startsWith(CUSTOM_URL) || EXAMPLES.without.includes(dictId)) return undefined
   return `/examples/${encodeURIComponent(dictId)}.${EXAMPLES.version}.json`
 }
 
 export const examplesFetcher = (url: string) => fetchJson<WordExamples>(url)
 
 export async function wordListFetcher(url: string): Promise<Word[]> {
+  // The words of a dictionary of the user are in this browser.
+  if (url.startsWith(CUSTOM_URL)) {
+    const { dictId, isAll } = parseCustomUrl(url)
+    return (await import('./db/custom-dicts')).readCustomWords(dictId, isAll)
+  }
   const words = await fetchJson<Word[]>(url)
   return words.map((word) => ({ ...word, trans: toTransList(word.trans) }))
 }

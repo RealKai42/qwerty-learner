@@ -1,8 +1,10 @@
 import { compareShelfOrder, getSearchName } from './shelves'
 import english from '@/locales/en/dictionaries.json'
-import { dictionaries } from '@/resources/dictionary'
+import { isDeletedDict } from '@/resources/customDictionaryIndex'
+import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
 import { dictionaryAliases } from '@/resources/dictionaryAliases'
 import type { Dictionary } from '@/typings'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
 
 /** Text without case, spaces and punctuation. `starts` marks where a word may start or end. */
 type SearchText = { text: string; starts: boolean[] }
@@ -82,6 +84,12 @@ function createIndex(): IndexedDictionary[] {
   })
 }
 
+/** The dictionaries of the user, who may change them at any time. There are only a few. */
+const indexOwn = (): IndexedDictionary[] =>
+  Object.values(idDictionaryMap)
+    .filter(({ id }) => isCustomDictId(id) && !isDeletedDict(id))
+    .map((dictionary) => ({ dictionary, fields: [{ ...toSearchText(dictionary.name), weight: 4, isAlias: false }] }))
+
 let index: IndexedDictionary[] | undefined
 
 /** Takes a moment, which the first letter of a search would have to wait for. */
@@ -155,7 +163,7 @@ export function searchDictionaries(query: string): Dictionary[] {
   if (words.length === 0) return []
   index ??= createIndex()
 
-  return index
+  return [...index, ...indexOwn()]
     .map(({ dictionary, fields }) => {
       const scores = words.map((word) => scoreWord(word, fields, words.length === 1))
       const isMatch = scores.every(Boolean) && scores.some((score) => !score?.isFiller)

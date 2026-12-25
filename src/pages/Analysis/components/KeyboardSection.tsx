@@ -1,7 +1,7 @@
 import { formatNumber, formatPercent, formatSeconds } from '../format'
 import type { Stats } from '../stats/collect'
 import type { KeyStat } from '../stats/summarize'
-import { getFingerStats, getKeyStats, getMistakenWords, getMixUps, getWorst } from '../stats/summarize'
+import { getFingerStats, getKeyStats, getMistakenWords, getMixUps, getWorst, hasKeyboardStats } from '../stats/summarize'
 import Bars from './Bars'
 import { useShowTip } from './HoverTips'
 import { Figure, Section, Switch } from './Section'
@@ -18,7 +18,6 @@ import { useTranslation } from 'react-i18next'
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 const ROW_INDENTS = ['0%', '4%', '11%']
-const MIN_KEYS = 8
 const MIX_UP_COUNT = 6
 const PRACTICE_LENGTH = 20
 
@@ -156,8 +155,6 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
   )
 }
 
-export const hasKeyboardStats = (stats: Stats) => getKeyStats(stats).size >= MIN_KEYS
-
 /** Which keys and words need practice. Without enough practice there is nothing to say. */
 export default function KeyboardSection({ stats }: { stats: Stats }) {
   const { t } = useTranslation()
@@ -175,7 +172,7 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
   const words = useMemo(() => getMistakenWords(stats, language, PRACTICE_LENGTH), [stats, language])
 
   const mistakenWords = words.length > 0 && <MistakenWords words={words} />
-  if (keys.size < MIN_KEYS) return mistakenWords ? <div className="pb-8">{mistakenWords}</div> : null
+  if (!hasKeyboardStats(stats)) return mistakenWords ? <div className="pb-8">{mistakenWords}</div> : null
 
   const worstKey = getWorst(Array.from(keys), mode)
   const worstFinger = getWorst(Array.from(fingers.entries()), mode)?.key
@@ -199,6 +196,8 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
   return (
     <Section
       id="stats-keyboard"
+      // The picture is about the mistakes.
+      share={mode === 'missRate' ? 'key' : undefined}
       title={title}
       note={`${note}${textsNote}`}
       actions={
@@ -219,7 +218,7 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
           <Fingers fingers={fingers} mode={mode} worst={worstFinger} />
         </div>
         {mixUps.length > 0 && (
-          <Figure title={t('analysis.mixUps.title')} note={t('analysis.mixUps.note')}>
+          <Figure title={t('analysis.mixUps.title')} note={t('analysis.mixUps.note')} share="mix">
             <Bars
               bars={mixUps.map(({ expected, typed, count }) => ({
                 name: `${expected.toUpperCase()} → ${typed.toUpperCase()}`,

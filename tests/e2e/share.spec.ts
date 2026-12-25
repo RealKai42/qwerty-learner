@@ -1,3 +1,4 @@
+import { pasteEntry, startPasted } from './paste-helpers'
 import type { Page } from './setup'
 import { expect, readWord, test } from './setup'
 import type { Download } from '@playwright/test'
@@ -93,17 +94,6 @@ const openShare = async (page: Page, name = '分享成绩') => {
   await page.getByRole('button', { name }).click()
   await expect(picture(page)).toBeVisible()
 }
-
-const paste = (page: Page, text: string) =>
-  page.evaluate((text) => {
-    const clipboardData = new DataTransfer()
-    clipboardData.setData('text/plain', text)
-    const target = document.activeElement ?? document.body
-    const event = new ClipboardEvent('paste', { bubbles: true, cancelable: true })
-    // Firefox leaves out the data of an event that a script makes.
-    Object.defineProperty(event, 'clipboardData', { value: clipboardData })
-    target.dispatchEvent(event)
-  }, text)
 
 const typeArticle = async (page: Page, sentences: string[]) => {
   const text = page.locator('[data-testid="sentence"][aria-current] p[lang="en"]')
@@ -426,8 +416,8 @@ test.describe('after an article', () => {
 
   test('a pasted text has no quote', async ({ page }) => {
     await page.goto('/articles')
-    await expect(page.getByRole('textbox', { name: '英文' })).toBeVisible()
-    await paste(page, PASTED)
+    await expect(pasteEntry(page)).toBeVisible()
+    await startPasted(page, PASTED)
     await typeArticle(page, PASTED.match(/[^.]+\./g)?.map((sentence) => sentence.trim()) ?? [])
     await expect(page.getByRole('region', { name: '练习结果' })).toBeVisible()
 
@@ -440,8 +430,8 @@ test.describe('after an article', () => {
   test('a style that this result does not have falls back to the big number', async ({ page }) => {
     await page.addInitScript(() => localStorage.setItem('shareCardStyle', JSON.stringify('words')))
     await page.goto('/articles')
-    await expect(page.getByRole('textbox', { name: '英文' })).toBeVisible()
-    await paste(page, PASTED)
+    await expect(pasteEntry(page)).toBeVisible()
+    await startPasted(page, PASTED)
     await typeArticle(page, PASTED.match(/[^.]+\./g)?.map((sentence) => sentence.trim()) ?? [])
     await openShare(page)
     await expect(style(page, '大数字')).toHaveAttribute('aria-pressed', 'true')

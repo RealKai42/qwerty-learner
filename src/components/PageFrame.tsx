@@ -23,7 +23,7 @@ export default function PageFrame({ title, meta, actions, onClose, children }: P
     <div className="relative flex min-h-0 w-full max-w-5xl flex-1 flex-col overflow-hidden px-4 pb-2 pt-2 lg:px-8">
       {/* In a narrow window the actions move below the title. */}
       <header className="flex shrink-0 flex-wrap items-center gap-x-3 gap-y-2">
-        <h1 className="whitespace-nowrap text-2xl font-semibold text-gray-900 dark:text-gray-100">{title}</h1>
+        <h1 className="min-w-0 truncate text-2xl font-semibold text-gray-900 dark:text-gray-100">{title}</h1>
         {meta && <span className="whitespace-nowrap pt-1 text-sm text-gray-500 dark:text-gray-400">{meta}</span>}
         <div className="ml-auto flex min-w-0 items-center gap-1.5">
           {actions}

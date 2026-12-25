@@ -5,6 +5,7 @@ import { allPlacesAtom, currentPlaceAtom, openChapterAtom } from './dictPlaceAto
 import { sentenceConfigAtom } from './sentenceAtom'
 import type { InterfaceLanguage } from '@/i18n'
 import i18n, { changeInterfaceLanguage } from '@/i18n'
+import { isDeletedDict } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import {
   chapterProgressAtom,
@@ -99,26 +100,28 @@ export function readSettings(): BackupState['settings'] {
 function toProgress(value: unknown, dictId: string): ChapterProgress | null {
   if (!isObject(value) || value.dictId !== dictId || !isIndex(value.chapter) || !isIndex(value.index)) return null
   if (!Array.isArray(value.order) || !value.order.every(isIndex)) return null
-  const { stats, ...progress } = value
+  const { stats, names, ...progress } = value
   const hasStats =
     isObject(stats) &&
     ['wordCount', 'correctCount', 'wrongCount', 'time'].every((name) => typeof stats[name] === 'number') &&
     Array.isArray(stats.userInputLogs) &&
     stats.userInputLogs.every((log) => isObject(log) && isIndex(log.index) && isObject(log.LetterMistakes))
-  return (hasStats ? value : progress) as ChapterProgress
+  const hasNames = Array.isArray(names) && names.every((name) => typeof name === 'string')
+  return { ...progress, ...(hasNames && { names }), ...(hasStats && { stats }) } as ChapterProgress
 }
 
 /** The places and settings of a backup file, without the parts that are broken or not known here. */
-export function parseBackupState(content: Json): BackupState | undefined {
+export function parseBackupState(content: Json, ownDictIds: ReadonlySet<string> = new Set()): BackupState | undefined {
+  const isKnown = (id: unknown): id is string => isKnownDictionary(id) || ownDictIds.has(id as string)
   if (!isObject(content.places) && !isObject(content.settings)) return undefined
 
   const places: BackupState['places'] = {}
   Object.entries(isObject(content.places) ? content.places : {}).forEach(([dictId, place]) => {
-    if (!isKnownDictionary(dictId) || !isObject(place) || !isIndex(place.chapter)) return
+    if (!isKnown(dictId) || !isObject(place) || !isIndex(place.chapter)) return
     const leftAt = typeof place.leftAt === 'number' ? place.leftAt : 0
     places[dictId] = { chapter: place.chapter, progress: toProgress(place.progress, dictId), leftAt }
   })
-  const dictId = isKnownDictionary(content.currentDict) && places[content.currentDict] ? content.currentDict : undefined
+  const dictId = isKnown(content.currentDict) && places[content.currentDict] ? content.currentDict : undefined
   return { dictId, places, settings: isObject(content.settings) ? content.settings : {} }
 }
 
@@ -159,7 +162,8 @@ export const mergePlacesAtom = atom(null, (get, set, { places }: BackupState) =>
 
 /** Opens the dictionary of the backup where the user left it. Returns a function that goes back. */
 export const applyPlaceAtom = atom(null, (get, set, { dictId, places }: BackupState) => {
-  if (dictId === undefined) return undefined
+  // The user has deleted the dictionary here since the backup.
+  if (dictId === undefined || isDeletedDict(dictId)) return undefined
   const readPlace = () => ({
     dictId: get(currentDictIdAtom),
     chapter: get(currentChapterAtom),

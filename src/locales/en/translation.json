@@ -356,6 +356,82 @@
       "note": "Only what you copied. Five characters are a word, as in the results of the sentences and texts. The speed of the words counts in another way.",
       "accuracy": "Sentences and texts: accuracy by week",
       "accuracyNote": "Only what you copied. The share of right keys."
+    },
+    "share": {
+      "button": "Share",
+      "title": "Share your statistics",
+      "open": "Share \"{{title}}\"",
+      "pick": "Choose another picture",
+      "picture": "Share picture: {{text}}",
+      "names": {
+        "words": "Words",
+        "days": "Days",
+        "hours": "Hours",
+        "speed": "Speed",
+        "dict": "Dictionary",
+        "key": "Worst key",
+        "mix": "Mixed up",
+        "pauses": "Pauses",
+        "books": "Texts",
+        "sentences": "Sentences"
+      },
+      "fingers": "Keyboard",
+      "words": {
+        "unit_one": "word",
+        "unit_other": "words",
+        "note": "Every dot is a word",
+        "remembered": "{{total}} of them shine: right again on a later day"
+      },
+      "sentences": {
+        "unit_one": "sentence",
+        "unit_other": "sentences",
+        "note": "Every dot is a sentence",
+        "remembered": "{{total}} of them shine: typed again from memory"
+      },
+      "days": {
+        "unit_one": "day",
+        "unit_other": "days",
+        "note": "Of practice since {{date}}",
+        "month": "{{name}}"
+      },
+      "hours": {
+        "title": ["{{start}}:00 to {{end}}:00", "is my keyboard time"],
+        "note": "{{share}} of my letters are from these hours",
+        "parts": {
+          "dawn": "",
+          "early": "",
+          "morning": "",
+          "noon": "",
+          "afternoon": "",
+          "evening": ""
+        }
+      },
+      "speed": {
+        "note": "Faster at typing words than when I began"
+      },
+      "dict": {
+        "done_one": "{{count}} chapter done",
+        "done_other": "{{count}} chapters done",
+        "of": "of {{total}}",
+        "finished": "Finished",
+        "all": "All {{total}} chapters"
+      },
+      "key": {
+        "title": "{{key}} is my nemesis",
+        "note": "About {{total}} misses in 100 tries"
+      },
+      "mix": {
+        "title": ["Going for {{expected}},", "I hit {{typed}}"],
+        "note": "{{total}} times so far"
+      },
+      "pauses": {
+        "title": ["These words always", "make me stop halfway"]
+      },
+      "books": {
+        "unit": "English texts",
+        "note": "Typed to the end, letter by letter",
+        "recent": "The shelf has the last {{total}}"
+      }
     }
   },
   "word": {
@@ -469,7 +545,16 @@
     "shelves": "Category",
     "disclaimerTitle": "Sources and copyright of the dictionaries",
     "wordSeparator": ", ",
-    "nameWithNote": "{{name}} ({{note}})"
+    "nameWithNote": "{{name}} ({{note}})",
+    "myTab": "My dictionaries",
+    "import": "Import a dictionary",
+    "myEmptyTitle": "Turn your own word list into a dictionary",
+    "myEmptyDetail": "Class notes, a spreadsheet from your teacher or words you have collected: import them and practice them like any dictionary of the site. They stay in your browser and are part of your backup.",
+    "edit": "Edit",
+    "deletedDicts": "Deleted dictionaries ({{total}})",
+    "restore": "Restore",
+    "restoreName": "Restore {{name}}",
+    "noWordsLeft": "No words left"
   },
   "language": {
     "en": "English",
@@ -616,6 +701,8 @@
       "newKnownWords": "Adds {{total}} known words.",
       "newSentences": "Adds {{total}} records of sentences and articles.",
       "newArticles": "Adds {{total}} pasted articles.",
+      "newOwnDicts": "Adds {{total}} dictionaries of your own.",
+      "changedOwnWords": "{{total}} additions or changes in your own dictionaries.",
       "deletedComeBack": "Mistakes or words that you have deleted come back if the backup still has them.",
       "takeState": "Also use the settings and the current dictionary of the backup",
       "confirmImport": "Merge",
@@ -628,7 +715,8 @@
       "undone": "Everything is as it was before the merge.",
       "undoFailed": "The merge is not completely undone. Please try again.",
       "invalidFile": "“{{file}}” could not be read. Choose a backup file saved from here (.gz). Your current data has not changed.",
-      "importFailed": "The merge did not finish. Your records are all still here. Please try again."
+      "importFailed": "The merge did not finish. Your records are all still here. Please try again.",
+      "withoutDicts": "Your own dictionaries could not be read. This backup has your records, but not the dictionaries."
     },
     "sound": {
       "word": "Word pronunciation",
@@ -1130,8 +1218,6 @@
     "others": "Other articles",
     "back": "Back to the articles",
     "restart": "Start over",
-    "editText": "Edit the text",
-    "rename": "Rename",
     "delete": "Delete",
     "more": "More for {{name}}",
     "name": "Name of the article",
@@ -1146,17 +1232,14 @@
     "stuck": "Held up by",
     "nextPart": "Next part",
     "box": {
-      "label": "English text",
-      "placeholder": "Press {{key}} to paste your own English and start typing",
-      "start": "Start",
-      "empty": "There is no text yet.",
-      "nothing": "There is no English to type in it. Chinese, links and emoji are left out."
+      "nothing": "There is no English to type. Chinese, links and emoji cannot be typed, so they were removed."
     },
     "edit": {
-      "title": "Edit the text",
-      "detail": "Each row is a sentence. You go on where you were.",
-      "save": "Save and go on",
-      "cancel": "Cancel"
+      "title": "Edit article",
+      "save": "Save",
+      "menu": "Edit",
+      "resumed": "Your unsaved changes are back.",
+      "discard": "Discard them"
     },
     "exercise": {
       "untyped": "Sentences you left out",
@@ -1166,14 +1249,14 @@
       "title": "Article settings",
       "translation": "Show the Chinese",
       "translationDetail": "Every article of the library has it",
-      "noTranslation": "Pasted articles have no Chinese"
+      "noTranslation": "This text has no Chinese"
     },
     "removed": {
       "chinese": "Chinese",
       "links": "links ({{total}})",
       "times": "times ({{total}})",
       "bullets": "list marks ({{total}})",
-      "footnotes": "note numbers ({{total}})",
+      "footnotes": "notes ({{total}})",
       "emoji": "emoji ({{total}})",
       "symbols": "symbols without a key ({{total}})"
     },
@@ -1181,12 +1264,10 @@
       "resumed": "Going on at sentence {{number}}.",
       "pastedBeforeAt": "You have pasted this before. Going on at sentence {{number}}.",
       "pastedBefore": "You have pasted this before.",
-      "pasted": "{{words}} words in {{sentences}} sentences.",
       "removed": "Left out: {{list}}.",
       "code": "This looks like code. Each row is a sentence, and you can leave out the symbols.",
       "cut": "The text is too long. Only the first 50,000 words or so are here.",
-      "discard": "Don't type this",
-      "unsavedEdit": "Your changes were not saved.",
+      "unsavedEdit": "Your changes are not saved. They will be here when you edit again.",
       "editAgain": "Go on editing"
     },
     "result": {
@@ -1220,9 +1301,155 @@
       "clear": "Clear the search",
       "found": "{{total}} found",
       "none": "Nothing found for \"{{query}}\"",
-      "noneHint": "Try another word, or paste the English that you want to type into the box above.",
+      "noneHint": "Try another word, or paste your own English.",
       "results": "Results"
     },
-    "aiEnglish": "The English is translated by AI"
+    "aiEnglish": "The English is translated by AI",
+    "paste": {
+      "open": "Paste your own English",
+      "title": "Paste your own English",
+      "text": "English",
+      "start": "Start",
+      "goOn": "Go on",
+      "placeholder": "Press {{key}} to paste, or type some English.",
+      "detail": "Chinese, links, numbers of rows and extra line breaks are removed.",
+      "views": {
+        "text": "Cleaned",
+        "original": "Original"
+      },
+      "canEdit": "Click the text to edit",
+      "size": "{{words}} words, {{sentences}} sentences",
+      "parts": "{{total}} parts",
+      "comma": ", ",
+      "clutter": "{{total}} rows look like menus, buttons or tables. They are in grey.",
+      "showClutter": "Show",
+      "removeClutter": "Remove",
+      "clutterRemoved": "{{total}} rows were removed.",
+      "replaced": "The new text has taken its place.",
+      "originalCut": "The original is long. Only its start is shown here.",
+      "draft": "Not started, {{words}} words",
+      "discard": "Delete the draft",
+      "discarded": "The draft was deleted.",
+      "draftReplaced": "This took the place of the text you had not started.",
+      "noEnglish": "There is no English in what you pasted, so nothing has changed."
+    }
+  },
+  "importDict": {
+    "title": "Import a dictionary",
+    "input": {
+      "lead": "Choose an Excel file, or paste your word list below. One word or phrase per line, with or without its meaning; missing meanings and phonetics are filled in.",
+      "label": "Word list",
+      "placeholder": "abandon\t放弃\ntake off  起飞；脱下\nresilience",
+      "chooseFile": "Choose a file",
+      "fileHint": "Excel (.xlsx), CSV or TXT. You can also drop a file here.",
+      "lines_one": "{{count}} line",
+      "lines_other": "{{count}} lines",
+      "next": "Next",
+      "problem": {
+        "oldExcel": "This spreadsheet is in an old format that can’t be read. Open it in Excel or WPS and save it as .xlsx, or copy the columns with the words and meanings and paste them above.",
+        "locked": "This Excel file has a password. Open it, save it without the password and choose it again, or copy the words and paste them above.",
+        "broken": "This file can’t be opened and may be damaged. Open it in Excel or WPS, save it again and choose it, or copy the words and paste them above.",
+        "empty": "No words were found in this file.",
+        "offline": "The part that reads Excel files could not be loaded. Check your connection and choose the file again.",
+        "unreadable": "This kind of file can’t be read. Choose an Excel (.xlsx), CSV or TXT file.",
+        "tooLarge": "This file is too large. A dictionary holds up to 20,000 words; split it into several files."
+      },
+      "reading": "Reading…",
+      "andMore": "{{names}} and others ({{count}} in all)",
+      "leftOut": {
+        "sheets": "These sheets were not imported: {{names}}",
+        "columns": "These columns were not used: {{names}}",
+        "rows": "Taken for titles and not imported: {{names}}",
+        "errors_one": "{{count}} cell has an error or a formula without a result. Correct it in Excel, save the file and import it again.",
+        "errors_other": "{{count}} cells have an error or a formula without a result. Correct them in Excel, save the file and import it again."
+      },
+      "nameSeparator": ", "
+    },
+    "ai": {
+      "title": "Let an AI tidy it up",
+      "subtitle": "for messy notes, photos or PDFs",
+      "step1": "Copy the text below and send it to the AI you use, together with your content (text, a photo or a file).",
+      "step2": "When it is done, copy its answer.",
+      "step3": "Come back and paste it into the box above.",
+      "promptLabel": "Text for the AI",
+      "copy": "Copy this text",
+      "copied": "Copied",
+      "copyFailed": "Could not copy. Please select the text above and copy it.",
+      "prompt": "Please turn what I give you below into a word list. I am going to import it into a vocabulary app.\n\nRules:\n1. One word or phrase per line, in this format: English | meaning\n2. Write only the word or phrase itself in English: fix obvious typos, use lower case for ordinary words, no numbering, no phonetics.\n3. Write the meaning in my language with the part of speech (n. v. adj. and so on), the 1 to 3 most common senses, kept short. Use the meanings I gave; fill in the ones I did not give.\n4. If the content has groups (such as Unit 1, Day 2), put a line of its own before each group: # name of the group\n5. Leave out everything that is not a word: affixes, mnemonics, example sentences, page numbers, notes. Keep a repeated word only once.\n6. Do not drop any word, and do not add words I did not give. Output everything, however long, without omissions.\n7. Put the result in one code block, and write nothing outside it.\n\nExample of the output:\n```\n# Unit 1\nabandon | v. give up; leave\ntake off | leave the ground; remove\n```\n\nHere is my content:"
+    },
+    "check": {
+      "defaultName": "My dictionary",
+      "name": "Name",
+      "byGroups_one": "Use my group as a chapter ({{count}} group)",
+      "byGroups_other": "Use my groups as chapters ({{count}} groups)",
+      "filters": "Which rows to show",
+      "filter": {
+        "all": "All {{count}}",
+        "issues": "To look at {{count}}",
+        "noMeaning": "No meaning {{count}}"
+      },
+      "filling": "Filling in meanings…",
+      "filled_one": "{{count}} meaning filled in",
+      "filled_other": "{{count}} meanings filled in",
+      "merged_one": "{{count}} repeated word merged",
+      "merged_other": "{{count}} repeated words merged",
+      "separator": " · ",
+      "empty": "Nothing left here.",
+      "rows": "Words that were read",
+      "row": "row {{number}}",
+      "wordOf": "Word of row {{number}}",
+      "meaningOf": "Meaning of {{word}}",
+      "remove": "Leave out {{word}}",
+      "restore": "Restore {{word}}",
+      "removeTitle": "Leave this row out",
+      "restoreTitle": "Restore this row",
+      "note": {
+        "noWord": "No word found",
+        "chinese": "Chinese in the word",
+        "affix": "Looks like an affix",
+        "tooLong": "Too long for a word",
+        "symbol": "Unusual symbol",
+        "oneCell": "Split from one cell",
+        "ditto": "Means “as above”?",
+        "duplicate": "Repeated",
+        "filled": "Filled in",
+        "fromForm": "From {{word}}",
+        "noMeaning": "No meaning"
+      },
+      "back": "Back",
+      "backConfirm": "Click again to drop the changes",
+      "save_one": "Save {{count}} word and practice",
+      "save_other": "Save {{count}} words and practice",
+      "saving": "Saving…",
+      "saveFailed": "Could not save. Please try again.",
+      "tooMany": "A dictionary holds up to {{max}} words; this one has {{count}}. Please split it."
+    }
+  },
+  "ownDict": {
+    "title": "Edit dictionary",
+    "missing": "This dictionary was not found",
+    "missingDetail": "It may have been deleted. You can restore it under \"My dictionaries\".",
+    "search": "Search this dictionary",
+    "words": "Words",
+    "noResults": "Nothing found.",
+    "toGallery": "Go to dictionaries",
+    "savedAtOnce": "Changes are saved automatically",
+    "saveFailed": "Could not save. Please try again.",
+    "lastWord": "This is the last word. To get rid of the dictionary, delete the dictionary.",
+    "removed": "Removed {{word}}",
+    "remove": "Remove {{word}}",
+    "removeTitle": "Remove this word",
+    "wordOf": "Word {{word}}",
+    "notSaved": "Not saved: {{reason}}",
+    "add": "Add",
+    "newWord": "New word",
+    "newMeaning": "Meaning, filled in when empty",
+    "full": "A dictionary holds up to {{max}} words.",
+    "phonetic": "Phonetic",
+    "delete": "Delete dictionary",
+    "deleteQuestion": "Delete \"{{name}}\"? Your records stay, and you can restore it later.",
+    "deleteConfirm": "Delete",
+    "keep": "Keep",
+    "duplicate": "already here"
   }
 }

@@ -142,7 +142,8 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
   await page.goto('/gallery')
   await page.getByRole('searchbox').waitFor()
   const tabs = page.getByRole('radiogroup', { name: '在学什么' }).getByRole('radio')
-  await expect(tabs).toHaveCount(7)
+  // The last one is for the dictionaries of the user, and has none here.
+  await expect(tabs).toHaveCount(8)
   let total = 0
   for (const tab of await tabs.all()) {
     await tab.click()
@@ -152,8 +153,8 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
       total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
     }
   }
-  // 554 with the 6 that have a better twin.
-  expect(total).toBe(548)
+  // 569 with the 6 that have a better twin.
+  expect(total).toBe(563)
 })
 
 test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {

@@ -1,0 +1,140 @@
+{
+  "localStorage": {
+    "articleDraft": "My own words. 我的话 https://a.com\nThey wait here."
+  },
+  "sessionStorage": {
+    "articleEdit": "{\"id\":\"0my2v2r98-11s3lyg0as4z29\",\"text\":\"One day the sun came out.\\nThe wind was cold and strong.\\n\\nAn old man walked down the road - \\\"alone\\\".\\nHe wore a big warm coat.\"}"
+  },
+  "databases": [
+    {
+      "name": "ArticleDB",
+      "version": 10,
+      "stores": [
+        {
+          "name": "bodies",
+          "keyPath": "id",
+          "autoIncrement": false,
+          "indexes": [],
+          "rows": [
+            {
+              "id": "0my2v2r98-11s3lyg0as4z29",
+              "lines": [
+                {
+                  "text": "One day the sun came out.",
+                  "paragraph": 0,
+                  "id": 0
+                },
+                {
+                  "text": "The wind was cold and strong.",
+                  "paragraph": 0,
+                  "id": 1
+                },
+                {
+                  "text": "A man walked down the road - \"alone\".",
+                  "paragraph": 1,
+                  "id": 2
+                },
+                {
+                  "text": "He wore a big warm coat.",
+                  "paragraph": 1,
+                  "id": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "progress",
+          "keyPath": "id",
+          "autoIncrement": false,
+          "indexes": [],
+          "rows": [
+            {
+              "id": "0my2v2r98-11s3lyg0as4z29",
+              "round": "0my2v2r98-07oc0l81349pm4",
+              "line": 1,
+              "index": 1,
+              "lineCount": 4,
+              "part": 0,
+              "partCount": 1,
+              "typedCount": 1,
+              "finishCount": 0,
+              "scores": {},
+              "missed": [],
+              "usedAt": 1798195339917
+            }
+          ]
+        },
+        {
+          "name": "records",
+          "keyPath": "id",
+          "autoIncrement": false,
+          "indexes": [
+            {
+              "name": "[article+round]",
+              "keyPath": ["article", "round"]
+            },
+            {
+              "name": "timeStamp",
+              "keyPath": "timeStamp"
+            }
+          ],
+          "rows": [
+            {
+              "article": "0my2v2r98-11s3lyg0as4z29",
+              "round": "0my2v2r98-07oc0l81349pm4",
+              "line": 0,
+              "mode": "copy",
+              "correctCount": 24,
+              "wrongCount": 0,
+              "time": 585,
+              "mistakes": [],
+              "keys": [
+                {
+                  "word": "One",
+                  "timing": [27, 24]
+                },
+                {
+                  "word": "day",
+                  "timing": [23, 24]
+                },
+                {
+                  "word": "the",
+                  "timing": [24, 24]
+                },
+                {
+                  "word": "sun",
+                  "timing": [23, 26]
+                },
+                {
+                  "word": "came",
+                  "timing": [23, 33, 26]
+                },
+                {
+                  "word": "out",
+                  "timing": [25, 22]
+                }
+              ],
+              "id": "0my2v2s7r-0ku3yfv0ua6jft",
+              "timeStamp": 1798195339
+            }
+          ]
+        },
+        {
+          "name": "texts",
+          "keyPath": "id",
+          "autoIncrement": false,
+          "indexes": [],
+          "rows": [
+            {
+              "id": "0my2v2r98-11s3lyg0as4z29",
+              "name": "One day the sun came out",
+              "wordCount": 25,
+              "createdAt": 1798195338620
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

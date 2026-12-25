@@ -1,3 +1,4 @@
+import { getCorrectedName, getFormerNames, isFormerName } from '@/resources/customDictionaryIndex'
 import { renamedNotations } from '@/resources/renamedNotations'
 import { renamedWords } from '@/resources/renamedWords'
 
@@ -9,12 +10,12 @@ currentNames.forEach((names) => names.forEach((name, oldName) => oldNames.set(na
 
 /** The spelling that the dictionary has now for a word in a record. The record itself keeps the one that was typed. */
 export function getCurrentName(dict: string, name: string): string {
-  return currentNames.get(dict)?.get(name) ?? name
+  return currentNames.get(dict)?.get(name) ?? getCorrectedName(dict, name) ?? name
 }
 
 /** The word and its former misspellings, in all dictionaries. Check each result with `getCurrentName`. */
 export function getAllNames(name: string): string[] {
-  return [name, ...Array.from(oldNames.get(name) ?? [])]
+  return Array.from(new Set([name, ...Array.from(oldNames.get(name) ?? []), ...getFormerNames(name)]))
 }
 
 type Spelling = { name: string; notation?: string }
@@ -51,5 +52,5 @@ const misspellings = new Set([
 
 /** Whether any dictionary once had a misspelled word with this name. */
 export function isOldName(name: string): boolean {
-  return misspellings.has(name)
+  return misspellings.has(name) || isFormerName(name)
 }

@@ -2,6 +2,7 @@ import DictDialog from './DictDialog'
 import DictRequest from './DictRequest'
 import DictSearchInput from './DictSearchInput'
 import DictSearchResults from './DictSearchResults'
+import { ImportLink } from './MyDictionaries'
 import RecentDictionaries from './RecentDictionaries'
 import ShelfBrowser from './ShelfBrowser'
 import type { DictPractice } from './hooks/useDictPractices'
@@ -11,6 +12,7 @@ import { hasSearchText, prepareSearch, searchDictionaries } from './searchDictio
 import type { ShelfPosition } from './shelves'
 import { getShelfPosition, isListed } from './shelves'
 import PageFrame from '@/components/PageFrame'
+import { GHOST_BUTTON } from '@/components/ui/styles'
 import type { PageLocationState } from '@/hooks/useBackToPractice'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
@@ -25,7 +27,11 @@ import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useLocation, useNavigate } from 'react-router-dom'
 
-type GalleryLocationState = PageLocationState & { openedDictId?: string }
+export type GalleryLocationState = PageLocationState & {
+  openedDictId?: string
+  /** The gallery opens at the shelf of this dictionary instead of the current one. */
+  shelfOf?: string
+}
 
 const NO_PRACTICES = new Map<string, DictPractice>()
 
@@ -39,7 +45,9 @@ export default function GalleryPage() {
   const practices = useDictPractices()
   // The current dictionary is read from the storage after the first render.
   const [chosenPosition, setChosenPosition] = useState<ShelfPosition>()
-  const position = chosenPosition ?? getShelfPosition(currentDictId)
+  const { pathname, state } = useLocation()
+  const { openedDictId, shelfOf } = (state as GalleryLocationState | null) ?? {}
+  const position = chosenPosition ?? getShelfPosition(shelfOf ?? currentDictId)
 
   const onBack = useBackToPractice()
 
@@ -106,9 +114,7 @@ export default function GalleryPage() {
 
   // An open dictionary has its own place in the history, so that the back button of the browser only closes it.
   const navigate = useNavigate()
-  const { pathname, state } = useLocation()
   const nextPageState = useNextPageState()
-  const openedDictId = (state as GalleryLocationState | null)?.openedDictId
   const showDictionary = (dictId: string | undefined) => {
     if (!dictId) goBack(navigate, 1)
     // Another volume takes the place of the one on show.
@@ -117,11 +123,20 @@ export default function GalleryPage() {
   const openerRef = useRef<Element | null>(null)
   const openDictionary = (dictId: string) => {
     openerRef.current = document.activeElement
-    navigate(pathname, { state: { ...nextPageState, openedDictId: dictId } })
+    navigate(pathname, { state: { ...nextPageState, openedDictId: dictId, shelfOf } })
   }
 
   return (
-    <PageFrame title={t('gallery.title')} actions={<DictRequest />} onClose={onBack}>
+    <PageFrame
+      title={t('gallery.title')}
+      actions={
+        <>
+          <ImportLink className={GHOST_BUTTON} />
+          <DictRequest />
+        </>
+      }
+      onClose={onBack}
+    >
       <DictSearchInput
         ref={inputRef}
         value={searchText}

@@ -17,7 +17,7 @@ export default function HoursChart({ stats }: { stats: Stats }) {
 
   return (
     <div className="mt-9">
-      <Figure title={title} note={t('analysis.hours.note', { share: formatPercent(share) })}>
+      <Figure title={title} note={t('analysis.hours.note', { share: formatPercent(share) })} share="hours">
         <Plot label={title} height={ROW * 7 + 24}>
           {(width) => {
             const column = (width - LEFT) / 24
