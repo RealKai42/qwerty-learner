@@ -1,0 +1,38 @@
+[
+ [
+  {
+   "en": "A twelve-factor app never relies on implicit existence of system-wide packages.",
+   "zh": "十二要素应用从不依赖系统里“碰巧存在”的全局软件包。"
+  },
+  {
+   "en": "It declares all dependencies, completely and exactly, via a dependency declaration manifest.",
+   "zh": "它用一份依赖声明清单，完整而准确地写出所有依赖。"
+  },
+  {
+   "en": "Furthermore, it uses a dependency isolation tool during execution to ensure that no implicit dependencies \"leak in\" from the surrounding system.",
+   "zh": "此外，运行时它还会用依赖隔离工具，确保没有任何隐含的依赖从周围的系统里“漏进来”。"
+  },
+  {
+   "en": "The full and explicit dependency specification is applied uniformly to both production and development.",
+   "zh": "这份完整而明确的依赖说明，对生产环境和开发环境一视同仁。"
+  }
+ ],
+ [
+  {
+   "en": "One benefit of explicit dependency declaration is that it simplifies setup for developers new to the app.",
+   "zh": "明确声明依赖的一个好处，是新加入的开发者配置环境更简单。"
+  },
+  {
+   "en": "The new developer can check out the app's codebase onto their development machine,",
+   "zh": "新来的开发者把应用的代码库检出到自己的开发机上，"
+  },
+  {
+   "en": "requiring only the language runtime and dependency manager installed as prerequisites.",
+   "zh": "只需要事先装好语言运行环境和依赖管理工具。"
+  },
+  {
+   "en": "They will be able to set up everything needed to run the app's code with a deterministic build command.",
+   "zh": "然后用一条结果确定的构建命令，就能装好运行应用代码所需的一切。"
+  }
+ ]
+]

@@ -1,3 +1,4 @@
+import { useSentenceText } from '../hooks/useSentenceText'
 import { useWordTranslation } from '../hooks/useWordTranslation'
 import type { WordSchedule } from '@/utils/review/schedule'
 import type { PointerEvent, ReactNode } from 'react'
@@ -9,6 +10,8 @@ export type Tip = {
   detail?: string
   /** Shows the translation of the word below its name. */
   word?: WordSchedule
+  /** Shows the example sentence of the word in place of the title. */
+  sentence?: { word: string; dict: string }
 }
 
 type ShowTip = (event: PointerEvent, tip: Tip) => void
@@ -46,8 +49,9 @@ export default function HoverTips({ children }: { children: ReactNode }) {
   )
 }
 
-function TipBox({ x, y, tip: { title, detail, word } }: { x: number; y: number; tip: Tip }) {
+function TipBox({ x, y, tip: { title, detail, word, sentence } }: { x: number; y: number; tip: Tip }) {
   const translation = useWordTranslation(word)
+  const text = useSentenceText(sentence)
   const ref = useRef<HTMLDivElement>(null)
 
   useLayoutEffect(() => {
@@ -55,16 +59,17 @@ function TipBox({ x, y, tip: { title, detail, word } }: { x: number; y: number; 
     const { offsetWidth: width, offsetHeight: height } = ref.current
     ref.current.style.left = `${Math.max(8, Math.min(window.innerWidth - width - 8, x - width / 2))}px`
     ref.current.style.top = `${y - height - 14 < 8 ? y + 20 : y - height - 14}px`
-  }, [x, y, title, detail, translation])
+  }, [x, y, title, detail, translation, text])
 
   return (
     <div
       ref={ref}
       role="tooltip"
-      className="pointer-events-none fixed z-50 max-w-[16rem] rounded-md bg-gray-800 px-2.5 py-1.5 text-[13px] leading-5 text-white shadow-md dark:bg-gray-700"
+      className="pointer-events-none fixed z-50 max-w-[20rem] rounded-md bg-gray-800 px-2.5 py-1.5 text-[13px] leading-5 text-white shadow-md dark:bg-gray-700"
     >
-      <p className="font-medium">{title}</p>
+      <p className="font-medium">{text?.en ?? title}</p>
       {translation && <p className="line-clamp-2">{translation}</p>}
+      {text && <p>{text.zh}</p>}
       {detail && <p className="whitespace-pre-line text-gray-300">{detail}</p>}
     </div>
   )

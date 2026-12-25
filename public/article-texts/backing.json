@@ -1,0 +1,42 @@
+[
+ [
+  {
+   "en": "The code for a twelve-factor app makes no distinction between local and third party services.",
+   "zh": "十二要素应用的代码不区分本地服务和第三方服务。"
+  },
+  {
+   "en": "To the app, both are attached resources, accessed via a URL or other locator/credentials stored in the config.",
+   "zh": "对应用来说，两者都是挂载上来的资源，通过配置里存的 URL 或其他定位信息和凭证来访问。"
+  },
+  {
+   "en": "A deploy of the twelve-factor app should be able to swap out a local MySQL database",
+   "zh": "十二要素应用的一份部署，应该能把本地的 MySQL 数据库"
+  },
+  {
+   "en": "with one managed by a third party (such as Amazon RDS) without any changes to the app's code.",
+   "zh": "换成第三方托管的数据库（比如 Amazon RDS），而不用改应用的任何代码。"
+  },
+  {
+   "en": "Likewise, a local SMTP server could be swapped with a third-party SMTP service (such as Postmark) without code changes.",
+   "zh": "同样，本地的 SMTP 服务器也可以换成第三方的 SMTP 服务（比如 Postmark），不用改代码。"
+  },
+  {
+   "en": "In both cases, only the resource handle in the config needs to change.",
+   "zh": "两种情况下，要改的都只是配置里的连接信息。"
+  }
+ ],
+ [
+  {
+   "en": "Resources can be attached to and detached from deploys at will.",
+   "zh": "资源可以随意挂到部署上，也可以随意卸下来。"
+  },
+  {
+   "en": "For example, if the app's database is misbehaving due to a hardware issue, the app's administrator might spin up a new database server restored from a recent backup.",
+   "zh": "比如，应用的数据库因为硬件问题出了故障，管理员可以用最近的备份恢复出一台新的数据库服务器。"
+  },
+  {
+   "en": "The current production database could be detached, and the new database attached - all without any code changes.",
+   "zh": "把现在的生产数据库卸下来，把新的数据库挂上去，全程不用改任何代码。"
+  }
+ ]
+]

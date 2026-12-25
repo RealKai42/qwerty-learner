@@ -1,13 +1,12 @@
 import { useElementWidth } from '../hooks/useElementWidth'
 import type { Stage } from '../stats/collect'
 import { getStage } from '../stats/collect'
+import type { Tip } from './HoverTips'
 import { useShowTip } from './HoverTips'
 import { isOpenDarkModeAtom } from '@/store'
-import type { WordSchedule } from '@/utils/review/schedule'
 import { useAtomValue } from 'jotai'
 import type { PointerEvent } from 'react'
 import { useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
 
 /** The space of one dot, in pixels. */
 const MAX_PITCH = 22
@@ -23,9 +22,16 @@ function getLayout(count: number, width: number) {
   return { columns, size, height: Math.ceil(count / columns) * size }
 }
 
-/** One dot for every word, in the order in which they were practiced first. */
-export default function WordDots({ words, stage }: { words: WordSchedule[]; stage?: Stage }) {
-  const { t } = useTranslation()
+type WordDotsProps<T> = {
+  label: string
+  words: T[]
+  getTip: (word: T) => Tip
+  /** The others are faint. */
+  stage?: Stage
+}
+
+/** One dot for every word or sentence, in the order in which they were practiced first. */
+export default function WordDots<T extends { step: number } | { stage: Stage }>({ label, words, getTip, stage }: WordDotsProps<T>) {
   const showTip = useShowTip()
   const isDarkMode = useAtomValue(isOpenDarkModeAtom)
   const boxRef = useRef<HTMLDivElement>(null)
@@ -47,7 +53,7 @@ export default function WordDots({ words, stage }: { words: WordSchedule[]; stag
       const style = getComputedStyle(canvas)
       const colors = [0, 1, 2].map((stage) => style.getPropertyValue(`--stage-${stage}`).trim())
       words.forEach((word, i) => {
-        const wordStage = getStage(word)
+        const wordStage = 'stage' in word ? word.stage : getStage(word)
         context.globalAlpha = stage === undefined || stage === wordStage ? 1 : 0.15
         context.fillStyle = colors[wordStage]
         context.beginPath()
@@ -68,7 +74,7 @@ export default function WordDots({ words, stage }: { words: WordSchedule[]; stag
     const word = words[index]
     setHovered(word && index)
     // Without a word, the event goes on and hides the tip.
-    if (word) showTip(event, { title: word.word, word, detail: t(`analysis.stageDetail.${getStage(word)}`) })
+    if (word) showTip(event, getTip(word))
   }
 
   return (
@@ -80,13 +86,7 @@ export default function WordDots({ words, stage }: { words: WordSchedule[]; stag
       onPointerDown={onPointerMove}
       onPointerLeave={() => setHovered(undefined)}
     >
-      <canvas
-        ref={canvasRef}
-        role="img"
-        aria-label={t('analysis.dotsLabel')}
-        className="absolute inset-0 block"
-        style={{ width: '100%', height }}
-      />
+      <canvas ref={canvasRef} role="img" aria-label={label} className="absolute inset-0 block" style={{ width: '100%', height }} />
       {hovered !== undefined && (
         <span
           className="pointer-events-none absolute rounded-full ring-2 ring-gray-900 dark:ring-white"

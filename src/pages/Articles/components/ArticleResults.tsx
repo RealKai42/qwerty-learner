@@ -185,8 +185,28 @@ export default function ArticleResults(props: ArticleResultsProps) {
                 </a>
               </>
             )}
-            {' · '}
-            {t('article.ai')}
+            {library.license && (
+              <>
+                {' · '}
+                {library.licenseUrl ? (
+                  <a href={library.licenseUrl} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${TEXT_LINK}`}>
+                    {t('article.license', { name: library.license })}
+                  </a>
+                ) : (
+                  t(`article.licenses.${library.license}`, library.license)
+                )}
+              </>
+            )}
+            {/* With the changes, it is too much for one line. */}
+            <span className={library.changes ? 'mt-0.5 block' : undefined}>
+              {library.changes
+                ? t('article.result.changes', {
+                    list: library.changes.map((change) => t(`article.changes.${change}`)).join(t('article.separator')),
+                  })
+                : ''}
+              {' · '}
+              {t('article.ai')}
+            </span>
           </p>
         )}
         <BackupReminder className="mt-7" />

@@ -1,0 +1,44 @@
+[
+ [
+  {
+   "en": "Logs provide visibility into the behavior of a running app.",
+   "zh": "日志让我们看得见一个运行中的应用在做什么。"
+  },
+  {
+   "en": "In server-based environments they are commonly written to a file on disk (a \"logfile\"); but this is only an output format.",
+   "zh": "在以服务器为主的环境里，日志通常写进磁盘上的一个文件（“日志文件”）；但这只是一种输出格式。"
+  }
+ ],
+ [
+  {
+   "en": "Logs are the stream of aggregated, time-ordered events collected from the output streams of all running processes and backing services.",
+   "zh": "日志是一条事件流：把所有运行中的进程和后端服务的输出流汇总起来，按时间排好。"
+  },
+  {
+   "en": "Logs in their raw form are typically a text format with one event per line (though backtraces from exceptions may span multiple lines).",
+   "zh": "原始的日志通常是文本格式，一行一个事件（不过异常的调用栈可能占好几行）。"
+  },
+  {
+   "en": "Logs have no fixed beginning or end, but flow continuously as long as the app is operating.",
+   "zh": "日志没有固定的开头和结尾，只要应用在运行，它就一直流下去。"
+  }
+ ],
+ [
+  {
+   "en": "A twelve-factor app never concerns itself with routing or storage of its output stream.",
+   "zh": "十二要素应用从不操心自己的输出流要送到哪里、存在哪里。"
+  },
+  {
+   "en": "It should not attempt to write to or manage logfiles.",
+   "zh": "它不应该试图去写日志文件或管理日志文件。"
+  },
+  {
+   "en": "Instead, each running process writes its event stream, unbuffered, to stdout.",
+   "zh": "相反，每个运行中的进程都把自己的事件流不经缓冲地直接写到 stdout。"
+  },
+  {
+   "en": "During local development, the developer will view this stream in the foreground of their terminal to observe the app's behavior.",
+   "zh": "在本地开发时，开发者就在终端的前台看这条流，观察应用的行为。"
+  }
+ ]
+]

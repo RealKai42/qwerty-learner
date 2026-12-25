@@ -1,0 +1,52 @@
+[
+ [
+  {
+   "en": "One of Guido's key insights is that code is read much more often than it is written.",
+   "zh": "吉多的一个重要见解是：代码被读的次数远远多于被写的次数。"
+  },
+  {
+   "en": "The guidelines provided here are intended to improve the readability of code and make it consistent across the wide spectrum of Python code.",
+   "zh": "这里给出的准则，是为了提高代码的可读性，让各种各样的 Python 代码保持一致。"
+  },
+  {
+   "en": "As PEP 20 says, \"Readability counts\".",
+   "zh": "正如 PEP 20 所说，“可读性很重要”。"
+  }
+ ],
+ [
+  {
+   "en": "A style guide is about consistency.",
+   "zh": "风格指南讲的是一致性。"
+  },
+  {
+   "en": "Consistency with this style guide is important.",
+   "zh": "和这份风格指南保持一致，很重要。"
+  },
+  {
+   "en": "Consistency within a project is more important.",
+   "zh": "在一个项目之内保持一致，更重要。"
+  },
+  {
+   "en": "Consistency within one module or function is the most important.",
+   "zh": "在一个模块或函数之内保持一致，最重要。"
+  }
+ ],
+ [
+  {
+   "en": "However, know when to be inconsistent - sometimes style guide recommendations just aren't applicable.",
+   "zh": "不过，要知道什么时候可以不一致，有时候风格指南的建议就是不适用。"
+  },
+  {
+   "en": "When in doubt, use your best judgment.",
+   "zh": "拿不准的时候，用你自己最好的判断。"
+  },
+  {
+   "en": "Look at other examples and decide what looks best.",
+   "zh": "看看别的例子，再决定哪种最好看。"
+  },
+  {
+   "en": "And don't hesitate to ask!",
+   "zh": "还有，别不好意思问！"
+  }
+ ]
+]
