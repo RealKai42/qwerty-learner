@@ -79,13 +79,6 @@ body,
     @apply h-5.5 w-5.5 focus:outline-none;
   }
 
-  .my-btn-info-panel {
-    @apply mt-3 inline-flex w-full justify-center rounded-md px-3 py-2 text-sm
-      font-semibold text-white shadow-sm transition-colors focus:outline-none
-      dark:bg-opacity-70 dark:text-opacity-80 sm:ml-3 sm:mt-0 sm:w-auto
-      sm:text-sm;
-  }
-
   .tooltip {
     @apply whitespace-nowrap rounded-md bg-gray-800 px-2 py-1 text-xs text-white shadow-md dark:bg-gray-700 dark:text-gray-100;
   }
