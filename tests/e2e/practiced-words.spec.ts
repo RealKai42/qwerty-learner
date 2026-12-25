@@ -69,6 +69,15 @@ test.describe('the dictionaries', () => {
 
 test.describe('the articles', () => {
   const FILE = /\/article-words\/all\.\w+\.json$/
+  /** Articles that will stay. The library grows, and with it what the real file recommends. */
+  const WORDS = {
+    times: [['wisdom'], ['despair'], ['authorities', 'authority'], ['evil'], ['comparison'], ['epoch'], ['incredulity']],
+    comfort: [['elsewhere'], ['zone'], ['approaches', 'approach'], ['merely'], ['stretching', 'stretch']],
+    reviewfast: [['entire'], ['frustrating', 'frustrate'], ['complaints', 'complaint'], ['reviewer']],
+    wolf: [['tend'], ['respond'], ['basis'], ['flock'], ['liar']],
+    // Two words are too few.
+    fox: [['numerous'], ['cancelled', 'cancel'], ['orchard']],
+  }
   const picks = (page: Page) => page.getByRole('region', { name: '练过的词，在这些文章里' })
   const rows = (page: Page) => picks(page).getByRole('listitem')
   const library = (page: Page) => page.getByRole('region', { name: '文章库' })
@@ -82,6 +91,16 @@ test.describe('the articles', () => {
     await page.getByRole('link', { name: '文章', exact: true }).click()
     await expect(pasteEntry(page)).toBeVisible()
   }
+
+  test.beforeEach(({ page }) => page.route(FILE, (route) => route.fulfill({ json: WORDS })))
+
+  test('are found with the words of the real library', async ({ page }) => {
+    await page.unroute(FILE)
+    await openWithRecords(page, practice(CET4.slice(0, 600)))
+    await visitList(page)
+    await expect(rows(page)).toHaveCount(3)
+    for (const row of await rows(page).all()) await expect(row).toContainText(/\d+ 个练过的词：[a-z'-]+(、[a-z'-]+){2,4}/)
+  })
 
   test('with practiced words are at the top, until they are typed', async ({ page }) => {
     await openWithRecords(page, practice(CET4.slice(0, 600)))
@@ -110,8 +129,10 @@ test.describe('the articles', () => {
     await page.waitForTimeout(300)
     await page.keyboard.press('Escape')
     await expect(page.getByRole('region', { name: '接着打' })).toContainText('双城记')
+    // The next one takes its place.
     await expect(rows(page)).toHaveCount(3)
     await expect(picks(page)).not.toContainText('双城记')
+    await expect(rows(page).last()).toContainText('狼来了')
   })
 
   test('are not recommended to a user who has just begun', async ({ page }) => {
@@ -173,7 +194,7 @@ test.describe('the articles', () => {
         localStorage.setItem(
           'articlePicks',
           JSON.stringify([
-            { id: 'twocities', words: ['a', 'b', 'c'] },
+            { id: 'times', words: ['a', 'b', 'c'] },
             { id: 'no-such-article', words: [] },
           ]),
         )
