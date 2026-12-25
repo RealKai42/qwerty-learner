@@ -42,6 +42,21 @@ const clickIfThere = async (locator) => {
   if (await locator.count()) await locator.first().click()
 }
 
+/** A dictionary of their own, on the versions that have it. They go back to CET-4 after that. */
+async function importDictionary(page) {
+  await page.goto(`${url}/import-dict`)
+  await page.waitForTimeout(1500)
+  const list = page.getByRole('textbox', { name: '单词表' })
+  if (!(await list.count())) return page.goto(url)
+  await list.fill('# Unit 1\nedema\tn. 水肿\nbiopsy\t活检；切片检查\n# Unit 2\nsuture\t缝合')
+  await page.getByRole('button', { name: '下一步' }).click()
+  await page.getByRole('textbox', { name: '词库名称' }).fill('医学词汇')
+  await page.getByRole('button', { name: /^保存 3 个词/ }).click()
+  await page.getByText('按任意键开始').waitFor()
+  await page.evaluate(() => localStorage.setItem('currentDict', JSON.stringify('cet4')))
+  await page.goto(url)
+}
+
 const dump = () => {
   const read = (request) =>
     new Promise((resolve, reject) => {
@@ -79,7 +94,7 @@ async function main() {
     (route) => route.abort(),
   )
   const page = await context.newPage()
-  await page.goto(url)
+  await importDictionary(page)
   await waitForNewWord(page, '')
   await page.waitForTimeout(500)
   await clickIfThere(page.getByRole('button', { name: /关闭提示/ }))
