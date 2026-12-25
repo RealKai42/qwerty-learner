@@ -91,26 +91,38 @@ test('the mark of the sidebar slides to the next page, also from halfway, and th
   }
   await takeCalls(page)
 
-  const tops = await page.evaluate(async () => {
-    const top = () => document.querySelector('nav a[aria-current] > span[aria-hidden]')?.getBoundingClientRect().top ?? NaN
+  const moves = await page.evaluate(async () => {
+    const current = () => document.querySelector('nav a[aria-current]')
+    const mark = () => current()?.querySelector(':scope > span[aria-hidden]')
+    const top = () => mark()?.getBoundingClientRect().top ?? NaN
+    // Where the slide of the mark begins. The mark itself has moved on by the time that it can be asked.
+    const start = () => {
+      const [slide] = mark()?.getAnimations() ?? []
+      const [first] = (slide?.effect as KeyframeEffect | undefined)?.getKeyframes() ?? []
+      const goal = current()?.getBoundingClientRect().top ?? NaN
+      return goal + new DOMMatrix(String(first?.transform ?? 'none')).m42
+    }
     const frame = () => new Promise(requestAnimationFrame)
     const open = (path: string) => document.querySelector<HTMLElement>(`nav a[href="${path}"]`)?.click()
-    const before: number[] = []
-    const after: number[] = []
+    const moves: { before: number; goal: number; start: number }[] = []
     for (const path of ['/word-book', '/analysis', '/', '/word-book', '/']) {
-      before.push(top())
+      const before = top()
+      const goal = current()?.getBoundingClientRect().top ?? NaN
       open(path)
       await Promise.resolve()
-      after.push(top())
+      moves.push({ before, goal, start: start() })
       await frame()
       await frame()
       await frame()
     }
-    return { before, after }
+    return moves
   })
-  // The old mark goes on while the next page is drawn, so on a slow machine it is some pixels further. A mark that
-  // did not go on from there would be at least one row off, which is 56 pixels.
-  tops.before.forEach((top, index) => expect(Math.abs(top - tops.after[index])).toBeLessThan(28))
+  // The old mark goes on while the next page is drawn, for as long as the machine takes. So the slide of the new one
+  // begins between the place of the old one before the click and the place where that one was going, not at its own link.
+  for (const { before, goal, start } of moves) {
+    expect(start).toBeGreaterThan(Math.min(before, goal) - 1)
+    expect(start).toBeLessThan(Math.max(before, goal) + 1)
+  }
   await expect(mark(page)).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => document.getAnimations().length)).toBe(0)
   const [markBox, linkBox] = [await mark(page).boundingBox(), await link(page, '/').boundingBox()]
