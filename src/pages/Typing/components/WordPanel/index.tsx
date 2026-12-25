@@ -10,6 +10,7 @@ import Translation from './components/Translation'
 import WordComponent from './components/Word'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
+import { useFadeOnChange } from '@/components/ui/motion'
 import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
@@ -56,6 +57,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
     setCurrentWordExerciseCount(0)
   }, [index, words])
   const currentWord = words[index]
+  const neighboursRef = useFadeOnChange<HTMLDivElement>(currentWord)
   const nextWord = words[index + 1] as Word | undefined
 
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
@@ -186,7 +188,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
-      <div className="flex h-20 w-full shrink-0 grow-0 justify-between pl-16 pr-6 pt-5 lg:pl-24 lg:pr-10">
+      <div ref={neighboursRef} className="flex h-20 w-full shrink-0 grow-0 justify-between pl-16 pr-6 pt-5 lg:pl-24 lg:pr-10">
         {isShowPrevAndNextWord && isTyping && (
           <>
             <PrevAndNextWord type="prev" />
@@ -209,7 +211,12 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             )}
             <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
               <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
-              <Translation trans={currentWord.trans.join('；')} showTrans={shouldShowTranslation} onHoverChange={handleShowTranslation} />
+              <Translation
+                word={currentWord}
+                trans={currentWord.trans.join('；')}
+                showTrans={shouldShowTranslation}
+                onHoverChange={handleShowTranslation}
+              />
               {isShowExample && (
                 <Example
                   word={currentWord}
