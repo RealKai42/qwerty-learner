@@ -13,20 +13,26 @@ type ToolPopoverProps = {
   label: string
   button: ReactNode
   isOn?: boolean
+  buttonClassName?: string
   /** 'end' is for a button at the end of the toolbar, where a centered panel would leave the window. */
   align?: 'center' | 'end'
   children: ReactNode
 }
 
 /** A toolbar button that opens a small panel of settings. */
-export default function ToolPopover({ label, button, isOn = false, align = 'center', children }: ToolPopoverProps) {
+export default function ToolPopover({ label, button, isOn = false, buttonClassName, align = 'center', children }: ToolPopoverProps) {
   return (
     <Popover className="relative">
       {({ open, close }) => (
         <>
           <Tooltip content={label} placement="bottom">
             <Popover.Button
-              className={classNames(TOOL_BUTTON, isOn ? TOOL_ON : TOOL_OFF, open ? 'bg-gray-100 dark:bg-gray-800' : '')}
+              className={classNames(
+                TOOL_BUTTON,
+                isOn ? TOOL_ON : TOOL_OFF,
+                open ? 'bg-gray-100 dark:bg-gray-800' : '',
+                buttonClassName ?? '',
+              )}
               // A focused button would take the next Space from the word.
               onFocus={(e) => blurUnlessTabbed(e.currentTarget)}
               aria-label={label}

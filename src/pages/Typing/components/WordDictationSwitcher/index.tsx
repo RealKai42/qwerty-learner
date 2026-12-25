@@ -1,53 +1,78 @@
 import ToolPopover from '../ToolPopover'
-import SelectBox from '@/components/ui/select-box'
-import { SettingGroup, SettingRow, SettingSwitch } from '@/components/ui/setting-row'
-import { TOOL_ICON, TOOL_LABEL } from '@/components/ui/styles'
+import Tooltip from '@/components/Tooltip'
+import { TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { activeDictationConfigAtom, hotkeyConfigAtom, wordDictationConfigAtom } from '@/store'
 import type { WordDictationType } from '@/typings'
-import { withHotkey } from '@/utils/hotkeys'
+import { blurUnlessTabbed, withHotkey } from '@/utils/hotkeys'
+import { RadioGroup } from '@headlessui/react'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
+import IconCheck from '~icons/tabler/check'
+import IconChevronDown from '~icons/tabler/chevron-down'
 import IconEye from '~icons/tabler/eye'
 import IconEyeOff from '~icons/tabler/eye-off'
 
 const DICTATION_TYPES: WordDictationType[] = ['hideAll', 'hideVowel', 'hideConsonant', 'randomHide']
 
+/** One click turns the dictation on or off, like the button for the meaning beside it. What to hide is a choice for later. */
 export default function WordDictationSwitcher() {
   const { t } = useTranslation()
   const [wordDictationConfig, setIsOpen] = useAtom(activeDictationConfigAtom)
   const setWordDictationConfig = useSetAtom(wordDictationConfigAtom)
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleDictation
+  const { isOpen } = wordDictationConfig
+  const label = withHotkey(t('dictation.toggle'), hotkey)
 
-  const onToggleWordDictation = () => setIsOpen(!wordDictationConfig.isOpen)
+  const onToggleWordDictation = () => setIsOpen(!isOpen)
 
   useActionHotkey('toggleDictation', onToggleWordDictation)
 
   return (
-    <ToolPopover
-      label={withHotkey(t('dictation.toggle'), hotkey)}
-      isOn={wordDictationConfig.isOpen}
-      button={
-        <>
-          {wordDictationConfig.isOpen ? <IconEyeOff className={TOOL_ICON} /> : <IconEye className={TOOL_ICON} />}
+    <div className="flex items-center">
+      <Tooltip content={label} placement="bottom">
+        <button
+          type="button"
+          className={`${TOOL_BUTTON} ${isOpen ? TOOL_ON : TOOL_OFF}`}
+          onClick={(e) => {
+            onToggleWordDictation()
+            // A focused button would take the next Space from the word.
+            blurUnlessTabbed(e.currentTarget)
+          }}
+          aria-pressed={isOpen}
+          aria-label={label}
+        >
+          {isOpen ? <IconEyeOff className={TOOL_ICON} /> : <IconEye className={TOOL_ICON} />}
           <span className={TOOL_LABEL}>{t('header.dictation')}</span>
-        </>
-      }
-    >
-      <SettingGroup>
-        <SettingSwitch label={t('dictation.toggle')} checked={wordDictationConfig.isOpen} onChange={onToggleWordDictation} />
-        {wordDictationConfig.isOpen && (
-          <SettingRow label={t('dictation.mode')}>
-            <SelectBox
-              label={t('dictation.mode')}
-              className="w-40"
-              value={wordDictationConfig.type}
-              options={DICTATION_TYPES.map((value) => ({ value, name: t(`dictation.${value}`) }))}
-              onChange={(type) => setWordDictationConfig((old) => ({ ...old, type }))}
-            />
-          </SettingRow>
-        )}
-      </SettingGroup>
-    </ToolPopover>
+        </button>
+      </Tooltip>
+      {isOpen && (
+        <ToolPopover
+          label={t('dictation.mode')}
+          isOn
+          buttonClassName="!min-w-0 !w-5 !px-0 -ml-0.5"
+          button={<IconChevronDown className="h-3.5 w-3.5" />}
+        >
+          <RadioGroup
+            value={wordDictationConfig.type}
+            onChange={(type: WordDictationType) => setWordDictationConfig((old) => ({ ...old, type }))}
+          >
+            <RadioGroup.Label className="block py-2 text-[13px] font-medium text-gray-500 dark:text-gray-400">
+              {t('dictation.mode')}
+            </RadioGroup.Label>
+            {DICTATION_TYPES.map((type) => (
+              <RadioGroup.Option
+                key={type}
+                value={type}
+                className="-mx-2 flex h-9 cursor-pointer items-center justify-between rounded-md px-2 text-[15px] text-gray-800 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
+              >
+                {t(`dictation.${type}`)}
+                <IconCheck className="hidden h-4 w-4 text-indigo-600 ui-checked:block dark:text-indigo-300" />
+              </RadioGroup.Option>
+            ))}
+          </RadioGroup>
+        </ToolPopover>
+      )}
+    </div>
   )
 }
