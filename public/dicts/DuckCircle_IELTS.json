@@ -12,7 +12,7 @@
     {
         "name": "accountants",
         "trans": [
-            "会计人员"
+            "n. 会计人员"
         ]
     },
     {
@@ -349,7 +349,7 @@
         "name": "bus",
         "trans": [
             "n. 公共汽车",
-            "乘公共汽车"
+            "v. 乘公共汽车"
         ],
         "usphone": "[bʌs]",
         "ukphone": "[bʌs]"
@@ -479,11 +479,11 @@
     {
         "name": "castles",
         "trans": [
-            "城堡，堡垒（castle的名词复数）",
-            "置于城堡中",
-            "(棋)移动王车易位",
-            "巨大建筑物（城堡,船楼）",
-            "国际象棋车"
+            "n. 城堡，堡垒（castle的名词复数）",
+            "v. 置于城堡中",
+            "v. (棋)移动王车易位",
+            "n. 巨大建筑物（城堡,船楼）",
+            "n. 国际象棋车"
         ]
     },
     {
@@ -1065,7 +1065,7 @@
     {
         "name": "double-grill",
         "trans": [
-            "双面烤架；双面煎烤"
+            "n. 双面烤架；双面煎烤"
         ]
     },
     {
@@ -1372,7 +1372,7 @@
     {
         "name": "flowers",
         "trans": [
-            "[植] 花（flower的复数）"
+            "n. [植] 花（flower的复数）"
         ],
         "usphone": "[ˈflaʊərz]",
         "ukphone": "[ˈflaʊəz]"
@@ -2437,7 +2437,7 @@
     {
         "name": "micro-radiogram",
         "trans": [
-            "[医] 显微放射照片术"
+            "n. [医] 显微放射照片术"
         ]
     },
     {
@@ -3557,7 +3557,7 @@
     {
         "name": "seagrass",
         "trans": [
-            " 海草"
+            "n. 海草"
         ]
     },
     {
@@ -4637,14 +4637,14 @@
     {
         "name": "winds",
         "trans": [
-            "缠绕",
-            "上发条",
-            "使弯曲",
-            "绕住或缠住某人（wind的第三人称单数）",
-            "[气象] 风",
-            "呼吸",
-            "气味",
-            "卷绕（wind的名词复数）"
+            "v. 缠绕",
+            "v. 上发条",
+            "v. 使弯曲",
+            "v. 绕住或缠住某人（wind的第三人称单数）",
+            "n. [气象] 风",
+            "n. 呼吸",
+            "n. 气味",
+            "n. 卷绕（wind的名词复数）"
         ]
     },
     {
@@ -4937,7 +4937,7 @@
     {
         "name": "approaches",
         "trans": [
-            "处理"
+            "v. 处理"
         ],
         "usphone": "[əˈproʊtʃɪz]",
         "ukphone": "[əˈprəʊtʃɪz]"
@@ -5666,9 +5666,9 @@
     {
         "name": "crowed",
         "trans": [
-            "公鸡啼鸣",
-            "报晓",
-            "欢呼（ crow的过去式和过去分词 ）"
+            "v. 公鸡啼鸣",
+            "v. 报晓",
+            "v. 欢呼（ crow的过去式和过去分词 ）"
         ],
         "usphone": "[kroʊd]",
         "ukphone": "[krəʊd]"
@@ -5712,8 +5712,8 @@
     {
         "name": "collecting",
         "trans": [
-            "聚集",
-            "收集（collect的现在分词）"
+            "v. 聚集",
+            "v. 收集（collect的现在分词）"
         ],
         "usphone": "[kəˈlektɪŋ]",
         "ukphone": "[kəˈlektɪŋ]"
@@ -5983,7 +5983,7 @@
         "name": "dangerous",
         "trans": [
             "adj. 危险的",
-            "危险地"
+            "adv. 危险地"
         ],
         "usphone": "[ˈdeɪndʒərəs]",
         "ukphone": "[ˈdeɪndʒərəs]"
@@ -7872,7 +7872,7 @@
         "name": "lifestyle",
         "trans": [
             "n. 生活方式",
-            "保健的"
+            "adj. 保健的"
         ],
         "usphone": "[ˈlaɪfstaɪl]",
         "ukphone": "[ˈlaɪfstaɪl]"
@@ -7984,7 +7984,7 @@
         "name": "long-term",
         "trans": [
             "adj. 长期的",
-            "从长远来看"
+            "adv. 从长远来看"
         ],
         "usphone": "[ˌlɔːŋ ˈtɜːrm]",
         "ukphone": "[ˌlɒŋ ˈtɜːm]"
@@ -8181,7 +8181,7 @@
     {
         "name": "metals",
         "trans": [
-            "五金"
+            "n. 五金"
         ],
         "usphone": "['mɛtlz]",
         "ukphone": "['met(ə)lz]"
@@ -8631,7 +8631,7 @@
     {
         "name": "paining",
         "trans": [
-            "vt.& vi. （使）疼痛，（使）痛苦，伤害（pain的现在分词形式）"
+            "vt. & vi. （使）疼痛，（使）痛苦，伤害（pain的现在分词形式）"
         ],
         "usphone": "[peɪn]",
         "ukphone": "[peɪn]"
@@ -13100,7 +13100,7 @@
     {
         "name": "Eco-system",
         "trans": [
-            "生态系统"
+            "n. 生态系统"
         ]
     },
     {
@@ -14629,7 +14629,7 @@
     {
         "name": "knees",
         "trans": [
-            "[解剖] 膝"
+            "n. [解剖] 膝"
         ],
         "usphone": "[niːz]",
         "ukphone": "[niːz]"
@@ -14691,7 +14691,7 @@
     {
         "name": "laptops",
         "trans": [
-            "笔记本电脑"
+            "n. 笔记本电脑"
         ]
     },
     {
@@ -14971,7 +14971,7 @@
     {
         "name": "manufacturers",
         "trans": [
-            "[经] 制造商；[经] 厂商"
+            "n. [经] 制造商；[经] 厂商"
         ],
         "usphone": "[,mænju'fæktʃərəz]",
         "ukphone": "[,mænju'fæktʃərəz]"
@@ -15707,8 +15707,8 @@
     {
         "name": "predators",
         "trans": [
-            "[动] 捕食者",
-            "[动] 食肉动物（predator的复数）"
+            "n. [动] 捕食者",
+            "n. [动] 食肉动物（predator的复数）"
         ],
         "usphone": "[ˈprɛdətərz]",
         "ukphone": "['predətəz]"

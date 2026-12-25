@@ -2,7 +2,7 @@
 {
     "name": "chair",
     "trans": [
-        "椅子"
+        "n. 椅子"
     ],
     "usphone": "tʃɛr",
     "ukphone": "tʃɛə"
@@ -10,7 +10,7 @@
 {
     "name": "desk",
     "trans": [
-        "书桌，写字台"
+        "n. 书桌，写字台"
     ],
     "usphone": "dɛsk",
     "ukphone": "dɛsk"
@@ -18,7 +18,7 @@
 {
     "name": "blackboard",
     "trans": [
-        "黑板"
+        "n. 黑板"
     ],
     "usphone": "ˈblækˌbɔrd",
     "ukphone": "ˈblakˌbɔːd"
@@ -26,7 +26,7 @@
 {
     "name": "on",
     "trans": [
-        "在⋯⋯上"
+        "prep. 在⋯⋯上"
     ],
     "usphone": "ɑn",
     "ukphone": "ɒn"
@@ -34,7 +34,7 @@
 {
     "name": "under",
     "trans": [
-        "在⋯⋯下面 ；在⋯⋯下方"
+        "prep. 在⋯⋯下面 ；在⋯⋯下方"
     ],
     "usphone": "ˈʌndər",
     "ukphone": "ˈʌndə"
@@ -42,7 +42,7 @@
 {
     "name": "in",
     "trans": [
-        "在⋯⋯里面"
+        "prep. 在⋯⋯里面"
     ],
     "usphone": "ɪn",
     "ukphone": "ɪn"
@@ -50,7 +50,7 @@
 {
     "name": "where",
     "trans": [
-        "在哪里"
+        "adv. 在哪里"
     ],
     "usphone": "wɛr",
     "ukphone": "wɛə"
@@ -58,7 +58,7 @@
 {
     "name": "the",
     "trans": [
-        "放在名词前，特指人、事或物"
+        "art. 放在名词前，特指人、事或物"
     ],
     "usphone": "ðə",
     "ukphone": "ðiː"
@@ -66,7 +66,7 @@
 {
     "name": "light",
     "trans": [
-        "灯"
+        "n. 灯"
     ],
     "usphone": "laɪt",
     "ukphone": "laɪt"
@@ -74,7 +74,7 @@
 {
     "name": "bed",
     "trans": [
-        "床"
+        "n. 床"
     ],
     "usphone": "bɛd",
     "ukphone": "bɛd"
@@ -82,7 +82,7 @@
 {
     "name": "door",
     "trans": [
-        "门 ；出入口"
+        "n. 门 ；出入口"
     ],
     "usphone": "dɔr",
     "ukphone": "dɔː"
@@ -90,7 +90,7 @@
 {
     "name": "box",
     "trans": [
-        "箱子 ；盒子"
+        "n. 箱子 ；盒子"
     ],
     "usphone": "bɑks",
     "ukphone": "bɒks"
@@ -98,7 +98,7 @@
 {
     "name": "near",
     "trans": [
-        "靠近，接近"
+        "v. 靠近，接近"
     ],
     "usphone": "nɪr",
     "ukphone": "nɪə"
@@ -106,7 +106,7 @@
 {
     "name": "behind",
     "trans": [
-        "在⋯⋯背后"
+        "prep. 在⋯⋯背后"
     ],
     "usphone": "bɪˈhaɪnd",
     "ukphone": "bɪˈhaɪnd"
@@ -114,7 +114,7 @@
 {
     "name": "plane",
     "trans": [
-        "飞机"
+        "n. 飞机"
     ],
     "usphone": "pleɪn",
     "ukphone": "pleɪn"
@@ -122,7 +122,7 @@
 {
     "name": "ball",
     "trans": [
-        "球"
+        "n. 球"
     ],
     "usphone": "bɔl",
     "ukphone": "bɔːl"
@@ -130,7 +130,7 @@
 {
     "name": "doll",
     "trans": [
-        "玩偶，玩具娃娃"
+        "n. 玩偶，玩具娃娃"
     ],
     "usphone": "dɑl",
     "ukphone": "dɒl"
@@ -138,7 +138,7 @@
 {
     "name": "train",
     "trans": [
-        "列车，火车"
+        "n. 列车，火车"
     ],
     "usphone": "treɪn",
     "ukphone": "treɪn"
@@ -146,7 +146,7 @@
 {
     "name": "car",
     "trans": [
-        "小汽车，轿车"
+        "n. 小汽车，轿车"
     ],
     "usphone": "kɑr",
     "ukphone": "kɑːr"
@@ -154,7 +154,7 @@
 {
     "name": "bear",
     "trans": [
-        "玩具熊 ；熊"
+        "n. 玩具熊 ；熊"
     ],
     "usphone": "bɛr",
     "ukphone": "bɛə"
@@ -162,7 +162,7 @@
 {
     "name": "can",
     "trans": [
-        "可以 ；能够"
+        "v. 可以 ；能够"
     ],
     "usphone": "kæn",
     "ukphone": "kæn"
@@ -170,7 +170,7 @@
 {
     "name": "sure",
     "trans": [
-        "当然"
+        "adv. 当然"
     ],
     "usphone": "ʃʊr",
     "ukphone": "ʃɔːr"
@@ -178,7 +178,7 @@
 {
     "name": "sorry",
     "trans": [
-        "对不起，抱歉"
+        "int. 对不起，抱歉"
     ],
     "usphone": "ˈsɔri",
     "ukphone": "ˈsɒri"
@@ -186,7 +186,7 @@
 {
     "name": "rice",
     "trans": [
-        "米饭 ；米"
+        "n. 米饭 ；米"
     ],
     "usphone": "raɪs",
     "ukphone": "raɪs"
@@ -194,7 +194,7 @@
 {
     "name": "noodles",
     "trans": [
-        "面条"
+        "n. 面条"
     ],
     "usphone": "ˈnudəlz",
     "ukphone": "ˈnuːdlz"
@@ -202,7 +202,7 @@
 {
     "name": "vegetable",
     "trans": [
-        "蔬菜"
+        "n. 蔬菜"
     ],
     "usphone": "ˈvɛdʒtəbəl",
     "ukphone": "ˈvɛdʒtəbl"
@@ -210,7 +210,7 @@
 {
     "name": "fish",
     "trans": [
-        "鱼肉 ；鱼"
+        "n. 鱼肉 ；鱼"
     ],
     "usphone": "fɪʃ",
     "ukphone": "fɪʃ"
@@ -218,7 +218,7 @@
 {
     "name": "chicken",
     "trans": [
-        "鸡肉 ；鸡"
+        "n. 鸡肉 ；鸡"
     ],
     "usphone": "ˈtʃɪkən",
     "ukphone": "ˈtʃɪkɪn"
@@ -226,7 +226,7 @@
 {
     "name": "egg",
     "trans": [
-        "鸡蛋"
+        "n. 鸡蛋"
     ],
     "usphone": "ɛɡ",
     "ukphone": "ɛɡ"
@@ -234,7 +234,7 @@
 {
     "name": "hungry",
     "trans": [
-        "饥饿的"
+        "adj. 饥饿的"
     ],
     "usphone": "ˈhʌŋɡri",
     "ukphone": "ˈhʌŋɡri"
@@ -242,7 +242,7 @@
 {
     "name": "want",
     "trans": [
-        "要 ；想要"
+        "v. 要 ；想要"
     ],
     "usphone": "wɑnt",
     "ukphone": "wɒnt"
@@ -250,7 +250,7 @@
 {
     "name": "and",
     "trans": [
-        "和"
+        "conj. 和"
     ],
     "usphone": "ænd",
     "ukphone": "ənd"
@@ -258,7 +258,7 @@
 {
     "name": "juice",
     "trans": [
-        "果汁 ；蔬菜汁"
+        "n. 果汁 ；蔬菜汁"
     ],
     "usphone": "dʒus",
     "ukphone": "dʒuːs"
@@ -266,7 +266,7 @@
 {
     "name": "tea",
     "trans": [
-        "茶 ；茶叶"
+        "n. 茶 ；茶叶"
     ],
     "usphone": "ti",
     "ukphone": "tiː"
@@ -274,7 +274,7 @@
 {
     "name": "milk",
     "trans": [
-        "奶 ；牛奶"
+        "n. 奶 ；牛奶"
     ],
     "usphone": "mɪlk",
     "ukphone": "mɪlk"
@@ -282,7 +282,7 @@
 {
     "name": "water",
     "trans": [
-        "水"
+        "n. 水"
     ],
     "usphone": "ˈwɔtər",
     "ukphone": "ˈwɔːtə"
@@ -290,7 +290,7 @@
 {
     "name": "thirsty",
     "trans": [
-        "口渴的"
+        "adj. 口渴的"
     ],
     "usphone": "ˈθɜrsti",
     "ukphone": "ˈθɜːsti"
@@ -298,7 +298,7 @@
 {
     "name": "thanks",
     "trans": [
-        "感谢"
+        "n. 感谢"
     ],
     "usphone": "θæŋks",
     "ukphone": "θæŋks"
@@ -306,7 +306,7 @@
 {
     "name": "shirt",
     "trans": [
-        "衬衫"
+        "n. 衬衫"
     ],
     "usphone": "ʃɜrt",
     "ukphone": "ʃɜːt"
@@ -314,7 +314,7 @@
 {
     "name": "T-shirt",
     "trans": [
-        "T 恤衫；短袖圆领汗衫"
+        "n. T 恤衫；短袖圆领汗衫"
     ],
     "usphone": "ˈtiˌʃɜrt",
     "ukphone": "ˈtiːˌʃɜːt"
@@ -322,7 +322,7 @@
 {
     "name": "skirt",
     "trans": [
-        "裙子"
+        "n. 裙子"
     ],
     "usphone": "skɜrt",
     "ukphone": "skɜːt"
@@ -330,7 +330,7 @@
 {
     "name": "dress",
     "trans": [
-        "连衣裙 ；套裙"
+        "n. 连衣裙 ；套裙"
     ],
     "usphone": "drɛs",
     "ukphone": "drɛs"
@@ -338,7 +338,7 @@
 {
     "name": "socks",
     "trans": [
-        "短袜"
+        "n. 短袜"
     ],
     "usphone": "sɑks",
     "ukphone": "sɒks"
@@ -346,7 +346,7 @@
 {
     "name": "shorts",
     "trans": [
-        "短裤"
+        "n. 短裤"
     ],
     "usphone": "ʃɔrts",
     "ukphone": "ʃɔːts"
@@ -354,7 +354,7 @@
 {
     "name": "your",
     "trans": [
-        "你的 ；你们的"
+        "pron. 你的 ；你们的"
     ],
     "usphone": "jʊr",
     "ukphone": "jɔːr"

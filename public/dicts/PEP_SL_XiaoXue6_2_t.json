@@ -2,8 +2,8 @@
     {
         "name": "live",
         "trans": [
-            "居住",
-            "生活"
+            "vi. 居住",
+            "v. 生活"
         ],
         "usphone": "lɪv",
         "ukphone": "lɪv"
@@ -11,8 +11,8 @@
     {
         "name": "quite",
         "trans": [
-            "很",
-            "相当"
+            "adv. 很",
+            "adv. 相当"
         ],
         "usphone": "kwaɪt",
         "ukphone": "kwaɪt"
@@ -20,7 +20,7 @@
     {
         "name": "scarf",
         "trans": [
-            "围巾"
+            "n. 围巾"
         ],
         "usphone": "skɑːrf",
         "ukphone": "skɑːrf"
@@ -28,7 +28,7 @@
     {
         "name": "airport",
         "trans": [
-            "机场"
+            "n. 机场"
         ],
         "usphone": "ˈɛr.pɔːrt",
         "ukphone": "ˈeə.pɔːt"
@@ -36,7 +36,7 @@
     {
         "name": "pupil",
         "trans": [
-            "小学生"
+            "n. 小学生"
         ],
         "usphone": "ˈpjʊ.əl",
         "ukphone": "ˈpjuː.pɪl"
@@ -44,7 +44,7 @@
     {
         "name": "arrive",
         "trans": [
-            "到达"
+            "vi. 到达"
         ],
         "usphone": "əˈraɪv",
         "ukphone": "əˈraɪv"
@@ -52,9 +52,9 @@
     {
         "name": "meet",
         "trans": [
-            "迎接",
-            "遇见",
-            "会面"
+            "v. 迎接",
+            "vt. 遇见",
+            "v. 会面"
         ],
         "usphone": "mit",
         "ukphone": "miːt"
@@ -62,7 +62,7 @@
     {
         "name": "wardrobe",
         "trans": [
-            "衣柜"
+            "n. 衣柜"
         ],
         "usphone": "ˈwɔr.droʊb",
         "ukphone": "ˈwɔː.droʊb"
@@ -103,7 +103,7 @@
     {
         "name": "downtown",
         "trans": [
-            "闹市区；市中心"
+            "n. 闹市区；市中心"
         ],
         "usphone": "ˈdaʊnˌtaʊn",
         "ukphone": "ˈdaʊntaʊn"
@@ -119,7 +119,7 @@
     {
         "name": "stadium",
         "trans": [
-            "（露天）体育场"
+            "n. （露天）体育场"
         ],
         "usphone": "ˈsteɪ.di.əm",
         "ukphone": "ˈsteɪ.di.əm"
@@ -127,7 +127,7 @@
     {
         "name": "volunteer",
         "trans": [
-            "志愿者"
+            "n. 志愿者"
         ],
         "usphone": "ˌvɑːlənˈtɪr",
         "ukphone": "ˌvɒlənˈtɪə"
@@ -135,7 +135,7 @@
     {
         "name": "sandwich",
         "trans": [
-            "三明治"
+            "n. 三明治"
         ],
         "usphone": "ˈsæn.wɪtʃ",
         "ukphone": "ˈsæn.wɪtʃ"
@@ -143,8 +143,8 @@
     {
         "name": "top",
         "trans": [
-            "上边",
-            "上面"
+            "n. 上边",
+            "n. 上面"
         ],
         "usphone": "tɑːp",
         "ukphone": "tɒp"
@@ -152,7 +152,7 @@
     {
         "name": "habit",
         "trans": [
-            "习惯"
+            "n. 习惯"
         ],
         "usphone": "ˈhæb.ɪt",
         "ukphone": "ˈhæb.ɪt"
@@ -160,9 +160,9 @@
     {
         "name": "idea",
         "trans": [
-            "主意",
-            "想法",
-            "意见"
+            "n. 主意",
+            "n. 想法",
+            "n. 意见"
         ],
         "usphone": "aɪˈdiə",
         "ukphone": "aɪˈdɪə"
@@ -170,7 +170,7 @@
     {
         "name": "less",
         "trans": [
-            "更少"
+            "adj. 更少"
         ],
         "usphone": "lɛs",
         "ukphone": "lɛs"
@@ -194,8 +194,8 @@
     {
         "name": "hockey",
         "trans": [
-            "曲棍球",
-            "冰上曲棍球"
+            "n. 曲棍球",
+            "n. 冰上曲棍球"
         ],
         "usphone": "ˈhoʊk.i",
         "ukphone": "ˈhəʊki"
@@ -203,7 +203,7 @@
     {
         "name": "together",
         "trans": [
-            "一起"
+            "adv. 一起"
         ],
         "usphone": "təˈɡeðər",
         "ukphone": "təˈɡeðər"
@@ -211,8 +211,8 @@
     {
         "name": "special",
         "trans": [
-            "特殊",
-            "特别"
+            "adj. 特殊",
+            "adj. 特别"
         ],
         "usphone": "ˈspɛʃ.əl",
         "ukphone": "ˈspɛʃ.əl"
@@ -220,7 +220,7 @@
     {
         "name": "beaver",
         "trans": [
-            "海（河）狸"
+            "n. 海（河）狸"
         ],
         "usphone": "ˈbiːvər",
         "ukphone": "ˈbiːvə"
@@ -228,7 +228,7 @@
     {
         "name": "raccoon",
         "trans": [
-            "浣熊"
+            "n. 浣熊"
         ],
         "usphone": "ˈræk.əʊn",
         "ukphone": "ˈræk.əʊn"
@@ -236,7 +236,7 @@
     {
         "name": "moose",
         "trans": [
-            "北美麋；驼鹿"
+            "n. 北美麋；驼鹿"
         ],
         "usphone": "muːs",
         "ukphone": "muːs"
@@ -244,8 +244,8 @@
     {
         "name": "countryside",
         "trans": [
-            "农村",
-            "乡下"
+            "n. 农村",
+            "n. 乡下"
         ],
         "usphone": "ˈkʌn.tri.saɪd",
         "ukphone": "ˈkʌn.tri.saɪd"
@@ -253,7 +253,7 @@
     {
         "name": "Thanksgiving",
         "trans": [
-            "感恩节"
+            "n. 感恩节"
         ],
         "usphone": "ˌθæŋksˈɡɪv.ɪŋ",
         "ukphone": "θæŋksˈɡɪv.ɪŋ"
@@ -269,7 +269,7 @@
     {
         "name": "squirrel",
         "trans": [
-            "松鼠"
+            "n. 松鼠"
         ],
         "usphone": "ˈskwɜːr.əl",
         "ukphone": "ˈskwɪr.əl"
@@ -277,7 +277,7 @@
     {
         "name": "swan",
         "trans": [
-            "天鹅"
+            "n. 天鹅"
         ],
         "usphone": "swɑːn",
         "ukphone": "swɒn"
@@ -293,7 +293,7 @@
     {
         "name": "frog",
         "trans": [
-            "青蛙"
+            "n. 青蛙"
         ],
         "usphone": "frɔːɡ",
         "ukphone": "frɒɡ"
@@ -325,8 +325,8 @@
     {
         "name": "amazing",
         "trans": [
-            "惊人的",
-            "神奇的"
+            "adj. 惊人的",
+            "adj. 神奇的"
         ],
         "usphone": "əˈmeɪ.zɪŋ",
         "ukphone": "əˈmeɪ.zɪŋ"

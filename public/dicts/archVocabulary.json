@@ -8,7 +8,7 @@
     {
         "name": "Architecture",
         "trans": [
-            "建筑学"
+            "n. 建筑学"
         ],
         "usphone": "ˈɑrkəˌtɛkʧər",
         "ukphone": "ˈɑːkɪtɛkʧə"
@@ -70,7 +70,7 @@
     {
         "name": "freshman",
         "trans": [
-            "大一学生"
+            "n. 大一学生"
         ],
         "usphone": "'frɛʃmən",
         "ukphone": "'freʃmən"
@@ -78,7 +78,7 @@
     {
         "name": "sophomore",
         "trans": [
-            "大二学生"
+            "n. 大二学生"
         ],
         "usphone": "'sɑfəmɔr",
         "ukphone": "'sɒfəmɔː"
@@ -86,7 +86,7 @@
     {
         "name": "junior",
         "trans": [
-            "大三学生"
+            "n. 大三学生"
         ],
         "usphone": "'dʒunɪɚ",
         "ukphone": "'dʒuːnɪə"
@@ -94,7 +94,7 @@
     {
         "name": "senior",
         "trans": [
-            "大四学生"
+            "n. 大四学生"
         ],
         "usphone": "'sinɪɚ",
         "ukphone": "'siːniər"
@@ -102,7 +102,7 @@
     {
         "name": "School",
         "trans": [
-            "学院"
+            "n. 学院"
         ],
         "usphone": "skuːl",
         "ukphone": "skuːl"
@@ -110,7 +110,7 @@
     {
         "name": "Department",
         "trans": [
-            "系"
+            "n. 系"
         ],
         "usphone": "dɪˈpɑːrtmənt",
         "ukphone": "dɪˈpɑːtmənt"
@@ -188,7 +188,7 @@
     {
         "name": "Architecture",
         "trans": [
-            "建筑"
+            "n. 建筑"
         ],
         "usphone": "ˈɑrkəˌtɛkʧər",
         "ukphone": "ˈɑːkɪtɛkʧə"
@@ -208,7 +208,7 @@
     {
         "name": "Planning",
         "trans": [
-            "规划"
+            "n. 规划"
         ],
         "usphone": "ˈplænɪŋ",
         "ukphone": "ˈplænɪŋ"
@@ -216,7 +216,7 @@
     {
         "name": "term",
         "trans": [
-            "术语"
+            "n. 术语"
         ],
         "usphone": "tɝm",
         "ukphone": "tɜːm"
@@ -224,7 +224,7 @@
     {
         "name": "freeway",
         "trans": [
-            "高速公路"
+            "n. 高速公路"
         ],
         "usphone": "'friwe",
         "ukphone": "'friːweɪ"
@@ -232,13 +232,13 @@
     {
         "name": "consultants",
         "trans": [
-            "顾问 ，咨询人员"
+            "n. 顾问 ，咨询人员"
         ]
     },
     {
         "name": "profession",
         "trans": [
-            "专业 ，行业"
+            "n. 专业 ，行业"
         ],
         "usphone": "prə'fɛʃən",
         "ukphone": "prə'feʃn"
@@ -252,7 +252,7 @@
     {
         "name": "license",
         "trans": [
-            "执照"
+            "n. 执照"
         ],
         "usphone": "'laɪsns",
         "ukphone": "'laɪsns"
@@ -260,13 +260,13 @@
     {
         "name": "developers",
         "trans": [
-            "开发商"
+            "n. 开发商"
         ]
     },
     {
         "name": "studio",
         "trans": [
-            "工作室"
+            "n. 工作室"
         ],
         "usphone": "'studɪo",
         "ukphone": "'stjuːdɪəʊ"
@@ -292,7 +292,7 @@
     {
         "name": "Architect",
         "trans": [
-            "建筑师"
+            "n. 建筑师"
         ],
         "usphone": "ˈɑːrkɪtekt",
         "ukphone": "ˈɑːkɪtekt"
@@ -408,7 +408,7 @@
     {
         "name": "infrastructure",
         "trans": [
-            "基础设施"
+            "n. 基础设施"
         ],
         "usphone": "'ɪnfrə'strʌktʃɚ",
         "ukphone": "'ɪnfrəˌstrʌktʃər"
@@ -422,7 +422,7 @@
     {
         "name": "resilient",
         "trans": [
-            "有弹性的"
+            "adj. 有弹性的"
         ],
         "usphone": "rɪ'zɪlɪənt",
         "ukphone": "rɪ'zɪlɪənt"
@@ -454,7 +454,7 @@
     {
         "name": "utility",
         "trans": [
-            "公共设施"
+            "n. 公共设施"
         ],
         "usphone": "ju'tɪləti",
         "ukphone": "juː'tɪləti"
@@ -462,7 +462,7 @@
     {
         "name": "sidewalk",
         "trans": [
-            "人行道"
+            "n. 人行道"
         ],
         "usphone": "'saɪdwɔk",
         "ukphone": "'saɪdwɔːk"
@@ -470,7 +470,7 @@
     {
         "name": "zoning",
         "trans": [
-            "分区"
+            "n. 分区"
         ],
         "usphone": "ˈzoʊnɪŋ",
         "ukphone": "ˈzəʊnɪŋ"
@@ -478,7 +478,7 @@
     {
         "name": "amenity",
         "trans": [
-            "便利设施"
+            "n. 便利设施"
         ],
         "usphone": "ə'mɛnəti",
         "ukphone": "ə'menəti"
@@ -486,7 +486,7 @@
     {
         "name": "pedestrian",
         "trans": [
-            "行人"
+            "n. 行人"
         ],
         "usphone": "pə'dɛstrɪən",
         "ukphone": "pə'destriən"
@@ -500,7 +500,7 @@
     {
         "name": "highway",
         "trans": [
-            "公路"
+            "n. 公路"
         ],
         "usphone": "'haɪwe",
         "ukphone": "'haɪweɪ"
@@ -514,7 +514,7 @@
     {
         "name": "freeway",
         "trans": [
-            "高速公路"
+            "n. 高速公路"
         ],
         "usphone": "'friwe",
         "ukphone": "'friːweɪ"
@@ -528,7 +528,7 @@
     {
         "name": "intersection",
         "trans": [
-            "交叉口"
+            "n. 交叉口"
         ],
         "usphone": ",ɪntɚ'sɛkʃən",
         "ukphone": "ˌɪntər'sekʃn"
@@ -560,7 +560,7 @@
     {
         "name": "context",
         "trans": [
-            "背景"
+            "n. 背景"
         ],
         "usphone": "'kɑntɛkst",
         "ukphone": "'kɑːntekst"
@@ -574,7 +574,7 @@
     {
         "name": "accessible",
         "trans": [
-            "可进入的"
+            "adj. 可进入的"
         ],
         "usphone": "ək'sɛsəbl",
         "ukphone": "ək'sesəbl"
@@ -582,7 +582,7 @@
     {
         "name": "evacuation",
         "trans": [
-            "疏散"
+            "n. 疏散"
         ],
         "usphone": "ɪ,vækjʊ'eʃən",
         "ukphone": "ɪˌvækju'eɪʃn"
@@ -590,7 +590,7 @@
     {
         "name": "egress",
         "trans": [
-            "安全出口"
+            "n. 安全出口"
         ],
         "usphone": "'iɡrɛs",
         "ukphone": "'iːgres"
@@ -628,7 +628,7 @@
     {
         "name": "client",
         "trans": [
-            "客户"
+            "n. 客户"
         ],
         "usphone": "'klaɪənt",
         "ukphone": "'klaɪənt"
@@ -636,13 +636,13 @@
     {
         "name": "townhouse",
         "trans": [
-            "联排别墅"
+            "n. 联排别墅"
         ]
     },
     {
         "name": "downtown",
         "trans": [
-            "市中心"
+            "n. 市中心"
         ],
         "usphone": "'daʊn'taʊn",
         "ukphone": "ˌdaun'taun"
@@ -650,7 +650,7 @@
     {
         "name": "suburban",
         "trans": [
-            "郊外的"
+            "adj. 郊外的"
         ],
         "usphone": "sə'bɝbən",
         "ukphone": "sə'bɜːb(ə)n"
@@ -670,7 +670,7 @@
     {
         "name": "recycling",
         "trans": [
-            "回收"
+            "n. 回收"
         ],
         "usphone": ",ri'saɪklɪŋ",
         "ukphone": "riː'saɪklɪŋ"
@@ -684,7 +684,7 @@
     {
         "name": "restoration",
         "trans": [
-            "修复"
+            "n. 修复"
         ],
         "usphone": "'rɛstə'reʃən",
         "ukphone": "ˌrestə'reɪʃn"
@@ -704,7 +704,7 @@
     {
         "name": "condominium",
         "trans": [
-            "公寓 (个人财产)"
+            "n. 公寓 (个人财产)"
         ],
         "usphone": ",kɑndə'mɪnɪəm",
         "ukphone": "ˌkɑːndə'mɪniəm"
@@ -712,7 +712,7 @@
     {
         "name": "apartment",
         "trans": [
-            "公寓 (出租)"
+            "n. 公寓 (出租)"
         ],
         "usphone": "ə'pɑrtmənt",
         "ukphone": "ə'pɑːrtmənt"
@@ -738,7 +738,7 @@
     {
         "name": "skyscraper",
         "trans": [
-            "摩天大楼"
+            "n. 摩天大楼"
         ],
         "usphone": "'skaɪ'skrepɚ",
         "ukphone": "'skaɪskreɪpər"
@@ -746,7 +746,7 @@
     {
         "name": "high-rise",
         "trans": [
-            "高层建筑"
+            "n. 高层建筑"
         ],
         "usphone": "'hai'raiz",
         "ukphone": "'hai'raiz"
@@ -778,7 +778,7 @@
     {
         "name": "roof",
         "trans": [
-            "屋面"
+            "n. 屋面"
         ],
         "usphone": "ruf",
         "ukphone": "ruːf"
@@ -786,7 +786,7 @@
     {
         "name": "ceiling",
         "trans": [
-            "吊顶"
+            "n. 吊顶"
         ],
         "usphone": "'silɪŋ",
         "ukphone": "'siːlɪŋ"
@@ -794,7 +794,7 @@
     {
         "name": "wall",
         "trans": [
-            "墙"
+            "n. 墙"
         ],
         "usphone": "wɔl",
         "ukphone": "wɔːl"
@@ -802,7 +802,7 @@
     {
         "name": "window",
         "trans": [
-            "窗户"
+            "n. 窗户"
         ],
         "usphone": "'wɪndo",
         "ukphone": "'wɪndəʊ"
@@ -810,7 +810,7 @@
     {
         "name": "floor",
         "trans": [
-            "地板"
+            "n. 地板"
         ],
         "usphone": "flɔr",
         "ukphone": "flɔː"
@@ -824,7 +824,7 @@
     {
         "name": "structure",
         "trans": [
-            "结构"
+            "n. 结构"
         ],
         "usphone": "'strʌktʃɚ",
         "ukphone": "'strʌktʃə"
@@ -832,7 +832,7 @@
     {
         "name": "foundation",
         "trans": [
-            "基础"
+            "n. 基础"
         ],
         "usphone": "faʊn'deʃən",
         "ukphone": "faʊn'deɪʃ(ə)n"
@@ -840,7 +840,7 @@
     {
         "name": "site",
         "trans": [
-            "场地"
+            "n. 场地"
         ],
         "usphone": "saɪt",
         "ukphone": "saɪt"
@@ -866,7 +866,7 @@
     {
         "name": "ridge",
         "trans": [
-            "屋脊"
+            "n. 屋脊"
         ],
         "usphone": "rɪdʒ",
         "ukphone": "rɪdʒ"
@@ -874,7 +874,7 @@
     {
         "name": "hip",
         "trans": [
-            "斜脊"
+            "n. 斜脊"
         ],
         "usphone": "hɪp",
         "ukphone": "hɪp"
@@ -882,7 +882,7 @@
     {
         "name": "valley",
         "trans": [
-            "屋面排水沟"
+            "n. 屋面排水沟"
         ],
         "usphone": "'væli",
         "ukphone": "'vælɪ"
@@ -890,13 +890,13 @@
     {
         "name": "dormer",
         "trans": [
-            "老虎窗"
+            "n. 老虎窗"
         ]
     },
     {
         "name": "truss",
         "trans": [
-            "桁架"
+            "n. 桁架"
         ],
         "usphone": "trʌs",
         "ukphone": "trʌs"
@@ -910,7 +910,7 @@
     {
         "name": "pilaster",
         "trans": [
-            "壁柱"
+            "n. 壁柱"
         ]
     },
     {
@@ -934,7 +934,7 @@
     {
         "name": "shell",
         "trans": [
-            "表皮"
+            "n. 表皮"
         ],
         "usphone": "ʃɛl",
         "ukphone": "ʃel"
@@ -942,7 +942,7 @@
     {
         "name": "envelope",
         "trans": [
-            "表皮"
+            "n. 表皮"
         ],
         "usphone": "ˈenvəloʊp",
         "ukphone": "ˈenvələʊp"
@@ -950,7 +950,7 @@
     {
         "name": "stud",
         "trans": [
-            "立柱"
+            "n. 立柱"
         ],
         "usphone": "stʌd",
         "ukphone": "stʌd"
@@ -964,7 +964,7 @@
     {
         "name": "panel",
         "trans": [
-            "嵌板"
+            "n. 嵌板"
         ],
         "usphone": "'pænl",
         "ukphone": "'pænl"
@@ -972,13 +972,13 @@
     {
         "name": "mullion",
         "trans": [
-            "（窗户的）竖框，直棂"
+            "n. （窗户的）竖框，直棂"
         ]
     },
     {
         "name": "facade",
         "trans": [
-            "立面"
+            "n. 立面"
         ],
         "usphone": "fəˈsɑːd",
         "ukphone": "fəˈsɑːd"
@@ -986,13 +986,13 @@
     {
         "name": "fenestration",
         "trans": [
-            "开洞"
+            "n. 开洞"
         ]
     },
     {
         "name": "mortar",
         "trans": [
-            "砂浆"
+            "n. 砂浆"
         ],
         "usphone": "'mɔrtɚ",
         "ukphone": "'mɔːtə"
@@ -1006,7 +1006,7 @@
     {
         "name": "gravel",
         "trans": [
-            "碎石"
+            "n. 碎石"
         ],
         "usphone": "'ɡrævl",
         "ukphone": "'grævl"
@@ -1014,7 +1014,7 @@
     {
         "name": "adobe",
         "trans": [
-            "土坯"
+            "n. 土坯"
         ],
         "usphone": "'ədobɪ",
         "ukphone": "ə'doubi"
@@ -1028,7 +1028,7 @@
     {
         "name": "cement",
         "trans": [
-            "水泥"
+            "n. 水泥"
         ],
         "usphone": "sə'mɛnt",
         "ukphone": "sɪ'ment"
@@ -1036,7 +1036,7 @@
     {
         "name": "aggregate",
         "trans": [
-            "骨料"
+            "n. 骨料"
         ],
         "usphone": "'æɡrɪɡət; (for v.) æɡrɪˌɡet",
         "ukphone": "'ægrɪgət; (for v.) ˈægrɪgeɪt"
@@ -1056,7 +1056,7 @@
     {
         "name": "concrete",
         "trans": [
-            "混凝土"
+            "n. 混凝土"
         ],
         "usphone": "'kɑŋkrit",
         "ukphone": "'kɑːŋkriːt"
@@ -1106,7 +1106,7 @@
     {
         "name": "livability",
         "trans": [
-            "宜居性"
+            "n. 宜居性"
         ]
     },
     {
@@ -1118,7 +1118,7 @@
     {
         "name": "urbanity",
         "trans": [
-            "城市性"
+            "n. 城市性"
         ],
         "usphone": "ɝ'bænəti",
         "ukphone": "ɜː'bænɪtɪ"
@@ -1132,7 +1132,7 @@
     {
         "name": "typology",
         "trans": [
-            "类型"
+            "n. 类型"
         ]
     },
     {
@@ -1150,7 +1150,7 @@
     {
         "name": "alley",
         "trans": [
-            "小巷"
+            "n. 小巷"
         ],
         "usphone": "'æli",
         "ukphone": "'æli"
@@ -1158,7 +1158,7 @@
     {
         "name": "entrance",
         "trans": [
-            "入口"
+            "n. 入口"
         ],
         "usphone": "'ɛntrəns",
         "ukphone": "'entr(ə)ns"
@@ -1172,7 +1172,7 @@
     {
         "name": "sidewalk",
         "trans": [
-            "人行道"
+            "n. 人行道"
         ],
         "usphone": "'saɪdwɔk",
         "ukphone": "'saɪdwɔːk"
@@ -1198,7 +1198,7 @@
     {
         "name": "street",
         "trans": [
-            "街道"
+            "n. 街道"
         ],
         "usphone": "strit",
         "ukphone": "striːt"
@@ -1206,7 +1206,7 @@
     {
         "name": "park",
         "trans": [
-            "公园"
+            "n. 公园"
         ],
         "usphone": "pɑrk",
         "ukphone": "pɑːk"
@@ -1214,7 +1214,7 @@
     {
         "name": "neighborhood",
         "trans": [
-            "邻里"
+            "n. 邻里"
         ],
         "usphone": "'nebɚ,hʊd",
         "ukphone": "'neɪbə,hʊd"
@@ -1222,14 +1222,14 @@
     {
         "name": "CBD",
         "trans": [
-            "中央商务中心",
+            "n. 中央商务中心",
             "（Central Business District）"
         ]
     },
     {
         "name": "automobile",
         "trans": [
-            "汽车"
+            "n. 汽车"
         ],
         "usphone": ",ɔtəmə'bil",
         "ukphone": "'ɔːtəməbiːl"
@@ -1237,7 +1237,7 @@
     {
         "name": "suburban",
         "trans": [
-            "郊区的"
+            "adj. 郊区的"
         ],
         "usphone": "sə'bɝbən",
         "ukphone": "sə'bɜːb(ə)n"
@@ -1245,7 +1245,7 @@
     {
         "name": "storage",
         "trans": [
-            "存储"
+            "n. 存储"
         ],
         "usphone": "'stɔrɪdʒ",
         "ukphone": "'stɔːrɪdʒ"
@@ -1271,7 +1271,7 @@
     {
         "name": "placemaking",
         "trans": [
-            "场所营造"
+            "n. 场所营造"
         ]
     },
     {
@@ -1289,7 +1289,7 @@
     {
         "name": "modernist",
         "trans": [
-            "现代主义者"
+            "n. 现代主义者"
         ],
         "usphone": "ˈmɑːdərnɪst",
         "ukphone": "ˈmɒdənɪst"
@@ -1303,7 +1303,7 @@
     {
         "name": "modernism",
         "trans": [
-            "现代主义"
+            "n. 现代主义"
         ],
         "usphone": "'mɑdɚnɪzəm",
         "ukphone": "'mɒd(ə)nɪz(ə)m"
@@ -1311,7 +1311,7 @@
     {
         "name": "physically",
         "trans": [
-            "生理地"
+            "adv. 生理地"
         ],
         "usphone": "'fɪzɪkli",
         "ukphone": "'fɪzɪkəllɪ"
@@ -1319,7 +1319,7 @@
     {
         "name": "psychologically",
         "trans": [
-            "心理地"
+            "adv. 心理地"
         ],
         "usphone": "saɪkə'lɑdʒɪkli",
         "ukphone": "saɪ'kɒlədʒɪklɪ"
@@ -1341,7 +1341,7 @@
     {
         "name": "morphology",
         "trans": [
-            "形态学"
+            "n. 形态学"
         ],
         "usphone": "mɔr'fɑlədʒi",
         "ukphone": "mɔːr'fɑːlədʒi"
@@ -1349,7 +1349,7 @@
     {
         "name": "accessibility",
         "trans": [
-            "可达性"
+            "n. 可达性"
         ],
         "usphone": "æk,sɛsə'bɪləti",
         "ukphone": "ək,sesə'bɪlətɪ"
@@ -1375,7 +1375,7 @@
     {
         "name": "sustainability",
         "trans": [
-            "可持续发展"
+            "n. 可持续发展"
         ],
         "usphone": "sə,stenə'bɪlɪti",
         "ukphone": "sə,stenə'bɪlɪti"
@@ -1383,7 +1383,7 @@
     {
         "name": "socialize",
         "trans": [
-            "社交"
+            "v. 社交"
         ],
         "usphone": "'soʃəlaɪz",
         "ukphone": "ˈsəʊʃəlaɪz"
@@ -1403,7 +1403,7 @@
     {
         "name": "habitable",
         "trans": [
-            "宜居的"
+            "adj. 宜居的"
         ],
         "usphone": "'hæbɪtəbl",
         "ukphone": "'hæbitəbl"
@@ -1423,7 +1423,7 @@
     {
         "name": "citizen",
         "trans": [
-            "市民"
+            "n. 市民"
         ],
         "usphone": "'sɪtɪzn",
         "ukphone": "'sɪtɪz(ə)n"
@@ -1437,7 +1437,7 @@
     {
         "name": "pedestrian",
         "trans": [
-            "行人"
+            "n. 行人"
         ],
         "usphone": "pə'dɛstrɪən",
         "ukphone": "pə'destriən"
@@ -1451,7 +1451,7 @@
     {
         "name": "privacy",
         "trans": [
-            "私密性"
+            "n. 私密性"
         ],
         "usphone": "'praɪvəsi",
         "ukphone": "'privəsi"
@@ -1507,7 +1507,7 @@
     {
         "name": "infrastructure",
         "trans": [
-            "基础设施"
+            "n. 基础设施"
         ],
         "usphone": "'ɪnfrə'strʌktʃɚ",
         "ukphone": "'ɪnfrəˌstrʌktʃər"
@@ -1515,7 +1515,7 @@
     {
         "name": "sewer",
         "trans": [
-            "排水 (污水)"
+            "n. 排水 (污水)"
         ],
         "usphone": "'suɚ",
         "ukphone": "'suːə; 'sjuːə"
@@ -1523,7 +1523,7 @@
     {
         "name": "power",
         "trans": [
-            "电力"
+            "n. 电力"
         ],
         "usphone": "'paʊɚ",
         "ukphone": "'paʊə"
@@ -1531,7 +1531,7 @@
     {
         "name": "drainage",
         "trans": [
-            "排水 (过量的水)"
+            "n. 排水 (过量的水)"
         ],
         "usphone": "'drenɪdʒ",
         "ukphone": "'dreɪnɪdʒ"
@@ -1539,7 +1539,7 @@
     {
         "name": "surveying",
         "trans": [
-            "测绘"
+            "n. 测绘"
         ],
         "usphone": "sɝ'veɪŋ",
         "ukphone": "sə'veɪɪŋ"
@@ -1547,7 +1547,7 @@
     {
         "name": "foundation",
         "trans": [
-            "基础"
+            "n. 基础"
         ],
         "usphone": "faʊn'deʃən",
         "ukphone": "faʊn'deɪʃ(ə)n"
@@ -1561,7 +1561,7 @@
     {
         "name": "column",
         "trans": [
-            "柱子"
+            "n. 柱子"
         ],
         "usphone": "'kɑləm",
         "ukphone": "'kɑːləm"
@@ -1569,7 +1569,7 @@
     {
         "name": "beam",
         "trans": [
-            "梁"
+            "n. 梁"
         ],
         "usphone": "bim",
         "ukphone": "biːm"
@@ -1577,7 +1577,7 @@
     {
         "name": "concrete",
         "trans": [
-            "混凝土"
+            "n. 混凝土"
         ],
         "usphone": "'kɑŋkrit",
         "ukphone": "'kɑːŋkriːt"
@@ -1585,7 +1585,7 @@
     {
         "name": "steel",
         "trans": [
-            "钢"
+            "n. 钢"
         ],
         "usphone": "stil",
         "ukphone": "stiːl"
@@ -1593,7 +1593,7 @@
     {
         "name": "wood",
         "trans": [
-            "木头"
+            "n. 木头"
         ],
         "usphone": "wʊd",
         "ukphone": "wʊd"
@@ -1625,7 +1625,7 @@
     {
         "name": "compression",
         "trans": [
-            "压缩"
+            "n. 压缩"
         ],
         "usphone": "kəm'prɛʃən",
         "ukphone": "kəm'preʃ(ə)n"
@@ -1633,7 +1633,7 @@
     {
         "name": "tension",
         "trans": [
-            "拉"
+            "n. 拉"
         ],
         "usphone": "'tɛnʃən",
         "ukphone": "'tenʃn"
@@ -1641,13 +1641,13 @@
     {
         "name": "bending",
         "trans": [
-            "弯"
+            "n. 弯"
         ]
     },
     {
         "name": "torsion",
         "trans": [
-            "扭"
+            "n. 扭"
         ],
         "usphone": "'tɔrʃən",
         "ukphone": "'tɔːʃ(ə)n"
@@ -1655,7 +1655,7 @@
     {
         "name": "shear",
         "trans": [
-            "剪 (shear wall) 剪力墙"
+            "n. 剪 (shear wall) 剪力墙"
         ],
         "usphone": "ʃɪr",
         "ukphone": "ʃɪr"
@@ -1669,7 +1669,7 @@
     {
         "name": "post",
         "trans": [
-            "柱子"
+            "n. 柱子"
         ],
         "usphone": "post",
         "ukphone": "pəʊst"
@@ -1677,7 +1677,7 @@
     {
         "name": "lintel",
         "trans": [
-            "梁"
+            "n. 梁"
         ],
         "usphone": "'lɪntl",
         "ukphone": "'lɪnt(ə)l"
@@ -1691,7 +1691,7 @@
     {
         "name": "vertical",
         "trans": [
-            "垂直的"
+            "adj. 垂直的"
         ],
         "usphone": "'vɝtɪkl",
         "ukphone": "'vɜːrtɪkl"
@@ -1699,7 +1699,7 @@
     {
         "name": "horizontal",
         "trans": [
-            "水平的"
+            "adj. 水平的"
         ],
         "usphone": "'hɔrə'zɑntl",
         "ukphone": "ˌhɔːrə'zɑːntl"
@@ -1707,7 +1707,7 @@
     {
         "name": "beam",
         "trans": [
-            "梁"
+            "n. 梁"
         ],
         "usphone": "bim",
         "ukphone": "biːm"
@@ -1721,13 +1721,13 @@
     {
         "name": "capitals",
         "trans": [
-            "柱头"
+            "n. 柱头"
         ]
     },
     {
         "name": "load",
         "trans": [
-            "荷载"
+            "n. 荷载"
         ],
         "usphone": "lod",
         "ukphone": "loud"
@@ -1735,7 +1735,7 @@
     {
         "name": "truss",
         "trans": [
-            "桁架"
+            "n. 桁架"
         ],
         "usphone": "trʌs",
         "ukphone": "trʌs"
@@ -1761,7 +1761,7 @@
     {
         "name": "arch",
         "trans": [
-            "券"
+            "n. 券"
         ],
         "usphone": "ɑrtʃ",
         "ukphone": "ɑːtʃ"
@@ -1769,7 +1769,7 @@
     {
         "name": "vault",
         "trans": [
-            "拱顶"
+            "n. 拱顶"
         ],
         "usphone": "vɔlt",
         "ukphone": "vɔːlt"
@@ -1783,7 +1783,7 @@
     {
         "name": "dome",
         "trans": [
-            "穹顶"
+            "n. 穹顶"
         ],
         "usphone": "dom",
         "ukphone": "dəʊm"
@@ -1803,7 +1803,7 @@
     {
         "name": "geothermal",
         "trans": [
-            "地热的"
+            "adj. 地热的"
         ],
         "usphone": ",dʒio'θɝml",
         "ukphone": "dʒiːə(ʊ)'θɜːm(ə)l"
@@ -1811,7 +1811,7 @@
     {
         "name": "plumbing",
         "trans": [
-            "管道工程"
+            "n. 管道工程"
         ],
         "usphone": "ˈplʌmɪŋ",
         "ukphone": "ˈplʌmɪŋ"
@@ -1825,7 +1825,7 @@
     {
         "name": "sewage",
         "trans": [
-            "污水"
+            "n. 污水"
         ],
         "usphone": "'sʊɪdʒ",
         "ukphone": "'suːɪdʒ"
@@ -1846,7 +1846,7 @@
     {
         "name": "temperature",
         "trans": [
-            "温度"
+            "n. 温度"
         ],
         "usphone": "ˈtemprətʃʊər; tɛmpɚ-ˌtʃʊr",
         "ukphone": "temprətʃə(r)"
@@ -1854,7 +1854,7 @@
     {
         "name": "humidity",
         "trans": [
-            "湿度"
+            "n. 湿度"
         ],
         "usphone": "hju'mɪdəti",
         "ukphone": "hjuː'mɪdəti"
@@ -1874,7 +1874,7 @@
     {
         "name": "ventilate",
         "trans": [
-            "通风"
+            "vt. 通风"
         ],
         "usphone": "'vɛntɪlet",
         "ukphone": "'ventɪleɪt"
@@ -1882,7 +1882,7 @@
     {
         "name": "interior",
         "trans": [
-            "室内"
+            "n. 室内"
         ],
         "usphone": "ɪn'tɪrɪɚ",
         "ukphone": "ɪn'tɪriər"
@@ -1890,7 +1890,7 @@
     {
         "name": "exterior",
         "trans": [
-            "室外"
+            "n. 室外"
         ],
         "usphone": "ɪk'stɪrɪɚ",
         "ukphone": "ɪk'stɪriər"
@@ -1982,7 +1982,7 @@
     {
         "name": "elevator",
         "trans": [
-            "电梯"
+            "n. 电梯"
         ],
         "usphone": "'ɛlɪvetɚ",
         "ukphone": "'elɪveɪtə"
@@ -1990,7 +1990,7 @@
     {
         "name": "pagoda",
         "trans": [
-            "宝塔"
+            "n. 宝塔"
         ],
         "usphone": "pə'ɡodə",
         "ukphone": "pə'gəʊdə"
@@ -1998,7 +1998,7 @@
     {
         "name": "escalator",
         "trans": [
-            "自动扶梯"
+            "n. 自动扶梯"
         ],
         "usphone": "'ɛskə'letɚ",
         "ukphone": "'eskəleɪtə"
@@ -2006,7 +2006,7 @@
     {
         "name": "horticultural",
         "trans": [
-            "园艺"
+            "adj. 园艺"
         ],
         "usphone": ",hɔrtɪ'kʌltʃərəl",
         "ukphone": ",hɔːtɪ'kʌltʃərəl"
@@ -2014,7 +2014,7 @@
     {
         "name": "orchard",
         "trans": [
-            "果园"
+            "n. 果园"
         ],
         "usphone": "'ɔrtʃɚd",
         "ukphone": "'ɔːtʃəd"
@@ -2022,7 +2022,7 @@
     {
         "name": "lodge",
         "trans": [
-            "乡间小屋"
+            "n. 乡间小屋"
         ],
         "usphone": "lɑdʒ",
         "ukphone": "lɑːdʒ"
@@ -2030,7 +2030,7 @@
     {
         "name": "term",
         "trans": [
-            "术语"
+            "n. 术语"
         ],
         "usphone": "tɝm",
         "ukphone": "tɜːm"
@@ -2038,7 +2038,7 @@
     {
         "name": "client",
         "trans": [
-            "客户"
+            "n. 客户"
         ],
         "usphone": "'klaɪənt",
         "ukphone": "'klaɪənt"
@@ -2058,7 +2058,7 @@
     {
         "name": "sewage",
         "trans": [
-            "下水道"
+            "n. 下水道"
         ],
         "usphone": "'sʊɪdʒ",
         "ukphone": "'suːɪdʒ"
@@ -2066,7 +2066,7 @@
     {
         "name": "cloister",
         "trans": [
-            "修道院回廊"
+            "n. 修道院回廊"
         ],
         "usphone": "'klɔɪstɚ",
         "ukphone": "'klɒɪstə"
@@ -2086,13 +2086,13 @@
     {
         "name": "allee",
         "trans": [
-            "林荫小径"
+            "n. 林荫小径"
         ]
     },
     {
         "name": "alley",
         "trans": [
-            "小巷"
+            "n. 小巷"
         ],
         "usphone": "'æli",
         "ukphone": "'æli"
@@ -2100,7 +2100,7 @@
     {
         "name": "orchard",
         "trans": [
-            "果园"
+            "n. 果园"
         ],
         "usphone": "'ɔrtʃɚd",
         "ukphone": "'ɔːtʃəd"
@@ -2108,13 +2108,13 @@
     {
         "name": "bosque",
         "trans": [
-            "树丛"
+            "n. 树丛"
         ]
     },
     {
         "name": "trail",
         "trans": [
-            "足迹"
+            "n. 足迹"
         ],
         "usphone": "trel",
         "ukphone": "treɪl"
@@ -2134,7 +2134,7 @@
     {
         "name": "courtyard",
         "trans": [
-            "庭院"
+            "n. 庭院"
         ],
         "usphone": "'kɔrtjɑrd",
         "ukphone": "'kɔːtjɑːd"
@@ -2142,7 +2142,7 @@
     {
         "name": "runoff",
         "trans": [
-            "径流"
+            "n. 径流"
         ],
         "usphone": "'rʌnɔf",
         "ukphone": "'rʌnɒf"
@@ -2150,7 +2150,7 @@
     {
         "name": "marsh",
         "trans": [
-            "湿地"
+            "n. 湿地"
         ],
         "usphone": "mɑrʃ",
         "ukphone": "mɑːrʃ"
@@ -2158,7 +2158,7 @@
     {
         "name": "memorial",
         "trans": [
-            "纪念碑"
+            "n. 纪念碑"
         ],
         "usphone": "mə'morɪəl",
         "ukphone": "mə'mɔːrɪəl"
@@ -2166,7 +2166,7 @@
     {
         "name": "axis",
         "trans": [
-            "市政轴线"
+            "n. 市政轴线"
         ],
         "usphone": "'æksɪs",
         "ukphone": "'æksɪs"
@@ -2174,7 +2174,7 @@
     {
         "name": "renovate",
         "trans": [
-            "更新"
+            "vt. 更新"
         ],
         "usphone": "'rɛnəvet",
         "ukphone": "'renəveɪt"
@@ -2188,7 +2188,7 @@
     {
         "name": "drainage",
         "trans": [
-            "排水"
+            "n. 排水"
         ],
         "usphone": "'drenɪdʒ",
         "ukphone": "'dreɪnɪdʒ"
@@ -2202,7 +2202,7 @@
     {
         "name": "acre",
         "trans": [
-            "英亩"
+            "n. 英亩"
         ],
         "usphone": "'ekɚ",
         "ukphone": "'eɪkə"
@@ -2210,7 +2210,7 @@
     {
         "name": "restored",
         "trans": [
-            "恢复修复"
+            "v. 恢复修复"
         ],
         "usphone": "ri'stɔ:d",
         "ukphone": "rɪ'stɔːrd"
@@ -2224,7 +2224,7 @@
     {
         "name": "linear",
         "trans": [
-            "线性"
+            "adj. 线性"
         ],
         "usphone": "'lɪnɪɚ",
         "ukphone": "'lɪniər"
@@ -2244,7 +2244,7 @@
     {
         "name": "drainage",
         "trans": [
-            "排水"
+            "n. 排水"
         ],
         "usphone": "'drenɪdʒ",
         "ukphone": "'dreɪnɪdʒ"
@@ -2264,7 +2264,7 @@
     {
         "name": "topography",
         "trans": [
-            "地势"
+            "n. 地势"
         ],
         "usphone": "tə'pɑgrəfi",
         "ukphone": "tə'pɑːgrəfi"
@@ -2278,7 +2278,7 @@
     {
         "name": "integrate",
         "trans": [
-            "整合"
+            "v. 整合"
         ],
         "usphone": "'ɪntɪɡret",
         "ukphone": "'ɪntɪgreɪt"
@@ -2286,7 +2286,7 @@
     {
         "name": "layout",
         "trans": [
-            "布局"
+            "n. 布局"
         ],
         "usphone": "'leaʊt",
         "ukphone": "'leɪaut"
@@ -2294,7 +2294,7 @@
     {
         "name": "enclose",
         "trans": [
-            "围合"
+            "v. 围合"
         ],
         "usphone": "ɪn'kloz",
         "ukphone": "ɪn'klouz"
@@ -2302,7 +2302,7 @@
     {
         "name": "shelter",
         "trans": [
-            "庇护所"
+            "n. 庇护所"
         ],
         "usphone": "'ʃɛltɚ",
         "ukphone": "'ʃeltər"
@@ -2310,7 +2310,7 @@
     {
         "name": "circulation",
         "trans": [
-            "流线"
+            "n. 流线"
         ],
         "usphone": ",sɝkjə'leʃən",
         "ukphone": "sɜːkjʊ'leɪʃ(ə)n"
@@ -2318,7 +2318,7 @@
     {
         "name": "step",
         "trans": [
-            "踏步/台阶"
+            "n. 踏步/台阶"
         ],
         "usphone": "stɛp",
         "ukphone": "step"
@@ -2338,7 +2338,7 @@
     {
         "name": "arbor",
         "trans": [
-            "藤架"
+            "n. 藤架"
         ],
         "usphone": "'ɑrbɚ",
         "ukphone": "'ɑːbə"
@@ -2352,7 +2352,7 @@
     {
         "name": "canopy",
         "trans": [
-            "雨棚 ，天棚"
+            "n. 雨棚 ，天棚"
         ],
         "usphone": "'kænəpi",
         "ukphone": "'kænəpi"
@@ -2372,13 +2372,13 @@
     {
         "name": "belvedere",
         "trans": [
-            "观景台"
+            "n. 观景台"
         ]
     },
     {
         "name": "contour",
         "trans": [
-            "等高线"
+            "n. 等高线"
         ],
         "usphone": "'kɑntʊr",
         "ukphone": "'kɑːntur"
@@ -2386,7 +2386,7 @@
     {
         "name": "boulevard",
         "trans": [
-            "林荫大道"
+            "n. 林荫大道"
         ],
         "usphone": "ˈbʊləˌvɑrd",
         "ukphone": "'buːləvɑːd"
@@ -2406,7 +2406,7 @@
     {
         "name": "concrete",
         "trans": [
-            "混凝土"
+            "n. 混凝土"
         ],
         "usphone": "'kɑŋkrit",
         "ukphone": "'kɑːŋkriːt"
@@ -2414,7 +2414,7 @@
     {
         "name": "deflection",
         "trans": [
-            "偏斜"
+            "n. 偏斜"
         ],
         "usphone": "dɪ'flɛkʃən",
         "ukphone": "dɪ'flekʃ(ə)n"
@@ -2434,7 +2434,7 @@
     {
         "name": "estimator",
         "trans": [
-            "估算师"
+            "n. 估算师"
         ]
     },
     {
@@ -2446,19 +2446,19 @@
     {
         "name": "firmitas",
         "trans": [
-            "坚固"
+            "n. 坚固"
         ]
     },
     {
         "name": "venustas",
         "trans": [
-            "美观"
+            "n. 美观"
         ]
     },
     {
         "name": "commodity",
         "trans": [
-            "有益 ，适用，有价值"
+            "n. 有益 ，适用，有价值"
         ],
         "usphone": "kə'mɑdəti",
         "ukphone": "kə'mɑːdəti"
@@ -2466,7 +2466,7 @@
     {
         "name": "firmness",
         "trans": [
-            "坚固"
+            "n. 坚固"
         ],
         "usphone": "'fɝmnɪs",
         "ukphone": "'fɜ:mnɪs"
@@ -2474,7 +2474,7 @@
     {
         "name": "delight",
         "trans": [
-            "使 ...快乐，乐趣"
+            "v. 使 ...快乐；n. 乐趣"
         ],
         "usphone": "dɪ'laɪt",
         "ukphone": "dɪ'laɪt"
@@ -2488,7 +2488,7 @@
     {
         "name": "programming",
         "trans": [
-            "编制任务书"
+            "n. 编制任务书"
         ],
         "usphone": "'proɡræmɪŋ",
         "ukphone": "'prəugræmiŋ"
@@ -2496,7 +2496,7 @@
     {
         "name": "research",
         "trans": [
-            "研究"
+            "n. & v. 研究"
         ],
         "usphone": "'risɝtʃ",
         "ukphone": "rɪ'sɜːtʃ; 'riːsɜːtʃ"
@@ -2534,7 +2534,7 @@
     {
         "name": "construction",
         "trans": [
-            "建设"
+            "n. 建设"
         ],
         "usphone": "kən'strʌkʃən",
         "ukphone": "kən'strʌkʃn"
@@ -2560,7 +2560,7 @@
     {
         "name": "interaction",
         "trans": [
-            "互动 ，交流"
+            "n. 互动 ，交流"
         ],
         "usphone": "ˌɪntərˈækʃən",
         "ukphone": "ˌɪntəˈrækʃən"
@@ -2574,7 +2574,7 @@
     {
         "name": "isometric",
         "trans": [
-            "正等测"
+            "n. 正等测"
         ],
         "usphone": "ˌaɪsəˈmetrɪk",
         "ukphone": "ˌaɪsəˈmetrɪk"
@@ -2588,7 +2588,7 @@
     {
         "name": "elevation",
         "trans": [
-            "立面图"
+            "n. 立面图"
         ],
         "usphone": ",ɛlɪ'veʃən",
         "ukphone": ",elɪ'veɪʃ(ə)n"
@@ -2602,7 +2602,7 @@
     {
         "name": "section",
         "trans": [
-            "剖面图"
+            "n. 剖面图"
         ],
         "usphone": "'sɛkʃən",
         "ukphone": "'sekʃn"
@@ -2634,7 +2634,7 @@
     {
         "name": "position",
         "trans": [
-            "位置"
+            "n. 位置"
         ],
         "usphone": "pə'zɪʃən",
         "ukphone": "pə'zɪʃn"
@@ -2642,7 +2642,7 @@
     {
         "name": "motion",
         "trans": [
-            "移动"
+            "n. 移动"
         ],
         "usphone": "'moʃən",
         "ukphone": "'mouʃn"
@@ -2650,7 +2650,7 @@
     {
         "name": "width",
         "trans": [
-            "宽度 (具体)"
+            "n. 宽度 (具体)"
         ],
         "usphone": "wɪdθ",
         "ukphone": "wɪtθ; wɪdθ"
@@ -2704,7 +2704,7 @@
     {
         "name": "intersection",
         "trans": [
-            "交叉口 ，十字路口"
+            "n. 交叉口 ，十字路口"
         ],
         "usphone": ",ɪntɚ'sɛkʃən",
         "ukphone": "ˌɪntər'sekʃn"
@@ -2712,7 +2712,7 @@
     {
         "name": "static",
         "trans": [
-            "静态的"
+            "adj. 静态的"
         ],
         "usphone": "'stætɪk",
         "ukphone": "'stætɪk"
@@ -2720,7 +2720,7 @@
     {
         "name": "tension",
         "trans": [
-            "张力"
+            "n. 张力"
         ],
         "usphone": "'tɛnʃən",
         "ukphone": "'tenʃn"
@@ -2728,7 +2728,7 @@
     {
         "name": "array",
         "trans": [
-            "阵列"
+            "n. 阵列"
         ],
         "usphone": "ə're",
         "ukphone": "ə'reɪ"
@@ -2736,7 +2736,7 @@
     {
         "name": "straight",
         "trans": [
-            "直的"
+            "adj. 直的"
         ],
         "usphone": "stret",
         "ukphone": "streɪt"
@@ -2744,7 +2744,7 @@
     {
         "name": "curved",
         "trans": [
-            "弯曲的"
+            "adj. 弯曲的"
         ],
         "usphone": "kɜːrvd",
         "ukphone": "kɜːvd"
@@ -2752,7 +2752,7 @@
     {
         "name": "bent",
         "trans": [
-            "弯曲的"
+            "adj. 弯曲的"
         ],
         "usphone": "bɛnt",
         "ukphone": "bent"
@@ -2760,7 +2760,7 @@
     {
         "name": "irregular",
         "trans": [
-            "不规则的"
+            "adj. 不规则的"
         ],
         "usphone": "ɪ'rɛɡjəlɚ",
         "ukphone": "ɪ'regjələr"
@@ -2768,13 +2768,13 @@
     {
         "name": "horizontally",
         "trans": [
-            "水平地"
+            "adv. 水平地"
         ]
     },
     {
         "name": "vertically",
         "trans": [
-            "竖直地"
+            "adv. 竖直地"
         ],
         "usphone": "'vɝtɪkli",
         "ukphone": "'və:tikəli"
@@ -2782,7 +2782,7 @@
     {
         "name": "perpendicular",
         "trans": [
-            "垂直的"
+            "adj. 垂直的"
         ],
         "usphone": "'pɝpən'dɪkjəlɚ",
         "ukphone": "ˌpɜːrpən'dɪkjələr"
@@ -2790,7 +2790,7 @@
     {
         "name": "triangle",
         "trans": [
-            "三角形"
+            "n. 三角形"
         ],
         "usphone": "'traɪæŋɡl",
         "ukphone": "'traɪæŋgl"
@@ -2798,7 +2798,7 @@
     {
         "name": "square",
         "trans": [
-            "正方形"
+            "n. 正方形"
         ],
         "usphone": "skwɛr",
         "ukphone": "skweə"
@@ -2806,7 +2806,7 @@
     {
         "name": "circle",
         "trans": [
-            "圆形"
+            "n. 圆形"
         ],
         "usphone": "'sɝkl",
         "ukphone": "'sɜːk(ə)l"
@@ -2814,7 +2814,7 @@
     {
         "name": "cube",
         "trans": [
-            "立方"
+            "n. 立方"
         ],
         "usphone": "kjʊb",
         "ukphone": "kjuːb"
@@ -2822,7 +2822,7 @@
     {
         "name": "cylinder",
         "trans": [
-            "圆柱"
+            "n. 圆柱"
         ],
         "usphone": "'sɪlɪndɚ",
         "ukphone": "'sɪlɪndər"
@@ -2830,7 +2830,7 @@
     {
         "name": "sphere",
         "trans": [
-            "圆球"
+            "n. 圆球"
         ],
         "usphone": "sfɪr",
         "ukphone": "sfɪr"
@@ -2838,7 +2838,7 @@
     {
         "name": "hemisphere",
         "trans": [
-            "半球"
+            "n. 半球"
         ],
         "usphone": "'hɛmɪsfɪr",
         "ukphone": "'hemɪsfɪr"
@@ -2846,7 +2846,7 @@
     {
         "name": "cone",
         "trans": [
-            "圆锥"
+            "n. 圆锥"
         ],
         "usphone": "kon",
         "ukphone": "kəʊn"
@@ -2854,7 +2854,7 @@
     {
         "name": "pyramid",
         "trans": [
-            "金字塔"
+            "n. 金字塔"
         ],
         "usphone": "'pɪrəmɪd",
         "ukphone": "'pɪrəmɪd"
@@ -2862,7 +2862,7 @@
     {
         "name": "texture",
         "trans": [
-            "纹理质地"
+            "n. 纹理质地"
         ],
         "usphone": "'tɛkstʃɚ",
         "ukphone": "'tekstʃər"
@@ -2870,7 +2870,7 @@
     {
         "name": "orientation",
         "trans": [
-            "方向"
+            "n. 方向"
         ],
         "usphone": "orɪɛn'teʃən",
         "ukphone": "ˌɔːriən'teɪʃn"
@@ -2884,7 +2884,7 @@
     {
         "name": "axis",
         "trans": [
-            "轴线"
+            "n. 轴线"
         ],
         "usphone": "'æksɪs",
         "ukphone": "'æksɪs"
@@ -2904,7 +2904,7 @@
     {
         "name": "perspective",
         "trans": [
-            "透视图"
+            "n. 透视图"
         ],
         "usphone": "pɚ'spɛktɪv",
         "ukphone": "pər'spektɪv"
@@ -2930,7 +2930,7 @@
     {
         "name": "balance",
         "trans": [
-            "平衡"
+            "n. & v. 平衡"
         ],
         "usphone": "'bæləns",
         "ukphone": "'bæləns"
@@ -2938,7 +2938,7 @@
     {
         "name": "symmetry",
         "trans": [
-            "对称"
+            "n. 对称"
         ],
         "usphone": "'sɪmətri",
         "ukphone": "'sɪmətri"
@@ -2952,7 +2952,7 @@
     {
         "name": "asymmetry",
         "trans": [
-            "不对称"
+            "n. 不对称"
         ],
         "usphone": "e'sɪmɪtri",
         "ukphone": "ˌ3ɪ'sɪmətri"
@@ -2960,7 +2960,7 @@
     {
         "name": "hierarchy",
         "trans": [
-            "层级"
+            "n. 层级"
         ],
         "usphone": "'haɪərɑrki",
         "ukphone": "'haɪərɑːrki"
@@ -2968,7 +2968,7 @@
     {
         "name": "repetition",
         "trans": [
-            "重复"
+            "n. 重复"
         ],
         "usphone": "'rɛpə'tɪʃən",
         "ukphone": "ˌrepə'tɪʃn"
@@ -2976,7 +2976,7 @@
     {
         "name": "rhythm",
         "trans": [
-            "韵律"
+            "n. 韵律"
         ],
         "usphone": "'rɪðəm",
         "ukphone": "'rɪðəm"
@@ -2984,7 +2984,7 @@
     {
         "name": "bay",
         "trans": [
-            "开间"
+            "n. 开间"
         ],
         "usphone": "be",
         "ukphone": "beɪ"
@@ -2992,7 +2992,7 @@
     {
         "name": "layering",
         "trans": [
-            "分层"
+            "n. 分层"
         ],
         "usphone": "ˈleərɪŋ",
         "ukphone": "ˈleɪərɪŋ"
@@ -3000,7 +3000,7 @@
     {
         "name": "reinforce",
         "trans": [
-            "加强"
+            "v. 加强"
         ],
         "usphone": ",riɪn'fɔrs",
         "ukphone": "ˌriːɪn'fɔːrs"
@@ -3008,7 +3008,7 @@
     {
         "name": "hallway",
         "trans": [
-            "走廊"
+            "n. 走廊"
         ],
         "usphone": "'hɔlwe",
         "ukphone": "'hɔːlweɪ"
@@ -3016,7 +3016,7 @@
     {
         "name": "form",
         "trans": [
-            "形式"
+            "n. 形式"
         ],
         "usphone": "fɔrm",
         "ukphone": "fɔːm"
@@ -3024,7 +3024,7 @@
     {
         "name": "orientation",
         "trans": [
-            "方向"
+            "n. 方向"
         ],
         "usphone": "orɪɛn'teʃən",
         "ukphone": "ˌɔːriən'teɪʃn"
@@ -3032,7 +3032,7 @@
     {
         "name": "circulation",
         "trans": [
-            "流通"
+            "n. 流通"
         ],
         "usphone": ",sɝkjə'leʃən",
         "ukphone": "sɜːkjʊ'leɪʃ(ə)n"
@@ -3040,7 +3040,7 @@
     {
         "name": "linear",
         "trans": [
-            "直线的"
+            "adj. 直线的"
         ],
         "usphone": "'lɪnɪɚ",
         "ukphone": "'lɪniər"
@@ -3048,7 +3048,7 @@
     {
         "name": "topography",
         "trans": [
-            "地形学"
+            "n. 地形学"
         ],
         "usphone": "tə'pɑgrəfi",
         "ukphone": "tə'pɑːgrəfi"
@@ -3056,7 +3056,7 @@
     {
         "name": "slope",
         "trans": [
-            "斜坡"
+            "n. 斜坡"
         ],
         "usphone": "slop",
         "ukphone": "sloup"
@@ -3064,13 +3064,13 @@
     {
         "name": "demolition",
         "trans": [
-            "拆除"
+            "n. 拆除"
         ]
     },
     {
         "name": "proportion",
         "trans": [
-            "比例"
+            "n. 比例"
         ],
         "usphone": "prə'pɔrʃən",
         "ukphone": "prə'pɔːrʃn"
@@ -3078,7 +3078,7 @@
     {
         "name": "deconstruction",
         "trans": [
-            "解构"
+            "n. 解构"
         ],
         "usphone": "ˌdikənˈstrʌkʃən",
         "ukphone": "ˌdi:kən'strʌkʃən"
@@ -3086,7 +3086,7 @@
     {
         "name": "postmodern",
         "trans": [
-            "后现代主义"
+            "adj. 后现代主义"
         ],
         "usphone": ",post'mɑdɚn",
         "ukphone": "pəʊst'mɒdn"
@@ -3094,7 +3094,7 @@
     {
         "name": "appearance",
         "trans": [
-            "外貌"
+            "n. 外貌"
         ],
         "usphone": "ə'pɪrəns",
         "ukphone": "ə'pɪər(ə)ns"
@@ -3102,7 +3102,7 @@
     {
         "name": "proportioning",
         "trans": [
-            "使匀称"
+            "v. 使匀称"
         ]
     },
     {
@@ -3120,7 +3120,7 @@
     {
         "name": "lintel",
         "trans": [
-            "过梁"
+            "n. 过梁"
         ],
         "usphone": "'lɪntl",
         "ukphone": "'lɪnt(ə)l"
@@ -3128,7 +3128,7 @@
     {
         "name": "beam",
         "trans": [
-            "横梁"
+            "n. 横梁"
         ],
         "usphone": "bim",
         "ukphone": "biːm"
@@ -3142,7 +3142,7 @@
     {
         "name": "vernacular",
         "trans": [
-            "本地的"
+            "adj. 本地的"
         ],
         "usphone": "vɚ'nækjəlɚ",
         "ukphone": "və'nækjulə"
@@ -3150,7 +3150,7 @@
     {
         "name": "granite",
         "trans": [
-            "花岗岩"
+            "n. 花岗岩"
         ],
         "usphone": "'grænɪt",
         "ukphone": "'grænɪt"
@@ -3158,7 +3158,7 @@
     {
         "name": "limestone",
         "trans": [
-            "石灰岩"
+            "n. 石灰岩"
         ],
         "usphone": "'laɪmston",
         "ukphone": "'laɪmstoun"
@@ -3166,7 +3166,7 @@
     {
         "name": "mortar",
         "trans": [
-            "砂浆"
+            "n. 砂浆"
         ],
         "usphone": "'mɔrtɚ",
         "ukphone": "'mɔːtə"
@@ -3174,7 +3174,7 @@
     {
         "name": "arch",
         "trans": [
-            "券"
+            "n. 券"
         ],
         "usphone": "ɑrtʃ",
         "ukphone": "ɑːtʃ"
@@ -3182,7 +3182,7 @@
     {
         "name": "vault",
         "trans": [
-            "拱"
+            "n. 拱"
         ],
         "usphone": "vɔlt",
         "ukphone": "vɔːlt"
@@ -3196,7 +3196,7 @@
     {
         "name": "dome",
         "trans": [
-            "穹顶"
+            "n. 穹顶"
         ],
         "usphone": "dom",
         "ukphone": "dəʊm"
@@ -3210,7 +3210,7 @@
     {
         "name": "secular",
         "trans": [
-            "世俗的"
+            "adj. 世俗的"
         ],
         "usphone": "'sɛkjəlɚ",
         "ukphone": "'sekjələr"
@@ -3218,7 +3218,7 @@
     {
         "name": "castle",
         "trans": [
-            "城堡"
+            "n. 城堡"
         ],
         "usphone": "'kæsl",
         "ukphone": "'kɑːs(ə)l"
@@ -3226,7 +3226,7 @@
     {
         "name": "cable",
         "trans": [
-            "电缆"
+            "n. 电缆"
         ],
         "usphone": "'kebl",
         "ukphone": "'keɪbl"
@@ -3234,7 +3234,7 @@
     {
         "name": "cathedral",
         "trans": [
-            "教堂"
+            "n. 教堂"
         ],
         "usphone": "kə'θidrəl",
         "ukphone": "kə'θiːdr(ə)l"
@@ -3242,7 +3242,7 @@
     {
         "name": "Renaissance",
         "trans": [
-            "文艺复兴"
+            "n. 文艺复兴"
         ],
         "usphone": "rɪˈneɪsns",
         "ukphone": "rɪˈneɪsns"
@@ -3250,7 +3250,7 @@
     {
         "name": "baroque",
         "trans": [
-            "巴洛克风格"
+            "n. 巴洛克风格"
         ],
         "usphone": "bəˈroʊk",
         "ukphone": "bəˈrɒk"
@@ -3258,13 +3258,13 @@
     {
         "name": "Neo-Classicism",
         "trans": [
-            "新古典主义"
+            "n. 新古典主义"
         ]
     },
     {
         "name": "prefabricated",
         "trans": [
-            "预制的"
+            "adj. 预制的"
         ],
         "usphone": ",pri'fæbrɪketɪd",
         "ukphone": "ˌpriː'fæbrɪkeɪtɪd"
@@ -3272,7 +3272,7 @@
     {
         "name": "parameter",
         "trans": [
-            "参数"
+            "n. 参数"
         ],
         "usphone": "pə'ræmɪtɚ",
         "ukphone": "pə'ræmɪtər"
@@ -3280,7 +3280,7 @@
     {
         "name": "axis",
         "trans": [
-            "轴线"
+            "n. 轴线"
         ],
         "usphone": "'æksɪs",
         "ukphone": "'æksɪs"
@@ -3288,7 +3288,7 @@
     {
         "name": "courtyard",
         "trans": [
-            "庭院"
+            "n. 庭院"
         ],
         "usphone": "'kɔrtjɑrd",
         "ukphone": "'kɔːtjɑːd"
@@ -3296,7 +3296,7 @@
     {
         "name": "hierarchy",
         "trans": [
-            "等级"
+            "n. 等级"
         ],
         "usphone": "'haɪərɑrki",
         "ukphone": "'haɪərɑːrki"
@@ -3310,7 +3310,7 @@
     {
         "name": "pavilion",
         "trans": [
-            "亭"
+            "n. 亭"
         ],
         "usphone": "pə'vɪlɪən",
         "ukphone": "pə'vɪljən"
@@ -3318,7 +3318,7 @@
     {
         "name": "pagoda",
         "trans": [
-            "塔"
+            "n. 塔"
         ],
         "usphone": "pə'ɡodə",
         "ukphone": "pə'gəʊdə"
@@ -3326,7 +3326,7 @@
     {
         "name": "scale",
         "trans": [
-            "规模"
+            "n. 规模"
         ],
         "usphone": "skel",
         "ukphone": "skeɪl"
@@ -3346,7 +3346,7 @@
     {
         "name": "secular",
         "trans": [
-            "世俗的"
+            "adj. 世俗的"
         ],
         "usphone": "'sɛkjəlɚ",
         "ukphone": "'sekjələr"
@@ -3354,7 +3354,7 @@
     {
         "name": "pavilion",
         "trans": [
-            "亭"
+            "n. 亭"
         ],
         "usphone": "pə'vɪlɪən",
         "ukphone": "pə'vɪljən"
@@ -3362,7 +3362,7 @@
     {
         "name": "square",
         "trans": [
-            "正方形"
+            "n. 正方形"
         ],
         "usphone": "skwɛr",
         "ukphone": "skweə"
@@ -3370,7 +3370,7 @@
     {
         "name": "triangle",
         "trans": [
-            "三角形"
+            "n. 三角形"
         ],
         "usphone": "'traɪæŋɡl",
         "ukphone": "'traɪæŋgl"
@@ -3378,7 +3378,7 @@
     {
         "name": "column",
         "trans": [
-            "圆柱"
+            "n. 圆柱"
         ],
         "usphone": "'kɑləm",
         "ukphone": "'kɑːləm"
@@ -3386,7 +3386,7 @@
     {
         "name": "waterfront",
         "trans": [
-            "滨水区"
+            "n. 滨水区"
         ],
         "usphone": "'wɔtɚfrʌnt",
         "ukphone": "'wɔːtəfrʌnt"
@@ -3394,7 +3394,7 @@
     {
         "name": "kiosk",
         "trans": [
-            "凉亭"
+            "n. 凉亭"
         ],
         "usphone": "'kiɑsk",
         "ukphone": "'kiːɒsk"
@@ -3408,7 +3408,7 @@
     {
         "name": "elevated",
         "trans": [
-            "抬高的"
+            "adj. 抬高的"
         ],
         "usphone": "'ɛlɪvetɪd",
         "ukphone": "'eliveitid"
@@ -3416,13 +3416,13 @@
     {
         "name": "belvedere",
         "trans": [
-            "观景台"
+            "n. 观景台"
         ]
     },
     {
         "name": "ruin",
         "trans": [
-            "遗迹"
+            "n. 遗迹"
         ],
         "usphone": "'ruɪn",
         "ukphone": "'ruːɪn"
@@ -3448,7 +3448,7 @@
     {
         "name": "handrail",
         "trans": [
-            "扶手/栏杆"
+            "n. 扶手/栏杆"
         ],
         "usphone": "ˈhændreɪl",
         "ukphone": "ˈhændreɪl"
@@ -3456,7 +3456,7 @@
     {
         "name": "railing",
         "trans": [
-            "扶手/栏杆"
+            "n. 扶手/栏杆"
         ],
         "usphone": "ˈreɪlɪŋ",
         "ukphone": "ˈreɪlɪŋ"
@@ -3470,7 +3470,7 @@
     {
         "name": "pagoda",
         "trans": [
-            "宝塔"
+            "n. 宝塔"
         ],
         "usphone": "pə'ɡodə",
         "ukphone": "pə'gəʊdə"
@@ -3478,7 +3478,7 @@
     {
         "name": "metaphor",
         "trans": [
-            "暗喻"
+            "n. 暗喻"
         ],
         "usphone": "'mɛtəfɚ",
         "ukphone": "'metəfər"
@@ -3486,7 +3486,7 @@
     {
         "name": "cottage",
         "trans": [
-            "小别墅"
+            "n. 小别墅"
         ],
         "usphone": "'kɑtɪdʒ",
         "ukphone": "'kɒtɪdʒ"
@@ -3494,7 +3494,7 @@
     {
         "name": "intimacy",
         "trans": [
-            "隐私"
+            "n. 隐私"
         ],
         "usphone": "'ɪntɪməsi",
         "ukphone": "'ɪntɪməsɪ"
@@ -3502,7 +3502,7 @@
     {
         "name": "permeable",
         "trans": [
-            "有渗透性的"
+            "adj. 有渗透性的"
         ],
         "usphone": "'pɝmɪəbl",
         "ukphone": "'pɜːmɪəb(ə)l"
@@ -3510,7 +3510,7 @@
     {
         "name": "explicit",
         "trans": [
-            "明确的"
+            "adj. 明确的"
         ],
         "usphone": "ɪk'splɪsɪt",
         "ukphone": "ɪk'splɪsɪt"
@@ -3518,7 +3518,7 @@
     {
         "name": "realm",
         "trans": [
-            "领域"
+            "n. 领域"
         ],
         "usphone": "rɛlm",
         "ukphone": "relm"
@@ -3526,7 +3526,7 @@
     {
         "name": "adjacent",
         "trans": [
-            "邻近的"
+            "adj. 邻近的"
         ],
         "usphone": "ə'dʒesnt",
         "ukphone": "ə'dʒeɪsnt"
@@ -3534,7 +3534,7 @@
     {
         "name": "sidewalk",
         "trans": [
-            "人行道"
+            "n. 人行道"
         ],
         "usphone": "'saɪdwɔk",
         "ukphone": "'saɪdwɔːk"
@@ -3542,7 +3542,7 @@
     {
         "name": "awning",
         "trans": [
-            "遮阳棚"
+            "n. 遮阳棚"
         ],
         "usphone": "'ɔnɪŋ",
         "ukphone": "'ɔːnɪŋ"
@@ -3550,7 +3550,7 @@
     {
         "name": "trellis",
         "trans": [
-            "植物棚架"
+            "n. 植物棚架"
         ]
     },
     {
@@ -3562,7 +3562,7 @@
     {
         "name": "client",
         "trans": [
-            "客户"
+            "n. 客户"
         ],
         "usphone": "'klaɪənt",
         "ukphone": "'klaɪənt"
@@ -3570,7 +3570,7 @@
     {
         "name": "mortar",
         "trans": [
-            "灰浆"
+            "n. 灰浆"
         ],
         "usphone": "'mɔrtɚ",
         "ukphone": "'mɔːtə"
@@ -3590,7 +3590,7 @@
     {
         "name": "pedestrian",
         "trans": [
-            "行人"
+            "n. 行人"
         ],
         "usphone": "pə'dɛstrɪən",
         "ukphone": "pə'destriən"
@@ -3598,7 +3598,7 @@
     {
         "name": "kiosk",
         "trans": [
-            "公用电话亭"
+            "n. 公用电话亭"
         ],
         "usphone": "'kiɑsk",
         "ukphone": "'kiːɒsk"
@@ -3606,7 +3606,7 @@
     {
         "name": "linger",
         "trans": [
-            "徘徊"
+            "vi. 徘徊"
         ],
         "usphone": "'lɪŋɡɚ",
         "ukphone": "'lɪŋgər"
@@ -3614,7 +3614,7 @@
     {
         "name": "permeable",
         "trans": [
-            "有渗透性"
+            "adj. 有渗透性"
         ],
         "usphone": "'pɝmɪəbl",
         "ukphone": "'pɜːmɪəb(ə)l"
@@ -3622,7 +3622,7 @@
     {
         "name": "retrofit",
         "trans": [
-            "翻新"
+            "vt. 翻新"
         ],
         "usphone": "'rɛtrofɪt",
         "ukphone": "'retrəʊfɪt"
@@ -3630,13 +3630,13 @@
     {
         "name": "townhouse",
         "trans": [
-            "联排住宅"
+            "n. 联排住宅"
         ]
     },
     {
         "name": "context",
         "trans": [
-            "文脉"
+            "n. 文脉"
         ],
         "usphone": "'kɑntɛkst",
         "ukphone": "'kɑːntekst"
@@ -3644,7 +3644,7 @@
     {
         "name": "permeable",
         "trans": [
-            "渗透的"
+            "adj. 渗透的"
         ],
         "usphone": "'pɝmɪəbl",
         "ukphone": "'pɜːmɪəb(ə)l"
@@ -3652,13 +3652,13 @@
     {
         "name": "pedestrian-oriented",
         "trans": [
-            "以行人为导向"
+            "adj. 以行人为导向"
         ]
     },
     {
         "name": "blind",
         "trans": [
-            "百叶窗"
+            "n. 百叶窗"
         ],
         "usphone": "blaɪnd",
         "ukphone": "blaɪnd"
@@ -3666,7 +3666,7 @@
     {
         "name": "visibility",
         "trans": [
-            "可见性"
+            "n. 可见性"
         ],
         "usphone": "'vɪzə'bɪləti",
         "ukphone": "vɪzɪ'bɪlɪtɪ"
@@ -3686,13 +3686,13 @@
     {
         "name": "auto-oriented",
         "trans": [
-            "汽车导向的"
+            "adj. 汽车导向的"
         ]
     },
     {
         "name": "contextualism",
         "trans": [
-            "文脉主义"
+            "n. 文脉主义"
         ]
     },
     {
@@ -3704,7 +3704,7 @@
     {
         "name": "geometry",
         "trans": [
-            "几何学"
+            "n. 几何学"
         ],
         "usphone": "dʒɪ'ɑmətri",
         "ukphone": "dʒi'ɑːmətri"
@@ -3712,7 +3712,7 @@
     {
         "name": "dimension",
         "trans": [
-            "维度"
+            "n. 维度"
         ],
         "usphone": "dəˈmɛnʃən, daɪ-",
         "ukphone": "dɪ'menʃn"
@@ -3720,7 +3720,7 @@
     {
         "name": "pedestrian",
         "trans": [
-            "行人"
+            "n. 行人"
         ],
         "usphone": "pə'dɛstrɪən",
         "ukphone": "pə'destriən"
@@ -3728,7 +3728,7 @@
     {
         "name": "curb",
         "trans": [
-            "路边石"
+            "n. 路边石"
         ],
         "usphone": "",
         "ukphone": ""
@@ -3742,7 +3742,7 @@
     {
         "name": "block",
         "trans": [
-            "街区"
+            "n. 街区"
         ],
         "usphone": "blɑk",
         "ukphone": "blɑːk"
@@ -3756,13 +3756,13 @@
     {
         "name": "superblock",
         "trans": [
-            "超级街区"
+            "n. 超级街区"
         ]
     },
     {
         "name": "cul-de-sacs",
         "trans": [
-            "尽端路"
+            "n. 尽端路"
         ]
     },
     {
@@ -3774,7 +3774,7 @@
     {
         "name": "feet",
         "trans": [
-            "英尺"
+            "n. 英尺"
         ],
         "usphone": "fiːt",
         "ukphone": "fiːt"
@@ -3782,7 +3782,7 @@
     {
         "name": "intersection",
         "trans": [
-            "交叉口"
+            "n. 交叉口"
         ],
         "usphone": ",ɪntɚ'sɛkʃən",
         "ukphone": "ˌɪntər'sekʃn"
@@ -3790,7 +3790,7 @@
     {
         "name": "roundabout",
         "trans": [
-            "环岛"
+            "n. 环岛"
         ],
         "usphone": "'raʊndəbaʊt",
         "ukphone": "'raʊndəbaʊt"
@@ -3798,13 +3798,13 @@
     {
         "name": "crosswalk",
         "trans": [
-            "人行横道"
+            "n. 人行横道"
         ]
     },
     {
         "name": "inch",
         "trans": [
-            "英寸"
+            "n. 英寸"
         ],
         "usphone": "ɪntʃ",
         "ukphone": "ɪn(t)ʃ"
@@ -3812,7 +3812,7 @@
     {
         "name": "pavement",
         "trans": [
-            "铺装"
+            "n. 铺装"
         ],
         "usphone": "'pevmənt",
         "ukphone": "'peɪvm(ə)nt"
@@ -3838,7 +3838,7 @@
     {
         "name": "vehicle",
         "trans": [
-            "车辆"
+            "n. 车辆"
         ],
         "usphone": "ˈviəkəl",
         "ukphone": "'viːəkl"
@@ -3846,7 +3846,7 @@
     {
         "name": "buffer",
         "trans": [
-            "缓冲"
+            "vt. 缓冲"
         ],
         "usphone": "'bʌfɚ",
         "ukphone": "'bʌfə"
@@ -3854,13 +3854,13 @@
     {
         "name": "loading",
         "trans": [
-            "装货；装载"
+            "n. 装货；装载"
         ]
     },
     {
         "name": "steep",
         "trans": [
-            "陡峭的"
+            "adj. 陡峭的"
         ],
         "usphone": "stip",
         "ukphone": "stiːp"
@@ -3868,7 +3868,7 @@
     {
         "name": "topography",
         "trans": [
-            "地形"
+            "n. 地形"
         ],
         "usphone": "tə'pɑgrəfi",
         "ukphone": "tə'pɑːgrəfi"
@@ -3888,7 +3888,7 @@
     {
         "name": "ramp",
         "trans": [
-            "斜坡"
+            "n. 斜坡"
         ],
         "usphone": "ræmp",
         "ukphone": "ræmp"
@@ -3902,7 +3902,7 @@
     {
         "name": "porch",
         "trans": [
-            "门廊"
+            "n. 门廊"
         ],
         "usphone": "pɔrtʃ",
         "ukphone": "pɔːtʃ"
@@ -3916,7 +3916,7 @@
     {
         "name": "node",
         "trans": [
-            "节点"
+            "n. 节点"
         ],
         "usphone": "nod",
         "ukphone": "nəʊd"
@@ -3924,7 +3924,7 @@
     {
         "name": "stairwell",
         "trans": [
-            "楼梯间"
+            "n. 楼梯间"
         ],
         "usphone": "ˈsterwel",
         "ukphone": "ˈsteəwel"
@@ -3932,7 +3932,7 @@
     {
         "name": "code",
         "trans": [
-            "代码"
+            "n. 代码"
         ],
         "usphone": "kod",
         "ukphone": "koud"
@@ -3940,7 +3940,7 @@
     {
         "name": "adjacent",
         "trans": [
-            "邻近的"
+            "adj. 邻近的"
         ],
         "usphone": "ə'dʒesnt",
         "ukphone": "ə'dʒeɪsnt"
@@ -3984,7 +3984,7 @@
     {
         "name": "demolition",
         "trans": [
-            "拆除"
+            "n. 拆除"
         ],
         "usphone": ",dɛmə'lɪʃən; ,dimə'lɪʃən",
         "ukphone": "demə'lɪʃn"
@@ -3998,7 +3998,7 @@
     {
         "name": "recreation",
         "trans": [
-            "娱乐"
+            "n. 娱乐"
         ],
         "usphone": ",rɛkrɪ'eʃən",
         "ukphone": "ˌrekri'eɪʃn"
@@ -4006,7 +4006,7 @@
     {
         "name": "daylight",
         "trans": [
-            "日光"
+            "n. 日光"
         ],
         "usphone": "'delaɪt",
         "ukphone": "'deɪlaɪt"
@@ -4038,7 +4038,7 @@
     {
         "name": "recycling",
         "trans": [
-            "回收"
+            "n. 回收"
         ],
         "usphone": ",ri'saɪklɪŋ",
         "ukphone": "riː'saɪklɪŋ"
@@ -4052,7 +4052,7 @@
     {
         "name": "restoration",
         "trans": [
-            "修复"
+            "n. 修复"
         ],
         "usphone": "'rɛstə'reʃən",
         "ukphone": "ˌrestə'reɪʃn"
@@ -4066,7 +4066,7 @@
     {
         "name": "intimate",
         "trans": [
-            "私密性"
+            "adj. 私密性"
         ],
         "usphone": "ˈɪntəmɪt",
         "ukphone": "'ɪntɪmət"
@@ -4080,7 +4080,7 @@
     {
         "name": "interstate",
         "trans": [
-            "州际的"
+            "adj. 州际的"
         ],
         "usphone": "'ɪntɚstet",
         "ukphone": "'ɪntərsteɪt"
@@ -4106,19 +4106,19 @@
     {
         "name": "right-of-way",
         "trans": [
-            "路权"
+            "n. 路权"
         ]
     },
     {
         "name": "backfill",
         "trans": [
-            "回填"
+            "n. & v. 回填"
         ]
     },
     {
         "name": "insulation",
         "trans": [
-            "保温"
+            "n. 保温"
         ],
         "usphone": ",ɪnsə'leʃən",
         "ukphone": "ɪnsjʊ'leɪʃ(ə)n"
@@ -4126,7 +4126,7 @@
     {
         "name": "R-value",
         "trans": [
-            "热阻"
+            "n. 热阻"
         ]
     },
     {
@@ -4144,13 +4144,13 @@
     {
         "name": "regionalism",
         "trans": [
-            "地区主义"
+            "n. 地区主义"
         ]
     },
     {
         "name": "mild",
         "trans": [
-            "温和的"
+            "adj. 温和的"
         ],
         "usphone": "maɪld",
         "ukphone": "maɪld"
@@ -4158,7 +4158,7 @@
     {
         "name": "massive",
         "trans": [
-            "厚重的"
+            "adj. 厚重的"
         ],
         "usphone": "'mæsɪv",
         "ukphone": "'mæsɪv"
@@ -4178,7 +4178,7 @@
     {
         "name": "diffuse",
         "trans": [
-            "弥漫的"
+            "adj. 弥漫的"
         ],
         "usphone": "dɪ'fjus",
         "ukphone": "dɪ'fjuːz"
@@ -4186,7 +4186,7 @@
     {
         "name": "flat",
         "trans": [
-            "公寓"
+            "n. 公寓"
         ],
         "usphone": "flæt",
         "ukphone": "flæt"
@@ -4194,13 +4194,13 @@
     {
         "name": "clustered",
         "trans": [
-            "组团的"
+            "adj. 组团的"
         ]
     },
     {
         "name": "humid",
         "trans": [
-            "潮湿的"
+            "adj. 潮湿的"
         ],
         "usphone": "'hjumɪd",
         "ukphone": "'hjuːmɪd"
@@ -4220,7 +4220,7 @@
     {
         "name": "ventilation",
         "trans": [
-            "通风"
+            "n. 通风"
         ],
         "usphone": ",vɛntl'eʃən",
         "ukphone": "ˌventɪ'leɪʃn"
@@ -4234,7 +4234,7 @@
     {
         "name": "overhang",
         "trans": [
-            "悬挑"
+            "n. 悬挑"
         ],
         "usphone": ",ovɚ'hæŋ",
         "ukphone": "əʊvə'hæŋ"
@@ -4242,7 +4242,7 @@
     {
         "name": "shutter",
         "trans": [
-            "百叶窗"
+            "n. 百叶窗"
         ],
         "usphone": "'ʃʌtɚ",
         "ukphone": "'ʃʌtə"
@@ -4250,7 +4250,7 @@
     {
         "name": "ceiling",
         "trans": [
-            "天花板"
+            "n. 天花板"
         ],
         "usphone": "'silɪŋ",
         "ukphone": "'siːlɪŋ"
@@ -4296,7 +4296,7 @@
     {
         "name": "villa",
         "trans": [
-            "别墅"
+            "n. 别墅"
         ],
         "usphone": "'vɪlə",
         "ukphone": "'vɪlə"
@@ -4304,7 +4304,7 @@
     {
         "name": "conservatory",
         "trans": [
-            "温室暖房"
+            "n. 温室暖房"
         ],
         "usphone": "kən'sɝvətɔri",
         "ukphone": "kən'sɜːvət(ə)rɪ"
@@ -4312,7 +4312,7 @@
     {
         "name": "glazing",
         "trans": [
-            "玻璃"
+            "n. 玻璃"
         ]
     },
     {
@@ -4336,7 +4336,7 @@
     {
         "name": "cross-ventilation",
         "trans": [
-            "穿堂风"
+            "n. 穿堂风"
         ]
     },
     {
@@ -4360,7 +4360,7 @@
     {
         "name": "convection",
         "trans": [
-            "对流"
+            "n. 对流"
         ],
         "usphone": "kən'vɛkʃən",
         "ukphone": "kən'vekʃn"
@@ -4380,7 +4380,7 @@
     {
         "name": "coating",
         "trans": [
-            "涂层"
+            "n. 涂层"
         ],
         "usphone": "'kotɪŋ",
         "ukphone": "'kəʊtɪŋ"
@@ -4394,7 +4394,7 @@
     {
         "name": "awning",
         "trans": [
-            "遮阳棚"
+            "n. 遮阳棚"
         ],
         "usphone": "'ɔnɪŋ",
         "ukphone": "'ɔːnɪŋ"

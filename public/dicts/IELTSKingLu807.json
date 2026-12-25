@@ -66,7 +66,7 @@
     {
         "name": "fine",
         "trans": [
-            "adj.很好的;晴朗的;健康的[副]很好n.罚款v.罚款;"
+            "adj.很好的;晴朗的;健康的adv.很好n.罚款v.罚款;"
         ],
         "usphone": "[faɪn]",
         "ukphone": "[faɪn]"
@@ -602,7 +602,7 @@
     {
         "name": "plus",
         "trans": [
-            "[介]加;加上[连]加;和;并且adj.正的;加的;超过的n.加号;正数;优势;"
+            "prep.加;加上conj.加;和;并且adj.正的;加的;超过的n.加号;正数;优势;"
         ],
         "usphone": "[plʌs]",
         "ukphone": "[plʌs]"
@@ -658,7 +658,7 @@
     {
         "name": "mid",
         "trans": [
-            "[介]在其中adj.中间的;"
+            "prep.在其中adj.中间的;"
         ],
         "usphone": "[mɪd]",
         "ukphone": "[mɪd]"
@@ -1314,7 +1314,7 @@
     {
         "name": "overhead",
         "trans": [
-            "[副]在头顶上;在空中adj.在头顶上的;在空中的;"
+            "adv.在头顶上;在空中adj.在头顶上的;在空中的;"
         ],
         "usphone": "[ˌoʊvərˈhed; ˈoʊvərˌhed]",
         "ukphone": "[ˌəʊvəˈhed]"
@@ -1762,7 +1762,7 @@
     {
         "name": "overseas",
         "trans": [
-            "adj.外国的;海外的[副]在国外;在海外;"
+            "adj.外国的;海外的adv.在国外;在海外;"
         ],
         "usphone": "[ˌoʊvərˈsiːz]",
         "ukphone": "[ˌəʊvəˈsiːz]"
@@ -2026,7 +2026,7 @@
     {
         "name": "further",
         "trans": [
-            "[副]更远;进一步;此外adj.附加的;更多的v.促进;推动;"
+            "adv.更远;进一步;此外adj.附加的;更多的v.促进;推动;"
         ],
         "usphone": "[ˈfɜːrðər]",
         "ukphone": "[ˈfɜːðə(r)]"
@@ -2266,7 +2266,7 @@
     {
         "name": "clear",
         "trans": [
-            "adj.清楚的;明确的;清晰的;清澈的;晴朗的v.清空;清除;放晴;使明确[副]清楚地;彻底地;"
+            "adj.清楚的;明确的;清晰的;清澈的;晴朗的v.清空;清除;放晴;使明确adv.清楚地;彻底地;"
         ],
         "usphone": "[klɪr]",
         "ukphone": "[klɪə(r)]"
@@ -2346,7 +2346,7 @@
     {
         "name": "higher",
         "trans": [
-            "adj.高等级的;更高的;“high”的比较级[副]在更高处;“high”的比较级;"
+            "adj.高等级的;更高的;“high”的比较级adv.在更高处;“high”的比较级;"
         ],
         "usphone": "[ˈhaɪər]",
         "ukphone": "[ˈhaɪə(r)]"
@@ -2522,7 +2522,7 @@
     {
         "name": "daily",
         "trans": [
-            "[副]每天;每日adj.每天的;每日的n.日报;"
+            "adv.每天;每日adj.每天的;每日的n.日报;"
         ],
         "usphone": "[ˈdeɪli]",
         "ukphone": "[ˈdeɪli]"
@@ -2898,7 +2898,7 @@
     {
         "name": "wide",
         "trans": [
-            "adj.宽的;宽阔的;广泛的[副]广阔地;广大地;张大地;"
+            "adj.宽的;宽阔的;广泛的adv.广阔地;广大地;张大地;"
         ],
         "usphone": "[waɪd]",
         "ukphone": "[waɪd]"
@@ -3354,7 +3354,7 @@
     {
         "name": "extra",
         "trans": [
-            "adj.额外的[副]额外地n.额外的事物;"
+            "adj.额外的adv.额外地n.额外的事物;"
         ],
         "usphone": "[ˈekstrə]",
         "ukphone": "[ˈekstrə]"
@@ -4242,7 +4242,7 @@
     {
         "name": "underground",
         "trans": [
-            "n.地下;地铁adj.地下的;秘密的[副]在地下;秘密地;"
+            "n.地下;地铁adj.地下的;秘密的adv.在地下;秘密地;"
         ],
         "usphone": "[ˌʌndərˈɡraʊnd]",
         "ukphone": "[ˌʌndəˈɡraʊnd]"
@@ -4498,7 +4498,7 @@
     {
         "name": "weekly",
         "trans": [
-            "adj.每周的[副]每周n.周刊;周报;"
+            "adj.每周的adv.每周n.周刊;周报;"
         ],
         "usphone": "[ˈwiːkli]",
         "ukphone": "[ˈwiːkli]"
@@ -4722,7 +4722,7 @@
     {
         "name": "per",
         "trans": [
-            "[介]每;每一;"
+            "prep.每;每一;"
         ],
         "usphone": "[pər; pɜːr]",
         "ukphone": "[pə(r)]"
@@ -4954,7 +4954,7 @@
     {
         "name": "flat",
         "trans": [
-            "adj.平坦的;扁平的;平淡无味的;（说话）断然的;（轮胎）瘪了的n.公寓;平坦部分[副]直接地;"
+            "adj.平坦的;扁平的;平淡无味的;（说话）断然的;（轮胎）瘪了的n.公寓;平坦部分adv.直接地;"
         ],
         "usphone": "[flæt]",
         "ukphone": "[flæt]"
@@ -5298,7 +5298,7 @@
     {
         "name": "TV",
         "trans": [
-            "[简]电视机;“television”的缩写;"
+            "n. [简]电视机;“television”的缩写;"
         ],
         "usphone": "[ˌtiː ˈviː]",
         "ukphone": "[ˌtiː ˈviː]"
@@ -5378,7 +5378,7 @@
     {
         "name": "air-conditioner",
         "trans": [
-            "[短语]空调机;"
+            "n. [短语]空调机;"
         ],
         "usphone": "[ˈer kəndɪʃənər]",
         "ukphone": "[ˈeə kəndɪʃənə(r)]"
@@ -8282,7 +8282,7 @@
     {
         "name": "drop-off",
         "trans": [
-            "[短语]急剧下降;"
+            "n. [短语]急剧下降;"
         ],
         "usphone": "[ˈdrɑːp ɔːf]",
         "ukphone": "[ˈdrɒp ɒf]"
@@ -8674,7 +8674,7 @@
     {
         "name": "third",
         "trans": [
-            "n.三分之一;第三adj.第三的[副]第三;"
+            "n.三分之一;第三adj.第三的adv.第三;"
         ],
         "usphone": "[θɜːrd]",
         "ukphone": "[θɜːd]"
@@ -8738,7 +8738,7 @@
     {
         "name": "million",
         "trans": [
-            "[数]一百万n.百万;百万个;"
+            "num.一百万n.百万;百万个;"
         ],
         "usphone": "[ˈmɪljən]",
         "ukphone": "[ˈmɪljən]"
@@ -8986,7 +8986,7 @@
     {
         "name": "least",
         "trans": [
-            "adj.最少的;最小的;“little”的最高级[副]最小;最少;“little”的最高级n.最小;最少;"
+            "adj.最少的;最小的;“little”的最高级adv.最小;最少;“little”的最高级n.最小;最少;"
         ],
         "usphone": "[liːst]",
         "ukphone": "[liːst]"
@@ -9250,7 +9250,7 @@
     {
         "name": "regularly",
         "trans": [
-            "[副]有规律地;定期地;经常地;"
+            "adv.有规律地;定期地;经常地;"
         ],
         "usphone": "[ˈreɡjələrli]",
         "ukphone": "[ˈreɡjələli]"
@@ -9394,7 +9394,7 @@
     {
         "name": "CD",
         "trans": [
-            "[简]激光唱片;光盘;“CompactDisc”的缩写;"
+            "n. [简]激光唱片;光盘;“CompactDisc”的缩写;"
         ],
         "usphone": "[ˌsiː ˈdiː]",
         "ukphone": "[ˌsiː ˈdiː]"
@@ -9658,7 +9658,7 @@
     {
         "name": "several",
         "trans": [
-            "[代]几个;一些adj.不同的;各自的;"
+            "pron.几个;一些adj.不同的;各自的;"
         ],
         "usphone": "[ˈsevrəl]",
         "ukphone": "[ˈsevrəl]"
@@ -10082,7 +10082,7 @@
     {
         "name": "west",
         "trans": [
-            "n.西方adj.西方的[副]在西方;"
+            "n.西方adj.西方的adv.在西方;"
         ],
         "usphone": "[west]",
         "ukphone": "[west]"
@@ -10090,7 +10090,7 @@
     {
         "name": "east",
         "trans": [
-            "n.东方adj.东方的[副]在东方;"
+            "n.东方adj.东方的adv.在东方;"
         ],
         "usphone": "[iːst]",
         "ukphone": "[iːst]"
@@ -10362,7 +10362,7 @@
     {
         "name": "touching",
         "trans": [
-            "adj.感人的;动人的[介]关于;涉及v.触摸;接触;触动;“touch”的现在分词;"
+            "adj.感人的;动人的prep.关于;涉及v.触摸;接触;触动;“touch”的现在分词;"
         ],
         "usphone": "[ˈtʌtʃɪŋ]",
         "ukphone": "[ˈtʌtʃɪŋ]"
@@ -11106,7 +11106,7 @@
     {
         "name": "online",
         "trans": [
-            "adj.联机的;在线的[副]在网上地;在线地;"
+            "adj.联机的;在线的adv.在网上地;在线地;"
         ],
         "usphone": "[ˌɑːnˈlaɪn]",
         "ukphone": "[ˌɒnˈlaɪn]"
@@ -11466,7 +11466,7 @@
     {
         "name": "overall",
         "trans": [
-            "[副]全部;总计;大致上n.（工作时穿的）罩衣adj.总的;全面的;总体的;"
+            "adv.全部;总计;大致上n.（工作时穿的）罩衣adj.总的;全面的;总体的;"
         ],
         "usphone": "[ˌoʊvərˈɔːl; ˈoʊvərɔːl]",
         "ukphone": "[ˌəʊvərˈɔːl; ˈəʊvərɔːl]"
@@ -11690,7 +11690,7 @@
     {
         "name": "virtually",
         "trans": [
-            "[副]几乎;实际上;事实上;差不多;"
+            "adv.几乎;实际上;事实上;差不多;"
         ],
         "usphone": "[ˈvɜːrtʃuəli]",
         "ukphone": "[ˈvɜːtʃuəli]"
@@ -11698,7 +11698,7 @@
     {
         "name": "almost",
         "trans": [
-            "[副]几乎;差不多;"
+            "adv.几乎;差不多;"
         ],
         "usphone": "[ˈɔːlmoʊst]",
         "ukphone": "[ˈɔːlməʊst]"
@@ -11730,7 +11730,7 @@
     {
         "name": "physically",
         "trans": [
-            "[副]身体上;物质上;体格上;"
+            "adv.身体上;物质上;体格上;"
         ],
         "usphone": "[ˈfɪzɪkli]",
         "ukphone": "[ˈfɪzɪkli]"
@@ -12874,7 +12874,7 @@
     {
         "name": "inland",
         "trans": [
-            "adj.内陆的;国内的[副]在内陆;向内地;国内地n.内地;国内;内陆;"
+            "adj.内陆的;国内的adv.在内陆;向内地;国内地n.内地;国内;内陆;"
         ],
         "usphone": "[ˌɪnˈlænd; ˈɪnlænd]",
         "ukphone": "[ˈɪnlənd; ɪnˈlænd]"
@@ -12882,7 +12882,7 @@
     {
         "name": "free",
         "trans": [
-            "adj.自由的;免费的[副]自由地;免费地v.释放;"
+            "adj.自由的;免费的adv.自由地;免费地v.释放;"
         ],
         "usphone": "[friː]",
         "ukphone": "[friː]"
@@ -13258,7 +13258,7 @@
     {
         "name": "awful",
         "trans": [
-            "adj.可怕的;糟糕的;讨厌的[副]非常;极其;"
+            "adj.可怕的;糟糕的;讨厌的adv.非常;极其;"
         ],
         "usphone": "[ˈɔːf(ə)l]",
         "ukphone": "[ˈɔːf(ə)l]"
@@ -13298,7 +13298,7 @@
     {
         "name": "pop",
         "trans": [
-            "n.砰的一声;流行音乐;汽水v.发出砰的一声;突然地行动adj.流行的;通俗的[副]砰地;"
+            "n.砰的一声;流行音乐;汽水v.发出砰的一声;突然地行动adj.流行的;通俗的adv.砰地;"
         ],
         "usphone": "[pɑːp]",
         "ukphone": "[pɒp]"
@@ -13594,7 +13594,7 @@
     {
         "name": "mine",
         "trans": [
-            "n.矿;地雷[代]我的（东西）v.采矿;埋地雷;"
+            "n.矿;地雷pron.我的（东西）v.采矿;埋地雷;"
         ],
         "usphone": "[maɪn]",
         "ukphone": "[maɪn]"
@@ -14298,7 +14298,7 @@
     {
         "name": "zero",
         "trans": [
-            "[数]零n.零;"
+            "num.零n.零;"
         ],
         "usphone": "[ˈzɪroʊ]",
         "ukphone": "[ˈzɪərəʊ]"
@@ -14338,7 +14338,7 @@
     {
         "name": "plus",
         "trans": [
-            "[介]加;加上[连]加;和;并且adj.正的;加的;超过的n.加号;正数;优势;"
+            "prep.加;加上conj.加;和;并且adj.正的;加的;超过的n.加号;正数;优势;"
         ],
         "usphone": "[plʌs]",
         "ukphone": "[plʌs]"
@@ -14346,7 +14346,7 @@
     {
         "name": "minus",
         "trans": [
-            "adj.零下的;负的n.减号;负号;缺点[介]减去;"
+            "adj.零下的;负的n.减号;负号;缺点prep.减去;"
         ],
         "usphone": "[ˈmaɪnəs]",
         "ukphone": "[ˈmaɪnəs]"
@@ -14354,7 +14354,7 @@
     {
         "name": "times",
         "trans": [
-            "[介]乘以n.时间;倍;次数;时期;“time”的复数v.计时;安排时间;“time”的第三人称单数;"
+            "prep.乘以n.时间;倍;次数;时期;“time”的复数v.计时;安排时间;“time”的第三人称单数;"
         ],
         "usphone": "[taɪmz]",
         "ukphone": "[taɪmz]"
@@ -14386,7 +14386,7 @@
     {
         "name": "second",
         "trans": [
-            "n.第二;秒;片刻adj.第二的[副]第二v.支持,附议;"
+            "n.第二;秒;片刻adj.第二的adv.第二v.支持,附议;"
         ],
         "usphone": "[ˈsekənd; sɪˈkɑːnd]",
         "ukphone": "[ˈsekənd]"
@@ -14490,7 +14490,7 @@
     {
         "name": "originally",
         "trans": [
-            "[副]原来;起初;"
+            "adv.原来;起初;"
         ],
         "usphone": "[əˈrɪdʒənəli]",
         "ukphone": "[əˈrɪdʒənəli]"
@@ -14930,7 +14930,7 @@
     {
         "name": "north",
         "trans": [
-            "n.北方adj.北方的[副]在北方;"
+            "n.北方adj.北方的adv.在北方;"
         ],
         "usphone": "[nɔːrθ]",
         "ukphone": "[nɔːθ]"
@@ -14946,7 +14946,7 @@
     {
         "name": "south",
         "trans": [
-            "n.南方adj.南方的[副]在南方;"
+            "n.南方adj.南方的adv.在南方;"
         ],
         "usphone": "[saʊθ]",
         "ukphone": "[saʊθ]"
@@ -14962,7 +14962,7 @@
     {
         "name": "west",
         "trans": [
-            "n.西方adj.西方的[副]在西方;"
+            "n.西方adj.西方的adv.在西方;"
         ],
         "usphone": "[west]",
         "ukphone": "[west]"
@@ -14978,7 +14978,7 @@
     {
         "name": "east",
         "trans": [
-            "n.东方adj.东方的[副]在东方;"
+            "n.东方adj.东方的adv.在东方;"
         ],
         "usphone": "[iːst]",
         "ukphone": "[iːst]"
@@ -14994,7 +14994,7 @@
     {
         "name": "southeast",
         "trans": [
-            "n.东南adj.位于东南的;向东南的[副]在东南;向东南;"
+            "n.东南adj.位于东南的;向东南的adv.在东南;向东南;"
         ],
         "usphone": "[ˌsaʊθˈiːst]",
         "ukphone": "[ˌsaʊθˈiːst]"
@@ -15002,7 +15002,7 @@
     {
         "name": "northeast",
         "trans": [
-            "n.东北[副]向东北adj.东北的;"
+            "n.东北adv.向东北adj.东北的;"
         ],
         "usphone": "[ˌnɔːrθˈiːst]",
         "ukphone": "[ˌnɔːθˈiːst]"
@@ -15010,7 +15010,7 @@
     {
         "name": "southwest",
         "trans": [
-            "n.西南[副]在西南;向西南adj.位于西南的;向西南的;"
+            "n.西南adv.在西南;向西南adj.位于西南的;向西南的;"
         ],
         "usphone": "[ˌsaʊθˈwest]",
         "ukphone": "[ˌsaʊθˈwest]"
@@ -15018,7 +15018,7 @@
     {
         "name": "northwest",
         "trans": [
-            "n.西北adj.西北的[副]向西北;"
+            "n.西北adj.西北的adv.向西北;"
         ],
         "usphone": "[ˌnɔːrθˈwest]",
         "ukphone": "[,nɔ:θ'west]"
@@ -15266,7 +15266,7 @@
     {
         "name": "powerpoint",
         "trans": [
-            "[短语]投影的文件名;"
+            "n. [短语]投影的文件名;"
         ],
         "usphone": "ˈpaʊərpɔɪnt",
         "ukphone": "ˈpaʊəpɔɪnt"

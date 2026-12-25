@@ -98,7 +98,7 @@
     {
         "name": "would",
         "trans": [
-            "auxv.会, 愿意, 大概, 常"
+            "aux.会, 愿意, 大概, 常"
         ],
         "usphone": "wʊd",
         "ukphone": "wʊd"
@@ -3458,7 +3458,7 @@
     {
         "name": "should",
         "trans": [
-            "modalv.应当, 可以, 万一, 可能"
+            "aux.应当, 可以, 万一, 可能"
         ],
         "usphone": "ʃʊd",
         "ukphone": "ʃʊd"
@@ -3770,7 +3770,7 @@
     {
         "name": "seem",
         "trans": [
-            "linkv.似乎, 觉得似乎, （表示不确切或客气）看来好像"
+            "v.似乎, 觉得似乎, （表示不确切或客气）看来好像"
         ],
         "usphone": "siːm",
         "ukphone": "siːm"
@@ -6578,7 +6578,7 @@
     {
         "name": "ought",
         "trans": [
-            "auxv.应该, 本应, 总应该, 早应该"
+            "aux.应该, 本应, 总应该, 早应该"
         ],
         "usphone": "ɔːt",
         "ukphone": "ɔːt"
@@ -7330,7 +7330,7 @@
     {
         "name": "must",
         "trans": [
-            "mod. v.必须，一定，应该"
+            "aux.必须，一定，应该"
         ],
         "usphone": "mʌst",
         "ukphone": "mʌst"
@@ -7898,7 +7898,7 @@
     {
         "name": "may",
         "trans": [
-            "modalv.可能, （转折前所述情况属实）也许, （征求同意或表示允许）可以"
+            "aux.可能, （转折前所述情况属实）也许, （征求同意或表示允许）可以"
         ],
         "usphone": "meɪ",
         "ukphone": "meɪ"
@@ -13970,7 +13970,7 @@
     {
         "name": "could",
         "trans": [
-            "modalv.可以, 用于 can 的过去式, （礼貌地请求别人做事）能"
+            "aux.可以, 用于 can 的过去式, （礼貌地请求别人做事）能"
         ],
         "usphone": "kʊd",
         "ukphone": "kʊd"
@@ -17498,7 +17498,7 @@
     {
         "name": "become",
         "trans": [
-            "linkv.成为，变成，开始变得"
+            "v.成为，变成，开始变得"
         ],
         "usphone": "bɪˈkʌm",
         "ukphone": "bɪˈkʌm"
@@ -21434,7 +21434,7 @@
     {
         "name": "shall",
         "trans": [
-            "mod. v.应该, 将会, 表示提出或征求意见"
+            "aux.应该, 将会, 表示提出或征求意见"
         ],
         "usphone": "ʃæl",
         "ukphone": "ʃæl"

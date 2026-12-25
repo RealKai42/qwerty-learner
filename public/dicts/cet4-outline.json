@@ -1306,7 +1306,7 @@
     "name": "animal",
     "trans": [
       "n. 动物",
-      "动物的"
+      "adj. 动物的"
     ],
     "usphone": "ˈænɪm(ə)l",
     "ukphone": "ˈænɪm(ə)l"
@@ -4732,7 +4732,7 @@
     "name": "bus",
     "trans": [
       "n. 公共汽车",
-      "乘公共汽车"
+      "v. 乘公共汽车"
     ],
     "usphone": "bʌs",
     "ukphone": "bʌs"
@@ -6534,9 +6534,9 @@
     "name": "clumsy",
     "trans": [
       "adj. 笨拙的",
-      "笨拙地",
-      "不得当的",
-      "不得当地"
+      "adv. 笨拙地",
+      "adj. 不得当的",
+      "adv. 不得当地"
     ],
     "usphone": "ˈklʌmzi",
     "ukphone": "ˈklʌmzi"
@@ -15221,7 +15221,7 @@
     "name": "greenhouse",
     "trans": [
       "n. 温室",
-      "造成温室效应的"
+      "adj. 造成温室效应的"
     ],
     "usphone": "ˈɡriːnhaʊs",
     "ukphone": "ˈɡriːnhaʊs"
@@ -21843,7 +21843,7 @@
     "name": "navy",
     "trans": [
       "n. 海军",
-      "深蓝色的"
+      "adj. 深蓝色的"
     ],
     "usphone": "ˈneɪvi",
     "ukphone": "ˈneɪvi"
@@ -22362,7 +22362,7 @@
   {
     "name": "nothing",
     "trans": [
-      "neg. 没什么；毫不",
+      "pron. & adv. 没什么；毫不",
       "n. 无；零；不关紧要之事",
       "adv. 毫不；决不",
       "pron. 无事；无物",
@@ -32734,10 +32734,10 @@
   {
     "name": "takeoff",
     "trans": [
-      "起飞",
-      "开始",
-      "起跳",
-      "起跳的，起飞的"
+      "n. 起飞",
+      "n. 开始",
+      "n. 起跳",
+      "adj. 起跳的，起飞的"
     ],
     "usphone": "ˈteɪkˌɔːf",
     "ukphone": "ˈteɪkɒf"
