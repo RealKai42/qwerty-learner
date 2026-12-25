@@ -2,6 +2,7 @@ import CheckStep from './CheckStep'
 import InputStep from './InputStep'
 import type { ParsedList } from './parseWordList'
 import { parseWordList } from './parseWordList'
+import type { ReadingNotes } from './sheetsToText'
 import PageFrame from '@/components/PageFrame'
 import { useBackToPractice, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
@@ -39,6 +40,7 @@ function saveDraft(draft: Draft | undefined) {
 export default function ImportDictPage() {
   const { t } = useTranslation()
   const [draft, setDraft] = useState(readDraft)
+  const [notes, setNotes] = useState<ReadingNotes>()
   const [list, setList] = useState<ParsedList>()
 
   const changeDraft = useCallback((change: Partial<Draft>) => {
@@ -71,6 +73,8 @@ export default function ImportDictPage() {
       ) : (
         <InputStep
           text={draft.text}
+          notes={notes}
+          onNotes={setNotes}
           onChange={(text, name) => changeDraft(name === undefined ? { text } : { text, name })}
           onNext={() => setList(parseWordList(draft.text))}
         />
