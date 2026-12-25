@@ -34,20 +34,12 @@
         "server": "服务器",
         "developer": "开发者付",
         "total": "你要付",
-        "note": "有你的支持，下一位也是 0 元",
-        "withCard": "我免费维护。有你的支持，下一位也是 0 元。"
+        "note": "有你的支持，下一位也是 0 元"
       },
       "server": {
         "detail": "我免费维护，服务器的钱也是我自己付。\n有你的支持，它就能一直开下去。",
         "thanks": "你的这一份，会先用来付服务器的费用。\n这张图是为你画的，下次可能又不一样。",
-        "running": "Qwerty 正在运行，第 {{days, number}} 天",
-        "server": "服务器",
-        "developer": "开发者自己付",
-        "upkeep": "日常维护",
-        "spareTime": "业余时间，不收钱",
-        "income": "广告和会员收入",
-        "none": "0 元",
-        "withCard": "有你的支持，它就能一直开下去。"
+        "running": "Qwerty 正在运行，第 {{days, number}} 天"
       },
       "light": {
         "detail": "我免费维护，服务器的钱也是我自己付。\n多一个人支持，它就能多亮一阵。",
@@ -58,66 +50,52 @@
         "title": "上次支持后，Qwerty 又免费开了 {{days, number}} 天。",
         "titleToday": "谢谢你的支持，你点的那盏灯还亮着。",
         "detail": "谢谢你。\n如果还愿意，可以再为小镇添一盏灯。",
-        "detailToday": "Qwerty 还是开源、非盈利，服务器也还是我自己在付。",
+        "detailToday": "Qwerty 还是开源、非盈利，\n服务器也还是我自己在付。",
         "thanks": "有你一直在，真好。\n这张图是为你画的，下次可能又不一样。"
       }
     },
     "manual": {
-      "title": "为小镇添一盏灯",
-      "detail": "开始练习后，小镇会慢慢长大。"
+      "title": "为小镇添一盏灯"
     },
     "scenes": {
       "dictionary": {
-        "title": "「{{name}}」练完了",
-        "detail": "{{chapters}} 章，从头到尾。恭喜你！"
+        "title": "「{{name}}」练完了"
       },
       "words": {
-        "title": "{{words, number}} 个词，亮起一座小镇",
-        "detail": "{{days, number}} 天里，一个字母一个字母敲出来的。"
+        "title": "{{words, number}} 个词，亮起一座小镇"
       },
       "streak": {
-        "title": "连续 {{streak}} 天，小镇一直亮着",
-        "detail": "坚持不容易，你做到了。"
+        "title": "连续 {{streak}} 天，小镇一直亮着"
       },
       "days": {
-        "title": "第 {{days, number}} 天，小镇又热闹了些",
-        "detail": "到今天，你已经敲过 {{words, number}} 个词。"
+        "title": "第 {{days, number}} 天，小镇又热闹了些"
       },
       "accuracy": {
-        "title": "正确率提高了 {{gain}} 个百分点",
-        "detail": "之前 {{count}} 章平均 {{before}}%，这一章 {{now}}%。"
+        "title": "正确率提高了 {{gain}} 个百分点"
       },
       "speed": {
-        "title": "打得更快了，快了 {{gain}}%",
-        "detail": "之前 {{count}} 章平均 {{before}} WPM，这一章 {{now}}。"
+        "title": "打得更快了，快了 {{gain}}%"
       },
       "perfect": {
-        "title": "这一章，一个都没错",
-        "detail": "{{words}} 个词，全部一次打对。"
+        "title": "这一章，一个都没错"
       },
       "chapters": {
-        "title": "练完 {{chapters, number}} 章，小镇又大了些",
-        "detail": "一章一章，都是你敲出来的。"
+        "title": "练完 {{chapters, number}} 章，小镇又大了些"
       },
       "sentences": {
-        "title": "{{sentences, number}} 个句子，亮起一座小镇",
-        "detail": "一个词一个词，都是你敲出来的。"
+        "title": "{{sentences, number}} 个句子，亮起一座小镇"
       },
       "sentenceDays": {
-        "title": "第 {{days, number}} 天，小镇又热闹了些",
-        "detail": "到今天，你已经敲过 {{sentences, number}} 个句子。"
+        "title": "第 {{days, number}} 天，小镇又热闹了些"
       },
       "perfectSentences": {
-        "title": "这一组，一个都没错",
-        "detail": "{{words}} 句，全部一次打对。"
+        "title": "这一组，一个都没错"
       },
       "sentenceSteps": {
-        "title": "打完 {{sentences, number}} 个句子，小镇又大了些",
-        "detail": "一句一句，都是你敲出来的。"
+        "title": "打完 {{sentences, number}} 个句子，小镇又大了些"
       },
       "article": {
-        "title": "一篇文章，从头打到尾",
-        "detail": "{{sentences}} 句，都是你敲出来的。"
+        "title": "一篇文章，从头打到尾"
       }
     },
     "chooseAmount": "选个金额",
@@ -149,10 +127,6 @@
       "scan": "有另一台手机的话，也可以直接扫：",
       "otherBrowser": "没有打开支付宝的话，请换手机浏览器打开这一页。",
       "payWithWeChat": "用微信付"
-    },
-    "manualOnPhone": {
-      "title": "为小镇添一盏灯",
-      "detail": "每一份支持，都会点亮一盏灯。"
     },
     "yuan": "{{amount}}<unit> 元</unit>",
     "scanWith": "{{name}}扫码"

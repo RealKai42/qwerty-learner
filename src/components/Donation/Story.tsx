@@ -1,4 +1,4 @@
-import { Receipt, RunningDot } from './ReasonPicture'
+import Receipt from './Receipt'
 import { townArt } from './art/dialog.js'
 import styles from './index.module.css'
 import type { Reason } from './reasons'
@@ -20,7 +20,7 @@ const NEW_TOWN_LIFT = 80
 const NEW_TOWN_LABEL_RISE = 1.7
 /** Puts the second house of a new town out of view rather than cutting it off at the roof. */
 const NEW_TOWN_DROP = 50
-/** The lighthouse is at the front of the town, so the town has to come up behind the receipt. */
+/** The lighthouse is at the front of the town, so the town has to come up, behind the receipt or in place of the moon. */
 const LIGHTHOUSE_LIFT = 150
 /** The name of a dictionary takes up to three lines. */
 const NAME_DROP = 75
@@ -60,7 +60,7 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
     DROP[reason ?? 'plain'] +
     (isNewTown ? newTownDrop : 0) +
     (hasName ? NAME_DROP : 0) -
-    (isSpecial && reason === 'receipt' ? LIGHTHOUSE_LIFT : 0)
+    (isSpecial && (hasName || reason === 'receipt') ? LIGHTHOUSE_LIFT : 0)
   const stripTop = 330 + drop + (isNewTown ? 110 : 0) - (reason === 'light' ? 125 : 0)
   const art = useMemo(
     () =>
@@ -69,9 +69,10 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
         beacon: isSpecial,
         drop,
         clear: TEXT_AREA,
+        moon: !(isSpecial && hasName),
         spot: reason === 'light' ? { label, rise: isNewTown && isWide ? NEW_TOWN_LABEL_RISE : 0 } : undefined,
       }),
-    [town, isNight, isSpecial, drop, isNewTown, isWide, reason, label],
+    [town, isNight, isSpecial, hasName, drop, isNewTown, isWide, reason, label],
   )
   const hasReceipt = reason === 'receipt'
   const strip = hasReceipt ? 214 : reason === 'light' ? 148 : 116
@@ -98,12 +99,12 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
       >
         {hasReceipt && (
           <div className="h-full overflow-hidden min-[850px]:mt-4 min-[850px]:h-auto min-[850px]:rounded-t-md min-[850px]:border-t-[5px] min-[850px]:border-[#4a4caa] min-[850px]:px-3 min-[850px]:pb-4">
-            <Receipt words={stats.words} hasNote />
+            <Receipt words={stats.words} />
           </div>
         )}
         {reason === 'server' && (
           <p className="flex items-center gap-2.5 self-start whitespace-nowrap rounded-full bg-white py-1.5 pl-3.5 pr-4 text-sm font-medium tabular-nums text-gray-900 min-[850px]:mt-4">
-            <RunningDot />
+            <span aria-hidden className={`${styles.running} h-2.5 w-2.5 shrink-0 rounded-full bg-[#2EA66F]`} />
             {t('donate.reasons.server.running', { days: dayjs().diff(PROJECT_START, 'day') })}
           </p>
         )}
@@ -137,7 +138,7 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
 }
 
 /** The first sentence is the one that everybody should see. */
-export function ReasonWords({ reason, supportedDays, hasCard }: { reason?: Reason; supportedDays: number; hasCard?: boolean }) {
+function ReasonWords({ reason, supportedDays }: { reason?: Reason; supportedDays: number }) {
   const { t } = useTranslation()
   const today = !reason && supportedDays < 1 ? 'Today' : ''
   const texts = `donate.reasons.${reason ?? 'again'}`
@@ -146,7 +147,7 @@ export function ReasonWords({ reason, supportedDays, hasCard }: { reason?: Reaso
       <strong className="block font-semibold">
         {t(reason ? 'donate.reasons.lead' : `${texts}.title${today}`, { days: supportedDays })}
       </strong>
-      {t(`${texts}.${hasCard && reason && reason !== 'light' ? 'withCard' : `detail${today}`}`)}
+      {t(`${texts}.detail${today}`)}
     </>
   )
 }
