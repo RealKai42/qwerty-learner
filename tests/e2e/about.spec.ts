@@ -64,7 +64,10 @@ test('nothing moves for people who ask for less motion', async ({ page }) => {
 test('the numbers of dictionaries come from the dictionaries', async ({ page }) => {
   await page.goto('/about')
   const section = page.locator('section', { has: page.getByRole('heading', { name: /^\d+ 多本词典，总有你要的$/ }) })
-  await expect(section.getByText('6 本词典', { exact: true })).toBeVisible()
+  // More than the six that are shown may be found, and the best one comes first.
+  const found = Number.parseInt(await section.getByText(/^\d+ 本词典$/).innerText())
+  expect(found).toBeGreaterThanOrEqual(6)
+  await expect(section.getByRole('listitem').first()).toContainText('人教版 新教材 三上')
 
   const total = Number.parseInt(await section.getByRole('heading', { level: 2 }).innerText())
   const counts = (await section.getByText(/^\d+ 本$/).allInnerTexts()).map((count) => Number.parseInt(count))
