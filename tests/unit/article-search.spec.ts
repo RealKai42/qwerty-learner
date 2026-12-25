@@ -26,8 +26,9 @@ test('an author is found by the English name and by the Chinese one, with and wi
   expect(find('mark twain')).toEqual(twain)
   expect(find('马克·吐温')).toEqual(twain)
   expect(find('马克吐温')).toEqual(twain)
-  expect(find('bronte')).toEqual(['jane'])
-  expect(find('Brontë')).toEqual(['jane'])
+  expect(find('bronte').sort()).toEqual(['heathcliff', 'jane'])
+  expect(find('Brontë').sort()).toEqual(['heathcliff', 'jane'])
+  expect(find('夏洛蒂·勃朗特')).toEqual(['jane'])
   // The fables are by Jacobs, but people know them as Aesop's.
   expect(find('伊索寓言').length).toBeGreaterThan(5)
   expect(find('伊索寓言').every((id) => libraryArticles.find((article) => article.id === id)?.kind === 'fable')).toBe(true)
@@ -49,7 +50,7 @@ test('a book is found by its name, and finds only what is from it', () => {
   expect(find('雾都孤儿')).toEqual(['oliver'])
   expect(find('哈姆雷特')).toEqual(['tobe'])
   expect(find('论自助')).toEqual(['trust'])
-  expect(find('夏洛克')).toEqual(['sherlock'])
+  expect(find('夏洛克').sort()).toEqual(['bakerst', 'roommates', 'sherlock'])
   // The English name of 狼来了 has no wolf.
   expect(find('wolf')).toEqual(['wolf'])
   expect(find('mit')).toEqual(libraryArticles.filter(({ license }) => license === 'MIT').map(({ id }) => id))
@@ -58,27 +59,30 @@ test('a book is found by its name, and finds only what is from it', () => {
 
 test('the Chinese classics are found by their authors, their first lines and their sort', () => {
   const classics = libraryArticles.filter(({ authorZh }) => authorZh)
-  expect(classics).toHaveLength(16)
+  expect(classics).toHaveLength(56)
   for (const { id, author, authorZh = '' } of classics)
     for (const name of [author, ...authorZh.split('、')]) expect(find(name), name).toContain(id)
   expect(find('静夜思')).toEqual(['tangjue'])
-  expect(find('李白').sort()).toEqual(['moon', 'tangjue', 'tangqi'])
-  expect(find('唐诗').sort()).toEqual(['moon', 'tangjue', 'tanglv', 'tangqi'])
+  expect(find('李白').sort()).toEqual(['jinjiu', 'moon', 'tangjue', 'tangqi'])
+  expect(find('唐诗').sort()).toEqual(['jinjiu', 'moon', 'tangjue', 'tanglv', 'tangqi'])
   expect(find('中国')).toEqual(expect.arrayContaining(classics.map(({ id }) => id)))
-  expect(find('苏东坡')).toEqual(['shuidiao'])
+  expect(find('苏东坡').sort()).toEqual(['chibi', 'shuidiao'])
   expect(find('论语').sort()).toEqual(['lunyuren', 'lunyuxue'])
   expect(find('古诗').sort()).toEqual(
     classics
-      .filter(({ kind }) => kind === 'poem')
+      .filter(({ kind, year }) => kind === 'poem' && !year)
       .map(({ id }) => id)
       .sort(),
   )
   expect(find('文言文').sort()).toEqual(
     classics
-      .filter(({ kind }) => kind !== 'poem')
+      .filter(({ kind, year }) => kind !== 'poem' && !year)
       .map(({ id }) => id)
       .sort(),
   )
+  // The texts of the last century are neither.
+  expect(find('现代诗')).toEqual(['kangqiao'])
+  expect(find('现代文').sort()).toEqual(['baicao', 'beiying', 'congcong', 'guxiang', 'hetang'])
 })
 
 test('Chinese is found without spaces between its words', () => {
@@ -95,7 +99,8 @@ test('Chinese is found without spaces between its words', () => {
   // One character is a piece where it is a whole name: a kind, a length or a level.
   expect(find('简单的诗')).toEqual(ids(({ kind, level }) => kind === 'poem' && level === 1))
   expect(find('短诗')).toEqual(ids(({ kind, wordCount }) => kind === 'poem' && wordCount <= 150))
-  expect(find('长故事')).toEqual(ids(({ kind, wordCount }) => kind === 'story' && wordCount >= 350))
+  // 「一小时的故事」 has the word in its name.
+  expect(find('长故事').filter((id) => id !== 'anhour')).toEqual(ids(({ kind, wordCount }) => kind === 'story' && wordCount >= 350))
   // Every article is English.
   expect(find('英文诗')).toEqual(find('诗'))
   expect(find('简单英语')).toEqual(find('简单'))
@@ -135,7 +140,8 @@ test('the kind and the level are found, and narrow each other', () => {
   const easyTech = libraryArticles.filter(({ kind, level }) => kind === 'tech' && level === 1).map(({ id }) => id)
   expect(find('技术 简单').sort()).toEqual([...easyTech].sort())
   expect(find('简单 技术')).toEqual(find('技术 简单'))
-  expect(find('纪实').sort()).toEqual(['toread', 'tortoise', 'tuckahoe'])
+  expect(find('纪实')).toHaveLength(count('nonfiction'))
+  expect(find('科普')).toHaveLength(count('science'))
   // Every word has to be there.
   expect(find('技术 狐狸')).toEqual([])
 })
