@@ -79,7 +79,7 @@ test('one click on the dictation button hides the word, and another shows it', a
   const button = page.locator('header').getByRole('button', { name: /默写模式/ })
   await expect(button).toHaveAttribute('aria-pressed', 'false')
   const others = () =>
-    Promise.all(['发音及音标切换', '开关释义显示（Ctrl + Shift + V）'].map((name) => page.getByRole('button', { name }).boundingBox()))
+    Promise.all([/^发音及音标切换/, /^开关释义显示/].map((name) => page.locator('header').getByRole('button', { name }).boundingBox()))
   const before = await others()
   await button.click()
   await expect(button).toHaveAttribute('aria-pressed', 'true')

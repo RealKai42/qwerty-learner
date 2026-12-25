@@ -2,7 +2,7 @@ import { loadDonationFonts } from './fonts'
 import type { ChapterResult, InviteScene, PracticeStats } from './rules'
 import { RULES, chooseInvite } from './rules'
 import { readChapterResult, readPracticeStats, toArticleResult, toSentenceResult } from './stats'
-import { donationDialogAtom, donationHistoryAtom, readHistory } from './store'
+import { donationDialogAtom, donationHistoryAtom, inviteStateAtom, readHistory } from './store'
 import { getDictionaryName } from '@/i18n/dictionary'
 import type { Article, Results } from '@/pages/Articles/article'
 import type { Session } from '@/pages/Sentence/session'
@@ -36,6 +36,7 @@ export function useArticleInvite(finished: { article: Article; results: Results 
 function useDonationInvite(isFinished: boolean, readResult: () => Promise<ChapterResult> | ChapterResult | undefined) {
   const setHistory = useSetAtom(donationHistoryAtom)
   const setDialog = useSetAtom(donationDialogAtom)
+  const setInviteState = useSetAtom(inviteStateAtom)
 
   const latestReadResult = useRef(readResult)
   latestReadResult.current = readResult
@@ -46,6 +47,7 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
     let timer: number | undefined
     let isGone = false
     let invite: { scene: InviteScene; stats: PracticeStats } | undefined
+    setInviteState('deciding')
 
     const show = () => {
       if (!invite) return
@@ -69,9 +71,10 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
     // The records of the last word and the chapter are saved in the meantime.
     timer = window.setTimeout(async () => {
       const [stats, chapter] = await Promise.all([readPracticeStats(), latestReadResult.current()])
-      if (isGone || !chapter) return
-      const decision = chooseInvite(stats, chapter, readHistory(), Date.now())
-      if (!('scene' in decision)) return
+      if (isGone) return
+      const decision = chapter && chooseInvite(stats, chapter, readHistory(), Date.now())
+      if (!decision || !('scene' in decision)) return setInviteState('none')
+      setInviteState('coming')
       loadDonationFonts()
       invite = { scene: decision.scene, stats }
       timer = window.setTimeout(show, delay - RULES.shortDelay / 2)
@@ -80,8 +83,9 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
     return () => {
       isGone = true
       window.clearTimeout(timer)
+      setInviteState('none')
       // Someone who went on before the invitation sees it sooner after the next chapter.
       if (invite) setHistory((old) => ({ ...old, deferrals: old.deferrals + 1 }))
     }
-  }, [isFinished, setDialog, setHistory])
+  }, [isFinished, setDialog, setHistory, setInviteState])
 }

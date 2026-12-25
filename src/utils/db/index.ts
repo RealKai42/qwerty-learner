@@ -8,6 +8,7 @@ import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { WordDictationType } from '@/typings'
+import { countUpTo, noteRemaining, readSavedEnds } from '@/utils/backup-folder/removed'
 import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
@@ -98,10 +99,12 @@ export async function takeBackInterruptedWord(record: IWordRecord, draft: WordDr
   if (forgetInterruptedWord(record)) return
   try {
     const ownId = await draft.getId()
-    await db.transaction('rw', db.wordRecords, async () => {
+    const left = await db.transaction('rw', db.wordRecords, async () => {
       const saved = ((await findSameRecords([record])) as SavedRecord[]).find(({ id }) => id !== ownId)
       if (saved) await db.wordRecords.delete(saved.id)
+      return saved ? countUpTo(db.wordRecords, readSavedEnds().words) : undefined
     })
+    if (left !== undefined) noteRemaining({ words: left })
   } catch (error) {
     console.error('取回没打完的单词时出错：', error)
   }
@@ -238,15 +241,17 @@ export function useDeleteMistakes() {
    */
   const deleteMistakes = useCallback(async (word: string, dict: string): Promise<IWordRecord[]> => {
     try {
-      return await db.transaction('rw', db.wordRecords, async () => {
+      const deleted = await db.transaction('rw', db.wordRecords, async () => {
         const records = (await db.wordRecords
           .where('word')
           .anyOf(getAllNames(word))
           .filter((record) => record.wrongCount > 0 && record.dict === dict && getCurrentName(dict, record.word) === word)
           .toArray()) as SavedRecord[]
         await db.wordRecords.bulkDelete(records.map(({ id }) => id))
-        return records
+        return { records, left: await countUpTo(db.wordRecords, readSavedEnds().words) }
       })
+      if (deleted.records.length > 0) noteRemaining({ words: deleted.left })
+      return deleted.records
     } catch (error) {
       console.error(`删除单词记录时出错：`, error)
       return []
@@ -283,6 +288,7 @@ export function useDeleteMistakes() {
           await db.wordRecords.add({ ...record, id } as SavedRecord)
           restoredIds.add(id)
         }
+        noteRemaining({ words: await countUpTo(db.wordRecords, readSavedEnds().words) })
       }),
     [],
   )

@@ -2,6 +2,7 @@ import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
 import type { WordKeys } from './word-keys'
 import { withValidKeys } from './word-keys'
+import { noteRemaining } from '@/utils/backup-folder/removed'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -162,11 +163,16 @@ export async function addMissingSentences(records: ISentenceRecord[]): Promise<s
   return sentenceDB.transaction('rw', sentenceDB.records, async () => {
     const missing = await findMissingSentences(records)
     await sentenceDB.records.bulkAdd(missing)
+    if (missing.length > 0) noteRemaining({ sentences: await sentenceDB.records.count() })
     return missing.map(({ id }) => id)
   })
 }
 
 /** Takes the records away again. A second time changes nothing. */
 export async function removeSentences(ids: string[]) {
-  await sentenceDB.records.bulkDelete(ids)
+  const left = await sentenceDB.transaction('rw', sentenceDB.records, async () => {
+    await sentenceDB.records.bulkDelete(ids)
+    return sentenceDB.records.count()
+  })
+  noteRemaining({ sentences: left })
 }
