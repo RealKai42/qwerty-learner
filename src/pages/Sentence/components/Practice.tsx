@@ -152,13 +152,14 @@ export default function Practice({ session: initialSession, sentences, readAloud
           parts={session.parts}
           current={session.index}
           typed={typed}
+          results={session.results}
           isPaused={isAway}
           onChoose={goTo}
         />
         {isAway && <AwayButton onClick={comeBack} />}
       </div>
       <div className="flex w-full shrink-0 flex-col items-center gap-4 pb-5 pt-3">
-        <SessionDots session={session} />
+        <SessionDots session={session} typer={typer} />
         <TotalsRow results={session.results} typer={typer} getKey={(line) => items[line].key} />
       </div>
     </>

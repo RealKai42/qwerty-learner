@@ -2,7 +2,7 @@ import type { SentenceTyper, TyperWord } from '../../Sentence/SentenceTyper'
 import { HEIGHT_OF_CURRENT, Key } from '../../Sentence/components/Flow'
 import styles from '../../Sentence/components/Flow.module.css'
 import TypedSentence from '../../Sentence/components/TypedSentence'
-import type { Article } from '../article'
+import type { Article, Results } from '../article'
 import { getHeading } from '../article'
 import { TEXT_LINK } from '@/components/ui/styles'
 import { getByline, needsCredit } from '@/resources/articles'
@@ -24,6 +24,7 @@ type ArticleFlowProps = {
   current: number
   /** The sentences whose last letter is typed. */
   typed: ReadonlySet<number>
+  results: Results
   mode: SentenceMode
   isTranslationShown: boolean
   /** Whether it is the whole article, and not some sentences of it. */
@@ -36,7 +37,7 @@ type ArticleFlowProps = {
 
 /** Like the flow of the sentences, but it can be as long as a book: only the sentences around the current one exist. */
 export default function ArticleFlow(props: ArticleFlowProps) {
-  const { typer, article, indexes, current, typed, mode, isTranslationShown, isWhole, isPaused, renderNote, onChoose } = props
+  const { typer, article, indexes, current, typed, results, mode, isTranslationShown, isWhole, isPaused, renderNote, onChoose } = props
   const portRef = useRef<HTMLDivElement>(null)
   const flowRef = useRef<HTMLDivElement>(null)
   /** Where the sentences were the last time, by their number. */
@@ -94,7 +95,7 @@ export default function ArticleFlow(props: ArticleFlowProps) {
         {isWhole && first === 0 && <ArticleTitle article={article} isGone={current > 1} />}
         {shown.map((index, position) => {
           const line = first + position
-          const { text, zh, paragraph } = article.lines[index]
+          const { id, text, zh, paragraph } = article.lines[index]
           const isCurrent = line === current
           const distance = Math.abs(line - current)
           const hasTranslation = zh !== undefined && (isTranslationShown || mode === 'translation')
@@ -105,11 +106,15 @@ export default function ArticleFlow(props: ArticleFlowProps) {
               data-testid="sentence"
               data-mode={mode}
               aria-current={isCurrent || undefined}
-              className={classNames(styles.line, isCurrent ? styles.now : { [styles.far]: distance > 1, [styles.gone]: distance > 4 }, {
-                [styles.long]: text.length > LONG_TEXT,
-                [styles.bare]: zh === undefined,
-                [styles.paragraph]: isWhole && line > 0 && article.lines[index - 1].paragraph !== paragraph,
-              })}
+              className={classNames(
+                styles.line,
+                isCurrent ? styles.now : { [styles.past]: results.has(id), [styles.far]: distance > 1, [styles.gone]: distance > 4 },
+                {
+                  [styles.long]: text.length > LONG_TEXT,
+                  [styles.bare]: zh === undefined,
+                  [styles.paragraph]: isWhole && line > 0 && article.lines[index - 1].paragraph !== paragraph,
+                },
+              )}
               onClick={isCurrent ? undefined : () => onChoose(line)}
             >
               <TypedSentence typer={typer} words={wordsByLine[line]} isCurrent={isCurrent} isPaused={isPaused} />

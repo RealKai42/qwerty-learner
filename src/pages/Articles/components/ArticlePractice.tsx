@@ -187,6 +187,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
           indexes={indexes}
           current={current}
           typed={typed}
+          results={results}
           mode={mode}
           isTranslationShown={isTranslationShown}
           isWhole={label === undefined}
@@ -202,6 +203,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
           indexes={partIndexes}
           current={indexes[current]}
           results={results}
+          typer={typer}
           label={label ?? (hasParts ? t('article.partOf', { number: part + 1, total: starts.length }) : t(`sentence.parts.single.${mode}`))}
         />
         <TotalsRow results={partResults} typer={typer} getKey={(line) => `${article.lines[indexes[line]].id}`} />
