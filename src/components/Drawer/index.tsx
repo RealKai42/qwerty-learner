@@ -11,6 +11,8 @@ interface DrawerProps {
   onClose?: () => void
   children?: React.ReactNode
   classNames?: string
+  /** Gets the focus when the drawer opens, instead of its first button. */
+  initialFocus?: React.MutableRefObject<HTMLElement | null>
 }
 
 const transitionDirectionMap = {
@@ -21,7 +23,7 @@ const transitionDirectionMap = {
 }
 
 export default function Drawer(props: DrawerProps) {
-  const { open = false, placement = 'left', onClose, children } = props
+  const { open = false, placement = 'left', onClose, children, initialFocus } = props
 
   function onCloseDrawer() {
     onClose?.()
@@ -30,7 +32,7 @@ export default function Drawer(props: DrawerProps) {
 
   return (
     <Transition show={open} appear as={Fragment}>
-      <Dialog as="div" className="relative z-30" onClose={onCloseDrawer}>
+      <Dialog as="div" className="relative z-30" onClose={onCloseDrawer} initialFocus={initialFocus}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
           <div className="fixed inset-0 bg-black bg-opacity-25" />
         </Transition.Child>

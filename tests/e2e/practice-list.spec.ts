@@ -1,4 +1,5 @@
-import { expect, test } from './setup'
+import { expect, readWord, test } from './setup'
+import type { Page } from '@playwright/test'
 
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
@@ -14,4 +15,307 @@ test('closes the list', async ({ page }) => {
   const heading = page.getByRole('heading', { name: 'CET-4 第 1 章' })
   await heading.getByRole('button').click()
   await expect(heading).toBeHidden()
+})
+
+async function startTyping(page: Page, word: string) {
+  await expect.poll(() => readWord(page)).toBe(word)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+}
+
+async function typeWord(page: Page, word: string) {
+  await expect.poll(() => readWord(page)).toBe(word)
+  await page.keyboard.type(word, { delay: 40 })
+}
+
+const list = (page: Page) => page.getByRole('dialog')
+async function closeList(page: Page) {
+  // Escape is for the list only once it has the focus.
+  await expect(list(page).getByRole('button', { name: '关闭单词列表' })).toBeVisible()
+  await page.waitForTimeout(300)
+  await page.keyboard.press('Escape')
+  await expect(list(page)).toHaveCount(0)
+}
+const row = (page: Page, number: number) =>
+  list(page)
+    .getByRole('listitem')
+    .nth(number - 1)
+
+test('shows how far the chapter is and which letter went wrong', async ({ page }) => {
+  await expect(list(page).getByText('第 1 个，共 20 个', { exact: true })).toBeVisible()
+  await closeList(page)
+  await startTyping(page, 'cancel')
+  await page.keyboard.press('x')
+  await page.waitForTimeout(500)
+  await typeWord(page, 'cancel')
+  await typeWord(page, 'explosive')
+  await page.getByRole('button', { name: '单词列表' }).click()
+
+  await expect(list(page).getByText('第 3 个，共 20 个', { exact: true })).toBeVisible()
+  await expect(list(page).getByText('错了 1 个', { exact: true })).toBeVisible()
+  await expect(row(page, 1)).toContainText('打错了第 1 个字母')
+  await expect(row(page, 2)).not.toContainText('打错')
+  await expect(row(page, 3)).toHaveAttribute('aria-current', 'true')
+  // Nothing in the list covers a word or a meaning outside a dictation.
+  await expect(list(page).getByText('n. 炸药')).toBeVisible()
+  await expect(list(page).getByRole('button', { name: /遮住|显示/ })).toHaveCount(0)
+})
+
+for (const delay of [70, 130, 200]) {
+  test(`only the letter that was left out is marked when the typing goes on, a key every ${delay} ms`, async ({ page }) => {
+    await closeList(page)
+    await startTyping(page, 'cancel')
+    // The word starts over 300 ms after the mistake, and the rest of the letters land in it.
+    await page.keyboard.type('cacel', { delay })
+    await page.waitForTimeout(600)
+    await page.getByRole('button', { name: '单词列表' }).click()
+    await expect(row(page, 1)).toContainText('打错了第 3 个字母')
+    await expect(row(page, 1).locator('.text-red-600')).toHaveText(['n'])
+  })
+}
+
+test('a second mistake after a break is marked too, also in the word on show', async ({ page }) => {
+  await closeList(page)
+  await startTyping(page, 'cancel')
+  await page.keyboard.type('cax', { delay: 40 })
+  await page.waitForTimeout(700)
+  await page.keyboard.type('cancex', { delay: 40 })
+  await page.waitForTimeout(700)
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(row(page, 1)).toContainText('打错了第 3, 6 个字母')
+  await expect(list(page).getByText('错了 1 个', { exact: true })).toBeVisible()
+})
+
+test('with mistakes that are corrected with Backspace, the letters after a mistake are not marked', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
+  await page.reload()
+  await startTyping(page, 'cancel')
+  await page.keyboard.type('cacel', { delay: 60 })
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(row(page, 1)).toContainText('打错了第 3 个字母')
+  await expect(row(page, 1).locator('.text-red-600')).toHaveText(['n'])
+})
+
+test('the mistakes are still marked after a refresh', async ({ page }) => {
+  await closeList(page)
+  await startTyping(page, 'cancel')
+  await page.keyboard.press('x')
+  await page.waitForTimeout(500)
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('explosive')
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(row(page, 1)).toContainText('打错了第 1 个字母')
+})
+
+test('a word that often went wrong on earlier days has a note, and a slip or a bad day has none', async ({ page }) => {
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('wordRecords', 'readwrite')
+          const now = Math.floor(Date.now() / 1000)
+          const add = (word: string, daysAgo: number, wrongCount: number, dict = 'cet4') =>
+            transaction.objectStore('wordRecords').add({
+              word,
+              dict,
+              chapter: 0,
+              timeStamp: now - daysAgo * 86400,
+              timing: [],
+              wrongCount,
+              mistakes: wrongCount ? { 0: ['x'] } : {},
+            })
+          // Wrong on 3 of the last 5 days. The sixth day is too long ago.
+          ;[0, 1, 0, 1, 0, 1].forEach((wrongCount, i) => add('explosive', 6 - i, wrongCount))
+          // Three loops on one bad day are one time.
+          ;[1, 1, 1].forEach((wrongCount) => add('numerous', 3, wrongCount))
+          add('numerous', 2, 0)
+          // A slip now and then.
+          ;[1, 0, 0, 1, 0].forEach((wrongCount, i) => add('govern', 5 - i, wrongCount))
+          // Learned by now: the mistakes are older than the last 5 days.
+          ;[1, 1, 1, 0, 0, 0, 0, 1].forEach((wrongCount, i) => add('analyse', 8 - i, wrongCount))
+          // Often wrong, and only 3 times so far.
+          ;[1, 1, 1].forEach((wrongCount, i) => add('discourage', 3 - i, wrongCount))
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+  )
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(row(page, 2)).toContainText('之前常打错，最近 5 次错 3 次')
+  await expect(row(page, 6)).toContainText('之前常打错，最近 3 次错 3 次')
+  await expect(list(page).getByText(/之前常打错/)).toHaveCount(2)
+  // The note is there with the list, and the list still opens at the word on show.
+  await expect(row(page, 1)).toHaveAttribute('aria-current', 'true')
+})
+
+test('a refresh in the middle of a word does not turn its mistake into an earlier one', async ({ page }) => {
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('wordRecords', 'readwrite')
+          const now = Math.floor(Date.now() / 1000)
+          for (const daysAgo of [2, 1]) {
+            transaction.objectStore('wordRecords').add({
+              word: 'cancel',
+              dict: 'cet4',
+              chapter: 0,
+              timeStamp: now - daysAgo * 86400,
+              timing: [],
+              wrongCount: 1,
+              mistakes: { 0: ['x'] },
+            })
+          }
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+  )
+  await page.reload()
+  await startTyping(page, 'cancel')
+  await page.keyboard.type('cax', { delay: 40 })
+  await page.waitForTimeout(600)
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(row(page, 1)).toHaveAttribute('aria-current', 'true')
+  await page.waitForTimeout(500)
+  await expect(list(page).getByText(/之前常打错/)).toHaveCount(0)
+})
+
+test('the mistakes of this practice do not count as earlier ones', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('loopWordConfig', JSON.stringify({ times: 3 })))
+  await page.reload()
+  await startTyping(page, 'cancel')
+  for (let i = 0; i < 3; i++) {
+    await page.keyboard.press('x')
+    await page.waitForTimeout(500)
+    await page.keyboard.type('cancel', { delay: 40 })
+    await page.waitForTimeout(300)
+  }
+  await expect.poll(() => readWord(page)).toBe('explosive')
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(row(page, 1)).toContainText('打错了第 1 个字母')
+  await expect(list(page).getByText(/之前常打错/)).toHaveCount(0)
+})
+
+test('scrolls with the keyboard right after it opens', async ({ page }) => {
+  const readTop = () => row(page, 1).evaluate((element) => element.getBoundingClientRect().top)
+  await page.waitForTimeout(400)
+  const top = await readTop()
+  await page.keyboard.press('ArrowDown')
+  await expect.poll(readTop).toBeLessThan(top)
+  await page.waitForTimeout(400)
+  const next = await readTop()
+  await page.keyboard.press('Space')
+  await expect.poll(readTop).toBeLessThan(next - 100)
+  await expect(list(page).getByRole('button', { name: '关闭单词列表' })).toBeVisible()
+})
+
+test('the keys still scroll after a click on a button of a row', async ({ page }) => {
+  await page.waitForTimeout(400)
+  const readTop = () => row(page, 1).evaluate((element) => element.getBoundingClientRect().top)
+  // WebKit scrolls smoothly, and a key in the middle of that does not get all the way.
+  const scrollToStart = async () => {
+    await page.waitForTimeout(400)
+    await row(page, 1).evaluate((element) => element.closest('.overflow-y-auto')?.scrollTo(0, 0))
+  }
+  const top = await readTop()
+  const expectKeysToScroll = async () => {
+    await page.keyboard.press('PageDown')
+    await expect.poll(readTop).toBeLessThan(top - 100)
+    await scrollToStart()
+    await expect.poll(readTop).toBe(top)
+  }
+  await row(page, 2).hover()
+  await row(page, 2).getByRole('button', { name: /播放/ }).click()
+  await expectKeysToScroll()
+
+  // Space goes on to the next page, and does not take the word out of the word book again.
+  await row(page, 2).getByRole('button', { name: '加入生词本' }).click()
+  await expect(row(page, 2).getByRole('button', { name: '移出生词本' })).toBeVisible()
+  await page.keyboard.press('Space')
+  await expect.poll(readTop).toBeLessThan(top - 100)
+  await expect(row(page, 2).getByRole('button', { name: '移出生词本' })).toHaveCount(1)
+})
+
+test('the keys scroll a list that opened before its words were there', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+  let load = () => {}
+  const isLoaded = new Promise<void>((resolve) => (load = resolve))
+  await page.route('**/dicts/CET6_T.json', async (route) => {
+    await isLoaded
+    await route.continue()
+  })
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(list(page).getByText('单词还在加载')).toBeVisible()
+  await page.waitForTimeout(400)
+  load()
+  await expect(row(page, 1)).toBeVisible()
+  const readTop = () => row(page, 1).evaluate((element) => element.getBoundingClientRect().top)
+  const top = await readTop()
+  await page.keyboard.press('PageDown')
+  await expect.poll(readTop).toBeLessThan(top - 100)
+})
+
+test('says that the words could not be loaded', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+  await page.route('**/dicts/CET6_T.json', (route) => route.abort())
+  await page.reload()
+  const text = await page.getByRole('alert').locator('p').first().innerText()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(list(page).getByText(text)).toBeVisible()
+})
+
+test('a dictation keeps the words to come covered, and a look at one counts as a look at the answer', async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen: true, type: 'hideAll', openBy: 'user' })),
+  )
+  await page.reload()
+  const type = async (word: string) => {
+    await page.keyboard.type(word, { delay: 40 })
+    await page.waitForTimeout(300)
+  }
+  await page.waitForTimeout(1000)
+  await page.keyboard.press('Enter')
+  await type('cancel')
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(list(page).getByText('cancel', { exact: true })).toBeVisible()
+  await expect(list(page).getByText('explosive', { exact: true })).toBeHidden()
+  await expect(list(page).getByText('n. 炸药')).toBeVisible()
+  await list(page).getByRole('button', { name: '显示第 3 个单词' }).click()
+  await expect(list(page).getByText('numerous', { exact: true })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(list(page)).toHaveCount(0)
+  await page.keyboard.press('Enter')
+  await type('explosive')
+  await type('numerous')
+
+  const readPeeked = () =>
+    page.evaluate(
+      () =>
+        new Promise((resolve) => {
+          const open = indexedDB.open('RecordDB')
+          open.onsuccess = () => {
+            const request = open.result.transaction('wordRecords').objectStore('wordRecords').getAll()
+            request.onsuccess = () => {
+              open.result.close()
+              resolve(request.result.map(({ word, isPeeked }) => [word, !!isPeeked]))
+            }
+          }
+        }),
+    )
+  await expect.poll(readPeeked).toEqual([
+    ['cancel', false],
+    ['explosive', false],
+    ['numerous', true],
+  ])
 })
