@@ -249,13 +249,22 @@ test.describe('files', () => {
   })
 })
 
-test('the words for an AI are copied, and its answer is read', async ({ page, context }) => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+test('the words for an AI are copied, and its answer is read', async ({ page, context, browserName }) => {
+  if (browserName === 'chromium') await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  // Only Chromium lets a test read the clipboard, so in every browser this keeps what the real clipboard has taken.
+  await page.addInitScript(() => {
+    if (!navigator.clipboard) return
+    const write = navigator.clipboard.writeText.bind(navigator.clipboard)
+    navigator.clipboard.writeText = async (text) => {
+      await write(text)
+      ;(window as unknown as { taken: string }).taken = text
+    }
+  })
   await openImport(page)
   await page.getByText('让 AI 帮你整理').click()
   await page.getByRole('button', { name: '复制这段话' }).click()
   await expect(page.getByRole('button', { name: '已复制' })).toBeVisible()
-  const copied = await page.evaluate(() => navigator.clipboard.readText())
+  const copied = await page.evaluate(() => (window as unknown as { taken: string }).taken)
   expect(copied).toContain('英文 | 中文释义')
   expect(copied.trim().endsWith('下面是我的内容：')).toBe(true)
 })
