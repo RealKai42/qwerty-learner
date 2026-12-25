@@ -3,9 +3,9 @@ import { GAP_LIMITS, getMonday, getStage, getWeekday } from './collect'
 import { GROUP_LENGTH } from '@/pages/Sentence/session'
 import { libraryArticles } from '@/resources/articles'
 import type { IArticleProgress, IArticleRecord } from '@/utils/db/articles'
-import { readAllProgress, readArticleRecords, readArticleTexts } from '@/utils/db/articles'
+import { isProgressRow, isRecordRow, readAllProgress, readArticleRecords, readArticleTexts } from '@/utils/db/articles'
 import type { ISentenceRecord, SentenceMistake, SentenceMode, WordKeys } from '@/utils/db/sentences'
-import { readAllSentences } from '@/utils/db/sentences'
+import { isSentenceRecord, readAllSentences, withValidKeys } from '@/utils/db/sentences'
 import { toDay } from '@/utils/review/schedule'
 import { getDueSentences, toHistory } from '@/utils/review/sentences'
 
@@ -266,8 +266,15 @@ export async function collectTexts(context: Omit<DayContext, 'weeks'>): Promise<
     readArticleTexts(),
   ])
   const withWeeks = { ...context, weeks: stats.weeks }
-  collectSentences(stats, withWeeks, sentences)
-  collectArticles(stats, withWeeks, records, progress, new Map(texts.map(({ id, name }) => [id, name])))
+  // One broken row must not hide all others. The app only saves whole ones, but a database can hold anything.
+  collectSentences(stats, withWeeks, sentences.filter(isSentenceRecord).map(withValidKeys))
+  collectArticles(
+    stats,
+    withWeeks,
+    records.filter(isRecordRow).map(withValidKeys),
+    progress.filter(isProgressRow),
+    new Map(texts.filter((text) => typeof text?.id === 'string').map(({ id, name }) => [id, name])),
+  )
   return stats
 }
 

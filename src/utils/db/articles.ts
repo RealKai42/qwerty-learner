@@ -116,7 +116,7 @@ const isLine = (value: unknown) => isObject(value) && isCount(value.id) && isTex
 const isLineList = (value: unknown) =>
   Array.isArray(value) && value.length > 0 && value.every(isLine) && new Set(value.map(({ id }) => id)).size === value.length
 const isScore = (value: unknown) => isObject(value) && isCount(value.wpm) && isCount(value.accuracy)
-const isProgressRow = (value: unknown): value is IArticleProgress =>
+export const isProgressRow = (value: unknown): value is IArticleProgress =>
   isObject(value) &&
   isText(value.id) &&
   isText(value.round) &&
@@ -126,7 +126,7 @@ const isProgressRow = (value: unknown): value is IArticleProgress =>
   Object.entries(value.scores).every(([mode, score]) => isSentenceMode(mode) && isScore(score)) &&
   Array.isArray(value.missed) &&
   value.missed.every((word) => typeof word === 'string')
-const isRecordRow = (value: unknown): value is IArticleRecord =>
+export const isRecordRow = (value: unknown): value is IArticleRecord =>
   isObject(value) &&
   [value.id, value.article, value.round].every(isText) &&
   [value.line, value.timeStamp, value.time, value.correctCount, value.wrongCount].every(isCount) &&

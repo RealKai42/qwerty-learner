@@ -308,16 +308,16 @@
     },
     "sentences": {
       "title": "Sentences practiced: {{total}}",
-      "remembered": "{{total}} were right without their English on a later day. ",
+      "remembered": "{{total}} were right without their English in a review on a later day. ",
       "note": "Every dot is a sentence, in the order you first practiced them.",
       "dotsLabel": "A dot for every sentence you have practiced",
       "review": "Review {{total}} sentences",
       "stageDetail": {
-        "0": "Not yet right without its English on a later day, or mistyped since",
-        "1": "Right without its English on a later day, not learned yet",
-        "2": "Right without its English after at least 1, 2, 4 and 7 days in turn"
+        "0": "Not yet right without its English in a review on a later day, or mistyped since",
+        "1": "Right without its English in a review on a later day, not learned yet",
+        "2": "Right without its English in reviews after at least 1, 2, 4 and 7 days in turn"
       },
-      "stages": "A sentence counts when it is typed from the translation or by ear on a later day, without a mistake or a look at a word. Copying and filling gaps do not count.",
+      "stages": "This follows the reviews: after a sentence was typed with gaps, it counts when it is typed from the translation or by ear on a later day, without a mistake or a look at a word. Copying alone does not count.",
       "modes": {
         "title": "Sentences right at once, by the way to type",
         "fromMemory": "From the translation, {{share}} are right at once",
