@@ -314,7 +314,6 @@
     "loadFailed": "Failed to load data",
     "averageTime": "Avg. time",
     "practiceCount": "Practiced",
-    "correctCount": "Correct",
     "sort": {
       "label": "Sort by",
       "desc": "Most mistakes",
@@ -504,7 +503,7 @@
   "settings": {
     "advanced": {
       "example": "Example sentences",
-      "exampleDescription": "Shown under the translation, for CET-4 at the moment",
+      "exampleDescription": "Shown under the translation, for the words that have one",
       "random": "Shuffle words",
       "randomDescription": "Takes effect from the next chapter",
       "neighbors": "Previous and next words",

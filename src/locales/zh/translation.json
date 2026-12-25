@@ -226,7 +226,7 @@
     },
     "practice": {
       "title": "一共练了 {{total}} 天",
-      "note": "从{{date}}开始。",
+      "note": "从 {{date}}开始。",
       "recent": "最近 7 天练了 {{days}} 天。",
       "range": "时间范围",
       "pastYear": "近一年"
@@ -305,16 +305,15 @@
   },
   "errorBook": {
     "back": "返回错题本",
-    "preparing": "准备中...",
+    "preparing": "准备中…",
     "practiceFailed": "词典加载失败，请检查网络后重试",
     "nothingToPractice": "这些单词已不在词典里，无法练习",
     "exportFailed": "导出失败，请重试",
-    "exporting": "导出中...",
+    "exporting": "导出中…",
     "export": "导出",
     "loadFailed": "数据加载失败",
     "averageTime": "平均用时",
     "practiceCount": "练习次数",
-    "correctCount": "正确次数",
     "sort": {
       "label": "排序",
       "desc": "错误从多到少",
@@ -337,7 +336,7 @@
   "friendLinks": {
     "items": {
       "ez": {
-        "title": "ez背单词",
+        "title": "ez 背单词",
         "description": "一款极简的英文单词学习应用，可以非常方便高效地学习英文，具有有挑战性的单词背诵模式，无需注册，下载即用"
       },
       "kai": {
@@ -504,7 +503,7 @@
   "settings": {
     "advanced": {
       "example": "例句",
-      "exampleDescription": "显示在释义下面，目前支持 CET-4",
+      "exampleDescription": "显示在释义下面，没有例句的词不显示",
       "random": "打乱单词顺序",
       "randomDescription": "从下一章开始生效",
       "neighbors": "上一个 / 下一个单词",

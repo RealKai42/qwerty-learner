@@ -10,14 +10,19 @@ export const formatSeconds = (time: number) => i18n.t('analysis.seconds', { valu
 /** A day counted from 1970 in the time zone of the user, as a date whose UTC parts are the local ones. */
 export const toDate = (day: number) => new Date(day * 86_400_000)
 
+/** Chinese text has a space between a number and the characters around it, here as on the rest of the site: 12 月 25 日. */
+const spaceNumbers = (text: string) => text.replace(/(\d)([年月日])/g, '$1 $2').replace(/([年月])(\d)/g, '$1 $2')
+
 export function formatDay(day: number, today: number) {
   const isThisYear = toDate(day).getUTCFullYear() === toDate(today).getUTCFullYear()
-  return toDate(day).toLocaleDateString(getLocale(), {
-    year: isThisYear ? undefined : 'numeric',
-    month: 'long',
-    day: 'numeric',
-    timeZone: 'UTC',
-  })
+  return spaceNumbers(
+    toDate(day).toLocaleDateString(getLocale(), {
+      year: isThisYear ? undefined : 'numeric',
+      month: 'long',
+      day: 'numeric',
+      timeZone: 'UTC',
+    }),
+  )
 }
 
 export const formatMonth = (day: number) => toDate(day).toLocaleDateString(getLocale(), { month: 'short', timeZone: 'UTC' })
