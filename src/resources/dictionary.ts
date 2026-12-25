@@ -2627,7 +2627,7 @@ const internationalExam: DictionaryResource[] = [
     category: '国际考试',
     tags: ['FCE'],
     url: '/dicts/fce-words.json',
-    length: 3522,
+    length: 3521,
     language: 'en',
     languageCategory: 'en',
   },

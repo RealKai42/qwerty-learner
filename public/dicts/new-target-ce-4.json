@@ -52,7 +52,7 @@
   {
     "name": "brace",
     "trans": [
-      "n. 支柱；[语] 大括号；曲柄",
+      "n. 支柱；大括号；曲柄",
       "vt. 支撑；振作起来；激励；撑牢",
       "adj. 曲柄的",
       "vi. 支持；打起精神"
@@ -99,7 +99,7 @@
     "name": "contingent",
     "trans": [
       "n. 分遣队；偶然事件；分得部分；代表团",
-      "adj. 因情况而异的；不一定的；偶然发生的；可能的；依情况而定的；偶然的；[逻]有条件的"
+      "adj. 因情况而异的；不一定的；偶然发生的；可能的；依情况而定的；偶然的；有条件的"
     ],
     "usphone": "kənˈtɪndʒənt",
     "ukphone": "kənˈtɪndʒənt"
@@ -196,8 +196,8 @@
     "trans": [
       "adj. 有雀斑的"
     ],
-    "usphone": "frekld",
-    "ukphone": "frekld"
+    "usphone": "ˈfrekld",
+    "ukphone": "ˈfrekld"
   },
   {
     "name": "gawky",
@@ -220,7 +220,7 @@
   {
     "name": "headgear",
     "trans": [
-      "n. 帽子；马首挽具；[矿业] 井架；牙齿矫正器"
+      "n. 帽子；马首挽具；井架；牙齿矫正器"
     ],
     "usphone": "ˈhedɡɪr",
     "ukphone": "ˈhedɡɪə(r)"
@@ -311,7 +311,7 @@
   {
     "name": "quotient",
     "trans": [
-      "n. [数] 商；系数；份额"
+      "n. 商；系数；份额"
     ],
     "usphone": "ˈkwoʊʃnt",
     "ukphone": "ˈkwəʊʃ(ə)nt"
@@ -922,7 +922,7 @@
   {
     "name": "chimpanzee",
     "trans": [
-      "n. [脊椎] 黑猩猩"
+      "n. 黑猩猩"
     ],
     "usphone": "ˌtʃɪmpænˈziː",
     "ukphone": "ˌtʃɪmpænˈziː"
@@ -1061,7 +1061,7 @@
   {
     "name": "methane",
     "trans": [
-      "n. [有化] 甲烷；[能源] 沼气"
+      "n. 甲烷；沼气"
     ],
     "usphone": "ˈmeθeɪn",
     "ukphone": "ˈmiːθeɪn"
@@ -1330,7 +1330,7 @@
   {
     "name": "buff",
     "trans": [
-      "n. 浅黄色；软皮；爱好者；[俚] 健康的身体",
+      "n. 浅黄色；软皮；爱好者；健康的身体",
       "vt. 有软皮摩擦；缓冲；擦亮，抛光某物"
     ],
     "usphone": "bʌf",
@@ -1744,7 +1744,7 @@
   {
     "name": "angular",
     "trans": [
-      "adj. [生物] 有角的；生硬的，笨拙的；瘦削的"
+      "adj. 有角的；生硬的，笨拙的；瘦削的"
     ],
     "usphone": "ˈæŋɡjələr",
     "ukphone": "ˈæŋɡjələ(r)"
@@ -1916,7 +1916,7 @@
   {
     "name": "geometric",
     "trans": [
-      "adj. 几何学的；[数] 几何学图形的"
+      "adj. 几何学的；几何学图形的"
     ],
     "usphone": "ˌdʒiːəˈmetrɪk",
     "ukphone": "ˌdʒiːəˈmetrɪk"
@@ -2134,7 +2134,7 @@
   {
     "name": "symbiotic",
     "trans": [
-      "adj. [生态] 共生的；共栖的"
+      "adj. 共生的；共栖的"
     ],
     "usphone": "ˌsɪmbaɪˈɑːtɪk",
     "ukphone": "ˌsɪmbaɪˈɒtɪk"
@@ -2151,7 +2151,7 @@
   {
     "name": "tensile",
     "trans": [
-      "adj. [力] 拉力的；可伸长的；可拉长的"
+      "adj. 拉力的；可伸长的；可拉长的"
     ],
     "usphone": "ˈtensl",
     "ukphone": "ˈtensaɪl"
@@ -2549,7 +2549,7 @@
     "name": "additive",
     "trans": [
       "n. 添加剂，添加物",
-      "adj. 附加的；[数] 加法的"
+      "adj. 附加的；加法的"
     ],
     "usphone": "ˈædətɪv",
     "ukphone": "ˈædətɪv"
@@ -2557,7 +2557,7 @@
   {
     "name": "binder",
     "trans": [
-      "n. [胶粘] 粘合剂；活页夹；装订工；捆缚者；用以绑缚之物"
+      "n. 粘合剂；活页夹；装订工；捆缚者；用以绑缚之物"
     ],
     "usphone": "ˈbaɪndər",
     "ukphone": "ˈbaɪndə(r)"
@@ -2691,9 +2691,9 @@
   {
     "name": "layer",
     "trans": [
-      "n. 层，层次；膜；[植]压条；放置者，计划者",
+      "n. 层，层次；膜；压条；放置者，计划者",
       "vt. 把…分层堆放；借助压条法；生根繁殖；将（头发）剪成不同层次",
-      "vi. 形成或分成层次；[植]通过压条法而生根"
+      "vi. 形成或分成层次；通过压条法而生根"
     ],
     "usphone": "ˈleɪər",
     "ukphone": "ˈleɪə(r)"
@@ -2778,7 +2778,7 @@
   {
     "name": "scanner",
     "trans": [
-      "n. [计] 扫描仪；扫描器；光电子扫描装置"
+      "n. 扫描仪；扫描器；光电子扫描装置"
     ],
     "usphone": "ˈskænər",
     "ukphone": "ˈskænə(r)"
@@ -3111,9 +3111,9 @@
   {
     "name": "decay",
     "trans": [
-      "n. 衰退，[核] 衰减；腐烂，腐朽",
+      "n. 衰退，衰减；腐烂，腐朽",
       "vt. 使腐烂，使腐败；使衰退，使衰落",
-      "vi. 衰退，[核] 衰减；腐烂，腐朽"
+      "vi. 衰退，衰减；腐烂，腐朽"
     ],
     "usphone": "dɪˈkeɪ",
     "ukphone": "dɪˈkeɪ"
@@ -3247,7 +3247,7 @@
   {
     "name": "lattice",
     "trans": [
-      "n. [晶体] 晶格；格子；格架",
+      "n. 晶格；格子；格架",
       "vt. 使成格子状"
     ],
     "usphone": "ˈlætɪs",
@@ -3282,7 +3282,7 @@
   {
     "name": "nicotine",
     "trans": [
-      "n. [有化] 尼古丁；[有化] 烟碱"
+      "n. 尼古丁；烟碱"
     ],
     "usphone": "ˈnɪkətiːn",
     "ukphone": "ˈnɪkətiːn"
@@ -3306,7 +3306,7 @@
   {
     "name": "paraffin",
     "trans": [
-      "n. 石蜡；[有化] 链烷烃；硬石蜡",
+      "n. 石蜡；链烷烃；硬石蜡",
       "vt. 用石蜡处理；涂石蜡于…"
     ],
     "usphone": "ˈpærəfɪn",
@@ -3600,7 +3600,7 @@
   {
     "name": "diode",
     "trans": [
-      "n. [电子] 二极管"
+      "n. 二极管"
     ],
     "usphone": "ˈdaɪoʊd",
     "ukphone": "ˈdaɪəʊd"
@@ -3905,7 +3905,7 @@
   {
     "name": "bacterial",
     "trans": [
-      "adj. [微] 细菌的"
+      "adj. 细菌的"
     ],
     "usphone": "bækˈtɪriəl",
     "ukphone": "bækˈtɪəriəl"
@@ -4054,7 +4054,7 @@
   {
     "name": "dissipation",
     "trans": [
-      "n. 浪费；消散；[物] 损耗"
+      "n. 浪费；消散；损耗"
     ],
     "usphone": "ˌdɪsɪˈpeɪʃn",
     "ukphone": "ˌdɪsɪˈpeɪʃn"
@@ -4176,7 +4176,7 @@
   {
     "name": "kinetic",
     "trans": [
-      "adj. [力] 运动的；活跃的"
+      "adj. 运动的；活跃的"
     ],
     "usphone": "kɪˈnetɪk",
     "ukphone": "kɪˈnetɪk"
@@ -4461,7 +4461,7 @@
   {
     "name": "asteroid",
     "trans": [
-      "n. [天] 小行星；[无脊椎] 海盘车；小游星",
+      "n. 小行星；海盘车；小游星",
       "adj. 星状的"
     ],
     "usphone": "ˈæstərɔɪd",
@@ -4536,7 +4536,7 @@
   {
     "name": "convection",
     "trans": [
-      "n. [流][气象] 对流；传送"
+      "n. 对流；传送"
     ],
     "usphone": "kənˈvekʃn",
     "ukphone": "kənˈvekʃn"
@@ -4705,7 +4705,7 @@
   {
     "name": "fusion",
     "trans": [
-      "n. 融合；熔化；熔接；融合物；[物] 核聚变"
+      "n. 融合；熔化；熔接；融合物；核聚变"
     ],
     "usphone": "ˈfjuːʒn",
     "ukphone": "ˈfjuːʒ(ə)n"
@@ -4739,7 +4739,7 @@
   {
     "name": "grasshopper",
     "trans": [
-      "n. 蚱蜢；[植保] 蝗虫；小型侦察机",
+      "n. 蚱蜢；蝗虫；小型侦察机",
       "vi. 见异思迁；蚱蜢似地跳"
     ],
     "usphone": "ˈɡræshɑːpər",
@@ -4973,7 +4973,7 @@
   {
     "name": "titanium",
     "trans": [
-      "n. [化学] 钛（金属元素）"
+      "n. 钛（金属元素）"
     ],
     "usphone": "tɪˈteɪniəm",
     "ukphone": "tɪˈteɪniəm"
@@ -5172,7 +5172,7 @@
   {
     "name": "bloodstream",
     "trans": [
-      "n. [生理] 血流，血液的流动"
+      "n. 血流，血液的流动"
     ],
     "usphone": "ˈblʌdstriːm",
     "ukphone": "ˈblʌdstriːm"
@@ -5289,7 +5289,7 @@
     "name": "external",
     "trans": [
       "n. 外部；外观；外面",
-      "adj. 外部的；表面的；[药] 外用的；外国的；外面的"
+      "adj. 外部的；表面的；外用的；外国的；外面的"
     ],
     "usphone": "ɪkˈstɜːrnl",
     "ukphone": "ɪkˈstɜːn(ə)l"
@@ -5398,7 +5398,7 @@
   {
     "name": "meteor",
     "trans": [
-      "n. 流星；[气象] 大气现象"
+      "n. 流星；大气现象"
     ],
     "usphone": "ˈmiːtiər",
     "ukphone": "ˈmiːtiə(r)"
@@ -5548,7 +5548,7 @@
   {
     "name": "swab",
     "trans": [
-      "n. 药签，[外科] 拭子；医用海绵，纱布；拖把，擦帚；无赖",
+      "n. 药签，拭子；医用海绵，纱布；拖把，擦帚；无赖",
       "vt. 打扫，擦拭；涂抹（药）于"
     ],
     "usphone": "swɑːb",
@@ -5831,7 +5831,7 @@
   {
     "name": "eyelid",
     "trans": [
-      "n. [解剖] 眼睑；眼皮"
+      "n. 眼睑；眼皮"
     ],
     "usphone": "ˈaɪlɪd",
     "ukphone": "ˈaɪlɪd"
@@ -5847,7 +5847,7 @@
   {
     "name": "handiwork",
     "trans": [
-      "n. 手工艺；[工经] 手工制品；行为后果"
+      "n. 手工艺；手工制品；行为后果"
     ],
     "usphone": "ˈhændiwɜːrk",
     "ukphone": "ˈhændiwɜːk"
@@ -5933,8 +5933,8 @@
     "trans": [
       "adj. 持有执照的；得到许可的"
     ],
-    "usphone": "laɪsnst",
-    "ukphone": "laɪsnst"
+    "usphone": "ˈlaɪsnst",
+    "ukphone": "ˈlaɪsnst"
   },
   {
     "name": "liposuction",
@@ -6152,7 +6152,7 @@
   {
     "name": "silicone",
     "trans": [
-      "n. 硅树脂；[口腔] 硅酮"
+      "n. 硅树脂；硅酮"
     ],
     "usphone": "ˈsɪlɪkoʊn",
     "ukphone": "ˈsɪlɪkəʊn"
@@ -6472,7 +6472,7 @@
   {
     "name": "collagen",
     "trans": [
-      "n. [生化] 胶原，胶原质"
+      "n. 胶原，胶原质"
     ],
     "usphone": "ˈkɑːlədʒən",
     "ukphone": "ˈkɒlədʒən"
@@ -6572,7 +6572,7 @@
   {
     "name": "gel",
     "trans": [
-      "n. [物化] 凝胶，胶体",
+      "n. 凝胶，胶体",
       "vi. 胶化"
     ],
     "usphone": "dʒel",
@@ -6614,7 +6614,7 @@
   {
     "name": "intervertebral",
     "trans": [
-      "adj. [解剖] 椎间的"
+      "adj. 椎间的"
     ],
     "usphone": "ˌɪntərˈvɜːrtəbrəl",
     "ukphone": "ˌɪntəˈvɜːtɪbr(ə)l"
@@ -6721,7 +6721,7 @@
   {
     "name": "pacemaker",
     "trans": [
-      "n. [基医] 起搏器；领跑者；标兵"
+      "n. 起搏器；领跑者；标兵"
     ],
     "usphone": "ˈpeɪsmeɪkər",
     "ukphone": "ˈpeɪsmeɪkə(r)"
@@ -6809,7 +6809,7 @@
   {
     "name": "stenosis",
     "trans": [
-      "n. （器官）[病理] 狭窄"
+      "n. （器官）狭窄"
     ],
     "usphone": "stɪˈnoʊsɪs",
     "ukphone": "stɪˈnəʊsɪs"
@@ -6834,7 +6834,7 @@
   {
     "name": "vertebra",
     "trans": [
-      "n. [解剖] 椎骨；[解剖] 脊椎"
+      "n. 椎骨；脊椎"
     ],
     "usphone": "ˈvɜːrtɪbrə",
     "ukphone": "ˈvɜːtɪbrə"
@@ -6947,7 +6947,7 @@
   {
     "name": "collection",
     "trans": [
-      "n. 采集，聚集；[税收] 征收；收藏品；募捐"
+      "n. 采集，聚集；征收；收藏品；募捐"
     ],
     "usphone": "kəˈlekʃn",
     "ukphone": "kəˈlekʃn"
@@ -7119,8 +7119,8 @@
     "trans": [
       "adj. 头发花白的；灰白的"
     ],
-    "usphone": "ɡrɪzld",
-    "ukphone": "ɡrɪzld"
+    "usphone": "ˈɡrɪzld",
+    "ukphone": "ˈɡrɪzld"
   },
   {
     "name": "hallelujah",
@@ -7150,7 +7150,7 @@
   {
     "name": "incinerator",
     "trans": [
-      "n. [环境][炉窑] 焚化炉，焚尸炉；焚烧装置"
+      "n. 焚化炉，焚尸炉；焚烧装置"
     ],
     "usphone": "ɪnˈsɪnəreɪtər",
     "ukphone": "ɪnˈsɪnəreɪtə(r)"
@@ -7262,7 +7262,7 @@
   {
     "name": "polyethylene",
     "trans": [
-      "n. [高分子] 聚乙烯"
+      "n. 聚乙烯"
     ],
     "usphone": "ˌpɑːliˈeθəliːn",
     "ukphone": "ˌpɒliˈeθəliːn"
@@ -7617,7 +7617,7 @@
   {
     "name": "arid",
     "trans": [
-      "adj. 干旱的；不毛的，[农] 荒芜的"
+      "adj. 干旱的；不毛的，荒芜的"
     ],
     "usphone": "ˈærɪd",
     "ukphone": "ˈærɪd"
@@ -7650,7 +7650,7 @@
   {
     "name": "dengue",
     "trans": [
-      "n. [内科] 登革热"
+      "n. 登革热"
     ],
     "usphone": "ˈdeŋɡi",
     "ukphone": "ˈdeŋɡi"
@@ -7774,7 +7774,7 @@
   {
     "name": "irrigation",
     "trans": [
-      "n. 灌溉；[临床] 冲洗；冲洗法"
+      "n. 灌溉；冲洗；冲洗法"
     ],
     "usphone": "ˌɪrɪˈɡeɪʃn",
     "ukphone": "ˌɪrɪˈɡeɪʃn"
@@ -7806,7 +7806,7 @@
   {
     "name": "magnitude",
     "trans": [
-      "n. 大小；量级；[地震] 震级；重要；光度"
+      "n. 大小；量级；震级；重要；光度"
     ],
     "usphone": "ˈmæɡnɪtuːd",
     "ukphone": "ˈmæɡnɪtjuːd"
@@ -7814,7 +7814,7 @@
   {
     "name": "malaria",
     "trans": [
-      "n. [内科] 疟疾；瘴气"
+      "n. 疟疾；瘴气"
     ],
     "usphone": "məˈleriə",
     "ukphone": "məˈleəriə"
@@ -7905,7 +7905,7 @@
   {
     "name": "runoff",
     "trans": [
-      "n. [水文] 径流；决赛；流走的东西",
+      "n. 径流；决赛；流走的东西",
       "adj. 决胜的"
     ],
     "usphone": "ˈrʌnɔːf",
