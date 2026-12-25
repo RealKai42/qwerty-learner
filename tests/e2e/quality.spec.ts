@@ -298,3 +298,37 @@ test('a dictionary is found by a part of the name it had, which is not offered a
   await search.fill('Categorized Vocab 第九版')
   await expect(page.getByText('Categorized Vocab.', { exact: true })).toHaveCount(0)
 })
+
+test('the search of the articles stays beside the way out, and shows its results from the top', async ({ page }) => {
+  await page.goto('/articles')
+  const search = page.getByRole('searchbox', { name: '搜索文章' })
+  const close = page.getByRole('button', { name: '返回练习' })
+  const middle = async (part: typeof search) => {
+    const { y, height } = (await part.boundingBox()) ?? { y: 0, height: 0 }
+    return y + height / 2
+  }
+  for (const width of [640, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 720 })
+    expect(Math.abs((await middle(search)) - (await middle(close))), `at ${width}`).toBeLessThan(2)
+    expect(
+      Math.abs((await middle(page.getByRole('heading', { level: 1, name: '文章' }))) - (await middle(close))),
+      `at ${width}`,
+    ).toBeLessThan(2)
+  }
+
+  const list = page.locator('[data-scroll]')
+  await list.evaluate((element) => element.scrollTo({ top: 2000 }))
+  await expect(search).toBeInViewport({ ratio: 1 })
+  // Many results, so that the list could stay where it was.
+  await search.fill('简单')
+  await expect(page.getByRole('status')).toHaveText(/^找到 \d+ 篇$/)
+  await expect.poll(() => list.evaluate((element) => element.scrollTop)).toBe(0)
+
+  // Esc empties the search, goes to the box, and only then leaves.
+  await search.press('Escape')
+  await expect(search).toHaveValue('')
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('textbox').first()).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+})
