@@ -41,6 +41,7 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
   return (
     <Section
       id="stats-sentences"
+      share="sentences"
       title={t('analysis.sentences.title', { total: formatNumber(sentences.length) })}
       note={`${remembered > 0 ? t('analysis.sentences.remembered', { total: formatNumber(remembered) }) : ''}${t(
         'analysis.sentences.note',

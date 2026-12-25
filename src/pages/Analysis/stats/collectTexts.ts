@@ -41,6 +41,9 @@ export type ArticleStats = {
   lastTime: number
 }
 
+export const isFinishedArticle = ({ progress, rounds }: ArticleStats) =>
+  (progress?.finishCount ?? 0) > 0 || rounds.some(({ isComplete }) => isComplete)
+
 export type TroubleWord = { word: string; count: number; isPeeked: boolean }
 
 export type TextStats = {

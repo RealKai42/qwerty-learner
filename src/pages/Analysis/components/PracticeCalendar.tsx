@@ -3,6 +3,7 @@ import { useElementWidth } from '../hooks/useElementWidth'
 import { getMonthNames } from '../monthNames'
 import type { Stats } from '../stats/collect'
 import { getMonday, getWeekday } from '../stats/collect'
+import { getDayLevel } from '../stats/levels'
 import { describeDay } from './describeDay'
 import type { KeyboardEvent } from 'react'
 import { useRef } from 'react'
@@ -11,12 +12,6 @@ import { useTranslation } from 'react-i18next'
 const MAX_CELL = 20
 const TOP = 22
 const STEPS: Record<string, number> = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }
-
-/**
- * By the letters, so that words, sentences and articles count alike. A chapter of 20 words has about 140, and the
- * strongest colour is for a day with five chapters.
- */
-const getLevel = (letters: number) => (letters === 0 ? 0 : letters < 140 ? 1 : letters < 350 ? 2 : letters < 700 ? 3 : 4)
 
 type PracticeCalendarProps = {
   days: Stats['days']
@@ -73,7 +68,7 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
               width={size}
               height={size}
               rx={size * 0.22}
-              fill={`var(--level-${getLevel(stats?.letters ?? 0)})`}
+              fill={`var(--level-${getDayLevel(stats?.letters ?? 0)})`}
               stroke={day === selectedDay ? 'var(--accent)' : 'transparent'}
               strokeWidth={2}
               data-day={day}

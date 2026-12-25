@@ -356,6 +356,78 @@
       "note": "Only what you copied. Five characters are a word, as in the results of the sentences and texts. The speed of the words counts in another way.",
       "accuracy": "Sentences and texts: accuracy by week",
       "accuracyNote": "Only what you copied. The share of right keys."
+    },
+    "share": {
+      "button": "Share",
+      "title": "Share your statistics",
+      "open": "Share \"{{title}}\"",
+      "pick": "Choose another picture",
+      "picture": "Share picture: {{text}}",
+      "names": {
+        "words": "Words",
+        "days": "Days",
+        "hours": "Hours",
+        "speed": "Speed",
+        "dict": "Dictionary",
+        "key": "Worst key",
+        "mix": "Mixed up",
+        "pauses": "Pauses",
+        "books": "Texts",
+        "sentences": "Sentences"
+      },
+      "fingers": "Keyboard",
+      "words": {
+        "unit": "words",
+        "note": "Every dot is a word",
+        "remembered": "{{total}} of them shine: right again on a later day"
+      },
+      "sentences": {
+        "unit": "sentences",
+        "note": "Every dot is a sentence",
+        "remembered": "{{total}} of them shine: typed again from memory"
+      },
+      "days": {
+        "unit": "days",
+        "note": "Of practice since {{date}}",
+        "month": "{{name}}"
+      },
+      "hours": {
+        "title": ["{{start}}:00 to {{end}}:00", "is my keyboard time"],
+        "note": "{{share}} of my letters are from these hours",
+        "parts": {
+          "dawn": "",
+          "early": "",
+          "morning": "",
+          "noon": "",
+          "afternoon": "",
+          "evening": ""
+        }
+      },
+      "speed": {
+        "note": "Faster at typing words than when I began"
+      },
+      "dict": {
+        "done": "{{done}} chapters done",
+        "of": "of {{total}}",
+        "finished": "Finished",
+        "all": "All {{total}} chapters"
+      },
+      "key": {
+        "title": "{{key}} is my nemesis",
+        "note": "About {{total}} misses in 100 tries"
+      },
+      "mix": {
+        "title": ["Going for {{expected}},", "I hit {{typed}}"],
+        "note": "{{total}} times so far"
+      },
+      "pauses": {
+        "title": ["These words always", "make me stop halfway"]
+      },
+      "books": {
+        "unit": "English texts",
+        "note": "Typed to the end, letter by letter",
+        "recent": "The shelf has the last {{total}}"
+      }
     }
   },
   "word": {

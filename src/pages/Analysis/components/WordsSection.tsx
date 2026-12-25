@@ -55,6 +55,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
   return (
     <Section
       id="stats-words"
+      share="words"
       title={t('analysis.words.title', { total: formatNumber(words.length) })}
       note={`${remembered > 0 ? t('analysis.words.remembered', { total: formatNumber(remembered) }) : ''}${t('analysis.words.note')}`}
       actions={<ReviewButton />}
