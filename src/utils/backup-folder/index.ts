@@ -1,5 +1,5 @@
 import type { SaveRequest, SaveResponse } from './files'
-import { NOTE, NOTE_NAME, isBackupFileName } from './files'
+import { EARLIER_AGES, EARLIER_DAYS, NOTE, NOTE_NAME, isBackupFileName } from './files'
 import type { RecordCounts, SavedEnds } from './removed'
 import { RECORD_KINDS, countUpTo, forgetFloors, readFloors } from './removed'
 import { readSettings } from '@/store/backupStateAtom'
@@ -35,6 +35,8 @@ export type FolderStatus =
 
 export type FolderState = { status: FolderStatus; folderName?: string; savedAt?: number; isSaving?: boolean }
 
+type EarlierState = { at: number; days: number }
+
 /** What all tabs know about the file. */
 type Meta = {
   folderName: string
@@ -48,6 +50,8 @@ type Meta = {
   savedEnds?: SavedEnds
   /** What the file had at its end after the last write, to know it again. */
   mark?: string
+  /** When the earlier versions beside the file got their content, and on how many days there was practice since. */
+  earlier?: { day: string; 1: EarlierState; 2: EarlierState }
   failures?: number
 }
 
@@ -297,13 +301,25 @@ async function save() {
     const start = Date.now()
     const extras = JSON.stringify(await readBackupExtras()).slice(1, -1)
     const spareId = createFileId()
+    // Days with practice since the earlier versions moved on. A new file starts without them.
+    const now = Date.now()
+    const today = new Date(now).toDateString()
+    const { earlier } = meta
+    const dayStep = earlier && earlier.day !== today ? 1 : 0
+    // A time in the future is of a clock that was wrong, and says nothing.
+    const isDue = (number: 1 | 2) =>
+      earlier !== undefined &&
+      earlier[number].days + dayStep >= EARLIER_DAYS[number] &&
+      (earlier[number].at > now || now - earlier[number].at >= EARLIER_AGES[number])
+    const move = (number: 1 | 2, isKept: boolean): EarlierState =>
+      isKept || !earlier ? { at: now, days: 0 } : { ...earlier[number], days: earlier[number].days + dayStep }
     const saved = await runWorker({
       folder,
       fileId: isShrunk ? spareId : meta.fileId,
       mark: isShrunk ? undefined : meta.mark,
       spareId: isShrunk ? createFileId() : spareId,
       databaseName: db.name,
-      now: Date.now(),
+      isDue: { 1: isDue(1), 2: isDue(2) },
       extras,
     })
     const savedAt = Date.now()
@@ -316,6 +332,7 @@ async function save() {
         fileId: saved.fileId,
         mark: saved.mark,
         savedAt,
+        earlier: saved.fileId === meta.fileId ? { day: today, 1: move(1, saved.kept[1]), 2: move(2, saved.kept[2]) } : undefined,
         saved: description,
         savedCounts: counts,
         savedEnds: ends,

@@ -432,34 +432,78 @@ test('older records that were merged in while the folder waits do not hide a los
   await expect.poll(() => sizesOf(page)).toEqual([300, 350])
 })
 
+const earlierOf = async (page: Page) =>
+  (await earlierIn(page)).map(({ name, backup }) => `${name.match(/earlier\d/)?.[0]} ${wordsIn(backup)}`)
+/** A chapter on a day that many days from now, and the size of the file after it. */
+async function practiceOn(page: Page, day: number, size: number) {
+  await page.clock.install({ time: Date.now() + day * DAY })
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([size])
+}
+
 test('the file from before is kept as an earlier version, one of a week ago and one of a month ago', async ({ page }) => {
+  test.setTimeout(120_000)
   await connected(page, 250)
   expect(await earlierIn(page)).toHaveLength(0)
-  const earlier = async () => (await earlierIn(page)).map(({ name, backup }) => `${name.match(/earlier\d/)?.[0]} ${wordsIn(backup)}`)
 
   // The first time the file is replaced, what it had stays beside it. After that not every time.
   await finishChapter(page)
   await expect.poll(() => sizesOf(page)).toEqual([252])
-  expect(await earlier()).toEqual(['earlier1 250'])
+  expect(await earlierOf(page)).toEqual(['earlier1 250'])
   await finishChapter(page)
   await expect.poll(() => sizesOf(page)).toEqual([254])
-  expect(await earlier()).toEqual(['earlier1 250'])
+  expect(await earlierOf(page)).toEqual(['earlier1 250'])
 
-  // More than a week later: the file moves on to the first place, and what was there to the second.
-  await page.clock.install({ time: Date.now() + 8 * DAY })
-  await finishChapter(page)
-  await expect.poll(() => sizesOf(page)).toEqual([256])
-  expect(await earlier()).toEqual(['earlier1 254', 'earlier2 250'])
+  // A week of practice later, the file moves on to the first place, and what was there to the second.
+  for (let day = 1; day <= 6; day++) await practiceOn(page, day, 254 + day * 2)
+  expect(await earlierOf(page)).toEqual(['earlier1 250'])
+  await practiceOn(page, 7, 268)
+  expect(await earlierOf(page)).toEqual(['earlier1 266', 'earlier2 250'])
 
-  // The second place keeps its content for a month.
-  await page.clock.install({ time: Date.now() + 16 * DAY })
+  // The second place keeps its content for a month: another week moves only the first.
+  await page.evaluate(() => {
+    const meta = JSON.parse(localStorage.getItem('backupFolder') as string)
+    meta.earlier[1].days = 6
+    localStorage.setItem('backupFolder', JSON.stringify(meta))
+  })
+  await practiceOn(page, 15, 270)
+  expect(await earlierOf(page)).toEqual(['earlier1 268', 'earlier2 250'])
+  await page.evaluate(() => {
+    const meta = JSON.parse(localStorage.getItem('backupFolder') as string)
+    meta.earlier[1].days = 6
+    meta.earlier[2].days = 29
+    localStorage.setItem('backupFolder', JSON.stringify(meta))
+  })
+  await practiceOn(page, 40, 272)
+  expect(await earlierOf(page)).toEqual(['earlier1 270', 'earlier2 268'])
+})
+
+test('a clock that jumps does not move the earlier versions on', async ({ page }) => {
+  test.setTimeout(120_000)
+  await connected(page, 250)
   await finishChapter(page)
-  await expect.poll(() => sizesOf(page)).toEqual([258])
-  expect(await earlier()).toEqual(['earlier1 256', 'earlier2 250'])
-  await page.clock.install({ time: Date.now() + 40 * DAY })
+  await expect.poll(() => sizesOf(page)).toEqual([252])
+  // Every other visit, the computer believes that it is 40 days later.
+  for (let visit = 1; visit <= 5; visit++) await practiceOn(page, visit % 2 ? 40 : 0, 252 + visit * 2)
+  expect(await earlierOf(page)).toEqual(['earlier1 250'])
+})
+
+test('when the earlier version can not be written, the new records go to another file', async ({ page }) => {
+  await connected(page, 250)
+  const [{ name }] = await backupsIn(page)
+  // A folder with the name of the earlier version stands in the way.
+  await page.evaluate(
+    async ({ folder, name }) =>
+      (await (await navigator.storage.getDirectory()).getDirectoryHandle(folder)).getDirectoryHandle(name, { create: true }),
+    { folder: FOLDER, name: name.replace('.gz', '-earlier1.gz') },
+  )
   await finishChapter(page)
-  await expect.poll(() => sizesOf(page)).toEqual([260])
-  expect(await earlier()).toEqual(['earlier1 258', 'earlier2 256'])
+  await expect.poll(() => sizesOf(page)).toEqual([250, 252])
+  expect((await meta(page)).failures).toBe(0)
+  // The new file has its own earlier version from the next time on.
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([250, 254])
+  expect(await earlierOf(page)).toEqual(['earlier1 252'])
 })
 
 test('even when the site is wrong about what the file has, the earlier version still has it', async ({ page }) => {

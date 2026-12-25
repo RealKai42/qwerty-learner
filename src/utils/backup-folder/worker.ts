@@ -1,5 +1,5 @@
 import type { SaveRequest, SaveResponse } from './files'
-import { EARLIER_AGES, getEarlierName, getFileName } from './files'
+import { getEarlierName, getFileName } from './files'
 import Dexie from 'dexie'
 
 /**
@@ -39,32 +39,45 @@ async function findFile(folder: FileSystemDirectoryHandle, fileName: string): Pr
   }
 }
 
+const withLife = () =>
+  new TransformStream<Uint8Array, Uint8Array>({
+    transform(chunk, controller) {
+      showLife()
+      controller.enqueue(chunk)
+    },
+  })
+
 async function copyFile(folder: FileSystemDirectoryHandle, from: File, toName: string) {
   const writable = await (await folder.getFileHandle(toName, { create: true })).createWritable()
   try {
-    await from.stream().pipeTo(writable)
+    await from.stream().pipeThrough(withLife()).pipeTo(writable)
   } catch (error) {
     await writable.abort().catch(() => undefined)
     throw error
   }
-  showLife()
 }
 
-/** Keeps the file that is about to be replaced, when the earlier versions are old enough to move on. */
-async function keepEarlier(folder: FileSystemDirectoryHandle, fileId: string, now: number) {
+/**
+ * Keeps the file that is about to be replaced, when the earlier versions are old enough to move on. Returns which of
+ * them have got new content.
+ */
+async function keepEarlier(folder: FileSystemDirectoryHandle, fileId: string, isDue: SaveRequest['isDue']) {
+  const kept = { 1: false, 2: false }
   const current = await findFile(folder, getFileName(fileId))
-  if (!current || current.size === 0) return
-  const isDue = (file: File | undefined, number: 1 | 2) => !file || Math.abs(now - file.lastModified) >= EARLIER_AGES[number]
+  if (!current || current.size === 0) return kept
   const first = await findFile(folder, getEarlierName(fileId, 1))
-  if (!isDue(first, 1)) return
+  if (first && !isDue[1]) return kept
   // The older one first, so that its content is never in the folder less than once.
-  if (first && first.size > 0 && isDue(await findFile(folder, getEarlierName(fileId, 2)), 2)) {
+  if (first && first.size > 0 && (isDue[2] || !(await findFile(folder, getEarlierName(fileId, 2))))) {
     await copyFile(folder, first, getEarlierName(fileId, 2))
+    kept[2] = true
   }
   await copyFile(folder, current, getEarlierName(fileId, 1))
+  kept[1] = true
+  return kept
 }
 
-async function save({ folder, fileId, mark, spareId, databaseName, extras, now }: SaveRequest) {
+async function save({ folder, fileId, mark, spareId, databaseName, extras, isDue }: SaveRequest) {
   showLife()
   // The library expects a global `regeneratorRuntime`, which no browser has.
   await import('regenerator-runtime/runtime')
@@ -91,28 +104,31 @@ async function save({ folder, fileId, mark, spareId, databaseName, extras, now }
     // back to an earlier state, or when a copy of the profile writes to the same folder. Then the file may hold what
     // this browser does not have, so it stays, and a new one begins.
     const current = await readMarkOf(folder, getFileName(fileId))
-    const id = current === undefined || current === mark ? fileId : spareId
+    let id = current === undefined || current === mark ? fileId : spareId
 
-    // A failure here stops the write: the file is not replaced without a copy of it.
-    if (id === fileId) await keepEarlier(folder, fileId, now)
+    // The file is not replaced without a copy of it. When the copy can't be made, the new records still must get
+    // out of the browser: they go to a new file, and the one from before stays.
+    let kept = { 1: false, 2: false }
+    if (id === fileId) {
+      try {
+        kept = await keepEarlier(folder, fileId, isDue)
+      } catch (error) {
+        console.error('Failed to keep the earlier version:', error)
+        id = spareId
+      }
+    }
 
     const file = await folder.getFileHandle(getFileName(id), { create: true })
     const writable = await file.createWritable()
-    const life = new TransformStream<Uint8Array, Uint8Array>({
-      transform(chunk, controller) {
-        showLife()
-        controller.enqueue(chunk)
-      },
-    })
     try {
-      await backup.stream().pipeThrough(new CompressionStream('gzip')).pipeThrough(life).pipeTo(writable)
+      await backup.stream().pipeThrough(new CompressionStream('gzip')).pipeThrough(withLife()).pipeTo(writable)
     } catch (error) {
       await writable.abort().catch(() => undefined)
       throw error
     }
     const { size } = await file.getFile()
     if (size === 0) throw new Error('The file is empty')
-    return { fileId: id, size, mark: await readMark(file) }
+    return { fileId: id, size, mark: await readMark(file), kept }
   } finally {
     db.close()
   }

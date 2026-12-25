@@ -12,7 +12,12 @@ export const getFileName = (fileId: string) => `Qwerty-Learner-AutoSave-${fileId
  */
 export const getEarlierName = (fileId: string, number: 1 | 2) => `Qwerty-Learner-AutoSave-${fileId}-earlier${number}.gz`
 export const isEarlierName = (name: string) => /^Qwerty-Learner-AutoSave-.+-earlier[12]\.gz$/i.test(name)
+/**
+ * An earlier version moves on when it is this old, and when there was practice on this many days since. The days are
+ * there for a computer with a wrong clock: its time alone could move both versions on within a few visits.
+ */
 export const EARLIER_AGES = { 1: 7 * 86_400_000, 2: 30 * 86_400_000 }
+export const EARLIER_DAYS = { 1: 7, 2: 30 }
 
 export const NOTE_NAME = '这是什么 - README.txt'
 export const NOTE = `这个文件夹里是 Qwerty Learner 自动保存的练习记录。
@@ -33,11 +38,11 @@ export type SaveRequest = {
   /** For a new file, when the one in the folder is not the one that was written last. */
   spareId: string
   databaseName: string
-  /** The time of the page, to tell the age of the earlier versions. */
-  now: number
+  /** Whether the earlier versions are old enough to move on. One that is missing is made in any case. */
+  isDue: { 1: boolean; 2: boolean }
   /** The fields of the backup beside the records, as JSON without the braces. */
   extras: string
 }
 export type SaveResponse =
   /** A sign of life, so that a write that hangs can be told from a long one. */
-  { isAlive: true } | { fileId: string; size: number; mark: string } | { error: string; message: string }
+  { isAlive: true } | { fileId: string; size: number; mark: string; kept: { 1: boolean; 2: boolean } } | { error: string; message: string }
