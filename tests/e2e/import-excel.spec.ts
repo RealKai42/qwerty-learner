@@ -108,7 +108,7 @@ test('cells of every kind: parts in colours, readings, dates, numbers and marks 
       'xl/styles.xml': `<styleSheet><numFmts><numFmt numFmtId="176" formatCode="yyyy&quot;年&quot;m&quot;月&quot;"/></numFmts><cellXfs><xf numFmtId="0"/><xf numFmtId="176"/></cellXfs></styleSheet>`,
     }),
   )
-  await expect(list(page)).toHaveValue('单词\t释义\n# 2024-03-01\ncat\t猫；猫咪\ndog & cat\t0.3')
+  await expect(list(page)).toHaveValue('单词\t释义\n# 2024-03-01\ncat\t猫\n#NAME?\t猫咪\ndog & cat\t0.3')
 })
 
 test('a page with a table that is called .xls', async ({ page }) => {
@@ -173,4 +173,117 @@ test('20,000 words are read in a few seconds', async ({ page }) => {
   await choose(page, 'big.xlsx', workbook({ Sheet1: utils.aoa_to_sheet([['单词', '词性', '释义'], ...rows]) }))
   await expect(page.getByText('20001 行')).toBeVisible({ timeout: 20000 })
   expect(Date.now() - start).toBeLessThan(15000)
+})
+
+test('what is not sure stays, and the user is told where to look', async ({ page }) => {
+  const words = utils.aoa_to_sheet([
+    ['四级核心词汇'],
+    ['单词', '释义', '例句'],
+    ['un-', '不', ''],
+    ['x', '能……的', ''],
+    ['large', '"', 'A large cat.'],
+    ['cat', '猫', ''],
+    ['huge', '"', ''],
+    ['dog 狗', '', ''],
+    ['bird', '鸟', ''],
+  ])
+  words['A4'] = { t: 'e', v: 0x1d, w: '#NAME?' }
+  const book = utils.book_new()
+  utils.book_append_sheet(book, words, '单词')
+  utils.book_append_sheet(book, utils.aoa_to_sheet([['old', '旧的']]), '旧词')
+  book.Workbook = { Sheets: [{ Hidden: 0 }, { Hidden: 1 }] }
+  await openImport(page)
+  await choose(page, 'words.xlsx', write(book, { bookType: 'xlsx', type: 'buffer' }))
+  const notes = page.getByRole('status').getByRole('listitem')
+  await expect(notes).toHaveText([/没有导入：旧词$/, /没有用到这几列：例句$/, /没有导入：四级核心词汇$/, /^有 1 格是 Excel 的错误值/])
+
+  await page.getByRole('button', { name: '下一步' }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(7)
+  await expect(page.getByRole('textbox', { name: 'un- 的释义', exact: true })).toHaveValue('不')
+  await expect(page.getByRole('textbox', { name: 'cat 的释义', exact: true })).toHaveValue('猫')
+  await page.getByRole('button', { name: /需要看一下/ }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(5)
+  const row = (word: string) =>
+    page.getByRole('listitem').filter({ has: page.getByRole('textbox', { name: `${word} 的释义`, exact: true }) })
+  await expect(row('#NAME?')).toContainText('没有认出单词')
+  await expect(row('large')).toContainText('像是「同上」')
+  await expect(row('huge')).toContainText('像是「同上」')
+  await expect(row('dog')).toContainText('从一格里拆开的')
+  await expect(page.getByRole('button', { name: '保存 6 个词，开始练习' })).toBeEnabled()
+
+  // Once the user has corrected a row, there is nothing left to say about it.
+  await page.getByRole('textbox', { name: 'large 的释义', exact: true }).fill('大的')
+  await expect(row('large')).not.toContainText('同上')
+  await page.getByRole('textbox', { name: '第 2 行的单词' }).fill('-able')
+  await expect(page.getByRole('button', { name: '保存 7 个词，开始练习' })).toBeEnabled()
+})
+
+test('a formula that was never worked out keeps its row', async ({ page }) => {
+  const cell = (text: string) => `<c t="inlineStr"><is><t>${text}</t></is></c>`
+  const row = (...cells: string[]) => `<row>${cells.join('')}</row>`
+  const sheet = `<worksheet><sheetData>${row(cell('单词'), cell('释义'))}${row(cell('cat'), cell('猫'))}
+    ${row('<c><f>LOWER("DOG")</f><v></v></c>', cell('狗'))}${row(cell('bird'), '<c><f>X</f></c>')}
+    ${row(cell('bank'), cell('银行'))}${row('<c t="str"><f>IF(A9="","",A9)</f><v></v></c>', cell('河岸'))}${row(
+    '<c t="s"/>',
+    cell('岸'),
+  )}</sheetData></worksheet>`
+  await openImport(page)
+  await choose(page, 'words.xlsx', rawWorkbook(sheet, { 'xl/sharedStrings.xml': '<sst><si><t>wrong</t></si></sst>' }))
+  await expect(list(page)).toHaveValue('单词\t释义\ncat\t猫\n#CALC!\t狗\nbird\t\nbank\t银行；河岸；岸')
+  await expect(page.getByRole('status')).toContainText('有 2 格是 Excel 的错误值，或公式还没算出结果')
+})
+
+test('a small file with a million empty rows, or with very many empty cells, does not stop the page', async ({ page }) => {
+  const words = ['cat', 'dog']
+    .map((word, i) => `<row r="${i + 1}"><c r="A${i + 1}" t="inlineStr"><is><t>${word}</t></is></c></row>`)
+    .join('')
+  const rows = Array.from({ length: 1_048_573 }, (_, i) => `<row r="${i + 3}"><c r="A${i + 3}" s="1"/><c r="B${i + 3}" s="1"/></row>`).join(
+    '',
+  )
+  await openImport(page)
+  for (const more of [rows, `<row r="3">${'<c/>'.repeat(23_000_000)}</row>`]) {
+    await list(page).fill('')
+    await page.evaluate(() => {
+      const state = { longest: 0, last: performance.now() }
+      Object.assign(window, { state })
+      setInterval(() => {
+        state.longest = Math.max(state.longest, performance.now() - state.last)
+        state.last = performance.now()
+      }, 20)
+    })
+    await choose(page, 'styled.xlsx', rawWorkbook(`<worksheet><sheetData>${words}${more}</sheetData></worksheet>`))
+    await expect(list(page)).toHaveValue('cat\ndog', { timeout: 30_000 })
+    // It took 20 seconds when the browser built a document out of it.
+    expect(await page.evaluate(() => (window as unknown as { state: { longest: number } }).state.longest)).toBeLessThan(5000)
+  }
+})
+
+test('a sheet that is missing in the file is named, and none at all is a broken file', async ({ page }) => {
+  const sheet = '<worksheet><sheetData><row><c t="inlineStr"><is><t>cat</t></is></c></row></sheetData></worksheet>'
+  const relations = (target: string) => ({
+    'xl/workbook.xml': `<workbook xmlns:r="r"><sheets><sheet name="A" r:id="rId1"/><sheet name="B" r:id="rId2"/></sheets></workbook>`,
+    'xl/_rels/workbook.xml.rels': `<Relationships><Relationship Id="rId1" Target="${target}"/><Relationship Id="rId2" Target="worksheets/none.xml"/></Relationships>`,
+  })
+  await openImport(page)
+  await choose(page, 'one.xlsx', rawWorkbook(sheet, relations('./worksheets/sheet1.xml')))
+  await expect(list(page)).toHaveValue('cat')
+  await expect(page.getByRole('status')).toContainText('没有导入：B')
+  await choose(page, 'none.xlsx', rawWorkbook(sheet, relations('worksheets/other.xml')))
+  await expect(page.getByRole('alert')).toContainText('可能已经损坏')
+})
+
+test('a file dropped on the second step does not open in the browser', async ({ page }) => {
+  await openImport(page)
+  await list(page).fill('cat 猫')
+  await page.getByRole('button', { name: '下一步' }).click()
+  await expect(page.getByRole('textbox', { name: 'cat 的释义', exact: true })).toBeVisible()
+  const isStopped = await page.evaluate(() =>
+    ['dragover', 'drop'].map((type) => {
+      const dataTransfer = new DataTransfer()
+      dataTransfer.items.add(new File(['dog,狗'], 'words.csv'))
+      return !document.body.dispatchEvent(new DragEvent(type, { dataTransfer, bubbles: true, cancelable: true }))
+    }),
+  )
+  expect(isStopped).toEqual([true, true])
+  await expect(page.getByRole('textbox', { name: 'cat 的释义', exact: true })).toHaveValue('猫')
 })

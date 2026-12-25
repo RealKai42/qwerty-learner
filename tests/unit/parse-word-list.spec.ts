@@ -320,3 +320,17 @@ test('a few words between the remarks of an AI keep their columns', () => {
   }
   expect(read('整理如下：\nabandon | 放弃')).toEqual([' => 整理如下：', 'abandon => 放弃'])
 })
+
+test('words that are numbers, pasted without a head, are not lost', () => {
+  const rows = parseWordList('24/7\t全天候\n911\t报警电话\ncat\t猫').rows
+  expect(rows.map(({ name, trans }) => [name, trans])).toEqual([
+    ['24/7', '全天候'],
+    ['', '911 报警电话'],
+    ['cat', '猫'],
+  ])
+})
+
+test('quotes that mean "as above" in a CSV file', () => {
+  const rows = parseWordList('big,大的\nlarge,"\ncat,猫\nhuge,"\ndog,狗').rows
+  expect(rows.map(({ name }) => name)).toEqual(['big', 'large', 'cat', 'huge', 'dog'])
+})

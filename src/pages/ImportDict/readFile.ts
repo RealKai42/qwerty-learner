@@ -1,9 +1,10 @@
 import { decodeText } from './decodeText'
 import { MAX_EXCEL_BYTES, MAX_FILE_BYTES } from './limits'
 import type { ExcelProblem } from './readExcel'
+import type { ReadingNotes } from './sheetsToText'
 
 export type FileProblem = ExcelProblem | 'empty' | 'offline'
-export type WordFile = { text: string; skipped?: string[] } | { problem: FileProblem }
+export type WordFile = { text: string; notes?: ReadingNotes } | { problem: FileProblem }
 
 /** The words of a file that the user has chosen, as text. What reads Excel is only loaded for such a file. */
 export async function readFile(file: File): Promise<WordFile> {
@@ -32,7 +33,7 @@ export async function readFile(file: File): Promise<WordFile> {
     return { problem: 'offline' }
   }
   const [{ readExcel }, { sheetsToText }] = modules
-  const excel = readExcel(bytes, html)
+  const excel = await readExcel(bytes, html)
   if ('problem' in excel) return excel
   const result = sheetsToText(excel.sheets)
   if (!result.text) return { problem: 'empty' }

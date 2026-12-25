@@ -1,3 +1,4 @@
+import { toCheckRows } from '@/pages/ImportDict/checkRows'
 import { parseWordList } from '@/pages/ImportDict/parseWordList'
 import type { Sheet } from '@/pages/ImportDict/readExcel'
 import { sheetsToText } from '@/pages/ImportDict/sheetsToText'
@@ -141,7 +142,7 @@ test('each sheet has columns of its own, and the ones without words are named', 
     ),
   ]
   expect(read(...sheets)).toEqual(['动物 | cat | 猫', '水果 | apple | 苹果'])
-  expect(sheetsToText(sheets).skipped).toEqual(['说明'])
+  expect(sheetsToText(sheets).notes.sheets).toEqual(['说明'])
   // The names that Excel gives say nothing.
   expect(read(sheet([['cat', '猫']]), sheet([['dog', '狗']], { name: 'Sheet2' }))).toEqual(['cat | 猫', 'dog | 狗'])
 })
@@ -239,4 +240,174 @@ test('a number before the word is left out', () => {
         .join('\n'),
     ).rows.map(({ name }) => name),
   ).toEqual(names.slice(0, 5))
+})
+
+/** The rows as they are when the user looks through them, with what the page says about each. */
+const check = (rows: string[][], more: Partial<Sheet> = {}) =>
+  toCheckRows(parseWordList(sheetsToText([sheet(rows, more)]).text).rows).map(({ title, name, trans, issue, isRemoved }) =>
+    [title, name, trans, issue && `(${issue})`, isRemoved && '(removed)'].filter(Boolean).join(' | '),
+  )
+const notesOf = (rows: string[][], more: Partial<Sheet> = {}) => sheetsToText([sheet(rows, more)]).notes
+
+test('a quote that means "as above" swallows no words', () => {
+  const words = [
+    ['big', '大的'],
+    ['large', '"'],
+    ['cat', '猫'],
+    ['huge', '"'],
+    ['dog', '狗'],
+  ]
+  const expected = ['big | 大的', 'large | " | (ditto)', 'cat | 猫', 'huge | " | (ditto)', 'dog | 狗']
+  expect(check([['单词', '释义'], ...words])).toEqual(expected)
+  expect(check(words)).toEqual(expected)
+  // With another column behind it, and quotes that open in one row and close in another.
+  const quoted = [
+    ['big', '"大', 'x'],
+    ['cat', '猫', 'x'],
+    ['dog', '引"', 'x'],
+  ]
+  expect(check([['单词', '释义', '备注'], ...quoted])).toEqual(['big | "大', 'cat | 猫', 'dog | 引"'])
+  expect(check([['"cat'], ['dog'], ['bird"']])).toEqual(['"cat | (symbol)', 'dog', 'bird" | (symbol)'])
+  // Pasted, with and without a head.
+  const pasted = words.map((cells) => cells.join('\t')).join('\n')
+  for (const text of [pasted, `单词\t释义\n${pasted}`]) {
+    expect(parseWordList(text).rows.map(({ name, trans }) => `${name} ${trans}`)).toEqual([
+      'big 大的',
+      'large "',
+      'cat 猫',
+      'huge "',
+      'dog 狗',
+    ])
+  }
+})
+
+test('a word that is an error of Excel keeps its row, and its meaning goes to no other word', () => {
+  const rows = [
+    ['un-', '不'],
+    ['#NAME?', '能……的'],
+    ['#NAME?', '没有'],
+    ['re-', '再'],
+  ]
+  const expected = ['un- | 不 | (affix)', '#NAME? | 能……的 | (noWord)', '#NAME? | 没有 | (noWord)', 're- | 再 | (affix)']
+  expect(check([['单词', '释义'], ...rows])).toEqual(expected)
+  expect(check(rows)).toEqual(expected)
+  expect(notesOf(rows).errors).toBe(2)
+  // Without a meaning it is no title either.
+  expect(check([['单词', '释义'], ['cat', '猫'], ['#NAME?'], ['dog', '狗']])).toEqual(['cat | 猫', '#NAME? | (noWord)', 'dog | 狗'])
+  // As a meaning, it says nothing. The site fills it in.
+  const lookups = [
+    ['单词', '释义'],
+    ['cat', '#N/A'],
+    ['dog', '狗'],
+    ['', '#N/A'],
+  ]
+  expect(check(lookups)).toEqual(['cat', 'dog | 狗'])
+  expect(notesOf(lookups).errors).toBe(2)
+})
+
+test('a row without a word belongs to the word above only when nothing speaks against it', () => {
+  const head = ['单词', '音标', '释义']
+  // The word is missing: it is not said like the one above.
+  expect(check([head, ['cat', '/kæt/', '猫'], ['', '/dɒɡ/', '狗']])).toEqual(['cat | 猫', '狗 | (noWord)'])
+  expect(check([head, ['', '', '狗'], ['cat', '/kæt/', '猫']])).toEqual(['狗 | (noWord)', 'cat | 猫'])
+  // One of many words is missing, and only its meaning is left.
+  const many = Array.from({ length: 30 }, (_, i) => [`word${String.fromCharCode(97 + i)}`.slice(0, 5), '', '词'])
+  many[20] = ['', '', '零']
+  expect(check([head, ...many])[20]).toBe('零 | (noWord)')
+  // One word that is said in two ways, in a merged cell.
+  const read = [head, ['read', '/riːd/', '读'], ['', '/red/', '读过']]
+  expect(check(read, { merges: [{ top: 1, left: 0, bottom: 2, right: 0 }] })).toEqual(['read | 读；读过'])
+  // The word above has no meaning, and the next group has begun.
+  expect(check([['单词', '释义'], ['cat'], ['Unit 2'], ['', '狗'], ['bird', '鸟']])).toEqual([
+    'cat',
+    'Unit 2 | 狗 | (noWord)',
+    'Unit 2 | bird | 鸟',
+  ])
+})
+
+test('a word with its meaning in one cell is no title', () => {
+  const rows = [['cat 猫'], ['dog 狗'], ['bird', '鸟'], ['fish', '鱼'], ['cow', '牛']]
+  const expected = ['cat | 猫 | (oneCell)', 'dog | 狗 | (oneCell)', 'bird | 鸟', 'fish | 鱼', 'cow | 牛']
+  expect(check([['单词', '释义'], ...rows])).toEqual(expected)
+  expect(check(rows)).toEqual(expected)
+  expect(notesOf(rows).rows).toEqual([])
+  // When all are written like this, there is nothing to look at in each row.
+  expect(check([['单词', '释义'], ['cat 猫'], ['dog 狗']])).toEqual(['cat | 猫', 'dog | 狗'])
+  // Under a head, a title is that of a group.
+  expect(check([['单词', '释义'], ['在学校'], ['school', '学校']])).toEqual(['在学校 | school | 学校'])
+})
+
+test('titles, columns and sheets that are not used are named', () => {
+  const words = [
+    ['abandon', '放弃'],
+    ['ability', '能力'],
+  ]
+  expect(notesOf([['CET-4 核心词汇'], ['共 2 词'], ...words]).rows).toEqual(['CET-4 核心词汇', '共 2 词'])
+  expect(notesOf([['四级词汇', '第二版'], ['cat', '猫'], ['单词', '释义'], ...words]).rows).toEqual(['四级词汇 第二版', 'cat 猫'])
+  expect(notesOf([['动物', '叫什么'], ...words]).rows).toEqual(['动物 叫什么'])
+  // The two are the wrong way round in one row, which is no head.
+  expect(check([['苹果', 'apple'], ...words, ['able', '能够的']])).toEqual([
+    '苹果 | apple | (chinese)',
+    'abandon | 放弃',
+    'ability | 能力',
+    'able | 能够的',
+  ])
+  expect(
+    notesOf([
+      ['序号', '单词', '英文释义', '例句', '备注'],
+      ['1', 'cat', 'an animal', 'I have a cat.', ''],
+    ]),
+  ).toEqual({ sheets: [], columns: ['英文释义', '例句'], rows: [], errors: 0 })
+  expect(
+    notesOf([
+      ['1', 'abandon', '放弃', 'He abandoned it.', '他放弃了它。'],
+      ['2', 'able', '能够的', 'She is able.', '她能。'],
+    ]).columns,
+  ).toEqual(['D', 'E'])
+  const hidden = sheet([['old', '旧']], { name: '旧词', isLeftOut: true })
+  expect(sheetsToText([hidden, sheet(words)])).toMatchObject({
+    text: '单词\t释义\nabandon\t放弃\nability\t能力',
+    notes: { sheets: ['旧词'] },
+  })
+})
+
+test('the translations of several examples are no meanings', () => {
+  const heads = [
+    ['单词', '释义', '例句1', '翻译1', '例句2', '翻译2'],
+    ['单词', '释义', '例句 1', '翻译（1）', '例句 2', '翻译（2）'],
+    ['Word', 'Meaning', 'Example 1', 'Translation 1', 'Example 2', 'Translation 2'],
+  ]
+  for (const head of heads) {
+    expect(
+      check([head, ['abandon', '放弃', 'He abandoned the plan.', '他放弃了计划。', 'Do not abandon it.', '别放弃它。']]),
+      head[3],
+    ).toEqual(['abandon | 放弃'])
+  }
+  expect(
+    check([
+      ['单词', '释义', '例句1', '例句2', '翻译1', '翻译2'],
+      ['abandon', '放弃', 'He abandoned the plan.', 'Do not abandon it.', '他放弃了计划。', '别放弃它。'],
+    ]),
+  ).toEqual(['abandon | 放弃'])
+  // Whole sentences are no meaning, also when there is no other one.
+  expect(
+    check([
+      ['单词', '例句', '翻译'],
+      ['able', 'I am able.', '我能够。'],
+    ]),
+  ).toEqual(['able'])
+  expect(
+    check([
+      ['单词', '释义1', '释义2', '例句1'],
+      ['bank', '银行', '河岸', 'A bank.'],
+    ]),
+  ).toEqual(['bank | 银行；河岸'])
+})
+
+test('a cell is not cut into parts', () => {
+  expect(check([['单词', '释义'], ['yes, sir'], ['a lot (of)'], ['cat', '猫']])).toEqual([
+    'yes, sir | (symbol)',
+    'a lot (of) | (symbol)',
+    'cat | 猫',
+  ])
 })

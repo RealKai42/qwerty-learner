@@ -1,4 +1,4 @@
-import { HAN, HEAD, POS_LINE, isPhonetic, withoutNumber } from './parseWordList'
+import { HAN, HEAD, POS_LINE, isExcelError, isPhonetic, withoutNumber } from './parseWordList'
 import type { Sheet } from './readExcel'
 
 type Kind = 'word' | 'phone' | 'pos' | 'meaning' | 'group' | 'other'
@@ -33,6 +33,16 @@ function getHeadKind(cell: string): Kind | undefined {
   return undefined
 }
 
+/** What was not taken from the file, so that the user can tell whether it matters. */
+export type ReadingNotes = {
+  sheets: string[]
+  columns: string[]
+  /** Titles, and what stands above the table. */
+  rows: string[]
+  /** How many cells have an error of Excel in them, or a formula that was never worked out. */
+  errors: number
+}
+
 const isPos = (cell: string) =>
   /^[a-z./&,，、\s]{1,16}$/i.test(cell) && (POS_LINE.test(cell) || /^(n|v|vt|vi|adj|adv|prep|conj|pron|int|num|art|aux|phr)$/i.test(cell))
 /** "He abandoned it." and "Are you able?", but not "a.m." or "and so on." */
@@ -58,7 +68,7 @@ const tidy = (cell: string | undefined) =>
 
 /** What the cells of a column are, when no head says it. */
 function guessKind(cells: string[]): Kind {
-  const filled = cells.filter(Boolean)
+  const filled = cells.filter((cell) => cell && !isExcelError(cell))
   if (filled.length === 0) return 'other'
   const has = (test: (cell: string) => boolean, share: number) => filled.filter(test).length >= filled.length * share
   if (has(isPhonetic, 0.6)) return 'phone'
@@ -71,14 +81,23 @@ function guessKind(cells: string[]): Kind {
 
 const EXAMPLE_HEAD = /例句|例子|造句|example|sentence/i
 const TRANSLATION_HEAD = /^(例?句?翻译|中文翻译|译文|中文|汉语|汉译|(chinese )?translation|chinese|trans)$/i
+/** "翻译 2" and "翻译（2）" are the second "翻译". */
+const toNumbered = (head: string): [string, string] => {
+  const [, name, number] = head.trim().match(/^(.*?)[\s_-]*[(（]?([\d①-⑳]*)[)）]?$/) ?? [head, head, '']
+  return [name, number]
+}
 
 /** "例句, 翻译": what stands behind an example is its translation, when another column has the meaning. */
-function leaveOutTranslations(kinds: Kind[], headRow: string[]) {
-  const isOfExample = kinds.map(
-    (kind, at) => kind === 'meaning' && EXAMPLE_HEAD.test(headRow[at - 1] ?? '') && TRANSLATION_HEAD.test(headRow[at].trim()),
-  )
-  if (!kinds.some((kind, at) => kind === 'meaning' && !isOfExample[at])) return
-  isOfExample.forEach((isLeftOut, at) => isLeftOut && (kinds[at] = 'other'))
+function leaveOutTranslations(kinds: Kind[], headRow: string[], isLikeSentences: (column: number) => boolean) {
+  const heads = Array.from(headRow, (head) => toNumbered(head ?? ''))
+  const isOfExample = kinds.map((kind, at) => {
+    const [name, number] = heads[at] ?? ['', '']
+    if (kind !== 'meaning' || !TRANSLATION_HEAD.test(name)) return false
+    // "例句1, 例句2, 翻译1, 翻译2" belong together by their numbers.
+    return EXAMPLE_HEAD.test(headRow[at - 1] ?? '') || (!!number && heads.some((head) => EXAMPLE_HEAD.test(head[0]) && head[1] === number))
+  })
+  const hasMeaning = kinds.some((kind, at) => kind === 'meaning' && !isOfExample[at])
+  isOfExample.forEach((isLeftOut, at) => isLeftOut && (hasMeaning || isLikeSentences(at)) && (kinds[at] = 'other'))
 }
 
 /** The column with Chinese in it, when each of its cells ends like a sentence. The translation of an example does, too. */
@@ -111,8 +130,14 @@ function toBlocks(kinds: Kind[]): Column[][] {
 
 type Entry = { group: string } | { word: string; phone: string; meaning: string }
 
+type Table = { entries: Entry[] } & Pick<ReadingNotes, 'columns' | 'rows' | 'errors'>
+
+/** 0 is "A", 27 is "AB". */
+const toLetters = (column: number): string =>
+  (column < 26 ? '' : toLetters(Math.floor(column / 26) - 1)) + String.fromCharCode(65 + (column % 26))
+
 /** The words of a table with their meanings, or undefined when it is not clear which column has the words. */
-function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
+function readTable({ rows: sparse, merges }: Sheet): Table | undefined {
   // The rows keep their numbers, which the merges go by.
   const rows = new Map<number, string[]>()
   sparse.forEach((cells, index) => rows.set(index, cells.map(tidy)))
@@ -128,7 +153,8 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
   const headRow = headAt === undefined ? undefined : rows.get(headAt) ?? []
   const isHeading = (cells: string[]) => cells.filter(Boolean).length === 1 && HEAD.test(cells.find(Boolean) ?? '')
   // Above the head stands the title of the table, or that of the first group.
-  const body = headAt === undefined ? numbers : numbers.filter((number) => number > headAt || isHeading(rows.get(number) ?? []))
+  let body = headAt === undefined ? numbers : numbers.filter((number) => number > headAt || isHeading(rows.get(number) ?? []))
+  const leftOut = new Set(headAt === undefined ? [] : numbers.filter((number) => number < headAt && !isHeading(rows.get(number) ?? [])))
 
   const isTitle = (cells: string[]) => cells.filter(Boolean).length === 1 && width > 1
   const columnOf = (column: number) =>
@@ -140,13 +166,19 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
     { length: width },
     (_, column): Kind => (headRow ? getHeadKind(headRow[column] ?? '') ?? 'other' : guessKind(columnOf(column))),
   )
-  if (headRow) leaveOutTranslations(kinds, headRow)
+  if (headRow) {
+    leaveOutTranslations(kinds, headRow, (column) => {
+      const cells = columnOf(column).filter(Boolean)
+      return cells.length > 0 && cells.filter((cell) => /[。！？!?]$/.test(cell)).length >= cells.length / 2
+    })
+  }
   const wordColumn = kinds.indexOf('word')
   if (wordColumn < 0) return undefined
   // A head with other names: "动物", "叫声" above "cat", "meow".
   const first = headRow ? undefined : body.find((number) => !isTitle(rows.get(number) ?? []))
-  const firstWord = first === undefined ? '' : rows.get(first)?.[wordColumn] ?? ''
-  if (first !== undefined && HAN.test(firstWord) && !/[A-Za-z]/.test(firstWord)) body.splice(body.indexOf(first), 1)
+  const firstCells = first === undefined ? [] : rows.get(first) ?? []
+  // With a word in another column, the two can just be the wrong way round.
+  if (first !== undefined && HAN.test(firstCells[wordColumn] ?? '') && !firstCells.some((cell) => /[A-Za-z]/.test(cell))) leftOut.add(first)
   if (!kinds.includes('meaning')) {
     // Nothing in the head says "释义", but a column without a known name has Chinese in it.
     const isUnknown = (kind: Kind, column: number) => kind === 'other' && !getHeadKind(headRow?.[column] ?? '')
@@ -163,33 +195,53 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
   }
 
   // "2027 考研核心词汇" alone in its row is a title. One at the top is that of the table, several are those of groups.
-  const isLoose = (number: number) => {
+  // "cat 猫" is a word with its meaning in one cell, and "CET-4 词汇" can only be told from it above a table without a head.
+  const isLoose = (number: number, letters: RegExp) => {
     const cells = rows.get(number) ?? []
-    return isTitle(cells) && HAN.test(cells[wordColumn] ?? '') && !HEAD.test(cells[wordColumn])
+    const text = cells[wordColumn] ?? ''
+    return isTitle(cells) && HAN.test(text) && !HEAD.test(text) && !letters.test(text)
   }
-  const firstRow = body.findIndex((number) => !isTitle(rows.get(number) ?? []))
-  const above = body.slice(0, Math.max(firstRow, 0)).filter(isLoose)
-  const between = new Set(
-    body.slice(Math.max(firstRow, 0)).filter((number) => isLoose(number) && !/[A-Za-z]/.test(rows.get(number)?.[wordColumn] ?? '')),
+  body = body.filter((number) => !leftOut.has(number))
+  const firstRow = Math.max(
+    body.findIndex((number) => !isTitle(rows.get(number) ?? [])),
+    0,
   )
-  if (between.size > 0 && above.length > 0) between.add(above[above.length - 1])
-  above.forEach((number) => !between.has(number) && body.splice(body.indexOf(number), 1))
+  const above = body.slice(0, firstRow).filter((number) => isLoose(number, headRow ? /[A-Za-z]/ : /[a-z]/))
+  const between = new Set(body.slice(firstRow).filter((number) => isLoose(number, /[A-Za-z]/)))
+  if (above.length > 0 && (between.size > 0 || headRow)) between.add(above[above.length - 1])
+  above.forEach((number) => !between.has(number) && leftOut.add(number))
+  body = body.filter((number) => !leftOut.has(number))
 
   // A merged cell has its text in the first row only. It is said of every word beside it, unless it is the word.
-  for (const { top, left, bottom } of merges) {
+  const acrossAt = new Map<number, number[]>()
+  const isBelowWord = new Set<number>()
+  const lastRow = numbers[numbers.length - 1] ?? 0
+  // Merged cells do not overlap, so all of them together have no more rows than this.
+  let steps = (lastRow + 1) * width
+  for (const { top, left, bottom, right } of merges) {
+    if (right > left) acrossAt.set(top, [...(acrossAt.get(top) ?? []), left])
+    if (kinds[left] === 'word') {
+      for (let number = top + 1; number <= Math.min(bottom, lastRow) && steps-- > 0; number++) isBelowWord.add(number)
+    }
     const text = rows.get(top)?.[left]
     if (!text || (headAt !== undefined && top <= headAt) || kinds[left] === 'word') continue
-    for (let number = top + 1; number <= Math.min(bottom, numbers[numbers.length - 1]); number++) {
+    for (let number = top + 1; number <= Math.min(bottom, lastRow) && steps-- > 0; number++) {
       const cells = rows.get(number)
       if (cells) cells[left] = text
     }
   }
 
+  let errors = 0
   const headLine = headRow?.join('\t')
-  return toBlocks(kinds).flatMap((block) => {
+  const blocks = toBlocks(kinds)
+  const entries = blocks.flatMap((block) => {
     const entries: Entry[] = []
     const at = (kind: Kind) => block.filter((column) => column.kind === kind).map((column) => column.at)
     const wordAt = at('word')[0]
+    // Who writes a meaning on several rows does so more than once. A word that is missing here and there was lost:
+    // Excel reads "null" as nothing in some of the word lists that are passed around.
+    const withoutWord = body.filter((number) => !rows.get(number)?.[wordAt] && at('meaning').some((column) => rows.get(number)?.[column]))
+    const isRare = withoutWord.length < body.length * 0.05
     let group = ''
     const startGroup = (name: string) => {
       if (name && name !== group) entries.push({ group: name })
@@ -200,7 +252,7 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
       // Printed tables repeat the head on every page.
       if (cells.join('\t') === headLine) continue
       const [only, ...others] = cells.filter(Boolean)
-      const isAcross = () => merges.some(({ top, left, right }) => top === number && right > left && cells[left] === only)
+      const isAcross = () => acrossAt.get(number)?.some((left) => cells[left] === only)
       if (only && others.length === 0 && (HEAD.test(only) || between.has(number) || isAcross())) {
         startGroup(only.replace(/^#+\s*/, ''))
         continue
@@ -211,24 +263,41 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
           .filter(Boolean)
           .join(' '),
       )
-      const texts = (kind: Kind) =>
-        at(kind)
+      const texts = (kind: Kind) => {
+        const filled = at(kind)
           .map((column) => cells[column] ?? '')
           .filter(Boolean)
+        const good = filled.filter((cell) => !isExcelError(cell))
+        errors += filled.length - good.length
+        return good
+      }
+      // In place of a word, the error stays for the user to see.
       const word = cells[wordAt] ?? ''
+      if (isExcelError(word)) errors++
       const phone = texts('phone')[0] ?? ''
       const posText = texts('pos').join(' ')
       const pos = isPos(posText) && /[a-z]$/i.test(posText) ? `${posText}.` : posText
       const meanings = texts('meaning').join('；')
       const meaning = pos && !meanings.startsWith(pos) ? `${pos} ${meanings}`.trim() : meanings
       const last = entries[entries.length - 1]
-      // One word with its meanings in several rows.
-      if (!word && meaning && last && 'word' in last && last.word) {
+      // One word with its meanings in several rows. When it is said in another way, it is another word.
+      const isBelow = isBelowWord.has(number) || (!isRare && (!phone || (last && 'word' in last && phone === last.phone)))
+      const isSameWord = !word && isBelow && last && 'word' in last && last.word
+      if (isSameWord && meaning) {
         if (!last.meaning.split('；').includes(meaning)) last.meaning = [last.meaning, meaning].filter(Boolean).join('；')
       } else if (word || meaning) entries.push({ word, phone, meaning })
+      else if (!headRow && isTitle(cells) && HAN.test(only)) leftOut.add(number)
     }
     return entries
   })
+
+  const columns = blocks.flat().flatMap(({ kind, at }) => {
+    const cells = kind === 'other' ? columnOf(at).filter(Boolean) : []
+    // Numbers of the rows, or how often a word is used.
+    return cells.some((cell) => !/^[\d.%]+$/.test(cell)) ? [headRow?.[at] || toLetters(at)] : []
+  })
+  const toTitle = (number: number) => (rows.get(number) ?? []).filter(Boolean).join(' ')
+  return { entries, columns, rows: Array.from(leftOut, toTitle).filter(Boolean), errors }
 }
 
 const toLine = (entry: Entry, hasPhones: boolean) =>
@@ -236,34 +305,46 @@ const toLine = (entry: Entry, hasPhones: boolean) =>
 /** The names that a program gives to its sheets say nothing about the words. */
 const isDefaultName = (name: string) => !name || /^(sheet|工作表|表格?)\s*\d*$/i.test(name)
 
+/** In the text, a quote at the start of a cell can begin one with several lines. None goes over the end of a row. */
+const closeRow = (line: string) => (/(^|[\t,])"/.test(line) ? `${line}\t` : line)
+
 /**
  * The words of all sheets as the text that the user could have pasted, so that it can still be looked through and
- * changed. `skipped` are the sheets without words.
+ * changed.
  */
-export function sheetsToText(sheets: Sheet[]): { text: string; skipped: string[] } {
-  const parts: { name: string; entries?: Entry[]; lines: string[] }[] = []
-  const skipped: string[] = []
-  for (const sheet of sheets) {
-    const entries = readTable(sheet)
+export function sheetsToText(sheets: Sheet[]): { text: string; notes: ReadingNotes } {
+  const parts: { name: string; table?: Table; lines: string[] }[] = []
+  const skipped = sheets.filter(({ isLeftOut }) => isLeftOut).map(({ name }) => name)
+  for (const sheet of sheets.filter(({ isLeftOut }) => !isLeftOut)) {
+    const table = readTable(sheet)
     const lines: string[] = []
-    if (!entries) sheet.rows.forEach((cells) => lines.push(cells.map(tidy).join('\t').replace(/\t+$/, '')))
-    const hasWords = entries ? entries.some((entry) => 'word' in entry && entry.word) : lines.some((line) => /[A-Za-z]{2}/.test(line))
-    if (hasWords) parts.push({ name: sheet.name, entries, lines })
+    if (!table) sheet.rows.forEach((cells) => lines.push(cells.map(tidy).join('\t').replace(/\t+$/, '')))
+    const hasWords = table ? table.entries.some((entry) => 'word' in entry && entry.word) : lines.some((line) => /[A-Za-z]{2}/.test(line))
+    if (hasWords) parts.push({ name: sheet.name, table, lines })
     else skipped.push(sheet.name)
   }
   // Notes of the author beside a clear list of words: "说明", "Read me".
-  const clear = parts.filter(({ entries }) => entries)
+  const clear = parts.filter(({ table }) => table)
   const used = clear.length > 0 ? clear : parts
   parts.forEach((part) => !used.includes(part) && skipped.push(part.name))
 
-  const hasPhones = used.some(({ entries }) => entries?.some((entry) => 'phone' in entry && entry.phone))
-  const hasTable = used.some(({ entries }) => entries)
-  const text = used.flatMap(({ name, entries, lines }) => [
+  const tables = used.flatMap(({ table }) => table ?? [])
+  const unique = (names: string[]) => Array.from(new Set(names))
+  const notes: ReadingNotes = {
+    sheets: skipped.filter(Boolean),
+    columns: unique(tables.flatMap(({ columns }) => columns)),
+    rows: unique(tables.flatMap(({ rows }) => rows)),
+    errors: tables.reduce((sum, { errors }) => sum + errors, 0),
+  }
+
+  const hasPhones = tables.some(({ entries }) => entries.some((entry) => 'phone' in entry && entry.phone))
+  const text = used.flatMap(({ name, table, lines }) => [
     ...(used.length > 1 && !isDefaultName(name) ? [`# ${name}`] : []),
-    ...(entries ? entries.map((entry) => toLine(entry, hasPhones)) : lines),
+    ...(table ? table.entries.map((entry) => toLine(entry, hasPhones)) : lines),
   ])
-  const isBare = used.every(({ entries }) => entries?.every((entry) => 'group' in entry || (!entry.phone && !entry.meaning)))
-  if (!hasTable) return { text: text.join('\n'), skipped }
-  if (isBare) return { text: text.map((line) => line.trim()).join('\n'), skipped }
-  return { text: [hasPhones ? '单词\t音标\t释义' : '单词\t释义', ...text].join('\n'), skipped }
+  const isBare = tables.every(({ entries }) => entries.every((entry) => 'group' in entry || (!entry.phone && !entry.meaning)))
+  if (tables.length === 0 || isBare) {
+    return { text: text.map((line) => closeRow(tables.length > 0 ? line.trim() : line)).join('\n'), notes }
+  }
+  return { text: [hasPhones ? '单词\t音标\t释义' : '单词\t释义', ...text].map(closeRow).join('\n'), notes }
 }

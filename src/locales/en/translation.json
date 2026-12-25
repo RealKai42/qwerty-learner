@@ -1355,7 +1355,14 @@
         "tooLarge": "This file is too large. A dictionary holds up to 20,000 words; split it into several files."
       },
       "reading": "Reading…",
-      "skipped": "No words were found in these sheets, so they were left out: {{names}}",
+      "andMore": "{{names}} and others ({{count}} in all)",
+      "leftOut": {
+        "sheets": "These sheets were not imported: {{names}}",
+        "columns": "These columns were not used: {{names}}",
+        "rows": "Taken for titles and not imported: {{names}}",
+        "errors_one": "{{count}} cell has an error or a formula without a result. Correct it in Excel, save the file and import it again.",
+        "errors_other": "{{count}} cells have an error or a formula without a result. Correct them in Excel, save the file and import it again."
+      },
       "nameSeparator": ", "
     },
     "ai": {
@@ -1402,6 +1409,8 @@
         "affix": "Looks like an affix",
         "tooLong": "Too long for a word",
         "symbol": "Unusual symbol",
+        "oneCell": "Split from one cell",
+        "ditto": "Means “as above”?",
         "duplicate": "Repeated",
         "filled": "Filled in",
         "fromForm": "From {{word}}",

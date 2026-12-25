@@ -1,29 +1,6 @@
-import type { ParsedRow, RowIssue } from './parseWordList'
+import type { CheckRow } from './checkRows'
 import { findIssue } from './parseWordList'
 import { lookUpWord } from '@/utils/wordLibrary'
-
-/** A row on the page where the user looks through the words before they are saved. */
-export type CheckRow = {
-  key: number
-  name: string
-  trans: string
-  usphone: string
-  ukphone: string
-  title: string
-  issue?: RowIssue
-  /** The meaning is from the site. With a word, it is the meaning of that other form: "study" for "studies". */
-  filled?: true | string
-  /** Left out when the dictionary is saved. */
-  isRemoved?: boolean
-}
-
-export function toCheckRows(rows: ParsedRow[]): CheckRow[] {
-  return rows.map(({ name, trans, phone, title }, key) => {
-    const issue = findIssue(name)
-    // A line without a word has nothing to practice.
-    return { key, name, trans, usphone: phone, ukphone: phone, title, issue, isRemoved: issue === 'noWord' || undefined }
-  })
-}
 
 export type Filling = Pick<CheckRow, 'key' | 'name'> & Partial<Pick<CheckRow, 'trans' | 'usphone' | 'ukphone' | 'filled'>>
 

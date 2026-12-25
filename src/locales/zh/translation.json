@@ -1355,7 +1355,14 @@
       "lines_one": "{{count}} 行",
       "lines_other": "{{count}} 行",
       "reading": "正在读取…",
-      "skipped": "这些工作表里没有找到单词，没有导入：{{names}}",
+      "andMore": "{{names}}等 {{count}} 处",
+      "leftOut": {
+        "sheets": "这些工作表没有导入：{{names}}",
+        "columns": "没有用到这几列：{{names}}",
+        "rows": "当作标题，没有导入：{{names}}",
+        "errors_one": "有 {{count}} 格是 Excel 的错误值，或公式还没算出结果。在 Excel 里改好、保存后再导入。",
+        "errors_other": "有 {{count}} 格是 Excel 的错误值，或公式还没算出结果。在 Excel 里改好、保存后再导入。"
+      },
       "nameSeparator": "、"
     },
     "ai": {
@@ -1396,6 +1403,8 @@
         "affix": "像是词缀",
         "tooLong": "太长，像是句子",
         "symbol": "有特殊符号",
+        "oneCell": "从一格里拆开的",
+        "ditto": "像是「同上」",
         "duplicate": "和前面重复",
         "filled": "自动补的",
         "fromForm": "取自 {{word}}",

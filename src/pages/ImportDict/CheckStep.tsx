@@ -1,7 +1,9 @@
-import type { CheckRow, Filling } from './fillMeanings'
-import { applyFillings, findFilling, planChapters, toCheckRows } from './fillMeanings'
+import type { CheckRow } from './checkRows'
+import { toCheckRows } from './checkRows'
+import type { Filling } from './fillMeanings'
+import { applyFillings, findFilling, planChapters } from './fillMeanings'
 import { MAX_WORDS } from './limits'
-import type { ParsedList, RowIssue } from './parseWordList'
+import type { ParsedList } from './parseWordList'
 import { findIssue, normalizeName } from './parseWordList'
 import { GHOST_BUTTON, ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useVisibleRows } from '@/hooks/useVisibleRows'
@@ -22,7 +24,7 @@ type CheckStepProps = {
 type FilterKind = 'all' | 'issues' | 'noMeaning'
 /** The rows that a filter shows are chosen once, so that a row does not vanish while the user corrects it. */
 type Filter = { kind: FilterKind; keys?: Set<number> }
-type Note = RowIssue | 'duplicate' | undefined
+type Note = CheckRow['issue'] | 'duplicate'
 
 const ROW_HEIGHT = 44
 /** These cannot be typed in the practice. */
@@ -39,6 +41,21 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
   const [isEdited, setIsEdited] = useState(false)
   const [isBackArmed, setIsBackArmed] = useState(false)
   const [saveState, setSaveState] = useState<'idle' | 'saving' | 'failed'>('idle')
+
+  // The browser would open the file in a new tab.
+  useEffect(() => {
+    const onDrag = (event: DragEvent) => {
+      if (!event.dataTransfer?.types.includes('Files')) return
+      event.preventDefault()
+      event.dataTransfer.dropEffect = 'none'
+    }
+    window.addEventListener('dragover', onDrag)
+    window.addEventListener('drop', onDrag)
+    return () => {
+      window.removeEventListener('dragover', onDrag)
+      window.removeEventListener('drop', onDrag)
+    }
+  }, [])
 
   // The meanings that the user did not give come from the site, a batch at a time.
   useEffect(() => {
@@ -132,7 +149,10 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
             next.ukphone = ''
           }
         }
-        if (change.trans !== undefined) next.filled = undefined
+        if (change.trans !== undefined) {
+          next.filled = undefined
+          next.issue = findIssue(next.name)
+        }
         return next
       }),
     )

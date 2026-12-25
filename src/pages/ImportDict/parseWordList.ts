@@ -7,7 +7,13 @@ export type ParsedRow = {
   title: string
   /** The line as the user wrote it. */
   line: string
+  /** It has cells, so it is a row of a table and no remark between the words. */
+  isInTable?: boolean
+  /** What was guessed about it, which the user should look at. */
+  doubt?: RowDoubt
 }
+/** `oneCell`: the word and the meaning stood in the cell of the word. `ditto`: the meaning is a mark for "as above". */
+export type RowDoubt = 'oneCell' | 'ditto'
 
 export type ParsedList = {
   rows: ParsedRow[]
@@ -18,8 +24,11 @@ export type ParsedList = {
 }
 
 export const HAN = /[\u3400-\u9fff]/
+/** What Excel shows for a formula that failed. "-able" becomes #NAME? as soon as it is typed. */
+const EXCEL_ERROR = /^#(NAME\?|VALUE!|REF!|N\/A|DIV\/0!|NUM!|NULL!|SPILL!|CALC!|FIELD!|BLOCKED!|CONNECT!|BUSY!|UNKNOWN!|GETTING_DATA)$/i
+export const isExcelError = (cell: string) => EXCEL_ERROR.test(cell.trim())
 export const HEAD =
-  /^(#+\s*.+|(unit|day|lesson|chapter|list|module|week|part)\s*[-_]?\s*\d+\s*[^|\t]{0,30}|第\s*[\d一二三四五六七八九十百]+\s*[章单课天周].{0,30})$/i
+  /^(?!#(?:NAME\?|N\/A|[A-Z/0]+!|GETTING_DATA)$)(#+\s*.+|(unit|day|lesson|chapter|list|module|week|part)\s*[-_]?\s*\d+\s*[^|\t]{0,30}|第\s*[\d一二三四五六七八九十百]+\s*[章单课天周].{0,30})$/i
 const POS =
   /(?:^|\s)(?:(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|phr|num|art|aux|det|abbr)(?:\.|(?=\s*[\u3400-\u9fff（(]))|(?:a|ad|interj|pl)\.(?=\s*[\u3400-\u9fff]))/i
 const POS_NAME = '(?:n|vt?|vi|vbl|a|ad|adj|adv|prep|conj|pron|int|interj|phr|num|art|aux|det|abbr|pl|modal v|link v|phr v)'
@@ -58,10 +67,13 @@ export const normalizeName = (name: string) =>
     .replace(/\s+/g, ' ')
     .trim()
 
-/** Excel puts quotes around a cell with several lines. The lines become one, so that they stay in their cell. */
+/**
+ * Excel puts quotes around a cell with several lines. The lines become one, so that they stay in their cell. Two marks
+ * for "as above" have whole rows between them: a cell can not have a tab in it.
+ */
 const joinCellLines = (text: string) =>
-  text.replace(/(^|[\t,])"((?:[^"]|""){1,2000})"(?=[\t,\r\n]|$)/gm, (cell, before: string, inner: string, offset: number) => {
-    if (!/[\r\n]/.test(inner)) return cell
+  text.replace(/(^|[\t,])"((?:[^"\t]|""){1,2000})"(?=[\t,\r\n]|$)/gm, (cell, before: string, inner: string, offset: number) => {
+    if (!/[\r\n]/.test(inner) || /^ *[\r\n][^]*,$/.test(inner)) return cell
     const joined = inner.trim().replace(/\s*[\r\n]+\s*/g, '；')
     const end = offset + cell.length
     // Between tabs the quotes are no part of the text.
@@ -147,19 +159,25 @@ type Found = Pick<ParsedRow, 'name' | 'trans' | 'phone'>
 /** /ten/ is said with letters that every word has. */
 export const isPhonetic = (cell: string) =>
   !HAN.test(cell) && (PHONETIC.test(cell) || PHONETIC_LETTER.test(cell) || /^(\/[^/]+\/|\[[^\]]+\])$/.test(cell))
+const isDitto = (meaning: string) => /^(["”“〃″]+|''|同上)$/.test(meaning)
 const toPhone = (cell: string) => cell.replace(/^[/[]|[/\]]$/g, '')
 
 /** "n." in a column of its own goes before the meaning. */
 const joinMeanings = (cells: string[]) =>
   cells
-    .map((cell, index) => (/^[a-z]{1,4}\.?$/i.test(cell) && HAN.test(cells[index + 1] ?? '') ? cell.replace(/\.?$/, '. ') : `${cell}；`))
+    .filter((cell) => !isExcelError(cell))
+    .map((cell, index, cells) =>
+      /^[a-z]{1,4}\.?$/i.test(cell) && HAN.test(cells[index + 1] ?? '') ? cell.replace(/\.?$/, '. ') : `${cell}；`,
+    )
     .join('')
     .replace(/；$/, '')
 
 function fromCells(allCells: string[]): Found {
   const cells = allCells.filter((cell, index) => !(index === 0 && /^\d+[.、)]?$/.test(cell)))
-  const nameAt = cells.findIndex((cell) => cell && !HAN.test(cell) && /[A-Za-z]/.test(cell) && !PHONETIC.test(cell))
-  if (nameAt < 0) return { name: '', trans: cells.join(' ').trim(), phone: '' }
+  const withLetters = cells.findIndex((cell) => cell && !HAN.test(cell) && /[A-Za-z]/.test(cell) && !PHONETIC.test(cell))
+  const nameAt = withLetters < 0 && /^\d+[/-]\d+$/.test(cells[0]) ? 0 : withLetters
+  // Without a word, the number stays: "911, 报警电话" can only be told by the user.
+  if (nameAt < 0) return { name: '', trans: allCells.join(' ').trim(), phone: '' }
   const rest = cells.filter((cell, index) => index !== nameAt && cell)
   const phone = rest.find(isPhonetic) ?? ''
   return {
@@ -177,6 +195,13 @@ function fromColumns(cells: string[], head: string[]): Found {
     trans: joinMeanings(under(MEANING_HEAD)),
     phone: toPhone(under(PHONETIC_HEAD)[0] ?? ''),
   }
+}
+
+/** Under a head, with nothing beside the word: "cat 猫" or "cat n." can all stand in that cell. */
+function fromWordCell(cells: string[], head: string[]): Found | undefined {
+  const [only, ...others] = cells.filter(Boolean)
+  const isWordCell = others.length === 0 && WORD_HEAD.test(head[cells.indexOf(only)] ?? '')
+  return isWordCell && (HAN.test(only) || PHONETIC.test(only) || POS.test(only)) ? fromLine(only) : undefined
 }
 
 /** The line without the bullet or the number before it. */
@@ -264,15 +289,11 @@ export function parseWordList(text: string): ParsedList {
   const titles: string[] = []
   let merged = 0
   let title = ''
-  // The first row with cells can be the head of the table. An AI repeats it above every group.
-  let head: string | undefined
-  let headCells: string[] = []
-  let isFirst = true
   const lines = joinCellLines(text.replace(/^\ufeff/, ''))
     .split(/\r\n|\r|\n|\u2028/)
     .map((line) => line.replace(/[\u200b\ufeff]/g, ''))
     // What an AI wraps its answer in, and the rule below the head of a table in Markdown.
-    .filter((line) => !/^\s*```/.test(line) && !/^\s*\|?\s*:?-{3,}/.test(line))
+    .filter((line) => !/^\s*```/.test(line) && !(line.includes('---') && /^[\s|:-]+$/.test(line)))
     // A table in Markdown has a bar at both ends.
     .map((line) => (/^\s*\|.*\|\s*$/.test(line) ? line.trim().slice(1, -1) : line))
   const separator = findSeparator(lines.filter((line) => clean(line) && !HEAD.test(clean(line))))
@@ -281,6 +302,19 @@ export function parseWordList(text: string): ParsedList {
   // Without a head, a comma parts columns when there is one of phonetics, or an empty one. Else it belongs to the meaning.
   const table = lines.filter((line) => isWithCells(clean(line))).map((line) => toCells(clean(line), separator))
   const width = table[0]?.length ?? 0
+  // The first row with cells can be the head of the table. An AI repeats it above every group.
+  const firstLine = lines.find((line) => clean(line) && (!HEAD.test(clean(line)) || isWithCells(clean(line)))) ?? ''
+  const isHead = isWithCells(clean(firstLine)) && isHeadRow(toCells(clean(firstLine), separator))
+  const head = isHead ? clean(firstLine) : undefined
+  const headCells = !isHead ? [] : separator === '\t' ? firstLine.split('\t').map(clean) : toCells(clean(firstLine), separator)
+  /** The cells under a head that tabs part. Also the empty ones at both ends are cells. */
+  const toRow = (line: string): string[] | undefined => {
+    if (!isHead || separator !== '\t' || !line.includes('\t')) return undefined
+    const cells = line.split('\t').map(clean)
+    while (cells.length < headCells.length) cells.push('')
+    while (cells.length > headCells.length && !cells[cells.length - 1]) cells.pop()
+    return cells
+  }
   const isTable =
     width > 2 &&
     table.filter((cells) => cells.length === width).length >= table.length * 0.8 &&
@@ -290,7 +324,7 @@ export function parseWordList(text: string): ParsedList {
 
   const kinds = lines.map((line): LineKind => {
     const text = withoutMark(line)
-    return !text || isWithCells(clean(line)) || HEAD.test(clean(line)) ? 'other' : getLineKind(text)
+    return !text || toRow(line) || isWithCells(clean(line)) || HEAD.test(clean(line)) ? 'other' : getLineKind(text)
   })
   const spoken = kinds.filter((kind, i) => clean(lines[i]) && kind !== 'phone')
   // "放弃", "abandon", "能力", "ability": the line below a word is about the next one.
@@ -323,30 +357,22 @@ export function parseWordList(text: string): ParsedList {
     const line = clean(raw)
     if (!line) continue
     const kind = kinds[lineIndex]
-    if (addToWordAbove(kind, withoutMark(line))) {
-      isFirst = false
-      continue
-    }
+    if (addToWordAbove(kind, withoutMark(line))) continue
     open = undefined
     if (HEAD.test(line) && !(separator && line.includes(separator))) {
       title = line.replace(/^#+\s*/, '')
       titles.push(title)
       continue
     }
-    let cells: string[] | undefined
-    if (isWithCells(line)) {
+    let cells = toRow(raw)
+    if (!cells && isWithCells(line)) {
       cells = toCells(line, separator)
-      if (isFirst && isHeadRow(cells)) {
-        head = line
-        headCells = cells
-      }
       const isInTable = headCells.length > 0 ? cells.length === headCells.length : isTable && cells.length === width
       const afterFirst = line.slice(line.indexOf(separator) + 1).replace(/^[\s,，]+/, '')
       if (isComma && cells.length > 2 && !isInTable && !/^"/.test(afterFirst.trim()) && !cells.slice(1).some(isPhonetic)) {
         cells = [clean(line.slice(0, line.indexOf(separator))), clean(afterFirst)]
       }
     }
-    isFirst = false
     if (line === head) continue
     // "v. 放弃" without a word above it. "a. apple" is a list with letters.
     const isLoneMeaning = kind === 'pos' && HAN.test(line) && !/[A-Za-z]{3}/.test(line.replace(POS_LINE, ''))
@@ -354,7 +380,10 @@ export function parseWordList(text: string): ParsedList {
     const parts = !cells && !HAN.test(line) && /[,，;；]/.test(line) ? line.split(/[,，;；]/).filter((part) => clean(part)) : [line]
     for (const part of parts) {
       const isUnderHead = cells && cells.length === headCells.length && headCells.some((cell) => WORD_HEAD.test(cell))
-      const found = isLoneMeaning
+      const inOneCell = cells && isUnderHead ? fromWordCell(cells, headCells) : undefined
+      const found = inOneCell
+        ? inOneCell
+        : isLoneMeaning
         ? { name: '', trans: line, phone: '' }
         : !cells
         ? fromLine(part)
@@ -362,7 +391,7 @@ export function parseWordList(text: string): ParsedList {
         ? fromColumns(cells, headCells)
         : fromCells(cells)
       found.name = normalizeName(found.name)
-      const key = found.name.toLowerCase()
+      const key = isExcelError(found.name) ? '' : found.name.toLowerCase()
       const first = key ? seen.get(key) : undefined
       if (first !== undefined) {
         merged++
@@ -374,9 +403,14 @@ export function parseWordList(text: string): ParsedList {
         continue
       }
       if (key) seen.set(key, rows.length)
-      rows.push({ ...found, title, line: raw })
+      const doubt = inOneCell && inOneCell.trans ? 'oneCell' : isDitto(found.trans) ? 'ditto' : undefined
+      rows.push({ ...found, title, line: raw, ...(cells ? { isInTable: true } : {}), ...(doubt ? { doubt } : {}) })
       if (key && !cells && parts.length === 1) open = { row: rows[rows.length - 1], before: '', own: found.trans }
     }
+  }
+  // When most cells hold both, it is how the list was written, and nothing to look at row by row.
+  if (rows.filter(({ doubt }) => doubt === 'oneCell').length > rows.length / 2) {
+    rows.forEach((row) => row.doubt === 'oneCell' && delete row.doubt)
   }
   return { rows, merged, titles, separator }
 }
@@ -386,7 +420,7 @@ export type RowIssue = 'noWord' | 'chinese' | 'affix' | 'tooLong' | 'symbol'
 /** Why the user should look at a row before it is saved. */
 export function findIssue(rawName: string): RowIssue | undefined {
   const name = rawName.trim()
-  if (!name) return 'noWord'
+  if (!name || isExcelError(name)) return 'noWord'
   if (HAN.test(name)) return 'chinese'
   if (/^-|-$/.test(name)) return 'affix'
   if (name.length > 60 || name.split(' ').length > 8) return 'tooLong'

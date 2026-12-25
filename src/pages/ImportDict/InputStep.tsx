@@ -1,6 +1,7 @@
 import AiPrompt from './AiPrompt'
 import type { FileProblem } from './readFile'
 import { readFile } from './readFile'
+import type { ReadingNotes } from './sheetsToText'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import type { ChangeEvent } from 'react'
@@ -15,16 +16,33 @@ type InputStepProps = {
   onNext: () => void
 }
 
+const MAX_NAMES = 5
+
 export default function InputStep({ text, onChange, onNext }: InputStepProps) {
   const { t } = useTranslation()
   const [problem, setProblem] = useState<FileProblem>()
   const [isReading, setIsReading] = useState(false)
-  const [skipped, setSkipped] = useState<string[]>([])
+  const [notes, setNotes] = useState<ReadingNotes>()
   const [isOver, setIsOver] = useState(false)
   const textRef = useRef<HTMLTextAreaElement>(null)
   const fileRef = useRef<HTMLInputElement>(null)
   const hasText = text.trim().length > 0
   const lineCount = hasText ? text.split('\n').filter((line) => line.trim()).length : 0
+
+  // What the file has beside the words that were taken from it.
+  const toNames = (names: string[]) => {
+    const shown = names.slice(0, MAX_NAMES).map((name) => (name.length > 24 ? `${name.slice(0, 24)}…` : name))
+    const list = shown.join(t('importDict.input.nameSeparator'))
+    return names.length > MAX_NAMES ? t('importDict.input.andMore', { names: list, count: names.length }) : list
+  }
+  const remarks = notes
+    ? [
+        ...(['sheets', 'columns', 'rows'] as const)
+          .filter((kind) => notes[kind].length > 0)
+          .map((kind) => t(`importDict.input.leftOut.${kind}`, { names: toNames(notes[kind]) })),
+        ...(notes.errors > 0 ? [t('importDict.input.leftOut.errors', { count: notes.errors })] : []),
+      ]
+    : []
 
   useEffect(() => textRef.current?.focus(), [])
 
@@ -34,7 +52,7 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
     if (!file) return
     latestRef.current = file
     setProblem(undefined)
-    setSkipped([])
+    setNotes(undefined)
     setIsReading(true)
     const result = await readFile(file)
     if (latestRef.current !== file) return
@@ -43,7 +61,7 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
       setProblem(result.problem)
       return
     }
-    setSkipped(result.skipped?.filter(Boolean) ?? [])
+    setNotes(result.notes)
     onChange(result.text, file.name.replace(/\.[^.]+$/, ''))
     textRef.current?.focus()
   }
@@ -94,7 +112,7 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
           latestRef.current = undefined
           setIsReading(false)
           setProblem(undefined)
-          setSkipped([])
+          setNotes(undefined)
           onChange(event.target.value)
         }}
         onKeyDown={(event) => {
@@ -109,10 +127,12 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
           {t(`importDict.input.problem.${problem}`)}
         </p>
       )}
-      {skipped.length > 0 && (
-        <p role="status" className="mt-2 text-sm text-gray-600 dark:text-gray-300">
-          {t('importDict.input.skipped', { names: skipped.join(t('importDict.input.nameSeparator')) })}
-        </p>
+      {remarks.length > 0 && (
+        <ul role="status" className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+          {remarks.map((remark) => (
+            <li key={remark}>{remark}</li>
+          ))}
+        </ul>
       )}
       <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
         <input
