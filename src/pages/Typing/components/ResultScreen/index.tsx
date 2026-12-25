@@ -303,7 +303,7 @@ const ResultScreen = () => {
         <div className="relative flex min-h-screen items-center justify-center p-4">
           <section
             aria-label={t('result.label')}
-            className="relative w-full max-w-4xl rounded-3xl bg-white pb-9 pl-9 pr-5 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40"
+            className="relative w-full max-w-4xl rounded-3xl bg-white pb-9 pl-9 pr-5 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40 [&:has([data-backup-line])]:[--line-below:3.5rem]"
           >
             <button
               type="button"
@@ -326,8 +326,8 @@ const ResultScreen = () => {
               </p>
             )}
 
-            {/* In a low window the words and the rings shrink, so that the buttons below stay in view. */}
-            <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem),23rem)]">
+            {/* In a low window the words and the rings shrink, so that the buttons and the line about the backup below stay in view. */}
+            <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem-var(--line-below,0rem)),23rem)]">
               <dl className="flex shrink-0 flex-col justify-between gap-3">
                 <RemarkRing
                   value={practicedCount === 0 ? '–' : `${state.timerData.accuracy}%`}

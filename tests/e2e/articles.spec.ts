@@ -1,3 +1,4 @@
+import { FOLDER, autoSaveDialog, backupsIn, clearBrowser, stubPicker } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
 import { closeData, merge, openData, openDevice, saveBackup, undoButton } from './backup-helpers'
 import type { Page } from './setup'
@@ -452,6 +453,124 @@ test.describe('the library', () => {
     // It takes the place of the first one, so that one step back leads to the list.
     await page.goBack()
     await expect(kind(page, '诗')).toHaveAttribute('aria-pressed', 'true')
+  })
+})
+
+test.describe('the search', () => {
+  const search = (page: Page) => page.getByRole('searchbox', { name: '搜索文章' })
+  const rows = (page: Page) => library(page).getByRole('listitem')
+  const kinds = (page: Page) => page.getByRole('group', { name: '题材' })
+
+  test('finds articles of every kind by a name of the author, and is still there after a look at one', async ({ page }) => {
+    await open(page)
+    await kind(page, '诗').click()
+    await search(page).fill('王尔德')
+    await expect(library(page).getByRole('status')).toHaveText('找到 2 篇')
+    // A classic and a story, while the list was on the poems.
+    await expect(rows(page)).toContainText(['自私的巨人', '快乐王子'])
+    // The search is over all kinds, so there is nothing to choose.
+    await expect(kinds(page)).toHaveCount(0)
+
+    await search(page).fill('  Mark   TWAIN ')
+    await expect(rows(page)).toContainText(['工作和玩耍'])
+    // The row says whose it is.
+    await expect(rows(page).first()).toContainText('Mark Twain · 越难得到的东西，越想要')
+    // Chinese is typed without spaces.
+    await search(page).fill('王尔德童话')
+    await expect(rows(page)).toContainText(['自私的巨人', '快乐王子'])
+    await expect(rows(page)).toHaveCount(2)
+    await search(page).fill('伊索寓言 简单')
+    await expect(library(page).getByRole('status')).toHaveText(/^找到 \d+ 篇$/)
+    await expect(rows(page).first()).toContainText('狐狸和葡萄')
+
+    // Enter opens the first one.
+    await search(page).press('Enter')
+    await expect(page.getByRole('heading', { name: 'The Fox and the Grapes' })).toBeVisible()
+    await type(page, FOX.slice(0, 1))
+    await backToList(page)
+    await expect(search(page)).toHaveValue('伊索寓言 简单')
+    await expect(rows(page).first()).toContainText('狐狸和葡萄')
+    await expect(place(page, '狐狸和葡萄')).toHaveText('第 2 / 8 句')
+    // The article to go on with is one of the results, and not above them.
+    await expect(goOnCard(page)).toHaveCount(0)
+
+    // Escape empties the search first, and then leads to the box for a text.
+    await search(page).focus()
+    await page.keyboard.press('Escape')
+    await expect(search(page)).toHaveValue('')
+    await expect(search(page)).toBeFocused()
+    await expect(kind(page, '诗')).toHaveAttribute('aria-pressed', 'true')
+    await expect(goOnCard(page)).toContainText('狐狸和葡萄')
+    await page.keyboard.press('Escape')
+    await expect(box(page)).toBeFocused()
+  })
+
+  test('the arrow keys lead from the search to the results and back', async ({ page }) => {
+    await open(page)
+    await search(page).fill('狄更斯')
+    await expect(rows(page)).not.toHaveCount(0)
+    await page.keyboard.press('ArrowDown')
+    await expect(rows(page).first().getByRole('button')).toBeFocused()
+    await page.keyboard.press('ArrowUp')
+    await expect(search(page)).toBeFocused()
+    await page.keyboard.press('ArrowDown')
+    await page.keyboard.press('Enter')
+    await expect(current(page)).toBeVisible()
+    // Without a search, the box for a text is below the search, and the rows are below the box.
+    await backToList(page)
+    await search(page).fill('')
+    await page.keyboard.press('ArrowDown')
+    await expect(box(page)).toBeFocused()
+    await page.keyboard.press('ArrowDown')
+    await expect(rows(page).first().getByRole('button')).toBeFocused()
+    await page.keyboard.press('ArrowUp')
+    await page.keyboard.press('ArrowUp')
+    await expect(search(page)).toBeFocused()
+  })
+
+  test('finds a pasted article by its name, and says when there is nothing', async ({ page }) => {
+    await open(page)
+    await startPasted(page)
+    await backToList(page)
+    // The search hides what is above the library. It stays where the pointer is.
+    await expect(own(page).or(goOnCard(page)).first()).toBeVisible()
+    const top = (await search(page).boundingBox())?.y
+    await search(page).fill('s')
+    await expect(goOnCard(page)).toHaveCount(0)
+    expect((await search(page).boundingBox())?.y).toBe(top)
+    await search(page).fill('sun came')
+    // The results are one list, below the search.
+    await expect(own(page)).toHaveCount(0)
+    await expect(library(page).getByRole('status')).toHaveText('找到 1 篇')
+    await expect(rows(page)).toHaveCount(1)
+    await expect(rows(page)).toContainText('One day the sun came out')
+    // It keeps its menu.
+    await expect(rows(page).getByRole('button', { name: /^「.*」的更多操作$|更多/ })).toHaveCount(1)
+    await search(page).press('Enter')
+    await expect(text(page)).toHaveText('One day the sun came out.')
+    await backToList(page)
+
+    await search(page).fill('量子力学')
+    await expect(library(page).getByRole('status')).toHaveText('没有找到「量子力学」')
+    await expect(library(page)).toContainText('换个词试试，或者把想打的英文贴进上面的框里。')
+    await expect(own(page)).toHaveCount(0)
+    await expect(rows(page)).toHaveCount(0)
+    // Enter has nothing to open.
+    await search(page).press('Enter')
+    await expect(box(page)).toBeVisible()
+    await page.getByRole('button', { name: '清除搜索' }).click()
+    await expect(search(page)).toBeFocused()
+    await expect(kinds(page)).toBeVisible()
+    await expect(rows(page)).toHaveCount(readdirSync('public/article-texts').length)
+  })
+
+  test('a text that is pasted into the search is searched for, and not typed', async ({ page }) => {
+    await open(page)
+    await search(page).focus()
+    await paste(page, PASTED)
+    await page.waitForTimeout(300)
+    await expect(box(page)).toBeVisible()
+    await expect(own(page)).toHaveCount(0)
   })
 })
 
@@ -1007,6 +1126,62 @@ test.describe('what is saved', () => {
     await openArticle(page)
     await type(page, FOX.slice(2))
     await expect(results(page)).toContainText(/8句/)
+  })
+
+  test('the folder keeps the articles, and brings them back to a cleared browser', async ({ page, browserName }) => {
+    test.skip(browserName !== 'chromium', 'Saving to a folder is in the browsers with the engine of Chrome only.')
+    await stubPicker(page)
+    await open(page)
+    await startPasted(page)
+    await type(page, ['One day the sun came out.'])
+    await backToList(page)
+    await openArticle(page)
+    await type(page, FOX.slice(0, 3))
+    // Without a single word practiced, the articles alone are saved.
+    await page.goto('/')
+    await openData(page)
+    await page.getByRole('button', { name: '选择文件夹' }).click()
+    type Saved = { articles?: { texts: unknown[]; records: unknown[]; progress: unknown[] } }
+    const articlesIn = async () => ((await backupsIn(page))[0]?.backup as Saved | undefined)?.articles
+    await expect.poll(async () => (await articlesIn())?.records.length).toBe(4)
+    expect((await articlesIn())?.texts).toHaveLength(1)
+    // How each word was typed is in the file too.
+    const keysIn = async () => ((await articlesIn())?.records as { keys?: unknown[] }[]).map(({ keys }) => keys?.length ?? 0)
+    const keys = await keysIn()
+    expect(keys.every((length) => length > 0)).toBe(true)
+    await closeData(page)
+
+    // One more sentence follows into the file when the tab is left.
+    await page.getByRole('link', { name: '文章', exact: true }).click()
+    await openArticle(page)
+    await type(page, FOX.slice(3, 4))
+    await page.evaluate(() => {
+      Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true })
+      document.dispatchEvent(new Event('visibilitychange'))
+    })
+    await expect.poll(async () => (await articlesIn())?.records.length).toBe(5)
+
+    await clearBrowser(page)
+    await page.goto('/')
+    await page.getByRole('button', { name: '找回练习记录' }).click()
+    const dialog = autoSaveDialog(page)
+    await dialog.getByRole('button', { name: '选择文件夹' }).click()
+    await expect(dialog.getByText(`「${FOLDER}」里有 1 份以前保存的记录`)).toBeVisible()
+    await expect(dialog.getByText('多 1 篇自己贴的文章。')).toBeVisible()
+    await dialog.getByRole('button', { name: '合并并自动保存' }).click()
+    await expect(dialog.getByText('多了 1 篇自己贴的文章。')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await page.getByRole('link', { name: '文章', exact: true }).click()
+    await expect(place(page, '狐狸和葡萄')).toHaveText('第 5 / 8 句')
+    await expect(own(page)).toContainText('第 2 / 4 句')
+    // The new file of this browser has them too, and the old one is as it was.
+    await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => (backup as Saved).articles?.records.length)).toEqual([5, 5])
+    const files = await backupsIn(page)
+    const lengths = files.map(({ backup }) =>
+      ((backup as Saved).articles?.records as { keys?: unknown[] }[]).map(({ keys }) => keys?.length ?? 0).sort(),
+    )
+    expect(lengths[0].every((length) => length > 0)).toBe(true)
+    expect(lengths[1]).toEqual(lengths[0])
   })
 
   test('a backup brings the articles to another computer, and the merge can be undone', async ({ page, browser }) => {

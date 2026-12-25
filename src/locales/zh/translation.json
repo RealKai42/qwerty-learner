@@ -545,10 +545,17 @@
     "allSkippedAfterResume": "继续练习后没有输入单词，没有成绩",
     "noMistakesAfterResume": "继续练习后打了 {{total}} 个单词，没有打错",
     "countedAfterResume": "成绩只算继续练习后的单词",
-    "backupReminder": "你的 {{total}} 条练习记录只存在这个浏览器里。存一份，换电脑也不怕丢。",
-    "backupReminderSafari": "你的 {{total}} 条练习记录只存在这个浏览器里。太久没来，Safari 可能会清掉。",
+    "backupReminder": "你的 {{total}} 条练习记录只存在这个浏览器里。要每周自动下载一份备份吗？",
+    "backupReminderSafari": "Safari 太久不用可能会清掉你的 {{total}} 条练习记录。要每周自动下载一份备份吗？",
     "backupLater": "以后再说",
-    "backupDone": "已存好，在浏览器的下载里可以找到。换电脑时，用它就能接着练。"
+    "backupDone": "已存好，在浏览器的下载里可以找到。换电脑时，用它就能接着练。",
+    "backupReminderFolder": "你的 {{total}} 条练习记录只存在这个浏览器里，可以自动存一份到电脑上。",
+    "setUpAutoSave": "设置自动保存",
+    "turnOnAutoDownload": "开启",
+    "autoDownloadOn": "已开启，以后每周最多一份。请到「下载」里确认第一份已经在了。",
+    "folderPaused": "自动保存需要你确认一次。浏览器询问时选「每次访问时都允许」，以后就不用再点。",
+    "folderFailed": "练习记录最近没能存进文件夹「{{folder}}」。",
+    "folderLook": "查看"
   },
   "settings": {
     "advanced": {
@@ -603,7 +610,7 @@
       "records": "{{total}} 条",
       "newSavedWords": "生词本会多 {{total}} 词。",
       "newKnownWords": "熟词会多 {{total}} 词。",
-      "newSentences": "句子练习会多 {{total}} 条记录。",
+      "newSentences": "句子和文章的练习会多 {{total}} 条记录。",
       "newArticles": "会多 {{total}} 篇自己贴的文章。",
       "deletedComeBack": "以前删掉的错题或单词，如果备份里还有，也会回来。",
       "takeState": "也换成备份里的设置和正在练的词典",
@@ -611,7 +618,7 @@
       "cancel": "取消",
       "imported": "已合并，多了 {{total}} 条记录。",
       "importedOther": "已合并。",
-      "importedSentences": "句子练习多了 {{total}} 条记录。",
+      "importedSentences": "句子和文章的练习多了 {{total}} 条记录。",
       "importedArticles": "多了 {{total}} 篇自己贴的文章。",
       "nothingNew": "备份里的内容这里都已经有了，没有改变。",
       "undone": "已恢复到合并之前。",
@@ -1011,6 +1018,49 @@
       "earlier": "这是最后一组。前面还有没打过的，接着打那些。"
     }
   },
+  "autoSave": {
+    "title": "自动保存",
+    "intro": "练习记录平时存在浏览器里，清空或重装浏览器就没了。让它们同时存进电脑上的一个文件夹，就不怕丢。",
+    "label": "自动保存到文件夹",
+    "offDescription": "每练完一章自动存一次。清空或重装浏览器后，再选一次这个文件夹，记录就都回来了。",
+    "howTo": "请在「文档」里新建一个文件夹再选中它，比如叫 Qwerty Learner。「文档」「桌面」「下载」本身，浏览器不让选。",
+    "pick": "选择文件夹",
+    "change": "更换",
+    "stop": "停止",
+    "pickAgain": "重新选择",
+    "resume": "继续自动保存",
+    "retry": "再试一次",
+    "on": "正在自动保存到「{{folder}}」",
+    "saving": "正在保存…",
+    "savedAt": "上次保存：{{time}}",
+    "notSavedYet": "练完一章后开始保存",
+    "paused": "继续保存到「{{folder}}」需要你确认一次",
+    "pausedHint": "浏览器询问时，选「每次访问时都允许」，以后就不用再点了。",
+    "missingTitle": "找不到文件夹「{{folder}}」",
+    "missing": "它可能被删除、改名或移走了。记录还在这个浏览器里，重新选一个文件夹就能继续保存。",
+    "failedTitle": "最近没能存进「{{folder}}」",
+    "failed": "可能是磁盘满了，或者文件正被别的程序占用。记录还在这个浏览器里。",
+    "denied": "浏览器没有允许，所以没有开启。",
+    "cannotWrite": "没能写进这个文件夹，请换一个试试。",
+    "stopped": "已停止。文件夹里的文件还在。",
+    "connected": "已开始自动保存到「{{folder}}」。",
+    "connectedEmpty": "已开始自动保存到「{{folder}}」。这个文件夹里没有以前保存的记录。",
+    "connectedSame": "已开始自动保存到「{{folder}}」。文件夹里的记录这里都已经有了。",
+    "foundInFolder": "「{{folder}}」里有 {{count}} 份以前保存的记录",
+    "confirm": "合并并自动保存",
+    "unreadable": "有 {{count}} 个文件读不出来，已跳过。",
+    "download": "每周自动下载一份备份",
+    "downloadDescription": "这个浏览器不能直接存进文件夹。开启时先下载一份，请确认它在「下载」文件夹里；以后有新记录时每周最多一份。旧的备份不会自动删除，留最新的一份就够。",
+    "hint": "以前在这里练过？",
+    "hintLink": "找回练习记录",
+    "restoreTitle": "找回练习记录",
+    "restoreIntro": "以前让练习记录自动存进过文件夹，或者存过备份文件？从那里就能把记录找回来。",
+    "restoreIntroFile": "选以前存的备份文件，记录就会回来。",
+    "fromFile": "从备份文件找回",
+    "fromFileDescription": "以前在设置里存过的备份（.gz 文件）。和现在的记录合在一起，不会丢掉任何一边。",
+    "restoreLabel": "从文件夹找回",
+    "restoreDescription": "选中以前用来自动保存的文件夹。如果选择窗口已经打开在它里面，看起来是空的也没关系，直接点「选择文件夹」。"
+  },
   "wordList": {
     "place": "第 {{number}} 个，共 {{total}} 个",
     "mistakes": "错了 {{wrong}} 个",
@@ -1134,6 +1184,15 @@
       "markup": "去掉了链接和强调标记",
       "omission": "中间有省略"
     },
-    "notices": "许可声明"
+    "notices": "许可声明",
+    "search": {
+      "label": "搜索文章",
+      "placeholder": "搜索标题、作者、题材",
+      "clear": "清除搜索",
+      "found": "找到 {{total}} 篇",
+      "none": "没有找到「{{query}}」",
+      "noneHint": "换个词试试，或者把想打的英文贴进上面的框里。",
+      "results": "搜索结果"
+    }
   }
 }
