@@ -14,8 +14,9 @@ async function guard(context: BrowserContext, report: (problem: string) => void)
   context.on('weberror', (webError) => {
     const error = webError.error()
     const text = error.stack || error.message || 'without a message'
-    // WebKit says this about its own site when the user leaves a page that still loads something.
-    if (/^Fetch API cannot load http:\/\/127\.0\.0\.1:\d+\/\S* due to access control checks/.test(text)) return
+    // WebKit says this when the user leaves a page that still loads something: a sound of the keys, or a count for the statistics.
+    const left = /^(?:Fetch API|XMLHttpRequest) cannot load (\S+) due to access control checks/.exec(text)
+    if (left && (isLocal(new URL(left[1])) || STATISTICS.test(new URL(left[1]).hostname))) return
     report(`An error that nothing caught: ${text}`)
   })
   await context.route(
