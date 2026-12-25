@@ -964,5 +964,17 @@
       "finishedDictionary": "这本词典的例句都打过了。",
       "earlier": "这是最后一组。前面还有没打过的，接着打那些。"
     }
+  },
+  "wordList": {
+    "total": "共 {{total}} 词",
+    "progress": "共 {{total}} 词，练了 {{practiced}} 个",
+    "practiced": "练过了",
+    "empty": "这里还没有单词",
+    "coverWords": "遮住单词",
+    "showWords": "显示单词",
+    "coverMeanings": "遮住释义",
+    "showMeanings": "显示释义",
+    "showWord": "显示第 {{number}} 个单词",
+    "showMeaning": "显示第 {{number}} 个词的释义"
   }
 }

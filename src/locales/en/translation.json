@@ -964,5 +964,17 @@
       "finishedDictionary": "You have typed all sentences of this dictionary.",
       "earlier": "This is the last group. Next are the earlier sentences that you have not typed yet."
     }
+  },
+  "wordList": {
+    "total": "{{total}} words",
+    "progress": "{{total}} words, {{practiced}} practiced",
+    "practiced": "Practiced",
+    "empty": "No words here yet",
+    "coverWords": "Cover words",
+    "showWords": "Show words",
+    "coverMeanings": "Cover meanings",
+    "showMeanings": "Show meanings",
+    "showWord": "Show word {{number}}",
+    "showMeaning": "Show the meaning of word {{number}}"
   }
 }

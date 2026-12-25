@@ -16,6 +16,7 @@ import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySounds from '@/hooks/useKeySounds'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
+import { takeShown } from '@/pages/Typing/shownWords'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import {
   activeDictationConfigAtom,
@@ -608,7 +609,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           wrongCount: wordState.wrongCount,
           letterTimeArray: wordState.letterTimeArray,
           letterMistake: wordState.letterMistake,
-          isPeeked: isPeekedRef.current,
+          isPeeked: takeShown(word, pending.practiceId) || isPeekedRef.current,
           dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
         }),
         pending.draft ?? createWordDraft(),
