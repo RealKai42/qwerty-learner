@@ -346,7 +346,7 @@ test.describe('the library', () => {
     // An author who died long ago needs no license.
     await backToList(page)
     await kind(page, '故事').click()
-    await expect(library(page).getByRole('listitem')).toHaveCount(26)
+    await expect(library(page).getByRole('listitem')).toHaveCount(50)
     await openArticle(page, '苏格拉底的小房子')
     await expect(page.getByTestId('license')).toHaveCount(0)
     await type(page, readText('socrates'))
@@ -410,7 +410,7 @@ test.describe('the library', () => {
     // The other way round for an English one, also of the new kind.
     await backToList(page)
     await kind(page, '纪实').click()
-    await expect(library(page).getByRole('listitem')).toHaveCount(3)
+    await expect(library(page).getByRole('listitem')).toHaveCount(13)
     await openArticle(page, '我生来是奴隶')
     await expect(page.getByRole('heading', { name: 'I Was Born a Slave' }).locator('..')).toContainText('Frederick Douglass，1845')
     await expect(page.getByText('英文由 AI 翻译')).toHaveCount(0)
