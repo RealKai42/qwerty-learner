@@ -39,6 +39,8 @@ async function chooseChapter(page: Page, number: number) {
     .click()
   await page.getByRole('option', { name: `第 ${number} 章`, exact: true }).click()
   await expect(page.locator('header').getByRole('button', { name: `第 ${number} 章` })).toBeVisible()
+  // A key within the first 30 ms after the click still belongs to the list. No person is that fast, but a test is.
+  await expect(page.getByRole('listbox')).toHaveCount(0)
 }
 
 const toast = (page: Page) => page.getByText(/^从第 \d+ 个词继续$/)
@@ -87,8 +89,6 @@ test('each chapter goes on where it was left, with its counts, and its records a
   await chooseChapter(page, 2)
   await expect.poll(() => readWord(page)).toBe(second)
   await chooseChapter(page, 1)
-  // The list takes the keys until it has faded out.
-  await expect(page.getByRole('listbox')).toHaveCount(0)
 
   // The rest of the chapter.
   for (let i = 4; i < 20; i += 1) {

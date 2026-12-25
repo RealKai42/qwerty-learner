@@ -134,7 +134,9 @@ test('a set takes one stop of the Tab key, and the arrow keys move in it', async
   await page.keyboard.press('ArrowRight')
   await expect(volume('五十音 片假名')).toBeFocused()
   await page.keyboard.press('Enter')
-  await expect(dialog(page)).toBeVisible()
+  // The dialog takes Esc a moment after the focus is inside.
+  await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
+  await page.waitForTimeout(100)
   await page.keyboard.press('Escape')
   await expect(volume('五十音 片假名')).toBeFocused()
 })
