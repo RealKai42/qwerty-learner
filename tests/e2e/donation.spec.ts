@@ -10,12 +10,12 @@ test('thanks with a picture, which supporters can open again', async ({ page }) 
   await open()
   await expect(page.getByRole('button', { name: '查看我的纪念图片' })).toBeHidden()
   // The codes are for a phone, and each amount has its own.
-  await expect(dialog.getByText('用手机扫码付 12 元，让服务器多运行 3 天')).toBeVisible()
+  await expect(dialog.getByText('12 元，能让服务器多运行 3 天')).toBeVisible()
   await page.getByRole('radio', { name: '50' }).click()
-  await expect(dialog.getByText('用手机扫码付 50 元，让服务器多运行 12.5 天，送特别版图片')).toBeVisible()
+  await expect(dialog.getByText('50 元，能让服务器多运行 12.5 天，送特别版图片')).toBeVisible()
   // The site does not know how much this is, so it is not the special one.
   await page.getByRole('radio', { name: '随意' }).click()
-  await expect(dialog.getByText('用手机扫码，付款时自己填金额，每 4 元能多运行一天')).toBeVisible()
+  await expect(dialog.getByText('付款时自己填金额，每 4 元能多运行一天')).toBeVisible()
   await page.getByRole('button', { name: '我已支持' }).click()
   await expect(picture).toHaveAttribute('data-edition', 'standard')
   const firstDesign = await picture.getAttribute('data-design')
@@ -92,14 +92,14 @@ test('does not say goodbye to supporters as if they had not donated', async ({ p
 
 test('gives another reason every time', async ({ page }) => {
   await page.goto('/')
-  const reason = page.getByRole('dialog').getByText(/开源、非盈利/)
+  const reason = page.getByRole('dialog').getByText(/服务器的钱也是我自己付/)
   let last = ''
   for (let i = 0; i < 6; i += 1) {
     await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
     const text = await reason.innerText()
     expect(text).not.toBe(last)
     // Someone without practice has nothing on the receipt.
-    expect(text).not.toContain('小票')
+    await expect(page.getByText('你要付')).toHaveCount(0)
     last = text
     await page.keyboard.press('Escape')
     await expect(reason).toBeHidden()
@@ -114,7 +114,7 @@ for (const [width, height] of [
     // The receipt is the first of the reasons and takes the most room.
     await page.addInitScript(() => (Math.random = () => 0))
     await finishErrorBook(page, 500)
-    await expect(page.getByText('你的小票是 0 元，因为 Qwerty 开源、非盈利。')).toBeVisible()
+    await expect(page.getByText('有你的支持，下一位也是 0 元')).toBeVisible()
     await page.setViewportSize({ width, height })
     await expect(page.getByRole('button', { name: '我已支持' })).toBeInViewport({ ratio: 1 })
     await expect(page.getByRole('button', { name: '下次再说' })).toBeInViewport({ ratio: 1 })
@@ -203,7 +203,7 @@ test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
   // The receipt is the first of the reasons.
   await page.addInitScript(() => (Math.random = () => 0))
   await finishErrorBook(page, 500)
-  await expect(page.getByText('你的小票是 0 元，因为 Qwerty 开源、非盈利。')).toBeVisible()
+  await expect(page.getByText('有你的支持，下一位也是 0 元')).toBeVisible()
   await expect(page.getByText(/^练了 5\d\d 个词$/)).toBeVisible()
 })
 
@@ -244,7 +244,7 @@ for (const { days, isInvited } of [
     const heading = page.getByRole('heading', { name: '个词，亮起一座小镇' })
     if (isInvited) {
       await expect(heading).toBeVisible()
-      await expect(page.getByText('从你上次支持到现在，Qwerty 又免费开了 30 天。')).toBeVisible()
+      await expect(page.getByText('上次支持后，Qwerty 又免费开了 30 天。')).toBeVisible()
     } else {
       // Longer than the results stay alone.
       await page.waitForTimeout(4000)

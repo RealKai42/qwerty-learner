@@ -106,7 +106,6 @@ test('a finished article invites to donate, but not again after a refresh', asyn
   await type(page, FOX)
   const heading = page.getByRole('heading', { name: '一篇文章，从头打到尾' })
   await expect(heading).toBeVisible()
-  await expect(page.getByText('8 句，都是你敲出来的。')).toBeVisible()
   await page.keyboard.press('Enter')
   await page.waitForTimeout(500)
   await expect(heading).toBeVisible()

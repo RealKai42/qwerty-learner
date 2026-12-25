@@ -1,6 +1,6 @@
 import KeepsakeCard from './KeepsakeCard'
 import PayOnPhone from './PayOnPhone'
-import ReasonPicture from './ReasonPicture'
+import Story from './Story'
 import type { Amount } from './amounts'
 import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, SERVER_COST_PER_DAY, isSpecialAmount, toServerDays } from './amounts'
 import { townArt, townNight } from './art/dialog.js'
@@ -17,7 +17,7 @@ import { RULES, daysBetween } from './rules'
 import { readPracticeStats, readPracticedWords } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
-import { GHOST_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { GHOST_BUTTON, ICON_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
@@ -26,7 +26,7 @@ import dayjs from 'dayjs'
 import { useAtom, useAtomValue } from 'jotai'
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconX from '~icons/tabler/x'
@@ -200,16 +200,22 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   }
 
   const town = useMemo(() => toTown(stats), [stats])
-  // Most phones cannot practice, so their visitors have no town yet.
-  const emptyTexts = isTouchDevice ? 'donate.manualOnPhone' : 'donate.manual'
   const practicedTexts = stats.words > 0 ? 'donate.scenes.words' : 'donate.scenes.sentences'
-  const manualTexts = stats.words + stats.sentences > 0 ? practicedTexts : emptyTexts
+  const manualTexts = stats.words + stats.sentences > 0 ? practicedTexts : 'donate.manual'
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
   const amountText =
     amount === 'custom'
       ? t('donate.amounts.custom', { perDay: SERVER_COST_PER_DAY })
       : t(isSpecialAmount(amount) ? 'donate.amounts.special' : 'donate.amounts.standard', { amount, days: toServerDays(amount) })
+  const hasName = scene?.type === 'dictionary'
   const values = scene?.values ?? { words: stats.words, sentences: stats.sentences, days: stats.practiceDays }
+  const title = t(`${texts}.title`, values)
+  const codes = (
+    <div className="flex justify-between gap-6">
+      <QrCode image={QR_CODES[amount][0]} name={t('donate.alipay')} icon={<IconAlipay className="h-4 w-4 text-[#1677ff]" />} />
+      <QrCode image={QR_CODES[amount][1]} name={t('donate.weChat')} icon={<IconWechat className="h-4 w-4 text-[#07c160]" />} />
+    </div>
+  )
 
   return (
     <Transition.Root appear show={isOpen} as={Fragment} afterLeave={onLeft}>
@@ -258,20 +264,18 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                         <IconX className="h-5 w-5" />
                       </button>
                     </div>
-                    <div className="grid min-h-[548px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[340px_460px]">
-                      <ReasonPicture reason={isShort ? undefined : reason} stats={stats} town={town} isSpecial={isSpecialAmount(amount)} />
-                      <div className="flex min-w-0 flex-col px-5 pt-[26px] min-[480px]:px-8">
-                        <Dialog.Title
-                          className={`text-[25px] font-semibold leading-[1.35] min-[850px]:pr-6 ${
-                            // The font of the title only has the characters of the fixed texts.
-                            scene?.type === 'dictionary' ? '' : styles.title
-                          }`}
-                        >
-                          {t(`${texts}.title`, values)}
-                        </Dialog.Title>
-                        <p className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{t(`${texts}.detail`, values)}</p>
-                        {!isShort && <ReasonText reason={reason} supportedDays={supportedDays} />}
-
+                    <div className="grid min-h-[520px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[360px_1fr]">
+                      <Story
+                        title={title}
+                        hasName={hasName}
+                        reason={isShort ? undefined : reason}
+                        supportedDays={supportedDays}
+                        stats={stats}
+                        town={town}
+                        isSpecial={isSpecialAmount(amount)}
+                        isShort={isShort}
+                      />
+                      <div className="flex min-w-0 flex-col px-5 pt-4 min-[480px]:px-8 min-[850px]:px-9 min-[850px]:pt-9">
                         {showsAmounts && (
                           <RadioGroup
                             ref={amountsRef}
@@ -280,62 +284,49 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                               setAmount(value)
                               record('amount', value)
                             }}
-                            className="mt-[15px] grid grid-cols-6 gap-[7px]"
                           >
-                            <RadioGroup.Label className="sr-only">{t('donate.chooseAmount')}</RadioGroup.Label>
-                            {AMOUNTS.map((option) => (
-                              <RadioGroup.Option
-                                key={option}
-                                value={option}
-                                className={({ checked }) =>
-                                  `${
-                                    checked
-                                      ? 'bg-[#FFC94D] text-[#3a2a00] shadow-[0_0_0_4px_#ffc94d40,0_0_24px_#ffc94d90]'
-                                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                                  } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-b-[5px] rounded-t-xl text-base font-semibold transition-[background-color,box-shadow] duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
-                                }
-                              >
-                                {option === 'custom' ? t('donate.custom') : option}
-                              </RadioGroup.Option>
-                            ))}
+                            <RadioGroup.Label className="sr-only min-[850px]:not-sr-only min-[850px]:text-[17px] min-[850px]:font-semibold">
+                              {t('donate.chooseAmount')}
+                            </RadioGroup.Label>
+                            <div className="grid grid-cols-6 gap-2 max-[480px]:gap-1.5 min-[850px]:mt-3.5 min-[850px]:grid-cols-3">
+                              {AMOUNTS.map((option) => (
+                                <RadioGroup.Option
+                                  key={option}
+                                  value={option}
+                                  className={({ checked }) =>
+                                    `${
+                                      checked
+                                        ? 'bg-[#FFC94D] text-[#3a2a00]'
+                                        : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
+                                    } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-base font-semibold transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
+                                  }
+                                >
+                                  {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
+                                </RadioGroup.Option>
+                              ))}
+                            </div>
                           </RadioGroup>
                         )}
                         {showsAmounts ? (
-                          <p
-                            className={`mt-[7px] leading-5 ${
-                              isTouchDevice ? 'text-[13px] text-gray-600 dark:text-gray-300' : 'text-sm font-medium'
-                            }`}
-                          >
-                            {isTouchDevice
-                              ? amountText
-                              : t(amount === 'custom' ? 'donate.scanCustom' : 'donate.scan', { amount: amountText })}
-                          </p>
+                          <p className="mt-2.5 text-[15px] leading-6 text-gray-600 dark:text-gray-300">{amountText}</p>
                         ) : (
-                          <div className="mt-3 flex items-center justify-between gap-3">
-                            <p className="text-[15px] font-medium">{amountText}</p>
+                          <div className="flex items-center justify-between gap-3">
+                            <p className="text-[15px] leading-6 text-gray-600 dark:text-gray-300">{amountText}</p>
                             <button type="button" className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`} onClick={onChangeAmount}>
                               {t('donate.changeAmount')}
                             </button>
                           </div>
                         )}
 
-                        {isTouchDevice && <PayOnPhone amount={amount} onAction={record} />}
-                        <div className="mt-2 flex gap-5">
-                          <QrCode
-                            image={QR_CODES[amount][0]}
-                            name={t('donate.alipay')}
-                            icon={<IconAlipay className="h-4 w-4 text-[#1677ff]" />}
-                          />
-                          <QrCode
-                            image={QR_CODES[amount][1]}
-                            name={t('donate.weChat')}
-                            icon={<IconWechat className="h-4 w-4 text-[#07c160]" />}
-                          />
-                        </div>
-                        <p className="mt-2 text-[13px] leading-5 text-gray-600 dark:text-gray-300">{t('donate.hint')}</p>
+                        {isTouchDevice ? (
+                          <PayOnPhone amount={amount} codes={codes} onAction={record} />
+                        ) : (
+                          <div className="mt-5">{codes}</div>
+                        )}
+                        <p className="mt-3 text-[13px] leading-5 text-gray-500 dark:text-gray-400">{t('donate.hint')}</p>
 
                         {/* It stays in view too. */}
-                        <div className="sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-2 dark:bg-gray-800">
+                        <div className="sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-4 dark:bg-gray-800">
                           <button type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
                             {t(scene ? 'donate.later' : 'common.close')}
                           </button>
@@ -358,7 +349,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                           )}
                           <button
                             type="button"
-                            className={`ml-auto !h-10 !px-5 !text-[15px] ${isTouchDevice ? OUTLINE_BUTTON : PRIMARY_BUTTON}`}
+                            className={`ml-auto !h-10 !rounded-[10px] !px-5 !text-[15px] dark:!bg-gray-700 dark:hover:!bg-gray-600 ${SECONDARY_BUTTON}`}
                             onClick={onConfirm}
                           >
                             {t('donate.confirm')}
@@ -377,16 +368,12 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   )
 }
 
-/** Why the project needs donations, in the words of its author. */
-function ReasonText({ reason, supportedDays }: { reason?: Reason; supportedDays: number }) {
-  const { t } = useTranslation()
-  const today = !reason && supportedDays < 1 ? 'Today' : ''
-  const texts = `donate.reasons.${reason ?? 'again'}`
+/** An amount with a small unit. */
+function Yuan({ amount }: { amount: number }) {
   return (
-    <div className="mt-3">
-      <p className="text-[17px] font-semibold leading-[1.5]">{t(`${texts}.title${today}`, { days: supportedDays })}</p>
-      <p className="mt-1 text-[15px] leading-[1.65] text-gray-600 dark:text-gray-300">{t(`${texts}.detail${today}`)}</p>
-    </div>
+    <span>
+      <Trans i18nKey="donate.yuan" values={{ amount }} components={{ unit: <span className="text-[13px] font-medium" /> }} />
+    </span>
   )
 }
 
@@ -526,15 +513,14 @@ function Goodbye({ stats }: { stats: PracticeStats }) {
 }
 
 function QrCode({ image, name, icon }: { image: string; name: string; icon: JSX.Element }) {
+  const { t } = useTranslation()
   return (
-    <figure className="flex min-w-0 flex-col items-center gap-[5px]">
+    <figure className="min-w-0 max-w-[168px] flex-1">
       {/* The codes need a white edge to scan, also in the dark. */}
-      <div className="rounded-[14px] border border-gray-200 bg-white p-[7px] dark:border-transparent">
-        <img src={image} alt={name} className="aspect-square w-40" />
-      </div>
-      <figcaption className="flex items-center gap-1.5 text-[13px] leading-[18px] text-gray-600 dark:text-gray-300">
+      <img src={image} alt={name} className="aspect-square w-full bg-white dark:rounded-xl dark:p-2.5" />
+      <figcaption className="mt-2 flex items-center justify-center gap-1.5 text-sm leading-[18px] text-gray-600 dark:text-gray-300">
         {icon}
-        {name}
+        {t('donate.scanWith', { name })}
       </figcaption>
     </figure>
   )

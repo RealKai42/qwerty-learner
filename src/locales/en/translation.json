@@ -21,9 +21,9 @@
   },
   "donate": {
     "reasons": {
+      "lead": "Qwerty is open source and non-profit.",
       "receipt": {
-        "title": "Your total: ¥0. Open source and non-profit.",
-        "detail": "I pay for the servers and maintain it for free. Your support helps the next learner get a ¥0 receipt.",
+        "detail": "I maintain it for free and pay for the servers. Your support keeps it at ¥0 for the next learner.",
         "thanks": "The next learner's receipt will still say ¥0.\nYou are part of that.",
         "about": "Open source · Non-profit",
         "words": "{{words, number}} words",
@@ -33,102 +33,79 @@
         "noAds": "0",
         "server": "Servers",
         "developer": "Developer pays",
-        "total": "Your total"
+        "total": "Your total",
+        "note": "With your support, it stays ¥0 for the next learner."
       },
       "server": {
-        "title": "Open source and non-profit, not free to run.",
-        "detail": "I pay for the servers and maintain it for free. Your support goes to the servers first.",
+        "detail": "I maintain it for free and pay for the servers. Your support keeps it running.",
         "thanks": "Your support goes to the servers first.\nThis picture was made for you. The next one may be different.",
-        "running": "Qwerty is running, day {{days, number}}",
-        "server": "Servers",
-        "developer": "Paid by the developer",
-        "upkeep": "Maintenance",
-        "spareTime": "Spare time, unpaid",
-        "income": "Ads and memberships",
-        "none": "¥0"
+        "running": "Qwerty is running, day {{days, number}}"
       },
       "light": {
-        "title": "Open source, non-profit, lit by its users.",
-        "detail": "I pay for the servers and maintain it for free. With each supporter, it stays lit a little longer.",
+        "detail": "I maintain it for free and pay for the servers. With each supporter, it stays lit a little longer.",
         "thanks": "The light we kept for you is on.\nThis picture was made for you. The next one may be different.",
         "label": "This one is for you"
       },
       "again": {
         "title": "Qwerty has stayed free for {{days, number}} more days since your support.",
         "titleToday": "Thank you for your support. Your light is still on.",
-        "detail": "Thank you. It is still open source and non-profit, and I still pay for the servers. If you like, you can add another light.",
+        "detail": "Thank you. If you like, you can add another light to the town.",
         "detailToday": "Qwerty is still open source and non-profit, and I still pay for the servers.",
         "thanks": "It is good to have you here.\nThis picture was made for you. The next one may be different."
       }
     },
     "manual": {
-      "title": "Add a light to the town",
-      "detail": "The town grows as you practice."
+      "title": "Add a light to the town"
     },
     "scenes": {
       "dictionary": {
-        "title": "You finished {{name}}",
-        "detail": "All {{chapters}} chapters, from start to end. Congratulations!"
+        "title": "You finished {{name}}"
       },
       "words": {
-        "title": "{{words, number}} words lit up a town",
-        "detail": "In {{days, number}} days, typed letter by letter."
+        "title": "{{words, number}} words lit up a town"
       },
       "streak": {
-        "title": "{{streak}} days in a row",
-        "detail": "That is not easy, and you did it."
+        "title": "{{streak}} days in a row"
       },
       "days": {
-        "title": "Day {{days, number}} of practice",
-        "detail": "You have practiced {{words, number}} words so far."
+        "title": "Day {{days, number}} of practice"
       },
       "accuracy": {
-        "title": "Accuracy up by {{gain}} points",
-        "detail": "{{before}}% on average in the {{count}} chapters before, {{now}}% in this one."
+        "title": "Accuracy up by {{gain}} points"
       },
       "speed": {
-        "title": "{{gain}}% faster",
-        "detail": "{{before}} WPM on average in the {{count}} chapters before, {{now}} in this one."
+        "title": "{{gain}}% faster"
       },
       "perfect": {
-        "title": "Not a single mistake",
-        "detail": "All {{words}} words right the first time."
+        "title": "Not a single mistake"
       },
       "chapters": {
-        "title": "{{chapters, number}} chapters done",
-        "detail": "You typed every one of them."
+        "title": "{{chapters, number}} chapters done"
       },
       "sentences": {
-        "title": "{{sentences, number}} sentences lit up a town",
-        "detail": "You typed them word by word."
+        "title": "{{sentences, number}} sentences lit up a town"
       },
       "sentenceDays": {
-        "title": "Day {{days, number}} of practice",
-        "detail": "You have typed {{sentences, number}} sentences so far."
+        "title": "Day {{days, number}} of practice"
       },
       "perfectSentences": {
-        "title": "Not a single mistake",
-        "detail": "All {{words}} sentences right the first time."
+        "title": "Not a single mistake"
       },
       "sentenceSteps": {
-        "title": "{{sentences, number}} sentences done",
-        "detail": "You typed every one of them."
+        "title": "{{sentences, number}} sentences done"
       },
       "article": {
-        "title": "You typed a whole article",
-        "detail": "{{sentences}} sentences, one after another."
+        "title": "You typed a whole article"
       }
     },
-    "chooseAmount": "Choose an amount (RMB)",
+    "chooseAmount": "Choose an amount",
     "custom": "Any",
     "changeAmount": "Change",
     "amounts": {
-      "standard": "¥{{amount}}, {{days}} more server days",
-      "special": "¥{{amount}}, {{days}} more server days, special picture",
+      "standard": "¥{{amount}} runs the server for {{days}} more days",
+      "special": "¥{{amount}} runs the server for {{days}} more days, special picture",
       "custom": "Enter the amount when you pay. ¥{{perDay}} runs the server for a day"
     },
-    "scan": "Scan to pay {{amount}}",
-    "scanCustom": "Scan with your phone. {{amount}}",
     "alipay": "Alipay",
     "weChat": "WeChat",
     "later": "Not now",
@@ -138,7 +115,7 @@
     "saveCard": "Save the picture",
     "done": "Done",
     "openCard": "View my picture",
-    "hint": "You get a picture to keep. It may be different every time.",
+    "hint": "After you pay, you get a picture to keep. It may be different every time.",
     "goodbye": "No problem. The town keeps a light on for you.",
     "picture": "Picture to keep",
     "saveFailed": "The picture was not saved. Please try again.",
@@ -146,14 +123,13 @@
     "phone": {
       "payWithAlipay": "Pay ¥{{amount}} with Alipay",
       "openAlipay": "Open Alipay and enter an amount",
-      "weChat": "For WeChat, open this link on a computer and scan the code there. WeChat may not accept a code from your photos.",
+      "weChat": "WeChat cannot pay on this phone directly. Copy the link, open it on a computer and scan the code there.",
       "scan": "Or scan with another phone:",
-      "otherBrowser": "If Alipay does not open, open this page in the browser of your phone."
+      "otherBrowser": "If Alipay does not open, open this page in the browser of your phone.",
+      "payWithWeChat": "Pay with WeChat"
     },
-    "manualOnPhone": {
-      "title": "Add a light to the town",
-      "detail": "Every donation lights up a lamp."
-    }
+    "yuan": "<unit>¥</unit>{{amount}}",
+    "scanWith": "Scan with {{name}}"
   },
   "footer": {
     "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",
