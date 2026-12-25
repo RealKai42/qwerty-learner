@@ -97,6 +97,34 @@ test('the keys still scroll after a column was covered with the mouse', async ({
   await expectKeysToScroll()
   await row(page, 2).getByRole('button', { name: /播放/ }).click()
   await expectKeysToScroll()
+
+  // Space goes on to the next page, and does not take the word out of the word book again.
+  await row(page, 2).getByRole('button', { name: '加入生词本' }).click()
+  await expect(row(page, 2).getByRole('button', { name: '移出生词本' })).toBeVisible()
+  const top = await readTop()
+  await page.keyboard.press('Space')
+  await expect.poll(readTop).toBeLessThan(top - 100)
+  await expect(row(page, 2).getByRole('button', { name: '移出生词本' })).toHaveCount(1)
+})
+
+test('the keys scroll a list that opened before its words were there', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+  let load = () => {}
+  const isLoaded = new Promise<void>((resolve) => (load = resolve))
+  await page.route('**/dicts/CET6_T.json', async (route) => {
+    await isLoaded
+    await route.continue()
+  })
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(list(page).getByText('单词还在加载')).toBeVisible()
+  await page.waitForTimeout(400)
+  load()
+  await expect(row(page, 1)).toBeVisible()
+  const readTop = () => row(page, 1).evaluate((element) => element.getBoundingClientRect().top)
+  const top = await readTop()
+  await page.keyboard.press('PageDown')
+  await expect.poll(readTop).toBeLessThan(top - 100)
 })
 
 test('says that the words could not be loaded', async ({ page }) => {

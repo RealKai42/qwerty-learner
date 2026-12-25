@@ -114,6 +114,8 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
   }, [])
 
   const listRef = useRef<HTMLDivElement>(null)
+  const isEmpty = words.length === 0
+  const wasEmptyRef = useRef(isEmpty)
   // The list opens at the current word. A layout effect is too early: the dialog is not on the page yet, and has no size.
   useEffect(() => {
     const list = listRef.current
@@ -122,8 +124,10 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
     const listBox = list.getBoundingClientRect()
     const rowBox = row.getBoundingClientRect()
     list.scrollTop += rowBox.top + rowBox.height / 2 - (listBox.top + listBox.height / 2)
+    // The words came after the list had opened, and the focus went away with the message.
+    if (wasEmptyRef.current) row.focus({ preventScroll: true })
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [isEmpty])
 
   const showAllWords = () => {
     if (isDictation) markShown(words, state.practiceId)
@@ -138,10 +142,11 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
     if (!isControlChosenByKeyboard()) focusRef.current?.focus({ preventScroll: true })
   }
 
-  // The sound button gives up the focus after a click.
+  // The sound button gives up the focus after a click, and the bookmark would take the next Space.
   const keepFocus = () => {
     window.setTimeout(() => {
-      if (listRef.current && !listRef.current.contains(document.activeElement)) focusList()
+      const { activeElement } = document
+      if (!listRef.current?.contains(activeElement) || activeElement?.matches('button')) focusList()
     })
   }
 
@@ -151,7 +156,7 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
   const wordWidth = Math.min(Math.max(getWidth(writtenWords), MIN_WORD_WIDTH), MAX_WORD_WIDTH)
   const gridTemplateColumns = isStacked ? '1.5rem minmax(0, 1fr) 3.5rem' : `1.5rem ${wordWidth / 16}rem minmax(0, 1fr) 3.5rem`
 
-  if (words.length === 0) {
+  if (isEmpty) {
     return (
       <div
         ref={focusRef as RefObject<HTMLDivElement>}
