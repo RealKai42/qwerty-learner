@@ -568,7 +568,7 @@
     "name": "animal",
     "trans": [
       "n. 动物",
-      "动物的"
+      "adj. 动物的"
     ],
     "usphone": "ˈænɪm(ə)l",
     "ukphone": "ˈænɪm(ə)l"
@@ -1264,10 +1264,10 @@
     "name": "beautiful",
     "trans": [
       "adj. 美丽的",
-      "出色地",
-      "出色的",
+      "adv. 出色地",
+      "adj. 出色的",
       "迷人的",
-      "迷人地"
+      "adv. 迷人地"
     ],
     "usphone": "ˈbjuːtɪf(ə)l",
     "ukphone": "ˈbjuːtɪf(ə)l"
@@ -2142,7 +2142,7 @@
     "name": "bus",
     "trans": [
       "n. 公共汽车",
-      "乘公共汽车"
+      "v. 乘公共汽车"
     ],
     "usphone": "bʌs",
     "ukphone": "bʌs"
@@ -4017,7 +4017,7 @@
     "name": "dangerous",
     "trans": [
       "adj. 危险的",
-      "危险地"
+      "adv. 危险地"
     ],
     "usphone": "ˈdeɪndʒərəs",
     "ukphone": "ˈdeɪndʒərəs"
@@ -10648,7 +10648,7 @@
     "name": "navy",
     "trans": [
       "n. 海军",
-      "深蓝色的"
+      "adj. 深蓝色的"
     ],
     "usphone": "ˈneɪvi",
     "ukphone": "ˈneɪvi"
@@ -10982,7 +10982,7 @@
   {
     "name": "nothing",
     "trans": [
-      "neg. 没什么；毫不",
+      "pron. & adv. 没什么；毫不",
       "n. 无；零；不关紧要之事",
       "adv. 毫不；决不",
       "pron. 无事；无物",

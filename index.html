@@ -187,13 +187,18 @@
       // Dark mode init
       ;(function () {
         // The choice of the user, so that the empty page before the app has the right color.
-        var saved = localStorage.getItem('isOpenDarkModeAtom')
+        var saved = null
+        try {
+          saved = localStorage.getItem('isOpenDarkModeAtom')
+        } catch (error) {
+          // The browser blocks the storage. The color of the system is still right.
+        }
         var isDark = saved === 'true' || (saved !== 'false' && window.matchMedia('(prefers-color-scheme: dark)').matches)
         if (isDark) document.documentElement.classList.add('dark')
       })()
     </script>
-    <script type="module" crossorigin src="./assets/index-52ea8da9.js"></script>
-    <link rel="stylesheet" href="./assets/index-d167d5ea.css">
+    <script type="module" crossorigin src="./assets/index-05d14e3c.js"></script>
+    <link rel="stylesheet" href="./assets/index-b26dde79.css">
   </head>
   <body>
     <noscript>

@@ -2,7 +2,7 @@
     {
         "name": "ruler",
         "trans": [
-            "尺子"
+            "n. 尺子"
         ],
         "usphone": "'rulɚ",
         "ukphone": "'ruːlə"
@@ -10,7 +10,7 @@
     {
         "name": "pencil",
         "trans": [
-            "铅笔"
+            "n. 铅笔"
         ],
         "usphone": "'pɛnsl",
         "ukphone": "'pens(ə)l; -sɪl"
@@ -18,7 +18,7 @@
     {
         "name": "eraser",
         "trans": [
-            "橡皮"
+            "n. 橡皮"
         ],
         "usphone": "ɪ'resɚ",
         "ukphone": "ɪ'reɪzə"
@@ -26,7 +26,7 @@
     {
         "name": "crayon",
         "trans": [
-            "蜡笔"
+            "n. 蜡笔"
         ],
         "usphone": "kreən",
         "ukphone": "ˈkreɪən"
@@ -34,7 +34,7 @@
     {
         "name": "bag",
         "trans": [
-            "包"
+            "n. 包"
         ],
         "usphone": "bæɡ",
         "ukphone": "bæg"
@@ -42,7 +42,7 @@
     {
         "name": "pen",
         "trans": [
-            "钢笔"
+            "n. 钢笔"
         ],
         "usphone": "pɛn",
         "ukphone": "pen"
@@ -58,7 +58,7 @@
     {
         "name": "book",
         "trans": [
-            "书"
+            "n. 书"
         ],
         "usphone": "bʊk",
         "ukphone": "bʊk"
@@ -66,7 +66,7 @@
     {
         "name": "no",
         "trans": [
-            "不"
+            "adv. 不"
         ],
         "usphone": "no",
         "ukphone": "nəʊ"
@@ -74,7 +74,7 @@
     {
         "name": "your",
         "trans": [
-            "你（们）的"
+            "pron. 你（们）的"
         ],
         "usphone": "jʊər; jʊr",
         "ukphone": "jɔ:(r)"
@@ -82,7 +82,7 @@
     {
         "name": "red",
         "trans": [
-            "红色；红色的"
+            "n. 红色；adj. 红色的"
         ],
         "usphone": "rɛd",
         "ukphone": "red"
@@ -90,7 +90,7 @@
     {
         "name": "green",
         "trans": [
-            "绿色；绿色的"
+            "n. 绿色；adj. 绿色的"
         ],
         "usphone": "ɡrin",
         "ukphone": "griːn"
@@ -98,7 +98,7 @@
     {
         "name": "yellow",
         "trans": [
-            "黄色；黄色的"
+            "n. 黄色；adj. 黄色的"
         ],
         "usphone": "ˈjɛlo",
         "ukphone": "'jeləʊ"
@@ -106,7 +106,7 @@
     {
         "name": "blue",
         "trans": [
-            "蓝色；蓝色的"
+            "n. 蓝色；adj. 蓝色的"
         ],
         "usphone": "blu",
         "ukphone": "bluː"
@@ -114,7 +114,7 @@
     {
         "name": "black",
         "trans": [
-            "黑色；黑色的"
+            "n. 黑色；adj. 黑色的"
         ],
         "usphone": "blæk",
         "ukphone": "blæk"
@@ -122,7 +122,7 @@
     {
         "name": "brown",
         "trans": [
-            "棕色；棕色的"
+            "n. 棕色；adj. 棕色的"
         ],
         "usphone": "braʊn",
         "ukphone": "braʊn"
@@ -130,7 +130,7 @@
     {
         "name": "white",
         "trans": [
-            "白色；白色的"
+            "n. 白色；adj. 白色的"
         ],
         "usphone": "hwaɪt",
         "ukphone": "waɪt"
@@ -138,7 +138,7 @@
     {
         "name": "orange",
         "trans": [
-            "橙色；橙色的"
+            "n. 橙色；adj. 橙色的"
         ],
         "usphone": "'ɔrɪndʒ",
         "ukphone": "'ɒrɪn(d)ʒ"
@@ -146,7 +146,7 @@
     {
         "name": "OK",
         "trans": [
-            "好；行"
+            "adj. 好；行"
         ],
         "usphone": "ˌoʊˈkeɪ",
         "ukphone": "əʊˈkeɪ"
@@ -154,7 +154,7 @@
     {
         "name": "mum",
         "trans": [
-            "妈妈"
+            "n. 妈妈"
         ],
         "usphone": "mʌm",
         "ukphone": "mʌm"
@@ -162,7 +162,7 @@
     {
         "name": "face",
         "trans": [
-            "脸"
+            "n. 脸"
         ],
         "usphone": "fes",
         "ukphone": "feɪs"
@@ -170,7 +170,7 @@
     {
         "name": "ear",
         "trans": [
-            "耳朵"
+            "n. 耳朵"
         ],
         "usphone": "ɪr",
         "ukphone": "ɪə"
@@ -178,7 +178,7 @@
     {
         "name": "eye",
         "trans": [
-            "眼睛"
+            "n. 眼睛"
         ],
         "usphone": "aɪ",
         "ukphone": "aɪ"
@@ -186,7 +186,7 @@
     {
         "name": "nose",
         "trans": [
-            "鼻子"
+            "n. 鼻子"
         ],
         "usphone": "noz",
         "ukphone": "nəʊz"
@@ -194,7 +194,7 @@
     {
         "name": "mouth",
         "trans": [
-            "嘴"
+            "n. 嘴"
         ],
         "usphone": "maʊθ",
         "ukphone": "maʊθ"
@@ -202,7 +202,7 @@
     {
         "name": "arm",
         "trans": [
-            "胳膊"
+            "n. 胳膊"
         ],
         "usphone": "ɑrm",
         "ukphone": "ɑːm"
@@ -210,7 +210,7 @@
     {
         "name": "hand",
         "trans": [
-            "手"
+            "n. 手"
         ],
         "usphone": "hænd",
         "ukphone": "hænd"
@@ -218,7 +218,7 @@
     {
         "name": "head",
         "trans": [
-            "头"
+            "n. 头"
         ],
         "usphone": "hɛd",
         "ukphone": "hed"
@@ -226,7 +226,7 @@
     {
         "name": "body",
         "trans": [
-            "身体"
+            "n. 身体"
         ],
         "usphone": "'bɑdi",
         "ukphone": "'bɒdɪ"
@@ -234,7 +234,7 @@
     {
         "name": "leg",
         "trans": [
-            "腿"
+            "n. 腿"
         ],
         "usphone": "lɛɡ",
         "ukphone": "leg"
@@ -242,7 +242,7 @@
     {
         "name": "foot",
         "trans": [
-            "脚"
+            "n. 脚"
         ],
         "usphone": "fʊt",
         "ukphone": "fʊt"
@@ -250,7 +250,7 @@
     {
         "name": "school",
         "trans": [
-            "学校"
+            "n. 学校"
         ],
         "usphone": "skul",
         "ukphone": "skuːl"
@@ -258,7 +258,7 @@
     {
         "name": "duck",
         "trans": [
-            "鸭子"
+            "n. 鸭子"
         ],
         "usphone": "dʌk",
         "ukphone": "dʌk"
@@ -266,7 +266,7 @@
     {
         "name": "pig",
         "trans": [
-            "猪"
+            "n. 猪"
         ],
         "usphone": "pɪɡ",
         "ukphone": "pɪg"
@@ -274,7 +274,7 @@
     {
         "name": "cat",
         "trans": [
-            "猫"
+            "n. 猫"
         ],
         "usphone": "kæt",
         "ukphone": "kæt"
@@ -282,7 +282,7 @@
     {
         "name": "bear",
         "trans": [
-            "熊"
+            "n. 熊"
         ],
         "usphone": "bɛr",
         "ukphone": "beə"
@@ -290,7 +290,7 @@
     {
         "name": "dog",
         "trans": [
-            "狗"
+            "n. 狗"
         ],
         "usphone": "dɔɡ",
         "ukphone": "dɒg"
@@ -298,7 +298,7 @@
     {
         "name": "elephant",
         "trans": [
-            "大象"
+            "n. 大象"
         ],
         "usphone": "ˈɛləfənt",
         "ukphone": "'elɪf(ə)nt"
@@ -306,7 +306,7 @@
     {
         "name": "monkey",
         "trans": [
-            "猴子"
+            "n. 猴子"
         ],
         "usphone": "'mʌŋki",
         "ukphone": "'mʌŋkɪ"
@@ -314,7 +314,7 @@
     {
         "name": "bird",
         "trans": [
-            "鸟"
+            "n. 鸟"
         ],
         "usphone": "bɝd",
         "ukphone": "bɜːd"
@@ -322,7 +322,7 @@
     {
         "name": "tiger",
         "trans": [
-            "老虎"
+            "n. 老虎"
         ],
         "usphone": "'taɪɡɚ",
         "ukphone": "'taɪgə"
@@ -330,7 +330,7 @@
     {
         "name": "panda",
         "trans": [
-            "大熊猫"
+            "n. 大熊猫"
         ],
         "usphone": "'pændə",
         "ukphone": "'pændə"
@@ -338,7 +338,7 @@
     {
         "name": "zoo",
         "trans": [
-            "动物园"
+            "n. 动物园"
         ],
         "usphone": "zu",
         "ukphone": "zuː"
@@ -346,7 +346,7 @@
     {
         "name": "funny",
         "trans": [
-            "滑稽的；好笑的"
+            "adj. 滑稽的；好笑的"
         ],
         "usphone": "'fʌni",
         "ukphone": "'fʌnɪ"
@@ -354,7 +354,7 @@
     {
         "name": "bread",
         "trans": [
-            "面包"
+            "n. 面包"
         ],
         "usphone": "brɛd",
         "ukphone": "bred"
@@ -362,7 +362,7 @@
     {
         "name": "juice",
         "trans": [
-            "果汁"
+            "n. 果汁"
         ],
         "usphone": "dʒus",
         "ukphone": "dʒuːs"
@@ -370,7 +370,7 @@
     {
         "name": "egg",
         "trans": [
-            "蛋"
+            "n. 蛋"
         ],
         "usphone": "ɛɡ",
         "ukphone": "eg"
@@ -378,7 +378,7 @@
     {
         "name": "milk",
         "trans": [
-            "牛奶"
+            "n. 牛奶"
         ],
         "usphone": "mɪlk",
         "ukphone": "mɪlk"
@@ -386,7 +386,7 @@
     {
         "name": "water",
         "trans": [
-            "水"
+            "n. 水"
         ],
         "usphone": "ˈwɔtɚ",
         "ukphone": "'wɔːtə"
@@ -394,7 +394,7 @@
     {
         "name": "cake",
         "trans": [
-            "蛋糕"
+            "n. 蛋糕"
         ],
         "usphone": "kek",
         "ukphone": "keɪk"
@@ -402,7 +402,7 @@
     {
         "name": "fish",
         "trans": [
-            "鱼"
+            "n. 鱼"
         ],
         "usphone": "fɪʃ",
         "ukphone": "fɪʃ"
@@ -410,7 +410,7 @@
     {
         "name": "rice",
         "trans": [
-            "米饭"
+            "n. 米饭"
         ],
         "usphone": "raɪs",
         "ukphone": "raɪs"
@@ -418,7 +418,7 @@
     {
         "name": "one",
         "trans": [
-            "一"
+            "num. 一"
         ],
         "usphone": "wʌn",
         "ukphone": "wʌn"
@@ -426,7 +426,7 @@
     {
         "name": "two",
         "trans": [
-            "二"
+            "num. 二"
         ],
         "usphone": "tu",
         "ukphone": "tuː"
@@ -434,7 +434,7 @@
     {
         "name": "three",
         "trans": [
-            "三"
+            "num. 三"
         ],
         "usphone": "θri",
         "ukphone": "θriː"
@@ -442,7 +442,7 @@
     {
         "name": "four",
         "trans": [
-            "四"
+            "num. 四"
         ],
         "usphone": "fɔr",
         "ukphone": "fɔː"
@@ -450,7 +450,7 @@
     {
         "name": "five",
         "trans": [
-            "五"
+            "num. 五"
         ],
         "usphone": "faɪv",
         "ukphone": "faɪv"
@@ -458,7 +458,7 @@
     {
         "name": "six",
         "trans": [
-            "六"
+            "num. 六"
         ],
         "usphone": "sɪks",
         "ukphone": "sɪks"
@@ -466,7 +466,7 @@
     {
         "name": "seven",
         "trans": [
-            "七"
+            "num. 七"
         ],
         "usphone": "'sɛvn",
         "ukphone": "'sev(ə)n"
@@ -474,7 +474,7 @@
     {
         "name": "eight",
         "trans": [
-            "八"
+            "num. 八"
         ],
         "usphone": "et",
         "ukphone": "eɪt"
@@ -482,7 +482,7 @@
     {
         "name": "nine",
         "trans": [
-            "九"
+            "num. 九"
         ],
         "usphone": "naɪn",
         "ukphone": "naɪn"
@@ -490,7 +490,7 @@
     {
         "name": "ten",
         "trans": [
-            "十"
+            "num. 十"
         ],
         "usphone": "tɛn",
         "ukphone": "ten"
@@ -498,7 +498,7 @@
     {
         "name": "brother",
         "trans": [
-            "兄；弟"
+            "n. 兄；弟"
         ],
         "usphone": "'brʌðɚ",
         "ukphone": "'brʌðə"
@@ -506,7 +506,7 @@
     {
         "name": "plate",
         "trans": [
-            "盘子"
+            "n. 盘子"
         ],
         "usphone": "pleɪt",
         "ukphone": "pleɪt"

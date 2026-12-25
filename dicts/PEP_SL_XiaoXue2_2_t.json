@@ -34,7 +34,7 @@
 {
     "name": "swim",
     "trans": [
-        "游泳"
+        "v. 游泳"
     ],
     "usphone": "swɪm",
     "ukphone": "swɪm"
@@ -59,7 +59,7 @@
 {
     "name": "rainy",
     "trans": [
-        "下雨的"
+        "adj. 下雨的"
     ],
     "usphone": "ˈreɪni",
     "ukphone": "ˈreɪni"
@@ -67,7 +67,7 @@
 {
     "name": "cloudy",
     "trans": [
-        "多云的"
+        "adj. 多云的"
     ],
     "usphone": "ˈklaʊdi",
     "ukphone": "ˈklaʊdi"
@@ -75,7 +75,7 @@
 {
     "name": "snowy",
     "trans": [
-        "下雪的"
+        "adj. 下雪的"
     ],
     "usphone": "ˈsnoʊi",
     "ukphone": "ˈsnəʊi"
@@ -83,7 +83,7 @@
 {
     "name": "windy",
     "trans": [
-        "刮风的"
+        "adj. 刮风的"
     ],
     "usphone": "ˈwɪndi",
     "ukphone": "ˈwɪndi"
@@ -91,7 +91,7 @@
 {
     "name": "sunny",
     "trans": [
-        "晴朗的"
+        "adj. 晴朗的"
     ],
     "usphone": "ˈsʌni",
     "ukphone": "ˈsʌni"
@@ -99,7 +99,7 @@
 {
     "name": "umbrella",
     "trans": [
-        "雨伞"
+        "n. 雨伞"
     ],
     "usphone": "ʌmˈbrɛlə",
     "ukphone": "ʌmˈbrɛlə"
@@ -107,7 +107,7 @@
 {
     "name": "weather",
     "trans": [
-        "天气"
+        "n. 天气"
     ],
     "usphone": "ˈwɛðər",
     "ukphone": "ˈwɛðər"
@@ -115,7 +115,7 @@
 {
     "name": "wow",
     "trans": [
-        "哇"
+        "int. 哇"
     ],
     "usphone": "waʊ",
     "ukphone": "waʊ"
@@ -131,7 +131,7 @@
 {
     "name": "spring",
     "trans": [
-        "春天"
+        "n. 春天"
     ],
     "usphone": "sprɪŋ",
     "ukphone": "sprɪŋ"
@@ -139,7 +139,7 @@
 {
     "name": "summer",
     "trans": [
-        "夏天"
+        "n. 夏天"
     ],
     "usphone": "ˈsʌmər",
     "ukphone": "ˈsʌmər"
@@ -147,7 +147,7 @@
 {
     "name": "autumn",
     "trans": [
-        "秋天"
+        "n. 秋天"
     ],
     "usphone": "ˈɔːtəm",
     "ukphone": "ˈɔːtəm"
@@ -155,7 +155,7 @@
 {
     "name": "winter",
     "trans": [
-        "冬天"
+        "n. 冬天"
     ],
     "usphone": "ˈwɪntər",
     "ukphone": "ˈwɪntər"
@@ -163,7 +163,7 @@
 {
     "name": "hot",
     "trans": [
-        "炎热的"
+        "adj. 炎热的"
     ],
     "usphone": "hɑt",
     "ukphone": "hɒt"
@@ -171,7 +171,7 @@
 {
     "name": "warm",
     "trans": [
-        "温暖的"
+        "adj. 温暖的"
     ],
     "usphone": "wɔrm",
     "ukphone": "wɔːm"
@@ -179,7 +179,7 @@
 {
     "name": "cool",
     "trans": [
-        "凉爽的"
+        "adj. 凉爽的"
     ],
     "usphone": "kul",
     "ukphone": "kuːl"
@@ -187,7 +187,7 @@
 {
     "name": "cold",
     "trans": [
-        "寒冷的"
+        "adj. 寒冷的"
     ],
     "usphone": "koʊld",
     "ukphone": "kəʊld"
@@ -195,7 +195,7 @@
 {
     "name": "favourite",
     "trans": [
-        "最喜欢的"
+        "adj. 最喜欢的"
     ],
     "usphone": "ˈfeɪvərɪt",
     "ukphone": "ˈfeɪvərɪt"
@@ -203,7 +203,7 @@
 {
     "name": "season",
     "trans": [
-        "季节"
+        "n. 季节"
     ],
     "usphone": "ˈsiːzən",
     "ukphone": "ˈsiːzən"
@@ -211,7 +211,7 @@
 {
     "name": "eleven",
     "trans": [
-        "十一"
+        "num. 十一"
     ],
     "usphone": "ɪˈlɛvən",
     "ukphone": "ɪˈlɛvən"
@@ -219,7 +219,7 @@
 {
     "name": "twelve",
     "trans": [
-        "十二"
+        "num. 十二"
     ],
     "usphone": "twɛlv",
     "ukphone": "twɛlv"
@@ -227,7 +227,7 @@
 {
     "name": "twenty",
     "trans": [
-        "二十"
+        "num. 二十"
     ],
     "usphone": "ˈtwɛnti",
     "ukphone": "ˈtwɛnti"
@@ -235,7 +235,7 @@
 {
     "name": "thirty",
     "trans": [
-        "三十"
+        "num. 三十"
     ],
     "usphone": "ˈθɜːrti",
     "ukphone": "ˈθɜːti"
@@ -243,7 +243,7 @@
 {
     "name": "forty",
     "trans": [
-        "四十"
+        "num. 四十"
     ],
     "usphone": "ˈfɔːrti",
     "ukphone": "ˈfɔːrti"
@@ -251,7 +251,7 @@
 {
     "name": "fifty",
     "trans": [
-        "五十"
+        "num. 五十"
     ],
     "usphone": "ˈfɪfti",
     "ukphone": "ˈfɪfti"
@@ -259,7 +259,7 @@
 {
     "name": "thirteen",
     "trans": [
-        "十三"
+        "num. 十三"
     ],
     "usphone": "ˈθɜːrˌtin",
     "ukphone": "ˈθɜːrˌtin"
@@ -267,7 +267,7 @@
 {
     "name": "fourteen",
     "trans": [
-        "十四"
+        "num. 十四"
     ],
     "usphone": "ˈfɔrtˌtin",
     "ukphone": "ˈfɔːˌtin"
@@ -275,7 +275,7 @@
 {
     "name": "fifteen",
     "trans": [
-        "十五"
+        "num. 十五"
     ],
     "usphone": "ˌfɪfˈtin",
     "ukphone": "ˌfɪfˈtin"
@@ -283,7 +283,7 @@
 {
     "name": "time",
     "trans": [
-        "时间"
+        "n. 时间"
     ],
     "usphone": "taɪm",
     "ukphone": "taɪm"
@@ -291,8 +291,8 @@
 {
     "name": "playtime",
     "trans": [
-        "游戏时间",
-        "课间休息时间"
+        "n. 游戏时间",
+        "n. 课间休息时间"
     ],
     "usphone": "pleɪtaɪm",
     "ukphone": "pleɪtaɪm"
@@ -357,8 +357,8 @@
 {
     "name": "when",
     "trans": [
-        "什么时候",
-        "何时"
+        "adv. 什么时候",
+        "adv. 何时"
     ],
     "usphone": "wɛn",
     "ukphone": "wɛn"
@@ -374,7 +374,7 @@
 {
     "name": "at",
     "trans": [
-        "在……点钟"
+        "prep. 在……点钟"
     ],
     "usphone": "æt",
     "ukphone": "æt"
@@ -382,7 +382,7 @@
 {
     "name": "Sunday",
     "trans": [
-        "星期天"
+        "n. 星期天"
     ],
     "usphone": "ˈsʌndeɪ",
     "ukphone": "ˈsʌndeɪ"
@@ -390,7 +390,7 @@
 {
     "name": "Monday",
     "trans": [
-        "星期一"
+        "n. 星期一"
     ],
     "usphone": "ˈmʌndeɪ",
     "ukphone": "ˈmʌndeɪ"
@@ -398,7 +398,7 @@
 {
     "name": "Tuesday",
     "trans": [
-        "星期二"
+        "n. 星期二"
     ],
     "usphone": "ˈtuzdeɪ",
     "ukphone": "ˈtjuːzdeɪ"
@@ -406,7 +406,7 @@
 {
     "name": "Wednesday",
     "trans": [
-        "星期三"
+        "n. 星期三"
     ],
     "usphone": "ˈwɛnzdeɪ",
     "ukphone": "ˈwɛnzdeɪ"
@@ -414,7 +414,7 @@
 {
     "name": "Thursday",
     "trans": [
-        "星期四"
+        "n. 星期四"
     ],
     "usphone": "ˈθɜrzdeɪ",
     "ukphone": "ˈθɜːrzdeɪ"
@@ -422,7 +422,7 @@
 {
     "name": "Friday",
     "trans": [
-        "星期五"
+        "n. 星期五"
     ],
     "usphone": "ˈfraɪdeɪ",
     "ukphone": "ˈfraɪdeɪ"
@@ -430,7 +430,7 @@
 {
     "name": "Saturday",
     "trans": [
-        "星期六"
+        "n. 星期六"
     ],
     "usphone": "ˈsætərdeɪ",
     "ukphone": "ˈsætərdeɪ"
@@ -438,7 +438,7 @@
 {
     "name": "today",
     "trans": [
-        "今天"
+        "n. & adv. 今天"
     ],
     "usphone": "təˈdeɪ",
     "ukphone": "təˈdeɪ"
