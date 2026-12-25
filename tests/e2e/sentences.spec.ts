@@ -513,6 +513,22 @@ test.describe('hints', () => {
     await expect(page.getByText(UNREADABLE)).toBeHidden()
   })
 
+  test('a word that could not be loaded is tried again when the network is back', async ({ page }) => {
+    await useVoices(page, [CHINESE_VOICE])
+    let isOffline = true
+    await loseWords(page, () => isOffline)
+    await open(page)
+    await page.waitForTimeout(1200)
+    await type(page, 'I')
+    await expect(page.getByText(UNREADABLE)).toBeHidden()
+    isOffline = false
+    // A failed word is left alone for five seconds.
+    await page.waitForTimeout(5500)
+    expect(await readPlayedWords(page)).toEqual([])
+    await page.keyboard.press('Control+j')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
+  })
+
   test('a voice that comes late does not speak over the words', async ({ page }) => {
     await useVoices(page, [CHINESE_VOICE])
     await open(page)

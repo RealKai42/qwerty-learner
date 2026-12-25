@@ -178,3 +178,21 @@ test('letters that are deleted and typed again leave one time for each letter', 
   // Six letters have five gaps.
   expect(record.timing).toHaveLength(5)
 })
+
+test('a word that is typed several times in a row counts each time', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('loopWordConfig', JSON.stringify({ times: 3 })))
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  for (const word of ['cancel', 'cancel', 'cancel', 'remote', 'remote', 'remote']) {
+    await expect.poll(() => readWord(page)).toBe(word)
+    await page.keyboard.type(word, { delay: 40 })
+    // The same word comes again with its letters empty.
+    await expect(page.locator('span.font-mono[class*="text-green"]')).toHaveCount(0)
+  }
+  await expect(result(page)).toBeVisible()
+  await expect.poll(() => readTable(page, 'chapterRecords')).toHaveLength(1)
+  const [chapter] = await readTable(page, 'chapterRecords')
+  expect(chapter).toMatchObject({ wordCount: 6, wordNumber: 2, correctCount: 36, wrongCount: 0 })
+  expect(await readTable(page, 'wordRecords')).toHaveLength(6)
+})
