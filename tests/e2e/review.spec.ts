@@ -147,6 +147,35 @@ test.describe('in random order', () => {
     expect([...typed].sort()).toEqual([...words].sort())
   })
 
+  test('the review goes on at the right word although the page closed before the database was done', async ({ page }) => {
+    const typed = await typeWords(page, 2)
+    await expect.poll(() => readWord(page)).not.toBe(typed[1])
+    // The browser drops what is still being written when the page closes.
+    await page.evaluate(() => {
+      const put = IDBObjectStore.prototype.put
+      IDBObjectStore.prototype.put = function (this: IDBObjectStore, ...args: Parameters<typeof put>) {
+        const request = put.apply(this, args)
+        if (this.name === 'reviewRecords') this.transaction.abort()
+        return request
+      }
+    })
+    await page.keyboard.type(await readWord(page), { delay: 40 })
+    await expect.poll(() => readWord(page)).not.toBe(typed[1])
+    const place = () => page.evaluate(() => JSON.parse(localStorage.getItem('reviewModeInfo') ?? '{}').reviewRecord.index)
+    await expect.poll(place).toBe(3)
+    const next = await readWord(page)
+
+    await page.goto('/gallery')
+    await page
+      .getByRole('button', { name: /^CET-4 四级/ })
+      .first()
+      .click()
+    await page.getByRole('radio', { name: '错题复习' }).click()
+    await expect(page.getByText('4 / 8')).toBeVisible()
+    await page.getByRole('button', { name: '继续当前进度' }).click()
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
   test('goes on with a review from a version that did not save the order', async ({ page }) => {
     await typeWords(page, 1)
     await page.evaluate(() => {
