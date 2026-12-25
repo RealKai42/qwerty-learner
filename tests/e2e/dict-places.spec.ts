@@ -1,4 +1,4 @@
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, test, closeNewDialog } from './setup'
 
 async function setStorage(page: Page, values: Record<string, unknown>) {
   await page.addInitScript((entries) => {
@@ -39,8 +39,7 @@ const continueButton = (page: Page) => page.getByRole('button', { name: /^继续
 async function openDatabase(page: Page) {
   await openDictionary(page, 'CET-6')
   await expect(chapterButton(page, 1)).toBeVisible()
-  await page.keyboard.press('Escape')
-  await expect(page.getByRole('dialog')).toBeHidden()
+  await closeNewDialog(page)
   await page.keyboard.press('Escape')
   await expect(page).not.toHaveURL(/gallery/)
 }
@@ -105,7 +104,7 @@ test('a dictionary from before the places were saved opens after its last finish
   await openDictionary(page, 'CET-6')
   await expect(page.getByRole('button', { name: '继续练习 第 10 章' })).toBeVisible()
   await expect(chapterButton(page, 10)).toHaveAttribute('aria-current', 'true')
-  await page.keyboard.press('Escape')
+  await closeNewDialog(page)
 
   await addRecords(page, [{ table: 'wordRecords', chapter: 11, timeStamp: 3000 }])
   await page.getByRole('button', { name: /^CET-6 六级/ }).click()
@@ -120,7 +119,7 @@ test('records that are newer than the saved place win, as after an import', asyn
   await addRecords(page, [{ table: 'wordRecords', chapter: 11, timeStamp: 4000 }])
   await openDictionary(page, 'CET-6')
   await expect(page.getByRole('button', { name: '继续练习 第 3 章' })).toBeVisible()
-  await page.keyboard.press('Escape')
+  await closeNewDialog(page)
 
   await addRecords(page, [{ table: 'wordRecords', chapter: 11, timeStamp: 6000 }])
   await page.getByRole('button', { name: /^CET-6 六级/ }).click()
@@ -294,7 +293,7 @@ test('a finished chapter leads to the next one, except after the last', async ({
   // While the dictionary is still the current one, and after a visit to another one.
   await openDictionary(page, 'CET-4')
   await expect(page.getByRole('button', { name: '继续练习 第 4 章' })).toBeVisible()
-  await page.keyboard.press('Escape')
+  await closeNewDialog(page)
   await page.getByRole('button', { name: /^CET-6 六级/ }).click()
   await chapterButton(page, 5).click()
   await openDictionary(page, 'CET-4')

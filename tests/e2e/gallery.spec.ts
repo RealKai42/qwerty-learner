@@ -1,4 +1,4 @@
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, test, closeNewDialog } from './setup'
 
 type ChapterRecord = { dict: string; chapter: number; timeStamp: number }
 
@@ -93,7 +93,7 @@ test('leads from a finished textbook to the next volume', async ({ page }) => {
   await dialog(page).getByRole('button', { name: '三下', exact: true }).click()
   await expect(dialog(page).getByRole('heading', { name: '人教版 旧版 三下' })).toBeVisible()
   await expect(dialog(page).getByRole('button', { name: '开始练习' })).toBeVisible()
-  await page.keyboard.press('Escape')
+  await closeNewDialog(page)
   await expect(dialog(page)).toBeHidden()
   await expect(volume).toBeFocused()
 
@@ -109,7 +109,7 @@ test('opens a next volume that is finished as well at its first chapter', async 
   await addFinishedChapters(page, [...chapters('san2', 4, 1000), ...chapters('san1', 4, 2000)])
   await page.getByRole('button', { name: /^人教版 旧版 三上 · / }).click()
   await expect(dialog(page).getByRole('button', { name: /^下一册/ })).toBeVisible()
-  await page.keyboard.press('Escape')
+  await closeNewDialog(page)
   await recent(page)
     .getByRole('button', { name: /三上 下一册 三下$/ })
     .click()
@@ -134,10 +134,7 @@ test('a set takes one stop of the Tab key, and the arrow keys move in it', async
   await page.keyboard.press('ArrowRight')
   await expect(volume('五十音 片假名')).toBeFocused()
   await page.keyboard.press('Enter')
-  // The dialog takes Esc a moment after the focus is inside.
-  await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
-  await page.waitForTimeout(100)
-  await page.keyboard.press('Escape')
+  await closeNewDialog(page)
   await expect(volume('五十音 片假名')).toBeFocused()
 })
 

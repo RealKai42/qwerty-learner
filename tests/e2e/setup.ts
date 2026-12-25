@@ -13,6 +13,8 @@ const isLocal = ({ protocol, hostname }: URL) => !protocol.startsWith('http') ||
 async function guard(context: BrowserContext, report: (problem: string) => void) {
   context.on('weberror', (webError) => {
     const error = webError.error()
+    // WebKit says this about its own site when the user leaves a page that still loads something.
+    if (/^Fetch API cannot load http:\/\/127\.0\.0\.1:\d+\/\S* due to access control checks/.test(error.message)) return
     report(`An error that nothing caught: ${error.stack || error.message || 'without a message'}`)
   })
   await context.route(
@@ -110,6 +112,17 @@ export async function readWord(page: Page): Promise<string> {
       .map((span) => (span.textContent === '\u2423' ? ' ' : span.textContent ?? ''))
       .join('')
   })
+}
+
+/**
+ * Closes the dialog that has just opened, like a person who has seen it. It takes Esc a moment after the focus is inside, and a
+ * test can be faster than that.
+ */
+export async function closeNewDialog(page: Page) {
+  await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
+  await page.waitForTimeout(100)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
 }
 
 export { expect, type Page } from '@playwright/test'
