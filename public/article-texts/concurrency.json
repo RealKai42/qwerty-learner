@@ -1,0 +1,52 @@
+[
+ [
+  {
+   "en": "In the twelve-factor app, processes are a first class citizen.",
+   "zh": "在十二要素应用里，进程是一等公民。"
+  },
+  {
+   "en": "Processes in the twelve-factor app take strong cues from the unix process model for running service daemons.",
+   "zh": "十二要素应用的进程，主要借鉴了 unix 运行服务守护进程的进程模型。"
+  },
+  {
+   "en": "Using this model, the developer can architect their app to handle diverse workloads by assigning each type of work to a process type.",
+   "zh": "用这个模型，开发者可以把每一类工作分配给一种进程类型，让应用能处理各种各样的负载。"
+  },
+  {
+   "en": "For example, HTTP requests may be handled by a web process, and long-running background tasks handled by a worker process.",
+   "zh": "比如，HTTP 请求可以交给 web 进程处理，长时间运行的后台任务交给 worker 进程处理。"
+  }
+ ],
+ [
+  {
+   "en": "This does not exclude individual processes from handling their own internal multiplexing, via threads inside the runtime VM,",
+   "zh": "这并不妨碍单个进程在内部自己处理多路复用，比如用运行时虚拟机里的线程，"
+  },
+  {
+   "en": "or the async/evented model found in tools such as EventMachine, Twisted, or Node.js.",
+   "zh": "或者 EventMachine、Twisted、Node.js 这类工具里的异步事件模型。"
+  },
+  {
+   "en": "But an individual VM can only grow so large (vertical scale),",
+   "zh": "但单个虚拟机能长到多大是有限的（纵向扩展），"
+  },
+  {
+   "en": "so the application must also be able to span multiple processes running on multiple physical machines.",
+   "zh": "所以应用还必须能跨越运行在多台物理机器上的多个进程。"
+  }
+ ],
+ [
+  {
+   "en": "The process model truly shines when it comes time to scale out.",
+   "zh": "到了需要横向扩展的时候，进程模型才真正大放异彩。"
+  },
+  {
+   "en": "The share-nothing, horizontally partitionable nature of twelve-factor app processes means that adding more concurrency is a simple and reliable operation.",
+   "zh": "十二要素应用的进程互不共享、可以横向切分，这意味着增加并发是一件简单而可靠的事。"
+  },
+  {
+   "en": "The array of process types and number of processes of each type is known as the process formation.",
+   "zh": "各种进程类型以及每种类型的进程数量，合起来叫做进程编排。"
+  }
+ ]
+]

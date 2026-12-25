@@ -8,14 +8,17 @@ import {
   finishChapter,
   meta,
   mistakes,
+  openMistakes,
   readFolder,
   seed,
+  setMeta,
   stubPicker,
+  typeMistakes,
   writeFile,
 } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
 import { START, closeData, merge, openData, readData, readStorage, rowsOf, undoButton, wordRecord, writeData } from './backup-helpers'
-import { type Page, expect, test } from './setup'
+import { type Page, expect, readWord, test } from './setup'
 
 /** Saving to a folder is in the browsers with the engine of Chrome only. */
 test.skip(({ browserName }) => browserName !== 'chromium')
@@ -461,19 +464,16 @@ test('the file from before is kept as an earlier version, one of a week ago and 
   expect(await earlierOf(page)).toEqual(['earlier1 266', 'earlier2 250'])
 
   // The second place keeps its content for a month: another week moves only the first.
-  await page.evaluate(() => {
-    const meta = JSON.parse(localStorage.getItem('backupFolder') as string)
-    meta.earlier[1].days = 6
-    localStorage.setItem('backupFolder', JSON.stringify(meta))
-  })
+  const setDays = async (first: number, second?: number) => {
+    const state = await meta(page)
+    state.earlier[1].days = first
+    state.earlier[2].days = second ?? state.earlier[2].days
+    await setMeta(page, state)
+  }
+  await setDays(6)
   await practiceOn(page, 15, 270)
   expect(await earlierOf(page)).toEqual(['earlier1 268', 'earlier2 250'])
-  await page.evaluate(() => {
-    const meta = JSON.parse(localStorage.getItem('backupFolder') as string)
-    meta.earlier[1].days = 6
-    meta.earlier[2].days = 29
-    localStorage.setItem('backupFolder', JSON.stringify(meta))
-  })
+  await setDays(6, 29)
   await practiceOn(page, 40, 272)
   expect(await earlierOf(page)).toEqual(['earlier1 270', 'earlier2 268'])
 })
@@ -510,10 +510,7 @@ test('even when the site is wrong about what the file has, the earlier version s
   await connected(page, 300)
   const old = await readData(page)
   // A loss that nothing notices: the site believes that the file was empty.
-  await page.evaluate(() => {
-    const meta = JSON.parse(localStorage.getItem('backupFolder') as string)
-    localStorage.setItem('backupFolder', JSON.stringify({ ...meta, savedCounts: undefined, savedEnds: undefined }))
-  })
+  await setMeta(page, { ...(await meta(page)), savedCounts: undefined, savedEnds: undefined })
   await writeData(page, { wordRecords: old.wordRecords.slice(150) })
   await expect.poll(() => sizesOf(page)).toEqual([150])
   expect((await earlierIn(page)).map(({ backup }) => wordsIn(backup))).toEqual([300])
@@ -531,24 +528,14 @@ test('even when the site is wrong about what the file has, the earlier version s
 
 test('a profile of the browser that went back to an earlier state does not overwrite the file', async ({ page }) => {
   await connected(page, 120)
-  const oldMeta = await page.evaluate(() => localStorage.getItem('backupFolder'))
+  const oldMeta = await meta(page)
   const old = await readData(page)
   const later = Array.from({ length: 180 }, (_, i) => wordRecord(`later${i}`, START + 10_000 + i))
   await writeData(page, { wordRecords: [...old.wordRecords, ...later] })
   await expect.poll(() => sizesOf(page)).toEqual([300])
 
   // Everything in the browser is as it was at 120 records: the databases, and what the site remembers of the file.
-  await page.evaluate(async (value) => {
-    localStorage.setItem('backupFolder', value as string)
-    await new Promise<void>((resolve) => {
-      const open = indexedDB.open('BackupFolderDB')
-      open.onsuccess = () => {
-        const transaction = open.result.transaction('folders', 'readwrite')
-        transaction.objectStore('folders').put(JSON.parse(value as string), 'meta')
-        transaction.oncomplete = () => resolve()
-      }
-    })
-  }, oldMeta)
+  await setMeta(page, oldMeta)
   await writeData(page, { wordRecords: old.wordRecords })
   await finishChapter(page)
   await expect.poll(() => sizesOf(page)).toEqual([122, 300])
@@ -701,15 +688,42 @@ test('of several files, the place and the settings of the newest one count', asy
 
 test('two tabs write one file with everything', async ({ page, context }) => {
   await connected(page)
+  // All tabs have the same practice. One that starts in a tab begins again in the others, so it starts before the typing.
+  await openMistakes(page)
+  const word = await readWord(page)
   const second = await context.newPage()
   await second.goto('/')
-  await expect(second.getByText('按任意键开始')).toBeVisible()
-  await Promise.all([finishChapter(page), finishChapter(second)])
+  await expect.poll(() => readWord(second)).toBe(word)
+  await Promise.all([typeMistakes(page), typeMistakes(second)])
   const total = (await readData(page)).wordRecords.length
   expect(total).toBe(254)
   await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => wordsIn(backup))).toEqual([total])
   // No temporary file is left: the file, its earlier version and the note.
   expect((await readFolder(page)).map(({ name }) => name)).toHaveLength(3)
+})
+
+test('a tab that has not heard yet of the file from another tab goes on with it', async ({ page, context }) => {
+  await connected(page)
+  const second = await context.newPage()
+  // The storage gets to the other tabs a moment later. Here it never does.
+  await second.addInitScript(() => {
+    const getItem = Storage.prototype.getItem
+    const old = localStorage.getItem('backupFolder')
+    Storage.prototype.getItem = function (this: Storage, key: string) {
+      return key === 'backupFolder' ? old : getItem.call(this, key)
+    }
+  })
+  await second.goto('/')
+  await expect(second.getByText('按任意键开始')).toBeVisible()
+  const [before] = await backupsIn(page)
+  for (const tab of [page, second, page, second]) {
+    const { length } = (await readData(page)).wordRecords
+    await finishChapter(tab)
+    // Both of them save after a chapter, one after the other.
+    await expect.poll(async () => wordsIn((await backupsIn(page))[0].backup)).toBe(length + 2)
+    await page.waitForTimeout(1000)
+    expect((await backupsIn(page)).map(({ name }) => name)).toEqual([before.name])
+  }
 })
 
 test('another tab learns that the folder was chosen and left', async ({ page, context }) => {

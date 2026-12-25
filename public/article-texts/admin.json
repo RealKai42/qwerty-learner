@@ -1,0 +1,52 @@
+[
+ [
+  {
+   "en": "The process formation is the array of processes that are used to do the app's regular business (such as handling web requests) as it runs.",
+   "zh": "进程编排，是应用运行时用来处理日常业务（比如处理 web 请求）的那一组进程。"
+  },
+  {
+   "en": "Separately, developers will often wish to do one-off administrative or maintenance tasks for the app, such as:",
+   "zh": "除此之外，开发者还常常想为应用做一些一次性的管理或维护任务，比如："
+  }
+ ],
+ [
+  {
+   "en": "Running database migrations (e.g. manage.py migrate in Django, rake db:migrate in Rails).",
+   "zh": "运行数据库迁移（比如 Django 里的 manage.py migrate，Rails 里的 rake db:migrate）。"
+  }
+ ],
+ [
+  {
+   "en": "Running a console (also known as a REPL shell) to run arbitrary code or inspect the app's models against the live database.",
+   "zh": "运行一个控制台（也叫 REPL shell），来执行任意代码，或者对着线上数据库检查应用的模型。"
+  },
+  {
+   "en": "Most languages provide a REPL by running the interpreter without any arguments (e.g. python or perl)",
+   "zh": "大多数语言不带任何参数运行解释器（比如 python 或 perl），就能得到一个 REPL，"
+  },
+  {
+   "en": "or in some cases have a separate command (e.g. irb for Ruby, rails console for Rails).",
+   "zh": "有些则有单独的命令（比如 Ruby 的 irb，Rails 的 rails console）。"
+  }
+ ],
+ [
+  {
+   "en": "Running one-time scripts committed into the app's repo (e.g. php scripts/fix_bad_records.php).",
+   "zh": "运行提交在应用仓库里的一次性脚本（比如 php scripts/fix_bad_records.php）。"
+  }
+ ],
+ [
+  {
+   "en": "One-off admin processes should be run in an identical environment as the regular long-running processes of the app.",
+   "zh": "一次性的管理进程，应该和应用平常长期运行的进程在完全相同的环境里运行。"
+  },
+  {
+   "en": "They run against a release, using the same codebase and config as any process run against that release.",
+   "zh": "它们针对某一个发布来运行，用的代码库和配置，与针对这个发布运行的任何进程都一样。"
+  },
+  {
+   "en": "Admin code must ship with application code to avoid synchronization issues.",
+   "zh": "管理代码必须和应用代码一起发布，以免出现不同步的问题。"
+  }
+ ]
+]

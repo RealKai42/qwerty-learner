@@ -5,7 +5,7 @@ import TypedSentence from '../../Sentence/components/TypedSentence'
 import type { Article } from '../article'
 import { getHeading } from '../article'
 import { TEXT_LINK } from '@/components/ui/styles'
-import { needsCredit } from '@/resources/articles'
+import { getByline, needsCredit } from '@/resources/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import classNames from 'classnames'
 import type { ReactNode } from 'react'
@@ -147,7 +147,7 @@ export function GoOnKey({ text }: { text: string }) {
 
 /** The name of the article and where it is from. A name that is only the first words would say them twice. */
 function ArticleTitle({ article, isGone }: { article: Article; isGone: boolean }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const heading = getHeading(article)
   if (!heading) return null
   const { library } = article
@@ -158,8 +158,10 @@ function ArticleTitle({ article, isGone }: { article: Article; isGone: boolean }
       </h1>
       {library && (
         <p className="text-[13px] text-gray-500 dark:text-gray-400">
-          {[library.titleZh, library.author, library.year].filter(Boolean).join('，')}
-          {needsCredit(library) && (
+          {`${library.titleZh}，${getByline(library, i18n.language === 'en')}`}
+          {/* Nobody should take the words for those of a known translation. The end of the article names the license. */}
+          {library.authorZh && ` · ${t('article.aiEnglish')}`}
+          {!library.authorZh && needsCredit(library) && (
             <>
               {' · '}
               <a

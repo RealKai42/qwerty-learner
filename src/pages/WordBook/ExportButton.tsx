@@ -1,3 +1,4 @@
+import { toTransList } from '@/utils/wordListFetcher'
 import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -25,7 +26,7 @@ export default function ExportButton({ entries }: { entries: IWordBookEntry[] })
           return {
             [t('word.word')]: entry.name,
             [t('wordBook.column.notation')]: entry.notation,
-            [t('word.translation')]: entry.trans.join('；'),
+            [t('word.translation')]: toTransList(entry.trans).join('；'),
             [t('wordBook.column.usPhonetic')]: entry.usphone,
             [t('wordBook.column.ukPhonetic')]: entry.ukphone,
             [t('word.dictionary')]: dict ? getDictionaryName(dict) : entry.dict,

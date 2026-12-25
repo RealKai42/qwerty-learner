@@ -79,13 +79,13 @@ export default function Analysis() {
         </p>
       )}
       {stats === null && <EmptyMessage title={t('errorBook.loadFailed')} detail={t('analysis.loadFailedDetail')} />}
-      {isEmpty && <EmptyMessage title={t('analysis.empty')} detail={t('analysis.emptyDetail')} />}
+      {isEmpty && <EmptyMessage title={t('analysis.empty')} detail={t('analysis.emptyDetail')} onPractice={onBack} art="stats" />}
       {stats && !isEmpty && (
         <HoverTips>
           <div
             ref={scrollRef}
             tabIndex={-1}
-            className={`${styles.page} customized-scrollbar -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
+            className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
           >
             {has.words && <WordsSection stats={stats} today={today} />}
             {has.sentences && <SentencesSection texts={stats.texts} />}

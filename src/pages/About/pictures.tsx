@@ -258,3 +258,33 @@ export function HeatmapPicture() {
     </div>
   )
 }
+
+export function SentencePicture() {
+  return (
+    <div className={`${PICTURE} px-5 py-6 text-center md:px-7 md:py-8`}>
+      <p className="text-[13px] text-gray-500 dark:text-gray-400">possess · vt. 占用，拥有</p>
+      <p className="mt-3 font-mono text-[19px] leading-relaxed text-gray-400 dark:text-gray-500 md:text-[22px]">
+        <span className={CORRECT}>He possesses a great tal</span>
+        <span className="border-l-2 border-indigo-500">ent</span> for music.
+      </p>
+      <p className="mt-3 text-[15px] text-gray-600 dark:text-gray-300">他拥有很高的音乐天赋。</p>
+    </div>
+  )
+}
+
+export function ArticlePicture() {
+  return (
+    <div className={`${PICTURE} px-5 py-5 md:px-7 md:py-6`}>
+      <p className={PICTURE_TITLE}>The Fox and the Grapes</p>
+      <p className="mt-0.5 text-[13px] text-gray-500 dark:text-gray-400">狐狸和葡萄 · 寓言 · 116 词</p>
+      <p className="mt-4 font-mono text-[15px] leading-[1.75] text-gray-400 dark:text-gray-500 md:text-base md:leading-[1.75]">
+        <span className={CORRECT}>
+          One hot summer&apos;s day a Fox was strolling through an orchard till he came to a bunch of Grapes just ripening on a vine which
+          had been trained
+        </span>{' '}
+        <span className="border-l-2 border-indigo-500">over</span> a lofty branch.
+      </p>
+      <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">葡萄藤攀在一根高高的树枝上。</p>
+    </div>
+  )
+}

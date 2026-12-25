@@ -120,11 +120,21 @@ export async function seed(page: Page, count: number, storage: Record<string, un
   await writeData(page, { wordRecords: [...rows, ...mistakes(['cancel', 'explosive'])] })
 }
 
-/** Practices the two mistakes to the end, which is a finished chapter. */
-export async function finishChapter(page: Page) {
+/** Opens the practice of the two mistakes. */
+export async function openMistakes(page: Page) {
   await page.goto('/error-book')
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect.poll(() => readWord(page)).not.toBe('')
+}
+
+/** Practices the two mistakes to the end, which is a finished chapter. */
+export async function finishChapter(page: Page) {
+  await openMistakes(page)
+  await typeMistakes(page)
+}
+
+/** Types the two mistakes to the end. */
+export async function typeMistakes(page: Page) {
   await page.keyboard.press('Enter')
   await expect(page.getByText(/按任意键/)).toBeHidden()
   const first = await readWord(page)
@@ -138,3 +148,20 @@ export async function finishChapter(page: Page) {
 export const autoSaveDialog = (page: Page) => page.getByRole('dialog', { name: /^(自动保存|找回练习记录)$/ })
 export const dialogTitle = (page: Page) => page.getByRole('heading', { name: /^(自动保存|找回练习记录)$/ })
 export const meta = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('backupFolder') ?? 'null'))
+/** Changes that, in the storage and in the copy beside the folder. */
+export const setMeta = (page: Page, meta: unknown) =>
+  page.evaluate(async (meta) => {
+    localStorage.setItem('backupFolder', JSON.stringify(meta))
+    const database = await new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open('BackupFolderDB')
+      request.onsuccess = () => resolve(request.result)
+      request.onerror = () => reject(request.error)
+    })
+    await new Promise<void>((resolve, reject) => {
+      const transaction = database.transaction('folders', 'readwrite')
+      transaction.objectStore('folders').put(meta, 'meta')
+      transaction.oncomplete = () => resolve()
+      transaction.onerror = () => reject(transaction.error)
+    })
+    database.close()
+  }, meta)

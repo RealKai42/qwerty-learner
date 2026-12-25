@@ -2,7 +2,7 @@
 
 列表在 `src/resources/articles.ts`，从易到难；正文在 `public/article-texts/<id>.json`，打开文章时才下载。
 
-正文是段落的列表，每段是几行 `{ "en", "zh" }`，一行就是一次打的量。英文只用键盘上能打的字符。单独的 `-` 是破折号，不用打，空格会带着它一起过去。中文由 AI 翻译，页面上有说明。
+正文是段落的列表，每段是几行 `{ "en", "zh" }`，一行就是一次打的量。英文只用键盘上能打的字符。单独的 `-` 是破折号，不用打，空格会带着它一起过去。中文由 AI 翻译，页面上有说明。唐诗、《论语》这样的中文名篇反过来：`zh` 是原文，英文由 AI 翻译，要写 `authorZh`，页面会写明英文由 AI 翻译。
 
 ## 修改
 
@@ -18,7 +18,7 @@
 - `source` 写原文所在的仓库。列表底部和成绩页会显示这个链接，请不要去掉。
 - 按许可使用的文字也可以收，条件是许可允许转载和修改：MIT、CC BY、CC0，或者作者写明放进公有领域。这样的文章要写 `license`（许可的名称）和 `licenseUrl`（许可原文的链接），改动写进 `changes`。MIT 和 CC BY 要求署名：打字页的标题下面会显示作者和许可，成绩页会显示出处、许可和改动，请不要去掉。MIT 还要求带上版权声明和许可全文，放在 `public/article-licenses.txt`，新收一个来源时要补进去。
 
-现在的文章来自 [Standard Ebooks](https://standardebooks.org)（对自己的整理放弃版权）、GITenberg 整理的公版书、[Leo Babauta](https://zenhabits.net/uncopyright/) 放弃版权的文章、[plainlanguage.gov](https://github.com/GSA/plainlanguage.gov)（CC0），以及几个仓库里收录的公版讲话。第二批加了《十二要素应用》（MIT）、Google 的代码评审指南和语义化版本（CC BY 3.0）、GitHub 的开源指南（CC BY 4.0）、美国数字服务手册和 18F 写作指南（CC0）、Python 的 PEP 8 和 PEP 20（公有领域）。
+现在的文章来自 [Standard Ebooks](https://standardebooks.org)（对自己的整理放弃版权）、GITenberg 整理的公版书、[Leo Babauta](https://zenhabits.net/uncopyright/) 放弃版权的文章、[plainlanguage.gov](https://github.com/GSA/plainlanguage.gov)（CC0），以及几个仓库里收录的公版讲话。第二批加了《十二要素应用》（MIT）、Google 的代码评审指南和语义化版本（CC BY 3.0）、GitHub 的开源指南（CC BY 4.0）、美国数字服务手册和 18F 写作指南（CC0）、Python 的 PEP 8 和 PEP 20（公有领域）。第三批加了选许可证的说明（CC BY 3.0）、[Steve Pavlina](https://stevepavlina.com) 放弃版权的一篇，和 16 篇中文名篇（原文取自 chinese-poetry，MIT，已转成简体）。
 
 ## 和原文不同的地方
 
@@ -48,4 +48,13 @@
 - 飞鸟集（一）（birds1）：取第 1 到 11 首，去掉了编号
 - 飞鸟集（二）（birds2）：取第 75 到 85 首，去掉了编号
 - 论读书（studies）：篇首大写改回正常
+- 你要舒适，还是要成长？（comfort）：去掉了链接和强调标记
+- 每当我害怕（fears）：去掉了字母上的重音符号
+- 菲利普·锡德尼爵士（sidney）：去掉了原书给生词和人名加的音节符号
+- 尤利乌斯·恺撒（caesar）：去掉了生词里标音节的连字符，原文的 Cæsar 写成 Caesar，去掉了原书给生词和人名加的音节符号
+- 忘恩负义的士兵（soldier）：去掉了原书给生词和人名加的音节符号
+- 勇敢的三百人（threehundred）：去掉了原书给生词和人名加的音节符号
+- 科涅莉亚的珠宝（cornelia）：去掉了原书给生词和人名加的音节符号
+- 没完没了的故事（endless）：去掉了原书给生词和人名加的音节符号
+- 等待和希望（waithope）：去掉了人名上的重音符号
 - 技术类的文章都去掉了链接和强调标记，有的中间有省略，见 `src/resources/articles.ts` 里每篇的 `changes`

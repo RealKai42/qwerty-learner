@@ -28,6 +28,7 @@ import {
 } from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { removeKnownWord } from '@/utils/db/known-words'
+import { changeReviewRecord } from '@/utils/db/review-record'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
@@ -77,7 +78,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
       const order = words.map((word) => word.index)
       setReviewModeInfo((old) => ({
         ...old,
-        reviewRecord: old.reviewRecord ? { ...old.reviewRecord, index, order } : undefined,
+        reviewRecord: old.reviewRecord ? changeReviewRecord(old.reviewRecord, { index, order }) : undefined,
       }))
     },
     [setReviewModeInfo],
@@ -107,7 +108,10 @@ function WordPanel({ skippedCount }: WordPanelProps) {
       // 用户完成当前章节
       dispatch({ type: TypingStateActionType.FINISH_CHAPTER })
       if (isReviewMode) {
-        setReviewModeInfo((old) => ({ ...old, reviewRecord: old.reviewRecord ? { ...old.reviewRecord, isFinished: true } : undefined }))
+        setReviewModeInfo((old) => ({
+          ...old,
+          reviewRecord: old.reviewRecord ? changeReviewRecord(old.reviewRecord, { isFinished: true }) : undefined,
+        }))
       }
     }
   }, [

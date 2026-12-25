@@ -1,0 +1,44 @@
+[
+ [
+  {
+   "en": "A codebase is transformed into a (non-development) deploy through three stages:",
+   "zh": "代码库要经过三个阶段，才变成一份（非开发环境的）部署："
+  }
+ ],
+ [
+  {
+   "en": "The build stage is a transform which converts a code repo into an executable bundle known as a build.",
+   "zh": "构建阶段是一次转换，把代码仓库变成一个可执行的包，叫做构建。"
+  },
+  {
+   "en": "Using a version of the code at a commit specified by the deployment process, the build stage fetches vendors dependencies and compiles binaries and assets.",
+   "zh": "构建阶段按部署流程指定的那个提交取出代码，拉取并打包依赖，编译出二进制文件和资源文件。"
+  }
+ ],
+ [
+  {
+   "en": "The release stage takes the build produced by the build stage and combines it with the deploy's current config.",
+   "zh": "发布阶段拿到构建阶段产出的构建，把它和这份部署当前的配置结合起来。"
+  },
+  {
+   "en": "The resulting release contains both the build and the config and is ready for immediate execution in the execution environment.",
+   "zh": "得到的发布同时包含构建和配置，可以立刻在运行环境里执行。"
+  }
+ ],
+ [
+  {
+   "en": "The run stage (also known as \"runtime\") runs the app in the execution environment, by launching some set of the app's processes against a selected release.",
+   "zh": "运行阶段（也叫“运行时”）针对选定的发布，启动应用的一组进程，让应用在运行环境里跑起来。"
+  }
+ ],
+ [
+  {
+   "en": "The twelve-factor app uses strict separation between the build, release, and run stages.",
+   "zh": "十二要素应用把构建、发布和运行三个阶段严格分开。"
+  },
+  {
+   "en": "For example, it is impossible to make changes to the code at runtime, since there is no way to propagate those changes back to the build stage.",
+   "zh": "比如，在运行时修改代码是不可能的，因为没有办法把这些改动传回构建阶段。"
+  }
+ ]
+]

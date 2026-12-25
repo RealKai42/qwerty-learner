@@ -253,11 +253,13 @@ test.describe('part of speech in CET-4', () => {
     const words: { name: string; trans: string[] }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8'))
     expect(words.filter(({ trans }) => !trans.every((meaning) => /^[a-z]+\.( & [a-z]+\.)* \S/.test(meaning)))).toEqual([])
 
+    // On show without the space that the files have after Chinese punctuation.
+    const shown = (trans: string[]) => trans.map((meaning) => meaning.replace(/\s*([，；。、：？！])\s*/g, '$1')).join('；')
     await start(page, 'cancel')
-    await expect(page.getByText(words[0].trans.join('；'), { exact: true }).first()).toBeVisible()
+    await expect(page.getByText(shown(words[0].trans), { exact: true }).first()).toBeVisible()
     await type(page, 'cancel')
     await expect.poll(() => readWord(page)).toBe('explosive')
-    await expect(page.getByText(words[1].trans.join('；'), { exact: true }).first()).toBeVisible()
+    await expect(page.getByText(shown(words[1].trans), { exact: true }).first()).toBeVisible()
   })
 
   test('is not read aloud with the meaning', async ({ page }) => {
@@ -278,9 +280,9 @@ test.describe('part of speech in CET-4', () => {
     await start(page, 'cancel')
     await type(page, 'cancel')
     await expect.poll(() => readWord(page)).toBe('explosive')
-    await page.getByText('adj. 爆炸的； 极易引起争论的；n. 炸药', { exact: true }).locator('..').getByRole('button').click()
+    await page.getByText('adj. 爆炸的；极易引起争论的；n. 炸药', { exact: true }).locator('..').getByRole('button').click()
     const spoken = () => page.evaluate(() => (window as Window & { __spoken?: string[] }).__spoken?.at(-1))
-    await expect.poll(spoken).toBe('爆炸的； 极易引起争论的；炸药')
+    await expect.poll(spoken).toBe('爆炸的；极易引起争论的；炸药')
   })
 })
 

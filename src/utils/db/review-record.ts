@@ -3,6 +3,7 @@ import { isKnownWord } from './known-words'
 import { ReviewRecord } from './record'
 import type { TErrorWordData } from '@/pages/Gallery-N/hooks/useErrorWords'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { readStoredValue } from '@/store/readStoredValue'
 import { getCurrentName } from '@/utils/renamedWords'
 import { useEffect, useState } from 'react'
 
@@ -23,10 +24,26 @@ export function useGetLatestReviewRecord(dictID: string) {
 async function getReviewRecords(dictID: string): Promise<ReviewRecord | undefined> {
   const records = await db.reviewRecords.where('dict').equals(dictID).toArray()
 
-  const latestRecord = records.sort((a, b) => a.createTime - b.createTime).pop()
+  const savedRecord = records.sort((a, b) => a.createTime - b.createTime).pop()
+  if (!savedRecord) return undefined
 
-  return latestRecord && (latestRecord.isFinished ? undefined : latestRecord)
+  // The practice saves each word here and in the local storage, and either can miss one. The browser drops a write to the
+  // database that is not done when the page closes, and the local storage can be full.
+  const { reviewRecord } = readStoredValue<{ reviewRecord?: ReviewRecord }>('reviewModeInfo', {})
+  const isSame = reviewRecord?.id === savedRecord.id && reviewRecord?.createTime === savedRecord.createTime
+  const latestRecord = isSame && (reviewRecord.changes ?? 0) >= (savedRecord.changes ?? 0) ? reviewRecord : savedRecord
+  return latestRecord.isFinished ? undefined : latestRecord
 }
+
+/**
+ * A step in a review. The place alone does not tell which of two copies is the later one: a review that starts over
+ * goes back to the first word.
+ */
+export const changeReviewRecord = (record: ReviewRecord, change: Partial<ReviewRecord>): ReviewRecord => ({
+  ...record,
+  ...change,
+  changes: (record.changes ?? 0) + 1,
+})
 
 /** How many words one review has. */
 export const REVIEW_LENGTH = 20

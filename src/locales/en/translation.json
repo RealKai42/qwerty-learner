@@ -17,7 +17,8 @@
     "pronunciationFailed": "The pronunciation could not be loaded. Check your connection",
     "pageFailed": "This page could not be loaded",
     "pageFailedDetail": "Check your connection, then refresh. Your practice records are safe.",
-    "reload": "Refresh"
+    "reload": "Refresh",
+    "goPractice": "Go to practice"
   },
   "donate": {
     "reasons": {
@@ -134,14 +135,10 @@
   "footer": {
     "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",
     "vscodeGithub": "GitHub project",
-    "vscodeMarketplace": "VS Code Marketplace",
+    "vscodeMarketplace": "Marketplace",
     "communityJoin": "In our user group you can talk to the developers, share your experience and suggestions, help us improve, and hear about updates early.",
-    "communityInvite": "Your feedback is what keeps us improving. Join the group and help us build a better Qwerty Learner!",
-    "communityThanks": "Thank you again for your support!",
     "redBookFollow": "Follow us on Xiaohongshu for news and updates, and to share your experience and suggestions with us.",
-    "redBookInvite": "Your feedback is what keeps us improving. Follow our Xiaohongshu account and help us build a better Qwerty Learner!",
-    "redBookScan": "Tip: In Xiaohongshu, open “Me”, tap ☰ in the top left corner, then choose Scan",
-    "about": "Qwerty Learner is an open source project that aims to offer a reliable, high-quality typing practice tool.",
+    "redBookScan": "In Xiaohongshu, open “Me”, tap the menu in the top left corner, then choose Scan",
     "vscodeTitle": "VS Code extension",
     "communityTitle": "User community",
     "redBookTitle": "Xiaohongshu community",
@@ -153,7 +150,12 @@
       "donate": "Support us",
       "email": "Email",
       "friendLinks": "Friend links"
-    }
+    },
+    "communityScan": "Scan with WeChat, and mention qwerty when you add us",
+    "about": "Qwerty Learner is an open source project that aims to offer a reliable, high-quality typing practice tool.",
+    "communityInvite": "Your feedback is what keeps us improving. Join the group and help us build a better Qwerty Learner!",
+    "communityThanks": "Thank you again for your support!",
+    "redBookInvite": "Your feedback is what keeps us improving. Follow our Xiaohongshu account and help us build a better Qwerty Learner!"
   },
   "analysis": {
     "title": "Statistics",
@@ -373,7 +375,6 @@
     "loadFailed": "Failed to load data",
     "averageTime": "Avg. time",
     "practiceCount": "Practiced",
-    "correctCount": "Correct",
     "sort": {
       "label": "Sort by",
       "desc": "Most mistakes",
@@ -415,15 +416,16 @@
     "practiced": "{{times}}×",
     "inProgress": "Word {{word}}",
     "mistypedLetters": "Mistyped letters",
-    "loadFailed": "Something went wrong. Try refreshing the page",
-    "noMistakes": "No data yet. Go and practice!",
+    "loadFailed": "This did not load. Please refresh the page.",
+    "noMistakes": "No mistakes in this dictionary yet.",
     "chapters": "Chapters",
     "mistakes": "Mistakes",
     "review": "Review",
     "request": {
       "title": "Want to add more dictionaries?",
       "button": "Find more dictionaries",
-      "description": "If you can code a little, follow our <guide>dictionary guide</guide> (in Chinese) to add a new dictionary to this open source project. Contributions are very welcome!"
+      "description": "If you can code a little, follow our dictionary guide (in Chinese) to add a new dictionary to this open source project. Contributions are very welcome!",
+      "guide": "Open the dictionary guide"
     },
     "reviewCreatedAt": "Created {{time}}",
     "reviewMistakeCount": "Mistyped words in this dictionary: {{total}}",
@@ -498,7 +500,10 @@
     "loopOff": "Once",
     "loopCount": "{{times}} times",
     "wordList": "Word list",
-    "closeWordList": "Close the word list"
+    "closeWordList": "Close the word list",
+    "finger": {
+      "picture": "Which finger presses each key"
+    }
   },
   "pronunciation": {
     "closed": "Sound off",
@@ -522,7 +527,6 @@
     "id": "Indonesian"
   },
   "result": {
-    "author": "About the author",
     "onlyWrong": "Nice work! Words missed: {{total}}",
     "allCorrect": "Nice work! All correct!",
     "readWord": "Pronounce {{word}}",
@@ -560,7 +564,7 @@
   "settings": {
     "advanced": {
       "example": "Example sentences",
-      "exampleDescription": "Shown under the translation, for CET-4 at the moment",
+      "exampleDescription": "Shown under the translation, for the words that have one",
       "random": "Shuffle words",
       "randomDescription": "Takes effect from the next chapter",
       "neighbors": "Previous and next words",
@@ -729,7 +733,30 @@
       }
     ],
     "save": "Save",
-    "button": "Share your result with friends"
+    "button": "Share your result with friends",
+    "title": "Share your result",
+    "copy": "Copy image",
+    "copied": "Copied",
+    "copyFailed": "Could not copy. Save the image instead.",
+    "otherPicture": "Another illustration",
+    "dark": "Dark",
+    "style": "Style",
+    "styles": {
+      "number": "Number",
+      "idiom": "Keycaps",
+      "days": "Days",
+      "words": "Words",
+      "quote": "Quote"
+    },
+    "picture": "Share picture: {{name}}, {{wpm}} WPM, accuracy {{accuracy}}%, time {{time}}",
+    "failed": "The picture could not be drawn. Close this and try again.",
+    "otherFailed": "This illustration did not load. Try another one.",
+    "card": {
+      "streak": "{{total}}-day streak",
+      "day": "Day {{total}}",
+      "article": "Article",
+      "sentences": "{{total}} sentences"
+    }
   },
   "speed": {
     "time": "Time",
@@ -1085,13 +1112,15 @@
       "poem": "Poems",
       "speech": "Speeches",
       "tech": "Tech",
-      "story": "Stories"
+      "story": "Stories",
+      "nonfiction": "Nonfiction"
     },
     "levels": {
       "1": "Easy",
       "2": "Medium",
       "3": "Hard"
     },
+    "levelCount": "{{level}} · {{total}} articles",
     "part": "Part {{number}}",
     "partOf": "Part {{number}} of {{total}}",
     "sentenceOf": "Sentence {{number}} of {{total}}",
@@ -1107,7 +1136,7 @@
     "more": "More for {{name}}",
     "name": "Name of the article",
     "deleted": "Deleted “{{name}}”.",
-    "sources": "The library holds works that are free of copyright and works used under a license, with their authors named. The source is shown at the end of an article. The Chinese is translated by AI.",
+    "sources": "The articles are in the public domain or under open licenses, and the source is given at the end of each. Translations are generated by AI.",
     "repositories": "The texts come from {{total}} open source repositories",
     "ai": "The Chinese is translated by AI",
     "separator": ", ",
@@ -1193,6 +1222,7 @@
       "none": "Nothing found for \"{{query}}\"",
       "noneHint": "Try another word, or paste the English that you want to type into the box above.",
       "results": "Results"
-    }
+    },
+    "aiEnglish": "The English is translated by AI"
   }
 }

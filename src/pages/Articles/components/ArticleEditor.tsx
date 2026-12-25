@@ -63,7 +63,7 @@ export default function ArticleEditor({ article, onSave, onCancel }: ArticleEdit
   useLeaveOnEscape(cancel)
 
   return (
-    <div className="flex w-full flex-1 overflow-y-auto px-16">
+    <div className="scroll-fade flex w-full flex-1 overflow-y-auto px-16">
       <section className="m-auto w-full max-w-2xl py-6">
         <h1 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{t('article.edit.title')}</h1>
         <p className="mb-5 mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.edit.detail')}</p>

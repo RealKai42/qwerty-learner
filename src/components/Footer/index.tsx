@@ -1,8 +1,9 @@
 import { DonationDialog, donationDialogAtom } from '../Donation'
 import redBookCode from '@/assets/redBook-code.jpg'
-import InfoPanel from '@/components/InfoPanel'
+import weChatGroupCode from '@/assets/weChat-group.png'
+import InfoPanel, { InfoPanelCode, InfoPanelLetter } from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
-import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { COLORED_ICON_BUTTON, OUTLINE_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
@@ -14,7 +15,6 @@ import { memo, useCallback, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 import IconDonationHouse from '~icons/my-icons/donation-house'
-import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
 import IconXiaoHongShuOutline from '~icons/my-icons/xiaohongshu-outline'
 import IconGithub from '~icons/tabler/brand-github'
 import IconVscode from '~icons/tabler/brand-vscode'
@@ -23,7 +23,6 @@ import IconBrandX from '~icons/tabler/brand-x'
 import IconInfo from '~icons/tabler/info-circle'
 import IconLink from '~icons/tabler/link'
 import IconMail from '~icons/tabler/mail'
-import IconTerminal2 from '~icons/tabler/terminal-2'
 
 const panels = [
   { type: 'redBook', icon: IconXiaoHongShuOutline, color: 'hover:text-red-500 dark:hover:text-red-400' },
@@ -62,68 +61,33 @@ const Footer: React.FC = () => {
     <>
       <DonationDialog />
 
-      <InfoPanel
-        openState={infoPanelState.vsc}
-        title={t('footer.vscodeTitle')}
-        icon={IconTerminal2}
-        buttonClassName="bg-sky-500 hover:bg-sky-400"
-        iconClassName="text-sky-500 bg-sky-100 dark:text-sky-300 dark:bg-sky-500"
-        onClose={() => handleCloseInfoPanel('vsc')}
-      >
-        <p className="text-sm text-gray-500  dark:text-gray-400">{t('footer.vscodeDescription')}</p>
-        <br /> <br />
-        <a className="mr-5 underline dark:text-gray-300" href="https://github.com/RealKai42/qwerty-learner-vscode">
-          {t('footer.vscodeGithub')}
-        </a>
-        <a className="underline dark:text-gray-300" href="https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner">
-          {t('footer.vscodeMarketplace')}
-        </a>
-        <br />
+      <InfoPanel openState={infoPanelState.vsc} title={t('footer.vscodeTitle')} onClose={() => handleCloseInfoPanel('vsc')}>
+        <p>{t('footer.vscodeDescription')}</p>
+        <div className="mt-4 flex gap-2">
+          <a
+            className={OUTLINE_BUTTON}
+            href="https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner"
+            target="_blank"
+            rel="noreferrer"
+          >
+            {t('footer.vscodeMarketplace')}
+          </a>
+          <a className={OUTLINE_BUTTON} href="https://github.com/RealKai42/qwerty-learner-vscode" target="_blank" rel="noreferrer">
+            {t('footer.vscodeGithub')}
+          </a>
+        </div>
       </InfoPanel>
 
-      <InfoPanel
-        openState={infoPanelState.community}
-        title={t('footer.communityTitle')}
-        icon={IconWechat}
-        buttonClassName="bg-green-500 hover:bg-green-400"
-        iconClassName="text-green-500 bg-green-100 dark:text-green-300 dark:bg-green-500"
-        onClose={() => handleCloseInfoPanel('community')}
-      >
-        <p className="text-sm text-gray-500 dark:text-gray-400">
-          {t('footer.about')}
-          <br />
-          {t('footer.communityJoin')}
-          <br />
-          <br />
-        </p>
-        <p className="text-sm text-gray-700 dark:text-gray-200">{t('footer.communityInvite')}</p>
-        <br />
-        <p className="text-sm text-gray-500  dark:text-gray-400">{t('footer.communityThanks')}</p>
-        <br />
-        <img className="ml-1 w-2/6 " src="https://qwerty.kaiyi.cool/weChat-group.png" alt="weChat-group" />
-        <br />
+      <InfoPanel openState={infoPanelState.community} title={t('footer.communityTitle')} onClose={() => handleCloseInfoPanel('community')}>
+        <InfoPanelLetter
+          paragraphs={[t('footer.about'), t('footer.communityJoin'), t('footer.communityInvite'), t('footer.communityThanks')]}
+        />
+        <InfoPanelCode src={weChatGroupCode} hint={t('footer.communityScan')} className="w-52" />
       </InfoPanel>
 
-      <InfoPanel
-        openState={infoPanelState.redBook}
-        title={t('footer.redBookTitle')}
-        icon={IconXiaoHongShu}
-        buttonClassName="bg-red-500 hover:bg-red-400"
-        iconClassName="text-red-500 bg-red-100 dark:text-red-600 dark:bg-red-500"
-        onClose={() => handleCloseInfoPanel('redBook')}
-      >
-        <p className="text-sm text-gray-500  dark:text-gray-400">
-          {t('footer.about')}
-          <br />
-          {t('footer.redBookFollow')}
-          <br />
-          <br />
-        </p>
-        <p className="text-sm text-gray-700 dark:text-gray-200">{t('footer.redBookInvite')}</p>
-        <br />
-        <img className="ml-1 w-5/12 " src={redBookCode} alt="redBook" />
-        <p className="text-sm text-gray-500 dark:text-gray-400">{t('footer.redBookScan')}</p>
-        <br />
+      <InfoPanel openState={infoPanelState.redBook} title={t('footer.redBookTitle')} onClose={() => handleCloseInfoPanel('redBook')}>
+        <InfoPanelLetter paragraphs={[t('footer.about'), t('footer.redBookFollow'), t('footer.redBookInvite')]} />
+        <InfoPanelCode src={redBookCode} hint={t('footer.redBookScan')} />
       </InfoPanel>
 
       <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">

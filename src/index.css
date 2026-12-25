@@ -61,29 +61,61 @@ body,
   box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.1);
 }
 
-.customized-scrollbar::-webkit-scrollbar {
-  width: 6px;
-  background: inherit;
+/*
+ * One scrollbar for every area that scrolls: thin, without a track, and in view only while the pointer is over the area.
+ * Where scrollbars take room, as on Windows, a bar that is always there would stand in the middle of the page, beside the
+ * column that scrolls.
+ */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+*:hover,
+*:focus-visible {
+  scrollbar-color: rgb(0 0 0 / 0.25) transparent;
+}
+html.dark *:hover,
+html.dark *:focus-visible {
+  scrollbar-color: rgb(255 255 255 / 0.25) transparent;
 }
 
-.customized-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.25);
+/* Safari before 18.2 does not know the two properties above. */
+@supports not (scrollbar-color: auto) {
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+    background: transparent;
+  }
+  *::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background: transparent;
+  }
+  *:hover::-webkit-scrollbar-thumb {
+    background: rgb(0 0 0 / 0.25);
+  }
+  html.dark *:hover::-webkit-scrollbar-thumb {
+    background: rgb(255 255 255 / 0.25);
+  }
 }
 
-.customized-scrollbar::-webkit-scrollbar-track {
-  background: transparent;
+/*
+ * A page that scrolls ends at the footer. Its last line fades out there, so that half a line of text does not look cut.
+ * The area needs 24px of padding at its end, for the last line to be clear once the page is scrolled to it.
+ */
+.scroll-fade {
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
+}
+
+/* The list of chapters ends with a whole row. Browsers without round() keep the plain height. */
+.chapter-options {
+  max-height: 60vh !important;
+  max-height: calc(round(down, 60vh - 6px, 2rem) + 6px) !important;
 }
 
 @layer components {
   .icon {
     @apply h-5.5 w-5.5 focus:outline-none;
-  }
-
-  .my-btn-info-panel {
-    @apply mt-3 inline-flex w-full justify-center rounded-md px-3 py-2 text-sm
-      font-semibold text-white shadow-sm transition-colors focus:outline-none
-      dark:bg-opacity-70 dark:text-opacity-80 sm:ml-3 sm:mt-0 sm:w-auto
-      sm:text-sm;
   }
 
   .tooltip {
@@ -128,8 +160,9 @@ body,
   .slider {
     @apply relative flex h-10 w-full cursor-pointer select-none items-center;
   }
-  .slider [data-disabled] {
-    @apply pointer-events-none opacity-50;
+  /* All of it fades, the knob too, so that a slider that is off looks off in both themes. */
+  .slider[data-disabled] {
+    @apply pointer-events-none opacity-40;
   }
   .slider > span:nth-child(1) {
     @apply relative h-1 flex-grow rounded-full bg-gray-200 dark:bg-gray-600;
@@ -138,7 +171,7 @@ body,
     @apply absolute h-full rounded-full bg-indigo-600 dark:bg-indigo-400;
   }
   .slider > span:nth-child(2) {
-    @apply block h-4 w-4 cursor-pointer rounded-full border border-gray-200 bg-white shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400;
+    @apply block h-[18px] w-[18px] cursor-pointer rounded-full border border-gray-300 bg-white shadow-[0_1px_3px_rgb(0_0_0/0.25)] focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-transparent;
   }
 }
 

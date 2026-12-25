@@ -5,11 +5,11 @@ import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState }
 
 /** The first words of CET-4, with the phonetics and meanings of the dictionary. */
 export const DEMO_WORDS = [
-  { name: 'govern', phonetic: "'ɡʌvɚn", translation: '统治，治理，支配' },
-  { name: 'analyse', phonetic: "'æn(ə)laɪz", translation: '分析；分解；解析' },
-  { name: 'discourage', phonetic: "dɪs'kɝɪdʒ", translation: '使泄气，使灰心' },
-  { name: 'remote', phonetic: "rɪ'mot", translation: '遥远的；偏僻的' },
-  { name: 'kettle', phonetic: "'kɛtl", translation: '水壶' },
+  { name: 'govern', phonetic: "'ɡʌvɚn", translation: 'vt. 统治，治理，支配' },
+  { name: 'analyse', phonetic: "'æn(ə)laɪz", translation: 'vt. 分析；分解；解析' },
+  { name: 'discourage', phonetic: "dɪs'kɝɪdʒ", translation: 'vt. 使泄气，使灰心' },
+  { name: 'remote', phonetic: "rɪ'mot", translation: 'adj. 遥远的；偏僻的' },
+  { name: 'kettle', phonetic: "'kɛtl", translation: 'n. 水壶' },
 ]
 
 const SECONDS_PER_LETTER = 0.245

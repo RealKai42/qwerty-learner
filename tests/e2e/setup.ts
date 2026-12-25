@@ -3,8 +3,6 @@ import { readFileSync } from 'node:fs'
 
 const silentAudio = readFileSync('tests/e2e/fixtures/silent.m4a')
 
-/** The group chat picture always comes from the main site, so that the mirror has the latest one too. */
-const OWN_SITE = 'qwerty.kaiyi.cool'
 /** The statistics of the real site. The tests run the production build, so without this they would count as visitors. */
 const STATISTICS = /(^|\.)(mixpanel\.com|googletagmanager\.com|google-analytics\.com)$/
 const isLocal = ({ protocol, hostname }: URL) => !protocol.startsWith('http') || hostname === '127.0.0.1'
@@ -25,7 +23,7 @@ async function guard(context: BrowserContext, report: (problem: string) => void)
       const url = new URL(route.request().url())
       // Prefetch downloads the next word without playing it. Count play() calls.
       if (url.hostname === 'dict.youdao.com') return route.fulfill({ status: 200, contentType: 'audio/mp4', body: silentAudio })
-      if (url.hostname !== OWN_SITE && !STATISTICS.test(url.hostname)) report(`A request to a site that the tests do not know: ${url.href}`)
+      if (!STATISTICS.test(url.hostname)) report(`A request to a site that the tests do not know: ${url.href}`)
       return route.abort()
     },
   )

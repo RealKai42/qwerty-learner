@@ -146,6 +146,8 @@ export interface IReviewRecord {
   words: Word[]
   // 单词的练习顺序，元素是单词在 words 中的 index。和 index 一起保存，旧版本保存的复习没有这一项
   order?: number[]
+  // 进度改过几次。同一次复习存在数据库和本地存储两处，次数多的那份更新。旧版本保存的复习没有这一项
+  changes?: number
 }
 
 export class ReviewRecord implements IReviewRecord {
@@ -156,6 +158,7 @@ export class ReviewRecord implements IReviewRecord {
   isFinished: boolean
   words: Word[]
   order?: number[]
+  changes?: number
 
   constructor(dict: string, words: Word[]) {
     this.dict = dict

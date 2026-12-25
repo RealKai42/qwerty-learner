@@ -1,0 +1,64 @@
+[
+ [
+  {
+   "en": "When you make a creative work (which includes code), the work is under exclusive copyright by default.",
+   "zh": "你创作一件作品（包括代码）时，这件作品默认就受专有版权的保护。"
+  },
+  {
+   "en": "Unless you include a license that specifies otherwise, nobody else can copy, distribute, or modify your work",
+   "zh": "除非你附上许可证另作说明，否则别人谁也不能复制、分发或修改你的作品，"
+  },
+  {
+   "en": "without being at risk of take-downs, shake-downs, or litigation.",
+   "zh": "不然就要冒被要求下架、被勒索或者被起诉的风险。"
+  },
+  {
+   "en": "Once the work has other contributors (each a copyright holder), \"nobody\" starts including you.",
+   "zh": "一旦作品有了其他贡献者（每一位都是版权人），这个“谁也不能”就开始把你也算进去了。"
+  }
+ ],
+ [
+  {
+   "en": "If you find software that doesn't have a license,",
+   "zh": "如果你发现某个软件没有许可证，"
+  },
+  {
+   "en": "that generally means you have no permission from the creators of the software to use, modify, or share the software.",
+   "zh": "通常就意味着软件的作者没有准许你使用、修改或分享它。"
+  },
+  {
+   "en": "Although a code host such as GitHub may allow you to view and fork the code,",
+   "zh": "尽管 GitHub 这样的代码托管网站也许允许你查看和复刻这些代码，"
+  },
+  {
+   "en": "this does not imply that you are permitted to use, modify, or share the software for any purpose.",
+   "zh": "这并不表示你可以为任何目的使用、修改或分享这个软件。"
+  }
+ ],
+ [
+  {
+   "en": "Your options:",
+   "zh": "你可以选择："
+  }
+ ],
+ [
+  {
+   "en": "Ask the maintainers nicely to add a license.",
+   "zh": "客气地请维护者加一个许可证。"
+  },
+  {
+   "en": "Unless the software includes strong indications to the contrary, lack of a license is probably an oversight.",
+   "zh": "除非软件里有很明确的相反表示，否则没有许可证多半只是疏忽。"
+  }
+ ],
+ [
+  {
+   "en": "Don't use the software.",
+   "zh": "不用这个软件。"
+  },
+  {
+   "en": "Find or create an alternative that is under an open source license.",
+   "zh": "找一个或者自己做一个采用开源许可证的替代品。"
+  }
+ ]
+]

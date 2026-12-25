@@ -50,6 +50,8 @@ export default function WordBookPage() {
         <EmptyMessage
           title={t('wordBook.empty')}
           detail={hotkey ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) }) : t('wordBook.emptyDetail')}
+          onPractice={close}
+          art="words"
         />
       )}
 

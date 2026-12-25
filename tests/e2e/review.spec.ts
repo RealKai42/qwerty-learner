@@ -147,6 +147,80 @@ test.describe('in random order', () => {
     expect([...typed].sort()).toEqual([...words].sort())
   })
 
+  const readPlace = (page: Page) =>
+    page.evaluate(() => JSON.parse(localStorage.getItem('reviewModeInfo') ?? '{}').reviewRecord.index as number)
+
+  /** The browser drops what is still being written to the database when the page closes. */
+  const dropDatabaseWrites = (page: Page) =>
+    page.evaluate(() => {
+      const put = IDBObjectStore.prototype.put
+      IDBObjectStore.prototype.put = function (this: IDBObjectStore, ...args: Parameters<typeof put>) {
+        const request = put.apply(this, args)
+        if (this.name === 'reviewRecords') this.transaction.abort()
+        return request
+      }
+    })
+
+  async function continueInGallery(page: Page, place: string) {
+    await page.goto('/gallery')
+    await page
+      .getByRole('button', { name: /^CET-4 四级/ })
+      .first()
+      .click()
+    await page.getByRole('radio', { name: '错题复习' }).click()
+    await expect(page.getByText(place)).toBeVisible()
+    await page.getByRole('button', { name: '继续当前进度' }).click()
+  }
+
+  test('the review goes on at the right word although the page closed before the database was done', async ({ page }) => {
+    const typed = await typeWords(page, 2)
+    await expect.poll(() => readWord(page)).not.toBe(typed[1])
+    await dropDatabaseWrites(page)
+    const [last] = await typeWords(page, 1)
+    await expect.poll(() => readPlace(page)).toBe(3)
+    await expect.poll(() => readWord(page)).not.toBe(last)
+    const next = await readWord(page)
+
+    await continueInGallery(page, '4 / 8')
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
+  test('the review goes on at the right word although the storage is full', async ({ page }) => {
+    const typed = await typeWords(page, 1)
+    await expect.poll(() => readWord(page)).not.toBe(typed[0])
+    await page.evaluate(() => {
+      const setItem = Storage.prototype.setItem
+      Storage.prototype.setItem = function (this: Storage, key: string, value: string) {
+        if (key === 'reviewModeInfo') throw new DOMException('Full', 'QuotaExceededError')
+        setItem.call(this, key, value)
+      }
+    })
+    const [, last] = await typeWords(page, 2)
+    await expect.poll(() => readWord(page)).not.toBe(last)
+    const next = await readWord(page)
+    // The database is done by now.
+    await page.waitForTimeout(500)
+    expect(await readPlace(page)).toBe(1)
+
+    await continueInGallery(page, '4 / 8')
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
+  test('a review that starts over does not go on at the place from before', async ({ page }) => {
+    const typed = await typeWords(page, 4)
+    await expect.poll(() => readWord(page)).not.toBe(typed[3])
+    await page.getByRole('button', { name: '暂停' }).hover()
+    await page.getByRole('button', { name: '重新开始' }).click()
+    await dropDatabaseWrites(page)
+    const [first] = await typeWords(page, 1)
+    await expect.poll(() => readPlace(page)).toBe(1)
+    await expect.poll(() => readWord(page)).not.toBe(first)
+    const next = await readWord(page)
+
+    await continueInGallery(page, '2 / 8')
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
   test('goes on with a review from a version that did not save the order', async ({ page }) => {
     await typeWords(page, 1)
     await page.evaluate(() => {

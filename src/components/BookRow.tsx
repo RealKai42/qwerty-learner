@@ -1,0 +1,94 @@
+import { ICON_BUTTON } from '@/components/ui/styles'
+import { generateWordSoundSrc } from '@/hooks/usePronunciation'
+import { LANG_PRON_MAP } from '@/resources/soundResource'
+import { pronunciationConfigAtom } from '@/store'
+import type { LanguageType } from '@/typings'
+import { useAtomValue } from 'jotai'
+import type { ReactNode } from 'react'
+import { useTranslation } from 'react-i18next'
+import IconTrash from '~icons/tabler/trash'
+import IconVolume from '~icons/tabler/volume'
+
+type BookRowProps = {
+  word: string
+  notation?: string
+  /** What to read aloud, and in which language. */
+  sound: { text: string; language: LanguageType }
+  meaning: ReactNode
+  /** The column before the last: the dictionary, or something else about the word. */
+  note: ReactNode
+  /** The last column: a count or a date. */
+  value: ReactNode
+  /** Opens more about the word. The whole row takes the click. */
+  open?: { label: string; onClick: () => void }
+  remove: { label: string; title: string; onClick: () => void }
+}
+
+// Shared by all rows, so a new word stops the one still playing.
+let audio: HTMLAudioElement | undefined
+
+/** One word in the error book, the word book or the mistakes of a dictionary. The lists have the same columns in the same places. */
+export default function BookRow({ word, notation, sound, meaning, note, value, open, remove }: BookRowProps) {
+  const { t } = useTranslation()
+  const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
+
+  // Load the sound on click. A page of rows would otherwise request 20 files.
+  const play = () => {
+    // The setting follows the dictionary in practice, which can be another language.
+    const { pronunciation, defaultPronIndex } = LANG_PRON_MAP[sound.language]
+    const pron = pronunciation.some((item) => item.pron === type) ? type : pronunciation[defaultPronIndex].pron
+    const src = generateWordSoundSrc(sound.text, pron, notation)
+    if (!src) return
+    audio?.pause()
+    audio = new Audio(src)
+    audio.volume = volume
+    audio.playbackRate = rate
+    audio.play().catch((error) => console.error('Failed to play the word:', error))
+  }
+
+  const name = (
+    <>
+      {word}
+      {notation && <span className="ml-2 font-sans text-sm text-gray-500 dark:text-gray-400">{notation}</span>}
+    </>
+  )
+
+  return (
+    // The line over a row is straight and as wide as the text. Only the colour under the pointer has round corners.
+    <li className="relative py-px before:absolute before:inset-x-2.5 before:top-0 before:h-px before:bg-gray-200 dark:before:bg-gray-800">
+      <div className="relative flex min-h-[3rem] items-center gap-4 rounded-md py-1.5 pl-2.5 pr-1 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800">
+        <span className="flex w-1/4 min-w-0 shrink-0 items-center gap-1">
+          {open ? (
+            <button
+              type="button"
+              aria-label={open.label}
+              onClick={open.onClick}
+              className="min-w-0 break-words rounded-md text-left font-mono text-base text-gray-900 after:absolute after:inset-0 after:rounded-md focus:outline-none focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-indigo-400 dark:text-gray-100"
+            >
+              {name}
+            </button>
+          ) : (
+            <span className="min-w-0 break-words font-mono text-base text-gray-900 dark:text-gray-100">{name}</span>
+          )}
+          <button
+            type="button"
+            onClick={play}
+            aria-label={t('wordBook.playWord', { word })}
+            title={t('common.playPronunciation')}
+            className={`relative ${ICON_BUTTON}`}
+          >
+            <IconVolume className="h-[18px] w-[18px]" />
+          </button>
+        </span>
+        <span className="line-clamp-2 min-w-0 flex-1 break-words text-sm text-gray-600 dark:text-gray-300">{meaning}</span>
+        <span className="line-clamp-2 w-36 shrink-0 text-right text-sm text-gray-500 dark:text-gray-400 max-lg:w-24 max-md:hidden">
+          {note}
+        </span>
+        <span className="w-24 shrink-0 text-right text-sm tabular-nums text-gray-500 dark:text-gray-400">{value}</span>
+        <button type="button" onClick={remove.onClick} aria-label={remove.label} title={remove.title} className={`relative ${ICON_BUTTON}`}>
+          <IconTrash className="h-[18px] w-[18px]" />
+        </button>
+      </div>
+    </li>
+  )
+}

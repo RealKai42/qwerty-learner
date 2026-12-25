@@ -212,7 +212,7 @@ test.describe('the library', () => {
     await openArticle(page)
     await waitToSkip(page)
     for (let i = 0; i < FOX.length; i++) await page.keyboard.press('Enter')
-    await expect(results(page)).toContainText('这一遍都跳过了')
+    await expect(results(page)).toContainText('本篇已全部跳过')
     await backToList(page)
     await expect(place(page, '狐狸和葡萄')).toHaveText('简单 · 116 词')
 
@@ -331,7 +331,7 @@ test.describe('the library', () => {
   test('a text under a license names its author, the license and the changes', async ({ page }) => {
     await open(page)
     await kind(page, '技术').click()
-    await expect(library(page).getByRole('listitem')).toHaveCount(25)
+    await expect(library(page).getByRole('listitem')).toHaveCount(36)
     await openArticle(page, '把依赖写清楚')
     // Where the text is shown, and not only after the last sentence.
     const title = page.getByRole('heading', { name: 'Declare Your Dependencies' }).locator('..')
@@ -360,7 +360,7 @@ test.describe('the library', () => {
     // An author who died long ago needs no license.
     await backToList(page)
     await kind(page, '故事').click()
-    await expect(library(page).getByRole('listitem')).toHaveCount(16)
+    await expect(library(page).getByRole('listitem')).toHaveCount(26)
     await openArticle(page, '苏格拉底的小房子')
     await expect(page.getByTestId('license')).toHaveCount(0)
     await type(page, readText('socrates'))
@@ -408,9 +408,31 @@ test.describe('the library', () => {
     await expect(row).toContainText('Socrates and His House')
   })
 
+  test('a Chinese classic says that the English is the translation', async ({ page }) => {
+    await open(page)
+    await kind(page, '名著选段').click()
+    await openArticle(page, '陋室铭')
+    const title = page.getByRole('heading', { name: 'Inscription on a Humble Room' }).locator('..')
+    await expect(title).toContainText('陋室铭，刘禹锡 · 英文由 AI 翻译')
+    // The original is below the English.
+    await expect(current(page).getByTestId('translation')).toContainText('山不在高，有仙则名')
+    await type(page, readText('loushi'))
+    await expect(results(page)).toContainText('出处：刘禹锡。原文来自 chinese-poetry/chinese-poetry · MIT 许可')
+    await expect(results(page)).toContainText('英文由 AI 翻译')
+    await expect(results(page)).not.toContainText('中文由 AI 翻译')
+
+    // The other way round for an English one, also of the new kind.
+    await backToList(page)
+    await kind(page, '纪实').click()
+    await expect(library(page).getByRole('listitem')).toHaveCount(3)
+    await openArticle(page, '我生来是奴隶')
+    await expect(page.getByRole('heading', { name: 'I Was Born a Slave' }).locator('..')).toContainText('Frederick Douglass，1845')
+    await expect(page.getByText('英文由 AI 翻译')).toHaveCount(0)
+  })
+
   test('the list leads to the notices of the licenses', async ({ page }) => {
     await open(page)
-    await expect(library(page)).toContainText('要么按许可使用并写明了作者')
+    await expect(library(page)).toContainText('译文由 AI 生成')
     await library(page)
       .getByText(/^原文来自 \d+ 个/)
       .click()
@@ -418,6 +440,8 @@ test.describe('the library', () => {
     const address = new URL((await link.getAttribute('href')) ?? '', page.url()).href
     const notices = await (await page.request.get(address)).text()
     expect(notices).toContain('Copyright (c) 2012 Adam Wiggins')
+    expect(notices).toContain('Copyright (c) 2016 JackeyGao')
+    expect(notices).toContain('By GitHub, Inc. and contributors')
     expect(notices).toContain('The above copyright notice and this permission notice shall be included')
     expect(notices).toContain('Content based on github.com/github/opensource.guide used under the CC-BY-4.0 license')
   })
@@ -427,6 +451,10 @@ test.describe('the library', () => {
     await open(page)
     const count = await library(page).getByRole('listitem').getByTestId('place').count()
     expect(count).toBe(readdirSync('public/article-texts').length)
+    // The headings of the levels add up to the same.
+    const headings = await library(page).getByRole('heading', { level: 3 }).allTextContents()
+    expect(headings.map((text) => text.split(' · ')[0])).toEqual(['简单', '中等', '较难'])
+    expect(headings.reduce((sum, text) => sum + Number(text.match(/\d+/)), 0)).toBe(count)
     for (let i = 0; i < count; i++) {
       await library(page).getByTestId('place').nth(i).click()
       await expect(current(page)).toBeVisible()
@@ -465,16 +493,16 @@ test.describe('the search', () => {
     await open(page)
     await kind(page, '诗').click()
     await search(page).fill('王尔德')
-    await expect(library(page).getByRole('status')).toHaveText('找到 2 篇')
-    // A classic and a story, while the list was on the poems.
-    await expect(rows(page)).toContainText(['自私的巨人', '快乐王子'])
+    await expect(library(page).getByRole('status')).toHaveText('找到 3 篇')
+    // Two stories and a classic, while the list was on the poems.
+    await expect(rows(page)).toContainText(['自私的巨人', '快乐王子', '画像'])
     // The search is over all kinds, so there is nothing to choose.
     await expect(kinds(page)).toHaveCount(0)
 
     await search(page).fill('  Mark   TWAIN ')
-    await expect(rows(page)).toContainText(['工作和玩耍'])
+    await expect(rows(page)).toContainText(['哈克贝利·费恩', '工作和玩耍'])
     // The row says whose it is.
-    await expect(rows(page).first()).toContainText('Mark Twain · 越难得到的东西，越想要')
+    await expect(rows(page).filter({ hasText: '工作和玩耍' })).toContainText('Mark Twain · 越难得到的东西，越想要')
     // Chinese is typed without spaces.
     await search(page).fill('王尔德童话')
     await expect(rows(page)).toContainText(['自私的巨人', '快乐王子'])
@@ -552,7 +580,7 @@ test.describe('the search', () => {
 
     await search(page).fill('量子力学')
     await expect(library(page).getByRole('status')).toHaveText('没有找到「量子力学」')
-    await expect(library(page)).toContainText('换个词试试，或者把想打的英文贴进上面的框里。')
+    await expect(library(page)).toContainText('请换一个词，或将英文粘贴到上方的输入框。')
     await expect(own(page)).toHaveCount(0)
     await expect(rows(page)).toHaveCount(0)
     // Enter has nothing to open.
@@ -740,9 +768,13 @@ test.describe('the way through the pages', () => {
     await expect(box(page)).toBeVisible()
     await openArticle(page)
     await type(page, FOX.slice(0, 1))
-    // A second Esc must not leave the list.
-    await page.keyboard.press('Escape')
-    await page.keyboard.press('Escape')
+    // The browser takes a moment to go back. A second Esc in that moment must not go back once more, and leave the list.
+    await page.evaluate(() => {
+      for (let i = 0; i < 2; i += 1) {
+        const init = { key: 'Escape', code: 'Escape', keyCode: 27, bubbles: true, cancelable: true }
+        ;(document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', init))
+      }
+    })
     await expect(box(page)).toBeVisible()
     await page.waitForTimeout(300)
     await expect(box(page)).toBeVisible()
@@ -1093,10 +1125,10 @@ test.describe('what is saved', () => {
     await open(page)
     await page.evaluate(() => localStorage.setItem('isDiskFull', 'true'))
     await startPasted(page)
-    await expect(page.getByRole('alert')).toContainText('没能存进浏览器')
+    await expect(page.getByRole('alert')).toContainText('未能保存到浏览器')
     await type(page, ['One day the sun came out.'])
     await backToList(page)
-    await expect(page.getByRole('alert')).toContainText('没能存进浏览器')
+    await expect(page.getByRole('alert')).toContainText('未能保存到浏览器')
     await expect(goOnCard(page)).toContainText('第 2 / 4 句')
     await openArticle(page)
     await type(page, FOX.slice(0, 2))
@@ -1105,7 +1137,7 @@ test.describe('what is saved', () => {
     await page.reload()
     await expect(text(page)).toHaveText(FOX[2])
     await page.evaluate(() => localStorage.removeItem('isDiskFull'))
-    await button(page, '再存一次').click()
+    await button(page, '重新保存').click()
     await expect(page.getByRole('alert')).toHaveCount(0)
     expect(await page.evaluate(() => localStorage.getItem('unsavedArticles'))).toBeNull()
     await page.reload()

@@ -11,10 +11,8 @@ import { readArticleRecords } from '@/utils/db/articles'
 import { readSentences } from '@/utils/db/sentences'
 import dayjs from 'dayjs'
 
-export async function readPracticeStats(): Promise<PracticeStats> {
-  const [chapters, words, timeStamps, examples, articleSentences] = await Promise.all([
-    db.chapterRecords.count(),
-    db.wordRecords.count(),
+async function readDays(): Promise<{ days: Set<string>; sentences: number }> {
+  const [timeStamps, examples, articleSentences] = await Promise.all([
     db.wordRecords.orderBy('timeStamp').keys(),
     readSentences(),
     readArticleRecords(),
@@ -29,11 +27,21 @@ export async function readPracticeStats(): Promise<PracticeStats> {
     lastHour = hour
     days.add(dayjs.unix(timeStamp).format('YYYY-MM-DD'))
   }
+  return { days, sentences: sentences.length }
+}
+
+/** The days with practice of words, sentences or articles, as `YYYY-MM-DD`. */
+export async function readPracticeDays(): Promise<Set<string>> {
+  return (await readDays()).days
+}
+
+export async function readPracticeStats(): Promise<PracticeStats> {
+  const [chapters, words, { days, sentences }] = await Promise.all([db.chapterRecords.count(), db.wordRecords.count(), readDays()])
 
   let streak = 0
   for (let day = dayjs(); days.has(day.format('YYYY-MM-DD')); day = day.subtract(1, 'day')) streak += 1
 
-  return { chapters, words, sentences: sentences.length, practiceDays: days.size, streak }
+  return { chapters, words, sentences, practiceDays: days.size, streak }
 }
 
 /** Call this after the chapter is saved. */

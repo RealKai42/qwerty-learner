@@ -101,7 +101,9 @@ export function SettingSlider({ label, value, format, onChange, ...range }: Sett
           </Slider.Track>
           <Slider.Thumb aria-label={label} />
         </Slider.Root>
-        <span className="w-14 text-right text-[13px] tabular-nums text-gray-500 dark:text-gray-400">{format(value)}</span>
+        <span className={`w-14 text-right text-[13px] tabular-nums text-gray-500 dark:text-gray-400 ${range.disabled ? 'opacity-40' : ''}`}>
+          {format(value)}
+        </span>
       </div>
     </SettingRow>
   )

@@ -2,7 +2,8 @@ import type { ReactNode } from 'react'
 
 /** Chinese text breaks after its punctuation. A phrase that is wider than the screen still breaks anywhere. */
 export const PHRASES = 'break-keep [overflow-wrap:anywhere]'
-const HEADING = `font-bold tracking-tight text-gray-900 [text-wrap:balance] dark:text-gray-100 ${PHRASES}`
+// Chinese characters fill their squares, and touch when they are set closer together.
+const HEADING = `font-bold text-gray-900 [text-wrap:balance] dark:text-gray-100 ${PHRASES}`
 export const SECTION_TITLE = `text-[29px] leading-tight md:text-[38px] ${HEADING}`
 /** The line below the title of a section. */
 export const DETAIL = 'mt-1 [text-wrap:pretty] text-[15px] leading-relaxed text-gray-600 dark:text-gray-300 md:text-base md:leading-relaxed'
