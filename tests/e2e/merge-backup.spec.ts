@@ -127,6 +127,25 @@ test.describe('records', () => {
     expect((await readData(page)).wordRecords).toHaveLength(6)
   })
 
+  test('the time of the first key comes along, and an older copy of the same record without it is no other record', async ({ browser }) => {
+    const plain = wordRecord('cancel', START + 1)
+    const timed = { ...plain, dictation: 'hideAll', firstKeyTime: 830 }
+    const other = wordRecord('remote', START + 2, { firstKeyTime: 412 })
+    const page = await openWith(browser, { wordRecords: [plain] })
+    await merge(page, await makeBackup(browser, { wordRecords: [timed, other] }))
+    const { wordRecords } = await readData(page)
+    expect(names(wordRecords)).toEqual(['cancel', 'remote'])
+    // What is here stays as it is.
+    expect(wordRecords[0]).not.toHaveProperty('firstKeyTime')
+    expect(wordRecords[1]).toMatchObject({ firstKeyTime: 412 })
+
+    const newer = await openWith(browser, { wordRecords: [timed] })
+    await merge(newer, await makeBackup(browser, { wordRecords: [plain] }))
+    const kept = (await readData(newer)).wordRecords
+    expect(kept).toHaveLength(1)
+    expect(kept[0]).toMatchObject({ dictation: 'hideAll', firstKeyTime: 830 })
+  })
+
   test('a mistake that was moved to its dictionary does not come back from an older backup', async ({ browser }) => {
     const mistake = { wrongCount: 1, mistakes: { 0: ['x'] }, chapter: -1 }
     const records = [wordRecord('cancel', START), wordRecord('explosive', START + 1, { ...mistake, dict: 'daily-review' })]

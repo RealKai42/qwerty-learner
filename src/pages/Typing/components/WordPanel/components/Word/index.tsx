@@ -145,6 +145,12 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const finishPauseRef = useRef<(() => void) | null>(null)
   const onFinishRef = useRef(onFinish)
   onFinishRef.current = onFinish
+  // A word that was on show at first was not typed from memory, even when dictation is on at its end.
+  const wasShownRef = useRef(false)
+  /** When the word came into view, until its first key. Missing when practice was not running all the time since then. */
+  const appearedAtRef = useRef<number>()
+  const firstKeyTimeRef = useRef<number>()
+  const getDictation = () => (wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined)
   const pendingRecordRef = useRef({
     word,
     createRecord: createWordRecord,
@@ -152,18 +158,22 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     wrongCount: 0,
     letterTimeArray: [] as number[],
     letterMistake: {} as WordState['letterMistake'],
+    dictation: undefined as IWordRecord['dictation'],
+    firstKeyTime: undefined as number | undefined,
     saved: false,
     draft: undefined as WordDraft | undefined,
   })
   /** The mistakes in a word that is not finished. */
   const createPendingRecord = useCallback(() => {
-    const { word, saved, createRecord, wrongCount, letterTimeArray, letterMistake } = pendingRecordRef.current
+    const { word, saved, createRecord, wrongCount, letterTimeArray, letterMistake, dictation, firstKeyTime } = pendingRecordRef.current
     if (saved || wrongCount <= 0) return undefined
     return createRecord({
       word: word.name,
       wrongCount,
       letterTimeArray: letterTimeArray.slice(),
       letterMistake: structuredClone(letterMistake),
+      dictation,
+      firstKeyTime,
     })
   }, [])
   const savePendingRecord = useCallback(() => {
@@ -209,6 +219,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         wrongCount: 0,
         letterTimeArray: [],
         letterMistake: {},
+        dictation: undefined,
+        firstKeyTime: undefined,
         saved: false,
         draft: undefined,
       }
@@ -222,6 +234,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       wrongCount: wordState.wrongCount,
       letterTimeArray: wordState.letterTimeArray,
       letterMistake: wordState.letterMistake,
+      dictation: getDictation(),
+      firstKeyTime: firstKeyTimeRef.current,
       saved: pending.saved,
       draft: pending.draft,
     }
@@ -442,14 +456,21 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     }
   }, [word, isHoveringWord, isShowAnswerOnHover, wordDictationConfig.isOpen, isTyping, wordState.isFinished])
 
-  // A word that was on show at first was not typed from memory, even when dictation is on at its end.
-  const wasShownRef = useRef(false)
   useLayoutEffect(() => {
     wasShownRef.current = false
   }, [word])
   useLayoutEffect(() => {
     if (!wordDictationConfig.isOpen && isTyping && !wordState.isFinished) wasShownRef.current = true
   }, [word, wordDictationConfig.isOpen, isTyping, wordState.isFinished])
+
+  useLayoutEffect(() => {
+    appearedAtRef.current = isTyping ? performance.now() : undefined
+    firstKeyTimeRef.current = undefined
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [word])
+  useLayoutEffect(() => {
+    if (!isTyping) appearedAtRef.current = undefined
+  }, [isTyping])
 
   // The time of a pause is not typing time.
   const pausedAtRef = useRef<number>()
@@ -516,6 +537,11 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
      */
     if (wordState.hasWrong || inputLength === 0 || wordState.displayWord.length === 0) {
       return
+    }
+
+    if (appearedAtRef.current !== undefined) {
+      firstKeyTimeRef.current = Math.round(performance.now() - appearedAtRef.current)
+      appearedAtRef.current = undefined
     }
 
     const inputChar = wordState.inputWord[inputLength - 1]
@@ -640,7 +666,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           letterTimeArray: wordState.letterTimeArray,
           letterMistake: wordState.letterMistake,
           isPeeked,
-          dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
+          dictation: getDictation(),
+          firstKeyTime: firstKeyTimeRef.current,
         }),
         pending.draft ?? createWordDraft(),
         pending.practiceId,

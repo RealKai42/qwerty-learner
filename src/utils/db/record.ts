@@ -24,6 +24,8 @@ export interface IWordRecord {
   isPeeked?: boolean
   // 默写的方式，看着单词输入时没有。和 isPeeked 一样没有索引
   dictation?: WordDictationType
+  // 从单词出现到按下第一个字母（不论对错）的时间，单位为 ms。单词出现时还没开始练习，或者按键之前暂停过，就没有。没有索引
+  firstKeyTime?: number
   // 第一次打错的时间，单位为 ms，没打错时没有。打错后就存下记录，打完时再改，靠它认出是同一次。没有索引
   startedAt?: number
 }
@@ -52,6 +54,7 @@ export class WordRecord implements IWordRecord {
   mistakes: LetterMistakes
   isPeeked?: boolean
   dictation?: WordDictationType
+  firstKeyTime?: number
 
   constructor(word: string, dict: string, chapter: number | null, timing: number[], wrongCount: number, mistakes: LetterMistakes) {
     this.word = word
