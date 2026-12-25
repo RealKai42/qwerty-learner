@@ -4,6 +4,7 @@ import {
   backupsIn,
   clearBrowser,
   dialogTitle,
+  earlierIn,
   finishChapter,
   meta,
   mistakes,
@@ -410,6 +411,80 @@ test('new practice does not hide records that were lost', async ({ page }) => {
   await expect.poll(() => sizesOf(page)).toEqual([300, 303])
 })
 
+test('older records that were merged in while the folder waits do not hide a loss', async ({ page }) => {
+  await connected(page, 300)
+  const [{ backup }] = await backupsIn(page)
+  const old = await readData(page)
+  await page.evaluate(() => Object.assign((window as never as { __folder: object }).__folder, { permission: 'prompt' }))
+  await stubPicker(page, { permission: 'prompt' })
+  const other = structuredClone(backup) as BackupFile
+  const table = other.data.data.find(({ tableName }) => tableName === 'wordRecords')
+  if (table) table.rows = Array.from({ length: 200 }, (_, i) => ({ ...wordRecord(`other${i}`, START - 50_000 + i), id: i + 1 })) as never
+  await openData(page)
+  await merge(page, other)
+  const merged = await readData(page)
+  expect(merged.wordRecords).toHaveLength(500)
+  // Half of the records from before the merge go.
+  const lost = new Set(old.wordRecords.slice(0, 150).map(({ word }) => word))
+  await writeData(page, { wordRecords: merged.wordRecords.filter(({ word }) => !lost.has(word)) })
+  await openData(page)
+  await page.getByRole('button', { name: '继续自动保存' }).click()
+  await expect.poll(() => sizesOf(page)).toEqual([300, 350])
+})
+
+test('the file from before is kept as an earlier version, one of a week ago and one of a month ago', async ({ page }) => {
+  await connected(page, 250)
+  expect(await earlierIn(page)).toHaveLength(0)
+  const earlier = async () => (await earlierIn(page)).map(({ name, backup }) => `${name.match(/earlier\d/)?.[0]} ${wordsIn(backup)}`)
+
+  // The first time the file is replaced, what it had stays beside it. After that not every time.
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([252])
+  expect(await earlier()).toEqual(['earlier1 250'])
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([254])
+  expect(await earlier()).toEqual(['earlier1 250'])
+
+  // More than a week later: the file moves on to the first place, and what was there to the second.
+  await page.clock.install({ time: Date.now() + 8 * DAY })
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([256])
+  expect(await earlier()).toEqual(['earlier1 254', 'earlier2 250'])
+
+  // The second place keeps its content for a month.
+  await page.clock.install({ time: Date.now() + 16 * DAY })
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([258])
+  expect(await earlier()).toEqual(['earlier1 256', 'earlier2 250'])
+  await page.clock.install({ time: Date.now() + 40 * DAY })
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([260])
+  expect(await earlier()).toEqual(['earlier1 258', 'earlier2 256'])
+})
+
+test('even when the site is wrong about what the file has, the earlier version still has it', async ({ page }) => {
+  await connected(page, 300)
+  const old = await readData(page)
+  // A loss that nothing notices: the site believes that the file was empty.
+  await page.evaluate(() => {
+    const meta = JSON.parse(localStorage.getItem('backupFolder') as string)
+    localStorage.setItem('backupFolder', JSON.stringify({ ...meta, savedCounts: undefined, savedEnds: undefined }))
+  })
+  await writeData(page, { wordRecords: old.wordRecords.slice(150) })
+  await expect.poll(() => sizesOf(page)).toEqual([150])
+  expect((await earlierIn(page)).map(({ backup }) => wordsIn(backup))).toEqual([300])
+
+  // A cleared browser gets all of them back from the folder, which counts as one backup.
+  await clearBrowser(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: '找回练习记录' }).click()
+  const dialog = autoSaveDialog(page)
+  await dialog.getByRole('button', { name: '选择文件夹' }).click()
+  await expect(dialog.getByText(`「${FOLDER}」里有 1 份以前保存的记录`)).toBeVisible()
+  await dialog.getByRole('button', { name: '合并并自动保存' }).click()
+  await expect(dialog.getByText('已合并，多了 300 条记录。')).toBeVisible()
+})
+
 test('a profile of the browser that went back to an earlier state does not overwrite the file', async ({ page }) => {
   await connected(page, 120)
   const oldMeta = await page.evaluate(() => localStorage.getItem('backupFolder'))
@@ -534,7 +609,7 @@ test('a write that hangs is given up, and the other tabs save', async ({ page, c
   await page.clock.fastForward(61_000)
   await expect.poll(() => sizesOf(second)).toEqual([254])
   expect((await meta(second)).failures).toBe(0)
-  expect((await readFolder(second)).map(({ name }) => name)).toHaveLength(2)
+  expect((await readFolder(second)).map(({ name }) => name)).toHaveLength(3)
 })
 
 test('one tab writes at a time', async ({ page, context }) => {
@@ -589,8 +664,8 @@ test('two tabs write one file with everything', async ({ page, context }) => {
   const total = (await readData(page)).wordRecords.length
   expect(total).toBe(254)
   await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => wordsIn(backup))).toEqual([total])
-  // No temporary file is left.
-  expect((await readFolder(page)).map(({ name }) => name)).toHaveLength(2)
+  // No temporary file is left: the file, its earlier version and the note.
+  expect((await readFolder(page)).map(({ name }) => name)).toHaveLength(3)
 })
 
 test('another tab learns that the folder was chosen and left', async ({ page, context }) => {

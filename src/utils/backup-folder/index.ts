@@ -180,26 +180,29 @@ const toId = (value: unknown) => (typeof value === 'number' ? value : undefined)
  * mistake is made and changed when the word is done.
  */
 async function describeRecords(): Promise<{ description: string; counts: RecordCounts; ends: SavedEnds; isEmpty: boolean }> {
-  const [words, lastWord, chapters, lastChapters, reviews, sentences, articles, texts, articlePlaces, savedWords, knownWords, places] =
-    await Promise.all([
-      db.wordRecords.count(),
-      db.wordRecords.toCollection().last(),
-      db.chapterRecords.count(),
-      db.chapterRecords.toCollection().reverse().limit(1).primaryKeys(),
-      db.reviewRecords.count(),
-      sentenceDB.records.count().catch(() => 0),
-      articleDB.records.count().catch(() => 0),
-      articleDB.texts.count().catch(() => 0),
-      articleDB.progress.toArray().catch(() => []),
-      wordBookDB.words.count().catch(() => 0),
-      knownWordsDB.words.count().catch(() => 0),
-      readPlaces().catch(() => ({})),
-    ])
+  // The ids first, and the numbers up to them: a word that is saved in between must not be counted without its id.
+  const [lastWord, lastChapters] = await Promise.all([
+    db.wordRecords.toCollection().last(),
+    db.chapterRecords.toCollection().reverse().limit(1).primaryKeys(),
+  ])
+  const ends = { words: toId((lastWord as { id?: unknown } | undefined)?.id), chapters: toId(lastChapters[0]) }
+  const [words, chapters, reviews, sentences, articles, texts, articlePlaces, savedWords, knownWords, places] = await Promise.all([
+    countUpTo(db.wordRecords, ends.words),
+    countUpTo(db.chapterRecords, ends.chapters),
+    db.reviewRecords.count(),
+    sentenceDB.records.count().catch(() => 0),
+    articleDB.records.count().catch(() => 0),
+    articleDB.texts.count().catch(() => 0),
+    articleDB.progress.toArray().catch(() => []),
+    wordBookDB.words.count().catch(() => 0),
+    knownWordsDB.words.count().catch(() => 0),
+    readPlaces().catch(() => ({})),
+  ])
   const changing = [lastWord, articlePlaces, places, readSettings()].map((value) => hash(JSON.stringify(value) ?? ''))
   return {
     description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ...changing].join(','),
     counts: { words, chapters, sentences, articles },
-    ends: { words: toId((lastWord as { id?: unknown } | undefined)?.id), chapters: toId(lastChapters[0]) },
+    ends,
     isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords === 0,
   }
 }
@@ -277,9 +280,10 @@ async function save() {
     // A file without anything is of no use.
     if (isEmpty && meta.saved === undefined) return showMeta('on')
 
-    // Records do not get fewer by themselves. Fewer of them than the file has, and fewer than the user has left when
-    // taking some away, means that something went wrong here: the file from before stays, and a new one begins.
-    // Of the words and the chapters only the ones that the file has are counted, so that new practice can't hide a loss.
+    // Records do not get fewer by themselves. Fewer of them than the file has, or than there were when the user last
+    // took some away or merged some in, means that something went wrong here: the file from before stays, and a new
+    // one begins. Of the words and the chapters only the ones up to the last ids in the file are counted, so that new
+    // practice can't hide a loss.
     const floors = readFloors()
     const { savedCounts, savedEnds } = meta
     const [oldWords, oldChapters] = await Promise.all([
@@ -287,9 +291,7 @@ async function save() {
       countUpTo(db.chapterRecords, savedEnds?.chapters),
     ])
     const left: RecordCounts = { ...counts, words: oldWords, chapters: oldChapters }
-    const isShrunk =
-      savedCounts !== undefined &&
-      RECORD_KINDS.some((kind) => left[kind] < (savedCounts[kind] ?? 0) && left[kind] < (floors[kind] ?? Infinity))
+    const isShrunk = savedCounts !== undefined && RECORD_KINDS.some((kind) => left[kind] < (floors[kind] ?? savedCounts[kind] ?? 0))
 
     setState({ isSaving: true })
     const start = Date.now()
@@ -301,6 +303,7 @@ async function save() {
       mark: isShrunk ? undefined : meta.mark,
       spareId: isShrunk ? createFileId() : spareId,
       databaseName: db.name,
+      now: Date.now(),
       extras,
     })
     const savedAt = Date.now()

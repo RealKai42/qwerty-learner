@@ -156,6 +156,7 @@ export async function addMissingSentences(records: ISentenceRecord[]): Promise<s
   return sentenceDB.transaction('rw', sentenceDB.records, async () => {
     const missing = await findMissingSentences(records)
     await sentenceDB.records.bulkAdd(missing)
+    if (missing.length > 0) noteRemaining({ sentences: await sentenceDB.records.count() })
     return missing.map(({ id }) => id)
   })
 }

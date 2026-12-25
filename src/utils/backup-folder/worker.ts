@@ -1,5 +1,5 @@
 import type { SaveRequest, SaveResponse } from './files'
-import { getFileName } from './files'
+import { EARLIER_AGES, getEarlierName, getFileName } from './files'
 import Dexie from 'dexie'
 
 /**
@@ -30,7 +30,41 @@ async function readMarkOf(folder: FileSystemDirectoryHandle, fileName: string): 
   }
 }
 
-async function save({ folder, fileId, mark, spareId, databaseName, extras }: SaveRequest) {
+async function findFile(folder: FileSystemDirectoryHandle, fileName: string): Promise<File | undefined> {
+  try {
+    return await (await folder.getFileHandle(fileName)).getFile()
+  } catch (error) {
+    if ((error as Partial<DOMException>).name === 'NotFoundError') return undefined
+    throw error
+  }
+}
+
+async function copyFile(folder: FileSystemDirectoryHandle, from: File, toName: string) {
+  const writable = await (await folder.getFileHandle(toName, { create: true })).createWritable()
+  try {
+    await from.stream().pipeTo(writable)
+  } catch (error) {
+    await writable.abort().catch(() => undefined)
+    throw error
+  }
+  showLife()
+}
+
+/** Keeps the file that is about to be replaced, when the earlier versions are old enough to move on. */
+async function keepEarlier(folder: FileSystemDirectoryHandle, fileId: string, now: number) {
+  const current = await findFile(folder, getFileName(fileId))
+  if (!current || current.size === 0) return
+  const isDue = (file: File | undefined, number: 1 | 2) => !file || Math.abs(now - file.lastModified) >= EARLIER_AGES[number]
+  const first = await findFile(folder, getEarlierName(fileId, 1))
+  if (!isDue(first, 1)) return
+  // The older one first, so that its content is never in the folder less than once.
+  if (first && first.size > 0 && isDue(await findFile(folder, getEarlierName(fileId, 2)), 2)) {
+    await copyFile(folder, first, getEarlierName(fileId, 2))
+  }
+  await copyFile(folder, current, getEarlierName(fileId, 1))
+}
+
+async function save({ folder, fileId, mark, spareId, databaseName, extras, now }: SaveRequest) {
   showLife()
   // The library expects a global `regeneratorRuntime`, which no browser has.
   await import('regenerator-runtime/runtime')
@@ -58,6 +92,9 @@ async function save({ folder, fileId, mark, spareId, databaseName, extras }: Sav
     // this browser does not have, so it stays, and a new one begins.
     const current = await readMarkOf(folder, getFileName(fileId))
     const id = current === undefined || current === mark ? fileId : spareId
+
+    // A failure here stops the write: the file is not replaced without a copy of it.
+    if (id === fileId) await keepEarlier(folder, fileId, now)
 
     const file = await folder.getFileHandle(getFileName(id), { create: true })
     const writable = await file.createWritable()

@@ -1,5 +1,6 @@
 import type { BackupMerge } from './useBackupMerge'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { isEarlierName } from '@/utils/backup-folder/files'
 import type { MergePreview } from '@/utils/db/data-export'
 import * as Progress from '@radix-ui/react-progress'
 import { useTranslation } from 'react-i18next'
@@ -16,6 +17,9 @@ type Props = {
 }
 
 /** The question before a merge, its progress, and the result with a way back. */
+/** The earlier versions that the site keeps beside a file do not count as backups of their own. */
+const countFiles = (backups: { fileName: string }[]) => backups.filter(({ fileName }) => !isEarlierName(fileName)).length || backups.length
+
 export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, onUndo }: Props) {
   const { t, i18n } = useTranslation()
   const { pending, setPending, progress, lastMerge } = merge
@@ -29,7 +33,7 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
           <p className="text-[15px] font-medium text-gray-900 dark:text-gray-100">{t('settings.data.confirm')}</p>
           <p className="mt-0.5 break-words text-[13px] text-gray-500 dark:text-gray-400">
             {pending.folder
-              ? t('autoSave.foundInFolder', { folder: pending.source, count: pending.backups.length })
+              ? t('autoSave.foundInFolder', { folder: pending.source, count: countFiles(pending.backups) })
               : newest
               ? t('settings.data.confirmFile', {
                   file: pending.source,

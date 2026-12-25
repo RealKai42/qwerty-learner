@@ -6,14 +6,22 @@ export const isBackupFileName = (name: string) => BACKUP_NAME.test(name)
 /** Each browser writes a file of its own, so that no two of them ever overwrite each other. */
 export const getFileName = (fileId: string) => `Qwerty-Learner-AutoSave-${fileId}.gz`
 
+/**
+ * Before the file is replaced, it is kept as an earlier version: one from about a week ago, and one from about a
+ * month ago. Whatever goes wrong in the browser without being noticed, the folder never holds only the newest state.
+ */
+export const getEarlierName = (fileId: string, number: 1 | 2) => `Qwerty-Learner-AutoSave-${fileId}-earlier${number}.gz`
+export const isEarlierName = (name: string) => /^Qwerty-Learner-AutoSave-.+-earlier[12]\.gz$/i.test(name)
+export const EARLIER_AGES = { 1: 7 * 86_400_000, 2: 30 * 86_400_000 }
+
 export const NOTE_NAME = '这是什么 - README.txt'
 export const NOTE = `这个文件夹里是 Qwerty Learner 自动保存的练习记录。
 
-请不要删除或改名这些 .gz 文件。清空浏览器、重装浏览器或换电脑之后，
+请不要删除或改名这些 .gz 文件。名字里带 earlier 的是早些时候的版本，留作保险。清空浏览器、重装浏览器或换电脑之后，
 打开 Qwerty Learner，在「设置 - 数据」里选「从文件夹找回」，再选中这个文件夹，记录就都回来了。
 
 This folder holds your practice records, saved by Qwerty Learner.
-Please keep the .gz files. To get the records back in a new browser, open Qwerty Learner,
+Please keep the .gz files. The ones with "earlier" in the name are older versions, kept to be safe. To get the records back in a new browser, open Qwerty Learner,
 go to Settings - Data, choose "Restore from a folder", and select this folder.
 `
 
@@ -25,6 +33,8 @@ export type SaveRequest = {
   /** For a new file, when the one in the folder is not the one that was written last. */
   spareId: string
   databaseName: string
+  /** The time of the page, to tell the age of the earlier versions. */
+  now: number
   /** The fields of the backup beside the records, as JSON without the braces. */
   extras: string
 }

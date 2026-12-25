@@ -4,8 +4,8 @@ import type { Table } from 'dexie'
 /**
  * The file in the folder is never replaced by one with fewer records, because records do not get fewer by themselves.
  * Words and chapters get rising ids, so only the ones up to the last id in the file are counted: new practice does
- * not make up for a loss. The few places where the user takes records away say here how many are left afterwards,
- * and only down to that number the file may shrink.
+ * not make up for a loss. The few places where the user takes records away, or brings older ones in, say here how
+ * many there are afterwards, and from then on that is the number that must still be there.
  */
 export const RECORD_KINDS = ['words', 'chapters', 'sentences', 'articles'] as const
 export type RecordKind = (typeof RECORD_KINDS)[number]
@@ -42,7 +42,7 @@ export function readFloors(): RecordFloors {
   return floors
 }
 
-/** The user has taken records away, and this many are left. */
+/** The user has taken records away or merged older ones in, and this many are there now. */
 export function noteRemaining(counts: RecordFloors) {
   // Without a folder, nobody would ever read it.
   if (safeStorage.getItem(META_KEY) === null) return

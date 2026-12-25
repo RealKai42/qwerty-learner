@@ -288,6 +288,7 @@ export function useDeleteMistakes() {
           await db.wordRecords.add({ ...record, id } as SavedRecord)
           restoredIds.add(id)
         }
+        noteRemaining({ words: await countUpTo(db.wordRecords, readSavedEnds().words) })
       }),
     [],
   )

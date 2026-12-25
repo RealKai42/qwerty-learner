@@ -67,7 +67,13 @@ export const readFolder = (page: Page, name = FOLDER): Promise<FolderFile[]> =>
     return files.sort((a, b) => (a.name < b.name ? -1 : 1))
   }, name)
 
-export const backupsIn = async (page: Page, name = FOLDER) => (await readFolder(page, name)).filter(({ backup }) => backup)
+const isEarlier = ({ name }: FolderFile) => /-earlier\d\.gz$/.test(name)
+/** The backups in a folder, without the earlier versions that the site keeps beside its file. */
+export const backupsIn = async (page: Page, name = FOLDER) =>
+  (await readFolder(page, name)).filter((file) => file.backup && !isEarlier(file))
+/** The earlier versions, the one of about a week ago first. */
+export const earlierIn = async (page: Page, name = FOLDER) =>
+  (await readFolder(page, name)).filter((file) => file.backup && isEarlier(file))
 
 /** Puts a file into a folder, as if it had been there before. */
 export const writeFile = (page: Page, fileName: string, backup: unknown, name = FOLDER) =>

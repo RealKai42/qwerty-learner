@@ -166,7 +166,7 @@ export const toNewIds = (ids: unknown, wordIds: MergedRecords['wordIds']): numbe
 
 /** Adds what is only in the backup, in one transaction. The current records are never changed. */
 export async function mergeRecords(backup: BackupRecords, onProgress: (progress: number) => void): Promise<MergedRecords> {
-  return db.transaction('rw', db.tables, async () => {
+  const merged = await db.transaction('rw', db.tables, async () => {
     const addedIds: MergedRecords['addedIds'] = { wordRecords: [], chapterRecords: [], reviewRecords: [] }
     let wordIds: MergedRecords['wordIds'] = new Map()
 
@@ -195,15 +195,21 @@ export async function mergeRecords(backup: BackupRecords, onProgress: (progress:
     }
     return { addedIds, wordIds }
   })
+  await noteCounts()
+  return merged
+}
+
+/** Older records have come in or gone out by the choice of the user: the backup folder counts from here. */
+async function noteCounts() {
+  const ends = readSavedEnds()
+  const [words, chapters] = await Promise.all([countUpTo(db.wordRecords, ends.words), countUpTo(db.chapterRecords, ends.chapters)])
+  noteRemaining({ words, chapters })
 }
 
 /** Takes the records of a merge away again. Practice since then stays. */
 export async function removeRecords(addedIds: MergedRecords['addedIds']) {
-  const left = await db.transaction('rw', db.tables, async () => {
+  await db.transaction('rw', db.tables, async () => {
     for (const name of TABLE_NAMES) await db[name].bulkDelete(addedIds[name])
-    const ends = readSavedEnds()
-    const [words, chapters] = await Promise.all([countUpTo(db.wordRecords, ends.words), countUpTo(db.chapterRecords, ends.chapters)])
-    return { words, chapters }
   })
-  noteRemaining(left)
+  await noteCounts()
 }

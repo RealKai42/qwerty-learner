@@ -419,6 +419,7 @@ export async function addMissingArticles(backup: ArticleBackup) {
       await articleDB.progress.put(merged)
       places.push({ old, merged })
     }
+    if (records.length > 0) noteRemaining({ articles: await articleDB.records.count() })
     return { texts, records, places }
   })
   notify()
