@@ -41,7 +41,7 @@ export type ExportProgress = {
 }
 
 /** Where the user is in each dictionary, for a backup. */
-async function readPlaces() {
+export async function readPlaces() {
   const { current, places } = getDefaultStore().get(getBackupPlacesAtom)
   if (!current) return { places }
   // The time of the last practice, not of the backup. Otherwise the backup of a computer that was not used for months

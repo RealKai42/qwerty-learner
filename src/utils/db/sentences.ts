@@ -1,5 +1,6 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
+import { noteRemoved } from '@/utils/backup-folder/removed'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -161,5 +162,10 @@ export async function addMissingSentences(records: ISentenceRecord[]): Promise<s
 
 /** Takes the records away again. A second time changes nothing. */
 export async function removeSentences(ids: string[]) {
-  await sentenceDB.records.bulkDelete(ids)
+  const count = await sentenceDB.transaction('rw', sentenceDB.records, async () => {
+    const before = await sentenceDB.records.count()
+    await sentenceDB.records.bulkDelete(ids)
+    return before - (await sentenceDB.records.count())
+  })
+  noteRemoved({ sentences: count })
 }

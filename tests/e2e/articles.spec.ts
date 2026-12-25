@@ -1,3 +1,4 @@
+import { FOLDER, autoSaveDialog, backupsIn, clearBrowser, stubPicker } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
 import { closeData, merge, openData, openDevice, saveBackup, undoButton } from './backup-helpers'
 import type { Page } from './setup'
@@ -812,6 +813,52 @@ test.describe('what is saved', () => {
     await openArticle(page)
     await type(page, FOX.slice(2))
     await expect(results(page)).toContainText(/8句/)
+  })
+
+  test('the folder keeps the articles, and brings them back to a cleared browser', async ({ page, browserName }) => {
+    test.skip(browserName !== 'chromium', 'Saving to a folder is in the browsers with the engine of Chrome only.')
+    await stubPicker(page)
+    await open(page)
+    await startPasted(page)
+    await type(page, ['One day the sun came out.'])
+    await backToList(page)
+    await openArticle(page)
+    await type(page, FOX.slice(0, 3))
+    // Without a single word practiced, the articles alone are saved.
+    await page.goto('/')
+    await openData(page)
+    await page.getByRole('button', { name: '选择文件夹' }).click()
+    type Saved = { articles?: { texts: unknown[]; records: unknown[]; progress: unknown[] } }
+    const articlesIn = async () => ((await backupsIn(page))[0]?.backup as Saved | undefined)?.articles
+    await expect.poll(async () => (await articlesIn())?.records.length).toBe(4)
+    expect((await articlesIn())?.texts).toHaveLength(1)
+    await closeData(page)
+
+    // One more sentence follows into the file when the tab is left.
+    await page.getByRole('link', { name: '文章', exact: true }).click()
+    await openArticle(page)
+    await type(page, FOX.slice(3, 4))
+    await page.evaluate(() => {
+      Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true })
+      document.dispatchEvent(new Event('visibilitychange'))
+    })
+    await expect.poll(async () => (await articlesIn())?.records.length).toBe(5)
+
+    await clearBrowser(page)
+    await page.goto('/')
+    await page.getByRole('button', { name: '找回练习记录' }).click()
+    const dialog = autoSaveDialog(page)
+    await dialog.getByRole('button', { name: '选择文件夹' }).click()
+    await expect(dialog.getByText(`「${FOLDER}」里有 1 份以前保存的记录`)).toBeVisible()
+    await expect(dialog.getByText('多 1 篇自己贴的文章。')).toBeVisible()
+    await dialog.getByRole('button', { name: '合并并自动保存' }).click()
+    await expect(dialog.getByText('多了 1 篇自己贴的文章。')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await page.getByRole('link', { name: '文章', exact: true }).click()
+    await expect(place(page, '狐狸和葡萄')).toHaveText('第 5 / 8 句')
+    await expect(own(page)).toContainText('第 2 / 4 句')
+    // The new file of this browser has them too, and the old one is as it was.
+    await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => (backup as Saved).articles?.records.length)).toEqual([5, 5])
   })
 
   test('a backup brings the articles to another computer, and the merge can be undone', async ({ page, browser }) => {

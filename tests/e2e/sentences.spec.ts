@@ -1028,7 +1028,7 @@ test.describe('backup', () => {
       const download = page.waitForEvent('download')
       await page.getByRole('button', { name: '开启' }).click()
       await download
-      await expect(page.getByText('已开启。第一份在浏览器的下载里，以后每周最多一份。')).toBeVisible()
+      await expect(page.getByText('已开启，以后每周最多一份。请到「下载」里确认第一份已经在了。')).toBeVisible()
       expect(await page.evaluate(() => JSON.parse(localStorage.getItem('backupInfo') ?? '{}'))).toMatchObject({
         backupCount: 200,
         isAutoDownload: true,

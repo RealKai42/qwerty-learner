@@ -1,8 +1,12 @@
 import type { SaveRequest, SaveResponse } from './files'
-import { NOTE, NOTE_NAME, getFileName, isBackupFileName } from './files'
+import { NOTE, NOTE_NAME, isBackupFileName } from './files'
+import type { RecordCounts } from './removed'
+import { RECORD_KINDS, forgetRemoved, readRemoved } from './removed'
+import { readSettings } from '@/store/backupStateAtom'
 import { db } from '@/utils/db'
+import { articleDB } from '@/utils/db/articles'
 import type { Backup } from '@/utils/db/data-export'
-import { readBackup, readBackupExtras } from '@/utils/db/data-export'
+import { readBackup, readBackupExtras, readPlaces } from '@/utils/db/data-export'
 import { knownWordsDB } from '@/utils/db/known-words'
 import { sentenceDB } from '@/utils/db/sentences'
 import { wordBookDB } from '@/utils/db/word-book'
@@ -38,19 +42,24 @@ type Meta = {
   savedAt?: number
   /** What the file has, to see whether there is anything new. */
   saved?: string
-  savedWords?: number
+  /** How many records the file has. A browser with fewer of them has lost some, and must not replace the file. */
+  savedCounts?: RecordCounts
+  /** What the file had at its end after the last write, to know it again. */
+  mark?: string
   failures?: number
 }
 
 const META_KEY = 'backupFolder'
 const FOLDER_KEY = 'folder'
 const LOCK_NAME = 'qwerty-backup-folder'
-/** A file is not replaced by one with far fewer records. */
-const MIN_WORDS_TO_KEEP = 100
+const META_COPY_KEY = 'meta'
+/** A write that gives no sign of life for this long has hung, for example on a folder of a network drive. */
+const WORKER_TIMEOUT = 60_000
 const MAX_FAILURES = 3
 
 class FolderDB extends Dexie {
-  folders!: Table<FileSystemDirectoryHandle, string>
+  /** The folder, and beside it a copy of what the storage knows, for when only the storage is cleared. */
+  folders!: Table<FileSystemDirectoryHandle | Meta, string>
 
   constructor() {
     super('BackupFolderDB')
@@ -71,6 +80,25 @@ function readMeta(): Meta | undefined {
 function writeMeta(meta: Meta | undefined) {
   if (meta) safeStorage.setItem(META_KEY, JSON.stringify(meta))
   else safeStorage.removeItem(META_KEY)
+  const copy: Promise<unknown> = meta ? folderDB.folders.put(meta, META_COPY_KEY) : folderDB.folders.delete(META_COPY_KEY)
+  copy.catch((error) => console.error('Failed to keep the state of the backup folder:', error))
+}
+
+const isMeta = (value: unknown): value is Meta =>
+  typeof (value as Meta | undefined)?.fileId === 'string' && typeof (value as Meta).folderName === 'string'
+
+/**
+ * The storage can be cleared while the databases stay, for example by a cleaning tool. The folder is still chosen
+ * then, and saving must not stop without a word.
+ */
+async function restoreMeta() {
+  if (readMeta()) return
+  try {
+    const [folder, copy] = await folderDB.folders.bulkGet([FOLDER_KEY, META_COPY_KEY])
+    if (folder && isMeta(copy) && !readMeta()) safeStorage.setItem(META_KEY, JSON.stringify(copy))
+  } catch (error) {
+    console.error('Failed to read the state of the backup folder:', error)
+  }
 }
 
 const createFileId = () => Array.from(crypto.getRandomValues(new Uint8Array(4)), (part) => (part % 36).toString(36)).join('')
@@ -93,7 +121,7 @@ function showMeta(status?: FolderStatus) {
 }
 
 async function readFolder(): Promise<FileSystemDirectoryHandle | undefined> {
-  return readMeta() ? folderDB.folders.get(FOLDER_KEY) : undefined
+  return readMeta() ? (folderDB.folders.get(FOLDER_KEY) as Promise<FileSystemDirectoryHandle | undefined>) : undefined
 }
 
 let isWatching = false
@@ -104,7 +132,12 @@ export async function initFolderBackup() {
   isWatching = true
   // Another tab has chosen or left a folder, or has saved.
   window.addEventListener('storage', ({ key }) => key === META_KEY && checkFolder())
-  document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && isDue && saveToFolder())
+  // Leaving is the last moment that is sure to come. Whether there is anything new is looked up, which costs little.
+  document.addEventListener(
+    'visibilitychange',
+    () => document.visibilityState === 'hidden' && store.get(stateAtom).status === 'on' && saveToFolder(),
+  )
+  await restoreMeta()
   // What was practiced while the site could not write goes to the file now.
   if ((await checkFolder()) === 'on') requestSave(0)
 }
@@ -131,30 +164,63 @@ async function checkFolder(): Promise<FolderStatus | undefined> {
   }
 }
 
-/** A plain statement of what there is to save. Settings alone do not count: they go along with the next record. */
-async function describeRecords(): Promise<{ description: string; words: number }> {
-  const [words, lastWord, chapters, reviews, sentences, savedWords, knownWords] = await Promise.all([
-    db.wordRecords.count(),
-    db.wordRecords.toCollection().reverse().limit(1).primaryKeys(),
-    db.chapterRecords.count(),
-    db.reviewRecords.count(),
-    sentenceDB.records.count().catch(() => 0),
-    wordBookDB.words.count().catch(() => 0),
-    knownWordsDB.words.count().catch(() => 0),
-  ])
-  return { description: [words, lastWord[0] ?? 0, chapters, reviews, sentences, savedWords, knownWords].join(','), words }
+/** A short number for a text, to see whether it has changed. */
+function hash(text: string): string {
+  let value = 5381
+  for (let i = 0; i < text.length; i++) value = ((value * 33) ^ text.charCodeAt(i)) >>> 0
+  return value.toString(36)
 }
 
-function runWorker(request: SaveRequest): Promise<number> {
+/**
+ * A plain statement of what there is to save. The last word is in it as a whole, because it is written when the first
+ * mistake is made and changed when the word is done.
+ */
+async function describeRecords(): Promise<{ description: string; counts: RecordCounts; isEmpty: boolean }> {
+  const [words, lastWord, chapters, reviews, sentences, articles, texts, articlePlaces, savedWords, knownWords, places] = await Promise.all(
+    [
+      db.wordRecords.count(),
+      db.wordRecords.toCollection().last(),
+      db.chapterRecords.count(),
+      db.reviewRecords.count(),
+      sentenceDB.records.count().catch(() => 0),
+      articleDB.records.count().catch(() => 0),
+      articleDB.texts.count().catch(() => 0),
+      articleDB.progress.toArray().catch(() => []),
+      wordBookDB.words.count().catch(() => 0),
+      knownWordsDB.words.count().catch(() => 0),
+      readPlaces().catch(() => ({})),
+    ],
+  )
+  const changing = [lastWord, articlePlaces, places, readSettings()].map((value) => hash(JSON.stringify(value) ?? ''))
+  return {
+    description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ...changing].join(','),
+    counts: { words, chapters, sentences, articles },
+    isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords === 0,
+  }
+}
+
+type Saved = Extract<SaveResponse, { fileId: string }>
+
+function runWorker(request: SaveRequest): Promise<Saved> {
   return new Promise((resolve, reject) => {
     const worker = new Worker(new URL('./worker.ts', import.meta.url), { type: 'module' })
+    let timeout: number | undefined
     const finish = (settle: () => void) => {
+      window.clearTimeout(timeout)
       worker.terminate()
       settle()
     }
-    worker.onmessage = ({ data }: MessageEvent<SaveResponse>) =>
-      finish(() => ('size' in data ? resolve(data.size) : reject(new DOMException(data.message, data.error))))
+    // Without this, a write that hangs would keep the other tabs from saving as well, and nobody would know.
+    const wait = () => {
+      window.clearTimeout(timeout)
+      timeout = window.setTimeout(() => finish(() => reject(new DOMException('The write gives no answer', 'TimeoutError'))), WORKER_TIMEOUT)
+    }
+    worker.onmessage = ({ data }: MessageEvent<SaveResponse>) => {
+      if ('isAlive' in data) return wait()
+      finish(() => ('fileId' in data ? resolve(data) : reject(new DOMException(data.message, data.error))))
+    }
     worker.onerror = (event) => finish(() => reject(new Error(event.message || 'The worker failed')))
+    wait()
     worker.postMessage(request)
   })
 }
@@ -197,27 +263,41 @@ async function save() {
   const meta = readMeta()
   if (!meta) return showMeta()
   try {
-    const folder = await folderDB.folders.get(FOLDER_KEY)
+    const folder = (await folderDB.folders.get(FOLDER_KEY)) as FileSystemDirectoryHandle | undefined
     if (!folder) return
     if ((await folder.queryPermission({ mode: 'readwrite' })) !== 'granted') return showMeta('paused')
 
-    const { description, words } = await describeRecords()
+    const { description, counts, isEmpty } = await describeRecords()
     if (meta.saved === description && !meta.failures) return showMeta('on')
-    if (words === 0 && meta.saved === undefined) return showMeta('on')
+    // A file without anything is of no use.
+    if (isEmpty && meta.saved === undefined) return showMeta('on')
 
-    // Far fewer records than before: something is wrong here, so the file from before stays, and a new one begins.
-    const isShrunk = (meta.savedWords ?? 0) >= MIN_WORDS_TO_KEEP && words < (meta.savedWords ?? 0) / 2
-    const fileId = isShrunk ? createFileId() : meta.fileId
+    // Records do not get fewer by themselves. Fewer of them than the file has, beyond what the user has taken away,
+    // means that something went wrong here: the file from before stays, and a new one begins.
+    const removed = readRemoved()
+    const { savedCounts } = meta
+    const isShrunk = savedCounts !== undefined && RECORD_KINDS.some((kind) => counts[kind] < (savedCounts[kind] ?? 0) - removed[kind])
 
     setState({ isSaving: true })
     const start = Date.now()
     const extras = JSON.stringify(await readBackupExtras()).slice(1, -1)
-    await runWorker({ folder, fileName: getFileName(fileId), databaseName: db.name, extras })
+    const spareId = createFileId()
+    const saved = await runWorker({
+      folder,
+      fileId: isShrunk ? spareId : meta.fileId,
+      mark: isShrunk ? undefined : meta.mark,
+      spareId: isShrunk ? createFileId() : spareId,
+      databaseName: db.name,
+      extras,
+    })
     const savedAt = Date.now()
     lastEnd = savedAt
     lastDuration = savedAt - start
     // Another tab may have chosen another folder meanwhile.
-    if (readMeta()?.fileId === meta.fileId) writeMeta({ ...meta, fileId, savedAt, saved: description, savedWords: words, failures: 0 })
+    if (readMeta()?.fileId === meta.fileId) {
+      writeMeta({ ...meta, fileId: saved.fileId, mark: saved.mark, savedAt, saved: description, savedCounts: counts, failures: 0 })
+      forgetRemoved(removed)
+    }
     showMeta('on')
   } catch (error) {
     console.error('Failed to save to the folder:', error)
@@ -257,6 +337,7 @@ export async function connectFolder(folder: FileSystemDirectoryHandle) {
   const oldFolder = await readFolder().catch(() => undefined)
   const isSame = old !== undefined && oldFolder !== undefined && (await oldFolder.isSameEntry(folder).catch(() => false))
   await folderDB.folders.put(folder, FOLDER_KEY)
+  if (!isSame) forgetRemoved()
   writeMeta(isSame ? old : { folderName: folder.name, fileId: createFileId() })
   showMeta('on')
   await saveToFolder()
@@ -281,9 +362,11 @@ export async function resumeFolder(): Promise<boolean> {
 export async function disconnectFolder() {
   window.clearTimeout(timer)
   isDue = false
+  // The folder first: a tab that opens right now must not take the copy of the state for a storage that was cleared.
+  await folderDB.folders.bulkDelete([FOLDER_KEY, META_COPY_KEY]).catch(() => undefined)
   writeMeta(undefined)
+  forgetRemoved()
   showMeta()
-  await folderDB.folders.delete(FOLDER_KEY).catch(() => undefined)
 }
 
 export type FolderBackups = { backups: Backup[]; unreadableCount: number }

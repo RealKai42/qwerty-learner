@@ -2,6 +2,7 @@ import { backupInfoAtom } from '@/store/backupInfoAtom'
 import { folderStateAtom, initFolderBackup, isFolderSupported, requestSave } from '@/utils/backup-folder'
 import { downloadBackupIfDue } from '@/utils/backup-folder/autoDownload'
 import { db } from '@/utils/db'
+import { articleDB } from '@/utils/db/articles'
 import { knownWordsDB } from '@/utils/db/known-words'
 import { sentenceDB } from '@/utils/db/sentences'
 import { wordBookDB } from '@/utils/db/word-book'
@@ -33,6 +34,13 @@ export default function AutoSaveWatcher() {
         sentenceDB.records.count().catch(() => 0),
         wordBookDB.words.count().catch(() => 0),
         knownWordsDB.words.count().catch(() => 0),
+        articleDB.records.count().catch(() => 0),
+        articleDB.texts.count().catch(() => 0),
+        // The last word is written at its first mistake and changed when it is done.
+        db.wordRecords
+          .toCollection()
+          .last()
+          .then((record) => JSON.stringify(record)),
       ])
       return { chapters, others: others.join(',') }
     }).subscribe({

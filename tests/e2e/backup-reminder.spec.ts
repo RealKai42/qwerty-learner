@@ -76,7 +76,7 @@ test('turns the weekly backup on with the first one, and leaves the keys to the 
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: '开启' }).click()
   expect((await download).suggestedFilename()).toMatch(/\.gz$/)
-  await expect(page.getByText('已开启。第一份在浏览器的下载里，以后每周最多一份。')).toBeVisible()
+  await expect(page.getByText('已开启，以后每周最多一份。请到「下载」里确认第一份已经在了。')).toBeVisible()
   expect(JSON.parse((await readStorage(page)).backupInfo)).toMatchObject({ backupCount: 252, isAutoDownload: true })
   await page.keyboard.press('Enter')
   await page.waitForURL('**/error-book')

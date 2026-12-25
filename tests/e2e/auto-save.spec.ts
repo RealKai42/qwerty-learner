@@ -35,7 +35,7 @@ async function connected(page: Page, count = 250) {
   await seed(page, count)
   await connect(page)
   await expect(savedLabel(page).first()).toBeVisible()
-  await expect.poll(async () => (await meta(page))?.savedWords).toBe(count)
+  await expect.poll(async () => (await meta(page))?.savedCounts?.words).toBe(count)
   await closeData(page)
 }
 
@@ -311,11 +311,218 @@ test('a file that can not be written is tried again, and said after three times'
   expect((await backupsIn(page)).map(({ backup }) => wordsIn(backup))).toEqual([254])
 })
 
-test('a browser that has lost most of its records does not overwrite the file', async ({ page }) => {
-  await connected(page, 300)
-  await writeData(page, { wordRecords: mistakes(['cancel', 'explosive']) })
+test('the way back opens from the keyboard too', async ({ page }) => {
+  await stubPicker(page)
+  await page.goto('/')
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  const link = page.getByRole('button', { name: '找回练习记录' })
+  for (let i = 0; i < 40 && !(await link.evaluate((button) => button === document.activeElement)); i++) await page.keyboard.press('Tab')
+  await expect(link).toBeFocused()
+  for (const key of ['Enter', 'Space']) {
+    await page.keyboard.press(key)
+    await expect(dialogTitle(page)).toHaveText('找回练习记录')
+    await page.keyboard.press('Escape')
+    await expect(dialogTitle(page)).toBeHidden()
+    // The practice has not begun, and the line is still there.
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    await expect(link).toBeFocused()
+  }
+})
+
+const sizesOf = async (page: Page) => (await backupsIn(page)).map(({ backup }) => wordsIn(backup)).sort((a, b) => a - b)
+/** Leaving the tab saves at once, without the wait after a change. */
+const leaveTab = (page: Page) =>
+  page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true })
+    document.dispatchEvent(new Event('visibilitychange'))
+    Object.defineProperty(document, 'visibilityState', { value: 'visible', configurable: true })
+  })
+
+for (const [from, to] of [
+  [60, 2],
+  [300, 165],
+  [250, 249],
+]) {
+  test(`a browser that has lost records, ${from} to ${to}, does not overwrite the file`, async ({ page }) => {
+    await connected(page, from)
+    const old = await readData(page)
+    // Opening the site is enough.
+    await writeData(page, { wordRecords: to === 2 ? mistakes(['cancel', 'explosive']) : old.wordRecords.slice(from - to) })
+    await expect.poll(() => sizesOf(page)).toEqual([to, from])
+    // From then on the new file goes on, and the old one stays as it is.
+    await finishChapter(page)
+    await expect.poll(() => sizesOf(page)).toEqual([to + 2, from].sort((a, b) => a - b))
+  })
+}
+
+test('a profile of the browser that went back to an earlier state does not overwrite the file', async ({ page }) => {
+  await connected(page, 120)
+  const oldMeta = await page.evaluate(() => localStorage.getItem('backupFolder'))
+  const old = await readData(page)
+  const later = Array.from({ length: 180 }, (_, i) => wordRecord(`later${i}`, START + 10_000 + i))
+  await writeData(page, { wordRecords: [...old.wordRecords, ...later] })
+  await expect.poll(() => sizesOf(page)).toEqual([300])
+
+  // Everything in the browser is as it was at 120 records: the databases, and what the site remembers of the file.
+  await page.evaluate(async (value) => {
+    localStorage.setItem('backupFolder', value as string)
+    await new Promise<void>((resolve) => {
+      const open = indexedDB.open('BackupFolderDB')
+      open.onsuccess = () => {
+        const transaction = open.result.transaction('folders', 'readwrite')
+        transaction.objectStore('folders').put(JSON.parse(value as string), 'meta')
+        transaction.oncomplete = () => resolve()
+      }
+    })
+  }, oldMeta)
+  await writeData(page, { wordRecords: old.wordRecords })
   await finishChapter(page)
-  await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => wordsIn(backup)).sort((a, b) => a - b)).toEqual([4, 300])
+  await expect.poll(() => sizesOf(page)).toEqual([122, 300])
+  // The settings do not say that anything is wrong, because nothing is: both files are there.
+  await page.goto('/')
+  await openData(page)
+  await expect(savedLabel(page).first()).toBeVisible()
+})
+
+test('a file that the user has replaced by another one is not overwritten', async ({ page }) => {
+  await connected(page, 10)
+  const [{ name, backup }] = await backupsIn(page)
+  const other = structuredClone(backup) as BackupFile
+  const table = other.data.data.find(({ tableName }) => tableName === 'wordRecords')
+  if (table) table.rows = Array.from({ length: 40 }, (_, i) => ({ ...wordRecord(`other${i}`, START + i), id: i + 1 })) as never
+  await writeFile(page, name, other)
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([12, 40])
+})
+
+test('records that the user deletes do not start a new file', async ({ page }) => {
+  await connected(page, 250)
+  await page.goto('/error-book')
+  await page.getByRole('button', { name: '删除 cancel 的错误记录' }).click()
+  await expect.poll(async () => (await readData(page)).wordRecords.length).toBe(249)
+  await leaveTab(page)
+  await expect.poll(() => sizesOf(page)).toEqual([249])
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect.poll(async () => (await readData(page)).wordRecords.length).toBe(250)
+  await leaveTab(page)
+  await expect.poll(() => sizesOf(page)).toEqual([250])
+  expect((await readStorage(page)).backupFolderRemoved).toBeUndefined()
+})
+
+test('when only the storage is cleared, saving goes on', async ({ page }) => {
+  await connected(page, 250)
+  await page.evaluate(() => {
+    const donation = localStorage.getItem('donation') as string
+    localStorage.clear()
+    localStorage.setItem('donation', donation)
+  })
+  await page.reload()
+  await expect.poll(async () => (await meta(page))?.folderName).toBe(FOLDER)
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([252])
+  await page.goto('/')
+  await openData(page)
+  await expect(savedLabel(page).first()).toBeVisible()
+})
+
+test('after the user has stopped, a cleared storage does not start it again', async ({ page }) => {
+  await connected(page, 250)
+  await openData(page)
+  await page.getByRole('button', { name: '停止' }).click()
+  await expect(page.getByText('已停止。文件夹里的文件还在。')).toBeVisible()
+  await page.reload()
+  await finishChapter(page)
+  await page.waitForTimeout(3000)
+  expect(await meta(page)).toBeNull()
+  expect(await sizesOf(page)).toEqual([250])
+})
+
+test('a record that changes in place and other settings reach the file', async ({ page }) => {
+  await connected(page, 250)
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('wordRecords', 'readwrite')
+          const store = transaction.objectStore('wordRecords')
+          store.openCursor(null, 'prev').onsuccess = ({ target }) => {
+            const cursor = (target as IDBRequest<IDBCursorWithValue>).result
+            cursor.update({ ...cursor.value, wrongCount: 9 })
+          }
+          transaction.oncomplete = () => resolve()
+        }
+      }),
+  )
+  await page.reload()
+  await expect.poll(async () => rowsOf((await backupsIn(page))[0].backup as BackupFile, 'wordRecords').at(-1)?.wrongCount).toBe(9)
+
+  await page.evaluate(() => localStorage.setItem('fontsize', JSON.stringify({ foreignFont: 60, translateFont: 24 })))
+  await page.reload()
+  await expect
+    .poll(async () => ((await backupsIn(page))[0].backup as { settings?: { fontsize?: { foreignFont: number } } }).settings?.fontsize)
+    .toMatchObject({ foreignFont: 60 })
+  expect(await sizesOf(page)).toEqual([250])
+})
+
+test('a write that hangs is given up, and the other tabs save', async ({ page, context }) => {
+  await connected(page, 250)
+  await page.clock.install()
+  await page.route('**/assets/worker-*.js', (route) => route.fulfill({ contentType: 'text/javascript', body: 'self.onmessage=()=>{}' }))
+  await finishChapter(page)
+  // The write of the first tab has begun by now. It holds the file while it waits for an answer.
+  await page.waitForTimeout(3000)
+  const second = await context.newPage()
+  await finishChapter(second)
+  await second.waitForTimeout(3000)
+  expect(await sizesOf(second)).toEqual([250])
+  await page.clock.fastForward(61_000)
+  await expect.poll(() => sizesOf(second)).toEqual([254])
+  expect((await meta(second)).failures).toBe(0)
+  expect((await readFolder(second)).map(({ name }) => name)).toHaveLength(2)
+})
+
+test('one tab writes at a time', async ({ page, context }) => {
+  await connected(page, 250)
+  const second = await context.newPage()
+  await second.goto('/')
+  await second.evaluate(() => {
+    navigator.locks.request('qwerty-backup-folder', () => new Promise<void>((resolve) => Object.assign(window, { __release: resolve })))
+  })
+  await finishChapter(page)
+  await page.waitForTimeout(4000)
+  expect(await sizesOf(page)).toEqual([250])
+  await second.evaluate(() => (window as unknown as { __release: () => void }).__release())
+  await expect.poll(() => sizesOf(page)).toEqual([252])
+})
+
+test('of several files, the place and the settings of the newest one count', async ({ page }) => {
+  await stubPicker(page)
+  await seed(page, 10)
+  await connect(page)
+  await expect.poll(async () => (await backupsIn(page)).length).toBe(1)
+  const [{ backup }] = await backupsIn(page)
+  const state = (currentDict: string, foreignFont: number, exportedAt: number) => ({
+    ...(backup as BackupFile),
+    currentDict,
+    places: { [currentDict]: { chapter: 2, progress: null, leftAt: START } },
+    settings: { fontsize: { foreignFont, translateFont: 24 } },
+    exportedAt,
+  })
+  // The folder is read by name, so the newest comes first here.
+  await writeFile(page, 'Qwerty-Learner-AutoSave-aaaa.gz', state('gre3000', 48, Date.now() + 2000))
+  await writeFile(page, 'Qwerty-Learner-AutoSave-zzzz.gz', state('cet6', 60, Date.now() + 1000))
+  await clearBrowser(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: '找回练习记录' }).click()
+  const dialog = autoSaveDialog(page)
+  await dialog.getByRole('button', { name: '选择文件夹' }).click()
+  await expect(dialog.getByText(`「${FOLDER}」里有 3 份以前保存的记录`)).toBeVisible()
+  await dialog.getByRole('button', { name: '合并并自动保存' }).click()
+  await expect(dialog.getByText('已合并，多了 10 条记录。')).toBeVisible()
+  const { currentDict, fontsize } = await readStorage(page)
+  expect(currentDict).toBe('"gre3000"')
+  expect(JSON.parse(fontsize)).toMatchObject({ foreignFont: 48 })
 })
 
 test('two tabs write one file with everything', async ({ page, context }) => {

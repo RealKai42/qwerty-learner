@@ -19,9 +19,15 @@ go to Settings - Data, choose "Restore from a folder", and select this folder.
 
 export type SaveRequest = {
   folder: FileSystemDirectoryHandle
-  fileName: string
+  fileId: string
+  /** What the file had at its end after the last write. Another file there is not ours to replace. */
+  mark?: string
+  /** For a new file, when the one in the folder is not the one that was written last. */
+  spareId: string
   databaseName: string
   /** The fields of the backup beside the records, as JSON without the braces. */
   extras: string
 }
-export type SaveResponse = { size: number } | { error: string; message: string }
+export type SaveResponse =
+  /** A sign of life, so that a write that hangs can be told from a long one. */
+  { isAlive: true } | { fileId: string; size: number; mark: string } | { error: string; message: string }

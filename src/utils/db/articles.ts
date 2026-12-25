@@ -2,6 +2,7 @@ import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
 import type { SentenceMistake, SentenceMode } from './sentences'
 import { isMistakeList, isSentenceMode } from './sentences'
+import { noteRemoved } from '@/utils/backup-folder/removed'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -426,7 +427,8 @@ export async function addMissingArticles(backup: ArticleBackup) {
   /** Takes it away again. An article that the user has typed since stays. A second time changes nothing. */
   const undo = async () => {
     await saveUnsavedArticles()
-    await articleDB.transaction('rw', articleDB.tables, async () => {
+    const count = await articleDB.transaction('rw', articleDB.tables, async () => {
+      const before = await articleDB.records.count()
       const usedIds = new Set<string>()
       for (const { old, merged } of added.places) {
         if (!isSameProgress(await articleDB.progress.get(merged.id), merged)) {
@@ -440,7 +442,9 @@ export async function addMissingArticles(backup: ArticleBackup) {
       await articleDB.texts.bulkDelete(textIds)
       await articleDB.bodies.bulkDelete(textIds)
       await articleDB.records.bulkDelete(added.records.map(({ id }) => id))
+      return before - (await articleDB.records.count())
     })
+    noteRemoved({ articles: count })
     notify()
   }
   return { articleCount: added.texts.length, sentenceCount: added.records.length, undo: isEmpty ? undefined : undo }
