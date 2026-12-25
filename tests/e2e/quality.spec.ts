@@ -281,3 +281,18 @@ for (const [path, title] of [
     await expect(page.getByRole('button', { name: '去练习' })).toBeInViewport({ ratio: 1 })
   })
 }
+
+test('a dictionary is found by a part of the name it had, which is not offered as a suggestion', async ({ page }) => {
+  await page.goto('/gallery')
+  const search = page.getByPlaceholder(/搜索词典/)
+  for (const [query, name] of [
+    ['Categorized Vocab', 'zhanghongyan TOEFL（带助记）'],
+    ['Vocab.', 'zhanghongyan TOEFL（带助记）'],
+    ['考研闪过', '考研 shanguo 2025'],
+  ]) {
+    await search.fill(query)
+    await expect(page.getByRole('button', { name: new RegExp(`^${name.replace(/[（）]/g, '.')}`) }).first()).toBeVisible()
+  }
+  await search.fill('Categorized Vocab 第九版')
+  await expect(page.getByText('Categorized Vocab.', { exact: true })).toHaveCount(0)
+})

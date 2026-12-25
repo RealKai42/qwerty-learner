@@ -434,7 +434,7 @@ const chinaExam: DictionaryResource[] = [
   },
   {
     id: 'kaoyanshanguo_2023',
-    name: '考研闪过 2023',
+    name: '考研 shanguo 2023',
     description: '2023 版，按高频、中频、低频分组',
     category: '中国考试',
     tags: ['考研'],
@@ -3727,8 +3727,8 @@ const childrenEnglish: DictionaryResource[] = [
   },
   {
     id: 'waiyan8',
-    name: '外研高中必修 2',
-    description: '少 91 个词，新学请用完整版',
+    name: '外研高中必修 2（旧版）',
+    description: '外研版高中必修第二册的旧词表，比完整版少 91 个词，新学请用完整版',
     category: '青少年英语',
     tags: ['外研版'],
     url: '/dicts/WaiYanSheGaoZhong_2_T.json',

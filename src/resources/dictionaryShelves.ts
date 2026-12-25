@@ -446,7 +446,7 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
-            name: '考研闪过',
+            name: '考研 shanguo',
             volumes: [
               ['kaoyanshanguo2025', '2025'],
               ['kaoyanshanguo_2023', '2023'],
