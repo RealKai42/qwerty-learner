@@ -1,18 +1,20 @@
 import { StartPracticeLink } from './StartPractice'
 import logo from '@/assets/logo.svg'
 import { TEXT_LINK } from '@/components/ui/styles'
+import type { PropsWithChildren } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconBrandGithub from '~icons/tabler/brand-github'
 
 const GITHUB_URL = 'https://github.com/RealKai42/qwerty-learner'
 const VSCODE_URL = 'https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner'
 
-export function AboutHeader({ className }: { className: string }) {
+export function AboutHeader({ className, children }: PropsWithChildren<{ className: string }>) {
   return (
     <header className={`flex h-14 items-center gap-2.5 md:h-16 ${className}`}>
       <img src={logo} className="h-[30px] w-[30px]" alt="" />
       <span className="font-semibold">Qwerty Learner</span>
-      <div className="-mr-2.5 ml-auto flex items-center gap-2 min-[601px]:mr-0">
+      <div className="-mr-2.5 ml-auto flex items-center gap-2 max-[340px]:gap-0 min-[601px]:mr-0">
+        {children}
         <a
           href={GITHUB_URL}
           target="_blank"
