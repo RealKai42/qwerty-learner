@@ -735,7 +735,30 @@
       }
     ],
     "save": "Save",
-    "button": "Share your result with friends"
+    "button": "Share your result with friends",
+    "title": "Share your result",
+    "copy": "Copy image",
+    "copied": "Copied",
+    "copyFailed": "Could not copy. Save the image instead.",
+    "otherPicture": "Another illustration",
+    "dark": "Dark",
+    "style": "Style",
+    "styles": {
+      "number": "Number",
+      "idiom": "Keycaps",
+      "days": "Days",
+      "words": "Words",
+      "quote": "Quote"
+    },
+    "picture": "Share picture: {{name}}, {{wpm}} WPM, accuracy {{accuracy}}%, time {{time}}",
+    "failed": "The picture could not be drawn. Close this and try again.",
+    "otherFailed": "This illustration did not load. Try another one.",
+    "card": {
+      "streak": "{{total}}-day streak",
+      "day": "Day {{total}}",
+      "article": "Article",
+      "sentences": "{{total}} sentences"
+    }
   },
   "speed": {
     "time": "Time",

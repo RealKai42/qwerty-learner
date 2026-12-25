@@ -1,0 +1,36 @@
+/* 只包含分享图上固定出现的字。改了图上的文字要重新裁字体，见 fonts/README.md。 */
+@font-face {
+  font-family: QshareNumber;
+  src: url('./fonts/share-number.woff2') format('woff2');
+  font-weight: 400 900;
+}
+@font-face {
+  font-family: QshareSans;
+  src: url('./fonts/share-sans-400.woff2') format('woff2');
+  font-weight: 400;
+}
+@font-face {
+  font-family: QshareSans;
+  src: url('./fonts/share-sans-700.woff2') format('woff2');
+  font-weight: 700;
+}
+@font-face {
+  font-family: QshareName;
+  src: url('./fonts/share-name-500.woff2') format('woff2');
+  font-weight: 500;
+}
+@font-face {
+  font-family: QshareSerif;
+  src: url('./fonts/share-serif-500.woff2') format('woff2');
+  font-weight: 500;
+}
+@font-face {
+  font-family: QshareSerif;
+  src: url('./fonts/share-serif-700.woff2') format('woff2');
+  font-weight: 700;
+}
+@font-face {
+  font-family: QshareMono;
+  src: url('./fonts/share-mono-400.woff2') format('woff2');
+  font-weight: 400;
+}

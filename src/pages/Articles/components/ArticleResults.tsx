@@ -4,10 +4,11 @@ import type { Article, Outcome, Results } from '../article'
 import { findUntyped, preloadArticle, toRecord } from '../article'
 import { readKind } from '../articleState'
 import TroubleWordCard from './TroubleWordCard'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import ShareResultButton from '@/components/ShareCard/ShareResultButton'
+import { GHOST_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import type { LibraryArticle } from '@/resources/articles'
-import { getByline, libraryArticles } from '@/resources/articles'
+import { getByline, libraryArticles, needsCredit } from '@/resources/articles'
 import { readAllProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
@@ -19,6 +20,8 @@ const MAX_TROUBLE_WORDS = 9
 /** Two quick presses of Enter at the end must not pass over the results. In milliseconds. */
 const MIN_TIME_TO_GO_ON = 500
 const LARGE = '!h-10 !px-5 !text-[15px]'
+/** How much of the start of the article the share picture shows. */
+const QUOTE_SENTENCES = 2
 
 /** The next article of the library that was never finished, of the kind that the user has chosen. */
 async function findNext({ library }: Article): Promise<LibraryArticle | undefined> {
@@ -49,7 +52,7 @@ export default function ArticleResults(props: ArticleResultsProps) {
   const { kind, mode, before } = outcome
   const { library, text } = article
   const record = useMemo(() => toRecord(results), [results])
-  const { count, cleanCount, wpm, accuracy } = getTotals({ results: record })
+  const { count, cleanCount, wpm, accuracy, seconds } = getTotals({ results: record })
   const troubleWords = useMemo(() => getTroubleWords({ results: record }).slice(0, MAX_TROUBLE_WORDS), [record])
   const untyped = useMemo(() => findUntyped(article, results), [article, results])
   const missed = useMemo(
@@ -74,6 +77,20 @@ export default function ArticleResults(props: ArticleResultsProps) {
   }, [article])
 
   const getName = ({ title, titleZh }: LibraryArticle) => (i18n.language === 'en' ? title : titleZh)
+  const shareSource = useMemo(
+    () => ({
+      name: (library ? (i18n.language === 'en' ? library.title : library.titleZh) : text?.name) ?? '',
+      wpm,
+      accuracy,
+      seconds,
+      // Some licenses ask for more credit than fits on a picture, and the English of the Chinese classics is not by their authors.
+      quote:
+        library && !library.authorZh && !needsCredit(library)
+          ? { lines: article.lines.slice(0, QUOTE_SENTENCES).map((line) => line.text), title: library.title, author: library.author }
+          : undefined,
+    }),
+    [article, library, text, i18n.language, wpm, accuracy, seconds],
+  )
   const [goOnText, goOn] =
     kind === 'open'
       ? count > 0
@@ -170,6 +187,7 @@ export default function ArticleResults(props: ArticleResultsProps) {
               {t('article.back')}
             </button>
           )}
+          {wpm > 0 && <ShareResultButton source={shareSource} className={`${GHOST_BUTTON} ${LARGE}`} />}
         </div>
         {library && kind !== 'open' && (
           <p className="mt-6 text-[13px] text-gray-500 dark:text-gray-400">
