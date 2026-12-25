@@ -10,7 +10,7 @@ import { useToggleWordBook } from '@/utils/db/word-book'
 import { hepburnToKunreiShiki } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
-import { forwardRef, memo, useRef, useState } from 'react'
+import { Fragment, forwardRef, memo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Dictionaries with more meanings than this for a word have no line for each of them. */
@@ -77,20 +77,20 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       ref={ref}
       tabIndex={isCurrent ? -1 : undefined}
       aria-current={isCurrent || undefined}
-      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg px-2 py-1.5 focus:outline-none ${
-        isCurrent ? 'bg-indigo-100/70 dark:bg-indigo-500/20' : 'hover:bg-gray-100 dark:hover:bg-gray-700'
+      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg py-1.5 pl-2 pr-1.5 transition-colors duration-100 focus:outline-none ${
+        isCurrent ? 'bg-indigo-50 dark:bg-indigo-400/[0.14]' : 'hover:bg-gray-100/80 dark:hover:bg-gray-700/50'
       }`}
       style={{ gridTemplateColumns }}
       onPointerEnter={loadSound}
       onClick={handlePlay}
     >
       <div
-        className={`relative flex h-6 select-none items-center justify-center text-xs tabular-nums ${
+        className={`relative flex h-6 select-none items-center justify-end text-xs tabular-nums ${
           isCurrent ? 'font-semibold text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
         }`}
       >
+        {isWrong && <span className="absolute left-0.5 h-1.5 w-1.5 rounded-full bg-red-500 dark:bg-red-400" />}
         {index + 1}
-        {isWrong && <span className="absolute -left-1.5 h-1.5 w-1.5 rounded-full bg-red-500 dark:bg-red-400" />}
       </div>
       <div className={isStacked ? 'flex min-w-0 flex-col gap-0.5' : 'contents'}>
         <Cell
@@ -107,19 +107,30 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
           </div>
         </Cell>
         <div className="min-w-0">
-          <div className="break-words text-sm leading-[22px] text-gray-600 dark:text-gray-300">
+          <div className="break-words text-sm leading-6 text-gray-700 dark:text-gray-200">
             {!isStacked && word.trans.length <= MAX_MEANING_LINES
-              ? word.trans.map((line, i) => <p key={i}>{line}</p>)
-              : word.trans.join('；')}
+              ? word.trans.map((line, i) => (
+                  <p key={i}>
+                    <Meaning text={line} />
+                  </p>
+                ))
+              : word.trans.map((line, i) => (
+                  <Fragment key={i}>
+                    {i > 0 && '；'}
+                    <Meaning text={line} />
+                  </Fragment>
+                ))}
           </div>
-          {oftenWrong && <p className="text-xs leading-5 text-gray-500 dark:text-gray-400">{t('wordList.oftenWrong', oftenWrong)}</p>}
+          {oftenWrong && (
+            <p className="mt-0.5 text-xs leading-5 text-gray-500 dark:text-gray-400">{t('wordList.oftenWrong', oftenWrong)}</p>
+          )}
         </div>
       </div>
-      <div className="-mx-1 -my-1 flex">
+      <div className="-my-1 flex justify-end">
         <span className={isSaved || isCurrent ? '' : ON_HOVER}>
           <WordBookButton isSaved={isSaved} onToggle={toggle} />
         </span>
-        <span className={ON_HOVER}>
+        <span className={isCurrent ? '' : ON_HOVER}>
           <WordPronunciationIcon
             word={word}
             lang={language}
@@ -158,6 +169,25 @@ function TypedWord({ text, wrongLetters = [] }: { text: string; wrongLetters?: n
   )
 }
 
+/**
+ * The part of speech at the start of a meaning, such as "adj." or "vt. & vi.". What follows is the meaning, and not
+ * the rest of a name or a sentence, as in "Math.PI", "um..." or "Mr. Perry".
+ */
+const PART_OF_SPEECH = /^((?!(?:mrs?|ms|dr|etc)\.)[a-z]{1,7}\.(?:\s?[&/,]\s?[a-z]{1,7}\.)*)(?![.\w(])\s*(?=\S)/i
+
+/** A meaning with its part of speech in a quieter colour, so that the eye lands on the meaning itself. */
+function Meaning({ text }: { text: string }) {
+  const match = text.match(PART_OF_SPEECH)
+  if (!match) return <>{text}</>
+  const partOfSpeech = match[1]
+  return (
+    <>
+      <span className="text-gray-500 dark:text-gray-400">{partOfSpeech}</span>
+      {text.slice(partOfSpeech.length)}
+    </>
+  )
+}
+
 type CellProps = { isCurrent: boolean; isCovered: boolean; label: string; onShow?: () => void; children: ReactNode }
 
 /** A covered word keeps its size, so that the list does not move. A click shows it. */
@@ -168,7 +198,9 @@ function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
   const isHidden = isCovered && !isShown
   return (
     <div ref={cellRef} tabIndex={-1} className="relative min-w-0 focus:outline-none">
-      <div className={isHidden ? 'invisible' : ''}>{children}</div>
+      <div className={isHidden ? 'invisible opacity-0' : 'opacity-100 motion-safe:transition-opacity motion-safe:duration-200'}>
+        {children}
+      </div>
       {isHidden && (
         <button
           type="button"
@@ -180,12 +212,17 @@ function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
             setIsShown(true)
             onShow?.()
           }}
-          className={`absolute inset-x-0 inset-y-0.5 rounded-md transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
-            isCurrent
-              ? 'bg-indigo-200/80 hover:bg-indigo-300/70 dark:bg-indigo-400/40 dark:hover:bg-indigo-400/50'
-              : 'bg-gray-200/80 hover:bg-gray-300/80 dark:bg-gray-600/60 dark:hover:bg-gray-600'
-          }`}
-        />
+          // The bar is as high as the word, and a click anywhere in the cell shows it.
+          className="group/cover absolute inset-0 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+        >
+          <span
+            className={`absolute inset-x-0 top-0.5 h-5 rounded-[5px] transition-colors ${
+              isCurrent
+                ? 'bg-indigo-200/70 group-hover/cover:bg-indigo-200 dark:bg-indigo-400/30 dark:group-hover/cover:bg-indigo-400/40'
+                : 'bg-gray-200/70 group-hover/cover:bg-gray-200 dark:bg-gray-600/50 dark:group-hover/cover:bg-gray-600/80'
+            }`}
+          />
+        </button>
       )}
     </div>
   )

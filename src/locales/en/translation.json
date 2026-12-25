@@ -967,7 +967,7 @@
   },
   "wordList": {
     "place": "Word {{number}} of {{total}}",
-    "placeWithMistakes": "Word {{number}} of {{total}}, {{wrong}} with mistakes",
+    "mistakes": "{{wrong}} with mistakes",
     "oftenWrong": "Often wrong: {{wrong}} of the last {{total}} times",
     "wrongLetters": "Mistake at letter {{numbers}}",
     "loading": "The words are still loading",

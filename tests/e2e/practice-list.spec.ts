@@ -51,7 +51,8 @@ test('shows how far the chapter is and which letter went wrong', async ({ page }
   await typeWord(page, 'explosive')
   await page.getByRole('button', { name: '单词列表' }).click()
 
-  await expect(list(page).getByText('第 3 个，共 20 个，错了 1 个')).toBeVisible()
+  await expect(list(page).getByText('第 3 个，共 20 个', { exact: true })).toBeVisible()
+  await expect(list(page).getByText('错了 1 个', { exact: true })).toBeVisible()
   await expect(row(page, 1)).toContainText('打错了第 1 个字母')
   await expect(row(page, 2)).not.toContainText('打错')
   await expect(row(page, 3)).toHaveAttribute('aria-current', 'true')
@@ -82,7 +83,7 @@ test('a second mistake after a break is marked too, also in the word on show', a
   await page.waitForTimeout(700)
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(row(page, 1)).toContainText('打错了第 3, 6 个字母')
-  await expect(list(page).getByText('第 1 个，共 20 个，错了 1 个')).toBeVisible()
+  await expect(list(page).getByText('错了 1 个', { exact: true })).toBeVisible()
 })
 
 test('with mistakes that are corrected with Backspace, the letters after a mistake are not marked', async ({ page }) => {

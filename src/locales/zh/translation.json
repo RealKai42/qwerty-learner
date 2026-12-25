@@ -967,7 +967,7 @@
   },
   "wordList": {
     "place": "第 {{number}} 个，共 {{total}} 个",
-    "placeWithMistakes": "第 {{number}} 个，共 {{total}} 个，错了 {{wrong}} 个",
+    "mistakes": "错了 {{wrong}} 个",
     "oftenWrong": "之前常打错，最近 {{total}} 次错 {{wrong}} 次",
     "wrongLetters": "打错了第 {{numbers}} 个字母",
     "loading": "单词还在加载",

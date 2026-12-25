@@ -115,6 +115,8 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
   }, [])
 
   const listRef = useRef<HTMLDivElement>(null)
+  // The line under the heading is only there while words are under it.
+  const [isScrolled, setIsScrolled] = useState(false)
   const isEmpty = words.length === 0
   const wasEmptyRef = useRef(isEmpty)
   const centeredTopRef = useRef<number>()
@@ -155,7 +157,7 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
   // A phrase goes on in the next line.
   const isStacked = getWidth(writtenWords.flatMap((word) => word.split(/[ -]/))) > MAX_WORD_WIDTH
   const wordWidth = Math.min(Math.max(getWidth(writtenWords), MIN_WORD_WIDTH), MAX_WORD_WIDTH)
-  const gridTemplateColumns = isStacked ? '1.5rem minmax(0, 1fr) 3.5rem' : `1.5rem ${wordWidth / 16}rem minmax(0, 1fr) 3.5rem`
+  const gridTemplateColumns = isStacked ? '1.75rem minmax(0, 1fr) 4rem' : `1.75rem ${wordWidth / 16}rem minmax(0, 1fr) 4rem`
 
   if (isEmpty) {
     return (
@@ -171,20 +173,23 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
 
   return (
     <>
-      <div className="-mt-1.5 flex flex-wrap gap-x-3 px-5 text-sm text-gray-500 dark:text-gray-400">
-        <span>
-          {t(wrongCount > 0 ? 'wordList.placeWithMistakes' : 'wordList.place', {
-            number: currentIndex + 1,
-            total: words.length,
-            wrong: wrongCount,
-          })}
-        </span>
+      <div className="-mt-1 flex flex-wrap items-center gap-x-3 px-5 text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+        <span>{t('wordList.place', { number: currentIndex + 1, total: words.length })}</span>
+        {wrongCount > 0 && (
+          <span className="flex items-center gap-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-red-500 dark:bg-red-400" />
+            {t('wordList.mistakes', { wrong: wrongCount })}
+          </span>
+        )}
         {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
       </div>
       <div
         ref={listRef}
         onClickCapture={keepFocus}
-        className="mt-3 min-h-0 flex-1 overflow-y-auto border-t border-gray-200 px-3 py-1.5 dark:border-gray-700"
+        onScroll={(e) => setIsScrolled(e.currentTarget.scrollTop > 0)}
+        className={`mt-3 min-h-0 flex-1 overflow-y-auto border-t px-3 pb-6 pt-1 transition-colors duration-200 ${
+          isScrolled ? 'border-gray-200 dark:border-gray-700' : 'border-transparent'
+        }`}
       >
         <ol className="grid" style={{ gridTemplateColumns: '100%' }}>
           {words.map((word, index) => (
