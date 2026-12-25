@@ -37,5 +37,8 @@ jobs:
       - name: Romaji input
         run: yarn test:romaji
 
+      - name: Unit tests
+        run: yarn test:unit
+
       - name: Build
         run: yarn build

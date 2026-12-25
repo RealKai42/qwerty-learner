@@ -147,3 +147,20 @@ test('很长的释义在里面滚动，单词留在页面上', async ({ page }) 
   const scrolled = await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)
   expect(scrolled).toBeLessThanOrEqual(0)
 })
+
+test('中文输入法打出的字不算打错，只提示关闭输入法', async ({ page }) => {
+  await openDict(page, 'cet4')
+  const word = await readWord(page)
+  await page.keyboard.press('Enter')
+  await page.keyboard.type(word.slice(0, 2), { delay: 40 })
+  for (const key of ['，', '啊']) {
+    await page.evaluate((key) => window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true })), key)
+  }
+  await expect(page.getByText('请关闭输入法。这次输入已忽略，不计错。')).toBeVisible()
+  // The letters so far stay. A mistake would clear them.
+  await page.waitForTimeout(500)
+  expect(await progress(page)).toBe(`${word} 2`)
+  await page.keyboard.type(word.slice(2), { delay: 40 })
+  await expect.poll(() => readWord(page)).not.toBe(word)
+  await expect.poll(() => wrongCounts(page)).toEqual([0])
+})

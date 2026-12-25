@@ -955,6 +955,15 @@
       "earlier": "这是最后一组。前面还有没打过的，接着打那些。"
     }
   },
+  "wordList": {
+    "place": "第 {{number}} 个，共 {{total}} 个",
+    "mistakes": "错了 {{wrong}} 个",
+    "oftenWrong": "之前常打错，最近 {{total}} 次错 {{wrong}} 次",
+    "wrongLetters": "打错了第 {{numbers}} 个字母",
+    "loading": "单词还在加载",
+    "playWord": "播放第 {{number}} 个词的发音",
+    "showWord": "显示第 {{number}} 个单词"
+  },
   "article": {
     "intro": "挑一篇，或者贴一段自己想打的英文。",
     "goOn": "接着打",

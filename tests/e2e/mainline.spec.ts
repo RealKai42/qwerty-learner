@@ -163,15 +163,63 @@ for (const { title, dict, chapter, word, spoken, rejected } of [
   })
 }
 
+for (const [type, youdaoType] of [
+  ['uk', '1'],
+  ['us', '2'],
+] as const) {
+  test(`reads a word in the ${type} accent, at the volume and the speed of the settings`, async ({ page }) => {
+    await page.addInitScript((type) => {
+      const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+      localStorage.setItem('pronunciation', JSON.stringify({ ...config, type, volume: 0.5, rate: 1.5 }))
+      const played: string[] = []
+      Object.assign(window, { __played: played })
+      const play = HTMLAudioElement.prototype.play
+      HTMLAudioElement.prototype.play = function (this: HTMLAudioElement) {
+        if (this.src.includes('dictvoice') && !this.muted) {
+          const { searchParams } = new URL(this.src)
+          played.push(`${searchParams.get('audio')} ${searchParams.get('type')} ${this.volume} ${this.playbackRate}`)
+        }
+        return play.call(this)
+      }
+    }, type)
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
+    await page.keyboard.press('Enter')
+    const readPlayed = () => page.evaluate(() => (window as Window & { __played?: string[] }).__played)
+    await expect.poll(readPlayed).toEqual([`${FIRST_WORD} ${youdaoType} 0.5 1.5`])
+  })
+}
+
+test('with the loop on, the word is read again and again until the next word', async ({ page }) => {
+  await page.addInitScript(() => {
+    const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+    localStorage.setItem('pronunciation', JSON.stringify({ ...config, isLoop: true }))
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
+  await page.keyboard.press('Enter')
+  await expect.poll(() => playsOf(page, FIRST_WORD)).toBeGreaterThanOrEqual(3)
+  await typeWord(page, FIRST_WORD)
+  await expect.poll(() => playsOf(page, SECOND_WORD)).toBeGreaterThanOrEqual(2)
+  // The first word is over.
+  const plays = await playsOf(page, FIRST_WORD)
+  await page.waitForTimeout(1500)
+  expect(await playsOf(page, FIRST_WORD)).toBe(plays)
+})
+
 test('counts the accuracy after a mistake', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
   await page.keyboard.press('Enter')
   await expect(page.getByText('按任意键开始')).toBeHidden()
+  const statistic = (label: string) => page.getByText(label, { exact: true }).locator('xpath=preceding-sibling::span')
+  const time = page.getByText('时间', { exact: true }).locator('xpath=preceding-sibling::span')
+
+  // Time without a key is not a mistake.
+  await expect(time).not.toHaveText('00:00')
+  await expect(statistic('正确率')).toHaveText('100%')
 
   await typeWord(page, 'canca')
-
-  const statistic = (label: string) => page.getByText(label, { exact: true }).locator('xpath=preceding-sibling::span')
   await expect(statistic('正确率')).toHaveText('80%')
   await expect(statistic('输入数')).toHaveText('5')
   await expect(statistic('正确数')).toHaveText('4')

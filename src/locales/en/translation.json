@@ -955,6 +955,15 @@
       "earlier": "This is the last group. Next are the earlier sentences that you have not typed yet."
     }
   },
+  "wordList": {
+    "place": "Word {{number}} of {{total}}",
+    "mistakes": "{{wrong}} with mistakes",
+    "oftenWrong": "Often wrong: {{wrong}} of the last {{total}} times",
+    "wrongLetters": "Mistake at letter {{numbers}}",
+    "loading": "The words are still loading",
+    "playWord": "Play the sound of word {{number}}",
+    "showWord": "Show word {{number}}"
+  },
   "article": {
     "intro": "Choose an article, or paste some English of your own.",
     "goOn": "Go on",

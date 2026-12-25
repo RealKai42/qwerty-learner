@@ -24,6 +24,8 @@ export type UserInputLog = {
   correctCount: number
   wrongCount: number
   LetterMistakes: LetterMistakes
+  /** Where the mistakes are in the word as the dictionary spells it. */
+  wrongLetters?: number[]
 }
 
 export type TimerData = {
