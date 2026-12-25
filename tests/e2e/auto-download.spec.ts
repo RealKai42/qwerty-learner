@@ -6,8 +6,8 @@ const DAY = 86_400_000
 const now = Date.now()
 
 /** As in Safari and Firefox, which can't save to a folder. */
-test.beforeEach(async ({ page }) => {
-  await page.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
+test.beforeEach(async ({ context }) => {
+  await context.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
 })
 
 const info = async (page: Page) => JSON.parse((await readStorage(page)).backupInfo ?? '{}')
@@ -62,6 +62,27 @@ test('two tabs download one file', async ({ page, context }) => {
   const names = [watchDownloads(page), watchDownloads(second)]
   await finishChapter(page)
   await expect.poll(() => names.flat()).toHaveLength(1)
+  await page.waitForTimeout(2500)
+  expect(names.flat()).toHaveLength(1)
+})
+
+test('tabs that have not heard yet of the download of another tab do not download again', async ({ page, context }) => {
+  await seed(page, 250, { backupInfo: { isAutoDownload: true, backupAt: now - 8 * DAY, backupCount: 100 } })
+  // The storage gets to the other tabs a moment later. Here it never does. Any of the tabs can be the first.
+  await context.addInitScript(() => {
+    const getItem = Storage.prototype.getItem
+    let old: string | null
+    Storage.prototype.getItem = function (this: Storage, key: string) {
+      return key === 'backupInfo' ? (old ??= getItem.call(this, key)) : getItem.call(this, key)
+    }
+  })
+  const second = await context.newPage()
+  await second.goto('/')
+  await expect(second.getByText('按任意键开始')).toBeVisible()
+  const names = [watchDownloads(page), watchDownloads(second)]
+  // Both of them see the new chapter at once.
+  await finishChapter(page)
+  await expect.poll(() => names.flat().length).toBeGreaterThan(0)
   await page.waitForTimeout(2500)
   expect(names.flat()).toHaveLength(1)
 })

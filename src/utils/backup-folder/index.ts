@@ -2,6 +2,7 @@ import type { SaveRequest, SaveResponse } from './files'
 import { EARLIER_AGES, EARLIER_DAYS, NOTE, NOTE_NAME, isBackupFileName } from './files'
 import type { RecordCounts, SavedEnds } from './removed'
 import { RECORD_KINDS, countUpTo, forgetFloors, readFloors } from './removed'
+import type { BackupInfo } from '@/store/backupInfoAtom'
 import { readSettings } from '@/store/backupStateAtom'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
@@ -64,15 +65,18 @@ const WORKER_TIMEOUT = 60_000
 const MAX_FAILURES = 3
 
 class FolderDB extends Dexie {
-  /** The folder, and beside it a copy of what the storage knows, for when only the storage is cleared. */
-  folders!: Table<FileSystemDirectoryHandle | Meta, string>
+  /**
+   * The folder, and beside it a copy of what the storage knows, for when only the storage is cleared. Without a folder,
+   * the last automatic download, see `downloadBackupIfDue`.
+   */
+  folders!: Table<FileSystemDirectoryHandle | Meta | BackupInfo, string>
 
   constructor() {
     super('BackupFolderDB')
     this.version(1).stores({ folders: '' })
   }
 }
-const folderDB = new FolderDB()
+export const folderDB = new FolderDB()
 
 function readMeta(): Meta | undefined {
   try {

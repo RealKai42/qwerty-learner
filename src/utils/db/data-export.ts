@@ -84,8 +84,10 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   const compressedBlob = new Blob([compressed])
   const currentDate = getCurrentDate()
   saveAs(compressedBlob, `Qwerty-Learner-User-Data-${currentDate}.gz`)
-  getDefaultStore().set(backupInfoAtom, { backupAt: extras.exportedAt, backupCount })
+  const info = { backupAt: extras.exportedAt, backupCount }
+  getDefaultStore().set(backupInfoAtom, info)
   recordDataAction({ type: 'export', size: compressedBlob.size, wordCount, chapterCount })
+  return info
 }
 
 export type Backup = {
