@@ -21,10 +21,12 @@ export function reviewInfoAtom(initialValue: TReviewInfoAtomData) {
       return get(storageAtom)
     },
     (get, set, updater: TReviewInfoAtomData | ((oldValue: TReviewInfoAtomData) => TReviewInfoAtomData)) => {
-      const newValue = typeof updater === 'function' ? updater(get(storageAtom)) : updater
+      const oldValue = get(storageAtom)
+      const newValue = typeof updater === 'function' ? updater(oldValue) : updater
+      if (newValue === oldValue) return
 
-      // update reviewRecord to indexdb
-      if (newValue.reviewRecord?.id) {
+      // update reviewRecord to indexdb. One that has not changed here can be older than the saved one.
+      if (newValue.reviewRecord?.id && newValue.reviewRecord !== oldValue.reviewRecord) {
         putWordReviewRecord(newValue.reviewRecord)
       }
       set(storageAtom, newValue)

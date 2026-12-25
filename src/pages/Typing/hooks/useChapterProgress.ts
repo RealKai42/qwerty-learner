@@ -5,8 +5,9 @@ import { keepChapterPlace, readChapterPlace, removeChapterPlace } from '@/store/
 import { readStoredValue } from '@/store/readStoredValue'
 import type { ChapterProgress, WordWithIndex } from '@/typings'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
+import { changeReviewRecord } from '@/utils/db/review-record'
 import { getCurrentName } from '@/utils/renamedWords'
-import { useAtom, useAtomValue } from 'jotai'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useEffect, useRef } from 'react'
 
 /** The words in the saved order, or null when the order does not fit them. */
@@ -101,6 +102,21 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
     // The counts and the time are saved with the next word or mistake, not on every key and tick.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, practiceWords, isFinished, wrongCount, wordRecordIds])
+
+  const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
+  useEffect(() => {
+    if (!isReviewMode || !chapterWords.includes(practiceWords[0])) return
+    // A shuffled review would come back in another order, and the index would lead to another word.
+    const order = practiceWords.map((word) => word.index)
+    setReviewModeInfo((old) => {
+      const record = old.reviewRecord
+      // Nothing is lost yet at the first word, so opening a review does not change it.
+      if (!record || (record.index === index && (index === 0 || record.order?.join() === order.join()))) return old
+      return { ...old, reviewRecord: changeReviewRecord(record, { index, order }) }
+    })
+    // The other values are from the same moment as these.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index, practiceWords])
 
   // The time on the current word is saved when the user stops or leaves the page. Without it, the speed would be too high.
   const timeRef = useRef(0)

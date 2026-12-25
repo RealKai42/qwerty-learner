@@ -1,5 +1,4 @@
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
-import type { TypingState } from '../../store/type'
 import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
@@ -71,19 +70,6 @@ function WordPanel({ skippedCount }: WordPanelProps) {
     setWordComponentKey((old) => old + 1)
   }, [])
 
-  const updateReviewRecord = useCallback(
-    (state: TypingState) => {
-      const { index, words } = state.chapterData
-      // A shuffled review would come back in another order, and the index would lead to another word.
-      const order = words.map((word) => word.index)
-      setReviewModeInfo((old) => ({
-        ...old,
-        reviewRecord: old.reviewRecord ? changeReviewRecord(old.reviewRecord, { index, order }) : undefined,
-      }))
-    },
-    [setReviewModeInfo],
-  )
-
   const onFinish = useCallback(() => {
     if (index < words.length - 1 || currentWordExerciseCount < loopWordTimes - 1) {
       // 用户完成当前单词
@@ -93,16 +79,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         reloadCurrentWordComponent()
       } else {
         setCurrentWordExerciseCount(0)
-        if (isReviewMode) {
-          dispatch({
-            type: TypingStateActionType.NEXT_WORD,
-            payload: {
-              updateReviewRecord,
-            },
-          })
-        } else {
-          dispatch({ type: TypingStateActionType.NEXT_WORD })
-        }
+        dispatch({ type: TypingStateActionType.NEXT_WORD })
       }
     } else {
       // 用户完成当前章节
@@ -114,17 +91,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         }))
       }
     }
-  }, [
-    index,
-    words.length,
-    currentWordExerciseCount,
-    loopWordTimes,
-    dispatch,
-    reloadCurrentWordComponent,
-    isReviewMode,
-    updateReviewRecord,
-    setReviewModeInfo,
-  ])
+  }, [index, words.length, currentWordExerciseCount, loopWordTimes, dispatch, reloadCurrentWordComponent, isReviewMode, setReviewModeInfo])
 
   const onSkipWord = useCallback(
     (type: 'prev' | 'next') => {

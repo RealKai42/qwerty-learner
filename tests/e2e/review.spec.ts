@@ -221,6 +221,31 @@ test.describe('in random order', () => {
     await expect.poll(() => readWord(page)).toBe(next)
   })
 
+  test('a review that starts over is at its first word after a refresh, also before a word is typed', async ({ page }) => {
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    await page.getByRole('button', { name: '暂停' }).hover()
+    await page.getByRole('button', { name: '重新开始' }).click()
+    await expect.poll(() => readPlace(page)).toBe(0)
+    await page.reload()
+    await expect.poll(() => readWord(page)).not.toBe('')
+    expect(await readPlace(page)).toBe(0)
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+
+    // Taking it back goes to the old place, also after a refresh.
+    await page.keyboard.press('Enter')
+    const again = await typeWords(page, 2)
+    await expect.poll(() => readWord(page)).not.toBe(again[1])
+    const next = await readWord(page)
+    await page.getByRole('button', { name: '暂停' }).hover()
+    await page.getByRole('button', { name: '重新开始' }).click()
+    await expect.poll(() => readPlace(page)).toBe(0)
+    await page.getByRole('button', { name: '撤销' }).click()
+    await expect.poll(() => readPlace(page)).toBe(2)
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
   test('goes on with a review from a version that did not save the order', async ({ page }) => {
     await typeWords(page, 1)
     await page.evaluate(() => {
