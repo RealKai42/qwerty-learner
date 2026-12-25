@@ -1451,5 +1451,16 @@
     "deleteConfirm": "Delete",
     "keep": "Keep",
     "duplicate": "already here"
+  },
+  "missedPractice": {
+    "title": "Once more",
+    "start": "Practice these {{total}} again",
+    "note": "Type from memory. Hold {{key}} to see the answer",
+    "noteWithoutHotkey": "Type from memory. Point at the word to see the answer",
+    "allRight": "All {{total}} right from memory",
+    "allTyped": "All {{total}} typed right",
+    "left": "{{right}} right, {{total}} to go",
+    "skipped": "skipped",
+    "peeked": "No mistakes. Answers looked up: {{total}}"
   }
 }

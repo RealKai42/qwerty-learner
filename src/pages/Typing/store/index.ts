@@ -56,6 +56,7 @@ export enum TypingStateActionType {
   TOGGLE_IS_TYPING = 'TOGGLE_IS_TYPING',
   REPORT_WRONG_WORD = 'REPORT_WRONG_WORD',
   REPORT_CORRECT_WORD = 'REPORT_CORRECT_WORD',
+  REPORT_PEEKED_WORD = 'REPORT_PEEKED_WORD',
   NEXT_WORD = 'NEXT_WORD',
   LOOP_CURRENT_WORD = 'LOOP_CURRENT_WORD',
   FINISH_CHAPTER = 'FINISH_CHAPTER',
@@ -86,6 +87,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.TOGGLE_IS_TYPING }
   | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes; wrongLetter?: number } }
   | { type: TypingStateActionType.REPORT_CORRECT_WORD }
+  | { type: TypingStateActionType.REPORT_PEEKED_WORD }
   | { type: TypingStateActionType.NEXT_WORD }
   | { type: TypingStateActionType.LOOP_CURRENT_WORD }
   | { type: TypingStateActionType.FINISH_CHAPTER }
@@ -103,6 +105,12 @@ export type TypingStateAction =
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
 
 export type TypingDispatch = (action: TypingStateAction) => void
+
+/** Once the word is typed to its end. Not known for the words from before a refresh in an older version. */
+function markFinished({ chapterData }: TypingState) {
+  const wordLog = chapterData.userInputLogs[chapterData.index]
+  if (wordLog) wordLog.isFinished = true
+}
 
 function updateSpeedAndAccuracy(state: TypingState) {
   const { time } = state.timerData
@@ -158,6 +166,10 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       wordLog.correctCount += 1
       break
     }
+    case TypingStateActionType.REPORT_PEEKED_WORD: {
+      state.chapterData.userInputLogs[state.chapterData.index].isPeeked = true
+      break
+    }
     case TypingStateActionType.REPORT_WRONG_WORD: {
       state.chapterData.wrongCount += 1
 
@@ -172,16 +184,19 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       break
     }
     case TypingStateActionType.NEXT_WORD: {
+      markFinished(state)
       state.chapterData.index += 1
       state.chapterData.wordCount += 1
       state.isShowSkip = false
       break
     }
     case TypingStateActionType.LOOP_CURRENT_WORD:
+      markFinished(state)
       state.isShowSkip = false
       state.chapterData.wordCount += 1
       break
     case TypingStateActionType.FINISH_CHAPTER:
+      markFinished(state)
       state.chapterData.wordCount += 1
       state.isTyping = false
       state.isFinished = true

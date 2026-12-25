@@ -5,11 +5,11 @@ import UndoToast from '@/components/UndoToast'
 import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, randomConfigAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, missedPracticeAtom, randomConfigAtom } from '@/store'
 import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
-import { useCallback, useContext, useEffect, useState } from 'react'
+import { useCallback, useContext, useEffect, useLayoutEffect, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 
@@ -32,6 +32,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
   const [beforeRestart, setBeforeRestart] = useState<TypingState>()
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const randomConfig = useAtomValue(randomConfigAtom)
   const repeatChapter = useRepeatChapter()
   const { language } = useAtomValue(currentDictInfoAtom)
@@ -58,8 +59,9 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
     return () => window.clearTimeout(timer)
   }, [beforeRestart])
 
-  // Another chapter has its own words, and the old progress does not belong to it.
-  useEffect(() => setBeforeRestart(undefined), [currentDictId, currentChapter])
+  // Another chapter has its own words, and the old progress does not belong to it. The missed words and the whole chapter are not the same either.
+  // A layout effect, so that it is never on show for them, not even for a moment.
+  useLayoutEffect(() => setBeforeRestart(undefined), [currentDictId, currentChapter, isFinished, isMissedPractice])
 
   const [isResumeShown, setIsResumeShown] = useState(false)
   useEffect(() => {

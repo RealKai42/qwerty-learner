@@ -631,13 +631,15 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     const pending = pendingRecordRef.current
     if (!pending.saved) {
       pending.saved = true
+      const isPeeked = takeShown(word, pending.practiceId) || isPeekedRef.current
+      if (isPeeked) dispatch({ type: TypingStateActionType.REPORT_PEEKED_WORD })
       saveWordRecord(
         pending.createRecord({
           word: word.name,
           wrongCount: wordState.wrongCount,
           letterTimeArray: wordState.letterTimeArray,
           letterMistake: wordState.letterMistake,
-          isPeeked: takeShown(word, pending.practiceId) || isPeekedRef.current,
+          isPeeked,
           dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
         }),
         pending.draft ?? createWordDraft(),

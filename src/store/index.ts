@@ -17,6 +17,7 @@ import type {
   PronunciationType,
   WordDictationOpenBy,
   WordDictationType,
+  WordWithIndex,
 } from '@/typings'
 import type { ReviewRecord } from '@/utils/db/record'
 import { defaultsBeside } from '@/utils/hotkeys'
@@ -148,13 +149,26 @@ export const dailyReviewConfigAtom = atomForConfig('dailyReviewConfig', {
   isDictation: true,
 })
 
+/**
+ * Set while the words that the user missed in a chapter are typed once more. They are typed from memory, and the switch
+ * for that is not the one of the chapters. `chapterWords` leads back to the whole chapter.
+ */
+export const missedPracticeAtom = atom<{ isDictation: boolean; chapterWords: WordWithIndex[] } | null>(null)
+
 /** The dictation as it applies to the current practice. */
 export const activeDictationConfigAtom = atom(
   (get) => {
     const config = get(wordDictationConfigAtom)
+    const missedPractice = get(missedPracticeAtom)
+    if (missedPractice) return { ...config, isOpen: missedPractice.isDictation }
     return get(currentDictIdAtom) === DAILY_REVIEW_ID ? { ...config, isOpen: get(dailyReviewConfigAtom).isDictation } : config
   },
   (get, set, isOpen: boolean) => {
+    const missedPractice = get(missedPracticeAtom)
+    if (missedPractice) {
+      set(missedPracticeAtom, { ...missedPractice, isDictation: isOpen })
+      return
+    }
     if (get(currentDictIdAtom) === DAILY_REVIEW_ID) set(dailyReviewConfigAtom, (old) => ({ ...old, isDictation: isOpen }))
     else set(wordDictationConfigAtom, (old) => (isOpen ? { ...old, isOpen, openBy: 'user' } : { ...old, isOpen }))
   },

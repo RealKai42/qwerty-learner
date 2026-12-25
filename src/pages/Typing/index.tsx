@@ -20,7 +20,15 @@ import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
 import { idDictionaryMap } from '@/resources/dictionary'
-import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
+import {
+  currentChapterAtom,
+  currentDictIdAtom,
+  currentDictInfoAtom,
+  infoPanelStateAtom,
+  isReviewModeAtom,
+  missedPracticeAtom,
+  randomConfigAtom,
+} from '@/store'
 import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { isLegal } from '@/utils'
@@ -29,7 +37,7 @@ import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
-import { useAtomValue, useSetAtom } from 'jotai'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -54,6 +62,7 @@ const App: React.FC = () => {
   const openChapter = useSetAtom(openChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const [missedPractice, setMissedPractice] = useAtom(missedPracticeAtom)
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
   const getSavedProgress = useChapterProgress(words, chapterWords, state)
@@ -131,6 +140,7 @@ const App: React.FC = () => {
       const isFromOtherChapter = showChapter(isReviewMode ? 'review' : `${currentDictId}/${currentChapter}`)
       // The words of the user can change in another tab. The results stay on show.
       if (state.isFinished && !isFromOtherChapter && isCustomDictId(currentDictId)) return
+      setMissedPractice(null)
       // The words of the same chapter can be set up again while the message is on show.
       setResumedIndex((old) => (isFromOtherChapter || old === savedProgress?.index ? savedProgress?.index : undefined))
       if (savedProgress) {
@@ -152,7 +162,7 @@ const App: React.FC = () => {
   // The user went on with this chapter in another tab. Going on from the old word here would lose that place.
   const followOtherTabRef = useRef<() => void>()
   followOtherTabRef.current = () => {
-    if (state.isTyping || state.isFinished) return
+    if (state.isTyping || state.isFinished || missedPractice) return
     const saved = getSavedProgress()
     // With other words than here, this tab is about to hear of them, and sets up the chapter then.
     if (!saved || saved.isChanged) return
@@ -173,7 +183,7 @@ const App: React.FC = () => {
   useLayoutEffect(() => {
     if (!state.isFinished) return
     saveChapterRecord(state)
-    chapterLogUploader()
+    if (!missedPractice) chapterLogUploader()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.isFinished])
 
@@ -216,7 +226,7 @@ const App: React.FC = () => {
   const { words: practiceWords } = state.chapterData
   const isAllKnown = chapterWords.length > 0 && words.length === 0 && practiceWords.length === 0
   // Right after a switch, the state still holds the words of the previous chapter.
-  const skippedCount = chapterWords.includes(practiceWords[0]) ? chapterWords.length - practiceWords.length : 0
+  const skippedCount = !missedPractice && chapterWords.includes(practiceWords[0]) ? chapterWords.length - practiceWords.length : 0
 
   const emptyListText = isAllKnown
     ? t('knownWords.allKnown', { total: chapterWords.length })
