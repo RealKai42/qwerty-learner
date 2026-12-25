@@ -1,4 +1,4 @@
-import { currentText, paste, pasteDialog as dialog, pasteEntry, startPasted } from './paste-helpers'
+import { currentText, pasteDialog as dialog, paste, pasteEntry, startPasted } from './paste-helpers'
 import type { Page } from './setup'
 import { expect, test } from './setup'
 import { readFileSync } from 'node:fs'
