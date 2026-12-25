@@ -271,23 +271,25 @@ test('what is exported can be imported again', async ({ page }) => {
     ['edema', '/ɪˈdimə/', 'n. 水肿, "浮肿"；积水'],
   ])
 
-  const csv = await (await save(/CSV/)).path()
-  await page.goto('/import-dict')
-  await page.locator('input[type="file"]').setInputFiles({ name: '再来.csv', mimeType: 'text/csv', buffer: readFileSync(csv) })
-  await page.getByRole('button', { name: '下一步' }).click()
-  await expect(page.getByRole('button', { name: /^保存 5 个词/ })).toBeVisible()
-  await page.getByRole('button', { name: /^保存 5 个词/ }).click()
-  await expect(page.getByText('按任意键开始')).toBeVisible()
-  const { dicts, words: saved } = await readDicts(page)
-  const copy = dicts.find(({ name }) => name === '再来')
-  expect(saved.filter((word) => word.dict === copy?.id).map(({ name, trans, usphone }) => [name, trans, usphone])).toEqual([
-    ['edema', ['n. 水肿, "浮肿"；积水'], 'ɪˈdimə'],
-    ['biopsy', ['释义 biopsy'], expect.any(String)],
-    // Said with letters that every word has.
-    ['suture', ['释义 suture'], 'sutur'],
-    ['sepsis', ['释义 sepsis'], expect.any(String)],
-    ['triage', ['释义 triage'], expect.any(String)],
-  ])
+  const files = { '再来.csv': await (await save(/CSV/)).path(), '又来.xlsx': await sheet.path() }
+  for (const [file, path] of Object.entries(files)) {
+    await page.goto('/import-dict')
+    await page.locator('input[type="file"]').setInputFiles({ name: file, mimeType: '', buffer: readFileSync(path) })
+    await page.getByRole('button', { name: '下一步' }).click()
+    await expect(page.getByRole('button', { name: /^保存 5 个词/ })).toBeVisible()
+    await page.getByRole('button', { name: /^保存 5 个词/ }).click()
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    const { dicts, words: saved } = await readDicts(page)
+    const copy = dicts.find(({ name }) => name === file.split('.')[0])
+    expect(saved.filter((word) => word.dict === copy?.id).map(({ name, trans, usphone }) => [name, trans, usphone])).toEqual([
+      ['edema', ['n. 水肿, "浮肿"；积水'], 'ɪˈdimə'],
+      ['biopsy', ['释义 biopsy'], expect.any(String)],
+      // Said with letters that every word has.
+      ['suture', ['释义 suture'], 'sutur'],
+      ['sepsis', ['释义 sepsis'], expect.any(String)],
+      ['triage', ['释义 triage'], expect.any(String)],
+    ])
+  }
 })
 
 test('a second tab follows what the first one changes', async ({ page, context }) => {

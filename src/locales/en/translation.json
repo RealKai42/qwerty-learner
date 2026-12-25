@@ -1333,19 +1333,26 @@
   "importDict": {
     "title": "Import a dictionary",
     "input": {
-      "lead": "Paste your word list below, or choose a file. One word or phrase per line, with or without its meaning; missing meanings and phonetics are filled in. Two columns copied from Excel work as well.",
+      "lead": "Choose an Excel file, or paste your word list below. One word or phrase per line, with or without its meaning; missing meanings and phonetics are filled in.",
       "label": "Word list",
       "placeholder": "abandon\t放弃\ntake off  起飞；脱下\nresilience",
       "chooseFile": "Choose a file",
-      "fileHint": "CSV or TXT. You can also drop a file here",
+      "fileHint": "Excel (.xlsx), CSV or TXT. You can also drop a file here.",
       "lines_one": "{{count}} line",
       "lines_other": "{{count}} lines",
       "next": "Next",
       "problem": {
-        "excel": "This is an Excel file, which cannot be read yet. Open it, select the two columns, copy and paste them above, or save it as CSV.",
-        "unreadable": "This file is not text. Please choose a CSV or TXT file.",
+        "oldExcel": "This spreadsheet is in an old format that can’t be read. Open it in Excel or WPS and save it as .xlsx, or copy the columns with the words and meanings and paste them above.",
+        "locked": "This Excel file has a password. Open it, save it without the password and choose it again, or copy the words and paste them above.",
+        "broken": "This file can’t be opened and may be damaged. Open it in Excel or WPS, save it again and choose it, or copy the words and paste them above.",
+        "empty": "No words were found in this file.",
+        "offline": "The part that reads Excel files could not be loaded. Check your connection and choose the file again.",
+        "unreadable": "This kind of file can’t be read. Choose an Excel (.xlsx), CSV or TXT file.",
         "tooLarge": "This file is too large. A dictionary holds up to 20,000 words; split it into several files."
-      }
+      },
+      "reading": "Reading…",
+      "skipped": "No words were found in these sheets, so they were left out: {{names}}",
+      "nameSeparator": ", "
     },
     "ai": {
       "title": "Let an AI tidy it up",

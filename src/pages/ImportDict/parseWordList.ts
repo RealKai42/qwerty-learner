@@ -17,14 +17,14 @@ export type ParsedList = {
   separator: string
 }
 
-const HAN = /[\u3400-\u9fff]/
-const HEAD =
+export const HAN = /[\u3400-\u9fff]/
+export const HEAD =
   /^(#+\s*.+|(unit|day|lesson|chapter|list|module|week|part)\s*[-_]?\s*\d+\s*[^|\t]{0,30}|第\s*[\d一二三四五六七八九十百]+\s*[章单课天周].{0,30})$/i
 const POS =
   /(?:^|\s)(?:(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|phr|num|art|aux|det|abbr)(?:\.|(?=\s*[\u3400-\u9fff（(]))|(?:a|ad|interj|pl)\.(?=\s*[\u3400-\u9fff]))/i
 const POS_NAME = '(?:n|vt?|vi|vbl|a|ad|adj|adv|prep|conj|pron|int|interj|phr|num|art|aux|det|abbr|pl|modal v|link v|phr v)'
 /** "v. 放弃", "vt. & vi. 放弃", "[n.] 能力", or "v." alone. The dot has to be there: "art" and "ad" are also words. */
-const POS_LINE = new RegExp(
+export const POS_LINE = new RegExp(
   `^[[(（【]?${POS_NAME}\\.(?:\\s*[&/,，、]?\\s*${POS_NAME}\\.)*[\\])）】]?(?=$|[\\s\\u3400-\\u9fff&/,，;；:：[(（【<《…~])`,
   'i',
 )
@@ -142,7 +142,7 @@ function findSeparator(allLines: string[]): string {
 type Found = Pick<ParsedRow, 'name' | 'trans' | 'phone'>
 
 /** /ten/ is said with letters that every word has. */
-const isPhonetic = (cell: string) =>
+export const isPhonetic = (cell: string) =>
   !HAN.test(cell) && (PHONETIC.test(cell) || PHONETIC_LETTER.test(cell) || /^(\/[^/]+\/|\[[^\]]+\])$/.test(cell))
 const toPhone = (cell: string) => cell.replace(/^[/[]|[/\]]$/g, '')
 

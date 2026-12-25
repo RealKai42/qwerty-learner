@@ -1333,19 +1333,26 @@
   "importDict": {
     "title": "导入词库",
     "input": {
-      "lead": "把单词表粘贴到下面，或者选一个文件。每行一个单词或词组，后面可以跟释义；只有单词也可以，释义和音标会自动补上。从 Excel、WPS 里选中两列复制过来也行。",
+      "lead": "选一个 Excel 文件，或者把单词表粘贴到下面。每行一个单词或词组，后面可以跟释义；只有单词也可以，释义和音标会自动补上。",
       "label": "单词表",
       "placeholder": "abandon\t放弃\ntake off  起飞；脱下\nresilience",
       "chooseFile": "选择文件",
-      "fileHint": "CSV、TXT，也可以把文件拖进来",
+      "fileHint": "Excel（.xlsx）、CSV、TXT，也可以把文件拖进来",
       "next": "下一步",
       "problem": {
-        "excel": "这是 Excel 文件，暂时读不了。请打开它，选中单词和释义两列，复制后粘贴到上面；或者另存为 CSV 再选。",
-        "unreadable": "这个文件不是文字，读不了。请选 CSV 或 TXT 文件。",
+        "oldExcel": "这是旧格式的表格，读不了。请用 Excel 或 WPS 打开它，另存为 .xlsx 再选；或者选中单词和释义两列，复制后粘贴到上面。",
+        "locked": "这个 Excel 文件加了密码，读不了。请打开它，去掉密码保存后再选；或者把单词复制后粘贴到上面。",
+        "broken": "这个文件打不开，可能已经损坏。请用 Excel 或 WPS 打开它，重新保存后再选；或者把单词复制后粘贴到上面。",
+        "empty": "这个文件里没有找到单词。",
+        "offline": "没能加载读取 Excel 的功能，请检查网络后再选一次。",
+        "unreadable": "这种文件读不了。请选 Excel（.xlsx）、CSV 或 TXT 文件。",
         "tooLarge": "这个文件太大了。一本词库最多 20,000 个词，可以分成几个文件导入。"
       },
       "lines_one": "{{count}} 行",
-      "lines_other": "{{count}} 行"
+      "lines_other": "{{count}} 行",
+      "reading": "正在读取…",
+      "skipped": "这些工作表里没有找到单词，没有导入：{{names}}",
+      "nameSeparator": "、"
     },
     "ai": {
       "title": "让 AI 帮你整理",

@@ -235,14 +235,12 @@ test.describe('files', () => {
     await expect(rows(page)).toHaveCount(2)
   })
 
-  test('an Excel file or a picture is refused with a way out, and the text stays', async ({ page }) => {
+  test('a picture is refused, and the text stays', async ({ page }) => {
     await openImport(page)
     await list(page).fill('abandon 放弃')
-    await choose(page, 'words.xlsx', Buffer.from([0x50, 0x4b, 0x03, 0x04, 0x14, 0x00, 0x06, 0x00]))
-    await expect(page.getByRole('alert')).toContainText('这是 Excel 文件')
-    await expect(list(page)).toHaveValue('abandon 放弃')
     await choose(page, 'photo.png', Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0x00, 0x00, 0x00, 0x0d, 0xff, 0xfe]))
-    await expect(page.getByRole('alert')).toContainText('不是文字')
+    await expect(page.getByRole('alert')).toContainText('这种文件读不了')
+    await expect(list(page)).toHaveValue('abandon 放弃')
     // Typing takes the message away.
     await list(page).pressSequentially('\nability 能力')
     await expect(page.getByRole('alert')).toHaveCount(0)
