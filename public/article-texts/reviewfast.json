@@ -1,0 +1,76 @@
+[
+ [
+  {
+   "en": "At Google, we optimize for the speed at which a team of developers can produce a product together,",
+   "zh": "在谷歌，我们优化的是一个团队共同做出产品的速度，"
+  },
+  {
+   "en": "as opposed to optimizing for the speed at which an individual developer can write code.",
+   "zh": "而不是某个开发者写代码的速度。"
+  },
+  {
+   "en": "The speed of individual development is important, it's just not as important as the velocity of the entire team.",
+   "zh": "个人的开发速度也重要，只是不如整个团队的速度重要。"
+  }
+ ],
+ [
+  {
+   "en": "When code reviews are slow, several things happen:",
+   "zh": "代码评审一慢，会发生几件事："
+  }
+ ],
+ [
+  {
+   "en": "The velocity of the team as a whole is decreased.",
+   "zh": "整个团队的速度下降了。"
+  },
+  {
+   "en": "Yes, the individual who doesn't respond quickly to the review gets other work done.",
+   "zh": "没错，那个迟迟不回复评审的人，自己手上的活是做完了。"
+  },
+  {
+   "en": "However, new features and bug fixes for the rest of the team are delayed by days, weeks, or months as each CL waits for review and re-review.",
+   "zh": "可是团队其他人的新功能和缺陷修复，却因为每个改动都在等评审、等再次评审，被耽搁几天、几周甚至几个月。"
+  }
+ ],
+ [
+  {
+   "en": "Developers start to protest the code review process.",
+   "zh": "开发者开始对评审流程不满。"
+  },
+  {
+   "en": "If a reviewer only responds every few days, but requests major changes to the CL each time, that can be frustrating and difficult for developers.",
+   "zh": "如果评审者隔好几天才回复一次，每次又要求大改，开发者会觉得沮丧，也很难办。"
+  },
+  {
+   "en": "Often, this is expressed as complaints about how \"strict\" the reviewer is being.",
+   "zh": "这种不满常常表现为抱怨评审者太“严格”。"
+  },
+  {
+   "en": "If the reviewer requests the same substantial changes (changes which really do improve code health),",
+   "zh": "如果评审者要求的还是同样大的改动（确实能改善代码健康的改动），"
+  },
+  {
+   "en": "but responds quickly every time the developer makes an update, the complaints tend to disappear.",
+   "zh": "但开发者每次更新之后都能很快得到回复，抱怨往往就消失了。"
+  },
+  {
+   "en": "Most complaints about the code review process are actually resolved by making the process faster.",
+   "zh": "对评审流程的大多数抱怨，其实只要把流程变快就解决了。"
+  }
+ ],
+ [
+  {
+   "en": "Code health can be impacted.",
+   "zh": "代码的健康会受影响。"
+  },
+  {
+   "en": "When reviews are slow, there is increased pressure to allow developers to submit CLs that are not as good as they could be.",
+   "zh": "评审一慢，放开发者提交不够好的改动的压力就变大。"
+  },
+  {
+   "en": "Slow reviews also discourage code cleanups, refactorings, and further improvements to existing CLs.",
+   "zh": "缓慢的评审还会让人不愿意清理代码、重构，也不愿意继续改进手上的改动。"
+  }
+ ]
+]

@@ -4,6 +4,8 @@ import styles from '../../Sentence/components/Flow.module.css'
 import TypedSentence from '../../Sentence/components/TypedSentence'
 import type { Article } from '../article'
 import { getHeading } from '../article'
+import { TEXT_LINK } from '@/components/ui/styles'
+import { needsCredit } from '@/resources/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import classNames from 'classnames'
 import type { ReactNode } from 'react'
@@ -145,6 +147,7 @@ export function GoOnKey({ text }: { text: string }) {
 
 /** The name of the article and where it is from. A name that is only the first words would say them twice. */
 function ArticleTitle({ article, isGone }: { article: Article; isGone: boolean }) {
+  const { t } = useTranslation()
   const heading = getHeading(article)
   if (!heading) return null
   const { library } = article
@@ -156,6 +159,22 @@ function ArticleTitle({ article, isGone }: { article: Article; isGone: boolean }
       {library && (
         <p className="text-[13px] text-gray-500 dark:text-gray-400">
           {[library.titleZh, library.author, library.year].filter(Boolean).join('，')}
+          {needsCredit(library) && (
+            <>
+              {' · '}
+              <a
+                href={library.licenseUrl}
+                target="_blank"
+                rel="noreferrer"
+                // The keys belong to the text.
+                tabIndex={-1}
+                data-testid="license"
+                className={`underline decoration-gray-300 underline-offset-2 dark:decoration-gray-600 ${TEXT_LINK}`}
+              >
+                {t('article.license', { name: library.license })}
+              </a>
+            </>
+          )}
         </p>
       )}
     </div>

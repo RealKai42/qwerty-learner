@@ -1,0 +1,60 @@
+[
+ [
+  {
+   "en": "You've written things down.",
+   "zh": "你已经把事情写下来了。"
+  },
+  {
+   "en": "Ideally, everybody would read your documentation, but in reality, you'll have to remind others that this knowledge exists.",
+   "zh": "理想情况下，每个人都会读你的文档，但实际上，你得提醒别人这些内容的存在。"
+  }
+ ],
+ [
+  {
+   "en": "Having everything written down, however, helps depersonalize situations when you do need to enforce your rules.",
+   "zh": "不过，把一切都写下来之后，真要执行规则的时候，事情就不再是针对个人的了。"
+  }
+ ],
+ [
+  {
+   "en": "Saying no isn't fun, but \"Your contribution doesn't match this project's criteria\" feels less personal than \"I don't like your contribution\".",
+   "zh": "说“不”并不好受，但“你的贡献不符合这个项目的标准”，听起来就不像“我不喜欢你的贡献”那样针对个人。"
+  }
+ ],
+ [
+  {
+   "en": "Saying no applies to many situations you'll come across as a maintainer:",
+   "zh": "作为维护者，你会在很多场合需要说“不”："
+  },
+  {
+   "en": "feature requests that don't fit the scope, someone derailing a discussion, doing unnecessary work for others.",
+   "zh": "不在范围之内的功能请求，有人把讨论带偏，替别人做不必要的工作。"
+  }
+ ],
+ [
+  {
+   "en": "One of the most important places you'll practice saying no is on your issue and pull request queue.",
+   "zh": "你要练习说“不”的最重要的地方之一，就是议题和合并请求的队列。"
+  },
+  {
+   "en": "As a project maintainer, you'll inevitably receive suggestions that you don't want to accept.",
+   "zh": "作为项目维护者，你难免会收到一些不想接受的建议。"
+  }
+ ],
+ [
+  {
+   "en": "Maybe the contribution changes your project's scope or doesn't match your vision.",
+   "zh": "也许这个贡献改变了项目的范围，或者不符合你的愿景。"
+  },
+  {
+   "en": "Maybe the idea is good, but the implementation is poor.",
+   "zh": "也许想法是好的，但实现得很差。"
+  }
+ ],
+ [
+  {
+   "en": "Regardless of the reason, it is possible to tactfully handle contributions that don't meet your project's standards.",
+   "zh": "不管是什么原因，不符合项目标准的贡献，都是可以得体地处理的。"
+  }
+ ]
+]

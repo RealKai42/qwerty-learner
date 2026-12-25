@@ -34,6 +34,25 @@ export function Figure({ title, note, actions, children }: HeadingProps & { chil
   )
 }
 
+export type Total = { name: string; value: string; unit?: string }
+
+/** A few large numbers. */
+export function Totals({ totals }: { totals: Total[] }) {
+  return (
+    <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-3">
+      {totals.map(({ name, value, unit }) => (
+        <div key={name} className="flex flex-col-reverse">
+          <dt className="text-sm text-gray-500 dark:text-gray-400">{name}</dt>
+          <dd className="flex items-baseline text-[28px] font-semibold tabular-nums leading-9 text-gray-900 dark:text-gray-100">
+            {value}
+            {unit && <span className="ml-1 text-[15px] font-medium leading-none">{unit}</span>}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
 export function Columns({ children }: { children: ReactNode }) {
   return <div className="mt-9 grid grid-cols-1 gap-x-12 gap-y-9 md:grid-cols-2">{children}</div>
 }

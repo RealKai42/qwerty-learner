@@ -43,7 +43,7 @@ export default function HoursChart({ stats }: { stats: Stats }) {
                           height={ROW}
                           fill="transparent"
                           data-tip={`${weekdays[weekday]} ${hour}:00\n${
-                            count > 0 ? t('analysis.hours.words', { total: formatNumber(count) }) : t('analysis.calendar.none')
+                            count > 0 ? t('analysis.hours.letters', { total: formatNumber(count) }) : t('analysis.calendar.none')
                           }`}
                         />
                       </g>

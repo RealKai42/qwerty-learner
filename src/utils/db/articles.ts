@@ -1,7 +1,7 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
-import type { SentenceMistake, SentenceMode } from './sentences'
-import { isMistakeList, isSentenceMode } from './sentences'
+import type { SentenceMistake, SentenceMode, WordKeys } from './sentences'
+import { isMistakeList, isSentenceMode, withValidKeys } from './sentences'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -74,6 +74,8 @@ export interface IArticleRecord {
   correctCount: number
   wrongCount: number
   mistakes: SentenceMistake[]
+  /** One for each word that was typed. */
+  keys?: WordKeys[]
 }
 
 /** A database of its own, for the same reason as the word book: older versions could not open a newer RecordDB. */
@@ -114,7 +116,7 @@ const isLine = (value: unknown) => isObject(value) && isCount(value.id) && isTex
 const isLineList = (value: unknown) =>
   Array.isArray(value) && value.length > 0 && value.every(isLine) && new Set(value.map(({ id }) => id)).size === value.length
 const isScore = (value: unknown) => isObject(value) && isCount(value.wpm) && isCount(value.accuracy)
-const isProgressRow = (value: unknown): value is IArticleProgress =>
+export const isProgressRow = (value: unknown): value is IArticleProgress =>
   isObject(value) &&
   isText(value.id) &&
   isText(value.round) &&
@@ -124,7 +126,7 @@ const isProgressRow = (value: unknown): value is IArticleProgress =>
   Object.entries(value.scores).every(([mode, score]) => isSentenceMode(mode) && isScore(score)) &&
   Array.isArray(value.missed) &&
   value.missed.every((word) => typeof word === 'string')
-const isRecordRow = (value: unknown): value is IArticleRecord =>
+export const isRecordRow = (value: unknown): value is IArticleRecord =>
   isObject(value) &&
   [value.id, value.article, value.round].every(isText) &&
   [value.line, value.timeStamp, value.time, value.correctCount, value.wrongCount].every(isCount) &&
@@ -141,7 +143,7 @@ const readUnsavedCopy = (): Change[] => {
     const saved: unknown = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? '[]')
     if (!Array.isArray(saved)) return []
     return saved.flatMap((row: unknown): Change[] =>
-      isRecordRow(row) ? [toChange('records', row)] : isProgressRow(row) ? [toChange('progress', row)] : [],
+      isRecordRow(row) ? [toChange('records', withValidKeys(row))] : isProgressRow(row) ? [toChange('progress', row)] : [],
     )
   } catch {
     return []
@@ -377,7 +379,8 @@ export function parseArticles(value: unknown): ArticleBackup {
   ) {
     throw new Error('The backup has a broken article')
   }
-  return value as ArticleBackup
+  const backup = value as ArticleBackup
+  return { ...backup, records: backup.records.map(withValidKeys) }
 }
 
 async function findMissing<T extends { id: string }>(table: Table<unknown, string>, rows: T[]): Promise<T[]> {

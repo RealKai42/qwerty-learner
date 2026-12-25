@@ -1,0 +1,78 @@
+[
+ [
+  {
+   "en": "We should use an incremental, fast-paced style of software development to reduce the risk of failure.",
+   "zh": "我们应该用增量的、快节奏的方式开发软件，来降低失败的风险。"
+  },
+  {
+   "en": "We want to get working software into users' hands as early as possible",
+   "zh": "我们希望尽早把能用的软件交到用户手里，"
+  },
+  {
+   "en": "to give the design and development team opportunities to adjust based on user feedback about the service.",
+   "zh": "让设计和开发团队有机会根据用户对服务的反馈做出调整。"
+  },
+  {
+   "en": "A critical capability is being able to automatically test and deploy the service so that new features can be added often and be put into production easily.",
+   "zh": "一项关键的能力，是能自动测试和部署服务，这样新功能可以经常添加，也能轻松上线。"
+  }
+ ],
+ [
+  {
+   "en": "Ship a functioning \"minimum viable product\" (MVP) that solves a core user need as soon as possible,",
+   "zh": "尽快发布一个能用的“最小可行产品”，解决用户的一个核心需要，"
+  },
+  {
+   "en": "no longer than three months from the beginning of the project, using a \"beta\" or \"test\" period if needed",
+   "zh": "距离项目开始不超过三个月，必要时可以设一段“测试版”或“试用”期"
+  }
+ ],
+ [
+  {
+   "en": "Run usability tests frequently to see how well the service works and identify improvements that should be made",
+   "zh": "经常做可用性测试，看看服务好不好用，找出应该改进的地方"
+  }
+ ],
+ [
+  {
+   "en": "Ensure the individuals building the service communicate closely using techniques such as launch meetings, strategy rooms, daily standups, and team chat tools",
+   "zh": "确保做这项服务的人紧密沟通，办法包括启动会、作战室、每日站会和团队聊天工具"
+  }
+ ],
+ [
+  {
+   "en": "Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners",
+   "zh": "让交付团队保持小而专注；减少把这些团队和业务负责人隔开的组织层级"
+  }
+ ],
+ [
+  {
+   "en": "Release features and improvements multiple times each month",
+   "zh": "每个月多次发布新功能和改进"
+  }
+ ],
+ [
+  {
+   "en": "Create a prioritized list of features and bugs, also known as the \"feature backlog\" and \"bug backlog\"",
+   "zh": "把功能和缺陷各列成一份排好优先级的清单，也就是“功能待办”和“缺陷待办”"
+  }
+ ],
+ [
+  {
+   "en": "Use a source code version control system",
+   "zh": "使用源代码版本控制系统"
+  }
+ ],
+ [
+  {
+   "en": "Give the entire project team access to the issue tracker and version control system",
+   "zh": "让整个项目团队都能访问问题跟踪系统和版本控制系统"
+  }
+ ],
+ [
+  {
+   "en": "Use code reviews to ensure quality",
+   "zh": "用代码评审来保证质量"
+  }
+ ]
+]
