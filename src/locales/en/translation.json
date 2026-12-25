@@ -133,15 +133,15 @@
     "scanWith": "Scan with {{name}}"
   },
   "footer": {
-    "vscodeDescription": "Start practicing in any file with one click. Words appear in the status bar, and the extension catches your typing, so your document is not changed.",
+    "vscodeDescription": "We built a VS Code extension based on your suggestions. Start it in any file with one click and practice whenever you like. Words appear in the status bar, and the extension intercepts your typing so the open document is not changed.",
     "vscodeGithub": "GitHub project",
     "vscodeMarketplace": "Marketplace",
-    "communityJoin": "Talk to the developers about your experience and ideas, and hear about updates first.",
-    "redBookFollow": "Follow us on Xiaohongshu to see updates first, and to tell us what you think.",
+    "communityJoin": "In our user group you can talk to the developers, share your experience and suggestions, help us improve, and hear about updates early.",
+    "redBookFollow": "Follow us on Xiaohongshu for news and updates, and to share your experience and suggestions with us.",
     "redBookScan": "In Xiaohongshu, open “Me”, tap the menu in the top left corner, then choose Scan",
     "vscodeTitle": "VS Code extension",
-    "communityTitle": "WeChat group",
-    "redBookTitle": "Xiaohongshu",
+    "communityTitle": "User community",
+    "redBookTitle": "Xiaohongshu community",
     "links": {
       "about": "About Qwerty Learner",
       "redBook": "Xiaohongshu",
@@ -151,7 +151,11 @@
       "email": "Email",
       "friendLinks": "Friend links"
     },
-    "communityScan": "Scan with WeChat, and mention qwerty when you add us"
+    "communityScan": "Scan with WeChat, and mention qwerty when you add us",
+    "about": "Qwerty Learner is an open source project that aims to offer a reliable, high-quality typing practice tool.",
+    "communityInvite": "Your feedback is what keeps us improving. Join the group and help us build a better Qwerty Learner!",
+    "communityThanks": "Thank you again for your support!",
+    "redBookInvite": "Your feedback is what keeps us improving. Follow our Xiaohongshu account and help us build a better Qwerty Learner!"
   },
   "analysis": {
     "title": "Statistics",
@@ -418,9 +422,9 @@
     "mistakes": "Mistakes",
     "review": "Review",
     "request": {
-      "title": "Want more dictionaries?",
+      "title": "Want to add more dictionaries?",
       "button": "Find more dictionaries",
-      "description": "If you can code a little, follow the guide (in Chinese) to add a new dictionary to this open source project.",
+      "description": "If you can code a little, follow our dictionary guide (in Chinese) to add a new dictionary to this open source project. Contributions are very welcome!",
       "guide": "Open the dictionary guide"
     },
     "reviewCreatedAt": "Created {{time}}",

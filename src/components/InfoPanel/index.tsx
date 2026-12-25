@@ -13,7 +13,7 @@ type InfoPanelProps = {
   children: React.ReactNode
 }
 
-/** A small window with a title, a few lines and at most one picture. It looks like the settings window. */
+/** A small window with a title, some words to the reader and at most one picture. It looks like the settings window. */
 const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, children }) => {
   const { t } = useTranslation()
   return (
@@ -26,7 +26,7 @@ const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, childr
         <div className="fixed inset-0 overflow-y-auto">
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
-              <Dialog.Panel className="relative w-full max-w-sm rounded-xl bg-white px-6 pb-6 pt-5 text-left shadow-2xl dark:bg-gray-800">
+              <Dialog.Panel className="relative w-full max-w-md rounded-xl bg-white px-6 pb-6 pt-5 text-left shadow-2xl dark:bg-gray-800">
                 <button
                   type="button"
                   onClick={() => onClose()}
@@ -46,6 +46,17 @@ const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, childr
         </div>
       </Dialog>
     </Transition.Root>
+  )
+}
+
+/** What the makers want to say to the reader, in a few paragraphs. */
+export function InfoPanelLetter({ paragraphs }: { paragraphs: string[] }) {
+  return (
+    <div className="flex flex-col gap-3">
+      {paragraphs.map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
+    </div>
   )
 }
 

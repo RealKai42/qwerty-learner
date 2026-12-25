@@ -9,7 +9,11 @@ async function start(page: Page) {
   await expect(page.getByText('按任意键开始')).toBeHidden()
 }
 
-for (const name of ['小红书', '微信群', 'VS Code 插件']) {
+for (const [name, words] of [
+  ['小红书', '我们诚挚邀请您关注我们的小红书账号，与我们一起打造更好的「Qwerty Learner」！'],
+  ['微信群', '我们诚挚邀请您加入我们的社群，与我们一起打造更好的「Qwerty Learner」！'],
+  ['VS Code 插件', '我们根据大家的建议开发了 VS Code 插件'],
+]) {
   test(`the window for ${name} in the footer looks like the other windows`, async ({ page }) => {
     await page.goto('/')
     await expect.poll(() => readWord(page)).toBe('cancel')
@@ -19,7 +23,8 @@ for (const name of ['小红书', '微信群', 'VS Code 插件']) {
     // One way to close it, at the top, and no button in a colour of its own.
     await expect(dialog.getByRole('button')).toHaveCount(1)
     await expect(dialog.getByRole('button', { name: '关闭对话框' })).toBeVisible()
-    await expect(dialog).not.toContainText('您')
+    // What the makers say to the people who use it is theirs to change.
+    await expect(dialog).toContainText(words)
     // A picture that does not load would leave a hole. They all come with the page, setup.ts fails a request to another site.
     for (const image of await dialog.locator('img').all()) {
       await expect.poll(() => image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth > 0)).toBe(true)

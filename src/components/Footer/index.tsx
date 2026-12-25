@@ -1,7 +1,7 @@
 import { DonationDialog, donationDialogAtom } from '../Donation'
 import redBookCode from '@/assets/redBook-code.jpg'
 import weChatGroupCode from '@/assets/weChat-group.png'
-import InfoPanel, { InfoPanelCode } from '@/components/InfoPanel'
+import InfoPanel, { InfoPanelCode, InfoPanelLetter } from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
 import { COLORED_ICON_BUTTON, OUTLINE_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
@@ -79,12 +79,14 @@ const Footer: React.FC = () => {
       </InfoPanel>
 
       <InfoPanel openState={infoPanelState.community} title={t('footer.communityTitle')} onClose={() => handleCloseInfoPanel('community')}>
-        <p>{t('footer.communityJoin')}</p>
+        <InfoPanelLetter
+          paragraphs={[t('footer.about'), t('footer.communityJoin'), t('footer.communityInvite'), t('footer.communityThanks')]}
+        />
         <InfoPanelCode src={weChatGroupCode} hint={t('footer.communityScan')} className="w-52" />
       </InfoPanel>
 
       <InfoPanel openState={infoPanelState.redBook} title={t('footer.redBookTitle')} onClose={() => handleCloseInfoPanel('redBook')}>
-        <p>{t('footer.redBookFollow')}</p>
+        <InfoPanelLetter paragraphs={[t('footer.about'), t('footer.redBookFollow'), t('footer.redBookInvite')]} />
         <InfoPanelCode src={redBookCode} hint={t('footer.redBookScan')} />
       </InfoPanel>
 
