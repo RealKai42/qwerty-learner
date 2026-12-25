@@ -419,6 +419,30 @@ test('an article is read word by word when the user has chosen that for the sent
   await expect(page.getByRole('radio', { name: '逐词' })).toBeChecked()
 })
 
+test('a word with a hyphen is read part by part, in the accent and at the volume of the settings', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('sentenceConfig', JSON.stringify({ readBy: 'word' }))
+    const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+    localStorage.setItem('pronunciation', JSON.stringify({ ...config, type: 'uk', volume: 0.4, rate: 1.5 }))
+    const played: string[] = []
+    Object.assign(window, { __played: played })
+    const play = HTMLAudioElement.prototype.play
+    HTMLAudioElement.prototype.play = function (this: HTMLAudioElement) {
+      if (this.src.includes('dictvoice') && !this.muted) {
+        const { searchParams } = new URL(this.src)
+        played.push(`${searchParams.get('audio')} ${searchParams.get('type')} ${this.volume} ${this.playbackRate}`)
+      }
+      return play.call(this)
+    }
+  })
+  await open(page)
+  await startPasted(page, 'A well-known writer lives here.')
+  await page.keyboard.type('A well-known', { delay: 60 })
+  const readPlayed = () => page.evaluate(() => (window as Window & { __played?: string[] }).__played)
+  // 1 is British at Youdao.
+  await expect.poll(readPlayed).toEqual(['a 1 0.4 1.5', 'well 1 0.4 1.5', 'known 1 0.4 1.5'])
+})
+
 test.describe('the way through the pages', () => {
   test('Esc, the back button and the sidebar lead to the list', async ({ page }) => {
     await page.goto('/')

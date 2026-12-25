@@ -205,6 +205,52 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
   await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
 
+for (const { title, finished, heading } of [
+  { title: 'the last chapter that was missing finishes the dictionary', finished: [0, 1], heading: /^「.+」练完了$/ },
+  { title: 'with a chapter still missing, the dictionary is not finished', finished: [0], heading: /^练完 7 章/ },
+  { title: 'the same chapter many times does not finish the dictionary', finished: [0, 0, 0], heading: /^练完 9 章/ },
+]) {
+  test(title, async ({ page }) => {
+    // 46 words in three chapters. The last one has six.
+    const dict = 'top_50_Prepositions'
+    await page.goto('/error-book')
+    await expect(page.getByText('还没有错词')).toBeVisible()
+    await page.evaluate(
+      ({ dict, finished }) =>
+        new Promise<void>((resolve, reject) => {
+          const open = indexedDB.open('RecordDB')
+          open.onsuccess = () => {
+            const transaction = open.result.transaction('chapterRecords', 'readwrite')
+            const record = { timeStamp: 1700000000, time: 60, correctCount: 100, wrongCount: 2, wordCount: 20, correctWordIndexes: [] }
+            for (let chapter = 0; chapter < 5; chapter += 1) {
+              transaction.objectStore('chapterRecords').add({ ...record, dict: 'cet4', chapter, wordNumber: 20 })
+            }
+            for (const chapter of finished) transaction.objectStore('chapterRecords').add({ ...record, dict, chapter, wordNumber: 20 })
+            transaction.oncomplete = () => {
+              open.result.close()
+              resolve()
+            }
+            transaction.onerror = () => reject(transaction.error)
+          }
+        }),
+      { dict, finished },
+    )
+    await page.addInitScript((dict) => {
+      localStorage.setItem('currentDict', JSON.stringify(dict))
+      localStorage.setItem('currentChapter', '2')
+    }, dict)
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    for (let i = 0; i < 6; i += 1) {
+      const word = await readWord(page)
+      await page.keyboard.type(word, { delay: 40 })
+      if (i < 5) await expect.poll(() => readWord(page)).not.toBe(word)
+    }
+    await expect(page.getByRole('dialog').getByRole('heading', { name: heading })).toBeVisible()
+  })
+}
+
 test('Enter and Space for the results do not close an invitation, and the keyboard still can', async ({ page }) => {
   await finishErrorBook(page)
   const dialog = page.getByRole('dialog')
