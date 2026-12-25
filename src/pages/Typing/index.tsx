@@ -196,15 +196,19 @@ const App: React.FC = () => {
   // Right after a switch, the state still holds the words of the previous chapter.
   const skippedCount = chapterWords.includes(practiceWords[0]) ? chapterWords.length - practiceWords.length : 0
 
+  const emptyListText = isAllKnown
+    ? t('knownWords.allKnown', { total: chapterWords.length })
+    : t(error ? 'practice.loadFailed' : 'wordList.loading')
+
   const getState = useStableCallback(() => state)
   // The same element, so that a key does not render the sidebar.
   const sidebar = useMemo(
     () => (
       <PracticeSidebar>
-        <WordList skippedCount={skippedCount} />
+        <WordList skippedCount={skippedCount} emptyText={emptyListText} />
       </PracticeSidebar>
     ),
-    [skippedCount],
+    [skippedCount, emptyListText],
   )
 
   return (

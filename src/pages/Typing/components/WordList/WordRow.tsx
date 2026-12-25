@@ -8,7 +8,7 @@ import type { LanguageType, Word, WordWithIndex } from '@/typings'
 import { useToggleWordBook } from '@/utils/db/word-book'
 import { useAtomValue } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
-import { memo, useRef, useState } from 'react'
+import { forwardRef, memo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
 
@@ -39,19 +39,10 @@ type WordRowProps = {
   onShowWord: (word: WordWithIndex) => void
 }
 
-function WordRow({
-  word,
-  index,
-  gridTemplateColumns,
-  isStacked,
-  isCurrent,
-  isPracticed,
-  wrongCount,
-  isSaved,
-  isWordCovered,
-  isMeaningCovered,
-  onShowWord,
-}: WordRowProps) {
+const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
+  { word, index, gridTemplateColumns, isStacked, isCurrent, isPracticed, wrongCount, isSaved, isWordCovered, isMeaningCovered, onShowWord },
+  ref,
+) {
   const { t } = useTranslation()
   const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
   // Loading the sounds of all words would slow down the opening of the list. The pointer comes before the click.
@@ -77,8 +68,10 @@ function WordRow({
 
   return (
     <li
+      ref={ref}
+      tabIndex={isCurrent ? -1 : undefined}
       aria-current={isCurrent || undefined}
-      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg px-2 py-1.5 ${
+      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg px-2 py-1.5 focus:outline-none ${
         isCurrent ? 'bg-indigo-100/70 dark:bg-indigo-500/20' : 'hover:bg-gray-100 dark:hover:bg-gray-700'
       }`}
       style={{ gridTemplateColumns }}
@@ -93,20 +86,21 @@ function WordRow({
         {isPracticed && !isCurrent ? <IconCheck aria-label={t('wordList.practiced')} className="h-4 w-4" /> : index + 1}
       </div>
       <div className={isStacked ? 'flex min-w-0 flex-col gap-0.5' : 'contents'}>
-        <Cell isCovered={isWordCovered} label={t('wordList.showWord', { number: index + 1 })} onShow={() => onShowWord(word)}>
+        <Cell
+          isCurrent={isCurrent}
+          isCovered={isWordCovered}
+          label={t('wordList.showWord', { number: index + 1 })}
+          onShow={() => onShowWord(word)}
+        >
           <div className={isStacked ? 'flex items-baseline gap-2.5' : ''}>
             <p className="break-words font-mono text-[17px] leading-6 text-gray-900 dark:text-gray-50">
               {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : writtenWord}
             </p>
-            {reading && (
-              <p className="truncate text-[13px] leading-5 text-gray-500 dark:text-gray-400" title={isWordCovered ? undefined : reading}>
-                {reading}
-              </p>
-            )}
+            {reading && <p className="break-words text-[13px] leading-5 text-gray-500 dark:text-gray-400">{reading}</p>}
           </div>
         </Cell>
         <div className="min-w-0">
-          <Cell isCovered={isMeaningCovered} label={t('wordList.showMeaning', { number: index + 1 })}>
+          <Cell isCurrent={isCurrent} isCovered={isMeaningCovered} label={t('wordList.showMeaning', { number: index + 1 })}>
             <div className="break-words text-sm leading-[22px] text-gray-600 dark:text-gray-300">
               {!isStacked && word.trans.length <= MAX_MEANING_LINES
                 ? word.trans.map((line, i) => <p key={i}>{line}</p>)
@@ -114,12 +108,12 @@ function WordRow({
             </div>
           </Cell>
           {wrongCount > 0 && (
-            <p className="text-xs leading-5 text-red-500 dark:text-red-400">{t('errorBook.mistakeCount', { count: wrongCount })}</p>
+            <p className="text-xs leading-5 text-red-600 dark:text-red-400">{t('errorBook.mistakeCount', { count: wrongCount })}</p>
           )}
         </div>
       </div>
-      <div className="-my-1 flex">
-        <span className={isSaved ? '' : ON_HOVER}>
+      <div className="-mx-1 -my-1 flex">
+        <span className={isSaved || isCurrent ? '' : ON_HOVER}>
           <WordBookButton isSaved={isSaved} onToggle={toggle} />
         </span>
         <span className={ON_HOVER}>
@@ -130,26 +124,28 @@ function WordRow({
             autoPlay={sound === 'playing'}
             className={ICON_BUTTON}
             iconClassName="h-[18px] w-[18px]"
-            label={t('wordBook.playWord', { word: writtenWord })}
+            // The name must not give the word away.
+            label={isWordCovered ? t('wordList.playWord', { number: index + 1 }) : t('wordBook.playWord', { word: writtenWord })}
             ref={wordPronunciationIconRef}
           />
         </span>
       </div>
     </li>
   )
-}
+})
 
-type CellProps = { isCovered: boolean; label: string; onShow?: () => void; children: ReactNode }
+type CellProps = { isCurrent: boolean; isCovered: boolean; label: string; onShow?: () => void; children: ReactNode }
 
 /** A covered cell keeps its size, so that the list does not move. A click shows this one. */
-function Cell({ isCovered, label, onShow, children }: CellProps) {
+function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
   const [isShown, setIsShown] = useState(false)
+  const cellRef = useRef<HTMLDivElement>(null)
   // The next time that the column is covered, all of it is.
   if (!isCovered && isShown) setIsShown(false)
 
   const isHidden = isCovered && !isShown
   return (
-    <div className="relative min-w-0">
+    <div ref={cellRef} tabIndex={-1} className="relative min-w-0 focus:outline-none">
       <div className={isHidden ? 'invisible' : ''}>{children}</div>
       {isHidden && (
         <button
@@ -157,10 +153,16 @@ function Cell({ isCovered, label, onShow, children }: CellProps) {
           aria-label={label}
           onClick={(e) => {
             e.stopPropagation()
+            // The button goes away, and the focus would go with it.
+            cellRef.current?.focus({ preventScroll: true })
             setIsShown(true)
             onShow?.()
           }}
-          className="absolute inset-x-0 inset-y-0.5 rounded-md bg-gray-200/70 transition-colors hover:bg-gray-300/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:bg-gray-600/60 dark:hover:bg-gray-600"
+          className={`absolute inset-x-0 inset-y-0.5 rounded-md transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+            isCurrent
+              ? 'bg-indigo-200/80 hover:bg-indigo-300/70 dark:bg-indigo-400/40 dark:hover:bg-indigo-400/50'
+              : 'bg-gray-200/80 hover:bg-gray-300/80 dark:bg-gray-600/60 dark:hover:bg-gray-600'
+          }`}
         />
       )}
     </div>

@@ -81,6 +81,33 @@ test('scrolls with the keyboard right after it opens', async ({ page }) => {
   await expect(list(page).getByRole('button', { name: '关闭单词列表' })).toBeVisible()
 })
 
+test('the keys still scroll after a column was covered with the mouse', async ({ page }) => {
+  await page.waitForTimeout(400)
+  await list(page).getByRole('button', { name: '遮住释义' }).click()
+  const readTop = () => row(page, 1).evaluate((element) => element.getBoundingClientRect().top)
+  const expectKeysToScroll = async () => {
+    const top = await readTop()
+    await page.keyboard.press('PageDown')
+    await expect.poll(readTop).toBeLessThan(top - 100)
+    await page.keyboard.press('Home')
+    await expect.poll(readTop).toBe(top)
+  }
+  await expectKeysToScroll()
+  await list(page).getByRole('button', { name: '显示第 2 个词的释义' }).click()
+  await expectKeysToScroll()
+  await row(page, 2).getByRole('button', { name: /播放/ }).click()
+  await expectKeysToScroll()
+})
+
+test('says that the words could not be loaded', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+  await page.route('**/dicts/CET6_T.json', (route) => route.abort())
+  await page.reload()
+  const text = await page.getByRole('alert').locator('p').first().innerText()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(list(page).getByText(text)).toBeVisible()
+})
+
 test('a dictation keeps the words to come covered, and a look at one counts as a look at the answer', async ({ page }) => {
   await page.addInitScript(() =>
     localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen: true, type: 'hideAll', openBy: 'user' })),

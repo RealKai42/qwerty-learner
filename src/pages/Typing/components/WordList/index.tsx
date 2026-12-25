@@ -11,6 +11,7 @@ import { activeDictationConfigAtom, currentChapterAtom, currentDictInfoAtom, isR
 import type { WordWithIndex } from '@/typings'
 import { getChapterName } from '@/utils'
 import { useWordsInWordBook } from '@/utils/db/word-book'
+import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { Dialog } from '@headlessui/react'
 import { useAtomValue } from 'jotai'
 import type { RefObject } from 'react'
@@ -21,11 +22,17 @@ import IconEyeOff from '~icons/tabler/eye-off'
 import ListIcon from '~icons/tabler/list'
 import IconX from '~icons/tabler/x'
 
-export default function WordList({ skippedCount }: { skippedCount: number }) {
+type WordListProps = {
+  skippedCount: number
+  /** Why there are no words. */
+  emptyText: string
+}
+
+export default function WordList({ skippedCount, emptyText }: WordListProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
-  const listRef = useRef<HTMLDivElement>(null)
+  const focusRef = useRef<HTMLElement>(null)
 
   const [isOpen, setIsOpen] = useState(false)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
@@ -48,7 +55,7 @@ export default function WordList({ skippedCount }: { skippedCount: number }) {
     <>
       <SidebarButton Icon={ListIcon} text={t('sidebar.wordList')} label={t('header.wordList')} onClick={openModal} />
 
-      <Drawer open={isOpen} onClose={closeModal} initialFocus={listRef} classNames="max-w-[calc(100vw-3rem)] bg-white dark:bg-gray-800">
+      <Drawer open={isOpen} onClose={closeModal} initialFocus={focusRef} classNames="max-w-[calc(100vw-3rem)] bg-white dark:bg-gray-800">
         <Dialog.Title
           as="h3"
           className="flex items-center justify-between py-3 pl-5 pr-3 text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-100"
@@ -64,20 +71,23 @@ export default function WordList({ skippedCount }: { skippedCount: number }) {
             <IconX className="h-5 w-5" />
           </button>
         </Dialog.Title>
-        <List skippedCount={skippedCount} listRef={listRef} />
+        <List skippedCount={skippedCount} emptyText={emptyText} focusRef={focusRef} />
       </Drawer>
     </>
   )
 }
 
-type ListProps = { skippedCount: number; listRef: RefObject<HTMLDivElement> }
+type ListProps = WordListProps & {
+  /** What has the focus when the list opens. */
+  focusRef: RefObject<HTMLElement>
+}
 
-/** Room for 19 letters. With a longer word, such as a name in a programming dictionary, the meanings are under the words. */
+/** Room for 19 letters. With a longer word that has no space, such as a name in a programming dictionary, the meanings are under the words. */
 const MAX_WORD_WIDTH = 204
 const MIN_WORD_WIDTH = 124
 
 /** Only the open list follows the practice. It is a new one each time, so nothing stays covered from the last time. */
-function List({ skippedCount, listRef }: ListProps) {
+function List({ skippedCount, emptyText, focusRef }: ListProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state } = useContext(TypingContext)!
@@ -93,10 +103,21 @@ function List({ skippedCount, listRef }: ListProps) {
   const isPracticed = (index: number) => index !== currentIndex && userInputLogs[index]?.correctCount > 0
   const practicedCount = words.filter((_, index) => isPracticed(index)).length
 
+  // The words that are on show at once were typed already, but going back to one is not typing it from memory.
+  useEffect(() => {
+    if (isDictation)
+      markShown(
+        words.filter((_, index) => isPracticed(index)),
+        state.practiceId,
+      )
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  const listRef = useRef<HTMLDivElement>(null)
   // The list opens at the current word. A layout effect is too early: the dialog is not on the page yet, and has no size.
   useEffect(() => {
     const list = listRef.current
-    const row = list?.querySelector('[aria-current]')
+    const row = focusRef.current
     if (!list || !row) return
     const listBox = list.getBoundingClientRect()
     const rowBox = row.getBoundingClientRect()
@@ -112,17 +133,32 @@ function List({ skippedCount, listRef }: ListProps) {
     if (isDictation) markShown([word], state.practiceId)
   })
 
-  const wordWidth = getWordWidth(words.map((word) => (word.notation ? getWrittenWord(word, language).replace(/\(.+?\)/g, '') : word.name)))
-  const isStacked = wordWidth > MAX_WORD_WIDTH
-  const gridTemplateColumns = isStacked
-    ? '1.5rem minmax(0, 1fr) 4rem'
-    : `1.5rem ${Math.max(wordWidth, MIN_WORD_WIDTH) / 16}rem minmax(0, 1fr) 4rem`
+  // After a click on a button, the keys scroll the list again. Someone who chose the button with Tab stays there.
+  const focusList = () => {
+    if (!isControlChosenByKeyboard()) focusRef.current?.focus({ preventScroll: true })
+  }
 
-  // The dictionary is still loading or could not be loaded, or all its words are known.
+  // The sound button gives up the focus after a click.
+  const keepFocus = () => {
+    window.setTimeout(() => {
+      if (listRef.current && !listRef.current.contains(document.activeElement)) focusList()
+    })
+  }
+
+  const writtenWords = words.map((word) => (word.notation ? getWrittenWord(word, language).replace(/\(.+?\)/g, '') : word.name))
+  // A phrase goes on in the next line.
+  const isStacked = getWidth(writtenWords.flatMap((word) => word.split(/[ -]/))) > MAX_WORD_WIDTH
+  const wordWidth = Math.min(Math.max(getWidth(writtenWords), MIN_WORD_WIDTH), MAX_WORD_WIDTH)
+  const gridTemplateColumns = isStacked ? '1.5rem minmax(0, 1fr) 3.5rem' : `1.5rem ${wordWidth / 16}rem minmax(0, 1fr) 3.5rem`
+
   if (words.length === 0) {
     return (
-      <div ref={listRef} tabIndex={-1} className="px-5 text-sm text-gray-500 focus:outline-none dark:text-gray-400">
-        {t('wordList.empty')}
+      <div
+        ref={focusRef as RefObject<HTMLDivElement>}
+        tabIndex={-1}
+        className="px-5 text-sm text-gray-500 focus:outline-none dark:text-gray-400"
+      >
+        {emptyText}
       </div>
     )
   }
@@ -142,21 +178,27 @@ function List({ skippedCount, listRef }: ListProps) {
         <CoverButton
           isCovered={coveredWords !== 'none'}
           text={t(coveredWords === 'none' ? 'wordList.coverWords' : 'wordList.showWords')}
-          onClick={coveredWords === 'none' ? () => setCoveredWords('all') : showAllWords}
+          onClick={() => {
+            coveredWords === 'none' ? setCoveredWords('all') : showAllWords()
+            focusList()
+          }}
           className="col-start-2"
         />
         <CoverButton
           isCovered={areMeaningsCovered}
           text={t(areMeaningsCovered ? 'wordList.showMeanings' : 'wordList.coverMeanings')}
-          onClick={() => setAreMeaningsCovered(!areMeaningsCovered)}
+          onClick={() => {
+            setAreMeaningsCovered(!areMeaningsCovered)
+            focusList()
+          }}
         />
       </div>
-      {/* It has the focus when the list opens, so that the arrow keys scroll it. */}
-      <div ref={listRef} tabIndex={-1} className="min-h-0 flex-1 overflow-y-auto px-3 py-1.5 focus:outline-none">
+      <div ref={listRef} onClickCapture={keepFocus} className="min-h-0 flex-1 overflow-y-auto px-3 py-1.5">
         <ol className="grid" style={{ gridTemplateColumns: '100%' }}>
           {words.map((word, index) => (
             <WordRow
               key={`${word.name}_${index}`}
+              ref={currentIndex === index ? (focusRef as RefObject<HTMLLIElement>) : undefined}
               word={word}
               index={index}
               gridTemplateColumns={gridTemplateColumns}
@@ -176,8 +218,8 @@ function List({ skippedCount, listRef }: ListProps) {
   )
 }
 
-/** The width of the longest word in pixels, with letters of 17 px. */
-function getWordWidth(words: string[]) {
+/** The width of the longest text in pixels, with letters of 17 px. */
+function getWidth(words: string[]) {
   const widths = words.map((word) => Array.from(word).reduce((width, char) => width + (char > '\u2e7f' ? 17 : 10.3), 0))
   return Math.ceil(Math.max(0, ...widths)) + 6
 }
