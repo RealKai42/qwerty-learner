@@ -51,9 +51,7 @@ export default function OpenSource({ className }: { className: string }) {
       >
         <SupportPicture className="aspect-[470/250] md:relative md:aspect-auto md:[&>svg]:absolute" />
         <div className="px-5 pb-6 pt-6 md:self-center md:px-8 md:py-10 lg:px-12">
-          <h3
-            className={`text-[min(6.5vw,23px)] font-bold leading-snug tracking-tight [text-wrap:balance] md:text-[23px] lg:text-[30px] ${PHRASES}`}
-          >
+          <h3 className={`text-[min(6.5vw,23px)] font-bold leading-snug [text-wrap:balance] md:text-[23px] lg:text-[30px] ${PHRASES}`}>
             让下一个来练单词的人，也不用花钱
           </h3>
           <p className="mb-5 mt-2 text-base leading-relaxed text-gray-600 [text-wrap:pretty] dark:text-gray-300 md:mb-6 lg:text-[17px]">
