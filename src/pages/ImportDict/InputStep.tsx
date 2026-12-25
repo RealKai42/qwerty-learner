@@ -2,7 +2,8 @@ import AiPrompt from './AiPrompt'
 import type { FileProblem } from './readFile'
 import { readFile } from './readFile'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
-import type { ChangeEvent, DragEvent } from 'react'
+import { useStableCallback } from '@/hooks/useStableCallback'
+import type { ChangeEvent } from 'react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconFileText from '~icons/tabler/file-text'
@@ -53,25 +54,34 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
     event.target.value = ''
   }
 
-  const onDrop = (event: DragEvent) => {
+  // Anywhere in the window. Beside the text, the browser would open the file in place of the page or in a new tab.
+  const onDrop = useStableCallback((event: DragEvent) => {
     setIsOver(false)
-    const file = event.dataTransfer.files[0]
+    const file = event.dataTransfer?.files[0]
     if (!file) return
     event.preventDefault()
     void openFile(file)
-  }
+  })
+  useEffect(() => {
+    const onDragOver = (event: DragEvent) => {
+      if (!event.dataTransfer?.types.includes('Files')) return
+      event.preventDefault()
+      setIsOver(true)
+    }
+    // Without a related target, the file has left the window.
+    const onDragLeave = (event: DragEvent) => !event.relatedTarget && setIsOver(false)
+    window.addEventListener('dragover', onDragOver)
+    window.addEventListener('dragleave', onDragLeave)
+    window.addEventListener('drop', onDrop)
+    return () => {
+      window.removeEventListener('dragover', onDragOver)
+      window.removeEventListener('dragleave', onDragLeave)
+      window.removeEventListener('drop', onDrop)
+    }
+  }, [onDrop])
 
   return (
-    <div
-      onDragOver={(event) => {
-        if (!event.dataTransfer.types.includes('Files')) return
-        event.preventDefault()
-        setIsOver(true)
-      }}
-      onDragLeave={(event) => !event.currentTarget.contains(event.relatedTarget as Node | null) && setIsOver(false)}
-      onDrop={onDrop}
-      className="customized-scrollbar -mx-3 mt-3 flex min-h-0 flex-1 flex-col overflow-y-auto px-3 pb-4"
-    >
+    <div className="customized-scrollbar -mx-3 mt-3 flex min-h-0 flex-1 flex-col overflow-y-auto px-3 pb-4">
       <p className="text-sm leading-6 text-gray-600 dark:text-gray-300">{t('importDict.input.lead')}</p>
       <textarea
         ref={textRef}

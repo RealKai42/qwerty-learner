@@ -151,3 +151,92 @@ test('only words, some without a meaning, or all in one cell', () => {
   expect(read(sheet([['单词', '释义'], ['cat'], ['as well as'], ['fish', '鱼']]))).toEqual(['cat', 'as well as', 'fish | 鱼'])
   expect(read(sheet([['abandon v. 放弃'], ['ability n. 能力']]))).toEqual(['abandon | v. 放弃', 'ability | n. 能力'])
 })
+
+test('the translation of an example is no meaning', () => {
+  for (const head of ['翻译', '译文', '中文', '中文翻译', 'Translation']) {
+    const rows = [
+      ['单词', '释义', '例句', head],
+      ['abandon', '放弃', 'He abandoned the plan.', '他放弃了计划。'],
+    ]
+    expect(read(sheet(rows)), head).toEqual(['abandon | 放弃'])
+  }
+  expect(
+    read(
+      sheet([
+        ['单词', '例句', '翻译', '释义'],
+        ['able', 'I am able.', '我能够。', '能够的'],
+      ]),
+    ),
+  ).toEqual(['able | 能够的'])
+  // Nothing else says what the word means, or it is the second meaning.
+  expect(
+    read(
+      sheet([
+        ['单词', '例句', '翻译'],
+        ['able', 'I am able.', '能够的'],
+      ]),
+    ),
+  ).toEqual(['able | 能够的'])
+  expect(
+    read(
+      sheet([
+        ['单词', '释义1', '例句1', '释义2', '例句2'],
+        ['bank', '银行', 'A bank.', '河岸', 'The bank.'],
+      ]),
+    ),
+  ).toEqual(['bank | 银行；河岸'])
+})
+
+test('without a head, a meaning can end like a sentence, and a sentence is no word', () => {
+  expect(
+    read(
+      sheet([
+        ['abandon', '放弃。'],
+        ['ability', '能力。'],
+      ]),
+    ),
+  ).toEqual(['abandon | 放弃。', 'ability | 能力。'])
+  const rows = [
+    ['He abandoned it.', '他放弃了它。', 'abandon', '放弃'],
+    ['Are you able?', '你能吗？', 'able', '能够的'],
+  ]
+  expect(read(sheet(rows))).toEqual(['abandon | 放弃', 'able | 能够的'])
+  // With only an example and its translation, the site fills in the meaning.
+  expect(
+    read(
+      sheet([
+        ['abandon', 'He abandoned it.', '他放弃了它。'],
+        ['able', 'She is able.', '她能。'],
+      ]),
+    ),
+  ).toEqual(['abandon', 'able'])
+})
+
+test('a title that is not merged is no word, and several of them part the words into groups', () => {
+  expect(read(sheet([['2027 考研核心词汇'], ['共 5500 词'], ['abandon', '放弃'], ['ability', '能力']]))).toEqual([
+    'abandon | 放弃',
+    'ability | 能力',
+  ])
+  expect(read(sheet([['在学校'], ['school', '学校'], ['在家里'], ['home', '家']]))).toEqual([
+    '在学校 | school | 学校',
+    '在家里 | home | 家',
+  ])
+  expect(read(sheet([['2027 考研核心词汇'], ['abandon'], ['ability']]))).toEqual(['abandon', 'ability'])
+})
+
+test('a number before the word is left out', () => {
+  const words = ['1. abandon', '2、ability', '（3）able', '4.take off', '⑤ art', '24/7', '3.5 inch disk']
+  const names = ['abandon', 'ability', 'able', 'take off', 'art', '24/7', '3.5 inch disk']
+  const table = words.map((word) => [word, '释义'])
+  expect(parseWordList(sheetsToText([sheet([['单词', '释义'], ...table])]).text).rows.map(({ name }) => name)).toEqual(names)
+  expect(parseWordList(sheetsToText([sheet(table.slice(0, 5))]).text).rows.map(({ name }) => name)).toEqual(names.slice(0, 5))
+  // Pasted from Excel.
+  expect(
+    parseWordList(
+      table
+        .slice(0, 5)
+        .map((cells) => cells.join('\t'))
+        .join('\n'),
+    ).rows.map(({ name }) => name),
+  ).toEqual(names.slice(0, 5))
+})

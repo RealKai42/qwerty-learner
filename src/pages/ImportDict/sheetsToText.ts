@@ -1,4 +1,4 @@
-import { HAN, HEAD, POS_LINE, isPhonetic } from './parseWordList'
+import { HAN, HEAD, POS_LINE, isPhonetic, withoutNumber } from './parseWordList'
 import type { Sheet } from './readExcel'
 
 type Kind = 'word' | 'phone' | 'pos' | 'meaning' | 'group' | 'other'
@@ -35,10 +35,16 @@ function getHeadKind(cell: string): Kind | undefined {
 
 const isPos = (cell: string) =>
   /^[a-z./&,，、\s]{1,16}$/i.test(cell) && (POS_LINE.test(cell) || /^(n|v|vt|vi|adj|adv|prep|conj|pron|int|num|art|aux|phr)$/i.test(cell))
+/** "He abandoned it." and "Are you able?", but not "a.m." or "and so on." */
+const isSentence = (cell: string) => {
+  const count = cell.split(/\s+/).length
+  return count > 1 && (/[?!]$/.test(cell) || (cell.endsWith('.') && (count > 3 || /^[A-Z]/.test(cell))))
+}
 /** One word or a phrase, as opposed to a sentence, a part of speech or a number. */
 const isWord = (cell: string) =>
   /^[A-Za-z\uff21-\uff5a\u00c0-\u024f'’(][^\u3400-\u9fff]*$/.test(cell) &&
   cell.split(/\s+/).length <= 6 &&
+  !isSentence(cell) &&
   !isPhonetic(cell) &&
   !isPos(cell)
 
@@ -57,10 +63,33 @@ function guessKind(cells: string[]): Kind {
   const has = (test: (cell: string) => boolean, share: number) => filled.filter(test).length >= filled.length * share
   if (has(isPhonetic, 0.6)) return 'phone'
   if (has(isPos, 0.6)) return 'pos'
-  if (has(isWord, 0.6)) return 'word'
+  if (has((cell) => isWord(withoutNumber(cell)), 0.6)) return 'word'
   // The translation of an example is a whole sentence.
   if (has((cell) => HAN.test(cell), 0.5) && !has((cell) => /[。！？!?]$/.test(cell), 0.5)) return 'meaning'
   return 'other'
+}
+
+const EXAMPLE_HEAD = /例句|例子|造句|example|sentence/i
+const TRANSLATION_HEAD = /^(例?句?翻译|中文翻译|译文|中文|汉语|汉译|(chinese )?translation|chinese|trans)$/i
+
+/** "例句, 翻译": what stands behind an example is its translation, when another column has the meaning. */
+function leaveOutTranslations(kinds: Kind[], headRow: string[]) {
+  const isOfExample = kinds.map(
+    (kind, at) => kind === 'meaning' && EXAMPLE_HEAD.test(headRow[at - 1] ?? '') && TRANSLATION_HEAD.test(headRow[at].trim()),
+  )
+  if (!kinds.some((kind, at) => kind === 'meaning' && !isOfExample[at])) return
+  isOfExample.forEach((isLeftOut, at) => isLeftOut && (kinds[at] = 'other'))
+}
+
+/** The column with Chinese in it, when each of its cells ends like a sentence. The translation of an example does, too. */
+function findSentences(columns: string[][], isUnknown: (column: number) => boolean): number {
+  const isMostly = (cells: string[], test: (cell: string) => boolean) => {
+    const filled = cells.filter(Boolean)
+    return filled.length > 0 && filled.filter(test).length >= filled.length / 2
+  }
+  return columns.findIndex(
+    (cells, at) => isUnknown(at) && isMostly(cells, (cell) => HAN.test(cell)) && !isMostly(columns[at - 1] ?? [], isSentence),
+  )
 }
 
 type Column = { kind: Kind; at: number }
@@ -111,6 +140,7 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
     { length: width },
     (_, column): Kind => (headRow ? getHeadKind(headRow[column] ?? '') ?? 'other' : guessKind(columnOf(column))),
   )
+  if (headRow) leaveOutTranslations(kinds, headRow)
   const wordColumn = kinds.indexOf('word')
   if (wordColumn < 0) return undefined
   // A head with other names: "动物", "叫声" above "cat", "meow".
@@ -119,12 +149,31 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
   if (first !== undefined && HAN.test(firstWord) && !/[A-Za-z]/.test(firstWord)) body.splice(body.indexOf(first), 1)
   if (!kinds.includes('meaning')) {
     // Nothing in the head says "释义", but a column without a known name has Chinese in it.
-    const at = kinds.findIndex(
-      (kind, column) => kind === 'other' && !getHeadKind(headRow?.[column] ?? '') && guessKind(columnOf(column)) === 'meaning',
-    )
+    const isUnknown = (kind: Kind, column: number) => kind === 'other' && !getHeadKind(headRow?.[column] ?? '')
+    const clear = kinds.findIndex((kind, column) => isUnknown(kind, column) && guessKind(columnOf(column)) === 'meaning')
+    const at =
+      clear >= 0
+        ? clear
+        : findSentences(
+            kinds.map((_, column) => columnOf(column)),
+            (column) => isUnknown(kinds[column], column),
+          )
     if (at >= 0) kinds[at] = 'meaning'
     else if (!headRow && kinds.filter((kind) => kind === 'word').length > 1) return undefined
   }
+
+  // "2027 考研核心词汇" alone in its row is a title. One at the top is that of the table, several are those of groups.
+  const isLoose = (number: number) => {
+    const cells = rows.get(number) ?? []
+    return isTitle(cells) && HAN.test(cells[wordColumn] ?? '') && !HEAD.test(cells[wordColumn])
+  }
+  const firstRow = body.findIndex((number) => !isTitle(rows.get(number) ?? []))
+  const above = body.slice(0, Math.max(firstRow, 0)).filter(isLoose)
+  const between = new Set(
+    body.slice(Math.max(firstRow, 0)).filter((number) => isLoose(number) && !/[A-Za-z]/.test(rows.get(number)?.[wordColumn] ?? '')),
+  )
+  if (between.size > 0 && above.length > 0) between.add(above[above.length - 1])
+  above.forEach((number) => !between.has(number) && body.splice(body.indexOf(number), 1))
 
   // A merged cell has its text in the first row only. It is said of every word beside it, unless it is the word.
   for (const { top, left, bottom } of merges) {
@@ -152,7 +201,7 @@ function readTable({ rows: sparse, merges }: Sheet): Entry[] | undefined {
       if (cells.join('\t') === headLine) continue
       const [only, ...others] = cells.filter(Boolean)
       const isAcross = () => merges.some(({ top, left, right }) => top === number && right > left && cells[left] === only)
-      if (only && others.length === 0 && (HEAD.test(only) || isAcross())) {
+      if (only && others.length === 0 && (HEAD.test(only) || between.has(number) || isAcross())) {
         startGroup(only.replace(/^#+\s*/, ''))
         continue
       }

@@ -139,6 +139,9 @@ function findSeparator(allLines: string[]): string {
   return ''
 }
 
+/** "1. abandon", "2、ability" or "（3）able" in a cell. "3.5 inch" and "24/7" have no such number. */
+export const withoutNumber = (cell: string) => cell.replace(/^(?:[(（]?\d{1,5}[.．、)）]|[①-⑳])\s*(?=[A-Za-z])/, '')
+
 type Found = Pick<ParsedRow, 'name' | 'trans' | 'phone'>
 
 /** /ten/ is said with letters that every word has. */
@@ -159,14 +162,18 @@ function fromCells(allCells: string[]): Found {
   if (nameAt < 0) return { name: '', trans: cells.join(' ').trim(), phone: '' }
   const rest = cells.filter((cell, index) => index !== nameAt && cell)
   const phone = rest.find(isPhonetic) ?? ''
-  return { name: toHalfWidth(cells[nameAt]), trans: joinMeanings(rest.filter((cell) => cell !== phone)), phone: toPhone(phone) }
+  return {
+    name: withoutNumber(toHalfWidth(cells[nameAt])),
+    trans: joinMeanings(rest.filter((cell) => cell !== phone)),
+    phone: toPhone(phone),
+  }
 }
 
 /** Under a head, each cell is what the head says. */
 function fromColumns(cells: string[], head: string[]): Found {
   const under = (kind: RegExp) => cells.filter((cell, index) => cell && kind.test(head[index]))
   return {
-    name: toHalfWidth(under(WORD_HEAD)[0] ?? ''),
+    name: withoutNumber(toHalfWidth(under(WORD_HEAD)[0] ?? '')),
     trans: joinMeanings(under(MEANING_HEAD)),
     phone: toPhone(under(PHONETIC_HEAD)[0] ?? ''),
   }

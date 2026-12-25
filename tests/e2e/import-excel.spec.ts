@@ -72,7 +72,7 @@ test('an Excel file with a head, merged cells and several sheets becomes a dicti
   await expect(page.locator('header').getByText('Unit 1', { exact: true })).toBeVisible()
 })
 
-test('dropping a file anywhere on the page reads it', async ({ page }) => {
+test('dropping a file anywhere in the window reads it', async ({ page }) => {
   await openImport(page)
   const bytes = Array.from(workbook({ Sheet1: utils.aoa_to_sheet([['cat', '猫']]) }))
   const transfer = await page.evaluateHandle((bytes) => {
@@ -80,8 +80,16 @@ test('dropping a file anywhere on the page reads it', async ({ page }) => {
     data.items.add(new File([new Uint8Array(bytes)], 'words.xlsx'))
     return data
   }, bytes)
-  await page.getByRole('button', { name: '选择文件' }).dispatchEvent('drop', { dataTransfer: transfer })
-  await expect(list(page)).toHaveValue('单词\t释义\ncat\t猫')
+  for (const target of [
+    page.getByRole('button', { name: '选择文件' }),
+    page.getByRole('heading', { name: '导入词库' }),
+    page.locator('body'),
+  ]) {
+    await list(page).fill('')
+    await target.dispatchEvent('dragover', { dataTransfer: transfer })
+    await target.dispatchEvent('drop', { dataTransfer: transfer })
+    await expect(list(page)).toHaveValue('单词\t释义\ncat\t猫')
+  }
 })
 
 test('cells of every kind: parts in colours, readings, dates, numbers and marks that XML does not allow', async ({ page }) => {
