@@ -1,4 +1,4 @@
-import standTypingHandPosition from '@/assets/standard_typing_hand_position.png'
+import Keyboard from './Keyboard'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { Dialog, Transition } from '@headlessui/react'
@@ -12,13 +12,13 @@ export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: 
     <Transition appear show={isOpen} as={Fragment}>
       <Dialog as="div" className="relative z-50" onClose={onClose}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-          <div className="fixed inset-0 bg-black bg-opacity-25" />
+          <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />
         </Transition.Child>
 
         <div className="fixed inset-0 overflow-y-auto">
           <div className="flex min-h-full items-center justify-center p-4 text-center">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
-              <Dialog.Panel className="w-200  transform overflow-hidden rounded-xl bg-white p-6 text-left align-middle shadow-xl dark:bg-gray-800">
+              <Dialog.Panel className="relative w-full max-w-[44rem] rounded-xl bg-white p-6 text-left align-middle shadow-2xl dark:bg-gray-800">
                 <button
                   type="button"
                   onClick={onClose}
@@ -31,8 +31,8 @@ export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: 
                 <Dialog.Title as="h3" className="text-center text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-200">
                   {t('header.fingerPositionTitle')}
                 </Dialog.Title>
-                <div className="mt-8">
-                  <img className="block " src={standTypingHandPosition} alt="" />
+                <div className="mt-6">
+                  <Keyboard />
                 </div>
               </Dialog.Panel>
             </Transition.Child>

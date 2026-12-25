@@ -440,7 +440,16 @@
     "loopOff": "Once",
     "loopCount": "{{times}} times",
     "wordList": "Word list",
-    "closeWordList": "Close the word list"
+    "closeWordList": "Close the word list",
+    "finger": {
+      "picture": "Which finger presses each key",
+      "pinky": "Little finger",
+      "ring": "Ring finger",
+      "middle": "Middle finger",
+      "index": "Index finger",
+      "thumb": "Thumb",
+      "rest": "The deeper keys are where your fingers rest. F and J have a small ridge, so you can find them without looking."
+    }
   },
   "pronunciation": {
     "closed": "Sound off",
