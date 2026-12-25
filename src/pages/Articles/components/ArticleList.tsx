@@ -462,7 +462,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
                 const items = shownLibrary.filter(({ library }) => library?.level === level)
                 return (
                   <div key={level} className="mt-5 first-of-type:mt-3">
-                    <h3 className="px-2 pb-1 text-[13px] text-gray-500 dark:text-gray-400">
+                    <h3 className="pb-1 text-[13px] text-gray-500 dark:text-gray-400">
                       {t('article.levelCount', { level: t(`article.levels.${level}`), total: items.length })}
                     </h3>
                     <ul>{items.map(renderRow)}</ul>
