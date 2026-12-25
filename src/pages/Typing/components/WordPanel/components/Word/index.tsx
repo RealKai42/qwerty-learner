@@ -10,6 +10,7 @@ import { initialWordState } from './type'
 import type { WordState } from './type'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { useFadeOnChange } from '@/components/ui/motion'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { EXPLICIT_SPACE } from '@/constants'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
@@ -131,6 +132,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
 
   useEffect(() => setIsOftenWrong(false), [word])
 
+  const detailsRef = useFadeOnChange<HTMLDivElement>(word)
   const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
   /** The input length that has been judged. A shorter input means that the user deleted letters. */
   const judgedLengthRef = useRef(0)
@@ -710,7 +712,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
             ))}
           </div>
         </div>
-        <div className="flex min-h-[2rem] items-center justify-center gap-1.5">
+        <div ref={detailsRef} className="flex min-h-[2rem] items-center justify-center gap-1.5">
           {phoneticConfig.isOpen && <Phonetic word={word} />}
           {pronunciationIsOpen && (
             <WordPronunciationIcon

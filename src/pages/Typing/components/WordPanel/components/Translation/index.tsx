@@ -1,7 +1,9 @@
 import Tooltip from '@/components/Tooltip'
 import { SoundIcon } from '@/components/WordPronunciationIcon/SoundIcon'
+import { useFadeOnChange } from '@/components/ui/motion'
 import useSpeech from '@/hooks/useSpeech'
 import { fontSizeConfigAtom, isTextSelectableAtom, pronunciationConfigAtom } from '@/store'
+import type { Word } from '@/typings'
 import { useAtomValue } from 'jotai'
 import { memo, useCallback, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -17,12 +19,13 @@ const PART_OF_SPEECH = new RegExp(
 )
 
 export type TranslationProps = {
+  word: Word
   trans: string
   showTrans?: boolean
   onHoverChange?: (isHovered: boolean) => void
 }
 
-function Translation({ trans, showTrans = true, onHoverChange }: TranslationProps) {
+function Translation({ word, trans, showTrans = true, onHoverChange }: TranslationProps) {
   const { t } = useTranslation()
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
@@ -35,8 +38,10 @@ function Translation({ trans, showTrans = true, onHoverChange }: TranslationProp
   }, [speak])
 
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
+  const ref = useFadeOnChange<HTMLDivElement>(word)
   return (
     <div
+      ref={ref}
       className={`flex items-center justify-center  pb-4 pt-5`}
       onMouseEnter={() => onHoverChange?.(true)}
       onMouseLeave={() => onHoverChange?.(false)}

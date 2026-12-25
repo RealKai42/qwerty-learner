@@ -1,3 +1,4 @@
+import SidebarMark from './SidebarMark'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
 import { AnalysisPage, ArticlesPage, ErrorBookPage, SentencePage, WordBookPage } from '@/pages'
@@ -13,9 +14,9 @@ import IconWords from '~icons/tabler/letter-case'
 import IconNotebook from '~icons/tabler/notebook'
 
 const ITEM =
-  'flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
+  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
 const ITEM_OFF = 'text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100'
-const ITEM_ON = 'bg-gray-100 font-semibold text-gray-900 dark:bg-gray-800 dark:text-gray-100'
+const ITEM_ON = 'font-semibold text-gray-900 dark:text-gray-100'
 const ICON = 'h-5 w-5 shrink-0'
 const SEPARATOR = 'my-1 h-px w-8 shrink-0 bg-gray-200 dark:bg-gray-700'
 
@@ -143,6 +144,7 @@ function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }
       }}
       className={`${ITEM} ${current ? ITEM_ON : ITEM_OFF}`}
     >
+      {current && <SidebarMark path={to} />}
       <Icon className={`${ICON} ${current ? 'text-indigo-600 dark:text-indigo-300' : ''}`} />
       <span>{text}</span>
     </Link>

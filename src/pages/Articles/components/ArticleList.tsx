@@ -21,6 +21,7 @@ import LibrarySources from './LibrarySources'
 import NameInput from './NameInput'
 import Notice from './Notice'
 import PasteBox from './PasteBox'
+import PageContent from '@/components/PageContent'
 import { PageLoading } from '@/components/PageShell'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
@@ -68,17 +69,20 @@ export default function ArticleList() {
     unfinishedRef.current?.forEach(finishTypedArticle)
   }, [unfinishedKey])
 
-  if (!data) return <PageLoading />
   return (
-    <>
+    <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!!data}>
       {hasFailed && <SaveFailed text={t('article.saveFailed')} onRetry={retry} />}
-      <List
-        texts={data.texts}
-        progress={data.progress}
-        isEnglish={i18n.language === 'en'}
-        onOpen={(id, state) => navigate(getArticleUrl(id), { state: { isFromList: true, ...state } })}
-      />
-    </>
+      {data ? (
+        <List
+          texts={data.texts}
+          progress={data.progress}
+          isEnglish={i18n.language === 'en'}
+          onOpen={(id, state) => navigate(getArticleUrl(id), { state: { isFromList: true, ...state } })}
+        />
+      ) : (
+        <PageLoading />
+      )}
+    </PageContent>
   )
 }
 

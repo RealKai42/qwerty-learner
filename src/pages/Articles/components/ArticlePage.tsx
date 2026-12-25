@@ -34,6 +34,7 @@ import Notice from './Notice'
 import { useArticleInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
+import PageContent from '@/components/PageContent'
 import { PageLoading } from '@/components/PageShell'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { SettingSwitch } from '@/components/ui/setting-row'
@@ -292,6 +293,7 @@ export default function ArticlePage({ id }: { id: string }) {
   }
 
   const mode = article && round && (exercise?.mode ?? getMode(article, round.progress))
+  const isLoading = status !== 'failed' && (status === 'loading' || !article || !round || !mode)
   const missedWords = round?.progress.missed
   const getBlanks = (at: number) => {
     if (!article) return []
@@ -418,84 +420,86 @@ export default function ArticlePage({ id }: { id: string }) {
             onHide={() => setMessage((old) => (old === message ? undefined : old))}
           />
         )}
-        {status === 'failed' ? (
-          <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
-            <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('article.loadFailed')}</p>
-            <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
-            <div className="mt-2 flex gap-2">
-              <button type="button" className={PRIMARY_BUTTON} onClick={() => setTryCount((count) => count + 1)}>
-                {t('common.retry')}
-              </button>
-              <button type="button" className={OUTLINE_BUTTON} onClick={() => leave()}>
-                {t('article.back')}
-              </button>
+        <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!isLoading}>
+          {status === 'failed' ? (
+            <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
+              <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('article.loadFailed')}</p>
+              <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
+              <div className="mt-2 flex gap-2">
+                <button type="button" className={PRIMARY_BUTTON} onClick={() => setTryCount((count) => count + 1)}>
+                  {t('common.retry')}
+                </button>
+                <button type="button" className={OUTLINE_BUTTON} onClick={() => leave()}>
+                  {t('article.back')}
+                </button>
+              </div>
             </div>
-          </div>
-        ) : status === 'loading' || !article || !round || !mode ? (
-          <PageLoading />
-        ) : isEditing ? (
-          <ArticleEditor
-            article={article}
-            onSave={saveEdit}
-            onCancel={(text) => {
-              if (text !== undefined) showNotice({ kind: 'unsavedEdit', text })
-              show({})
-            }}
-          />
-        ) : isResult ? (
-          missingRound ? (
+          ) : isLoading || !article || !round || !mode ? (
             <PageLoading />
-          ) : (
-            <ArticleResults
-              key={outcome.round}
+          ) : isEditing ? (
+            <ArticleEditor
               article={article}
-              outcome={outcome}
-              results={shown?.results ?? NO_RESULTS}
-              onOpen={openArticle}
-              onLeave={leave}
-              onRestart={restart}
-              onGoOn={() => {
-                setRest(findUntyped(article, round.results))
-                setIndex(round.progress.index)
+              onSave={saveEdit}
+              onCancel={(text) => {
+                if (text !== undefined) showNotice({ kind: 'unsavedEdit', text })
                 show({})
               }}
-              onExercise={(indexes, kind) => {
-                setIndex(indexes[0])
-                setExercise({
-                  round: createRoundId(),
-                  mode: kind === 'missed' ? 'cloze' : outcome.mode,
-                  indexes,
-                  kind,
-                  results: NO_RESULTS,
-                })
-              }}
             />
-          )
-        ) : needsKeyboard ? (
-          <div className="flex flex-1 items-center">
-            <KeyboardNotice />
-          </div>
-        ) : (
-          <ArticlePractice
-            // Another text of the same article has other sentences.
-            key={`${exercise?.round ?? round.progress.round}/${mode}/${rest ? 'rest' : article.lines.length}`}
-            article={article}
-            indexes={exercise?.indexes ?? rest ?? allIndexes}
-            startIndex={exercise ? exercise.indexes[0] : round.progress.index}
-            mode={mode}
-            round={exercise?.round ?? round.progress.round}
-            results={exercise?.results ?? round.results}
-            getBlanks={getBlanks}
-            label={
-              exercise?.kind === 'missed' ? t('article.exercise.missed') : exercise || rest ? t('article.exercise.untyped') : undefined
-            }
-            readAloud={readAloud}
-            goToRef={goToRef}
-            onEnterLine={onEnterLine}
-            onLineTyped={(index, result) => onLineTyped(index, mode, result)}
-            onFinish={() => onFinish(mode)}
-          />
-        )}
+          ) : isResult ? (
+            missingRound ? (
+              <PageLoading />
+            ) : (
+              <ArticleResults
+                key={outcome.round}
+                article={article}
+                outcome={outcome}
+                results={shown?.results ?? NO_RESULTS}
+                onOpen={openArticle}
+                onLeave={leave}
+                onRestart={restart}
+                onGoOn={() => {
+                  setRest(findUntyped(article, round.results))
+                  setIndex(round.progress.index)
+                  show({})
+                }}
+                onExercise={(indexes, kind) => {
+                  setIndex(indexes[0])
+                  setExercise({
+                    round: createRoundId(),
+                    mode: kind === 'missed' ? 'cloze' : outcome.mode,
+                    indexes,
+                    kind,
+                    results: NO_RESULTS,
+                  })
+                }}
+              />
+            )
+          ) : needsKeyboard ? (
+            <div className="flex flex-1 items-center">
+              <KeyboardNotice />
+            </div>
+          ) : (
+            <ArticlePractice
+              // Another text of the same article has other sentences.
+              key={`${exercise?.round ?? round.progress.round}/${mode}/${rest ? 'rest' : article.lines.length}`}
+              article={article}
+              indexes={exercise?.indexes ?? rest ?? allIndexes}
+              startIndex={exercise ? exercise.indexes[0] : round.progress.index}
+              mode={mode}
+              round={exercise?.round ?? round.progress.round}
+              results={exercise?.results ?? round.results}
+              getBlanks={getBlanks}
+              label={
+                exercise?.kind === 'missed' ? t('article.exercise.missed') : exercise || rest ? t('article.exercise.untyped') : undefined
+              }
+              readAloud={readAloud}
+              goToRef={goToRef}
+              onEnterLine={onEnterLine}
+              onLineTyped={(index, result) => onLineTyped(index, mode, result)}
+              onFinish={() => onFinish(mode)}
+            />
+          )}
+        </PageContent>
       </div>
     </Layout>
   )
