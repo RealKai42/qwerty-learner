@@ -223,6 +223,13 @@ test.describe('the text in the dialog', () => {
     await button(page, '撤销').click()
     await expect(field(page)).toHaveValue(/^Skip to content/)
     await button(page, '移除').click()
+    await field(page).press('Control+z')
+    await expect(field(page)).toHaveValue(/^Skip to content/)
+    // The next letter must not take the place of the text.
+    await page.keyboard.type('!')
+    await expect(field(page)).toHaveValue(/^Skip to content[^]*expected\.!$/)
+    await page.keyboard.press('Backspace')
+    await button(page, '移除').click()
     await page.keyboard.press('Enter')
     await expect(currentText(page)).toHaveText(sentences[0])
   })
