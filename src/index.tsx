@@ -19,6 +19,7 @@ import {
 } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
+import YearReview from './pages/YearReview'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
@@ -90,6 +91,7 @@ function Root() {
                     <Route path="/import-dict" element={<ImportDictPage />} />
                     {/* With the id behind the question mark: the files are found relative to the address. */}
                     <Route path="/own-dict" element={<OwnDictPage />} />
+                    <Route path="/2026" element={<YearReview />} />
                     <Route path="/analysis" element={<AnalysisPage />} />
                     <Route path="/error-book" element={<ErrorBookPage />} />
                     <Route path="/word-book" element={<WordBookPage />} />

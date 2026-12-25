@@ -24,7 +24,7 @@ import type {
   KeyPoster,
   MixPoster,
   PausesPoster,
-  Poster,
+  SharePoster,
   SpeedPoster,
 } from './posters'
 import { MAX_BOOKS } from './posters'
@@ -209,7 +209,7 @@ function getBooksPoster({ texts }: Stats, t: TFunction, isEnglish: boolean): Boo
 }
 
 /** Every picture that the data is enough for, by the same rules as the page. */
-export function getPosters(stats: Stats, today: number, t: TFunction, language: string, dictId?: string): Poster[] {
+export function getPosters(stats: Stats, today: number, t: TFunction, language: string, dictId?: string): SharePoster[] {
   const isEnglish = language === 'en'
   return [
     getDotsPoster('words', stats.words.map(getStage), t),
@@ -226,5 +226,5 @@ export function getPosters(stats: Stats, today: number, t: TFunction, language: 
       stats.texts.sentences.map(({ stage }) => stage),
       t,
     ),
-  ].filter((poster): poster is Poster => poster !== undefined)
+  ].filter((poster): poster is SharePoster => poster !== undefined)
 }

@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
 import IconSentences from '~icons/tabler/align-left'
 import IconBookmarks from '~icons/tabler/bookmarks'
+import IconYear from '~icons/tabler/calendar-star'
 import IconChartBar from '~icons/tabler/chart-bar'
 import IconArticles from '~icons/tabler/file-text'
 import IconWords from '~icons/tabler/letter-case'
@@ -106,6 +107,7 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
             onClick={pathname === path ? undefined : record}
           />
         ))}
+        <SidebarLink to="/2026" Icon={IconYear} text="年度回顾" label="2026 年度回顾" current={undefined} isNew />
       </nav>
       {/* A tool of the page on show, not another page. */}
       {children && <span aria-hidden="true" className={SEPARATOR} />}
@@ -121,13 +123,14 @@ type SidebarLinkProps = {
   text: string
   label?: string
   current: 'page' | 'true' | undefined
+  isNew?: boolean
   state?: object
   preload?: () => Promise<unknown>
   /** A click that opens a new tab does not call it. */
   onClick?: (event: MouseEvent) => void
 }
 
-function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }: SidebarLinkProps) {
+function SidebarLink({ to, Icon, text, label, current, isNew, state, preload, onClick }: SidebarLinkProps) {
   return (
     <Link
       to={to}
@@ -145,6 +148,7 @@ function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }
       className={`${ITEM} ${current ? ITEM_ON : ITEM_OFF}`}
     >
       {current && <SidebarMark path={to} />}
+      {isNew && <span className="absolute left-[calc(50%+7px)] top-[7px] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
       <Icon className={`${ICON} ${current ? 'text-indigo-600 dark:text-indigo-300' : ''}`} />
       <span>{text}</span>
     </Link>
