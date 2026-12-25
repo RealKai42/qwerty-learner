@@ -1,5 +1,7 @@
 import { db } from '.'
 import { getCurrentDate, recordDataAction } from '..'
+import type { ArticleBackup } from './articles'
+import { addMissingArticles, articleDB, countMissingArticles, parseArticles, readArticleBackup } from './articles'
 import { readRows } from './backup-rows'
 import { countRecords } from './count'
 import { knownWordsDB } from './known-words'
@@ -62,10 +64,11 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   const [backupCount, wordCount, chapterCount] = await Promise.all([countRecords(), db.wordRecords.count(), db.chapterRecords.count()])
 
   // Everything that is not in the database of the records travels as extra fields, which older versions ignore.
-  const [wordBook, knownWords, sentences, places] = await Promise.all([
+  const [wordBook, knownWords, sentences, articles, places] = await Promise.all([
     wordBookDB.words.toArray(),
     knownWordsDB.words.toArray(),
     readAllSentences(),
+    readArticleBackup(),
     readPlaces(),
   ])
   const exportedAt = Date.now()
@@ -74,6 +77,7 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
     wordBook,
     knownWords,
     sentences,
+    articles,
     ...places,
     settings: readSettings(),
     exportedAt,
@@ -93,6 +97,7 @@ export type Backup = {
   wordBook: IWordBookEntry[]
   knownWords: IWordBookEntry[]
   sentences: ISentenceRecord[]
+  articles: ArticleBackup
   /** Missing in a backup from before the places and settings were part of it. */
   state?: BackupState
   /** In milliseconds. Missing in an older backup. */
@@ -139,6 +144,7 @@ export async function readBackup(file: File): Promise<Backup> {
     wordBook: readWords(content.wordBook),
     knownWords: readWords(content.knownWords),
     sentences: parseSentences(content.sentences),
+    articles: parseArticles(content.articles),
     state: parseBackupState(content),
     exportedAt: typeof content.exportedAt === 'number' ? content.exportedAt : undefined,
   }
@@ -149,28 +155,41 @@ export type MergePreview = RecordCounts & {
   isEmpty: boolean
   newSavedWords: number
   newKnownWords: number
+  /** Of the examples and of the articles. */
   newSentences: number
+  /** The ones that the user has pasted. */
+  newArticles: number
 }
 
 /** What the backup would bring, without changing anything. */
-export async function previewMerge({ records, wordBook, knownWords, sentences }: Backup): Promise<MergePreview> {
+export async function previewMerge({ records, wordBook, knownWords, sentences, articles }: Backup): Promise<MergePreview> {
   const countMissing = async (table: typeof wordBookDB.words, entries: IWordBookEntry[]) => {
     const keys = new Set((await table.toCollection().primaryKeys()).map((key) => JSON.stringify(key)))
     return new Set(entries.map((entry) => JSON.stringify(entryKey(entry.language, entry))).filter((key) => !keys.has(key))).size
   }
-  const [counts, total, newSavedWords, newKnownWords, missingSentences] = await Promise.all([
+  const [counts, total, newSavedWords, newKnownWords, missingSentences, missingArticles, pastedCount] = await Promise.all([
     countNewRecords(records),
     countRecords(),
     countMissing(wordBookDB.words, wordBook),
     countMissing(knownWordsDB.words, knownWords),
     findMissingSentences(sentences),
+    countMissingArticles(articles),
+    articleDB.texts.count(),
   ])
-  return { ...counts, isEmpty: total === countOpenDrafts(), newSavedWords, newKnownWords, newSentences: missingSentences.length }
+  return {
+    ...counts,
+    isEmpty: total === countOpenDrafts() && pastedCount === 0,
+    newSavedWords,
+    newKnownWords,
+    newSentences: missingSentences.length + missingArticles.sentenceCount,
+    newArticles: missingArticles.articleCount,
+  }
 }
 
 export type MergeResult = {
   addedCount: number
   addedSentenceCount: number
+  addedArticleCount: number
   /** Missing when the backup has nothing new. */
   undo?: () => Promise<void>
 }
@@ -224,6 +243,9 @@ export async function mergeBackup(
     const addedSentences = await addMissingSentences(backup.sentences)
     if (addedSentences.length > 0) undos.push(() => removeSentences(addedSentences))
 
+    const addedArticles = await addMissingArticles(backup.articles)
+    if (addedArticles.undo) undos.push(addedArticles.undo)
+
     if (backup.state) {
       const state = withNewIds(backup.state, wordIds)
       const restoreChapterPlaces = rememberChapterPlaces()
@@ -244,7 +266,12 @@ export async function mergeBackup(
       undos.push(() => store.set(backupInfoAtom, { backupAt, backupCount }))
     }
     recordDataAction({ type: 'import', size: backup.size, wordCount, chapterCount })
-    return { addedCount: addedIds.wordRecords.length, addedSentenceCount: addedSentences.length, undo: undos.length > 0 ? undo : undefined }
+    return {
+      addedCount: addedIds.wordRecords.length,
+      addedSentenceCount: addedSentences.length + addedArticles.sentenceCount,
+      addedArticleCount: addedArticles.articleCount,
+      undo: undos.length > 0 ? undo : undefined,
+    }
   } catch (error) {
     await undo()
     throw error

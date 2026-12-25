@@ -102,6 +102,21 @@
   visibility: hidden;
 }
 
+/* For articles. Their sentences can be long, and a pasted one has no translation. */
+.long .sentence {
+  font-size: clamp(20px, 2vw, 26px);
+}
+.bare {
+  padding: 12px 0 8px;
+}
+.paragraph {
+  margin-top: 30px;
+}
+.title {
+  padding-bottom: 6px;
+  transition: opacity 0.4s;
+}
+
 /* It keeps its place, so that nothing moves when it comes on show. */
 .note {
   display: flex;

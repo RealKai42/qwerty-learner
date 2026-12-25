@@ -108,7 +108,9 @@ test('the mark of the sidebar slides to the next page, also from halfway, and th
     }
     return { before, after }
   })
-  tops.before.forEach((top, index) => expect(Math.abs(top - tops.after[index])).toBeLessThan(6))
+  // The old mark goes on while the next page is drawn, so on a slow machine it is some pixels further. A mark that
+  // did not go on from there would be at least one row off, which is 56 pixels.
+  tops.before.forEach((top, index) => expect(Math.abs(top - tops.after[index])).toBeLessThan(28))
   await expect(mark(page)).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => document.getAnimations().length)).toBe(0)
   const [markBox, linkBox] = [await mark(page).boundingBox(), await link(page, '/').boundingBox()]
@@ -135,6 +137,22 @@ test('the first visit and a change on the same page do not fade, and the diction
   await expect(page.getByRole('searchbox').or(page.getByRole('combobox')).or(page.locator('input')).first()).toBeVisible()
   expect((await takeCalls(page)).map(({ part, path }) => `${part} ${path}`)).toEqual(['page /gallery'])
   await expect(link(page, '/').locator('> span[aria-hidden]')).toHaveCount(1)
+})
+
+test('the articles fade in once, when they come, and not again from the list to an article', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await link(page, '/articles').click()
+  await expect(page.getByRole('textbox', { name: '英文' })).toBeVisible()
+  await expect(link(page, '/articles').locator('> span[aria-hidden]')).toHaveCount(1)
+  const pages = async () => (await takeCalls(page)).filter(({ part }) => part === 'page').map(({ path }) => path)
+  await expect.poll(pages).toEqual(['/articles'])
+  await page.locator('[data-id="fox"]').getByRole('button').click()
+  await expect(page.locator('[data-testid="sentence"][aria-current]')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('textbox', { name: '英文' })).toBeVisible()
+  await page.waitForTimeout(200)
+  expect(await pages()).toEqual([])
 })
 
 test('for people who ask for less motion, the mark is there at once', async ({ page }) => {

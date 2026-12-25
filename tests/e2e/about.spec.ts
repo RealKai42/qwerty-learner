@@ -110,8 +110,8 @@ test('the introduction offers the amounts, and Escape only closes the invitation
   const link = page.getByRole('main').getByRole('button', { name: '支持我们' })
   // The link does not name an amount, so it gets the usual one.
   const cases = [
-    ...(await amounts.all()).map((button, i) => ({ button, amount: ['6', '12', '36', '50', '66', '随意'][i] })),
-    { button: link, amount: '12' },
+    ...(await amounts.all()).map((button, i) => ({ button, amount: ['6 元', '12 元', '36 元', '50 元', '66 元', '随意'][i] })),
+    { button: link, amount: '12 元' },
   ]
   for (const { button, amount } of cases) {
     await button.click()
@@ -149,6 +149,18 @@ test.describe('on a phone', () => {
     await expect(dialog.getByRole('link', { name: '打开支付宝，付 12 元' })).toBeInViewport({ ratio: 1 })
   })
 
+  test('the top of the introduction leads to the invitation', async ({ page }) => {
+    await page.goto('/')
+    const button = page.getByRole('banner').getByRole('button', { name: '支持我们' })
+    await expect(button).toBeInViewport({ ratio: 1 })
+    await button.click()
+    const dialog = page.getByRole('dialog')
+    await expect(dialog.getByRole('radio', { name: '12' })).toBeChecked()
+    await expect(dialog.getByRole('link', { name: '打开支付宝，付 12 元' })).toBeInViewport({ ratio: 1 })
+    await page.setViewportSize({ width: 768, height: 1024 })
+    await expect(button).toHaveCount(0)
+  })
+
   test('people can pay without scanning their own screen, and save the picture', async ({ page, context }) => {
     await page.goto('/')
     await page.getByRole('main').getByRole('button', { name: '36 元' }).click()
@@ -159,7 +171,7 @@ test.describe('on a phone', () => {
 
     const links = new Set<string | null>()
     for (const amount of ['6', '12', '36', '50', '66', '随意']) {
-      await dialog.getByRole('radio', { name: amount, exact: true }).click()
+      await dialog.getByRole('radio', { name: amount === '随意' ? amount : `${amount} 元`, exact: true }).click()
       const name = amount === '随意' ? '打开支付宝，自己填金额' : `打开支付宝，付 ${amount} 元`
       const link = dialog.getByRole('link', { name })
       await expect(link).toHaveAttribute('href', /^https:\/\/qr\.alipay\.com\/\w+$/)
@@ -174,6 +186,10 @@ test.describe('on a phone', () => {
         }).length,
     )
     expect(outside).toBe(0)
+
+    // WeChat cannot pay here, so its button explains what to do instead.
+    await expect(dialog.getByRole('button', { name: '复制链接' })).toBeHidden()
+    await dialog.getByRole('button', { name: '用微信付' }).click()
 
     // The copied link opens the invitation on a computer.
     await dialog.getByRole('button', { name: '复制链接' }).click()

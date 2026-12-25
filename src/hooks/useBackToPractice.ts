@@ -2,9 +2,11 @@ import { goBack } from '@/utils/goBack'
 import { useCallback } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
-export type PracticePath = '/' | '/sentences'
+const PRACTICE_PATHS = ['/', '/sentences', '/articles'] as const
 
-const isPractice = (pathname: string): pathname is PracticePath => pathname === '/' || pathname === '/sentences'
+export type PracticePath = (typeof PRACTICE_PATHS)[number]
+
+const isPractice = (path: unknown): path is PracticePath => PRACTICE_PATHS.some((other) => other === path)
 
 /** What a page beside the practice knows about the way it was opened. The browser keeps it over a refresh. */
 export type PageLocationState = {
@@ -17,7 +19,8 @@ export type PageLocationState = {
 export function usePracticePath(): PracticePath {
   const { pathname, state } = useLocation()
   if (isPractice(pathname)) return pathname
-  return (state as PageLocationState | null)?.from === '/sentences' ? '/sentences' : '/'
+  const from = (state as PageLocationState | null)?.from
+  return isPractice(from) ? from : '/'
 }
 
 /** The state for a link to a page beside the practice, so that the page leads back to it. */

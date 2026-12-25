@@ -13,7 +13,7 @@
     {
         "name": "abandoned",
         "trans": [
-            "a. 被抛弃的",
+            "adj. 被抛弃的",
             "自弃的",
             "自甘堕落的"
         ],
@@ -35,7 +35,7 @@
     {
         "name": "abroad",
         "trans": [
-            "ad.(在)国外",
+            "adv.(在)国外",
             "到处"
         ],
         "pron": "[ә'brɔ:d]",
@@ -56,7 +56,7 @@
     {
         "name": "absolute",
         "trans": [
-            "a.绝对的",
+            "adj.绝对的",
             "纯粹的"
         ],
         "pron": "['æ bsәlu:t]",
@@ -66,7 +66,7 @@
     {
         "name": "academic",
         "trans": [
-            "a.学院的",
+            "adj.学院的",
             "学术的"
         ],
         "pron": "[æ kә'demik]",
@@ -76,7 +76,7 @@
     {
         "name": "acceptable",
         "trans": [
-            "a.可接受的，值得接受的，合意的"
+            "adj.可接受的，值得接受的，合意的"
         ],
         "pron": "[әk'septәbl]",
         "usphone": "əkˈseptəbl",
@@ -116,7 +116,7 @@
     {
         "name": "accurate",
         "trans": [
-            "a.准确的",
+            "adj.准确的",
             "正确无误的"
         ],
         "pron": "['æ kjurit]",
@@ -127,7 +127,7 @@
         "name": "acid",
         "trans": [
             "n.酸",
-            "酸的",
+            "adj. 酸的",
             "酸性的"
         ],
         "pron": "['æ sid]",
@@ -205,7 +205,7 @@
     {
         "name": "actual",
         "trans": [
-            "a.实际的",
+            "adj.实际的",
             "现行的"
         ],
         "pron": "['æ ktjuәl]",
@@ -215,7 +215,7 @@
     {
         "name": "adequate",
         "trans": [
-            "a.足够的",
+            "adj.足够的",
             "可以胜任的"
         ],
         "pron": "['æ dikwit]",
@@ -247,7 +247,7 @@
     {
         "name": "advanced",
         "trans": [
-            "a.先进的",
+            "adj.先进的",
             "高级的"
         ],
         "pron": "[әd'va:nst]",
@@ -306,7 +306,7 @@
     {
         "name": "afraid",
         "trans": [
-            "a.害怕的",
+            "adj.害怕的",
             "担心的"
         ],
         "pron": "[ә'freid]",
@@ -316,7 +316,7 @@
     {
         "name": "afterwards",
         "trans": [
-            "ad.以后，后来"
+            "adv.以后，后来"
         ],
         "pron": "['a:ftәwәdz]",
         "usphone": "ˈæftərwərdz",
@@ -335,7 +335,7 @@
     {
         "name": "aggressive",
         "trans": [
-            "a.好斗的",
+            "adj.好斗的",
             "勇于进取的"
         ],
         "pron": "[ә'gresiv]",
@@ -365,7 +365,7 @@
     {
         "name": "ahead of",
         "trans": [
-            "ad.在...前面"
+            "adv.在...前面"
         ],
         "pron": "[]",
         "usphone": "əˈhed əv",
@@ -402,7 +402,7 @@
     {
         "name": "alert",
         "trans": [
-            "a.警惕的",
+            "adj.警惕的",
             "活跃的"
         ],
         "pron": "[ә'lә:t]",
@@ -412,7 +412,7 @@
     {
         "name": "alive",
         "trans": [
-            "a.活着的",
+            "adj.活着的",
             "活跃的"
         ],
         "pron": "[ә'laiv]",
@@ -441,7 +441,7 @@
     {
         "name": "allied",
         "trans": [
-            "a.联合的"
+            "adj.联合的"
         ],
         "pron": "[ә'laid, 'æ laid]",
         "usphone": "ˈælaɪd",
@@ -470,7 +470,7 @@
     {
         "name": "altogether",
         "trans": [
-            "ad.完全",
+            "adv.完全",
             "总而言之"
         ],
         "pron": "[ɔ:ltә'geðә]",
@@ -480,7 +480,7 @@
     {
         "name": "amateur",
         "trans": [
-            "a.业余的 n.业余爱好者"
+            "adj.业余的 n.业余爱好者"
         ],
         "pron": "['æ mәtә:]",
         "usphone": "ˈæmətər",
@@ -489,7 +489,7 @@
     {
         "name": "amazing",
         "trans": [
-            "a.令人吃惊的"
+            "adj.令人吃惊的"
         ],
         "pron": "[ә'meiziŋ]",
         "usphone": "əˈmeɪzɪŋ",
@@ -548,7 +548,7 @@
     {
         "name": "ancient",
         "trans": [
-            "a.古代的",
+            "adj.古代的",
             "古老的"
         ],
         "pron": "['einʃәnt]",
@@ -559,7 +559,7 @@
         "name": "anger",
         "trans": [
             "n.怒",
-            "愤怒 vt.使发怒"
+            "n.愤怒 vt.使发怒"
         ],
         "pron": "['æŋgә]",
         "usphone": "ˈæŋɡər",
@@ -578,7 +578,7 @@
     {
         "name": "angry",
         "trans": [
-            "a.愤怒的",
+            "adj.愤怒的",
             "生气的"
         ],
         "pron": "['æŋgri]",
@@ -606,7 +606,7 @@
     {
         "name": "antique",
         "trans": [
-            "a.古代的 n.古董"
+            "adj.古代的 n.古董"
         ],
         "pron": "[æ n'ti:k]",
         "usphone": "ænˈtiːk",
@@ -626,7 +626,7 @@
     {
         "name": "anxious",
         "trans": [
-            "a.忧虑的",
+            "adj.忧虑的",
             "渴望的"
         ],
         "pron": "['æŋkʃәs]",
@@ -645,7 +645,7 @@
     {
         "name": "anywhere",
         "trans": [
-            "ad.任何地方"
+            "adv.任何地方"
         ],
         "pron": "['eniwɛә]",
         "usphone": "ˈeniwer",
@@ -654,7 +654,7 @@
     {
         "name": "apart",
         "trans": [
-            "ad.相隔",
+            "adv.相隔",
             "分开",
             "除去"
         ],
@@ -683,7 +683,7 @@
     {
         "name": "apparent",
         "trans": [
-            "a.表面上的",
+            "adj.表面上的",
             "明显的"
         ],
         "pron": "[ә'pæ rәnt]",
@@ -745,7 +745,7 @@
     {
         "name": "appropriate",
         "trans": [
-            "a.恰当的"
+            "adj.恰当的"
         ],
         "pron": "[ә'prәupriit]",
         "usphone": "əˈproʊpriət",
@@ -802,7 +802,7 @@
     {
         "name": "aside",
         "trans": [
-            "ad.在旁边",
+            "adv.在旁边",
             "到旁边"
         ],
         "pron": "[ә'said]",
@@ -813,7 +813,7 @@
         "name": "assault",
         "trans": [
             "vt.袭击",
-            "殴打 n.攻击"
+            "v.殴打 n.攻击"
         ],
         "pron": "[ә'sɔ:lt]",
         "usphone": "əˈsɔːlt",
@@ -864,7 +864,7 @@
         "name": "associate",
         "trans": [
             "vi.交往",
-            "联系 n.关联"
+            "v.联系 n.关联"
         ],
         "pron": "[ә'sәuʃieit]",
         "usphone": "əˈsoʊsieɪt",
@@ -873,7 +873,7 @@
     {
         "name": "associated",
         "trans": [
-            "a. 联合的",
+            "adj. 联合的",
             "关联的"
         ],
         "pron": "[]",
@@ -943,7 +943,7 @@
     {
         "name": "attractive",
         "trans": [
-            "a.有吸引力的"
+            "adj.有吸引力的"
         ],
         "pron": "[ә'træ ktiv]",
         "usphone": "əˈtræktɪv",
@@ -970,7 +970,7 @@
     {
         "name": "automatic",
         "trans": [
-            "a.自动的"
+            "adj.自动的"
         ],
         "pron": "[ɔ:tә'mæ tik]",
         "usphone": "ˌɔːtəˈmætɪk",
@@ -998,7 +998,7 @@
     {
         "name": "awful",
         "trans": [
-            "a.令人不愉快的"
+            "adj.令人不愉快的"
         ],
         "pron": "['ɔ:ful]",
         "usphone": "ˈɔːfl",
@@ -1028,7 +1028,7 @@
     {
         "name": "badly",
         "trans": [
-            "ad.坏",
+            "adv.坏",
             "差",
             "严重地"
         ],
@@ -1077,7 +1077,7 @@
     {
         "name": "bare",
         "trans": [
-            "a.赤裸的",
+            "adj.赤裸的",
             "仅仅的"
         ],
         "pron": "[bɛә]",
@@ -1138,7 +1138,7 @@
     {
         "name": "basically",
         "trans": [
-            "ad.基本上"
+            "adv.基本上"
         ],
         "pron": "['beisikәli]",
         "usphone": "ˈbeɪsɪkli",
@@ -1207,7 +1207,7 @@
     {
         "name": "beaten",
         "trans": [
-            "a. 被打败了的",
+            "adj. 被打败了的",
             "筋疲力竭的",
             "敲平的",
             "踏平的"
@@ -1359,7 +1359,7 @@
     {
         "name": "besides",
         "trans": [
-            "ad.而且 prep.除…之外"
+            "adv.而且 prep.除…之外"
         ],
         "pron": "[bi'saidz]",
         "usphone": "bɪˈsaɪdz",
@@ -1368,7 +1368,7 @@
     {
         "name": "bet",
         "trans": [
-            "vt.vi.n.打赌"
+            "vt. & vi. & n.打赌"
         ],
         "pron": "[bet]",
         "usphone": "bɛt",
@@ -1406,7 +1406,7 @@
     {
         "name": "bitter",
         "trans": [
-            "a.痛苦的",
+            "adj.痛苦的",
             "严寒的"
         ],
         "pron": "['bitә]",
@@ -1417,7 +1417,7 @@
         "name": "blast",
         "trans": [
             "n.爆炸",
-            "冲击波 vt.炸"
+            "n.冲击波 vt.炸"
         ],
         "pron": "[bla:st]",
         "usphone": "blæst",
@@ -1426,7 +1426,7 @@
     {
         "name": "blind",
         "trans": [
-            "a.瞎的",
+            "adj.瞎的",
             "盲目的"
         ],
         "pron": "[blaind]",
@@ -1458,7 +1458,7 @@
         "name": "boil",
         "trans": [
             "vi.沸腾",
-            "汽化vt.煮沸"
+            "v.汽化vt.煮沸"
         ],
         "pron": "[bɔil]",
         "usphone": "bɔɪl",
@@ -1486,7 +1486,7 @@
     {
         "name": "boost",
         "trans": [
-            "vt.n.推进",
+            "vt. & n.推进",
             "支援",
             "吹捧"
         ],
@@ -1528,7 +1528,7 @@
         "name": "bother",
         "trans": [
             "vt.烦扰",
-            "迷惑 n.麻烦"
+            "v.迷惑 n.麻烦"
         ],
         "pron": "['bɔðә]",
         "usphone": "ˈbɑːðər",
@@ -1537,7 +1537,7 @@
     {
         "name": "bound",
         "trans": [
-            "a.一定的",
+            "adj.一定的",
             "有义务的"
         ],
         "pron": "[baund]",
@@ -1569,7 +1569,7 @@
         "name": "brand",
         "trans": [
             "n.商品",
-            "烙印 vt.铭刻"
+            "n.烙印 vt.铭刻"
         ],
         "pron": "[bræ nd]",
         "usphone": "brænd",
@@ -1578,7 +1578,7 @@
     {
         "name": "brave",
         "trans": [
-            "a.勇敢的"
+            "adj.勇敢的"
         ],
         "pron": "[breiv]",
         "usphone": "brev",
@@ -1625,7 +1625,7 @@
     {
         "name": "breathe",
         "trans": [
-            "vi.vt.呼吸"
+            "vi. & vt.呼吸"
         ],
         "pron": "[bri:ð]",
         "usphone": "briːð",
@@ -1643,7 +1643,7 @@
     {
         "name": "brilliant",
         "trans": [
-            "a.光辉的",
+            "adj.光辉的",
             "卓越的"
         ],
         "pron": "['briljәnt]",
@@ -1711,7 +1711,7 @@
     {
         "name": "burst",
         "trans": [
-            "vt.使爆裂 vi.n.爆炸"
+            "vt.使爆裂 vi. & n.爆炸"
         ],
         "pron": "[bә:st]",
         "usphone": "bɜːrst",
@@ -1748,7 +1748,7 @@
     {
         "name": "busy",
         "trans": [
-            "a.繁忙的"
+            "adj.繁忙的"
         ],
         "pron": "['bizi]",
         "usphone": "ˈbɪzi",
@@ -1768,7 +1768,7 @@
         "name": "button",
         "trans": [
             "n.扣子",
-            "按钮 vt.扣紧"
+            "n.按钮 vt.扣紧"
         ],
         "pron": "['bʌtn]",
         "usphone": "ˈbʌtn",
@@ -1777,7 +1777,7 @@
     {
         "name": "bye",
         "trans": [
-            "再见"
+            "int. 再见"
         ],
         "pron": "[bai]",
         "usphone": "baɪ",
@@ -1806,7 +1806,7 @@
     {
         "name": "calculated",
         "trans": [
-            "a. 有计划的",
+            "adj. 有计划的",
             "适当的",
             "适合的",
             "计算 出的"
@@ -1818,7 +1818,7 @@
     {
         "name": "calm",
         "trans": [
-            "a.平静的"
+            "adj.平静的"
         ],
         "pron": "[ka:m]",
         "usphone": "kɑm",
@@ -1847,7 +1847,7 @@
     {
         "name": "capable",
         "trans": [
-            "a.有能力的",
+            "adj.有能力的",
             "有才能的"
         ],
         "pron": "['keipәbl]",
@@ -1888,7 +1888,7 @@
     {
         "name": "caring",
         "trans": [
-            "ing. 照 顾"
+            "v. 照 顾"
         ],
         "pron": "[]",
         "usphone": "ˈkerɪŋ",
@@ -1946,7 +1946,7 @@
     {
         "name": "Catholic",
         "trans": [
-            "a.天主教的 n.天主教徒"
+            "adj.天主教的 n.天主教徒"
         ],
         "pron": "['kæθәlik]",
         "usphone": "ˈkæθlɪk",
@@ -1955,7 +1955,7 @@
     {
         "name": "cautious",
         "trans": [
-            "a.小心的",
+            "adj.小心的",
             "谨慎的"
         ],
         "pron": "['kɔ:ʃәs]",
@@ -2036,7 +2036,7 @@
     {
         "name": "certain",
         "trans": [
-            "a.确实的",
+            "adj.确实的",
             "肯定的"
         ],
         "pron": "['sә:tәn]",
@@ -2078,7 +2078,7 @@
     {
         "name": "characteristic",
         "trans": [
-            "a.特有的 n.特性"
+            "adj.特有的 n.特性"
         ],
         "pron": "[kæ riktә'ristik]",
         "usphone": "ˌkærəktəˈrɪstɪk",
@@ -2129,7 +2129,7 @@
     {
         "name": "chat",
         "trans": [
-            "vi.n. 闲谈",
+            "vi. & n. 闲谈",
             "聊天"
         ],
         "pron": "[tʃæ t]",
@@ -2269,7 +2269,7 @@
     {
         "name": "civilian",
         "trans": [
-            "n.平民 a.平民的"
+            "n.平民 adj.平民的"
         ],
         "pron": "[si'viljәn]",
         "usphone": "səˈvɪliən",
@@ -2296,7 +2296,7 @@
     {
         "name": "classical",
         "trans": [
-            "a.古典的",
+            "adj.古典的",
             "经典的"
         ],
         "pron": "['klæ sikәl]",
@@ -2306,7 +2306,7 @@
     {
         "name": "clever",
         "trans": [
-            "a.聪明的",
+            "adj.聪明的",
             "机敏的"
         ],
         "pron": "['klevә]",
@@ -2335,7 +2335,7 @@
     {
         "name": "climb",
         "trans": [
-            "vi.vt.攀登",
+            "vi. & vt.攀登",
             "爬"
         ],
         "pron": "[klaim]",
@@ -2443,7 +2443,7 @@
     {
         "name": "collective",
         "trans": [
-            "a.集体的",
+            "adj.集体的",
             "聚集的",
             "共同的"
         ],
@@ -2463,7 +2463,7 @@
     {
         "name": "coloured",
         "trans": [
-            "a.有色的，着色的"
+            "adj.有色的，着色的"
         ],
         "pron": "['kʌlәd]",
         "usphone": "ˈkʌlərd",
@@ -2524,7 +2524,7 @@
         "name": "comfort",
         "trans": [
             "n.舒适",
-            "安慰 vt.安慰"
+            "n.安慰 vt.安慰"
         ],
         "pron": "['kʌmfәt]",
         "usphone": "ˈkʌmfərt",
@@ -2533,7 +2533,7 @@
     {
         "name": "comfortable",
         "trans": [
-            "a.舒适的",
+            "adj.舒适的",
             "安慰的"
         ],
         "pron": "['kʌmfәtәbl]",
@@ -2655,7 +2655,7 @@
     {
         "name": "competitive",
         "trans": [
-            "a.竞争的",
+            "adj.竞争的",
             "比赛的"
         ],
         "pron": "[kәm'petitiv]",
@@ -2684,7 +2684,7 @@
     {
         "name": "complicated",
         "trans": [
-            "a.复杂的",
+            "adj.复杂的",
             "难懂的"
         ],
         "pron": "['kɔmplikeitid]",
@@ -2715,7 +2715,7 @@
     {
         "name": "comprehensive",
         "trans": [
-            "a.广泛的",
+            "adj.广泛的",
             "理解的"
         ],
         "pron": "[kɔmpri'hensiv]",
@@ -2736,7 +2736,7 @@
         "name": "concede",
         "trans": [
             "vt. 承认",
-            "退让 vi. 让步"
+            "v. 退让 vi. 让步"
         ],
         "pron": "[kәn'si:d]",
         "usphone": "kənˈsiːd",
@@ -2778,7 +2778,7 @@
     {
         "name": "concerned",
         "trans": [
-            "a.有关的，有牵连的"
+            "adj.有关的，有牵连的"
         ],
         "pron": "[kәn'sә:nd]",
         "usphone": "kənˈsɜːrnd",
@@ -2828,7 +2828,7 @@
     {
         "name": "concrete",
         "trans": [
-            "n.混凝土 a.具体的",
+            "n.混凝土 adj.具体的",
             "实在的"
         ],
         "pron": "['kɔnkri:t]",
@@ -2847,7 +2847,7 @@
     {
         "name": "confident",
         "trans": [
-            "n.确信的",
+            "adj.确信的",
             "自信的"
         ],
         "pron": "['kɔnfidәnt]",
@@ -2876,7 +2876,7 @@
     {
         "name": "congressional",
         "trans": [
-            "a. 会议的",
+            "adj. 会议的",
             "议会的",
             "国会的"
         ],
@@ -2898,7 +2898,7 @@
     {
         "name": "conscious",
         "trans": [
-            "a.意识到的",
+            "adj.意识到的",
             "有意的"
         ],
         "pron": "['kɔnʃәs]",
@@ -2945,7 +2945,7 @@
     {
         "name": "consistent",
         "trans": [
-            "a.坚持的",
+            "adj.坚持的",
             "一贯的"
         ],
         "pron": "[kәn'sistәnt]",
@@ -3007,7 +3007,7 @@
     {
         "name": "contemporary",
         "trans": [
-            "a.当代的",
+            "adj.当代的",
             "同时代的"
         ],
         "pron": "[kәn'tempәrәri]",
@@ -3017,7 +3017,7 @@
     {
         "name": "content",
         "trans": [
-            "a.满意的",
+            "adj.满意的",
             "满足的"
         ],
         "pron": "['kɔntent, kәn'tent]",
@@ -3078,7 +3078,7 @@
     {
         "name": "controversial",
         "trans": [
-            "a. 争论的",
+            "adj. 争论的",
             "争议的"
         ],
         "pron": "[kɔntrә'vә:ʃәl]",
@@ -3110,7 +3110,7 @@
     {
         "name": "conventional",
         "trans": [
-            "a.普通的",
+            "adj.普通的",
             "习惯的"
         ],
         "pron": "[kәn'venʃәnl]",
@@ -3141,7 +3141,7 @@
         "name": "convict",
         "trans": [
             "n. 囚犯",
-            "罪犯 vt. 宣告有罪"
+            "n. 罪犯 vt. 宣告有罪"
         ],
         "pron": "[kәn'vikt, 'kɔnvikt]",
         "usphone": "kənˈvɪkt",
@@ -3253,7 +3253,7 @@
     {
         "name": "cough",
         "trans": [
-            "vi.n.咳嗽"
+            "vi. & n.咳嗽"
         ],
         "pron": "[kɔf]",
         "usphone": "kɔːf",
@@ -3340,7 +3340,7 @@
         "name": "crack",
         "trans": [
             "n.裂缝",
-            "裂纹 vi.爆裂"
+            "n.裂纹 vi.爆裂"
         ],
         "pron": "[kræ k]",
         "usphone": "kræk",
@@ -3360,7 +3360,7 @@
     {
         "name": "crazy",
         "trans": [
-            "a.疯狂的"
+            "adj.疯狂的"
         ],
         "pron": "['kreizi]",
         "usphone": "ˈkreɪzi",
@@ -3378,7 +3378,7 @@
     {
         "name": "creative",
         "trans": [
-            "a.创造性的",
+            "adj.创造性的",
             "创作的"
         ],
         "pron": "[kri(:)'eitiv]",
@@ -3436,7 +3436,7 @@
     {
         "name": "crucial",
         "trans": [
-            "a. 决定性的",
+            "adj. 决定性的",
             "重要的",
             "严厉的"
         ],
@@ -3447,7 +3447,7 @@
     {
         "name": "cruise",
         "trans": [
-            "vi.vt.巡航"
+            "vi. & vt.巡航"
         ],
         "pron": "[kru:z]",
         "usphone": "krʊz",
@@ -3495,7 +3495,7 @@
     {
         "name": "curious",
         "trans": [
-            "a.好奇的",
+            "adj.好奇的",
             "稀奇古怪的"
         ],
         "pron": "['kjuәriәs]",
@@ -3516,7 +3516,7 @@
     {
         "name": "cutting",
         "trans": [
-            "n.开凿出来的公路，铁路；剪报 a.锋利的"
+            "n.开凿出来的公路，铁路；剪报 adj.锋利的"
         ],
         "pron": "['kʌtiŋ]",
         "usphone": "ˈkʌtɪŋ",
@@ -3543,7 +3543,7 @@
     {
         "name": "dare",
         "trans": [
-            "vt.aux.v.敢",
+            "vt. & aux.敢",
             "竟敢"
         ],
         "pron": "[dɛә]",
@@ -3580,7 +3580,7 @@
     {
         "name": "dear",
         "trans": [
-            "a.亲爱的 int.啊"
+            "adj.亲爱的 int.啊"
         ],
         "pron": "[diә]",
         "usphone": "dɪr",
@@ -3638,7 +3638,7 @@
     {
         "name": "definitely",
         "trans": [
-            "ad.一定地",
+            "adv.一定地",
             "明确地"
         ],
         "pron": "['definitli]",
@@ -3679,7 +3679,7 @@
     {
         "name": "deliberate",
         "trans": [
-            "a.深思熟虑的",
+            "adj.深思熟虑的",
             "审慎的"
         ],
         "pron": "[di'libәrit]",
@@ -3698,7 +3698,7 @@
     {
         "name": "delighted",
         "trans": [
-            "a.愉快的，欣喜的"
+            "adj.愉快的，欣喜的"
         ],
         "pron": "[di'laitid]",
         "usphone": "dɪˈlaɪtɪd",
@@ -3805,7 +3805,7 @@
     {
         "name": "desperate",
         "trans": [
-            "a.拼死的",
+            "adj.拼死的",
             "绝望的"
         ],
         "pron": "['despәrit]",
@@ -3815,7 +3815,7 @@
     {
         "name": "detailed",
         "trans": [
-            "a.详细的"
+            "adj.详细的"
         ],
         "pron": "['di:teild]",
         "usphone": "ˈdiːteɪld",
@@ -3892,7 +3892,7 @@
     {
         "name": "diplomatic",
         "trans": [
-            "a.外交的",
+            "adj.外交的",
             "有策略的"
         ],
         "pron": "[diplә'mæ tik]",
@@ -3902,7 +3902,7 @@
     {
         "name": "dirty",
         "trans": [
-            "a.脏的",
+            "adj.脏的",
             "下流的"
         ],
         "pron": "['dә:ti]",
@@ -3942,7 +3942,7 @@
         "name": "discipline",
         "trans": [
             "n.纪律",
-            "训练 vt.训练"
+            "n.训练 vt.训练"
         ],
         "pron": "['disiplin]",
         "usphone": "ˈdɪsəplɪn",
@@ -4012,7 +4012,7 @@
     {
         "name": "divorce",
         "trans": [
-            "n.vi.离婚"
+            "n. & vi.离婚"
         ],
         "pron": "[di'vɔ:s]",
         "usphone": "dɪˈvɔːrs",
@@ -4021,7 +4021,7 @@
     {
         "name": "dominant",
         "trans": [
-            "a. 占优势的",
+            "adj. 占优势的",
             "支配的"
         ],
         "pron": "['dɔminәnt]",
@@ -4031,7 +4031,7 @@
     {
         "name": "done",
         "trans": [
-            "a. 完成了",
+            "adj. 完成了",
             "好了"
         ],
         "pron": "[dʌn]",
@@ -4042,7 +4042,7 @@
         "name": "draft",
         "trans": [
             "n.草稿",
-            "汇票 vt.起草"
+            "n.汇票 vt.起草"
         ],
         "pron": "[dra:ft]",
         "usphone": "dræft",
@@ -4082,7 +4082,7 @@
         "name": "drift",
         "trans": [
             "vi.漂流",
-            "漂泊 n.漂流"
+            "v.漂泊 n.漂流"
         ],
         "pron": "[drift]",
         "usphone": "drɪft",
@@ -4118,7 +4118,7 @@
     {
         "name": "eager",
         "trans": [
-            "a.渴望的",
+            "adj.渴望的",
             "热切的"
         ],
         "pron": "['i:gә]",
@@ -4147,7 +4147,7 @@
         "name": "ease",
         "trans": [
             "n.容易",
-            "舒适 vt.缓和"
+            "n.舒适 vt.缓和"
         ],
         "pron": "[i:z]",
         "usphone": "iz",
@@ -4156,7 +4156,7 @@
     {
         "name": "easily",
         "trans": [
-            "ad.容易地"
+            "adv.容易地"
         ],
         "pron": "['i:zili]",
         "usphone": "ˈiːzəli",
@@ -4166,7 +4166,7 @@
         "name": "echo",
         "trans": [
             "n.回声",
-            "反响 vi.重复"
+            "n.反响 vi.重复"
         ],
         "pron": "['ekәu]",
         "usphone": "ˈekoʊ",
@@ -4195,7 +4195,7 @@
     {
         "name": "efficient",
         "trans": [
-            "a.效率高的"
+            "adj.效率高的"
         ],
         "pron": "[i'fiʃәnt]",
         "usphone": "ɪˈfɪʃnt",
@@ -4204,7 +4204,7 @@
     {
         "name": "elderly",
         "trans": [
-            "a. 过了中年的",
+            "adj. 过了中年的",
             "稍老的"
         ],
         "pron": "['eldәli]",
@@ -4214,7 +4214,7 @@
     {
         "name": "electoral",
         "trans": [
-            "a. 选举人的",
+            "adj. 选举人的",
             "选举的",
             "选帝侯的"
         ],
@@ -4225,7 +4225,7 @@
     {
         "name": "electric",
         "trans": [
-            "a.电的",
+            "adj.电的",
             "电动的"
         ],
         "pron": "[i'lektrik]",
@@ -4245,7 +4245,7 @@
     {
         "name": "electronic",
         "trans": [
-            "a.电子的"
+            "adj.电子的"
         ],
         "pron": "[ilek'trɔnik]",
         "usphone": "ɪˌlekˈtrɑːnɪk",
@@ -4254,7 +4254,7 @@
     {
         "name": "elegant",
         "trans": [
-            "a.(举止、服饰)雅致的"
+            "adj.(举止、服饰)雅致的"
         ],
         "pron": "['eligәnt]",
         "usphone": "ˈelɪɡənt",
@@ -4274,7 +4274,7 @@
     {
         "name": "elsewhere",
         "trans": [
-            "ad.在别处",
+            "adv.在别处",
             "向别处"
         ],
         "pron": "[els'wɛә]",
@@ -4304,7 +4304,7 @@
     {
         "name": "emotional",
         "trans": [
-            "a.感情的",
+            "adj.感情的",
             "情绪的"
         ],
         "pron": "[i'mәuʃәnl]",
@@ -4372,7 +4372,7 @@
     {
         "name": "empty",
         "trans": [
-            "a.空的",
+            "adj.空的",
             "空洞的"
         ],
         "pron": "['empti]",
@@ -4393,7 +4393,7 @@
         "name": "encounter",
         "trans": [
             "vt.遭遇",
-            "遇到 n.遭遇"
+            "v.遇到 n.遭遇"
         ],
         "pron": "[in'kauntә]",
         "usphone": "ɪnˈkaʊntər",
@@ -4450,7 +4450,7 @@
     {
         "name": "enormous",
         "trans": [
-            "a.巨大的",
+            "adj.巨大的",
             "庞大的"
         ],
         "pron": "[i'nɔ:mәs]",
@@ -4503,7 +4503,7 @@
     {
         "name": "entirely",
         "trans": [
-            "ad.完全地"
+            "adv.完全地"
         ],
         "pron": "[in'taiәli]",
         "usphone": "ɪnˈtaɪərli",
@@ -4540,7 +4540,7 @@
     {
         "name": "equivalent",
         "trans": [
-            "a.相等的",
+            "adj.相等的",
             "等量的"
         ],
         "pron": "[i'kwivәlәnt]",
@@ -4572,7 +4572,7 @@
     {
         "name": "essentially",
         "trans": [
-            "ad.基本上，本质上"
+            "adv.基本上，本质上"
         ],
         "pron": "[i'senʃәli]",
         "usphone": "ɪˈsenʃəli",
@@ -4592,7 +4592,7 @@
     {
         "name": "etc.",
         "trans": [
-            "=et cetera ad.等等；诸如此类"
+            "adv. =et cetera 等等；诸如此类"
         ],
         "pron": "[it'setrә]",
         "usphone": "ˌet ˈsetərə",
@@ -4601,7 +4601,7 @@
     {
         "name": "ethnic",
         "trans": [
-            "a.民族特有的"
+            "adj.民族特有的"
         ],
         "pron": "['eθnik]",
         "usphone": "ˈeθnɪk",
@@ -4610,7 +4610,7 @@
     {
         "name": "everywhere",
         "trans": [
-            "ad.到处",
+            "adv.到处",
             "处处"
         ],
         "pron": "['evriwɛә]",
@@ -4621,7 +4621,7 @@
         "name": "evil",
         "trans": [
             "n.邪恶",
-            "祸害 a.坏的"
+            "n.祸害 adj.坏的"
         ],
         "pron": "['i:vl]",
         "usphone": "ˈiːvl",
@@ -4630,7 +4630,7 @@
     {
         "name": "exactly",
         "trans": [
-            "ad.的确如此"
+            "adv.的确如此"
         ],
         "pron": "[ig'zæ ktli]",
         "usphone": "ɪɡˈzæktli",
@@ -4687,7 +4687,7 @@
     {
         "name": "exciting",
         "trans": [
-            "a.令人兴奋的"
+            "adj.令人兴奋的"
         ],
         "pron": "[ik'saitiŋ]",
         "usphone": "ɪkˈsaɪtɪŋ",
@@ -4697,7 +4697,7 @@
         "name": "excuse",
         "trans": [
             "vt.原谅",
-            "免除 n.借口"
+            "v.免除 n.借口"
         ],
         "pron": "[iks'kju:z, iks'kju:s]",
         "usphone": "ɪkˈskjuːs",
@@ -4746,7 +4746,7 @@
     {
         "name": "existing",
         "trans": [
-            "a.现存的，目前的"
+            "adj.现存的，目前的"
         ],
         "pron": "[]",
         "usphone": "ɪɡˈzɪstɪŋ",
@@ -4828,7 +4828,7 @@
     {
         "name": "explore",
         "trans": [
-            "vt.vi.探险",
+            "vt. & vi.探险",
             "探索"
         ],
         "pron": "[iks'plɔ:]",
@@ -4879,7 +4879,7 @@
     {
         "name": "extensive",
         "trans": [
-            "a.广阔的",
+            "adj.广阔的",
             "广泛的"
         ],
         "pron": "[iks'tensiv]",
@@ -4900,7 +4900,7 @@
     {
         "name": "extraordinary",
         "trans": [
-            "a.非同寻常的",
+            "adj.非同寻常的",
             "特别的"
         ],
         "pron": "[iks'trɔ:dinәri]",
@@ -4910,7 +4910,7 @@
     {
         "name": "extreme",
         "trans": [
-            "a.极度的",
+            "adj.极度的",
             "尽头的"
         ],
         "pron": "[iks'tri:m]",
@@ -4950,7 +4950,7 @@
     {
         "name": "fairly",
         "trans": [
-            "ad.相当",
+            "adv.相当",
             "公平地"
         ],
         "pron": "['fɛәli]",
@@ -4971,7 +4971,7 @@
     {
         "name": "false",
         "trans": [
-            "a.不真实的",
+            "adj.不真实的",
             "伪造的"
         ],
         "pron": "[fɔ:ls]",
@@ -4981,7 +4981,7 @@
     {
         "name": "familiar",
         "trans": [
-            "a.熟悉的"
+            "adj.熟悉的"
         ],
         "pron": "[fә'miljә]",
         "usphone": "fəˈmɪliər",
@@ -5063,7 +5063,7 @@
     {
         "name": "fierce",
         "trans": [
-            "a.凶猛的",
+            "adj.凶猛的",
             "狂热的"
         ],
         "pron": "[fiәs]",
@@ -5082,7 +5082,7 @@
     {
         "name": "Fine",
         "trans": [
-            "a.美好的",
+            "adj.美好的",
             "纤细的"
         ],
         "pron": "[fain]",
@@ -5092,7 +5092,7 @@
     {
         "name": "fiscal",
         "trans": [
-            "a.财政的"
+            "adj.财政的"
         ],
         "pron": "['fiskәl]",
         "usphone": "ˈfɪskl",
@@ -5110,7 +5110,7 @@
     {
         "name": "fit",
         "trans": [
-            "vt.vi.适合",
+            "vt. & vi.适合",
             "安装"
         ],
         "pron": "[fit]",
@@ -5187,7 +5187,7 @@
     {
         "name": "flexible",
         "trans": [
-            "a.易弯曲的",
+            "adj.易弯曲的",
             "灵活的"
         ],
         "pron": "['fleksәbl]",
@@ -5216,7 +5216,7 @@
         "name": "fold",
         "trans": [
             "vt.折叠",
-            "合拢 n.褶"
+            "v.合拢 n.褶"
         ],
         "pron": "[fәuld]",
         "usphone": "foʊld",
@@ -5247,7 +5247,7 @@
         "name": "forecast",
         "trans": [
             "n.预测",
-            "预报 vt.预示"
+            "n.预报 vt.预示"
         ],
         "pron": "['fɔ:ka:st]",
         "usphone": "ˈfɔːrkæst",
@@ -5275,7 +5275,7 @@
         "name": "form",
         "trans": [
             "n.形式",
-            "形状 vt.形成"
+            "n.形状 vt.形成"
         ],
         "pron": "[fɔ:m]",
         "usphone": "fɔːrm",
@@ -5293,7 +5293,7 @@
     {
         "name": "forth",
         "trans": [
-            "ad.向前",
+            "adv.向前",
             "向外"
         ],
         "pron": "[fɔ:θ]",
@@ -5348,7 +5348,7 @@
         "name": "freeze",
         "trans": [
             "vi.冻",
-            "结冻 vt.使结冰"
+            "v.结冻 vt.使结冰"
         ],
         "pron": "[fri:z]",
         "usphone": "friːz",
@@ -5357,7 +5357,7 @@
     {
         "name": "friendly",
         "trans": [
-            "a.友好的"
+            "adj.友好的"
         ],
         "pron": "['frendli]",
         "usphone": "ˈfrendli",
@@ -5408,7 +5408,7 @@
     {
         "name": "fundamental",
         "trans": [
-            "a.基础的",
+            "adj.基础的",
             "基本的"
         ],
         "pron": "[fʌndә'mentl]",
@@ -5418,7 +5418,7 @@
     {
         "name": "funny",
         "trans": [
-            "a.好笑的",
+            "adj.好笑的",
             "有趣的",
             "滑稽的"
         ],
@@ -5451,7 +5451,7 @@
     {
         "name": "gamble",
         "trans": [
-            "n.vt.赌博"
+            "n. & vt.赌博"
         ],
         "pron": "['gæ mbl]",
         "usphone": "ˈɡæmbl",
@@ -5531,7 +5531,7 @@
     {
         "name": "generous",
         "trans": [
-            "a.慷慨的",
+            "adj.慷慨的",
             "宽厚的"
         ],
         "pron": "['dʒenәrәs]",
@@ -5541,7 +5541,7 @@
     {
         "name": "gentle",
         "trans": [
-            "a.和蔼的",
+            "adj.和蔼的",
             "轻柔的"
         ],
         "pron": "['dʒentl]",
@@ -5561,7 +5561,7 @@
     {
         "name": "genuine",
         "trans": [
-            "a.真的",
+            "adj.真的",
             "真正的"
         ],
         "pron": "['dʒenjuin]",
@@ -5603,7 +5603,7 @@
     {
         "name": "given",
         "trans": [
-            "a. 赠予的",
+            "adj. 赠予的",
             "沉溺的",
             "特定的",
             "假设的"
@@ -5615,7 +5615,7 @@
     {
         "name": "glad",
         "trans": [
-            "a.高兴的",
+            "adj.高兴的",
             "乐意的"
         ],
         "pron": "[glæ d]",
@@ -5634,7 +5634,7 @@
     {
         "name": "global",
         "trans": [
-            "a.球面的",
+            "adj.球面的",
             "全球的"
         ],
         "pron": "['glәubәl]",
@@ -5644,7 +5644,7 @@
     {
         "name": "golden",
         "trans": [
-            "a.金色的",
+            "adj.金色的",
             "可贵的"
         ],
         "pron": "['gәuldәn]",
@@ -5674,7 +5674,7 @@
     {
         "name": "grab",
         "trans": [
-            "vt.vi.攫取",
+            "vt. & vi.攫取",
             "抓取"
         ],
         "pron": "[græ b]",
@@ -5693,7 +5693,7 @@
     {
         "name": "gradual",
         "trans": [
-            "a.逐渐的",
+            "adj.逐渐的",
             "渐进的"
         ],
         "pron": "['græ djuәl]",
@@ -5733,7 +5733,7 @@
     {
         "name": "grave",
         "trans": [
-            "n.坟墓 a.严重的"
+            "n.坟墓 adj.严重的"
         ],
         "pron": "[greiv]",
         "usphone": "ɡrev",
@@ -5743,7 +5743,7 @@
         "name": "grip",
         "trans": [
             "vt.握紧",
-            "抓牢 n.紧握"
+            "v.抓牢 n.紧握"
         ],
         "pron": "[grip]",
         "usphone": "ɡrɪp",
@@ -5752,7 +5752,7 @@
     {
         "name": "gross",
         "trans": [
-            "a.总的",
+            "adj.总的",
             "严重的"
         ],
         "pron": "[grәus]",
@@ -5771,7 +5771,7 @@
     {
         "name": "guilty",
         "trans": [
-            "a.内疚的",
+            "adj.内疚的",
             "有罪的"
         ],
         "pron": "['gilti]",
@@ -5812,7 +5812,7 @@
         "name": "halt",
         "trans": [
             "vi.停止",
-            "立定 n.停住"
+            "v.立定 n.停住"
         ],
         "pron": "[hɔ:lt]",
         "usphone": "hɔlt",
@@ -5840,7 +5840,7 @@
         "name": "harm",
         "trans": [
             "n.伤害",
-            "损害 vt.损害"
+            "n.损害 vt.损害"
         ],
         "pron": "[ha:m]",
         "usphone": "hɑrm",
@@ -5898,7 +5898,7 @@
     {
         "name": "healthy",
         "trans": [
-            "a.健康的",
+            "adj.健康的",
             "有益健康的"
         ],
         "pron": "['helθi]",
@@ -5983,7 +5983,7 @@
     {
         "name": "hi",
         "trans": [
-            "ini.嗨(表示问候等)"
+            "int.嗨(表示问候等)"
         ],
         "pron": "[hai]",
         "usphone": "haɪ",
@@ -6003,7 +6003,7 @@
         "name": "highlight",
         "trans": [
             "n. 突出",
-            "精彩场面 vt. 加亮",
+            "n. 精彩场面 vt. 加亮",
             "使显著"
         ],
         "pron": "['hailait]",
@@ -6053,7 +6053,7 @@
     {
         "name": "historic",
         "trans": [
-            "a.历史上有名的"
+            "adj.历史上有名的"
         ],
         "pron": "[his'tɔrik]",
         "usphone": "hɪˈstɔːrɪk",
@@ -6062,7 +6062,7 @@
     {
         "name": "historical",
         "trans": [
-            "a.历史的",
+            "adj.历史的",
             "有关历史的"
         ],
         "pron": "[his'tɔrikәl]",
@@ -6072,7 +6072,7 @@
     {
         "name": "holy",
         "trans": [
-            "a.神圣的",
+            "adj.神圣的",
             "圣洁的"
         ],
         "pron": "['hәuli]",
@@ -6082,7 +6082,7 @@
     {
         "name": "homeless",
         "trans": [
-            "a.无家可归的"
+            "adj.无家可归的"
         ],
         "pron": "[hәumlis]",
         "usphone": "ˈhoʊmləs",
@@ -6091,7 +6091,7 @@
     {
         "name": "homosexual",
         "trans": [
-            "n.&a.同性恋的，同性恋 者"
+            "n. & adj.同性恋的，同性恋 者"
         ],
         "pron": "[7hәumәu'seksjuәl]",
         "usphone": "ˌhoʊməˈsekʃuəl",
@@ -6100,7 +6100,7 @@
     {
         "name": "honest",
         "trans": [
-            "a.诚实的",
+            "adj.诚实的",
             "可敬的"
         ],
         "pron": "['ɔnist]",
@@ -6120,7 +6120,7 @@
         "name": "hook",
         "trans": [
             "n.钩",
-            "挂钩 vt.钩住"
+            "n.挂钩 vt.钩住"
         ],
         "pron": "[huk]",
         "usphone": "hʊk",
@@ -6159,7 +6159,7 @@
     {
         "name": "hunt",
         "trans": [
-            "n.vt.打猎",
+            "n. & vt.打猎",
             "搜寻"
         ],
         "pron": "[hʌnt]",
@@ -6179,7 +6179,7 @@
         "name": "identity",
         "trans": [
             "n.身分",
-            "相同 vt.确定身份"
+            "n.相同 vt.确定身份"
         ],
         "pron": "[ai'dentiti]",
         "usphone": "aɪˈdentəti",
@@ -6188,7 +6188,7 @@
     {
         "name": "illegal",
         "trans": [
-            "a.非法的"
+            "adj.非法的"
         ],
         "pron": "[i'li:gәl]",
         "usphone": "ɪˈliːɡl",
@@ -6226,7 +6226,7 @@
     {
         "name": "immigrant",
         "trans": [
-            "n.移民 a.移民的"
+            "n.移民 adj.移民的"
         ],
         "pron": "['imigrәnt]",
         "usphone": "ˈɪmɪɡrənt",
@@ -6244,7 +6244,7 @@
     {
         "name": "immune",
         "trans": [
-            "a.免疫的",
+            "adj.免疫的",
             "免除的",
             "不受影响的"
         ],
@@ -6306,7 +6306,7 @@
     {
         "name": "impressive",
         "trans": [
-            "a.给人印象深刻的"
+            "adj.给人印象深刻的"
         ],
         "pron": "[im'presiv]",
         "usphone": "ɪmˈpresɪv",
@@ -6334,7 +6334,7 @@
     {
         "name": "incredible",
         "trans": [
-            "a.难以置信的",
+            "adj.难以置信的",
             "惊人的"
         ],
         "pron": "[in'kredәbl]",
@@ -6355,7 +6355,7 @@
     {
         "name": "inevitable",
         "trans": [
-            "a.不可避免的",
+            "adj.不可避免的",
             "必然的"
         ],
         "pron": "[in'evitәbl]",
@@ -6404,7 +6404,7 @@
     {
         "name": "Initial",
         "trans": [
-            "a.最初的"
+            "adj.最初的"
         ],
         "pron": "[i'niʃәl]",
         "usphone": "ɪˈnɪʃl",
@@ -6413,7 +6413,7 @@
     {
         "name": "initially",
         "trans": [
-            "ad.最初，开始"
+            "adv.最初，开始"
         ],
         "pron": "[i'niʃәli]",
         "usphone": "ɪˈnɪʃəli",
@@ -6422,8 +6422,8 @@
     {
         "name": "initiative",
         "trans": [
-            "a.创始的",
-            "自发的 n.第一步"
+            "adj.创始的",
+            "adj.自发的 n.第一步"
         ],
         "pron": "[i'niʃiәtiv]",
         "usphone": "ɪˈnɪʃətɪv",
@@ -6432,7 +6432,7 @@
     {
         "name": "injured",
         "trans": [
-            "a.受伤的"
+            "adj.受伤的"
         ],
         "pron": "[]",
         "usphone": "ˈɪndʒərd",
@@ -6441,7 +6441,7 @@
     {
         "name": "inner",
         "trans": [
-            "a.内部的",
+            "adj.内部的",
             "内心的"
         ],
         "pron": "['inә]",
@@ -6451,7 +6451,7 @@
     {
         "name": "innocent",
         "trans": [
-            "a.清白的",
+            "adj.清白的",
             "幼稚的"
         ],
         "pron": "['inәsnt]",
@@ -6502,7 +6502,7 @@
     {
         "name": "instant",
         "trans": [
-            "n.瞬间 a.立即的"
+            "n.瞬间 adj.立即的"
         ],
         "pron": "['instәnt]",
         "usphone": "ˈɪnstənt",
@@ -6543,7 +6543,7 @@
     {
         "name": "intellectual",
         "trans": [
-            "n.知识分子 a.智力的"
+            "n.知识分子 adj.智力的"
         ],
         "pron": "[inti'lektjuәl]",
         "usphone": "ˌɪntəˈlektʃuəl",
@@ -6563,7 +6563,7 @@
     {
         "name": "intelligent",
         "trans": [
-            "a.聪明的",
+            "adj.聪明的",
             "理智的"
         ],
         "pron": "[in'telidʒәnt]",
@@ -6573,7 +6573,7 @@
     {
         "name": "intense",
         "trans": [
-            "a.强烈的",
+            "adj.强烈的",
             "紧张的"
         ],
         "pron": "[in'tens]",
@@ -6593,7 +6593,7 @@
     {
         "name": "interesting",
         "trans": [
-            "a.有趣的"
+            "adj.有趣的"
         ],
         "pron": "['intristiŋ]",
         "usphone": "ˈɪntrəstɪŋ",
@@ -6602,7 +6602,7 @@
     {
         "name": "interim",
         "trans": [
-            "a.中间的",
+            "adj.中间的",
             "暂时的",
             "间歇的"
         ],
@@ -6613,8 +6613,8 @@
     {
         "name": "interior",
         "trans": [
-            "a.内的",
-            "内地的 n.内部"
+            "adj.内的",
+            "adj.内地的 n.内部"
         ],
         "pron": "[in'tiәriә]",
         "usphone": "ɪnˈtɪriər",
@@ -6623,7 +6623,7 @@
     {
         "name": "internal",
         "trans": [
-            "a.内的",
+            "adj.内的",
             "国内的"
         ],
         "pron": "[in'tә:nl]",
@@ -6677,7 +6677,7 @@
         "name": "iron",
         "trans": [
             "n.铁",
-            "熨斗 vt.烫(衣)"
+            "n.熨斗 vt.烫(衣)"
         ],
         "pron": "['aiәn]",
         "usphone": "ˈaɪərn",
@@ -6695,7 +6695,7 @@
     {
         "name": "Islamic",
         "trans": [
-            "a.伊斯兰教的，伊斯兰的"
+            "adj.伊斯兰教的，伊斯兰的"
         ],
         "pron": "[iz'læ mik, is'l-]",
         "usphone": "ɪzˈlæmɪk",
@@ -6814,8 +6814,8 @@
     {
         "name": "junior",
         "trans": [
-            "a.年少的",
-            "地位较低的 n.晚辈"
+            "adj.年少的",
+            "adj.地位较低的 n.晚辈"
         ],
         "pron": "['dʒu:njә]",
         "usphone": "ˈdʒuːniər",
@@ -6843,7 +6843,7 @@
     {
         "name": "keen",
         "trans": [
-            "a.热心的",
+            "adj.热心的",
             "激烈的"
         ],
         "pron": "[ki:n]",
@@ -6881,7 +6881,7 @@
     {
         "name": "kiss",
         "trans": [
-            "n.&v.吻，接吻"
+            "n. & v.吻，接吻"
         ],
         "pron": "[kis]",
         "usphone": "kɪs",
@@ -6994,7 +6994,7 @@
     {
         "name": "last",
         "trans": [
-            "vi.持续 a.最后的ad.最后n.最后",
+            "vi.持续 adj.最后的adv.最后n.最后",
             "末尾"
         ],
         "pron": "[la:st]",
@@ -7004,7 +7004,7 @@
     {
         "name": "latter",
         "trans": [
-            "a.(两者中)后者的"
+            "adj.(两者中)后者的"
         ],
         "pron": "['læ tә]",
         "usphone": "ˈlætər",
@@ -7060,7 +7060,7 @@
         "name": "leap",
         "trans": [
             "vi.跳",
-            "跃 n.跳跃;跃进"
+            "v.跃 n.跳跃;跃进"
         ],
         "pron": "[li:p]",
         "usphone": "lip",
@@ -7097,7 +7097,7 @@
     {
         "name": "left",
         "trans": [
-            "a.左边的ad.在左边n.左边，左侧"
+            "adj.左边的adv.在左边n.左边，左侧"
         ],
         "pron": "[left]",
         "usphone": "lɛft",
@@ -7183,7 +7183,7 @@
         "name": "lie",
         "trans": [
             "vi.说谎;躺",
-            "平放n.谎话"
+            "v.平放n.谎话"
         ],
         "pron": "[lai]",
         "usphone": "laɪ",
@@ -7193,7 +7193,7 @@
         "name": "light",
         "trans": [
             "vt.点燃",
-            "照亮a.轻的;浅的n.光线;灯"
+            "v.照亮adj.轻的;浅的n.光线;灯"
         ],
         "pron": "[lait]",
         "usphone": "laɪt",
@@ -7202,7 +7202,7 @@
     {
         "name": "limited",
         "trans": [
-            "a.有限的"
+            "adj.有限的"
         ],
         "pron": "['limitid]",
         "usphone": "ˈlɪmɪtɪd",
@@ -7220,7 +7220,7 @@
     {
         "name": "literary",
         "trans": [
-            "a.文学的"
+            "adj.文学的"
         ],
         "pron": "['litәrәri]",
         "usphone": "ˈlɪtəreri",
@@ -7238,7 +7238,7 @@
     {
         "name": "live",
         "trans": [
-            "vi.居住;活 vt.过着a.活的;实况转播的"
+            "vi.居住;活 vt.过着adj.活的;实况转播的"
         ],
         "pron": "[liv laiv]",
         "usphone": "lɪv",
@@ -7254,7 +7254,7 @@
     {
         "name": "living",
         "trans": [
-            "a.活的;逼真的；活泼的n.生活；生计"
+            "adj.活的;逼真的；活泼的n.生活；生计"
         ],
         "pron": "['liviŋ]",
         "usphone": "ˈlɪvɪŋ",
@@ -7264,7 +7264,7 @@
         "name": "load",
         "trans": [
             "vt.装",
-            "装满n.负载;负担"
+            "v.装满n.负载;负担"
         ],
         "pron": "[lәud]",
         "usphone": "loʊd",
@@ -7310,7 +7310,7 @@
     {
         "name": "lonely",
         "trans": [
-            "a.孤独的;荒凉的"
+            "adj.孤独的;荒凉的"
         ],
         "pron": "['lәunli]",
         "usphone": "ˈloʊnli",
@@ -7319,7 +7319,7 @@
     {
         "name": "long-time",
         "trans": [
-            "长期;长期载荷"
+            "adj. 长期;长期载荷"
         ],
         "pron": "[]",
         "usphone": "ˈlɔːŋ taɪm",
@@ -7328,7 +7328,7 @@
     {
         "name": "loose",
         "trans": [
-            "a.宽松的；自由的"
+            "adj.宽松的；自由的"
         ],
         "pron": "[lu:s]",
         "usphone": "lus",
@@ -7337,7 +7337,7 @@
     {
         "name": "lost",
         "trans": [
-            "a. 失去的",
+            "adj. 失去的",
             "遗失的",
             "迷惑的"
         ],
@@ -7348,7 +7348,7 @@
     {
         "name": "loud",
         "trans": [
-            "a.响亮的"
+            "adj.响亮的"
         ],
         "pron": "[laud]",
         "usphone": "laʊd",
@@ -7357,7 +7357,7 @@
     {
         "name": "lovely",
         "trans": [
-            "a.可爱的"
+            "adj.可爱的"
         ],
         "pron": "['lʌvli]",
         "usphone": "ˈlʌvli",
@@ -7375,7 +7375,7 @@
     {
         "name": "lower",
         "trans": [
-            "a.较低的vt.放下"
+            "adj.较低的vt.放下"
         ],
         "pron": "['lәuә]",
         "usphone": "ˈloʊər",
@@ -7394,7 +7394,7 @@
     {
         "name": "lucky",
         "trans": [
-            "a.幸运的",
+            "adj.幸运的",
             "吉祥的"
         ],
         "pron": "['lʌki]",
@@ -7414,7 +7414,7 @@
     {
         "name": "mad",
         "trans": [
-            "a.发疯的;狂热的",
+            "adj.发疯的;狂热的",
             "着迷的"
         ],
         "pron": "[mæ d]",
@@ -7424,7 +7424,7 @@
     {
         "name": "made-up",
         "trans": [
-            "a. 作成的",
+            "adj. 作成的",
             "制成的",
             "捏造的"
         ],
@@ -7519,7 +7519,7 @@
     {
         "name": "marine",
         "trans": [
-            "a.海上的，海产的n.海军",
+            "adj.海上的，海产的n.海军",
             "舰队"
         ],
         "pron": "[mә'ri:n]",
@@ -7529,7 +7529,7 @@
     {
         "name": "marked",
         "trans": [
-            "a. 有记号的",
+            "adj. 有记号的",
             "显著的",
             "醒目的"
         ],
@@ -7540,7 +7540,7 @@
     {
         "name": "married",
         "trans": [
-            "a.已婚的"
+            "adj.已婚的"
         ],
         "pron": "['mæ rid]",
         "usphone": "ˈmærid",
@@ -7558,7 +7558,7 @@
     {
         "name": "massive",
         "trans": [
-            "a.大规模的，大量的"
+            "adj.大规模的，大量的"
         ],
         "pron": "['mæ siv]",
         "usphone": "ˈmæsɪv",
@@ -7577,7 +7577,7 @@
     {
         "name": "maximum",
         "trans": [
-            "n.最大量 a.最大的"
+            "n.最大量 adj.最大的"
         ],
         "pron": "['mæ ksimәm]",
         "usphone": "ˈmæksɪməm",
@@ -7653,7 +7653,7 @@
         "name": "medium",
         "trans": [
             "n.媒质",
-            "媒介a.中等的"
+            "n.媒介adj.中等的"
         ],
         "pron": "['mi:djәm]",
         "usphone": "ˈmiːdiəm",
@@ -7671,7 +7671,7 @@
     {
         "name": "mental",
         "trans": [
-            "a.智力的；精神的"
+            "adj.智力的；精神的"
         ],
         "pron": "['mentl]",
         "usphone": "ˈmentl",
@@ -7689,7 +7689,7 @@
     {
         "name": "mere",
         "trans": [
-            "a.仅仅的；纯粹的"
+            "adj.仅仅的；纯粹的"
         ],
         "pron": "[miә]",
         "usphone": "mɪr",
@@ -7698,7 +7698,7 @@
     {
         "name": "merely",
         "trans": [
-            "ad.仅仅",
+            "adv.仅仅",
             "只不过"
         ],
         "pron": "['miәli]",
@@ -7762,7 +7762,7 @@
     {
         "name": "mild",
         "trans": [
-            "a.温柔的；温暖的"
+            "adj.温柔的；温暖的"
         ],
         "pron": "[maild]",
         "usphone": "maɪld",
@@ -7771,7 +7771,7 @@
     {
         "name": "militant",
         "trans": [
-            "a.好战的，激进的"
+            "adj.好战的，激进的"
         ],
         "pron": "['militәnt]",
         "usphone": "ˈmɪlɪtənt",
@@ -7799,7 +7799,7 @@
         "name": "mind",
         "trans": [
             "n.头脑",
-            "理智vt.注意",
+            "n.理智vt.注意",
             "留心;介意",
             "反对"
         ],
@@ -7819,7 +7819,7 @@
     {
         "name": "minimum",
         "trans": [
-            "n.最小量a.最小的"
+            "n.最小量adj.最小的"
         ],
         "pron": "['minimәm]",
         "usphone": "ˈmɪnɪməm",
@@ -7828,7 +7828,7 @@
     {
         "name": "minor",
         "trans": [
-            "a.次要的n.未成年人;副修科目"
+            "adj.次要的n.未成年人;副修科目"
         ],
         "pron": "['mainә]",
         "usphone": "ˈmaɪnər",
@@ -7856,7 +7856,7 @@
     {
         "name": "missing",
         "trans": [
-            "a.缺少的",
+            "adj.缺少的",
             "失去的"
         ],
         "pron": "['misiŋ]",
@@ -7866,7 +7866,7 @@
     {
         "name": "mixed",
         "trans": [
-            "a.混合的"
+            "adj.混合的"
         ],
         "pron": "[mikst]",
         "usphone": "mɪkst",
@@ -7885,7 +7885,7 @@
     {
         "name": "mobile",
         "trans": [
-            "a.运动的",
+            "adj.运动的",
             "移动的"
         ],
         "pron": "['mәubail]",
@@ -7895,7 +7895,7 @@
     {
         "name": "moderate",
         "trans": [
-            "a.温和的；适度的"
+            "adj.温和的；适度的"
         ],
         "pron": "['mɔdәrit]",
         "usphone": "ˈmɑːdərət",
@@ -7904,7 +7904,7 @@
     {
         "name": "modest",
         "trans": [
-            "a.谦虚的"
+            "adj.谦虚的"
         ],
         "pron": "['mɔdist]",
         "usphone": "ˈmɑːdɪst",
@@ -7922,7 +7922,7 @@
     {
         "name": "monetary",
         "trans": [
-            "a.货币的",
+            "adj.货币的",
             "金钱的"
         ],
         "pron": "['mʌnitәri]",
@@ -7941,7 +7941,7 @@
     {
         "name": "monthly",
         "trans": [
-            "a.每月的 ad.每月n.月刊"
+            "adj.每月的 adv.每月n.月刊"
         ],
         "pron": "['mʌnθli]",
         "usphone": "ˈmʌnθli",
@@ -7969,7 +7969,7 @@
     {
         "name": "moral",
         "trans": [
-            "a.合乎道德的n.道德",
+            "adj.合乎道德的n.道德",
             "品行"
         ],
         "pron": "['mɔrәl]",
@@ -7979,7 +7979,7 @@
     {
         "name": "moreover",
         "trans": [
-            "ad.再者",
+            "adv.再者",
             "此外"
         ],
         "pron": "[mɔ:'rәuvә]",
@@ -7989,7 +7989,7 @@
     {
         "name": "mostly",
         "trans": [
-            "ad.主要的",
+            "adv.主要的",
             "大部分"
         ],
         "pron": "['mәustli]",
@@ -8019,7 +8019,7 @@
         "name": "mount",
         "trans": [
             "vt.登上",
-            "爬上 n.山"
+            "v.爬上 n.山"
         ],
         "pron": "[maunt]",
         "usphone": "maʊnt",
@@ -8046,7 +8046,7 @@
     {
         "name": "musical",
         "trans": [
-            "a.音乐的"
+            "adj.音乐的"
         ],
         "pron": "['mju:zikәl]",
         "usphone": "ˈmjuːzɪkl",
@@ -8064,7 +8064,7 @@
     {
         "name": "mutual",
         "trans": [
-            "a.相互的",
+            "adj.相互的",
             "共同的"
         ],
         "pron": "['mju:tjuәl]",
@@ -8094,7 +8094,7 @@
     {
         "name": "native",
         "trans": [
-            "a.本土的n.本地人"
+            "adj.本土的n.本地人"
         ],
         "pron": "['neitiv]",
         "usphone": "ˈneɪtɪv",
@@ -8103,7 +8103,7 @@
     {
         "name": "naturally",
         "trans": [
-            "ad.自然地；天然地"
+            "adv.自然地；天然地"
         ],
         "pron": "['næ tʃәrәli]",
         "usphone": "ˈnætʃrəli",
@@ -8130,7 +8130,7 @@
     {
         "name": "nearby",
         "trans": [
-            "a.附近的ad.在附近"
+            "adj.附近的adv.在附近"
         ],
         "pron": "['niәbai]",
         "usphone": "ˌnɪrˈbaɪ",
@@ -8139,7 +8139,7 @@
     {
         "name": "neat",
         "trans": [
-            "a.整洁的；简洁的"
+            "adj.整洁的；简洁的"
         ],
         "pron": "[ni:t]",
         "usphone": "niːt",
@@ -8148,7 +8148,7 @@
     {
         "name": "necessarily",
         "trans": [
-            "ad.必然",
+            "adv.必然",
             "必要"
         ],
         "pron": "['nesisәrili]",
@@ -8167,7 +8167,7 @@
     {
         "name": "negative",
         "trans": [
-            "a.否定的；消极的；负的n.负数;底片"
+            "adj.否定的；消极的；负的n.负数;底片"
         ],
         "pron": "['negәtiv]",
         "usphone": "ˈneɡətɪv",
@@ -8194,7 +8194,7 @@
     {
         "name": "nervous",
         "trans": [
-            "a.紧张的",
+            "adj.紧张的",
             "易激动的"
         ],
         "pron": "['nә:vәs]",
@@ -8204,7 +8204,7 @@
     {
         "name": "net",
         "trans": [
-            "a.净的，纯的n.网",
+            "adj.净的，纯的n.网",
             "网状物"
         ],
         "pron": "[net]",
@@ -8214,7 +8214,7 @@
     {
         "name": "nevertheless",
         "trans": [
-            "conj.然而 ad.仍然"
+            "conj.然而 adv.仍然"
         ],
         "pron": "[nevәðәles]",
         "usphone": "ˌnevərðəˈles",
@@ -8223,7 +8223,7 @@
     {
         "name": "newly",
         "trans": [
-            "ad.新近地"
+            "adv.新近地"
         ],
         "pron": "['nju:li]",
         "usphone": "ˈnuːli",
@@ -8260,7 +8260,7 @@
     {
         "name": "normally",
         "trans": [
-            "ad.正常地"
+            "adv.正常地"
         ],
         "pron": "['nɔ:mәli]",
         "usphone": "ˈnɔːrməli",
@@ -8278,7 +8278,7 @@
     {
         "name": "noted",
         "trans": [
-            "a.著名的"
+            "adj.著名的"
         ],
         "pron": "['nәutid]",
         "usphone": "ˈnoʊtɪd",
@@ -8297,7 +8297,7 @@
     {
         "name": "nowhere",
         "trans": [
-            "ad.任何地方都不"
+            "adv.任何地方都不"
         ],
         "pron": "['nәuhwɛә]",
         "usphone": "ˈnoʊwer",
@@ -8306,7 +8306,7 @@
     {
         "name": "numerous",
         "trans": [
-            "a.许多"
+            "adj.许多"
         ],
         "pron": "['nju:mәrәs]",
         "usphone": "ˈnuːmərəs",
@@ -8324,7 +8324,7 @@
     {
         "name": "objective",
         "trans": [
-            "a.客观的n.目的，目标"
+            "adj.客观的n.目的，目标"
         ],
         "pron": "[ɔb'dʒektiv]",
         "usphone": "əbˈdʒektɪv",
@@ -8361,7 +8361,7 @@
     {
         "name": "occasional",
         "trans": [
-            "a.偶然的;临时的"
+            "adj.偶然的;临时的"
         ],
         "pron": "[ә'keiʒәnәl]",
         "usphone": "əˈkeɪʒənl",
@@ -8389,7 +8389,7 @@
     {
         "name": "o'clock",
         "trans": [
-            "ad....点钟"
+            "adv....点钟"
         ],
         "pron": "[ә'klɔk]",
         "usphone": "əˈklɑːk",
@@ -8407,7 +8407,7 @@
     {
         "name": "offensive",
         "trans": [
-            "a.冒犯的",
+            "adj.冒犯的",
             "进攻的"
         ],
         "pron": "[ә'fensiv]",
@@ -8443,7 +8443,7 @@
     {
         "name": "opening",
         "trans": [
-            "a.开始的 n.开始"
+            "adj.开始的 n.开始"
         ],
         "pron": "['әupәniŋ]",
         "usphone": "ˈoʊpənɪŋ",
@@ -8490,7 +8490,7 @@
     {
         "name": "opposed",
         "trans": [
-            "a.相对的，相反的"
+            "adj.相对的，相反的"
         ],
         "pron": "[ә'pәuzd]",
         "usphone": "əˈpoʊzd",
@@ -8499,7 +8499,7 @@
     {
         "name": "opposite",
         "trans": [
-            "a.对面的 n.对立物"
+            "adj.对面的 n.对立物"
         ],
         "pron": "['ɔpәzit]",
         "usphone": "ˈɑːpəzɪt",
@@ -8517,7 +8517,7 @@
     {
         "name": "orange",
         "trans": [
-            "n.桔子a.橙色的"
+            "n.桔子adj.橙色的"
         ],
         "pron": "['ɔrindʒ]",
         "usphone": "ˈɔrɪndʒ",
@@ -8526,7 +8526,7 @@
     {
         "name": "ordinary",
         "trans": [
-            "a.平常的",
+            "adj.平常的",
             "平凡的"
         ],
         "pron": "['ɔ:dinәri]",
@@ -8557,7 +8557,7 @@
     {
         "name": "originally",
         "trans": [
-            "ad.最初"
+            "adv.最初"
         ],
         "pron": "[ә'ridʒәnәli]",
         "usphone": "əˈrɪdʒənəli",
@@ -8612,7 +8612,7 @@
     {
         "name": "outstanding",
         "trans": [
-            "a.突出的",
+            "adj.突出的",
             "杰出的"
         ],
         "pron": "[aut'stændiŋ]",
@@ -8632,7 +8632,7 @@
     {
         "name": "overnight",
         "trans": [
-            "ad.一夜之间",
+            "adv.一夜之间",
             "突然"
         ],
         "pron": "['әuvәnait]",
@@ -8642,7 +8642,7 @@
     {
         "name": "overseas",
         "trans": [
-            "ad.海外a.在海外的"
+            "adv.海外adj.在海外的"
         ],
         "pron": "['әuve'si:z]",
         "usphone": "ˌoʊvərˈsiːz",
@@ -8651,7 +8651,7 @@
     {
         "name": "overwhelming",
         "trans": [
-            "a.势不可挡的"
+            "adj.势不可挡的"
         ],
         "pron": "[әuvә'hwelmiŋ]",
         "usphone": "ˌoʊvərˈwelmɪŋ",
@@ -8698,7 +8698,7 @@
     {
         "name": "painful",
         "trans": [
-            "a.痛苦的"
+            "adj.痛苦的"
         ],
         "pron": "['peinful]",
         "usphone": "ˈpeɪnfl",
@@ -8716,7 +8716,7 @@
     {
         "name": "pale",
         "trans": [
-            "a.苍白的"
+            "adj.苍白的"
         ],
         "pron": "[peil]",
         "usphone": "peɪl",
@@ -8754,7 +8754,7 @@
     {
         "name": "parliamentary",
         "trans": [
-            "a.国会的，议会的"
+            "adj.国会的，议会的"
         ],
         "pron": "[pa:lә'mentәri]",
         "usphone": "ˌpɑːrləˈmentri",
@@ -8782,7 +8782,7 @@
     {
         "name": "partly",
         "trans": [
-            "ad.部分地"
+            "adv.部分地"
         ],
         "pron": "['pa:tli]",
         "usphone": "ˈpɑːrtli",
@@ -8849,7 +8849,7 @@
     {
         "name": "peaceful",
         "trans": [
-            "a.和平的；平静的"
+            "adj.和平的；平静的"
         ],
         "pron": "['pi:sful]",
         "usphone": "ˈpiːsfl",
@@ -8858,7 +8858,7 @@
     {
         "name": "peak",
         "trans": [
-            "n.山顶a.最高的"
+            "n.山顶adj.最高的"
         ],
         "pron": "[pi:k]",
         "usphone": "pik",
@@ -8942,7 +8942,7 @@
     {
         "name": "perfectly",
         "trans": [
-            "ad.完全地；绝对地"
+            "adv.完全地；绝对地"
         ],
         "pron": "['pә:fiktli]",
         "usphone": "ˈpɜːrfɪktli",
@@ -8951,7 +8951,7 @@
     {
         "name": "permanent",
         "trans": [
-            "a.持久的；固定的"
+            "adj.持久的；固定的"
         ],
         "pron": "['pә:mәnәnt]",
         "usphone": "ˈpɜːrmənənt",
@@ -8989,7 +8989,7 @@
     {
         "name": "personally",
         "trans": [
-            "ad.亲自地，由本人"
+            "adv.亲自地，由本人"
         ],
         "pron": "['pә:sәnәuli]",
         "usphone": "ˈpɜːrsənəli",
@@ -9108,7 +9108,7 @@
     {
         "name": "pink",
         "trans": [
-            "n.粉红色 a.粉红色的"
+            "n.粉红色 adj.粉红色的"
         ],
         "pron": "[piŋk]",
         "usphone": "pɪŋk",
@@ -9145,7 +9145,7 @@
     {
         "name": "plain",
         "trans": [
-            "n.平原 a.平坦的;朴素的；平常的"
+            "n.平原 adj.平坦的;朴素的；平常的"
         ],
         "pron": "[plein]",
         "usphone": "pleɪn",
@@ -9172,7 +9172,7 @@
     {
         "name": "plastic",
         "trans": [
-            "a.塑料的n.塑料，塑料制品"
+            "adj.塑料的n.塑料，塑料制品"
         ],
         "pron": "['plæ stik]",
         "usphone": "ˈplæstɪk",
@@ -9200,7 +9200,7 @@
     {
         "name": "pleasant",
         "trans": [
-            "a.令人愉快的"
+            "adj.令人愉快的"
         ],
         "pron": "['pleznt]",
         "usphone": "ˈpleznt",
@@ -9209,7 +9209,7 @@
     {
         "name": "pleased",
         "trans": [
-            "a.高兴的"
+            "adj.高兴的"
         ],
         "pron": "[pli:zd]",
         "usphone": "plizd",
@@ -9266,7 +9266,7 @@
     {
         "name": "pocket",
         "trans": [
-            "n.衣袋 a.袖珍的"
+            "n.衣袋 adj.袖珍的"
         ],
         "pron": "['pɔkit]",
         "usphone": "ˈpɑːkɪt",
@@ -9415,7 +9415,7 @@
         "name": "pour",
         "trans": [
             "vt.流",
-            "倾盆大雨vi.倾泻"
+            "n.倾盆大雨vi.倾泻"
         ],
         "pron": "[pɔ:]",
         "usphone": "pɔr",
@@ -9433,7 +9433,7 @@
     {
         "name": "practical",
         "trans": [
-            "a.实用的"
+            "adj.实用的"
         ],
         "pron": "['præ ktikәl]",
         "usphone": "ˈpræktɪkl",
@@ -9443,7 +9443,7 @@
         "name": "praise",
         "trans": [
             "n.赞扬",
-            "表扬vt.赞扬",
+            "n.表扬vt.赞扬",
             "称赞"
         ],
         "pron": "[preiz]",
@@ -9453,7 +9453,7 @@
     {
         "name": "precisely",
         "trans": [
-            "ad.精确地"
+            "adv.精确地"
         ],
         "pron": "[pri'saisli]",
         "usphone": "prɪˈsaɪsli",
@@ -9472,7 +9472,7 @@
     {
         "name": "pregnant",
         "trans": [
-            "a.怀孕的;意义深长的"
+            "adj.怀孕的;意义深长的"
         ],
         "pron": "['pregnәnt]",
         "usphone": "ˈpreɡnənt",
@@ -9481,7 +9481,7 @@
     {
         "name": "premier",
         "trans": [
-            "a.首要的n.总理，首相"
+            "adj.首要的n.总理，首相"
         ],
         "pron": "['premjә]",
         "usphone": "prɪˈmɪr",
@@ -9528,7 +9528,7 @@
     {
         "name": "presumably",
         "trans": [
-            "ad.大概"
+            "adv.大概"
         ],
         "pron": "[pri'zju:mәbli]",
         "usphone": "prɪˈzuːməbli",
@@ -9566,7 +9566,7 @@
     {
         "name": "primary",
         "trans": [
-            "a.最初的"
+            "adj.最初的"
         ],
         "pron": "['praimәri]",
         "usphone": "ˈpraɪmeri",
@@ -9575,7 +9575,7 @@
     {
         "name": "prime",
         "trans": [
-            "a.首要的;最初的"
+            "adj.首要的;最初的"
         ],
         "pron": "[praim]",
         "usphone": "praɪm",
@@ -9584,7 +9584,7 @@
     {
         "name": "principal",
         "trans": [
-            "a.主要的n.校长；资本"
+            "adj.主要的n.校长；资本"
         ],
         "pron": "['prinsәpәl]",
         "usphone": "ˈprɪnsəpl",
@@ -9593,7 +9593,7 @@
     {
         "name": "prior",
         "trans": [
-            "a.在先的；优先的"
+            "adj.在先的；优先的"
         ],
         "pron": "['praiә]",
         "usphone": "ˈpraɪər",
@@ -9658,7 +9658,7 @@
     {
         "name": "prominent",
         "trans": [
-            "a.突起的；杰出的"
+            "adj.突起的；杰出的"
         ],
         "pron": "['prɔminәnt]",
         "usphone": "ˈprɑːmɪnənt",
@@ -9667,7 +9667,7 @@
     {
         "name": "prompt",
         "trans": [
-            "n.提示 a.迅速的vt.敦促"
+            "n.提示 adj.迅速的vt.敦促"
         ],
         "pron": "[prɔmpt]",
         "usphone": "prɑːmpt",
@@ -9714,7 +9714,7 @@
     {
         "name": "proud",
         "trans": [
-            "a.骄傲的；自豪的"
+            "adj.骄傲的；自豪的"
         ],
         "pron": "[praud]",
         "usphone": "praʊd",
@@ -9750,7 +9750,7 @@
     {
         "name": "psychological",
         "trans": [
-            "a.心理（学）的"
+            "adj.心理（学）的"
         ],
         "pron": "[saikә'lɔdʒikәl]",
         "usphone": "ˌsaɪkəˈlɑːdʒɪkl",
@@ -9805,7 +9805,7 @@
     {
         "name": "publishing",
         "trans": [
-            "ing. 发表(出版)"
+            "v. 发表(出版)"
         ],
         "pron": "[]",
         "usphone": "ˈpʌblɪʃɪŋ",
@@ -9841,7 +9841,7 @@
     {
         "name": "pure",
         "trans": [
-            "a.纯洁的"
+            "adj.纯洁的"
         ],
         "pron": "[pjuә]",
         "usphone": "pjʊr",
@@ -9859,7 +9859,7 @@
     {
         "name": "qualified",
         "trans": [
-            "a. 有资格的"
+            "adj. 有资格的"
         ],
         "pron": "['kwɔlifaid]",
         "usphone": "ˈkwɑːlɪfaɪd",
@@ -9886,7 +9886,7 @@
     {
         "name": "racial",
         "trans": [
-            "a.种族的",
+            "adj.种族的",
             "人种的"
         ],
         "pron": "['reiʃәl]",
@@ -9896,7 +9896,7 @@
     {
         "name": "racing",
         "trans": [
-            "n.竞赛，赛马 a.竞赛用的，赛马用的"
+            "n.竞赛，赛马 adj.竞赛用的，赛马用的"
         ],
         "pron": "['reisiŋ]",
         "usphone": "ˈreɪsɪŋ",
@@ -9969,7 +9969,7 @@
     {
         "name": "rare",
         "trans": [
-            "a.稀有的"
+            "adj.稀有的"
         ],
         "pron": "[rɛә]",
         "usphone": "rer",
@@ -9978,7 +9978,7 @@
     {
         "name": "rarely",
         "trans": [
-            "ad.很少",
+            "adv.很少",
             "难得"
         ],
         "pron": "['rɛәli]",
@@ -9998,7 +9998,7 @@
     {
         "name": "raw",
         "trans": [
-            "a.生的；未加工的"
+            "adj.生的；未加工的"
         ],
         "pron": "[rɔ:]",
         "usphone": "rɔ",
@@ -10035,7 +10035,7 @@
         "name": "rear",
         "trans": [
             "n.后面",
-            "后方a.后面的",
+            "n.后方adj.后面的",
             "背面的"
         ],
         "pron": "[riә]",
@@ -10045,7 +10045,7 @@
     {
         "name": "reasonable",
         "trans": [
-            "a.合情合理的"
+            "adj.合情合理的"
         ],
         "pron": "['ri:znәbl]",
         "usphone": "ˈriːznəbl",
@@ -10159,7 +10159,7 @@
         "name": "register",
         "trans": [
             "vt.登记",
-            "注册n.登记",
+            "v.注册n.登记",
             "注册"
         ],
         "pron": "['redʒistә]",
@@ -10170,7 +10170,7 @@
         "name": "regret",
         "trans": [
             "vt.懊悔",
-            "抱歉 n.懊悔"
+            "v.抱歉 n.懊悔"
         ],
         "pron": "[ri'gret]",
         "usphone": "rɪˈɡret",
@@ -10207,7 +10207,7 @@
     {
         "name": "related",
         "trans": [
-            "a.有关联的"
+            "adj.有关联的"
         ],
         "pron": "[ri'leitid]",
         "usphone": "rɪˈleɪtɪd",
@@ -10216,7 +10216,7 @@
     {
         "name": "relative",
         "trans": [
-            "a.有关系的；相对的n.亲戚，亲属"
+            "adj.有关系的；相对的n.亲戚，亲属"
         ],
         "pron": "['relәtiv]",
         "usphone": "ˈrelətɪv",
@@ -10234,7 +10234,7 @@
     {
         "name": "relevant",
         "trans": [
-            "a.有关的;中肯的"
+            "adj.有关的;中肯的"
         ],
         "pron": "['relivәnt]",
         "usphone": "ˈreləvənt",
@@ -10243,7 +10243,7 @@
     {
         "name": "reliable",
         "trans": [
-            "a.可靠的"
+            "adj.可靠的"
         ],
         "pron": "[ri'laiәbl]",
         "usphone": "rɪˈlaɪəbl",
@@ -10261,7 +10261,7 @@
     {
         "name": "reluctant",
         "trans": [
-            "a.勉强的"
+            "adj.勉强的"
         ],
         "pron": "[ri'lʌktәnt]",
         "usphone": "rɪˈlʌktənt",
@@ -10280,7 +10280,7 @@
     {
         "name": "remaining",
         "trans": [
-            "a.剩余的"
+            "adj.剩余的"
         ],
         "pron": "[]",
         "usphone": "rɪˈmeɪnɪŋ",
@@ -10298,7 +10298,7 @@
     {
         "name": "remarkable",
         "trans": [
-            "a.异常的",
+            "adj.异常的",
             "非凡的"
         ],
         "pron": "[ri'ma:kәbl]",
@@ -10317,7 +10317,7 @@
     {
         "name": "remote",
         "trans": [
-            "a.遥远的"
+            "adj.遥远的"
         ],
         "pron": "[ri'mәut]",
         "usphone": "rɪˈmoʊt",
@@ -10336,7 +10336,7 @@
         "name": "rent",
         "trans": [
             "n.租金",
-            "租vi.出租"
+            "v.租vi.出租"
         ],
         "pron": "[rent]",
         "usphone": "rɛnt",
@@ -10346,7 +10346,7 @@
         "name": "repair",
         "trans": [
             "vt.修理",
-            "修补 n.修理"
+            "v.修补 n.修理"
         ],
         "pron": "[ri'pɛә]",
         "usphone": "rɪˈper",
@@ -10433,7 +10433,7 @@
         "name": "resort",
         "trans": [
             "vi.求助",
-            "诉诸n.凭借，手段;胜地"
+            "v.诉诸n.凭借，手段;胜地"
         ],
         "pron": "[ri'zɔ:t]",
         "usphone": "rɪˈzɔːrt",
@@ -10461,7 +10461,7 @@
     {
         "name": "retail",
         "trans": [
-            "n.零售 a.零售的"
+            "n.零售 adj.零售的"
         ],
         "pron": "['ri:teil]",
         "usphone": "ˈriːteɪl",
@@ -10518,7 +10518,7 @@
         "name": "reverse",
         "trans": [
             "vt.颠倒",
-            "翻转n.背面"
+            "v.翻转n.背面"
         ],
         "pron": "[ri'vә:s]",
         "usphone": "rɪˈvɜːrs",
@@ -10536,7 +10536,7 @@
     {
         "name": "revolutionary",
         "trans": [
-            "a.革命的 n.革命者"
+            "adj.革命的 n.革命者"
         ],
         "pron": "[revә'lu:ʃәnәri]",
         "usphone": "ˌrevəˈluːʃəneri",
@@ -10594,7 +10594,7 @@
     {
         "name": "right-wing",
         "trans": [
-            "a. 右翼的",
+            "adj. 右翼的",
             "右派的"
         ],
         "pron": "[]",
@@ -10641,7 +10641,7 @@
     {
         "name": "romantic",
         "trans": [
-            "a.浪漫的"
+            "adj.浪漫的"
         ],
         "pron": "[rәu'mæ ntik]",
         "usphone": "roʊˈmæntɪk",
@@ -10686,7 +10686,7 @@
     {
         "name": "rough",
         "trans": [
-            "a.表面不平的;粗略的；大致的"
+            "adj.表面不平的;粗略的；大致的"
         ],
         "pron": "[rʌf]",
         "usphone": "rʌf",
@@ -10695,7 +10695,7 @@
     {
         "name": "routine",
         "trans": [
-            "n.例行的公事 a.日常的，例行的"
+            "n.例行的公事 adj.日常的，例行的"
         ],
         "pron": "[ru:'ti:n]",
         "usphone": "ruːˈtiːn",
@@ -10732,7 +10732,7 @@
     {
         "name": "ruling",
         "trans": [
-            "a. 统治的，主要的 n.裁决，判决"
+            "adj. 统治的，主要的 n.裁决，判决"
         ],
         "pron": "['ru:liŋ]",
         "usphone": "ˈruːlɪŋ",
@@ -10741,7 +10741,7 @@
     {
         "name": "rumour",
         "trans": [
-            "n./v.传闻；谣传"
+            "n. & v.传闻；谣传"
         ],
         "pron": "['ru:mә]",
         "usphone": "ˈruːmər",
@@ -10759,7 +10759,7 @@
     {
         "name": "rural",
         "trans": [
-            "a.农村的"
+            "adj.农村的"
         ],
         "pron": "['ruәrәl]",
         "usphone": "ˈrʊrəl",
@@ -10769,7 +10769,7 @@
         "name": "rush",
         "trans": [
             "vi.冲",
-            "奔 vt. 匆忙地做a.（交通）繁忙的"
+            "v. 奔 vt. 匆忙地做adj.（交通）繁忙的"
         ],
         "pron": "[rʌʃ]",
         "usphone": "rʌʃ",
@@ -10780,7 +10780,7 @@
         "trans": [
             "n.袋",
             "麻袋；解雇；洗劫",
-            "劫掠vt.洗劫;开除"
+            "n.劫掠vt.洗劫;开除"
         ],
         "pron": "[sæ k]",
         "usphone": "sæk",
@@ -10838,7 +10838,7 @@
         "name": "salt",
         "trans": [
             "n.盐",
-            "盐类 vt.加盐于"
+            "n.盐类 vt.加盐于"
         ],
         "pron": "[sɔ:lt]",
         "usphone": "sɔːlt",
@@ -10876,7 +10876,7 @@
     {
         "name": "satisfied",
         "trans": [
-            "a. 感到满意的"
+            "adj. 感到满意的"
         ],
         "pron": "[]",
         "usphone": "ˈsætɪsfaɪd",
@@ -10913,7 +10913,7 @@
     {
         "name": "scientific",
         "trans": [
-            "a.科学的"
+            "adj.科学的"
         ],
         "pron": "[saiәn'tifik]",
         "usphone": "ˌsaɪənˈtɪfɪk",
@@ -11017,7 +11017,7 @@
     {
         "name": "sensible",
         "trans": [
-            "a.感觉得到的"
+            "adj.感觉得到的"
         ],
         "pron": "['sensәbl]",
         "usphone": "ˈsensəbl",
@@ -11026,7 +11026,7 @@
     {
         "name": "sensitive",
         "trans": [
-            "a.敏感的",
+            "adj.敏感的",
             "灵敏的"
         ],
         "pron": "['sensitiv]",
@@ -11036,7 +11036,7 @@
     {
         "name": "seriously",
         "trans": [
-            "ad.严重地；认真地，严肃地"
+            "adv.严重地；认真地，严肃地"
         ],
         "pron": "['siәriәsli]",
         "usphone": "ˈsɪriəsli",
@@ -11093,7 +11093,7 @@
         "name": "shaped",
         "trans": [
             "v. 作形",
-            "给与形状;vbl. 成形",
+            "给与形状;v. 成形",
             "发展"
         ],
         "pron": "[]",
@@ -11149,7 +11149,7 @@
         "name": "shift",
         "trans": [
             "vt.替换",
-            "转移n.转换"
+            "v.转移n.转换"
         ],
         "pron": "[ʃift]",
         "usphone": "ʃɪft",
@@ -11205,7 +11205,7 @@
     {
         "name": "shortly",
         "trans": [
-            "ad.立刻;简短地"
+            "adv.立刻;简短地"
         ],
         "pron": "['ʃɔ:tli]",
         "usphone": "ˈʃɔːrtli",
@@ -11214,7 +11214,7 @@
     {
         "name": "short-term",
         "trans": [
-            "a. 短期的"
+            "adj. 短期的"
         ],
         "pron": "[]",
         "usphone": "ˌʃɔːrt ˈtɜːrm",
@@ -11241,7 +11241,7 @@
         "name": "shut",
         "trans": [
             "vt.关上",
-            "关闭a.关闭的"
+            "v.关闭adj.关闭的"
         ],
         "pron": "[ʃʌt]",
         "usphone": "ʃʌt",
@@ -11250,7 +11250,7 @@
     {
         "name": "sick",
         "trans": [
-            "a.有病的;恶心的"
+            "adj.有病的;恶心的"
         ],
         "pron": "[sik]",
         "usphone": "sɪk",
@@ -11260,7 +11260,7 @@
         "name": "sigh",
         "trans": [
             "vi.叹气",
-            "叹息 n.叹息"
+            "v.叹息 n.叹息"
         ],
         "pron": "[sai]",
         "usphone": "saɪ",
@@ -11287,7 +11287,7 @@
     {
         "name": "silent",
         "trans": [
-            "a.沉默的",
+            "adj.沉默的",
             "寂静无声的"
         ],
         "pron": "['sailәnt]",
@@ -11318,7 +11318,7 @@
         "name": "sink",
         "trans": [
             "vi.下沉",
-            "降低n.水槽",
+            "v.降低n.水槽",
             "水池"
         ],
         "pron": "[siŋk]",
@@ -11365,7 +11365,7 @@
     {
         "name": "slight",
         "trans": [
-            "a.细长的;轻微的"
+            "adj.细长的;轻微的"
         ],
         "pron": "[slait]",
         "usphone": "slaɪt",
@@ -11374,7 +11374,7 @@
     {
         "name": "slim",
         "trans": [
-            "a.细长的",
+            "adj.细长的",
             "微小的"
         ],
         "pron": "[slim]",
@@ -11384,7 +11384,7 @@
     {
         "name": "smart",
         "trans": [
-            "a.巧妙的",
+            "adj.巧妙的",
             "聪明的"
         ],
         "pron": "[sma:t]",
@@ -11413,7 +11413,7 @@
     {
         "name": "smooth",
         "trans": [
-            "a.平滑的",
+            "adj.平滑的",
             "平静的"
         ],
         "pron": "[smu:ð]",
@@ -11441,7 +11441,7 @@
     {
         "name": "so-called",
         "trans": [
-            "a.所谓的"
+            "adj.所谓的"
         ],
         "pron": "['sәu'kɔ:ld]",
         "usphone": "ˌsoʊ ˈkɔːld",
@@ -11459,7 +11459,7 @@
     {
         "name": "socialist",
         "trans": [
-            "a.社会主义的"
+            "adj.社会主义的"
         ],
         "pron": "['sәuʃәlist]",
         "usphone": "ˈsoʊʃəlɪst",
@@ -11496,7 +11496,7 @@
     {
         "name": "solid",
         "trans": [
-            "n.固体 a.固体的;稳固的"
+            "n.固体 adj.固体的;稳固的"
         ],
         "pron": "['sɔlid]",
         "usphone": "ˈsɑːlɪd",
@@ -11515,7 +11515,7 @@
     {
         "name": "somehow",
         "trans": [
-            "ad.由于某种原因"
+            "adv.由于某种原因"
         ],
         "pron": "['sʌmhau]",
         "usphone": "ˈsʌmhaʊ",
@@ -11524,7 +11524,7 @@
     {
         "name": "somewhat",
         "trans": [
-            "pron.一点儿 ad.有点"
+            "pron.一点儿 adv.有点"
         ],
         "pron": "['sʌmwɔt]",
         "usphone": "ˈsʌmwʌt",
@@ -11533,7 +11533,7 @@
     {
         "name": "somewhere",
         "trans": [
-            "ad.在某处 n.某地"
+            "adv.在某处 n.某地"
         ],
         "pron": "['sʌmwɛә]",
         "usphone": "ˈsʌmwer",
@@ -11542,7 +11542,7 @@
     {
         "name": "sophisticated",
         "trans": [
-            "a.老于世故的",
+            "adj.老于世故的",
             "成熟的"
         ],
         "pron": "[sә'fistikeitid]",
@@ -11562,7 +11562,7 @@
     {
         "name": "spare",
         "trans": [
-            "vt.节约 ；抽出；饶恕a.多余的;空闲的"
+            "vt.节约 ；抽出；饶恕adj.多余的;空闲的"
         ],
         "pron": "[spɛә]",
         "usphone": "sper",
@@ -11618,7 +11618,7 @@
     {
         "name": "specifically",
         "trans": [
-            "ad. 特定地；明确地"
+            "adv. 特定地；明确地"
         ],
         "pron": "[spe'sifikәli]",
         "usphone": "spəˈsɪfɪkli",
@@ -11627,7 +11627,7 @@
     {
         "name": "spectacular",
         "trans": [
-            "a.惊人的 n. 展览物"
+            "adj.惊人的 n. 展览物"
         ],
         "pron": "[spek'tæ kjulә]",
         "usphone": "spekˈtækjələr",
@@ -11664,7 +11664,7 @@
     {
         "name": "spiritual",
         "trans": [
-            "a.精神的",
+            "adj.精神的",
             "心灵的"
         ],
         "pron": "['spiritjuәl]",
@@ -11756,7 +11756,7 @@
     {
         "name": "Statistic",
         "trans": [
-            "a.统计的",
+            "adj.统计的",
             "统计学的"
         ],
         "pron": "[stә'tistik]",
@@ -11766,7 +11766,7 @@
     {
         "name": "steady",
         "trans": [
-            "a.稳固的 vt.使稳定"
+            "adj.稳固的 vt.使稳定"
         ],
         "pron": "['stedi]",
         "usphone": "ˈstedi",
@@ -11804,7 +11804,7 @@
         "name": "stem",
         "trans": [
             "n.茎",
-            "(树)干vi.起源"
+            "n.(树)干vi.起源"
         ],
         "pron": "[stem]",
         "usphone": "stɛm",
@@ -11814,7 +11814,7 @@
         "name": "stick",
         "trans": [
             "n.棍",
-            "棒 vt.刺;粘贴"
+            "n.棒 vt.刺;粘贴"
         ],
         "pron": "[stik]",
         "usphone": "stɪk",
@@ -11834,7 +11834,7 @@
         "name": "stir",
         "trans": [
             "vt.搅动",
-            "搅拌；煽动 n.惊动；搅拌"
+            "v.搅拌；煽动 n.惊动；搅拌"
         ],
         "pron": "[stә:]",
         "usphone": "stɜːr",
@@ -11884,7 +11884,7 @@
     {
         "name": "strategic",
         "trans": [
-            "a.战略上的"
+            "adj.战略上的"
         ],
         "pron": "[strә'ti:dʒik]",
         "usphone": "strəˈtiːdʒɪk",
@@ -11923,7 +11923,7 @@
     {
         "name": "strict",
         "trans": [
-            "a.严格的",
+            "adj.严格的",
             "严谨的"
         ],
         "pron": "[strikt]",
@@ -11933,7 +11933,7 @@
     {
         "name": "striking",
         "trans": [
-            "a.显著的，惊人的"
+            "adj.显著的，惊人的"
         ],
         "pron": "['straikiŋ]",
         "usphone": "ˈstraɪkɪŋ",
@@ -11952,7 +11952,7 @@
         "name": "strip",
         "trans": [
             "vt.剥",
-            "夺去；脱衣服n.条带"
+            "v.夺去；脱衣服n.条带"
         ],
         "pron": "[strip]",
         "usphone": "strɪp",
@@ -11962,7 +11962,7 @@
         "name": "stroke",
         "trans": [
             "vt.打",
-            "击;抚摩 n.敲击；中风；抚摸"
+            "v.击;抚摩 n.敲击；中风；抚摸"
         ],
         "pron": "[strәuk]",
         "usphone": "strok",
@@ -11971,7 +11971,7 @@
     {
         "name": "stupid",
         "trans": [
-            "a.愚蠢的"
+            "adj.愚蠢的"
         ],
         "pron": "['stju:pid]",
         "usphone": "ˈstuːpɪd",
@@ -11980,7 +11980,7 @@
     {
         "name": "subsequent",
         "trans": [
-            "a.随后的",
+            "adj.随后的",
             "后来的"
         ],
         "pron": "['sʌbsikwәnt]",
@@ -12009,7 +12009,7 @@
     {
         "name": "substantial",
         "trans": [
-            "a.物质的;本质的"
+            "adj.物质的;本质的"
         ],
         "pron": "[sәb'stæ nʃәl]",
         "usphone": "səbˈstænʃl",
@@ -12027,7 +12027,7 @@
     {
         "name": "sudden",
         "trans": [
-            "a.突然的"
+            "adj.突然的"
         ],
         "pron": "['sʌdn]",
         "usphone": "ˈsʌdn",
@@ -12036,7 +12036,7 @@
     {
         "name": "sufficient",
         "trans": [
-            "a.足够的",
+            "adj.足够的",
             "充分的"
         ],
         "pron": "[sә'fiʃәnt]",
@@ -12074,7 +12074,7 @@
     {
         "name": "Suitable",
         "trans": [
-            "a.适宜的；恰当的"
+            "adj.适宜的；恰当的"
         ],
         "pron": "['sju:tәbl]",
         "usphone": "ˈsuːtəbl",
@@ -12092,7 +12092,7 @@
     {
         "name": "super",
         "trans": [
-            "a.极好的",
+            "adj.极好的",
             "超级的"
         ],
         "pron": "['sju:pә]",
@@ -12102,7 +12102,7 @@
     {
         "name": "superb",
         "trans": [
-            "a.壮丽的",
+            "adj.壮丽的",
             "超等的"
         ],
         "pron": "[sju:'pә:b]",
@@ -12112,7 +12112,7 @@
     {
         "name": "superior",
         "trans": [
-            "n.上级 a.较高的;优越的"
+            "n.上级 adj.较高的;优越的"
         ],
         "pron": "[sju:'piәriә]",
         "usphone": "suːˈpɪriər",
@@ -12121,7 +12121,7 @@
     {
         "name": "surely",
         "trans": [
-            "ad.肯定，的确"
+            "adv.肯定，的确"
         ],
         "pron": "['ʃuәli]",
         "usphone": "ˈʃʊrli",
@@ -12139,7 +12139,7 @@
     {
         "name": "surplus",
         "trans": [
-            "a.过剩的，多余的 n.过剩",
+            "adj.过剩的，多余的 n.过剩",
             "剩余"
         ],
         "pron": "['sә:plәs]",
@@ -12196,7 +12196,7 @@
     {
         "name": "sweet",
         "trans": [
-            "a.甜的；温柔的n.糖果，甜食"
+            "adj.甜的；温柔的n.糖果，甜食"
         ],
         "pron": "[swi:t]",
         "usphone": "swiːt",
@@ -12215,7 +12215,7 @@
         "name": "swing",
         "trans": [
             "vi.摇摆",
-            "回转n.摇摆;秋千"
+            "v.回转n.摇摆;秋千"
         ],
         "pron": "[swiŋ]",
         "usphone": "swɪŋ",
@@ -12306,7 +12306,7 @@
     {
         "name": "tall",
         "trans": [
-            "n.高的",
+            "adj.高的",
             "身材高的"
         ],
         "pron": "[tɔ:l]",
@@ -12326,7 +12326,7 @@
         "name": "tap",
         "trans": [
             "vt.轻打",
-            "轻敲n.塞子",
+            "v.轻敲n.塞子",
             "龙头;轻叩",
             "轻拍"
         ],
@@ -12347,7 +12347,7 @@
         "name": "tear",
         "trans": [
             "n.泪滴",
-            "眼泪vt.撕开",
+            "n.眼泪vt.撕开",
             "撕裂"
         ],
         "pron": "[tiә, tɛә]",
@@ -12357,7 +12357,7 @@
     {
         "name": "technical",
         "trans": [
-            "a.技术的",
+            "adj.技术的",
             "工艺的"
         ],
         "pron": "['teknikәl]",
@@ -12395,7 +12395,7 @@
     {
         "name": "temporary",
         "trans": [
-            "a.暂时的",
+            "adj.暂时的",
             "临时的"
         ],
         "pron": "['tempәrәri]",
@@ -12479,7 +12479,7 @@
     {
         "name": "thick",
         "trans": [
-            "a.厚的;密的",
+            "adj.厚的;密的",
             "浓的"
         ],
         "pron": "[θik]",
@@ -12489,7 +12489,7 @@
     {
         "name": "thin",
         "trans": [
-            "a.薄的;淡的;瘦的"
+            "adj.薄的;淡的;瘦的"
         ],
         "pron": "[θin]",
         "usphone": "θɪn",
@@ -12505,7 +12505,7 @@
     {
         "name": "thorough",
         "trans": [
-            "a.彻底的",
+            "adj.彻底的",
             "详尽的"
         ],
         "pron": "['θʌrә]",
@@ -12515,7 +12515,7 @@
     {
         "name": "threatening",
         "trans": [
-            "a.不祥的"
+            "adj.不祥的"
         ],
         "pron": "[`θretәnIŋ]",
         "usphone": "ˈθretnɪŋ",
@@ -12542,7 +12542,7 @@
     {
         "name": "tight",
         "trans": [
-            "a.紧的；紧身的ad.紧紧地"
+            "adj.紧的；紧身的adv.紧紧地"
         ],
         "pron": "[tait]",
         "usphone": "taɪt",
@@ -12560,7 +12560,7 @@
     {
         "name": "tiny",
         "trans": [
-            "a.微小的",
+            "adj.微小的",
             "极小的"
         ],
         "pron": "['taini]",
@@ -12579,7 +12579,7 @@
     {
         "name": "tired",
         "trans": [
-            "a.疲劳的；厌倦的"
+            "adj.疲劳的；厌倦的"
         ],
         "pron": "['taiәd]",
         "usphone": "ˈtaɪərd",
@@ -12636,7 +12636,7 @@
         "name": "torture",
         "trans": [
             "n.拷问",
-            "折磨vt.拷打"
+            "n.折磨vt.拷打"
         ],
         "pron": "['tɔ:tʃә]",
         "usphone": "ˈtɔːrtʃər",
@@ -12786,7 +12786,7 @@
     {
         "name": "tremendous",
         "trans": [
-            "a.极大的;非常的"
+            "adj.极大的;非常的"
         ],
         "pron": "[tri'mendәs]",
         "usphone": "trəˈmendəs",
@@ -12824,7 +12824,7 @@
         "name": "triumph",
         "trans": [
             "n.凯旋",
-            "胜利vi.成功"
+            "n.胜利vi.成功"
         ],
         "pron": "['traiәmf]",
         "usphone": "ˈtraɪʌmf",
@@ -12842,7 +12842,7 @@
     {
         "name": "truly",
         "trans": [
-            "ad.真正地"
+            "adv.真正地"
         ],
         "pron": "['tru:li]",
         "usphone": "ˈtruːli",
@@ -12879,7 +12879,7 @@
     {
         "name": "twin",
         "trans": [
-            "a.孪生的 n.孪生儿"
+            "adj.孪生的 n.孪生儿"
         ],
         "pron": "[twin]",
         "usphone": "twɪn",
@@ -12889,7 +12889,7 @@
         "name": "twist",
         "trans": [
             "vt.捻",
-            "拧 n.扭弯"
+            "v.拧 n.扭弯"
         ],
         "pron": "[twist]",
         "usphone": "twɪst",
@@ -12898,7 +12898,7 @@
     {
         "name": "typical",
         "trans": [
-            "a.典型的",
+            "adj.典型的",
             "代表性的"
         ],
         "pron": "['tipikәl]",
@@ -12908,7 +12908,7 @@
     {
         "name": "ultimate",
         "trans": [
-            "a.最后的",
+            "adj.最后的",
             "最终的"
         ],
         "pron": "['ʌltimit]",
@@ -12918,7 +12918,7 @@
     {
         "name": "ultimately",
         "trans": [
-            "ad.最后，终于"
+            "adv.最后，终于"
         ],
         "pron": "['ʌltimitli]",
         "usphone": "ˈʌltɪmətli",
@@ -12927,7 +12927,7 @@
     {
         "name": "unable",
         "trans": [
-            "a.不能的",
+            "adj.不能的",
             "不会的"
         ],
         "pron": "['ʌn'eibl]",
@@ -12947,7 +12947,7 @@
     {
         "name": "underground",
         "trans": [
-            "a.地下的;秘密的 ad.在地面下；秘密地n.地铁"
+            "adj.地下的;秘密的 adv.在地面下；秘密地n.地铁"
         ],
         "pron": "['ʌndәgraund]",
         "usphone": "ˌʌndərˈɡraʊnd",
@@ -12983,7 +12983,7 @@
     {
         "name": "unexpected",
         "trans": [
-            "a.意外的"
+            "adj.意外的"
         ],
         "pron": "['ʌniks'pektid]",
         "usphone": "ˌʌnɪkˈspektɪd",
@@ -12992,7 +12992,7 @@
     {
         "name": "unfair",
         "trans": [
-            "a.不公平的"
+            "adj.不公平的"
         ],
         "pron": "['ʌn'fɛә]",
         "usphone": "ˌʌnˈfer",
@@ -13001,7 +13001,7 @@
     {
         "name": "unfortunately",
         "trans": [
-            "ad.不幸地"
+            "adv.不幸地"
         ],
         "pron": "[ʌn'fɔ:tʃәnitli]",
         "usphone": "ʌnˈfɔːrtʃənətli",
@@ -13010,7 +13010,7 @@
     {
         "name": "unhappy",
         "trans": [
-            "a.不愉快的"
+            "adj.不愉快的"
         ],
         "pron": "[ʌn'hæ pi]",
         "usphone": "ʌnˈhæpi",
@@ -13019,7 +13019,7 @@
     {
         "name": "unidentified",
         "trans": [
-            "a. 未经确认的"
+            "adj. 未经确认的"
         ],
         "pron": "[ʌnai'dentifaid]",
         "usphone": "ˌʌnaɪˈdentɪfaɪd",
@@ -13028,7 +13028,7 @@
     {
         "name": "uniform",
         "trans": [
-            "a.一样的n.制服"
+            "adj.一样的n.制服"
         ],
         "pron": "['ju:nifɔ:m]",
         "usphone": "ˈjuːnɪfɔːrm",
@@ -13037,7 +13037,7 @@
     {
         "name": "unique",
         "trans": [
-            "a.唯一的"
+            "adj.唯一的"
         ],
         "pron": "[ju:'ni:k]",
         "usphone": "juˈniːk",
@@ -13075,7 +13075,7 @@
     {
         "name": "unknown",
         "trans": [
-            "a.未知的，不知名的"
+            "adj.未知的，不知名的"
         ],
         "pron": "['ʌn'nәun]",
         "usphone": "ˌʌnˈnoʊn",
@@ -13084,7 +13084,7 @@
     {
         "name": "unlike",
         "trans": [
-            "a.不同的 prep.不像"
+            "adj.不同的 prep.不像"
         ],
         "pron": "['ʌn'laik]",
         "usphone": "ˌʌnˈlaɪk",
@@ -13093,7 +13093,7 @@
     {
         "name": "unusual",
         "trans": [
-            "a.不平常的",
+            "adj.不平常的",
             "独特的"
         ],
         "pron": "[ʌn'ju:ʒuәl]",
@@ -13103,7 +13103,7 @@
     {
         "name": "upper",
         "trans": [
-            "a.上面的"
+            "adj.上面的"
         ],
         "pron": "['ʌpә]",
         "usphone": "ˈʌpər",
@@ -13113,7 +13113,7 @@
         "name": "Upset",
         "trans": [
             "vt.使不适",
-            "使心烦n.混乱"
+            "v.使心烦n.混乱"
         ],
         "pron": "[ʌp'set]",
         "usphone": "ˌʌpˈset",
@@ -13122,7 +13122,7 @@
     {
         "name": "urban",
         "trans": [
-            "a.都市的"
+            "adj.都市的"
         ],
         "pron": "['ә:bәn]",
         "usphone": "ˈɜːrbən",
@@ -13131,7 +13131,7 @@
     {
         "name": "urgent",
         "trans": [
-            "a.紧急的"
+            "adj.紧急的"
         ],
         "pron": "['ә:dʒәnt]",
         "usphone": "ˈɜːrdʒənt",
@@ -13160,8 +13160,8 @@
     {
         "name": "valuable",
         "trans": [
-            "a.值钱的",
-            "有价值的 n.贵重物品"
+            "adj.值钱的",
+            "adj.有价值的 n.贵重物品"
         ],
         "pron": "['væ ljuәbl]",
         "usphone": "ˈvæljuəbl",
@@ -13189,7 +13189,7 @@
     {
         "name": "vast",
         "trans": [
-            "a.巨大的，广阔的"
+            "adj.巨大的，广阔的"
         ],
         "pron": "[va:st]",
         "usphone": "væst",
@@ -13264,7 +13264,7 @@
     {
         "name": "vice",
         "trans": [
-            "n.老虎钳a.副的"
+            "n.老虎钳adj.副的"
         ],
         "pron": "[vais]",
         "usphone": "vaɪs",
@@ -13292,7 +13292,7 @@
     {
         "name": "violent",
         "trans": [
-            "a.猛烈的",
+            "adj.猛烈的",
             "狂暴的"
         ],
         "pron": "['vaiәlәnt]",
@@ -13302,7 +13302,7 @@
     {
         "name": "virtually",
         "trans": [
-            "ad.实际上",
+            "adv.实际上",
             "事实上"
         ],
         "pron": "['vә:tjuәli]",
@@ -13321,7 +13321,7 @@
     {
         "name": "visible",
         "trans": [
-            "a.可见的",
+            "adj.可见的",
             "看得见的"
         ],
         "pron": "['vizәbl]",
@@ -13350,7 +13350,7 @@
     {
         "name": "vital",
         "trans": [
-            "a.致命的;重要的"
+            "adj.致命的;重要的"
         ],
         "pron": "['vaitl]",
         "usphone": "ˈvaɪtl",
@@ -13368,7 +13368,7 @@
     {
         "name": "voluntary",
         "trans": [
-            "a.自愿的",
+            "adj.自愿的",
             "志愿的"
         ],
         "pron": "['vɔlәntәri]",
@@ -13387,7 +13387,7 @@
     {
         "name": "vulnerable",
         "trans": [
-            "a.脆弱的"
+            "adj.脆弱的"
         ],
         "pron": "['vʌlnәrәbl]",
         "usphone": "ˈvʌlnərəbl",
@@ -13425,7 +13425,7 @@
         "name": "wash",
         "trans": [
             "vt.洗",
-            "冲 vi.洗涤"
+            "v.冲 vi.洗涤"
         ],
         "pron": "[wɔʃ]",
         "usphone": "wɑːʃ",
@@ -13478,7 +13478,7 @@
     {
         "name": "weekly",
         "trans": [
-            "a.每周的 ad.每周"
+            "adj.每周的 adv.每周"
         ],
         "pron": "['wi:kli]",
         "usphone": "ˈwiːkli",
@@ -13505,7 +13505,7 @@
     {
         "name": "well-known",
         "trans": [
-            "a.众所周知的"
+            "adj.众所周知的"
         ],
         "pron": "['wel'nәun]",
         "usphone": "ˌwel ˈnoʊn",
@@ -13514,7 +13514,7 @@
     {
         "name": "wet",
         "trans": [
-            "a.湿的"
+            "adj.湿的"
         ],
         "pron": "[wet]",
         "usphone": "wɛt",
@@ -13590,7 +13590,7 @@
     {
         "name": "widespread",
         "trans": [
-            "a.分布广的",
+            "adj.分布广的",
             "普遍的"
         ],
         "pron": "['waidspred]",
@@ -13600,7 +13600,7 @@
     {
         "name": "winning",
         "trans": [
-            "a.获胜的，胜利的；吸引人的，有说服力的"
+            "adj.获胜的，胜利的；吸引人的，有说服力的"
         ],
         "pron": "['winiŋ]",
         "usphone": "ˈwɪnɪŋ",
@@ -13619,7 +13619,7 @@
         "name": "wipe",
         "trans": [
             "vt.揩",
-            "擦 n.揩",
+            "v.擦 n.揩",
             "擦"
         ],
         "pron": "[waip]",
@@ -13639,7 +13639,7 @@
     {
         "name": "wise",
         "trans": [
-            "a.有智慧的",
+            "adj.有智慧的",
             "聪明的"
         ],
         "pron": "[waiz]",
@@ -13667,7 +13667,7 @@
     {
         "name": "wooden",
         "trans": [
-            "a.木制的;呆板的"
+            "adj.木制的;呆板的"
         ],
         "pron": "['wudn]",
         "usphone": "ˈwʊdn",
@@ -13692,7 +13692,7 @@
     {
         "name": "worried",
         "trans": [
-            "a.担心的，焦虑的"
+            "adj.担心的，焦虑的"
         ],
         "pron": "['wʌrid]",
         "usphone": "ˈwɜːrid",
@@ -13702,7 +13702,7 @@
         "name": "wrap",
         "trans": [
             "vt.裹",
-            "包 n.披肩"
+            "v.包 n.披肩"
         ],
         "pron": "[ræp]",
         "usphone": "ræp",
@@ -13711,7 +13711,7 @@
     {
         "name": "written",
         "trans": [
-            "a.书面的"
+            "adj.书面的"
         ],
         "pron": "['ritn]",
         "usphone": "ˈrɪtn",
@@ -13730,7 +13730,7 @@
     {
         "name": "yellow",
         "trans": [
-            "a.黄色的n.黄色"
+            "adj.黄色的n.黄色"
         ],
         "pron": "['jelәu]",
         "usphone": "ˈjeloʊ",

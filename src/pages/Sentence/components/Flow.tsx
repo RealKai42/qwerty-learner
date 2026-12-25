@@ -2,16 +2,15 @@ import type { SentenceTyper } from '../SentenceTyper'
 import type { SessionItem, SessionPart } from '../session'
 import type { Sentence } from '../useSentences'
 import { getTarget } from '../useSentences'
-import Caret from './Caret'
 import styles from './Flow.module.css'
 import SentenceSource from './SentenceSource'
-import TyperWordView from './TyperWordView'
+import TypedSentence from './TypedSentence'
 import classNames from 'classnames'
 import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** The current sentence is a little above the middle, where the eyes rest. */
-const HEIGHT_OF_CURRENT = 0.44
+export const HEIGHT_OF_CURRENT = 0.44
 
 type FlowProps = {
   typer: SentenceTyper
@@ -97,7 +96,6 @@ type LineProps = Pick<FlowProps, 'typer' | 'isPaused'> & {
 
 function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, isPaused, className, onChoose }: LineProps) {
   const { t } = useTranslation()
-  const sentenceRef = useRef<HTMLParagraphElement>(null)
   const target = getTarget(sentence)
   const { mode } = item
 
@@ -112,19 +110,7 @@ function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, 
       {part && (
         <p className={styles.part}>{t(part.name === 'single' ? `sentence.parts.single.${part.mode}` : `sentence.parts.${part.name}`)}</p>
       )}
-      <p ref={sentenceRef} lang="en" translate="no" className={styles.sentence}>
-        {words.map((word, index) => (
-          <span key={index}>
-            {index > 0 && ' '}
-            <TyperWordView
-              typer={typer}
-              word={word}
-              isTarget={word.characters.slice(word.start, word.end).join('').toLowerCase() === target}
-            />
-          </span>
-        ))}
-        {isCurrent && <Caret typer={typer} sentenceRef={sentenceRef} firstWord={typer.words.indexOf(words[0])} isPaused={isPaused} />}
-      </p>
+      <TypedSentence typer={typer} words={words} target={target} isCurrent={isCurrent} isPaused={isPaused} />
       <p
         data-testid="translation"
         className={classNames(styles.translation, {

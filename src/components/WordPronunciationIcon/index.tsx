@@ -2,7 +2,7 @@ import { SoundIcon } from './SoundIcon'
 import Tooltip from '@/components/Tooltip'
 import usePronunciationSound from '@/hooks/usePronunciation'
 import type { Word } from '@/typings'
-import { useCallback, useEffect, useImperativeHandle } from 'react'
+import { useCallback, useEffect, useImperativeHandle, useRef } from 'react'
 import React from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -32,29 +32,43 @@ const Icon = React.forwardRef<
   }
 >(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, canLoad = true, label, tooltip }, ref) => {
   const { t } = useTranslation()
-  const { play, stop, isPlaying, hasFailed, reload } = usePronunciationSound(
+  const { play, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
     canLoad ? getPronunciationText(word, lang) : '',
     undefined,
     word.notation,
     canUsePreloaded,
   )
 
+  // On a slow computer, a click can come before the sound that the pointer has asked for.
+  const isWaitingRef = useRef(false)
   const playSound = useCallback(() => {
+    if (!isReady) {
+      isWaitingRef.current = true
+      return
+    }
     stop()
     if (hasFailed) reload()
     play()
-  }, [hasFailed, play, reload, stop])
+  }, [hasFailed, isReady, play, reload, stop])
 
   useEffect(() => {
     return stop
   }, [word, stop])
 
   useEffect(() => {
+    return () => {
+      isWaitingRef.current = false
+    }
+  }, [word])
+
+  useEffect(() => {
+    if (!isReady) return
+    const isWaiting = isWaitingRef.current
+    isWaitingRef.current = false
     // `play` is recreated when this word's Howl exists. Calling it then
     // queues playback if the file is still downloading.
-    if (!autoPlay) return
-    play()
-  }, [autoPlay, play])
+    if (autoPlay || isWaiting) play()
+  }, [autoPlay, isReady, play])
 
   useImperativeHandle(
     ref,

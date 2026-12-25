@@ -236,8 +236,33 @@ export const dictionaryTabs: DictionaryTab[] = [
             name: '外研版 新教材',
             next: 'volume',
             volumes: [
-              ['new-waiyan1', '七上'],
-              ['new-waiyan2', '七下'],
+              ['fltrp-2024-qi1', '七上'],
+              ['fltrp-2024-qi2', '七下'],
+              ['fltrp-2024-ba1', '八上'],
+              ['fltrp-2024-ba2', '八下'],
+              ['fltrp-2024-jiu1', '九上'],
+            ],
+          },
+          {
+            name: '译林版 新教材',
+            next: 'volume',
+            volumes: [
+              ['yilin-2024-qi1', '七上'],
+              ['yilin-2024-qi2', '七下'],
+              ['yilin-2024-ba1', '八上'],
+              ['yilin-2024-ba2', '八下'],
+              ['yilin-2024-jiu1', '九上'],
+            ],
+          },
+          {
+            name: '沪教版 新教材',
+            next: 'volume',
+            volumes: [
+              ['hujiao-2024-qi1', '七上'],
+              ['hujiao-2024-qi2', '七下'],
+              ['hujiao-2024-ba1', '八上'],
+              ['hujiao-2024-ba2', '八下'],
+              ['hujiao-2024-jiu1', '九上'],
             ],
           },
           { name: '上海 新教材', volumes: [['shanghai-6-2word', '六下']] },
@@ -279,6 +304,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           'junior-phrases',
           'SHjuniormiddleOxford',
           'BJJuniorHigh',
+          'new-waiyan1',
+          'new-waiyan2',
         ],
       },
       {
@@ -386,6 +413,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: [
           'cet4',
           'cet4-outline',
+          'cet4-word-families',
           'cet6',
           'cet6-outline',
           'cet6-high-freq',
@@ -529,6 +557,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'heqiong',
           'DuckCircle_IELTS',
           'ielts-reading-test-points',
+          'ielts-reading-topics',
           'IELTS-807',
           'IELTS9988wangyong',
           'IELTSKingLu807',
@@ -1017,4 +1046,7 @@ export const supersededDictionaries: Record<string, string> = {
   PTE_senior: 'PTE_Advanced_apeuni.json',
   // All of its words are in the other one, which has 72 more.
   bec2: 'bec3',
+  // They lack many words of the book, and have words that are not in it.
+  'new-waiyan1': 'fltrp-2024-qi1',
+  'new-waiyan2': 'fltrp-2024-qi2',
 }

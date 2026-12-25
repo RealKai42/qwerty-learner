@@ -10680,7 +10680,7 @@
     "name": "adventurist",
     "trans": [
       "n. 冒险主义者",
-      "冒险的"
+      "adj. 冒险的"
     ],
     "usphone": "ədˈventʃərɪst",
     "ukphone": "ədˈventʃərɪst"
@@ -11842,7 +11842,7 @@
     "name": "archaeology",
     "trans": [
       "n. 考古学",
-      "考古学的"
+      "adj. 考古学的"
     ],
     "usphone": "ˌɑːrkiˈɑːlədʒi",
     "ukphone": "ˌɑːkiˈɒlədʒi"
@@ -15675,9 +15675,9 @@
     "name": "clumsy",
     "trans": [
       "adj. 笨拙的",
-      "笨拙地",
-      "不得当的",
-      "不得当地"
+      "adv. 笨拙地",
+      "adj. 不得当的",
+      "adv. 不得当地"
     ],
     "usphone": "ˈklʌmzi",
     "ukphone": "ˈklʌmzi"
@@ -15781,7 +15781,7 @@
     "name": "coffin",
     "trans": [
       "n. 棺材",
-      "断送"
+      "v. 断送"
     ],
     "usphone": "ˈkɔːfɪn",
     "ukphone": "ˈkɒfɪn"
@@ -24535,7 +24535,7 @@
     "name": "gourmet",
     "trans": [
       "n. 美食家",
-      "菜肴精美的"
+      "adj. 菜肴精美的"
     ],
     "usphone": "ˈɡʊrmeɪ",
     "ukphone": "ˈɡʊəmeɪ"
@@ -25692,7 +25692,7 @@
   {
     "name": "high-energy",
     "trans": [
-      "高能的"
+      "adj. 高能的"
     ],
     "usphone": "ˈhaiˈenədʒi",
     "ukphone": "ˈhaiˈenədʒi"
@@ -25926,7 +25926,7 @@
     "name": "hoarse",
     "trans": [
       "adj. 嘶哑的",
-      "嘶哑地"
+      "adv. 嘶哑地"
     ],
     "usphone": "hɔːrs",
     "ukphone": "hɔːs"
@@ -26017,8 +26017,8 @@
     "name": "homeless",
     "trans": [
       "adj. 无家可归的",
-      "无家可归的人",
-      "无家可归"
+      "n. 无家可归的人",
+      "adj. 无家可归"
     ],
     "usphone": "ˈhoʊmləs",
     "ukphone": "ˈhəʊmləs"
@@ -34936,7 +34936,7 @@
     "name": "racist",
     "trans": [
       "n. 种族主义者",
-      "种族主义的"
+      "adj. 种族主义的"
     ],
     "usphone": "ˈreɪsɪst",
     "ukphone": "ˈreɪsɪst"
@@ -39979,9 +39979,9 @@
   {
     "name": "speculatively",
     "trans": [
-      "投机地",
-      "推测地",
-      "思索性地"
+      "adv. 投机地",
+      "adv. 推测地",
+      "adv. 思索性地"
     ],
     "usphone": "ˈspekjələtɪvli",
     "ukphone": "ˈspekjələtɪvli"
@@ -42153,7 +42153,7 @@
   {
     "name": "synthesise",
     "trans": [
-      "vt. vi. 综合, 合成, 接合",
+      "vt. & vi. 综合, 合成, 接合",
       "vt. 用合成法合成, 综合地处理"
     ],
     "usphone": "ˈsɪnθəsaɪz",
@@ -43588,7 +43588,7 @@
   {
     "name": "treeline",
     "trans": [
-      "林木线（山顶上树木生长的上限）"
+      "n. 林木线（山顶上树木生长的上限）"
     ],
     "usphone": "ˈtriːlaɪn",
     "ukphone": "ˈtriːlaɪn"
@@ -44363,7 +44363,7 @@
   {
     "name": "undreamed-of",
     "trans": [
-      "梦想不到的"
+      "adj. 梦想不到的"
     ],
     "usphone": "ʌnˈdriːmd ʌv",
     "ukphone": "ʌnˈdriːmd ɒv"
