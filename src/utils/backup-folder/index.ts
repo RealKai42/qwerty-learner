@@ -1,11 +1,11 @@
 import type { SaveRequest, SaveResponse } from './files'
 import { EARLIER_AGES, EARLIER_DAYS, NOTE, NOTE_NAME, isBackupFileName } from './files'
-import type { RecordCounts, SavedEnds } from './removed'
-import { RECORD_KINDS, countUpTo, forgetFloors, readFloors } from './removed'
+import type { DictRows, RecordCounts, SavedEnds } from './removed'
+import { RECORD_KINDS, countUpTo, forgetDictFloors, forgetFloors, readDictFloors, readFloors } from './removed'
 import { readSettings } from '@/store/backupStateAtom'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
-import { customDictDB, readCustomDictChange } from '@/utils/db/custom-dict-db'
+import { describeCustomDicts } from '@/utils/db/custom-dict-db'
 import type { Backup } from '@/utils/db/data-export'
 import { readBackup, readBackupExtras, readPlaces } from '@/utils/db/data-export'
 import { knownWordsDB } from '@/utils/db/known-words'
@@ -49,6 +49,8 @@ type Meta = {
   savedCounts?: RecordCounts
   /** The ids of the last word and the last chapter in it. */
   savedEnds?: SavedEnds
+  /** The rows of each dictionary of the user in the file. Missing in a file from before there were any. */
+  savedDicts?: DictRows
   /** What the file had at its end after the last write, to know it again. */
   mark?: string
   /** When the earlier versions beside the file got their content, and on how many days there was practice since. */
@@ -184,7 +186,13 @@ const toId = (value: unknown) => (typeof value === 'number' ? value : undefined)
  * A plain statement of what there is to save. The last word is in it as a whole, because it is written when the first
  * mistake is made and changed when the word is done.
  */
-async function describeRecords(): Promise<{ description: string; counts: RecordCounts; ends: SavedEnds; isEmpty: boolean }> {
+async function describeRecords(): Promise<{
+  description: string
+  counts: RecordCounts
+  ends: SavedEnds
+  dictRows: DictRows
+  isEmpty: boolean
+}> {
   // The ids first, and the numbers up to them: a word that is saved in between must not be counted without its id.
   const [lastWord, lastChapters] = await Promise.all([
     db.wordRecords.toCollection().last(),
@@ -203,16 +211,15 @@ async function describeRecords(): Promise<{ description: string; counts: RecordC
     knownWordsDB.words.count().catch(() => 0),
     readPlaces().catch(() => ({})),
   ])
-  // The dictionaries of the user: rows are only added, and a change to one leaves a note.
-  const [ownDicts, ownWords] = await Promise.all([customDictDB.dicts.count().catch(() => 0), customDictDB.words.count().catch(() => 0)])
-  const changing = [lastWord, articlePlaces, places, readSettings(), readCustomDictChange()].map((value) =>
-    hash(JSON.stringify(value) ?? ''),
-  )
+  // When these can't be read, nothing is written: a file without them would look like a whole one.
+  const { note, rows: dictRows } = await describeCustomDicts()
+  const changing = [lastWord, articlePlaces, places, readSettings(), dictRows, note].map((value) => hash(JSON.stringify(value) ?? ''))
   return {
-    description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ownDicts, ownWords, ...changing].join(','),
+    description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ...changing].join(','),
     counts: { words, chapters, sentences, articles },
     ends,
-    isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords + ownDicts === 0,
+    dictRows,
+    isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords + Object.keys(dictRows).length === 0,
   }
 }
 
@@ -284,7 +291,7 @@ async function save() {
     if (!folder) return
     if ((await folder.queryPermission({ mode: 'readwrite' })) !== 'granted') return showMeta('paused')
 
-    const { description, counts, ends, isEmpty } = await describeRecords()
+    const { description, counts, ends, dictRows, isEmpty } = await describeRecords()
     if (meta.saved === description && !meta.failures) return showMeta('on')
     // A file without anything is of no use.
     if (isEmpty && meta.saved === undefined) return showMeta('on')
@@ -294,13 +301,17 @@ async function save() {
     // one begins. Of the words and the chapters only the ones up to the last ids in the file are counted, so that new
     // practice can't hide a loss.
     const floors = readFloors()
-    const { savedCounts, savedEnds } = meta
+    const { savedCounts, savedEnds, savedDicts = {} } = meta
+    const dictFloors = readDictFloors()
     const [oldWords, oldChapters] = await Promise.all([
       countUpTo(db.wordRecords, savedEnds?.words),
       countUpTo(db.chapterRecords, savedEnds?.chapters),
     ])
     const left: RecordCounts = { ...counts, words: oldWords, chapters: oldChapters }
-    const isShrunk = savedCounts !== undefined && RECORD_KINDS.some((kind) => left[kind] < (floors[kind] ?? savedCounts[kind] ?? 0))
+    // Each dictionary by itself, so that a new one can't hide that another one is gone.
+    const isDictShrunk = Object.keys(savedDicts).some((id) => (dictRows[id] ?? 0) < (dictFloors[id] ?? savedDicts[id]))
+    const isShrunk =
+      isDictShrunk || (savedCounts !== undefined && RECORD_KINDS.some((kind) => left[kind] < (floors[kind] ?? savedCounts[kind] ?? 0)))
 
     setState({ isSaving: true })
     const start = Date.now()
@@ -341,9 +352,11 @@ async function save() {
         saved: description,
         savedCounts: counts,
         savedEnds: ends,
+        savedDicts: dictRows,
         failures: 0,
       })
       forgetFloors(floors)
+      forgetDictFloors(dictFloors)
     }
     showMeta('on')
   } catch (error) {

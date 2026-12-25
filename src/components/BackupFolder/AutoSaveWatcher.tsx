@@ -3,7 +3,7 @@ import { folderStateAtom, initFolderBackup, isFolderSupported, requestSave } fro
 import { downloadBackupIfDue } from '@/utils/backup-folder/autoDownload'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
-import { customDictDB, subscribeToCustomDicts } from '@/utils/db/custom-dict-db'
+import { customDictDB } from '@/utils/db/custom-dict-db'
 import { knownWordsDB } from '@/utils/db/known-words'
 import { sentenceDB } from '@/utils/db/sentences'
 import { wordBookDB } from '@/utils/db/word-book'
@@ -28,10 +28,10 @@ export default function AutoSaveWatcher() {
     if (!isFolderOn && !isDownloadOn) return
     let last: { chapters: number; ownDicts: string; others: string } | undefined
     const subscription = liveQuery(async () => {
-      const [chapters, ownDicts, ownWords, ...others] = await Promise.all([
+      const [chapters, ownDicts, ...others] = await Promise.all([
         db.chapterRecords.count(),
-        customDictDB.dicts.count().catch(() => 0),
-        customDictDB.words.count().catch(() => 0),
+        // The note of the last change, by any tab. A corrected word changes no count.
+        customDictDB.changes.get('last').catch(() => undefined),
         db.wordRecords.count(),
         db.reviewRecords.count(),
         sentenceDB.records.count().catch(() => 0),
@@ -45,8 +45,7 @@ export default function AutoSaveWatcher() {
           .last()
           .then((record) => JSON.stringify(record)),
       ])
-      // What another tab adds. A word that is corrected changes no count: the tab that does it is told below.
-      return { chapters, ownDicts: `${ownDicts},${ownWords}`, others: others.join(',') }
+      return { chapters, ownDicts: ownDicts?.note ?? '', others: others.join(',') }
     }).subscribe({
       next: (current) => {
         const isChapterNew = last !== undefined && current.chapters !== last.chapters
@@ -61,12 +60,7 @@ export default function AutoSaveWatcher() {
       },
       error: (error) => console.error('Failed to watch the records:', error),
     })
-    // Whether there is anything new is looked up before the write, so the note at the start of the site costs little.
-    const unsubscribe = isFolderOn ? subscribeToCustomDicts(() => requestSave(DELAY_AFTER_CHAPTER)) : undefined
-    return () => {
-      subscription.unsubscribe()
-      unsubscribe?.()
-    }
+    return () => subscription.unsubscribe()
   }, [isFolderOn, isDownloadOn])
 
   return null

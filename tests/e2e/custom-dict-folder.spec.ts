@@ -1,6 +1,6 @@
 import { FOLDER, autoSaveDialog, backupsIn, clearBrowser, meta, seed, stubPicker } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
-import { closeData, openData } from './backup-helpers'
+import { closeData, merge, openData, undoButton } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 /** Saving to a folder is in the browsers with the engine of Chrome only. */
@@ -101,4 +101,129 @@ test('a folder whose file has only a dictionary more is still offered', async ({
   await openData(page)
   await page.getByRole('button', { name: '选择文件夹' }).click()
   await expect(page.getByText('会多 1 本自己的词库。')).toBeVisible()
+})
+
+const ownOf = (backup: BackupFile | undefined) => (backup as OwnBackup | undefined)?.customDicts
+/** Leaving the page saves at once. */
+const leave = (page: Page) =>
+  page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true })
+    document.dispatchEvent(new Event('visibilitychange'))
+    Object.defineProperty(document, 'visibilityState', { value: 'visible', configurable: true })
+  })
+
+test('a browser that has lost its dictionaries does not overwrite the file, even after a new one', async ({ page }) => {
+  await connected(page)
+  await importList(page, '医学词汇', 'edema 水肿\nbiopsy 活检\nsuture 缝合')
+  await expect.poll(() => namesIn(page), { timeout: 10_000 }).toHaveLength(3)
+  const [old] = await backupsIn(page)
+
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('CustomDictDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction(['dicts', 'words'], 'readwrite')
+          transaction.objectStore('dicts').clear()
+          transaction.objectStore('words').clear()
+          transaction.oncomplete = () => resolve()
+        }
+      }),
+  )
+  // The new one has more words than were lost.
+  await importList(page, '法律词汇', 'tort 侵权\nplaintiff 原告\nlien 留置权\nwrit 令状')
+  await expect.poll(async () => (await backupsIn(page)).length, { timeout: 10_000 }).toBe(2)
+  const files = await backupsIn(page)
+  expect(files.find(({ name }) => name === old.name)?.size).toBe(old.size)
+  expect(ownOf(files.find(({ name }) => name === old.name)?.backup)?.words).toHaveLength(3)
+  expect(ownOf(files.find(({ name }) => name !== old.name)?.backup)?.words).toHaveLength(4)
+})
+
+test('dictionaries that can not be read make the save fail, and the file stays as it is', async ({ page }) => {
+  await connected(page)
+  await importList(page, '医学词汇', 'edema 水肿\nbiopsy 活检')
+  await expect.poll(() => namesIn(page), { timeout: 10_000 }).toHaveLength(2)
+  const [old] = await backupsIn(page)
+
+  await page.addInitScript(() => {
+    const open = indexedDB.open.bind(indexedDB)
+    indexedDB.open = (name: string, version?: number) => {
+      if (name === 'CustomDictDB' && sessionStorage.getItem('isBroken')) throw new DOMException('Broken', 'UnknownError')
+      return open(name, version)
+    }
+  })
+  await page.evaluate(() => sessionStorage.setItem('isBroken', '1'))
+  // Something else that is new, so that there is a reason to save.
+  await page.evaluate(() => localStorage.setItem('fontsize', JSON.stringify({ foreignFont: 60, translateFont: 24 })))
+  await page.reload()
+  await expect.poll(async () => (await meta(page))?.failures, { timeout: 20_000 }).toBeGreaterThan(0)
+  const files = await backupsIn(page)
+  expect(files.map(({ name, size }) => [name, size])).toEqual([[old.name, old.size]])
+
+  // Once they can be read again, the same file goes on.
+  await page.evaluate(() => sessionStorage.removeItem('isBroken'))
+  await page.reload()
+  await expect.poll(async () => (await meta(page))?.failures, { timeout: 20_000 }).toBe(0)
+  expect((await backupsIn(page)).map(({ name }) => name)).toEqual([old.name])
+  expect(await namesIn(page)).toHaveLength(2)
+})
+
+test('a merge that is taken back does not look like a loss', async ({ page }) => {
+  await connected(page)
+  await importList(page, '医学词汇', 'edema 水肿\nbiopsy 活检')
+  await expect.poll(() => namesIn(page), { timeout: 10_000 }).toHaveLength(2)
+  const backup = (await backupsIn(page))[0].backup as OwnBackup
+  const id = 'my-0a1b2c3d4e5f'
+  const other = {
+    ...backup,
+    customDicts: {
+      dicts: [{ ...backup.customDicts?.dicts[0], id, name: '法律词汇' }],
+      words: (backup.customDicts?.words ?? []).map((word, index) => ({ ...word, id: `${id}:${index}`, dict: id })),
+    },
+  }
+
+  await openData(page)
+  await merge(page, other)
+  await expect.poll(() => namesIn(page), { timeout: 10_000 }).toHaveLength(4)
+  await undoButton(page).click()
+  await expect.poll(() => namesIn(page), { timeout: 10_000 }).toHaveLength(2)
+  expect((await ownIn(page))?.dicts).toMatchObject([{ name: '医学词汇' }])
+  expect(await backupsIn(page)).toHaveLength(1)
+})
+
+test('a correction that is still being written when a save begins reaches the file', async ({ page }) => {
+  await connected(page)
+  await importList(page, '医学词汇', 'edema 水肿\nbiopsy 活检')
+  await expect.poll(() => namesIn(page), { timeout: 10_000 }).toHaveLength(2)
+
+  // A change to the word and the note about it, in one transaction as the site does it, which is held open.
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('CustomDictDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction(['dicts', 'words', 'changes'], 'readwrite')
+          const words = transaction.objectStore('words')
+          transaction.objectStore('changes').put({ id: 'last', note: 'held' })
+          const hold = window as unknown as { release?: boolean; isWritten?: boolean }
+          const wait = () => {
+            const request = words.getAll()
+            request.onsuccess = () => {
+              if (!hold.release) return wait()
+              words.put({ ...request.result[0], trans: ['新的释义'], updatedAt: Date.now() })
+            }
+          }
+          transaction.oncomplete = () => (hold.isWritten = true)
+          wait()
+          resolve()
+        }
+      }),
+  )
+  await leave(page)
+  await page.waitForTimeout(1000)
+  await page.evaluate(() => ((window as unknown as { release?: boolean }).release = true))
+  await expect.poll(() => page.evaluate(() => (window as unknown as { isWritten?: boolean }).isWritten)).toBe(true)
+  await leave(page)
+  await expect.poll(async () => (await ownIn(page))?.words.map(({ trans }) => trans).flat(), { timeout: 10_000 }).toContain('新的释义')
+  expect(await backupsIn(page)).toHaveLength(1)
 })

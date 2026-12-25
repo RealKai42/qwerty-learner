@@ -42,10 +42,11 @@ export interface ICustomWord {
 class CustomDictDB extends Dexie {
   dicts!: Table<ICustomDict, string>
   words!: Table<ICustomWord, string>
+  changes!: Table<{ id: 'last'; note: string }, string>
 
   constructor() {
     super('CustomDictDB')
-    this.version(1).stores({ dicts: 'id', words: 'id,dict' })
+    this.version(1).stores({ dicts: 'id', words: 'id,dict', changes: 'id' })
   }
 }
 
@@ -56,7 +57,7 @@ export type CustomDictBackup = { dicts: ICustomDict[]; words: ICustomWord[] }
 const listeners = new Set<() => void>()
 let version = 0
 
-/** For `useSyncExternalStore`, and for the saving outside of the browser: told after every change in this tab. */
+/** For `useSyncExternalStore`: told after every change in this tab. */
 export const subscribeToCustomDicts = (listener: () => void) => {
   listeners.add(listener)
   return () => void listeners.delete(listener)
@@ -67,26 +68,28 @@ export function notifyCustomDicts() {
   listeners.forEach((listener) => listener())
 }
 
-const CHANGE_KEY = 'customDictsChange'
-
 /**
- * Says that the dictionaries are about to change. A corrected meaning changes no count, so the saving outside of the
- * browser looks at this to know whether the file already has what the browser has.
+ * Changes the dictionaries, and notes in the same transaction that they have changed. A corrected meaning changes no
+ * count, so the saving outside of the browser looks at the note to know whether its file has what the browser has.
+ * Nobody can read the new note with the old words, or the other way round.
  */
-export function noteCustomDictChange() {
-  try {
-    localStorage.setItem(CHANGE_KEY, `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`)
-  } catch {
-    // Without the storage, the change is saved with the next record.
-  }
+export function changeCustomDicts<T>(change: () => Promise<T>): Promise<T> {
+  const { dicts, words, changes } = customDictDB
+  return customDictDB.transaction('rw', dicts, words, changes, async () => {
+    const result = await change()
+    await changes.put({ id: 'last', note: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}` })
+    return result
+  })
 }
 
-export function readCustomDictChange(): string {
-  try {
-    return localStorage.getItem(CHANGE_KEY) ?? ''
-  } catch {
-    return ''
-  }
+/** How many rows each dictionary has, with the removed words, and the note of the last change. */
+export function describeCustomDicts(): Promise<{ note: string; rows: Record<string, number> }> {
+  const { dicts, words, changes } = customDictDB
+  return customDictDB.transaction('r', dicts, words, changes, async () => {
+    const ids = await dicts.toCollection().primaryKeys()
+    const counts = await Promise.all(ids.map((id) => words.where('dict').equals(id).count()))
+    return { note: (await changes.get('last'))?.note ?? '', rows: Object.fromEntries(ids.map((id, index) => [id, counts[index]])) }
+  })
 }
 
 /** The dictionaries of several backups as one: of a row that is in more than one, the version that was changed last. */
@@ -187,11 +190,15 @@ export async function previewCustomDicts(backup: CustomDictBackup): Promise<Cust
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 
+/** Also the rows that the preview does not tell of, such as a removed word that this browser has never had. */
+const hasRowsToMerge = async (backup: CustomDictBackup) => Object.values(await plan(backup)).some((rows) => rows.length > 0)
+
 /** Adds what the backup has more, and takes its version of what was changed later there. Returns how to take that back. */
 export async function mergeCustomDicts(backup: CustomDictBackup): Promise<{ preview: CustomDictPreview; undo?: () => Promise<void> }> {
   const preview = await previewCustomDicts(backup)
   const { dicts: dictTable, words: wordTable } = customDictDB
-  const done = await customDictDB.transaction('rw', dictTable, wordTable, async () => {
+  if (!(await hasRowsToMerge(backup))) return { preview }
+  const done = await changeCustomDicts(async () => {
     // Planned again inside the transaction: another tab may have changed a word since the preview.
     const { newDicts, changedDicts, newWords, changedWords } = await plan(backup)
     const oldDicts = (await dictTable.bulkGet(changedDicts.map((dict) => dict.id))) as ICustomDict[]
@@ -203,7 +210,7 @@ export async function mergeCustomDicts(backup: CustomDictBackup): Promise<{ prev
   if ([done.newDicts, done.changedDicts, done.newWords, done.changedWords].every((rows) => rows.length === 0)) return { preview }
 
   const undo = async () => {
-    await customDictDB.transaction('rw', dictTable, wordTable, async () => {
+    await changeCustomDicts(async () => {
       // Only what is still as the merge left it. A word that the user has changed since stays.
       const put = async <T extends { id: string }>(table: Table<T, string>, written: T[], old?: T[]) => {
         const now = await table.bulkGet(written.map((row) => row.id))

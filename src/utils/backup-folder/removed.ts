@@ -49,9 +49,37 @@ export function noteRemaining(counts: RecordFloors) {
   safeStorage.setItem(KEY, JSON.stringify({ ...readFloors(), ...counts }))
 }
 
+const DICTS_KEY = 'backupFolderRemovedDicts'
+/** How many rows each dictionary of the user has. A word that the user removes keeps its row. */
+export type DictRows = Record<string, number>
+
+export function readDictFloors(): DictRows {
+  try {
+    const saved = JSON.parse(safeStorage.getItem(DICTS_KEY) ?? '{}') ?? {}
+    return Object.fromEntries(Object.entries(saved).filter((entry): entry is [string, number] => Number.isInteger(entry[1])))
+  } catch {
+    return {}
+  }
+}
+
+/** A merge was taken back, and these dictionaries have this many rows now. */
+export function noteRemainingDicts(rows: DictRows) {
+  if (safeStorage.getItem(META_KEY) === null || Object.keys(rows).length === 0) return
+  safeStorage.setItem(DICTS_KEY, JSON.stringify({ ...readDictFloors(), ...rows }))
+}
+
+export function forgetDictFloors(saved: DictRows) {
+  const left = Object.entries(readDictFloors()).filter(([id, count]) => saved[id] !== count)
+  if (left.length === 0) safeStorage.removeItem(DICTS_KEY)
+  else safeStorage.setItem(DICTS_KEY, JSON.stringify(Object.fromEntries(left)))
+}
+
 /** The file has been written with what was left then. Without an argument, all of it is forgotten. */
 export function forgetFloors(saved?: RecordFloors) {
-  if (!saved) return safeStorage.removeItem(KEY)
+  if (!saved) {
+    safeStorage.removeItem(DICTS_KEY)
+    return safeStorage.removeItem(KEY)
+  }
   const floors = readFloors()
   // What the user has taken away during the write still counts for the next one.
   for (const kind of RECORD_KINDS) if (floors[kind] === saved[kind]) delete floors[kind]
