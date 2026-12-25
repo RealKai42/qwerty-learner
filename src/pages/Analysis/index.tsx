@@ -75,7 +75,7 @@ export default function Analysis() {
           <div
             ref={scrollRef}
             tabIndex={-1}
-            className={`${styles.page} customized-scrollbar -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
+            className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
           >
             <WordsSection stats={stats} today={today} />
             <PracticeSection stats={stats} today={today} />

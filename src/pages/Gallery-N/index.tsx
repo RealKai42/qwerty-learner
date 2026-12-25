@@ -133,7 +133,7 @@ export default function GalleryPage() {
         onMoveToResults={() => getFirstResult()?.focus()}
         onClose={onBack}
       />
-      <div ref={scrollRef} className="customized-scrollbar -mx-3 mt-4 flex-1 overflow-y-auto px-3 pt-1">
+      <div ref={scrollRef} className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pb-6 pt-1">
         {isSearching && (
           <DictSearchResults
             ref={resultsRef}

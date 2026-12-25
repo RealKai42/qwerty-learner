@@ -77,7 +77,7 @@ export const DictChapterButton = () => {
                   <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
                 </Listbox.Button>
                 <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-                  <Listbox.Options className={`listbox-options z-30 !max-h-[60vh] ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
+                  <Listbox.Options className={`listbox-options chapter-options z-30 ${currentDictInfo.sections ? 'w-48' : 'w-32'}`}>
                     {range(0, chapterCount, 1).map((index) => (
                       <Listbox.Option key={index} value={index}>
                         {({ selected }) => (
