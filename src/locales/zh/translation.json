@@ -1355,7 +1355,7 @@
       "lines_one": "{{count}} 行",
       "lines_other": "{{count}} 行",
       "reading": "正在读取…",
-      "andMore": "{{names}}等 {{count}} 处",
+      "andMore": "{{names}}等 {{count}} 个",
       "leftOut": {
         "sheets": "这些工作表没有导入：{{names}}",
         "columns": "没有用到这几列：{{names}}",

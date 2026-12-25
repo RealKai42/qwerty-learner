@@ -11,6 +11,9 @@ import IconFileText from '~icons/tabler/file-text'
 
 type InputStepProps = {
   text: string
+  /** What was not taken from the file that the text is from. */
+  notes: ReadingNotes | undefined
+  onNotes: (notes: ReadingNotes | undefined) => void
   /** The name of the file, without its ending, becomes the name of the dictionary. */
   onChange: (text: string, name?: string) => void
   onNext: () => void
@@ -18,11 +21,10 @@ type InputStepProps = {
 
 const MAX_NAMES = 5
 
-export default function InputStep({ text, onChange, onNext }: InputStepProps) {
+export default function InputStep({ text, notes, onNotes, onChange, onNext }: InputStepProps) {
   const { t } = useTranslation()
   const [problem, setProblem] = useState<FileProblem>()
   const [isReading, setIsReading] = useState(false)
-  const [notes, setNotes] = useState<ReadingNotes>()
   const [isOver, setIsOver] = useState(false)
   const textRef = useRef<HTMLTextAreaElement>(null)
   const fileRef = useRef<HTMLInputElement>(null)
@@ -52,7 +54,7 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
     if (!file) return
     latestRef.current = file
     setProblem(undefined)
-    setNotes(undefined)
+    onNotes(undefined)
     setIsReading(true)
     const result = await readFile(file)
     if (latestRef.current !== file) return
@@ -61,7 +63,7 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
       setProblem(result.problem)
       return
     }
-    setNotes(result.notes)
+    onNotes(result.notes)
     onChange(result.text, file.name.replace(/\.[^.]+$/, ''))
     textRef.current?.focus()
   }
@@ -112,7 +114,7 @@ export default function InputStep({ text, onChange, onNext }: InputStepProps) {
           latestRef.current = undefined
           setIsReading(false)
           setProblem(undefined)
-          setNotes(undefined)
+          onNotes(undefined)
           onChange(event.target.value)
         }}
         onKeyDown={(event) => {

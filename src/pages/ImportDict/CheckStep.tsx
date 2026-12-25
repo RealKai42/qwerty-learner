@@ -315,9 +315,12 @@ type RowProps = {
 const CELL =
   'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-400 disabled:text-gray-400 disabled:line-through disabled:hover:border-transparent dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900 dark:disabled:text-gray-500'
 
+const DOUBTFUL = '!border-amber-400 dark:!border-amber-500/70'
+
 const Row = memo(function Row({ row, position, note, onChange, onNameDone }: RowProps) {
   const { t } = useTranslation()
   const { key, name, trans, filled, isRemoved } = row
+  const isAboutMeaning = note === 'ditto'
   const shownName = name || t('importDict.check.row', { number: key + 1 })
   const remark = note
     ? t(`importDict.check.note.${note}`)
@@ -343,17 +346,18 @@ const Row = memo(function Row({ row, position, note, onChange, onNameDone }: Row
         spellCheck={false}
         autoCapitalize="off"
         aria-label={t('importDict.check.wordOf', { number: key + 1 })}
-        aria-invalid={!!note}
+        aria-invalid={!!note && !isAboutMeaning}
         onChange={(event) => onChange(key, { name: event.target.value })}
         onBlur={() => onNameDone(key)}
-        className={`${CELL} w-[30%] shrink-0 font-medium ${note ? '!border-amber-400 dark:!border-amber-500/70' : ''}`}
+        className={`${CELL} w-[30%] shrink-0 font-medium ${note && !isAboutMeaning ? DOUBTFUL : ''}`}
       />
       <input
         value={trans}
         disabled={isRemoved}
         aria-label={t('importDict.check.meaningOf', { word: shownName })}
         onChange={(event) => onChange(key, { trans: event.target.value })}
-        className={`${CELL} flex-1 ${filled ? 'text-gray-600 dark:text-gray-300' : ''}`}
+        aria-invalid={isAboutMeaning}
+        className={`${CELL} flex-1 ${filled ? 'text-gray-600 dark:text-gray-300' : ''} ${isAboutMeaning ? DOUBTFUL : ''}`}
       />
       <span
         className={`w-24 shrink-0 truncate text-right text-xs ${
