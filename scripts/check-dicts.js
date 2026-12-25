@@ -227,6 +227,8 @@ libraryArticles.forEach(({ id, lineCount, wordCount, source, license, licenseUrl
   lines.forEach(({ en, zh }) => {
     // Letters with an accent are typed without it.
     if (!en || /[^\x20-\x7e\u00c0-\u017f]| {2}|^ | $/.test(en)) report(`cannot be typed: ${en}`)
+    // The cursor waits before the first word, and a dash on its own takes no letter.
+    if (!/[a-z0-9]/i.test(en.split(' ')[0])) report(`begins with a word without letters: ${en}`)
     if (!/[\u4e00-\u9fff]/.test(zh ?? '')) report(`has no translation: ${en}`)
   })
 })

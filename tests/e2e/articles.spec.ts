@@ -346,9 +346,25 @@ test.describe('the library', () => {
     await expect(results(page)).not.toContainText('有改动')
   })
 
+  // A dash at the end of a line, and a quotation mark that stands alone after a space.
+  for (const [id, name] of [
+    ['jane', '我们是平等的'],
+    ['perfect', '没有完美的代码'],
+  ]) {
+    test(`punctuation on its own does not stop the typing of ${id}`, async ({ page }) => {
+      await open(page)
+      await openArticle(page, name)
+      await type(page, readText(id))
+      await expect(results(page)).toContainText('整篇打完了')
+      await expect(results(page)).toContainText('100%')
+      // Without the keys for the punctuation, the space takes it along.
+      await button(page, '再打一遍').or(button(page, '挖空再打一遍')).first().waitFor()
+    })
+  }
+
   test('the list leads to the notices of the licenses', async ({ page }) => {
     await open(page)
-    await expect(library(page)).toContainText('有的按许可使用并写明作者')
+    await expect(library(page)).toContainText('要么按许可使用并写明了作者')
     await library(page)
       .getByText(/^原文来自 \d+ 个/)
       .click()
