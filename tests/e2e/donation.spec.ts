@@ -289,6 +289,21 @@ test('Enter and Space for the results do not close an invitation, and the keyboa
   expect(await readDismissals()).toBe(1)
 })
 
+test('someone who donates from the results is not invited right after it', async ({ page }) => {
+  await finishErrorBook(page, 500)
+  const dialog = page.getByRole('dialog')
+  // The results cover the button in the footer. A click by the mouse waits until the button stands still, and on a slow
+  // machine the invitation is there before that.
+  await page.locator('button:not(footer button)', { hasText: '支持我们' }).dispatchEvent('click')
+  await dialog.getByRole('button', { name: '我已支持' }).click()
+  // The invitation is due while the thanks are on show.
+  await page.waitForTimeout(3000)
+  await dialog.getByRole('button', { name: '完成', exact: true }).click()
+  await expect(dialog).toHaveCount(0)
+  await page.waitForTimeout(2500)
+  await expect(dialog).toHaveCount(0)
+})
+
 test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
   // The receipt is the first of the reasons.
   await page.addInitScript(() => (Math.random = () => 0))

@@ -46,7 +46,7 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
 
     let timer: number | undefined
     let isGone = false
-    let invite: { scene: InviteScene; stats: PracticeStats } | undefined
+    let invite: { scene: InviteScene; stats: PracticeStats; chapter: ChapterResult } | undefined
     setInviteState('deciding')
 
     const show = () => {
@@ -56,8 +56,10 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
         timer = window.setTimeout(show, 1000)
         return
       }
-      const { scene, stats } = invite
+      const { scene, stats, chapter } = invite
       invite = undefined
+      // The user can have donated in the meantime, in that dialog or in another tab.
+      if (!('scene' in chooseInvite(stats, chapter, readHistory(), Date.now()))) return setInviteState('none')
       setDialog({ source: 'invite', scene, stats })
       setHistory((old) => ({
         ...old,
@@ -76,7 +78,7 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
       if (!decision || !('scene' in decision)) return setInviteState('none')
       setInviteState('coming')
       loadDonationFonts()
-      invite = { scene: decision.scene, stats }
+      invite = { scene: decision.scene, stats, chapter }
       timer = window.setTimeout(show, delay - RULES.shortDelay / 2)
     }, RULES.shortDelay / 2)
 
