@@ -403,3 +403,15 @@ test('a word that was replaced on one computer keeps its own meaning, whatever a
   expect(await readDicts(page)).toEqual(await readDicts(other))
   await other.context().close()
 })
+
+test('there are no sentences for it, and none are asked for', async ({ page }) => {
+  await writeDicts(page, { dicts: [dict()], words: words() })
+  const requests: string[] = []
+  page.on('request', (request) => request.url().includes('/examples/my-') && requests.push(request.url()))
+  await choose(page)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await page.locator('a[href="/sentences"]').first().click()
+  await expect(page.getByText('这本词典还没有例句')).toBeVisible()
+  expect(requests).toEqual([])
+})
