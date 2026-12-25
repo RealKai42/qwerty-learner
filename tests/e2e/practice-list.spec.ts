@@ -333,3 +333,19 @@ test('a dictation keeps the words to come covered, and a look at one counts as a
     ['numerous', true],
   ])
 })
+
+test('a click on a sound button plays the word once', async ({ page }) => {
+  const readPlays = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays?.length ?? 0)
+  // The pointer asks for the sound.
+  const downloaded = page.waitForResponse(/dictvoice/)
+  await row(page, 3).hover()
+  await downloaded
+  await page.waitForTimeout(500)
+  const before = await readPlays()
+  for (const clicks of [1, 2]) {
+    await row(page, 3).getByRole('button', { name: /播放/ }).click()
+    // A second play comes a moment after the first.
+    await page.waitForTimeout(1000)
+    expect(await readPlays()).toBe(before + clicks)
+  }
+})

@@ -61,7 +61,8 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
     const selection = window.getSelection()
     if (selection && !selection.isCollapsed && selection.containsNode(e.currentTarget, true)) return
     if (sound === 'none') setSound('playing')
-    else wordPronunciationIconRef.current?.play()
+    // Its own button has just played it, and a second time would cut that off.
+    else if (!(e.target as Element).closest('button')) wordPronunciationIconRef.current?.play()
   }
 
   const writtenWord = getWrittenWord(word, language)
