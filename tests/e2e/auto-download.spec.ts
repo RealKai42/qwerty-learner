@@ -1,5 +1,5 @@
 import { finishChapter, seed } from './auto-save-helpers'
-import { closeData, openData, readStorage } from './backup-helpers'
+import { closeData, openData, readData, readStorage } from './backup-helpers'
 import { type Page, expect, test } from './setup'
 
 const DAY = 86_400_000
@@ -84,11 +84,28 @@ test('the settings turn it on with the first backup, and off again', async ({ pa
   expect(names).toHaveLength(1)
 })
 
-test('the way back from a file is in the dialog of the first visit', async ({ page }) => {
+test('the dialog of the first visit takes a backup file', async ({ page, browser }) => {
+  // A backup from another browser.
+  const other = await (await browser.newContext()).newPage()
+  await other.addInitScript(() => delete (window as { showDirectoryPicker?: unknown }).showDirectoryPicker)
+  await seed(other, 250)
+  await openData(other)
+  const download = other.waitForEvent('download')
+  await other.getByRole('button', { name: '存一份' }).click()
+  const file = await (await download).path()
+
   await page.goto('/')
   await page.getByRole('button', { name: '找回练习记录' }).click()
-  const dialog = page.getByRole('dialog', { name: '自动保存' })
-  await expect(dialog.getByText('从备份恢复')).toBeVisible()
-  await expect(dialog.getByRole('button', { name: '选择文件', exact: true })).toBeVisible()
+  const dialog = page.getByRole('dialog', { name: '找回练习记录' })
   await expect(dialog.getByRole('switch', { name: '每周自动下载一份备份' })).toBeVisible()
+  const chooser = page.waitForEvent('filechooser')
+  await dialog.getByRole('button', { name: '选择文件', exact: true }).click()
+  await (await chooser).setFiles(file)
+  await expect(dialog.getByText('250 条').first()).toBeVisible()
+  await dialog.getByRole('button', { name: '合并', exact: true }).click()
+  await expect(dialog.getByText('已合并，多了 250 条记录。')).toBeVisible()
+  expect((await readData(page)).wordRecords).toHaveLength(250)
+  await dialog.getByRole('button', { name: '撤销', exact: true }).click()
+  await expect(dialog.getByText('已恢复到合并之前。')).toBeVisible()
+  expect((await readData(page)).wordRecords).toHaveLength(0)
 })

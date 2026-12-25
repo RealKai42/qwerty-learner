@@ -88,7 +88,9 @@ test('a browser without records offers the way back, until the first word', asyn
   await expect(page.getByText('以前在这里练过？')).toBeVisible()
 
   await hint.click()
-  await expect(dialogTitle(page)).toBeVisible()
+  await expect(page.getByRole('heading', { name: '找回练习记录' })).toBeVisible()
+  // A backup file from the settings is a way back too.
+  await expect(autoSaveDialog(page).getByText('从备份文件找回')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(dialogTitle(page)).toBeHidden()
 
@@ -125,7 +127,8 @@ test('after the browser was cleared, the folder brings everything back', async (
   expect(await backupsIn(page)).toHaveLength(1)
 
   await dialog.getByRole('button', { name: '合并并自动保存' }).click()
-  await expect(dialog.getByText(`已合并，并开始自动保存到「${FOLDER}」。`)).toBeVisible()
+  await expect(dialog.getByText('已合并，多了 302 条记录。')).toBeVisible()
+  await expect(dialog.getByText(`已开始自动保存到「${FOLDER}」。`)).toBeVisible()
   const after = await readData(page)
   // In the order of their times, which the review and the statistics go by.
   const contents = (rows: typeof after.wordRecords) => rows.map((row) => JSON.stringify({ ...row, id: undefined })).sort()
@@ -387,6 +390,8 @@ test('the reminder leads to the folder, and stays away once it saves', async ({ 
   await finishChapter(page)
   await expect(page.getByText('你的 252 条练习记录只存在这个浏览器里，可以自动存一份到电脑上。')).toBeVisible()
   await page.getByRole('button', { name: '设置自动保存' }).click()
+  await expect(page.getByRole('heading', { name: '自动保存' })).toBeVisible()
+  await expect(autoSaveDialog(page).getByText('从备份文件找回')).toHaveCount(0)
   await autoSaveDialog(page).getByRole('button', { name: '选择文件夹' }).click()
   await expect(autoSaveDialog(page).getByText(`正在自动保存到「${FOLDER}」`)).toBeVisible()
   await page.keyboard.press('Escape')

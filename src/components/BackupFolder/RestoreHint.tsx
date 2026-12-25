@@ -27,7 +27,7 @@ export default function RestoreHint({ className = '' }: { className?: string }) 
         onClick={(event) => {
           // Typing goes on to the practice afterwards.
           event.currentTarget.blur()
-          openDialog(true)
+          openDialog('restore')
         }}
       >
         {t('autoSave.hintLink')}

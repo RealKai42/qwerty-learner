@@ -975,7 +975,6 @@
   "autoSave": {
     "title": "Auto-save",
     "intro": "Your practice records live in the browser, and are gone when it is cleared or reinstalled. Keep them in a folder on your computer as well, and they are safe.",
-    "introDownload": "Your practice records live in the browser, and are gone when it is cleared or reinstalled. Keep a backup outside the browser, and they are safe.",
     "label": "Save to a folder automatically",
     "offDescription": "Saved after every chapter. After clearing or reinstalling the browser, choose the folder again and everything is back.",
     "howTo": "Create a new folder inside Documents, for example \"Qwerty Learner\", and select it. The browser does not allow Documents, Desktop or Downloads themselves.",
@@ -998,7 +997,7 @@
     "denied": "The browser did not allow it, so auto-save is not on.",
     "cannotWrite": "This folder can't be written to. Please try another one.",
     "stopped": "Stopped. The files in the folder are still there.",
-    "connected": "Merged. Now saving to \"{{folder}}\" automatically.",
+    "connected": "Now saving to \"{{folder}}\" automatically.",
     "connectedEmpty": "Now saving to \"{{folder}}\" automatically. This folder had no earlier records.",
     "connectedSame": "Now saving to \"{{folder}}\" automatically. Everything in the folder is already here.",
     "foundInFolder": "\"{{folder}}\" has {{count}} earlier backup(s)",
@@ -1007,6 +1006,11 @@
     "download": "Download a backup every week",
     "downloadDescription": "This browser can't save to a folder. When on, a backup goes to your Downloads folder at most once a week, when there is something new. Old backups are not removed; the newest one is enough.",
     "hint": "Practiced here before?",
-    "hintLink": "Get your records back"
+    "hintLink": "Get your records back",
+    "restoreTitle": "Get your records back",
+    "restoreIntro": "Did you have your records saved to a folder? Choose that folder, and they come back. Auto-save goes on from there.",
+    "restoreIntroFile": "Choose a backup that you saved before, and your records come back.",
+    "fromFile": "Restore from a backup file",
+    "fromFileDescription": "A backup (.gz file) that you saved in the settings. It is merged with the records here, and nothing is lost on either side."
   }
 }

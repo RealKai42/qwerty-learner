@@ -50,7 +50,8 @@ export const readFolder = (page: Page, name = FOLDER): Promise<FolderFile[]> =>
       return files
     }
     for await (const entry of (folder as unknown as { values(): AsyncIterable<FileSystemFileHandle> }).values()) {
-      if (entry.kind !== 'file') continue
+      // The temporary file of a write that is going on comes and goes.
+      if (entry.kind !== 'file' || entry.name.endsWith('.crswap')) continue
       const file = await entry.getFile()
       let backup
       if (entry.name.endsWith('.gz')) {
@@ -128,6 +129,6 @@ export async function finishChapter(page: Page) {
 }
 
 /** The dialog itself has no size, so look at its title to see whether it is open. */
-export const autoSaveDialog = (page: Page) => page.getByRole('dialog', { name: '自动保存' })
-export const dialogTitle = (page: Page) => page.getByRole('heading', { name: '自动保存' })
+export const autoSaveDialog = (page: Page) => page.getByRole('dialog', { name: /^(自动保存|找回练习记录)$/ })
+export const dialogTitle = (page: Page) => page.getByRole('heading', { name: /^(自动保存|找回练习记录)$/ })
 export const meta = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('backupFolder') ?? 'null'))

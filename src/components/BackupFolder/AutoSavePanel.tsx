@@ -181,10 +181,9 @@ function FolderPanel() {
   )
 }
 
-/** In the other browsers, a backup can only go to the folder of the downloads. */
-function DownloadPanel({ hasRestore }: { hasRestore: boolean }) {
+/** Brings the records of a backup file back. */
+function FileRestore() {
   const { t } = useTranslation()
-  const [{ isAutoDownload }, setBackupInfo] = useAtom(backupInfoAtom)
   const merge = useBackupMerge('file')
   const [message, setMessage] = useState<Message>()
 
@@ -203,6 +202,8 @@ function DownloadPanel({ hasRestore }: { hasRestore: boolean }) {
     try {
       const text = done(await step())
       setMessage(text ? { text } : undefined)
+      // The folder gets what the backup has brought.
+      saveToFolder()
     } catch (error) {
       console.error(failed, error)
       setMessage({ text: t(failed), isError: true })
@@ -211,48 +212,61 @@ function DownloadPanel({ hasRestore }: { hasRestore: boolean }) {
 
   return (
     <>
-      <SettingSwitch
-        label={t('autoSave.download')}
-        description={t('autoSave.downloadDescription')}
-        checked={!!isAutoDownload}
-        onChange={(checked) => {
-          setBackupInfo({ isAutoDownload: checked })
-          // The first one at once, while the browser still knows that the user has asked for it.
-          if (checked) downloadBackupIfDue()
-        }}
+      <SettingRow label={t('autoSave.fromFile')} description={t('autoSave.fromFileDescription')}>
+        <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={() => pickBackupFile(onPickBackup)} disabled={merge.isBusy}>
+          {t('settings.data.importButton')}
+        </button>
+      </SettingRow>
+      <MergeSection
+        merge={merge}
+        isBusy={merge.isBusy}
+        onConfirm={() =>
+          act(
+            merge.confirm,
+            (result) => ((result as { undo?: unknown } | undefined)?.undo ? undefined : t('settings.data.nothingNew')),
+            'settings.data.importFailed',
+          )
+        }
+        onUndo={() => act(merge.undo, () => t('settings.data.undone'), 'settings.data.undoFailed')}
       />
-      {hasRestore && (
-        <SettingRow label={t('settings.data.importLabel')} description={t('settings.data.importDescription')}>
-          <button
-            type="button"
-            className={`${OUTLINE_BUTTON} shrink-0`}
-            onClick={() => pickBackupFile(onPickBackup)}
-            disabled={merge.isBusy}
-          >
-            {t('settings.data.importButton')}
-          </button>
-        </SettingRow>
-      )}
-      {hasRestore && (
-        <MergeSection
-          merge={merge}
-          isBusy={merge.isBusy}
-          onConfirm={() =>
-            act(
-              merge.confirm,
-              (result) => ((result as { undo?: unknown } | undefined)?.undo ? undefined : t('settings.data.nothingNew')),
-              'settings.data.importFailed',
-            )
-          }
-          onUndo={() => act(merge.undo, () => t('settings.data.undone'), 'settings.data.undoFailed')}
-        />
-      )}
       <Note message={message} />
     </>
   )
 }
 
-/** How the records get out of the browser by themselves. `hasRestore` adds the way back, where no other one is near. */
+/** In the other browsers, a backup can only go to the folder of the downloads. */
+function DownloadPanel() {
+  const { t } = useTranslation()
+  const [{ isAutoDownload }, setBackupInfo] = useAtom(backupInfoAtom)
+
+  return (
+    <SettingSwitch
+      label={t('autoSave.download')}
+      description={t('autoSave.downloadDescription')}
+      checked={!!isAutoDownload}
+      onChange={(checked) => {
+        setBackupInfo({ isAutoDownload: checked })
+        // The first one at once, while the browser still knows that the user has asked for it.
+        if (checked) downloadBackupIfDue()
+      }}
+    />
+  )
+}
+
+/** How the records get out of the browser by themselves. `hasRestore` adds the way back from a file, where no other one is near. */
 export default function AutoSavePanel({ hasRestore = false }: { hasRestore?: boolean }) {
-  return isFolderSupported() ? <FolderPanel /> : <DownloadPanel hasRestore={hasRestore} />
+  if (!isFolderSupported()) {
+    return (
+      <>
+        {hasRestore && <FileRestore />}
+        <DownloadPanel />
+      </>
+    )
+  }
+  return (
+    <>
+      <FolderPanel />
+      {hasRestore && <FileRestore />}
+    </>
+  )
 }

@@ -58,7 +58,7 @@ function FolderLine({ className }: { className: string }) {
       await resumeFolder()
     } catch (error) {
       console.error('Failed to ask for the folder:', error)
-      openDialog(true)
+      openDialog('save')
     } finally {
       setIsAsking(false)
     }
@@ -74,7 +74,7 @@ function FolderLine({ className }: { className: string }) {
         disabled={isAsking}
         onClick={(event) => {
           leaveButton(event)
-          status === 'paused' ? resume() : openDialog(true)
+          status === 'paused' ? resume() : openDialog('save')
         }}
       >
         {t(status === 'paused' ? 'autoSave.resume' : 'result.folderLook')}
@@ -152,7 +152,7 @@ function Reminder({ className }: { className: string }) {
             disabled={status === 'saving'}
             onClick={(event) => {
               leaveButton(event)
-              hasFolder ? openDialog(true) : turnOn()
+              hasFolder ? openDialog('save') : turnOn()
             }}
           >
             {t(hasFolder ? 'result.setUpAutoSave' : 'result.turnOnAutoDownload')}
