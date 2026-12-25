@@ -508,7 +508,8 @@
   {
     "name": "tomorrow",
     "trans": [
-      "adv. 在明天"
+      "adv. 在明天",
+      "n. 明天"
     ],
     "usphone": "təˈmɔːroʊ",
     "ukphone": "təˈmɒrəʊ"
@@ -540,6 +541,7 @@
   {
     "name": "vote",
     "trans": [
+      "v. 投票；选出",
       "n. 选票；投票"
     ],
     "usphone": "voʊt",
@@ -574,7 +576,7 @@
     "trans": [
       "v. 鼓励；激励"
     ],
-    "usphone": "ɪnˈkɜːrrɪdʒ",
+    "usphone": "ɪnˈkɜːrɪdʒ",
     "ukphone": "ɪnˈkʌrɪdʒ"
   },
   {
@@ -850,7 +852,7 @@
     "trans": [
       "n. 天鹅"
     ],
-    "usphone": "swɑn",
+    "usphone": "swɑːn",
     "ukphone": "swɒn"
   },
   {
@@ -1297,7 +1299,7 @@
   {
     "name": "mark",
     "trans": [
-      "v. 标记；标示；纪念",
+      "v. 标记；表明；纪念",
       "n. 记号；痕迹；分数"
     ],
     "usphone": "mɑːrk",
@@ -1917,8 +1919,8 @@
     "trans": [
       "冰激凌"
     ],
-    "usphone": "aɪs kriːm",
-    "ukphone": "aɪs kriːm"
+    "usphone": "ˈaɪs kriːm",
+    "ukphone": "ˈaɪs kriːm"
   },
   {
     "name": "cream",
@@ -2382,7 +2384,8 @@
   {
     "name": "touch",
     "trans": [
-      "v. 触摸；碰"
+      "n. 触摸",
+      "v. 触摸；感动"
     ],
     "usphone": "tʌtʃ",
     "ukphone": "tʌtʃ"
@@ -2589,8 +2592,7 @@
   {
     "name": "reach",
     "trans": [
-      "v. 到达；够到；实现",
-      "n. （河流的）河段"
+      "v. 到达；伸手触及，够到；实现"
     ],
     "usphone": "riːtʃ",
     "ukphone": "riːtʃ"
@@ -2852,6 +2854,7 @@
   {
     "name": "smoke",
     "trans": [
+      "v. 吸烟；冒烟",
       "n. 烟"
     ],
     "usphone": "smoʊk",
@@ -2868,7 +2871,7 @@
   {
     "name": "might",
     "trans": [
-      "v. 可能，可以"
+      "aux. 可能，也许"
     ],
     "usphone": "maɪt",
     "ukphone": "maɪt"
@@ -3166,7 +3169,8 @@
     "trans": [
       "adj. 圆的",
       "n. 轮次；一圈",
-      "prep. 围绕"
+      "prep. 围绕",
+      "adv. 环绕地"
     ],
     "usphone": "raʊnd",
     "ukphone": "raʊnd"
@@ -4009,6 +4013,7 @@
   {
     "name": "inside",
     "trans": [
+      "adv. 在里面",
       "prep. 在……里面"
     ],
     "usphone": "ˌɪnˈsaɪd",

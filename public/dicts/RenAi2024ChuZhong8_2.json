@@ -911,7 +911,9 @@
   {
     "name": "less",
     "trans": [
-      "adj. 更少的；较少"
+      "det. 较少的",
+      "pron. 较少（的东西）",
+      "adv. 较少地，更不"
     ],
     "usphone": "les",
     "ukphone": "les"
@@ -1340,7 +1342,8 @@
   {
     "name": "mix",
     "trans": [
-      "v. （使）混合"
+      "v. （使）混合",
+      "n. 混合；混合物"
     ],
     "usphone": "mɪks",
     "ukphone": "mɪks"
@@ -1779,7 +1782,7 @@
     "trans": [
       "n. 雾"
     ],
-    "usphone": "fɔɡ",
+    "usphone": "fɔːɡ",
     "ukphone": "fɒɡ"
   },
   {
@@ -2094,7 +2097,7 @@
   {
     "name": "tablet",
     "trans": [
-      "n. 平板电脑；药片"
+      "n. 平板电脑；药片；碑，匾"
     ],
     "usphone": "ˈtæblət",
     "ukphone": "ˈtæblət"

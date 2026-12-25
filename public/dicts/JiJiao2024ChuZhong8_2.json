@@ -10,7 +10,7 @@
   {
     "name": "reach",
     "trans": [
-      "v. 伸手触及；到达；感动"
+      "v. 到达；伸手触及，够到；实现"
     ],
     "usphone": "riːtʃ",
     "ukphone": "riːtʃ"
@@ -673,7 +673,7 @@
   {
     "name": "drown",
     "trans": [
-      "v. 淹没，压过（声音）；淹死"
+      "v. 淹死；淹没；压过（声音）"
     ],
     "usphone": "draʊn",
     "ukphone": "draʊn"
@@ -913,7 +913,7 @@
     "name": "smoke",
     "trans": [
       "n. 烟",
-      "v. 冒烟；抽烟"
+      "v. 吸烟；冒烟"
     ],
     "usphone": "smoʊk",
     "ukphone": "sməʊk"
@@ -1901,9 +1901,11 @@
   {
     "name": "either",
     "trans": [
-      "adv. 也（用于否定句尾）"
+      "adv. （用于否定句）也",
+      "pron. （两者中）任何一个",
+      "conj. 或者；要么"
     ],
-    "usphone": "ˈiðər",
+    "usphone": "ˈiːðər",
     "ukphone": "ˈaɪðə(r)"
   },
   {

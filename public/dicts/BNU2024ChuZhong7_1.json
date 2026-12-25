@@ -699,7 +699,8 @@
   {
     "name": "start",
     "trans": [
-      "v. 开始；发起"
+      "v. 开始",
+      "n. 开始，开端"
     ],
     "usphone": "stɑːrt",
     "ukphone": "stɑːt"
@@ -715,7 +716,8 @@
   {
     "name": "end",
     "trans": [
-      "n. 末尾；结束"
+      "v. 结束，终止",
+      "n. 末尾；尽头；结局"
     ],
     "usphone": "end",
     "ukphone": "end"
@@ -1273,9 +1275,11 @@
   {
     "name": "either",
     "trans": [
-      "adv. 也（用于否定句尾）"
+      "adv. （用于否定句）也",
+      "pron. （两者中）任何一个",
+      "conj. 或者；要么"
     ],
-    "usphone": "ˈiðər",
+    "usphone": "ˈiːðər",
     "ukphone": "ˈaɪðə(r)"
   },
   {
@@ -2140,7 +2144,7 @@
     "trans": [
       "n. 英格兰"
     ],
-    "usphone": "ˈiŋɡlənd",
+    "usphone": "ˈɪŋɡlənd",
     "ukphone": "ˈɪŋɡlənd"
   },
   {

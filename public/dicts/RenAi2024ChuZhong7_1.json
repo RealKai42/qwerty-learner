@@ -576,7 +576,7 @@
     "name": "can",
     "trans": [
       "aux. 能，会；可以",
-      "n. 罐头，金属罐；（塑料）容器"
+      "n. 罐头，金属罐"
     ],
     "usphone": "kæn",
     "ukphone": "kæn"
@@ -1642,6 +1642,7 @@
   {
     "name": "shop",
     "trans": [
+      "v. 购物",
       "n. 商店"
     ],
     "usphone": "ʃɑːp",
@@ -2057,6 +2058,7 @@
   {
     "name": "lot",
     "trans": [
+      "adv. （a lot）很，非常",
       "n. 许多，大量（常用 a lot 或 a lot of）"
     ],
     "usphone": "lɑːt",
@@ -2594,7 +2596,8 @@
   {
     "name": "start",
     "trans": [
-      "v. 开始；发起"
+      "v. 开始",
+      "n. 开始，开端"
     ],
     "usphone": "stɑːrt",
     "ukphone": "stɑːt"
@@ -2841,7 +2844,8 @@
   {
     "name": "colour",
     "trans": [
-      "n. 颜色"
+      "n. 颜色",
+      "v. 给……涂颜色"
     ],
     "usphone": "ˈkʌlər",
     "ukphone": "ˈkʌlə(r)"
@@ -2924,8 +2928,9 @@
   {
     "name": "more",
     "trans": [
-      "adj. 更多的",
-      "pron. 更多"
+      "det. 更多的",
+      "pron. 更多",
+      "adv. 更，更多"
     ],
     "usphone": "mɔːr",
     "ukphone": "mɔː(r)"
@@ -3021,7 +3026,8 @@
   {
     "name": "cool",
     "trans": [
-      "adj. 凉爽的；很酷的"
+      "adj. 凉爽的；很酷的",
+      "v. 变凉；使冷却"
     ],
     "usphone": "kuːl",
     "ukphone": "kuːl"
@@ -3289,6 +3295,7 @@
     "name": "before",
     "trans": [
       "prep. 在……以前",
+      "conj. 在……之前",
       "adv. 以前"
     ],
     "usphone": "bɪˈfɔːr",
@@ -3455,7 +3462,8 @@
   {
     "name": "travel",
     "trans": [
-      "v. 旅行；行进"
+      "v. 旅行；行进",
+      "n. 旅行"
     ],
     "usphone": "ˈtrævl",
     "ukphone": "ˈtrævl"
@@ -3863,7 +3871,9 @@
   {
     "name": "north",
     "trans": [
-      "n. 北方；北面"
+      "adj. 北方的，北部的",
+      "n. 北方，北部",
+      "adv. 向北，朝北"
     ],
     "usphone": "nɔːrθ",
     "ukphone": "nɔːθ"
@@ -4061,7 +4071,8 @@
   {
     "name": "orange",
     "trans": [
-      "n. 橙子；柑橘"
+      "adj. 橙红色的",
+      "n. 橙子；柑橘；橙红色"
     ],
     "usphone": "ˈɔːrɪndʒ",
     "ukphone": "ˈɒrɪndʒ"
@@ -4200,7 +4211,9 @@
   {
     "name": "south",
     "trans": [
-      "n. 南方；南面"
+      "n. 南方，南部",
+      "adj. 南方的，南部的",
+      "adv. 向南，朝南"
     ],
     "usphone": "saʊθ",
     "ukphone": "saʊθ"
@@ -4587,7 +4600,7 @@
   {
     "name": "should",
     "trans": [
-      "v. 应该；应当"
+      "aux. 应该；应当"
     ],
     "usphone": "ʃʊd",
     "ukphone": "ʃʊd"
