@@ -28,11 +28,11 @@ export const dictionaryAliases: DictionaryAlias[] = [
   // 国内考试
   {
     words: ['四级', '英语四级', '大学英语四级', 'siji'],
-    ids: ['cet4', 'cet4-outline', 'cet4-word-families', 'cet4-sub', 'xinghuoqiaoji_4', 'cet-phrases'],
+    ids: ['cet4', 'cet4-outline', 'cet4-frequent', 'cet4-word-families', 'cet4-sub', 'xinghuoqiaoji_4', 'cet-phrases'],
   },
   {
     words: ['六级', '英语六级', '大学英语六级', 'liuji'],
-    ids: ['cet6', 'cet6-outline', 'cet6-high-freq', 'cet6-sub', 'xinghuoqiaoji_6', 'cet-phrases'],
+    ids: ['cet6', 'cet6-outline', 'cet6-frequent', 'cet6-high-freq', 'cet6-sub', 'xinghuoqiaoji_6', 'cet-phrases'],
   },
   {
     words: ['四六级', 'CET'],
@@ -40,8 +40,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
       'cet4',
       'cet6',
       'cet4-outline',
+      'cet4-frequent',
       'cet4-word-families',
       'cet6-outline',
+      'cet6-frequent',
       'cet6-high-freq',
       'cet4-sub',
       'cet6-sub',
@@ -75,6 +77,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['英语专业', '英专'], ids: ['level4', 'tem4-outline', 'level8', 'tem8-words'], text: /英语专业/ },
   { words: ['高考', 'gaokao'], ids: ['gaokao3500', 'gaokaozhentihexin', 'gaokao-yuedu-gaopin'] },
   { words: ['中考', 'zhongkao'], ids: ['zhongkaohexin'] },
+  { words: ['作文', '写作', '高考作文', '话题词汇', '主题词汇'], ids: ['writing-topic-words'] },
 
   // 留学和国际考试
   { words: ['雅思', 'IELTS', 'yasi'], ids: ['ielts'], tags: ['IELTS'] },
@@ -93,6 +96,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['商务英语', '剑桥商务英语'], tags: ['BEC'] },
   { words: ['猩际'], text: /xingji/ },
   { words: ['剑桥英语', '剑桥五级'], ids: ['ket', 'pet-2024', 'fce-words', 'Common-Phrases-FCE-Unofficial'] },
+  { words: ['CEFR', '欧标', '欧框', '剑桥 C1', '剑桥 C2', 'CAE', 'CPE'], ids: ['cefr-c1', 'cefr-c2'], tags: ['CEFR'] },
   { words: ['Ogden', '基础英语'], ids: ['basic-english-850'] },
   { words: ['多邻国', 'Duolingo'], text: /多邻国/ },
   { words: ['朗文'], ids: ['longman_communication_3000_words'] },
@@ -116,6 +120,8 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['北师大版', '北京师范大学'], tags: ['北师大'] },
   { words: ['冀教版', '河北教育', 'jijiaoban'], tags: ['冀教版'] },
   { words: ['仁爱版', '新仁爱', '仁爱英语', '科普版', '科普社', '科学普及出版社', 'renaiban'], tags: ['仁爱版'] },
+  { words: ['上教版', '上海高中', '上海教育出版社'], text: /上教版/ },
+  { words: ['沪外教版', '沪外版', '粤教沪外版', '上外社'], tags: ['沪外教版'] },
   { words: ['沪教版', '沪教牛津', '上海牛津'], ids: ['SHjuniormiddleOxford', 'shanghai-6-2word'], tags: ['沪教版'] },
   { words: ['英孚'], tags: ['EF'] },
   // 冀教版的「三年级起点」说的是从几年级开始学，不是这本书的年级

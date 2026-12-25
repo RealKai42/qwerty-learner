@@ -29,7 +29,10 @@
     "通用": "General",
     "机考SAT": "Digital SAT",
     "真题词汇": "Past papers",
-    "沪教版": "Shanghai Education"
+    "沪教版": "Shanghai Education",
+    "沪外教版": "Shanghai Foreign Language",
+    "英语写作": "Writing",
+    "CEFR": "CEFR"
   },
   "dictionaries": {
     "926": {
@@ -44,12 +47,20 @@
       "name": "CET-4 word families",
       "description": "CET-4 words with the same root or a similar meaning together, basic words included"
     },
+    "cet4-frequent": {
+      "name": "CET-4 common words beyond high school",
+      "description": "CET-4 syllabus words that high school does not teach, most common in English first"
+    },
     "cet4": {
       "description": "Common CET-4 words in random order, without basic words"
     },
     "cet6-outline": {
       "name": "CET-6 syllabus words",
       "description": "All the words of the CET-6 syllabus from A to Z, CET-4 and basic words included"
+    },
+    "cet6-frequent": {
+      "name": "CET-6 common words beyond CET-4",
+      "description": "CET-6 syllabus words that CET-4 and high school do not cover, most common in English first"
     },
     "cet6": {
       "description": "Common CET-6 words in random order; almost half are also in CET-4"
@@ -300,6 +311,10 @@
       "name": "Kaoyan syllabus words",
       "description": "All the words of the Kaoyan English I syllabus, in alphabetical order"
     },
+    "kaoyan-frequent": {
+      "name": "Kaoyan common words beyond CET-6",
+      "description": "Kaoyan syllabus words that CET-4, CET-6 and high school do not cover, most common in English first"
+    },
     "kaoyan": {
       "name": "Kaoyan",
       "description": "Common Kaoyan words in random order, without basic words"
@@ -437,6 +452,14 @@
     "awl": {
       "name": "Academic Word List",
       "description": "The 570 most common words in academic English, most frequent first"
+    },
+    "cefr-c1": {
+      "name": "CEFR C1 words",
+      "description": "CEFR C1 words, from the Octanove Vocabulary Profile (CC BY-SA 4.0)"
+    },
+    "cefr-c2": {
+      "name": "CEFR C2 words",
+      "description": "CEFR C2 words, from the Octanove Vocabulary Profile (CC BY-SA 4.0)"
     },
     "Oxford5000": {
       "name": "Oxford 5000",
@@ -1369,6 +1392,14 @@
       "name": "BNUP Grade 9 Vol. 1 (new)",
       "description": "BNUP Grade 9 Vol. 1, new edition from autumn 2026"
     },
+    "huwai-2024-qi1": {
+      "name": "Shanghai Foreign Language Grade 7 Vol. 1 (new)",
+      "description": "Shanghai Foreign Language Education Press Grade 7 Vol. 1, new edition from autumn 2024"
+    },
+    "huwai-2024-qi2": {
+      "name": "Shanghai Foreign Language Grade 7 Vol. 2 (new)",
+      "description": "Shanghai Foreign Language Education Press Grade 7 Vol. 2, new edition from spring 2025"
+    },
     "waiyan2": {
       "name": "FLTRP Grade 7 Vol. 2",
       "description": "FLTRP Grade 7 Vol. 2"
@@ -1412,6 +1443,18 @@
     "fltrp-2019-xuanbi2": {
       "name": "FLTRP High Elective Compulsory 2 (new)",
       "description": "FLTRP Senior High Elective Compulsory 2, 2019 edition"
+    },
+    "fltrp-2019-xuanbi3": {
+      "name": "FLTRP Senior High Selective 3 (new)",
+      "description": "FLTRP Senior High selective compulsory book 3, 2019 edition"
+    },
+    "fltrp-2019-xuanbi4": {
+      "name": "FLTRP Senior High Selective 4 (new)",
+      "description": "FLTRP Senior High selective compulsory book 4, 2019 edition"
+    },
+    "writing-topic-words": {
+      "name": "High school writing topic words",
+      "description": "Words and phrases for essays, in 10 topics such as the environment, culture and health"
     },
     "waiyan9": {
       "name": "FLTRP Grade 1 Vol. 1",
@@ -2128,6 +2171,42 @@
       "name": "Yilin Elective 2 (U1-4)",
       "description": "Yilin senior high English, Elective Compulsory Book 2, Wordlist 1, Units 1-4, with phrases"
     },
+    "yilin-xuanbi1": {
+      "name": "Yilin Senior High Selective 1 (new)",
+      "description": "Yilin senior high English, Elective Compulsory Book 1, 2020 edition, with phrases"
+    },
+    "yilin-xuanbi3": {
+      "name": "Yilin Senior High Selective 3 (new)",
+      "description": "Yilin senior high English, Elective Compulsory Book 3, 2020 edition, with phrases"
+    },
+    "yilin-xuanbi4": {
+      "name": "Yilin Senior High Selective 4 (new)",
+      "description": "Yilin senior high English, Elective Compulsory Book 4, 2020 edition, with phrases"
+    },
+    "shangjiao-2020-bixiu1": {
+      "name": "Shanghai Education Senior High Required 1 (new)",
+      "description": "Shanghai Educational Publishing House Senior High required book 1, 2020 edition"
+    },
+    "shangjiao-2020-bixiu2": {
+      "name": "Shanghai Education Senior High Required 2 (new)",
+      "description": "Shanghai Educational Publishing House Senior High required book 2, 2020 edition"
+    },
+    "shangjiao-2020-bixiu3": {
+      "name": "Shanghai Education Senior High Required 3 (new)",
+      "description": "Shanghai Educational Publishing House Senior High required book 3, 2020 edition"
+    },
+    "shangjiao-2020-xuanbi1": {
+      "name": "Shanghai Education Senior High Selective 1 (new)",
+      "description": "Shanghai Educational Publishing House Senior High selective compulsory book 1, 2020 edition"
+    },
+    "shangjiao-2020-xuanbi2": {
+      "name": "Shanghai Education Senior High Selective 2 (new)",
+      "description": "Shanghai Educational Publishing House Senior High selective compulsory book 2, 2020 edition"
+    },
+    "shangjiao-2020-xuanbi3": {
+      "name": "Shanghai Education Senior High Selective 3 (new)",
+      "description": "Shanghai Educational Publishing House Senior High selective compulsory book 3, 2020 edition"
+    },
     "error-book": {
       "name": "Mistake book",
       "description": "Words you mistyped"
@@ -2175,6 +2254,8 @@
     "选必 {n}": "Selective {n}",
     "人教版 新教材": "PEP, new edition",
     "北师大版 新教材": "BNU, new edition",
+    "上教版 新教材": "Shanghai Education (senior high), new edition",
+    "沪外教版 新教材": "Shanghai Foreign Language, new edition",
     "新概念英语 青少版": "New Concept English Junior",
     "入门级 A": "Starter A",
     "入门级 B": "Starter B",
@@ -2228,6 +2309,7 @@
     "商务 · 托业": "Business · TOEIC",
     "多邻国": "Duolingo",
     "多邻国分级词汇": "Duolingo by level",
+    "CEFR 词汇": "CEFR words",
     "日常英语": "Everyday English",
     "常用词": "Common words",
     "超频单词": "Very common words",
