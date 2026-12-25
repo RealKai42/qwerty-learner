@@ -51,15 +51,6 @@
     "ukphone": "skeɪl"
   },
   {
-    "name": "hell",
-    "trans": [
-      "n. 地狱；悲惨境地",
-      "int. 该死"
-    ],
-    "usphone": "hel",
-    "ukphone": "hel"
-  },
-  {
     "name": "democracy",
     "trans": [
       "n. 民主，民主制；民主国家"
@@ -75,16 +66,6 @@
     ],
     "usphone": "poʊl",
     "ukphone": "pəʊl"
-  },
-  {
-    "name": "okay",
-    "trans": [
-      "int. 好，行",
-      "adj. 可以的，还好的",
-      "n. 同意，许可"
-    ],
-    "usphone": "oʊˈkeɪ",
-    "ukphone": "əʊˈkeɪ"
   },
   {
     "name": "trail",
@@ -1097,14 +1078,6 @@
     "ukphone": "ɡreɪv"
   },
   {
-    "name": "toe",
-    "trans": [
-      "n. 脚趾；趾尖"
-    ],
-    "usphone": "toʊ",
-    "ukphone": "təʊ"
-  },
-  {
     "name": "makeup",
     "trans": [
       "n. 化妆品；构成，组成"
@@ -1964,14 +1937,6 @@
     "ukphone": "ˌdaɪəˈbiːtiːz"
   },
   {
-    "name": "buddy",
-    "trans": [
-      "n. 朋友，伙伴，搭档"
-    ],
-    "usphone": "ˈbʌdi",
-    "ukphone": "ˈbʌdi"
-  },
-  {
     "name": "lane",
     "trans": [
       "n. 小巷，小路；车道，航线"
@@ -2193,7 +2158,7 @@
   {
     "name": "tumor",
     "trans": [
-      "n. 肿瘤"
+      "n. 肿瘤（英式拼写 tumour）"
     ],
     "usphone": "ˈtuːmər",
     "ukphone": "ˈtjuːmə(r)"
@@ -3548,7 +3513,7 @@
   {
     "name": "odor",
     "trans": [
-      "n. 气味，臭味"
+      "n. 气味，臭味（英式拼写 odour）"
     ],
     "usphone": "ˈoʊdər",
     "ukphone": "ˈəʊdə(r)"
@@ -3640,7 +3605,7 @@
   {
     "name": "fulfill",
     "trans": [
-      "v. 实现，达到；履行，完成"
+      "v. 实现，达到；履行，完成（英式拼写 fulfil）"
     ],
     "usphone": "fʊlˈfɪl",
     "ukphone": "fʊlˈfɪl"
@@ -4216,7 +4181,7 @@
   {
     "name": "mold",
     "trans": [
-      "n. 模具；霉菌",
+      "n. 模具；霉菌（英式拼写 mould）",
       "v. 浇铸，塑造"
     ],
     "usphone": "moʊld",
@@ -4900,29 +4865,12 @@
     "ukphone": "dɪtʃ"
   },
   {
-    "name": "clown",
-    "trans": [
-      "n. 小丑；傻瓜",
-      "v. 装傻，做蠢事"
-    ],
-    "usphone": "klaʊn",
-    "ukphone": "klaʊn"
-  },
-  {
     "name": "dispose",
     "trans": [
       "v. 处理，处置；安排；使倾向于"
     ],
     "usphone": "dɪˈspoʊz",
     "ukphone": "dɪˈspəʊz"
-  },
-  {
-    "name": "princess",
-    "trans": [
-      "n. 公主；王妃"
-    ],
-    "usphone": "ˈprɪnses",
-    "ukphone": "ˌprɪnˈses"
   },
   {
     "name": "comprehend",
@@ -5760,7 +5708,7 @@
   {
     "name": "vapor",
     "trans": [
-      "n. 蒸气，水汽；烟雾"
+      "n. 蒸气，水汽；烟雾（英式拼写 vapour）"
     ],
     "usphone": "ˈveɪpər",
     "ukphone": "ˈveɪpə(r)"
@@ -5895,7 +5843,7 @@
       "n. 障碍，不利条件；残疾",
       "v. 妨碍，使处于不利地位"
     ],
-    "usphone": "ˈhændɪˈkæp",
+    "usphone": "ˈhændɪkæp",
     "ukphone": "ˈhændɪkæp"
   },
   {
@@ -6016,14 +5964,6 @@
     "ukphone": "ˈtəʊkən"
   },
   {
-    "name": "verb",
-    "trans": [
-      "n. 动词"
-    ],
-    "usphone": "vɜːrb",
-    "ukphone": "vɜːb"
-  },
-  {
     "name": "indispensable",
     "trans": [
       "adj. 不可或缺的，必不可少的"
@@ -6113,8 +6053,8 @@
     "trans": [
       "n. 生计，谋生手段"
     ],
-    "usphone": "ˈlaɪvlɪhʊd",
-    "ukphone": "ˈlaɪvlihud"
+    "usphone": "ˈlaɪvlihʊd",
+    "ukphone": "ˈlaɪvlihʊd"
   },
   {
     "name": "singular",
@@ -6166,14 +6106,6 @@
     ],
     "usphone": "kəˈmens",
     "ukphone": "kəˈmens"
-  },
-  {
-    "name": "donkey",
-    "trans": [
-      "n. 驴，驴子"
-    ],
-    "usphone": "ˈdɑːŋki",
-    "ukphone": "ˈdɒŋki"
   },
   {
     "name": "biotechnology",
@@ -6390,7 +6322,7 @@
   {
     "name": "installment",
     "trans": [
-      "n. 分期付款的一期；部分"
+      "n. 分期付款的一期；部分（英式拼写 instalment）"
     ],
     "usphone": "ɪnˈstɔːlmənt",
     "ukphone": "ɪnˈstɔːlmənt"
@@ -6434,14 +6366,6 @@
     ],
     "usphone": "oʊˈbiːs",
     "ukphone": "əʊˈbiːs"
-  },
-  {
-    "name": "adjective",
-    "trans": [
-      "n. 形容词"
-    ],
-    "usphone": "ˈædʒɪktɪv",
-    "ukphone": "ˈædʒɪktɪv"
   },
   {
     "name": "anew",
@@ -6490,14 +6414,6 @@
     ],
     "usphone": "ˈtiːdiəs",
     "ukphone": "ˈtiːdiəs"
-  },
-  {
-    "name": "disco",
-    "trans": [
-      "n. 迪斯科舞厅；迪斯科舞曲"
-    ],
-    "usphone": "ˈdɪskoʊ",
-    "ukphone": "ˈdɪskəʊ"
   },
   {
     "name": "bumper",
@@ -6968,14 +6884,6 @@
     "ukphone": "kənˈdens"
   },
   {
-    "name": "noun",
-    "trans": [
-      "n. 名词"
-    ],
-    "usphone": "naʊn",
-    "ukphone": "naʊn"
-  },
-  {
     "name": "immigrate",
     "trans": [
       "v. （从外国）移入，移居"
@@ -7124,14 +7032,6 @@
     "ukphone": "ˈprəʊnaʊn"
   },
   {
-    "name": "mister",
-    "trans": [
-      "n. 先生"
-    ],
-    "usphone": "ˈmɪstər",
-    "ukphone": "ˈmɪstə(r)"
-  },
-  {
     "name": "automate",
     "trans": [
       "v. 使自动化，自动操作"
@@ -7183,7 +7083,7 @@
   {
     "name": "whilst",
     "trans": [
-      "conj. 同时；在（某时）"
+      "conj. 当……的时候；然而"
     ],
     "usphone": "waɪlst",
     "ukphone": "waɪlst"

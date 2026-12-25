@@ -47,9 +47,9 @@
       "name": "CET-4 word families",
       "description": "CET-4 words with the same root or a similar meaning together, basic words included"
     },
-    "cet4-frequent": {
-      "name": "CET-4 common words beyond high school",
-      "description": "CET-4 syllabus words that high school does not teach, most common in English first"
+    "cet4-common": {
+      "name": "CET-4 common words (syllabus selection)",
+      "description": "CET-4 syllabus words beyond the Gaokao 3500, ordered by how common they are in English, not by past papers"
     },
     "cet4": {
       "description": "Common CET-4 words in random order, without basic words"
@@ -58,9 +58,9 @@
       "name": "CET-6 syllabus words",
       "description": "All the words of the CET-6 syllabus from A to Z, CET-4 and basic words included"
     },
-    "cet6-frequent": {
-      "name": "CET-6 common words beyond CET-4",
-      "description": "CET-6 syllabus words that CET-4 and high school do not cover, most common in English first"
+    "cet6-common": {
+      "name": "CET-6 common words (syllabus selection)",
+      "description": "CET-6 syllabus words not in the CET-4 syllabus, ordered by how common they are in English, not by past papers"
     },
     "cet6": {
       "description": "Common CET-6 words in random order; almost half are also in CET-4"
@@ -311,9 +311,9 @@
       "name": "Kaoyan syllabus words",
       "description": "All the words of the Kaoyan English I syllabus, in alphabetical order"
     },
-    "kaoyan-frequent": {
-      "name": "Kaoyan common words beyond CET-6",
-      "description": "Kaoyan syllabus words that CET-4, CET-6 and high school do not cover, most common in English first"
+    "kaoyan-common": {
+      "name": "Kaoyan common words (syllabus extras)",
+      "description": "Kaoyan syllabus words not listed in the CET-4 and CET-6 syllabuses, ordered by how common they are in English, not by past papers"
     },
     "kaoyan": {
       "name": "Kaoyan",
