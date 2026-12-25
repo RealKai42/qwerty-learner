@@ -117,6 +117,10 @@ const WALL: Font = { family: 'mono', size: 14.5, weight: 400, spacing: -0.01, wo
 const QUOTE: Font = { family: 'serif', size: 22, weight: 500 }
 const WALL_LINES = 5
 const QUOTE_LINES = 3
+/** A line of a poem can end in a comma, which is no place to stop. */
+const SENTENCE_END = /[.!?]["'”’)]*$/
+/** In letters. Less than this, as "Yes, sir.", does not stand on its own. */
+const MIN_QUOTE = 24
 
 /** As a browser sets one line of text: in the middle of its height. */
 function getBaseline(top: number, lineHeight: number, { ascent, descent }: { ascent: number; descent: number }): number {
@@ -166,13 +170,31 @@ export function wrapWordList(words: string[], font: Font, maxWidth: number, meas
   return wrapWords(units, font, maxWidth, measure).map((line) => fitText(line, font, maxWidth, measure))
 }
 
-/** At most so many lines. The last one ends after a whole word, if it has more than one. */
+/** As much of a text as fits, up to a whole word and an ellipsis. */
+function fitWords(text: string, font: Font, maxWidth: number, measure: Measure): string {
+  const words = text.split(' ')
+  const getShorter = () => `${words.join(' ').replace(TRAILING_MARKS, '')}…`
+  while (words.length > 1 && measure(getShorter(), font).width > maxWidth) words.pop()
+  return fitText(getShorter(), font, maxWidth, measure)
+}
+
 function clampLines(lines: string[], maxLines: number, font: Font, maxWidth: number, measure: Measure): string[] {
   if (lines.length <= maxLines) return lines
-  const words = lines[maxLines - 1].split(' ')
-  const getLast = () => `${words.join(' ').replace(TRAILING_MARKS, '')}…`
-  while (words.length > 1 && measure(getLast(), font).width > maxWidth) words.pop()
-  return [...lines.slice(0, maxLines - 1), fitText(getLast(), font, maxWidth, measure)]
+  return [...lines.slice(0, maxLines - 1), fitWords(lines[maxLines - 1], font, maxWidth, measure)]
+}
+
+/** The first sentences that fit as a whole. Where not even one does, the start of the text. */
+function wrapQuote(sentences: string[], maxWidth: number, measure: Measure): string[] {
+  // Each sentence starts a line of its own, as lines of a poem do.
+  const wrap = (some: string[]) => some.flatMap((sentence) => wrapWords(sentence.split(/\s+/).filter(Boolean), QUOTE, maxWidth, measure))
+  const all = wrap(sentences)
+  if (all.length <= QUOTE_LINES) return all
+  for (let count = sentences.length - 1; count > 0; count--) {
+    const whole = sentences.slice(0, count)
+    const lines = wrap(whole)
+    if (lines.length <= QUOTE_LINES && SENTENCE_END.test(whole[count - 1]) && whole.join(' ').length >= MIN_QUOTE) return lines
+  }
+  return clampLines(all, QUOTE_LINES, QUOTE, maxWidth, measure)
 }
 
 /**
@@ -398,14 +420,12 @@ export function layoutCard(style: CardStyle, data: CardData, isDark: boolean, me
     top(data.labels.article, undefined)
     const room = CARD_WIDTH - 2 * MARGIN
     const { lines: sentences, title, author } = data.quote ?? { lines: [], title: data.name, author: '' }
-    // Each sentence starts a line of its own, as lines of a poem do.
-    const wrapped = sentences.flatMap((sentence) => wrapWords(sentence.split(/\s+/).filter(Boolean), QUOTE, room, measure))
-    const lines = clampLines(wrapped, QUOTE_LINES, QUOTE, room, measure)
+    const lines = wrapQuote(sentences, room, measure)
     lines.forEach((line, index) => text(line, MARGIN, 62 + index * 33, 33, QUOTE, ink))
     const fromTop = 62 + lines.length * 33 + 12
     const titleFont: Font = { family: 'serif', size: 12, weight: 700, isItalic: true }
-    // Where the two are too long for one line, each gives way, and neither to less than half of it.
-    const share = (room - 10.5) / 2
+    // Where the two are too long for one line, both give way, the author first.
+    const share = (room - 10.5) * 0.4
     const titleWidth = measure(title, titleFont).width
     const authorRoom = Math.max(share, room - 10.5 - titleWidth)
     // The translator is named where there is room.
@@ -413,7 +433,7 @@ export function layoutCard(style: CardStyle, data: CardData, isDark: boolean, me
     const shownAuthor = by ? fitText(by, LABEL, authorRoom, measure) : ''
     const authorWidth = shownAuthor ? measure(shownAuthor, LABEL).width + 10.5 : 0
     row(MARGIN, fromTop, 18, [
-      [fitText(title, titleFont, room - authorWidth, measure), titleFont, ink, 0],
+      [titleWidth <= room - authorWidth ? title : fitWords(title, titleFont, room - authorWidth, measure), titleFont, ink, 0],
       ...(shownAuthor ? [[shownAuthor, LABEL, sub, 10.5] as [string, Font, string, number]] : []),
     ])
     stats(fromTop + 18 + 20, true)

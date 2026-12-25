@@ -194,19 +194,33 @@ test('a dot tells the phrases apart, and nothing is wider than the card', () => 
 test('the quote is three lines at most, with the title and the author under it', () => {
   const quote = {
     ...data.quote,
-    lines: ['It was the best of times, it was the worst of times, it was the age of wisdom.', 'It was the age of foolishness.'],
+    lines: ['It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.'],
   }
   const { ops } = layoutCard('quote', { ...data, quote: quote as CardData['quote'] }, false, measure)
   const lines = texts(ops).filter(({ font }) => font.family === 'serif' && !font.isItalic)
   expect(lines).toHaveLength(3)
   expect(lines[2].text).toMatch(/…$/)
   expect(read(ops)).toEqual(expect.arrayContaining(['The Gift of the Magi', 'O. Henry', '文章']))
+  // Sentences that fit stay whole. What fits no more is left out, instead of cut.
+  const quoted = (sentences: string[]) => {
+    const { ops } = layoutCard('quote', { ...data, quote: { ...quote, lines: sentences } }, false, measure)
+    return texts(ops)
+      .filter(({ font }) => font.family === 'serif' && !font.isItalic)
+      .map(({ text }) => text)
+      .join(' ')
+  }
+  const LONG = 'Long, complicated sentences often mean that you are not sure what you want to say.'
+  expect(quoted(['One dollar and eighty-seven cents.', 'That was all.'])).toBe('One dollar and eighty-seven cents. That was all.')
+  expect(quoted(['Express only one idea in each sentence.', LONG])).toBe('Express only one idea in each sentence.')
+  // A few letters, or a line of a poem that goes on, do not stand on their own.
+  expect(quoted(['Yes, sir.', LONG])).toMatch(/^Yes, sir\. Long.+…$/)
+  expect(quoted(['The sun was shining on the sea,', LONG])).toMatch(/^The sun was shining on the sea, Long.+…$/)
   // The last line ends after a whole word, without the mark that followed it.
   const lastLine = (sentence: string) => {
     const { ops } = layoutCard('quote', { ...data, quote: { ...quote, lines: [sentence, 'And there is more.'] } }, false, measure)
     return texts(ops).filter(({ font }) => font.family === 'serif' && !font.isItalic)[2].text
   }
-  expect(lastLine('Comments that contradict the code are worse than none at all.')).toBe('none at all…')
+  expect(lastLine(Array.from({ length: 30 }, () => 'winter,').join(' '))).toMatch(/winter…$/)
   expect(lastLine('Once upon a time in the middle of winter, when the flakes of snow were falling like feathers')).toMatch(
     / (snow|were|of|flakes|the|when|falling)…$/,
   )
@@ -218,7 +232,7 @@ test('the quote is three lines at most, with the title and the author under it',
   const shown = texts(layoutCard('quote', { ...data, quote: long }, false, measure).ops)
   const author = shown.find(({ text }) => text === 'O. Henry') as TextOp
   const title = shown.find(({ font }) => font.isItalic) as TextOp
-  expect(title.text).toMatch(/^The Life.+…$/)
+  expect(title.text).toMatch(/^The Life(.* (and|Opinions|of|Tristram|Shandy|Gentleman|in|Nine))?…$/)
   expect(title.x + measure(title.text, title.font).width).toBeLessThan(author.x)
   expect(author.x + measure(author.text, author.font).width).toBeLessThanOrEqual(CARD_WIDTH - 30)
 
