@@ -1,0 +1,164 @@
+import { findIssue, parseWordList } from '@/pages/ImportDict/parseWordList'
+import { expect, test } from '@playwright/test'
+
+const read = (text: string) => parseWordList(text).rows.map(({ name, trans }) => `${name} => ${trans}`)
+
+test.describe('columns', () => {
+  test('copied from Excel', () => {
+    expect(read('abandon\tv. 放弃\nability\tn. 能力，才能\n')).toEqual(['abandon => v. 放弃', 'ability => n. 能力，才能'])
+  })
+
+  test('the head and a column of numbers are left out', () => {
+    expect(read('序号\t单词\t释义\n1\tabandon\t放弃\n2\ttake off\t起飞；脱下\n')).toEqual(['abandon => 放弃', 'take off => 起飞；脱下'])
+  })
+
+  test('phonetics and part of speech in columns of their own', () => {
+    const { rows } = parseWordList('abandon\t/əˈbændən/\tv.\t放弃\nability\t[əˈbɪləti]\tn.\t能力\n')
+    expect(rows.map(({ name, trans, phone }) => [name, trans, phone])).toEqual([
+      ['abandon', 'v. 放弃', 'əˈbændən'],
+      ['ability', 'n. 能力', 'əˈbɪləti'],
+    ])
+  })
+
+  test('the meaning in the first column', () => {
+    expect(read('放弃\tabandon\n能力\tability\n')).toEqual(['abandon => 放弃', 'ability => 能力'])
+  })
+
+  test('a CSV file with quotes', () => {
+    expect(read('word,meaning\nabandon,"v. 放弃, 抛弃"\n"take off","起飞"\nability,n. 能力，才能\n')).toEqual([
+      'abandon => v. 放弃, 抛弃',
+      'take off => 起飞',
+      'ability => n. 能力，才能',
+    ])
+  })
+
+  test('a quote inside a quoted cell', () => {
+    expect(read('word,meaning\nso-called,"所谓的 ""号称"""\nabandon,放弃\n')).toEqual(['so-called => 所谓的 "号称"', 'abandon => 放弃'])
+  })
+
+  test('commas inside the meaning without quotes', () => {
+    expect(read('abandon,v. 放弃, 抛弃\nability,n. 能力, 才能\n')).toEqual(['abandon => v. 放弃, 抛弃', 'ability => n. 能力, 才能'])
+  })
+
+  test('a file from Windows: a byte order mark and CRLF', () => {
+    expect(read('\ufeffword,meaning\r\nabandon,放弃\r\nability,能力\r\n')).toEqual(['abandon => 放弃', 'ability => 能力'])
+  })
+})
+
+test.describe('the answer of an AI', () => {
+  test('bars in a code block, with groups', () => {
+    const list = parseWordList('```\n# Unit 1\nabandon | v. 放弃\ntake off | 起飞；脱下\n# Unit 2\nability | n. 能力\n```')
+    expect(list.rows.map(({ name, trans, title }) => [name, trans, title])).toEqual([
+      ['abandon', 'v. 放弃', 'Unit 1'],
+      ['take off', '起飞；脱下', 'Unit 1'],
+      ['ability', 'n. 能力', 'Unit 2'],
+    ])
+    expect(list.titles).toEqual(['Unit 1', 'Unit 2'])
+  })
+
+  test('a table in Markdown', () => {
+    expect(read('| 单词 | 释义 |\n|---|---|\n| abandon | v. 放弃 |\n| ability | n. 能力 |')).toEqual([
+      'abandon => v. 放弃',
+      'ability => n. 能力',
+    ])
+  })
+})
+
+test.describe('only words', () => {
+  test('one on each line', () => {
+    expect(read('resilience\nmitigate\nlook forward to\n')).toEqual(['resilience => ', 'mitigate => ', 'look forward to => '])
+  })
+
+  test('with commas between them', () => {
+    expect(read('resilience, mitigate, nuance;plethora')).toEqual(['resilience => ', 'mitigate => ', 'nuance => ', 'plethora => '])
+  })
+})
+
+test.describe('notes', () => {
+  test('a space between the word and the meaning', () => {
+    expect(read('ambition n.雄心，野心\nambitious adj有雄心的\nembassy 大使馆\ntake off 起飞\n')).toEqual([
+      'ambition => n.雄心，野心',
+      'ambitious => adj有雄心的',
+      'embassy => 大使馆',
+      'take off => 起飞',
+    ])
+  })
+
+  test('nothing between them', () => {
+    expect(read('Elevate举起 提升\nConquer v战胜 攻克\n')).toEqual(['Elevate => 举起 提升', 'Conquer => v战胜 攻克'])
+  })
+
+  test('numbers and phonetics', () => {
+    const { rows } = parseWordList('1. abandon /əˈbændən/ v. 放弃\n2、ability [əˈbɪləti] n. 能力\n(3) take off 起飞')
+    expect(rows.map(({ name, trans, phone }) => [name, trans, phone])).toEqual([
+      ['abandon', 'v. 放弃', 'əˈbændən'],
+      ['ability', 'n. 能力', 'əˈbɪləti'],
+      ['take off', '起飞', ''],
+    ])
+  })
+
+  test('a dash, a colon or an equals sign', () => {
+    expect(read('abandon - 放弃\nability: 能力\ntake off = 起飞\nwell-known —— 著名的\n• resilience：韧性')).toEqual([
+      'abandon => 放弃',
+      'ability => 能力',
+      'take off => 起飞',
+      'well-known => 著名的',
+      'resilience => 韧性',
+    ])
+  })
+
+  test('a note in brackets and English after the meaning stay in the meaning', () => {
+    expect(read('Permeate（per meat） 弥漫 渗透\nElevator 电梯 lift\n')).toEqual([
+      'Permeate => （per meat） 弥漫 渗透',
+      'Elevator => 电梯 lift',
+    ])
+  })
+
+  test('a phrase is not cut at a word that looks like a part of speech', () => {
+    expect(read('in terms of 就…而言\nan apple a day 一天一苹果\nambition 雄心')).toEqual([
+      'in terms of => 就…而言',
+      'an apple a day => 一天一苹果',
+      'ambition => 雄心',
+    ])
+  })
+
+  test('full-width letters and blank lines', () => {
+    expect(read('ａｂａｎｄｏｎ　放弃\n\n\nability\u00a0能力\n')).toEqual(['abandon => 放弃', 'ability => 能力'])
+  })
+})
+
+test('headings part the words into groups', () => {
+  const list = parseWordList('Day01\nambition 雄心\nDay 2 动物\ncat 猫\n第三课\ndog 狗\nUnit 4\nbird 鸟')
+  expect(list.rows.map(({ name, title }) => [name, title])).toEqual([
+    ['ambition', 'Day01'],
+    ['cat', 'Day 2 动物'],
+    ['dog', '第三课'],
+    ['bird', 'Unit 4'],
+  ])
+  expect(list.titles).toEqual(['Day01', 'Day 2 动物', '第三课', 'Unit 4'])
+})
+
+test('a word that comes twice is kept once, with the first meaning that was given', () => {
+  const list = parseWordList('abandon 放弃\nAbandon 抛弃\nability\nability 能力')
+  expect(list.rows.map(({ name, trans }) => `${name} => ${trans}`)).toEqual(['abandon => 放弃', 'ability => 能力'])
+  expect(list.merged).toBe(2)
+})
+
+test('nothing in, nothing out', () => {
+  expect(parseWordList('').rows).toEqual([])
+  expect(parseWordList(' \n\n\t\n').rows).toEqual([])
+})
+
+test('rows that the user should look at', () => {
+  expect(findIssue('abandon')).toBeUndefined()
+  expect(findIssue('take off')).toBeUndefined()
+  expect(findIssue("o'clock")).toBeUndefined()
+  expect(findIssue('well-known')).toBeUndefined()
+  expect(findIssue('café')).toBeUndefined()
+  expect(findIssue('')).toBe('noWord')
+  expect(findIssue('放弃')).toBe('chinese')
+  expect(findIssue('-tion')).toBe('affix')
+  expect(findIssue('pre-')).toBe('affix')
+  expect(findIssue('the quick brown fox jumps over the lazy dog')).toBe('tooLong')
+  expect(findIssue('abandon*')).toBe('symbol')
+})

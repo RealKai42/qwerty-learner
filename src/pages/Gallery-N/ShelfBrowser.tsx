@@ -1,8 +1,9 @@
 import DictionaryCard from './DictionaryCard'
 import DictionarySetRow from './DictionarySetRow'
+import MyDictionaries from './MyDictionaries'
 import type { DictPractice } from './hooks/useDictPractices'
 import type { ArrangedShelf, ShelfPosition } from './shelves'
-import { arrangedTabs, isListed } from './shelves'
+import { MY_TAB, arrangedTabs, isListed } from './shelves'
 import { getShelfText } from '@/i18n/dictionary'
 import type { DictionaryTab } from '@/resources/dictionaryShelves'
 import { RadioGroup } from '@headlessui/react'
@@ -14,6 +15,7 @@ import IconHiragana from '~icons/tabler/language-hiragana'
 import IconMessage from '~icons/tabler/message-circle'
 import IconPlane from '~icons/tabler/plane-departure'
 import IconSchool from '~icons/tabler/school'
+import IconUser from '~icons/tabler/user'
 import IconWorld from '~icons/tabler/world'
 
 const ICONS: Record<DictionaryTab['icon'], ComponentType<SVGProps<SVGSVGElement>>> = {
@@ -39,7 +41,9 @@ type ShelfBrowserProps = ShelfListProps & {
 
 export default function ShelfBrowser({ position, onChangePosition, ...listProps }: ShelfBrowserProps) {
   const { t } = useTranslation()
-  const { shelves, isOnePage } = arrangedTabs[position.tab]
+  const isMine = position.tab === MY_TAB
+  // The dictionaries of the user have a tab of their own, after the ones of the site.
+  const { shelves, isOnePage } = isMine ? { shelves: [], isOnePage: false } : arrangedTabs[position.tab]
 
   return (
     <>
@@ -75,6 +79,26 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
             </RadioGroup.Option>
           )
         })}
+        <RadioGroup.Option
+          value={MY_TAB}
+          className={({ checked }) =>
+            `flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap border-b-2 pb-2.5 pt-1 text-[15px] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 ${
+              checked
+                ? 'border-indigo-600 font-medium text-gray-900 dark:border-indigo-400 dark:text-gray-100'
+                : 'border-transparent text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
+            }`
+          }
+        >
+          {({ checked }) => (
+            <>
+              <IconUser
+                className={`hidden h-[18px] w-[18px] lg:block ${checked ? 'text-indigo-600 dark:text-indigo-400' : ''}`}
+                aria-hidden
+              />
+              {t('gallery.myTab')}
+            </>
+          )}
+        </RadioGroup.Option>
       </RadioGroup>
 
       {shelves.length > 1 && !isOnePage && (
@@ -103,7 +127,9 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
       )}
 
       <div className="pt-4">
-        {isOnePage ? (
+        {isMine ? (
+          <MyDictionaries {...listProps} />
+        ) : isOnePage ? (
           <div className="flex flex-col gap-6">
             {shelves.map((shelf) => (
               <section key={shelf.name}>

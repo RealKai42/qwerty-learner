@@ -3,6 +3,7 @@ import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
 import type { DictionarySet, DictionaryTab } from '@/resources/dictionaryShelves'
 import { dictionaryTabs, dictionaryVolumes, supersededDictionaries } from '@/resources/dictionaryShelves'
 import type { Dictionary } from '@/typings'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
 
 /** Dictionaries in a grid of cards, or the volumes of a set. */
 export type ShelfBlock = { dictionaries: Dictionary[] } | { set: DictionarySet }
@@ -65,7 +66,11 @@ export const arrangedTabs = arrangeTabs()
 
 const order = new Map(Array.from(positions.keys()).map((id, index) => [id, index]))
 
+/** The tab of the dictionaries that the user has made. */
+export const MY_TAB = arrangedTabs.length
+
 export function getShelfPosition(dictId: string): ShelfPosition {
+  if (isCustomDictId(dictId)) return { tab: MY_TAB, shelf: 0 }
   return positions.get(dictId) ?? { tab: 0, shelf: 0 }
 }
 

@@ -411,7 +411,11 @@
     "shelves": "Category",
     "disclaimerTitle": "Sources and copyright of the dictionaries",
     "wordSeparator": ", ",
-    "nameWithNote": "{{name}} ({{note}})"
+    "nameWithNote": "{{name}} ({{note}})",
+    "myTab": "My dictionaries",
+    "import": "Import a dictionary",
+    "myEmptyTitle": "Turn your own word list into a dictionary",
+    "myEmptyDetail": "Class notes, a spreadsheet from your teacher or words you have collected: import them and practice them like any dictionary of the site. They stay in your browser and are part of your backup."
   },
   "language": {
     "en": "English",
@@ -1066,6 +1070,81 @@
       "againCloze": "Again with blanks",
       "source": "By {{by}}. The text is from",
       "original": "The original"
+    }
+  },
+  "importDict": {
+    "title": "Import a dictionary",
+    "input": {
+      "lead": "Paste your word list below, or choose a file. One word or phrase per line, with or without its meaning; missing meanings and phonetics are filled in. Two columns copied from Excel work as well.",
+      "label": "Word list",
+      "placeholder": "abandon\t放弃\ntake off  起飞；脱下\nresilience",
+      "chooseFile": "Choose a file",
+      "fileHint": "CSV or TXT. You can also drop a file here",
+      "lines_one": "{{count}} line",
+      "lines_other": "{{count}} lines",
+      "next": "Next",
+      "problem": {
+        "excel": "This is an Excel file, which cannot be read yet. Open it, select the two columns, copy and paste them above, or save it as CSV.",
+        "unreadable": "This file is not text. Please choose a CSV or TXT file.",
+        "tooLarge": "This file is too large. A dictionary holds up to 20,000 words; split it into several files."
+      }
+    },
+    "ai": {
+      "title": "Let an AI tidy it up",
+      "subtitle": "for messy notes, photos or PDFs",
+      "step1": "Copy the text below and send it to the AI you use, together with your content (text, a photo or a file).",
+      "step2": "When it is done, copy its answer.",
+      "step3": "Come back and paste it into the box above.",
+      "promptLabel": "Text for the AI",
+      "copy": "Copy this text",
+      "copied": "Copied",
+      "copyFailed": "Could not copy. Please select the text above and copy it.",
+      "prompt": "Please turn what I give you below into a word list. I am going to import it into a vocabulary app.\n\nRules:\n1. One word or phrase per line, in this format: English | meaning\n2. Write only the word or phrase itself in English: fix obvious typos, use lower case for ordinary words, no numbering, no phonetics.\n3. Write the meaning in my language with the part of speech (n. v. adj. and so on), the 1 to 3 most common senses, kept short. Use the meanings I gave; fill in the ones I did not give.\n4. If the content has groups (such as Unit 1, Day 2), put a line of its own before each group: # name of the group\n5. Leave out everything that is not a word: affixes, mnemonics, example sentences, page numbers, notes. Keep a repeated word only once.\n6. Do not drop any word, and do not add words I did not give. Output everything, however long, without omissions.\n7. Put the result in one code block, and write nothing outside it.\n\nExample of the output:\n```\n# Unit 1\nabandon | v. give up; leave\ntake off | leave the ground; remove\n```\n\nHere is my content:"
+    },
+    "check": {
+      "defaultName": "My dictionary",
+      "name": "Name",
+      "byGroups_one": "Use my group as a chapter ({{count}} group)",
+      "byGroups_other": "Use my groups as chapters ({{count}} groups)",
+      "filters": "Which rows to show",
+      "filter": {
+        "all": "All {{count}}",
+        "issues": "To look at {{count}}",
+        "noMeaning": "No meaning {{count}}"
+      },
+      "filling": "Filling in meanings…",
+      "filled_one": "{{count}} meaning filled in",
+      "filled_other": "{{count}} meanings filled in",
+      "merged_one": "{{count}} repeated word merged",
+      "merged_other": "{{count}} repeated words merged",
+      "separator": " · ",
+      "empty": "Nothing left here.",
+      "rows": "Words that were read",
+      "row": "row {{number}}",
+      "wordOf": "Word of row {{number}}",
+      "meaningOf": "Meaning of {{word}}",
+      "remove": "Leave out {{word}}",
+      "restore": "Restore {{word}}",
+      "removeTitle": "Leave this row out",
+      "restoreTitle": "Restore this row",
+      "note": {
+        "noWord": "No word found",
+        "chinese": "Chinese in the word",
+        "affix": "Looks like an affix",
+        "tooLong": "Too long for a word",
+        "symbol": "Unusual symbol",
+        "duplicate": "Repeated",
+        "filled": "Filled in",
+        "fromForm": "From {{word}}",
+        "noMeaning": "No meaning"
+      },
+      "back": "Back",
+      "backConfirm": "Click again to drop the changes",
+      "save_one": "Save {{count}} word and practice",
+      "save_other": "Save {{count}} words and practice",
+      "saving": "Saving…",
+      "saveFailed": "Could not save. Please try again.",
+      "tooMany": "A dictionary holds up to {{max}} words; this one has {{count}}. Please split it."
     }
   }
 }

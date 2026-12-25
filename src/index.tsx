@@ -11,6 +11,7 @@ import {
   EnglishAboutPage,
   ErrorBookPage,
   GalleryPage,
+  ImportDictPage,
   KnownWordsPage,
   SentencePage,
   WordBookPage,
@@ -83,6 +84,7 @@ function Root() {
                   ))}
                   <Route element={<PageShellRoute />}>
                     <Route path="/gallery" element={<GalleryPage />} />
+                    <Route path="/import-dict" element={<ImportDictPage />} />
                     <Route path="/analysis" element={<AnalysisPage />} />
                     <Route path="/error-book" element={<ErrorBookPage />} />
                     <Route path="/word-book" element={<WordBookPage />} />

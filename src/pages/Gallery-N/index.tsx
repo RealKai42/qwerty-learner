@@ -2,6 +2,7 @@ import DictDialog from './DictDialog'
 import DictRequest from './DictRequest'
 import DictSearchInput from './DictSearchInput'
 import DictSearchResults from './DictSearchResults'
+import { ImportLink } from './MyDictionaries'
 import RecentDictionaries from './RecentDictionaries'
 import ShelfBrowser from './ShelfBrowser'
 import type { DictPractice } from './hooks/useDictPractices'
@@ -11,6 +12,7 @@ import { hasSearchText, prepareSearch, searchDictionaries } from './searchDictio
 import type { ShelfPosition } from './shelves'
 import { getShelfPosition, isListed } from './shelves'
 import PageFrame from '@/components/PageFrame'
+import { GHOST_BUTTON } from '@/components/ui/styles'
 import type { PageLocationState } from '@/hooks/useBackToPractice'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
@@ -121,7 +123,16 @@ export default function GalleryPage() {
   }
 
   return (
-    <PageFrame title={t('gallery.title')} actions={<DictRequest />} onClose={onBack}>
+    <PageFrame
+      title={t('gallery.title')}
+      actions={
+        <>
+          <ImportLink className={GHOST_BUTTON} />
+          <DictRequest />
+        </>
+      }
+      onClose={onBack}
+    >
       <DictSearchInput
         ref={inputRef}
         value={searchText}
