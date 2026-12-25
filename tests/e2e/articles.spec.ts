@@ -384,6 +384,29 @@ test.describe('the library', () => {
     })
   }
 
+  test('a new article of the library has its keys too, and is in the statistics', async ({ page }) => {
+    await open(page)
+    await kind(page, '故事').click()
+    await openArticle(page, '苏格拉底的小房子')
+    const lines = readText('socrates')
+    await page.keyboard.type('thx')
+    await expect(current(page).locator('[data-state="right"]')).toHaveCount(0)
+    await type(page, lines)
+    await expect(results(page)).toContainText('整篇打完了')
+    await expect.poll(async () => (await readRecords(page)).length).toBe(lines.length)
+    const records = await readRecords(page)
+    expect(records.every(({ article, keys }) => article === 'socrates' && keys && keys.length > 0)).toBe(true)
+    expect(records[0].keys?.[0]).toMatchObject({ word: 'There', mistakes: { 2: ['x'] } })
+
+    await page.getByRole('link', { name: '查看数据统计' }).click()
+    const articles = page.locator('#stats-articles')
+    await expect(articles.getByRole('heading', { name: '打完 1 篇文章' })).toBeVisible()
+    const row = articles.getByRole('list').first().getByRole('listitem')
+    await expect(row).toHaveCount(1)
+    await expect(row).toContainText('苏格拉底的小房子')
+    await expect(row).toContainText('Socrates and His House')
+  })
+
   test('the list leads to the notices of the licenses', async ({ page }) => {
     await open(page)
     await expect(library(page)).toContainText('要么按许可使用并写明了作者')
