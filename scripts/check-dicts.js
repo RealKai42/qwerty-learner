@@ -236,8 +236,12 @@ textFiles.forEach((file) => errors.push(`articles: ${file} belongs to no article
 if (new Set(libraryArticles.map(({ id }) => id)).size !== libraryArticles.length) errors.push('articles: two have the same id')
 // The search finds an author by these names. A name that is written differently in the list would find nothing.
 const authors = new Set(libraryArticles.map(({ author }) => author))
-Object.keys(loadResource('articleAuthors.ts').articleAuthorNames).forEach((author) => {
+const articleNames = loadResource('articleAuthors.ts')
+Object.keys(articleNames.articleAuthorNames).forEach((author) => {
   if (!authors.has(author)) errors.push(`article authors: no article is by ${author}`)
+})
+Object.keys(articleNames.articleWords).forEach((id) => {
+  if (!libraryArticles.some((article) => article.id === id)) errors.push(`article words: no article has the id ${id}`)
 })
 
 if (entries.length === 0) errors.push('no dictionaries found')

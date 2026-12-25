@@ -122,7 +122,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
     id: library.id,
     name: isEnglish ? library.title : library.titleZh,
     // A search for an author shows the name that was found.
-    detail: isEnglish ? library.author : isSearching ? `${library.about} · ${library.author}` : library.about,
+    detail: isEnglish ? library.author : isSearching ? `${library.author} · ${library.about}` : library.about,
     library,
     progress: progress.get(library.id),
   }))
@@ -209,16 +209,16 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
     // In a text, the arrows go to another row of it.
     if (target === area && area?.value) return
     const rows = [area, ...Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-row]') ?? [])]
-    // The search is above its results. It is on the way of the arrows only while it has something to show.
+    // The search is at the top, where it does not move. Its results are the rows below the box for a text, and the
+    // arrows lead from one to the other.
     const search = listRef.current?.querySelector<HTMLElement>('[role="searchbox"]')
-    const firstResult = rows.find((row) => search && row && search.compareDocumentPosition(row) & Node.DOCUMENT_POSITION_FOLLOWING)
     const isDown = event.key === 'ArrowDown'
     const next =
       target === search
         ? isDown
-          ? firstResult
-          : rows[rows.indexOf(firstResult ?? null) - 1] ?? rows[rows.length - 1]
-        : isSearching && !isDown && target === firstResult
+          ? rows[isSearching ? 1 : 0]
+          : undefined
+        : !isDown && (target === area || (isSearching && target === rows[1]))
         ? search
         : rows[Math.max(0, rows.indexOf(target)) + (isDown ? 1 : -1)]
     event.preventDefault()
@@ -333,7 +333,16 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
         onKeyDown={onKeyDown}
       >
         <div ref={listRef} className="mx-auto w-full max-w-2xl pb-10 pt-6">
-          <h1 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{t('sentence.switch.articles')}</h1>
+          <div className="flex items-center justify-between gap-4">
+            <h1 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{t('sentence.switch.articles')}</h1>
+            <ArticleSearchInput
+              query={query}
+              onSearch={setQuery}
+              onOpenFirst={() => {
+                if (found[0]) open(found[0].id)
+              }}
+            />
+          </div>
           <p className="mb-5 mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.intro')}</p>
           <PasteBox key={boxKey} areaRef={areaRef} onStart={start} onEmptyEnter={goOn} />
 
@@ -386,45 +395,40 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
           )}
 
           <section aria-label={t('article.library')} className="mt-8">
-            <div className="mb-2 flex items-center justify-between gap-4">
+            <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1">
               <h2 className={HEADING}>{t('article.library')}</h2>
-              <ArticleSearchInput
-                query={query}
-                onSearch={setQuery}
-                onOpenFirst={() => {
-                  if (found[0]) open(found[0].id)
-                }}
-              />
+              {isSearching ? (
+                <p role="status" className="py-1 text-[13px] text-gray-500 dark:text-gray-400">
+                  {found.length > 0
+                    ? t('article.search.found', { total: found.length })
+                    : t('article.search.none', { query: query.trim() })}
+                </p>
+              ) : (
+                <div role="group" aria-label={t('article.kind')} className="flex flex-wrap gap-1">
+                  {articleKinds.map((value) => (
+                    <button
+                      key={value}
+                      type="button"
+                      aria-pressed={value === kind}
+                      className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
+                        value === kind
+                          ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
+                          : 'text-gray-500 dark:text-gray-400'
+                      }`}
+                      onClick={(e) => {
+                        // Enter goes on with the last article, and the arrows go to the rows, unless the user came with Tab.
+                        if (!isControlChosenByKeyboard())
+                          e.currentTarget.closest<HTMLElement>('[data-scroll]')?.focus({ preventScroll: true })
+                        setKind(value)
+                        saveKind(value)
+                      }}
+                    >
+                      {t(`article.kinds.${value}`)}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
-            {isSearching ? (
-              <p role="status" className="px-2 py-1 text-[13px] text-gray-500 dark:text-gray-400">
-                {found.length > 0 ? t('article.search.found', { total: found.length }) : t('article.search.none', { query: query.trim() })}
-              </p>
-            ) : (
-              <div role="group" aria-label={t('article.kind')} className="mb-1 flex flex-wrap gap-1">
-                {articleKinds.map((value) => (
-                  <button
-                    key={value}
-                    type="button"
-                    aria-pressed={value === kind}
-                    className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
-                      value === kind
-                        ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
-                        : 'text-gray-500 dark:text-gray-400'
-                    }`}
-                    onClick={(e) => {
-                      // Enter goes on with the last article, and the arrows go to the rows, unless the user came with Tab.
-                      if (!isControlChosenByKeyboard())
-                        e.currentTarget.closest<HTMLElement>('[data-scroll]')?.focus({ preventScroll: true })
-                      setKind(value)
-                      saveKind(value)
-                    }}
-                  >
-                    {t(`article.kinds.${value}`)}
-                  </button>
-                ))}
-              </div>
-            )}
             {isSearching && found.length === 0 && (
               <p className="px-2 text-[13px] text-gray-500 dark:text-gray-400">{t('article.search.noneHint')}</p>
             )}

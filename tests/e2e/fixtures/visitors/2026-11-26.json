@@ -1,578 +1,365 @@
 {
- "nextWord": "investment",
- "localStorage": {
-  "currentChapter": "1",
-  "phoneticConfig": "{\"isOpen\":true,\"type\":\"us\"}",
-  "wordDictationConfig": "{\"isOpen\":false,\"type\":\"hideAll\",\"openBy\":\"auto\"}"
- },
- "databases": [
-  {
-   "name": "RecordDB",
-   "version": 30,
-   "stores": [
+  "nextWord": "investment",
+  "localStorage": {
+    "currentChapter": "1",
+    "phoneticConfig": "{\"isOpen\":true,\"type\":\"us\"}",
+    "wordDictationConfig": "{\"isOpen\":false,\"type\":\"hideAll\",\"openBy\":\"auto\"}"
+  },
+  "databases": [
     {
-     "name": "chapterRecords",
-     "keyPath": "id",
-     "autoIncrement": true,
-     "indexes": [
-      {
-       "name": "[dict+chapter]",
-       "keyPath": [
-        "dict",
-        "chapter"
-       ],
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "chapter",
-       "keyPath": "chapter",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "dict",
-       "keyPath": "dict",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "time",
-       "keyPath": "time",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "timeStamp",
-       "keyPath": "timeStamp",
-       "unique": false,
-       "multiEntry": false
-      }
-     ],
-     "rows": [
-      {
-       "dict": "cet4",
-       "chapter": 0,
-       "timeStamp": 1798168388,
-       "time": 12,
-       "correctCount": 145,
-       "wrongCount": 2,
-       "wordCount": 20,
-       "correctWordIndexes": [
-        0,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19
-       ],
-       "wordNumber": 20,
-       "wordRecordIds": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20
-       ],
-       "id": 1
-      }
-     ]
-    },
-    {
-     "name": "reviewRecords",
-     "keyPath": "id",
-     "autoIncrement": true,
-     "indexes": [
-      {
-       "name": "createTime",
-       "keyPath": "createTime",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "dict",
-       "keyPath": "dict",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "isFinished",
-       "keyPath": "isFinished",
-       "unique": false,
-       "multiEntry": false
-      }
-     ],
-     "rows": []
-    },
-    {
-     "name": "wordRecords",
-     "keyPath": "id",
-     "autoIncrement": true,
-     "indexes": [
-      {
-       "name": "[dict+chapter]",
-       "keyPath": [
-        "dict",
-        "chapter"
-       ],
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "chapter",
-       "keyPath": "chapter",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "dict",
-       "keyPath": "dict",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "timeStamp",
-       "keyPath": "timeStamp",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "word",
-       "keyPath": "word",
-       "unique": false,
-       "multiEntry": false
-      },
-      {
-       "name": "wrongCount",
-       "keyPath": "wrongCount",
-       "unique": false,
-       "multiEntry": false
-      }
-     ],
-     "rows": [
-      {
-       "word": "cancel",
-       "timeStamp": 1798168377,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        62,
-        55,
-        54,
-        64,
-        55
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 1
-      },
-      {
-       "word": "explosive",
-       "timeStamp": 1798168378,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        55,
-        60,
-        55,
-        54,
-        54,
-        60,
-        53,
-        53
-       ],
-       "wrongCount": 1,
-       "mistakes": {
-        "0": [
-         "z"
-        ]
-       },
-       "id": 2
-      },
-      {
-       "word": "numerous",
-       "timeStamp": 1798168379,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        53,
-        56,
-        53,
-        55,
-        55,
-        55,
-        53
-       ],
-       "wrongCount": 1,
-       "mistakes": {
-        "0": [
-         "z"
-        ]
-       },
-       "id": 3
-      },
-      {
-       "word": "govern",
-       "timeStamp": 1798168380,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        48,
-        50,
-        52,
-        56,
-        48
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 4
-      },
-      {
-       "word": "analyse",
-       "timeStamp": 1798168380,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        66,
-        54,
-        49,
-        61,
-        59,
-        58
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 5
-      },
-      {
-       "word": "discourage",
-       "timeStamp": 1798168381,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        64,
-        51,
-        50,
-        67,
-        56,
-        55,
-        57,
-        59,
-        55
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 6
-      },
-      {
-       "word": "resemble",
-       "timeStamp": 1798168381,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        54,
-        63,
-        54,
-        60,
-        55,
-        58,
-        68
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 7
-      },
-      {
-       "word": "remote",
-       "timeStamp": 1798168382,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        55,
-        61,
-        52,
-        65,
-        55
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 8
-      },
-      {
-       "word": "salary",
-       "timeStamp": 1798168382,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        46,
-        50,
-        66,
-        46,
-        56
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 9
-      },
-      {
-       "word": "pollution",
-       "timeStamp": 1798168383,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        73,
-        44,
-        46,
-        56,
-        60,
-        58,
-        55,
-        52
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 10
-      },
-      {
-       "word": "pretend",
-       "timeStamp": 1798168383,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        49,
-        67,
-        39,
-        57,
-        63,
-        54
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 11
-      },
-      {
-       "word": "kettle",
-       "timeStamp": 1798168384,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        51,
-        67,
-        46,
-        48,
-        55
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 12
-      },
-      {
-       "word": "wreck",
-       "timeStamp": 1798168384,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        48,
-        49,
-        52,
-        59
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 13
-      },
-      {
-       "word": "drunk",
-       "timeStamp": 1798168385,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        70,
-        61,
-        41,
-        58
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 14
-      },
-      {
-       "word": "calculate",
-       "timeStamp": 1798168385,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        48,
-        67,
-        48,
-        48,
-        73,
-        52,
-        55,
-        58
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 15
-      },
-      {
-       "word": "persistent",
-       "timeStamp": 1798168386,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        54,
-        64,
-        46,
-        53,
-        56,
-        57,
-        56,
-        66,
-        58
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 16
-      },
-      {
-       "word": "sake",
-       "timeStamp": 1798168386,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        60,
-        70,
-        41
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 17
-      },
-      {
-       "word": "conceal",
-       "timeStamp": 1798168387,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        68,
-        47,
-        65,
-        53,
-        67,
-        61
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 18
-      },
-      {
-       "word": "audience",
-       "timeStamp": 1798168387,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        73,
-        46,
-        47,
-        51,
-        65,
-        51,
-        59
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 19
-      },
-      {
-       "word": "meanwhile",
-       "timeStamp": 1798168388,
-       "dict": "cet4",
-       "chapter": 0,
-       "timing": [
-        63,
-        53,
-        49,
-        58,
-        54,
-        56,
-        64,
-        52
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 20
-      },
-      {
-       "word": "possess",
-       "timeStamp": 1798168393,
-       "dict": "cet4",
-       "chapter": 1,
-       "timing": [
-        57,
-        63,
-        60,
-        71,
-        54,
-        76
-       ],
-       "wrongCount": 1,
-       "mistakes": {
-        "0": [
-         "z"
-        ]
-       },
-       "id": 21
-      },
-      {
-       "word": "competent",
-       "timeStamp": 1798168394,
-       "dict": "cet4",
-       "chapter": 1,
-       "timing": [
-        53,
-        56,
-        63,
-        61,
-        57,
-        61,
-        73,
-        61
-       ],
-       "wrongCount": 0,
-       "mistakes": {},
-       "id": 22
-      }
-     ]
+      "name": "RecordDB",
+      "version": 30,
+      "stores": [
+        {
+          "name": "chapterRecords",
+          "keyPath": "id",
+          "autoIncrement": true,
+          "indexes": [
+            {
+              "name": "[dict+chapter]",
+              "keyPath": ["dict", "chapter"],
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "chapter",
+              "keyPath": "chapter",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "dict",
+              "keyPath": "dict",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "time",
+              "keyPath": "time",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "timeStamp",
+              "keyPath": "timeStamp",
+              "unique": false,
+              "multiEntry": false
+            }
+          ],
+          "rows": [
+            {
+              "dict": "cet4",
+              "chapter": 0,
+              "timeStamp": 1798168388,
+              "time": 12,
+              "correctCount": 145,
+              "wrongCount": 2,
+              "wordCount": 20,
+              "correctWordIndexes": [0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+              "wordNumber": 20,
+              "wordRecordIds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+              "id": 1
+            }
+          ]
+        },
+        {
+          "name": "reviewRecords",
+          "keyPath": "id",
+          "autoIncrement": true,
+          "indexes": [
+            {
+              "name": "createTime",
+              "keyPath": "createTime",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "dict",
+              "keyPath": "dict",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "isFinished",
+              "keyPath": "isFinished",
+              "unique": false,
+              "multiEntry": false
+            }
+          ],
+          "rows": []
+        },
+        {
+          "name": "wordRecords",
+          "keyPath": "id",
+          "autoIncrement": true,
+          "indexes": [
+            {
+              "name": "[dict+chapter]",
+              "keyPath": ["dict", "chapter"],
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "chapter",
+              "keyPath": "chapter",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "dict",
+              "keyPath": "dict",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "timeStamp",
+              "keyPath": "timeStamp",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "word",
+              "keyPath": "word",
+              "unique": false,
+              "multiEntry": false
+            },
+            {
+              "name": "wrongCount",
+              "keyPath": "wrongCount",
+              "unique": false,
+              "multiEntry": false
+            }
+          ],
+          "rows": [
+            {
+              "word": "cancel",
+              "timeStamp": 1798168377,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [62, 55, 54, 64, 55],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 1
+            },
+            {
+              "word": "explosive",
+              "timeStamp": 1798168378,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [55, 60, 55, 54, 54, 60, 53, 53],
+              "wrongCount": 1,
+              "mistakes": {
+                "0": ["z"]
+              },
+              "id": 2
+            },
+            {
+              "word": "numerous",
+              "timeStamp": 1798168379,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [53, 56, 53, 55, 55, 55, 53],
+              "wrongCount": 1,
+              "mistakes": {
+                "0": ["z"]
+              },
+              "id": 3
+            },
+            {
+              "word": "govern",
+              "timeStamp": 1798168380,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [48, 50, 52, 56, 48],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 4
+            },
+            {
+              "word": "analyse",
+              "timeStamp": 1798168380,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [66, 54, 49, 61, 59, 58],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 5
+            },
+            {
+              "word": "discourage",
+              "timeStamp": 1798168381,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [64, 51, 50, 67, 56, 55, 57, 59, 55],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 6
+            },
+            {
+              "word": "resemble",
+              "timeStamp": 1798168381,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [54, 63, 54, 60, 55, 58, 68],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 7
+            },
+            {
+              "word": "remote",
+              "timeStamp": 1798168382,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [55, 61, 52, 65, 55],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 8
+            },
+            {
+              "word": "salary",
+              "timeStamp": 1798168382,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [46, 50, 66, 46, 56],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 9
+            },
+            {
+              "word": "pollution",
+              "timeStamp": 1798168383,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [73, 44, 46, 56, 60, 58, 55, 52],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 10
+            },
+            {
+              "word": "pretend",
+              "timeStamp": 1798168383,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [49, 67, 39, 57, 63, 54],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 11
+            },
+            {
+              "word": "kettle",
+              "timeStamp": 1798168384,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [51, 67, 46, 48, 55],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 12
+            },
+            {
+              "word": "wreck",
+              "timeStamp": 1798168384,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [48, 49, 52, 59],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 13
+            },
+            {
+              "word": "drunk",
+              "timeStamp": 1798168385,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [70, 61, 41, 58],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 14
+            },
+            {
+              "word": "calculate",
+              "timeStamp": 1798168385,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [48, 67, 48, 48, 73, 52, 55, 58],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 15
+            },
+            {
+              "word": "persistent",
+              "timeStamp": 1798168386,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [54, 64, 46, 53, 56, 57, 56, 66, 58],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 16
+            },
+            {
+              "word": "sake",
+              "timeStamp": 1798168386,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [60, 70, 41],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 17
+            },
+            {
+              "word": "conceal",
+              "timeStamp": 1798168387,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [68, 47, 65, 53, 67, 61],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 18
+            },
+            {
+              "word": "audience",
+              "timeStamp": 1798168387,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [73, 46, 47, 51, 65, 51, 59],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 19
+            },
+            {
+              "word": "meanwhile",
+              "timeStamp": 1798168388,
+              "dict": "cet4",
+              "chapter": 0,
+              "timing": [63, 53, 49, 58, 54, 56, 64, 52],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 20
+            },
+            {
+              "word": "possess",
+              "timeStamp": 1798168393,
+              "dict": "cet4",
+              "chapter": 1,
+              "timing": [57, 63, 60, 71, 54, 76],
+              "wrongCount": 1,
+              "mistakes": {
+                "0": ["z"]
+              },
+              "id": 21
+            },
+            {
+              "word": "competent",
+              "timeStamp": 1798168394,
+              "dict": "cet4",
+              "chapter": 1,
+              "timing": [53, 56, 63, 61, 57, 61, 73, 61],
+              "wrongCount": 0,
+              "mistakes": {},
+              "id": 22
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

@@ -473,7 +473,11 @@ test.describe('the search', () => {
     await search(page).fill('  Mark   TWAIN ')
     await expect(rows(page)).toContainText(['工作和玩耍'])
     // The row says whose it is.
-    await expect(rows(page).first()).toContainText('Mark Twain')
+    await expect(rows(page).first()).toContainText('Mark Twain · 越难得到的东西，越想要')
+    // Chinese is typed without spaces.
+    await search(page).fill('王尔德童话')
+    await expect(rows(page)).toContainText(['自私的巨人', '快乐王子'])
+    await expect(rows(page)).toHaveCount(2)
     await search(page).fill('伊索寓言 简单')
     await expect(library(page).getByRole('status')).toHaveText(/^找到 \d+ 篇$/)
     await expect(rows(page).first()).toContainText('狐狸和葡萄')
@@ -508,27 +512,31 @@ test.describe('the search', () => {
     await expect(rows(page).first().getByRole('button')).toBeFocused()
     await page.keyboard.press('ArrowUp')
     await expect(search(page)).toBeFocused()
-    // Above the search is the box for a text.
-    await page.keyboard.press('ArrowUp')
-    await expect(box(page)).toBeFocused()
-    await search(page).focus()
     await page.keyboard.press('ArrowDown')
     await page.keyboard.press('Enter')
     await expect(current(page)).toBeVisible()
-    // Without a search, the arrows pass by it.
+    // Without a search, the box for a text is below the search, and the rows are below the box.
     await backToList(page)
     await search(page).fill('')
-    await box(page).focus()
+    await page.keyboard.press('ArrowDown')
+    await expect(box(page)).toBeFocused()
     await page.keyboard.press('ArrowDown')
     await expect(rows(page).first().getByRole('button')).toBeFocused()
     await page.keyboard.press('ArrowUp')
-    await expect(box(page)).toBeFocused()
+    await page.keyboard.press('ArrowUp')
+    await expect(search(page)).toBeFocused()
   })
 
   test('finds a pasted article by its name, and says when there is nothing', async ({ page }) => {
     await open(page)
     await startPasted(page)
     await backToList(page)
+    // The search hides what is above the library. It stays where the pointer is.
+    await expect(own(page).or(goOnCard(page)).first()).toBeVisible()
+    const top = (await search(page).boundingBox())?.y
+    await search(page).fill('s')
+    await expect(goOnCard(page)).toHaveCount(0)
+    expect((await search(page).boundingBox())?.y).toBe(top)
     await search(page).fill('sun came')
     // The results are one list, below the search.
     await expect(own(page)).toHaveCount(0)
@@ -549,7 +557,7 @@ test.describe('the search', () => {
     // Enter has nothing to open.
     await search(page).press('Enter')
     await expect(box(page)).toBeVisible()
-    await library(page).getByRole('button', { name: '清除搜索' }).click()
+    await page.getByRole('button', { name: '清除搜索' }).click()
     await expect(search(page)).toBeFocused()
     await expect(kinds(page)).toBeVisible()
     await expect(rows(page)).toHaveCount(readdirSync('public/article-texts').length)

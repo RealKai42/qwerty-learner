@@ -1,4 +1,4 @@
-import { articleAuthorNames } from '@/resources/articleAuthors'
+import { articleAuthorNames, articleWords } from '@/resources/articleAuthors'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 
@@ -11,36 +11,81 @@ const simplify = (text: string) =>
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()
 
-const isLatin = (text: string) => /^[a-z0-9 ]+$/.test(text)
+/** People type 简单的故事 as well as 简单故事, and 马克吐温 as well as 马克·吐温. */
+const toChinese = (text: string) => text.replace(/[ 的]/g, '')
 
-/** Chinese has no spaces, so people type 马克吐温 as well as 马克·吐温. */
-type Field = { text: string; compact: string; weight: number }
+type Field = { words: string[]; chinese: string; weight: number }
 const toField = (source: string, weight: number): Field => {
   const text = simplify(source)
-  return { text, compact: text.replace(/ /g, ''), weight }
+  return { words: text.split(' '), chinese: toChinese(text), weight }
 }
 
-/** A word of the query: Latin letters and Chinese are words of their own, as in 「python之禅」. */
-export function getSearchWords(query: string): string[] {
-  return simplify(query).match(/[a-z]+|[0-9]+|[^a-z0-9 ]+/g) ?? []
+type QueryWord = { text: string; kind: 'latin' | 'number' | 'chinese' }
+
+/** The words of the query: Latin letters, numbers and Chinese are words of their own, as in 「python之禅」 and `pep8`. */
+export function getSearchWords(query: string): QueryWord[] {
+  return (simplify(query).match(/[a-z]+|[0-9]+|[^a-z0-9 ]+/g) ?? []).flatMap((word): QueryWord[] => {
+    if (/[a-z]/.test(word)) return [{ text: word, kind: 'latin' }]
+    if (/[0-9]/.test(word)) return [{ text: word, kind: 'number' }]
+    const text = toChinese(word)
+    return text ? [{ text, kind: 'chinese' }] : []
+  })
 }
 
-/** An English word is found from its start, so that `art` does not find `heart`. Chinese is found anywhere. */
-function getWeight(fields: Field[], word: string): number {
+/** Shorter beginnings of English words find too much: `cl` is no search for the classics. */
+const MIN_BEGINNING = 3
+
+/**
+ * An English word is found from the start of a word, so that `art` does not find `heart`, and may go on into the
+ * next word, as `ohenry` does. A number is found as a whole: 18 is not the year 1894.
+ */
+function hasLatin(words: string[], { text, kind }: QueryWord): boolean {
+  return words.some((word, index) => {
+    if (word === text) return true
+    if (kind === 'number' || text.length < MIN_BEGINNING) return false
+    if (word.startsWith(text)) return true
+    return text.startsWith(word) && words.slice(index).join('').startsWith(text)
+  })
+}
+
+/** The best weight of a field that has the piece of Chinese. */
+function getChineseWeight(fields: Field[], piece: string): number {
   let best = 0
-  for (const { text, compact, weight } of fields) {
-    if (weight <= best) continue
-    const isFound = isLatin(word) ? ` ${text}`.includes(` ${word}`) : compact.includes(word)
-    if (isFound) best = weight
-  }
+  for (const { chinese, weight } of fields) if (weight > best && chinese.includes(piece)) best = weight
   return best
 }
 
+/** A piece of a Chinese word that is cut is at least this long. One character would be found almost everywhere. */
+const MIN_PIECE = 2
+/** A name that has the word in one piece comes before the articles that have its pieces in several places. */
+const CUT_PENALTY = 0.5
+
+/**
+ * Chinese has no spaces: 「王尔德童话」 is the author and the sort of text. When the fields do not have the word in
+ * one piece, it is cut where every piece is found. The weight is that of the weakest piece.
+ */
+function getCutWeight(fields: Field[], word: string): number {
+  const whole = getChineseWeight(fields, word)
+  if (whole > 0 || word.length < MIN_PIECE * 2) return whole
+  // best[i] is the weight of the best way to cut the first i characters.
+  const best = [Infinity, ...Array<number>(word.length).fill(0)]
+  for (let end = MIN_PIECE; end <= word.length; end++) {
+    for (let start = 0; start <= end - MIN_PIECE; start++) {
+      if (best[start] === 0) continue
+      const weight = getChineseWeight(fields, word.slice(start, end))
+      if (weight > 0) best[end] = Math.max(best[end], Math.min(best[start], weight))
+    }
+  }
+  return best[word.length] > 0 ? best[word.length] - CUT_PENALTY : 0
+}
+
 /** How well the fields fit the query. 0 if a word of the query is in none of them. */
-function getScore(fields: Field[], words: string[]): number {
+function getScore(fields: Field[], words: QueryWord[]): number {
   let score = 0
   for (const word of words) {
-    const weight = getWeight(fields, word)
+    let weight = 0
+    if (word.kind === 'chinese') weight = getCutWeight(fields, word.text)
+    else for (const field of fields) if (field.weight > weight && hasLatin(field.words, word)) weight = field.weight
     if (weight === 0) return 0
     score += weight
   }
@@ -48,27 +93,38 @@ function getScore(fields: Field[], words: string[]): number {
 }
 
 const KIND_NAMES: Record<LibraryArticle['kind'], string[]> = {
-  fable: ['寓言', 'fables'],
-  life: ['健康与生活', '生活', 'health life'],
-  classic: ['名著选段', '名著', '小说', 'classics'],
-  poem: ['诗', '诗歌', 'poems poetry'],
-  speech: ['演讲', '演说', 'speeches'],
-  tech: ['技术', '编程', '程序员', 'tech'],
-  story: ['故事', '童话', 'stories'],
+  fable: ['寓言', 'fable', 'fables'],
+  life: ['健康与生活', '生活', '健康', '习惯', 'health', 'life'],
+  classic: ['名著选段', '名著', '经典', '小说', '文学', 'classic', 'classics', 'novel'],
+  poem: ['诗', '诗歌', '英文诗', '英语诗', 'poem', 'poems', 'poetry'],
+  speech: ['演讲', '演说', 'speech', 'speeches'],
+  tech: ['技术', '编程', '程序员', '代码', '软件', 'tech', 'technology', 'programming'],
+  story: ['故事', '儿童', 'story', 'stories'],
 }
-const LEVEL_NAMES = { 1: ['简单', '容易', 'easy'], 2: ['中等', 'medium'], 3: ['较难', '难', 'hard'] }
+const LEVEL_NAMES = {
+  1: ['简单', '容易', '入门', '初级', 'easy'],
+  2: ['中等', '中级', 'medium'],
+  3: ['较难', '困难', '高级', '难', 'hard'],
+}
+/** Up to this many words, an article is short. */
+const SHORT = 150
+const LONG = 350
 
 const libraryFields = new Map(
-  libraryArticles.map(({ id, title, titleZh, about, author, kind, level, year }) => [
+  libraryArticles.map(({ id, title, titleZh, about, author, kind, level, year, wordCount }) => [
     id,
     [
       toField(titleZh, 5),
       toField(title, 5),
       toField(author, 4),
       ...(articleAuthorNames[author] ?? []).map((name) => toField(name, 4)),
+      ...(articleWords[id] ?? []).map((name) => toField(name, 4)),
       ...KIND_NAMES[kind].map((name) => toField(name, 3)),
       toField(about, 2),
       ...LEVEL_NAMES[level].map((name) => toField(name, 1)),
+      ...(wordCount <= SHORT ? ['短文', '短篇', '短', 'short'] : wordCount >= LONG ? ['长文', '长篇', '长', 'long'] : []).map((name) =>
+        toField(name, 1),
+      ),
       ...(year ? [toField(String(year), 1)] : []),
     ],
   ]),
