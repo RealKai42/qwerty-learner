@@ -343,11 +343,10 @@ test('the head of a table below what an AI says first is no word', () => {
     '```csv\n单词,释义\ncat,猫\ndog,狗\n```',
   ]
   for (const table of tables) {
-    for (const before of [remark, '好的，整理好了：\n']) {
+    for (const before of [remark, '好的，整理好了：\n', '好的,整理好了：\n', 'Sure, here is the list:\n\n', 'Sure! Here you go.\n']) {
       const { rows } = parseWordList(`${before}${table}\n\n需要我继续整理吗？`)
-      const inTable = rows.filter(({ isInTable }) => isInTable)
       expect(
-        inTable.filter(({ name }) => name).map(({ name, trans }) => [name, trans]),
+        rows.filter(({ name }) => name).map(({ name, trans }) => [name, trans]),
         before + table,
       ).toEqual([
         ['cat', '猫'],
