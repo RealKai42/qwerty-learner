@@ -1,0 +1,54 @@
+import { backupInfoAtom } from '@/store/backupInfoAtom'
+import { folderStateAtom, initFolderBackup, isFolderSupported, requestSave } from '@/utils/backup-folder'
+import { downloadBackupIfDue } from '@/utils/backup-folder/autoDownload'
+import { db } from '@/utils/db'
+import { knownWordsDB } from '@/utils/db/known-words'
+import { sentenceDB } from '@/utils/db/sentences'
+import { wordBookDB } from '@/utils/db/word-book'
+import { liveQuery } from 'dexie'
+import { useAtomValue } from 'jotai'
+import { useEffect } from 'react'
+
+/** After a chapter, the file follows soon. Other changes can wait, because they come one after the other. */
+const DELAY_AFTER_CHAPTER = 1500
+const DELAY_AFTER_OTHERS = 60_000
+
+/** Watches the records, and has them saved outside of the browser when the user has set that up. Shows nothing. */
+export default function AutoSaveWatcher() {
+  const isFolderOn = useAtomValue(folderStateAtom).status !== 'off'
+  const isDownloadOn = !!useAtomValue(backupInfoAtom).isAutoDownload && !isFolderSupported()
+
+  useEffect(() => {
+    initFolderBackup()
+  }, [])
+
+  useEffect(() => {
+    if (!isFolderOn && !isDownloadOn) return
+    let last: { chapters: number; others: string } | undefined
+    const subscription = liveQuery(async () => {
+      const [chapters, ...others] = await Promise.all([
+        db.chapterRecords.count(),
+        db.wordRecords.count(),
+        db.reviewRecords.count(),
+        sentenceDB.records.count().catch(() => 0),
+        wordBookDB.words.count().catch(() => 0),
+        knownWordsDB.words.count().catch(() => 0),
+      ])
+      return { chapters, others: others.join(',') }
+    }).subscribe({
+      next: (current) => {
+        const isChapterNew = last !== undefined && current.chapters !== last.chapters
+        const isOtherNew = last !== undefined && current.others !== last.others
+        last = current
+        if (!isChapterNew && !isOtherNew) return
+        if (isFolderOn) requestSave(isChapterNew ? DELAY_AFTER_CHAPTER : DELAY_AFTER_OTHERS)
+        // Not in the middle of a word: the browser may ask about the download.
+        else if (isChapterNew) downloadBackupIfDue()
+      },
+      error: (error) => console.error('Failed to watch the records:', error),
+    })
+    return () => subscription.unsubscribe()
+  }, [isFolderOn, isDownloadOn])
+
+  return null
+}

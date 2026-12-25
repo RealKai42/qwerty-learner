@@ -123,6 +123,27 @@ function placeRows(rows: Row[], timeOf: (row: Row) => number, { ids, times }: Cu
   return placed
 }
 
+/**
+ * The finished words of several backups as one list, to count them. A record that is in two of them counts once, and
+ * two records with the same content in one of them count twice.
+ */
+export function uniteWordRecords(lists: Row[][]): Row[] {
+  const counts = new Map<string, number>()
+  const united: Row[] = []
+  lists.forEach((rows) => {
+    const seen = new Map<string, number>()
+    rows.forEach((row) => {
+      const key = getKey('wordRecords', row)
+      const count = (seen.get(key) ?? 0) + 1
+      seen.set(key, count)
+      if (count <= (counts.get(key) ?? 0)) return
+      counts.set(key, count)
+      united.push(row)
+    })
+  })
+  return united
+}
+
 export type RecordCounts = { current: number; backup: number; added: number }
 
 /** How many records of finished words a merge would bring. */

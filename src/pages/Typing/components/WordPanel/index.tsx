@@ -8,6 +8,7 @@ import Example from './components/Example'
 import KeyboardNotice from './components/KeyboardNotice'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
+import RestoreHint from '@/components/BackupFolder/RestoreHint'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { useFadeOnChange } from '@/components/ui/motion'
@@ -241,6 +242,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           <>
             {!isWaitingForKeyboard && <ReviewNote className="px-6 text-center" />}
             {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
+            {!isTyping && !hasStarted && !isWaitingForKeyboard && <RestoreHint />}
           </>
         )}
         <div role="status" className="z-20">

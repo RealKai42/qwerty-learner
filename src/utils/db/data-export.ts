@@ -4,7 +4,7 @@ import { readRows } from './backup-rows'
 import { countRecords } from './count'
 import { knownWordsDB } from './known-words'
 import type { BackupRecords, RecordCounts } from './merge-records'
-import { countNewRecords, mergeRecords, removeRecords, toNewIds } from './merge-records'
+import { countNewRecords, mergeRecords, removeRecords, toNewIds, uniteWordRecords } from './merge-records'
 import type { IWordBookEntry } from './record'
 import type { ISentenceRecord } from './sentences'
 import { addMissingSentences, findMissingSentences, parseSentences, readAllSentences, removeSentences } from './sentences'
@@ -51,6 +51,20 @@ async function readPlaces() {
   }
 }
 
+/**
+ * Everything that is not in the database of the records. It travels as extra fields of the backup, which older
+ * versions ignore.
+ */
+export async function readBackupExtras() {
+  const [wordBook, knownWords, sentences, places] = await Promise.all([
+    wordBookDB.words.toArray(),
+    knownWordsDB.words.toArray(),
+    readAllSentences(),
+    readPlaces(),
+  ])
+  return { wordBook, knownWords, sentences, ...places, settings: readSettings(), exportedAt: Date.now() }
+}
+
 export async function exportDatabase(callback: (exportProgress: ExportProgress) => boolean) {
   const [pako, { saveAs }] = await Promise.all([import('pako'), import('file-saver'), loadExportImport()])
 
@@ -61,28 +75,13 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   })
   const [backupCount, wordCount, chapterCount] = await Promise.all([countRecords(), db.wordRecords.count(), db.chapterRecords.count()])
 
-  // Everything that is not in the database of the records travels as extra fields, which older versions ignore.
-  const [wordBook, knownWords, sentences, places] = await Promise.all([
-    wordBookDB.words.toArray(),
-    knownWordsDB.words.toArray(),
-    readAllSentences(),
-    readPlaces(),
-  ])
-  const exportedAt = Date.now()
-  const json = JSON.stringify({
-    ...JSON.parse(await blob.text()),
-    wordBook,
-    knownWords,
-    sentences,
-    ...places,
-    settings: readSettings(),
-    exportedAt,
-  })
+  const extras = await readBackupExtras()
+  const json = JSON.stringify({ ...JSON.parse(await blob.text()), ...extras })
   const compressed = pako.gzip(json)
   const compressedBlob = new Blob([compressed])
   const currentDate = getCurrentDate()
   saveAs(compressedBlob, `Qwerty-Learner-User-Data-${currentDate}.gz`)
-  getDefaultStore().set(backupInfoAtom, { backupAt: exportedAt, backupCount })
+  getDefaultStore().set(backupInfoAtom, { backupAt: extras.exportedAt, backupCount })
   recordDataAction({ type: 'export', size: compressedBlob.size, wordCount, chapterCount })
 }
 
@@ -248,5 +247,51 @@ export async function mergeBackup(
   } catch (error) {
     await undo()
     throw error
+  }
+}
+
+/** The oldest first, so that the places and settings of the newest one win. */
+const byAge = (backups: Backup[]) => [...backups].sort((a, b) => (a.exportedAt ?? 0) - (b.exportedAt ?? 0))
+
+/** What several backups would bring together. */
+export async function previewBackups(backups: Backup[]): Promise<MergePreview> {
+  if (backups.length === 1) return previewMerge(backups[0])
+  const wordRecords = uniteWordRecords(backups.map(({ records }) => records.wordRecords))
+  return previewMerge({
+    ...backups[0],
+    records: { wordRecords, chapterRecords: [], reviewRecords: [] },
+    wordBook: backups.flatMap(({ wordBook }) => wordBook),
+    knownWords: backups.flatMap(({ knownWords }) => knownWords),
+    sentences: Array.from(new Map(backups.flatMap(({ sentences }) => sentences).map((sentence) => [sentence.id, sentence])).values()),
+  })
+}
+
+/** Merges one backup after the other. When one of them fails, all of them are taken back. */
+export async function mergeBackups(
+  backups: Backup[],
+  { isTakingState, onProgress }: { isTakingState: boolean; onProgress: (progress: number) => void },
+): Promise<MergeResult> {
+  const sorted = byAge(backups)
+  const results: MergeResult[] = []
+  const undo = async () => {
+    for (const result of [...results].reverse()) await result.undo?.()
+  }
+  try {
+    for (const [index, backup] of Array.from(sorted.entries())) {
+      results.push(
+        await mergeBackup(backup, {
+          isTakingState: isTakingState && index === sorted.length - 1,
+          onProgress: (progress) => onProgress((index + progress) / sorted.length),
+        }),
+      )
+    }
+  } catch (error) {
+    await undo()
+    throw error
+  }
+  return {
+    addedCount: results.reduce((sum, { addedCount }) => sum + addedCount, 0),
+    addedSentenceCount: results.reduce((sum, { addedSentenceCount }) => sum + addedSentenceCount, 0),
+    undo: results.some((result) => result.undo) ? undo : undefined,
   }
 }
