@@ -3,6 +3,11 @@ export function isKanji(ch: string) {
   return (ch >= '\u4e00' && ch <= '\u9fcf') || (ch >= '\uf900' && ch <= '\ufaff') || (ch >= '\u3400' && ch <= '\u4dbf')
 }
 
+/** Returns how a Japanese word is written, without the readings of its characters: "女(おんな)の子(こ)" is 女の子. */
+export function withoutReadings(notation: string): string {
+  return notation.replace(/[(（][\u3040-\u30ff\s・/~～〜]*(?:[)）]|$)/g, '').trim()
+}
+
 /**
  * Returns the reading of a notation, such as "スカート" or "金曜日(きんようび)".
  * Only the first of several spellings is read. Returns '' when some part has no reading.

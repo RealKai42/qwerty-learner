@@ -735,7 +735,30 @@
       }
     ],
     "save": "保存",
-    "button": "分享你的成绩给朋友"
+    "button": "分享你的成绩给朋友",
+    "title": "分享成绩",
+    "copy": "复制图片",
+    "copied": "已复制",
+    "copyFailed": "没复制成，请保存图片",
+    "otherPicture": "换一张插画",
+    "dark": "深色",
+    "style": "样式",
+    "styles": {
+      "number": "大数字",
+      "idiom": "成语",
+      "days": "打卡",
+      "words": "单词",
+      "quote": "引文"
+    },
+    "picture": "分享图：{{name}}，{{wpm}} WPM，正确率 {{accuracy}}%，用时 {{time}}",
+    "failed": "图片没画出来，请关掉再试一次",
+    "otherFailed": "这张插画没加载出来，请再换一张",
+    "card": {
+      "streak": "连续 {{total}} 天",
+      "day": "第 {{total}} 天",
+      "article": "文章",
+      "sentences": "例句 {{total}} 句"
+    }
   },
   "speed": {
     "time": "时间",
