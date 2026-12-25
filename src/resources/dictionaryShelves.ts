@@ -433,6 +433,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           'kaoyan',
           'kaoyan-outline',
           'kaoyan-exam-words',
+          'kaoyan-phrases',
+          'kaoyan-rare-senses',
           '926',
           'dancimimi_1',
           'dancimimi_2',
@@ -643,6 +645,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'IELTSKingLu807',
           'IELTSXDF7000',
           'IELTS-oral-900',
+          'ielts-phrases',
           {
             name: '雅思 real 词汇',
             note: '按考过的次数分',

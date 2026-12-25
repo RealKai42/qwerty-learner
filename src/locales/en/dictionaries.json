@@ -2079,6 +2079,18 @@
     "word-book": {
       "name": "Saved words",
       "description": "Words you saved"
+    },
+    "kaoyan-phrases": {
+      "name": "Kaoyan phrases",
+      "description": "Common phrases and collocations in the Kaoyan exam, in alphabetical order"
+    },
+    "kaoyan-rare-senses": {
+      "name": "Kaoyan lesser-known senses",
+      "description": "Common words with the lesser-known senses that the Kaoyan exam tests"
+    },
+    "ielts-phrases": {
+      "name": "IELTS phrases",
+      "description": "Common phrases and collocations for all four parts of IELTS, in alphabetical order"
     }
   },
   "shelves": {
