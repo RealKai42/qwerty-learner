@@ -35,10 +35,3 @@ export function withValidKeys<T extends { keys?: unknown }>(record: T): T {
   delete rest.keys
   return rest
 }
-
-/** The copy in the storage is for the result. The keys would fill it much sooner. */
-export function withoutKeys<T extends { keys?: unknown }>(record: T): T {
-  const rest = { ...record }
-  delete rest.keys
-  return rest
-}

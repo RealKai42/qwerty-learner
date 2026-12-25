@@ -870,3 +870,34 @@ test.describe('words, sentences and articles together', () => {
     })
   })
 })
+
+test('what is really typed in a sentence and in an article shows up here', async ({ page }) => {
+  await page.goto('/sentences')
+  const current = page.locator('[data-testid="sentence"][aria-current]')
+  await expect(current).toBeVisible()
+  const first = (await current.locator('p[lang="en"]').textContent())?.trim() ?? ''
+  const [, second = ''] = first.split(' ')
+  // One wrong key in the second word.
+  await page.keyboard.type(`${first.split(' ')[0]} ${second[0]}${second[1] === 'q' ? 'z' : 'q'}`)
+  // The word starts over.
+  await expect(current.locator('[data-state="right"]')).toHaveCount(first.split(' ')[0].replace(/[^a-z]/gi, '').length)
+  await page.keyboard.type(`${first.split(' ').slice(1).join(' ')} `)
+
+  await page.goto('/articles')
+  await page.getByRole('region', { name: '文章库' }).getByRole('listitem').filter({ hasText: '狐狸和葡萄' }).getByRole('button').click()
+  await expect(current).toBeVisible()
+  const line = (await current.locator('p[lang="en"]').textContent()) ?? ''
+  await page.keyboard.type(`${line} `)
+
+  await page.getByRole('link', { name: '查看数据统计' }).click()
+  await expect(group(page, 'sentences').getByRole('heading', { name: '练过 1 句' })).toBeVisible()
+  await expect(group(page, 'sentences')).toContainText('1句次')
+  await expect(group(page, 'sentences').locator('li[data-tip]')).toHaveText([second.replace(/[^a-z]/gi, '')])
+  await expect(group(page, 'articles').getByRole('heading', { name: '打过 1 篇文章' })).toBeVisible()
+  await expect(group(page, 'articles')).toContainText('这一遍打到 13%')
+  await expect(group(page, 'practice').getByRole('status')).toContainText('1 句，文章 1 句')
+  await expect(group(page, 'practice').getByRole('status').getByRole('listitem')).toHaveText([second.replace(/[^a-z]/gi, '')])
+  // Too few keys for the keyboard, and no words at all.
+  await expect(group(page, 'keyboard')).toHaveCount(0)
+  await expect(group(page, 'words')).toHaveCount(0)
+})

@@ -872,7 +872,7 @@ test.describe('records', () => {
     await expect.poll(() => readKeys(page)).toEqual(expected)
   })
 
-  test('the copy for a failed write has no keys, so that the storage does not fill up', async ({ page }) => {
+  test('a record that is saved on the next visit, or twice, keeps its keys', async ({ page }) => {
     await open(page)
     await page.evaluate(() => {
       IDBObjectStore.prototype.put = () => {
@@ -881,9 +881,15 @@ test.describe('records', () => {
     })
     await type(page, FIRST)
     await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('unsavedSentences') ?? '[]').length)).toBe(1)
-    const [copy] = await page.evaluate(() => JSON.parse(localStorage.getItem('unsavedSentences') ?? '[]'))
-    expect(copy).toMatchObject({ word: 'cancel', wrongCount: 0, mistakes: [] })
-    expect(copy.keys).toBeUndefined()
+    await page.reload()
+    await expect.poll(() => readKeys(page)).toEqual(keysOf(FIRST_WORDS))
+
+    // The page closes after the database has the record, and before the copy is gone. The copy is saved once more.
+    const [record] = await readRecords(page)
+    await page.evaluate((record) => localStorage.setItem('unsavedSentences', JSON.stringify([record])), record)
+    await page.reload()
+    await expect.poll(() => page.evaluate(() => localStorage.getItem('unsavedSentences'))).toBeNull()
+    expect(await readRecords(page)).toEqual([record])
   })
 
   test('a refresh keeps the place and the mistakes of the current sentence', async ({ page }) => {

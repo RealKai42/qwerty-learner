@@ -1,7 +1,7 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
 import type { SentenceMistake, SentenceMode, WordKeys } from './sentences'
-import { isMistakeList, isSentenceMode, withValidKeys, withoutKeys } from './sentences'
+import { isMistakeList, isSentenceMode, withValidKeys } from './sentences'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -154,9 +154,7 @@ const readUnsavedCopy = (): Change[] => {
 function updateUnsavedCopy({ added = [], removed = [] }: { added?: Change[]; removed?: Change[] }) {
   try {
     const others = readUnsavedCopy().filter((change) => ![...added, ...removed].some((other) => isSameRow(change, other)))
-    const rows = [...others, ...added].flatMap(({ table, row }) =>
-      row && table === 'records' ? withoutKeys(row) : row && table === 'progress' ? row : [],
-    )
+    const rows = [...others, ...added].flatMap(({ table, row }) => (row && (table === 'records' || table === 'progress') ? row : []))
     if (rows.length > 0) localStorage.setItem(UNSAVED_KEY, JSON.stringify(rows))
     else localStorage.removeItem(UNSAVED_KEY)
   } catch {

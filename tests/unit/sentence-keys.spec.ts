@@ -1,4 +1,4 @@
-import { withValidKeys, withoutKeys } from '@/utils/db/word-keys'
+import { withValidKeys } from '@/utils/db/word-keys'
 import { expect, test } from '@playwright/test'
 
 const record = {
@@ -43,11 +43,4 @@ test('broken keys are left out, and the record stays', () => {
   broken.forEach((keys) => {
     expect(withValidKeys({ ...record, keys }), JSON.stringify(keys)).toEqual(record)
   })
-})
-
-test('the copy for the storage has no keys, and the record itself is not changed', () => {
-  const withKeys = { ...record, keys }
-  expect(withoutKeys(withKeys)).toEqual(record)
-  expect(withKeys.keys).toBe(keys)
-  expect(withoutKeys(record)).toEqual(record)
 })

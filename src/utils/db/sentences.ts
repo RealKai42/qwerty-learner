@@ -1,12 +1,12 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
 import type { WordKeys } from './word-keys'
-import { withValidKeys, withoutKeys } from './word-keys'
+import { withValidKeys } from './word-keys'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
 export type { WordKeys }
-export { withValidKeys, withoutKeys }
+export { withValidKeys }
 
 /** How much of the sentence is in view: all of it, all but the words to remember, only the translation, or nothing. */
 export type SentenceMode = 'copy' | 'cloze' | 'translation' | 'dictation'
@@ -92,7 +92,7 @@ function readUnsaved(): ISentenceRecord[] {
 function updateUnsavedCopy({ added = [], removed = [] }: { added?: ISentenceRecord[]; removed?: ISentenceRecord[] }) {
   const ids = new Set([...added, ...removed].map(({ id }) => id))
   try {
-    const records = [...readUnsaved().filter(({ id }) => !ids.has(id)), ...added.map(withoutKeys)]
+    const records = [...readUnsaved().filter(({ id }) => !ids.has(id)), ...added]
     if (records.length > 0) localStorage.setItem(UNSAVED_KEY, JSON.stringify(records))
     else localStorage.removeItem(UNSAVED_KEY)
   } catch {
