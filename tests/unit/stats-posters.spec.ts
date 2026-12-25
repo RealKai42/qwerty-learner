@@ -333,12 +333,20 @@ test('each book has its title from top to bottom, and one without a title is onl
   expect(columns.map(({ text }) => text).join('')).toBe(name)
   expect(new Set(columns.map(({ x }) => x)).size).toBe(2)
   expect(columns[0].x).toBeGreaterThan(columns[columns.length - 1].x)
-  expect(Math.min(...columns.map(({ font }) => font.size))).toBeGreaterThanOrEqual(8)
+  expect(Math.min(...columns.map(({ font }) => font.size))).toBeGreaterThanOrEqual(7.5)
 
-  const [marked] = layout(books(20, () => '《三字经》开头')).ops.filter((op) => op.type === 'group')
-  const ofMarked = flat([marked]).filter((op): op is TextOp => op.type === 'text')
-  // The mark stays below the title that it ends.
-  expect(ofMarked.find(({ text }) => text === '︾')?.x).toBe(ofMarked[0].x)
+  // A mark stays with the words that it ends, and an English word is in one piece.
+  for (const [name, first] of [
+    ['《三字经》开头', '︽三字经︾'],
+    ['我是无名之辈！你是谁？', '我是无名之辈！'],
+    ['Python 之禅', 'Python'],
+  ]) {
+    // A thin book has no room for two columns, so this is a thick one.
+    const [, , book] = layout(books(20, () => name)).ops.filter((op) => op.type === 'group')
+    const ofBook = flat([book]).filter((op): op is TextOp => op.type === 'text')
+    const inFirst = ofBook.filter(({ x }) => x === ofBook[0].x).map(({ text }) => text)
+    expect(inFirst.join('')).toBe(first)
+  }
 
   // Marks stand sideways, and a title that is too long says so.
   const long = flat(layout(books(20, () => '《一个名字特别特别长的英文文章的中文标题》以及它的第二部分')).ops)

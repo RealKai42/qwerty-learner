@@ -382,14 +382,15 @@ function layoutBookTitle(name: string, width: number, height: number, color: str
     return [{ type: 'group', x: width / 2, y: top - height, angle: Math.PI / 2, ops: [label(shown, 0, font.size * 0.35, font, color)] }]
   }
   const letters = Array.from(name).filter((letter) => letter !== ' ')
-  // The two columns are of about the same length, and the second one does not start with a mark that ends something.
-  const middle = Math.ceil(letters.length / 2)
-  const half = CLOSING.includes(letters[middle]) ? middle + 1 : middle
+  // The two columns are of about the same length. The second one does not start inside an English word, or with a mark that ends something.
+  let half = Math.ceil(letters.length / 2)
+  while (/^[a-z]{2}$/i.test(letters.slice(half - 1, half + 1).join(''))) half++
+  if (CLOSING.includes(letters[half])) half++
   const oneColumn = Math.min(15, width * 0.52, room / letters.length / LINE)
   const twoColumns = Math.min(11, width * 0.42, room / half / LINE)
   // A long title is easier to read in two columns than in tiny letters. Chinese ones go from right to left.
   const columns = oneColumn < 9.5 && twoColumns > oneColumn ? 2 : 1
-  const size = Math.max(8, columns === 2 ? twoColumns : oneColumn)
+  const size = Math.max(7.5, columns === 2 ? twoColumns : oneColumn)
   const inColumn = Math.floor(room / (size * LINE) + 0.01)
   const count = inColumn * columns
   const shown = letters.length > count ? [...letters.slice(0, count - 1), '…'] : letters
