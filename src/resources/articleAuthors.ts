@@ -52,6 +52,7 @@ export const articleAuthorNames: Record<string, string[]> = {
 
 /** By the id of the article: the book it is from, where its name does not say so, and the sort of text. */
 export const articleWords: Record<string, string[]> = {
+  wolf: ['wolf', 'The Boy Who Cried Wolf', '放羊的孩子', '牧童'],
   invalid: ['随笔', '幽默'],
   idling: ['懒人闲思录', '随笔', '幽默'],
   miracle: ['随笔'],

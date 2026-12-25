@@ -116,7 +116,7 @@ const SHORT = 150
 const LONG = 350
 
 const libraryFields = new Map(
-  libraryArticles.map(({ id, title, titleZh, about, author, kind, level, year, wordCount }) => [
+  libraryArticles.map(({ id, title, titleZh, about, author, kind, level, year, wordCount, license }) => [
     id,
     [
       toField(titleZh, 5),
@@ -131,6 +131,8 @@ const libraryFields = new Map(
         toField(name, 1),
       ),
       ...(year ? [toField(String(year), 1)] : []),
+      // The page of the article shows it.
+      ...(license ? [toField(license, 1)] : []),
     ],
   ]),
 )

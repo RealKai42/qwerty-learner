@@ -46,6 +46,9 @@ test('a book is found by its name, and finds only what is from it', () => {
   expect(find('瓦尔登湖')).toEqual(['walden'])
   expect(find('论自助')).toEqual(['trust'])
   expect(find('夏洛克')).toEqual(['sherlock'])
+  // The English name of 狼来了 has no wolf.
+  expect(find('wolf')).toEqual(['wolf'])
+  expect(find('mit')).toEqual(libraryArticles.filter(({ license }) => license === 'MIT').map(({ id }) => id))
   for (const [id, words] of Object.entries(articleWords)) for (const word of words) expect(find(word), word).toContain(id)
 })
 
