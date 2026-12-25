@@ -2,7 +2,7 @@ import KeepsakeCard from './KeepsakeCard'
 import PayOnPhone from './PayOnPhone'
 import ReasonPicture from './ReasonPicture'
 import type { Amount } from './amounts'
-import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, isSpecialAmount } from './amounts'
+import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, SERVER_COST_PER_DAY, isSpecialAmount, toServerDays } from './amounts'
 import { townArt, townNight } from './art/dialog.js'
 import { drawKeepsake, toDataUrl, toPng } from './art/picture'
 import { pickWords } from './art/words.js'
@@ -205,7 +205,10 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   const practicedTexts = stats.words > 0 ? 'donate.scenes.words' : 'donate.scenes.sentences'
   const manualTexts = stats.words + stats.sentences > 0 ? practicedTexts : emptyTexts
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
-  const amountText = t(`donate.amounts.${amount}`)
+  const amountText =
+    amount === 'custom'
+      ? t('donate.amounts.custom', { perDay: SERVER_COST_PER_DAY })
+      : t(isSpecialAmount(amount) ? 'donate.amounts.special' : 'donate.amounts.standard', { amount, days: toServerDays(amount) })
   const values = scene?.values ?? { words: stats.words, sentences: stats.sentences, days: stats.practiceDays }
 
   return (

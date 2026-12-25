@@ -119,12 +119,9 @@
     "custom": "Any",
     "changeAmount": "Change",
     "amounts": {
-      "6": "¥6, a small lamp",
-      "12": "¥12, a lit window",
-      "36": "¥36, a lit house",
-      "50": "¥50, a lighthouse and a special picture",
-      "66": "¥66, a lighthouse and a special picture",
-      "custom": "Enter the amount when you pay"
+      "standard": "¥{{amount}}, {{days}} more server days",
+      "special": "¥{{amount}}, {{days}} more server days, special picture",
+      "custom": "Enter the amount when you pay. ¥{{perDay}} runs the server for a day"
     },
     "scan": "Scan to pay {{amount}}",
     "scanCustom": "Scan with your phone. {{amount}}",
