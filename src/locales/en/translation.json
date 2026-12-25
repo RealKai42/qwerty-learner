@@ -162,15 +162,7 @@
     "loading": "Reading your practice records…",
     "loadFailedDetail": "Refresh the page to try again.",
     "seconds": "{{value}} s",
-    "weekdays": [
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat",
-      "Sun"
-    ],
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
     "groups": {
       "words": "Words",
       "practice": "Practice",
@@ -212,22 +204,8 @@
     "recall": {
       "title": "After {{gap}}, {{share}} are still right",
       "note": "How often a word was right at once after some days without it, typed by sight or from memory.",
-      "gaps": [
-        "1 day",
-        "2 to 3 days",
-        "4 to 7 days",
-        "8 to 15 days",
-        "16 to 30 days",
-        "over a month"
-      ],
-      "shortGaps": [
-        "1 d",
-        "2–3 d",
-        "4–7 d",
-        "8–15 d",
-        "16–30 d",
-        "30+ d"
-      ],
+      "gaps": ["1 day", "2 to 3 days", "4 to 7 days", "8 to 15 days", "16 to 30 days", "over a month"],
+      "shortGaps": ["1 d", "2–3 d", "4–7 d", "8–15 d", "16–30 d", "30+ d"],
       "tip": "After {{gap}}\n{{share}} of {{total}} were right at once"
     },
     "chapters": {
@@ -298,16 +276,7 @@
       "0": "Left ",
       "1": "Right "
     },
-    "fingers": [
-      "pinky",
-      "ring",
-      "middle",
-      "index",
-      "index",
-      "middle",
-      "ring",
-      "pinky"
-    ],
+    "fingers": ["pinky", "ring", "middle", "index", "index", "middle", "ring", "pinky"],
     "keys": {
       "mode": "What the keyboard shows",
       "missRate": "Mistakes",
