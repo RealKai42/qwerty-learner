@@ -191,6 +191,7 @@ export default function SentencePage() {
               title={[getDictionaryName(dictionary), group !== undefined && t('sentence.group', { number: group + 1 })]
                 .filter(Boolean)
                 .join(' · ')}
+              dictionaryName={getDictionaryName(dictionary)}
               dueTomorrow={shownResult.dueTomorrow}
               hasMore={hasMore}
               isBackToEarlier={hasMore && nextGroup < state.group}

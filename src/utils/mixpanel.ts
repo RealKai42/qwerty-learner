@@ -33,9 +33,10 @@ export function recordOpenInfoPanelAction(type: InfoPanelType, location: openInf
   mixpanel.track('openInfoPanel', props)
 }
 
-export type shareType = 'open' | 'download'
-export function recordShareAction(type: shareType) {
-  mixpanel.track('share', { type })
+export type shareType = 'open' | 'download' | 'copy'
+/** `style` is which of the share pictures was saved or copied. */
+export function recordShareAction(type: shareType, style?: string) {
+  mixpanel.track('share', style ? { type, style } : { type })
 }
 
 export type analysisType = 'open'
