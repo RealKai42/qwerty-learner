@@ -1132,8 +1132,6 @@
     "others": "Other articles",
     "back": "Back to the articles",
     "restart": "Start over",
-    "editText": "Edit the text",
-    "rename": "Rename",
     "delete": "Delete",
     "more": "More for {{name}}",
     "name": "Name of the article",
@@ -1148,17 +1146,14 @@
     "stuck": "Held up by",
     "nextPart": "Next part",
     "box": {
-      "label": "English text",
-      "placeholder": "Press {{key}} to paste your own English and start typing",
-      "start": "Start",
-      "empty": "There is no text yet.",
-      "nothing": "There is no English to type in it. Chinese, links and emoji are left out."
+      "nothing": "There is no English to type. Chinese, links and emoji cannot be typed, so they were removed."
     },
     "edit": {
-      "title": "Edit the text",
-      "detail": "Each row is a sentence. You go on where you were.",
-      "save": "Save and go on",
-      "cancel": "Cancel"
+      "title": "Edit article",
+      "save": "Save",
+      "menu": "Edit",
+      "resumed": "Your unsaved changes are back.",
+      "discard": "Discard them"
     },
     "exercise": {
       "untyped": "Sentences you left out",
@@ -1168,14 +1163,14 @@
       "title": "Article settings",
       "translation": "Show the Chinese",
       "translationDetail": "Every article of the library has it",
-      "noTranslation": "Pasted articles have no Chinese"
+      "noTranslation": "This text has no Chinese"
     },
     "removed": {
       "chinese": "Chinese",
       "links": "links ({{total}})",
       "times": "times ({{total}})",
       "bullets": "list marks ({{total}})",
-      "footnotes": "note numbers ({{total}})",
+      "footnotes": "notes ({{total}})",
       "emoji": "emoji ({{total}})",
       "symbols": "symbols without a key ({{total}})"
     },
@@ -1183,12 +1178,10 @@
       "resumed": "Going on at sentence {{number}}.",
       "pastedBeforeAt": "You have pasted this before. Going on at sentence {{number}}.",
       "pastedBefore": "You have pasted this before.",
-      "pasted": "{{words}} words in {{sentences}} sentences.",
       "removed": "Left out: {{list}}.",
       "code": "This looks like code. Each row is a sentence, and you can leave out the symbols.",
       "cut": "The text is too long. Only the first 50,000 words or so are here.",
-      "discard": "Don't type this",
-      "unsavedEdit": "Your changes were not saved.",
+      "unsavedEdit": "Your changes are not saved. They will be here when you edit again.",
       "editAgain": "Go on editing"
     },
     "result": {
@@ -1222,9 +1215,37 @@
       "clear": "Clear the search",
       "found": "{{total}} found",
       "none": "Nothing found for \"{{query}}\"",
-      "noneHint": "Try another word, or paste the English that you want to type into the box above.",
+      "noneHint": "Try another word, or paste your own English.",
       "results": "Results"
     },
-    "aiEnglish": "The English is translated by AI"
+    "aiEnglish": "The English is translated by AI",
+    "paste": {
+      "open": "Paste your own English",
+      "title": "Paste your own English",
+      "text": "English",
+      "start": "Start",
+      "goOn": "Go on",
+      "placeholder": "Press {{key}} to paste, or type some English.",
+      "detail": "Chinese, links, numbers of rows and extra line breaks are removed.",
+      "views": {
+        "text": "Cleaned",
+        "original": "Original"
+      },
+      "canEdit": "Click the text to edit",
+      "size": "{{words}} words, {{sentences}} sentences",
+      "parts": "{{total}} parts",
+      "comma": ", ",
+      "clutter": "{{total}} rows look like menus, buttons or tables. They are in grey.",
+      "showClutter": "Show",
+      "removeClutter": "Remove",
+      "clutterRemoved": "{{total}} rows were removed.",
+      "replaced": "The new text has taken its place.",
+      "originalCut": "The original is long. Only its start is shown here.",
+      "draft": "Not started, {{words}} words",
+      "discard": "Delete the draft",
+      "discarded": "The draft was deleted.",
+      "draftReplaced": "This took the place of the text you had not started.",
+      "noEnglish": "There is no English in what you pasted, so nothing has changed."
+    }
   }
 }

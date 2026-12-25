@@ -1,18 +1,9 @@
 import SaveFailed from '../../Sentence/components/SaveFailed'
-import { isStarted, isTypedToTheEnd, loadArticle, preloadArticle, startOver } from '../article'
+import { isStarted, isTypedToTheEnd, loadArticle, preloadArticle, saveEditedArticle, startOver } from '../article'
 import type { ArticleLocationState } from '../articleState'
-import {
-  MIN_PASTED_WORDS,
-  articleKinds,
-  articleNoticeAtom,
-  getArticleUrl,
-  readKind,
-  readTextDraft,
-  saveKind,
-  saveTextDraft,
-} from '../articleState'
-import { cleanText, countWords } from '../cleanText'
-import { pasteArticle } from '../pasteArticle'
+import { articleKinds, articleNoticeAtom, getArticleUrl, readKind, saveKind } from '../articleState'
+import { createPastedArticle } from '../pasteArticle'
+import { EMPTY_DRAFT, readPasteDraft, savePasteDraft } from '../pasteDraft'
 import { finishTypedArticle } from '../rounds'
 import { isNameFound, searchLibrary } from '../searchArticles'
 import { useArticleSaving } from '../useArticleSaving'
@@ -20,9 +11,10 @@ import { usePaste } from '../usePaste'
 import ArticleMenu from './ArticleMenu'
 import ArticleSearchInput from './ArticleSearchInput'
 import LibrarySources from './LibrarySources'
-import NameInput from './NameInput'
 import Notice from './Notice'
-import PasteBox from './PasteBox'
+import type { PasteResult, PasteSession } from './PasteDialog'
+import PasteDialog, { createEditSession, createPasteSession } from './PasteDialog'
+import PasteEntry from './PasteEntry'
 import PageContent from '@/components/PageContent'
 import PageFrame from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
@@ -33,7 +25,7 @@ import { usePageMemory, useScrollMemory } from '@/hooks/usePageMemory'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import type { IArticleProgress, IArticleText } from '@/utils/db/articles'
-import { deletePastedArticle, readAllProgress, readArticleTexts, saveArticleText, saveProgress } from '@/utils/db/articles'
+import { deletePastedArticle, readAllProgress, readArticleTexts, saveProgress } from '@/utils/db/articles'
 import { isControlChosenByKeyboard, isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useSetAtom } from 'jotai'
@@ -116,13 +108,12 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   // It is still there after a look at one of the results.
   const [query, setQuery] = usePageMemory('articles/query', '')
   const isSearching = query.trim() !== ''
-  const [renamed, setRenamed] = useState<string>()
-  const [message, setMessage] = useState<{ key: number; text: string; onUndo?: () => void }>()
-  const areaRef = useRef<HTMLTextAreaElement>(null)
+  const [session, setSession] = useState<PasteSession>()
+  const [draft, setDraft] = useState(readPasteDraft)
+  const [message, setMessage] = useState<{ key: number; text: string; action?: { name: string; onClick: () => void } }>()
   const listRef = useRef<HTMLDivElement>(null)
   const searchRef = useRef<HTMLDivElement>(null)
   const scrollRef = useScrollMemory<HTMLDivElement>('articles')
-  const [boxKey, setBoxKey] = useState(0)
   const [shownBefore] = useState(() => leftFrom)
 
   const ownItems: Item[] = texts.map((text) => ({ id: text.id, name: text.name, text, progress: progress.get(text.id) }))
@@ -157,29 +148,27 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   }
 
   const open = (id: string, state?: ArticleLocationState) => {
-    if (!state?.isEditing) setNotice({ id, notice: { kind: 'resumed' } })
+    setNotice({ id, notice: { kind: 'resumed' } })
     onOpen(id, state)
   }
   const goOn = () => {
     if (last) open(last.id)
   }
 
-  const start = async (text: string) => {
-    const pasted = await pasteArticle(text)
-    if (!pasted) return false
-    saveTextDraft('')
+  const start = ({ name, lines }: PasteResult, sameId?: string) => {
+    setSession(undefined)
+    savePasteDraft(undefined)
     leftFrom = undefined
-    setNotice(pasted)
-    onOpen(pasted.id)
-    return true
+    const id = sameId ?? createPastedArticle(name, lines)
+    setNotice(sameId === undefined ? undefined : { id, notice: { kind: 'pastedBefore' } })
+    onOpen(id)
   }
-  usePaste((text) => {
-    const { lines } = cleanText(text)
-    if (lines.length === 0) return setMessage({ key: Date.now(), text: t('article.box.nothing') })
-    if (countWords(lines) >= MIN_PASTED_WORDS) return start(text)
-    saveTextDraft([readTextDraft(), text].filter(Boolean).join('\n'))
-    setBoxKey((key) => key + 1)
-  })
+  const saveEdit = async ({ name, lines }: PasteResult) => {
+    const article = session?.article
+    setSession(undefined)
+    if (article) await saveEditedArticle(article, name, lines)
+  }
+  usePaste((text) => setSession(createPasteSession(text)))
 
   // A new article above, or one less, must not move the row that the user has opened.
   useLayoutEffect(() => {
@@ -211,32 +200,24 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
     if (event.nativeEvent.isComposing || event.defaultPrevented) return
     const target = event.target as HTMLElement
     if (target.matches('input:not([role="searchbox"]), [role="menu"], [role="menu"] *')) return
-    const area = areaRef.current
-    if (event.key === 'Escape') {
-      // From a row the key first goes back to the box. A text in the box is not thrown away by it.
-      if (target !== area) area?.focus()
-      if (target !== area || area?.value) event.preventDefault()
-      return
-    }
     if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return
-    // In a text, the arrows go to another row of it.
-    if (target === area && area?.value) return
-    const rows = [area, ...Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-row]') ?? [])]
-    // The search is at the top, where it does not move. Its results are the rows below the box for a text, and the
+    // The search is at the top, where it does not move. Its results are the rows below the button for a text, and the
     // arrows lead from one to the other.
     const search = searchRef.current?.querySelector<HTMLElement>('[role="searchbox"]')
+    const rows = Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-row]') ?? [])
     const isDown = event.key === 'ArrowDown'
+    const at = rows.indexOf(target)
     const next =
       target === search
         ? isDown
           ? rows[isSearching ? 1 : 0]
           : undefined
-        : !isDown && (target === area || (isSearching && target === rows[1]))
+        : !isDown && (at === 0 || (isSearching && at === 1))
         ? search
-        : rows[Math.max(0, rows.indexOf(target)) + (isDown ? 1 : -1)]
+        : rows[at < 0 ? (isDown ? 0 : -1) : at + (isDown ? 1 : -1)]
     event.preventDefault()
     next?.focus()
-    if (next === area) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
+    if (next === rows[0]) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
   }
   const onKeyDownRef = useRef(onKeyDown)
   onKeyDownRef.current = onKeyDown
@@ -250,11 +231,16 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
           if (article && progress) saveProgress(startOver(article, progress))
           open(id)
         }}
-        onEdit={() => open(id, { isEditing: true })}
-        onRename={() => setRenamed(id)}
+        onEdit={async () => {
+          const article = await loadArticle(id)
+          if (!article) return
+          // It can say that the changes are not saved.
+          setMessage(undefined)
+          setSession(createEditSession(article))
+        }}
         onDelete={async () => {
           const undo = await deletePastedArticle(id)
-          setMessage({ key: Date.now(), text: t('article.deleted', { name }), onUndo: undo })
+          setMessage({ key: Date.now(), text: t('article.deleted', { name }), action: { name: t('wordBook.undo'), onClick: undo } })
         }}
       />
     )
@@ -274,20 +260,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   )
 
   const renderRow = (item: Item) => {
-    const { id, text, library } = item
-    if (text && renamed === id) {
-      return (
-        <li key={id} data-id={id} className="border-b border-gray-200 py-2 dark:border-gray-700">
-          <NameInput
-            name={text.name}
-            onEnd={(name) => {
-              setRenamed(undefined)
-              if (name && name !== text.name) saveArticleText({ ...text, name })
-            }}
-          />
-        </li>
-      )
-    }
+    const { id, library } = item
     const hasPlace = !!item.progress && (isStarted(item.progress) || item.progress.finishCount > 0)
     return (
       <li
@@ -352,7 +325,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
         <Notice
           key={message.key}
           text={message.text}
-          actions={message.onUndo && [{ name: t('wordBook.undo'), onClick: message.onUndo }]}
+          actions={message.action && [message.action]}
           onHide={() => setMessage((old) => (old === message ? undefined : old))}
         />
       )}
@@ -366,37 +339,50 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
       >
         <div ref={listRef} className="w-full max-w-2xl pb-10">
           <p className="mb-5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.intro')}</p>
-          <PasteBox key={boxKey} areaRef={areaRef} onStart={start} onEmptyEnter={goOn} />
+          <PasteEntry
+            draft={draft}
+            onOpen={() => setSession({ draft: draft ?? EMPTY_DRAFT })}
+            onDiscard={() => {
+              savePasteDraft(undefined)
+              setDraft(undefined)
+              if (draft)
+                setMessage({
+                  key: Date.now(),
+                  text: t('article.paste.discarded'),
+                  action: {
+                    name: t('wordBook.undo'),
+                    onClick: () => {
+                      savePasteDraft(draft)
+                      setDraft(draft)
+                    },
+                  },
+                })
+            }}
+          />
 
           {last && !isSearching && (
             <section aria-label={t('article.goOn')} className="mt-7">
               <h2 className={`mb-2.5 ${HEADING}`}>{t('article.goOn')}</h2>
-              {renamed === last.id ? (
-                <ul>{renderRow(last)}</ul>
-              ) : (
-                <div className="flex items-center gap-1.5 rounded-lg border border-gray-200 px-1.5 py-0.5 dark:border-gray-700">
-                  <button
-                    type="button"
-                    data-row
-                    className={ROW}
-                    onClick={goOn}
-                    onPointerEnter={() => preloadArticle(last.id)}
-                    onFocus={() => preloadArticle(last.id)}
-                  >
-                    {renderName(
-                      last.library
-                        ? { ...last, detail: `${isEnglish ? last.library.author : last.library.title}，${getPlace(last)}` }
-                        : last,
-                    )}
-                  </button>
-                  {/* The same as the row, for those who look for a button. */}
-                  <button type="button" tabIndex={-1} className={`gap-2 ${PRIMARY_BUTTON}`} onClick={goOn}>
-                    {t('article.goOn')}
-                    <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
-                  </button>
-                  {renderMenu(last)}
-                </div>
-              )}
+              <div className="flex items-center gap-1.5 rounded-lg border border-gray-200 px-1.5 py-0.5 dark:border-gray-700">
+                <button
+                  type="button"
+                  data-row
+                  className={ROW}
+                  onClick={goOn}
+                  onPointerEnter={() => preloadArticle(last.id)}
+                  onFocus={() => preloadArticle(last.id)}
+                >
+                  {renderName(
+                    last.library ? { ...last, detail: `${isEnglish ? last.library.author : last.library.title}，${getPlace(last)}` } : last,
+                  )}
+                </button>
+                {/* The same as the row, for those who look for a button. */}
+                <button type="button" tabIndex={-1} className={`gap-2 ${PRIMARY_BUTTON}`} onClick={goOn}>
+                  {t('article.goOn')}
+                  <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
+                </button>
+                {renderMenu(last)}
+              </div>
             </section>
           )}
 
@@ -474,6 +460,21 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
           </section>
         </div>
       </div>
+      <PasteDialog
+        session={session}
+        onClose={(isChanged) => {
+          const article = session?.article
+          setSession(undefined)
+          setDraft(readPasteDraft())
+          if (isChanged && article)
+            setMessage({
+              key: Date.now(),
+              text: t('article.notice.unsavedEdit'),
+              action: { name: t('article.notice.editAgain'), onClick: () => setSession(createEditSession(article)) },
+            })
+        }}
+        onDone={session?.article ? saveEdit : start}
+      />
     </PageFrame>
   )
 }

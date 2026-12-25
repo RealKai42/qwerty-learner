@@ -1,0 +1,65 @@
+import { countWords } from '../cleanText'
+import { parseDraft } from '../draft'
+import type { PasteDraft } from '../pasteDraft'
+import { findOwnName } from '../pasteDraft'
+import { ICON_BUTTON } from '@/components/ui/styles'
+import { CTRL } from '@/utils'
+import { formatHotkey } from '@/utils/hotkeys'
+import { useMemo } from 'react'
+import { useTranslation } from 'react-i18next'
+import IconClipboard from '~icons/tabler/clipboard-text'
+import IconX from '~icons/tabler/x'
+
+type PasteEntryProps = {
+  /** What is pasted, but not started. */
+  draft: PasteDraft | undefined
+  onOpen: () => void
+  onDiscard: () => void
+}
+
+/** Opens the dialog for a text of the user, or goes on with the one that is waiting there. */
+export default function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps) {
+  const { t } = useTranslation()
+  const lines = useMemo(() => (draft ? parseDraft(draft.text, draft.isTypedByHand).lines : []), [draft])
+  const name = useMemo(() => (draft && lines.length > 0 ? draft.name || findOwnName(draft) : undefined), [draft, lines])
+  return (
+    <div className="flex items-center rounded-lg border border-gray-300 pr-2 transition-colors focus-within:border-indigo-400 hover:border-gray-400 dark:border-gray-600 dark:hover:border-gray-500">
+      <button
+        type="button"
+        data-row
+        className="flex min-w-0 flex-1 items-center gap-3 rounded-lg py-3 pl-4 pr-2 text-left text-[15px] leading-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+        onClick={onOpen}
+      >
+        <IconClipboard className="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" />
+        {name ? (
+          <>
+            <span translate="no" className="min-w-0 truncate font-medium text-gray-900 dark:text-gray-100">
+              {name}
+            </span>
+            <span className="shrink-0 text-[13px] text-gray-500 dark:text-gray-400">
+              {t('article.paste.draft', { words: countWords(lines).toLocaleString() })}
+            </span>
+          </>
+        ) : (
+          <>
+            <span className="min-w-0 flex-1 truncate text-gray-600 dark:text-gray-300">{t('article.paste.open')}</span>
+            <kbd className="shrink-0 pr-2 font-sans text-[13px] text-gray-400 dark:text-gray-500">
+              {formatHotkey(CTRL === 'Control' ? 'meta+v' : 'ctrl+v')}
+            </kbd>
+          </>
+        )}
+      </button>
+      {name && (
+        <button
+          type="button"
+          className={ICON_BUTTON}
+          aria-label={t('article.paste.discard')}
+          title={t('article.paste.discard')}
+          onClick={onDiscard}
+        >
+          <IconX className="h-4 w-4" />
+        </button>
+      )}
+    </div>
+  )
+}

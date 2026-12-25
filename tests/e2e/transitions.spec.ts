@@ -1,3 +1,4 @@
+import { pasteEntry } from './paste-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 type Call = {
@@ -155,14 +156,14 @@ test('the articles fade in once, when they come, and not again from the list to 
   await page.goto('/')
   await expect(page.getByText('按任意键开始')).toBeVisible()
   await link(page, '/articles').click()
-  await expect(page.getByRole('textbox', { name: '英文' })).toBeVisible()
+  await expect(pasteEntry(page)).toBeVisible()
   await expect(link(page, '/articles').locator('> span[aria-hidden]')).toHaveCount(1)
   const pages = async () => (await takeCalls(page)).filter(({ part }) => part === 'page').map(({ path }) => path)
   await expect.poll(pages).toEqual(['/articles'])
   await page.locator('[data-id="fox"]').getByRole('button').click()
   await expect(page.locator('[data-testid="sentence"][aria-current]')).toBeVisible()
   await page.keyboard.press('Escape')
-  await expect(page.getByRole('textbox', { name: '英文' })).toBeVisible()
+  await expect(pasteEntry(page)).toBeVisible()
   await page.waitForTimeout(200)
   expect(await pages()).toEqual([])
 })
