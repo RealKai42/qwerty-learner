@@ -212,8 +212,13 @@ Object.entries(shelves.supersededDictionaries).forEach((ids) => {
 const { libraryArticles } = loadResource('articles.ts')
 const textsDir = path.join(root, 'public', 'article-texts')
 const textFiles = new Set(fs.readdirSync(textsDir))
-libraryArticles.forEach(({ id, lineCount, wordCount }) => {
+libraryArticles.forEach(({ id, lineCount, wordCount, source, license, licenseUrl, changes }) => {
   const report = (problem) => errors.push(`article ${id}: ${problem}`)
+  if (!/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(source)) report('has no repository as its source')
+  // The page links to the license where it asks to name the author.
+  if (/^(MIT|CC BY)/.test(license ?? '') && !/^https:\/\//.test(licenseUrl ?? '')) report('has no link to its license')
+  if (licenseUrl && !license) report('has a link to a license without its name')
+  if (changes && !license) report('has changes, which the page shows only with a license. They belong in docs/articles.md')
   if (!textFiles.delete(`${id}.json`)) return report('has no text')
   const lines = JSON.parse(fs.readFileSync(path.join(textsDir, `${id}.json`), 'utf-8')).flat()
   const words = lines.flatMap(({ en }) => en.split(' ')).filter((word) => /[a-z0-9]/i.test(word))

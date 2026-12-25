@@ -1,0 +1,62 @@
+[
+ [
+  {
+   "en": "Historically, there have been substantial gaps between development (a developer making live edits",
+   "zh": "长期以来，开发环境（开发者直接修改"
+  },
+  {
+   "en": "to a local deploy of the app) and production (a running deploy of the app accessed by end users).",
+   "zh": "应用的本地部署）和生产环境（最终用户访问的、正在运行的部署）之间有着很大的差距。"
+  },
+  {
+   "en": "These gaps manifest in three areas:",
+   "zh": "这些差距体现在三个方面："
+  }
+ ],
+ [
+  {
+   "en": "The time gap: A developer may work on code that takes days, weeks, or even months to go into production.",
+   "zh": "时间的差距：开发者写的代码，可能要过几天、几周甚至几个月才上线。"
+  }
+ ],
+ [
+  {
+   "en": "The personnel gap: Developers write code, ops engineers deploy it.",
+   "zh": "人员的差距：开发者写代码，运维工程师部署代码。"
+  }
+ ],
+ [
+  {
+   "en": "The tools gap: Developers may be using a stack like Nginx, SQLite, and OS X, while the production deploy uses Apache, MySQL, and Linux.",
+   "zh": "工具的差距：开发者用的可能是 Nginx、SQLite 和 OS X，而生产环境用的是 Apache、MySQL 和 Linux。"
+  }
+ ],
+ [
+  {
+   "en": "The twelve-factor app is designed for continuous deployment by keeping the gap between development and production small.",
+   "zh": "十二要素应用为持续部署而设计，办法是让开发和生产之间的差距保持很小。"
+  },
+  {
+   "en": "Looking at the three gaps described above:",
+   "zh": "对照上面说的三道差距："
+  }
+ ],
+ [
+  {
+   "en": "Make the time gap small: a developer may write code and have it deployed hours or even just minutes later.",
+   "zh": "缩小时间的差距：开发者写完代码，几小时甚至几分钟后就部署上线。"
+  }
+ ],
+ [
+  {
+   "en": "Make the personnel gap small: developers who wrote code are closely involved in deploying it and watching its behavior in production.",
+   "zh": "缩小人员的差距：写代码的开发者深度参与部署，并且关注代码在生产环境里的表现。"
+  }
+ ],
+ [
+  {
+   "en": "Make the tools gap small: keep development and production as similar as possible.",
+   "zh": "缩小工具的差距：让开发环境和生产环境尽可能相似。"
+  }
+ ]
+]

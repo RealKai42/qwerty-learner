@@ -1,0 +1,42 @@
+[
+ [
+  {
+   "en": "A key point here is that there is no such thing as \"perfect\" code - there is only better code.",
+   "zh": "这里的关键是：没有所谓“完美”的代码，只有更好的代码。"
+  },
+  {
+   "en": "Reviewers should not require the author to polish every tiny piece of a CL before granting approval.",
+   "zh": "评审者不应该要求作者把改动的每个细枝末节都打磨好，才给予批准。"
+  },
+  {
+   "en": "Rather, the reviewer should balance out the need to make forward progress compared to the importance of the changes they are suggesting.",
+   "zh": "相反，评审者应该权衡：一边是让事情往前推进的需要，一边是自己所提修改的重要程度。"
+  },
+  {
+   "en": "Instead of seeking perfection, what a reviewer should seek is continuous improvement.",
+   "zh": "评审者该追求的不是完美，而是持续改进。"
+  },
+  {
+   "en": "A CL that, as a whole, improves the maintainability, readability, and understandability of the system",
+   "zh": "一个改动只要从整体上提高了系统的可维护性、可读性和可理解性，"
+  },
+  {
+   "en": "shouldn't be delayed for days or weeks because it isn't \"perfect.\"",
+   "zh": "就不该因为不够“完美”而被拖上几天甚至几周。"
+  }
+ ],
+ [
+  {
+   "en": "Reviewers should always feel free to leave comments expressing that something could be better,",
+   "zh": "评审者随时可以留言指出某处还能更好，"
+  },
+  {
+   "en": "but if it's not very important, prefix it with something like \"Nit: \"",
+   "zh": "但如果不太重要，就在前面加上“Nit:”（意思是小毛病）之类的字样，"
+  },
+  {
+   "en": "to let the author know that it's just a point of polish that they could choose to ignore.",
+   "zh": "让作者知道这只是锦上添花，可以不理会。"
+  }
+ ]
+]

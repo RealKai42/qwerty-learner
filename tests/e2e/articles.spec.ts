@@ -305,6 +305,61 @@ test.describe('the library', () => {
     await expect(results(page)).toContainText('整篇打完了')
   })
 
+  test('a text under a license names its author, the license and the changes', async ({ page }) => {
+    await open(page)
+    await kind(page, '技术').click()
+    await expect(library(page).getByRole('listitem')).toHaveCount(25)
+    await openArticle(page, '把依赖写清楚')
+    // Where the text is shown, and not only after the last sentence.
+    const title = page.getByRole('heading', { name: 'Declare Your Dependencies' }).locator('..')
+    await expect(title).toContainText('把依赖写清楚，Adam Wiggins，2011 · MIT 许可')
+    await expect(title.getByRole('link', { name: 'MIT 许可' })).toHaveAttribute(
+      'href',
+      'https://github.com/heroku/12factor/blob/master/LICENSE',
+    )
+    // The link does not take the keys from the text.
+    await page.keyboard.press('Tab')
+    await type(page, readText('dependencies'))
+    await expect(results(page)).toContainText('出处：Adam Wiggins，2011。')
+    await expect(results(page).getByRole('link', { name: 'heroku/12factor' })).toHaveAttribute('href', 'https://github.com/heroku/12factor')
+    await expect(results(page).getByRole('link', { name: 'MIT 许可' })).toHaveAttribute('href', /12factor\/blob\/master\/LICENSE$/)
+    await expect(results(page)).toContainText('有改动：去掉了链接和强调标记、中间有省略 · 中文由 AI 翻译')
+
+    // The public domain has no text of a license to link to, and asks for no name at the top.
+    await backToList(page)
+    await openArticle(page, '怎样写注释')
+    await expect(current(page)).toBeVisible()
+    await expect(page.getByTestId('license')).toHaveCount(0)
+    await type(page, readText('comments'))
+    await expect(results(page)).toContainText('python/peps · 公有领域')
+    await expect(results(page)).toContainText('有改动：去掉了链接和强调标记 · 中文由 AI 翻译')
+
+    // An author who died long ago needs no license.
+    await backToList(page)
+    await kind(page, '故事').click()
+    await expect(library(page).getByRole('listitem')).toHaveCount(16)
+    await openArticle(page, '苏格拉底的小房子')
+    await expect(page.getByTestId('license')).toHaveCount(0)
+    await type(page, readText('socrates'))
+    await expect(results(page).getByRole('link', { name: 'GITenberg/Fifty-Famous-Stories-Retold_18442' })).toBeVisible()
+    await expect(results(page)).not.toContainText('许可')
+    await expect(results(page)).not.toContainText('有改动')
+  })
+
+  test('the list leads to the notices of the licenses', async ({ page }) => {
+    await open(page)
+    await expect(library(page)).toContainText('有的按许可使用并写明作者')
+    await library(page)
+      .getByText(/^原文来自 \d+ 个/)
+      .click()
+    const link = library(page).getByRole('link', { name: '许可声明' })
+    const address = new URL((await link.getAttribute('href')) ?? '', page.url()).href
+    const notices = await (await page.request.get(address)).text()
+    expect(notices).toContain('Copyright (c) 2012 Adam Wiggins')
+    expect(notices).toContain('The above copyright notice and this permission notice shall be included')
+    expect(notices).toContain('Content based on github.com/github/opensource.guide used under the CC-BY-4.0 license')
+  })
+
   test('every article can be opened', async ({ page }) => {
     test.slow()
     await open(page)

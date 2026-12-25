@@ -977,7 +977,9 @@
       "life": "Health and life",
       "classic": "Classics",
       "poem": "Poems",
-      "speech": "Speeches"
+      "speech": "Speeches",
+      "tech": "Tech",
+      "story": "Stories"
     },
     "levels": {
       "1": "Easy",
@@ -999,7 +1001,7 @@
     "more": "More for {{name}}",
     "name": "Name of the article",
     "deleted": "Deleted “{{name}}”.",
-    "sources": "Everything in the library is free of copyright. The source is shown at the end of an article. The Chinese is translated by AI.",
+    "sources": "The library holds works that are free of copyright and works used under a license, with their authors named. The source is shown at the end of an article. The Chinese is translated by AI.",
     "repositories": "The texts come from {{total}} open source repositories",
     "ai": "The Chinese is translated by AI",
     "separator": ", ",
@@ -1065,7 +1067,17 @@
       "again": "Type it again",
       "againCloze": "Again with blanks",
       "source": "By {{by}}. The text is from",
-      "original": "The original"
-    }
+      "original": "The original",
+      "changes": "Changes: {{list}}"
+    },
+    "license": "{{name}} license",
+    "licenses": {
+      "Public domain": "Public domain"
+    },
+    "changes": {
+      "markup": "links and emphasis removed",
+      "omission": "abridged"
+    },
+    "notices": "License notices"
   }
 }

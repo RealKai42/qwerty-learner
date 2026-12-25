@@ -15,8 +15,9 @@
 - 没有版权限制的文字：作者去世满 70 年并且 1931 年以前在美国发表的、美国总统的讲话、作者声明放弃版权的，以及声明 CC0 的政府文字。
 - 英文要从写明出处的仓库里取，不要凭记忆写，公版文章的通行版本常和原文有出入。
 - `source` 写原文所在的仓库。列表底部和成绩页会显示这个链接，请不要去掉。
+- 按许可使用的文字也可以收，条件是许可允许转载和修改：MIT、CC BY、CC0，或者作者写明放进公有领域。这样的文章要写 `license`（许可的名称）和 `licenseUrl`（许可原文的链接），改动写进 `changes`。MIT 和 CC BY 要求署名：打字页的标题下面会显示作者和许可，成绩页会显示出处、许可和改动，请不要去掉。MIT 还要求带上版权声明和许可全文，放在 `public/article-licenses.txt`，新收一个来源时要补进去。
 
-现在的文章来自 [Standard Ebooks](https://standardebooks.org)（对自己的整理放弃版权）、GITenberg 整理的公版书、[Leo Babauta](https://zenhabits.net/uncopyright/) 放弃版权的文章、[plainlanguage.gov](https://github.com/GSA/plainlanguage.gov)（CC0），以及几个仓库里收录的公版讲话。
+现在的文章来自 [Standard Ebooks](https://standardebooks.org)（对自己的整理放弃版权）、GITenberg 整理的公版书、[Leo Babauta](https://zenhabits.net/uncopyright/) 放弃版权的文章、[plainlanguage.gov](https://github.com/GSA/plainlanguage.gov)（CC0），以及几个仓库里收录的公版讲话。第二批加了《十二要素应用》（MIT）、Google 的代码评审指南和语义化版本（CC BY 3.0）、GitHub 的开源指南（CC BY 4.0）、美国数字服务手册和 18F 写作指南（CC0）、Python 的 PEP 8 和 PEP 20（公有领域）。
 
 ## 和原文不同的地方
 
@@ -30,3 +31,20 @@
 - 麦琪的礼物（magi）：中间有省略
 - 散步（walking）：中间有省略
 - 富兰克林的美德清单（virtues）：去掉了条目序号，只取前十一条
+- 达摩克利斯之剑（damocles）：去掉了原书给生词和人名加的音节符号
+- 布鲁斯和蜘蛛（bruce）：去掉了原书给生词和人名加的音节符号
+- 盲人摸象（elephant）：去掉了原书给生词和人名加的音节符号
+- 安德鲁克里斯和狮子（androclus）：去掉了原书给生词和人名加的音节符号
+- 达蒙和皮西厄斯（damon）：去掉了原书给生词和人名加的音节符号
+- 威廉·退尔的故事（tell）：去掉了原书给生词和人名加的音节符号
+- 海边的克努特国王（canute）：去掉了原书给生词和人名加的音节符号
+- 智者第欧根尼（diogenes）：去掉了原书给生词和人名加的音节符号
+- 华盛顿和小斧头（hatchet）：去掉了原书给生词和人名加的音节符号
+- 苏格拉底的小房子（socrates）：去掉了原书给生词和人名加的音节符号
+- 拿破仑翻越阿尔卑斯山（napoleon）：去掉了原书给生词和人名加的音节符号
+- 只有一个词的回信（laconic）：去掉了原书给生词和人名加的音节符号
+- 自私的巨人（giant）：略去了告示牌上的字
+- 飞鸟集（一）（birds1）：取第 1 到 11 首，去掉了编号
+- 飞鸟集（二）（birds2）：取第 75 到 85 首，去掉了编号
+- 论读书（studies）：篇首大写改回正常
+- 技术类的文章都去掉了链接和强调标记，有的中间有省略，见 `src/resources/articles.ts` 里每篇的 `changes`

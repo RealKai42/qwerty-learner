@@ -1,0 +1,78 @@
+[
+ [
+  {
+   "en": "When a project is open source, that means anybody is free to use, study, modify, and distribute your project for any purpose.",
+   "zh": "一个项目是开源的，意思是任何人都可以为任何目的自由地使用、研究、修改和分发它。"
+  },
+  {
+   "en": "These permissions are enforced through an open source license.",
+   "zh": "这些权利由开源许可证来保障。"
+  }
+ ],
+ [
+  {
+   "en": "Open source is powerful because it lowers the barriers to adoption and collaboration, allowing people to spread and improve projects quickly.",
+   "zh": "开源之所以有力量，是因为它降低了采用和协作的门槛，让人们能很快地传播和改进项目。"
+  },
+  {
+   "en": "Also because it gives users a potential to control their own computing, relative to closed source.",
+   "zh": "也因为和闭源相比，它让用户有可能掌控自己的计算。"
+  },
+  {
+   "en": "For example, a business using open source software has the option to hire someone to make custom improvements to the software,",
+   "zh": "比如，一家使用开源软件的公司可以选择雇人给软件做定制的改进，"
+  },
+  {
+   "en": "rather than relying exclusively on a closed source vendor's product decisions.",
+   "zh": "而不必完全听凭闭源厂商的产品决定。"
+  }
+ ],
+ [
+  {
+   "en": "There are many reasons why a person or organization would want to open source a project.",
+   "zh": "个人或组织想把项目开源，理由有很多。"
+  },
+  {
+   "en": "Some examples include:",
+   "zh": "比如："
+  }
+ ],
+ [
+  {
+   "en": "Collaboration: Open source projects can accept changes from anybody in the world.",
+   "zh": "协作：开源项目可以接受世界上任何人的修改。"
+  },
+  {
+   "en": "Exercism, for example, is a programming exercise platform with over 350 contributors.",
+   "zh": "比如 Exercism，一个编程练习平台，有三百五十多位贡献者。"
+  }
+ ],
+ [
+  {
+   "en": "Adoption and remixing: Open source projects can be used by anyone for nearly any purpose.",
+   "zh": "采用和再创作：开源项目几乎可以被任何人用于任何目的。"
+  },
+  {
+   "en": "People can even use it to build other things.",
+   "zh": "人们甚至可以用它来做出别的东西。"
+  },
+  {
+   "en": "WordPress, for example, started as a fork of an existing project called b2.",
+   "zh": "比如 WordPress，一开始就是从一个叫 b2 的已有项目分支出来的。"
+  }
+ ],
+ [
+  {
+   "en": "Transparency: Anyone can inspect an open source project for errors or inconsistencies.",
+   "zh": "透明：任何人都可以检查开源项目里有没有错误或前后不一致的地方。"
+  },
+  {
+   "en": "Transparency matters to governments like Bulgaria or the United States,",
+   "zh": "透明对保加利亚、美国这样的政府很重要，"
+  },
+  {
+   "en": "regulated industries like banking or healthcare, and security software like Let's Encrypt.",
+   "zh": "对银行、医疗这样受监管的行业，以及 Let's Encrypt 这样的安全软件，也很重要。"
+  }
+ ]
+]

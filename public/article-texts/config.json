@@ -1,0 +1,72 @@
+[
+ [
+  {
+   "en": "An app's config is everything that is likely to vary between deploys (staging, production, developer environments, etc).",
+   "zh": "应用的配置，是指在不同部署（预发布、生产、开发环境等）之间可能不一样的所有东西。"
+  },
+  {
+   "en": "This includes:",
+   "zh": "其中包括："
+  }
+ ],
+ [
+  {
+   "en": "Resource handles to the database, Memcached, and other backing services",
+   "zh": "数据库、Memcached 和其他后端服务的连接信息"
+  }
+ ],
+ [
+  {
+   "en": "Credentials to external services such as Amazon S3 or Twitter",
+   "zh": "外部服务的凭证，比如 Amazon S3 或 Twitter"
+  }
+ ],
+ [
+  {
+   "en": "Per-deploy values such as the canonical hostname for the deploy",
+   "zh": "每份部署特有的值，比如这份部署的正式域名"
+  }
+ ],
+ [
+  {
+   "en": "Apps sometimes store config as constants in the code.",
+   "zh": "有些应用把配置写成代码里的常量。"
+  },
+  {
+   "en": "This is a violation of twelve-factor, which requires strict separation of config from code.",
+   "zh": "这违反了十二要素，它要求配置和代码严格分开。"
+  },
+  {
+   "en": "Config varies substantially across deploys, code does not.",
+   "zh": "配置在各个部署之间差别很大，代码却没有差别。"
+  }
+ ],
+ [
+  {
+   "en": "A litmus test for whether an app has all config correctly factored out of the code",
+   "zh": "要检验一个应用是否把配置全部从代码里分了出去，有一块试金石："
+  },
+  {
+   "en": "is whether the codebase could be made open source at any moment, without compromising any credentials.",
+   "zh": "这份代码库能不能随时开源，而不泄露任何凭证。"
+  }
+ ],
+ [
+  {
+   "en": "The twelve-factor app stores config in environment variables (often shortened to env vars or env).",
+   "zh": "十二要素应用把配置存在环境变量里。"
+  },
+  {
+   "en": "Env vars are easy to change between deploys without changing any code;",
+   "zh": "环境变量很容易在不同部署之间修改，不用动一行代码；"
+  },
+  {
+   "en": "unlike config files, there is little chance of them being checked into the code repo accidentally;",
+   "zh": "它不像配置文件，几乎不会被不小心提交进代码仓库；"
+  },
+  {
+   "en": "and unlike custom config files, or other config mechanisms such as Java System Properties, they are a language- and OS-agnostic standard.",
+   "zh": "也不像自定义的配置文件或 Java 系统属性之类的配置机制，它是一种和语言、操作系统都无关的标准。"
+  }
+ ]
+]

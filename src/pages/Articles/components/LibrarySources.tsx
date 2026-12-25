@@ -21,6 +21,11 @@ export default function LibrarySources() {
             </li>
           ))}
         </ul>
+        <p className="mt-2">
+          <a href="./article-licenses.txt" target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${TEXT_LINK}`}>
+            {t('article.notices')}
+          </a>
+        </p>
       </details>
     </div>
   )

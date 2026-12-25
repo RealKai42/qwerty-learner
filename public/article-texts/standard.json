@@ -1,0 +1,66 @@
+[
+ [
+  {
+   "en": "The primary purpose of code review is to make sure that the overall code health of Google's code base is improving over time.",
+   "zh": "代码评审的首要目的，是确保谷歌代码库的整体健康状况随着时间不断改善。"
+  },
+  {
+   "en": "All of the tools and processes of code review are designed to this end.",
+   "zh": "代码评审的所有工具和流程，都是为这个目的设计的。"
+  }
+ ],
+ [
+  {
+   "en": "First, developers must be able to make progress on their tasks.",
+   "zh": "首先，开发者必须能在自己的任务上取得进展。"
+  },
+  {
+   "en": "If you never submit an improvement to the codebase, then the codebase never improves.",
+   "zh": "如果你从不向代码库提交改进，代码库就永远不会变好。"
+  },
+  {
+   "en": "Also, if a reviewer makes it very difficult for any change to go in, then developers are disincentivized to make improvements in the future.",
+   "zh": "而且，如果评审者让任何改动都很难合进去，开发者以后就没有动力去做改进了。"
+  }
+ ],
+ [
+  {
+   "en": "On the other hand, it is the duty of the reviewer to make sure that each CL is of such a quality",
+   "zh": "另一方面，评审者有责任确保每个改动的质量都足够好，"
+  },
+  {
+   "en": "that the overall code health of their codebase is not decreasing as time goes on.",
+   "zh": "让代码库的整体健康状况不会随着时间下降。"
+  },
+  {
+   "en": "This can be tricky, because often, codebases degrade through small decreases in code health over time,",
+   "zh": "这并不容易，因为代码库往往就是在一次次小小的退步里慢慢变坏的，"
+  },
+  {
+   "en": "especially when a team is under significant time constraints and they feel that they have to take shortcuts in order to accomplish their goals.",
+   "zh": "尤其是团队时间很紧、觉得必须走捷径才能完成目标的时候。"
+  }
+ ],
+ [
+  {
+   "en": "Thus, we get the following rule as the standard we expect in code reviews:",
+   "zh": "于是，我们得出下面这条规则，作为代码评审的标准："
+  }
+ ],
+ [
+  {
+   "en": "In general, reviewers should favor approving a CL once it is in a state",
+   "zh": "一般来说，只要一个改动"
+  },
+  {
+   "en": "where it definitely improves the overall code health of the system being worked on, even if the CL isn't perfect.",
+   "zh": "确实改善了所在系统的整体代码健康状况，评审者就应该倾向于批准，即使它并不完美。"
+  }
+ ],
+ [
+  {
+   "en": "That is the senior principle among all of the code review guidelines.",
+   "zh": "这是所有代码评审准则里最高的一条原则。"
+  }
+ ]
+]
