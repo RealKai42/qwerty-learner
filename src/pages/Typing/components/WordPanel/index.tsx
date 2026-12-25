@@ -16,21 +16,12 @@ import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import {
-  activeDictationConfigAtom,
-  currentDictInfoAtom,
-  isReviewModeAtom,
-  isShowExampleAtom,
-  isShowPrevAndNextWordAtom,
-  loopWordConfigAtom,
-  reviewModeInfoAtom,
-} from '@/store'
+import { activeDictationConfigAtom, currentDictInfoAtom, isShowExampleAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom } from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { removeKnownWord } from '@/utils/db/known-words'
-import { changeReviewRecord } from '@/utils/db/review-record'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
-import { useAtom, useAtomValue, useSetAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import { memo, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -61,9 +52,6 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const neighboursRef = useFadeOnChange<HTMLDivElement>(currentWord)
   const nextWord = words[index + 1] as Word | undefined
 
-  const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
-  const isReviewMode = useAtomValue(isReviewModeAtom)
-
   usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, isTyping)
 
   const reloadCurrentWordComponent = useCallback(() => {
@@ -84,14 +72,8 @@ function WordPanel({ skippedCount }: WordPanelProps) {
     } else {
       // 用户完成当前章节
       dispatch({ type: TypingStateActionType.FINISH_CHAPTER })
-      if (isReviewMode) {
-        setReviewModeInfo((old) => ({
-          ...old,
-          reviewRecord: old.reviewRecord ? changeReviewRecord(old.reviewRecord, { isFinished: true }) : undefined,
-        }))
-      }
     }
-  }, [index, words.length, currentWordExerciseCount, loopWordTimes, dispatch, reloadCurrentWordComponent, isReviewMode, setReviewModeInfo])
+  }, [index, words.length, currentWordExerciseCount, loopWordTimes, dispatch, reloadCurrentWordComponent])
 
   const onSkipWord = useCallback(
     (type: 'prev' | 'next') => {

@@ -110,13 +110,17 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
     const order = practiceWords.map((word) => word.index)
     setReviewModeInfo((old) => {
       const record = old.reviewRecord
-      // Nothing is lost yet at the first word, so opening a review does not change it.
-      if (!record || (record.index === index && (index === 0 || record.order?.join() === order.join()))) return old
-      return { ...old, reviewRecord: changeReviewRecord(record, { index, order }) }
+      if (!record) return old
+      if (isFinished) return record.isFinished ? old : { ...old, reviewRecord: changeReviewRecord(record, { index, order, isFinished }) }
+      // Nothing is lost yet at the first word, so opening a review does not change it. A finished one can be open in another
+      // tab, which still shows its results. Doing it again gives it a place to go on from after the first word.
+      const isUnchanged =
+        index === 0 ? record.index === 0 || record.isFinished : record.index === index && record.order?.join() === order.join()
+      return isUnchanged ? old : { ...old, reviewRecord: changeReviewRecord(record, { index, order, isFinished: false }) }
     })
     // The other values are from the same moment as these.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [index, practiceWords])
+  }, [index, practiceWords, isFinished])
 
   // The time on the current word is saved when the user stops or leaves the page. Without it, the speed would be too high.
   const timeRef = useRef(0)
@@ -142,7 +146,9 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
   return useCallback((): SavedChapter | null => {
     if (isReviewMode) {
       // The review saves its own place. One from an older version has no order, and goes on in the order of its list.
-      const { index = 0, order } = reviewRecord ?? {}
+      const { index = 0, order, isFinished } = reviewRecord ?? {}
+      // As a chapter does. Its last word alone would be saved as another chapter.
+      if (isFinished) return null
       const reviewWords = order?.length === chapterWords.length ? toOrder(chapterWords, order) : chapterWords
       return index > 0 && reviewWords && index in reviewWords ? { words: reviewWords, index } : null
     }

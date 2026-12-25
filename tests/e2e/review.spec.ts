@@ -285,6 +285,77 @@ test.describe('in random order', () => {
     await expect.poll(() => readWord(page)).toBe(next)
   })
 
+  const readChapterLengths = (page: Page) =>
+    page.evaluate(
+      () =>
+        new Promise<number[]>((resolve) => {
+          const open = indexedDB.open('RecordDB')
+          open.onsuccess = () => {
+            const request = open.result.transaction('chapterRecords').objectStore('chapterRecords').getAll()
+            request.onsuccess = () => {
+              open.result.close()
+              resolve(request.result.map(({ wordCount }: { wordCount: number }) => wordCount))
+            }
+          }
+        }),
+    )
+
+  test('a refresh after the last word starts the review over, and does not count its last word as another one', async ({ page }) => {
+    await typeWords(page, 8)
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    await expect.poll(() => readChapterLengths(page)).toHaveLength(1)
+
+    await page.reload()
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    expect(await readChapterLengths(page)).toHaveLength(1)
+    const next = await readWord(page)
+
+    // From here on, it is a review like any other, with a place to go on from.
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(next)
+    await continueInGallery(page, '4 / 8')
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
+  test('the same holds when the last word was skipped', async ({ page }) => {
+    const typed = await typeWords(page, 7)
+    await expect.poll(() => readWord(page)).not.toBe(typed[6])
+    await page.keyboard.press('Control+Shift+ArrowRight')
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    await expect.poll(() => readChapterLengths(page)).toHaveLength(1)
+
+    await page.reload()
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    const [first] = await typeWords(page, 1)
+    await expect.poll(() => readWord(page)).not.toBe(first)
+    expect(await readChapterLengths(page)).toHaveLength(1)
+  })
+
+  test('the results stay when the same review is open in another tab', async ({ page, context }) => {
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    const other = await context.newPage()
+    await other.goto('/')
+    await expect.poll(() => readWord(other)).not.toBe('')
+    await page.bringToFront()
+    if (await page.getByText(/按任意键/).isVisible()) await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    await typeWords(page, 5)
+
+    const results = page.getByRole('button', { name: '练习其他章节' })
+    await expect(results).toBeVisible()
+    // The other tab has heard of it by then.
+    await expect(other.getByText('按任意键开始')).toBeVisible()
+    await page.waitForTimeout(500)
+    await expect(results).toBeVisible()
+  })
+
   test('goes on with a review from a version that did not save the order', async ({ page }) => {
     await typeWords(page, 1)
     await page.evaluate(() => {
