@@ -9,7 +9,7 @@ const words: string[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf
 /** The sentences of CET-4 in order. */
 const SENTENCES = words.filter((word) => library[word]).map((word) => library[word].en)
 const FIRST = SENTENCES[0]
-const UNREADABLE = '现在读不出这一句'
+const UNREADABLE = '暂时无法朗读这一句'
 
 const current = (page: Page) => page.locator('[data-testid="sentence"][aria-current]')
 const right = (page: Page) => current(page).locator('[data-state="right"]')
@@ -362,7 +362,7 @@ test.describe('hints', () => {
     await expect.poll(() => readPlayedWords(page)).toEqual([first, 'had', ...others])
     expect(await readSpoken(page)).toEqual([])
     await page.getByRole('button', { name: '句子设置' }).click()
-    await expect(page.getByText('打到哪个词就读哪个词')).toBeVisible()
+    await expect(page.getByText('已改为逐词朗读')).toBeVisible()
   })
 
   test('without an English voice, a user who begins at once hears each word once', async ({ page }) => {
@@ -441,9 +441,9 @@ test.describe('hints', () => {
     expect(await readPlayedWords(page)).toEqual([])
 
     await page.getByRole('button', { name: '句子设置' }).click()
-    await expect(page.getByText('用电脑自带的语音读')).toBeVisible()
+    await expect(page.getByText('使用电脑自带的语音')).toBeVisible()
     await page.getByRole('radio', { name: '逐词' }).click()
-    await expect(page.getByText('打到哪个词就读哪个词，需要联网')).toBeVisible()
+    await expect(page.getByText('打到哪个词，就朗读哪个词，需要联网')).toBeVisible()
     await page.keyboard.press('Escape')
     await expect(page.getByRole('dialog')).toBeHidden()
     await type(page, ' had')
@@ -479,10 +479,10 @@ test.describe('hints', () => {
     await type(page, 'I')
     await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
     await type(page, ' had ')
-    await expect(page.getByText('现在读不出单词，没法听写')).toBeVisible()
+    await expect(page.getByText('暂时无法朗读单词，不能听写')).toBeVisible()
     await type(page, 'to ')
     await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'cancel'])
-    await expect(page.getByText('现在读不出单词')).toBeHidden()
+    await expect(page.getByText('暂时无法朗读单词')).toBeHidden()
     expect(await readSpoken(page)).toEqual([])
   })
 
@@ -643,7 +643,7 @@ test.describe('hints', () => {
     await useVoices(page, [{ name: 'Microsoft Huihui - Chinese (Simplified, PRC)', lang: 'zh-CN' }])
     await open(page, { hint: 'dictation' })
     await type(page, 'x')
-    await expect(page.getByText(`${UNREADABLE}，没法听写`)).toBeVisible()
+    await expect(page.getByText(`${UNREADABLE}，不能听写`)).toBeVisible()
     await page.getByRole('button', { name: '换成「只看中文」' }).click()
     await expect(page.getByText(UNREADABLE)).toBeHidden()
     await expect(current(page).getByTestId('translation')).toBeVisible()
@@ -672,7 +672,7 @@ test.describe('hints', () => {
     await useVoices(page, [{ ...SAMANTHA, isSilent: true }])
     await open(page, { hint: 'dictation' })
     await type(page, 'I')
-    await expect(page.getByText(`${UNREADABLE}，没法听写`)).toBeVisible()
+    await expect(page.getByText(`${UNREADABLE}，不能听写`)).toBeVisible()
   })
 
   test('an English voice that is listed late still reads the first sentence', async ({ page }) => {
@@ -711,7 +711,7 @@ test.describe('a group', () => {
     await expect(page.getByTestId('sentence').nth(9)).toBeHidden()
     await type(page, `${group.join(' ')} `)
     await expect(page.getByRole('heading', { name: '这一组打完了，一次都没错' })).toBeVisible()
-    await expect(page.getByText('明天先复习 10 句')).toBeVisible()
+    await expect(page.getByText('明天将先复习 10 句')).toBeVisible()
     expect(await readRecords(page)).toHaveLength(20)
 
     await goToNextDay(page)
@@ -722,7 +722,7 @@ test.describe('a group', () => {
     for (let i = 0; i < 10; i++) await type(page, `${await readSentence(page)} `)
     await type(page, `${[...nextGroup, ...nextGroup].join(' ')} `)
     await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
-    await expect(page.getByText('明天先复习 10 句')).toBeVisible()
+    await expect(page.getByText('明天将先复习 10 句')).toBeVisible()
 
     // The first ten come after two more days, not after one.
     await goToNextDay(page)
@@ -775,8 +775,8 @@ test.describe('a group', () => {
   test('after the last group come the ones before that were left out', async ({ page }) => {
     await open(page, { hint: 'copy' })
     await skipLastGroup(page)
-    await expect(page.getByText('前面还有没打过的')).toBeVisible()
-    await expect(page.getByText('这本词典的例句都打过了')).toBeHidden()
+    await expect(page.getByText('接下来练习前面未打过的例句')).toBeVisible()
+    await expect(page.getByText('这本词典的例句已全部练习')).toBeHidden()
     await page.keyboard.press('Enter')
     await expect.poll(() => readSentence(page)).toBe(FIRST)
   })
@@ -793,9 +793,9 @@ test.describe('a group', () => {
     await page.getByRole('option').first().click()
     await expect.poll(() => readSentence(page)).toBe(FIRST)
     await skipLastGroup(page)
-    await expect(page.getByText('这本词典的例句都打过了')).toBeVisible()
+    await expect(page.getByText('这本词典的例句已全部练习')).toBeVisible()
     await page.reload()
-    await expect(page.getByText('这本词典的例句都打过了')).toBeVisible()
+    await expect(page.getByText('这本词典的例句已全部练习')).toBeVisible()
     await page.getByRole('button', { name: '从第 1 组再打' }).click()
     await expect.poll(() => readSentence(page)).toBe(FIRST)
   })
@@ -946,12 +946,12 @@ test.describe('records', () => {
       }
     })
     await type(page, `${FIRST} `)
-    await expect(page.getByRole('alert')).toContainText('没能存进浏览器')
+    await expect(page.getByRole('alert')).toContainText('未能保存到浏览器')
     expect(await readRecords(page)).toHaveLength(0)
     // The practice goes on.
     await type(page, `${SENTENCES[1]} `)
     await page.evaluate(() => ((window as Window & { __isFull?: boolean }).__isFull = false))
-    await page.getByRole('button', { name: '再存一次' }).click()
+    await page.getByRole('button', { name: '重新保存' }).click()
     await expect(page.getByRole('alert')).toBeHidden()
     expect((await readRecords(page)).map(({ word }) => word)).toEqual(['cancel', 'explosive'])
   })
@@ -1031,7 +1031,7 @@ test.describe('records', () => {
     await expect(page.getByTestId('dot')).toHaveCount(30)
     for (let i = 0; i < 10; i++) await type(page, `${await readSentence(page)} `)
     await type(page, `${[...SENTENCES.slice(10, 20), ...SENTENCES.slice(10, 20)].join(' ')} `)
-    await expect(page.getByText('明天先复习 10 句')).toBeVisible()
+    await expect(page.getByText('明天将先复习 10 句')).toBeVisible()
   })
 })
 

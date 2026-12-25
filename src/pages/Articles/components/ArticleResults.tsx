@@ -7,7 +7,7 @@ import TroubleWordCard from './TroubleWordCard'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import type { LibraryArticle } from '@/resources/articles'
-import { libraryArticles } from '@/resources/articles'
+import { getByline, libraryArticles } from '@/resources/articles'
 import { readAllProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
@@ -173,7 +173,7 @@ export default function ArticleResults(props: ArticleResultsProps) {
         </div>
         {library && kind !== 'open' && (
           <p className="mt-6 text-[13px] text-gray-500 dark:text-gray-400">
-            {t('article.result.source', { by: [library.author, library.year].filter(Boolean).join('，') })}{' '}
+            {t('article.result.source', { by: getByline(library, i18n.language === 'en') })}{' '}
             <a href={library.source} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${TEXT_LINK}`}>
               {library.source.replace('https://github.com/', '')}
             </a>
@@ -205,7 +205,7 @@ export default function ArticleResults(props: ArticleResultsProps) {
                   })
                 : ''}
               {' · '}
-              {t('article.ai')}
+              {t(library.authorZh ? 'article.aiEnglish' : 'article.ai')}
             </span>
           </p>
         )}
