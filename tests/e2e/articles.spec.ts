@@ -1,7 +1,7 @@
 import { FOLDER, autoSaveDialog, backupsIn, clearBrowser, stubPicker } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
 import { closeData, merge, openData, openDevice, saveBackup, undoButton } from './backup-helpers'
-import { currentText as text, paste, pasteDialog, pasteEntry, startPasted as pasteAndStart } from './paste-helpers'
+import { paste, startPasted as pasteAndStart, pasteDialog, pasteEntry, currentText as text } from './paste-helpers'
 import type { Page } from './setup'
 import { expect, test } from './setup'
 import { readFileSync, readdirSync } from 'node:fs'
