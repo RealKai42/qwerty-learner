@@ -60,6 +60,8 @@ test('a Chinese sentence goes as a whole, also when it begins with a name', () =
     'iPhone的销量连续三年下降。',
     '5G网络正在改变世界。',
     'NASA的新任务',
+    'iPhone 是苹果公司的产品。',
+    'Mr. Smith 是我们的老师，他很严格。',
     'Tom：你好吗？',
     '1. IBM和Google正在研究同样的问题。',
   ]
@@ -82,6 +84,10 @@ test('English with its Chinese behind it stays', () => {
     ['Apple苹果；苹果树', 'Apple'],
     ['abandon 放弃；抛弃', 'abandon'],
     ['Monday 星期一', 'Monday'],
+    ['She has a discerning eye for art. 她对艺术很有眼光。', 'She has a discerning eye for art'],
+    ['the art. 这个；那个', 'the'],
+    ['Never Give Up 永远不要放弃！', 'Never Give Up'],
+    ['Just Do It 想做就做，不要犹豫。', 'Just Do It'],
     ['This is good. IBM和Google正在研究同样的问题。', 'This is good. IBM Google'],
   ]
   for (const [row, english] of rows) expect(clean(row).replace(/\n/g, ' ').replace(/\.$/, ''), row).toBe(english.replace(/\.$/, ''))

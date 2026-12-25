@@ -213,14 +213,15 @@ export function isChineseRow(text: string): boolean {
 
   // A Chinese sentence can begin with a name: "NASA的任务…", "React 让你…", "Tom：你好吗？"
   const [, start = '', rest = ''] = row.match(ENGLISH_FIRST) ?? []
-  const name = start.replace(/[\s:：“”"'《》<>（）()]+$/, '')
+  const name = start.replace(/[\s:：“”"'《》<>（）()]+$/, '').replace(/^(?:Mr|Mrs|Ms|Dr)\.\s+/, '')
   const words = toWords(name)
   if (words.length === 0 || words.length > 4 || /[.!?,;，；]$/.test(name) || /[.!?;]\s/.test(name)) return false
-  const isName = words.every((word) => /^\W*[A-Z\d]/.test(word))
+  const isName = words.every((word) => /[A-Z\d]/.test(word))
   const isSentence = /[。！？!?…][”’」』"')）\]]*\s*$/.test(rest)
   if (/[a-z\d%]$/i.test(start))
     return isSentence ? isName || count >= 6 : /[A-Z]/.test(name) && count >= 4 && SENTENCE_WORD.test(rest) && !/[；;]/.test(rest)
-  return isSentence && isName && (count >= 6 || /[:：]\s*$/.test(start))
+  // "Never Give Up 永远不要放弃！" has more words than most names.
+  return isSentence && isName && words.length <= 2 && (count >= 6 || /[:：]\s*$/.test(start))
 }
 
 /** Leaves out what cannot be typed, and replaces what a keyboard does not have. Counts it in `removed`. */
@@ -265,7 +266,11 @@ function cleanRow(raw: string, removed: CleanText['removed'], isCode: boolean): 
     row = row.replace(TAG, ' ').replace(/(^|\s)-{2,}(?=\s)/g, '$1-')
   }
   const isChinese = isChineseRow(row)
-  if (CJK_LETTER_ONCE.test(row)) row = row.replace(WORD_CLASS, ' ')
+  if (CJK_LETTER_ONCE.test(row))
+    row = row.replace(WORD_CLASS, (match: string, at: number) =>
+      // "An eye for art. 艺术眼光" is a sentence. In a word list, only the word itself is before it.
+      match === 'art.' && toWords(row.slice(0, at)).length > 1 ? match : ' ',
+    )
   // "Read more at" says nothing without the link.
   const isBeforeLink = !isCode && new RegExp(`${LINK.source}\\W*$`, 'i').test(row)
   if (!isCode) take(LINK, 'links')
