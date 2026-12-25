@@ -2,8 +2,7 @@
 // A word without a name crashes the typing page, so catch it before deploying.
 const fs = require('fs')
 const path = require('path')
-const ts = require('typescript')
-const { listDictionaries, readJson, readWords } = require('./dictionaries')
+const { listDictionaries, loadResource, readJson, readWords } = require('./dictionaries')
 const { LIBRARY, OTHER_MEANINGS, listEnglishDictionaries, meaningKey } = require('./examples')
 
 const root = path.join(__dirname, '..')
@@ -136,17 +135,6 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
     if (other.en || other.zh) checkExample(position, name, other)
   })
 })
-
-/** Runs a file of src/resources that imports only types. */
-const loadResource = (name) => {
-  const resource = fs.readFileSync(path.join(root, 'src', 'resources', name), 'utf-8')
-  const compiled = { exports: {} }
-  new Function('module', 'exports', ts.transpile(resource, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 }))(
-    compiled,
-    compiled.exports,
-  )
-  return compiled.exports
-}
 
 // Practice records find a corrected word under its new spelling. The old one must be gone, or its records would move too.
 Object.entries(loadResource('renamedWords.ts').renamedWords).forEach(([id, renames]) => {
