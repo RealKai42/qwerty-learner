@@ -249,7 +249,7 @@ function DownloadPanel() {
       onChange={(checked) => {
         setBackupInfo({ isAutoDownload: checked })
         // The first one at once, while the browser still knows that the user has asked for it.
-        if (checked) downloadBackupIfDue()
+        if (checked) downloadBackupIfDue(true)
       }}
     />
   )
