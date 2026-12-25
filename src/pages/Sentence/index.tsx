@@ -14,6 +14,7 @@ import { readHistory, useSession } from './useSession'
 import { useSentenceInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
+import PageContent from '@/components/PageContent'
 import { EmptyMessage } from '@/components/PageFrame'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
@@ -118,6 +119,7 @@ export default function SentencePage() {
   const hasMore = !!book && nextGroup !== undefined && nextGroup < book.groups.length
   const isEmpty = book && book.groups.length === 0
   const isFinished = session && getItems(session).length === 0
+  const isLoading = !hasFailed && !isEmpty && !isFinished && !needsKeyboard && !session
   const isTyping = !!state && !isEmpty && !isFinished && !shownResult && !needsKeyboard
 
   return (
@@ -151,60 +153,62 @@ export default function SentencePage() {
       )}
       <div className="relative flex min-h-0 w-full flex-1 flex-col items-center">
         <PracticeSidebar />
-        {hasFailed ? (
-          <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
-            <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('sentence.loadFailed')}</p>
-            <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
-            <button type="button" className={`mt-2 ${PRIMARY_BUTTON}`} onClick={reload}>
-              {t('common.retry')}
-            </button>
-          </div>
-        ) : isEmpty || isFinished ? (
-          <div className="flex flex-1 flex-col items-center justify-center pb-16">
-            <div className="flex">
-              <EmptyMessage
-                title={t(isEmpty ? 'sentence.empty' : 'sentence.result.finishedDictionary')}
-                detail={isEmpty ? t('sentence.emptyDetail') : getDictionaryName(dictionary)}
-              />
-            </div>
-            <div className="-mt-10 flex gap-3">
-              <button type="button" className={PRIMARY_BUTTON} onClick={openGallery}>
-                {t('sentence.chooseDictionary')}
-              </button>
-              <button type="button" className={OUTLINE_BUTTON} onClick={() => (isEmpty ? openDict('cet4') : goToGroup(0))}>
-                {t(isEmpty ? 'sentence.openDefault' : 'sentence.result.restart')}
+        <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!isLoading}>
+          {hasFailed ? (
+            <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
+              <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('sentence.loadFailed')}</p>
+              <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
+              <button type="button" className={`mt-2 ${PRIMARY_BUTTON}`} onClick={reload}>
+                {t('common.retry')}
               </button>
             </div>
-          </div>
-        ) : needsKeyboard ? (
-          <div className="flex flex-1 items-center">
-            <KeyboardNotice />
-          </div>
-        ) : !state || !session ? (
-          <Loading />
-        ) : shownResult ? (
-          <Results
-            session={shownResult.session}
-            title={[getDictionaryName(dictionary), group !== undefined && t('sentence.group', { number: group + 1 })]
-              .filter(Boolean)
-              .join(' · ')}
-            dueTomorrow={shownResult.dueTomorrow}
-            hasMore={hasMore}
-            isBackToEarlier={hasMore && nextGroup < state.group}
-            onNext={() => (hasMore ? goToGroup(nextGroup) : openGallery())}
-            onRestart={() => goToGroup(0)}
-            onRetry={(items) => retry(shownResult.session, items)}
-          />
-        ) : (
-          <Practice
-            key={session.id}
-            session={session}
-            sentences={state.prepared.sentences}
-            readAloud={readAloud}
-            onRecord={onRecord}
-            onFinish={onFinish}
-          />
-        )}
+          ) : isEmpty || isFinished ? (
+            <div className="flex flex-1 flex-col items-center justify-center pb-16">
+              <div className="flex">
+                <EmptyMessage
+                  title={t(isEmpty ? 'sentence.empty' : 'sentence.result.finishedDictionary')}
+                  detail={isEmpty ? t('sentence.emptyDetail') : getDictionaryName(dictionary)}
+                />
+              </div>
+              <div className="-mt-10 flex gap-3">
+                <button type="button" className={PRIMARY_BUTTON} onClick={openGallery}>
+                  {t('sentence.chooseDictionary')}
+                </button>
+                <button type="button" className={OUTLINE_BUTTON} onClick={() => (isEmpty ? openDict('cet4') : goToGroup(0))}>
+                  {t(isEmpty ? 'sentence.openDefault' : 'sentence.result.restart')}
+                </button>
+              </div>
+            </div>
+          ) : needsKeyboard ? (
+            <div className="flex flex-1 items-center">
+              <KeyboardNotice />
+            </div>
+          ) : !state || !session ? (
+            <Loading />
+          ) : shownResult ? (
+            <Results
+              session={shownResult.session}
+              title={[getDictionaryName(dictionary), group !== undefined && t('sentence.group', { number: group + 1 })]
+                .filter(Boolean)
+                .join(' · ')}
+              dueTomorrow={shownResult.dueTomorrow}
+              hasMore={hasMore}
+              isBackToEarlier={hasMore && nextGroup < state.group}
+              onNext={() => (hasMore ? goToGroup(nextGroup) : openGallery())}
+              onRestart={() => goToGroup(0)}
+              onRetry={(items) => retry(shownResult.session, items)}
+            />
+          ) : (
+            <Practice
+              key={session.id}
+              session={session}
+              sentences={state.prepared.sentences}
+              readAloud={readAloud}
+              onRecord={onRecord}
+              onFinish={onFinish}
+            />
+          )}
+        </PageContent>
       </div>
     </Layout>
   )

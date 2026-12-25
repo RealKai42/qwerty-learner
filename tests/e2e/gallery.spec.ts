@@ -1,4 +1,4 @@
-import { type Page, expect, readWord, test, closeNewDialog } from './setup'
+import { type Page, closeNewDialog, expect, readWord, test } from './setup'
 
 type ChapterRecord = { dict: string; chapter: number; timeStamp: number }
 
