@@ -145,3 +145,96 @@ test('many short pauses do not lose time', async ({ page }) => {
   }
   expect(await shownSeconds(page)).toBeGreaterThanOrEqual(4)
 })
+
+test('the speed is the number of finished words in a minute', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'cancel')
+  await typeWord(page, 'remote')
+  await page.waitForTimeout(2500)
+  // The time stops.
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')))
+  await expect(page.getByText(/按任意键/)).toBeVisible()
+  const seconds = await shownSeconds(page)
+  expect(seconds).toBeGreaterThanOrEqual(2)
+  expect(seconds).toBeLessThan(8)
+  const speed = page.getByText('WPM', { exact: true }).locator('xpath=preceding-sibling::span')
+  await expect(speed).toHaveText(String(Math.round((2 / seconds) * 60)))
+})
+
+test('letters that are deleted and typed again leave one time for each letter', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('canx', { delay: 40 })
+  await page.keyboard.press('Backspace')
+  await page.keyboard.press('Backspace')
+  await page.keyboard.type('ncel', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('remote')
+  const [record] = await readTable(page, 'wordRecords')
+  expect(record.wrongCount).toBe(1)
+  // Six letters have five gaps.
+  expect(record.timing).toHaveLength(5)
+})
+
+test('a word that is typed several times in a row counts each time', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('loopWordConfig', JSON.stringify({ times: 3 })))
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  for (const word of ['cancel', 'cancel', 'cancel', 'remote', 'remote', 'remote']) {
+    await expect.poll(() => readWord(page)).toBe(word)
+    await page.keyboard.type(word, { delay: 40 })
+    // The same word comes again with its letters empty.
+    await expect(page.locator('span.font-mono[class*="text-green"]')).toHaveCount(0)
+  }
+  await expect(result(page)).toBeVisible()
+  await expect.poll(() => readTable(page, 'chapterRecords')).toHaveLength(1)
+  const [chapter] = await readTable(page, 'chapterRecords')
+  expect(chapter).toMatchObject({ wordCount: 6, wordNumber: 2, correctCount: 36, wrongCount: 0 })
+  expect(await readTable(page, 'wordRecords')).toHaveLength(6)
+})
+
+test('the times of a word are the gaps between its letters', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.evaluate(() => {
+    const times: number[] = []
+    Object.assign(window, { __keyTimes: times })
+    window.addEventListener('keydown', () => times.push(Date.now()), true)
+  })
+  for (const [letter, pause] of [...'cancel'].map((letter, i) => [letter, [0, 100, 200, 50, 300, 50][i]] as const)) {
+    await page.waitForTimeout(pause)
+    await page.keyboard.press(letter)
+  }
+  await expect.poll(() => readWord(page)).toBe('remote')
+  const pressed = await page.evaluate(() => (window as Window & { __keyTimes?: number[] }).__keyTimes ?? [])
+  const gaps = pressed.slice(1).map((time, i) => time - pressed[i])
+  const [record] = await readTable(page, 'wordRecords')
+  const timing = record.timing as number[]
+  expect(timing).toHaveLength(5)
+  // The page takes the time a moment after the key.
+  timing.forEach((time, i) => expect(Math.abs(time - gaps[i]), `gap ${i}: ${timing} for ${gaps}`).toBeLessThan(80))
+})
+
+test('a chapter lists the words without a mistake, and not the ones that were passed over', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern', 'salary'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('remote')
+  await page.keyboard.type('x')
+  await page.waitForTimeout(400)
+  await typeWord(page, 'remote')
+  await expect.poll(() => readWord(page)).toBe('govern')
+  await page.keyboard.press('Control+Shift+ArrowRight')
+  await typeWord(page, 'salary')
+  await expect(result(page)).toBeVisible()
+  await expect.poll(() => readTable(page, 'chapterRecords')).toHaveLength(1)
+  const [chapter] = await readTable(page, 'chapterRecords')
+  expect(chapter).toMatchObject({ correctWordIndexes: [0, 3], wordNumber: 4, wordCount: 3, wrongCount: 1 })
+})

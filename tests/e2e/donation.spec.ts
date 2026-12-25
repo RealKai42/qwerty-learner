@@ -40,6 +40,40 @@ test('thanks with a picture, which supporters can open again', async ({ page }) 
   await expect(picture).toHaveAttribute('data-seed', seed ?? '')
 })
 
+test('each amount shows its own two codes', async ({ page }) => {
+  await page.goto('/')
+  await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  const dialog = page.getByRole('dialog')
+  const fileOf = async (name: string) =>
+    /([^/]+?)-[^-/]+\.(png|jpg)$/.exec((await dialog.getByAltText(name).getAttribute('src')) ?? '')?.[1]
+
+  const shown: string[] = []
+  for (const [amount, alipay, weChat] of [
+    ['6 元', 'a6', 'w6'],
+    ['12 元', 'a12', 'w12'],
+    ['36 元', 'a36', 'w36'],
+    ['50 元', 'a50', 'w50'],
+    ['66 元', 'a66', 'w66'],
+    ['随意', 'alipay', 'weChat'],
+  ]) {
+    await dialog.getByRole('radio', { name: amount, exact: true }).click()
+    expect([await fileOf('支付宝'), await fileOf('微信')], amount).toEqual([alipay, weChat])
+    for (const name of ['支付宝', '微信']) {
+      const image = dialog.getByAltText(name)
+      // The picture has arrived, and is no other one under the same name.
+      await expect.poll(() => image.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
+      shown.push(
+        await image.evaluate(async (img: HTMLImageElement) => {
+          const bytes = new Uint8Array(await (await fetch(img.src)).arrayBuffer())
+          const hash = await crypto.subtle.digest('SHA-256', bytes)
+          return Array.from(new Uint8Array(hash), (byte) => byte.toString(16)).join('')
+        }),
+      )
+    }
+  }
+  expect(new Set(shown).size).toBe(12)
+})
+
 test('saves every kind of picture', async ({ page }) => {
   // Six large pictures.
   test.slow()
@@ -170,6 +204,62 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
   await expect(page.getByRole('heading', { name: '练完 6 章，小镇又大了些' })).toBeVisible()
   await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
+
+for (const { title, finished, days = 0, heading } of [
+  { title: 'the last chapter that was missing finishes the dictionary', finished: [0, 1], heading: /^「.+」练完了$/ },
+  { title: 'with a chapter still missing, the dictionary is not finished', finished: [0], heading: /^练完 7 章/ },
+  { title: 'the same chapter many times does not finish the dictionary', finished: [0, 0, 0], heading: /^练完 9 章/ },
+  { title: 'practice on seven days in a row is a moment of its own', finished: [0], days: 7, heading: /^连续 7 天/ },
+  { title: 'seven days with a day left out are not in a row', finished: [0], days: 8, heading: /^第 7 天/ },
+]) {
+  test(title, async ({ page }) => {
+    // 46 words in three chapters. The last one has six.
+    const dict = 'top_50_Prepositions'
+    await page.goto('/error-book')
+    await expect(page.getByText('还没有错词')).toBeVisible()
+    await page.evaluate(
+      ({ dict, finished, days }) =>
+        new Promise<void>((resolve, reject) => {
+          const open = indexedDB.open('RecordDB')
+          open.onsuccess = () => {
+            const transaction = open.result.transaction(['chapterRecords', 'wordRecords'], 'readwrite')
+            const record = { timeStamp: 1700000000, time: 60, correctCount: 100, wrongCount: 2, wordCount: 20, correctWordIndexes: [] }
+            for (let chapter = 0; chapter < 5; chapter += 1) {
+              transaction.objectStore('chapterRecords').add({ ...record, dict: 'cet4', chapter, wordNumber: 20 })
+            }
+            for (const chapter of finished) transaction.objectStore('chapterRecords').add({ ...record, dict, chapter, wordNumber: 20 })
+            // One word on each of the last days. With more than a week, the third day is left out.
+            for (let day = 0; day < days; day += 1) {
+              if (days > 7 && day === 2) continue
+              const timeStamp = Math.floor(Date.now() / 1000) - day * 86_400
+              transaction
+                .objectStore('wordRecords')
+                .add({ word: 'cancel', dict: 'cet4', chapter: 0, timeStamp, timing: [100], wrongCount: 0, mistakes: {} })
+            }
+            transaction.oncomplete = () => {
+              open.result.close()
+              resolve()
+            }
+            transaction.onerror = () => reject(transaction.error)
+          }
+        }),
+      { dict, finished, days },
+    )
+    await page.addInitScript((dict) => {
+      localStorage.setItem('currentDict', JSON.stringify(dict))
+      localStorage.setItem('currentChapter', '2')
+    }, dict)
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    for (let i = 0; i < 6; i += 1) {
+      const word = await readWord(page)
+      await page.keyboard.type(word, { delay: 40 })
+      if (i < 5) await expect.poll(() => readWord(page)).not.toBe(word)
+    }
+    await expect(page.getByRole('dialog').getByRole('heading', { name: heading })).toBeVisible()
+  })
+}
 
 test('Enter and Space for the results do not close an invitation, and the keyboard still can', async ({ page }) => {
   await finishErrorBook(page)

@@ -419,6 +419,34 @@ test('an article is read word by word when the user has chosen that for the sent
   await expect(page.getByRole('radio', { name: '逐词' })).toBeChecked()
 })
 
+test('a word with a hyphen is read part by part, in the accent and at the volume of the settings', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('sentenceConfig', JSON.stringify({ readBy: 'word' }))
+    const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+    localStorage.setItem('pronunciation', JSON.stringify({ ...config, type: 'uk', volume: 0.5, rate: 1.5 }))
+    const played: string[] = []
+    Object.assign(window, { __played: played })
+    const play = HTMLAudioElement.prototype.play
+    HTMLAudioElement.prototype.play = function (this: HTMLAudioElement) {
+      if (!this.src.includes('dictvoice') || this.muted) return play.call(this)
+      const { searchParams } = new URL(this.src)
+      played.push(`${searchParams.get('audio')} ${searchParams.get('type')} ${this.volume} ${this.playbackRate}`)
+      // The test browsers do not all play the stand-in file: Firefox gives up on it, and the rest of the word would stay unread.
+      setTimeout(() => this.dispatchEvent(new Event('ended')), 100)
+      return Promise.resolve()
+    }
+  })
+  await open(page)
+  await startPasted(page, 'A well-known writer lives here.')
+  await page.keyboard.type('A well-known', { delay: 60 })
+  const readPlayed = () => page.evaluate(() => (window as Window & { __played?: string[] }).__played)
+  // 1 is British at Youdao.
+  // Safari stays silent for the first word, which is typed with the key that allows sounds.
+  await expect.poll(async () => (await readPlayed())?.slice(-2)).toEqual(['well 1 0.5 1.5', 'known 1 0.5 1.5'])
+  await page.waitForTimeout(500)
+  expect((await readPlayed())?.filter((sound) => !sound.startsWith('a '))).toHaveLength(2)
+})
+
 test.describe('the way through the pages', () => {
   test('Esc, the back button and the sidebar lead to the list', async ({ page }) => {
     await page.goto('/')

@@ -283,3 +283,41 @@ test.describe('part of speech in CET-4', () => {
     await expect.poll(spoken).toBe('爆炸的； 极易引起争论的；炸药')
   })
 })
+
+test.describe('capital letters', () => {
+  test('count as the same letter, unless the user wants them told apart', async ({ page }) => {
+    await start(page, 'cancel')
+    await type(page, 'CanCEL')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+  })
+
+  test('are a mistake for a small letter when the user wants them told apart', async ({ page }) => {
+    await setStorage(page, { isIgnoreCase: false })
+    await start(page, 'cancel')
+    await type(page, 'C')
+    await expect(wrongLetters(page)).toHaveCount(1)
+    await page.waitForTimeout(500)
+    await type(page, 'cancel')
+    await expect.poll(() => readWord(page)).toBe('explosive')
+  })
+})
+
+test('a curly quote types an apostrophe', async ({ page }) => {
+  await setStorage(page, { currentDict: 'cet6' })
+  await page.route('**/dicts/CET6_T.json', (route) =>
+    route.fulfill({ json: ["don't", "it's", 'remote'].map((name) => ({ name, trans: ['释义'], usphone: '', ukphone: '' })) }),
+  )
+  await start(page, "don't")
+  // A Mac with smart quotes gives these keys.
+  const press = (key: string) =>
+    page.evaluate((key) => window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true })), key)
+  await type(page, 'don')
+  await press('\u2019')
+  await type(page, 't')
+  await expect.poll(() => readWord(page)).toBe("it's")
+  await type(page, 'it')
+  await press('\u2018')
+  await type(page, 's')
+  await expect.poll(() => readWord(page)).toBe('remote')
+  await expect(wrongLetters(page)).toHaveCount(0)
+})
