@@ -44,6 +44,7 @@ import { useNavigate } from 'react-router-dom'
 /** How many articles of the user are on show before a click on "all". */
 const MAX_OWN = 3
 
+const LEVELS = [1, 2, 3] as const
 const HEADING = 'text-[15px] font-semibold text-gray-900 dark:text-gray-100'
 const ROW =
   'flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
@@ -122,7 +123,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
     id: library.id,
     name: isEnglish ? library.title : library.titleZh,
     // A search for an author shows the name that was found.
-    detail: isEnglish ? library.author : isSearching ? `${library.author} · ${library.about}` : library.about,
+    detail: isEnglish ? library.author : isSearching ? `${library.authorZh ?? library.author} · ${library.about}` : library.about,
     library,
     progress: progress.get(library.id),
   }))
@@ -432,7 +433,22 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
             {isSearching && found.length === 0 && (
               <p className="px-2 text-[13px] text-gray-500 dark:text-gray-400">{t('article.search.noneHint')}</p>
             )}
-            <ul>{shownLibrary.map(renderRow)}</ul>
+            {isSearching || kind !== 'all' ? (
+              <ul>{shownLibrary.map(renderRow)}</ul>
+            ) : (
+              // The whole library is long. The headings say where in it the user is.
+              LEVELS.map((level) => {
+                const items = shownLibrary.filter(({ library }) => library?.level === level)
+                return (
+                  <div key={level} className="mt-5 first-of-type:mt-3">
+                    <h3 className="px-2 pb-1 text-[13px] text-gray-500 dark:text-gray-400">
+                      {t('article.levelCount', { level: t(`article.levels.${level}`), total: items.length })}
+                    </h3>
+                    <ul>{items.map(renderRow)}</ul>
+                  </div>
+                )
+              })
+            )}
             <LibrarySources />
           </section>
         </div>

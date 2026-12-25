@@ -1,0 +1,60 @@
+[
+ [
+  {
+   "en": "Ask for unit, integration, or end-to-end tests as appropriate for the change.",
+   "zh": "根据改动的情况，要求有相应的单元测试、集成测试或端到端测试。"
+  },
+  {
+   "en": "In general, tests should be added in the same CL as the production code unless the CL is handling an emergency.",
+   "zh": "一般来说，测试应该和正式代码放在同一个改动（CL）里，除非这个改动是在处理紧急情况。"
+  }
+ ],
+ [
+  {
+   "en": "Make sure that the tests in the CL are correct, sensible, and useful.",
+   "zh": "要确保改动里的测试正确、合理、有用。"
+  },
+  {
+   "en": "Tests do not test themselves, and we rarely write tests for our tests - a human must ensure that tests are valid.",
+   "zh": "测试不会测试它自己，我们也很少给测试写测试，所以必须由人来确认测试是有效的。"
+  }
+ ],
+ [
+  {
+   "en": "Will the tests actually fail when the code is broken?",
+   "zh": "代码坏了的时候，这些测试真的会失败吗？"
+  },
+  {
+   "en": "If the code changes beneath them, will they start producing false positives?",
+   "zh": "如果底下的代码变了，它们会不会开始误报？"
+  },
+  {
+   "en": "Does each test make simple and useful assertions?",
+   "zh": "每个测试做的断言是不是简单而有用？"
+  },
+  {
+   "en": "Are the tests separated appropriately between different test methods?",
+   "zh": "测试有没有恰当地分到不同的测试方法里？"
+  }
+ ],
+ [
+  {
+   "en": "Remember that tests are also code that has to be maintained.",
+   "zh": "记住，测试也是需要维护的代码。"
+  },
+  {
+   "en": "Don't accept complexity in tests just because they aren't part of the main binary.",
+   "zh": "不要因为测试不属于主程序，就接受测试里的复杂。"
+  }
+ ],
+ [
+  {
+   "en": "Did the developer pick good names for everything?",
+   "zh": "开发者给每样东西都起了好名字吗？"
+  },
+  {
+   "en": "A good name is long enough to fully communicate what the item is or does, without being so long that it becomes hard to read.",
+   "zh": "好名字要足够长，能完整说明这个东西是什么、做什么，又不至于长到难读。"
+  }
+ ]
+]

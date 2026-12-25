@@ -2,9 +2,10 @@ Qwerty Learner: licenses of the texts in the article library
 
 Most texts of the library are in the public domain. The texts below are used
 under a license that asks to name the author and the license. Links and marks
-of emphasis were removed from all of them, and some are abridged; the page of
-each article says which. The Chinese translations were made by AI for Qwerty
-Learner and are not by the authors.
+of emphasis were removed from the English ones, and some are abridged; the page
+of each article says which. The Chinese translations were made by AI for Qwerty
+Learner and are not by the authors. The texts of the Chinese classics are the
+originals; their English translations were made by AI for Qwerty Learner.
 
 
 The Twelve-Factor App
@@ -12,8 +13,9 @@ https://github.com/heroku/12factor
 
 Articles: One Codebase, Many Deploys; Store Config in the Environment;
 Declare Your Dependencies; Stateless Processes; Fast Startup, Graceful
-Shutdown; Keep Dev and Prod Alike; Treat Logs as Event
-Streams; Backing Services as Attached Resources.
+Shutdown; Keep Dev and Prod Alike; Treat Logs as Event Streams; Backing
+Services as Attached Resources; Build, Release, Run; Scale Out with Processes;
+Admin Processes.
 
 The MIT License (MIT)
 
@@ -54,3 +56,39 @@ Semantic Versioning 2.0.0
 https://github.com/semver/semver
 By Tom Preston-Werner, used under the Creative Commons Attribution 3.0
 license: https://creativecommons.org/licenses/by/3.0/
+
+
+Choose a License
+https://github.com/github/choosealicense.com
+By GitHub, Inc. and contributors, used under the Creative Commons Attribution
+3.0 license: https://creativecommons.org/licenses/by/3.0/
+
+
+chinese-poetry
+https://github.com/chinese-poetry/chinese-poetry
+
+The Chinese texts of the Tang and Song poems, of The Analects, Mencius and the
+other Chinese classics. They were converted to simplified characters, and the
+notes about other versions of a character were left out.
+
+The MIT License (MIT)
+
+Copyright (c) 2016 JackeyGao
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

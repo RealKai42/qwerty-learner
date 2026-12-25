@@ -1,0 +1,80 @@
+[
+ [
+  {
+   "en": "A CL description is a public record of change, and it is important that it communicates:",
+   "zh": "改动说明（CL description）是对一次改动的公开记录，重要的是它要讲清楚："
+  }
+ ],
+ [
+  {
+   "en": "What change is being made?",
+   "zh": "做了什么改动？"
+  },
+  {
+   "en": "This should summarize the major changes such that readers have a sense of what is being changed",
+   "zh": "这里应该概括主要的改动，让读者知道改了什么，"
+  },
+  {
+   "en": "without needing to read the entire CL.",
+   "zh": "而不必把整个改动读一遍。"
+  }
+ ],
+ [
+  {
+   "en": "Why are these changes being made?",
+   "zh": "为什么要做这些改动？"
+  },
+  {
+   "en": "What contexts did you have as an author when making this change?",
+   "zh": "作为作者，你做这个改动时了解哪些背景？"
+  },
+  {
+   "en": "Were there decisions you made that aren't reflected in the source code? etc.",
+   "zh": "有没有哪些决定是你做了、却没有体现在源代码里的？等等。"
+  }
+ ],
+ [
+  {
+   "en": "The CL description will become a permanent part of our version control history",
+   "zh": "改动说明会成为版本控制历史里永久的一部分，"
+  },
+  {
+   "en": "and will possibly be read by hundreds of people over the years.",
+   "zh": "多年以后，可能有几百个人读到它。"
+  }
+ ],
+ [
+  {
+   "en": "Future developers will search for your CL based on its description.",
+   "zh": "将来的开发者会根据说明来搜索你的改动。"
+  },
+  {
+   "en": "Someone in the future might be looking for your change because of a faint memory of its relevance but without the specifics handy.",
+   "zh": "将来可能有人隐约记得你的改动和某件事有关，却记不清细节，于是来找它。"
+  },
+  {
+   "en": "If all the important information is in the code and not the description, it's going to be a lot harder for them to locate your CL.",
+   "zh": "如果所有重要的信息都在代码里而不在说明里，他们要找到你的改动就难得多。"
+  }
+ ],
+ [
+  {
+   "en": "And then, after they find the CL, will they be able to understand why the change was made?",
+   "zh": "然后，找到这个改动之后，他们能明白当初为什么要这样改吗？"
+  },
+  {
+   "en": "Reading source code may reveal what the software is doing but it may not reveal why it exists,",
+   "zh": "读源代码也许能看出软件在做什么，却未必能看出它为什么存在，"
+  },
+  {
+   "en": "which can make it harder for future developers to know whether they can move Chesterton's fence.",
+   "zh": "这会让将来的开发者更难判断，自己能不能挪动这道“切斯特顿的栅栏”。"
+  }
+ ],
+ [
+  {
+   "en": "A well-written CL description will help those future engineers - sometimes, including yourself!",
+   "zh": "一份写得好的改动说明会帮到那些将来的工程师，有时候，那个人就是你自己！"
+  }
+ ]
+]

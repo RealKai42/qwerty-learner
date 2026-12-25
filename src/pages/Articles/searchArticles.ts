@@ -105,6 +105,11 @@ const KIND_NAMES: Record<LibraryArticle['kind'], string[]> = {
   speech: ['演讲', '演说', 'speech', 'speeches'],
   tech: ['技术', '编程', '程序员', '代码', '软件', 'tech', 'technology', 'programming'],
   story: ['故事', '儿童', 'story', 'stories'],
+  nonfiction: ['纪实', '非虚构', '传记', '回忆录', '自传', 'nonfiction', 'memoir'],
+}
+const CHINESE_CLASSIC_NAMES = {
+  poem: ['古诗', '诗词', '古诗词', '中国古诗', '国学'],
+  text: ['中国古文', '古文', '文言文', '国学', '课文'],
 }
 const LEVEL_NAMES = {
   1: ['简单', '容易', '入门', '初级', 'easy'],
@@ -116,12 +121,14 @@ const SHORT = 150
 const LONG = 350
 
 const libraryFields = new Map(
-  libraryArticles.map(({ id, title, titleZh, about, author, kind, level, year, wordCount, license }) => [
+  libraryArticles.map(({ id, title, titleZh, about, author, authorZh, kind, level, year, wordCount, license }) => [
     id,
     [
       toField(titleZh, 5),
       toField(title, 5),
       toField(author, 4),
+      // Whoever looks for 古文 or 唐诗 means these.
+      ...(authorZh ? [authorZh, ...CHINESE_CLASSIC_NAMES[kind === 'poem' ? 'poem' : 'text']].map((name) => toField(name, 4)) : []),
       ...(articleAuthorNames[author] ?? []).map((name) => toField(name, 4)),
       ...(articleWords[id] ?? []).map((name) => toField(name, 4)),
       ...KIND_NAMES[kind].map((name) => toField(name, 3)),
