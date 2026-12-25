@@ -235,6 +235,8 @@ test('the mistakes of a dictionary are rows like the error book, in a window tha
   const dialog = page.getByRole('dialog')
   const size = () => dialog.evaluate((element) => JSON.stringify(element.getBoundingClientRect()))
   await expect(dialog.getByRole('radio', { name: '错题', exact: true })).toBeVisible()
+  // The dialog grows a little while it opens.
+  await dialog.evaluate((element) => Promise.all(element.getAnimations().map(({ finished }) => finished)))
   const before = await size()
   await dialog.getByRole('radio', { name: '错题', exact: true }).click()
   await expect(dialog.locator('table')).toHaveCount(0)
