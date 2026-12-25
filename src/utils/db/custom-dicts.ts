@@ -207,16 +207,16 @@ const leaveBehind = (word: ICustomWord, name: string, now: number, more: Partial
 /**
  * Changes the spelling of a word, and returns whether that was possible: a dictionary has each word once. After a
  * corrected typo, the records of the old spelling belong to the new one. Another word takes the place of the old one,
- * whose mistakes must not become its own.
+ * whose mistakes must not become its own. `areBothWords` is for when that is known already, see `finishRename`.
  */
-export async function renameCustomWord(id: string, name: string, now = Date.now()): Promise<boolean> {
+export async function renameCustomWord(id: string, name: string, now = Date.now(), areBothWords = false): Promise<boolean> {
   const dictId = await changeCustomDicts(async () => {
     const word = await customDictDB.words.get(id)
     if (!word || word.deleted) return undefined
     const others = await wordsOf(word.dict).toArray()
     if (others.some((other) => other.id !== id && !other.deleted && toNameKey(other.name) === toNameKey(name))) return undefined
     const time = timeAfter(word, now)
-    const isTypo = isCorrection(word.name, name)
+    const isTypo = !areBothWords && isCorrection(word.name, name)
     if (!isTypo) await leaveBehind(word, word.name, now)
     const oldNames = isTypo ? Array.from(new Set([...(word.oldNames ?? []), word.name])).filter((oldName) => oldName !== name) : undefined
     // The phonetics of the old word are wrong now. See `finishRename`.

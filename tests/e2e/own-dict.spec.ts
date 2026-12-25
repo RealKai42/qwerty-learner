@@ -416,3 +416,29 @@ test('a word that is also practiced in a dictionary of the site is still reviewe
   await expect.poll(() => readWord(page)).toBe('_'.repeat('cancel'.length))
   await expect(page.getByText(/取消/).first()).toBeVisible()
 })
+
+test('another word that looks alike is told apart in the first write, so that closing the page can not come in between', async ({
+  page,
+}) => {
+  const rows = words()
+  rows[1] = { ...rows[1], name: 'bank' }
+  await writeDicts(page, { dicts: [dict()], words: rows })
+  await edit(page)
+  // The names of the word in every write to the database.
+  await page.evaluate(() => {
+    const written: unknown[] = []
+    Object.assign(window, { written })
+    const put = IDBObjectStore.prototype.put
+    IDBObjectStore.prototype.put = function (...args: Parameters<typeof put>) {
+      if (this.name === 'words') written.push([args[0].name, !!args[0].replacedAt])
+      return put.apply(this, args)
+    }
+  })
+  await field(page, 'bank').fill('tank')
+  // The files with the letters b and t are there before the user has finished.
+  await page.waitForLoadState('networkidle')
+  await field(page, 'bank').press('Enter')
+  await expect(field(page, 'tank')).toBeVisible()
+  expect(await page.evaluate(() => (window as unknown as { written: unknown[] }).written[0])).toEqual(['tank', true])
+  expect(await rowOf(page, 'bank')).toMatchObject({ deleted: true })
+})

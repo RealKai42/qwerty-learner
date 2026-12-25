@@ -59,11 +59,14 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
     }
     if (issue) return
     try {
-      if (!(await renameCustomWord(row.id, next))) {
+      const lookUp = Promise.all([findWord(next), findWord(row.name)])
+      // Most often the site has answered while the user was typing. Otherwise the new spelling is saved first.
+      const known = await Promise.race([lookUp, new Promise<undefined>((resolve) => window.setTimeout(resolve))])
+      if (!(await renameCustomWord(row.id, next, Date.now(), !!known && known.every(Boolean)))) {
         setName(row.name)
         return
       }
-      const [found, old] = await Promise.all([findWord(next), findWord(row.name)])
+      const [found, old] = await lookUp
       const { usphone = '', ukphone = '' } = found ?? {}
       await finishRename(row.id, { oldName: row.name, name: next, areBothWords: !!found && !!old, usphone, ukphone })
     } catch {
@@ -99,7 +102,11 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
         autoCapitalize="off"
         aria-label={t('ownDict.wordOf', { word: row.name })}
         aria-invalid={!!issue}
-        onChange={(event) => setName(event.target.value)}
+        onChange={(event) => {
+          setName(event.target.value)
+          void findWord(row.name)
+          void findWord(event.target.value)
+        }}
         onBlur={saveName}
         onKeyDown={(event) => {
           if (event.nativeEvent.isComposing) return
