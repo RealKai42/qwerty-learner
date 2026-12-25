@@ -1,13 +1,13 @@
 import type { Card } from './layout'
 import { CARD_WIDTH } from './layout'
 import type { Assets } from './paint'
-import { SAVED_SCALE, paintCard, toBlob } from './paint'
+import { paintCard } from './paint'
+import { usePicture } from './usePicture'
 import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
-import { recordShareAction } from '@/utils'
 import { Dialog, Transition } from '@headlessui/react'
 import type { KeyboardEvent, ReactNode } from 'react'
-import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
+import { Fragment, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconX from '~icons/tabler/x'
 
@@ -41,11 +41,7 @@ type PictureDialogProps<T extends string> = {
 }
 
 const THUMB_WIDTH = 57
-/** How long the button says that the picture was copied, in milliseconds. */
-const COPIED_TIME = 2000
 export const LARGE = '!h-9 !px-4'
-
-const canCopy = () => typeof ClipboardItem !== 'undefined' && typeof navigator.clipboard?.write === 'function'
 
 function Thumb({ card, assets }: { card: Card; assets: Assets }) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -78,50 +74,8 @@ export default function PictureDialog<T extends string>({
   const primaryRef = useRef<HTMLButtonElement>(null)
   const groupRef = useRef<HTMLDivElement>(null)
 
-  const [shown, setShown] = useState<{ url: string; blob: Blob; card: Card }>()
-  const [hasPaintFailed, setHasPaintFailed] = useState(false)
-  /** What to do as soon as the picture that the user chose is there. */
-  const [queued, setQueued] = useState<'copy' | 'save'>()
-  const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle')
-
   const card = options.find(({ id }) => id === selected)?.card
-
-  // The preview is the file that is saved, so the two cannot differ.
-  useEffect(() => {
-    if (!card || !assets) return
-    let isCurrent = true
-    setHasPaintFailed(false)
-    const canvas = document.createElement('canvas')
-    try {
-      paintCard(canvas, card, assets, SAVED_SCALE)
-    } catch {
-      setHasPaintFailed(true)
-      return
-    }
-    toBlob(canvas).then(
-      (blob) => {
-        if (!isCurrent) return
-        setCopyState('idle')
-        setShown({ url: URL.createObjectURL(blob), blob, card })
-      },
-      () => isCurrent && setHasPaintFailed(true),
-    )
-    return () => {
-      isCurrent = false
-    }
-  }, [card, assets])
-
-  const shownUrl = shown?.url
-  useEffect(() => {
-    if (!shownUrl) return
-    return () => URL.revokeObjectURL(shownUrl)
-  }, [shownUrl])
-
-  useEffect(() => {
-    if (copyState !== 'copied') return
-    const timer = window.setTimeout(() => setCopyState('idle'), COPIED_TIME)
-    return () => window.clearTimeout(timer)
-  }, [copyState])
+  const { shown, isReady, hasPaintFailed, copyState, hasCopy, press } = usePicture({ card, assets, getFileName, trackedStyle, isWaiting })
 
   // With many pictures, the chosen one can be outside of the row.
   const hasOptions = options.length > 0 && !!assets
@@ -131,39 +85,6 @@ export default function PictureDialog<T extends string>({
     if (!row || !button) return
     row.scrollLeft = button.offsetLeft + button.offsetWidth / 2 - row.clientWidth / 2
   }, [selected, hasOptions])
-
-  /** Whether the picture on show is the one that the user chose, or stays because the other did not load. */
-  const isReady = shown !== undefined && shown.card === card && !isWaiting
-
-  const copy = useCallback(async () => {
-    if (!shown) return
-    try {
-      await navigator.clipboard.write([new ClipboardItem({ 'image/png': shown.blob })])
-      setCopyState('copied')
-      recordShareAction('copy', trackedStyle)
-    } catch {
-      setCopyState('failed')
-    }
-  }, [shown, trackedStyle])
-
-  const save = useCallback(async () => {
-    if (!shown) return
-    const { saveAs } = await import('file-saver')
-    saveAs(shown.blob, getFileName())
-    recordShareAction('download', trackedStyle)
-  }, [shown, getFileName, trackedStyle])
-
-  useEffect(() => {
-    if (!queued || !isReady) return
-    setQueued(undefined)
-    if (queued === 'copy') copy()
-    else save()
-  }, [queued, isReady, copy, save])
-  /** An early press waits, so that it never takes the picture before. The browsers want the copying in the click itself. */
-  const press = (action: 'copy' | 'save') => {
-    if (!isReady) return shown && setQueued(action)
-    return action === 'copy' ? copy() : save()
-  }
 
   /** The arrows go through the pictures from everywhere in the dialog. */
   const onKeyDown = (event: KeyboardEvent) => {
@@ -178,7 +99,6 @@ export default function PictureDialog<T extends string>({
     if (groupRef.current?.contains(document.activeElement)) buttons?.[options.indexOf(next)]?.focus({ preventScroll: true })
   }
 
-  const hasCopy = canCopy()
   const hasNoPicture = !shown && (hasFailed || hasPaintFailed)
   // A disabled button cannot take the focus that the dialog opens with, so these only look and say that they wait.
   const waiting = shown ? '' : 'cursor-default opacity-40'

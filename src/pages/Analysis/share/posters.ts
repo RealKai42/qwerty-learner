@@ -40,12 +40,35 @@ export type BooksPoster = Base &
     /** Oldest first. A text that the user pasted has no name here, because it can be private. */
     books: { name: string; lineCount: number }[]
   }
-export type Poster = DotsPoster | DaysPoster | HoursPoster | SpeedPoster | DictPoster | KeyPoster | MixPoster | PausesPoster | BooksPoster
+export type YearPoster = Base & {
+  kind: 'year'
+  /** The level of each of the 365 days, and the first day that has not come yet. */
+  levels: (0 | 1 | 2 | 3 | 4)[]
+  futureFrom: number
+  note: string
+  /** Up to three. */
+  figures: { value: string; unit: string }[]
+  /** The dictionary with the most practice. */
+  most?: { label: string; name: string }
+}
+/** The ones that the page of the statistics offers. */
+export type SharePoster =
+  | DotsPoster
+  | DaysPoster
+  | HoursPoster
+  | SpeedPoster
+  | DictPoster
+  | KeyPoster
+  | MixPoster
+  | PausesPoster
+  | BooksPoster
+export type Poster = SharePoster | YearPoster
 export type PosterKind = Poster['kind']
 
 type Colors = { background: string; ink: string; sub: string }
 
 const COLORS: Record<Exclude<PosterKind, 'hours'>, Colors> = {
+  year: { background: '#d9351e', ink: '#fff6e6', sub: '#ffc9b0' },
   words: { background: '#211e55', ink: '#ffffff', sub: '#b3b0e6' },
   sentences: { background: '#0f3d3e', ink: '#ffffff', sub: '#a3cdc9' },
   days: { background: '#ffeee4', ink: '#3b1a10', sub: '#8f5f4d' },
@@ -447,8 +470,67 @@ function layoutBooks({ books }: BooksPoster, measure: Measure): Op[] {
   }).flat()
 }
 
+/** Exactly 365 squares, one for each day of the year. */
+const YEAR_2026 = [
+  '.######.....####.....######.....####..',
+  '########...######...########...######.',
+  '########..########..########..########',
+  '###..###..###..###..###..###..###..###',
+  '.....###..###..###.......###..###..###',
+  '.....###..###..###.......###..###.....',
+  '.....###..###..###.......###..########',
+  '########..###..###..########..########',
+  '########..###..###..########..########',
+  '########..###..###..########..###..###',
+  '###.......###..###..###.......###..###',
+  '###.......###..###..###.......###..###',
+  '########..########..########..########',
+  '########...######...########...######.',
+  '########....####....########....####..',
+]
+export const YEAR_COLORS = ['#b72a16', '#ff9166', '#ffbc8c', '#ffdcae', '#fff6e0']
+
+/** The column and the row of the square of each day. They go down each column, and from the left to the right. */
+export const getYearCells = (): [x: number, y: number][] =>
+  Array.from(YEAR_2026[0], (_, x) => YEAR_2026.flatMap((row, y): [number, number][] => (row[x] === '#' ? [[x, y]] : []))).flat()
+
+/** The days to come are there, but fainter. */
+const YEAR_TO_COME = '#c42f1a'
+
+function layoutYear({ levels, futureFrom, note, figures, most }: YearPoster, colors: Colors, measure: Measure): Op[] {
+  const size = ROOM / YEAR_2026[0].length
+  const top = 72
+  const ops: Op[] = getYearCells().map(([x, y], day) => ({
+    type: 'box',
+    x: MARGIN + x * size,
+    y: top + y * size,
+    width: size * 0.84,
+    height: size * 0.84,
+    radius: size * 0.2,
+    color: day >= futureFrom ? YEAR_TO_COME : YEAR_COLORS[levels[day]],
+  }))
+  const value: Font = { family: 'number', size: 36, weight: 800, spacing: -0.02 }
+  const small: Font = { family: 'sans', size: 12, weight: 400 }
+  ops.push(label(note, MARGIN, top + YEAR_2026.length * size + 21, { ...NOTE, size: 11 }, colors.sub))
+  const column = ROOM / figures.length
+  figures.forEach((figure, index) => {
+    const x = MARGIN + index * column
+    ops.push(label(figure.value, x - 1, 290, shrink(figure.value, value, column - 14, measure), colors.ink))
+    ops.push(label(figure.unit, x, 311, small, colors.sub))
+  })
+  if (most) {
+    const labelWidth = measure(most.label, small).width
+    const font: Font = { family: 'number', size: 17, weight: 700 }
+    ops.push(label(most.label, MARGIN, 359, small, colors.sub))
+    ops.push(label(fitText(most.name, font, ROOM - labelWidth - 9, measure), MARGIN + labelWidth + 9, 359.5, font, colors.ink))
+  }
+  return ops
+}
+
 function layoutContent(poster: Poster, colors: Colors, measure: Measure): Op[] {
   switch (poster.kind) {
+    case 'year':
+      return layoutYear(poster, colors, measure)
     case 'words':
     case 'sentences':
       return [...layoutFigure(poster, colors, measure), ...layoutDots(poster)]
@@ -471,9 +553,17 @@ function layoutContent(poster: Poster, colors: Colors, measure: Measure): Op[] {
   }
 }
 
-export function layoutPoster(poster: Poster, { date, slogan }: { date: string; slogan: string }, measure: Measure): Card {
+export const getPosterGround = (kind: Exclude<PosterKind, 'hours'>) => COLORS[kind].background
+
+/** The colours of the ground, of the text and of the smaller text. */
+export function getPosterColors(poster: Poster): Colors {
   const { background, ink, sub }: Colors = poster.kind === 'hours' ? getHourColors(poster.start) : COLORS[poster.kind]
-  const colors = { background, ink, sub }
+  return { background, ink, sub }
+}
+
+export function layoutPoster(poster: Poster, { date, slogan }: { date: string; slogan: string }, measure: Measure): Card {
+  const colors = getPosterColors(poster)
+  const { background, sub } = colors
   return {
     background,
     ops: [

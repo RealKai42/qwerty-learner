@@ -1,7 +1,7 @@
 import type { Font, Measure, Op } from '@/components/ShareCard/layout'
 import { CARD_WIDTH, FOOT_TOP } from '@/components/ShareCard/layout'
 import type { Poster } from '@/pages/Analysis/share/posters'
-import { MAX_BOOKS, layoutPoster } from '@/pages/Analysis/share/posters'
+import { MAX_BOOKS, YEAR_COLORS, getYearCells, layoutPoster } from '@/pages/Analysis/share/posters'
 import { getChapterLevel, getDayLevel, isPause } from '@/pages/Analysis/stats/levels'
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
@@ -156,6 +156,17 @@ const books = (count: number, getName: (index: number) => string = () => '小红
   books: range(count, (index) => ({ name: getName(index), lineCount: lineCount * (index % 3) })),
 })
 
+type Year = Extract<Poster, { kind: 'year' }>
+const year = (values: string[], name?: string, futureFrom = 365): Year => ({
+  ...base,
+  kind: 'year',
+  levels: range(365, (index) => (index % 5) as 0 | 1 | 2 | 3 | 4),
+  futureFrom,
+  note: '一格是一天，越亮练得越多',
+  figures: values.map((value, index) => ({ value, unit: ['天', '个单词', '小时'][index] })),
+  most: name ? { label: '练得最多', name } : undefined,
+})
+
 const PAUSE_WORDS = [
   { parts: ['pneumonoultramicroscopic', 'silicovolcanoconiosis'], pauses: [9000] },
   { parts: ['a', 'b', 'c', 'd', 'e', 'f'], pauses: [401, 5000, 700, 800, 900] },
@@ -183,6 +194,10 @@ const EXTREMES: [string, Poster][] = [
   ['long titles', books(20, () => '一个名字特别特别长的英文文章的中文标题《上》（节选）')],
   ['English titles', books(20, () => 'The Life and Opinions of Tristram Shandy, Gentleman')],
   ['no titles', books(5, () => '')],
+  ['a year', year(['145', '3,471', '5.8'], 'CET-4', 363)],
+  ['a great year', year(['365', '108,888', '2,888.8'], '人教版高中英语选择性必修第四册上下两册合订本的词汇表')],
+  ['a year with a long English name', year(['365', '20,000', '365'], 'Categorized Vocabulary for the Graduate Entrance Examination')],
+  ['a year of only sentences without a dictionary', year(['7', '12'])],
 ]
 
 test('nothing leaves the card or runs into the foot, however little or much there is', () => {
@@ -259,6 +274,21 @@ test('the calendar has a square for each day, under the day of the week that it 
   expect(december[0].color).not.toBe(december[1].color)
   expect(new Set(december.slice(1, 25).map(({ color }) => color)).size).toBe(1)
   expect(december[25].color).not.toBe(december[24].color)
+})
+
+test('the year is made of 365 squares, one for each day from the left to the right', () => {
+  const cells = getYearCells()
+  expect(cells).toHaveLength(365)
+  expect(new Set(cells.map(String)).size).toBe(365)
+  // Down each column first.
+  expect([...cells].sort(([ax, ay], [bx, by]) => ax - bx || ay - by)).toEqual(cells)
+
+  const boxes = boxesOf(year(['1', '2', '3'], 'CET-4', 363)).slice(0, 365)
+  expect(boxes.slice(0, 5).map(({ color }) => color)).toEqual(YEAR_COLORS)
+  expect(boxes[362].color).toBe(YEAR_COLORS[362 % 5])
+  // The last two days have not come yet, which is not the same as a day without practice.
+  expect(boxes[363].color).toBe(boxes[364].color)
+  expect(YEAR_COLORS).not.toContain(boxes[363].color)
 })
 
 test('the clock marks the hours of its title, and has a mark for every other hour', () => {
@@ -399,5 +429,25 @@ test('the fonts have every character of the texts that are always on the picture
         '年月日',
       ]),
     ).toEqual([])
+  }
+})
+
+test('the fonts have every character of the review of the year', () => {
+  const coverage: Record<string, string> = JSON.parse(readFileSync('src/components/ShareCard/fonts/coverage.json', 'utf-8'))
+  for (const language of ['zh', 'en']) {
+    const { analysis, yearReview } = JSON.parse(readFileSync(`src/locales/${language}/translation.json`, 'utf-8'))
+    const { words, sentences, days } = analysis.share
+    const texts = [
+      ...Object.values<string>(yearReview.pictures),
+      ...Object.values<string>(yearReview.summary),
+      ...[words, sentences, days].flatMap(({ unit_one = '', unit_other }) => [unit_one, unit_other]),
+      // Of the hours, and the names of the pictures in the topics.
+      analysis.totals.hours,
+      analysis.totals.minutes,
+      ...Object.values<string>(analysis.share.names),
+    ]
+    expect(texts.every((text) => typeof text === 'string')).toBe(true)
+    const letters = texts.join('').replace(/\{\{\w+\}\}/g, '')
+    expect(Array.from(letters).filter((letter) => !coverage['share-sans-400'].includes(letter))).toEqual([])
   }
 })

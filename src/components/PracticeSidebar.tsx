@@ -1,13 +1,17 @@
 import SidebarMark from './SidebarMark'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
-import { AnalysisPage, ArticlesPage, ErrorBookPage, SentencePage, WordBookPage } from '@/pages'
+import { seenReviewAtom, useYearReview } from '@/hooks/useYearReview'
+import { AnalysisPage, ArticlesPage, ErrorBookPage, SentencePage, WordBookPage, YearReviewPage } from '@/pages'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
+import { REVIEW_PATH, REVIEW_YEAR } from '@/utils/yearReview'
+import { useAtomValue } from 'jotai'
 import type { ComponentType, MouseEvent, ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
 import IconSentences from '~icons/tabler/align-left'
 import IconBookmarks from '~icons/tabler/bookmarks'
+import IconYear from '~icons/tabler/calendar-star'
 import IconChartBar from '~icons/tabler/chart-bar'
 import IconArticles from '~icons/tabler/file-text'
 import IconWords from '~icons/tabler/letter-case'
@@ -67,6 +71,8 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const leaveArticle = useLeaveArticle()
   const practicePath = usePracticePath()
   const nextPageState = useNextPageState()
+  const hasYearReview = useYearReview()
+  const seenReview = useAtomValue(seenReviewAtom)
 
   return (
     <div className="absolute inset-y-0 left-0 z-20 flex w-12 flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 [scrollbar-width:none] lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
@@ -106,6 +112,18 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
             onClick={pathname === path ? undefined : record}
           />
         ))}
+        {hasYearReview && (
+          <SidebarLink
+            to={REVIEW_PATH}
+            Icon={IconYear}
+            text={t('sidebar.yearReview')}
+            label={t('yearReview.title', { year: REVIEW_YEAR })}
+            current={undefined}
+            isNew={seenReview !== REVIEW_YEAR}
+            state={nextPageState}
+            preload={YearReviewPage.preload}
+          />
+        )}
       </nav>
       {/* A tool of the page on show, not another page. */}
       {children && <span aria-hidden="true" className={SEPARATOR} />}
@@ -121,13 +139,15 @@ type SidebarLinkProps = {
   text: string
   label?: string
   current: 'page' | 'true' | undefined
+  /** Has a dot until it is opened. */
+  isNew?: boolean
   state?: object
   preload?: () => Promise<unknown>
   /** A click that opens a new tab does not call it. */
   onClick?: (event: MouseEvent) => void
 }
 
-function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }: SidebarLinkProps) {
+function SidebarLink({ to, Icon, text, label, current, isNew = false, state, preload, onClick }: SidebarLinkProps) {
   return (
     <Link
       to={to}
@@ -145,6 +165,7 @@ function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }
       className={`${ITEM} ${current ? ITEM_ON : ITEM_OFF}`}
     >
       {current && <SidebarMark path={to} />}
+      {isNew && <span aria-hidden="true" className="absolute left-[calc(50%+7px)] top-[7px] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
       <Icon className={`${ICON} ${current ? 'text-indigo-600 dark:text-indigo-300' : ''}`} />
       <span>{text}</span>
     </Link>
