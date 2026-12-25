@@ -69,13 +69,14 @@ function createIndex(): IndexedDictionary[] {
       add(tag, 3)
       add(englishTags[tag], 3)
     })
-    aliases.forEach(({ texts, ids, tags: aliasTags, categories, text, wasName }) => {
+    aliases.forEach(({ texts, ids, tags: aliasTags, categories, text, wasName, wasDescription }) => {
       const position = ids?.indexOf(id) ?? -1
       const isMatch = aliasTags?.some((tag) => tags.includes(tag)) || categories?.includes(category) || text?.test(`${name} ${description}`)
       if (position < 0 && !isMatch) return
       const weight = position < 0 ? 3.9 : 4 - position / 1000
-      // People still search for the name a dictionary had, so it counts as a name, a little after the name of today.
-      texts.forEach((text) => fields.push({ ...text, weight: wasName ? 3.5 : weight, isAlias: !wasName }))
+      // People still search for the name or the description a dictionary had, so they count as such, a little after those of today.
+      const formerWeight = wasName ? 3.5 : wasDescription ? 1.8 : undefined
+      texts.forEach((text) => fields.push({ ...text, weight: formerWeight ?? weight, isAlias: !formerWeight }))
     })
     return { dictionary, fields }
   })
@@ -169,7 +170,7 @@ export function searchDictionaries(query: string): Dictionary[] {
 export function findKnownNames(query: string): string[] {
   const { text } = toSearchText(query)
   const names = dictionaryAliases
-    .flatMap(({ words, wasName }) => (wasName ? [] : words))
+    .flatMap(({ words, wasName, wasDescription }) => (wasName || wasDescription ? [] : words))
     .map((name) => ({ name, text: toSearchText(name).text }))
     .filter((name) => text.includes(name.text))
     .sort((a, b) => b.text.length - a.text.length)

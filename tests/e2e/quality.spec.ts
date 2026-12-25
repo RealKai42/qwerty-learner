@@ -332,3 +332,17 @@ test('the search of the articles stays beside the way out, and shows its results
   await page.keyboard.press('Escape')
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
+
+test('a dictionary is found by the words of the description it had', async ({ page }) => {
+  await page.goto('/gallery')
+  const search = page.getByPlaceholder(/搜索词典/)
+  for (const [query, name] of [
+    ['托福词以类记', 'zhanghongyan TOEFL'],
+    ['python api', 'Python'],
+    ['linux command', 'Linux'],
+    ['高考常见词', '高考'],
+  ]) {
+    await search.fill(query)
+    await expect(page.getByRole('button', { name: new RegExp(`^${name}`) }).first(), query).toBeVisible()
+  }
+})
