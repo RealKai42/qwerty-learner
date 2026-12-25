@@ -1,3 +1,4 @@
+import DictationSoundSwitch from '../DictationSoundSwitch'
 import SettingScroll from './SettingScroll'
 import SelectBox from '@/components/ui/select-box'
 import { SettingGroup, SettingRow, SettingSlider, SettingSwitch } from '@/components/ui/setting-row'
@@ -31,6 +32,7 @@ export default function SoundSetting() {
           checked={pronunciationConfig.isOpen}
           onChange={(isOpen) => setPronunciationConfig((old) => ({ ...old, isOpen }))}
         />
+        {pronunciationConfig.isOpen && <DictationSoundSwitch />}
         <SettingSlider
           label={t('settings.sound.volume')}
           value={pronunciationConfig.volume * 100}

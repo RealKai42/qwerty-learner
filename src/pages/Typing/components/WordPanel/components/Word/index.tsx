@@ -110,7 +110,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   // const wordLogUploader = useMixPanelWordLogUploader(state)
   const [playKeySound, playBeepSound, playHintSound] = useKeySounds()
   const pronunciationIsOpen = useAtomValue(pronunciationIsOpenAtom)
-  const isLoopPronunciation = useAtomValue(pronunciationConfigAtom).isLoop
+  const { isLoop: isLoopPronunciation, isAutoPlayInDictation } = useAtomValue(pronunciationConfigAtom)
   const [isHoveringWord, setIsHoveringWord] = useState(false)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
@@ -747,7 +747,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
             <WordPronunciationIcon
               word={word}
               lang={currentLanguage}
-              autoPlay={isTyping}
+              autoPlay={isTyping && (isAutoPlayInDictation || !wordDictationConfig.isOpen)}
               canUsePreloaded
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}
