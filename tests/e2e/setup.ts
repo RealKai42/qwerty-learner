@@ -1,10 +1,59 @@
-import { type Page, test as base } from '@playwright/test'
+import { type BrowserContext, type Page, test as base, expect } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
 const silentAudio = readFileSync('tests/e2e/fixtures/silent.m4a')
 
+/** The group chat picture always comes from the main site, so that the mirror has the latest one too. */
+const OWN_SITE = 'qwerty.kaiyi.cool'
+/** The statistics of the real site. The tests run the production build, so without this they would count as visitors. */
+const STATISTICS = /(^|\.)(mixpanel\.com|googletagmanager\.com|google-analytics\.com)$/
+const isLocal = ({ protocol, hostname }: URL) => !protocol.startsWith('http') || hostname === '127.0.0.1'
+
+/** Keeps the pages of a context off the internet, and tells `report` what the user would not see but should not happen. */
+async function guard(context: BrowserContext, report: (problem: string) => void) {
+  context.on('weberror', (webError) => {
+    const error = webError.error()
+    report(`An error that nothing caught: ${error.stack || error.message || 'without a message'}`)
+  })
+  await context.route(
+    (url) => !isLocal(url),
+    (route) => {
+      const url = new URL(route.request().url())
+      // Prefetch downloads the next word without playing it. Count play() calls.
+      if (url.hostname === 'dict.youdao.com') return route.fulfill({ status: 200, contentType: 'audio/mp4', body: silentAudio })
+      if (url.hostname !== OWN_SITE && !STATISTICS.test(url.hostname)) report(`A request to a site that the tests do not know: ${url.href}`)
+      return route.abort()
+    },
+  )
+}
+
+type Fixtures = {
+  /** The errors that a test causes on purpose. Any other error on a page fails the test, also if everything looks right. */
+  expectedErrors: RegExp[]
+  watchPages: void
+  closeWindows: void
+}
+
 /** Opens every page on CET-4 chapter 1 with fixed settings and silent pronunciation. */
-export const test = base.extend<{ closeWindows: void }>({
+export const test = base.extend<Fixtures>({
+  expectedErrors: [[], { option: true }],
+
+  watchPages: [
+    async ({ browser, expectedErrors }, use) => {
+      const problems: string[] = []
+      const watch = (context: BrowserContext) => {
+        // A context that is closed right away cannot be guarded any more, and does not need it.
+        guard(context, (problem) => problems.push(problem)).catch(() => undefined)
+      }
+      // This includes the windows that a test opens with `browser.newContext()`.
+      browser.on('context', watch)
+      await use()
+      browser.off('context', watch)
+      expect(problems.filter((problem) => !expectedErrors.some((expected) => expected.test(problem)))).toEqual([])
+    },
+    { auto: true },
+  ],
+
   // Playwright leaves the contexts of `browser.newContext()` open until its browser closes, which is after hundreds of tests.
   // In WebKit each of them takes a few hundred megabytes, and the machine ran out of memory.
   closeWindows: [
@@ -49,15 +98,6 @@ export const test = base.extend<{ closeWindows: void }>({
         return pending
       }
     })
-
-    // Prefetch downloads the next word without playing it. Count play() calls.
-    await page.route('**/dict.youdao.com/**', (route) =>
-      route.fulfill({
-        status: 200,
-        contentType: 'audio/mp4',
-        body: silentAudio,
-      }),
-    )
 
     await use(page)
   },

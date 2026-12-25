@@ -18,6 +18,9 @@ export default defineConfig({
     trace: 'on-first-retry',
     colorScheme: 'light',
     locale: 'zh-CN',
+    // Nobody listens there. setup.ts answers the requests to other sites, but a page that closes can still send its statistics past it,
+    // and the tests must not count as visitors of the real site.
+    proxy: { server: 'http://127.0.0.1:9', bypass: '127.0.0.1' },
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
