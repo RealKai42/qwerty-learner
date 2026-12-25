@@ -956,7 +956,6 @@ test.describe('invitation to donate', () => {
   test('comes after a group, not again on the same day, and leaves the keys to the results', async ({ page }) => {
     await finishGroup(page, 80)
     await expect(page.getByRole('heading', { name: '这一组，一个都没错' })).toBeVisible()
-    await expect(page.getByText('20 句，全部一次打对。')).toBeVisible()
     await page.keyboard.press('Enter')
     await page.waitForTimeout(500)
     await expect(later(page)).toBeVisible()

@@ -68,7 +68,7 @@ export default function ReasonPicture({ reason, stats, town, isSpecial }: Reason
 
 function Rows({ rows }: { rows: [string, string][] }) {
   return (
-    <dl className="space-y-0.5 text-sm min-[850px]:space-y-1.5">
+    <dl className="space-y-0.5 text-sm min-[850px]:space-y-1">
       {rows.map(([name, value]) => (
         <div key={name} className="flex justify-between gap-3 whitespace-nowrap tabular-nums">
           <dt className="text-gray-600">{name}</dt>
@@ -86,7 +86,11 @@ export function Receipt({ words, hasNote }: { words: number; hasNote?: boolean }
   return (
     <div className="mx-auto w-[264px] min-[850px]:w-[228px] [&:lang(en)]:w-[336px] min-[850px]:[&:lang(en)]:w-[228px]">
       <div className={`${styles.receipt} drop-shadow-[0_6px_10px_rgb(40_36_110/0.25)]`}>
-        <div className={`${styles.paper} bg-white px-5 pb-4 pt-3 text-gray-900 min-[850px]:py-6`}>
+        <div
+          className={`${styles.paper} bg-white px-5 pb-4 pt-3 text-gray-900 ${
+            hasNote ? 'min-[850px]:pb-5 min-[850px]:pt-4' : 'min-[850px]:py-6'
+          }`}
+        >
           <div className="flex items-baseline justify-between gap-3 whitespace-nowrap min-[850px]:block">
             <p className="text-[15px] font-semibold">Qwerty Learner</p>
             <p className="flex justify-between text-[13px] tabular-nums text-gray-500 min-[850px]:mt-0.5">
@@ -94,7 +98,7 @@ export function Receipt({ words, hasNote }: { words: number; hasNote?: boolean }
               <span className="hidden min-[850px]:inline [&:lang(en)]:hidden">{dayjs().format('YYYY.MM.DD')}</span>
             </p>
           </div>
-          <div className="mt-2 border-y border-dashed border-gray-300 py-2 min-[850px]:mt-3 min-[850px]:py-3">
+          <div className="mt-2 border-y border-dashed border-gray-300 py-2 min-[850px]:mt-2.5 min-[850px]:py-2.5">
             <Rows
               rows={[
                 [text('words'), text('free')],
@@ -108,7 +112,7 @@ export function Receipt({ words, hasNote }: { words: number; hasNote?: boolean }
             <span className="text-sm font-medium">{text('total')}</span>
             <span className="text-[26px] font-semibold tabular-nums leading-none">{text('free')}</span>
           </p>
-          {hasNote && <p className="mt-3 hidden text-[13px] leading-5 text-gray-600 min-[850px]:block">{text('note')}</p>}
+          {hasNote && <p className="mt-2 hidden text-[13px] leading-5 text-gray-600 min-[850px]:block">{text('note')}</p>}
         </div>
       </div>
     </div>

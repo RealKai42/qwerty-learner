@@ -5,7 +5,7 @@ import { townScene, townSky } from './town.js'
  * 邀请里的插画。night 时是夜晚，beacon 时有灯塔。
  * drop 把小镇往下移，给上面的小票留出位置。spot 见 townScene，clear 是写字的地方，不放星星。
  * @param {any} d
- * @param {{ night?: boolean; beacon?: boolean; drop?: number; spot?: { label: string }; clear?: [number, number] }} options
+ * @param {{ night?: boolean; beacon?: boolean; drop?: number; spot?: { label: string; rise?: number }; clear?: [number, number] }} options
  */
 export const townArt = (d, { night = false, beacon = false, drop = 0, spot, clear = [0, 0] } = {}) =>
   svg(

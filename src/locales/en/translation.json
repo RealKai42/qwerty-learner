@@ -57,7 +57,7 @@
       "again": {
         "title": "Qwerty has stayed free for {{days, number}} more days since your support.",
         "titleToday": "Thank you for your support. Your light is still on.",
-        "detail": "It is still open source and non-profit, and I still pay for the servers. Thank you.",
+        "detail": "Thank you. If you like, you can add another light to the town.",
         "detailToday": "Qwerty is still open source and non-profit, and I still pay for the servers.",
         "thanks": "It is good to have you here.\nThis picture was made for you. The next one may be different."
       }
@@ -124,8 +124,8 @@
     "custom": "Any",
     "changeAmount": "Change",
     "amounts": {
-      "standard": "{{days}} more server days",
-      "special": "{{days}} more server days, special picture",
+      "standard": "¥{{amount}} runs the server for {{days}} more days",
+      "special": "¥{{amount}} runs the server for {{days}} more days, special picture",
       "custom": "Enter the amount when you pay. ¥{{perDay}} runs the server for a day"
     },
     "alipay": "Alipay",

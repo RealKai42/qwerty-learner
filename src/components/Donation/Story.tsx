@@ -9,18 +9,27 @@ import { Dialog } from '@headlessui/react'
 import dayjs from 'dayjs'
 import { useAtomValue } from 'jotai'
 import type { CSSProperties } from 'react'
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Moves the town down, away from what stands above it, in units of the picture. */
-const DROP: Record<Reason | 'plain', number> = { receipt: 620, server: 425, light: 390, plain: 390 }
+const DROP: Record<Reason | 'plain', number> = { receipt: 545, server: 425, light: 390, plain: 390 }
 /** The first houses stand further down. */
 const NEW_TOWN_DAYS = 5
 const NEW_TOWN_LIFT = 80
+const NEW_TOWN_LABEL_RISE = 1.7
+/** Puts the second house of a new town out of view rather than cutting it off at the roof. */
+const NEW_TOWN_DROP = 50
+/** The lighthouse is at the front of the town, so the town has to come up behind the receipt. */
+const LIGHTHOUSE_LIFT = 150
+/** The name of a dictionary takes up to three lines. */
+const NAME_DROP = 75
 /** No stars behind the words. */
 const TEXT_AREA: [number, number] = [660, 500]
 /** In a narrow window the picture is a strip above the text, which starts just above the town. */
 const STRIP_SCALE = 0.575
+/** The height of the picture there. */
+const STRIP_ART = 644
 
 type StoryProps = {
   title: string
@@ -43,8 +52,15 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
   const isDark = useAtomValue(isOpenDarkModeAtom)
   const isNight = isDark || isSpecial || reason === 'light'
   const label = t('donate.reasons.light.label')
+  // The strip has no room for a label that stands higher.
+  const [isWide] = useState(() => window.matchMedia('(min-width: 850px)').matches)
   const isNewTown = stats.practiceDays < NEW_TOWN_DAYS
-  const drop = DROP[reason ?? 'plain'] - (reason === 'light' && isNewTown ? NEW_TOWN_LIFT : 0)
+  const newTownDrop = reason === 'light' ? -NEW_TOWN_LIFT : NEW_TOWN_DROP
+  const drop =
+    DROP[reason ?? 'plain'] +
+    (isNewTown ? newTownDrop : 0) +
+    (hasName ? NAME_DROP : 0) -
+    (isSpecial && reason === 'receipt' ? LIGHTHOUSE_LIFT : 0)
   const stripTop = 330 + drop + (isNewTown ? 110 : 0) - (reason === 'light' ? 125 : 0)
   const art = useMemo(
     () =>
@@ -53,18 +69,21 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
         beacon: isSpecial,
         drop,
         clear: TEXT_AREA,
-        spot: reason === 'light' ? { label } : undefined,
+        spot: reason === 'light' ? { label, rise: isNewTown && isWide ? NEW_TOWN_LABEL_RISE : 0 } : undefined,
       }),
-    [town, isNight, isSpecial, drop, reason, label],
+    [town, isNight, isSpecial, drop, isNewTown, isWide, reason, label],
   )
   const hasReceipt = reason === 'receipt'
-  const strip = hasReceipt ? 'h-[206px]' : reason === 'light' ? 'h-[148px]' : 'h-[116px]'
+  const strip = hasReceipt ? 214 : reason === 'light' ? 148 : 116
   return (
-    <div className={`${styles.reason} relative flex flex-col overflow-hidden min-[850px]:h-full`}>
+    <div
+      className={`${styles.reason} relative flex flex-col overflow-hidden min-[850px]:h-full`}
+      style={{ '--strip': `${strip}px` } as CSSProperties}
+    >
       <div
         aria-hidden
-        className={`absolute inset-x-0 top-0 overflow-hidden min-[850px]:h-full ${strip}`}
-        style={{ '--top': `${-Math.round(stripTop * STRIP_SCALE)}px` } as CSSProperties}
+        className={`absolute inset-x-0 top-0 h-[var(--strip)] overflow-hidden min-[850px]:h-full`}
+        style={{ '--top': `${-Math.round(Math.min(stripTop * STRIP_SCALE, STRIP_ART - strip))}px` } as CSSProperties}
       >
         <div
           className="absolute inset-x-0 top-[var(--top)] h-[644px] min-[850px]:top-0 min-[850px]:h-full [&>svg]:h-full [&>svg]:w-full"
@@ -73,12 +92,12 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
       </div>
 
       <div
-        className={`relative flex shrink-0 flex-col justify-end min-[850px]:order-2 min-[850px]:h-auto min-[850px]:px-8 ${strip} ${
+        className={`relative flex h-[var(--strip)] shrink-0 flex-col justify-end min-[850px]:order-2 min-[850px]:h-auto min-[850px]:px-8 ${
           hasReceipt ? '' : 'px-5 pb-3 min-[480px]:px-8 min-[850px]:pb-0'
         }`}
       >
         {hasReceipt && (
-          <div className="h-full overflow-hidden pb-4 min-[850px]:mt-5 min-[850px]:h-auto min-[850px]:rounded-t-md min-[850px]:border-t-[5px] min-[850px]:border-[#4a4caa] min-[850px]:px-3">
+          <div className="h-full overflow-hidden min-[850px]:mt-4 min-[850px]:h-auto min-[850px]:rounded-t-md min-[850px]:border-t-[5px] min-[850px]:border-[#4a4caa] min-[850px]:px-3 min-[850px]:pb-4">
             <Receipt words={stats.words} hasNote />
           </div>
         )}
@@ -96,15 +115,16 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
         }`}
       >
         <Dialog.Title
-          className={`text-2xl font-semibold leading-[1.35] [text-wrap:balance] ${
-            hasName ? 'line-clamp-3 break-words' : `min-[850px]:text-[30px] min-[850px]:[&:lang(en)]:text-[26px] ${styles.title}`
+          // Chinese only breaks after a comma or a space.
+          className={`break-keep text-2xl font-semibold leading-[1.35] [overflow-wrap:anywhere] [text-wrap:balance] ${
+            hasName ? 'line-clamp-3' : `min-[850px]:text-[30px] min-[850px]:[&:lang(en)]:text-[26px] ${styles.title}`
           }`}
         >
-          {hasName ? title : <Clauses text={title} />}
+          {title}
         </Dialog.Title>
         {!isShort && (
           <p
-            className={`mt-2 text-[15px] leading-[1.7] text-gray-600 dark:text-gray-300 min-[850px]:mt-3 ${
+            className={`mt-2 whitespace-pre-line text-[15px] leading-[1.7] text-gray-600 dark:text-gray-300 min-[850px]:mt-3 ${
               isNight ? 'min-[850px]:text-white/80' : 'min-[850px]:text-[#3d3c66]'
             } ${hasReceipt ? 'min-[850px]:hidden' : ''}`}
           >
@@ -113,19 +133,6 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
         )}
       </div>
     </div>
-  )
-}
-
-/** Breaks a long title after a comma rather than inside a word. */
-function Clauses({ text }: { text: string }) {
-  return (
-    <>
-      {text.split(/(?<=，)/).map((clause, i) => (
-        <span key={i} className="inline-block">
-          {clause}
-        </span>
-      ))}
-    </>
   )
 }
 
@@ -139,7 +146,7 @@ export function ReasonWords({ reason, supportedDays, hasCard }: { reason?: Reaso
       <strong className="block font-semibold">
         {t(reason ? 'donate.reasons.lead' : `${texts}.title${today}`, { days: supportedDays })}
       </strong>
-      {t(`${texts}.${hasCard && reason !== 'light' ? 'withCard' : `detail${today}`}`)}
+      {t(`${texts}.${hasCard && reason && reason !== 'light' ? 'withCard' : `detail${today}`}`)}
     </>
   )
 }
