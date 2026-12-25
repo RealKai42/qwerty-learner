@@ -4,10 +4,11 @@ import { currentChapterAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/s
 import { OTHER_TAB_DELAY, isOtherTabOpeningChapter } from '@/store/otherTab'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { Word, WordWithIndex } from '@/typings/index'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isKnownWord, useAreKnownWordsReady } from '@/utils/db/known-words'
 import { toTransList, wordListFetcher } from '@/utils/wordListFetcher'
 import { useAtom, useAtomValue } from 'jotai'
-import { useEffect, useMemo } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import useSWR from 'swr'
 
 export type UseWordListResult = {
@@ -49,11 +50,23 @@ export function useWordList(): UseWordListResult {
   const hasOwnWords = isFirstChapter || isReviewMode
   const wordList = hasOwnWords ? undefined : isPracticeList ? listWords : dictWordList
 
+  const isOwnDict = isCustomDictId(currentDictInfo.id)
+  // The user may have taken every word out of a chapter in the middle. The practice goes on with the one after it.
+  const nextWithWords =
+    isOwnDict && !isReviewMode && wordList && !wordList.some(({ chapter }) => chapter === currentChapter)
+      ? wordList.find(({ chapter = 0 }) => chapter > currentChapter)?.chapter
+      : undefined
+  useEffect(() => {
+    if (nextWithWords !== undefined) setCurrentChapter(nextWithWords)
+  }, [nextWithWords, setCurrentChapter])
+
   const isSkippingKnown = useIsSkippingKnown()
   const areKnownWordsReady = useAreKnownWordsReady()
   const isWaiting = isSkippingKnown && !areKnownWordsReady
 
-  const chapterWords: WordWithIndex[] = useMemo(() => {
+  // Those of a dictionary of the user are made anew with every change to it, and are not needed: see below.
+  const sections = isOwnDict ? undefined : currentDictInfo.sections
+  const newChapterWords: WordWithIndex[] = useMemo(() => {
     if (isWaiting) return []
 
     let newWords: Word[]
@@ -62,8 +75,11 @@ export function useWordList(): UseWordListResult {
     } else if (isReviewMode) {
       newWords = reviewRecord?.words ?? []
     } else if (wordList) {
-      const section = currentDictInfo.sections?.[currentChapter]
-      newWords = section
+      const section = sections?.[currentChapter]
+      // The words of the user know their chapter. Counting would be wrong for a moment after one was added or removed.
+      newWords = isOwnDict
+        ? wordList.filter(({ chapter }) => chapter === currentChapter)
+        : section
         ? wordList.slice(section.start, section.end)
         : wordList.slice(currentChapter * CHAPTER_LENGTH, (currentChapter + 1) * CHAPTER_LENGTH)
     } else {
@@ -72,7 +88,17 @@ export function useWordList(): UseWordListResult {
 
     // 记录原始 index, 并对 word.trans 做兜底处理
     return newWords.map((word, index) => ({ ...word, index, trans: toTransList(word.trans) }))
-  }, [isWaiting, isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter, currentDictInfo.sections])
+  }, [isWaiting, isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter, sections, isOwnDict])
+
+  // A change to another chapter, perhaps in another tab, must not restart the word that the user is typing.
+  const chapterWordsRef = useRef(newChapterWords)
+  if (isOwnDict && chapterWordsRef.current !== newChapterWords) {
+    const isSame = JSON.stringify(chapterWordsRef.current) === JSON.stringify(newChapterWords)
+    if (!isSame) chapterWordsRef.current = newChapterWords
+  } else {
+    chapterWordsRef.current = newChapterWords
+  }
+  const chapterWords = chapterWordsRef.current
 
   // Known as of now. A word marked during the chapter must not restart it.
   const { language } = currentDictInfo

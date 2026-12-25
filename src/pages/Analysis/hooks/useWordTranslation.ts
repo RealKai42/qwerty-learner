@@ -1,3 +1,4 @@
+import { CUSTOM_URL, toLookupUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { wordListFetcher } from '@/utils/wordListFetcher'
@@ -11,7 +12,9 @@ const translations = new Map<string, Promise<Map<string, string>>>()
 function loadTranslations(url: string) {
   let loaded = translations.get(url)
   if (!loaded) {
-    loaded = wordListFetcher(url).then((words) => new Map(words.map(({ name, trans }) => [name, trans.join('；')])))
+    loaded = wordListFetcher(toLookupUrl(url)).then((words) => new Map(words.map(({ name, trans }) => [name, trans.join('；')])))
+    // The user may correct a word of their own at any time.
+    if (url.startsWith(CUSTOM_URL)) return loaded
     translations.set(url, loaded)
     // The next word tries again.
     loaded.catch(() => translations.delete(url))

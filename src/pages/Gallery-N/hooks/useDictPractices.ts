@@ -1,5 +1,6 @@
 import type { RecordedPlace } from './useDictPlace'
 import { getRecordedPlace, resolvePlace } from './useDictPlace'
+import { isDeletedDict } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { DictPlace } from '@/store/dictPlaceAtom'
 import { currentPlaceAtom, savedPlaceAtom, savedPlaceIdsAtom } from '@/store/dictPlaceAtom'
@@ -44,7 +45,7 @@ export function useDictPractices(): Map<string, DictPractice> | undefined {
 
     const practices = Array.from(ids).flatMap((id) => {
       const dictionary = idDictionaryMap[id]
-      if (!dictionary) return []
+      if (!dictionary || isDeletedDict(id)) return []
       const isCurrent = current?.dictId === id
       const saved = getSavedPlace(id)
       const recorded = recordedPlaces.get(id) ?? null

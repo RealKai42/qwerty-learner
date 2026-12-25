@@ -54,7 +54,7 @@ const PAGES = [
 ] as const
 
 /** Pages that belong to the practice they were opened from, which stays marked. */
-const PRACTICE_SUBPAGES = ['/gallery', '/known-words']
+const PRACTICE_SUBPAGES = ['/gallery', '/import-dict', '/own-dict', '/known-words']
 
 /**
  * What there is to practice, and the pages beside it. It is in the same place on all of them. It lies over the empty

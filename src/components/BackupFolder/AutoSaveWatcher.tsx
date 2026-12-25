@@ -3,6 +3,7 @@ import { folderStateAtom, initFolderBackup, isFolderSupported, requestSave } fro
 import { downloadBackupIfDue } from '@/utils/backup-folder/autoDownload'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
+import { customDictDB } from '@/utils/db/custom-dict-db'
 import { knownWordsDB } from '@/utils/db/known-words'
 import { sentenceDB } from '@/utils/db/sentences'
 import { wordBookDB } from '@/utils/db/word-book'
@@ -25,10 +26,12 @@ export default function AutoSaveWatcher() {
 
   useEffect(() => {
     if (!isFolderOn && !isDownloadOn) return
-    let last: { chapters: number; others: string } | undefined
+    let last: { chapters: number; ownDicts: string; others: string } | undefined
     const subscription = liveQuery(async () => {
-      const [chapters, ...others] = await Promise.all([
+      const [chapters, ownDicts, ...others] = await Promise.all([
         db.chapterRecords.count(),
+        // The note of the last change, by any tab. A corrected word changes no count.
+        customDictDB.changes.get('last').catch(() => undefined),
         db.wordRecords.count(),
         db.reviewRecords.count(),
         sentenceDB.records.count().catch(() => 0),
@@ -42,14 +45,16 @@ export default function AutoSaveWatcher() {
           .last()
           .then((record) => JSON.stringify(record)),
       ])
-      return { chapters, others: others.join(',') }
+      return { chapters, ownDicts: ownDicts?.note ?? '', others: others.join(',') }
     }).subscribe({
       next: (current) => {
         const isChapterNew = last !== undefined && current.chapters !== last.chapters
         const isOtherNew = last !== undefined && current.others !== last.others
+        // A dictionary that the user has just made or corrected is saved as soon as a finished chapter.
+        const isOwnDictNew = last !== undefined && current.ownDicts !== last.ownDicts
         last = current
-        if (!isChapterNew && !isOtherNew) return
-        if (isFolderOn) requestSave(isChapterNew ? DELAY_AFTER_CHAPTER : DELAY_AFTER_OTHERS)
+        if (!isChapterNew && !isOtherNew && !isOwnDictNew) return
+        if (isFolderOn) requestSave(isChapterNew || isOwnDictNew ? DELAY_AFTER_CHAPTER : DELAY_AFTER_OTHERS)
         // Not in the middle of a word: the browser may ask about the download.
         else if (isChapterNew) downloadBackupIfDue()
       },

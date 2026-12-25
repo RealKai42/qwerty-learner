@@ -1,3 +1,4 @@
+import { readIndex, register } from './customDictionaryIndex'
 import type { Dictionary, DictionaryResource } from '@/typings/index'
 import { calcChapterCount, splitChapters } from '@/utils'
 
@@ -7104,3 +7105,6 @@ export const dictionaries: Dictionary[] = dictionaryResources.map(({ chapters, .
  * An object-map from dictionary IDs to dictionary themselves.
  */
 export const idDictionaryMap: Record<string, Dictionary> = Object.fromEntries(dictionaries.map((dict) => [dict.id, dict]))
+
+// The dictionaries of the user, from the copy in localStorage, so that the first render knows them.
+register(idDictionaryMap, readIndex())
