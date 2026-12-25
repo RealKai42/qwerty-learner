@@ -1,3 +1,5 @@
+import { useIsSkippingKnown } from '../../hooks/useIsSkippingKnown'
+import { useMissedPractice } from '../../hooks/useMissedPractice'
 import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { TypingContext, TypingStateActionType } from '../../store'
@@ -26,7 +28,9 @@ import {
 } from '@/store'
 import { DAILY_REVIEW_ID, ERROR_BOOK_ID, WORD_BOOK_ID } from '@/store/wordBookAtom'
 import { formatDuration, getChapterName, recordOpenInfoPanelAction } from '@/utils'
+import { isKnownWord } from '@/utils/db/known-words'
 import { isDialogOpen } from '@/utils/hotkeys'
+import { recordMissedPracticeAction } from '@/utils/mixpanel'
 import { Transition } from '@headlessui/react'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useRef } from 'react'
@@ -41,8 +45,8 @@ import IconDonationHouse from '~icons/my-icons/donation-house'
 import IconDownload from '~icons/tabler/download'
 import IconX from '~icons/tabler/x'
 
-/** Space does nothing for this long after the results appear, in milliseconds. */
-const SPACE_GRACE_TIME = 600
+/** Space and R do nothing for this long after the results appear, in milliseconds. */
+const GRACE_TIME = 600
 
 /** An icon button on the coloured strip under the words. */
 const STRIP_BUTTON = `flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-gray-600 transition-colors hover:bg-white/60 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-white/10 dark:hover:text-gray-100 ${FOCUS_RING}`
@@ -55,6 +59,22 @@ const LIST_PAGES: Record<string, { path: string; back: string } | undefined> = {
 
 /** The buttons below the results are larger than the ones in the settings. */
 const LARGE = '!h-10 !px-5 !text-[15px]'
+
+/** The key that starts the practice is held a little longer, and its repeats are not letters of the first word. */
+function ignoreUntilKeyUp(code: string) {
+  const onKeyDown = (event: KeyboardEvent) => {
+    if (event.code !== code || !event.repeat) return
+    event.preventDefault()
+    event.stopImmediatePropagation()
+  }
+  const onKeyUp = (event: KeyboardEvent) => {
+    if (event.code !== code) return
+    window.removeEventListener('keydown', onKeyDown, true)
+    window.removeEventListener('keyup', onKeyUp, true)
+  }
+  window.addEventListener('keydown', onKeyDown, true)
+  window.addEventListener('keyup', onKeyUp, true)
+}
 
 const ResultScreen = () => {
   const { t } = useTranslation()
@@ -115,10 +135,33 @@ const ResultScreen = () => {
   const wrongWords = useMemo(() => {
     return state.chapterData.userInputLogs
       .filter((log) => log.wrongCount > 0)
-      .map((log) => ({ word: state.chapterData.words[log.index], wrongCount: log.wrongCount }))
+      .map((log) => ({ word: state.chapterData.words[log.index], wrongCount: log.wrongCount, isPeeked: log.isPeeked }))
       .filter(({ word }) => word !== undefined)
       .sort((a, b) => b.wrongCount - a.wrongCount)
   }, [state.chapterData.userInputLogs, state.chapterData.words])
+
+  // Repeated at once, a review says nothing about how well the words are remembered.
+  const isChapter = !isReviewMode && !isDailyReview
+  const { isMissedPractice, isDictation: isMissedDictation, start: startMissedPractice, leave: leaveMissedPractice } = useMissedPractice()
+  const isSkippingKnown = useIsSkippingKnown()
+  /** The words that the user may still want to learn. The ones that became known in this practice are done. */
+  const wordsToLearn = useMemo(() => {
+    const { words, userInputLogs } = state.chapterData
+    return userInputLogs
+      .map((log) => ({ ...log, word: words[log.index] }))
+      .filter(({ word }) => word !== undefined && !(isSkippingKnown && isKnownWord(word, currentDictInfo.language)))
+  }, [currentDictInfo.language, isSkippingKnown, state.chapterData])
+  /**
+   * The words with a mistake, and the ones that needed a look at the answer. A word that was skipped in the chapter needs
+   * no practice, but one that was missed before stays until it is typed.
+   */
+  const missedWords = useMemo(() => {
+    if (!isChapter) return []
+    return wordsToLearn
+      .filter(({ wrongCount, isPeeked, isFinished }) => wrongCount > 0 || isPeeked || (isMissedPractice && !isFinished))
+      .sort((a, b) => b.wrongCount - a.wrongCount)
+  }, [isChapter, isMissedPractice, wordsToLearn])
+  const listedWords = [...wrongWords, ...missedWords.filter(({ wrongCount }) => wrongCount === 0)]
 
   const isLastChapter = useMemo(() => {
     return currentChapter >= currentDictInfo.chapterCount - 1
@@ -143,8 +186,17 @@ const ResultScreen = () => {
       ? [IconThumbUp, t('result.someMistakes')]
       : [IconFire, t('result.manyMistakes')]
 
-  // Repeated at once, a review says nothing about how well the words are remembered.
-  const canRepeat = !isReviewMode && !isDailyReview
+  let missedSummary = ''
+  if (isMissedPractice && missedWords.length > 0) {
+    missedSummary = t('missedPractice.left', { right: wordsToLearn.length - missedWords.length, total: missedWords.length })
+  } else if (isMissedPractice && wordsToLearn.length > 0) {
+    missedSummary = t(isMissedDictation ? 'missedPractice.allRight' : 'missedPractice.allTyped', { total: wordsToLearn.length })
+  } else if (wrongWords.length === 0 && missedWords.length > 0) {
+    missedSummary = t('missedPractice.peeked', { total: missedWords.length })
+  }
+
+  const canRepeat = isChapter && !isMissedPractice
+  const canPracticeMissed = missedWords.length > 0
   const repeatChapter = useRepeatChapter()
 
   /** Dictation from the results is for one chapter only. */
@@ -169,6 +221,13 @@ const ResultScreen = () => {
     setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
     repeatChapter(randomConfig.isOpen)
   }, [canRepeat, setWordDictationConfig, repeatChapter, randomConfig.isOpen])
+
+  const practiceMissed = useCallback(() => {
+    if (!canPracticeMissed) return
+    closeAutoDictation()
+    recordMissedPracticeAction(missedWords.length)
+    startMissedPractice(missedWords.map(({ word }) => word))
+  }, [canPracticeMissed, closeAutoDictation, missedWords, startMissedPractice])
 
   const nextButtonHandler = useCallback(() => {
     if (isReviewMode) {
@@ -215,11 +274,23 @@ const ResultScreen = () => {
       goBack()
     } else {
       closeAutoDictation()
-      repeatChapter(false)
+      if (isMissedPractice) leaveMissedPractice()
+      else repeatChapter(false)
       // Closing is not a start: the time begins with the first key.
       dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
     }
-  }, [closeAutoDictation, dispatch, goBack, isDailyReview, isReviewMode, leaveReview, previous, repeatChapter])
+  }, [
+    closeAutoDictation,
+    dispatch,
+    goBack,
+    isDailyReview,
+    isReviewMode,
+    leaveReview,
+    isMissedPractice,
+    leaveMissedPractice,
+    previous,
+    repeatChapter,
+  ])
 
   const onNavigateToGallery = useCallback(() => {
     leaveReview()
@@ -242,6 +313,17 @@ const ResultScreen = () => {
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+      // A Chinese input method that is still on hides the letter.
+      const isR = event.key.toLowerCase() === 'r' || (event.key === 'Process' && event.code === 'KeyR')
+      if (isR && canPracticeMissed && !isDialogOpen()) {
+        event.preventDefault()
+        event.stopImmediatePropagation()
+        // The end of a word that was typed on is not a choice.
+        if (Date.now() - shownAtRef.current < GRACE_TIME) return
+        ignoreUntilKeyUp(event.code)
+        practiceMissed()
+        return
+      }
       if (event.key !== ' ' && event.code !== 'Space') return
       if (isDialogOpen()) return
 
@@ -249,14 +331,14 @@ const ResultScreen = () => {
       event.preventDefault()
       event.stopImmediatePropagation()
       // A Space meant for the last word must not throw the results away.
-      if (Date.now() - shownAtRef.current < SPACE_GRACE_TIME) return
+      if (Date.now() - shownAtRef.current < GRACE_TIME) return
       beginIgnoringRepeatSpace()
       void repeatButtonHandler()
     }
 
     window.addEventListener('keydown', onKeyDown, true)
     return () => window.removeEventListener('keydown', onKeyDown, true)
-  }, [repeatButtonHandler])
+  }, [canPracticeMissed, practiceMissed, repeatButtonHandler])
 
   useHotkeys(
     'shift+enter',
@@ -294,6 +376,7 @@ const ResultScreen = () => {
             <h2 className="px-10 text-center text-[22px] leading-8 [text-wrap:balance]">
               {getDictionaryName(currentDictInfo)}{' '}
               {isReviewMode ? t('header.reviewMode') : !isDailyReview && getChapterName(currentDictInfo, currentChapter)}
+              {isMissedPractice && ` · ${t('missedPractice.title')}`}
             </h2>
             {isDailyReview && (
               // The line keeps its height until the numbers are known.
@@ -315,10 +398,10 @@ const ResultScreen = () => {
               </dl>
 
               <div className="ml-4 flex h-[--panel-height] min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
-                {wrongWords.length > 0 ? (
+                {listedWords.length > 0 ? (
                   <ul className="customized-scrollbar flex min-h-0 flex-1 flex-wrap content-start gap-3 overflow-y-auto p-6">
-                    {wrongWords.map(({ word, wrongCount }, index) => (
-                      <WordChip key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} index={index} />
+                    {listedWords.map(({ word, wrongCount, isPeeked }, index) => (
+                      <WordChip key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} isPeeked={isPeeked} index={index} />
                     ))}
                   </ul>
                 ) : (
@@ -330,7 +413,7 @@ const ResultScreen = () => {
                   <p className="flex min-w-0 flex-1 items-center gap-2">
                     <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
                     <span className="flex flex-wrap items-baseline gap-x-2">
-                      {reviewSummary || summary}
+                      {missedSummary || reviewSummary || summary}
                       {isPartial && wrongWords.length > 0 && (
                         <span className="text-[13px] font-normal">{t('result.countedAfterResume')}</span>
                       )}
@@ -378,6 +461,12 @@ const ResultScreen = () => {
                     </button>
                   </Tooltip>
                 </>
+              )}
+              {canPracticeMissed && (
+                <button className={`gap-2 ${OUTLINE_BUTTON} ${LARGE}`} type="button" onClick={practiceMissed}>
+                  {t('missedPractice.start', { total: missedWords.length })}
+                  <kbd className="font-sans text-xs font-normal opacity-60">R</kbd>
+                </button>
               )}
               {isDailyReview && !!reviewResult?.moreCount && (
                 <MoreReviewButton total={reviewResult.moreCount} className={`${OUTLINE_BUTTON} ${LARGE}`} />

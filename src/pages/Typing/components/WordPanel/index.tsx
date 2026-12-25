@@ -45,7 +45,7 @@ type WordPanelProps = {
 function WordPanel({ skippedCount }: WordPanelProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { words, index, isTyping, isTransVisible, isShowSkip, hasStarted } = useContext(CurrentWordContext)!
+  const { practiceId, words, index, isTyping, isTransVisible, isShowSkip, hasStarted } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const isShowPrevAndNextWord = useAtomValue(isShowPrevAndNextWordAtom)
@@ -215,7 +215,13 @@ function WordPanel({ skippedCount }: WordPanelProps) {
               </div>
             )}
             <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
-              <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
+              {/* The next practice can begin with the word on show. What was typed of it belongs to the one before. */}
+              <WordComponent
+                key={`${practiceId}-${wordComponentKey}`}
+                word={currentWord}
+                onFinish={onFinish}
+                onMarkedKnown={onMarkedKnown}
+              />
               <Translation
                 word={currentWord}
                 trans={currentWord.trans.join('；')}

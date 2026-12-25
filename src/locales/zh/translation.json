@@ -1451,5 +1451,16 @@
     "deleteConfirm": "删除",
     "keep": "不删",
     "duplicate": "词库里已有"
+  },
+  "missedPractice": {
+    "title": "再练一遍",
+    "start": "再练这 {{total}} 个词",
+    "note": "看释义默写。想不起来就按住 {{key}} 看答案",
+    "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案",
+    "allRight": "这 {{total}} 个词都默写对了",
+    "allTyped": "这 {{total}} 个词都打对了",
+    "left": "对了 {{right}} 个，还有 {{total}} 个",
+    "skipped": "跳过了",
+    "peeked": "没有打错，有 {{total}} 个看过答案"
   }
 }

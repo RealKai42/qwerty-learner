@@ -7,7 +7,7 @@ import { getDictionaryName } from '@/i18n/dictionary'
 import type { Article, Results } from '@/pages/Articles/article'
 import type { Session } from '@/pages/Sentence/session'
 import type { TypingState } from '@/pages/Typing/store/type'
-import { currentDictInfoAtom, isReviewModeAtom } from '@/store'
+import { currentDictInfoAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
 import { isPracticeListId } from '@/store/wordBookAtom'
 import { isDialogOpen } from '@/utils/hotkeys'
 import { useAtomValue, useSetAtom } from 'jotai'
@@ -17,7 +17,8 @@ import { useEffect, useRef } from 'react'
 export function useChapterInvite(state: TypingState) {
   const dictionary = useAtomValue(currentDictInfoAtom)
   const isReview = useAtomValue(isReviewModeAtom)
-  useDonationInvite(state.isFinished, () =>
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  useDonationInvite(state.isFinished && !isMissedPractice, () =>
     readChapterResult(state, dictionary, getDictionaryName(dictionary), isReview || isPracticeListId(dictionary.id)),
   )
 }

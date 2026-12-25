@@ -40,6 +40,11 @@ export function recordShareAction(type: shareType, style?: string) {
   mixpanel.track('share', style ? { type, style } : { type })
 }
 
+/** How many missed words of a chapter are practiced once more. It never names a word or a dictionary. */
+export function recordMissedPracticeAction(total: number) {
+  mixpanel.track('missed-practice', { total })
+}
+
 export type analysisType = 'open'
 export function recordAnalysisAction(type: analysisType) {
   const props = {

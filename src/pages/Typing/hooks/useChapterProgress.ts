@@ -1,6 +1,6 @@
 import { initialUserInputLog } from '../store'
 import type { ChapterStats, TypingState } from '../store/type'
-import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, missedPracticeAtom, reviewModeInfoAtom } from '@/store'
 import { keepChapterPlace, readChapterPlace, removeChapterPlace } from '@/store/chapterPlaces'
 import { readStoredValue } from '@/store/readStoredValue'
 import type { ChapterProgress, WordWithIndex } from '@/typings'
@@ -75,13 +75,15 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
   const chapter = useAtomValue(currentChapterAtom)
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
   const [, setProgress] = useAtom(chapterProgressAtom)
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
 
   const { index, words: practiceWords, wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds } = state.chapterData
   const { isFinished } = state
 
   useEffect(() => {
     // Right after a switch, the state still holds the words of the previous chapter.
-    if (isReviewMode || !chapterWords.includes(practiceWords[0])) return
+    // The chapter itself is done, and a refresh must not come back to a chapter of the missed words only.
+    if (isReviewMode || isMissedPractice || !chapterWords.includes(practiceWords[0])) return
 
     keepChapterPlace({ dictId, chapter })
     if (index > 0 && !isFinished) {
@@ -107,7 +109,7 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
   timeRef.current = state.timerData.time
   const { isTyping } = state
   useEffect(() => {
-    if (!isTyping || isReviewMode) return
+    if (!isTyping || isReviewMode || isMissedPractice) return
     const saveTime = () =>
       setProgress((old) =>
         old?.stats && old.dictId === dictId && old.chapter === chapter && timeRef.current > old.stats.time
@@ -120,7 +122,7 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
       window.removeEventListener('pagehide', saveTime)
       saveTime()
     }
-  }, [isTyping, isReviewMode, dictId, chapter, setProgress])
+  }, [isTyping, isReviewMode, isMissedPractice, dictId, chapter, setProgress])
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
   return useCallback((): SavedChapter | null => {
