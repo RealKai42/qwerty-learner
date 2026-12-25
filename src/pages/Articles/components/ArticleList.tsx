@@ -214,7 +214,8 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
           : undefined
         : !isDown && (at === 0 || (isSearching && at === 1))
         ? search
-        : rows[at < 0 ? (isDown ? 0 : -1) : at + (isDown ? 1 : -1)]
+        : // From anywhere else, the first article is next.
+          rows[Math.max(0, at) + (isDown ? 1 : -1)]
     event.preventDefault()
     next?.focus()
     if (next === rows[0]) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })

@@ -802,10 +802,10 @@ test.describe('the way through the pages', () => {
 
   test('the arrow keys choose an article', async ({ page }) => {
     await open(page)
-    for (const key of ['ArrowDown', 'ArrowDown', 'ArrowDown', 'ArrowUp', 'Enter']) await page.keyboard.press(key)
+    for (const key of ['ArrowDown', 'ArrowDown', 'ArrowUp', 'Enter']) await page.keyboard.press(key)
     await expect(text(page)).toHaveText(FOX[0])
     await backToList(page)
-    for (const key of ['ArrowDown', 'ArrowDown', 'ArrowUp']) await page.keyboard.press(key)
+    for (const key of ['ArrowDown', 'ArrowUp']) await page.keyboard.press(key)
     await expect(pasteEntry(page)).toBeFocused()
     // After a click on a kind, the keys still go to the rows.
     await kind(page, '诗').click()
