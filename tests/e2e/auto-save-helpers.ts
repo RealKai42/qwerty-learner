@@ -148,3 +148,20 @@ export async function typeMistakes(page: Page) {
 export const autoSaveDialog = (page: Page) => page.getByRole('dialog', { name: /^(自动保存|找回练习记录)$/ })
 export const dialogTitle = (page: Page) => page.getByRole('heading', { name: /^(自动保存|找回练习记录)$/ })
 export const meta = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('backupFolder') ?? 'null'))
+/** Changes that, in the storage and in the copy beside the folder. */
+export const setMeta = (page: Page, meta: unknown) =>
+  page.evaluate(async (meta) => {
+    localStorage.setItem('backupFolder', JSON.stringify(meta))
+    const database = await new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open('BackupFolderDB')
+      request.onsuccess = () => resolve(request.result)
+      request.onerror = () => reject(request.error)
+    })
+    await new Promise<void>((resolve, reject) => {
+      const transaction = database.transaction('folders', 'readwrite')
+      transaction.objectStore('folders').put(meta, 'meta')
+      transaction.oncomplete = () => resolve()
+      transaction.onerror = () => reject(transaction.error)
+    })
+    database.close()
+  }, meta)

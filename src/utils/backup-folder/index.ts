@@ -83,15 +83,33 @@ function readMeta(): Meta | undefined {
   }
 }
 
-function writeMeta(meta: Meta | undefined) {
+/** Resolves when the other tabs can read it, see `readLatestMeta`. */
+function writeMeta(meta: Meta | undefined): Promise<void> {
   if (meta) safeStorage.setItem(META_KEY, JSON.stringify(meta))
   else safeStorage.removeItem(META_KEY)
   const copy: Promise<unknown> = meta ? folderDB.folders.put(meta, META_COPY_KEY) : folderDB.folders.delete(META_COPY_KEY)
-  copy.catch((error) => console.error('Failed to keep the state of the backup folder:', error))
+  return copy.then(
+    () => undefined,
+    (error) => console.error('Failed to keep the state of the backup folder:', error),
+  )
 }
 
 const isMeta = (value: unknown): value is Meta =>
   typeof (value as Meta | undefined)?.fileId === 'string' && typeof (value as Meta).folderName === 'string'
+
+/**
+ * What the last tab has written. The storage reaches the other tabs a moment later, and the lock can be faster. A tab
+ * with the state from before does not know the file again that another tab has just replaced, and begins a new one.
+ * The database has no such delay.
+ */
+async function readLatestMeta(): Promise<Meta | undefined> {
+  const meta = readMeta()
+  if (!meta) return undefined
+  const copy = await folderDB.folders.get(META_COPY_KEY).catch(() => undefined)
+  // The copy could not be written.
+  const isOld = isMeta(copy) && copy.fileId === meta.fileId && (copy.savedAt ?? 0) < (meta.savedAt ?? 0)
+  return isMeta(copy) && !isOld ? copy : meta
+}
 
 /**
  * The storage can be cleared while the databases stay, for example by a cleaning tool. The folder is still chosen
@@ -272,7 +290,7 @@ export function saveToFolder(): Promise<void> {
 }
 
 async function save() {
-  const meta = readMeta()
+  const meta = await readLatestMeta()
   if (!meta) return showMeta()
   try {
     const folder = (await folderDB.folders.get(FOLDER_KEY)) as FileSystemDirectoryHandle | undefined
@@ -326,8 +344,8 @@ async function save() {
     lastEnd = savedAt
     lastDuration = savedAt - start
     // Another tab may have chosen another folder meanwhile.
-    if (readMeta()?.fileId === meta.fileId) {
-      writeMeta({
+    if ((await readLatestMeta())?.fileId === meta.fileId) {
+      await writeMeta({
         ...meta,
         fileId: saved.fileId,
         mark: saved.mark,
@@ -347,9 +365,9 @@ async function save() {
     if (name === 'NotAllowedError' || name === 'SecurityError') return showMeta('paused')
     if (name === 'NotFoundError') return showMeta('missing')
     // A full disk, or a file that another program holds. The next record tries again.
-    const current = readMeta()
+    const current = await readLatestMeta()
     const failures = (current?.failures ?? 0) + 1
-    if (current?.fileId === meta.fileId) writeMeta({ ...current, failures })
+    if (current?.fileId === meta.fileId) await writeMeta({ ...current, failures })
     showMeta(failures >= MAX_FAILURES ? 'failed' : undefined)
   } finally {
     setState({ isSaving: false })
@@ -380,7 +398,7 @@ export async function connectFolder(folder: FileSystemDirectoryHandle) {
   const isSame = old !== undefined && oldFolder !== undefined && (await oldFolder.isSameEntry(folder).catch(() => false))
   await folderDB.folders.put(folder, FOLDER_KEY)
   if (!isSame) forgetFloors()
-  writeMeta(isSame ? old : { folderName: folder.name, fileId: createFileId() })
+  await writeMeta(isSame ? old : { folderName: folder.name, fileId: createFileId() })
   showMeta('on')
   await saveToFolder()
 }
