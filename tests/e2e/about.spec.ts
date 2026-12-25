@@ -149,6 +149,28 @@ test.describe('on a phone', () => {
     await expect(dialog.getByRole('link', { name: '打开支付宝，付 12 元' })).toBeInViewport({ ratio: 1 })
   })
 
+  for (const viewport of [
+    { width: 667, height: 375 },
+    { width: 844, height: 390 },
+  ]) {
+    test(`nothing covers the button to pay on its side, at ${viewport.width} x ${viewport.height}`, async ({ page }) => {
+      await page.setViewportSize(viewport)
+      await page.goto('/about?support')
+      const dialog = page.getByRole('dialog')
+      const pay = dialog.getByRole('link', { name: '打开支付宝，付 12 元' })
+      await expect(pay).toBeInViewport({ ratio: 1 })
+      const isOnTop = () =>
+        pay.evaluate((element) => {
+          const { left, right, top, bottom } = element.getBoundingClientRect()
+          return [top + 2, bottom - 2].every((y) => element.contains(document.elementFromPoint((left + right) / 2, y)))
+        })
+      await expect.poll(isOnTop).toBe(true)
+      // The other buttons are further down.
+      await dialog.getByRole('button', { name: '我已支持' }).scrollIntoViewIfNeeded()
+      await expect(dialog.getByRole('button', { name: '我已支持' })).toBeInViewport({ ratio: 1 })
+    })
+  }
+
   test('the top of the introduction leads to the invitation', async ({ page }) => {
     await page.goto('/')
     const button = page.getByRole('banner').getByRole('button', { name: '支持我们' })
