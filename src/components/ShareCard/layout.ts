@@ -46,12 +46,22 @@ export type Font = {
 
 export type Measure = (text: string, font: Font) => { width: number; ascent: number; descent: number }
 
+export type Point = [x: number, y: number]
+
 export type Op =
   | { type: 'text'; text: string; x: number; y: number; font: Font; color: string; align?: 'center' | 'right'; opacity?: number }
   | { type: 'image'; image: 'picture' | 'logo' | 'key'; x: number; y: number; width: number; height: number }
   | { type: 'box'; x: number; y: number; width: number; height: number; radius: number; color: string }
   | { type: 'ring'; x: number; y: number; width: number; height: number; radius: number; lineWidth: number; color: string }
   | { type: 'code'; x: number; y: number; size: number }
+  /** Many points of one colour, as one path. */
+  | { type: 'dots'; points: Point[]; radius: number; color: string }
+  /** A piece of a ring. The angles go clockwise from the top, and a whole turn is 1. */
+  | { type: 'sector'; x: number; y: number; inner: number; outer: number; from: number; to: number; color: string }
+  /** A smooth line through the points. The ground below it fades out down to `fadeTo`. */
+  | { type: 'curve'; points: Point[]; lineWidth: number; color: string; fade: string; fadeTo: number }
+  /** Drawn with its own origin, turned by `angle` in radians, and cut off outside of `clip`. */
+  | { type: 'group'; x: number; y: number; angle?: number; clip?: { x: number; y: number; width: number; height: number }; ops: Op[] }
 
 export type Card = { background: string; ops: Op[] }
 
@@ -90,14 +100,14 @@ function getColors(style: CardStyle, isDark: boolean, picture: number): Colors {
   return { background: GROUNDS[picture] ?? LILAC, ink: '#1b1a2e', sub: 'rgba(27, 26, 46, 0.56)', accent: '#1b1a2e', cell: '#dddbf6' }
 }
 
-const MARGIN = 30
+export const MARGIN = 30
 /** The feet of the illustration stand here, as far above the name of the site as the margin is wide. */
 const GROUND_LINE = 376
 /** The illustrations are 558 by 366. */
 const PICTURE_RATIO = 366 / 558
 /** These two are cut off at the right edge of their file, so they go to the edge of the card. */
 const CUT_PICTURES = [7, 9]
-const FOOT_TOP = 404
+export const FOOT_TOP = 404
 const FOOT_HEIGHT = 50
 const CODE_SIZE = 46
 const CODE_LEFT = CARD_WIDTH - 28 - CODE_SIZE
@@ -229,6 +239,33 @@ export function balanceText(text: string, font: Font, maxWidth: number, measure:
   return clampLines(lines, 2, font, maxWidth, measure)
 }
 
+/** The name of the site, its address, slogan and code, the same on every share picture. */
+export function layoutFoot(slogan: string, { ink, sub }: { ink: string; sub: string }, measure: Measure): Op[] {
+  const sloganFont: Font = { family: 'sans', size: 9.5, weight: 400, spacing: 0.01 }
+  const nameFont: Font = { family: 'number', size: 13.5, weight: 650 }
+  const addressFont: Font = { family: 'number', size: 10, weight: 500 }
+  const room = CODE_LEFT - MARGIN - 12
+  const lines = slogan.startsWith(SLOGAN_FIRST_PART)
+    ? [SLOGAN_FIRST_PART, slogan.slice(SLOGAN_FIRST_PART.length)]
+    : clampLines(wrapWords(slogan.split(' '), sloganFont, room, measure), 3, sloganFont, room, measure)
+  const blockTop = FOOT_TOP + (FOOT_HEIGHT - 25 - 14.5 * lines.length) / 2
+  const text = (value: string, x: number, top: number, lineHeight: number, font: Font, color: string): Op => ({
+    type: 'text',
+    text: value,
+    x,
+    y: getBaseline(top, lineHeight, measure(value, font)),
+    font,
+    color,
+  })
+  return [
+    { type: 'image', image: 'logo', x: MARGIN, y: blockTop + 0.5, width: 19, height: 19 },
+    text(SITE_NAME, MARGIN + 25, blockTop, 20, nameFont, ink),
+    text(SITE_ADDRESS, MARGIN + 25 + measure(SITE_NAME, nameFont).width + 11, blockTop, 20, addressFont, sub),
+    ...lines.map((line, index) => text(line, MARGIN, blockTop + 25 + 14.5 * index, 14.5, sloganFont, sub)),
+    { type: 'code', x: CODE_LEFT, y: FOOT_TOP + (FOOT_HEIGHT - CODE_SIZE) / 2, size: CODE_SIZE },
+  ]
+}
+
 export function layoutCard(style: CardStyle, data: CardData, isDark: boolean, measure: Measure): Card {
   const colors = getColors(style, isDark, data.picture)
   const { ink, sub, accent } = colors
@@ -275,34 +312,6 @@ export function layoutCard(style: CardStyle, data: CardData, isDark: boolean, me
     const height = width * PICTURE_RATIO
     const x = place === 'middle' ? (CARD_WIDTH - width) / 2 : CARD_WIDTH - width - (CUT_PICTURES.includes(data.picture) ? 0 : 18)
     ops.push({ type: 'image', image: 'picture', x, y: GROUND_LINE - height, width, height })
-  }
-
-  const foot = () => {
-    const sloganFont: Font = { family: 'sans', size: 9.5, weight: 400, spacing: 0.01 }
-    const { slogan } = data.labels
-    const lines = slogan.startsWith(SLOGAN_FIRST_PART)
-      ? [SLOGAN_FIRST_PART, slogan.slice(SLOGAN_FIRST_PART.length)]
-      : clampLines(
-          wrapWords(slogan.split(' '), sloganFont, CODE_LEFT - MARGIN - 12, measure),
-          3,
-          sloganFont,
-          CODE_LEFT - MARGIN - 12,
-          measure,
-        )
-    const blockTop = FOOT_TOP + (FOOT_HEIGHT - 25 - 14.5 * lines.length) / 2
-    ops.push({ type: 'image', image: 'logo', x: MARGIN, y: blockTop + 0.5, width: 19, height: 19 })
-    const nameFont: Font = { family: 'number', size: 13.5, weight: 650 }
-    text(SITE_NAME, MARGIN + 25, blockTop, 20, nameFont, ink)
-    text(
-      SITE_ADDRESS,
-      MARGIN + 25 + measure(SITE_NAME, nameFont).width + 11,
-      blockTop,
-      20,
-      { family: 'number', size: 10, weight: 500 },
-      sub,
-    )
-    lines.forEach((line, index) => text(line, MARGIN, blockTop + 25 + 14.5 * index, 14.5, sloganFont, sub))
-    ops.push({ type: 'code', x: CODE_LEFT, y: FOOT_TOP + (FOOT_HEIGHT - CODE_SIZE) / 2, size: CODE_SIZE })
   }
 
   const facts = (hasWpm: boolean): [string, string][] => [
@@ -439,6 +448,6 @@ export function layoutCard(style: CardStyle, data: CardData, isDark: boolean, me
     stats(fromTop + 18 + 20, true)
     picture(176, 'middle')
   }
-  foot()
+  ops.push(...layoutFoot(data.labels.slogan, colors, measure))
   return { background: colors.background, ops }
 }

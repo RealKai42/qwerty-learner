@@ -1,6 +1,9 @@
 import { formatPercent } from '../format'
 import type { Stats } from '../stats/collect'
+import { getChapterLevel } from '../stats/levels'
+import { getPracticedDictionaries } from '../stats/summarize'
 import { Figure } from './Section'
+import ShareButton from './ShareButton'
 import { GHOST_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -13,8 +16,7 @@ import { useNavigate } from 'react-router-dom'
 
 const SHOWN_COUNT = 3
 
-const getColor = (share: number | undefined) =>
-  share === undefined ? 'var(--level-0)' : `var(--stage-${share < 0.65 ? 0 : share < 0.85 ? 1 : 2})`
+const getColor = (share: number | undefined) => (share === undefined ? 'var(--level-0)' : `var(--stage-${getChapterLevel(share)})`)
 
 /** A square for every chapter of the dictionaries, the one practiced last first. */
 export default function DictionaryChapters({ stats }: { stats: Stats }) {
@@ -23,9 +25,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
   const openChapter = useSetAtom(openChapterAtom)
   const [isShowingAll, setIsShowingAll] = useState(false)
 
-  const lastDays = new Map<string, number>()
-  stats.days.forEach(({ chapters }, day) => chapters.forEach((_, dict) => lastDays.set(dict, Math.max(day, lastDays.get(dict) ?? day))))
-  const dictIds = Array.from(stats.chapters.keys()).sort((a, b) => (lastDays.get(b) ?? 0) - (lastDays.get(a) ?? 0))
+  const dictIds = getPracticedDictionaries(stats)
   if (dictIds.length === 0) return null
 
   const open = (dictId: string, chapter: number) => {
@@ -43,10 +43,13 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
             const name = getDictionaryName(dictionary)
             return (
               <li key={dictId} aria-label={name}>
-                <p className="mb-1.5 text-sm text-gray-500 dark:text-gray-400">
-                  <span className="mr-2 font-medium text-gray-900 dark:text-gray-100">{name}</span>
-                  {t('analysis.chapters.count', { done: chapters?.size ?? 0, total: dictionary.chapterCount })}
-                </p>
+                <div className="mb-1 flex items-center text-sm text-gray-500 dark:text-gray-400">
+                  <p>
+                    <span className="mr-2 font-medium text-gray-900 dark:text-gray-100">{name}</span>
+                    {t('analysis.chapters.count', { done: chapters?.size ?? 0, total: dictionary.chapterCount })}
+                  </p>
+                  <ShareButton kind="dict" dictId={dictId} title={name} />
+                </div>
                 <div className="flex flex-wrap">
                   {Array.from({ length: dictionary.chapterCount }, (_, chapter) => {
                     const share = chapters?.get(chapter)

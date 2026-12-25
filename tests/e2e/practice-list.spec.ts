@@ -248,7 +248,7 @@ test('the keys still scroll after a click on a button of a row', async ({ page }
 
 test('the keys scroll a list that opened before its words were there', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
-  let load: () => void = () => undefined
+  let load = (): void => undefined
   const isLoaded = new Promise<void>((resolve) => (load = resolve))
   await page.route('**/dicts/CET6_T.json', async (route) => {
     await isLoaded

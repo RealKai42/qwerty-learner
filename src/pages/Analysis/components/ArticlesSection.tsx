@@ -1,6 +1,6 @@
 import { formatDay, formatDuration, formatNumber, formatPercent } from '../format'
 import type { ArticleStats, RoundStats, TextStats } from '../stats/collectTexts'
-import { getTextAccuracy, getTextSpeed } from '../stats/collectTexts'
+import { getTextAccuracy, getTextSpeed, isFinishedArticle } from '../stats/collectTexts'
 import Chips from './Chips'
 import { Figure, Section, Totals } from './Section'
 import { GHOST_BUTTON } from '@/components/ui/styles'
@@ -94,9 +94,7 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
   const { t } = useTranslation()
   const [isShowingAll, setIsShowingAll] = useState(false)
   const { articles, articleTotals: totals, articleMistakes } = texts
-  const finished = articles.filter(
-    (article) => (article.progress?.finishCount ?? 0) > 0 || article.rounds.some(({ isComplete }) => isComplete),
-  )
+  const finished = articles.filter(isFinishedArticle)
   const copySpeed = Math.round(getTextSpeed(texts.articleCopy))
 
   const gains = articles.flatMap((article) => {
@@ -112,6 +110,7 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
   return (
     <Section
       id="stats-articles"
+      share="books"
       title={
         finished.length > 0
           ? t('analysis.articles.title', { total: finished.length })
