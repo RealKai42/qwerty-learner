@@ -4,6 +4,7 @@ import { collectTexts } from './collectTexts'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import type { IChapterRecord, IWordRecord, LetterMistakes } from '@/utils/db/record'
 import type { WordKeys } from '@/utils/db/sentences'
 import { getCurrentName } from '@/utils/renamedWords'
@@ -69,8 +70,8 @@ export type Stats = {
   pairs: Map<string, Histogram>
   /** The key is the right letter and the typed one. */
   mixUps: Map<string, number>
-  /** The time before each letter but the first. */
-  rhythms: Map<string, { sums: number[]; count: number }>
+  /** The time before each letter but the first. `isPrivate` is a word that was only typed in what the user has brought. */
+  rhythms: Map<string, { sums: number[]; count: number; isPrivate: boolean }>
   /** The letters of the finished words. The records do not tell which ones were typed again after a mistake. */
   letterCount: number
   /** The time of the finished chapters. */
@@ -127,7 +128,10 @@ const getDay = (stats: Stats, day: number) => getOrCreate(stats.days, day, creat
 const isLetter = (letter: string | undefined): letter is string =>
   letter !== undefined && letter >= 'a' && letter <= 'z' && letter.length === 1
 
-function addKeys(stats: Stats, { word, timing, mistakes }: Pick<IWordRecord, 'word' | 'timing' | 'mistakes'>) {
+/** Dictionaries and texts of the user can hold names and more that are nobody else's business. Neither may be shared. */
+const isPrivateDict = (dict: string) => isCustomDictId(dict) || !idDictionaryMap[dict]
+
+function addKeys(stats: Stats, { word, timing, mistakes }: Pick<IWordRecord, 'word' | 'timing' | 'mistakes'>, isPrivate: boolean) {
   const letters = word.toLowerCase()
   // A skipped word has fewer times than letters. Romaji can be typed in another spelling than the recorded one.
   const isComplete = timing.length === letters.length - 1
@@ -154,8 +158,9 @@ function addKeys(stats: Stats, { word, timing, mistakes }: Pick<IWordRecord, 'wo
   }
 
   if (isComplete && /^[a-z]{7,}$/.test(letters)) {
-    const rhythm = getOrCreate(stats.rhythms, word, () => ({ sums: Array(timing.length).fill(0), count: 0 }))
+    const rhythm = getOrCreate(stats.rhythms, word, () => ({ sums: Array(timing.length).fill(0), count: 0, isPrivate: true }))
     rhythm.count += 1
+    if (!isPrivate) rhythm.isPrivate = false
     timing.forEach((time, i) => (rhythm.sums[i] += Math.min(time, MAX_LETTER_TIME)))
   }
 }
@@ -164,7 +169,7 @@ function addKeys(stats: Stats, { word, timing, mistakes }: Pick<IWordRecord, 'wo
  * The words of a sentence that the user could see, typed as the words of a dictionary are. A hidden word is left out:
  * a mistake there is a gap in the memory, and a pause is time to think.
  */
-function addTextKeys(stats: Stats, keys: WordKeys[]) {
+function addTextKeys(stats: Stats, keys: WordKeys[], isPrivate: boolean) {
   keys.forEach(({ word, timing, mistakes, isHidden }) => {
     const characters = Array.from(word)
     if (isHidden || !Array.isArray(timing) || timing.length !== characters.length - 1) return
@@ -179,7 +184,7 @@ function addTextKeys(stats: Stats, keys: WordKeys[]) {
     Object.entries(mistakes ?? {}).forEach(([index, wrongKeys]) => {
       if (+index >= start && +index < end) ofLetters[+index - start] = wrongKeys
     })
-    addKeys(stats, { word: core, timing: timing.slice(start, end - 1), mistakes: ofLetters })
+    addKeys(stats, { word: core, timing: timing.slice(start, end - 1), mistakes: ofLetters }, isPrivate)
   })
 }
 
@@ -221,7 +226,7 @@ class WordCollector {
     dayStats.letters += word.length
     stats.hours[getWeekday(day)][time.getHours()] += word.length
     // The times and mistakes belong to the letters that were typed, so to the spelling in the record.
-    addKeys(stats, record)
+    addKeys(stats, record, isPrivateDict(dict))
     // A skipped word has fewer times than letters.
     const letterCount = record.word.toLowerCase().length
     stats.letterCount += record.timing.length === letterCount - 1 ? letterCount : record.timing.length
@@ -308,7 +313,8 @@ export async function collectStats(): Promise<Stats> {
   stats.texts = await collectTexts({
     getDay: (day) => getDay(stats, day),
     hours: stats.hours,
-    addKeys: (keys) => addTextKeys(stats, keys),
+    addKeys: (keys, isPrivate) => addTextKeys(stats, keys, isPrivate),
+    isPrivateDict,
   })
   return stats
 }

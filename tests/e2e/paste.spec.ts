@@ -368,7 +368,8 @@ test('the menu gives the focus back to the button for whoever came with Tab', as
   await page.waitForTimeout(100)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('menu')).toBeHidden()
-  expect(await isFocused()).toBe(true)
+  // The menu goes first, and then the focus comes back.
+  await expect(more).toBeFocused()
 })
 
 test.describe('someone who pasted an article before there was a dialog', () => {

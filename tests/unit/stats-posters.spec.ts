@@ -326,6 +326,28 @@ test('each book has its title from top to bottom, and one without a title is onl
   const untitled = layout(books(4, () => '')).ops.filter((op) => op.type === 'group')
   expect(untitled).toHaveLength(4)
   expect(flat(untitled).filter((op) => op.type === 'text')).toHaveLength(0)
+  // In two rows of books, a long title is in two columns from right to left, and no letter is tiny.
+  const name = '所有的孩子都在等夏天回来'
+  const [book] = layout(books(20, () => name)).ops.filter((op) => op.type === 'group')
+  const columns = flat([book]).filter((op): op is TextOp => op.type === 'text')
+  expect(columns.map(({ text }) => text).join('')).toBe(name)
+  expect(new Set(columns.map(({ x }) => x)).size).toBe(2)
+  expect(columns[0].x).toBeGreaterThan(columns[columns.length - 1].x)
+  expect(Math.min(...columns.map(({ font }) => font.size))).toBeGreaterThanOrEqual(7.5)
+
+  // A mark stays with the words that it ends, and an English word is in one piece.
+  for (const [name, first] of [
+    ['《三字经》开头', '︽三字经︾'],
+    ['我是无名之辈！你是谁？', '我是无名之辈！'],
+    ['Python 之禅', 'Python'],
+  ]) {
+    // A thin book has no room for two columns, so this is a thick one.
+    const [, , book] = layout(books(20, () => name)).ops.filter((op) => op.type === 'group')
+    const ofBook = flat([book]).filter((op): op is TextOp => op.type === 'text')
+    const inFirst = ofBook.filter(({ x }) => x === ofBook[0].x).map(({ text }) => text)
+    expect(inFirst.join('')).toBe(first)
+  }
+
   // Marks stand sideways, and a title that is too long says so.
   const long = flat(layout(books(20, () => '《一个名字特别特别长的英文文章的中文标题》以及它的第二部分')).ops)
   const texts = long.filter((op): op is TextOp => op.type === 'text').map(({ text }) => text)
@@ -351,10 +373,11 @@ test('the fonts have every character of the texts that are always on the picture
     const { words, sentences, days, hours, dict, key, mix, pauses, books } = texts
     expect(
       missing('share-sans-700', [
-        ...[words, sentences, days, books].map(({ unit }) => unit),
+        ...[words, sentences, days, books].map(({ unit, unit_one = '', unit_other = '' }) => unit ?? unit_one + unit_other),
         ...hours.title,
         ...Object.values<string>(hours.parts),
-        dict.done,
+        dict.done_one ?? '',
+        dict.done_other,
         dict.finished,
         key.title,
         ...mix.title,

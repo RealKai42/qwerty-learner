@@ -112,10 +112,10 @@ export function getPairs({ pairs }: Stats, length: number) {
 
 export type Rhythm = { word: string; times: number[]; usual: number; longest: number }
 
-/** The words with the longest pause inside. */
-export function getHesitantWords({ rhythms }: Stats, length: number): Rhythm[] {
+/** The words with the longest pause inside. Without the private ones, they can be shared. */
+export function getHesitantWords({ rhythms }: Stats, length: number, { withPrivate = true } = {}): Rhythm[] {
   const words = Array.from(rhythms)
-    .filter(([, { count }]) => count >= 2)
+    .filter(([, { count, isPrivate }]) => count >= 2 && (withPrivate || !isPrivate))
     .map(([word, { sums, count }]) => {
       const times = sums.map((sum) => sum / count)
       const usual = [...times].sort((a, b) => a - b)[Math.floor(times.length / 2)]

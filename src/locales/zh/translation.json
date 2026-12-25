@@ -377,22 +377,25 @@
       },
       "fingers": "手指",
       "words": {
-        "unit": "个单词",
+        "unit_one": "个单词",
+        "unit_other": "个单词",
         "note": "每一点，是一个单词",
         "remembered": "亮着的 {{total}} 个，隔天还能打对"
       },
       "sentences": {
-        "unit": "句例句",
+        "unit_one": "句例句",
+        "unit_other": "句例句",
         "note": "每一点，是一个句子",
         "remembered": "亮着的 {{total}} 句，隔天不看英文也打对了"
       },
       "days": {
-        "unit": "天",
+        "unit_one": "天",
+        "unit_other": "天",
         "note": "从 {{date}}第一次练，到今天",
         "month": "{{month}} 月"
       },
       "hours": {
-        "title": ["{{part}} {{start}} 点到 {{end}} 点，", "是我的键盘时间"],
+        "title": ["{{part}} {{start}} 点到{{end}} 点，", "是我的键盘时间"],
         "note": "{{share}} 的字母，是这段时间打的",
         "parts": {
           "dawn": "凌晨",
@@ -407,7 +410,8 @@
         "note": "打单词的速度，比刚开始快了这么多"
       },
       "dict": {
-        "done": "练完 {{done}} 章",
+        "done_one": "练完 {{count}} 章",
+        "done_other": "练完 {{count}} 章",
         "of": "共 {{total}} 章",
         "finished": "打完了",
         "all": "{{total}} 章，一章没落"

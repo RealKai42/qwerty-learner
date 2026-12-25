@@ -288,6 +288,43 @@ test('the title of a text that the user pasted is never on a picture', async ({ 
   await expect(picture(page)).not.toHaveAttribute('alt', /Private/)
 })
 
+test('words that are only in a text or a dictionary of the user are never on a picture', async ({ page }) => {
+  await recordTexts(page)
+  await writeDicts(page, { dicts: [dict()], words: ownWords() })
+  const pause = [100, 100, 900, 100, 100, 100, 100]
+  const keys = (word: string) => ({ word, timing: pause.slice(0, word.length - 1) })
+  /** Typed twice, as only then a pause is no accident. */
+  const twice = (word: string, dict: string): WordRecord[] =>
+    [1, 0].map((daysAgo) => ({ word, daysAgo, dict, timing: pause.slice(0, word.length - 1) }))
+  const article = (id: string, words: string[]) => [
+    ...round(id, `${id}-1`, 5, 1, 12, { keys: words.map(keys) }),
+    ...round(id, `${id}-2`, 4, 1, 12, { keys: words.map(keys) }),
+  ]
+  await openWithTexts(
+    page,
+    // The user has pasted a word that is in a dictionary of the site too.
+    { lines: [...article('mine', ['Zhangsan', 'pregnant', 'explode']), ...article('fox', ['orchard'])] },
+    [...twice('Lisiwang', ID), ...twice('explode', 'cet4'), ...twice('numerous', 'cet4')],
+  )
+  // The page is only for the user, and has them all.
+  const figure = page.locator('#stats-speed')
+  for (const start of ['Zha', 'pre', 'Lis']) await expect(figure).toContainText(start)
+
+  await icon(page, '这些词，你会在中间停一下').click()
+  await expect(picture(page)).toHaveAttribute('alt', /^分享图：这些词， 我总在中间停一下( (explode|numerous|orchard)){3}$/)
+  const painted = (await readTexts(page)).join(' ')
+  for (const part of ['Zha', 'ngsan', 'pre', 'gnant', 'Lis', 'iwang']) expect(painted).not.toContain(part)
+})
+
+test('hours on both sides of noon say so', async ({ page }) => {
+  await openWithRecords(
+    page,
+    Array.from({ length: 8 }, (_, daysAgo) => [10, 11, 12].map((hour) => ({ word: 'cancel', daysAgo: daysAgo + 1, hour }))).flat(),
+  )
+  await icon(page, '多半在 10:00 到 13:00 练').click()
+  await expect(picture(page)).toHaveAttribute('alt', /^分享图：上午 10 点到下午 1 点， 是我的键盘时间/)
+})
+
 test('in a narrow and low window, the page fits and the buttons of the dialog stay in sight', async ({ page }) => {
   await page.setViewportSize({ width: 800, height: 600 })
   await openAll(page)
@@ -339,5 +376,15 @@ test.describe('in English', () => {
     expect(painted.some((text) => /^The Fox/.test(text))).toBe(true)
     expect(painted.filter((text) => /[\u4e00-\u9fff]/.test(text))).toEqual([])
     expect(errors).toEqual([])
+  })
+
+  test('one of something is not many', async ({ page }) => {
+    await openWithRecords(page, [{ word: 'cancel', daysAgo: 0 }], [{ daysAgo: 0, chapter: 0, time: 60 }])
+    await page.getByRole('button', { name: 'Share', exact: true }).click()
+    await expect(picture(page)).toHaveAttribute('alt', /^Share picture: 1 word Every/)
+    await choice(page, 'Days').click()
+    await expect(picture(page)).toHaveAttribute('alt', /^Share picture: 1 day Of/)
+    await choice(page, 'Dictionary').click()
+    await expect(picture(page)).toHaveAttribute('alt', /^Share picture: CET-4 1 chapter done/)
   })
 })
