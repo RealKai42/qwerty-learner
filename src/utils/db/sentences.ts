@@ -1,8 +1,12 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
-import type { LetterMistakes } from './record'
+import type { WordKeys } from './word-keys'
+import { withValidKeys, withoutKeys } from './word-keys'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
+
+export type { WordKeys }
+export { withValidKeys, withoutKeys }
 
 /** How much of the sentence is in view: all of it, all but the words to remember, only the translation, or nothing. */
 export type SentenceMode = 'copy' | 'cloze' | 'translation' | 'dictation'
@@ -13,21 +17,6 @@ export type SentenceMistake = {
   count: number
   /** Whether the user looked at the word while it was hidden. */
   isPeeked?: boolean
-}
-
-/**
- * The keys of one word of a sentence, in the form of the word records, for the statistics of keys and fingers.
- * Records from before 2026-12 have none.
- */
-export type WordKeys = {
-  /** The characters that were typed, so without the punctuation that the user left out. */
-  word: string
-  /** The time before each character after the first one, in milliseconds. */
-  timing: number[]
-  /** The wrong keys, by the place of the right one in `word`. */
-  mistakes?: LetterMistakes
-  /** The word was not in view. A mistake there is not a slip of the finger, and a pause is time to remember. */
-  isHidden?: true
 }
 
 /** One typed sentence. Records are only added, never changed, so that two devices or tabs cannot disagree about one. */
@@ -55,32 +44,6 @@ export interface ISentenceRecord {
 const isCount = (value: unknown) => typeof value === 'number' && Number.isFinite(value) && value >= 0
 const isMistake = (value: Partial<SentenceMistake> | null) => typeof value?.word === 'string' && isCount(value.count)
 export const isMistakeList = (value: unknown): value is SentenceMistake[] => Array.isArray(value) && value.every(isMistake)
-const isWordKeys = (value: Partial<WordKeys> | null) =>
-  typeof value === 'object' &&
-  value !== null &&
-  typeof value.word === 'string' &&
-  Array.isArray(value.timing) &&
-  value.timing.every(isCount) &&
-  (value.mistakes === undefined ||
-    (typeof value.mistakes === 'object' &&
-      value.mistakes !== null &&
-      Object.values(value.mistakes).every((keys) => Array.isArray(keys) && keys.every((key) => typeof key === 'string'))))
-
-/** The keys are an extra. Without them, or with broken ones from a file, the record itself is as good as before. */
-export function withValidKeys<T extends { keys?: unknown }>(record: T): T {
-  if (record.keys === undefined || (Array.isArray(record.keys) && record.keys.every(isWordKeys))) return record
-  const rest = { ...record }
-  delete rest.keys
-  return rest
-}
-
-/** The copy in the storage is for the result. The keys would fill it much sooner. */
-export function withoutKeys<T extends { keys?: unknown }>(record: T): T {
-  const rest = { ...record }
-  delete rest.keys
-  return rest
-}
-
 export const isSentenceMode = (value: unknown): value is SentenceMode => MODES.includes(value)
 
 /** Whether a value from a backup can be saved and read again. */
