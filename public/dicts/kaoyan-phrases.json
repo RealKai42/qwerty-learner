@@ -136,41 +136,9 @@
     "ukphone": ""
   },
   {
-    "name": "be about to",
-    "trans": [
-      "即将；正要"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "above all",
     "trans": [
       "最重要的是；首先"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be abreast of",
-    "trans": [
-      "与…并排；了解…的最新情况"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be absorbed in",
-    "trans": [
-      "全神贯注于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be abundant in",
-    "trans": [
-      "富于；盛产"
     ],
     "usphone": "",
     "ukphone": ""
@@ -203,14 +171,6 @@
     "name": "account for",
     "trans": [
       "解释；说明；占（比例）"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be accustomed to",
-    "trans": [
-      "习惯于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -256,17 +216,9 @@
     "ukphone": ""
   },
   {
-    "name": "be addicted to",
-    "trans": [
-      "对…上瘾；沉迷于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "adhere to",
     "trans": [
-      "遵循，依附，坚持"
+      "遵循；依附；坚持"
     ],
     "usphone": "",
     "ukphone": ""
@@ -339,22 +291,6 @@
     "name": "aim at",
     "trans": [
       "瞄准；旨在"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be alien from",
-    "trans": [
-      "与…不同；与…相异"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be alien to",
-    "trans": [
-      "与…格格不入；与…相反"
     ],
     "usphone": "",
     "ukphone": ""
@@ -483,14 +419,6 @@
     "name": "appeal to",
     "trans": [
       "呼吁；上诉；吸引"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be applicable to",
-    "trans": [
-      "适用于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -952,14 +880,6 @@
     "ukphone": ""
   },
   {
-    "name": "at the best",
-    "trans": [
-      "充其量；至多"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "at the cost of",
     "trans": [
       "以…为代价"
@@ -1112,14 +1032,6 @@
     "ukphone": ""
   },
   {
-    "name": "be aware of",
-    "trans": [
-      "意识到；知道"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "back and forth",
     "trans": [
       "来回地；反复地"
@@ -1184,6 +1096,822 @@
     "ukphone": ""
   },
   {
+    "name": "be about to",
+    "trans": [
+      "即将；正要"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be abreast of",
+    "trans": [
+      "与…并排；了解…的最新情况"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be absorbed in",
+    "trans": [
+      "全神贯注于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be abundant in",
+    "trans": [
+      "富于；盛产"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be accustomed to",
+    "trans": [
+      "习惯于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be addicted to",
+    "trans": [
+      "对…上瘾；沉迷于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be alien from",
+    "trans": [
+      "与…不同；与…相异"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be alien to",
+    "trans": [
+      "与…格格不入；与…相反"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be applicable to",
+    "trans": [
+      "适用于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be aware of",
+    "trans": [
+      "意识到；知道"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be beneficial to",
+    "trans": [
+      "对…有益"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be better off",
+    "trans": [
+      "境况更好；更富裕"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be biased against",
+    "trans": [
+      "对…有偏见"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be bound to",
+    "trans": [
+      "一定会；注定"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be bound up with",
+    "trans": [
+      "与…有密切关系"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be capable of",
+    "trans": [
+      "能够；有…能力的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be cautious about",
+    "trans": [
+      "对…小心谨慎"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be certain of",
+    "trans": [
+      "确信；对…有把握"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be characterized by",
+    "trans": [
+      "以…为特征"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be comparable to",
+    "trans": [
+      "比得上；与…类似"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be comparable with",
+    "trans": [
+      "与…相当；可与…相比"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be compatible with",
+    "trans": [
+      "与…兼容；与…合得来"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be composed of",
+    "trans": [
+      "由…组成"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be concerned with",
+    "trans": [
+      "涉及；关心；忙于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be conscious of",
+    "trans": [
+      "察觉；意识到"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be consistent with",
+    "trans": [
+      "与…一致；与…相符"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be content with",
+    "trans": [
+      "对…满意；满足于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be contrary to",
+    "trans": [
+      "与…相反"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be crucial to",
+    "trans": [
+      "对…至关重要"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be dependent on",
+    "trans": [
+      "依赖；取决于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be deprived of",
+    "trans": [
+      "被剥夺；丧失"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be distinct from",
+    "trans": [
+      "与…截然不同；有别于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be enthusiastic about",
+    "trans": [
+      "对…热心"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be entitled to",
+    "trans": [
+      "有权得到；有资格"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be equal to",
+    "trans": [
+      "等于；能胜任"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be equivalent to",
+    "trans": [
+      "等于；相当于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be essential to",
+    "trans": [
+      "对…必不可少"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be exposed to",
+    "trans": [
+      "接触；暴露于；遭受"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be faced with",
+    "trans": [
+      "面对；面临"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be familiar to",
+    "trans": [
+      "为…所熟悉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be familiar with",
+    "trans": [
+      "熟悉；通晓"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be fed up with",
+    "trans": [
+      "对…厌烦；受够了"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be filled with",
+    "trans": [
+      "充满；装满"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be fit to",
+    "trans": [
+      "适合做；能胜任"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be good at",
+    "trans": [
+      "擅长"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be good for",
+    "trans": [
+      "对…有益；适于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be identical with",
+    "trans": [
+      "与…完全相同"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be immune from",
+    "trans": [
+      "免受…；免除…的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be immune to",
+    "trans": [
+      "对…有免疫力的；不受…影响的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be independent of",
+    "trans": [
+      "独立于；不依赖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be indicative of",
+    "trans": [
+      "表明；预示"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be indispensable for",
+    "trans": [
+      "对…必不可少"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be indispensable to",
+    "trans": [
+      "对…必不可少"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be inferior to",
+    "trans": [
+      "劣于；低于；不如"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be interested in",
+    "trans": [
+      "对…感兴趣"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be irrelevant to",
+    "trans": [
+      "与…不相干；不切题"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be jealous of",
+    "trans": [
+      "嫉妒；羡慕"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be keen on",
+    "trans": [
+      "热衷于；喜爱"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be known as",
+    "trans": [
+      "被称为；以…闻名"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be liable for",
+    "trans": [
+      "对…负有法律责任；应支付"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be liable to",
+    "trans": [
+      "易于；有…倾向；应受（罚）"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be meant to",
+    "trans": [
+      "注定要；本应；旨在"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be obliged to",
+    "trans": [
+      "不得不；有义务"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be obsessed with",
+    "trans": [
+      "痴迷于；对…着迷"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be on a diet",
+    "trans": [
+      "在节食；控制饮食"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be open to",
+    "trans": [
+      "对…开放；愿意接受；易受"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be opposed to",
+    "trans": [
+      "反对"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be peculiar to",
+    "trans": [
+      "特有的；独有的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be popular with",
+    "trans": [
+      "受…欢迎"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be prepared for",
+    "trans": [
+      "为…做好准备"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be proficient in",
+    "trans": [
+      "精通"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be prone to",
+    "trans": [
+      "易于；有…的倾向"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be proud of",
+    "trans": [
+      "为…自豪"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be relevant to",
+    "trans": [
+      "与…有关；与…相关"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be resistant to",
+    "trans": [
+      "抵抗；对…有抵抗力"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be responsible for",
+    "trans": [
+      "对…负责；是…的原因"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be satisfied with",
+    "trans": [
+      "对…满意"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be scheduled for",
+    "trans": [
+      "被安排在；预定于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be sensitive to",
+    "trans": [
+      "对…敏感"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be skeptical about",
+    "trans": [
+      "对…持怀疑态度"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be skeptical of",
+    "trans": [
+      "对…持怀疑态度"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be soft on",
+    "trans": [
+      "对…过分宽容；倾心于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be stuck in",
+    "trans": [
+      "被困在；陷入"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be subject to",
+    "trans": [
+      "受…支配；易受…；取决于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be suitable for",
+    "trans": [
+      "适合"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be suited for",
+    "trans": [
+      "适合于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be superior to",
+    "trans": [
+      "优于；胜过"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be supposed to",
+    "trans": [
+      "应该；被期望；被认为"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be susceptible to",
+    "trans": [
+      "易受…影响；易患"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be suspicious of",
+    "trans": [
+      "怀疑；对…起疑"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be to blame",
+    "trans": [
+      "应受责备；应承担责任"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be tolerant of",
+    "trans": [
+      "对…宽容；能容忍"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be typical of",
+    "trans": [
+      "是…的典型特征"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be unaware of",
+    "trans": [
+      "不知道；没觉察到"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be unfamiliar with",
+    "trans": [
+      "不熟悉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be up to",
+    "trans": [
+      "多达；直到；胜任；由…决定"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be up to sb.",
+    "trans": [
+      "由某人决定；是某人的责任"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be used to do",
+    "trans": [
+      "被用来做…"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be vulnerable to",
+    "trans": [
+      "易受…伤害（或影响）的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be worse off",
+    "trans": [
+      "境况更糟；更穷"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be worth doing",
+    "trans": [
+      "值得做…"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "be worthy of",
+    "trans": [
+      "值得…的；配得上"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "beat about the bush",
     "trans": [
       "拐弯抹角；兜圈子"
@@ -1240,14 +1968,6 @@
     "ukphone": ""
   },
   {
-    "name": "be beneficial to",
-    "trans": [
-      "对…有益"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "benefit by",
     "trans": [
       "从…中获益"
@@ -1272,14 +1992,6 @@
     "ukphone": ""
   },
   {
-    "name": "be better off",
-    "trans": [
-      "境况更好；更富裕"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "between jobs",
     "trans": [
       "待业中；没有工作"
@@ -1299,14 +2011,6 @@
     "name": "beyond one's comprehension",
     "trans": [
       "无法理解"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be biased against",
-    "trans": [
-      "对…有偏见"
     ],
     "usphone": "",
     "ukphone": ""
@@ -1363,22 +2067,6 @@
     "name": "bound for",
     "trans": [
       "前往；开往"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be bound to",
-    "trans": [
-      "一定会；注定"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be bound up with",
-    "trans": [
-      "与…有密切关系"
     ],
     "usphone": "",
     "ukphone": ""
@@ -1674,7 +2362,7 @@
   {
     "name": "by far",
     "trans": [
-      "到目前为止；…得多"
+      "…得多；远远地（修饰比较级、最高级）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -1840,14 +2528,6 @@
     "ukphone": ""
   },
   {
-    "name": "be capable of",
-    "trans": [
-      "能够；有…能力的"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "care about",
     "trans": [
       "关心；在乎"
@@ -1923,30 +2603,6 @@
     "name": "cater to",
     "trans": [
       "迎合"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be cautious about",
-    "trans": [
-      "对…小心谨慎"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be certain of",
-    "trans": [
-      "确信；对…有把握"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be characterized by",
-    "trans": [
-      "以…为特征"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2360,22 +3016,6 @@
     "ukphone": ""
   },
   {
-    "name": "be comparable to",
-    "trans": [
-      "比得上；与…类似"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be comparable with",
-    "trans": [
-      "与…相当；可与…相比"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "compare ... to",
     "trans": [
       "把…比作…；把…与…相比"
@@ -2387,14 +3027,6 @@
     "name": "compare with",
     "trans": [
       "与…相比；与…比较"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be compatible with",
-    "trans": [
-      "与…兼容；与…合得来"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2432,25 +3064,9 @@
     "ukphone": ""
   },
   {
-    "name": "be composed of",
-    "trans": [
-      "由…组成"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "conceive of",
     "trans": [
       "想象；设想"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be concerned with",
-    "trans": [
-      "涉及；关心；忙于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2488,14 +3104,6 @@
     "ukphone": ""
   },
   {
-    "name": "be conscious of",
-    "trans": [
-      "察觉，意识到"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "consent to",
     "trans": [
       "同意；准许"
@@ -2507,30 +3115,6 @@
     "name": "consist of",
     "trans": [
       "由…组成"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be consistent with",
-    "trans": [
-      "与…一致；与…相符"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be content with",
-    "trans": [
-      "对…满意；满足于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be contrary to",
-    "trans": [
-      "与…相反"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2632,14 +3216,6 @@
     "ukphone": ""
   },
   {
-    "name": "be crucial to",
-    "trans": [
-      "对…至关重要"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "cut across",
     "trans": [
       "抄近路穿过；影响到（不同群体）"
@@ -2736,25 +3312,9 @@
     "ukphone": ""
   },
   {
-    "name": "be dependent on",
-    "trans": [
-      "依赖；取决于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "deprive ... of",
     "trans": [
       "剥夺…的…；使…失去…"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be deprived of",
-    "trans": [
-      "被剥夺；丧失"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2864,14 +3424,6 @@
     "ukphone": ""
   },
   {
-    "name": "be distinct from",
-    "trans": [
-      "与…截然不同；有别于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "distinguish ... from",
     "trans": [
       "把…与…区分开"
@@ -2882,7 +3434,7 @@
   {
     "name": "distinguish between",
     "trans": [
-      "分辨，区分"
+      "分辨；区分"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3168,49 +3720,9 @@
     "ukphone": ""
   },
   {
-    "name": "be enthusiastic about",
-    "trans": [
-      "对…热心"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be entitled to",
-    "trans": [
-      "有权得到；有资格"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be equal to",
-    "trans": [
-      "等于；能胜任"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "equip with",
     "trans": [
       "配备；装备"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be equivalent to",
-    "trans": [
-      "等于；相当于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be essential to",
-    "trans": [
-      "对…必不可少"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3288,14 +3800,6 @@
     "ukphone": ""
   },
   {
-    "name": "be exposed to",
-    "trans": [
-      "接触；暴露于；遭受"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "extract from",
     "trans": [
       "从…中提取；摘自"
@@ -3315,14 +3819,6 @@
     "name": "face up to",
     "trans": [
       "勇敢地面对；正视"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be faced with",
-    "trans": [
-      "面对；面临"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3384,33 +3880,9 @@
     "ukphone": ""
   },
   {
-    "name": "be familiar to",
-    "trans": [
-      "为…所熟悉"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be familiar with",
-    "trans": [
-      "熟悉；通晓"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "far from",
     "trans": [
       "远非；远离"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be fed up with",
-    "trans": [
-      "对…厌烦；受够了"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3480,14 +3952,6 @@
     "ukphone": ""
   },
   {
-    "name": "be filled with",
-    "trans": [
-      "充满；装满"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "find fault with",
     "trans": [
       "挑剔；找…的毛病"
@@ -3531,14 +3995,6 @@
     "name": "fit into",
     "trans": [
       "适合；融入；放得进"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be fit to",
-    "trans": [
-      "适合做；能胜任"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4112,22 +4568,6 @@
     "ukphone": ""
   },
   {
-    "name": "be good at",
-    "trans": [
-      "擅长"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be good for",
-    "trans": [
-      "对…有益；适于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "grow out of",
     "trans": [
       "长大而不再有（某习惯）；因…而产生"
@@ -4323,30 +4763,6 @@
     "name": "hold up",
     "trans": [
       "举起；支撑；耽搁；抢劫"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be identical with",
-    "trans": [
-      "与…完全相同"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be immune from",
-    "trans": [
-      "免受…；免除…的"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be immune to",
-    "trans": [
-      "对…有免疫力的；不受…影响的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5392,49 +5808,9 @@
     "ukphone": ""
   },
   {
-    "name": "be independent of",
-    "trans": [
-      "独立于；不依赖"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be indicative of",
-    "trans": [
-      "表明；预示"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be indispensable for",
-    "trans": [
-      "对…必不可少"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be indispensable to",
-    "trans": [
-      "对…必不可少"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "infer from",
     "trans": [
       "从…推断"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be inferior to",
-    "trans": [
-      "劣于；低于；不如"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5496,14 +5872,6 @@
     "ukphone": ""
   },
   {
-    "name": "be interested in",
-    "trans": [
-      "对…感兴趣"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "interfere in",
     "trans": [
       "干涉；干预"
@@ -5523,30 +5891,6 @@
     "name": "invest in",
     "trans": [
       "投资于；在…上投入"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be irrelevant to",
-    "trans": [
-      "与…不相干；不切题"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be jealous of",
-    "trans": [
-      "嫉妒；羡慕"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be keen on",
-    "trans": [
-      "热衷于；喜爱"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5728,14 +6072,6 @@
     "ukphone": ""
   },
   {
-    "name": "be known as",
-    "trans": [
-      "被称为；以…闻名"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "lack of",
     "trans": [
       "缺乏；不足"
@@ -5859,22 +6195,6 @@
     "name": "level off",
     "trans": [
       "趋于平稳；变平"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be liable for",
-    "trans": [
-      "对…负有法律责任；应支付"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be liable to",
-    "trans": [
-      "易于；有…倾向；应受（罚）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6232,14 +6552,6 @@
     "ukphone": ""
   },
   {
-    "name": "be meant to",
-    "trans": [
-      "注定要；本应；旨在"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "meet with",
     "trans": [
       "会见；遭遇；得到（某种反应）"
@@ -6512,22 +6824,6 @@
     "ukphone": ""
   },
   {
-    "name": "be obliged to",
-    "trans": [
-      "不得不；有义务"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be obsessed with",
-    "trans": [
-      "痴迷于；对…着迷"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "occur to",
     "trans": [
       "（主意等）被想到；浮现在脑海中"
@@ -6600,14 +6896,6 @@
     "ukphone": ""
   },
   {
-    "name": "be on a diet",
-    "trans": [
-      "在节食；控制饮食"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "on a large scale",
     "trans": [
       "大规模地"
@@ -6619,14 +6907,6 @@
     "name": "on account of",
     "trans": [
       "因为；由于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "on an average",
-    "trans": [
-      "平均；通常"
     ],
     "usphone": "",
     "ukphone": ""
@@ -7088,25 +7368,9 @@
     "ukphone": ""
   },
   {
-    "name": "be open to",
-    "trans": [
-      "对…开放；愿意接受；易受"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "open up",
     "trans": [
       "打开；开放；开业；畅所欲言"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be opposed to",
-    "trans": [
-      "反对"
     ],
     "usphone": "",
     "ukphone": ""
@@ -7320,14 +7584,6 @@
     "ukphone": ""
   },
   {
-    "name": "be peculiar to",
-    "trans": [
-      "特有的；独有的"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "persist in",
     "trans": [
       "坚持；持续"
@@ -7456,14 +7712,6 @@
     "ukphone": ""
   },
   {
-    "name": "be popular with",
-    "trans": [
-      "受…欢迎"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "pour out",
     "trans": [
       "涌出；倾诉；倒出"
@@ -7483,14 +7731,6 @@
     "name": "prepare for",
     "trans": [
       "为…做准备"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be prepared for",
-    "trans": [
-      "为…做好准备"
     ],
     "usphone": "",
     "ukphone": ""
@@ -7544,33 +7784,9 @@
     "ukphone": ""
   },
   {
-    "name": "be proficient in",
-    "trans": [
-      "精通"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be prone to",
-    "trans": [
-      "易于；有…的倾向"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "protect ... from",
     "trans": [
       "保护…使不受…"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be proud of",
-    "trans": [
-      "为…自豪"
     ],
     "usphone": "",
     "ukphone": ""
@@ -7832,14 +8048,6 @@
     "ukphone": ""
   },
   {
-    "name": "be relevant to",
-    "trans": [
-      "与…有关；与…相关"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "relieve ... of",
     "trans": [
       "减轻…的；解除…的"
@@ -7872,14 +8080,6 @@
     "ukphone": ""
   },
   {
-    "name": "be resistant to",
-    "trans": [
-      "抵抗；对…有抵抗力"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "resort to",
     "trans": [
       "诉诸；求助于；凭借"
@@ -7891,14 +8091,6 @@
     "name": "respond to",
     "trans": [
       "对…作出反应；回应"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be responsible for",
-    "trans": [
-      "对…负责；是…的原因"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8032,14 +8224,6 @@
     "ukphone": ""
   },
   {
-    "name": "be satisfied with",
-    "trans": [
-      "对…满意"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "saturate ... with",
     "trans": [
       "使…充满；使…浸透"
@@ -8067,14 +8251,6 @@
     "name": "scale down",
     "trans": [
       "（按比例）缩减；缩小"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be scheduled for",
-    "trans": [
-      "被安排在；预定于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8147,14 +8323,6 @@
     "name": "sense of responsibility",
     "trans": [
       "责任感"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be sensitive to",
-    "trans": [
-      "对…敏感"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8368,22 +8536,6 @@
     "ukphone": ""
   },
   {
-    "name": "be skeptical about",
-    "trans": [
-      "对…持怀疑态度"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be skeptical of",
-    "trans": [
-      "对…持怀疑态度"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "sketch out",
     "trans": [
       "概述；勾勒；草拟"
@@ -8491,14 +8643,6 @@
     "name": "soak up",
     "trans": [
       "吸收；（用吸水物）吸干；沉浸于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be soft on",
-    "trans": [
-      "对…过分宽容；倾心于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8874,7 +9018,7 @@
   {
     "name": "straight away",
     "trans": [
-      "立刻，马上"
+      "立刻；马上"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8899,14 +9043,6 @@
     "name": "strive for",
     "trans": [
       "争取；为…而奋斗"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be stuck in",
-    "trans": [
-      "被困在；陷入"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8939,14 +9075,6 @@
     "name": "subject ... to",
     "trans": [
       "使…遭受；使…服从"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be subject to",
-    "trans": [
-      "受…支配；易受…；取决于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -9008,57 +9136,9 @@
     "ukphone": ""
   },
   {
-    "name": "be suitable for",
-    "trans": [
-      "适合"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be suited for",
-    "trans": [
-      "适合于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "sum up",
     "trans": [
       "总结；概括"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be superior to",
-    "trans": [
-      "优于；胜过"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be supposed to",
-    "trans": [
-      "应该；被期望；被认为"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be susceptible to",
-    "trans": [
-      "易受…影响；易患"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be suspicious of",
-    "trans": [
-      "怀疑；对…起疑"
     ],
     "usphone": "",
     "ukphone": ""
@@ -9736,14 +9816,6 @@
     "ukphone": ""
   },
   {
-    "name": "be to blame",
-    "trans": [
-      "应受责备；应承担责任"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "to date",
     "trans": [
       "迄今为止；到目前为止"
@@ -9835,14 +9907,6 @@
     "name": "together with",
     "trans": [
       "和；连同；加之"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be tolerant of",
-    "trans": [
-      "对…宽容；能容忍"
     ],
     "usphone": "",
     "ukphone": ""
@@ -10072,22 +10136,6 @@
     "ukphone": ""
   },
   {
-    "name": "be typical of",
-    "trans": [
-      "是…的典型特征"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be unaware of",
-    "trans": [
-      "不知道；没觉察到"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "under control",
     "trans": [
       "处于控制之下"
@@ -10128,33 +10176,9 @@
     "ukphone": ""
   },
   {
-    "name": "be unfamiliar with",
-    "trans": [
-      "不熟悉"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "up in the air",
     "trans": [
       "悬而未决；尚未确定"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be up to",
-    "trans": [
-      "多达；直到；胜任；由…决定"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be up to sb.",
-    "trans": [
-      "由某人决定；是某人的责任"
     ],
     "usphone": "",
     "ukphone": ""
@@ -10171,14 +10195,6 @@
     "name": "used to",
     "trans": [
       "过去常常；（be used to）习惯于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be used to do",
-    "trans": [
-      "被用来做…"
     ],
     "usphone": "",
     "ukphone": ""
@@ -10203,14 +10219,6 @@
     "name": "vote for",
     "trans": [
       "投票支持；投票赞成"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be vulnerable to",
-    "trans": [
-      "易受…伤害（或影响）的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -10515,30 +10523,6 @@
     "name": "worry about",
     "trans": [
       "担心；为…烦恼"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be worse off",
-    "trans": [
-      "境况更糟；更穷"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be worth doing",
-    "trans": [
-      "值得做…"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "be worthy of",
-    "trans": [
-      "值得…的；配得上"
     ],
     "usphone": "",
     "ukphone": ""

@@ -90,7 +90,7 @@
   {
     "name": "a set of",
     "trans": [
-      "一套，一组"
+      "一套；一组"
     ],
     "usphone": "",
     "ukphone": ""
@@ -146,7 +146,7 @@
   {
     "name": "a wealth of",
     "trans": [
-      "大量的，丰富的"
+      "大量的；丰富的"
     ],
     "usphone": "",
     "ukphone": ""
@@ -184,17 +184,17 @@
     "ukphone": ""
   },
   {
-    "name": "add up to",
+    "name": "add ... to",
     "trans": [
-      "总计达；等于"
+      "把…加到…上"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "add ... to",
+    "name": "add up to",
     "trans": [
-      "把…加到…上"
+      "总计达；等于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -912,7 +912,7 @@
     "ukphone": ""
   },
   {
-    "name": "be composed of ...",
+    "name": "be composed of",
     "trans": [
       "由…组成"
     ],
@@ -938,7 +938,7 @@
   {
     "name": "be confronted with",
     "trans": [
-      "面临，面对"
+      "面临；面对"
     ],
     "usphone": "",
     "ukphone": ""
@@ -1072,6 +1072,14 @@
     "ukphone": ""
   },
   {
+    "name": "be given over to",
+    "trans": [
+      "专用于；沉溺于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "be good with",
     "trans": [
       "善于应付（或使用）…的"
@@ -1120,17 +1128,17 @@
     "ukphone": ""
   },
   {
-    "name": "be in good shape",
+    "name": "be in good health",
     "trans": [
-      "状况良好；身体健康"
+      "身体健康"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "be in good health",
+    "name": "be in good shape",
     "trans": [
-      "身体健康"
+      "状况良好；身体健康"
     ],
     "usphone": "",
     "ukphone": ""
@@ -1928,17 +1936,9 @@
     "ukphone": ""
   },
   {
-    "name": "check account",
+    "name": "checking account",
     "trans": [
-      "支票账户"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "cheque account",
-    "trans": [
-      "支票账户（英）"
+      "支票账户（美）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -1947,6 +1947,14 @@
     "name": "cheer ... up",
     "trans": [
       "使…振作起来；使…高兴"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cheque account",
+    "trans": [
+      "支票账户（英）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2072,14 +2080,6 @@
     "ukphone": ""
   },
   {
-    "name": "commercial value",
-    "trans": [
-      "商业价值"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "commercial bank",
     "trans": [
       "商业银行"
@@ -2088,9 +2088,9 @@
     "ukphone": ""
   },
   {
-    "name": "merchant bank",
+    "name": "commercial value",
     "trans": [
-      "商业银行；投资银行"
+      "商业价值"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2312,14 +2312,6 @@
     "ukphone": ""
   },
   {
-    "name": "course arrangement",
-    "trans": [
-      "课程安排"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "course code",
     "trans": [
       "课程代码"
@@ -2459,6 +2451,14 @@
     "name": "dash off",
     "trans": [
       "匆匆离开；匆忙写成"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "data processing",
+    "trans": [
+      "数据处理"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2616,14 +2616,6 @@
     "ukphone": ""
   },
   {
-    "name": "non-stop flight",
-    "trans": [
-      "直达航班"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "discussion group",
     "trans": [
       "讨论组"
@@ -2672,6 +2664,22 @@
     "ukphone": ""
   },
   {
+    "name": "do ... a favor",
+    "trans": [
+      "帮…一个忙"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "do ... on one's own",
+    "trans": [
+      "独自做"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "do a presentation on",
     "trans": [
       "就…做报告"
@@ -2704,30 +2712,6 @@
     "ukphone": ""
   },
   {
-    "name": "do jogging",
-    "trans": [
-      "慢跑"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "do ... a favor",
-    "trans": [
-      "帮…一个忙"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "do ... on one's own",
-    "trans": [
-      "独自做"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "domestic market",
     "trans": [
       "国内市场"
@@ -2744,9 +2728,9 @@
     "ukphone": ""
   },
   {
-    "name": "double-bed room",
+    "name": "double room",
     "trans": [
-      "大床房"
+      "双人房（一张大床）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -2763,6 +2747,14 @@
     "name": "draft plan",
     "trans": [
       "草案；初步计划"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "draw a conclusion",
+    "trans": [
+      "得出结论"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3152,6 +3144,14 @@
     "ukphone": ""
   },
   {
+    "name": "fall on",
+    "trans": [
+      "落到；由…承担；袭击"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "fall to",
     "trans": [
       "开始；落到…身上（由…承担）"
@@ -3163,14 +3163,6 @@
     "name": "fall upon",
     "trans": [
       "袭击；扑向；落到…身上"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "fall on",
-    "trans": [
-      "落到；由…承担；袭击"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3240,14 +3232,6 @@
     "ukphone": ""
   },
   {
-    "name": "fill out",
-    "trans": [
-      "填写（表格）；变胖"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "fill ... in",
     "trans": [
       "填写；（向…）提供最新情况"
@@ -3264,17 +3248,17 @@
     "ukphone": ""
   },
   {
-    "name": "financial assistance",
+    "name": "fill out",
     "trans": [
-      "经济援助"
+      "填写（表格）；变胖"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "financial budget",
+    "name": "financial assistance",
     "trans": [
-      "财政预算"
+      "经济援助"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3328,6 +3312,14 @@
     "ukphone": ""
   },
   {
+    "name": "fitness centre",
+    "trans": [
+      "健身中心"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "fix up",
     "trans": [
       "修理；安排；为（某人）安排约会"
@@ -3376,17 +3368,17 @@
     "ukphone": ""
   },
   {
-    "name": "for rent",
+    "name": "for one thing",
     "trans": [
-      "出租"
+      "首先；一则"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "for one thing",
+    "name": "for rent",
     "trans": [
-      "首先；一则"
+      "出租"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3483,6 +3475,14 @@
     "name": "generally speaking",
     "trans": [
       "一般地说；一般地说来"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "get ... down",
+    "trans": [
+      "使…沮丧；写下"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3616,14 +3616,6 @@
     "ukphone": ""
   },
   {
-    "name": "get ... down",
-    "trans": [
-      "使…沮丧；写下"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "get separated from",
     "trans": [
       "与…失散；与…分开"
@@ -3688,9 +3680,17 @@
     "ukphone": ""
   },
   {
-    "name": "give a prescription",
+    "name": "give ... a miss",
     "trans": [
-      "开药方"
+      "不做；不去"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "give away",
+    "trans": [
+      "赠送；泄露；分发"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3720,9 +3720,9 @@
     "ukphone": ""
   },
   {
-    "name": "be given over to",
+    "name": "give over to",
     "trans": [
-      "专用于；沉溺于"
+      "交给；专用于"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3731,22 +3731,6 @@
     "name": "give priority to",
     "trans": [
       "优先考虑"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "give ... a miss",
-    "trans": [
-      "不做；不去"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "give away",
-    "trans": [
-      "赠送；泄露；分发"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3802,7 +3786,7 @@
   {
     "name": "go bad",
     "trans": [
-      "变质，变坏"
+      "变质；变坏"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3827,6 +3811,14 @@
     "name": "go hand in hand with",
     "trans": [
       "与…密切相关"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "go jogging",
+    "trans": [
+      "去慢跑"
     ],
     "usphone": "",
     "ukphone": ""
@@ -3944,17 +3936,17 @@
     "ukphone": ""
   },
   {
-    "name": "greenhouse gas emission",
+    "name": "greenhouse effect",
     "trans": [
-      "温室气体排放"
+      "温室效应"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "greenhouse effect",
+    "name": "greenhouse gas emission",
     "trans": [
-      "温室效应"
+      "温室气体排放"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4066,7 +4058,7 @@
   {
     "name": "hang over",
     "trans": [
-      "使忧心忡忡，担心可能发生"
+      "使忧心忡忡；担心可能发生"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4112,14 +4104,6 @@
     "ukphone": ""
   },
   {
-    "name": "have a look around",
-    "trans": [
-      "四处看看"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "have a look",
     "trans": [
       "看一看"
@@ -4128,9 +4112,25 @@
     "ukphone": ""
   },
   {
+    "name": "have a look around",
+    "trans": [
+      "四处看看"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "have a reputation for",
     "trans": [
       "以…闻名"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "have a significant effect on",
+    "trans": [
+      "对…有重大影响"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4152,7 +4152,7 @@
     "ukphone": ""
   },
   {
-    "name": "have a stuffed nose",
+    "name": "have a stuffy nose",
     "trans": [
       "鼻塞"
     ],
@@ -4187,14 +4187,6 @@
     "name": "have links with",
     "trans": [
       "与…有联系"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "have no choice but to ...",
-    "trans": [
-      "别无选择，只能"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4248,17 +4240,17 @@
     "ukphone": ""
   },
   {
-    "name": "help with",
+    "name": "help out",
     "trans": [
-      "帮助做"
+      "帮助"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "help out",
+    "name": "help with",
     "trans": [
-      "帮助"
+      "帮助做"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4552,6 +4544,14 @@
     "ukphone": ""
   },
   {
+    "name": "in demand",
+    "trans": [
+      "需求量大的；受欢迎的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "in detail",
     "trans": [
       "详细地"
@@ -4568,14 +4568,6 @@
     "ukphone": ""
   },
   {
-    "name": "in full blossom",
-    "trans": [
-      "（花）盛开"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "in favour of",
     "trans": [
       "赞成；支持"
@@ -4584,17 +4576,17 @@
     "ukphone": ""
   },
   {
-    "name": "in general",
+    "name": "in full blossom",
     "trans": [
-      "一般来说；通常；大体上"
+      "（花）盛开"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "in demand",
+    "name": "in general",
     "trans": [
-      "需求量大的；受欢迎的"
+      "一般来说；通常；大体上"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4699,14 +4691,6 @@
     "name": "in relation to",
     "trans": [
       "关于；与…相比"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "with relation to",
-    "trans": [
-      "关于；涉及"
     ],
     "usphone": "",
     "ukphone": ""
@@ -4968,6 +4952,14 @@
     "ukphone": ""
   },
   {
+    "name": "inter-library loan",
+    "trans": [
+      "馆际互借"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "interest rate",
     "trans": [
       "利率"
@@ -4995,14 +4987,6 @@
     "name": "interior decoration",
     "trans": [
       "室内装修"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "inter-library service",
-    "trans": [
-      "馆际互借服务"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5096,6 +5080,14 @@
     "ukphone": ""
   },
   {
+    "name": "keep ... in mind",
+    "trans": [
+      "把…记在心里"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "keep fit",
     "trans": [
       "保持健康"
@@ -5112,14 +5104,6 @@
     "ukphone": ""
   },
   {
-    "name": "keep ... in mind",
-    "trans": [
-      "把…记在心里"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "keep to oneself",
     "trans": [
       "不与人来往；保守秘密"
@@ -5131,14 +5115,6 @@
     "name": "keep watch on",
     "trans": [
       "监视；看守"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "keep-fit studio",
-    "trans": [
-      "健身房"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5248,14 +5224,6 @@
     "ukphone": ""
   },
   {
-    "name": "letter of acceptance",
-    "trans": [
-      "录取通知书；接受函"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "leisure time",
     "trans": [
       "空闲时间"
@@ -5267,6 +5235,14 @@
     "name": "lend an ear",
     "trans": [
       "倾听"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "letter of acceptance",
+    "trans": [
+      "录取通知书；接受函"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5328,7 +5304,7 @@
     "ukphone": ""
   },
   {
-    "name": "log on",
+    "name": "log in",
     "trans": [
       "登录；进入（计算机系统）"
     ],
@@ -5336,7 +5312,7 @@
     "ukphone": ""
   },
   {
-    "name": "log in",
+    "name": "log on",
     "trans": [
       "登录；进入（计算机系统）"
     ],
@@ -5408,17 +5384,17 @@
     "ukphone": ""
   },
   {
-    "name": "lower the rate of",
+    "name": "low-risk investment",
     "trans": [
-      "降低…的比率"
+      "低风险投资"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "low-risk investment",
+    "name": "lower the rate of",
     "trans": [
-      "低风险投资"
+      "降低…的比率"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5536,14 +5512,6 @@
     "ukphone": ""
   },
   {
-    "name": "make a reference to",
-    "trans": [
-      "提到；参考"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "make a wish",
     "trans": [
       "许愿"
@@ -5584,14 +5552,6 @@
     "ukphone": ""
   },
   {
-    "name": "make efforts to",
-    "trans": [
-      "努力做"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "make an exception",
     "trans": [
       "破例；作为例外"
@@ -5611,6 +5571,14 @@
     "name": "make clear",
     "trans": [
       "讲清楚；表明"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "make efforts to",
+    "trans": [
+      "努力做"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5664,6 +5632,14 @@
     "ukphone": ""
   },
   {
+    "name": "make reference to",
+    "trans": [
+      "提到；参考"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "make sure",
     "trans": [
       "确保；弄清楚；查明"
@@ -5672,17 +5648,17 @@
     "ukphone": ""
   },
   {
-    "name": "make up one's mind",
+    "name": "make up",
     "trans": [
-      "下定决心；打定主意"
+      "组成；编造；弥补；化妆；和好"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "make up",
+    "name": "make up one's mind",
     "trans": [
-      "组成；编造；弥补；化妆；和好"
+      "下定决心；打定主意"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5704,14 +5680,6 @@
     "ukphone": ""
   },
   {
-    "name": "draw the ... conclusion",
-    "trans": [
-      "得出…的结论"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "man of the year",
     "trans": [
       "年度人物"
@@ -5728,9 +5696,9 @@
     "ukphone": ""
   },
   {
-    "name": "manual gear",
+    "name": "manual transmission",
     "trans": [
-      "手动挡"
+      "手动变速箱；手动挡"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5784,14 +5752,6 @@
     "ukphone": ""
   },
   {
-    "name": "meet the deadline",
-    "trans": [
-      "赶上截止日期；按期完成"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "meet one's needs",
     "trans": [
       "满足某人的需要"
@@ -5800,9 +5760,17 @@
     "ukphone": ""
   },
   {
+    "name": "meet the deadline",
+    "trans": [
+      "赶上截止日期；按期完成"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "meet up",
     "trans": [
-      "（按约定）碰面，相聚"
+      "（按约定）碰面；相聚"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5811,6 +5779,14 @@
     "name": "meet up with",
     "trans": [
       "与…见面；偶然遇到"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "merchant bank",
+    "trans": [
+      "商人银行；投资银行（英）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -5992,9 +5968,25 @@
     "ukphone": ""
   },
   {
+    "name": "non-stop flight",
+    "trans": [
+      "直达航班"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "nose dive",
     "trans": [
       "暴跌；急剧下降；俯冲"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "not ... but rather",
+    "trans": [
+      "不是…而是"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6024,17 +6016,9 @@
     "ukphone": ""
   },
   {
-    "name": "not ... but rather",
-    "trans": [
-      "不是…而是"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "note down",
     "trans": [
-      "记下，写下"
+      "记下；写下"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6200,7 +6184,7 @@
     "ukphone": ""
   },
   {
-    "name": "on the margin of",
+    "name": "on the margins of",
     "trans": [
       "在…的边缘"
     ],
@@ -6280,6 +6264,14 @@
     "ukphone": ""
   },
   {
+    "name": "open shelves",
+    "trans": [
+      "（图书馆的）开架"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "open stacks",
     "trans": [
       "开架书库"
@@ -6291,14 +6283,6 @@
     "name": "open ticket",
     "trans": [
       "（日期不定的）开放式机票"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "open shelves",
-    "trans": [
-      "（图书馆的）开架"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6355,14 +6339,6 @@
     "name": "out of shape",
     "trans": [
       "变形；健康状况不佳"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "out of temper",
-    "trans": [
-      "生气"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6488,9 +6464,9 @@
     "ukphone": ""
   },
   {
-    "name": "pay a ... deposit",
+    "name": "pay a deposit",
     "trans": [
-      "支付…的押金"
+      "支付押金"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6760,17 +6736,17 @@
     "ukphone": ""
   },
   {
-    "name": "proficient in",
+    "name": "proficient at",
     "trans": [
-      "精通"
+      "精通；擅长"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "proficient at",
+    "name": "proficient in",
     "trans": [
-      "精通；擅长"
+      "精通"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6888,6 +6864,22 @@
     "ukphone": ""
   },
   {
+    "name": "put ... at risk",
+    "trans": [
+      "使…处于危险之中"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "put ... through",
+    "trans": [
+      "为…接通电话；使…经历"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "put aside",
     "trans": [
       "把…放在一边；储存；不考虑"
@@ -6920,22 +6912,6 @@
     "ukphone": ""
   },
   {
-    "name": "put ... at risk",
-    "trans": [
-      "使…处于危险之中"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "put ... through",
-    "trans": [
-      "为…接通电话；使…经历"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "put together",
     "trans": [
       "组装；把…放在一起；组织"
@@ -6955,14 +6931,6 @@
     "name": "queue up",
     "trans": [
       "排队等候"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "range from ...",
-    "trans": [
-      "范围从"
     ],
     "usphone": "",
     "ukphone": ""
@@ -6992,17 +6960,17 @@
     "ukphone": ""
   },
   {
-    "name": "recommend ... to",
+    "name": "recommend ... for",
     "trans": [
-      "向…推荐"
+      "推荐…担任；推荐…用于"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "recommend ... for",
+    "name": "recommend ... to",
     "trans": [
-      "推荐…担任；推荐…用于"
+      "向…推荐"
     ],
     "usphone": "",
     "ukphone": ""
@@ -7184,7 +7152,7 @@
     "ukphone": ""
   },
   {
-    "name": "removals van",
+    "name": "removal van",
     "trans": [
       "搬家车（英）"
     ],
@@ -7224,7 +7192,7 @@
     "ukphone": ""
   },
   {
-    "name": "respond to ...",
+    "name": "respond to",
     "trans": [
       "对…作出反应；回应"
     ],
@@ -7504,17 +7472,17 @@
     "ukphone": ""
   },
   {
-    "name": "set out",
+    "name": "set off",
     "trans": [
-      "出发；着手；陈列；阐明"
+      "出发；动身；引爆；引起"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "set off",
+    "name": "set out",
     "trans": [
-      "出发；动身；引爆；引起"
+      "出发；着手；陈列；阐明"
     ],
     "usphone": "",
     "ukphone": ""
@@ -7904,17 +7872,17 @@
     "ukphone": ""
   },
   {
-    "name": "stick shift",
+    "name": "stick in one's mind",
     "trans": [
-      "手动挡（汽车）"
+      "铭记在心"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "stick in one's mind",
+    "name": "stick shift",
     "trans": [
-      "铭记在心"
+      "手动挡（汽车）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -7954,7 +7922,7 @@
   {
     "name": "straight away",
     "trans": [
-      "立刻，马上"
+      "立刻；马上"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8096,6 +8064,46 @@
     "ukphone": ""
   },
   {
+    "name": "take ... as an example",
+    "trans": [
+      "以…为例"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "take ... into account",
+    "trans": [
+      "考虑到…；把…考虑在内"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "take ... into consideration",
+    "trans": [
+      "考虑到…；把…考虑在内"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "take a heavy toll",
+    "trans": [
+      "造成重大损失"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "take a heavy toll on",
+    "trans": [
+      "对…造成重大损失"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "take a sip of",
     "trans": [
       "抿一口"
@@ -8107,6 +8115,14 @@
     "name": "take a stroll around",
     "trans": [
       "在…散步"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "take account of",
+    "trans": [
+      "考虑到；顾及"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8136,14 +8152,6 @@
     "ukphone": ""
   },
   {
-    "name": "take ... as an example",
-    "trans": [
-      "以…为例"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "take care of",
     "trans": [
       "照顾；处理；爱护"
@@ -8163,46 +8171,6 @@
     "name": "take down",
     "trans": [
       "写下；记录；拆除；取下"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "take ... into account",
-    "trans": [
-      "考虑到…；把…考虑在内"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "take account of",
-    "trans": [
-      "考虑到；顾及"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "take ... into consideration",
-    "trans": [
-      "考虑到…；把…考虑在内"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "take a heavy toll",
-    "trans": [
-      "造成重大损失"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "take a heavy toll on",
-    "trans": [
-      "对…造成重大损失"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8472,7 +8440,7 @@
     "ukphone": ""
   },
   {
-    "name": "to some extent",
+    "name": "to some degree",
     "trans": [
       "在某种程度上"
     ],
@@ -8480,7 +8448,7 @@
     "ukphone": ""
   },
   {
-    "name": "to some degree",
+    "name": "to some extent",
     "trans": [
       "在某种程度上"
     ],
@@ -8544,22 +8512,6 @@
     "ukphone": ""
   },
   {
-    "name": "trade fair",
-    "trans": [
-      "商品交易会；贸易展览会"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "trade show",
-    "trans": [
-      "贸易展览会"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
     "name": "trade ... in",
     "trans": [
       "以旧换新"
@@ -8568,9 +8520,25 @@
     "ukphone": ""
   },
   {
+    "name": "trade fair",
+    "trans": [
+      "商品交易会；贸易展览会"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
     "name": "trade on",
     "trans": [
       "（不正当地）利用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "trade show",
+    "trans": [
+      "贸易展览会"
     ],
     "usphone": "",
     "ukphone": ""
@@ -8672,17 +8640,17 @@
     "ukphone": ""
   },
   {
-    "name": "traveller's cheque",
+    "name": "traveler's check",
     "trans": [
-      "旅行支票"
+      "旅行支票（美）"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "traveller's check",
+    "name": "traveller's cheque",
     "trans": [
-      "旅行支票"
+      "旅行支票（英）"
     ],
     "usphone": "",
     "ukphone": ""
@@ -9064,9 +9032,9 @@
     "ukphone": ""
   },
   {
-    "name": "data processing",
+    "name": "work experience",
     "trans": [
-      "数据处理"
+      "工作经验"
     ],
     "usphone": "",
     "ukphone": ""
@@ -9088,17 +9056,17 @@
     "ukphone": ""
   },
   {
-    "name": "working experience",
+    "name": "worth doing",
     "trans": [
-      "工作经验"
+      "值得做…"
     ],
     "usphone": "",
     "ukphone": ""
   },
   {
-    "name": "worth doing",
+    "name": "write a prescription",
     "trans": [
-      "值得做…"
+      "开药方"
     ],
     "usphone": "",
     "ukphone": ""
@@ -9131,22 +9099,6 @@
     "name": "youth hostel",
     "trans": [
       "青年旅舍"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "give over to",
-    "trans": [
-      "交给；专用于"
-    ],
-    "usphone": "",
-    "ukphone": ""
-  },
-  {
-    "name": "have a significant effect on",
-    "trans": [
-      "对…有重大影响"
     ],
     "usphone": "",
     "ukphone": ""
