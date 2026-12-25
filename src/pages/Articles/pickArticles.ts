@@ -7,7 +7,6 @@ export type ArticlePick = { id: string; words: string[] }
 
 /** With fewer practiced words, the article has little to do with the practice. */
 export const MIN_PRACTICED = 3
-const MAX_PICKS = 3
 
 /**
  * The articles with the most words that the user has practiced, best first. An article with as many of them, but fewer
@@ -26,8 +25,5 @@ export function pickArticles(
     })
     .sort((a, b) => b.score - a.score)
   const kinds = new Set<string>()
-  return ranked
-    .filter(({ kind }) => !kinds.has(kind) && kinds.add(kind))
-    .slice(0, MAX_PICKS)
-    .map(({ id, words }) => ({ id, words }))
+  return ranked.filter(({ kind }) => !kinds.has(kind) && kinds.add(kind)).map(({ id, words }) => ({ id, words }))
 }
