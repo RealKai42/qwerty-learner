@@ -69,12 +69,12 @@ test('goes on with the latest dictionaries at once', async ({ page }) => {
     ...chapters('toefl', 1, 1500),
   ])
   const names = recent(page).locator('button:first-child > span:first-child')
-  await expect(names).toHaveText(['CET-6', 'Coder Dict', 'IELTS'])
+  await expect(names).toHaveText(['CET-6', '程序员常用词', 'IELTS'])
   await expect(recent(page)).toContainText('第 5 章')
 
-  await recent(page).getByRole('button', { name: '继续 Coder Dict' }).click()
+  await recent(page).getByRole('button', { name: '继续 程序员常用词' }).click()
   await expect(page.getByRole('button', { name: '第 3 章', exact: true })).toBeVisible()
-  await expect(page.getByText('Coder Dict')).toBeVisible()
+  await expect(page.getByText('程序员常用词')).toBeVisible()
   // The place in the dictionary from before is kept.
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('dictPlaces') ?? '{}').cet6.chapter)).toBe(4)
 })
@@ -165,17 +165,17 @@ test('a volume has the same name in the gallery and on the practice page', async
 })
 
 test('a dictionary with a better twin is only listed for those who have practiced it', async ({ page }) => {
-  const twin = page.getByRole('button', { name: /^GRE3000/ })
+  const twin = page.getByRole('button', { name: /^GRE 3000/ })
   const shelf = async () => {
     await page.getByRole('radio', { name: '雅思 · 托福' }).click()
     await page.getByRole('radio', { name: 'GRE · GMAT', exact: true }).click()
-    await expect(page.getByRole('button', { name: /^再要你命GRE3000/ })).toBeVisible()
+    await expect(page.getByRole('button', { name: /^再要你命 GRE 3000/ })).toBeVisible()
   }
   await page.goto('/gallery')
   await shelf()
   await expect(twin).toHaveCount(0)
   await page.getByRole('searchbox').fill('gre3000')
-  await expect(page.getByRole('button', { name: /^再要你命GRE3000/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^再要你命 GRE 3000/ })).toBeVisible()
   await expect(twin).toHaveCount(0)
 
   await addFinishedChapters(page, chapters('gre3000', 2, 1000))
