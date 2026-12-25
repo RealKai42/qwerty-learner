@@ -92,6 +92,22 @@ test('dropping a file anywhere in the window reads it', async ({ page }) => {
   }
 })
 
+test('a file that is dropped while the words are looked through does not open in place of the page', async ({ page }) => {
+  await openImport(page)
+  await list(page).fill('cat 猫')
+  await page.getByRole('button', { name: '下一步' }).click()
+  await expect(list(page)).toBeHidden()
+  // The browser opens the file unless the page has prevented it.
+  const isLeftToBrowser = await page.evaluate(() => {
+    const dataTransfer = new DataTransfer()
+    dataTransfer.items.add(new File(['dog 狗'], 'words.txt'))
+    return ['dragover', 'drop'].map((type) =>
+      document.body.dispatchEvent(new DragEvent(type, { dataTransfer, bubbles: true, cancelable: true })),
+    )
+  })
+  expect(isLeftToBrowser).toEqual([false, false])
+})
+
 test('cells of every kind: parts in colours, readings, dates, numbers and marks that XML does not allow', async ({ page }) => {
   const sheet = `<x:worksheet xmlns:x="main"><x:sheetData>
     <x:row><x:c t="s"><x:v>0</x:v></x:c><x:c t="inlineStr"><x:is><x:t>释义</x:t></x:is></x:c><x:c t="inlineStr"><x:is><x:t>单元</x:t></x:is></x:c></x:row>
@@ -209,6 +225,9 @@ test('what is not sure stays, and the user is told where to look', async ({ page
   await expect(row('large')).toContainText('像是「同上」')
   await expect(row('huge')).toContainText('像是「同上」')
   await expect(row('dog')).toContainText('从一格里拆开的')
+  // The cell to correct is the one that is pointed out.
+  await expect(row('large').locator('[aria-invalid="true"]')).toHaveAccessibleName('large 的释义')
+  await expect(row('dog').locator('[aria-invalid="true"]')).toHaveValue('dog')
   await expect(page.getByRole('button', { name: '保存 6 个词，开始练习' })).toBeEnabled()
 
   // Once the user has corrected a row, there is nothing left to say about it.
@@ -216,6 +235,13 @@ test('what is not sure stays, and the user is told where to look', async ({ page
   await expect(row('large')).not.toContainText('同上')
   await page.getByRole('textbox', { name: '第 2 行的单词' }).fill('-able')
   await expect(page.getByRole('button', { name: '保存 7 个词，开始练习' })).toBeEnabled()
+
+  // Back at the text, the notes are still there, until the text is another one.
+  await page.getByRole('button', { name: '返回修改' }).click()
+  await page.getByRole('button', { name: '再点一次，放弃这里的修改' }).click()
+  await expect(notes).toHaveCount(4)
+  await list(page).fill('cat 猫')
+  await expect(notes).toHaveCount(0)
 })
 
 test('a formula that was never worked out keeps its row', async ({ page }) => {

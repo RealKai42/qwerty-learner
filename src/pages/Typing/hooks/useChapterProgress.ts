@@ -1,12 +1,13 @@
 import { initialUserInputLog } from '../store'
 import type { ChapterStats, TypingState } from '../store/type'
-import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, missedPracticeAtom, reviewModeInfoAtom } from '@/store'
 import { keepChapterPlace, readChapterPlace, removeChapterPlace } from '@/store/chapterPlaces'
 import { readStoredValue } from '@/store/readStoredValue'
 import type { ChapterProgress, WordWithIndex } from '@/typings'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
+import { changeReviewRecord } from '@/utils/db/review-record'
 import { getCurrentName } from '@/utils/renamedWords'
-import { useAtom, useAtomValue } from 'jotai'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useEffect, useRef } from 'react'
 
 /** The words in the saved order, or null when the order does not fit them. */
@@ -75,13 +76,15 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
   const chapter = useAtomValue(currentChapterAtom)
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
   const [, setProgress] = useAtom(chapterProgressAtom)
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
 
   const { index, words: practiceWords, wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds } = state.chapterData
   const { isFinished } = state
 
   useEffect(() => {
     // Right after a switch, the state still holds the words of the previous chapter.
-    if (isReviewMode || !chapterWords.includes(practiceWords[0])) return
+    // The chapter itself is done, and a refresh must not come back to a chapter of the missed words only.
+    if (isReviewMode || isMissedPractice || !chapterWords.includes(practiceWords[0])) return
 
     keepChapterPlace({ dictId, chapter })
     if (index > 0 && !isFinished) {
@@ -102,12 +105,31 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, practiceWords, isFinished, wrongCount, wordRecordIds])
 
+  const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
+  useEffect(() => {
+    if (!isReviewMode || !chapterWords.includes(practiceWords[0])) return
+    // A shuffled review would come back in another order, and the index would lead to another word.
+    const order = practiceWords.map((word) => word.index)
+    setReviewModeInfo((old) => {
+      const record = old.reviewRecord
+      if (!record) return old
+      if (isFinished) return record.isFinished ? old : { ...old, reviewRecord: changeReviewRecord(record, { index, order, isFinished }) }
+      // Nothing is lost yet at the first word, so opening a review does not change it. A finished one can be open in another
+      // tab, which still shows its results. Doing it again gives it a place to go on from after the first word.
+      const isUnchanged =
+        index === 0 ? record.index === 0 || record.isFinished : record.index === index && record.order?.join() === order.join()
+      return isUnchanged ? old : { ...old, reviewRecord: changeReviewRecord(record, { index, order, isFinished: false }) }
+    })
+    // The other values are from the same moment as these.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index, practiceWords, isFinished])
+
   // The time on the current word is saved when the user stops or leaves the page. Without it, the speed would be too high.
   const timeRef = useRef(0)
   timeRef.current = state.timerData.time
   const { isTyping } = state
   useEffect(() => {
-    if (!isTyping || isReviewMode) return
+    if (!isTyping || isReviewMode || isMissedPractice) return
     const saveTime = () =>
       setProgress((old) =>
         old?.stats && old.dictId === dictId && old.chapter === chapter && timeRef.current > old.stats.time
@@ -120,13 +142,15 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
       window.removeEventListener('pagehide', saveTime)
       saveTime()
     }
-  }, [isTyping, isReviewMode, dictId, chapter, setProgress])
+  }, [isTyping, isReviewMode, isMissedPractice, dictId, chapter, setProgress])
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
   return useCallback((): SavedChapter | null => {
     if (isReviewMode) {
       // The review saves its own place. One from an older version has no order, and goes on in the order of its list.
-      const { index = 0, order } = reviewRecord ?? {}
+      const { index = 0, order, isFinished } = reviewRecord ?? {}
+      // As a chapter does. Its last word alone would be saved as another chapter.
+      if (isFinished) return null
       const reviewWords = order?.length === chapterWords.length ? toOrder(chapterWords, order) : chapterWords
       return index > 0 && reviewWords && index in reviewWords ? { words: reviewWords, index } : null
     }

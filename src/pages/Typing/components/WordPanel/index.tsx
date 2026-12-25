@@ -1,5 +1,4 @@
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
-import type { TypingState } from '../../store/type'
 import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
@@ -17,21 +16,12 @@ import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import {
-  activeDictationConfigAtom,
-  currentDictInfoAtom,
-  isReviewModeAtom,
-  isShowExampleAtom,
-  isShowPrevAndNextWordAtom,
-  loopWordConfigAtom,
-  reviewModeInfoAtom,
-} from '@/store'
+import { activeDictationConfigAtom, currentDictInfoAtom, isShowExampleAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom } from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { removeKnownWord } from '@/utils/db/known-words'
-import { changeReviewRecord } from '@/utils/db/review-record'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
-import { useAtom, useAtomValue, useSetAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import { memo, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -45,7 +35,7 @@ type WordPanelProps = {
 function WordPanel({ skippedCount }: WordPanelProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { words, index, isTyping, isTransVisible, isShowSkip, hasStarted } = useContext(CurrentWordContext)!
+  const { practiceId, words, index, isTyping, isTransVisible, isShowSkip, hasStarted } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const isShowPrevAndNextWord = useAtomValue(isShowPrevAndNextWordAtom)
@@ -62,27 +52,11 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const neighboursRef = useFadeOnChange<HTMLDivElement>(currentWord)
   const nextWord = words[index + 1] as Word | undefined
 
-  const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
-  const isReviewMode = useAtomValue(isReviewModeAtom)
-
   usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, isTyping)
 
   const reloadCurrentWordComponent = useCallback(() => {
     setWordComponentKey((old) => old + 1)
   }, [])
-
-  const updateReviewRecord = useCallback(
-    (state: TypingState) => {
-      const { index, words } = state.chapterData
-      // A shuffled review would come back in another order, and the index would lead to another word.
-      const order = words.map((word) => word.index)
-      setReviewModeInfo((old) => ({
-        ...old,
-        reviewRecord: old.reviewRecord ? changeReviewRecord(old.reviewRecord, { index, order }) : undefined,
-      }))
-    },
-    [setReviewModeInfo],
-  )
 
   const onFinish = useCallback(() => {
     if (index < words.length - 1 || currentWordExerciseCount < loopWordTimes - 1) {
@@ -93,38 +67,13 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         reloadCurrentWordComponent()
       } else {
         setCurrentWordExerciseCount(0)
-        if (isReviewMode) {
-          dispatch({
-            type: TypingStateActionType.NEXT_WORD,
-            payload: {
-              updateReviewRecord,
-            },
-          })
-        } else {
-          dispatch({ type: TypingStateActionType.NEXT_WORD })
-        }
+        dispatch({ type: TypingStateActionType.NEXT_WORD })
       }
     } else {
       // 用户完成当前章节
       dispatch({ type: TypingStateActionType.FINISH_CHAPTER })
-      if (isReviewMode) {
-        setReviewModeInfo((old) => ({
-          ...old,
-          reviewRecord: old.reviewRecord ? changeReviewRecord(old.reviewRecord, { isFinished: true }) : undefined,
-        }))
-      }
     }
-  }, [
-    index,
-    words.length,
-    currentWordExerciseCount,
-    loopWordTimes,
-    dispatch,
-    reloadCurrentWordComponent,
-    isReviewMode,
-    updateReviewRecord,
-    setReviewModeInfo,
-  ])
+  }, [index, words.length, currentWordExerciseCount, loopWordTimes, dispatch, reloadCurrentWordComponent])
 
   const onSkipWord = useCallback(
     (type: 'prev' | 'next') => {
@@ -215,7 +164,13 @@ function WordPanel({ skippedCount }: WordPanelProps) {
               </div>
             )}
             <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
-              <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
+              {/* The next practice can begin with the word on show. What was typed of it belongs to the one before. */}
+              <WordComponent
+                key={`${practiceId}-${wordComponentKey}`}
+                word={currentWord}
+                onFinish={onFinish}
+                onMarkedKnown={onMarkedKnown}
+              />
               <Translation
                 word={currentWord}
                 trans={currentWord.trans.join('；')}

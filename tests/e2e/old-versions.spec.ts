@@ -1,4 +1,5 @@
 import { type Data, openData, readData, rowsOf, saveBackup } from './backup-helpers'
+import { type Dicts, readDicts } from './custom-dict-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import type { Browser } from '@playwright/test'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -66,9 +67,15 @@ const readOldData = (visitor: Visitor): Data => ({
   knownWords: readRows(visitor, 'KnownWordsDB', 'words'),
 })
 
+const readOldDicts = (visitor: Visitor): Dicts => ({
+  dicts: readRows(visitor, 'CustomDictDB', 'dicts'),
+  words: readRows(visitor, 'CustomDictDB', 'words'),
+})
+
 for (const file of readdirSync(FOLDER)) {
   const visitor: Visitor = JSON.parse(readFileSync(`${FOLDER}/${file}`, 'utf-8'))
   const oldData = readOldData(visitor)
+  const oldDicts = readOldDicts(visitor)
 
   test.describe(`someone who was here on ${file.replace('.json', '')}`, () => {
     test('finds all records on every page, and none of them is changed', async ({ browser }) => {
@@ -130,6 +137,27 @@ for (const file of readdirSync(FOLDER)) {
       expect(rowsOf(backup, 'wordRecords')).toHaveLength(23)
       expect(rowsOf(backup, 'chapterRecords')).toHaveLength(1)
     })
+
+    if (oldDicts.dicts.length > 0) {
+      test('finds the own dictionary with its words and its chapters', async ({ browser }) => {
+        const page = await comeBack(browser, visitor)
+        await page.goto('/gallery')
+        await page.getByRole('radio', { name: '我的词库' }).click()
+        await page.getByRole('button', { name: /医学词汇.*3 词/ }).click()
+        await page.getByRole('link', { name: '编辑' }).click()
+        for (const { name, trans } of oldDicts.words) {
+          await expect(page.getByRole('textbox', { name: `${name} 的释义`, exact: true })).toHaveValue((trans as string[]).join('；'))
+        }
+        expect(await readDicts(page)).toEqual(oldDicts)
+
+        await page.goto('/gallery')
+        await page.getByRole('radio', { name: '我的词库' }).click()
+        await page.getByRole('button', { name: /医学词汇.*3 词/ }).click()
+        await page.getByRole('button', { name: /Unit 2/ }).click()
+        await expect(page.locator('header').getByRole('button', { name: 'Unit 2' })).toBeVisible()
+        await expect.poll(() => readWord(page)).toBe('suture')
+      })
+    }
   })
 }
 

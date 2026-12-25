@@ -1,4 +1,5 @@
 import { VolumeHighIcon, VolumeIcon, VolumeLowIcon, VolumeMediumIcon } from './VolumeIcon'
+import { blurUnlessTabbed } from '@/utils/hotkeys'
 import type { MouseEventHandler } from 'react'
 import { useEffect, useState } from 'react'
 import IconVolumeOff from '~icons/tabler/volume-off'
@@ -32,7 +33,7 @@ export const SoundIcon = ({ duration = 500, animated = false, onClick, iconClass
       onClick={(e) => {
         onClick?.(e)
         // A focused button would take the next Space from the word.
-        e.currentTarget.blur()
+        blurUnlessTabbed(e.currentTarget)
       }}
     >
       <Icon className={iconClassName} />

@@ -8,6 +8,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import type { Dictionary } from '@/typings'
 import { db } from '@/utils/db'
 import { readArticleRecords } from '@/utils/db/articles'
+import { MISSED_PRACTICE_CHAPTER } from '@/utils/db/record'
 import { readSentences } from '@/utils/db/sentences'
 import dayjs from 'dayjs'
 
@@ -36,12 +37,17 @@ export async function readPracticeDays(): Promise<Set<string>> {
 }
 
 export async function readPracticeStats(): Promise<PracticeStats> {
-  const [chapters, words, { days, sentences }] = await Promise.all([db.chapterRecords.count(), db.wordRecords.count(), readDays()])
+  const [records, missedPractices, words, { days, sentences }] = await Promise.all([
+    db.chapterRecords.count(),
+    db.chapterRecords.where({ chapter: MISSED_PRACTICE_CHAPTER }).count(),
+    db.wordRecords.count(),
+    readDays(),
+  ])
 
   let streak = 0
   for (let day = dayjs(); days.has(day.format('YYYY-MM-DD')); day = day.subtract(1, 'day')) streak += 1
 
-  return { chapters, words, sentences, practiceDays: days.size, streak }
+  return { chapters: records - missedPractices, words, sentences, practiceDays: days.size, streak }
 }
 
 /** Call this after the chapter is saved. */

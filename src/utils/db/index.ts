@@ -1,11 +1,11 @@
 import { forgetInterruptedWord, saveInterruptedWords, watchInterruptedWords } from './interruptedWords'
 import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, LetterMistakes } from './record'
-import { ChapterRecord, ReviewRecord, WordRecord, getWordContent } from './record'
+import { ChapterRecord, MISSED_PRACTICE_CHAPTER, ReviewRecord, WordRecord, getWordContent } from './record'
 import { countFailedWord } from './saveFailure'
 import type { WordDraft } from './wordDraft'
 import { TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
-import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { WordDictationType } from '@/typings'
 import { countUpTo, noteRemaining, readSavedEnds } from '@/utils/backup-folder/removed'
@@ -130,6 +130,7 @@ async function addChapterRecord(record: ChapterRecord, practiceId: number) {
 export function useSaveChapterRecord() {
   const currentChapter = useAtomValue(currentChapterAtom)
   const isRevision = useAtomValue(isReviewModeAtom)
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const dictID = useAtomValue(currentDictIdAtom)
 
   const saveChapterRecord = useCallback(
@@ -143,7 +144,7 @@ export function useSaveChapterRecord() {
 
       const chapterRecord = new ChapterRecord(
         dictID,
-        isRevision ? -1 : currentChapter,
+        isMissedPractice ? MISSED_PRACTICE_CHAPTER : isRevision ? -1 : currentChapter,
         time,
         correctCount,
         wrongCount,
@@ -154,7 +155,7 @@ export function useSaveChapterRecord() {
       )
       addChapterRecord(chapterRecord, practiceId).catch((error) => console.error('保存章节记录时出错：', error))
     },
-    [currentChapter, dictID, isRevision],
+    [currentChapter, dictID, isMissedPractice, isRevision],
   )
 
   return saveChapterRecord
@@ -180,6 +181,7 @@ type WordResult = {
  */
 export function useCreateWordRecord() {
   const isRevision = useAtomValue(isReviewModeAtom)
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const currentChapter = useAtomValue(currentChapterAtom)
   const dictID = useAtomValue(currentDictIdAtom)
 
@@ -199,7 +201,7 @@ export function useCreateWordRecord() {
       const wordRecord = new WordRecord(
         word,
         sourceDict ?? dictID,
-        isRevision || sourceDict ? -1 : currentChapter,
+        isMissedPractice ? MISSED_PRACTICE_CHAPTER : isRevision || sourceDict ? -1 : currentChapter,
         timing,
         wrongCount,
         letterMistake,
@@ -208,7 +210,7 @@ export function useCreateWordRecord() {
       if (dictation) wordRecord.dictation = dictation
       return wordRecord
     },
-    [currentChapter, dictID, isRevision, wordBookPractice.words],
+    [currentChapter, dictID, isMissedPractice, isRevision, wordBookPractice.words],
   )
 }
 

@@ -39,8 +39,10 @@ export const POS_LINE = new RegExp(
 )
 /** "v 放弃": these are no words, and a meaning in Chinese follows. */
 const BARE_POS_LINE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron)\s*[\u3400-\u9fff（(]/i
-/** What an AI says before and after the words: "好的，整理好了：". */
-const isRemark = (line: string) => !/[\t|]/.test(line) && (/[:：!！。~～?？]$/.test(line) || !/[A-Za-z,，]/.test(line))
+/** What an AI says before and after the words: "好的，整理好了：" or "Here is your list." In "glass,look for sth." the comma parts cells. */
+const isRemark = (line: string) =>
+  !/[\t|]/.test(line) &&
+  (/[:：!！。~～?？]$/.test(line) || (/^\S+ \S+ \S.*\.$/.test(line) && !/[,，]\S/.test(line)) || !/[A-Za-z,，]/.test(line))
 const WORD_HEAD = /^(word|words|name|term|english|英文|英语|单词|词汇|词组)$/i
 const PHONETIC_HEAD = /^(phonetic|phonetics|音标|英音|美音)$/i
 const NUMBER_HEAD = /^(序号|no\.?|#)$/i
@@ -302,9 +304,9 @@ export function parseWordList(text: string): ParsedList {
   // Without a head, a comma parts columns when there is one of phonetics, or an empty one. Else it belongs to the meaning.
   const table = lines.filter((line) => isWithCells(clean(line))).map((line) => toCells(clean(line), separator))
   const width = table[0]?.length ?? 0
-  // The first row with cells can be the head of the table. An AI repeats it above every group.
-  const firstLine = lines.find((line) => clean(line) && (!HEAD.test(clean(line)) || isWithCells(clean(line)))) ?? ''
-  const isHead = isWithCells(clean(firstLine)) && isHeadRow(toCells(clean(firstLine), separator))
+  // The first row with cells can be the head of the table, also below what an AI says first. It repeats it above every group.
+  const firstLine = lines.find((line) => isWithCells(clean(line)) && !isRemark(clean(line))) ?? ''
+  const isHead = !!firstLine && isHeadRow(toCells(clean(firstLine), separator))
   const head = isHead ? clean(firstLine) : undefined
   const headCells = !isHead ? [] : separator === '\t' ? firstLine.split('\t').map(clean) : toCells(clean(firstLine), separator)
   /** The cells under a head that tabs part. Also the empty ones at both ends are cells. */
@@ -351,6 +353,7 @@ export function parseWordList(text: string): ParsedList {
     return true
   }
 
+  const headAt = isHead ? lines.indexOf(firstLine) : -1
   let lineIndex = -1
   for (const raw of lines) {
     lineIndex++
@@ -374,6 +377,11 @@ export function parseWordList(text: string): ParsedList {
       }
     }
     if (line === head) continue
+    // "Sure, here is the list:" above the table. The user can still take it back.
+    if (lineIndex < headAt && isRemark(line)) {
+      rows.push({ name: '', trans: line, phone: '', title, line: raw })
+      continue
+    }
     // "v. 放弃" without a word above it. "a. apple" is a list with letters.
     const isLoneMeaning = kind === 'pos' && HAN.test(line) && !/[A-Za-z]{3}/.test(line.replace(POS_LINE, ''))
     // Only words, with commas between them.

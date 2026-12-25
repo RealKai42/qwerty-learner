@@ -10,13 +10,17 @@ type WordChipProps = {
   word: WordWithIndex
   wrongCount: number
   index: number
+  isPeeked?: boolean
 }
 
-/** A word with mistakes. A click reads it aloud. */
-export default function WordChip({ word, wrongCount, index }: WordChipProps) {
+/** A word that needs more practice, and why. A click reads it aloud. */
+export default function WordChip({ word, wrongCount, index, isPeeked }: WordChipProps) {
   const { t } = useTranslation()
   const { play, stop } = usePronunciationSound(word.name, false, word.notation)
   const trans = word.trans.join('；')
+  let reason = t('missedPractice.skipped')
+  if (wrongCount > 0) reason = t('errorBook.mistakeCount', { count: wrongCount })
+  else if (isPeeked) reason = t('sentence.result.peeked')
 
   return (
     <li className={`max-w-full ${styles.chip}`} style={{ animationDelay: `${150 + Math.min(index, MAX_DELAYED_CARDS) * 40}ms` }}>
@@ -32,9 +36,7 @@ export default function WordChip({ word, wrongCount, index }: WordChipProps) {
       >
         <span className="flex max-w-full items-baseline gap-2.5">
           <span className="min-w-0 break-words font-mono text-[22px] leading-8 text-gray-700 dark:text-gray-100">{word.name}</span>
-          <span className="shrink-0 text-xs tabular-nums text-indigo-500 dark:text-indigo-300">
-            {t('errorBook.mistakeCount', { count: wrongCount })}
-          </span>
+          <span className="shrink-0 text-xs tabular-nums text-indigo-500 dark:text-indigo-300">{reason}</span>
         </span>
         <span className="line-clamp-2 max-w-[15rem] text-[13px] leading-5 text-gray-500 dark:text-gray-400" title={trans}>
           {trans}

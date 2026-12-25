@@ -334,3 +334,34 @@ test('quotes that mean "as above" in a CSV file', () => {
   const rows = parseWordList('big,大的\nlarge,"\ncat,猫\nhuge,"\ndog,狗').rows
   expect(rows.map(({ name }) => name)).toEqual(['big', 'large', 'cat', 'huge', 'dog'])
 })
+
+test('the head of a table below what an AI says first is no word', () => {
+  const remark = '当然可以！以下是单词表：\n\n'
+  const tables = [
+    '| 单词 | 释义 |\n| --- | --- |\n| cat | 猫 |\n| dog | 狗 |',
+    '单词\t释义\ncat\t猫\ndog\t狗',
+    '```csv\n单词,释义\ncat,猫\ndog,狗\n```',
+  ]
+  for (const table of tables) {
+    for (const before of [remark, '好的，整理好了：\n', '好的,整理好了：\n', 'Sure, here is the list:\n\n', 'Sure! Here you go.\n']) {
+      const { rows } = parseWordList(`${before}${table}\n\n需要我继续整理吗？`)
+      expect(
+        rows.filter(({ name }) => name).map(({ name, trans }) => [name, trans]),
+        before + table,
+      ).toEqual([
+        ['cat', '猫'],
+        ['dog', '狗'],
+      ])
+      expect(rows.some(({ line }) => line.includes('释义'))).toBe(false)
+    }
+  }
+})
+
+test('a few rows of a CSV file that end with a full stop are no remarks', () => {
+  const read = (text: string) => parseWordList(text).rows.map(({ name, trans }) => [name, trans])
+  expect(read('word,meaning\nglass,期待 doing sth.')).toEqual([['glass', '期待 doing sth.']])
+  expect(read('word,meaning\ncat,a small animal.\nhouse,a place to live in.')).toEqual([
+    ['cat', 'a small animal.'],
+    ['house', 'a place to live in.'],
+  ])
+})

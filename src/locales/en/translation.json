@@ -865,7 +865,10 @@
     "hideConsonant": "Hide consonants",
     "randomHide": "Hide at random",
     "toggle": "Dictation mode",
-    "mode": "Mode"
+    "mode": "Mode",
+    "autoPlay": "Read words aloud in dictation",
+    "autoPlayTip": "When off, press {{key}} to hear a word",
+    "autoPlayTipWithoutHotkey": "When off, click the speaker to hear a word"
   },
   "about": {
     "start": "Start practicing",
@@ -1409,8 +1412,8 @@
         "affix": "Looks like an affix",
         "tooLong": "Too long for a word",
         "symbol": "Unusual symbol",
-        "oneCell": "Split from one cell",
-        "ditto": "Means “as above”?",
+        "oneCell": "From one cell",
+        "ditto": "Same as above?",
         "duplicate": "Repeated",
         "filled": "Filled in",
         "fromForm": "From {{word}}",
@@ -1451,5 +1454,16 @@
     "deleteConfirm": "Delete",
     "keep": "Keep",
     "duplicate": "already here"
+  },
+  "missedPractice": {
+    "title": "Once more",
+    "start": "Practice these {{total}} again",
+    "note": "Type from memory. Hold {{key}} to see the answer",
+    "noteWithoutHotkey": "Type from memory. Point at the word to see the answer",
+    "allRight": "All {{total}} right from memory",
+    "allTyped": "All {{total}} typed right",
+    "left": "{{right}} right, {{total}} to go",
+    "skipped": "skipped",
+    "peeked": "No mistakes. Answers looked up: {{total}}"
   }
 }

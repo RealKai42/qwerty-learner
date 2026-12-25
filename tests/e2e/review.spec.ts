@@ -150,6 +150,21 @@ test.describe('in random order', () => {
   const readPlace = (page: Page) =>
     page.evaluate(() => JSON.parse(localStorage.getItem('reviewModeInfo') ?? '{}').reviewRecord.index as number)
 
+  const readSavedReview = (page: Page) =>
+    page.evaluate(
+      () =>
+        new Promise<{ index: number }>((resolve) => {
+          const open = indexedDB.open('RecordDB')
+          open.onsuccess = () => {
+            const request = open.result.transaction('reviewRecords').objectStore('reviewRecords').getAll()
+            request.onsuccess = () => {
+              open.result.close()
+              resolve(request.result[0])
+            }
+          }
+        }),
+    )
+
   /** The browser drops what is still being written to the database when the page closes. */
   const dropDatabaseWrites = (page: Page) =>
     page.evaluate(() => {
@@ -185,16 +200,40 @@ test.describe('in random order', () => {
     await expect.poll(() => readWord(page)).toBe(next)
   })
 
+  const fillStorage = () => {
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (this: Storage, key: string, value: string) {
+      if (key === 'reviewModeInfo') throw new DOMException('Full', 'QuotaExceededError')
+      setItem.call(this, key, value)
+    }
+  }
+
+  test('a refresh with a full storage goes on at the place in the database, and does not write over it', async ({ page }) => {
+    const typed = await typeWords(page, 1)
+    await expect.poll(() => readWord(page)).not.toBe(typed[0])
+    await page.evaluate(fillStorage)
+    await page.addInitScript(fillStorage)
+    typed.push(...(await typeWords(page, 3)))
+    await expect.poll(() => readWord(page)).not.toBe(typed[3])
+    const next = await readWord(page)
+    await expect.poll(() => readSavedReview(page)).toMatchObject({ index: 4 })
+    expect(await readPlace(page)).toBe(1)
+
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(next)
+    await goOn(page, typed[3])
+    typed.push(...(await typeWords(page, 1)))
+    await expect.poll(() => readSavedReview(page)).toMatchObject({ index: 5 })
+    await expect.poll(() => readWord(page)).not.toBe(typed[4])
+    typed.push(...(await typeWords(page, 3)))
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    expect([...typed].sort()).toEqual([...words].sort())
+  })
+
   test('the review goes on at the right word although the storage is full', async ({ page }) => {
     const typed = await typeWords(page, 1)
     await expect.poll(() => readWord(page)).not.toBe(typed[0])
-    await page.evaluate(() => {
-      const setItem = Storage.prototype.setItem
-      Storage.prototype.setItem = function (this: Storage, key: string, value: string) {
-        if (key === 'reviewModeInfo') throw new DOMException('Full', 'QuotaExceededError')
-        setItem.call(this, key, value)
-      }
-    })
+    await page.evaluate(fillStorage)
     const [, last] = await typeWords(page, 2)
     await expect.poll(() => readWord(page)).not.toBe(last)
     const next = await readWord(page)
@@ -219,6 +258,102 @@ test.describe('in random order', () => {
 
     await continueInGallery(page, '2 / 8')
     await expect.poll(() => readWord(page)).toBe(next)
+  })
+
+  test('a review that starts over is at its first word after a refresh, also before a word is typed', async ({ page }) => {
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    await page.getByRole('button', { name: '暂停' }).hover()
+    await page.getByRole('button', { name: '重新开始' }).click()
+    await expect.poll(() => readPlace(page)).toBe(0)
+    await page.reload()
+    await expect.poll(() => readWord(page)).not.toBe('')
+    expect(await readPlace(page)).toBe(0)
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+
+    // Taking it back goes to the old place, also after a refresh.
+    await page.keyboard.press('Enter')
+    const again = await typeWords(page, 2)
+    await expect.poll(() => readWord(page)).not.toBe(again[1])
+    const next = await readWord(page)
+    await page.getByRole('button', { name: '暂停' }).hover()
+    await page.getByRole('button', { name: '重新开始' }).click()
+    await expect.poll(() => readPlace(page)).toBe(0)
+    await page.getByRole('button', { name: '撤销' }).click()
+    await expect.poll(() => readPlace(page)).toBe(2)
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
+  const readChapterLengths = (page: Page) =>
+    page.evaluate(
+      () =>
+        new Promise<number[]>((resolve) => {
+          const open = indexedDB.open('RecordDB')
+          open.onsuccess = () => {
+            const request = open.result.transaction('chapterRecords').objectStore('chapterRecords').getAll()
+            request.onsuccess = () => {
+              open.result.close()
+              resolve(request.result.map(({ wordCount }: { wordCount: number }) => wordCount))
+            }
+          }
+        }),
+    )
+
+  test('a refresh after the last word starts the review over, and does not count its last word as another one', async ({ page }) => {
+    await typeWords(page, 8)
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    await expect.poll(() => readChapterLengths(page)).toHaveLength(1)
+
+    await page.reload()
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    expect(await readChapterLengths(page)).toHaveLength(1)
+    const next = await readWord(page)
+
+    // From here on, it is a review like any other, with a place to go on from.
+    await page.reload()
+    await expect.poll(() => readWord(page)).toBe(next)
+    await continueInGallery(page, '4 / 8')
+    await expect.poll(() => readWord(page)).toBe(next)
+  })
+
+  test('the same holds when the last word was skipped', async ({ page }) => {
+    const typed = await typeWords(page, 7)
+    await expect.poll(() => readWord(page)).not.toBe(typed[6])
+    await page.keyboard.press('Control+Shift+ArrowRight')
+    await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+    await expect.poll(() => readChapterLengths(page)).toHaveLength(1)
+
+    await page.reload()
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    const [first] = await typeWords(page, 1)
+    await expect.poll(() => readWord(page)).not.toBe(first)
+    expect(await readChapterLengths(page)).toHaveLength(1)
+  })
+
+  test('the results stay when the same review is open in another tab', async ({ page, context }) => {
+    const typed = await typeWords(page, 3)
+    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    const other = await context.newPage()
+    await other.goto('/')
+    await expect.poll(() => readWord(other)).not.toBe('')
+    await page.bringToFront()
+    if (await page.getByText(/按任意键/).isVisible()) await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    await typeWords(page, 5)
+
+    const results = page.getByRole('button', { name: '练习其他章节' })
+    await expect(results).toBeVisible()
+    // The other tab has heard of it by then.
+    await expect(other.getByText('按任意键开始')).toBeVisible()
+    await page.waitForTimeout(500)
+    await expect(results).toBeVisible()
   })
 
   test('goes on with a review from a version that did not save the order', async ({ page }) => {

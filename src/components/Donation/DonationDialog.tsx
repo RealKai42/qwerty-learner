@@ -325,8 +325,12 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                         )}
                         <p className="mt-3 text-[13px] leading-5 text-gray-500 dark:text-gray-400">{t('donate.hint')}</p>
 
-                        {/* It stays in view too. */}
-                        <div className="sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-4 dark:bg-gray-800">
+                        {/* It stays in view too, except on a phone on its side, where it would cover the button to pay. */}
+                        <div
+                          className={`sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-4 dark:bg-gray-800 ${
+                            isTouchDevice ? '[@media(max-height:480px)]:static' : ''
+                          }`}
+                        >
                           <button type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
                             {t(scene ? 'donate.later' : 'common.close')}
                           </button>

@@ -30,10 +30,20 @@ async function getReviewRecords(dictID: string): Promise<ReviewRecord | undefine
   // The practice saves each word here and in the local storage, and either can miss one. The browser drops a write to the
   // database that is not done when the page closes, and the local storage can be full.
   const { reviewRecord } = readStoredValue<{ reviewRecord?: ReviewRecord }>('reviewModeInfo', {})
-  const isSame = reviewRecord?.id === savedRecord.id && reviewRecord?.createTime === savedRecord.createTime
-  const latestRecord = isSame && (reviewRecord.changes ?? 0) >= (savedRecord.changes ?? 0) ? reviewRecord : savedRecord
+  const latestRecord =
+    reviewRecord && isSameReview(reviewRecord, savedRecord) && !isNewerCopy(savedRecord, reviewRecord) ? reviewRecord : savedRecord
   return latestRecord.isFinished ? undefined : latestRecord
 }
+
+const isSameReview = (a: ReviewRecord, b: ReviewRecord) => a.id === b.id && a.createTime === b.createTime
+
+/** Whether `copy` is the same review as `record`, at a later moment. */
+export const isNewerCopy = (copy: ReviewRecord, record: ReviewRecord) =>
+  isSameReview(copy, record) && (copy.changes ?? 0) > (record.changes ?? 0)
+
+/** The review as it is in the database. */
+export const getSavedCopy = async ({ id }: ReviewRecord): Promise<ReviewRecord | undefined> =>
+  id === undefined ? undefined : db.reviewRecords.get(id)
 
 /**
  * A step in a review. The place alone does not tell which of two copies is the later one: a review that starts over

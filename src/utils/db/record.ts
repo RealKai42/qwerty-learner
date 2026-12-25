@@ -1,6 +1,12 @@
 import { getUTCUnixTimestamp } from '../index'
 import type { LanguageCategoryType, LanguageType, Word, WordDictationType } from '@/typings'
 
+/**
+ * The chapter of what was typed in the extra practice of the missed words. It does not count as a practice of the chapter,
+ * and like a review, which has the chapter -1, it is not a place to go back to.
+ */
+export const MISSED_PRACTICE_CHAPTER = -2
+
 export interface IWordRecord {
   word: string
   timeStamp: number

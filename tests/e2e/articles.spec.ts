@@ -489,6 +489,17 @@ test.describe('the library', () => {
   })
 })
 
+test('the text at both sides of a row ends where the line under it does', async ({ page }) => {
+  await open(page)
+  const row = library(page).getByRole('listitem').first()
+  const line = await row.boundingBox()
+  const name = await row.locator('button > span').first().boundingBox()
+  const place = await row.getByTestId('place').boundingBox()
+  if (!line || !name || !place) throw new Error('The row is not there')
+  expect(name.x - line.x).toBeCloseTo(0, 0)
+  expect(line.x + line.width - (place.x + place.width)).toBeCloseTo(0, 0)
+})
+
 test.describe('the search', () => {
   const search = (page: Page) => page.getByRole('searchbox', { name: '搜索文章' })
   const rows = (page: Page) => library(page).getByRole('listitem')
