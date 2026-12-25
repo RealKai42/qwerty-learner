@@ -166,17 +166,20 @@ function addKeys(stats: Stats, { word, timing, mistakes }: Pick<IWordRecord, 'wo
  */
 function addTextKeys(stats: Stats, keys: WordKeys[]) {
   keys.forEach(({ word, timing, mistakes, isHidden }) => {
-    if (isHidden || !Array.isArray(timing) || timing.length !== word.length - 1) return
+    const characters = Array.from(word)
+    if (isHidden || !Array.isArray(timing) || timing.length !== characters.length - 1) return
     // "(well," is the word "well". The keys around it have no finger in these statistics.
-    const letters = Array.from(word.toLowerCase(), isLetter)
+    const letters = characters.map((character) => isLetter(character.toLowerCase()))
     const start = letters.indexOf(true)
     const end = letters.lastIndexOf(true) + 1
-    if (start < 0) return
+    const core = characters.slice(start, end).join('')
+    // The places must be the same for a string as for its characters, which an emoji in the middle would break.
+    if (start < 0 || core.length !== end - start || core.toLowerCase().length !== core.length) return
     const ofLetters: LetterMistakes = {}
     Object.entries(mistakes ?? {}).forEach(([index, wrongKeys]) => {
       if (+index >= start && +index < end) ofLetters[+index - start] = wrongKeys
     })
-    addKeys(stats, { word: word.slice(start, end), timing: timing.slice(start, end - 1), mistakes: ofLetters })
+    addKeys(stats, { word: core, timing: timing.slice(start, end - 1), mistakes: ofLetters })
   })
 }
 
@@ -220,7 +223,8 @@ class WordCollector {
     // The times and mistakes belong to the letters that were typed, so to the spelling in the record.
     addKeys(stats, record)
     // A skipped word has fewer times than letters.
-    stats.letterCount += record.timing.length === record.word.length - 1 ? record.word.length : record.timing.length
+    const letterCount = record.word.toLowerCase().length
+    stats.letterCount += record.timing.length === letterCount - 1 ? letterCount : record.timing.length
 
     const week = getMonday(day)
     if (this.week !== undefined && week > this.week) this.finishWeek()

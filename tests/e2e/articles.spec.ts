@@ -391,14 +391,19 @@ test.describe('the ways to type', () => {
     // The word starts over.
     await expect(current(page).locator('[data-state="right"]')).toHaveCount(0)
     await type(page, FOX.slice(1, 2))
+    await expect(text(page)).toHaveText(FOX[2])
+    // A wrong letter at the start is meant for the J, and not for the quotation mark before it.
+    await page.keyboard.type('k')
+    await expect(current(page).locator('[data-state="wrong"]')).toHaveCount(1)
+    await expect(current(page).locator('[data-state="wrong"]')).toHaveCount(0)
     // The quotation marks, the comma and the full stop do not have to be typed.
     await page.keyboard.type('just the thing to quench my thirst quoth he ', { delay: 20 })
+    const third = keysOf(['Just', 'the', 'thing', 'to', 'quench', 'my', 'thirst', 'quoth', 'he'])
+    Object.assign(third[0], { mistakes: { 0: ['k'] } })
     // The sentence is typed with its last letter. The full stop after it is too late for the record.
     const second = keysOf(FOX[1].replace('.', '').split(' '))
     Object.assign(second[0], { mistakes: { 2: ['x'] } })
-    await expect
-      .poll(() => readKeys(page))
-      .toEqual([keysOf(FOX[0].split(' ')), second, keysOf(['Just', 'the', 'thing', 'to', 'quench', 'my', 'thirst', 'quoth', 'he'])])
+    await expect.poll(() => readKeys(page)).toEqual([keysOf(FOX[0].split(' ')), second, third])
     const records = await readRecords(page)
     const times = (records[2].keys ?? []).flatMap(({ timing }) => timing)
     expect(times.every((gap) => Number.isInteger(gap) && gap >= 10 && gap <= 6000)).toBe(true)
@@ -919,16 +924,17 @@ test.describe('what is saved', () => {
     await type(page, FOX.slice(0, 3))
     await page.goto('/')
     await openData(page)
-    const records = await readRecords(page)
-    expect(records.every(({ keys }) => keys && keys.length > 0)).toBe(true)
     const backup = await saveBackup(page)
+    // With the last sentence, which can still be on its way to the database, and with the keys of each.
+    const { records } = (backup as BackupFile & { articles: { records: SavedRecord[] } }).articles
+    expect(records).toHaveLength(4)
+    expect(records.every(({ keys }) => keys && keys.length > 0)).toBe(true)
 
     const device = await openDevice(browser)
     await openData(device)
     await merge(device, backup)
     await expect(device.getByText('多了 1 篇自己贴的文章。')).toBeVisible()
-    // With the keys.
-    expect(await readRecords(device)).toEqual(records)
+    expect(await readRecords(device)).toEqual([...records].sort((a, b) => (a.id < b.id ? -1 : 1)))
     await closeData(device)
     await device.getByRole('link', { name: '文章', exact: true }).click()
     await expect(place(device, '狐狸和葡萄')).toHaveText('第 4 / 8 句')

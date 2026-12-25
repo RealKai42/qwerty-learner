@@ -369,6 +369,13 @@ export class SentenceTyper {
     return next > position && next < characters.length && isSame(characters[next]) ? next : -1
   }
 
+  /** The place of the character that a wrong key was meant for. A letter is not meant for a quotation mark that can be left out. */
+  private findAim({ characters, position }: TyperWord, character: string): number {
+    if (this.getSettings().isStrict || !isLetter(character)) return position
+    const next = characters.findIndex((other, index) => index >= position && isLetter(other))
+    return next < 0 ? position : next
+  }
+
   private countKey(isRight: boolean) {
     const line = this.lines[this.word.line]
     // The keys after the last letter are not part of the result any more.
@@ -459,7 +466,10 @@ export class SentenceTyper {
     this.countKey(false)
     word.mistakeCount++
     // A space too early is not a key next to the right one. The word counts as wrong all the same.
-    if (character !== ' ') word.wrongKeys[word.position] = [...(word.wrongKeys[word.position] ?? []), character]
+    if (character !== ' ') {
+      const place = this.findAim(word, character)
+      word.wrongKeys[place] = [...(word.wrongKeys[place] ?? []), character]
+    }
     if (word.mistakeCount >= MISTAKES_TO_SHOW && this.isHidden(word)) word.isPeeked = true
     this.reportDraft()
 
