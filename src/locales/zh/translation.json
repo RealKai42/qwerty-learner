@@ -113,18 +113,19 @@
       "sentenceSteps": {
         "title": "打完 {{sentences, number}} 个句子，小镇又大了些",
         "detail": "一句一句，都是你敲出来的。"
+      },
+      "article": {
+        "title": "一篇文章，从头打到尾",
+        "detail": "{{sentences}} 句，都是你敲出来的。"
       }
     },
     "chooseAmount": "选择金额（元）",
     "custom": "随意",
     "changeAmount": "换个金额",
     "amounts": {
-      "6": "6 元，添一盏小灯",
-      "12": "12 元，点亮一扇窗",
-      "36": "36 元，点亮一间屋",
-      "50": "50 元，点亮一座灯塔，送特别版图片",
-      "66": "66 元，点亮一座灯塔，送特别版图片",
-      "custom": "付款时自己填金额"
+      "standard": "{{amount}} 元，让服务器多运行 {{days}}\u00a0天",
+      "special": "{{amount}} 元，让服务器多运行 {{days}}\u00a0天，送特别版图片",
+      "custom": "付款时自己填金额，每 {{perDay}} 元能多运行一天"
     },
     "scan": "用手机扫码付 {{amount}}",
     "scanCustom": "用手机扫码，{{amount}}",
@@ -924,6 +925,12 @@
       "readAloud": "自动朗读",
       "readAloudHint": "随时可以按 {{key}} 听",
       "readAloudHintNoKey": "也可以点顶部的喇叭听",
+      "readBy": "朗读方式",
+      "sentence": "整句",
+      "word": "逐词",
+      "readBySentence": "用电脑自带的语音读",
+      "readByWord": "打到哪个词就读哪个词，需要联网",
+      "readByWordOffline": "现在读不出单词，请检查网络",
       "readAloudWords": "这台电脑读不了整句，打到哪个词就读哪个词。在系统设置里添加英语语音后，可以听整句",
       "readAloudNoVoice": "现在读不出句子，请检查网络，或者在系统设置里添加英语语音",
       "keep": "打错后保留输入",
@@ -938,6 +945,9 @@
       "skip": "跳过这句"
     },
     "readAloud": "朗读这一句",
+    "readWord": "朗读当前的词",
+    "noWord": "现在读不出这个词。请检查网络，也可以在设置里把朗读方式换成「整句」。",
+    "noWordForDictation": "现在读不出单词，没法听写。请检查网络，也可以在设置里把朗读方式换成「整句」。",
     "noVoice": "现在读不出这一句。请检查网络，也可以在系统设置里添加英语语音，没有网络时也能听。",
     "noVoiceForDictation": "现在读不出这一句，没法听写。请检查网络，也可以先换个方式接着打。",
     "useTranslation": "换成「只看中文」",

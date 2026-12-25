@@ -432,6 +432,71 @@ test.describe('hints', () => {
     await expect.poll(() => readPlayedWords(page)).toEqual(['cancel'])
   })
 
+  test('the words can be chosen where a voice could read the sentences', async ({ page }) => {
+    await useVoices(page)
+    await open(page)
+    await type(page, 'I')
+    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST])
+    expect(await readPlayedWords(page)).toEqual([])
+
+    await page.getByRole('button', { name: '句子设置' }).click()
+    await expect(page.getByText('用电脑自带的语音读')).toBeVisible()
+    await page.getByRole('radio', { name: '逐词' }).click()
+    await expect(page.getByText('打到哪个词就读哪个词，需要联网')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toBeHidden()
+    await type(page, ' had')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['had'])
+    await page.getByRole('button', { name: '朗读当前的词' }).click()
+    await expect.poll(() => readPlayedWords(page)).toEqual(['had', 'had'])
+    expect(await readSpokenTexts(page)).toEqual([FIRST])
+
+    // The choice stays, and the next sentence is not read as a whole either.
+    await page.reload()
+    await expect(current(page)).toBeVisible()
+    await page.keyboard.press('Enter')
+    await type(page, SENTENCES[1].split(' ')[0])
+    await expect.poll(() => readPlayedWords(page)).toEqual(toWords(SENTENCES[1]).slice(0, 1))
+    expect(await readSpoken(page)).toEqual([])
+
+    await page.getByRole('button', { name: '句子设置' }).click()
+    await page.getByRole('radio', { name: '整句' }).click()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toBeHidden()
+    await page.keyboard.press('Control+j')
+    await expect.poll(() => readSpokenTexts(page)).toEqual([SENTENCES[1]])
+    await type(page, ' ')
+    await type(page, SENTENCES[1].split(' ')[1])
+    expect(await readPlayedWords(page)).toHaveLength(1)
+  })
+
+  test('with the words chosen, dictation reads each of them, and says so when the network is gone', async ({ page }) => {
+    await useVoices(page)
+    await loseWords(page, (word) => ['had', 'to'].includes(word))
+    await open(page, { hint: 'dictation', readBy: 'word' })
+    // The first key only makes the browser play something.
+    await type(page, 'I')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
+    await type(page, ' had ')
+    await expect(page.getByText('现在读不出单词，没法听写')).toBeVisible()
+    await type(page, 'to ')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'cancel'])
+    await expect(page.getByText('现在读不出单词')).toBeHidden()
+    expect(await readSpoken(page)).toEqual([])
+  })
+
+  test('with the words chosen, a hidden word is not given away', async ({ page }) => {
+    await useVoices(page)
+    await open(page, { hint: 'translation', readBy: 'word' })
+    await type(page, 'I ha')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I'])
+    await type(page, 'd')
+    await expect.poll(() => readPlayedWords(page)).toEqual(['I', 'had'])
+    await type(page, FIRST.slice('I had'.length), 60)
+    // The sentence is not read once more at its end.
+    expect(await readSpoken(page)).toEqual([])
+  })
+
   test('a lost network in the middle of dictation is noticed, although some words are loaded', async ({ page }) => {
     await useVoices(page, [CHINESE_VOICE])
     await loseWords(page, (word) => ['had', 'to'].includes(word))
@@ -888,7 +953,7 @@ test.describe('invitation to donate', () => {
     await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
   }
 
-  test('comes after a group, once a day, and leaves the keys to the results', async ({ page }) => {
+  test('comes after a group, not again on the same day, and leaves the keys to the results', async ({ page }) => {
     await finishGroup(page, 80)
     await expect(page.getByRole('heading', { name: '这一组，一个都没错' })).toBeVisible()
     await expect(page.getByText('20 句，全部一次打对。')).toBeVisible()
@@ -908,14 +973,19 @@ test.describe('invitation to donate', () => {
   })
 
   test('counts the sentences', async ({ page }) => {
-    await finishGroup(page, 180)
+    // Three days after the last invitation, another one can come.
+    await finishGroup(page, 180, { supports: [], shown: {}, dismissals: 1, deferrals: 0, lastShownAt: Date.now() - 3 * DAY * 1000 })
     await expect(page.getByRole('heading', { name: '200 个句子，亮起一座小镇' })).toBeVisible()
   })
 
   const history = { supports: [], shown: {}, dismissals: 0, deferrals: 0 }
   for (const { name, count, donation } of [
     { name: 'someone new', count: 79 },
-    { name: 'someone who was invited after words today', count: 180, donation: { ...history, lastShownAt: Date.now() } },
+    {
+      name: 'someone who was invited after words two days ago',
+      count: 180,
+      donation: { ...history, lastShownAt: Date.now() - 2 * DAY * 1000 },
+    },
     {
       name: 'someone who donated 29 days ago',
       count: 180,

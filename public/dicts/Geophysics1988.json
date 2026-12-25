@@ -8,7 +8,7 @@
     {
         "name": "seismology",
         "trans": [
-            "地震学"
+            "n. 地震学"
         ],
         "usphone": "saɪzˈmɑːlədʒi",
         "ukphone": "saɪzˈmɒlədʒi"
@@ -100,19 +100,19 @@
     {
         "name": "seismogeology",
         "trans": [
-            "地震地质学"
+            "n. 地震地质学"
         ]
     },
     {
         "name": "seismotectonics",
         "trans": [
-            "地震构造学"
+            "n. 地震构造学"
         ]
     },
     {
         "name": "seismosociology",
         "trans": [
-            "地震社会学"
+            "n. 地震社会学"
         ]
     },
     {
@@ -142,7 +142,7 @@
     {
         "name": "earthquake",
         "trans": [
-            "地震"
+            "n. 地震"
         ],
         "usphone": "ˈɜːrθkweɪk",
         "ukphone": "ˈɜːθkweɪk"
@@ -150,13 +150,13 @@
     {
         "name": "moonquake",
         "trans": [
-            "月震"
+            "n. 月震"
         ]
     },
     {
         "name": "Marsquake",
         "trans": [
-            "火星震"
+            "n. 火星震"
         ]
     },
     {
@@ -288,7 +288,7 @@
     {
         "name": "foreshock",
         "trans": [
-            "前震"
+            "n. 前震"
         ]
     },
     {
@@ -300,7 +300,7 @@
     {
         "name": "aftershock",
         "trans": [
-            "余震"
+            "n. 余震"
         ],
         "usphone": "ˈæftərʃɑːk",
         "ukphone": "ˈɑːftəʃɒk"
@@ -308,13 +308,13 @@
     {
         "name": "pseudo-aftershock",
         "trans": [
-            "假余震"
+            "n. 假余震"
         ]
     },
     {
         "name": "[earthquake]swarm",
         "trans": [
-            "震群"
+            "n. 震群"
         ]
     },
     {
@@ -326,7 +326,7 @@
     {
         "name": "microearthquake",
         "trans": [
-            "微震"
+            "n. 微震"
         ]
     },
     {
@@ -350,7 +350,7 @@
     {
         "name": "microseism",
         "trans": [
-            "脉动"
+            "n. 脉动"
         ]
     },
     {
@@ -362,7 +362,7 @@
     {
         "name": "seismogram",
         "trans": [
-            "地震图"
+            "n. 地震图"
         ]
     },
     {
@@ -476,7 +476,7 @@
     {
         "name": "anticenter;anti-epicenter",
         "trans": [
-            "震中对跖点"
+            "n. 震中对跖点"
         ]
     },
     {
@@ -824,7 +824,7 @@
     {
         "name": "traveltime",
         "trans": [
-            "走时"
+            "n. 走时"
         ]
     },
     {
@@ -878,7 +878,7 @@
     {
         "name": "impetus",
         "trans": [
-            "锐始"
+            "n. 锐始"
         ],
         "usphone": "ˈɪmpɪtəs",
         "ukphone": "ˈɪmpɪtəs"
@@ -886,7 +886,7 @@
     {
         "name": "emersio",
         "trans": [
-            "缓始"
+            "n. 缓始"
         ]
     },
     {
@@ -958,7 +958,7 @@
     {
         "name": "coda",
         "trans": [
-            "尾波"
+            "n. 尾波"
         ],
         "usphone": "ˈkoʊdə",
         "ukphone": "ˈkəʊdə"
@@ -984,7 +984,7 @@
     {
         "name": "free-oscillation",
         "trans": [
-            "自由震荡"
+            "n. 自由震荡"
         ]
     },
     {
@@ -1032,7 +1032,7 @@
     {
         "name": "poloidal",
         "trans": [
-            "极型"
+            "adj. 极型"
         ]
     },
     {
@@ -1044,7 +1044,7 @@
     {
         "name": "spheroidal",
         "trans": [
-            "球型"
+            "adj. 球型"
         ]
     },
     {
@@ -1056,7 +1056,7 @@
     {
         "name": "toroidal",
         "trans": [
-            "环型"
+            "adj. 环型"
         ]
     },
     {
@@ -1068,7 +1068,7 @@
     {
         "name": "torsional",
         "trans": [
-            "扭转型"
+            "adj. 扭转型"
         ]
     },
     {
@@ -1098,13 +1098,13 @@
     {
         "name": "near-field",
         "trans": [
-            "近场"
+            "adj. 近场"
         ]
     },
     {
         "name": "far-field",
         "trans": [
-            "远场"
+            "adj. 远场"
         ]
     },
     {
@@ -1272,7 +1272,7 @@
     {
         "name": "decoupling",
         "trans": [
-            "解耦"
+            "n. 解耦"
         ]
     },
     {
@@ -1296,7 +1296,7 @@
     {
         "name": "cusp",
         "trans": [
-            "尖点"
+            "n. 尖点"
         ],
         "usphone": "kʌsp",
         "ukphone": "kʌsp"
@@ -1334,7 +1334,7 @@
     {
         "name": "ioswbada",
         "trans": [
-            "大角度反射"
+            "n. 大角度反射"
         ]
     },
     {
@@ -1418,19 +1418,19 @@
     {
         "name": "τfunction",
         "trans": [
-            "τ函数"
+            "n. τ函数"
         ]
     },
     {
         "name": "τmethod",
         "trans": [
-            "τ法"
+            "n. τ法"
         ]
     },
     {
         "name": "time-term",
         "trans": [
-            "时间项"
+            "n. 时间项"
         ]
     },
     {
@@ -1484,7 +1484,7 @@
     {
         "name": "slowness",
         "trans": [
-            "慢度"
+            "n. 慢度"
         ]
     },
     {
@@ -1508,7 +1508,7 @@
     {
         "name": "stacking",
         "trans": [
-            "叠加"
+            "n. 叠加"
         ]
     },
     {
@@ -1556,13 +1556,13 @@
     {
         "name": "prograde",
         "trans": [
-            "正转"
+            "adj. 正转"
         ]
     },
     {
         "name": "retrograde",
         "trans": [
-            "倒转"
+            "adj. 倒转"
         ],
         "usphone": "ˈretrəɡreɪd",
         "ukphone": "ˈretrəɡreɪd"
@@ -1672,13 +1672,13 @@
     {
         "name": "anaseism",
         "trans": [
-            "离源震"
+            "n. 离源震"
         ]
     },
     {
         "name": "kataseism",
         "trans": [
-            "向源震"
+            "n. 向源震"
         ]
     },
     {
@@ -1996,7 +1996,7 @@
     {
         "name": "rake",
         "trans": [
-            "滑动角"
+            "n. 滑动角"
         ],
         "usphone": "reɪk",
         "ukphone": "reɪk"
@@ -2016,13 +2016,13 @@
     {
         "name": "faulting",
         "trans": [
-            "断层作用"
+            "n. 断层作用"
         ]
     },
     {
         "name": "directivity",
         "trans": [
-            "方向性"
+            "n. 方向性"
         ]
     },
     {
@@ -2064,7 +2064,7 @@
     {
         "name": "dilatancy",
         "trans": [
-            "膨胀"
+            "n. 膨胀"
         ]
     },
     {
@@ -2172,7 +2172,7 @@
     {
         "name": "precursor",
         "trans": [
-            "前兆"
+            "n. 前兆"
         ],
         "usphone": "priˈkɜːrsər",
         "ukphone": "priˈkɜːsə(r)"
@@ -2234,19 +2234,19 @@
     {
         "name": "pre-seismic",
         "trans": [
-            "震前的"
+            "adj. 震前的"
         ]
     },
     {
         "name": "co-seismic",
         "trans": [
-            "同震的"
+            "adj. 同震的"
         ]
     },
     {
         "name": "post-seismic",
         "trans": [
-            "震后的"
+            "adj. 震后的"
         ]
     },
     {
@@ -2378,7 +2378,7 @@
     {
         "name": "Earth",
         "trans": [
-            "地球"
+            "n. 地球"
         ],
         "usphone": "ɜːrθ",
         "ukphone": "ɜːθ"
@@ -2386,7 +2386,7 @@
     {
         "name": "crust",
         "trans": [
-            "地壳"
+            "n. 地壳"
         ],
         "usphone": "krʌst",
         "ukphone": "krʌst"
@@ -2400,7 +2400,7 @@
     {
         "name": "mantle",
         "trans": [
-            "地幔"
+            "n. 地幔"
         ],
         "usphone": "ˈmæntl",
         "ukphone": "ˈmæntl"
@@ -2432,13 +2432,13 @@
     {
         "name": "inner-core",
         "trans": [
-            "内核"
+            "n. 内核"
         ]
     },
     {
         "name": "outer-core",
         "trans": [
-            "外核"
+            "n. 外核"
         ]
     },
     {
@@ -2450,7 +2450,7 @@
     {
         "name": "lithosphere",
         "trans": [
-            "岩石层"
+            "n. 岩石层"
         ],
         "usphone": "ˈlɪθəsfɪr",
         "ukphone": "ˈlɪθəʊsfɪə"
@@ -2458,13 +2458,13 @@
     {
         "name": "asthenosphere",
         "trans": [
-            "软流层"
+            "n. 软流层"
         ]
     },
     {
         "name": "[tectonic]plate",
         "trans": [
-            "[构造]板块"
+            "n. [构造]板块"
         ]
     },
     {
@@ -2500,7 +2500,7 @@
     {
         "name": "subduction",
         "trans": [
-            "消减"
+            "n. 消减"
         ]
     },
     {
@@ -2572,7 +2572,7 @@
     {
         "name": "isostasy",
         "trans": [
-            "地壳均衡"
+            "n. 地壳均衡"
         ]
     },
     {
@@ -2668,7 +2668,7 @@
     {
         "name": "gravity",
         "trans": [
-            "重力"
+            "n. 重力"
         ],
         "usphone": "ˈɡrævəti",
         "ukphone": "ˈɡrævəti"
@@ -2688,7 +2688,7 @@
     {
         "name": "gravimetry",
         "trans": [
-            "重力测量学"
+            "n. 重力测量学"
         ]
     },
     {
@@ -2700,7 +2700,7 @@
     {
         "name": "geopotential",
         "trans": [
-            "大地位"
+            "n. 大地位"
         ]
     },
     {
@@ -2730,13 +2730,13 @@
     {
         "name": "geoid",
         "trans": [
-            "大地水准面"
+            "n. 大地水准面"
         ]
     },
     {
         "name": "co-geoid",
         "trans": [
-            "共大地水准面"
+            "n. 共大地水准面"
         ]
     },
     {
@@ -2766,7 +2766,7 @@
     {
         "name": "gravimeter",
         "trans": [
-            "重力仪"
+            "n. 重力仪"
         ]
     },
     {
@@ -2862,19 +2862,19 @@
     {
         "name": "microgravimetry",
         "trans": [
-            "微重力测量学"
+            "n. 微重力测量学"
         ]
     },
     {
         "name": "palaeomagnetism",
         "trans": [
-            "古地磁[学]"
+            "n. 古地磁[学]"
         ]
     },
     {
         "name": "archaeomagnetism",
         "trans": [
-            "考古地磁[学]"
+            "n. 考古地磁[学]"
         ]
     },
     {
@@ -2958,13 +2958,13 @@
     {
         "name": "palaeolatitude",
         "trans": [
-            "古纬度"
+            "n. 古纬度"
         ]
     },
     {
         "name": "palaeolongitude",
         "trans": [
-            "古经度"
+            "n. 古经度"
         ]
     },
     {
@@ -3000,7 +3000,7 @@
     {
         "name": "susceptibility",
         "trans": [
-            "磁化率"
+            "n. 磁化率"
         ],
         "usphone": "səˌseptəˈbɪləti",
         "ukphone": "səˌseptəˈbɪləti"
@@ -3068,7 +3068,7 @@
     {
         "name": "remagnetization",
         "trans": [
-            "再磁化"
+            "n. 再磁化"
         ]
     },
     {
@@ -3266,7 +3266,7 @@
     {
         "name": "magnetostratigraphy",
         "trans": [
-            "磁性地层学"
+            "n. 磁性地层学"
         ]
     },
     {
@@ -3686,19 +3686,19 @@
     {
         "name": "geotherms",
         "trans": [
-            "地热学"
+            "n. 地热学"
         ]
     },
     {
         "name": "palaeogeothermics",
         "trans": [
-            "古地热学"
+            "n. 古地热学"
         ]
     },
     {
         "name": "geoheat",
         "trans": [
-            "地热"
+            "n. 地热"
         ]
     },
     {
@@ -3914,7 +3914,7 @@
     {
         "name": "geyserland",
         "trans": [
-            "间歇泉区"
+            "n. 间歇泉区"
         ]
     },
     {
@@ -3932,7 +3932,7 @@
     {
         "name": "fumarole",
         "trans": [
-            "喷气孔"
+            "n. 喷气孔"
         ]
     },
     {
@@ -3968,19 +3968,19 @@
     {
         "name": "solfatara",
         "trans": [
-            "硫质气孔"
+            "n. 硫质气孔"
         ]
     },
     {
         "name": "putizze",
         "trans": [
-            "硫化氢气孔"
+            "n. 硫化氢气孔"
         ]
     },
     {
         "name": "mofette",
         "trans": [
-            "碳酸气孔"
+            "n. 碳酸气孔"
         ]
     },
     {
@@ -4190,7 +4190,7 @@
     {
         "name": "geothermometer",
         "trans": [
-            "地球温度计"
+            "n. 地球温度计"
         ]
     },
     {
@@ -4208,13 +4208,13 @@
     {
         "name": "tectonophysics",
         "trans": [
-            "构造物理学"
+            "n. 构造物理学"
         ]
     },
     {
         "name": "geodynamics",
         "trans": [
-            "地球动力学"
+            "n. 地球动力学"
         ]
     },
     {
@@ -4280,7 +4280,7 @@
     {
         "name": "stiffness",
         "trans": [
-            "劲度"
+            "n. 劲度"
         ],
         "usphone": "ˈstɪfnəs",
         "ukphone": "ˈstɪfnəs"
@@ -4294,7 +4294,7 @@
     {
         "name": "creep",
         "trans": [
-            "蠕变"
+            "n. 蠕变"
         ],
         "usphone": "krip",
         "ukphone": "kriːp"
@@ -4326,7 +4326,7 @@
     {
         "name": "hydrofracturing",
         "trans": [
-            "水压致裂"
+            "n. 水压致裂"
         ]
     },
     {
@@ -4362,7 +4362,7 @@
     {
         "name": "overcoring",
         "trans": [
-            "套芯钻"
+            "n. 套芯钻"
         ]
     },
     {
@@ -4374,7 +4374,7 @@
     {
         "name": "overpressure",
         "trans": [
-            "超压"
+            "n. 超压"
         ]
     },
     {
@@ -4410,19 +4410,19 @@
     {
         "name": "seismometry",
         "trans": [
-            "测震学"
+            "n. 测震学"
         ]
     },
     {
         "name": "seismoscope",
         "trans": [
-            "验震器"
+            "n. 验震器"
         ]
     },
     {
         "name": "seismometer",
         "trans": [
-            "地震计"
+            "n. 地震计"
         ],
         "usphone": "saɪzˈmɑːmətər",
         "ukphone": "saɪzˈmɒmɪtə(r)"
@@ -4430,7 +4430,7 @@
     {
         "name": "seismograph",
         "trans": [
-            "地震仪"
+            "n. 地震仪"
         ],
         "usphone": "ˈsaɪzməɡræf",
         "ukphone": "ˈsaɪzməɡrɑːf"
@@ -4450,7 +4450,7 @@
     {
         "name": "microvirograph",
         "trans": [
-            "微震仪"
+            "n. 微震仪"
         ]
     },
     {
@@ -4516,13 +4516,13 @@
     {
         "name": "accelerometer",
         "trans": [
-            "加速度计"
+            "n. 加速度计"
         ]
     },
     {
         "name": "accelerograph",
         "trans": [
-            "加速度仪"
+            "n. 加速度仪"
         ]
     },
     {
@@ -4552,37 +4552,37 @@
     {
         "name": "creepmeter",
         "trans": [
-            "蠕变仪"
+            "n. 蠕变仪"
         ]
     },
     {
         "name": "strainmeter",
         "trans": [
-            "应变仪"
+            "n. 应变仪"
         ]
     },
     {
         "name": "stressmeter",
         "trans": [
-            "应力仪"
+            "n. 应力仪"
         ]
     },
     {
         "name": "tiltmeter",
         "trans": [
-            "倾斜仪"
+            "n. 倾斜仪"
         ]
     },
     {
         "name": "extensometer",
         "trans": [
-            "伸长仪"
+            "n. 伸长仪"
         ]
     },
     {
         "name": "dilatometer",
         "trans": [
-            "膨胀仪"
+            "n. 膨胀仪"
         ]
     },
     {
@@ -4942,7 +4942,7 @@
     {
         "name": "profile",
         "trans": [
-            "剖面"
+            "n. 剖面"
         ],
         "usphone": "ˈproʊfaɪl",
         "ukphone": "ˈprəʊfaɪl"
@@ -4950,7 +4950,7 @@
     {
         "name": "section",
         "trans": [
-            "断面"
+            "n. 断面"
         ],
         "usphone": "ˈsekʃn",
         "ukphone": "ˈsekʃn"
@@ -5692,7 +5692,7 @@
     {
         "name": "offset",
         "trans": [
-            "偏移距"
+            "n. 偏移距"
         ],
         "usphone": "ˈɔːfset",
         "ukphone": "ˈɒfset"
@@ -5724,7 +5724,7 @@
     {
         "name": "geophone",
         "trans": [
-            "[地震]检波器"
+            "n. [地震]检波器"
         ]
     },
     {
@@ -5754,7 +5754,7 @@
     {
         "name": "streamer",
         "trans": [
-            "海洋地震拖缆"
+            "n. 海洋地震拖缆"
         ],
         "usphone": "ˈstriːmə(r)",
         "ukphone": "ˈstriːmə(r)"
@@ -5780,7 +5780,7 @@
     {
         "name": "spread",
         "trans": [
-            "[检波器]排列"
+            "n. [检波器]排列"
         ],
         "usphone": "spred",
         "ukphone": "spred"
@@ -5794,7 +5794,7 @@
     {
         "name": "ringing",
         "trans": [
-            "鸣震"
+            "n. 鸣震"
         ],
         "usphone": "'rɪŋɪŋ",
         "ukphone": "'rɪŋɪŋ"
@@ -5832,7 +5832,7 @@
     {
         "name": "mixer",
         "trans": [
-            "混波器"
+            "n. 混波器"
         ],
         "usphone": "ˈmɪksər",
         "ukphone": "ˈmɪksə(r)"
@@ -5864,7 +5864,7 @@
     {
         "name": "mute",
         "trans": [
-            "消减[噪声]"
+            "v. 消减[噪声]"
         ],
         "usphone": "mjuːt",
         "ukphone": "mjuːt"
@@ -5908,7 +5908,7 @@
     {
         "name": "migration",
         "trans": [
-            "偏移"
+            "n. 偏移"
         ],
         "usphone": "maɪˈɡreɪʃn",
         "ukphone": "maɪˈɡreɪʃn"
@@ -6012,7 +6012,7 @@
     {
         "name": "multiplex",
         "trans": [
-            "多路编排"
+            "n. 多路编排"
         ]
     },
     {
@@ -6036,7 +6036,7 @@
     {
         "name": "demultiplex",
         "trans": [
-            "多路解编"
+            "n. 多路解编"
         ]
     },
     {
@@ -6204,7 +6204,7 @@
     {
         "name": "swath",
         "trans": [
-            "测线束法"
+            "n. 测线束法"
         ],
         "usphone": "sweð",
         "ukphone": "swɒθ"
@@ -6212,13 +6212,13 @@
     {
         "name": "inline",
         "trans": [
-            "主测线"
+            "n. 主测线"
         ]
     },
     {
         "name": "crossline",
         "trans": [
-            "联络测线"
+            "n. 联络测线"
         ]
     },
     {
@@ -6314,7 +6314,7 @@
     {
         "name": "log",
         "trans": [
-            "测井图"
+            "n. 测井图"
         ],
         "usphone": "lɔːɡ",
         "ukphone": "lɒɡ"

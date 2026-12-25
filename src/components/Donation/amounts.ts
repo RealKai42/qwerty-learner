@@ -21,6 +21,12 @@ export const DEFAULT_AMOUNT: Amount = 12
 export const MILESTONE_AMOUNT: Amount = 50
 const SPECIAL_FROM = 50
 
+/** What the servers cost, in yuan: about 120 a month. */
+export const SERVER_COST_PER_DAY = 4
+
+/** How long an amount pays for the servers, in half days. */
+export const toServerDays = (amount: number) => Math.round((amount / SERVER_COST_PER_DAY) * 2) / 2
+
 /** [Alipay, WeChat] */
 export const QR_CODES: Record<Amount, [string, string]> = {
   6: [a6, w6],

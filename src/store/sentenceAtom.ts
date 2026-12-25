@@ -11,11 +11,15 @@ import { atom } from 'jotai'
 export type SentenceHint = 'auto' | SentenceMode
 export const SENTENCE_HINTS: SentenceHint[] = ['auto', 'copy', 'cloze', 'translation', 'dictation']
 
+/** Whole sentences with a voice of the system, or each word as it is typed, with the sounds of Youdao. */
+export type ReadingUnit = 'sentence' | 'word'
+
 export const sentenceConfigAtom = atomForConfig('sentenceConfig', {
   hint: 'auto' as SentenceHint,
   onMistake: 'clear' as ErrorHandleType,
   isStrict: false,
   isReadAloud: true,
+  readBy: 'sentence' as ReadingUnit,
 })
 
 type ChosenDict = { dictId: string; wordDictId: string }

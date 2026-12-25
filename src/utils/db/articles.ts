@@ -335,6 +335,9 @@ async function readAllRecords(): Promise<IArticleRecord[]> {
   }
 }
 
+/** Every typed sentence, also what the database does not have yet. */
+export const readArticleRecords = () => read('records', readAllRecords)
+
 /** Everything about the articles, for a backup. Throws when the database can't be read: such a backup would not be complete. */
 export async function readArticleBackup(): Promise<ArticleBackup> {
   await articleDB.open()

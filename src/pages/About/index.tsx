@@ -5,7 +5,7 @@ import OpenSource from './OpenSource'
 import PracticeDemo from './PracticeDemo'
 import ReviewMetadata from './ReviewMetadata'
 import StartPractice from './StartPractice'
-import { SupportDialog, SupportLink } from './Support'
+import { SupportDialog, SupportHeaderButton, SupportLink } from './Support'
 import { AboutFooter, AboutHeader } from './frame'
 import {
   DictationPicture,
@@ -94,7 +94,9 @@ export default function AboutPage() {
   return (
     <div className="w-full select-text overflow-x-clip bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
       <ReviewMetadata />
-      <AboutHeader className={WRAPPER} />
+      <AboutHeader className={WRAPPER}>
+        <SupportHeaderButton />
+      </AboutHeader>
 
       <main>
         <div className={WRAPPER}>

@@ -25,7 +25,7 @@ export function createVoiceEvents({ readAloud, isReadAloud, getTyper, getLine }:
         readAloud.readWhenAllowed(text, () => typer.line === line && typer.word.position > 0 && readAloud.readWord(typer.word.text))
       } else readAloud.stopSentence()
     },
-    // Without a voice for sentences, each word is read as the user types it.
+    // Unless sentences are read as a whole, each word is read as the user types it.
     onEnterWord: ({ line, text }: TyperWord) => {
       if (getLine(line).mode === 'dictation') readAloud.readWord(text)
     },

@@ -894,7 +894,7 @@
     {
         "name": "hand-made",
         "trans": [
-            " [化] 手工制造"
+            "adj. [化] 手工制造"
         ]
     },
     {
@@ -1509,7 +1509,7 @@
     {
         "name": "nothing",
         "trans": [
-            "neg. 没什么；毫不",
+            "pron. & adv. 没什么；毫不",
             "n. 无；零；不关紧要之事",
             "adv. 毫不；决不",
             "pron. 无事；无物",
@@ -1875,7 +1875,7 @@
         "name": "grocery",
         "trans": [
             "n. 食品杂货店",
-            "食品杂货"
+            "n. 食品杂货"
         ],
         "usphone": "[ˈɡroʊsəri]",
         "ukphone": "[ˈɡrəʊsəri]"
@@ -2168,8 +2168,8 @@
         "name": "newspaper",
         "trans": [
             "n. 报纸",
-            "报社",
-            "旧报纸"
+            "n. 报社",
+            "n. 旧报纸"
         ],
         "usphone": "[ˈnuːzpeɪpər]",
         "ukphone": "[ˈnjuːzpeɪpə(r)]"
@@ -3976,7 +3976,7 @@
     {
         "name": "used to",
         "trans": [
-            "modalv. （用于过去持续或经常发生的事）曾经",
+            "aux. （用于过去持续或经常发生的事）曾经",
             "v. 过去常常"
         ]
     },
