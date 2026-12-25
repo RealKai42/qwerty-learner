@@ -1,0 +1,878 @@
+[
+  {
+    "name": "north",
+    "trans": [
+      "n. 北方；北面"
+    ],
+    "usphone": "nɔːrθ",
+    "ukphone": "nɔːθ"
+  },
+  {
+    "name": "northeast",
+    "trans": [
+      "n. 东北；东北方"
+    ],
+    "usphone": "ˌnɔːrθˈiːst",
+    "ukphone": "ˌnɔːθˈiːst"
+  },
+  {
+    "name": "east",
+    "trans": [
+      "n. 东方；东面"
+    ],
+    "usphone": "iːst",
+    "ukphone": "iːst"
+  },
+  {
+    "name": "southeast",
+    "trans": [
+      "n. 东南；东南方"
+    ],
+    "usphone": "ˌsaʊθˈiːst",
+    "ukphone": "ˌsaʊθˈiːst"
+  },
+  {
+    "name": "south",
+    "trans": [
+      "n. 南方；南面"
+    ],
+    "usphone": "saʊθ",
+    "ukphone": "saʊθ"
+  },
+  {
+    "name": "southwest",
+    "trans": [
+      "n. 西南；西南方"
+    ],
+    "usphone": "ˌsaʊθˈwest",
+    "ukphone": "ˌsaʊθˈwest"
+  },
+  {
+    "name": "west",
+    "trans": [
+      "n. 西方；西面"
+    ],
+    "usphone": "west",
+    "ukphone": "west"
+  },
+  {
+    "name": "northwest",
+    "trans": [
+      "n. 西北；西北方"
+    ],
+    "usphone": "ˌnɔːrθˈwest",
+    "ukphone": "ˌnɔːθˈwest"
+  },
+  {
+    "name": "climb",
+    "trans": [
+      "v. 爬，攀登"
+    ],
+    "usphone": "klaɪm",
+    "ukphone": "klaɪm"
+  },
+  {
+    "name": "mountain",
+    "trans": [
+      "n. 山；高山"
+    ],
+    "usphone": "ˈmaʊntn",
+    "ukphone": "ˈmaʊntən"
+  },
+  {
+    "name": "sunrise",
+    "trans": [
+      "n. 日出"
+    ],
+    "usphone": "ˈsʌnraɪz",
+    "ukphone": "ˈsʌnraɪz"
+  },
+  {
+    "name": "ride",
+    "trans": [
+      "v. 骑；乘坐"
+    ],
+    "usphone": "raɪd",
+    "ukphone": "raɪd"
+  },
+  {
+    "name": "city",
+    "trans": [
+      "n. 城市"
+    ],
+    "usphone": "ˈsɪti",
+    "ukphone": "ˈsɪti"
+  },
+  {
+    "name": "wonderful",
+    "trans": [
+      "adj. 精彩的；令人惊奇的；极好的"
+    ],
+    "usphone": "ˈwʌndərfəl",
+    "ukphone": "ˈwʌndəfəl"
+  },
+  {
+    "name": "hometown",
+    "trans": [
+      "n. 家乡；故乡"
+    ],
+    "usphone": "ˈhoʊmtaʊn",
+    "ukphone": "ˈhəʊmtaʊn"
+  },
+  {
+    "name": "beach",
+    "trans": [
+      "n. 海滩；沙滩"
+    ],
+    "usphone": "biːtʃ",
+    "ukphone": "biːtʃ"
+  },
+  {
+    "name": "top",
+    "trans": [
+      "n. 顶部",
+      "adj. 最高的"
+    ],
+    "usphone": "tɑːp",
+    "ukphone": "tɒp"
+  },
+  {
+    "name": "last",
+    "trans": [
+      "adj. 最后的；上一个的",
+      "v. 持续"
+    ],
+    "usphone": "læst",
+    "ukphone": "lɑːst"
+  },
+  {
+    "name": "young",
+    "trans": [
+      "adj. 年轻的；年幼的"
+    ],
+    "usphone": "jʌŋ",
+    "ukphone": "jʌŋ"
+  },
+  {
+    "name": "look for",
+    "trans": [
+      "寻找"
+    ],
+    "usphone": "lʊk fər",
+    "ukphone": "lʊk fə(r)"
+  },
+  {
+    "name": "excited",
+    "trans": [
+      "adj. 兴奋的；激动的"
+    ],
+    "usphone": "ɪkˈsaɪtɪd",
+    "ukphone": "ɪkˈsaɪtɪd"
+  },
+  {
+    "name": "angry",
+    "trans": [
+      "adj. 生气的"
+    ],
+    "usphone": "ˈæŋɡri",
+    "ukphone": "ˈæŋɡri"
+  },
+  {
+    "name": "win",
+    "trans": [
+      "v. 赢；获胜"
+    ],
+    "usphone": "wɪn",
+    "ukphone": "wɪn"
+  },
+  {
+    "name": "get",
+    "trans": [
+      "v. 得到；去取；变得"
+    ],
+    "usphone": "ɡet",
+    "ukphone": "ɡet"
+  },
+  {
+    "name": "break",
+    "trans": [
+      "v. 打破；弄坏",
+      "n. 休息"
+    ],
+    "usphone": "breɪk",
+    "ukphone": "breɪk"
+  },
+  {
+    "name": "internet",
+    "trans": [
+      "n. 互联网"
+    ],
+    "usphone": "ˈɪntərnet",
+    "ukphone": "ˈɪntənet"
+  },
+  {
+    "name": "why",
+    "trans": [
+      "adv. 为什么"
+    ],
+    "usphone": "waɪ",
+    "ukphone": "waɪ"
+  },
+  {
+    "name": "volleyball",
+    "trans": [
+      "n. 排球"
+    ],
+    "usphone": "ˈvɑːlibɔːl",
+    "ukphone": "ˈvɒlibɔːl"
+  },
+  {
+    "name": "ago",
+    "trans": [
+      "adv. 以前"
+    ],
+    "usphone": "əˈɡoʊ",
+    "ukphone": "əˈɡəʊ"
+  },
+  {
+    "name": "begin",
+    "trans": [
+      "v. 开始"
+    ],
+    "usphone": "bɪˈɡɪn",
+    "ukphone": "bɪˈɡɪn"
+  },
+  {
+    "name": "cry",
+    "trans": [
+      "v. 哭；哭泣"
+    ],
+    "usphone": "kraɪ",
+    "ukphone": "kraɪ"
+  },
+  {
+    "name": "call",
+    "trans": [
+      "v. 叫作；称呼；打电话"
+    ],
+    "usphone": "kɔːl",
+    "ukphone": "kɔːl"
+  },
+  {
+    "name": "not at all",
+    "trans": [
+      "一点也不"
+    ],
+    "usphone": "nɑːt ət ɔːl",
+    "ukphone": "nɒt ət ɔːl"
+  },
+  {
+    "name": "What's up",
+    "trans": [
+      "怎么了；最近怎么样"
+    ],
+    "usphone": "wʌts ˈʌp",
+    "ukphone": "wɒts ˈʌp"
+  },
+  {
+    "name": "first",
+    "trans": [
+      "num. 第一",
+      "adv. 首先"
+    ],
+    "usphone": "fɜːrst",
+    "ukphone": "fɜːst"
+  },
+  {
+    "name": "seed",
+    "trans": [
+      "n. 种子"
+    ],
+    "usphone": "siːd",
+    "ukphone": "siːd"
+  },
+  {
+    "name": "soil",
+    "trans": [
+      "n. 土壤"
+    ],
+    "usphone": "sɔɪl",
+    "ukphone": "sɔɪl"
+  },
+  {
+    "name": "pot",
+    "trans": [
+      "n. 锅；壶"
+    ],
+    "usphone": "pɑːt",
+    "ukphone": "pɒt"
+  },
+  {
+    "name": "second",
+    "trans": [
+      "num. 第二",
+      "n. 秒"
+    ],
+    "usphone": "ˈsekənd",
+    "ukphone": "ˈsekənd"
+  },
+  {
+    "name": "put",
+    "trans": [
+      "v. 放"
+    ],
+    "usphone": "pʊt",
+    "ukphone": "pʊt"
+  },
+  {
+    "name": "third",
+    "trans": [
+      "num. 第三"
+    ],
+    "usphone": "θɜːrd",
+    "ukphone": "θɜːd"
+  },
+  {
+    "name": "fourth",
+    "trans": [
+      "num. 第四"
+    ],
+    "usphone": "fɔːrθ",
+    "ukphone": "fɔːθ"
+  },
+  {
+    "name": "sun",
+    "trans": [
+      "n. 太阳；阳光"
+    ],
+    "usphone": "sʌn",
+    "ukphone": "sʌn"
+  },
+  {
+    "name": "harvest",
+    "trans": [
+      "v. 收割，收获",
+      "n. 收获；收成"
+    ],
+    "usphone": "ˈhɑːrvɪst",
+    "ukphone": "ˈhɑːvɪst"
+  },
+  {
+    "name": "fifth",
+    "trans": [
+      "num. 第五"
+    ],
+    "usphone": "fɪfθ",
+    "ukphone": "fɪfθ"
+  },
+  {
+    "name": "sixth",
+    "trans": [
+      "num. 第六"
+    ],
+    "usphone": "sɪksθ",
+    "ukphone": "sɪksθ"
+  },
+  {
+    "name": "seventh",
+    "trans": [
+      "num. 第七"
+    ],
+    "usphone": "ˈsevnθ",
+    "ukphone": "ˈsevnθ"
+  },
+  {
+    "name": "eighth",
+    "trans": [
+      "num. 第八"
+    ],
+    "usphone": "eɪtθ",
+    "ukphone": "eɪtθ"
+  },
+  {
+    "name": "ninth",
+    "trans": [
+      "num. 第九"
+    ],
+    "usphone": "naɪnθ",
+    "ukphone": "naɪnθ"
+  },
+  {
+    "name": "tenth",
+    "trans": [
+      "num. 第十"
+    ],
+    "usphone": "tenθ",
+    "ukphone": "tenθ"
+  },
+  {
+    "name": "tiny",
+    "trans": [
+      "adj. 极小的；微小的"
+    ],
+    "usphone": "ˈtaɪni",
+    "ukphone": "ˈtaɪni"
+  },
+  {
+    "name": "fourteenth",
+    "trans": [
+      "num. 第十四"
+    ],
+    "usphone": "ˌfɔːrˈtiːnθ",
+    "ukphone": "ˌfɔːˈtiːnθ"
+  },
+  {
+    "name": "leaf",
+    "trans": [
+      "n. 叶子（复数 leaves）"
+    ],
+    "usphone": "liːf",
+    "ukphone": "liːf"
+  },
+  {
+    "name": "sixteenth",
+    "trans": [
+      "num. 第十六"
+    ],
+    "usphone": "ˌsɪksˈtiːnθ",
+    "ukphone": "ˌsɪksˈtiːnθ"
+  },
+  {
+    "name": "grow",
+    "trans": [
+      "v. 生长；长大；种植"
+    ],
+    "usphone": "ɡroʊ",
+    "ukphone": "ɡrəʊ"
+  },
+  {
+    "name": "thirtieth",
+    "trans": [
+      "num. 第三十"
+    ],
+    "usphone": "ˈθɜːrtiəθ",
+    "ukphone": "ˈθɜːtiəθ"
+  },
+  {
+    "name": "pull",
+    "trans": [
+      "v. 拉；拽"
+    ],
+    "usphone": "pʊl",
+    "ukphone": "pʊl"
+  },
+  {
+    "name": "radish",
+    "trans": [
+      "n. 小萝卜；萝卜"
+    ],
+    "usphone": "ˈrædɪʃ",
+    "ukphone": "ˈrædɪʃ"
+  },
+  {
+    "name": "easy",
+    "trans": [
+      "adj. 容易的"
+    ],
+    "usphone": "ˈiːzi",
+    "ukphone": "ˈiːzi"
+  },
+  {
+    "name": "wait",
+    "trans": [
+      "v. 等待；等候"
+    ],
+    "usphone": "weɪt",
+    "ukphone": "weɪt"
+  },
+  {
+    "name": "front",
+    "trans": [
+      "n. 前面，前部",
+      "adj. 前面的"
+    ],
+    "usphone": "frʌnt",
+    "ukphone": "frʌnt"
+  },
+  {
+    "name": "spring",
+    "trans": [
+      "n. 春天；春季"
+    ],
+    "usphone": "sprɪŋ",
+    "ukphone": "sprɪŋ"
+  },
+  {
+    "name": "summer",
+    "trans": [
+      "n. 夏天；夏季"
+    ],
+    "usphone": "ˈsʌmər",
+    "ukphone": "ˈsʌmə(r)"
+  },
+  {
+    "name": "autumn",
+    "trans": [
+      "n. 秋天；秋季"
+    ],
+    "usphone": "ˈɔːtəm",
+    "ukphone": "ˈɔːtəm"
+  },
+  {
+    "name": "winter",
+    "trans": [
+      "n. 冬天；冬季"
+    ],
+    "usphone": "ˈwɪntər",
+    "ukphone": "ˈwɪntə(r)"
+  },
+  {
+    "name": "outing",
+    "trans": [
+      "n. 远足，短途旅行"
+    ],
+    "usphone": "ˈaʊtɪŋ",
+    "ukphone": "ˈaʊtɪŋ"
+  },
+  {
+    "name": "sky",
+    "trans": [
+      "n. 天空"
+    ],
+    "usphone": "skaɪ",
+    "ukphone": "skaɪ"
+  },
+  {
+    "name": "pick",
+    "trans": [
+      "v. 采；摘"
+    ],
+    "usphone": "pɪk",
+    "ukphone": "pɪk"
+  },
+  {
+    "name": "ice skating",
+    "trans": [
+      "滑冰"
+    ],
+    "usphone": "aɪs ˈskeɪtɪŋ",
+    "ukphone": "aɪs ˈskeɪtɪŋ"
+  },
+  {
+    "name": "season",
+    "trans": [
+      "n. 季节"
+    ],
+    "usphone": "ˈsiːzn",
+    "ukphone": "ˈsiːzn"
+  },
+  {
+    "name": "wake",
+    "trans": [
+      "v. 醒来；叫醒"
+    ],
+    "usphone": "weɪk",
+    "ukphone": "weɪk"
+  },
+  {
+    "name": "moon",
+    "trans": [
+      "n. 月亮；月球"
+    ],
+    "usphone": "muːn",
+    "ukphone": "muːn"
+  },
+  {
+    "name": "year",
+    "trans": [
+      "n. 年；（……）岁"
+    ],
+    "usphone": "jɪr",
+    "ukphone": "jɪə(r)"
+  },
+  {
+    "name": "rain",
+    "trans": [
+      "v. 下雨",
+      "n. 雨"
+    ],
+    "usphone": "reɪn",
+    "ukphone": "reɪn"
+  },
+  {
+    "name": "star",
+    "trans": [
+      "n. 星星；明星"
+    ],
+    "usphone": "stɑːr",
+    "ukphone": "stɑː(r)"
+  },
+  {
+    "name": "snow",
+    "trans": [
+      "n. 雪",
+      "v. 下雪"
+    ],
+    "usphone": "snoʊ",
+    "ukphone": "snəʊ"
+  },
+  {
+    "name": "January",
+    "trans": [
+      "n. 一月"
+    ],
+    "usphone": "ˈdʒænjueri",
+    "ukphone": "ˈdʒænjuəri"
+  },
+  {
+    "name": "February",
+    "trans": [
+      "n. 二月"
+    ],
+    "usphone": "ˈfebrueri",
+    "ukphone": "ˈfebruəri"
+  },
+  {
+    "name": "March",
+    "trans": [
+      "n. 三月"
+    ],
+    "usphone": "mɑːrtʃ",
+    "ukphone": "mɑːtʃ"
+  },
+  {
+    "name": "April",
+    "trans": [
+      "n. 四月"
+    ],
+    "usphone": "ˈeɪprəl",
+    "ukphone": "ˈeɪprəl"
+  },
+  {
+    "name": "May",
+    "trans": [
+      "n. 五月"
+    ],
+    "usphone": "meɪ",
+    "ukphone": "meɪ"
+  },
+  {
+    "name": "June",
+    "trans": [
+      "n. 六月"
+    ],
+    "usphone": "dʒuːn",
+    "ukphone": "dʒuːn"
+  },
+  {
+    "name": "July",
+    "trans": [
+      "n. 七月"
+    ],
+    "usphone": "dʒʊˈlaɪ",
+    "ukphone": "dʒʊˈlaɪ"
+  },
+  {
+    "name": "August",
+    "trans": [
+      "n. 八月"
+    ],
+    "usphone": "ˈɔːɡəst",
+    "ukphone": "ˈɔːɡəst"
+  },
+  {
+    "name": "September",
+    "trans": [
+      "n. 九月"
+    ],
+    "usphone": "sepˈtembər",
+    "ukphone": "sepˈtembə(r)"
+  },
+  {
+    "name": "October",
+    "trans": [
+      "n. 十月"
+    ],
+    "usphone": "ɑːkˈtoʊbər",
+    "ukphone": "ɒkˈtəʊbə(r)"
+  },
+  {
+    "name": "November",
+    "trans": [
+      "n. 十一月"
+    ],
+    "usphone": "noʊˈvembər",
+    "ukphone": "nəʊˈvembə(r)"
+  },
+  {
+    "name": "December",
+    "trans": [
+      "n. 十二月"
+    ],
+    "usphone": "dɪˈsembər",
+    "ukphone": "dɪˈsembə(r)"
+  },
+  {
+    "name": "festival",
+    "trans": [
+      "n. 节日；（艺术等的）会演"
+    ],
+    "usphone": "ˈfestəvl",
+    "ukphone": "ˈfestəvl"
+  },
+  {
+    "name": "month",
+    "trans": [
+      "n. 月；月份"
+    ],
+    "usphone": "mʌnθ",
+    "ukphone": "mʌnθ"
+  },
+  {
+    "name": "candle",
+    "trans": [
+      "n. 蜡烛"
+    ],
+    "usphone": "ˈkændl",
+    "ukphone": "ˈkændl"
+  },
+  {
+    "name": "get together",
+    "trans": [
+      "聚会"
+    ],
+    "usphone": "ɡet təˈɡeðər",
+    "ukphone": "ɡet təˈɡeðə(r)"
+  },
+  {
+    "name": "mooncake",
+    "trans": [
+      "n. 月饼"
+    ],
+    "usphone": "ˈmuːnkeɪk",
+    "ukphone": "ˈmuːnkeɪk"
+  },
+  {
+    "name": "wish",
+    "trans": [
+      "n. 愿望；祝愿",
+      "v. 希望；祝愿"
+    ],
+    "usphone": "wɪʃ",
+    "ukphone": "wɪʃ"
+  },
+  {
+    "name": "sunshine",
+    "trans": [
+      "n. 阳光"
+    ],
+    "usphone": "ˈsʌnʃaɪn",
+    "ukphone": "ˈsʌnʃaɪn"
+  },
+  {
+    "name": "catch",
+    "trans": [
+      "v. 接住；抓住；染上（疾病）"
+    ],
+    "usphone": "kætʃ",
+    "ukphone": "kætʃ"
+  },
+  {
+    "name": "astronaut",
+    "trans": [
+      "n. 宇航员"
+    ],
+    "usphone": "ˈæstrənɔːt",
+    "ukphone": "ˈæstrənɔːt"
+  },
+  {
+    "name": "engineer",
+    "trans": [
+      "n. 工程师"
+    ],
+    "usphone": "ˌendʒɪˈnɪr",
+    "ukphone": "ˌendʒɪˈnɪə(r)"
+  },
+  {
+    "name": "poet",
+    "trans": [
+      "n. 诗人"
+    ],
+    "usphone": "ˈpoʊət",
+    "ukphone": "ˈpəʊɪt"
+  },
+  {
+    "name": "scientist",
+    "trans": [
+      "n. 科学家"
+    ],
+    "usphone": "ˈsaɪəntɪst",
+    "ukphone": "ˈsaɪəntɪst"
+  },
+  {
+    "name": "space",
+    "trans": [
+      "n. 太空；空间"
+    ],
+    "usphone": "speɪs",
+    "ukphone": "speɪs"
+  },
+  {
+    "name": "design",
+    "trans": [
+      "v. 设计",
+      "n. 设计"
+    ],
+    "usphone": "dɪˈzaɪn",
+    "ukphone": "dɪˈzaɪn"
+  },
+  {
+    "name": "railway",
+    "trans": [
+      "n. 铁路"
+    ],
+    "usphone": "ˈreɪlweɪ",
+    "ukphone": "ˈreɪlweɪ"
+  },
+  {
+    "name": "develop",
+    "trans": [
+      "v. 开发；研制；发展"
+    ],
+    "usphone": "dɪˈveləp",
+    "ukphone": "dɪˈveləp"
+  },
+  {
+    "name": "hybrid",
+    "trans": [
+      "adj. 杂交的；混合的",
+      "n. 杂交品种"
+    ],
+    "usphone": "ˈhaɪbrɪd",
+    "ukphone": "ˈhaɪbrɪd"
+  },
+  {
+    "name": "hero",
+    "trans": [
+      "n. 英雄"
+    ],
+    "usphone": "ˈhɪroʊ",
+    "ukphone": "ˈhɪərəʊ"
+  },
+  {
+    "name": "fan",
+    "trans": [
+      "n. 风扇"
+    ],
+    "usphone": "fæn",
+    "ukphone": "fæn"
+  },
+  {
+    "name": "him",
+    "trans": [
+      "pron. 他（宾格）"
+    ],
+    "usphone": "hɪm",
+    "ukphone": "hɪm"
+  }
+]
