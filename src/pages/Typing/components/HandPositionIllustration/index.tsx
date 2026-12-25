@@ -1,4 +1,4 @@
-import Keyboard from './Keyboard'
+import standardTypingHandPosition from '@/assets/standard_typing_hand_position.png'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { Dialog, Transition } from '@headlessui/react'
@@ -31,8 +31,15 @@ export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: 
                 <Dialog.Title as="h3" className="text-center text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-200">
                   {t('header.fingerPositionTitle')}
                 </Dialog.Title>
-                <div className="mt-6">
-                  <Keyboard />
+                {/* The hands in the picture fade into white, so it keeps a white ground in the dark. */}
+                <div className="mt-6 dark:rounded-lg dark:bg-white dark:p-4">
+                  <img
+                    className="block h-auto w-full"
+                    src={standardTypingHandPosition}
+                    width={1160}
+                    height={466}
+                    alt={t('header.finger.picture')}
+                  />
                 </div>
               </Dialog.Panel>
             </Transition.Child>

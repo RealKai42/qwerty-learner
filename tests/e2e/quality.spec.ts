@@ -33,31 +33,19 @@ for (const [name, words] of [
   })
 }
 
-test('the finger chart is drawn by the page, with a finger for every key', async ({ page }) => {
+test('the finger chart shows the hands on the keys', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
   await page.getByRole('button', { name: '更多' }).click()
   await page.getByText('指法图示').click()
-  const dialog = page.getByRole('dialog')
-  await expect(dialog.locator('img')).toHaveCount(0)
-  const fingerOf = (key: string) => dialog.locator('[data-finger]').getByText(key, { exact: true }).first().getAttribute('data-finger')
-  expect(await fingerOf('F')).toBe('index')
-  expect(await fingerOf('J')).toBe('index')
-  expect(await fingerOf('A')).toBe('pinky')
-  expect(await fingerOf('K')).toBe('middle')
-  expect(await fingerOf('O')).toBe('ring')
-  expect(await fingerOf('Space')).toBe('thumb')
-  for (const finger of ['小指', '无名指', '中指', '食指', '拇指']) await expect(dialog.getByText(finger, { exact: true })).toBeVisible()
-  // A finger has the same colour on both hands, and its neighbour another one.
-  const colorOf = (key: string) =>
-    dialog
-      .locator('[data-finger]')
-      .getByText(key, { exact: true })
-      .first()
-      .evaluate((element) => getComputedStyle(element).backgroundColor)
-  expect(await colorOf('S')).toBe(await colorOf('L'))
-  expect(await colorOf('S')).not.toBe(await colorOf('D'))
-  expect(await colorOf('F')).not.toBe(await colorOf('G'))
+  const picture = page.getByRole('dialog').getByRole('img', { name: '键盘上每个键该用哪根手指' })
+  await expect(picture).toBeVisible()
+  await expect.poll(() => picture.evaluate((element: HTMLImageElement) => element.naturalWidth)).toBe(1160)
+  // Not stretched, and not wider than the dialog.
+  const { width, height } = (await picture.boundingBox())!
+  expect(width / height).toBeCloseTo(1160 / 466, 1)
+  await page.setViewportSize({ width: 640, height: 800 })
+  expect((await picture.boundingBox())!.width).toBeLessThan(640)
 })
 
 test('the numbers under a sentence move while it is typed', async ({ page }) => {
