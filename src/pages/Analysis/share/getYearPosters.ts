@@ -38,7 +38,8 @@ function getYearPoster(stats: Stats, lastDay: number, t: TFunction, dictId?: str
       : articles > 0
       ? [{ value: formatNumber(articles), unit: t('yearReview.summary.articles', { count: articles }) }]
       : []),
-    { value: value.replace(/\.0$/, ''), unit },
+    // A few words without a finished chapter are no time to speak of.
+    ...(seconds >= 60 ? [{ value: value.replace(/\.0$/, ''), unit }] : []),
   ]
   const note = t('yearReview.summary.note')
   const most = dictId ? { label: t('yearReview.summary.most'), name: getDictionaryName(idDictionaryMap[dictId]) } : undefined

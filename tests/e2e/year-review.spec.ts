@@ -230,11 +230,11 @@ test('with fewer than seven days in the year there is nothing to look back on', 
   await expect(entry(page)).toBeVisible()
   await band(page).click()
   await expect(picture(page)).toHaveAttribute('alt', '分享图：7 天 2026 年里，有练习的日子')
-  // One chapter of a long dictionary is no picture, but the year sums up all the same.
+  // One chapter of a long dictionary is no picture, but the year sums up all the same. Less than a minute is not worth a word.
   await page.keyboard.press('End')
   for (let i = 0; i < 9; i++) await page.keyboard.press('ArrowRight')
   await expect(picture(page)).toHaveAttribute('data-style', 'year')
-  await expect(picture(page)).toHaveAttribute('alt', /^分享图：2026 7 天 1 个单词 \d+ 分钟/)
+  await expect(picture(page)).toHaveAttribute('alt', '分享图：2026 7 天 1 个单词')
 })
 
 test('for someone who only types sentences, they stand in for the words', async ({ page }) => {
