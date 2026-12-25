@@ -40,6 +40,40 @@ test('thanks with a picture, which supporters can open again', async ({ page }) 
   await expect(picture).toHaveAttribute('data-seed', seed ?? '')
 })
 
+test('each amount shows its own two codes', async ({ page }) => {
+  await page.goto('/')
+  await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  const dialog = page.getByRole('dialog')
+  const fileOf = async (name: string) =>
+    /([^/]+?)-[^-/]+\.(png|jpg)$/.exec((await dialog.getByAltText(name).getAttribute('src')) ?? '')?.[1]
+
+  const shown: string[] = []
+  for (const [amount, alipay, weChat] of [
+    ['6 元', 'a6', 'w6'],
+    ['12 元', 'a12', 'w12'],
+    ['36 元', 'a36', 'w36'],
+    ['50 元', 'a50', 'w50'],
+    ['66 元', 'a66', 'w66'],
+    ['随意', 'alipay', 'weChat'],
+  ]) {
+    await dialog.getByRole('radio', { name: amount, exact: true }).click()
+    expect([await fileOf('支付宝'), await fileOf('微信')], amount).toEqual([alipay, weChat])
+    for (const name of ['支付宝', '微信']) {
+      const image = dialog.getByAltText(name)
+      // The picture has arrived, and is no other one under the same name.
+      await expect.poll(() => image.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
+      shown.push(
+        await image.evaluate(async (img: HTMLImageElement) => {
+          const bytes = new Uint8Array(await (await fetch(img.src)).arrayBuffer())
+          const hash = await crypto.subtle.digest('SHA-256', bytes)
+          return Array.from(new Uint8Array(hash), (byte) => byte.toString(16)).join('')
+        }),
+      )
+    }
+  }
+  expect(new Set(shown).size).toBe(12)
+})
+
 test('saves every kind of picture', async ({ page }) => {
   // Six large pictures.
   test.slow()

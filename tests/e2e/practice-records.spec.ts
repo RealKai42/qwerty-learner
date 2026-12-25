@@ -145,3 +145,36 @@ test('many short pauses do not lose time', async ({ page }) => {
   }
   expect(await shownSeconds(page)).toBeGreaterThanOrEqual(4)
 })
+
+test('the speed is the number of finished words in a minute', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await typeWord(page, 'cancel')
+  await typeWord(page, 'remote')
+  await page.waitForTimeout(2500)
+  // The time stops.
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')))
+  await expect(page.getByText(/按任意键/)).toBeVisible()
+  const seconds = await shownSeconds(page)
+  expect(seconds).toBeGreaterThanOrEqual(2)
+  expect(seconds).toBeLessThan(8)
+  const speed = page.getByText('WPM', { exact: true }).locator('xpath=preceding-sibling::span')
+  await expect(speed).toHaveText(String(Math.round((2 / seconds) * 60)))
+})
+
+test('letters that are deleted and typed again leave one time for each letter', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('canx', { delay: 40 })
+  await page.keyboard.press('Backspace')
+  await page.keyboard.press('Backspace')
+  await page.keyboard.type('ncel', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('remote')
+  const [record] = await readTable(page, 'wordRecords')
+  expect(record.wrongCount).toBe(1)
+  // Six letters have five gaps.
+  expect(record.timing).toHaveLength(5)
+})
