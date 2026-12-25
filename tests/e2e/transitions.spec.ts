@@ -104,26 +104,28 @@ test('the mark of the sidebar slides to the next page, also from halfway, and th
     }
     const frame = () => new Promise(requestAnimationFrame)
     const open = (path: string) => document.querySelector<HTMLElement>(`nav a[href="${path}"]`)?.click()
-    const moves: { drawn: number; goal: number; start: number }[] = []
-    let drawn = top()
+    const moves: { from: number; goal: number; start: number }[] = []
+    let from = top()
     for (const path of ['/word-book', '/analysis', '/', '/word-book', '/']) {
       const goal = current()?.getBoundingClientRect().top ?? NaN
       open(path)
       await Promise.resolve()
-      moves.push({ drawn, goal, start: start() })
+      const move = { from, goal, start: start() }
+      moves.push(move)
+      from = move.start
       await frame()
-      drawn = top()
       await frame()
       await frame()
     }
     return moves
   })
   // The old mark goes on while the next page is drawn, for as long as the machine takes. So the slide of the new one
-  // begins between the place of the old one in its first frame and the place where that one was going, not at its own
-  // link. A later frame would be too strict: WebKit can give the place that is on the screen, not the one of right now.
-  for (const { drawn, goal, start } of moves) {
-    expect(start).toBeGreaterThan(Math.min(drawn, goal) - 1)
-    expect(start).toBeLessThan(Math.max(drawn, goal) + 1)
+  // begins somewhere on the way of the old one: not at its own link, and not where the old one began. There is no exact
+  // place to compare with, because WebKit can give the one that is on the screen, not the one of right now.
+  for (const { from, goal, start } of moves) {
+    expect(start).toBeGreaterThan(Math.min(from, goal) - 0.1)
+    expect(start).toBeLessThan(Math.max(from, goal) + 0.1)
+    if (from !== goal) expect(Math.abs(start - from)).toBeGreaterThan(0.1)
   }
   await expect(mark(page)).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => document.getAnimations().length)).toBe(0)
