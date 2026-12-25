@@ -90,6 +90,7 @@ test('a browser without records offers the way back, until the first word', asyn
   await hint.click()
   await expect(page.getByRole('heading', { name: '找回练习记录' })).toBeVisible()
   // A backup file from the settings is a way back too.
+  await expect(autoSaveDialog(page).getByText('从文件夹找回')).toBeVisible()
   await expect(autoSaveDialog(page).getByText('从备份文件找回')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(dialogTitle(page)).toBeHidden()

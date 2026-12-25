@@ -1008,9 +1008,11 @@
     "hint": "Practiced here before?",
     "hintLink": "Get your records back",
     "restoreTitle": "Get your records back",
-    "restoreIntro": "Did you have your records saved to a folder? Choose that folder, and they come back. Auto-save goes on from there.",
+    "restoreIntro": "Did you have your records saved to a folder, or did you save a backup file? You can get your records back from there.",
     "restoreIntroFile": "Choose a backup that you saved before, and your records come back.",
     "fromFile": "Restore from a backup file",
-    "fromFileDescription": "A backup (.gz file) that you saved in the settings. It is merged with the records here, and nothing is lost on either side."
+    "fromFileDescription": "A backup (.gz file) that you saved in the settings. It is merged with the records here, and nothing is lost on either side.",
+    "restoreLabel": "Restore from a folder",
+    "restoreDescription": "Choose the folder that you used for auto-save. If the picker opens inside it and it looks empty, just click \"Select Folder\"."
   }
 }

@@ -36,7 +36,7 @@ function Note({ message }: { message?: Message }) {
 }
 
 /** Keeps the records in a folder of the user, in a browser that can do that. */
-function FolderPanel() {
+function FolderPanel({ isRestoring }: { isRestoring: boolean }) {
   const { t, i18n } = useTranslation()
   const { status, folderName, savedAt, isSaving } = useAtomValue(folderStateAtom)
   const merge = useBackupMerge('folder')
@@ -127,7 +127,9 @@ function FolderPanel() {
         })
   const folder = folderName ?? ''
   const description = {
-    off: (
+    off: isRestoring ? (
+      t('autoSave.restoreDescription')
+    ) : (
       <>
         {t('autoSave.offDescription')}
         <span className="mt-1.5 block">{t('autoSave.howTo')}</span>
@@ -139,7 +141,7 @@ function FolderPanel() {
     failed: t('autoSave.failed'),
   }[status]
   const label = {
-    off: t('autoSave.label'),
+    off: t(isRestoring ? 'autoSave.restoreLabel' : 'autoSave.label'),
     on: t('autoSave.on', { folder }),
     paused: t('autoSave.paused', { folder }),
     missing: t('autoSave.missingTitle', { folder }),
@@ -265,7 +267,7 @@ export default function AutoSavePanel({ hasRestore = false }: { hasRestore?: boo
   }
   return (
     <>
-      <FolderPanel />
+      <FolderPanel isRestoring={hasRestore} />
       {hasRestore && <FileRestore />}
     </>
   )
