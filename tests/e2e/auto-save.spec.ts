@@ -8,14 +8,16 @@ import {
   finishChapter,
   meta,
   mistakes,
+  openMistakes,
   readFolder,
   seed,
   stubPicker,
+  typeMistakes,
   writeFile,
 } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
 import { START, closeData, merge, openData, readData, readStorage, rowsOf, undoButton, wordRecord, writeData } from './backup-helpers'
-import { type Page, expect, test } from './setup'
+import { type Page, expect, readWord, test } from './setup'
 
 /** Saving to a folder is in the browsers with the engine of Chrome only. */
 test.skip(({ browserName }) => browserName !== 'chromium')
@@ -701,10 +703,13 @@ test('of several files, the place and the settings of the newest one count', asy
 
 test('two tabs write one file with everything', async ({ page, context }) => {
   await connected(page)
+  // All tabs have the same practice. One that starts in a tab begins again in the others, so it starts before the typing.
+  await openMistakes(page)
+  const word = await readWord(page)
   const second = await context.newPage()
   await second.goto('/')
-  await expect(second.getByText('按任意键开始')).toBeVisible()
-  await Promise.all([finishChapter(page), finishChapter(second)])
+  await expect.poll(() => readWord(second)).toBe(word)
+  await Promise.all([typeMistakes(page), typeMistakes(second)])
   const total = (await readData(page)).wordRecords.length
   expect(total).toBe(254)
   await expect.poll(async () => (await backupsIn(page)).map(({ backup }) => wordsIn(backup))).toEqual([total])

@@ -768,9 +768,13 @@ test.describe('the way through the pages', () => {
     await expect(box(page)).toBeVisible()
     await openArticle(page)
     await type(page, FOX.slice(0, 1))
-    // A second Esc must not leave the list.
-    await page.keyboard.press('Escape')
-    await page.keyboard.press('Escape')
+    // The browser takes a moment to go back. A second Esc in that moment must not go back once more, and leave the list.
+    await page.evaluate(() => {
+      for (let i = 0; i < 2; i += 1) {
+        const init = { key: 'Escape', code: 'Escape', keyCode: 27, bubbles: true, cancelable: true }
+        ;(document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', init))
+      }
+    })
     await expect(box(page)).toBeVisible()
     await page.waitForTimeout(300)
     await expect(box(page)).toBeVisible()

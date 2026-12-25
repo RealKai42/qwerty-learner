@@ -120,11 +120,21 @@ export async function seed(page: Page, count: number, storage: Record<string, un
   await writeData(page, { wordRecords: [...rows, ...mistakes(['cancel', 'explosive'])] })
 }
 
-/** Practices the two mistakes to the end, which is a finished chapter. */
-export async function finishChapter(page: Page) {
+/** Opens the practice of the two mistakes. */
+export async function openMistakes(page: Page) {
   await page.goto('/error-book')
   await page.getByRole('button', { name: '开始练习' }).click()
   await expect.poll(() => readWord(page)).not.toBe('')
+}
+
+/** Practices the two mistakes to the end, which is a finished chapter. */
+export async function finishChapter(page: Page) {
+  await openMistakes(page)
+  await typeMistakes(page)
+}
+
+/** Types the two mistakes to the end. */
+export async function typeMistakes(page: Page) {
   await page.keyboard.press('Enter')
   await expect(page.getByText(/按任意键/)).toBeHidden()
   const first = await readWord(page)
