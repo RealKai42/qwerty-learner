@@ -1,8 +1,9 @@
+import DictationSoundSwitch from '../DictationSoundSwitch'
 import ToolPopover from '../ToolPopover'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
-import { activeDictationConfigAtom, hotkeyConfigAtom, wordDictationConfigAtom } from '@/store'
+import { activeDictationConfigAtom, hotkeyConfigAtom, pronunciationIsOpenAtom, wordDictationConfigAtom } from '@/store'
 import type { WordDictationType } from '@/typings'
 import { blurUnlessTabbed, withHotkey } from '@/utils/hotkeys'
 import { RadioGroup } from '@headlessui/react'
@@ -21,6 +22,7 @@ export default function WordDictationSwitcher() {
   const [wordDictationConfig, setIsOpen] = useAtom(activeDictationConfigAtom)
   const setWordDictationConfig = useSetAtom(wordDictationConfigAtom)
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleDictation
+  const isPronunciationOpen = useAtomValue(pronunciationIsOpenAtom)
   const { isOpen } = wordDictationConfig
   const label = withHotkey(t('dictation.toggle'), hotkey)
 
@@ -71,6 +73,11 @@ export default function WordDictationSwitcher() {
             </RadioGroup.Option>
           ))}
         </RadioGroup>
+        {isPronunciationOpen && (
+          <div className="mt-1 border-t border-gray-200 dark:border-gray-700">
+            <DictationSoundSwitch />
+          </div>
+        )}
       </ToolPopover>
     </div>
   )

@@ -68,6 +68,8 @@ export const pronunciationConfigAtom = atomForConfig('pronunciation', {
   type: 'us' as PronunciationType,
   name: '美音',
   isLoop: false,
+  /** Whether a hidden word is read aloud when it is its turn. The key and the button for it always work. */
+  isAutoPlayInDictation: true,
   isTransRead: false,
   transVolume: 1,
   rate: 1,

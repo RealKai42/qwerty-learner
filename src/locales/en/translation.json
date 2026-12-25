@@ -865,7 +865,10 @@
     "hideConsonant": "Hide consonants",
     "randomHide": "Hide at random",
     "toggle": "Dictation mode",
-    "mode": "Mode"
+    "mode": "Mode",
+    "autoPlay": "Read words aloud in dictation",
+    "autoPlayTip": "When off, press {{key}} to hear a word",
+    "autoPlayTipWithoutHotkey": "When off, click the speaker to hear a word"
   },
   "about": {
     "start": "Start practicing",

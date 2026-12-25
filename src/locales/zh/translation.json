@@ -865,7 +865,10 @@
     "hideConsonant": "隐藏辅音",
     "randomHide": "随机隐藏",
     "toggle": "默写模式",
-    "mode": "隐藏方式"
+    "mode": "隐藏方式",
+    "autoPlay": "默写时自动朗读",
+    "autoPlayTip": "关掉后，按 {{key}} 才朗读",
+    "autoPlayTipWithoutHotkey": "关掉后，点喇叭才朗读"
   },
   "about": {
     "start": "开始练习",
