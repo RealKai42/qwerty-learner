@@ -349,14 +349,14 @@ const ResultScreen = () => {
                     )}
                     <button
                       type="button"
-                      className={`ml-1 flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-white pl-2.5 pr-3 text-sm font-medium text-gray-800 shadow-sm transition-colors hover:text-amber-600 dark:bg-gray-100 dark:text-gray-900 dark:hover:text-amber-700 ${FOCUS_RING}`}
+                      className={`ml-1 flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-white pl-2.5 pr-3 text-sm font-medium text-gray-800 shadow-sm transition-colors hover:text-amber-600 dark:bg-amber-400/10 dark:text-amber-100 dark:shadow-none dark:ring-1 dark:ring-inset dark:ring-amber-300/40 dark:hover:bg-amber-400/20 dark:hover:text-amber-50 ${FOCUS_RING}`}
                       onClick={(e) => {
                         recordOpenInfoPanelAction('donate', 'resultScreen')
                         setDonationDialog({ source: 'resultScreen' })
                         e.currentTarget.blur()
                       }}
                     >
-                      <IconDonationHouse className={`h-[18px] w-[18px] text-amber-500 dark:text-amber-600 ${styles.shake}`} />
+                      <IconDonationHouse className={`h-[18px] w-[18px] text-amber-500 dark:text-amber-300 ${styles.shake}`} />
                       {t('footer.links.donate')}
                     </button>
                   </div>

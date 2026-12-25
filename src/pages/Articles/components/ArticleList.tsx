@@ -46,7 +46,7 @@ const MAX_OWN = 3
 
 const HEADING = 'text-[15px] font-semibold text-gray-900 dark:text-gray-100'
 const ROW =
-  'flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
+  '-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
 
 /** The article that the user opened, and how far down the window it was. It is there again on the way back. */
 let leftFrom: { id: string; top: number } | undefined
@@ -313,7 +313,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
         ref={scrollRef}
         data-scroll
         tabIndex={-1}
-        className="scroll-fade mt-1 min-h-0 w-full flex-1 overflow-y-auto outline-none"
+        className="scroll-fade -mx-2 mt-1 min-h-0 flex-1 overflow-y-auto px-2 outline-none"
         onKeyDown={onKeyDown}
       >
         <div ref={listRef} className="w-full max-w-2xl pb-10">

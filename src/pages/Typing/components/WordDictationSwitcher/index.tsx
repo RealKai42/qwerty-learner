@@ -46,33 +46,32 @@ export default function WordDictationSwitcher() {
           <span className={TOOL_LABEL}>{t('header.dictation')}</span>
         </button>
       </Tooltip>
-      {isOpen && (
-        <ToolPopover
-          label={t('dictation.mode')}
-          isOn
-          buttonClassName="!min-w-0 !w-5 !px-0 -ml-0.5"
-          button={<IconChevronDown className="h-3.5 w-3.5" />}
+      {/* Always there, so that the buttons beside it do not move when the dictation goes on. */}
+      <ToolPopover
+        label={t('dictation.mode')}
+        isOn={isOpen}
+        buttonClassName="!w-4 !min-w-0 !px-0"
+        button={<IconChevronDown className="h-3.5 w-3.5" />}
+      >
+        <RadioGroup
+          value={wordDictationConfig.type}
+          onChange={(type: WordDictationType) => setWordDictationConfig((old) => ({ ...old, type }))}
         >
-          <RadioGroup
-            value={wordDictationConfig.type}
-            onChange={(type: WordDictationType) => setWordDictationConfig((old) => ({ ...old, type }))}
-          >
-            <RadioGroup.Label className="block py-2 text-[13px] font-medium text-gray-500 dark:text-gray-400">
-              {t('dictation.mode')}
-            </RadioGroup.Label>
-            {DICTATION_TYPES.map((type) => (
-              <RadioGroup.Option
-                key={type}
-                value={type}
-                className="-mx-2 flex h-9 cursor-pointer items-center justify-between rounded-md px-2 text-[15px] text-gray-800 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
-              >
-                {t(`dictation.${type}`)}
-                <IconCheck className="hidden h-4 w-4 text-indigo-600 ui-checked:block dark:text-indigo-300" />
-              </RadioGroup.Option>
-            ))}
-          </RadioGroup>
-        </ToolPopover>
-      )}
+          <RadioGroup.Label className="block py-2 text-[13px] font-medium text-gray-500 dark:text-gray-400">
+            {t('dictation.mode')}
+          </RadioGroup.Label>
+          {DICTATION_TYPES.map((type) => (
+            <RadioGroup.Option
+              key={type}
+              value={type}
+              className="-mx-2 flex h-9 cursor-pointer items-center justify-between rounded-md px-2 text-[15px] text-gray-800 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
+            >
+              {t(`dictation.${type}`)}
+              <IconCheck className="hidden h-4 w-4 text-indigo-600 ui-checked:block dark:text-indigo-300" />
+            </RadioGroup.Option>
+          ))}
+        </RadioGroup>
+      </ToolPopover>
     </div>
   )
 }
