@@ -27,6 +27,8 @@ export type Word = {
   usphone: string
   ukphone: string
   notation?: string
+  /** Only in a dictionary of the user, whose chapters keep their words when others come or go. */
+  chapter?: number
 }
 
 export type WordExample = {

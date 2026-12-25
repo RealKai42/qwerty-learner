@@ -12,15 +12,19 @@ import { DialogTitle } from '@/components/ui/dialog'
 import { GHOST_BUTTON, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import { useCallback, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { Link } from 'react-router-dom'
 import useSWR from 'swr'
 import IconChevronLeft from '~icons/tabler/chevron-left'
 import IconChevronRight from '~icons/tabler/chevron-right'
+import IconPencil from '~icons/tabler/pencil'
 
 enum Tab {
   Chapters = 'chapters',
@@ -42,6 +46,7 @@ type DictDetailProps = {
 
 export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps) {
   const { t } = useTranslation()
+  const nextPageState = useNextPageState()
   const { place, isAtEnd, isPracticed, isLoading: isPlaceLoading } = useDictPlace(dict)
   const openChapter = useOpenChapter()
   const [curTab, setCurTab] = useState<Tab>(Tab.Chapters)
@@ -113,6 +118,12 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
           </div>
         )}
       </div>
+      {isCustomDictId(dict.id) && (
+        <Link to={`/own-dict?id=${dict.id}`} state={nextPageState} className={`absolute right-14 top-3.5 ${GHOST_BUTTON}`}>
+          <IconPencil className="-ml-0.5 mr-1.5 h-4 w-4" aria-hidden />
+          {t('gallery.edit')}
+        </Link>
+      )}
       <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">
         {[getOwnDescription(dict), t('gallery.words', { words: dict.length, chapters: dict.chapterCount })].filter(Boolean).join(' · ')}
       </p>

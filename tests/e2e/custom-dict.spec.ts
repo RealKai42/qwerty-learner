@@ -1,115 +1,19 @@
+import { chooseBackup, closeData, merge, mergeButton, openData, openDevice, readData, saveBackup, undoButton } from './backup-helpers'
 import {
-  type BackupFile,
-  chooseBackup,
-  closeData,
-  merge,
-  mergeButton,
-  openData,
-  openDevice,
-  readData,
-  saveBackup,
-  undoButton,
-} from './backup-helpers'
+  ID,
+  NAMES,
+  type OwnBackup,
+  type Row,
+  choose,
+  currentDict,
+  dict,
+  readDicts,
+  readIndex,
+  wordId,
+  words,
+  writeDicts,
+} from './custom-dict-helpers'
 import { type Page, expect, readWord, test } from './setup'
-
-type Row = Record<string, unknown>
-type Dicts = { dicts: Row[]; words: Row[] }
-type OwnBackup = BackupFile & { customDicts?: Dicts }
-
-const ID = 'my-0a1b2c3d4e5f'
-const wordId = (index: number) => `${ID}:${index.toString(36)}`
-const dict = (more: Row = {}): Row => ({
-  id: ID,
-  name: '医学词汇',
-  description: '',
-  language: 'en',
-  languageCategory: 'en',
-  chapterNames: { 0: 'Unit 1', 1: 'Unit 2' },
-  createdAt: 1000,
-  updatedAt: 1000,
-  ...more,
-})
-const NAMES = ['edema', 'biopsy', 'suture', 'sepsis', 'triage']
-/** Three words in chapter 1, two in chapter 2. */
-const words = (): Row[] =>
-  NAMES.map((name, index) => ({
-    id: wordId(index),
-    dict: ID,
-    name,
-    trans: [`释义 ${name}`],
-    usphone: '',
-    ukphone: '',
-    chapter: index < 3 ? 0 : 1,
-    order: index,
-    updatedAt: 1000,
-  }))
-
-/** What the database of the dictionaries holds, in the order of the ids. */
-async function readDicts(page: Page): Promise<Dicts> {
-  return page.evaluate(
-    () =>
-      new Promise<Dicts>((resolve, reject) => {
-        const open = indexedDB.open('CustomDictDB')
-        open.onerror = () => reject(open.error)
-        open.onsuccess = () => {
-          const transaction = open.result.transaction(['dicts', 'words'])
-          const dicts = transaction.objectStore('dicts').getAll()
-          const words = transaction.objectStore('words').getAll()
-          transaction.oncomplete = () => {
-            open.result.close()
-            resolve({ dicts: dicts.result, words: words.result })
-          }
-        }
-      }),
-  )
-}
-
-/** Puts rows into the database as the pages for editing will, and opens the site again, which reads them. */
-async function writeDicts(page: Page, { dicts, words }: Dicts) {
-  if (page.url() === 'about:blank') {
-    await page.goto('/')
-    await expect(page.getByText('按任意键开始')).toBeVisible()
-  }
-  // The site makes the database when it opens.
-  await expect.poll(() => page.evaluate(async () => (await indexedDB.databases()).map(({ name }) => name))).toContain('CustomDictDB')
-  await page.evaluate(
-    ({ dicts, words }) =>
-      new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('CustomDictDB')
-        open.onerror = () => reject(open.error)
-        open.onsuccess = () => {
-          const transaction = open.result.transaction(['dicts', 'words'], 'readwrite')
-          dicts.forEach((row) => transaction.objectStore('dicts').put(row))
-          words.forEach((row) => transaction.objectStore('words').put(row))
-          transaction.oncomplete = () => {
-            open.result.close()
-            resolve()
-          }
-          transaction.onabort = () => reject(transaction.error)
-        }
-      }),
-    { dicts, words },
-  )
-  await page.reload()
-  await expect(page.getByText(/按任意键(开始|继续)/)).toBeVisible()
-  await expect.poll(() => page.evaluate(() => localStorage.getItem('customDictIndex'))).toContain(String(dicts[0]?.id ?? '['))
-}
-
-/** Opens the dictionary at a chapter, as choosing it in the gallery does. The fixture sets CET-4 on every load, so this comes after it. */
-async function choose(page: Page, chapter = 0) {
-  await page.addInitScript(
-    ([id, chapter]) => {
-      localStorage.setItem('currentDict', JSON.stringify(id))
-      localStorage.setItem('currentChapter', String(chapter))
-    },
-    [ID, chapter] as const,
-  )
-  await page.reload()
-  await expect(page.getByText('按任意键开始')).toBeVisible()
-}
-
-const readIndex = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('customDictIndex') ?? '[]') as Row[])
-const currentDict = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('currentDict') ?? 'null'))
 
 async function save(page: Page): Promise<OwnBackup> {
   await openData(page)
@@ -282,10 +186,19 @@ test.describe('the backup with a dictionary of the user', () => {
     await other.context().close()
   })
 
+  test('a word without its dictionary does not keep the rest from being restored', async ({ page, browser }) => {
+    await writeDicts(page, { dicts: [dict()], words: words() })
+    const backup = await save(page)
+    backup.customDicts?.words.push({ ...words()[0], id: 'my-000000000000:0', dict: 'my-000000000000' })
+    const other = await openDevice(browser)
+    await mergeIn(other, backup)
+    expect((await readDicts(other)).words).toHaveLength(5)
+    await other.context().close()
+  })
+
   const broken: [string, (dicts: Dicts) => void][] = [
     ['a word without a name', ({ words }) => (words[0].name = '')],
     ['the id of a dictionary of the site', ({ dicts }) => (dicts[0].id = 'cet4')],
-    ['a word of a dictionary that is not in it', ({ words }) => (words[0].dict = 'my-000000000000')],
     ['words that are not a list', (dicts) => ((dicts as Row).words = {})],
     ['the same word twice', ({ words }) => words.push(words[0])],
     ['a time that is not a number', ({ words }) => (words[0].updatedAt = 'now')],
@@ -306,4 +219,85 @@ test.describe('the backup with a dictionary of the user', () => {
       await other.context().close()
     })
   }
+})
+
+test('the open chapter keeps its words when a merge takes one out of the chapter before', async ({ page }) => {
+  await writeDicts(page, { dicts: [dict()], words: words() })
+  // A browser without records takes the place of the backup.
+  await choose(page, 1)
+  const backup = await save(page)
+  const row = backup.customDicts?.words.find(({ name }) => name === 'biopsy') as Row
+  Object.assign(row, { deleted: true, updatedAt: 2000 })
+
+  await mergeIn(page, backup)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  for (const name of ['sepsis', 'triage']) {
+    await expect.poll(() => readWord(page)).toBe(name)
+    await page.keyboard.type(name, { delay: 30 })
+  }
+  await expect.poll(async () => (await readData(page)).chapterRecords).toMatchObject([{ dict: ID, chapter: 1, wordNumber: 2 }])
+})
+
+test('an open practice page in another tab leaves a new dictionary in use', async ({ page, context }) => {
+  // The practice of the site, without the fixture that sets CET-4 on every load.
+  const other = await context.newPage()
+  await other.goto('/')
+  await expect(other.getByText('按任意键开始')).toBeVisible()
+
+  await page.goto('/import-dict')
+  await page.getByRole('textbox', { name: '单词表' }).fill('edema 水肿\nbiopsy 活检')
+  await page.getByRole('button', { name: '下一步' }).click()
+  await page.getByRole('textbox', { name: '词库名称' }).fill('医学词汇')
+  await page.getByRole('button', { name: /^保存 2 个词/ }).click()
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  // Longer than the values take to go from tab to tab and back.
+  await page.waitForTimeout(2500)
+  expect(await currentDict(page)).toMatch(/^my-/)
+  await expect(page.getByRole('link', { name: '医学词汇' })).toBeVisible()
+  await expect(other.getByRole('link', { name: '医学词汇' })).toBeVisible()
+  await page.bringToFront()
+  await page.keyboard.press('Enter')
+  await expect.poll(() => readWord(page)).toBe('edema')
+})
+
+test('without room in localStorage, the dictionary in use is found in the database', async ({ page }) => {
+  await writeDicts(page, { dicts: [dict()], words: words() })
+  await page.addInitScript((id) => {
+    localStorage.removeItem('customDictIndex')
+    localStorage.setItem('currentDict', JSON.stringify(id))
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (key: string, value: string) {
+      if (key === 'customDictIndex') throw new DOMException('Full', 'QuotaExceededError')
+      setItem.call(this, key, value)
+    }
+  }, ID)
+  await page.reload()
+  await expect(page.getByRole('link', { name: '医学词汇' })).toBeVisible()
+  await page.waitForTimeout(500)
+  expect(await currentDict(page)).toBe(ID)
+  await page.locator('a[href="/gallery"]').first().click()
+  await page.getByRole('radio', { name: '我的词库' }).click()
+  await expect(page.getByRole('button', { name: /^医学词汇/ })).toBeVisible()
+})
+
+test('a merge that is taken back while its dictionary is in use goes back to one of the site', async ({ browser }) => {
+  const source = await openDevice(browser)
+  await writeDicts(source, { dicts: [dict()], words: words() })
+  await source.evaluate((id) => localStorage.setItem('currentDict', JSON.stringify(id)), ID)
+  await source.reload()
+  const backup = await save(source)
+  await source.context().close()
+
+  const other = await openDevice(browser)
+  await openData(other)
+  await merge(other, backup)
+  await closeData(other)
+  await expect(other.getByRole('link', { name: '医学词汇' })).toBeVisible()
+  await openData(other)
+  await undoButton(other).click()
+  await closeData(other)
+  await expect(other.getByRole('link', { name: 'CET-4' })).toBeVisible()
+  await expect.poll(() => currentDict(other)).toBe('cet4')
+  await other.context().close()
 })

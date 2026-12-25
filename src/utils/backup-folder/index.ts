@@ -315,7 +315,10 @@ async function save() {
 
     setState({ isSaving: true })
     const start = Date.now()
-    const extras = JSON.stringify(await readBackupExtras()).slice(1, -1)
+    const { customDicts, ...others } = await readBackupExtras()
+    // They were there a moment ago. A file without them must not count as one that has them.
+    if (customDicts.dicts.length < Object.keys(dictRows).length) throw new Error('The dictionaries of the user could not be read')
+    const extras = JSON.stringify({ ...others, customDicts }).slice(1, -1)
     const spareId = createFileId()
     // Days with practice since the earlier versions moved on. A new file starts without them.
     const now = Date.now()

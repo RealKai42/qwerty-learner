@@ -13,6 +13,7 @@ import {
   GalleryPage,
   ImportDictPage,
   KnownWordsPage,
+  OwnDictPage,
   SentencePage,
   WordBookPage,
 } from './pages'
@@ -87,6 +88,8 @@ function Root() {
                   <Route element={<PageShellRoute />}>
                     <Route path="/gallery" element={<GalleryPage />} />
                     <Route path="/import-dict" element={<ImportDictPage />} />
+                    {/* With the id behind the question mark: the files are found relative to the address. */}
+                    <Route path="/own-dict" element={<OwnDictPage />} />
                     <Route path="/analysis" element={<AnalysisPage />} />
                     <Route path="/error-book" element={<ErrorBookPage />} />
                     <Route path="/word-book" element={<WordBookPage />} />

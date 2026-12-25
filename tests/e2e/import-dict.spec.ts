@@ -161,7 +161,7 @@ test('rows that cannot be practiced are pointed out and left out', async ({ page
 
   await page.getByRole('button', { name: '保存 2 个词，开始练习' }).click()
   await expect(page.getByText('按任意键开始')).toBeVisible()
-  expect(await readSaved(page)).toEqual(['0: abandon => 放弃', '0: ability => 能力'])
+  expect(await readSaved(page)).toEqual(['0: abandon => 放弃', '0: ability => 能力；才能'])
 })
 
 test('the groups of the user become chapters with their names', async ({ page }) => {

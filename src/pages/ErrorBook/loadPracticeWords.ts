@@ -1,4 +1,5 @@
 import type { groupedWordRecords } from './type'
+import { toLookupUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import { wordListFetcher } from '@/utils/wordListFetcher'
@@ -12,7 +13,7 @@ export async function loadPracticeWords(groups: Pick<groupedWordRecords, 'word' 
   const wordsByUrl = new Map(
     await Promise.all(
       Array.from(urls, async (url) => {
-        const words = await wordListFetcher(url)
+        const words = await wordListFetcher(toLookupUrl(url))
         // Reversed, so that the first of two words with one name stays, as in the list.
         return [url, new Map(words.reverse().map((word) => [word.name, word]))] as const
       }),

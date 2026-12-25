@@ -18,11 +18,13 @@ import PracticeSidebar from '@/components/PracticeSidebar'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
+import { idDictionaryMap } from '@/resources/dictionary'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, infoPanelStateAtom, isReviewModeAtom, randomConfigAtom } from '@/store'
 import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
@@ -62,8 +64,22 @@ const App: React.FC = () => {
   // 在组件挂载和currentDictId改变时，检查当前字典是否存在，如果不存在，则将其重置为默认值
   useEffect(() => {
     // currentDictInfoAtom 找不到词典时会返回 cet4，此时两个 id 不一致
-    if (currentDictInfoId !== currentDictId) {
-      openChapter({ dictId: 'cet4', chapter: 0, progress: null, ...getSavedPlace('cet4') })
+    if (currentDictInfoId === currentDictId) return
+    const reset = () => openChapter({ dictId: 'cet4', chapter: 0, progress: null, ...getSavedPlace('cet4') })
+    if (!isCustomDictId(currentDictId)) {
+      reset()
+      return
+    }
+    // A dictionary of the user that this tab does not know yet, or that did not fit into localStorage.
+    let isCancelled = false
+    import('@/utils/db/custom-dicts')
+      .then(({ refreshIndex }) => refreshIndex())
+      .catch(() => undefined)
+      .then(() => {
+        if (!isCancelled && !(currentDictId in idDictionaryMap)) reset()
+      })
+    return () => {
+      isCancelled = true
     }
   }, [currentDictId, currentDictInfoId, getSavedPlace, openChapter])
 

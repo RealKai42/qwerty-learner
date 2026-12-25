@@ -471,7 +471,12 @@
     "myTab": "我的词库",
     "import": "导入词库",
     "myEmptyTitle": "把自己的单词表变成词库",
-    "myEmptyDetail": "课堂笔记、老师发的表格、自己攒的生词，都可以导入进来，和站内的词库一样练习、默写、记错题。词库只存在你的浏览器里，会跟着练习记录一起备份。"
+    "myEmptyDetail": "课堂笔记、老师发的表格、自己攒的生词，都可以导入进来，和站内的词库一样练习、默写、记错题。词库只存在你的浏览器里，会跟着练习记录一起备份。",
+    "edit": "编辑",
+    "deletedDicts": "已删除的词库（{{total}}）",
+    "restore": "恢复",
+    "restoreName": "恢复 {{name}}",
+    "noWordsLeft": "没有词了"
   },
   "language": {
     "en": "英语",
@@ -1266,5 +1271,32 @@
       "save_one": "保存 {{count}} 个词，开始练习",
       "save_other": "保存 {{count}} 个词，开始练习"
     }
+  },
+  "ownDict": {
+    "title": "编辑词库",
+    "missing": "没有找到这本词库",
+    "missingDetail": "它可能已经删除，可以在词库页的「我的词库」里恢复。",
+    "search": "在这本词库里找",
+    "words": "单词",
+    "noResults": "没有找到。",
+    "toGallery": "去词库页",
+    "savedAtOnce": "改动会自动保存",
+    "saveFailed": "没能保存，请再试一次。",
+    "lastWord": "这是最后一个词。不想要这本词库的话，请用「删除词库」。",
+    "removed": "已删除 {{word}}",
+    "remove": "删除 {{word}}",
+    "removeTitle": "删除这个词",
+    "wordOf": "单词 {{word}}",
+    "notSaved": "没有保存：{{reason}}",
+    "add": "添加",
+    "newWord": "新单词",
+    "newMeaning": "释义，不填会自动补上",
+    "full": "一本词库最多 {{max}} 个词。",
+    "phonetic": "音标",
+    "delete": "删除词库",
+    "deleteQuestion": "删除「{{name}}」？练习记录会保留，之后可以恢复。",
+    "deleteConfirm": "删除",
+    "keep": "不删",
+    "duplicate": "这本词库里已经有了"
   }
 }

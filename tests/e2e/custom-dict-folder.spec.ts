@@ -1,6 +1,6 @@
 import { FOLDER, autoSaveDialog, backupsIn, clearBrowser, meta, seed, stubPicker } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
-import { closeData, merge, openData, undoButton } from './backup-helpers'
+import { closeData, merge, openData, saveBackup, undoButton } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 /** Saving to a folder is in the browsers with the engine of Chrome only. */
@@ -225,5 +225,66 @@ test('a correction that is still being written when a save begins reaches the fi
   await expect.poll(() => page.evaluate(() => (window as unknown as { isWritten?: boolean }).isWritten)).toBe(true)
   await leave(page)
   await expect.poll(async () => (await ownIn(page))?.words.map(({ trans }) => trans).flat(), { timeout: 10_000 }).toContain('新的释义')
+  expect(await backupsIn(page)).toHaveLength(1)
+})
+
+/** The browser can't open the database of the dictionaries, as after a failed write of its files. */
+const breakDictionaries = (page: Page) =>
+  page.addInitScript(() => {
+    const open = indexedDB.open.bind(indexedDB)
+    indexedDB.open = (name: string, version?: number) => {
+      if (name === 'CustomDictDB') throw new DOMException('Broken', 'UnknownError')
+      return open(name, version)
+    }
+  })
+
+test('someone without dictionaries is saved as always when their database can not be opened', async ({ page }) => {
+  await connected(page)
+  await breakDictionaries(page)
+  await page.evaluate(() => localStorage.setItem('fontsize', JSON.stringify({ foreignFont: 60, translateFont: 24 })))
+  await page.reload()
+  const font = async () => ((await backupsIn(page))[0]?.backup as { settings?: { fontsize?: unknown } })?.settings
+  await expect.poll(async () => JSON.stringify(await font()), { timeout: 20_000 }).toContain('60')
+  expect((await meta(page))?.failures ?? 0).toBe(0)
+  expect(await backupsIn(page)).toHaveLength(1)
+
+  await openData(page)
+  const backup = (await saveBackup(page)) as OwnBackup
+  expect(backup.customDicts).toEqual({ dicts: [], words: [] })
+  expect(backup.data.data.find(({ tableName }) => tableName === 'wordRecords')?.rows).toHaveLength(250)
+})
+
+test('a meaning that is still being saved when the folder is written reaches the file', async ({ page }) => {
+  // Holds the next write of the site to the words until the test lets it go.
+  await page.addInitScript(() => {
+    const hold = window as unknown as { isHeld?: boolean; isWaiting?: boolean }
+    const put = IDBObjectStore.prototype.put
+    IDBObjectStore.prototype.put = function (...args: Parameters<typeof put>) {
+      const request = put.apply(this, args)
+      if (this.name === 'words' && hold.isHeld) {
+        hold.isWaiting = true
+        // A transaction stays open for as long as it is asked for something.
+        const wait = () => {
+          if (hold.isHeld) this.count().onsuccess = wait
+        }
+        wait()
+      }
+      return request
+    }
+  })
+  await connected(page)
+  await importList(page, '医学词汇', 'edema 水肿\nbiopsy 活检')
+  await expect.poll(() => namesIn(page), { timeout: 10_000 }).toHaveLength(2)
+  await page.locator('a[href="/gallery"]').first().click()
+  await page.getByRole('button', { name: /医学词汇/ }).click()
+  await page.getByRole('link', { name: '编辑' }).click()
+
+  await page.evaluate(() => ((window as unknown as { isHeld?: boolean }).isHeld = true))
+  await page.getByRole('textbox', { name: 'edema 的释义' }).fill('浮肿')
+  await expect.poll(() => page.evaluate(() => (window as unknown as { isWaiting?: boolean }).isWaiting)).toBe(true)
+  await leave(page)
+  await page.waitForTimeout(1000)
+  await page.evaluate(() => ((window as unknown as { isHeld?: boolean }).isHeld = false))
+  await expect.poll(async () => (await ownIn(page))?.words.map(({ trans }) => trans).flat(), { timeout: 10_000 }).toContain('浮肿')
   expect(await backupsIn(page)).toHaveLength(1)
 })

@@ -1,10 +1,11 @@
+import { toLookupUrl } from '@/resources/customDictionaryIndex'
 import type { Dictionary, Word } from '@/typings'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import { useMemo } from 'react'
 import useSWR from 'swr'
 
 export default function useGetWord(name: string, dict: Dictionary) {
-  const { data: wordList, error, isLoading } = useSWR(dict?.url, wordListFetcher)
+  const { data: wordList, error, isLoading } = useSWR(dict && toLookupUrl(dict.url), wordListFetcher)
 
   const word: Word | undefined = useMemo(() => {
     if (!wordList) return undefined

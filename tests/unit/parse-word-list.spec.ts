@@ -138,10 +138,44 @@ test('headings part the words into groups', () => {
   expect(list.titles).toEqual(['Day01', 'Day 2 动物', '第三课', 'Unit 4'])
 })
 
-test('a word that comes twice is kept once, with the first meaning that was given', () => {
-  const list = parseWordList('abandon 放弃\nAbandon 抛弃\nability\nability 能力')
-  expect(list.rows.map(({ name, trans }) => `${name} => ${trans}`)).toEqual(['abandon => 放弃', 'ability => 能力'])
-  expect(list.merged).toBe(2)
+test('a word that comes twice is kept once, with all of its meanings', () => {
+  const list = parseWordList('bank 银行\nbank 河岸\nbank 银行\nPolish 波兰的\npolish 擦亮\nability\nability 能力')
+  expect(list.rows.map(({ name, trans }) => `${name} => ${trans}`)).toEqual([
+    'bank => 银行；河岸',
+    'Polish => 波兰的；擦亮',
+    'ability => 能力',
+  ])
+  expect(list.merged).toBe(4)
+})
+
+test('only the first row can be the head of the table', () => {
+  expect(read('abandon\t放弃\nword\t单词\nEnglish\t英语')).toEqual(['abandon => 放弃', 'word => 单词', 'English => 英语'])
+  expect(read('单词,释义\nabandon,放弃\nterm,术语')).toEqual(['abandon => 放弃', 'term => 术语'])
+  // Below the heading of a group, and again in every group.
+  expect(read('# Unit 1\n| word | 释义 |\n|---|---|\n| cat | 猫 |\n# Unit 2\n| word | 释义 |\n|---|---|\n| dog | 狗 |')).toEqual([
+    'cat => 猫',
+    'dog => 狗',
+  ])
+})
+
+test('a cell with several lines stays one cell', () => {
+  expect(read('单词,释义\r\nabandon,"v. 放弃\r\nn. 放纵"\r\nability,能力')).toEqual(['abandon => v. 放弃；n. 放纵', 'ability => 能力'])
+  expect(read('abandon\t"v. 放弃\nn. ""放纵"""\nability\t能力')).toEqual(['abandon => v. 放弃；n. "放纵"', 'ability => 能力'])
+  // A quote that is never closed takes nothing with it.
+  expect(read('abandon\t"放弃\nability\t能力\n')).toHaveLength(2)
+})
+
+test('the line ends of an old Mac', () => {
+  expect(read('abandon,放弃\rability,能力')).toEqual(['abandon => 放弃', 'ability => 能力'])
+})
+
+test('hyphens and accents that look the same are typed the same', () => {
+  expect(read('well\u2013known\t著名的\nmother\u2010in\u2011law\t婆婆\ncafe\u0301\t咖啡馆\nco\u00adoperate\t合作')).toEqual([
+    'well-known => 著名的',
+    'mother-in-law => 婆婆',
+    'café => 咖啡馆',
+    'cooperate => 合作',
+  ])
 })
 
 test('nothing in, nothing out', () => {

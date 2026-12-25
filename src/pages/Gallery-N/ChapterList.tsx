@@ -35,17 +35,22 @@ export default function ChapterList({ dictionary, current, progress, className =
         const isCurrent = current === index
         const count = practiceCounts?.get(index)
         const name = getChapterName(dictionary, index)
-        const status =
-          progress?.chapter === index
-            ? t('gallery.inProgress', { word: progress.index + 1 })
-            : count
-            ? t('gallery.practiced', { times: count })
-            : undefined
+        // The user has taken out all words of this chapter. The others keep their numbers.
+        const section = dictionary.sections?.[index]
+        const isEmpty = !!section && section.start === section.end
+        const status = isEmpty
+          ? t('gallery.noWordsLeft')
+          : progress?.chapter === index
+          ? t('gallery.inProgress', { word: progress.index + 1 })
+          : count
+          ? t('gallery.practiced', { times: count })
+          : undefined
         return (
           <button
             key={index}
             type="button"
             aria-current={isCurrent}
+            disabled={isEmpty}
             className={`flex h-11 items-center justify-between gap-2 rounded-lg border px-3 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
               isCurrent
                 ? 'border-indigo-300 bg-indigo-50 dark:border-indigo-500/60 dark:bg-indigo-500/20'

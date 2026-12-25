@@ -471,7 +471,12 @@
     "myTab": "My dictionaries",
     "import": "Import a dictionary",
     "myEmptyTitle": "Turn your own word list into a dictionary",
-    "myEmptyDetail": "Class notes, a spreadsheet from your teacher or words you have collected: import them and practice them like any dictionary of the site. They stay in your browser and are part of your backup."
+    "myEmptyDetail": "Class notes, a spreadsheet from your teacher or words you have collected: import them and practice them like any dictionary of the site. They stay in your browser and are part of your backup.",
+    "edit": "Edit",
+    "deletedDicts": "Deleted dictionaries ({{total}})",
+    "restore": "Restore",
+    "restoreName": "Restore {{name}}",
+    "noWordsLeft": "No words left"
   },
   "language": {
     "en": "English",
@@ -1266,5 +1271,32 @@
       "saveFailed": "Could not save. Please try again.",
       "tooMany": "A dictionary holds up to {{max}} words; this one has {{count}}. Please split it."
     }
+  },
+  "ownDict": {
+    "title": "Edit dictionary",
+    "missing": "This dictionary was not found",
+    "missingDetail": "It may have been deleted. You can restore it under \"My dictionaries\".",
+    "search": "Search this dictionary",
+    "words": "Words",
+    "noResults": "Nothing found.",
+    "toGallery": "Go to dictionaries",
+    "savedAtOnce": "Changes are saved automatically",
+    "saveFailed": "Could not save. Please try again.",
+    "lastWord": "This is the last word. To get rid of the dictionary, delete the dictionary.",
+    "removed": "Removed {{word}}",
+    "remove": "Remove {{word}}",
+    "removeTitle": "Remove this word",
+    "wordOf": "Word {{word}}",
+    "notSaved": "Not saved: {{reason}}",
+    "add": "Add",
+    "newWord": "New word",
+    "newMeaning": "Meaning, filled in when empty",
+    "full": "A dictionary holds up to {{max}} words.",
+    "phonetic": "Phonetic",
+    "delete": "Delete dictionary",
+    "deleteQuestion": "Delete \"{{name}}\"? Your records stay, and you can restore it later.",
+    "deleteConfirm": "Delete",
+    "keep": "Keep",
+    "duplicate": "already in this dictionary"
   }
 }

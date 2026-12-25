@@ -32,6 +32,28 @@ const toHalfWidth = (text: string) =>
     .replace(/[\uff01-\uff5e]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
     .replace(/[\u3000\u00a0]/g, ' ')
     .replace(/[\u2018\u2019]/g, "'")
+/**
+ * The word as the keyboard types it: one kind of hyphen, and é as one letter. Word processors put in others, which
+ * look the same.
+ */
+export const normalizeName = (name: string) =>
+  name
+    .normalize('NFC')
+    .replace(/\u00ad/g, '')
+    .replace(/([A-Za-z])[\u2010-\u2015\u2212](?=[A-Za-z])/g, '$1-')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+/** Excel puts quotes around a cell with several lines. The lines become one, so that they stay in their cell. */
+const joinCellLines = (text: string) =>
+  text.replace(/(^|[\t,])"((?:[^"]|""){1,2000})"(?=[\t,\r\n]|$)/gm, (cell, before: string, inner: string, offset: number) => {
+    if (!/[\r\n]/.test(inner)) return cell
+    const joined = inner.trim().replace(/\s*[\r\n]+\s*/g, '；')
+    const end = offset + cell.length
+    // Between tabs the quotes are no part of the text.
+    return before === '\t' || text[end] === '\t' ? before + joined.replace(/""/g, '"') : `${before}"${joined}"`
+  })
+
 const clean = (text: string) => text.replace(/[\u00a0\u3000\u200b\ufeff]/g, ' ').trim()
 
 /** The cells of a line of a CSV file, which may have quotes around them. */
@@ -58,7 +80,11 @@ function csvCells(line: string, separator: string): string[] {
 }
 
 /** The character between the columns, when most lines have one. */
-function findSeparator(lines: string[]): string {
+function findSeparator(allLines: string[]): string {
+  // The head of a table is in Chinese also where the words are not. In a short list that would count too much.
+  const isHead = (line: string) =>
+    /[\t|,，]/.test(line) && line.split(/[\t|,，]/).every((cell) => !clean(cell) || HEADER_CELL.test(clean(cell)))
+  const lines = allLines.length > 1 && isHead(allLines[0]) ? allLines.slice(1) : allLines
   if (lines.length === 0) return ''
   const most = lines.length * 0.8
   for (const separator of ['\t', '|']) {
@@ -145,7 +171,7 @@ function fromLine(raw: string): Found {
 
 /**
  * Reads words out of what users have: columns copied from Excel, a CSV file, the answer of an AI, or notes with a
- * word and its meaning on each line. A word that is repeated is kept once.
+ * word and its meaning on each line. A word that is repeated is kept once, with all of its meanings.
  */
 export function parseWordList(text: string): ParsedList {
   const rows: ParsedRow[] = []
@@ -153,9 +179,11 @@ export function parseWordList(text: string): ParsedList {
   const titles: string[] = []
   let merged = 0
   let title = ''
-  const lines = text
-    .replace(/^\ufeff/, '')
-    .split(/\r?\n/)
+  // The first row with cells can be the head of the table. An AI repeats it above every group.
+  let head: string | undefined
+  let isFirst = true
+  const lines = joinCellLines(text.replace(/^\ufeff/, ''))
+    .split(/\r\n|\r|\n|\u2028/)
     .map((line) => line.replace(/[\u200b\ufeff]/g, ''))
     // What an AI wraps its answer in, and the rule below the head of a table in Markdown.
     .filter((line) => !/^\s*```/.test(line) && !/^\s*\|?\s*:?-{3,}/.test(line))
@@ -180,18 +208,23 @@ export function parseWordList(text: string): ParsedList {
       if (isComma && cells.length > 2 && !/^"/.test(afterFirst.trim()) && !cells.slice(1).some((cell) => PHONETIC.test(cell))) {
         cells = [clean(line.slice(0, line.indexOf(separator))), clean(afterFirst)]
       }
-      // The head of the table.
-      if (cells.filter(Boolean).every((cell) => HEADER_CELL.test(cell))) continue
+      if (isFirst && cells.filter(Boolean).every((cell) => HEADER_CELL.test(cell))) head = line
     }
+    isFirst = false
+    if (line === head) continue
     // Only words, with commas between them.
     const parts = !cells && !HAN.test(line) && /[,，;；]/.test(line) ? line.split(/[,，;；]/).filter((part) => clean(part)) : [line]
     for (const part of parts) {
       const found = cells ? fromCells(cells) : fromLine(part)
+      found.name = normalizeName(found.name)
       const key = found.name.toLowerCase()
       const first = key ? seen.get(key) : undefined
       if (first !== undefined) {
         merged++
-        if (!rows[first].trans && found.trans) rows[first].trans = found.trans
+        const { trans } = rows[first]
+        if (!trans) rows[first].trans = found.trans
+        // "bank 银行" and "bank 河岸" are one word with two meanings.
+        else if (found.trans && !trans.split('；').includes(found.trans)) rows[first].trans = `${trans}；${found.trans}`
         continue
       }
       if (key) seen.set(key, rows.length)

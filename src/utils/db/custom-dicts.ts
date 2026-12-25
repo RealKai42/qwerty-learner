@@ -1,3 +1,4 @@
+import { isCorrection } from './correction'
 import { createId } from './createId'
 import type { CustomDictBackup, CustomDictPreview, ICustomDict, ICustomWord } from './custom-dict-db'
 import {
@@ -10,11 +11,14 @@ import {
 } from './custom-dict-db'
 import { CHAPTER_LENGTH } from '@/constants'
 import type { CustomDictEntry } from '@/resources/customDictionaryIndex'
-import { CUSTOM_URL, INDEX_KEY, readIndex, register } from '@/resources/customDictionaryIndex'
+import { CUSTOM_URL, INDEX_KEY, readIndex, register, toLookupUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { customDictsVersionAtom } from '@/store/customDictsAtom'
 import type { Word } from '@/typings'
 import { noteRemainingDicts } from '@/utils/backup-folder/removed'
+import { resetSchedule } from '@/utils/review'
 import { safeStorage } from '@/utils/safeStorage'
+import { getDefaultStore } from 'jotai'
 import { mutate } from 'swr'
 
 export { getCustomDictsVersion, subscribeToCustomDicts } from './custom-dict-db'
@@ -25,48 +29,98 @@ const wordsOf = (dictId: string) => customDictDB.words.where('dict').equals(dict
 
 async function toEntry(dict: ICustomDict): Promise<CustomDictEntry> {
   const chapterLengths: number[] = []
+  const live = new Set<string>()
+  const removed = new Set<string>()
+  const renamed = new Map<string, string>()
   await wordsOf(dict.id).each((word) => {
-    if (word.deleted) return
+    // A word that was corrected and then removed still tells what its records are about.
+    word.oldNames?.forEach((oldName) => (!word.deleted || !renamed.has(oldName)) && renamed.set(oldName, word.name))
+    if (word.deleted) {
+      removed.add(word.name)
+      return
+    }
+    live.add(word.name)
     while (chapterLengths.length <= word.chapter) chapterLengths.push(0)
     chapterLengths[word.chapter] += 1
   })
+  // The records of a word that is there now are about that word, whatever another one was called before.
+  live.forEach((name) => {
+    removed.delete(name)
+    renamed.delete(name)
+  })
   const { id, name, description, language, languageCategory, chapterNames, deletedAt } = dict
-  return { id, name, description, language, languageCategory, chapterNames, deletedAt, chapterLengths }
+  return {
+    ...{ id, name, description, language, languageCategory, chapterNames, deletedAt, chapterLengths },
+    ...(renamed.size > 0 ? { renamed: Object.fromEntries(renamed) } : {}),
+    ...(removed.size > 0 ? { removed: Array.from(removed) } : {}),
+  }
 }
+
+/** The words that a page may already have loaded are read again. */
+function refreshWords(dictId: string) {
+  void mutate(CUSTOM_URL + dictId)
+  void mutate(toLookupUrl(CUSTOM_URL + dictId))
+}
+
+function tellPages(changedIds: string[]) {
+  register(idDictionaryMap, readIndex())
+  changedIds.forEach(refreshWords)
+  // The review goes by the words and their spellings.
+  resetSchedule()
+  getDefaultStore().set(customDictsVersionAtom, (version) => version + 1)
+  notifyCustomDicts()
+}
+
+// Another tab has changed something.
+window.addEventListener('storage', ({ key }) => {
+  if (key === INDEX_KEY || key === null) tellPages(readIndex().map(({ id }) => id))
+})
 
 /** The copy that the pages read, and the words that a page may already have loaded. */
 function writeIndex(entries: CustomDictEntry[], changedIds: string[]) {
   safeStorage.setItem(INDEX_KEY, JSON.stringify(entries))
-  register(idDictionaryMap, entries)
-  changedIds.forEach((id) => void mutate(CUSTOM_URL + id))
-  notifyCustomDicts()
+  tellPages(changedIds)
 }
+
+/** One tab at a time, or a tab that has read the database before a change could write its copy after it. */
+const oneAtATime = (run: () => Promise<void>): Promise<void> =>
+  navigator.locks ? navigator.locks.request('qwerty-custom-dict-index', run) : run()
 
 /**
  * Writes the copy that the pages read from what the database has: all of it when the site opens and after a merge,
  * or only the given dictionaries after a change to them.
  */
-export async function refreshIndex(dictIds?: string[]): Promise<void> {
-  if (!dictIds) {
-    const dicts = await customDictDB.dicts.toArray()
+export const refreshIndex = (dictIds?: string[]): Promise<void> =>
+  oneAtATime(async () => {
+    const dicts = dictIds
+      ? (await customDictDB.dicts.bulkGet(dictIds)).filter((dict): dict is ICustomDict => !!dict)
+      : await customDictDB.dicts.toArray()
+    const fresh = await Promise.all(dicts.map(toEntry))
+    const old = readIndex()
     // Most users have none, and nothing needs to be written for them.
-    if (dicts.length === 0 && readIndex().length === 0) return
-    writeIndex(
-      await Promise.all(dicts.map(toEntry)),
-      dicts.map((dict) => dict.id),
-    )
-    return
-  }
-  const dicts = (await customDictDB.dicts.bulkGet(dictIds)).filter((dict): dict is ICustomDict => !!dict)
-  const fresh = await Promise.all(dicts.map(toEntry))
-  const kept = readIndex().filter((entry) => !dictIds.includes(entry.id))
-  writeIndex([...kept, ...fresh], dictIds)
-}
+    if (fresh.length === 0 && old.length === 0) return
+    const kept = dictIds ? old.filter((entry) => !dictIds.includes(entry.id)) : []
+    writeIndex([...kept, ...fresh], dictIds ?? dicts.map((dict) => dict.id))
+  })
+
+/** After a change that is saved. It must not look like a failure, or the user would make the change again. */
+const showChange = (dictIds?: string[]) =>
+  refreshIndex(dictIds).catch((error) => console.error('The dictionaries are saved, but the list could not be read:', error))
 
 /** The words as a chapter shows them. */
-export async function readCustomWords(dictId: string): Promise<Word[]> {
-  const rows = (await wordsOf(dictId).toArray()).filter((word) => !word.deleted).sort(byPlace)
-  return rows.map(({ name, trans, usphone, ukphone, notation }) => ({ name, trans, usphone, ukphone, ...(notation ? { notation } : {}) }))
+export async function readCustomWords(dictId: string, isAll = false): Promise<Word[]> {
+  const all = await wordsOf(dictId).toArray()
+  const rows = all.filter((word) => !word.deleted).sort(byPlace)
+  // Behind the others, because a word that is there counts before a removed one with the same name.
+  if (isAll) rows.push(...all.filter((word) => word.deleted))
+  return rows.map(({ name, trans, usphone, ukphone, notation, chapter }) => ({
+    name,
+    trans,
+    usphone,
+    ukphone,
+    chapter,
+    ...(notation ? { notation } : {}),
+  }))
 }
 
 /** The rows of a dictionary in the order of its chapters, for the page where the user edits them. */
@@ -89,7 +143,7 @@ async function changeDict(id: string, change: (dict: ICustomDict, time: number) 
     const time = timeAfter(dict, now)
     await customDictDB.dicts.put({ ...change(dict, time), updatedAt: time })
   })
-  await refreshIndex([id])
+  await showChange([id])
 }
 
 /** Changes a word that is still there. Returns its dictionary. */
@@ -121,7 +175,7 @@ export async function createCustomDict(info: NewDict, words: NewWord[], now = Da
     await customDictDB.dicts.add({ ...info, id, createdAt: now, updatedAt: now })
     await customDictDB.words.bulkAdd(rows)
   })
-  await refreshIndex([id])
+  await showChange([id])
   return id
 }
 
@@ -136,28 +190,75 @@ export const deleteCustomDict = (id: string, now = Date.now()) => changeDict(id,
 
 export const restoreCustomDict = (id: string, now = Date.now()) => changeDict(id, (dict) => ({ ...dict, deletedAt: undefined }), now)
 
-export async function updateCustomWord(
-  id: string,
-  change: Partial<Pick<ICustomWord, 'name' | 'trans' | 'usphone' | 'ukphone'>>,
-  now = Date.now(),
-) {
+/** The user corrects what a word means or how it is said. For its spelling, see `renameCustomWord`. */
+export async function updateCustomWord(id: string, change: Partial<Pick<ICustomWord, 'trans' | 'usphone' | 'ukphone'>>, now = Date.now()) {
   const dictId = await changeWord(id, change, now)
   if (!dictId) return
   // The chapters keep their lengths, so the copy for the pages stays as it is.
-  void mutate(CUSTOM_URL + dictId)
+  refreshWords(dictId)
   notifyCustomDicts()
+}
+
+export const toNameKey = (name: string) => name.trim().toLowerCase().replace(/\s+/g, ' ')
+
+/**
+ * Changes the spelling of a word, and returns whether that was possible: a dictionary has each word once. After a
+ * corrected typo, the records of the old spelling belong to the new one. Another word takes the place of the old one,
+ * whose mistakes must not become its own.
+ */
+export async function renameCustomWord(
+  id: string,
+  name: string,
+  phonetics: Pick<ICustomWord, 'usphone' | 'ukphone'>,
+  now = Date.now(),
+): Promise<boolean> {
+  const dictId = await changeCustomDicts(async () => {
+    const word = await customDictDB.words.get(id)
+    if (!word || word.deleted) return undefined
+    const others = await wordsOf(word.dict).toArray()
+    if (others.some((other) => other.id !== id && !other.deleted && toNameKey(other.name) === toNameKey(name))) return undefined
+    const time = timeAfter(word, now)
+    if (isCorrection(word.name, name)) {
+      const oldNames = Array.from(new Set([...(word.oldNames ?? []), word.name])).filter((oldName) => oldName !== name)
+      await customDictDB.words.put({ ...word, ...phonetics, name, oldNames, updatedAt: time })
+    } else {
+      const { trans, chapter, order } = word
+      await customDictDB.words.put({ ...word, deleted: true, updatedAt: time })
+      await customDictDB.words.add({
+        ...{ id: createWordId(word.dict, now), dict: word.dict, name, trans, ...phonetics, chapter, order, updatedAt: now },
+      })
+    }
+    return word.dict
+  })
+  if (dictId) await showChange([dictId])
+  return !!dictId
 }
 
 /** The row stays with a mark, so that a backup from before does not bring the word back. */
 export async function deleteCustomWord(id: string, now = Date.now()) {
   const dictId = await changeWord(id, { deleted: true }, now)
-  if (dictId) await refreshIndex([dictId])
+  if (dictId) await showChange([dictId])
 }
+
+/** Puts a removed word back, unless the dictionary has it again. */
+export async function restoreCustomWord(id: string, now = Date.now()) {
+  const dictId = await changeCustomDicts(async () => {
+    const word = await customDictDB.words.get(id)
+    if (!word?.deleted) return undefined
+    const rows = await wordsOf(word.dict).toArray()
+    if (rows.some((row) => !row.deleted && toNameKey(row.name) === toNameKey(word.name))) return undefined
+    await customDictDB.words.put({ ...word, deleted: undefined, updatedAt: timeAfter(word, now) })
+    return word.dict
+  })
+  if (dictId) await showChange([dictId])
+}
+
+/** The time and a random part: two computers that both add a word must not give it the same id. */
+const createWordId = (dictId: string, now: number) => `${dictId}:${now.toString(36)}${createId().split('-')[1].slice(0, 6)}`
 
 /** At the end of the last chapter, or in a new one when that is full. */
 export async function addCustomWord(dictId: string, word: NewWord, now = Date.now()): Promise<string> {
-  // The time and a random part: two computers that both add a word must not give it the same id.
-  const id = `${dictId}:${now.toString(36)}${createId().split('-')[1].slice(0, 6)}`
+  const id = createWordId(dictId, now)
   // The place is looked up in the same transaction: another tab may be adding a word as well.
   await changeCustomDicts(async () => {
     const rows = await wordsOf(dictId).toArray()
@@ -168,7 +269,7 @@ export async function addCustomWord(dictId: string, word: NewWord, now = Date.no
     const { name, trans, usphone, ukphone } = word
     await customDictDB.words.add({ id, dict: dictId, name, trans, usphone, ukphone, chapter, order, updatedAt: now })
   })
-  await refreshIndex([dictId])
+  await showChange([dictId])
   return id
 }
 
@@ -176,7 +277,7 @@ export async function addCustomWord(dictId: string, word: NewWord, now = Date.no
 export async function mergeCustomDictBackup(backup: CustomDictBackup): Promise<{ preview: CustomDictPreview; undo?: () => Promise<void> }> {
   const { preview, undo } = await mergeCustomDicts(backup)
   if (!undo) return { preview }
-  await refreshIndex()
+  await showChange()
   return {
     preview,
     undo: async () => {
@@ -184,7 +285,7 @@ export async function mergeCustomDictBackup(backup: CustomDictBackup): Promise<{
       // The only place where rows go away. The file in the folder may have more now.
       const { rows } = await describeCustomDicts()
       noteRemainingDicts(Object.fromEntries(backup.dicts.map(({ id }) => [id, rows[id] ?? 0])))
-      await refreshIndex()
+      await showChange()
     },
   }
 }

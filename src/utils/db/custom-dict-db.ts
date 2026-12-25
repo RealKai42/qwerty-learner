@@ -1,4 +1,5 @@
 import type { LanguageCategoryType, LanguageType } from '@/typings'
+import { safeStorage } from '@/utils/safeStorage'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -36,6 +37,8 @@ export interface ICustomWord {
   updatedAt: number
   /** The row stays, so that a backup from before does not bring the word back. */
   deleted?: boolean
+  /** Former spellings, for the records that were typed with them. */
+  oldNames?: string[]
 }
 
 /** A database of its own, for the same reason as the word book: older versions could not open a newer RecordDB. */
@@ -82,8 +85,25 @@ export function changeCustomDicts<T>(change: () => Promise<T>): Promise<T> {
   })
 }
 
+/** The copy of the list that the pages read. With it, there are dictionaries, also when their database can't be opened. */
+export const INDEX_KEY = 'customDictIndex'
+
+const mayHaveDicts = () => ![null, '[]'].includes(safeStorage.getItem(INDEX_KEY))
+
+/**
+ * Without the database, someone who never made a dictionary has none. For anyone else it is an error: a backup must
+ * not lack the dictionaries without a word about it.
+ */
+const orNone = <T>(read: Promise<T>, none: T): Promise<T> =>
+  read.catch((error) => {
+    if (mayHaveDicts()) throw error
+    return none
+  })
+
 /** How many rows each dictionary has, with the removed words, and the note of the last change. */
-export function describeCustomDicts(): Promise<{ note: string; rows: Record<string, number> }> {
+export const describeCustomDicts = () => orNone(readDescription(), { note: '', rows: {} })
+
+function readDescription(): Promise<{ note: string; rows: Record<string, number> }> {
   const { dicts, words, changes } = customDictDB
   return customDictDB.transaction('r', dicts, words, changes, async () => {
     const ids = await dicts.toCollection().primaryKeys()
@@ -105,10 +125,15 @@ export function uniteCustomDicts(backups: CustomDictBackup[]): CustomDictBackup 
   return { dicts: latest(backups.flatMap(({ dicts }) => dicts)), words: latest(backups.flatMap(({ words }) => words)) }
 }
 
-export async function readCustomDictBackup(): Promise<CustomDictBackup> {
-  const [dicts, words] = await Promise.all([customDictDB.dicts.toArray(), customDictDB.words.toArray()])
-  return { dicts, words }
-}
+export const readCustomDictBackup = (): Promise<CustomDictBackup> =>
+  orNone(
+    // At one moment, so that no word is without its dictionary.
+    customDictDB.transaction('r', customDictDB.dicts, customDictDB.words, async () => {
+      const [dicts, words] = await Promise.all([customDictDB.dicts.toArray(), customDictDB.words.toArray()])
+      return { dicts, words }
+    }),
+    { dicts: [], words: [] },
+  )
 
 const isText = (value: unknown): value is string => typeof value === 'string'
 const isTime = (value: unknown): value is number => typeof value === 'number' && Number.isFinite(value) && value >= 0
@@ -116,11 +141,13 @@ const isTime = (value: unknown): value is number => typeof value === 'number' &&
 /** The dictionaries of a backup. Throws when one is broken, before anything is changed. A backup from before has none. */
 export function parseCustomDicts(value: unknown): CustomDictBackup {
   if (value === undefined || value === null) return { dicts: [], words: [] }
-  const { dicts, words } = value as Partial<CustomDictBackup>
-  if (!Array.isArray(dicts) || !Array.isArray(words)) throw new Error('The backup has broken dictionaries')
+  const { dicts, words: allWords } = value as Partial<CustomDictBackup>
+  if (!Array.isArray(dicts) || !Array.isArray(allWords)) throw new Error('The backup has broken dictionaries')
   const isDict = (dict: ICustomDict) =>
     isCustomDictId(dict?.id) && isText(dict.name) && isText(dict.language) && isText(dict.languageCategory) && isTime(dict.updatedAt)
   const ids = new Set(dicts.map((dict) => dict?.id))
+  // A word whose dictionary is not there can't be shown anywhere. It must not keep the records from being restored.
+  const words = allWords.filter((word) => !isCustomDictId(word?.dict) || ids.has(word.dict))
   const isWord = (word: ICustomWord) =>
     isText(word?.id) &&
     ids.has(word.dict) &&
@@ -147,6 +174,7 @@ export function parseCustomDicts(value: unknown): CustomDictBackup {
     })),
     words: words.map((word) => ({
       ...word,
+      oldNames: Array.isArray(word.oldNames) ? word.oldNames.filter(isText) : undefined,
       usphone: isText(word.usphone) ? word.usphone : '',
       ukphone: isText(word.ukphone) ? word.ukphone : '',
     })),

@@ -1,6 +1,7 @@
 import type { WordSchedule } from './schedule'
 import { addRecord, correctTime, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import { isTakenOut } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
@@ -101,6 +102,7 @@ async function getDueWords(language: LanguageType) {
   const isDue = ({ word, dueDay, ...item }: WordSchedule) =>
     item.language === language &&
     dueDay <= today &&
+    !isTakenOut(item.dict, word) &&
     !missing.has(getScheduleKey(language, word)) &&
     !isKnownWord({ name: word, trans: [], usphone: '', ukphone: '' }, language)
 

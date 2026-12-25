@@ -2,11 +2,12 @@ import type { CheckRow, Filling } from './fillMeanings'
 import { applyFillings, findFilling, planChapters, toCheckRows } from './fillMeanings'
 import { MAX_WORDS } from './limits'
 import type { ParsedList, RowIssue } from './parseWordList'
-import { findIssue } from './parseWordList'
+import { findIssue, normalizeName } from './parseWordList'
 import { GHOST_BUTTON, ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useVisibleRows } from '@/hooks/useVisibleRows'
 import type { NewWord } from '@/utils/db/custom-dicts'
-import { createCustomDict } from '@/utils/db/custom-dicts'
-import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { createCustomDict, toNameKey } from '@/utils/db/custom-dicts'
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconRestore from '~icons/tabler/arrow-back-up'
 import IconX from '~icons/tabler/x'
@@ -24,10 +25,8 @@ type Filter = { kind: FilterKind; keys?: Set<number> }
 type Note = RowIssue | 'duplicate' | undefined
 
 const ROW_HEIGHT = 44
-const OVERSCAN = 6
 /** These cannot be typed in the practice. */
 const isBlocking = (note: Note) => note === 'noWord' || note === 'chinese' || note === 'duplicate'
-const toKey = (name: string) => name.trim().toLowerCase().replace(/\s+/g, ' ')
 
 export default function CheckStep({ list, suggestedName, onBack, onSaved }: CheckStepProps) {
   const { t } = useTranslation()
@@ -73,7 +72,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
     const result = new Map<number, Note>()
     rows.forEach((row) => {
       if (row.isRemoved) return
-      const key = toKey(row.name)
+      const key = toNameKey(row.name)
       if (row.issue) result.set(row.key, row.issue)
       else if (seen.has(key)) result.set(row.key, 'duplicate')
       seen.add(key)
@@ -128,7 +127,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
             next.trans = ''
             next.filled = undefined
           }
-          if (toKey(change.name) !== toKey(row.name)) {
+          if (toNameKey(change.name) !== toNameKey(row.name)) {
             next.usphone = ''
             next.ukphone = ''
           }
@@ -148,20 +147,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
     if (filling) setRows((old) => applyFillings(old, [filling]))
   }, [])
 
-  // Only the rows in view are drawn: a list may have 20,000.
-  const scrollRef = useRef<HTMLDivElement>(null)
-  const [view, setView] = useState({ top: 0, height: 600 })
-  useLayoutEffect(() => {
-    const element = scrollRef.current
-    if (!element) return
-    const measure = () => setView({ top: element.scrollTop, height: element.clientHeight })
-    measure()
-    const observer = new ResizeObserver(measure)
-    observer.observe(element)
-    return () => observer.disconnect()
-  }, [])
-  const first = Math.max(0, Math.floor(view.top / ROW_HEIGHT) - OVERSCAN)
-  const last = Math.min(shownRows.length, Math.ceil((view.top + view.height) / ROW_HEIGHT) + OVERSCAN)
+  const { scrollRef, onScroll, first, last } = useVisibleRows(shownRows.length, ROW_HEIGHT)
 
   const isTooMany = counts.words > MAX_WORDS
   const canSave = counts.words > 0 && !isTooMany && name.trim().length > 0 && saveState !== 'saving'
@@ -173,7 +159,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
       const kept = rows.filter((row) => !row.isRemoved && !isBlocking(notes.get(row.key)))
       const plan = isByGroups ? planChapters(kept.map((row) => row.title)) : undefined
       const words: NewWord[] = kept.map((row, index) => ({
-        name: row.name.trim().replace(/\s+/g, ' '),
+        name: normalizeName(row.name),
         trans: row.trans.trim() ? [row.trans.trim()] : [],
         usphone: row.usphone,
         ukphone: row.ukphone,
@@ -251,7 +237,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
 
       <div
         ref={scrollRef}
-        onScroll={(event) => setView({ top: event.currentTarget.scrollTop, height: event.currentTarget.clientHeight })}
+        onScroll={onScroll}
         className="customized-scrollbar mt-2 min-h-0 flex-1 overflow-y-auto rounded-lg border border-gray-200 dark:border-gray-700"
       >
         {shownRows.length === 0 ? (
