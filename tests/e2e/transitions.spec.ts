@@ -108,7 +108,9 @@ test('the mark of the sidebar slides to the next page, also from halfway, and th
     }
     return { before, after }
   })
-  tops.before.forEach((top, index) => expect(Math.abs(top - tops.after[index])).toBeLessThan(6))
+  // The old mark goes on while the next page is drawn, so on a slow machine it is some pixels further. A mark that
+  // did not go on from there would be at least one row off, which is 56 pixels.
+  tops.before.forEach((top, index) => expect(Math.abs(top - tops.after[index])).toBeLessThan(28))
   await expect(mark(page)).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => document.getAnimations().length)).toBe(0)
   const [markBox, linkBox] = [await mark(page).boundingBox(), await link(page, '/').boundingBox()]
