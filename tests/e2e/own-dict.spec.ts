@@ -326,3 +326,23 @@ test('its words can be known, and are then skipped, and typed in dictation', asy
   await page.keyboard.type('biopsy', { delay: 40 })
   await expect.poll(async () => (await readData(page)).wordRecords.map(({ word, dict }) => [word, dict])).toEqual([['biopsy', ID]])
 })
+
+test('a change to another chapter in a second tab does not restart the word that is being typed', async ({ page, context }) => {
+  await choose(page, 1)
+  const other = await context.newPage()
+  await other.goto(`/own-dict?id=${ID}`)
+  await expect(field(other, 'edema')).toBeVisible()
+
+  await page.bringToFront()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await expect.poll(() => readWord(page)).toBe('sepsis')
+  await page.keyboard.type('sep', { delay: 40 })
+  // Only the events, so that the window of the practice keeps the focus.
+  await other.getByRole('button', { name: '删除 biopsy' }).dispatchEvent('click')
+  await expect.poll(async () => (await readIndex(page))[0].chapterLengths).toEqual([2, 2])
+  await page.waitForTimeout(500)
+  await page.keyboard.type('sis', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('triage')
+  await expect.poll(async () => (await readData(page)).wordRecords).toMatchObject([{ word: 'sepsis', wrongCount: 0, chapter: 1 }])
+})
