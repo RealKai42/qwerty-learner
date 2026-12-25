@@ -9,18 +9,16 @@ type ArticleMenuProps = {
   name: string
   onRestart: () => void
   onEdit: () => void
-  onRename: () => void
   onDelete: () => void
 }
 
 /** What the user can do with an article of their own. */
-export default function ArticleMenu({ name, onRestart, onEdit, onRename, onDelete }: ArticleMenuProps) {
+export default function ArticleMenu({ name, onRestart, onEdit, onDelete }: ArticleMenuProps) {
   const { t } = useTranslation()
   const triggerRef = useRef<HTMLButtonElement>(null)
   const items = [
     { text: t('article.restart'), onSelect: onRestart },
-    { text: t('article.editText'), onSelect: onEdit },
-    { text: t('article.rename'), onSelect: onRename },
+    { text: t('article.edit.menu'), onSelect: onEdit },
     { text: t('article.delete'), onSelect: onDelete },
   ]
   return (

@@ -19,26 +19,27 @@ import {
   touch,
 } from '../article'
 import type { ArticleLocationState, ArticleNotice } from '../articleState'
-import { MIN_PASTED_WORDS, articleNoticeAtom, getArticleUrl, readTextDraft, saveTextDraft } from '../articleState'
-import type { CleanLine, Removed } from '../cleanText'
-import { cleanText, countWords } from '../cleanText'
-import { pasteArticle } from '../pasteArticle'
+import { articleNoticeAtom, getArticleUrl } from '../articleState'
+import { createPastedArticle } from '../pasteArticle'
+import { savePasteDraft } from '../pasteDraft'
 import { finishRound } from '../rounds'
 import { useArticleSaving } from '../useArticleSaving'
 import { usePaste } from '../usePaste'
 import { ArticleNameButton, PartButton } from './ArticleButtons'
-import ArticleEditor, { readEditDraft, saveEditDraft } from './ArticleEditor'
 import ArticlePractice from './ArticlePractice'
 import ArticleResults from './ArticleResults'
 import Notice from './Notice'
+import type { PasteResult, PasteSession } from './PasteDialog'
+import PasteDialog, { createEditSession, createPasteSession } from './PasteDialog'
 import { useArticleInvite } from '@/components/Donation'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import PageContent from '@/components/PageContent'
 import { PageLoading } from '@/components/PageShell'
 import PracticeSidebar from '@/components/PracticeSidebar'
+import Tooltip from '@/components/Tooltip'
 import { SettingSwitch } from '@/components/ui/setting-row'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { OUTLINE_BUTTON, PRIMARY_BUTTON, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useLatestState } from '@/hooks/useLatestState'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
@@ -52,7 +53,6 @@ import { ARTICLE_MODES, articleConfigAtom } from '@/store/articleAtom'
 import type { IArticleProgress } from '@/utils/db/articles'
 import {
   createRoundId,
-  deletePastedArticle,
   readProgress,
   readRound,
   readSavedProgress,
@@ -65,13 +65,11 @@ import { useAtom } from 'jotai'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Navigate, useLocation, useNavigate } from 'react-router-dom'
+import IconPencil from '~icons/tabler/pencil'
 
 type Round = { progress: IArticleProgress; results: Results }
 /** Some sentences after the end of a round. They change nothing about the place in the article. */
 type Exercise = { round: string; mode: SentenceMode; indexes: number[]; kind: 'untyped' | 'missed'; results: Results }
-
-/** In the order of the message. */
-const REMOVED_KINDS: Removed[] = ['chinese', 'links', 'times', 'bullets', 'footnotes', 'emoji', 'symbols']
 
 const NO_RESULTS: Results = new Map()
 
@@ -80,7 +78,7 @@ export default function ArticlePage({ id }: { id: string }) {
   const { t, i18n } = useTranslation()
   const navigate = useNavigate()
   const location = useLocation()
-  const { isFromList, isEditing, outcome } = (location.state as ArticleLocationState | null) ?? {}
+  const { isFromList, outcome } = (location.state as ArticleLocationState | null) ?? {}
   const leave = useLeaveArticle()
   const { hasFailed: hasSaveFailed, retry: saveAgain } = useArticleSaving()
   const needsKeyboard = useNeedsKeyboard()
@@ -103,10 +101,12 @@ export default function ArticlePage({ id }: { id: string }) {
   const [shown, setShown] = useState<{ round: string; results: Results }>()
   /** The round that has ended in this visit. A refresh of its results is no reason to invite. */
   const [endedRound, setEndedRound] = useState<string>()
+  const [session, setSession] = useState<PasteSession>()
+  const [editCount, setEditCount] = useState(0)
   const goToRef = useRef<(index: number) => void>()
 
   /** Stays at this article, in the same place of the history. */
-  const show = (state: Pick<ArticleLocationState, 'isEditing' | 'outcome'>) =>
+  const show = (state: Pick<ArticleLocationState, 'outcome'>) =>
     navigate(getArticleUrl(id), { replace: true, state: { isFromList, ...state } })
 
   const getMode = ({ library }: Article, { mode = config.mode }: IArticleProgress): SentenceMode =>
@@ -138,12 +138,6 @@ export default function ArticlePage({ id }: { id: string }) {
       setRound({ progress, results })
       setIndex(progress.index)
       setStatus('ready')
-      // The browser went back from the editor.
-      const draft = isEditing ? undefined : readEditDraft(id)
-      if (draft) {
-        saveEditDraft(undefined)
-        showNotice({ kind: 'unsavedEdit', text: draft })
-      }
       // The page was closed after the last letter, but before the results.
       const last = Array.from(results.values()).pop()
       if (last && !outcome && findUntyped(article, results).length === 0) endRound(article, { progress, results }, last.mode)
@@ -178,12 +172,11 @@ export default function ArticlePage({ id }: { id: string }) {
     article && (article.library ? (i18n.language === 'en' ? article.library.title : article.library.titleZh) : article.text?.name)
   useDocumentTitle(name ?? t('sentence.switch.articles'))
 
-  const isTyping = status === 'ready' && !!article && !!round && !isEditing && (!outcome || !!exercise) && !needsKeyboard
-  const isResult = !!outcome && !exercise && !isEditing
+  const isTyping = status === 'ready' && !!article && !!round && (!outcome || !!exercise) && !needsKeyboard
+  const isResult = !!outcome && !exercise
   const isJustFinished = isResult && outcome.kind === 'finished' && outcome.round === endedRound && shown?.round === endedRound
   useArticleInvite(isJustFinished && article ? { article, results: shown.results } : undefined)
-  // The editor has an Esc of its own.
-  useLeaveOnEscape(() => !isEditing && leave())
+  useLeaveOnEscape(() => leave())
   const stopRef = useRef(readAloud.stop)
   stopRef.current = readAloud.stop
   useEffect(() => {
@@ -215,20 +208,18 @@ export default function ArticlePage({ id }: { id: string }) {
     })
   }
 
-  usePaste(async (text) => {
-    if (isEditing) return
-    const { lines } = cleanText(text)
-    if (lines.length === 0) return showNotice({ kind: 'nothing' })
-    if (countWords(lines) < MIN_PASTED_WORDS) {
-      saveTextDraft([readTextDraft(), text].filter(Boolean).join('\n'))
-      return leave()
-    }
+  // Over the article, so that Esc leads back to the same sentence.
+  usePaste((text) => {
     readAloud.stop()
-    const pasted = await pasteArticle(text, isTyping && !exercise ? id : undefined)
-    if (!pasted) return
-    showNotice(pasted.notice, pasted.id)
-    if (pasted.id !== id) navigate(getArticleUrl(pasted.id), { replace: true, state: { isFromList } })
+    setSession(createPasteSession(text))
   })
+  const start = ({ name, lines }: PasteResult, sameId?: string) => {
+    setSession(undefined)
+    savePasteDraft(undefined)
+    const next = sameId ?? createPastedArticle(name, lines)
+    if (sameId !== undefined) showNotice({ kind: 'pastedBefore' }, sameId)
+    if (next !== id) navigate(getArticleUrl(next), { replace: true, state: { isFromList } })
+  }
 
   const onEnterLine = (next: number) => {
     if (next !== index) setMessage(undefined)
@@ -267,9 +258,10 @@ export default function ArticlePage({ id }: { id: string }) {
     show({ outcome: { round: exercise.round, mode, kind: 'exercise' } })
   }
 
-  const saveEdit = (lines: CleanLine[]) => {
+  const saveEdit = ({ name, lines }: PasteResult) => {
+    setSession(undefined)
     if (!article?.text || !round) return
-    const edited = editArticle({ ...article, text: article.text }, lines)
+    const edited = editArticle({ ...article, text: article.text }, lines, name)
     const ids = new Set(edited.lines.map(({ id }) => id))
     const results: Results = new Map(Array.from(round.results).filter(([line]) => ids.has(line)))
     const same = edited.lines.findIndex(({ id }) => id === round.progress.line)
@@ -279,6 +271,8 @@ export default function ArticlePage({ id }: { id: string }) {
     setArticle(edited)
     setRound({ progress, results })
     setIndex(progress.index)
+    setEditCount((count) => count + 1)
+    if (rest) setRest(findUntyped(edited, results))
     const last = Array.from(results.values()).pop()
     if (last && findUntyped(edited, results).length === 0) endRound(edited, { progress, results }, last.mode)
     else show({})
@@ -303,7 +297,7 @@ export default function ArticlePage({ id }: { id: string }) {
   }
   const allIndexes = useMemo(() => article?.lines.map((_, index) => index) ?? [], [article])
 
-  const notice = message?.id === id && !isEditing && status === 'ready' ? message.notice : undefined
+  const notice = message?.id === id && status === 'ready' ? message.notice : undefined
   const shownNotice = notice && round && describe(notice, round.progress)
 
   function describe(
@@ -319,50 +313,20 @@ export default function ArticlePage({ id }: { id: string }) {
         return isStarted(progress) && isTyping
           ? { text: t('article.notice.pastedBeforeAt', place), actions: [startOver] }
           : { text: t('article.notice.pastedBefore'), actions: [] }
-      case 'nothing':
-        return { text: t('article.box.nothing'), actions: [] }
       case 'unsavedEdit':
         return {
           text: t('article.notice.unsavedEdit'),
           actions: [
             {
               name: t('article.notice.editAgain'),
-              onClick: () => {
-                saveEditDraft({ id, text: notice.text })
-                show({ isEditing: true })
-              },
+              onClick: () => article && setSession(createEditSession(article)),
             },
           ],
         }
-      case 'pasted': {
-        const removed = REMOVED_KINDS.flatMap((kind) => {
-          const total = notice.removed[kind]
-          return total ? t(`article.removed.${kind}`, { total }) : []
-        })
-        const facts = [
-          removed.length > 0 && t('article.notice.removed', { list: removed.join(t('article.separator')).replace(/^(?=\d)/, ' ') }),
-          notice.isCode && t('article.notice.code'),
-          notice.isCut && t('article.notice.cut'),
-        ].filter(Boolean)
-        return {
-          text: facts.length > 0 ? facts.join(' ') : t('article.notice.pasted', { words: notice.wordCount, sentences: notice.lineCount }),
-          actions: [
-            { name: t('article.editText'), onClick: () => show({ isEditing: true }) },
-            {
-              name: t('article.notice.discard'),
-              onClick: () => {
-                deletePastedArticle(id)
-                if (notice.from) navigate(getArticleUrl(notice.from), { replace: true, state: { isFromList } })
-                else leave()
-              },
-            },
-          ],
-        }
-      }
     }
   }
 
-  if (status === 'missing' || (isEditing && article?.library)) return <Navigate to="/articles" replace />
+  if (status === 'missing') return <Navigate to="/articles" replace />
 
   return (
     <Layout>
@@ -381,7 +345,24 @@ export default function ArticlePage({ id }: { id: string }) {
               onChange={setMode}
             />
           )}
-          {!isResult && !isEditing && (
+          {article?.text && isTyping && !exercise && (
+            <Tooltip content={t('article.edit.title')} placement="bottom">
+              <button
+                type="button"
+                aria-label={t('article.edit.title')}
+                className={`${TOOL_BUTTON} ${TOOL_OFF}`}
+                onClick={(e) => {
+                  e.currentTarget.blur()
+                  readAloud.stop()
+                  setMessage(undefined)
+                  setSession(createEditSession(article))
+                }}
+              >
+                <IconPencil className={TOOL_ICON} />
+              </button>
+            </Tooltip>
+          )}
+          {!isResult && (
             <ReadAloudButton
               isDisabled={!isTyping}
               onClick={() => {
@@ -436,15 +417,6 @@ export default function ArticlePage({ id }: { id: string }) {
             </div>
           ) : isLoading || !article || !round || !mode ? (
             <PageLoading />
-          ) : isEditing ? (
-            <ArticleEditor
-              article={article}
-              onSave={saveEdit}
-              onCancel={(text) => {
-                if (text !== undefined) showNotice({ kind: 'unsavedEdit', text })
-                show({})
-              }}
-            />
           ) : isResult ? (
             missingRound ? (
               <PageLoading />
@@ -480,8 +452,8 @@ export default function ArticlePage({ id }: { id: string }) {
             </div>
           ) : (
             <ArticlePractice
-              // Another text of the same article has other sentences.
-              key={`${exercise?.round ?? round.progress.round}/${mode}/${rest ? 'rest' : article.lines.length}`}
+              // The words of an edited article are others, also when it has as many sentences as before.
+              key={`${exercise?.round ?? round.progress.round}/${mode}/${rest ? 'rest' : 'all'}/${editCount}`}
               article={article}
               indexes={exercise?.indexes ?? rest ?? allIndexes}
               startIndex={exercise ? exercise.indexes[0] : round.progress.index}
@@ -501,6 +473,14 @@ export default function ArticlePage({ id }: { id: string }) {
           )}
         </PageContent>
       </div>
+      <PasteDialog
+        session={session}
+        onClose={(isChanged) => {
+          setSession(undefined)
+          if (isChanged) showNotice({ kind: 'unsavedEdit' })
+        }}
+        onDone={session?.article ? saveEdit : start}
+      />
     </Layout>
   )
 }

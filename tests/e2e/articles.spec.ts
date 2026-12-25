@@ -1,6 +1,7 @@
 import { FOLDER, autoSaveDialog, backupsIn, clearBrowser, stubPicker } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
 import { closeData, merge, openData, openDevice, saveBackup, undoButton } from './backup-helpers'
+import { currentText as text, paste, pasteDialog, pasteEntry, startPasted as pasteAndStart } from './paste-helpers'
 import type { Page } from './setup'
 import { expect, test } from './setup'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -14,9 +15,7 @@ const GETTYSBURG = readdirSync('public/article-texts')
 const PASTED = 'One day the sun came out. The wind was cold and strong. A man walked down the road. He wore a big warm coat.'
 
 const current = (page: Page) => page.locator('[data-testid="sentence"][aria-current]')
-const text = (page: Page) => current(page).locator('p[lang="en"]')
 const readSentence = async (page: Page) => (await text(page).textContent()) ?? ''
-const box = (page: Page) => page.getByRole('textbox', { name: '英文' })
 const library = (page: Page) => page.getByRole('region', { name: '文章库' })
 const row = (page: Page, name: string) => library(page).getByRole('listitem').filter({ hasText: name })
 const place = (page: Page, name: string) => row(page, name).getByTestId('place')
@@ -29,7 +28,7 @@ const button = (page: Page, name: string | RegExp) => page.getByRole('button', {
 
 async function open(page: Page, path = '/articles') {
   await page.goto(path)
-  await expect(box(page)).toBeVisible()
+  await expect(pasteEntry(page)).toBeVisible()
 }
 async function openArticle(page: Page, name = '狐狸和葡萄') {
   await row(page, name).getByRole('button').click()
@@ -44,7 +43,7 @@ async function type(page: Page, sentences: string[]) {
 }
 async function backToList(page: Page) {
   await page.keyboard.press('Escape')
-  await expect(box(page)).toBeVisible()
+  await expect(pasteEntry(page)).toBeVisible()
 }
 type SavedKeys = { word: string; timing: number[]; mistakes?: Record<number, string[]>; isHidden?: true }
 type SavedRecord = { id: string; article: string; line: number; mode: string; keys?: SavedKeys[] }
@@ -83,20 +82,7 @@ const readFinishCount = (page: Page) =>
         }
       }),
   )
-const paste = (page: Page, text: string) =>
-  page.evaluate((text) => {
-    const clipboardData = new DataTransfer()
-    clipboardData.setData('text/plain', text)
-    const target = document.activeElement ?? document.body
-    const event = new ClipboardEvent('paste', { bubbles: true, cancelable: true })
-    // Firefox leaves out the data of an event that a script makes.
-    Object.defineProperty(event, 'clipboardData', { value: clipboardData })
-    target.dispatchEvent(event)
-  }, text)
-async function startPasted(page: Page, text = PASTED) {
-  await paste(page, text)
-  await expect(current(page)).toBeVisible()
-}
+const startPasted = (page: Page, text = PASTED) => pasteAndStart(page, text)
 /** Two quick presses of Enter must not leave out a sentence or the results, so the first half second does not count. */
 const waitToSkip = (page: Page) => page.waitForTimeout(600)
 const mistype = async (page: Page, word: string) => {
@@ -522,7 +508,7 @@ test.describe('the search', () => {
     // The article to go on with is one of the results, and not above them.
     await expect(goOnCard(page)).toHaveCount(0)
 
-    // Escape empties the search first, and then leads to the box for a text.
+    // Escape empties the search first, and then leaves the page.
     await search(page).focus()
     await page.keyboard.press('Escape')
     await expect(search(page)).toHaveValue('')
@@ -530,7 +516,7 @@ test.describe('the search', () => {
     await expect(kind(page, '诗')).toHaveAttribute('aria-pressed', 'true')
     await expect(goOnCard(page)).toContainText('狐狸和葡萄')
     await page.keyboard.press('Escape')
-    await expect(box(page)).toBeFocused()
+    await expect(page.getByText('按任意键开始')).toBeVisible()
   })
 
   test('the arrow keys lead from the search to the results and back', async ({ page }) => {
@@ -544,11 +530,11 @@ test.describe('the search', () => {
     await page.keyboard.press('ArrowDown')
     await page.keyboard.press('Enter')
     await expect(current(page)).toBeVisible()
-    // Without a search, the box for a text is below the search, and the rows are below the box.
+    // Without a search, the button for a text is below the search, and the rows are below it.
     await backToList(page)
     await search(page).fill('')
     await page.keyboard.press('ArrowDown')
-    await expect(box(page)).toBeFocused()
+    await expect(pasteEntry(page)).toBeFocused()
     await page.keyboard.press('ArrowDown')
     await expect(rows(page).first().getByRole('button')).toBeFocused()
     await page.keyboard.press('ArrowUp')
@@ -580,12 +566,12 @@ test.describe('the search', () => {
 
     await search(page).fill('量子力学')
     await expect(library(page).getByRole('status')).toHaveText('没有找到「量子力学」')
-    await expect(library(page)).toContainText('请换一个词，或将英文粘贴到上方的输入框。')
+    await expect(library(page)).toContainText('请换一个词，或粘贴自己的英文。')
     await expect(own(page)).toHaveCount(0)
     await expect(rows(page)).toHaveCount(0)
     // Enter has nothing to open.
     await search(page).press('Enter')
-    await expect(box(page)).toBeVisible()
+    await expect(pasteEntry(page)).toBeVisible()
     await page.getByRole('button', { name: '清除搜索' }).click()
     await expect(search(page)).toBeFocused()
     await expect(kinds(page)).toBeVisible()
@@ -597,7 +583,7 @@ test.describe('the search', () => {
     await search(page).focus()
     await paste(page, PASTED)
     await page.waitForTimeout(300)
-    await expect(box(page)).toBeVisible()
+    await expect(pasteDialog(page)).toHaveCount(0)
     await expect(own(page)).toHaveCount(0)
   })
 })
@@ -765,7 +751,7 @@ test.describe('the way through the pages', () => {
   test('Esc, the back button and the sidebar lead to the list', async ({ page }) => {
     await page.goto('/')
     await page.getByRole('link', { name: '文章', exact: true }).click()
-    await expect(box(page)).toBeVisible()
+    await expect(pasteEntry(page)).toBeVisible()
     await openArticle(page)
     await type(page, FOX.slice(0, 1))
     // The browser takes a moment to go back. A second Esc in that moment must not go back once more, and leave the list.
@@ -775,14 +761,14 @@ test.describe('the way through the pages', () => {
         ;(document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', init))
       }
     })
-    await expect(box(page)).toBeVisible()
+    await expect(pasteEntry(page)).toBeVisible()
     await page.waitForTimeout(300)
-    await expect(box(page)).toBeVisible()
+    await expect(pasteEntry(page)).toBeVisible()
     await page.goForward()
     await expect(text(page)).toHaveText(FOX[1])
     await expect(page.getByRole('link', { name: '文章', exact: true })).toHaveAttribute('aria-current', 'true')
     await page.getByRole('link', { name: '文章', exact: true }).click()
-    await expect(box(page)).toBeVisible()
+    await expect(pasteEntry(page)).toBeVisible()
     await page.goBack()
     await expect(page.getByText('按任意键开始')).toBeVisible()
   })
@@ -816,15 +802,11 @@ test.describe('the way through the pages', () => {
 
   test('the arrow keys choose an article', async ({ page }) => {
     await open(page)
-    await page.keyboard.press('ArrowDown')
-    await page.keyboard.press('ArrowDown')
-    await page.keyboard.press('ArrowUp')
-    await page.keyboard.press('Enter')
+    for (const key of ['ArrowDown', 'ArrowDown', 'ArrowDown', 'ArrowUp', 'Enter']) await page.keyboard.press(key)
     await expect(text(page)).toHaveText(FOX[0])
     await backToList(page)
-    await page.keyboard.press('ArrowDown')
-    await page.keyboard.press('ArrowUp')
-    await expect(box(page)).toBeFocused()
+    for (const key of ['ArrowDown', 'ArrowDown', 'ArrowUp']) await page.keyboard.press(key)
+    await expect(pasteEntry(page)).toBeFocused()
     // After a click on a kind, the keys still go to the rows.
     await kind(page, '诗').click()
     await page.keyboard.press('ArrowDown')
@@ -854,186 +836,6 @@ test.describe('the way through the pages', () => {
     await expect(page.getByText('按任意键开始')).toBeVisible()
     await page.waitForLoadState('networkidle')
     expect(urls.filter((url) => /article-texts|meanings/.test(url))).toEqual([])
-  })
-})
-
-test.describe('a pasted text', () => {
-  test('starts at once, and says what was left out', async ({ page }) => {
-    await open(page)
-    await startPasted(page, `${PASTED} 你好 https://example.com 😀`)
-    await expect(notice(page)).toContainText('去掉了中文、1 个网址、1 个表情。')
-    await expect(text(page)).toHaveText('One day the sun came out.')
-    await type(page, ['One day the sun came out.'])
-    await expect(notice(page)).toHaveCount(0)
-    await backToList(page)
-    await expect(goOnCard(page)).toContainText('One day the sun came out')
-    await expect(goOnCard(page)).toContainText('第 2 / 4 句')
-
-    // The same text again is the same article.
-    await startPasted(page, `${PASTED} 你好`)
-    await expect(notice(page)).toContainText('这篇以前贴过，接着第 2 句打。')
-    await backToList(page)
-    await expect(own(page)).toHaveCount(0)
-  })
-
-  test('works anywhere, and can be taken back', async ({ page }) => {
-    await open(page)
-    await openArticle(page)
-    await type(page, FOX.slice(0, 1))
-    await paste(page, PASTED)
-    await expect(text(page)).toHaveText('One day the sun came out.')
-    await button(page, '不打这篇').click()
-    await expect(text(page)).toHaveText(FOX[1])
-    await backToList(page)
-    await expect(goOnCard(page)).toContainText('狐狸和葡萄')
-    await expect(own(page)).toHaveCount(0)
-    await startPasted(page)
-    await button(page, '不打这篇').click()
-    await expect(box(page)).toBeVisible()
-    await expect(goOnCard(page)).toContainText('狐狸和葡萄')
-  })
-
-  test('without English, it says so', async ({ page }) => {
-    await open(page)
-    await paste(page, '只有中文。')
-    await expect(page.getByRole('alert')).toContainText('里面没有能打的英文')
-    await expect(box(page)).toHaveValue('只有中文。')
-    await box(page).fill('')
-    await openArticle(page)
-    await paste(page, '只有中文。')
-    await expect(notice(page)).toContainText('里面没有能打的英文')
-    // One or two words are likely to be an accident, so they are only shown.
-    await paste(page, 'hello')
-    await expect(box(page)).toHaveValue('hello')
-  })
-
-  test('what is typed into the box is not lost', async ({ page }) => {
-    await open(page)
-    const top = (await library(page).boundingBox())?.y
-    await page.keyboard.type('my own words here')
-    expect((await library(page).boundingBox())?.y).toBe(top)
-    await openArticle(page)
-    await backToList(page)
-    await expect(box(page)).toHaveValue('my own words here')
-    await page.reload()
-    await expect(box(page)).toHaveValue('my own words here')
-    await box(page).press('Control+Enter')
-    await expect(text(page)).toHaveText('my own words here')
-    // The name would only say the same.
-    await expect(page.getByRole('heading', { name: 'my own words here' })).toHaveCount(0)
-    await backToList(page)
-    await expect(box(page)).toHaveValue('')
-  })
-
-  test('an edit keeps the results of the other sentences', async ({ page }) => {
-    await open(page)
-    await startPasted(page)
-    await type(page, ['One day the sun came out.', 'The wind was cold and strong.'])
-    await backToList(page)
-    await button(page, /：更多$/).click()
-    await page.getByRole('menuitem', { name: '改文字' }).click()
-    await box(page).fill((await box(page).inputValue()).replace('A man', 'An old man'))
-    await button(page, /改好了/).click()
-    await type(page, ['An old man walked down the road.', 'He wore a big warm coat.'])
-    await expect(results(page)).toContainText(/4句/)
-    await waitToSkip(page)
-    await page.keyboard.press('Enter')
-    await expect(box(page)).toBeVisible()
-    await expect(own(page)).toContainText('打完了')
-  })
-
-  test('an edit that was left can go on', async ({ page }) => {
-    await open(page)
-    await startPasted(page)
-    await button(page, '改文字').click()
-    await box(page).press('Control+End')
-    await page.keyboard.type(' More words.')
-    await page.reload()
-    await expect(box(page)).toHaveValue(/More words/)
-    // The editor takes its keys from then on.
-    await expect(box(page)).toBeFocused()
-    await page.keyboard.press('Escape')
-    await expect(notice(page)).toContainText('刚才的改动没有保存。')
-    await button(page, '接着改').click()
-    await expect(box(page)).toHaveValue(/More words/)
-    await page.goBack()
-    await expect(box(page)).toHaveAttribute('placeholder')
-    await page.goForward()
-    await expect(box(page)).toHaveValue(/More words/)
-    await button(page, '不改了').click()
-    await expect(text(page)).toHaveText('One day the sun came out.')
-  })
-
-  test('can get a name, start over and be deleted', async ({ page }) => {
-    await open(page)
-    await startPasted(page)
-    await type(page, ['One day the sun came out.'])
-    await backToList(page)
-    const choose = async (name: string) => {
-      await button(page, /：更多$/).click()
-      await page.getByRole('menuitem', { name }).click()
-    }
-    await choose('改名')
-    const name = page.getByRole('textbox', { name: '文章名' })
-    await expect(name).toBeFocused()
-    await name.fill('The sun')
-    await name.press('Enter')
-    await expect(goOnCard(page)).toContainText('The sun')
-    await choose('改名')
-    await name.fill('Something else')
-    await name.press('Escape')
-    await expect(goOnCard(page)).toContainText('The sun')
-
-    await choose('从头打')
-    await expect(page.getByRole('heading', { name: 'The sun' })).toBeVisible()
-    await expect(text(page)).toHaveText('One day the sun came out.')
-    await expect(notice(page)).toHaveCount(0)
-    await backToList(page)
-
-    await choose('删除')
-    await expect(goOnCard(page)).toHaveCount(0)
-    await button(page, '撤销').click()
-    await expect(goOnCard(page)).toContainText('The sun')
-    await choose('删除')
-    await expect(goOnCard(page)).toHaveCount(0)
-    await page.reload()
-    await expect(box(page)).toBeVisible()
-    await expect(goOnCard(page)).toHaveCount(0)
-  })
-
-  test('its menu gives the focus back to the button for whoever came with Tab', async ({ page }) => {
-    await open(page)
-    await startPasted(page)
-    await backToList(page)
-    const more = page.getByRole('button', { name: /更多/ }).last()
-    const isFocused = () => more.evaluate((element) => element === document.activeElement)
-    for (let i = 0; i < 20 && !(await isFocused()); i += 1) await page.keyboard.press('Tab')
-    await page.keyboard.press('Enter')
-    await expect(page.getByRole('menu')).toBeVisible()
-    // The menu takes Esc a moment after it is on show.
-    await page.waitForTimeout(100)
-    await page.keyboard.press('Escape')
-    await expect(page.getByRole('menu')).toBeHidden()
-    expect(await isFocused()).toBe(true)
-    await page.keyboard.press('Enter')
-    await page.getByRole('menuitem', { name: '改名' }).click()
-    await expect(page.getByRole('textbox', { name: '文章名' })).toBeFocused()
-  })
-
-  test('can be as long as a book', async ({ page }) => {
-    await open(page)
-    const sentences = Array.from({ length: 3800 }, (_, i) => `The quick brown fox number ${i} jumps over the lazy dog near the river.`)
-    await startPasted(page, sentences.join(' '))
-    await type(page, sentences.slice(0, 2))
-    // Only the sentences around the current one are on the page.
-    expect(await page.getByTestId('sentence').count()).toBeLessThan(12)
-    await button(page, '第 1 段').click()
-    await page.getByRole('option').last().click()
-    await expect(text(page)).toContainText('fox number 37')
-    await page.reload()
-    await expect(text(page))
-      .toHaveText(sentences[2])
-      .catch(() => expect(text(page)).toContainText('fox number 37'))
   })
 })
 
