@@ -1,5 +1,6 @@
 import { useListPractice } from '@/hooks/useListPractice'
 import { currentDictInfoAtom } from '@/store'
+import { customDictsVersionAtom } from '@/store/customDictsAtom'
 import { showNotice } from '@/store/noticeAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { countTodaysReview, startTodaysReview } from '@/utils/review'
@@ -10,6 +11,8 @@ import { useTranslation } from 'react-i18next'
 /** How many words are left to review today. Pass something that changes when there may be new records. */
 export function useReviewCount(revision: unknown) {
   const { language } = useAtomValue(currentDictInfoAtom)
+  // The user may have taken a word out of a dictionary of their own.
+  const dictsVersion = useAtomValue(customDictsVersionAtom)
   const [count, setCount] = useState(0)
 
   useEffect(() => {
@@ -29,7 +32,7 @@ export function useReviewCount(revision: unknown) {
       isStale = true
       document.removeEventListener('visibilitychange', update)
     }
-  }, [language, revision])
+  }, [language, revision, dictsVersion])
 
   return count
 }

@@ -373,3 +373,33 @@ test('the records can be saved when the dictionaries can not be read, and the pa
   expect(backup.customDicts).toBeUndefined()
   await expect(page.getByText('这份备份里没有词库')).toBeVisible()
 })
+
+test('a word that was replaced on one computer keeps its own meaning, whatever another did to the old one', async ({ page, browser }) => {
+  await writeDicts(page, { dicts: [dict()], words: words() })
+  const other = await openDevice(browser)
+
+  // Through the page here, as a user does it.
+  await page.goto(`/own-dict?id=${ID}`)
+  await page.getByRole('textbox', { name: '单词 edema', exact: true }).fill('lancet')
+  await page.getByRole('textbox', { name: '单词 edema', exact: true }).press('Enter')
+  await page.getByRole('textbox', { name: 'lancet 的释义', exact: true }).fill('柳叶刀')
+  await expect.poll(async () => (await readDicts(page)).words.find(({ name }) => name === 'lancet')?.trans).toEqual(['柳叶刀'])
+  await page.goto('/')
+  // There the meaning of the old word is changed, and later.
+  const [first, ...rest] = words()
+  await writeDicts(other, { dicts: [dict()], words: [{ ...first, trans: ['浮肿'], updatedAt: Date.now() + 60_000 }, ...rest] })
+
+  const [mine, theirs] = [await save(page), await save(other)]
+  await mergeIn(page, theirs)
+  await mergeIn(other, mine)
+  for (const device of [page, other]) {
+    const live = (await readDicts(device)).words.filter(({ deleted, chapter }) => !deleted && chapter === 0)
+    expect(live.map(({ name, trans }) => [name, trans])).toEqual([
+      ['lancet', ['柳叶刀']],
+      ['biopsy', ['释义 biopsy']],
+      ['suture', ['释义 suture']],
+    ])
+  }
+  expect(await readDicts(page)).toEqual(await readDicts(other))
+  await other.context().close()
+})

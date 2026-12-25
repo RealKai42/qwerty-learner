@@ -42,6 +42,11 @@ export interface ICustomWord {
    * only corrected the meaning, but later, must not bring the old spelling back.
    */
   nameAt?: number
+  /**
+   * In milliseconds, when the user has put another word in the place of the one before. The row of the new word wins
+   * as a whole in a merge, or it would get the meaning of the old one.
+   */
+  replacedAt?: number
   /** Former spellings, for the records that were typed with them. */
   oldNames?: string[]
 }
@@ -120,10 +125,18 @@ function readDescription(): Promise<{ note: string; rows: Record<string, number>
   })
 }
 
-const isNewerIn = (own: ICustomWord, other: ICustomWord) => other.updatedAt > own.updatedAt || (other.nameAt ?? 0) > (own.nameAt ?? 0)
+/** Above 0 when the other computer was the last one to put another word there. */
+const compareReplaced = (own: ICustomWord, other: ICustomWord) => (other.replacedAt ?? 0) - (own.replacedAt ?? 0)
+
+const isNewerIn = (own: ICustomWord, other: ICustomWord) => {
+  const replaced = compareReplaced(own, other)
+  return replaced > 0 || (replaced === 0 && (other.updatedAt > own.updatedAt || (other.nameAt ?? 0) > (own.nameAt ?? 0)))
+}
 
 /** One word from two computers: the row that was changed last, with the spelling that was changed last. */
 function uniteWord(own: ICustomWord, other: ICustomWord): ICustomWord {
+  const replaced = compareReplaced(own, other)
+  if (replaced !== 0) return replaced > 0 ? other : own
   const row = other.updatedAt > own.updatedAt ? other : own
   const nameAt = Math.max(own.nameAt ?? 0, other.nameAt ?? 0)
   if ((row.nameAt ?? 0) === nameAt) return row
@@ -201,6 +214,7 @@ export function parseCustomDicts(value: unknown): CustomDictBackup {
     words: words.map((word) => ({
       ...word,
       nameAt: isTime(word.nameAt) ? word.nameAt : undefined,
+      replacedAt: isTime(word.replacedAt) ? word.replacedAt : undefined,
       oldNames: Array.isArray(word.oldNames) ? word.oldNames.filter(isText) : undefined,
       usphone: isText(word.usphone) ? word.usphone : '',
       ukphone: isText(word.ukphone) ? word.ukphone : '',

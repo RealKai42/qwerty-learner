@@ -248,3 +248,14 @@ test('a table without a head keeps its columns', () => {
     ['suture', '', '缝合'],
   ])
 })
+
+test('a first row about the word "word" or "English" is no head', () => {
+  expect(read('English,英语\napple,苹果\ncat,猫')).toEqual(['English => 英语', 'apple => 苹果', 'cat => 猫'])
+  expect(read('word\t单词\napple\t苹果')).toEqual(['word => 单词', 'apple => 苹果'])
+  expect(read('meaning\t意思\napple\t苹果')).toEqual(['meaning => 意思', 'apple => 苹果'])
+  expect(read('英文,中文\napple,苹果')).toEqual(['apple => 苹果'])
+})
+
+test('an empty cell before the meaning leaves no comma behind', () => {
+  expect(read('dog,,狗, 犬\ncat,猫')).toEqual(['dog => 狗, 犬', 'cat => 猫'])
+})

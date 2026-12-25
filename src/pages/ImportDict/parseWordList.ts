@@ -83,7 +83,11 @@ function csvCells(line: string, separator: string): string[] {
 }
 
 const toCells = (line: string, separator: string) => (separator === ',' ? csvCells(line, separator) : line.split(separator).map(clean))
-const isHeadRow = (cells: string[]) => cells.length > 1 && cells.some(Boolean) && cells.every((cell) => !cell || isHeadCell(cell))
+/** The names of the columns. "English,英语" and "word,单词" are words like any other: a head names more than the word. */
+const isHeadRow = (cells: string[]) => {
+  const names = cells.filter(Boolean)
+  return names.every(isHeadCell) && names.some((cell) => WORD_HEAD.test(cell)) && names.some((cell) => !WORD_HEAD.test(cell))
+}
 
 /** The character between the columns, when most lines have one. */
 function findSeparator(lines: string[]): string {
@@ -242,7 +246,7 @@ export function parseWordList(text: string): ParsedList {
         headCells = cells
       }
       const isInTable = headCells.length > 0 ? cells.length === headCells.length : isTable && cells.length === width
-      const afterFirst = line.slice(line.indexOf(separator) + 1)
+      const afterFirst = line.slice(line.indexOf(separator) + 1).replace(/^[\s,，]+/, '')
       if (isComma && cells.length > 2 && !isInTable && !/^"/.test(afterFirst.trim()) && !cells.slice(1).some(isPhonetic)) {
         cells = [clean(line.slice(0, line.indexOf(separator))), clean(afterFirst)]
       }

@@ -221,7 +221,15 @@ export async function renameCustomWord(id: string, name: string, now = Date.now(
     const oldNames = isTypo ? Array.from(new Set([...(word.oldNames ?? []), word.name])).filter((oldName) => oldName !== name) : undefined
     // The phonetics of the old word are wrong now. See `finishRename`.
     const phonetics = toNameKey(word.name) === toNameKey(name) ? {} : { usphone: '', ukphone: '' }
-    await customDictDB.words.put({ ...word, ...phonetics, name, oldNames, nameAt: time, updatedAt: time })
+    await customDictDB.words.put({
+      ...word,
+      ...phonetics,
+      name,
+      oldNames,
+      nameAt: time,
+      ...(isTypo ? {} : { replacedAt: time }),
+      updatedAt: time,
+    })
     return word.dict
   })
   if (dictId) await showChange([dictId])
@@ -250,7 +258,7 @@ export async function finishRename(
     if (!isOther && !hasPhonetics) return undefined
     await customDictDB.words.put({
       ...word,
-      ...(isOther ? { oldNames: undefined } : {}),
+      ...(isOther ? { oldNames: undefined, replacedAt: time } : {}),
       ...(hasPhonetics ? phonetics : {}),
       nameAt: time,
       updatedAt: time,
