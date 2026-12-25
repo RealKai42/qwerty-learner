@@ -356,3 +356,12 @@ test('the head of a table below what an AI says first is no word', () => {
     }
   }
 })
+
+test('a few rows of a CSV file that end with a full stop are no remarks', () => {
+  const read = (text: string) => parseWordList(text).rows.map(({ name, trans }) => [name, trans])
+  expect(read('word,meaning\nglass,期待 doing sth.')).toEqual([['glass', '期待 doing sth.']])
+  expect(read('word,meaning\ncat,a small animal.\nhouse,a place to live in.')).toEqual([
+    ['cat', 'a small animal.'],
+    ['house', 'a place to live in.'],
+  ])
+})

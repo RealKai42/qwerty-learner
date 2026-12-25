@@ -39,9 +39,10 @@ export const POS_LINE = new RegExp(
 )
 /** "v 放弃": these are no words, and a meaning in Chinese follows. */
 const BARE_POS_LINE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron)\s*[\u3400-\u9fff（(]/i
-/** What an AI says before and after the words: "好的，整理好了：" or "Here is your list." */
+/** What an AI says before and after the words: "好的，整理好了：" or "Here is your list." In "glass,look for sth." the comma parts cells. */
 const isRemark = (line: string) =>
-  !/[\t|]/.test(line) && (/[:：!！。~～?？]$/.test(line) || /^\S+ \S+ \S.*\.$/.test(line) || !/[A-Za-z,，]/.test(line))
+  !/[\t|]/.test(line) &&
+  (/[:：!！。~～?？]$/.test(line) || (/^\S+ \S+ \S.*\.$/.test(line) && !/[,，]\S/.test(line)) || !/[A-Za-z,，]/.test(line))
 const WORD_HEAD = /^(word|words|name|term|english|英文|英语|单词|词汇|词组)$/i
 const PHONETIC_HEAD = /^(phonetic|phonetics|音标|英音|美音)$/i
 const NUMBER_HEAD = /^(序号|no\.?|#)$/i
