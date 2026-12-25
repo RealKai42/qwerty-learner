@@ -104,24 +104,26 @@ test('the mark of the sidebar slides to the next page, also from halfway, and th
     }
     const frame = () => new Promise(requestAnimationFrame)
     const open = (path: string) => document.querySelector<HTMLElement>(`nav a[href="${path}"]`)?.click()
-    const moves: { before: number; goal: number; start: number }[] = []
+    const moves: { drawn: number; goal: number; start: number }[] = []
+    let drawn = top()
     for (const path of ['/word-book', '/analysis', '/', '/word-book', '/']) {
-      const before = top()
       const goal = current()?.getBoundingClientRect().top ?? NaN
       open(path)
       await Promise.resolve()
-      moves.push({ before, goal, start: start() })
+      moves.push({ drawn, goal, start: start() })
       await frame()
+      drawn = top()
       await frame()
       await frame()
     }
     return moves
   })
   // The old mark goes on while the next page is drawn, for as long as the machine takes. So the slide of the new one
-  // begins between the place of the old one before the click and the place where that one was going, not at its own link.
-  for (const { before, goal, start } of moves) {
-    expect(start).toBeGreaterThan(Math.min(before, goal) - 1)
-    expect(start).toBeLessThan(Math.max(before, goal) + 1)
+  // begins between the place of the old one in its first frame and the place where that one was going, not at its own
+  // link. A later frame would be too strict: WebKit can give the place that is on the screen, not the one of right now.
+  for (const { drawn, goal, start } of moves) {
+    expect(start).toBeGreaterThan(Math.min(drawn, goal) - 1)
+    expect(start).toBeLessThan(Math.max(drawn, goal) + 1)
   }
   await expect(mark(page)).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => document.getAnimations().length)).toBe(0)
