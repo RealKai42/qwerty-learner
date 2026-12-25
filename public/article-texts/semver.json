@@ -1,0 +1,84 @@
+[
+ [
+  {
+   "en": "In the world of software management there exists a dreaded place called \"dependency hell.\"",
+   "zh": "在软件管理的世界里，有一个可怕的地方，叫“依赖地狱”。"
+  },
+  {
+   "en": "The bigger your system grows and the more packages you integrate into your software,",
+   "zh": "你的系统越大，软件里集成的包越多，"
+  },
+  {
+   "en": "the more likely you are to find yourself, one day, in this pit of despair.",
+   "zh": "你就越有可能在某一天发现自己掉进了这个绝望的深坑。"
+  }
+ ],
+ [
+  {
+   "en": "In systems with many dependencies, releasing new package versions can quickly become a nightmare.",
+   "zh": "在依赖很多的系统里，发布新版本的包很快就会变成一场噩梦。"
+  },
+  {
+   "en": "If the dependency specifications are too tight, you are in danger of version lock (the inability",
+   "zh": "如果依赖的要求定得太死，你就有被版本锁死的危险（也就是"
+  },
+  {
+   "en": "to upgrade a package without having to release new versions of every dependent package).",
+   "zh": "想升级一个包，就得把每个依赖它的包都发一个新版本）。"
+  },
+  {
+   "en": "If dependencies are specified too loosely, you will inevitably be bitten by version promiscuity",
+   "zh": "如果依赖的要求定得太松，你又免不了被“版本滥用”咬一口"
+  },
+  {
+   "en": "(assuming compatibility with more future versions than is reasonable).",
+   "zh": "（也就是不合理地假定和太多未来的版本都兼容）。"
+  },
+  {
+   "en": "Dependency hell is where you are when version lock and/or version promiscuity prevent you from easily and safely moving your project forward.",
+   "zh": "当版本锁死或版本滥用让你没法轻松、安全地推进项目时，你就身在依赖地狱里了。"
+  }
+ ],
+ [
+  {
+   "en": "As a solution to this problem, we propose a simple set of rules and requirements that dictate how version numbers are assigned and incremented.",
+   "zh": "为了解决这个问题，我们提出一套简单的规则和要求，规定版本号怎样分配、怎样递增。"
+  },
+  {
+   "en": "These rules are based on but not necessarily limited to pre-existing widespread common practices in use in both closed and open-source software.",
+   "zh": "这些规则基于闭源和开源软件里早已广泛使用的通行做法，但不一定局限于此。"
+  },
+  {
+   "en": "For this system to work, you first need to declare a public API.",
+   "zh": "要让这套办法行得通，你首先要声明一份公开的 API。"
+  },
+  {
+   "en": "This may consist of documentation or be enforced by the code itself.",
+   "zh": "它可以是一份文档，也可以由代码本身来强制规定。"
+  },
+  {
+   "en": "Regardless, it is important that this API be clear and precise.",
+   "zh": "无论哪种方式，重要的是这份 API 清楚而准确。"
+  },
+  {
+   "en": "Once you identify your public API, you communicate changes to it with specific increments to your version number.",
+   "zh": "一旦确定了公开的 API，你就用版本号的特定递增来告诉别人它有了什么变化。"
+  },
+  {
+   "en": "Consider a version format of X.Y.Z (Major.Minor.Patch).",
+   "zh": "设想版本号的格式是 X.Y.Z（主版本号.次版本号.修订号）。"
+  },
+  {
+   "en": "Bug fixes not affecting the API increment the patch version,",
+   "zh": "不影响 API 的缺陷修复，递增修订号；"
+  },
+  {
+   "en": "backward compatible API additions/changes increment the minor version,",
+   "zh": "向后兼容的 API 新增或修改，递增次版本号；"
+  },
+  {
+   "en": "and backward incompatible API changes increment the major version.",
+   "zh": "不向后兼容的 API 修改，递增主版本号。"
+  }
+ ]
+]

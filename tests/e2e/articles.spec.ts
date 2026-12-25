@@ -46,6 +46,28 @@ async function backToList(page: Page) {
   await page.keyboard.press('Escape')
   await expect(box(page)).toBeVisible()
 }
+type SavedKeys = { word: string; timing: number[]; mistakes?: Record<number, string[]>; isHidden?: true }
+type SavedRecord = { id: string; article: string; line: number; mode: string; keys?: SavedKeys[] }
+/** The typed sentences in the database, oldest first. */
+const readRecords = (page: Page) =>
+  page.evaluate(
+    () =>
+      new Promise<SavedRecord[]>((resolve) => {
+        const open = indexedDB.open('ArticleDB')
+        open.onsuccess = () => {
+          const request = open.result.transaction('records').objectStore('records').getAll()
+          request.onsuccess = () => {
+            open.result.close()
+            resolve(request.result)
+          }
+        }
+      }),
+  )
+/** The words of each record, and what else its keys say, without the times. */
+const readKeys = async (page: Page) =>
+  (await readRecords(page)).map(({ keys }) => keys?.map(({ timing, ...rest }) => ({ ...rest, timeCount: timing.length })))
+const keysOf = (words: string[]) => words.map((word) => ({ word, timeCount: word.length - 1 }))
+
 /** How often the fox was typed to the end, as saved in the database. */
 const readFinishCount = (page: Page) =>
   page.evaluate(
@@ -306,6 +328,100 @@ test.describe('the library', () => {
     await expect(results(page)).toContainText('整篇打完了')
   })
 
+  test('a text under a license names its author, the license and the changes', async ({ page }) => {
+    await open(page)
+    await kind(page, '技术').click()
+    await expect(library(page).getByRole('listitem')).toHaveCount(25)
+    await openArticle(page, '把依赖写清楚')
+    // Where the text is shown, and not only after the last sentence.
+    const title = page.getByRole('heading', { name: 'Declare Your Dependencies' }).locator('..')
+    await expect(title).toContainText('把依赖写清楚，Adam Wiggins，2011 · MIT 许可')
+    await expect(title.getByRole('link', { name: 'MIT 许可' })).toHaveAttribute(
+      'href',
+      'https://github.com/heroku/12factor/blob/master/LICENSE',
+    )
+    // The link does not take the keys from the text.
+    await page.keyboard.press('Tab')
+    await type(page, readText('dependencies'))
+    await expect(results(page)).toContainText('出处：Adam Wiggins，2011。')
+    await expect(results(page).getByRole('link', { name: 'heroku/12factor' })).toHaveAttribute('href', 'https://github.com/heroku/12factor')
+    await expect(results(page).getByRole('link', { name: 'MIT 许可' })).toHaveAttribute('href', /12factor\/blob\/master\/LICENSE$/)
+    await expect(results(page)).toContainText('有改动：去掉了链接和强调标记、中间有省略 · 中文由 AI 翻译')
+
+    // The public domain has no text of a license to link to, and asks for no name at the top.
+    await backToList(page)
+    await openArticle(page, '怎样写注释')
+    await expect(current(page)).toBeVisible()
+    await expect(page.getByTestId('license')).toHaveCount(0)
+    await type(page, readText('comments'))
+    await expect(results(page)).toContainText('python/peps · 公有领域')
+    await expect(results(page)).toContainText('有改动：去掉了链接和强调标记 · 中文由 AI 翻译')
+
+    // An author who died long ago needs no license.
+    await backToList(page)
+    await kind(page, '故事').click()
+    await expect(library(page).getByRole('listitem')).toHaveCount(16)
+    await openArticle(page, '苏格拉底的小房子')
+    await expect(page.getByTestId('license')).toHaveCount(0)
+    await type(page, readText('socrates'))
+    await expect(results(page).getByRole('link', { name: 'GITenberg/Fifty-Famous-Stories-Retold_18442' })).toBeVisible()
+    await expect(results(page)).not.toContainText('许可')
+    await expect(results(page)).not.toContainText('有改动')
+  })
+
+  // A dash at the end of a line, and a quotation mark that stands alone after a space.
+  for (const [id, name] of [
+    ['jane', '我们是平等的'],
+    ['perfect', '没有完美的代码'],
+  ]) {
+    test(`punctuation on its own does not stop the typing of ${id}`, async ({ page }) => {
+      await open(page)
+      await openArticle(page, name)
+      await type(page, readText(id))
+      await expect(results(page)).toContainText('整篇打完了')
+      await expect(results(page)).toContainText('100%')
+      // Without the keys for the punctuation, the space takes it along.
+      await button(page, '再打一遍').or(button(page, '挖空再打一遍')).first().waitFor()
+    })
+  }
+
+  test('a new article of the library has its keys too, and is in the statistics', async ({ page }) => {
+    await open(page)
+    await kind(page, '故事').click()
+    await openArticle(page, '苏格拉底的小房子')
+    const lines = readText('socrates')
+    await page.keyboard.type('thx')
+    await expect(current(page).locator('[data-state="right"]')).toHaveCount(0)
+    await type(page, lines)
+    await expect(results(page)).toContainText('整篇打完了')
+    await expect.poll(async () => (await readRecords(page)).length).toBe(lines.length)
+    const records = await readRecords(page)
+    expect(records.every(({ article, keys }) => article === 'socrates' && keys && keys.length > 0)).toBe(true)
+    expect(records[0].keys?.[0]).toMatchObject({ word: 'There', mistakes: { 2: ['x'] } })
+
+    await page.getByRole('link', { name: '查看数据统计' }).click()
+    const articles = page.locator('#stats-articles')
+    await expect(articles.getByRole('heading', { name: '打完 1 篇文章' })).toBeVisible()
+    const row = articles.getByRole('list').first().getByRole('listitem')
+    await expect(row).toHaveCount(1)
+    await expect(row).toContainText('苏格拉底的小房子')
+    await expect(row).toContainText('Socrates and His House')
+  })
+
+  test('the list leads to the notices of the licenses', async ({ page }) => {
+    await open(page)
+    await expect(library(page)).toContainText('要么按许可使用并写明了作者')
+    await library(page)
+      .getByText(/^原文来自 \d+ 个/)
+      .click()
+    const link = library(page).getByRole('link', { name: '许可声明' })
+    const address = new URL((await link.getAttribute('href')) ?? '', page.url()).href
+    const notices = await (await page.request.get(address)).text()
+    expect(notices).toContain('Copyright (c) 2012 Adam Wiggins')
+    expect(notices).toContain('The above copyright notice and this permission notice shall be included')
+    expect(notices).toContain('Content based on github.com/github/opensource.guide used under the CC-BY-4.0 license')
+  })
+
   test('every article can be opened', async ({ page }) => {
     test.slow()
     await open(page)
@@ -360,6 +476,57 @@ test.describe('the ways to type', () => {
     await expect(results(page)).toContainText('又打了一遍')
     await page.goto('/word-book')
     await expect(page.getByText('hot', { exact: true })).toBeVisible()
+  })
+
+  test('a typed sentence has the keys of its words, for the statistics', async ({ page }) => {
+    await open(page)
+    await openArticle(page)
+    await type(page, FOX.slice(0, 1))
+    await page.keyboard.type('whx')
+    // The word starts over.
+    await expect(current(page).locator('[data-state="right"]')).toHaveCount(0)
+    await type(page, FOX.slice(1, 2))
+    await expect(text(page)).toHaveText(FOX[2])
+    // A wrong letter at the start is meant for the J, and not for the quotation mark before it.
+    await page.keyboard.type('k')
+    await expect(current(page).locator('[data-state="wrong"]')).toHaveCount(1)
+    await expect(current(page).locator('[data-state="wrong"]')).toHaveCount(0)
+    // The quotation marks, the comma and the full stop do not have to be typed.
+    await page.keyboard.type('just the thing to quench my thirst quoth he ', { delay: 20 })
+    const third = keysOf(['Just', 'the', 'thing', 'to', 'quench', 'my', 'thirst', 'quoth', 'he'])
+    Object.assign(third[0], { mistakes: { 0: ['k'] } })
+    // The sentence is typed with its last letter. The full stop after it is too late for the record.
+    const second = keysOf(FOX[1].replace('.', '').split(' '))
+    Object.assign(second[0], { mistakes: { 2: ['x'] } })
+    await expect.poll(() => readKeys(page)).toEqual([keysOf(FOX[0].split(' ')), second, third])
+    const records = await readRecords(page)
+    const times = (records[2].keys ?? []).flatMap(({ timing }) => timing)
+    expect(times.every((gap) => Number.isInteger(gap) && gap >= 10 && gap <= 6000)).toBe(true)
+  })
+
+  test('the keys of hidden words say so, and those of the other words do not', async ({ page }) => {
+    await open(page)
+    await openArticle(page)
+    await page.keyboard.type('onx')
+    await expect(current(page).locator('[data-state="right"]')).toHaveCount(0)
+    await type(page, FOX)
+    await button(page, '挖空再打一遍').click()
+    const blanks = current(page).locator('[data-state="blank"]')
+    await expect(blanks.first()).toBeVisible()
+    const blankCount = await blanks.count()
+    await type(page, FOX.slice(0, 1))
+    await expect.poll(async () => (await readRecords(page)).length).toBe(FOX.length + 1)
+    const records = await readRecords(page)
+    expect(records.slice(0, FOX.length).every(({ keys = [] }) => keys.length > 0 && keys.every(({ isHidden }) => !isHidden))).toBe(true)
+    const { mode, keys = [] } = records[FOX.length]
+    expect(mode).toBe('cloze')
+    expect(keys.map(({ word }) => word)).toEqual(FOX[0].split(' '))
+    const hidden = keys.filter(({ isHidden }) => isHidden).map(({ word }) => word)
+    // Each letter is a blank.
+    expect(hidden.join('')).toHaveLength(blankCount)
+    // The word with the mistake is one of them.
+    expect(hidden).toContain('One')
+    expect(hidden.length).toBeLessThan(keys.length)
   })
 
   test('the second round hides words, and is compared only with the same way', async ({ page }) => {
@@ -899,11 +1066,16 @@ test.describe('what is saved', () => {
     await page.goto('/')
     await openData(page)
     const backup = await saveBackup(page)
+    // With the last sentence, which can still be on its way to the database, and with the keys of each.
+    const { records } = (backup as BackupFile & { articles: { records: SavedRecord[] } }).articles
+    expect(records).toHaveLength(4)
+    expect(records.every(({ keys }) => keys && keys.length > 0)).toBe(true)
 
     const device = await openDevice(browser)
     await openData(device)
     await merge(device, backup)
     await expect(device.getByText('多了 1 篇自己贴的文章。')).toBeVisible()
+    expect(await readRecords(device)).toEqual([...records].sort((a, b) => (a.id < b.id ? -1 : 1)))
     await closeData(device)
     await device.getByRole('link', { name: '文章', exact: true }).click()
     await expect(place(device, '狐狸和葡萄')).toHaveText('第 4 / 8 句')

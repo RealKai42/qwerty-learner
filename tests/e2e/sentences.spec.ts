@@ -82,6 +82,7 @@ type Saved = {
   correctCount: number
   wrongCount: number
   mistakes: { word: string; count: number; isPeeked?: boolean }[]
+  keys?: { word: string; timing: number[]; mistakes?: Record<number, string[]>; isHidden?: true }[]
   isSkipped?: boolean
 }
 
@@ -812,6 +813,85 @@ test.describe('a group', () => {
 })
 
 test.describe('records', () => {
+  /** The keys of the first record, with the count of the times in place of the times themselves. */
+  const readKeys = async (page: Page) => {
+    const [record] = await readRecords(page)
+    return record?.keys?.map(({ timing, ...keys }) => ({ ...keys, timeCount: timing.length }))
+  }
+  const keysOf = (words: string[]) => words.map((word) => ({ word, timeCount: word.length - 1 }))
+  /** The sentence is typed with its last letter. The full stop after it is too late for the record. */
+  const FIRST_WORDS = FIRST.replace(/\.$/, '').split(' ')
+
+  test('a record has the keys of each word: the characters that were typed, the time of each, and the wrong keys', async ({ page }) => {
+    await open(page)
+    await type(page, 'i had to cx')
+    // The word starts over.
+    await expect(right(page)).toHaveCount(6)
+    // Without the capital letter, the apostrophe and the full stop, which do not have to be typed.
+    await type(page, 'cancel the order because we didnt have enough money', 30)
+    const words = ['I', 'had', 'to', 'cancel', 'the', 'order', 'because', 'we', 'didnt', 'have', 'enough', 'money']
+    const expected = keysOf(words)
+    Object.assign(expected[3], { mistakes: { 1: ['x'] } })
+    await expect.poll(() => readKeys(page)).toEqual(expected)
+
+    const [{ keys = [], time }] = await readRecords(page)
+    const times = keys.flatMap(({ timing }) => timing)
+    expect(times.every((gap) => Number.isInteger(gap) && gap >= 0)).toBe(true)
+    // The last eight words were typed with 30 ms between two keys. The time of the sentence has the spaces as well.
+    const lastTimes = keys.slice(4).flatMap(({ timing }) => timing)
+    expect(Math.min(...lastTimes)).toBeGreaterThanOrEqual(15)
+    expect(times.reduce((sum, gap) => sum + gap, 0)).toBeLessThanOrEqual(time)
+  })
+
+  test('with input that stays, a wrong key is kept at its place, also after it is corrected', async ({ page }) => {
+    await open(page, { onMistake: 'continue' })
+    await type(page, 'I hxd tx')
+    await page.keyboard.press('Backspace')
+    await type(page, `o${FIRST.slice('I had to'.length)}`)
+    const expected = keysOf(FIRST_WORDS)
+    Object.assign(expected[1], { mistakes: { 1: ['x'] } })
+    Object.assign(expected[2], { mistakes: { 1: ['x'] } })
+    await expect.poll(() => readKeys(page)).toEqual(expected)
+  })
+
+  test('the keys of a word that was not in view say so', async ({ page }) => {
+    await open(page, { hint: 'translation' })
+    await type(page, FIRST)
+    await expect.poll(() => readKeys(page)).toEqual(keysOf(FIRST_WORDS).map((keys) => ({ ...keys, isHidden: true })))
+  })
+
+  test('a refresh keeps the wrong keys of the current sentence', async ({ page }) => {
+    await open(page)
+    await type(page, 'I hxd')
+    await expect(right(page)).toHaveCount(1)
+    await page.reload()
+    await expect(current(page)).toBeVisible()
+    await type(page, FIRST)
+    const expected = keysOf(FIRST_WORDS)
+    Object.assign(expected[1], { mistakes: { 1: ['x'] } })
+    await expect.poll(() => readKeys(page)).toEqual(expected)
+  })
+
+  test('a record that is saved on the next visit, or twice, keeps its keys', async ({ page }) => {
+    await open(page)
+    await page.evaluate(() => {
+      IDBObjectStore.prototype.put = () => {
+        throw new DOMException('full', 'QuotaExceededError')
+      }
+    })
+    await type(page, FIRST)
+    await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('unsavedSentences') ?? '[]').length)).toBe(1)
+    await page.reload()
+    await expect.poll(() => readKeys(page)).toEqual(keysOf(FIRST_WORDS))
+
+    // The page closes after the database has the record, and before the copy is gone. The copy is saved once more.
+    const [record] = await readRecords(page)
+    await page.evaluate((record) => localStorage.setItem('unsavedSentences', JSON.stringify([record])), record)
+    await page.reload()
+    await expect.poll(() => page.evaluate(() => localStorage.getItem('unsavedSentences'))).toBeNull()
+    expect(await readRecords(page)).toEqual([record])
+  })
+
   test('a refresh keeps the place and the mistakes of the current sentence', async ({ page }) => {
     await open(page)
     await type(page, `${FIRST} the pxlice`)
@@ -1105,6 +1185,29 @@ test.describe('backup', () => {
     await page.goto('/sentences')
     await expect(page.getByText('复习')).toHaveCount(2)
     await expect(current(page)).toHaveAttribute('data-mode', 'translation')
+  })
+
+  test('keys come along with a backup, and broken ones are left out without the record', async ({ page }) => {
+    await page.goto('/')
+    await openData(page)
+    const backup = await saveBackup(page)
+    const keys = [{ word: 'cancel', timing: [100, 90, 80, 120, 95], mistakes: { 2: ['m'] } }]
+    await merge(page, {
+      ...backup,
+      sentences: [
+        sentence('0a', { keys }),
+        sentence('0b', { keys: 'none' }),
+        sentence('0c', { keys: [{ word: 'cancel', timing: ['fast'] }] }),
+        sentence('0d', { keys: [{ word: 'cancel', timing: [], mistakes: { 0: 'x' } }] }),
+      ],
+    } as BackupFile)
+    const records = await readRecords(page)
+    expect(records.map(({ id, keys }) => [id, keys])).toEqual([
+      ['0a', keys],
+      ['0b', undefined],
+      ['0c', undefined],
+      ['0d', undefined],
+    ])
   })
 
   test('a broken sentence is found before the merge, and an old backup has none', async ({ page }) => {

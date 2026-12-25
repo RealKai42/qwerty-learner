@@ -239,21 +239,21 @@ export default function ArticlePage({ id }: { id: string }) {
     saveProgress(progress)
     setRound({ ...round, progress })
   }
-  const onLineTyped = (at: number, mode: SentenceMode, result: Omit<LineResult, 'words'>) => {
+  const onLineTyped = (at: number, mode: SentenceMode, { keys, ...result }: Omit<LineResult, 'words'>) => {
     const round = roundRef.current
     const exercise = exerciseRef.current
     if (!article || !round) return
     const line = article.lines[at].id
     const withResult = (results: Results) => new Map(results).set(line, { ...result, mode })
     if (exercise) {
-      saveArticleRecord({ article: id, round: exercise.round, line, mode, ...result })
+      saveArticleRecord({ article: id, round: exercise.round, line, mode, ...result, keys })
       return setExercise({ ...exercise, results: withResult(exercise.results) })
     }
     const results = withResult(round.results)
     // The page can be closed before the space after the sentence.
     const next = Math.min(at + 1, article.lines.length - 1)
     const progress = touch({ ...round.progress, ...placeAt(article, results, next) })
-    saveArticleRecord({ article: id, round: progress.round, line, mode, ...result }, progress)
+    saveArticleRecord({ article: id, round: progress.round, line, mode, ...result, keys }, progress)
     setRound({ progress, results })
   }
   const onFinish = (mode: SentenceMode) => {

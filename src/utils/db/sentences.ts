@@ -1,8 +1,13 @@
 import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
+import type { WordKeys } from './word-keys'
+import { withValidKeys } from './word-keys'
 import { noteRemaining } from '@/utils/backup-folder/removed'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
+
+export type { WordKeys }
+export { withValidKeys }
 
 /** How much of the sentence is in view: all of it, all but the words to remember, only the translation, or nothing. */
 export type SentenceMode = 'copy' | 'cloze' | 'translation' | 'dictation'
@@ -31,6 +36,8 @@ export interface ISentenceRecord {
   correctCount: number
   wrongCount: number
   mistakes: SentenceMistake[]
+  /** One for each word that was typed. */
+  keys?: WordKeys[]
   /** The user went on without typing it. */
   isSkipped?: boolean
 }
@@ -76,7 +83,7 @@ let unsaved: ISentenceRecord[] = readUnsaved()
 function readUnsaved(): ISentenceRecord[] {
   try {
     const saved = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? '[]')
-    return Array.isArray(saved) ? saved.filter(isSentenceRecord) : []
+    return Array.isArray(saved) ? saved.filter(isSentenceRecord).map(withValidKeys) : []
   } catch {
     return []
   }
@@ -142,7 +149,7 @@ export async function readSentences(): Promise<ISentenceRecord[]> {
 export function parseSentences(records: unknown): ISentenceRecord[] {
   if (records === undefined) return []
   if (!Array.isArray(records) || !records.every(isSentenceRecord)) throw new Error('The backup has a broken sentence')
-  return records
+  return records.map(withValidKeys)
 }
 
 /** The records that are not here yet. */

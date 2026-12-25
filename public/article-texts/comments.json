@@ -1,0 +1,50 @@
+[
+ [
+  {
+   "en": "Comments that contradict the code are worse than no comments.",
+   "zh": "和代码相矛盾的注释，比没有注释更糟。"
+  },
+  {
+   "en": "Always make a priority of keeping the comments up-to-date when the code changes!",
+   "zh": "代码一改，永远要优先把注释也更新！"
+  }
+ ],
+ [
+  {
+   "en": "Comments should be complete sentences.",
+   "zh": "注释应该是完整的句子。"
+  },
+  {
+   "en": "The first word should be capitalized, unless it is an identifier that begins with a lower case letter (never alter the case of identifiers!).",
+   "zh": "第一个词应该大写，除非它是以小写字母开头的标识符（绝不要改变标识符的大小写！）。"
+  }
+ ],
+ [
+  {
+   "en": "Block comments generally consist of one or more paragraphs built out of complete sentences, with each sentence ending in a period.",
+   "zh": "块注释通常由一段或几段完整的句子组成，每句话以句号结尾。"
+  }
+ ],
+ [
+  {
+   "en": "You should use one or two spaces after a sentence-ending period in multi-sentence comments, except after the final sentence.",
+   "zh": "在有多句话的注释里，句末的句号后面应该空一格或两格，最后一句除外。"
+  }
+ ],
+ [
+  {
+   "en": "Ensure that your comments are clear and easily understandable to other speakers of the language you are writing in.",
+   "zh": "要确保你的注释清楚明白，让其他说这门语言的人容易看懂。"
+  }
+ ],
+ [
+  {
+   "en": "Python coders from non-English speaking countries: please write your comments in English,",
+   "zh": "来自非英语国家的 Python 程序员：请用英语写注释，"
+  },
+  {
+   "en": "unless you are 120% sure that the code will never be read by people who don't speak your language.",
+   "zh": "除非你百分之一百二十地确定，这段代码永远不会被不懂你的语言的人读到。"
+  }
+ ]
+]

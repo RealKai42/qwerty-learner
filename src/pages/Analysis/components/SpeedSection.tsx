@@ -5,6 +5,7 @@ import { PAUSE_FACTOR, getAccuracy, getHesitantWords, getPairs, getSpeed, getTre
 import Bars from './Bars'
 import LineChart from './LineChart'
 import { Columns, Figure, Section } from './Section'
+import TextSpeed, { getTextWeeks } from './TextSpeed'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -57,9 +58,17 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
     </Columns>
   )
 
+  const textWeeks = getTextWeeks(stats.texts)
+  const textSpeed = textWeeks && <TextSpeed weeks={textWeeks} today={today} />
+
   if (!trend) {
     return (
-      <Section id="stats-speed" title={t('analysis.speed.empty')} note={t('analysis.speed.emptyNote')}>
+      <Section
+        id="stats-speed"
+        title={t('analysis.speed.empty')}
+        note={textSpeed ? t('analysis.speed.note') : t('analysis.speed.emptyNote')}
+      >
+        {textSpeed}
         {details}
       </Section>
     )
@@ -116,6 +125,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
           />
         </Figure>
       </Columns>
+      {textSpeed}
       {details}
     </Section>
   )

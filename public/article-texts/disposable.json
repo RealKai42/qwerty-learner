@@ -1,0 +1,44 @@
+[
+ [
+  {
+   "en": "The twelve-factor app's processes are disposable, meaning they can be started or stopped at a moment's notice.",
+   "zh": "十二要素应用的进程是可以随时丢弃的，也就是说，它们可以说开就开，说停就停。"
+  },
+  {
+   "en": "This facilitates fast elastic scaling, rapid deployment of code or config changes, and robustness of production deploys.",
+   "zh": "这有利于快速弹性伸缩，有利于迅速部署代码或配置的改动，也让生产环境的部署更稳健。"
+  }
+ ],
+ [
+  {
+   "en": "Processes should strive to minimize startup time.",
+   "zh": "进程应该尽量缩短启动时间。"
+  },
+  {
+   "en": "Ideally, a process takes a few seconds from the time the launch command is executed until the process is up and ready to receive requests or jobs.",
+   "zh": "理想情况下，从执行启动命令到进程准备好接收请求或任务，只需要几秒钟。"
+  },
+  {
+   "en": "Short startup time provides more agility for the release process and scaling up;",
+   "zh": "启动时间短，发布和扩容就更灵活；"
+  },
+  {
+   "en": "and it aids robustness, because the process manager can more easily move processes to new physical machines when warranted.",
+   "zh": "也更稳健，因为必要时进程管理器可以更轻松地把进程挪到新的机器上。"
+  }
+ ],
+ [
+  {
+   "en": "Processes shut down gracefully when they receive a SIGTERM signal from the process manager.",
+   "zh": "进程收到进程管理器发来的 SIGTERM 信号时，会优雅地关闭。"
+  },
+  {
+   "en": "For a web process, graceful shutdown is achieved by ceasing to listen on the service port (thereby refusing any new requests),",
+   "zh": "对 Web 进程来说，优雅关闭就是停止监听服务端口（从而拒绝新的请求），"
+  },
+  {
+   "en": "allowing any current requests to finish, and then exiting.",
+   "zh": "让正在处理的请求做完，然后退出。"
+  }
+ ]
+]

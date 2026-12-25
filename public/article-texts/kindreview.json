@@ -1,0 +1,50 @@
+[
+ [
+  {
+   "en": "In general, it is important to be courteous and respectful while also being very clear and helpful to the developer whose code you are reviewing.",
+   "zh": "一般来说，对你正在评审其代码的开发者，要有礼貌、尊重对方，同时也要说得清楚、帮得上忙。"
+  },
+  {
+   "en": "One way to do this is to be sure that you are always making comments about the code and never making comments about the developer.",
+   "zh": "一个办法是：始终只评论代码，绝不评论写代码的人。"
+  },
+  {
+   "en": "You don't always have to follow this practice, but you should definitely use it when saying something that might otherwise be upsetting or contentious.",
+   "zh": "你不必每次都这样做，但当你要说的话可能让人不快或引起争议时，一定要这样做。"
+  },
+  {
+   "en": "For example:",
+   "zh": "比如："
+  }
+ ],
+ [
+  {
+   "en": "Bad: \"Why did you use threads here when there's obviously no benefit to be gained from concurrency?\"",
+   "zh": "不好的写法：“这里明明用并发得不到任何好处，你为什么要用线程？”"
+  }
+ ],
+ [
+  {
+   "en": "Good: \"The concurrency model here is adding complexity to the system without any actual performance benefit that I can see.",
+   "zh": "好的写法：“这里的并发模型增加了系统的复杂度，而我看不出它带来了什么实际的性能提升。"
+  },
+  {
+   "en": "Because there's no performance benefit, it's best for this code to be single-threaded instead of using multiple threads.\"",
+   "zh": "既然没有性能上的好处，这段代码最好写成单线程，不要用多线程。”"
+  }
+ ],
+ [
+  {
+   "en": "One thing you'll notice about the \"good\" example from above is that it helps the developer understand why you are making your comment.",
+   "zh": "你会注意到，上面那个“好”的例子能帮开发者明白你为什么提这条意见。"
+  },
+  {
+   "en": "You don't always need to include this information in your review comments,",
+   "zh": "评审意见里不一定每次都要写上这些，"
+  },
+  {
+   "en": "but sometimes it's appropriate to give a bit more explanation around your intent, the best practice you're following, or how your suggestion improves code health.",
+   "zh": "但有时候多解释几句是合适的：你的用意是什么，你遵循的是哪条最佳实践，你的建议怎样改善代码的健康。"
+  }
+ ]
+]
