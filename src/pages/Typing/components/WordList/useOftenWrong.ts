@@ -52,8 +52,8 @@ export function useOftenWrong(
 ): ReadonlyMap<string, OftenWrong> {
   const loaded = useSyncExternalStore(subscribe, () => past)
   const records = loaded?.words === words && loaded.practiceId === practiceId ? loaded.records : undefined
-  // A refresh in the middle of a word leaves its mistakes in the database, and the practice does not know that record.
-  const unfinishedWord = userInputLogs[index]?.wrongCount > 0 ? words[index]?.name : undefined
+  const currentWord = words[index]?.name
+  const hasMistake = userInputLogs[index]?.wrongCount > 0
 
   return useMemo(() => {
     const result = new Map<string, OftenWrong>()
@@ -66,7 +66,13 @@ export function useOftenWrong(
       const dict = idDictionaryMap[record.dict]
       if (thisPractice.has(record.id) || (dict && dict.language !== language)) return
       const day = getDay(record.timeStamp)
-      const isUnfinished = record.word === unfinishedWord && day === today && !sorted.slice(i + 1).some(({ word }) => word === record.word)
+      // The mistakes in the word on show are in the database before its end, and the practice does not know that record.
+      // After a refresh in the middle of the word, it does not know the mistakes either, and the record has no times yet.
+      const isUnfinished =
+        record.word === currentWord &&
+        day === today &&
+        (hasMistake || (record.wrongCount > 0 && record.timing.length < record.word.length - 1)) &&
+        !sorted.slice(i + 1).some(({ word }) => word === record.word)
       if (isUnfinished) return
       const ofWord = days.get(record.word) ?? new Map<string, SavedRecord>()
       if (!ofWord.has(day)) ofWord.set(day, record)
@@ -79,5 +85,5 @@ export function useOftenWrong(
     })
     return result
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [records, wordRecordIds.length, unfinishedWord, language])
+  }, [records, wordRecordIds.length, currentWord, hasMistake, language])
 }

@@ -153,6 +153,45 @@ test('a word that often went wrong on earlier days has a note, and a slip or a b
   await expect(row(page, 1)).toHaveAttribute('aria-current', 'true')
 })
 
+test('a refresh in the middle of a word does not turn its mistake into an earlier one', async ({ page }) => {
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('wordRecords', 'readwrite')
+          const now = Math.floor(Date.now() / 1000)
+          for (const daysAgo of [2, 1]) {
+            transaction
+              .objectStore('wordRecords')
+              .add({
+                word: 'cancel',
+                dict: 'cet4',
+                chapter: 0,
+                timeStamp: now - daysAgo * 86400,
+                timing: [],
+                wrongCount: 1,
+                mistakes: { 0: ['x'] },
+              })
+          }
+          transaction.oncomplete = () => {
+            open.result.close()
+            resolve()
+          }
+        }
+      }),
+  )
+  await page.reload()
+  await startTyping(page, 'cancel')
+  await page.keyboard.type('cax', { delay: 40 })
+  await page.waitForTimeout(600)
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(row(page, 1)).toHaveAttribute('aria-current', 'true')
+  await page.waitForTimeout(500)
+  await expect(list(page).getByText(/之前常打错/)).toHaveCount(0)
+})
+
 test('the mistakes of this practice do not count as earlier ones', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('loopWordConfig', JSON.stringify({ times: 3 })))
   await page.reload()

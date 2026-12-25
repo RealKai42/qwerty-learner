@@ -171,9 +171,9 @@ function TypedWord({ text, wrongLetters = [] }: { text: string; wrongLetters?: n
 
 /**
  * The part of speech at the start of a meaning, such as "adj." or "vt. & vi.". What follows is the meaning, and not
- * the rest of a name or a sentence, as in "Math.PI", "um..." or "Mr. Perry".
+ * the rest of a name or a sentence, as in "Math.PI", "path.basename()", "um..." or "Mr. Perry".
  */
-const PART_OF_SPEECH = /^((?!(?:mrs?|ms|dr|etc)\.)[a-z]{1,7}\.(?:\s?[&/,]\s?[a-z]{1,7}\.)*)(?![.\w(])\s*(?=\S)/i
+const PART_OF_SPEECH = /^((?!(?:mrs?|ms|dr|etc)\.)[a-z]{1,7}\.(?:\s?[&/,]\s?[a-z]{1,7}\.)*)(?![.\w]|\([ -~])\s*(?=\S)/i
 
 /** A meaning with its part of speech in a quieter colour, so that the eye lands on the meaning itself. */
 function Meaning({ text }: { text: string }) {
