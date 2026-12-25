@@ -1,5 +1,5 @@
 import { useRepeatChapter } from '../../hooks/useRepeatChapter'
-import { TypingContext, TypingStateActionType } from '../../store'
+import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
 import UndoToast from '@/components/UndoToast'
 import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
@@ -17,14 +17,18 @@ const UNDO_DURATION = 6000
 
 type StartButtonProps = {
   isLoading: boolean
+  /** Read when the chapter starts over. The numbers in it change all the time. */
+  getState: () => TypingState
   /** The word that the chapter goes on with, when the user has come back from another chapter. */
   resumedIndex: number | undefined
 }
 
-export default function StartButton({ isLoading, resumedIndex }: StartButtonProps) {
+export default function StartButton({ isLoading, getState, resumedIndex }: StartButtonProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state, dispatch } = useContext(TypingContext)!
+  const dispatch = useContext(TypingDispatchContext)!
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const { isTyping, isFinished, words } = useContext(PracticeStatusContext)!
   const [beforeRestart, setBeforeRestart] = useState<TypingState>()
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
@@ -33,19 +37,20 @@ export default function StartButton({ isLoading, resumedIndex }: StartButtonProp
   const { language } = useAtomValue(currentDictInfoAtom)
   const needsKeyboard = useNeedsKeyboard()
   // A tap cannot start words that only a keyboard can type. A text area may still open the on-screen keyboard.
-  const isWaitingForKeyboard = needsKeyboard && !state.isTyping && !usesTextArea(language)
+  const isWaitingForKeyboard = needsKeyboard && !isTyping && !usesTextArea(language)
   // Until the words are here, a tap would be lost without a sign.
   const isDisabled = isLoading || isWaitingForKeyboard
-  const label = t(state.isTyping ? 'start.pause' : 'start.start')
+  const label = t(isTyping ? 'start.pause' : 'start.start')
 
   const onToggleIsTyping = useCallback(() => {
     !isLoading && dispatch({ type: TypingStateActionType.TOGGLE_IS_TYPING })
   }, [isLoading, dispatch])
 
   const onClickRestart = useCallback(() => {
+    const state = getState()
     if (state.timerData.time > 0 || state.chapterData.index > 0) setBeforeRestart(state)
     repeatChapter(randomConfig.isOpen)
-  }, [repeatChapter, randomConfig.isOpen, state])
+  }, [repeatChapter, randomConfig.isOpen, getState])
 
   useEffect(() => {
     if (!beforeRestart) return
@@ -57,7 +62,6 @@ export default function StartButton({ isLoading, resumedIndex }: StartButtonProp
   useEffect(() => setBeforeRestart(undefined), [currentDictId, currentChapter])
 
   const [isResumeShown, setIsResumeShown] = useState(false)
-  const { words } = state.chapterData
   useEffect(() => {
     setIsResumeShown(resumedIndex !== undefined)
     if (resumedIndex === undefined) return
@@ -72,13 +76,13 @@ export default function StartButton({ isLoading, resumedIndex }: StartButtonProp
     setBeforeRestart(undefined)
   }
 
-  const isIgnored = useStableCallback((event: KeyboardEvent) => isDialogOpen() || (!state.isTyping && isKeyForControl(event)))
+  const isIgnored = useStableCallback((event: KeyboardEvent) => isDialogOpen() || (!isTyping && isKeyForControl(event)))
   // The result screen owns Enter once the chapter is finished.
   useHotkeys(
     'enter',
     onToggleIsTyping,
     {
-      enabled: !state.isFinished,
+      enabled: !isFinished,
       enableOnFormTags: true,
       preventDefault: true,
       ignoreEventWhen: isIgnored,
@@ -90,7 +94,7 @@ export default function StartButton({ isLoading, resumedIndex }: StartButtonProp
     <>
       <div className="group relative">
         <button
-          className={`w-16 ${state.isTyping ? SECONDARY_BUTTON : PRIMARY_BUTTON}`}
+          className={`w-16 ${isTyping ? SECONDARY_BUTTON : PRIMARY_BUTTON}`}
           type="button"
           disabled={isDisabled}
           onClick={(e) => {
@@ -124,22 +128,17 @@ export default function StartButton({ isLoading, resumedIndex }: StartButtonProp
         )}
       </div>
       <div role="status" className="pointer-events-none fixed inset-x-0 top-16 z-20 flex justify-center">
-        {isResumeShown &&
-          !beforeRestart &&
-          !isLoading &&
-          !state.isFinished &&
-          resumedIndex !== undefined &&
-          resumedIndex < words.length && (
-            <UndoToast
-              text={t('start.resumed', { number: resumedIndex + 1 })}
-              action={t('start.fromBeginning')}
-              onUndo={() => {
-                setIsResumeShown(false)
-                onClickRestart()
-              }}
-            />
-          )}
-        {beforeRestart && !state.isFinished && <UndoToast text={t('start.restarted')} onUndo={undoRestart} />}
+        {isResumeShown && !beforeRestart && !isLoading && !isFinished && resumedIndex !== undefined && resumedIndex < words.length && (
+          <UndoToast
+            text={t('start.resumed', { number: resumedIndex + 1 })}
+            action={t('start.fromBeginning')}
+            onUndo={() => {
+              setIsResumeShown(false)
+              onClickRestart()
+            }}
+          />
+        )}
+        {beforeRestart && !isFinished && <UndoToast text={t('start.restarted')} onUndo={undoRestart} />}
       </div>
     </>
   )

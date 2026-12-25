@@ -19,6 +19,8 @@ let failedAt: number | undefined
 /** How many words in a row had no sound. */
 let missedCount = 0
 let isPrepared = false
+/** For the sentence that still waits for a voice. */
+let onNoVoiceYet: (() => void) | undefined
 const listeners = new Set<() => void>()
 
 function setMode(next: VoiceMode) {
@@ -36,7 +38,12 @@ export function subscribeToVoiceMode(listener: () => void) {
     isPrepared = true
     hasEnglishVoice()
     window.setTimeout(() => {
-      if (mode === 'unknown' && hasEnglishVoice() === false) setMode('words')
+      if (mode !== 'unknown' || hasEnglishVoice() !== false) return
+      const onNoVoice = onNoVoiceYet
+      stopSentence()
+      setMode('words')
+      // The user has begun already. Waiting any longer would only leave out more words.
+      onNoVoice?.()
     }, VOICES_TIMEOUT)
   }
   return () => void listeners.delete(listener)
@@ -44,10 +51,13 @@ export function subscribeToVoiceMode(listener: () => void) {
 export const getVoiceMode = () => mode
 
 /** Stops a sentence. A single word is over soon. */
-export const stopSentence = stopSpeaking
+export function stopSentence() {
+  onNoVoiceYet = undefined
+  stopSpeaking()
+}
 
 export function stopReading() {
-  stopSpeaking()
+  stopSentence()
   stopWord()
 }
 
@@ -59,19 +69,22 @@ export function unloadSounds() {
 
 /** Reads a sentence, instead of the one before. `onNoVoice` is called when it has to be read word by word. */
 export function readSentence(text: string, options: ReadOptions, onNoVoice: () => void) {
-  stopSpeaking()
+  stopSentence()
   const canRetry = hasEnglishVoice() === true && (failedAt === undefined || Date.now() - failedAt > RETRY_AFTER)
   if (isByWord() && !canRetry) return onNoVoice()
   stopWord()
+  onNoVoiceYet = onNoVoice
   speakEnglish(text, {
     ...options,
     onStart: () => {
+      onNoVoiceYet = undefined
       // While a slow voice was on its way, the user may have typed some words.
       stopWord()
       failedAt = undefined
       setMode('sentences')
     },
     onFailure: () => {
+      onNoVoiceYet = undefined
       // Without any voice, one that is added later can be used at once.
       if (hasEnglishVoice() !== false) failedAt = Date.now()
       setMode('words')

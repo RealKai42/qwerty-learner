@@ -194,29 +194,35 @@ test('no page reaches under the sidebar or out of the window', async ({ page }) 
   }
 })
 
-test('the sidebar is there while a page loads, and when it cannot be loaded', async ({ page }) => {
+test('the sidebar is there while a page loads', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
   const shell = await readShell(page)
-  let isMissing = false
   let release = () => undefined as void
   const wait = new Promise<void>((resolve) => (release = resolve))
   await page.route('**/assets/index-*.js', async (route) => {
-    if (isMissing) return route.abort()
     await wait
     return route.continue()
   })
   await page.getByRole('link', { name: '查看数据统计' }).click()
   await expect(page.getByRole('status')).toBeVisible()
   expect(await readShell(page)).toEqual(shell)
+  // The way back does not wait for the page.
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('link', { name: '查看数据统计' }).click()
   release()
   await expect(page.getByRole('heading', { name: '数据统计', exact: true })).toBeVisible()
+})
 
-  // A page that fails again right after a reload shows a message.
+// In a test of its own: with the mouse still on the link from the visit before, Firefox gets the page ahead of the click.
+test('the sidebar is there when a page cannot be loaded', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
+  const shell = await readShell(page)
+  // A page that fails again right after a reload shows a message.
   await page.evaluate(() => sessionStorage.setItem('pageReloadedAt', String(Date.now())))
-  isMissing = true
+  await page.route('**/assets/index-*.js', (route) => route.abort())
   await page.getByRole('link', { name: '查看数据统计' }).click()
   await expect(page.getByRole('alert')).toBeVisible()
   expect(await readShell(page)).toEqual(shell)
@@ -285,6 +291,8 @@ test('Esc closes the menu of the name before it leaves the page', async ({ page 
   await expect(page.getByRole('heading', { name: '数据统计', exact: true })).toBeVisible()
   await page.getByRole('button', { name: 'Qwerty Learner', exact: true }).click()
   await expect(page.getByRole('menu')).toBeVisible()
+  // The menu takes Esc a moment after it is on show.
+  await page.waitForTimeout(100)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('menu')).toBeHidden()
   await expect(page).toHaveURL(/\/analysis$/)

@@ -1,4 +1,4 @@
-import { TypingContext } from '../../store'
+import { PracticeStatusContext } from '../../store'
 import { useReviewCount, useStartReview } from './useDailyReview'
 import Tooltip from '@/components/Tooltip'
 import { GHOST_BUTTON, PANEL, PRIMARY_BUTTON, TOOL_LABEL } from '@/components/ui/styles'
@@ -13,10 +13,10 @@ import IconReview from '~icons/tabler/calendar-repeat'
 export default function DailyReviewButton() {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state } = useContext(TypingContext)!
+  const { isTyping, isFinished, isSavingLastWord } = useContext(PracticeStatusContext)!
   const currentDictId = useAtomValue(currentDictIdAtom)
   const [revision, setRevision] = useState(0)
-  const count = useReviewCount(`${currentDictId}/${state.isFinished}/${state.isSavingRecord && state.isFinished}/${revision}`)
+  const count = useReviewCount(`${currentDictId}/${isFinished}/${isSavingLastWord}/${revision}`)
   const startReview = useStartReview()
 
   const start = async () => {
@@ -46,7 +46,7 @@ export default function DailyReviewButton() {
           <span className={TOOL_LABEL}>{label}</span>
         </button>
       </Tooltip>
-      <Intro onStart={start} isTyping={state.isTyping} />
+      <Intro onStart={start} isTyping={isTyping} />
     </div>
   )
 }

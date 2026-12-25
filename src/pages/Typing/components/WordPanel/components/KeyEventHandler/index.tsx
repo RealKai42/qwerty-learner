@@ -1,6 +1,6 @@
 import type { WordUpdateAction } from '../InputHandler'
 import { getCharacter } from '@/pages/Sentence/keys'
-import { TypingContext } from '@/pages/Typing/store'
+import { CurrentWordContext } from '@/pages/Typing/store'
 import { currentDictInfoAtom } from '@/store'
 import { isImeText, isLegal } from '@/utils'
 import { canReadKeys } from '@/utils/inputMethod'
@@ -18,7 +18,7 @@ export default function KeyEventHandler({
   onImeText?: () => void
 }) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state } = useContext(TypingContext)!
+  const { isTyping } = useContext(CurrentWordContext)!
 
   const { language } = useAtomValue(currentDictInfoAtom)
   const isLatin = canReadKeys(language)
@@ -31,7 +31,7 @@ export default function KeyEventHandler({
   })
 
   useLayoutEffect(() => {
-    if (!state.isTyping) return
+    if (!isTyping) return
 
     const onKeydown = (e: KeyboardEvent) => {
       if (e.key === 'Backspace' && !e.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey) {
@@ -72,7 +72,7 @@ export default function KeyEventHandler({
       window.removeEventListener('keydown', onKeydown)
       window.removeEventListener('compositionend', onCompositionEnd)
     }
-  }, [state.isTyping, isLatin])
+  }, [isTyping, isLatin])
 
   return <></>
 }

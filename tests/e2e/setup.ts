@@ -40,7 +40,8 @@ export const test = base.extend<{ closeWindows: void }>({
       const originalPlay = HTMLAudioElement.prototype.play
       HTMLAudioElement.prototype.play = function play(this: HTMLAudioElement) {
         const src = this.currentSrc || this.src
-        if (src.includes('dictvoice')) {
+        // Safari needs a silent one during a key, so that a sound can play later.
+        if (src.includes('dictvoice') && !this.muted) {
           plays.push(new URL(src).searchParams.get('audio') ?? '')
         }
         const pending = originalPlay.call(this)

@@ -15,7 +15,8 @@ export function getPronunciationText(word: Word, lang: string): string {
   return word.trans[2]
 }
 
-export const WordPronunciationIcon = React.forwardRef<
+/** Its props stay the same while a word is typed, so that a letter does not render the icon. */
+const Icon = React.forwardRef<
   WordPronunciationIconRef,
   {
     word: Word
@@ -24,13 +25,15 @@ export const WordPronunciationIcon = React.forwardRef<
     iconClassName?: string
     autoPlay?: boolean
     canUsePreloaded?: boolean
+    /** Whether to load the sound already. A long list waits until the user gets to the word. */
+    canLoad?: boolean
     label?: string
     tooltip?: string
   }
->(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, label, tooltip }, ref) => {
+>(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, canLoad = true, label, tooltip }, ref) => {
   const { t } = useTranslation()
   const { play, stop, isPlaying, hasFailed, reload } = usePronunciationSound(
-    getPronunciationText(word, lang),
+    canLoad ? getPronunciationText(word, lang) : '',
     undefined,
     word.notation,
     canUsePreloaded,
@@ -75,7 +78,9 @@ export const WordPronunciationIcon = React.forwardRef<
   return tooltip ? <Tooltip content={hasFailed ? t('common.pronunciationFailed') : tooltip}>{icon}</Tooltip> : icon
 })
 
-WordPronunciationIcon.displayName = 'WordPronunciationIcon'
+Icon.displayName = 'WordPronunciationIcon'
+
+export const WordPronunciationIcon = React.memo(Icon)
 
 export type WordPronunciationIconRef = {
   play: () => void

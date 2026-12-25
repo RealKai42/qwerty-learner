@@ -11,7 +11,7 @@ type UndoToastProps = {
 export default function UndoToast({ text, action, onUndo }: UndoToastProps) {
   const { t } = useTranslation()
   return (
-    <div className="pointer-events-auto flex max-w-md items-center gap-3 rounded-lg bg-gray-800 py-2 pl-4 pr-2 text-sm text-white shadow-lg dark:bg-gray-700">
+    <div className="pointer-events-auto flex max-w-md items-center gap-3 rounded-lg bg-gray-800 py-2 pl-4 pr-2 text-sm text-white shadow-lg animate-in fade-in duration-150 dark:bg-gray-700">
       <span className="truncate">{text}</span>
       <button
         type="button"

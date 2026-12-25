@@ -87,6 +87,8 @@ test('each chapter goes on where it was left, with its counts, and its records a
   await chooseChapter(page, 2)
   await expect.poll(() => readWord(page)).toBe(second)
   await chooseChapter(page, 1)
+  // The list takes the keys until it has faded out.
+  await expect(page.getByRole('listbox')).toHaveCount(0)
 
   // The rest of the chapter.
   for (let i = 4; i < 20; i += 1) {
@@ -109,6 +111,23 @@ test('each chapter goes on where it was left, with its counts, and its records a
   await expect(page.getByText('从第 3 个词继续')).toBeVisible()
   await chooseChapter(page, 1)
   await expect.poll(() => readWord(page)).toBe('cancel')
+})
+
+test('a word with a mistake that is left for another chapter is not counted there', async ({ page }) => {
+  await page.goto('/')
+  await start(page)
+  await typeWords(page, 1)
+  await page.keyboard.type('0')
+  await page.waitForTimeout(400)
+  await chooseChapter(page, 2)
+  await expect.poll(async () => (await readRecords(page, 'wordRecords')).length).toBe(2)
+  await typeWords(page, 1)
+  await expect.poll(async () => (await readStorage(page, 'chapterProgress'))?.stats.wordRecordIds.length).toBeGreaterThan(0)
+  await page.waitForTimeout(300)
+  const words = await readRecords(page, 'wordRecords')
+  const { chapter, stats } = await readStorage(page, 'chapterProgress')
+  expect(chapter).toBe(1)
+  expect(stats.wordRecordIds).toEqual(words.filter((word) => word.chapter === 1).map(({ id }) => id))
 })
 
 test('the message comes only after a change of the chapter, and starting over can be taken back', async ({ page }) => {
@@ -258,4 +277,32 @@ test('with two tabs open, which are always in the same chapter, both places are 
   await expect.poll(() => readWord(page)).toBe(second)
   await chooseChapter(page, 1)
   await expect.poll(() => readWord(page)).toBe(first)
+})
+
+test('the message also comes without a word typed in between, and for the last chapter chosen in the gallery', async ({ page }) => {
+  await page.goto('/')
+  await start(page)
+  const first = await typeWords(page, 2)
+  await chooseChapter(page, 2)
+  await chooseChapter(page, 1)
+  await expect.poll(() => readWord(page)).toBe(first)
+  await expect(page.getByText('从第 3 个词继续')).toBeVisible()
+
+  // A refresh is no change of the chapter.
+  await reload(page)
+  await expect.poll(() => readWord(page)).toBe(first)
+  await expect(toast(page)).toBeHidden()
+
+  await page.locator('header').getByRole('link', { name: 'CET-4' }).click()
+  await page
+    .getByRole('button', { name: /^CET-4 / })
+    .first()
+    .click()
+  await page
+    .getByRole('dialog')
+    .getByRole('button', { name: /^第 1 章/ })
+    .click()
+  await expect.poll(() => readWord(page)).toBe(first)
+  await expect(page.getByText('从第 3 个词继续')).toBeVisible()
+  await typeWords(page, 1)
 })

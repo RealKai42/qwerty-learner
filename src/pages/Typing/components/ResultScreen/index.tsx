@@ -292,8 +292,14 @@ const ResultScreen = () => {
 
   return (
     <div className="fixed inset-0 z-30 overflow-y-auto">
-      <div className="fixed inset-0 bg-indigo-50/80 backdrop-blur-[2px] dark:bg-gray-900/80"></div>
-      <Transition show={true} appear enter="ease-out duration-200" enterFrom="opacity-0 scale-[0.98]" enterTo="opacity-100 scale-100">
+      <div className="fixed inset-0 bg-indigo-50/80 backdrop-blur-[2px] animate-in fade-in duration-200 dark:bg-gray-900/80"></div>
+      <Transition
+        show={true}
+        appear
+        enter="ease-out duration-200"
+        enterFrom="opacity-0 motion-safe:scale-[0.98]"
+        enterTo="opacity-100 scale-100"
+      >
         <div className="relative flex min-h-screen items-center justify-center p-4">
           <section
             aria-label={t('result.label')}

@@ -2,18 +2,22 @@ import type { Keepsake } from './keepsake'
 import type { Reason } from './reasons'
 import dayjs from 'dayjs'
 
-/** All practice so far, including the chapter that was just finished. */
+/** All practice so far, including the chapter or the group of sentences that was just finished. */
 export type PracticeStats = {
   chapters: number
   words: number
-  /** Days with at least one finished word, not days since the first visit. */
+  /** Typed sentences. One that comes twice in a group counts twice. */
+  sentences: number
+  /** Days with at least one finished word or sentence, not days since the first visit. */
   practiceDays: number
   /** Practice days in a row up to today. */
   streak: number
 }
 
-/** The chapter on the results page. */
+/** The chapter on the results page, or the group of sentences. */
 export type ChapterResult = {
+  /** The words are sentences. */
+  isSentences?: boolean
   words: number
   practicedWords: number
   wrongWords: number
@@ -26,7 +30,19 @@ export type ChapterResult = {
 }
 
 export type InviteScene = {
-  type: 'dictionary' | 'words' | 'days' | 'streak' | 'accuracy' | 'speed' | 'perfect' | 'chapters'
+  type:
+    | 'dictionary'
+    | 'words'
+    | 'days'
+    | 'streak'
+    | 'accuracy'
+    | 'speed'
+    | 'perfect'
+    | 'chapters'
+    | 'sentences'
+    | 'sentenceDays'
+    | 'perfectSentences'
+    | 'sentenceSteps'
   /** Remembers that this moment has been used. */
   key: string
   values: Record<string, string | number>
@@ -52,10 +68,13 @@ export const EMPTY_HISTORY: DonationHistory = { supports: [], shown: {}, dismiss
 
 export const RULES = {
   wordMilestones: [500, 1000, 2000, 5000, 10000, 20000, 30000, 50000, 80000, 100000],
+  sentenceMilestones: [200, 500, 1000, 2000, 5000, 10000, 20000, 50000],
   dayMilestones: [7, 14, 30, 60, 100, 200, 365, 500, 730, 1000],
   streakMilestones: [7, 14, 30, 60, 100, 200, 365],
   /** Without a better moment, every few chapters are a moment too. */
   chapterStep: 5,
+  /** A group has 20 sentences to type, so this many are like a chapter. */
+  sentencesPerChapter: 20,
   /** Days before a perfect chapter or clear progress counts again. */
   repeatableAfterDays: 30,
   /** Someone new needs time to find out if the site helps. */
@@ -99,7 +118,15 @@ export function findScenes(stats: PracticeStats, chapter: ChapterResult): Invite
     })
   }
 
-  const words = reached(RULES.wordMilestones, stats.words)
+  // Each kind of practice celebrates its own numbers.
+  const { isSentences } = chapter
+  const sentences = isSentences && reached(RULES.sentenceMilestones, stats.sentences)
+  if (sentences) {
+    const values = { sentences: stats.sentences }
+    scenes.push({ type: 'sentences', key: `sentences:${sentences}`, values, isMajor: sentences >= 5000 })
+  }
+
+  const words = !isSentences && reached(RULES.wordMilestones, stats.words)
   if (words)
     scenes.push({ type: 'words', key: `words:${words}`, values: { words: stats.words, days: stats.practiceDays }, isMajor: words >= 5000 })
 
@@ -108,7 +135,12 @@ export function findScenes(stats: PracticeStats, chapter: ChapterResult): Invite
 
   const days = reached(RULES.dayMilestones, stats.practiceDays)
   if (days)
-    scenes.push({ type: 'days', key: `days:${days}`, values: { days: stats.practiceDays, words: stats.words }, isMajor: days >= 100 })
+    scenes.push({
+      type: isSentences ? 'sentenceDays' : 'days',
+      key: `days:${days}`,
+      values: { days: stats.practiceDays, words: stats.words, sentences: stats.sentences },
+      isMajor: days >= 100,
+    })
 
   if (recent && recent.chapters >= RULES.recentChaptersNeeded && chapter.practicedWords === chapter.words) {
     const gain = chapter.accuracy - Math.round(recent.accuracy)
@@ -136,7 +168,17 @@ export function findScenes(stats: PracticeStats, chapter: ChapterResult): Invite
   }
 
   if (chapter.words >= 10 && chapter.practicedWords === chapter.words && chapter.wrongWords === 0) {
-    scenes.push({ type: 'perfect', key: 'perfect', values: { words: chapter.words }, isMajor: false })
+    const type = isSentences ? 'perfectSentences' : 'perfect'
+    scenes.push({ type, key: 'perfect', values: { words: chapter.words }, isMajor: false })
+  }
+
+  if (isSentences) {
+    const step = RULES.chapterStep * RULES.sentencesPerChapter
+    const steps = Math.floor(stats.sentences / step) * step
+    if (steps > 0) {
+      scenes.push({ type: 'sentenceSteps', key: `sentenceSteps:${steps}`, values: { sentences: stats.sentences }, isMajor: false })
+    }
+    return scenes
   }
 
   const chapters = Math.floor(stats.chapters / RULES.chapterStep) * RULES.chapterStep
@@ -153,7 +195,7 @@ export type InviteDecision =
 export function chooseInvite(stats: PracticeStats, chapter: ChapterResult, history: DonationHistory, now: number): InviteDecision {
   // Someone who skipped most of the chapter has nothing to celebrate.
   if (chapter.practicedWords * 2 < chapter.words) return { reason: 'skipped' }
-  if (stats.chapters < RULES.minChapters) return { reason: 'new' }
+  if (stats.chapters + Math.floor(stats.sentences / RULES.sentencesPerChapter) < RULES.minChapters) return { reason: 'new' }
   if (history.mutedUntil && now < history.mutedUntil) return { reason: 'muted', days: Math.max(daysBetween(now, history.mutedUntil), 1) }
 
   const lastSupport = history.supports.at(-1)
@@ -171,8 +213,8 @@ export function chooseInvite(stats: PracticeStats, chapter: ChapterResult, histo
   }
 
   const scene = findScenes(stats, chapter).find(({ type, key }) => {
-    const isRepeatable = type === 'perfect' || type === 'accuracy' || type === 'speed'
-    if (lastSupport && (isRepeatable || type === 'chapters')) return false
+    const isRepeatable = type === 'accuracy' || type === 'speed' || type === 'perfect' || type === 'perfectSentences'
+    if (lastSupport && (isRepeatable || type === 'chapters' || type === 'sentenceSteps')) return false
     const shownAt = history.shown[key]
     return shownAt === undefined || (isRepeatable && daysBetween(shownAt, now) >= RULES.repeatableAfterDays)
   })

@@ -14,8 +14,9 @@ import { ICON_BUTTON } from '@/components/ui/styles'
 import { EXPLICIT_SPACE } from '@/constants'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySounds from '@/hooks/useKeySounds'
+import { useStableCallback } from '@/hooks/useStableCallback'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
-import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
+import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import {
   activeDictationConfigAtom,
   currentChapterAtom,
@@ -86,7 +87,9 @@ type WordComponentProps = {
 export default function WordComponent({ word, onFinish, onMarkedKnown }: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state, dispatch } = useContext(TypingContext)!
+  const { practiceId, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const dispatch = useContext(TypingDispatchContext)!
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
@@ -139,6 +142,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const pendingRecordRef = useRef({
     word,
     createRecord: createWordRecord,
+    practiceId,
     wrongCount: 0,
     letterTimeArray: [] as number[],
     letterMistake: {} as WordState['letterMistake'],
@@ -161,7 +165,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     if (!record) return
     const pending = pendingRecordRef.current
     pending.saved = true
-    saveWordRecord(record, pending.draft ?? createWordDraft())
+    saveWordRecord(record, pending.draft ?? createWordDraft(), pending.practiceId)
   }, [createPendingRecord, saveWordRecord])
 
   // A refresh or closing the page does not unmount anything. The mistakes are in the database by then, unless it is slow or full.
@@ -195,6 +199,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       pendingRecordRef.current = {
         word,
         createRecord: createWordRecord,
+        practiceId,
         wrongCount: 0,
         letterTimeArray: [],
         letterMistake: {},
@@ -207,6 +212,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     pendingRecordRef.current = {
       word,
       createRecord: pending.createRecord,
+      practiceId,
       wrongCount: wordState.wrongCount,
       letterTimeArray: wordState.letterTimeArray,
       letterMistake: wordState.letterMistake,
@@ -228,13 +234,13 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     return () => {
       savePendingRecord()
     }
-  }, [state.chapterData.index, word, savePendingRecord])
+  }, [wordIndex, word, savePendingRecord])
 
   useLayoutEffect(() => {
     // Skipping the last word finishes the chapter without changing its name.
-    if (!state.isFinished) return
+    if (!isChapterFinished) return
     savePendingRecord()
-  }, [state.isFinished, savePendingRecord])
+  }, [isChapterFinished, savePendingRecord])
 
   useLayoutEffect(() => {
     // run only when word changes
@@ -374,7 +380,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     [guardImeNoise, isIgnoreCase, showImeTipForAWhile, updateInput, wordState.displayWord, wordState.inputWord.length],
   )
 
-  const typeLetter = (action: WordUpdateAction) => {
+  const typeLetter = useStableCallback((action: WordUpdateAction) => {
     const startLetter = startLetterRef.current
     startLetterRef.current = undefined
     if (action.type === 'add' && startLetter !== undefined && action.value === startLetter) {
@@ -383,25 +389,25 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       startLetterRef.current = startLetter
     }
     handleUpdateInput(action)
-  }
+  })
 
   // "Press any key" is often answered with the word itself. Losing its first letter would make the second one a mistake.
-  const wasTypingRef = useRef(state.isTyping)
+  const wasTypingRef = useRef(isTyping)
   useLayoutEffect(() => {
-    const isStarting = state.isTyping && !wasTypingRef.current
-    wasTypingRef.current = state.isTyping
+    const isStarting = isTyping && !wasTypingRef.current
+    wasTypingRef.current = isTyping
     if (!isStarting) return
     startLetterRef.current = undefined
-    if (!state.startKey || state.startKey === ' ') return
-    const text = straightenQuotes(state.startKey)
+    if (!startKey || startKey === ' ') return
+    const text = straightenQuotes(startKey)
     const letter = readImePunctuation(text, wordState.displayWord[wordState.inputWord.length]) ?? text
     if (!isNextLetter(letter)) return
-    startLetterRef.current = state.startKey
+    startLetterRef.current = startKey
     setWordState((state) => {
       state.inputWord = state.inputWord + letter
     })
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.isTyping])
+  }, [isTyping])
 
   const handleHoverWord = useCallback((checked: boolean) => {
     setIsHoveringWord(checked)
@@ -413,10 +419,10 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     isPeekedRef.current = false
   }, [word])
   useLayoutEffect(() => {
-    if (isHoveringWord && isShowAnswerOnHover && wordDictationConfig.isOpen && state.isTyping && !wordState.isFinished) {
+    if (isHoveringWord && isShowAnswerOnHover && wordDictationConfig.isOpen && isTyping && !wordState.isFinished) {
       isPeekedRef.current = true
     }
-  }, [word, isHoveringWord, isShowAnswerOnHover, wordDictationConfig.isOpen, state.isTyping, wordState.isFinished])
+  }, [word, isHoveringWord, isShowAnswerOnHover, wordDictationConfig.isOpen, isTyping, wordState.isFinished])
 
   // A word that was on show at first was not typed from memory, even when dictation is on at its end.
   const wasShownRef = useRef(false)
@@ -424,13 +430,13 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     wasShownRef.current = false
   }, [word])
   useLayoutEffect(() => {
-    if (!wordDictationConfig.isOpen && state.isTyping && !wordState.isFinished) wasShownRef.current = true
-  }, [word, wordDictationConfig.isOpen, state.isTyping, wordState.isFinished])
+    if (!wordDictationConfig.isOpen && isTyping && !wordState.isFinished) wasShownRef.current = true
+  }, [word, wordDictationConfig.isOpen, isTyping, wordState.isFinished])
 
   // The time of a pause is not typing time.
   const pausedAtRef = useRef<number>()
   useLayoutEffect(() => {
-    if (!state.isTyping) {
+    if (!isTyping) {
       pausedAtRef.current = Date.now()
       return
     }
@@ -440,11 +446,11 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     setWordState((state) => {
       state.letterTimeArray = state.letterTimeArray.map((time) => time + pause)
     })
-  }, [state.isTyping, setWordState])
+  }, [isTyping, setWordState])
 
-  useHoldHotkey('peek', handleHoverWord, () => state.isTyping || (wordDictationConfig.isOpen && !isControlChosenByKeyboard()))
+  useHoldHotkey('peek', handleHoverWord, () => isTyping || (wordDictationConfig.isOpen && !isControlChosenByKeyboard()))
   useActionHotkey('pronounce', () => {
-    if (state.isTyping) wordPronunciationIconRef.current?.play()
+    if (isTyping) wordPronunciationIconRef.current?.play()
   })
 
   const getLetterVisible = useCallback(
@@ -566,7 +572,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         dispatch({ type: TypingStateActionType.REPORT_WRONG_WORD, payload: { letterMistake: { [inputLength - 1]: [inputChar] } } })
       })
 
-      if (currentChapter === 0 && state.chapterData.index === 0 && wordState.wrongCount >= 3) {
+      if (currentChapter === 0 && wordIndex === 0 && wordState.wrongCount >= 3) {
         setIsOftenWrong(true)
       }
     }
@@ -606,6 +612,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           dictation: wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined,
         }),
         pending.draft ?? createWordDraft(),
+        pending.practiceId,
       )
     }
     if (!completionPauseConfig.isOpen) {
@@ -625,7 +632,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
 
   useEffect(() => {
     // The word stays while practice is paused, and the wait starts over when practice continues.
-    if (!wordState.isFinished || !isPausedOnFinishRef.current || !state.isTyping) return
+    if (!wordState.isFinished || !isPausedOnFinishRef.current || !isTyping) return
 
     let timer = 0
     const finish = () => {
@@ -650,7 +657,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       window.clearTimeout(timer)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [wordState.isFinished, state.isTyping])
+  }, [wordState.isFinished, isTyping])
 
   useEffect(() => {
     if (wordState.wrongCount >= 4) {
@@ -709,7 +716,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
             <WordPronunciationIcon
               word={word}
               lang={currentLanguage}
-              autoPlay={state.isTyping}
+              autoPlay={isTyping}
               canUsePreloaded
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}
@@ -718,8 +725,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
               iconClassName="h-[18px] w-[18px]"
             />
           )}
-          <SaveWord word={word} isTyping={state.isTyping} />
-          <KnownWord word={word} isTyping={state.isTyping} onMarked={onMarkedKnown} />
+          <SaveWord word={word} isTyping={isTyping} />
+          <KnownWord word={word} isTyping={isTyping} onMarked={onMarkedKnown} />
         </div>
       </div>
       {hint && (

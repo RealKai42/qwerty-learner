@@ -59,12 +59,23 @@ export function useDictPractices(): Map<string, DictPractice> | undefined {
   }, [current, getSavedPlace, records, savedIds])
 }
 
+/**
+ * Goes from the first record of one dictionary to the first one of the next. Reading the unique keys would go through the
+ * whole index, which takes longer with every word that was ever practiced.
+ */
+async function readPracticedDictIds(): Promise<string[]> {
+  const ids: string[] = []
+  let [next] = (await db.wordRecords.orderBy('dict').limit(1).keys()) as string[]
+  while (next !== undefined) {
+    ids.push(next)
+    ;[next] = (await db.wordRecords.where('dict').above(next).limit(1).keys()) as string[]
+  }
+  return ids
+}
+
 /** Reads the keys of the indexes, not the records, because there can be many thousands of them. */
 async function readRecords(): Promise<Records> {
-  const [dictIds, chapterKeys] = await Promise.all([
-    db.wordRecords.orderBy('dict').uniqueKeys(),
-    db.chapterRecords.orderBy('[dict+chapter]').uniqueKeys(),
-  ])
+  const [dictIds, chapterKeys] = await Promise.all([readPracticedDictIds(), db.chapterRecords.orderBy('[dict+chapter]').uniqueKeys()])
 
   const chapterCounts = new Map<string, number>()
   ;(chapterKeys as unknown as [string, number][]).forEach(([dict, chapter]) => {
@@ -72,7 +83,7 @@ async function readRecords(): Promise<Records> {
     if (chapter >= 0 && chapter < (idDictionaryMap[dict]?.chapterCount ?? 0)) chapterCounts.set(dict, (chapterCounts.get(dict) ?? 0) + 1)
   })
 
-  const ids = new Set([...(dictIds as string[]), ...Array.from(chapterCounts.keys())].filter((id) => id in idDictionaryMap))
+  const ids = new Set([...dictIds, ...Array.from(chapterCounts.keys())].filter((id) => id in idDictionaryMap))
   const places = await Promise.all(Array.from(ids).map(async (id) => [id, await getRecordedPlace(id)] as const))
   return { recordedPlaces: new Map(places.flatMap(([id, place]) => (place ? [[id, place] as const] : []))), chapterCounts }
 }

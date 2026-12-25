@@ -5,10 +5,11 @@ import { hotkeyConfigAtom } from '@/store'
 import type { Word } from '@/typings'
 import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
+import { memo } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Adds the word being typed to the word book, by click or by shortcut. */
-export default function SaveWord({ word, isTyping }: { word: Word; isTyping: boolean }) {
+function SaveWord({ word, isTyping }: { word: Word; isTyping: boolean }) {
   const { t } = useTranslation()
   const { isSaved, toggle } = useWordBookToggle(word)
 
@@ -28,3 +29,5 @@ export default function SaveWord({ word, isTyping }: { word: Word; isTyping: boo
     </div>
   )
 }
+
+export default memo(SaveWord)

@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../../store'
+import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
 import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
@@ -14,6 +14,7 @@ import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
+import { useStableCallback } from '@/hooks/useStableCallback'
 import {
   activeDictationConfigAtom,
   currentDictInfoAtom,
@@ -28,7 +29,7 @@ import { removeKnownWord } from '@/utils/db/known-words'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
-import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { memo, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const UNDO_DURATION = 6000
@@ -38,12 +39,14 @@ type WordPanelProps = {
   skippedCount: number
 }
 
-export default function WordPanel({ skippedCount }: WordPanelProps) {
+function WordPanel({ skippedCount }: WordPanelProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { state, dispatch } = useContext(TypingContext)!
+  const { words, index, isTyping, isTransVisible, isShowSkip, hasStarted } = useContext(CurrentWordContext)!
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const dispatch = useContext(TypingDispatchContext)!
   const isShowPrevAndNextWord = useAtomValue(isShowPrevAndNextWordAtom)
-  const isWaitingForKeyboard = useNeedsKeyboard() && !state.isTyping
+  const isWaitingForKeyboard = useNeedsKeyboard() && !isTyping
   const [wordComponentKey, setWordComponentKey] = useState(0)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
@@ -51,14 +54,14 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
   // Looping the same word keeps this index. Skip, previous, and a new chapter do not.
   useEffect(() => {
     setCurrentWordExerciseCount(0)
-  }, [state.chapterData.index, state.chapterData.words])
-  const currentWord = state.chapterData.words[state.chapterData.index]
-  const nextWord = state.chapterData.words[state.chapterData.index + 1] as Word | undefined
+  }, [index, words])
+  const currentWord = words[index]
+  const nextWord = words[index + 1] as Word | undefined
 
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
-  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, state.isTyping)
+  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, currentLanguage), nextWord?.notation, isTyping)
 
   const reloadCurrentWordComponent = useCallback(() => {
     setWordComponentKey((old) => old + 1)
@@ -78,7 +81,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
   )
 
   const onFinish = useCallback(() => {
-    if (state.chapterData.index < state.chapterData.words.length - 1 || currentWordExerciseCount < loopWordTimes - 1) {
+    if (index < words.length - 1 || currentWordExerciseCount < loopWordTimes - 1) {
       // 用户完成当前单词
       if (currentWordExerciseCount < loopWordTimes - 1) {
         setCurrentWordExerciseCount((old) => old + 1)
@@ -105,8 +108,8 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
       }
     }
   }, [
-    state.chapterData.index,
-    state.chapterData.words.length,
+    index,
+    words.length,
     currentWordExerciseCount,
     loopWordTimes,
     dispatch,
@@ -130,13 +133,12 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
     return () => window.clearTimeout(timer)
   }, [marked])
 
-  const { index, words } = state.chapterData
-  const onMarkedKnown = (word: Word) => {
+  const onMarkedKnown = useStableCallback((word: Word) => {
     // The word was saved in the background. The user may have gone on by now.
     if (word === currentWord) onSkipWord('next')
-    setMarked({ word, index, words })
+    setMarked({ word, index: words.indexOf(word as WordWithIndex), words })
     setIsExampleJustHidden(false)
-  }
+  })
 
   const undoMarked = async () => {
     if (!marked) return
@@ -158,6 +160,7 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
     setIsExampleJustHidden(!isShown)
     setMarked(undefined)
   }
+  const hideExample = useStableCallback(() => toggleExample(false))
 
   // Without a keyboard, people still read through the words with the arrows, unless dictation hides them.
   // A text area starts from the start button instead.
@@ -175,16 +178,16 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
   }, [])
 
   // In dictation, the answer can be shown before the first key too.
-  useHoldHotkey('peek', handleShowTranslation, () => state.isTyping || (isDictation && !isControlChosenByKeyboard()))
+  useHoldHotkey('peek', handleShowTranslation, () => isTyping || (isDictation && !isControlChosenByKeyboard()))
 
   const shouldShowTranslation = useMemo(() => {
-    return isShowTranslation || state.isTransVisible
-  }, [isShowTranslation, state.isTransVisible])
+    return isShowTranslation || isTransVisible
+  }, [isShowTranslation, isTransVisible])
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
       <div className="flex h-20 w-full shrink-0 grow-0 justify-between pl-16 pr-6 pt-5 lg:pl-24 lg:pr-10">
-        {isShowPrevAndNextWord && state.isTyping && (
+        {isShowPrevAndNextWord && isTyping && (
           <>
             <PrevAndNextWord type="prev" />
             <PrevAndNextWord type="next" />
@@ -195,30 +198,25 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
         {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? onBrowse : undefined} />}
         {currentWord && (
           <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
-            {!state.isTyping && (
+            {!isTyping && (
               <div className="absolute flex h-full w-full justify-center">
                 <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-sm dark:bg-gray-900/60">
                   <p className="w-full select-none text-center text-lg text-gray-600 dark:text-gray-200">
-                    {t(state.timerData.time || state.chapterData.index > 0 ? 'practice.continue' : 'practice.start')}
+                    {t(hasStarted ? 'practice.continue' : 'practice.start')}
                   </p>
                 </div>
               </div>
             )}
             <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
               <WordComponent word={currentWord} onFinish={onFinish} onMarkedKnown={onMarkedKnown} key={wordComponentKey} />
-              <Translation
-                trans={currentWord.trans.join('；')}
-                showTrans={shouldShowTranslation}
-                onMouseEnter={() => handleShowTranslation(true)}
-                onMouseLeave={() => handleShowTranslation(false)}
-              />
+              <Translation trans={currentWord.trans.join('；')} showTrans={shouldShowTranslation} onHoverChange={handleShowTranslation} />
               {isShowExample && (
                 <Example
                   word={currentWord}
                   words={words}
                   showTrans={shouldShowTranslation}
                   isWordHidden={isDictation}
-                  onHide={() => toggleExample(false)}
+                  onHide={hideExample}
                 />
               )}
             </div>
@@ -226,13 +224,13 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
         )}
       </div>
       <div className="flex h-12 shrink-0 items-start justify-center gap-3">
-        {state.isShowSkip && (
+        {isShowSkip && (
           <button type="button" className={OUTLINE_BUTTON} onClick={() => dispatch({ type: TypingStateActionType.SKIP_WORD })}>
             {t('practice.skip')}
           </button>
         )}
         {/* The next word at the top can be long, so the notes for the start are down here. */}
-        {index === 0 && !state.isShowSkip && !marked && !isExampleJustHidden && (
+        {index === 0 && !isShowSkip && !marked && !isExampleJustHidden && (
           <>
             {!isWaitingForKeyboard && <ReviewNote className="px-6 text-center" />}
             {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
@@ -243,7 +241,9 @@ export default function WordPanel({ skippedCount }: WordPanelProps) {
           {isExampleJustHidden && <UndoToast text={t('example.hidden')} onUndo={() => toggleExample(true)} />}
         </div>
       </div>
-      <Progress className={`mb-6 mt-auto ${state.isTyping ? 'opacity-100' : 'opacity-0'}`} />
+      <Progress className={`mb-6 mt-auto ${isTyping ? 'opacity-100' : 'opacity-0'}`} />
     </div>
   )
 }
+
+export default memo(WordPanel)

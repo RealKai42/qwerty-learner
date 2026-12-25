@@ -88,7 +88,7 @@ export default function PracticeDemo() {
         <p
           key={misses}
           className={`break-all px-2 font-mono text-[min(12.5vw,58px)] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-[64px] ${
-            misses ? `${wordStyles.wrong} motion-reduce:!animate-none` : ''
+            misses ? wordStyles.wrong : ''
           }`}
         >
           <span className="text-green-600 dark:text-green-400">{word.name.slice(0, typed)}</span>

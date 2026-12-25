@@ -3,7 +3,7 @@ import { SoundIcon } from '@/components/WordPronunciationIcon/SoundIcon'
 import useSpeech from '@/hooks/useSpeech'
 import { fontSizeConfigAtom, isTextSelectableAtom, pronunciationConfigAtom } from '@/store'
 import { useAtomValue } from 'jotai'
-import { useCallback, useMemo } from 'react'
+import { memo, useCallback, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const LABEL = '(?:n|vt|vi|v|aux|modal|adj|adv|ad|a|prep|conj|pron|interj|int|num|art|det|abbr)'
@@ -19,11 +19,10 @@ const PART_OF_SPEECH = new RegExp(
 export type TranslationProps = {
   trans: string
   showTrans?: boolean
-  onMouseEnter?: () => void
-  onMouseLeave?: () => void
+  onHoverChange?: (isHovered: boolean) => void
 }
 
-export default function Translation({ trans, showTrans = true, onMouseEnter, onMouseLeave }: TranslationProps) {
+function Translation({ trans, showTrans = true, onHoverChange }: TranslationProps) {
   const { t } = useTranslation()
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
@@ -37,7 +36,11 @@ export default function Translation({ trans, showTrans = true, onMouseEnter, onM
 
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   return (
-    <div className={`flex items-center justify-center  pb-4 pt-5`} onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave}>
+    <div
+      className={`flex items-center justify-center  pb-4 pt-5`}
+      onMouseEnter={() => onHoverChange?.(true)}
+      onMouseLeave={() => onHoverChange?.(false)}
+    >
       <span
         // A new meaning starts at its top.
         key={trans}
@@ -57,3 +60,5 @@ export default function Translation({ trans, showTrans = true, onMouseEnter, onM
     </div>
   )
 }
+
+export default memo(Translation)

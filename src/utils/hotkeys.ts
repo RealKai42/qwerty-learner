@@ -116,6 +116,15 @@ export function blurUnlessTabbed(element: HTMLElement) {
   if (!isTabbing && !tabbedControls.has(element)) element.blur()
 }
 
+/**
+ * For a closed menu. The focus goes back to its button for whoever came with Tab. Otherwise it stays off the button,
+ * which would take the next Space from the word.
+ */
+export function returnFocusIfTabbed(event: Event, button: HTMLElement | null) {
+  event.preventDefault()
+  if (button && tabbedControls.has(button) && !isDialogOpen()) button.focus()
+}
+
 /** Whether the key presses the control that the user went to with the keyboard. Space does nothing on a link. */
 export function isKeyForControl({ key }: KeyboardEvent): boolean {
   if (key !== 'Enter' && key !== ' ') return false

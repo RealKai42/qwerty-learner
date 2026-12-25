@@ -3,6 +3,8 @@ import Layout from './Layout'
 import { LoadingUI } from './Loading'
 import PageErrorBoundary from './PageErrorBoundary'
 import PracticeSidebar from './PracticeSidebar'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import BrandMenu from '@/pages/Typing/components/BrandMenu'
 import type { ReactNode } from 'react'
 import { Suspense } from 'react'
@@ -33,12 +35,18 @@ export function PageLoading() {
   )
 }
 
+/** The way back does not wait for the page. */
+function PageLoadingWithEscape() {
+  useLeaveOnEscape(useBackToPractice())
+  return <PageLoading />
+}
+
 /** The pages from the sidebar and the header. The shell stays while one of them loads, or when it cannot be shown. */
 export default function PageShellRoute() {
   return (
     <PageShell>
       <PageErrorBoundary isInShell>
-        <Suspense fallback={<PageLoading />}>
+        <Suspense fallback={<PageLoadingWithEscape />}>
           <Outlet />
         </Suspense>
       </PageErrorBoundary>

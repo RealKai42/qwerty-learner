@@ -27,11 +27,17 @@ export function useScrollMemory<T extends HTMLElement>(key: string, content = ''
       if (!element) return
 
       const saved = memory.get(`${key}/scroll`) as { content: string; top: number } | undefined
-      if (saved?.content === content) element.scrollTop = saved.top
+      const isRestored = saved?.content === content
+      if (isRestored) element.scrollTop = saved.top
       const onScroll = () => memory.set(`${key}/scroll`, { content, top: element.scrollTop })
       onScroll()
       element.addEventListener('scroll', onScroll, { passive: true })
-      removeRef.current = () => element.removeEventListener('scroll', onScroll)
+      // A part above that measures itself is still at its wrong height here, and Firefox moves the page along with it.
+      const frame = requestAnimationFrame(() => isRestored && (element.scrollTop = saved.top))
+      removeRef.current = () => {
+        cancelAnimationFrame(frame)
+        element.removeEventListener('scroll', onScroll)
+      }
 
       if (document.activeElement === document.body) element.focus({ preventScroll: true })
     },

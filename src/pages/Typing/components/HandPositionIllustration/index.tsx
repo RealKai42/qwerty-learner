@@ -1,5 +1,6 @@
 import standTypingHandPosition from '@/assets/standard_typing_hand_position.png'
 import { ICON_BUTTON } from '@/components/ui/styles'
+import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { Dialog, Transition } from '@headlessui/react'
 import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -10,30 +11,14 @@ export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: 
   return (
     <Transition appear show={isOpen} as={Fragment}>
       <Dialog as="div" className="relative z-50" onClose={onClose}>
-        <Transition.Child
-          as={Fragment}
-          enter="ease-out duration-300"
-          enterFrom="opacity-0"
-          enterTo="opacity-100"
-          leave="ease-in duration-200"
-          leaveFrom="opacity-100"
-          leaveTo="opacity-0"
-        >
+        <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
           <div className="fixed inset-0 bg-black bg-opacity-25" />
         </Transition.Child>
 
         <div className="fixed inset-0 overflow-y-auto">
           <div className="flex min-h-full items-center justify-center p-4 text-center">
-            <Transition.Child
-              as={Fragment}
-              enter="ease-out duration-300"
-              enterFrom="opacity-0 scale-95"
-              enterTo="opacity-100 scale-100"
-              leave="ease-in duration-200"
-              leaveFrom="opacity-100 scale-100"
-              leaveTo="opacity-0 scale-95"
-            >
-              <Dialog.Panel className="w-200  transform overflow-hidden rounded-xl bg-white p-6 text-left align-middle shadow-xl transition-all dark:bg-gray-800">
+            <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
+              <Dialog.Panel className="w-200  transform overflow-hidden rounded-xl bg-white p-6 text-left align-middle shadow-xl dark:bg-gray-800">
                 <button
                   type="button"
                   onClick={onClose}

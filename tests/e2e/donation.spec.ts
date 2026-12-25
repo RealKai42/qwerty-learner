@@ -9,8 +9,13 @@ test('thanks with a picture, which supporters can open again', async ({ page }) 
 
   await open()
   await expect(page.getByRole('button', { name: '查看我的纪念图片' })).toBeHidden()
+  // The codes are for a phone, and each amount has its own.
+  await expect(dialog.getByText('用手机扫码付 12 元，点亮一扇窗')).toBeVisible()
+  await page.getByRole('radio', { name: '50' }).click()
+  await expect(dialog.getByText('用手机扫码付 50 元，点亮一座灯塔，送特别版图片')).toBeVisible()
   // The site does not know how much this is, so it is not the special one.
   await page.getByRole('radio', { name: '随意' }).click()
+  await expect(dialog.getByText('用手机扫码，付款时自己填金额')).toBeVisible()
   await page.getByRole('button', { name: '我已支持' }).click()
   await expect(picture).toHaveAttribute('data-edition', 'standard')
   const firstDesign = await picture.getAttribute('data-design')
@@ -70,6 +75,19 @@ test('says goodbye without a donation and stays out of the way', async ({ page }
   const goodbye = page.getByText('没关系，小镇的灯会给你留着。')
   await expect(goodbye).toBeVisible()
   await expect(goodbye).toBeHidden()
+})
+
+test('does not say goodbye to supporters as if they had not donated', async ({ page }) => {
+  await page.goto('/')
+  await page.evaluate(() => localStorage.setItem('donation', JSON.stringify({ supports: [{ at: Date.now(), amount: 12 }] })))
+  await page.reload()
+  await page.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  await expect(page.getByText('谢谢你的支持，你点的那盏灯还亮着。')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await page.waitForTimeout(300)
+  // It would be gone before an assertion that waits fails.
+  expect(await page.getByText('没关系，小镇的灯会给你留着。').count()).toBe(0)
 })
 
 test('gives another reason every time', async ({ page }) => {
@@ -153,12 +171,59 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
   await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
 
+test('Enter and Space for the results do not close an invitation, and the keyboard still can', async ({ page }) => {
+  await finishErrorBook(page)
+  const dialog = page.getByRole('dialog')
+  const readDismissals = () => page.evaluate(() => JSON.parse(localStorage.getItem('donation') ?? '{}').dismissals)
+  await expect(page.getByRole('heading', { name: '练完 6 章，小镇又大了些' })).toBeVisible()
+  // The results say that Enter goes on. Someone can press it at any time after the invitation covers them.
+  for (const wait of [0, 1000]) {
+    await page.waitForTimeout(wait)
+    await page.keyboard.press('Enter')
+    await page.keyboard.press('Space')
+  }
+  // Longer than the dialog takes to fade out.
+  await page.waitForTimeout(500)
+  await expect(dialog.getByRole('button', { name: '下次再说' })).toBeVisible()
+  expect(await readDismissals()).toBe(0)
+
+  // Tab goes through the controls in order, and Enter presses the one that was chosen.
+  await page.keyboard.press('Tab')
+  await expect(dialog.getByRole('button', { name: '关闭' })).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(dialog.getByRole('radio', { name: '12' })).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(dialog.getByRole('button', { name: '下次再说' })).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(dialog).toHaveCount(0)
+  expect(await readDismissals()).toBe(1)
+})
+
 test('shows a receipt of 0 yuan for the practice so far', async ({ page }) => {
   // The receipt is the first of the reasons.
   await page.addInitScript(() => (Math.random = () => 0))
   await finishErrorBook(page, 500)
   await expect(page.getByText('你的小票是 0 元，因为 Qwerty 开源、非盈利。')).toBeVisible()
   await expect(page.getByText(/^练了 5\d\d 个词$/)).toBeVisible()
+})
+
+test('a donation in one tab counts in the other', async ({ page, context }) => {
+  await page.goto('/')
+  const other = await context.newPage()
+  await other.goto('/')
+  const support = async (tab: Page) => {
+    await tab.locator('footer').getByRole('button', { name: '支持我们' }).click()
+    await tab.getByRole('button', { name: '我已支持' }).click()
+    await tab.getByRole('button', { name: '完成', exact: true }).click()
+    await expect(tab.getByRole('dialog')).toHaveCount(0)
+  }
+  await support(page)
+  await other.locator('footer').getByRole('button', { name: '支持我们' }).click()
+  await expect(other.getByRole('button', { name: '查看我的纪念图片' })).toBeVisible()
+  await other.keyboard.press('Escape')
+  await expect(other.getByRole('dialog')).toHaveCount(0)
+  await support(other)
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('donation') ?? '{}').supports.length)).toBe(2)
 })
 
 for (const { days, isInvited } of [

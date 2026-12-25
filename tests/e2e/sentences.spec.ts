@@ -37,9 +37,11 @@ const useVoices = (page: Page, voices: FakeVoice[] = [SAMANTHA]) =>
     const spoken: Spoken[] = []
     Object.assign(window, { __spoken: spoken })
     const list = voices.map(({ name, lang = 'en-US', isOnline }) => ({ name, lang, voiceURI: name, localService: !isOnline }))
-    window.speechSynthesis.getVoices = () => list as SpeechSynthesisVoice[]
+    // Not on the object itself, which WebKit can make anew, and without them.
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.getVoices = () => list as SpeechSynthesisVoice[]
     Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { writable: true, value: null })
-    window.speechSynthesis.speak = (utterance) => {
+    synth.speak = (utterance) => {
       const voice = voices.find(({ name }) => name === utterance.voice?.name)
       spoken.push({ text: utterance.text, voice: voice?.name })
       if (voice?.isSilent) return
@@ -362,6 +364,17 @@ test.describe('hints', () => {
     await expect(page.getByText('打到哪个词就读哪个词')).toBeVisible()
   })
 
+  test('without an English voice, a user who begins at once hears each word once', async ({ page }) => {
+    await useVoices(page, [CHINESE_VOICE])
+    await open(page)
+    // The list of voices is given a second, and the first words are typed before that.
+    await page.waitForTimeout(600)
+    await type(page, 'I had to cancel', 300)
+    const words = await readPlayedWords(page)
+    expect(words).toEqual(['I', 'had', 'to', 'cancel'].slice(-words.length))
+    expect(words.length).toBeGreaterThanOrEqual(3)
+  })
+
   test('a word can be read again after an error of the audio device', async ({ page }) => {
     await useVoices(page, [CHINESE_VOICE])
     await page.addInitScript(() => {
@@ -444,24 +457,27 @@ test.describe('hints', () => {
     await page.evaluate(() => {
       const isPlaying: boolean[] = []
       Object.assign(window, { __isPlayingAtStart: isPlaying })
-      const audios = new Set<HTMLAudioElement>()
-      const play = HTMLAudioElement.prototype.play
-      HTMLAudioElement.prototype.play = function () {
+      // The sound of these tests is over at once, and a machine without an audio device does not play it at all.
+      const audios = new Set<HTMLMediaElement>()
+      HTMLAudioElement.prototype.play = async function () {
         audios.add(this)
-        // The sound of these tests is over at once.
-        this.loop = true
-        return play.call(this)
       }
+      HTMLAudioElement.prototype.pause = function () {
+        audios.delete(this)
+      }
+      Object.defineProperty(HTMLAudioElement.prototype, 'paused', {
+        get(this: HTMLAudioElement) {
+          return !audios.has(this)
+        },
+      })
       const voice = { name: 'Samantha', lang: 'en-US', voiceURI: 'Samantha', localService: true } as SpeechSynthesisVoice
-      window.speechSynthesis.getVoices = () => [voice]
-      window.speechSynthesis.speak = (utterance) => {
+      const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+      synth.getVoices = () => [voice]
+      synth.speak = (utterance) => {
         setTimeout(() => {
-          const wasPlaying = Array.from(audios).some(({ paused }) => !paused)
+          const wasPlaying = audios.size > 0
           utterance.onstart?.({} as SpeechSynthesisEvent)
-          isPlaying.push(
-            wasPlaying,
-            Array.from(audios).some(({ paused }) => !paused),
-          )
+          isPlaying.push(wasPlaying, audios.size > 0)
         }, 500)
       }
     })
@@ -583,7 +599,7 @@ test.describe('hints', () => {
     await page.addInitScript(() => {
       const all = window.speechSynthesis.getVoices()
       let voices = all.slice(0, 1)
-      window.speechSynthesis.getVoices = () => voices
+      Object.getPrototypeOf(window.speechSynthesis).getVoices = () => voices
       Object.assign(window, {
         __addVoices: () => {
           voices = all
@@ -856,6 +872,62 @@ test.describe('records', () => {
     await type(page, `${[...SENTENCES.slice(10, 20), ...SENTENCES.slice(10, 20)].join(' ')} `)
     await expect(page.getByText('明天先复习 10 句')).toBeVisible()
   })
+})
+
+test.describe('invitation to donate', () => {
+  const later = (page: Page) => page.getByRole('dialog').getByRole('button', { name: '下次再说' })
+  /** Types the first group without a mistake, after `count` sentences from other days. */
+  async function finishGroup(page: Page, count: number, donation?: Record<string, unknown>) {
+    if (donation) await page.addInitScript((donation) => localStorage.setItem('donation', JSON.stringify(donation)), donation)
+    await open(page)
+    await addRecords(
+      page,
+      Array.from({ length: count }, (_, i) => sentence(`0-${i}`, { mode: 'copy' })),
+    )
+    await type(page, `${[...SENTENCES.slice(0, 10), ...SENTENCES.slice(0, 10)].join(' ')} `)
+    await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
+  }
+
+  test('comes after a group, once a day, and leaves the keys to the results', async ({ page }) => {
+    await finishGroup(page, 80)
+    await expect(page.getByRole('heading', { name: '这一组，一个都没错' })).toBeVisible()
+    await expect(page.getByText('20 句，全部一次打对。')).toBeVisible()
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(500)
+    await expect(later(page)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+
+    await page.keyboard.press('Enter')
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[10])
+    await type(page, `${[...SENTENCES.slice(10, 20), ...SENTENCES.slice(10, 20)].join(' ')} `)
+    await expect(page.getByRole('heading', { name: '一次都没错' })).toBeVisible()
+    // Longer than the results stay alone.
+    await page.waitForTimeout(4000)
+    await expect(later(page)).toBeHidden()
+  })
+
+  test('counts the sentences', async ({ page }) => {
+    await finishGroup(page, 180)
+    await expect(page.getByRole('heading', { name: '200 个句子，亮起一座小镇' })).toBeVisible()
+  })
+
+  const history = { supports: [], shown: {}, dismissals: 0, deferrals: 0 }
+  for (const { name, count, donation } of [
+    { name: 'someone new', count: 79 },
+    { name: 'someone who was invited after words today', count: 180, donation: { ...history, lastShownAt: Date.now() } },
+    {
+      name: 'someone who donated 29 days ago',
+      count: 180,
+      donation: { ...history, supports: [{ at: Date.now() - 29 * DAY * 1000, amount: 12 }] },
+    },
+  ]) {
+    test(`does not come for ${name}`, async ({ page }) => {
+      await finishGroup(page, count, donation)
+      await page.waitForTimeout(4000)
+      await expect(later(page)).toBeHidden()
+    })
+  }
 })
 
 test.describe('backup', () => {

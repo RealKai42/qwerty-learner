@@ -3,11 +3,12 @@ import { useWordSource } from '@/components/WordBookButton'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { hotkeyConfigAtom } from '@/store'
+import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
 import { addKnownWord, removeKnownWord, useIsKnownWord } from '@/utils/db/known-words'
 import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
-import { useRef } from 'react'
+import { memo, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/circle-check'
 import IconCheckFilled from '~icons/tabler/circle-check-filled'
@@ -20,7 +21,7 @@ type KnownWordProps = {
 }
 
 /** Marks the word being typed as known, by click or by shortcut, so that later chapters skip it. */
-export default function KnownWord({ word, isTyping, onMarked }: KnownWordProps) {
+function KnownWord({ word, isTyping, onMarked }: KnownWordProps) {
   const { t } = useTranslation()
   const source = useWordSource(word)
   const isKnown = useIsKnownWord(word, source.language)
@@ -40,7 +41,7 @@ export default function KnownWord({ word, isTyping, onMarked }: KnownWordProps) 
       }
     } catch (error) {
       console.error('更新熟词时出错：', error)
-      alert(t('wordBook.saveFailed'))
+      showNotice(t('wordBook.saveFailed'))
     } finally {
       isSavingRef.current = false
     }
@@ -69,3 +70,5 @@ export default function KnownWord({ word, isTyping, onMarked }: KnownWordProps) 
     </Tooltip>
   )
 }
+
+export default memo(KnownWord)

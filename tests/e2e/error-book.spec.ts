@@ -123,7 +123,7 @@ test('splits many mistakes into chapters, and continues after a refresh', async 
   // A new practice starts over.
   await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByRole('button', { name: '重新开始' }).click()
-  await expect(page.getByRole('button', { name: '第 1 章' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '第 1 章', exact: true })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe(words[0])
 })
 
@@ -158,11 +158,8 @@ test('offers no practice without a word to practice', async ({ page }) => {
 test('stays on the page when a dictionary fails to load, and can try again', async ({ page }) => {
   await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
   await page.route('**/dicts/CET4_T.json', (route) => route.abort())
-  const dialog = page.waitForEvent('dialog')
-  const click = startButton(page).click()
-  expect((await dialog).message()).toContain('词典加载失败')
-  await (await dialog).accept()
-  await click
+  await startButton(page).click()
+  await expect(page.getByRole('alert')).toContainText('词典加载失败')
   await expect(page).toHaveURL(/error-book/)
 
   await page.unroute('**/dicts/CET4_T.json')

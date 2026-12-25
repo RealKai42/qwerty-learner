@@ -74,18 +74,17 @@ export function useChapterProgress(chapterWords: WordWithIndex[], state: TypingS
       // The review saves its own place. One from an older version has no order, and goes on in the order of its list.
       const { index = 0, order } = reviewRecord ?? {}
       const words = order?.length === chapterWords.length ? toOrder(chapterWords, order) : chapterWords
-      return index > 0 && words && index in words ? { words, index, stats: undefined, isFromOtherChapter: false } : null
+      return index > 0 && words && index in words ? { words, index, stats: undefined } : null
     }
 
     // Read localStorage: the words are set up before the atom has loaded it, and another tab may have saved since.
     const last = readStoredValue<ChapterProgress | null>('chapterProgress', null)
-    const isFromOtherChapter = last?.dictId !== dictId || last.chapter !== chapter
-    const progress = isFromOtherChapter ? readChapterPlace({ dictId, chapter }) : last
+    const progress = last?.dictId === dictId && last.chapter === chapter ? last : readChapterPlace({ dictId, chapter })
     if (!progress) return null
 
     const { order, index, stats } = progress
     const words = (progress.chapterLength ?? order.length) === chapterWords.length ? toOrder(chapterWords, order) : null
     if (!words || !(index in words)) return null
-    return { words, index, stats: stats?.userInputLogs.length === order.length ? stats : undefined, isFromOtherChapter }
+    return { words, index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
   }, [isReviewMode, reviewRecord, dictId, chapter, chapterWords])
 }

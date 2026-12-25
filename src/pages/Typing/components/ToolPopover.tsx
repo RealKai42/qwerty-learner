@@ -1,4 +1,4 @@
-import { TypingContext, TypingStateActionType } from '../store'
+import { TypingDispatchContext, TypingStateActionType } from '../store'
 import Tooltip from '@/components/Tooltip'
 import { PANEL, TOOL_BUTTON, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { classNames } from '@/utils'
@@ -38,11 +38,11 @@ export default function ToolPopover({ label, button, isOn = false, align = 'cent
           <Transition
             as={Fragment}
             enter="transition ease-out duration-150"
-            enterFrom="opacity-0 -translate-y-1"
+            enterFrom="opacity-0 motion-safe:-translate-y-1"
             enterTo="opacity-100 translate-y-0"
             leave="transition ease-in duration-100"
             leaveFrom="opacity-100 translate-y-0"
-            leaveTo="opacity-0 -translate-y-1"
+            leaveTo="opacity-0 motion-safe:-translate-y-1"
           >
             <Popover.Panel
               role="dialog"
@@ -60,7 +60,7 @@ export default function ToolPopover({ label, button, isOn = false, align = 'cent
 
 /** The panel takes the keyboard: the practice pauses, and Escape closes the panel wherever the focus is. */
 function PanelKeyboard({ onClose }: { onClose: () => void }) {
-  const { dispatch } = useContext(TypingContext) ?? {}
+  const dispatch = useContext(TypingDispatchContext)
   useEffect(() => {
     dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
   }, [dispatch])

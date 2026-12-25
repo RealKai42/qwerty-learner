@@ -2,6 +2,7 @@ import type { groupedWordRecords } from './type'
 import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -108,7 +109,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
       }
     } catch (error) {
       console.error('Export failed:', error)
-      alert(t('errorBook.exportFailed'))
+      showNotice(t('errorBook.exportFailed'))
     } finally {
       setIsExporting(false)
     }

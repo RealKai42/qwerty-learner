@@ -82,15 +82,13 @@ test('exports the error book, and says so when the export cannot be loaded', asy
     await page.getByRole('menuitem', { name: format }).click()
   }
 
-  const messages: string[] = []
-  page.on('dialog', (dialog) => {
-    messages.push(dialog.message())
-    return dialog.accept()
-  })
   const pattern = '**/assets/xlsx-*.js'
   await page.route(pattern, (route) => route.abort())
   await exportAs(/CSV/i)
-  await expect.poll(() => messages).toEqual(['导出失败，请重试'])
+  const notice = page.getByRole('alert')
+  await expect(notice).toHaveText('导出失败，请重试')
+  await notice.getByRole('button', { name: '关闭' }).click()
+  await expect(notice).toHaveCount(0)
 
   // Some browsers remember that a script has failed until the page is refreshed.
   await page.unroute(pattern)

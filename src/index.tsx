@@ -7,15 +7,17 @@ import './index.css'
 import { AboutPage, AnalysisPage, EnglishAboutPage, ErrorBookPage, GalleryPage, KnownWordsPage, SentencePage, WordBookPage } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
+import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
+import Notice from '@/components/Notice'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
 import { useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import process from 'process'
-import React, { Suspense, useEffect } from 'react'
+import React, { Suspense, useLayoutEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
@@ -31,9 +33,8 @@ if (process.env.NODE_ENV === 'production') {
 function Root() {
   const { i18n } = useTranslation()
   const darkMode = useAtomValue(isOpenDarkModeAtom)
-  useEffect(() => {
-    darkMode ? document.documentElement.classList.add('dark') : document.documentElement.classList.remove('dark')
-  }, [darkMode])
+  // In the same frame as the switch that changes it.
+  useLayoutEffect(() => applyTheme(darkMode), [darkMode])
 
   const isPhoneWidth = useIsPhoneWidth()
   const aboutPage = i18n.language === 'en' ? <EnglishAboutPage /> : <AboutPage />
@@ -81,6 +82,7 @@ function Root() {
           </Suspense>
         </PageErrorBoundary>
       </BrowserRouter>
+      <Notice />
       <Analytics />
     </React.StrictMode>
   )
