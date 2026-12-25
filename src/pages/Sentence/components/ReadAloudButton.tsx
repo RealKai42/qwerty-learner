@@ -1,6 +1,7 @@
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { hotkeyConfigAtom } from '@/store'
+import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useTranslation } from 'react-i18next'
@@ -8,7 +9,8 @@ import IconVolume from '~icons/tabler/volume'
 
 export default function ReadAloudButton({ isDisabled, onClick }: { isDisabled: boolean; onClick: () => void }) {
   const { t } = useTranslation()
-  const label = withHotkey(t('sentence.readAloud'), useAtomValue(hotkeyConfigAtom).pronounce)
+  const isByWord = useAtomValue(sentenceConfigAtom).readBy === 'word'
+  const label = withHotkey(t(isByWord ? 'sentence.readWord' : 'sentence.readAloud'), useAtomValue(hotkeyConfigAtom).pronounce)
   return (
     <Tooltip content={label} placement="bottom">
       <button

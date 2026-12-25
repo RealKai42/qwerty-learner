@@ -363,6 +363,17 @@ test.describe('the ways to type', () => {
   })
 })
 
+test('an article is read word by word when the user has chosen that for the sentences', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('sentenceConfig', JSON.stringify({ readBy: 'word' })))
+  await open(page)
+  await openArticle(page)
+  await page.keyboard.type('One hot', { delay: 60 })
+  const readPlayed = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+  await expect.poll(readPlayed).toEqual(['one', 'hot'])
+  await button(page, '文章设置').click()
+  await expect(page.getByRole('radio', { name: '逐词' })).toBeChecked()
+})
+
 test.describe('the way through the pages', () => {
   test('Esc, the back button and the sidebar lead to the list', async ({ page }) => {
     await page.goto('/')
