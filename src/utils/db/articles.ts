@@ -2,6 +2,7 @@ import { getUTCUnixTimestamp } from '..'
 import { createId } from './createId'
 import type { SentenceMistake, SentenceMode, WordKeys } from './sentences'
 import { isMistakeList, isSentenceMode, withValidKeys } from './sentences'
+import { noteRemaining } from '@/utils/backup-folder/removed'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
 
@@ -421,6 +422,7 @@ export async function addMissingArticles(backup: ArticleBackup) {
       await articleDB.progress.put(merged)
       places.push({ old, merged })
     }
+    if (records.length > 0) noteRemaining({ articles: await articleDB.records.count() })
     return { texts, records, places }
   })
   notify()
@@ -429,7 +431,7 @@ export async function addMissingArticles(backup: ArticleBackup) {
   /** Takes it away again. An article that the user has typed since stays. A second time changes nothing. */
   const undo = async () => {
     await saveUnsavedArticles()
-    await articleDB.transaction('rw', articleDB.tables, async () => {
+    const left = await articleDB.transaction('rw', articleDB.tables, async () => {
       const usedIds = new Set<string>()
       for (const { old, merged } of added.places) {
         if (!isSameProgress(await articleDB.progress.get(merged.id), merged)) {
@@ -443,7 +445,9 @@ export async function addMissingArticles(backup: ArticleBackup) {
       await articleDB.texts.bulkDelete(textIds)
       await articleDB.bodies.bulkDelete(textIds)
       await articleDB.records.bulkDelete(added.records.map(({ id }) => id))
+      return articleDB.records.count()
     })
+    noteRemaining({ articles: left })
     notify()
   }
   return { articleCount: added.texts.length, sentenceCount: added.records.length, undo: isEmpty ? undefined : undo }
