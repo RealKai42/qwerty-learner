@@ -16,12 +16,14 @@ import {
   OwnDictPage,
   SentencePage,
   WordBookPage,
+  YearReviewPage,
 } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
+import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
@@ -85,6 +87,8 @@ function Root() {
                       }
                     />
                   ))}
+                  {/* It takes the whole window. */}
+                  <Route path={REVIEW_PATH} element={<YearReviewPage />} />
                   <Route element={<PageShellRoute />}>
                     <Route path="/gallery" element={<GalleryPage />} />
                     <Route path="/import-dict" element={<ImportDictPage />} />

@@ -285,8 +285,9 @@ function addChapter(stats: Stats, { dict, chapter, timeStamp, time, wordCount, c
   chapters.set(chapter, Math.max(share, chapters.get(chapter) ?? 0))
 }
 
-/** Reads all practice records once, and works out everything that the page shows. */
-export async function collectStats(): Promise<Stats> {
+/** Reads all practice records once, and works out everything that the page shows. With a year, only the records of it count. */
+export async function collectStats(year?: number): Promise<Stats> {
+  const isCounted = (timeStamp: number) => year === undefined || new Date(timeStamp * 1000).getFullYear() === year
   const stats = createStats()
   const collector = new WordCollector(stats)
 
@@ -297,7 +298,7 @@ export async function collectStats(): Promise<Stats> {
       const repaired = repairWordRecord(record)
       if (!repaired) return
       lastTime = correctTime(repaired.timeStamp, lastTime)
-      if (lastTime !== undefined) collector.add({ ...repaired, timeStamp: lastTime })
+      if (lastTime !== undefined && isCounted(lastTime)) collector.add({ ...repaired, timeStamp: lastTime })
     })
     if (records.length < CHUNK_LENGTH) break
     lastId = records[records.length - 1].id
@@ -308,13 +309,14 @@ export async function collectStats(): Promise<Stats> {
   await db.chapterRecords.each((record) => {
     if (!Number.isFinite(record.timeStamp)) return
     lastChapterTime = correctTime(record.timeStamp, lastChapterTime)
-    if (lastChapterTime !== undefined) addChapter(stats, { ...record, timeStamp: lastChapterTime })
+    if (lastChapterTime !== undefined && isCounted(lastChapterTime)) addChapter(stats, { ...record, timeStamp: lastChapterTime })
   })
   stats.texts = await collectTexts({
     getDay: (day) => getDay(stats, day),
     hours: stats.hours,
     addKeys: (keys, isPrivate) => addTextKeys(stats, keys, isPrivate),
     isPrivateDict,
+    year,
   })
   return stats
 }

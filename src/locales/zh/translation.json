@@ -434,6 +434,34 @@
       }
     }
   },
+  "yearReview": {
+    "title": "{{year}} 年度回顾",
+    "yours": "你的 {{year}} 年度回顾",
+    "until": "按这个浏览器里的练习记录，可以看到 1 月 15 日",
+    "open": "看回顾",
+    "basis": "按这个浏览器里的练习记录",
+    "position": "第 {{index}} 张，共 {{total}} 张",
+    "previous": "上一张",
+    "next": "下一张",
+    "support": "Qwerty Learner 免费、开源，",
+    "supportLink": "支持我们",
+    "fileName": "年度回顾 {{name}}",
+    "pictures": {
+      "topic": "{{year}} · {{name}}",
+      "days": "{{year}} 年里，有练习的日子",
+      "hours": "{{year}} 年，{{share}} 的字母是这段时间打的",
+      "speed": "{{year}} 年，打单词快了这么多",
+      "mix": "{{year}} 年，{{total}} 次"
+    },
+    "summary": {
+      "name": "总结",
+      "topic": "我的年度回顾",
+      "note": "一格是一天，越亮练得越多",
+      "articles_one": "篇文章",
+      "articles_other": "篇文章",
+      "most": "练得最多"
+    }
+  },
   "word": {
     "word": "单词",
     "translation": "释义",
@@ -1033,7 +1061,8 @@
     "errorBook": "错题本",
     "wordBook": "生词本",
     "statistics": "统计",
-    "wordList": "词表"
+    "wordList": "词表",
+    "yearReview": "年度回顾"
   },
   "sentence": {
     "switch": {

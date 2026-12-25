@@ -1,4 +1,4 @@
-import type { Poster, PosterKind } from './posters'
+import type { PosterKind, SharePoster } from './posters'
 import { layoutPoster } from './posters'
 import PictureDialog from '@/components/ShareCard/PictureDialog'
 import { getFileName } from '@/components/ShareCard/days'
@@ -11,7 +11,7 @@ import { useTranslation } from 'react-i18next'
 
 type StatsShareDialogProps = {
   onClose: () => void
-  posters: Poster[]
+  posters: SharePoster[]
   /** The one to show first. */
   initialKind: PosterKind
 }

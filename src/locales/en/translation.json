@@ -434,6 +434,34 @@
       }
     }
   },
+  "yearReview": {
+    "title": "{{year}} in review",
+    "yours": "Your {{year}} in review",
+    "until": "From the practice in this browser. Here until January 15",
+    "open": "Have a look",
+    "basis": "From the practice in this browser",
+    "position": "Picture {{index}} of {{total}}",
+    "previous": "Back",
+    "next": "Next",
+    "support": "Qwerty Learner is free and open source. ",
+    "supportLink": "Support us",
+    "fileName": "Year in review {{name}}",
+    "pictures": {
+      "topic": "{{year}} · {{name}}",
+      "days": "With practice in {{year}}",
+      "hours": "{{share}} of my letters in {{year}} are from these hours",
+      "speed": "Faster at typing words in {{year}}",
+      "mix": "{{total}} times in {{year}}"
+    },
+    "summary": {
+      "name": "Summary",
+      "topic": "My year in review",
+      "note": "A square is a day, brighter with more practice",
+      "articles_one": "text",
+      "articles_other": "texts",
+      "most": "Most practiced"
+    }
+  },
   "word": {
     "word": "Word",
     "translation": "Translation",
@@ -1033,7 +1061,8 @@
     "errorBook": "Mistakes",
     "wordBook": "Saved",
     "statistics": "Stats",
-    "wordList": "List"
+    "wordList": "List",
+    "yearReview": "Year"
   },
   "sentence": {
     "switch": {

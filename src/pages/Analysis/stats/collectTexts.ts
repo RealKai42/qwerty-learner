@@ -104,6 +104,8 @@ type DayContext = {
   /** For the statistics of keys and fingers. */
   addKeys: (keys: WordKeys[], isPrivate: boolean) => void
   isPrivateDict: (dict: string) => boolean
+  /** Only the records of this year count, if there is one. */
+  year?: number
 }
 
 /** What every typed sentence adds, of a dictionary or of an article. Returns the day. */
@@ -234,7 +236,8 @@ function collectArticles(
       name: library?.title ?? names.get(id),
       nameZh: library?.titleZh,
       lineCount,
-      progress: progressOf.get(id),
+      // It does not tell when the article was finished, so for one year only the typed sentences count.
+      progress: context.year === undefined ? progressOf.get(id) : undefined,
       rounds: roundStats,
       lastTime: roundStats[roundStats.length - 1].lastTime,
     }
@@ -272,12 +275,15 @@ export async function collectTexts(context: Omit<DayContext, 'weeks'>): Promise<
     readArticleTexts(),
   ])
   const withWeeks = { ...context, weeks: stats.weeks }
+  const now = Date.now() / 1000
+  const isCounted = ({ timeStamp }: { timeStamp: number }) =>
+    context.year === undefined || new Date(Math.min(timeStamp, now) * 1000).getFullYear() === context.year
   // One broken row must not hide all others. The app only saves whole ones, but a database can hold anything.
-  collectSentences(stats, withWeeks, sentences.filter(isSentenceRecord).map(withValidKeys))
+  collectSentences(stats, withWeeks, sentences.filter(isSentenceRecord).filter(isCounted).map(withValidKeys))
   collectArticles(
     stats,
     withWeeks,
-    records.filter(isRecordRow).map(withValidKeys),
+    records.filter(isRecordRow).filter(isCounted).map(withValidKeys),
     progress.filter(isProgressRow),
     new Map(texts.filter((text) => typeof text?.id === 'string').map(({ id, name }) => [id, name])),
   )
