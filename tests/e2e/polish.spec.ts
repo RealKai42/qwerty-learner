@@ -56,13 +56,29 @@ test('the dictionary list works with the keyboard, and Escape closes one layer a
   await page.keyboard.press('Enter')
   // The dialog takes the keyboard once the focus is inside.
   await expect(page.locator('[role="dialog"] :focus, [role="dialog"]:focus')).toHaveCount(1)
-  // It takes Esc a moment after that.
-  await page.waitForTimeout(100)
   await page.keyboard.press('Escape')
-  await expect(page.getByRole('dialog')).toBeHidden()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(page).toHaveURL(/gallery/)
   await page.keyboard.press('Escape')
   await expect(page).not.toHaveURL(/gallery/)
+})
+
+test('a dialog goes away although the browser does not tell the end of its leaving animation', async ({ page }) => {
+  // Safari does so now and then for a dialog that is closed before its first frame. The dialog stayed for good.
+  await page.addInitScript(() => {
+    for (const type of ['animationend', 'animationcancel']) {
+      window.addEventListener(type, (event) => event.isTrusted && event.stopImmediatePropagation(), true)
+    }
+  })
+  await page.goto('/gallery')
+  const card = page.getByRole('button', { name: /^CET-6 六级/ })
+  await card.click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  // The page takes clicks again.
+  await card.click()
+  await expect(page.getByRole('dialog')).toBeVisible()
 })
 
 test.describe('error book', () => {
