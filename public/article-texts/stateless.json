@@ -1,0 +1,44 @@
+[
+ [
+  {
+   "en": "The app is executed in the execution environment as one or more processes.",
+   "zh": "应用在运行环境里以一个或多个进程的形式运行。"
+  }
+ ],
+ [
+  {
+   "en": "Twelve-factor processes are stateless and share-nothing.",
+   "zh": "十二要素的进程是无状态的，彼此不共享任何东西。"
+  },
+  {
+   "en": "Any data that needs to persist must be stored in a stateful backing service, typically a database.",
+   "zh": "任何需要长久保存的数据，都必须存进有状态的后端服务，通常是数据库。"
+  }
+ ],
+ [
+  {
+   "en": "The memory space or filesystem of the process can be used as a brief, single-transaction cache.",
+   "zh": "进程的内存或文件系统，可以当作一次事务之内的短暂缓存。"
+  },
+  {
+   "en": "For example, downloading a large file, operating on it, and storing the results of the operation in the database.",
+   "zh": "比如下载一个大文件，处理它，再把处理结果存进数据库。"
+  },
+  {
+   "en": "The twelve-factor app never assumes that anything cached in memory or on disk will be available on a future request or job -",
+   "zh": "十二要素应用从不假设缓存在内存或磁盘上的东西，在以后的请求或任务里还能用，"
+  },
+  {
+   "en": "with many processes of each type running, chances are high that a future request will be served by a different process.",
+   "zh": "因为每种进程都同时运行着很多个，下一个请求很可能由另一个进程来处理。"
+  },
+  {
+   "en": "Even when running only one process, a restart (triggered by code deploy, config change,",
+   "zh": "即使只运行一个进程，一次重启（可能由部署代码、修改配置引起，"
+  },
+  {
+   "en": "or the execution environment relocating the process to a different physical location) will usually wipe out all local (e.g., memory and filesystem) state.",
+   "zh": "也可能是运行环境把进程挪到了另一台机器上）通常也会清掉所有本地状态（比如内存和文件系统里的）。"
+  }
+ ]
+]

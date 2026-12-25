@@ -1,0 +1,64 @@
+[
+ [
+  {
+   "en": "Writing things down is one of the most important things you can do as a maintainer.",
+   "zh": "把事情写下来，是维护者能做的最重要的事之一。"
+  }
+ ],
+ [
+  {
+   "en": "Documentation not only clarifies your own thinking, but it helps other people understand what you need or expect, before they even ask.",
+   "zh": "文档不仅能理清你自己的思路，还能让别人不用开口问，就明白你需要什么、期待什么。"
+  }
+ ],
+ [
+  {
+   "en": "Writing things down makes it easier to say no when something doesn't fit into your scope.",
+   "zh": "把事情写下来之后，遇到不在范围之内的东西，说“不”就容易多了。"
+  },
+  {
+   "en": "It also makes it easier for people to pitch in and help.",
+   "zh": "别人想搭把手，也容易多了。"
+  },
+  {
+   "en": "You never know who might be reading or using your project.",
+   "zh": "你永远不知道谁正在读你的项目、用你的项目。"
+  }
+ ],
+ [
+  {
+   "en": "Even if you don't use full paragraphs, jotting down bullet points is better than not writing at all.",
+   "zh": "就算写不成完整的段落，随手记几个要点也比什么都不写强。"
+  }
+ ],
+ [
+  {
+   "en": "Remember to keep your documentation up-to-date.",
+   "zh": "记得让文档保持最新。"
+  },
+  {
+   "en": "If you're not able to always do this, delete your outdated documentation or indicate it is outdated so contributors know updates are welcome.",
+   "zh": "如果做不到每次都更新，就把过时的文档删掉，或者标明它已经过时，让贡献者知道欢迎来更新。"
+  }
+ ],
+ [
+  {
+   "en": "Start by writing down the goals of your project.",
+   "zh": "先把项目的目标写下来。"
+  },
+  {
+   "en": "Add them to your README, or create a separate file called VISION.",
+   "zh": "把它们加进 README，或者单独建一个叫 VISION 的文件。"
+  },
+  {
+   "en": "If there are other artifacts that could help, like a project roadmap, make those public as well.",
+   "zh": "如果还有别的材料能帮上忙，比如项目路线图，也一并公开。"
+  }
+ ],
+ [
+  {
+   "en": "Having a clear, documented vision keeps you focused and helps you avoid \"scope creep\" from others' contributions.",
+   "zh": "有了一份清楚的、写下来的愿景，你就能保持专注，也不容易被别人的贡献带得“范围越铺越大”。"
+  }
+ ]
+]

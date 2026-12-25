@@ -3,6 +3,7 @@ import { useElementWidth } from '../hooks/useElementWidth'
 import { getMonthNames } from '../monthNames'
 import type { Stats } from '../stats/collect'
 import { getMonday, getWeekday } from '../stats/collect'
+import { describeDay } from './describeDay'
 import type { KeyboardEvent } from 'react'
 import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -11,8 +12,11 @@ const MAX_CELL = 20
 const TOP = 22
 const STEPS: Record<string, number> = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }
 
-/** A chapter has 20 words. The strongest colour is for a day with five chapters. */
-const getLevel = (count: number) => (count === 0 ? 0 : count < 20 ? 1 : count < 50 ? 2 : count < 100 ? 3 : 4)
+/**
+ * By the letters, so that words, sentences and articles count alike. A chapter of 20 words has about 140, and the
+ * strongest colour is for a day with five chapters.
+ */
+const getLevel = (letters: number) => (letters === 0 ? 0 : letters < 140 ? 1 : letters < 350 ? 2 : letters < 700 ? 3 : 4)
 
 type PracticeCalendarProps = {
   days: Stats['days']
@@ -59,7 +63,7 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
           </text>
         ))}
         {Array.from({ length: last - start + 1 }, (_, i) => start + i).map((day) => {
-          const count = days.get(day)?.words.size ?? 0
+          const stats = days.get(day)
           const date = formatDay(day, toDate(day).getUTCFullYear() === toDate(today).getUTCFullYear() ? day : today)
           return (
             <rect
@@ -69,11 +73,11 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
               width={size}
               height={size}
               rx={size * 0.22}
-              fill={`var(--level-${getLevel(count)})`}
+              fill={`var(--level-${getLevel(stats?.letters ?? 0)})`}
               stroke={day === selectedDay ? 'var(--accent)' : 'transparent'}
               strokeWidth={2}
               data-day={day}
-              data-tip={`${date}\n${count > 0 ? t('analysis.calendar.words', { total: count }) : t('analysis.calendar.none')}`}
+              data-tip={`${date}\n${stats ? describeDay(stats, t) : t('analysis.calendar.none')}`}
               className="cursor-pointer"
               onClick={() => onSelect(day)}
             />

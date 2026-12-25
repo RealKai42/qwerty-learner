@@ -1,0 +1,70 @@
+[
+ [
+  {
+   "en": "A twelve-factor app is always tracked in a version control system, such as Git, Mercurial, or Subversion.",
+   "zh": "十二要素应用始终用版本控制系统来管理，比如 Git、Mercurial 或 Subversion。"
+  },
+  {
+   "en": "A copy of the revision tracking database is known as a code repository, often shortened to code repo or just repo.",
+   "zh": "一份记录全部修订的数据库叫做代码仓库，常简称为仓库。"
+  }
+ ],
+ [
+  {
+   "en": "There is always a one-to-one correlation between the codebase and the app:",
+   "zh": "代码库和应用之间永远是一一对应的关系："
+  }
+ ],
+ [
+  {
+   "en": "If there are multiple codebases, it's not an app - it's a distributed system.",
+   "zh": "如果有多份代码库，那就不是一个应用，而是一个分布式系统。"
+  },
+  {
+   "en": "Each component in a distributed system is an app, and each can individually comply with twelve-factor.",
+   "zh": "分布式系统里的每个组件都是一个应用，各自都可以遵守十二要素。"
+  }
+ ],
+ [
+  {
+   "en": "Multiple apps sharing the same code is a violation of twelve-factor.",
+   "zh": "多个应用共用同一份代码，违反了十二要素。"
+  },
+  {
+   "en": "The solution here is to factor shared code into libraries which can be included through the dependency manager.",
+   "zh": "解决办法是把共用的代码抽成库，再通过依赖管理工具引入。"
+  }
+ ],
+ [
+  {
+   "en": "There is only one codebase per app, but there will be many deploys of the app.",
+   "zh": "每个应用只有一份代码库，但会有很多份部署。"
+  },
+  {
+   "en": "A deploy is a running instance of the app.",
+   "zh": "一份部署就是应用的一个运行实例。"
+  },
+  {
+   "en": "This is typically a production site, and one or more staging sites.",
+   "zh": "通常是一个生产站点，外加一个或几个预发布站点。"
+  },
+  {
+   "en": "Additionally, every developer has a copy of the app running in their local development environment, each of which also qualifies as a deploy.",
+   "zh": "此外，每个开发者在自己的本地开发环境里也运行着一份应用，这也算一份部署。"
+  }
+ ],
+ [
+  {
+   "en": "The codebase is the same across all deploys, although different versions may be active in each deploy.",
+   "zh": "所有部署用的是同一份代码库，只是各自运行的版本可能不同。"
+  },
+  {
+   "en": "For example, a developer has some commits not yet deployed to staging; staging has some commits not yet deployed to production.",
+   "zh": "比如，开发者有些提交还没部署到预发布环境；预发布环境有些提交还没部署到生产环境。"
+  },
+  {
+   "en": "But they all share the same codebase, thus making them identifiable as different deploys of the same app.",
+   "zh": "但它们共用同一份代码库，所以可以看作同一个应用的不同部署。"
+  }
+ ]
+]

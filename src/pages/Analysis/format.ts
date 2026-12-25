@@ -26,3 +26,11 @@ export function formatDay(day: number, today: number) {
 }
 
 export const formatMonth = (day: number) => toDate(day).toLocaleDateString(getLocale(), { month: 'short', timeZone: 'UTC' })
+
+/** From seconds, in hours from an hour on. */
+export function formatDuration(seconds: number): { value: string; unit: string } {
+  const hours = seconds / 3600
+  return hours >= 1
+    ? { value: hours.toFixed(1), unit: i18n.t('analysis.totals.hours') }
+    : { value: `${Math.round(seconds / 60)}`, unit: i18n.t('analysis.totals.minutes') }
+}

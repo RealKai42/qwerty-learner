@@ -12,7 +12,7 @@ const HALF_YEAR = 181
 const YEAR = 364
 
 export default function PracticeSection({ stats, today }: { stats: Stats; today: number }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { days } = stats
   const { first, last, years, recentCount } = useMemo(() => {
     const practiced = Array.from(days.keys())
@@ -26,6 +26,12 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
       recentCount: practiced.filter((day) => day > today - 7 && day <= today).length,
     }
   }, [days, today])
+
+  const articleNames = useMemo(
+    () =>
+      new Map(stats.texts.articles.flatMap(({ id, name, nameZh }) => (name ? [[id, i18n.language === 'en' ? name : nameZh ?? name]] : []))),
+    [stats.texts, i18n.language],
+  )
 
   /** 0 is the past year. */
   const [year, setYear] = useState(0)
@@ -63,7 +69,7 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
     >
       <div className="mt-5 grid grid-cols-1 items-start gap-x-8 gap-y-5 lg:grid-cols-[minmax(0,1fr)_14.5rem]">
         <PracticeCalendar days={days} range={range} today={today} selectedDay={selectedDay} onSelect={setSelectedDay} />
-        <DayDetail day={selectedDay} today={today} stats={days.get(selectedDay)} />
+        <DayDetail day={selectedDay} today={today} stats={days.get(selectedDay)} articleNames={articleNames} />
       </div>
       {days.size >= MIN_HABIT_DAYS && <HoursChart stats={stats} />}
     </Section>

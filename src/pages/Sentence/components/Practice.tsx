@@ -55,13 +55,13 @@ export default function Practice({ session: initialSession, sentences, readAloud
     voice.onEnterLine(line)
   }
 
-  const onLineTyped = (line: number, { words, ...result }: LineResult) => {
+  const onLineTyped = (line: number, { words, keys, ...result }: LineResult) => {
     const { key, word, dict, mode } = items[line]
     setTyped((old) => new Set(old).add(line))
     playCorrectSound()
     voice.onLineTyped(line)
 
-    onRecord({ word, dict, mode, ...result })
+    onRecord({ word, dict, mode, ...result, keys })
     update({ results: { ...sessionRef.current.results, [key]: { ...result, slowWords: getSlowWords(words) } }, isLineTyped: true })
     saveDraft(undefined)
     // Later in this session, the words with a mistake are hidden as well.
