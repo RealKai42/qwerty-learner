@@ -1,0 +1,395 @@
+import SaveFailed from '../../Sentence/components/SaveFailed'
+import { isStarted, isTypedToTheEnd, loadArticle, preloadArticle, startOver } from '../article'
+import type { ArticleLocationState } from '../articleState'
+import {
+  MIN_PASTED_WORDS,
+  articleKinds,
+  articleNoticeAtom,
+  getArticleUrl,
+  readKind,
+  readTextDraft,
+  saveKind,
+  saveTextDraft,
+} from '../articleState'
+import { cleanText, countWords } from '../cleanText'
+import { pasteArticle } from '../pasteArticle'
+import { finishTypedArticle } from '../rounds'
+import { useArticleSaving } from '../useArticleSaving'
+import { usePaste } from '../usePaste'
+import ArticleMenu from './ArticleMenu'
+import LibrarySources from './LibrarySources'
+import NameInput from './NameInput'
+import Notice from './Notice'
+import PasteBox from './PasteBox'
+import PageContent from '@/components/PageContent'
+import { PageLoading } from '@/components/PageShell'
+import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { useDocumentTitle } from '@/hooks/useDocumentTitle'
+import { usePageMemory, useScrollMemory } from '@/hooks/usePageMemory'
+import type { LibraryArticle } from '@/resources/articles'
+import { libraryArticles } from '@/resources/articles'
+import type { IArticleProgress, IArticleText } from '@/utils/db/articles'
+import { deletePastedArticle, readAllProgress, readArticleTexts, saveArticleText, saveProgress } from '@/utils/db/articles'
+import { isControlChosenByKeyboard, isControlFocused, isDialogOpen } from '@/utils/hotkeys'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { useSetAtom } from 'jotai'
+import type { KeyboardEvent, ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useHotkeys } from 'react-hotkeys-hook'
+import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router-dom'
+
+/** How many articles of the user are on show before a click on "all". */
+const MAX_OWN = 3
+
+const HEADING = 'text-[15px] font-semibold text-gray-900 dark:text-gray-100'
+const ROW =
+  'flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
+
+/** The article that the user opened, and how far down the window it was. It is there again on the way back. */
+let leftFrom: { id: string; top: number } | undefined
+
+export default function ArticleList() {
+  const { t, i18n } = useTranslation()
+  const navigate = useNavigate()
+  useDocumentTitle(t('sentence.switch.articles'))
+  const { version, hasFailed, retry } = useArticleSaving()
+  // Another tab can change them too.
+  const data = useLiveQuery(async () => {
+    const [texts, progress] = await Promise.all([readArticleTexts(), readAllProgress()])
+    return { texts, progress: new Map(progress.map((item) => [item.id, item])) }
+  }, [version])
+
+  // The page was closed after the last letter, but before the results.
+  const unfinished = data && Array.from(data.progress.values()).filter(isTypedToTheEnd)
+  const unfinishedKey = unfinished?.map(({ round }) => round).join()
+  const unfinishedRef = useRef(unfinished)
+  unfinishedRef.current = unfinished
+  useEffect(() => {
+    unfinishedRef.current?.forEach(finishTypedArticle)
+  }, [unfinishedKey])
+
+  return (
+    <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!!data}>
+      {hasFailed && <SaveFailed text={t('article.saveFailed')} onRetry={retry} />}
+      {data ? (
+        <List
+          texts={data.texts}
+          progress={data.progress}
+          isEnglish={i18n.language === 'en'}
+          onOpen={(id, state) => navigate(getArticleUrl(id), { state: { isFromList: true, ...state } })}
+        />
+      ) : (
+        <PageLoading />
+      )}
+    </PageContent>
+  )
+}
+
+type ListProps = {
+  texts: IArticleText[]
+  progress: ReadonlyMap<string, IArticleProgress>
+  isEnglish: boolean
+  onOpen: (id: string, state?: ArticleLocationState) => void
+}
+
+type Item = { id: string; name: string; detail?: string; library?: LibraryArticle; text?: IArticleText; progress?: IArticleProgress }
+
+const isDone = ({ progress }: Item) => !!progress && progress.finishCount > 0 && !isStarted(progress)
+const isInProgress = ({ progress, text }: Item) => (progress ? isStarted(progress) || (!!text && progress.finishCount === 0) : !!text)
+const getTime = ({ progress, text }: Item) => progress?.usedAt ?? text?.createdAt ?? 0
+
+function List({ texts, progress, isEnglish, onOpen }: ListProps) {
+  const { t } = useTranslation()
+  const setNotice = useSetAtom(articleNoticeAtom)
+  const [kind, setKind] = useState(readKind)
+  const [isAllShown, setIsAllShown] = usePageMemory('articles/all', false)
+  const [renamed, setRenamed] = useState<string>()
+  const [message, setMessage] = useState<{ key: number; text: string; onUndo?: () => void }>()
+  const areaRef = useRef<HTMLTextAreaElement>(null)
+  const listRef = useRef<HTMLDivElement>(null)
+  const scrollRef = useScrollMemory<HTMLDivElement>('articles')
+  const [boxKey, setBoxKey] = useState(0)
+  const [shownBefore] = useState(() => leftFrom)
+
+  const ownItems: Item[] = texts.map((text) => ({ id: text.id, name: text.name, text, progress: progress.get(text.id) }))
+  const libraryItems: Item[] = libraryArticles.map((library) => ({
+    id: library.id,
+    name: isEnglish ? library.title : library.titleZh,
+    detail: isEnglish ? library.author : library.about,
+    library,
+    progress: progress.get(library.id),
+  }))
+  const last = [...ownItems, ...libraryItems].filter(isInProgress).sort((a, b) => getTime(b) - getTime(a))[0] as Item | undefined
+  const own = ownItems.filter((item) => item !== last).sort((a, b) => Number(isDone(a)) - Number(isDone(b)) || getTime(b) - getTime(a))
+  const shownOwn = isAllShown ? own : own.slice(0, MAX_OWN)
+
+  const getPlace = ({ progress }: Item) => {
+    if (!progress) return t('article.notStarted')
+    if (progress.finishCount > 0 && !isStarted(progress)) return t('article.done')
+    return progress.partCount > 1
+      ? t('article.partOf', { number: progress.part + 1, total: progress.partCount })
+      : t('article.sentenceOf', { number: progress.index + 1, total: progress.lineCount })
+  }
+
+  const open = (id: string, state?: ArticleLocationState) => {
+    if (!state?.isEditing) setNotice({ id, notice: { kind: 'resumed' } })
+    onOpen(id, state)
+  }
+  const goOn = () => {
+    if (last) open(last.id)
+  }
+
+  const start = async (text: string) => {
+    const pasted = await pasteArticle(text)
+    if (!pasted) return false
+    saveTextDraft('')
+    leftFrom = undefined
+    setNotice(pasted)
+    onOpen(pasted.id)
+    return true
+  }
+  usePaste((text) => {
+    const { lines } = cleanText(text)
+    if (lines.length === 0) return setMessage({ key: Date.now(), text: t('article.box.nothing') })
+    if (countWords(lines) >= MIN_PASTED_WORDS) return start(text)
+    saveTextDraft([readTextDraft(), text].filter(Boolean).join('\n'))
+    setBoxKey((key) => key + 1)
+  })
+
+  // A new article above, or one less, must not move the row that the user has opened.
+  useLayoutEffect(() => {
+    const row = leftFrom && listRef.current?.querySelector(`[data-id="${CSS.escape(leftFrom.id)}"]`)
+    const page = listRef.current?.closest('[data-scroll]')
+    const top = leftFrom?.top
+    leftFrom = undefined
+    if (!row || !page || top === undefined) return
+    const moveBack = () => (page.scrollTop += row.getBoundingClientRect().top - top)
+    moveBack()
+    // Once more after `useScrollMemory`, which sets its own place again in the next frame.
+    const frame = requestAnimationFrame(moveBack)
+    return () => cancelAnimationFrame(frame)
+  }, [])
+
+  // Only when nothing has the focus. The box and the rows take the key themselves.
+  useHotkeys(
+    'enter',
+    (event) => {
+      if (event.repeat || isControlFocused()) return
+      event.preventDefault()
+      goOn()
+    },
+    { ignoreEventWhen: isDialogOpen },
+    [goOn],
+  )
+
+  const onKeyDown = (event: KeyboardEvent) => {
+    if (event.nativeEvent.isComposing || event.defaultPrevented) return
+    const target = event.target as HTMLElement
+    if (target.matches('input, [role="menu"], [role="menu"] *')) return
+    const area = areaRef.current
+    if (event.key === 'Escape' && target !== area) return area?.focus()
+    if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return
+    // In a text, the arrows go to another row of it.
+    if (target === area && area?.value) return
+    const rows = [area, ...Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-row]') ?? [])]
+    const next = rows[Math.max(0, rows.indexOf(target)) + (event.key === 'ArrowDown' ? 1 : -1)]
+    event.preventDefault()
+    next?.focus()
+    if (next === area) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
+  }
+  const onKeyDownRef = useRef(onKeyDown)
+  onKeyDownRef.current = onKeyDown
+
+  const renderMenu = ({ id, name, text, progress }: Item) =>
+    text && (
+      <ArticleMenu
+        name={name}
+        onRestart={async () => {
+          const article = await loadArticle(id)
+          if (article && progress) saveProgress(startOver(article, progress))
+          open(id)
+        }}
+        onEdit={() => open(id, { isEditing: true })}
+        onRename={() => setRenamed(id)}
+        onDelete={async () => {
+          const undo = await deletePastedArticle(id)
+          setMessage({ key: Date.now(), text: t('article.deleted', { name }), onUndo: undo })
+        }}
+      />
+    )
+
+  const renderName = (item: Item): ReactNode => (
+    <span className="min-w-0 flex-1">
+      <span
+        translate={item.text ? 'no' : undefined}
+        className="block truncate text-[15px] font-medium leading-6 text-gray-900 dark:text-gray-100"
+      >
+        {item.name}
+      </span>
+      <span className="block truncate text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+        {item.text ? `${t('common.wordCount', { total: item.text.wordCount.toLocaleString() })}，${getPlace(item)}` : item.detail}
+      </span>
+    </span>
+  )
+
+  const renderRow = (item: Item) => {
+    const { id, text, library } = item
+    if (text && renamed === id) {
+      return (
+        <li key={id} data-id={id} className="border-b border-gray-200 py-2 dark:border-gray-700">
+          <NameInput
+            name={text.name}
+            onEnd={(name) => {
+              setRenamed(undefined)
+              if (name && name !== text.name) saveArticleText({ ...text, name })
+            }}
+          />
+        </li>
+      )
+    }
+    const hasPlace = !!item.progress && (isStarted(item.progress) || item.progress.finishCount > 0)
+    return (
+      <li
+        key={id}
+        data-id={id}
+        className={`flex items-center border-b border-gray-200 dark:border-gray-700 ${
+          shownBefore?.id === id ? 'animate-[rowBack_1.4s_ease-out] motion-reduce:animate-none' : ''
+        }`}
+      >
+        <button
+          type="button"
+          data-row
+          className={ROW}
+          onClick={(e) => {
+            leftFrom = { id, top: e.currentTarget.getBoundingClientRect().top }
+            open(id)
+          }}
+          onPointerEnter={() => preloadArticle(id)}
+          onFocus={() => preloadArticle(id)}
+        >
+          {renderName(item)}
+          {library && (
+            <span
+              data-testid="place"
+              className={`shrink-0 whitespace-nowrap text-[13px] tabular-nums ${
+                hasPlace ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
+              }`}
+            >
+              {hasPlace
+                ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
+                : `${t(`article.levels.${library.level}`)} · ${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
+            </span>
+          )}
+        </button>
+        {renderMenu(item)}
+      </li>
+    )
+  }
+
+  return (
+    <div className="relative flex min-h-0 w-full flex-1 flex-col">
+      {message && (
+        <Notice
+          key={message.key}
+          text={message.text}
+          actions={message.onUndo && [{ name: t('wordBook.undo'), onClick: message.onUndo }]}
+          onHide={() => setMessage((old) => (old === message ? undefined : old))}
+        />
+      )}
+      {/* The arrow keys also work before anything has the focus. */}
+      <div
+        ref={scrollRef}
+        data-scroll
+        tabIndex={-1}
+        className="min-h-0 w-full flex-1 overflow-y-auto px-4 outline-none"
+        onKeyDown={onKeyDown}
+      >
+        <div ref={listRef} className="mx-auto w-full max-w-2xl pb-10 pt-6">
+          <h1 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{t('sentence.switch.articles')}</h1>
+          <p className="mb-5 mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.intro')}</p>
+          <PasteBox key={boxKey} areaRef={areaRef} onStart={start} onEmptyEnter={goOn} />
+
+          {last && (
+            <section aria-label={t('article.goOn')} className="mt-7">
+              <h2 className={`mb-2.5 ${HEADING}`}>{t('article.goOn')}</h2>
+              {renamed === last.id ? (
+                <ul>{renderRow(last)}</ul>
+              ) : (
+                <div className="flex items-center gap-1.5 rounded-lg border border-gray-200 px-1.5 py-0.5 dark:border-gray-700">
+                  <button
+                    type="button"
+                    data-row
+                    className={ROW}
+                    onClick={goOn}
+                    onPointerEnter={() => preloadArticle(last.id)}
+                    onFocus={() => preloadArticle(last.id)}
+                  >
+                    {renderName(
+                      last.library
+                        ? { ...last, detail: `${isEnglish ? last.library.author : last.library.title}，${getPlace(last)}` }
+                        : last,
+                    )}
+                  </button>
+                  {/* The same as the row, for those who look for a button. */}
+                  <button type="button" tabIndex={-1} className={`gap-2 ${PRIMARY_BUTTON}`} onClick={goOn}>
+                    {t('article.goOn')}
+                    <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
+                  </button>
+                  {renderMenu(last)}
+                </div>
+              )}
+            </section>
+          )}
+
+          {own.length > 0 && (
+            <section aria-label={t('article.own')} className="mt-7">
+              <h2 className={`mb-1 ${HEADING}`}>{t('article.own')}</h2>
+              <ul>{shownOwn.map(renderRow)}</ul>
+              {own.length > shownOwn.length && (
+                <button
+                  type="button"
+                  className="mt-1 rounded px-2 py-2 text-sm text-indigo-600 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
+                  onClick={() => setIsAllShown(true)}
+                >
+                  {t('article.showAll', { total: own.length })}
+                </button>
+              )}
+            </section>
+          )}
+
+          <section aria-label={t('article.library')} className="mt-8">
+            <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1">
+              <h2 className={HEADING}>{t('article.library')}</h2>
+              <div role="group" aria-label={t('article.kind')} className="flex flex-wrap gap-1">
+                {articleKinds.map((value) => (
+                  <button
+                    key={value}
+                    type="button"
+                    aria-pressed={value === kind}
+                    className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
+                      value === kind
+                        ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
+                        : 'text-gray-500 dark:text-gray-400'
+                    }`}
+                    onClick={(e) => {
+                      // Enter goes on with the last article, and the arrows go to the rows, unless the user came with Tab.
+                      if (!isControlChosenByKeyboard())
+                        e.currentTarget.closest<HTMLElement>('[data-scroll]')?.focus({ preventScroll: true })
+                      setKind(value)
+                      saveKind(value)
+                    }}
+                  >
+                    {t(`article.kinds.${value}`)}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <ul>{libraryItems.filter(({ library }) => kind === 'all' || library?.kind === kind).map(renderRow)}</ul>
+            <LibrarySources />
+          </section>
+        </div>
+      </div>
+    </div>
+  )
+}

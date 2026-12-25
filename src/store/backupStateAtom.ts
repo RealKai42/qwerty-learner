@@ -1,3 +1,4 @@
+import { articleConfigAtom } from './articleAtom'
 import { keepChapterPlace, removeChapterPlace } from './chapterPlaces'
 import type { SavedPlace } from './dictPlaceAtom'
 import { allPlacesAtom, currentPlaceAtom, openChapterAtom } from './dictPlaceAtom'
@@ -62,6 +63,7 @@ const SETTINGS = {
   hasSeenReviewIntro: hasSeenReviewIntroAtom,
   isShowExample: isShowExampleAtom,
   sentenceConfig: sentenceConfigAtom,
+  articleConfig: articleConfigAtom,
 } as unknown as Record<string, SettingAtom>
 const LANGUAGE_KEY = 'interfaceLanguage'
 

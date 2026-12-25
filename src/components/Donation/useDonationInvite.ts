@@ -1,9 +1,10 @@
 import { loadDonationFonts } from './fonts'
 import type { ChapterResult, InviteScene, PracticeStats } from './rules'
 import { RULES, chooseInvite } from './rules'
-import { readChapterResult, readPracticeStats, toSentenceResult } from './stats'
+import { readChapterResult, readPracticeStats, toArticleResult, toSentenceResult } from './stats'
 import { donationDialogAtom, donationHistoryAtom, readHistory } from './store'
 import { getDictionaryName } from '@/i18n/dictionary'
+import type { Article, Results } from '@/pages/Articles/article'
 import type { Session } from '@/pages/Sentence/session'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { currentDictInfoAtom, isReviewModeAtom } from '@/store'
@@ -21,9 +22,14 @@ export function useChapterInvite(state: TypingState) {
   )
 }
 
-/** Invites after a group of sentences, while its results are on show. Both share the days without an invitation. */
+/** Invites after a group of sentences, while its results are on show. All kinds of practice share the days without an invitation. */
 export function useSentenceInvite(finished: Session | undefined) {
   useDonationInvite(finished !== undefined, () => finished && toSentenceResult(finished))
+}
+
+/** Invites after an article, while its results are on show. */
+export function useArticleInvite(finished: { article: Article; results: Results } | undefined) {
+  useDonationInvite(finished !== undefined, () => finished && toArticleResult(finished.article, finished.results))
 }
 
 /** Invites to donate at a good moment, after the results have had some time for themselves. */

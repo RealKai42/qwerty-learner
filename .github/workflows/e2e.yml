@@ -5,10 +5,17 @@ on:
   push:
     branches:
       - master
+      # A release is put together on these, before its pull request.
+      - 'release/**'
+
+concurrency:
+  group: e2e-${{ github.ref }}
+  # Every version of master is tested to the end.
+  cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
 
 jobs:
   e2e:
-    name: e2e (${{ matrix.name || matrix.browser }})
+    name: e2e (${{ matrix.name }})
     runs-on: ubuntu-latest
     # The browsers and their system packages are in the image. Installing the packages with apt took up to 20 minutes.
     # Change the version together with @playwright/test in yarn.lock. The tests cannot find the browsers otherwise.
@@ -19,12 +26,37 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Pull requests get a fast answer from Chromium. The other engines run after the merge.
-        # WebKit runs in two halves, on two machines. In one run, its machine stopped after about 300 tests.
-        include: >-
-          ${{ fromJSON(github.event_name == 'pull_request'
-          && '[{"browser":"chromium"}]'
-          || '[{"browser":"chromium"},{"browser":"firefox"},{"browser":"webkit","name":"webkit 1","shard":"1/2"},{"browser":"webkit","name":"webkit 2","shard":"2/2"}]') }}
+        # All browsers run before the merge. Before 2026-12-25 only Chromium did, and releases failed in the others afterwards.
+        # Each browser is split over several machines, which run at the same time.
+        include:
+          - { name: chromium 1, command: 'test:e2e --project=chromium --shard=1/2' }
+          - { name: chromium 2, command: 'test:e2e --project=chromium --shard=2/2' }
+          - { name: firefox 1, command: 'test:e2e --project=firefox --shard=1/3' }
+          - { name: firefox 2, command: 'test:e2e --project=firefox --shard=2/3' }
+          - { name: firefox 3, command: 'test:e2e --project=firefox --shard=3/3' }
+          - { name: webkit 1, command: 'test:e2e --project=webkit --shard=1/3' }
+          - { name: webkit 2, command: 'test:e2e --project=webkit --shard=2/3' }
+          - { name: webkit 3, command: 'test:e2e --project=webkit --shard=3/3' }
+          - { name: mirror, command: 'test:mirror' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: yarn
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+      - name: Run the tests
+        run: yarn ${{ matrix.command }}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report-${{ matrix.name }}
+          path: playwright-report/
+          retention-days: 14
+
+  dictionaries:
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,11 +67,12 @@ jobs:
         run: yarn install --frozen-lockfile
       - name: Check the dictionaries
         run: yarn check:dicts
-      - name: Run the tests
-        run: yarn test:e2e --project=${{ matrix.browser }} --shard=${{ matrix.shard || '1/1' }}
-      - uses: actions/upload-artifact@v4
-        if: failure()
-        with:
-          name: playwright-report-${{ matrix.name || matrix.browser }}
-          path: playwright-report/
-          retention-days: 14
+
+  # One check that says whether everything above has passed.
+  all-passed:
+    name: e2e passed
+    if: always()
+    needs: [e2e, dictionaries]
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.e2e.result }} ${{ needs.dictionaries.result }}" = "success success"

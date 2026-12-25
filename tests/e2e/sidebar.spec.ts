@@ -4,18 +4,18 @@ const sidebar = (page: Page) => page.getByRole('navigation', { name: /^(练习�
 const current = (page: Page) => page.locator('[data-testid="sentence"][aria-current]')
 
 for (const language of ['zh', 'en']) {
-  test(`the name and both practices are in full view at every width (${language})`, async ({ page }) => {
+  test(`the name and all practices are in full view at every width (${language})`, async ({ page }) => {
     await page.addInitScript((language) => {
       localStorage.setItem('interfaceLanguage', language)
       localStorage.setItem('currentDict', '"ieltsWang11"')
     }, language)
-    for (const path of ['/', '/sentences']) {
+    for (const path of ['/', '/sentences', '/articles?id=gettysburg']) {
       await page.goto(path)
       await expect(path === '/' ? page.getByText(/^(按任意键开始|Press any key to start)/) : current(page)).toBeVisible()
       for (const width of [640, 800, 1024, 1280, 1440]) {
         await page.setViewportSize({ width, height: 720 })
         await expect(page.locator('header').getByText('Qwerty Learner', { exact: true })).toBeVisible()
-        await expect(sidebar(page).getByRole('link')).toHaveCount(2)
+        await expect(sidebar(page).getByRole('link')).toHaveCount(3)
         const cut = await page.evaluate(() => {
           const name = Array.from(document.querySelectorAll('header h1 span')).find(({ textContent }) => textContent === 'Qwerty Learner')
           const items = Array.from(document.querySelectorAll('header a, header button'), (item) => item.getBoundingClientRect())
@@ -35,17 +35,19 @@ for (const language of ['zh', 'en']) {
 }
 
 test('the sidebar covers nothing, and the practice stays in the middle of the window', async ({ page }) => {
-  await page.goto('/sentences')
-  await expect(current(page)).toBeVisible()
-  for (const width of [640, 1024, 1280]) {
-    await page.setViewportSize({ width, height: 720 })
-    const right = await sidebar(page).evaluate((element) => element.getBoundingClientRect().right)
-    await expect
-      .poll(async () => {
-        const box = await current(page).boundingBox()
-        return !!box && box.x >= right && Math.abs(box.x + box.width / 2 - width / 2) < 1
-      })
-      .toBe(true)
+  for (const path of ['/sentences', '/articles?id=fox']) {
+    await page.goto(path)
+    await expect(current(page)).toBeVisible()
+    for (const width of [640, 1024, 1280]) {
+      await page.setViewportSize({ width, height: 720 })
+      const right = await sidebar(page).evaluate((element) => element.getBoundingClientRect().right)
+      await expect
+        .poll(async () => {
+          const box = await current(page).boundingBox()
+          return !!box && box.x >= right && Math.abs(box.x + box.width / 2 - width / 2) < 1
+        })
+        .toBe(true)
+    }
   }
 })
 

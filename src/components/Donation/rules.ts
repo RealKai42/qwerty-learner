@@ -2,11 +2,11 @@ import type { Keepsake } from './keepsake'
 import type { Reason } from './reasons'
 import dayjs from 'dayjs'
 
-/** All practice so far, including the chapter or the group of sentences that was just finished. */
+/** All practice so far, including the chapter, the group of sentences or the article that was just finished. */
 export type PracticeStats = {
   chapters: number
   words: number
-  /** Typed sentences. One that comes twice in a group counts twice. */
+  /** Typed sentences, also those of articles. One that comes twice in a group counts twice. */
   sentences: number
   /** Days with at least one finished word or sentence, not days since the first visit. */
   practiceDays: number
@@ -14,10 +14,12 @@ export type PracticeStats = {
   streak: number
 }
 
-/** The chapter on the results page, or the group of sentences. */
+/** The chapter on the results page, or the group of sentences, or the article. */
 export type ChapterResult = {
   /** The words are sentences. */
   isSentences?: boolean
+  /** The id of the article that the sentences are from. */
+  article?: string
   words: number
   practicedWords: number
   wrongWords: number
@@ -43,6 +45,7 @@ export type InviteScene = {
     | 'sentenceDays'
     | 'perfectSentences'
     | 'sentenceSteps'
+    | 'article'
   /** Remembers that this moment has been used. */
   key: string
   values: Record<string, string | number>
@@ -85,8 +88,7 @@ export const RULES = {
   /** Days between two invitations, by the number of dismissals in a row. */
   intervals: [
     { dismissals: 6, days: 7 },
-    { dismissals: 3, days: 3 },
-    { dismissals: 0, days: 1 },
+    { dismissals: 0, days: 3 },
   ],
   /** Dismissals before the invitation offers to stay away for a month. */
   offerMuteAfter: 3,
@@ -167,6 +169,11 @@ export function findScenes(stats: PracticeStats, chapter: ChapterResult): Invite
     }
   }
 
+  if (chapter.article && chapter.practicedWords === chapter.words) {
+    const key = `article:${chapter.article}`
+    scenes.push({ type: 'article', key, values: { sentences: chapter.practicedWords }, isMajor: false })
+  }
+
   if (chapter.words >= 10 && chapter.practicedWords === chapter.words && chapter.wrongWords === 0) {
     const type = isSentences ? 'perfectSentences' : 'perfect'
     scenes.push({ type, key: 'perfect', values: { words: chapter.words }, isMajor: false })
@@ -207,14 +214,14 @@ export function chooseInvite(stats: PracticeStats, chapter: ChapterResult, histo
   if (history.lastShownAt) {
     const interval = lastSupport
       ? RULES.supporterIntervalDays
-      : RULES.intervals.find(({ dismissals }) => history.dismissals >= dismissals)?.days ?? 1
+      : RULES.intervals.find(({ dismissals }) => history.dismissals >= dismissals)?.days ?? 3
     const daysLeft = interval - daysBetween(history.lastShownAt, now)
     if (daysLeft > 0) return { reason: 'interval', days: daysLeft }
   }
 
   const scene = findScenes(stats, chapter).find(({ type, key }) => {
     const isRepeatable = type === 'accuracy' || type === 'speed' || type === 'perfect' || type === 'perfectSentences'
-    if (lastSupport && (isRepeatable || type === 'chapters' || type === 'sentenceSteps')) return false
+    if (lastSupport && (isRepeatable || type === 'chapters' || type === 'sentenceSteps' || type === 'article')) return false
     const shownAt = history.shown[key]
     return shownAt === undefined || (isRepeatable && daysBetween(shownAt, now) >= RULES.repeatableAfterDays)
   })

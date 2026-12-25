@@ -65,6 +65,7 @@
     "check:dicts": "node scripts/check-dicts.js",
     "test:romaji": "node tests/romaji-input.cjs",
     "test:e2e": "playwright test",
+    "test:mirror": "playwright test -c playwright.mirror.config.ts",
     "lint": "eslint .",
     "lint:src": "eslint src --max-warnings 0",
     "type-check": "tsc --noEmit",

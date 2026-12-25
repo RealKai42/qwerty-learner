@@ -144,7 +144,7 @@ const ROWS = ['QWERTYUIOP', 'ASDFGHJKL;', 'ZXCVBNM,./']
 const OFF = [0, 0.28, 0.72]
 
 /**
- * spot 是留给捐赠者的那扇窗：{ label } 让它黑着，旁边写上 label；{ on: true } 让它最后一个亮起来。
+ * spot 是留给捐赠者的那扇窗：{ label, rise } 让它黑着，上方写上 label，rise 把字再抬高几个键；{ on: true } 让它最后一个亮起来。
  */
 export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beacon = special, spot } = {}) {
   const P = themeOf(data, special)
@@ -504,7 +504,7 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
       const size = 30
       // 汉字占一个字宽，字母约占半个。
       const w = [...spot.label].reduce((sum, c) => sum + (c > '⺀' ? 1 : 0.53), 0) * size + 48
-      const top = Y - u * 1.95
+      const top = Y - u * (1.95 + (spot.rise ?? 0))
       // 月亮在右边，所以标签靠左，但仍盖住指向窗户的线。
       const right = Math.max(X + 24, Math.min(X + 80, ox + 190))
       s += `<g fill="none" stroke="#fff" stroke-width="4"><path d="M${X} ${Y - 18}V${

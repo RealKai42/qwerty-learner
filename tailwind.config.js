@@ -25,6 +25,10 @@ module.exports = {
         slate: neutralGray,
       },
       keyframes: {
+        // Shows which row the user comes back to.
+        rowBack: {
+          '0%, 30%': { backgroundColor: 'rgb(156 163 175 / 0.2)' },
+        },
         'accordion-down': {
           from: { height: 0 },
           to: { height: 'var(--radix-accordion-content-height)' },

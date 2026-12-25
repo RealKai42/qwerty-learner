@@ -1,4 +1,5 @@
 import { examplesPlugin } from './scripts/examples'
+import { meaningsPlugin } from './scripts/meanings'
 import react from '@vitejs/plugin-react'
 import { promises as fs } from 'fs'
 import { getLastCommit } from 'git-last-commit'
@@ -35,6 +36,7 @@ export default defineConfig(async ({ command, mode }) => {
       react({ babel: { plugins: [jotaiDebugLabel, jotaiReactRefresh] } }),
       visualizer() as PluginOption,
       examplesPlugin() as PluginOption,
+      meaningsPlugin() as PluginOption,
       Icons({
         compiler: 'jsx',
         jsx: 'react',

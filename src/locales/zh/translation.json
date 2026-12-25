@@ -21,9 +21,9 @@
   },
   "donate": {
     "reasons": {
+      "lead": "Qwerty 开源、非盈利。",
       "receipt": {
-        "title": "你的小票是 0 元，因为 Qwerty 开源、非盈利。",
-        "detail": "服务器的钱由我自己付，维护也是免费在做。你的这一份，能让下一个来练单词的人，也收到 0 元的小票。",
+        "detail": "我免费维护，服务器的钱也是我自己付。\n有你的支持，下一个来练习的人，也是 0 元。",
         "thanks": "下一个来练单词的人，小票也还是 0 元。\n这里面，有你的一份。",
         "about": "开源 · 非盈利",
         "words": "练了 {{words, number}} 个词",
@@ -33,101 +33,79 @@
         "noAds": "0 条",
         "server": "服务器",
         "developer": "开发者付",
-        "total": "你要付"
+        "total": "你要付",
+        "note": "有你的支持，下一位也是 0 元"
       },
       "server": {
-        "title": "开源、非盈利，但服务器每天都要花钱。",
-        "detail": "这笔钱现在由我自己付，维护也是免费在做。你的支持会先用在服务器上，让它一直开下去。",
+        "detail": "我免费维护，服务器的钱也是我自己付。\n有你的支持，它就能一直开下去。",
         "thanks": "你的这一份，会先用来付服务器的费用。\n这张图是为你画的，下次可能又不一样。",
-        "running": "Qwerty 正在运行，第 {{days, number}} 天",
-        "server": "服务器",
-        "developer": "开发者自己付",
-        "upkeep": "日常维护",
-        "spareTime": "业余时间，不收钱",
-        "income": "广告和会员收入",
-        "none": "0 元"
+        "running": "Qwerty 正在运行，第 {{days, number}} 天"
       },
       "light": {
-        "title": "Qwerty 开源、非盈利，灯靠大家一起点。",
-        "detail": "维护是我免费在做，服务器的钱也是我自己付。多一个人支持，它就能多亮一阵。",
+        "detail": "我免费维护，服务器的钱也是我自己付。\n多一个人支持，它就能多亮一阵。",
         "thanks": "留给你的那一盏，已经亮起来了。\n这张图是为你画的，下次可能又不一样。",
         "label": "有一盏，留给你"
       },
       "again": {
-        "title": "从你上次支持到现在，Qwerty 又免费开了 {{days, number}} 天。",
+        "title": "上次支持后，Qwerty 又免费开了 {{days, number}} 天。",
         "titleToday": "谢谢你的支持，你点的那盏灯还亮着。",
-        "detail": "谢谢你。它还是开源、非盈利，服务器也还是我自己在付。如果还愿意，可以再为小镇添一盏灯。",
-        "detailToday": "Qwerty 还是开源、非盈利，服务器也还是我自己在付。",
+        "detail": "谢谢你。\n如果还愿意，可以再为小镇添一盏灯。",
+        "detailToday": "Qwerty 还是开源、非盈利，\n服务器也还是我自己在付。",
         "thanks": "有你一直在，真好。\n这张图是为你画的，下次可能又不一样。"
       }
     },
     "manual": {
-      "title": "为小镇添一盏灯",
-      "detail": "开始练习后，小镇会慢慢长大。"
+      "title": "为小镇添一盏灯"
     },
     "scenes": {
       "dictionary": {
-        "title": "「{{name}}」练完了",
-        "detail": "{{chapters}} 章，从头到尾。恭喜你！"
+        "title": "「{{name}}」练完了"
       },
       "words": {
-        "title": "{{words, number}} 个词，亮起一座小镇",
-        "detail": "{{days, number}} 天里，一个字母一个字母敲出来的。"
+        "title": "{{words, number}} 个词，亮起一座小镇"
       },
       "streak": {
-        "title": "连续 {{streak}} 天，小镇一直亮着",
-        "detail": "坚持不容易，你做到了。"
+        "title": "连续 {{streak}} 天，小镇一直亮着"
       },
       "days": {
-        "title": "第 {{days, number}} 天，小镇又热闹了些",
-        "detail": "到今天，你已经敲过 {{words, number}} 个词。"
+        "title": "第 {{days, number}} 天，小镇又热闹了些"
       },
       "accuracy": {
-        "title": "正确率提高了 {{gain}} 个百分点",
-        "detail": "之前 {{count}} 章平均 {{before}}%，这一章 {{now}}%。"
+        "title": "正确率提高了 {{gain}} 个百分点"
       },
       "speed": {
-        "title": "打得更快了，快了 {{gain}}%",
-        "detail": "之前 {{count}} 章平均 {{before}} WPM，这一章 {{now}}。"
+        "title": "打得更快了，快了 {{gain}}%"
       },
       "perfect": {
-        "title": "这一章，一个都没错",
-        "detail": "{{words}} 个词，全部一次打对。"
+        "title": "这一章，一个都没错"
       },
       "chapters": {
-        "title": "练完 {{chapters, number}} 章，小镇又大了些",
-        "detail": "一章一章，都是你敲出来的。"
+        "title": "练完 {{chapters, number}} 章，小镇又大了些"
       },
       "sentences": {
-        "title": "{{sentences, number}} 个句子，亮起一座小镇",
-        "detail": "一个词一个词，都是你敲出来的。"
+        "title": "{{sentences, number}} 个句子，亮起一座小镇"
       },
       "sentenceDays": {
-        "title": "第 {{days, number}} 天，小镇又热闹了些",
-        "detail": "到今天，你已经敲过 {{sentences, number}} 个句子。"
+        "title": "第 {{days, number}} 天，小镇又热闹了些"
       },
       "perfectSentences": {
-        "title": "这一组，一个都没错",
-        "detail": "{{words}} 句，全部一次打对。"
+        "title": "这一组，一个都没错"
       },
       "sentenceSteps": {
-        "title": "打完 {{sentences, number}} 个句子，小镇又大了些",
-        "detail": "一句一句，都是你敲出来的。"
+        "title": "打完 {{sentences, number}} 个句子，小镇又大了些"
+      },
+      "article": {
+        "title": "一篇文章，从头打到尾"
       }
     },
-    "chooseAmount": "选择金额（元）",
+    "chooseAmount": "选个金额",
     "custom": "随意",
     "changeAmount": "换个金额",
     "amounts": {
-      "6": "6 元，添一盏小灯",
-      "12": "12 元，点亮一扇窗",
-      "36": "36 元，点亮一间屋",
-      "50": "50 元，点亮一座灯塔，送特别版图片",
-      "66": "66 元，点亮一座灯塔，送特别版图片",
-      "custom": "付款时自己填金额"
+      "standard": "{{amount}} 元，能让服务器多运行 {{days}} 天",
+      "special": "{{amount}} 元，能让服务器多运行 {{days}} 天，送特别版图片",
+      "custom": "付款时自己填金额，每 {{perDay}} 元能多运行一天"
     },
-    "scan": "用手机扫码付 {{amount}}",
-    "scanCustom": "用手机扫码，{{amount}}",
     "alipay": "支付宝",
     "weChat": "微信",
     "later": "下次再说",
@@ -137,7 +115,7 @@
     "saveCard": "保存图片",
     "done": "完成",
     "openCard": "查看我的纪念图片",
-    "hint": "捐完送你一张纪念图片，每次都可能不一样～",
+    "hint": "付款后，送你一张纪念图片，每次都可能不一样～",
     "goodbye": "没关系，小镇的灯会给你留着。",
     "picture": "纪念图片",
     "saveFailed": "图片没有保存成功，请再试一次。",
@@ -145,14 +123,13 @@
     "phone": {
       "payWithAlipay": "打开支付宝，付 {{amount}} 元",
       "openAlipay": "打开支付宝，自己填金额",
-      "weChat": "用微信支付，请复制链接到电脑上打开，再扫码。微信可能不支持从相册识别收款码。",
+      "weChat": "微信暂时不能在手机上直接付。复制链接，在电脑上打开，再用微信扫码。",
       "scan": "有另一台手机的话，也可以直接扫：",
-      "otherBrowser": "没有打开支付宝的话，请换手机浏览器打开这一页。"
+      "otherBrowser": "没有打开支付宝的话，请换手机浏览器打开这一页。",
+      "payWithWeChat": "用微信付"
     },
-    "manualOnPhone": {
-      "title": "为小镇添一盏灯",
-      "detail": "每一份支持，都会点亮一盏灯。"
-    }
+    "yuan": "{{amount}}<unit> 元</unit>",
+    "scanWith": "{{name}}扫码"
   },
   "footer": {
     "vscodeDescription": "我们根据大家的建议开发了 VSCode 插件，支持一键启动，随时开始背单词。 可以在任意文件中一键开启，开启后单词显示在状态栏中，且插件会拦截用户对文档的输入，不会影响到原始文档。",
@@ -578,6 +555,7 @@
       "newSavedWords": "生词本会多 {{total}} 词。",
       "newKnownWords": "熟词会多 {{total}} 词。",
       "newSentences": "句子练习会多 {{total}} 条记录。",
+      "newArticles": "会多 {{total}} 篇自己贴的文章。",
       "deletedComeBack": "以前删掉的错题或单词，如果备份里还有，也会回来。",
       "takeState": "也换成备份里的设置和正在练的词典",
       "confirmImport": "合并",
@@ -585,6 +563,7 @@
       "imported": "已合并，多了 {{total}} 条记录。",
       "importedOther": "已合并。",
       "importedSentences": "句子练习多了 {{total}} 条记录。",
+      "importedArticles": "多了 {{total}} 篇自己贴的文章。",
       "nothingNew": "备份里的内容这里都已经有了，没有改变。",
       "undone": "已恢复到合并之前。",
       "undoFailed": "撤销没有完成，请再试一次。",
@@ -886,7 +865,8 @@
     "switch": {
       "label": "练习内容",
       "words": "单词",
-      "sentences": "句子"
+      "sentences": "句子",
+      "articles": "文章"
     },
     "group": "第 {{number}} 组",
     "switchGroup": "切换组",
@@ -928,6 +908,12 @@
       "readAloud": "自动朗读",
       "readAloudHint": "随时可以按 {{key}} 听",
       "readAloudHintNoKey": "也可以点顶部的喇叭听",
+      "readBy": "朗读方式",
+      "sentence": "整句",
+      "word": "逐词",
+      "readBySentence": "用电脑自带的语音读",
+      "readByWord": "打到哪个词就读哪个词，需要联网",
+      "readByWordOffline": "现在读不出单词，请检查网络",
       "readAloudWords": "这台电脑读不了整句，打到哪个词就读哪个词。在系统设置里添加英语语音后，可以听整句",
       "readAloudNoVoice": "现在读不出句子，请检查网络，或者在系统设置里添加英语语音",
       "keep": "打错后保留输入",
@@ -942,9 +928,13 @@
       "skip": "跳过这句"
     },
     "readAloud": "朗读这一句",
+    "readWord": "朗读当前的词",
+    "noWord": "现在读不出这个词。请检查网络，也可以在设置里把朗读方式换成「整句」。",
+    "noWordForDictation": "现在读不出单词，没法听写。请检查网络，也可以在设置里把朗读方式换成「整句」。",
     "noVoice": "现在读不出这一句。请检查网络，也可以在系统设置里添加英语语音，没有网络时也能听。",
     "noVoiceForDictation": "现在读不出这一句，没法听写。请检查网络，也可以先换个方式接着打。",
     "useTranslation": "换成「只看中文」",
+    "useCopy": "换成「看着打」",
     "space": "空格",
     "nextLine": "下一句",
     "showResult": "看结果",
@@ -1014,5 +1004,109 @@
     "fromFileDescription": "以前在设置里存过的备份（.gz 文件）。和现在的记录合在一起，不会丢掉任何一边。",
     "restoreLabel": "从文件夹找回",
     "restoreDescription": "选中以前用来自动保存的文件夹。如果选择窗口已经打开在它里面，看起来是空的也没关系，直接点「选择文件夹」。"
+  },
+  "article": {
+    "intro": "挑一篇，或者贴一段自己想打的英文。",
+    "goOn": "接着打",
+    "own": "我贴的",
+    "showAll": "全部 {{total}} 篇",
+    "library": "文章库",
+    "kind": "题材",
+    "kinds": {
+      "all": "全部",
+      "fable": "寓言",
+      "life": "健康与生活",
+      "classic": "名著选段",
+      "poem": "诗",
+      "speech": "演讲"
+    },
+    "levels": {
+      "1": "简单",
+      "2": "中等",
+      "3": "较难"
+    },
+    "part": "第 {{number}} 段",
+    "partOf": "第 {{number}} / {{total}} 段",
+    "sentenceOf": "第 {{number}} / {{total}} 句",
+    "notStarted": "还没打",
+    "done": "打完了",
+    "switchPart": "切换段落",
+    "others": "换一篇",
+    "back": "回到文章",
+    "restart": "从头打",
+    "editText": "改文字",
+    "rename": "改名",
+    "delete": "删除",
+    "more": "{{name}}：更多",
+    "name": "文章名",
+    "deleted": "删掉了「{{name}}」。",
+    "sources": "文章库里都是没有版权限制的作品，打完会显示出处。中文由 AI 翻译。",
+    "repositories": "原文来自 {{total}} 个开源仓库",
+    "ai": "中文由 AI 翻译",
+    "separator": "、",
+    "loadFailed": "文章加载失败",
+    "saveFailed": "文章和刚才的成绩没能存进浏览器，可能是空间不足或浏览器禁止保存。先不要关闭页面。",
+    "partDone": "第 {{number}} 段打完了",
+    "stuck": "卡住",
+    "nextPart": "下一段",
+    "box": {
+      "label": "英文",
+      "placeholder": "按 {{key}} 贴上自己的英文，直接开始打",
+      "start": "开始打",
+      "empty": "还没有文字。",
+      "nothing": "里面没有能打的英文。中文、网址和表情都不会留下。"
+    },
+    "edit": {
+      "title": "改文字",
+      "detail": "一行是一句。改完从刚才那一句接着打。",
+      "save": "改好了，接着打",
+      "cancel": "不改了"
+    },
+    "exercise": {
+      "untyped": "打没打的句子",
+      "missed": "再打一遍"
+    },
+    "settings": {
+      "title": "文章设置",
+      "translation": "显示中文",
+      "translationDetail": "文章库里的文章都有中文",
+      "noTranslation": "自己贴的文章没有中文"
+    },
+    "removed": {
+      "chinese": "中文",
+      "links": "{{total}} 个网址",
+      "times": "{{total}} 个时间",
+      "bullets": "{{total}} 个列表符号",
+      "footnotes": "{{total}} 个注释编号",
+      "emoji": "{{total}} 个表情",
+      "symbols": "{{total}} 个打不出的符号"
+    },
+    "notice": {
+      "resumed": "接着第 {{number}} 句打。",
+      "pastedBeforeAt": "这篇以前贴过，接着第 {{number}} 句打。",
+      "pastedBefore": "这篇以前贴过。",
+      "pasted": "共 {{words}} 词，分成 {{sentences}} 句。",
+      "removed": "去掉了{{list}}。",
+      "code": "看起来是代码，一行算一句，符号可以不打。",
+      "cut": "文字太长，只留了前面约 5 万词。",
+      "discard": "不打这篇",
+      "unsavedEdit": "刚才的改动没有保存。",
+      "editAgain": "接着改"
+    },
+    "result": {
+      "finished": "整篇打完了",
+      "exercise": "又打了一遍",
+      "open": "还有 {{total}} 句没打",
+      "skipped": "这一遍都跳过了",
+      "skippedSome": "，跳过了 {{total}} 句",
+      "before": "上次 {{value}}",
+      "typeRest": "打剩下的 {{total}} 句",
+      "typeSkipped": "补打跳过的 {{total}} 句",
+      "next": "下一篇：{{name}}",
+      "again": "再打一遍",
+      "againCloze": "挖空再打一遍",
+      "source": "出处：{{by}}。原文来自",
+      "original": "作者的原文"
+    }
   }
 }

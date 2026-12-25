@@ -4,7 +4,17 @@ import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
-import { AboutPage, AnalysisPage, EnglishAboutPage, ErrorBookPage, GalleryPage, KnownWordsPage, SentencePage, WordBookPage } from './pages'
+import {
+  AboutPage,
+  AnalysisPage,
+  ArticlesPage,
+  EnglishAboutPage,
+  ErrorBookPage,
+  GalleryPage,
+  KnownWordsPage,
+  SentencePage,
+  WordBookPage,
+} from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
@@ -52,20 +62,27 @@ function Root() {
               ) : (
                 <>
                   <Route index element={<TypingPage />} />
-                  <Route
-                    path="/sentences"
-                    element={
-                      <Suspense
-                        fallback={
-                          <PageShell>
-                            <PageLoading />
-                          </PageShell>
-                        }
-                      >
-                        <SentencePage />
-                      </Suspense>
-                    }
-                  />
+                  {/* These bring their own header. */}
+                  {[
+                    { path: '/sentences', Page: SentencePage },
+                    { path: '/articles', Page: ArticlesPage },
+                  ].map(({ path, Page }) => (
+                    <Route
+                      key={path}
+                      path={path}
+                      element={
+                        <Suspense
+                          fallback={
+                            <PageShell>
+                              <PageLoading />
+                            </PageShell>
+                          }
+                        >
+                          <Page />
+                        </Suspense>
+                      }
+                    />
+                  ))}
                   <Route element={<PageShellRoute />}>
                     <Route path="/gallery" element={<GalleryPage />} />
                     <Route path="/analysis" element={<AnalysisPage />} />

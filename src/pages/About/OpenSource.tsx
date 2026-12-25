@@ -1,5 +1,6 @@
 import { DETAIL, LEAD, PANEL_COLOR, PHRASES, SECTION_TITLE, SMALL_TITLE } from './FeatureCard'
 import { SupportAmounts, SupportPicture } from './Support'
+import { SERVER_COST_PER_DAY } from '@/components/Donation'
 import { PROJECT_START } from '@/constants'
 import dayjs from 'dayjs'
 
@@ -60,7 +61,7 @@ export default function OpenSource({ className }: { className: string }) {
           </p>
           <SupportAmounts />
           <p className="mt-3 text-sm leading-relaxed text-gray-600 [text-wrap:pretty] dark:text-gray-300">
-            选一个金额，用微信或支付宝付款。不支持，也能用全部功能。
+            每 {SERVER_COST_PER_DAY} 元，能让服务器多运行一天。用微信或支付宝付款，不支持也能用全部功能。
           </p>
         </div>
       </div>

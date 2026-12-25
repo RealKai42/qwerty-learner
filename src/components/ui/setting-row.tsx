@@ -1,4 +1,4 @@
-import { Switch } from '@headlessui/react'
+import { RadioGroup, Switch } from '@headlessui/react'
 import * as Slider from '@radix-ui/react-slider'
 import type { ReactNode } from 'react'
 
@@ -39,6 +39,44 @@ export function SettingSwitch({ label, description, checked, onChange }: Setting
         <span aria-hidden="true" className="switch-thumb" />
       </Switch>
     </SettingRow>
+  )
+}
+
+type SettingChoiceProps<T extends string> = {
+  label: string
+  description?: ReactNode
+  options: { value: T; name: string; lang?: string }[]
+  value: T
+  onChange: (value: T) => void
+}
+
+/** Two or three options side by side. */
+export function SettingChoice<T extends string>({ label, description, options, value, onChange }: SettingChoiceProps<T>) {
+  return (
+    <div className="py-2.5">
+      <div className="flex min-h-[1.75rem] items-center justify-between gap-4">
+        <p className="text-[15px] text-gray-800 dark:text-gray-100">{label}</p>
+        <RadioGroup
+          value={value}
+          onChange={onChange}
+          aria-label={label}
+          className="flex shrink-0 gap-0.5 rounded-lg bg-gray-100 p-0.5 dark:bg-gray-700"
+        >
+          {options.map(({ value, name, lang }) => (
+            <RadioGroup.Option
+              key={value}
+              value={value}
+              lang={lang}
+              className="cursor-pointer whitespace-nowrap rounded-md px-3 py-1 text-sm text-gray-600 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ui-checked:bg-white ui-checked:font-medium ui-checked:text-gray-900 ui-checked:shadow-sm dark:text-gray-300 dark:ui-checked:bg-gray-600 dark:ui-checked:text-white"
+            >
+              {name}
+            </RadioGroup.Option>
+          ))}
+        </RadioGroup>
+      </div>
+      {/* Under both, because it would have little room beside the options. */}
+      {description && <p className="mt-1.5 text-[13px] leading-snug text-gray-500 dark:text-gray-400">{description}</p>}
+    </div>
   )
 }
 
