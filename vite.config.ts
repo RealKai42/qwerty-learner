@@ -49,6 +49,8 @@ export default defineConfig(async ({ command, mode }) => {
         },
       }),
     ],
+    // The worker that saves the backup loads its libraries when it needs them.
+    worker: { format: 'es' },
     build: {
       minify: true,
       outDir: 'build',

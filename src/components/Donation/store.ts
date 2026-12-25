@@ -53,3 +53,6 @@ export type DonationDialogState = {
 }
 
 export const donationDialogAtom = atom<DonationDialogState | null>(null)
+
+/** Whether the results on show lead to an invitation. Until that is known, other offers below the results wait. */
+export const inviteStateAtom = atom<'none' | 'deciding' | 'coming'>('none')
