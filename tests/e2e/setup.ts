@@ -13,9 +13,10 @@ const isLocal = ({ protocol, hostname }: URL) => !protocol.startsWith('http') ||
 async function guard(context: BrowserContext, report: (problem: string) => void) {
   context.on('weberror', (webError) => {
     const error = webError.error()
+    const text = error.stack || error.message || 'without a message'
     // WebKit says this about its own site when the user leaves a page that still loads something.
-    if (/^Fetch API cannot load http:\/\/127\.0\.0\.1:\d+\/\S* due to access control checks/.test(error.message)) return
-    report(`An error that nothing caught: ${error.stack || error.message || 'without a message'}`)
+    if (/^Fetch API cannot load http:\/\/127\.0\.0\.1:\d+\/\S* due to access control checks/.test(text)) return
+    report(`An error that nothing caught: ${text}`)
   })
   await context.route(
     (url) => !isLocal(url),
