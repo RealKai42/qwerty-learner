@@ -119,7 +119,7 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
       />
       <span
         role={issue ? 'alert' : undefined}
-        className={`w-36 shrink-0 truncate text-right text-xs ${
+        className={`w-40 shrink-0 truncate text-right text-xs ${
           issue ? 'text-amber-700 dark:text-amber-400' : 'text-gray-400 dark:text-gray-500'
         }`}
         title={issue ? undefined : chapterName}
