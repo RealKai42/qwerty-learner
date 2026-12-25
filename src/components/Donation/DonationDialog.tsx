@@ -1,7 +1,6 @@
 import KeepsakeCard from './KeepsakeCard'
 import PayOnPhone from './PayOnPhone'
-import ReasonPicture from './ReasonPicture'
-import Story, { ReasonWords } from './Story'
+import Story from './Story'
 import type { Amount } from './amounts'
 import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, SERVER_COST_PER_DAY, isSpecialAmount, toServerDays } from './amounts'
 import { townArt, townNight } from './art/dialog.js'
@@ -25,16 +24,12 @@ import type { DonationEvent } from '@/utils'
 import { Dialog, RadioGroup, Transition } from '@headlessui/react'
 import dayjs from 'dayjs'
 import { useAtom, useAtomValue } from 'jotai'
-import type { CSSProperties } from 'react'
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { Trans, useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconX from '~icons/tabler/x'
-
-/** Two layouts to choose from, and only for that: ?look=c is the other one. */
-const LOOK = new URLSearchParams(window.location.search).get('look') === 'c' ? 'c' : 'b'
 
 const GOODBYE_TIME = 2400
 const PREPARE_DELAY = 500
@@ -205,10 +200,8 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   }
 
   const town = useMemo(() => toTown(stats), [stats])
-  // Most phones cannot practice, so their visitors have no town yet.
-  const emptyTexts = isTouchDevice ? 'donate.manualOnPhone' : 'donate.manual'
   const practicedTexts = stats.words > 0 ? 'donate.scenes.words' : 'donate.scenes.sentences'
-  const manualTexts = stats.words + stats.sentences > 0 ? practicedTexts : emptyTexts
+  const manualTexts = stats.words + stats.sentences > 0 ? practicedTexts : 'donate.manual'
   const texts = scene ? `donate.scenes.${scene.type}` : manualTexts
   const amountText =
     amount === 'custom'
@@ -271,50 +264,18 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                         <IconX className="h-5 w-5" />
                       </button>
                     </div>
-                    <div
-                      className="grid min-h-[520px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[var(--story)_1fr]"
-                      style={{ '--story': LOOK === 'b' ? '360px' : '340px' } as CSSProperties}
-                    >
-                      {LOOK === 'b' ? (
-                        <Story
-                          title={title}
-                          hasName={hasName}
-                          reason={isShort ? undefined : reason}
-                          supportedDays={supportedDays}
-                          stats={stats}
-                          town={town}
-                          isSpecial={isSpecialAmount(amount)}
-                          isShort={isShort}
-                        />
-                      ) : (
-                        <ReasonPicture
-                          reason={isShort ? undefined : reason}
-                          stats={stats}
-                          town={town}
-                          isSpecial={isSpecialAmount(amount)}
-                        />
-                      )}
-                      <div
-                        className={`flex min-w-0 flex-col px-5 pt-4 min-[480px]:px-8 min-[850px]:px-9 ${
-                          LOOK === 'b' ? 'min-[850px]:pt-9' : 'min-[850px]:pt-[30px]'
-                        }`}
-                      >
-                        {LOOK === 'c' && (
-                          <>
-                            <Dialog.Title
-                              className={`text-2xl font-semibold leading-[1.35] min-[850px]:pr-6 min-[850px]:text-[26px] ${
-                                hasName ? 'line-clamp-2 break-words' : styles.title
-                              }`}
-                            >
-                              {title}
-                            </Dialog.Title>
-                            {!isShort && (
-                              <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.7] text-gray-600 dark:text-gray-300">
-                                <ReasonWords reason={reason} supportedDays={supportedDays} hasCard />
-                              </p>
-                            )}
-                          </>
-                        )}
+                    <div className="grid min-h-[520px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[360px_1fr]">
+                      <Story
+                        title={title}
+                        hasName={hasName}
+                        reason={isShort ? undefined : reason}
+                        supportedDays={supportedDays}
+                        stats={stats}
+                        town={town}
+                        isSpecial={isSpecialAmount(amount)}
+                        isShort={isShort}
+                      />
+                      <div className="flex min-w-0 flex-col px-5 pt-4 min-[480px]:px-8 min-[850px]:px-9 min-[850px]:pt-9">
                         {showsAmounts && (
                           <RadioGroup
                             ref={amountsRef}
@@ -323,22 +284,11 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                               setAmount(value)
                               record('amount', value)
                             }}
-                            className={LOOK === 'c' ? 'mt-5' : ''}
                           >
-                            <RadioGroup.Label
-                              className={
-                                LOOK === 'c'
-                                  ? 'sr-only'
-                                  : 'sr-only min-[850px]:not-sr-only min-[850px]:text-[17px] min-[850px]:font-semibold'
-                              }
-                            >
+                            <RadioGroup.Label className="sr-only min-[850px]:not-sr-only min-[850px]:text-[17px] min-[850px]:font-semibold">
                               {t('donate.chooseAmount')}
                             </RadioGroup.Label>
-                            <div
-                              className={`grid grid-cols-6 gap-2 max-[480px]:gap-1.5 ${
-                                LOOK === 'c' ? '' : 'min-[850px]:mt-3.5 min-[850px]:grid-cols-3'
-                              }`}
-                            >
+                            <div className="grid grid-cols-6 gap-2 max-[480px]:gap-1.5 min-[850px]:mt-3.5 min-[850px]:grid-cols-3">
                               {AMOUNTS.map((option) => (
                                 <RadioGroup.Option
                                   key={option}

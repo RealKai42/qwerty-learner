@@ -34,20 +34,12 @@
         "server": "Servers",
         "developer": "Developer pays",
         "total": "Your total",
-        "note": "With your support, it stays ¥0 for the next learner.",
-        "withCard": "I maintain it for free. Your support keeps the receipt of the next learner at ¥0 too."
+        "note": "With your support, it stays ¥0 for the next learner."
       },
       "server": {
         "detail": "I maintain it for free and pay for the servers. Your support keeps it running.",
         "thanks": "Your support goes to the servers first.\nThis picture was made for you. The next one may be different.",
-        "running": "Qwerty is running, day {{days, number}}",
-        "server": "Servers",
-        "developer": "Paid by the developer",
-        "upkeep": "Maintenance",
-        "spareTime": "Spare time, unpaid",
-        "income": "Ads and memberships",
-        "none": "¥0",
-        "withCard": "Your support keeps it running."
+        "running": "Qwerty is running, day {{days, number}}"
       },
       "light": {
         "detail": "I maintain it for free and pay for the servers. With each supporter, it stays lit a little longer.",
@@ -63,61 +55,47 @@
       }
     },
     "manual": {
-      "title": "Add a light to the town",
-      "detail": "The town grows as you practice."
+      "title": "Add a light to the town"
     },
     "scenes": {
       "dictionary": {
-        "title": "You finished {{name}}",
-        "detail": "All {{chapters}} chapters, from start to end. Congratulations!"
+        "title": "You finished {{name}}"
       },
       "words": {
-        "title": "{{words, number}} words lit up a town",
-        "detail": "In {{days, number}} days, typed letter by letter."
+        "title": "{{words, number}} words lit up a town"
       },
       "streak": {
-        "title": "{{streak}} days in a row",
-        "detail": "That is not easy, and you did it."
+        "title": "{{streak}} days in a row"
       },
       "days": {
-        "title": "Day {{days, number}} of practice",
-        "detail": "You have practiced {{words, number}} words so far."
+        "title": "Day {{days, number}} of practice"
       },
       "accuracy": {
-        "title": "Accuracy up by {{gain}} points",
-        "detail": "{{before}}% on average in the {{count}} chapters before, {{now}}% in this one."
+        "title": "Accuracy up by {{gain}} points"
       },
       "speed": {
-        "title": "{{gain}}% faster",
-        "detail": "{{before}} WPM on average in the {{count}} chapters before, {{now}} in this one."
+        "title": "{{gain}}% faster"
       },
       "perfect": {
-        "title": "Not a single mistake",
-        "detail": "All {{words}} words right the first time."
+        "title": "Not a single mistake"
       },
       "chapters": {
-        "title": "{{chapters, number}} chapters done",
-        "detail": "You typed every one of them."
+        "title": "{{chapters, number}} chapters done"
       },
       "sentences": {
-        "title": "{{sentences, number}} sentences lit up a town",
-        "detail": "You typed them word by word."
+        "title": "{{sentences, number}} sentences lit up a town"
       },
       "sentenceDays": {
-        "title": "Day {{days, number}} of practice",
-        "detail": "You have typed {{sentences, number}} sentences so far."
+        "title": "Day {{days, number}} of practice"
       },
       "perfectSentences": {
-        "title": "Not a single mistake",
-        "detail": "All {{words}} sentences right the first time."
+        "title": "Not a single mistake"
       },
       "sentenceSteps": {
-        "title": "{{sentences, number}} sentences done",
-        "detail": "You typed every one of them."
+        "title": "{{sentences, number}} sentences done"
       },
       "article": {
-        "title": "You typed a whole article",
-        "detail": "{{sentences}} sentences, one after another."
+        "title": "You typed a whole article"
       }
     },
     "chooseAmount": "Choose an amount",
@@ -149,10 +127,6 @@
       "scan": "Or scan with another phone:",
       "otherBrowser": "If Alipay does not open, open this page in the browser of your phone.",
       "payWithWeChat": "Pay with WeChat"
-    },
-    "manualOnPhone": {
-      "title": "Add a light to the town",
-      "detail": "Every donation lights up a lamp."
     },
     "yuan": "<unit>¥</unit>{{amount}}",
     "scanWith": "Scan with {{name}}"
