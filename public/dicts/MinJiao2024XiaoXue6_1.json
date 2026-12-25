@@ -1,0 +1,826 @@
+[
+  {
+    "name": "event",
+    "trans": [
+      "n. 活动；大事；比赛项目"
+    ],
+    "usphone": "ɪˈvent",
+    "ukphone": "ɪˈvent"
+  },
+  {
+    "name": "member",
+    "trans": [
+      "n. 成员，会员"
+    ],
+    "usphone": "ˈmembər",
+    "ukphone": "ˈmembə(r)"
+  },
+  {
+    "name": "skill",
+    "trans": [
+      "n. 技能；技巧"
+    ],
+    "usphone": "skɪl",
+    "ukphone": "skɪl"
+  },
+  {
+    "name": "Olympic",
+    "trans": [
+      "adj. 奥林匹克的，奥运会的"
+    ],
+    "usphone": "əˈlɪmpɪk",
+    "ukphone": "əˈlɪmpɪk"
+  },
+  {
+    "name": "Olympics",
+    "trans": [
+      "n. 奥林匹克运动会，奥运会"
+    ],
+    "usphone": "əˈlɪmpɪks",
+    "ukphone": "əˈlɪmpɪks"
+  },
+  {
+    "name": "host",
+    "trans": [
+      "v. 主办，举办",
+      "n. 主人；主持人"
+    ],
+    "usphone": "hoʊst",
+    "ukphone": "həʊst"
+  },
+  {
+    "name": "began",
+    "trans": [
+      "v. 开始（begin 的过去式）"
+    ],
+    "usphone": "bɪˈɡæn",
+    "ukphone": "bɪˈɡæn"
+  },
+  {
+    "name": "answer",
+    "trans": [
+      "v. 回答",
+      "n. 答案"
+    ],
+    "usphone": "ˈænsər",
+    "ukphone": "ˈɑːnsə(r)"
+  },
+  {
+    "name": "slogan",
+    "trans": [
+      "n. 口号，标语"
+    ],
+    "usphone": "ˈsloʊɡən",
+    "ukphone": "ˈsləʊɡən"
+  },
+  {
+    "name": "was",
+    "trans": [
+      "v. 是（am、is 的过去式）"
+    ],
+    "usphone": "wəz",
+    "ukphone": "wəz"
+  },
+  {
+    "name": "were",
+    "trans": [
+      "v. 是（are 的过去式）"
+    ],
+    "usphone": "wɜːr",
+    "ukphone": "wɜː(r)"
+  },
+  {
+    "name": "popular",
+    "trans": [
+      "adj. 受欢迎的；流行的"
+    ],
+    "usphone": "ˈpɑːpjələr",
+    "ukphone": "ˈpɒpjələ(r)"
+  },
+  {
+    "name": "exciting",
+    "trans": [
+      "adj. 令人兴奋的，激动人心的"
+    ],
+    "usphone": "ɪkˈsaɪtɪŋ",
+    "ukphone": "ɪkˈsaɪtɪŋ"
+  },
+  {
+    "name": "future",
+    "trans": [
+      "n. 未来；将来"
+    ],
+    "usphone": "ˈfjuːtʃər",
+    "ukphone": "ˈfjuːtʃə(r)"
+  },
+  {
+    "name": "medal",
+    "trans": [
+      "n. 奖牌"
+    ],
+    "usphone": "ˈmedl",
+    "ukphone": "ˈmedl"
+  },
+  {
+    "name": "won",
+    "trans": [
+      "v. 赢；获胜（win 的过去式）"
+    ],
+    "usphone": "wʌn",
+    "ukphone": "wʌn"
+  },
+  {
+    "name": "gold",
+    "trans": [
+      "n. 黄金",
+      "adj. 金色的"
+    ],
+    "usphone": "ɡoʊld",
+    "ukphone": "ɡəʊld"
+  },
+  {
+    "name": "silver",
+    "trans": [
+      "n. 银；银牌",
+      "adj. 银色的"
+    ],
+    "usphone": "ˈsɪlvər",
+    "ukphone": "ˈsɪlvə(r)"
+  },
+  {
+    "name": "bronze",
+    "trans": [
+      "n. 青铜；铜牌"
+    ],
+    "usphone": "brɑːnz",
+    "ukphone": "brɒnz"
+  },
+  {
+    "name": "national",
+    "trans": [
+      "adj. 国家的；全国的"
+    ],
+    "usphone": "ˈnæʃnəl",
+    "ukphone": "ˈnæʃnəl"
+  },
+  {
+    "name": "fitness",
+    "trans": [
+      "n. 健身；健康"
+    ],
+    "usphone": "ˈfɪtnəs",
+    "ukphone": "ˈfɪtnəs"
+  },
+  {
+    "name": "logo",
+    "trans": [
+      "n. 标志，徽标"
+    ],
+    "usphone": "ˈloʊɡoʊ",
+    "ukphone": "ˈləʊɡəʊ"
+  },
+  {
+    "name": "second",
+    "trans": [
+      "num. 第二",
+      "n. 秒"
+    ],
+    "usphone": "ˈsekənd",
+    "ukphone": "ˈsekənd"
+  },
+  {
+    "name": "hiking",
+    "trans": [
+      "n. 徒步旅行，远足"
+    ],
+    "usphone": "ˈhaɪkɪŋ",
+    "ukphone": "ˈhaɪkɪŋ"
+  },
+  {
+    "name": "menu",
+    "trans": [
+      "n. 菜单"
+    ],
+    "usphone": "ˈmenjuː",
+    "ukphone": "ˈmenjuː"
+  },
+  {
+    "name": "matter",
+    "trans": [
+      "n. 事情；问题",
+      "v. 要紧"
+    ],
+    "usphone": "ˈmætər",
+    "ukphone": "ˈmætə(r)"
+  },
+  {
+    "name": "ill",
+    "trans": [
+      "adj. 生病的；不舒服的"
+    ],
+    "usphone": "ɪl",
+    "ukphone": "ɪl"
+  },
+  {
+    "name": "bad",
+    "trans": [
+      "adj. 坏的；不好的"
+    ],
+    "usphone": "bæd",
+    "ukphone": "bæd"
+  },
+  {
+    "name": "well",
+    "trans": [
+      "adv. 好",
+      "adj. 健康的"
+    ],
+    "usphone": "wel",
+    "ukphone": "wel"
+  },
+  {
+    "name": "headache",
+    "trans": [
+      "n. 头痛"
+    ],
+    "usphone": "ˈhedeɪk",
+    "ukphone": "ˈhedeɪk"
+  },
+  {
+    "name": "maybe",
+    "trans": [
+      "adv. 也许；大概"
+    ],
+    "usphone": "ˈmeɪbi",
+    "ukphone": "ˈmeɪbi"
+  },
+  {
+    "name": "fever",
+    "trans": [
+      "n. 发烧"
+    ],
+    "usphone": "ˈfiːvər",
+    "ukphone": "ˈfiːvə(r)"
+  },
+  {
+    "name": "check",
+    "trans": [
+      "v. 检查，核对"
+    ],
+    "usphone": "tʃek",
+    "ukphone": "tʃek"
+  },
+  {
+    "name": "medicine",
+    "trans": [
+      "n. 药；药物"
+    ],
+    "usphone": "ˈmedɪsn",
+    "ukphone": "ˈmedsn"
+  },
+  {
+    "name": "health",
+    "trans": [
+      "n. 健康"
+    ],
+    "usphone": "helθ",
+    "ukphone": "helθ"
+  },
+  {
+    "name": "always",
+    "trans": [
+      "adv. 总是；一直"
+    ],
+    "usphone": "ˈɔːlweɪz",
+    "ukphone": "ˈɔːlweɪz"
+  },
+  {
+    "name": "fan",
+    "trans": [
+      "n. 风扇"
+    ],
+    "usphone": "fæn",
+    "ukphone": "fæn"
+  },
+  {
+    "name": "tip",
+    "trans": [
+      "n. 建议；窍门"
+    ],
+    "usphone": "tɪp",
+    "ukphone": "tɪp"
+  },
+  {
+    "name": "hour",
+    "trans": [
+      "n. 小时"
+    ],
+    "usphone": "ˈaʊər",
+    "ukphone": "ˈaʊə(r)"
+  },
+  {
+    "name": "habit",
+    "trans": [
+      "n. 习惯"
+    ],
+    "usphone": "ˈhæbɪt",
+    "ukphone": "ˈhæbɪt"
+  },
+  {
+    "name": "tidy",
+    "trans": [
+      "adj. 整洁的",
+      "v. 整理"
+    ],
+    "usphone": "ˈtaɪdi",
+    "ukphone": "ˈtaɪdi"
+  },
+  {
+    "name": "fourth",
+    "trans": [
+      "num. 第四"
+    ],
+    "usphone": "fɔːrθ",
+    "ukphone": "fɔːθ"
+  },
+  {
+    "name": "manners",
+    "trans": [
+      "n. 礼貌，礼仪"
+    ],
+    "usphone": "ˈmænərz",
+    "ukphone": "ˈmænəz"
+  },
+  {
+    "name": "yourself",
+    "trans": [
+      "pron. 你自己"
+    ],
+    "usphone": "jʊrˈself",
+    "ukphone": "jɔːˈself"
+  },
+  {
+    "name": "cup",
+    "trans": [
+      "n. 杯子；奖杯"
+    ],
+    "usphone": "kʌp",
+    "ukphone": "kʌp"
+  },
+  {
+    "name": "pleasure",
+    "trans": [
+      "n. 愉快；乐事"
+    ],
+    "usphone": "ˈpleʒər",
+    "ukphone": "ˈpleʒə(r)"
+  },
+  {
+    "name": "bedroom",
+    "trans": [
+      "n. 卧室"
+    ],
+    "usphone": "ˈbedruːm",
+    "ukphone": "ˈbedruːm"
+  },
+  {
+    "name": "borrow",
+    "trans": [
+      "v. 借，借用"
+    ],
+    "usphone": "ˈbɔːroʊ",
+    "ukphone": "ˈbɒrəʊ"
+  },
+  {
+    "name": "sure",
+    "trans": [
+      "adj. 确信的",
+      "adv. 当然"
+    ],
+    "usphone": "ʃʊr",
+    "ukphone": "ʃʊə(r)"
+  },
+  {
+    "name": "carefully",
+    "trans": [
+      "adv. 仔细地；小心地"
+    ],
+    "usphone": "ˈkerfəli",
+    "ukphone": "ˈkeəfəli"
+  },
+  {
+    "name": "mess",
+    "trans": [
+      "n. 脏乱，凌乱"
+    ],
+    "usphone": "mes",
+    "ukphone": "mes"
+  },
+  {
+    "name": "public",
+    "trans": [
+      "adj. 公共的",
+      "n. 公众"
+    ],
+    "usphone": "ˈpʌblɪk",
+    "ukphone": "ˈpʌblɪk"
+  },
+  {
+    "name": "swing",
+    "trans": [
+      "n. 秋千；摇摆",
+      "v. 摇摆"
+    ],
+    "usphone": "swɪŋ",
+    "ukphone": "swɪŋ"
+  },
+  {
+    "name": "off",
+    "trans": [
+      "adv. 离开；（电器）关着",
+      "prep. 从……上移开"
+    ],
+    "usphone": "ɔːf",
+    "ukphone": "ɒf"
+  },
+  {
+    "name": "ouch",
+    "trans": [
+      "int. 哎哟（表示疼痛）"
+    ],
+    "usphone": "aʊtʃ",
+    "ukphone": "aʊtʃ"
+  },
+  {
+    "name": "feed",
+    "trans": [
+      "v. 喂；喂养"
+    ],
+    "usphone": "fiːd",
+    "ukphone": "fiːd"
+  },
+  {
+    "name": "greet",
+    "trans": [
+      "v. 问候，打招呼"
+    ],
+    "usphone": "ɡriːt",
+    "ukphone": "ɡriːt"
+  },
+  {
+    "name": "did",
+    "trans": [
+      "v. 做（do 的过去式）"
+    ],
+    "usphone": "dɪd",
+    "ukphone": "dɪd"
+  },
+  {
+    "name": "meal",
+    "trans": [
+      "n. 一餐；饭菜"
+    ],
+    "usphone": "miːl",
+    "ukphone": "miːl"
+  },
+  {
+    "name": "round",
+    "trans": [
+      "adj. 圆的"
+    ],
+    "usphone": "raʊnd",
+    "ukphone": "raʊnd"
+  },
+  {
+    "name": "dining table",
+    "trans": [
+      "餐桌"
+    ],
+    "usphone": "ˈdaɪnɪŋ ˈteɪbl",
+    "ukphone": "ˈdaɪnɪŋ ˈteɪbl"
+  },
+  {
+    "name": "easily",
+    "trans": [
+      "adv. 容易地；轻松地"
+    ],
+    "usphone": "ˈiːzəli",
+    "ukphone": "ˈiːzəli"
+  },
+  {
+    "name": "guest",
+    "trans": [
+      "n. 客人"
+    ],
+    "usphone": "ɡest",
+    "ukphone": "ɡest"
+  },
+  {
+    "name": "plate",
+    "trans": [
+      "n. 盘子"
+    ],
+    "usphone": "pleɪt",
+    "ukphone": "pleɪt"
+  },
+  {
+    "name": "bowl",
+    "trans": [
+      "n. 碗"
+    ],
+    "usphone": "boʊl",
+    "ukphone": "bəʊl"
+  },
+  {
+    "name": "spoon",
+    "trans": [
+      "n. 勺子，匙"
+    ],
+    "usphone": "spuːn",
+    "ukphone": "spuːn"
+  },
+  {
+    "name": "chopstick",
+    "trans": [
+      "n. 筷子（一根）"
+    ],
+    "usphone": "ˈtʃɑːpstɪk",
+    "ukphone": "ˈtʃɒpstɪk"
+  },
+  {
+    "name": "dish",
+    "trans": [
+      "n. 盘子；碟子；菜肴"
+    ],
+    "usphone": "dɪʃ",
+    "ukphone": "dɪʃ"
+  },
+  {
+    "name": "middle",
+    "trans": [
+      "n. 中间；中部"
+    ],
+    "usphone": "ˈmɪdl",
+    "ukphone": "ˈmɪdəl"
+  },
+  {
+    "name": "polite",
+    "trans": [
+      "adj. 有礼貌的"
+    ],
+    "usphone": "pəˈlaɪt",
+    "ukphone": "pəˈlaɪt"
+  },
+  {
+    "name": "drum",
+    "trans": [
+      "n. 鼓"
+    ],
+    "usphone": "drʌm",
+    "ukphone": "drʌm"
+  },
+  {
+    "name": "finish",
+    "trans": [
+      "v. 完成；结束"
+    ],
+    "usphone": "ˈfɪnɪʃ",
+    "ukphone": "ˈfɪnɪʃ"
+  },
+  {
+    "name": "hardworking",
+    "trans": [
+      "adj. 勤劳的，努力的"
+    ],
+    "usphone": "ˌhɑːrdˈwɜːrkɪŋ",
+    "ukphone": "ˌhɑːdˈwɜːkɪŋ"
+  },
+  {
+    "name": "country",
+    "trans": [
+      "n. 国家；乡村"
+    ],
+    "usphone": "ˈkʌntri",
+    "ukphone": "ˈkʌntri"
+  },
+  {
+    "name": "soldier",
+    "trans": [
+      "n. 士兵，军人"
+    ],
+    "usphone": "ˈsoʊldʒər",
+    "ukphone": "ˈsəʊldʒə(r)"
+  },
+  {
+    "name": "research",
+    "trans": [
+      "n. 研究",
+      "v. 研究"
+    ],
+    "usphone": "ˈriːsɜːrtʃ",
+    "ukphone": "rɪˈsɜːtʃ"
+  },
+  {
+    "name": "develop",
+    "trans": [
+      "v. 开发；研制；发展"
+    ],
+    "usphone": "dɪˈveləp",
+    "ukphone": "dɪˈveləp"
+  },
+  {
+    "name": "satellite",
+    "trans": [
+      "n. 卫星；人造卫星"
+    ],
+    "usphone": "ˈsætəlaɪt",
+    "ukphone": "ˈsætəlaɪt"
+  },
+  {
+    "name": "aerospace",
+    "trans": [
+      "n. 航空航天；航空航天工业"
+    ],
+    "usphone": "ˈeroʊspeɪs",
+    "ukphone": "ˈeərəʊspeɪs"
+  },
+  {
+    "name": "physicist",
+    "trans": [
+      "n. 物理学家"
+    ],
+    "usphone": "ˈfɪzɪsɪst",
+    "ukphone": "ˈfɪzɪsɪst"
+  },
+  {
+    "name": "invention",
+    "trans": [
+      "n. 发明；发明物"
+    ],
+    "usphone": "ɪnˈvenʃn",
+    "ukphone": "ɪnˈvenʃn"
+  },
+  {
+    "name": "inventor",
+    "trans": [
+      "n. 发明家；发明者"
+    ],
+    "usphone": "ɪnˈventər",
+    "ukphone": "ɪnˈventə(r)"
+  },
+  {
+    "name": "smart",
+    "trans": [
+      "adj. 聪明的；明智的；智能的"
+    ],
+    "usphone": "smɑːrt",
+    "ukphone": "smɑːt"
+  },
+  {
+    "name": "American",
+    "trans": [
+      "adj. 美国的；美洲的",
+      "n. 美国人"
+    ],
+    "usphone": "əˈmerɪkən",
+    "ukphone": "əˈmerɪkən"
+  },
+  {
+    "name": "invent",
+    "trans": [
+      "v. 发明，创造"
+    ],
+    "usphone": "ɪnˈvent",
+    "ukphone": "ɪnˈvent"
+  },
+  {
+    "name": "prize",
+    "trans": [
+      "n. 奖，奖品"
+    ],
+    "usphone": "praɪz",
+    "ukphone": "praɪz"
+  },
+  {
+    "name": "field",
+    "trans": [
+      "n. 田地；田野；场地"
+    ],
+    "usphone": "fiːld",
+    "ukphone": "fiːld"
+  },
+  {
+    "name": "physics",
+    "trans": [
+      "n. 物理学"
+    ],
+    "usphone": "ˈfɪzɪks",
+    "ukphone": "ˈfɪzɪks"
+  },
+  {
+    "name": "chemistry",
+    "trans": [
+      "n. 化学"
+    ],
+    "usphone": "ˈkemɪstri",
+    "ukphone": "ˈkemɪstri"
+  },
+  {
+    "name": "born",
+    "trans": [
+      "adj. 出生的"
+    ],
+    "usphone": "bɔːrn",
+    "ukphone": "bɔːn"
+  },
+  {
+    "name": "traditional",
+    "trans": [
+      "adj. 传统的"
+    ],
+    "usphone": "trəˈdɪʃənl",
+    "ukphone": "trəˈdɪʃənl"
+  },
+  {
+    "name": "education",
+    "trans": [
+      "n. 教育"
+    ],
+    "usphone": "ˌedʒəˈkeɪʃn",
+    "ukphone": "ˌedjuˈkeɪʃn"
+  },
+  {
+    "name": "free",
+    "trans": [
+      "adj. 免费的；空闲的"
+    ],
+    "usphone": "friː",
+    "ukphone": "friː"
+  },
+  {
+    "name": "everyone",
+    "trans": [
+      "pron. 每人"
+    ],
+    "usphone": "ˈevriwʌn",
+    "ukphone": "ˈevriwʌn"
+  },
+  {
+    "name": "primary",
+    "trans": [
+      "adj. 小学的；初等的"
+    ],
+    "usphone": "ˈpraɪmeri",
+    "ukphone": "ˈpraɪməri"
+  },
+  {
+    "name": "uniform",
+    "trans": [
+      "n. 制服；校服"
+    ],
+    "usphone": "ˈjuːnɪfɔːrm",
+    "ukphone": "ˈjuːnɪfɔːm"
+  },
+  {
+    "name": "most",
+    "trans": [
+      "adj. 大多数的",
+      "pron. 大多数",
+      "adv. 最"
+    ],
+    "usphone": "moʊst",
+    "ukphone": "məʊst"
+  },
+  {
+    "name": "delivery",
+    "trans": [
+      "n. 递送，送货"
+    ],
+    "usphone": "dɪˈlɪvəri",
+    "ukphone": "dɪˈlɪvəri"
+  },
+  {
+    "name": "bring",
+    "trans": [
+      "v. 带来；拿来"
+    ],
+    "usphone": "brɪŋ",
+    "ukphone": "brɪŋ"
+  },
+  {
+    "name": "ordinary",
+    "trans": [
+      "adj. 普通的，平凡的"
+    ],
+    "usphone": "ˈɔːrdneri",
+    "ukphone": "ˈɔːdnri"
+  },
+  {
+    "name": "think",
+    "trans": [
+      "v. 想；认为"
+    ],
+    "usphone": "θɪŋk",
+    "ukphone": "θɪŋk"
+  }
+]

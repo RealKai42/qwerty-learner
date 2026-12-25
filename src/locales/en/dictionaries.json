@@ -32,7 +32,10 @@
     "沪教版": "Shanghai Education",
     "沪外教版": "Shanghai Foreign Language",
     "英语写作": "Writing",
-    "CEFR": "CEFR"
+    "CEFR": "CEFR",
+    "湘少版": "Xiangshao",
+    "闽教版": "Minjiao",
+    "人教精通版": "PEP Jingtong"
   },
   "dictionaries": {
     "926": {
@@ -1624,6 +1627,102 @@
       "name": "BNU Grade 6 Vol. 1 (new)",
       "description": "BNU Grade 6 Vol. 1, new edition from autumn 2026"
     },
+    "jijiao-2024-san1": {
+      "name": "Jijiao Grade 3 Vol. 1 (new)",
+      "description": "Jijiao Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "jijiao-2024-san2": {
+      "name": "Jijiao Grade 3 Vol. 2 (new)",
+      "description": "Jijiao Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "jijiao-2024-si1": {
+      "name": "Jijiao Grade 4 Vol. 1 (new)",
+      "description": "Jijiao Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "jijiao-2024-si2": {
+      "name": "Jijiao Grade 4 Vol. 2 (new)",
+      "description": "Jijiao Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "jijiao-2024-wu1": {
+      "name": "Jijiao Grade 5 Vol. 1 (new)",
+      "description": "Jijiao Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "jijiao-2024-liu1": {
+      "name": "Jijiao Grade 6 Vol. 1 (new)",
+      "description": "Jijiao Grade 6 Vol. 1, new edition from autumn 2026"
+    },
+    "xiangshao-2024-san1": {
+      "name": "Xiangshao Grade 3 Vol. 1 (new)",
+      "description": "Xiangshao Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "xiangshao-2024-san2": {
+      "name": "Xiangshao Grade 3 Vol. 2 (new)",
+      "description": "Xiangshao Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "xiangshao-2024-si1": {
+      "name": "Xiangshao Grade 4 Vol. 1 (new)",
+      "description": "Xiangshao Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "xiangshao-2024-si2": {
+      "name": "Xiangshao Grade 4 Vol. 2 (new)",
+      "description": "Xiangshao Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "xiangshao-2024-wu1": {
+      "name": "Xiangshao Grade 5 Vol. 1 (new)",
+      "description": "Xiangshao Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "xiangshao-2024-liu1": {
+      "name": "Xiangshao Grade 6 Vol. 1 (new)",
+      "description": "Xiangshao Grade 6 Vol. 1, new edition from autumn 2026"
+    },
+    "minjiao-2024-san1": {
+      "name": "Minjiao Grade 3 Vol. 1 (new)",
+      "description": "Minjiao Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "minjiao-2024-san2": {
+      "name": "Minjiao Grade 3 Vol. 2 (new)",
+      "description": "Minjiao Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "minjiao-2024-si1": {
+      "name": "Minjiao Grade 4 Vol. 1 (new)",
+      "description": "Minjiao Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "minjiao-2024-si2": {
+      "name": "Minjiao Grade 4 Vol. 2 (new)",
+      "description": "Minjiao Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "minjiao-2024-wu1": {
+      "name": "Minjiao Grade 5 Vol. 1 (new)",
+      "description": "Minjiao Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "minjiao-2024-liu1": {
+      "name": "Minjiao Grade 6 Vol. 1 (new)",
+      "description": "Minjiao Grade 6 Vol. 1, new edition from autumn 2026"
+    },
+    "jingtong-2024-san1": {
+      "name": "PEP Jingtong Grade 3 Vol. 1 (new)",
+      "description": "PEP Jingtong Grade 3 Vol. 1, new edition from autumn 2024"
+    },
+    "jingtong-2024-san2": {
+      "name": "PEP Jingtong Grade 3 Vol. 2 (new)",
+      "description": "PEP Jingtong Grade 3 Vol. 2, new edition from spring 2025"
+    },
+    "jingtong-2024-si1": {
+      "name": "PEP Jingtong Grade 4 Vol. 1 (new)",
+      "description": "PEP Jingtong Grade 4 Vol. 1, new edition from autumn 2025"
+    },
+    "jingtong-2024-si2": {
+      "name": "PEP Jingtong Grade 4 Vol. 2 (new)",
+      "description": "PEP Jingtong Grade 4 Vol. 2, new edition from spring 2026"
+    },
+    "jingtong-2024-wu1": {
+      "name": "PEP Jingtong Grade 5 Vol. 1 (new)",
+      "description": "PEP Jingtong Grade 5 Vol. 1, new edition from autumn 2026"
+    },
+    "jingtong-2024-liu1": {
+      "name": "PEP Jingtong Grade 6 Vol. 1 (new)",
+      "description": "PEP Jingtong Grade 6 Vol. 1, new edition from autumn 2026"
+    },
     "fltrp-2024-san1": {
       "name": "FLTRP Grade 3 Vol. 1 (new)",
       "description": "FLTRP (editor Sun Youzhong) Grade 3 Vol. 1, new edition from autumn 2024"
@@ -2375,6 +2474,9 @@
     "沪教版 新教材": "Shanghai Education, new edition",
     "仁爱版 新教材": "Ren'ai, new edition",
     "科学普及出版社": "Popular Science Press",
-    "三年级起点，孙有中主编": "From grade 3, editor Sun Youzhong"
+    "三年级起点，孙有中主编": "From grade 3, editor Sun Youzhong",
+    "湘少版 新教材": "Xiangshao, new edition",
+    "闽教版 新教材": "Minjiao, new edition",
+    "人教精通版 新教材": "PEP Jingtong, new edition"
   }
 }
