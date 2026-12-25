@@ -265,6 +265,17 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['hujiao-2024-jiu1', '九上'],
             ],
           },
+          {
+            name: '仁爱版 新教材',
+            note: '科学普及出版社',
+            next: 'volume',
+            volumes: [
+              ['renai-2024-qi1', '七上'],
+              ['renai-2024-qi2', '七下'],
+              ['renai-2024-ba1', '八上'],
+              ['renai-2024-ba2', '八下'],
+            ],
+          },
           { name: '上海 新教材', volumes: [['shanghai-6-2word', '六下']] },
           {
             name: '人教版 旧版',

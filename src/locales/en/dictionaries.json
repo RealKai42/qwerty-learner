@@ -1309,6 +1309,22 @@
       "name": "Shanghai Education Grade 9 Vol. 1 (new)",
       "description": "Shanghai Education Grade 9 Vol. 1, new edition from autumn 2026"
     },
+    "renai-2024-qi1": {
+      "name": "Ren'ai Grade 7 Vol. 1 (new)",
+      "description": "Ren'ai Grade 7 Vol. 1, new edition from autumn 2024"
+    },
+    "renai-2024-qi2": {
+      "name": "Ren'ai Grade 7 Vol. 2 (new)",
+      "description": "Ren'ai Grade 7 Vol. 2, new edition from spring 2025"
+    },
+    "renai-2024-ba1": {
+      "name": "Ren'ai Grade 8 Vol. 1 (new)",
+      "description": "Ren'ai Grade 8 Vol. 1, new edition from autumn 2025"
+    },
+    "renai-2024-ba2": {
+      "name": "Ren'ai Grade 8 Vol. 2 (new)",
+      "description": "Ren'ai Grade 8 Vol. 2, new edition from spring 2026"
+    },
     "waiyan2": {
       "name": "FLTRP Grade 7 Vol. 2",
       "description": "FLTRP Grade 7 Vol. 2"
@@ -2230,6 +2246,8 @@
     "日语高频单词": "Frequent Japanese words",
     "译林版 旧版": "Yilin, old edition",
     "沪教版 新教材": "Shanghai Education, new edition",
+    "仁爱版 新教材": "Ren'ai, new edition",
+    "科学普及出版社": "Popular Science Press",
     "三年级起点，孙有中主编": "From grade 3, editor Sun Youzhong"
   }
 }
