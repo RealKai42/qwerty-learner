@@ -39,8 +39,9 @@ export const POS_LINE = new RegExp(
 )
 /** "v 放弃": these are no words, and a meaning in Chinese follows. */
 const BARE_POS_LINE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron)\s*[\u3400-\u9fff（(]/i
-/** What an AI says before and after the words: "好的，整理好了：". */
-const isRemark = (line: string) => !/[\t|]/.test(line) && (/[:：!！。~～?？]$/.test(line) || !/[A-Za-z,，]/.test(line))
+/** What an AI says before and after the words: "好的，整理好了：" or "Here is your list." */
+const isRemark = (line: string) =>
+  !/[\t|]/.test(line) && (/[:：!！。~～?？]$/.test(line) || /^\S+ \S+ \S.*\.$/.test(line) || !/[A-Za-z,，]/.test(line))
 const WORD_HEAD = /^(word|words|name|term|english|英文|英语|单词|词汇|词组)$/i
 const PHONETIC_HEAD = /^(phonetic|phonetics|音标|英音|美音)$/i
 const NUMBER_HEAD = /^(序号|no\.?|#)$/i
@@ -351,6 +352,7 @@ export function parseWordList(text: string): ParsedList {
     return true
   }
 
+  const headAt = isHead ? lines.indexOf(firstLine) : -1
   let lineIndex = -1
   for (const raw of lines) {
     lineIndex++
@@ -374,6 +376,11 @@ export function parseWordList(text: string): ParsedList {
       }
     }
     if (line === head) continue
+    // "Sure, here is the list:" above the table. The user can still take it back.
+    if (lineIndex < headAt && isRemark(line)) {
+      rows.push({ name: '', trans: line, phone: '', title, line: raw })
+      continue
+    }
     // "v. 放弃" without a word above it. "a. apple" is a list with letters.
     const isLoneMeaning = kind === 'pos' && HAN.test(line) && !/[A-Za-z]{3}/.test(line.replace(POS_LINE, ''))
     // Only words, with commas between them.
