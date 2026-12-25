@@ -14,9 +14,11 @@ import {
 import { cleanText, countWords } from '../cleanText'
 import { pasteArticle } from '../pasteArticle'
 import { finishTypedArticle } from '../rounds'
+import { isNameFound, searchLibrary } from '../searchArticles'
 import { useArticleSaving } from '../useArticleSaving'
 import { usePaste } from '../usePaste'
 import ArticleMenu from './ArticleMenu'
+import ArticleSearchInput from './ArticleSearchInput'
 import LibrarySources from './LibrarySources'
 import NameInput from './NameInput'
 import Notice from './Notice'
@@ -104,6 +106,9 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   const setNotice = useSetAtom(articleNoticeAtom)
   const [kind, setKind] = useState(readKind)
   const [isAllShown, setIsAllShown] = usePageMemory('articles/all', false)
+  // It is still there after a look at one of the results.
+  const [query, setQuery] = usePageMemory('articles/query', '')
+  const isSearching = query.trim() !== ''
   const [renamed, setRenamed] = useState<string>()
   const [message, setMessage] = useState<{ key: number; text: string; onUndo?: () => void }>()
   const areaRef = useRef<HTMLTextAreaElement>(null)
@@ -116,13 +121,24 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   const libraryItems: Item[] = libraryArticles.map((library) => ({
     id: library.id,
     name: isEnglish ? library.title : library.titleZh,
-    detail: isEnglish ? library.author : library.about,
+    // A search for an author shows the name that was found.
+    detail: isEnglish ? library.author : isSearching ? `${library.about} · ${library.author}` : library.about,
     library,
     progress: progress.get(library.id),
   }))
   const last = [...ownItems, ...libraryItems].filter(isInProgress).sort((a, b) => getTime(b) - getTime(a))[0] as Item | undefined
   const own = ownItems.filter((item) => item !== last).sort((a, b) => Number(isDone(a)) - Number(isDone(b)) || getTime(b) - getTime(a))
+  // The search looks through all articles: those of every kind, and the one to go on with.
   const shownOwn = isAllShown ? own : own.slice(0, MAX_OWN)
+  const libraryById = new Map(libraryItems.map((item) => [item.id, item]))
+  // The pasted ones first: the user gave them their names.
+  const found = isSearching
+    ? [
+        ...ownItems.filter(({ name }) => isNameFound(name, query)).sort((a, b) => getTime(b) - getTime(a)),
+        ...searchLibrary(query).flatMap(({ id }) => libraryById.get(id) ?? []),
+      ]
+    : []
+  const shownLibrary = isSearching ? found : libraryItems.filter(({ library }) => kind === 'all' || library?.kind === kind)
 
   const getPlace = ({ progress }: Item) => {
     if (!progress) return t('article.notStarted')
@@ -186,14 +202,25 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
   const onKeyDown = (event: KeyboardEvent) => {
     if (event.nativeEvent.isComposing || event.defaultPrevented) return
     const target = event.target as HTMLElement
-    if (target.matches('input, [role="menu"], [role="menu"] *')) return
+    if (target.matches('input:not([role="searchbox"]), [role="menu"], [role="menu"] *')) return
     const area = areaRef.current
     if (event.key === 'Escape' && target !== area) return area?.focus()
     if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return
     // In a text, the arrows go to another row of it.
     if (target === area && area?.value) return
     const rows = [area, ...Array.from(listRef.current?.querySelectorAll<HTMLElement>('[data-row]') ?? [])]
-    const next = rows[Math.max(0, rows.indexOf(target)) + (event.key === 'ArrowDown' ? 1 : -1)]
+    // The search is above its results. It is on the way of the arrows only while it has something to show.
+    const search = listRef.current?.querySelector<HTMLElement>('[role="searchbox"]')
+    const firstResult = rows.find((row) => search && row && search.compareDocumentPosition(row) & Node.DOCUMENT_POSITION_FOLLOWING)
+    const isDown = event.key === 'ArrowDown'
+    const next =
+      target === search
+        ? isDown
+          ? firstResult
+          : rows[rows.indexOf(firstResult ?? null) - 1] ?? rows[rows.length - 1]
+        : isSearching && !isDown && target === firstResult
+        ? search
+        : rows[Math.max(0, rows.indexOf(target)) + (isDown ? 1 : -1)]
     event.preventDefault()
     next?.focus()
     if (next === area) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
@@ -310,7 +337,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
           <p className="mb-5 mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.intro')}</p>
           <PasteBox key={boxKey} areaRef={areaRef} onStart={start} onEmptyEnter={goOn} />
 
-          {last && (
+          {last && !isSearching && (
             <section aria-label={t('article.goOn')} className="mt-7">
               <h2 className={`mb-2.5 ${HEADING}`}>{t('article.goOn')}</h2>
               {renamed === last.id ? (
@@ -342,7 +369,7 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
             </section>
           )}
 
-          {own.length > 0 && (
+          {own.length > 0 && !isSearching && (
             <section aria-label={t('article.own')} className="mt-7">
               <h2 className={`mb-1 ${HEADING}`}>{t('article.own')}</h2>
               <ul>{shownOwn.map(renderRow)}</ul>
@@ -359,9 +386,22 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
           )}
 
           <section aria-label={t('article.library')} className="mt-8">
-            <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1">
+            <div className="mb-2 flex items-center justify-between gap-4">
               <h2 className={HEADING}>{t('article.library')}</h2>
-              <div role="group" aria-label={t('article.kind')} className="flex flex-wrap gap-1">
+              <ArticleSearchInput
+                query={query}
+                onSearch={setQuery}
+                onOpenFirst={() => {
+                  if (found[0]) open(found[0].id)
+                }}
+              />
+            </div>
+            {isSearching ? (
+              <p role="status" className="px-2 py-1 text-[13px] text-gray-500 dark:text-gray-400">
+                {found.length > 0 ? t('article.search.found', { total: found.length }) : t('article.search.none', { query: query.trim() })}
+              </p>
+            ) : (
+              <div role="group" aria-label={t('article.kind')} className="mb-1 flex flex-wrap gap-1">
                 {articleKinds.map((value) => (
                   <button
                     key={value}
@@ -384,8 +424,11 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
                   </button>
                 ))}
               </div>
-            </div>
-            <ul>{libraryItems.filter(({ library }) => kind === 'all' || library?.kind === kind).map(renderRow)}</ul>
+            )}
+            {isSearching && found.length === 0 && (
+              <p className="px-2 text-[13px] text-gray-500 dark:text-gray-400">{t('article.search.noneHint')}</p>
+            )}
+            <ul>{shownLibrary.map(renderRow)}</ul>
             <LibrarySources />
           </section>
         </div>

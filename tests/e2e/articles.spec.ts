@@ -455,6 +455,116 @@ test.describe('the library', () => {
   })
 })
 
+test.describe('the search', () => {
+  const search = (page: Page) => page.getByRole('searchbox', { name: '搜索文章' })
+  const rows = (page: Page) => library(page).getByRole('listitem')
+  const kinds = (page: Page) => page.getByRole('group', { name: '题材' })
+
+  test('finds articles of every kind by a name of the author, and is still there after a look at one', async ({ page }) => {
+    await open(page)
+    await kind(page, '诗').click()
+    await search(page).fill('王尔德')
+    await expect(library(page).getByRole('status')).toHaveText('找到 2 篇')
+    // A classic and a story, while the list was on the poems.
+    await expect(rows(page)).toContainText(['自私的巨人', '快乐王子'])
+    // The search is over all kinds, so there is nothing to choose.
+    await expect(kinds(page)).toHaveCount(0)
+
+    await search(page).fill('  Mark   TWAIN ')
+    await expect(rows(page)).toContainText(['工作和玩耍'])
+    // The row says whose it is.
+    await expect(rows(page).first()).toContainText('Mark Twain')
+    await search(page).fill('伊索寓言 简单')
+    await expect(library(page).getByRole('status')).toHaveText(/^找到 \d+ 篇$/)
+    await expect(rows(page).first()).toContainText('狐狸和葡萄')
+
+    // Enter opens the first one.
+    await search(page).press('Enter')
+    await expect(page.getByRole('heading', { name: 'The Fox and the Grapes' })).toBeVisible()
+    await type(page, FOX.slice(0, 1))
+    await backToList(page)
+    await expect(search(page)).toHaveValue('伊索寓言 简单')
+    await expect(rows(page).first()).toContainText('狐狸和葡萄')
+    await expect(place(page, '狐狸和葡萄')).toHaveText('第 2 / 8 句')
+    // The article to go on with is one of the results, and not above them.
+    await expect(goOnCard(page)).toHaveCount(0)
+
+    // Escape empties the search first, and then leads to the box for a text.
+    await search(page).focus()
+    await page.keyboard.press('Escape')
+    await expect(search(page)).toHaveValue('')
+    await expect(search(page)).toBeFocused()
+    await expect(kind(page, '诗')).toHaveAttribute('aria-pressed', 'true')
+    await expect(goOnCard(page)).toContainText('狐狸和葡萄')
+    await page.keyboard.press('Escape')
+    await expect(box(page)).toBeFocused()
+  })
+
+  test('the arrow keys lead from the search to the results and back', async ({ page }) => {
+    await open(page)
+    await search(page).fill('狄更斯')
+    await expect(rows(page)).not.toHaveCount(0)
+    await page.keyboard.press('ArrowDown')
+    await expect(rows(page).first().getByRole('button')).toBeFocused()
+    await page.keyboard.press('ArrowUp')
+    await expect(search(page)).toBeFocused()
+    // Above the search is the box for a text.
+    await page.keyboard.press('ArrowUp')
+    await expect(box(page)).toBeFocused()
+    await search(page).focus()
+    await page.keyboard.press('ArrowDown')
+    await page.keyboard.press('Enter')
+    await expect(current(page)).toBeVisible()
+    // Without a search, the arrows pass by it.
+    await backToList(page)
+    await search(page).fill('')
+    await box(page).focus()
+    await page.keyboard.press('ArrowDown')
+    await expect(rows(page).first().getByRole('button')).toBeFocused()
+    await page.keyboard.press('ArrowUp')
+    await expect(box(page)).toBeFocused()
+  })
+
+  test('finds a pasted article by its name, and says when there is nothing', async ({ page }) => {
+    await open(page)
+    await startPasted(page)
+    await backToList(page)
+    await search(page).fill('sun came')
+    // The results are one list, below the search.
+    await expect(own(page)).toHaveCount(0)
+    await expect(library(page).getByRole('status')).toHaveText('找到 1 篇')
+    await expect(rows(page)).toHaveCount(1)
+    await expect(rows(page)).toContainText('One day the sun came out')
+    // It keeps its menu.
+    await expect(rows(page).getByRole('button', { name: /^「.*」的更多操作$|更多/ })).toHaveCount(1)
+    await search(page).press('Enter')
+    await expect(text(page)).toHaveText('One day the sun came out.')
+    await backToList(page)
+
+    await search(page).fill('量子力学')
+    await expect(library(page).getByRole('status')).toHaveText('没有找到「量子力学」')
+    await expect(library(page)).toContainText('换个词试试，或者把想打的英文贴进上面的框里。')
+    await expect(own(page)).toHaveCount(0)
+    await expect(rows(page)).toHaveCount(0)
+    // Enter has nothing to open.
+    await search(page).press('Enter')
+    await expect(box(page)).toBeVisible()
+    await library(page).getByRole('button', { name: '清除搜索' }).click()
+    await expect(search(page)).toBeFocused()
+    await expect(kinds(page)).toBeVisible()
+    await expect(rows(page)).toHaveCount(readdirSync('public/article-texts').length)
+  })
+
+  test('a text that is pasted into the search is searched for, and not typed', async ({ page }) => {
+    await open(page)
+    await search(page).focus()
+    await paste(page, PASTED)
+    await page.waitForTimeout(300)
+    await expect(box(page)).toBeVisible()
+    await expect(own(page)).toHaveCount(0)
+  })
+})
+
 test.describe('the ways to type', () => {
   test('the words with a mistake are hidden the next time, with their meaning in the results', async ({ page }) => {
     await open(page)
