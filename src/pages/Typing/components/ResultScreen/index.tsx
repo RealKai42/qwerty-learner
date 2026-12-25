@@ -9,10 +9,9 @@ import ReviewMoreButton from './ReviewMoreButton'
 import WordChip from './WordChip'
 import styles from './index.module.css'
 import { useReviewResult, useReviewSummary } from './useReviewResult'
-import kai from '@/assets/kai.jpg'
 import { donationDialogAtom } from '@/components/Donation'
 import Tooltip from '@/components/Tooltip'
-import { COLORED_ICON_BUTTON, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { FOCUS_RING, ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -20,14 +19,12 @@ import {
   currentChapterAtom,
   currentDictIdAtom,
   currentDictInfoAtom,
-  infoPanelStateAtom,
   isReviewModeAtom,
   randomConfigAtom,
   reviewModeInfoAtom,
   wordDictationConfigAtom,
 } from '@/store'
 import { DAILY_REVIEW_ID, ERROR_BOOK_ID, WORD_BOOK_ID } from '@/store/wordBookAtom'
-import type { InfoPanelType } from '@/typings'
 import { formatDuration, getChapterName, recordOpenInfoPanelAction } from '@/utils'
 import { isDialogOpen } from '@/utils/hotkeys'
 import { Transition } from '@headlessui/react'
@@ -41,25 +38,14 @@ import IconSkip from '~icons/heroicons/forward-solid'
 import IconThumbUp from '~icons/heroicons/hand-thumb-up-solid'
 import IconHeart from '~icons/heroicons/heart-solid'
 import IconDonationHouse from '~icons/my-icons/donation-house'
-import IconXiaoHongShu from '~icons/my-icons/xiaohongshu-outline'
-import IconGithub from '~icons/tabler/brand-github'
-import IconWechat from '~icons/tabler/brand-wechat'
 import IconDownload from '~icons/tabler/download'
 import IconX from '~icons/tabler/x'
 
 /** Space does nothing for this long after the results appear, in milliseconds. */
 const SPACE_GRACE_TIME = 600
 
-const panels = [
-  { type: 'redBook', icon: IconXiaoHongShu, className: 'h-[18px] w-[18px]', color: 'hover:text-red-500 dark:hover:text-red-400' },
-  {
-    type: 'donate',
-    icon: IconDonationHouse,
-    className: `h-[18px] w-[18px] ${styles.shake}`,
-    color: 'hover:text-amber-500 dark:hover:text-amber-400',
-  },
-  { type: 'community', icon: IconWechat, className: 'h-[18px] w-[18px]', color: 'hover:text-green-500 dark:hover:text-green-400' },
-] as const
+/** An icon button on the coloured strip under the words. */
+const STRIP_BUTTON = `flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-gray-600 transition-colors hover:bg-white/60 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-white/10 dark:hover:text-gray-100 ${FOCUS_RING}`
 
 /** The page and the button text to go back to a list after its last chapter. */
 const LIST_PAGES: Record<string, { path: string; back: string } | undefined> = {
@@ -84,7 +70,6 @@ const ResultScreen = () => {
   const reviewSummary = useReviewSummary(reviewResult)
   const { previous, goBack } = useListPractice()
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
-  const setInfoPanelState = useSetAtom(infoPanelStateAtom)
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const navigate = useNavigate()
@@ -281,15 +266,6 @@ const ResultScreen = () => {
     { preventDefault: true, ignoreEventWhen: isDialogOpen },
   )
 
-  const handleOpenInfoPanel = useCallback(
-    (modalType: InfoPanelType) => {
-      recordOpenInfoPanelAction(modalType, 'resultScreen')
-      if (modalType === 'donate') setDonationDialog({ source: 'resultScreen' })
-      else setInfoPanelState((state) => ({ ...state, [modalType]: true }))
-    },
-    [setDonationDialog, setInfoPanelState],
-  )
-
   return (
     <div className="fixed inset-0 z-30 overflow-y-auto">
       <div className="fixed inset-0 bg-indigo-50/80 backdrop-blur-[2px] animate-in fade-in duration-200 dark:bg-gray-900/80"></div>
@@ -303,7 +279,7 @@ const ResultScreen = () => {
         <div className="relative flex min-h-screen items-center justify-center p-4">
           <section
             aria-label={t('result.label')}
-            className="relative w-full max-w-4xl rounded-3xl bg-white pb-9 pl-9 pr-5 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40"
+            className="relative w-full max-w-4xl rounded-3xl bg-white px-9 pb-9 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40"
           >
             <button
               type="button"
@@ -350,63 +326,45 @@ const ResultScreen = () => {
                     <SummaryIcon className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
                   </div>
                 )}
-                <p className="flex min-h-[2.75rem] shrink-0 items-center gap-2 bg-indigo-200 px-5 py-2 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
-                  <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
-                  <span className="flex flex-wrap items-baseline gap-x-2">
-                    {reviewSummary || summary}
-                    {isPartial && wrongWords.length > 0 && (
-                      <span className="text-[13px] font-normal">{t('result.countedAfterResume')}</span>
+                <div className="flex min-h-[3rem] shrink-0 items-center gap-3 bg-indigo-200 py-2 pl-5 pr-2.5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
+                  <p className="flex min-w-0 flex-1 items-center gap-2">
+                    <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
+                    <span className="flex flex-wrap items-baseline gap-x-2">
+                      {reviewSummary || summary}
+                      {isPartial && wrongWords.length > 0 && (
+                        <span className="text-[13px] font-normal">{t('result.countedAfterResume')}</span>
+                      )}
+                    </span>
+                  </p>
+                  <div className="flex shrink-0 items-center gap-1">
+                    {canRepeat && (
+                      <>
+                        <ShareButton className={STRIP_BUTTON} />
+                        <Tooltip content={t('errorBook.export')}>
+                          <button className={STRIP_BUTTON} type="button" onClick={exportWords} aria-label={t('errorBook.export')}>
+                            <IconDownload className="h-[18px] w-[18px]" />
+                          </button>
+                        </Tooltip>
+                      </>
                     )}
-                  </span>
-                </p>
-              </div>
-
-              <div className="flex shrink-0 flex-col items-center justify-end gap-1">
-                <Tooltip content={t('result.author')} placement="left">
-                  <a className={ICON_BUTTON} href="https://kaiyi.cool" target="_blank" rel="noreferrer" aria-label={t('result.author')}>
-                    <img src={kai} alt="" className="h-6 w-6 rounded-full" />
-                  </a>
-                </Tooltip>
-                {canRepeat && (
-                  <>
-                    <ShareButton />
-                    <Tooltip content={t('errorBook.export')} placement="left">
-                      <button className={ICON_BUTTON} type="button" onClick={exportWords} aria-label={t('errorBook.export')}>
-                        <IconDownload className="h-[18px] w-[18px]" />
-                      </button>
-                    </Tooltip>
-                  </>
-                )}
-                {panels.map(({ type, icon: Icon, className, color }) => (
-                  <Tooltip key={type} content={t(`footer.links.${type}`)} placement="left">
                     <button
                       type="button"
-                      className={`${COLORED_ICON_BUTTON} ${color}`}
+                      className={`ml-1 flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-white pl-2.5 pr-3 text-sm font-medium text-gray-800 shadow-sm transition-colors hover:text-amber-600 dark:bg-gray-100 dark:text-gray-900 dark:hover:text-amber-700 ${FOCUS_RING}`}
                       onClick={(e) => {
-                        handleOpenInfoPanel(type)
+                        recordOpenInfoPanelAction('donate', 'resultScreen')
+                        setDonationDialog({ source: 'resultScreen' })
                         e.currentTarget.blur()
                       }}
-                      aria-label={t(`footer.links.${type}`)}
                     >
-                      <Icon className={className} />
+                      <IconDonationHouse className={`h-[18px] w-[18px] text-amber-500 dark:text-amber-600 ${styles.shake}`} />
+                      {t('footer.links.donate')}
                     </button>
-                  </Tooltip>
-                ))}
-                <Tooltip content="GitHub" placement="left">
-                  <a
-                    className={ICON_BUTTON}
-                    href="https://github.com/RealKai42/qwerty-learner"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="GitHub"
-                  >
-                    <IconGithub className="h-[18px] w-[18px]" />
-                  </a>
-                </Tooltip>
+                  </div>
+                </div>
               </div>
             </div>
 
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-4 pr-4">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               {canRepeat && (
                 <>
                   <Tooltip content={t('result.space')}>
