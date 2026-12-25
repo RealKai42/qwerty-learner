@@ -185,15 +185,15 @@
 
     <script>
       // Dark mode init
-      if (
-        ('state' in localStorage && JSON.parse(localStorage.state).darkMode) ||
-        (!('state' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
-      ) {
-        document.documentElement.classList.add('dark')
-      }
+      ;(function () {
+        // The choice of the user, so that the empty page before the app has the right color.
+        var saved = localStorage.getItem('isOpenDarkModeAtom')
+        var isDark = saved === 'true' || (saved !== 'false' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        if (isDark) document.documentElement.classList.add('dark')
+      })()
     </script>
-    <script type="module" crossorigin src="./assets/index-fdea7c75.js"></script>
-    <link rel="stylesheet" href="./assets/index-834fc9d9.css">
+    <script type="module" crossorigin src="./assets/index-46a91a2e.js"></script>
+    <link rel="stylesheet" href="./assets/index-b33af971.css">
   </head>
   <body>
     <noscript>
