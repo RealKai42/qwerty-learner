@@ -3,7 +3,9 @@ import styles from './index.module.css'
 import type { Reason } from './reasons'
 import type { PracticeStats } from './rules'
 import { PROJECT_START } from '@/constants'
+import { isOpenDarkModeAtom } from '@/store'
 import dayjs from 'dayjs'
+import { useAtomValue } from 'jotai'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -33,17 +35,18 @@ type ReasonPictureProps = {
 
 export default function ReasonPicture({ reason, stats, town, isSpecial }: ReasonPictureProps) {
   const { t } = useTranslation()
+  const isDark = useAtomValue(isOpenDarkModeAtom)
   const label = t('donate.reasons.light.label')
   const isNewTown = stats.practiceDays < NEW_TOWN_DAYS
   const art = useMemo(
     () =>
       townArt(town, {
-        night: isSpecial || reason === 'light',
+        night: isDark || isSpecial || reason === 'light',
         beacon: isSpecial,
         drop: reason === 'light' && isNewTown ? NEW_TOWN_DROP : reason ? DROP[reason] : 0,
         spot: reason === 'light' ? { label } : undefined,
       }),
-    [town, isNewTown, isSpecial, reason, label],
+    [town, isDark, isNewTown, isSpecial, reason, label],
   )
   const frame = FRAMES[reason ?? 'plain']
   return (
@@ -53,7 +56,11 @@ export default function ReasonPicture({ reason, stats, town, isSpecial }: Reason
         className={`absolute inset-x-0 min-[850px]:top-0 min-[850px]:h-full [&>svg]:h-full [&>svg]:w-full ${frame.art}`}
         dangerouslySetInnerHTML={{ __html: art }}
       />
-      {reason === 'receipt' && <Receipt words={stats.words} />}
+      {reason === 'receipt' && (
+        <div className="absolute inset-x-0 top-0">
+          <Receipt words={stats.words} />
+        </div>
+      )}
       {reason === 'server' && <ServerStatus />}
     </div>
   )
@@ -73,11 +80,11 @@ function Rows({ rows }: { rows: [string, string][] }) {
 }
 
 /** What the practice has cost this person. */
-function Receipt({ words }: { words: number }) {
+export function Receipt({ words, hasNote }: { words: number; hasNote?: boolean }) {
   const { t } = useTranslation()
   const text = (key: string) => t(`donate.reasons.receipt.${key}`, { words })
   return (
-    <div className="absolute left-1/2 top-0 w-[264px] -translate-x-1/2 min-[850px]:w-[228px] [&:lang(en)]:w-[336px] min-[850px]:[&:lang(en)]:w-[228px]">
+    <div className="mx-auto w-[264px] min-[850px]:w-[228px] [&:lang(en)]:w-[336px] min-[850px]:[&:lang(en)]:w-[228px]">
       <div className={`${styles.receipt} drop-shadow-[0_6px_10px_rgb(40_36_110/0.25)]`}>
         <div className={`${styles.paper} bg-white px-5 pb-4 pt-3 text-gray-900 min-[850px]:py-6`}>
           <div className="flex items-baseline justify-between gap-3 whitespace-nowrap min-[850px]:block">
@@ -101,11 +108,14 @@ function Receipt({ words }: { words: number }) {
             <span className="text-sm font-medium">{text('total')}</span>
             <span className="text-[26px] font-semibold tabular-nums leading-none">{text('free')}</span>
           </p>
+          {hasNote && <p className="mt-3 hidden text-[13px] leading-5 text-gray-600 min-[850px]:block">{text('note')}</p>}
         </div>
       </div>
     </div>
   )
 }
+
+export const RunningDot = () => <span aria-hidden className={`${styles.running} h-2.5 w-2.5 shrink-0 rounded-full bg-[#2EA66F]`} />
 
 /** Who keeps the site running. */
 function ServerStatus() {
@@ -114,7 +124,7 @@ function ServerStatus() {
   return (
     <div className="absolute inset-x-5 bottom-4 rounded-2xl bg-white px-4 py-3 text-gray-900 shadow-[0_10px_24px_rgb(40_36_110/0.25)] min-[850px]:bottom-5 min-[850px]:py-4">
       <p className="mb-2 flex items-center gap-2.5 text-[15px] font-semibold tabular-nums min-[850px]:mb-3">
-        <span aria-hidden className={`${styles.running} h-2.5 w-2.5 rounded-full bg-[#2EA66F]`} />
+        <RunningDot />
         {text('running')}
       </p>
       <Rows
