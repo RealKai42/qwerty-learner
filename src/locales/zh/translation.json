@@ -1184,6 +1184,15 @@
       "markup": "去掉了链接和强调标记",
       "omission": "中间有省略"
     },
-    "notices": "许可声明"
+    "notices": "许可声明",
+    "search": {
+      "label": "搜索文章",
+      "placeholder": "搜索标题、作者、题材",
+      "clear": "清除搜索",
+      "found": "找到 {{total}} 篇",
+      "none": "没有找到「{{query}}」",
+      "noneHint": "换个词试试，或者把想打的英文贴进上面的框里。",
+      "results": "搜索结果"
+    }
   }
 }

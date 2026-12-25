@@ -1184,6 +1184,15 @@
       "markup": "links and emphasis removed",
       "omission": "abridged"
     },
-    "notices": "License notices"
+    "notices": "License notices",
+    "search": {
+      "label": "Search articles",
+      "placeholder": "Title, author or kind",
+      "clear": "Clear the search",
+      "found": "{{total}} found",
+      "none": "Nothing found for \"{{query}}\"",
+      "noneHint": "Try another word, or paste the English that you want to type into the box above.",
+      "results": "Results"
+    }
   }
 }
