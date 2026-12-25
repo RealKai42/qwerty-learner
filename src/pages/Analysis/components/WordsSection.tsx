@@ -1,10 +1,10 @@
-import { formatNumber, formatPercent } from '../format'
+import { formatDuration, formatNumber, formatPercent } from '../format'
 import type { Stage, Stats } from '../stats/collect'
 import { getStage } from '../stats/collect'
 import DictionaryChapters from './DictionaryChapters'
 import GrowthChart from './GrowthChart'
 import RecallChart, { getRecallPoints } from './RecallChart'
-import { Columns, Section } from './Section'
+import { Columns, Section, Totals } from './Section'
 import WordDots from './WordDots'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useReviewCount, useStartReview } from '@/pages/Typing/components/DailyReview/useDailyReview'
@@ -45,12 +45,9 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
   const recallPoints = getRecallPoints(stats.recall)
   const hasGrowth = growth.length >= MIN_GROWTH_WEEKS
 
-  const hours = stats.seconds / 3600
   const totals = [
     { name: t('analysis.totals.letters'), value: formatNumber(stats.letterCount) },
-    hours >= 1
-      ? { name: t('analysis.totals.time'), value: hours.toFixed(1), unit: t('analysis.totals.hours') }
-      : { name: t('analysis.totals.time'), value: `${Math.round(stats.seconds / 60)}`, unit: t('analysis.totals.minutes') },
+    { name: t('analysis.totals.time'), ...formatDuration(stats.seconds) },
     { name: t('analysis.totals.clean'), value: formatPercent(cleanCount / words.length) },
   ]
 
@@ -62,7 +59,12 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
       note={`${remembered > 0 ? t('analysis.words.remembered', { total: formatNumber(remembered) }) : ''}${t('analysis.words.note')}`}
       actions={<ReviewButton />}
     >
-      <WordDots words={words} stage={selectedStage} />
+      <WordDots
+        label={t('analysis.dotsLabel')}
+        words={words}
+        stage={selectedStage}
+        getTip={(word) => ({ title: word.word, word, detail: t(`analysis.stageDetail.${getStage(word)}`) })}
+      />
       <div className="-ml-2 mt-3 flex flex-wrap gap-1">
         {STAGES.map((stage) => (
           <button
@@ -81,17 +83,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
       </div>
       <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">{t('analysis.words.stages')}</p>
 
-      <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-3">
-        {totals.map(({ name, value, unit }) => (
-          <div key={name} className="flex flex-col-reverse">
-            <dt className="text-sm text-gray-500 dark:text-gray-400">{name}</dt>
-            <dd className="flex items-baseline text-[28px] font-semibold tabular-nums leading-9 text-gray-900 dark:text-gray-100">
-              {value}
-              {unit && <span className="ml-1 text-[15px] font-medium leading-none">{unit}</span>}
-            </dd>
-          </div>
-        ))}
-      </dl>
+      <Totals totals={totals} />
 
       {(hasGrowth || recallPoints) && (
         <Columns>

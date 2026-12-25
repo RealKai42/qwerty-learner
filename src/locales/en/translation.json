@@ -158,7 +158,7 @@
   "analysis": {
     "title": "Statistics",
     "empty": "No practice data yet",
-    "emptyDetail": "Finish a chapter to see your words, your speed and your accuracy here.",
+    "emptyDetail": "Finish a chapter, a group of sentences or a text to see your practice, your speed and your accuracy here.",
     "loading": "Reading your practice records…",
     "loadFailedDetail": "Refresh the page to try again.",
     "seconds": "{{value}} s",
@@ -167,7 +167,9 @@
       "words": "Words",
       "practice": "Practice",
       "speed": "Speed",
-      "keyboard": "Keyboard"
+      "keyboard": "Keyboard",
+      "sentences": "Sentences",
+      "articles": "Texts"
     },
     "dotsLabel": "A dot for every word you have practiced",
     "stage": {
@@ -216,7 +218,6 @@
     },
     "calendar": {
       "label": "Practice calendar, choose a day with the arrow keys",
-      "words": "Words practiced: {{total}}",
       "none": "No practice"
     },
     "day": {
@@ -225,7 +226,10 @@
       "minutes": ", {{total}} min in finished practice",
       "review": "{{name}} (review)",
       "chapters": "{{name}}, {{total}} chapters",
-      "mistakes": "Mistyped"
+      "mistakes": "Mistyped",
+      "sentences": "Sentences: {{total}}",
+      "articleLines": "sentences of texts: {{total}}",
+      "textMinutes": ", {{total}} min"
     },
     "practice": {
       "title": "Days with practice: {{total}}",
@@ -237,8 +241,8 @@
     "hours": {
       "mostly": "You mostly practice from {{start}} to {{end}}",
       "most": "Your busiest hours: {{start}} to {{end}}",
-      "note": "{{share}} of your words are from these hours. A larger circle means more words.",
-      "words": "Words typed: {{total}}"
+      "note": "{{share}} of your letters are from these hours. A larger circle means more letters.",
+      "letters": "Letters typed: {{total}}"
     },
     "speed": {
       "empty": "Speed and accuracy",
@@ -286,7 +290,10 @@
       "fewMistakes": "Very few mistakes",
       "fewMistakesNote": "A letter with 3 or more mistakes will be marked here.",
       "tip": "{{total}} times in your words\nAbout {{rate}} wrong, usually {{time}}",
-      "rare": "Not typed often enough yet"
+      "rare": "Not typed often enough yet",
+      "withTexts": " Words typed from sight in sentences and texts count too.",
+      "textsSince": " Words typed from sight in sentences and texts count too, except those from before this was recorded.",
+      "textsLater": " Only from the word practice so far. Sentences and texts count from the next practice on."
     },
     "mixUps": {
       "title": "Keys you mix up",
@@ -298,6 +305,55 @@
       "note": "Most mistakes first, without the words you have learned.",
       "tip": "Mistakes: {{total}}",
       "practice": "Practice these {{total}}"
+    },
+    "sentences": {
+      "title": "Sentences practiced: {{total}}",
+      "remembered": "{{total}} were right without their English in a review on a later day. ",
+      "note": "Every dot is a sentence, in the order you first practiced them.",
+      "dotsLabel": "A dot for every sentence you have practiced",
+      "review": "Review {{total}} sentences",
+      "stageDetail": {
+        "0": "Not yet right without its English in a review on a later day, or mistyped since",
+        "1": "Right without its English in a review on a later day, not learned yet",
+        "2": "Right without its English in reviews after at least 1, 2, 4 and 7 days in turn"
+      },
+      "stages": "This follows the reviews: after a sentence was typed with gaps, it counts when it is typed from the translation or by ear on a later day, without a mistake or a look at a word. Copying alone does not count.",
+      "modes": {
+        "title": "Sentences right at once, by the way to type",
+        "fromMemory": "From the translation, {{share}} are right at once",
+        "note": "Right at once means no mistake and no look at a word.",
+        "count": "{{share}} of {{total}}"
+      },
+      "mistakes": "Words you mistype in sentences"
+    },
+    "articles": {
+      "title": "Texts finished: {{total}}",
+      "started": "Texts started: {{total}}",
+      "note": "One row for each text, the latest first. Click a row to go on.",
+      "again": "You copied {{total}} texts more than once, and {{faster}} were faster than the first time. Click a row to go on.",
+      "finished": "Finished {{total}}×",
+      "inRound": "{{share}} of this round",
+      "gain": "+{{value}} since round 1",
+      "showAll": "Show all {{total}}",
+      "deleted": "Deleted text",
+      "rowsNote": "Speed and accuracy are from the last round that you copied to the end, or from the part you have typed.",
+      "mistakes": "Words you mistype in texts"
+    },
+    "texts": {
+      "typed": "Typed",
+      "times": "sentences",
+      "lines": "sentences",
+      "time": "Time",
+      "copySpeed": "Speed when copying",
+      "peeked": ", looked at",
+      "mistakesNote": "Most mistakes first.",
+      "comma": ", "
+    },
+    "textSpeed": {
+      "title": "Sentences and texts: speed by week",
+      "note": "Only what you copied. Five characters are a word, as in the results of the sentences and texts. The speed of the words counts in another way.",
+      "accuracy": "Sentences and texts: accuracy by week",
+      "accuracyNote": "Only what you copied. The share of right keys."
     }
   },
   "word": {

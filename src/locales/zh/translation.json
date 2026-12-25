@@ -158,7 +158,7 @@
   "analysis": {
     "title": "数据统计",
     "empty": "还没有练习数据",
-    "emptyDetail": "完成一个章节后，这里会显示你练过的单词、速度和正确率的变化。",
+    "emptyDetail": "练完一章单词、一组句子或一篇文章后，这里会显示你练过的内容、速度和正确率的变化。",
     "loading": "正在读取练习记录…",
     "loadFailedDetail": "请刷新页面重试。",
     "seconds": "{{value}} 秒",
@@ -167,7 +167,9 @@
       "words": "单词",
       "practice": "坚持",
       "speed": "速度",
-      "keyboard": "手指"
+      "keyboard": "手指",
+      "sentences": "句子",
+      "articles": "文章"
     },
     "dotsLabel": "单词图，每个点是一个练过的单词",
     "stage": {
@@ -216,7 +218,6 @@
     },
     "calendar": {
       "label": "练习日历，用方向键选一天",
-      "words": "练了 {{total}} 个单词",
       "none": "没有练习"
     },
     "day": {
@@ -225,7 +226,10 @@
       "minutes": "，练完的部分用了 {{total}} 分钟",
       "review": "{{name}}（复习）",
       "chapters": "{{name}}，{{total}} 章",
-      "mistakes": "打错过"
+      "mistakes": "打错过",
+      "sentences": "{{total}} 句",
+      "articleLines": "文章 {{total}} 句",
+      "textMinutes": "，用了 {{total}} 分钟"
     },
     "practice": {
       "title": "一共练了 {{total}} 天",
@@ -237,8 +241,8 @@
     "hours": {
       "mostly": "多半在 {{start}} 到 {{end}} 练",
       "most": "{{start}} 到 {{end}} 练得最多",
-      "note": "{{share}} 的单词是这段时间打的。圆越大，打得越多。",
-      "words": "打了 {{total}} 个单词"
+      "note": "{{share}} 的字母是这段时间打的。圆越大，打得越多。",
+      "letters": "打了 {{total}} 个字母"
     },
     "speed": {
       "empty": "速度和正确率",
@@ -286,7 +290,10 @@
       "fewMistakes": "打错得很少",
       "fewMistakesNote": "哪个字母打错 3 次以上，会在这里标出来。",
       "tip": "在练过的单词里出现 {{total}} 次\n大约打错 {{rate}}，通常要 {{time}}",
-      "rare": "打得还不多"
+      "rare": "打得还不多",
+      "withTexts": "句子和文章里看着打的词也算在内。",
+      "textsSince": "句子和文章里看着打的词也算在内，更早打的那些没有这项记录。",
+      "textsLater": "这一组现在只有单词练习的数据，句子和文章从下一次练习起也会算进来。"
     },
     "mixUps": {
       "title": "最常按混的键",
@@ -298,6 +305,55 @@
       "note": "错得最多的排在前面，已经记牢的不算。",
       "tip": "错过 {{total}} 次",
       "practice": "练这 {{total}} 个词"
+    },
+    "sentences": {
+      "title": "练过 {{total}} 句",
+      "remembered": "其中 {{total}} 句隔天复习时不看英文也打对了。",
+      "note": "每个点是一句，按第一次练的先后排列。",
+      "dotsLabel": "句子图，每个点是一个练过的句子",
+      "review": "今日复习 {{total}} 句",
+      "stageDetail": {
+        "0": "还没有在隔天的复习里不看英文打对，或者后来又打错了",
+        "1": "隔天复习时不看英文打对过，还没到记牢",
+        "2": "先后至少隔 1、2、4、7 天复习，不看英文都打对了"
+      },
+      "stages": "跟着复习算：一句先挖空练过，隔天起复习时只看中文或听写，整句没打错也没看答案，才算打对。只是看着打的不算。",
+      "modes": {
+        "title": "每种方式，有多少句一次打对",
+        "fromMemory": "只看中文时，{{share}} 的句子一次打对",
+        "note": "整句没打错、也没看答案，算一次打对。",
+        "count": "{{share}}，共 {{total}} 句次"
+      },
+      "mistakes": "句子里常打错的词"
+    },
+    "articles": {
+      "title": "打完 {{total}} 篇文章",
+      "started": "打过 {{total}} 篇文章",
+      "note": "每一行是一篇，最近打的在前面。点一行接着打。",
+      "again": "有 {{total}} 篇看着打完了不止一遍，其中 {{faster}} 篇比第一遍快了。点一行接着打。",
+      "finished": "打完 {{total}} 遍",
+      "inRound": "这一遍打到 {{share}}",
+      "gain": "比第一遍 +{{value}}",
+      "showAll": "显示全部 {{total}} 篇",
+      "deleted": "已删除的文章",
+      "rowsNote": "速度和正确率是最近看着打完的一遍；还没打完的，是已经打的部分。",
+      "mistakes": "文章里常打错的词"
+    },
+    "texts": {
+      "typed": "一共打过",
+      "times": "句次",
+      "lines": "句",
+      "time": "用时",
+      "copySpeed": "看着打的速度",
+      "peeked": "，看过答案",
+      "mistakesNote": "错得最多的排在前面。",
+      "comma": "，"
+    },
+    "textSpeed": {
+      "title": "句子和文章：每周的速度",
+      "note": "只算看着打的。每 5 个字符算一个词，和句子、文章的结算一样；和单词的速度算法不同，不能直接比。",
+      "accuracy": "句子和文章：每周的正确率",
+      "accuracyNote": "只算看着打的。打对的按键占全部按键的比例。"
     }
   },
   "word": {

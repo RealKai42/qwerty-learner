@@ -1,5 +1,6 @@
 import { formatDay } from '../format'
 import type { DayStats } from '../stats/collect'
+import { describeDay } from './describeDay'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { getChapterName } from '@/utils'
@@ -8,7 +9,9 @@ import { useTranslation } from 'react-i18next'
 const MAX_WORDS = 8
 const MAX_DICTIONARIES = 4
 
-export default function DayDetail({ day, today, stats }: { day: number; today: number; stats?: DayStats }) {
+type DayDetailProps = { day: number; today: number; stats?: DayStats; articleNames: Map<string, string> }
+
+export default function DayDetail({ day, today, stats, articleNames }: DayDetailProps) {
   const { t } = useTranslation()
   const minutes = stats ? Math.round(stats.seconds / 60) : 0
 
@@ -22,6 +25,7 @@ export default function DayDetail({ day, today, stats }: { day: number; today: n
     if (numbers.length === 1) return [`${name} ${getChapterName(dictionary, numbers[0])}`]
     return [t('analysis.day.chapters', { name, total: numbers.length })]
   })
+  const articles = Array.from(stats?.articles.keys() ?? [], (id) => articleNames.get(id) ?? t('analysis.articles.deleted'))
   const mistakes = Array.from(stats?.mistakes ?? []).sort((a, b) => b[1] - a[1])
 
   return (
@@ -35,10 +39,10 @@ export default function DayDetail({ day, today, stats }: { day: number; today: n
       {stats ? (
         <>
           <p className="mt-1">
-            {t('analysis.day.words', { total: stats.words.size })}
-            {minutes > 0 && t('analysis.day.minutes', { total: minutes })}
+            {describeDay(stats, t)}
+            {minutes > 0 && t(stats.words.size > 0 ? 'analysis.day.minutes' : 'analysis.day.textMinutes', { total: minutes })}
           </p>
-          {practices.slice(0, MAX_DICTIONARIES).map((practice) => (
+          {[...practices, ...articles].slice(0, MAX_DICTIONARIES).map((practice) => (
             <p key={practice} className="mt-0.5">
               {practice}
             </p>

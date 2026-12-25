@@ -45,6 +45,28 @@ async function backToList(page: Page) {
   await page.keyboard.press('Escape')
   await expect(box(page)).toBeVisible()
 }
+type SavedKeys = { word: string; timing: number[]; mistakes?: Record<number, string[]>; isHidden?: true }
+type SavedRecord = { id: string; article: string; line: number; mode: string; keys?: SavedKeys[] }
+/** The typed sentences in the database, oldest first. */
+const readRecords = (page: Page) =>
+  page.evaluate(
+    () =>
+      new Promise<SavedRecord[]>((resolve) => {
+        const open = indexedDB.open('ArticleDB')
+        open.onsuccess = () => {
+          const request = open.result.transaction('records').objectStore('records').getAll()
+          request.onsuccess = () => {
+            open.result.close()
+            resolve(request.result)
+          }
+        }
+      }),
+  )
+/** The words of each record, and what else its keys say, without the times. */
+const readKeys = async (page: Page) =>
+  (await readRecords(page)).map(({ keys }) => keys?.map(({ timing, ...rest }) => ({ ...rest, timeCount: timing.length })))
+const keysOf = (words: string[]) => words.map((word) => ({ word, timeCount: word.length - 1 }))
+
 /** How often the fox was typed to the end, as saved in the database. */
 const readFinishCount = (page: Page) =>
   page.evaluate(
@@ -430,6 +452,57 @@ test.describe('the ways to type', () => {
     await expect(results(page)).toContainText('又打了一遍')
     await page.goto('/word-book')
     await expect(page.getByText('hot', { exact: true })).toBeVisible()
+  })
+
+  test('a typed sentence has the keys of its words, for the statistics', async ({ page }) => {
+    await open(page)
+    await openArticle(page)
+    await type(page, FOX.slice(0, 1))
+    await page.keyboard.type('whx')
+    // The word starts over.
+    await expect(current(page).locator('[data-state="right"]')).toHaveCount(0)
+    await type(page, FOX.slice(1, 2))
+    await expect(text(page)).toHaveText(FOX[2])
+    // A wrong letter at the start is meant for the J, and not for the quotation mark before it.
+    await page.keyboard.type('k')
+    await expect(current(page).locator('[data-state="wrong"]')).toHaveCount(1)
+    await expect(current(page).locator('[data-state="wrong"]')).toHaveCount(0)
+    // The quotation marks, the comma and the full stop do not have to be typed.
+    await page.keyboard.type('just the thing to quench my thirst quoth he ', { delay: 20 })
+    const third = keysOf(['Just', 'the', 'thing', 'to', 'quench', 'my', 'thirst', 'quoth', 'he'])
+    Object.assign(third[0], { mistakes: { 0: ['k'] } })
+    // The sentence is typed with its last letter. The full stop after it is too late for the record.
+    const second = keysOf(FOX[1].replace('.', '').split(' '))
+    Object.assign(second[0], { mistakes: { 2: ['x'] } })
+    await expect.poll(() => readKeys(page)).toEqual([keysOf(FOX[0].split(' ')), second, third])
+    const records = await readRecords(page)
+    const times = (records[2].keys ?? []).flatMap(({ timing }) => timing)
+    expect(times.every((gap) => Number.isInteger(gap) && gap >= 10 && gap <= 6000)).toBe(true)
+  })
+
+  test('the keys of hidden words say so, and those of the other words do not', async ({ page }) => {
+    await open(page)
+    await openArticle(page)
+    await page.keyboard.type('onx')
+    await expect(current(page).locator('[data-state="right"]')).toHaveCount(0)
+    await type(page, FOX)
+    await button(page, '挖空再打一遍').click()
+    const blanks = current(page).locator('[data-state="blank"]')
+    await expect(blanks.first()).toBeVisible()
+    const blankCount = await blanks.count()
+    await type(page, FOX.slice(0, 1))
+    await expect.poll(async () => (await readRecords(page)).length).toBe(FOX.length + 1)
+    const records = await readRecords(page)
+    expect(records.slice(0, FOX.length).every(({ keys = [] }) => keys.length > 0 && keys.every(({ isHidden }) => !isHidden))).toBe(true)
+    const { mode, keys = [] } = records[FOX.length]
+    expect(mode).toBe('cloze')
+    expect(keys.map(({ word }) => word)).toEqual(FOX[0].split(' '))
+    const hidden = keys.filter(({ isHidden }) => isHidden).map(({ word }) => word)
+    // Each letter is a blank.
+    expect(hidden.join('')).toHaveLength(blankCount)
+    // The word with the mistake is one of them.
+    expect(hidden).toContain('One')
+    expect(hidden.length).toBeLessThan(keys.length)
   })
 
   test('the second round hides words, and is compared only with the same way', async ({ page }) => {
@@ -923,11 +996,16 @@ test.describe('what is saved', () => {
     await page.goto('/')
     await openData(page)
     const backup = await saveBackup(page)
+    // With the last sentence, which can still be on its way to the database, and with the keys of each.
+    const { records } = (backup as BackupFile & { articles: { records: SavedRecord[] } }).articles
+    expect(records).toHaveLength(4)
+    expect(records.every(({ keys }) => keys && keys.length > 0)).toBe(true)
 
     const device = await openDevice(browser)
     await openData(device)
     await merge(device, backup)
     await expect(device.getByText('多了 1 篇自己贴的文章。')).toBeVisible()
+    expect(await readRecords(device)).toEqual([...records].sort((a, b) => (a.id < b.id ? -1 : 1)))
     await closeData(device)
     await device.getByRole('link', { name: '文章', exact: true }).click()
     await expect(place(device, '狐狸和葡萄')).toHaveText('第 4 / 8 句')
