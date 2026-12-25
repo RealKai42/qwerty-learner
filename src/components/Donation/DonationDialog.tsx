@@ -213,7 +213,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
   const amountText =
     amount === 'custom'
       ? t('donate.amounts.custom', { perDay: SERVER_COST_PER_DAY })
-      : t(isSpecialAmount(amount) ? 'donate.amounts.special' : 'donate.amounts.standard', { days: toServerDays(amount) })
+      : t(isSpecialAmount(amount) ? 'donate.amounts.special' : 'donate.amounts.standard', { amount, days: toServerDays(amount) })
   const hasName = scene?.type === 'dictionary'
   const values = scene?.values ?? { words: stats.words, sentences: stats.sentences, days: stats.practiceDays }
   const title = t(`${texts}.title`, values)
@@ -309,7 +309,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                               {title}
                             </Dialog.Title>
                             {!isShort && (
-                              <p className="mt-2 text-[15px] leading-[1.7] text-gray-600 dark:text-gray-300">
+                              <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.7] text-gray-600 dark:text-gray-300">
                                 <ReasonWords reason={reason} supportedDays={supportedDays} hasCard />
                               </p>
                             )}
@@ -361,14 +361,7 @@ function DialogContent({ source, scene, amount: chosenAmount, stats, isOpen, clo
                           <p className="mt-2.5 text-[15px] leading-6 text-gray-600 dark:text-gray-300">{amountText}</p>
                         ) : (
                           <div className="flex items-center justify-between gap-3">
-                            <p className="text-[15px] leading-6 text-gray-600 dark:text-gray-300">
-                              {amount !== 'custom' && (
-                                <strong className="block text-xl font-semibold text-gray-900 dark:text-gray-100">
-                                  <Yuan amount={amount} />
-                                </strong>
-                              )}
-                              {amountText}
-                            </p>
+                            <p className="text-[15px] leading-6 text-gray-600 dark:text-gray-300">{amountText}</p>
                             <button type="button" className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`} onClick={onChangeAmount}>
                               {t('donate.changeAmount')}
                             </button>
