@@ -207,16 +207,6 @@ test('the articles close like the other pages, to the words', async ({ page }) =
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
 
-test('Esc keeps a text that waits in the box of the articles', async ({ page }) => {
-  await page.goto('/articles')
-  const box = page.getByRole('textbox').first()
-  await box.fill('The quick brown fox jumps over the lazy dog.')
-  await page.keyboard.press('Escape')
-  await page.waitForTimeout(300)
-  await expect(page).toHaveURL(/\/articles$/)
-  await expect(box).toHaveValue('The quick brown fox jumps over the lazy dog.')
-})
-
 test('the mistakes of a dictionary are rows like the error book, in a window that keeps its size', async ({ page }) => {
   await start(page)
   await type(page, 'z')
@@ -320,8 +310,6 @@ test('the search of the articles stays beside the way out, and shows its results
   // Esc empties the search, goes to the box, and only then leaves.
   await search.press('Escape')
   await expect(search).toHaveValue('')
-  await page.keyboard.press('Escape')
-  await expect(page.getByRole('textbox').first()).toBeFocused()
   await page.keyboard.press('Escape')
   await expect.poll(() => readWord(page)).toBe('cancel')
 })

@@ -66,26 +66,31 @@ test('two tabs download one file', async ({ page, context }) => {
   expect(names.flat()).toHaveLength(1)
 })
 
-test('tabs that have not heard yet of the download of another tab do not download again', async ({ page, context }) => {
-  await seed(page, 250, { backupInfo: { isAutoDownload: true, backupAt: now - 8 * DAY, backupCount: 100 } })
-  // The storage gets to the other tabs a moment later. Here it never does. Any of the tabs can be the first.
-  await context.addInitScript(() => {
-    const getItem = Storage.prototype.getItem
-    let old: string | null
-    Storage.prototype.getItem = function (this: Storage, key: string) {
-      return key === 'backupInfo' ? (old ??= getItem.call(this, key)) : getItem.call(this, key)
-    }
+for (const [name, backupAt] of [
+  ['', now - 8 * DAY],
+  [', also after a clock that was wrong', now + 400 * DAY],
+] as const) {
+  test(`tabs that have not heard yet of the download of another tab do not download again${name}`, async ({ page, context }) => {
+    await seed(page, 250, { backupInfo: { isAutoDownload: true, backupAt, backupCount: 100 } })
+    // The storage gets to the other tabs a moment later. Here it never does. Any of the tabs can be the first.
+    await context.addInitScript(() => {
+      const getItem = Storage.prototype.getItem
+      let old: string | null
+      Storage.prototype.getItem = function (this: Storage, key: string) {
+        return key === 'backupInfo' ? (old ??= getItem.call(this, key)) : getItem.call(this, key)
+      }
+    })
+    const second = await context.newPage()
+    await second.goto('/')
+    await expect(second.getByText('按任意键开始')).toBeVisible()
+    const names = [watchDownloads(page), watchDownloads(second)]
+    // Both of them see the new chapter at once.
+    await finishChapter(page)
+    await expect.poll(() => names.flat().length).toBeGreaterThan(0)
+    await page.waitForTimeout(2500)
+    expect(names.flat()).toHaveLength(1)
   })
-  const second = await context.newPage()
-  await second.goto('/')
-  await expect(second.getByText('按任意键开始')).toBeVisible()
-  const names = [watchDownloads(page), watchDownloads(second)]
-  // Both of them see the new chapter at once.
-  await finishChapter(page)
-  await expect.poll(() => names.flat().length).toBeGreaterThan(0)
-  await page.waitForTimeout(2500)
-  expect(names.flat()).toHaveLength(1)
-})
+}
 
 test('the settings turn it on with the first backup, and off again', async ({ page }) => {
   await seed(page, 250)
@@ -103,6 +108,19 @@ test('the settings turn it on with the first backup, and off again', async ({ pa
   await finishChapter(page)
   await page.waitForTimeout(2500)
   expect(names).toHaveLength(1)
+})
+
+test('turned on again after the storage was cleared, it downloads at once', async ({ page }) => {
+  await seed(page, 250, { backupInfo: { isAutoDownload: true } })
+  const names = watchDownloads(page)
+  await finishChapter(page)
+  await expect.poll(() => names).toHaveLength(1)
+
+  await page.evaluate(() => localStorage.removeItem('backupInfo'))
+  await page.goto('/')
+  await openData(page)
+  await page.getByRole('switch', { name: '每周自动下载一份备份' }).click()
+  await expect.poll(() => names).toHaveLength(2)
 })
 
 test('the dialog of the first visit takes a backup file', async ({ page, browser }) => {

@@ -1,5 +1,6 @@
 import { examplesPlugin } from './scripts/examples'
 import { meaningsPlugin } from './scripts/meanings'
+import { wordLibraryPlugin } from './scripts/wordLibrary'
 import react from '@vitejs/plugin-react'
 import { promises as fs } from 'fs'
 import { getLastCommit } from 'git-last-commit'
@@ -37,6 +38,7 @@ export default defineConfig(async ({ command, mode }) => {
       visualizer() as PluginOption,
       examplesPlugin() as PluginOption,
       meaningsPlugin() as PluginOption,
+      wordLibraryPlugin() as PluginOption,
       Icons({
         compiler: 'jsx',
         jsx: 'react',

@@ -1,6 +1,7 @@
 import type { WordSchedule } from './schedule'
 import { addRecord, correctTime, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import { isTakenOut } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
@@ -104,7 +105,12 @@ async function getDueWords(language: LanguageType) {
     !missing.has(getScheduleKey(language, word)) &&
     !isKnownWord({ name: word, trans: [], usphone: '', ukphone: '' }, language)
 
-  const due = sortDueWords(Array.from(words.values()).filter(isDue))
+  // A word that the user has taken out of a dictionary of their own may also be in another one that they practice.
+  const inUse = (item: WordSchedule) => {
+    const dict = [item.dict, ...(item.otherDicts ?? [])].find((dict) => !isTakenOut(dict, item.word))
+    return dict === undefined ? [] : [dict === item.dict ? item : { ...item, dict }]
+  }
+  const due = sortDueWords(Array.from(words.values()).filter(isDue).flatMap(inUse))
   const started = saved.words[language]
   const startedWords = started && new Set(started)
   // The review may have been started before the spelling of a word was corrected.

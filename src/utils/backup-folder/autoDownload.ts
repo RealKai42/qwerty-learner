@@ -10,23 +10,23 @@ const DOWNLOAD_KEY = 'download'
 
 /**
  * Where the site can't save to a folder, the only place outside the browser is the folder of the downloads. With the
- * consent of the user, a backup goes there at most once a week, and only when there is something new.
+ * consent of the user, a backup goes there at most once a week, and only when there is something new. When the user has
+ * just asked for it, only what the settings show counts.
  */
-export async function downloadBackupIfDue() {
+export async function downloadBackupIfDue(isAsked = false) {
   const run = async () => {
     // Not before the lock: what another tab has done while this one waited would be in the future.
     const now = Date.now()
     // Read again: another tab may just have done it.
     const info = readBackupInfo()
     // The storage of that tab gets here a moment later, and the lock can be faster. The database has no such delay.
-    const download = (await folderDB.folders.get(DOWNLOAD_KEY).catch(() => undefined)) as BackupInfo | undefined
-    const downloadedAt = download?.backupAt ?? 0
-    const isNewer = downloadedAt <= now && downloadedAt > (info.backupAt ?? 0)
-    const { backupAt, backupCount } = isNewer && download ? download : info
+    const download = isAsked ? undefined : ((await folderDB.folders.get(DOWNLOAD_KEY).catch(() => undefined)) as BackupInfo | undefined)
     // A time in the future comes from a wrong clock.
-    if (!info.isAutoDownload || (backupAt !== undefined && backupAt <= now && now - backupAt < WEEK)) return
+    const timeOf = ({ backupAt = 0 }: BackupInfo) => (backupAt <= now ? backupAt : 0)
+    const last = download && timeOf(download) > timeOf(info) ? download : info
+    if (!info.isAutoDownload || now - timeOf(last) < WEEK) return
     const count = await countRecords()
-    if (count === 0 || count === backupCount) return
+    if (count === 0 || count === last.backupCount) return
     await folderDB.folders.put(await exportDatabase(() => true), DOWNLOAD_KEY)
   }
   try {

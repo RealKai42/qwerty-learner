@@ -541,7 +541,16 @@
     "shelves": "分类",
     "disclaimerTitle": "词典来源与版权说明",
     "wordSeparator": "、",
-    "nameWithNote": "{{name}}（{{note}}）"
+    "nameWithNote": "{{name}}（{{note}}）",
+    "myTab": "我的词库",
+    "import": "导入词库",
+    "myEmptyTitle": "把自己的单词表变成词库",
+    "myEmptyDetail": "课堂笔记、老师发的表格、自己攒的生词，都可以导入进来，和站内的词库一样练习、默写、记错题。词库只存在你的浏览器里，会跟着练习记录一起备份。",
+    "edit": "编辑",
+    "deletedDicts": "已删除的词库（{{total}}）",
+    "restore": "恢复",
+    "restoreName": "恢复 {{name}}",
+    "noWordsLeft": "没有词了"
   },
   "language": {
     "en": "英语",
@@ -688,6 +697,8 @@
       "newKnownWords": "熟词会多 {{total}} 词。",
       "newSentences": "句子和文章的练习会多 {{total}} 条记录。",
       "newArticles": "会多 {{total}} 篇自己贴的文章。",
+      "newOwnDicts": "会多 {{total}} 本自己的词库。",
+      "changedOwnWords": "自己的词库有 {{total}} 处新增或改动。",
       "deletedComeBack": "以前删掉的错题或单词，如果备份里还有，也会回来。",
       "takeState": "也换成备份里的设置和正在练的词典",
       "confirmImport": "合并",
@@ -700,7 +711,8 @@
       "undone": "已恢复到合并之前。",
       "undoFailed": "撤销没有完成，请再试一次。",
       "invalidFile": "无法读取「{{file}}」。请选择从这里存的备份文件（.gz）。现在的数据没有改变。",
-      "importFailed": "合并没有完成，原来的记录都还在。请再试一次。"
+      "importFailed": "合并没有完成，原来的记录都还在。请再试一次。",
+      "withoutDicts": "自己的词库没能读出来，这份备份里没有词库，练习记录都在。"
     },
     "sound": {
       "word": "单词发音",
@@ -1170,7 +1182,7 @@
     "showWord": "显示第 {{number}} 个单词"
   },
   "article": {
-    "intro": "挑一篇，或者贴一段自己想打的英文。",
+    "intro": "从文章库中选一篇，或粘贴自己的英文。",
     "goOn": "接着打",
     "own": "我贴的",
     "showAll": "全部 {{total}} 篇",
@@ -1202,8 +1214,6 @@
     "others": "换一篇",
     "back": "回到文章",
     "restart": "从头打",
-    "editText": "改文字",
-    "rename": "改名",
     "delete": "删除",
     "more": "{{name}}：更多",
     "name": "文章名",
@@ -1218,17 +1228,14 @@
     "stuck": "卡住",
     "nextPart": "下一段",
     "box": {
-      "label": "英文",
-      "placeholder": "按 {{key}} 贴上自己的英文，直接开始打",
-      "start": "开始打",
-      "empty": "还没有文字。",
-      "nothing": "里面没有能打的英文。中文、网址和表情都不会留下。"
+      "nothing": "没有可以练习的英文。中文、网址和表情无法输入，已全部移除。"
     },
     "edit": {
-      "title": "改文字",
-      "detail": "一行是一句。改完从刚才那一句接着打。",
-      "save": "改好了，接着打",
-      "cancel": "不改了"
+      "title": "编辑文章",
+      "save": "保存",
+      "menu": "编辑",
+      "resumed": "已恢复上次未保存的修改。",
+      "discard": "放弃修改"
     },
     "exercise": {
       "untyped": "未打的句子",
@@ -1241,25 +1248,23 @@
       "noTranslation": "粘贴的文章没有中文"
     },
     "removed": {
-      "chinese": "中文",
-      "links": "{{total}} 个网址",
-      "times": "{{total}} 个时间",
-      "bullets": "{{total}} 个列表符号",
-      "footnotes": "{{total}} 个注释编号",
-      "emoji": "{{total}} 个表情",
-      "symbols": "{{total}} 个打不出的符号"
+      "chinese": "中文 {{total}} 处",
+      "links": "网址 {{total}} 个",
+      "times": "时间 {{total}} 处",
+      "bullets": "编号 {{total}} 个",
+      "footnotes": "注释 {{total}} 处",
+      "emoji": "表情 {{total}} 个",
+      "symbols": "无法输入的符号 {{total}} 处"
     },
     "notice": {
       "resumed": "接着第 {{number}} 句打。",
       "pastedBeforeAt": "这篇以前贴过，接着第 {{number}} 句打。",
-      "pastedBefore": "这篇以前贴过。",
-      "pasted": "共 {{words}} 词，分成 {{sentences}} 句。",
-      "removed": "去掉了{{list}}。",
-      "code": "看起来是代码，一行算一句，符号可以不打。",
-      "cut": "文字太长，只留了前面约 5 万词。",
-      "discard": "不打这篇",
-      "unsavedEdit": "刚才的改动没有保存。",
-      "editAgain": "接着改"
+      "pastedBefore": "这篇文章已粘贴过，可以继续上次的进度。",
+      "removed": "已移除{{list}}。",
+      "code": "已按代码处理，每行一句，符号可以不输入。",
+      "cut": "文字过长，只保留前约 5 万词。",
+      "unsavedEdit": "修改尚未保存，下次编辑时会恢复。",
+      "editAgain": "继续编辑"
     },
     "result": {
       "finished": "整篇打完了",
@@ -1292,9 +1297,139 @@
       "clear": "清除搜索",
       "found": "找到 {{total}} 篇",
       "none": "没有找到「{{query}}」",
-      "noneHint": "请换一个词，或将英文粘贴到上方的输入框。",
+      "noneHint": "请换一个词，或粘贴自己的英文。",
       "results": "搜索结果"
     },
-    "aiEnglish": "英文由 AI 翻译"
+    "aiEnglish": "英文由 AI 翻译",
+    "paste": {
+      "open": "粘贴自己的英文",
+      "title": "粘贴自己的英文",
+      "text": "英文",
+      "start": "开始练习",
+      "goOn": "继续练习",
+      "placeholder": "按 {{key}} 粘贴，或直接输入英文。",
+      "detail": "中文、网址、编号以及多余的换行会自动移除。",
+      "views": {
+        "text": "整理后",
+        "original": "原文"
+      },
+      "canEdit": "可以直接修改",
+      "size": "{{words}} 词，{{sentences}} 句",
+      "parts": "分为 {{total}} 段",
+      "comma": "，",
+      "clutter": "有 {{total}} 行像网页中的菜单、按钮或表格，已用灰色标出。",
+      "showClutter": "查看",
+      "removeClutter": "移除",
+      "clutterRemoved": "已移除 {{total}} 行。",
+      "replaced": "已换成新粘贴的内容。",
+      "originalCut": "原文较长，此处只显示开头部分。",
+      "draft": "未开始，{{words}} 词",
+      "discard": "删除草稿",
+      "discarded": "草稿已删除。",
+      "draftReplaced": "上次未开始的内容已被替换。",
+      "noEnglish": "刚粘贴的内容中没有英文，原来的内容没有改动。"
+    }
+  },
+  "importDict": {
+    "title": "导入词库",
+    "input": {
+      "lead": "把单词表粘贴到下面，或者选一个文件。每行一个单词或词组，后面可以跟释义；只有单词也可以，释义和音标会自动补上。从 Excel、WPS 里选中两列复制过来也行。",
+      "label": "单词表",
+      "placeholder": "abandon\t放弃\ntake off  起飞；脱下\nresilience",
+      "chooseFile": "选择文件",
+      "fileHint": "CSV、TXT，也可以把文件拖进来",
+      "next": "下一步",
+      "problem": {
+        "excel": "这是 Excel 文件，暂时读不了。请打开它，选中单词和释义两列，复制后粘贴到上面；或者另存为 CSV 再选。",
+        "unreadable": "这个文件不是文字，读不了。请选 CSV 或 TXT 文件。",
+        "tooLarge": "这个文件太大了。一本词库最多 20,000 个词，可以分成几个文件导入。"
+      },
+      "lines_one": "{{count}} 行",
+      "lines_other": "{{count}} 行"
+    },
+    "ai": {
+      "title": "让 AI 帮你整理",
+      "subtitle": "内容很乱，或者在照片、PDF 里",
+      "step1": "复制下面这段话，发给你常用的 AI，并把你的内容（文字、照片或文件）一起发过去。",
+      "step2": "等它整理好，复制它的回答。",
+      "step3": "回到这里，粘贴到上面的框里。",
+      "promptLabel": "给 AI 的话",
+      "copy": "复制这段话",
+      "copied": "已复制",
+      "copyFailed": "没能复制，请手动选中上面的文字复制。",
+      "prompt": "请把我下面给你的内容整理成单词表，我要导入背单词软件。\n\n要求：\n1. 每行一个单词或词组，格式是：英文 | 中文释义\n2. 英文只写单词或词组本身：改正明显的拼写错误，普通单词用小写，不加序号、音标。\n3. 中文释义带词性（n. v. adj. 等），写最常用的 1 到 3 个意思，不超过 30 个字。我已经给了释义的就用我给的，只改明显的错误；我没给的由你补上。\n4. 如果内容里有分组（比如 Unit 1、Day 2、第三课），在那一组单词前面单独写一行：# 分组名\n5. 不是单词的内容全部去掉，比如词缀、助记、例句、页码、说明文字。重复的单词只留一个。\n6. 不要漏掉任何单词，也不要添加我没给的单词。内容很长也要全部输出，不要省略。\n7. 把结果放在一个代码块里，代码块外面不要写别的话。\n\n输出示例：\n```\n# Unit 1\nabandon | v. 放弃；抛弃\ntake off | 起飞；脱下\n```\n\n下面是我的内容："
+    },
+    "check": {
+      "defaultName": "我的词库",
+      "name": "词库名称",
+      "filters": "显示哪些",
+      "filter": {
+        "all": "全部 {{count}}",
+        "issues": "需要看一下 {{count}}",
+        "noMeaning": "没有释义 {{count}}"
+      },
+      "filling": "正在补释义…",
+      "separator": " · ",
+      "empty": "这里没有了。",
+      "rows": "认出的单词",
+      "row": "第 {{number}} 行",
+      "wordOf": "第 {{number}} 行的单词",
+      "meaningOf": "{{word}} 的释义",
+      "remove": "不要 {{word}}",
+      "restore": "恢复 {{word}}",
+      "removeTitle": "不要这一行",
+      "restoreTitle": "恢复这一行",
+      "note": {
+        "noWord": "没有认出单词",
+        "chinese": "单词里有中文",
+        "affix": "像是词缀",
+        "tooLong": "太长，像是句子",
+        "symbol": "有特殊符号",
+        "duplicate": "和前面重复",
+        "filled": "自动补的",
+        "fromForm": "取自 {{word}}",
+        "noMeaning": "没有释义"
+      },
+      "back": "返回修改",
+      "backConfirm": "再点一次，放弃这里的修改",
+      "saving": "正在保存…",
+      "saveFailed": "没能保存，请再试一次。",
+      "tooMany": "一本词库最多 {{max}} 个词，现在有 {{count}} 个。请分成几本导入。",
+      "byGroups_one": "按我的分组分章（{{count}} 组）",
+      "byGroups_other": "按我的分组分章（{{count}} 组）",
+      "filled_one": "自动补了 {{count}} 个释义",
+      "filled_other": "自动补了 {{count}} 个释义",
+      "merged_one": "合并了 {{count}} 个重复的词",
+      "merged_other": "合并了 {{count}} 个重复的词",
+      "save_one": "保存 {{count}} 个词，开始练习",
+      "save_other": "保存 {{count}} 个词，开始练习"
+    }
+  },
+  "ownDict": {
+    "title": "编辑词库",
+    "missing": "没有找到这本词库",
+    "missingDetail": "它可能已经删除，可以在词库页的「我的词库」里恢复。",
+    "search": "在这本词库里找",
+    "words": "单词",
+    "noResults": "没有找到。",
+    "toGallery": "去词库页",
+    "savedAtOnce": "改动会自动保存",
+    "saveFailed": "没能保存，请再试一次。",
+    "lastWord": "这是最后一个词。不想要这本词库的话，请用「删除词库」。",
+    "removed": "已删除 {{word}}",
+    "remove": "删除 {{word}}",
+    "removeTitle": "删除这个词",
+    "wordOf": "单词 {{word}}",
+    "notSaved": "没有保存：{{reason}}",
+    "add": "添加",
+    "newWord": "新单词",
+    "newMeaning": "释义，不填会自动补上",
+    "full": "一本词库最多 {{max}} 个词。",
+    "phonetic": "音标",
+    "delete": "删除词库",
+    "deleteQuestion": "删除「{{name}}」？练习记录会保留，之后可以恢复。",
+    "deleteConfirm": "删除",
+    "keep": "不删",
+    "duplicate": "词库里已有"
   }
 }

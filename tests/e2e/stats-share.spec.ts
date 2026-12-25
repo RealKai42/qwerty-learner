@@ -1,5 +1,6 @@
 import type { ArticleProgress, Texts, WordRecord } from './analysis-helpers'
 import { openWithRecords, openWithTexts, round } from './analysis-helpers'
+import { ID, dict, words as ownWords, writeDicts } from './custom-dict-helpers'
 import type { Page } from './setup'
 import { expect, test } from './setup'
 import { readFileSync } from 'node:fs'
@@ -193,6 +194,17 @@ test('each dictionary has a picture of its own, and the one practiced last comes
   await shareAll(page).click()
   await choice(page, '词典').click()
   await expect(picture(page)).toHaveAttribute('alt', /^分享图：CET-4 /)
+})
+
+test('a dictionary that the user has made and finished says so', async ({ page }) => {
+  await writeDicts(page, { dicts: [dict()], words: ownWords() })
+  await openWithRecords(
+    page,
+    [{ word: 'edema', daysAgo: 0, dict: ID }],
+    [0, 1].map((chapter) => ({ daysAgo: 0, chapter, time: 60, dict: ID, wordCount: 3, rightCount: 3 })),
+  )
+  await icon(page, '医学词汇').click()
+  await expect(picture(page)).toHaveAttribute('alt', '分享图：医学词汇 打完了 2 章，一章没落')
 })
 
 test('saves the picture that is on show, named after the day and what it is about', async ({ page }) => {

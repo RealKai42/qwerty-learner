@@ -1,6 +1,6 @@
 import type { BackupFile } from './backup-helpers'
 import { DAY, chooseBackup, merge, openData, openDevice, saveBackup, undoButton } from './backup-helpers'
-import type { Page } from './setup'
+import type { Locator, Page } from './setup'
 import { expect, test } from './setup'
 import { readFileSync } from 'node:fs'
 
@@ -162,6 +162,55 @@ async function addRecords(page: Page, records: ReturnType<typeof sentence>[]) {
     records,
   )
 }
+
+const RIGHT = { light: 'rgb(21, 128, 61)', dark: 'rgb(74, 222, 128)' }
+/** The colors of the first letters of the words of a sentence. */
+const readColors = (sentence: Locator) =>
+  sentence.locator('[data-word]').evaluateAll((words) => words.map((word) => window.getComputedStyle(word.firstElementChild ?? word).color))
+const fillOfDot = (page: Page) => dots(page, 'current').evaluate((dot) => (dot.firstElementChild?.clientWidth ?? 0) / dot.clientWidth)
+
+test.describe('the way behind the user', () => {
+  for (const theme of ['light', 'dark'] as const) {
+    test(`typed words stay green, apart from the one in hand and the rest: ${theme}`, async ({ page }) => {
+      await page.addInitScript((isDark) => localStorage.setItem('isOpenDarkModeAtom', JSON.stringify(isDark)), theme === 'dark')
+      await open(page)
+      const [one, two, three] = FIRST.split(' ')
+      await type(page, `${one} ${two} ${three.slice(0, 1)}`)
+      await expect.poll(async () => (await readColors(current(page))).slice(0, 3)).toEqual([RIGHT[theme], RIGHT[theme], RIGHT[theme]])
+      // The letters of the word in hand that are still to come do not look like those of the next words.
+      const letters = current(page).locator('[data-word]').nth(2).locator('span')
+      const next = (await readColors(current(page)))[3]
+      const rest = await letters.nth(1).evaluate((letter) => window.getComputedStyle(letter).color)
+      expect(new Set([RIGHT[theme], next, rest]).size).toBe(3)
+    })
+  }
+
+  test('a typed sentence stays green after a refresh, and one that was left out does not', async ({ page }) => {
+    await open(page)
+    await type(page, `${SENTENCES[0]} `)
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[1])
+    await page.keyboard.press('Enter')
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[2])
+    const isGreen = async (line: number) =>
+      (await readColors(page.getByTestId('sentence').nth(line))).every((color) => color === RIGHT.light)
+    await expect.poll(() => isGreen(0)).toBe(true)
+    await page.reload()
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[2])
+    await expect.poll(() => isGreen(0)).toBe(true)
+    expect(await isGreen(1)).toBe(false)
+    expect(await isGreen(3)).toBe(false)
+  })
+
+  test('the mark of the sentence fills with the keys', async ({ page }) => {
+    await open(page)
+    const start = await fillOfDot(page)
+    await type(page, FIRST.slice(0, Math.ceil(FIRST.length / 2)))
+    await expect.poll(() => fillOfDot(page)).toBeGreaterThan(start)
+    expect(await fillOfDot(page)).toBeLessThan(0.8)
+    await type(page, FIRST.slice(Math.ceil(FIRST.length / 2)))
+    await expect.poll(() => fillOfDot(page)).toBe(1)
+  })
+})
 
 test.describe('typing', () => {
   test('no letter is lost, and the space leads to the next sentence', async ({ page }) => {

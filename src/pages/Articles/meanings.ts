@@ -41,7 +41,7 @@ const ENDINGS: [RegExp, ...string[]][] = [
 ]
 
 /** The word, and what it can be a form of, most likely first. */
-const getForms = (word: string) => [
+export const getForms = (word: string) => [
   word,
   ...[IRREGULAR.get(word) ?? []].flat(),
   ...ENDINGS.flatMap(([ending, ...others]) => (ending.test(word) ? others.map((other) => word.replace(ending, other)) : [])),

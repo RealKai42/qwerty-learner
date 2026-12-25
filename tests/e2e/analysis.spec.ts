@@ -1,5 +1,6 @@
 import type { ArticleRecord, Keys, SentenceRecord, Typed, WordRecord } from './analysis-helpers'
 import { openWithRecords, openWithTexts, round } from './analysis-helpers'
+import { pasteEntry } from './paste-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 const group = (page: Page, id: string) => page.locator(`#stats-${id}`)
@@ -455,7 +456,7 @@ test.describe('articles', () => {
     await expect(page.locator('[data-testid="sentence"][aria-current]')).toContainText('"Just the thing to quench my thirst," quoth he.')
     // An article is a practice of its own: Escape leads to its list, and the side bar back to the statistics.
     await page.keyboard.press('Escape')
-    await expect(page.getByRole('textbox', { name: '英文' })).toBeVisible()
+    await expect(pasteEntry(page)).toBeVisible()
     await page.getByRole('link', { name: '查看数据统计' }).click()
     await expect(group(page, 'articles')).toBeVisible()
     expect(errors).toEqual([])

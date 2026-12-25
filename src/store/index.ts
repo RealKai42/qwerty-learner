@@ -1,5 +1,6 @@
 import atomForConfig from './atomForConfig'
 import atomWithSafeStorage from './atomWithSafeStorage'
+import { customDictsVersionAtom } from './customDictsAtom'
 import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
 import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
@@ -26,6 +27,8 @@ import { atom } from 'jotai'
 export const currentDictIdAtom = atomWithSafeStorage('currentDict', readStoredValue('currentDict', 'cet4'))
 export const currentDictInfoAtom = atom<Dictionary>((get) => {
   const id = get(currentDictIdAtom)
+  // A dictionary of the user can change.
+  get(customDictsVersionAtom)
   let dict = isPracticeListId(id) ? toPracticeListDictionary(id, get(wordBookPracticeAtom).words) : idDictionaryMap[id]
   // 如果 dict 不存在，则返回 cet4. Typing 中会检查 DictId 是否存在，如果不存在则会重置为 cet4
   if (!dict) {

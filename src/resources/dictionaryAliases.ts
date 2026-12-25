@@ -115,6 +115,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['译林版', '苏教版', '牛津译林', 'yilinban'], tags: ['译林版'] },
   { words: ['北师大版', '北京师范大学'], tags: ['北师大'] },
   { words: ['冀教版', '河北教育', 'jijiaoban'], tags: ['冀教版'] },
+  { words: ['仁爱版', '新仁爱', '仁爱英语', '科普版', '科普社', '科学普及出版社', 'renaiban'], tags: ['仁爱版'] },
   { words: ['沪教版', '沪教牛津', '上海牛津'], ids: ['SHjuniormiddleOxford', 'shanghai-6-2word'], tags: ['沪教版'] },
   { words: ['英孚'], tags: ['EF'] },
   // 冀教版的「三年级起点」说的是从几年级开始学，不是这本书的年级

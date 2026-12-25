@@ -1,9 +1,10 @@
+import type { CleanLine } from './cleanText'
 import { countWords } from './cleanText'
 import { findPart, splitParts } from './parts'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import type { ArticleLine, ArticleScore, IArticleProgress, IArticleRecord, IArticleText } from '@/utils/db/articles'
-import { createRoundId, readPastedArticle } from '@/utils/db/articles'
+import { createRoundId, readPastedArticle, readProgress, readRound, savePastedArticle } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { fetchJson } from '@/utils/wordListFetcher'
 
@@ -153,13 +154,25 @@ export function pickBlanks(text: string, missed: string[]): string[] {
 }
 
 /** Changes the text of an article that the user has pasted. The sentences that stay keep their results. */
-export function editArticle(article: Article & { text: IArticleText }, texts: { text: string; paragraph: number }[]) {
-  const oldIds = new Map<string, number[]>()
-  article.lines.forEach(({ id, text }) => oldIds.set(text, [...(oldIds.get(text) ?? []), id]))
+export function editArticle(article: Article & { text: IArticleText }, texts: CleanLine[], newName: string) {
+  const oldLines = new Map<string, ArticleLine[]>()
+  article.lines.forEach((line) => oldLines.set(line.text, [...(oldLines.get(line.text) ?? []), line]))
   // Two computers can change the same article, and must not give their new sentences the same ids.
   const firstNewId = Date.now() * 1000
-  const lines = texts.map(({ text, paragraph }, index) => ({ id: oldIds.get(text)?.shift() ?? firstNewId + index, text, paragraph }))
+  const lines = texts.map((line, index) => ({ id: firstNewId + index, ...oldLines.get(line.text)?.shift(), ...line }))
   const { text } = article
-  const name = text.name === toArticleName(article.lines) ? toArticleName(lines) : text.name
+  const name = newName || toArticleName(lines)
   return { id: article.id, text: { ...text, name, wordCount: countWords(lines) }, lines, starts: splitParts(lines) }
+}
+
+/** Saves another text and name for an article. The user goes on with the same sentence, if it is still there. */
+export async function saveEditedArticle(article: Article, name: string, texts: CleanLine[]) {
+  if (!article.text) return
+  const old = (await readProgress(article.id)) ?? createProgress(article)
+  const records = await readRound(article.id, old.round)
+  const edited = editArticle({ ...article, text: article.text }, texts, name)
+  const results = toResults(edited, records)
+  const same = edited.lines.findIndex(({ id }) => id === old.line)
+  const place = placeAt(edited, results, same < 0 ? Math.min(old.index, edited.lines.length - 1) : same)
+  savePastedArticle(edited.text, edited.lines, touch({ ...old, ...place }))
 }

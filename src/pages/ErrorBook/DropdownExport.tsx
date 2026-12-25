@@ -1,6 +1,7 @@
 import type { groupedWordRecords } from './type'
 import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
+import { toLookupUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
@@ -48,7 +49,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
       // 并行获取所有词典数据
       const dictDataPromises = dictUrls.map(async (url) => {
         try {
-          const data = await wordListFetcher(url)
+          const data = await wordListFetcher(toLookupUrl(url))
           return { url, data }
         } catch (error) {
           console.error(`Failed to fetch dictionary data from ${url}:`, error)

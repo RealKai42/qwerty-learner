@@ -1,5 +1,5 @@
 import type { SentenceTyper } from '../SentenceTyper'
-import type { SessionItem, SessionPart } from '../session'
+import type { Session, SessionItem, SessionPart } from '../session'
 import type { Sentence } from '../useSentences'
 import { getTarget } from '../useSentences'
 import styles from './Flow.module.css'
@@ -20,11 +20,12 @@ type FlowProps = {
   current: number
   /** The sentences whose last letter is typed. */
   typed: ReadonlySet<number>
+  results: Session['results']
   isPaused: boolean
   onChoose: (line: number) => void
 }
 
-export default function Flow({ typer, items, sentences, parts, current, typed, isPaused, onChoose }: FlowProps) {
+export default function Flow({ typer, items, sentences, parts, current, typed, results, isPaused, onChoose }: FlowProps) {
   const portRef = useRef<HTMLDivElement>(null)
   const flowRef = useRef<HTMLDivElement>(null)
   const [isStill, setIsStill] = useState(true)
@@ -68,6 +69,7 @@ export default function Flow({ typer, items, sentences, parts, current, typed, i
               isLast={line === items.length - 1}
               isPaused={isPaused}
               className={classNames({
+                [styles.past]: !!results[item.key],
                 [styles.far]: distance > 1,
                 // The answers of the last part must not stay on show for this one.
                 [styles.gone]: distance > 3 || item.part < items[current].part,
