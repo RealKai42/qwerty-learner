@@ -50,7 +50,7 @@
   {
     "name": "bye",
     "trans": [
-      "int. 再见；再会"
+      "int. 再见"
     ],
     "usphone": "baɪ",
     "ukphone": "baɪ"
@@ -209,7 +209,8 @@
   {
     "name": "her",
     "trans": [
-      "pron. 她的；她（宾格）"
+      "adj. 她的",
+      "pron. 她（宾格）"
     ],
     "usphone": "hɜːr",
     "ukphone": "hɜː(r)"
@@ -217,7 +218,8 @@
   {
     "name": "his",
     "trans": [
-      "pron. 他的"
+      "adj. 他的",
+      "pron. 他的（东西）"
     ],
     "usphone": "hɪz",
     "ukphone": "hɪz"
