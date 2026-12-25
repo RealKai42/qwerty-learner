@@ -170,7 +170,7 @@ for (const [type, youdaoType] of [
   test(`reads a word in the ${type} accent, at the volume and the speed of the settings`, async ({ page }) => {
     await page.addInitScript((type) => {
       const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
-      localStorage.setItem('pronunciation', JSON.stringify({ ...config, type, volume: 0.4, rate: 1.5 }))
+      localStorage.setItem('pronunciation', JSON.stringify({ ...config, type, volume: 0.5, rate: 1.5 }))
       const played: string[] = []
       Object.assign(window, { __played: played })
       const play = HTMLAudioElement.prototype.play
@@ -186,7 +186,7 @@ for (const [type, youdaoType] of [
     await expect.poll(() => readWord(page)).toBe(FIRST_WORD)
     await page.keyboard.press('Enter')
     const readPlayed = () => page.evaluate(() => (window as Window & { __played?: string[] }).__played)
-    await expect.poll(readPlayed).toEqual([`${FIRST_WORD} ${youdaoType} 0.4 1.5`])
+    await expect.poll(readPlayed).toEqual([`${FIRST_WORD} ${youdaoType} 0.5 1.5`])
   })
 }
 

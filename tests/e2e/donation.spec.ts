@@ -205,10 +205,12 @@ test('finishing the error book is not finishing a dictionary', async ({ page }) 
   await expect(page.getByRole('radio', { name: '12' })).toBeChecked()
 })
 
-for (const { title, finished, heading } of [
+for (const { title, finished, days = 0, heading } of [
   { title: 'the last chapter that was missing finishes the dictionary', finished: [0, 1], heading: /^「.+」练完了$/ },
   { title: 'with a chapter still missing, the dictionary is not finished', finished: [0], heading: /^练完 7 章/ },
   { title: 'the same chapter many times does not finish the dictionary', finished: [0, 0, 0], heading: /^练完 9 章/ },
+  { title: 'practice on seven days in a row is a moment of its own', finished: [0], days: 7, heading: /^连续 7 天/ },
+  { title: 'seven days with a day left out are not in a row', finished: [0], days: 8, heading: /^第 7 天/ },
 ]) {
   test(title, async ({ page }) => {
     // 46 words in three chapters. The last one has six.
@@ -216,16 +218,24 @@ for (const { title, finished, heading } of [
     await page.goto('/error-book')
     await expect(page.getByText('还没有错词')).toBeVisible()
     await page.evaluate(
-      ({ dict, finished }) =>
+      ({ dict, finished, days }) =>
         new Promise<void>((resolve, reject) => {
           const open = indexedDB.open('RecordDB')
           open.onsuccess = () => {
-            const transaction = open.result.transaction('chapterRecords', 'readwrite')
+            const transaction = open.result.transaction(['chapterRecords', 'wordRecords'], 'readwrite')
             const record = { timeStamp: 1700000000, time: 60, correctCount: 100, wrongCount: 2, wordCount: 20, correctWordIndexes: [] }
             for (let chapter = 0; chapter < 5; chapter += 1) {
               transaction.objectStore('chapterRecords').add({ ...record, dict: 'cet4', chapter, wordNumber: 20 })
             }
             for (const chapter of finished) transaction.objectStore('chapterRecords').add({ ...record, dict, chapter, wordNumber: 20 })
+            // One word on each of the last days. With more than a week, the third day is left out.
+            for (let day = 0; day < days; day += 1) {
+              if (days > 7 && day === 2) continue
+              const timeStamp = Math.floor(Date.now() / 1000) - day * 86_400
+              transaction
+                .objectStore('wordRecords')
+                .add({ word: 'cancel', dict: 'cet4', chapter: 0, timeStamp, timing: [100], wrongCount: 0, mistakes: {} })
+            }
             transaction.oncomplete = () => {
               open.result.close()
               resolve()
@@ -233,7 +243,7 @@ for (const { title, finished, heading } of [
             transaction.onerror = () => reject(transaction.error)
           }
         }),
-      { dict, finished },
+      { dict, finished, days },
     )
     await page.addInitScript((dict) => {
       localStorage.setItem('currentDict', JSON.stringify(dict))
