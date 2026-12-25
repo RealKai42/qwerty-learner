@@ -259,3 +259,64 @@ test('a first row about the word "word" or "English" is no head', () => {
 test('an empty cell before the meaning leaves no comma behind', () => {
   expect(read('dog,,狗, 犬\ncat,猫')).toEqual(['dog => 狗, 犬', 'cat => 猫'])
 })
+
+test.describe('the word on one line and its meaning below', () => {
+  test('a line that begins with a part of speech belongs to the word above', () => {
+    expect(read('abandon\nv. 放弃\nability\nn. 能力')).toEqual(['abandon => v. 放弃', 'ability => n. 能力'])
+    expect(read('1. able\na. 能干的\n2. ably\nad. 能干地\n3. close\nvt.&vi. 关\nadj. 近的\r\nstay\nv 停留')).toEqual([
+      'able => a. 能干的',
+      'ably => ad. 能干地',
+      'close => vt.&vi. 关；adj. 近的',
+      'stay => v 停留',
+    ])
+    expect(read('run v. 跑\nn. 跑步\nleave\nv. to go away, to stop')).toEqual(['run => v. 跑；n. 跑步', 'leave => v. to go away, to stop'])
+  })
+
+  test('phonetics between them, and the part of speech on a line of its own', () => {
+    const { rows } = parseWordList('abandon\n英 /əˈbændən/ 美 /əˈbændən/\nv.\n放弃\n\nability\n[əˈbɪləti]\nn. 能力')
+    expect(rows.map(({ name, trans, phone }) => [name, trans, phone])).toEqual([
+      ['abandon', 'v. 放弃', 'əˈbændən'],
+      ['ability', 'n. 能力', 'əˈbɪləti'],
+    ])
+  })
+
+  test('without a part of speech, when it is so for most words', () => {
+    expect(read('abandon\n放弃\ntake off\n起飞\na.m.\n上午')).toEqual(['abandon => 放弃', 'take off => 起飞', 'a.m. => 上午'])
+    // A remark at the end is no meaning of the last word.
+    expect(read('abandon\nability\nabsorb\n希望有帮助')).toEqual(['abandon => ', 'ability => ', 'absorb => ', ' => 希望有帮助'])
+    expect(read('abandon\nv. 放弃\n希望有帮助！')).toEqual(['abandon => v. 放弃', ' => 希望有帮助！'])
+  })
+
+  test('words that look like a part of speech stay words', () => {
+    const names = ['art', 'int', 'num', 'ad', 'a', 'n', 'v', 'pron', 'det', 'abbr']
+    expect(parseWordList(names.join('\n')).rows.map(({ name }) => name)).toEqual(names)
+    expect(read('abandon\nart 艺术\nad 广告\nnum 麻木的')).toEqual(['abandon => ', 'art => 艺术', 'ad => 广告', 'num => 麻木的'])
+    expect(read('art\nn. 艺术\nad\nn. 广告\nthe\nart. 这个')).toEqual(['art => n. 艺术', 'ad => n. 广告', 'the => art. 这个'])
+    expect(read('a. apple 苹果\nb. banana 香蕉')).toEqual(['a. apple => 苹果', 'b. banana => 香蕉'])
+  })
+
+  test('a meaning above its word is not given to the word before', () => {
+    expect(read('v. 放弃\nabandon\nn. 能力\nability')).toEqual([' => v. 放弃', 'abandon => ', ' => n. 能力', 'ability => '])
+    expect(read('放弃\nabandon\n能力\nability')).toEqual([' => 放弃', 'abandon => ', ' => 能力', 'ability => '])
+  })
+
+  test('a word that comes twice', () => {
+    const { rows, merged } = parseWordList('bank\nn. 银行\nbank\nn. 河岸\nbank\nn. 银行')
+    expect(rows.map(({ name, trans }) => [name, trans])).toEqual([['bank', 'n. 银行；n. 河岸']])
+    expect(merged).toBe(2)
+  })
+})
+
+test('a few words between the remarks of an AI keep their columns', () => {
+  for (const separator of [' | ', '\t', ',']) {
+    const rows = ['abandon', 'ability', 'absorb'].map((name, i) => `${name}${separator}${['放弃', '能力', '吸收'][i]}`)
+    expect(read(['好的，整理好了：', ...rows, '希望有帮助！'].join('\n'))).toEqual([
+      ' => 好的，整理好了：',
+      'abandon => 放弃',
+      'ability => 能力',
+      'absorb => 吸收',
+      ' => 希望有帮助！',
+    ])
+  }
+  expect(read('整理如下：\nabandon | 放弃')).toEqual([' => 整理如下：', 'abandon => 放弃'])
+})

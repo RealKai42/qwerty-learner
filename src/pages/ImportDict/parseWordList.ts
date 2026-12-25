@@ -20,7 +20,18 @@ export type ParsedList = {
 const HAN = /[\u3400-\u9fff]/
 const HEAD =
   /^(#+\s*.+|(unit|day|lesson|chapter|list|module|week|part)\s*[-_]?\s*\d+\s*[^|\t]{0,30}|第\s*[\d一二三四五六七八九十百]+\s*[章单课天周].{0,30})$/i
-const POS = /(?:^|\s)(n|v|vt|vi|adj|adv|prep|conj|pron|int|phr|num|art|aux|det|abbr)(?:\.|(?=\s*[\u3400-\u9fff（(]))/i
+const POS =
+  /(?:^|\s)(?:(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|phr|num|art|aux|det|abbr)(?:\.|(?=\s*[\u3400-\u9fff（(]))|(?:a|ad|interj|pl)\.(?=\s*[\u3400-\u9fff]))/i
+const POS_NAME = '(?:n|vt?|vi|vbl|a|ad|adj|adv|prep|conj|pron|int|interj|phr|num|art|aux|det|abbr|pl|modal v|link v|phr v)'
+/** "v. 放弃", "vt. & vi. 放弃", "[n.] 能力", or "v." alone. The dot has to be there: "art" and "ad" are also words. */
+const POS_LINE = new RegExp(
+  `^[[(（【]?${POS_NAME}\\.(?:\\s*[&/,，、]?\\s*${POS_NAME}\\.)*[\\])）】]?(?=$|[\\s\\u3400-\\u9fff&/,，;；:：[(（【<《…~])`,
+  'i',
+)
+/** "v 放弃": these are no words, and a meaning in Chinese follows. */
+const BARE_POS_LINE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron)\s*[\u3400-\u9fff（(]/i
+/** What an AI says before and after the words: "好的，整理好了：". */
+const isRemark = (line: string) => !/[\t|]/.test(line) && (/[:：!！。~～?？]$/.test(line) || !/[A-Za-z,，]/.test(line))
 const WORD_HEAD = /^(word|words|name|term|english|英文|英语|单词|词汇|词组)$/i
 const PHONETIC_HEAD = /^(phonetic|phonetics|音标|英音|美音)$/i
 const NUMBER_HEAD = /^(序号|no\.?|#)$/i
@@ -89,8 +100,18 @@ const isHeadRow = (cells: string[]) => {
   return names.every(isHeadCell) && names.some((cell) => WORD_HEAD.test(cell)) && names.some((cell) => !WORD_HEAD.test(cell))
 }
 
+/** The lines without the remarks at both ends, which count for much when there are only a few words. */
+function withoutRemarks(lines: string[]): string[] {
+  let start = 0
+  let end = lines.length
+  while (start < 2 && start < end && isRemark(lines[start])) start++
+  while (lines.length - end < 2 && end > start && isRemark(lines[end - 1])) end--
+  return start < end ? lines.slice(start, end) : lines
+}
+
 /** The character between the columns, when most lines have one. */
-function findSeparator(lines: string[]): string {
+function findSeparator(allLines: string[]): string {
+  const lines = withoutRemarks(allLines)
   // The head tells the separator, also when the words have no meaning in Chinese.
   if (lines.length > 1) {
     const separator = ['\t', '|', ',', '，'].find((separator) => isHeadRow(toCells(lines[0], separator)))
@@ -151,10 +172,14 @@ function fromColumns(cells: string[], head: string[]): Found {
   }
 }
 
-function fromLine(raw: string): Found {
-  let line = clean(raw)
+/** The line without the bullet or the number before it. */
+const withoutMark = (line: string) =>
+  clean(line)
     .replace(/^[-*•·]\s+/, '')
     .replace(/^\(?\d+[.、)]\s*/, '')
+
+function fromLine(raw: string): Found {
+  let line = withoutMark(raw)
   let phone = ''
   const phonetic = line.match(PHONETIC)
   if (phonetic) {
@@ -196,6 +221,32 @@ function fromLine(raw: string): Found {
   }
 }
 
+/** "/əˈbændən/" or "英 [ə'bændən] 美 [ə'bændən]" on a line of its own. */
+function toPhoneLine(line: string): string | undefined {
+  const [first] = line.match(/\/[^/]+\/|\[[^\]]+\]/) ?? []
+  if (!first || !isPhonetic(first)) return undefined
+  const rest = line.replace(/\/[^/]+\/|\[[^\]]+\]/g, '').replace(/英式?|美式?|音标|发音|\b(?:uk|us|bre|name)\b|[\s:：;；,，.|]/gi, '')
+  return rest ? undefined : toPhone(first)
+}
+
+type LineKind = 'word' | 'pos' | 'meaning' | 'phone' | 'other'
+
+/** What a line says when a word and its meaning can stand on lines of their own. */
+function getLineKind(line: string): LineKind {
+  if (POS_LINE.test(line) || BARE_POS_LINE.test(line)) return 'pos'
+  if (toPhoneLine(line) !== undefined) return 'phone'
+  const { name, trans } = fromLine(line)
+  if (name) return trans || HAN.test(name) ? 'other' : 'word'
+  return trans && !/[:：!！?？]$/.test(line) ? 'meaning' : 'other'
+}
+
+/** Whether most words have their meaning on the line below, as in "abandon", "放弃", "ability", "能力". */
+function isMeaningBelow(spoken: LineKind[]): boolean {
+  const wordCount = spoken.filter((kind) => kind === 'word').length
+  const withMeaning = spoken.filter((kind, i) => kind === 'word' && (spoken[i + 1] === 'meaning' || spoken[i + 1] === 'pos')).length
+  return withMeaning > 0 && withMeaning >= wordCount / 2
+}
+
 /**
  * Reads words out of what users have: columns copied from Excel, a CSV file, the answer of an AI, or notes with a
  * word and its meaning on each line. A word that is repeated is kept once, with all of its meanings.
@@ -230,9 +281,46 @@ export function parseWordList(text: string): ParsedList {
       (_, column) => column > 0 && table.filter((cells) => !cells[column] || isPhonetic(cells[column])).length >= table.length * 0.8,
     )
 
+  const kinds = lines.map((line): LineKind => {
+    const text = withoutMark(line)
+    return !text || isWithCells(clean(line)) || HEAD.test(clean(line)) ? 'other' : getLineKind(text)
+  })
+  const spoken = kinds.filter((kind, i) => clean(lines[i]) && kind !== 'phone')
+  // "放弃", "abandon", "能力", "ability": the line below a word is about the next one.
+  const isMeaningAbove = (spoken[0] === 'meaning' || spoken[0] === 'pos') && spoken[spoken.length - 1] === 'word'
+  const hasMeaningBelow = isMeaningBelow(spoken)
+  // The word that the next lines can belong to, with what it meant before and what they have said about it so far.
+  let open: { row: ParsedRow; before: string; own: string } | undefined
+
+  /** Adds a line to the word above it. Returns false when it is not about that word. */
+  const addToWordAbove = (kind: LineKind, text: string): boolean => {
+    if (!open || isMeaningAbove || (kind !== 'pos' && kind !== 'phone' && kind !== 'meaning')) return false
+    const { row, before, own } = open
+    if (kind === 'phone') {
+      if (own) return false
+      row.phone = row.phone || (toPhoneLine(text) ?? '')
+      return true
+    }
+    // "v." on its own, with "放弃" below it.
+    const isUnfinished = /\.[\])）】]?$/.test(own) && POS_LINE.test(own) && !HAN.test(own)
+    if (own && !isUnfinished && !(kind === 'pos' && POS.test(own))) return false
+    if (kind === 'meaning' && !isUnfinished && !hasMeaningBelow) return false
+    open.own = !own ? text : isUnfinished ? `${own} ${text}` : `${own}；${text}`
+    row.trans = !before ? open.own : before.split('；').includes(open.own) ? before : `${before}；${open.own}`
+    return true
+  }
+
+  let lineIndex = -1
   for (const raw of lines) {
+    lineIndex++
     const line = clean(raw)
     if (!line) continue
+    const kind = kinds[lineIndex]
+    if (addToWordAbove(kind, withoutMark(line))) {
+      isFirst = false
+      continue
+    }
+    open = undefined
     if (HEAD.test(line) && !(separator && line.includes(separator))) {
       title = line.replace(/^#+\s*/, '')
       titles.push(title)
@@ -253,17 +341,26 @@ export function parseWordList(text: string): ParsedList {
     }
     isFirst = false
     if (line === head) continue
+    // "v. 放弃" without a word above it. "a. apple" is a list with letters.
+    const isLoneMeaning = kind === 'pos' && HAN.test(line) && !/[A-Za-z]{3}/.test(line.replace(POS_LINE, ''))
     // Only words, with commas between them.
     const parts = !cells && !HAN.test(line) && /[,，;；]/.test(line) ? line.split(/[,，;；]/).filter((part) => clean(part)) : [line]
     for (const part of parts) {
       const isUnderHead = cells && cells.length === headCells.length && headCells.some((cell) => WORD_HEAD.test(cell))
-      const found = !cells ? fromLine(part) : isUnderHead ? fromColumns(cells, headCells) : fromCells(cells)
+      const found = isLoneMeaning
+        ? { name: '', trans: line, phone: '' }
+        : !cells
+        ? fromLine(part)
+        : isUnderHead
+        ? fromColumns(cells, headCells)
+        : fromCells(cells)
       found.name = normalizeName(found.name)
       const key = found.name.toLowerCase()
       const first = key ? seen.get(key) : undefined
       if (first !== undefined) {
         merged++
         const { trans } = rows[first]
+        if (!cells && parts.length === 1) open = { row: rows[first], before: trans, own: found.trans }
         if (!trans) rows[first].trans = found.trans
         // "bank 银行" and "bank 河岸" are one word with two meanings.
         else if (found.trans && !trans.split('；').includes(found.trans)) rows[first].trans = `${trans}；${found.trans}`
@@ -271,6 +368,7 @@ export function parseWordList(text: string): ParsedList {
       }
       if (key) seen.set(key, rows.length)
       rows.push({ ...found, title, line: raw })
+      if (key && !cells && parts.length === 1) open = { row: rows[rows.length - 1], before: '', own: found.trans }
     }
   }
   return { rows, merged, titles, separator }

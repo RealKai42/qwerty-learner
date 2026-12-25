@@ -152,7 +152,7 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
         )}
       </div>
       <div className="flex flex-wrap items-center gap-3 pb-2 pt-3">
-        <button type="button" className={GHOST_BUTTON} onClick={() => navigate('/gallery', { state: nextPageState })}>
+        <button type="button" className={GHOST_BUTTON} onClick={() => navigate('/gallery', { state: { ...nextPageState, shelfOf: id } })}>
           {t('ownDict.toGallery')}
         </button>
         <span className="text-[13px] text-gray-500 dark:text-gray-400">{t('ownDict.savedAtOnce')}</span>
@@ -191,7 +191,7 @@ function NameField({ id, name }: { id: string; name: string }) {
         onChange={(event) => setText(event.target.value)}
         onBlur={save}
         onKeyDown={(event) => event.key === 'Enter' && !event.nativeEvent.isComposing && event.currentTarget.blur()}
-        className="h-9 w-full max-w-xs rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+        className="h-9 w-full max-w-xs text-ellipsis rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
       />
     </label>
   )
@@ -212,7 +212,7 @@ function DeleteDict({ id, name }: { id: string; name: string }) {
       await deleteCustomDict(id)
       // The practice needs a dictionary to go on with.
       if (currentDictId === id) openChapter({ dictId: 'cet4', ...(getSavedPlace('cet4') ?? { chapter: 0, progress: null }) })
-      navigate('/gallery', { state: nextPageState, replace: true })
+      navigate('/gallery', { state: { ...nextPageState, shelfOf: id }, replace: true })
     } catch {
       showNotice(t('ownDict.saveFailed'))
     }

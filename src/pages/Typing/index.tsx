@@ -127,6 +127,8 @@ const App: React.FC = () => {
     if (words !== undefined) {
       const savedProgress = getSavedProgress()
       const isFromOtherChapter = showChapter(isReviewMode ? 'review' : `${currentDictId}/${currentChapter}`)
+      // The words of the user can change in another tab. The results stay on show.
+      if (state.isFinished && !isFromOtherChapter && isCustomDictId(currentDictId)) return
       // The words of the same chapter can be set up again while the message is on show.
       setResumedIndex((old) => (isFromOtherChapter || old === savedProgress?.index ? savedProgress?.index : undefined))
       if (savedProgress) {

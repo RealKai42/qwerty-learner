@@ -214,7 +214,9 @@ test('a deleted dictionary is gone from the practice, and comes back with everyt
 
   await expect(page).toHaveURL(/\/gallery/)
   expect(await currentDict(page)).toBe('cet4')
-  await page.getByRole('radio', { name: '我的词库' }).click()
+  // The gallery opens where the dictionary can be put back.
+  await expect(page.getByRole('radio', { name: '我的词库' })).toBeChecked()
+  await expect(page.getByText('已删除的词库（1）')).toBeVisible()
   await expect(page.getByRole('button', { name: /^医学词汇/ })).toHaveCount(0)
   // Its mistakes still know their meaning.
   await page.goto('/error-book')
@@ -441,4 +443,48 @@ test('another word that looks alike is told apart in the first write, so that cl
   await expect(field(page, 'tank')).toBeVisible()
   expect(await page.evaluate(() => (window as unknown as { written: unknown[] }).written[0])).toEqual(['tank', true])
   expect(await rowOf(page, 'bank')).toMatchObject({ deleted: true })
+})
+
+test('a meaning that is corrected in a second tab changes on the word that is being typed, and the results stay', async ({
+  page,
+  context,
+}) => {
+  await choose(page)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type('edema', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('biopsy')
+  const other = await context.newPage()
+  await edit(other)
+  await meaning(other, 'biopsy').fill('活检')
+  await meaning(other, 'biopsy').blur()
+  await page.bringToFront()
+  await expect(page.getByText('活检', { exact: true })).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe('biopsy')
+  if (await page.getByText(/按任意键/).isVisible()) await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  for (const name of ['biopsy', 'suture']) {
+    await expect.poll(() => readWord(page)).toBe(name)
+    await page.keyboard.type(name, { delay: 40 })
+  }
+  const next = page.getByRole('button', { name: '下一章' })
+  await expect(next).toBeVisible()
+  await meaning(other, 'suture').fill('缝合')
+  await meaning(other, 'suture').blur()
+  await expect.poll(async () => (await rowOf(page, 'suture'))?.trans).toEqual(['缝合'])
+  await page.waitForTimeout(500)
+  await expect(next).toBeVisible()
+})
+
+test('in a narrow window a long name ends in an ellipsis', async ({ page }) => {
+  const name = '医学英语核心词汇与常见缩写第三版'.repeat(3).slice(0, 40)
+  await page.setViewportSize({ width: 640, height: 700 })
+  await writeDicts(page, { dicts: [dict({ name })], words: [] })
+  await page.goto(`/own-dict?id=${ID}`)
+  const title = page.getByRole('heading', { name })
+  await expect(title).toBeVisible()
+  await expect(title).toHaveCSS('text-overflow', 'ellipsis')
+  const box = await title.boundingBox()
+  expect((box?.x ?? 0) + (box?.width ?? 0)).toBeLessThanOrEqual(640)
+  await expect(page.getByRole('button', { name: '返回练习' })).toBeInViewport()
 })

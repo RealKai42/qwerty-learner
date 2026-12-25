@@ -57,6 +57,10 @@ async function toEntry(dict: ICustomDict): Promise<CustomDictEntry> {
   }
 }
 
+/** Written after a change that the copy for the pages does not show, such as one of a meaning, for the other tabs. */
+const CHANGE_KEY = 'customDictsChange'
+const tellOtherTabs = (dictId = '') => safeStorage.setItem(CHANGE_KEY, `${dictId} ${Date.now()}`)
+
 /** The words that a page may already have loaded are read again. */
 function refreshWords(dictId: string) {
   void mutate(CUSTOM_URL + dictId)
@@ -73,8 +77,10 @@ function tellPages(changedIds: string[]) {
 }
 
 // Another tab has changed something.
-window.addEventListener('storage', ({ key }) => {
-  if (key === INDEX_KEY || key === null) tellPages(readIndex().map(({ id }) => id))
+window.addEventListener('storage', ({ key, newValue }) => {
+  const [changedId] = key === CHANGE_KEY ? newValue?.split(' ') ?? [] : []
+  if (changedId) refreshWords(changedId)
+  else if (key === INDEX_KEY || key === CHANGE_KEY || key === null) tellPages(readIndex().map(({ id }) => id))
 })
 
 /** The copy that the pages read, and the words that a page may already have loaded. */
@@ -110,8 +116,15 @@ export const refreshIndex = (dictIds?: string[]): Promise<void> =>
   })
 
 /** After a change that is saved. It must not look like a failure, or the user would make the change again. */
-const showChange = (dictIds?: string[]) =>
-  refreshIndex(dictIds).catch((error) => console.error('The dictionaries are saved, but the list could not be read:', error))
+async function showChange(dictIds?: string[]) {
+  const before = safeStorage.getItem(INDEX_KEY)
+  try {
+    await refreshIndex(dictIds)
+  } catch (error) {
+    console.error('The dictionaries are saved, but the list could not be read:', error)
+  }
+  if (safeStorage.getItem(INDEX_KEY) === before) tellOtherTabs()
+}
 
 /** The words as a chapter shows them. */
 export async function readCustomWords(dictId: string, isAll = false): Promise<Word[]> {
@@ -202,6 +215,7 @@ export async function updateCustomWord(id: string, change: Partial<Pick<ICustomW
   if (!dictId) return
   // The chapters keep their lengths, so the copy for the pages stays as it is.
   refreshWords(dictId)
+  tellOtherTabs(dictId)
   notifyCustomDicts()
 }
 
