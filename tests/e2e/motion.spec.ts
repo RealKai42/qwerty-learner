@@ -127,6 +127,34 @@ test('the word list loads a sound when the pointer comes, and plays it on a clic
   await expect.poll(readPlays).toEqual(['explosive', 'numerous'])
 })
 
+// On a slow computer, the click after the pointer can come before React has rendered the word with its sound.
+test('the word list plays a word that is clicked in the moment its sound begins to load', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  const word = page.getByRole('dialog').getByText('explosive')
+  await expect(word).toBeVisible()
+  await word.evaluate((element) => {
+    const originalLoad = HTMLMediaElement.prototype.load
+    let hasClicked = false
+    HTMLMediaElement.prototype.load = function load(this: HTMLMediaElement) {
+      originalLoad.call(this)
+      if (hasClicked || !this.src.includes('explosive')) return
+      hasClicked = true
+      // After this long, React lets the browser handle the click before it renders again.
+      const end = performance.now() + 30
+      while (performance.now() < end);
+      queueMicrotask(() => (element as HTMLElement).click())
+    }
+  })
+  await word.hover()
+  const readPlays = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays)
+  await expect.poll(readPlays).toEqual(['explosive'])
+  // Once is enough.
+  await page.waitForTimeout(500)
+  expect(await readPlays()).toEqual(['explosive'])
+})
+
 test('every mistake shakes the word, and the shake is over before the word is cleared', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByText('按任意键开始')).toBeVisible()
