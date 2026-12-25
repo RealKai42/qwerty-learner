@@ -173,6 +173,7 @@ type WordResult = {
   letterMistake: LetterMistakes
   isPeeked?: boolean
   dictation?: WordDictationType
+  firstKeyTime?: number
 }
 
 /**
@@ -188,7 +189,7 @@ export function useCreateWordRecord() {
   const wordBookPractice = useAtomValue(wordBookPracticeAtom)
 
   return useCallback(
-    ({ word, wrongCount, letterTimeArray, letterMistake, isPeeked = false, dictation }: WordResult): WordRecord => {
+    ({ word, wrongCount, letterTimeArray, letterMistake, isPeeked = false, dictation, firstKeyTime }: WordResult): WordRecord => {
       const timing = []
       for (let i = 1; i < letterTimeArray.length; i++) {
         const diff = letterTimeArray[i] - letterTimeArray[i - 1]
@@ -208,6 +209,7 @@ export function useCreateWordRecord() {
       )
       if (isPeeked) wordRecord.isPeeked = true
       if (dictation) wordRecord.dictation = dictation
+      if (firstKeyTime !== undefined) wordRecord.firstKeyTime = firstKeyTime
       return wordRecord
     },
     [currentChapter, dictID, isMissedPractice, isRevision, wordBookPractice.words],

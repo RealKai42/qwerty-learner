@@ -74,6 +74,8 @@ export type Stats = {
   rhythms: Map<string, { sums: number[]; count: number; isPrivate: boolean }>
   /** The letters of the finished words. The records do not tell which ones were typed again after a mistake. */
   letterCount: number
+  /** Whether some words were typed from memory. The keys and fingers leave them out. */
+  hasDictation: boolean
   /** The time of the finished chapters. */
   seconds: number
   /** The sentences of the dictionaries and of the articles. */
@@ -93,6 +95,7 @@ const createStats = (): Stats => ({
   mixUps: new Map(),
   rhythms: new Map(),
   letterCount: 0,
+  hasDictation: false,
   seconds: 0,
   texts: undefined as unknown as TextStats,
 })
@@ -131,12 +134,15 @@ const isLetter = (letter: string | undefined): letter is string =>
 /** Dictionaries and texts of the user can hold names and more that are nobody else's business. Neither may be shared. */
 const isPrivateDict = (dict: string) => isCustomDictId(dict) || !idDictionaryMap[dict]
 
-function addKeys(stats: Stats, { word, timing, mistakes }: Pick<IWordRecord, 'word' | 'timing' | 'mistakes'>, isPrivate: boolean) {
+type TypedKeys = Pick<IWordRecord, 'word' | 'timing' | 'mistakes' | 'dictation'>
+
+function addKeys(stats: Stats, { word, timing, mistakes, dictation }: TypedKeys, isPrivate: boolean) {
   const letters = word.toLowerCase()
   // A skipped word has fewer times than letters. Romaji can be typed in another spelling than the recorded one.
   const isComplete = timing.length === letters.length - 1
 
-  for (let i = 0; i < letters.length; i++) {
+  // In a dictation, a wrong letter can be a gap in the memory, and a slow one the time to remember. Neither is about the fingers.
+  for (let i = 0; i < letters.length && !dictation; i++) {
     const letter = letters[i]
     if (!isLetter(letter)) continue
 
@@ -227,6 +233,7 @@ class WordCollector {
     stats.hours[getWeekday(day)][time.getHours()] += word.length
     // The times and mistakes belong to the letters that were typed, so to the spelling in the record.
     addKeys(stats, record, isPrivateDict(dict))
+    if (record.dictation) stats.hasDictation = true
     // A skipped word has fewer times than letters.
     const letterCount = record.word.toLowerCase().length
     stats.letterCount += record.timing.length === letterCount - 1 ? letterCount : record.timing.length
