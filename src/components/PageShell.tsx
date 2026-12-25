@@ -1,6 +1,7 @@
 import Header from './Header'
 import Layout from './Layout'
 import { LoadingUI } from './Loading'
+import PageContent from './PageContent'
 import PageErrorBoundary from './PageErrorBoundary'
 import PracticeSidebar from './PracticeSidebar'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
@@ -47,7 +48,9 @@ export default function PageShellRoute() {
     <PageShell>
       <PageErrorBoundary isInShell>
         <Suspense fallback={<PageLoadingWithEscape />}>
-          <Outlet />
+          <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center">
+            <Outlet />
+          </PageContent>
         </Suspense>
       </PageErrorBoundary>
     </PageShell>

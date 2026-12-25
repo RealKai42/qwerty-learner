@@ -1,12 +1,13 @@
 import Tooltip from '@/components/Tooltip'
 import { useWordSource } from '@/components/WordBookButton'
+import { useFadeOnChange } from '@/components/ui/motion'
 import { ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { fontSizeConfigAtom, isTextSelectableAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample } from '@/typings'
 import { examplesFetcher, getExampleUrl } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
-import { memo, useLayoutEffect, useRef } from 'react'
+import { memo, useLayoutEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import useSWR from 'swr'
 import IconEyeOff from '~icons/tabler/eye-off'
@@ -34,7 +35,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
   const example = exampleUrl ? examples?.[word.name] : undefined
 
   // A low window, a large font or a long translation can leave no room for the sentence. It then stays out, before it covers what is below.
-  const containerRef = useRef<HTMLDivElement>(null)
+  const containerRef = useFadeOnChange<HTMLDivElement>(word)
   useLayoutEffect(() => {
     const fit = () => {
       const container = containerRef.current
@@ -53,7 +54,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
       observer.disconnect()
       window.removeEventListener('resize', fit)
     }
-  }, [word, example, showTrans, translateFont])
+  }, [containerRef, word, example, showTrans, translateFont])
 
   // The place is kept while the examples load, and for the words of a mixed list, so that the word does not move.
   const hasExamples = exampleUrl || words.some((item) => getExampleUrl((item as Partial<PracticeWord>).dict ?? ''))

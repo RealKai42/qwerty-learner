@@ -13,6 +13,7 @@ import { showChapter } from './shownChapter'
 import { TypingStateActionType, initialState, typingReducer } from './store'
 import TypingProvider from './store/TypingProvider'
 import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
+import PageContent from '@/components/PageContent'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
@@ -215,7 +216,7 @@ const App: React.FC = () => {
         <PracticeHeader isLoading={isLoading} getState={getState} resumedIndex={resumedIndex} />
         <div className="relative flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
           {sidebar}
-          <div className="relative flex w-full flex-1 flex-col items-center">
+          <PageContent className="relative flex w-full flex-1 flex-col items-center" isReady={isAllKnown || !isLoading || !!error}>
             <div className="flex w-full flex-grow items-center justify-center">
               {isAllKnown ? (
                 <AllKnown key={currentChapter} total={chapterWords.length} />
@@ -239,7 +240,7 @@ const App: React.FC = () => {
               )}
             </div>
             {!state.isFinished && <Speed />}
-          </div>
+          </PageContent>
         </div>
       </Layout>
     </TypingProvider>
