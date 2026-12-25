@@ -1,8 +1,8 @@
 import { markShown } from '../../shownWords'
-import { TypingContext, TypingDispatchContext, TypingStateActionType } from '../../store'
+import { CurrentWordContext, TypingContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import SkippedNote from '../SkippedNote'
 import WordRow, { getWrittenWord } from './WordRow'
-import { useOftenWrong } from './useOftenWrong'
+import { useLoadPastRecords, useOftenWrong } from './useOftenWrong'
 import Drawer from '@/components/Drawer'
 import { SidebarButton } from '@/components/PracticeSidebar'
 import { ICON_BUTTON } from '@/components/ui/styles'
@@ -32,6 +32,9 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const focusRef = useRef<HTMLElement>(null)
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const { words, practiceId } = useContext(CurrentWordContext)!
+  useLoadPastRecords(words, practiceId)
 
   const [isOpen, setIsOpen] = useState(false)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
@@ -96,7 +99,7 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
 
   // In dictation, the list must not give away the words that are still to come.
   const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
-  const oftenWrong = useOftenWrong(state.chapterData, language)
+  const oftenWrong = useOftenWrong(state.chapterData, state.practiceId, language)
 
   const isPracticed = (index: number) => index !== currentIndex && userInputLogs[index]?.correctCount > 0
   const wrongCount = userInputLogs.filter((log) => log.wrongCount > 0).length
