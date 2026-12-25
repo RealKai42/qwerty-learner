@@ -5,6 +5,7 @@ import { ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { fontSizeConfigAtom, isTextSelectableAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample } from '@/typings'
+import { splitAtWord } from '@/utils/exampleWord'
 import { examplesFetcher, getExampleUrl } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
 import { memo, useLayoutEffect } from 'react'
@@ -93,12 +94,12 @@ function Sentence({ example, word, isWordHidden }: { example: WordExample; word:
   const form = example.form ?? word.toLowerCase()
   return (
     <>
-      {example.en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).map((part, index) => {
-        if (part.toLowerCase() !== form) return part
+      {splitAtWord(example.en, form).map(({ text, isWord }, index) => {
+        if (!isWord) return text
         if (isWordHidden) return <span key={index} className="mx-0.5 inline-block w-[4em] border-b border-current" />
         return (
           <strong key={index} className="font-semibold text-gray-900 dark:text-white">
-            {part}
+            {text}
           </strong>
         )
       })}
