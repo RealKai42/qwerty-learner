@@ -2,7 +2,7 @@
 .port {
   --wait: #75757f;
   --soft: #6b6b75;
-  --mid: #3a3a3f;
+  --ground: #eef0f4;
   --ink: #191919;
   --rule: #d0d0d6;
   --brand: #4f46e5;
@@ -18,7 +18,7 @@
 :global(.dark) .port {
   --wait: #8d8d97;
   --soft: #9b9ba4;
-  --mid: #d0d0d6;
+  --ground: #34343b;
   --ink: #ececef;
   --rule: #55555e;
   --brand: #a5b4fc;
@@ -57,7 +57,18 @@
 .far {
   opacity: 0.2;
 }
-.gone {
+/* A typed sentence stays readable, unlike one that is still to come. It can be from before a refresh. */
+.past {
+  opacity: 0.8;
+}
+.past.far {
+  opacity: 0.5;
+}
+.past .character {
+  color: var(--right);
+}
+.gone,
+.past.gone {
   opacity: 0;
   visibility: hidden;
 }
@@ -147,18 +158,30 @@
 .character {
   color: var(--wait);
 }
+.now .current {
+  z-index: 0;
+}
+/* The ground of the word in hand. It takes no room, so nothing moves. */
+.now .current::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0.1em -5px;
+  border-radius: 6px;
+  background: var(--ground);
+}
 .now .current .character {
-  color: var(--mid);
+  color: var(--ink);
 }
 .finished .character {
-  color: var(--ink);
-  transition: color 0.35s;
+  /* What is typed stays green: the way behind the user. */
+  color: var(--right);
 }
 .now .current .right {
   color: var(--right);
 }
 .finished .target {
-  color: var(--brand);
+  font-weight: 700;
 }
 .port .wrong,
 .now .current .wrong {

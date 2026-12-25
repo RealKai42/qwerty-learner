@@ -448,6 +448,25 @@ test.describe('the library', () => {
     }
   })
 
+  test('what is typed stays green, also after a look at the list', async ({ page }) => {
+    await open(page)
+    await openArticle(page)
+    const sentences = readText('fox')
+    const colorOf = (sentence: string) =>
+      page
+        .getByTestId('sentence')
+        .filter({ hasText: sentence })
+        .locator('[data-word] span')
+        .evaluateAll((letters) => Array.from(new Set(letters.map((letter) => window.getComputedStyle(letter).color))))
+    await type(page, sentences.slice(0, 1))
+    await expect.poll(() => colorOf(sentences[0])).toEqual(['rgb(21, 128, 61)'])
+    await backToList(page)
+    await page.keyboard.press('Enter')
+    await expect(text(page)).toHaveText(sentences[1])
+    await expect.poll(() => colorOf(sentences[0])).toEqual(['rgb(21, 128, 61)'])
+    expect(await colorOf(sentences[2])).not.toContain('rgb(21, 128, 61)')
+  })
+
   test('the next article is of the chosen kind', async ({ page }) => {
     await open(page)
     await kind(page, '诗').click()

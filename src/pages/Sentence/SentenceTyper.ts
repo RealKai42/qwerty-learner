@@ -209,6 +209,21 @@ export class SentenceTyper {
     return { line: this.line, correctCount, wrongCount, time: Math.round(time) }
   }
 
+  /** How much of the current sentence is typed, from 0 to 1. */
+  get lineShare(): number {
+    const { line } = this
+    let typed = 0
+    let total = 0
+    let first = this.current
+    while (this.words[first - 1]?.line === line) first--
+    for (let index = first; this.words[index]?.line === line; index++) {
+      const { characters, position, isFinished } = this.words[index]
+      total += characters.length
+      typed += isFinished ? characters.length : position
+    }
+    return this.isLineTyped ? 1 : typed / total
+  }
+
   /** The letters of a word without the punctuation around it. */
   static coreOf({ characters, start, end }: TyperWord): string {
     return characters.slice(start, end).join('')
