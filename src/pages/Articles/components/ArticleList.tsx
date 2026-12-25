@@ -274,7 +274,8 @@ function List({ texts, progress, isEnglish, onOpen }: ListProps) {
         <button
           type="button"
           data-row
-          className={ROW}
+          // Without the menu, the text ends where the line under it does.
+          className={`${ROW} ${library ? '-mr-2' : ''}`}
           onClick={(e) => {
             leftFrom = { id, top: e.currentTarget.getBoundingClientRect().top }
             open(id)
