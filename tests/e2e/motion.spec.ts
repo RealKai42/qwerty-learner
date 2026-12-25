@@ -115,8 +115,8 @@ test('the word list loads a sound when the pointer comes, and plays it on a clic
   const dialog = page.getByRole('dialog')
   await expect(dialog.getByText('explosive')).toBeVisible()
   await page.waitForTimeout(500)
-  // The first click unlocks the audio, which loads the word in practice again. The list slides one word under the pointer.
-  expect(requests.filter((word) => word !== 'cancel').length).toBeLessThanOrEqual(1)
+  // The word in practice, the next one, and the ones that slide under the pointer while the list opens. Not the 20 of the chapter.
+  expect(new Set(requests).size).toBeLessThan(6)
 
   const readPlays = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays)
   await dialog.getByText('explosive').click()

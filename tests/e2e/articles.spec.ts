@@ -410,8 +410,11 @@ test('an article is read word by word when the user has chosen that for the sent
   await page.addInitScript(() => localStorage.setItem('sentenceConfig', JSON.stringify({ readBy: 'word' })))
   await open(page)
   await openArticle(page)
-  await page.keyboard.type('One hot', { delay: 60 })
   const readPlayed = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+  await page.keyboard.type('One', { delay: 60 })
+  // A word whose sound comes too late gives way to the next one.
+  await expect.poll(readPlayed).toEqual(['one'])
+  await page.keyboard.type(' hot', { delay: 60 })
   await expect.poll(readPlayed).toEqual(['one', 'hot'])
   await button(page, '文章设置').click()
   await expect(page.getByRole('radio', { name: '逐词' })).toBeChecked()

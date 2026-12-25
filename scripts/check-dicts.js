@@ -32,6 +32,32 @@ const checkContent = (position, { id, languageCategory }, { name, trans, usphone
   if (texts.some(hasRepeat)) errors.push(`${position} has a meaning twice in a row`)
 }
 
+/** These words are known to need another spelling. The check is for new ones. */
+const UNTYPEABLE = {
+  Geophysics1988: [
+    '20° discontinuity',
+    'τfunction',
+    'τmethod',
+    'γ-ray logging',
+    'γ-γ logging',
+    'scattered γ-ray logging',
+    'selective γ-γ logging',
+    'neutron-γ logging',
+    'γ spectrometer',
+    'α-track etch survey',
+    'γ-neutron method',
+  ],
+  'medical-english': ['cystathionine β-synthase'],
+  NewGenerationCollegeGerman1: ['nicht nur – sondern auch'],
+  NewGenerationCollegeGerman2: ['der Zugang, -\u0308 e'],
+}
+/** Practice stops at a character that no key gives. Letters with an accent are on the keyboards of their languages. The app replaces "…". */
+const hasKey = (character) => /^[ -~ß…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
+const checkKeys = (position, { id }, { name }) => {
+  const missing = [...name].filter((character) => !hasKey(character))
+  if (missing.length > 0 && !UNTYPEABLE[id]?.includes(name)) errors.push(`${position} cannot be typed: ${name} has ${missing.join(' ')}`)
+}
+
 const urlById = new Map()
 const namesById = new Map()
 const spellingsById = new Map()
@@ -64,7 +90,10 @@ entries.forEach((entry) => {
   words.forEach((word, index) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
-    else checkContent(position, entry, word)
+    else {
+      checkContent(position, entry, word)
+      checkKeys(position, entry, word)
+    }
     // The practice page shows these as they are, so a definition must not end up here.
     if (/[\u4e00-\u9fff]/.test(`${word?.usphone ?? ''}${word?.ukphone ?? ''}`)) errors.push(`${position} has Chinese text as its phonetic`)
   })
