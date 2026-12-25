@@ -291,7 +291,7 @@ const ResultScreen = () => {
               <IconX className="h-5 w-5" />
             </button>
 
-            <h2 className="px-10 text-center text-[22px] leading-8">
+            <h2 className="px-10 text-center text-[22px] leading-8 [text-wrap:balance]">
               {getDictionaryName(currentDictInfo)}{' '}
               {isReviewMode ? t('header.reviewMode') : !isDailyReview && getChapterName(currentDictInfo, currentChapter)}
             </h2>
