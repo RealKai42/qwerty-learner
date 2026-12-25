@@ -84,8 +84,13 @@ function writeIndex(entries: CustomDictEntry[], changedIds: string[]) {
 }
 
 /** One tab at a time, or a tab that has read the database before a change could write its copy after it. */
-const oneAtATime = (run: () => Promise<void>): Promise<void> =>
-  navigator.locks ? navigator.locks.request('qwerty-custom-dict-index', run) : run()
+async function oneAtATime(run: () => Promise<void>): Promise<void> {
+  if (!navigator.locks) return run()
+  // Firefox reports a failure inside the lock as one that nobody has caught, so it leaves the lock another way.
+  let failure: { error: unknown } | undefined
+  await navigator.locks.request('qwerty-custom-dict-index', () => run().catch((error) => void (failure = { error })))
+  if (failure) throw failure.error
+}
 
 /**
  * Writes the copy that the pages read from what the database has: all of it when the site opens and after a merge,
