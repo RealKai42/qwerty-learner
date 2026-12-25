@@ -367,6 +367,10 @@ const CJK = /[\u2e80-\u9fff\uff00-\uffef]/
 /** Stands sideways when the text goes down. */
 const VERTICAL: Record<string, string> = { '《': '︽', '》': '︾', '“': '﹁', '”': '﹂', '（': '︵', '）': '︶', '…': '︙' }
 
+const CLOSING = '》”）…，。：；、！？·'
+/** From one letter of a Chinese title down to the next, as a part of its size. */
+const LINE = 1.2
+
 /** The title on the back of a book: Chinese from top to bottom, and other text turned to the side. */
 function layoutBookTitle(name: string, width: number, height: number, color: string, measure: Measure): Op[] {
   const [top, bottom] = [16, 15]
@@ -378,14 +382,23 @@ function layoutBookTitle(name: string, width: number, height: number, color: str
     return [{ type: 'group', x: width / 2, y: top - height, angle: Math.PI / 2, ops: [label(shown, 0, font.size * 0.35, font, color)] }]
   }
   const letters = Array.from(name).filter((letter) => letter !== ' ')
-  const size = Math.max(7, Math.min(15, width * 0.52, room / letters.length / 1.2))
-  const count = Math.floor(room / (size * 1.2) + 0.01)
+  // The two columns are of about the same length, and the second one does not start with a mark that ends something.
+  const middle = Math.ceil(letters.length / 2)
+  const half = CLOSING.includes(letters[middle]) ? middle + 1 : middle
+  const oneColumn = Math.min(15, width * 0.52, room / letters.length / LINE)
+  const twoColumns = Math.min(11, width * 0.42, room / half / LINE)
+  // A long title is easier to read in two columns than in tiny letters. Chinese ones go from right to left.
+  const columns = oneColumn < 9.5 && twoColumns > oneColumn ? 2 : 1
+  const size = Math.max(8, columns === 2 ? twoColumns : oneColumn)
+  const inColumn = Math.floor(room / (size * LINE) + 0.01)
+  const count = inColumn * columns
   const shown = letters.length > count ? [...letters.slice(0, count - 1), '…'] : letters
+  const perColumn = columns === 2 ? Math.min(half, inColumn) : shown.length
   return shown.map((letter, index) =>
     label(
       VERTICAL[letter] ?? letter,
-      width / 2,
-      top - height + (index + 0.88) * size * 1.2,
+      width / 2 + (columns === 2 ? (index < perColumn ? 0.54 : -0.54) * size : 0),
+      top - height + ((index < perColumn ? index : index - perColumn) + 0.88) * size * LINE,
       { family: 'name', size, weight: 500 },
       color,
       'center',
@@ -409,7 +422,7 @@ function layoutBooks({ books }: BooksPoster, measure: Measure): Op[] {
       const [cover, ink] = BOOK_COLORS[(index + row * 3) % BOOK_COLORS.length]
       const letters = CJK.test(name) ? Array.from(name).length : 0
       const wanted = room * (0.68 + ((lineCount * 7 + index * 5) % 9) / 28)
-      const height = Math.min(room, Math.max(wanted, letters * Math.min(15, width * 0.52) * 1.2 + 33))
+      const height = Math.min(room, Math.max(wanted, letters * Math.min(15, width * 0.52) * LINE + 33))
       // The last one leans on the others, if there is room for it.
       const angle = 0.13
       const isLeaning = shown.length > 3 && index === shown.length - 1 && x + height * angle + width < CARD_WIDTH - 14

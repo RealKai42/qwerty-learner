@@ -49,7 +49,7 @@ function getDotsPoster(kind: 'words' | 'sentences', stages: DotsPoster['stages']
   if (stages.length === 0) return undefined
   const remembered = stages.filter((stage) => stage > 0).length
   const value = formatNumber(stages.length)
-  const unit = t(`analysis.share.${kind}.unit`)
+  const unit = t(`analysis.share.${kind}.unit`, { count: stages.length })
   const note =
     remembered > 0 ? t(`analysis.share.${kind}.remembered`, { total: formatNumber(remembered) }) : t(`analysis.share.${kind}.note`)
   return { kind, topic: t(`analysis.share.names.${kind}`), summary: join(value, unit, note), value, unit, note, stages }
@@ -73,7 +73,7 @@ function getDaysPoster({ days }: Stats, today: number, t: TFunction): DaysPoster
     }
   })
   const value = formatNumber(days.size)
-  const unit = t('analysis.share.days.unit')
+  const unit = t('analysis.share.days.unit', { count: days.size })
   const note = t('analysis.share.days.note', { date: formatDay(first, today) })
   return { kind: 'days', topic: t('analysis.share.names.days'), summary: join(value, unit, note), value, unit, note, months }
 }
@@ -87,11 +87,13 @@ function getHoursPoster(stats: Stats, t: TFunction, isEnglish: boolean): HoursPo
   if (stats.days.size < MIN_HABIT_DAYS) return undefined
   const { start, end, share } = getUsualHours(stats)
   if (share < MIN_HOURS_SHARE) return undefined
+  // From 10 to 1 needs another part of the day for its end.
+  const endPart = start < 12 && end > 12 ? t(`analysis.share.hours.parts.${getPartOfDay(end)}`) : ''
   const title = t('analysis.share.hours.title', {
     returnObjects: true,
     part: t(`analysis.share.hours.parts.${getPartOfDay(start)}`),
     start: isEnglish ? start : toClock(start),
-    end: isEnglish ? end : toClock(end),
+    end: isEnglish ? end : `${endPart} ${toClock(end)}`,
   }) as string[]
   const note = t('analysis.share.hours.note', { share: formatPercent(share) })
   const counts = Array.from({ length: 24 }, (_, hour) => stats.hours.reduce((sum, day) => sum + day[hour], 0))
@@ -129,7 +131,7 @@ function getDictPoster(stats: Stats, dictId: string | undefined, t: TFunction): 
   const dictionary = idDictionaryMap[id]
   const total = dictionary.chapterCount
   const name = getDictionaryName(dictionary)
-  const status = isFinished(id) ? t('analysis.share.dict.finished') : t('analysis.share.dict.done', { done: chapters.size })
+  const status = isFinished(id) ? t('analysis.share.dict.finished') : t('analysis.share.dict.done', { count: chapters.size })
   const note = t(isFinished(id) ? 'analysis.share.dict.all' : 'analysis.share.dict.of', { total })
   const levels = Array.from({ length: total }, (_, chapter) => {
     const share = chapters.get(chapter)
@@ -157,7 +159,7 @@ function getMixPoster(stats: Stats, t: TFunction): MixPoster | undefined {
 }
 
 function getPausesPoster(stats: Stats, t: TFunction): PausesPoster | undefined {
-  const rhythms = getHesitantWords(stats, MAX_PAUSE_WORDS)
+  const rhythms = getHesitantWords(stats, MAX_PAUSE_WORDS, { withPrivate: false })
   if (rhythms.length < MIN_PAUSE_WORDS) return undefined
   const words = rhythms.map(({ word, times, usual }) => {
     const parts = ['']

@@ -377,17 +377,20 @@
       },
       "fingers": "Keyboard",
       "words": {
-        "unit": "words",
+        "unit_one": "word",
+        "unit_other": "words",
         "note": "Every dot is a word",
         "remembered": "{{total}} of them shine: right again on a later day"
       },
       "sentences": {
-        "unit": "sentences",
+        "unit_one": "sentence",
+        "unit_other": "sentences",
         "note": "Every dot is a sentence",
         "remembered": "{{total}} of them shine: typed again from memory"
       },
       "days": {
-        "unit": "days",
+        "unit_one": "day",
+        "unit_other": "days",
         "note": "Of practice since {{date}}",
         "month": "{{name}}"
       },
@@ -407,7 +410,8 @@
         "note": "Faster at typing words than when I began"
       },
       "dict": {
-        "done": "{{done}} chapters done",
+        "done_one": "{{count}} chapter done",
+        "done_other": "{{count}} chapters done",
         "of": "of {{total}}",
         "finished": "Finished",
         "all": "All {{total}} chapters"
