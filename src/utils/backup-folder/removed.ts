@@ -1,9 +1,11 @@
 import { safeStorage } from '@/utils/safeStorage'
+import type { Table } from 'dexie'
 
 /**
  * The file in the folder is never replaced by one with fewer records, because records do not get fewer by themselves.
- * The few places where the user takes records away say here how many are left afterwards, and only down to that
- * number the file may shrink. What was added before the user took something away gives no room for a loss later.
+ * Words and chapters get rising ids, so only the ones up to the last id in the file are counted: new practice does
+ * not make up for a loss. The few places where the user takes records away say here how many are left afterwards,
+ * and only down to that number the file may shrink.
  */
 export const RECORD_KINDS = ['words', 'chapters', 'sentences', 'articles'] as const
 export type RecordKind = (typeof RECORD_KINDS)[number]
@@ -13,6 +15,21 @@ const KEY = 'backupFolderRemoved'
 const META_KEY = 'backupFolder'
 
 export type RecordFloors = Partial<RecordCounts>
+/** The ids of the last word and the last chapter in the file. Only records up to them were there to be lost. */
+export type SavedEnds = { words?: number; chapters?: number }
+
+/** What the storage says about the file, for the places that take records away. */
+export function readSavedEnds(): SavedEnds {
+  try {
+    const { savedEnds } = JSON.parse(safeStorage.getItem(META_KEY) ?? '{}') ?? {}
+    return {
+      words: typeof savedEnds?.words === 'number' ? savedEnds.words : undefined,
+      chapters: typeof savedEnds?.chapters === 'number' ? savedEnds.chapters : undefined,
+    }
+  } catch {
+    return {}
+  }
+}
 
 export function readFloors(): RecordFloors {
   const floors: RecordFloors = {}
@@ -41,3 +58,7 @@ export function forgetFloors(saved?: RecordFloors) {
   if (Object.keys(floors).length === 0) safeStorage.removeItem(KEY)
   else safeStorage.setItem(KEY, JSON.stringify(floors))
 }
+
+/** How many of the records that the file has are still there. Without a file yet, all of them count. */
+export const countUpTo = (table: Table, end: number | undefined): Promise<number> =>
+  end === undefined ? table.count() : table.where(':id').belowOrEqual(end).count()

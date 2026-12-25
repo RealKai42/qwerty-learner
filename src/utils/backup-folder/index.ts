@@ -1,7 +1,7 @@
 import type { SaveRequest, SaveResponse } from './files'
 import { NOTE, NOTE_NAME, isBackupFileName } from './files'
-import type { RecordCounts } from './removed'
-import { RECORD_KINDS, forgetFloors, readFloors } from './removed'
+import type { RecordCounts, SavedEnds } from './removed'
+import { RECORD_KINDS, countUpTo, forgetFloors, readFloors } from './removed'
 import { readSettings } from '@/store/backupStateAtom'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
@@ -44,6 +44,8 @@ type Meta = {
   saved?: string
   /** How many records the file has. A browser with fewer of them has lost some, and must not replace the file. */
   savedCounts?: RecordCounts
+  /** The ids of the last word and the last chapter in it. */
+  savedEnds?: SavedEnds
   /** What the file had at its end after the last write, to know it again. */
   mark?: string
   failures?: number
@@ -171,16 +173,19 @@ function hash(text: string): string {
   return value.toString(36)
 }
 
+const toId = (value: unknown) => (typeof value === 'number' ? value : undefined)
+
 /**
  * A plain statement of what there is to save. The last word is in it as a whole, because it is written when the first
  * mistake is made and changed when the word is done.
  */
-async function describeRecords(): Promise<{ description: string; counts: RecordCounts; isEmpty: boolean }> {
-  const [words, lastWord, chapters, reviews, sentences, articles, texts, articlePlaces, savedWords, knownWords, places] = await Promise.all(
-    [
+async function describeRecords(): Promise<{ description: string; counts: RecordCounts; ends: SavedEnds; isEmpty: boolean }> {
+  const [words, lastWord, chapters, lastChapters, reviews, sentences, articles, texts, articlePlaces, savedWords, knownWords, places] =
+    await Promise.all([
       db.wordRecords.count(),
       db.wordRecords.toCollection().last(),
       db.chapterRecords.count(),
+      db.chapterRecords.toCollection().reverse().limit(1).primaryKeys(),
       db.reviewRecords.count(),
       sentenceDB.records.count().catch(() => 0),
       articleDB.records.count().catch(() => 0),
@@ -189,12 +194,12 @@ async function describeRecords(): Promise<{ description: string; counts: RecordC
       wordBookDB.words.count().catch(() => 0),
       knownWordsDB.words.count().catch(() => 0),
       readPlaces().catch(() => ({})),
-    ],
-  )
+    ])
   const changing = [lastWord, articlePlaces, places, readSettings()].map((value) => hash(JSON.stringify(value) ?? ''))
   return {
     description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ...changing].join(','),
     counts: { words, chapters, sentences, articles },
+    ends: { words: toId((lastWord as { id?: unknown } | undefined)?.id), chapters: toId(lastChapters[0]) },
     isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords === 0,
   }
 }
@@ -267,18 +272,24 @@ async function save() {
     if (!folder) return
     if ((await folder.queryPermission({ mode: 'readwrite' })) !== 'granted') return showMeta('paused')
 
-    const { description, counts, isEmpty } = await describeRecords()
+    const { description, counts, ends, isEmpty } = await describeRecords()
     if (meta.saved === description && !meta.failures) return showMeta('on')
     // A file without anything is of no use.
     if (isEmpty && meta.saved === undefined) return showMeta('on')
 
     // Records do not get fewer by themselves. Fewer of them than the file has, and fewer than the user has left when
     // taking some away, means that something went wrong here: the file from before stays, and a new one begins.
+    // Of the words and the chapters only the ones that the file has are counted, so that new practice can't hide a loss.
     const floors = readFloors()
-    const { savedCounts } = meta
+    const { savedCounts, savedEnds } = meta
+    const [oldWords, oldChapters] = await Promise.all([
+      countUpTo(db.wordRecords, savedEnds?.words),
+      countUpTo(db.chapterRecords, savedEnds?.chapters),
+    ])
+    const left: RecordCounts = { ...counts, words: oldWords, chapters: oldChapters }
     const isShrunk =
       savedCounts !== undefined &&
-      RECORD_KINDS.some((kind) => counts[kind] < (savedCounts[kind] ?? 0) && counts[kind] < (floors[kind] ?? Infinity))
+      RECORD_KINDS.some((kind) => left[kind] < (savedCounts[kind] ?? 0) && left[kind] < (floors[kind] ?? Infinity))
 
     setState({ isSaving: true })
     const start = Date.now()
@@ -297,7 +308,16 @@ async function save() {
     lastDuration = savedAt - start
     // Another tab may have chosen another folder meanwhile.
     if (readMeta()?.fileId === meta.fileId) {
-      writeMeta({ ...meta, fileId: saved.fileId, mark: saved.mark, savedAt, saved: description, savedCounts: counts, failures: 0 })
+      writeMeta({
+        ...meta,
+        fileId: saved.fileId,
+        mark: saved.mark,
+        savedAt,
+        saved: description,
+        savedCounts: counts,
+        savedEnds: ends,
+        failures: 0,
+      })
       forgetFloors(floors)
     }
     showMeta('on')

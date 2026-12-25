@@ -1,7 +1,7 @@
 import { db } from '.'
 import type { IChapterRecord, IReviewRecord, IWordRecord } from './record'
 import { getWordContent } from './record'
-import { noteRemaining } from '@/utils/backup-folder/removed'
+import { countUpTo, noteRemaining, readSavedEnds } from '@/utils/backup-folder/removed'
 import type { Table } from 'dexie'
 
 /** How many records are read or written at once. */
@@ -201,7 +201,8 @@ export async function mergeRecords(backup: BackupRecords, onProgress: (progress:
 export async function removeRecords(addedIds: MergedRecords['addedIds']) {
   const left = await db.transaction('rw', db.tables, async () => {
     for (const name of TABLE_NAMES) await db[name].bulkDelete(addedIds[name])
-    const [words, chapters] = await Promise.all([db.wordRecords.count(), db.chapterRecords.count()])
+    const ends = readSavedEnds()
+    const [words, chapters] = await Promise.all([countUpTo(db.wordRecords, ends.words), countUpTo(db.chapterRecords, ends.chapters)])
     return { words, chapters }
   })
   noteRemaining(left)

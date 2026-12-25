@@ -387,6 +387,29 @@ for (const [from, to] of [
   })
 }
 
+test('new practice does not hide records that were lost', async ({ page }) => {
+  await connected(page, 300)
+  const old = await readData(page)
+  // One record goes, and a chapter is practiced before the next write.
+  await page.evaluate(
+    (id) =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const transaction = open.result.transaction('wordRecords', 'readwrite')
+          transaction.objectStore('wordRecords').delete(id as number)
+          transaction.oncomplete = () => resolve()
+        }
+      }),
+    old.wordRecords[5].id,
+  )
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([300, 301])
+  // The new file goes on from there.
+  await finishChapter(page)
+  await expect.poll(() => sizesOf(page)).toEqual([300, 303])
+})
+
 test('a profile of the browser that went back to an earlier state does not overwrite the file', async ({ page }) => {
   await connected(page, 120)
   const oldMeta = await page.evaluate(() => localStorage.getItem('backupFolder'))

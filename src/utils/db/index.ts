@@ -8,7 +8,7 @@ import type { TypingState } from '@/pages/Typing/store/type'
 import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { WordDictationType } from '@/typings'
-import { noteRemaining } from '@/utils/backup-folder/removed'
+import { countUpTo, noteRemaining, readSavedEnds } from '@/utils/backup-folder/removed'
 import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import type { Table } from 'dexie'
 import Dexie from 'dexie'
@@ -102,7 +102,7 @@ export async function takeBackInterruptedWord(record: IWordRecord, draft: WordDr
     const left = await db.transaction('rw', db.wordRecords, async () => {
       const saved = ((await findSameRecords([record])) as SavedRecord[]).find(({ id }) => id !== ownId)
       if (saved) await db.wordRecords.delete(saved.id)
-      return saved ? db.wordRecords.count() : undefined
+      return saved ? countUpTo(db.wordRecords, readSavedEnds().words) : undefined
     })
     if (left !== undefined) noteRemaining({ words: left })
   } catch (error) {
@@ -248,7 +248,7 @@ export function useDeleteMistakes() {
           .filter((record) => record.wrongCount > 0 && record.dict === dict && getCurrentName(dict, record.word) === word)
           .toArray()) as SavedRecord[]
         await db.wordRecords.bulkDelete(records.map(({ id }) => id))
-        return { records, left: await db.wordRecords.count() }
+        return { records, left: await countUpTo(db.wordRecords, readSavedEnds().words) }
       })
       if (deleted.records.length > 0) noteRemaining({ words: deleted.left })
       return deleted.records
