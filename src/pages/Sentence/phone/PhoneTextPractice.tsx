@@ -103,7 +103,7 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
         {dots}
         <div className="-mr-3 flex h-11 items-center">
           <div role="status" className="flex min-w-0 flex-1 items-center text-[13px] leading-4 text-gray-500 dark:text-gray-400">
-            <span className={notice ? 'line-clamp-2 min-w-0' : 'truncate'}>{notice?.text ?? (hasTip ? t('phone.recallTip') : label)}</span>
+            <span className="line-clamp-2 min-w-0">{notice?.text ?? (hasTip ? t('phone.recallTip') : label)}</span>
             {notice?.actions.map(({ name, onClick }) => (
               <button
                 key={name}

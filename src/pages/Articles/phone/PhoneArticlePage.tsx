@@ -82,6 +82,10 @@ export default function PhoneArticlePage({ id }: { id: string }) {
           tab="articles"
           place={{ name, ...place }}
           onPlace={isTyping ? () => open('parts') : () => leave()}
+          onTab={() => {
+            settle()
+            leave()
+          }}
           action={
             isTyping &&
             !page.isExercise &&

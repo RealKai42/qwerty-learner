@@ -118,10 +118,28 @@ test('a refresh keeps the place and the mistakes, and the list goes on with the 
   await expect.poll(() => readLine(page)).toBe(LINES[1])
 })
 
+test('the tab of the articles leads from an article to the list', async ({ page }) => {
+  await open(page)
+  const tab = page.getByRole('navigation', { name: '练习内容' }).getByRole('button', { name: '文章' })
+  await row(page, '狐狸和葡萄').getByRole('button').tap()
+  await typeLine(page, LINES[0])
+  await touchKeys(page, 'it')
+  await tab.tap()
+  await expect(goOnCard(page)).toContainText('狐狸和葡萄')
+  await expect(goOnCard(page)).toContainText('第 2 / 2 句')
+
+  // Also without a list to go back to.
+  await page.goto('/articles?id=fox')
+  await expect.poll(() => readLine(page)).toBe(LINES[1])
+  await tab.tap()
+  await expect(library(page)).toBeVisible()
+})
+
 test('from the top again, once the user asks for it', async ({ page }) => {
   await open(page, '/articles?id=fox')
   await expect(currentLine(page)).toBeVisible()
   await place(page, /狐狸和葡萄/).tap()
+  await expect(sheet(page).getByRole('button', { name: '换一篇' })).toBeVisible()
   await expect(sheet(page).getByRole('button', { name: '从头打' })).toHaveCount(0)
   await page.goBack()
   await expect(sheet(page)).toHaveCount(0)

@@ -111,9 +111,11 @@ function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
             label={t(isText ? 'sentence.settings.readAloud' : 'pronunciation.toggleWord')}
             description={t('phone.muteTip')}
             checked={isText ? sentenceConfig.isReadAloud : pronunciation.isOpen}
-            onChange={(isOn) =>
-              isText ? setSentenceConfig((old) => ({ ...old, isReadAloud: isOn })) : setPronunciation((old) => ({ ...old, isOpen: isOn }))
-            }
+            onChange={(isOn) => {
+              // Off is off everywhere, because a voice on the next page would come as a surprise. On is only for this page.
+              if (isText || !isOn) setSentenceConfig((old) => ({ ...old, isReadAloud: isOn }))
+              if (!isText || !isOn) setPronunciation((old) => ({ ...old, isOpen: isOn }))
+            }}
           />
           <SettingSwitch
             label={t('phone.typingSounds')}

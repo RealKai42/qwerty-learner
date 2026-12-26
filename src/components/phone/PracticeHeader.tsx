@@ -22,18 +22,20 @@ type PracticeHeaderProps = {
   place: PracticePlace
   /** Without it, there is nothing to choose. */
   onPlace?: () => void
+  /** For a touch on the tab that is open. Usually the same as on the place. */
+  onTab?: () => void
   /** What the practice can do now. Its room is kept, so that the tabs stay where they are. */
   action?: ReactNode
   onMenu: () => void
 }
 
 /** Where the user is, the other things to practice, and the menu, on one line of every practice page. */
-export default function PracticeHeader({ tab, place, onPlace, action, onMenu }: PracticeHeaderProps) {
+export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, action, onMenu }: PracticeHeaderProps) {
   const { t } = useTranslation()
   return (
     <div className="flex h-12 items-center pl-2 pr-1">
       <Place {...place} onClick={onPlace} />
-      <PracticeTabs current={tab} onCurrent={onPlace} />
+      <PracticeTabs current={tab} onCurrent={onTab} />
       <div className="flex min-w-[2.875rem] shrink-0 justify-center">{action}</div>
       <button type="button" className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`} aria-label={t('phone.menu')} onClick={onMenu}>
         <IconMenu className="h-[22px] w-[22px]" />

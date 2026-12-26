@@ -267,15 +267,16 @@ test('words, sentences and articles are one step in the history, and each keeps 
   await typePhoneWord(page, 'cancel')
   const length = await page.evaluate(() => history.length)
   const tab = (name: string) => page.getByRole('navigation', { name: '练习内容' }).getByRole('button', { name, exact: true })
-  const placeOf = async (name: string) => JSON.stringify(await tab(name).boundingBox())
-  const places = await placeOf('文章')
+  const placeOf = async (name: string) => (await tab(name).boundingBox())?.x ?? 0
+  const place = await placeOf('文章')
 
   await tab('句子').tap()
   await typeLine(page, FIRST)
-  expect(await placeOf('文章')).toBe(places)
+  // The name of the open one is bold, which can be wider by a part of a pixel.
+  expect(Math.abs((await placeOf('文章')) - place)).toBeLessThan(1)
   await tab('文章').tap()
   await expect(page.getByRole('region', { name: '文章库' })).toBeVisible()
-  expect(await placeOf('文章')).toBe(places)
+  expect(Math.abs((await placeOf('文章')) - place)).toBeLessThan(1)
   await tab('句子').tap()
   await expect.poll(() => readLine(page)).toBe(SECOND)
   await tab('单词').tap()
@@ -310,6 +311,45 @@ test('the menu has what sentences need, and no dictation of words', async ({ pag
   await expect(menu.getByText('只看释义，把单词拼出来')).toHaveCount(0)
   await page.goBack()
   await expect(menu).toHaveCount(0)
+})
+
+test('the voice that is turned off with the words stays off with the sentences, and comes back on its own page', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await page.route('**/examples/cet4.*.json', (route) => route.fulfill({ json: BOOK }))
+  await page.goto('/')
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  const tab = (name: string) => page.getByRole('navigation', { name: '练习内容' }).getByRole('button', { name, exact: true })
+  const voice = page.getByRole('dialog').getByRole('switch', { name: /朗读/ })
+  const close = async () => {
+    await page.goBack()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+  }
+  await openMenu(page)
+  await voice.tap()
+  await expect(voice).not.toBeChecked()
+  await close()
+
+  await tab('句子').tap()
+  await expect.poll(() => readLine(page)).toBe(FIRST)
+  await openMenu(page)
+  await expect(voice).not.toBeChecked()
+  await voice.tap()
+  await expect(voice).toBeChecked()
+  await close()
+
+  await tab('单词').tap()
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await openMenu(page)
+  await expect(voice).not.toBeChecked()
+})
+
+test('the hint for a hidden word is whole on the narrowest phones', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 })
+  await open(page, { sentenceConfig: { hint: 'cloze' } })
+  const tip = page.getByText('想不起来，按住横线看一眼')
+  await expect(tip).toBeVisible()
+  expect(await tip.evaluate((tip) => tip.scrollHeight <= tip.clientHeight && tip.scrollWidth <= tip.clientWidth)).toBe(true)
 })
 
 test('a dictionary without sentences says so, and leads to one that has some', async ({ page }) => {
