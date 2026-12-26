@@ -1,21 +1,6 @@
+import { readTable } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import { read, utils } from 'xlsx'
-
-const readTable = (page: Page, name: 'wordRecords' | 'chapterRecords') =>
-  page.evaluate(
-    (name) =>
-      new Promise<Record<string, unknown>[]>((resolve) => {
-        const open = indexedDB.open('RecordDB')
-        open.onsuccess = () => {
-          const request = open.result.transaction(name).objectStore(name).getAll()
-          request.onsuccess = () => {
-            open.result.close()
-            resolve(request.result)
-          }
-        }
-      }),
-    name,
-  )
 
 /** Opens the practice with only these words. CET-6 is used, because the first chapter of CET-4 is built in. */
 async function openWords(page: Page, names: string[]) {
