@@ -72,7 +72,7 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
             {title ?? t('analysis.articles.deleted')}
           </span>
           <span className="block truncate text-[13px] text-gray-500 dark:text-gray-400">
-            {subtitle && `${subtitle} · `}
+            {subtitle && !isPhone && `${subtitle} · `}
             {formatDay(toDay(new Date(last.lastTime * 1000)), today)}
           </span>
         </span>

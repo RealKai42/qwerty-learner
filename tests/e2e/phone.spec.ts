@@ -24,7 +24,7 @@ import {
   touchKeys,
   typePhoneWord,
 } from './phone-helpers'
-import { expect, test } from './setup'
+import { type Page, expect, test } from './setup'
 
 test.use(PHONE_OPTIONS)
 
@@ -113,25 +113,43 @@ for (const way of ['skips the word', 'refreshes the page']) {
   })
 }
 
+/** Touches the keys and closes the page in one task, so that no frame comes in between. Returns what is stored then. */
+async function touchAndClose(page: Page, letters: string) {
+  const places = []
+  for (const letter of letters) {
+    const box = await getKey(page, letter).boundingBox()
+    if (!box) throw new Error(`There is no key for ${letter}`)
+    places.push({ clientX: box.x + box.width / 2, clientY: box.y + box.height / 2 })
+  }
+  return page.evaluate((places) => {
+    for (const place of places) {
+      const target = document.elementFromPoint(place.clientX, place.clientY) as Element
+      const changedTouches = [{ identifier: 1, target, ...place }]
+      for (const type of ['touchstart', 'touchend']) {
+        // WebKit on a computer has no `Touch`.
+        target.dispatchEvent(Object.assign(new Event(type, { bubbles: true, cancelable: true }), { changedTouches }))
+      }
+    }
+    window.dispatchEvent(new Event('pagehide'))
+    const read = (key: string) => JSON.parse(localStorage.getItem(key) ?? 'null')
+    return { interrupted: read('interruptedWords'), progress: read('chapterProgress') }
+  }, places)
+}
+
 test('a mistake stays when the page closes before the phone has painted it', async ({ page }) => {
   await openWords(page, ['cancel', 'remote'])
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
   await touchKey(page, 'c')
-  const box = await getKey(page, 'p').boundingBox()
-  // All in one task, so that no frame comes in between.
-  const kept = await page.evaluate(
-    ({ x, y }) => {
-      const target = document.elementFromPoint(x, y) as Element
-      const touch = new Touch({ identifier: 1, target, clientX: x, clientY: y })
-      const init = { bubbles: true, cancelable: true }
-      target.dispatchEvent(new TouchEvent('touchstart', { ...init, touches: [touch], changedTouches: [touch] }))
-      target.dispatchEvent(new TouchEvent('touchend', { ...init, touches: [], changedTouches: [touch] }))
-      window.dispatchEvent(new PageTransitionEvent('pagehide'))
-      return localStorage.getItem('interruptedWords')
-    },
-    { x: (box?.x ?? 0) + (box?.width ?? 0) / 2, y: (box?.y ?? 0) + (box?.height ?? 0) / 2 },
-  )
-  expect(JSON.parse(kept ?? '[]')).toMatchObject([{ word: 'cancel', wrongCount: 1, isPhone: true }])
+  const { interrupted } = await touchAndClose(page, 'p')
+  expect(interrupted).toMatchObject([{ word: 'cancel', wrongCount: 1, isPhone: true }])
+})
+
+test('the place moves on when the page closes right after the last letter', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await touchKeys(page, 'cance')
+  const { progress } = await touchAndClose(page, 'l')
+  expect(progress).toMatchObject({ index: 1 })
 })
 
 for (const way of ['on the screen', 'on a keyboard that is connected']) {

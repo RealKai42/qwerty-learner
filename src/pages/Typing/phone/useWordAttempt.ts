@@ -10,6 +10,7 @@ import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
 import { useContext, useEffect, useMemo, useRef } from 'react'
+import { flushSync } from 'react-dom'
 
 /** One word on its way, with everything that its record needs. The user can be in another chapter when it is saved. */
 export type WordAttempt = {
@@ -41,7 +42,8 @@ export function useWordAttempts(later: AfterPaint) {
   useEffect(() => {
     let kept: { record: IWordRecord; draft: WordDraft } | undefined
     const onPageHide = () => {
-      later.flush()
+      // With what comes of it: a finished word also moves the place in the chapter.
+      flushSync(() => later.flush())
       const draft = currentRef.current?.draft
       const record = draft?.getUnsaved()
       if (!draft || !record) return
