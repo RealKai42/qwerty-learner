@@ -1506,7 +1506,6 @@
     "peeked": "No mistakes. Answers looked up: {{total}}"
   },
   "phone": {
-    "recallMissed": "Type these {{total}} from memory",
     "practiced": "Practiced",
     "takeSettings": "Also use the settings of the backup",
     "clear": "Clear",
@@ -1520,14 +1519,11 @@
     "ownDictsDetail": "Import your list of words on a computer, save a backup there, and import it in the settings of this phone.",
     "menu": "Menu",
     "listenAgain": "Listen again",
-    "words": "Words",
     "typeRevealed": "Copy it once, then go on",
     "recallTip": "Can't remember? Hold the line to look",
-    "copyTip": "Copy the word. After a slip, just type on",
     "resumed": "Going on from word {{number}}",
     "prevWord": "Previous word",
     "nextWord": "Next word",
-    "place": "{{number}} of {{total}}",
     "otherDictionary": "Choose another dictionary",
     "review": "Review",
     "dictionaries": "Dictionaries",

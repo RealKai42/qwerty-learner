@@ -46,33 +46,6 @@ function Phonetic({ children }: { children: string }) {
   )
 }
 
-/** A finger beside the key, on a phone. */
-export function SlipPicture() {
-  return (
-    <Attempts
-      attempts={[
-        {
-          label: '碰到了旁边的 p',
-          word: (
-            <>
-              <span className={CORRECT}>rem</span>ote
-            </>
-          ),
-        },
-        {
-          label: '接着打 o',
-          word: (
-            <>
-              <span className={CORRECT}>remo</span>te
-            </>
-          ),
-        },
-        { label: '对了', word: <span className={CORRECT}>remote</span> },
-      ]}
-    />
-  )
-}
-
 export function RetypePicture() {
   const attempts = [
     {
@@ -87,10 +60,6 @@ export function RetypePicture() {
     { label: '重新打', word: 'remote' },
     { label: '对了', word: <span className={CORRECT}>remote</span> },
   ]
-  return <Attempts attempts={attempts} />
-}
-
-function Attempts({ attempts }: { attempts: { label: string; word: ReactNode }[] }) {
   return (
     <ul className="grid w-full max-w-[440px] gap-3.5">
       {attempts.map(({ label, word }) => (

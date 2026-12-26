@@ -46,7 +46,7 @@ export default function PhoneResults() {
   const actions: { id: string; text: string; action: () => void }[] = [
     ...(canRepeat ? [{ id: 'dictate', text: t('result.dictation'), action: results.dictate }] : []),
     ...(canPracticeMissed
-      ? [{ id: 'missed', text: t('phone.recallMissed', { total: missedWords.length }), action: results.practiceMissed }]
+      ? [{ id: 'missed', text: t('missedPractice.start', { total: missedWords.length }), action: results.practiceMissed }]
       : []),
     { id: 'next', text: nextText, action: results.goNext },
     ...(canRepeat ? [{ id: 'repeat', text: t('result.repeat'), action: results.repeat }] : []),
@@ -74,7 +74,7 @@ export default function PhoneResults() {
           <dl className="mt-4 flex gap-8">
             <Number name={t('result.accuracy')}>{practicedCount === 0 ? '–' : `${state.timerData.accuracy}%`}</Number>
             <Number name={t('result.time')}>{formatDuration(state.timerData.time)}</Number>
-            <Number name={t('phone.words')}>{practicedCount}</Number>
+            <Number name="WPM">{practicedCount === 0 ? '–' : state.timerData.wpm}</Number>
           </dl>
           {isDailyReview && results.reviewResult && (
             <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
@@ -83,9 +83,14 @@ export default function PhoneResults() {
           )}
           {listedWords.length > 0 && (
             <ul className="mt-4 divide-y divide-gray-200 border-t border-gray-200 dark:divide-gray-700 dark:border-gray-700">
-              {listedWords.map(({ word, wrongCount }) => (
+              {listedWords.map(({ word, wrongCount, isPeeked }) => (
                 <li key={word.name} className="py-2.5">
                   <p className={`break-words font-mono text-[17px] leading-snug ${wrongCount > 0 ? UNTYPED : TYPED}`}>{word.name}</p>
+                  {(wrongCount > 0 || isPeeked) && (
+                    <p className="mt-0.5 text-sm text-gray-500 dark:text-gray-400">
+                      {wrongCount > 0 ? t('errorBook.mistakeCount', { count: wrongCount }) : t('sentence.result.peeked')}
+                    </p>
+                  )}
                   <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-gray-600 dark:text-gray-300">{word.trans.join('；')}</p>
                 </li>
               ))}

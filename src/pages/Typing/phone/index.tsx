@@ -4,14 +4,16 @@ import SaveWord from '../components/WordPanel/components/Word/SaveWord'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
+import ChapterNumbers from './ChapterNumbers'
 import type { Press } from './Fingers'
 import Keyboard from './Keyboard'
 import type { KeyboardRef } from './Keyboard'
-import PastWords from './PastWords'
+import Neighbours from './Neighbours'
 import PhoneHeader from './PhoneHeader'
 import PhoneSound from './PhoneSound'
 import PhoneWord from './PhoneWord'
 import TodaysReview from './TodaysReview'
+import WordDetails from './WordDetails'
 import type { TypeResult } from './WordTyping'
 import { createRhythm } from './WordTyping'
 import { allowSound, useCanPlaySound } from './allowSound'
@@ -26,14 +28,15 @@ import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import {
   activeDictationConfigAtom,
-  currentChapterAtom,
   currentDictInfoAtom,
   fontSizeConfigAtom,
   keySoundsConfigAtom,
   loopWordConfigAtom,
+  missedPracticeAtom,
   pronunciationConfigAtom,
 } from '@/store'
 import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
+import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -55,12 +58,13 @@ type PhonePracticeProps = {
 export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { practiceId, words, index, isTyping, isFinished } = useContext(CurrentWordContext)!
+  const { practiceId, words, index, isTyping, isFinished, isTransVisible } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
-  const { language } = useAtomValue(currentDictInfoAtom)
-  const currentChapter = useAtomValue(currentChapterAtom)
+  const { id: dictId, language } = useAtomValue(currentDictInfoAtom)
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  const hasReviewNote = isDictation && (dictId === DAILY_REVIEW_ID || isMissedPractice)
   const { times: loopTimes } = useAtomValue(loopWordConfigAtom)
   const { isAutoPlayInDictation } = useAtomValue(pronunciationConfigAtom)
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
@@ -180,14 +184,13 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     })
   }
 
-  const showMistake = (result: Extract<TypeResult, { kind: 'slip' | 'wrong' | 'back' }>, key: string | null) => {
+  const showMistake = (result: Extract<TypeResult, { kind: 'wrong' | 'back' }>, key: string | null) => {
     if (result.kind === 'back') {
       clearWrong()
       shake()
       return
     }
     if (key) keyboardRef.current?.showWrong(key)
-    if (result.kind === 'slip') return
     setWrong({ at: result.at, letter: result.letter })
     shake()
     window.clearTimeout(wrongTimerRef.current)
@@ -209,7 +212,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     }
 
     if ('isDone' in result) {
-      if (press.start && due && result.kind === 'right') noteTouch(due, press.start)
+      if (press.start && due) noteTouch(due, press.start)
       if (wrong) clearWrong()
       if (result.isDone) finishWord(attempt)
       else draw()
@@ -219,11 +222,11 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (!('at' in result)) return
     showMistake(result, press.key)
     if (result.kind !== 'wrong') return
-    const { at, letter, isCounted } = result
+    const { at, letter } = result
     later.add(() => {
       playWrongSound()
       navigator.vibrate?.(24)
-      if (isCounted) attempts.noteMistake(attempt, at, letter)
+      attempts.noteMistake(attempt, at, letter)
     })
   }
 
@@ -277,39 +280,25 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   const { word, typing } = attemptRef.current
   const isRevealed = isDictation && typing.isShown
-  const isFirstWord = index === 0 && currentChapter === 0
-  const tip = isRevealed
-    ? t('phone.typeRevealed')
-    : isDictation && isTyping && !hasPeeked
-    ? t('phone.recallTip')
-    : isTyping
-    ? ''
-    : resumedIndex === index || (index > 0 && !hasBegunRef.current)
-    ? t('phone.resumed', { number: index + 1 })
-    : isDictation
-    ? t('phone.recallTip')
-    : isFirstWord
-    ? t('phone.copyTip')
-    : ''
+  const isFirstRecall = isDictation && !hasPeeked
+  const note = isRevealed ? (
+    t('phone.typeRevealed')
+  ) : !isTyping && (resumedIndex === index || (index > 0 && !hasBegunRef.current)) ? (
+    t('phone.resumed', { number: index + 1 })
+  ) : isFirstRecall ? (
+    t('phone.recallTip')
+  ) : !isTyping && index === 0 && hasReviewNote ? (
+    <ReviewNote />
+  ) : null
 
   return (
     <div className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]" data-testid="phone-practice">
-      <PhoneHeader onStep={step} beforeChange={() => later.flush()} />
-      {/* From the bottom up: the word stands right on the keys, where the eyes are. */}
-      <div className="relative flex min-h-0 flex-1 flex-col justify-end overflow-hidden text-center">
+      <PhoneHeader beforeChange={() => later.flush()} canDictate />
+      <div className="relative flex min-h-0 flex-1 flex-col text-center">
+        <Neighbours onStep={step} />
         {!isTyping && <TodaysReview />}
-        <PastWords />
-        <div
-          role="status"
-          className="flex min-h-[1.5rem] shrink-0 items-center justify-center px-5 text-sm text-gray-500 dark:text-gray-400"
-        >
-          {markedWord ? (
-            <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
-          ) : (
-            tip || (!isTyping && <ReviewNote />)
-          )}
-        </div>
-        <Meaning key={word.name} trans={word.trans} scale={toScale(translateFont / defaultFontSizeConfig.translateFont)} />
+        {/* The word stays at one height, however long its meaning is. */}
+        <div className="flex-[0_0_13%] [@media(max-height:560px)]:flex-[0_0_4%]" />
         <PhoneWord
           typing={typing}
           version={version}
@@ -320,11 +309,20 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
           shakeCount={shakeCount}
           onPeek={onPeek}
         />
-        <div className="flex shrink-0 items-center justify-between px-1 [&_button]:h-11 [&_button]:min-w-[2.75rem]">
-          <SaveWord word={settledWord} isTyping={isTyping} />
+        <div className="flex shrink-0 flex-wrap items-center justify-center px-1 [&_button]:h-11 [&_button]:min-w-[2.75rem]">
           <PhoneSound word={settledWord} canAutoPlay={isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)} />
+          <SaveWord word={settledWord} isTyping={isTyping} />
           <KnownWord word={settledWord} isTyping={isTyping} onMarked={onMarkedKnown} />
         </div>
+        <WordDetails
+          word={word}
+          isDictation={isDictation}
+          isTransVisible={isTransVisible}
+          scale={toScale(translateFont / defaultFontSizeConfig.translateFont)}
+        />
+        <ChapterNumbers
+          tip={markedWord ? <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} /> : note}
+        />
       </div>
       <Keyboard
         ref={keyboardRef}
@@ -334,31 +332,6 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         onTouch={onTouch}
         onRelease={allowSound}
       />
-    </div>
-  )
-}
-
-function Meaning({ trans, scale }: { trans: string[]; scale: number }) {
-  const ref = useRef<HTMLDivElement>(null)
-  const [hasMore, setHasMore] = useState(false)
-  const update = () => {
-    const box = ref.current
-    if (box) setHasMore(box.scrollHeight - box.scrollTop - box.clientHeight > 4)
-  }
-  useLayoutEffect(update, [scale])
-
-  return (
-    <div
-      ref={ref}
-      onScroll={update}
-      style={{ fontSize: 17 * scale }}
-      className={`max-h-[max(6.5rem,24dvh)] shrink overflow-y-auto overscroll-contain px-6 pb-1.5 pt-2 leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100 ${
-        hasMore ? '[mask-image:linear-gradient(#000_calc(100%-34px),transparent)]' : ''
-      }`}
-    >
-      {trans.map((line, i) => (
-        <p key={i}>{line}</p>
-      ))}
     </div>
   )
 }

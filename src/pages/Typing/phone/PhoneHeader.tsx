@@ -1,4 +1,4 @@
-import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
+import { TypingDispatchContext, TypingStateActionType } from '../store'
 import ChapterSheet from './ChapterSheet'
 import PhoneMenu from './PhoneMenu'
 import { PHONE_ICON_BUTTON } from '@/components/phone/styles'
@@ -11,19 +11,17 @@ import { useAtom, useAtomValue } from 'jotai'
 import { memo, useContext, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconChevronDown from '~icons/tabler/chevron-down'
-import IconChevronLeft from '~icons/tabler/chevron-left'
-import IconChevronRight from '~icons/tabler/chevron-right'
 import IconMenu from '~icons/tabler/menu-2'
 
 type PhoneHeaderProps = {
-  /** Without it, there is no word to leave. */
-  onStep?: (direction: 'prev' | 'next') => void
+  /** Whether there is a word to type. */
+  canDictate?: boolean
   /** Before anything else changes the practice. */
   beforeChange?: () => void
 }
 
 /** Where the user is, on one line. Everything else of the site is behind the menu. */
-function PhoneHeader({ onStep, beforeChange }: PhoneHeaderProps) {
+function PhoneHeader({ canDictate = false, beforeChange }: PhoneHeaderProps) {
   const { t } = useTranslation()
   const dispatch = useContext(TypingDispatchContext)
   const [openSheet, setOpenSheet] = useState<'chapters' | 'menu'>()
@@ -38,13 +36,11 @@ function PhoneHeader({ onStep, beforeChange }: PhoneHeaderProps) {
     <header className="shrink-0">
       <div className="flex h-12 items-center pl-2 pr-1">
         <Place onClick={() => open('chapters')} />
-        {onStep && <Steps onStep={onStep} />}
-        {onStep && <DictationButton beforeChange={beforeChange} />}
+        {canDictate && <DictationButton beforeChange={beforeChange} />}
         <button type="button" className={PHONE_ICON_BUTTON} aria-label={t('phone.menu')} onClick={() => open('menu')}>
           <IconMenu className="h-[22px] w-[22px]" />
         </button>
       </div>
-      <ProgressLine />
       <ChapterSheet isOpen={openSheet === 'chapters'} onClose={() => setOpenSheet(undefined)} />
       <PhoneMenu isOpen={openSheet === 'menu'} onClose={() => setOpenSheet(undefined)} />
     </header>
@@ -88,26 +84,6 @@ function Place({ onClick }: { onClick: () => void }) {
   )
 }
 
-function Steps({ onStep }: { onStep: (direction: 'prev' | 'next') => void }) {
-  const { t } = useTranslation()
-  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { words, index } = useContext(CurrentWordContext)!
-  const button = `${PHONE_ICON_BUTTON} !min-w-[2.25rem]`
-  return (
-    <div className="flex shrink-0 items-center text-[15px] tabular-nums text-gray-500 dark:text-gray-400">
-      <button type="button" className={button} disabled={index === 0} aria-label={t('phone.prevWord')} onClick={() => onStep('prev')}>
-        <IconChevronLeft className="h-5 w-5" />
-      </button>
-      <span aria-label={t('phone.place', { number: index + 1, total: words.length })}>
-        {index + 1}/{words.length}
-      </span>
-      <button type="button" className={button} aria-label={t('phone.nextWord')} onClick={() => onStep('next')}>
-        <IconChevronRight className="h-5 w-5" />
-      </button>
-    </div>
-  )
-}
-
 function DictationButton({ beforeChange }: Pick<PhoneHeaderProps, 'beforeChange'>) {
   const { t } = useTranslation()
   const [{ isOpen }, setIsOpen] = useAtom(activeDictationConfigAtom)
@@ -123,19 +99,5 @@ function DictationButton({ beforeChange }: Pick<PhoneHeaderProps, 'beforeChange'
     >
       {t('header.dictation')}
     </button>
-  )
-}
-
-function ProgressLine() {
-  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { words, index, isFinished } = useContext(CurrentWordContext)!
-  const share = isFinished ? 1 : words.length > 0 ? index / words.length : 0
-  return (
-    <div className="h-0.5 bg-gray-200 dark:bg-gray-700">
-      <div
-        className="h-full origin-left bg-indigo-600 transition-transform duration-200 dark:bg-indigo-400"
-        style={{ transform: `scaleX(${share})` }}
-      />
-    </div>
   )
 }

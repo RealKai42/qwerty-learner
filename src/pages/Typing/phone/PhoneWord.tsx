@@ -13,13 +13,14 @@ const LONG_TEXT_LENGTH = 40
 const LETTER_WIDTH = 0.66
 const SIDE = 14
 
-function toFontSize(text: string, width: number, scale: number): number {
+/** One line has the same height for every word, so that nothing below it moves. */
+function toSize(text: string, width: number, scale: number): { fontSize: number; lineHeight: string | number } {
   const room = width - SIDE * 2
   const toFit = (length: number) => room / (length * LETTER_WIDTH)
   const single = toFit(text.length)
-  if (single >= MIN_SINGLE_LINE_SIZE) return Math.min(MAX_SIZE * scale, single)
+  if (single >= MIN_SINGLE_LINE_SIZE) return { fontSize: Math.min(MAX_SIZE * scale, single), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
   const longest = Math.max(...text.split(' ').map((part) => part.length))
-  return Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(18, toFit(longest)))
+  return { fontSize: Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(18, toFit(longest))), lineHeight: 1.25 }
 }
 
 /** Each part keeps the space that follows it, so that a line breaks between the words. */
@@ -41,14 +42,14 @@ type PhoneWordProps = {
 }
 
 function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
-  const { text, at, isShown, isStuck } = typing
+  const { text, at, isShown } = typing
   const ref = useRef<HTMLDivElement>(null)
 
   useLayoutEffect(() => {
     if (shakeCount === 0 || !canMove()) return
     ref.current?.animate?.(
       [0, -4, 4, -2, 0].map((x) => ({ transform: `translateX(${x}px)` })),
-      { duration: 240 },
+      { duration: 260 },
     )
   }, [shakeCount])
 
@@ -59,8 +60,8 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
       lang="en"
       translate="no"
       data-testid="phone-word"
-      className="mx-3 shrink-0 text-center font-mono leading-tight text-gray-600 dark:text-gray-200"
-      style={{ fontSize: toFontSize(text, width, scale) }}
+      className="mx-3 shrink-0 text-center font-mono text-gray-600 dark:text-gray-200"
+      style={toSize(text, width, scale)}
       onPointerDown={() => onPeek(true)}
       onPointerUp={() => onPeek(false)}
       onPointerCancel={() => onPeek(false)}
@@ -74,10 +75,11 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
             {part.split('').map((char, offset) => {
               const index = first + offset
               const isWrong = wrong?.at === index
-              const isVisible = isShown || isPeeking || index < at || !isKeyLetter(char)
+              const isTyped = index < (wrong?.at ?? at)
+              const isVisible = isShown || isPeeking || isTyped || !isKeyLetter(char)
               // From memory, the letter that was typed. A shown word keeps its own.
               const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : '_'
-              const look = isWrong ? style.wrong : index < at ? style.typed : index > at ? '' : isStuck ? style.stuck : style.due
+              const look = isWrong ? style.wrong : isTyped ? style.typed : ''
               return (
                 <span key={index} data-index={index} className={`${style.letter} ${look}`}>
                   {letter === ' ' ? '\u00a0' : letter}
