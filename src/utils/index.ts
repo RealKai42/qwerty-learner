@@ -3,6 +3,8 @@ import { CHAPTER_LENGTH } from '@/constants'
 import i18n from '@/i18n'
 import type { Dictionary, DictionaryChapter, DictionarySection } from '@/typings'
 
+export { straightenQuotes, withoutAccent } from './text'
+
 export * from './mixpanel'
 
 const bannedKeys = [
@@ -56,16 +58,6 @@ export function isImeText(value: string): boolean {
   return IME_TEXT.test(value)
 }
 
-// Smart quotes from an IME or the OS. Words in this app use straight quotes.
-export function straightenQuotes(value: string): string {
-  return value.replace(/[\u2018\u2019\u201a\u201b]/g, "'").replace(/[\u201c\u201d\u201e\u201f]/g, '"')
-}
-
-// English keyboards have no key for é or ñ, so "e" completes café. Typing the accented letter works too.
-export function withoutAccent(value: string): string {
-  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-}
-
 export const IS_MAC_OS = navigator.userAgent.indexOf('Macintosh') !== -1
 
 export const CTRL = IS_MAC_OS ? 'Control' : 'Ctrl'
@@ -115,6 +107,11 @@ export function splitChapters(chapters: DictionaryChapter[]): DictionarySection[
 export function getChapterName(dictionary: Pick<Dictionary, 'sections'>, index: number): string {
   // A chapter of the user's own dictionary can have an empty name.
   return dictionary.sections?.[index]?.name || i18n.t('chapter.name', { number: index + 1 })
+}
+
+/** For a place where the name does not fit: 6.2 for 6.2 Unit 6. */
+export function getShortChapterName(dictionary: Pick<Dictionary, 'sections'>, index: number): string {
+  return dictionary.sections?.[index]?.name.match(/^\d+\.\d+(?= )/)?.[0] ?? i18n.t('phone.short.chapter', { number: index + 1 })
 }
 
 export function toFixedNumber(number: number, fractionDigits: number) {

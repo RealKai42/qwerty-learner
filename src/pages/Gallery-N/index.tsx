@@ -15,6 +15,7 @@ import PageFrame from '@/components/PageFrame'
 import { GHOST_BUTTON } from '@/components/ui/styles'
 import type { PageLocationState } from '@/hooks/useBackToPractice'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { currentDictInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
@@ -31,12 +32,15 @@ export type GalleryLocationState = PageLocationState & {
   openedDictId?: string
   /** The gallery opens at the shelf of this dictionary instead of the current one. */
   shelfOf?: string
+  /** What to search for at first. */
+  searchText?: string
 }
 
 const NO_PRACTICES = new Map<string, DictPractice>()
 
 export default function GalleryPage() {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const currentPlace = useAtomValue(currentPlaceAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const isForSentences = useIsForSentences()
@@ -46,13 +50,13 @@ export default function GalleryPage() {
   // The current dictionary is read from the storage after the first render.
   const [chosenPosition, setChosenPosition] = useState<ShelfPosition>()
   const { pathname, state } = useLocation()
-  const { openedDictId, shelfOf } = (state as GalleryLocationState | null) ?? {}
+  const { openedDictId, shelfOf, searchText: firstText = '' } = (state as GalleryLocationState | null) ?? {}
   const position = chosenPosition ?? getShelfPosition(shelfOf ?? currentDictId)
 
   const onBack = useBackToPractice()
 
-  const [searchText, setSearchText] = useState('')
-  const [query, setQuery] = useState('')
+  const [searchText, setSearchText] = useState(firstText)
+  const [query, setQuery] = useState(firstText)
   const [isInputFocused, setIsInputFocused] = useState(false)
   const inputRef = useRef<HTMLInputElement>(null)
   const scrollRef = useRef<HTMLDivElement>(null)
@@ -130,10 +134,12 @@ export default function GalleryPage() {
     <PageFrame
       title={t('gallery.title')}
       actions={
-        <>
-          <ImportLink className={GHOST_BUTTON} />
-          <DictRequest />
-        </>
+        isPhone ? undefined : (
+          <>
+            <ImportLink className={GHOST_BUTTON} />
+            <DictRequest />
+          </>
+        )
       }
       onClose={onBack}
     >
@@ -147,8 +153,12 @@ export default function GalleryPage() {
         onOpenFirst={openFirstResult}
         onMoveToResults={() => getFirstResult()?.focus()}
         onClose={onBack}
+        isAsked={!!firstText && !openedDictId}
       />
-      <div ref={scrollRef} className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pb-6 pt-1">
+      <div
+        ref={scrollRef}
+        className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pb-6 pt-1 phone:-mx-column phone:mt-3 phone:overscroll-contain phone:px-column"
+      >
         {isSearching && (
           <DictSearchResults
             ref={resultsRef}
@@ -173,7 +183,12 @@ export default function GalleryPage() {
               currentDictId={currentDictId}
               onOpen={openDictionary}
             />
-            <details className="pb-6 pt-14 text-xs leading-relaxed text-gray-500 dark:text-gray-400">
+            {isPhone && (
+              <div className="-ml-4 pt-6">
+                <DictRequest />
+              </div>
+            )}
+            <details className="pb-6 pt-14 text-xs leading-relaxed text-gray-500 phone:pt-2 dark:text-gray-400">
               <summary className="w-max cursor-pointer rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
                 {t('gallery.disclaimerTitle')}
               </summary>

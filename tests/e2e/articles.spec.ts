@@ -1,3 +1,4 @@
+import { readTable } from './article-helpers'
 import { FOLDER, autoSaveDialog, backupsIn, clearBrowser, stubPicker } from './auto-save-helpers'
 import type { BackupFile } from './backup-helpers'
 import { closeData, merge, openData, openDevice, saveBackup, undoButton } from './backup-helpers'
@@ -1100,6 +1101,36 @@ test.describe('what is saved', () => {
     await expect(place(third, '狐狸和葡萄')).toHaveText('简单 · 116 词')
     await expect(own(third)).toHaveCount(0)
     await expect(goOnCard(third)).toHaveCount(0)
+  })
+
+  test('the scores of a computer and of a phone come together, whichever is newer', async ({ page }) => {
+    type Progress = { usedAt: number; scores: object; phoneScores?: object }
+    const readProgress = async () => (await readTable<Progress>(page, 'progress'))[0]
+    await open(page)
+    await openArticle(page)
+    await type(page, FOX.slice(0, 1))
+    await page.goto('/')
+    await openData(page)
+    const backup = (await saveBackup(page)) as BackupFile & { articles: { progress: Progress[] } }
+    const { usedAt } = backup.articles.progress[0]
+    const withProgress = (progress: Partial<Progress>) => ({
+      ...backup,
+      articles: { ...backup.articles, progress: [{ ...backup.articles.progress[0], ...progress }] },
+    })
+    const scores = { copy: { wpm: 61, accuracy: 98 } }
+    const phoneScores = { copy: { wpm: 33, accuracy: 97 } }
+    await merge(page, withProgress({ usedAt: usedAt + 1000, scores }))
+    expect(await readProgress()).toMatchObject({ usedAt: usedAt + 1000, scores })
+
+    const fromPhone = withProgress({ phoneScores })
+    await merge(page, fromPhone)
+    await undoButton(page).click()
+    await expect(page.getByText('已恢复到合并之前')).toBeVisible()
+    expect((await readProgress()).phoneScores).toBeUndefined()
+    await merge(page, fromPhone)
+    expect(await readProgress()).toMatchObject({ usedAt: usedAt + 1000, scores, phoneScores })
+    await merge(page, fromPhone)
+    await expect(page.getByText('这里都已经有了')).toBeVisible()
   })
 
   test('a backup from before the articles still works', async ({ page }) => {

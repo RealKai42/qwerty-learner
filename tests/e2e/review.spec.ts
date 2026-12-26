@@ -300,7 +300,9 @@ test.describe('in random order', () => {
         }),
     )
 
-  test('a refresh after the last word starts the review over, and does not count its last word as another one', async ({ page }) => {
+  test('a refresh after the last word goes back to the dictionary, and does not count its last word as another review', async ({
+    page,
+  }) => {
     await typeWords(page, 8)
     await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
     await expect.poll(() => readChapterLengths(page)).toHaveLength(1)
@@ -309,16 +311,20 @@ test.describe('in random order', () => {
     await expect(page.getByText('按任意键开始')).toBeVisible()
     await page.keyboard.press('Enter')
     await expect(page.getByText(/按任意键/)).toBeHidden()
-    const typed = await typeWords(page, 3)
-    await expect.poll(() => readWord(page)).not.toBe(typed[2])
+    await expect(page.locator('header').getByRole('button', { name: '第 1 章' })).toBeVisible()
+    const [first] = await typeWords(page, 1)
+    await expect.poll(() => readWord(page)).not.toBe(first)
     expect(await readChapterLengths(page)).toHaveLength(1)
-    const next = await readWord(page)
 
-    // From here on, it is a review like any other, with a place to go on from.
-    await page.reload()
-    await expect.poll(() => readWord(page)).toBe(next)
-    await continueInGallery(page, '4 / 8')
-    await expect.poll(() => readWord(page)).toBe(next)
+    // There is nothing to go on with in the review.
+    await page.goto('/gallery')
+    await page
+      .getByRole('button', { name: /^CET-4 四级/ })
+      .first()
+      .click()
+    await page.getByRole('radio', { name: '错题复习' }).click()
+    await expect(page.getByRole('button', { name: '开始复习' })).toBeVisible()
+    await expect(page.getByRole('button', { name: '继续当前进度' })).toBeHidden()
   })
 
   test('the same holds when the last word was skipped', async ({ page }) => {

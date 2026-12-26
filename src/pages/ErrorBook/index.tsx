@@ -198,7 +198,7 @@ export default function ErrorBook() {
           <>
             {previous && <BackToDictionaryButton name={previous.name} onClick={goBack} />}
             {languageRecords.length > 0 && (
-              <>
+              <div className="phone:relative phone:flex phone:h-11 phone:items-center">
                 <SelectBox
                   label={t('errorBook.sort.label')}
                   className="w-40"
@@ -206,11 +206,15 @@ export default function ErrorBook() {
                   options={SORT_TYPES.map((value) => ({ value, name: t(`errorBook.sort.${value}`) }))}
                   onChange={setSort}
                 />
-                <DropdownExport renderRecords={sortedRecords} />
-                <PracticeListButtons listId={ERROR_BOOK_ID} isPreparing={isPreparing} disabled={!canPractice} onStart={startPractice} />
-              </>
+              </div>
             )}
           </>
+        }
+        sideAction={languageRecords.length > 0 && <DropdownExport renderRecords={sortedRecords} />}
+        mainAction={
+          languageRecords.length > 0 && (
+            <PracticeListButtons listId={ERROR_BOOK_ID} isPreparing={isPreparing} disabled={!canPractice} onStart={startPractice} />
+          )
         }
         onClose={onBack}
       >
@@ -231,7 +235,7 @@ export default function ErrorBook() {
             key={`${language}-${sortType}-${currentPage}`}
             ref={scrollRef}
             tabIndex={-1}
-            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none"
+            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column"
           >
             {renderRecords.map((record) => (
               <ErrorRow key={`${record.dict}-${record.word}`} record={record} onDelete={() => handleDelete(record)} />

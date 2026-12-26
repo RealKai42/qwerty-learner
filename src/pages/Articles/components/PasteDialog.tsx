@@ -1,8 +1,9 @@
 import type { Article } from '../article'
 import { toArticleName } from '../article'
 import { SUBMIT_HOTKEY } from '../articleState'
-import type { CleanLine, Removed } from '../cleanText'
+import type { CleanLine } from '../cleanText'
 import { countWords } from '../cleanText'
+import { describeRemoved } from '../describeRemoved'
 import { compareWithOriginal, findClutter, fitPasted, parseDraft, removeRows, toDraft } from '../draft'
 import { splitParts } from '../parts'
 import { findSame } from '../pasteArticle'
@@ -19,8 +20,6 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconPencil from '~icons/tabler/pencil'
 
-/** In the order of the message. */
-const REMOVED_KINDS: Removed[] = ['chinese', 'links', 'footnotes', 'times', 'bullets', 'emoji', 'symbols']
 const PASTE_KEY = CTRL === 'Control' ? 'meta+v' : 'ctrl+v'
 const MAX_NAME_LENGTH = 60
 /** What was removed is looked up in the original, which takes too long for a book. */
@@ -186,14 +185,6 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
   }
   closeRef.current = () => onClose(!!article && readEditDraft(article.id) !== undefined)
 
-  const describeRemoved = (removed: PasteDraft['removed']) => {
-    const facts = REMOVED_KINDS.flatMap((kind) => {
-      const total = removed[kind]
-      return total ? t(`article.removed.${kind}`, { total }) : []
-    })
-    return facts.length > 0 && t('article.notice.removed', { list: facts.join(t('article.separator')) })
-  }
-
   const takePasted = (event: React.ClipboardEvent) => {
     const pasted = event.clipboardData.getData('text/plain')
     if (!pasted.trim()) return
@@ -206,7 +197,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       const { text, removed } = fitPasted(pasted, before, after)
       if (!text) return setMessage({ text: t('article.paste.noEnglish') })
       editorRef.current?.insert(text)
-      const list = describeRemoved(removed)
+      const list = describeRemoved(removed, t)
       if (list) setMessage({ text: list })
       return
     }
@@ -220,7 +211,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
 
   const infos: ReactNode[] = [
     sameId !== undefined && t('article.notice.pastedBefore'),
-    describeRemoved(draft.removed),
+    describeRemoved(draft.removed, t),
     draft.isCode && t('article.notice.code'),
     draft.isCut && t('article.notice.cut'),
   ].filter(Boolean)

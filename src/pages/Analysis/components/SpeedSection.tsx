@@ -60,7 +60,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
   )
 
   const textWeeks = getTextWeeks(stats.texts)
-  const textSpeed = textWeeks && <TextSpeed weeks={textWeeks} today={today} />
+  const textSpeed = textWeeks && <TextSpeed weeks={textWeeks} from={stats.texts.weeksFrom} today={today} />
 
   if (!trend) {
     return (
@@ -90,7 +90,9 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
         isFaster ? t('analysis.speed.faster', { value: recentSpeed - firstSpeed }) : t('analysis.speed.recent', { value: recentSpeed })
       }
       share="speed"
-      note={`${t('analysis.speed.change', { weeks: length, first: firstSpeed, recent: recentSpeed })}${t('analysis.speed.note')}`}
+      note={`${t('analysis.speed.change', { weeks: length, first: firstSpeed, recent: recentSpeed })}${t('analysis.speed.note')}${
+        stats.weeksFrom ? t(stats.weeksFrom === 'phone' ? 'analysis.speed.onPhone' : 'analysis.speed.onComputer') : ''
+      }`}
     >
       <Columns>
         <Figure title={t('analysis.speed.weekly')} note={t('analysis.speed.best', { value: Math.round(Math.max(...weeks.map(getSpeed))) })}>

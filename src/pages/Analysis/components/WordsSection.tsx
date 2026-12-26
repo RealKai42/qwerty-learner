@@ -26,7 +26,7 @@ function ReviewButton() {
     if (!(await startReview())) setRevision((old) => old + 1)
   }
   return (
-    <button type="button" className={PRIMARY_BUTTON} onClick={start}>
+    <button type="button" className={`phone:-ml-1.5 ${PRIMARY_BUTTON}`} onClick={start}>
       {t('dailyReview.start', { total: count })}
     </button>
   )
@@ -74,7 +74,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
             aria-pressed={stage === selectedStage}
             data-tip={t(`analysis.stageDetail.${stage}`)}
             onClick={() => setSelectedStage((old) => (old === stage ? undefined : stage))}
-            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800 dark:aria-pressed:bg-gray-800"
+            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-gray-100 phone:h-11 dark:text-gray-300 dark:hover:bg-gray-800 dark:aria-pressed:bg-gray-800"
           >
             <span className="h-2.5 w-2.5 rounded-full" style={{ background: `var(--stage-${stage})` }} />
             {t(`analysis.stage.${stage}`)}

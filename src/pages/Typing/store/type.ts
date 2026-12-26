@@ -40,7 +40,8 @@ export type TimerData = {
 
 /** The results so far, kept with the progress so that a refresh does not lose them. */
 export type ChapterStats = Pick<ChapterData, 'wordCount' | 'correctCount' | 'wrongCount' | 'userInputLogs' | 'wordRecordIds'> &
-  Pick<TimerData, 'time'>
+  Pick<TimerData, 'time'> &
+  Partial<Pick<TypingState, 'isPhone'>>
 
 export type WrongWordData = {
   name: string
@@ -69,4 +70,6 @@ export type TypingState = {
   isWordOnShow: boolean
   /** The chapter goes on after a refresh, and the results from before it are not known. */
   isMissingStats: boolean
+  /** Some of the words were typed on the screen of a phone. */
+  isPhone: boolean
 }

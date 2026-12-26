@@ -2,6 +2,7 @@ import { initialUserInputLog } from '../store'
 import type { ChapterStats, TypingState } from '../store/type'
 import { chapterProgressAtom, currentChapterAtom, currentDictIdAtom, missedPracticeAtom, reviewModeInfoAtom } from '@/store'
 import { keepChapterPlace, readChapterPlace, removeChapterPlace } from '@/store/chapterPlaces'
+import { finishedChapterAtom } from '@/store/dictPlaceAtom'
 import { readStoredValue } from '@/store/readStoredValue'
 import type { ChapterProgress, WordWithIndex } from '@/typings'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
@@ -76,10 +77,13 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
   const chapter = useAtomValue(currentChapterAtom)
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
   const [, setProgress] = useAtom(chapterProgressAtom)
+  const setFinished = useSetAtom(finishedChapterAtom)
+  /** Whether this page has shown the results. Another tab can still show them. */
+  const hasFinishedRef = useRef(false)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
 
   const { index, words: practiceWords, wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds } = state.chapterData
-  const { isFinished } = state
+  const { isFinished, isPhone } = state
 
   useEffect(() => {
     // Right after a switch, the state still holds the words of the previous chapter.
@@ -95,12 +99,26 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
         order: practiceWords.map((word) => word.index),
         chapterLength: chapterWords.length,
         ...(isCustomDictId(dictId) && { names: chapterWords.map(({ name }) => name) }),
-        stats: { wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds, time: state.timerData.time },
+        stats: {
+          wordCount,
+          correctCount,
+          wrongCount,
+          userInputLogs,
+          wordRecordIds,
+          time: state.timerData.time,
+          ...(isPhone && { isPhone }),
+        },
       })
     } else {
       setProgress((old) => (old?.dictId === dictId && old.chapter === chapter ? null : old))
       removeChapterPlace({ dictId, chapter }, isFinished)
     }
+
+    if (isFinished) setFinished({ dictId, chapter })
+    // The user goes on typing it, or starts it over. Only to look at its first word is neither.
+    else
+      setFinished((old) => (old && (index > 0 || hasFinishedRef.current || old.dictId !== dictId || old.chapter !== chapter) ? null : old))
+    hasFinishedRef.current = isFinished
     // The counts and the time are saved with the next word or mistake, not on every key and tick.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, practiceWords, isFinished, wrongCount, wordRecordIds])
