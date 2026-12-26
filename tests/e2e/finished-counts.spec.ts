@@ -28,6 +28,10 @@ async function watchEvents(page: Page) {
   }
 }
 
+/** The names of the properties that Mixpanel does not add to every event by itself. */
+const addedBySite = (event?: Event) =>
+  Object.keys(event?.properties ?? { missing: true }).filter((name) => !/^(\$|mp_)|^(time|distinct_id|token)$/.test(name))
+
 /** Types the sentence on show, and the space after it. */
 async function typeCurrent(page: Page, end = ' ') {
   const sentence = (await currentText(page).textContent())?.trim() ?? ''
@@ -69,6 +73,7 @@ test.describe('sentences', () => {
 
     const event = events.all.find(({ event }) => event === 'Sentences')
     expect(event?.properties.$current_url).toBe('http://127.0.0.1:4173/sentences')
+    expect(addedBySite(event)).toEqual([])
     const sent = JSON.stringify(event)
     for (const text of [...typed, 'cet4', 'CET-4']) expect(sent).not.toContain(text)
   })
@@ -119,7 +124,9 @@ test.describe('articles', () => {
 
     const event = events.all.find(({ event }) => event === 'Article')
     expect(event?.properties.$current_url).toBe('http://127.0.0.1:4173/articles')
-    expect(JSON.stringify(event)).not.toMatch(/fox|狐狸/i)
+    // Not a search for "fox" in all of it: the name of the browser may be Firefox.
+    expect(addedBySite(event)).toEqual([])
+    expect(JSON.stringify(event)).not.toMatch(/the fox|id=fox|狐狸/i)
   })
 
   test('an article that was mostly left out is not counted', async ({ page }) => {
