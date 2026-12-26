@@ -112,3 +112,32 @@ test('a word from a dictionary of the user follows what the user writes there', 
   await expect(rows.nth(2)).toContainText('suture')
   await expect(rows.nth(2)).not.toContainText('清空了')
 })
+
+test('a word that the user has removed and added again has the meaning of the new one', async ({ page }) => {
+  await page.goto('/')
+  const [word, other, ...others] = words()
+  const removed = (row: Row, id: string, trans: string, updatedAt: number) => ({
+    ...row,
+    id: `${ID}:${id}`,
+    trans: [trans],
+    deleted: true,
+    updatedAt,
+  })
+  await writeDicts(page, {
+    dicts: [dict()],
+    words: [
+      { ...word, trans: ['新加的'] },
+      removed(word, 'z1', '删掉的', 900),
+      removed(other, 'z2', '先删掉的', 800),
+      removed(other, 'z3', '后删掉的', 900),
+      ...others,
+    ],
+  })
+  await writeData(page, {
+    wordBook: [entry('edema', { dict: ID, trans: ['删掉的'], addedAt: 2 }), entry('biopsy', { dict: ID, trans: ['先删掉的'], addedAt: 1 })],
+  })
+  await page.goto('/word-book')
+  const rows = page.getByRole('listitem')
+  await expect(rows.nth(0)).toContainText('新加的')
+  await expect(rows.nth(1)).toContainText('后删掉的')
+})
