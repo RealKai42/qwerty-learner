@@ -28,3 +28,12 @@ export function splitAtWord(sentence: string, form: string): SentencePart[] {
   parts.push({ text: sentence.slice(from), isWord: false })
   return parts
 }
+
+/**
+ * The words to type that have the word of a sentence in them, in lower case. They go from space to space, without the
+ * punctuation around them, as in SentenceTyper. So brigand's is one for brigand, and 60-watt one for watt.
+ */
+export function findTypedWords(sentence: string, form: string): string[] {
+  const parts = sentence.split(/\s+/).filter((part) => splitAtWord(part, form).some(({ isWord }) => isWord))
+  return Array.from(new Set(parts.map((part) => part.toLowerCase().replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, ''))))
+}

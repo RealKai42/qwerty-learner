@@ -1,7 +1,7 @@
 import type { SentenceTyper } from '../SentenceTyper'
 import type { Session, SessionItem, SessionPart } from '../session'
 import type { Sentence } from '../useSentences'
-import { getTarget } from '../useSentences'
+import { getTargets } from '../useSentences'
 import styles from './Flow.module.css'
 import SentenceSource from './SentenceSource'
 import TypedSentence from './TypedSentence'
@@ -98,7 +98,7 @@ type LineProps = Pick<FlowProps, 'typer' | 'isPaused'> & {
 
 function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, isPaused, className, onChoose }: LineProps) {
   const { t } = useTranslation()
-  const target = getTarget(sentence)
+  const targets = getTargets(sentence)
   const { mode } = item
 
   return (
@@ -112,7 +112,7 @@ function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, 
       {part && (
         <p className={styles.part}>{t(part.name === 'single' ? `sentence.parts.single.${part.mode}` : `sentence.parts.${part.name}`)}</p>
       )}
-      <TypedSentence typer={typer} words={words} target={target} isCurrent={isCurrent} isPaused={isPaused} />
+      <TypedSentence typer={typer} words={words} targets={targets} isCurrent={isCurrent} isPaused={isPaused} />
       <p
         data-testid="translation"
         className={classNames(styles.translation, {
