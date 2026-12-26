@@ -83,31 +83,15 @@
   display: inline-block;
   min-width: 0.6em;
   margin-right: 0.05em;
-  border-bottom: 3px solid transparent;
 }
 .typed {
-  color: #15803d;
+  color: #16a34a;
 }
 :global(html.dark) .typed {
   color: #4ade80;
 }
-.due {
-  border-color: #4f46e5;
-}
-:global(html.dark) .due {
-  border-color: #818cf8;
-}
-/* It stays until the right letter comes: the keys until then go nowhere. */
-.stuck {
-  border-color: #dc2626;
-}
 .wrong {
-  border-color: #dc2626;
   color: #dc2626;
-}
-:global(html.dark) .stuck,
-:global(html.dark) .wrong {
-  border-color: #f87171;
 }
 :global(html.dark) .wrong {
   color: #f87171;

@@ -100,205 +100,98 @@ test('a point at the edge belongs to the key that is due', () => {
   expect(user.presses[0].isRescued).toBe(true)
 })
 
-test('the middle of a neighbour is a slip, and does not count', () => {
-  const user = practise(['cancel'])
-  user.tap('v')
-  expect(user.word.at).toBe(0)
-  expect(user.log[0].kind).toBe('slip')
-  user.tap('c')
-  expect(user.word.at).toBe(1)
-  expect(user.wrongCount).toBe(0)
-})
-
-test('typing on after a slip fills in its letter', () => {
+test('a wrong key is one mistake and starts the word over, also the one beside the right key', () => {
   for (const isShown of [true, false]) {
-    const user = practise(['cancel', 'x'], isShown)
-    user.tap('c')
-    user.tap('s', -0.1)
-    user.type('ncel')
-    expect(user.index).toBe(1)
-    expect(user.wrongCount).toBe(0)
-  }
-})
-
-test('after a slip on the first of two equal letters, both ways to go on are right', () => {
-  for (const rest of ['lo', 'llo']) {
-    const user = practise(['pollo', 'x'])
-    user.type('po')
-    user.tap('k')
-    user.type(rest)
-    expect(user.index, rest).toBe(1)
-    expect(user.wrongCount).toBe(0)
-  }
-})
-
-test('typing on without looking after a mistake is one mistake', () => {
-  for (const isShown of [true, false]) {
-    const user = practise(['cancel'], isShown)
-    user.type('cpncel')
-    expect(user.wrongCount).toBe(1)
-  }
-})
-
-test('a shown word stays where it is after a mistake', () => {
-  const user = practise(['cancel'])
-  user.type('cp')
-  expect(user.word.at).toBe(1)
-  expect(user.wrongCount).toBe(1)
-  user.tap('a')
-  expect(user.word.at).toBe(2)
-})
-
-test.describe('starting a shown word over after a mistake', () => {
-  test('the first letter after a break is enough', () => {
-    const user = practise(['analyse', 'x'])
-    user.type('anay')
-    user.wait(600)
-    user.tap('a')
-    expect(user.word.at).toBe(1)
-    expect(user.log[user.log.length - 1].kind).toBe('back')
-    user.type('nalyse')
-    expect(user.index).toBe(1)
-    expect(user.wrongCount).toBe(1)
-  })
-
-  test('a word whose next letter is also its first one', () => {
-    for (const pause of [0, 600]) {
-      const user = practise(['analyse', 'x'])
-      user.type('anp')
-      user.wait(pause)
-      user.type('analyse')
-      expect(user.index).toBe(1)
-      expect(user.wrongCount).toBe(1)
-
-      const other = practise(['analyse', 'x'])
-      other.type('anp')
-      other.wait(pause)
-      other.type('alyse')
-      expect(other.index).toBe(1)
-      expect(other.wrongCount).toBe(1)
+    for (const letter of 'pvb') {
+      const user = practise(['cancel', 'x'], isShown)
+      user.type('can')
+      user.tap(letter)
+      expect(user.word.at).toBe(0)
+      expect(user.word.mistakes).toEqual({ 3: [letter] })
+      user.type('cancel')
+      expect(user.index, letter).toBe(1)
+      expect(user.wrongCount, letter).toBe(1)
     }
-  })
-
-  test('the first letter by chance, and then the one that was due', () => {
-    const user = practise(['analyse', 'x'])
-    user.type('anay')
-    user.wait(600)
-    user.tap('a')
-    user.type('lyse')
-    expect(user.index).toBe(1)
-    expect(user.wrongCount).toBe(1)
-  })
-
-  test('letters that were still on their way do not start the word over', () => {
-    const user = practise(['banana', 'x'])
-    // The `n` was missed, and the hand went on.
-    user.type('bapbna')
-    expect(user.word.at).toBeGreaterThanOrEqual(3)
-  })
-
-  test('every word of CET-4 can be finished from any mistake, in both ways', () => {
-    const wrongKeys = (due: string) => LETTERS.filter((letter) => letter !== due && !isNeighbour(letter, due))
-    const failed: string[] = []
-    readWords('CET4_T.json').forEach((name, n) => {
-      const letters = toLetters(name)
-      if (letters.length < 2) return
-      const place = n % letters.length
-      const wrong = wrongKeys(letters[place])
-      const key = wrong[(n * 7) % wrong.length]
-      for (const pause of [0, 700]) {
-        for (const rest of [letters, letters.slice(place)]) {
-          const user = practise([name, 'x'])
-          user.type(letters.slice(0, place) + key)
-          user.wait(pause)
-          user.type(rest)
-          const [{ isDone, times }] = user.words
-          const isInOrder = times.length === name.length && times.every((time, i) => i === 0 || time >= times[i - 1])
-          if (!isDone || user.wrongCount !== 1 || !isInOrder) failed.push(`${name}, ${key} at ${place}, then ${rest} after ${pause}`)
-        }
-      }
-    })
-    expect(failed).toEqual([])
-  })
-
-  test('a real round on an iPhone, in which the user got stuck', () => {
-    // [time, letter that was due, place in keys and rows from the middle of its key]
-    const touches: [number, string, number, number][] = [
-      [116423, 'a', -0.07, 0.24],
-      [116573, 'n', -0.27, -0.08],
-      [116664, 'a', -0.18, 0.28],
-      [116823, 'l', -3.85, -0.65],
-      [117465, 'l', -8.21, 0.26],
-      [117623, 'l', -2.61, 1.28],
-      [118406, 'l', -8.29, 0.17],
-      [118640, 'l', -2.05, 1.18],
-      [118840, 'l', -8.31, 0.15],
-    ]
-    const own = createLayout(402, 54)
-    const user = practise(['analyse', 'x'], true, own)
-    touches.forEach(([time, due, dx, dy], id) => {
-      const { x, y } = own.keys[due]
-      user.fingers.down(id, x + dx * own.unit, y + dy * own.rowHeight, time)
-      user.fingers.up(id, time + 60)
-    })
-    // The word was started over twice, the second time while it was right.
-    expect(user.word.at).toBe(3)
-    expect(user.wrongCount).toBe(1)
-  })
+  }
 })
 
-test('from memory: the half that faces the right key is a slip, the other one a mistake', () => {
-  const user = practise(['pollution'], false)
-  user.type('poll')
-  user.tap('y', 0.3, 0, 900)
-  expect(user.wrongCount).toBe(0)
-  user.tap('y', -0.2, 0, 900)
-  expect(user.wrongCount).toBe(1)
-})
-
-test('from memory: a neighbour is pressed again, a second one starts over', () => {
-  const user = practise(['pollution'], false)
-  user.type('poll')
-  user.tap('y', -0.2, 0, 900)
-  expect(user.word.at).toBe(4)
-  expect(user.wrongCount).toBe(1)
-  user.tap('y', -0.2, 0, 900)
+test('every new try can be another mistake', () => {
+  const user = practise(['cancel'])
+  for (const typed of ['cap', 'cas', 'q']) {
+    user.type(typed)
+    user.wait(900)
+  }
+  expect(user.word.mistakes).toEqual({ 2: ['p', 's'], 0: ['q'] })
   expect(user.word.at).toBe(0)
-  expect(user.wrongCount).toBe(1)
 })
 
-test('from memory: typing on does not hide a mistake', () => {
-  const user = practise(['horizon'], false)
-  user.type('horiz')
-  user.tap('i', -0.2)
-  user.tap('n')
-  expect(user.word.at).toBe(5)
-  expect(user.wrongCount).toBe(1)
-})
-
-test('from memory: after a neighbour and a break, typing on and starting over are both right', () => {
+test('every word of CET-4, after any mistake, is typed again from its first letter', () => {
   const failed: string[] = []
-  readWords('CET4_T.json').forEach((name) => {
+  readWords('CET4_T.json').forEach((name, n) => {
     const letters = toLetters(name)
     if (letters.length < 2) return
-    for (let place = 1; place < letters.length; place++) {
-      for (const letter of LETTERS.filter((letter) => isNeighbour(letter, letters[place]))) {
-        for (const isFacing of [true, false]) {
-          for (const rest of [letters, letters.slice(place)]) {
-            const word = new WordTyping(name, false)
-            let now = 1000
-            for (const typed of letters.slice(0, place)) word.type(typed, (now += 300))
-            word.type(letter, (now += 300), { isFacing })
-            now += 900
-            for (const typed of rest) word.type(typed, (now += 300))
-            const isRight = word.isDone && word.wrongCount === (isFacing ? 0 : 1) && !word.isPeeked
-            if (!isRight) failed.push(`${name}, ${letter} at ${place}, then ${rest}, facing: ${isFacing}`)
+    for (let place = 0; place < letters.length; place++) {
+      const others = LETTERS.filter((letter) => letter !== letters[place])
+      const key = others[(n * 7 + place) % others.length]
+      for (const isShown of [true, false]) {
+        // The hand types a few more letters until the eyes see the mistake. Or the user starts over at once.
+        for (const typedOn of [0, 1, 2, 3]) {
+          for (const pause of typedOn === 0 ? [0, 700] : [700]) {
+            const user = practise([name, 'x'], isShown)
+            user.type(letters.slice(0, place) + key + letters.slice(place + 1, place + 1 + typedOn))
+            user.wait(pause)
+            user.type(letters)
+            const [{ isDone, times, isPeeked, mistakes }] = user.words
+            const isInOrder = times.length === name.length && times.every((time, i) => i === 0 || time >= times[i - 1])
+            const isOne = user.wrongCount === 1 && Object.values(mistakes).flat().length === 1
+            if (!isDone || !isOne || !isInOrder || isPeeked)
+              failed.push(`${name}, ${key} at ${place}, ${typedOn} more, ${pause}, ${isShown}`)
           }
         }
       }
     }
   })
   expect(failed).toEqual([])
+})
+
+test('a real round on an iPhone, in which the user started over twice', () => {
+  // [time, letter that was due, place in keys and rows from the middle of its key]
+  const touches: [number, string, number, number][] = [
+    [116423, 'a', -0.07, 0.24],
+    [116573, 'n', -0.27, -0.08],
+    [116664, 'a', -0.18, 0.28],
+    [116823, 'l', -3.85, -0.65],
+    [117465, 'l', -8.21, 0.26],
+    [117623, 'l', -2.61, 1.28],
+    [118406, 'l', -8.29, 0.17],
+    [118640, 'l', -2.05, 1.18],
+    [118840, 'l', -8.31, 0.15],
+  ]
+  const own = createLayout(402, 54)
+  const user = practise(['analyse', 'x'], true, own)
+  touches.forEach(([time, due, dx, dy], id) => {
+    const { x, y } = own.keys[due]
+    user.fingers.down(id, x + dx * own.unit, y + dy * own.rowHeight, time)
+    user.fingers.up(id, time + 60)
+  })
+  expect(user.word.at).toBe(3)
+  expect(user.wrongCount).toBe(1)
+})
+
+test('from memory: a finger that only missed the key does not give the answer away', () => {
+  const user = practise(['pollution'], false)
+  for (let i = 0; i < 3; i++) {
+    user.type('poll')
+    user.tap('y', 0.3, 0, 900)
+  }
+  expect(user.wrongCount).toBe(3)
+  expect(user.word.isShown).toBe(false)
+  for (let i = 0; i < 2; i++) {
+    user.type('poll')
+    user.tap('y', -0.2, 0, 900)
+  }
+  expect(user.wrongCount).toBe(5)
+  expect(user.word.isShown).toBe(true)
 })
 
 test('from memory: a far key starts the word over, and the letters on their way do not count', () => {
@@ -327,16 +220,6 @@ test('from memory: one misspelling without a break is one mistake, and does not 
       expect(user.words[0].isPeeked).toBe(false)
     }
   }
-})
-
-test('from memory: after a misspelling the word goes on from where the page shows it', () => {
-  const user = practise(['government', 'x'], false)
-  user.type('goverment', 240)
-  expect(user.word.at).toBe(6)
-  user.wait(900)
-  user.type('ment')
-  expect(user.index).toBe(1)
-  expect(user.wrongCount).toBe(1)
 })
 
 test('from memory: a misspelling with a neighbour in it can be started over', () => {
@@ -428,8 +311,9 @@ test('a finger on a wrong key counts before the next finger', () => {
   const user = practise(['cancel'])
   user.fingers.down(1, keys.v.x, keys.v.y, 1000)
   user.fingers.down(2, keys.a.x, keys.a.y, 1100)
-  expect(user.log.map(({ kind }) => kind)).toEqual(['slip', 'carried'])
-  expect(user.word.at).toBe(2)
+  user.fingers.up(2, 1160)
+  expect(user.log.map(({ kind }) => kind)).toEqual(['wrong', 'ignored'])
+  expect(user.word.at).toBe(0)
 })
 
 test('two thumbs that swap the order of two letters are right in a shown word only', () => {

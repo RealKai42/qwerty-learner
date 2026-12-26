@@ -1,5 +1,5 @@
 import { useReviewCount, useStartReview } from '../components/DailyReview/useDailyReview'
-import { PracticeStatusContext } from '../store'
+import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { donationDialogAtom } from '@/components/Donation'
 import Sheet from '@/components/phone/Sheet'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
@@ -41,6 +41,7 @@ function Content({ onClose }: { onClose: () => void }) {
   const [keySounds, setKeySounds] = useAtom(keySoundsConfigAtom)
   const [isDark, setIsDark] = useAtom(isOpenDarkModeAtom)
   const status = useContext(PracticeStatusContext)
+  const dispatch = useContext(TypingDispatchContext)
   const currentDictId = useAtomValue(currentDictIdAtom)
   const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
   const startReview = useStartReview()
@@ -105,6 +106,13 @@ function Content({ onClose }: { onClose: () => void }) {
             checked={keySounds.isOpen}
             onChange={(isOpen) => setKeySounds((old) => ({ ...old, isOpen }))}
           />
+          {status && dispatch && (
+            <SettingSwitch
+              label={t('header.translation')}
+              checked={status.isTransVisible}
+              onChange={() => dispatch({ type: TypingStateActionType.TOGGLE_TRANS_VISIBLE })}
+            />
+          )}
           <SettingSwitch label={t('header.darkMode')} checked={isDark} onChange={setIsDark} />
           <button
             type="button"

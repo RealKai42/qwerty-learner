@@ -1506,7 +1506,6 @@
     "peeked": "没有打错，有 {{total}} 个看过答案"
   },
   "phone": {
-    "recallMissed": "默写这 {{total}} 个词",
     "practiced": "练过",
     "takeSettings": "也换成备份里的设置",
     "clear": "清空",
@@ -1520,14 +1519,11 @@
     "ownDictsDetail": "在电脑上把单词表导入成词库，存一份备份，再到手机的「设置」里导入，就能在这里练。",
     "menu": "菜单",
     "listenAgain": "再听一遍",
-    "words": "单词数",
     "typeRevealed": "看着打一遍，再往下走",
     "recallTip": "想不起来，按住横线看一眼",
-    "copyTip": "看着单词打，按偏了接着打就行",
     "resumed": "接着上次，从第 {{number}} 个词开始",
     "prevWord": "上一个词",
     "nextWord": "下一个词",
-    "place": "第 {{number}} 个，共 {{total}} 个",
     "otherDictionary": "换一本词典",
     "review": "今日复习",
     "dictionaries": "词典",

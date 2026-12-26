@@ -18,7 +18,6 @@ import {
   RetypePicture,
   ReviewPicture,
   SentencePicture,
-  SlipPicture,
 } from './pictures'
 import { useLeaveWithEscape } from './useLeaveWithEscape'
 import logo from '@/assets/logo.svg'
@@ -139,19 +138,9 @@ export default function AboutPage() {
           </section>
 
           <FeatureGroup title="打一遍，记一遍" description="看着单词，一个字母一个字母地打出来。拼写、发音和意思，一起记住。">
-            {isPhone ? (
-              <FeatureCard
-                isWide
-                title="按偏了，接着打"
-                description="看着打的时候，手指碰到旁边的键不算你错。真打错了，把那个字母打对就能接着打。"
-              >
-                <SlipPicture />
-              </FeatureCard>
-            ) : (
-              <FeatureCard isWide title="打错了，就从头再打" description="错一个字母，整个词重来。手指记住的，都是对的拼法。">
-                <RetypePicture />
-              </FeatureCard>
-            )}
+            <FeatureCard isWide title="打错了，就从头再打" description="错一个字母，整个词重来。手指记住的，都是对的拼法。">
+              <RetypePicture />
+            </FeatureCard>
             <FeatureCard title="一边打，一边听" description="每个词都会读给你听。美音、英音随你选，还可以调快慢。">
               <ListenPicture />
             </FeatureCard>

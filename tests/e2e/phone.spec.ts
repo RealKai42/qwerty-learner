@@ -71,26 +71,50 @@ test('a keyboard that is connected to the phone leaves the records as they are o
   expect((await readTable(page, 'wordRecords'))[0]).not.toHaveProperty('isPhone')
 })
 
-test('a finger on the key beside is no mistake, and another letter is one', async ({ page }) => {
-  await openWords(page, ['cancel', 'remote'])
-  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
-  // `x` is beside `c`, and `s` beside `a`.
-  await touchKeys(page, 'xcs')
-  await touchKeys(page, 'ancel')
-  await typePhoneWord(page, 'remote')
-  await expect(phoneResults(page)).toBeVisible()
-  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0, 0])
-})
-
-test('after a mistake, both going on and starting over are right', async ({ page }) => {
+test('a wrong key starts the word over, also the one beside the right key', async ({ page }) => {
   await openWords(page, ['numerous', 'govern', 'cancel'])
   await expect.poll(() => readPhoneWord(page)).toBe('numerous')
-  await touchKeys(page, 'nqumerous')
+  const typed = page.getByTestId('phone-word').locator('[data-index][class*=typed]')
+  await touchKeys(page, 'num')
+  await expect(typed).toHaveCount(3)
+  // `r` is beside `e`.
+  await touchKey(page, 'r')
+  await expect(typed).toHaveCount(0)
+  await touchKeys(page, 'numerous')
   await expect.poll(() => readPhoneWord(page)).toBe('govern')
   await touchKeys(page, 'goq')
   await touchKeys(page, 'govern')
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
-  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([1, 1])
+  const records = await readTable(page, 'wordRecords')
+  expect(records.map(({ wrongCount, mistakes }) => ({ wrongCount, mistakes }))).toEqual([
+    { wrongCount: 1, mistakes: { 3: ['r'] } },
+    { wrongCount: 1, mistakes: { 2: ['q'] } },
+  ])
+})
+
+test('the page looks as on a computer: the word, its sound, its meaning and an example between the words beside it', async ({ page }) => {
+  await openWords(page, ['cancel', 'numerous', 'govern'])
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('numerous')
+  const practice = page.getByTestId('phone-practice')
+  const parts = [
+    practice.getByRole('button', { name: '上一个词' }),
+    page.getByTestId('phone-word'),
+    practice.getByRole('button', { name: /发音/ }),
+    practice.getByText('numerous 的释义'),
+    practice.getByText('WPM'),
+  ]
+  const tops = []
+  for (const part of parts) tops.push((await part.boundingBox())?.y ?? NaN)
+  expect(tops).toEqual([...tops].sort((a, b) => a - b))
+  await expect(practice.getByRole('button', { name: '上一个词' })).toContainText('cancel')
+  await expect(practice.getByRole('button', { name: '下一个词' })).toContainText('govern')
+
+  // From memory, the next word stays a secret.
+  await page.getByRole('button', { name: '默写', exact: true }).click()
+  await expect(practice.getByRole('button', { name: '下一个词' })).toContainText('______')
+  await practice.getByRole('button', { name: '上一个词' }).tap()
+  await expect(practice.getByRole('button', { name: '上一个词' })).toBeHidden()
 })
 
 for (const way of ['skips the word', 'refreshes the page']) {
@@ -268,11 +292,11 @@ test('a touch below the keys is no key', async ({ page }) => {
 test('the results lead on: from memory, only the missed words, again and to the next chapter', async ({ page }) => {
   await openWords(page, ['cancel', 'remote'])
   await touchKeys(page, 'cp')
-  await touchKeys(page, 'ancel')
+  await touchKeys(page, 'cancel')
   await typePhoneWord(page, 'remote')
   const results = phoneResults(page)
   await expect(results.getByText('cancel 的释义')).toBeVisible()
-  for (const name of ['默写本章', '默写这 1 个词', '重复本章']) await expect(results.getByRole('button', { name })).toBeInViewport()
+  for (const name of ['默写本章', '再练这 1 个词', '重复本章']) await expect(results.getByRole('button', { name })).toBeInViewport()
 
   // A thumb that was still typing does not choose anything.
   await page.waitForTimeout(600)
@@ -283,8 +307,8 @@ test('the results lead on: from memory, only the missed words, again and to the 
   // From memory, a wrong letter starts the word over.
   await touchKeys(page, 'remote')
   await page.waitForTimeout(600)
-  await results.getByRole('button', { name: '默写这 1 个词' }).click()
-  await expect(page.getByText('1/1', { exact: true })).toBeVisible()
+  await results.getByRole('button', { name: '再练这 1 个词' }).click()
+  await expect(results).toBeHidden()
   await touchKeys(page, 'remote')
   await expect(results).toBeVisible()
 })
@@ -313,6 +337,8 @@ test('every switch of the menu works, and stays over a refresh', async ({ page }
   await page.getByRole('button', { name: '全部设置' }).click()
   await expect(page).toHaveURL(/\/settings$/)
   for (const [name, checked] of after) {
+    // As on a computer, this one belongs to the visit.
+    if (name === '释义') continue
     const inSettings = page.getByRole('switch', { name: name === '按键音' ? '打字时播放按键音' : String(name), exact: true })
     await expect(inSettings).toHaveAttribute('aria-checked', String(checked))
   }
