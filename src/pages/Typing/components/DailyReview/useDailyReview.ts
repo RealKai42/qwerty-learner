@@ -1,3 +1,4 @@
+import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useListPractice } from '@/hooks/useListPractice'
 import { currentDictInfoAtom } from '@/store'
 import { customDictsVersionAtom } from '@/store/customDictsAtom'
@@ -43,14 +44,7 @@ export function useStartReview() {
   const { language } = useAtomValue(currentDictInfoAtom)
   const { start } = useListPractice()
   const isLoadingRef = useRef(false)
-  // The dictionaries can take a while. The review must not open after the user has left.
-  const isOpenRef = useRef(true)
-  useEffect(() => {
-    isOpenRef.current = true
-    return () => {
-      isOpenRef.current = false
-    }
-  }, [])
+  const isOpenRef = useIsOpenRef()
 
   /** Returns whether there was a word to review. */
   return useCallback(
@@ -69,6 +63,6 @@ export function useStartReview() {
         isLoadingRef.current = false
       }
     },
-    [language, start, t],
+    [isOpenRef, language, start, t],
   )
 }
