@@ -43,6 +43,14 @@ export function useStartReview() {
   const { language } = useAtomValue(currentDictInfoAtom)
   const { start } = useListPractice()
   const isLoadingRef = useRef(false)
+  // The dictionaries can take a while. The review must not open after the user has left.
+  const isOpenRef = useRef(true)
+  useEffect(() => {
+    isOpenRef.current = true
+    return () => {
+      isOpenRef.current = false
+    }
+  }, [])
 
   /** Returns whether there was a word to review. */
   return useCallback(
@@ -51,11 +59,11 @@ export function useStartReview() {
       isLoadingRef.current = true
       try {
         const words = await startTodaysReview(language, options)
-        if (words.length > 0) start(DAILY_REVIEW_ID, words)
+        if (words.length > 0 && isOpenRef.current) start(DAILY_REVIEW_ID, words)
         return words.length > 0
       } catch (error) {
         console.error('Failed to start the review:', error)
-        showNotice(t('errorBook.practiceFailed'))
+        if (isOpenRef.current) showNotice(t('errorBook.practiceFailed'))
         return true
       } finally {
         isLoadingRef.current = false
