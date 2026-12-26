@@ -170,9 +170,8 @@ export default function ArticlePage({ id }: { id: string }) {
     }
   }, [missingRound, article, id])
 
-  const name =
-    article && (article.library ? (i18n.language === 'en' ? article.library.title : article.library.titleZh) : article.text?.name)
-  useDocumentTitle(name ?? t('sentence.switch.articles'))
+  const libraryName = article?.library && (i18n.language === 'en' ? article.library.title : article.library.titleZh)
+  useDocumentTitle(libraryName ?? t('sentence.switch.articles'))
 
   const isTyping = status === 'ready' && !!article && !!round && (!outcome || !!exercise) && !needsKeyboard
   const isResult = !!outcome && !exercise

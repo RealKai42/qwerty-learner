@@ -8,6 +8,8 @@ import IconX from '~icons/tabler/x'
 
 type PageFrameProps = {
   title: string
+  /** Names the tab where `title` is a name that the user gave, see `useDocumentTitle`. */
+  tabTitle?: string
   /** A short note beside the title, such as a count. */
   meta?: string
   actions?: ReactNode
@@ -16,9 +18,9 @@ type PageFrameProps = {
 }
 
 /** The title and the content of a page in the shell, beside the sidebar. */
-export default function PageFrame({ title, meta, actions, onClose, children }: PageFrameProps) {
+export default function PageFrame({ title, tabTitle = title, meta, actions, onClose, children }: PageFrameProps) {
   const { t } = useTranslation()
-  useDocumentTitle(title)
+  useDocumentTitle(tabTitle)
   return (
     <div className="relative flex min-h-0 w-full max-w-5xl flex-1 flex-col overflow-hidden px-4 pb-2 pt-2 lg:px-8">
       {/* In a narrow window the actions move below the title. */}
