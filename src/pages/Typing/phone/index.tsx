@@ -2,6 +2,7 @@ import ReviewNote from '../components/DailyReview/ReviewNote'
 import KnownWord from '../components/WordPanel/components/Word/KnownWord'
 import SaveWord from '../components/WordPanel/components/Word/SaveWord'
 import { useMarkedWord } from '../hooks/useMarkedWord'
+import { useMovedOn } from '../hooks/useMovedOn'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
 import ChapterNumbers from './ChapterNumbers'
@@ -280,9 +281,16 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   const { word, typing } = attemptRef.current
   const isRevealed = isDictation && typing.isShown
+  const movedOn = useMovedOn()
   const isFirstRecall = isDictation && !hasPeeked
   const note = isRevealed ? (
     t('phone.typeRevealed')
+  ) : movedOn ? (
+    movedOn.back ? (
+      <UndoToast text={movedOn.text} action={movedOn.back.text} onUndo={movedOn.back.goBack} />
+    ) : (
+      movedOn.text
+    )
   ) : !isTyping && (resumedIndex === index || (index > 0 && !hasBegunRef.current)) ? (
     t('phone.resumed', { number: index + 1 })
   ) : isFirstRecall ? (

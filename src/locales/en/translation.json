@@ -892,7 +892,11 @@
     "restart": "Restart",
     "restarted": "Chapter restarted",
     "resumed": "Continuing at word {{number}}",
-    "fromBeginning": "Start over"
+    "fromBeginning": "Start over",
+    "nextChapter": "{{from}} is done. On to {{to}}",
+    "backTo": "Back to {{name}}",
+    "lastChapterDone": "The last chapter is done. Type it again, or choose another dictionary",
+    "reviewDone": "{{review}} is done. On to {{name}}"
   },
   "dictation": {
     "hideAll": "Hide all",

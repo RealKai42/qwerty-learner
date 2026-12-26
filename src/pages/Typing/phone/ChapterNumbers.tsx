@@ -20,7 +20,7 @@ export default function ChapterNumbers({ tip }: { tip: ReactNode }) {
         <InfoBox info={`${timerData.accuracy}%`} description={t('result.accuracy')} />
       </div>
       <div role="status" className="absolute inset-x-0 bottom-1 flex justify-center px-5 text-sm text-gray-500 dark:text-gray-400">
-        {tip && <div className="bg-white py-1 dark:bg-gray-900">{tip}</div>}
+        {tip && <div className="bg-white py-1 [text-wrap:balance] dark:bg-gray-900">{tip}</div>}
       </div>
     </div>
   )

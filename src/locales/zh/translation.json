@@ -892,7 +892,11 @@
     "restart": "重新开始",
     "restarted": "已重新开始本章",
     "resumed": "从第 {{number}} 个词继续",
-    "fromBeginning": "从头开始"
+    "fromBeginning": "从头开始",
+    "nextChapter": "{{from}}打完了，接着{{to}}",
+    "backTo": "回{{name}}",
+    "lastChapterDone": "最后一章打完了，可以再打一遍，或换一本词典",
+    "reviewDone": "{{review}}做完了，接着{{name}}"
   },
   "dictation": {
     "hideAll": "全部隐藏",

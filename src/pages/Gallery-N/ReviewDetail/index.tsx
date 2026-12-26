@@ -1,12 +1,13 @@
 import type { TErrorWordData } from '../hooks/useErrorWords'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import type { Dictionary } from '@/typings'
 import { timeStamp2String } from '@/utils'
 import type { ReviewRecord } from '@/utils/db/record'
 import { REVIEW_LENGTH, generateNewWordReviewRecord, useGetLatestReviewRecord } from '@/utils/db/review-record'
 import * as Progress from '@radix-ui/react-progress'
-import { useAtom, useSetAtom } from 'jotai'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
@@ -16,6 +17,9 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
+  const place = useAtomValue(currentPlaceAtom)
+  // After a finished chapter, the next one is the place to go back to.
+  const chapterAfter = place?.dictId === currentDictId ? place.chapter : currentChapter
   const navigate = useNavigate()
 
   const openReview = (reviewRecord: ReviewRecord | undefined) => {
@@ -23,7 +27,7 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
       isReviewMode: true,
       reviewRecord,
       // The chapter is -1 during a review, which is not a place to go back to.
-      returnTo: old.isReviewMode || currentChapter < 0 ? old.returnTo : { dictId: currentDictId, chapter: currentChapter },
+      returnTo: old.isReviewMode || currentChapter < 0 ? old.returnTo : { dictId: currentDictId, chapter: chapterAfter },
     }))
     setCurrentDictId(dict.id)
     setCurrentChapter(-1)

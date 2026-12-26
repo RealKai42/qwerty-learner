@@ -24,15 +24,17 @@ import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
+import { areResultsOpen } from './utils/openResults'
 import { loadPolyfills } from './utils/polyfills'
 import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
 import { isOpenDarkModeAtom } from '@/store'
+import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
-import { useAtomValue } from 'jotai'
+import { getDefaultStore, useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import process from 'process'
 import React, { Suspense, useLayoutEffect } from 'react'
@@ -127,7 +129,14 @@ function Root() {
 
 const container = document.getElementById('root')
 
-loadPolyfills().then(() => {
+/** The results of a chapter are gone with the page that showed them. This one opens where the user goes on. */
+async function leaveFinishedChapter() {
+  const store = getDefaultStore()
+  if (store.get(isAtFinishedAtom) && !(await areResultsOpen())) store.set(leaveFinishedAtom)
+}
+
+loadPolyfills().then(async () => {
+  await leaveFinishedChapter().catch((error) => console.error('接着下一章时出错：', error))
   dropFinishedChapterPlaces()
   container && createRoot(container).render(<Root />)
 })
