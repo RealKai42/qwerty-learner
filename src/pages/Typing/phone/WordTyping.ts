@@ -1,5 +1,5 @@
-import type { KeyboardLayout, Reach } from './keyboard'
-import { isNeighbour, isWithin, keyAt } from './keyboard'
+import type { KeyboardLayout, Reach } from './keyLayout'
+import { isNeighbour, isWithin, keyAt } from './keyLayout'
 
 /**
  * After a mistake the hand types on until it is seen. A break this much longer than the usual time between two keys says

@@ -2,7 +2,7 @@ import type { Press } from '@/pages/Typing/phone/Fingers'
 import { Fingers } from '@/pages/Typing/phone/Fingers'
 import type { TypeResult } from '@/pages/Typing/phone/WordTyping'
 import { WordTyping, createRhythm } from '@/pages/Typing/phone/WordTyping'
-import { createLayout, isNeighbour, keyAt, learnShift } from '@/pages/Typing/phone/keyboard'
+import { createLayout, isNeighbour, keyAt, learnShift } from '@/pages/Typing/phone/keyLayout'
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 

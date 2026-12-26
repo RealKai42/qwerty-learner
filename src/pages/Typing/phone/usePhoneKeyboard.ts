@@ -1,5 +1,5 @@
-import type { Touch } from './keyboard'
-import { ROWS, createLayout, learnShift, offset } from './keyboard'
+import type { Touch } from './keyLayout'
+import { ROWS, createLayout, learnShift, offset } from './keyLayout'
 import { phoneThumbAtom } from '@/store/phoneAtom'
 import { useAtom } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
