@@ -63,7 +63,7 @@ export const entry = (name: string, more: Row = {}): Row => ({
 
 /** A browser with a storage of its own, as on another computer. Nothing is saved in it before. */
 export async function openDevice(browser: Browser, path = '/'): Promise<Page> {
-  const context = await browser.newContext()
+  const context = await browser.newContext({ viewport: { width: 1280, height: 720 }, hasTouch: false })
   await context.route('**/dict.youdao.com/**', (route) => route.abort())
   const page = await context.newPage()
   await page.goto(path)

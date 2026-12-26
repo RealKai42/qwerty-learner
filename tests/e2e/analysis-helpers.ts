@@ -10,6 +10,7 @@ export type WordRecord = {
   dict?: string
   chapter?: number | null
   dictation?: string
+  isPhone?: boolean
 }
 export type ChapterRecord = {
   daysAgo: number
@@ -18,6 +19,7 @@ export type ChapterRecord = {
   wordCount?: number
   rightCount?: number
   dict?: string
+  isPhone?: boolean
 }
 
 /** Opens the statistics with these records, oldest first. */
@@ -51,8 +53,9 @@ export async function openWithRecords(page: Page, words: WordRecord[], chapters:
               timeStamp: getTimeStamp(daysAgo, hour),
             }),
           )
-          chapters.forEach(({ daysAgo, chapter, time, wordCount = 20, rightCount = 20, dict = 'cet4' }) =>
+          chapters.forEach(({ daysAgo, chapter, time, wordCount = 20, rightCount = 20, dict = 'cet4', ...more }) =>
             transaction.objectStore('chapterRecords').add({
+              ...more,
               dict,
               chapter,
               time,

@@ -21,7 +21,10 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
   if (practices.size === 0) return null
 
   return (
-    <section aria-label={t('gallery.recent.label')} className="mb-7 grid grid-cols-2 gap-3 lg:grid-cols-3">
+    <section
+      aria-label={t('gallery.recent.label')}
+      className="mb-7 grid grid-cols-2 gap-3 phone:mb-5 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3"
+    >
       {Array.from(practices)
         .slice(0, 3)
         .map(([id, { place, isAtEnd, isFinished }], position) => {
@@ -57,7 +60,10 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
                 onClick={() => onOpen(id)}
                 className="min-w-0 flex-1 rounded-lg py-3 pl-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
               >
-                <span className="block truncate text-[15px] font-medium leading-5 text-gray-900 dark:text-gray-100" title={name}>
+                <span
+                  className="block truncate text-[15px] font-medium leading-5 text-gray-900 phone:line-clamp-2 phone:whitespace-normal phone:text-base phone:leading-snug dark:text-gray-100"
+                  title={name}
+                >
                   {name}
                 </span>
                 <span className="mt-0.5 block truncate text-[13px] tabular-nums leading-5 text-gray-500 dark:text-gray-300">{status}</span>
@@ -66,7 +72,7 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
                 type="button"
                 aria-label={next || startsAgain ? `${name} ${action}` : t('gallery.recent.continueName', { name })}
                 onClick={onContinue}
-                className={`mx-3 h-8 shrink-0 whitespace-nowrap rounded-md px-3.5 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 ${
+                className={`mx-3 h-8 shrink-0 whitespace-nowrap rounded-md px-3.5 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 phone:h-11 phone:text-[15px] dark:focus-visible:ring-offset-gray-900 ${
                   isCurrent
                     ? 'bg-indigo-600 text-white hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400'
                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'

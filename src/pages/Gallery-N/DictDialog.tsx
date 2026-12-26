@@ -20,7 +20,7 @@ export default function DictDialog({ dictId, openerRef, onChange }: DictDialogPr
   return (
     <Dialog open={!!dictId} onOpenChange={(isOpen) => !isOpen && onChange(undefined)}>
       <DialogContent
-        className="w-[56rem] max-w-[calc(100vw-2rem)] !rounded-xl p-7"
+        className="w-[56rem] max-w-[calc(100vw-2rem)] !rounded-xl p-7 phone:max-h-[calc(100dvh-1rem)] phone:max-w-[calc(100vw-1rem)] phone:overflow-y-auto phone:overscroll-contain phone:p-5"
         aria-describedby={undefined}
         onCloseAutoFocus={(event) => {
           event.preventDefault()

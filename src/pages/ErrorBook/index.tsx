@@ -201,16 +201,20 @@ export default function ErrorBook() {
               <>
                 <SelectBox
                   label={t('errorBook.sort.label')}
-                  className="w-40"
+                  className="w-40 phone:w-44"
                   value={sortType}
                   options={SORT_TYPES.map((value) => ({ value, name: t(`errorBook.sort.${value}`) }))}
                   onChange={setSort}
                 />
                 <DropdownExport renderRecords={sortedRecords} />
-                <PracticeListButtons listId={ERROR_BOOK_ID} isPreparing={isPreparing} disabled={!canPractice} onStart={startPractice} />
               </>
             )}
           </>
+        }
+        mainAction={
+          languageRecords.length > 0 && (
+            <PracticeListButtons listId={ERROR_BOOK_ID} isPreparing={isPreparing} disabled={!canPractice} onStart={startPractice} />
+          )
         }
         onClose={onBack}
       >
@@ -231,7 +235,7 @@ export default function ErrorBook() {
             key={`${language}-${sortType}-${currentPage}`}
             ref={scrollRef}
             tabIndex={-1}
-            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none"
+            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none phone:-mx-4 phone:mt-0 phone:overscroll-contain phone:px-4"
           >
             {renderRecords.map((record) => (
               <ErrorRow key={`${record.dict}-${record.word}`} record={record} onDelete={() => handleDelete(record)} />

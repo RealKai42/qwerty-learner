@@ -16,6 +16,7 @@ import { hasKeyboardStats } from './stats/summarize'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useScrollMemory } from '@/hooks/usePageMemory'
 import { isOpenDarkModeAtom } from '@/store'
@@ -32,6 +33,7 @@ const GROUPS = ['words', 'sentences', 'articles', 'practice', 'speed', 'keyboard
 export default function Analysis() {
   const { t, i18n } = useTranslation()
   const setIsOpenDarkMode = useSetAtom(isOpenDarkModeAtom)
+  const isPhone = useIsPhone()
   const stats = useStats()
   const [today] = useState(() => toDay(new Date()))
 
@@ -71,29 +73,41 @@ export default function Analysis() {
   return (
     <PageFrame
       title={t('analysis.title')}
+      meta={isPhone ? t('phone.recordsHere') : undefined}
       actions={
         stats &&
         !isEmpty && (
-          <>
-            <nav aria-label={t('analysis.title')} className="flex">
-              {groups.map((group) => (
-                <button
-                  key={group}
-                  type="button"
-                  onClick={() => showGroup(group)}
-                  className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-300 dark:hover:bg-gray-800"
-                >
-                  {t(`analysis.groups.${group}`)}
-                </button>
-              ))}
-            </nav>
-            {posters.length > 0 && (
-              <button type="button" className={`ml-1 gap-1.5 !px-3 ${OUTLINE_BUTTON}`} onClick={() => openShare(posters[0].kind)}>
-                <IconShare className="h-4 w-4" />
-                {t('analysis.share.button')}
+          <nav
+            aria-label={t('analysis.title')}
+            className="flex phone:-mx-2 phone:min-w-0 phone:flex-1 phone:overflow-x-auto phone:[scrollbar-width:none]"
+          >
+            {groups.map((group) => (
+              <button
+                key={group}
+                type="button"
+                onClick={() => showGroup(group)}
+                className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:min-w-[2.75rem] phone:px-2 phone:text-[15px] dark:text-gray-300 dark:hover:bg-gray-800"
+              >
+                {t(`analysis.groups.${group}`)}
               </button>
-            )}
-          </>
+            ))}
+          </nav>
+        )
+      }
+      sideAction={
+        stats &&
+        !isEmpty &&
+        posters.length > 0 && (
+          <button
+            type="button"
+            aria-label={t('analysis.share.button')}
+            className={`ml-1 gap-1.5 !px-3 ${OUTLINE_BUTTON} phone:!border-0`}
+            onClick={() => openShare(posters[0].kind)}
+          >
+            <IconShare className="h-4 w-4 phone:h-5 phone:w-5" />
+            {/* The dialog gives the focus back to what was pressed, and that must not be this span. */}
+            <span className="pointer-events-none phone:hidden">{t('analysis.share.button')}</span>
+          </button>
         )
       }
       onClose={onBack}
@@ -115,7 +129,7 @@ export default function Analysis() {
             <div
               ref={scrollRef}
               tabIndex={-1}
-              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none dark:divide-gray-700 dark:border-gray-700`}
+              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none phone:-mx-4 phone:mt-0 phone:overscroll-contain phone:px-4 dark:divide-gray-700 dark:border-gray-700`}
             >
               <YearReviewBand days={stats.days} />
               {has.words && <WordsSection stats={stats} today={today} />}

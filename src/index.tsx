@@ -1,6 +1,8 @@
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
 import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
+import { renderPhoneRoutes } from './components/phone/PhoneRoutes'
+import { useIsPhone } from './hooks/useIsPhone'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
@@ -52,6 +54,9 @@ function Root() {
   // In the same frame as the switch that changes it.
   useLayoutEffect(() => applyTheme(darkMode), [darkMode])
 
+  const isPhone = useIsPhone()
+  // For the styles of a phone, before the first paint.
+  useLayoutEffect(() => void document.documentElement.classList.toggle('phone', isPhone), [isPhone])
   const isPhoneWidth = useIsPhoneWidth()
   const aboutPage = i18n.language === 'en' ? <EnglishAboutPage /> : <AboutPage />
 
@@ -61,7 +66,9 @@ function Root() {
         <PageErrorBoundary>
           <Suspense fallback={<Loading />}>
             <Routes>
-              {isPhoneWidth ? (
+              {isPhone ? (
+                renderPhoneRoutes(aboutPage)
+              ) : isPhoneWidth ? (
                 <Route path="/*" element={<Navigate to="/mobile" replace />} />
               ) : (
                 <>
@@ -104,7 +111,7 @@ function Root() {
                 </>
               )}
               <Route path="/about" element={aboutPage} />
-              {/* Where phones land. Unlike /about, it makes room for the practice once the window is wide enough. */}
+              {/* Where narrow windows land. Unlike /about, it makes room for the practice once the window is wide enough. */}
               <Route path="/mobile" element={isPhoneWidth ? aboutPage : <Navigate to="/" replace />} />
             </Routes>
           </Suspense>

@@ -4,7 +4,7 @@ import Story from './Story'
 import type { Amount } from './amounts'
 import { AMOUNTS, DEFAULT_AMOUNT, MILESTONE_AMOUNT, QR_CODES, SERVER_COST_PER_DAY, isSpecialAmount, toServerDays } from './amounts'
 import { townArt, townNight } from './art/dialog.js'
-import { drawKeepsake, toDataUrl, toPng } from './art/picture'
+import { drawKeepsake, toPng } from './art/picture'
 import { pickWords } from './art/words.js'
 import { loadDonationFonts } from './fonts'
 import styles from './index.module.css'
@@ -18,9 +18,12 @@ import { readPracticeStats, readPracticedWords } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
 import { GHOST_BUTTON, ICON_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { useCloseOnBack } from '@/hooks/useCloseOnBack'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
+import { toDataUrl } from '@/utils/toDataUrl'
 import { Dialog, RadioGroup, Transition } from '@headlessui/react'
 import dayjs from 'dayjs'
 import { useAtom, useAtomValue } from 'jotai'
@@ -43,6 +46,7 @@ type Content = { dialog: DonationDialogState; stats: PracticeStats }
 
 export default function DonationDialog() {
   const [dialog, setDialog] = useAtom(donationDialogAtom)
+  useCloseOnBack(useIsPhone() && dialog !== null, () => setDialog(null))
   // Keeps up with other tabs while the dialog is closed.
   useAtomValue(donationHistoryAtom)
   // The content stays while the dialog fades out.

@@ -94,5 +94,11 @@ module.exports = {
       backgroundOpacity: ['dark'],
     },
   },
-  plugins: [require('@headlessui/tailwindcss'), require('@tailwindcss/forms'), require('tailwindcss-animate')],
+  plugins: [
+    // The site of a phone. `src/index.tsx` sets the class.
+    ({ addVariant }) => addVariant('phone', 'html.phone &'),
+    require('@headlessui/tailwindcss'),
+    require('@tailwindcss/forms'),
+    require('tailwindcss-animate'),
+  ],
 }

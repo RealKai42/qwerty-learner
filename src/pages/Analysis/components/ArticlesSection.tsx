@@ -5,6 +5,7 @@ import Chips from './Chips'
 import { Figure, Section, Totals } from './Section'
 import { GHOST_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { getArticleUrl } from '@/pages/Articles/articleState'
 import { toDay } from '@/utils/review/schedule'
 import { useState } from 'react'
@@ -37,6 +38,7 @@ function Rounds({ rounds }: { rounds: RoundStats[] }) {
 
 function ArticleRow({ article, today }: { article: ArticleStats; today: number }) {
   const { t, i18n } = useTranslation()
+  const isPhone = useIsPhone()
   const navigate = useNavigate()
   const state = useNextPageState()
   const { id, name, nameZh, rounds, progress, lineCount } = article
@@ -60,7 +62,8 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
     <li>
       <button
         type="button"
-        disabled={name === undefined}
+        // The articles are only typed on a computer so far.
+        disabled={isPhone || name === undefined}
         onClick={() => navigate(getArticleUrl(id), { state: { ...state, isFromList: false } })}
         className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 enabled:hover:bg-gray-100 dark:enabled:hover:bg-gray-800 md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
       >
@@ -92,6 +95,7 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
 /** The articles: which ones are typed to the end, and whether a second round was faster. */
 export default function ArticlesSection({ texts, today }: { texts: TextStats; today: number }) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const [isShowingAll, setIsShowingAll] = useState(false)
   const { articles, articleTotals: totals, articleMistakes } = texts
   const finished = articles.filter(isFinishedArticle)
@@ -116,7 +120,7 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
           ? t('analysis.articles.title', { total: finished.length })
           : t('analysis.articles.started', { total: articles.length })
       }
-      note={note}
+      note={isPhone ? note : `${note}${t('analysis.articles.openRow')}`}
     >
       <Totals
         totals={[

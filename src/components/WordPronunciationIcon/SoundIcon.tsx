@@ -6,7 +6,10 @@ import IconVolumeOff from '~icons/tabler/volume-off'
 
 const volumeIcons = [VolumeIcon, VolumeLowIcon, VolumeMediumIcon, VolumeHighIcon]
 
-export const SoundIcon = ({ duration = 500, animated = false, onClick, iconClassName, className, label, error }: SoundIconProps) => {
+type SoundPictureProps = Pick<SoundIconProps, 'animated' | 'duration' | 'error'> & { className?: string }
+
+/** The loudspeaker alone, for a button that has more to show. */
+export const SoundPicture = ({ duration = 500, animated = false, error, className }: SoundPictureProps) => {
   const [animationFrameIndex, setAnimationFrameIndex] = useState(0)
 
   useEffect(() => {
@@ -23,7 +26,10 @@ export const SoundIcon = ({ duration = 500, animated = false, onClick, iconClass
   }, [animated, animationFrameIndex])
 
   const Icon = error ? IconVolumeOff : volumeIcons[animationFrameIndex]
+  return <Icon className={className} />
+}
 
+export const SoundIcon = ({ duration, animated, onClick, iconClassName, className, label, error }: SoundIconProps) => {
   return (
     <button
       type="button"
@@ -36,7 +42,7 @@ export const SoundIcon = ({ duration = 500, animated = false, onClick, iconClass
         blurUnlessTabbed(e.currentTarget)
       }}
     >
-      <Icon className={iconClassName} />
+      <SoundPicture duration={duration} animated={animated} error={error} className={iconClassName} />
     </button>
   )
 }
