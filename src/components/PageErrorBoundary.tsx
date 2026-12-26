@@ -24,22 +24,27 @@ const LEAVING_WAIT = 10_000
 let leftAt = -Infinity
 window.addEventListener('beforeunload', () => (leftAt = performance.now()))
 
+const isLeaving = () => performance.now() - leftAt < LEAVING_TIME
+
 let reloading: Promise<boolean> | undefined
+
+async function waitToLeave(): Promise<false> {
+  await new Promise((resolve) => setTimeout(resolve, LEAVING_WAIT))
+  return false
+}
 
 /** A new release removes the files of the old one. A tab that is still open gets the new files with a reload. */
 async function reloadForNewRelease(): Promise<boolean> {
   const { pathname } = window.location
   // Firefox stops the files of a page that still loads when the person leaves it. A reload would bring them back here.
-  if (performance.now() - leftAt < LEAVING_TIME) {
-    await new Promise((resolve) => setTimeout(resolve, LEAVING_WAIT))
-    return false
-  }
+  if (isLeaving()) return waitToLeave()
   try {
     if (Date.now() - Number(sessionStorage.getItem(RELOADED_AT_KEY)) < RELOAD_INTERVAL) return false
     // Without a connection, a reload would replace the page with an error of the browser.
     await fetch(REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner/' : '/', { method: 'HEAD', cache: 'no-store' })
-    // The person may have gone back to the practice in the meantime.
+    // The person may have gone back to the practice or to another address in the meantime.
     if (window.location.pathname !== pathname) return false
+    if (isLeaving()) return waitToLeave()
     sessionStorage.setItem(RELOADED_AT_KEY, String(Date.now()))
   } catch {
     return false

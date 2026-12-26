@@ -260,6 +260,34 @@ test('someone who leaves while a page still loads is not brought back', async ({
   expect(checks).toBe(0)
 })
 
+test('someone who leaves while the site looks for a new release is not brought back', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.route('**/assets/index-*.js', (route) => route.abort())
+  let answer: () => void = () => undefined
+  const isLeaving = new Promise<void>((resolve) => (answer = resolve))
+  await page.route('**/', async (route) => {
+    if (route.request().method() !== 'HEAD') return route.fallback()
+    await isLeaving
+    await route.fulfill({ status: 200 }).catch(() => undefined)
+  })
+  const check = page.waitForRequest((request) => request.method() === 'HEAD')
+  await page.getByRole('link', { name: '查看数据统计' }).click()
+  await check
+
+  // The answer comes after the user has left, and before the next page has arrived.
+  await page.route('**/friend-links', async (route) => {
+    await page.unroute('**/assets/index-*.js')
+    answer()
+    await page.waitForTimeout(1500)
+    await route.continue()
+  })
+  await page.evaluate(() => window.location.assign('/friend-links'))
+  await expect(page.getByRole('heading', { name: '友情链接' })).toBeVisible()
+  await page.waitForTimeout(500)
+  await expect(page).toHaveURL(/\/friend-links$/)
+})
+
 test('a look at other pages keeps the place, the mistakes and the time of the chapter', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
