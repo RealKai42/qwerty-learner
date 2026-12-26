@@ -1,6 +1,6 @@
 import EntryList, { useEntryLanguage } from './EntryList'
 import ExportButton from './ExportButton'
-import { loadCurrentEntries } from './currentEntries'
+import { useLoadCurrentEntries } from './currentEntries'
 import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
@@ -26,6 +26,7 @@ export default function WordBookPage() {
   // Pronunciation and typing rules belong to a language, so each language is a list of its own.
   const { entries, languages, language, setSelectedLanguage } = useEntryLanguage(allEntries)
 
+  const loadCurrentEntries = useLoadCurrentEntries()
   const [isPreparing, setIsPreparing] = useState(false)
   const isOpenRef = useIsOpenRef()
   const startPractice = async () => {

@@ -1,4 +1,4 @@
-import { loadCurrentEntries } from './currentEntries'
+import { useLoadCurrentEntries } from './currentEntries'
 import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -15,6 +15,7 @@ const FORMATS = ['xlsx', 'csv'] as const
 
 export default function ExportButton({ entries }: { entries: IWordBookEntry[] }) {
   const { t } = useTranslation()
+  const loadCurrentEntries = useLoadCurrentEntries()
   const [isExporting, setIsExporting] = useState(false)
 
   const handleExport = async (bookType: (typeof FORMATS)[number]) => {
