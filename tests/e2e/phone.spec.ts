@@ -644,6 +644,27 @@ test('the sounds of the keys and the results are one switch in the menu, which i
   expect([await isOpen('keySoundsConfig'), await isOpen('hintSoundsConfig')]).toEqual([false, false])
 })
 
+test('a tap in the place of the last one counts again as soon as another place was tapped', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await openMenu(page)
+  const reached = await page.getByRole('button', { name: '全部设置' }).evaluate(async (button: HTMLElement) => {
+    const { left, top, width, height } = button.getBoundingClientRect()
+    const here = { bubbles: true, cancelable: true, clientX: left + width / 2, clientY: top + height / 2 }
+    const places: string[] = []
+    const tap = (name: string, init: MouseEventInit) => {
+      const target = document.elementFromPoint(init.clientX ?? 0, init.clientY ?? 0)
+      target?.addEventListener('pointerdown', () => places.push(name), { once: true })
+      for (const type of ['pointerdown', 'mousedown', 'mouseup', 'click']) target?.dispatchEvent(new MouseEvent(type, init))
+    }
+    button.dispatchEvent(new MouseEvent('click', here))
+    await new Promise((resolve) => setTimeout(resolve, 150))
+    tap('elsewhere', { ...here, clientY: 20 })
+    tap('again', here)
+    return places
+  })
+  expect(reached).toEqual(['elsewhere', 'again'])
+})
+
 for (const [name, type, shown] of [
   ['全部隐藏', 'hideAll', '______'],
   ['隐藏元音', 'hideVowel', 'c_nc_l'],

@@ -29,14 +29,17 @@ export function useNoSecondTap(isOpen: boolean) {
       const first = last
       const rest = first.at + TIME - performance.now()
       if (rest <= 0) return
-      const ignore = (event: Event) => {
+      const ignore = (event: Event): void => {
         const place = getPlace(event)
-        if (!place || Math.hypot(place.x - first.x, place.y - first.y) > DISTANCE) return
+        if (!place) return
+        // Someone who has tapped elsewhere since is not on the way to a second tap.
+        if (Math.hypot(place.x - first.x, place.y - first.y) > DISTANCE) return stop()
         event.stopImmediatePropagation()
         if (event.type === 'click') event.preventDefault()
       }
+      const stop = (): void => EVENTS.forEach((type) => window.removeEventListener(type, ignore, true))
       EVENTS.forEach((type) => window.addEventListener(type, ignore, true))
-      window.setTimeout(() => EVENTS.forEach((type) => window.removeEventListener(type, ignore, true)), rest)
+      window.setTimeout(stop, rest)
     }
   }, [isOpen])
 }
