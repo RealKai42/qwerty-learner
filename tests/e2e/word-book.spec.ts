@@ -100,7 +100,9 @@ test('practices only the saved words and returns to the dictionary', async ({ pa
 
   await page.keyboard.press('Enter')
   await page.waitForURL('**/word-book')
-  await page.getByRole('button', { name: '回到 CET-4 第 1 章' }).click()
+  // All of its words are done, so the practice is at the dictionary again.
+  await expect(page.getByRole('button', { name: '回到 CET-4 第 1 章' })).toBeHidden()
+  await page.getByRole('button', { name: '返回练习' }).click()
   await expect(page.getByRole('link', { name: 'CET-4' })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe('explosive')
 })
