@@ -46,6 +46,14 @@ test('a meaning that was typed right before the page is left is saved', async ({
   await expect.poll(async () => (await rowOf(page, 'biopsy'))?.trans).toEqual(['活组织检查'])
 })
 
+test('the statistics show the meaning of a word that was taken out and added again', async ({ page }) => {
+  await writeDicts(page, { dicts: [dict()], words: [...words(), { ...words()[0], id: `${ID}:zz`, trans: ['以前的释义'], deleted: true }] })
+  await writeData(page, { wordRecords: [mistake('edema')] })
+  await page.goto('/analysis')
+  await page.getByRole('img', { name: /每个点/ }).hover({ position: { x: 8, y: 8 } })
+  await expect(page.getByRole('tooltip')).toContainText('释义 edema')
+})
+
 test('a new name is saved and shown everywhere, and an empty one is not taken', async ({ page }) => {
   await edit(page)
   const name = page.getByRole('textbox', { name: '词库名称' })
