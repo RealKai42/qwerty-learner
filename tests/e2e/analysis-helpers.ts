@@ -91,6 +91,7 @@ export type Typed = {
   wrongCount?: number
   mistakes?: { word: string; count: number; isPeeked?: boolean }[]
   keys?: Keys[]
+  isPhone?: true
 }
 export type SentenceRecord = Typed & { word: string; dict?: string; isSkipped?: boolean }
 export type ArticleRecord = Typed & { article: string; round: string; line: number }

@@ -1,34 +1,19 @@
 import { openWithRecords, openWithTexts, round } from './analysis-helpers'
-import { PHONE, PHONE_OPTIONS, emulatePhone, openWords, readPhoneWord, setBefore, typePhoneWord } from './phone-helpers'
-import { type Page, expect, test } from './setup'
+import {
+  PHONE,
+  PHONE_OPTIONS,
+  currentLine,
+  emulatePhone,
+  expectToFitPhone,
+  openWords,
+  phoneResults,
+  readPhoneWord,
+  setBefore,
+  typePhoneWord,
+} from './phone-helpers'
+import { expect, test } from './setup'
 
 test.use(PHONE_OPTIONS)
-
-/** Nothing sticks out at the side, and nothing is too small for a finger. */
-async function expectToFitPhone(page: Page) {
-  const findProblems = () =>
-    page.evaluate(() =>
-      Array.from(document.querySelectorAll<HTMLElement>('button, input, select, [role="radio"]')).flatMap((element) => {
-        const { width, height, left, right } = element.getBoundingClientRect()
-        // The words around an input belong to it, and what scrolls sideways may start outside.
-        const target = element.closest('label') ?? element
-        if (width <= 1 || height <= 1) return []
-        const isInRow = !!element.closest('[class*="overflow-x-auto"]')
-        const isTooSmall = target.getBoundingClientRect().height < 43.5
-        return isTooSmall || (!isInRow && (left < 0 || right > innerWidth)) ? [element.ariaLabel || element.textContent] : []
-      }),
-    )
-  // A dialog that opens is smaller for a moment.
-  await expect.poll(findProblems).toEqual([])
-  // A list that scrolls down also scrolls sideways as soon as anything sticks out of it.
-  const lists = await page.evaluate(() =>
-    Array.from(document.querySelectorAll<HTMLElement>('body *'))
-      .filter((element) => /auto|scroll/.test(getComputedStyle(element).overflowX) && !element.className.includes('overflow-x-auto'))
-      .flatMap(({ scrollWidth, clientWidth, className }) => (clientWidth > 0 && scrollWidth > clientWidth ? [className] : [])),
-  )
-  expect(lists).toEqual([])
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(PHONE.width)
-}
 
 test('from CET-4 to the first word of a primary school book', async ({ page }) => {
   await openWords(page, ['cancel'])
@@ -139,7 +124,7 @@ test('a tap on the statistics tells the numbers', async ({ page }) => {
   await expect(page.getByRole('status').filter({ hasText: /单词|没有练/ })).toBeVisible()
 })
 
-test('sentences and articles that were typed on a computer lead nowhere on a phone', async ({ page }) => {
+test('the statistics of sentences and articles lead to their pages', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
   await openWithTexts(page, {
@@ -147,13 +132,25 @@ test('sentences and articles that were typed on a computer lead nowhere on a pho
     lines: round('fox', 'a', 2, 8),
     progress: [{ id: 'fox', round: 'a', line: 8, lineCount: 8, typedCount: 8, finishCount: 1 }],
   })
-  const sentences = page.locator('#stats-sentences')
-  await expect(sentences.getByRole('heading', { name: '练过 1 句' })).toBeVisible()
-  await expect(page.getByRole('button', { name: /复习/ })).toHaveCount(0)
-  const articles = page.locator('#stats-articles')
-  await expect(articles.getByRole('button', { name: /狐狸/ })).toBeDisabled()
-  await expect(articles.getByText(/点一行/)).toHaveCount(0)
+  await expect(page.locator('#stats-sentences').getByRole('heading', { name: '练过 1 句' })).toBeVisible()
   await expectToFitPhone(page)
+  await page.locator('#stats-articles').getByRole('button', { name: /狐狸/ }).tap()
+  await expect(page).toHaveURL(/\/articles\?id=fox/)
+  await expect(phoneResults(page)).toBeVisible()
+  await page.goBack()
+  await page.locator('#stats-sentences').getByRole('button', { name: /复习/ }).tap()
+  await expect(page).toHaveURL(/\/sentences/)
+  await expect(currentLine(page)).toBeVisible()
+})
+
+test('the speed of sentences only compares weeks of the same device', async ({ page }) => {
+  await emulatePhone(page)
+  const typed = (daysAgo: number, isPhone?: true) =>
+    Array.from({ length: 12 }, () => ({ word: 'cancel', daysAgo, time: isPhone ? 24_000 : 12_000, ...(isPhone && { isPhone }) }))
+  await openWithTexts(page, { sentences: [...[35, 28, 21, 14].flatMap((day) => typed(day)), ...typed(7, true)] })
+  const speed = page.locator('#stats-sentences dl > div').filter({ hasText: '电脑上看着打的速度' })
+  await expect(speed).toContainText('60WPM')
+  await expect(page.getByText(/只算看着打的.*只算在电脑上打的。/)).toBeVisible()
 })
 
 for (const width of [320, 390]) {

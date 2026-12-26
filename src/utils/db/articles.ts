@@ -405,6 +405,15 @@ export async function countMissingArticles({ texts, records }: ArticleBackup) {
 const isSameProgress = (a: IArticleProgress | undefined, b: IArticleProgress) =>
   a !== undefined && a.round === b.round && a.usedAt === b.usedAt && a.finishCount === b.finishCount
 
+/** Whether the merged scores have nothing that was not there before. */
+const hasSameScores = (old: IArticleProgress, merged: IArticleProgress) =>
+  (['scores', 'phoneScores'] as const).every((name) =>
+    Object.entries(merged[name] ?? {}).every(([mode, { wpm, accuracy }]) => {
+      const score = old[name]?.[mode as SentenceMode]
+      return score?.wpm === wpm && score.accuracy === accuracy
+    }),
+  )
+
 /**
  * Adds what is only in the backup, all or nothing. The articles and records here are never changed. The place in an
  * article is the one of the last practice.
@@ -432,7 +441,7 @@ export async function addMissingArticles(backup: ArticleBackup) {
         scores: { ...older?.scores, ...newer.scores },
         ...(Object.keys(phoneScores).length > 0 && { phoneScores }),
       }
-      if (isSameProgress(old, merged)) continue
+      if (old && isSameProgress(old, merged) && hasSameScores(old, merged)) continue
       await articleDB.progress.put(merged)
       places.push({ old, merged })
     }
