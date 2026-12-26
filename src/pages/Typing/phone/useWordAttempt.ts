@@ -1,9 +1,10 @@
+import { chooseRandomLetters, isLetterHidden } from '../hiddenLetters'
 import { takeShown } from '../shownWords'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import type { AfterPaint } from './AfterPaint'
 import { WordTyping } from './WordTyping'
 import type { Rhythm } from './WordTyping'
-import type { Word } from '@/typings'
+import type { Word, WordDictationType } from '@/typings'
 import { takeBackInterruptedWord, useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
 import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
@@ -17,7 +18,8 @@ export type WordAttempt = {
   word: Word
   practiceId: number
   typing: WordTyping
-  isDictation: boolean
+  /** What was hidden. Missing when the word was on show. */
+  dictation: WordDictationType | undefined
   /** Whether a key of the screen was used. A keyboard can be connected to a phone. */
   isTouched: boolean
   /** When the word came into view. Missing when practice was not running all the time since then. */
@@ -26,6 +28,11 @@ export type WordAttempt = {
   createRecord: ReturnType<typeof useCreateWordRecord>
   draft?: WordDraft
   isSaved: boolean
+}
+
+function hideLetters(text: string, dictation: WordDictationType): boolean[] {
+  const chosen = chooseRandomLetters(text)
+  return text.split('').map((letter, index) => isLetterHidden(dictation, letter, chosen[index]))
 }
 
 /** Saves the words of the phone the same way as the ones of the computer. `later` is the work that can still have a mistake in it. */
@@ -63,14 +70,14 @@ export function useWordAttempts(later: AfterPaint) {
   }, [later])
 
   return useMemo(() => {
-    const toRecord = ({ word, typing, isDictation, isTouched, firstKeyTime, createRecord }: WordAttempt, isPeeked = false) => {
+    const toRecord = ({ word, typing, dictation, isTouched, firstKeyTime, createRecord }: WordAttempt, isPeeked = false) => {
       const record = createRecord({
         word: word.name,
         wrongCount: typing.wrongCount,
         letterTimeArray: typing.times.map((time) => Math.round(time)),
         letterMistake: structuredClone(typing.mistakes),
         isPeeked,
-        dictation: isDictation ? 'hideAll' : undefined,
+        dictation,
         firstKeyTime,
       })
       if (isTouched) record.isPhone = true
@@ -83,13 +90,16 @@ export function useWordAttempts(later: AfterPaint) {
     }
 
     return {
-      open(word: Word, options: { practiceId: number; isDictation: boolean; isTyping: boolean; rhythm: Rhythm }): WordAttempt {
-        const { practiceId, isDictation, isTyping, rhythm } = options
+      open(
+        word: Word,
+        options: { practiceId: number; dictation: WordDictationType | undefined; isTyping: boolean; rhythm: Rhythm },
+      ): WordAttempt {
+        const { practiceId, dictation, isTyping, rhythm } = options
         currentRef.current = {
           word,
           practiceId,
-          typing: new WordTyping(word.name, !isDictation, rhythm),
-          isDictation,
+          typing: new WordTyping(word.name, !dictation, rhythm, dictation && hideLetters(word.name, dictation)),
+          dictation,
           isTouched: false,
           appearedAt: isTyping ? performance.now() : undefined,
           createRecord: latestRef.current.createRecord,

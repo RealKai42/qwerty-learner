@@ -119,7 +119,8 @@ export const readTable = <T = Row>(page: Page, name: 'wordRecords' | 'chapterRec
   )
 
 /** Replaces the given lists, and opens the page again. */
-export async function writeData(page: Page, data: Partial<Data>) {
+/** Without a wait for the page of a computer. */
+export async function addData(page: Page, data: Partial<Data>) {
   await page.evaluate(async (data) => {
     const stores: Record<string, [string, string]> = {
       wordRecords: ['RecordDB', 'wordRecords'],
@@ -147,6 +148,10 @@ export async function writeData(page: Page, data: Partial<Data>) {
     }
   }, data)
   await page.reload()
+}
+
+export async function writeData(page: Page, data: Partial<Data>) {
+  await addData(page, data)
   await expect(page.getByText('按任意键开始')).toBeVisible()
 }
 

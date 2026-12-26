@@ -57,6 +57,8 @@ export class WordTyping {
   at = 0
   isDone = false
   isShown: boolean
+  /** The letters that a dictation hides. Without it, all of them. */
+  readonly hidden?: readonly boolean[]
   isPeeked = false
   wrongCount = 0
   /** The right keys, also the ones that were typed again. */
@@ -80,9 +82,10 @@ export class WordTyping {
   /** When the letters up to here were typed. */
   private typedAt: number[] = []
 
-  constructor(text: string, isShown: boolean, private readonly rhythm: Rhythm = createRhythm()) {
+  constructor(text: string, isShown: boolean, private readonly rhythm: Rhythm = createRhythm(), hidden?: readonly boolean[]) {
     this.text = text
     this.isShown = isShown
+    this.hidden = hidden
     this.places = text.split('').flatMap((char, index) => (isKeyLetter(char) ? [index] : []))
     this.letters = this.places.map((index) => toPlain(text[index])).join('')
     this.firstPlace = this.places[0] ?? text.length
@@ -98,8 +101,12 @@ export class WordTyping {
     return this.letters[this.typedAt.length + 1] ?? null
   }
 
+  isLetterShown(index: number): boolean {
+    return this.isShown || (this.hidden !== undefined && !this.hidden[index])
+  }
+
   get reach(): Reach {
-    return this.isShown ? 'copy' : 'recall'
+    return this.isLetterShown(this.at) ? 'copy' : 'recall'
   }
 
   /** What a point means now: the letter that is due, the first one when the word may be started over, or whatever key it is on. */
@@ -158,9 +165,9 @@ export class WordTyping {
     this.mistakes[at] = [...(this.mistakes[at] ?? []), letter]
     this.goTo([])
     this.unseen = { right: 0, isSeen: false }
-    // Two mistakes: the word is not remembered. Seeing it helps more than guessing on.
+    // Two mistakes in hidden letters: the word is not remembered. Seeing it helps more than guessing on.
     // A finger on the near half of the key beside the right one only missed it.
-    if (!this.isShown && !(isFacing && isNeighbour(letter, due)) && ++this.forgottenCount >= 2) {
+    if (!this.isLetterShown(at) && !(isFacing && isNeighbour(letter, due)) && ++this.forgottenCount >= 2) {
       this.isShown = true
       this.isPeeked = true
     }

@@ -194,6 +194,22 @@ test('from memory: a finger that only missed the key does not give the answer aw
   expect(user.word.isShown).toBe(true)
 })
 
+test('from memory: a mistake in a letter that is on show does not give the hidden ones away', () => {
+  // The vowels are hidden.
+  const word = new WordTyping('salary', false, createRhythm(), [false, true, false, true, false, false])
+  expect(word.reach).toBe('copy')
+  for (let i = 0; i < 3; i++) word.type('p', 1000 * (i + 1))
+  expect(word.wrongCount).toBe(3)
+  expect(word.isShown).toBe(false)
+  word.type('s', 5000)
+  expect(word.reach).toBe('recall')
+  word.type('p', 6000)
+  word.type('s', 7000)
+  word.type('p', 8000)
+  expect(word.isShown).toBe(true)
+  expect(word.isPeeked).toBe(true)
+})
+
 test('from memory: a far key starts the word over, and the letters on their way do not count', () => {
   const user = practise(['salary'], false)
   user.type('sawary')

@@ -220,6 +220,7 @@
     },
     "calendar": {
       "label": "Practice calendar, choose a day with the arrow keys",
+      "labelOnPhone": "Practice calendar, tap a day to see its practice",
       "none": "No practice"
     },
     "day": {
@@ -1049,6 +1050,7 @@
     "tooltip": "Words you have practiced, due today: {{total}}",
     "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
     "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
+    "noteOnPhone": "Type the word from its meaning. Can't remember? Hold the line to look, and the word comes back tomorrow",
     "introTitle": "Review what you have learned",
     "introDetail": "Words you have practiced come back after {{days}} days, and start over after a mistake or a look at the answer. Each review has up to 20 words, typed from their meaning. Your earlier practice counts too.",
     "introKnown": "For a word you know well, click the check mark next to it, and it will not come back.",
@@ -1503,6 +1505,7 @@
     "start": "Practice these {{total}} again",
     "note": "Type from memory. Hold {{key}} to see the answer",
     "noteWithoutHotkey": "Type from memory. Point at the word to see the answer",
+    "noteOnPhone": "Type from memory. Can't remember? Hold the line to look",
     "allRight": "All {{total}} right from memory",
     "allTyped": "All {{total}} typed right",
     "left": "{{right}} right, {{total}} to go",
@@ -1522,6 +1525,7 @@
     "about": "About",
     "ownDictsDetail": "Import your list of words on a computer, save a backup there, and import it in the settings of this phone.",
     "menu": "Menu",
+    "typingSounds": "Key and result sounds",
     "listenAgain": "Listen again",
     "typeRevealed": "Copy it once, then go on",
     "recallTip": "Can't remember? Hold the line to look",

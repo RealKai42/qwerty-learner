@@ -5,7 +5,7 @@ import Sheet from '@/components/phone/Sheet'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
-import { currentDictIdAtom, isOpenDarkModeAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
+import { currentDictIdAtom, hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
@@ -42,6 +42,7 @@ function Content({ onClose, onOpenWords }: ContentProps) {
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const [pronunciation, setPronunciation] = useAtom(pronunciationConfigAtom)
   const [keySounds, setKeySounds] = useAtom(keySoundsConfigAtom)
+  const [hintSounds, setHintSounds] = useAtom(hintSoundsConfigAtom)
   const [isDark, setIsDark] = useAtom(isOpenDarkModeAtom)
   const status = useContext(PracticeStatusContext)
   const dispatch = useContext(TypingDispatchContext)
@@ -105,9 +106,12 @@ function Content({ onClose, onOpenWords }: ContentProps) {
             onChange={(isOpen) => setPronunciation((old) => ({ ...old, isOpen }))}
           />
           <SettingSwitch
-            label={t('header.keySound')}
-            checked={keySounds.isOpen}
-            onChange={(isOpen) => setKeySounds((old) => ({ ...old, isOpen }))}
+            label={t('phone.typingSounds')}
+            checked={keySounds.isOpen || hintSounds.isOpen}
+            onChange={(isOpen) => {
+              setKeySounds((old) => ({ ...old, isOpen }))
+              setHintSounds((old) => ({ ...old, isOpen }))
+            }}
           />
           {status && dispatch && (
             <SettingSwitch

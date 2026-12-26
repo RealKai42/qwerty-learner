@@ -62,7 +62,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { practiceId, words, index, isTyping, isFinished, isTransVisible } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
-  const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
+  const { isOpen: isDictation, type: dictationType } = useAtomValue(activeDictationConfigAtom)
+  const dictation = isDictation ? dictationType : undefined
   const { id: dictId, language } = useAtomValue(currentDictInfoAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const hasReviewNote = isDictation && (dictId === DAILY_REVIEW_ID || isMissedPractice)
@@ -76,7 +77,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const [later] = useState(() => new AfterPaint())
   const attempts = useWordAttempts(later)
   const [rhythm] = useState(createRhythm)
-  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, isDictation, isTyping, rhythm })
+  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, dictation, isTyping, rhythm })
   // The word on show can be ahead of the state of the chapter, which follows once the word is painted.
   const attemptRef = useRef<WordAttempt>()
   attemptRef.current ??= openAttempt(index)
@@ -116,21 +117,22 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }, [practiceId, words, index])
 
   // In the middle of a word, what is typed stays. The word was on show then, or it was looked up.
-  const wasDictationRef = useRef(isDictation)
+  const dictationRef = useRef(dictation)
   useLayoutEffect(() => {
     const attempt = attemptRef.current
-    if (wasDictationRef.current === isDictation || !attempt) return
-    wasDictationRef.current = isDictation
+    const before = dictationRef.current
+    if (before === dictation || !attempt) return
+    dictationRef.current = dictation
     const { typing } = attempt
     if (typing.times.length === 0 && typing.wrongCount === 0) attemptRef.current = openAttempt(placeRef.current)
-    else {
-      typing.setShown(!isDictation)
-      attempt.isDictation = false
+    else if (!before || !dictation) {
+      typing.setShown(!dictation)
+      attempt.dictation = undefined
     }
     clearWrong()
     draw()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isDictation])
+  }, [dictation])
 
   // The time of a break is not typing time.
   const stoppedAtRef = useRef<number>()
@@ -293,10 +295,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     )
   ) : !isTyping && (resumedIndex === index || (index > 0 && !hasBegunRef.current)) ? (
     t('phone.resumed', { number: index + 1 })
-  ) : isFirstRecall ? (
-    t('phone.recallTip')
   ) : !isTyping && index === 0 && hasReviewNote ? (
     <ReviewNote />
+  ) : isFirstRecall ? (
+    t('phone.recallTip')
   ) : null
 
   return (

@@ -42,7 +42,7 @@ type PhoneWordProps = {
 }
 
 function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
-  const { text, at, isShown } = typing
+  const { text, at } = typing
   const ref = useRef<HTMLDivElement>(null)
 
   useLayoutEffect(() => {
@@ -76,7 +76,7 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
               const index = first + offset
               const isWrong = wrong?.at === index
               const isTyped = index < (wrong?.at ?? at)
-              const isVisible = isShown || isPeeking || isTyped || !isKeyLetter(char)
+              const isVisible = typing.isLetterShown(index) || isPeeking || isTyped || !isKeyLetter(char)
               // From memory, the letter that was typed. A shown word keeps its own.
               const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : '_'
               const look = isWrong ? style.wrong : isTyped ? style.typed : ''
