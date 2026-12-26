@@ -24,8 +24,10 @@ export type ReadAloud = {
   preload: (text: string) => void
 }
 
+/** For browsers that do not tell, such as Safari before 16.4. */
+let hasPressed = false
 const hasBeenActive = () =>
-  (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive ?? false
+  (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive ?? hasPressed
 
 export function useReadAloud(): ReadAloud {
   const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
@@ -44,6 +46,7 @@ export function useReadAloud(): ReadAloud {
   useEffect(() => {
     // Before the listeners of the page, which may read something at once.
     const unlock = () => {
+      hasPressed = true
       unlockWordSounds()
       removeListeners()
     }

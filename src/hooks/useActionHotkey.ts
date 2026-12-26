@@ -6,14 +6,15 @@ import { useAtomValue } from 'jotai'
 import { useEffect, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 
-/** Run the callback when the user presses the hotkey of the action. */
+/** Run the callback when the user presses the hotkey of the action. A dialog has its own hotkeys only with `isInDialog`. */
 export function useActionHotkey(
   action: HotkeyAction,
   callback: (event: KeyboardEvent) => void,
   isIgnored?: (event: KeyboardEvent) => boolean,
+  isInDialog = false,
 ) {
   const hotkey = useAtomValue(hotkeyConfigAtom)[action]
-  const ignoreEventWhen = useStableCallback((event: KeyboardEvent) => isDialogOpen() || !!isIgnored?.(event))
+  const ignoreEventWhen = useStableCallback((event: KeyboardEvent) => (!isInDialog && isDialogOpen()) || !!isIgnored?.(event))
   useHotkeys(
     hotkey,
     callback,

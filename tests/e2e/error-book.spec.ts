@@ -202,3 +202,31 @@ test('goes back to the chapter from before a review, also after the word book', 
   await expect(page.getByRole('link', { name: 'CET-6' })).toBeVisible()
   await expect(page.getByRole('button', { name: '第 5 章' })).toBeVisible()
 })
+
+test('the details of a word read it aloud with the hotkey', async ({ page }) => {
+  await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
+  await page.getByRole('listitem').first().getByText('cancel').click()
+  await expect(page.getByRole('dialog').getByRole('button', { name: '播放发音' })).toBeVisible()
+  const readPlayed = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+  const before = await readPlayed()
+  await page.keyboard.press('Control+j')
+  await expect.poll(readPlayed).toEqual([...before, 'cancel'])
+})
+
+test('a Japanese word is read as it is written, and by its romaji when the service does not have that', async ({ page }) => {
+  await page.route(
+    (url) => url.searchParams.get('audio') === 'テープ',
+    (route) => route.fulfill({ status: 500 }),
+  )
+  await openErrorBook(page, [
+    { word: 'teepu', dict: 'japanese002', wrongCount: 2 },
+    { word: 'kinyoubi', dict: 'japanese002', wrongCount: 1 },
+  ])
+  await expect(page.getByText('Friday')).toBeVisible()
+  await expect(page.getByText('tape')).toBeVisible()
+  const readPlayed = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+  await page.getByRole('button', { name: '播放 kinyoubi 的发音' }).click()
+  await expect.poll(readPlayed).toEqual(['きんようび'])
+  await page.getByRole('button', { name: '播放 teepu 的发音' }).click()
+  await expect.poll(readPlayed).toEqual(['きんようび', 'テープ', 'てえぷ'])
+})

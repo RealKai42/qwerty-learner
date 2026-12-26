@@ -34,7 +34,11 @@ export default function MistakeList({ dictionary, words, isLoading, error, onDel
         <BookRow
           key={word}
           word={word}
-          sound={{ text: getPronunciationText(originData, dictionary.language), language: dictionary.language }}
+          sound={{
+            text: getPronunciationText(originData, dictionary.language),
+            language: dictionary.language,
+            notation: originData.notation,
+          }}
           meaning={toTransList(originData.trans).join('；')}
           note={
             errorChar.length > 0 && (

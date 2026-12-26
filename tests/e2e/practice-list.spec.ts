@@ -349,3 +349,27 @@ test('a click on a sound button plays the word once', async ({ page }) => {
     expect(await readPlays()).toBe(before + clicks)
   }
 })
+
+test('a click before the service has turned a Japanese word down plays its romaji', async ({ page }) => {
+  let isAsked = false
+  await page.route(
+    (url) => url.searchParams.get('audio') === 'レストラン',
+    async (route) => {
+      isAsked = true
+      await new Promise((resolve) => setTimeout(resolve, 1000))
+      await route.fulfill({ status: 500 })
+    },
+  )
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('japanese002')))
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  const word = page.getByRole('listitem').filter({ hasText: 'resutoran' })
+  await word.hover()
+  await expect.poll(() => isAsked).toBe(true)
+  await word.getByRole('button', { name: /播放/ }).click()
+  const readPlayed = () =>
+    page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays?.filter((text) => /^れ/.test(text)))
+  await expect.poll(readPlayed).toEqual(['れすとらん'])
+  await page.waitForTimeout(500)
+  expect(await readPlayed()).toEqual(['れすとらん'])
+})

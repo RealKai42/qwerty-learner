@@ -1,3 +1,4 @@
+import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useListPractice } from '@/hooks/useListPractice'
 import { currentDictInfoAtom } from '@/store'
 import { customDictsVersionAtom } from '@/store/customDictsAtom'
@@ -43,6 +44,7 @@ export function useStartReview() {
   const { language } = useAtomValue(currentDictInfoAtom)
   const { start } = useListPractice()
   const isLoadingRef = useRef(false)
+  const isOpenRef = useIsOpenRef()
 
   /** Returns whether there was a word to review. */
   return useCallback(
@@ -51,16 +53,16 @@ export function useStartReview() {
       isLoadingRef.current = true
       try {
         const words = await startTodaysReview(language, options)
-        if (words.length > 0) start(DAILY_REVIEW_ID, words)
+        if (words.length > 0 && isOpenRef.current) start(DAILY_REVIEW_ID, words)
         return words.length > 0
       } catch (error) {
         console.error('Failed to start the review:', error)
-        showNotice(t('errorBook.practiceFailed'))
+        if (isOpenRef.current) showNotice(t('errorBook.practiceFailed'))
         return true
       } finally {
         isLoadingRef.current = false
       }
     },
-    [language, start, t],
+    [isOpenRef, language, start, t],
   )
 }

@@ -26,18 +26,18 @@ export default function AutoSaveWatcher() {
 
   useEffect(() => {
     if (!isFolderOn && !isDownloadOn) return
-    let last: { chapters: number; ownDicts: string; others: string } | undefined
+    let last: { chapters: number; sentences: string; ownDicts: string; others: string } | undefined
     const subscription = liveQuery(async () => {
-      const [chapters, ownDicts, ...others] = await Promise.all([
+      const [chapters, ownDicts, sentences, articleSentences, ...others] = await Promise.all([
         db.chapterRecords.count(),
         // The note of the last change, by any tab. A corrected word changes no count.
         customDictDB.changes.get('last').catch(() => undefined),
+        sentenceDB.records.count().catch(() => 0),
+        articleDB.records.count().catch(() => 0),
         db.wordRecords.count(),
         db.reviewRecords.count(),
-        sentenceDB.records.count().catch(() => 0),
         wordBookDB.words.count().catch(() => 0),
         knownWordsDB.words.count().catch(() => 0),
-        articleDB.records.count().catch(() => 0),
         articleDB.texts.count().catch(() => 0),
         // The last word is written at its first mistake and changed when it is done.
         db.wordRecords
@@ -45,18 +45,19 @@ export default function AutoSaveWatcher() {
           .last()
           .then((record) => JSON.stringify(record)),
       ])
-      return { chapters, ownDicts: ownDicts?.note ?? '', others: others.join(',') }
+      return { chapters, sentences: `${sentences},${articleSentences}`, ownDicts: ownDicts?.note ?? '', others: others.join(',') }
     }).subscribe({
       next: (current) => {
         const isChapterNew = last !== undefined && current.chapters !== last.chapters
+        const isSentenceNew = last !== undefined && current.sentences !== last.sentences
         const isOtherNew = last !== undefined && current.others !== last.others
         // A dictionary that the user has just made or corrected is saved as soon as a finished chapter.
         const isOwnDictNew = last !== undefined && current.ownDicts !== last.ownDicts
         last = current
-        if (!isChapterNew && !isOtherNew && !isOwnDictNew) return
+        if (!isChapterNew && !isSentenceNew && !isOtherNew && !isOwnDictNew) return
         if (isFolderOn) requestSave(isChapterNew || isOwnDictNew ? DELAY_AFTER_CHAPTER : DELAY_AFTER_OTHERS)
-        // Not in the middle of a word: the browser may ask about the download.
-        else if (isChapterNew) downloadBackupIfDue()
+        // Not in the middle of a word or a sentence: the browser may ask about the download.
+        else if (isChapterNew || isSentenceNew) downloadBackupIfDue()
       },
       error: (error) => console.error('Failed to watch the records:', error),
     })

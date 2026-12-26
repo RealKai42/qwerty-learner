@@ -96,6 +96,16 @@ for (const width of [320, 390, 620, 768, 1024, 1440]) {
   })
 }
 
+test('the link to pay from a computer opens the codes in English too', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en'))
+  await page.goto('/about?support')
+  await expect(page.getByRole('heading', { name: 'Phonetics and pronunciation' })).toBeVisible()
+  const dialog = page.getByRole('dialog')
+  await expect(dialog.getByRole('radio', { name: '12' })).toBeChecked()
+  await expect(dialog.getByRole('img', { name: /WeChat/ })).toBeVisible()
+  await expect(page).toHaveURL(/\/about$/)
+})
+
 test('the English interface has its own introduction', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en'))
   await page.goto('/')

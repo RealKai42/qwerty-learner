@@ -10,7 +10,7 @@ import { recordFinishedText } from '@/utils/mixpanel'
 import type { SentenceHistory } from '@/utils/review/sentences'
 import { toHistory } from '@/utils/review/sentences'
 import { useAtomValue } from 'jotai'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 
 /** A database that never answers must not keep the sentences away. In milliseconds. */
 const MAX_WAIT = 3000
@@ -128,10 +128,13 @@ export function useSession({ dictId, book, hint, chosenChapter }: SessionOptions
     [book, dictId, hint, wordChapter],
   )
 
+  // Another way to type the sentences must not lead back to the chapter.
+  const isChapterUsedRef = useRef(false)
   useEffect(() => {
     if (!book) return
     let isCurrent = true
-    const chosenGroup = chosenChapter === undefined ? -1 : findGroupOfChapter(book, chosenChapter)
+    const chosenGroup = chosenChapter === undefined || isChapterUsedRef.current ? -1 : findGroupOfChapter(book, chosenChapter)
+    isChapterUsedRef.current = true
     if (chosenGroup >= 0) savePlace(dictId, book.groups[chosenGroup][0])
     open().then((next) => isCurrent && setState(next))
     return () => {
