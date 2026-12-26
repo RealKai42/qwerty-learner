@@ -1,4 +1,4 @@
-import type { SentenceTyper } from '../SentenceTyper'
+import type { LineTyper } from '../SentenceTyper'
 import type { LineScore } from '../totals'
 import { getTotals } from '../totals'
 import InfoBox from '@/pages/Typing/components/Speed/InfoBox'
@@ -8,13 +8,15 @@ import { useTranslation } from 'react-i18next'
 
 type TotalsRowProps = {
   results: Record<string, LineScore | undefined>
-  typer: SentenceTyper
+  typer: LineTyper
   /** The key in `results` of a sentence of the typer. */
   getKey: (line: number) => string
+  /** A phone has no room for the number of keys. */
+  hasKeyCount?: boolean
 }
 
 /** The numbers move with every key, as they do under a word. The sentence in hand counts with what is typed of it. */
-export default function TotalsRow({ results, typer, getKey }: TotalsRowProps) {
+export default function TotalsRow({ results, typer, getKey, hasKeyCount = true }: TotalsRowProps) {
   const { t } = useTranslation()
   // The typer changes its numbers in place. The count of keys tells when to read them again.
   useSyncExternalStore(typer.subscribe, () => {
@@ -28,7 +30,7 @@ export default function TotalsRow({ results, typer, getKey }: TotalsRowProps) {
   return (
     <div data-testid="totals" className="flex items-baseline justify-center gap-6 md:gap-10">
       <InfoBox info={formatDuration(totals.seconds)} description={t('speed.time')} />
-      <InfoBox info={`${totals.keyCount}`} description={t('speed.input')} />
+      {hasKeyCount && <InfoBox info={`${totals.keyCount}`} description={t('speed.input')} />}
       <InfoBox info={`${totals.wpm}`} description="WPM" />
       <InfoBox info={`${totals.accuracy}%`} description={t('result.accuracy')} />
     </div>

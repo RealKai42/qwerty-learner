@@ -353,6 +353,8 @@
       "lines": "句",
       "time": "用时",
       "copySpeed": "看着打的速度",
+      "copySpeedOnComputer": "电脑上看着打的速度",
+      "copySpeedOnPhone": "手机上看着打的速度",
       "peeked": "，看过答案",
       "mistakesNote": "错得最多的排在前面。",
       "comma": "，"
@@ -1532,6 +1534,30 @@
     "resumed": "接着上次，从第 {{number}} 个词开始",
     "prevWord": "上一个词",
     "nextWord": "下一个词",
+    "prevLine": "上一句",
+    "hint": "提示",
+    "texts": "句子和文章",
+    "voice": {
+      "sentence": "使用手机自带的语音",
+      "words": "这部手机无法朗读整句，已改为逐词朗读",
+      "listen": "也可以点喇叭，再听一遍"
+    },
+    "paste": {
+      "place": "长按这里粘贴",
+      "paste": "粘贴",
+      "tidy": "整理",
+      "again": "重新粘贴",
+      "moreLines": "还有 {{total}} 句",
+      "blocked": "没能读到剪贴板，请长按上面的框粘贴。"
+    },
+    "short": {
+      "chapter": "{{number}} 章",
+      "group": "{{number}} 组",
+      "part": "{{number}}/{{total}} 段",
+      "line": "{{number}}/{{total}} 句",
+      "again": "再练",
+      "review": "复习"
+    },
     "otherDictionary": "换一本词典",
     "review": "今日复习",
     "dictionaries": "词典",
@@ -1557,16 +1583,6 @@
     "startDetail": "不用注册，点开就能打",
     "notHere": {
       "practice": "先练单词",
-      "sentences": {
-        "title": "句子",
-        "reason": "打句子暂时只在电脑上",
-        "detail": "用词典里的例句练习，看着打一遍，再从中文默写。手机版还在做。复制这个链接，到电脑上打开就是这一页。"
-      },
-      "articles": {
-        "title": "文章",
-        "reason": "打文章暂时只在电脑上",
-        "detail": "一句一句打完寓言、名著选段和演讲。手机版还在做。复制这个链接，到电脑上打开就是这一页。"
-      },
       "importDict": {
         "title": "导入词库",
         "reason": "导入自己的词库要用电脑",

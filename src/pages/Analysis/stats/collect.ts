@@ -343,6 +343,9 @@ export async function collectStats(year?: number): Promise<Stats> {
     hours: stats.hours,
     addKeys: (keys, isPrivate) => addTextKeys(stats, keys, isPrivate),
     isPrivateDict,
+    notePhone: () => {
+      stats.hasPhone = true
+    },
     year,
   })
   return stats

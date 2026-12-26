@@ -1,7 +1,7 @@
 import type { ErrorHandleType } from '@/typings'
-import { straightenQuotes, withoutAccent } from '@/utils'
 import type { LetterMistakes } from '@/utils/db/record'
 import type { SentenceMistake, SentenceMode, WordKeys } from '@/utils/db/sentences'
+import { straightenQuotes, withoutAccent } from '@/utils/text'
 
 export type TyperSettings = {
   /** 'clear' starts the word over after a mistake. 'continue' marks the letter, and the user goes on or corrects it. */
@@ -63,6 +63,8 @@ export type LineResult = {
   words: { word: string; time: number }[]
   /** What the statistics need about the keys. */
   keys: WordKeys[]
+  /** Typed on the screen of a phone. */
+  isPhone?: true
 }
 
 /** The mistakes in a sentence that is not finished, kept over a refresh. */
@@ -71,15 +73,36 @@ export type LineDraft = {
   words: { index: number; mistakeCount: number; isPeeked: boolean; wrongKeys?: LetterMistakes }[]
 }
 
-type TyperEvents = {
+/** What the voice has to know of a word. */
+export type SpokenWord = { text: string; line: number }
+
+/** What the pages need of the typer, whether the keys are those of a computer or of a phone. */
+export interface LineTyper {
+  readonly line: number
+  /** The word that is typed. */
+  readonly word: SpokenWord
+  readonly hasBegunWord: boolean
+  readonly isLineTyped: boolean
+  readonly progress: { line: number; correctCount: number; wrongCount: number; time: number } | undefined
+  readonly lineShare: number
+  readonly subscribe: (listener: () => void) => () => void
+  isCovered(word: SpokenWord): boolean
+  addBlanks(line: number, blanks: string[]): void
+  restoreDraft(line: number, draft: LineDraft): void
+  goToLine(line: number): void
+  goOn(): void
+  destroy(): void
+}
+
+export type TyperEvents = {
   onKey?: (isRight: boolean) => void
   onEnterLine?: (line: number) => void
   /** The space leads to the next word of the same sentence. */
-  onEnterWord?: (word: TyperWord) => void
+  onEnterWord?: (word: SpokenWord) => void
   /** The first letter of a word is typed. */
-  onStartWord?: (word: TyperWord) => void
+  onStartWord?: (word: SpokenWord) => void
   /** The last letter of a word is typed. */
-  onWordTyped?: (word: TyperWord) => void
+  onWordTyped?: (word: SpokenWord) => void
   /** The last letter is typed. The sentence stays until the space after it. */
   onLineTyped?: (line: number, result: LineResult) => void
   onMistake?: (line: number, draft: LineDraft) => void
@@ -92,18 +115,27 @@ const CLEAR_DELAY = 280
 /** For this long after a mistake, letters can still belong to the word that the fingers were typing. */
 const MAX_LEFTOVER_TIME = 900
 /** A longer pause is a pause, and does not count as typing. */
-const MAX_KEY_GAP = 2000
-const MAX_WORD_GAP = 6000
+export const MAX_KEY_GAP = 2000
+export const MAX_WORD_GAP = 6000
 /** After so many mistakes, a hidden word shows its first letter, and then all of it. */
-const MISTAKES_TO_HINT = 2
-const MISTAKES_TO_SHOW = 3
+export const MISTAKES_TO_HINT = 2
+export const MISTAKES_TO_SHOW = 3
 
-const isLetter = (character: string) => /[a-z0-9]/i.test(withoutAccent(character))
+/** Whether a character has to be typed. Punctuation can be left out. */
+export const isLetter = (character: string) => /[a-z0-9]/i.test(withoutAccent(character))
 /** English keyboards have no key for é. */
 const toKey = (character: string) => straightenQuotes(withoutAccent(character))
 
+/** The part of a word between the punctuation around it. Punctuation on its own, such as a dash, is all of its part. */
+export function findCore(characters: string[]): { start: number; end: number } {
+  const first = characters.findIndex(isLetter)
+  let end = characters.length
+  while (first >= 0 && !isLetter(characters[end - 1])) end--
+  return { start: Math.max(first, 0), end }
+}
+
 /** A draft comes from the storage, where anything can be. */
-const isLetterMistakes = (value: unknown): value is LetterMistakes =>
+export const isLetterMistakes = (value: unknown): value is LetterMistakes =>
   typeof value === 'object' &&
   value !== null &&
   Object.values(value).every((keys) => Array.isArray(keys) && keys.every((key) => typeof key === 'string'))
@@ -123,7 +155,7 @@ function toWordKeys({ characters, typed, wrongKeys }: TyperWord, isHidden: boole
 }
 
 /** What happens with each key, without a page around it. The words tell when they change. */
-export class SentenceTyper {
+export class SentenceTyper implements LineTyper {
   readonly words: TyperWord[]
   current = 0
   isDone = false
@@ -147,11 +179,7 @@ export class SentenceTyper {
         .filter(Boolean)
         .map((part): TyperWord => {
           const characters = Array.from(part)
-          const first = characters.findIndex(isLetter)
-          // Punctuation on its own, such as a dash, is a word without letters.
-          const start = Math.max(first, 0)
-          let end = characters.length
-          while (first >= 0 && !isLetter(characters[end - 1])) end--
+          const { start, end } = findCore(characters)
           return {
             text: part,
             characters,
@@ -197,6 +225,10 @@ export class SentenceTyper {
     return this.word.line
   }
 
+  get hasBegunWord(): boolean {
+    return this.word.position > 0
+  }
+
   /** Whether the current sentence only waits for the space after it. */
   get isLineTyped(): boolean {
     return this.lines[this.line].isTyped
@@ -234,7 +266,7 @@ export class SentenceTyper {
   }
 
   /** Whether the way to type hides the word, typed or not. */
-  private isCovered(word: TyperWord): boolean {
+  isCovered(word: TyperWord): boolean {
     const hides = this.hides[word.line]
     return hides === 'all' || (hides === 'blanks' && word.isBlank)
   }

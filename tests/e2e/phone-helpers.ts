@@ -64,3 +64,67 @@ export async function typePhoneWord(page: Page, word: string) {
 
 export const phoneResults = (page: Page) => page.getByRole('region', { name: '练习结果' })
 export const openMenu = (page: Page) => page.getByRole('button', { name: '菜单' }).click()
+
+/** The sentence that is typed, on the pages of the sentences and of an article. */
+export const currentLine = (page: Page) => page.locator('[data-testid="sentence"][aria-current]')
+/** Its text, although each of its letters is an element, and some of them can be hidden. */
+export const readLine = async (page: Page) => (await currentLine(page).locator('[data-sentence]').textContent())?.trim() ?? ''
+/** The word that the next key is for. */
+export const dueWord = (page: Page) => page.locator('[data-word][data-current]')
+/** The letters that have a key. There is none for the space, and punctuation comes by itself. */
+export const toKeys = (text: string) =>
+  text
+    .normalize('NFD')
+    .replace(/[^a-z]/gi, '')
+    .toLowerCase()
+
+/** A voice of the system, which a test browser does not have. It keeps what it reads. */
+export const useVoice = (page: Page) =>
+  page.addInitScript(() => {
+    const spoken: string[] = []
+    Object.assign(window, { __spoken: spoken })
+    // Not on the object itself, which WebKit can make anew, and without them.
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.getVoices = () => [{ name: 'Samantha', lang: 'en-US', voiceURI: 'Samantha', localService: true, default: true }]
+    Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { writable: true, value: null })
+    synth.speak = (utterance) => {
+      spoken.push(utterance.text)
+      setTimeout(() => utterance.onstart?.({} as SpeechSynthesisEvent), 20)
+    }
+  })
+export const spokenTexts = (page: Page) => page.evaluate(() => (window as Window & { __spoken?: string[] }).__spoken ?? [])
+
+export const nextLine = (page: Page) => page.getByRole('button', { name: /^(下一句|看结果)$/ })
+
+/** Types a whole sentence, and goes on to the next one with the button. */
+export async function typeLine(page: Page, text: string) {
+  await expect.poll(() => readLine(page)).toBe(text)
+  await touchKeys(page, toKeys(text))
+  await nextLine(page).tap()
+}
+
+/** Nothing sticks out at the side, and nothing is too small for a finger. */
+export async function expectToFitPhone(page: Page) {
+  const findProblems = () =>
+    page.evaluate(() =>
+      Array.from(document.querySelectorAll<HTMLElement>('button, input, select, [role="radio"]')).flatMap((element) => {
+        const { width, height, left, right } = element.getBoundingClientRect()
+        // The words around an input belong to it, and what scrolls sideways may start outside.
+        const target = element.closest('label') ?? element
+        if (width <= 1 || height <= 1) return []
+        const isInRow = !!element.closest('[class*="overflow-x-auto"]')
+        const isTooSmall = target.getBoundingClientRect().height < 43.5
+        return isTooSmall || (!isInRow && (left < 0 || right > innerWidth)) ? [element.ariaLabel || element.textContent] : []
+      }),
+    )
+  // A dialog that opens is smaller for a moment.
+  await expect.poll(findProblems).toEqual([])
+  // A list that scrolls down also scrolls sideways as soon as anything sticks out of it.
+  const lists = await page.evaluate(() =>
+    Array.from(document.querySelectorAll<HTMLElement>('body *'))
+      .filter((element) => /auto|scroll/.test(getComputedStyle(element).overflowX) && !element.className.includes('overflow-x-auto'))
+      .flatMap(({ scrollWidth, clientWidth, className }) => (clientWidth > 0 && scrollWidth > clientWidth ? [className] : [])),
+  )
+  expect(lists).toEqual([])
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()?.width ?? 0)
+}

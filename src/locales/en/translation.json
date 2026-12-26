@@ -353,6 +353,8 @@
       "lines": "sentences",
       "time": "Time",
       "copySpeed": "Speed when copying",
+      "copySpeedOnComputer": "Speed when copying, on a computer",
+      "copySpeedOnPhone": "Speed when copying, on a phone",
       "peeked": ", looked at",
       "mistakesNote": "Most mistakes first.",
       "comma": ", "
@@ -1532,6 +1534,30 @@
     "resumed": "Going on from word {{number}}",
     "prevWord": "Previous word",
     "nextWord": "Next word",
+    "prevLine": "Previous sentence",
+    "hint": "Hint",
+    "texts": "Sentences and text",
+    "voice": {
+      "sentence": "Uses the voice of the phone",
+      "words": "This phone cannot read whole sentences, so it reads word by word",
+      "listen": "Or tap the speaker to listen again"
+    },
+    "paste": {
+      "place": "Press and hold here to paste",
+      "paste": "Paste",
+      "tidy": "Clean up",
+      "again": "Paste another",
+      "moreLines": "{{total}} more sentences",
+      "blocked": "The clipboard cannot be read. Press and hold the box above to paste."
+    },
+    "short": {
+      "chapter": "Ch. {{number}}",
+      "group": "Gr. {{number}}",
+      "part": "{{number}}/{{total}}",
+      "line": "{{number}}/{{total}}",
+      "again": "Again",
+      "review": "Review"
+    },
     "otherDictionary": "Choose another dictionary",
     "review": "Review",
     "dictionaries": "Dictionaries",
@@ -1557,16 +1583,6 @@
     "startDetail": "No account needed",
     "notHere": {
       "practice": "Practice words",
-      "sentences": {
-        "title": "Sentences",
-        "reason": "Sentences need a computer for now",
-        "detail": "Type the example sentences of a dictionary, then type them again from memory. A version for phones is on its way. Copy this link to open the page on a computer."
-      },
-      "articles": {
-        "title": "Articles",
-        "reason": "Articles need a computer for now",
-        "detail": "Type fables, novels and speeches, sentence by sentence. A version for phones is on its way. Copy this link to open the page on a computer."
-      },
       "importDict": {
         "title": "Import words",
         "reason": "Importing words needs a computer",

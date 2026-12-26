@@ -1,0 +1,197 @@
+import PhoneFlowWord from './PhoneFlowWord'
+import type { PhoneTyper } from './PhoneTyper'
+import styles from './flow.module.css'
+import { useStableCallback } from '@/hooks/useStableCallback'
+import type { SentenceMode } from '@/utils/db/sentences'
+import classNames from 'classnames'
+import type { ReactNode } from 'react'
+import { memo, useEffect, useLayoutEffect, useRef, useSyncExternalStore } from 'react'
+
+/** Below the top edge, and above the lower one, where the text fades out. */
+const TOP = 14
+const BOTTOM = 24
+const LONG_TEXT = 110
+/** The sentences around the current one that exist. A book has thousands. */
+const BEFORE = 2
+const AFTER = 4
+/** A finger that only brushes the sentence did not ask for the answer, in milliseconds. */
+const PEEK_DELAY = 150
+
+export type FlowLine = {
+  text: string
+  mode: SentenceMode
+  zh?: string
+  /** The name of the part that begins with it. */
+  part?: string
+  isParagraph?: boolean
+  /** The words that the sentence is for, in lower case. */
+  targets?: string[]
+  /** Whether it was typed in this round. */
+  isPast: boolean
+  /** Below the sentence, once it is typed. */
+  note?: ReactNode
+}
+
+type PhoneFlowProps = {
+  typer: PhoneTyper
+  getLine: (line: number) => FlowLine
+  /** Above the first sentence. */
+  heading?: ReactNode
+  /** The user touches the sentence after a typed one. While typing, a touch does nothing. */
+  onNext: () => void
+  onPeek: () => void
+}
+
+/** The current sentence always begins at one height. A long one grows down, and the next one makes room. */
+export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: PhoneFlowProps) {
+  const portRef = useRef<HTMLDivElement>(null)
+  const flowRef = useRef<HTMLDivElement>(null)
+  /** Where the sentences were the last time, by their number. */
+  const topsRef = useRef(new Map<number, number>())
+  const place = useSyncExternalStore(typer.subscribe, () => typer.place)
+  const { line: current, isLineTyped } = typer
+
+  useLayoutEffect(() => {
+    const port = portRef.current
+    const flow = flowRef.current
+    if (!port || !flow) return
+    const getTops = () =>
+      new Map(Array.from(flow.querySelectorAll<HTMLElement>('[data-line]'), (line) => [Number(line.dataset.line), line.offsetTop]))
+    const move = () => {
+      const line = flow.querySelector<HTMLElement>(`[data-line="${current}"]`)
+      if (!line) return
+      const room = port.clientHeight - BOTTOM
+      let top = TOP - (current === 0 ? 0 : line.offsetTop)
+      // The row that is typed, and the one after it, are always in view.
+      const word = line.querySelector<HTMLElement>('[data-current]')
+      const sentence = line.querySelector<HTMLElement>('[data-sentence]')
+      if (word && sentence) {
+        const end = Math.min(word.offsetTop + word.offsetHeight * 2, sentence.offsetHeight)
+        top = Math.min(top, room - (line.offsetTop + sentence.offsetTop + end))
+      }
+      // At the end, the translation is what is to be read.
+      const note = line.querySelector<HTMLElement>('[data-end]')
+      if (isLineTyped && note) top = Math.min(top, room - (line.offsetTop + note.offsetTop + note.offsetHeight))
+      flow.style.transform = `translateY(${Math.round(top)}px)`
+      topsRef.current = getTops()
+    }
+    const jump = (transform?: string) => {
+      flow.style.transition = 'none'
+      if (transform) flow.style.transform = transform
+      else move()
+      // The browser has to see it before the transition is back.
+      flow.getBoundingClientRect()
+      flow.style.transition = ''
+    }
+
+    // Sentences that came or went above have moved the others. That must not be seen.
+    const oldTops = topsRef.current
+    const shared = Array.from(getTops()).find(([line]) => oldTops.has(line))
+    if (!shared) jump()
+    else {
+      const [line, top] = shared
+      const shift = (oldTops.get(line) ?? top) - top
+      if (shift !== 0) jump(`translateY(${new DOMMatrixReadOnly(window.getComputedStyle(flow).transform).m42 + shift}px)`)
+      move()
+    }
+
+    // The first call comes at once, when nothing has changed.
+    let isFirst = true
+    const observer = new ResizeObserver(() => {
+      if (!isFirst) jump()
+      isFirst = false
+    })
+    observer.observe(port)
+    return () => observer.disconnect()
+  }, [current, place, isLineTyped])
+
+  const peekTimerRef = useRef(0)
+  const peek = useStableCallback((isDown: boolean) => {
+    window.clearTimeout(peekTimerRef.current)
+    if (!isDown) return typer.setPeeking(false)
+    if (typer.isLineTyped || !typer.word.isCovered) return
+    peekTimerRef.current = window.setTimeout(() => {
+      typer.setPeeking(true)
+      onPeek()
+    }, PEEK_DELAY)
+  })
+  useEffect(() => () => window.clearTimeout(peekTimerRef.current), [])
+
+  const first = Math.max(0, current - BEFORE)
+  return (
+    <div ref={portRef} className={styles.port} data-testid="phone-flow">
+      <div ref={flowRef} className={styles.flow}>
+        {first === 0 && heading && <div className={classNames(styles.heading, { [styles.gone]: current > 0 })}>{heading}</div>}
+        {typer.wordsByLine.slice(first, current + AFTER + 1).map((words, offset) => {
+          const line = first + offset
+          const { text, mode, zh, part, isParagraph, targets, isPast, note } = getLine(line)
+          const isCurrent = line === current
+          const isNext = isLineTyped && line === current + 1
+          const isTyped = typer.isTyped(line)
+          return (
+            <div
+              key={line}
+              data-line={line}
+              data-testid="sentence"
+              data-mode={mode}
+              aria-current={isCurrent || undefined}
+              className={classNames(styles.line, {
+                [styles.now]: isCurrent,
+                [styles.next]: isNext,
+                [styles.gone]: line < current - 1,
+                [styles.long]: text.length > LONG_TEXT,
+                [styles.paragraph]: isParagraph && line > 0,
+              })}
+              onClick={isNext ? onNext : undefined}
+              onPointerDown={isCurrent ? () => peek(true) : undefined}
+              onPointerUp={isCurrent ? () => peek(false) : undefined}
+              onPointerCancel={isCurrent ? () => peek(false) : undefined}
+              onPointerLeave={isCurrent ? () => peek(false) : undefined}
+            >
+              {part && <p className={styles.part}>{part}</p>}
+              <Words typer={typer} words={words} targets={targets} isPast={isTyped || (isPast && !isCurrent)} />
+              <div data-end>
+                {zh !== undefined && (
+                  <p
+                    data-testid="translation"
+                    className={classNames(styles.translation, {
+                      [styles.leading]: mode === 'translation',
+                      [styles.secret]: mode === 'dictation' && !isTyped,
+                    })}
+                  >
+                    {zh}
+                  </p>
+                )}
+                {note !== undefined && (
+                  <div data-testid="note" className={classNames(styles.note, { [styles.noteShown]: isCurrent && isTyped })}>
+                    {isCurrent && isTyped && note}
+                  </div>
+                )}
+              </div>
+            </div>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+type WordsProps = { typer: PhoneTyper; words: PhoneTyper['words']; targets?: string[]; isPast: boolean }
+
+const Words = memo(function Words({ typer, words, targets, isPast }: WordsProps) {
+  return (
+    <p lang="en" translate="no" data-sentence className={styles.sentence}>
+      {words.map((word, index) => (
+        <span key={index}>
+          {index > 0 && ' '}
+          <PhoneFlowWord
+            typer={typer}
+            word={word}
+            isTarget={!!targets?.includes(word.characters.slice(word.start, word.end).join('').toLowerCase())}
+            isPast={isPast}
+          />
+        </span>
+      ))}
+    </p>
+  )
+})

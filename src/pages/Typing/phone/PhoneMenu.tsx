@@ -6,6 +6,7 @@ import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentDictIdAtom, hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
+import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
@@ -33,14 +34,21 @@ export default function PhoneMenu({ isOpen, ...props }: ContentProps & { isOpen:
   )
 }
 
-type ContentProps = { onClose: () => void; onOpenWords: () => void }
+type ContentProps = {
+  onClose: () => void
+  /** Without it, there is no list of words. */
+  onOpenWords?: () => void
+  /** Whether sentences are on show, which have their own switch for the voice. */
+  isText?: boolean
+}
 
-function Content({ onClose, onOpenWords }: ContentProps) {
+function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const [pronunciation, setPronunciation] = useAtom(pronunciationConfigAtom)
+  const [sentenceConfig, setSentenceConfig] = useAtom(sentenceConfigAtom)
   const [keySounds, setKeySounds] = useAtom(keySoundsConfigAtom)
   const [hintSounds, setHintSounds] = useAtom(hintSoundsConfigAtom)
   const [isDark, setIsDark] = useAtom(isOpenDarkModeAtom)
@@ -69,7 +77,7 @@ function Content({ onClose, onOpenWords }: ContentProps) {
           }}
         />
         <Item Icon={IconBooks} text={t('phone.dictionaries')} onClick={open('/gallery')} />
-        <Item Icon={IconList} text={t('sidebar.wordList')} disabled={!status?.words.length} onClick={onOpenWords} />
+        <Item Icon={IconList} text={t('sidebar.wordList')} disabled={!status?.words.length} onClick={() => onOpenWords?.()} />
         <Item
           Icon={IconNotebook}
           text={t('sidebar.errorBook')}
@@ -100,10 +108,14 @@ function Content({ onClose, onOpenWords }: ContentProps) {
       <div className="mt-2 border-t border-gray-200 pt-1 dark:border-gray-700">
         <SettingGroup>
           <SettingSwitch
-            label={t('pronunciation.toggleWord')}
+            label={t(isText ? 'sentence.settings.readAloud' : 'pronunciation.toggleWord')}
             description={t('phone.muteTip')}
-            checked={pronunciation.isOpen}
-            onChange={(isOpen) => setPronunciation((old) => ({ ...old, isOpen }))}
+            checked={isText ? sentenceConfig.isReadAloud : pronunciation.isOpen}
+            onChange={(isOn) => {
+              // Off is off everywhere, because a voice on the next page would come as a surprise. On is only for this page.
+              if (isText || !isOn) setSentenceConfig((old) => ({ ...old, isReadAloud: isOn }))
+              if (!isText || !isOn) setPronunciation((old) => ({ ...old, isOpen: isOn }))
+            }}
           />
           <SettingSwitch
             label={t('phone.typingSounds')}

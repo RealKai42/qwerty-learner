@@ -4,14 +4,13 @@ import { PracticeStatusContext } from '../store'
 import PhoneHeader from './PhoneHeader'
 import { AllKnownOnPhone, LoadFailed, NeedsComputer } from './PhoneNotice'
 import PhoneResults from './PhoneResults'
-import { mixWithMusic } from './allowSound'
 import PhonePractice from './index'
 import PhoneFrame from '@/components/phone/PhoneFrame'
+import PhoneWaiting from '@/components/phone/PhoneWaiting'
+import { usePhonePractice } from '@/components/phone/usePhonePractice'
 import { currentDictInfoAtom } from '@/store'
-import { hasStartedOnPhoneAtom } from '@/store/phoneAtom'
-import { useAtomValue, useSetAtom } from 'jotai'
-import { useContext, useEffect } from 'react'
-import { useTranslation } from 'react-i18next'
+import { useAtomValue } from 'jotai'
+import { useContext } from 'react'
 
 /** The languages whose letters are not on the keys. */
 const NOT_ON_KEYS = ['zh', 'ja', 'kk']
@@ -27,19 +26,12 @@ type PhoneTypingProps = {
 
 /** The practice page of a phone. */
 export default function PhoneTyping({ isLoading, hasFailed, onRetry, allKnownCount, resumedIndex }: PhoneTypingProps) {
-  const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { isFinished } = useContext(PracticeStatusContext)!
   const { language } = useAtomValue(currentDictInfoAtom)
-  const setHasStarted = useSetAtom(hasStartedOnPhoneAtom)
   useCorrectAccent()
 
-  useEffect(() => {
-    setHasStarted(true)
-    mixWithMusic()
-    // Some browsers keep the records longer then. It is not a promise.
-    navigator.storage?.persist?.().catch(() => undefined)
-  }, [setHasStarted])
+  usePhonePractice()
 
   const notice = NOT_ON_KEYS.includes(language) ? (
     <NeedsComputer />
@@ -48,9 +40,7 @@ export default function PhoneTyping({ isLoading, hasFailed, onRetry, allKnownCou
   ) : isLoading && hasFailed ? (
     <LoadFailed onRetry={onRetry} />
   ) : isLoading ? (
-    <div className="flex flex-1 animate-[fadeIn_0.2s_0.3s_both] items-center justify-center text-[15px] text-gray-500" role="status">
-      {t('wordList.loading')}
-    </div>
+    <PhoneWaiting />
   ) : null
 
   return (

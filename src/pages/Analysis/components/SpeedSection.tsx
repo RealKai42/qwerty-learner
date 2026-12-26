@@ -60,7 +60,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
   )
 
   const textWeeks = getTextWeeks(stats.texts)
-  const textSpeed = textWeeks && <TextSpeed weeks={textWeeks} today={today} />
+  const textSpeed = textWeeks && <TextSpeed weeks={textWeeks} from={stats.texts.weeksFrom} today={today} />
 
   if (!trend) {
     return (

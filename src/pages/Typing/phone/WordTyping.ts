@@ -14,7 +14,7 @@ const RESTART_LENGTH = 3
 /** The usual time between two keys at the start, in milliseconds. */
 const FIRST_PACE = 350
 
-const toPlain = (char: string) => (char.normalize('NFD')[0] ?? '').toLowerCase()
+export const toPlain = (char: string) => (char.normalize('NFD')[0] ?? '').toLowerCase()
 /** Whether the keyboard of the phone has a key for it. */
 export const isKeyLetter = (char: string) => /^[a-z]$/.test(toPlain(char))
 
@@ -73,7 +73,7 @@ export class WordTyping {
    */
   private unseen: { right: number; isSeen: boolean } | null = null
   /** The mistakes that say that the word is not remembered. */
-  private forgottenCount = 0
+  forgottenCount = 0
   private readonly firstPlace: number
   /** The indexes of the letters that have a key. */
   private readonly places: number[]
@@ -82,7 +82,14 @@ export class WordTyping {
   /** When the letters up to here were typed. */
   private typedAt: number[] = []
 
-  constructor(text: string, isShown: boolean, private readonly rhythm: Rhythm = createRhythm(), hidden?: readonly boolean[]) {
+  constructor(
+    text: string,
+    isShown: boolean,
+    private readonly rhythm: Rhythm = createRhythm(),
+    hidden?: readonly boolean[],
+    /** After so many of these mistakes, a hidden word is shown. */
+    private readonly maxForgotten = 2,
+  ) {
     this.text = text
     this.isShown = isShown
     this.hidden = hidden
@@ -165,9 +172,9 @@ export class WordTyping {
     this.mistakes[at] = [...(this.mistakes[at] ?? []), letter]
     this.goTo([])
     this.unseen = { right: 0, isSeen: false }
-    // Two mistakes in hidden letters: the word is not remembered. Seeing it helps more than guessing on.
+    // Some mistakes in hidden letters: the word is not remembered. Seeing it helps more than guessing on.
     // A finger on the near half of the key beside the right one only missed it.
-    if (!this.isLetterShown(at) && !(isFacing && isNeighbour(letter, due)) && ++this.forgottenCount >= 2) {
+    if (!this.isLetterShown(at) && !(isFacing && isNeighbour(letter, due)) && ++this.forgottenCount >= this.maxForgotten) {
       this.isShown = true
       this.isPeeked = true
     }
@@ -201,6 +208,23 @@ export class WordTyping {
       const end = this.places[i + 1] ?? this.text.length
       while (this.times.length < end) this.times.push(time)
     })
+  }
+
+  /** Another try from the first letter, for a word that was left. Its mistakes stay. */
+  restart() {
+    this.isDone = false
+    this.unseen = null
+    this.goTo([])
+  }
+
+  /** The mistakes from before a refresh. */
+  restoreMistakes(count: number, mistakes: Record<number, string[]>, isPeeked: boolean) {
+    this.wrongCount = count
+    this.mistakes = mistakes
+    if (this.isShown) return
+    this.forgottenCount = count
+    this.isShown = count >= this.maxForgotten
+    this.isPeeked = isPeeked || this.isShown
   }
 
   /** The time of a break is not typing time. */

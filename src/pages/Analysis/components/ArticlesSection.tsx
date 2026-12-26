@@ -1,4 +1,5 @@
 import { formatDay, formatDuration, formatNumber, formatPercent } from '../format'
+import { getCopySpeedName } from '../getCopySpeedName'
 import type { ArticleStats, RoundStats, TextStats } from '../stats/collectTexts'
 import { getTextAccuracy, getTextSpeed, isFinishedArticle } from '../stats/collectTexts'
 import Chips from './Chips'
@@ -17,8 +18,12 @@ const MAX_WORDS = 12
 /** A second round is faster from this many words per minute on. Less is chance. */
 const MIN_GAIN = 2
 
-/** The rounds that can be compared: all of the article, with the English in view. */
-const getFullRounds = ({ rounds }: ArticleStats) => rounds.filter(({ isComplete, mode }) => isComplete && mode === 'copy')
+/** The rounds that can be compared: all of the article, with the English in view, in the same place as the last one. */
+function getFullRounds({ rounds }: ArticleStats): RoundStats[] {
+  const full = rounds.filter(({ isComplete, mode }) => isComplete && mode === 'copy')
+  const last = full[full.length - 1]
+  return full.filter(({ device }) => device === last.device)
+}
 
 function Rounds({ rounds }: { rounds: RoundStats[] }) {
   const speeds = rounds.map(getTextSpeed)
@@ -62,8 +67,7 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
     <li>
       <button
         type="button"
-        // The articles are only typed on a computer so far.
-        disabled={isPhone || name === undefined}
+        disabled={name === undefined}
         onClick={() => navigate(getArticleUrl(id), { state: { ...state, isFromList: false } })}
         className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 enabled:hover:bg-gray-100 dark:enabled:hover:bg-gray-800 md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
       >
@@ -95,7 +99,6 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
 /** The articles: which ones are typed to the end, and whether a second round was faster. */
 export default function ArticlesSection({ texts, today }: { texts: TextStats; today: number }) {
   const { t } = useTranslation()
-  const isPhone = useIsPhone()
   const [isShowingAll, setIsShowingAll] = useState(false)
   const { articles, articleTotals: totals, articleMistakes } = texts
   const finished = articles.filter(isFinishedArticle)
@@ -120,13 +123,13 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
           ? t('analysis.articles.title', { total: finished.length })
           : t('analysis.articles.started', { total: articles.length })
       }
-      note={isPhone ? note : `${note}${t('analysis.articles.openRow')}`}
+      note={`${note}${t('analysis.articles.openRow')}`}
     >
       <Totals
         totals={[
           { name: t('analysis.texts.typed'), value: formatNumber(totals.count), unit: t('analysis.texts.lines') },
           { name: t('analysis.texts.time'), ...formatDuration(totals.ms / 1000) },
-          ...(copySpeed > 0 ? [{ name: t('analysis.texts.copySpeed'), value: `${copySpeed}`, unit: 'WPM' }] : []),
+          ...(copySpeed > 0 ? [{ name: getCopySpeedName(texts.articleCopy, t), value: `${copySpeed}`, unit: 'WPM' }] : []),
         ]}
       />
       <ul className="-mx-2 mt-5">

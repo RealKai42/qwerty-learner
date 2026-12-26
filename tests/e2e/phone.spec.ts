@@ -506,8 +506,6 @@ test('the back button closes what is open, and nothing more', async ({ page }) =
 })
 
 for (const [path, title] of Object.entries({
-  '/sentences': '打句子暂时只在电脑上',
-  '/articles': '打文章暂时只在电脑上',
   '/import-dict': '导入自己的词库要用电脑',
   '/own-dict?id=my-words': '编辑自己的词库要用电脑',
   '/2026': '年度回顾要在电脑上看',
