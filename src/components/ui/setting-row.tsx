@@ -95,7 +95,7 @@ export function SettingSlider({ label, value, format, onChange, ...range }: Sett
   return (
     <SettingRow label={label}>
       <div className="flex shrink-0 items-center">
-        <Slider.Root {...range} value={[value]} className="slider !w-44" onValueChange={([newValue]) => onChange(newValue)}>
+        <Slider.Root {...range} value={[value]} className="slider !w-44 phone:!w-[36vw]" onValueChange={([newValue]) => onChange(newValue)}>
           <Slider.Track>
             <Slider.Range />
           </Slider.Track>

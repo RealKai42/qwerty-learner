@@ -1,4 +1,15 @@
-import { readTable } from './backup-helpers'
+import {
+  START,
+  chapterRecord,
+  chooseBackup,
+  mergeButton,
+  openData,
+  openDevice,
+  readTable,
+  saveBackup,
+  wordRecord,
+  writeData,
+} from './backup-helpers'
 import {
   PHONE,
   PHONE_OPTIONS,
@@ -251,4 +262,52 @@ test('a phone without records says why, and leads to the import', async ({ page 
   }
   await page.getByRole('button', { name: '导入备份' }).click()
   await expect(page.getByRole('button', { name: '选择文件' })).toBeInViewport()
+})
+
+test('a backup of a computer brings its records, and leaves the settings and the chapter of the phone', async ({ page, browser }) => {
+  const computer = await openDevice(browser)
+  await writeData(computer, {
+    wordRecords: [wordRecord('explosive', START, { id: 1, wrongCount: 2 })],
+    chapterRecords: [chapterRecord(START, [1], { id: 1 })],
+  })
+  await openData(computer)
+  const backup = await saveBackup(computer)
+  Object.assign(backup, { currentDict: 'cet4' })
+  Object.assign(backup.settings ?? {}, { isOpenDarkModeAtom: true, fontsize: { foreignFont: 80, translateFont: 40 } })
+  await computer.context().close()
+
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await openMenu(page)
+  await page.getByRole('button', { name: '全部设置' }).click()
+
+  await chooseBackup(page, backup)
+  await expect(page.getByRole('checkbox')).not.toBeChecked()
+  await mergeButton(page).click()
+  await expect(page.getByText('已合并，多了 1 条记录。')).toBeVisible()
+  await expect(page.locator('html')).not.toHaveClass(/dark/)
+  await expect(page.getByText('48px')).toBeVisible()
+
+  await page.getByRole('button', { name: '返回练习' }).click()
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  const records = await readTable(page, 'wordRecords')
+  expect(records.map(({ word, isPhone }) => [word, isPhone])).toEqual(
+    expect.arrayContaining([
+      ['cancel', true],
+      ['explosive', undefined],
+    ]),
+  )
+})
+
+test('today and the place are in sight on the next day', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(1)
+  await page.clock.setFixedTime(Date.now() + 2 * 86_400_000)
+  await page.reload()
+  await expect(page.getByText('接着上次，从第 2 个词开始')).toBeVisible()
+  await page.getByRole('button', { name: '今日复习 1 词' }).click()
+  await expect.poll(() => readPhoneWord(page)).toBe('______')
 })
