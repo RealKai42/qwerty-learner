@@ -136,6 +136,9 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isEmpty, oftenWrong])
 
+  // The browser moves the list a moment after the key or the wheel. Putting the current word in the middle would stop that.
+  const onStartScroll = () => (centeredTopRef.current = -Infinity)
+
   const onShowWord = useStableCallback((word: WordWithIndex) => {
     if (isDictation) markShown([word], state.practiceId)
   })
@@ -186,6 +189,8 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
       <div
         ref={listRef}
         onClickCapture={keepFocus}
+        onKeyDown={onStartScroll}
+        onWheel={onStartScroll}
         onScroll={(e) => setIsScrolled(e.currentTarget.scrollTop > 0)}
         className={`mt-3 min-h-0 flex-1 overflow-y-auto border-t px-3 pb-6 pt-1 transition-colors duration-200 ${
           isScrolled ? 'border-gray-200 dark:border-gray-700' : 'border-transparent'
