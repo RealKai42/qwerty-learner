@@ -423,7 +423,8 @@ export async function addMissingArticles(backup: ArticleBackup) {
       places.push({ old, merged })
     }
     if (records.length > 0) noteRemaining({ articles: await articleDB.records.count() })
-    return { texts, records, places }
+    const textPlaces = await articleDB.progress.bulkGet(texts.map(({ id }) => id))
+    return { texts, records, places, textPlaces }
   })
   notify()
 
@@ -433,6 +434,11 @@ export async function addMissingArticles(backup: ArticleBackup) {
     await saveUnsavedArticles()
     const left = await articleDB.transaction('rw', articleDB.tables, async () => {
       const usedIds = new Set<string>()
+      // The place of an article can come from another backup than its text.
+      for (const [index, { id }] of Array.from(added.texts.entries())) {
+        const place = await articleDB.progress.get(id)
+        if (place && !isSameProgress(added.textPlaces[index], place)) usedIds.add(id)
+      }
       for (const { old, merged } of added.places) {
         if (!isSameProgress(await articleDB.progress.get(merged.id), merged)) {
           usedIds.add(merged.id)
