@@ -22,11 +22,12 @@ import {
   phoneResults,
   readPhoneWord,
   setBefore,
+  swipe,
   touchKey,
   touchKeys,
   typePhoneWord,
 } from './phone-helpers'
-import { type Locator, type Page, expect, test } from './setup'
+import { type Page, expect, test } from './setup'
 
 test.use(PHONE_OPTIONS)
 
@@ -357,29 +358,6 @@ test('on its side, a phone has room for the word, its meaning and the keys', asy
   }
   await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0, 0, 0])
 })
-
-/** Real touches, one finger from one place to another. */
-async function swipe(page: Page, from: { x: number; y: number }, down: number, target: Locator) {
-  await target.evaluate(
-    async (element, { from, down }) => {
-      const send = (type: string, y: number) => {
-        // Safari on a computer has no constructor for touches.
-        const touch = { identifier: 1, target: element, clientX: from.x, clientY: y }
-        const event = new Event(type, { bubbles: true, cancelable: true })
-        Object.assign(event, { touches: type === 'touchend' ? [] : [touch], changedTouches: [touch] })
-        element.dispatchEvent(event)
-      }
-      send('touchstart', from.y)
-      for (let step = 1; step <= 8; step++) {
-        await new Promise((resolve) => setTimeout(resolve, 30))
-        send('touchmove', from.y + (down * step) / 8)
-      }
-      await new Promise((resolve) => setTimeout(resolve, 100))
-      send('touchend', from.y + down)
-    },
-    { from, down },
-  )
-}
 
 test('a sheet follows the finger down and closes, but not from the middle of its list', async ({ page }) => {
   await emulatePhone(page)

@@ -3,6 +3,7 @@ import { CARD_WIDTH } from './layout'
 import type { Assets } from './paint'
 import { paintCard } from './paint'
 import { canSharePicture, usePicture } from './usePicture'
+import { PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
@@ -201,7 +202,7 @@ export default function PictureDialog<T extends string>({
                     <button
                       ref={primaryRef}
                       type="button"
-                      className={`${PRIMARY_BUTTON} w-full phone:h-12 phone:text-[17px] ${waiting}`}
+                      className={`${PHONE_PRIMARY_BUTTON} ${waiting}`}
                       aria-disabled={!shown}
                       onClick={() => press(savesByShare ? 'share' : 'save')}
                     >

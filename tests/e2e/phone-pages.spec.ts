@@ -9,9 +9,10 @@ import {
   phoneResults,
   readPhoneWord,
   setBefore,
+  swipe,
   typePhoneWord,
 } from './phone-helpers'
-import { expect, test } from './setup'
+import { type Locator, expect, test } from './setup'
 
 test.use(PHONE_OPTIONS)
 
@@ -53,7 +54,7 @@ test('the dictionaries stand one below the other, and the search stays over a tu
 
   // The back button closes the dictionary, and leaves the results.
   await page.getByRole('button', { name: /考研/ }).first().tap()
-  await expect(page.getByRole('dialog')).toBeVisible()
+  await expect(page.getByRole('dialog').getByRole('heading', { name: /考研/ })).toBeVisible()
   await page.goBack()
   await expect(page.getByRole('dialog')).toBeHidden()
   await expect(page.getByRole('searchbox')).toHaveValue('红宝书')
@@ -85,14 +86,85 @@ test('the error book has a word in each row, and leads to its practice on the ph
     .getByRole('button', { name: /explosive/ })
     .first()
     .tap()
-  await expect(page.getByRole('dialog')).toBeVisible()
+  await expect(page.getByRole('dialog').getByRole('heading', { name: 'explosive' })).toBeVisible()
   await expectToFitPhone(page)
   await page.goBack()
-  await expect(page.getByRole('dialog')).toBeHidden()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+
+  // Its word is the title of the sheet, which leads to the other words, and a finger closes it.
+  await page
+    .getByRole('button', { name: /numerous/ })
+    .first()
+    .tap()
+  const title = page.getByRole('dialog').getByRole('heading')
+  await expect(title).toHaveText('numerous')
+  await page.getByRole('dialog').getByRole('button', { name: '上一个' }).tap()
+  await expect(title).toHaveText('explosive')
+  await page.waitForTimeout(300)
+  const { y = 0 } = (await title.boundingBox()) ?? {}
+  await swipe(page, { x: 120, y: y + 10 }, 300, title)
+  await expect(page.getByRole('dialog')).toHaveCount(0)
 
   await expect(page.getByRole('button', { name: '开始练习' })).toBeInViewport()
+  expect(await heightOf(page.getByRole('button', { name: '开始练习' }))).toBe(52)
   await page.getByRole('button', { name: '开始练习' }).tap()
   await typePhoneWord(page, 'explosive')
+})
+
+const heightOf = async (button: Locator) => (await button.boundingBox())?.height
+
+test('a dictionary is a sheet with its chapters, which a finger closes', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await openWithRecords(page, [{ word: 'explosive', daysAgo: 1, wrongCount: 2 }])
+  await page.goto('/')
+  await expect.poll(() => readPhoneWord(page)).not.toBe('')
+  await page.goto('/gallery')
+  await page.getByRole('button', { name: /^CET-4 .*词/ }).tap()
+  const dialog = page.getByRole('dialog')
+  const title = dialog.getByRole('heading', { name: 'CET-4' })
+  await expect(title).toBeVisible()
+  await expect.poll(() => heightOf(dialog.getByRole('button', { name: /^(开始|继续)练习/ }))).toBe(52)
+
+  // Five chapters in a row, each large enough for a thumb.
+  const chapters = dialog.getByRole('button', { name: /^第 [1-6] 章/ })
+  await expect(chapters).toHaveCount(6)
+  const boxes = await chapters.evaluateAll((all) => all.map((one) => one.getBoundingClientRect().toJSON() as DOMRect))
+  expect(boxes.map(({ top }) => top === boxes[0].top)).toEqual([true, true, true, true, true, false])
+  for (const { height } of boxes) expect(height).toBeGreaterThanOrEqual(44)
+
+  // The tabs stay under the finger, also when there is little in the next one.
+  const mistakes = dialog.getByRole('button', { name: '错题', exact: true })
+  const review = dialog.getByRole('button', { name: '错题复习' })
+  await page.waitForTimeout(300)
+  const place = await review.boundingBox()
+  await review.tap()
+  await expect(dialog.getByRole('button', { name: '开始复习' })).toBeVisible()
+  expect(await review.boundingBox()).toEqual(place)
+  expect(await heightOf(dialog.getByRole('button', { name: '开始复习' }))).toBe(52)
+  await mistakes.tap()
+  await expect(dialog.getByText('explosive', { exact: true })).toBeVisible()
+  expect(await review.boundingBox()).toEqual(place)
+
+  const { y = 0 } = (await title.boundingBox()) ?? {}
+  await swipe(page, { x: 180, y: y + 10 }, 300, title)
+  await expect(dialog).toHaveCount(0)
+  // It was one step in the history, and that one is gone.
+  await page.goBack()
+  await expect(page).toHaveURL(/\/$/)
+  await expect(page.getByTestId('phone-word')).toBeVisible()
+})
+
+test('a chapter in the sheet of a dictionary starts its practice', async ({ page }) => {
+  await openWords(page, ['cancel'])
+  await page.goto('/gallery?dict=cet4')
+  await page.getByRole('button', { name: /^CET-4 .*词/ }).tap()
+  await page
+    .getByRole('dialog')
+    .getByRole('button', { name: /^第 3 章/ })
+    .tap()
+  await expect(page.getByRole('button', { name: /^CET-4 第 3 章/ })).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
 })
 
 const typed = (isPhone?: boolean) =>

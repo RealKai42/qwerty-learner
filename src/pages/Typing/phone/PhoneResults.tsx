@@ -129,7 +129,7 @@ export default function PhoneResults() {
 
 /** A line of a title breaks between its phrases, and not in the middle of a Chinese word. */
 function Phrases({ text }: { text: string }) {
-  const phrases = text.match(/[^，]+，?/g) ?? [text]
+  const phrases = text.match(/[^，！]+[，！]?/g) ?? [text]
   return (
     <>
       {phrases.map((phrase, index) => (

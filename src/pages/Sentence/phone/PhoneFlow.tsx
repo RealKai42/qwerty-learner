@@ -7,9 +7,12 @@ import classNames from 'classnames'
 import type { ReactNode } from 'react'
 import { memo, useEffect, useLayoutEffect, useRef, useSyncExternalStore } from 'react'
 
-/** Below the top edge, and above the lower one, where the text fades out. */
+/** Below the top edge, where the text fades out. */
 const TOP = 14
-const BOTTOM = 24
+/** Above the lower edge, on top of the height in which it fades out. */
+const BOTTOM = 2
+/** So much of a line is under its letters, so that it can reach into the edge. */
+const SPARE = 8
 /** From the end of a sentence to the end of its note. */
 const NOTE_HEIGHT = 29
 const LONG_TEXT = 110
@@ -52,6 +55,7 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
   const topsRef = useRef(new Map<number, number>())
   const place = useSyncExternalStore(typer.subscribe, () => typer.place)
   const { line: current, isLineTyped } = typer
+  const { mode } = getLine(current)
 
   useLayoutEffect(() => {
     const port = portRef.current
@@ -62,8 +66,9 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
     const move = () => {
       const line = flow.querySelector<HTMLElement>(`[data-line="${current}"]`)
       if (!line) return
-      const room = port.clientHeight - BOTTOM
-      let top = TOP - (current === 0 ? 0 : line.offsetTop)
+      const room = port.clientHeight - parseFloat(getComputedStyle(port).getPropertyValue('--fade')) - BOTTOM
+      const start = TOP - line.offsetTop
+      let top = current === 0 ? TOP : start
       // The row that is typed, and the one after it, are always in view.
       const word = line.querySelector<HTMLElement>('[data-current]')
       const sentence = line.querySelector<HTMLElement>('[data-sentence]')
@@ -71,10 +76,26 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
         const end = Math.min(word.offsetTop + word.offsetHeight * 2, sentence.offsetHeight)
         top = Math.min(top, room - (line.offsetTop + sentence.offsetTop + end))
       }
+      const translation = line.querySelector<HTMLElement>('[data-translation]')
+      const translationEnd = translation ? line.offsetTop + translation.offsetTop + translation.offsetHeight : 0
+      if (translation && sentence) {
+        // It is in view as a whole. When it is all there is to go by, the typed rows make room for it too.
+        const highest = mode === 'translation' && word ? TOP - (line.offsetTop + sentence.offsetTop + word.offsetTop) : start
+        if (room - translationEnd >= highest) top = Math.min(top, room - translationEnd)
+      }
+      // The heading is not cut in half either.
+      if (current === 0 && top < TOP) top = Math.min(top, start)
       // At the end, the translation and the note in the gap below it are what is to be read.
       const note = line.querySelector<HTMLElement>('[data-end]')
-      if (isLineTyped && note) top = Math.min(top, room - (line.offsetTop + note.offsetTop + note.offsetHeight + NOTE_HEIGHT))
+      if (isLineTyped && note) {
+        const noteHeight = note.querySelector('[data-testid="note"]')?.textContent ? NOTE_HEIGHT : 0
+        top = Math.min(top, room - (line.offsetTop + note.offsetTop + note.offsetHeight + noteHeight))
+      }
       flow.style.transform = `translateY(${Math.round(top)}px)`
+      flow.querySelectorAll<HTMLElement>('[data-translation]').forEach((other) => {
+        // Half of it helps nobody.
+        other.style.visibility = other === translation && top + translationEnd > room + SPARE ? 'hidden' : ''
+      })
       topsRef.current = getTops()
     }
     const jump = (transform?: string) => {
@@ -105,7 +126,7 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
     })
     observer.observe(port)
     return () => observer.disconnect()
-  }, [current, place, isLineTyped])
+  }, [current, place, isLineTyped, mode])
 
   const peekTimerRef = useRef(0)
   const peek = useStableCallback((isDown: boolean) => {
@@ -156,6 +177,7 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
                 {zh !== undefined && (
                   <p
                     data-testid="translation"
+                    data-translation
                     className={classNames(styles.translation, {
                       [styles.leading]: mode === 'translation',
                       [styles.secret]: mode === 'dictation' && !isTyped,

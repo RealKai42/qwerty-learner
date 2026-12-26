@@ -13,6 +13,8 @@ type SheetFrameProps = {
   onPullDown?: () => void
   /** For the back button of the phone. The sheet can stay open, and go back a step. */
   onBack?: () => void
+  /** The page has a step of its own in the history for the sheet. */
+  isInHistory?: boolean
   /** The sheet is out of sight. */
   onLeft?: () => void
   onClickCapture?: (event: MouseEvent) => void
@@ -26,9 +28,20 @@ type SheetFrameProps = {
 
 /** What a phone shows over the page: from the bottom, where the thumbs are. On a wide page, it is a window in the middle. */
 export default function SheetFrame(props: SheetFrameProps) {
-  const { isOpen, onClose, onPullDown = onClose, onBack = onClose, onLeft, onClickCapture, panelRef, className = '', children } = props
+  const {
+    isOpen,
+    onClose,
+    onPullDown = onClose,
+    onBack = onClose,
+    onLeft,
+    onClickCapture,
+    panelRef,
+    isInHistory = false,
+    className = '',
+    children,
+  } = props
   const { heightClassName = 'max-h-[85dvh]' } = props
-  useCloseOnBack(isOpen, onBack)
+  useCloseOnBack(isOpen && !isInHistory, onBack)
   const swipeRef = useSwipeDown(onPullDown)
   const setPanel = useCallback(
     (panel: HTMLDivElement | null) => {

@@ -2,6 +2,8 @@ import { getStartOfNextVolume } from './hooks/useDictPlace'
 import type { DictPractice } from './hooks/useDictPractices'
 import useOpenChapter from './hooks/useOpenChapter'
 import { getNeighbor } from './shelves'
+import { RowButton } from '@/components/phone/KeyRow'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { getChapterName } from '@/utils'
@@ -17,6 +19,7 @@ type RecentDictionariesProps = {
 /** The way back into the dictionaries that the user has practiced. */
 export default function RecentDictionaries({ practices, currentDictId, onOpen }: RecentDictionariesProps) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const openChapter = useOpenChapter()
   if (practices.size === 0) return null
 
@@ -45,6 +48,7 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
             : startsAgain
             ? t('gallery.startAgain')
             : t('gallery.recent.continue')
+          const label = next || startsAgain ? `${name} ${action}` : t('gallery.recent.continueName', { name })
 
           return (
             <div
@@ -68,18 +72,24 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
                 </span>
                 <span className="mt-0.5 block truncate text-[13px] tabular-nums leading-5 text-gray-500 dark:text-gray-300">{status}</span>
               </button>
-              <button
-                type="button"
-                aria-label={next || startsAgain ? `${name} ${action}` : t('gallery.recent.continueName', { name })}
-                onClick={onContinue}
-                className={`mx-3 h-8 shrink-0 whitespace-nowrap rounded-md px-3.5 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 phone:h-11 phone:text-[15px] dark:focus-visible:ring-offset-gray-900 ${
-                  isCurrent
-                    ? 'bg-indigo-600 text-white hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400'
-                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                }`}
-              >
-                {action}
-              </button>
+              {isPhone ? (
+                <RowButton isMain={isCurrent} label={label} className="mx-3 flex shrink-0" onClick={onContinue}>
+                  {action}
+                </RowButton>
+              ) : (
+                <button
+                  type="button"
+                  aria-label={label}
+                  onClick={onContinue}
+                  className={`mx-3 h-8 shrink-0 whitespace-nowrap rounded-md px-3.5 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 ${
+                    isCurrent
+                      ? 'bg-indigo-600 text-white hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400'
+                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
+                  }`}
+                >
+                  {action}
+                </button>
+              )}
             </div>
           )
         })}

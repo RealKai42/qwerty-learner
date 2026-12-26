@@ -100,6 +100,43 @@ test('an article from the list to the results, and the next time compares with t
   ).toBeVisible()
 })
 
+for (const [width, height, isWhole] of [
+  [594, 368, true],
+  [667, 375, true],
+  [734, 340, true],
+  [844, 390, true],
+  [568, 300, false],
+] as const) {
+  test(`the Chinese is whole or left out on a phone on its side of ${width} × ${height}`, async ({ page }) => {
+    const en = "One hot summer's day a Fox was strolling through an orchard till he came to a bunch of Grapes just ripening."
+    await open(page)
+    await page.route('**/article-texts/fox.json*', (route) =>
+      route.fulfill({ json: [[{ en, zh: '炎热的夏日，一只狐狸在果园里闲逛，看见一串刚刚成熟的葡萄。' }], ...FOX] }),
+    )
+    await page.setViewportSize({ width, height })
+    await page.goto('/articles?id=fox')
+    const translation = currentLine(page).getByTestId('translation')
+    /** How much of its letters is over the lower edge, where the text fades out. */
+    const isInView = () =>
+      translation.evaluate((text) => {
+        const port = document.querySelector('[data-testid="phone-flow"]')
+        if (!port) return false
+        const view = port.getBoundingClientRect()
+        const box = text.getBoundingClientRect()
+        return box.top >= view.top + 14 && box.bottom <= view.bottom - parseFloat(getComputedStyle(port).getPropertyValue('--fade')) + 8
+      })
+    await expect(dueWord(page)).toBeVisible()
+    if (isWhole) {
+      await expect(translation).toBeVisible()
+      await expect.poll(isInView).toBe(true)
+    } else await expect(translation).toBeHidden()
+    // At the end of the sentence, the Chinese is there on each screen.
+    await typeLine(page, en)
+    await expect(translation).toBeVisible()
+    await expect.poll(isInView).toBe(true)
+  })
+}
+
 test('each sentence is read once, also the first one', async ({ page }) => {
   await useVoice(page)
   await open(page)

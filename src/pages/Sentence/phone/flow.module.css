@@ -1,4 +1,6 @@
+/* The flow reads --fade too. */
 .port {
+  --fade: 22px;
   --wait: #6b6b75;
   --soft: #6b6b75;
   --ground: #eef0f4;
@@ -13,8 +15,13 @@
   min-height: 0;
   overflow: hidden;
   overflow: clip;
-  -webkit-mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - 22px), transparent);
-  mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - 22px), transparent);
+  -webkit-mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - var(--fade)), transparent);
+  mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - var(--fade)), transparent);
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .port {
+    --fade: 10px;
+  }
 }
 :global(.dark) .port {
   --wait: #9b9ba4;
@@ -63,6 +70,13 @@
 .long .sentence {
   font-size: 18px;
   line-height: 1.5;
+}
+/* Three rows and the translation fit. */
+@media (orientation: landscape) and (max-height: 480px) {
+  .sentence {
+    font-size: 18px;
+    line-height: 1.5;
+  }
 }
 .heading {
   padding-bottom: 12px;
