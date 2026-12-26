@@ -688,6 +688,98 @@ test('of several files, the place and the settings of the newest one count', asy
   expect(JSON.parse(fontsize)).toMatchObject({ foreignFont: 48 })
 })
 
+type OwnArticle = { name: string; texts: string[]; index: number; exportedAt: number; usedAt?: number }
+/** The backup with an article of the user in it, and the place where the user stopped. */
+const withArticle = (backup: unknown, { name, texts, index, exportedAt, usedAt = exportedAt }: OwnArticle) => ({
+  ...(backup as BackupFile),
+  articles: {
+    texts: [{ id: 'mine', name, wordCount: 3 * texts.length, createdAt: 1, lines: texts.map((text, id) => ({ id, text, paragraph: 0 })) }],
+    progress: [
+      {
+        ...{ id: 'mine', round: 'first', index, line: index, lineCount: texts.length, part: 0, partCount: 1, typedCount: index },
+        ...{ finishCount: 0, scores: {}, missed: [], usedAt },
+      },
+    ],
+    records: [],
+  },
+  exportedAt,
+})
+
+test('an article that was edited comes back as it was last', async ({ page }) => {
+  await stubPicker(page)
+  await seed(page, 10)
+  await connect(page)
+  await expect.poll(async () => (await backupsIn(page)).length).toBe(1)
+  const [{ backup }] = await backupsIn(page)
+  await writeFile(
+    page,
+    'Qwerty-Learner-AutoSave-aaaa.gz',
+    withArticle(backup, { name: 'New name', texts: ['A corrected line.', 'Another line.'], index: 1, exportedAt: 2000 }),
+  )
+  await writeFile(
+    page,
+    'Qwerty-Learner-AutoSave-zzzz.gz',
+    withArticle(backup, { name: 'Old name', texts: ['A wrong line.'], index: 0, exportedAt: 1000 }),
+  )
+  await clearBrowser(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: '找回练习记录' }).click()
+  const dialog = autoSaveDialog(page)
+  await dialog.getByRole('button', { name: '选择文件夹' }).click()
+  await dialog.getByRole('button', { name: '合并并自动保存' }).click()
+  await expect(dialog.getByText(/^已合并/)).toBeVisible()
+  await page.goto('/articles?id=mine')
+  await expect(page.getByText('New name').first()).toBeVisible()
+  await expect(page.locator('[data-testid="sentence"][aria-current]')).toContainText('Another line.')
+  await expect(page.getByText('A corrected line.')).toBeVisible()
+})
+
+test('an article that was typed after the merge stays when the merge is undone', async ({ page }) => {
+  await stubPicker(page)
+  await seed(page, 10)
+  await connect(page)
+  await expect.poll(async () => (await backupsIn(page)).length).toBe(1)
+  const [{ backup }] = await backupsIn(page)
+  // The article got another name between the backups, but was not typed. So its text comes from one and its place from the other.
+  for (const [file, name, exportedAt] of [
+    ['aaaa', 'Old name', 1000],
+    ['zzzz', 'New name', 2000],
+  ] as const) {
+    await writeFile(
+      page,
+      `Qwerty-Learner-AutoSave-${file}.gz`,
+      withArticle(backup, { name, texts: ['Line one.', 'Line two.'], index: 0, exportedAt, usedAt: 1000 }),
+    )
+  }
+  await clearBrowser(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: '找回练习记录' }).click()
+  const dialog = autoSaveDialog(page)
+  await dialog.getByRole('button', { name: '选择文件夹' }).click()
+  await dialog.getByRole('button', { name: '合并并自动保存' }).click()
+  await expect(dialog.getByText(/^已合并/)).toBeVisible()
+  // As the user would leave it in another tab.
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve, reject) => {
+        const request = indexedDB.open('ArticleDB')
+        request.onerror = () => reject(request.error)
+        request.onsuccess = () => {
+          const transaction = request.result.transaction('progress', 'readwrite')
+          const store = transaction.objectStore('progress')
+          const read = store.get('mine')
+          read.onsuccess = () => store.put({ ...read.result, index: 1, line: 1, typedCount: 1, usedAt: Date.now() })
+          transaction.oncomplete = () => resolve()
+        }
+      }),
+  )
+  await dialog.getByRole('button', { name: '撤销', exact: true }).click()
+  await expect(dialog.getByText('已恢复到合并之前。')).toBeVisible()
+  await page.goto('/articles?id=mine')
+  await expect(page.getByText('New name').first()).toBeVisible()
+  await expect(page.locator('[data-testid="sentence"][aria-current]')).toContainText('Line two.')
+})
+
 test('two tabs write one file with everything', async ({ page, context }) => {
   await connected(page)
   // All tabs have the same practice. One that starts in a tab begins again in the others, so it starts before the typing.

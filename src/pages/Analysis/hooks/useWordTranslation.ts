@@ -12,7 +12,10 @@ const translations = new Map<string, Promise<Map<string, string>>>()
 function loadTranslations(url: string) {
   let loaded = translations.get(url)
   if (!loaded) {
-    loaded = wordListFetcher(toLookupUrl(url)).then((words) => new Map(words.map(({ name, trans }) => [name, trans.join('；')])))
+    // Of two words with the same name the first one counts. The second one may be a word that the user has taken out.
+    loaded = wordListFetcher(toLookupUrl(url)).then(
+      (words) => new Map([...words].reverse().map(({ name, trans }) => [name, trans.join('；')])),
+    )
     // The user may correct a word of their own at any time.
     if (url.startsWith(CUSTOM_URL)) return loaded
     translations.set(url, loaded)

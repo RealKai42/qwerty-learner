@@ -86,7 +86,7 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
   }, [currentRowDetail])
   const practiceCount = practice?.key === currentRowDetail ? practice.count : undefined
 
-  useActionHotkey('pronounce', () => wordPronunciationIconRef.current?.play())
+  useActionHotkey('pronounce', () => wordPronunciationIconRef.current?.play(), undefined, true)
 
   return (
     <>

@@ -26,7 +26,7 @@ export default function WordBookRow({ entry, removeText, onRemove }: WordBookRow
     <BookRow
       word={entry.name}
       notation={entry.notation}
-      sound={{ text: getPronunciationText(entry, entry.language), language: entry.language }}
+      sound={{ text: getPronunciationText(entry, entry.language), language: entry.language, notation: entry.notation }}
       meaning={trans.join('；')}
       note={dict ? getDictionaryName(dict) : entry.dict}
       value={

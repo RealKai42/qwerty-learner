@@ -381,6 +381,44 @@ test.describe('hints', () => {
     }
   })
 
+  test('the next sentence is read at once in a browser that does not tell whether the user has pressed a key', async ({ page }) => {
+    await useVoices(page)
+    await page.addInitScript(() => Object.defineProperty(navigator, 'userActivation', { get: () => undefined }))
+    await open(page)
+    await type(page, `${FIRST} `)
+    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST, SENTENCES[1]])
+  })
+
+  test('a sentence that cuts another one off is read, also where the browser drops what comes right after that', async ({ page }) => {
+    await useVoices(page)
+    await page.addInitScript(() => {
+      const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+      const { speak } = synth
+      let isSpeaking = false
+      let isDropping = false
+      Object.defineProperty(synth, 'speaking', { get: () => isSpeaking })
+      synth.cancel = () => {
+        isSpeaking = false
+        isDropping = true
+        setTimeout(() => (isDropping = false))
+      }
+      synth.speak = (utterance) => {
+        if (isDropping && isRepeated) return
+        isRepeated = true
+        isSpeaking = true
+        speak.call(synth, utterance)
+      }
+      // The first sentence comes after a `cancel` that had nothing to stop.
+      let isRepeated = false
+    })
+    await open(page)
+    await type(page, 'I')
+    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST])
+    await page.waitForTimeout(100)
+    await page.keyboard.press('Control+j')
+    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST, FIRST])
+  })
+
   test('sentences are read as a whole, and Youdao is not asked', async ({ page }) => {
     await useVoices(page)
     let requests = 0
@@ -1331,6 +1369,16 @@ test.describe('beside the words', () => {
     await expect(page.getByText('第 5 组')).toBeVisible()
     expect(await readSentence(page)).toBe(SENTENCES[40])
     expect(await page.evaluate(() => localStorage.getItem('currentChapter'))).toBe('0')
+
+    // Another way to type does not lead back to the chapter.
+    await page.getByRole('button', { name: '第 5 组' }).click()
+    await page.getByRole('option', { name: /第 6 组/ }).click()
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[50])
+    await page.getByRole('button', { name: /^提示：/ }).click()
+    await page.getByRole('menuitemradio', { name: /^听写/ }).click()
+    await expect(page.getByRole('button', { name: '提示：听写' })).toBeVisible()
+    await page.waitForTimeout(500)
+    await expect(page.getByRole('button', { name: '第 6 组' })).toBeVisible()
   })
 
   test('the first group is the one of the current chapter', async ({ page }) => {

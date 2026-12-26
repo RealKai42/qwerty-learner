@@ -33,6 +33,19 @@ test('a week after the last backup, the next chapter downloads one', async ({ pa
   expect(names).toHaveLength(1)
 })
 
+test('a sentence counts as well, for someone who practices no chapters', async ({ page }) => {
+  await seed(page, 250, { backupInfo: { isAutoDownload: true, backupAt: now - 8 * DAY, backupCount: 100 } })
+  const names = watchDownloads(page)
+  await page.goto('/sentences')
+  const sentence = page.locator('[data-testid="sentence"][aria-current] p[lang="en"]')
+  await expect(sentence).toBeVisible()
+  await page.waitForTimeout(500)
+  expect(names).toEqual([])
+  await page.keyboard.type((await sentence.textContent())?.trim() ?? '', { delay: 20 })
+  await expect.poll(() => names).toHaveLength(1)
+  expect(await info(page)).toMatchObject({ backupCount: 251 })
+})
+
 for (const [name, backupInfo] of [
   ['within a week', { isAutoDownload: true, backupAt: now - 6 * DAY, backupCount: 100 }],
   ['when it is off', { backupAt: now - 30 * DAY, backupCount: 100 }],
