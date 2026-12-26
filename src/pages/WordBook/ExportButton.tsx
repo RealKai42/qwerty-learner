@@ -4,6 +4,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { showNotice } from '@/store/noticeAtom'
 import { getCurrentDate } from '@/utils'
 import type { IWordBookEntry } from '@/utils/db/record'
+import { stripPhoneticMarks } from '@/utils/phonetic'
 import { toTransList } from '@/utils/wordListFetcher'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import dayjs from 'dayjs'
@@ -27,8 +28,8 @@ export default function ExportButton({ entries }: { entries: IWordBookEntry[] })
             [t('word.word')]: entry.name,
             [t('wordBook.column.notation')]: entry.notation,
             [t('word.translation')]: toTransList(entry.trans).join('；'),
-            [t('wordBook.column.usPhonetic')]: entry.usphone,
-            [t('wordBook.column.ukPhonetic')]: entry.ukphone,
+            [t('wordBook.column.usPhonetic')]: stripPhoneticMarks(entry.usphone),
+            [t('wordBook.column.ukPhonetic')]: stripPhoneticMarks(entry.ukphone),
             [t('word.dictionary')]: dict ? getDictionaryName(dict) : entry.dict,
             [t('wordBook.column.addedAt')]: dayjs(entry.addedAt).format('YYYY-MM-DD HH:mm:ss'),
           }
