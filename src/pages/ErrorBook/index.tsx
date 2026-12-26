@@ -12,6 +12,7 @@ import PracticeListButtons from '@/components/PracticeListButtons'
 import UndoToast from '@/components/UndoToast'
 import SelectBox from '@/components/ui/select-box'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useListPractice } from '@/hooks/useListPractice'
 import { usePageMemory, useScrollMemory } from '@/hooks/usePageMemory'
@@ -24,7 +25,7 @@ import { db, subscribeToLateMistakes, useDeleteMistakes } from '@/utils/db'
 import type { IWordRecord, WordRecord } from '@/utils/db/record'
 import { getCurrentName } from '@/utils/renamedWords'
 import { useAtom, useAtomValue } from 'jotai'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type ISortType = 'asc' | 'desc' | 'none'
@@ -171,14 +172,7 @@ export default function ErrorBook() {
   const { start, previous, goBack } = useListPractice()
   const canPractice = sortedRecords.some(({ dict }) => idDictionaryMap[dict])
   const [isPreparing, setIsPreparing] = useState(false)
-  // The dictionaries can take a while. A practice must not open after the user has left.
-  const isOpenRef = useRef(true)
-  useEffect(() => {
-    isOpenRef.current = true
-    return () => {
-      isOpenRef.current = false
-    }
-  }, [])
+  const isOpenRef = useIsOpenRef()
 
   const startPractice = async () => {
     setIsPreparing(true)
