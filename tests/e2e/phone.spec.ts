@@ -296,7 +296,8 @@ test('the results lead on: from memory, only the missed words, again and to the 
   await typePhoneWord(page, 'remote')
   const results = phoneResults(page)
   await expect(results.getByText('cancel 的释义')).toBeVisible()
-  for (const name of ['默写本章', '再练这 1 个词', '重复本章']) await expect(results.getByRole('button', { name })).toBeInViewport()
+  for (const name of ['默写本章', '再练这 1 个词', '重复本章', '下一章'])
+    await expect(results.getByRole('button', { name })).toBeInViewport()
 
   // A thumb that was still typing does not choose anything.
   await page.waitForTimeout(600)

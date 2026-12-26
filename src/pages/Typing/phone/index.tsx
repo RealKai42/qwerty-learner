@@ -298,7 +298,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         <Neighbours onStep={step} />
         {!isTyping && <TodaysReview />}
         {/* The word stays at one height, however long its meaning is. */}
-        <div className="flex-[0_0_13%] [@media(max-height:560px)]:flex-[0_0_4%]" />
+        <div className="min-h-0 flex-[0_1_13%] [@media(max-height:600px)]:flex-[0_1_4%]" />
         <PhoneWord
           typing={typing}
           version={version}
@@ -311,8 +311,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         />
         <div className="flex shrink-0 flex-wrap items-center justify-center px-1 [&_button]:h-11 [&_button]:min-w-[2.75rem]">
           <PhoneSound word={settledWord} canAutoPlay={isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)} />
-          <SaveWord word={settledWord} isTyping={isTyping} />
-          <KnownWord word={settledWord} isTyping={isTyping} onMarked={onMarkedKnown} />
+          <div className="flex">
+            <SaveWord word={settledWord} isTyping={isTyping} />
+            <KnownWord word={settledWord} isTyping={isTyping} onMarked={onMarkedKnown} />
+          </div>
         </div>
         <WordDetails
           word={word}

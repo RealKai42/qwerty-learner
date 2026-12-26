@@ -12,9 +12,9 @@ export default function ChapterNumbers({ tip }: { tip: ReactNode }) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { isTyping, timerData } = useContext(TypingContext)!.state
   return (
-    <div className="relative shrink-0 pb-2">
+    <div className="relative shrink-0 pb-2 pt-2">
       <Progress className={`mx-auto mb-1.5 ${isTyping ? 'opacity-100' : 'opacity-0'}`} />
-      <div className={`flex justify-center gap-6 [@media(max-height:560px)]:hidden ${tip ? 'invisible' : ''}`}>
+      <div className={`flex justify-center gap-6 [@media(max-height:600px)]:hidden ${tip ? 'invisible' : ''}`}>
         <InfoBox info={formatDuration(timerData.time)} description={t('speed.time')} />
         <InfoBox info={`${timerData.wpm}`} description="WPM" />
         <InfoBox info={`${timerData.accuracy}%`} description={t('result.accuracy')} />
