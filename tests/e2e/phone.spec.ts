@@ -155,6 +155,40 @@ for (const way of ['skips the word', 'refreshes the page']) {
   })
 }
 
+test('the right keys of a word that is skipped count as much as its mistakes', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await touchKeys(page, 'canp')
+  await page.waitForTimeout(100)
+  await touchKeys(page, 'canc')
+  await page.getByRole('button', { name: '下一个词' }).click()
+  await typePhoneWord(page, 'remote')
+  await typePhoneWord(page, 'govern')
+  await expect(phoneResults(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'chapterRecords')).length).toBe(1)
+  // 3 and 4 for the first word, and 6 for each of the others.
+  expect((await readTable(page, 'chapterRecords'))[0]).toMatchObject({ correctCount: 19, wrongCount: 1, isPhone: true })
+})
+
+test('the review of today opens from the menu, also when its dictionary loads slowly', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true, hasSeenReviewIntro: true, dailyReviewConfig: { isDictation: false } })
+  // This visit creates the database.
+  await page.goto('/error-book')
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await addData(page, { wordRecords: [wordRecord('numerous', Math.floor(Date.now() / 1000) - 2 * 86_400, { dict: 'cet6' })] })
+  await page.route('**/dicts/CET6_T.json', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 1000))
+    await route.fallback()
+  })
+  await page.goto('/')
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await openMenu(page)
+  await page.getByRole('dialog').getByRole('button', { name: '今日复习' }).click()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect.poll(() => readPhoneWord(page)).toBe('numerous')
+})
+
 /**
  * Touches the keys and closes the page in one task, so that no frame comes in between, or that many tasks after the next
  * frame. Returns what is stored then.

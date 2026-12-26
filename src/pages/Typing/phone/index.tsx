@@ -125,7 +125,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     const attempt = attemptRef.current
     if (!later.isEmpty || !attempt || isFinished || !words[index]) return
     if (attempt.practiceId === practiceId && attempt.word === words[index]) return
-    attempts.leave(attempt)
+    const isSameChapter = attempt.practiceId === practiceId && attempt.word === words[placeRef.current]
+    attempts.leave(attempt, isSameChapter ? placeRef.current : undefined)
     loopCountRef.current = 0
     showWord(index)
     // eslint-disable-next-line react-hooks/exhaustive-deps

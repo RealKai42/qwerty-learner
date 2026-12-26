@@ -27,9 +27,11 @@ import IconNotebook from '~icons/tabler/notebook'
 /** The pages beside the practice, and the switches that are needed most. */
 export default function PhoneMenu({ isOpen, ...props }: ContentProps & { isOpen: boolean }) {
   const { t } = useTranslation()
+  // The words can take longer to load than the sheet to leave.
+  const startReview = useStartReview()
   return (
     <Sheet isOpen={isOpen} onClose={props.onClose} title={t('phone.menu')}>
-      <Content {...props} />
+      <Content {...props} onStartReview={startReview} />
     </Sheet>
   )
 }
@@ -42,7 +44,7 @@ type ContentProps = {
   isText?: boolean
 }
 
-function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
+function Content({ onClose, onOpenWords, onStartReview, isText = false }: ContentProps & { onStartReview: () => void }) {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
@@ -55,7 +57,6 @@ function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
   const dispatch = useContext(TypingDispatchContext)
   const currentDictId = useAtomValue(currentDictIdAtom)
   const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
-  const startReview = useStartReview()
   const openComputerPage = useComputerPage()
 
   const open = (path: string) => () => {
@@ -73,7 +74,7 @@ function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
           disabled={reviewCount === 0}
           onClick={() => {
             onClose()
-            startReview()
+            onStartReview()
           }}
         />
         <Item Icon={IconBooks} text={t('phone.dictionaries')} onClick={open('/gallery')} />

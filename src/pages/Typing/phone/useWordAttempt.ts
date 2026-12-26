@@ -27,6 +27,8 @@ export type WordAttempt = {
   firstKeyTime?: number
   createRecord: ReturnType<typeof useCreateWordRecord>
   draft?: WordDraft
+  /** The right keys that the chapter knows about. */
+  reportedCount: number
   isSaved: boolean
 }
 
@@ -84,6 +86,14 @@ export function useWordAttempts(later: AfterPaint) {
       return record
     }
 
+    /** The right keys since the last time. `index` is the place of a word that is not the current one any more. */
+    const reportRight = (attempt: WordAttempt, index?: number) => {
+      const count = attempt.typing.rightCount - attempt.reportedCount
+      if (count === 0) return
+      attempt.reportedCount += count
+      latestRef.current.dispatch({ type: TypingStateActionType.REPORT_CORRECT_WORD, count, index, isPhone: attempt.isTouched })
+    }
+
     const save = (attempt: WordAttempt, isPeeked?: boolean) => {
       attempt.isSaved = true
       latestRef.current.saveRecord(toRecord(attempt, isPeeked), attempt.draft ?? createWordDraft(), attempt.practiceId)
@@ -103,6 +113,7 @@ export function useWordAttempts(later: AfterPaint) {
           isTouched: false,
           appearedAt: isTyping ? performance.now() : undefined,
           createRecord: latestRef.current.createRecord,
+          reportedCount: 0,
           isSaved: false,
         }
         return currentRef.current
@@ -111,6 +122,7 @@ export function useWordAttempts(later: AfterPaint) {
       noteMistake(attempt: WordAttempt, at: number, letter: string) {
         attempt.draft ??= createWordDraft()
         attempt.draft.keep(toRecord(attempt))
+        reportRight(attempt)
         latestRef.current.dispatch({
           type: TypingStateActionType.REPORT_WRONG_WORD,
           payload: { letterMistake: { [at]: [letter] }, wrongLetter: at },
@@ -121,13 +133,14 @@ export function useWordAttempts(later: AfterPaint) {
         const { dispatch } = latestRef.current
         const { typing, word, practiceId } = attempt
         dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
-        dispatch({ type: TypingStateActionType.REPORT_CORRECT_WORD, count: typing.rightCount, isPhone: attempt.isTouched })
+        reportRight(attempt)
         const isPeeked = takeShown(word, practiceId) || typing.isPeeked
         if (isPeeked) dispatch({ type: TypingStateActionType.REPORT_PEEKED_WORD })
         save(attempt, isPeeked)
       },
-      /** The user goes to another word before the end of this one. Its mistakes still count. */
-      leave(attempt: WordAttempt) {
+      /** The user goes to another word before the end of this one. Its keys still count. Without `index`, its chapter is gone. */
+      leave(attempt: WordAttempt, index?: number) {
+        if (!attempt.isSaved && index !== undefined) reportRight(attempt, index)
         if (attempt.isSaved || attempt.typing.wrongCount === 0) return
         save(attempt)
       },
