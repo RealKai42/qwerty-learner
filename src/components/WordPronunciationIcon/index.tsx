@@ -39,13 +39,12 @@ const Icon = React.forwardRef<
     canUsePreloaded,
   )
 
-  // On a slow computer, a click can come before the sound that the pointer has asked for.
+  // On a slow computer, a click can come before the sound that the pointer has asked for. The service may also turn that
+  // sound down after the click, and then another one takes its place.
   const isWaitingRef = useRef(false)
   const playSound = useCallback(() => {
-    if (!isReady) {
-      isWaitingRef.current = true
-      return
-    }
+    isWaitingRef.current = true
+    if (!isReady) return
     stop()
     if (hasFailed) reload()
     play()
@@ -69,6 +68,10 @@ const Icon = React.forwardRef<
     // queues playback if the file is still downloading.
     if (autoPlay || isWaiting) play()
   }, [autoPlay, isReady, play])
+
+  useEffect(() => {
+    if (isPlaying || hasFailed) isWaitingRef.current = false
+  }, [isPlaying, hasFailed])
 
   useImperativeHandle(
     ref,
