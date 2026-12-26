@@ -21,6 +21,9 @@ test.describe('a phonetic without the marks around it', () => {
     ['two readings, each in slashes', '/ˈkreɪən/,/ˈkreɪɑːn/', 'ˈkreɪən,ˈkreɪɑːn'],
     ['two readings with the part of speech before', 'v. /ɪnˈsɜːt/ n. /ˈɪnsɜːt/', 'v. ɪnˈsɜːt n. ˈɪnsɜːt'],
     ['two readings, and one slash is lost', 'ˈdɪskaʊnt/ n. /dɪsˈkaʊnt/ v.', 'ˈdɪskaʊnt n. dɪsˈkaʊnt v.'],
+    ['two readings, and only the inner brackets, which are wide', 'soʊ］/［saʊ', 'soʊ / saʊ'],
+    ['two readings in brackets with a slash between them', '[soʊ]/[saʊ]', 'soʊ / saʊ'],
+    ['wide brackets', '［soʊ］', 'soʊ'],
     ['a slash of the word', 'siː/əʊ', 'siː/əʊ'],
     ['a slash between two readings', "'daiə'bɔlik / -kəl", "'daiə'bɔlik / -kəl"],
     ['round brackets', '[ˈtiːtʃə(r)]', 'ˈtiːtʃə(r)'],
@@ -42,8 +45,8 @@ test('no phonetic of a dictionary keeps a mark around it, or loses more than its
       [usphone, ukphone].forEach((phonetic) => {
         if (typeof phonetic !== 'string') return
         const stripped = stripPhoneticMarks(phonetic)
-        const hasMark = /[[\]]|^\/|\/$|\s\/\S|\S\/\s/.test(stripped)
-        const letters = (text: string) => text.replace(/[[\]/\s]/g, '')
+        const hasMark = /[[\]［］]|^\/|\/$|\s\/\S|\S\/\s/.test(stripped)
+        const letters = (text: string) => text.replace(/[[\]［］/\s]/g, '')
         if (hasMark || letters(stripped) !== letters(phonetic)) wrong.push(`${file} ${name}: ${phonetic}`)
       }),
     )
