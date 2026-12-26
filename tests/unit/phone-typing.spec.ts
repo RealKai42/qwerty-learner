@@ -59,7 +59,11 @@ function practise(names: string[], isShown = true, ownLayout = layout) {
   return user
 }
 
-const toLetters = (name: string) => name.normalize('NFD').replace(/[^a-zA-Z]/g, '').toLowerCase()
+const toLetters = (name: string) =>
+  name
+    .normalize('NFD')
+    .replace(/[^a-zA-Z]/g, '')
+    .toLowerCase()
 const readWords = (file: string) => (JSON.parse(readFileSync(`public/dicts/${file}`, 'utf8')) as { name: string }[]).map(({ name }) => name)
 
 test('every point has a key, except beside the last row', () => {
@@ -272,6 +276,31 @@ test('from memory: typing on does not hide a mistake', () => {
   expect(user.wrongCount).toBe(1)
 })
 
+test('from memory: after a neighbour and a break, typing on and starting over are both right', () => {
+  const failed: string[] = []
+  readWords('CET4_T.json').forEach((name) => {
+    const letters = toLetters(name)
+    if (letters.length < 2) return
+    for (let place = 1; place < letters.length; place++) {
+      for (const letter of LETTERS.filter((letter) => isNeighbour(letter, letters[place]))) {
+        for (const isFacing of [true, false]) {
+          for (const rest of [letters, letters.slice(place)]) {
+            const word = new WordTyping(name, false)
+            let now = 1000
+            for (const typed of letters.slice(0, place)) word.type(typed, (now += 300))
+            word.type(letter, (now += 300), { isFacing })
+            now += 900
+            for (const typed of rest) word.type(typed, (now += 300))
+            const isRight = word.isDone && word.wrongCount === (isFacing ? 0 : 1) && !word.isPeeked
+            if (!isRight) failed.push(`${name}, ${letter} at ${place}, then ${rest}, facing: ${isFacing}`)
+          }
+        }
+      }
+    }
+  })
+  expect(failed).toEqual([])
+})
+
 test('from memory: a far key starts the word over, and the letters on their way do not count', () => {
   const user = practise(['salary'], false)
   user.type('sawary')
@@ -308,6 +337,18 @@ test('from memory: after a misspelling the word goes on from where the page show
   user.type('ment')
   expect(user.index).toBe(1)
   expect(user.wrongCount).toBe(1)
+})
+
+test('from memory: a misspelling with a neighbour in it can be started over', () => {
+  for (const typed of ['absl', 'absloute']) {
+    const user = practise(['absolute', 'x'], false)
+    user.type(typed, 240)
+    user.wait(1000)
+    user.type('absolute')
+    expect(user.index, typed).toBe(1)
+    expect(user.words[0].wrongCount, typed).toBe(1)
+    expect(user.words[0].isPeeked).toBe(false)
+  }
 })
 
 test('from memory: a letter that was right by chance goes away again', () => {

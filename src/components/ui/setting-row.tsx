@@ -15,7 +15,7 @@ export function SettingGroup({ title, children }: { title?: string; children: Re
 /** The name of a setting on the left, and its control on the right. */
 export function SettingRow({ label, description, children }: { label: string; description?: ReactNode; children?: ReactNode }) {
   return (
-    <div className="flex min-h-[3rem] items-center justify-between gap-6 py-2.5">
+    <div className="relative flex min-h-[3rem] items-center justify-between gap-6 py-2.5">
       <div>
         <p className="text-[15px] text-gray-800 dark:text-gray-100">{label}</p>
         {description && <p className="mt-0.5 text-[13px] leading-snug text-gray-500 dark:text-gray-400">{description}</p>}

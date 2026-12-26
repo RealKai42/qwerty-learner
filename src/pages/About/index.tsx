@@ -33,11 +33,11 @@ import IconMoon from '~icons/tabler/moon'
 import IconMusic from '~icons/tabler/music'
 import IconRepeat from '~icons/tabler/repeat'
 
-const READERS = [
+const READERS: { title: string; description: string; onPhone?: string }[] = [
   { title: '准备考试的人', description: '四六级、考研、雅思、托福、GRE，词典都在里面。' },
   { title: '每天用英文工作的人', description: '写邮件、写文档，不再打到一半想不起怎么拼。' },
   { title: '写代码的人', description: '变量名、常用 API，越打越顺手。' },
-  { title: '上学的孩子', description: '跟着课本练，一册一本，顺便学会打字。' },
+  { title: '上学的孩子', description: '跟着课本练，一册一本，顺便学会打字。', onPhone: '跟着课本练，一册一本。' },
 ]
 
 const MORE_FEATURES: { Icon: typeof IconShuffle; title: string; description: string; isForComputer?: boolean }[] = [
@@ -129,10 +129,10 @@ export default function AboutPage() {
           <section className="pt-[84px] md:pt-[120px]">
             <h2 className={`text-center ${SECTION_TITLE}`}>适合谁用</h2>
             <ul className="mt-7 grid grid-cols-2 gap-x-5 gap-y-6 md:mt-10 md:gap-9 lg:grid-cols-4">
-              {READERS.map(({ title, description }) => (
+              {READERS.map(({ title, description, onPhone }) => (
                 <li key={title}>
                   <h3 className={SMALL_TITLE}>{title}</h3>
-                  <p className={DETAIL}>{description}</p>
+                  <p className={DETAIL}>{(isPhone && onPhone) || description}</p>
                 </li>
               ))}
             </ul>
@@ -140,7 +140,11 @@ export default function AboutPage() {
 
           <FeatureGroup title="打一遍，记一遍" description="看着单词，一个字母一个字母地打出来。拼写、发音和意思，一起记住。">
             {isPhone ? (
-              <FeatureCard isWide title="按偏了，接着打" description="手指碰到旁边的键，不算你错。真拼错了，也只要把那个字母打对。">
+              <FeatureCard
+                isWide
+                title="按偏了，接着打"
+                description="看着打的时候，手指碰到旁边的键不算你错。真打错了，把那个字母打对就能接着打。"
+              >
                 <SlipPicture />
               </FeatureCard>
             ) : (
@@ -190,7 +194,10 @@ export default function AboutPage() {
             <FeatureCard title="练完就有结果" description="正确率、用时、速度，还有这一章打错的词。">
               <ResultPicture />
             </FeatureCard>
-            <FeatureCard title="每一天的努力，都留着" description="哪天练了多少、速度快了没有、哪个键总按错，都能查到。">
+            <FeatureCard
+              title="每一天的努力，都留着"
+              description={`哪天练了多少、速度快了没有${isPhone ? '' : '、哪个键总按错'}，都能查到。`}
+            >
               <HeatmapPicture />
             </FeatureCard>
           </FeatureGroup>

@@ -46,7 +46,7 @@ export default function PhoneResults() {
   const actions: { id: string; text: string; action: () => void }[] = [
     ...(canRepeat ? [{ id: 'dictate', text: t('result.dictation'), action: results.dictate }] : []),
     ...(canPracticeMissed
-      ? [{ id: 'missed', text: t('missedPractice.start', { total: missedWords.length }), action: results.practiceMissed }]
+      ? [{ id: 'missed', text: t('phone.recallMissed', { total: missedWords.length }), action: results.practiceMissed }]
       : []),
     { id: 'next', text: nextText, action: results.goNext },
     ...(canRepeat ? [{ id: 'repeat', text: t('result.repeat'), action: results.repeat }] : []),

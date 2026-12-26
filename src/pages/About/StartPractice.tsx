@@ -70,7 +70,7 @@ export function StartPracticeLink() {
       to="/"
       className={`${LINK} rounded-lg px-4 text-[15px] font-medium ${
         isPhone
-          ? `${PRIMARY} h-9 before:absolute before:h-11 before:w-24`
+          ? `${PRIMARY} h-11`
           : 'h-9 bg-gray-100 text-gray-800 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700'
       }`}
     >

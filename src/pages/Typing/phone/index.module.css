@@ -55,6 +55,8 @@
   font-size: 30px;
   line-height: 1;
   opacity: 0;
+  /* It lies over the buttons above the keys, also when it is not on show. */
+  pointer-events: none;
 }
 .key:first-child .bubble {
   margin-left: -18px;

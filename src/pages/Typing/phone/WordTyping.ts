@@ -56,7 +56,7 @@ type TypeOptions = {
  * press at most, and none when the user types on: the next letter shows what it was meant to be.
  *
  * After a mistake in a shown word, the user can type on or start the word over, as on a computer. From memory, the word
- * starts over by itself.
+ * starts over by itself, but not after a neighbour, which can still be a slip. There, both are right as well.
  */
 export class WordTyping {
   readonly text: string
@@ -79,8 +79,8 @@ export class WordTyping {
   private unseen: { right: number; need: number; isFromStart: boolean } | null = null
   /** The next letter may stand for the one that is due as well. */
   private isMaybeAhead = false
-  /** After a mistake in a shown word: the letters since then, and whether each was the one that was due. */
-  private again: { letter: string; isDue: boolean; time: number }[] | null = null
+  /** After a mistake that leaves the word where it is: the letters since then. `isDue`: it was the right one. */
+  private again: { letter: string; isDue: boolean; isBreak: boolean; time: number }[] | null = null
   /** The word was started over a moment ago. The user may have meant to type on from here instead. */
   private resume: { at: number; times: number[] } | null = null
   private readonly firstPlace: number
@@ -195,6 +195,8 @@ export class WordTyping {
     }
     if (this.unseen && !this.isShown && letter !== due && !this.trouble && !this.canCarryOn) {
       this.unseen.right = 0
+      // One letter was right by chance, and the others go nowhere. The user has not seen it yet, and may still start over.
+      this.again ??= []
       return { kind: 'ignored' }
     }
 
@@ -225,7 +227,7 @@ export class WordTyping {
     const isNew = this.unseen === null
     this.trouble = { letter, isSlip, isCounted: !isNew || !isSlip, isTriedAgain: false, time: now }
     this.unseen ??= { right: 0, need: 2, isFromStart: false }
-    if (this.isShown) this.again = []
+    if (this.isShown || isBeside) this.again = []
     if (isSlip) {
       this.slipCount++
       return { kind: 'slip', at, letter }
@@ -256,12 +258,12 @@ export class WordTyping {
 
   /**
    * People who learned on a computer start the word over after a mistake. The first letter after a break shows that, or the
-   * first two letters. After a slip only two do, because its first letter may be another slip.
+   * first two letters. From memory, there has to be a break. When that letter was only another slip, `resume` leads back.
    */
   private noteAgain(letter: string, now: number, isBreak: boolean): TypeResult | null {
     const { again, at, due } = this
-    if (!again || !this.isShown) return null
-    again.push({ letter, isDue: letter === due, time: now })
+    if (!again) return null
+    again.push({ letter, isDue: letter === due, isBreak, time: now })
     const count = this.countAgain()
     if (count === 0) {
       // The right letter, and not one of the beginning: the user has gone on.
@@ -271,7 +273,9 @@ export class WordTyping {
     // As long as every letter was due, the user may as well have gone on.
     const beginning = again.slice(-count)
     if (beginning.every(({ isDue }) => isDue)) return null
-    if (count === 1 && (!isBreak || this.trouble?.isSlip)) return null
+    if (count === 1 && !isBreak) return null
+    // A misspelling typed on without looking can have the first two letters in it by chance: `envirom-en-t`.
+    if (!this.isShown && !beginning[0].isBreak) return null
 
     const isAtMistake = this.trouble !== null
     again.forEach((entry) => (entry.isDue = true))
@@ -299,12 +303,16 @@ export class WordTyping {
   /** The time of a break is not typing time. */
   addBreak(time: number) {
     this.times = this.times.map((typedAt) => typedAt + time)
+    if (this.trouble) this.trouble.time += time
+    if (this.resume) this.resume.times = this.resume.times.map((typedAt) => typedAt + time)
+    this.again?.forEach((entry) => (entry.time += time))
   }
 
   private toWrong(letter: string, isCounted: boolean, startsOver: boolean): TypeResult {
     const { at } = this
     if (!startsOver) return { kind: 'wrong', at, letter, isCounted, startsOver, reveals: false }
     this.trouble = null
+    this.again = null
     this.at = this.firstPlace
     this.times = []
     this.unseen = { right: 0, need: 3, isFromStart: true }

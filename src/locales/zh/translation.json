@@ -255,6 +255,8 @@
       "note": "WPM 是每分钟打的单词数，和结算页的算法一样。",
       "weekly": "每周的速度",
       "best": "最快的一周是 {{value}} WPM。不到 20 个词的周不算。",
+      "onComputer": "只算在电脑上打的。",
+      "onPhone": "只算在手机上打的。",
       "week": "{{date}}那一周"
     },
     "accuracy": {
@@ -296,6 +298,7 @@
       "withTexts": "句子和文章里看着打的词也算在内。",
       "textsSince": "句子和文章里看着打的词也算在内，更早打的那些没有这项记录。",
       "textsLater": "这一组现在只有单词练习的数据，句子和文章从下一次练习起也会算进来。",
+      "noPhone": "手机上打的不算在内。",
       "noDictation": "默写时打错，分不出是拼错还是按错，所以 2026 年 12 月 24 日以后默写的单词不算在内。"
     },
     "mixUps": {
@@ -1502,8 +1505,18 @@
     "peeked": "没有打错，有 {{total}} 个看过答案"
   },
   "phone": {
+    "recallMissed": "默写这 {{total}} 个词",
+    "practiced": "练过",
+    "takeSettings": "也换成备份里的设置",
+    "clear": "清空",
+    "recordsHere": "这部手机上的记录",
+    "saveImage": "保存图片",
+    "saveOrShare": "保存或分享",
+    "pressImage": "也可以长按图片，存到相册。",
+    "chapterSquares": "点小方块看这一章。",
     "keyboard": "键盘",
     "about": "关于",
+    "ownDictsDetail": "在电脑上把单词表导入成词库，存一份备份，再到手机的「设置」里导入，就能在这里练。",
     "menu": "菜单",
     "listenAgain": "再听一遍",
     "words": "单词数",

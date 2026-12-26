@@ -26,7 +26,7 @@ type KeyboardProps = {
   getWord: () => WordTyping
   onPress: (press: Press, now: number) => void
   /** A finger is down, whatever it is on. */
-  onTouch: () => void
+  onTouch: (now: number) => void
   /** A finger is up. From then on, a phone allows sound. */
   onRelease: () => void
 }
@@ -114,7 +114,7 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
     const stopListening = [
       listen('touchstart', ({ changedTouches, timeStamp }) => {
         lastTouchRef.current = performance.now()
-        onTouch()
+        onTouch(timeStamp)
         for (const touch of Array.from(changedTouches)) fingers.down(touch.identifier, ...toPlace(touch), timeStamp)
       }),
       listen('touchmove', ({ changedTouches }) => {
@@ -148,7 +148,7 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
       const isInControl = (event.target as HTMLElement | null)?.closest?.('input, textarea, [role=dialog]')
       if (isInControl || !/^[a-z]$/i.test(event.key)) return
       const letter = event.key.toLowerCase()
-      handlersRef.current.onTouch()
+      handlersRef.current.onTouch(event.timeStamp)
       handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false, isHardware: true }, event.timeStamp)
       handlersRef.current.onRelease()
     }
@@ -169,7 +169,7 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
             style={{ left: keys[letter].x - unit / 2, top: keys[letter].y - rowHeight / 2, width: unit, height: rowHeight }}
             onClick={({ timeStamp }) => {
               if (performance.now() - lastTouchRef.current < CLICK_TIME) return
-              handlersRef.current.onTouch()
+              handlersRef.current.onTouch(timeStamp)
               handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, timeStamp)
               handlersRef.current.onRelease()
             }}

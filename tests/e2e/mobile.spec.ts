@@ -45,7 +45,7 @@ test('the phone page copies the link for a computer', async ({ page, baseURL }) 
 
   const links = await page.locator('a').evaluateAll((elements) => elements.map((element) => (element as HTMLAnchorElement).href))
   expect(links.length).toBeGreaterThan(0)
-  const outside = links.filter((link) => link !== `${baseURL}/`)
+  const outside = links.filter((link) => ![`${baseURL}/`, `${baseURL}/gallery`].includes(link))
   for (const link of outside) expect(link).toMatch(/^https:\/\/(github\.com|marketplace\.visualstudio\.com|beian\.miit\.gov\.cn)\//)
 })
 

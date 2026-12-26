@@ -1,9 +1,9 @@
+import { useChapterPracticeCounts } from './hooks/useChapterPracticeCounts'
 import type { DictPlace } from '@/store/dictPlaceAtom'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
-import { db } from '@/utils/db'
 import range from '@/utils/range'
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type ChapterListProps = {
@@ -75,26 +75,4 @@ export default function ChapterList({ dictionary, current, progress, className =
       })}
     </div>
   )
-}
-
-function useChapterPracticeCounts(dict: string): Map<number, number> | undefined {
-  const [counts, setCounts] = useState<Map<number, number>>()
-
-  useEffect(() => {
-    let isStale = false
-    db.chapterRecords
-      .where({ dict })
-      .toArray()
-      .catch(() => [])
-      .then((records) => {
-        const result = new Map<number, number>()
-        records.forEach(({ chapter }) => chapter !== null && result.set(chapter, (result.get(chapter) ?? 0) + 1))
-        if (!isStale) setCounts(result)
-      })
-    return () => {
-      isStale = true
-    }
-  }, [dict])
-
-  return counts
 }

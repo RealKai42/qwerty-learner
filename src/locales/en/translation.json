@@ -255,6 +255,8 @@
       "note": "WPM is words per minute, as on the results screen.",
       "weekly": "Speed by week",
       "best": "Your best week had {{value}} WPM. Weeks with fewer than 20 words are left out.",
+      "onComputer": " Only what you typed on a computer counts.",
+      "onPhone": " Only what you typed on a phone counts.",
       "week": "Week of {{date}}"
     },
     "accuracy": {
@@ -296,6 +298,7 @@
       "withTexts": " Words typed from sight in sentences and texts count too.",
       "textsSince": " Words typed from sight in sentences and texts count too, except those from before this was recorded.",
       "textsLater": " Only from the word practice so far. Sentences and texts count from the next practice on.",
+      "noPhone": " Words typed on a phone are left out.",
       "noDictation": " Words from dictation since December 24, 2026 are left out, because a mistake there can be the spelling or the finger."
     },
     "mixUps": {
@@ -1502,8 +1505,18 @@
     "peeked": "No mistakes. Answers looked up: {{total}}"
   },
   "phone": {
+    "recallMissed": "Type these {{total}} from memory",
+    "practiced": "Practiced",
+    "takeSettings": "Also use the settings of the backup",
+    "clear": "Clear",
+    "recordsHere": "Records on this phone",
+    "saveImage": "Save image",
+    "saveOrShare": "Save or share",
+    "pressImage": "You can also press and hold the picture to save it.",
+    "chapterSquares": "Tap a square to see its chapter.",
     "keyboard": "Keyboard",
     "about": "About",
+    "ownDictsDetail": "Import your list of words on a computer, save a backup there, and import it in the settings of this phone.",
     "menu": "Menu",
     "listenAgain": "Listen again",
     "words": "Words",

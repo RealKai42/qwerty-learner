@@ -25,7 +25,7 @@ export default function ShareButton({ kind, title, dictId, className = '' }: Sha
       aria-label={t('analysis.share.open', { title })}
       title={t('analysis.share.button')}
       onClick={() => open(kind, dictId)}
-      className={`ml-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900 dark:text-gray-500 dark:hover:bg-gray-800 dark:hover:text-gray-100 ${FOCUS_RING} ${className}`}
+      className={`ml-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900 dark:text-gray-500 dark:hover:bg-gray-800 dark:hover:text-gray-100 ${FOCUS_RING} ${className} phone:!-my-2 phone:ml-0 phone:h-11 phone:w-11`}
     >
       <IconShare className="h-4 w-4" />
     </button>

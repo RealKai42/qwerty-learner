@@ -255,12 +255,7 @@ const ResultScreen = () => {
               )}
               {isReviewMode && <ReviewMoreButton className={`${OUTLINE_BUTTON} ${LARGE}`} />}
               {isReviewMode ? (
-                <button
-                  className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
-                  type="button"
-                  onClick={goNext}
-                  aria-label={t('result.others')}
-                >
+                <button className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`} type="button" onClick={goNext} aria-label={t('result.others')}>
                   {t('result.others')}
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
@@ -270,12 +265,7 @@ const ResultScreen = () => {
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
               ) : isLastChapter && listPage ? (
-                <button
-                  className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
-                  type="button"
-                  onClick={goNext}
-                  aria-label={t(listPage.back)}
-                >
+                <button className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`} type="button" onClick={goNext} aria-label={t(listPage.back)}>
                   {t(listPage.back)}
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
@@ -290,12 +280,7 @@ const ResultScreen = () => {
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>
               ) : (
-                <button
-                  className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`}
-                  type="button"
-                  onClick={goNext}
-                  aria-label={t('result.next')}
-                >
+                <button className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`} type="button" onClick={goNext} aria-label={t('result.next')}>
                   {t('result.next')}
                   <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
                 </button>

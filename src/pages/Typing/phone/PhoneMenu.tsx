@@ -123,12 +123,13 @@ function Content({ onClose }: { onClose: () => void }) {
 type ItemProps = {
   Icon: ComponentType<{ className?: string }>
   text: string
+  /** Zero is on show as well: it says why there is nothing to open. */
   badge?: number
   disabled?: boolean
   onClick: () => void
 }
 
-function Item({ Icon, text, badge = 0, disabled, onClick }: ItemProps) {
+function Item({ Icon, text, badge, disabled, onClick }: ItemProps) {
   return (
     <button
       type="button"
@@ -138,8 +139,12 @@ function Item({ Icon, text, badge = 0, disabled, onClick }: ItemProps) {
     >
       <Icon className="h-6 w-6 text-gray-500 dark:text-gray-400" />
       <span className="max-w-full truncate px-0.5">{text}</span>
-      {badge > 0 && (
-        <span className="absolute left-1/2 top-1.5 ml-1.5 min-w-[1.125rem] rounded-full bg-indigo-600 px-1 text-center text-[11px] font-semibold leading-[1.125rem] text-white dark:bg-indigo-500">
+      {badge !== undefined && (
+        <span
+          className={`absolute left-1/2 top-1.5 ml-1.5 min-w-[1.125rem] rounded-full px-1 text-center text-[11px] font-semibold leading-[1.125rem] text-white ${
+            badge > 0 ? 'bg-indigo-600 dark:bg-indigo-500' : 'bg-gray-500'
+          }`}
+        >
           {badge > 99 ? '99+' : badge}
         </span>
       )}

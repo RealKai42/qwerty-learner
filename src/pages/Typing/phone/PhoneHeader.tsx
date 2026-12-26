@@ -1,4 +1,4 @@
-import { CurrentWordContext } from '../store'
+import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import ChapterSheet from './ChapterSheet'
 import PhoneMenu from './PhoneMenu'
 import { PHONE_ICON_BUTTON } from '@/components/phone/styles'
@@ -25,9 +25,12 @@ type PhoneHeaderProps = {
 /** Where the user is, on one line. Everything else of the site is behind the menu. */
 function PhoneHeader({ onStep, beforeChange }: PhoneHeaderProps) {
   const { t } = useTranslation()
+  const dispatch = useContext(TypingDispatchContext)
   const [openSheet, setOpenSheet] = useState<'chapters' | 'menu'>()
   const open = (sheet: 'chapters' | 'menu') => {
     beforeChange?.()
+    // The timer must not run behind it.
+    dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
     setOpenSheet(sheet)
   }
 

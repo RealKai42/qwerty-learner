@@ -69,7 +69,7 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
               tabIndex={index === focusedIndex ? 0 : -1}
               onFocus={() => setFocusedIndex(index)}
               onClick={() => onOpen(id)}
-              className={`relative flex h-[2.375rem] items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
+              className={`relative flex h-[2.375rem] items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 dark:hover:bg-gray-800 ${
                 isCurrent
                   ? 'border-indigo-300 font-medium text-indigo-700 dark:border-indigo-500/60 dark:text-indigo-200'
                   : 'border-gray-200 text-gray-800 dark:border-gray-700 dark:text-gray-200'

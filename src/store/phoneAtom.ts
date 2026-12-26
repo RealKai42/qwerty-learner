@@ -6,3 +6,6 @@ export const phoneThumbAtom = atomWithSafeStorage<[number, number] | null>('phon
 
 /** Whether the user has started the practice on this phone. Until then, the introduction comes first. */
 export const hasStartedOnPhoneAtom = atomWithSafeStorage('hasStartedOnPhone', readStoredValue('hasStartedOnPhone', false))
+
+/** Whether the user has found out how to look up a word that is typed from memory. */
+export const hasPeekedOnPhoneAtom = atomWithSafeStorage('hasPeekedOnPhone', readStoredValue('hasPeekedOnPhone', false))

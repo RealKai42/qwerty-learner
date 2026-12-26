@@ -50,11 +50,11 @@ export default function WordBookPage() {
           {entries.length > 0 && (
             <>
               <ExportButton entries={entries} />
-              <PracticeListButtons listId={WORD_BOOK_ID} isPreparing={isPreparing} onStart={startPractice} />
             </>
           )}
         </>
       }
+      mainAction={entries.length > 0 && <PracticeListButtons listId={WORD_BOOK_ID} isPreparing={isPreparing} onStart={startPractice} />}
       onClose={close}
     >
       <LanguageTabs languages={languages} value={language} onChange={setSelectedLanguage} />

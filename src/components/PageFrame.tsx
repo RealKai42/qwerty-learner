@@ -15,12 +15,14 @@ type PageFrameProps = {
   /** A short note beside the title, such as a count. */
   meta?: string
   actions?: ReactNode
+  /** After the other actions. On a phone, it is at the bottom, in the reach of the thumb. */
+  mainAction?: ReactNode
   onClose: () => void
   children: ReactNode
 }
 
 /** The title and the content of a page in the shell, beside the sidebar. */
-export default function PageFrame({ title, meta, actions, onClose, children }: PageFrameProps) {
+export default function PageFrame({ title, meta, actions, mainAction, onClose, children }: PageFrameProps) {
   const { t } = useTranslation()
   useDocumentTitle(title)
   const isPhone = useIsPhone()
@@ -37,6 +39,11 @@ export default function PageFrame({ title, meta, actions, onClose, children }: P
         </header>
         {actions && <div className="flex shrink-0 flex-wrap items-center gap-2 pb-2">{actions}</div>}
         {children}
+        {mainAction && (
+          <div className="-mx-4 flex shrink-0 gap-2.5 border-t border-gray-200 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700 [&>button]:h-12 [&>button]:flex-1 [&>button]:rounded-xl [&>button]:text-base">
+            {mainAction}
+          </div>
+        )}
       </div>
     )
   }
@@ -49,6 +56,7 @@ export default function PageFrame({ title, meta, actions, onClose, children }: P
         {meta && <span className="whitespace-nowrap pt-1 text-sm text-gray-500 dark:text-gray-400">{meta}</span>}
         <div className="ml-auto flex min-w-0 items-center gap-1.5">
           {actions}
+          {mainAction}
           <button
             type="button"
             aria-label={t('common.backToPractice')}

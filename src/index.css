@@ -195,10 +195,17 @@ html.dark *:focus-visible {
   html.phone .listbox-options > li {
     @apply py-2.5;
   }
-  html.phone .switch-root::before,
   html.phone .slider > span:nth-child(2)::before {
     content: '';
     @apply absolute -inset-3;
+  }
+  /* The whole row turns the switch on and off. */
+  html.phone .switch-root {
+    @apply static;
+  }
+  html.phone .switch-root::before {
+    content: '';
+    @apply absolute inset-0;
   }
   /* Only the knob moves the slider, so that a finger that scrolls the page over it changes nothing. */
   html.phone .slider {

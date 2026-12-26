@@ -1,5 +1,6 @@
 import { takeShown } from '../shownWords'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
+import type { AfterPaint } from './AfterPaint'
 import { WordTyping } from './WordTyping'
 import type { Rhythm } from './WordTyping'
 import type { Word } from '@/typings'
@@ -26,8 +27,8 @@ export type WordAttempt = {
   isSaved: boolean
 }
 
-/** Saves the words of the phone the same way as the ones of the computer. */
-export function useWordAttempts() {
+/** Saves the words of the phone the same way as the ones of the computer. `later` is the work that can still have a mistake in it. */
+export function useWordAttempts(later: AfterPaint) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const createRecord = useCreateWordRecord()
@@ -40,6 +41,7 @@ export function useWordAttempts() {
   useEffect(() => {
     let kept: { record: IWordRecord; draft: WordDraft } | undefined
     const onPageHide = () => {
+      later.flush()
       const draft = currentRef.current?.draft
       const record = draft?.getUnsaved()
       if (!draft || !record) return
@@ -56,14 +58,14 @@ export function useWordAttempts() {
       window.removeEventListener('pagehide', onPageHide)
       window.removeEventListener('pageshow', onPageShow)
     }
-  }, [])
+  }, [later])
 
   return useMemo(() => {
     const toRecord = ({ word, typing, isDictation, isTouched, firstKeyTime, createRecord }: WordAttempt, isPeeked = false) => {
       const record = createRecord({
         word: word.name,
         wrongCount: typing.wrongCount,
-        letterTimeArray: typing.times,
+        letterTimeArray: typing.times.map((time) => Math.round(time)),
         letterMistake: structuredClone(typing.mistakes),
         isPeeked,
         dictation: isDictation ? 'hideAll' : undefined,
@@ -100,6 +102,7 @@ export function useWordAttempts() {
         latestRef.current.dispatch({
           type: TypingStateActionType.REPORT_WRONG_WORD,
           payload: { letterMistake: { [at]: [letter] }, wrongLetter: at },
+          isPhone: attempt.isTouched,
         })
       },
       finish(attempt: WordAttempt) {

@@ -33,7 +33,8 @@ import {
   loopWordConfigAtom,
   pronunciationConfigAtom,
 } from '@/store'
-import { useAtomValue } from 'jotai'
+import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
+import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -67,8 +68,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
   const canPlaySound = useCanPlaySound()
 
-  const attempts = useWordAttempts()
   const [later] = useState(() => new AfterPaint())
+  const attempts = useWordAttempts(later)
   const [rhythm] = useState(createRhythm)
   const openAttempt = (place: number) => attempts.open(words[place], { practiceId, isDictation, isTyping, rhythm })
   // The word on show can be ahead of the state of the chapter, which follows once the word is painted.
@@ -128,15 +129,14 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   // The time of a break is not typing time.
   const stoppedAtRef = useRef<number>()
-  useLayoutEffect(() => {
-    const attempt = attemptRef.current
-    if (!isTyping) {
-      stoppedAtRef.current = performance.now()
-      if (attempt) attempt.appearedAt = undefined
-      return
-    }
-    if (stoppedAtRef.current !== undefined) attempt?.typing.addBreak(performance.now() - stoppedAtRef.current)
+  const endBreak = (now: number) => {
+    if (stoppedAtRef.current !== undefined) attemptRef.current?.typing.addBreak(now - stoppedAtRef.current)
     stoppedAtRef.current = undefined
+  }
+  useLayoutEffect(() => {
+    if (isTyping) return endBreak(performance.now())
+    stoppedAtRef.current = performance.now()
+    if (attemptRef.current) attemptRef.current.appearedAt = undefined
   }, [isTyping])
 
   useEffect(() => {
@@ -146,12 +146,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       later.flush()
       dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
     }
-    const flush = () => later.flush()
-    // Before the listener that keeps the mistakes of a closing page.
-    window.addEventListener('pagehide', flush, true)
     document.addEventListener('visibilitychange', onHide)
     return () => {
-      window.removeEventListener('pagehide', flush, true)
       document.removeEventListener('visibilitychange', onHide)
       later.flush()
       const attempt = attemptRef.current
@@ -203,13 +199,14 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (!attempt) return
     const { typing } = attempt
     const { due } = typing
-    if (attempt.appearedAt !== undefined) {
-      attempt.firstKeyTime = Math.round(performance.now() - attempt.appearedAt)
-      attempt.appearedAt = undefined
-    }
     if (!press.isHardware) attempt.isTouched = true
     const result = typing.type(press.letter, now, press)
     if (result.kind === 'none') return
+    // The last word can still get a letter when this one is on show already. It is not the first one of this word.
+    if (attempt.appearedAt !== undefined && result.kind !== 'ignored') {
+      attempt.firstKeyTime = Math.max(0, Math.round(now - attempt.appearedAt))
+      attempt.appearedAt = undefined
+    }
 
     if ('isDone' in result) {
       if (press.start && due && result.kind === 'right') noteTouch(due, press.start)
@@ -233,10 +230,12 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const hasKeySound = isKeySoundOpen && isOpenClickSound
   // Until then, the word on show is where the user has left the chapter.
   const hasBegunRef = useRef(false)
-  const onTouch = useStableCallback(() => {
+  const onTouch = useStableCallback((now: number) => {
     hasBegunRef.current = true
     if (!isTypingRef.current) {
       isTypingRef.current = true
+      // Before the time of this key is noted, not when the page knows that the practice goes on.
+      endBreak(now)
       later.add(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }))
     }
     later.add(() => {
@@ -254,6 +253,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { markedWord, onMarkedKnown, undoMarked } = useMarkedWord(step)
 
   const [isPeeking, setIsPeeking] = useState(false)
+  const [hasPeeked, setHasPeeked] = useAtom(hasPeekedOnPhoneAtom)
   const peekTimerRef = useRef(0)
   const onPeek = useStableCallback((isDown: boolean) => {
     window.clearTimeout(peekTimerRef.current)
@@ -264,6 +264,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (attemptRef.current?.typing.isShown) return
     peekTimerRef.current = window.setTimeout(() => {
       attemptRef.current?.typing.peek()
+      setHasPeeked(true)
       setIsPeeking(true)
     }, PEEK_DELAY)
   })
@@ -279,6 +280,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const isFirstWord = index === 0 && currentChapter === 0
   const tip = isRevealed
     ? t('phone.typeRevealed')
+    : isDictation && isTyping && !hasPeeked
+    ? t('phone.recallTip')
     : isTyping
     ? ''
     : resumedIndex === index || (index > 0 && !hasBegunRef.current)
