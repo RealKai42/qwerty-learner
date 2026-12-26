@@ -3,6 +3,7 @@ import type { Meaning } from '../../Articles/meanings'
 import { useMeaning } from '../../Articles/useMeaning'
 import type { TroubleWord } from '../session'
 import ShareResultButton from '@/components/ShareCard/ShareResultButton'
+import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import HomeScreenTip from '@/pages/Typing/phone/HomeScreenTip'
@@ -88,6 +89,7 @@ export default function TextResults(props: TextResultsProps) {
         {children}
         <HomeScreenTip />
         <BackupReminder className="mt-4" />
+        <SupportButton />
       </div>
       <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
         <div className="grid grid-cols-2 gap-2.5 low:flex low:[&>*]:flex-1">

@@ -1,0 +1,388 @@
+import { START, addData, chapterRecord } from './backup-helpers'
+import { PHONE, PHONE_OPTIONS, emulatePhone, openWords, phoneResults, setBefore, typePhoneWord } from './phone-helpers'
+import { type Page, expect, test } from './setup'
+
+test.use(PHONE_OPTIONS)
+
+type History = { supports: { at: number; amount: number | string }[]; dismissals: number; mutedUntil?: number }
+const readHistory = (page: Page): Promise<History> =>
+  page.evaluate(() => ({ supports: [], dismissals: 0, ...JSON.parse(localStorage.getItem('donation') ?? '{}') }))
+const hasPayment = (page: Page) => page.evaluate(() => localStorage.getItem('donationPayment') !== null)
+
+const dialogOf = (page: Page) => page.getByRole('dialog')
+const button = (page: Page, name: string) => dialogOf(page).getByRole('button', { name, exact: true })
+const radio = (page: Page, amount: string) =>
+  dialogOf(page).getByRole('radio', { name: amount === '随意' ? amount : `${amount} 元`, exact: true })
+const alipay = (page: Page) => dialogOf(page).getByRole('link', { name: '支付宝', exact: true })
+const question = (page: Page) => dialogOf(page).getByRole('heading', { name: '付好了吗？' })
+/** Until then, a tap could be meant for what was there before. */
+const waitForGrace = (page: Page) => page.waitForTimeout(800)
+
+/** Alipay does not open, but the page does what it does. */
+async function blockAlipay(page: Page) {
+  await page.context().route('**://qr.alipay.com/**', (route) => route.fulfill({ body: 'Alipay' }))
+}
+
+/** The phone shows another app for a moment. */
+async function leaveAndComeBack(page: Page) {
+  await page.evaluate(async () => {
+    const set = (hidden: boolean) => {
+      Object.defineProperty(document, 'hidden', { configurable: true, get: () => hidden })
+      Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => (hidden ? 'hidden' : 'visible') })
+      document.dispatchEvent(new Event('visibilitychange', { bubbles: true }))
+    }
+    set(true)
+    await new Promise((resolve) => setTimeout(resolve, 100))
+    set(false)
+  })
+}
+
+async function openOnPhone(page: Page, history: Record<string, unknown> = {}) {
+  await blockAlipay(page)
+  await openWords(page, ['cancel', 'remote'], { donation: { supports: [], shown: {}, dismissals: 0, deferrals: 0, ...history } })
+  await page.getByRole('button', { name: '菜单' }).click()
+  await dialogOf(page).getByRole('button', { name: '支持我们' }).click()
+  await expect(button(page, '微信')).toBeVisible()
+  await waitForGrace(page)
+}
+
+/** Finishes a chapter that leads to an invitation. */
+async function finishChapter(page: Page, history: Record<string, unknown> = {}) {
+  await blockAlipay(page)
+  await emulatePhone(page)
+  // This visit creates the database.
+  await page.goto('/error-book')
+  await expect(page.getByText('还没有错词')).toBeVisible()
+  await addData(page, { chapterRecords: Array.from({ length: 5 }, (_, chapter) => chapterRecord(START, [], { chapter })) })
+  await openWords(page, ['cancel'], { donation: { supports: [], shown: {}, dismissals: 0, deferrals: 0, ...history } })
+  await typePhoneWord(page, 'cancel')
+  await expect(phoneResults(page)).toBeVisible()
+}
+
+for (const { width, height } of [
+  { width: 320, height: 568 },
+  { width: 360, height: 640 },
+  { width: 375, height: 553 },
+  PHONE,
+  { width: 430, height: 740 },
+  { width: 385, height: 571 },
+  { width: 594, height: 368 },
+  { width: 750, height: 342 },
+  { width: 669, height: 825 },
+  { width: 951, height: 543 },
+]) {
+  test(`both ways to pay are in view at once, at ${width} x ${height}`, async ({ page }) => {
+    await page.setViewportSize({ width, height })
+    await openOnPhone(page, { supports: [{ at: Date.now() - 40 * 86_400_000, amount: 12 }] })
+    // Everything can be touched in its middle, and nothing is over it.
+    const areFree = () =>
+      dialogOf(page)
+        .locator('button, a')
+        .evaluateAll((elements) =>
+          elements
+            .filter((element) => {
+              const { left, top, width, height } = element.getBoundingClientRect()
+              return height < 43.5 || !element.contains(document.elementFromPoint(left + width / 2, top + height / 2))
+            })
+            .map((element) => element.textContent),
+        )
+    await expect.poll(areFree).toEqual([])
+    await expect(alipay(page)).toBeInViewport({ ratio: 1 })
+    await expect(button(page, '查看我的纪念图片')).toBeInViewport({ ratio: 1 })
+    await expect(button(page, '我已支持')).toHaveCount(0)
+
+    await button(page, '微信').click()
+    await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 12 元' })).toBeVisible()
+    await expect.poll(areFree).toEqual([])
+  })
+}
+
+test('taps that were meant for the results do nothing in the invitation that comes over them', async ({ page }) => {
+  await finishChapter(page)
+  let popups = 0
+  page.on('popup', () => (popups += 1))
+  const places = await phoneResults(page)
+    .getByRole('button', { name: /^(重复本章|默写本章|下一章)$/ })
+    .evaluateAll((buttons) =>
+      buttons.map((button) => {
+        const { left, top, width, height } = button.getBoundingClientRect()
+        return { x: left + width / 2, y: top + height / 2 }
+      }),
+    )
+  expect(places).toHaveLength(3)
+  // Counted from the first moment of the dialog, which a test from the outside would miss.
+  await page.evaluate(async (places) => {
+    while (!document.querySelector('[role="dialog"]')) await new Promise(requestAnimationFrame)
+    const start = performance.now()
+    for (const delay of [0, 200, 400, 600]) {
+      while (performance.now() - start < delay) await new Promise(requestAnimationFrame)
+      for (const { x, y } of [...places, { x: 20, y: 8 }]) {
+        const target = document.elementFromPoint(x, y)
+        for (const type of ['mousedown', 'mouseup', 'click'])
+          target?.dispatchEvent(new MouseEvent(type, { bubbles: true, cancelable: true, clientX: x, clientY: y }))
+      }
+    }
+  }, places)
+  await waitForGrace(page)
+  await expect(button(page, '微信')).toBeVisible()
+  await expect(radio(page, '12')).toBeChecked()
+  expect(await readHistory(page)).toMatchObject({ supports: [], dismissals: 0 })
+  expect(await hasPayment(page)).toBe(false)
+  expect(popups).toBe(0)
+})
+
+for (const [title, leave] of [
+  ['the button', (page: Page) => button(page, '下次再说').click()],
+  ['the cross', (page: Page) => button(page, '关闭').click()],
+  ['the page behind it', (page: Page) => page.mouse.click(20, 8)],
+  ['the back button', (page: Page) => page.goBack()],
+] as const) {
+  test(`closing the invitation with ${title} is one refusal`, async ({ page }) => {
+    await finishChapter(page)
+    await expect(button(page, '下次再说')).toBeVisible()
+    await waitForGrace(page)
+    await leave(page)
+    await expect(dialogOf(page)).toHaveCount(0)
+    await expect(page.getByText('没关系，小镇的灯会给你留着。')).toBeVisible()
+    await expect(phoneResults(page)).toBeVisible()
+    expect(await readHistory(page)).toMatchObject({ supports: [], dismissals: 1 })
+  })
+}
+
+test('after three refusals, the invitation can stay away for a month', async ({ page }) => {
+  await finishChapter(page, { dismissals: 3 })
+  await expect(button(page, '30 天内不再提醒')).toBeInViewport({ ratio: 1 })
+  await waitForGrace(page)
+  await button(page, '30 天内不再提醒').click()
+  await expect(dialogOf(page)).toHaveCount(0)
+  expect((await readHistory(page)).mutedUntil).toBeGreaterThan(Date.now() + 29 * 86_400_000)
+})
+
+test('Alipay opens with the amount, and coming back leads to the question, also after a refresh', async ({ page }) => {
+  await openOnPhone(page)
+  const links = new Set<string | null>()
+  for (const amount of ['6', '12', '50', '66', '随意', '36']) {
+    await radio(page, amount).click()
+    links.add(await alipay(page).getAttribute('href'))
+  }
+  expect(links.size).toBe(6)
+  const link = (await alipay(page).getAttribute('href')) ?? ''
+  expect(link).toMatch(/^https:\/\/qr\.alipay\.com\/\w+$/)
+
+  const popup = page.waitForEvent('popup')
+  await alipay(page).click()
+  expect((await popup).url()).toBe(link)
+  await (await popup).close()
+  await leaveAndComeBack(page)
+  await expect(question(page)).toBeVisible()
+  expect((await readHistory(page)).supports).toEqual([])
+
+  await page.reload()
+  await expect(question(page)).toBeVisible()
+  await waitForGrace(page)
+  // The same amount in the same way.
+  await expect(dialogOf(page).getByRole('link', { name: '还没付，回去接着付' })).toHaveAttribute('href', link)
+
+  await button(page, '付好了').click()
+  await expect(dialogOf(page).getByRole('img', { name: '纪念图片' })).toBeVisible()
+  expect((await readHistory(page)).supports).toMatchObject([{ amount: 36 }])
+  expect(await hasPayment(page)).toBe(false)
+
+  await page.reload()
+  await expect(page.getByTestId('phone-word')).toBeVisible()
+  await page.waitForTimeout(1000)
+  await expect(dialogOf(page)).toHaveCount(0)
+})
+
+test('nobody is asked half an hour later', async ({ page }) => {
+  await openOnPhone(page)
+  const popup = page.waitForEvent('popup')
+  await alipay(page).click()
+  await (await popup).close()
+  await expect(question(page)).toBeVisible()
+  await page.evaluate(() => {
+    const payment = JSON.parse(localStorage.getItem('donationPayment') ?? '')
+    localStorage.setItem('donationPayment', JSON.stringify({ ...payment, at: payment.at - 31 * 60_000 }))
+  })
+  await page.reload()
+  await expect(page.getByTestId('phone-word')).toBeVisible()
+  await page.waitForTimeout(1000)
+  await expect(dialogOf(page)).toHaveCount(0)
+  expect(await hasPayment(page)).toBe(false)
+})
+
+test('without leaving to pay, nothing asks about it', async ({ page }) => {
+  await openOnPhone(page)
+  await leaveAndComeBack(page)
+  await page.waitForTimeout(300)
+  await expect(question(page)).toHaveCount(0)
+  await expect(button(page, '付好了')).toHaveCount(0)
+
+  await button(page, '微信').click()
+  await expect(dialogOf(page).getByRole('heading', { name: '用微信付 12 元' })).toBeVisible()
+  await leaveAndComeBack(page)
+  await page.waitForTimeout(300)
+  await expect(question(page)).toHaveCount(0)
+
+  // The back button leads to the amounts, and only then out.
+  await page.goBack()
+  await expect(alipay(page)).toBeVisible()
+  await page.waitForTimeout(400)
+  await page.goBack()
+  await expect(dialogOf(page)).toHaveCount(0)
+})
+
+test('the code for WeChat goes to the photos, and the way back leads to it again', async ({ page }) => {
+  await page.addInitScript(() => {
+    // As an iPhone does. Its list of apps has the photos.
+    Object.assign(navigator, {
+      canShare: () => true,
+      share: async ({ files }: { files: File[] }) => {
+        Object.assign(window, { __shared: [...((window as { __shared?: string[] }).__shared ?? []), files[0].name] })
+      },
+    })
+  })
+  await openOnPhone(page)
+  await radio(page, '50').click()
+  await button(page, '微信').click()
+  await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 50 元' })).toBeVisible()
+  await page.waitForTimeout(400)
+  await button(page, '保存收款码').click()
+  await expect(dialogOf(page).getByText(/^已经保存/)).toBeVisible()
+  expect(await page.evaluate(() => (window as { __shared?: string[] }).__shared)).toEqual(['Qwerty-Learner-50.png'])
+
+  for (let i = 0; i < 2; i += 1) {
+    await leaveAndComeBack(page)
+    await expect(question(page)).toBeVisible()
+    await waitForGrace(page)
+    await button(page, '还没付，回去接着付').click()
+    await expect(dialogOf(page).getByRole('heading', { name: '用微信付 50 元' })).toBeVisible()
+  }
+  await page.waitForTimeout(400)
+  await button(page, '付好了').click()
+  await expect(dialogOf(page).getByRole('img', { name: '纪念图片' })).toHaveAttribute('data-edition', 'special')
+  expect((await readHistory(page)).supports).toMatchObject([{ amount: 50 }])
+})
+
+test('the saved picture has the code of its amount in it, square for square', async ({ page }) => {
+  await openOnPhone(page)
+  for (const [amount, file] of [
+    ['6', 'w6'],
+    ['12', 'w12'],
+    ['36', 'w36'],
+    ['50', 'w50'],
+    ['66', 'w66'],
+    ['随意', 'weChat'],
+  ]) {
+    await radio(page, amount).click()
+    await button(page, '微信').click()
+    const picture = dialogOf(page).getByRole('img', {
+      name: amount === '随意' ? 'Qwerty Learner' : `Qwerty Learner · ${amount} 元`,
+      exact: true,
+    })
+    await expect(picture).toHaveAttribute('src', /^data:image\/png/)
+    const { original, difference } = await picture.evaluate(async (image: HTMLImageElement, file) => {
+      const read = (source: HTMLImageElement) => {
+        const canvas = Object.assign(document.createElement('canvas'), { width: source.naturalWidth, height: source.naturalHeight })
+        const context = canvas.getContext('2d') as CanvasRenderingContext2D
+        context.fillStyle = '#fff'
+        context.fillRect(0, 0, canvas.width, canvas.height)
+        context.drawImage(source, 0, 0)
+        return context.getImageData(0, 0, canvas.width, canvas.height)
+      }
+      const urls = performance.getEntriesByType('resource').map(({ name }) => name)
+      const code = new Image()
+      code.src = urls.filter((url) => new RegExp(`/${file}[-.]`).test(url)).at(-1) ?? ''
+      await code.decode()
+      await image.decode()
+      const [from, to] = [read(code), read(image)]
+      const edge = 100
+      const scale = (to.width - edge * 2) / from.width
+      let difference = 0
+      for (let y = 0; y < from.height; y += 1)
+        for (let x = 0; x < from.width; x += 1) {
+          const at = (y * from.width + x) * 4
+          const middle = ((edge + y * scale + Math.floor(scale / 2)) * to.width + edge + x * scale + Math.floor(scale / 2)) * 4
+          difference = Math.max(difference, Math.abs(from.data[at] - to.data[middle]))
+        }
+      return { original: code.src, difference }
+    }, file)
+    expect(original).toContain(file)
+    // A photo is not decoded to quite the same colors twice.
+    expect(difference, file).toBeLessThanOrEqual(3)
+    await page.waitForTimeout(400)
+    await page.goBack()
+    await expect(alipay(page)).toBeVisible()
+    await page.waitForTimeout(400)
+  }
+})
+
+test.describe('in WeChat', () => {
+  test.use({
+    userAgent:
+      'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.50',
+  })
+
+  test('the link of Alipay can be copied, also without a clipboard', async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.assign(window, { __copied: [] })
+      Object.defineProperty(navigator, 'clipboard', {
+        value: { writeText: async (text: string) => (window as unknown as { __copied: string[] }).__copied.push(text) },
+      })
+    })
+    await openOnPhone(page)
+    await button(page, '支付宝').click()
+    await expect(dialogOf(page).getByText(/微信里打不开支付宝/)).toBeVisible()
+    await expect(button(page, '付好了')).toHaveCount(0)
+    await page.waitForTimeout(400)
+    await button(page, '复制付款链接').click()
+    await expect(button(page, '已复制，去浏览器打开')).toBeVisible()
+    const [url] = await page.evaluate(() => (window as unknown as { __copied: string[] }).__copied)
+    expect(url).toMatch(/^https:\/\/qr\.alipay\.com\/\w+$/)
+    await leaveAndComeBack(page)
+    await expect(question(page)).toBeVisible()
+    await waitForGrace(page)
+    await button(page, '还没付，回去接着付').click()
+
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = () => Promise.reject(new Error('refused'))
+      document.execCommand = () => false
+    })
+    await page.waitForTimeout(400)
+    await button(page, '复制付款链接').click()
+    await expect(dialogOf(page).getByText(url)).toBeVisible()
+  })
+
+  test('the code for WeChat is saved with a long press', async ({ page }) => {
+    await openOnPhone(page)
+    await button(page, '微信').click()
+    await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 12 元' })).toBeVisible()
+    await page.waitForTimeout(400)
+    await button(page, '保存收款码').click()
+    await expect(dialogOf(page).getByText('长按上面的收款码，存到相册')).toBeVisible()
+    await leaveAndComeBack(page)
+    await expect(question(page)).toBeVisible()
+    await waitForGrace(page)
+    await button(page, '下次再说').click()
+    await expect(dialogOf(page)).toHaveCount(0)
+    expect(await hasPayment(page)).toBe(false)
+    expect((await readHistory(page)).supports).toEqual([])
+  })
+})
+
+test('the introduction gives the reasons, but not twice', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await page.goto('/about')
+  const reason = dialogOf(page).getByText(/服务器的钱也是我自己付/)
+  await page.getByRole('banner').getByRole('button', { name: '支持我们' }).click()
+  await expect(reason).toBeVisible()
+  await waitForGrace(page)
+  await button(page, '关闭').first().click()
+  await expect(dialogOf(page)).toHaveCount(0)
+
+  await page.getByRole('group', { name: '选择金额' }).getByRole('button', { name: '36 元' }).click()
+  await expect(radio(page, '36')).toBeChecked()
+  await expect(reason).toHaveCount(0)
+  await expect(alipay(page)).toBeInViewport({ ratio: 1 })
+})

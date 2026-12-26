@@ -89,7 +89,8 @@ test('a tablet asks for a keyboard, and practice works once there is one', async
 
 test('a tablet without a keyboard practices on the screen, and can go back to the page of a computer', async ({ page }) => {
   await openOnTouchDevice(page, tablet)
-  await page.getByRole('button', { name: '用屏幕上的键盘打' }).click()
+  // The site takes a mouse that moves for a computer with a keyboard, and this is a finger.
+  await page.getByRole('button', { name: '用屏幕上的键盘打' }).dispatchEvent('click')
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
   const keys = page.getByRole('region', { name: '键盘' })
   for (const letter of 'cancel') await keys.getByRole('button', { name: letter, exact: true }).click()

@@ -108,6 +108,9 @@ module.exports = {
       // Not even all of the lines above the keys fit at their usual size there.
       addVariant('tight', '@media (orientation: landscape) and (max-height: 339px)')
       // A page that is wider than a phone that is held upright.
+      // The dialog for a donation on a computer. On a phone, it is always the narrow one.
+      addVariant('big', '@media (min-width: 850px) { html:not(.phone) & }')
+      addVariant('small', ['@media (max-width: 849.98px)', 'html.phone &'])
       addVariant('wide', '@media (min-width: 600px)')
     },
     require('@headlessui/tailwindcss'),

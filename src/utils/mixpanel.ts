@@ -73,7 +73,20 @@ export function recordErrorBookAction(type: errorBookType) {
 
 export type DonationSource = 'invite' | 'footer' | 'header' | 'resultScreen' | 'about' | 'yearReview'
 export type DonationEvent = {
-  action: 'show' | 'amount' | 'confirm' | 'close' | 'mute' | 'save-card' | 'open-card' | 'open-alipay' | 'copy-link'
+  action:
+    | 'show'
+    | 'amount'
+    | 'confirm'
+    | 'close'
+    | 'mute'
+    | 'save-card'
+    | 'open-card'
+    | 'open-alipay'
+    | 'copy-link'
+    // Only on a phone: the page with the code for WeChat, the code on its way to the photos, and back on the page.
+    | 'open-wechat'
+    | 'save-code'
+    | 'return'
   source: DonationSource
   /** The moment of the invitation, such as words:1000. It never names a word, a dictionary or an article. */
   scene?: string

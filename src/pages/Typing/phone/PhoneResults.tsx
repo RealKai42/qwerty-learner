@@ -6,15 +6,13 @@ import { useResults } from '../hooks/useResults'
 import HomeScreenTip from './HomeScreenTip'
 import PhoneHeader from './PhoneHeader'
 import style from './index.module.css'
-import { donationDialogAtom } from '@/components/Donation'
 import { RowButton } from '@/components/phone/KeyRow'
+import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
-import { formatDuration, recordOpenInfoPanelAction } from '@/utils'
-import { useSetAtom } from 'jotai'
+import { formatDuration } from '@/utils'
 import type { MouseEvent, ReactNode } from 'react'
 import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconDonationHouse from '~icons/my-icons/donation-house'
 
 /** The last letters of a word that was typed on are not a choice, in milliseconds. */
 const GRACE_TIME = 500
@@ -23,7 +21,6 @@ const GRACE_TIME = 500
 export default function PhoneResults() {
   const { t } = useTranslation()
   const shownAtRef = useRef(performance.now())
-  const setDonationDialog = useSetAtom(donationDialogAtom)
   const results = useResults()
   const { state, listedWords, missedWords, practicedCount, summary, canRepeat, canPracticeMissed, isDailyReview, isReviewMode } = results
 
@@ -102,17 +99,7 @@ export default function PhoneResults() {
           )}
           <HomeScreenTip />
           <BackupReminder className="mt-4" />
-          <button
-            type="button"
-            className="my-3 flex h-11 items-center gap-2 text-[15px] text-gray-600 dark:text-gray-300"
-            onClick={() => {
-              recordOpenInfoPanelAction('donate', 'resultScreen')
-              setDonationDialog({ source: 'resultScreen' })
-            }}
-          >
-            <IconDonationHouse className="h-5 w-5 text-amber-500 dark:text-amber-300" />
-            {t('footer.links.donate')}
-          </button>
+          <SupportButton />
         </div>
         <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
           <div className="grid grid-cols-2 gap-2.5 low:flex low:[&>*]:flex-1">
