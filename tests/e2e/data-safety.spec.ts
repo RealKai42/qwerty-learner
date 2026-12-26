@@ -1,26 +1,10 @@
-import { merge, openData, rowsOf, saveBackup } from './backup-helpers'
+import { merge, openData, readTable, rowsOf, saveBackup } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 type Row = Record<string, unknown>
 
 const DAY = 86_400
 const daysAgo = (days: number) => Math.floor(Date.now() / 1000) - days * DAY
-
-const readTable = (page: Page, name: 'wordRecords' | 'chapterRecords') =>
-  page.evaluate(
-    (name) =>
-      new Promise<Row[]>((resolve) => {
-        const open = indexedDB.open('RecordDB')
-        open.onsuccess = () => {
-          const request = open.result.transaction(name).objectStore(name).getAll()
-          request.onsuccess = () => {
-            open.result.close()
-            resolve(request.result)
-          }
-        }
-      }),
-    name,
-  )
 
 /** Adds records to the database, like another tab does. */
 const insertRecords = (page: Page, records: Row[]) =>

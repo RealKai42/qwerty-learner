@@ -163,11 +163,17 @@ export function saveSession(session: Session) {
   write(local, SESSIONS_KEY, { ...Object.fromEntries(others), [sessionKey(session)]: { ...session, results } })
 }
 
-export function endSession(session: Session) {
+/** Returns whether the session was still open. Another tab can have ended it. */
+export function endSession(session: Session): boolean {
   const sessions = readSessions()
   const key = sessionKey(session)
-  if (sessions[key]?.id === session.id) write(local, SESSIONS_KEY, { ...sessions, [key]: undefined })
+  if (sessions[key]?.id !== session.id) return false
+  write(local, SESSIONS_KEY, { ...sessions, [key]: undefined })
+  return true
 }
+
+/** Whether no more than half of the sentences were left out, as with an article. */
+export const isMostlyTyped = (session: Session) => Object.values(session.results).filter(Boolean).length >= getItems(session).length / 2
 
 /** The first word of the group that comes next. Groups go by a word, because a dictionary gets more sentences over time. */
 export const readPlace = (dictId: string) => read<Record<string, string | undefined>>(local, PLACES_KEY)?.[dictId]

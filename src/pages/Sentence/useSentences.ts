@@ -2,6 +2,7 @@ import { GROUP_LENGTH } from './session'
 import { CHAPTER_LENGTH } from '@/constants'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExample } from '@/typings'
+import { findTypedWords } from '@/utils/exampleWord'
 import { examplesFetcher, getExampleUrl, wordListFetcher } from '@/utils/wordListFetcher'
 import { useMemo } from 'react'
 import useSWR from 'swr'
@@ -56,6 +57,4 @@ export function useSentenceBook(dictId: string) {
 }
 
 /** The words to hide: the word that the sentence is for, in the form that it has there. */
-export function getTarget({ form, word }: Sentence): string {
-  return form ?? word.name.toLowerCase()
-}
+export const getTargets = ({ en, form, word }: Sentence): string[] => findTypedWords(en, form ?? word.name.toLowerCase())

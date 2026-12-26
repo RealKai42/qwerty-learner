@@ -108,6 +108,7 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
   return (
     <PageFrame
       title={name}
+      tabTitle={t('ownDict.title')}
       meta={t('common.wordCount', { total: rows.length })}
       actions={<ExportMenu name={name} rows={rows} />}
       onClose={onClose}

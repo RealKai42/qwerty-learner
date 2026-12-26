@@ -1,9 +1,9 @@
+import { useCurrentEntry } from './currentEntries'
 import BookRow from '@/components/BookRow'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { IWordBookEntry } from '@/utils/db/record'
-import { toTransList } from '@/utils/wordListFetcher'
 import dayjs from 'dayjs'
 import { useTranslation } from 'react-i18next'
 
@@ -15,6 +15,7 @@ type WordBookRowProps = {
 
 export default function WordBookRow({ entry, removeText, onRemove }: WordBookRowProps) {
   const { t, i18n } = useTranslation()
+  const { trans } = useCurrentEntry(entry)
   const dict = idDictionaryMap[entry.dict]
   const added = dayjs(entry.addedAt)
   const isThisYear = added.year() === dayjs().year()
@@ -26,7 +27,7 @@ export default function WordBookRow({ entry, removeText, onRemove }: WordBookRow
       word={entry.name}
       notation={entry.notation}
       sound={{ text: getPronunciationText(entry, entry.language), language: entry.language, notation: entry.notation }}
-      meaning={toTransList(entry.trans).join('；')}
+      meaning={trans.join('；')}
       note={dict ? getDictionaryName(dict) : entry.dict}
       value={
         <time dateTime={added.format('YYYY-MM-DD')} title={added.format('YYYY-MM-DD')}>

@@ -4,6 +4,7 @@ import { findUntyped, loadArticle, startOver, toRecord, toResults } from './arti
 import type { IArticleProgress } from '@/utils/db/articles'
 import { readRound, saveProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
+import { recordFinishedText } from '@/utils/mixpanel'
 
 /** Ends a round, and returns its outcome and the progress after it. */
 export function finishRound(article: Article, progress: IArticleProgress, results: Results, mode: SentenceMode) {
@@ -36,5 +37,7 @@ export async function finishTypedArticle(progress: IArticleProgress) {
   const results = toResults(article, await readRound(article.id, progress.round))
   if (findUntyped(article, results).length > 0) return
   const last = Array.from(results.values()).pop()
-  if (last) await saveProgress(finishRound(article, progress, results, last.mode).progress)
+  if (!last) return
+  await saveProgress(finishRound(article, progress, results, last.mode).progress)
+  recordFinishedText('article')
 }

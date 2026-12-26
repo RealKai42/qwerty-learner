@@ -365,6 +365,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     'reading hits': 'reading tips',
   },
   ielts_disorder: {
+    aminoacid: 'amino acid',
     'ball-pointpen': 'ball-point pen',
     le: 'lead',
     papercutting: 'paper-cutting',
@@ -372,6 +373,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     unemloyment: 'unemployment',
   },
   ielts_order: {
+    aminoacid: 'amino acid',
     'ball-pointpen': 'ball-point pen',
     le: 'lead',
     papercutting: 'paper-cutting',

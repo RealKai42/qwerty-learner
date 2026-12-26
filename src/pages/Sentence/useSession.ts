@@ -1,4 +1,4 @@
-import { createRetry, createSession, endSession, getItems, readPlace, readSession, savePlace } from './session'
+import { createRetry, createSession, endSession, getItems, isMostlyTyped, readPlace, readSession, savePlace } from './session'
 import type { Session, SessionPart } from './session'
 import type { Sentence, SentenceBook } from './useSentences'
 import { loadSentences } from './useSentences'
@@ -6,6 +6,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import type { SentenceHint } from '@/store/sentenceAtom'
 import { readSentences } from '@/utils/db/sentences'
+import { recordFinishedText } from '@/utils/mixpanel'
 import type { SentenceHistory } from '@/utils/review/sentences'
 import { toHistory } from '@/utils/review/sentences'
 import { useAtomValue } from 'jotai'
@@ -24,6 +25,10 @@ export async function readHistory(): Promise<SentenceHistory> {
     }),
   ])
   return toHistory(records)
+}
+
+function endAndReport(session: Session) {
+  if (endSession(session) && isMostlyTyped(session)) recordFinishedText('sentences')
 }
 
 export type PreparedSession = {
@@ -109,7 +114,7 @@ export function useSession({ dictId, book, hint, chosenChapter }: SessionOptions
       if (saved?.isLineTyped) {
         if (saved.index + 1 < getItems(saved).length) saved = { ...saved, index: saved.index + 1, isLineTyped: false }
         else {
-          endSession(saved)
+          endAndReport(saved)
           const group = book.groups.findIndex(([word]) => word === saved?.group[0])
           if (group >= 0) savePlace(dictId, book.groups[findNextGroup(book, group, history.seen)]?.[0] ?? END)
           saved = undefined
@@ -152,7 +157,7 @@ export function useSession({ dictId, book, hint, chosenChapter }: SessionOptions
   /** Remembers the next group. Until then, a refresh comes back to this one. */
   const finish = (session: Session) => {
     if (session.isRetry || !state || !book) return
-    endSession(session)
+    endAndReport(session)
     // A session with only reviews has no group of its own.
     if (session.group.length > 0 && nextGroup !== undefined) savePlace(dictId, book.groups[nextGroup]?.[0] ?? END)
   }

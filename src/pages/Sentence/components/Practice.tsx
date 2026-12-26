@@ -5,7 +5,7 @@ import { getItems, getMissedWords, getSlowWords, readDraft, saveDraft, saveSessi
 import { usePracticeKeys } from '../usePracticeKeys'
 import type { ReadAloud } from '../useReadAloud'
 import type { Sentence } from '../useSentences'
-import { getTarget } from '../useSentences'
+import { getTargets } from '../useSentences'
 import { createVoiceEvents, usePreloadedWords } from '../voiceEvents'
 import AwayButton from './AwayButton'
 import Flow from './Flow'
@@ -80,7 +80,7 @@ export default function Practice({ session: initialSession, sentences, readAloud
   const [typer] = useState(() => {
     const lines = items.map(({ mode, word }, index) => ({
       text: sentences[index].en,
-      blanks: [getTarget(sentences[index]), ...getMissedWords(initialSession, word)],
+      blanks: [...getTargets(sentences[index]), ...getMissedWords(initialSession, word)],
       hides: HIDDEN[mode],
     }))
     const typer = new SentenceTyper(lines, () => eventsRef.current.config, {
