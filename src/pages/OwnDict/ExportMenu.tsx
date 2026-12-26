@@ -1,6 +1,7 @@
 import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { showNotice } from '@/store/noticeAtom'
 import type { ICustomWord } from '@/utils/db/custom-dict-db'
+import { stripPhoneticMarks } from '@/utils/phonetic'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import { useTranslation } from 'react-i18next'
 
@@ -18,7 +19,7 @@ export default function ExportMenu({ name, rows }: { name: string; rows: ICustom
       const table = [
         [t('word.word'), t('ownDict.phonetic'), t('word.translation')],
         ...rows.map(({ name, usphone, ukphone, trans }) => {
-          const phonetic = usphone || ukphone
+          const phonetic = stripPhoneticMarks(usphone) || stripPhoneticMarks(ukphone)
           return [name, phonetic && `/${phonetic}/`, trans.join('；')]
         }),
       ]

@@ -8,6 +8,7 @@ import { currentDictInfoAtom, isKunreiShikiEnabledAtom, phoneticConfigAtom } fro
 import type { LanguageType, Word, WordWithIndex } from '@/typings'
 import { useToggleWordBook } from '@/utils/db/word-book'
 import { hepburnToKunreiShiki } from '@/utils/kana'
+import { stripPhoneticMarks } from '@/utils/phonetic'
 import { useAtomValue } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
 import { Fragment, forwardRef, memo, useRef, useState } from 'react'
@@ -67,11 +68,13 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
 
   const writtenWord = getWrittenWord(word, language)
   const isNotation = writtenWord !== word.name
-  const phonetic = phoneticConfig.isOpen && (phoneticConfig.type === 'uk' ? word.ukphone : phoneticConfig.type === 'us' && word.usphone)
+  const phonetic =
+    phoneticConfig.isOpen &&
+    stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : phoneticConfig.type === 'us' ? word.usphone : '')
   const typedWord = (
     <TypedWord text={language === 'romaji' && isKunreiShiki ? hepburnToKunreiShiki(word.name) : word.name} wrongLetters={wrongLetters} />
   )
-  const reading = isNotation ? typedWord : phonetic && phonetic.trim() && `[${phonetic.trim()}]`
+  const reading = isNotation ? typedWord : phonetic && `[${phonetic}]`
 
   return (
     <li
