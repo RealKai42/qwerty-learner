@@ -252,6 +252,31 @@ test('the keyboard marks the key that should have been pressed, by how often it 
   await expect(keyboard.getByRole('heading', { name: /找得最慢/ })).toBeVisible()
 })
 
+test('words from dictation leave out the keys and fingers, and still count as words', async ({ page }) => {
+  const dictation = 'hideAll'
+  const words = Array.from({ length: 40 }, (_, i): WordRecord[] => [
+    { word: 'cancel', daysAgo: 1, ...(i < 12 ? { wrongCount: 1, mistakes: { 0: ['v'] } } : {}) },
+    { word: 'representative', daysAgo: 1 },
+    // As it is spelled wrong, and slowly.
+    { word: 'cancel', daysAgo: 1, wrongCount: 2, mistakes: { 0: ['k'], 4: ['a'] }, timing: Array(5).fill(1500), dictation },
+    { word: 'separate', daysAgo: 1, wrongCount: 1, mistakes: { 3: ['e'] }, dictation },
+  ]).flat()
+  await openWithRecords(page, words)
+  const keyboard = group(page, 'keyboard')
+  await expect(keyboard.getByRole('heading', { name: 'C 最容易打错' })).toBeVisible()
+  await expect(keyboard).toContainText('2026 年 12 月 24 日以后默写的单词不算在内')
+  await expect(keyboard.getByRole('listitem').filter({ hasText: 'C → V' })).toContainText('12 次')
+  await expect(keyboard.getByRole('listitem').filter({ hasText: /→ [KAE]/ })).toHaveCount(0)
+  await expect(async () => {
+    await page.mouse.move(0, 0)
+    await keyboard.getByText('C', { exact: true }).hover()
+    await expect(tip(page)).toContainText('打错 13.0%', { timeout: 500 })
+    await expect(tip(page)).toContainText('通常要 0.20 秒', { timeout: 500 })
+  }).toPass()
+  await expect(group(page, 'words').getByRole('heading', { name: '练过 3 个单词' })).toBeVisible()
+  await expect(keyboard.getByText('separate', { exact: true })).toBeVisible()
+})
+
 test('the words with mistakes can be practiced from here', async ({ page }) => {
   await openWithRecords(page, [
     { word: 'govern', daysAgo: 1, wrongCount: 1, mistakes: { 0: ['h'] } },

@@ -106,10 +106,16 @@ const KIND_NAMES: Record<LibraryArticle['kind'], string[]> = {
   tech: ['技术', '编程', '程序员', '代码', '软件', 'tech', 'technology', 'programming'],
   story: ['故事', '儿童', 'story', 'stories'],
   nonfiction: ['纪实', '非虚构', '传记', '回忆录', '自传', 'nonfiction', 'memoir'],
+  science: ['科普', '科学', '物理', '自然', 'science', 'physics'],
 }
 const CHINESE_CLASSIC_NAMES = {
   poem: ['古诗', '诗词', '古诗词', '中国古诗', '国学'],
   text: ['中国古文', '古文', '文言文', '国学', '课文'],
+}
+/** The Chinese texts of the last century. They have a year, which the classics do not have. */
+const MODERN_CHINESE_NAMES = {
+  poem: ['中国现代诗', '新诗', '课文'],
+  text: ['中国现代文', '散文', '课文'],
 }
 const LEVEL_NAMES = {
   1: ['简单', '容易', '入门', '初级', 'easy'],
@@ -128,7 +134,11 @@ const libraryFields = new Map(
       toField(title, 5),
       toField(author, 4),
       // Whoever looks for 古文 or 唐诗 means these.
-      ...(authorZh ? [authorZh, ...CHINESE_CLASSIC_NAMES[kind === 'poem' ? 'poem' : 'text']].map((name) => toField(name, 4)) : []),
+      ...(authorZh
+        ? [authorZh, ...(year ? MODERN_CHINESE_NAMES : CHINESE_CLASSIC_NAMES)[kind === 'poem' ? 'poem' : 'text']].map((name) =>
+            toField(name, 4),
+          )
+        : []),
       ...(articleAuthorNames[author] ?? []).map((name) => toField(name, 4)),
       ...(articleWords[id] ?? []).map((name) => toField(name, 4)),
       ...KIND_NAMES[kind].map((name) => toField(name, 3)),

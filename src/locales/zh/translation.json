@@ -295,7 +295,8 @@
       "rare": "打得还不多",
       "withTexts": "句子和文章里看着打的词也算在内。",
       "textsSince": "句子和文章里看着打的词也算在内，更早打的那些没有这项记录。",
-      "textsLater": "这一组现在只有单词练习的数据，句子和文章从下一次练习起也会算进来。"
+      "textsLater": "这一组现在只有单词练习的数据，句子和文章从下一次练习起也会算进来。",
+      "noDictation": "默写时打错，分不出是拼错还是按错，所以 2026 年 12 月 24 日以后默写的单词不算在内。"
     },
     "mixUps": {
       "title": "最常按混的键",
@@ -434,6 +435,34 @@
       }
     }
   },
+  "yearReview": {
+    "title": "{{year}} 年度回顾",
+    "yours": "你的 {{year}} 年度回顾",
+    "until": "按这个浏览器里的练习记录，可以看到 1 月 15 日",
+    "open": "看回顾",
+    "basis": "按这个浏览器里的练习记录",
+    "position": "第 {{index}} 张，共 {{total}} 张",
+    "previous": "上一张",
+    "next": "下一张",
+    "support": "Qwerty Learner 免费、开源，",
+    "supportLink": "支持我们",
+    "fileName": "年度回顾 {{name}}",
+    "pictures": {
+      "topic": "{{year}} · {{name}}",
+      "days": "{{year}} 年里，有练习的日子",
+      "hours": "{{year}} 年，{{share}} 的字母是这段时间打的",
+      "speed": "{{year}} 年，打单词快了这么多",
+      "mix": "{{year}} 年，{{total}} 次"
+    },
+    "summary": {
+      "name": "总结",
+      "topic": "我的年度回顾",
+      "note": "一格是一天，越亮练得越多",
+      "articles_one": "篇文章",
+      "articles_other": "篇文章",
+      "most": "练得最多"
+    }
+  },
   "word": {
     "word": "单词",
     "translation": "释义",
@@ -530,6 +559,8 @@
     "startAgain": "再练一遍",
     "finished": "练完了",
     "words": "{{words}} 词，{{chapters}} 章",
+    "practicedWords": "你练过其中 {{done}} 个词，还有 {{rest}} 个没练过",
+    "allPracticed": "这些词你都练过",
     "firstWords": "开头几个词：",
     "next": {
       "volume": "下一册 {{name}}",
@@ -1033,7 +1064,8 @@
     "errorBook": "错题本",
     "wordBook": "生词本",
     "statistics": "统计",
-    "wordList": "词表"
+    "wordList": "词表",
+    "yearReview": "年度回顾"
   },
   "sentence": {
     "switch": {
@@ -1193,6 +1225,8 @@
     "goOn": "接着打",
     "own": "我贴的",
     "showAll": "全部 {{total}} 篇",
+    "picks": "练过的词，在这些文章里",
+    "practicedWords": "{{total}} 个练过的词：{{words}}",
     "library": "文章库",
     "kind": "题材",
     "kinds": {
@@ -1204,7 +1238,8 @@
       "speech": "演讲",
       "tech": "技术",
       "story": "故事",
-      "nonfiction": "纪实"
+      "nonfiction": "纪实",
+      "science": "科普"
     },
     "levels": {
       "1": "简单",

@@ -293,6 +293,8 @@ GitHub Pages: <https://realkai42.github.io/qwerty-learner/>
 ### 例句
 
 有出处的例句来自 [Tatoeba](https://tatoeba.org) 的贡献者，按 [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) 使用，其余由 AI 生成。每句的来源和改动见 [examples](./examples/README.md)。
+
+CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj)，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用：去掉了一部分词，改了几处拼写，释义和音标是另外配的。这两本词典也按同样的协议提供。
 <br/><br/>
 
 ### 开源项目

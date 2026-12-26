@@ -24,7 +24,7 @@ import type {
   KeyPoster,
   MixPoster,
   PausesPoster,
-  Poster,
+  SharePoster,
   SpeedPoster,
 } from './posters'
 import { MAX_BOOKS } from './posters'
@@ -56,7 +56,7 @@ function getDotsPoster(kind: 'words' | 'sentences', stages: DotsPoster['stages']
 }
 
 /** From the month of the first practice, or the last twelve. */
-function getDaysPoster({ days }: Stats, today: number, t: TFunction): DaysPoster | undefined {
+function getDaysPoster({ days }: Stats, today: number, t: TFunction, year?: number): DaysPoster | undefined {
   if (days.size === 0) return undefined
   const getMonth = (day: number) => toDate(day).getUTCFullYear() * 12 + toDate(day).getUTCMonth()
   const first = Math.min(...Array.from(days.keys()))
@@ -74,7 +74,7 @@ function getDaysPoster({ days }: Stats, today: number, t: TFunction): DaysPoster
   })
   const value = formatNumber(days.size)
   const unit = t('analysis.share.days.unit', { count: days.size })
-  const note = t('analysis.share.days.note', { date: formatDay(first, today) })
+  const note = year ? t('yearReview.pictures.days', { year }) : t('analysis.share.days.note', { date: formatDay(first, today) })
   return { kind: 'days', topic: t('analysis.share.names.days'), summary: join(value, unit, note), value, unit, note, months }
 }
 
@@ -83,7 +83,7 @@ const getPartOfDay = (hour: number) =>
 /** On a clock of 12 hours, which the part of the day stands before in Chinese. */
 const toClock = (hour: number) => (hour > 12 ? hour - 12 : hour)
 
-function getHoursPoster(stats: Stats, t: TFunction, isEnglish: boolean): HoursPoster | undefined {
+function getHoursPoster(stats: Stats, t: TFunction, isEnglish: boolean, year?: number): HoursPoster | undefined {
   if (stats.days.size < MIN_HABIT_DAYS) return undefined
   const { start, end, share } = getUsualHours(stats)
   if (share < MIN_HOURS_SHARE) return undefined
@@ -95,19 +95,20 @@ function getHoursPoster(stats: Stats, t: TFunction, isEnglish: boolean): HoursPo
     start: isEnglish ? start : toClock(start),
     end: isEnglish ? end : `${endPart} ${toClock(end)}`,
   }) as string[]
-  const note = t('analysis.share.hours.note', { share: formatPercent(share) })
+  const shown = formatPercent(share)
+  const note = year ? t('yearReview.pictures.hours', { year, share: shown }) : t('analysis.share.hours.note', { share: shown })
   const counts = Array.from({ length: 24 }, (_, hour) => stats.hours.reduce((sum, day) => sum + day[hour], 0))
   return { kind: 'hours', topic: t('analysis.share.names.hours'), summary: join(...title, note), title, note, counts, start, end }
 }
 
 /** Only for a gain that is worth a picture. The page already names a smaller one. */
-function getSpeedPoster(stats: Stats, t: TFunction): SpeedPoster | undefined {
+function getSpeedPoster(stats: Stats, t: TFunction, year?: number): SpeedPoster | undefined {
   const trend = getTrend(stats)
   if (!trend?.isFaster) return undefined
   const [first, recent] = [trend.first, trend.recent].map((week) => Math.round(getSpeed(week)))
   if (recent - first < MIN_GAIN) return undefined
   const value = `+${recent - first}`
-  const note = t('analysis.share.speed.note')
+  const note = year ? t('yearReview.pictures.speed', { year }) : t('analysis.share.speed.note')
   return {
     kind: 'speed',
     topic: t('analysis.share.names.speed'),
@@ -149,12 +150,13 @@ function getKeyPoster(stats: Stats, t: TFunction): KeyPoster | undefined {
   return { kind: 'key', topic: t('analysis.share.fingers'), summary: join(...title, note), title, note, letter }
 }
 
-function getMixPoster(stats: Stats, t: TFunction): MixPoster | undefined {
+function getMixPoster(stats: Stats, t: TFunction, year?: number): MixPoster | undefined {
   const [mixUp] = getMixUps(stats, 1)
   if (!mixUp || !hasKeyboardStats(stats)) return undefined
   const [expected, typed] = [mixUp.expected.toUpperCase(), mixUp.typed.toUpperCase()]
   const title = t('analysis.share.mix.title', { returnObjects: true, expected, typed }) as string[]
-  const note = t('analysis.share.mix.note', { total: formatNumber(mixUp.count) })
+  const total = formatNumber(mixUp.count)
+  const note = year ? t('yearReview.pictures.mix', { year, total }) : t('analysis.share.mix.note', { total })
   return { kind: 'mix', topic: t('analysis.share.fingers'), summary: join(...title, note), title, note, expected, typed }
 }
 
@@ -208,17 +210,24 @@ function getBooksPoster({ texts }: Stats, t: TFunction, isEnglish: boolean): Boo
   }
 }
 
+type Options = {
+  /** The dictionary for its picture. */
+  dictId?: string
+  /** The records are of this year only, and the texts say so. */
+  year?: number
+}
+
 /** Every picture that the data is enough for, by the same rules as the page. */
-export function getPosters(stats: Stats, today: number, t: TFunction, language: string, dictId?: string): Poster[] {
+export function getPosters(stats: Stats, today: number, t: TFunction, language: string, { dictId, year }: Options = {}): SharePoster[] {
   const isEnglish = language === 'en'
   return [
     getDotsPoster('words', stats.words.map(getStage), t),
-    getDaysPoster(stats, today, t),
-    getHoursPoster(stats, t, isEnglish),
-    getSpeedPoster(stats, t),
+    getDaysPoster(stats, today, t, year),
+    getHoursPoster(stats, t, isEnglish, year),
+    getSpeedPoster(stats, t, year),
     getDictPoster(stats, dictId, t),
     getKeyPoster(stats, t),
-    getMixPoster(stats, t),
+    getMixPoster(stats, t, year),
     getPausesPoster(stats, t),
     getBooksPoster(stats, t, isEnglish),
     getDotsPoster(
@@ -226,5 +235,5 @@ export function getPosters(stats: Stats, today: number, t: TFunction, language: 
       stats.texts.sentences.map(({ stage }) => stage),
       t,
     ),
-  ].filter((poster): poster is Poster => poster !== undefined)
+  ].filter((poster): poster is SharePoster => poster !== undefined)
 }

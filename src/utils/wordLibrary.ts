@@ -1,4 +1,4 @@
-import { getForms } from '@/pages/Articles/meanings'
+import { getForms } from '@/resources/wordForms'
 import type { Word } from '@/typings'
 import { fetchJson } from '@/utils/wordListFetcher'
 

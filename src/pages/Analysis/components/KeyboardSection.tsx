@@ -199,7 +199,7 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
       // The picture is about the mistakes.
       share={mode === 'missRate' ? 'key' : undefined}
       title={title}
-      note={`${note}${textsNote}`}
+      note={`${note}${textsNote}${stats.hasDictation ? t('analysis.keys.noDictation') : ''}`}
       actions={
         <Switch
           label={t('analysis.keys.mode')}

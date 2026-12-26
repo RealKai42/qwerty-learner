@@ -295,7 +295,8 @@
       "rare": "Not typed often enough yet",
       "withTexts": " Words typed from sight in sentences and texts count too.",
       "textsSince": " Words typed from sight in sentences and texts count too, except those from before this was recorded.",
-      "textsLater": " Only from the word practice so far. Sentences and texts count from the next practice on."
+      "textsLater": " Only from the word practice so far. Sentences and texts count from the next practice on.",
+      "noDictation": " Words from dictation since December 24, 2026 are left out, because a mistake there can be the spelling or the finger."
     },
     "mixUps": {
       "title": "Keys you mix up",
@@ -434,6 +435,34 @@
       }
     }
   },
+  "yearReview": {
+    "title": "{{year}} in review",
+    "yours": "Your {{year}} in review",
+    "until": "From the practice in this browser. Here until January 15",
+    "open": "Have a look",
+    "basis": "From the practice in this browser",
+    "position": "Picture {{index}} of {{total}}",
+    "previous": "Back",
+    "next": "Next",
+    "support": "Qwerty Learner is free and open source. ",
+    "supportLink": "Support us",
+    "fileName": "Year in review {{name}}",
+    "pictures": {
+      "topic": "{{year}} · {{name}}",
+      "days": "With practice in {{year}}",
+      "hours": "{{share}} of my letters in {{year}} are from these hours",
+      "speed": "Faster at typing words in {{year}}",
+      "mix": "{{total}} times in {{year}}"
+    },
+    "summary": {
+      "name": "Summary",
+      "topic": "My year in review",
+      "note": "A square is a day, brighter with more practice",
+      "articles_one": "text",
+      "articles_other": "texts",
+      "most": "Most practiced"
+    }
+  },
   "word": {
     "word": "Word",
     "translation": "Translation",
@@ -530,6 +559,8 @@
     "startAgain": "Practice again",
     "finished": "Finished",
     "words": "Words: {{words}}, chapters: {{chapters}}",
+    "practicedWords": "You have practiced {{done}} of these words, {{rest}} are left",
+    "allPracticed": "You have practiced all of these words",
     "firstWords": "First words: ",
     "next": {
       "volume": "Next: {{name}}",
@@ -1033,7 +1064,8 @@
     "errorBook": "Mistakes",
     "wordBook": "Saved",
     "statistics": "Stats",
-    "wordList": "List"
+    "wordList": "List",
+    "yearReview": "Year"
   },
   "sentence": {
     "switch": {
@@ -1193,6 +1225,8 @@
     "goOn": "Go on",
     "own": "Pasted",
     "showAll": "Show all {{total}}",
+    "picks": "Articles with words you have practiced",
+    "practicedWords": "{{total}} practiced words: {{words}}",
     "library": "Library",
     "kind": "Kind",
     "kinds": {
@@ -1204,7 +1238,8 @@
       "speech": "Speeches",
       "tech": "Tech",
       "story": "Stories",
-      "nonfiction": "Nonfiction"
+      "nonfiction": "Nonfiction",
+      "science": "Popular science"
     },
     "levels": {
       "1": "Easy",

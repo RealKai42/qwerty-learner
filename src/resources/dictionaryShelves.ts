@@ -129,6 +129,62 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['bnu-2024-liu1', '六上'],
             ],
           },
+          {
+            name: '冀教版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['jijiao-2024-liu1'],
+            volumes: [
+              ['jijiao-2024-san1', '三上'],
+              ['jijiao-2024-san2', '三下'],
+              ['jijiao-2024-si1', '四上'],
+              ['jijiao-2024-si2', '四下'],
+              ['jijiao-2024-wu1', '五上'],
+              ['jijiao-2024-liu1', '六上'],
+            ],
+          },
+          {
+            name: '湘少版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['xiangshao-2024-liu1'],
+            volumes: [
+              ['xiangshao-2024-san1', '三上'],
+              ['xiangshao-2024-san2', '三下'],
+              ['xiangshao-2024-si1', '四上'],
+              ['xiangshao-2024-si2', '四下'],
+              ['xiangshao-2024-wu1', '五上'],
+              ['xiangshao-2024-liu1', '六上'],
+            ],
+          },
+          {
+            name: '闽教版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['minjiao-2024-liu1'],
+            volumes: [
+              ['minjiao-2024-san1', '三上'],
+              ['minjiao-2024-san2', '三下'],
+              ['minjiao-2024-si1', '四上'],
+              ['minjiao-2024-si2', '四下'],
+              ['minjiao-2024-wu1', '五上'],
+              ['minjiao-2024-liu1', '六上'],
+            ],
+          },
+          {
+            name: '人教精通版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['jingtong-2024-liu1'],
+            volumes: [
+              ['jingtong-2024-san1', '三上'],
+              ['jingtong-2024-san2', '三下'],
+              ['jingtong-2024-si1', '四上'],
+              ['jingtong-2024-si2', '四下'],
+              ['jingtong-2024-wu1', '五上'],
+              ['jingtong-2024-liu1', '六上'],
+            ],
+          },
           { name: '译林版 旧版', volumes: [['Yilin4_2', '四下']] },
           {
             name: '人教版 旧版',
@@ -299,6 +355,14 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['bnu-2024-jiu1', '九上'],
             ],
           },
+          {
+            name: '沪外教版 新教材',
+            next: 'volume',
+            volumes: [
+              ['huwai-2024-qi1', '七上'],
+              ['huwai-2024-qi2', '七下'],
+            ],
+          },
           { name: '上海 新教材', volumes: [['shanghai-6-2word', '六下']] },
           {
             name: '人教版 旧版',
@@ -351,6 +415,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'gaokaozhentihexin',
           'gaokao-yuedu-gaopin',
           'senior-phrases',
+          'writing-topic-words',
           {
             name: '人教版 新教材',
             next: 'volume',
@@ -367,12 +432,14 @@ export const dictionaryTabs: DictionaryTab[] = [
           {
             name: '译林版 新教材',
             next: 'volume',
-            gapsBefore: ['yilin-xuanbi2'],
             volumes: [
               ['Yilin1', '必修 1'],
               ['Yilin2', '必修 2'],
               ['Yilin3', '必修 3'],
+              ['yilin-xuanbi1', '选必 1'],
               ['yilin-xuanbi2', '选必 2'],
+              ['yilin-xuanbi3', '选必 3'],
+              ['yilin-xuanbi4', '选必 4'],
             ],
           },
           {
@@ -384,6 +451,8 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['fltrp-2019-bixiu3', '必修 3'],
               ['fltrp-2019-xuanbi1', '选必 1'],
               ['fltrp-2019-xuanbi2', '选必 2'],
+              ['fltrp-2019-xuanbi3', '选必 3'],
+              ['fltrp-2019-xuanbi4', '选必 4'],
             ],
           },
           {
@@ -396,6 +465,18 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['bnu-2019-xuanbi1', '选必 1'],
               ['bnu-2019-xuanbi2', '选必 2'],
               ['bnu-2019-xuanbi3', '选必 3'],
+            ],
+          },
+          {
+            name: '上教版 新教材',
+            next: 'volume',
+            volumes: [
+              ['shangjiao-2020-bixiu1', '必修 1'],
+              ['shangjiao-2020-bixiu2', '必修 2'],
+              ['shangjiao-2020-bixiu3', '必修 3'],
+              ['shangjiao-2020-xuanbi1', '选必 1'],
+              ['shangjiao-2020-xuanbi2', '选必 2'],
+              ['shangjiao-2020-xuanbi3', '选必 3'],
             ],
           },
           {
@@ -448,9 +529,11 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: [
           'cet4',
           'cet4-outline',
+          'cet4-common',
           'cet4-word-families',
           'cet6',
           'cet6-outline',
+          'cet6-common',
           'cet6-high-freq',
           'xinghuoqiaoji_4',
           'xinghuoqiaoji_6',
@@ -466,6 +549,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'kaoyan_2024',
           'kaoyan',
           'kaoyan-outline',
+          'kaoyan-common',
           'kaoyan-exam-words',
           'kaoyan-phrases',
           'kaoyan-rare-senses',
@@ -784,8 +868,21 @@ export const dictionaryTabs: DictionaryTab[] = [
       },
       {
         name: 'KET · PET · FCE',
-        accepts: hasTag('KET', 'PET', 'FCE'),
-        items: ['ket', 'pet-2024', 'fce-words', 'Common-Phrases-FCE-Unofficial'],
+        accepts: hasTag('KET', 'PET', 'FCE', 'CEFR'),
+        items: [
+          'ket',
+          'pet-2024',
+          'fce-words',
+          'Common-Phrases-FCE-Unofficial',
+          {
+            name: 'CEFR 词汇',
+            next: 'level',
+            volumes: [
+              ['cefr-c1', 'C1'],
+              ['cefr-c2', 'C2'],
+            ],
+          },
+        ],
       },
       {
         name: '商务 · 托业',

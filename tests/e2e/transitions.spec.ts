@@ -164,7 +164,7 @@ test('the articles fade in once, when they come, and not again from the list to 
   await expect(link(page, '/articles').locator('> span[aria-hidden]')).toHaveCount(1)
   const pages = async () => (await takeCalls(page)).filter(({ part }) => part === 'page').map(({ path }) => path)
   await expect.poll(pages).toEqual(['/articles'])
-  await page.locator('[data-id="fox"]').getByRole('button').click()
+  await page.locator('[data-row-id="other/fox"]').getByRole('button').click()
   await expect(page.locator('[data-testid="sentence"][aria-current]')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(pasteEntry(page)).toBeVisible()

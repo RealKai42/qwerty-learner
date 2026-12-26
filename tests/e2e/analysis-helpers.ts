@@ -9,6 +9,7 @@ export type WordRecord = {
   timing?: number[]
   dict?: string
   chapter?: number | null
+  dictation?: string
 }
 export type ChapterRecord = {
   daysAgo: number
@@ -38,8 +39,9 @@ export async function openWithRecords(page: Page, words: WordRecord[], chapters:
         const open = indexedDB.open('RecordDB')
         open.onsuccess = () => {
           const transaction = open.result.transaction(['wordRecords', 'chapterRecords'], 'readwrite')
-          words.forEach(({ word, daysAgo, hour = 20, wrongCount = 0, mistakes = {}, timing, dict = 'cet4', chapter = 0 }) =>
+          words.forEach(({ word, daysAgo, hour = 20, wrongCount = 0, mistakes = {}, timing, dict = 'cet4', chapter = 0, ...more }) =>
             transaction.objectStore('wordRecords').add({
+              ...more,
               word,
               dict,
               chapter,
