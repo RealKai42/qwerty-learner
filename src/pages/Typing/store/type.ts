@@ -69,4 +69,6 @@ export type TypingState = {
   isWordOnShow: boolean
   /** The chapter goes on after a refresh, and the results from before it are not known. */
   isMissingStats: boolean
+  /** Some of the words were typed on the screen of a phone. */
+  isPhone: boolean
 }

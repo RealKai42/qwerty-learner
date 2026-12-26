@@ -1,0 +1,186 @@
+import { Fingers } from './Fingers'
+import type { Press } from './Fingers'
+import type { WordTyping } from './WordTyping'
+import style from './index.module.css'
+import type { KeyboardLayout } from './keyboard'
+import { ROWS } from './keyboard'
+import { useStableCallback } from '@/hooks/useStableCallback'
+import { forwardRef, memo, useEffect, useImperativeHandle, useLayoutEffect, useRef } from 'react'
+import { useTranslation } from 'react-i18next'
+
+const LETTERS = ROWS.join('').split('')
+/** How long a key stays pressed after a very short tap, so that it is seen, in milliseconds. */
+const RELEASE_TIME = 45
+/** How long a wrong key is red. */
+const WRONG_TIME = 260
+/** A click this soon after a touch comes from the touch. Without one, a screen reader pressed the key. */
+const CLICK_TIME = 700
+
+export type KeyboardRef = {
+  /** Marks a key as wrong for a moment. */
+  showWrong: (letter: string) => void
+}
+
+type KeyboardProps = {
+  layout: KeyboardLayout
+  getWord: () => WordTyping
+  onPress: (press: Press, now: number) => void
+  /** A finger is down, whatever it is on. */
+  onTouch: () => void
+  /** A finger is up. From then on, a phone allows sound. */
+  onRelease: () => void
+}
+
+/**
+ * The letters as keys on the screen. What a finger does to a key goes straight to its element, because a render for every
+ * touch would come between the finger and the letter.
+ */
+const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPress, onTouch, onRelease }, ref) => {
+  const { t } = useTranslation()
+  const areaRef = useRef<HTMLElement>(null)
+  const padRef = useRef<HTMLDivElement>(null)
+  const layoutRef = useRef(layout)
+  layoutRef.current = layout
+  const lastTouchRef = useRef(-Infinity)
+
+  const handlers = {
+    getWord: useStableCallback(getWord),
+    onPress: useStableCallback(onPress),
+    onTouch: useStableCallback(onTouch),
+    onRelease: useStableCallback(onRelease),
+  }
+  const handlersRef = useRef(handlers)
+
+  const getKey = (letter: string) => padRef.current?.children[LETTERS.indexOf(letter)]
+
+  useImperativeHandle(ref, () => {
+    let timer = 0
+    return {
+      showWrong(letter) {
+        const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
+        clear()
+        window.clearTimeout(timer)
+        getKey(letter)?.classList.add(style.wrongKey)
+        timer = window.setTimeout(clear, WRONG_TIME)
+      },
+    }
+  }, [])
+
+  useLayoutEffect(() => {
+    const area = areaRef.current
+    const pad = padRef.current
+    if (!area || !pad) return
+    const { getWord, onPress, onTouch, onRelease } = handlersRef.current
+
+    const shownKeys = new Map<number, string>()
+    const release = (letter: string) => {
+      if (!Array.from(shownKeys.values()).includes(letter)) getKey(letter)?.classList.remove(style.pressedKey)
+    }
+    const fingers = new Fingers({
+      getWord,
+      getLayout: () => layoutRef.current,
+      onLetter: onPress,
+      onKey(id, letter) {
+        const before = shownKeys.get(id)
+        if (before === letter) return
+        if (before) {
+          shownKeys.delete(id)
+          if (letter) release(before)
+          else window.setTimeout(() => release(before), RELEASE_TIME)
+        }
+        if (!letter) return
+        shownKeys.set(id, letter)
+        getKey(letter)?.classList.add(style.pressedKey)
+      },
+    })
+
+    const toPlace = ({ clientX, clientY }: { clientX: number; clientY: number }): [number, number] => {
+      const { left, top } = pad.getBoundingClientRect()
+      return [clientX - left, clientY - top]
+    }
+    const listen = (type: string, handler: (event: TouchEvent) => void) => {
+      const listener = (event: Event) => {
+        // The page neither scrolls nor zooms under the thumbs.
+        if (event.cancelable) event.preventDefault()
+        handler(event as TouchEvent)
+      }
+      area.addEventListener(type, listener, { passive: false })
+      return () => area.removeEventListener(type, listener)
+    }
+    const stopListening = [
+      listen('touchstart', ({ changedTouches, timeStamp }) => {
+        lastTouchRef.current = performance.now()
+        onTouch()
+        for (const touch of Array.from(changedTouches)) fingers.down(touch.identifier, ...toPlace(touch), timeStamp)
+      }),
+      listen('touchmove', ({ changedTouches }) => {
+        for (const touch of Array.from(changedTouches)) fingers.move(touch.identifier, ...toPlace(touch))
+      }),
+      listen('touchend', ({ changedTouches, timeStamp }) => {
+        for (const touch of Array.from(changedTouches)) fingers.up(touch.identifier, timeStamp)
+        onRelease()
+      }),
+      listen('touchcancel', ({ changedTouches }) => {
+        for (const touch of Array.from(changedTouches)) fingers.cancel(touch.identifier)
+      }),
+    ]
+    // The phone rings, or the user goes to another app. The finger never comes up here.
+    const onHide = () => {
+      if (!document.hidden) return
+      for (const id of Array.from(shownKeys.keys())) fingers.cancel(id)
+      fingers.clear()
+    }
+    document.addEventListener('visibilitychange', onHide)
+    return () => {
+      stopListening.forEach((stop) => stop())
+      document.removeEventListener('visibilitychange', onHide)
+    }
+  }, [])
+
+  // A keyboard that is connected to the phone, or the one of a computer that shows the page for phones.
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return
+      const isInControl = (event.target as HTMLElement | null)?.closest?.('input, textarea, [role=dialog]')
+      if (isInControl || !/^[a-z]$/i.test(event.key)) return
+      const letter = event.key.toLowerCase()
+      handlersRef.current.onTouch()
+      handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, event.timeStamp)
+      handlersRef.current.onRelease()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [])
+
+  const { unit, rowHeight, keys } = layout
+  return (
+    <section ref={areaRef} aria-label={t('phone.keyboard')} className={style.keyboard}>
+      <div ref={padRef} className="relative" style={{ height: rowHeight * ROWS.length }}>
+        {LETTERS.map((letter) => (
+          <div
+            key={letter}
+            role="button"
+            aria-label={letter}
+            className={style.key}
+            style={{ left: keys[letter].x - unit / 2, top: keys[letter].y - rowHeight / 2, width: unit, height: rowHeight }}
+            onClick={({ timeStamp }) => {
+              if (performance.now() - lastTouchRef.current < CLICK_TIME) return
+              handlersRef.current.onTouch()
+              handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, timeStamp)
+              handlersRef.current.onRelease()
+            }}
+          >
+            <span className={style.cap}>{letter}</span>
+            <span className={style.bubble} aria-hidden="true">
+              {letter}
+            </span>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+})
+
+Keyboard.displayName = 'Keyboard'
+
+export default memo(Keyboard)

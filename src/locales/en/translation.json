@@ -1500,5 +1500,33 @@
     "left": "{{right}} right, {{total}} to go",
     "skipped": "skipped",
     "peeked": "No mistakes. Answers looked up: {{total}}"
+  },
+  "phone": {
+    "keyboard": "Keyboard",
+    "menu": "Menu",
+    "listenAgain": "Listen again",
+    "words": "Words",
+    "typeRevealed": "Copy it once, then go on",
+    "recallTip": "Can't remember? Hold the line to look",
+    "copyTip": "Copy the word. After a slip, just type on",
+    "resumed": "Going on from word {{number}}",
+    "prevWord": "Previous word",
+    "nextWord": "Next word",
+    "place": "{{number}} of {{total}}",
+    "otherDictionary": "Choose another dictionary",
+    "review": "Review",
+    "dictionaries": "Dictionaries",
+    "allSettings": "All settings",
+    "muteTip": "No sound? Check the mute switch of your phone",
+    "turn": "Turn your phone upright to go on",
+    "turnDetail": "Your place is kept",
+    "needsComputer": "This dictionary needs a computer",
+    "needsComputerDetail": "The keys on a phone only have the 26 Latin letters.",
+    "homeScreen": {
+      "title": "Add this site to your home screen to keep your records",
+      "detail": "Safari may remove the records of a site that you have not opened for a while. Tap the share button, choose “Add to Home Screen”, and open it from there. Its records start from zero, so save a backup first and import it there.",
+      "save": "Save a backup",
+      "close": "Got it"
+    }
   }
 }

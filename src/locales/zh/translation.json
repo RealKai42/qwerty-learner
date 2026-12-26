@@ -1500,5 +1500,33 @@
     "left": "对了 {{right}} 个，还有 {{total}} 个",
     "skipped": "跳过了",
     "peeked": "没有打错，有 {{total}} 个看过答案"
+  },
+  "phone": {
+    "keyboard": "键盘",
+    "menu": "菜单",
+    "listenAgain": "再听一遍",
+    "words": "单词数",
+    "typeRevealed": "看着打一遍，再往下走",
+    "recallTip": "想不起来，按住横线看一眼",
+    "copyTip": "看着单词打，按偏了接着打就行",
+    "resumed": "接着上次，从第 {{number}} 个词开始",
+    "prevWord": "上一个词",
+    "nextWord": "下一个词",
+    "place": "第 {{number}} 个，共 {{total}} 个",
+    "otherDictionary": "换一本词典",
+    "review": "今日复习",
+    "dictionaries": "词典",
+    "allSettings": "全部设置",
+    "muteTip": "听不到声音时，先看看手机的静音开关",
+    "turn": "把手机竖过来接着打",
+    "turnDetail": "进度还在",
+    "needsComputer": "这本词典要用电脑打",
+    "needsComputerDetail": "手机上的键盘只有 26 个字母，打不出这种文字。",
+    "homeScreen": {
+      "title": "把网站加到主屏幕，记录不会被清掉",
+      "detail": "太久没打开，Safari 可能会清掉记录。点浏览器的分享按钮，选「添加到主屏幕」，以后从那里打开就不会。那里的记录要另外算起，想带过去就先存一份备份，再到那里导入。",
+      "save": "先存备份",
+      "close": "知道了"
+    }
   }
 }

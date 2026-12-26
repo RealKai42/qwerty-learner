@@ -232,7 +232,8 @@ class WordCollector {
     dayStats.letters += word.length
     stats.hours[getWeekday(day)][time.getHours()] += word.length
     // The times and mistakes belong to the letters that were typed, so to the spelling in the record.
-    addKeys(stats, record, isPrivateDict(dict))
+    // Two thumbs on glass say nothing about ten fingers on a keyboard.
+    if (!record.isPhone) addKeys(stats, record, isPrivateDict(dict))
     if (record.dictation) stats.hasDictation = true
     // A skipped word has fewer times than letters.
     const letterCount = record.word.toLowerCase().length

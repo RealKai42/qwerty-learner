@@ -30,6 +30,7 @@ export const initialState: TypingState = {
   isSavingRecord: false,
   isWordOnShow: false,
   isMissingStats: false,
+  isPhone: false,
 }
 
 let lastPracticeId = 0
@@ -86,7 +87,8 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SET_IS_TYPING; payload: boolean; key?: string }
   | { type: TypingStateActionType.TOGGLE_IS_TYPING }
   | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes; wrongLetter?: number } }
-  | { type: TypingStateActionType.REPORT_CORRECT_WORD }
+  /** The phone reports the letters of a word at once, with their `count`. */
+  | { type: TypingStateActionType.REPORT_CORRECT_WORD; count?: number; isPhone?: boolean }
   | { type: TypingStateActionType.REPORT_PEEKED_WORD }
   | { type: TypingStateActionType.NEXT_WORD }
   | { type: TypingStateActionType.LOOP_CURRENT_WORD }
@@ -160,10 +162,12 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       state.startKey = undefined
       break
     case TypingStateActionType.REPORT_CORRECT_WORD: {
-      state.chapterData.correctCount += 1
+      const { count = 1, isPhone } = action
+      if (isPhone) state.isPhone = true
+      state.chapterData.correctCount += count
 
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
-      wordLog.correctCount += 1
+      wordLog.correctCount += count
       break
     }
     case TypingStateActionType.REPORT_PEEKED_WORD: {
