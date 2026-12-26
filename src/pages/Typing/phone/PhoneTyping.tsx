@@ -44,7 +44,7 @@ export default function PhoneTyping({ isLoading, hasFailed, onRetry, allKnownCou
   ) : null
 
   return (
-    <PhoneFrame isUpright={!isFinished && !notice}>
+    <PhoneFrame hasKeys={!isFinished && !notice}>
       <SaveFailureNotice />
       {notice ? (
         <>

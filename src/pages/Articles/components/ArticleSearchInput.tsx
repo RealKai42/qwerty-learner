@@ -55,7 +55,7 @@ export default function ArticleSearchInput({ query, onSearch, onOpenFirst }: Art
         role="searchbox"
         aria-label={t('article.search.label')}
         placeholder={t('article.search.placeholder')}
-        className="min-w-0 flex-1 border-0 bg-transparent p-0 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-0 phone:text-base phone:placeholder:text-gray-500 dark:text-gray-100 dark:placeholder:text-gray-500"
+        className="min-w-0 flex-1 border-0 bg-transparent p-0 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-0 phone:text-[17px] phone:placeholder:text-gray-500 dark:text-gray-100 dark:placeholder:text-gray-500"
         value={value}
         maxLength={50}
         autoComplete="off"
@@ -78,7 +78,7 @@ export default function ArticleSearchInput({ query, onSearch, onOpenFirst }: Art
             clear()
             event.currentTarget.parentElement?.querySelector('input')?.focus()
           }}
-          className="-mr-1 shrink-0 rounded px-1 text-base leading-5 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:-mr-3 phone:h-11 phone:w-11 phone:text-xl dark:hover:bg-gray-800 dark:hover:text-gray-100"
+          className="-mr-1 shrink-0 rounded px-1 text-base leading-5 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:-mr-3 phone:h-11 phone:w-11 phone:text-[22px] dark:hover:bg-gray-800 dark:hover:text-gray-100"
         >
           ×
         </button>

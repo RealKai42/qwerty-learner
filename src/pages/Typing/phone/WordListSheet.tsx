@@ -9,7 +9,7 @@ import { useTranslation } from 'react-i18next'
 export default function WordListSheet({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
   const { t } = useTranslation()
   return (
-    <Sheet isOpen={isOpen} onClose={onClose} title={t('header.wordList')}>
+    <Sheet isOpen={isOpen} onClose={onClose} title={t('sidebar.wordList')}>
       <Words />
     </Sheet>
   )
@@ -23,7 +23,7 @@ function Words() {
   useLoadPastRecords(words, practiceId)
 
   return (
-    <div className="-mx-5 flex h-[70dvh] flex-col pt-2 [&_li>div:last-child_button]:!h-11 [&_li>div:last-child_button]:!w-11">
+    <div className="-mx-gutter flex h-[70dvh] flex-col pt-2 [&_li>div:last-child_button]:!h-11 [&_li>div:last-child_button]:!w-11">
       <List skippedCount={0} emptyText={t('wordList.loading')} focusRef={focusRef} isNarrow />
     </div>
   )

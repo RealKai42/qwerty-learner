@@ -1,5 +1,4 @@
 import SaveFailed from '../../Sentence/components/SaveFailed'
-import TotalsRow from '../../Sentence/components/TotalsRow'
 import VoiceNotice from '../../Sentence/components/VoiceNotice'
 import PhoneDots from '../../Sentence/phone/PhoneDots'
 import type { DotState } from '../../Sentence/phone/PhoneDots'
@@ -75,7 +74,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
   }
 
   return (
-    <PhoneFrame isUpright={isTyping}>
+    <PhoneFrame hasKeys={isTyping}>
       {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
       <header className="shrink-0">
         <PracticeHeader
@@ -86,12 +85,6 @@ export default function PhoneArticlePage({ id }: { id: string }) {
             settle()
             leave()
           }}
-          hasKeys={isTyping}
-          action={
-            isTyping &&
-            !page.isExercise &&
-            mode && <HintButton hints={page.hints} value={mode} onChange={page.setMode} beforeOpen={settle} />
-          }
           onMenu={() => open('menu')}
         />
         {article && round && (
@@ -137,7 +130,17 @@ export default function PhoneArticlePage({ id }: { id: string }) {
           onExercise={page.startExercise}
         />
       ) : (
-        <Practice {...practice} key={practice.key} later={later} notice={page.notice} onListen={page.listen} />
+        <Practice
+          {...practice}
+          key={practice.key}
+          later={later}
+          action={
+            !page.isExercise &&
+            mode && <HintButton hints={page.hints} value={mode} mode={mode} onChange={page.setMode} beforeOpen={settle} />
+          }
+          notice={page.notice}
+          onListen={page.listen}
+        />
       )}
     </PhoneFrame>
   )
@@ -145,14 +148,14 @@ export default function PhoneArticlePage({ id }: { id: string }) {
 
 type PracticeProps = ArticlePracticeProps & {
   later: AfterPaint
-} & Pick<ComponentProps<typeof PhoneTextPractice>, 'notice' | 'onListen'>
+} & Pick<ComponentProps<typeof PhoneTextPractice>, 'action' | 'notice' | 'onListen'>
 
-function Practice({ later, notice, onListen, ...props }: PracticeProps) {
+function Practice({ later, action, notice, onListen, ...props }: PracticeProps) {
   const { article, indexes, mode, results, label, readAloud } = props
   const { t, i18n } = useTranslation()
   const { isTranslationShown } = useAtomValue(articleConfigAtom)
   const practice = useArticlePractice(props, (lines, _, events) => new PhoneTyper(lines, events, (work) => later.add(work)))
-  const { typer, current, step, goOn, part, partIndexes, partResults, getPartEnd } = practice
+  const { typer, current, step, goOn, partIndexes, getPartEnd } = practice
   const { lines, starts, library } = article
   const isWhole = label === undefined
 
@@ -171,7 +174,7 @@ function Practice({ later, notice, onListen, ...props }: PracticeProps) {
         isWhole &&
         heading && (
           <>
-            <h1 translate="no" className="break-words text-base font-semibold leading-snug text-gray-900 dark:text-gray-100">
+            <h1 translate="no" className="break-words text-[17px] font-semibold leading-snug text-gray-900 dark:text-gray-100">
               {heading}
             </h1>
             {library && <p className="text-[13px] text-gray-500 dark:text-gray-400">{getByline(library, i18n.language === 'en')}</p>}
@@ -208,9 +211,8 @@ function Practice({ later, notice, onListen, ...props }: PracticeProps) {
         }
       }}
       dots={<PhoneDots parts={[dots]} typer={typer} />}
-      label={label ?? (part ? t('article.partOf', part) : t(`sentence.parts.single.${mode}`))}
+      action={action}
       notice={notice}
-      totals={<TotalsRow results={partResults} typer={typer} getKey={(line) => `${lines[indexes[line]].id}`} hasKeyCount={false} />}
       readAloud={readAloud}
       onListen={onListen}
       onBack={current > 0 ? () => step(-1) : undefined}

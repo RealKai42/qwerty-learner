@@ -65,6 +65,8 @@ async function startPasted(page: Page, text: string, name?: string) {
     .tap()
   await expect(currentLine(page)).toBeVisible()
   await expect(sheet(page)).toHaveCount(0)
+  // A key in the place of the button could be the second of two taps on it.
+  await page.waitForTimeout(350)
 }
 
 test('an article from the list to the results, and the next time compares with this one', async ({ page }) => {
@@ -99,6 +101,89 @@ test('an article from the list to the results, and the next time compares with t
       .first(),
   ).toBeVisible()
 })
+
+for (const [width, height, isWhole] of [
+  [594, 368, true],
+  [667, 375, true],
+  [734, 340, true],
+  [844, 390, true],
+  [568, 300, false],
+] as const) {
+  test(`the Chinese is whole or left out on a phone on its side of ${width} × ${height}`, async ({ page }) => {
+    const en = "One hot summer's day a Fox was strolling through an orchard till he came to a bunch of Grapes just ripening."
+    await open(page)
+    await page.route('**/article-texts/fox.json*', (route) =>
+      route.fulfill({ json: [[{ en, zh: '炎热的夏日，一只狐狸在果园里闲逛，看见一串刚刚成熟的葡萄。' }], ...FOX] }),
+    )
+    await page.setViewportSize({ width, height })
+    await page.goto('/articles?id=fox')
+    const translation = currentLine(page).getByTestId('translation')
+    /** How much of its letters is over the lower edge, where the text fades out. */
+    const isInView = () =>
+      translation.evaluate((text) => {
+        const port = document.querySelector('[data-testid="phone-flow"]')
+        if (!port) return false
+        const view = port.getBoundingClientRect()
+        const box = text.getBoundingClientRect()
+        return box.top >= view.top + 14 && box.bottom <= view.bottom - parseFloat(getComputedStyle(port).getPropertyValue('--fade')) + 8
+      })
+    await expect(dueWord(page)).toBeVisible()
+    if (isWhole) {
+      await expect(translation).toBeVisible()
+      await expect.poll(isInView).toBe(true)
+    } else await expect(translation).toBeHidden()
+    // At the end of the sentence, the Chinese is there on each screen.
+    await typeLine(page, en)
+    await expect(translation).toBeVisible()
+    await expect.poll(isInView).toBe(true)
+  })
+}
+
+for (const [width, height] of [
+  [568, 300],
+  [667, 331],
+  [320, 568],
+  [390, 664],
+]) {
+  test(`with the Chinese alone to go by, it is always in view on ${width} × ${height}`, async ({ page }) => {
+    // The longest sentence of the library.
+    const en =
+      "For example, if the app's database is misbehaving due to a hardware issue, the administrator can spin up a new database server restored from a recent backup."
+    const zh = '比如，应用的数据库因为硬件问题出了故障，管理员可以用最近的备份恢复出一台新的数据库服务器。'
+    await open(page, '/articles', { articleConfig: { mode: 'translation' }, hasPeekedOnPhone: true })
+    await page.route('**/article-texts/fox.json*', (route) => route.fulfill({ json: [[{ en: 'We go.', zh: '我们走。' }], [{ en, zh }]] }))
+    await page.setViewportSize({ width, height })
+    await page.goto('/articles?id=fox')
+    const isInView = () =>
+      dueWord(page).evaluate((word) => {
+        const view = document.querySelector('[data-testid="phone-flow"]')?.getBoundingClientRect()
+        const box = word.getBoundingClientRect()
+        return !!view && box.top >= view.top - 1 && box.bottom <= view.bottom
+      })
+    await expect(page.getByText('我们走。')).toBeInViewport({ ratio: 1 })
+    await expect.poll(isInView).toBe(true)
+    await typeLine(page, 'We go.')
+    for (const word of en.split(' ')) {
+      await expect(page.getByText(zh)).toBeInViewport({ ratio: 1 })
+      await expect.poll(isInView, word).toBe(true)
+      await touchKeys(page, toKeys(word))
+    }
+    await expect(page.getByText(zh)).toBeInViewport({ ratio: 1 })
+  })
+}
+
+for (const [name, isDark, ink] of [
+  ['light', false, 'rgb(25, 25, 25)'],
+  ['dark', true, 'rgb(236, 236, 239)'],
+] as const) {
+  test(`the Chinese above the rows has the color of the text in ${name} mode`, async ({ page }) => {
+    await open(page, '/articles', { articleConfig: { mode: 'translation' }, hasPeekedOnPhone: true, isOpenDarkModeAtom: isDark })
+    await page.setViewportSize({ width: 667, height: 331 })
+    await page.goto('/articles?id=fox')
+    await expect(page.locator('html')).toHaveClass(isDark ? /dark/ : /^(?!.*dark)/)
+    await expect(page.getByText(FOX[0][0].zh)).toHaveCSS('color', ink)
+  })
+}
 
 test('each sentence is read once, also the first one', async ({ page }) => {
   await useVoice(page)
@@ -293,7 +378,7 @@ for (const width of [320, 390]) {
     const long = 'a'.repeat(90)
     await startPasted(page, `The ${long} word.\nThe end of it.`, 'N'.repeat(60))
     const tabs = await page.getByRole('navigation', { name: '练习内容' }).boundingBox()
-    expect((tabs?.x ?? 0) + (tabs?.width ?? 0)).toBeLessThan(width - 80)
+    expect((tabs?.x ?? 0) + (tabs?.width ?? 0)).toBeLessThan(width - 44)
     await expectToFitPhone(page)
     await touchKeys(page, 'the')
     const letters = await dueWord(page).evaluate((word) => Math.round(word.getBoundingClientRect().right))

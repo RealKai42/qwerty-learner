@@ -56,7 +56,7 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
       aria-label={t(isPhone ? 'analysis.calendar.labelOnPhone' : 'analysis.calendar.label')}
       tabIndex={0}
       onKeyDown={onKeyDown}
-      className="rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-4 phone:-mx-4 phone:overflow-x-auto phone:px-4 phone:[scrollbar-width:none] dark:focus-visible:ring-offset-gray-900"
+      className="rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-4 phone:-mx-column phone:overflow-x-auto phone:px-column phone:[scrollbar-width:none] dark:focus-visible:ring-offset-gray-900"
       style={{ height: TOP + 7 * cell }}
     >
       <svg width={isPhone ? columns * cell : width} height={TOP + 7 * cell} className="block overflow-visible">

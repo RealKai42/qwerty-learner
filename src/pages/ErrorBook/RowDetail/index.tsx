@@ -5,10 +5,11 @@ import type { groupedWordRecords } from '../type'
 import RowPagination from './RowPagination'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { SheetBody, SheetHeader } from '@/components/phone/Sheet'
+import SheetFrame from '@/components/phone/SheetFrame'
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
-import { useCloseOnBack } from '@/hooks/useCloseOnBack'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -28,17 +29,32 @@ export default function RowDetail({ currentRowDetail, allRecords }: RowDetailPro
   const { t } = useTranslation()
   const setCurrentRowDetail = useSetAtom(currentRowDetailAtom)
   const openerRef = useRef<Element | null>(null)
-  useCloseOnBack(useIsPhone() && currentRowDetail !== null, () => setCurrentRowDetail(null))
+  const isPhone = useIsPhone()
+  const close = () => setCurrentRowDetail(null)
   // The content stays while the dialog fades out.
   const shownRef = useRef(currentRowDetail)
   if (currentRowDetail) shownRef.current = currentRowDetail
   const shown = shownRef.current
 
+  if (isPhone)
+    return (
+      <SheetFrame isOpen={!!currentRowDetail} onClose={close}>
+        {shown && (
+          <>
+            <SheetHeader title={shown.word} titleClassName="select-text py-1.5 font-mono text-[26px] leading-8" onClose={close} />
+            <SheetBody>
+              <Details currentRowDetail={shown} allRecords={allRecords} />
+            </SheetBody>
+          </>
+        )}
+      </SheetFrame>
+    )
+
   return (
-    <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && setCurrentRowDetail(null)}>
+    <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && close()}>
       <DialogContent
         aria-describedby={undefined}
-        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12 phone:px-5"
+        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12"
         onOpenAutoFocus={() => (openerRef.current = document.activeElement)}
         onCloseAutoFocus={(event) => {
           event.preventDefault()
@@ -89,12 +105,15 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
   }, [currentRowDetail])
   const practiceCount = practice?.key === currentRowDetail ? practice.count : undefined
 
+  const isPhone = useIsPhone()
   useActionHotkey('pronounce', () => wordPronunciationIconRef.current?.play(), undefined, true)
 
   return (
     <>
-      <p className="max-w-full break-words text-center font-mono text-4xl text-gray-900 dark:text-gray-100">{currentRowDetail.word}</p>
-      <div className="mt-2 flex min-h-[2rem] items-center gap-1.5">
+      {!isPhone && (
+        <p className="max-w-full break-words text-center font-mono text-4xl text-gray-900 dark:text-gray-100">{currentRowDetail.word}</p>
+      )}
+      <div className="mt-2 flex min-h-[2rem] items-center gap-1.5 phone:mt-0">
         {word ? (
           <>
             <Phonetic word={word} />
@@ -111,13 +130,17 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
           <LoadingWordUI isLoading={isLoading} hasError={hasError} />
         )}
       </div>
-      {word && <p className="mt-2 text-center text-gray-700 dark:text-gray-200">{word.trans.join('；')}</p>}
-      <dl className="mt-8 grid w-full grid-cols-3 border-t border-gray-200 pt-5 dark:border-gray-700">
+      {word && (
+        <p className="mt-2 text-center text-gray-700 phone:mt-1 phone:select-text phone:text-left dark:text-gray-200">
+          {word.trans.join('；')}
+        </p>
+      )}
+      <dl className="mt-8 grid w-full grid-cols-3 border-t border-gray-200 pt-5 phone:mt-5 dark:border-gray-700">
         <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
         <Metric name={t('errorBook.practiceCount')} value={practiceCount ?? '–'} />
         <Metric name={t('errorBook.averageTime')} value={t('settings.advanced.seconds', { seconds: rowDetailData.time })} />
       </dl>
-      <RowPagination className="mt-6" allRecords={allRecords} />
+      <RowPagination className="mt-6 phone:mt-3 phone:justify-center" allRecords={allRecords} />
     </>
   )
 }

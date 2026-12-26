@@ -18,7 +18,7 @@ import PhoneFrame from '@/components/phone/PhoneFrame'
 import PhoneWaiting from '@/components/phone/PhoneWaiting'
 import PracticeHeader from '@/components/phone/PracticeHeader'
 import Sheet from '@/components/phone/Sheet'
-import { PHONE_BUTTON, PHONE_ICON_BUTTON } from '@/components/phone/styles'
+import { PHONE_BUTTON, PHONE_ICON_BUTTON, toPill } from '@/components/phone/styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { runWhenClosed } from '@/hooks/useCloseOnBack'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
@@ -141,7 +141,7 @@ function List({ data }: { data: ArticleListData }) {
           scrollRef(element)
         }}
         tabIndex={-1}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-none"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-none"
       >
         <ArticleSearchInput
           query={query}
@@ -231,7 +231,7 @@ function List({ data }: { data: ArticleListData }) {
               <div
                 role="group"
                 aria-label={t('article.kind')}
-                className="-mx-4 flex gap-1 overflow-x-auto overscroll-x-contain px-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                className="-mx-column flex gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
               >
                 {kinds.map((value) => (
                   <button
@@ -241,15 +241,7 @@ function List({ data }: { data: ArticleListData }) {
                     className={`flex h-11 min-w-[2.75rem] shrink-0 items-center justify-center rounded-lg ${FOCUS_RING}`}
                     onClick={() => list.setKind(value)}
                   >
-                    <span
-                      className={`rounded-full px-3 py-1.5 text-[15px] leading-5 ${
-                        kind === value
-                          ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
-                          : 'text-gray-500 dark:text-gray-400'
-                      }`}
-                    >
-                      {t(`article.kinds.${value}`)}
-                    </span>
+                    <span className={toPill(kind === value)}>{t(`article.kinds.${value}`)}</span>
                   </button>
                 ))}
               </div>
@@ -275,7 +267,7 @@ function List({ data }: { data: ArticleListData }) {
         )}
       </div>
       {message && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-10 flex justify-center px-4">
+        <div className="pointer-events-none absolute inset-x-0 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-10 flex justify-center px-column">
           <UndoToast
             text={message.text}
             onUndo={() => {

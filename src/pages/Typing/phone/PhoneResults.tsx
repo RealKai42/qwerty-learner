@@ -6,14 +6,13 @@ import { useResults } from '../hooks/useResults'
 import HomeScreenTip from './HomeScreenTip'
 import PhoneHeader from './PhoneHeader'
 import style from './index.module.css'
-import { donationDialogAtom } from '@/components/Donation'
+import { RowButton } from '@/components/phone/KeyRow'
+import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
-import { formatDuration, recordOpenInfoPanelAction } from '@/utils'
-import { useSetAtom } from 'jotai'
+import { formatDuration } from '@/utils'
 import type { MouseEvent, ReactNode } from 'react'
 import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconDonationHouse from '~icons/my-icons/donation-house'
 
 /** The last letters of a word that was typed on are not a choice, in milliseconds. */
 const GRACE_TIME = 500
@@ -22,7 +21,6 @@ const GRACE_TIME = 500
 export default function PhoneResults() {
   const { t } = useTranslation()
   const shownAtRef = useRef(performance.now())
-  const setDonationDialog = useSetAtom(donationDialogAtom)
   const results = useResults()
   const { state, listedWords, missedWords, practicedCount, summary, canRepeat, canPracticeMissed, isDailyReview, isReviewMode } = results
 
@@ -41,9 +39,6 @@ export default function PhoneResults() {
           { id: 'dictate', text: t('result.dictation'), action: results.dictate },
         ]
       : []),
-    ...(canPracticeMissed
-      ? [{ id: 'missed', text: t('missedPractice.start', { total: missedWords.length }), action: results.practiceMissed }]
-      : []),
   ]
 
   const ignoreEarlyTap = (event: MouseEvent) => {
@@ -56,10 +51,10 @@ export default function PhoneResults() {
     <div className="flex min-h-0 flex-1 flex-col" onClickCapture={ignoreEarlyTap} data-testid="phone-results">
       <PhoneHeader />
       <section aria-label={t('result.label')} className={`flex min-h-0 flex-1 flex-col ${style.rise}`}>
-        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pt-5">
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-5">
           <div className="flex items-start gap-2">
             <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100">
-              {summary}
+              <Phrases text={summary} />
             </h2>
             {canRepeat && <ShareButton className={PHONE_ICON_BUTTON} />}
           </div>
@@ -74,7 +69,17 @@ export default function PhoneResults() {
             </p>
           )}
           {listedWords.length > 0 && (
-            <ul className="mt-4 divide-y divide-gray-200 border-t border-gray-200 dark:divide-gray-700 dark:border-gray-700">
+            <div className="mt-4 flex h-11 items-center justify-between gap-3">
+              <h3 className="min-w-0 truncate text-[15px] font-semibold text-gray-900 dark:text-gray-100">
+                {t('sentence.result.trouble')}
+              </h3>
+              {canPracticeMissed && (
+                <RowButton onClick={results.practiceMissed}>{t('missedPractice.start', { total: missedWords.length })}</RowButton>
+              )}
+            </div>
+          )}
+          {listedWords.length > 0 && (
+            <ul className="mt-1 divide-y divide-gray-200 border-t border-gray-200 dark:divide-gray-700 dark:border-gray-700">
               {listedWords.map(({ word, wrongCount, isPeeked }) => (
                 <li key={word.name} className="py-2.5">
                   <div className="flex flex-wrap items-baseline gap-x-2.5">
@@ -94,20 +99,10 @@ export default function PhoneResults() {
           )}
           <HomeScreenTip />
           <BackupReminder className="mt-4" />
-          <button
-            type="button"
-            className="my-3 flex h-11 items-center gap-2 text-[15px] text-gray-600 dark:text-gray-300"
-            onClick={() => {
-              recordOpenInfoPanelAction('donate', 'resultScreen')
-              setDonationDialog({ source: 'resultScreen' })
-            }}
-          >
-            <IconDonationHouse className="h-5 w-5 text-amber-500 dark:text-amber-300" />
-            {t('footer.links.donate')}
-          </button>
+          <SupportButton />
         </div>
-        <div className="shrink-0 border-t border-gray-200 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
-          <div className="grid grid-cols-2 gap-2.5">
+        <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
+          <div className="grid grid-cols-2 gap-2.5 low:flex low:[&>*]:flex-1">
             {others.map(({ id, text, action }, i) => (
               <button
                 key={id}
@@ -129,6 +124,20 @@ export default function PhoneResults() {
         </div>
       </section>
     </div>
+  )
+}
+
+/** A line of a title breaks between its phrases, and not in the middle of a Chinese word. */
+function Phrases({ text }: { text: string }) {
+  const phrases = text.match(/[^，！]+[，！]?/g) ?? [text]
+  return (
+    <>
+      {phrases.map((phrase, index) => (
+        <span key={index} className="inline-block">
+          {phrase}
+        </span>
+      ))}
+    </>
   )
 }
 

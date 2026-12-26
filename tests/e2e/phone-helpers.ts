@@ -128,3 +128,41 @@ export async function expectToFitPhone(page: Page) {
   expect(lists).toEqual([])
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()?.width ?? 0)
 }
+
+/** Real touches, one finger from one place to another. */
+export async function swipe(page: Page, from: { x: number; y: number }, down: number, target: Locator) {
+  await target.evaluate(
+    async (element, { from, down }) => {
+      const send = (type: string, y: number) => {
+        // Safari on a computer has no constructor for touches.
+        const touch = { identifier: 1, target: element, clientX: from.x, clientY: y }
+        const event = new Event(type, { bubbles: true, cancelable: true })
+        Object.assign(event, { touches: type === 'touchend' ? [] : [touch], changedTouches: [touch] })
+        element.dispatchEvent(event)
+      }
+      send('touchstart', from.y)
+      for (let step = 1; step <= 8; step++) {
+        await new Promise((resolve) => setTimeout(resolve, 30))
+        send('touchmove', from.y + (down * step) / 8)
+      }
+      await new Promise((resolve) => setTimeout(resolve, 100))
+      send('touchend', from.y + down)
+    },
+    { from, down },
+  )
+}
+
+/** Taps a button, and then its place again in every frame, as the second of two taps can come at any time. */
+export async function tapAgainAndAgain(button: Locator) {
+  await button.evaluate(async (element) => {
+    const { left, top, width, height } = element.getBoundingClientRect()
+    // The right half of a wide button is over other buttons than the left one.
+    const place = { bubbles: true, cancelable: true, clientX: left + width * 0.75, clientY: top + height / 2 }
+    const start = performance.now()
+    while (performance.now() - start < 300) {
+      const target = document.elementFromPoint(place.clientX, place.clientY)
+      for (const type of ['pointerdown', 'mousedown', 'mouseup', 'click']) target?.dispatchEvent(new MouseEvent(type, place))
+      await new Promise(requestAnimationFrame)
+    }
+  })
+}

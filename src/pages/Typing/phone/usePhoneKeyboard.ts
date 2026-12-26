@@ -1,5 +1,6 @@
 import type { Touch } from './keyLayout'
 import { ROWS, createLayout, learnShift, offset } from './keyLayout'
+import { useIsLow } from '@/components/phone/useIsLow'
 import { isKeyboardSplitAtom, phoneThumbAtom } from '@/store/phoneAtom'
 import { useAtom, useAtomValue } from 'jotai'
 import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react'
@@ -8,9 +9,9 @@ import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react'
 const PHONE_WIDTH = 520
 /** From here on, the thumbs do not reach the middle, and the keyboard can be split. The button for it has the same width in its class. */
 const MIN_SPLIT_WIDTH = 700
-const ROW_HEIGHT = { min: 42, max: 54, maxOnWide: 70 }
-/** What the page needs beside the keys, with three lines of meaning, in pixels. */
-const REST_HEIGHT = 306
+const ROW_HEIGHT = { min: 42, minOnLow: 36, max: 54, maxOnWide: 70 }
+/** What the page needs beside the keys, with room around the word, in pixels. */
+const REST_HEIGHT = { usual: 390, low: 236 }
 
 /** The keys for this screen, and where the thumb of the user lands on them. */
 export function usePhoneKeyboard() {
@@ -33,16 +34,18 @@ export function usePhoneKeyboard() {
 
   const [shift, setShift] = useAtom(phoneThumbAtom)
   const { width, height } = size
+  const isLow = useIsLow()
   const isPhoneWidth = width <= PHONE_WIDTH
   const isSplit = useAtomValue(isKeyboardSplitAtom) && width >= MIN_SPLIT_WIDTH
   const layout = useMemo(() => {
     const { unit } = createLayout(width, 0, { isSplit })
     const max = isPhoneWidth ? ROW_HEIGHT.max : Math.min(ROW_HEIGHT.maxOnWide, ROW_HEIGHT.max + (unit - PHONE_WIDTH / 10) / 4)
-    // The rows are as high as the ones of the phone, unless the meaning would not fit above them.
-    const rowHeight = Math.floor(Math.max(ROW_HEIGHT.min, Math.min(max, (height - REST_HEIGHT) / ROWS.length)))
+    const [min, rest] = isLow ? [ROW_HEIGHT.minOnLow, REST_HEIGHT.low] : [ROW_HEIGHT.min, REST_HEIGHT.usual]
+    // The rows are as high as the ones of the phone, unless the word would have no room above them.
+    const rowHeight = Math.floor(Math.max(min, Math.min(max, (height - rest) / ROWS.length)))
     // It was learned from the thumb on the keys of a phone. On larger ones, the hand is another one.
     return createLayout(width, rowHeight, { isSplit, ...(shift && isPhoneWidth && { shift: [shift[0] * unit, shift[1] * rowHeight] }) })
-  }, [width, height, shift, isSplit, isPhoneWidth])
+  }, [width, height, shift, isSplit, isPhoneWidth, isLow])
 
   const touchesRef = useRef<Touch[]>([])
   const layoutRef = useRef(layout)

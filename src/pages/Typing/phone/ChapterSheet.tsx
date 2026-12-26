@@ -3,6 +3,7 @@ import { TypingDispatchContext, TypingStateActionType } from '../store'
 import Sheet from '@/components/phone/Sheet'
 import SheetChoice from '@/components/phone/SheetChoice'
 import { PHONE_BUTTON } from '@/components/phone/styles'
+import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -15,6 +16,7 @@ import { useAtom, useAtomValue } from 'jotai'
 import { useContext } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
+import IconChevronRight from '~icons/tabler/chevron-right'
 
 /** Another chapter with one tap, and another dictionary with one more. */
 export default function ChapterSheet({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
@@ -29,13 +31,14 @@ export default function ChapterSheet({ isOpen, onClose }: { isOpen: boolean; onC
       <div className="flex flex-col gap-3">
         <button
           type="button"
-          className={PHONE_BUTTON}
+          className={`-mt-1 flex h-12 items-center justify-between border-b border-gray-200 text-[17px] dark:border-gray-700 ${FOCUS_RING}`}
           onClick={() => {
             navigate('/gallery', { replace: true, state: nextPageState })
             onClose()
           }}
         >
           {t('phone.otherDictionary')}
+          <IconChevronRight className="-mr-1.5 h-5 w-5 text-gray-400" />
         </button>
         {previous && (
           <button
@@ -67,7 +70,7 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
   // The chapters of a textbook have names.
   const hasNames = !!dictionary.sections
   return (
-    <div className={`grid gap-2 ${hasNames ? 'grid-cols-1' : 'grid-cols-3'}`}>
+    <div className={`grid gap-2 ${hasNames ? 'grid-cols-1' : 'grid-cols-5'}`}>
       {range(0, dictionary.chapterCount, 1).map((chapter) => {
         const section = dictionary.sections?.[chapter]
         const isCurrent = chapter === currentChapter
@@ -77,6 +80,7 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
             isCurrent={isCurrent}
             isDone={!!practiceCounts?.get(chapter)}
             isWide={hasNames}
+            label={getChapterName(dictionary, chapter)}
             // Only in a dictionary of the user, who has taken out all of its words.
             disabled={!!section && section.start === section.end}
             onClick={() => {
@@ -88,7 +92,7 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
               setCurrentChapter(chapter)
             }}
           >
-            {getChapterName(dictionary, chapter)}
+            {hasNames ? getChapterName(dictionary, chapter) : chapter + 1}
           </SheetChoice>
         )
       })}

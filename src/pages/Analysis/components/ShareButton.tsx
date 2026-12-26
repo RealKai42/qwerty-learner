@@ -1,6 +1,7 @@
 import type { PosterKind } from '../share/posters'
 import { useShare } from '../share/shareContext'
 import { FOCUS_RING } from '@/components/ui/styles'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { useTranslation } from 'react-i18next'
 import IconShare from '~icons/tabler/share-2'
 
@@ -17,7 +18,10 @@ type ShareButtonProps = {
 export default function ShareButton({ kind, title, dictId, className = '' }: ShareButtonProps) {
   const { t } = useTranslation()
   const { kinds, open } = useShare()
+  const isPhone = useIsPhone()
   if (!kinds.has(kind)) return null
+  // The button at the top of the page has all of them but the ones of a single dictionary.
+  if (isPhone && !dictId) return null
 
   return (
     <button

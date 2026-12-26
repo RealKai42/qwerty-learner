@@ -1,7 +1,9 @@
 import { VolumeHighIcon, VolumeIcon, VolumeLowIcon, VolumeMediumIcon } from './VolumeIcon'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { blurUnlessTabbed } from '@/utils/hotkeys'
 import type { MouseEventHandler } from 'react'
 import { useEffect, useState } from 'react'
+import IconVolume from '~icons/tabler/volume'
 import IconVolumeOff from '~icons/tabler/volume-off'
 
 const volumeIcons = [VolumeIcon, VolumeLowIcon, VolumeMediumIcon, VolumeHighIcon]
@@ -10,6 +12,7 @@ type SoundPictureProps = Pick<SoundIconProps, 'animated' | 'duration' | 'error'>
 
 /** The loudspeaker alone, for a button that has more to show. */
 export const SoundPicture = ({ duration = 500, animated = false, error, className }: SoundPictureProps) => {
+  const isPhone = useIsPhone()
   const [animationFrameIndex, setAnimationFrameIndex] = useState(0)
 
   useEffect(() => {
@@ -25,7 +28,8 @@ export const SoundPicture = ({ duration = 500, animated = false, error, classNam
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [animated, animationFrameIndex])
 
-  const Icon = error ? IconVolumeOff : volumeIcons[animationFrameIndex]
+  // The lists of a phone have the same loudspeaker.
+  const Icon = error ? IconVolumeOff : isPhone && !animated ? IconVolume : volumeIcons[animationFrameIndex]
   return <Icon className={className} />
 }
 

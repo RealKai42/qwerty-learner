@@ -53,8 +53,36 @@ html.phone-page body {
   overscroll-behavior: none;
 }
 html.phone {
+  /* The one edge that everything on a phone keeps to. On a wide page, the text stays in a column in the middle. */
+  --gutter: 16px;
+  --column: max(var(--gutter), calc((100vw - 680px) / 2));
   -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
+}
+@media (min-width: 390px) {
+  html.phone {
+    --gutter: 20px;
+  }
+}
+
+/* A phone has these sizes of text only: 22, 17, 15, 13 and 12, which is for the source of an example. */
+@layer components {
+  html.phone .text-xs {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  html.phone .text-sm {
+    font-size: 15px;
+    line-height: 21px;
+  }
+  html.phone :is(.text-base, .text-lg) {
+    font-size: 17px;
+    line-height: 24px;
+  }
+  html.phone :is(.text-xl, .text-2xl) {
+    font-size: 22px;
+    line-height: 28px;
+  }
 }
 
 .my-card {
@@ -186,15 +214,6 @@ html.dark *:focus-visible {
   }
 
   /* A finger needs 44 pixels. */
-  html.phone .listbox-button {
-    @apply h-11 text-base;
-  }
-  html.phone .listbox-options {
-    @apply text-base;
-  }
-  html.phone .listbox-options > li {
-    @apply py-2.5;
-  }
   html.phone .slider > span:nth-child(2)::before {
     content: '';
     @apply absolute -inset-3;

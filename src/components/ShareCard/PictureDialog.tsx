@@ -3,6 +3,7 @@ import { CARD_WIDTH } from './layout'
 import type { Assets } from './paint'
 import { paintCard } from './paint'
 import { canSharePicture, usePicture } from './usePicture'
+import { PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
@@ -128,7 +129,7 @@ export default function PictureDialog<T extends string>({
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
               <Dialog.Panel
-                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-5 phone:pt-12 dark:bg-gray-800"
+                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-gutter phone:pt-12 dark:bg-gray-800"
                 onKeyDown={onKeyDown}
               >
                 <Dialog.Title className="sr-only">{title}</Dialog.Title>
@@ -169,7 +170,7 @@ export default function PictureDialog<T extends string>({
                   ref={groupRef}
                   role="group"
                   aria-label={groupLabel}
-                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-5 phone:px-5 [&::-webkit-scrollbar]:hidden"
+                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter [&::-webkit-scrollbar]:hidden"
                 >
                   {assets &&
                     options.map(({ id, name, card }) => (
@@ -201,7 +202,7 @@ export default function PictureDialog<T extends string>({
                     <button
                       ref={primaryRef}
                       type="button"
-                      className={`${PRIMARY_BUTTON} w-full phone:h-12 phone:text-base ${waiting}`}
+                      className={`${PHONE_PRIMARY_BUTTON} ${waiting}`}
                       aria-disabled={!shown}
                       onClick={() => press(savesByShare ? 'share' : 'save')}
                     >

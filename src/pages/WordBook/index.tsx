@@ -55,7 +55,13 @@ export default function WordBookPage() {
       {allEntries?.length === 0 && (
         <EmptyMessage
           title={t('wordBook.empty')}
-          detail={hotkey && !isPhone ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) }) : t('wordBook.emptyDetail')}
+          detail={
+            isPhone
+              ? t('wordBook.emptyDetailOnPhone')
+              : hotkey
+              ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) })
+              : t('wordBook.emptyDetail')
+          }
           onPractice={close}
           art="words"
         />

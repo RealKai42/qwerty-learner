@@ -33,7 +33,7 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       }`}
     >
       <span
-        className="w-full truncate text-[15px] font-medium leading-5 text-gray-900 phone:line-clamp-2 phone:whitespace-normal phone:text-base phone:leading-snug dark:text-gray-100"
+        className="w-full truncate text-[15px] font-medium leading-5 text-gray-900 phone:line-clamp-2 phone:whitespace-normal phone:text-[17px] phone:leading-snug dark:text-gray-100"
         title={name}
       >
         {name}

@@ -7,8 +7,10 @@ import { useTranslation } from 'react-i18next'
 import IconReview from '~icons/tabler/calendar-repeat'
 import IconChevronRight from '~icons/tabler/chevron-right'
 
+const HEIGHT = 44
+
 /** The words that are due today, in sight before the first key. It leaves with the typing. */
-export default function TodaysReview() {
+export default function TodaysReview({ room }: { room: number }) {
   const { t } = useTranslation()
   const dictId = useAtomValue(currentDictIdAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
@@ -17,8 +19,12 @@ export default function TodaysReview() {
   if (count === 0 || dictId === DAILY_REVIEW_ID || isMissedPractice) return null
 
   return (
-    // A low screen has no room for it between the words at the top and the word. It takes the place of those until the typing begins.
-    <div className="absolute inset-x-0 top-14 z-10 flex justify-center [@media(max-height:600px)]:top-0 [@media(max-height:600px)]:h-12 [@media(max-height:600px)]:bg-white dark:[@media(max-height:600px)]:bg-gray-900">
+    // A low screen has no room for it above the word. It takes the place of the words at the top until the typing begins.
+    <div
+      className={`absolute inset-x-0 z-10 flex justify-center ${
+        room >= HEIGHT ? 'top-1/2 -translate-y-1/2' : 'bottom-full bg-white dark:bg-gray-900'
+      }`}
+    >
       <button
         type="button"
         onClick={() => start()}

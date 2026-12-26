@@ -3,6 +3,7 @@ import type { Meaning } from '../../Articles/meanings'
 import { useMeaning } from '../../Articles/useMeaning'
 import type { TroubleWord } from '../session'
 import ShareResultButton from '@/components/ShareCard/ShareResultButton'
+import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import HomeScreenTip from '@/pages/Typing/phone/HomeScreenTip'
@@ -51,7 +52,7 @@ export default function TextResults(props: TextResultsProps) {
       onClickCapture={ignoreEarlyTap}
       data-testid="phone-results"
     >
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-3 pt-4">
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-3 pt-4">
         <div className="flex items-start gap-2">
           <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100">
             {title}
@@ -88,9 +89,10 @@ export default function TextResults(props: TextResultsProps) {
         {children}
         <HomeScreenTip />
         <BackupReminder className="mt-4" />
+        <SupportButton />
       </div>
-      <div className="shrink-0 border-t border-gray-200 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
-        <div className="grid grid-cols-2 gap-2.5">
+      <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
+        <div className="grid grid-cols-2 gap-2.5 low:flex low:[&>*]:flex-1">
           {others.map(({ text, onClick }, i) => (
             <button
               key={text}

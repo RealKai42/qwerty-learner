@@ -45,19 +45,19 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
   }, [word, example, isShowExample, translateFont, isDictation, isTransVisible])
 
   return (
-    <div ref={boxRef} className="flex min-h-[3.5rem] flex-1 flex-col px-6">
+    <div ref={boxRef} className="flex min-h-[3.5rem] flex-1 flex-col px-column low:min-h-[2rem] tight:min-h-0">
       <div
         ref={meaningRef}
         onScroll={update}
         style={{ fontSize: 17 * scale }}
-        className={`min-h-0 overflow-y-auto overscroll-contain pb-2.5 pt-1 leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100 ${
+        className={`min-h-0 overflow-y-auto overscroll-contain pb-2.5 pt-1 leading-snug text-gray-900 [text-wrap:balance] low:pb-1.5 tight:pb-0 tight:pt-0 dark:text-gray-100 ${
           hasMore ? '[mask-image:linear-gradient(#000_calc(100%-34px),transparent)]' : ''
         }`}
       >
         {isTransVisible ? word.trans.join('；') : '\u00a0'}
       </div>
       {isShowExample && example && (
-        <div ref={exampleRef} data-testid="example" className="shrink-0" style={{ fontSize: 16 * scale }}>
+        <div ref={exampleRef} data-testid="example" className="shrink-0" style={{ fontSize: 15 * scale }}>
           <ExampleText example={example} word={word.name} showTrans={isTransVisible} isWordHidden={isDictation} />
         </div>
       )}

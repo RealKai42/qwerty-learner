@@ -2,7 +2,8 @@ import type { ReadAloud } from '../useReadAloud'
 import type { FlowLine } from './PhoneFlow'
 import PhoneFlow from './PhoneFlow'
 import type { PhoneTyper } from './PhoneTyper'
-import { PHONE_ICON_BUTTON } from '@/components/phone/styles'
+import UndoToast from '@/components/UndoToast'
+import KeyRow, { RowButton } from '@/components/phone/KeyRow'
 import useKeySounds from '@/hooks/useKeySounds'
 import type { AfterPaint } from '@/pages/Typing/phone/AfterPaint'
 import type { Press } from '@/pages/Typing/phone/Fingers'
@@ -17,9 +18,6 @@ import type { ReactNode } from 'react'
 import { useEffect, useRef, useSyncExternalStore } from 'react'
 import { flushSync } from 'react-dom'
 import { useTranslation } from 'react-i18next'
-import IconChevronLeft from '~icons/tabler/chevron-left'
-import IconChevronRight from '~icons/tabler/chevron-right'
-import IconVolume from '~icons/tabler/volume'
 
 /** How long a wrong letter is on show, in milliseconds. */
 const WRONG_TIME = 260
@@ -32,11 +30,10 @@ type PhoneTextPracticeProps = {
   heading?: ReactNode
   /** One mark for each sentence. */
   dots: ReactNode
-  /** The part that the user is in. */
-  label: string
-  /** Something to say at the start, in place of the label. */
+  /** How the sentences are typed, and what changes it. */
+  action: ReactNode
+  /** Something to say at the start. */
   notice?: { text: string; actions: { name: string; onClick: () => void }[] }
-  totals: ReactNode
   readAloud: ReadAloud
   onListen: () => void
   /** Missing at the first sentence. */
@@ -47,7 +44,7 @@ type PhoneTextPracticeProps = {
 
 /** The sentences right above the keys, for those of a dictionary and of an article. */
 export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
-  const { typer, later, getLine, heading, dots, label, notice, totals, readAloud, onListen, onBack, onForward } = props
+  const { typer, later, getLine, heading, dots, action, notice, readAloud, onListen, onBack, onForward } = props
   const { t } = useTranslation()
   useSyncExternalStore(typer.subscribe, () => typer.place)
   const keyboardRef = useRef<KeyboardRef>(null)
@@ -96,6 +93,11 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
   const isLast = line === wordsByLine.length - 1
   const goOnText = t(isLast ? 'sentence.showResult' : 'sentence.nextLine')
   const hasTip = !hasPeeked && !isLineTyped && wordsByLine[line].some(({ isCovered }) => isCovered)
+  const message = notice ?? (hasTip ? { text: t('phone.recallTip'), actions: [] } : undefined)
+  const [messageAction] = message?.actions ?? []
+  const toast = message && (
+    <UndoToast text={message.text} action={messageAction?.name} onUndo={messageAction && run(messageAction.onClick)} />
+  )
   return (
     <div
       ref={areaRef}
@@ -103,59 +105,23 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
       data-testid="phone-practice"
     >
       <PhoneFlow typer={typer} getLine={getLine} heading={heading} onNext={run(onForward)} onPeek={() => setHasPeeked(true)} />
-      <div className="shrink-0 px-5 pb-1.5 pt-1.5">
-        {dots}
-        <div className="-mr-3 flex h-11 items-center">
-          <div role="status" className="flex min-w-0 flex-1 items-center text-[13px] leading-4 text-gray-500 dark:text-gray-400">
-            <span className="line-clamp-2 min-w-0">{notice?.text ?? (hasTip ? t('phone.recallTip') : label)}</span>
-            {notice?.actions.map(({ name, onClick }) => (
-              <button
-                key={name}
-                type="button"
-                className={`${PHONE_ICON_BUTTON} px-2 text-[13px] font-semibold !text-indigo-600 dark:!text-indigo-300 [@media(max-width:359px)]:hidden`}
-                onClick={run(onClick)}
-              >
-                {name}
-              </button>
-            ))}
-          </div>
-          <button type="button" className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`} aria-label={t('sentence.readAloud')} onClick={onListen}>
-            <IconVolume className="h-[22px] w-[22px]" />
-          </button>
-          <button
-            type="button"
-            className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`}
-            aria-label={t('phone.prevLine')}
-            disabled={!onBack}
-            onClick={onBack && run(onBack)}
+      <KeyRow actions={action} progress={dots} toast={toast}>
+        <div className="flex gap-1.5">
+          <RowButton label={t('sentence.readAloud')} onClick={onListen}>
+            {t('phone.row.listen')}
+          </RowButton>
+          <RowButton label={t('phone.prevLine')} disabled={!onBack} onClick={onBack ? run(onBack) : undefined}>
+            {t('phone.row.prev')}
+          </RowButton>
+          <RowButton
+            isMain={isLineTyped}
+            label={isLineTyped ? undefined : `${goOnText} ${t('sentence.settings.skip')}`}
+            onClick={run(onForward)}
           >
-            <IconChevronLeft className="h-[22px] w-[22px]" />
-          </button>
-          {isLineTyped ? (
-            <button
-              type="button"
-              className={`${PHONE_ICON_BUTTON} min-w-[5rem] gap-0.5 text-[15px] font-semibold !text-indigo-600 dark:!text-indigo-300`}
-              onClick={run(onForward)}
-            >
-              {goOnText}
-              <IconChevronRight className="h-[18px] w-[18px]" />
-            </button>
-          ) : (
-            // As wide as the button of a typed sentence, so that the others stay where they are.
-            <span className="flex min-w-[5rem]">
-              <button
-                type="button"
-                className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`}
-                aria-label={t('sentence.settings.skip')}
-                onClick={run(onForward)}
-              >
-                <IconChevronRight className="h-[22px] w-[22px]" />
-              </button>
-            </span>
-          )}
+            {goOnText}
+          </RowButton>
         </div>
-        <div className="[@media(max-height:600px)]:hidden">{totals}</div>
-      </div>
+      </KeyRow>
       <Keyboard
         ref={keyboardRef}
         layout={layout}
