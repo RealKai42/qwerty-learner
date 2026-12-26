@@ -180,3 +180,19 @@ test('a saved word is found after the reading of its kanji was corrected', async
   await expect(rows).toHaveCount(2)
   expect((await readData(page)).wordBook).toEqual(expect.arrayContaining(saved))
 })
+
+test('a word that was written as one follows the correction to two, in the mistakes and in the word book', async ({ browser }) => {
+  const dict = 'ielts_order'
+  const page = await openWith(browser, {
+    wordRecords: [wordRecord('aminoacid', TODAY, { dict, wrongCount: 1, mistakes: { 5: ['x'] } })],
+    wordBook: [entry('aminoacid', { dict })],
+  })
+  for (const path of ['/word-book', '/error-book']) {
+    await page.goto(path)
+    await expect(page.getByRole('listitem')).toHaveCount(1)
+    await expect(page.getByRole('listitem')).toContainText('amino acid')
+    await expect(page.getByRole('listitem')).toContainText('氨基酸')
+  }
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect.poll(() => readWord(page)).toBe('amino acid')
+})
