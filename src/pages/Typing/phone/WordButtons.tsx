@@ -33,10 +33,10 @@ function WordButtons({ word, isTyping, onMarkedKnown, beforeChange }: WordButton
       >
         {t('header.dictation')}
       </RowButton>
-      <RowButton isOn={saved.isSaved} label={saved.label} onClick={saved.toggle}>
+      <RowButton isOn={saved.isSaved} label={`${t('phone.row.saved')} ${saved.label}`} onClick={saved.toggle}>
         {t('phone.row.saved')}
       </RowButton>
-      <RowButton isOn={known.isKnown} label={known.label} onClick={known.toggle}>
+      <RowButton isOn={known.isKnown} label={`${t('phone.row.known')} ${known.label}`} onClick={known.toggle}>
         {t('phone.row.known')}
       </RowButton>
     </>

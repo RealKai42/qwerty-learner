@@ -46,7 +46,7 @@ export default function PageFrame({ title, tabTitle = title, meta, actions, side
         {actions && <div className="flex shrink-0 flex-wrap items-center gap-2 pb-2">{actions}</div>}
         {children}
         {mainAction && (
-          <div className="-mx-column flex shrink-0 gap-2.5 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700 [&>button]:h-12 [&>button]:flex-1 [&>button]:rounded-xl [&>button]:text-[17px]">
+          <div className="-mx-column flex shrink-0 gap-2.5 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700 [&>button]:h-[52px] [&>button]:flex-1 [&>button]:rounded-xl [&>button]:text-[17px] [&>button]:font-semibold">
             {mainAction}
           </div>
         )}

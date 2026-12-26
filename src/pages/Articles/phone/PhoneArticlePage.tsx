@@ -74,7 +74,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
   }
 
   return (
-    <PhoneFrame isUpright={isTyping}>
+    <PhoneFrame hasKeys={isTyping}>
       {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
       <header className="shrink-0">
         <PracticeHeader

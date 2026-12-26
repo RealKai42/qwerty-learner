@@ -101,7 +101,15 @@ module.exports = {
   },
   plugins: [
     // The site of a phone. `src/index.tsx` sets the class.
-    ({ addVariant }) => addVariant('phone', 'html.phone &'),
+    ({ addVariant }) => {
+      addVariant('phone', 'html.phone &')
+      // A phone that lies on its side, see `useIsLow`.
+      addVariant('low', '@media (orientation: landscape) and (max-height: 480px)')
+      // Not even all of the lines above the keys fit at their usual size there.
+      addVariant('tight', '@media (orientation: landscape) and (max-height: 339px)')
+      // A page that is wider than a phone that is held upright.
+      addVariant('wide', '@media (min-width: 600px)')
+    },
     require('@headlessui/tailwindcss'),
     require('@tailwindcss/forms'),
     require('tailwindcss-animate'),

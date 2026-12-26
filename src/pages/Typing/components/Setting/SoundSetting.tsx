@@ -98,7 +98,7 @@ export default function SoundSetting() {
         <SettingRow label={t('settings.sound.timbre')}>
           <SelectBox
             label={t('settings.sound.keySoundType')}
-            className="w-60 phone:w-44"
+            className="w-60"
             value={keySoundsConfig.resource.key}
             options={keySoundOptions}
             onChange={onChangeKeySound}
@@ -110,7 +110,7 @@ export default function SoundSetting() {
                   const resource = keySoundResources.find((item) => item.key === key)
                   if (resource) playKeySoundResource(resource)
                 }}
-                className="invisible text-gray-500 hover:text-indigo-600 group-hover:visible dark:text-gray-300 dark:hover:text-indigo-300"
+                className="invisible text-gray-500 hover:text-indigo-600 group-hover:visible phone:visible phone:h-6 phone:w-6 dark:text-gray-300 dark:hover:text-indigo-300"
               />
             )}
           />

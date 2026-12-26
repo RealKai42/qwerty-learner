@@ -50,9 +50,7 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
             {isNext && isDictation ? word.name.replace(/./g, '_') : word.name}
           </span>
           {/* Half of a phone has no room for a meaning, only for its first words. */}
-          {isTransVisible && (
-            <span className="hidden truncate text-[13px] leading-4 [@media(min-width:600px)]:block">{word.trans.join('；')}</span>
-          )}
+          {isTransVisible && <span className="hidden truncate text-[13px] leading-4 wide:block">{word.trans.join('；')}</span>}
         </span>
       )}
     </button>

@@ -90,7 +90,7 @@ export default function TextResults(props: TextResultsProps) {
         <BackupReminder className="mt-4" />
       </div>
       <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-2 gap-2.5 low:flex low:[&>*]:flex-1">
           {others.map(({ text, onClick }, i) => (
             <button
               key={text}

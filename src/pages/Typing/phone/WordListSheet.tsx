@@ -9,7 +9,7 @@ import { useTranslation } from 'react-i18next'
 export default function WordListSheet({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
   const { t } = useTranslation()
   return (
-    <Sheet isOpen={isOpen} onClose={onClose} title={t('header.wordList')}>
+    <Sheet isOpen={isOpen} onClose={onClose} title={t('sidebar.wordList')}>
       <Words />
     </Sheet>
   )

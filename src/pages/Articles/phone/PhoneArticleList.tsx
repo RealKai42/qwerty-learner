@@ -18,7 +18,7 @@ import PhoneFrame from '@/components/phone/PhoneFrame'
 import PhoneWaiting from '@/components/phone/PhoneWaiting'
 import PracticeHeader from '@/components/phone/PracticeHeader'
 import Sheet from '@/components/phone/Sheet'
-import { PHONE_BUTTON, PHONE_ICON_BUTTON } from '@/components/phone/styles'
+import { PHONE_BUTTON, PHONE_ICON_BUTTON, toPill } from '@/components/phone/styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { runWhenClosed } from '@/hooks/useCloseOnBack'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
@@ -241,15 +241,7 @@ function List({ data }: { data: ArticleListData }) {
                     className={`flex h-11 min-w-[2.75rem] shrink-0 items-center justify-center rounded-lg ${FOCUS_RING}`}
                     onClick={() => list.setKind(value)}
                   >
-                    <span
-                      className={`rounded-full px-3 py-1.5 text-[15px] leading-5 ${
-                        kind === value
-                          ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
-                          : 'text-gray-500 dark:text-gray-400'
-                      }`}
-                    >
-                      {t(`article.kinds.${value}`)}
-                    </span>
+                    <span className={toPill(kind === value)}>{t(`article.kinds.${value}`)}</span>
                   </button>
                 ))}
               </div>

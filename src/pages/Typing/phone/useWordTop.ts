@@ -3,7 +3,7 @@ import type { RefObject } from 'react'
 
 /** The heights of a usual word of the dictionaries, in pixels, at the usual size of the text. */
 const WORD = 58
-const SOUND = 44
+const SOUND = { usual: 44, low: 32 }
 const MEANING = 37
 /** The sentence takes two lines on a phone, and one on a wider page. */
 const EXAMPLE = { narrow: 76, wide: 52 }
@@ -14,13 +14,14 @@ const MIN_ROOM = 16
 type UseWordTopOptions = {
   /** Where the word and all about it are. */
   areaRef: RefObject<HTMLElement>
+  isLow: boolean
   wordScale: number
   textScale: number
   hasExample: boolean
 }
 
 /** The room above the word, with which a usual word and what belongs to it are in the middle. It is the same for all words, so that they do not jump. */
-export function useWordTop({ areaRef, wordScale, textScale, hasExample }: UseWordTopOptions) {
+export function useWordTop({ areaRef, isLow, wordScale, textScale, hasExample }: UseWordTopOptions) {
   const [{ width, height }, setSize] = useState({ width: 0, height: 0 })
   useLayoutEffect(() => {
     const area = areaRef.current
@@ -32,7 +33,7 @@ export function useWordTop({ areaRef, wordScale, textScale, hasExample }: UseWor
     return () => observer.disconnect()
   }, [areaRef])
 
-  const short = WORD * wordScale + SOUND + MEANING * textScale
+  const short = WORD * wordScale + (isLow ? SOUND.low : SOUND.usual) + MEANING * textScale
   const full = short + (width >= WIDE ? EXAMPLE.wide : EXAMPLE.narrow) * textScale
   const hasRoom = hasExample && height - full >= MIN_ROOM * 2
   return Math.max(0, Math.round((height - (hasRoom ? full : short)) / 2))

@@ -11,12 +11,14 @@ type SheetChoiceProps = {
   /** Whether it has the whole width, for a name. */
   isWide: boolean
   disabled?: boolean
+  /** The whole name, where there is only a number to see. */
+  label?: string
   onClick: () => void
   children: ReactNode
 }
 
 /** A chapter, a group or a part in a sheet. The sheet opens with the current one in view. */
-export default function SheetChoice({ isCurrent, isDone, isWide, disabled, onClick, children }: SheetChoiceProps) {
+export default function SheetChoice({ isCurrent, isDone, isWide, disabled, label, onClick, children }: SheetChoiceProps) {
   const { t } = useTranslation()
   const ref = useRef<HTMLButtonElement>(null)
   // The sheet is not in the page yet when a layout effect runs.
@@ -30,6 +32,7 @@ export default function SheetChoice({ isCurrent, isDone, isWide, disabled, onCli
       ref={ref}
       type="button"
       aria-current={isCurrent}
+      aria-label={label && (isDone ? `${label} ${t('phone.practiced')}` : label)}
       disabled={disabled}
       onClick={onClick}
       className={`flex h-11 items-center gap-0.5 rounded-lg text-[15px] disabled:opacity-40 ${

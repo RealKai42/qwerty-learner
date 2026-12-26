@@ -91,6 +91,7 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
 
   const { line, isLineTyped, wordsByLine } = typer
   const isLast = line === wordsByLine.length - 1
+  const goOnText = t(isLast ? 'sentence.showResult' : 'sentence.nextLine')
   const hasTip = !hasPeeked && !isLineTyped && wordsByLine[line].some(({ isCovered }) => isCovered)
   const message = notice ?? (hasTip ? { text: t('phone.recallTip'), actions: [] } : undefined)
   const [messageAction] = message?.actions ?? []
@@ -112,8 +113,12 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
           <RowButton label={t('phone.prevLine')} disabled={!onBack} onClick={onBack ? run(onBack) : undefined}>
             {t('phone.row.prev')}
           </RowButton>
-          <RowButton isMain={isLineTyped} label={isLineTyped ? undefined : t('sentence.settings.skip')} onClick={run(onForward)}>
-            {t(isLast ? 'sentence.showResult' : 'sentence.nextLine')}
+          <RowButton
+            isMain={isLineTyped}
+            label={isLineTyped ? undefined : `${goOnText} ${t('sentence.settings.skip')}`}
+            onClick={run(onForward)}
+          >
+            {goOnText}
           </RowButton>
         </div>
       </KeyRow>

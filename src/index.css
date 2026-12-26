@@ -214,15 +214,6 @@ html.dark *:focus-visible {
   }
 
   /* A finger needs 44 pixels. */
-  html.phone .listbox-button {
-    @apply h-11 text-[17px];
-  }
-  html.phone .listbox-options {
-    @apply text-[17px];
-  }
-  html.phone .listbox-options > li {
-    @apply py-2.5;
-  }
   html.phone .slider > span:nth-child(2)::before {
     content: '';
     @apply absolute -inset-3;

@@ -1,4 +1,4 @@
-import { useIsTurned } from './useIsTurned'
+import { useIsTooLow } from './useIsLow'
 import { DonationDialog } from '@/components/Donation'
 import type { ReactNode } from 'react'
 import { useEffect } from 'react'
@@ -6,14 +6,14 @@ import { useTranslation } from 'react-i18next'
 
 type PhoneFrameProps = {
   children: ReactNode
-  /** Whether the page needs the height of a phone that is held upright. It stays as it is while the phone is turned. */
-  isUpright?: boolean
+  /** Whether there are keys on the page, which need some height. It stays as it is while there is none. */
+  hasKeys?: boolean
 }
 
 /** The whole screen of a phone, with nothing around the page. */
-export default function PhoneFrame({ children, isUpright = false }: PhoneFrameProps) {
+export default function PhoneFrame({ children, hasKeys = false }: PhoneFrameProps) {
   const { t } = useTranslation()
-  const isTurned = useIsTurned() && isUpright
+  const isTooLow = useIsTooLow() && hasKeys
 
   // The page itself never scrolls, only what is in it. The address bar of the browser stays where it is then.
   useEffect(() => {
@@ -24,7 +24,7 @@ export default function PhoneFrame({ children, isUpright = false }: PhoneFramePr
   return (
     <main className="fixed inset-0 flex h-[100dvh] flex-col bg-white pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)] dark:bg-gray-900">
       {children}
-      {isTurned && (
+      {isTooLow && (
         <div
           className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-1 bg-white text-center dark:bg-gray-900"
           role="alert"

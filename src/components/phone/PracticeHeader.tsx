@@ -31,7 +31,7 @@ export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, o
   const { t } = useTranslation()
   return (
     // The name and the lines of the icon are what stand at the edges, not the buttons around them.
-    <div className="flex h-[52px] items-center pl-[calc(var(--gutter)-8px)] pr-[calc(var(--gutter)-14px)]">
+    <div className="flex h-[52px] items-center pl-[calc(var(--gutter)-8px)] pr-[calc(var(--gutter)-14px)] low:h-11">
       <Place {...place} onClick={onPlace} />
       <PracticeTabs current={tab} onCurrent={onTab} />
       <button type="button" className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`} aria-label={t('phone.menu')} onClick={onMenu}>
@@ -88,7 +88,7 @@ function Place({ name, detail, shortDetail, onClick }: PracticePlace & { onClick
       disabled={!onClick}
       onClick={onClick}
       aria-label={[name, detail].filter(Boolean).join(' ')}
-      className={`flex h-[52px] min-w-0 flex-1 flex-col items-start justify-center rounded-lg px-2 text-left enabled:active:bg-gray-100 dark:enabled:active:bg-gray-800 ${FOCUS_RING}`}
+      className={`flex h-[52px] min-w-0 flex-1 flex-col items-start justify-center rounded-lg px-2 text-left enabled:active:bg-gray-100 low:h-11 dark:enabled:active:bg-gray-800 ${FOCUS_RING}`}
     >
       <span ref={nameRef} className={`${look} text-gray-900 dark:text-gray-100`}>
         {name}

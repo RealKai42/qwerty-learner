@@ -22,7 +22,7 @@ export default function KeyRow({ actions, children, progress, toast }: KeyRowPro
       <div role="status" className="pointer-events-none absolute inset-x-0 bottom-full z-10 flex justify-center px-gutter">
         {toast}
       </div>
-      <div className="flex h-12 items-center justify-between gap-2 px-gutter pb-0.5">
+      <div className="flex h-12 items-center justify-between gap-2 px-gutter pb-0.5 low:h-11">
         <div className="flex shrink-0 gap-1.5">
           {actions}
           <SplitButton />
@@ -46,7 +46,7 @@ type RowButtonProps = {
   children: ReactNode
 }
 
-/** Its shape shows that it can be pressed. A finger has the whole height of the row. */
+/** A small button beside other things. Its shape shows that it can be pressed. A finger has more height than there is to see. */
 export function RowButton({ onClick, isOn, isMain, disabled, label, className = 'flex', children }: RowButtonProps) {
   return (
     <button

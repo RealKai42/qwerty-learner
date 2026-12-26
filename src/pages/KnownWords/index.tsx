@@ -32,7 +32,13 @@ export default function KnownWordsPage() {
       {allEntries?.length === 0 && (
         <EmptyMessage
           title={t('knownWords.empty')}
-          detail={hotkey && !isPhone ? t('knownWords.emptyDetailWithHotkey', { key: formatHotkey(hotkey) }) : t('knownWords.emptyDetail')}
+          detail={
+            isPhone
+              ? t('knownWords.emptyDetailOnPhone')
+              : hotkey
+              ? t('knownWords.emptyDetailWithHotkey', { key: formatHotkey(hotkey) })
+              : t('knownWords.emptyDetail')
+          }
           onPractice={close}
           art="known"
         />

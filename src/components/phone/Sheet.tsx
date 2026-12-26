@@ -1,3 +1,4 @@
+import { useSwipeDown } from './useSwipeDown'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION } from '@/components/ui/transitions'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
@@ -14,10 +15,11 @@ type SheetProps = {
   children: ReactNode
 }
 
-/** What a phone shows over the page: from the bottom, where the thumbs are. */
+/** What a phone shows over the page: from the bottom, where the thumbs are. On a wide page, it is a window in the middle. */
 export default function Sheet({ isOpen, onClose, title, children }: SheetProps) {
   const { t } = useTranslation()
   useCloseOnBack(isOpen, onClose)
+  const swipeRef = useSwipeDown(onClose)
 
   return (
     <Transition.Root show={isOpen} as={Fragment}>
@@ -25,7 +27,7 @@ export default function Sheet({ isOpen, onClose, title, children }: SheetProps) 
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
           <div className="fixed inset-0 bg-black/40 dark:bg-black/60" />
         </Transition.Child>
-        <div className="fixed inset-x-0 bottom-0 flex max-h-[85dvh] flex-col">
+        <div className="fixed inset-x-0 bottom-0 flex max-h-[85dvh] flex-col wide:inset-y-0 wide:max-h-none wide:justify-center wide:py-4">
           <Transition.Child
             as={Fragment}
             enter="transition ease-out duration-200"
@@ -35,8 +37,12 @@ export default function Sheet({ isOpen, onClose, title, children }: SheetProps) 
             leaveFrom="opacity-100"
             leaveTo="opacity-0 motion-safe:translate-y-8"
           >
-            <Dialog.Panel className="mx-auto flex min-h-0 w-full max-w-lg flex-col rounded-t-2xl bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
-              <header className="flex shrink-0 items-start pl-gutter pr-[calc(var(--gutter)-12px)] pt-2">
+            <Dialog.Panel
+              ref={swipeRef}
+              className="relative mx-auto flex min-h-0 w-full max-w-lg flex-col rounded-t-2xl bg-white text-gray-900 wide:rounded-b-2xl dark:bg-gray-900 dark:text-gray-100"
+            >
+              <span aria-hidden className="absolute left-1/2 top-1.5 h-1 w-9 -translate-x-1/2 rounded-full bg-gray-300 dark:bg-gray-600" />
+              <header className="flex shrink-0 items-start pl-gutter pr-[calc(var(--gutter)-12px)] pt-3">
                 <Dialog.Title className="min-w-0 flex-1 break-words py-2.5 text-[17px] font-semibold leading-6">{title}</Dialog.Title>
                 <button
                   type="button"

@@ -26,7 +26,7 @@ import {
   touchKeys,
   typePhoneWord,
 } from './phone-helpers'
-import { type Page, expect, test } from './setup'
+import { type Locator, type Page, expect, test } from './setup'
 
 test.use(PHONE_OPTIONS)
 
@@ -217,13 +217,13 @@ test('the place moves on when the page closes just after the next word is on the
   }
 })
 
-test('the time stands still while the phone lies on its side', async ({ page }) => {
+test('the time stands still while there is no room for the keys', async ({ page }) => {
   await openWords(page, ['cancel', 'remote'])
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
   const start = Date.now()
   await typePhoneWord(page, 'cancel')
   await touchKeys(page, 'rem')
-  await page.setViewportSize({ width: PHONE.height, height: PHONE.width })
+  await page.setViewportSize(TOO_LOW)
   await expect(page.getByText('把手机竖过来接着打')).toBeVisible()
   await page.waitForTimeout(4000)
   await page.setViewportSize(PHONE)
@@ -278,7 +278,7 @@ test('the place stays over a refresh and a turn of the phone', async ({ page }) 
   await typePhoneWord(page, 'remote')
   await expect.poll(() => readPhoneWord(page)).toBe('govern')
 
-  await page.setViewportSize({ width: PHONE.height, height: PHONE.width })
+  await page.setViewportSize(TOO_LOW)
   await expect(page.getByText('把手机竖过来接着打')).toBeVisible()
   await page.setViewportSize(PHONE)
   await expect.poll(() => readPhoneWord(page)).toBe('govern')
@@ -292,6 +292,13 @@ test('the place stays over a refresh and a turn of the phone', async ({ page }) 
 })
 
 // The sizes that Safari gives a page on an iPhone Duo.
+/** On its side in a browser: the phone of the project, the smallest one, and one that is folded. */
+const ON_ITS_SIDE = [
+  { width: 734, height: 340 },
+  { width: 568, height: 300 },
+  { width: 594, height: 368 },
+]
+const TOO_LOW = { width: 568, height: 260 }
 const FOLDED = { width: 382, height: 580 }
 const UNFOLDED = { width: 951, height: 543 }
 const UNFOLDED_UPRIGHT = { width: 669, height: 825 }
@@ -322,6 +329,86 @@ test('a phone that is unfolded, turned or split keeps the word, and its keys fil
   await touchKeys(page, 'cel')
   await expect.poll(() => readPhoneWord(page)).toBe('remote')
   await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0])
+})
+
+test('on its side, a phone has room for the word, its meaning and the keys', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern', 'numerous'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  for (const viewport of ON_ITS_SIDE) {
+    await page.setViewportSize(viewport)
+    const word = await readPhoneWord(page)
+    const parts = [
+      page.getByTestId('phone-word'),
+      page.getByText(`${word} 的释义`),
+      page.getByText('熟词', { exact: true }),
+      getKey(page, 'q'),
+    ]
+    await expect(async () => {
+      let end = 0
+      for (const part of parts) {
+        const box = await part.boundingBox()
+        expect(box?.y ?? 0).toBeGreaterThanOrEqual(end - 1)
+        end = (box?.y ?? 0) + (box?.height ?? 0)
+      }
+      const lastRow = await getKey(page, 'm').boundingBox()
+      expect((lastRow?.y ?? 0) + (lastRow?.height ?? 0)).toBeLessThanOrEqual(viewport.height)
+    }).toPass({ timeout: 5000 })
+    await typePhoneWord(page, word)
+  }
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0, 0, 0])
+})
+
+/** Real touches, one finger from one place to another. */
+async function swipe(page: Page, from: { x: number; y: number }, down: number, target: Locator) {
+  await target.evaluate(
+    async (element, { from, down }) => {
+      const send = (type: string, y: number) => {
+        // Safari on a computer has no constructor for touches.
+        const touch = { identifier: 1, target: element, clientX: from.x, clientY: y }
+        const event = new Event(type, { bubbles: true, cancelable: true })
+        Object.assign(event, { touches: type === 'touchend' ? [] : [touch], changedTouches: [touch] })
+        element.dispatchEvent(event)
+      }
+      send('touchstart', from.y)
+      for (let step = 1; step <= 8; step++) {
+        await new Promise((resolve) => setTimeout(resolve, 30))
+        send('touchmove', from.y + (down * step) / 8)
+      }
+      await new Promise((resolve) => setTimeout(resolve, 100))
+      send('touchend', from.y + down)
+    },
+    { from, down },
+  )
+}
+
+test('a sheet follows the finger down and closes, but not from the middle of its list', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await page.goto('/')
+  await page.getByRole('button', { name: /^CET-4/ }).tap()
+  const dialog = page.getByRole('dialog')
+  const title = dialog.getByRole('heading', { name: 'CET-4' })
+  await expect(title).toBeVisible()
+  const top = async () => (await title.boundingBox())?.y ?? NaN
+  await page.waitForTimeout(300)
+  const start = await top()
+  const from = { x: 180, y: start + 10 }
+
+  // A short way down, it comes back.
+  await swipe(page, from, 50, title)
+  await expect.poll(top).toBeCloseTo(start, 0)
+
+  // In the middle of the list, a finger that goes down scrolls the list back.
+  const chapter = dialog.getByRole('button', { name: '第 90 章' })
+  await chapter.scrollIntoViewIfNeeded()
+  await swipe(page, from, 250, chapter)
+  expect(await top()).toBeCloseTo(start, 0)
+
+  await swipe(page, from, 250, title)
+  await expect(dialog).toHaveCount(0)
+  // The step in the history has gone with it.
+  await touchKeys(page, 'can')
+  await expect(page.getByTestId('phone-word')).toBeVisible()
 })
 
 test('a wide keyboard can be split for two thumbs, and stays so', async ({ page }) => {
@@ -527,7 +614,6 @@ test('every switch of the menu works, and stays over a refresh', async ({ page }
   }
   const after = before.map(([name, checked]) => [name, String(checked !== 'true')])
   expect(await states()).toEqual(after)
-  await expect(page.locator('html')).toHaveClass(/dark/)
 
   // The fixture sets the pronunciation again on every load.
   await page.getByRole('button', { name: '全部设置' }).click()
@@ -539,6 +625,9 @@ test('every switch of the menu works, and stays over a refresh', async ({ page }
     for (const own of name === '按键和提示音' ? ['打字时播放按键音', '输对或输错时播放提示音'] : [String(name)])
       await expect(page.getByRole('switch', { name: own, exact: true })).toHaveAttribute('aria-checked', String(checked))
   }
+  // Everything about the look is here.
+  await page.getByRole('switch', { name: '深色模式', exact: true }).click()
+  await expect(page.locator('html')).toHaveClass(/dark/)
   await page.reload()
   await expect(page.locator('html')).toHaveClass(/dark/)
   await expect(page.getByRole('switch', { name: '打字时播放按键音', exact: true })).not.toBeChecked()
@@ -569,8 +658,10 @@ for (const [name, type, shown] of [
     await openWords(page, ['cancel', 'remote', 'govern'])
     await openMenu(page)
     await page.getByRole('button', { name: '全部设置' }).click()
-    await page.getByRole('button', { name: '隐藏方式' }).click()
-    await page.getByRole('option', { name, exact: true }).click()
+    await page.getByRole('button', { name: /^隐藏方式/ }).click()
+    await page.getByRole('dialog').getByRole('button', { name, exact: true }).click()
+    // The sheet and its step in the history are gone.
+    await expect(page.getByRole('dialog')).toHaveCount(0)
     await page.getByRole('switch', { name: '默写', exact: true }).click()
     await page.goBack()
     await expect.poll(() => readPhoneWord(page)).toBe(shown)

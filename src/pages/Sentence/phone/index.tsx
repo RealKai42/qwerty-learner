@@ -53,7 +53,7 @@ export default function PhoneSentencePage() {
   const dictionaryName = getDictionaryName(dictionary)
 
   return (
-    <PhoneFrame isUpright={page.isTyping}>
+    <PhoneFrame hasKeys={page.isTyping}>
       {page.hasSaveFailed ? <SaveFailed text={t('sentence.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
       <header className="shrink-0">
         <PracticeHeader

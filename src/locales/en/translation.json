@@ -992,6 +992,7 @@
     "undo": "Undo",
     "empty": "No saved words yet",
     "emptyDetail": "While you practice, click the bookmark next to a word to save it here.",
+    "emptyDetailOnPhone": "While you practice, tap “Save” above the keys to save the word here.",
     "emptyDetailWithHotkey": "While you practice, click the bookmark next to a word or press {{key}} to save it here.",
     "unavailable": "Your saved words could not be loaded",
     "unavailableDetail": "Check that your browser lets this site store data, then refresh the page.",
@@ -1045,6 +1046,7 @@
     "count_other": "{{count}} words, skipped in all dictionaries",
     "empty": "No known words yet",
     "emptyDetail": "While you practice, click the check mark next to a word. All dictionaries will skip it from then on.",
+    "emptyDetailOnPhone": "While you practice, tap “Known” above the keys. All dictionaries will skip the word from then on.",
     "emptyDetailWithHotkey": "While you practice, click the check mark next to a word or press {{key}}. All dictionaries will skip it from then on.",
     "unavailable": "Your known words could not be loaded"
   },

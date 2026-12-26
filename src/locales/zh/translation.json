@@ -992,6 +992,7 @@
     "undo": "撤销",
     "empty": "还没有收藏单词",
     "emptyDetail": "练习时点击单词旁的书签图标，就能把单词加进来。",
+    "emptyDetailOnPhone": "练习时点键盘上方的「生词」，就能把单词加进来。",
     "emptyDetailWithHotkey": "练习时点击单词旁的书签图标，或按 {{key}}，就能把单词加进来。",
     "unavailable": "无法读取生词本",
     "unavailableDetail": "请检查浏览器是否允许本站存储数据，然后刷新页面。",
@@ -1045,6 +1046,7 @@
     "count_other": "{{count}} 词，所有词典的章节都会跳过",
     "empty": "还没有熟词",
     "emptyDetail": "练习时点击单词旁的对勾图标，以后所有词典都会跳过这个词。",
+    "emptyDetailOnPhone": "练习时点键盘上方的「熟词」，以后所有词典都会跳过这个词。",
     "emptyDetailWithHotkey": "练习时点击单词旁的对勾图标，或按 {{key}}，以后所有词典都会跳过这个词。",
     "unavailable": "无法读取熟词"
   },

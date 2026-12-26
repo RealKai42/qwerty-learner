@@ -6,7 +6,7 @@ import { useComputerPage } from '@/components/phone/useComputerPage'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
-import { currentDictIdAtom, hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
+import { currentDictIdAtom, hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
@@ -19,12 +19,10 @@ import IconBookmarks from '~icons/tabler/bookmarks'
 import IconBooks from '~icons/tabler/books'
 import IconReview from '~icons/tabler/calendar-repeat'
 import IconChartBar from '~icons/tabler/chart-bar'
+import IconChevronRight from '~icons/tabler/chevron-right'
 import IconKnown from '~icons/tabler/circle-check'
-import IconInfo from '~icons/tabler/info-circle'
-import IconKeyboard from '~icons/tabler/keyboard'
 import IconList from '~icons/tabler/list'
 import IconNotebook from '~icons/tabler/notebook'
-import IconSettings from '~icons/tabler/settings'
 
 /** The pages beside the practice, and the switches that are needed most. */
 export default function PhoneMenu({ isOpen, ...props }: ContentProps & { isOpen: boolean }) {
@@ -53,7 +51,6 @@ function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
   const [sentenceConfig, setSentenceConfig] = useAtom(sentenceConfigAtom)
   const [keySounds, setKeySounds] = useAtom(keySoundsConfigAtom)
   const [hintSounds, setHintSounds] = useAtom(hintSoundsConfigAtom)
-  const [isDark, setIsDark] = useAtom(isOpenDarkModeAtom)
   const status = useContext(PracticeStatusContext)
   const dispatch = useContext(TypingDispatchContext)
   const currentDictId = useAtomValue(currentDictIdAtom)
@@ -135,17 +132,16 @@ function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
               onChange={() => dispatch({ type: TypingStateActionType.TOGGLE_TRANS_VISIBLE })}
             />
           )}
-          <SettingSwitch label={t('header.darkMode')} checked={isDark} onChange={setIsDark} />
-          <Row Icon={IconSettings} text={t('phone.allSettings')} onClick={open('/settings')} />
-          {openComputerPage && <Row Icon={IconKeyboard} text={t('phone.computerPage')} onClick={openComputerPage} />}
-          <Row Icon={IconInfo} text={t('phone.about')} onClick={open('/about')} />
+          <Row text={t('phone.allSettings')} onClick={open('/settings')} />
+          {openComputerPage && <Row text={t('phone.computerPage')} onClick={openComputerPage} />}
+          <Row text={t('phone.about')} onClick={open('/about')} />
         </SettingGroup>
       </div>
     </>
   )
 }
 
-function Row({ Icon, text, onClick }: Pick<ItemProps, 'Icon' | 'text' | 'onClick'>) {
+function Row({ text, onClick }: Pick<ItemProps, 'text' | 'onClick'>) {
   return (
     <button
       type="button"
@@ -153,7 +149,7 @@ function Row({ Icon, text, onClick }: Pick<ItemProps, 'Icon' | 'text' | 'onClick
       className={`flex min-h-[3rem] w-full items-center justify-between py-2.5 text-left text-[17px] text-gray-800 dark:text-gray-100 ${FOCUS_RING}`}
     >
       {text}
-      <Icon className="h-5 w-5 text-gray-400" />
+      <IconChevronRight className="-mr-1.5 h-5 w-5 text-gray-400" />
     </button>
   )
 }
@@ -161,7 +157,6 @@ function Row({ Icon, text, onClick }: Pick<ItemProps, 'Icon' | 'text' | 'onClick
 type ItemProps = {
   Icon: ComponentType<{ className?: string }>
   text: string
-  /** Zero is on show as well: it says why there is nothing to open. */
   badge?: number
   disabled?: boolean
   onClick: () => void
@@ -177,12 +172,8 @@ function Item({ Icon, text, badge, disabled, onClick }: ItemProps) {
     >
       <Icon className="h-6 w-6 text-gray-500 dark:text-gray-400" />
       <span className="max-w-full truncate px-0.5">{text}</span>
-      {badge !== undefined && (
-        <span
-          className={`absolute left-1/2 top-1.5 ml-1.5 min-w-[1.125rem] rounded-full px-1 text-center text-xs font-semibold leading-[1.125rem] text-white ${
-            badge > 0 ? 'bg-indigo-600 dark:bg-indigo-500' : 'bg-gray-500'
-          }`}
-        >
+      {!!badge && (
+        <span className="absolute left-1/2 top-1.5 ml-1.5 min-w-[1.125rem] rounded-full bg-indigo-600 px-1 text-center text-[12px] font-semibold leading-[1.125rem] text-white dark:bg-indigo-500">
           {badge > 99 ? '99+' : badge}
         </span>
       )}

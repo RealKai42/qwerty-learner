@@ -14,6 +14,7 @@ import type { PosterKind } from './share/posters'
 import { ShareContext } from './share/shareContext'
 import { hasKeyboardStats } from './stats/summarize'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import { toPill } from '@/components/phone/styles'
 import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
@@ -24,6 +25,7 @@ import { recordShareAction } from '@/utils'
 import { toDay } from '@/utils/review/schedule'
 import { useSetAtom } from 'jotai'
 import { useCallback, useMemo, useState } from 'react'
+import type { UIEvent } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import IconShare from '~icons/tabler/share-2'
@@ -59,6 +61,18 @@ export default function Analysis() {
     document.getElementById(`stats-${group}`)?.scrollIntoView({ behavior })
   }
 
+  const [currentGroup, setCurrentGroup] = useState<string>(GROUPS[0])
+  /** The group that fills the upper part of the page. */
+  const followScroll = (event: UIEvent<HTMLElement>) => {
+    const page = event.currentTarget
+    const { top, height } = page.getBoundingClientRect()
+    const isAbove = (group: string) =>
+      (document.getElementById(`stats-${group}`)?.getBoundingClientRect().top ?? Infinity) < top + height / 3
+    // The last one can be too short to get there.
+    const isAtEnd = page.scrollTop > 0 && page.scrollHeight - page.scrollTop - page.clientHeight < 2
+    setCurrentGroup(GROUPS.filter((group) => isAbove(group) || (isAtEnd && document.getElementById(`stats-${group}`))).pop() ?? GROUPS[0])
+  }
+
   const has = {
     words: !!stats && stats.words.length > 0,
     sentences: !!stats && stats.texts.sentences.length > 0,
@@ -70,6 +84,7 @@ export default function Analysis() {
   }
   const isEmpty = !!stats && stats.days.size === 0
   const groups = GROUPS.filter((group) => has[group])
+  const shownGroup = groups.find((group) => group === currentGroup) ?? groups[0]
   return (
     <PageFrame
       title={t('analysis.title')}
@@ -79,16 +94,21 @@ export default function Analysis() {
         !isEmpty && (
           <nav
             aria-label={t('analysis.title')}
-            className="flex phone:-mx-2 phone:min-w-0 phone:flex-1 phone:overflow-x-auto phone:[scrollbar-width:none]"
+            className="flex phone:-mx-1 phone:min-w-0 phone:flex-1 phone:gap-1 phone:overflow-x-auto phone:[scrollbar-width:none]"
           >
             {groups.map((group) => (
               <button
                 key={group}
                 type="button"
+                aria-current={isPhone && group === shownGroup ? 'true' : undefined}
                 onClick={() => showGroup(group)}
-                className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:min-w-[2.75rem] phone:px-2 phone:text-[15px] dark:text-gray-300 dark:hover:bg-gray-800"
+                className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:min-w-[2.75rem] phone:px-0 dark:text-gray-300 dark:hover:bg-gray-800"
               >
-                {t(`analysis.groups.${group}`)}
+                {isPhone ? (
+                  <span className={toPill(group === shownGroup)}>{t(`analysis.groups.${group}`)}</span>
+                ) : (
+                  t(`analysis.groups.${group}`)
+                )}
               </button>
             ))}
           </nav>
@@ -128,6 +148,7 @@ export default function Analysis() {
           <HoverTips>
             <div
               ref={scrollRef}
+              onScroll={isPhone ? followScroll : undefined}
               tabIndex={-1}
               className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column dark:divide-gray-700 dark:border-gray-700`}
             >
