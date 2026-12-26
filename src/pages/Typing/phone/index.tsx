@@ -11,6 +11,7 @@ import PastWords from './PastWords'
 import PhoneHeader from './PhoneHeader'
 import PhoneSound from './PhoneSound'
 import PhoneWord from './PhoneWord'
+import TodaysReview from './TodaysReview'
 import type { TypeResult } from './WordTyping'
 import { createRhythm } from './WordTyping'
 import { allowSound, useCanPlaySound } from './allowSound'
@@ -206,7 +207,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       attempt.firstKeyTime = Math.round(performance.now() - attempt.appearedAt)
       attempt.appearedAt = undefined
     }
-    if (press.start) attempt.isTouched = true
+    if (!press.isHardware) attempt.isTouched = true
     const result = typing.type(press.letter, now, press)
     if (result.kind === 'none') return
 
@@ -230,7 +231,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }
 
   const hasKeySound = isKeySoundOpen && isOpenClickSound
+  // Until then, the word on show is where the user has left the chapter.
+  const hasBegunRef = useRef(false)
   const onTouch = useStableCallback(() => {
+    hasBegunRef.current = true
     if (!isTypingRef.current) {
       isTypingRef.current = true
       later.add(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }))
@@ -243,6 +247,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   const step = useStableCallback((direction: 'prev' | 'next') => {
     later.flush()
+    hasBegunRef.current = true
     loopCountRef.current = 0
     dispatch({ type: TypingStateActionType.STEP_WORD, direction })
   })
@@ -276,7 +281,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     ? t('phone.typeRevealed')
     : isTyping
     ? ''
-    : resumedIndex !== undefined && resumedIndex === index
+    : resumedIndex === index || (index > 0 && !hasBegunRef.current)
     ? t('phone.resumed', { number: index + 1 })
     : isDictation
     ? t('phone.recallTip')
@@ -288,7 +293,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     <div className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]" data-testid="phone-practice">
       <PhoneHeader onStep={step} beforeChange={() => later.flush()} />
       {/* From the bottom up: the word stands right on the keys, where the eyes are. */}
-      <div className="flex min-h-0 flex-1 flex-col justify-end overflow-hidden text-center">
+      <div className="relative flex min-h-0 flex-1 flex-col justify-end overflow-hidden text-center">
+        {!isTyping && <TodaysReview />}
         <PastWords />
         <div
           role="status"

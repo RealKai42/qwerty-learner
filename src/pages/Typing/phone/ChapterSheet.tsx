@@ -62,7 +62,10 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const currentRef = useRef<HTMLButtonElement>(null)
-  useLayoutEffect(() => currentRef.current?.scrollIntoView({ block: 'center' }), [])
+  useLayoutEffect(() => {
+    // Newer browsers return a promise here, which would not do as the end of an effect.
+    currentRef.current?.scrollIntoView({ block: 'center' })
+  }, [])
 
   if (isReviewMode || dictionary.id === DAILY_REVIEW_ID) return null
   // The chapters of a textbook have names.

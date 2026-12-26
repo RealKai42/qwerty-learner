@@ -19,6 +19,8 @@ export type Press = {
   isFacing: boolean
   /** Where the finger came down. A key that was not touched has none. */
   start?: { x: number; y: number }
+  /** From a keyboard that is connected to the phone. */
+  isHardware?: boolean
 }
 
 type FingerOptions = {
@@ -110,9 +112,6 @@ export class Fingers {
     const { getWord, getLayout, onLetter } = this.options
     const word = getWord()
     const { letter, key } = word.read(getLayout(), x, y)
-    onLetter(
-      { letter, key, isRescued: letter !== key, isFacing: isFacing(getLayout(), word.due, x, y), start },
-      now,
-    )
+    onLetter({ letter, key, isRescued: letter !== key, isFacing: isFacing(getLayout(), word.due, x, y), start }, now)
   }
 }

@@ -184,6 +184,29 @@ html.dark *:focus-visible {
   .slider > span:nth-child(2) {
     @apply block h-[18px] w-[18px] cursor-pointer rounded-full border border-gray-300 bg-white shadow-[0_1px_3px_rgb(0_0_0/0.25)] focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-transparent;
   }
+
+  /* A finger needs 44 pixels. */
+  html.phone .listbox-button {
+    @apply h-11 text-base;
+  }
+  html.phone .listbox-options {
+    @apply text-base;
+  }
+  html.phone .listbox-options > li {
+    @apply py-2.5;
+  }
+  html.phone .switch-root::before,
+  html.phone .slider > span:nth-child(2)::before {
+    content: '';
+    @apply absolute -inset-3;
+  }
+  /* Only the knob moves the slider, so that a finger that scrolls the page over it changes nothing. */
+  html.phone .slider {
+    @apply pointer-events-none;
+  }
+  html.phone .slider:not([data-disabled]) > span:nth-child(2) {
+    @apply pointer-events-auto touch-none;
+  }
 }
 
 @keyframes typing {

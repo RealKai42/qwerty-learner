@@ -1,15 +1,16 @@
+import CopyAddress from './CopyAddress'
 import { PHONE_PRIMARY_BUTTON } from './styles'
-import { CopyLinkButton } from '@/components/CopyLink'
 import PageFrame from '@/components/PageFrame'
-import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router-dom'
 
 type NotOnPhoneProps = { page: 'sentences' | 'articles' | 'importDict' | 'ownDict' | 'yearReview' }
 
 /** For a link to something that only a computer has. It says what it is, and gives the same address for a computer. */
 export default function NotOnPhone({ page }: NotOnPhoneProps) {
   const { t } = useTranslation()
-  const practice = useBackToPractice()
+  const navigate = useNavigate()
+  const practice = () => navigate('/', { replace: true })
   return (
     <PageFrame title={t(`phone.notHere.${page}.title`)} onClose={practice}>
       <div className="flex min-h-0 flex-1 flex-col pb-[calc(1rem+env(safe-area-inset-bottom))]">
@@ -20,9 +21,9 @@ export default function NotOnPhone({ page }: NotOnPhoneProps) {
           </p>
         </div>
         <div className="flex flex-col gap-2.5">
-          <CopyLinkButton
+          <CopyAddress
             url={window.location.href}
-            className="!h-[52px] w-full !rounded-xl !bg-gray-100 !text-[17px] !font-semibold !text-gray-900 active:!bg-gray-200 dark:!bg-gray-800 dark:!text-gray-100"
+            className="!h-[52px] !bg-gray-100 !text-[17px] !font-semibold !text-gray-900 active:!bg-gray-200 dark:!bg-gray-800 dark:!text-gray-100"
           />
           <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={practice}>
             {t('phone.notHere.practice')}

@@ -1,0 +1,254 @@
+import { readTable } from './backup-helpers'
+import {
+  PHONE,
+  PHONE_OPTIONS,
+  emulatePhone,
+  openMenu,
+  openWords,
+  phoneResults,
+  readPhoneWord,
+  setBefore,
+  touchKey,
+  touchKeys,
+  typePhoneWord,
+} from './phone-helpers'
+import { expect, test } from './setup'
+
+test.use(PHONE_OPTIONS)
+
+test('a new visitor types the first word after one tap', async ({ page }) => {
+  await emulatePhone(page)
+  await page.goto('/')
+  await expect(page).toHaveURL(/\/mobile$/)
+  await page.getByRole('main').getByRole('link', { name: '开始练习' }).first().click()
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('explosive')
+
+  // The next visit goes on with the practice, and the introduction is still there.
+  await page.goto('/')
+  await expect.poll(() => readPhoneWord(page)).toBe('explosive')
+  await openMenu(page)
+  await page.getByRole('button', { name: '关于', exact: true }).click()
+  await expect(page).toHaveURL(/\/about$/)
+  await page.goBack()
+  await expect.poll(() => readPhoneWord(page)).toBe('explosive')
+})
+
+test('the records say that they are from a phone', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await typePhoneWord(page, 'cancel')
+  await typePhoneWord(page, 'remote')
+  await expect(phoneResults(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'chapterRecords')).length).toBe(1)
+  const words = await readTable(page, 'wordRecords')
+  expect(words.map(({ word, isPhone, wrongCount }) => ({ word, isPhone, wrongCount }))).toEqual([
+    { word: 'cancel', isPhone: true, wrongCount: 0 },
+    { word: 'remote', isPhone: true, wrongCount: 0 },
+  ])
+  const [chapter] = await readTable(page, 'chapterRecords')
+  expect(chapter).toMatchObject({ isPhone: true, wrongCount: 0, wordCount: 2, wordNumber: 2 })
+  expect(chapter.wordRecordIds).toEqual(words.map(({ id }) => id))
+})
+
+test('a keyboard that is connected to the phone leaves the records as they are on a computer', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await page.keyboard.type('cancel', { delay: 30 })
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(1)
+  expect((await readTable(page, 'wordRecords'))[0]).not.toHaveProperty('isPhone')
+})
+
+test('a finger on the key beside is no mistake, and another letter is one', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  // `x` is beside `c`, and `s` beside `a`.
+  await touchKeys(page, 'xcs')
+  await touchKeys(page, 'ancel')
+  await typePhoneWord(page, 'remote')
+  await expect(phoneResults(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0, 0])
+})
+
+test('after a mistake, both going on and starting over are right', async ({ page }) => {
+  await openWords(page, ['numerous', 'govern', 'cancel'])
+  await expect.poll(() => readPhoneWord(page)).toBe('numerous')
+  await touchKeys(page, 'nqumerous')
+  await expect.poll(() => readPhoneWord(page)).toBe('govern')
+  await touchKeys(page, 'goq')
+  await touchKeys(page, 'govern')
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([1, 1])
+})
+
+for (const way of ['skips the word', 'refreshes the page']) {
+  test(`a mistake stays, and says that it is from a phone, when the user ${way}`, async ({ page }) => {
+    await openWords(page, ['cancel', 'remote', 'govern'])
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await touchKeys(page, 'cp')
+    await page.waitForTimeout(100)
+    if (way === 'skips the word') {
+      await page.getByRole('button', { name: '下一个词' }).click()
+      await expect.poll(() => readPhoneWord(page)).toBe('remote')
+    } else {
+      await page.reload()
+      await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    }
+    await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(1)
+    expect((await readTable(page, 'wordRecords'))[0]).toMatchObject({ word: 'cancel', wrongCount: 1, isPhone: true })
+    await page.goto('/error-book')
+    await expect(page.getByText('cancel', { exact: true })).toBeVisible()
+  })
+}
+
+test('the place stays over a refresh and a turn of the phone', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern', 'numerous'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await touchKey(page, 'q')
+  await touchKeys(page, 'cancel')
+  await typePhoneWord(page, 'remote')
+  await expect.poll(() => readPhoneWord(page)).toBe('govern')
+
+  await page.setViewportSize({ width: PHONE.height, height: PHONE.width })
+  await expect(page.getByText('把手机竖过来接着打')).toBeVisible()
+  await page.setViewportSize(PHONE)
+  await expect.poll(() => readPhoneWord(page)).toBe('govern')
+
+  await page.reload()
+  await expect.poll(() => readPhoneWord(page)).toBe('govern')
+  await expect(page.getByText('接着上次，从第 3 个词开始')).toBeVisible()
+  await typePhoneWord(page, 'govern')
+  await typePhoneWord(page, 'numerous')
+  await expect(phoneResults(page).getByRole('listitem')).toHaveText([/cancel/])
+})
+
+test('a touch below the keys is no key', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await page.touchscreen.tap(230, PHONE.height - 2)
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0])
+})
+
+test('the results lead on: from memory, only the missed words, again and to the next chapter', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await touchKeys(page, 'cp')
+  await touchKeys(page, 'ancel')
+  await typePhoneWord(page, 'remote')
+  const results = phoneResults(page)
+  await expect(results.getByText('cancel 的释义')).toBeVisible()
+  for (const name of ['默写本章', '再练这 1 个词', '重复本章']) await expect(results.getByRole('button', { name })).toBeInViewport()
+
+  // A thumb that was still typing does not choose anything.
+  await page.waitForTimeout(600)
+  await results.getByRole('button', { name: '默写本章' }).click()
+  await expect.poll(() => readPhoneWord(page)).toBe('______')
+  await touchKeys(page, 'cancel')
+  await touchKeys(page, 'remotq')
+  // From memory, a wrong letter starts the word over.
+  await touchKeys(page, 'remote')
+  await page.waitForTimeout(600)
+  await results.getByRole('button', { name: '再练这 1 个词' }).click()
+  await expect(page.getByText('1/1', { exact: true })).toBeVisible()
+  await touchKeys(page, 'remote')
+  await expect(results).toBeVisible()
+})
+
+test('every switch of the menu works, and stays over a refresh', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await openMenu(page)
+  const states = async () =>
+    page.getByRole('switch').evaluateAll((switches) => switches.map((item) => [item.getAttribute('aria-label'), item.ariaChecked]))
+  const before = await states()
+  expect(before.length).toBeGreaterThan(2)
+  for (const item of await page.getByRole('switch').all()) await item.click()
+  const after = before.map(([name, checked]) => [name, String(checked !== 'true')])
+  expect(await states()).toEqual(after)
+  await expect(page.locator('html')).toHaveClass(/dark/)
+
+  // The fixture sets the pronunciation again on every load.
+  await page.getByRole('button', { name: '全部设置' }).click()
+  await expect(page).toHaveURL(/\/settings$/)
+  for (const [name, checked] of after) {
+    const inSettings = page.getByRole('switch', { name: name === '按键音' ? '打字时播放按键音' : String(name), exact: true })
+    await expect(inSettings).toHaveAttribute('aria-checked', String(checked))
+  }
+  await page.reload()
+  await expect(page.locator('html')).toHaveClass(/dark/)
+  await expect(page.getByRole('switch', { name: '打字时播放按键音', exact: true })).not.toBeChecked()
+})
+
+test('the back button closes what is open, and nothing more', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+
+  for (const open of [
+    () => openMenu(page),
+    () => page.getByRole('button', { name: /第 1 章/ }).click(),
+    async () => {
+      await openMenu(page)
+      await page.getByRole('button', { name: '支持我们' }).click()
+    },
+  ]) {
+    await open()
+    await expect(page.getByRole('dialog').getByRole('button').first()).toBeVisible()
+    await page.waitForTimeout(400)
+    await page.goBack()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  }
+
+  await openMenu(page)
+  await page.getByRole('button', { name: '错题本' }).click()
+  await expect(page.getByRole('heading', { name: '错题本' })).toBeVisible()
+  await page.goBack()
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+})
+
+for (const [path, title] of Object.entries({
+  '/sentences': '打句子暂时只在电脑上',
+  '/articles': '打文章暂时只在电脑上',
+  '/import-dict': '导入自己的词库要用电脑',
+  '/own-dict?id=my-words': '编辑自己的词库要用电脑',
+  '/2026': '年度回顾要在电脑上看',
+})) {
+  test(`${path} says that it needs a computer, and gives its own address`, async ({ page, baseURL }) => {
+    await emulatePhone(page)
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'clipboard', {
+        value: { writeText: async (text: string) => void Object.assign(window, { __copied: text }) },
+      })
+    })
+    await page.goto(path)
+    await expect(page.getByText(title)).toBeVisible()
+    await page.getByRole('button', { name: '复制链接，到电脑上打开' }).click()
+    await expect(page.getByRole('button', { name: '已复制' })).toBeVisible()
+    expect(await page.evaluate(() => (window as Window & { __copied?: string }).__copied)).toBe(`${baseURL}${path}`)
+    await page.getByRole('button', { name: '先练单词' }).click()
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  })
+}
+
+test('a chapter can be finished without a connection', async ({ page, context }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await context.setOffline(true)
+  await typePhoneWord(page, 'remote')
+  await typePhoneWord(page, 'govern')
+  await expect(phoneResults(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(3)
+})
+
+test('a phone without records says why, and leads to the import', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  for (const path of ['/error-book', '/word-book', '/known-words', '/analysis']) {
+    await page.goto(path)
+    await expect(page.getByText('电脑或其他浏览器里的记录不会自动过来')).toBeVisible()
+  }
+  await page.getByRole('button', { name: '导入备份' }).click()
+  await expect(page.getByRole('button', { name: '选择文件' })).toBeInViewport()
+})

@@ -1,4 +1,5 @@
 import { CopyLinkButton, SITE_URL } from '@/components/CopyLink'
+import CopyAddress from '@/components/phone/CopyAddress'
 import ImportHint from '@/components/phone/ImportHint'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useIsPhoneWidth } from '@/hooks/useIsPhoneWidth'
@@ -24,7 +25,10 @@ export default function StartPractice() {
         <Link to="/" className={`${LINK} ${PRIMARY} h-[52px] w-full rounded-xl text-[17px]`}>
           {t('about.start')}
         </Link>
-        <CopyLinkButton className="mt-2.5 !h-11 w-full !rounded-xl !bg-transparent !text-[15px] !text-gray-600 active:!bg-gray-100 dark:!text-gray-300 dark:active:!bg-gray-800" />
+        <CopyAddress
+          url={SITE_URL}
+          className="mt-2.5 !h-11 !bg-transparent !text-[15px] !text-gray-600 active:!bg-gray-100 dark:!text-gray-300 dark:active:!bg-gray-800"
+        />
         <ImportHint className="mt-2" />
       </>
     )

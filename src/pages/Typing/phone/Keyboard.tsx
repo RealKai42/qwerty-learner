@@ -53,18 +53,22 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
 
   const getKey = (letter: string) => padRef.current?.children[LETTERS.indexOf(letter)]
 
-  useImperativeHandle(ref, () => {
-    let timer = 0
-    return {
-      showWrong(letter) {
-        const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
-        clear()
-        window.clearTimeout(timer)
-        getKey(letter)?.classList.add(style.wrongKey)
-        timer = window.setTimeout(clear, WRONG_TIME)
-      },
-    }
-  }, [])
+  useImperativeHandle(
+    ref,
+    () => {
+      let timer = 0
+      return {
+        showWrong(letter) {
+          const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
+          clear()
+          window.clearTimeout(timer)
+          getKey(letter)?.classList.add(style.wrongKey)
+          timer = window.setTimeout(clear, WRONG_TIME)
+        },
+      }
+    },
+    [],
+  )
 
   useLayoutEffect(() => {
     const area = areaRef.current
@@ -145,7 +149,7 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
       if (isInControl || !/^[a-z]$/i.test(event.key)) return
       const letter = event.key.toLowerCase()
       handlersRef.current.onTouch()
-      handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, event.timeStamp)
+      handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false, isHardware: true }, event.timeStamp)
       handlersRef.current.onRelease()
     }
     window.addEventListener('keydown', onKeyDown)

@@ -95,8 +95,5 @@ export function learnShift(touches: Touch[]): [number, number] | undefined {
   if (touches.length < MIN_TOUCHES) return undefined
   const middle = (values: number[]) => values.sort((a, b) => a - b)[Math.floor(values.length / 2)]
   const limit = (value: number, max: number) => Math.max(-max, Math.min(max, value))
-  return [
-    limit(middle(touches.map(({ dx }) => dx)), MAX_SHIFT.x),
-    limit(middle(touches.map(({ dy }) => dy)), MAX_SHIFT.y),
-  ]
+  return [limit(middle(touches.map(({ dx }) => dx)), MAX_SHIFT.x), limit(middle(touches.map(({ dy }) => dy)), MAX_SHIFT.y)]
 }

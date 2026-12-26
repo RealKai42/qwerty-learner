@@ -35,11 +35,7 @@ function PhoneSound({ word, canAutoPlay }: PhoneSoundProps) {
   const phonetic = phoneticConfig.isOpen && stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : word.usphone)
   const text = (
     <span className="truncate">
-      {phonetic
-        ? `${t(phoneticConfig.type === 'uk' ? 'phonetic.uk' : 'phonetic.us')} [${phonetic}]`
-        : isOpen
-        ? t('phone.listenAgain')
-        : ''}
+      {phonetic ? `${t(phoneticConfig.type === 'uk' ? 'phonetic.uk' : 'phonetic.us')} [${phonetic}]` : isOpen ? t('phone.listenAgain') : ''}
     </span>
   )
   const look = 'flex h-11 min-w-0 items-center justify-center gap-2 rounded-lg px-3 text-base text-gray-500 dark:text-gray-400'
@@ -58,11 +54,7 @@ function PhoneSound({ word, canAutoPlay }: PhoneSoundProps) {
       }}
     >
       {text}
-      <SoundPicture
-        animated={isPlaying}
-        error={hasFailed ? t('common.pronunciationFailed') : undefined}
-        className="h-5 w-5 shrink-0"
-      />
+      <SoundPicture animated={isPlaying} error={hasFailed ? t('common.pronunciationFailed') : undefined} className="h-5 w-5 shrink-0" />
     </button>
   )
 }

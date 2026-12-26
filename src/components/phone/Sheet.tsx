@@ -23,7 +23,7 @@ export default function Sheet({ isOpen, onClose, title, children }: SheetProps) 
     <Transition.Root show={isOpen} as={Fragment}>
       <Dialog as="div" className="relative z-50" onClose={onClose}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-          <div className="fixed inset-0 bg-black/35 dark:bg-black/60" />
+          <div className="bg-black/35 fixed inset-0 dark:bg-black/60" />
         </Transition.Child>
         <div className="fixed inset-x-0 bottom-0 flex max-h-[85dvh] flex-col">
           <Transition.Child

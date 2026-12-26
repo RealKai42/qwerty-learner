@@ -90,7 +90,7 @@ function Content({ onClose }: { onClose: () => void }) {
             setDonationDialog({ source: 'header' })
           }}
         />
-        <Item Icon={IconInfo} text={t('footer.links.about')} onClick={open('/about')} />
+        <Item Icon={IconInfo} text={t('phone.about')} onClick={open('/about')} />
       </nav>
       <div className="mt-2 border-t border-gray-200 pt-1 dark:border-gray-700">
         <SettingGroup>
