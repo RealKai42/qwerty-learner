@@ -517,6 +517,8 @@ test('the same chapter in another tab does not end it, and keeps its place', asy
   await expect.poll(() => readWord(tab)).toBe('remote')
   await tab.evaluate(() => window.dispatchEvent(new Event('blur')))
   await expect(tab.getByText('按任意键继续')).toBeVisible()
+  // The place is saved with the next word, and once more when the record of the last one is in the database.
+  await expect.poll(async () => (await readStorage(tab, 'chapterProgress'))?.stats.wordRecordIds).toHaveLength(1)
   const place = await readStorage(tab, 'chapterProgress')
   expect(place).toMatchObject({ dictId: 'cet6', chapter: 0, index: 1 })
 
