@@ -1,3 +1,5 @@
+import { flushSync } from 'react-dom'
+
 /** Work that can wait until the letter that was typed is on the screen: sounds, records, and the rest of the page. */
 export class AfterPaint {
   private tasks: (() => void)[] = []
@@ -6,7 +8,8 @@ export class AfterPaint {
 
   constructor() {
     // A frame callback still runs before the frame is painted. A message that is sent there comes after it.
-    this.channel.port1.onmessage = () => this.flush()
+    // React would draw what comes of it in another task, and a page that closes before that would lose the place in the chapter.
+    this.channel.port1.onmessage = () => flushSync(() => this.flush())
   }
 
   add(task: () => void) {

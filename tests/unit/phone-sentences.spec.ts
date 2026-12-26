@@ -164,6 +164,19 @@ test('a look at a hidden word is kept with the sentence', () => {
   expect(results[0].mistakes).toEqual([{ word: 'We', count: 0, isPeeked: true }])
 })
 
+test('a finger that stays down looks at one word only', () => {
+  const { typer, results, type } = practise(['We had fun.'], { hides: 'all' })
+  typer.setPeeking(true)
+  type('we')
+  expect(typer.getShownLength(typer.words[1])).toBe(0)
+  typer.setPeeking(false)
+  type('had')
+  typer.setPeeking(true)
+  expect(typer.getShownLength(typer.words[2])).toBe(Infinity)
+  type('fun')
+  expect(results[0].mistakes).toEqual(['We', 'fun'].map((word) => ({ word, count: 0, isPeeked: true })))
+})
+
 test('the mistakes of a sentence are there again after a refresh', () => {
   const before = practise(['We had fun.'])
   before.type('wehk')

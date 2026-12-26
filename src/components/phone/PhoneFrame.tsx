@@ -1,13 +1,8 @@
+import { useIsTurned } from './useIsTurned'
 import { DonationDialog } from '@/components/Donation'
 import type { ReactNode } from 'react'
-import { useEffect, useSyncExternalStore } from 'react'
+import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
-
-const lowLandscape = window.matchMedia('(orientation: landscape) and (max-height: 480px)')
-const subscribe = (onChange: () => void) => {
-  lowLandscape.addEventListener?.('change', onChange)
-  return () => lowLandscape.removeEventListener?.('change', onChange)
-}
 
 type PhoneFrameProps = {
   children: ReactNode
@@ -18,7 +13,7 @@ type PhoneFrameProps = {
 /** The whole screen of a phone, with nothing around the page. */
 export default function PhoneFrame({ children, isUpright = false }: PhoneFrameProps) {
   const { t } = useTranslation()
-  const isTurned = useSyncExternalStore(subscribe, () => lowLandscape.matches) && isUpright
+  const isTurned = useIsTurned() && isUpright
 
   // The page itself never scrolls, only what is in it. The address bar of the browser stays where it is then.
   useEffect(() => {

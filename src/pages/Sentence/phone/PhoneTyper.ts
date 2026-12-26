@@ -278,6 +278,8 @@ export class PhoneTyper implements LineTyper {
 
   private finishWord(letter: string, now: number) {
     const { word } = this
+    // A finger that stays down asked for this word, not for the ones after it.
+    this.isPeeking = false
     this.emit('onWordTyped', word)
     let next = this.current + 1
     while (this.words[next]?.line === word.line && !this.words[next].hasKeys) this.words[next++].version++
