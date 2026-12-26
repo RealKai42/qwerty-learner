@@ -38,7 +38,8 @@ function PhoneSound({ word, canAutoPlay }: PhoneSoundProps) {
       {phonetic ? `${t(phoneticConfig.type === 'uk' ? 'phonetic.uk' : 'phonetic.us')} [${phonetic}]` : isOpen ? t('phone.listenAgain') : ''}
     </span>
   )
-  const look = 'flex h-11 min-w-0 items-center justify-center gap-2 rounded-lg px-3 text-base text-gray-500 dark:text-gray-400'
+  const look =
+    'flex h-11 min-w-0 items-center justify-center gap-2 rounded-lg px-3 text-base text-gray-500 dark:text-gray-400 max-[340px]:gap-1.5 max-[340px]:px-1.5 max-[340px]:text-sm'
   if (!isOpen) return <p className={look}>{text}</p>
 
   return (

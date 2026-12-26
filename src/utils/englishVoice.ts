@@ -46,19 +46,26 @@ let reading = 0
 let timer = 0
 // Chrome can forget an utterance that nothing refers to, and then its events never come.
 let current: SpeechSynthesisUtterance | undefined
+/** Whether something was cut off in this turn. The browser says at once that it is quiet. */
+let hasJustCancelled = false
 
 export function stopSpeaking() {
   reading += 1
   window.clearTimeout(timer)
   current = undefined
-  getSynth()?.cancel()
+  const synth = getSynth()
+  if (!synth) return
+  if (synth.speaking || synth.pending) {
+    hasJustCancelled = true
+    window.setTimeout(() => (hasJustCancelled = false), 0)
+  }
+  synth.cancel()
 }
 
 /** Reads an English text with a voice of the system, instead of the one before. */
 export function speakEnglish(text: string, options: SpeakOptions) {
   const synth = getSynth()
   if (!synth) return options.onFailure?.()
-  const isBusy = synth.speaking || synth.pending
   stopSpeaking()
   const id = reading
 
@@ -122,7 +129,7 @@ export function speakEnglish(text: string, options: SpeakOptions) {
   if (sortEnglishVoices(synth.getVoices(), options.isBritish).length === 0) {
     synth.addEventListener?.('voiceschanged', onVoices)
     timer = window.setTimeout(() => start(true), VOICES_TIMEOUT)
-  } else if (isBusy) {
+  } else if (hasJustCancelled) {
     // Some browsers drop what is said in the same turn as `cancel`.
     timer = window.setTimeout(() => start(true), 0)
   } else start(true)

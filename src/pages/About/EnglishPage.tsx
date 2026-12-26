@@ -1,4 +1,5 @@
 import StartPractice from './StartPractice'
+import { SupportDialog } from './Support'
 import { AboutFooter, AboutHeader } from './frame'
 import { useLeaveWithEscape } from './useLeaveWithEscape'
 import logo from '@/assets/logo.svg'
@@ -39,6 +40,7 @@ export default function EnglishAboutPage() {
         </ul>
       </main>
       <AboutFooter className={WRAPPER} />
+      <SupportDialog />
     </div>
   )
 }

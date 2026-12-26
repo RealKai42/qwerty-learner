@@ -220,6 +220,7 @@
     },
     "calendar": {
       "label": "练习日历，用方向键选一天",
+      "labelOnPhone": "练习日历，点一天看练了什么",
       "none": "没有练习"
     },
     "day": {
@@ -892,7 +893,11 @@
     "restart": "重新开始",
     "restarted": "已重新开始本章",
     "resumed": "从第 {{number}} 个词继续",
-    "fromBeginning": "从头开始"
+    "fromBeginning": "从头开始",
+    "nextChapter": "{{from}}打完了，接着{{to}}",
+    "backTo": "回{{name}}",
+    "lastChapterDone": "最后一章打完了，可以再打一遍，或换一本词典",
+    "reviewDone": "{{review}}做完了，接着{{name}}"
   },
   "dictation": {
     "hideAll": "全部隐藏",
@@ -1045,6 +1050,7 @@
     "tooltip": "练过的词，今天该复习 {{total}} 个",
     "note": "看释义默写。想不起来就按住 {{key}} 看答案，这个词明天会再来",
     "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案，这个词明天会再来",
+    "noteOnPhone": "看释义默写。想不起来，按住横线看一眼，这个词明天会再来",
     "introTitle": "现在每天可以复习学过的词",
     "introDetail": "练过的词会隔 {{days}} 天再来，打错或看过答案就从头开始。每次最多 20 个，看着释义默写。以前的练习记录也算在内。",
     "introKnown": "已经很熟的词，点单词旁的对勾，以后就不再出现。",
@@ -1499,6 +1505,7 @@
     "start": "再练这 {{total}} 个词",
     "note": "看释义默写。想不起来就按住 {{key}} 看答案",
     "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案",
+    "noteOnPhone": "看释义默写。想不起来，按住横线看一眼",
     "allRight": "这 {{total}} 个词都默写对了",
     "allTyped": "这 {{total}} 个词都打对了",
     "left": "对了 {{right}} 个，还有 {{total}} 个",
@@ -1518,6 +1525,7 @@
     "about": "关于",
     "ownDictsDetail": "在电脑上把单词表导入成词库，存一份备份，再到手机的「设置」里导入，就能在这里练。",
     "menu": "菜单",
+    "typingSounds": "按键和提示音",
     "listenAgain": "再听一遍",
     "typeRevealed": "看着打一遍，再往下走",
     "recallTip": "想不起来，按住横线看一眼",

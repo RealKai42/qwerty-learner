@@ -126,6 +126,26 @@ test('a review that is left halfway keeps the place in the chapter, and offers i
   await expect.poll(() => readWord(page)).toBe(hidden('salary'))
 })
 
+test('a review whose dictionary loads slowly does not open after the user has left', async ({ page }) => {
+  let release: () => void = () => undefined
+  const isReleased = new Promise<void>((resolve) => (release = resolve))
+  await page.route('**/dicts/CET6_T.json', async (route) => {
+    await isReleased
+    await route.fallback()
+  })
+  await openWithRecords(page, [{ word: 'numerous', daysAgo: 1, dict: 'cet6' }])
+  const requested = page.waitForRequest('**/dicts/CET6_T.json')
+  await reviewButton(page, 1).click()
+  await requested
+  await page.getByRole('link', { name: 'CET-4' }).click()
+  await expect(page).toHaveURL(/\/gallery/)
+  const loaded = page.waitForResponse('**/dicts/CET6_T.json')
+  release()
+  await loaded
+  await page.waitForTimeout(500)
+  await expect(page).toHaveURL(/\/gallery/)
+})
+
 test('a review has at most 20 words, and more on request', async ({ page }) => {
   const words = 'cancel explosive numerous govern analyse discourage resemble remote salary pollution'
     .concat(' pretend kettle wreck drunk calculate persistent sake conceal audience meanwhile surgery lens')

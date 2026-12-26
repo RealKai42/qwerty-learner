@@ -33,11 +33,13 @@ import {
 } from '@/store'
 import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
+import { leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
+import { holdResults } from '@/utils/openResults'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
@@ -189,6 +191,19 @@ const App: React.FC = () => {
     if (!missedPractice) chapterLogUploader()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.isFinished])
+
+  // Until the results are gone, this tab stays where it is, and so do the others.
+  const hasResults = state.isFinished || missedPractice !== null
+  useEffect(() => (hasResults ? holdResults() : undefined), [hasResults])
+  const leaveFinished = useSetAtom(leaveFinishedAtom)
+  const hasResultsRef = useRef(false)
+  hasResultsRef.current = hasResults
+  useEffect(
+    () => () => {
+      if (hasResultsRef.current) leaveFinished()
+    },
+    [leaveFinished],
+  )
 
   // The part of a second that a pause cuts off counts after it. Many short pauses would raise the speed otherwise.
   const unfinishedSecondRef = useRef(0)

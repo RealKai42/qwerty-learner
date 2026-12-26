@@ -8,9 +8,8 @@ import PhoneHeader from './PhoneHeader'
 import style from './index.module.css'
 import { donationDialogAtom } from '@/components/Donation'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
-import { activeDictationConfigAtom } from '@/store'
 import { formatDuration, recordOpenInfoPanelAction } from '@/utils'
-import { useAtomValue, useSetAtom } from 'jotai'
+import { useSetAtom } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
 import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -24,17 +23,9 @@ export default function PhoneResults() {
   const { t } = useTranslation()
   const shownAtRef = useRef(performance.now())
   const setDonationDialog = useSetAtom(donationDialogAtom)
-  const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
   const results = useResults()
   const { state, listedWords, missedWords, practicedCount, summary, canRepeat, canPracticeMissed, isDailyReview, isReviewMode } = results
 
-  // The words were on show, so the next step is to type them from memory. After that, the ones that were missed.
-  const main =
-    canRepeat && !isDictation && practicedCount > 0
-      ? 'dictate'
-      : canPracticeMissed && (isDictation || results.isMissedPractice)
-      ? 'missed'
-      : 'next'
   const nextText = isReviewMode
     ? t('result.others')
     : isDailyReview && results.previous
@@ -43,16 +34,17 @@ export default function PhoneResults() {
     ? t(results.listPage.back)
     : t(results.isLastChapter ? 'result.otherDictionary' : 'result.next')
 
-  const actions: { id: string; text: string; action: () => void }[] = [
-    ...(canRepeat ? [{ id: 'dictate', text: t('result.dictation'), action: results.dictate }] : []),
+  const others: { id: string; text: string; action: () => void }[] = [
+    ...(canRepeat
+      ? [
+          { id: 'repeat', text: t('result.repeat'), action: results.repeat },
+          { id: 'dictate', text: t('result.dictation'), action: results.dictate },
+        ]
+      : []),
     ...(canPracticeMissed
       ? [{ id: 'missed', text: t('missedPractice.start', { total: missedWords.length }), action: results.practiceMissed }]
       : []),
-    { id: 'next', text: nextText, action: results.goNext },
-    ...(canRepeat ? [{ id: 'repeat', text: t('result.repeat'), action: results.repeat }] : []),
   ]
-  const mainAction = actions.find(({ id }) => id === main)
-  const others = actions.filter(({ id }) => id !== main)
 
   const ignoreEarlyTap = (event: MouseEvent) => {
     if (performance.now() - shownAtRef.current > GRACE_TIME) return
@@ -85,12 +77,16 @@ export default function PhoneResults() {
             <ul className="mt-4 divide-y divide-gray-200 border-t border-gray-200 dark:divide-gray-700 dark:border-gray-700">
               {listedWords.map(({ word, wrongCount, isPeeked }) => (
                 <li key={word.name} className="py-2.5">
-                  <p className={`break-words font-mono text-[17px] leading-snug ${wrongCount > 0 ? UNTYPED : TYPED}`}>{word.name}</p>
-                  {(wrongCount > 0 || isPeeked) && (
-                    <p className="mt-0.5 text-sm text-gray-500 dark:text-gray-400">
-                      {wrongCount > 0 ? t('errorBook.mistakeCount', { count: wrongCount }) : t('sentence.result.peeked')}
+                  <div className="flex flex-wrap items-baseline gap-x-2.5">
+                    <p className={`min-w-0 break-words font-mono text-[17px] leading-snug ${wrongCount > 0 ? UNTYPED : TYPED}`}>
+                      {word.name}
                     </p>
-                  )}
+                    {(wrongCount > 0 || isPeeked) && (
+                      <p className="text-sm text-gray-500 dark:text-gray-400">
+                        {wrongCount > 0 ? t('errorBook.mistakeCount', { count: wrongCount }) : t('sentence.result.peeked')}
+                      </p>
+                    )}
+                  </div>
                   <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-gray-600 dark:text-gray-300">{word.trans.join('；')}</p>
                 </li>
               ))}
@@ -117,7 +113,7 @@ export default function PhoneResults() {
                 key={id}
                 type="button"
                 onClick={action}
-                className={`${PHONE_BUTTON} !h-12 !text-[15px] ${others.length % 2 === 1 && i === 0 ? 'col-span-2' : ''}`}
+                className={`${PHONE_BUTTON} !h-12 !text-[15px] ${others.length % 2 === 1 && i === others.length - 1 ? 'col-span-2' : ''}`}
               >
                 <span className="truncate">{text}</span>
               </button>
@@ -126,11 +122,9 @@ export default function PhoneResults() {
               <MoreReviewButton total={results.reviewResult.moreCount} className={`${PHONE_BUTTON} col-span-2 !h-12 !text-[15px]`} />
             )}
             {isReviewMode && <ReviewMoreButton className={`${PHONE_BUTTON} col-span-2 !h-12 !text-[15px]`} />}
-            {mainAction && (
-              <button type="button" onClick={mainAction.action} className={`${PHONE_PRIMARY_BUTTON} col-span-2`}>
-                <span className="truncate">{mainAction.text}</span>
-              </button>
-            )}
+            <button type="button" onClick={results.goNext} className={`${PHONE_PRIMARY_BUTTON} col-span-2`}>
+              <span className="truncate">{nextText}</span>
+            </button>
           </div>
         </div>
       </section>

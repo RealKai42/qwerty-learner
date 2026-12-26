@@ -90,7 +90,8 @@ export const test = base.extend<Fixtures>({
       ;(window as Window & { __pronPlays?: string[] }).__pronPlays = plays
       const originalPlay = HTMLAudioElement.prototype.play
       HTMLAudioElement.prototype.play = function play(this: HTMLAudioElement) {
-        const src = this.currentSrc || this.src
+        // The current one is still the one before when the source has just changed.
+        const src = this.src || this.currentSrc
         // Safari needs a silent one during a key, so that a sound can play later.
         if (src.includes('dictvoice') && !this.muted) {
           plays.push(new URL(src).searchParams.get('audio') ?? '')

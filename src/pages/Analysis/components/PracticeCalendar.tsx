@@ -53,7 +53,7 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
       ref={ref}
       // One stop for the keyboard instead of one for each day. The details beside it are read out when they change.
       role="application"
-      aria-label={t('analysis.calendar.label')}
+      aria-label={t(isPhone ? 'analysis.calendar.labelOnPhone' : 'analysis.calendar.label')}
       tabIndex={0}
       onKeyDown={onKeyDown}
       className="rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-4 phone:-mx-4 phone:overflow-x-auto phone:px-4 phone:[scrollbar-width:none] dark:focus-visible:ring-offset-gray-900"

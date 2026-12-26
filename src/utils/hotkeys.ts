@@ -1,3 +1,4 @@
+import { isPhone } from '@/hooks/useIsPhone'
 import i18n from '@/i18n'
 import { CTRL } from '@/utils'
 
@@ -61,9 +62,9 @@ export function formatHotkey(hotkey: string): string {
     .join(' + ')
 }
 
-/** Add the hotkey to a tooltip, or leave the tooltip alone when there is none. */
+/** Add the hotkey to a tooltip, or leave the tooltip alone when there is none, or no keyboard to press it on. */
 export function withHotkey(text: string, hotkey: string): string {
-  return hotkey ? i18n.t('hotkeys.tooltip', { text, key: formatHotkey(hotkey) }) : text
+  return hotkey && !isPhone() ? i18n.t('hotkeys.tooltip', { text, key: formatHotkey(hotkey) }) : text
 }
 
 /** Keys that browsers keep for tabs, reload and the address bar, or that would be missed if a page took them. */

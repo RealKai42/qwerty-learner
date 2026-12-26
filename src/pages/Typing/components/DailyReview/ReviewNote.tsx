@@ -1,3 +1,4 @@
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { activeDictationConfigAtom, currentDictIdAtom, hotkeyConfigAtom, missedPracticeAtom } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { formatHotkey } from '@/utils/hotkeys'
@@ -11,12 +12,13 @@ export default function ReviewNote({ className = '' }: { className?: string }) {
   const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
   const { peek } = useAtomValue(hotkeyConfigAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  const isPhone = useIsPhone()
   if (!(isDailyReview || isMissedPractice) || !isDictation) return null
   const texts = isMissedPractice ? 'missedPractice' : 'dailyReview'
 
   return (
     <p className={`pointer-events-none text-sm text-gray-500 dark:text-gray-400 ${className}`}>
-      {peek ? t(`${texts}.note`, { key: formatHotkey(peek) }) : t(`${texts}.noteWithoutHotkey`)}
+      {isPhone ? t(`${texts}.noteOnPhone`) : peek ? t(`${texts}.note`, { key: formatHotkey(peek) }) : t(`${texts}.noteWithoutHotkey`)}
     </p>
   )
 }

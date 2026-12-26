@@ -1,5 +1,6 @@
 import {
   START,
+  addData,
   chapterRecord,
   chooseBackup,
   mergeButton,
@@ -296,7 +297,8 @@ test('the results lead on: from memory, only the missed words, again and to the 
   await typePhoneWord(page, 'remote')
   const results = phoneResults(page)
   await expect(results.getByText('cancel 的释义')).toBeVisible()
-  for (const name of ['默写本章', '再练这 1 个词', '重复本章']) await expect(results.getByRole('button', { name })).toBeInViewport()
+  for (const name of ['默写本章', '再练这 1 个词', '重复本章', '下一章'])
+    await expect(results.getByRole('button', { name })).toBeInViewport()
 
   // A thumb that was still typing does not choose anything.
   await page.waitForTimeout(600)
@@ -339,12 +341,140 @@ test('every switch of the menu works, and stays over a refresh', async ({ page }
   for (const [name, checked] of after) {
     // As on a computer, this one belongs to the visit.
     if (name === '释义') continue
-    const inSettings = page.getByRole('switch', { name: name === '按键音' ? '打字时播放按键音' : String(name), exact: true })
-    await expect(inSettings).toHaveAttribute('aria-checked', String(checked))
+    // One switch in the menu, and two in the settings.
+    for (const own of name === '按键和提示音' ? ['打字时播放按键音', '输对或输错时播放提示音'] : [String(name)])
+      await expect(page.getByRole('switch', { name: own, exact: true })).toHaveAttribute('aria-checked', String(checked))
   }
   await page.reload()
   await expect(page.locator('html')).toHaveClass(/dark/)
   await expect(page.getByRole('switch', { name: '打字时播放按键音', exact: true })).not.toBeChecked()
+})
+
+test('the sounds of the keys and the results are one switch in the menu, which is on for either of them', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await openMenu(page)
+  const both = page.getByRole('switch', { name: '按键和提示音', exact: true })
+  await expect(both).toBeChecked()
+  await page.getByRole('button', { name: '全部设置' }).click()
+  await page.getByRole('switch', { name: '打字时播放按键音', exact: true }).click()
+  await page.goBack()
+  await openMenu(page)
+  await expect(both).toBeChecked()
+  await both.click()
+  await expect(both).not.toBeChecked()
+  const isOpen = (key: string) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) ?? '{}').isOpen, key)
+  expect([await isOpen('keySoundsConfig'), await isOpen('hintSoundsConfig')]).toEqual([false, false])
+})
+
+for (const [name, type, shown] of [
+  ['全部隐藏', 'hideAll', '______'],
+  ['隐藏元音', 'hideVowel', 'c_nc_l'],
+  ['隐藏辅音', 'hideConsonant', '_a__e_'],
+]) {
+  test(`${name} hides these letters, and the record says so`, async ({ page }) => {
+    await openWords(page, ['cancel', 'remote', 'govern'])
+    await openMenu(page)
+    await page.getByRole('button', { name: '全部设置' }).click()
+    await page.getByRole('button', { name: '隐藏方式' }).click()
+    await page.getByRole('option', { name, exact: true }).click()
+    await page.getByRole('switch', { name: '默写', exact: true }).click()
+    await page.goBack()
+    await expect.poll(() => readPhoneWord(page)).toBe(shown)
+    // The word after it does not help.
+    await expect(page.getByRole('button', { name: '下一个词' })).toContainText('______')
+
+    const box = await page.getByTestId('phone-word').boundingBox()
+    if (!box) throw new Error('There is no word')
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+    await page.mouse.down()
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await page.mouse.up()
+    await expect.poll(() => readPhoneWord(page)).toBe(shown)
+
+    await touchKeys(page, 'cancel')
+    await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ dictation }) => dictation)).toEqual([type])
+  })
+}
+
+test('a random dictation keeps its choice until the word is typed', async ({ page }) => {
+  await openWords(page, ['cancellation', 'remote'], { wordDictationConfig: undefined })
+  await page.addInitScript(() =>
+    localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen: true, type: 'randomHide', openBy: 'user' })),
+  )
+  await page.reload()
+  await expect.poll(() => readPhoneWord(page)).toMatch(/^[a-z_]{12}$/)
+  const before = await readPhoneWord(page)
+  await touchKeys(page, 'can')
+  await expect.poll(() => readPhoneWord(page)).toBe(`can${before.slice(3)}`)
+  await touchKeys(page, 'cellation')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ dictation }) => dictation)).toEqual(['randomHide'])
+})
+
+test('the example and the names of the words beside this one can be turned off', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await page.goto('/')
+  await expect(page.getByTestId('example')).toBeVisible()
+  await expect(page.getByRole('button', { name: '下一个词' })).toContainText('explosive')
+  await page.goto('/settings')
+  await page.getByRole('switch', { name: '例句', exact: true }).click()
+  await page.getByRole('switch', { name: '上一个 / 下一个单词', exact: true }).click()
+  await page.goto('/')
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await expect(page.getByTestId('example')).toHaveCount(0)
+  await expect(page.getByRole('button', { name: '下一个词' })).not.toContainText('explosive')
+})
+
+test('nothing on a phone names a key of a keyboard', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true, hasSeenReviewIntro: true })
+  // Also what only a screen reader says, and what is there for a pointer.
+  const findKeys = () =>
+    page.evaluate(() => {
+      const labels = [...document.querySelectorAll('[aria-label], [title], [data-tip], [placeholder]')].flatMap((element) =>
+        ['aria-label', 'title', 'data-tip', 'placeholder'].map((name) => element.getAttribute(name) ?? ''),
+      )
+      const texts = [...document.querySelectorAll('#root *, [role="dialog"] *')].flatMap((element) =>
+        [...element.childNodes].filter(({ nodeType }) => nodeType === Node.TEXT_NODE).map(({ textContent }) => textContent ?? ''),
+      )
+      return [...labels, ...texts].filter((text) => /\b(Tab|Ctrl|Control|Cmd|Shift|Enter|Esc|Command)\b|⌘|快捷键|回车|方向键/.test(text))
+    })
+  await page.goto('/')
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await addData(page, { wordRecords: [wordRecord('remote', START, { id: 1, wrongCount: 1 })] })
+  await page.getByRole('button', { name: '今日复习 1 词' }).click()
+  await expect(page.getByText('看释义默写。想不起来，按住横线看一眼，这个词明天会再来')).toBeVisible()
+  expect(await findKeys()).toEqual([])
+  await openMenu(page)
+  expect(await findKeys()).toEqual([])
+
+  for (const path of ['/settings', '/gallery', '/error-book', '/word-book', '/known-words', '/analysis']) {
+    await page.goto(path)
+    await expect(page.getByRole('button').first()).toBeVisible()
+    await page.waitForTimeout(300)
+    expect(await findKeys(), path).toEqual([])
+  }
+})
+
+test('the words of the chapter are in the menu, and stay a secret from memory', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await typePhoneWord(page, 'cancel')
+  await page.getByRole('button', { name: '默写', exact: true }).click()
+  await openMenu(page)
+  await page.getByRole('button', { name: '词表', exact: true }).click()
+  const list = page.getByRole('dialog')
+  await expect(list.getByRole('listitem')).toHaveCount(3)
+  await expect(list.getByText('cancel', { exact: true })).toBeVisible()
+  await expect(list.getByText('govern', { exact: true })).toBeHidden()
+  await list
+    .getByRole('button', { name: /第 3 个/ })
+    .first()
+    .tap()
+  await expect(list.getByText('govern', { exact: true })).toBeVisible()
+  // The back button closes the list, and the menu before it does not come back.
+  await page.goBack()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect.poll(() => readPhoneWord(page)).toBe('______')
 })
 
 test('the back button closes what is open, and nothing more', async ({ page }) => {

@@ -6,9 +6,17 @@ import { LOOP_TIMES, getLoopName } from '@/pages/Typing/components/LoopWordSwitc
 import DataSetting from '@/pages/Typing/components/Setting/DataSetting'
 import SoundSetting from '@/pages/Typing/components/Setting/SoundSetting'
 import ViewSetting from '@/pages/Typing/components/Setting/ViewSetting'
-import { activeDictationConfigAtom, loopWordConfigAtom, randomConfigAtom } from '@/store'
+import { DICTATION_TYPES } from '@/pages/Typing/hiddenLetters'
+import {
+  activeDictationConfigAtom,
+  isShowExampleAtom,
+  isShowPrevAndNextWordAtom,
+  loopWordConfigAtom,
+  randomConfigAtom,
+  wordDictationConfigAtom,
+} from '@/store'
 import type { LoopWordTimesOption } from '@/typings'
-import { useAtom } from 'jotai'
+import { useAtom, useSetAtom } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocation } from 'react-router-dom'
@@ -18,6 +26,9 @@ export default function PhoneSettingsPage() {
   const { t } = useTranslation()
   const { hash } = useLocation()
   const [dictation, setDictation] = useAtom(activeDictationConfigAtom)
+  const setDictationConfig = useSetAtom(wordDictationConfigAtom)
+  const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
+  const [isShowPrevAndNextWord, setIsShowPrevAndNextWord] = useAtom(isShowPrevAndNextWordAtom)
   const [random, setRandom] = useAtom(randomConfigAtom)
   const [loop, setLoop] = useAtom(loopWordConfigAtom)
   const dataRef = useRef<HTMLElement>(null)
@@ -36,6 +47,14 @@ export default function PhoneSettingsPage() {
             checked={dictation.isOpen}
             onChange={setDictation}
           />
+          <SettingRow label={t('dictation.mode')}>
+            <SelectBox
+              label={t('dictation.mode')}
+              value={dictation.type}
+              options={DICTATION_TYPES.map((type) => ({ value: type, name: t(`dictation.${type}`) }))}
+              onChange={(type) => setDictationConfig((old) => ({ ...old, type }))}
+            />
+          </SettingRow>
           <SettingSwitch
             label={t('settings.advanced.random')}
             description={t('settings.advanced.randomDescription')}
@@ -50,6 +69,13 @@ export default function PhoneSettingsPage() {
               onChange={(times) => setLoop((old) => ({ ...old, times: Number(times) as LoopWordTimesOption }))}
             />
           </SettingRow>
+          <SettingSwitch
+            label={t('settings.advanced.example')}
+            description={t('settings.advanced.exampleDescription')}
+            checked={isShowExample}
+            onChange={setIsShowExample}
+          />
+          <SettingSwitch label={t('settings.advanced.neighbors')} checked={isShowPrevAndNextWord} onChange={setIsShowPrevAndNextWord} />
         </SettingGroup>
         <SoundSetting />
         <ViewSetting />

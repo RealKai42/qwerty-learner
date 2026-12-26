@@ -24,14 +24,17 @@ import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
+import { areResultsOpen } from './utils/openResults'
 import { loadPolyfills } from './utils/polyfills'
 import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
-import { isOpenDarkModeAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/store'
+import { hasUncheckedPlace } from '@/store/chapterPlaces'
+import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import 'animate.css'
-import { useAtomValue } from 'jotai'
+import { getDefaultStore, useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import React, { Suspense, useLayoutEffect } from 'react'
 import { createRoot } from 'react-dom/client'
@@ -119,8 +122,18 @@ function Root() {
 
 const container = document.getElementById('root')
 
-loadPolyfills().then(() => {
-  dropFinishedChapterPlaces()
+/** The results of a chapter are gone with the page that showed them. This one opens where the user goes on. */
+async function leaveFinishedChapter() {
+  const store = getDefaultStore()
+  if (store.get(isAtFinishedAtom) && !(await areResultsOpen())) store.set(leaveFinishedAtom)
+}
+
+loadPolyfills().then(async () => {
+  await leaveFinishedChapter().catch((error) => console.error('接着下一章时出错：', error))
+  const checked = dropFinishedChapterPlaces()
+  // The practice would begin at the first word, and typing it would replace the place.
+  const store = getDefaultStore()
+  if (hasUncheckedPlace({ dictId: store.get(currentDictIdAtom), chapter: store.get(currentChapterAtom) })) await checked
   container && createRoot(container).render(<Root />)
 })
 

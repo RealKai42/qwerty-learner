@@ -32,6 +32,8 @@ test('is reached from the gallery, and a corrected meaning is practiced', async 
   // While it is typed, without leaving the field.
   await expect.poll(async () => (await rowOf(page, 'edema'))?.trans).toEqual(['水肿'])
   await page.getByRole('button', { name: '返回练习' }).click()
+  // A key from before the word is on show does nothing.
+  await expect.poll(() => readWord(page)).not.toBe('')
   await page.keyboard.press('Enter')
   await expect(page.getByText(/按任意键/)).toBeHidden()
   await expect.poll(() => readWord(page)).toBe('edema')
@@ -44,6 +46,14 @@ test('a meaning that was typed right before the page is left is saved', async ({
   await page.keyboard.press('Escape')
   await expect(page.getByText(/按任意键/)).toBeVisible()
   await expect.poll(async () => (await rowOf(page, 'biopsy'))?.trans).toEqual(['活组织检查'])
+})
+
+test('the statistics show the meaning of a word that was taken out and added again', async ({ page }) => {
+  await writeDicts(page, { dicts: [dict()], words: [...words(), { ...words()[0], id: `${ID}:zz`, trans: ['以前的释义'], deleted: true }] })
+  await writeData(page, { wordRecords: [mistake('edema')] })
+  await page.goto('/analysis')
+  await page.getByRole('img', { name: /每个点/ }).hover({ position: { x: 8, y: 8 } })
+  await expect(page.getByRole('tooltip')).toContainText('释义 edema')
 })
 
 test('a new name is saved and shown everywhere, and an empty one is not taken', async ({ page }) => {

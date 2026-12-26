@@ -1,6 +1,6 @@
 import type { WordTyping } from './WordTyping'
-import { isFacing, isWithin } from './keyboard'
-import type { KeyboardLayout } from './keyboard'
+import { isFacing, isWithin } from './keyLayout'
+import type { KeyboardLayout } from './keyLayout'
 
 /** Two thumbs that come down this close together can swap their order, in milliseconds. */
 const SWAP_TIME = 70

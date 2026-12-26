@@ -45,7 +45,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
   }, [word, example, isShowExample, translateFont, isDictation, isTransVisible])
 
   return (
-    <div ref={boxRef} className="flex min-h-0 flex-1 flex-col px-6">
+    <div ref={boxRef} className="flex min-h-[3.5rem] flex-1 flex-col px-6">
       <div
         ref={meaningRef}
         onScroll={update}

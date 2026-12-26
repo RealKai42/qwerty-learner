@@ -2,6 +2,7 @@ import ReviewNote from '../components/DailyReview/ReviewNote'
 import KnownWord from '../components/WordPanel/components/Word/KnownWord'
 import SaveWord from '../components/WordPanel/components/Word/SaveWord'
 import { useMarkedWord } from '../hooks/useMarkedWord'
+import { useMovedOn } from '../hooks/useMovedOn'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
 import ChapterNumbers from './ChapterNumbers'
@@ -61,7 +62,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { practiceId, words, index, isTyping, isFinished, isTransVisible } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
-  const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
+  const { isOpen: isDictation, type: dictationType } = useAtomValue(activeDictationConfigAtom)
+  const dictation = isDictation ? dictationType : undefined
   const { id: dictId, language } = useAtomValue(currentDictInfoAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const hasReviewNote = isDictation && (dictId === DAILY_REVIEW_ID || isMissedPractice)
@@ -75,7 +77,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const [later] = useState(() => new AfterPaint())
   const attempts = useWordAttempts(later)
   const [rhythm] = useState(createRhythm)
-  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, isDictation, isTyping, rhythm })
+  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, dictation, isTyping, rhythm })
   // The word on show can be ahead of the state of the chapter, which follows once the word is painted.
   const attemptRef = useRef<WordAttempt>()
   attemptRef.current ??= openAttempt(index)
@@ -115,21 +117,22 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }, [practiceId, words, index])
 
   // In the middle of a word, what is typed stays. The word was on show then, or it was looked up.
-  const wasDictationRef = useRef(isDictation)
+  const dictationRef = useRef(dictation)
   useLayoutEffect(() => {
     const attempt = attemptRef.current
-    if (wasDictationRef.current === isDictation || !attempt) return
-    wasDictationRef.current = isDictation
+    const before = dictationRef.current
+    if (before === dictation || !attempt) return
+    dictationRef.current = dictation
     const { typing } = attempt
     if (typing.times.length === 0 && typing.wrongCount === 0) attemptRef.current = openAttempt(placeRef.current)
-    else {
-      typing.setShown(!isDictation)
-      attempt.isDictation = false
+    else if (!before || !dictation) {
+      typing.setShown(!dictation)
+      attempt.dictation = undefined
     }
     clearWrong()
     draw()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isDictation])
+  }, [dictation])
 
   // The time of a break is not typing time.
   const stoppedAtRef = useRef<number>()
@@ -280,15 +283,22 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   const { word, typing } = attemptRef.current
   const isRevealed = isDictation && typing.isShown
+  const movedOn = useMovedOn()
   const isFirstRecall = isDictation && !hasPeeked
   const note = isRevealed ? (
     t('phone.typeRevealed')
+  ) : movedOn ? (
+    movedOn.back ? (
+      <UndoToast text={movedOn.text} action={movedOn.back.text} onUndo={movedOn.back.goBack} />
+    ) : (
+      movedOn.text
+    )
   ) : !isTyping && (resumedIndex === index || (index > 0 && !hasBegunRef.current)) ? (
     t('phone.resumed', { number: index + 1 })
-  ) : isFirstRecall ? (
-    t('phone.recallTip')
   ) : !isTyping && index === 0 && hasReviewNote ? (
     <ReviewNote />
+  ) : isFirstRecall ? (
+    t('phone.recallTip')
   ) : null
 
   return (
@@ -298,7 +308,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         <Neighbours onStep={step} />
         {!isTyping && <TodaysReview />}
         {/* The word stays at one height, however long its meaning is. */}
-        <div className="flex-[0_0_13%] [@media(max-height:560px)]:flex-[0_0_4%]" />
+        <div className="min-h-0 flex-[0_1_13%] [@media(max-height:600px)]:flex-[0_1_4%]" />
         <PhoneWord
           typing={typing}
           version={version}
@@ -311,8 +321,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         />
         <div className="flex shrink-0 flex-wrap items-center justify-center px-1 [&_button]:h-11 [&_button]:min-w-[2.75rem]">
           <PhoneSound word={settledWord} canAutoPlay={isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)} />
-          <SaveWord word={settledWord} isTyping={isTyping} />
-          <KnownWord word={settledWord} isTyping={isTyping} onMarked={onMarkedKnown} />
+          <div className="flex">
+            <SaveWord word={settledWord} isTyping={isTyping} />
+            <KnownWord word={settledWord} isTyping={isTyping} onMarked={onMarkedKnown} />
+          </div>
         </div>
         <WordDetails
           word={word}
