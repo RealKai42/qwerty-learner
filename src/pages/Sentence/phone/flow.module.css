@@ -1,5 +1,6 @@
 /* The flow reads --fade too. */
 .port {
+  --edge: 14px;
   --fade: 22px;
   --wait: #6b6b75;
   --soft: #6b6b75;
@@ -15,8 +16,8 @@
   min-height: 0;
   overflow: hidden;
   overflow: clip;
-  -webkit-mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - var(--fade)), transparent);
-  mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - var(--fade)), transparent);
+  -webkit-mask-image: linear-gradient(transparent, #000 var(--edge), #000 calc(100% - var(--fade)), transparent);
+  mask-image: linear-gradient(transparent, #000 var(--edge), #000 calc(100% - var(--fade)), transparent);
 }
 @media (orientation: landscape) and (max-height: 480px) {
   .port {
@@ -83,6 +84,21 @@
 }
 .paragraph {
   padding-top: 12px;
+}
+.pinned {
+  padding: 14px var(--column) 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .pinned {
+    padding-top: 4px;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+.belowPinned {
+  --edge: 4px;
 }
 .secret {
   visibility: hidden;

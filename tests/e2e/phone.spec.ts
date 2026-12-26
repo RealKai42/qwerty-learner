@@ -23,6 +23,7 @@ import {
   readPhoneWord,
   setBefore,
   swipe,
+  tapAgainAndAgain,
   touchKey,
   touchKeys,
   typePhoneWord,
@@ -387,6 +388,22 @@ test('a sheet follows the finger down and closes, but not from the middle of its
   // The step in the history has gone with it.
   await touchKeys(page, 'can')
   await expect(page.getByTestId('phone-word')).toBeVisible()
+})
+
+test('a second tap on a chapter does not reach the one that slides past', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await page.goto('/')
+  await page.getByRole('button', { name: /^CET-4/ }).tap()
+  const chapter = page.getByRole('dialog').getByRole('button', { name: '第 8 章' })
+  await expect(chapter).toBeVisible()
+  await page.waitForTimeout(400)
+  await tapAgainAndAgain(chapter)
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /^CET-4 第 8 章/ })).toBeVisible()
+  // The same place works again, soon after.
+  await page.getByRole('button', { name: /^CET-4 第 8 章/ }).tap()
+  await expect(page.getByRole('dialog').getByRole('heading', { name: 'CET-4' })).toBeVisible()
 })
 
 test('a wide keyboard can be split for two thumbs, and stays so', async ({ page }) => {

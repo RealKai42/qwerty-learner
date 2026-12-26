@@ -41,7 +41,7 @@ export default function ChapterNumbers({ actions, tip, toast }: ChapterNumbersPr
             {isTyping ? (
               <>
                 {/* The first to give way to the buttons on a narrow phone. */}
-                <span className="[@media(max-width:389px)]:hidden">
+                <span className="[@media(max-width:374px)]:hidden">
                   <span className="sr-only">{t('speed.time')} </span>
                   {`${formatDuration(time)} · `}
                 </span>

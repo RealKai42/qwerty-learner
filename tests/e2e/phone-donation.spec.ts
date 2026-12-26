@@ -1,5 +1,5 @@
 import { START, addData, chapterRecord, wordRecord } from './backup-helpers'
-import { PHONE, PHONE_OPTIONS, emulatePhone, openWords, phoneResults, setBefore, typePhoneWord } from './phone-helpers'
+import { PHONE, PHONE_OPTIONS, emulatePhone, openWords, phoneResults, setBefore, tapAgainAndAgain, typePhoneWord } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
 test.use(PHONE_OPTIONS)
@@ -140,6 +140,8 @@ test('taps that were meant for the results do nothing in the invitation that com
     const start = performance.now()
     for (const delay of [0, 200, 400, 600]) {
       while (performance.now() - start < delay) await new Promise(requestAnimationFrame)
+      // On a slow computer, the next picture can come so late that the taps are meant for the dialog.
+      if (performance.now() - start > 650) break
       for (const { x, y } of [...places, { x: 20, y: 8 }]) {
         const target = document.elementFromPoint(x, y)
         for (const type of ['mousedown', 'mouseup', 'click'])
@@ -185,6 +187,21 @@ for (const pause of [20, 60, 120]) {
     await expect(phoneResults(page)).toBeVisible()
   })
 }
+
+test('more taps on the way out do not reach what slides past, nor the results', async ({ page }) => {
+  await finishChapter(page)
+  await expect(button(page, '下次再说')).toBeVisible()
+  await waitForGrace(page)
+  let popups = 0
+  page.on('popup', () => (popups += 1))
+  await tapAgainAndAgain(button(page, '下次再说'))
+  await expect(dialogOf(page)).toHaveCount(0)
+  await page.waitForTimeout(300)
+  await expect(phoneResults(page)).toBeVisible()
+  expect(popups).toBe(0)
+  expect(await hasPayment(page)).toBe(false)
+  expect(await readHistory(page)).toMatchObject({ supports: [], dismissals: 1 })
+})
 
 for (const name of ['下次再说', '30 天内不再提醒']) {
   test(`two taps on ${name} count once`, async ({ page }) => {

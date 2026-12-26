@@ -1,14 +1,16 @@
 import PhoneFlowWord from './PhoneFlowWord'
 import type { PhoneTyper } from './PhoneTyper'
 import styles from './flow.module.css'
+import { useIsLow } from '@/components/phone/useIsLow'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import type { SentenceMode } from '@/utils/db/sentences'
 import classNames from 'classnames'
 import type { ReactNode } from 'react'
-import { memo, useEffect, useLayoutEffect, useRef, useSyncExternalStore } from 'react'
+import { memo, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react'
 
 /** Below the top edge, where the text fades out. */
 const TOP = 14
+const TOP_BELOW_PINNED = 4
 /** Above the lower edge, on top of the height in which it fades out. */
 const BOTTOM = 2
 /** So much of a line is under its letters, so that it can reach into the edge. */
@@ -55,7 +57,12 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
   const topsRef = useRef(new Map<number, number>())
   const place = useSyncExternalStore(typer.subscribe, () => typer.place)
   const { line: current, isLineTyped } = typer
-  const { mode } = getLine(current)
+  const { mode, zh: currentZh } = getLine(current)
+  const isLow = useIsLow()
+  const spot = `${current} ${isLow}`
+  const [tooLongIn, setTooLongIn] = useState<string>()
+  /** Where it has no room below the rows, the Chinese stays in place over them, if it is all there is to go by. */
+  const isPinned = mode === 'translation' && (isLow || tooLongIn === spot)
 
   useLayoutEffect(() => {
     const port = portRef.current
@@ -67,22 +74,24 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
       const line = flow.querySelector<HTMLElement>(`[data-line="${current}"]`)
       if (!line) return
       const room = port.clientHeight - parseFloat(getComputedStyle(port).getPropertyValue('--fade')) - BOTTOM
-      const start = TOP - line.offsetTop
-      let top = current === 0 ? TOP : start
+      const edge = isPinned ? TOP_BELOW_PINNED : TOP
+      const start = edge - line.offsetTop
+      let top = current === 0 && !isPinned ? TOP : start
       // The row that is typed, and the one after it, are always in view.
       const word = line.querySelector<HTMLElement>('[data-current]')
       const sentence = line.querySelector<HTMLElement>('[data-sentence]')
       if (word && sentence) {
         const end = Math.min(word.offsetTop + word.offsetHeight * 2, sentence.offsetHeight)
         top = Math.min(top, room - (line.offsetTop + sentence.offsetTop + end))
+        // With room for one row only, it is the one that is typed.
+        if (isPinned) top = Math.max(top, -(line.offsetTop + sentence.offsetTop + word.offsetTop))
       }
       const translation = line.querySelector<HTMLElement>('[data-translation]')
       const translationEnd = translation ? line.offsetTop + translation.offsetTop + translation.offsetHeight : 0
-      if (translation && sentence) {
-        // It is in view as a whole. When it is all there is to go by, the typed rows make room for it too.
-        const highest = mode === 'translation' && word ? TOP - (line.offsetTop + sentence.offsetTop + word.offsetTop) : start
-        if (room - translationEnd >= highest) top = Math.min(top, room - translationEnd)
-      }
+      // It is in view as a whole, or not at all, because half of it helps nobody.
+      const fits = room - translationEnd >= start
+      if (translation && fits) top = Math.min(top, room - translationEnd)
+      else if (translation && mode === 'translation') setTooLongIn(spot)
       // The heading is not cut in half either.
       if (current === 0 && top < TOP) top = Math.min(top, start)
       // At the end, the translation and the note in the gap below it are what is to be read.
@@ -93,7 +102,6 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
       }
       flow.style.transform = `translateY(${Math.round(top)}px)`
       flow.querySelectorAll<HTMLElement>('[data-translation]').forEach((other) => {
-        // Half of it helps nobody.
         other.style.visibility = other === translation && top + translationEnd > room + SPARE ? 'hidden' : ''
       })
       topsRef.current = getTops()
@@ -126,7 +134,7 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
     })
     observer.observe(port)
     return () => observer.disconnect()
-  }, [current, place, isLineTyped, mode])
+  }, [current, place, isLineTyped, mode, isPinned, spot])
 
   const peekTimerRef = useRef(0)
   const peek = useStableCallback((isDown: boolean) => {
@@ -142,61 +150,68 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
 
   const first = Math.max(0, current - BEFORE)
   return (
-    <div ref={portRef} className={styles.port} data-testid="phone-flow">
-      <div ref={flowRef} className={styles.flow}>
-        {first === 0 && heading && <div className={classNames(styles.heading, { [styles.gone]: current > 0 })}>{heading}</div>}
-        {typer.wordsByLine.slice(first, current + AFTER + 1).map((words, offset) => {
-          const line = first + offset
-          const { text, mode, zh, part, isParagraph, targets, isPast, note } = getLine(line)
-          const isCurrent = line === current
-          const isNext = isLineTyped && line === current + 1
-          const isTyped = typer.isTyped(line)
-          return (
-            <div
-              key={line}
-              data-line={line}
-              data-testid="sentence"
-              data-mode={mode}
-              aria-current={isCurrent || undefined}
-              className={classNames(styles.line, {
-                [styles.now]: isCurrent,
-                [styles.next]: isNext,
-                [styles.gone]: line < current - 1,
-                [styles.long]: text.length > LONG_TEXT,
-                [styles.paragraph]: isParagraph && line > 0,
-              })}
-              onClick={isNext ? onNext : undefined}
-              onPointerDown={isCurrent ? () => peek(true) : undefined}
-              onPointerUp={isCurrent ? () => peek(false) : undefined}
-              onPointerCancel={isCurrent ? () => peek(false) : undefined}
-              onPointerLeave={isCurrent ? () => peek(false) : undefined}
-            >
-              {part && <p className={styles.part}>{part}</p>}
-              <Words typer={typer} words={words} targets={targets} isPast={isTyped || (isPast && !isCurrent)} />
-              <div data-end>
-                {zh !== undefined && (
-                  <p
-                    data-testid="translation"
-                    data-translation
-                    className={classNames(styles.translation, {
-                      [styles.leading]: mode === 'translation',
-                      [styles.secret]: mode === 'dictation' && !isTyped,
-                    })}
-                  >
-                    {zh}
-                  </p>
-                )}
-                {note !== undefined && (
-                  <div data-testid="note" className={classNames(styles.note, { [styles.noteShown]: isCurrent && isTyped })}>
-                    {isCurrent && isTyped && note}
-                  </div>
-                )}
+    <>
+      {isPinned && currentZh !== undefined && (
+        <p data-testid="translation" className={styles.pinned}>
+          {currentZh}
+        </p>
+      )}
+      <div ref={portRef} className={classNames(styles.port, { [styles.belowPinned]: isPinned })} data-testid="phone-flow">
+        <div ref={flowRef} className={styles.flow}>
+          {first === 0 && heading && <div className={classNames(styles.heading, { [styles.gone]: current > 0 })}>{heading}</div>}
+          {typer.wordsByLine.slice(first, current + AFTER + 1).map((words, offset) => {
+            const line = first + offset
+            const { text, mode, zh, part, isParagraph, targets, isPast, note } = getLine(line)
+            const isCurrent = line === current
+            const isNext = isLineTyped && line === current + 1
+            const isTyped = typer.isTyped(line)
+            return (
+              <div
+                key={line}
+                data-line={line}
+                data-testid="sentence"
+                data-mode={mode}
+                aria-current={isCurrent || undefined}
+                className={classNames(styles.line, {
+                  [styles.now]: isCurrent,
+                  [styles.next]: isNext,
+                  [styles.gone]: line < current - 1,
+                  [styles.long]: text.length > LONG_TEXT,
+                  [styles.paragraph]: isParagraph && line > 0,
+                })}
+                onClick={isNext ? onNext : undefined}
+                onPointerDown={isCurrent ? () => peek(true) : undefined}
+                onPointerUp={isCurrent ? () => peek(false) : undefined}
+                onPointerCancel={isCurrent ? () => peek(false) : undefined}
+                onPointerLeave={isCurrent ? () => peek(false) : undefined}
+              >
+                {part && <p className={styles.part}>{part}</p>}
+                <Words typer={typer} words={words} targets={targets} isPast={isTyped || (isPast && !isCurrent)} />
+                <div data-end>
+                  {zh !== undefined && !isPinned && (
+                    <p
+                      data-testid="translation"
+                      data-translation
+                      className={classNames(styles.translation, {
+                        [styles.leading]: mode === 'translation',
+                        [styles.secret]: mode === 'dictation' && !isTyped,
+                      })}
+                    >
+                      {zh}
+                    </p>
+                  )}
+                  {note !== undefined && (
+                    <div data-testid="note" className={classNames(styles.note, { [styles.noteShown]: isCurrent && isTyped })}>
+                      {isCurrent && isTyped && note}
+                    </div>
+                  )}
+                </div>
               </div>
-            </div>
-          )
-        })}
+            )
+          })}
+        </div>
       </div>
-    </div>
+    </>
   )
 }
 

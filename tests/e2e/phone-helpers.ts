@@ -151,3 +151,18 @@ export async function swipe(page: Page, from: { x: number; y: number }, down: nu
     { from, down },
   )
 }
+
+/** Taps a button, and then its place again in every frame, as the second of two taps can come at any time. */
+export async function tapAgainAndAgain(button: Locator) {
+  await button.evaluate(async (element) => {
+    const { left, top, width, height } = element.getBoundingClientRect()
+    // The right half of a wide button is over other buttons than the left one.
+    const place = { bubbles: true, cancelable: true, clientX: left + width * 0.75, clientY: top + height / 2 }
+    const start = performance.now()
+    while (performance.now() - start < 300) {
+      const target = document.elementFromPoint(place.clientX, place.clientY)
+      for (const type of ['pointerdown', 'mousedown', 'mouseup', 'click']) target?.dispatchEvent(new MouseEvent(type, place))
+      await new Promise(requestAnimationFrame)
+    }
+  })
+}

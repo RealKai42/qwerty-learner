@@ -1,3 +1,4 @@
+import { useNoSecondTap } from './useNoSecondTap'
 import { useSwipeDown } from './useSwipeDown'
 import { BACKDROP_TRANSITION } from '@/components/ui/transitions'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
@@ -43,6 +44,13 @@ export default function SheetFrame(props: SheetFrameProps) {
   const { heightClassName = 'max-h-[85dvh]' } = props
   useCloseOnBack(isOpen && !isInHistory, onBack)
   const swipeRef = useSwipeDown(onPullDown)
+  useNoSecondTap(isOpen)
+  const onClick = (event: MouseEvent) => {
+    if (isOpen) return onClickCapture?.(event)
+    // While the sheet leaves, its buttons are on the way to somewhere else.
+    event.preventDefault()
+    event.stopPropagation()
+  }
   const setPanel = useCallback(
     (panel: HTMLDivElement | null) => {
       swipeRef(panel)
@@ -72,7 +80,7 @@ export default function SheetFrame(props: SheetFrameProps) {
             <Dialog.Panel
               ref={setPanel}
               tabIndex={-1}
-              onClickCapture={onClickCapture}
+              onClickCapture={onClick}
               className={`relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-white text-gray-900 focus:outline-none wide:rounded-b-2xl dark:bg-gray-900 dark:text-gray-100 ${className}`}
             >
               <span

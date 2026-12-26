@@ -44,6 +44,11 @@ export default function PhoneDonation(props: PhoneDonationProps) {
   const [way, setWay] = useState<Payment['way']>(returning?.way ?? 'alipay')
   const panelRef = useRef<HTMLDivElement>(null)
   const graceRef = useRef({ from: performance.now(), time: GRACE_TIME.open })
+  useEffect(() => {
+    // A slow phone takes a moment to draw the town, and nobody can choose before that.
+    const frame = requestAnimationFrame(() => (graceRef.current.from = performance.now()))
+    return () => cancelAnimationFrame(frame)
+  }, [])
   const isOpeningAlipayRef = useRef(false)
   const isEarly = () => performance.now() - graceRef.current.from < graceRef.current.time
 

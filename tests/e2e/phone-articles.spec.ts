@@ -65,6 +65,8 @@ async function startPasted(page: Page, text: string, name?: string) {
     .tap()
   await expect(currentLine(page)).toBeVisible()
   await expect(sheet(page)).toHaveCount(0)
+  // A key in the place of the button could be the second of two taps on it.
+  await page.waitForTimeout(350)
 }
 
 test('an article from the list to the results, and the next time compares with this one', async ({ page }) => {
@@ -134,6 +136,39 @@ for (const [width, height, isWhole] of [
     await typeLine(page, en)
     await expect(translation).toBeVisible()
     await expect.poll(isInView).toBe(true)
+  })
+}
+
+for (const [width, height] of [
+  [568, 300],
+  [667, 331],
+  [320, 568],
+  [390, 664],
+]) {
+  test(`with the Chinese alone to go by, it is always in view on ${width} × ${height}`, async ({ page }) => {
+    // The longest sentence of the library.
+    const en =
+      "For example, if the app's database is misbehaving due to a hardware issue, the administrator can spin up a new database server restored from a recent backup."
+    const zh = '比如，应用的数据库因为硬件问题出了故障，管理员可以用最近的备份恢复出一台新的数据库服务器。'
+    await open(page, '/articles', { articleConfig: { mode: 'translation' }, hasPeekedOnPhone: true })
+    await page.route('**/article-texts/fox.json*', (route) => route.fulfill({ json: [[{ en: 'We go.', zh: '我们走。' }], [{ en, zh }]] }))
+    await page.setViewportSize({ width, height })
+    await page.goto('/articles?id=fox')
+    const isInView = () =>
+      dueWord(page).evaluate((word) => {
+        const view = document.querySelector('[data-testid="phone-flow"]')?.getBoundingClientRect()
+        const box = word.getBoundingClientRect()
+        return !!view && box.top >= view.top - 1 && box.bottom <= view.bottom
+      })
+    await expect(page.getByText('我们走。')).toBeInViewport({ ratio: 1 })
+    await expect.poll(isInView).toBe(true)
+    await typeLine(page, 'We go.')
+    for (const word of en.split(' ')) {
+      await expect(page.getByText(zh)).toBeInViewport({ ratio: 1 })
+      await expect.poll(isInView, word).toBe(true)
+      await touchKeys(page, toKeys(word))
+    }
+    await expect(page.getByText(zh)).toBeInViewport({ ratio: 1 })
   })
 }
 
