@@ -100,6 +100,24 @@ export async function readData(page: Page): Promise<Data> {
   })
 }
 
+/** The practice records in the database, as they are at this moment. */
+export const readTable = <T = Row>(page: Page, name: 'wordRecords' | 'chapterRecords'): Promise<T[]> =>
+  page.evaluate(
+    (name) =>
+      new Promise<T[]>((resolve, reject) => {
+        const open = indexedDB.open('RecordDB')
+        open.onerror = () => reject(open.error)
+        open.onsuccess = () => {
+          const request = open.result.transaction(name).objectStore(name).getAll()
+          request.onsuccess = () => {
+            open.result.close()
+            resolve(request.result)
+          }
+        }
+      }),
+    name,
+  )
+
 /** Replaces the given lists, and opens the page again. */
 export async function writeData(page: Page, data: Partial<Data>) {
   await page.evaluate(async (data) => {
