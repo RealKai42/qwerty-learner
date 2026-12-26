@@ -309,13 +309,21 @@ for (const width of [320, 390]) {
   })
 }
 
-test('the names of all articles are whole, and the switch never moves', async ({ page }) => {
+test('the longest names of the articles are whole, and the switch never moves', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 640 })
   await open(page, '/articles?id=wolf')
   await expect(currentLine(page)).toBeVisible()
   const source = readFileSync('src/resources/articles.ts', 'utf-8')
-  const ids = Array.from(source.matchAll(/^\s+id: '([^']+)'/gm), ([, id]) => id)
-  expect(ids.length).toBeGreaterThan(300)
+  const articles = Array.from(source.matchAll(/^\s+id: '([^']+)',\n[^{}]*?^\s+titleZh: (['"])(.+)\2,$/gm), ([, id, , name]) => ({
+    id,
+    name,
+  }))
+  expect(articles.length).toBeGreaterThan(300)
+  // Safari allows 100 changes of the address in 10 seconds.
+  const ids = articles
+    .sort((a, b) => b.name.length - a.name.length)
+    .slice(0, 80)
+    .map(({ id }) => id)
   const problems = await page.evaluate(async (ids) => {
     const problems: string[] = []
     const lefts = new Set<number>()
