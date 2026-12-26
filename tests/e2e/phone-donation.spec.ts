@@ -445,7 +445,10 @@ test('a code that does not load says so, and can be loaded again', async ({ page
   await button(page, '微信').click()
   await expect(dialogOf(page).getByRole('alert')).toHaveText(/收款码没加载出来\s*请检查网络/)
   await expect(button(page, '保存收款码')).toHaveCount(0)
+  // Someone who turns the network on has not paid.
+  await leaveAndComeBack(page)
   await page.waitForTimeout(400)
+  await expect(question(page)).toHaveCount(0)
   await button(page, '重试').click()
   await expect(dialogOf(page).getByRole('alert')).toBeVisible()
   await page.unroute(/\/w50[-.][^/]*png/)
@@ -453,6 +456,8 @@ test('a code that does not load says so, and can be loaded again', async ({ page
   await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 50 元' })).toBeVisible()
   await expect(dialogOf(page).getByRole('alert')).toHaveCount(0)
   await expect(button(page, '保存收款码')).toBeEnabled()
+  await leaveAndComeBack(page)
+  await expect(question(page)).toBeVisible()
 })
 
 test('the saved picture has the code of its amount in it, square for square', async ({ page }) => {

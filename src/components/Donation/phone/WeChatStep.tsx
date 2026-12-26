@@ -12,6 +12,8 @@ import { useTranslation } from 'react-i18next'
 type WeChatStepProps = {
   amount: Amount
   onClose: () => void
+  /** The code is in view. */
+  onDrawn: () => void
   /** The code is on its way to the photos. */
   onSaved: () => void
   /** The other ways on, below the button. */
@@ -19,7 +21,7 @@ type WeChatStepProps = {
 }
 
 /** WeChat takes the code from the photos of the same phone, so that is where it has to go. */
-export default function WeChatStep({ amount, onClose, onSaved, others }: WeChatStepProps) {
+export default function WeChatStep({ amount, onClose, onDrawn, onSaved, others }: WeChatStepProps) {
   const { t } = useTranslation()
   const isCustom = amount === 'custom'
   const label = isCustom ? 'Qwerty Learner' : t('donate.phone.codeLabel', { amount })
@@ -73,6 +75,7 @@ export default function WeChatStep({ amount, onClose, onSaved, others }: WeChatS
                 alt={label}
                 width={code.width}
                 height={code.height}
+                onLoad={onDrawn}
                 className="h-full w-full object-contain"
               />
             )}

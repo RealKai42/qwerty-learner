@@ -54,10 +54,12 @@ export default function PhoneDonation(props: PhoneDonationProps) {
     if (isThanks) graceRef.current = { from: performance.now(), time: GRACE_TIME.open }
   }, [isThanks])
   const isOpeningAlipayRef = useRef(false)
+  const hasCodeRef = useRef(false)
   const isEarly = () => performance.now() - graceRef.current.from < graceRef.current.time
 
   const show = (next: Step) => {
     isOpeningAlipayRef.current = false
+    hasCodeRef.current = false
     graceRef.current = { from: performance.now(), time: next === 'ask' ? GRACE_TIME.open : GRACE_TIME.step }
     setStep(next)
     // The button that had the focus is gone.
@@ -91,8 +93,8 @@ export default function PhoneDonation(props: PhoneDonationProps) {
   }
   const onLeaveRef = useRef(() => undefined as void)
   onLeaveRef.current = () => {
-    // The code can be saved with a long press alone, which no page notices.
-    if (isAsking && step === 'weChat' && !isOpeningAlipayRef.current) startPayment('weChat')
+    // The code can be saved with a long press alone, which no page notices. Without a code, there is nothing to pay.
+    if (isAsking && step === 'weChat' && hasCodeRef.current && !isOpeningAlipayRef.current) startPayment('weChat')
   }
   useEffect(() => {
     let wasHidden = false
@@ -239,6 +241,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
       <WeChatStep
         amount={amount}
         onClose={onClose}
+        onDrawn={() => (hasCodeRef.current = true)}
         onSaved={() => {
           record('save-code')
           startPayment('weChat')
