@@ -308,6 +308,18 @@ export async function mergeBackup(
 /** The oldest first, so that the places and settings of the newest one win. */
 const byAge = (backups: Backup[]) => [...backups].sort((a, b) => (a.exportedAt ?? 0) - (b.exportedAt ?? 0))
 
+/**
+ * The first backup with an article brings its text, and the later ones do not change it. So an article that the user has
+ * edited comes only from the newest backup that has it.
+ */
+function withoutOlderTexts(backups: Backup[]): Backup[] {
+  const newest = new Map(backups.flatMap(({ articles }, index) => articles.texts.map(({ id }) => [id, index] as const)))
+  return backups.map((backup, index) => {
+    const texts = backup.articles.texts.filter(({ id }) => newest.get(id) === index)
+    return { ...backup, articles: { ...backup.articles, texts } }
+  })
+}
+
 const uniqueById = <T extends { id: unknown }>(rows: T[]): T[] => Array.from(new Map(rows.map((row) => [row.id, row])).values())
 
 /** What several backups would bring together. */
@@ -334,7 +346,7 @@ export async function mergeBackups(
   backups: Backup[],
   { isTakingState, onProgress }: { isTakingState: boolean; onProgress: (progress: number) => void },
 ): Promise<MergeResult> {
-  const sorted = byAge(backups)
+  const sorted = withoutOlderTexts(byAge(backups))
   const results: MergeResult[] = []
   const undo = async () => {
     for (const result of [...results].reverse()) await result.undo?.()

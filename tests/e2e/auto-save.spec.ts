@@ -688,6 +688,43 @@ test('of several files, the place and the settings of the newest one count', asy
   expect(JSON.parse(fontsize)).toMatchObject({ foreignFont: 48 })
 })
 
+test('an article that was edited comes back as it was last', async ({ page }) => {
+  await stubPicker(page)
+  await seed(page, 10)
+  await connect(page)
+  await expect.poll(async () => (await backupsIn(page)).length).toBe(1)
+  const [{ backup }] = await backupsIn(page)
+  const withArticle = (name: string, texts: string[], index: number, exportedAt: number) => ({
+    ...(backup as BackupFile),
+    articles: {
+      texts: [
+        { id: 'mine', name, wordCount: 3 * texts.length, createdAt: 1, lines: texts.map((text, id) => ({ id, text, paragraph: 0 })) },
+      ],
+      progress: [
+        {
+          ...{ id: 'mine', round: 'first', index, line: index, lineCount: texts.length, part: 0, partCount: 1, typedCount: index },
+          ...{ finishCount: 0, scores: {}, missed: [], usedAt: exportedAt },
+        },
+      ],
+      records: [],
+    },
+    exportedAt,
+  })
+  await writeFile(page, 'Qwerty-Learner-AutoSave-aaaa.gz', withArticle('New name', ['A corrected line.', 'Another line.'], 1, 2000))
+  await writeFile(page, 'Qwerty-Learner-AutoSave-zzzz.gz', withArticle('Old name', ['A wrong line.'], 0, 1000))
+  await clearBrowser(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: '找回练习记录' }).click()
+  const dialog = autoSaveDialog(page)
+  await dialog.getByRole('button', { name: '选择文件夹' }).click()
+  await dialog.getByRole('button', { name: '合并并自动保存' }).click()
+  await expect(dialog.getByText(/^已合并/)).toBeVisible()
+  await page.goto('/articles?id=mine')
+  await expect(page.getByText('New name').first()).toBeVisible()
+  await expect(page.locator('[data-testid="sentence"][aria-current]')).toContainText('Another line.')
+  await expect(page.getByText('A corrected line.')).toBeVisible()
+})
+
 test('two tabs write one file with everything', async ({ page, context }) => {
   await connected(page)
   // All tabs have the same practice. One that starts in a tab begins again in the others, so it starts before the typing.
