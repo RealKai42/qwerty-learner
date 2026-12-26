@@ -145,9 +145,11 @@ test('a hidden word shows its first letter after two mistakes, and all of it aft
   expect(typer.getShownLength(had)).toBe(Infinity)
   expect(drafts[drafts.length - 1]).toEqual({
     wrongCount: 3,
-    words: [{ index: 1, mistakeCount: 3, isPeeked: false, wrongKeys: { 0: ['k', 'k', 'k'] } }],
+    words: [{ index: 1, mistakeCount: 3, isPeeked: true, wrongKeys: { 0: ['k', 'k', 'k'] } }],
   })
   type('hadfun', 1000)
+  // The answer was in view, as if the user had looked.
+  expect(results[0].mistakes).toEqual([{ word: 'had', count: 3, isPeeked: true }])
   expect(results[0].keys.map(({ isHidden }) => !!isHidden)).toEqual([false, true, false])
 })
 
@@ -189,6 +191,15 @@ test('back to a typed sentence, it counts anew, and one that was left does not',
   expect(results[1]).toMatchObject({ wrongCount: 0, correctCount: 7 })
   expect(press('a', 500)).toBe('right')
   expect(typer.word.typing.at).toBe(1)
+})
+
+test('the time of a word that was left begins anew', () => {
+  const { typer, results, type } = practise(['We go.', 'And did it?'])
+  type('wegoand', 400)
+  type('did', 2000)
+  typer.goToLine(1)
+  type('anddidit', 200)
+  expect(results[1].words.slice(1).map(({ time }) => time)).toEqual([600, 400])
 })
 
 test('a pause does not count as time, and a keyboard is not a phone', () => {

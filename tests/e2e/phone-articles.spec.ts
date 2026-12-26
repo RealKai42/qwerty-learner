@@ -1,6 +1,7 @@
 import { readTable } from './article-helpers'
 import { paste } from './paste-helpers'
 import {
+  PHONE,
   PHONE_OPTIONS,
   currentLine,
   dueWord,
@@ -10,10 +11,12 @@ import {
   phoneResults,
   readLine,
   setBefore,
+  spokenTexts,
   toKeys,
   touchKey,
   touchKeys,
   typeLine,
+  useVoice,
 } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 import { readFileSync } from 'node:fs'
@@ -97,6 +100,15 @@ test('an article from the list to the results, and the next time compares with t
   ).toBeVisible()
 })
 
+test('each sentence is read once, also the first one', async ({ page }) => {
+  await useVoice(page)
+  await open(page)
+  await row(page, '狐狸和葡萄').getByRole('button').tap()
+  await typeLine(page, LINES[0])
+  await expect.poll(() => readLine(page)).toBe(LINES[1])
+  await expect.poll(() => spokenTexts(page)).toEqual(LINES)
+})
+
 test('a refresh keeps the place and the mistakes, and the list goes on with the article', async ({ page }) => {
   await open(page, '/articles?id=fox')
   await typeLine(page, LINES[0])
@@ -148,6 +160,23 @@ test('from the top again, once the user asks for it', async ({ page }) => {
   await sheet(page).getByRole('button', { name: '从头打' }).tap()
   await expect.poll(() => readLine(page)).toBe(LINES[0])
   await expect(page.locator('[data-testid="dot"][data-state="right"]')).toHaveCount(0)
+})
+
+test('an article that another tab has finished since keeps its scores when it is started over', async ({ page, context }) => {
+  await open(page, '/articles?id=fox')
+  await typeLine(page, LINES[0])
+  const other = await context.newPage()
+  await other.setViewportSize(PHONE)
+  await open(other, '/articles?id=fox')
+  await typeLine(other, LINES[1])
+  await expect(phoneResults(other)).toBeVisible()
+  const readProgress = async () => (await readTable<Progress>(other, 'progress'))[0]
+  await expect.poll(async () => (await readProgress()).phoneScores?.copy?.accuracy).toBe(100)
+
+  await page.bringToFront()
+  await place(page, /狐狸和葡萄/).tap()
+  await sheet(page).getByRole('button', { name: '从头打' }).tap()
+  await expect.poll(readProgress).toMatchObject({ index: 0, finishCount: 1, phoneScores: { copy: { accuracy: 100 } } })
 })
 
 test('left-out sentences are offered at the end', async ({ page }) => {

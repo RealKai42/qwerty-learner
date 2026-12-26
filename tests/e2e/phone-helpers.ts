@@ -78,6 +78,22 @@ export const toKeys = (text: string) =>
     .replace(/[^a-z]/gi, '')
     .toLowerCase()
 
+/** A voice of the system, which a test browser does not have. It keeps what it reads. */
+export const useVoice = (page: Page) =>
+  page.addInitScript(() => {
+    const spoken: string[] = []
+    Object.assign(window, { __spoken: spoken })
+    // Not on the object itself, which WebKit can make anew, and without them.
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.getVoices = () => [{ name: 'Samantha', lang: 'en-US', voiceURI: 'Samantha', localService: true, default: true }]
+    Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { writable: true, value: null })
+    synth.speak = (utterance) => {
+      spoken.push(utterance.text)
+      setTimeout(() => utterance.onstart?.({} as SpeechSynthesisEvent), 20)
+    }
+  })
+export const spokenTexts = (page: Page) => page.evaluate(() => (window as Window & { __spoken?: string[] }).__spoken ?? [])
+
 export const nextLine = (page: Page) => page.getByRole('button', { name: /^(下一句|看结果)$/ })
 
 /** Types a whole sentence, and goes on to the next one with the button. */

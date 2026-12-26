@@ -20,8 +20,6 @@ export type PhoneTextWord = {
   hasKeys: boolean
   isCovered: boolean
   typing: WordTyping
-  /** The user held the sentence to see it. A word that came into view after some mistakes is none of these. */
-  isPeeked: boolean
   /** Time spent on the word, in milliseconds. */
   time: number
   /** Changes whenever the word has to be drawn again. */
@@ -72,7 +70,6 @@ export class PhoneTyper implements LineTyper {
             characters,
             ...findCore(characters),
             hasKeys,
-            isPeeked: false,
             time: 0,
             version: 0,
             shakeCount: 0,
@@ -187,7 +184,6 @@ export class PhoneTyper implements LineTyper {
       const word = this.wordsByLine[line][index]
       if (!word) return
       word.typing.restoreMistakes(mistakeCount, isLetterMistakes(wrongKeys) ? wrongKeys : {}, isPeeked)
-      word.isPeeked = isPeeked
       word.version++
     })
     this.notify()
@@ -245,7 +241,7 @@ export class PhoneTyper implements LineTyper {
     this.isPeeking = isPeeking
     const { word } = this
     if (isPeeking && word.isCovered && !this.isPassed(word)) {
-      word.isPeeked = true
+      word.typing.peek()
       this.reportDraft()
     }
     word.version++
@@ -304,8 +300,8 @@ export class PhoneTyper implements LineTyper {
       ...this.count(line),
       time: Math.round(state.time),
       mistakes: words
-        .filter(({ typing, isPeeked }) => typing.wrongCount > 0 || isPeeked)
-        .map((word) => ({ word: coreOf(word), count: word.typing.wrongCount, ...(word.isPeeked && { isPeeked: true }) })),
+        .filter(({ typing }) => typing.wrongCount > 0 || typing.isPeeked)
+        .map((word) => ({ word: coreOf(word), count: word.typing.wrongCount, ...(word.typing.isPeeked && { isPeeked: true }) })),
       words: words.map((word) => ({ word: coreOf(word), time: word.time })),
       keys: words.filter(({ hasKeys }) => hasKeys).map(toWordKeys),
       ...(state.isTouched && { isPhone: true }),
@@ -327,12 +323,13 @@ export class PhoneTyper implements LineTyper {
   }
 
   private startAnew(word: PhoneTextWord) {
-    Object.assign(word, { typing: this.createTyping(word.text, word.isCovered), isPeeked: false, time: 0, version: word.version + 1 })
+    Object.assign(word, { typing: this.createTyping(word.text, word.isCovered), time: 0, version: word.version + 1 })
   }
 
   private restart(line: number) {
     this.wordsByLine[line].forEach((word) => {
       word.typing.restart()
+      word.time = 0
       word.version++
     })
   }
@@ -352,8 +349,8 @@ export class PhoneTyper implements LineTyper {
     const { line } = this
     this.emit('onMistake', line, {
       wrongCount: this.count(line).wrongCount,
-      words: this.wordsByLine[line].flatMap(({ typing, isPeeked }, index) => {
-        const { wrongCount, mistakes } = typing
+      words: this.wordsByLine[line].flatMap(({ typing }, index) => {
+        const { wrongCount, isPeeked, mistakes } = typing
         if (wrongCount === 0 && !isPeeked) return []
         return { index, mistakeCount: wrongCount, isPeeked, ...(wrongCount > 0 && { wrongKeys: structuredClone(mistakes) }) }
       }),
@@ -362,7 +359,10 @@ export class PhoneTyper implements LineTyper {
 
   private emit<Name extends keyof TyperEvents>(name: Name, ...values: Parameters<NonNullable<TyperEvents[Name]>>) {
     const handler = this.events[name] as ((...values: unknown[]) => void) | undefined
-    if (handler) this.defer(() => handler(...values))
+    if (!handler) return
+    // Before the page is there, no letter waits to be drawn.
+    if (this.listeners.size === 0) handler(...values)
+    else this.defer(() => handler(...values))
   }
 
   private notify() {

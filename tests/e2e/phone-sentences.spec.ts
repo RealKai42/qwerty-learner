@@ -10,11 +10,13 @@ import {
   readLine,
   readPhoneWord,
   setBefore,
+  spokenTexts,
   toKeys,
   touchKey,
   touchKeys,
   typeLine,
   typePhoneWord,
+  useVoice,
 } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
@@ -311,6 +313,20 @@ test('the menu has what sentences need, and no dictation of words', async ({ pag
   await expect(menu.getByText('只看释义，把单词拼出来')).toHaveCount(0)
   await page.goBack()
   await expect(menu).toHaveCount(0)
+})
+
+test('each sentence is read once, also the first one after the words', async ({ page }) => {
+  await useVoice(page)
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await page.route('**/examples/cet4.*.json', (route) => route.fulfill({ json: BOOK }))
+  await page.goto('/')
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await page.getByRole('navigation', { name: '练习内容' }).getByRole('button', { name: '句子' }).tap()
+  await typeLine(page, FIRST)
+  await expect.poll(() => spokenTexts(page)).toEqual([FIRST, SECOND])
+  await page.getByRole('button', { name: '朗读这一句' }).tap()
+  await expect.poll(() => spokenTexts(page)).toEqual([FIRST, SECOND, SECOND])
 })
 
 test('the voice that is turned off with the words stays off with the sentences, and comes back on its own page', async ({ page }) => {

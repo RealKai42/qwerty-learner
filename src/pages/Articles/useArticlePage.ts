@@ -184,9 +184,9 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     readSavedProgress(id).then((saved) => {
       const latest = roundRef.current
       if (!saved || latest?.progress.round !== progress.round || saved.finishCount <= latest.progress.finishCount) return
-      const { finishCount, scores, missed } = saved
+      const { finishCount, scores, phoneScores, missed } = saved
       const usedAt = Math.max(latest.progress.usedAt, saved.usedAt)
-      const corrected = touch({ ...latest.progress, finishCount, scores, missed, usedAt })
+      const corrected = touch({ ...latest.progress, finishCount, scores, ...(phoneScores && { phoneScores }), missed, usedAt })
       saveProgress(corrected)
       setRound({ ...latest, progress: corrected })
     })
