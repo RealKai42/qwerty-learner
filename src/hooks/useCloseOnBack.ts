@@ -4,6 +4,8 @@ import { useEffect } from 'react'
 /** What is open, the last one on top. All of it shares one entry in the history. */
 const openOverlays: (() => void)[] = []
 let isGoingBack = false
+/** What waits until nothing is open, and the history is back at the page. */
+const waiting: (() => void)[] = []
 
 const hasEntry = () => !!(window.history.state as { hasOverlay?: boolean } | null)?.hasOverlay
 
@@ -13,11 +15,17 @@ function update() {
   else if (openOverlays.length === 0 && hasEntry()) {
     isGoingBack = true
     window.history.back()
-  }
+  } else if (openOverlays.length === 0) waiting.splice(0).forEach((action) => action())
 }
 
 /** One overlay can open as another one closes. Only what comes of it counts. */
 const updateLater = () => window.setTimeout(update)
+
+/** For something in an overlay that closes it, and leads to a page which is to come after this one in the history. */
+export function runWhenClosed(action: () => void) {
+  waiting.push(action)
+  updateLater()
+}
 
 window.addEventListener('popstate', () => {
   const wasOurs = isGoingBack

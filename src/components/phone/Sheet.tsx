@@ -23,7 +23,7 @@ export default function Sheet({ isOpen, onClose, title, children }: SheetProps) 
     <Transition.Root show={isOpen} as={Fragment}>
       <Dialog as="div" className="relative z-50" onClose={onClose}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-          <div className="bg-black/35 fixed inset-0 dark:bg-black/60" />
+          <div className="fixed inset-0 bg-black/40 dark:bg-black/60" />
         </Transition.Child>
         <div className="fixed inset-x-0 bottom-0 flex max-h-[85dvh] flex-col">
           <Transition.Child
@@ -36,8 +36,8 @@ export default function Sheet({ isOpen, onClose, title, children }: SheetProps) 
             leaveTo="opacity-0 motion-safe:translate-y-8"
           >
             <Dialog.Panel className="mx-auto flex min-h-0 w-full max-w-lg flex-col rounded-t-2xl bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
-              <header className="flex shrink-0 items-center pl-5 pr-2 pt-2">
-                <Dialog.Title className="min-w-0 flex-1 truncate text-[17px] font-semibold">{title}</Dialog.Title>
+              <header className="flex shrink-0 items-start pl-5 pr-2 pt-2">
+                <Dialog.Title className="min-w-0 flex-1 break-words py-2.5 text-[17px] font-semibold leading-6">{title}</Dialog.Title>
                 <button
                   type="button"
                   onClick={onClose}

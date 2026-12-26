@@ -109,6 +109,11 @@ export function getChapterName(dictionary: Pick<Dictionary, 'sections'>, index: 
   return dictionary.sections?.[index]?.name || i18n.t('chapter.name', { number: index + 1 })
 }
 
+/** For a place where the name does not fit: 6.2 for 6.2 Unit 6. */
+export function getShortChapterName(dictionary: Pick<Dictionary, 'sections'>, index: number): string {
+  return dictionary.sections?.[index]?.name.match(/^\d+\.\d+(?= )/)?.[0] ?? i18n.t('phone.short.chapter', { number: index + 1 })
+}
+
 export function toFixedNumber(number: number, fractionDigits: number) {
   return Number((number ?? 0).toFixed(fractionDigits))
 }

@@ -2,6 +2,7 @@ import PageFrame from '@/components/PageFrame'
 import SelectBox from '@/components/ui/select-box'
 import { SettingGroup, SettingRow, SettingSwitch } from '@/components/ui/setting-row'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import VoiceSettings from '@/pages/Sentence/components/VoiceSettings'
 import { LOOP_TIMES, getLoopName } from '@/pages/Typing/components/LoopWordSwitcher'
 import DataSetting from '@/pages/Typing/components/Setting/DataSetting'
 import SoundSetting from '@/pages/Typing/components/Setting/SoundSetting'
@@ -15,6 +16,7 @@ import {
   randomConfigAtom,
   wordDictationConfigAtom,
 } from '@/store'
+import { articleConfigAtom } from '@/store/articleAtom'
 import type { LoopWordTimesOption } from '@/typings'
 import { useAtom, useSetAtom } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
@@ -31,6 +33,7 @@ export default function PhoneSettingsPage() {
   const [isShowPrevAndNextWord, setIsShowPrevAndNextWord] = useAtom(isShowPrevAndNextWordAtom)
   const [random, setRandom] = useAtom(randomConfigAtom)
   const [loop, setLoop] = useAtom(loopWordConfigAtom)
+  const [article, setArticle] = useAtom(articleConfigAtom)
   const dataRef = useRef<HTMLElement>(null)
 
   useLayoutEffect(() => {
@@ -76,6 +79,15 @@ export default function PhoneSettingsPage() {
             onChange={setIsShowExample}
           />
           <SettingSwitch label={t('settings.advanced.neighbors')} checked={isShowPrevAndNextWord} onChange={setIsShowPrevAndNextWord} />
+        </SettingGroup>
+        <SettingGroup title={t('phone.texts')}>
+          <VoiceSettings />
+          <SettingSwitch
+            label={t('article.settings.translation')}
+            description={t('article.settings.translationDetail')}
+            checked={article.isTranslationShown}
+            onChange={(isTranslationShown) => setArticle((old) => ({ ...old, isTranslationShown }))}
+          />
         </SettingGroup>
         <SoundSetting />
         <ViewSetting />

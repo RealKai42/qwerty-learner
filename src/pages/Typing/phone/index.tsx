@@ -40,6 +40,7 @@ import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 
 /** How long a wrong letter is on show, in milliseconds. */
@@ -148,10 +149,12 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   useEffect(() => {
     const onHide = () => {
-      // Without a frame, nothing would come after it.
       if (!document.hidden) return
-      later.flush()
-      dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
+      // Without a frame, nothing would come after it. The place is only saved once the page is drawn again.
+      flushSync(() => {
+        later.flush()
+        dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
+      })
     }
     document.addEventListener('visibilitychange', onHide)
     return () => {

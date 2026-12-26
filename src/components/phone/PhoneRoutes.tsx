@@ -2,7 +2,16 @@ import NotOnPhone from './NotOnPhone'
 import PhoneFrame from './PhoneFrame'
 import PageErrorBoundary from '@/components/PageErrorBoundary'
 import { PageLoading } from '@/components/PageShell'
-import { AnalysisPage, ErrorBookPage, GalleryPage, KnownWordsPage, PhoneSettingsPage, WordBookPage } from '@/pages'
+import {
+  AnalysisPage,
+  ErrorBookPage,
+  GalleryPage,
+  KnownWordsPage,
+  PhoneArticlesPage,
+  PhoneSentencePage,
+  PhoneSettingsPage,
+  WordBookPage,
+} from '@/pages'
 import { FriendLinks } from '@/pages/FriendLinks'
 import TypingPage from '@/pages/Typing'
 import { hasStartedOnPhoneAtom } from '@/store/phoneAtom'
@@ -38,6 +47,8 @@ export function renderPhoneRoutes(aboutPage: ReactNode) {
     <>
       <Route index element={<Practice />} />
       <Route path="/mobile" element={aboutPage} />
+      <Route path="/sentences" element={<PhoneSentencePage />} />
+      <Route path="/articles" element={<PhoneArticlesPage />} />
       <Route element={<Shell />}>
         <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/error-book" element={<ErrorBookPage />} />
@@ -46,8 +57,6 @@ export function renderPhoneRoutes(aboutPage: ReactNode) {
         <Route path="/analysis" element={<AnalysisPage />} />
         <Route path="/friend-links" element={<FriendLinks />} />
         <Route path="/settings" element={<PhoneSettingsPage />} />
-        <Route path="/sentences" element={<NotOnPhone page="sentences" />} />
-        <Route path="/articles" element={<NotOnPhone page="articles" />} />
         <Route path="/import-dict" element={<NotOnPhone page="importDict" />} />
         <Route path="/own-dict" element={<NotOnPhone page="ownDict" />} />
         <Route path={REVIEW_PATH} element={<NotOnPhone page="yearReview" />} />

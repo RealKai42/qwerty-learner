@@ -1,8 +1,8 @@
 import { useMissedPractice } from '../hooks/useMissedPractice'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import Sheet from '@/components/phone/Sheet'
+import SheetChoice from '@/components/phone/SheetChoice'
 import { PHONE_BUTTON } from '@/components/phone/styles'
-import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -12,10 +12,9 @@ import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
 import range from '@/utils/range'
 import { useAtom, useAtomValue } from 'jotai'
-import { useContext, useEffect, useRef } from 'react'
+import { useContext } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
-import IconCheck from '~icons/tabler/check'
 
 /** Another chapter with one tap, and another dictionary with one more. */
 export default function ChapterSheet({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
@@ -57,21 +56,13 @@ export default function ChapterSheet({ isOpen, onClose }: { isOpen: boolean; onC
 }
 
 function Chapters({ onChoose }: { onChoose: () => void }) {
-  const { t } = useTranslation()
   const dictionary = useAtomValue(currentDictInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const { isMissedPractice, leave } = useMissedPractice()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
-  const currentRef = useRef<HTMLButtonElement>(null)
   const practiceCounts = useChapterPracticeCounts(dictionary.id)
-  // The sheet is not in the page yet when a layout effect runs.
-  useEffect(() => {
-    // Newer browsers return a promise here, which would not do as the end of an effect.
-    currentRef.current?.scrollIntoView({ block: 'center' })
-  }, [])
-
   if (isReviewMode || dictionary.id === DAILY_REVIEW_ID) return null
   // The chapters of a textbook have names.
   const hasNames = !!dictionary.sections
@@ -81,11 +72,11 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
         const section = dictionary.sections?.[chapter]
         const isCurrent = chapter === currentChapter
         return (
-          <button
+          <SheetChoice
             key={chapter}
-            ref={isCurrent ? currentRef : undefined}
-            type="button"
-            aria-current={isCurrent}
+            isCurrent={isCurrent}
+            isDone={!!practiceCounts?.get(chapter)}
+            isWide={hasNames}
             // Only in a dictionary of the user, who has taken out all of its words.
             disabled={!!section && section.start === section.end}
             onClick={() => {
@@ -96,19 +87,9 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
               }
               setCurrentChapter(chapter)
             }}
-            className={`flex h-11 items-center gap-0.5 rounded-lg text-[15px] disabled:opacity-40 ${
-              hasNames ? 'justify-between px-3' : 'justify-center px-0.5'
-            } ${
-              isCurrent
-                ? 'bg-indigo-50 font-semibold text-indigo-600 dark:bg-indigo-500/20 dark:text-indigo-300'
-                : 'bg-gray-50 text-gray-700 active:bg-gray-100 dark:bg-gray-800 dark:text-gray-200 dark:active:bg-gray-700'
-            } ${FOCUS_RING}`}
           >
-            <span className="truncate">{getChapterName(dictionary, chapter)}</span>
-            {!!practiceCounts?.get(chapter) && (
-              <IconCheck role="img" aria-label={t('phone.practiced')} className="h-3.5 w-3.5 shrink-0 text-green-700 dark:text-green-400" />
-            )}
-          </button>
+            {getChapterName(dictionary, chapter)}
+          </SheetChoice>
         )
       })}
     </div>

@@ -55,6 +55,8 @@ export interface IArticleProgress {
   finishCount: number
   /** The last result for each way to type. */
   scores: Partial<Record<SentenceMode, ArticleScore>>
+  /** The same for what was typed on the screen of a phone, which is not as fast. */
+  phoneScores?: Partial<Record<SentenceMode, ArticleScore>>
   /** The words with a mistake in the last round, in lower case. */
   missed: string[]
   // 单位为 ms
@@ -77,6 +79,8 @@ export interface IArticleRecord {
   mistakes: SentenceMistake[]
   /** One for each word that was typed. */
   keys?: WordKeys[]
+  /** Typed on the screen of a phone. */
+  isPhone?: boolean
 }
 
 /** A database of its own, for the same reason as the word book: older versions could not open a newer RecordDB. */
@@ -117,14 +121,16 @@ const isLine = (value: unknown) => isObject(value) && isCount(value.id) && isTex
 const isLineList = (value: unknown) =>
   Array.isArray(value) && value.length > 0 && value.every(isLine) && new Set(value.map(({ id }) => id)).size === value.length
 const isScore = (value: unknown) => isObject(value) && isCount(value.wpm) && isCount(value.accuracy)
+const isScores = (value: unknown) =>
+  isObject(value) && Object.entries(value).every(([mode, score]) => isSentenceMode(mode) && isScore(score))
 export const isProgressRow = (value: unknown): value is IArticleProgress =>
   isObject(value) &&
   isText(value.id) &&
   isText(value.round) &&
   ['line', 'index', 'lineCount', 'part', 'partCount', 'typedCount', 'finishCount', 'usedAt'].every((name) => isCount(value[name])) &&
   (value.mode === undefined || isSentenceMode(value.mode)) &&
-  isObject(value.scores) &&
-  Object.entries(value.scores).every(([mode, score]) => isSentenceMode(mode) && isScore(score)) &&
+  isScores(value.scores) &&
+  (value.phoneScores === undefined || isScores(value.phoneScores)) &&
   Array.isArray(value.missed) &&
   value.missed.every((word) => typeof word === 'string')
 export const isRecordRow = (value: unknown): value is IArticleRecord =>
@@ -416,8 +422,16 @@ export async function addMissingArticles(backup: ArticleBackup) {
     const places: { old?: IArticleProgress; merged: IArticleProgress }[] = []
     for (const place of backup.progress) {
       const old = await articleDB.progress.get(place.id)
-      const newer = old && old.usedAt >= place.usedAt ? old : place
-      const merged = { ...newer, finishCount: Math.max(old?.finishCount ?? 0, place.finishCount) }
+      const isOldNewer = !!old && old.usedAt >= place.usedAt
+      const [older, newer] = isOldNewer ? [place, old] : [old, place]
+      const phoneScores = { ...older?.phoneScores, ...newer.phoneScores }
+      const merged: IArticleProgress = {
+        ...newer,
+        finishCount: Math.max(old?.finishCount ?? 0, place.finishCount),
+        // One device does not know the scores of the other.
+        scores: { ...older?.scores, ...newer.scores },
+        ...(Object.keys(phoneScores).length > 0 && { phoneScores }),
+      }
       if (isSameProgress(old, merged)) continue
       await articleDB.progress.put(merged)
       places.push({ old, merged })

@@ -1,0 +1,225 @@
+import SaveFailed from '../../Sentence/components/SaveFailed'
+import TotalsRow from '../../Sentence/components/TotalsRow'
+import VoiceNotice from '../../Sentence/components/VoiceNotice'
+import PhoneDots from '../../Sentence/phone/PhoneDots'
+import type { DotState } from '../../Sentence/phone/PhoneDots'
+import PhoneTextPractice from '../../Sentence/phone/PhoneTextPractice'
+import { PhoneTyper } from '../../Sentence/phone/PhoneTyper'
+import TextResults from '../../Sentence/phone/TextResults'
+import { getHeading, isStarted } from '../article'
+import ArticleSource from '../components/ArticleSource'
+import { useArticlePage } from '../useArticlePage'
+import type { ArticlePracticeProps } from '../useArticlePractice'
+import { useArticlePractice } from '../useArticlePractice'
+import type { ArticleResultsProps } from '../useArticleResults'
+import { useArticleResults } from '../useArticleResults'
+import PartSheet from './PartSheet'
+import HintButton from '@/components/phone/HintButton'
+import PhoneFrame from '@/components/phone/PhoneFrame'
+import PhoneNotice from '@/components/phone/PhoneNotice'
+import PhoneWaiting from '@/components/phone/PhoneWaiting'
+import PracticeHeader from '@/components/phone/PracticeHeader'
+import { runWhenClosed } from '@/hooks/useCloseOnBack'
+import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
+import { AfterPaint } from '@/pages/Typing/phone/AfterPaint'
+import PhoneMenu from '@/pages/Typing/phone/PhoneMenu'
+import { getByline } from '@/resources/articles'
+import { articleConfigAtom } from '@/store/articleAtom'
+import { useAtomValue } from 'jotai'
+import type { ComponentProps } from 'react'
+import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import { Navigate } from 'react-router-dom'
+
+const MAX_TROUBLE_WORDS = 9
+/** More marks than this are too small to see. */
+const MAX_DOTS = 40
+
+/** One article on a phone. What is typed, and what is kept of it, is the same as on a computer. */
+export default function PhoneArticlePage({ id }: { id: string }) {
+  const { t, i18n } = useTranslation()
+  const page = useArticlePage({ id })
+  const { article, status, round, mode, isTyping, isWhole, practice, outcome, results, readAloud, leave, index } = page
+  const [openSheet, setOpenSheet] = useState<'parts' | 'menu'>()
+  const close = () => setOpenSheet(undefined)
+  const [later] = useState(() => new AfterPaint())
+
+  /** What the last key has done comes first. */
+  const settle = () => {
+    later.flush()
+    readAloud.stop()
+  }
+  const open = (sheet: 'parts' | 'menu') => {
+    settle()
+    setOpenSheet(sheet)
+  }
+  if (status === 'missing') return <Navigate to="/articles" replace />
+
+  const name = (article?.library ? (i18n.language === 'en' ? article.library.title : article.library.titleZh) : article?.text?.name) ?? ''
+  const hasParts = isTyping && isWhole && !!article && article.starts.length > 1
+  const place = !article
+    ? undefined
+    : !isTyping
+    ? { detail: t('article.others') }
+    : !isWhole
+    ? { detail: practice?.label }
+    : hasParts
+    ? toPlace('part', article.starts.filter((start) => start <= index).length, article.starts.length)
+    : toPlace('line', index + 1, article.lines.length)
+
+  function toPlace(kind: 'part' | 'line', number: number, total: number) {
+    return {
+      detail: t(kind === 'part' ? 'article.partOf' : 'article.sentenceOf', { number, total }),
+      shortDetail: t(`phone.short.${kind}`, { number, total }),
+    }
+  }
+
+  return (
+    <PhoneFrame isUpright={isTyping}>
+      {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
+      <header className="shrink-0">
+        <PracticeHeader
+          tab="articles"
+          place={{ name, ...place }}
+          onPlace={isTyping ? () => open('parts') : () => leave()}
+          action={
+            isTyping &&
+            !page.isExercise &&
+            mode && <HintButton hints={page.hints} value={mode} onChange={page.setMode} beforeOpen={settle} />
+          }
+          onMenu={() => open('menu')}
+        />
+        {article && round && (
+          <PartSheet
+            isOpen={openSheet === 'parts'}
+            onClose={close}
+            article={article}
+            name={name}
+            results={round.results}
+            index={index}
+            hasParts={hasParts}
+            onRestart={isWhole && isStarted(round.progress) ? () => page.restart() : undefined}
+            onGoTo={page.goTo}
+            onLeave={() => runWhenClosed(leave)}
+          />
+        )}
+        <PhoneMenu isOpen={openSheet === 'menu'} onClose={close} isText />
+      </header>
+      {isTyping && mode && (
+        <VoiceNotice isDictation={mode === 'dictation'} way={article?.library ? 'translation' : 'copy'} {...page.voiceNotice} />
+      )}
+      {status === 'failed' ? (
+        <PhoneNotice
+          title={t('article.loadFailed')}
+          detail={t('practice.loadFailedDetail')}
+          actions={[
+            { text: t('article.back'), onClick: () => leave() },
+            { text: t('common.retry'), onClick: page.reload },
+          ]}
+        />
+      ) : page.isLoading || !article || !practice || (outcome && !results) ? (
+        <PhoneWaiting />
+      ) : outcome && results ? (
+        <Results
+          key={outcome.round}
+          article={article}
+          outcome={outcome}
+          results={results}
+          onOpen={page.openArticle}
+          onLeave={leave}
+          onRestart={page.restart}
+          onGoOn={page.typeRest}
+          onExercise={page.startExercise}
+        />
+      ) : (
+        <Practice {...practice} key={practice.key} later={later} notice={page.notice} onListen={page.listen} />
+      )}
+    </PhoneFrame>
+  )
+}
+
+type PracticeProps = ArticlePracticeProps & {
+  later: AfterPaint
+} & Pick<ComponentProps<typeof PhoneTextPractice>, 'notice' | 'onListen'>
+
+function Practice({ later, notice, onListen, ...props }: PracticeProps) {
+  const { article, indexes, mode, results, label, readAloud } = props
+  const { t, i18n } = useTranslation()
+  const { isTranslationShown } = useAtomValue(articleConfigAtom)
+  const practice = useArticlePractice(props, (lines, _, events) => new PhoneTyper(lines, events, (work) => later.add(work)))
+  const { typer, current, step, goOn, part, partIndexes, partResults, getPartEnd } = practice
+  const { lines, starts, library } = article
+  const isWhole = label === undefined
+
+  const dotStart = Math.floor(Math.max(0, partIndexes.indexOf(indexes[current])) / MAX_DOTS) * MAX_DOTS
+  const dots = partIndexes.slice(dotStart, dotStart + MAX_DOTS).map((index): DotState => {
+    const result = results.get(lines[index].id)
+    return index === indexes[current] ? 'current' : !result ? 'open' : result.mistakes.length > 0 ? 'missed' : 'right'
+  })
+  const heading = getHeading(article)
+
+  return (
+    <PhoneTextPractice
+      typer={typer}
+      later={later}
+      heading={
+        isWhole &&
+        heading && (
+          <>
+            <h1 translate="no" className="break-words text-base font-semibold leading-snug text-gray-900 dark:text-gray-100">
+              {heading}
+            </h1>
+            {library && <p className="text-[13px] text-gray-500 dark:text-gray-400">{getByline(library, i18n.language === 'en')}</p>}
+          </>
+        )
+      }
+      getLine={(line) => {
+        const index = indexes[line]
+        const { id, text, zh, paragraph } = lines[index]
+        const number = isWhole && starts.length > 1 ? starts.indexOf(index) + 1 : 0
+        const end = getPartEnd(line)
+        return {
+          text,
+          mode,
+          // The Chinese is what is typed from, whatever the setting says.
+          zh: isTranslationShown || mode === 'translation' ? zh : undefined,
+          part: number > 0 ? t('article.part', { number }) : undefined,
+          isParagraph: isWhole && index > 0 && lines[index - 1].paragraph !== paragraph,
+          isPast: results.has(id),
+          note: end && (
+            <>
+              <span className="shrink-0 font-medium text-green-700 dark:text-green-400">
+                {t('article.partDone', { number: end.number })}
+              </span>
+              <span className="truncate">
+                {`${end.wpm} WPM · ${end.accuracy}%`}
+                {end.words.length > 0 && ` · ${t('article.stuck')} `}
+                <span lang="en" translate="no" className="font-mono">
+                  {end.words.join(', ')}
+                </span>
+              </span>
+            </>
+          ),
+        }
+      }}
+      dots={<PhoneDots parts={[dots]} typer={typer} />}
+      label={label ?? (part ? t('article.partOf', part) : t(`sentence.parts.single.${mode}`))}
+      notice={notice}
+      totals={<TotalsRow results={partResults} typer={typer} getKey={(line) => `${lines[indexes[line]].id}`} hasKeyCount={false} />}
+      readAloud={readAloud}
+      onListen={onListen}
+      onBack={current > 0 ? () => step(-1) : undefined}
+      onForward={goOn}
+    />
+  )
+}
+
+function Results(props: ArticleResultsProps) {
+  const { library } = props.article
+  const { troubleWords, ...results } = useArticleResults(props)
+  return (
+    <TextResults {...results} troubleWords={troubleWords.slice(0, MAX_TROUBLE_WORDS)} notes={[]}>
+      {library && props.outcome.kind !== 'open' && <ArticleSource library={library} className="mt-5" />}
+    </TextResults>
+  )
+}

@@ -4,7 +4,7 @@ import PageFrame from '@/components/PageFrame'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
-type NotOnPhoneProps = { page: 'sentences' | 'articles' | 'importDict' | 'ownDict' | 'yearReview' }
+type NotOnPhoneProps = { page: 'importDict' | 'ownDict' | 'yearReview' }
 
 /** For a link to something that only a computer has. It says what it is, and gives the same address for a computer. */
 export default function NotOnPhone({ page }: NotOnPhoneProps) {

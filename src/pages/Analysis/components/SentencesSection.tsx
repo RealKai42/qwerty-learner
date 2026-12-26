@@ -1,4 +1,5 @@
 import { formatDuration, formatNumber, formatPercent } from '../format'
+import { getCopySpeedName } from '../getCopySpeedName'
 import type { Stage } from '../stats/collect'
 import type { SentenceItem, TextStats } from '../stats/collectTexts'
 import { getTextSpeed } from '../stats/collectTexts'
@@ -8,7 +9,6 @@ import { Columns, Figure, Section, Totals } from './Section'
 import WordDots from './WordDots'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -23,7 +23,6 @@ const MAX_WORDS = 12
 /** The example sentences of the dictionaries: which ones the user can write without their English. */
 export default function SentencesSection({ texts }: { texts: TextStats }) {
   const { t } = useTranslation()
-  const isPhone = useIsPhone()
   const navigate = useNavigate()
   const state = useNextPageState()
   const [selectedStage, setSelectedStage] = useState<Stage>()
@@ -49,8 +48,6 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
         'analysis.sentences.note',
       )}`}
       actions={
-        // The sentences are only typed on a computer so far.
-        !isPhone &&
         dueCount > 0 && (
           <button type="button" className={PRIMARY_BUTTON} onClick={() => navigate('/sentences', { state })}>
             {t('analysis.sentences.review', { total: dueCount })}
@@ -81,7 +78,7 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
         totals={[
           { name: t('analysis.texts.typed'), value: formatNumber(totals.count), unit: t('analysis.texts.times') },
           { name: t('analysis.texts.time'), ...formatDuration(totals.ms / 1000) },
-          ...(copySpeed > 0 ? [{ name: t('analysis.texts.copySpeed'), value: `${copySpeed}`, unit: 'WPM' }] : []),
+          ...(copySpeed > 0 ? [{ name: getCopySpeedName(texts.sentenceCopy, t), value: `${copySpeed}`, unit: 'WPM' }] : []),
         ]}
       />
 
