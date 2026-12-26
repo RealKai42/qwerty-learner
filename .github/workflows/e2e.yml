@@ -3,7 +3,7 @@ on:
   push:
     branches: ['test/import-fill']
 jobs:
-  fill:
+  probe:
     runs-on: ubuntu-latest
     container:
       image: mcr.microsoft.com/playwright:v1.65.1-resolute
@@ -12,11 +12,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        workers: [2, 5, 8]
-        part: [1, 2]
+        workers: [2, 4]
+        test:
+          - "import-excel import-dict -g 'what is not sure stays|going back asks once' --project webkit --repeat-each 500"
+          - "import-excel import-dict own-dict --project webkit --repeat-each 20"
+          - "zz-first --project firefox --repeat-each 1200"
+          - "year-review.spec.ts:212 phone-donation.spec.ts:170 --project firefox --repeat-each 90"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20, cache: yarn }
       - run: yarn install --frozen-lockfile
-      - run: yarn playwright test zz-fill --project webkit --repeat-each 12 --workers ${{ matrix.workers }} --retries 0 --trace off
+      - run: timeout 40m yarn playwright test ${{ matrix.test }} --workers ${{ matrix.workers }} --retries 0 --trace off --reporter line
