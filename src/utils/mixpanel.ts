@@ -45,6 +45,14 @@ export function recordMissedPracticeAction(total: number) {
   mixpanel.track('missed-practice', { total })
 }
 
+/**
+ * A group of sentences, or an article, is typed to the end. Only that it happened: not which one, and not how well. The
+ * address of the page is sent with every event, and has the id of the article, so it is cut.
+ */
+export function recordFinishedText(type: 'sentences' | 'article') {
+  mixpanel.track(type === 'article' ? 'Article' : 'Sentences', { $current_url: window.location.origin + window.location.pathname })
+}
+
 export type analysisType = 'open'
 export function recordAnalysisAction(type: analysisType) {
   const props = {

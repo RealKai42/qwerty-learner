@@ -61,6 +61,7 @@ import {
   saveProgress,
 } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
+import { recordFinishedText } from '@/utils/mixpanel'
 import { useAtom } from 'jotai'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -115,6 +116,7 @@ export default function ArticlePage({ id }: { id: string }) {
   const endRound = (article: Article, { progress, results }: Round, mode: SentenceMode) => {
     const end = finishRound(article, progress, results, mode)
     const isOver = end.progress.round !== progress.round
+    if (isOver) recordFinishedText('article')
     saveProgress(end.progress)
     setRest(undefined)
     setRound({ progress: end.progress, results: isOver ? NO_RESULTS : results })
