@@ -51,7 +51,7 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
   const { t } = useTranslation()
   useSyncExternalStore(typer.subscribe, () => typer.place)
   const keyboardRef = useRef<KeyboardRef>(null)
-  const { layout, noteTouch, learn } = usePhoneKeyboard()
+  const { areaRef, layout, noteTouch, learn } = usePhoneKeyboard()
   const [playKeySound] = useKeySounds()
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
   const [hasPeeked, setHasPeeked] = useAtom(hasPeekedOnPhoneAtom)
@@ -97,7 +97,11 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
   const goOnText = t(isLast ? 'sentence.showResult' : 'sentence.nextLine')
   const hasTip = !hasPeeked && !isLineTyped && wordsByLine[line].some(({ isCovered }) => isCovered)
   return (
-    <div className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]" data-testid="phone-practice">
+    <div
+      ref={areaRef}
+      className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]"
+      data-testid="phone-practice"
+    >
       <PhoneFlow typer={typer} getLine={getLine} heading={heading} onNext={run(onForward)} onPeek={() => setHasPeeked(true)} />
       <div className="shrink-0 px-5 pb-1.5 pt-1.5">
         {dots}

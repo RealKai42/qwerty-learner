@@ -920,6 +920,8 @@
   "keyboard": {
     "title": "练习需要键盘",
     "detail": "接上外接键盘，按任意键就能开始。没有键盘的话，请在电脑上打开。",
+    "detailWithScreen": "接上外接键盘，按任意键就能开始。没有键盘，就用屏幕上的键盘。",
+    "onScreen": "用屏幕上的键盘打",
     "wideTitle": "窗口太窄了",
     "wideDetail": "把窗口拉宽，就能开始练习。",
     "browse": "先翻看单词",
@@ -1525,6 +1527,9 @@
     "chapterSquares": "点小方块看这一章。",
     "keyboard": "键盘",
     "about": "关于",
+    "computerPage": "换成电脑版页面",
+    "splitKeys": "分开键盘",
+    "joinKeys": "合起键盘",
     "ownDictsDetail": "在电脑上把单词表导入成词库，存一份备份，再到手机的「设置」里导入，就能在这里练。",
     "menu": "菜单",
     "typingSounds": "按键和提示音",

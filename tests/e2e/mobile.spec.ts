@@ -1,3 +1,4 @@
+import { readPhoneWord } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 const COPY_BUTTON = '复制链接，到电脑上打开'
@@ -84,6 +85,33 @@ test('a tablet asks for a keyboard, and practice works once there is one', async
   await expect(page.getByText('按任意键继续')).toBeVisible()
   await expect(notice).toBeHidden()
   expect(hasAlert).toBe(false)
+})
+
+test('a tablet without a keyboard practices on the screen, and can go back to the page of a computer', async ({ page }) => {
+  await openOnTouchDevice(page, tablet)
+  await page.getByRole('button', { name: '用屏幕上的键盘打' }).click()
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  const keys = page.getByRole('region', { name: '键盘' })
+  for (const letter of 'cancel') await keys.getByRole('button', { name: letter, exact: true }).click()
+  await expect.poll(() => readPhoneWord(page)).toBe('explosive')
+
+  // The next visit, and in a half of the screen, it is the same site.
+  await page.reload()
+  await expect.poll(() => readPhoneWord(page)).toBe('explosive')
+  await page.setViewportSize({ width: 400, height: 1100 })
+  await expect.poll(() => readPhoneWord(page)).toBe('explosive')
+  await page.setViewportSize({ width: 1180, height: 820 })
+  await expect.poll(() => readPhoneWord(page)).toBe('explosive')
+
+  // What only the page of a computer has opens there.
+  await page.goto('/import-dict')
+  await page.getByRole('button', { name: '换成电脑版页面' }).click()
+  await expect(page).toHaveURL(/\/import-dict$/)
+  await expect(page.locator('input[type=file]').first()).toBeAttached()
+  await page.goto('/')
+  await expect(page.getByRole('heading', { name: '练习需要键盘', exact: true })).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect.poll(() => readWord(page)).toBe('explosive')
 })
 
 test('Enter on a new keyboard starts practice', async ({ page }) => {

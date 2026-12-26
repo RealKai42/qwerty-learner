@@ -2,7 +2,7 @@ import type { Press } from '@/pages/Typing/phone/Fingers'
 import { Fingers } from '@/pages/Typing/phone/Fingers'
 import type { TypeResult } from '@/pages/Typing/phone/WordTyping'
 import { WordTyping, createRhythm } from '@/pages/Typing/phone/WordTyping'
-import { createLayout, isNeighbour, keyAt, learnShift } from '@/pages/Typing/phone/keyLayout'
+import { createLayout, isNeighbour, isWithin, keyAt, learnShift } from '@/pages/Typing/phone/keyLayout'
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
@@ -70,6 +70,40 @@ test('every point has a key, except beside the last row', () => {
   for (let x = 0; x < 390; x += 3) for (let y = -10; y < 108; y += 5) expect(keyAt(layout, x, y)).toBeTruthy()
   expect(keyAt(layout, 375, 130)).toBeNull()
   expect(keyAt(layout, 10, 130)).toBeNull()
+})
+
+test('the keys fill a wide screen, and are never wider than real ones', () => {
+  // A phone that is unfolded, held upright and on its side, and two tablets.
+  for (const width of [669, 951, 1024, 1366]) {
+    const { keys, unit } = createLayout(width, 60)
+    expect(unit).toBeCloseTo(Math.min(100, (width - 6) / 10))
+    expect(keys.q.x - unit / 2).toBeCloseTo(width - keys.p.x - unit / 2)
+  }
+  const wide = createLayout(1366, 60)
+  expect(keyAt(wide, 60, 30)).toBeNull()
+  expect(keyAt(wide, wide.keys.q.x, 30)).toBe('q')
+})
+
+test('a split keyboard has a half at each side, and nothing in the middle', () => {
+  const width = 951
+  const { keys, unit, ...rest } = createLayout(width, 57, { isSplit: true })
+  const split = { keys, unit, ...rest }
+  expect(keys.q.x - unit / 2).toBe(3)
+  expect(keys.p.x + unit / 2).toBe(width - 3)
+  for (const [left, right] of ['ty', 'gh', 'vb']) expect(keys[right].x - keys[left].x).toBeGreaterThan(unit * 4)
+  for (const y of [28, 85, 142]) expect(keyAt(split, width / 2, y)).toBeNull()
+  for (const { letter, x, y } of Object.values(keys)) expect(keyAt(split, x, y)).toBe(letter)
+})
+
+test('a finger may miss a large key by as much as a small one, not by more', () => {
+  const reachOf = (width: number, rowHeight: number) => {
+    const layout = createLayout(width, rowHeight)
+    let x = layout.keys.g.x
+    while (isWithin(layout, 'g', x, layout.keys.g.y, 'copy')) x++
+    return x - layout.keys.g.x - layout.unit / 2
+  }
+  expect(reachOf(390, 54)).toBeGreaterThan(12)
+  for (const width of [669, 951, 1366]) expect(reachOf(width, 65)).toBeLessThan(20)
 })
 
 test('a touch below the keys is nothing, unless it reaches the key that is due', () => {

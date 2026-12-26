@@ -920,6 +920,8 @@
   "keyboard": {
     "title": "Practice needs a keyboard",
     "detail": "Connect one and press any key to start, or open this site on a computer.",
+    "detailWithScreen": "Connect one and press any key to start, or type on the screen.",
+    "onScreen": "Type on the screen",
     "wideTitle": "This window is too narrow",
     "wideDetail": "Make it wider to start practicing.",
     "browse": "Browse words",
@@ -1525,6 +1527,9 @@
     "chapterSquares": "Tap a square to see its chapter.",
     "keyboard": "Keyboard",
     "about": "About",
+    "computerPage": "Use the page for computers",
+    "splitKeys": "Split keys",
+    "joinKeys": "Join keys",
     "ownDictsDetail": "Import your list of words on a computer, save a backup there, and import it in the settings of this phone.",
     "menu": "Menu",
     "typingSounds": "Key and result sounds",

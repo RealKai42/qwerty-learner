@@ -86,6 +86,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
             settle()
             leave()
           }}
+          hasKeys={isTyping}
           action={
             isTyping &&
             !page.isExercise &&

@@ -11,6 +11,8 @@ import { useTranslation } from 'react-i18next'
 const LETTERS = ROWS.join('').split('')
 /** How long a key stays pressed after a very short tap, so that it is seen, in milliseconds. */
 const RELEASE_TIME = 45
+/** A finger does not hide a key that is wider than this. */
+const MAX_COVERED_UNIT = 56
 /** How long a wrong key is red. */
 const WRONG_TIME = 260
 /** A click this soon after a touch comes from the touch. Without one, a screen reader pressed the key. */
@@ -158,7 +160,11 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
 
   const { unit, rowHeight, keys } = layout
   return (
-    <section ref={areaRef} aria-label={t('phone.keyboard')} className={style.keyboard}>
+    <section
+      ref={areaRef}
+      aria-label={t('phone.keyboard')}
+      className={`${style.keyboard} ${unit > MAX_COVERED_UNIT ? style.largeKeys : ''}`}
+    >
       <div ref={padRef} className="relative" style={{ height: rowHeight * ROWS.length }}>
         {LETTERS.map((letter) => (
           <div

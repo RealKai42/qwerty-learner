@@ -1,6 +1,7 @@
 import { usePracticeWholeChapter } from '../hooks/useIsSkippingKnown'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import Notice from '@/components/phone/PhoneNotice'
+import { useComputerPage } from '@/components/phone/useComputerPage'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
 import { useAtom, useAtomValue } from 'jotai'
@@ -24,11 +25,15 @@ export function NeedsComputer() {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
+  const openComputerPage = useComputerPage()
   return (
     <Notice
       title={t('phone.needsComputer')}
       detail={t('phone.needsComputerDetail')}
-      actions={[{ text: t('phone.otherDictionary'), onClick: () => navigate('/gallery', { state: nextPageState }) }]}
+      actions={[
+        ...(openComputerPage ? [{ text: t('phone.computerPage'), onClick: openComputerPage }] : []),
+        { text: t('phone.otherDictionary'), onClick: () => navigate('/gallery', { state: nextPageState }) },
+      ]}
     />
   )
 }

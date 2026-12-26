@@ -2,6 +2,14 @@
 export const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 /** How far each row is moved to the right, in keys. */
 const ROW_START = [0, 0.5, 1.5]
+/** As wide as the keys of a real keyboard, on a phone that is unfolded and on a tablet. Wider ones would be too far apart for the hands. */
+const MAX_UNIT = 100
+/** When the keyboard is split, the left thumb has this many letters of each row. */
+const LEFT_LETTERS = [5, 5, 4]
+/** So that a thumb reaches from the edge to the last key of its half, on a phone that is held with both hands. */
+const MAX_SPLIT_UNIT = 64
+/** The least room between the halves, in keys. */
+const SPLIT_GAP = 1
 
 /**
  * How far the key that is due reaches over its edges, in parts of a key: sideways, up, down. Thumbs land below the middle
@@ -11,6 +19,10 @@ const REACH = {
   copy: { side: 0.35, up: 0.15, down: 0.4 },
   recall: { side: 0.15, up: 0.08, down: 0.28 },
 }
+/** A finger misses by as much on large keys as on small ones, so the reach only grows up to the size of the keys of a phone. */
+const USUAL = { unit: 52, rowHeight: 54 }
+/** Further away from the middle of a key, a point is on none, in keys. The keys at the start and the end of a row reach a bit further. */
+const MAX_DISTANCE = [1.1, 1.1, 0.8]
 
 export type Reach = keyof typeof REACH
 
@@ -26,20 +38,33 @@ export type KeyboardLayout = {
   shift: [number, number]
 }
 
-export function createLayout(width: number, rowHeight: number, shift: [number, number] = [0, 0], side = 3): KeyboardLayout {
-  const unit = (width - side * 2) / 10
+type LayoutOptions = {
+  shift?: [number, number]
+  /** One half for each thumb, at the sides of the screen. */
+  isSplit?: boolean
+}
+
+const SIDE = 3
+
+export function createLayout(width: number, rowHeight: number, { shift = [0, 0], isSplit = false }: LayoutOptions = {}): KeyboardLayout {
+  const room = width - SIDE * 2
+  const unit = isSplit ? Math.min(MAX_SPLIT_UNIT, room / (10 + SPLIT_GAP)) : Math.min(MAX_UNIT, room / 10)
+  const start = isSplit ? SIDE : (width - unit * 10) / 2
+  const gap = isSplit ? room - unit * 10 : 0
   const keys: Record<string, Key> = {}
   ROWS.forEach((row, r) =>
     row.split('').forEach((letter, i) => {
-      keys[letter] = { letter, x: side + (ROW_START[r] + i + 0.5) * unit, y: (r + 0.5) * rowHeight }
+      const x = start + (ROW_START[r] + i + 0.5) * unit + (i < LEFT_LETTERS[r] ? 0 : gap)
+      keys[letter] = { letter, x, y: (r + 0.5) * rowHeight }
     }),
   )
   return { rowHeight, unit, keys, shift }
 }
 
 /**
- * The key under a point. There are no gaps between the keys. Beside the last row, a phone has Shift and Backspace, and a
- * press there out of habit is nothing. Neither is one below the keys, where the hand holds the phone.
+ * The key under a point. There are no gaps between the keys, except between the halves. Beside the last row, a phone has
+ * Shift and Backspace, and a press there out of habit is nothing. Neither is one below the keys, where the hand holds the
+ * phone.
  */
 export function keyAt(layout: KeyboardLayout, x: number, y: number): string | null {
   if (y > ROWS.length * layout.rowHeight) return null
@@ -47,7 +72,7 @@ export function keyAt(layout: KeyboardLayout, x: number, y: number): string | nu
   const row = Math.max(0, Math.min(2, Math.floor((y - layout.shift[1]) / layout.rowHeight)))
   const distance = (letter: string) => Math.abs(layout.keys[letter].x - left)
   const nearest = ROWS[row].split('').reduce((best, letter) => (distance(letter) < distance(best) ? letter : best))
-  return row === 2 && distance(nearest) > layout.unit * 0.8 ? null : nearest
+  return distance(nearest) > layout.unit * MAX_DISTANCE[row] ? null : nearest
 }
 
 /** Where a point is from the middle of a key, in keys and rows. */
@@ -59,7 +84,8 @@ export function offset(layout: KeyboardLayout, letter: string, x: number, y: num
 export function isWithin(layout: KeyboardLayout, letter: string, x: number, y: number, reach: Reach): boolean {
   const [dx, dy] = offset(layout, letter, x, y)
   const { side, up, down } = REACH[reach]
-  return Math.abs(dx) <= 0.5 + side && dy >= -0.5 - up && dy <= 0.5 + down
+  const [sideways, along] = [Math.min(1, USUAL.unit / layout.unit), Math.min(1, USUAL.rowHeight / layout.rowHeight)]
+  return Math.abs(dx) <= 0.5 + side * sideways && dy >= -0.5 - up * along && dy <= 0.5 + down * along
 }
 
 /** Whether a finger on a key beside the one that is due is on the half that faces it. */

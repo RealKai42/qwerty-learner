@@ -64,6 +64,7 @@ export default function PhoneSentencePage() {
           }}
           onPlace={() => open('groups')}
           action={page.isTyping && <HintButton hints={SENTENCE_HINTS} value={hint} onChange={setHint} beforeOpen={settle} />}
+          hasKeys={page.isTyping}
           onMenu={() => open('menu')}
         />
         <GroupSheet

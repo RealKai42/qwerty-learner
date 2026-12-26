@@ -99,7 +99,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }
 
   const keyboardRef = useRef<KeyboardRef>(null)
-  const { layout, width, noteTouch, learn } = usePhoneKeyboard()
+  const { areaRef, layout, width, noteTouch, learn } = usePhoneKeyboard()
 
   const showWord = (place: number) => {
     placeRef.current = place
@@ -316,7 +316,11 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   ) : null
 
   return (
-    <div className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]" data-testid="phone-practice">
+    <div
+      ref={areaRef}
+      className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]"
+      data-testid="phone-practice"
+    >
       <PhoneHeader beforeChange={() => later.flush()} canDictate />
       <div className="relative flex min-h-0 flex-1 flex-col text-center">
         <Neighbours onStep={step} />

@@ -41,6 +41,7 @@ function PhoneHeader({ canDictate = false, beforeChange }: PhoneHeaderProps) {
         place={place}
         onPlace={() => open('chapters')}
         action={canDictate && <DictationButton beforeChange={beforeChange} />}
+        hasKeys={canDictate}
         onMenu={() => open('menu')}
       />
       <ChapterSheet isOpen={openSheet === 'chapters'} onClose={() => setOpenSheet(undefined)} />

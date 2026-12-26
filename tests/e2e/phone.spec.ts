@@ -15,6 +15,7 @@ import {
   PHONE,
   PHONE_OPTIONS,
   emulatePhone,
+  expectToFitPhone,
   getKey,
   openMenu,
   openWords,
@@ -288,6 +289,66 @@ test('the place stays over a refresh and a turn of the phone', async ({ page }) 
   await typePhoneWord(page, 'govern')
   await typePhoneWord(page, 'numerous')
   await expect(phoneResults(page).getByRole('listitem')).toHaveText([/cancel/])
+})
+
+// The sizes that Safari gives a page on an iPhone Duo.
+const FOLDED = { width: 382, height: 580 }
+const UNFOLDED = { width: 951, height: 543 }
+const UNFOLDED_UPRIGHT = { width: 669, height: 825 }
+const HALF_OF_THE_SCREEN = { width: 385, height: 571 }
+
+/** The keys as they are on the screen, with the ends of the first row. */
+async function readKeys(page: Page) {
+  const width = page.viewportSize()?.width ?? 0
+  const [first, last] = await Promise.all(['q', 'p'].map((letter) => getKey(page, letter).boundingBox()))
+  if (!first || !last) throw new Error('There are no keys')
+  return { left: first.x, right: width - last.x - last.width, keyWidth: first.width }
+}
+
+test('a phone that is unfolded, turned or split keeps the word, and its keys fill the width', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await touchKeys(page, 'can')
+  const typed = page.getByTestId('phone-word').locator('[class*=typed]')
+  for (const size of [UNFOLDED, UNFOLDED_UPRIGHT, HALF_OF_THE_SCREEN, FOLDED, UNFOLDED]) {
+    await page.setViewportSize(size)
+    await expect.poll(async () => (await readKeys(page)).keyWidth).toBeCloseTo((size.width - 6) / 10, 0)
+    const { left, right } = await readKeys(page)
+    expect(left).toBeLessThan(4)
+    expect(right).toBeLessThan(4)
+    await expect(typed).toHaveCount(3)
+    await expectToFitPhone(page)
+  }
+  await touchKeys(page, 'cel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0])
+})
+
+test('a wide keyboard can be split for two thumbs, and stays so', async ({ page }) => {
+  await page.setViewportSize(UNFOLDED)
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  const gap = async () => {
+    const [left, right] = await Promise.all(['g', 'h'].map((letter) => getKey(page, letter).boundingBox()))
+    return left && right ? right.x - left.x - left.width : NaN
+  }
+  await expect.poll(gap).toBeLessThan(2)
+  await page.getByRole('button', { name: '分开键盘' }).tap()
+  await expect.poll(gap).toBeGreaterThan(200)
+  await typePhoneWord(page, 'cancel')
+  await page.reload()
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(gap).toBeGreaterThan(200)
+
+  // Too narrow for two halves.
+  await page.setViewportSize(UNFOLDED_UPRIGHT)
+  await expect.poll(gap).toBeLessThan(2)
+  await expect(page.getByRole('button', { name: '合起键盘' })).toBeHidden()
+  await page.setViewportSize(UNFOLDED)
+  await page.getByRole('button', { name: '合起键盘' }).tap()
+  await expect.poll(gap).toBeLessThan(2)
+  await typePhoneWord(page, 'remote')
+  await expect(phoneResults(page)).toBeVisible()
 })
 
 test('the buttons above the keys take their touches', async ({ page }) => {

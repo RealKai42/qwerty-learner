@@ -38,6 +38,13 @@
   font-size: 22px;
   line-height: 1;
 }
+.largeKeys .cap {
+  inset: 4px 3.5px;
+  font-size: 25px;
+}
+.largeKeys .bubble {
+  display: none;
+}
 /* Above the finger, which hides the key itself. */
 .bubble {
   position: absolute;
