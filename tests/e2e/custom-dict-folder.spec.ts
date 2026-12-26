@@ -146,10 +146,11 @@ test('dictionaries that can not be read make the save fail, and the file stays a
   const [old] = await backupsIn(page)
 
   await page.addInitScript(() => {
-    const open = indexedDB.open.bind(indexedDB)
-    indexedDB.open = (name: string, version?: number) => {
+    // WebKit can forget what was changed on indexedDB itself.
+    const { open } = IDBFactory.prototype
+    IDBFactory.prototype.open = function (name: string, version?: number) {
       if (name === 'CustomDictDB' && sessionStorage.getItem('isBroken')) throw new DOMException('Broken', 'UnknownError')
-      return open(name, version)
+      return open.call(this, name, version)
     }
   })
   await page.evaluate(() => sessionStorage.setItem('isBroken', '1'))
@@ -231,10 +232,11 @@ test('a correction that is still being written when a save begins reaches the fi
 /** The browser can't open the database of the dictionaries, as after a failed write of its files. */
 const breakDictionaries = (page: Page) =>
   page.addInitScript(() => {
-    const open = indexedDB.open.bind(indexedDB)
-    indexedDB.open = (name: string, version?: number) => {
+    // WebKit can forget what was changed on indexedDB itself.
+    const { open } = IDBFactory.prototype
+    IDBFactory.prototype.open = function (name: string, version?: number) {
       if (name === 'CustomDictDB') throw new DOMException('Broken', 'UnknownError')
-      return open(name, version)
+      return open.call(this, name, version)
     }
   })
 

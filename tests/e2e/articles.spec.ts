@@ -990,7 +990,8 @@ test.describe('what is saved', () => {
 
   test('without any storage, an article can still be typed', async ({ page }) => {
     await page.addInitScript(() => {
-      indexedDB.open = () => {
+      // WebKit can forget what was changed on indexedDB itself.
+      IDBFactory.prototype.open = () => {
         throw new DOMException('blocked', 'SecurityError')
       }
     })
