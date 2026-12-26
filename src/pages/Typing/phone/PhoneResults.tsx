@@ -56,7 +56,7 @@ export default function PhoneResults() {
     <div className="flex min-h-0 flex-1 flex-col" onClickCapture={ignoreEarlyTap} data-testid="phone-results">
       <PhoneHeader />
       <section aria-label={t('result.label')} className={`flex min-h-0 flex-1 flex-col ${style.rise}`}>
-        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pt-5">
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-5">
           <div className="flex items-start gap-2">
             <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100">
               {summary}
@@ -106,7 +106,7 @@ export default function PhoneResults() {
             {t('footer.links.donate')}
           </button>
         </div>
-        <div className="shrink-0 border-t border-gray-200 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
+        <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
           <div className="grid grid-cols-2 gap-2.5">
             {others.map(({ id, text, action }, i) => (
               <button

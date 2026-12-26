@@ -1528,8 +1528,13 @@
     "keyboard": "Keyboard",
     "about": "About",
     "computerPage": "Use the page for computers",
+    "row": {
+      "listen": "Listen",
+      "prev": "Back",
+      "saved": "Save",
+      "known": "Known"
+    },
     "splitKeys": "Split keys",
-    "joinKeys": "Join keys",
     "ownDictsDetail": "Import your list of words on a computer, save a backup there, and import it in the settings of this phone.",
     "menu": "Menu",
     "typingSounds": "Key and result sounds",
@@ -1540,7 +1545,6 @@
     "prevWord": "Previous word",
     "nextWord": "Next word",
     "prevLine": "Previous sentence",
-    "hint": "Hint",
     "texts": "Sentences and text",
     "voice": {
       "sentence": "Uses the voice of the phone",

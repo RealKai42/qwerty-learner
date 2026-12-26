@@ -150,7 +150,7 @@ function Row({ Icon, text, onClick }: Pick<ItemProps, 'Icon' | 'text' | 'onClick
     <button
       type="button"
       onClick={onClick}
-      className={`flex min-h-[3rem] w-full items-center justify-between py-2.5 text-left text-[15px] text-gray-800 dark:text-gray-100 ${FOCUS_RING}`}
+      className={`flex min-h-[3rem] w-full items-center justify-between py-2.5 text-left text-[17px] text-gray-800 dark:text-gray-100 ${FOCUS_RING}`}
     >
       {text}
       <Icon className="h-5 w-5 text-gray-400" />
@@ -179,7 +179,7 @@ function Item({ Icon, text, badge, disabled, onClick }: ItemProps) {
       <span className="max-w-full truncate px-0.5">{text}</span>
       {badge !== undefined && (
         <span
-          className={`absolute left-1/2 top-1.5 ml-1.5 min-w-[1.125rem] rounded-full px-1 text-center text-[11px] font-semibold leading-[1.125rem] text-white ${
+          className={`absolute left-1/2 top-1.5 ml-1.5 min-w-[1.125rem] rounded-full px-1 text-center text-xs font-semibold leading-[1.125rem] text-white ${
             badge > 0 ? 'bg-indigo-600 dark:bg-indigo-500' : 'bg-gray-500'
           }`}
         >

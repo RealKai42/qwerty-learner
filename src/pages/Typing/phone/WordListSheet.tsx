@@ -23,7 +23,7 @@ function Words() {
   useLoadPastRecords(words, practiceId)
 
   return (
-    <div className="-mx-5 flex h-[70dvh] flex-col pt-2 [&_li>div:last-child_button]:!h-11 [&_li>div:last-child_button]:!w-11">
+    <div className="-mx-gutter flex h-[70dvh] flex-col pt-2 [&_li>div:last-child_button]:!h-11 [&_li>div:last-child_button]:!w-11">
       <List skippedCount={0} emptyText={t('wordList.loading')} focusRef={focusRef} isNarrow />
     </div>
   )

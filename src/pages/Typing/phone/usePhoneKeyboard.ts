@@ -9,8 +9,8 @@ const PHONE_WIDTH = 520
 /** From here on, the thumbs do not reach the middle, and the keyboard can be split. The button for it has the same width in its class. */
 const MIN_SPLIT_WIDTH = 700
 const ROW_HEIGHT = { min: 42, max: 54, maxOnWide: 70 }
-/** What the page needs beside the keys, with three lines of meaning, in pixels. */
-const REST_HEIGHT = 306
+/** What the page needs beside the keys, with room around the word, in pixels. */
+const REST_HEIGHT = 390
 
 /** The keys for this screen, and where the thumb of the user lands on them. */
 export function usePhoneKeyboard() {
@@ -38,7 +38,7 @@ export function usePhoneKeyboard() {
   const layout = useMemo(() => {
     const { unit } = createLayout(width, 0, { isSplit })
     const max = isPhoneWidth ? ROW_HEIGHT.max : Math.min(ROW_HEIGHT.maxOnWide, ROW_HEIGHT.max + (unit - PHONE_WIDTH / 10) / 4)
-    // The rows are as high as the ones of the phone, unless the meaning would not fit above them.
+    // The rows are as high as the ones of the phone, unless the word would have no room above them.
     const rowHeight = Math.floor(Math.max(ROW_HEIGHT.min, Math.min(max, (height - REST_HEIGHT) / ROWS.length)))
     // It was learned from the thumb on the keys of a phone. On larger ones, the hand is another one.
     return createLayout(width, rowHeight, { isSplit, ...(shift && isPhoneWidth && { shift: [shift[0] * unit, shift[1] * rowHeight] }) })

@@ -141,7 +141,7 @@ function List({ data }: { data: ArticleListData }) {
           scrollRef(element)
         }}
         tabIndex={-1}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-none"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-none"
       >
         <ArticleSearchInput
           query={query}
@@ -231,7 +231,7 @@ function List({ data }: { data: ArticleListData }) {
               <div
                 role="group"
                 aria-label={t('article.kind')}
-                className="-mx-4 flex gap-1 overflow-x-auto overscroll-x-contain px-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                className="-mx-column flex gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
               >
                 {kinds.map((value) => (
                   <button
@@ -275,7 +275,7 @@ function List({ data }: { data: ArticleListData }) {
         )}
       </div>
       {message && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-10 flex justify-center px-4">
+        <div className="pointer-events-none absolute inset-x-0 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-10 flex justify-center px-column">
           <UndoToast
             text={message.text}
             onUndo={() => {

@@ -333,9 +333,15 @@ test('a wide keyboard can be split for two thumbs, and stays so', async ({ page 
     return left && right ? right.x - left.x - left.width : NaN
   }
   await expect.poll(gap).toBeLessThan(2)
-  await page.getByRole('button', { name: '分开键盘' }).tap()
+  const split = page.getByRole('button', { name: '分开键盘' })
+  await touchKeys(page, 'can')
+  await split.tap()
+  await expect(split).toHaveAttribute('aria-pressed', 'true')
   await expect.poll(gap).toBeGreaterThan(200)
-  await typePhoneWord(page, 'cancel')
+  // In the middle of a word, what is typed stays.
+  await touchKeys(page, 'cel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0])
   await page.reload()
   await expect.poll(() => readPhoneWord(page)).toBe('remote')
   await expect.poll(gap).toBeGreaterThan(200)
@@ -343,12 +349,63 @@ test('a wide keyboard can be split for two thumbs, and stays so', async ({ page 
   // Too narrow for two halves.
   await page.setViewportSize(UNFOLDED_UPRIGHT)
   await expect.poll(gap).toBeLessThan(2)
-  await expect(page.getByRole('button', { name: '合起键盘' })).toBeHidden()
+  await expect(split).toBeHidden()
   await page.setViewportSize(UNFOLDED)
-  await page.getByRole('button', { name: '合起键盘' }).tap()
+  await split.tap()
   await expect.poll(gap).toBeLessThan(2)
   await typePhoneWord(page, 'remote')
   await expect(phoneResults(page)).toBeVisible()
+})
+
+test('the word stays in the middle, at one height, and the buttons above the keys say what they do', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  const practice = page.getByTestId('phone-practice')
+  for (const viewport of [PHONE, { width: 360, height: 640 }, FOLDED, UNFOLDED, UNFOLDED_UPRIGHT]) {
+    await page.setViewportSize(viewport)
+    const measure = async () => {
+      const [neighbour, word, meaning, numbers] = await Promise.all(
+        [
+          practice.getByRole('button', { name: '下一个词' }),
+          page.getByTestId('phone-word'),
+          // The words at the top have theirs as well.
+          practice.getByText(/^\w+ 的释义$/).last(),
+          practice.getByTestId('chapter-numbers'),
+        ].map((part) => part.boundingBox()),
+      )
+      if (!neighbour || !word || !meaning || !numbers) throw new Error('A part is not on show')
+      const above = word.y - (neighbour.y + neighbour.height)
+      return { top: word.y, above, below: numbers.y - (meaning.y + meaning.height) }
+    }
+    // The keys and the page around them follow the new size one after the other.
+    await expect(async () => {
+      const { top } = await measure()
+      await page.waitForTimeout(100)
+      expect((await measure()).top).toBe(top)
+    }).toPass()
+    const { top, above, below } = await measure()
+    expect(above).toBeGreaterThan(15)
+    // The words of the test have no example, which has its room below the meaning.
+    expect(below - above).toBeGreaterThan(0)
+    expect(below - above).toBeLessThan(110)
+    await practice.getByRole('button', { name: '下一个词' }).tap()
+    expect((await measure()).top).toBe(top)
+    await practice.getByRole('button', { name: '上一个词' }).tap()
+    // A phone has no room for the meanings of the words beside it.
+    await expect(practice.getByRole('button', { name: '下一个词' }).getByText('remote 的释义')).toBeVisible({
+      visible: viewport.width >= 600,
+    })
+  }
+  for (const text of ['默写', '生词', '熟词']) await expect(practice.getByText(text, { exact: true })).toBeVisible()
+})
+
+test('a word that was marked as known by a slip comes back', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await page.getByText('熟词', { exact: true }).tap()
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await page.getByRole('button', { name: '撤销' }).tap()
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await expect(page.getByRole('button', { name: '标为熟悉' })).toHaveAttribute('aria-pressed', 'false')
 })
 
 test('the buttons above the keys take their touches', async ({ page }) => {

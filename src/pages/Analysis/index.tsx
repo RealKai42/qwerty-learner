@@ -129,7 +129,7 @@ export default function Analysis() {
             <div
               ref={scrollRef}
               tabIndex={-1}
-              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none phone:-mx-4 phone:mt-0 phone:overscroll-contain phone:px-4 dark:divide-gray-700 dark:border-gray-700`}
+              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column dark:divide-gray-700 dark:border-gray-700`}
             >
               <YearReviewBand days={stats.days} />
               {has.words && <WordsSection stats={stats} today={today} />}

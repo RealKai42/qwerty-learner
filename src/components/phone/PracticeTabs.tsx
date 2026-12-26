@@ -21,7 +21,8 @@ type PracticeTabsProps = {
 export default function PracticeTabs({ current, onCurrent }: PracticeTabsProps) {
   const { t, i18n } = useTranslation()
   // The English words leave no room for the name on the narrowest phones.
-  const size = i18n.language === 'en' ? 'px-2 text-sm [@media(max-width:359px)]:px-1.5 [@media(max-width:359px)]:text-xs' : 'px-2 text-sm'
+  const size =
+    i18n.language === 'en' ? 'px-2 text-sm [@media(max-width:359px)]:px-1.5 [@media(max-width:359px)]:text-[13px]' : 'px-2 text-sm'
   const navigate = useNavigate()
   const { state } = useLocation()
   const open = (path: string) => {
@@ -32,7 +33,7 @@ export default function PracticeTabs({ current, onCurrent }: PracticeTabsProps) 
     goBack(navigate, 1)
   }
   return (
-    <nav aria-label={t('sentence.switch.label')} className="mx-1 flex shrink-0 rounded-lg bg-gray-100 px-0.5 dark:bg-gray-800">
+    <nav aria-label={t('sentence.switch.label')} className="ml-1 mr-0.5 flex shrink-0 rounded-lg bg-gray-100 px-0.5 dark:bg-gray-800">
       {TABS.map(({ id, path }) => (
         <button
           key={id}

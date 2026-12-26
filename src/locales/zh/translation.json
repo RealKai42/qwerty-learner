@@ -1528,8 +1528,13 @@
     "keyboard": "键盘",
     "about": "关于",
     "computerPage": "换成电脑版页面",
+    "row": {
+      "listen": "朗读",
+      "prev": "上一句",
+      "saved": "生词",
+      "known": "熟词"
+    },
     "splitKeys": "分开键盘",
-    "joinKeys": "合起键盘",
     "ownDictsDetail": "在电脑上把单词表导入成词库，存一份备份，再到手机的「设置」里导入，就能在这里练。",
     "menu": "菜单",
     "typingSounds": "按键和提示音",
@@ -1540,7 +1545,6 @@
     "prevWord": "上一个词",
     "nextWord": "下一个词",
     "prevLine": "上一句",
-    "hint": "提示",
     "texts": "句子和文章",
     "voice": {
       "sentence": "使用手机自带的语音",

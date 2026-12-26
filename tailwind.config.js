@@ -48,6 +48,11 @@ module.exports = {
       padding: {
         0.8: '0.2rem',
       },
+      spacing: {
+        // The edges of a phone, see `index.css`.
+        gutter: 'var(--gutter)',
+        column: 'var(--column)',
+      },
       width: {
         3.5: '0.875rem',
         5.5: '1.375rem',

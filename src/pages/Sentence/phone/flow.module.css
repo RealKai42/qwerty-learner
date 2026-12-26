@@ -29,20 +29,17 @@
 }
 .flow {
   position: absolute;
-  inset: 0 20px auto;
+  inset: 0 var(--column) auto;
   transition: transform 0.36s cubic-bezier(0.22, 0.8, 0.2, 1);
 }
 .line {
   position: relative;
-  padding-bottom: 22px;
+  padding-bottom: 38px;
   opacity: 0.42;
-  transform-origin: 0 0;
-  transform: scale(0.84);
-  transition: opacity 0.3s, transform 0.36s cubic-bezier(0.22, 0.8, 0.2, 1);
+  transition: opacity 0.3s;
 }
 .now {
   opacity: 1;
-  transform: none;
 }
 /* The next letter belongs to it. */
 .next {
@@ -86,12 +83,16 @@
   color: var(--ink);
   font-size: 17px;
 }
+/* In the gap to the next sentence, so that all gaps are the same. */
 .note {
+  position: absolute;
+  right: 0;
+  bottom: 9px;
+  left: 0;
   display: flex;
   align-items: center;
   gap: 10px;
   height: 24px;
-  margin-top: 6px;
   overflow: hidden;
   font-size: 13px;
   white-space: nowrap;

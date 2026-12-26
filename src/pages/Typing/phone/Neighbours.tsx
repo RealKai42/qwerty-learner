@@ -14,7 +14,7 @@ type NeighboursProps = {
 /** The word before and the one after, in the corners as on a computer. Without their names, the arrows stay. */
 function Neighbours({ onStep }: NeighboursProps) {
   return (
-    <div className="flex h-12 shrink-0 justify-between px-2 pt-1">
+    <div className="flex h-11 shrink-0 justify-between px-[calc(var(--gutter)-11px)]">
       <Neighbour direction="prev" onStep={onStep} />
       <Neighbour direction="next" onStep={onStep} />
     </div>
@@ -46,10 +46,13 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
       <Icon className="h-5 w-5 shrink-0" />
       {isNamed && (
         <span className="min-w-0">
-          <span className="block truncate font-mono text-base leading-tight">
+          <span className="block truncate font-mono text-[15px] leading-tight">
             {isNext && isDictation ? word.name.replace(/./g, '_') : word.name}
           </span>
-          {isTransVisible && <span className="block truncate text-xs">{word.trans.join('；')}</span>}
+          {/* Half of a phone has no room for a meaning, only for its first words. */}
+          {isTransVisible && (
+            <span className="hidden truncate text-[13px] leading-4 [@media(min-width:600px)]:block">{word.trans.join('；')}</span>
+          )}
         </span>
       )}
     </button>

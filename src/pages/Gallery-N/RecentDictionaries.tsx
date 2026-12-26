@@ -61,7 +61,7 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
                 className="min-w-0 flex-1 rounded-lg py-3 pl-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
               >
                 <span
-                  className="block truncate text-[15px] font-medium leading-5 text-gray-900 phone:line-clamp-2 phone:whitespace-normal phone:text-base phone:leading-snug dark:text-gray-100"
+                  className="block truncate text-[15px] font-medium leading-5 text-gray-900 phone:line-clamp-2 phone:whitespace-normal phone:text-[17px] phone:leading-snug dark:text-gray-100"
                   title={name}
                 >
                   {name}

@@ -1,6 +1,5 @@
 import SaveFailed from '../components/SaveFailed'
 import SentenceSource from '../components/SentenceSource'
-import TotalsRow from '../components/TotalsRow'
 import VoiceNotice from '../components/VoiceNotice'
 import { useSentencePage } from '../useSentencePage'
 import type { PracticeProps } from '../useSentencePractice'
@@ -24,6 +23,8 @@ import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import { AfterPaint } from '@/pages/Typing/phone/AfterPaint'
 import PhoneMenu from '@/pages/Typing/phone/PhoneMenu'
 import { SENTENCE_HINTS } from '@/store/sentenceAtom'
+import type { SentenceMode } from '@/utils/db/sentences'
+import type { ReactNode } from 'react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -63,8 +64,6 @@ export default function PhoneSentencePage() {
             shortDetail: group === undefined ? undefined : t('phone.short.group', { number: group + 1 }),
           }}
           onPlace={() => open('groups')}
-          action={page.isTyping && <HintButton hints={SENTENCE_HINTS} value={hint} onChange={setHint} beforeOpen={settle} />}
-          hasKeys={page.isTyping}
           onMenu={() => open('menu')}
         />
         <GroupSheet
@@ -105,6 +104,7 @@ export default function PhoneSentencePage() {
         <Practice
           key={session.id}
           later={later}
+          getAction={(mode) => <HintButton hints={SENTENCE_HINTS} value={hint} mode={mode} onChange={setHint} beforeOpen={settle} />}
           session={session}
           sentences={prepared.sentences}
           readAloud={readAloud}
@@ -116,7 +116,12 @@ export default function PhoneSentencePage() {
   )
 }
 
-function Practice({ later, ...props }: PracticeProps & { later: AfterPaint }) {
+type PhonePracticeProps = PracticeProps & {
+  later: AfterPaint
+  getAction: (mode: SentenceMode) => ReactNode
+}
+
+function Practice({ later, getAction, ...props }: PhonePracticeProps) {
   const { t } = useTranslation()
   const { sentences, readAloud } = props
   const { typer, items, session, step, skip } = useSentencePractice(
@@ -151,7 +156,8 @@ function Practice({ later, ...props }: PracticeProps & { later: AfterPaint }) {
           text: en,
           mode,
           zh,
-          part: indexInPart === 0 ? getPartName(part) : undefined,
+          // The button above the keys names the way of the first one. Another part says why the same sentences come again.
+          part: indexInPart === 0 && part > 0 ? getPartName(part) : undefined,
           targets: targets[line],
           isPast: !!results[key],
           note: (
@@ -170,8 +176,7 @@ function Practice({ later, ...props }: PracticeProps & { later: AfterPaint }) {
         }
       }}
       dots={<PhoneDots parts={dots} typer={typer} />}
-      label={getPartName(items[current].part)}
-      totals={<TotalsRow results={results} typer={typer} getKey={(line) => items[line].key} hasKeyCount={false} />}
+      action={getAction(items[current].mode)}
       readAloud={readAloud}
       onListen={readAloud.readCurrent}
       onBack={items[current - 1]?.part === items[current].part ? () => step(-1) : undefined}

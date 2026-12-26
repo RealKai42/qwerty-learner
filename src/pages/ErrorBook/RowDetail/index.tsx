@@ -38,7 +38,7 @@ export default function RowDetail({ currentRowDetail, allRecords }: RowDetailPro
     <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && setCurrentRowDetail(null)}>
       <DialogContent
         aria-describedby={undefined}
-        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12 phone:px-5"
+        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12 phone:px-gutter"
         onOpenAutoFocus={() => (openerRef.current = document.activeElement)}
         onCloseAutoFocus={(event) => {
           event.preventDefault()

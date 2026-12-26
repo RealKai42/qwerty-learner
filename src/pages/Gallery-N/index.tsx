@@ -157,7 +157,7 @@ export default function GalleryPage() {
       />
       <div
         ref={scrollRef}
-        className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pb-6 pt-1 phone:mt-3 phone:overscroll-contain"
+        className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pb-6 pt-1 phone:-mx-column phone:mt-3 phone:overscroll-contain phone:px-column"
       >
         {isSearching && (
           <DictSearchResults

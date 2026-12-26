@@ -33,8 +33,9 @@ export default function PageFrame({ title, tabTitle = title, meta, actions, side
 
   if (isPhone) {
     return (
-      <div className="relative flex min-h-0 w-full flex-1 flex-col px-4">
-        <header className="-mx-4 flex h-12 shrink-0 items-center px-1">
+      <div className="relative flex min-h-0 w-full flex-1 flex-col px-column">
+        {/* The arrow does not fill its button, and is what stands at the edge. */}
+        <header className="-mx-column flex h-12 shrink-0 items-center pl-[calc(var(--gutter)-17px)] pr-[calc(var(--gutter)-11px)]">
           <button type="button" aria-label={t('common.backToPractice')} onClick={onClose} className={PHONE_ICON_BUTTON}>
             <IconChevronLeft className="h-6 w-6" />
           </button>
@@ -45,7 +46,7 @@ export default function PageFrame({ title, tabTitle = title, meta, actions, side
         {actions && <div className="flex shrink-0 flex-wrap items-center gap-2 pb-2">{actions}</div>}
         {children}
         {mainAction && (
-          <div className="-mx-4 flex shrink-0 gap-2.5 border-t border-gray-200 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700 [&>button]:h-12 [&>button]:flex-1 [&>button]:rounded-xl [&>button]:text-base">
+          <div className="-mx-column flex shrink-0 gap-2.5 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700 [&>button]:h-12 [&>button]:flex-1 [&>button]:rounded-xl [&>button]:text-[17px]">
             {mainAction}
           </div>
         )}
@@ -112,7 +113,7 @@ export function EmptyMessage({ title, detail, onPractice, art }: EmptyMessagePro
       <p className="text-sm text-gray-500 phone:text-[15px] phone:leading-relaxed dark:text-gray-400">{detail}</p>
       {isPhone && <ImportHint />}
       {onPractice && (
-        <button type="button" onClick={onPractice} className={`mt-3 ${SECONDARY_BUTTON} phone:h-11 phone:px-6 phone:text-base`}>
+        <button type="button" onClick={onPractice} className={`mt-3 ${SECONDARY_BUTTON} phone:h-11 phone:px-6 phone:text-[17px]`}>
           {t('common.goPractice')}
         </button>
       )}

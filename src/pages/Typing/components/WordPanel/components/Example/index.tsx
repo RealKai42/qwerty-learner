@@ -93,10 +93,15 @@ export function ExampleText({ example, word, showTrans, isWordHidden }: ExampleT
   return (
     <>
       {/* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */}
-      <p key={example.en} lang="en" translate="no" className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300">
+      <p
+        key={example.en}
+        lang="en"
+        translate="no"
+        className="text-[0.95em] leading-normal text-gray-600 phone:text-[1em] dark:text-gray-300"
+      >
         <Sentence example={example} word={word} isWordHidden={isWordHidden} />
       </p>
-      <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 dark:text-gray-400">
+      <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 phone:text-[0.867em] dark:text-gray-400">
         {showTrans && <span className="mr-2.5">{example.zh}</span>}
         <Source example={example} />
       </p>
@@ -131,7 +136,7 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
           : t('example.aiDetail')
       }
       placement="bottom"
-      className="inline-block whitespace-nowrap text-xs"
+      className="inline-block whitespace-nowrap text-xs phone:!text-[12px]"
     >
       {tatoeba ? (
         <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>

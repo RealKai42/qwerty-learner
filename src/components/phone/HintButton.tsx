@@ -1,22 +1,31 @@
+import { RowButton } from './KeyRow'
 import Sheet from './Sheet'
-import { PHONE_ICON_BUTTON } from './styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useVoiceMode } from '@/hooks/useVoiceMode'
 import type { SentenceHint } from '@/store/sentenceAtom'
+import type { SentenceMode } from '@/utils/db/sentences'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
+import IconChevronDown from '~icons/tabler/chevron-down'
 
 type HintButtonProps<Hint extends SentenceHint> = {
-  /** The first one is the usual one. */
   hints: Hint[]
   value: Hint
+  /** What the hint comes to for the sentence in hand. */
+  mode: SentenceMode
   onChange: (hint: Hint) => void
   beforeOpen: () => void
 }
 
 /** How much of the sentence is in view. */
-export default function HintButton<Hint extends SentenceHint>({ hints, value: current, onChange, beforeOpen }: HintButtonProps<Hint>) {
+export default function HintButton<Hint extends SentenceHint>({
+  hints,
+  value: current,
+  mode,
+  onChange,
+  beforeOpen,
+}: HintButtonProps<Hint>) {
   const { t } = useTranslation()
   const [isOpen, setIsOpen] = useState(false)
   const close = () => setIsOpen(false)
@@ -24,19 +33,16 @@ export default function HintButton<Hint extends SentenceHint>({ hints, value: cu
 
   return (
     <>
-      <button
-        type="button"
-        aria-label={t('sentence.hint.button', { name: t(`sentence.hint.${current}`) })}
+      <RowButton
+        label={t('sentence.hint.button', { name: t(`sentence.hint.${mode}`) })}
         onClick={() => {
           beforeOpen()
           setIsOpen(true)
         }}
-        className={`${PHONE_ICON_BUTTON} min-w-[2.75rem] px-2 text-[15px] ${
-          current === hints[0] ? '' : '!font-semibold !text-indigo-600 dark:!text-indigo-300'
-        }`}
       >
-        {t('phone.hint')}
-      </button>
+        {t(`sentence.hint.${mode}`)}
+        <IconChevronDown className="-mr-1 h-4 w-4 text-gray-500 dark:text-gray-400" />
+      </RowButton>
       <Sheet isOpen={isOpen} onClose={close} title={t('sentence.hint.label')}>
         <ul className="divide-y divide-gray-200 dark:divide-gray-700">
           {hints.map((hint) => (
@@ -51,7 +57,7 @@ export default function HintButton<Hint extends SentenceHint>({ hints, value: cu
                 }}
               >
                 <span className="min-w-0 flex-1">
-                  <span className="block text-base font-medium">{t(`sentence.hint.${hint}`)}</span>
+                  <span className="block text-[17px] font-medium">{t(`sentence.hint.${hint}`)}</span>
                   <span className="block text-[13px] text-gray-500 dark:text-gray-400">
                     {t(hint === 'dictation' && hasNoVoice ? 'sentence.hint.dictationNoVoice' : `sentence.hint.${hint}Detail`)}
                   </span>

@@ -293,7 +293,7 @@ for (const width of [320, 390]) {
     const long = 'a'.repeat(90)
     await startPasted(page, `The ${long} word.\nThe end of it.`, 'N'.repeat(60))
     const tabs = await page.getByRole('navigation', { name: '练习内容' }).boundingBox()
-    expect((tabs?.x ?? 0) + (tabs?.width ?? 0)).toBeLessThan(width - 80)
+    expect((tabs?.x ?? 0) + (tabs?.width ?? 0)).toBeLessThan(width - 44)
     await expectToFitPhone(page)
     await touchKeys(page, 'the')
     const letters = await dueWord(page).evaluate((word) => Math.round(word.getBoundingClientRect().right))

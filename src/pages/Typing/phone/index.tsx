@@ -1,6 +1,3 @@
-import ReviewNote from '../components/DailyReview/ReviewNote'
-import KnownWord from '../components/WordPanel/components/Word/KnownWord'
-import SaveWord from '../components/WordPanel/components/Word/SaveWord'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
@@ -14,6 +11,7 @@ import PhoneHeader from './PhoneHeader'
 import PhoneSound from './PhoneSound'
 import PhoneWord from './PhoneWord'
 import TodaysReview from './TodaysReview'
+import WordButtons from './WordButtons'
 import WordDetails from './WordDetails'
 import type { TypeResult } from './WordTyping'
 import { createRhythm } from './WordTyping'
@@ -21,6 +19,7 @@ import { allowSound, useCanPlaySound } from './allowSound'
 import { usePhoneKeyboard } from './usePhoneKeyboard'
 import { useWordAttempts } from './useWordAttempt'
 import type { WordAttempt } from './useWordAttempt'
+import { useWordTop } from './useWordTop'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { useIsTurned } from '@/components/phone/useIsTurned'
@@ -32,6 +31,7 @@ import {
   activeDictationConfigAtom,
   currentDictInfoAtom,
   fontSizeConfigAtom,
+  isShowExampleAtom,
   keySoundsConfigAtom,
   loopWordConfigAtom,
   missedPracticeAtom,
@@ -75,6 +75,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
   const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
   const canPlaySound = useCanPlaySound()
+  const wordScale = toScale(foreignFont / defaultFontSizeConfig.foreignFont)
+  const textScale = toScale(translateFont / defaultFontSizeConfig.translateFont)
+  const wordAreaRef = useRef<HTMLDivElement>(null)
+  const wordTop = useWordTop({ areaRef: wordAreaRef, wordScale, textScale, hasExample: useAtomValue(isShowExampleAtom) })
 
   const [later] = useState(() => new AfterPaint())
   const attempts = useWordAttempts(later)
@@ -271,6 +275,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     loopCountRef.current = 0
     dispatch({ type: TypingStateActionType.STEP_WORD, direction })
   })
+  const settle = useStableCallback(() => later.flush())
   const { markedWord, onMarkedKnown, undoMarked } = useMarkedWord(step)
 
   const [hasPeeked, setHasPeeked] = useAtom(hasPeekedOnPhoneAtom)
@@ -299,21 +304,20 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const isRevealed = isDictation && typing.isShown
   const movedOn = useMovedOn()
   const isFirstRecall = isDictation && !hasPeeked
-  const note = isRevealed ? (
-    t('phone.typeRevealed')
-  ) : movedOn ? (
-    movedOn.back ? (
-      <UndoToast text={movedOn.text} action={movedOn.back.text} onUndo={movedOn.back.goBack} />
-    ) : (
-      movedOn.text
-    )
-  ) : !isTyping && (resumedIndex === index || (index > 0 && !hasBegunRef.current)) ? (
-    t('phone.resumed', { number: index + 1 })
+  const toast = markedWord ? (
+    <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
+  ) : movedOn && !isRevealed ? (
+    <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
   ) : !isTyping && index === 0 && hasReviewNote ? (
-    <ReviewNote />
-  ) : isFirstRecall ? (
-    t('phone.recallTip')
+    <UndoToast text={t(isMissedPractice ? 'missedPractice.noteOnPhone' : 'dailyReview.noteOnPhone')} />
   ) : null
+  const tip = isRevealed
+    ? t('phone.typeRevealed')
+    : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
+    ? t('phone.resumed', { number: index + 1 })
+    : isFirstRecall && !toast
+    ? t('phone.recallTip')
+    : null
 
   return (
     <div
@@ -321,37 +325,32 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]"
       data-testid="phone-practice"
     >
-      <PhoneHeader beforeChange={() => later.flush()} canDictate />
+      <PhoneHeader beforeChange={settle} />
       <div className="relative flex min-h-0 flex-1 flex-col text-center">
         <Neighbours onStep={step} />
-        {!isTyping && <TodaysReview />}
-        {/* The word stays at one height, however long its meaning is. */}
-        <div className="min-h-0 flex-[0_1_13%] [@media(max-height:600px)]:flex-[0_1_4%]" />
-        <PhoneWord
-          typing={typing}
-          version={version}
-          width={width}
-          scale={toScale(foreignFont / defaultFontSizeConfig.foreignFont)}
-          isPeeking={isPeeking}
-          wrong={wrong}
-          shakeCount={shakeCount}
-          onPeek={onPeek}
-        />
-        <div className="flex shrink-0 flex-wrap items-center justify-center px-1 [&_button]:h-11 [&_button]:min-w-[2.75rem]">
-          <PhoneSound word={settledWord} canAutoPlay={isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)} />
-          <div className="flex">
-            <SaveWord word={settledWord} isTyping={isTyping} />
-            <KnownWord word={settledWord} isTyping={isTyping} onMarked={onMarkedKnown} />
+        <div ref={wordAreaRef} className="flex min-h-0 flex-1 flex-col">
+          <div className="relative shrink-0" style={{ height: wordTop }}>
+            {!isTyping && <TodaysReview room={wordTop} />}
           </div>
+          <PhoneWord
+            typing={typing}
+            version={version}
+            width={width}
+            scale={wordScale}
+            isPeeking={isPeeking}
+            wrong={wrong}
+            shakeCount={shakeCount}
+            onPeek={onPeek}
+          />
+          <div className="flex shrink-0 justify-center px-gutter">
+            <PhoneSound word={settledWord} canAutoPlay={isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)} />
+          </div>
+          <WordDetails word={word} isDictation={isDictation} isTransVisible={isTransVisible} scale={textScale} />
         </div>
-        <WordDetails
-          word={word}
-          isDictation={isDictation}
-          isTransVisible={isTransVisible}
-          scale={toScale(translateFont / defaultFontSizeConfig.translateFont)}
-        />
         <ChapterNumbers
-          tip={markedWord ? <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} /> : note}
+          actions={<WordButtons word={settledWord} isTyping={isTyping} onMarkedKnown={onMarkedKnown} beforeChange={settle} />}
+          tip={tip}
+          toast={toast}
         />
       </div>
       <Keyboard

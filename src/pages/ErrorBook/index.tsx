@@ -235,7 +235,7 @@ export default function ErrorBook() {
             key={`${language}-${sortType}-${currentPage}`}
             ref={scrollRef}
             tabIndex={-1}
-            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none phone:-mx-4 phone:mt-0 phone:overscroll-contain phone:px-4"
+            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column"
           >
             {renderRecords.map((record) => (
               <ErrorRow key={`${record.dict}-${record.word}`} record={record} onDelete={() => handleDelete(record)} />

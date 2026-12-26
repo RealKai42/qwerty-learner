@@ -45,7 +45,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
   }, [word, example, isShowExample, translateFont, isDictation, isTransVisible])
 
   return (
-    <div ref={boxRef} className="flex min-h-[3.5rem] flex-1 flex-col px-6">
+    <div ref={boxRef} className="flex min-h-[3.5rem] flex-1 flex-col px-column">
       <div
         ref={meaningRef}
         onScroll={update}
@@ -57,7 +57,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
         {isTransVisible ? word.trans.join('；') : '\u00a0'}
       </div>
       {isShowExample && example && (
-        <div ref={exampleRef} data-testid="example" className="shrink-0" style={{ fontSize: 16 * scale }}>
+        <div ref={exampleRef} data-testid="example" className="shrink-0" style={{ fontSize: 15 * scale }}>
           <ExampleText example={example} word={word.name} showTrans={isTransVisible} isWordHidden={isDictation} />
         </div>
       )}

@@ -10,6 +10,8 @@ import { memo, useEffect, useLayoutEffect, useRef, useSyncExternalStore } from '
 /** Below the top edge, and above the lower one, where the text fades out. */
 const TOP = 14
 const BOTTOM = 24
+/** From the end of a sentence to the end of its note. */
+const NOTE_HEIGHT = 29
 const LONG_TEXT = 110
 /** The sentences around the current one that exist. A book has thousands. */
 const BEFORE = 2
@@ -69,9 +71,9 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
         const end = Math.min(word.offsetTop + word.offsetHeight * 2, sentence.offsetHeight)
         top = Math.min(top, room - (line.offsetTop + sentence.offsetTop + end))
       }
-      // At the end, the translation is what is to be read.
+      // At the end, the translation and the note in the gap below it are what is to be read.
       const note = line.querySelector<HTMLElement>('[data-end]')
-      if (isLineTyped && note) top = Math.min(top, room - (line.offsetTop + note.offsetTop + note.offsetHeight))
+      if (isLineTyped && note) top = Math.min(top, room - (line.offsetTop + note.offsetTop + note.offsetHeight + NOTE_HEIGHT))
       flow.style.transform = `translateY(${Math.round(top)}px)`
       topsRef.current = getTops()
     }

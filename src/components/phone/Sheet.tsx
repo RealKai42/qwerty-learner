@@ -36,7 +36,7 @@ export default function Sheet({ isOpen, onClose, title, children }: SheetProps) 
             leaveTo="opacity-0 motion-safe:translate-y-8"
           >
             <Dialog.Panel className="mx-auto flex min-h-0 w-full max-w-lg flex-col rounded-t-2xl bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
-              <header className="flex shrink-0 items-start pl-5 pr-2 pt-2">
+              <header className="flex shrink-0 items-start pl-gutter pr-[calc(var(--gutter)-12px)] pt-2">
                 <Dialog.Title className="min-w-0 flex-1 break-words py-2.5 text-[17px] font-semibold leading-6">{title}</Dialog.Title>
                 <button
                   type="button"
@@ -47,7 +47,7 @@ export default function Sheet({ isOpen, onClose, title, children }: SheetProps) 
                   <IconX className="h-5 w-5" />
                 </button>
               </header>
-              <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] pt-1">
+              <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-gutter pb-[calc(1.25rem+env(safe-area-inset-bottom))] pt-1">
                 {children}
               </div>
             </Dialog.Panel>
