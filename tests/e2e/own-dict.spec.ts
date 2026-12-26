@@ -315,6 +315,8 @@ test('a second tab follows what the first one changes', async ({ page, context }
   await expect(page.getByText(/按任意键/)).toBeHidden()
   await expect.poll(() => readWord(page)).toBe('edema')
   await expect(page.getByText('水肿', { exact: true })).toBeVisible()
+  // This tab hears of the missing word a moment later, and a chapter with other words starts over.
+  await expect(page.getByTitle('suture', { exact: true })).toBeVisible()
   await page.keyboard.type('edema', { delay: 30 })
   await expect.poll(() => readWord(page)).toBe('suture')
 
