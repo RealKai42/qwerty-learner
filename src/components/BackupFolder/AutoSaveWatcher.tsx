@@ -56,7 +56,7 @@ export default function AutoSaveWatcher() {
         last = current
         if (!isChapterNew && !isSentenceNew && !isOtherNew && !isOwnDictNew) return
         if (isFolderOn) requestSave(isChapterNew || isOwnDictNew ? DELAY_AFTER_CHAPTER : DELAY_AFTER_OTHERS)
-        // Not in the middle of a word: the browser may ask about the download. Sentences and articles have no chapters.
+        // Not in the middle of a word or a sentence: the browser may ask about the download.
         else if (isChapterNew || isSentenceNew) downloadBackupIfDue()
       },
       error: (error) => console.error('Failed to watch the records:', error),

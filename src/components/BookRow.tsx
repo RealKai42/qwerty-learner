@@ -27,15 +27,13 @@ type BookRowProps = {
 // Shared by all rows, so a new word stops the one still playing.
 let audio: HTMLAudioElement | undefined
 
-/** Plays the first of the sounds that the service has. */
-function playFirst([src, ...others]: string[], { volume, rate }: { volume: number; rate: number }) {
-  const current = new Audio(src)
-  audio?.pause()
-  audio = current
-  current.volume = volume
-  current.playbackRate = rate
-  current.play().catch((error) => {
-    if (audio === current && error.name === 'NotSupportedError' && others.length > 0) playFirst(others, { volume, rate })
+/** Plays the first of the sounds that the service has. Safari lets only the element that a click has started play another one later. */
+function playFirst(player: HTMLAudioElement, [src, ...others]: string[], rate: number) {
+  player.src = src
+  // A new source sets it back.
+  player.playbackRate = rate
+  player.play().catch((error) => {
+    if (audio === player && error.name === 'NotSupportedError' && others.length > 0) playFirst(player, others, rate)
     else console.error('Failed to play the word:', error)
   })
 }
@@ -53,7 +51,11 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
     // Youdao has らけっと but not ラケット.
     const sources = [generateWordSoundSrc(sound.text, pron, sound.notation), generateWordSoundSrc(sound.text, pron)]
     const found = Array.from(new Set(sources)).filter(Boolean)
-    if (found.length > 0) playFirst(found, { volume, rate })
+    if (found.length === 0) return
+    audio?.pause()
+    audio = new Audio()
+    audio.volume = volume
+    playFirst(audio, found, rate)
   }
 
   const name = (
