@@ -365,7 +365,14 @@ test('the hint for a hidden word is whole on the narrowest phones', async ({ pag
   await open(page, { sentenceConfig: { hint: 'cloze' } })
   const tip = page.getByText('想不起来，按住横线看一眼')
   await expect(tip).toBeVisible()
-  expect(await tip.evaluate((tip) => tip.scrollHeight <= tip.clientHeight && tip.scrollWidth <= tip.clientWidth)).toBe(true)
+  // Firefox counts the room above the letters of some fonts as overflow, so only the rows themselves tell what is cut off.
+  const hidden = await tip.evaluate((tip) => {
+    const range = document.createRange()
+    range.selectNodeContents(tip)
+    const box = tip.getBoundingClientRect()
+    return Array.from(range.getClientRects()).filter((row) => (row.top + row.bottom) / 2 > box.bottom || row.right > box.right + 1).length
+  })
+  expect(hidden).toBe(0)
 })
 
 test('a dictionary without sentences says so, and leads to one that has some', async ({ page }) => {

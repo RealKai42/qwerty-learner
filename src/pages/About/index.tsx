@@ -76,7 +76,7 @@ const QUESTIONS = [
   { question: '需要注册吗？', answer: '不用。打开网页就能开始。' },
   {
     question: '手机上能用吗？',
-    answer: '能。手机版自带键盘，打开就能打单词。打句子、打文章和导入词库，请在电脑上打开。平板接上键盘也可以。',
+    answer: '能。手机版自带键盘，打开就能打单词、句子和文章。导入自己的词库，请在电脑上打开。平板接上键盘也可以。',
   },
   { question: '打字很慢，能用吗？', answer: '能。没有时间限制，慢慢打对就好。在电脑上不熟悉键盘，可以打开指法图示。' },
   {
@@ -165,10 +165,7 @@ export default function AboutPage() {
             </FeatureCard>
           </FeatureGroup>
 
-          <FeatureGroup
-            title="从单词，到句子和文章"
-            description={`词记住了，放进句子里再打一遍，才知道它怎么用。${isPhone ? '这两种练习在电脑上打。' : ''}`}
-          >
+          <FeatureGroup title="从单词，到句子和文章" description="词记住了，放进句子里再打一遍，才知道它怎么用。">
             <FeatureCard title="把单词放回句子里" description="每个词配一句例句。第一遍看着打，第二遍挖空，第二天只看中文。">
               <SentencePicture />
             </FeatureCard>
