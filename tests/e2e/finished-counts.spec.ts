@@ -1,3 +1,4 @@
+import { ID, dict, words, writeDicts } from './custom-dict-helpers'
 import { currentText, pasteEntry, startPasted } from './paste-helpers'
 import type { Page } from './setup'
 import { expect, test } from './setup'
@@ -153,5 +154,23 @@ test.describe('articles', () => {
     await page.goto('/articles')
     await expect(pasteEntry(page)).toBeVisible()
     await expect.poll(() => events.count('Article'), { timeout: 15_000 }).toBe(1)
+  })
+})
+
+test.describe('the title of the page, which the statistics get', () => {
+  test('has the name of an article of the library, and not of a pasted one', async ({ page }) => {
+    await page.goto('/articles?id=fox')
+    await expect(page).toHaveTitle('狐狸和葡萄 · Qwerty Learner')
+    await page.goto('/articles')
+    await expect(pasteEntry(page)).toBeVisible()
+    await startPasted(page, PASTED.join(' '))
+    await expect(page).toHaveTitle('文章 · Qwerty Learner')
+  })
+
+  test('does not have the name of a dictionary of the user', async ({ page }) => {
+    await writeDicts(page, { dicts: [dict()], words: words() })
+    await page.goto(`/own-dict?id=${ID}`)
+    await expect(page.getByRole('heading', { name: '医学词汇' })).toBeVisible()
+    await expect(page).toHaveTitle('编辑词库 · Qwerty Learner')
   })
 })
