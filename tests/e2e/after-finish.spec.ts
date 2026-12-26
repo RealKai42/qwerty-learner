@@ -98,6 +98,48 @@ test('a chapter that is typed once more from the results goes on where it is lef
   await expect.poll(() => readWord(page)).toBe(WORDS[1])
 })
 
+test('the next chapter goes on at the word where the user has left it', async ({ page, context }) => {
+  const order = Array.from({ length: 20 }, (_, index) => index)
+  const progress = { dictId: 'cet4', chapter: 1, index: 3, order, chapterLength: 20 }
+  await finish(page, await openAtEnd(page, 0, { chapterPlaces: { 'cet4/1': { progress, leftAt: Date.now() } } }))
+
+  // The page asks the database about the place. With many records, the answer comes late.
+  const other = await context.newPage()
+  await other.goto('/friend-links')
+  await other.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const store = open.result.transaction('chapterRecords', 'readwrite').objectStore('chapterRecords')
+          const end = performance.now() + 1500
+          const hold = () => {
+            store.count().onsuccess = () => {
+              if (performance.now() < end) hold()
+              else open.result.close()
+              resolve()
+            }
+          }
+          hold()
+        }
+      }),
+  )
+  await reopen(page)
+  await expect(message(page)).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe(WORDS[23])
+})
+
+test('a finished chapter that an older version has begun again goes on there', async ({ page }) => {
+  const order = Array.from({ length: 20 }, (_, index) => index)
+  await setBefore(page, {
+    finishedChapter: { dictId: 'cet4', chapter: 0 },
+    chapterProgress: { dictId: 'cet4', chapter: 0, index: 5, order, chapterLength: 20 },
+  })
+  await page.goto('/')
+  await expect(chapterButton(page, 1)).toBeVisible()
+  await expect.poll(() => readWord(page)).toBe(WORDS[5])
+})
+
 test('after the last chapter it stays there, and says so', async ({ page }) => {
   await finish(page, await openAtEnd(page, LAST_CHAPTER))
   for (let visit = 0; visit < 2; visit += 1) {

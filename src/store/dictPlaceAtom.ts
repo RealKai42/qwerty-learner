@@ -58,7 +58,16 @@ const FINISHED_KEY = 'finishedChapter'
  * The chapter that was typed to its end last, as long as nothing was typed after it. The results are only on show until
  * the page is closed, and then the practice goes on with the next chapter.
  */
-export const finishedChapterAtom = atomWithSafeStorage<Chapter | null>(FINISHED_KEY, readStoredValue<Chapter | null>(FINISHED_KEY, null))
+export const finishedChapterAtom = atomWithSafeStorage<Chapter | null>(FINISHED_KEY, readFinishedChapter())
+
+function readFinishedChapter(): Chapter | null {
+  const finished = readStoredValue<Chapter | null>(FINISHED_KEY, null)
+  const progress = readStoredValue<ChapterProgress | null>('chapterProgress', null)
+  // An older version does not know it, and the user is in the middle of the same chapter again.
+  const isTypedAgain =
+    !!finished && !!progress && progress.index > 0 && progress.dictId === finished.dictId && progress.chapter === finished.chapter
+  return isTypedAgain ? null : finished
+}
 
 /**
  * The dictionary that the user practices, and the place in it. A review and the practice of a word list only

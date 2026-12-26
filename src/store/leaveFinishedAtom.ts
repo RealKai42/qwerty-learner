@@ -1,6 +1,8 @@
+import { keepChapterPlace } from './chapterPlaces'
 import { currentPlaceAtom, finishedChapterAtom } from './dictPlaceAtom'
 import type { PracticeListId } from './wordBookAtom'
 import { isPracticeListId } from './wordBookAtom'
+import { idDictionaryMap } from '@/resources/dictionary'
 import {
   chapterProgressAtom,
   currentChapterAtom,
@@ -56,6 +58,9 @@ export const leaveFinishedAtom = atom(null, (get, set) => {
   const chapter = get(currentChapterAtom)
   const listId = isReviewMode ? 'mistakes' : isPracticeListId(dictId) ? dictId : undefined
 
+  // The dictionaries of the user can come later than the page, and then nobody knows how many chapters this one has.
+  if (!listId && !(dictId in idDictionaryMap)) return
+
   const open = (next: { dictId: string; chapter: number }, from: MovedOn['from']) => {
     set(currentDictIdAtom, next.dictId)
     set(currentChapterAtom, next.chapter)
@@ -79,5 +84,7 @@ export const leaveFinishedAtom = atom(null, (get, set) => {
   if (!place) return
   set(reviewModeInfoAtom, (old) => (old.isReviewMode ? { ...old, isReviewMode: false, returnTo: undefined } : old))
   open(place, { kind: 'review', id: listId })
-  if (place.progress) set(chapterProgressAtom, place.progress)
+  if (!place.progress) return
+  keepChapterPlace(place.progress)
+  set(chapterProgressAtom, place.progress)
 })

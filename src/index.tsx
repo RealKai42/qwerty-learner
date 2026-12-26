@@ -30,7 +30,8 @@ import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
-import { isOpenDarkModeAtom } from '@/store'
+import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/store'
+import { hasUncheckedPlace } from '@/store/chapterPlaces'
 import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
@@ -137,7 +138,10 @@ async function leaveFinishedChapter() {
 
 loadPolyfills().then(async () => {
   await leaveFinishedChapter().catch((error) => console.error('接着下一章时出错：', error))
-  dropFinishedChapterPlaces()
+  const checked = dropFinishedChapterPlaces()
+  // The practice would begin at the first word, and typing it would replace the place.
+  const store = getDefaultStore()
+  if (hasUncheckedPlace({ dictId: store.get(currentDictIdAtom), chapter: store.get(currentChapterAtom) })) await checked
   container && createRoot(container).render(<Root />)
 })
 
