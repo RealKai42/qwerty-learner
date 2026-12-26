@@ -15,6 +15,7 @@ import {
   PHONE,
   PHONE_OPTIONS,
   emulatePhone,
+  expectToFitPhone,
   getKey,
   openMenu,
   openWords,
@@ -70,6 +71,20 @@ test('a keyboard that is connected to the phone leaves the records as they are o
   await expect.poll(() => readPhoneWord(page)).toBe('remote')
   await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(1)
   expect((await readTable(page, 'wordRecords'))[0]).not.toHaveProperty('isPhone')
+})
+
+test('a chapter from the screen says so, also when a keyboard finishes it after a refresh', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await typePhoneWord(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(1)
+  await page.reload()
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await page.keyboard.type('remote', { delay: 30 })
+  await expect(phoneResults(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'chapterRecords')).length).toBe(1)
+  expect((await readTable(page, 'chapterRecords'))[0]).toMatchObject({ isPhone: true, wordCount: 2 })
+  expect((await readTable(page, 'wordRecords'))[1]).not.toHaveProperty('isPhone')
 })
 
 test('a wrong key starts the word over, also the one beside the right key', async ({ page }) => {
@@ -138,27 +153,41 @@ for (const way of ['skips the word', 'refreshes the page']) {
   })
 }
 
-/** Touches the keys and closes the page in one task, so that no frame comes in between. Returns what is stored then. */
-async function touchAndClose(page: Page, letters: string) {
+/**
+ * Touches the keys and closes the page in one task, so that no frame comes in between, or that many tasks after the next
+ * frame. Returns what is stored then.
+ */
+async function touchAndClose(page: Page, letters: string, tasksAfterFrame?: number) {
   const places = []
   for (const letter of letters) {
     const box = await getKey(page, letter).boundingBox()
     if (!box) throw new Error(`There is no key for ${letter}`)
     places.push({ clientX: box.x + box.width / 2, clientY: box.y + box.height / 2 })
   }
-  return page.evaluate((places) => {
-    for (const place of places) {
-      const target = document.elementFromPoint(place.clientX, place.clientY) as Element
-      const changedTouches = [{ identifier: 1, target, ...place }]
-      for (const type of ['touchstart', 'touchend']) {
-        // WebKit on a computer has no `Touch`.
-        target.dispatchEvent(Object.assign(new Event(type, { bubbles: true, cancelable: true }), { changedTouches }))
+  return page.evaluate(
+    async ({ places, tasksAfterFrame }) => {
+      for (const place of places) {
+        const target = document.elementFromPoint(place.clientX, place.clientY) as Element
+        const changedTouches = [{ identifier: 1, target, ...place }]
+        for (const type of ['touchstart', 'touchend']) {
+          // WebKit on a computer has no `Touch`.
+          target.dispatchEvent(Object.assign(new Event(type, { bubbles: true, cancelable: true }), { changedTouches }))
+        }
       }
-    }
-    window.dispatchEvent(new Event('pagehide'))
-    const read = (key: string) => JSON.parse(localStorage.getItem(key) ?? 'null')
-    return { interrupted: read('interruptedWords'), progress: read('chapterProgress') }
-  }, places)
+      if (tasksAfterFrame !== undefined) {
+        await new Promise<void>((resolve) => {
+          const { port1, port2 } = new MessageChannel()
+          let left = tasksAfterFrame
+          port1.onmessage = () => (--left > 0 ? port2.postMessage(null) : resolve())
+          requestAnimationFrame(() => port2.postMessage(null))
+        })
+      }
+      window.dispatchEvent(new Event('pagehide'))
+      const read = (key: string) => JSON.parse(localStorage.getItem(key) ?? 'null')
+      return { interrupted: read('interruptedWords'), progress: read('chapterProgress') }
+    },
+    { places, tasksAfterFrame },
+  )
 }
 
 test('a mistake stays when the page closes before the phone has painted it', async ({ page }) => {
@@ -175,6 +204,39 @@ test('the place moves on when the page closes right after the last letter', asyn
   await touchKeys(page, 'cance')
   const { progress } = await touchAndClose(page, 'l')
   expect(progress).toMatchObject({ index: 1 })
+})
+
+test('the place moves on when the page closes just after the next word is on the screen', async ({ page }) => {
+  const names = ['cancel', 'remote', 'govern', 'numerous']
+  await openWords(page, names)
+  for (const [index, name] of names.slice(0, -1).entries()) {
+    await expect.poll(() => readPhoneWord(page)).toBe(name)
+    await touchKeys(page, name.slice(0, -1))
+    const { progress } = await touchAndClose(page, name.slice(-1), index + 1)
+    expect(progress).toMatchObject({ index: index + 1 })
+  }
+})
+
+test('the time stands still while the phone lies on its side', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  const start = Date.now()
+  await typePhoneWord(page, 'cancel')
+  await touchKeys(page, 'rem')
+  await page.setViewportSize({ width: PHONE.height, height: PHONE.width })
+  await expect(page.getByText('把手机竖过来接着打')).toBeVisible()
+  await page.waitForTimeout(4000)
+  await page.setViewportSize(PHONE)
+  await expect(page.getByText('把手机竖过来接着打')).toBeHidden()
+  await touchKeys(page, 'ote')
+  await expect(phoneResults(page)).toBeVisible()
+  const elapsed = Date.now() - start
+  await expect.poll(async () => (await readTable(page, 'chapterRecords')).length).toBe(1)
+  const [{ time }] = (await readTable(page, 'chapterRecords')) as { time: number }[]
+  expect(time * 1000).toBeLessThan(elapsed - 3000)
+  const { timing } = (await readTable(page, 'wordRecords'))[1] as { timing: number[] }
+  expect(timing).toHaveLength(5)
+  expect(Math.max(...timing)).toBeLessThan(4000)
 })
 
 for (const way of ['on the screen', 'on a keyboard that is connected']) {
@@ -229,6 +291,66 @@ test('the place stays over a refresh and a turn of the phone', async ({ page }) 
   await expect(phoneResults(page).getByRole('listitem')).toHaveText([/cancel/])
 })
 
+// The sizes that Safari gives a page on an iPhone Duo.
+const FOLDED = { width: 382, height: 580 }
+const UNFOLDED = { width: 951, height: 543 }
+const UNFOLDED_UPRIGHT = { width: 669, height: 825 }
+const HALF_OF_THE_SCREEN = { width: 385, height: 571 }
+
+/** The keys as they are on the screen, with the ends of the first row. */
+async function readKeys(page: Page) {
+  const width = page.viewportSize()?.width ?? 0
+  const [first, last] = await Promise.all(['q', 'p'].map((letter) => getKey(page, letter).boundingBox()))
+  if (!first || !last) throw new Error('There are no keys')
+  return { left: first.x, right: width - last.x - last.width, keyWidth: first.width }
+}
+
+test('a phone that is unfolded, turned or split keeps the word, and its keys fill the width', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await touchKeys(page, 'can')
+  const typed = page.getByTestId('phone-word').locator('[class*=typed]')
+  for (const size of [UNFOLDED, UNFOLDED_UPRIGHT, HALF_OF_THE_SCREEN, FOLDED, UNFOLDED]) {
+    await page.setViewportSize(size)
+    await expect.poll(async () => (await readKeys(page)).keyWidth).toBeCloseTo((size.width - 6) / 10, 0)
+    const { left, right } = await readKeys(page)
+    expect(left).toBeLessThan(4)
+    expect(right).toBeLessThan(4)
+    await expect(typed).toHaveCount(3)
+    await expectToFitPhone(page)
+  }
+  await touchKeys(page, 'cel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0])
+})
+
+test('a wide keyboard can be split for two thumbs, and stays so', async ({ page }) => {
+  await page.setViewportSize(UNFOLDED)
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  const gap = async () => {
+    const [left, right] = await Promise.all(['g', 'h'].map((letter) => getKey(page, letter).boundingBox()))
+    return left && right ? right.x - left.x - left.width : NaN
+  }
+  await expect.poll(gap).toBeLessThan(2)
+  await page.getByRole('button', { name: '分开键盘' }).tap()
+  await expect.poll(gap).toBeGreaterThan(200)
+  await typePhoneWord(page, 'cancel')
+  await page.reload()
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+  await expect.poll(gap).toBeGreaterThan(200)
+
+  // Too narrow for two halves.
+  await page.setViewportSize(UNFOLDED_UPRIGHT)
+  await expect.poll(gap).toBeLessThan(2)
+  await expect(page.getByRole('button', { name: '合起键盘' })).toBeHidden()
+  await page.setViewportSize(UNFOLDED)
+  await page.getByRole('button', { name: '合起键盘' }).tap()
+  await expect.poll(gap).toBeLessThan(2)
+  await typePhoneWord(page, 'remote')
+  await expect(phoneResults(page)).toBeVisible()
+})
+
 test('the buttons above the keys take their touches', async ({ page }) => {
   await openWords(page, ['cancel', 'remote', 'govern'])
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
@@ -272,6 +394,21 @@ test('from memory, the way to the answer is on show until it was used once', asy
   await expect.poll(() => readPhoneWord(page)).toBe('remote')
   await page.mouse.up()
   await expect(tip).toBeHidden()
+})
+
+test('a finger that stays on the word looks at that one only', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'], { wordDictationConfig: { isOpen: true, type: 'hideAll', openBy: 'user' } })
+  await expect.poll(() => readPhoneWord(page)).toBe('______')
+  const word = page.getByTestId('phone-word')
+  const at = { bubbles: true, pointerId: 1, isPrimary: true }
+  await word.dispatchEvent('pointerdown', at)
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await touchKeys(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('______')
+  await word.dispatchEvent('pointerup', at)
+  await touchKeys(page, 'remote')
+  await expect(phoneResults(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ isPeeked }) => !!isPeeked)).toEqual([true, false])
 })
 
 test('the chapters open at the current one, and tell which ones are done', async ({ page }) => {

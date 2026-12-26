@@ -1,45 +1,60 @@
 import type { Touch } from './keyLayout'
 import { ROWS, createLayout, learnShift, offset } from './keyLayout'
-import { phoneThumbAtom } from '@/store/phoneAtom'
-import { useAtom } from 'jotai'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { isKeyboardSplitAtom, phoneThumbAtom } from '@/store/phoneAtom'
+import { useAtom, useAtomValue } from 'jotai'
+import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react'
 
-const MAX_WIDTH = 520
-const ROW_HEIGHT = { min: 42, max: 54 }
+/** Wider pages, of a tablet or of a phone that is unfolded, have larger keys. */
+const PHONE_WIDTH = 520
+/** From here on, the thumbs do not reach the middle, and the keyboard can be split. The button for it has the same width in its class. */
+const MIN_SPLIT_WIDTH = 700
+const ROW_HEIGHT = { min: 42, max: 54, maxOnWide: 70 }
 /** What the page needs beside the keys, with three lines of meaning, in pixels. */
 const REST_HEIGHT = 306
 
-const readSize = () => ({ width: Math.min(window.innerWidth, MAX_WIDTH), height: window.innerHeight })
-
 /** The keys for this screen, and where the thumb of the user lands on them. */
 export function usePhoneKeyboard() {
-  const [size, setSize] = useState(readSize)
-  useEffect(() => {
-    const onResize = () =>
+  /** The element that is as wide as the keyboard. The page leaves room at the sides for a camera or for rounded corners. */
+  const areaRef = useRef<HTMLDivElement>(null)
+  const [size, setSize] = useState(() => ({ width: window.innerWidth, height: window.innerHeight }))
+  useLayoutEffect(() => {
+    const area = areaRef.current
+    if (!area) return
+    const measure = () =>
       setSize((old) => {
-        const now = readSize()
+        const now = { width: area.clientWidth, height: window.innerHeight }
         return now.width === old.width && now.height === old.height ? old : now
       })
-    window.addEventListener('resize', onResize)
-    return () => window.removeEventListener('resize', onResize)
+    measure()
+    const observer = new ResizeObserver(measure)
+    observer.observe(area)
+    return () => observer.disconnect()
   }, [])
 
   const [shift, setShift] = useAtom(phoneThumbAtom)
   const { width, height } = size
+  const isPhoneWidth = width <= PHONE_WIDTH
+  const isSplit = useAtomValue(isKeyboardSplitAtom) && width >= MIN_SPLIT_WIDTH
   const layout = useMemo(() => {
+    const { unit } = createLayout(width, 0, { isSplit })
+    const max = isPhoneWidth ? ROW_HEIGHT.max : Math.min(ROW_HEIGHT.maxOnWide, ROW_HEIGHT.max + (unit - PHONE_WIDTH / 10) / 4)
     // The rows are as high as the ones of the phone, unless the meaning would not fit above them.
-    const rowHeight = Math.floor(Math.max(ROW_HEIGHT.min, Math.min(ROW_HEIGHT.max, (height - REST_HEIGHT) / ROWS.length)))
-    const unit = createLayout(width, rowHeight).unit
-    return createLayout(width, rowHeight, shift ? [shift[0] * unit, shift[1] * rowHeight] : [0, 0])
-  }, [width, height, shift])
+    const rowHeight = Math.floor(Math.max(ROW_HEIGHT.min, Math.min(max, (height - REST_HEIGHT) / ROWS.length)))
+    // It was learned from the thumb on the keys of a phone. On larger ones, the hand is another one.
+    return createLayout(width, rowHeight, { isSplit, ...(shift && isPhoneWidth && { shift: [shift[0] * unit, shift[1] * rowHeight] }) })
+  }, [width, height, shift, isSplit, isPhoneWidth])
 
   const touchesRef = useRef<Touch[]>([])
   const layoutRef = useRef(layout)
   layoutRef.current = layout
-  const noteTouch = useCallback((letter: string, { x, y }: { x: number; y: number }) => {
-    const [dx, dy] = offset(layoutRef.current, letter, x, y)
-    touchesRef.current.push({ dx, dy })
-  }, [])
+  const noteTouch = useCallback(
+    (letter: string, { x, y }: { x: number; y: number }) => {
+      if (!isPhoneWidth) return
+      const [dx, dy] = offset(layoutRef.current, letter, x, y)
+      touchesRef.current.push({ dx, dy })
+    },
+    [isPhoneWidth],
+  )
   /** Once, between two words. A keyboard that kept moving would never feel the same. */
   const learn = useCallback(() => {
     if (shift) return
@@ -47,5 +62,5 @@ export function usePhoneKeyboard() {
     if (learned) setShift(learned)
   }, [shift, setShift])
 
-  return { layout, width, noteTouch, learn }
+  return { areaRef, layout, width: Math.min(width, PHONE_WIDTH), noteTouch, learn }
 }

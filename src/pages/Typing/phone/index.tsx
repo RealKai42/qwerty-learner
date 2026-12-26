@@ -23,6 +23,7 @@ import { useWordAttempts } from './useWordAttempt'
 import type { WordAttempt } from './useWordAttempt'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
+import { useIsTurned } from '@/components/phone/useIsTurned'
 import { defaultFontSizeConfig } from '@/constants'
 import useKeySounds from '@/hooks/useKeySounds'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
@@ -87,6 +88,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const isTypingRef = useRef(isTyping)
   isTypingRef.current = isTyping
   const [version, draw] = useReducer((old: number) => old + 1, 0)
+  const [isPeeking, setIsPeeking] = useState(false)
 
   const [wrong, setWrong] = useState<{ at: number; letter: string } | null>(null)
   const [shakeCount, shake] = useReducer((old: number) => old + 1, 0)
@@ -97,11 +99,13 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }
 
   const keyboardRef = useRef<KeyboardRef>(null)
-  const { layout, width, noteTouch, learn } = usePhoneKeyboard()
+  const { areaRef, layout, width, noteTouch, learn } = usePhoneKeyboard()
 
   const showWord = (place: number) => {
     placeRef.current = place
     attemptRef.current = openAttempt(place)
+    // A finger that stays down asked for the last word, not for this one.
+    setIsPeeking(false)
     clearWrong()
     draw()
   }
@@ -146,6 +150,14 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     stoppedAtRef.current = performance.now()
     if (attemptRef.current) attemptRef.current.appearedAt = undefined
   }, [isTyping])
+
+  // The keys are out of sight then.
+  const isTurned = useIsTurned()
+  useEffect(() => {
+    if (!isTurned) return
+    later.flush()
+    dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
+  }, [isTurned, later, dispatch])
 
   useEffect(() => {
     const onHide = () => {
@@ -261,7 +273,6 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   })
   const { markedWord, onMarkedKnown, undoMarked } = useMarkedWord(step)
 
-  const [isPeeking, setIsPeeking] = useState(false)
   const [hasPeeked, setHasPeeked] = useAtom(hasPeekedOnPhoneAtom)
   const peekTimerRef = useRef(0)
   const onPeek = useStableCallback((isDown: boolean) => {
@@ -305,7 +316,11 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   ) : null
 
   return (
-    <div className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]" data-testid="phone-practice">
+    <div
+      ref={areaRef}
+      className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]"
+      data-testid="phone-practice"
+    >
       <PhoneHeader beforeChange={() => later.flush()} canDictate />
       <div className="relative flex min-h-0 flex-1 flex-col text-center">
         <Neighbours onStep={step} />

@@ -83,7 +83,7 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
 
   const { index, words: practiceWords, wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds } = state.chapterData
-  const { isFinished } = state
+  const { isFinished, isPhone } = state
 
   useEffect(() => {
     // Right after a switch, the state still holds the words of the previous chapter.
@@ -99,7 +99,15 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
         order: practiceWords.map((word) => word.index),
         chapterLength: chapterWords.length,
         ...(isCustomDictId(dictId) && { names: chapterWords.map(({ name }) => name) }),
-        stats: { wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds, time: state.timerData.time },
+        stats: {
+          wordCount,
+          correctCount,
+          wrongCount,
+          userInputLogs,
+          wordRecordIds,
+          time: state.timerData.time,
+          ...(isPhone && { isPhone }),
+        },
       })
     } else {
       setProgress((old) => (old?.dictId === dictId && old.chapter === chapter ? null : old))

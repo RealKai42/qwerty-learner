@@ -1,5 +1,6 @@
 import CopyAddress from './CopyAddress'
-import { PHONE_PRIMARY_BUTTON } from './styles'
+import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from './styles'
+import { useComputerPage } from './useComputerPage'
 import PageFrame from '@/components/PageFrame'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -10,6 +11,7 @@ type NotOnPhoneProps = { page: 'importDict' | 'ownDict' | 'yearReview' }
 export default function NotOnPhone({ page }: NotOnPhoneProps) {
   const { t } = useTranslation()
   const navigate = useNavigate()
+  const openHere = useComputerPage()
   const practice = () => navigate('/', { replace: true })
   return (
     <PageFrame title={t(`phone.notHere.${page}.title`)} onClose={practice}>
@@ -25,9 +27,14 @@ export default function NotOnPhone({ page }: NotOnPhoneProps) {
             url={window.location.href}
             className="!h-[52px] !bg-gray-100 !text-[17px] !font-semibold !text-gray-900 active:!bg-gray-200 dark:!bg-gray-800 dark:!text-gray-100"
           />
-          <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={practice}>
+          <button type="button" className={openHere ? PHONE_BUTTON : PHONE_PRIMARY_BUTTON} onClick={practice}>
             {t('phone.notHere.practice')}
           </button>
+          {openHere && (
+            <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={openHere}>
+              {t('phone.computerPage')}
+            </button>
+          )}
         </div>
       </div>
     </PageFrame>

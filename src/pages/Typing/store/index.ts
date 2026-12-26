@@ -138,9 +138,10 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       newState.chapterData.words = words
       newState.chapterData.userInputLogs = words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       if (action.payload.stats) {
-        const { time, ...counts } = action.payload.stats
+        const { time, isPhone = false, ...counts } = action.payload.stats
         Object.assign(newState.chapterData, counts)
         newState.timerData.time = time
+        newState.isPhone = isPhone
         updateSpeedAndAccuracy(newState)
       }
       // Next Chapter starts practice before this list arrives. Keep that going,

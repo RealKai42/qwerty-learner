@@ -2,6 +2,8 @@ import PracticeTabs from './PracticeTabs'
 import type { PracticeTab } from './PracticeTabs'
 import { PHONE_ICON_BUTTON } from './styles'
 import { FOCUS_RING } from '@/components/ui/styles'
+import { isKeyboardSplitAtom } from '@/store/phoneAtom'
+import { useAtom } from 'jotai'
 import type { ReactNode } from 'react'
 import { useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -26,21 +28,39 @@ type PracticeHeaderProps = {
   onTab?: () => void
   /** What the practice can do now. Its room is kept, so that the tabs stay where they are. */
   action?: ReactNode
+  /** Whether the keys are on show. */
+  hasKeys?: boolean
   onMenu: () => void
 }
 
 /** Where the user is, the other things to practice, and the menu, on one line of every practice page. */
-export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, action, onMenu }: PracticeHeaderProps) {
+export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, action, hasKeys = false, onMenu }: PracticeHeaderProps) {
   const { t } = useTranslation()
   return (
     <div className="flex h-12 items-center pl-2 pr-1">
       <Place {...place} onClick={onPlace} />
       <PracticeTabs current={tab} onCurrent={onTab} />
       <div className="flex min-w-[2.875rem] shrink-0 justify-center">{action}</div>
+      {hasKeys && <SplitButton />}
       <button type="button" className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`} aria-label={t('phone.menu')} onClick={onMenu}>
         <IconMenu className="h-[22px] w-[22px]" />
       </button>
     </div>
+  )
+}
+
+/** Held with both hands, a wide phone is too wide for the thumbs. On a table, the whole keyboard is better. */
+function SplitButton() {
+  const { t } = useTranslation()
+  const [isSplit, setIsSplit] = useAtom(isKeyboardSplitAtom)
+  return (
+    <button
+      type="button"
+      onClick={() => setIsSplit(!isSplit)}
+      className={`${PHONE_ICON_BUTTON} hidden px-2 text-[15px] [@media(min-width:700px)]:flex`}
+    >
+      {t(isSplit ? 'phone.joinKeys' : 'phone.splitKeys')}
+    </button>
   )
 }
 

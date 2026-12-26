@@ -2,6 +2,7 @@ import { useReviewCount, useStartReview } from '../components/DailyReview/useDai
 import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { donationDialogAtom } from '@/components/Donation'
 import Sheet from '@/components/phone/Sheet'
+import { useComputerPage } from '@/components/phone/useComputerPage'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
@@ -20,6 +21,7 @@ import IconReview from '~icons/tabler/calendar-repeat'
 import IconChartBar from '~icons/tabler/chart-bar'
 import IconKnown from '~icons/tabler/circle-check'
 import IconInfo from '~icons/tabler/info-circle'
+import IconKeyboard from '~icons/tabler/keyboard'
 import IconList from '~icons/tabler/list'
 import IconNotebook from '~icons/tabler/notebook'
 import IconSettings from '~icons/tabler/settings'
@@ -57,6 +59,7 @@ function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
   const currentDictId = useAtomValue(currentDictIdAtom)
   const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
   const startReview = useStartReview()
+  const openComputerPage = useComputerPage()
 
   const open = (path: string) => () => {
     navigate(path, { replace: true, state: nextPageState })
@@ -134,6 +137,7 @@ function Content({ onClose, onOpenWords, isText = false }: ContentProps) {
           )}
           <SettingSwitch label={t('header.darkMode')} checked={isDark} onChange={setIsDark} />
           <Row Icon={IconSettings} text={t('phone.allSettings')} onClick={open('/settings')} />
+          {openComputerPage && <Row Icon={IconKeyboard} text={t('phone.computerPage')} onClick={openComputerPage} />}
           <Row Icon={IconInfo} text={t('phone.about')} onClick={open('/about')} />
         </SettingGroup>
       </div>
