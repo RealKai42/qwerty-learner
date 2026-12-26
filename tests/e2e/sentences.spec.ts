@@ -381,6 +381,44 @@ test.describe('hints', () => {
     }
   })
 
+  test('the next sentence is read at once in a browser that does not tell whether the user has pressed a key', async ({ page }) => {
+    await useVoices(page)
+    await page.addInitScript(() => Object.defineProperty(navigator, 'userActivation', { get: () => undefined }))
+    await open(page)
+    await type(page, `${FIRST} `)
+    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST, SENTENCES[1]])
+  })
+
+  test('a sentence that cuts another one off is read, also where the browser drops what comes right after that', async ({ page }) => {
+    await useVoices(page)
+    await page.addInitScript(() => {
+      const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+      const { speak } = synth
+      let isSpeaking = false
+      let isDropping = false
+      Object.defineProperty(synth, 'speaking', { get: () => isSpeaking })
+      synth.cancel = () => {
+        isSpeaking = false
+        isDropping = true
+        setTimeout(() => (isDropping = false))
+      }
+      synth.speak = (utterance) => {
+        if (isDropping && isRepeated) return
+        isRepeated = true
+        isSpeaking = true
+        speak.call(synth, utterance)
+      }
+      // The first sentence comes after a `cancel` that had nothing to stop.
+      let isRepeated = false
+    })
+    await open(page)
+    await type(page, 'I')
+    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST])
+    await page.waitForTimeout(100)
+    await page.keyboard.press('Control+j')
+    await expect.poll(() => readSpokenTexts(page)).toEqual([FIRST, FIRST])
+  })
+
   test('sentences are read as a whole, and Youdao is not asked', async ({ page }) => {
     await useVoices(page)
     let requests = 0
