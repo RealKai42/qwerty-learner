@@ -1549,7 +1549,7 @@
 "Point": [{"for": ["n. [计算机] 点，通常用于几何算法中表示二维或三维空间的点"], "en": "A Point stores its horizontal and vertical coordinates.", "zh": "一个点保存着它的横坐标和纵坐标。"}],
 "pointer": [{"for": ["忠告，建议"], "en": "My coach gave me a useful pointer on my serve.", "zh": "教练给了我一个很有用的发球建议。"}],
 "pole": [{"for": ["n. [核心] 地极；截然相反的两极之一", "n.(地球的)极", "地极；电极；磁极", "极点"], "en": "The explorers were the first people to reach the South Pole.", "zh": "这些探险家是第一批抵达南极点的人。"}],
-"Polish": [{"for": ["adj. 波兰的；波兰人的；波兰语的；n. 波兰语"], "en": "She speaks fluent Polish because her family came from Warsaw.", "zh": "她说一口流利的波兰语，因为她家是从华沙来的。"}, {"for": ["adj.波兰的,与波兰有关的,波兰人的,波兰语的n.波兰语"], "en": "We ate Polish sausage and bread at the festival.", "zh": "我们在节日庆典上吃了波兰香肠和面包。"}, {"for": ["adj. 波兰的；波兰语的；n. 波兰语"], "en": "The Polish textbook on my shelf is for beginners.", "zh": "书架上那本波兰语教材是给初学者的。"}, {"for": ["n.波兰人"], "en": "The Polish celebrate Christmas Eve with a special family dinner.", "zh": "波兰人会在平安夜吃一顿特别的家庭晚餐。"}],
+"Polish": [{"for": ["adj. 波兰的；波兰人的；波兰语的；n. 波兰语"], "en": "She speaks fluent Polish because her family came from Warsaw.", "zh": "她说一口流利的波兰语，因为她家是从华沙来的。"}, {"for": ["adj.波兰的,与波兰有关的,波兰人的,波兰语的n.波兰语"], "en": "We ate Polish sausage and bread at the festival.", "zh": "我们在节日庆典上吃了波兰香肠和面包。"}, {"for": ["adj. 波兰的；波兰语的；n. 波兰语"], "en": "The Polish textbook on my shelf is for beginners.", "zh": "书架上那本波兰语教材是给初学者的。"}, {"for": ["adj.波兰的；波兰人的 n.波兰语"], "en": "My friend comes from a Polish family.", "zh": "我的朋友来自一个波兰家庭。"}],
 "polished": [{"for": ["优雅的，精致的", "有教养的"], "en": "She has a polished manner that impressed everyone at the dinner.", "zh": "她举止优雅，让晚宴上的每个人都印象深刻。"}],
 "pollinator": [{"for": ["n. 虫媒"], "en": "Bees are important pollinators for many fruit trees.", "zh": "蜜蜂是很多果树重要的传粉昆虫。", "form": "pollinators"}],
 "polling": [{"for": ["n. 民意测验"], "en": "The latest polling shows the candidate is ahead.", "zh": "最新的民意测验显示，这位候选人领先。"}],
@@ -2245,7 +2245,6 @@
 "vault": [{"for": ["n. 拱顶【同根】vaulted adj. 拱状的", "拱", "拱顶"], "en": "The church has a high vault that echoes when you sing.", "zh": "这座教堂的拱顶很高，你一唱歌就有回声。"}],
 "vector": [{"for": ["n. [计算机] 动态数组容器，C++ 标准库中的数据结构"]}],
 "vein": [{"for": ["n. 叶脉"], "en": "The leaf has many veins that carry water.", "zh": "这片叶子上有很多叶脉，用来输送水分。", "form": "veins"}],
-"Venus": [{"for": ["n.维纳斯；美人；色情"]}],
 "verifiable": [{"for": ["adj. 能作证的"], "en": "Please give me a verifiable source for that claim.", "zh": "请给我一个可以查证的出处，证明这个说法。"}],
 "vessel": [{"for": ["n. 容器；血管"], "en": "The doctor said a blood vessel in my eye burst.", "zh": "医生说我眼睛里的一根血管破裂了。"}, {"for": ["n.容器"]}],
 "vest": [{"for": ["授予， 赋予"], "en": "The school vests the final decision in the principal.", "zh": "学校把最终决定权赋予校长。", "form": "vests"}],
@@ -2875,5 +2874,10 @@
 "Pacific": [{"for": ["adj. 太平洋的", "adj. [识记] 太平洋的；（pacific）平静的，和平的"], "en": "Hawaii is a group of Pacific islands.", "zh": "夏威夷是一组太平洋岛屿。"}],
 "Nick": [{"for": ["n. 尼克（男子名）"], "en": "Nick is my brother's best friend.", "zh": "尼克是我哥哥最好的朋友。"}],
 "Dora": [{"for": ["n. 多拉（女子名）"], "en": "Dora likes to read stories.", "zh": "多拉喜欢读故事。"}],
-"Greenwood": [{"for": ["n. 格林伍德（姓氏；地名）"], "en": "Mr. Greenwood lives next door.", "zh": "格林伍德先生住在隔壁。"}]
+"Greenwood": [{"for": ["n. 格林伍德（姓氏；地名）"], "en": "Mr. Greenwood lives next door.", "zh": "格林伍德先生住在隔壁。"}],
+"Robin": [{"for": ["n. 罗宾（人名）"], "en": "Robin is my best friend.", "zh": "罗宾是我最好的朋友。"}],
+"Akia": [{"for": ["n. 阿基亚（人名）"], "en": "Akia is a new student in our class.", "zh": "阿基亚是我们班新来的学生。"}],
+"Rocky": [{"for": ["adj. （the Rocky Mountains）落基山脉的；（rocky）多岩石的"], "en": "The Rocky Mountains are in North America.", "zh": "落基山脉在北美洲。"}],
+"Hong": [{"for": ["n. （Hong Kong）香港"], "en": "Hong Kong is a busy city.", "zh": "香港是一座繁忙的城市。"}],
+"Regan": [{"for": ["n. 里甘（《李尔王》中的人物，李尔王的二女儿）"], "en": "Regan is one of the king's daughters in King Lear.", "zh": "里甘是《李尔王》中国王的女儿之一。"}]
 }
