@@ -121,6 +121,7 @@
     "picture": "纪念图片",
     "saveFailed": "图片没有保存成功，请再试一次。",
     "longPress": "长按图片，保存到手机。",
+    "cardSaved": "已经保存。相册里没有的话，长按图片再存一次。",
     "phone": {
       "payWithAlipay": "打开支付宝，付 {{amount}} 元",
       "openAlipay": "打开支付宝，自己填金额",
@@ -140,6 +141,7 @@
       "codeLabel": "Qwerty Learner · {{amount}} 元",
       "saveCode": "保存收款码",
       "stepSave": "点下面的按钮，把收款码存到相册",
+      "stepSaveInMenu": "点下面的按钮，在弹出的菜单里选「存储图像」",
       "stepPress": "长按上面的收款码，存到相册",
       "stepSaved": "已经保存。相册里没有的话，长按上面的收款码再存一次",
       "stepScan": "打开微信「扫一扫」，点「相册」，选这张图",

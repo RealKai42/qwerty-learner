@@ -44,9 +44,11 @@ export default function PhoneDonation(props: PhoneDonationProps) {
   const [way, setWay] = useState<Payment['way']>(returning?.way ?? 'alipay')
   const panelRef = useRef<HTMLDivElement>(null)
   const graceRef = useRef({ from: performance.now(), time: GRACE_TIME.open })
+  const isOpeningAlipayRef = useRef(false)
   const isEarly = () => performance.now() - graceRef.current.from < graceRef.current.time
 
   const show = (next: Step) => {
+    isOpeningAlipayRef.current = false
     graceRef.current = { from: performance.now(), time: next === 'ask' ? GRACE_TIME.open : GRACE_TIME.step }
     setStep(next)
     // The button that had the focus is gone.
@@ -60,6 +62,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
 
   const askTimerRef = useRef(0)
   const openAlipay = () => {
+    isOpeningAlipayRef.current = true
     record('open-alipay')
     startPayment('alipay')
     window.clearTimeout(askTimerRef.current)
@@ -69,15 +72,24 @@ export default function PhoneDonation(props: PhoneDonationProps) {
   const isAsking = isOpen && !isThanks
   const onReturnRef = useRef(() => undefined as void)
   onReturnRef.current = () => {
-    if (!isAsking || !readPayment()) return
-    record('return')
+    const payment = isAsking && readPayment()
+    if (!payment) return
+    record('return', payment.amount)
+    donation.returnTo(payment.amount)
+    setWay(payment.way)
     window.clearTimeout(askTimerRef.current)
     show('ask')
+  }
+  const onLeaveRef = useRef(() => undefined as void)
+  onLeaveRef.current = () => {
+    // The code can be saved with a long press alone, which no page notices.
+    if (isAsking && step === 'weChat' && !isOpeningAlipayRef.current) startPayment('weChat')
   }
   useEffect(() => {
     let wasHidden = false
     const onChange = () => {
-      if (!document.hidden && wasHidden) onReturnRef.current()
+      if (document.hidden) onLeaveRef.current()
+      else if (wasHidden) onReturnRef.current()
       wasHidden = document.hidden
     }
     document.addEventListener('visibilitychange', onChange)
@@ -93,7 +105,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
   const onBack = () => {
     if (isThanks || step === 'amount') return onClose()
     window.clearTimeout(askTimerRef.current)
-    donation.forgetPayment()
+    // The question comes back with the next return, because only an answer or closing the dialog settles it.
     show('amount')
   }
   const onTapOutside = () => {
@@ -147,17 +159,17 @@ export default function PhoneDonation(props: PhoneDonationProps) {
           onClick={onClose}
           className="absolute right-1.5 top-1.5 z-10 flex h-11 w-11 items-center justify-center focus:outline-none"
         >
-          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-black/50 text-white low:bg-gray-100 low:text-gray-600">
+          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-black/50 text-white low:bg-gray-100 low:text-gray-600 dark:low:bg-gray-800 dark:low:text-gray-300">
             <IconX className="h-[18px] w-[18px]" />
           </span>
         </button>
-        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-gutter pt-5 low:pt-3">
+        <div className="min-h-0 flex-auto overflow-y-auto overscroll-contain px-gutter pt-5 low:pt-3">
           <StoryTitle
             title={donation.title}
             className={`text-[22px] low:pr-10 ${donation.hasName ? 'line-clamp-3' : `min-[360px]:text-2xl ${styles.title}`}`}
           />
           {!isShort && (
-            <p className="mt-1.5 whitespace-pre-line text-[15px] leading-6 text-gray-600 [text-wrap:pretty] dark:text-gray-300 max-[359px]:text-sm">
+            <p className="mt-1.5 whitespace-pre-line text-[15px] leading-6 text-gray-600 [text-wrap:pretty] dark:text-gray-300 max-[359px]:text-[14px] max-[359px]:leading-[21px]">
               <ReasonWords reason={donation.reason} supportedDays={donation.supportedDays} />
             </p>
           )}

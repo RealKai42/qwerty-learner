@@ -1,4 +1,4 @@
-import { START, addData, chapterRecord } from './backup-helpers'
+import { START, addData, chapterRecord, wordRecord } from './backup-helpers'
 import { PHONE, PHONE_OPTIONS, emulatePhone, openWords, phoneResults, setBefore, typePhoneWord } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
@@ -22,6 +22,30 @@ const waitForGrace = (page: Page) => page.waitForTimeout(800)
 async function blockAlipay(page: Page) {
   await page.context().route('**://qr.alipay.com/**', (route) => route.fulfill({ body: 'Alipay' }))
 }
+
+/** Two taps in a row, as someone does who is not sure about the first one. The place is touched again while the dialog fades out. */
+async function tapTwice(page: Page, x: number, y: number, pause: number) {
+  await page.mouse.click(x, y)
+  await page.waitForTimeout(pause)
+  await page.mouse.click(x, y)
+}
+
+/** An iPhone puts a file into its menu, which has the way to the photos. */
+async function shareAsIPhone(page: Page) {
+  await page.addInitScript(() => {
+    Object.assign(window, { __shared: [] })
+    Object.assign(navigator, {
+      canShare: () => true,
+      share: async ({ files }: { files: File[] }) => {
+        const shared = (window as unknown as { __shared: string[] }).__shared
+        // It only opens in the click itself.
+        if (!navigator.userActivation?.isActive && navigator.userActivation) throw new DOMException('', 'NotAllowedError')
+        shared.push(`${files[0].name} ${files[0].type}`)
+      },
+    })
+  })
+}
+const readShared = (page: Page) => page.evaluate(() => (window as unknown as { __shared: string[] }).__shared)
 
 /** The phone shows another app for a moment. */
 async function leaveAndComeBack(page: Page) {
@@ -149,6 +173,73 @@ for (const [title, leave] of [
   })
 }
 
+for (const pause of [20, 60, 120]) {
+  test(`two taps within ${pause} ms close the invitation once`, async ({ page }) => {
+    await finishChapter(page, { dismissals: 3 })
+    await expect(button(page, '下次再说')).toBeVisible()
+    await waitForGrace(page)
+    // The page behind the sheet is still covered while it fades out.
+    await tapTwice(page, 20, 8, pause)
+    await expect(dialogOf(page)).toHaveCount(0)
+    expect(await readHistory(page)).toMatchObject({ dismissals: 4 })
+    await expect(phoneResults(page)).toBeVisible()
+  })
+}
+
+for (const name of ['下次再说', '30 天内不再提醒']) {
+  test(`two taps on ${name} count once`, async ({ page }) => {
+    await finishChapter(page, { dismissals: 3 })
+    await expect(button(page, name)).toBeVisible()
+    await waitForGrace(page)
+    // Both go to the button itself, however fast the sheet leaves.
+    await button(page, name).evaluate(async (element: HTMLElement) => {
+      element.click()
+      await new Promise((resolve) => setTimeout(resolve, 60))
+      element.click()
+    })
+    await expect(dialogOf(page)).toHaveCount(0)
+    const { dismissals, mutedUntil } = await readHistory(page)
+    expect(dismissals).toBe(name === '下次再说' ? 4 : 3)
+    expect(mutedUntil !== undefined).toBe(name !== '下次再说')
+  })
+}
+
+for (const [width, height] of [
+  [320, 568],
+  [375, 553],
+  [390, 664],
+  [951, 585],
+]) {
+  test(`the receipt and the amounts are whole on ${width} × ${height}`, async ({ page }) => {
+    // The receipt comes first for someone who has seen the light.
+    await page.addInitScript(() => (Math.random = () => 0.1))
+    await page.setViewportSize({ width, height })
+    await emulatePhone(page)
+    // This visit creates the database.
+    await page.goto('/error-book')
+    await expect(page.getByText('还没有错词')).toBeVisible()
+    await addData(page, { wordRecords: Array.from({ length: 150 }, (_, i) => wordRecord('cancel', START + i)) })
+    await openOnPhone(page, { lastReason: 'light' })
+    const name = dialogOf(page).getByText('Qwerty Learner', { exact: true })
+    await expect(name).toBeInViewport({ ratio: 1 })
+    // It comes in from above.
+    await page.waitForTimeout(1200)
+    const { sheet, text, area, lowest } = await name.evaluate((text) => {
+      const sheet = text.closest('[id^="headlessui-dialog-panel"]') as HTMLElement
+      const group = sheet.querySelector('[role="radiogroup"]') as HTMLElement
+      return {
+        sheet: sheet.getBoundingClientRect().top,
+        text: text.getBoundingClientRect().top,
+        area: (group.parentElement as HTMLElement).getBoundingClientRect().bottom,
+        lowest: group.getBoundingClientRect().bottom,
+      }
+    })
+    // Below the handle, which ends 10 pixels under the edge.
+    expect(text - sheet).toBeGreaterThanOrEqual(10)
+    expect(lowest).toBeLessThanOrEqual(area)
+  })
+}
+
 test('after three refusals, the invitation can stay away for a month', async ({ page }) => {
   await finishChapter(page, { dismissals: 3 })
   await expect(button(page, '30 天内不再提醒')).toBeInViewport({ ratio: 1 })
@@ -220,36 +311,30 @@ test('without leaving to pay, nothing asks about it', async ({ page }) => {
 
   await button(page, '微信').click()
   await expect(dialogOf(page).getByRole('heading', { name: '用微信付 12 元' })).toBeVisible()
+
+  // The back button leads to the amounts, and only then out.
+  await page.waitForTimeout(400)
+  await page.goBack()
+  await expect(alipay(page)).toBeVisible()
   await leaveAndComeBack(page)
   await page.waitForTimeout(300)
   await expect(question(page)).toHaveCount(0)
-
-  // The back button leads to the amounts, and only then out.
-  await page.goBack()
-  await expect(alipay(page)).toBeVisible()
   await page.waitForTimeout(400)
   await page.goBack()
   await expect(dialogOf(page)).toHaveCount(0)
 })
 
 test('the code for WeChat goes to the photos, and the way back leads to it again', async ({ page }) => {
-  await page.addInitScript(() => {
-    // As an iPhone does. Its list of apps has the photos.
-    Object.assign(navigator, {
-      canShare: () => true,
-      share: async ({ files }: { files: File[] }) => {
-        Object.assign(window, { __shared: [...((window as { __shared?: string[] }).__shared ?? []), files[0].name] })
-      },
-    })
-  })
+  await shareAsIPhone(page)
   await openOnPhone(page)
   await radio(page, '50').click()
   await button(page, '微信').click()
   await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 50 元' })).toBeVisible()
+  await expect(dialogOf(page).getByText(/「存储图像」/)).toBeVisible()
   await page.waitForTimeout(400)
   await button(page, '保存收款码').click()
   await expect(dialogOf(page).getByText(/^已经保存/)).toBeVisible()
-  expect(await page.evaluate(() => (window as { __shared?: string[] }).__shared)).toEqual(['Qwerty-Learner-50.png'])
+  expect(await readShared(page)).toEqual(['Qwerty-Learner-50.png image/png'])
 
   for (let i = 0; i < 2; i += 1) {
     await leaveAndComeBack(page)
@@ -262,6 +347,55 @@ test('the code for WeChat goes to the photos, and the way back leads to it again
   await button(page, '付好了').click()
   await expect(dialogOf(page).getByRole('img', { name: '纪念图片' })).toHaveAttribute('data-edition', 'special')
   expect((await readHistory(page)).supports).toMatchObject([{ amount: 50 }])
+
+  // The picture goes to the photos in one step too.
+  await page.waitForTimeout(1500)
+  await button(page, '保存图片').click()
+  await expect(dialogOf(page).getByText(/^已经保存。相册里没有的话/)).toBeVisible()
+  expect((await readShared(page)).slice(1)).toEqual(['Qwerty-Learner-thanks.png image/png'])
+  await expect(dialogOf(page).getByRole('img', { name: '纪念图片' })).toHaveAttribute('src', /^data:image\/png/)
+})
+
+test('whoever leaves while the code is on show is asked, because a long press saves it too', async ({ page }) => {
+  await openOnPhone(page)
+  await radio(page, '36').click()
+  await button(page, '微信').click()
+  await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 36 元' })).toBeVisible()
+  await leaveAndComeBack(page)
+  await expect(question(page)).toBeVisible()
+  await page.reload()
+  await expect(question(page)).toBeVisible()
+  await waitForGrace(page)
+  await button(page, '付好了').click()
+  await expect(dialogOf(page).getByRole('img', { name: '纪念图片' })).toBeVisible()
+  expect((await readHistory(page)).supports).toMatchObject([{ amount: 36 }])
+})
+
+test('the back button leaves the question open, about the amount that was paid', async ({ page }) => {
+  await openOnPhone(page)
+  await radio(page, '36').click()
+  const popup = page.waitForEvent('popup')
+  await alipay(page).click()
+  await (await popup).close()
+  await expect(question(page)).toBeVisible()
+  await waitForGrace(page)
+  await page.goBack()
+  await expect(radio(page, '36')).toBeChecked()
+  await page.waitForTimeout(400)
+  await radio(page, '6').click()
+
+  await leaveAndComeBack(page)
+  await expect(question(page)).toBeVisible()
+  await waitForGrace(page)
+  await page.goBack()
+  await expect(radio(page, '36')).toBeChecked()
+  await page.reload()
+  await expect(question(page)).toBeVisible()
+  await waitForGrace(page)
+  await button(page, '付好了').click()
+  await expect(dialogOf(page).getByRole('img', { name: '纪念图片' })).toBeVisible()
+  expect((await readHistory(page)).supports).toMatchObject([{ amount: 36 }])
+  expect(await hasPayment(page)).toBe(false)
 })
 
 test('the saved picture has the code of its amount in it, square for square', async ({ page }) => {

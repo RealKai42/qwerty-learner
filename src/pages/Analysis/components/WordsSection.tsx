@@ -26,7 +26,7 @@ function ReviewButton() {
     if (!(await startReview())) setRevision((old) => old + 1)
   }
   return (
-    <button type="button" className={PRIMARY_BUTTON} onClick={start}>
+    <button type="button" className={`phone:-ml-1.5 ${PRIMARY_BUTTON}`} onClick={start}>
       {t('dailyReview.start', { total: count })}
     </button>
   )

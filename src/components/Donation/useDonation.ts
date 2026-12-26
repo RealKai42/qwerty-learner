@@ -30,7 +30,8 @@ export type DonationProps = DonationDialogState & {
 }
 
 /** What the invitation says and what comes of it, for the dialog of a computer and the one of a phone. */
-export function useDonation({ source, scene, amount: chosenAmount, payment, stats, close, onLeaveWithoutSupport }: DonationProps) {
+export function useDonation(props: DonationProps) {
+  const { source, scene, amount: chosenAmount, payment, stats, isOpen, close, onLeaveWithoutSupport } = props
   const { t } = useTranslation()
   const [history, setHistory] = useAtom(donationHistoryAtom)
   const [isThanks, setIsThanks] = useState(false)
@@ -84,6 +85,8 @@ export function useDonation({ source, scene, amount: chosenAmount, payment, stat
   }
 
   const onClose = () => {
+    // The second tap of two comes while the dialog fades out.
+    if (!isOpen) return
     if (!isThanks) {
       record('close')
       if (source === 'invite') setHistory((old) => ({ ...old, dismissals: old.dismissals + 1 }))
@@ -92,6 +95,7 @@ export function useDonation({ source, scene, amount: chosenAmount, payment, stat
   }
 
   const onMute = () => {
+    if (!isOpen) return
     record('mute')
     setHistory((old) => ({ ...old, mutedUntil: dayjs().add(RULES.muteDays, 'day').valueOf() }))
     leave()
@@ -99,7 +103,7 @@ export function useDonation({ source, scene, amount: chosenAmount, payment, stat
 
   const onConfirm = async () => {
     // A double click is one donation.
-    if (isConfirmedRef.current) return
+    if (isConfirmedRef.current || !isOpen) return
     isConfirmedRef.current = true
     clearPayment()
     // Two tabs can ask about the same payment.
@@ -152,7 +156,8 @@ export function useDonation({ source, scene, amount: chosenAmount, payment, stat
     onClose,
     onMute,
     onConfirm,
-    forgetPayment: clearPayment,
+    /** The question is about this amount, whatever was chosen since. */
+    returnTo: setAmount,
   }
 }
 

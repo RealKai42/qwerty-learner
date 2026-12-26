@@ -121,6 +121,7 @@
     "picture": "Picture to keep",
     "saveFailed": "The picture was not saved. Please try again.",
     "longPress": "Press and hold the picture to save it.",
+    "cardSaved": "Saved. If it is not in your photos, press and hold the picture.",
     "phone": {
       "payWithAlipay": "Pay ¥{{amount}} with Alipay",
       "openAlipay": "Open Alipay and enter an amount",
@@ -140,6 +141,7 @@
       "codeLabel": "Qwerty Learner · ¥{{amount}}",
       "saveCode": "Save the code",
       "stepSave": "Save the code to your photos with the button below",
+      "stepSaveInMenu": "Press the button below and choose “Save Image”",
       "stepPress": "Press and hold the code above to save it",
       "stepSaved": "Saved. If it is not in your photos, press and hold the code above",
       "stepScan": "In WeChat, open Scan, tap Album and choose this picture",

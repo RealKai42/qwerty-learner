@@ -4,10 +4,12 @@ import { townNight } from './art/dialog.js'
 import { drawKeepsake, toPng } from './art/picture'
 import styles from './index.module.css'
 import { keepsakeOf } from './keepsake'
+import { savePicture } from './phone/savePicture'
 import type { Reason } from './reasons'
 import type { PracticeStats } from './rules'
 import { donationHistoryAtom } from './store'
 import { toTown } from './town'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { toDataUrl } from '@/utils/toDataUrl'
 import { Dialog } from '@headlessui/react'
@@ -27,13 +29,21 @@ type ThanksProps = {
 const NIGHT_BUTTON =
   'flex h-10 phone:h-12 phone:px-5 phone:text-[17px] items-center justify-center whitespace-nowrap rounded-[10px] px-[18px] text-[15px] font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC94D] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1B1D4F] disabled:opacity-60'
 
+const FILE_NAME = 'Qwerty-Learner-thanks.png'
+/** Drawing it takes a moment, in milliseconds. */
+const PREPARE_DELAY = 600
+const toFile = async (picture: string) => new File([await toPng(picture)], FILE_NAME, { type: 'image/png' })
+
 /** The town at night lights up its windows, and the picture of the last donation comes in. */
 export default function Thanks({ reason, stats, onSave, onClose }: ThanksProps) {
   const { t } = useTranslation()
   const [history] = useAtom(donationHistoryAtom)
   const isTouchDevice = useIsTouchDevice()
   const [pngUrl, setPngUrl] = useState<string>()
-  const [saving, setSaving] = useState<'no' | 'yes' | 'failed'>('no')
+  const [saving, setSaving] = useState<'no' | 'yes' | 'failed' | 'saved' | 'press'>('no')
+  /** On a phone, the picture is ready before the button is pressed, because an iPhone only shares a file in the click itself. */
+  const isPhone = useIsPhone()
+  const fileRef = useRef<File>()
   const doneRef = useRef<HTMLButtonElement>(null)
   useEffect(() => doneRef.current?.focus(), [])
 
@@ -49,16 +59,48 @@ export default function Thanks({ reason, stats, onSave, onClose }: ThanksProps) 
     return { keepsake, picture: drawKeepsake(keepsake, isSpecial, support.at) }
   }, [support, stats, isSpecial])
 
+  useEffect(() => {
+    if (!isPhone || !card) return
+    fileRef.current = undefined
+    let isGone = false
+    // The picture comes in first.
+    const timer = window.setTimeout(() => {
+      toFile(card.picture).then(
+        (file) => {
+          if (!isGone) fileRef.current = file
+        },
+        // The button tries again.
+        () => undefined,
+      )
+    }, PREPARE_DELAY)
+    return () => {
+      isGone = true
+      window.clearTimeout(timer)
+    }
+  }, [isPhone, card])
+
+  const saveOnPhone = async (picture: string) => {
+    fileRef.current ??= await toFile(picture)
+    const file = fileRef.current
+    const result = await savePicture(file)
+    if (result === 'closed') return setSaving(pngUrl ? 'saved' : 'no')
+    // Where the button does not reach the photos, a long press on an image does.
+    setPngUrl(await toDataUrl(file))
+    onSave()
+    setSaving(result)
+  }
+
   const onSaveCard = async () => {
     if (!card) return
     setSaving('yes')
     try {
+      if (isPhone) return await saveOnPhone(card.picture)
       if (isTouchDevice) {
         // The browsers inside other apps cannot download, but every phone can save an image with a long press.
         setPngUrl(await toDataUrl(await toPng(card.picture)))
       } else {
         const [png, { saveAs }] = await Promise.all([toPng(card.picture), import('file-saver')])
-        saveAs(png, 'Qwerty-Learner-thanks.png')
+        saveAs(png, FILE_NAME)
       }
       onSave()
       setSaving('no')
@@ -100,13 +142,13 @@ export default function Thanks({ reason, stats, onSave, onClose }: ThanksProps) 
               {t('donate.saveFailed')}
             </p>
           )}
-          {pngUrl && (
+          {pngUrl && saving !== 'failed' && (
             <p role="status" className="mb-2 text-[15px] text-[#FFD261]">
-              {t('donate.longPress')}
+              {t(saving === 'saved' ? 'donate.cardSaved' : 'donate.longPress')}
             </p>
           )}
           <div className="flex gap-2.5">
-            {!pngUrl && (
+            {(!pngUrl || saving === 'saved') && (
               <button
                 type="button"
                 className={`${NIGHT_BUTTON} bg-white text-gray-900 hover:bg-gray-200`}

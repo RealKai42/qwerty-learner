@@ -1,7 +1,7 @@
 import type { Amount } from '../amounts'
 import type { PayCode } from './payCode'
 import { drawPayCode } from './payCode'
-import { savePicture } from './savePicture'
+import { opensMenu, savePicture } from './savePicture'
 import { FOOTER, LOW_FOOTER } from './styles'
 import { SheetHeader } from '@/components/phone/Sheet'
 import { PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
@@ -49,7 +49,14 @@ export default function WeChatStep({ amount, onClose, onSaved, others }: WeChatS
     onSaved()
   }
 
-  const first = saving === 'press' ? 'donate.phone.stepPress' : saving === 'saved' ? 'donate.phone.stepSaved' : 'donate.phone.stepSave'
+  const first =
+    saving === 'press'
+      ? 'donate.phone.stepPress'
+      : saving === 'saved'
+      ? 'donate.phone.stepSaved'
+      : opensMenu
+      ? 'donate.phone.stepSaveInMenu'
+      : 'donate.phone.stepSave'
   return (
     <>
       <SheetHeader title={isCustom ? t('donate.phone.payWithWeChat') : t('donate.phone.weChatTitle', { amount })} onClose={onClose} />
