@@ -1,0 +1,654 @@
+[
+  {
+    "name": "want",
+    "trans": [
+      "v. 想要"
+    ],
+    "usphone": "wɑːnt",
+    "ukphone": "wɒnt"
+  },
+  {
+    "name": "some",
+    "trans": [
+      "adj. 一些",
+      "pron. 一些"
+    ],
+    "usphone": "sʌm",
+    "ukphone": "sʌm"
+  },
+  {
+    "name": "paper-cut",
+    "trans": [
+      "n. 剪纸（作品）"
+    ],
+    "usphone": "ˈpeɪpər kʌt",
+    "ukphone": "ˈpeɪpə kʌt"
+  },
+  {
+    "name": "cut",
+    "trans": [
+      "v. 切；剪；割"
+    ],
+    "usphone": "kʌt",
+    "ukphone": "kʌt"
+  },
+  {
+    "name": "cut out",
+    "trans": [
+      "剪下，剪出"
+    ],
+    "usphone": "kʌt aʊt",
+    "ukphone": "kʌt aʊt"
+  },
+  {
+    "name": "paper",
+    "trans": [
+      "n. 纸"
+    ],
+    "usphone": "ˈpeɪpər",
+    "ukphone": "ˈpeɪpə(r)"
+  },
+  {
+    "name": "beautiful",
+    "trans": [
+      "adj. 美丽的；漂亮的"
+    ],
+    "usphone": "ˈbjuːtɪfəl",
+    "ukphone": "ˈbjuːtɪfəl"
+  },
+  {
+    "name": "any",
+    "trans": [
+      "adj. 任何的；一些（用于疑问句和否定句）",
+      "pron. 任何一个"
+    ],
+    "usphone": "ˈeni",
+    "ukphone": "ˈeni"
+  },
+  {
+    "name": "fan",
+    "trans": [
+      "n. 扇子；风扇；迷，粉丝"
+    ],
+    "usphone": "fæn",
+    "ukphone": "fæn"
+  },
+  {
+    "name": "watch",
+    "trans": [
+      "v. 看；观看；观察；照看",
+      "n. 手表"
+    ],
+    "usphone": "wɑːtʃ",
+    "ukphone": "wɒtʃ"
+  },
+  {
+    "name": "every",
+    "trans": [
+      "adj. 每个；每一"
+    ],
+    "usphone": "ˈevri",
+    "ukphone": "ˈevri"
+  },
+  {
+    "name": "also",
+    "trans": [
+      "adv. 也；而且"
+    ],
+    "usphone": "ˈɔːlsoʊ",
+    "ukphone": "ˈɔːlsəʊ"
+  },
+  {
+    "name": "piano",
+    "trans": [
+      "n. 钢琴"
+    ],
+    "usphone": "piˈænoʊ",
+    "ukphone": "piˈænəʊ"
+  },
+  {
+    "name": "game",
+    "trans": [
+      "n. 游戏"
+    ],
+    "usphone": "ɡeɪm",
+    "ukphone": "ɡeɪm"
+  },
+  {
+    "name": "easy",
+    "trans": [
+      "adj. 容易的"
+    ],
+    "usphone": "ˈiːzi",
+    "ukphone": "ˈiːzi"
+  },
+  {
+    "name": "difficult",
+    "trans": [
+      "adj. 困难的；难的"
+    ],
+    "usphone": "ˈdɪfɪkəlt",
+    "ukphone": "ˈdɪfɪkəlt"
+  },
+  {
+    "name": "boat",
+    "trans": [
+      "n. 小船"
+    ],
+    "usphone": "boʊt",
+    "ukphone": "bəʊt"
+  },
+  {
+    "name": "begin",
+    "trans": [
+      "v. 开始"
+    ],
+    "usphone": "bɪˈɡɪn",
+    "ukphone": "bɪˈɡɪn"
+  },
+  {
+    "name": "hard",
+    "trans": [
+      "adj. 困难的；努力的",
+      "adv. 努力地"
+    ],
+    "usphone": "hɑːrd",
+    "ukphone": "hɑːd"
+  },
+  {
+    "name": "their",
+    "trans": [
+      "adj. 他们的；她们的；它们的"
+    ],
+    "usphone": "ðer",
+    "ukphone": "ðeə(r)"
+  },
+  {
+    "name": "sit",
+    "trans": [
+      "v. 坐"
+    ],
+    "usphone": "sɪt",
+    "ukphone": "sɪt"
+  },
+  {
+    "name": "slowly",
+    "trans": [
+      "adv. 慢慢地；缓慢地"
+    ],
+    "usphone": "ˈsloʊli",
+    "ukphone": "ˈsləʊli"
+  },
+  {
+    "name": "listen",
+    "trans": [
+      "v. 听"
+    ],
+    "usphone": "ˈlɪsn",
+    "ukphone": "ˈlɪsn"
+  },
+  {
+    "name": "listen to",
+    "trans": [
+      "听，倾听"
+    ],
+    "usphone": "ˈlɪsn tə",
+    "ukphone": "ˈlɪsn tə"
+  },
+  {
+    "name": "exercise",
+    "trans": [
+      "n. 锻炼；练习",
+      "v. 锻炼"
+    ],
+    "usphone": "ˈeksərsaɪz",
+    "ukphone": "ˈeksəsaɪz"
+  },
+  {
+    "name": "hour",
+    "trans": [
+      "n. 小时"
+    ],
+    "usphone": "ˈaʊər",
+    "ukphone": "ˈaʊə(r)"
+  },
+  {
+    "name": "always",
+    "trans": [
+      "adv. 总是；一直"
+    ],
+    "usphone": "ˈɔːlweɪz",
+    "ukphone": "ˈɔːlweɪz"
+  },
+  {
+    "name": "never",
+    "trans": [
+      "adv. 从不；决不"
+    ],
+    "usphone": "ˈnevər",
+    "ukphone": "ˈnevə(r)"
+  },
+  {
+    "name": "sometimes",
+    "trans": [
+      "adv. 有时"
+    ],
+    "usphone": "ˈsʌmtaɪmz",
+    "ukphone": "ˈsʌmtaɪmz"
+  },
+  {
+    "name": "often",
+    "trans": [
+      "adv. 经常；常常"
+    ],
+    "usphone": "ˈɔːfn",
+    "ukphone": "ˈɒfn"
+  },
+  {
+    "name": "healthy",
+    "trans": [
+      "adj. 健康的；有益健康的"
+    ],
+    "usphone": "ˈhelθi",
+    "ukphone": "ˈhelθi"
+  },
+  {
+    "name": "sleep",
+    "trans": [
+      "v. 睡觉",
+      "n. 睡眠"
+    ],
+    "usphone": "sliːp",
+    "ukphone": "sliːp"
+  },
+  {
+    "name": "wall",
+    "trans": [
+      "n. 墙"
+    ],
+    "usphone": "wɔːl",
+    "ukphone": "wɔːl"
+  },
+  {
+    "name": "TV",
+    "trans": [
+      "n. 电视；电视机"
+    ],
+    "usphone": "ˌtiː ˈviː",
+    "ukphone": "ˌtiː ˈviː"
+  },
+  {
+    "name": "o'clock",
+    "trans": [
+      "adv. （整点）……点钟"
+    ],
+    "usphone": "əˈklɑːk",
+    "ukphone": "əˈklɒk"
+  },
+  {
+    "name": "bed",
+    "trans": [
+      "n. 床"
+    ],
+    "usphone": "bed",
+    "ukphone": "bed"
+  },
+  {
+    "name": "where",
+    "trans": [
+      "adv. 在哪里；去哪里"
+    ],
+    "usphone": "wer",
+    "ukphone": "weə(r)"
+  },
+  {
+    "name": "map",
+    "trans": [
+      "n. 地图"
+    ],
+    "usphone": "mæp",
+    "ukphone": "mæp"
+  },
+  {
+    "name": "world",
+    "trans": [
+      "n. 世界"
+    ],
+    "usphone": "wɜːrld",
+    "ukphone": "wɜːld"
+  },
+  {
+    "name": "China",
+    "trans": [
+      "n. 中国"
+    ],
+    "usphone": "ˈtʃaɪnə",
+    "ukphone": "ˈtʃaɪnə"
+  },
+  {
+    "name": "Canada",
+    "trans": [
+      "n. 加拿大"
+    ],
+    "usphone": "ˈkænədə",
+    "ukphone": "ˈkænədə"
+  },
+  {
+    "name": "the US",
+    "trans": [
+      "美国"
+    ],
+    "usphone": "ðə ˌjuː ˈes",
+    "ukphone": "ðə ˌjuː ˈes"
+  },
+  {
+    "name": "the UK",
+    "trans": [
+      "英国"
+    ],
+    "usphone": "ðə ˌjuː ˈkeɪ",
+    "ukphone": "ðə ˌjuː ˈkeɪ"
+  },
+  {
+    "name": "of",
+    "trans": [
+      "prep. （属于）……的；关于"
+    ],
+    "usphone": "əv",
+    "ukphone": "əv"
+  },
+  {
+    "name": "speak",
+    "trans": [
+      "v. 说话；讲（某种语言）"
+    ],
+    "usphone": "spiːk",
+    "ukphone": "spiːk"
+  },
+  {
+    "name": "star",
+    "trans": [
+      "n. 星星；明星"
+    ],
+    "usphone": "stɑːr",
+    "ukphone": "stɑː(r)"
+  },
+  {
+    "name": "so",
+    "trans": [
+      "adv. 这么；如此",
+      "conj. 所以"
+    ],
+    "usphone": "soʊ",
+    "ukphone": "səʊ"
+  },
+  {
+    "name": "travel",
+    "trans": [
+      "v. 旅行；行进"
+    ],
+    "usphone": "ˈtrævl",
+    "ukphone": "ˈtrævl"
+  },
+  {
+    "name": "them",
+    "trans": [
+      "pron. 他们；她们；它们（宾格）"
+    ],
+    "usphone": "ðem",
+    "ukphone": "ðem"
+  },
+  {
+    "name": "famous",
+    "trans": [
+      "adj. 著名的；出名的"
+    ],
+    "usphone": "ˈfeɪməs",
+    "ukphone": "ˈfeɪməs"
+  },
+  {
+    "name": "place",
+    "trans": [
+      "n. 地方；场所"
+    ],
+    "usphone": "pleɪs",
+    "ukphone": "pleɪs"
+  },
+  {
+    "name": "picture",
+    "trans": [
+      "n. 图画；照片"
+    ],
+    "usphone": "ˈpɪktʃər",
+    "ukphone": "ˈpɪktʃə(r)"
+  },
+  {
+    "name": "people",
+    "trans": [
+      "n. 人；人们"
+    ],
+    "usphone": "ˈpiːpl",
+    "ukphone": "ˈpiːpl"
+  },
+  {
+    "name": "city",
+    "trans": [
+      "n. 城市"
+    ],
+    "usphone": "ˈsɪti",
+    "ukphone": "ˈsɪti"
+  },
+  {
+    "name": "which",
+    "trans": [
+      "pron. 哪个；哪些",
+      "adj. 哪个；哪些"
+    ],
+    "usphone": "wɪtʃ",
+    "ukphone": "wɪtʃ"
+  },
+  {
+    "name": "know",
+    "trans": [
+      "v. 知道；认识"
+    ],
+    "usphone": "noʊ",
+    "ukphone": "nəʊ"
+  },
+  {
+    "name": "was",
+    "trans": [
+      "v. 是（am、is 的过去式）"
+    ],
+    "usphone": "wəz",
+    "ukphone": "wəz"
+  },
+  {
+    "name": "were",
+    "trans": [
+      "v. 是（are 的过去式）"
+    ],
+    "usphone": "wɜːr",
+    "ukphone": "wɜː(r)"
+  },
+  {
+    "name": "clever",
+    "trans": [
+      "adj. 聪明的"
+    ],
+    "usphone": "ˈklevər",
+    "ukphone": "ˈklevə(r)"
+  },
+  {
+    "name": "ago",
+    "trans": [
+      "adv. 以前"
+    ],
+    "usphone": "əˈɡoʊ",
+    "ukphone": "əˈɡəʊ"
+  },
+  {
+    "name": "show",
+    "trans": [
+      "v. 展示；给……看；表演；表示"
+    ],
+    "usphone": "ʃoʊ",
+    "ukphone": "ʃəʊ"
+  },
+  {
+    "name": "train",
+    "trans": [
+      "n. 火车",
+      "v. 训练"
+    ],
+    "usphone": "treɪn",
+    "ukphone": "treɪn"
+  },
+  {
+    "name": "fast",
+    "trans": [
+      "adj. 快的",
+      "adv. 快速地"
+    ],
+    "usphone": "fæst",
+    "ukphone": "fɑːst"
+  },
+  {
+    "name": "saw",
+    "trans": [
+      "v. 看见（see 的过去式）"
+    ],
+    "usphone": "sɔː",
+    "ukphone": "sɔː"
+  },
+  {
+    "name": "lake",
+    "trans": [
+      "n. 湖"
+    ],
+    "usphone": "leɪk",
+    "ukphone": "leɪk"
+  },
+  {
+    "name": "hill",
+    "trans": [
+      "n. 小山"
+    ],
+    "usphone": "hɪl",
+    "ukphone": "hɪl"
+  },
+  {
+    "name": "had",
+    "trans": [
+      "v. 有；吃，喝（have 的过去式）"
+    ],
+    "usphone": "hæd",
+    "ukphone": "hæd"
+  },
+  {
+    "name": "hometown",
+    "trans": [
+      "n. 家乡；故乡"
+    ],
+    "usphone": "ˈhoʊmtaʊn",
+    "ukphone": "ˈhəʊmtaʊn"
+  },
+  {
+    "name": "house",
+    "trans": [
+      "n. 房子；房屋"
+    ],
+    "usphone": "haʊs",
+    "ukphone": "haʊs"
+  },
+  {
+    "name": "these",
+    "trans": [
+      "pron. 这些",
+      "adj. 这些"
+    ],
+    "usphone": "ðiːz",
+    "ukphone": "ðiːz"
+  },
+  {
+    "name": "wonderful",
+    "trans": [
+      "adj. 精彩的；令人惊奇的；极好的"
+    ],
+    "usphone": "ˈwʌndərfəl",
+    "ukphone": "ˈwʌndəfəl"
+  },
+  {
+    "name": "holiday",
+    "trans": [
+      "n. 假期；假日"
+    ],
+    "usphone": "ˈhɑːlədeɪ",
+    "ukphone": "ˈhɒlədeɪ"
+  },
+  {
+    "name": "did",
+    "trans": [
+      "v. 做（do 的过去式）"
+    ],
+    "usphone": "dɪd",
+    "ukphone": "dɪd"
+  },
+  {
+    "name": "went",
+    "trans": [
+      "v. 去（go 的过去式）"
+    ],
+    "usphone": "went",
+    "ukphone": "went"
+  },
+  {
+    "name": "get",
+    "trans": [
+      "v. 得到；去取；变得"
+    ],
+    "usphone": "ɡet",
+    "ukphone": "ɡet"
+  },
+  {
+    "name": "plane",
+    "trans": [
+      "n. 飞机"
+    ],
+    "usphone": "pleɪn",
+    "ukphone": "pleɪn"
+  },
+  {
+    "name": "about",
+    "trans": [
+      "prep. 关于",
+      "adv. 大约"
+    ],
+    "usphone": "əˈbaʊt",
+    "ukphone": "əˈbaʊt"
+  },
+  {
+    "name": "hundred",
+    "trans": [
+      "num. 百"
+    ],
+    "usphone": "ˈhʌndrəd",
+    "ukphone": "ˈhʌndrəd"
+  },
+  {
+    "name": "clock",
+    "trans": [
+      "n. 时钟；钟"
+    ],
+    "usphone": "klɑːk",
+    "ukphone": "klɒk"
+  },
+  {
+    "name": "ate",
+    "trans": [
+      "v. 吃（eat 的过去式）"
+    ],
+    "usphone": "eɪt",
+    "ukphone": "et"
+  }
+]
