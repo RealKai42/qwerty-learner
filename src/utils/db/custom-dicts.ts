@@ -130,8 +130,15 @@ async function showChange(dictIds?: string[]) {
 export async function readCustomWords(dictId: string, isAll = false): Promise<Word[]> {
   const all = await wordsOf(dictId).toArray()
   const rows = all.filter((word) => !word.deleted).sort(byPlace)
-  // Behind the others, because a word that is there counts before a removed one with the same name.
-  if (isAll) rows.push(...all.filter((word) => word.deleted))
+  if (isAll) {
+    // Each name once: a word that is there counts before a removed one, and the last removed one before those from earlier.
+    const names = new Set(rows.map(({ name }) => name))
+    const removed = all.filter((word) => word.deleted).sort((a, b) => b.updatedAt - a.updatedAt)
+    removed.forEach((word) => {
+      if (!names.has(word.name)) rows.push(word)
+      names.add(word.name)
+    })
+  }
   return rows.map(({ name, trans, usphone, ukphone, notation, chapter }) => ({
     name,
     trans,

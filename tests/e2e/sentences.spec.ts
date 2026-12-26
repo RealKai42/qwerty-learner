@@ -781,6 +781,20 @@ test.describe('a group', () => {
     expect([...group, ...nextGroup]).toContain(await readSentence(page))
   })
 
+  test('the word is hidden together with the letters that belong to it', async ({ page }) => {
+    await page.route('**/examples/cet4.*.json', async (route) => {
+      const examples = await (await route.fetch()).json()
+      examples.cancel = { en: "The brigand's plan was to rob the bank.", zh: '强盗的计划是抢劫银行。', form: 'brigand' }
+      await route.fulfill({ json: examples })
+    })
+    await open(page)
+    await type(page, `The brigand's plan was to rob the bank. ${group.slice(1).join(' ')} `)
+    await expect(current(page)).toHaveAttribute('data-mode', 'cloze')
+    await expect(current(page).locator('[data-word]:has([data-state="blank"])')).toHaveText(["brigand's"])
+    await type(page, 'the brigands plan')
+    await expect(right(page)).toHaveCount('Thebrigandsplan'.length + 1)
+  })
+
   test('mistakes come back in the second part, in the results and tomorrow', async ({ page }) => {
     await open(page)
     await type(page, 'I had to cancel the oxder')

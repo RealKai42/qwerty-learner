@@ -1,3 +1,4 @@
+import { readTable } from './backup-helpers'
 import { ID, choose, dict, words as ownWords, writeDicts } from './custom-dict-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
@@ -6,22 +7,6 @@ const MEANINGS: Record<string, string> = { cancel: '取消', remote: '遥远', s
 const WORDS = Object.keys(MEANINGS)
 
 type Row = Record<string, unknown> & { word: string; chapter: number }
-
-const readTable = (page: Page, name: 'wordRecords' | 'chapterRecords') =>
-  page.evaluate(
-    (name) =>
-      new Promise<Row[]>((resolve) => {
-        const open = indexedDB.open('RecordDB')
-        open.onsuccess = () => {
-          const request = open.result.transaction(name).objectStore(name).getAll()
-          request.onsuccess = () => {
-            open.result.close()
-            resolve(request.result)
-          }
-        }
-      }),
-    name,
-  )
 
 const addRows = (page: Page, table: 'wordRecords' | 'chapterRecords', rows: Record<string, unknown>[]) =>
   page.evaluate(
@@ -40,7 +25,7 @@ const addRows = (page: Page, table: 'wordRecords' | 'chapterRecords', rows: Reco
     { table, rows },
   )
 
-const chapters = async (page: Page) => (await readTable(page, 'chapterRecords')).map(({ chapter }) => chapter)
+const chapters = async (page: Page) => (await readTable<Row>(page, 'chapterRecords')).map(({ chapter }) => chapter)
 const readStorage = (page: Page, key: string) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) ?? 'null'), key)
 const secondsOfDay = (daysAgo: number) => Math.floor(Date.now() / 1000) - daysAgo * 86_400
 
@@ -156,7 +141,7 @@ test('the missed words come back from memory until all of them are right, and do
   await expect(anyAgain(page)).toHaveCount(0)
 
   await expect.poll(() => chapters(page)).toEqual([0, -2, -2])
-  const records = await readTable(page, 'wordRecords')
+  const records = await readTable<Row>(page, 'wordRecords')
   expect(records.slice(0, 4).map(({ word, chapter, wrongCount }) => [word, chapter, wrongCount])).toEqual([
     ['cancel', 0, 0],
     ['remote', 0, 1],
@@ -169,7 +154,7 @@ test('the missed words come back from memory until all of them are right, and do
   const toResult = ({ word, wrongCount, isPeeked }: Row) => `${word} ${wrongCount}${isPeeked ? ' peeked' : ''}`
   expect(extra.slice(0, 3).map(toResult).sort()).toEqual(['kettle 0', 'remote 1', 'salary 0 peeked'])
   expect(extra.slice(3).map(toResult).sort()).toEqual(['remote 0', 'salary 0'])
-  const [, first, second] = await readTable(page, 'chapterRecords')
+  const [, first, second] = await readTable<Row>(page, 'chapterRecords')
   expect(first).toMatchObject({ dict: 'cet6', wordNumber: 3, wordCount: 3, wrongCount: 1 })
   expect(second).toMatchObject({ dict: 'cet6', wordNumber: 2, wordCount: 2, wrongCount: 0 })
   expect(new Set([...(first.wordRecordIds as number[]), ...(second.wordRecordIds as number[])])).toEqual(new Set(extra.map(({ id }) => id)))
@@ -218,7 +203,7 @@ for (const [kind, dictId] of [
     await page.waitForTimeout(450)
     await page.keyboard.type('kettle', { delay: 30 })
     await expect(result(page)).toContainText('这 1 个词都默写对了')
-    expect((await readTable(page, 'wordRecords')).at(-1)).toMatchObject({ word: 'kettle', wrongCount: 0 })
+    expect((await readTable<Row>(page, 'wordRecords')).at(-1)).toMatchObject({ word: 'kettle', wrongCount: 0 })
   })
 }
 
@@ -343,7 +328,7 @@ test('back in the whole chapter, starting over the missed words cannot be taken 
   expect(await page.getByRole('button', { name: '撤销' }).count()).toBe(0)
   await typeChapter(page, [])
   await expect.poll(() => chapters(page)).toEqual([0, 0])
-  expect((await readTable(page, 'chapterRecords'))[1]).toMatchObject({ wordNumber: 4, correctWordIndexes: [0, 1, 2, 3] })
+  expect((await readTable<Row>(page, 'chapterRecords'))[1]).toMatchObject({ wordNumber: 4, correctWordIndexes: [0, 1, 2, 3] })
 })
 
 const toMistakes = (rows: Row[]) => rows.map(({ word, chapter, wrongCount }) => [word, chapter, wrongCount])
@@ -361,11 +346,11 @@ test('the word on show starts over when the next practice begins with it', async
   await chooseSameChapter(page)
   await typeChapter(page, [])
   await expect
-    .poll(async () => toMistakes((await readTable(page, 'wordRecords')).slice(4)))
+    .poll(async () => toMistakes((await readTable<Row>(page, 'wordRecords')).slice(4)))
     .toEqual([['cancel', -2, 1], ['cancel', -2, 1], ...WORDS.map((word) => [word, 0, 0])])
-  const [, second] = await readTable(page, 'chapterRecords')
+  const [, second] = await readTable<Row>(page, 'chapterRecords')
   expect(second).toMatchObject({ chapter: 0, wrongCount: 0, correctWordIndexes: [0, 1, 2, 3] })
-  await expect.poll(async () => (await readTable(page, 'chapterRecords'))[1].wordRecordIds).toHaveLength(4)
+  await expect.poll(async () => (await readTable<Row>(page, 'chapterRecords'))[1].wordRecordIds).toHaveLength(4)
 
   // So it is in the chapter alone.
   await page.keyboard.press('Escape')
@@ -375,7 +360,7 @@ test('the word on show starts over when the next practice begins with it', async
   await restart(page)
   await typeChapter(page, [])
   await expect
-    .poll(async () => toMistakes((await readTable(page, 'wordRecords')).slice(10)))
+    .poll(async () => toMistakes((await readTable<Row>(page, 'wordRecords')).slice(10)))
     .toEqual([['cancel', 0, 1], ...WORDS.map((word) => [word, 0, 0])])
 })
 
@@ -400,7 +385,7 @@ for (const way of ['a refresh', 'another page']) {
     }
     await expect.poll(() => readWord(page)).toBe('cancel')
     await expect(page.getByText('按任意键开始')).toBeVisible()
-    const extra = (await readTable(page, 'wordRecords')).slice(4)
+    const extra = (await readTable<Row>(page, 'wordRecords')).slice(4)
     expect(extra.map(({ word, chapter, wrongCount }) => [word, chapter, wrongCount])).toEqual([
       [first, -2, 0],
       [second, -2, 1],
@@ -410,7 +395,7 @@ for (const way of ['a refresh', 'another page']) {
     await start(page)
     await typeChapter(page, [])
     await expect.poll(() => chapters(page)).toEqual([0, 0])
-    expect((await readTable(page, 'wordRecords')).slice(6).every(({ chapter }) => chapter === 0)).toBe(true)
+    expect((await readTable<Row>(page, 'wordRecords')).slice(6).every(({ chapter }) => chapter === 0)).toBe(true)
   })
 }
 
@@ -444,7 +429,7 @@ test('the daily review brings a missed word back the next day, also when it was 
   await typeChapter(page, ['kettle'])
   await pressAgain(page, 1)
   await typeHidden(page, 1)
-  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(9)
+  await expect.poll(async () => (await readTable<Row>(page, 'wordRecords')).length).toBe(9)
 
   await page.goto('/error-book')
   await expect(page.getByRole('listitem')).toHaveCount(1)
@@ -562,7 +547,7 @@ test('in a dictionary of the user, a change of the words keeps the way back to t
   await page.keyboard.type('biopsy', { delay: 30 })
   await expect(result(page)).toContainText('这 1 个词都默写对了')
   await expect.poll(() => chapters(page)).toEqual([0, -2])
-  expect((await readTable(page, 'wordRecords')).map(({ dict }) => dict)).toEqual([ID, ID, ID, ID])
+  expect((await readTable<Row>(page, 'wordRecords')).map(({ dict }) => dict)).toEqual([ID, ID, ID, ID])
 
   // Another tab adds a word to the chapter while the results are on show.
   const tab = await page.context().newPage()
@@ -598,12 +583,12 @@ test('the word book has it too, and its records belong to the dictionary of the 
   await typeHidden(page, 1)
   await expect(result(page)).toContainText('这 1 个词都默写对了')
   await expect
-    .poll(async () => (await readTable(page, 'chapterRecords')).map(({ dict, chapter }) => [dict, chapter]))
+    .poll(async () => (await readTable<Row>(page, 'chapterRecords')).map(({ dict, chapter }) => [dict, chapter]))
     .toEqual([
       ['word-book', 0],
       ['word-book', -2],
     ])
-  expect((await readTable(page, 'wordRecords')).map(({ dict, chapter }) => [dict, chapter])).toEqual([
+  expect((await readTable<Row>(page, 'wordRecords')).map(({ dict, chapter }) => [dict, chapter])).toEqual([
     ['cet6', 0],
     ['cet6', -1],
     ['cet6', -2],

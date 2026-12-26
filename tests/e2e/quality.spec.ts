@@ -1,3 +1,4 @@
+import { readTable } from './backup-helpers'
 import { type Page, closeNewDialog, expect, readWord, test } from './setup'
 
 const type = (page: Page, text: string) => page.keyboard.type(text, { delay: 60 })
@@ -164,6 +165,9 @@ test('the statistics write a date with spaces around its numbers', async ({ page
   await start(page)
   await type(page, 'cancel')
   await expect.poll(() => readWord(page)).not.toBe('cancel')
+  // The next word can be on show up to 20 milliseconds or so before the last one is in the database. Leaving the page in that
+  // moment loses the record. A person is not that fast, but a test is.
+  await expect.poll(() => readTable(page, 'wordRecords')).toHaveLength(1)
   await page.goto('/analysis')
   await expect(page.getByText(/从 \d+ 月 \d+ 日开始。/)).toBeVisible()
 })
