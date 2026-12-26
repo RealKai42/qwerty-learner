@@ -1,0 +1,63 @@
+import PageFrame from '@/components/PageFrame'
+import SelectBox from '@/components/ui/select-box'
+import { SettingGroup, SettingRow, SettingSwitch } from '@/components/ui/setting-row'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { LOOP_TIMES, getLoopName } from '@/pages/Typing/components/LoopWordSwitcher'
+import DataSetting from '@/pages/Typing/components/Setting/DataSetting'
+import SoundSetting from '@/pages/Typing/components/Setting/SoundSetting'
+import ViewSetting from '@/pages/Typing/components/Setting/ViewSetting'
+import { activeDictationConfigAtom, loopWordConfigAtom, randomConfigAtom } from '@/store'
+import type { LoopWordTimesOption } from '@/typings'
+import { useAtom } from 'jotai'
+import { useLayoutEffect, useRef } from 'react'
+import { useTranslation } from 'react-i18next'
+import { useLocation } from 'react-router-dom'
+
+/** The settings of a phone, on one page: only the ones that do something there. */
+export default function PhoneSettingsPage() {
+  const { t } = useTranslation()
+  const { hash } = useLocation()
+  const [dictation, setDictation] = useAtom(activeDictationConfigAtom)
+  const [random, setRandom] = useAtom(randomConfigAtom)
+  const [loop, setLoop] = useAtom(loopWordConfigAtom)
+  const dataRef = useRef<HTMLElement>(null)
+
+  useLayoutEffect(() => {
+    if (hash === '#data') dataRef.current?.scrollIntoView()
+  }, [hash])
+
+  return (
+    <PageFrame title={t('settings.title')} onClose={useBackToPractice()}>
+      <div className="-mx-4 flex min-h-0 flex-1 flex-col gap-7 overflow-y-auto overscroll-contain px-5 pb-[calc(2rem+env(safe-area-inset-bottom))] pt-2">
+        <SettingGroup title={t('phone.practiceSettings')}>
+          <SettingSwitch
+            label={t('header.dictation')}
+            description={t('phone.dictationDetail')}
+            checked={dictation.isOpen}
+            onChange={setDictation}
+          />
+          <SettingSwitch
+            label={t('settings.advanced.random')}
+            description={t('settings.advanced.randomDescription')}
+            checked={random.isOpen}
+            onChange={(isOpen) => setRandom((old) => ({ ...old, isOpen }))}
+          />
+          <SettingRow label={t('header.loopTimes')}>
+            <SelectBox
+              label={t('header.loopTimes')}
+              value={String(loop.times)}
+              options={LOOP_TIMES.map((times) => ({ value: String(times), name: getLoopName(t, times) }))}
+              onChange={(times) => setLoop((old) => ({ ...old, times: Number(times) as LoopWordTimesOption }))}
+            />
+          </SettingRow>
+        </SettingGroup>
+        <SoundSetting />
+        <ViewSetting />
+        <section ref={dataRef} id="data" className="scroll-mt-2">
+          <h2 className="mb-3 text-[17px] font-semibold text-gray-900 dark:text-gray-100">{t('phone.records')}</h2>
+          <DataSetting />
+        </section>
+      </div>
+    </PageFrame>
+  )
+}

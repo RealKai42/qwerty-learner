@@ -1,7 +1,7 @@
 import { CurrentWordContext } from '../store'
 import ChapterSheet from './ChapterSheet'
 import PhoneMenu from './PhoneMenu'
-import { PHONE_ICON_BUTTON } from './styles'
+import { PHONE_ICON_BUTTON } from '@/components/phone/styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { getDictionaryNameParts } from '@/i18n/dictionary'
 import { activeDictationConfigAtom, currentChapterAtom, currentDictInfoAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'

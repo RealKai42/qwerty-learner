@@ -1,4 +1,4 @@
-import { PHONE_BUTTON } from './styles'
+import { PHONE_BUTTON } from '@/components/phone/styles'
 import atomWithSafeStorage from '@/store/atomWithSafeStorage'
 import { readStoredValue } from '@/store/readStoredValue'
 import { exportDatabase } from '@/utils/db/data-export'
@@ -10,7 +10,8 @@ const isTipClosedAtom = atomWithSafeStorage('isHomeScreenTipClosed', readStoredV
 
 const { userAgent } = navigator
 /** Safari itself. The other browsers of an iPhone name themselves, and so does WeChat. */
-const IS_IPHONE_SAFARI = /iPhone|iPod/.test(userAgent) && /Version\/[\d.]+.*Safari/.test(userAgent) && !/CriOS|FxiOS|EdgiOS|MicroMessenger/.test(userAgent)
+const IS_IPHONE_SAFARI =
+  /iPhone|iPod/.test(userAgent) && /Version\/[\d.]+.*Safari/.test(userAgent) && !/CriOS|FxiOS|EdgiOS|MicroMessenger/.test(userAgent)
 const isOnHomeScreen = () => window.matchMedia('(display-mode: standalone)').matches
 
 /**
@@ -39,7 +40,11 @@ export default function HomeScreenTip() {
       <p className="mt-1 text-sm leading-relaxed text-gray-600 dark:text-gray-300">{t('phone.homeScreen.detail')}</p>
       {hasFailed && <p className="mt-1 text-sm text-red-600 dark:text-red-400">{t('settings.data.exportFailed')}</p>}
       <div className="mt-3 grid grid-cols-2 gap-2">
-        <button type="button" className={`${PHONE_BUTTON} !h-11 !bg-white !text-[15px] dark:!bg-gray-700`} onClick={() => setIsClosed(true)}>
+        <button
+          type="button"
+          className={`${PHONE_BUTTON} !h-11 !bg-white !text-[15px] dark:!bg-gray-700`}
+          onClick={() => setIsClosed(true)}
+        >
           {t('phone.homeScreen.close')}
         </button>
         <button type="button" className={`${PHONE_BUTTON} !h-11 !bg-white !text-[15px] dark:!bg-gray-700`} onClick={save}>

@@ -6,8 +6,8 @@ import { useResults } from '../hooks/useResults'
 import HomeScreenTip from './HomeScreenTip'
 import PhoneHeader from './PhoneHeader'
 import style from './index.module.css'
-import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from './styles'
 import { donationDialogAtom } from '@/components/Donation'
+import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
 import { activeDictationConfigAtom } from '@/store'
 import { formatDuration, recordOpenInfoPanelAction } from '@/utils'
 import { useAtomValue, useSetAtom } from 'jotai'
@@ -30,7 +30,11 @@ export default function PhoneResults() {
 
   // The words were on show, so the next step is to type them from memory. After that, the ones that were missed.
   const main =
-    canRepeat && !isDictation && practicedCount > 0 ? 'dictate' : canPracticeMissed && (isDictation || results.isMissedPractice) ? 'missed' : 'next'
+    canRepeat && !isDictation && practicedCount > 0
+      ? 'dictate'
+      : canPracticeMissed && (isDictation || results.isMissedPractice)
+      ? 'missed'
+      : 'next'
   const nextText = isReviewMode
     ? t('result.others')
     : isDailyReview && results.previous
@@ -41,7 +45,9 @@ export default function PhoneResults() {
 
   const actions: { id: string; text: string; action: () => void }[] = [
     ...(canRepeat ? [{ id: 'dictate', text: t('result.dictation'), action: results.dictate }] : []),
-    ...(canPracticeMissed ? [{ id: 'missed', text: t('missedPractice.start', { total: missedWords.length }), action: results.practiceMissed }] : []),
+    ...(canPracticeMissed
+      ? [{ id: 'missed', text: t('missedPractice.start', { total: missedWords.length }), action: results.practiceMissed }]
+      : []),
     { id: 'next', text: nextText, action: results.goNext },
     ...(canRepeat ? [{ id: 'repeat', text: t('result.repeat'), action: results.repeat }] : []),
   ]
@@ -60,7 +66,9 @@ export default function PhoneResults() {
       <section aria-label={t('result.label')} className={`flex min-h-0 flex-1 flex-col ${style.rise}`}>
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pt-5">
           <div className="flex items-start gap-2">
-            <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100">{summary}</h2>
+            <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100">
+              {summary}
+            </h2>
             {canRepeat && <ShareButton className={PHONE_ICON_BUTTON} />}
           </div>
           <dl className="mt-4 flex gap-8">

@@ -13,13 +13,13 @@ const LONG_TEXT_LENGTH = 40
 const LETTER_WIDTH = 0.66
 const SIDE = 14
 
-function toFontSize(text: string, width: number): number {
+function toFontSize(text: string, width: number, scale: number): number {
   const room = width - SIDE * 2
   const toFit = (length: number) => room / (length * LETTER_WIDTH)
   const single = toFit(text.length)
-  if (single >= MIN_SINGLE_LINE_SIZE) return Math.min(MAX_SIZE, single)
+  if (single >= MIN_SINGLE_LINE_SIZE) return Math.min(MAX_SIZE * scale, single)
   const longest = Math.max(...text.split(' ').map((part) => part.length))
-  return Math.min(text.length > LONG_TEXT_LENGTH ? 22 : 30, Math.max(18, toFit(longest)))
+  return Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(18, toFit(longest)))
 }
 
 /** Each part keeps the space that follows it, so that a line breaks between the words. */
@@ -30,6 +30,8 @@ type PhoneWordProps = {
   /** Another number after every key that changed something. */
   version: number
   width: number
+  /** The size that the user has set, for a usual size of 1. */
+  scale: number
   isPeeking: boolean
   /** The wrong letter that is on show for a moment. */
   wrong: { at: number; letter: string } | null
@@ -38,7 +40,7 @@ type PhoneWordProps = {
   onPeek: (isPeeking: boolean) => void
 }
 
-function PhoneWord({ typing, width, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
+function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
   const { text, at, isShown, isStuck } = typing
   const ref = useRef<HTMLDivElement>(null)
 
@@ -58,7 +60,7 @@ function PhoneWord({ typing, width, isPeeking, wrong, shakeCount, onPeek }: Phon
       translate="no"
       data-testid="phone-word"
       className="mx-3 shrink-0 text-center font-mono leading-tight text-gray-600 dark:text-gray-200"
-      style={{ fontSize: toFontSize(text, width) }}
+      style={{ fontSize: toFontSize(text, width, scale) }}
       onPointerDown={() => onPeek(true)}
       onPointerUp={() => onPeek(false)}
       onPointerCancel={() => onPeek(false)}

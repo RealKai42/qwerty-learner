@@ -1,3 +1,4 @@
+import { useIsPhone } from '@/hooks/useIsPhone'
 import type { Backup, MergePreview, MergeResult } from '@/utils/db/data-export'
 import { mergeBackups, previewBackups } from '@/utils/db/data-export'
 import { atom, useAtom } from 'jotai'
@@ -27,6 +28,7 @@ export const countCustomDictChanges = ({ newDicts, changedDicts, newWords, chang
 
 /** The question before a merge, the merge, and taking it back. */
 export function useBackupMerge(mergeSource: MergeSource) {
+  const isPhone = useIsPhone()
   const [pending, setPending] = useState<PendingMerge>()
   const [progress, setProgress] = useState<number>()
   const [isUndoing, setIsUndoing] = useState(false)
@@ -36,8 +38,8 @@ export function useBackupMerge(mergeSource: MergeSource) {
   /** Reads what the backups would bring, and asks the user. */
   const offer = async (backups: Backup[], source: string, folder?: FileSystemDirectoryHandle) => {
     const preview = await previewBackups(backups)
-    // In a new browser, the user wants to go on where they were.
-    const offered: PendingMerge = { backups, preview, isTakingState: preview.isEmpty, source, folder }
+    // In a new browser, the user wants to go on where they were. A phone keeps its own size and sounds, unless asked.
+    const offered: PendingMerge = { backups, preview, isTakingState: preview.isEmpty && !isPhone, source, folder }
     setPending(offered)
     return offered
   }

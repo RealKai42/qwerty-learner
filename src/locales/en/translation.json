@@ -1527,6 +1527,42 @@
       "detail": "Safari may remove the records of a site that you have not opened for a while. Tap the share button, choose “Add to Home Screen”, and open it from there. Its records start from zero, so save a backup first and import it there.",
       "save": "Save a backup",
       "close": "Got it"
+    },
+    "practiceSettings": "Practice",
+    "dictationDetail": "Spell the word from its meaning",
+    "records": "Records",
+    "recordsStay": "Records from a computer or another browser do not come on their own.",
+    "importBackup": "Import a backup",
+    "backToPractice": "Back",
+    "practicing": "Practice",
+    "startDetail": "No account needed",
+    "notHere": {
+      "practice": "Practice words",
+      "sentences": {
+        "title": "Sentences",
+        "reason": "Sentences need a computer for now",
+        "detail": "Type the example sentences of a dictionary, then type them again from memory. A version for phones is on its way. Copy this link to open the page on a computer."
+      },
+      "articles": {
+        "title": "Articles",
+        "reason": "Articles need a computer for now",
+        "detail": "Type fables, novels and speeches, sentence by sentence. A version for phones is on its way. Copy this link to open the page on a computer."
+      },
+      "importDict": {
+        "title": "Import words",
+        "reason": "Importing words needs a computer",
+        "detail": "Choosing a file and checking the words is easier there. Copy this link to open the page on a computer."
+      },
+      "ownDict": {
+        "title": "Your dictionary",
+        "reason": "Editing a dictionary needs a computer",
+        "detail": "Save a backup on the computer afterwards and import it on the phone to practice the words here."
+      },
+      "yearReview": {
+        "title": "Year in review",
+        "reason": "The review is on your computer",
+        "detail": "It uses the records of that computer. Copy this link to open the page there."
+      }
     }
   }
 }

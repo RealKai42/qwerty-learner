@@ -1,6 +1,6 @@
 import { usePracticeWholeChapter } from '../hooks/useIsSkippingKnown'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
-import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from './styles'
+import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
 import { useAtom, useAtomValue } from 'jotai'

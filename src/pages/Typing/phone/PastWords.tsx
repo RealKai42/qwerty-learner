@@ -1,6 +1,6 @@
 import { TypingContext } from '../store'
 import type { UserInputLog } from '../store/type'
-import { TYPED, UNTYPED } from './styles'
+import { TYPED, UNTYPED } from '@/components/phone/styles'
 import type { WordWithIndex } from '@/typings'
 import { memo, useContext } from 'react'
 

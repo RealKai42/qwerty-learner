@@ -1,7 +1,7 @@
 import { useMissedPractice } from '../hooks/useMissedPractice'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
-import { PHONE_BUTTON } from './styles'
 import Sheet from '@/components/phone/Sheet'
+import { PHONE_BUTTON } from '@/components/phone/styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'

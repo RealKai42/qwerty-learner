@@ -19,6 +19,7 @@ import { useWordAttempts } from './useWordAttempt'
 import type { WordAttempt } from './useWordAttempt'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
+import { defaultFontSizeConfig } from '@/constants'
 import useKeySounds from '@/hooks/useKeySounds'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
@@ -26,6 +27,7 @@ import {
   activeDictationConfigAtom,
   currentChapterAtom,
   currentDictInfoAtom,
+  fontSizeConfigAtom,
   keySoundsConfigAtom,
   loopWordConfigAtom,
   pronunciationConfigAtom,
@@ -38,6 +40,9 @@ import { useTranslation } from 'react-i18next'
 const WRONG_TIME = 260
 /** A finger that only brushes the word did not ask for the answer, in milliseconds. */
 const PEEK_DELAY = 150
+
+/** The sizes that a user sets for a computer can be too much for a phone. */
+const toScale = (scale: number) => Math.min(1.4, Math.max(0.7, scale))
 
 type PhonePracticeProps = {
   /** The word that the practice goes on with after a break. */
@@ -58,6 +63,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { isAutoPlayInDictation } = useAtomValue(pronunciationConfigAtom)
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
   const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
+  const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
   const canPlaySound = useCanPlaySound()
 
   const attempts = useWordAttempts()
@@ -284,18 +290,22 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       {/* From the bottom up: the word stands right on the keys, where the eyes are. */}
       <div className="flex min-h-0 flex-1 flex-col justify-end overflow-hidden text-center">
         <PastWords />
-        <div role="status" className="flex min-h-[1.5rem] shrink-0 items-center justify-center px-5 text-sm text-gray-500 dark:text-gray-400">
+        <div
+          role="status"
+          className="flex min-h-[1.5rem] shrink-0 items-center justify-center px-5 text-sm text-gray-500 dark:text-gray-400"
+        >
           {markedWord ? (
             <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
           ) : (
             tip || (!isTyping && <ReviewNote />)
           )}
         </div>
-        <Meaning key={word.name} trans={word.trans} />
+        <Meaning key={word.name} trans={word.trans} scale={toScale(translateFont / defaultFontSizeConfig.translateFont)} />
         <PhoneWord
           typing={typing}
           version={version}
           width={width}
+          scale={toScale(foreignFont / defaultFontSizeConfig.foreignFont)}
           isPeeking={isPeeking}
           wrong={wrong}
           shakeCount={shakeCount}
@@ -319,20 +329,21 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   )
 }
 
-function Meaning({ trans }: { trans: string[] }) {
+function Meaning({ trans, scale }: { trans: string[]; scale: number }) {
   const ref = useRef<HTMLDivElement>(null)
   const [hasMore, setHasMore] = useState(false)
   const update = () => {
     const box = ref.current
     if (box) setHasMore(box.scrollHeight - box.scrollTop - box.clientHeight > 4)
   }
-  useLayoutEffect(update, [])
+  useLayoutEffect(update, [scale])
 
   return (
     <div
       ref={ref}
       onScroll={update}
-      className={`max-h-[max(6.5rem,24dvh)] shrink overflow-y-auto overscroll-contain px-6 pb-1.5 pt-2 text-[17px] leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100 ${
+      style={{ fontSize: 17 * scale }}
+      className={`max-h-[max(6.5rem,24dvh)] shrink overflow-y-auto overscroll-contain px-6 pb-1.5 pt-2 leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100 ${
         hasMore ? '[mask-image:linear-gradient(#000_calc(100%-34px),transparent)]' : ''
       }`}
     >

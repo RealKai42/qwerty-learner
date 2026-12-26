@@ -18,6 +18,8 @@ import { readPracticeStats, readPracticedWords } from './stats'
 import type { DonationDialogState } from './store'
 import { donationDialogAtom, donationHistoryAtom } from './store'
 import { GHOST_BUTTON, ICON_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { useCloseOnBack } from '@/hooks/useCloseOnBack'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { recordDonationAction } from '@/utils'
 import type { DonationEvent } from '@/utils'
@@ -43,6 +45,7 @@ type Content = { dialog: DonationDialogState; stats: PracticeStats }
 
 export default function DonationDialog() {
   const [dialog, setDialog] = useAtom(donationDialogAtom)
+  useCloseOnBack(useIsPhone() && dialog !== null, () => setDialog(null))
   // Keeps up with other tabs while the dialog is closed.
   useAtomValue(donationHistoryAtom)
   // The content stays while the dialog fades out.

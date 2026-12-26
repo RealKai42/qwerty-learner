@@ -1,9 +1,13 @@
+import ImportHint from './phone/ImportHint'
+import { PHONE_ICON_BUTTON } from './phone/styles'
 import type { EmptyArtKind } from '@/components/emptyArt'
 import { drawEmptyArt } from '@/components/emptyArt'
 import { ICON_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
+import IconChevronLeft from '~icons/tabler/chevron-left'
 import IconX from '~icons/tabler/x'
 
 type PageFrameProps = {
@@ -19,6 +23,24 @@ type PageFrameProps = {
 export default function PageFrame({ title, meta, actions, onClose, children }: PageFrameProps) {
   const { t } = useTranslation()
   useDocumentTitle(title)
+  const isPhone = useIsPhone()
+
+  if (isPhone) {
+    return (
+      <div className="relative flex min-h-0 w-full flex-1 flex-col px-4">
+        <header className="-mx-4 flex h-12 shrink-0 items-center px-1">
+          <button type="button" aria-label={t('common.backToPractice')} onClick={onClose} className={PHONE_ICON_BUTTON}>
+            <IconChevronLeft className="h-6 w-6" />
+          </button>
+          <h1 className="min-w-0 truncate text-[17px] font-semibold text-gray-900 dark:text-gray-100">{title}</h1>
+          {meta && <span className="ml-2 whitespace-nowrap text-sm text-gray-500 dark:text-gray-400">{meta}</span>}
+        </header>
+        {actions && <div className="flex shrink-0 flex-wrap items-center gap-2 pb-2">{actions}</div>}
+        {children}
+      </div>
+    )
+  }
+
   return (
     <div className="relative flex min-h-0 w-full max-w-5xl flex-1 flex-col overflow-hidden px-4 pb-2 pt-2 lg:px-8">
       {/* In a narrow window the actions move below the title. */}
@@ -54,6 +76,7 @@ type EmptyMessageProps = {
 
 export function EmptyMessage({ title, detail, onPractice, art }: EmptyMessageProps) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
       {art && (
@@ -72,9 +95,10 @@ export function EmptyMessage({ title, detail, onPractice, art }: EmptyMessagePro
         </>
       )}
       <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{title}</p>
-      <p className="text-sm text-gray-500 dark:text-gray-400">{detail}</p>
+      <p className="text-sm text-gray-500 phone:text-[15px] phone:leading-relaxed dark:text-gray-400">{detail}</p>
+      {isPhone && <ImportHint />}
       {onPractice && (
-        <button type="button" onClick={onPractice} className={`mt-3 ${SECONDARY_BUTTON}`}>
+        <button type="button" onClick={onPractice} className={`mt-3 ${SECONDARY_BUTTON} phone:h-11 phone:px-6 phone:text-base`}>
           {t('common.goPractice')}
         </button>
       )}
