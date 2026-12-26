@@ -140,6 +140,7 @@
       "alipayTitleCustom": "用支付宝付",
       "codeLabel": "Qwerty Learner · {{amount}} 元",
       "saveCode": "保存收款码",
+      "codeFailed": "收款码没加载出来\n请检查网络",
       "stepSave": "点下面的按钮，把收款码存到相册",
       "stepSaveInMenu": "点下面的按钮，在弹出的菜单里选「存储图像」",
       "stepPress": "长按上面的收款码，存到相册",

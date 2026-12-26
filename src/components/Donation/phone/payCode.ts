@@ -10,11 +10,13 @@ const TEXT_ROOM = 150
 
 export type PayCode = { file: File; url: string; width: number; height: number }
 
-async function loadImage(url: string): Promise<HTMLImageElement> {
-  const image = new Image()
-  image.src = url
-  await image.decode()
-  return image
+function loadImage(url: string): Promise<HTMLImageElement> {
+  return new Promise((resolve, reject) => {
+    const image = new Image()
+    image.onload = () => resolve(image)
+    image.onerror = () => reject(new Error('The code did not load'))
+    image.src = url
+  })
 }
 
 /** The code of WeChat with what it is for below it. Every pixel of the code becomes a square of the same size, so that it still scans. */

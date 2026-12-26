@@ -15,8 +15,12 @@ const radio = (page: Page, amount: string) =>
   dialogOf(page).getByRole('radio', { name: amount === '随意' ? amount : `${amount} 元`, exact: true })
 const alipay = (page: Page) => dialogOf(page).getByRole('link', { name: '支付宝', exact: true })
 const question = (page: Page) => dialogOf(page).getByRole('heading', { name: '付好了吗？' })
-/** Until then, a tap could be meant for what was there before. */
-const waitForGrace = (page: Page) => page.waitForTimeout(800)
+/** Until then, a tap could be meant for what was there before. The time starts with the first frame, which can be late. */
+const waitForGrace = (page: Page) =>
+  page.evaluate(async () => {
+    await new Promise(requestAnimationFrame)
+    await new Promise((resolve) => setTimeout(resolve, 800))
+  })
 
 /** Alipay does not open, but the page does what it does. */
 async function blockAlipay(page: Page) {
@@ -432,6 +436,23 @@ test('the back button leaves the question open, about the amount that was paid',
   await expect(dialogOf(page).getByRole('img', { name: '纪念图片' })).toBeVisible()
   expect((await readHistory(page)).supports).toMatchObject([{ amount: 36 }])
   expect(await hasPayment(page)).toBe(false)
+})
+
+test('a code that does not load says so, and can be loaded again', async ({ page }) => {
+  await openOnPhone(page)
+  await page.route(/\/w50[-.][^/]*png/, (route) => route.abort())
+  await radio(page, '50').click()
+  await button(page, '微信').click()
+  await expect(dialogOf(page).getByRole('alert')).toHaveText(/收款码没加载出来\s*请检查网络/)
+  await expect(button(page, '保存收款码')).toHaveCount(0)
+  await page.waitForTimeout(400)
+  await button(page, '重试').click()
+  await expect(dialogOf(page).getByRole('alert')).toBeVisible()
+  await page.unroute(/\/w50[-.][^/]*png/)
+  await button(page, '重试').click()
+  await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 50 元' })).toBeVisible()
+  await expect(dialogOf(page).getByRole('alert')).toHaveCount(0)
+  await expect(button(page, '保存收款码')).toBeEnabled()
 })
 
 test('the saved picture has the code of its amount in it, square for square', async ({ page }) => {

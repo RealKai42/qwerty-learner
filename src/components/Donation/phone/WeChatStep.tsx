@@ -24,20 +24,23 @@ export default function WeChatStep({ amount, onClose, onSaved, others }: WeChatS
   const isCustom = amount === 'custom'
   const label = isCustom ? 'Qwerty Learner' : t('donate.phone.codeLabel', { amount })
   const [code, setCode] = useState<PayCode>()
+  const [attempt, setAttempt] = useState(0)
+  const [isFailed, setIsFailed] = useState(false)
   const [saving, setSaving] = useState<'idle' | 'saved' | 'press'>('idle')
   const imageRef = useRef<HTMLImageElement>(null)
 
   // It is ready before the button is pressed, because an iPhone only shares a file in the click itself.
   useEffect(() => {
     let isGone = false
+    setIsFailed(false)
     drawPayCode(amount, label).then(
       (picture) => !isGone && setCode(picture),
-      () => undefined,
+      () => !isGone && setIsFailed(true),
     )
     return () => {
       isGone = true
     }
-  }, [amount, label])
+  }, [amount, label, attempt])
 
   const onSave = async () => {
     if (!code) return
@@ -62,7 +65,7 @@ export default function WeChatStep({ amount, onClose, onSaved, others }: WeChatS
       <SheetHeader title={isCustom ? t('donate.phone.payWithWeChat') : t('donate.phone.weChatTitle', { amount })} onClose={onClose} />
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-gutter pt-2 low:flex low:gap-6">
         <div className="mx-auto w-[min(13.25rem,38dvh)] shrink-0 overflow-hidden rounded-2xl border border-gray-200 bg-white low:mx-0 low:w-[min(12rem,50dvh)] dark:border-transparent">
-          <div className="aspect-[1210/1260]">
+          <div className="flex aspect-[1210/1260] items-center justify-center">
             {code && (
               <img
                 ref={imageRef}
@@ -72,6 +75,11 @@ export default function WeChatStep({ amount, onClose, onSaved, others }: WeChatS
                 height={code.height}
                 className="h-full w-full object-contain"
               />
+            )}
+            {isFailed && (
+              <p role="alert" className="whitespace-pre-line px-4 text-center text-[15px] leading-[22px] text-gray-800">
+                {t('donate.phone.codeFailed')}
+              </p>
             )}
           </div>
         </div>
@@ -96,9 +104,15 @@ export default function WeChatStep({ amount, onClose, onSaved, others }: WeChatS
         </ol>
       </div>
       <div className={`${FOOTER} ${LOW_FOOTER}`}>
-        <button type="button" className={`flex-1 ${PHONE_PRIMARY_BUTTON}`} disabled={!code} onClick={onSave}>
-          {t('donate.phone.saveCode')}
-        </button>
+        {isFailed ? (
+          <button type="button" className={`flex-1 ${PHONE_PRIMARY_BUTTON}`} onClick={() => setAttempt(attempt + 1)}>
+            {t('common.retry')}
+          </button>
+        ) : (
+          <button type="button" className={`flex-1 ${PHONE_PRIMARY_BUTTON}`} disabled={!code} onClick={onSave}>
+            {t('donate.phone.saveCode')}
+          </button>
+        )}
         <div className="mt-1 flex justify-center gap-2 low:mt-0 low:gap-0 [&>*]:flex-1">{others}</div>
       </div>
     </>

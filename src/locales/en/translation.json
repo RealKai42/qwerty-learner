@@ -140,6 +140,7 @@
       "alipayTitleCustom": "Pay with Alipay",
       "codeLabel": "Qwerty Learner · ¥{{amount}}",
       "saveCode": "Save the code",
+      "codeFailed": "The code did not load.\nCheck your connection.",
       "stepSave": "Save the code to your photos with the button below",
       "stepSaveInMenu": "Press the button below and choose “Save Image”",
       "stepPress": "Press and hold the code above to save it",
