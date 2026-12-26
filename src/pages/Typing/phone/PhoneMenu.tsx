@@ -19,20 +19,23 @@ import IconReview from '~icons/tabler/calendar-repeat'
 import IconChartBar from '~icons/tabler/chart-bar'
 import IconKnown from '~icons/tabler/circle-check'
 import IconInfo from '~icons/tabler/info-circle'
+import IconList from '~icons/tabler/list'
 import IconNotebook from '~icons/tabler/notebook'
 import IconSettings from '~icons/tabler/settings'
 
 /** The pages beside the practice, and the switches that are needed most. */
-export default function PhoneMenu({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
+export default function PhoneMenu({ isOpen, ...props }: ContentProps & { isOpen: boolean }) {
   const { t } = useTranslation()
   return (
-    <Sheet isOpen={isOpen} onClose={onClose} title={t('phone.menu')}>
-      <Content onClose={onClose} />
+    <Sheet isOpen={isOpen} onClose={props.onClose} title={t('phone.menu')}>
+      <Content {...props} />
     </Sheet>
   )
 }
 
-function Content({ onClose }: { onClose: () => void }) {
+type ContentProps = { onClose: () => void; onOpenWords: () => void }
+
+function Content({ onClose, onOpenWords }: ContentProps) {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
@@ -65,6 +68,7 @@ function Content({ onClose }: { onClose: () => void }) {
           }}
         />
         <Item Icon={IconBooks} text={t('phone.dictionaries')} onClick={open('/gallery')} />
+        <Item Icon={IconList} text={t('sidebar.wordList')} disabled={!status?.words.length} onClick={onOpenWords} />
         <Item
           Icon={IconNotebook}
           text={t('sidebar.errorBook')}
@@ -91,7 +95,6 @@ function Content({ onClose }: { onClose: () => void }) {
             setDonationDialog({ source: 'header' })
           }}
         />
-        <Item Icon={IconInfo} text={t('phone.about')} onClick={open('/about')} />
       </nav>
       <div className="mt-2 border-t border-gray-200 pt-1 dark:border-gray-700">
         <SettingGroup>
@@ -114,17 +117,24 @@ function Content({ onClose }: { onClose: () => void }) {
             />
           )}
           <SettingSwitch label={t('header.darkMode')} checked={isDark} onChange={setIsDark} />
-          <button
-            type="button"
-            onClick={open('/settings')}
-            className={`flex min-h-[3rem] w-full items-center justify-between py-2.5 text-left text-[15px] text-gray-800 dark:text-gray-100 ${FOCUS_RING}`}
-          >
-            {t('phone.allSettings')}
-            <IconSettings className="h-5 w-5 text-gray-400" />
-          </button>
+          <Row Icon={IconSettings} text={t('phone.allSettings')} onClick={open('/settings')} />
+          <Row Icon={IconInfo} text={t('phone.about')} onClick={open('/about')} />
         </SettingGroup>
       </div>
     </>
+  )
+}
+
+function Row({ Icon, text, onClick }: Pick<ItemProps, 'Icon' | 'text' | 'onClick'>) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`flex min-h-[3rem] w-full items-center justify-between py-2.5 text-left text-[15px] text-gray-800 dark:text-gray-100 ${FOCUS_RING}`}
+    >
+      {text}
+      <Icon className="h-5 w-5 text-gray-400" />
+    </button>
   )
 }
 

@@ -347,6 +347,27 @@ test('every switch of the menu works, and stays over a refresh', async ({ page }
   await expect(page.getByRole('switch', { name: '打字时播放按键音', exact: true })).not.toBeChecked()
 })
 
+test('the words of the chapter are in the menu, and stay a secret from memory', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern'])
+  await typePhoneWord(page, 'cancel')
+  await page.getByRole('button', { name: '默写', exact: true }).click()
+  await openMenu(page)
+  await page.getByRole('button', { name: '词表', exact: true }).click()
+  const list = page.getByRole('dialog')
+  await expect(list.getByRole('listitem')).toHaveCount(3)
+  await expect(list.getByText('cancel', { exact: true })).toBeVisible()
+  await expect(list.getByText('govern', { exact: true })).toBeHidden()
+  await list
+    .getByRole('button', { name: /第 3 个/ })
+    .first()
+    .tap()
+  await expect(list.getByText('govern', { exact: true })).toBeVisible()
+  // The back button closes the list, and the menu before it does not come back.
+  await page.goBack()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect.poll(() => readPhoneWord(page)).toBe('______')
+})
+
 test('the back button closes what is open, and nothing more', async ({ page }) => {
   await openWords(page, ['cancel', 'remote', 'govern'])
   await typePhoneWord(page, 'cancel')

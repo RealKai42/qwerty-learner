@@ -80,6 +80,8 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
 }
 
 type ListProps = WordListProps & {
+  /** Without the room for two columns, the meanings are always under the words. */
+  isNarrow?: boolean
   /** What has the focus when the list opens. */
   focusRef: RefObject<HTMLElement>
 }
@@ -89,7 +91,7 @@ const MAX_WORD_WIDTH = 204
 const MIN_WORD_WIDTH = 124
 
 /** Only the open list follows the practice. It is a new one each time, so nothing stays covered from the last time. */
-function List({ skippedCount, emptyText, focusRef }: ListProps) {
+export function List({ skippedCount, emptyText, focusRef, isNarrow = false }: ListProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state } = useContext(TypingContext)!
@@ -155,9 +157,11 @@ function List({ skippedCount, emptyText, focusRef }: ListProps) {
 
   const writtenWords = words.map((word) => (word.notation ? getWrittenWord(word, language).replace(/\(.+?\)/g, '') : word.name))
   // A phrase goes on in the next line.
-  const isStacked = getWidth(writtenWords.flatMap((word) => word.split(/[ -]/))) > MAX_WORD_WIDTH
+  const isStacked = isNarrow || getWidth(writtenWords.flatMap((word) => word.split(/[ -]/))) > MAX_WORD_WIDTH
   const wordWidth = Math.min(Math.max(getWidth(writtenWords), MIN_WORD_WIDTH), MAX_WORD_WIDTH)
-  const gridTemplateColumns = isStacked ? '1.75rem minmax(0, 1fr) 4rem' : `1.75rem ${wordWidth / 16}rem minmax(0, 1fr) 4rem`
+  const gridTemplateColumns = isStacked
+    ? `1.75rem minmax(0, 1fr) ${isNarrow ? '5.5rem' : '4rem'}`
+    : `1.75rem ${wordWidth / 16}rem minmax(0, 1fr) 4rem`
 
   if (isEmpty) {
     return (

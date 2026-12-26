@@ -144,6 +144,7 @@ export class WordTyping {
     if (letter === due) return this.accept(now)
     if (this.unseen) {
       // The hand still types on, and some of it can look like the beginning of the word. Or the user has started over by now.
+      // A mistake in the first letters of the new try that looks like that, such as `cac` for `cancel`, goes back without being counted.
       const count = this.countBeginning(letter)
       if (count > 0 || !this.unseen.isSeen) {
         this.unseen.right = count

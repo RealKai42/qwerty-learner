@@ -1,6 +1,7 @@
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import ChapterSheet from './ChapterSheet'
 import PhoneMenu from './PhoneMenu'
+import WordListSheet from './WordListSheet'
 import { PHONE_ICON_BUTTON } from '@/components/phone/styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { getDictionaryNameParts } from '@/i18n/dictionary'
@@ -13,6 +14,8 @@ import { useTranslation } from 'react-i18next'
 import IconChevronDown from '~icons/tabler/chevron-down'
 import IconMenu from '~icons/tabler/menu-2'
 
+type Sheet = 'chapters' | 'menu' | 'words'
+
 type PhoneHeaderProps = {
   /** Whether there is a word to type. */
   canDictate?: boolean
@@ -24,8 +27,8 @@ type PhoneHeaderProps = {
 function PhoneHeader({ canDictate = false, beforeChange }: PhoneHeaderProps) {
   const { t } = useTranslation()
   const dispatch = useContext(TypingDispatchContext)
-  const [openSheet, setOpenSheet] = useState<'chapters' | 'menu'>()
-  const open = (sheet: 'chapters' | 'menu') => {
+  const [openSheet, setOpenSheet] = useState<Sheet>()
+  const open = (sheet: Sheet) => {
     beforeChange?.()
     // The timer must not run behind it.
     dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
@@ -42,7 +45,8 @@ function PhoneHeader({ canDictate = false, beforeChange }: PhoneHeaderProps) {
         </button>
       </div>
       <ChapterSheet isOpen={openSheet === 'chapters'} onClose={() => setOpenSheet(undefined)} />
-      <PhoneMenu isOpen={openSheet === 'menu'} onClose={() => setOpenSheet(undefined)} />
+      <PhoneMenu isOpen={openSheet === 'menu'} onClose={() => setOpenSheet(undefined)} onOpenWords={() => setOpenSheet('words')} />
+      <WordListSheet isOpen={openSheet === 'words'} onClose={() => setOpenSheet(undefined)} />
     </header>
   )
 }
