@@ -432,8 +432,7 @@ test.describe('the library', () => {
     expect(notices).toContain('Content based on github.com/github/opensource.guide used under the CC-BY-4.0 license')
   })
 
-  test('every article can be opened', async ({ page }) => {
-    test.slow()
+  test('the list has every article, under the headings of the levels', async ({ page }) => {
     await open(page)
     const count = await library(page).getByRole('listitem').getByTestId('place').count()
     expect(count).toBe(readdirSync('public/article-texts').length)
@@ -441,12 +440,24 @@ test.describe('the library', () => {
     const headings = await library(page).getByRole('heading', { level: 3 }).allTextContents()
     expect(headings.map((text) => text.split(' · ')[0])).toEqual(['简单', '中等', '较难'])
     expect(headings.reduce((sum, text) => sum + Number(text.match(/\d+/)), 0)).toBe(count)
-    for (let i = 0; i < count; i++) {
-      await library(page).getByTestId('place').nth(i).click()
-      await expect(current(page)).toBeVisible()
-      await backToList(page)
-    }
   })
+
+  // In parts, because the library grows, and a busy computer needs almost a second for each article.
+  const PARTS = 6
+  for (let part = 0; part < PARTS; part += 1) {
+    test(`every article can be opened, part ${part + 1} of ${PARTS}`, async ({ page }) => {
+      test.slow()
+      await open(page)
+      const places = library(page).getByRole('listitem').getByTestId('place')
+      const count = await places.count()
+      expect(count).toBeGreaterThan(PARTS)
+      for (let i = part; i < count; i += PARTS) {
+        await places.nth(i).click()
+        await expect(current(page)).toBeVisible()
+        await backToList(page)
+      }
+    })
+  }
 
   test('what is typed stays green, also after a look at the list', async ({ page }) => {
     await open(page)
