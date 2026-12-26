@@ -212,3 +212,21 @@ test('the details of a word read it aloud with the hotkey', async ({ page }) => 
   await page.keyboard.press('Control+j')
   await expect.poll(readPlayed).toEqual([...before, 'cancel'])
 })
+
+test('a Japanese word is read as it is written, and by its romaji when the service does not have that', async ({ page }) => {
+  await page.route(
+    (url) => url.searchParams.get('audio') === 'テープ',
+    (route) => route.fulfill({ status: 500 }),
+  )
+  await openErrorBook(page, [
+    { word: 'teepu', dict: 'japanese002', wrongCount: 2 },
+    { word: 'kinyoubi', dict: 'japanese002', wrongCount: 1 },
+  ])
+  await expect(page.getByText('Friday')).toBeVisible()
+  await expect(page.getByText('tape')).toBeVisible()
+  const readPlayed = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+  await page.getByRole('button', { name: '播放 kinyoubi 的发音' }).click()
+  await expect.poll(readPlayed).toEqual(['きんようび'])
+  await page.getByRole('button', { name: '播放 teepu 的发音' }).click()
+  await expect.poll(readPlayed).toEqual(['きんようび', 'テープ', 'てえぷ'])
+})

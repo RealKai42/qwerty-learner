@@ -12,8 +12,8 @@ import IconVolume from '~icons/tabler/volume'
 type BookRowProps = {
   word: string
   notation?: string
-  /** What to read aloud, and in which language. */
-  sound: { text: string; language: LanguageType }
+  /** What to read aloud, and in which language. Romaji alone does not tell every Japanese reading. */
+  sound: { text: string; language: LanguageType; notation?: string }
   meaning: ReactNode
   /** The column before the last: the dictionary, or something else about the word. */
   note: ReactNode
@@ -27,6 +27,19 @@ type BookRowProps = {
 // Shared by all rows, so a new word stops the one still playing.
 let audio: HTMLAudioElement | undefined
 
+/** Plays the first of the sounds that the service has. */
+function playFirst([src, ...others]: string[], { volume, rate }: { volume: number; rate: number }) {
+  const current = new Audio(src)
+  audio?.pause()
+  audio = current
+  current.volume = volume
+  current.playbackRate = rate
+  current.play().catch((error) => {
+    if (audio === current && error.name === 'NotSupportedError' && others.length > 0) playFirst(others, { volume, rate })
+    else console.error('Failed to play the word:', error)
+  })
+}
+
 /** One word in the error book, the word book or the mistakes of a dictionary. The lists have the same columns in the same places. */
 export default function BookRow({ word, notation, sound, meaning, note, value, open, remove }: BookRowProps) {
   const { t } = useTranslation()
@@ -37,13 +50,10 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
     // The setting follows the dictionary in practice, which can be another language.
     const { pronunciation, defaultPronIndex } = LANG_PRON_MAP[sound.language]
     const pron = pronunciation.some((item) => item.pron === type) ? type : pronunciation[defaultPronIndex].pron
-    const src = generateWordSoundSrc(sound.text, pron, notation)
-    if (!src) return
-    audio?.pause()
-    audio = new Audio(src)
-    audio.volume = volume
-    audio.playbackRate = rate
-    audio.play().catch((error) => console.error('Failed to play the word:', error))
+    // Youdao has らけっと but not ラケット.
+    const sources = [generateWordSoundSrc(sound.text, pron, sound.notation), generateWordSoundSrc(sound.text, pron)]
+    const found = Array.from(new Set(sources)).filter(Boolean)
+    if (found.length > 0) playFirst(found, { volume, rate })
   }
 
   const name = (
