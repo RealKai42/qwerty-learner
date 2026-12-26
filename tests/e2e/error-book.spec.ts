@@ -202,3 +202,13 @@ test('goes back to the chapter from before a review, also after the word book', 
   await expect(page.getByRole('link', { name: 'CET-6' })).toBeVisible()
   await expect(page.getByRole('button', { name: '第 5 章' })).toBeVisible()
 })
+
+test('the details of a word read it aloud with the hotkey', async ({ page }) => {
+  await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
+  await page.getByRole('listitem').first().getByText('cancel').click()
+  await expect(page.getByRole('dialog').getByRole('button', { name: '播放发音' })).toBeVisible()
+  const readPlayed = () => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+  const before = await readPlayed()
+  await page.keyboard.press('Control+j')
+  await expect.poll(readPlayed).toEqual([...before, 'cancel'])
+})
