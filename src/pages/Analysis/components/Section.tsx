@@ -53,7 +53,7 @@ export type Total = { name: string; value: string; unit?: string }
 /** A few large numbers. */
 export function Totals({ totals }: { totals: Total[] }) {
   return (
-    <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-3 phone:justify-between phone:gap-x-6">
+    <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-3">
       {totals.map(({ name, value, unit }) => (
         <div key={name} className="flex flex-col-reverse">
           <dt className="text-sm text-gray-500 dark:text-gray-400">{name}</dt>
@@ -82,7 +82,7 @@ export function Switch<T extends string | number>({ label, value, options, onCha
           type="button"
           aria-pressed={option.value === value}
           onClick={() => onChange(option.value)}
-          className="h-7 whitespace-nowrap rounded-md px-3 text-sm text-gray-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-gray-900 aria-pressed:shadow-sm phone:h-11 phone:px-4 phone:text-[15px] dark:text-gray-300 dark:aria-pressed:bg-gray-700 dark:aria-pressed:text-gray-100"
+          className="h-7 whitespace-nowrap rounded-md px-3 text-sm text-gray-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-gray-900 aria-pressed:shadow-sm dark:text-gray-300 dark:aria-pressed:bg-gray-700 dark:aria-pressed:text-gray-100"
         >
           {option.name}
         </button>

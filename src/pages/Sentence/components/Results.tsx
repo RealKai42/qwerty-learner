@@ -1,9 +1,11 @@
 import type { Session } from '../session'
-import { useSessionResults } from '../useSessionResults'
+import { getItems, getTroubleWords } from '../session'
+import { getTotals } from '../totals'
 import ShareResultButton from '@/components/ShareCard/ShareResultButton'
 import { GHOST_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
+import { useMemo } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 
@@ -30,9 +32,25 @@ type ResultsProps = {
 export default function Results(props: ResultsProps) {
   const { session, title, dictionaryName, dueTomorrow, hasMore, isBackToEarlier, onNext, onRestart, onRetry } = props
   const { t } = useTranslation()
-  const results = useSessionResults(session, dictionaryName)
-  const { missed, shareSource } = results
-  const troubleWords = results.troubleWords.slice(0, MAX_TROUBLE_WORDS)
+  const { count, cleanCount, wpm, accuracy, seconds } = getTotals(session)
+  const troubleWords = useMemo(() => getTroubleWords(session).slice(0, MAX_TROUBLE_WORDS), [session])
+  const missed = useMemo(() => {
+    const items = getItems(session).filter(({ key }) => session.results[key]?.mistakes.length)
+    return Array.from(new Map(items.map(({ word, dict }) => [word, { word, dict }])).values())
+  }, [session])
+
+  const shareSource = useMemo(
+    () => ({
+      name: dictionaryName,
+      part: t('share.card.sentences', { total: count }),
+      wpm,
+      accuracy,
+      seconds,
+      // The words that the typed sentences are for.
+      words: Array.from(new Set(getItems(session).flatMap(({ key, word }) => (session.results[key] ? word : [])))),
+    }),
+    [session, dictionaryName, count, wpm, accuracy, seconds, t],
+  )
 
   useHotkeys(
     'enter',
@@ -47,14 +65,23 @@ export default function Results(props: ResultsProps) {
     [onNext],
   )
 
+  const facts = [
+    { value: `${count}`, name: t('sentence.result.sentences') },
+    { value: `${cleanCount}`, name: t('sentence.result.clean') },
+    { value: `${wpm}`, name: 'WPM' },
+    { value: `${accuracy}%`, name: t('result.accuracy') },
+  ]
+  const heading =
+    count === 0 ? 'skipped' : session.isRetry ? 'retryTitle' : cleanCount === count ? ('perfect' as const) : ('title' as const)
+
   return (
     <div className="scroll-fade flex w-full flex-1 overflow-y-auto px-16">
       <section aria-label={t('result.label')} className="m-auto w-full max-w-2xl py-6">
-        <h2 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{results.title}</h2>
+        <h2 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{t(`sentence.result.${heading}`)}</h2>
         <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{title}</p>
-        {results.facts.length > 0 && (
+        {count > 0 && (
           <dl className="mt-6 flex gap-9">
-            {results.facts.map(({ value, name }) => (
+            {facts.map(({ value, name }) => (
               <div key={name} className="flex flex-col-reverse">
                 <dt className="text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
                 <dd className="text-[26px] font-semibold tabular-nums leading-9 text-gray-900 dark:text-gray-100">{value}</dd>
@@ -105,7 +132,7 @@ export default function Results(props: ResultsProps) {
               {t('sentence.result.restart')}
             </button>
           )}
-          {shareSource && <ShareResultButton source={shareSource} className={`${GHOST_BUTTON} ${LARGE}`} />}
+          {wpm > 0 && <ShareResultButton source={shareSource} className={`${GHOST_BUTTON} ${LARGE}`} />}
         </div>
         <BackupReminder className="mt-7" />
       </section>

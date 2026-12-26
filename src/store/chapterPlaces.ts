@@ -59,9 +59,6 @@ export async function checkChapterPlaces(getFinishedAt: (chapters: Chapter[]) =>
   }
 }
 
-/** Whether there is a place in the chapter that has to be checked before it is used. */
-export const hasUncheckedPlace = (chapter: Chapter) => !isChecked && toKey(chapter) in readPlaces()
-
 /** The place in an unfinished chapter that the user has left. */
 export function readChapterPlace(chapter: Chapter): ChapterProgress | undefined {
   if (!isChecked) return undefined

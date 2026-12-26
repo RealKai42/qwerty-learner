@@ -1,4 +1,3 @@
-import { DICTATION_TYPES } from '../../hiddenLetters'
 import DictationSoundSwitch from '../DictationSoundSwitch'
 import ToolPopover from '../ToolPopover'
 import Tooltip from '@/components/Tooltip'
@@ -14,6 +13,8 @@ import IconCheck from '~icons/tabler/check'
 import IconChevronDown from '~icons/tabler/chevron-down'
 import IconEye from '~icons/tabler/eye'
 import IconEyeOff from '~icons/tabler/eye-off'
+
+const DICTATION_TYPES: WordDictationType[] = ['hideAll', 'hideVowel', 'hideConsonant', 'randomHide']
 
 /** One click turns the dictation on or off, like the button for the meaning beside it. What to hide is a choice for later. */
 export default function WordDictationSwitcher() {

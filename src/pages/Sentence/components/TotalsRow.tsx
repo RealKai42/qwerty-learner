@@ -1,4 +1,4 @@
-import type { LineTyper } from '../SentenceTyper'
+import type { SentenceTyper } from '../SentenceTyper'
 import type { LineScore } from '../totals'
 import { getTotals } from '../totals'
 import InfoBox from '@/pages/Typing/components/Speed/InfoBox'
@@ -8,7 +8,7 @@ import { useTranslation } from 'react-i18next'
 
 type TotalsRowProps = {
   results: Record<string, LineScore | undefined>
-  typer: LineTyper
+  typer: SentenceTyper
   /** The key in `results` of a sentence of the typer. */
   getKey: (line: number) => string
 }

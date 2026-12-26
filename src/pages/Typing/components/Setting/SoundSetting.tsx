@@ -1,9 +1,7 @@
 import DictationSoundSwitch from '../DictationSoundSwitch'
-import AccentRow from '../PronunciationSwitcher/AccentRow'
 import SettingScroll from './SettingScroll'
 import SelectBox from '@/components/ui/select-box'
 import { SettingGroup, SettingRow, SettingSlider, SettingSwitch } from '@/components/ui/setting-row'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { keySoundResources } from '@/resources/soundResource'
 import { hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
 import { playKeySoundResource } from '@/utils/sounds/keySounds'
@@ -17,17 +15,13 @@ const formatPercent = (value: number) => `${Math.round(value)}%`
 
 export default function SoundSetting() {
   const { t } = useTranslation()
-  const isPhone = useIsPhone()
   const [pronunciationConfig, setPronunciationConfig] = useAtom(pronunciationConfigAtom)
   const [keySoundsConfig, setKeySoundsConfig] = useAtom(keySoundsConfigAtom)
   const [hintSoundsConfig, setHintSoundsConfig] = useAtom(hintSoundsConfigAtom)
 
   const onChangeKeySound = (key: string) => {
     const resource = keySoundResources.find((item) => item.key === key)
-    if (!resource) return
-    setKeySoundsConfig((old) => ({ ...old, resource }))
-    // Without a pointer, the ear beside each of them never shows.
-    if (isPhone) playKeySoundResource(resource)
+    if (resource) setKeySoundsConfig((old) => ({ ...old, resource }))
   }
 
   return (
@@ -38,7 +32,6 @@ export default function SoundSetting() {
           checked={pronunciationConfig.isOpen}
           onChange={(isOpen) => setPronunciationConfig((old) => ({ ...old, isOpen }))}
         />
-        {pronunciationConfig.isOpen && isPhone && <AccentRow />}
         {pronunciationConfig.isOpen && <DictationSoundSwitch />}
         <SettingSlider
           label={t('settings.sound.volume')}
@@ -61,7 +54,7 @@ export default function SoundSetting() {
         />
       </SettingGroup>
 
-      {window.speechSynthesis && !isPhone && (
+      {window.speechSynthesis && (
         <SettingGroup title={t('settings.sound.translation')}>
           <SettingSwitch
             label={t('pronunciation.toggleTranslation')}
@@ -110,7 +103,7 @@ export default function SoundSetting() {
                   const resource = keySoundResources.find((item) => item.key === key)
                   if (resource) playKeySoundResource(resource)
                 }}
-                className="invisible text-gray-500 hover:text-indigo-600 group-hover:visible phone:visible phone:h-6 phone:w-6 dark:text-gray-300 dark:hover:text-indigo-300"
+                className="invisible text-gray-500 hover:text-indigo-600 group-hover:visible dark:text-gray-300 dark:hover:text-indigo-300"
               />
             )}
           />

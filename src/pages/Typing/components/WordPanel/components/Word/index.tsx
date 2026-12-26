@@ -1,4 +1,3 @@
-import { chooseRandomLetters, isLetterHidden } from '../../../../hiddenLetters'
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import Phonetic from '../Phonetic'
@@ -71,6 +70,8 @@ function splitAtSpaces(text: string): { text: string; start: number }[] {
   }
   return parts
 }
+
+const vowelLetters = ['A', 'E', 'I', 'O', 'U']
 
 function getHeadword(word: Word, isKunreiShiki: boolean): string {
   try {
@@ -268,7 +269,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     newWordState.displayWord = headword
     newWordState.letterStates = new Array(headword.length).fill('normal')
     newWordState.startTime = getUtcStringForMixpanel()
-    newWordState.randomLetterVisible = chooseRandomLetters(headword)
+    newWordState.randomLetterVisible = headword.split('').map(() => Math.random() > 0.4)
     setWordState(newWordState)
   }, [word, setWordState, currentLanguage, isKunreiShikiEnabled])
 
@@ -495,8 +496,21 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     (index: number) => {
       if (wordState.letterStates[index] === 'correct' || (isShowAnswerOnHover && isHoveringWord)) return true
 
-      if (!wordDictationConfig.isOpen) return true
-      return !isLetterHidden(wordDictationConfig.type, wordState.displayWord[index], wordState.randomLetterVisible[index])
+      if (wordDictationConfig.isOpen) {
+        if (wordDictationConfig.type === 'hideAll') return false
+
+        const letter = withoutAccent(wordState.displayWord[index]).toUpperCase()
+        if (wordDictationConfig.type === 'hideVowel') {
+          return !vowelLetters.includes(letter)
+        }
+        if (wordDictationConfig.type === 'hideConsonant') {
+          return vowelLetters.includes(letter)
+        }
+        if (wordDictationConfig.type === 'randomHide') {
+          return wordState.randomLetterVisible[index]
+        }
+      }
+      return true
     },
     [
       isHoveringWord,

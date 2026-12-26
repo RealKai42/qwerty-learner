@@ -2,7 +2,6 @@ import { YEAR_COLORS, getPosterGround, getYearCells } from '../share/posters'
 import type { Stats } from '../stats/collect'
 import { getDayLevel } from '../stats/levels'
 import { useNextPageState } from '@/hooks/useBackToPractice'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { YearReviewPage } from '@/pages'
 import { MIN_REVIEW_DAYS, REVIEW_PATH, REVIEW_YEAR, YEAR_END, YEAR_START, isReviewTime } from '@/utils/yearReview'
 import { useMemo, useState } from 'react'
@@ -15,8 +14,7 @@ export default function YearReviewBand({ days }: Pick<Stats, 'days'>) {
   const [isTime] = useState(() => isReviewTime(new Date()))
   const nextPageState = useNextPageState()
   const ofYear = useMemo(() => Array.from(days.keys()).filter((day) => day >= YEAR_START && day <= YEAR_END), [days])
-  const isPhone = useIsPhone()
-  if (isPhone || !isTime || ofYear.length < MIN_REVIEW_DAYS) return null
+  if (!isTime || ofYear.length < MIN_REVIEW_DAYS) return null
 
   return (
     <div className="pb-7 pt-6">

@@ -6,7 +6,6 @@ import sansUrl from './fonts/keepsake-sans.woff2'
 import serifUrl from './fonts/keepsake-serif.woff2'
 import { pathCard } from './path.js'
 import { townCard } from './town.js'
-import { toDataUrl } from '@/utils/toDataUrl'
 import dayjs from 'dayjs'
 
 const FONTS: Record<string, { url: string; weight: string }> = {
@@ -73,4 +72,13 @@ export async function toPng(picture: string): Promise<Blob> {
   } finally {
     URL.revokeObjectURL(url)
   }
+}
+
+export function toDataUrl(blob: Blob): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result as string)
+    reader.onerror = reject
+    reader.readAsDataURL(blob)
+  })
 }

@@ -92,7 +92,7 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
         <p className="hidden sm:block">{t('gallery.search.keys')}</p>
       </div>
       {/* The arrow keys move between the cards, which are buttons themselves. */}
-      <div ref={ref} onKeyDown={onKeyDown} className="mt-3 grid grid-cols-2 gap-3 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3">
+      <div ref={ref} onKeyDown={onKeyDown} className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-3">
         {results.map((dictionary, position) => (
           <DictionaryCard
             key={dictionary.id}

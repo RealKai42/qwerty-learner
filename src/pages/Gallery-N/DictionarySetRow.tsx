@@ -1,5 +1,4 @@
 import type { DictPractice } from './hooks/useDictPractices'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName, getShelfText } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { DictionarySet } from '@/resources/dictionaryShelves'
@@ -15,16 +14,10 @@ type DictionarySetRowProps = {
   onOpen: (dictId: string) => void
 }
 
-/** How wide a button has to be for a name, in pixels. A Chinese character is twice as wide as a letter. */
-const getWidth = (name: string) =>
-  Array.from(name).reduce((sum, char) => sum + (char > '\u2e7f' ? 14.5 : /[A-Z&mw]/.test(char) ? 11 : 8), 12)
-const CHECK_WIDTH = 18
-
 /** The volumes of a set. They take one stop of the Tab key, and the arrow keys move between them. */
 export default function DictionarySetRow({ set, practices, currentDictId, onOpen }: DictionarySetRowProps) {
   const { t } = useTranslation()
   const headingId = useId()
-  const isPhone = useIsPhone()
   const [focusedIndex, setFocusedIndex] = useState(() =>
     Math.max(
       set.volumes.findIndex(([id]) => id === currentDictId),
@@ -44,9 +37,6 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
     buttons[buttons.indexOf(event.target as HTMLElement) + step]?.focus()
   }
 
-  const hasFinished = set.volumes.some(([id]) => practices.get(id)?.isFinished)
-  const minWidth = Math.max(60, ...set.volumes.map(([, name]) => getWidth(getShelfText(name)))) + (hasFinished ? CHECK_WIDTH : 0)
-
   return (
     <div className="grid gap-x-4 gap-y-2.5 border-t border-gray-200 py-4 first:border-t-0 dark:border-gray-700 lg:grid-cols-[10.5rem_minmax(0,1fr)]">
       <div id={headingId} className="flex items-baseline gap-2 lg:block lg:pt-2">
@@ -57,8 +47,6 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
         role="group"
         aria-labelledby={headingId}
         onKeyDown={onKeyDown}
-        // On a phone, there is no pointer that shows the rest of a name.
-        style={isPhone ? { gridTemplateColumns: `repeat(auto-fill, minmax(${minWidth}px, 1fr))` } : undefined}
         className="grid grid-cols-5 gap-2 sm:grid-cols-6 md:grid-cols-7 lg:grid-cols-8 [&:lang(en)]:grid-cols-4 lg:[&:lang(en)]:grid-cols-6"
       >
         {set.volumes.map(([id, name], index) => {
@@ -81,7 +69,7 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
               tabIndex={index === focusedIndex ? 0 : -1}
               onFocus={() => setFocusedIndex(index)}
               onClick={() => onOpen(id)}
-              className={`relative flex h-[2.375rem] items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 dark:hover:bg-gray-800 ${
+              className={`relative flex h-[2.375rem] items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
                 isCurrent
                   ? 'border-indigo-300 font-medium text-indigo-700 dark:border-indigo-500/60 dark:text-indigo-200'
                   : 'border-gray-200 text-gray-800 dark:border-gray-700 dark:text-gray-200'

@@ -7,7 +7,7 @@ import type { WordSchedule } from '@/utils/review/schedule'
 /** A trend needs this many weeks with practice. */
 const MIN_WEEKS = 4
 /** One quick word would make the fastest week. A chapter has 20 words. */
-export const MIN_WEEK_WORDS = 20
+const MIN_WEEK_WORDS = 20
 /** Rarer than this, a letter says little about the typing. */
 const MIN_LETTERS = 30
 const MIN_MISTAKES = 3

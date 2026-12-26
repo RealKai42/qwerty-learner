@@ -1,13 +1,15 @@
 import { formatDay, formatPercent } from '../format'
 import { getMonthNames } from '../monthNames'
-import type { Device, TextStats } from '../stats/collectTexts'
-import { MIN_WEEK_KEYS, getTextAccuracy, getTextSpeed } from '../stats/collectTexts'
+import type { TextStats } from '../stats/collectTexts'
+import { getTextAccuracy, getTextSpeed } from '../stats/collectTexts'
 import LineChart from './LineChart'
 import { Columns, Figure } from './Section'
 import { useTranslation } from 'react-i18next'
 
 /** A trend needs this many weeks with practice. */
 const MIN_WEEKS = 4
+/** A few sentences would make the fastest week. This is about ten sentences. */
+const MIN_WEEK_KEYS = 500
 
 export function getTextWeeks({ weeks }: TextStats) {
   const sorted = Array.from(weeks, ([day, week]) => ({ day, ...week }))
@@ -16,15 +18,8 @@ export function getTextWeeks({ weeks }: TextStats) {
   return sorted.length >= MIN_WEEKS ? sorted : undefined
 }
 
-type TextSpeedProps = {
-  weeks: NonNullable<ReturnType<typeof getTextWeeks>>
-  /** Where they were typed, when the user types in both places. */
-  from?: Device
-  today: number
-}
-
 /** The speed and the accuracy in sentences and articles, which count in another way than the words. */
-export default function TextSpeed({ weeks, from, today }: TextSpeedProps) {
+export default function TextSpeed({ weeks, today }: { weeks: NonNullable<ReturnType<typeof getTextWeeks>>; today: number }) {
   const { t } = useTranslation()
   const speeds = weeks.map(getTextSpeed)
   const accuracies = weeks.map(getTextAccuracy)
@@ -33,10 +28,7 @@ export default function TextSpeed({ weeks, from, today }: TextSpeedProps) {
 
   return (
     <Columns>
-      <Figure
-        title={t('analysis.textSpeed.title')}
-        note={`${t('analysis.textSpeed.note')}${from ? t(from === 'phone' ? 'analysis.speed.onPhone' : 'analysis.speed.onComputer') : ''}`}
-      >
+      <Figure title={t('analysis.textSpeed.title')} note={t('analysis.textSpeed.note')}>
         <LineChart
           label={t('analysis.textSpeed.title')}
           range={[0, Math.ceil(Math.max(...speeds) / 10) * 10]}

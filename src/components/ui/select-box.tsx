@@ -1,12 +1,9 @@
-import OptionSheet from '@/components/phone/OptionSheet'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { classNames } from '@/utils'
 import { Listbox, Transition } from '@headlessui/react'
 import type { ReactNode } from 'react'
-import { Fragment, useState } from 'react'
+import { Fragment } from 'react'
 import IconCheck from '~icons/tabler/check'
 import IconChevronDown from '~icons/tabler/chevron-down'
-import IconChevronRight from '~icons/tabler/chevron-right'
 
 type SelectBoxProps<T extends string> = {
   label: string
@@ -18,39 +15,14 @@ type SelectBoxProps<T extends string> = {
   renderAction?: (value: T) => ReactNode
 }
 
-export default function SelectBox<T extends string>(props: SelectBoxProps<T>) {
-  return useIsPhone() ? <PhoneSelect {...props} /> : <ComputerSelect {...props} />
-}
-
-/** The choice at the end of its row, which opens the others. The whole row is the button. */
-function PhoneSelect<T extends string>({ label, value, options, onChange, renderAction }: SelectBoxProps<T>) {
-  const [isOpen, setIsOpen] = useState(false)
-  const name = options.find((option) => option.value === value)?.name
-  return (
-    <>
-      <button
-        type="button"
-        aria-label={`${label} ${name}`}
-        className="-my-2 -mr-1.5 flex min-h-[2.75rem] min-w-0 shrink-0 items-center gap-0.5 text-[17px] text-gray-500 before:absolute before:inset-0 dark:text-gray-400"
-        onClick={() => setIsOpen(true)}
-      >
-        {name}
-        <IconChevronRight className="h-5 w-5 text-gray-400" />
-      </button>
-      <OptionSheet
-        isOpen={isOpen}
-        onClose={() => setIsOpen(false)}
-        title={label}
-        value={value}
-        options={options}
-        onChange={onChange}
-        renderAction={renderAction}
-      />
-    </>
-  )
-}
-
-function ComputerSelect<T extends string>({ label, value, options, onChange, className = 'w-32', renderAction }: SelectBoxProps<T>) {
+export default function SelectBox<T extends string>({
+  label,
+  value,
+  options,
+  onChange,
+  className = 'w-32',
+  renderAction,
+}: SelectBoxProps<T>) {
   return (
     <Listbox value={value} onChange={onChange}>
       <div className={classNames('relative shrink-0', className)}>

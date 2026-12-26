@@ -3,7 +3,7 @@ import type { Session, SessionPart } from './session'
 import type { Sentence, SentenceBook } from './useSentences'
 import { loadSentences } from './useSentences'
 import { idDictionaryMap } from '@/resources/dictionary'
-import { typedPlaceAtom } from '@/store/leaveFinishedAtom'
+import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import type { SentenceHint } from '@/store/sentenceAtom'
 import { readSentences } from '@/utils/db/sentences'
 import { recordFinishedText } from '@/utils/mixpanel'
@@ -101,7 +101,7 @@ type SessionOptions = {
 }
 
 export function useSession({ dictId, book, hint, chosenChapter }: SessionOptions) {
-  const wordPlace = useAtomValue(typedPlaceAtom)
+  const wordPlace = useAtomValue(currentPlaceAtom)
   const wordChapter = wordPlace?.dictId === dictId ? wordPlace.chapter : undefined
   const [state, setState] = useState<{ dictId: string; group: number; history: SentenceHistory; prepared: PreparedSession }>()
 

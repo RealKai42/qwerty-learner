@@ -1,5 +1,4 @@
 import styles from './index.module.css'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { type PointerEvent, type ReactNode, type WheelEvent, useCallback, useEffect, useRef, useState } from 'react'
 
 type ScrollState = {
@@ -18,13 +17,7 @@ const hiddenScroll: ScrollState = {
 
 const TRACK_INSET = 16
 
-/** One part of the settings. On a phone, all of them are on one page, which scrolls. */
 export default function SettingScroll({ children }: { children: ReactNode }) {
-  const isPhone = useIsPhone()
-  return isPhone ? <div className="flex flex-col gap-7">{children}</div> : <ScrollArea>{children}</ScrollArea>
-}
-
-function ScrollArea({ children }: { children: ReactNode }) {
   const scrollerRef = useRef<HTMLDivElement>(null)
   const dragOrigin = useRef({ y: 0, scrollTop: 0 })
   const [scrollState, setScrollState] = useState<ScrollState>(hiddenScroll)

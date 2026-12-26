@@ -1,6 +1,5 @@
 import type { BackupMerge } from './useBackupMerge'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { isEarlierName } from '@/utils/backup-folder/files'
 import type { MergePreview } from '@/utils/db/data-export'
 import * as Progress from '@radix-ui/react-progress'
@@ -23,7 +22,6 @@ const countFiles = (backups: { fileName: string }[]) => backups.filter(({ fileNa
 
 export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, onUndo }: Props) {
   const { t, i18n } = useTranslation()
-  const isPhone = useIsPhone()
   const { pending, setPending, progress, lastMerge } = merge
   const newest = pending && Math.max(...pending.backups.map(({ exportedAt }) => exportedAt ?? 0))
   const ownDicts = pending?.preview.customDicts
@@ -58,14 +56,14 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
             {t('settings.data.deletedComeBack')}
           </p>
           {pending.backups.some(({ state }) => state) && (
-            <label className="mt-3 flex w-fit cursor-pointer items-center gap-2 text-sm text-gray-700 phone:min-h-[2.75rem] phone:text-[15px] dark:text-gray-200">
+            <label className="mt-3 flex w-fit cursor-pointer items-center gap-2 text-sm text-gray-700 dark:text-gray-200">
               <input
                 type="checkbox"
                 className="h-4 w-4 accent-indigo-600"
                 checked={pending.isTakingState}
                 onChange={(event) => setPending({ ...pending, isTakingState: event.target.checked })}
               />
-              {t(isPhone && pending.isTakingPlace ? 'phone.takeSettings' : 'settings.data.takeState')}
+              {t('settings.data.takeState')}
             </label>
           )}
           <div className="mt-4 flex gap-2">

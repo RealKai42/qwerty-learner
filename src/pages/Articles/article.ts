@@ -63,7 +63,7 @@ export function toArticleName(lines: { text: string }[]): string {
 export const getHeading = ({ library, text, lines }: Article) =>
   library ? library.title : text && text.name !== toArticleName(lines) ? text.name : undefined
 
-export type LineScoreInMode = Pick<IArticleRecord, 'mode' | 'correctCount' | 'wrongCount' | 'time' | 'mistakes' | 'isPhone'>
+export type LineScoreInMode = Pick<IArticleRecord, 'mode' | 'correctCount' | 'wrongCount' | 'time' | 'mistakes'>
 
 /** The typed sentences of a round, by the ids of the sentences. */
 export type Results = ReadonlyMap<number, LineScoreInMode>
@@ -134,7 +134,7 @@ export type Outcome = {
   mode: SentenceMode
   /** 'open' when more than half of it was left out, which does not count as finished. */
   kind: 'finished' | 'open' | 'exercise'
-  /** The last time in the same way and in the same place, a computer or a phone. */
+  /** The last time in the same way. */
   before?: ArticleScore
 }
 

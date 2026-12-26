@@ -7,7 +7,6 @@ import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import PracticeListButtons from '@/components/PracticeListButtons'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsOpenRef } from '@/hooks/useIsOpenRef'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useListPractice } from '@/hooks/useListPractice'
 import { hotkeyConfigAtom } from '@/store'
@@ -20,7 +19,6 @@ import { useTranslation } from 'react-i18next'
 
 export default function WordBookPage() {
   const { t } = useTranslation()
-  const isPhone = useIsPhone()
   const allEntries = useWordBook()
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleWordBook
   const { start, previous, goBack } = useListPractice()
@@ -44,9 +42,17 @@ export default function WordBookPage() {
     <PageFrame
       title={t('wordBook.title')}
       meta={entries.length > 0 ? t('wordBook.count', { count: entries.length }) : undefined}
-      actions={previous && <BackToDictionaryButton name={previous.name} onClick={goBack} />}
-      sideAction={entries.length > 0 && <ExportButton entries={entries} />}
-      mainAction={entries.length > 0 && <PracticeListButtons listId={WORD_BOOK_ID} isPreparing={isPreparing} onStart={startPractice} />}
+      actions={
+        <>
+          {previous && <BackToDictionaryButton name={previous.name} onClick={goBack} />}
+          {entries.length > 0 && (
+            <>
+              <ExportButton entries={entries} />
+              <PracticeListButtons listId={WORD_BOOK_ID} isPreparing={isPreparing} onStart={startPractice} />
+            </>
+          )}
+        </>
+      }
       onClose={close}
     >
       <LanguageTabs languages={languages} value={language} onChange={setSelectedLanguage} />
@@ -55,13 +61,7 @@ export default function WordBookPage() {
       {allEntries?.length === 0 && (
         <EmptyMessage
           title={t('wordBook.empty')}
-          detail={
-            isPhone
-              ? t('wordBook.emptyDetailOnPhone')
-              : hotkey
-              ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) })
-              : t('wordBook.emptyDetail')
-          }
+          detail={hotkey ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) }) : t('wordBook.emptyDetail')}
           onPractice={close}
           art="words"
         />

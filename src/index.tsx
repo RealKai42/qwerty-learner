@@ -1,8 +1,6 @@
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
 import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
-import { renderPhoneRoutes } from './components/phone/PhoneRoutes'
-import { useIsPhone } from './hooks/useIsPhone'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
@@ -24,18 +22,15 @@ import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
-import { areResultsOpen } from './utils/openResults'
 import { loadPolyfills } from './utils/polyfills'
 import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
-import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/store'
-import { hasUncheckedPlace } from '@/store/chapterPlaces'
-import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
+import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
-import { getDefaultStore, useAtomValue } from 'jotai'
+import { useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import process from 'process'
 import React, { Suspense, useLayoutEffect } from 'react'
@@ -57,9 +52,6 @@ function Root() {
   // In the same frame as the switch that changes it.
   useLayoutEffect(() => applyTheme(darkMode), [darkMode])
 
-  const isPhone = useIsPhone()
-  // For the styles of a phone, before the first paint.
-  useLayoutEffect(() => void document.documentElement.classList.toggle('phone', isPhone), [isPhone])
   const isPhoneWidth = useIsPhoneWidth()
   const aboutPage = i18n.language === 'en' ? <EnglishAboutPage /> : <AboutPage />
 
@@ -69,9 +61,7 @@ function Root() {
         <PageErrorBoundary>
           <Suspense fallback={<Loading />}>
             <Routes>
-              {isPhone ? (
-                renderPhoneRoutes(aboutPage)
-              ) : isPhoneWidth ? (
+              {isPhoneWidth ? (
                 <Route path="/*" element={<Navigate to="/mobile" replace />} />
               ) : (
                 <>
@@ -114,7 +104,7 @@ function Root() {
                 </>
               )}
               <Route path="/about" element={aboutPage} />
-              {/* Where narrow windows land. Unlike /about, it makes room for the practice once the window is wide enough. */}
+              {/* Where phones land. Unlike /about, it makes room for the practice once the window is wide enough. */}
               <Route path="/mobile" element={isPhoneWidth ? aboutPage : <Navigate to="/" replace />} />
             </Routes>
           </Suspense>
@@ -130,18 +120,8 @@ function Root() {
 
 const container = document.getElementById('root')
 
-/** The results of a chapter are gone with the page that showed them. This one opens where the user goes on. */
-async function leaveFinishedChapter() {
-  const store = getDefaultStore()
-  if (store.get(isAtFinishedAtom) && !(await areResultsOpen())) store.set(leaveFinishedAtom)
-}
-
-loadPolyfills().then(async () => {
-  await leaveFinishedChapter().catch((error) => console.error('接着下一章时出错：', error))
-  const checked = dropFinishedChapterPlaces()
-  // The practice would begin at the first word, and typing it would replace the place.
-  const store = getDefaultStore()
-  if (hasUncheckedPlace({ dictId: store.get(currentDictIdAtom), chapter: store.get(currentChapterAtom) })) await checked
+loadPolyfills().then(() => {
+  dropFinishedChapterPlaces()
   container && createRoot(container).render(<Root />)
 })
 

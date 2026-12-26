@@ -104,10 +104,10 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
           onShow={() => onShowWord(word)}
         >
           <div className={isStacked ? 'flex items-baseline gap-2.5' : ''}>
-            <p className="break-words font-mono text-[17px] leading-6 text-gray-900 phone:max-w-full phone:shrink-0 dark:text-gray-50">
+            <p className="break-words font-mono text-[17px] leading-6 text-gray-900 dark:text-gray-50">
               {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : typedWord}
             </p>
-            {reading && <p className="break-words text-[13px] leading-5 text-gray-500 phone:truncate dark:text-gray-400">{reading}</p>}
+            {reading && <p className="break-words text-[13px] leading-5 text-gray-500 dark:text-gray-400">{reading}</p>}
           </div>
         </Cell>
         <div className="min-w-0">

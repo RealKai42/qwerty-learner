@@ -30,7 +30,6 @@ export const initialState: TypingState = {
   isSavingRecord: false,
   isWordOnShow: false,
   isMissingStats: false,
-  isPhone: false,
 }
 
 let lastPracticeId = 0
@@ -86,9 +85,8 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SET_IS_SKIP; payload: boolean }
   | { type: TypingStateActionType.SET_IS_TYPING; payload: boolean; key?: string }
   | { type: TypingStateActionType.TOGGLE_IS_TYPING }
-  | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes; wrongLetter?: number }; isPhone?: boolean }
-  /** The phone reports the letters of a word at once, with their `count`. */
-  | { type: TypingStateActionType.REPORT_CORRECT_WORD; count?: number; isPhone?: boolean }
+  | { type: TypingStateActionType.REPORT_WRONG_WORD; payload: { letterMistake: LetterMistakes; wrongLetter?: number } }
+  | { type: TypingStateActionType.REPORT_CORRECT_WORD }
   | { type: TypingStateActionType.REPORT_PEEKED_WORD }
   | { type: TypingStateActionType.NEXT_WORD }
   | { type: TypingStateActionType.LOOP_CURRENT_WORD }
@@ -138,10 +136,9 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       newState.chapterData.words = words
       newState.chapterData.userInputLogs = words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       if (action.payload.stats) {
-        const { time, isPhone = false, ...counts } = action.payload.stats
+        const { time, ...counts } = action.payload.stats
         Object.assign(newState.chapterData, counts)
         newState.timerData.time = time
-        newState.isPhone = isPhone
         updateSpeedAndAccuracy(newState)
       }
       // Next Chapter starts practice before this list arrives. Keep that going,
@@ -163,12 +160,10 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       state.startKey = undefined
       break
     case TypingStateActionType.REPORT_CORRECT_WORD: {
-      const { count = 1, isPhone } = action
-      if (isPhone) state.isPhone = true
-      state.chapterData.correctCount += count
+      state.chapterData.correctCount += 1
 
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
-      wordLog.correctCount += count
+      wordLog.correctCount += 1
       break
     }
     case TypingStateActionType.REPORT_PEEKED_WORD: {
@@ -176,7 +171,6 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       break
     }
     case TypingStateActionType.REPORT_WRONG_WORD: {
-      if (action.isPhone) state.isPhone = true
       state.chapterData.wrongCount += 1
 
       const letterMistake = action.payload.letterMistake

@@ -509,9 +509,9 @@ export function townScene(data, special, { u = 86, ox = 0, oy = 0, lit = 1, beac
       const right = Math.max(X + 24, Math.min(X + 80, ox + 190))
       s += `<g fill="none" stroke="#fff" stroke-width="4"><path d="M${X} ${Y - 18}V${
         top + 30
-      }"/><circle cx="${X}" cy="${Y}" r="18"/><circle class="ring" cx="${X}" cy="${Y}" r="18"/></g><rect class="label" x="${
-        right - w
-      }" y="${top - 30}" width="${w}" height="66" rx="22" fill="#fff"/><text x="${right - w / 2}" y="${
+      }"/><circle cx="${X}" cy="${Y}" r="18"/><circle class="ring" cx="${X}" cy="${Y}" r="18"/></g><rect x="${right - w}" y="${
+        top - 30
+      }" width="${w}" height="66" rx="22" fill="#fff"/><text x="${right - w / 2}" y="${
         top + 14
       }" font-size="${size}" font-weight="500" text-anchor="middle" fill="#23255A">${spot.label}</text>`
     }

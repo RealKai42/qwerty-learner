@@ -5,7 +5,6 @@ import { getPracticedDictionaries } from '../stats/summarize'
 import { Figure } from './Section'
 import ShareButton from './ShareButton'
 import { GHOST_BUTTON } from '@/components/ui/styles'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { openChapterAtom } from '@/store/dictPlaceAtom'
@@ -22,7 +21,6 @@ const getColor = (share: number | undefined) => (share === undefined ? 'var(--le
 /** A square for every chapter of the dictionaries, the one practiced last first. */
 export default function DictionaryChapters({ stats }: { stats: Stats }) {
   const { t } = useTranslation()
-  const isPhone = useIsPhone()
   const navigate = useNavigate()
   const openChapter = useSetAtom(openChapterAtom)
   const [isShowingAll, setIsShowingAll] = useState(false)
@@ -37,7 +35,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
 
   return (
     <div className="mt-9">
-      <Figure title={t('analysis.chapters.title')} note={t(isPhone ? 'phone.chapterSquares' : 'analysis.chapters.note')}>
+      <Figure title={t('analysis.chapters.title')} note={t('analysis.chapters.note')}>
         <ul className="space-y-4">
           {dictIds.slice(0, isShowingAll ? undefined : SHOWN_COUNT).map((dictId) => {
             const dictionary = idDictionaryMap[dictId]
@@ -59,14 +57,6 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
                       share === undefined
                         ? t('analysis.chapters.unfinished')
                         : t('analysis.chapters.share', { share: formatPercent(share) })
-                    const tip = `${getChapterName(dictionary, chapter)}\n${status}`
-                    // A finger is larger than a square, so a tap only tells about the chapter. The gallery opens it.
-                    if (isPhone)
-                      return (
-                        <span key={chapter} data-tip={tip} className="p-[1.5px]">
-                          <span className="block h-[17px] w-[17px] rounded" style={{ background: getColor(share) }} />
-                        </span>
-                      )
                     return (
                       // The chapters are also in the gallery. Hundreds of stops here would only be in the way of the keyboard.
                       <button
@@ -74,7 +64,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
                         type="button"
                         tabIndex={-1}
                         aria-label={getChapterName(dictionary, chapter)}
-                        data-tip={tip}
+                        data-tip={`${getChapterName(dictionary, chapter)}\n${status}`}
                         onClick={() => open(dictId, chapter)}
                         className="group p-[1.5px]"
                       >

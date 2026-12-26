@@ -30,8 +30,6 @@ const TEXT_AREA: [number, number] = [660, 500]
 const STRIP_SCALE = 0.575
 /** The height of the picture there. */
 const STRIP_ART = 644
-/** The height of the strip. The receipt and the label need more of it. */
-const STRIP: Record<Reason | 'plain', number> = { receipt: 214, server: 116, light: 148, plain: 116 }
 
 type StoryProps = {
   title: string
@@ -48,17 +46,14 @@ type StoryProps = {
   isShort: boolean
 }
 
-type StoryArtOptions = Pick<StoryProps, 'hasName' | 'reason' | 'stats' | 'town' | 'isSpecial'> & {
-  /** The picture stands behind the words, and is not a strip above them. */
-  isWide: boolean
-}
-
-/** The town, moved so that what belongs to the reason is in view. */
-export function useStoryArt({ hasName, reason, stats, town, isSpecial, isWide }: StoryArtOptions) {
+/** What the user has done, and why the project needs donations, told in front of the town. */
+export default function Story({ title, hasName, reason, supportedDays, stats, town, isSpecial, isShort }: StoryProps) {
   const { t } = useTranslation()
   const isDark = useAtomValue(isOpenDarkModeAtom)
   const isNight = isDark || isSpecial || reason === 'light'
   const label = t('donate.reasons.light.label')
+  // The strip has no room for a label that stands higher.
+  const [isWide] = useState(() => window.matchMedia('(min-width: 850px)').matches)
   const isNewTown = stats.practiceDays < NEW_TOWN_DAYS
   const showsLighthouse = isSpecial && (hasName || reason === 'receipt')
   // One lift is enough: with both, the label would reach the words.
@@ -77,16 +72,8 @@ export function useStoryArt({ hasName, reason, stats, town, isSpecial, isWide }:
       }),
     [town, isNight, isSpecial, hasName, drop, isNewTown, isWide, reason, label],
   )
-  const strip = STRIP[reason ?? 'plain']
-  return { art, isNight, strip, top: -Math.round(Math.min(stripTop * STRIP_SCALE, STRIP_ART - strip)) }
-}
-
-/** What the user has done, and why the project needs donations, told in front of the town. */
-export default function Story({ title, hasName, reason, supportedDays, stats, town, isSpecial, isShort }: StoryProps) {
-  // The strip has no room for a label that stands higher.
-  const [isWide] = useState(() => window.matchMedia('(min-width: 850px)').matches)
-  const { art, isNight, strip, top } = useStoryArt({ hasName, reason, stats, town, isSpecial, isWide })
   const hasReceipt = reason === 'receipt'
+  const strip = hasReceipt ? 214 : reason === 'light' ? 148 : 116
   return (
     <div
       className={`${styles.reason} relative flex flex-col overflow-hidden min-[850px]:h-full`}
@@ -95,7 +82,7 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
       <div
         aria-hidden
         className={`absolute inset-x-0 top-0 h-[var(--strip)] overflow-hidden min-[850px]:h-full`}
-        style={{ '--top': `${top}px` } as CSSProperties}
+        style={{ '--top': `${-Math.round(Math.min(stripTop * STRIP_SCALE, STRIP_ART - strip))}px` } as CSSProperties}
       >
         <div
           className="absolute inset-x-0 top-[var(--top)] h-[644px] min-[850px]:top-0 min-[850px]:h-full [&>svg]:h-full [&>svg]:w-full"
@@ -113,7 +100,12 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
             <Receipt words={stats.words} />
           </div>
         )}
-        {reason === 'server' && <RunningDays className="min-[850px]:mt-4" />}
+        {reason === 'server' && (
+          <p className="flex items-center gap-2.5 self-start whitespace-nowrap rounded-full bg-white py-1.5 pl-3.5 pr-4 text-sm font-medium tabular-nums text-gray-900 min-[850px]:mt-4">
+            <span aria-hidden className={`${styles.running} h-2.5 w-2.5 shrink-0 rounded-full bg-[#2EA66F]`} />
+            {t('donate.reasons.server.running', { days: dayjs().diff(PROJECT_START, 'day') })}
+          </p>
+        )}
       </div>
 
       <div
@@ -121,12 +113,20 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
           isNight ? 'min-[850px]:text-white' : 'min-[850px]:text-gray-900'
         }`}
       >
-        <StoryTitle
-          title={title}
-          className={`text-2xl ${
+        <Dialog.Title
+          // Chinese only breaks after a comma or a space. WebKit does not break after the comma by itself.
+          className={`break-keep text-2xl font-semibold leading-[1.35] [overflow-wrap:anywhere] [text-wrap:balance] ${
             hasName ? 'line-clamp-3' : `min-[850px]:text-[30px] min-[850px]:[&:lang(en)]:text-[26px] ${styles.title}`
           }`}
-        />
+        >
+          {title.split('，').map((part, index) => (
+            <Fragment key={index}>
+              {index > 0 && '，'}
+              {index > 0 && <wbr />}
+              {part}
+            </Fragment>
+          ))}
+        </Dialog.Title>
         {!isShort && (
           <p
             className={`mt-2 whitespace-pre-line text-[15px] leading-[1.7] text-gray-600 dark:text-gray-300 min-[850px]:mt-3 ${
@@ -141,40 +141,8 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
   )
 }
 
-type StoryTitleProps = { title: string; className: string }
-
-export function StoryTitle({ title, className }: StoryTitleProps) {
-  return (
-    <Dialog.Title
-      // Chinese only breaks after a comma or a space. WebKit does not break after the comma by itself.
-      className={`break-keep font-semibold leading-[1.35] [overflow-wrap:anywhere] [text-wrap:balance] ${className}`}
-    >
-      {title.split('，').map((part, index) => (
-        <Fragment key={index}>
-          {index > 0 && '，'}
-          {index > 0 && <wbr />}
-          {part}
-        </Fragment>
-      ))}
-    </Dialog.Title>
-  )
-}
-
-/** The server has been running all this time. */
-export function RunningDays({ className = '' }: { className?: string }) {
-  const { t } = useTranslation()
-  return (
-    <p
-      className={`flex items-center gap-2.5 self-start whitespace-nowrap rounded-full bg-white py-1.5 pl-3.5 pr-4 text-sm font-medium tabular-nums text-gray-900 ${className}`}
-    >
-      <span aria-hidden className={`${styles.running} h-2.5 w-2.5 shrink-0 rounded-full bg-[#2EA66F]`} />
-      {t('donate.reasons.server.running', { days: dayjs().diff(PROJECT_START, 'day') })}
-    </p>
-  )
-}
-
 /** The first sentence is the one that everybody should see. */
-export function ReasonWords({ reason, supportedDays }: { reason?: Reason; supportedDays: number }) {
+function ReasonWords({ reason, supportedDays }: { reason?: Reason; supportedDays: number }) {
   const { t } = useTranslation()
   const today = !reason && supportedDays < 1 ? 'Today' : ''
   const texts = `donate.reasons.${reason ?? 'again'}`

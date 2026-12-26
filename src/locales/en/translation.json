@@ -121,37 +121,13 @@
     "picture": "Picture to keep",
     "saveFailed": "The picture was not saved. Please try again.",
     "longPress": "Press and hold the picture to save it.",
-    "cardSaved": "Saved. If it is not in your photos, press and hold the picture.",
     "phone": {
       "payWithAlipay": "Pay ¥{{amount}} with Alipay",
       "openAlipay": "Open Alipay and enter an amount",
       "weChat": "WeChat cannot pay on this phone directly. Copy the link, open it on a computer and scan the code there.",
       "scan": "Or scan with another phone:",
       "otherBrowser": "If Alipay does not open, open this page in the browser of your phone.",
-      "payWithWeChat": "Pay with WeChat",
-      "useAlipay": "Use Alipay",
-      "useWeChat": "Pay with WeChat instead",
-      "paid": "I have paid",
-      "notYet": "Not yet, go back and pay",
-      "askTitle": "Have you paid?",
-      "askDetail": "If so, we will draw a picture for you.",
-      "weChatTitle": "Pay ¥{{amount}} with WeChat",
-      "alipayTitle": "Pay ¥{{amount}} with Alipay",
-      "alipayTitleCustom": "Pay with Alipay",
-      "codeLabel": "Qwerty Learner · ¥{{amount}}",
-      "saveCode": "Save the code",
-      "codeFailed": "The code did not load.\nCheck your connection.",
-      "stepSave": "Save the code to your photos with the button below",
-      "stepSaveInMenu": "Press the button below and choose “Save Image”",
-      "stepPress": "Press and hold the code above to save it",
-      "stepSaved": "Saved. If it is not in your photos, press and hold the code above",
-      "stepScan": "In WeChat, open Scan, tap Album and choose this picture",
-      "stepReturn": "Come back here for your picture",
-      "copyDetail": "WeChat cannot open Alipay. Copy the link and open it in the browser of your phone. It leads to Alipay to pay ¥{{amount}}.",
-      "copyDetailCustom": "WeChat cannot open Alipay. Copy the link and open it in the browser of your phone. It leads to Alipay, where you enter the amount.",
-      "copy": "Copy the link",
-      "copied": "Copied. Open it in the browser",
-      "copyFailed": "It was not copied. Press and hold to select this link:"
+      "payWithWeChat": "Pay with WeChat"
     },
     "yuan": "<unit>¥</unit>{{amount}}",
     "scanWith": "Scan with {{name}}"
@@ -244,7 +220,6 @@
     },
     "calendar": {
       "label": "Practice calendar, choose a day with the arrow keys",
-      "labelOnPhone": "Practice calendar, tap a day to see its practice",
       "none": "No practice"
     },
     "day": {
@@ -280,8 +255,6 @@
       "note": "WPM is words per minute, as on the results screen.",
       "weekly": "Speed by week",
       "best": "Your best week had {{value}} WPM. Weeks with fewer than 20 words are left out.",
-      "onComputer": " Only what you typed on a computer counts.",
-      "onPhone": " Only what you typed on a phone counts.",
       "week": "Week of {{date}}"
     },
     "accuracy": {
@@ -323,7 +296,6 @@
       "withTexts": " Words typed from sight in sentences and texts count too.",
       "textsSince": " Words typed from sight in sentences and texts count too, except those from before this was recorded.",
       "textsLater": " Only from the word practice so far. Sentences and texts count from the next practice on.",
-      "noPhone": " Words typed on a phone are left out.",
       "noDictation": " Words from dictation since December 24, 2026 are left out, because a mistake there can be the spelling or the finger."
     },
     "mixUps": {
@@ -360,9 +332,8 @@
     "articles": {
       "title": "Texts finished: {{total}}",
       "started": "Texts started: {{total}}",
-      "note": "One row for each text, the latest first.",
-      "again": "You copied {{total}} texts more than once, and {{faster}} were faster than the first time.",
-      "openRow": " Click a row to go on.",
+      "note": "One row for each text, the latest first. Click a row to go on.",
+      "again": "You copied {{total}} texts more than once, and {{faster}} were faster than the first time. Click a row to go on.",
       "finished": "Finished {{total}}×",
       "inRound": "{{share}} of this round",
       "gain": "+{{value}} since round 1",
@@ -377,8 +348,6 @@
       "lines": "sentences",
       "time": "Time",
       "copySpeed": "Speed when copying",
-      "copySpeedOnComputer": "Speed when copying, on a computer",
-      "copySpeedOnPhone": "Speed when copying, on a phone",
       "peeked": ", looked at",
       "mistakesNote": "Most mistakes first.",
       "comma": ", "
@@ -919,11 +888,7 @@
     "restart": "Restart",
     "restarted": "Chapter restarted",
     "resumed": "Continuing at word {{number}}",
-    "fromBeginning": "Start over",
-    "nextChapter": "{{from}} is done. On to {{to}}",
-    "backTo": "Back to {{name}}",
-    "lastChapterDone": "The last chapter is done. Type it again, or choose another dictionary",
-    "reviewDone": "{{review}} is done. On to {{name}}"
+    "fromBeginning": "Start over"
   },
   "dictation": {
     "hideAll": "Hide all",
@@ -944,8 +909,6 @@
   "keyboard": {
     "title": "Practice needs a keyboard",
     "detail": "Connect one and press any key to start, or open this site on a computer.",
-    "detailWithScreen": "Connect one and press any key to start, or type on the screen.",
-    "onScreen": "Type on the screen",
     "wideTitle": "This window is too narrow",
     "wideDetail": "Make it wider to start practicing.",
     "browse": "Browse words",
@@ -1016,7 +979,6 @@
     "undo": "Undo",
     "empty": "No saved words yet",
     "emptyDetail": "While you practice, click the bookmark next to a word to save it here.",
-    "emptyDetailOnPhone": "While you practice, tap “Save” above the keys to save the word here.",
     "emptyDetailWithHotkey": "While you practice, click the bookmark next to a word or press {{key}} to save it here.",
     "unavailable": "Your saved words could not be loaded",
     "unavailableDetail": "Check that your browser lets this site store data, then refresh the page.",
@@ -1070,7 +1032,6 @@
     "count_other": "{{count}} words, skipped in all dictionaries",
     "empty": "No known words yet",
     "emptyDetail": "While you practice, click the check mark next to a word. All dictionaries will skip it from then on.",
-    "emptyDetailOnPhone": "While you practice, tap “Known” above the keys. All dictionaries will skip the word from then on.",
     "emptyDetailWithHotkey": "While you practice, click the check mark next to a word or press {{key}}. All dictionaries will skip it from then on.",
     "unavailable": "Your known words could not be loaded"
   },
@@ -1080,7 +1041,6 @@
     "tooltip": "Words you have practiced, due today: {{total}}",
     "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
     "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
-    "noteOnPhone": "Type the word from its meaning. Can't remember? Hold the line to look, and the word comes back tomorrow",
     "introTitle": "Review what you have learned",
     "introDetail": "Words you have practiced come back after {{days}} days, and start over after a mistake or a look at the answer. Each review has up to 20 words, typed from their meaning. Your earlier practice counts too.",
     "introKnown": "For a word you know well, click the check mark next to it, and it will not come back.",
@@ -1535,104 +1495,10 @@
     "start": "Practice these {{total}} again",
     "note": "Type from memory. Hold {{key}} to see the answer",
     "noteWithoutHotkey": "Type from memory. Point at the word to see the answer",
-    "noteOnPhone": "Type from memory. Can't remember? Hold the line to look",
     "allRight": "All {{total}} right from memory",
     "allTyped": "All {{total}} typed right",
     "left": "{{right}} right, {{total}} to go",
     "skipped": "skipped",
     "peeked": "No mistakes. Answers looked up: {{total}}"
-  },
-  "phone": {
-    "practiced": "Practiced",
-    "takeSettings": "Also use the settings of the backup",
-    "clear": "Clear",
-    "recordsHere": "Records on this phone",
-    "saveImage": "Save image",
-    "saveOrShare": "Save or share",
-    "pressImage": "You can also press and hold the picture to save it.",
-    "chapterSquares": "Tap a square to see its chapter.",
-    "keyboard": "Keyboard",
-    "about": "About",
-    "computerPage": "Use the page for computers",
-    "row": {
-      "listen": "Listen",
-      "prev": "Back",
-      "saved": "Save",
-      "known": "Known"
-    },
-    "splitKeys": "Split keys",
-    "ownDictsDetail": "Import your list of words on a computer, save a backup there, and import it in the settings of this phone.",
-    "menu": "Menu",
-    "typingSounds": "Key and result sounds",
-    "listenAgain": "Listen again",
-    "typeRevealed": "Copy it once, then go on",
-    "recallTip": "Can't remember? Hold the line to look",
-    "resumed": "Going on from word {{number}}",
-    "prevWord": "Previous word",
-    "nextWord": "Next word",
-    "prevLine": "Previous sentence",
-    "texts": "Sentences and text",
-    "voice": {
-      "sentence": "Uses the voice of the phone",
-      "words": "This phone cannot read whole sentences, so it reads word by word",
-      "listen": "Or tap the speaker to listen again"
-    },
-    "paste": {
-      "place": "Press and hold here to paste",
-      "paste": "Paste",
-      "tidy": "Clean up",
-      "again": "Paste another",
-      "moreLines": "{{total}} more sentences",
-      "blocked": "The clipboard cannot be read. Press and hold the box above to paste."
-    },
-    "short": {
-      "chapter": "Ch. {{number}}",
-      "group": "Gr. {{number}}",
-      "part": "{{number}}/{{total}}",
-      "line": "{{number}}/{{total}}",
-      "again": "Again",
-      "review": "Review"
-    },
-    "otherDictionary": "Choose another dictionary",
-    "review": "Review",
-    "dictionaries": "Dictionaries",
-    "allSettings": "All settings",
-    "muteTip": "No sound? Check the mute switch of your phone",
-    "turn": "Turn your phone upright to go on",
-    "turnDetail": "Your place is kept",
-    "needsComputer": "This dictionary needs a computer",
-    "needsComputerDetail": "The keys on a phone only have the 26 Latin letters.",
-    "homeScreen": {
-      "title": "Add this site to your home screen to keep your records",
-      "detail": "Safari may remove the records of a site that you have not opened for a while. Tap the share button, choose “Add to Home Screen”, and open it from there. Its records start from zero, so save a backup first and import it there.",
-      "save": "Save a backup",
-      "close": "Got it"
-    },
-    "practiceSettings": "Practice",
-    "dictationDetail": "Spell the word from its meaning",
-    "records": "Records",
-    "recordsStay": "Records from a computer or another browser do not come on their own.",
-    "importBackup": "Import a backup",
-    "backToPractice": "Back",
-    "practicing": "Practice",
-    "startDetail": "No account needed",
-    "notHere": {
-      "practice": "Practice words",
-      "importDict": {
-        "title": "Import words",
-        "reason": "Importing words needs a computer",
-        "detail": "Choosing a file and checking the words is easier there. Copy this link to open the page on a computer."
-      },
-      "ownDict": {
-        "title": "Your dictionary",
-        "reason": "Editing a dictionary needs a computer",
-        "detail": "Save a backup on the computer afterwards and import it on the phone to practice the words here."
-      },
-      "yearReview": {
-        "title": "Year in review",
-        "reason": "The review is on your computer",
-        "detail": "It uses the records of that computer. Copy this link to open the page there."
-      }
-    }
   }
 }

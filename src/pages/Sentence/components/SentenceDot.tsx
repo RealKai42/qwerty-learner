@@ -1,21 +1,19 @@
-import type { LineTyper } from '../SentenceTyper'
+import type { SentenceTyper } from '../SentenceTyper'
 import classNames from 'classnames'
 import { useSyncExternalStore } from 'react'
 
 type SentenceDotProps = {
   state: 'current' | 'open' | 'missed' | 'right'
-  typer: LineTyper
-  /** The width. */
-  className?: string
+  typer: SentenceTyper
 }
 
 /** The mark of one sentence below the text. That of the current one fills with every key. */
-export default function SentenceDot({ state, typer, className = 'w-2.5 lg:w-4' }: SentenceDotProps) {
+export default function SentenceDot({ state, typer }: SentenceDotProps) {
   return (
     <span
       data-testid="dot"
       data-state={state}
-      className={classNames('h-1 overflow-hidden rounded-full transition-colors duration-300', className, {
+      className={classNames('h-1 w-2.5 overflow-hidden rounded-full transition-colors duration-300 lg:w-4', {
         'bg-gray-200 dark:bg-gray-700': state === 'open' || state === 'current',
         'bg-amber-500 dark:bg-amber-400': state === 'missed',
         'bg-green-600 dark:bg-green-400': state === 'right',
@@ -26,7 +24,7 @@ export default function SentenceDot({ state, typer, className = 'w-2.5 lg:w-4' }
   )
 }
 
-function Filling({ typer }: { typer: LineTyper }) {
+function Filling({ typer }: { typer: SentenceTyper }) {
   const share = useSyncExternalStore(typer.subscribe, () => typer.lineShare)
   return (
     <span

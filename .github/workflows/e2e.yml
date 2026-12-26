@@ -14,9 +14,8 @@ jobs:
       matrix:
         workers: [2, 4]
         test:
-          - "zz-first -g then --project firefox --repeat-each 800"
-          - "own-dict -g 'a second tab follows' --project webkit --repeat-each 400"
-          - "sidebar -g 'brought back' --project firefox --project webkit --repeat-each 100"
+          - "zz-list --project webkit --repeat-each 200"
+          - "practice-list -g 'opened before its words' --project webkit --repeat-each 500"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

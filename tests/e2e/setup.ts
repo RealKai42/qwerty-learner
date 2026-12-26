@@ -1,5 +1,4 @@
 import { type BrowserContext, type Page, test as base, expect } from '@playwright/test'
-import { watch } from './zz-watch'
 import { readFileSync } from 'node:fs'
 
 const silentAudio = readFileSync('tests/e2e/fixtures/silent.m4a')
@@ -67,16 +66,7 @@ export const test = base.extend<Fixtures>({
     { auto: true },
   ],
 
-  page: async ({ page }, use, testInfo) => {
-    const network: string[] = []
-    const started = Date.now()
-    const note = (text: string) => network.push(`${Date.now() - started} ${text}`)
-    page.on('request', (request) => note(`> ${request.url()}`))
-    page.on('requestfinished', (request) => note(`< ${request.url()}`))
-    page.on('requestfailed', (request) => note(`x ${request.url()} ${request.failure()?.errorText}`))
-    page.on('framenavigated', (frame) => note(`navigated ${frame.url()}`))
-    page.on('console', (message) => note(`console ${message.type()} ${message.text().slice(0, 300)}`))
-    await page.addInitScript(watch)
+  page: async ({ page }, use) => {
     await page.addInitScript(() => {
       const store = (key: string, value: unknown) => localStorage.setItem(key, JSON.stringify(value))
       store('currentDict', 'cet4')
@@ -113,46 +103,6 @@ export const test = base.extend<Fixtures>({
     })
 
     await use(page)
-
-    if (testInfo.status !== testInfo.expectedStatus) {
-      const inPage = await Promise.race([
-        page.evaluate(async () => {
-          const wait = <T>(promise: Promise<T>) =>
-            Promise.race([promise, new Promise<string>((resolve) => setTimeout(() => resolve('no answer'), 3000))]).catch(String)
-          const read = (name: string) =>
-            new Promise<string>((resolve) => {
-              const open = indexedDB.open(name)
-              open.onerror = () => resolve(`error ${open.error}`)
-              open.onblocked = () => resolve('blocked')
-              open.onsuccess = () => {
-                const names = [...open.result.objectStoreNames]
-                const version = open.result.version
-                if (!names.length) return resolve(`version ${version} without tables`)
-                const count = open.result.transaction(names[0]).objectStore(names[0]).count()
-                count.onsuccess = () => resolve(`version ${version} ${names} ${count.result}`)
-              }
-            })
-          return JSON.stringify(
-            {
-              url: location.href,
-              ready: document.readyState,
-              now: performance.now(),
-              text: document.body.innerText.slice(0, 1500),
-              root: document.getElementById('root')?.innerHTML.length,
-              fields: [...document.querySelectorAll('input')].map((input) => `${input.getAttribute('aria-label')}=${input.value}`),
-              databases: await wait(indexedDB.databases()),
-              record: await wait(read('RecordDB')),
-              locks: await wait(navigator.locks.query()),
-              log: (window as unknown as { __log: string[] }).__log?.slice(-80),
-            },
-            null,
-            1,
-          )
-        }),
-        new Promise<string>((resolve) => setTimeout(() => resolve('the page does not answer'), 15000)),
-      ]).catch(String)
-      console.log(`PROBE ${testInfo.title}\n${testInfo.error?.message?.slice(0, 300)}\n${network.slice(-120).join('\n')}\n${inPage}\nPROBE END`)
-    }
   },
 })
 

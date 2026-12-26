@@ -22,9 +22,8 @@ const Tooltip = ({ children, content, className, placement = 'top' }: TooltipPro
       >
         {children}
       </div>
-      {/* A tap would leave it on show, and there it mostly names keys. */}
       <div
-        className={`[@media(hover:none)]:hidden ${
+        className={`${
           visible ? 'opacity-100' : 'opacity-0'
         } ${placementClasses} pointer-events-none absolute z-30 flex transform items-center justify-center transition-opacity`}
       >

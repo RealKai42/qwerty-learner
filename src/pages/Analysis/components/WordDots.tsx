@@ -2,11 +2,11 @@ import { useElementWidth } from '../hooks/useElementWidth'
 import type { Stage } from '../stats/collect'
 import { getStage } from '../stats/collect'
 import type { Tip } from './HoverTips'
-import { isUnsureTouch, useHideOnTouch, useShowTip } from './HoverTips'
+import { useShowTip } from './HoverTips'
 import { isOpenDarkModeAtom } from '@/store'
 import { useAtomValue } from 'jotai'
 import type { PointerEvent } from 'react'
-import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 
 /** The space of one dot, in pixels. */
 const MAX_PITCH = 22
@@ -38,10 +38,6 @@ export default function WordDots<T extends { step: number } | { stage: Stage }>(
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const width = useElementWidth(boxRef)
   const [hovered, setHovered] = useState<number>()
-  useHideOnTouch(
-    hovered !== undefined,
-    useCallback(() => setHovered(undefined), []),
-  )
   const { columns, size, height } = useMemo(() => getLayout(words.length, width || 1), [words.length, width])
 
   useLayoutEffect(() => {
@@ -72,7 +68,6 @@ export default function WordDots<T extends { step: number } | { stage: Stage }>(
   }, [words, stage, width, height, columns, size, isDarkMode])
 
   const onPointerMove = (event: PointerEvent) => {
-    if (isUnsureTouch(event)) return
     const box = event.currentTarget.getBoundingClientRect()
     const column = Math.min(Math.floor((event.clientX - box.left) / size), columns - 1)
     const index = Math.floor((event.clientY - box.top) / size) * columns + column
@@ -89,8 +84,7 @@ export default function WordDots<T extends { step: number } | { stage: Stage }>(
       style={{ height }}
       onPointerMove={onPointerMove}
       onPointerDown={onPointerMove}
-      onPointerUp={onPointerMove}
-      onPointerLeave={(event) => event.pointerType !== 'touch' && setHovered(undefined)}
+      onPointerLeave={() => setHovered(undefined)}
     >
       <canvas ref={canvasRef} role="img" aria-label={label} className="absolute inset-0 block" style={{ width: '100%', height }} />
       {hovered !== undefined && (

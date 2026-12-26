@@ -10,7 +10,6 @@ import { useChapterProgress } from './hooks/useChapterProgress'
 import { useConfetti } from './hooks/useConfetti'
 import { useNewestReviewRecord } from './hooks/useNewestReviewRecord'
 import { useWordList } from './hooks/useWordList'
-import PhoneTyping from './phone/PhoneTyping'
 import { showChapter } from './shownChapter'
 import { TypingStateActionType, initialState, typingReducer } from './store'
 import TypingProvider from './store/TypingProvider'
@@ -18,7 +17,6 @@ import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
 import PageContent from '@/components/PageContent'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { PRIMARY_BUTTON } from '@/components/ui/styles'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -33,13 +31,11 @@ import {
 } from '@/store'
 import { restoreCountAtom } from '@/store/backupStateAtom'
 import { openChapterAtom, savedPlaceAtom } from '@/store/dictPlaceAtom'
-import { leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
-import { holdResults } from '@/utils/openResults'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
@@ -52,7 +48,6 @@ const MAX_TICK_DELAY = 5000
 
 const App: React.FC = () => {
   const { t } = useTranslation()
-  const isPhone = useIsPhone()
   const [state, dispatch] = useImmerReducer(typingReducer, structuredClone(initialState))
   useNewestReviewRecord()
   const { words, chapterWords, isLoading: isLoadingDict, error, retry } = useWordList()
@@ -118,8 +113,8 @@ const App: React.FC = () => {
 
   // A layout effect, so that a key counts from the moment the word is on show.
   useLayoutEffect(() => {
-    // The result screen owns Enter and Space. A letter there must not resume the timer. A phone starts with its own keys.
-    if (state.isTyping || state.isFinished || isPhone) return
+    // The result screen owns Enter and Space. A letter there must not resume the timer.
+    if (state.isTyping || state.isFinished) return
 
     const onKeyDown = (e: KeyboardEvent) => {
       if (isDialogOpen() || isKeyForControl(e)) return
@@ -131,7 +126,7 @@ const App: React.FC = () => {
     window.addEventListener('keydown', onKeyDown)
 
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [state.isTyping, state.isFinished, isLoading, isPhone, dispatch])
+  }, [state.isTyping, state.isFinished, isLoading, dispatch])
 
   useLayoutEffect(() => {
     if (state.isTyping) leaveControl()
@@ -192,19 +187,6 @@ const App: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.isFinished])
 
-  // Until the results are gone, this tab stays where it is, and so do the others.
-  const hasResults = state.isFinished || missedPractice !== null
-  useEffect(() => (hasResults ? holdResults() : undefined), [hasResults])
-  const leaveFinished = useSetAtom(leaveFinishedAtom)
-  const hasResultsRef = useRef(false)
-  hasResultsRef.current = hasResults
-  useEffect(
-    () => () => {
-      if (hasResultsRef.current) leaveFinished()
-    },
-    [leaveFinished],
-  )
-
   // The part of a second that a pause cuts off counts after it. Many short pauses would raise the speed otherwise.
   const unfinishedSecondRef = useRef(0)
   useEffect(() => {
@@ -260,20 +242,6 @@ const App: React.FC = () => {
     ),
     [skippedCount, emptyListText],
   )
-
-  if (isPhone) {
-    return (
-      <TypingProvider state={state} dispatch={dispatch}>
-        <PhoneTyping
-          isLoading={isLoading}
-          hasFailed={!!error}
-          onRetry={retry}
-          allKnownCount={isAllKnown ? chapterWords.length : undefined}
-          resumedIndex={resumedIndex}
-        />
-      </TypingProvider>
-    )
-  }
 
   return (
     <TypingProvider state={state} dispatch={dispatch}>

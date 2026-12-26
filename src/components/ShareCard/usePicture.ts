@@ -2,17 +2,10 @@ import type { Card } from './layout'
 import type { Assets } from './paint'
 import { SAVED_SCALE, paintCard, toBlob } from './paint'
 import { recordShareAction } from '@/utils'
-import { toDataUrl } from '@/utils/toDataUrl'
 import { useCallback, useEffect, useState } from 'react'
 
 /** How long the button says that the picture was copied, in milliseconds. */
 const COPIED_TIME = 2000
-
-type Action = 'copy' | 'save' | 'share'
-
-const canShareFile = (file: File) => typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] })
-/** Whether the phone can hand a picture to its apps. */
-export const canSharePicture = () => canShareFile(new File([], 'picture.png', { type: 'image/png' }))
 
 const canCopy = () => typeof ClipboardItem !== 'undefined' && typeof navigator.clipboard?.write === 'function'
 
@@ -25,17 +18,15 @@ type PictureProps = {
   trackedStyle: string
   /** The user chose something that is still loading. The picture on show is an older one. */
   isWaiting?: boolean
-  /** The browsers inside other apps cannot download. A long press saves the picture there, but only one with its data in the address. */
-  isPhone?: boolean
 }
 
 /** Paints a share picture as the file that is saved, so that the preview and the file cannot differ, and copies or saves it. */
-export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting = false, isPhone = false }: PictureProps) {
+export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting = false }: PictureProps) {
   /** The picture on show. It stays until the next one is painted. */
   const [shown, setShown] = useState<{ url: string; blob: Blob; card: Card }>()
   const [hasPaintFailed, setHasPaintFailed] = useState(false)
   /** What to do as soon as the picture that the user chose is there. */
-  const [queued, setQueued] = useState<Action>()
+  const [queued, setQueued] = useState<'copy' | 'save'>()
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle')
 
   useEffect(() => {
@@ -50,22 +41,21 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
       return
     }
     toBlob(canvas).then(
-      async (blob) => {
+      (blob) => {
         if (!isCurrent) return
         setCopyState('idle')
-        const url = isPhone ? await toDataUrl(blob) : URL.createObjectURL(blob)
-        if (isCurrent) setShown({ url, blob, card })
+        setShown({ url: URL.createObjectURL(blob), blob, card })
       },
       () => isCurrent && setHasPaintFailed(true),
     )
     return () => {
       isCurrent = false
     }
-  }, [card, assets, isPhone])
+  }, [card, assets])
 
   const shownUrl = shown?.url
   useEffect(() => {
-    if (!shownUrl?.startsWith('blob:')) return
+    if (!shownUrl) return
     return () => URL.revokeObjectURL(shownUrl)
   }, [shownUrl])
 
@@ -96,30 +86,16 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
     recordShareAction('download', trackedStyle)
   }, [shown, getFileName, trackedStyle])
 
-  const share = useCallback(async () => {
-    if (!shown) return
-    const file = new File([shown.blob], getFileName(), { type: 'image/png' })
-    try {
-      if (!canShareFile(file)) return await save()
-      await navigator.share({ files: [file] })
-      recordShareAction('share', trackedStyle)
-    } catch (error) {
-      // The user has closed the list of apps.
-      if ((error as DOMException).name !== 'AbortError') await save()
-    }
-  }, [shown, getFileName, trackedStyle, save])
-
-  const run = useCallback((action: Action) => ({ copy, save, share }[action]()), [copy, save, share])
-
   useEffect(() => {
     if (!queued || !isReady) return
     setQueued(undefined)
-    run(queued)
-  }, [queued, isReady, run])
+    if (queued === 'copy') copy()
+    else save()
+  }, [queued, isReady, copy, save])
   /** An early press waits, so that it never takes the picture before. The browsers want the copying in the click itself. */
-  const press = (action: Action) => {
+  const press = (action: 'copy' | 'save') => {
     if (!isReady) return shown && setQueued(action)
-    return run(action)
+    return action === 'copy' ? copy() : save()
   }
 
   return { shown, isReady, hasPaintFailed, copyState, hasCopy: canCopy(), press }

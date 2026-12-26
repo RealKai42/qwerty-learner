@@ -53,7 +53,7 @@ export default function ExportButton({ entries }: { entries: IWordBookEntry[] })
 
   return (
     <DropdownMenu.Root>
-      <DropdownMenu.Trigger className={`phone:!px-3 ${GHOST_BUTTON}`} disabled={isExporting}>
+      <DropdownMenu.Trigger className={GHOST_BUTTON} disabled={isExporting}>
         {t(isExporting ? 'errorBook.exporting' : 'errorBook.export')}
       </DropdownMenu.Trigger>
       <DropdownMenu.Portal>

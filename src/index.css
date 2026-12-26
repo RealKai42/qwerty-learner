@@ -46,45 +46,6 @@ body,
   height: 100%;
 }
 
-/* On a phone, only what is in the page scrolls, so that the bars of the browser stay where they are. */
-html.phone-page,
-html.phone-page body {
-  overflow: hidden;
-  overscroll-behavior: none;
-}
-html.phone {
-  /* The one edge that everything on a phone keeps to. On a wide page, the text stays in a column in the middle. */
-  --gutter: 16px;
-  --column: max(var(--gutter), calc((100vw - 680px) / 2));
-  -webkit-tap-highlight-color: transparent;
-  -webkit-text-size-adjust: 100%;
-}
-@media (min-width: 390px) {
-  html.phone {
-    --gutter: 20px;
-  }
-}
-
-/* A phone has these sizes of text only: 22, 17, 15, 13 and 12, which is for the source of an example. */
-@layer components {
-  html.phone .text-xs {
-    font-size: 13px;
-    line-height: 18px;
-  }
-  html.phone .text-sm {
-    font-size: 15px;
-    line-height: 21px;
-  }
-  html.phone :is(.text-base, .text-lg) {
-    font-size: 17px;
-    line-height: 24px;
-  }
-  html.phone :is(.text-xl, .text-2xl) {
-    font-size: 22px;
-    line-height: 28px;
-  }
-}
-
 .my-card {
   box-shadow: 0px 100px 80px rgba(50, 46, 129, 0.07), 0px 41.7776px 33.4221px rgba(50, 46, 129, 0.0503198),
     0px 22.3363px 17.869px rgba(50, 46, 129, 0.0417275), 0px 12.5216px 10.0172px rgba(50, 46, 129, 0.035),
@@ -211,27 +172,6 @@ html.dark *:focus-visible {
   }
   .slider > span:nth-child(2) {
     @apply block h-[18px] w-[18px] cursor-pointer rounded-full border border-gray-300 bg-white shadow-[0_1px_3px_rgb(0_0_0/0.25)] focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-transparent;
-  }
-
-  /* A finger needs 44 pixels. */
-  html.phone .slider > span:nth-child(2)::before {
-    content: '';
-    @apply absolute -inset-3;
-  }
-  /* The whole row turns the switch on and off. */
-  html.phone .switch-root {
-    @apply static;
-  }
-  html.phone .switch-root::before {
-    content: '';
-    @apply absolute inset-0;
-  }
-  /* Only the knob moves the slider, so that a finger that scrolls the page over it changes nothing. */
-  html.phone .slider {
-    @apply pointer-events-none;
-  }
-  html.phone .slider:not([data-disabled]) > span:nth-child(2) {
-    @apply pointer-events-auto touch-none;
   }
 }
 

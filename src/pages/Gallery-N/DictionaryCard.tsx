@@ -28,25 +28,19 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       aria-current={isCurrent}
       onClick={() => onOpen(dictionary.id)}
       // A search can find hundreds. The ones out of view are not laid out until they are scrolled to.
-      className={`flex h-[5.75rem] flex-col rounded-lg border border-gray-200 px-4 py-3 text-left transition-colors [content-visibility:auto] hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-auto dark:border-gray-700 dark:hover:bg-gray-800 ${
+      className={`flex h-[5.75rem] flex-col rounded-lg border border-gray-200 px-4 py-3 text-left transition-colors [content-visibility:auto] hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-700 dark:hover:bg-gray-800 ${
         isMarked ? 'ring-2 ring-indigo-400' : ''
       }`}
     >
-      <span
-        className="w-full truncate text-[15px] font-medium leading-5 text-gray-900 phone:line-clamp-2 phone:whitespace-normal phone:text-[17px] phone:leading-snug dark:text-gray-100"
-        title={name}
-      >
+      <span className="w-full truncate text-[15px] font-medium leading-5 text-gray-900 dark:text-gray-100" title={name}>
         {name}
       </span>
       {shownDescription && (
-        <span
-          className="mt-0.5 w-full truncate text-[13px] leading-5 text-gray-500 phone:line-clamp-2 phone:whitespace-normal dark:text-gray-400"
-          title={shownDescription}
-        >
+        <span className="mt-0.5 w-full truncate text-[13px] leading-5 text-gray-500 dark:text-gray-400" title={shownDescription}>
           {shownDescription}
         </span>
       )}
-      <span className="mt-auto flex w-full items-center gap-3 text-[13px] tabular-nums leading-5 text-gray-500 phone:pt-1.5 dark:text-gray-400">
+      <span className="mt-auto flex w-full items-center gap-3 text-[13px] tabular-nums leading-5 text-gray-500 dark:text-gray-400">
         <span>{t('common.wordCount', { total: dictionary.length })}</span>
         {practice?.isFinished ? (
           <span className="ml-auto flex items-center gap-1 text-indigo-700 dark:text-indigo-200">

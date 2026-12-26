@@ -15,9 +15,9 @@ export function SettingGroup({ title, children }: { title?: string; children: Re
 /** The name of a setting on the left, and its control on the right. */
 export function SettingRow({ label, description, children }: { label: string; description?: ReactNode; children?: ReactNode }) {
   return (
-    <div className="relative flex min-h-[3rem] items-center justify-between gap-6 py-2.5">
+    <div className="flex min-h-[3rem] items-center justify-between gap-6 py-2.5">
       <div>
-        <p className="text-[15px] text-gray-800 phone:text-[17px] dark:text-gray-100">{label}</p>
+        <p className="text-[15px] text-gray-800 dark:text-gray-100">{label}</p>
         {description && <p className="mt-0.5 text-[13px] leading-snug text-gray-500 dark:text-gray-400">{description}</p>}
       </div>
       {children}
@@ -55,7 +55,7 @@ export function SettingChoice<T extends string>({ label, description, options, v
   return (
     <div className="py-2.5">
       <div className="flex min-h-[1.75rem] items-center justify-between gap-4">
-        <p className="text-[15px] text-gray-800 phone:text-[17px] dark:text-gray-100">{label}</p>
+        <p className="text-[15px] text-gray-800 dark:text-gray-100">{label}</p>
         <RadioGroup
           value={value}
           onChange={onChange}
@@ -95,7 +95,7 @@ export function SettingSlider({ label, value, format, onChange, ...range }: Sett
   return (
     <SettingRow label={label}>
       <div className="flex shrink-0 items-center">
-        <Slider.Root {...range} value={[value]} className="slider !w-44 phone:!w-[36vw]" onValueChange={([newValue]) => onChange(newValue)}>
+        <Slider.Root {...range} value={[value]} className="slider !w-44" onValueChange={([newValue]) => onChange(newValue)}>
           <Slider.Track>
             <Slider.Range />
           </Slider.Track>

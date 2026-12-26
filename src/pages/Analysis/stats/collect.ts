@@ -1,7 +1,6 @@
 import { Histogram } from './Histogram'
 import type { TextStats } from './collectTexts'
 import { collectTexts } from './collectTexts'
-import { MIN_WEEK_WORDS } from './summarize'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
@@ -58,10 +57,8 @@ export type Stats = {
   days: Map<number, DayStats>
   /** How many letters were typed. The first number is the day of the week, from Monday. */
   hours: number[][]
-  /** The key is the Monday. Thumbs on glass and fingers on a keyboard are not as fast, so only one of the two is in here. */
+  /** The key is the Monday. */
   weeks: Map<number, WeekStats>
-  /** Where the words of the weeks were typed, when the user types in both places. */
-  weeksFrom?: 'computer' | 'phone'
   /** How many words were in each stage at the end of a week with practice. */
   growth: { day: number; stages: [number, number, number] }[]
   /** For each of GAP_LIMITS: how often a word was practiced again, and how often it was right. */
@@ -79,8 +76,6 @@ export type Stats = {
   letterCount: number
   /** Whether some words were typed from memory. The keys and fingers leave them out. */
   hasDictation: boolean
-  /** Whether some words were typed on a phone. The keys and fingers leave them out too. */
-  hasPhone: boolean
   /** The time of the finished chapters. */
   seconds: number
   /** The sentences of the dictionaries and of the articles. */
@@ -101,7 +96,6 @@ const createStats = (): Stats => ({
   rhythms: new Map(),
   letterCount: 0,
   hasDictation: false,
-  hasPhone: false,
   seconds: 0,
   texts: undefined as unknown as TextStats,
 })
@@ -238,9 +232,7 @@ class WordCollector {
     dayStats.letters += word.length
     stats.hours[getWeekday(day)][time.getHours()] += word.length
     // The times and mistakes belong to the letters that were typed, so to the spelling in the record.
-    // Two thumbs on glass say nothing about ten fingers on a keyboard.
-    if (record.isPhone) stats.hasPhone = true
-    else addKeys(stats, record, isPrivateDict(dict))
+    addKeys(stats, record, isPrivateDict(dict))
     if (record.dictation) stats.hasDictation = true
     // A skipped word has fewer times than letters.
     const letterCount = record.word.toLowerCase().length
@@ -276,13 +268,7 @@ class WordCollector {
   }
 }
 
-type Weeks = Stats['weeks']
-
-function addChapter(
-  stats: Stats,
-  weeks: Weeks,
-  { dict, chapter, timeStamp, time, wordCount, correctCount, wrongCount, ...record }: IChapterRecord,
-) {
+function addChapter(stats: Stats, { dict, chapter, timeStamp, time, wordCount, correctCount, wrongCount, ...record }: IChapterRecord) {
   // Every word was skipped, or the record is broken.
   if (!(wordCount > 0 && time > 0)) return
   const day = toDay(new Date(timeStamp * 1000))
@@ -291,7 +277,7 @@ function addChapter(
   stats.seconds += seconds
   getDay(stats, day).seconds += seconds
   if (seconds === time) {
-    const week = getOrCreate(weeks, getMonday(day), () => ({ words: 0, seconds: 0, correct: 0, wrong: 0 }))
+    const week = getOrCreate(stats.weeks, getMonday(day), () => ({ words: 0, seconds: 0, correct: 0, wrong: 0 }))
     week.words += wordCount
     week.seconds += time
     week.correct += correctCount || 0
@@ -326,26 +312,17 @@ export async function collectStats(year?: number): Promise<Stats> {
   }
   collector.finish()
 
-  const weeks: Record<'computer' | 'phone', Weeks> = { computer: stats.weeks, phone: new Map() }
   let lastChapterTime: number | undefined
   await db.chapterRecords.each((record) => {
     if (!Number.isFinite(record.timeStamp)) return
     lastChapterTime = correctTime(record.timeStamp, lastChapterTime)
-    if (lastChapterTime !== undefined && isCounted(lastChapterTime))
-      addChapter(stats, weeks[record.isPhone ? 'phone' : 'computer'], { ...record, timeStamp: lastChapterTime })
+    if (lastChapterTime !== undefined && isCounted(lastChapterTime)) addChapter(stats, { ...record, timeStamp: lastChapterTime })
   })
-  // The one that shows the longer trend.
-  const countFullWeeks = (weeks: Weeks) => Array.from(weeks.values()).filter(({ words }) => words >= MIN_WEEK_WORDS).length
-  if (countFullWeeks(weeks.phone) > countFullWeeks(weeks.computer) || weeks.computer.size === 0) stats.weeks = weeks.phone
-  if (weeks.phone.size > 0 && weeks.computer.size > 0) stats.weeksFrom = stats.weeks === weeks.phone ? 'phone' : 'computer'
   stats.texts = await collectTexts({
     getDay: (day) => getDay(stats, day),
     hours: stats.hours,
     addKeys: (keys, isPrivate) => addTextKeys(stats, keys, isPrivate),
     isPrivateDict,
-    notePhone: () => {
-      stats.hasPhone = true
-    },
     year,
   })
   return stats

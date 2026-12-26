@@ -1,4 +1,4 @@
-import type { LineTyper, SpokenWord } from './SentenceTyper'
+import type { SentenceTyper, TyperWord } from './SentenceTyper'
 import type { ReadAloud } from './useReadAloud'
 import { useVoiceMode } from '@/hooks/useVoiceMode'
 import type { SentenceMode } from '@/utils/db/sentences'
@@ -7,7 +7,7 @@ import { useEffect } from 'react'
 type VoiceOptions = {
   readAloud: ReadAloud
   isReadAloud: boolean
-  getTyper: () => LineTyper
+  getTyper: () => SentenceTyper
   getLine: (line: number) => { mode: SentenceMode; text: string }
 }
 
@@ -22,19 +22,19 @@ export function createVoiceEvents({ readAloud, isReadAloud, getTyper, getLine }:
       if (mode === 'dictation') readAloud.readWhenAllowed(text, () => typer.line === line && readAloud.readWord(typer.word.text))
       else if (mode === 'copy' && isReadAloud) {
         // The voice can fail after the user has begun to type.
-        readAloud.readWhenAllowed(text, () => typer.line === line && typer.hasBegunWord && readAloud.readWord(typer.word.text))
+        readAloud.readWhenAllowed(text, () => typer.line === line && typer.word.position > 0 && readAloud.readWord(typer.word.text))
       } else readAloud.stopSentence()
     },
     // Unless sentences are read as a whole, each word is read as the user types it.
-    onEnterWord: ({ line, text }: SpokenWord) => {
+    onEnterWord: ({ line, text }: TyperWord) => {
       if (getLine(line).mode === 'dictation') readAloud.readWord(text)
     },
-    onStartWord: (word: SpokenWord) => {
-      if (isReadAloud && getLine(word.line).mode !== 'dictation' && !getTyper().isCovered(word)) readAloud.readWord(word.text)
+    onStartWord: (word: TyperWord) => {
+      if (isReadAloud && getLine(word.line).mode !== 'dictation' && !getTyper().isHidden(word)) readAloud.readWord(word.text)
     },
     /** A hidden word is not given away before. */
-    onWordTyped: (word: SpokenWord) => {
-      if (isReadAloud && getLine(word.line).mode !== 'dictation' && getTyper().isCovered(word)) readAloud.readWord(word.text)
+    onWordTyped: (word: TyperWord) => {
+      if (isReadAloud && getLine(word.line).mode !== 'dictation' && getTyper().isHidden(word)) readAloud.readWord(word.text)
     },
     onLineTyped: (line: number) => {
       const { mode, text } = getLine(line)

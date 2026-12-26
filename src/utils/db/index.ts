@@ -139,7 +139,6 @@ export function useSaveChapterRecord() {
         chapterData: { correctCount, wrongCount, userInputLogs, wordCount, words, wordRecordIds },
         timerData: { time },
         practiceId,
-        isPhone,
       } = typingState
       const correctWordIndexes = userInputLogs.filter((log) => log.correctCount > 0 && log.wrongCount === 0).map((log) => log.index)
 
@@ -154,7 +153,6 @@ export function useSaveChapterRecord() {
         words.length,
         wordRecordIds ?? [],
       )
-      if (isPhone) chapterRecord.isPhone = true
       addChapterRecord(chapterRecord, practiceId).catch((error) => console.error('保存章节记录时出错：', error))
     },
     [currentChapter, dictID, isMissedPractice, isRevision],

@@ -1,6 +1,4 @@
-import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
-import { useIsPhone } from '@/hooks/useIsPhone'
 import { useListPractice } from '@/hooks/useListPractice'
 import type { PracticeListId } from '@/store/wordBookAtom'
 import { useTranslation } from 'react-i18next'
@@ -17,17 +15,14 @@ export default function PracticeListButtons({ listId, isPreparing = false, disab
   const { t } = useTranslation()
   const { isUnfinished, goOn } = useListPractice()
   const canGoOn = isUnfinished(listId)
-  const isPhone = useIsPhone()
-  const main = isPhone ? PHONE_PRIMARY_BUTTON : PRIMARY_BUTTON
-  const other = isPhone ? PHONE_BUTTON : OUTLINE_BUTTON
 
   return (
     <>
-      <button type="button" className={canGoOn ? other : main} disabled={disabled || isPreparing} onClick={onStart}>
+      <button type="button" className={canGoOn ? OUTLINE_BUTTON : PRIMARY_BUTTON} disabled={disabled || isPreparing} onClick={onStart}>
         {t(isPreparing ? 'errorBook.preparing' : canGoOn ? 'start.restart' : 'wordBook.practice')}
       </button>
       {canGoOn && (
-        <button type="button" className={main} onClick={goOn}>
+        <button type="button" className={PRIMARY_BUTTON} onClick={goOn}>
           {t('wordBook.goOn')}
         </button>
       )}

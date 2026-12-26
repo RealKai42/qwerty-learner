@@ -28,8 +28,6 @@ export interface IWordRecord {
   firstKeyTime?: number
   // 第一次打错的时间，单位为 ms，没打错时没有。打错后就存下记录，打完时再改，靠它认出是同一次。没有索引
   startedAt?: number
-  // 在手机上用屏幕键盘打的。拇指的落点和速度不能和十指打键盘的混在一起统计。没有索引
-  isPhone?: boolean
 }
 
 /**
@@ -57,7 +55,6 @@ export class WordRecord implements IWordRecord {
   isPeeked?: boolean
   dictation?: WordDictationType
   firstKeyTime?: number
-  isPhone?: boolean
 
   constructor(word: string, dict: string, chapter: number | null, timing: number[], wrongCount: number, mistakes: LetterMistakes) {
     this.word = word
@@ -94,8 +91,6 @@ export interface IChapterRecord {
   wordNumber: number
   // 单词 record 的 id 列表
   wordRecordIds: number[]
-  // 在手机上用屏幕键盘打的，和单词的记录一样。没有索引
-  isPhone?: boolean
 }
 
 export class ChapterRecord implements IChapterRecord {
@@ -109,7 +104,6 @@ export class ChapterRecord implements IChapterRecord {
   correctWordIndexes: number[]
   wordNumber: number
   wordRecordIds: number[]
-  isPhone?: boolean
 
   constructor(
     dict: string,

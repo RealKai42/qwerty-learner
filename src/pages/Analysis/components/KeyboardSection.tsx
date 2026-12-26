@@ -14,7 +14,6 @@ import { showNotice } from '@/store/noticeAtom'
 import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { useAtomValue } from 'jotai'
-import type { PointerEvent } from 'react'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -91,7 +90,7 @@ function Fingers({ fingers, mode, worst }: { fingers: (KeyStat | undefined)[]; m
                     background: `var(--stage-${hand * 4 + i === worst ? 2 : 1})`,
                   }}
                 />
-                <span className="self-center whitespace-nowrap">{names[hand * 4 + i]}</span>
+                {names[hand * 4 + i]}
               </div>
             ))}
           </div>
@@ -130,20 +129,17 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
     <div className="mt-9">
       <Figure title={t('analysis.mistakes.title')} note={t('analysis.mistakes.note')}>
         <ul className="flex flex-wrap gap-2">
-          {words.map((word) => {
-            const show = (event: PointerEvent) =>
-              showTip(event, { title: word.word, word, detail: t('analysis.mistakes.tip', { total: word.mistakeCount }) })
-            return (
-              <li
-                key={word.word}
-                onPointerMove={show}
-                onPointerUp={show}
-                className="max-w-full cursor-default truncate rounded-lg bg-indigo-50 px-3 py-1.5 text-base text-gray-900 dark:bg-indigo-500/20 dark:text-gray-100"
-              >
-                {word.word}
-              </li>
-            )
-          })}
+          {words.map((word) => (
+            <li
+              key={word.word}
+              onPointerMove={(event) =>
+                showTip(event, { title: word.word, word, detail: t('analysis.mistakes.tip', { total: word.mistakeCount }) })
+              }
+              className="max-w-full cursor-default truncate rounded-lg bg-indigo-50 px-3 py-1.5 text-base text-gray-900 dark:bg-indigo-500/20 dark:text-gray-100"
+            >
+              {word.word}
+            </li>
+          ))}
         </ul>
         <button type="button" className={`mt-4 ${SECONDARY_BUTTON}`} disabled={isPreparing} onClick={startPractice}>
           {isPreparing ? t('errorBook.preparing') : t('analysis.mistakes.practice', { total: words.length })}
@@ -197,9 +193,7 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
       // The picture is about the mistakes.
       share={mode === 'missRate' ? 'key' : undefined}
       title={title}
-      note={`${note}${textsNote}${stats.hasPhone ? t('analysis.keys.noPhone') : ''}${
-        stats.hasDictation ? t('analysis.keys.noDictation') : ''
-      }`}
+      note={`${note}${textsNote}${stats.hasDictation ? t('analysis.keys.noDictation') : ''}`}
       actions={
         <Switch
           label={t('analysis.keys.mode')}
