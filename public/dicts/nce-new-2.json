@@ -1785,7 +1785,7 @@
     {
         "name": "Medusa",
         "trans": [
-            "n. 水母；水母体"
+            "n. 美杜莎（希腊神话中的蛇发女怪）"
         ],
         "usphone": "məˈduːsə",
         "ukphone": "məˈdjuːzə"
@@ -4463,8 +4463,10 @@
     {
         "name": "Hubble",
         "trans": [
-            "n. 小瘤；小凸起"
-        ]
+            "n. 哈勃（美国天文学家；哈勃空间望远镜以此命名）"
+        ],
+        "usphone": "ˈhʌbl",
+        "ukphone": "ˈhʌbl"
     },
     {
         "name": "telescope",
@@ -4543,9 +4545,7 @@
     {
         "name": "Endeavour",
         "trans": [
-            "n. 尽力，竭力",
-            "vi. 竭力；企图",
-            "vt. 竭力做到，试图或力图（做某事）"
+            "n. “奋进”号（美国航天飞机）"
         ],
         "usphone": "ɪnˈdevər",
         "ukphone": "ɪnˈdevə"
@@ -5023,7 +5023,6 @@
     {
         "name": "Pacific",
         "trans": [
-            "adj. 和平的；温和的；平静的",
             "n. 太平洋",
             "adj. 太平洋的"
         ],
