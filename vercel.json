@@ -7,6 +7,7 @@
     }
   },
   "framework": null,
+  "ignoreCommand": "exit 1",
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": "trial",
