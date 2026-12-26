@@ -1317,6 +1317,16 @@ test.describe('beside the words', () => {
     await expect(page.getByText('第 5 组')).toBeVisible()
     expect(await readSentence(page)).toBe(SENTENCES[40])
     expect(await page.evaluate(() => localStorage.getItem('currentChapter'))).toBe('0')
+
+    // Another way to type does not lead back to the chapter.
+    await page.getByRole('button', { name: '第 5 组' }).click()
+    await page.getByRole('option', { name: /第 6 组/ }).click()
+    await expect.poll(() => readSentence(page)).toBe(SENTENCES[50])
+    await page.getByRole('button', { name: /^提示：/ }).click()
+    await page.getByRole('menuitemradio', { name: /^听写/ }).click()
+    await expect(page.getByRole('button', { name: '提示：听写' })).toBeVisible()
+    await page.waitForTimeout(500)
+    await expect(page.getByRole('button', { name: '第 6 组' })).toBeVisible()
   })
 
   test('the first group is the one of the current chapter', async ({ page }) => {
