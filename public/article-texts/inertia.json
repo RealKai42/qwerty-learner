@@ -1,0 +1,100 @@
+[
+ [
+  {
+   "en": "You have probably noticed that a moving object will usually slow down and stop unless some effort is made to keep it moving.",
+   "zh": "你大概注意到了，一个运动的物体，如果没有人用力让它继续运动，通常会慢下来并最终停止。"
+  },
+  {
+   "en": "The key to understanding why, for example, a sliding box slows down (seemingly on its own) is",
+   "zh": "以滑动的箱子为例，要弄明白它为什么会慢下来（看上去像是自己慢下来的），关键在于"
+  },
+  {
+   "en": "to first understand that a net external force acts on the box to make the box slow down.",
+   "zh": "首先弄清楚：有一个合外力作用在箱子上，使它减速。"
+  },
+  {
+   "en": "Without this net external force, the box would continue to slide at a constant velocity (as stated in Newton's first law of motion).",
+   "zh": "如果没有这个合外力，箱子就会以恒定的速度继续滑动（这正是牛顿第一运动定律所说的）。"
+  },
+  {
+   "en": "What force acts on the box to slow it down?",
+   "zh": "那么，是什么力使箱子减速的呢？"
+  },
+  {
+   "en": "This force is called friction.",
+   "zh": "这个力叫作摩擦力。"
+  },
+  {
+   "en": "Generally, friction is an external force that acts opposite to the direction of relative motion or to prevent slipping.",
+   "zh": "一般来说，摩擦力是一种外力，它的作用方向与相对运动的方向相反，或者起阻止打滑的作用。"
+  },
+  {
+   "en": "We further identify different types of friction.",
+   "zh": "我们还可以进一步区分不同种类的摩擦力。"
+  },
+  {
+   "en": "Kinetic friction is a force by a surface parallel to the surface that opposes the motion of a sliding object and causes it to slow down.",
+   "zh": "动摩擦力是接触面施加的、与接触面平行的力，它阻碍滑动物体的运动，使其减速。"
+  },
+  {
+   "en": "When the friction prevents the object from sliding, it is called static friction.",
+   "zh": "当摩擦力阻止物体滑动时，它被称为静摩擦力。"
+  },
+  {
+   "en": "Rolling resistance impedes the rolling of a wheel.",
+   "zh": "滚动阻力阻碍车轮的滚动。"
+  },
+  {
+   "en": "Drag opposes and slows the motion of an object through a fluid.",
+   "zh": "阻力阻碍物体在流体中的运动，使它减速。"
+  },
+  {
+   "en": "Think of friction as a resistance to motion that slows things down.",
+   "zh": "可以把摩擦力看作一种让物体慢下来的运动阻力。"
+  }
+ ],
+ [
+  {
+   "en": "Consider an air hockey table.",
+   "zh": "不妨看看气垫冰球桌。"
+  },
+  {
+   "en": "When the air is turned off, the puck slides only a short distance before friction slows it to a stop.",
+   "zh": "关掉气流时，冰球只滑出很短一段距离，摩擦力就会使它停下来。"
+  },
+  {
+   "en": "However, when the air is turned on, it lifts the puck slightly, so the puck experiences very little friction as it moves over the surface.",
+   "zh": "然而，开启气流时，气流会把冰球略微托起，因此冰球在桌面上运动时受到的摩擦力非常小。"
+  },
+  {
+   "en": "With friction almost eliminated, the puck glides along with very little change in speed.",
+   "zh": "摩擦力几乎被消除了，冰球便滑行着，速度几乎没有变化。"
+  },
+  {
+   "en": "On a frictionless surface, the puck would experience no net external force (ignoring air resistance, which is also a form of friction).",
+   "zh": "在一个没有摩擦的表面上，冰球不会受到合外力（忽略空气阻力，空气阻力也是一种摩擦力）。"
+  },
+  {
+   "en": "Additionally, if we know enough about friction, we can accurately predict how quickly objects will slow down.",
+   "zh": "此外，如果我们足够了解摩擦力，就能准确预测物体会以多快的速度减慢。"
+  }
+ ],
+ [
+  {
+   "en": "Inertia is the tendency for an object at rest to remain at rest,",
+   "zh": "惯性是指静止的物体保持静止的趋势，"
+  },
+  {
+   "en": "or for a moving object to remain in motion in a straight line with constant speed.",
+   "zh": "或者运动的物体沿直线以恒定速率继续运动的趋势。"
+  },
+  {
+   "en": "This key property of objects was first described by Galileo.",
+   "zh": "物体的这一关键属性最早由伽利略描述。"
+  },
+  {
+   "en": "Later, Newton incorporated the concept of inertia into his first law, which is often referred to as the law of inertia.",
+   "zh": "后来，牛顿把惯性的概念纳入了他的第一定律，人们常把这条定律称为惯性定律。"
+  }
+ ]
+]

@@ -47,6 +47,27 @@ async function start(page: Page) {
   await expect(page.getByText('按任意键开始')).toBeHidden()
 }
 
+/** Types a wrong letter, and waits until it is gone. Until then, the word takes no keys, however long a busy computer needs. */
+async function typeMistake(page: Page) {
+  // The letter is there for only 300 milliseconds, so the page itself has to look out for it.
+  const mistake = await page.evaluateHandle(() => {
+    const state = { isCleared: false }
+    let wasShown = false
+    const observer = new MutationObserver(() => {
+      const isShown = document.querySelector('[class*="_wrong_"]') !== null
+      if (wasShown && !isShown) {
+        state.isCleared = true
+        observer.disconnect()
+      }
+      wasShown ||= isShown
+    })
+    observer.observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] })
+    return state
+  })
+  await page.keyboard.type('0')
+  await expect.poll(() => mistake.evaluate(({ isCleared }) => isCleared)).toBe(true)
+}
+
 test('the next word plays the sound that was loaded ahead, without a second request', async ({ page }) => {
   const requests = await recordRequests(page)
   await start(page)
@@ -144,8 +165,7 @@ test('a switch never plays the sound that was loaded ahead for another word', as
   }
 
   // A mistake in the first word, for the error book.
-  await page.keyboard.type('0')
-  await page.waitForTimeout(400)
+  await typeMistake(page)
   await typeTwoWords()
 
   await page.getByRole('button', { name: '第 1 章' }).click()

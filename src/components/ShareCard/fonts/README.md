@@ -23,6 +23,7 @@
 - `result.accuracy`、`result.time`
 - `about.slogan`
 - `analysis.share` 里印在图上的字（统计页的分享图）
+- `yearReview.pictures`、`yearReview.summary`（年度回顾的图）
 
 `tests/unit/share-card.spec.ts` 和 `tests/unit/stats-posters.spec.ts` 会检查这些文字里的字都在 `coverage.json` 里。
 

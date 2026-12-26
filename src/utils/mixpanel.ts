@@ -34,7 +34,7 @@ export function recordOpenInfoPanelAction(type: InfoPanelType, location: openInf
   mixpanel.track('openInfoPanel', props)
 }
 
-export type shareType = 'open' | 'download' | 'copy'
+export type shareType = 'open' | 'download' | 'copy' | 'share'
 /** `style` is which of the share pictures was saved or copied. */
 export function recordShareAction(type: shareType, style?: string) {
   mixpanel.track('share', style ? { type, style } : { type })
@@ -43,6 +43,14 @@ export function recordShareAction(type: shareType, style?: string) {
 /** How many missed words of a chapter are practiced once more. It never names a word or a dictionary. */
 export function recordMissedPracticeAction(total: number) {
   mixpanel.track('missed-practice', { total })
+}
+
+/**
+ * A group of sentences, or an article, is typed to the end. Only that it happened: not which one, and not how well. The
+ * address of the page is sent with every event, and has the id of the article, so it is cut.
+ */
+export function recordFinishedText(type: 'sentences' | 'article') {
+  mixpanel.track(type === 'article' ? 'Article' : 'Sentences', { $current_url: window.location.origin + window.location.pathname })
 }
 
 export type analysisType = 'open'
@@ -63,7 +71,7 @@ export function recordErrorBookAction(type: errorBookType) {
   mixpanel.track('error-book', props)
 }
 
-export type DonationSource = 'invite' | 'footer' | 'header' | 'resultScreen' | 'about'
+export type DonationSource = 'invite' | 'footer' | 'header' | 'resultScreen' | 'about' | 'yearReview'
 export type DonationEvent = {
   action: 'show' | 'amount' | 'confirm' | 'close' | 'mute' | 'save-card' | 'open-card' | 'open-alipay' | 'copy-link'
   source: DonationSource

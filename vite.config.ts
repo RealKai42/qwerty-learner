@@ -1,3 +1,4 @@
+import { articleWordsPlugin } from './scripts/articleWords'
 import { examplesPlugin } from './scripts/examples'
 import { meaningsPlugin } from './scripts/meanings'
 import { wordLibraryPlugin } from './scripts/wordLibrary'
@@ -39,6 +40,7 @@ export default defineConfig(async ({ command, mode }) => {
       examplesPlugin() as PluginOption,
       meaningsPlugin() as PluginOption,
       wordLibraryPlugin() as PluginOption,
+      articleWordsPlugin() as PluginOption,
       Icons({
         compiler: 'jsx',
         jsx: 'react',

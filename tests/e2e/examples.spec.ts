@@ -223,7 +223,7 @@ test('a word gets a sentence that fits what each dictionary says it means', asyn
     const words = [
       { ...word, name: 'turkey', trans: ['n. 火鸡'], dict: 'gaokao3500' },
       { ...word, name: 'turkey', trans: ['n. 土耳其（横跨欧亚两洲的国家）'], dict: 'IELTSVocabularyBible' },
-      { ...word, name: 'delusion', trans: ['欺骗； 哄骗 (n.)'], dict: 'cet6' },
+      { ...word, name: 'regimen', trans: ['n. (政治上的)统治'], dict: 'gre3000' },
     ]
     localStorage.setItem('wordBookPractice', JSON.stringify({ words }))
     localStorage.setItem('currentDict', JSON.stringify('word-book'))
@@ -234,7 +234,7 @@ test('a word gets a sentence that fits what each dictionary says it means', asyn
   await typeWord(page, 'turkey')
   await expect(example(page)).toContainText('土耳其')
   await typeWord(page, 'turkey')
-  await expect.poll(() => readWord(page)).toBe('delusion')
+  await expect.poll(() => readWord(page)).toBe('regimen')
   await expect(example(page)).toHaveCount(0)
 })
 

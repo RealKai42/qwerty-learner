@@ -139,6 +139,7 @@ export function useSaveChapterRecord() {
         chapterData: { correctCount, wrongCount, userInputLogs, wordCount, words, wordRecordIds },
         timerData: { time },
         practiceId,
+        isPhone,
       } = typingState
       const correctWordIndexes = userInputLogs.filter((log) => log.correctCount > 0 && log.wrongCount === 0).map((log) => log.index)
 
@@ -153,6 +154,7 @@ export function useSaveChapterRecord() {
         words.length,
         wordRecordIds ?? [],
       )
+      if (isPhone) chapterRecord.isPhone = true
       addChapterRecord(chapterRecord, practiceId).catch((error) => console.error('保存章节记录时出错：', error))
     },
     [currentChapter, dictID, isMissedPractice, isRevision],
@@ -173,6 +175,7 @@ type WordResult = {
   letterMistake: LetterMistakes
   isPeeked?: boolean
   dictation?: WordDictationType
+  firstKeyTime?: number
 }
 
 /**
@@ -188,7 +191,7 @@ export function useCreateWordRecord() {
   const wordBookPractice = useAtomValue(wordBookPracticeAtom)
 
   return useCallback(
-    ({ word, wrongCount, letterTimeArray, letterMistake, isPeeked = false, dictation }: WordResult): WordRecord => {
+    ({ word, wrongCount, letterTimeArray, letterMistake, isPeeked = false, dictation, firstKeyTime }: WordResult): WordRecord => {
       const timing = []
       for (let i = 1; i < letterTimeArray.length; i++) {
         const diff = letterTimeArray[i] - letterTimeArray[i - 1]
@@ -208,6 +211,7 @@ export function useCreateWordRecord() {
       )
       if (isPeeked) wordRecord.isPeeked = true
       if (dictation) wordRecord.dictation = dictation
+      if (firstKeyTime !== undefined) wordRecord.firstKeyTime = firstKeyTime
       return wordRecord
     },
     [currentChapter, dictID, isMissedPractice, isRevision, wordBookPractice.words],

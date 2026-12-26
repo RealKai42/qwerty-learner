@@ -1,6 +1,8 @@
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
 import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
+import { renderPhoneRoutes } from './components/phone/PhoneRoutes'
+import { useIsPhone } from './hooks/useIsPhone'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
@@ -16,33 +18,28 @@ import {
   OwnDictPage,
   SentencePage,
   WordBookPage,
+  YearReviewPage,
 } from './pages'
 import { FriendLinks } from './pages/FriendLinks'
 import TypingPage from './pages/Typing'
 import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { loadPolyfills } from './utils/polyfills'
+import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
 import { isOpenDarkModeAtom } from '@/store'
-import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
 import { useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
-import process from 'process'
 import React, { Suspense, useLayoutEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
-if (process.env.NODE_ENV === 'production') {
-  // for prod
-  mixpanel.init('bdc492847e9340eeebd53cc35f321691')
-} else {
-  // for dev
-  mixpanel.init('5474177127e4767124c123b2d7846e2a', { debug: true })
-}
+// This trial sends nothing to the statistics of the site.
+mixpanel.init('trial', { opt_out_tracking_by_default: true })
 
 function Root() {
   const { i18n } = useTranslation()
@@ -50,6 +47,9 @@ function Root() {
   // In the same frame as the switch that changes it.
   useLayoutEffect(() => applyTheme(darkMode), [darkMode])
 
+  const isPhone = useIsPhone()
+  // For the styles of a phone, before the first paint.
+  useLayoutEffect(() => void document.documentElement.classList.toggle('phone', isPhone), [isPhone])
   const isPhoneWidth = useIsPhoneWidth()
   const aboutPage = i18n.language === 'en' ? <EnglishAboutPage /> : <AboutPage />
 
@@ -59,7 +59,9 @@ function Root() {
         <PageErrorBoundary>
           <Suspense fallback={<Loading />}>
             <Routes>
-              {isPhoneWidth ? (
+              {isPhone ? (
+                renderPhoneRoutes(aboutPage)
+              ) : isPhoneWidth ? (
                 <Route path="/*" element={<Navigate to="/mobile" replace />} />
               ) : (
                 <>
@@ -85,6 +87,8 @@ function Root() {
                       }
                     />
                   ))}
+                  {/* It takes the whole window. */}
+                  <Route path={REVIEW_PATH} element={<YearReviewPage />} />
                   <Route element={<PageShellRoute />}>
                     <Route path="/gallery" element={<GalleryPage />} />
                     <Route path="/import-dict" element={<ImportDictPage />} />
@@ -100,7 +104,7 @@ function Root() {
                 </>
               )}
               <Route path="/about" element={aboutPage} />
-              {/* Where phones land. Unlike /about, it makes room for the practice once the window is wide enough. */}
+              {/* Where narrow windows land. Unlike /about, it makes room for the practice once the window is wide enough. */}
               <Route path="/mobile" element={isPhoneWidth ? aboutPage : <Navigate to="/" replace />} />
             </Routes>
           </Suspense>
@@ -109,7 +113,6 @@ function Root() {
       <AutoSaveDialog />
       <AutoSaveWatcher />
       <Notice />
-      <Analytics />
     </React.StrictMode>
   )
 }

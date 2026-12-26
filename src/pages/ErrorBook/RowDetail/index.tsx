@@ -8,6 +8,8 @@ import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
+import { useCloseOnBack } from '@/hooks/useCloseOnBack'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { db } from '@/utils/db'
@@ -26,6 +28,7 @@ export default function RowDetail({ currentRowDetail, allRecords }: RowDetailPro
   const { t } = useTranslation()
   const setCurrentRowDetail = useSetAtom(currentRowDetailAtom)
   const openerRef = useRef<Element | null>(null)
+  useCloseOnBack(useIsPhone() && currentRowDetail !== null, () => setCurrentRowDetail(null))
   // The content stays while the dialog fades out.
   const shownRef = useRef(currentRowDetail)
   if (currentRowDetail) shownRef.current = currentRowDetail
@@ -35,7 +38,7 @@ export default function RowDetail({ currentRowDetail, allRecords }: RowDetailPro
     <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && setCurrentRowDetail(null)}>
       <DialogContent
         aria-describedby={undefined}
-        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12"
+        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12 phone:px-5"
         onOpenAutoFocus={() => (openerRef.current = document.activeElement)}
         onCloseAutoFocus={(event) => {
           event.preventDefault()

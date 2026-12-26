@@ -114,11 +114,15 @@ function scorePiece(piece: string, fields: SearchField[], isWholeWordOfQuery: bo
 
 /** Score a word of the query, or return null. 「考研红宝书」 matches as 考研 and 红宝书. */
 function scoreWord({ text, starts }: SearchText, fields: SearchField[], isOnlyWord: boolean): { score: number; isFiller: boolean } | null {
-  const failed = new Set<number>()
+  type Score = { score: number; isFiller: boolean }
+  const known = new Map<number, Score | null>()
 
-  const scoreFrom = (from: number): { score: number; isFiller: boolean } | null => {
+  /** The best way to cut the rest of the word: 「人教版三年级」 is in the description in one piece, but 人教版 and 三年级 in the name say more. */
+  const scoreFrom = (from: number): Score | null => {
     if (from === text.length) return { score: 0, isFiller: true }
-    if (failed.has(from)) return null
+    const before = known.get(from)
+    if (before !== undefined) return before
+    let best: Score | null = null
     for (let end = text.length; end > from; end--) {
       if (end < text.length && !starts[end]) continue
       const piece = text.slice(from, end)
@@ -128,17 +132,13 @@ function scoreWord({ text, starts }: SearchText, fields: SearchField[], isOnlyWo
       const score = isMeaningful ? scorePiece(piece, fields, isWholeWord) : 0
       if (!score && !FILLERS.has(piece)) continue
       const rest = scoreFrom(end)
-      if (rest)
-        return {
-          score:
-            (FILLERS.has(piece) && !(isWholeWord && isOnlyWord) ? 0 : score * piece.length) +
-            rest.score -
-            (end < text.length ? CUT_PENALTY : 0),
-          isFiller: !score && rest.isFiller,
-        }
+      if (!rest) continue
+      const total =
+        (FILLERS.has(piece) && !(isWholeWord && isOnlyWord) ? 0 : score * piece.length) + rest.score - (end < text.length ? CUT_PENALTY : 0)
+      if (!best || total > best.score) best = { score: total, isFiller: !score && rest.isFiller }
     }
-    failed.add(from)
-    return null
+    known.set(from, best)
+    return best
   }
 
   const result = scoreFrom(0)

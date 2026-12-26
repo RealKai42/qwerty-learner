@@ -6,6 +6,7 @@ import Bars from './Bars'
 import { useShowTip } from './HoverTips'
 import { Figure, Section, Switch } from './Section'
 import { SECONDARY_BUTTON } from '@/components/ui/styles'
+import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useListPractice } from '@/hooks/useListPractice'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
 import { currentDictInfoAtom } from '@/store'
@@ -13,7 +14,8 @@ import { showNotice } from '@/store/noticeAtom'
 import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { useAtomValue } from 'jotai'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import type { PointerEvent } from 'react'
+import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
@@ -89,7 +91,7 @@ function Fingers({ fingers, mode, worst }: { fingers: (KeyStat | undefined)[]; m
                     background: `var(--stage-${hand * 4 + i === worst ? 2 : 1})`,
                   }}
                 />
-                {names[hand * 4 + i]}
+                <span className="self-center whitespace-nowrap">{names[hand * 4 + i]}</span>
               </div>
             ))}
           </div>
@@ -107,14 +109,7 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
   const showTip = useShowTip()
   const { start } = useListPractice()
   const [isPreparing, setIsPreparing] = useState(false)
-  // The dictionaries can take a while. A practice must not open after the user has left.
-  const isOpenRef = useRef(true)
-  useEffect(() => {
-    isOpenRef.current = true
-    return () => {
-      isOpenRef.current = false
-    }
-  }, [])
+  const isOpenRef = useIsOpenRef()
 
   const startPractice = async () => {
     setIsPreparing(true)
@@ -135,17 +130,20 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
     <div className="mt-9">
       <Figure title={t('analysis.mistakes.title')} note={t('analysis.mistakes.note')}>
         <ul className="flex flex-wrap gap-2">
-          {words.map((word) => (
-            <li
-              key={word.word}
-              onPointerMove={(event) =>
-                showTip(event, { title: word.word, word, detail: t('analysis.mistakes.tip', { total: word.mistakeCount }) })
-              }
-              className="max-w-full cursor-default truncate rounded-lg bg-indigo-50 px-3 py-1.5 text-base text-gray-900 dark:bg-indigo-500/20 dark:text-gray-100"
-            >
-              {word.word}
-            </li>
-          ))}
+          {words.map((word) => {
+            const show = (event: PointerEvent) =>
+              showTip(event, { title: word.word, word, detail: t('analysis.mistakes.tip', { total: word.mistakeCount }) })
+            return (
+              <li
+                key={word.word}
+                onPointerMove={show}
+                onPointerUp={show}
+                className="max-w-full cursor-default truncate rounded-lg bg-indigo-50 px-3 py-1.5 text-base text-gray-900 dark:bg-indigo-500/20 dark:text-gray-100"
+              >
+                {word.word}
+              </li>
+            )
+          })}
         </ul>
         <button type="button" className={`mt-4 ${SECONDARY_BUTTON}`} disabled={isPreparing} onClick={startPractice}>
           {isPreparing ? t('errorBook.preparing') : t('analysis.mistakes.practice', { total: words.length })}
@@ -199,7 +197,9 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
       // The picture is about the mistakes.
       share={mode === 'missRate' ? 'key' : undefined}
       title={title}
-      note={`${note}${textsNote}`}
+      note={`${note}${textsNote}${stats.hasPhone ? t('analysis.keys.noPhone') : ''}${
+        stats.hasDictation ? t('analysis.keys.noDictation') : ''
+      }`}
       actions={
         <Switch
           label={t('analysis.keys.mode')}

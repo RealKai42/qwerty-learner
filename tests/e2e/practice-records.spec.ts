@@ -1,21 +1,6 @@
+import { readTable } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import { read, utils } from 'xlsx'
-
-const readTable = (page: Page, name: 'wordRecords' | 'chapterRecords') =>
-  page.evaluate(
-    (name) =>
-      new Promise<Record<string, unknown>[]>((resolve) => {
-        const open = indexedDB.open('RecordDB')
-        open.onsuccess = () => {
-          const request = open.result.transaction(name).objectStore(name).getAll()
-          request.onsuccess = () => {
-            open.result.close()
-            resolve(request.result)
-          }
-        }
-      }),
-    name,
-  )
 
 /** Opens the practice with only these words. CET-6 is used, because the first chapter of CET-4 is built in. */
 async function openWords(page: Page, names: string[]) {
@@ -100,6 +85,83 @@ test('a record tells whether the word was typed from memory', async ({ page }) =
     ['remote', 'hideAll'],
     ['salary', undefined],
   ])
+})
+
+test('a record tells how long the first key took, right or wrong, but not after a start or a pause', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'salary', 'fossil', 'hockey'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await page.waitForTimeout(400)
+  // This word was in view before the practice started.
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('remote')
+  await page.waitForTimeout(700)
+  await page.keyboard.type('remote', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('salary')
+  await page.waitForTimeout(700)
+  await page.keyboard.press('z')
+  await page.waitForTimeout(2000)
+  await page.keyboard.type('salary', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('fossil')
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')))
+  await expect(page.getByText(/按任意键/)).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type('fossil', { delay: 40 })
+  // A pause after the first key does not take its time away.
+  await expect.poll(() => readWord(page)).toBe('hockey')
+  await page.waitForTimeout(700)
+  await page.keyboard.type('hoc', { delay: 40 })
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')))
+  await expect(page.getByText(/按任意键/)).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type('key', { delay: 40 })
+  await expect(result(page)).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(5)
+
+  const records = await readTable(page, 'wordRecords')
+  const times = records.map(({ firstKeyTime }) => firstKeyTime as number | undefined)
+  expect(times.map((time) => time !== undefined)).toEqual([false, true, true, false, true])
+  for (const index of [1, 2, 4]) {
+    expect(times[index]).toBeGreaterThanOrEqual(700)
+    expect(times[index]).toBeLessThan(2000)
+    expect(Number.isInteger(times[index])).toBe(true)
+  }
+  // The gaps between the letters are what they were before.
+  expect(records.map(({ timing }) => (timing as number[]).length)).toEqual([5, 5, 5, 5, 5])
+  expect('firstKeyTime' in records[0]).toBe(false)
+})
+
+test('a word that is left with a mistake keeps how it was typed', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'salary', 'fossil'])
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Control+v')
+  await expect.poll(() => readWord(page)).toBe('______')
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('cancel', { delay: 40 })
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(1)
+  await page.waitForTimeout(500)
+  await page.keyboard.press('z')
+  // Saved at once, before the end of the word.
+  await expect.poll(async () => (await readTable(page, 'wordRecords'))[1]).toMatchObject({ word: 'remote', dictation: 'hideAll' })
+  await page.waitForTimeout(400)
+  await page.keyboard.press('Control+Shift+ArrowRight')
+  await page.waitForTimeout(300)
+  await page.keyboard.press('Control+v')
+  await expect.poll(() => readWord(page)).toBe('salary')
+  await page.waitForTimeout(300)
+  await page.keyboard.press('z')
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(3)
+  await page.reload()
+  await expect.poll(() => readWord(page)).not.toBe('')
+
+  const [, dictated, copied] = await readTable(page, 'wordRecords')
+  expect(dictated).toMatchObject({ word: 'remote', wrongCount: 1, dictation: 'hideAll' })
+  expect(dictated.firstKeyTime).toBeGreaterThan(300)
+  expect(copied).toMatchObject({ word: 'salary', wrongCount: 1 })
+  expect(copied.dictation).toBeUndefined()
+  expect(copied.firstKeyTime).toBeGreaterThan(200)
 })
 
 const shownSeconds = async (page: Page) => {

@@ -2,8 +2,7 @@
 // A word without a name crashes the typing page, so catch it before deploying.
 const fs = require('fs')
 const path = require('path')
-const ts = require('typescript')
-const { listDictionaries, readJson, readWords } = require('./dictionaries')
+const { listDictionaries, loadResource, readJson, readWords } = require('./dictionaries')
 const { LIBRARY, OTHER_MEANINGS, listEnglishDictionaries, meaningKey } = require('./examples')
 
 const root = path.join(__dirname, '..')
@@ -105,10 +104,22 @@ listEnglishDictionaries().forEach(({ url }) =>
   readWords(url).forEach(({ name, trans }) => meanings.set(name, (meanings.get(name) ?? new Set()).add(meaningKey(trans)))),
 )
 
+/** Whether the sentence has the word, found as src/utils/exampleWord.ts finds it. */
+const hasWord = (sentence, form) => {
+  if (/^[a-z]+(?:-[a-z]+)*$/.test(form)) return sentence.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)
+  const lower = sentence.toLowerCase()
+  const isLetter = (character) => character !== undefined && /[a-z]/.test(character)
+  for (let at = lower.indexOf(form); form && at >= 0; at = lower.indexOf(form, at + 1)) {
+    if (!isLetter(lower[at - 1]) && !isLetter(lower[at + form.length])) return true
+  }
+  return false
+}
+
 const checkExample = (position, name, { en, zh, form = name.toLowerCase(), tatoeba }) => {
   // A word that the sentence does not have would not be highlighted, and dictation would give it away.
   if (!en || !zh) errors.push(`${position} is incomplete`)
-  else if (!en.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)) {
+  else if (/\s/.test(form)) errors.push(`${position} is for more than one word, which typing the sentence cannot hide`)
+  else if (!hasWord(en, form)) {
     errors.push(`${position} does not contain ${form}`)
   } else if (zh.split(/[^A-Za-z-]+/).some((part) => [name.toLowerCase(), form].includes(part.toLowerCase()))) {
     errors.push(`${position} gives the word away in its translation, which dictation shows`)
@@ -136,17 +147,6 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
     if (other.en || other.zh) checkExample(position, name, other)
   })
 })
-
-/** Runs a file of src/resources that imports only types. */
-const loadResource = (name) => {
-  const resource = fs.readFileSync(path.join(root, 'src', 'resources', name), 'utf-8')
-  const compiled = { exports: {} }
-  new Function('module', 'exports', ts.transpile(resource, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 }))(
-    compiled,
-    compiled.exports,
-  )
-  return compiled.exports
-}
 
 // Practice records find a corrected word under its new spelling. The old one must be gone, or its records would move too.
 Object.entries(loadResource('renamedWords.ts').renamedWords).forEach(([id, renames]) => {

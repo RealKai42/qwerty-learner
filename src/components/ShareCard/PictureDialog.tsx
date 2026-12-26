@@ -1,13 +1,15 @@
 import type { Card } from './layout'
 import { CARD_WIDTH } from './layout'
 import type { Assets } from './paint'
-import { SAVED_SCALE, paintCard, toBlob } from './paint'
+import { paintCard } from './paint'
+import { canSharePicture, usePicture } from './usePicture'
 import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
-import { recordShareAction } from '@/utils'
+import { useCloseOnBack } from '@/hooks/useCloseOnBack'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { Dialog, Transition } from '@headlessui/react'
 import type { KeyboardEvent, ReactNode } from 'react'
-import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
+import { Fragment, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconX from '~icons/tabler/x'
 
@@ -41,11 +43,7 @@ type PictureDialogProps<T extends string> = {
 }
 
 const THUMB_WIDTH = 57
-/** How long the button says that the picture was copied, in milliseconds. */
-const COPIED_TIME = 2000
-export const LARGE = '!h-9 !px-4'
-
-const canCopy = () => typeof ClipboardItem !== 'undefined' && typeof navigator.clipboard?.write === 'function'
+export const LARGE = 'h-9 !px-4'
 
 function Thumb({ card, assets }: { card: Card; assets: Assets }) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -75,53 +73,21 @@ export default function PictureDialog<T extends string>({
   children,
 }: PictureDialogProps<T>) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
+  useCloseOnBack(isPhone && isOpen, onClose)
+  const [canShare] = useState(canSharePicture)
   const primaryRef = useRef<HTMLButtonElement>(null)
   const groupRef = useRef<HTMLDivElement>(null)
 
-  const [shown, setShown] = useState<{ url: string; blob: Blob; card: Card }>()
-  const [hasPaintFailed, setHasPaintFailed] = useState(false)
-  /** What to do as soon as the picture that the user chose is there. */
-  const [queued, setQueued] = useState<'copy' | 'save'>()
-  const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle')
-
   const card = options.find(({ id }) => id === selected)?.card
-
-  // The preview is the file that is saved, so the two cannot differ.
-  useEffect(() => {
-    if (!card || !assets) return
-    let isCurrent = true
-    setHasPaintFailed(false)
-    const canvas = document.createElement('canvas')
-    try {
-      paintCard(canvas, card, assets, SAVED_SCALE)
-    } catch {
-      setHasPaintFailed(true)
-      return
-    }
-    toBlob(canvas).then(
-      (blob) => {
-        if (!isCurrent) return
-        setCopyState('idle')
-        setShown({ url: URL.createObjectURL(blob), blob, card })
-      },
-      () => isCurrent && setHasPaintFailed(true),
-    )
-    return () => {
-      isCurrent = false
-    }
-  }, [card, assets])
-
-  const shownUrl = shown?.url
-  useEffect(() => {
-    if (!shownUrl) return
-    return () => URL.revokeObjectURL(shownUrl)
-  }, [shownUrl])
-
-  useEffect(() => {
-    if (copyState !== 'copied') return
-    const timer = window.setTimeout(() => setCopyState('idle'), COPIED_TIME)
-    return () => window.clearTimeout(timer)
-  }, [copyState])
+  const { shown, isReady, hasPaintFailed, copyState, hasCopy, press } = usePicture({
+    card,
+    assets,
+    getFileName,
+    trackedStyle,
+    isWaiting,
+    isPhone,
+  })
 
   // With many pictures, the chosen one can be outside of the row.
   const hasOptions = options.length > 0 && !!assets
@@ -131,39 +97,6 @@ export default function PictureDialog<T extends string>({
     if (!row || !button) return
     row.scrollLeft = button.offsetLeft + button.offsetWidth / 2 - row.clientWidth / 2
   }, [selected, hasOptions])
-
-  /** Whether the picture on show is the one that the user chose, or stays because the other did not load. */
-  const isReady = shown !== undefined && shown.card === card && !isWaiting
-
-  const copy = useCallback(async () => {
-    if (!shown) return
-    try {
-      await navigator.clipboard.write([new ClipboardItem({ 'image/png': shown.blob })])
-      setCopyState('copied')
-      recordShareAction('copy', trackedStyle)
-    } catch {
-      setCopyState('failed')
-    }
-  }, [shown, trackedStyle])
-
-  const save = useCallback(async () => {
-    if (!shown) return
-    const { saveAs } = await import('file-saver')
-    saveAs(shown.blob, getFileName())
-    recordShareAction('download', trackedStyle)
-  }, [shown, getFileName, trackedStyle])
-
-  useEffect(() => {
-    if (!queued || !isReady) return
-    setQueued(undefined)
-    if (queued === 'copy') copy()
-    else save()
-  }, [queued, isReady, copy, save])
-  /** An early press waits, so that it never takes the picture before. The browsers want the copying in the click itself. */
-  const press = (action: 'copy' | 'save') => {
-    if (!isReady) return shown && setQueued(action)
-    return action === 'copy' ? copy() : save()
-  }
 
   /** The arrows go through the pictures from everywhere in the dialog. */
   const onKeyDown = (event: KeyboardEvent) => {
@@ -178,7 +111,8 @@ export default function PictureDialog<T extends string>({
     if (groupRef.current?.contains(document.activeElement)) buttons?.[options.indexOf(next)]?.focus({ preventScroll: true })
   }
 
-  const hasCopy = canCopy()
+  // An iPhone puts a download into its files. Its list of apps is the way to the photos.
+  const savesByShare = canShare && /iPhone|iPod/.test(navigator.userAgent)
   const hasNoPicture = !shown && (hasFailed || hasPaintFailed)
   // A disabled button cannot take the focus that the dialog opens with, so these only look and say that they wait.
   const waiting = shown ? '' : 'cursor-default opacity-40'
@@ -194,7 +128,7 @@ export default function PictureDialog<T extends string>({
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
               <Dialog.Panel
-                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl dark:bg-gray-800"
+                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-5 phone:pt-12 dark:bg-gray-800"
                 onKeyDown={onKeyDown}
               >
                 <Dialog.Title className="sr-only">{title}</Dialog.Title>
@@ -209,7 +143,7 @@ export default function PictureDialog<T extends string>({
                 </button>
 
                 {/* In a low window, the picture gives way, so that the buttons stay on the screen. */}
-                <div className="mx-auto flex aspect-[3/4] h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] dark:bg-gray-700">
+                <div className="mx-auto flex aspect-[3/4] h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-22rem))] dark:bg-gray-700">
                   {shown ? (
                     <img
                       src={shown.url}
@@ -235,7 +169,7 @@ export default function PictureDialog<T extends string>({
                   ref={groupRef}
                   role="group"
                   aria-label={groupLabel}
-                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-5 phone:px-5 [&::-webkit-scrollbar]:hidden"
                 >
                   {assets &&
                     options.map(({ id, name, card }) => (
@@ -263,7 +197,23 @@ export default function PictureDialog<T extends string>({
                 </div>
 
                 <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5">
-                  {hasCopy && (
+                  {isPhone && (
+                    <button
+                      ref={primaryRef}
+                      type="button"
+                      className={`${PRIMARY_BUTTON} w-full phone:h-12 phone:text-base ${waiting}`}
+                      aria-disabled={!shown}
+                      onClick={() => press(savesByShare ? 'share' : 'save')}
+                    >
+                      {t(savesByShare ? 'phone.saveOrShare' : 'phone.saveImage')}
+                    </button>
+                  )}
+                  {isPhone && canShare && !savesByShare && (
+                    <button type="button" className={`${OUTLINE_BUTTON} ${waiting}`} aria-disabled={!shown} onClick={() => press('share')}>
+                      {t('analysis.share.button')}
+                    </button>
+                  )}
+                  {!isPhone && hasCopy && (
                     <button
                       ref={primaryRef}
                       type="button"
@@ -274,19 +224,24 @@ export default function PictureDialog<T extends string>({
                       {t(copyState === 'copied' ? 'share.copied' : 'share.copy')}
                     </button>
                   )}
-                  <button
-                    ref={hasCopy ? undefined : primaryRef}
-                    type="button"
-                    className={`${hasCopy ? OUTLINE_BUTTON : PRIMARY_BUTTON} ${LARGE} ${waiting}`}
-                    aria-disabled={!shown}
-                    onClick={() => press('save')}
-                  >
-                    {t('share.save')}
-                  </button>
+                  {!isPhone && (
+                    <button
+                      ref={hasCopy ? undefined : primaryRef}
+                      type="button"
+                      className={`${hasCopy ? OUTLINE_BUTTON : PRIMARY_BUTTON} ${LARGE} ${waiting}`}
+                      aria-disabled={!shown}
+                      onClick={() => press('save')}
+                    >
+                      {t('share.save')}
+                    </button>
+                  )}
                   {children}
                 </div>
                 <p role="status" className="mt-2 min-h-[1.25rem] text-center text-[13px] text-gray-500 dark:text-gray-400">
-                  {copyState === 'failed' ? t('share.copyFailed') : shown && (hasPaintFailed ? t('share.failed') : hasFailed && failedNote)}
+                  {copyState === 'failed'
+                    ? t('share.copyFailed')
+                    : shown &&
+                      (hasPaintFailed ? t('share.failed') : hasFailed && failedNote ? failedNote : isPhone && t('phone.pressImage'))}
                 </p>
               </Dialog.Panel>
             </Transition.Child>

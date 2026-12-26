@@ -7,11 +7,13 @@ import { getStartOfNextVolume, useDictPlace } from '../hooks/useDictPlace'
 import useErrorWordData from '../hooks/useErrorWords'
 import useOpenChapter from '../hooks/useOpenChapter'
 import { getNeighbor } from '../shelves'
+import PracticedWords from './PracticedWords'
 import { DialogTitle } from '@/components/ui/dialog'
 import { GHOST_BUTTON, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
 import { useNextPageState } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
@@ -45,6 +47,7 @@ type DictDetailProps = {
 
 export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const nextPageState = useNextPageState()
   const { place, isAtEnd, isPracticed, isLoading: isPlaceLoading } = useDictPlace(dict)
   const openChapter = useOpenChapter()
@@ -81,7 +84,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
   )
 
   return (
-    <div className="flex flex-col text-gray-800 dark:text-gray-300">
+    <div className="flex min-w-0 flex-col text-gray-800 dark:text-gray-300">
       <div className="flex flex-wrap items-start gap-x-3 pr-8">
         <DialogTitle className="mr-auto text-[22px] font-semibold leading-8 text-gray-900 dark:text-gray-100">
           {getDictionaryName(dict)}
@@ -113,7 +116,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
           </div>
         )}
       </div>
-      {isCustomDictId(dict.id) && (
+      {isCustomDictId(dict.id) && !isPhone && (
         <Link to={`/own-dict?id=${dict.id}`} state={nextPageState} className={`absolute right-14 top-3.5 ${GHOST_BUTTON}`}>
           <IconPencil className="-ml-0.5 mr-1.5 h-4 w-4" aria-hidden />
           {t('gallery.edit')}
@@ -123,27 +126,29 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
         {[getOwnDescription(dict), t('gallery.words', { words: dict.length, chapters: dict.chapterCount })].filter(Boolean).join(' · ')}
       </p>
       <FirstWords dictionary={dict} />
-      <div className="mb-3.5 mt-4 flex items-center justify-between gap-3">
+      <PracticedWords dictionary={dict} />
+      <div className="mb-3.5 mt-4 flex items-center justify-between gap-3 phone:flex-wrap-reverse">
         <ToggleGroup
           type="single"
           value={curTab}
           onValueChange={handleTabChange}
           aria-label={t('gallery.content')}
-          className="shrink-0 justify-start gap-1"
+          // A single tab on a phone would look like a button that does nothing.
+          className={`shrink-0 justify-start gap-1 ${hasTabs ? '' : 'phone:hidden'}`}
         >
           {(hasTabs ? tabs : tabs.slice(0, 1)).map(({ value, name }) => (
             <ToggleGroupItem
               key={value}
               value={value}
               disabled={curTab === value}
-              className="h-8 px-3 text-gray-600 disabled:opacity-100 data-[state=on]:text-gray-900 dark:text-gray-300 dark:data-[state=on]:bg-gray-700 dark:data-[state=on]:text-gray-100"
+              className="h-8 px-3 text-gray-600 disabled:opacity-100 data-[state=on]:text-gray-900 phone:h-11 dark:text-gray-300 dark:data-[state=on]:bg-gray-700 dark:data-[state=on]:text-gray-100"
             >
               {t(name)}
             </ToggleGroupItem>
           ))}
         </ToggleGroup>
         {!isPlaceLoading && curTab === Tab.Chapters && (
-          <div className="flex min-w-0 gap-2">
+          <div className="flex min-w-0 gap-2 phone:w-full phone:[&>button]:h-12 phone:[&>button]:flex-1 phone:[&>button]:text-base">
             {isAtEnd && (
               <button type="button" className={next ? SECONDARY_BUTTON : PRIMARY_BUTTON} onClick={() => start(0)}>
                 {t('gallery.startAgain')}
@@ -171,13 +176,13 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
         )}
       </div>
       {/* With tabs, the height stays the same in each of them. */}
-      <Tabs value={curTab} className={`w-full ${hasTabs ? 'h-[min(30rem,60vh)]' : ''}`}>
+      <Tabs value={curTab} className={`w-full ${hasTabs ? 'h-[min(30rem,60vh)] phone:h-[46dvh]' : ''}`}>
         <TabsContent value={Tab.Chapters} className="mt-0 h-full">
           <ChapterList
             dictionary={dict}
             current={chapter}
             progress={place?.progress}
-            className={hasTabs ? 'max-h-full' : 'max-h-[min(30rem,60vh)]'}
+            className={hasTabs ? 'max-h-full' : 'max-h-[min(30rem,60vh)] phone:max-h-[52dvh]'}
             onOpen={startChosen}
           />
         </TabsContent>

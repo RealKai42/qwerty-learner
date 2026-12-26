@@ -18,10 +18,12 @@ import {
   RetypePicture,
   ReviewPicture,
   SentencePicture,
+  SlipPicture,
 } from './pictures'
 import { useLeaveWithEscape } from './useLeaveWithEscape'
 import logo from '@/assets/logo.svg'
 import Slogan from '@/components/Slogan'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import IconShuffle from '~icons/tabler/arrows-shuffle'
 import IconBookmark from '~icons/tabler/bookmark'
 import IconBrandVscode from '~icons/tabler/brand-vscode'
@@ -31,18 +33,18 @@ import IconMoon from '~icons/tabler/moon'
 import IconMusic from '~icons/tabler/music'
 import IconRepeat from '~icons/tabler/repeat'
 
-const READERS = [
+const READERS: { title: string; description: string; onPhone?: string }[] = [
   { title: '准备考试的人', description: '四六级、考研、雅思、托福、GRE，词典都在里面。' },
   { title: '每天用英文工作的人', description: '写邮件、写文档，不再打到一半想不起怎么拼。' },
   { title: '写代码的人', description: '变量名、常用 API，越打越顺手。' },
-  { title: '上学的孩子', description: '跟着课本练，一册一本，顺便学会打字。' },
+  { title: '上学的孩子', description: '跟着课本练，一册一本，顺便学会打字。', onPhone: '跟着课本练，一册一本。' },
 ]
 
-const MORE_FEATURES = [
+const MORE_FEATURES: { Icon: typeof IconShuffle; title: string; description: string; isForComputer?: boolean }[] = [
   { Icon: IconBookmark, title: '生词本', description: '遇到想记的词，点一下收藏，之后单独练。' },
   { Icon: IconMusic, title: '14 种键盘声', description: '青轴、茶轴、黑轴，挑一个喜欢的。' },
   { Icon: IconRepeat, title: '单词循环', description: '难记的词，一次多打几遍再往下走。' },
-  { Icon: IconHandFinger, title: '指法图示', description: '哪根手指按哪个键，照着图就能学。' },
+  { Icon: IconHandFinger, title: '指法图示', description: '哪根手指按哪个键，照着图就能学。', isForComputer: true },
   { Icon: IconShuffle, title: '打乱顺序', description: '不靠前后顺序猜，记得更牢。' },
   { Icon: IconMoon, title: '深色模式', description: '晚上练习，眼睛也舒服。' },
   { Icon: IconDownload, title: '备份和导入', description: '换电脑时，练习记录可以一起带走。' },
@@ -72,10 +74,16 @@ const QUOTES = [
 ]
 
 const QUESTIONS = [
-  { question: '需要注册吗？', answer: '不用。打开网页，按任意键就能开始。' },
-  { question: '手机上能用吗？', answer: '练习需要键盘，请在电脑上打开。平板接上键盘也可以。手机接上键盘后，把屏幕横过来就能练习。' },
-  { question: '打字很慢，能用吗？', answer: '能。没有时间限制，慢慢打对就好。不熟悉键盘，可以打开指法图示。' },
-  { question: '换电脑了，记录怎么办？', answer: '在设置里存一份备份，到新电脑上选择这个文件。两台电脑的记录会合在一起。' },
+  { question: '需要注册吗？', answer: '不用。打开网页就能开始。' },
+  {
+    question: '手机上能用吗？',
+    answer: '能。手机版自带键盘，打开就能打单词。打句子、打文章和导入词库，请在电脑上打开。平板接上键盘也可以。',
+  },
+  { question: '打字很慢，能用吗？', answer: '能。没有时间限制，慢慢打对就好。在电脑上不熟悉键盘，可以打开指法图示。' },
+  {
+    question: '换电脑，或者换到手机上，记录怎么办？',
+    answer: '记录存在每台设备自己的浏览器里，不会自动过去。在设置里存一份备份，到另一台设备上选择这个文件，两边的记录会合在一起。',
+  },
   { question: '没有我要的词典怎么办？', answer: '可以到 GitHub 上告诉我们，也可以自己贡献一本。' },
   {
     question: '真的免费吗？',
@@ -92,6 +100,7 @@ const WRAPPER = 'mx-auto max-w-[1080px] px-5 md:px-6'
 /** What the site is and what it does. Phones land here, and the footer of the practice page links to it. */
 export default function AboutPage() {
   useLeaveWithEscape()
+  const isPhone = useIsPhone()
 
   return (
     <div className="w-full select-text overflow-x-clip bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
@@ -120,19 +129,29 @@ export default function AboutPage() {
           <section className="pt-[84px] md:pt-[120px]">
             <h2 className={`text-center ${SECTION_TITLE}`}>适合谁用</h2>
             <ul className="mt-7 grid grid-cols-2 gap-x-5 gap-y-6 md:mt-10 md:gap-9 lg:grid-cols-4">
-              {READERS.map(({ title, description }) => (
+              {READERS.map(({ title, description, onPhone }) => (
                 <li key={title}>
                   <h3 className={SMALL_TITLE}>{title}</h3>
-                  <p className={DETAIL}>{description}</p>
+                  <p className={DETAIL}>{(isPhone && onPhone) || description}</p>
                 </li>
               ))}
             </ul>
           </section>
 
           <FeatureGroup title="打一遍，记一遍" description="看着单词，一个字母一个字母地打出来。拼写、发音和意思，一起记住。">
-            <FeatureCard isWide title="打错了，就从头再打" description="错一个字母，整个词重来。手指记住的，都是对的拼法。">
-              <RetypePicture />
-            </FeatureCard>
+            {isPhone ? (
+              <FeatureCard
+                isWide
+                title="按偏了，接着打"
+                description="看着打的时候，手指碰到旁边的键不算你错。真打错了，把那个字母打对就能接着打。"
+              >
+                <SlipPicture />
+              </FeatureCard>
+            ) : (
+              <FeatureCard isWide title="打错了，就从头再打" description="错一个字母，整个词重来。手指记住的，都是对的拼法。">
+                <RetypePicture />
+              </FeatureCard>
+            )}
             <FeatureCard title="一边打，一边听" description="每个词都会读给你听。美音、英音随你选，还可以调快慢。">
               <ListenPicture />
             </FeatureCard>
@@ -157,7 +176,10 @@ export default function AboutPage() {
             </FeatureCard>
           </FeatureGroup>
 
-          <FeatureGroup title="从单词，到句子和文章" description="词记住了，放进句子里再打一遍，才知道它怎么用。">
+          <FeatureGroup
+            title="从单词，到句子和文章"
+            description={`词记住了，放进句子里再打一遍，才知道它怎么用。${isPhone ? '这两种练习在电脑上打。' : ''}`}
+          >
             <FeatureCard title="把单词放回句子里" description="每个词配一句例句。第一遍看着打，第二遍挖空，第二天只看中文。">
               <SentencePicture />
             </FeatureCard>
@@ -172,7 +194,10 @@ export default function AboutPage() {
             <FeatureCard title="练完就有结果" description="正确率、用时、速度，还有这一章打错的词。">
               <ResultPicture />
             </FeatureCard>
-            <FeatureCard title="每一天的努力，都留着" description="哪天练了多少、速度快了没有、哪个键总按错，都能查到。">
+            <FeatureCard
+              title="每一天的努力，都留着"
+              description={`哪天练了多少、速度快了没有${isPhone ? '' : '、哪个键总按错'}，都能查到。`}
+            >
               <HeatmapPicture />
             </FeatureCard>
           </FeatureGroup>
@@ -180,7 +205,7 @@ export default function AboutPage() {
           <section className="pt-[92px] md:pt-[136px]">
             <h2 className={`text-center ${SECTION_TITLE}`}>还有这些，用着更顺手</h2>
             <ul className="mt-8 grid grid-cols-2 gap-x-5 gap-y-7 md:mt-[52px] md:gap-x-9 md:gap-y-11 lg:grid-cols-4">
-              {MORE_FEATURES.map(({ Icon, title, description }) => (
+              {MORE_FEATURES.filter(({ isForComputer }) => !isForComputer || !isPhone).map(({ Icon, title, description }) => (
                 <li key={title}>
                   <Icon className="h-[27px] w-[27px] text-indigo-500 dark:text-indigo-400" aria-hidden />
                   <h3 className={`mt-2 md:mt-3 ${SMALL_TITLE}`}>{title}</h3>

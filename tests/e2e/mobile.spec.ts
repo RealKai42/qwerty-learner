@@ -2,7 +2,6 @@ import { type Page, expect, readWord, test } from './setup'
 
 const COPY_BUTTON = '复制链接，到电脑上打开'
 const phone = { width: 390, height: 844 }
-const landscapePhone = { width: 844, height: 390 }
 const tablet = { width: 820, height: 1180 }
 
 /** Firefox cannot emulate a touch device, so only the media query that the page reads is replaced. */
@@ -10,6 +9,9 @@ async function openOnTouchDevice(page: Page, viewport: { width: number; height: 
   await page.addInitScript(() => {
     const matchMedia = window.matchMedia.bind(window)
     window.matchMedia = (query) => matchMedia(query === '(pointer: coarse)' ? 'all' : query)
+    // Not every browser gives the screen the size of the window.
+    Object.defineProperty(window.screen, 'width', { get: () => window.innerWidth })
+    Object.defineProperty(window.screen, 'height', { get: () => window.innerHeight })
   })
   await page.setViewportSize(viewport)
   await page.goto('/')
@@ -41,10 +43,10 @@ test('the phone page copies the link for a computer', async ({ page, baseURL }) 
   await expect(page.getByRole('button', { name: '已复制' })).toBeVisible()
   expect(await readCopied()).toEqual([`${baseURL}/`])
 
-  // A phone always comes back to this page from the home page, so no link may go there.
   const links = await page.locator('a').evaluateAll((elements) => elements.map((element) => (element as HTMLAnchorElement).href))
   expect(links.length).toBeGreaterThan(0)
-  for (const link of links) expect(link).toMatch(/^https:\/\/(github\.com|marketplace\.visualstudio\.com|beian\.miit\.gov\.cn)\//)
+  const outside = links.filter((link) => ![`${baseURL}/`, `${baseURL}/gallery`].includes(link))
+  for (const link of outside) expect(link).toMatch(/^https:\/\/(github\.com|marketplace\.visualstudio\.com|beian\.miit\.gov\.cn)\//)
 })
 
 test('the phone page shows the address when copying fails', async ({ page, baseURL }) => {
@@ -56,35 +58,33 @@ test('the phone page shows the address when copying fails', async ({ page, baseU
   await expect(page.getByText(`${baseURL}/`, { exact: true }).first()).toBeVisible()
 })
 
-for (const [name, viewport] of Object.entries({ 'landscape phone': landscapePhone, tablet })) {
-  test(`a ${name} asks for a keyboard, and practice works once there is one`, async ({ page }) => {
-    let hasAlert = false
-    page.on('dialog', (dialog) => {
-      hasAlert = true
-      dialog.dismiss()
-    })
-    await openOnTouchDevice(page, viewport)
-
-    const notice = page.getByRole('heading', { name: '练习需要键盘', exact: true })
-    await expect(notice).toBeInViewport()
-    await expect(page.getByRole('button', { name: COPY_BUTTON })).toBeInViewport()
-    await expect(page.getByRole('button', { name: '开始', exact: true })).toBeDisabled()
-
-    await page.keyboard.press('a')
-    await expect(notice).toBeHidden()
-    await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeEnabled()
-
-    const word = await readWord(page)
-    await page.keyboard.type(word, { delay: 40 })
-    await expect.poll(() => readWord(page)).not.toBe(word)
-
-    // The keyboard is known now, so a pause does not ask for it again.
-    await page.keyboard.press('Enter')
-    await expect(page.getByText('按任意键继续')).toBeVisible()
-    await expect(notice).toBeHidden()
-    expect(hasAlert).toBe(false)
+test('a tablet asks for a keyboard, and practice works once there is one', async ({ page }) => {
+  let hasAlert = false
+  page.on('dialog', (dialog) => {
+    hasAlert = true
+    dialog.dismiss()
   })
-}
+  await openOnTouchDevice(page, tablet)
+
+  const notice = page.getByRole('heading', { name: '练习需要键盘', exact: true })
+  await expect(notice).toBeInViewport()
+  await expect(page.getByRole('button', { name: COPY_BUTTON })).toBeInViewport()
+  await expect(page.getByRole('button', { name: '开始', exact: true })).toBeDisabled()
+
+  await page.keyboard.press('a')
+  await expect(notice).toBeHidden()
+  await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeEnabled()
+
+  const word = await readWord(page)
+  await page.keyboard.type(word, { delay: 40 })
+  await expect.poll(() => readWord(page)).not.toBe(word)
+
+  // The keyboard is known now, so a pause does not ask for it again.
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键继续')).toBeVisible()
+  await expect(notice).toBeHidden()
+  expect(hasAlert).toBe(false)
+})
 
 test('Enter on a new keyboard starts practice', async ({ page }) => {
   await openOnTouchDevice(page, tablet)
@@ -178,17 +178,6 @@ test('a touch laptop with a mouse can start with a click', async ({ page }) => {
   await expect(page.getByText('按任意键开始')).toBeVisible()
   await page.getByRole('button', { name: '开始', exact: true }).click()
   await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible()
-})
-
-test('turning the phone moves between its page and practice', async ({ page }) => {
-  await openOnTouchDevice(page, phone)
-  await expect(page.getByRole('button', { name: COPY_BUTTON }).first()).toBeVisible()
-
-  await page.setViewportSize(landscapePhone)
-  await expect(page.getByRole('heading', { name: '练习需要键盘', exact: true })).toBeVisible()
-
-  await page.setViewportSize(phone)
-  await expect(page).toHaveURL(/\/mobile$/)
 })
 
 test('a narrow window on a computer asks for more width, not for another computer', async ({ page }) => {

@@ -9,6 +9,8 @@ export type WordRecord = {
   timing?: number[]
   dict?: string
   chapter?: number | null
+  dictation?: string
+  isPhone?: boolean
 }
 export type ChapterRecord = {
   daysAgo: number
@@ -17,6 +19,7 @@ export type ChapterRecord = {
   wordCount?: number
   rightCount?: number
   dict?: string
+  isPhone?: boolean
 }
 
 /** Opens the statistics with these records, oldest first. */
@@ -38,8 +41,9 @@ export async function openWithRecords(page: Page, words: WordRecord[], chapters:
         const open = indexedDB.open('RecordDB')
         open.onsuccess = () => {
           const transaction = open.result.transaction(['wordRecords', 'chapterRecords'], 'readwrite')
-          words.forEach(({ word, daysAgo, hour = 20, wrongCount = 0, mistakes = {}, timing, dict = 'cet4', chapter = 0 }) =>
+          words.forEach(({ word, daysAgo, hour = 20, wrongCount = 0, mistakes = {}, timing, dict = 'cet4', chapter = 0, ...more }) =>
             transaction.objectStore('wordRecords').add({
+              ...more,
               word,
               dict,
               chapter,
@@ -49,8 +53,9 @@ export async function openWithRecords(page: Page, words: WordRecord[], chapters:
               timeStamp: getTimeStamp(daysAgo, hour),
             }),
           )
-          chapters.forEach(({ daysAgo, chapter, time, wordCount = 20, rightCount = 20, dict = 'cet4' }) =>
+          chapters.forEach(({ daysAgo, chapter, time, wordCount = 20, rightCount = 20, dict = 'cet4', ...more }) =>
             transaction.objectStore('chapterRecords').add({
+              ...more,
               dict,
               chapter,
               time,

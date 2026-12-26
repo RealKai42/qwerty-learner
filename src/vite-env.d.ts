@@ -9,3 +9,5 @@ declare const EXAMPLES: { version: string; without: string[] }
 /** The version in the names of the files with the meanings of common words. */
 declare const MEANINGS_VERSION: string
 declare const WORD_LIBRARY_VERSION: string
+/** The version in the name of the file with the words of the articles. */
+declare const ARTICLE_WORDS_VERSION: string

@@ -67,7 +67,7 @@ export default function EntryList({ name, entries, language, removeText, getRemo
             key={`${language}-${page}`}
             ref={scrollRef}
             tabIndex={-1}
-            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none"
+            className="customized-scrollbar scroll-fade -mx-2.5 mt-5 flex-1 select-text overflow-y-auto pb-6 outline-none phone:-mx-4 phone:mt-0 phone:overscroll-contain phone:px-4"
           >
             {pageEntries.map((entry) => (
               <WordBookRow key={`${entry.name}-${entry.notation}`} entry={entry} removeText={removeText} onRemove={() => remove(entry)} />
