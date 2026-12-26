@@ -1,10 +1,12 @@
 import EntryList, { useEntryLanguage } from './EntryList'
 import ExportButton from './ExportButton'
+import { loadCurrentEntries } from './currentEntries'
 import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import PracticeListButtons from '@/components/PracticeListButtons'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useListPractice } from '@/hooks/useListPractice'
 import { hotkeyConfigAtom } from '@/store'
@@ -12,6 +14,7 @@ import { WORD_BOOK_ID } from '@/store/wordBookAtom'
 import { removeFromWordBook, restoreToWordBook, useWordBook } from '@/utils/db/word-book'
 import { formatHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 export default function WordBookPage() {
@@ -22,6 +25,14 @@ export default function WordBookPage() {
 
   // Pronunciation and typing rules belong to a language, so each language is a list of its own.
   const { entries, languages, language, setSelectedLanguage } = useEntryLanguage(allEntries)
+
+  const [isPreparing, setIsPreparing] = useState(false)
+  const isOpenRef = useIsOpenRef()
+  const startPractice = async () => {
+    setIsPreparing(true)
+    const words = await loadCurrentEntries(entries)
+    if (isOpenRef.current) start(WORD_BOOK_ID, words)
+  }
 
   const close = useBackToPractice()
   useLeaveOnEscape(close)
@@ -36,7 +47,7 @@ export default function WordBookPage() {
           {entries.length > 0 && (
             <>
               <ExportButton entries={entries} />
-              <PracticeListButtons listId={WORD_BOOK_ID} onStart={() => start(WORD_BOOK_ID, entries)} />
+              <PracticeListButtons listId={WORD_BOOK_ID} isPreparing={isPreparing} onStart={startPractice} />
             </>
           )}
         </>

@@ -6,6 +6,7 @@ import Bars from './Bars'
 import { useShowTip } from './HoverTips'
 import { Figure, Section, Switch } from './Section'
 import { SECONDARY_BUTTON } from '@/components/ui/styles'
+import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useListPractice } from '@/hooks/useListPractice'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
 import { currentDictInfoAtom } from '@/store'
@@ -13,7 +14,7 @@ import { showNotice } from '@/store/noticeAtom'
 import { ERROR_BOOK_ID } from '@/store/wordBookAtom'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { useAtomValue } from 'jotai'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
@@ -107,14 +108,7 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
   const showTip = useShowTip()
   const { start } = useListPractice()
   const [isPreparing, setIsPreparing] = useState(false)
-  // The dictionaries can take a while. A practice must not open after the user has left.
-  const isOpenRef = useRef(true)
-  useEffect(() => {
-    isOpenRef.current = true
-    return () => {
-      isOpenRef.current = false
-    }
-  }, [])
+  const isOpenRef = useIsOpenRef()
 
   const startPractice = async () => {
     setIsPreparing(true)

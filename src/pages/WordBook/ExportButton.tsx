@@ -1,3 +1,4 @@
+import { loadCurrentEntries } from './currentEntries'
 import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -5,7 +6,6 @@ import { showNotice } from '@/store/noticeAtom'
 import { getCurrentDate } from '@/utils'
 import type { IWordBookEntry } from '@/utils/db/record'
 import { stripPhoneticMarks } from '@/utils/phonetic'
-import { toTransList } from '@/utils/wordListFetcher'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import dayjs from 'dayjs'
 import { useState } from 'react'
@@ -20,14 +20,18 @@ export default function ExportButton({ entries }: { entries: IWordBookEntry[] })
   const handleExport = async (bookType: (typeof FORMATS)[number]) => {
     setIsExporting(true)
     try {
-      const [{ utils, write }, { saveAs }] = await Promise.all([import('xlsx'), import('file-saver')])
+      const [{ utils, write }, { saveAs }, currentEntries] = await Promise.all([
+        import('xlsx'),
+        import('file-saver'),
+        loadCurrentEntries(entries),
+      ])
       const sheet = utils.json_to_sheet(
-        entries.map((entry) => {
+        currentEntries.map((entry) => {
           const dict = idDictionaryMap[entry.dict]
           return {
             [t('word.word')]: entry.name,
             [t('wordBook.column.notation')]: entry.notation,
-            [t('word.translation')]: toTransList(entry.trans).join('；'),
+            [t('word.translation')]: entry.trans.join('；'),
             [t('wordBook.column.usPhonetic')]: stripPhoneticMarks(entry.usphone),
             [t('wordBook.column.ukPhonetic')]: stripPhoneticMarks(entry.ukphone),
             [t('word.dictionary')]: dict ? getDictionaryName(dict) : entry.dict,
