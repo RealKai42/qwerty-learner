@@ -71,6 +71,16 @@ test('without the dictionary, the practice starts with the saved meaning', async
   await expect(page.getByText(OLD)).toBeVisible()
 })
 
+test('offline, the practice has the meaning that the page shows', async ({ browser }) => {
+  const page = await openWith(browser, [jack])
+  await page.goto('/word-book')
+  await expect(page.getByRole('listitem')).toContainText('杰克')
+  await page.context().route('**/dicts/jiJiao7-1.json', (route) => route.abort())
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect.poll(() => readWord(page)).toBe('Jack')
+  await expect(page.getByText('杰克（男子名）')).toBeVisible()
+})
+
 test('a dictionary that never answers does not hold up the practice', async ({ browser }) => {
   const page = await openWith(browser, [jack])
   await page.context().route('**/dicts/jiJiao7-1.json', () => undefined)
@@ -83,13 +93,22 @@ test('a dictionary that never answers does not hold up the practice', async ({ b
 test('a word from a dictionary of the user follows what the user writes there', async ({ page }) => {
   await page.goto('/')
   const [word, ...others] = words()
-  await writeDicts(page, { dicts: [dict()], words: [{ ...word, trans: ['水肿'] }, { ...others[0], deleted: true }, ...others.slice(1)] })
+  await writeDicts(page, {
+    dicts: [dict()],
+    words: [{ ...word, trans: ['水肿'] }, { ...others[0], deleted: true }, { ...others[1], trans: [] }, ...others.slice(2)],
+  })
   await writeData(page, {
-    wordBook: [entry('edema', { dict: ID, trans: ['写错了'], addedAt: 2 }), entry('biopsy', { dict: ID, trans: ['旧的'], addedAt: 1 })],
+    wordBook: [
+      entry('edema', { dict: ID, trans: ['写错了'], addedAt: 3 }),
+      entry('biopsy', { dict: ID, trans: ['旧的'], addedAt: 2 }),
+      entry('suture', { dict: ID, trans: ['清空了'], addedAt: 1 }),
+    ],
   })
   await page.goto('/word-book')
   const rows = page.getByRole('listitem')
   await expect(rows.nth(0)).toContainText('水肿')
   // It was taken out of the dictionary, which still knows it for the records.
   await expect(rows.nth(1)).toContainText('释义 biopsy')
+  await expect(rows.nth(2)).toContainText('suture')
+  await expect(rows.nth(2)).not.toContainText('清空了')
 })

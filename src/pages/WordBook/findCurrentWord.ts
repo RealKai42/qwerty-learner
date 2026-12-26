@@ -6,9 +6,7 @@ import type { Word } from '@/typings'
  * once with different meanings, and none of them is the saved one.
  */
 export function findCurrentWord(saved: Word, words: Word[]): Word | undefined {
-  const found = words.filter(
-    ({ name, notation, trans }) => name === saved.name && (notation ?? '') === (saved.notation ?? '') && trans.length > 0,
-  )
+  const found = words.filter(({ name, notation }) => name === saved.name && (notation ?? '') === (saved.notation ?? ''))
   const isAlike = (a: Word) => (b: Word) => String(a.trans) === String(b.trans)
   return found.length > 0 && found.every(isAlike(found[0])) ? found[0] : found.find(isAlike(saved))
 }

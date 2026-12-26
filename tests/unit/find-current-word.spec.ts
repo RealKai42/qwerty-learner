@@ -15,8 +15,9 @@ test.describe('the word that a saved one is in its dictionary now', () => {
     expect(findCurrentWord(saved, [word('jack', ['n. 千斤顶'])])).toBeUndefined()
   })
 
-  test('has lost its meaning, so the saved one stays', () => {
-    expect(findCurrentWord(saved, [word('Jack', [])])).toBeUndefined()
+  test('has no meaning any more, because the user has cleared it', () => {
+    const cleared = word('Jack', [])
+    expect(findCurrentWord(saved, [cleared])).toBe(cleared)
   })
 
   test('is there twice, once with the saved meaning', () => {
