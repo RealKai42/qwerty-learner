@@ -18,7 +18,7 @@ import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { RadioGroup } from '@headlessui/react'
 import type { MouseEvent, ReactNode } from 'react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
@@ -49,6 +49,10 @@ export default function PhoneDonation(props: PhoneDonationProps) {
     const frame = requestAnimationFrame(() => (graceRef.current.from = performance.now()))
     return () => cancelAnimationFrame(frame)
   }, [])
+  useLayoutEffect(() => {
+    // The second of two taps would close the picture before anyone has seen it.
+    if (isThanks) graceRef.current = { from: performance.now(), time: GRACE_TIME.open }
+  }, [isThanks])
   const isOpeningAlipayRef = useRef(false)
   const isEarly = () => performance.now() - graceRef.current.from < graceRef.current.time
 

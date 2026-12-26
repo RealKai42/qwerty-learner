@@ -203,6 +203,25 @@ test('more taps on the way out do not reach what slides past, nor the results', 
   expect(await readHistory(page)).toMatchObject({ supports: [], dismissals: 1 })
 })
 
+for (const [width, height] of [
+  [390, 664],
+  [594, 368],
+  [750, 342],
+]) {
+  test(`more taps on 付好了 do not close the picture on ${width} × ${height}`, async ({ page }) => {
+    await openOnPhone(page)
+    await page.setViewportSize({ width, height })
+    await button(page, '微信').click()
+    await waitForGrace(page)
+    await tapAgainAndAgain(button(page, '付好了'))
+    await expect(button(page, '完成')).toBeVisible()
+    await waitForGrace(page)
+    expect((await readHistory(page)).supports).toHaveLength(1)
+    await button(page, '完成').click()
+    await expect(dialogOf(page)).toHaveCount(0)
+  })
+}
+
 for (const name of ['下次再说', '30 天内不再提醒']) {
   test(`two taps on ${name} count once`, async ({ page }) => {
     await finishChapter(page, { dismissals: 3 })

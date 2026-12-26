@@ -172,6 +172,19 @@ for (const [width, height] of [
   })
 }
 
+for (const [name, isDark, ink] of [
+  ['light', false, 'rgb(25, 25, 25)'],
+  ['dark', true, 'rgb(236, 236, 239)'],
+] as const) {
+  test(`the Chinese above the rows has the color of the text in ${name} mode`, async ({ page }) => {
+    await open(page, '/articles', { articleConfig: { mode: 'translation' }, hasPeekedOnPhone: true, isOpenDarkModeAtom: isDark })
+    await page.setViewportSize({ width: 667, height: 331 })
+    await page.goto('/articles?id=fox')
+    await expect(page.locator('html')).toHaveClass(isDark ? /dark/ : /^(?!.*dark)/)
+    await expect(page.getByText(FOX[0][0].zh)).toHaveCSS('color', ink)
+  })
+}
+
 test('each sentence is read once, also the first one', async ({ page }) => {
   await useVoice(page)
   await open(page)

@@ -89,6 +89,10 @@
   padding: 14px var(--column) 0;
   font-size: 17px;
   line-height: 1.5;
+  color: #191919;
+}
+:global(.dark) .pinned {
+  color: #ececef;
 }
 @media (orientation: landscape) and (max-height: 480px) {
   .pinned {
