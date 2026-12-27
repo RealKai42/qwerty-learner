@@ -1,8 +1,11 @@
-// English example sentences are in examples/en.json (with meaning-specific overrides in examples/other-meanings.json).
+// English example sentences are in examples/en.json (with meaning-specific overrides & notes in examples/other-meanings.json).
 // English phrase/collocation example sentences live in examples/phrases.json (displayed on the typing page; skipped in Sentence mode).
-// Japanese JLPT examples live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
-// AI-generated collocations & memory tips live in examples/notes.json (and c/m in examples/ja.json), served lazily from /notes/.
+// Japanese examples & notes live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
+// Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json.
+// AI-generated default collocations & typed memory tips live in examples/notes.json, served lazily from /notes/.
 // The app downloads only the files of the dictionary in use. See examples/README.md.
+const fs = require('fs')
+const path = require('path')
 const { listDictionaries, readJson, readWords } = require('./dictionaries')
 const { generatedFilesPlugin } = require('./generatedFiles')
 
@@ -11,25 +14,32 @@ const OTHER_MEANINGS = 'examples/other-meanings.json'
 const PHRASES = 'examples/phrases.json'
 const NOTES = 'examples/notes.json'
 const JA_LIBRARY = 'examples/ja.json'
+const CODE_LIBRARY = 'examples/code.json'
+const DE_LIBRARY = 'examples/de.json'
+const ID_LIBRARY = 'examples/id.json'
+const KK_LIBRARY = 'examples/kk.json'
+
+const root = path.join(__dirname, '..')
+const readOptionalJson = (relativePath) => (fs.existsSync(path.join(root, relativePath)) ? readJson(relativePath) : {})
 
 const KANA_IDS = new Set(['japanese-hiragana', 'japanese-katakana'])
-/** Dictionaries whose phrase meanings have been verified for examples/phrases.json (pilot scope). */
-const PHRASE_DICT_IDS = new Set([
-  'phrasal-verbs-core',
-  'golden-collocations',
-  'academic-paper-writing',
-  'finance-accounting-core',
-  'product-design-growth',
-  'legal-contracts-compliance',
-])
+/** English dictionaries whose entries are bundled root/suffix word strings rather than standalone phrases. */
+const NON_PHRASE_ENGLISH_DICT_IDS = new Set(['word roots1', 'suffix word'])
 
 const listEnglishDictionaries = () => listDictionaries().filter(({ language }) => language === 'en')
-const listPhraseDictionaries = () => listEnglishDictionaries().filter(({ id }) => PHRASE_DICT_IDS.has(id))
+const listPhraseDictionaries = () => listEnglishDictionaries().filter(({ id }) => !NON_PHRASE_ENGLISH_DICT_IDS.has(id))
 const listJapaneseDictionaries = () =>
   listDictionaries().filter(({ id, language }) => (language === 'romaji' || language === 'ja') && !KANA_IDS.has(id))
+const listCodeDictionaries = () => listDictionaries().filter(({ id, language }) => language === 'code' && id !== 'coder')
+const listGermanDictionaries = () => listDictionaries().filter(({ language }) => language === 'de')
+const listIndonesianDictionaries = () => listDictionaries().filter(({ language }) => language === 'id')
+const listKazakhDictionaries = () => listDictionaries().filter(({ language }) => language === 'hapin' || language === 'kk')
 
 /** Stable lookup key for Japanese dictionaries (romaji + notation), avoiding homophone collisions. */
 const jaWordKey = ({ name, notation }) => `${(name || '').trim()}\t${(notation || '').trim()}`
+
+/** Stable lookup key for programming dictionaries (dictId + exact symbol name), avoiding cross-language collisions. */
+const codeWordKey = (dictId, name) => `${dictId}\t${(name || '').trim()}`
 
 /** What identifies a meaning: its Chinese characters, so parts of speech and punctuation do not matter. */
 const meaningKey = (trans) => {
@@ -42,11 +52,11 @@ const findMeaning = (meanings, key) => meanings?.find((meaning) => meaning.for.s
 /** What the app gets of a sentence. The entry of a meaning can have collocations and a tip as well, which are in the notes. */
 const toExample = ({ for: _for, other: _other, c: _c, m: _m, k: _k, none: _none, ...example }) => (example.en ? example : undefined)
 
-/** What the app gets of a note, or nothing when there is nothing to say about the word. */
+/** What the app gets of a note, or nothing when there is nothing to say about the word (e.g. when `none` is set). */
 const toNote = ({ c, m, k } = {}) => {
   const note = {}
-  if (c?.length > 0) note.c = c
-  if (m) {
+  if (Array.isArray(c) && c.length > 0) note.c = c
+  if (typeof m === 'string' && m.trim()) {
     note.m = m
     if (k) note.k = k
   }
@@ -58,7 +68,7 @@ const pickExample = (library, otherMeanings, phrases, { name, trans }) => {
   const key = meaningKey(trans)
   const other = Object.hasOwn(otherMeanings, name) && findMeaning(otherMeanings[name], key)
   if (other) return toExample(other)
-  if (Object.hasOwn(library, name)) return library[name]
+  if (Object.hasOwn(library, name)) return toExample(library[name])
   if (phrases && Object.hasOwn(phrases, name)) {
     const phrase = phrases[name]
     return toExample(findMeaning(phrase.other, key) ?? phrase)
@@ -75,8 +85,23 @@ const pickExamples = (library, otherMeanings, phrases, { url }) => {
     const fits = !examples.has(word.name) || JSON.stringify(examples.get(word.name)) === JSON.stringify(example)
     examples.set(word.name, fits ? example : undefined)
   })
-  const json = JSON.stringify(Object.fromEntries(examples))
+  const clean = new Map([...examples.entries()].filter(([, value]) => value !== undefined))
+  const json = JSON.stringify(Object.fromEntries(clean))
   return json === '{}' ? undefined : json
+}
+
+/** Resolve a Japanese entry in jaLibrary, preferring a meaning-specific `other` override when matched. */
+const resolveJapaneseEntry = (jaLibrary, word) => {
+  const key = jaWordKey(word)
+  if (!Object.hasOwn(jaLibrary, key)) return undefined
+  const item = jaLibrary[key]
+  if (!item) return undefined
+  if (Array.isArray(item.other)) {
+    const mk = meaningKey(word.trans)
+    const matched = item.other.find((o) => o.for.some((text) => meaningKey(text) === mk))
+    if (matched) return matched
+  }
+  return item
 }
 
 /** The examples of a Japanese dictionary, keyed by "name\tnotation", or nothing when no word has one. */
@@ -84,8 +109,7 @@ const pickJapaneseExamples = (jaLibrary, { url }) => {
   const examples = new Map()
   readWords(url).forEach((word) => {
     const key = jaWordKey(word)
-    if (!Object.hasOwn(jaLibrary, key)) return
-    const item = jaLibrary[key]
+    const item = resolveJapaneseEntry(jaLibrary, word)
     if (!item || !item.ja || !item.zh) return
     examples.set(key, { en: '', ja: item.ja, zh: item.zh })
   })
@@ -94,26 +118,38 @@ const pickJapaneseExamples = (jaLibrary, { url }) => {
 }
 
 /**
- * The collocations and the tip of a word as the dictionary explains it. A meaning with some of its own, or with a reason for
- * having none, does not use those of the word.
+ * The collocations and the tip of a word as the dictionary explains it.
+ * A meaning in `other-meanings.json` (or `phrases.json` `other`) with its own `c`/`m`, or with a `none` reason,
+ * does not fall back to `notes.json`; otherwise `notes.json` (exact-case first, then lowercased) is used.
  */
-const pickNote = (notes, otherMeanings, { name, trans }) => {
-  const other = Object.hasOwn(otherMeanings, name) && findMeaning(otherMeanings[name], meaningKey(trans))
+const pickNote = (notes, otherMeanings, { name, trans }, phrases) => {
+  const exact = (name || '').trim()
+  if (!exact) return undefined
+  const key = meaningKey(trans)
+  const other = Object.hasOwn(otherMeanings, exact) && findMeaning(otherMeanings[exact], key)
   if (other && (other.c || other.m || other.none)) return toNote(other)
-  const key = (name || '').trim().toLowerCase()
-  return Object.hasOwn(notes, key) ? toNote(notes[key]) : undefined
+
+  if (phrases && Object.hasOwn(phrases, exact)) {
+    const phraseOther = findMeaning(phrases[exact].other, key)
+    if (phraseOther && (phraseOther.c || phraseOther.m || phraseOther.none)) return toNote(phraseOther)
+  }
+
+  if (Object.hasOwn(notes, exact)) return toNote(notes[exact])
+  const lower = exact.toLowerCase()
+  return Object.hasOwn(notes, lower) ? toNote(notes[lower]) : undefined
 }
 
-/** Per-dictionary collocations & memory tips for English/Coder dictionaries (includes phrases without examples). */
-const pickEnglishNotes = (notes, otherMeanings, { url }) => {
+/** Per-dictionary collocations & typed memory tips for English/Coder dictionaries. */
+const pickEnglishNotes = (notes, otherMeanings, phrases, { url }) => {
   const picked = new Map()
   readWords(url).forEach((word) => {
-    const note = pickNote(notes, otherMeanings, word)
+    const note = pickNote(notes, otherMeanings, word, phrases)
     // As with the examples, a word that is listed with several meanings only has what fits all of them.
     const fits = !picked.has(word.name) || JSON.stringify(picked.get(word.name)) === JSON.stringify(note)
     picked.set(word.name, fits ? note : undefined)
   })
-  const json = JSON.stringify(Object.fromEntries(picked))
+  const clean = new Map([...picked.entries()].filter(([, value]) => value !== undefined))
+  const json = JSON.stringify(Object.fromEntries(clean))
   return json === '{}' ? undefined : json
 }
 
@@ -122,9 +158,43 @@ const pickJapaneseNotes = (jaLibrary, { url }) => {
   const picked = new Map()
   readWords(url).forEach((word) => {
     const key = jaWordKey(word)
-    if (!Object.hasOwn(jaLibrary, key)) return
-    const note = jaLibrary[key] && toNote(jaLibrary[key])
+    const item = resolveJapaneseEntry(jaLibrary, word)
+    const note = item && toNote(item)
     if (note) picked.set(key, note)
+  })
+  const json = JSON.stringify(Object.fromEntries(picked))
+  return json === '{}' ? undefined : json
+}
+
+/** Pick examples for code, German, Indonesian, or Kazakh dictionaries. */
+const pickSimpleLangExamples = (library, lang, { id, url }, useDictPrefix = false, useNotationKey = false) => {
+  const examples = new Map()
+  readWords(url).forEach((word) => {
+    const name = (word.name || '').trim()
+    if (!name) return
+    const lookup = useDictPrefix ? codeWordKey(id, name) : name
+    if (!Object.hasOwn(library, lookup)) return
+    const item = library[lookup]
+    if (!item || !item.text || !item.zh) return
+    const outKey = useNotationKey && word.notation ? jaWordKey(word) : word.name
+    examples.set(outKey, { en: '', text: item.text, lang, zh: item.zh })
+  })
+  const json = JSON.stringify(Object.fromEntries(examples))
+  return json === '{}' ? undefined : json
+}
+
+/** Pick notes for code, German, Indonesian, or Kazakh dictionaries. */
+const pickSimpleLangNotes = (library, { id, url }, useDictPrefix = false, useNotationKey = false) => {
+  const picked = new Map()
+  readWords(url).forEach((word) => {
+    const name = (word.name || '').trim()
+    if (!name) return
+    const lookup = useDictPrefix ? codeWordKey(id, name) : name
+    if (!Object.hasOwn(library, lookup)) return
+    const note = toNote(library[lookup])
+    if (!note) return
+    const outKey = useNotationKey && word.notation ? jaWordKey(word) : word.name
+    picked.set(outKey, note)
   })
   const json = JSON.stringify(Object.fromEntries(picked))
   return json === '{}' ? undefined : json
@@ -136,21 +206,31 @@ const examplesPlugin = () => {
   const otherMeanings = readJson(OTHER_MEANINGS)
   const phrases = readJson(PHRASES)
   const jaLibrary = readJson(JA_LIBRARY)
+  const codeLibrary = readOptionalJson(CODE_LIBRARY)
+  const deLibrary = readOptionalJson(DE_LIBRARY)
+  const idLibrary = readOptionalJson(ID_LIBRARY)
+  const kkLibrary = readOptionalJson(KK_LIBRARY)
   const files = new Map()
   const without = []
 
   const allDicts = listDictionaries()
-  const englishAndCoder = allDicts.filter(({ id, language }) => language === 'en' || id === 'coder')
-  englishAndCoder.forEach((dictionary) => {
-    // Only apply phrase examples to verified pilot dictionaries so polysemous phrasal verbs never mismatch other dicts.
-    const dictPhrases = PHRASE_DICT_IDS.has(dictionary.id) ? phrases : undefined
-    const json = pickExamples(library, otherMeanings, dictPhrases, dictionary)
-    if (json) files.set(dictionary.id, json)
-    else without.push(dictionary.id)
-  })
-
-  listJapaneseDictionaries().forEach((dictionary) => {
-    const json = pickJapaneseExamples(jaLibrary, dictionary)
+  allDicts.forEach((dictionary) => {
+    let json
+    if (dictionary.language === 'en' || dictionary.id === 'coder') {
+      if (!NON_PHRASE_ENGLISH_DICT_IDS.has(dictionary.id)) {
+        json = pickExamples(library, otherMeanings, phrases, dictionary)
+      }
+    } else if ((dictionary.language === 'romaji' || dictionary.language === 'ja') && !KANA_IDS.has(dictionary.id)) {
+      json = pickJapaneseExamples(jaLibrary, dictionary)
+    } else if (dictionary.language === 'code') {
+      json = pickSimpleLangExamples(codeLibrary, 'code', dictionary, true, false)
+    } else if (dictionary.language === 'de') {
+      json = pickSimpleLangExamples(deLibrary, 'de', dictionary, false, false)
+    } else if (dictionary.language === 'id') {
+      json = pickSimpleLangExamples(idLibrary, 'id', dictionary, false, false)
+    } else if (dictionary.language === 'hapin' || dictionary.language === 'kk') {
+      json = pickSimpleLangExamples(kkLibrary, 'kk', dictionary, false, true)
+    }
     if (json) files.set(dictionary.id, json)
     else without.push(dictionary.id)
   })
@@ -162,20 +242,32 @@ const examplesPlugin = () => {
 const notesPlugin = () => {
   const notes = readJson(NOTES)
   const otherMeanings = readJson(OTHER_MEANINGS)
+  const phrases = readJson(PHRASES)
   const jaLibrary = readJson(JA_LIBRARY)
+  const codeLibrary = readOptionalJson(CODE_LIBRARY)
+  const deLibrary = readOptionalJson(DE_LIBRARY)
+  const idLibrary = readOptionalJson(ID_LIBRARY)
+  const kkLibrary = readOptionalJson(KK_LIBRARY)
   const files = new Map()
   const without = []
 
   const allDicts = listDictionaries()
-  const englishAndCoder = allDicts.filter(({ id, language }) => language === 'en' || id === 'coder')
-  englishAndCoder.forEach((dictionary) => {
-    const json = pickEnglishNotes(notes, otherMeanings, dictionary)
-    if (json) files.set(dictionary.id, json)
-    else without.push(dictionary.id)
-  })
-
-  listJapaneseDictionaries().forEach((dictionary) => {
-    const json = pickJapaneseNotes(jaLibrary, dictionary)
+  allDicts.forEach((dictionary) => {
+    let json
+    if (dictionary.language === 'en' || dictionary.id === 'coder') {
+      const dictPhrases = !NON_PHRASE_ENGLISH_DICT_IDS.has(dictionary.id) ? phrases : undefined
+      json = pickEnglishNotes(notes, otherMeanings, dictPhrases, dictionary)
+    } else if ((dictionary.language === 'romaji' || dictionary.language === 'ja') && !KANA_IDS.has(dictionary.id)) {
+      json = pickJapaneseNotes(jaLibrary, dictionary)
+    } else if (dictionary.language === 'code') {
+      json = pickSimpleLangNotes(codeLibrary, dictionary, true, false)
+    } else if (dictionary.language === 'de') {
+      json = pickSimpleLangNotes(deLibrary, dictionary, false, false)
+    } else if (dictionary.language === 'id') {
+      json = pickSimpleLangNotes(idLibrary, dictionary, false, false)
+    } else if (dictionary.language === 'hapin' || dictionary.language === 'kk') {
+      json = pickSimpleLangNotes(kkLibrary, dictionary, false, true)
+    }
     if (json) files.set(dictionary.id, json)
     else without.push(dictionary.id)
   })
@@ -189,13 +281,25 @@ module.exports = {
   PHRASES,
   NOTES,
   JA_LIBRARY,
+  CODE_LIBRARY,
+  DE_LIBRARY,
+  ID_LIBRARY,
+  KK_LIBRARY,
+  NON_PHRASE_ENGLISH_DICT_IDS,
   jaWordKey,
+  codeWordKey,
   meaningKey,
   pickExample,
   pickNote,
+  pickEnglishNote: pickNote,
+  pickEnglishNotes,
   listEnglishDictionaries,
   listPhraseDictionaries,
   listJapaneseDictionaries,
+  listCodeDictionaries,
+  listGermanDictionaries,
+  listIndonesianDictionaries,
+  listKazakhDictionaries,
   examplesPlugin,
   notesPlugin,
 }

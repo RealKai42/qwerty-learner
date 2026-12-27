@@ -214,6 +214,7 @@ test.describe('on a phone', () => {
     await setBefore(page, { hasStartedOnPhone: true, currentDict: 'cet4', currentChapter: 0 })
     await page.goto('/')
     await page.getByRole('button', { name: /生词/ }).first().click()
+    await expect(page.getByRole('button', { name: /移出生词本/ }).first()).toBeVisible()
     await page.goto('/word-book')
     await page.getByRole('button', { name: '查看 cancel' }).click()
     const sheet = page.getByRole('dialog')

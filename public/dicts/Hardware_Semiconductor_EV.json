@@ -1,0 +1,2704 @@
+[
+  {
+    "name": "EMC testing",
+    "trans": [
+      "电磁兼容测试"
+    ],
+    "usphone": "ˌiː em ˈsiː ˈtestɪŋ",
+    "ukphone": "ˌiː em ˈsiː ˈtestɪŋ"
+  },
+  {
+    "name": "EMI",
+    "trans": [
+      "电磁干扰"
+    ],
+    "usphone": "ˌiː em ˈaɪ",
+    "ukphone": "ˌiː em ˈaɪ"
+  },
+  {
+    "name": "electrostatic discharge",
+    "trans": [
+      "静电放电"
+    ],
+    "usphone": "ɪˌlektroʊˈstætɪk ˈdɪstʃɑːrdʒ",
+    "ukphone": "ɪˌlektrəʊˈstætɪk ˈdɪstʃɑːdʒ"
+  },
+  {
+    "name": "surge protection",
+    "trans": [
+      "浪涌保护"
+    ],
+    "usphone": "sɜːrdʒ prəˈtekʃən",
+    "ukphone": "sɜːdʒ prəˈtekʃən"
+  },
+  {
+    "name": "thermal cycling",
+    "trans": [
+      "温度循环"
+    ],
+    "usphone": "ˈθɜːrməl ˈsaɪklɪŋ",
+    "ukphone": "ˈθɜːməl ˈsaɪklɪŋ"
+  },
+  {
+    "name": "vibration test",
+    "trans": [
+      "振动试验"
+    ],
+    "usphone": "vaɪˈbreɪʃən test",
+    "ukphone": "vaɪˈbreɪʃən test"
+  },
+  {
+    "name": "drop test",
+    "trans": [
+      "跌落试验"
+    ],
+    "usphone": "drɑːp test",
+    "ukphone": "drɒp test"
+  },
+  {
+    "name": "ingress protection",
+    "trans": [
+      "异物侵入防护"
+    ],
+    "usphone": "ˈɪnɡres prəˈtekʃən",
+    "ukphone": "ˈɪnɡres prəˈtekʃən"
+  },
+  {
+    "name": "salt spray test",
+    "trans": [
+      "盐雾试验"
+    ],
+    "usphone": "sɔːlt spreɪ test",
+    "ukphone": "sɔːlt spreɪ test"
+  },
+  {
+    "name": "burn-in test",
+    "trans": [
+      "老化筛选测试"
+    ],
+    "usphone": "ˈbɜːrn ɪn test",
+    "ukphone": "ˈbɜːn ɪn test"
+  },
+  {
+    "name": "MTBF",
+    "trans": [
+      "平均故障间隔时间"
+    ],
+    "usphone": "ˌem tiː biː ˈef",
+    "ukphone": "ˌem tiː biː ˈef"
+  },
+  {
+    "name": "failure mode analysis",
+    "trans": [
+      "失效模式分析"
+    ],
+    "usphone": "ˈfeɪljər moʊd əˈnæləsɪs",
+    "ukphone": "ˈfeɪljə məʊd əˈnæləsɪs"
+  },
+  {
+    "name": "ISO 26262",
+    "trans": [
+      "道路车辆功能安全标准"
+    ],
+    "usphone": "ˌaɪ es ˈoʊ ˌtwenti ˌsɪks ˌtuː ˌsɪksti ˈtuː",
+    "ukphone": "ˌaɪ es ˈəʊ ˌtwenti ˌsɪks ˌtuː ˌsɪksti ˈtuː"
+  },
+  {
+    "name": "automotive safety integrity level",
+    "trans": [
+      "汽车安全完整性等级"
+    ],
+    "usphone": "ˌɔːtəˈmoʊtɪv ˈseɪfti ɪnˈteɡrəti ˈlevəl",
+    "ukphone": "ˌɔːtəˈməʊtɪv ˈseɪfti ɪnˈteɡrəti ˈlevəl"
+  },
+  {
+    "name": "AEC-Q100",
+    "trans": [
+      "车规集成电路应力测试认证标准"
+    ],
+    "usphone": "ˌeɪ iː ˈsiː kjuː wʌn ˈhʌndrəd",
+    "ukphone": "ˌeɪ iː ˈsiː kjuː wʌn ˈhʌndrəd"
+  },
+  {
+    "name": "RoHS",
+    "trans": [
+      "有害物质限制指令"
+    ],
+    "usphone": "ˌɑːr oʊ eɪtʃ ˈes",
+    "ukphone": "ˌɑːr əʊ eɪtʃ ˈes"
+  },
+  {
+    "name": "UL certification",
+    "trans": [
+      "美国安全检测实验室认证"
+    ],
+    "usphone": "ˌjuː ˈel ˌsɜːrtɪfɪˈkeɪʃən",
+    "ukphone": "ˌjuː ˈel ˌsɜːtɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "functional safety",
+    "trans": [
+      "功能安全"
+    ],
+    "usphone": "ˈfʌŋkʃənəl ˈseɪfti",
+    "ukphone": "ˈfʌŋkʃənəl ˈseɪfti"
+  },
+  {
+    "name": "qualification",
+    "trans": [
+      "鉴定认证"
+    ],
+    "usphone": "ˌkwɑːlɪfɪˈkeɪʃən",
+    "ukphone": "ˌkwɒlɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "derating",
+    "trans": [
+      "降额设计"
+    ],
+    "usphone": "ˌdiːˈreɪtɪŋ",
+    "ukphone": "ˌdiːˈreɪtɪŋ"
+  },
+  {
+    "name": "thermal shock",
+    "trans": [
+      "热冲击"
+    ],
+    "usphone": "ˈθɜːrməl ʃɑːk",
+    "ukphone": "ˈθɜːməl ʃɒk"
+  },
+  {
+    "name": "temperature humidity bias",
+    "trans": [
+      "温湿度偏压试验"
+    ],
+    "usphone": "ˈtemprətʃər hjuːˈmɪdəti ˈbaɪəs",
+    "ukphone": "ˈtemprətʃə hjuːˈmɪdəti ˈbaɪəs"
+  },
+  {
+    "name": "highly accelerated life test",
+    "trans": [
+      "高加速寿命试验"
+    ],
+    "usphone": "ˈhaɪli əkˈseləreɪtɪd laɪf test",
+    "ukphone": "ˈhaɪli əkˈseləreɪtɪd laɪf test"
+  },
+  {
+    "name": "acceleration factor",
+    "trans": [
+      "加速因子"
+    ],
+    "usphone": "əkˌseləˈreɪʃən ˈfæktər",
+    "ukphone": "əkˌseləˈreɪʃən ˈfæktə"
+  },
+  {
+    "name": "activation energy",
+    "trans": [
+      "激活能"
+    ],
+    "usphone": "ˌæktɪˈveɪʃən ˈenərdʒi",
+    "ukphone": "ˌæktɪˈveɪʃən ˈenədʒi"
+  },
+  {
+    "name": "bathtub curve",
+    "trans": [
+      "浴盆曲线"
+    ],
+    "usphone": "ˈbæθtʌb kɜːrv",
+    "ukphone": "ˈbɑːθtʌb kɜːv"
+  },
+  {
+    "name": "early life failure",
+    "trans": [
+      "早期失效"
+    ],
+    "usphone": "ˈɜːrli laɪf ˈfeɪljər",
+    "ukphone": "ˈɜːli laɪf ˈfeɪljə"
+  },
+  {
+    "name": "wear-out failure",
+    "trans": [
+      "耗损失效"
+    ],
+    "usphone": "ˈwer aʊt ˈfeɪljər",
+    "ukphone": "ˈweər aʊt ˈfeɪljə"
+  },
+  {
+    "name": "failure rate",
+    "trans": [
+      "失效率"
+    ],
+    "usphone": "ˈfeɪljər reɪt",
+    "ukphone": "ˈfeɪljə reɪt"
+  },
+  {
+    "name": "root cause analysis",
+    "trans": [
+      "根本原因分析"
+    ],
+    "usphone": "ruːt kɔːz əˈnæləsɪs",
+    "ukphone": "ruːt kɔːz əˈnæləsɪs"
+  },
+  {
+    "name": "fault tree analysis",
+    "trans": [
+      "故障树分析"
+    ],
+    "usphone": "fɔːlt triː əˈnæləsɪs",
+    "ukphone": "fɔːlt triː əˈnæləsɪs"
+  },
+  {
+    "name": "fault injection",
+    "trans": [
+      "故障注入"
+    ],
+    "usphone": "fɔːlt ɪnˈdʒekʃən",
+    "ukphone": "fɔːlt ɪnˈdʒekʃən"
+  },
+  {
+    "name": "diagnostic coverage",
+    "trans": [
+      "诊断覆盖率"
+    ],
+    "usphone": "ˌdaɪəɡˈnɑːstɪk ˈkʌvərɪdʒ",
+    "ukphone": "ˌdaɪəɡˈnɒstɪk ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "safety goal",
+    "trans": [
+      "安全目标"
+    ],
+    "usphone": "ˈseɪfti ɡoʊl",
+    "ukphone": "ˈseɪfti ɡəʊl"
+  },
+  {
+    "name": "hazard analysis",
+    "trans": [
+      "危害分析"
+    ],
+    "usphone": "ˈhæzərd əˈnæləsɪs",
+    "ukphone": "ˈhæzəd əˈnæləsɪs"
+  },
+  {
+    "name": "EVT",
+    "trans": [
+      "工程验证测试"
+    ],
+    "usphone": "ˌiː viː ˈtiː",
+    "ukphone": "ˌiː viː ˈtiː"
+  },
+  {
+    "name": "DVT",
+    "trans": [
+      "设计验证测试"
+    ],
+    "usphone": "ˌdiː viː ˈtiː",
+    "ukphone": "ˌdiː viː ˈtiː"
+  },
+  {
+    "name": "PVT",
+    "trans": [
+      "生产验证测试"
+    ],
+    "usphone": "ˌpiː viː ˈtiː",
+    "ukphone": "ˌpiː viː ˈtiː"
+  },
+  {
+    "name": "mass production",
+    "trans": [
+      "量产",
+      "大规模生产"
+    ],
+    "usphone": "ˌmæs prəˈdʌkʃən",
+    "ukphone": "ˌmæs prəˈdʌkʃən"
+  },
+  {
+    "name": "design for manufacturability",
+    "trans": [
+      "可制造性设计"
+    ],
+    "usphone": "dɪˈzaɪn fər ˌmænjəˌfæktʃərəˈbɪləti",
+    "ukphone": "dɪˈzaɪn fə ˌmænjʊˌfæktʃərəˈbɪləti"
+  },
+  {
+    "name": "bill of materials",
+    "trans": [
+      "物料清单"
+    ],
+    "usphone": "ˌbɪl əv məˈtɪriəlz",
+    "ukphone": "ˌbɪl əv məˈtɪəriəlz"
+  },
+  {
+    "name": "surface-mount technology",
+    "trans": [
+      "表面贴装技术"
+    ],
+    "usphone": "ˌsɜːrfɪs maʊnt tekˈnɑːlədʒi",
+    "ukphone": "ˌsɜːfɪs maʊnt tekˈnɒlədʒi"
+  },
+  {
+    "name": "reflow soldering",
+    "trans": [
+      "回流焊"
+    ],
+    "usphone": "ˈriːfloʊ ˌsɑːdərɪŋ",
+    "ukphone": "ˈriːfləʊ ˌsəʊldərɪŋ"
+  },
+  {
+    "name": "wave soldering",
+    "trans": [
+      "波峰焊"
+    ],
+    "usphone": "ˈweɪv ˌsɑːdərɪŋ",
+    "ukphone": "ˈweɪv ˌsəʊldərɪŋ"
+  },
+  {
+    "name": "pick-and-place",
+    "trans": [
+      "贴片取放"
+    ],
+    "usphone": "ˌpɪk ən ˈpleɪs",
+    "ukphone": "ˌpɪk ən ˈpleɪs"
+  },
+  {
+    "name": "injection molding",
+    "trans": [
+      "注塑成型"
+    ],
+    "usphone": "ɪnˈdʒekʃən ˌmoʊldɪŋ",
+    "ukphone": "ɪnˈdʒekʃən ˌməʊldɪŋ"
+  },
+  {
+    "name": "CNC machining",
+    "trans": [
+      "数控加工"
+    ],
+    "usphone": "ˌsiː en ˈsiː məˌʃiːnɪŋ",
+    "ukphone": "ˌsiː en ˈsiː məˌʃiːnɪŋ"
+  },
+  {
+    "name": "die casting",
+    "trans": [
+      "压铸"
+    ],
+    "usphone": "ˈdaɪ ˌkæstɪŋ",
+    "ukphone": "ˈdaɪ ˌkɑːstɪŋ"
+  },
+  {
+    "name": "enclosure",
+    "trans": [
+      "外壳",
+      "机箱"
+    ],
+    "usphone": "ɪnˈkloʊʒər",
+    "ukphone": "ɪnˈkləʊʒə"
+  },
+  {
+    "name": "heat sink",
+    "trans": [
+      "散热片",
+      "散热器"
+    ],
+    "usphone": "ˈhiːt sɪŋk",
+    "ukphone": "ˈhiːt sɪŋk"
+  },
+  {
+    "name": "thermal paste",
+    "trans": [
+      "导热硅脂"
+    ],
+    "usphone": "ˈθɜːrməl peɪst",
+    "ukphone": "ˈθɜːməl peɪst"
+  },
+  {
+    "name": "tolerance stack-up",
+    "trans": [
+      "公差累积",
+      "公差叠加"
+    ],
+    "usphone": "ˈtɑːlərəns ˈstæk ʌp",
+    "ukphone": "ˈtɒlərəns ˈstæk ʌp"
+  },
+  {
+    "name": "golden sample",
+    "trans": [
+      "标准样件",
+      "封样"
+    ],
+    "usphone": "ˈɡoʊldən ˈsæmpəl",
+    "ukphone": "ˈɡəʊldən ˈsɑːmpəl"
+  },
+  {
+    "name": "yield ramp",
+    "trans": [
+      "良率爬坡"
+    ],
+    "usphone": "ˈjiːld ræmp",
+    "ukphone": "ˈjiːld ræmp"
+  },
+  {
+    "name": "teardown",
+    "trans": [
+      "拆解分析"
+    ],
+    "usphone": "ˈterdaʊn",
+    "ukphone": "ˈteədaʊn"
+  },
+  {
+    "name": "solder paste",
+    "trans": [
+      "锡膏"
+    ],
+    "usphone": "ˈsɑːdər peɪst",
+    "ukphone": "ˈsəʊldə peɪst"
+  },
+  {
+    "name": "stencil",
+    "trans": [
+      "钢网",
+      "印刷模板"
+    ],
+    "usphone": "ˈstensəl",
+    "ukphone": "ˈstensəl"
+  },
+  {
+    "name": "automated optical inspection",
+    "trans": [
+      "自动光学检测"
+    ],
+    "usphone": "ˈɔːtəmeɪtɪd ˈɑːptɪkəl ɪnˈspekʃən",
+    "ukphone": "ˈɔːtəmeɪtɪd ˈɒptɪkəl ɪnˈspekʃən"
+  },
+  {
+    "name": "in-circuit test",
+    "trans": [
+      "在线电路测试"
+    ],
+    "usphone": "ˌɪn ˈsɜːrkɪt test",
+    "ukphone": "ˌɪn ˈsɜːkɪt test"
+  },
+  {
+    "name": "functional test",
+    "trans": [
+      "功能测试"
+    ],
+    "usphone": "ˈfʌŋkʃənəl test",
+    "ukphone": "ˈfʌŋkʃənəl test"
+  },
+  {
+    "name": "burn-in",
+    "trans": [
+      "老化测试",
+      "老炼"
+    ],
+    "usphone": "ˈbɜːrn ɪn",
+    "ukphone": "ˈbɜːn ɪn"
+  },
+  {
+    "name": "contract manufacturer",
+    "trans": [
+      "代工厂",
+      "合同制造商"
+    ],
+    "usphone": "ˈkɑːntrækt ˌmænjəˈfæktʃərər",
+    "ukphone": "ˈkɒntrækt ˌmænjʊˈfæktʃərə"
+  },
+  {
+    "name": "lead time",
+    "trans": [
+      "交货周期",
+      "前置时间"
+    ],
+    "usphone": "ˈliːd taɪm",
+    "ukphone": "ˈliːd taɪm"
+  },
+  {
+    "name": "safety stock",
+    "trans": [
+      "安全库存"
+    ],
+    "usphone": "ˈseɪfti stɑːk",
+    "ukphone": "ˈseɪfti stɒk"
+  },
+  {
+    "name": "second source",
+    "trans": [
+      "第二供应源",
+      "备选供应商"
+    ],
+    "usphone": "ˌsekənd ˈsɔːrs",
+    "ukphone": "ˌsekənd ˈsɔːs"
+  },
+  {
+    "name": "end of life",
+    "trans": [
+      "停产",
+      "生命周期终止"
+    ],
+    "usphone": "ˌend əv ˈlaɪf",
+    "ukphone": "ˌend əv ˈlaɪf"
+  },
+  {
+    "name": "engineering change order",
+    "trans": [
+      "工程变更单"
+    ],
+    "usphone": "ˌendʒɪˈnɪrɪŋ ˈtʃeɪndʒ ˌɔːrdər",
+    "ukphone": "ˌendʒɪˈnɪərɪŋ ˈtʃeɪndʒ ˌɔːdə"
+  },
+  {
+    "name": "first article inspection",
+    "trans": [
+      "首件检验"
+    ],
+    "usphone": "ˌfɜːrst ˈɑːrtɪkəl ɪnˈspekʃən",
+    "ukphone": "ˌfɜːst ˈɑːtɪkəl ɪnˈspekʃən"
+  },
+  {
+    "name": "conformal coating",
+    "trans": [
+      "三防涂覆",
+      "保形涂层"
+    ],
+    "usphone": "kənˈfɔːrməl ˈkoʊtɪŋ",
+    "ukphone": "kənˈfɔːməl ˈkəʊtɪŋ"
+  },
+  {
+    "name": "gasket",
+    "trans": [
+      "密封垫圈",
+      "密封垫"
+    ],
+    "usphone": "ˈɡæskɪt",
+    "ukphone": "ˈɡæskɪt"
+  },
+  {
+    "name": "sheet metal",
+    "trans": [
+      "钣金"
+    ],
+    "usphone": "ˌʃiːt ˈmetəl",
+    "ukphone": "ˌʃiːt ˈmetəl"
+  },
+  {
+    "name": "draft angle",
+    "trans": [
+      "拔模角",
+      "脱模斜度"
+    ],
+    "usphone": "ˈdræft ˌæŋɡəl",
+    "ukphone": "ˈdrɑːft ˌæŋɡəl"
+  },
+  {
+    "name": "test fixture",
+    "trans": [
+      "测试治具",
+      "测试夹具"
+    ],
+    "usphone": "ˈtest ˌfɪkstʃər",
+    "ukphone": "ˈtest ˌfɪkstʃə"
+  },
+  {
+    "name": "rework",
+    "trans": [
+      "返工",
+      "返修"
+    ],
+    "usphone": "ˌriːˈwɜːrk",
+    "ukphone": "ˌriːˈwɜːk"
+  },
+  {
+    "name": "schematic",
+    "trans": [
+      "电路原理图"
+    ],
+    "usphone": "skiːˈmætɪk",
+    "ukphone": "skiːˈmætɪk"
+  },
+  {
+    "name": "PCB layout",
+    "trans": [
+      "电路板布局布线"
+    ],
+    "usphone": "ˌpiː siː ˈbiː ˈleɪaʊt",
+    "ukphone": "ˌpiː siː ˈbiː ˈleɪaʊt"
+  },
+  {
+    "name": "multilayer board",
+    "trans": [
+      "多层电路板"
+    ],
+    "usphone": "ˌmʌltiˈleɪər bɔːrd",
+    "ukphone": "ˌmʌltiˈleɪə bɔːd"
+  },
+  {
+    "name": "ground plane",
+    "trans": [
+      "接地平面",
+      "地平面"
+    ],
+    "usphone": "ˈɡraʊnd pleɪn",
+    "ukphone": "ˈɡraʊnd pleɪn"
+  },
+  {
+    "name": "impedance matching",
+    "trans": [
+      "阻抗匹配"
+    ],
+    "usphone": "ɪmˈpiːdəns ˈmætʃɪŋ",
+    "ukphone": "ɪmˈpiːdəns ˈmætʃɪŋ"
+  },
+  {
+    "name": "signal integrity",
+    "trans": [
+      "信号完整性"
+    ],
+    "usphone": "ˈsɪɡnəl ɪnˈteɡrəti",
+    "ukphone": "ˈsɪɡnəl ɪnˈteɡrəti"
+  },
+  {
+    "name": "power integrity",
+    "trans": [
+      "电源完整性"
+    ],
+    "usphone": "ˈpaʊər ɪnˈteɡrəti",
+    "ukphone": "ˈpaʊər ɪnˈteɡrəti"
+  },
+  {
+    "name": "decoupling capacitor",
+    "trans": [
+      "去耦电容"
+    ],
+    "usphone": "diːˈkʌplɪŋ kəˈpæsɪtər",
+    "ukphone": "diːˈkʌplɪŋ kəˈpæsɪtə"
+  },
+  {
+    "name": "voltage regulator",
+    "trans": [
+      "稳压器"
+    ],
+    "usphone": "ˈvoʊltɪdʒ ˈreɡjəleɪtər",
+    "ukphone": "ˈvəʊltɪdʒ ˈreɡjʊleɪtə"
+  },
+  {
+    "name": "buck converter",
+    "trans": [
+      "降压转换器"
+    ],
+    "usphone": "ˈbʌk kənˈvɜːrtər",
+    "ukphone": "ˈbʌk kənˈvɜːtə"
+  },
+  {
+    "name": "LDO",
+    "trans": [
+      "低压差线性稳压器"
+    ],
+    "usphone": "ˌel diː ˈoʊ",
+    "ukphone": "ˌel diː ˈəʊ"
+  },
+  {
+    "name": "MOSFET",
+    "trans": [
+      "金属氧化物半导体场效应管"
+    ],
+    "usphone": "ˈmɔːsfet",
+    "ukphone": "ˈmɒsfet"
+  },
+  {
+    "name": "inductor",
+    "trans": [
+      "电感器"
+    ],
+    "usphone": "ɪnˈdʌktər",
+    "ukphone": "ɪnˈdʌktə"
+  },
+  {
+    "name": "oscilloscope",
+    "trans": [
+      "示波器"
+    ],
+    "usphone": "əˈsɪləskoʊp",
+    "ukphone": "əˈsɪləskəʊp"
+  },
+  {
+    "name": "logic analyzer",
+    "trans": [
+      "逻辑分析仪"
+    ],
+    "usphone": "ˈlɑːdʒɪk ˈænəlaɪzər",
+    "ukphone": "ˈlɒdʒɪk ˈænəlaɪzə"
+  },
+  {
+    "name": "multimeter",
+    "trans": [
+      "万用表"
+    ],
+    "usphone": "ˈmʌltiˌmiːtər",
+    "ukphone": "ˈmʌltiˌmiːtə"
+  },
+  {
+    "name": "crosstalk",
+    "trans": [
+      "串扰"
+    ],
+    "usphone": "ˈkrɔːstɔːk",
+    "ukphone": "ˈkrɒstɔːk"
+  },
+  {
+    "name": "differential pair",
+    "trans": [
+      "差分对"
+    ],
+    "usphone": "ˌdɪfəˈrenʃəl per",
+    "ukphone": "ˌdɪfəˈrenʃəl peə"
+  },
+  {
+    "name": "pull-up resistor",
+    "trans": [
+      "上拉电阻"
+    ],
+    "usphone": "ˈpʊl ʌp rɪˈzɪstər",
+    "ukphone": "ˈpʊl ʌp rɪˈzɪstə"
+  },
+  {
+    "name": "via stitching",
+    "trans": [
+      "过孔缝合"
+    ],
+    "usphone": "ˈvaɪə ˈstɪtʃɪŋ",
+    "ukphone": "ˈvaɪə ˈstɪtʃɪŋ"
+  },
+  {
+    "name": "boost converter",
+    "trans": [
+      "升压转换器"
+    ],
+    "usphone": "ˈbuːst kənˈvɜːrtər",
+    "ukphone": "ˈbuːst kənˈvɜːtə"
+  },
+  {
+    "name": "operational amplifier",
+    "trans": [
+      "运算放大器"
+    ],
+    "usphone": "ˌɑːpəˈreɪʃənəl ˈæmplɪfaɪər",
+    "ukphone": "ˌɒpəˈreɪʃənəl ˈæmplɪfaɪə"
+  },
+  {
+    "name": "low-pass filter",
+    "trans": [
+      "低通滤波器"
+    ],
+    "usphone": "ˌloʊ ˈpæs ˈfɪltər",
+    "ukphone": "ˌləʊ ˈpɑːs ˈfɪltə"
+  },
+  {
+    "name": "ground bounce",
+    "trans": [
+      "地弹"
+    ],
+    "usphone": "ˈɡraʊnd baʊns",
+    "ukphone": "ˈɡraʊnd baʊns"
+  },
+  {
+    "name": "ripple voltage",
+    "trans": [
+      "纹波电压"
+    ],
+    "usphone": "ˈrɪpəl ˈvoʊltɪdʒ",
+    "ukphone": "ˈrɪpəl ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "trace width",
+    "trans": [
+      "走线宽度",
+      "线宽"
+    ],
+    "usphone": "ˈtreɪs wɪdθ",
+    "ukphone": "ˈtreɪs wɪdθ"
+  },
+  {
+    "name": "solder mask",
+    "trans": [
+      "阻焊层"
+    ],
+    "usphone": "ˈsɑːdər mæsk",
+    "ukphone": "ˈsəʊldə mɑːsk"
+  },
+  {
+    "name": "silkscreen",
+    "trans": [
+      "丝印层"
+    ],
+    "usphone": "ˈsɪlkskriːn",
+    "ukphone": "ˈsɪlkskriːn"
+  },
+  {
+    "name": "thermal pad",
+    "trans": [
+      "散热焊盘",
+      "导热垫"
+    ],
+    "usphone": "ˈθɜːrməl pæd",
+    "ukphone": "ˈθɜːməl pæd"
+  },
+  {
+    "name": "ESD protection",
+    "trans": [
+      "静电放电防护"
+    ],
+    "usphone": "ˌiː es ˈdiː prəˈtekʃən",
+    "ukphone": "ˌiː es ˈdiː prəˈtekʃən"
+  },
+  {
+    "name": "ferrite bead",
+    "trans": [
+      "铁氧体磁珠"
+    ],
+    "usphone": "ˈferaɪt biːd",
+    "ukphone": "ˈferaɪt biːd"
+  },
+  {
+    "name": "test point",
+    "trans": [
+      "测试点"
+    ],
+    "usphone": "ˈtest pɔɪnt",
+    "ukphone": "ˈtest pɔɪnt"
+  },
+  {
+    "name": "spectrum analyzer",
+    "trans": [
+      "频谱分析仪"
+    ],
+    "usphone": "ˈspektrəm ˈænəlaɪzər",
+    "ukphone": "ˈspektrəm ˈænəlaɪzə"
+  },
+  {
+    "name": "Gerber files",
+    "trans": [
+      "光绘文件"
+    ],
+    "usphone": "ˈɡɜːrbər faɪlz",
+    "ukphone": "ˈɡɜːbə faɪlz"
+  },
+  {
+    "name": "gate driver",
+    "trans": [
+      "栅极驱动器"
+    ],
+    "usphone": "ˈɡeɪt ˈdraɪvər",
+    "ukphone": "ˈɡeɪt ˈdraɪvə"
+  },
+  {
+    "name": "actuator",
+    "trans": [
+      "执行器；作动器"
+    ],
+    "usphone": "ˈæktʃueɪtər",
+    "ukphone": "ˈæktʃueɪtə"
+  },
+  {
+    "name": "servo motor",
+    "trans": [
+      "伺服电机"
+    ],
+    "usphone": "ˈsɜːrvoʊ ˈmoʊtər",
+    "ukphone": "ˈsɜːvəʊ ˈməʊtə"
+  },
+  {
+    "name": "stepper motor",
+    "trans": [
+      "步进电机"
+    ],
+    "usphone": "ˈstepər ˈmoʊtər",
+    "ukphone": "ˈstepə ˈməʊtə"
+  },
+  {
+    "name": "brushless motor",
+    "trans": [
+      "无刷电机"
+    ],
+    "usphone": "ˈbrʌʃləs ˈmoʊtər",
+    "ukphone": "ˈbrʌʃləs ˈməʊtə"
+  },
+  {
+    "name": "planetary gearbox",
+    "trans": [
+      "行星减速器"
+    ],
+    "usphone": "ˈplænəteri ˈɡɪrbɑːks",
+    "ukphone": "ˈplænətri ˈɡɪəbɒks"
+  },
+  {
+    "name": "harmonic drive",
+    "trans": [
+      "谐波减速器"
+    ],
+    "usphone": "hɑːrˈmɑːnɪk draɪv",
+    "ukphone": "hɑːˈmɒnɪk draɪv"
+  },
+  {
+    "name": "torque",
+    "trans": [
+      "扭矩；转矩"
+    ],
+    "usphone": "tɔːrk",
+    "ukphone": "tɔːk"
+  },
+  {
+    "name": "encoder",
+    "trans": [
+      "编码器"
+    ],
+    "usphone": "ɪnˈkoʊdər",
+    "ukphone": "ɪnˈkəʊdə"
+  },
+  {
+    "name": "IMU",
+    "trans": [
+      "惯性测量单元"
+    ],
+    "usphone": "ˌaɪ em ˈjuː",
+    "ukphone": "ˌaɪ em ˈjuː"
+  },
+  {
+    "name": "degrees of freedom",
+    "trans": [
+      "自由度"
+    ],
+    "usphone": "dɪˈɡriːz əv ˈfriːdəm",
+    "ukphone": "dɪˈɡriːz əv ˈfriːdəm"
+  },
+  {
+    "name": "inverse kinematics",
+    "trans": [
+      "逆运动学"
+    ],
+    "usphone": "ˌɪnˈvɜːrs ˌkɪnəˈmætɪks",
+    "ukphone": "ˌɪnˈvɜːs ˌkɪnɪˈmætɪks"
+  },
+  {
+    "name": "PID controller",
+    "trans": [
+      "比例积分微分控制器"
+    ],
+    "usphone": "ˌpiː aɪ ˈdiː kənˈtroʊlər",
+    "ukphone": "ˌpiː aɪ ˈdiː kənˈtrəʊlə"
+  },
+  {
+    "name": "end effector",
+    "trans": [
+      "末端执行器"
+    ],
+    "usphone": "end ɪˈfektər",
+    "ukphone": "end ɪˈfektə"
+  },
+  {
+    "name": "gripper",
+    "trans": [
+      "夹爪；夹持器"
+    ],
+    "usphone": "ˈɡrɪpər",
+    "ukphone": "ˈɡrɪpə"
+  },
+  {
+    "name": "force sensor",
+    "trans": [
+      "力传感器"
+    ],
+    "usphone": "fɔːrs ˈsensər",
+    "ukphone": "fɔːs ˈsensə"
+  },
+  {
+    "name": "tactile sensor",
+    "trans": [
+      "触觉传感器"
+    ],
+    "usphone": "ˈtæktəl ˈsensər",
+    "ukphone": "ˈtæktaɪl ˈsensə"
+  },
+  {
+    "name": "payload capacity",
+    "trans": [
+      "有效负载能力"
+    ],
+    "usphone": "ˈpeɪloʊd kəˈpæsəti",
+    "ukphone": "ˈpeɪləʊd kəˈpæsəti"
+  },
+  {
+    "name": "gait control",
+    "trans": [
+      "步态控制"
+    ],
+    "usphone": "ɡeɪt kənˈtroʊl",
+    "ukphone": "ɡeɪt kənˈtrəʊl"
+  },
+  {
+    "name": "humanoid robot",
+    "trans": [
+      "人形机器人"
+    ],
+    "usphone": "ˈhjuːmənɔɪd ˈroʊbɑːt",
+    "ukphone": "ˈhjuːmənɔɪd ˈrəʊbɒt"
+  },
+  {
+    "name": "teleoperation",
+    "trans": [
+      "遥操作"
+    ],
+    "usphone": "ˌtelɪˌɑːpəˈreɪʃən",
+    "ukphone": "ˌtelɪˌɒpəˈreɪʃən"
+  },
+  {
+    "name": "ball screw",
+    "trans": [
+      "滚珠丝杠"
+    ],
+    "usphone": "bɔːl skruː",
+    "ukphone": "bɔːl skruː"
+  },
+  {
+    "name": "backlash",
+    "trans": [
+      "齿隙；回差"
+    ],
+    "usphone": "ˈbæklæʃ",
+    "ukphone": "ˈbæklæʃ"
+  },
+  {
+    "name": "dexterous hand",
+    "trans": [
+      "灵巧手"
+    ],
+    "usphone": "ˈdekstrəs hænd",
+    "ukphone": "ˈdekstrəs hænd"
+  },
+  {
+    "name": "robotic arm",
+    "trans": [
+      "机械臂"
+    ],
+    "usphone": "roʊˈbɑːtɪk ɑːrm",
+    "ukphone": "rəʊˈbɒtɪk ɑːm"
+  },
+  {
+    "name": "forward kinematics",
+    "trans": [
+      "正运动学"
+    ],
+    "usphone": "ˈfɔːrwərd ˌkɪnəˈmætɪks",
+    "ukphone": "ˈfɔːwəd ˌkɪnɪˈmætɪks"
+  },
+  {
+    "name": "trajectory planning",
+    "trans": [
+      "轨迹规划"
+    ],
+    "usphone": "trəˈdʒektəri ˈplænɪŋ",
+    "ukphone": "trəˈdʒektəri ˈplænɪŋ"
+  },
+  {
+    "name": "collision detection",
+    "trans": [
+      "碰撞检测"
+    ],
+    "usphone": "kəˈlɪʒən dɪˈtekʃən",
+    "ukphone": "kəˈlɪʒən dɪˈtekʃən"
+  },
+  {
+    "name": "compliance control",
+    "trans": [
+      "柔顺控制"
+    ],
+    "usphone": "kəmˈplaɪəns kənˈtroʊl",
+    "ukphone": "kəmˈplaɪəns kənˈtrəʊl"
+  },
+  {
+    "name": "feedback loop",
+    "trans": [
+      "反馈回路"
+    ],
+    "usphone": "ˈfiːdbæk luːp",
+    "ukphone": "ˈfiːdbæk luːp"
+  },
+  {
+    "name": "motor driver",
+    "trans": [
+      "电机驱动器"
+    ],
+    "usphone": "ˈmoʊtər ˈdraɪvər",
+    "ukphone": "ˈməʊtə ˈdraɪvə"
+  },
+  {
+    "name": "reduction ratio",
+    "trans": [
+      "减速比"
+    ],
+    "usphone": "rɪˈdʌkʃən ˈreɪʃioʊ",
+    "ukphone": "rɪˈdʌkʃən ˈreɪʃiəʊ"
+  },
+  {
+    "name": "linkage",
+    "trans": [
+      "连杆机构"
+    ],
+    "usphone": "ˈlɪŋkɪdʒ",
+    "ukphone": "ˈlɪŋkɪdʒ"
+  },
+  {
+    "name": "quadruped",
+    "trans": [
+      "四足机器人；四足动物"
+    ],
+    "usphone": "ˈkwɑːdrəped",
+    "ukphone": "ˈkwɒdrʊped"
+  },
+  {
+    "name": "repeatability",
+    "trans": [
+      "重复定位精度"
+    ],
+    "usphone": "rɪˌpiːtəˈbɪləti",
+    "ukphone": "rɪˌpiːtəˈbɪləti"
+  },
+  {
+    "name": "SLAM",
+    "trans": [
+      "同步定位与建图"
+    ],
+    "usphone": "slæm",
+    "ukphone": "slæm"
+  },
+  {
+    "name": "LiDAR",
+    "trans": [
+      "激光雷达"
+    ],
+    "usphone": "ˈlaɪdɑːr",
+    "ukphone": "ˈlaɪdɑː"
+  },
+  {
+    "name": "depth camera",
+    "trans": [
+      "深度相机"
+    ],
+    "usphone": "depθ ˈkæmərə",
+    "ukphone": "depθ ˈkæmərə"
+  },
+  {
+    "name": "imitation learning",
+    "trans": [
+      "模仿学习"
+    ],
+    "usphone": "ˌɪmɪˈteɪʃən ˈlɜːrnɪŋ",
+    "ukphone": "ˌɪmɪˈteɪʃən ˈlɜːnɪŋ"
+  },
+  {
+    "name": "SoC",
+    "trans": [
+      "系统级芯片"
+    ],
+    "usphone": "ˌes oʊ ˈsiː",
+    "ukphone": "ˌes əʊ ˈsiː"
+  },
+  {
+    "name": "ASIC",
+    "trans": [
+      "专用集成电路"
+    ],
+    "usphone": "ˈeɪsɪk",
+    "ukphone": "ˈeɪsɪk"
+  },
+  {
+    "name": "FPGA",
+    "trans": [
+      "现场可编程门阵列"
+    ],
+    "usphone": "ˌef piː dʒiː ˈeɪ",
+    "ukphone": "ˌef piː dʒiː ˈeɪ"
+  },
+  {
+    "name": "RTL",
+    "trans": [
+      "寄存器传输级"
+    ],
+    "usphone": "ˌɑːr tiː ˈel",
+    "ukphone": "ˌɑː tiː ˈel"
+  },
+  {
+    "name": "Verilog",
+    "trans": [
+      "数字电路硬件描述语言"
+    ],
+    "usphone": "ˈverɪlɔːɡ",
+    "ukphone": "ˈverɪlɒɡ"
+  },
+  {
+    "name": "logic synthesis",
+    "trans": [
+      "逻辑综合"
+    ],
+    "usphone": "ˈlɑːdʒɪk ˈsɪnθəsɪs",
+    "ukphone": "ˈlɒdʒɪk ˈsɪnθəsɪs"
+  },
+  {
+    "name": "static timing analysis",
+    "trans": [
+      "静态时序分析"
+    ],
+    "usphone": "ˈstætɪk ˈtaɪmɪŋ əˈnæləsɪs",
+    "ukphone": "ˈstætɪk ˈtaɪmɪŋ əˈnæləsɪs"
+  },
+  {
+    "name": "timing closure",
+    "trans": [
+      "时序收敛"
+    ],
+    "usphone": "ˈtaɪmɪŋ ˈkloʊʒər",
+    "ukphone": "ˈtaɪmɪŋ ˈkləʊʒə"
+  },
+  {
+    "name": "place and route",
+    "trans": [
+      "布局布线"
+    ],
+    "usphone": "ˈpleɪs ænd ˈruːt",
+    "ukphone": "ˈpleɪs ənd ˈruːt"
+  },
+  {
+    "name": "clock tree",
+    "trans": [
+      "时钟树"
+    ],
+    "usphone": "ˈklɑːk triː",
+    "ukphone": "ˈklɒk triː"
+  },
+  {
+    "name": "tape-out",
+    "trans": [
+      "流片"
+    ],
+    "usphone": "ˈteɪp aʊt",
+    "ukphone": "ˈteɪp aʊt"
+  },
+  {
+    "name": "design rule check",
+    "trans": [
+      "设计规则检查"
+    ],
+    "usphone": "dɪˈzaɪn ruːl tʃek",
+    "ukphone": "dɪˈzaɪn ruːl tʃek"
+  },
+  {
+    "name": "testbench",
+    "trans": [
+      "测试平台"
+    ],
+    "usphone": "ˈtestbentʃ",
+    "ukphone": "ˈtestbentʃ"
+  },
+  {
+    "name": "formal verification",
+    "trans": [
+      "形式化验证"
+    ],
+    "usphone": "ˈfɔːrməl ˌverɪfɪˈkeɪʃən",
+    "ukphone": "ˈfɔːməl ˌverɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "power gating",
+    "trans": [
+      "电源门控"
+    ],
+    "usphone": "ˈpaʊər ˌɡeɪtɪŋ",
+    "ukphone": "ˈpaʊə ˌɡeɪtɪŋ"
+  },
+  {
+    "name": "clock gating",
+    "trans": [
+      "时钟门控"
+    ],
+    "usphone": "ˈklɑːk ˌɡeɪtɪŋ",
+    "ukphone": "ˈklɒk ˌɡeɪtɪŋ"
+  },
+  {
+    "name": "leakage current",
+    "trans": [
+      "漏电流"
+    ],
+    "usphone": "ˈliːkɪdʒ ˈkɜːrənt",
+    "ukphone": "ˈliːkɪdʒ ˈkʌrənt"
+  },
+  {
+    "name": "transistor",
+    "trans": [
+      "晶体管"
+    ],
+    "usphone": "trænˈzɪstər",
+    "ukphone": "trænˈzɪstə"
+  },
+  {
+    "name": "CMOS",
+    "trans": [
+      "互补金属氧化物半导体"
+    ],
+    "usphone": "ˈsiːmɔːs",
+    "ukphone": "ˈsiːmɒs"
+  },
+  {
+    "name": "ALU",
+    "trans": [
+      "算术逻辑单元"
+    ],
+    "usphone": "ˌeɪ el ˈjuː",
+    "ukphone": "ˌeɪ el ˈjuː"
+  },
+  {
+    "name": "netlist",
+    "trans": [
+      "网表"
+    ],
+    "usphone": "ˈnetlɪst",
+    "ukphone": "ˈnetlɪst"
+  },
+  {
+    "name": "floorplan",
+    "trans": [
+      "布图规划"
+    ],
+    "usphone": "ˈflɔːrplæn",
+    "ukphone": "ˈflɔːplæn"
+  },
+  {
+    "name": "standard cell",
+    "trans": [
+      "标准单元"
+    ],
+    "usphone": "ˈstændərd sel",
+    "ukphone": "ˈstændəd sel"
+  },
+  {
+    "name": "flip-flop",
+    "trans": [
+      "触发器"
+    ],
+    "usphone": "ˈflɪp flɑːp",
+    "ukphone": "ˈflɪp flɒp"
+  },
+  {
+    "name": "setup time",
+    "trans": [
+      "建立时间"
+    ],
+    "usphone": "ˈsetʌp taɪm",
+    "ukphone": "ˈsetʌp taɪm"
+  },
+  {
+    "name": "hold time",
+    "trans": [
+      "保持时间"
+    ],
+    "usphone": "ˈhoʊld taɪm",
+    "ukphone": "ˈhəʊld taɪm"
+  },
+  {
+    "name": "clock skew",
+    "trans": [
+      "时钟偏斜"
+    ],
+    "usphone": "ˈklɑːk skjuː",
+    "ukphone": "ˈklɒk skjuː"
+  },
+  {
+    "name": "metastability",
+    "trans": [
+      "亚稳态"
+    ],
+    "usphone": "ˌmetəstəˈbɪləti",
+    "ukphone": "ˌmetəstəˈbɪləti"
+  },
+  {
+    "name": "clock domain crossing",
+    "trans": [
+      "跨时钟域"
+    ],
+    "usphone": "ˈklɑːk doʊˈmeɪn ˈkrɔːsɪŋ",
+    "ukphone": "ˈklɒk dəˈmeɪn ˈkrɒsɪŋ"
+  },
+  {
+    "name": "finite state machine",
+    "trans": [
+      "有限状态机"
+    ],
+    "usphone": "ˈfaɪnaɪt steɪt məˈʃiːn",
+    "ukphone": "ˈfaɪnaɪt steɪt məˈʃiːn"
+  },
+  {
+    "name": "functional coverage",
+    "trans": [
+      "功能覆盖率"
+    ],
+    "usphone": "ˈfʌŋkʃənəl ˈkʌvərɪdʒ",
+    "ukphone": "ˈfʌŋkʃənəl ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "assertion",
+    "trans": [
+      "验证断言；逻辑断言"
+    ],
+    "usphone": "əˈsɜːrʃən",
+    "ukphone": "əˈsɜːʃən"
+  },
+  {
+    "name": "scan chain",
+    "trans": [
+      "扫描链"
+    ],
+    "usphone": "ˈskæn tʃeɪn",
+    "ukphone": "ˈskæn tʃeɪn"
+  },
+  {
+    "name": "photomask",
+    "trans": [
+      "光掩模"
+    ],
+    "usphone": "ˈfoʊtoʊmæsk",
+    "ukphone": "ˈfəʊtəʊmɑːsk"
+  },
+  {
+    "name": "IP core",
+    "trans": [
+      "知识产权核"
+    ],
+    "usphone": "ˌaɪ ˈpiː kɔːr",
+    "ukphone": "ˌaɪ ˈpiː kɔː"
+  },
+  {
+    "name": "FinFET",
+    "trans": [
+      "鳍式场效应晶体管"
+    ],
+    "usphone": "ˈfɪnfet",
+    "ukphone": "ˈfɪnfet"
+  },
+  {
+    "name": "parasitic extraction",
+    "trans": [
+      "寄生参数提取"
+    ],
+    "usphone": "ˌpærəˈsɪtɪk ɪkˈstrækʃən",
+    "ukphone": "ˌpærəˈsɪtɪk ɪkˈstrækʃən"
+  },
+  {
+    "name": "critical path",
+    "trans": [
+      "关键路径"
+    ],
+    "usphone": "ˈkrɪtɪkəl pæθ",
+    "ukphone": "ˈkrɪtɪkəl pɑːθ"
+  },
+  {
+    "name": "microcontroller",
+    "trans": [
+      "微控制器",
+      "单片机"
+    ],
+    "usphone": "ˌmaɪkroʊkənˈtroʊlər",
+    "ukphone": "ˌmaɪkrəʊkənˈtrəʊlə"
+  },
+  {
+    "name": "firmware",
+    "trans": [
+      "固件"
+    ],
+    "usphone": "ˈfɜːrmwer",
+    "ukphone": "ˈfɜːmweə"
+  },
+  {
+    "name": "bootloader",
+    "trans": [
+      "引导加载程序"
+    ],
+    "usphone": "ˈbuːtˌloʊdər",
+    "ukphone": "ˈbuːtˌləʊdə"
+  },
+  {
+    "name": "bare-metal",
+    "trans": [
+      "裸机的",
+      "无操作系统的"
+    ],
+    "usphone": "ˌber ˈmetəl",
+    "ukphone": "ˌbeə ˈmetəl"
+  },
+  {
+    "name": "RTOS",
+    "trans": [
+      "实时操作系统"
+    ],
+    "usphone": "ˈɑːrtɑːs",
+    "ukphone": "ˈɑːtɒs"
+  },
+  {
+    "name": "interrupt service routine",
+    "trans": [
+      "中断服务程序"
+    ],
+    "usphone": "ˈɪntərʌpt ˈsɜːrvɪs ruːˈtiːn",
+    "ukphone": "ˈɪntərʌpt ˈsɜːvɪs ruːˈtiːn"
+  },
+  {
+    "name": "interrupt vector table",
+    "trans": [
+      "中断向量表"
+    ],
+    "usphone": "ˈɪntərʌpt ˈvektər ˈteɪbəl",
+    "ukphone": "ˈɪntərʌpt ˈvektə ˈteɪbəl"
+  },
+  {
+    "name": "DMA",
+    "trans": [
+      "直接存储器访问"
+    ],
+    "usphone": "ˌdiː em ˈeɪ",
+    "ukphone": "ˌdiː em ˈeɪ"
+  },
+  {
+    "name": "PWM",
+    "trans": [
+      "脉冲宽度调制"
+    ],
+    "usphone": "ˌpiː dʌbəljuː ˈem",
+    "ukphone": "ˌpiː dʌbəljuː ˈem"
+  },
+  {
+    "name": "ADC",
+    "trans": [
+      "模数转换器"
+    ],
+    "usphone": "ˌeɪ diː ˈsiː",
+    "ukphone": "ˌeɪ diː ˈsiː"
+  },
+  {
+    "name": "DAC",
+    "trans": [
+      "数模转换器"
+    ],
+    "usphone": "dæk",
+    "ukphone": "dæk"
+  },
+  {
+    "name": "GPIO",
+    "trans": [
+      "通用输入输出端口"
+    ],
+    "usphone": "ˌdʒiː piː aɪ ˈoʊ",
+    "ukphone": "ˌdʒiː piː aɪ ˈəʊ"
+  },
+  {
+    "name": "SPI",
+    "trans": [
+      "串行外设接口"
+    ],
+    "usphone": "ˌes piː ˈaɪ",
+    "ukphone": "ˌes piː ˈaɪ"
+  },
+  {
+    "name": "I2C",
+    "trans": [
+      "集成电路间总线"
+    ],
+    "usphone": "ˌaɪ skwerd ˈsiː",
+    "ukphone": "ˌaɪ skweəd ˈsiː"
+  },
+  {
+    "name": "UART",
+    "trans": [
+      "通用异步收发器"
+    ],
+    "usphone": "ˈjuːɑːrt",
+    "ukphone": "ˈjuːɑːt"
+  },
+  {
+    "name": "CAN bus",
+    "trans": [
+      "控制器局域网总线"
+    ],
+    "usphone": "ˈkæn bʌs",
+    "ukphone": "ˈkæn bʌs"
+  },
+  {
+    "name": "LIN bus",
+    "trans": [
+      "局部互联网络总线"
+    ],
+    "usphone": "ˈlɪn bʌs",
+    "ukphone": "ˈlɪn bʌs"
+  },
+  {
+    "name": "automotive Ethernet",
+    "trans": [
+      "车载以太网"
+    ],
+    "usphone": "ˌɔːtəˈmoʊtɪv ˈiːθərnet",
+    "ukphone": "ˌɔːtəˈməʊtɪv ˈiːθənet"
+  },
+  {
+    "name": "watchdog timer",
+    "trans": [
+      "看门狗定时器"
+    ],
+    "usphone": "ˈwɑːtʃdɔːɡ ˈtaɪmər",
+    "ukphone": "ˈwɒtʃdɒɡ ˈtaɪmə"
+  },
+  {
+    "name": "JTAG",
+    "trans": [
+      "联合测试行动组接口"
+    ],
+    "usphone": "ˈdʒeɪtæɡ",
+    "ukphone": "ˈdʒeɪtæɡ"
+  },
+  {
+    "name": "flash memory",
+    "trans": [
+      "闪存"
+    ],
+    "usphone": "ˈflæʃ ˌmeməri",
+    "ukphone": "ˈflæʃ ˌmeməri"
+  },
+  {
+    "name": "EEPROM",
+    "trans": [
+      "电可擦可编程只读存储器"
+    ],
+    "usphone": "ˌiː iː ˈpiːrɑːm",
+    "ukphone": "ˌiː iː ˈpiːrɒm"
+  },
+  {
+    "name": "SRAM",
+    "trans": [
+      "静态随机存取存储器"
+    ],
+    "usphone": "ˈesræm",
+    "ukphone": "ˈesræm"
+  },
+  {
+    "name": "register map",
+    "trans": [
+      "寄存器映射表"
+    ],
+    "usphone": "ˈredʒɪstər mæp",
+    "ukphone": "ˈredʒɪstə mæp"
+  },
+  {
+    "name": "device driver",
+    "trans": [
+      "设备驱动程序"
+    ],
+    "usphone": "dɪˈvaɪs ˈdraɪvər",
+    "ukphone": "dɪˈvaɪs ˈdraɪvə"
+  },
+  {
+    "name": "hardware abstraction layer",
+    "trans": [
+      "硬件抽象层"
+    ],
+    "usphone": "ˈhɑːrdwer æbˈstrækʃən ˈleɪər",
+    "ukphone": "ˈhɑːdweə æbˈstrækʃən ˈleɪə"
+  },
+  {
+    "name": "cross compiler",
+    "trans": [
+      "交叉编译器"
+    ],
+    "usphone": "ˈkrɔːs kəmˌpaɪlər",
+    "ukphone": "ˈkrɒs kəmˌpaɪlə"
+  },
+  {
+    "name": "linker script",
+    "trans": [
+      "链接脚本"
+    ],
+    "usphone": "ˈlɪŋkər skrɪpt",
+    "ukphone": "ˈlɪŋkə skrɪpt"
+  },
+  {
+    "name": "crystal oscillator",
+    "trans": [
+      "晶体振荡器",
+      "晶振"
+    ],
+    "usphone": "ˈkrɪstəl ˈɑːsəleɪtər",
+    "ukphone": "ˈkrɪstəl ˈɒsɪleɪtə"
+  },
+  {
+    "name": "brown-out reset",
+    "trans": [
+      "欠压复位"
+    ],
+    "usphone": "ˈbraʊnaʊt ˌriːset",
+    "ukphone": "ˈbraʊnaʊt ˌriːset"
+  },
+  {
+    "name": "low-power mode",
+    "trans": [
+      "低功耗模式"
+    ],
+    "usphone": "ˌloʊ ˈpaʊər moʊd",
+    "ukphone": "ˌləʊ ˈpaʊə məʊd"
+  },
+  {
+    "name": "system on chip",
+    "trans": [
+      "片上系统"
+    ],
+    "usphone": "ˈsɪstəm ɑːn tʃɪp",
+    "ukphone": "ˈsɪstəm ɒn tʃɪp"
+  },
+  {
+    "name": "electronic control unit",
+    "trans": [
+      "电子控制单元"
+    ],
+    "usphone": "ɪˌlekˈtrɑːnɪk kənˈtroʊl ˈjuːnɪt",
+    "ukphone": "ɪˌlekˈtrɒnɪk kənˈtrəʊl ˈjuːnɪt"
+  },
+  {
+    "name": "over-the-air update",
+    "trans": [
+      "空中升级",
+      "远程升级"
+    ],
+    "usphone": "ˌoʊvər ði ˈer ˈʌpdeɪt",
+    "ukphone": "ˌəʊvə ði ˈeər ˈʌpdeɪt"
+  },
+  {
+    "name": "priority inversion",
+    "trans": [
+      "优先级反转"
+    ],
+    "usphone": "praɪˈɔːrəti ɪnˈvɜːrʒən",
+    "ukphone": "praɪˈɒrəti ɪnˈvɜːʃən"
+  },
+  {
+    "name": "context switch",
+    "trans": [
+      "上下文切换"
+    ],
+    "usphone": "ˈkɑːntekst swɪtʃ",
+    "ukphone": "ˈkɒntekst swɪtʃ"
+  },
+  {
+    "name": "ring buffer",
+    "trans": [
+      "环形缓冲区"
+    ],
+    "usphone": "ˈrɪŋ ˌbʌfər",
+    "ukphone": "ˈrɪŋ ˌbʌfə"
+  },
+  {
+    "name": "electric powertrain",
+    "trans": [
+      "电驱动总成",
+      "电动动力系统"
+    ],
+    "usphone": "ɪˈlektrɪk ˈpaʊərtreɪn",
+    "ukphone": "ɪˈlektrɪk ˈpaʊətreɪn"
+  },
+  {
+    "name": "battery pack",
+    "trans": [
+      "电池包"
+    ],
+    "usphone": "ˈbætəri pæk",
+    "ukphone": "ˈbætəri pæk"
+  },
+  {
+    "name": "battery management system",
+    "trans": [
+      "电池管理系统"
+    ],
+    "usphone": "ˈbætəri ˈmænɪdʒmənt ˈsɪstəm",
+    "ukphone": "ˈbætəri ˈmænɪdʒmənt ˈsɪstəm"
+  },
+  {
+    "name": "lithium-ion cell",
+    "trans": [
+      "锂离子电芯"
+    ],
+    "usphone": "ˌlɪθiəm ˈaɪɑːn sel",
+    "ukphone": "ˌlɪθiəm ˈaɪɒn sel"
+  },
+  {
+    "name": "solid-state battery",
+    "trans": [
+      "固态电池"
+    ],
+    "usphone": "ˌsɑːlɪd ˈsteɪt ˈbætəri",
+    "ukphone": "ˌsɒlɪd ˈsteɪt ˈbætəri"
+  },
+  {
+    "name": "cathode",
+    "trans": [
+      "正极",
+      "阴极"
+    ],
+    "usphone": "ˈkæθoʊd",
+    "ukphone": "ˈkæθəʊd"
+  },
+  {
+    "name": "anode",
+    "trans": [
+      "负极",
+      "阳极"
+    ],
+    "usphone": "ˈænoʊd",
+    "ukphone": "ˈænəʊd"
+  },
+  {
+    "name": "electrolyte",
+    "trans": [
+      "电解液",
+      "电解质"
+    ],
+    "usphone": "ɪˈlektrəlaɪt",
+    "ukphone": "ɪˈlektrəlaɪt"
+  },
+  {
+    "name": "separator",
+    "trans": [
+      "隔膜"
+    ],
+    "usphone": "ˈsepəreɪtər",
+    "ukphone": "ˈsepəreɪtə"
+  },
+  {
+    "name": "state of charge",
+    "trans": [
+      "荷电状态",
+      "剩余电量"
+    ],
+    "usphone": "steɪt əv tʃɑːrdʒ",
+    "ukphone": "steɪt əv tʃɑːdʒ"
+  },
+  {
+    "name": "state of health",
+    "trans": [
+      "健康状态"
+    ],
+    "usphone": "steɪt əv helθ",
+    "ukphone": "steɪt əv helθ"
+  },
+  {
+    "name": "thermal runaway",
+    "trans": [
+      "热失控"
+    ],
+    "usphone": "ˈθɜːrməl ˈrʌnəweɪ",
+    "ukphone": "ˈθɜːməl ˈrʌnəweɪ"
+  },
+  {
+    "name": "energy density",
+    "trans": [
+      "能量密度"
+    ],
+    "usphone": "ˈenərdʒi ˈdensəti",
+    "ukphone": "ˈenədʒi ˈdensəti"
+  },
+  {
+    "name": "power density",
+    "trans": [
+      "功率密度"
+    ],
+    "usphone": "ˈpaʊər ˈdensəti",
+    "ukphone": "ˈpaʊə ˈdensəti"
+  },
+  {
+    "name": "fast charging",
+    "trans": [
+      "快速充电"
+    ],
+    "usphone": "fæst ˈtʃɑːrdʒɪŋ",
+    "ukphone": "fɑːst ˈtʃɑːdʒɪŋ"
+  },
+  {
+    "name": "regenerative braking",
+    "trans": [
+      "再生制动",
+      "能量回收制动"
+    ],
+    "usphone": "rɪˈdʒenərətɪv ˈbreɪkɪŋ",
+    "ukphone": "rɪˈdʒenərətɪv ˈbreɪkɪŋ"
+  },
+  {
+    "name": "traction inverter",
+    "trans": [
+      "牵引逆变器",
+      "主驱逆变器"
+    ],
+    "usphone": "ˈtrækʃən ɪnˈvɜːrtər",
+    "ukphone": "ˈtrækʃən ɪnˈvɜːtə"
+  },
+  {
+    "name": "silicon carbide",
+    "trans": [
+      "碳化硅"
+    ],
+    "usphone": "ˈsɪlɪkən ˈkɑːrbaɪd",
+    "ukphone": "ˈsɪlɪkən ˈkɑːbaɪd"
+  },
+  {
+    "name": "onboard charger",
+    "trans": [
+      "车载充电机"
+    ],
+    "usphone": "ˈɑːnbɔːrd ˈtʃɑːrdʒər",
+    "ukphone": "ˈɒnbɔːd ˈtʃɑːdʒə"
+  },
+  {
+    "name": "range anxiety",
+    "trans": [
+      "里程焦虑"
+    ],
+    "usphone": "reɪndʒ æŋˈzaɪəti",
+    "ukphone": "reɪndʒ æŋˈzaɪəti"
+  },
+  {
+    "name": "cell balancing",
+    "trans": [
+      "电芯均衡"
+    ],
+    "usphone": "sel ˈbælənsɪŋ",
+    "ukphone": "sel ˈbælənsɪŋ"
+  },
+  {
+    "name": "cooling plate",
+    "trans": [
+      "液冷板",
+      "冷却板"
+    ],
+    "usphone": "ˈkuːlɪŋ pleɪt",
+    "ukphone": "ˈkuːlɪŋ pleɪt"
+  },
+  {
+    "name": "thermal management",
+    "trans": [
+      "热管理"
+    ],
+    "usphone": "ˈθɜːrməl ˈmænɪdʒmənt",
+    "ukphone": "ˈθɜːməl ˈmænɪdʒmənt"
+  },
+  {
+    "name": "heat pump",
+    "trans": [
+      "热泵"
+    ],
+    "usphone": "hiːt pʌmp",
+    "ukphone": "hiːt pʌmp"
+  },
+  {
+    "name": "permanent magnet motor",
+    "trans": [
+      "永磁电机"
+    ],
+    "usphone": "ˈpɜːrmənənt ˈmæɡnət ˈmoʊtər",
+    "ukphone": "ˈpɜːmənənt ˈmæɡnət ˈməʊtə"
+  },
+  {
+    "name": "induction motor",
+    "trans": [
+      "感应电机",
+      "异步电机"
+    ],
+    "usphone": "ɪnˈdʌkʃən ˈmoʊtər",
+    "ukphone": "ɪnˈdʌkʃən ˈməʊtə"
+  },
+  {
+    "name": "stator",
+    "trans": [
+      "定子"
+    ],
+    "usphone": "ˈsteɪtər",
+    "ukphone": "ˈsteɪtə"
+  },
+  {
+    "name": "rotor",
+    "trans": [
+      "转子"
+    ],
+    "usphone": "ˈroʊtər",
+    "ukphone": "ˈrəʊtə"
+  },
+  {
+    "name": "reduction gear",
+    "trans": [
+      "减速齿轮",
+      "减速器"
+    ],
+    "usphone": "rɪˈdʌkʃən ɡɪr",
+    "ukphone": "rɪˈdʌkʃən ɡɪə"
+  },
+  {
+    "name": "DC-DC converter",
+    "trans": [
+      "直流变换器"
+    ],
+    "usphone": "ˌdiː siː ˌdiː siː kənˈvɜːrtər",
+    "ukphone": "ˌdiː siː ˌdiː siː kənˈvɜːtə"
+  },
+  {
+    "name": "contactor",
+    "trans": [
+      "接触器",
+      "高压继电器"
+    ],
+    "usphone": "ˈkɑːntæktər",
+    "ukphone": "ˈkɒntæktə"
+  },
+  {
+    "name": "busbar",
+    "trans": [
+      "汇流排",
+      "母排"
+    ],
+    "usphone": "ˈbʌsbɑːr",
+    "ukphone": "ˈbʌsbɑː"
+  },
+  {
+    "name": "wiring harness",
+    "trans": [
+      "线束"
+    ],
+    "usphone": "ˈwaɪərɪŋ ˈhɑːrnəs",
+    "ukphone": "ˈwaɪərɪŋ ˈhɑːnəs"
+  },
+  {
+    "name": "charging pile",
+    "trans": [
+      "充电桩"
+    ],
+    "usphone": "ˈtʃɑːrdʒɪŋ paɪl",
+    "ukphone": "ˈtʃɑːdʒɪŋ paɪl"
+  },
+  {
+    "name": "battery swapping",
+    "trans": [
+      "换电"
+    ],
+    "usphone": "ˈbætəri ˈswɑːpɪŋ",
+    "ukphone": "ˈbætəri ˈswɒpɪŋ"
+  },
+  {
+    "name": "cycle life",
+    "trans": [
+      "循环寿命"
+    ],
+    "usphone": "ˈsaɪkəl laɪf",
+    "ukphone": "ˈsaɪkəl laɪf"
+  },
+  {
+    "name": "capacity fade",
+    "trans": [
+      "容量衰减"
+    ],
+    "usphone": "kəˈpæsəti feɪd",
+    "ukphone": "kəˈpæsəti feɪd"
+  },
+  {
+    "name": "internal resistance",
+    "trans": [
+      "内阻"
+    ],
+    "usphone": "ɪnˈtɜːrnəl rɪˈzɪstəns",
+    "ukphone": "ɪnˈtɜːnəl rɪˈzɪstəns"
+  },
+  {
+    "name": "insulation monitoring",
+    "trans": [
+      "绝缘监测"
+    ],
+    "usphone": "ˌɪnsəˈleɪʃən ˈmɑːnɪtərɪŋ",
+    "ukphone": "ˌɪnsjuˈleɪʃən ˈmɒnɪtərɪŋ"
+  },
+  {
+    "name": "vehicle control unit",
+    "trans": [
+      "整车控制器"
+    ],
+    "usphone": "ˈviːəkəl kənˈtroʊl ˈjuːnɪt",
+    "ukphone": "ˈviːəkəl kənˈtrəʊl ˈjuːnɪt"
+  },
+  {
+    "name": "silicon wafer",
+    "trans": [
+      "硅晶圆"
+    ],
+    "usphone": "ˈsɪlɪkən ˈweɪfər",
+    "ukphone": "ˈsɪlɪkən ˈweɪfə"
+  },
+  {
+    "name": "photolithography",
+    "trans": [
+      "光刻"
+    ],
+    "usphone": "ˌfoʊtoʊlɪˈθɑːɡrəfi",
+    "ukphone": "ˌfəʊtəʊlɪˈθɒɡrəfi"
+  },
+  {
+    "name": "EUV lithography",
+    "trans": [
+      "极紫外光刻"
+    ],
+    "usphone": "ˌiː juː ˈviː lɪˈθɑːɡrəfi",
+    "ukphone": "ˌiː juː ˈviː lɪˈθɒɡrəfi"
+  },
+  {
+    "name": "photoresist",
+    "trans": [
+      "光刻胶"
+    ],
+    "usphone": "ˌfoʊtoʊrɪˈzɪst",
+    "ukphone": "ˌfəʊtəʊrɪˈzɪst"
+  },
+  {
+    "name": "etching",
+    "trans": [
+      "刻蚀"
+    ],
+    "usphone": "ˈetʃɪŋ",
+    "ukphone": "ˈetʃɪŋ"
+  },
+  {
+    "name": "deposition",
+    "trans": [
+      "沉积"
+    ],
+    "usphone": "ˌdepəˈzɪʃən",
+    "ukphone": "ˌdepəˈzɪʃən"
+  },
+  {
+    "name": "atomic layer deposition",
+    "trans": [
+      "原子层沉积"
+    ],
+    "usphone": "əˈtɑːmɪk ˈleɪər ˌdepəˈzɪʃən",
+    "ukphone": "əˈtɒmɪk ˈleɪə ˌdepəˈzɪʃən"
+  },
+  {
+    "name": "epitaxy",
+    "trans": [
+      "外延生长"
+    ],
+    "usphone": "ˈepɪˌtæksi",
+    "ukphone": "ˈepɪtæksi"
+  },
+  {
+    "name": "doping",
+    "trans": [
+      "掺杂"
+    ],
+    "usphone": "ˈdoʊpɪŋ",
+    "ukphone": "ˈdəʊpɪŋ"
+  },
+  {
+    "name": "ion implantation",
+    "trans": [
+      "离子注入"
+    ],
+    "usphone": "ˈaɪən ˌɪmplænˈteɪʃən",
+    "ukphone": "ˈaɪən ˌɪmplɑːnˈteɪʃən"
+  },
+  {
+    "name": "annealing",
+    "trans": [
+      "退火"
+    ],
+    "usphone": "əˈniːlɪŋ",
+    "ukphone": "əˈniːlɪŋ"
+  },
+  {
+    "name": "thermal oxidation",
+    "trans": [
+      "热氧化"
+    ],
+    "usphone": "ˈθɜːrməl ˌɑːksɪˈdeɪʃən",
+    "ukphone": "ˈθɜːməl ˌɒksɪˈdeɪʃən"
+  },
+  {
+    "name": "chemical mechanical polishing",
+    "trans": [
+      "化学机械抛光"
+    ],
+    "usphone": "ˈkemɪkəl məˈkænɪkəl ˈpɑːlɪʃɪŋ",
+    "ukphone": "ˈkemɪkəl məˈkænɪkəl ˈpɒlɪʃɪŋ"
+  },
+  {
+    "name": "cleanroom",
+    "trans": [
+      "洁净室",
+      "无尘室"
+    ],
+    "usphone": "ˈkliːnruːm",
+    "ukphone": "ˈkliːnruːm"
+  },
+  {
+    "name": "process node",
+    "trans": [
+      "制程节点",
+      "工艺节点"
+    ],
+    "usphone": "ˈprɑːses noʊd",
+    "ukphone": "ˈprəʊses nəʊd"
+  },
+  {
+    "name": "yield rate",
+    "trans": [
+      "良率"
+    ],
+    "usphone": "jiːld reɪt",
+    "ukphone": "jiːld reɪt"
+  },
+  {
+    "name": "defect density",
+    "trans": [
+      "缺陷密度"
+    ],
+    "usphone": "ˈdiːfekt ˈdensəti",
+    "ukphone": "ˈdiːfekt ˈdensəti"
+  },
+  {
+    "name": "die size",
+    "trans": [
+      "裸片尺寸",
+      "晶粒面积"
+    ],
+    "usphone": "daɪ saɪz",
+    "ukphone": "daɪ saɪz"
+  },
+  {
+    "name": "wafer dicing",
+    "trans": [
+      "晶圆切割",
+      "划片"
+    ],
+    "usphone": "ˈweɪfər ˈdaɪsɪŋ",
+    "ukphone": "ˈweɪfə ˈdaɪsɪŋ"
+  },
+  {
+    "name": "advanced packaging",
+    "trans": [
+      "先进封装"
+    ],
+    "usphone": "ədˈvænst ˈpækɪdʒɪŋ",
+    "ukphone": "ədˈvɑːnst ˈpækɪdʒɪŋ"
+  },
+  {
+    "name": "flip-chip",
+    "trans": [
+      "倒装芯片"
+    ],
+    "usphone": "ˈflɪp tʃɪp",
+    "ukphone": "ˈflɪp tʃɪp"
+  },
+  {
+    "name": "wire bonding",
+    "trans": [
+      "引线键合"
+    ],
+    "usphone": "ˈwaɪər ˈbɑːndɪŋ",
+    "ukphone": "ˈwaɪə ˈbɒndɪŋ"
+  },
+  {
+    "name": "CoWoS",
+    "trans": [
+      "晶圆基底芯片封装"
+    ],
+    "usphone": "ˈkoʊwɑːs",
+    "ukphone": "ˈkəʊwɒs"
+  },
+  {
+    "name": "chiplet",
+    "trans": [
+      "芯粒",
+      "小芯片"
+    ],
+    "usphone": "ˈtʃɪplət",
+    "ukphone": "ˈtʃɪplət"
+  },
+  {
+    "name": "interposer",
+    "trans": [
+      "中介层",
+      "转接板"
+    ],
+    "usphone": "ˌɪntərˈpoʊzər",
+    "ukphone": "ˌɪntəˈpəʊzə"
+  },
+  {
+    "name": "through-silicon via",
+    "trans": [
+      "硅通孔"
+    ],
+    "usphone": "ˌθruː ˈsɪlɪkən ˈviːə",
+    "ukphone": "ˌθruː ˈsɪlɪkən ˈvaɪə"
+  },
+  {
+    "name": "foundry",
+    "trans": [
+      "晶圆代工厂"
+    ],
+    "usphone": "ˈfaʊndri",
+    "ukphone": "ˈfaʊndri"
+  },
+  {
+    "name": "fabless",
+    "trans": [
+      "无晶圆厂的"
+    ],
+    "usphone": "ˈfæbləs",
+    "ukphone": "ˈfæbləs"
+  },
+  {
+    "name": "integrated device manufacturer",
+    "trans": [
+      "垂直整合制造商"
+    ],
+    "usphone": "ˈɪntəɡreɪtɪd dɪˈvaɪs ˌmænjəˈfæktʃərər",
+    "ukphone": "ˈɪntɪɡreɪtɪd dɪˈvaɪs ˌmænjuˈfæktʃərə"
+  },
+  {
+    "name": "gate-all-around",
+    "trans": [
+      "全环绕栅极"
+    ],
+    "usphone": "ˌɡeɪt ɔːl əˈraʊnd",
+    "ukphone": "ˌɡeɪt ɔːl əˈraʊnd"
+  },
+  {
+    "name": "high-k dielectric",
+    "trans": [
+      "高介电常数介质"
+    ],
+    "usphone": "ˌhaɪ ˈkeɪ ˌdaɪɪˈlektrɪk",
+    "ukphone": "ˌhaɪ ˈkeɪ ˌdaɪɪˈlektrɪk"
+  },
+  {
+    "name": "copper interconnect",
+    "trans": [
+      "铜互连"
+    ],
+    "usphone": "ˈkɑːpər ˌɪntərkəˈnekt",
+    "ukphone": "ˈkɒpə ˌɪntəkəˈnekt"
+  },
+  {
+    "name": "multi-project wafer",
+    "trans": [
+      "多项目晶圆"
+    ],
+    "usphone": "ˌmʌlti ˈprɑːdʒekt ˈweɪfər",
+    "ukphone": "ˌmʌlti ˈprɒdʒekt ˈweɪfə"
+  },
+  {
+    "name": "wafer probing",
+    "trans": [
+      "晶圆探针测试"
+    ],
+    "usphone": "ˈweɪfər ˈproʊbɪŋ",
+    "ukphone": "ˈweɪfə ˈprəʊbɪŋ"
+  },
+  {
+    "name": "metrology",
+    "trans": [
+      "量测",
+      "计量学"
+    ],
+    "usphone": "mɪˈtrɑːlədʒi",
+    "ukphone": "mɪˈtrɒlədʒi"
+  },
+  {
+    "name": "critical dimension",
+    "trans": [
+      "关键尺寸"
+    ],
+    "usphone": "ˈkrɪtɪkəl dɪˈmenʃən",
+    "ukphone": "ˈkrɪtɪkəl daɪˈmenʃən"
+  },
+  {
+    "name": "ADAS",
+    "trans": [
+      "高级驾驶辅助系统"
+    ],
+    "usphone": "ˈeɪdæs",
+    "ukphone": "ˈeɪdæs"
+  },
+  {
+    "name": "millimeter-wave radar",
+    "trans": [
+      "毫米波雷达"
+    ],
+    "usphone": "ˈmɪləˌmiːtər weɪv ˈreɪdɑːr",
+    "ukphone": "ˈmɪlɪˌmiːtə weɪv ˈreɪdɑː"
+  },
+  {
+    "name": "ultrasonic sensor",
+    "trans": [
+      "超声波传感器"
+    ],
+    "usphone": "ˌʌltrəˈsɑːnɪk ˈsensər",
+    "ukphone": "ˌʌltrəˈsɒnɪk ˈsensə"
+  },
+  {
+    "name": "surround-view camera",
+    "trans": [
+      "环视摄像头"
+    ],
+    "usphone": "səˈraʊnd vjuː ˈkæmərə",
+    "ukphone": "səˈraʊnd vjuː ˈkæmərə"
+  },
+  {
+    "name": "sensor fusion",
+    "trans": [
+      "传感器融合"
+    ],
+    "usphone": "ˈsensər ˈfjuːʒən",
+    "ukphone": "ˈsensə ˈfjuːʒən"
+  },
+  {
+    "name": "perception stack",
+    "trans": [
+      "感知软件栈"
+    ],
+    "usphone": "pərˈsepʃən stæk",
+    "ukphone": "pəˈsepʃən stæk"
+  },
+  {
+    "name": "path planning",
+    "trans": [
+      "路径规划"
+    ],
+    "usphone": "pæθ ˈplænɪŋ",
+    "ukphone": "pɑːθ ˈplænɪŋ"
+  },
+  {
+    "name": "trajectory prediction",
+    "trans": [
+      "轨迹预测"
+    ],
+    "usphone": "trəˈdʒektəri prɪˈdɪkʃən",
+    "ukphone": "trəˈdʒektəri prɪˈdɪkʃən"
+  },
+  {
+    "name": "object detection",
+    "trans": [
+      "目标检测"
+    ],
+    "usphone": "ˈɑːbdʒekt dɪˈtekʃən",
+    "ukphone": "ˈɒbdʒɪkt dɪˈtekʃən"
+  },
+  {
+    "name": "semantic segmentation",
+    "trans": [
+      "语义分割"
+    ],
+    "usphone": "sɪˈmæntɪk ˌseɡmenˈteɪʃən",
+    "ukphone": "sɪˈmæntɪk ˌseɡmenˈteɪʃən"
+  },
+  {
+    "name": "occupancy network",
+    "trans": [
+      "占用网络"
+    ],
+    "usphone": "ˈɑːkjəpənsi ˈnetwɜːrk",
+    "ukphone": "ˈɒkjəpənsi ˈnetwɜːk"
+  },
+  {
+    "name": "point cloud",
+    "trans": [
+      "点云"
+    ],
+    "usphone": "pɔɪnt klaʊd",
+    "ukphone": "pɔɪnt klaʊd"
+  },
+  {
+    "name": "calibration",
+    "trans": [
+      "标定",
+      "校准"
+    ],
+    "usphone": "ˌkæləˈbreɪʃən",
+    "ukphone": "ˌkælɪˈbreɪʃən"
+  },
+  {
+    "name": "high-definition map",
+    "trans": [
+      "高精地图"
+    ],
+    "usphone": "ˌhaɪ ˌdefəˈnɪʃən mæp",
+    "ukphone": "ˌhaɪ ˌdefɪˈnɪʃən mæp"
+  },
+  {
+    "name": "dead reckoning",
+    "trans": [
+      "航位推算"
+    ],
+    "usphone": "ˌded ˈrekənɪŋ",
+    "ukphone": "ˌded ˈrekənɪŋ"
+  },
+  {
+    "name": "inertial measurement unit",
+    "trans": [
+      "惯性测量单元"
+    ],
+    "usphone": "ɪˈnɜːrʃəl ˈmeʒərmənt ˈjuːnɪt",
+    "ukphone": "ɪˈnɜːʃəl ˈmeʒəmənt ˈjuːnɪt"
+  },
+  {
+    "name": "lane keeping",
+    "trans": [
+      "车道保持"
+    ],
+    "usphone": "leɪn ˈkiːpɪŋ",
+    "ukphone": "leɪn ˈkiːpɪŋ"
+  },
+  {
+    "name": "adaptive cruise control",
+    "trans": [
+      "自适应巡航控制"
+    ],
+    "usphone": "əˈdæptɪv kruːz kənˈtroʊl",
+    "ukphone": "əˈdæptɪv kruːz kənˈtrəʊl"
+  },
+  {
+    "name": "automatic emergency braking",
+    "trans": [
+      "自动紧急制动"
+    ],
+    "usphone": "ˌɔːtəˈmætɪk ɪˈmɜːrdʒənsi ˈbreɪkɪŋ",
+    "ukphone": "ˌɔːtəˈmætɪk ɪˈmɜːdʒənsi ˈbreɪkɪŋ"
+  },
+  {
+    "name": "blind spot monitoring",
+    "trans": [
+      "盲区监测"
+    ],
+    "usphone": "blaɪnd spɑːt ˈmɑːnɪtərɪŋ",
+    "ukphone": "blaɪnd spɒt ˈmɒnɪtərɪŋ"
+  },
+  {
+    "name": "forward collision warning",
+    "trans": [
+      "前向碰撞预警"
+    ],
+    "usphone": "ˈfɔːrwərd kəˈlɪʒən ˈwɔːrnɪŋ",
+    "ukphone": "ˈfɔːwəd kəˈlɪʒən ˈwɔːnɪŋ"
+  },
+  {
+    "name": "automated parking",
+    "trans": [
+      "自动泊车"
+    ],
+    "usphone": "ˈɔːtəmeɪtɪd ˈpɑːrkɪŋ",
+    "ukphone": "ˈɔːtəmeɪtɪd ˈpɑːkɪŋ"
+  },
+  {
+    "name": "driver monitoring system",
+    "trans": [
+      "驾驶员监测系统"
+    ],
+    "usphone": "ˈdraɪvər ˈmɑːnɪtərɪŋ ˈsɪstəm",
+    "ukphone": "ˈdraɪvə ˈmɒnɪtərɪŋ ˈsɪstəm"
+  },
+  {
+    "name": "takeover request",
+    "trans": [
+      "接管请求"
+    ],
+    "usphone": "ˈteɪkoʊvər rɪˈkwest",
+    "ukphone": "ˈteɪkəʊvə rɪˈkwest"
+  },
+  {
+    "name": "disengagement",
+    "trans": [
+      "脱离自动驾驶",
+      "人工接管"
+    ],
+    "usphone": "ˌdɪsɪnˈɡeɪdʒmənt",
+    "ukphone": "ˌdɪsɪnˈɡeɪdʒmənt"
+  },
+  {
+    "name": "corner case",
+    "trans": [
+      "极端场景",
+      "边角案例"
+    ],
+    "usphone": "ˈkɔːrnər keɪs",
+    "ukphone": "ˈkɔːnə keɪs"
+  },
+  {
+    "name": "operational design domain",
+    "trans": [
+      "设计运行域"
+    ],
+    "usphone": "ˌɑːpəˈreɪʃənəl dɪˈzaɪn doʊˈmeɪn",
+    "ukphone": "ˌɒpəˈreɪʃənəl dɪˈzaɪn dəˈmeɪn"
+  },
+  {
+    "name": "redundancy",
+    "trans": [
+      "冗余设计"
+    ],
+    "usphone": "rɪˈdʌndənsi",
+    "ukphone": "rɪˈdʌndənsi"
+  },
+  {
+    "name": "drive-by-wire",
+    "trans": [
+      "线控驾驶"
+    ],
+    "usphone": "ˌdraɪv baɪ ˈwaɪər",
+    "ukphone": "ˌdraɪv baɪ ˈwaɪə"
+  },
+  {
+    "name": "domain controller",
+    "trans": [
+      "域控制器"
+    ],
+    "usphone": "doʊˈmeɪn kənˈtroʊlər",
+    "ukphone": "dəˈmeɪn kənˈtrəʊlə"
+  },
+  {
+    "name": "smart cockpit",
+    "trans": [
+      "智能座舱"
+    ],
+    "usphone": "smɑːrt ˈkɑːkpɪt",
+    "ukphone": "smɑːt ˈkɒkpɪt"
+  },
+  {
+    "name": "infotainment system",
+    "trans": [
+      "车载信息娱乐系统"
+    ],
+    "usphone": "ˌɪnfoʊˈteɪnmənt ˈsɪstəm",
+    "ukphone": "ˌɪnfəʊˈteɪnmənt ˈsɪstəm"
+  },
+  {
+    "name": "head-up display",
+    "trans": [
+      "抬头显示器"
+    ],
+    "usphone": "ˌhed ˈʌp dɪˈspleɪ",
+    "ukphone": "ˌhed ˈʌp dɪˈspleɪ"
+  },
+  {
+    "name": "instrument cluster",
+    "trans": [
+      "仪表盘",
+      "组合仪表"
+    ],
+    "usphone": "ˈɪnstrəmənt ˈklʌstər",
+    "ukphone": "ˈɪnstrəmənt ˈklʌstə"
+  }
+]

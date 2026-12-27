@@ -1,0 +1,3245 @@
+[
+  {
+    "name": "appointment",
+    "trans": [
+      "预约",
+      "约诊"
+    ],
+    "usphone": "əˈpɔɪntmənt",
+    "ukphone": "əˈpɔɪntmənt"
+  },
+  {
+    "name": "primary care",
+    "trans": [
+      "初级保健",
+      "基层医疗"
+    ],
+    "usphone": "ˈpraɪmɛri ˈkɛr",
+    "ukphone": "ˈpraɪməri ˈkeə"
+  },
+  {
+    "name": "walk-in clinic",
+    "trans": [
+      "免预约诊所"
+    ],
+    "usphone": "ˈwɔːk ɪn ˈklɪnɪk",
+    "ukphone": "ˈwɔːk ɪn ˈklɪnɪk"
+  },
+  {
+    "name": "urgent care",
+    "trans": [
+      "紧急护理",
+      "急症门诊"
+    ],
+    "usphone": "ˈɜːrdʒənt ˈkɛr",
+    "ukphone": "ˈɜːdʒənt ˈkeə"
+  },
+  {
+    "name": "emergency room",
+    "trans": [
+      "急诊室"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˌruːm",
+    "ukphone": "ɪˈmɜːdʒənsi ˌruːm"
+  },
+  {
+    "name": "specialist referral",
+    "trans": [
+      "专科转诊"
+    ],
+    "usphone": "ˈspɛʃəlɪst rɪˈfɜːrəl",
+    "ukphone": "ˈspɛʃəlɪst rɪˈfɜːrəl"
+  },
+  {
+    "name": "medical history",
+    "trans": [
+      "病史"
+    ],
+    "usphone": "ˈmɛdɪkəl ˈhɪstəri",
+    "ukphone": "ˈmɛdɪkəl ˈhɪstri"
+  },
+  {
+    "name": "intake form",
+    "trans": [
+      "就诊登记表"
+    ],
+    "usphone": "ˈɪnteɪk ˌfɔːrm",
+    "ukphone": "ˈɪnteɪk ˌfɔːm"
+  },
+  {
+    "name": "waiting room",
+    "trans": [
+      "候诊室"
+    ],
+    "usphone": "ˈweɪtɪŋ ˌruːm",
+    "ukphone": "ˈweɪtɪŋ ˌruːm"
+  },
+  {
+    "name": "follow-up visit",
+    "trans": [
+      "复诊"
+    ],
+    "usphone": "ˈfɑːloʊ ʌp ˈvɪzɪt",
+    "ukphone": "ˈfɒləʊ ʌp ˈvɪzɪt"
+  },
+  {
+    "name": "front desk",
+    "trans": [
+      "前台",
+      "接待处"
+    ],
+    "usphone": "ˌfrʌnt ˈdɛsk",
+    "ukphone": "ˌfrʌnt ˈdɛsk"
+  },
+  {
+    "name": "receptionist",
+    "trans": [
+      "接待员"
+    ],
+    "usphone": "rɪˈsɛpʃənɪst",
+    "ukphone": "rɪˈsɛpʃənɪst"
+  },
+  {
+    "name": "check-in",
+    "trans": [
+      "报到",
+      "挂号登记"
+    ],
+    "usphone": "ˈtʃɛk ɪn",
+    "ukphone": "ˈtʃɛk ɪn"
+  },
+  {
+    "name": "physician",
+    "trans": [
+      "医师",
+      "内科医生"
+    ],
+    "usphone": "fɪˈzɪʃən",
+    "ukphone": "fɪˈzɪʃən"
+  },
+  {
+    "name": "family doctor",
+    "trans": [
+      "家庭医生"
+    ],
+    "usphone": "ˈfæməli ˈdɑːktər",
+    "ukphone": "ˈfæməli ˈdɒktə"
+  },
+  {
+    "name": "nurse practitioner",
+    "trans": [
+      "执业护士"
+    ],
+    "usphone": "ˈnɜːrs prækˌtɪʃənər",
+    "ukphone": "ˈnɜːs prækˌtɪʃənə"
+  },
+  {
+    "name": "outpatient",
+    "trans": [
+      "门诊病人"
+    ],
+    "usphone": "ˈaʊtˌpeɪʃənt",
+    "ukphone": "ˈaʊtˌpeɪʃənt"
+  },
+  {
+    "name": "new patient",
+    "trans": [
+      "初诊患者"
+    ],
+    "usphone": "ˌnuː ˈpeɪʃənt",
+    "ukphone": "ˌnjuː ˈpeɪʃənt"
+  },
+  {
+    "name": "consultation",
+    "trans": [
+      "问诊",
+      "会诊"
+    ],
+    "usphone": "ˌkɑːnsəlˈteɪʃən",
+    "ukphone": "ˌkɒnsəlˈteɪʃən"
+  },
+  {
+    "name": "checkup",
+    "trans": [
+      "体检",
+      "健康检查"
+    ],
+    "usphone": "ˈtʃɛkʌp",
+    "ukphone": "ˈtʃɛkʌp"
+  },
+  {
+    "name": "annual physical",
+    "trans": [
+      "年度体检"
+    ],
+    "usphone": "ˈænjuəl ˈfɪzɪkəl",
+    "ukphone": "ˈænjuəl ˈfɪzɪkəl"
+  },
+  {
+    "name": "screening",
+    "trans": [
+      "筛查"
+    ],
+    "usphone": "ˈskriːnɪŋ",
+    "ukphone": "ˈskriːnɪŋ"
+  },
+  {
+    "name": "triage",
+    "trans": [
+      "分诊"
+    ],
+    "usphone": "triˈɑːʒ",
+    "ukphone": "ˈtriːɑːʒ"
+  },
+  {
+    "name": "symptom",
+    "trans": [
+      "症状"
+    ],
+    "usphone": "ˈsɪmptəm",
+    "ukphone": "ˈsɪmptəm"
+  },
+  {
+    "name": "chief complaint",
+    "trans": [
+      "主诉"
+    ],
+    "usphone": "ˌtʃiːf kəmˈpleɪnt",
+    "ukphone": "ˌtʃiːf kəmˈpleɪnt"
+  },
+  {
+    "name": "diagnosis",
+    "trans": [
+      "诊断"
+    ],
+    "usphone": "ˌdaɪəɡˈnoʊsɪs",
+    "ukphone": "ˌdaɪəɡˈnəʊsɪs"
+  },
+  {
+    "name": "prescription",
+    "trans": [
+      "处方"
+    ],
+    "usphone": "prɪˈskrɪpʃən",
+    "ukphone": "prɪˈskrɪpʃən"
+  },
+  {
+    "name": "prescription refill",
+    "trans": [
+      "处方续配"
+    ],
+    "usphone": "prɪˈskrɪpʃən ˈriːfɪl",
+    "ukphone": "prɪˈskrɪpʃən ˈriːfɪl"
+  },
+  {
+    "name": "vital signs",
+    "trans": [
+      "生命体征"
+    ],
+    "usphone": "ˈvaɪtəl ˌsaɪnz",
+    "ukphone": "ˈvaɪtəl ˌsaɪnz"
+  },
+  {
+    "name": "blood pressure",
+    "trans": [
+      "血压"
+    ],
+    "usphone": "ˈblʌd ˌprɛʃər",
+    "ukphone": "ˈblʌd ˌprɛʃə"
+  },
+  {
+    "name": "lab results",
+    "trans": [
+      "化验结果"
+    ],
+    "usphone": "ˈlæb rɪˌzʌlts",
+    "ukphone": "ˈlæb rɪˌzʌlts"
+  },
+  {
+    "name": "health insurance",
+    "trans": [
+      "健康保险",
+      "医疗保险"
+    ],
+    "usphone": "ˈhɛlθ ɪnˌʃʊrəns",
+    "ukphone": "ˈhɛlθ ɪnˌʃʊərəns"
+  },
+  {
+    "name": "insurance card",
+    "trans": [
+      "保险卡"
+    ],
+    "usphone": "ɪnˈʃʊrəns ˌkɑːrd",
+    "ukphone": "ɪnˈʃʊərəns ˌkɑːd"
+  },
+  {
+    "name": "copay",
+    "trans": [
+      "自付额",
+      "挂号自付费"
+    ],
+    "usphone": "ˈkoʊpeɪ",
+    "ukphone": "ˈkəʊpeɪ"
+  },
+  {
+    "name": "medical records",
+    "trans": [
+      "病历",
+      "医疗记录"
+    ],
+    "usphone": "ˈmɛdɪkəl ˈrɛkərdz",
+    "ukphone": "ˈmɛdɪkəl ˈrɛkɔːdz"
+  },
+  {
+    "name": "consent form",
+    "trans": [
+      "知情同意书"
+    ],
+    "usphone": "kənˈsɛnt ˌfɔːrm",
+    "ukphone": "kənˈsɛnt ˌfɔːm"
+  },
+  {
+    "name": "office hours",
+    "trans": [
+      "门诊时间",
+      "接诊时间"
+    ],
+    "usphone": "ˈɔːfɪs ˌaʊərz",
+    "ukphone": "ˈɒfɪs ˌaʊəz"
+  },
+  {
+    "name": "reschedule",
+    "trans": [
+      "改约",
+      "重新安排时间"
+    ],
+    "usphone": "ˌriːˈskɛdʒuːl",
+    "ukphone": "ˌriːˈʃɛdjuːl"
+  },
+  {
+    "name": "cancellation",
+    "trans": [
+      "取消预约"
+    ],
+    "usphone": "ˌkænsəˈleɪʃən",
+    "ukphone": "ˌkænsəˈleɪʃən"
+  },
+  {
+    "name": "telehealth",
+    "trans": [
+      "远程医疗"
+    ],
+    "usphone": "ˈtɛləˌhɛlθ",
+    "ukphone": "ˈtɛliˌhɛlθ"
+  },
+  {
+    "name": "health plan",
+    "trans": [
+      "健康保险计划"
+    ],
+    "usphone": "ˈhɛlθ plæn",
+    "ukphone": "ˈhɛlθ plæn"
+  },
+  {
+    "name": "premium",
+    "trans": [
+      "保险费",
+      "保费"
+    ],
+    "usphone": "ˈpriːmiəm",
+    "ukphone": "ˈpriːmiəm"
+  },
+  {
+    "name": "deductible",
+    "trans": [
+      "免赔额",
+      "起付线"
+    ],
+    "usphone": "dɪˈdʌktəbəl",
+    "ukphone": "dɪˈdʌktəbəl"
+  },
+  {
+    "name": "copayment",
+    "trans": [
+      "定额自付费",
+      "挂号自付额"
+    ],
+    "usphone": "ˈkoʊˌpeɪmənt",
+    "ukphone": "ˌkəʊˈpeɪmənt"
+  },
+  {
+    "name": "coinsurance",
+    "trans": [
+      "按比例共付",
+      "共同保险"
+    ],
+    "usphone": "ˌkoʊɪnˈʃʊrəns",
+    "ukphone": "ˌkəʊɪnˈʃʊərəns"
+  },
+  {
+    "name": "out-of-pocket",
+    "trans": [
+      "自付的",
+      "自掏腰包的"
+    ],
+    "usphone": "ˌaʊt əv ˈpɑːkɪt",
+    "ukphone": "ˌaʊt əv ˈpɒkɪt"
+  },
+  {
+    "name": "out-of-pocket maximum",
+    "trans": [
+      "自付费用上限"
+    ],
+    "usphone": "ˌaʊt əv ˈpɑːkɪt ˈmæksɪməm",
+    "ukphone": "ˌaʊt əv ˈpɒkɪt ˈmæksɪməm"
+  },
+  {
+    "name": "in-network",
+    "trans": [
+      "网络内的",
+      "定点医疗的"
+    ],
+    "usphone": "ˌɪn ˈnɛtwɜːrk",
+    "ukphone": "ˌɪn ˈnɛtwɜːk"
+  },
+  {
+    "name": "out-of-network",
+    "trans": [
+      "网络外的",
+      "非定点的"
+    ],
+    "usphone": "ˌaʊt əv ˈnɛtwɜːrk",
+    "ukphone": "ˌaʊt əv ˈnɛtwɜːk"
+  },
+  {
+    "name": "prior authorization",
+    "trans": [
+      "事先授权",
+      "预先审批"
+    ],
+    "usphone": "ˈpraɪər ˌɔːθərəˈzeɪʃən",
+    "ukphone": "ˈpraɪər ˌɔːθəraɪˈzeɪʃən"
+  },
+  {
+    "name": "referral",
+    "trans": [
+      "转诊",
+      "转诊单"
+    ],
+    "usphone": "rɪˈfɜːrəl",
+    "ukphone": "rɪˈfɜːrəl"
+  },
+  {
+    "name": "claim",
+    "trans": [
+      "理赔申请",
+      "索赔"
+    ],
+    "usphone": "kleɪm",
+    "ukphone": "kleɪm"
+  },
+  {
+    "name": "claim denial",
+    "trans": [
+      "拒赔"
+    ],
+    "usphone": "ˈkleɪm dɪˈnaɪəl",
+    "ukphone": "ˈkleɪm dɪˌnaɪəl"
+  },
+  {
+    "name": "appeal",
+    "trans": [
+      "申诉",
+      "复议"
+    ],
+    "usphone": "əˈpiːl",
+    "ukphone": "əˈpiːl"
+  },
+  {
+    "name": "reimbursement",
+    "trans": [
+      "报销",
+      "费用偿还"
+    ],
+    "usphone": "ˌriːɪmˈbɜːrsmənt",
+    "ukphone": "ˌriːɪmˈbɜːsmənt"
+  },
+  {
+    "name": "itemized bill",
+    "trans": [
+      "费用明细账单"
+    ],
+    "usphone": "ˈaɪtəˌmaɪzd bɪl",
+    "ukphone": "ˈaɪtəmaɪzd bɪl"
+  },
+  {
+    "name": "explanation of benefits",
+    "trans": [
+      "保险理赔说明书"
+    ],
+    "usphone": "ˌɛkspləˈneɪʃən əv ˈbɛnəfɪts",
+    "ukphone": "ˌɛkspləˈneɪʃən əv ˈbɛnɪfɪts"
+  },
+  {
+    "name": "coverage",
+    "trans": [
+      "承保范围",
+      "保障"
+    ],
+    "usphone": "ˈkʌvərɪdʒ",
+    "ukphone": "ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "policyholder",
+    "trans": [
+      "投保人",
+      "保单持有人"
+    ],
+    "usphone": "ˈpɑːləsiˌhoʊldər",
+    "ukphone": "ˈpɒləsiˌhəʊldə"
+  },
+  {
+    "name": "beneficiary",
+    "trans": [
+      "受益人"
+    ],
+    "usphone": "ˌbɛnəˈfɪʃiˌɛri",
+    "ukphone": "ˌbɛnɪˈfɪʃəri"
+  },
+  {
+    "name": "dependent",
+    "trans": [
+      "附属被保人",
+      "受抚养人"
+    ],
+    "usphone": "dɪˈpɛndənt",
+    "ukphone": "dɪˈpɛndənt"
+  },
+  {
+    "name": "insurer",
+    "trans": [
+      "保险公司",
+      "承保人"
+    ],
+    "usphone": "ɪnˈʃʊrər",
+    "ukphone": "ɪnˈʃʊərə"
+  },
+  {
+    "name": "provider",
+    "trans": [
+      "医疗服务提供方"
+    ],
+    "usphone": "prəˈvaɪdər",
+    "ukphone": "prəˈvaɪdə"
+  },
+  {
+    "name": "open enrollment",
+    "trans": [
+      "开放参保期"
+    ],
+    "usphone": "ˈoʊpən ɪnˈroʊlmənt",
+    "ukphone": "ˈəʊpən ɪnˈrəʊlmənt"
+  },
+  {
+    "name": "preexisting condition",
+    "trans": [
+      "既往病症"
+    ],
+    "usphone": "ˌpriːɪɡˈzɪstɪŋ kənˈdɪʃən",
+    "ukphone": "ˌpriːɪɡˈzɪstɪŋ kənˈdɪʃən"
+  },
+  {
+    "name": "preventive care",
+    "trans": [
+      "预防性保健"
+    ],
+    "usphone": "prɪˈvɛntɪv kɛr",
+    "ukphone": "prɪˈvɛntɪv keə"
+  },
+  {
+    "name": "covered service",
+    "trans": [
+      "承保服务项目"
+    ],
+    "usphone": "ˈkʌvərd ˈsɜːrvəs",
+    "ukphone": "ˈkʌvəd ˈsɜːvɪs"
+  },
+  {
+    "name": "exclusion",
+    "trans": [
+      "除外责任",
+      "免责条款"
+    ],
+    "usphone": "ɪkˈskluːʒən",
+    "ukphone": "ɪkˈskluːʒən"
+  },
+  {
+    "name": "formulary",
+    "trans": [
+      "医保药品目录"
+    ],
+    "usphone": "ˈfɔːrmjəˌlɛri",
+    "ukphone": "ˈfɔːmjʊləri"
+  },
+  {
+    "name": "billing code",
+    "trans": [
+      "计费代码"
+    ],
+    "usphone": "ˈbɪlɪŋ koʊd",
+    "ukphone": "ˈbɪlɪŋ kəʊd"
+  },
+  {
+    "name": "medical necessity",
+    "trans": [
+      "医疗必要性"
+    ],
+    "usphone": "ˈmɛdɪkəl nəˈsɛsəti",
+    "ukphone": "ˈmɛdɪkəl nəˈsɛsəti"
+  },
+  {
+    "name": "allowed amount",
+    "trans": [
+      "核定费用",
+      "可赔付金额"
+    ],
+    "usphone": "əˈlaʊd əˈmaʊnt",
+    "ukphone": "əˈlaʊd əˈmaʊnt"
+  },
+  {
+    "name": "balance billing",
+    "trans": [
+      "差额追收账单"
+    ],
+    "usphone": "ˈbæləns ˌbɪlɪŋ",
+    "ukphone": "ˈbæləns ˌbɪlɪŋ"
+  },
+  {
+    "name": "surprise bill",
+    "trans": [
+      "意外医疗账单"
+    ],
+    "usphone": "sərˈpraɪz bɪl",
+    "ukphone": "səˈpraɪz bɪl"
+  },
+  {
+    "name": "payment plan",
+    "trans": [
+      "分期付款计划"
+    ],
+    "usphone": "ˈpeɪmənt plæn",
+    "ukphone": "ˈpeɪmənt plæn"
+  },
+  {
+    "name": "financial assistance",
+    "trans": [
+      "经济援助",
+      "费用减免"
+    ],
+    "usphone": "fəˈnænʃəl əˈsɪstəns",
+    "ukphone": "faɪˈnænʃəl əˈsɪstəns"
+  },
+  {
+    "name": "member ID",
+    "trans": [
+      "会员编号",
+      "参保人编号"
+    ],
+    "usphone": "ˈmɛmbər ˌaɪ ˈdiː",
+    "ukphone": "ˈmɛmbər ˌaɪ ˈdiː"
+  },
+  {
+    "name": "HMO",
+    "trans": [
+      "健康维护组织"
+    ],
+    "usphone": "ˌeɪtʃ ɛm ˈoʊ",
+    "ukphone": "ˌeɪtʃ ɛm ˈəʊ"
+  },
+  {
+    "name": "PPO",
+    "trans": [
+      "优选医疗机构保险"
+    ],
+    "usphone": "ˌpiː piː ˈoʊ",
+    "ukphone": "ˌpiː piː ˈəʊ"
+  },
+  {
+    "name": "sore throat",
+    "trans": [
+      "喉咙痛",
+      "咽痛"
+    ],
+    "usphone": "ˌsɔːr ˈθroʊt",
+    "ukphone": "ˌsɔː ˈθrəʊt"
+  },
+  {
+    "name": "runny nose",
+    "trans": [
+      "流鼻涕"
+    ],
+    "usphone": "ˌrʌni ˈnoʊz",
+    "ukphone": "ˌrʌni ˈnəʊz"
+  },
+  {
+    "name": "nasal congestion",
+    "trans": [
+      "鼻塞"
+    ],
+    "usphone": "ˌneɪzəl kənˈdʒɛstʃən",
+    "ukphone": "ˌneɪzəl kənˈdʒɛstʃən"
+  },
+  {
+    "name": "dry cough",
+    "trans": [
+      "干咳"
+    ],
+    "usphone": "ˌdraɪ ˈkɔːf",
+    "ukphone": "ˌdraɪ ˈkɒf"
+  },
+  {
+    "name": "shortness of breath",
+    "trans": [
+      "气短",
+      "呼吸急促"
+    ],
+    "usphone": "ˌʃɔːrtnəs əv ˈbrɛθ",
+    "ukphone": "ˌʃɔːtnəs əv ˈbrɛθ"
+  },
+  {
+    "name": "high fever",
+    "trans": [
+      "高烧"
+    ],
+    "usphone": "ˌhaɪ ˈfiːvər",
+    "ukphone": "ˌhaɪ ˈfiːvə"
+  },
+  {
+    "name": "chills",
+    "trans": [
+      "寒战",
+      "发冷"
+    ],
+    "usphone": "tʃɪlz",
+    "ukphone": "tʃɪlz"
+  },
+  {
+    "name": "wheezing",
+    "trans": [
+      "喘鸣",
+      "哮鸣"
+    ],
+    "usphone": "ˈwiːzɪŋ",
+    "ukphone": "ˈwiːzɪŋ"
+  },
+  {
+    "name": "chest tightness",
+    "trans": [
+      "胸闷"
+    ],
+    "usphone": "ˈtʃɛst ˌtaɪtnəs",
+    "ukphone": "ˈtʃɛst ˌtaɪtnəs"
+  },
+  {
+    "name": "low-grade fever",
+    "trans": [
+      "低烧"
+    ],
+    "usphone": "ˌloʊ ɡreɪd ˈfiːvər",
+    "ukphone": "ˌləʊ ɡreɪd ˈfiːvə"
+  },
+  {
+    "name": "headache",
+    "trans": [
+      "头痛"
+    ],
+    "usphone": "ˈhɛdeɪk",
+    "ukphone": "ˈhɛdeɪk"
+  },
+  {
+    "name": "migraine",
+    "trans": [
+      "偏头痛"
+    ],
+    "usphone": "ˈmaɪɡreɪn",
+    "ukphone": "ˈmiːɡreɪn"
+  },
+  {
+    "name": "body aches",
+    "trans": [
+      "全身酸痛"
+    ],
+    "usphone": "ˈbɑːdi eɪks",
+    "ukphone": "ˈbɒdi eɪks"
+  },
+  {
+    "name": "muscle pain",
+    "trans": [
+      "肌肉疼痛"
+    ],
+    "usphone": "ˈmʌsəl peɪn",
+    "ukphone": "ˈmʌsəl peɪn"
+  },
+  {
+    "name": "joint pain",
+    "trans": [
+      "关节痛"
+    ],
+    "usphone": "ˈdʒɔɪnt peɪn",
+    "ukphone": "ˈdʒɔɪnt peɪn"
+  },
+  {
+    "name": "chest pain",
+    "trans": [
+      "胸痛"
+    ],
+    "usphone": "ˈtʃɛst peɪn",
+    "ukphone": "ˈtʃɛst peɪn"
+  },
+  {
+    "name": "sinus pressure",
+    "trans": [
+      "鼻窦胀痛"
+    ],
+    "usphone": "ˈsaɪnəs ˌprɛʃər",
+    "ukphone": "ˈsaɪnəs ˌprɛʃə"
+  },
+  {
+    "name": "earache",
+    "trans": [
+      "耳痛"
+    ],
+    "usphone": "ˈɪreɪk",
+    "ukphone": "ˈɪəreɪk"
+  },
+  {
+    "name": "sneezing",
+    "trans": [
+      "打喷嚏"
+    ],
+    "usphone": "ˈsniːzɪŋ",
+    "ukphone": "ˈsniːzɪŋ"
+  },
+  {
+    "name": "stuffy nose",
+    "trans": [
+      "鼻子堵塞"
+    ],
+    "usphone": "ˌstʌfi ˈnoʊz",
+    "ukphone": "ˌstʌfi ˈnəʊz"
+  },
+  {
+    "name": "postnasal drip",
+    "trans": [
+      "鼻后滴漏"
+    ],
+    "usphone": "ˌpoʊstˌneɪzəl ˈdrɪp",
+    "ukphone": "ˌpəʊstˌneɪzəl ˈdrɪp"
+  },
+  {
+    "name": "productive cough",
+    "trans": [
+      "有痰咳嗽",
+      "湿咳"
+    ],
+    "usphone": "prəˌdʌktɪv ˈkɔːf",
+    "ukphone": "prəˌdʌktɪv ˈkɒf"
+  },
+  {
+    "name": "phlegm",
+    "trans": [
+      "痰"
+    ],
+    "usphone": "flɛm",
+    "ukphone": "flɛm"
+  },
+  {
+    "name": "mucus",
+    "trans": [
+      "黏液"
+    ],
+    "usphone": "ˈmjuːkəs",
+    "ukphone": "ˈmjuːkəs"
+  },
+  {
+    "name": "hoarseness",
+    "trans": [
+      "声音嘶哑"
+    ],
+    "usphone": "ˈhɔːrsnəs",
+    "ukphone": "ˈhɔːsnəs"
+  },
+  {
+    "name": "swollen glands",
+    "trans": [
+      "腺体肿大",
+      "淋巴结肿大"
+    ],
+    "usphone": "ˌswoʊlən ˈɡlændz",
+    "ukphone": "ˌswəʊlən ˈɡlændz"
+  },
+  {
+    "name": "fatigue",
+    "trans": [
+      "疲劳",
+      "乏力"
+    ],
+    "usphone": "fəˈtiːɡ",
+    "ukphone": "fəˈtiːɡ"
+  },
+  {
+    "name": "night sweats",
+    "trans": [
+      "盗汗"
+    ],
+    "usphone": "ˈnaɪt swɛts",
+    "ukphone": "ˈnaɪt swɛts"
+  },
+  {
+    "name": "dizziness",
+    "trans": [
+      "头晕"
+    ],
+    "usphone": "ˈdɪzinəs",
+    "ukphone": "ˈdɪzinəs"
+  },
+  {
+    "name": "loss of smell",
+    "trans": [
+      "嗅觉丧失"
+    ],
+    "usphone": "ˌlɔːs əv ˈsmɛl",
+    "ukphone": "ˌlɒs əv ˈsmɛl"
+  },
+  {
+    "name": "loss of appetite",
+    "trans": [
+      "食欲不振"
+    ],
+    "usphone": "ˌlɔːs əv ˈæpɪtaɪt",
+    "ukphone": "ˌlɒs əv ˈæpɪtaɪt"
+  },
+  {
+    "name": "common cold",
+    "trans": [
+      "普通感冒"
+    ],
+    "usphone": "ˌkɑːmən ˈkoʊld",
+    "ukphone": "ˌkɒmən ˈkəʊld"
+  },
+  {
+    "name": "influenza",
+    "trans": [
+      "流行性感冒"
+    ],
+    "usphone": "ˌɪnfluˈɛnzə",
+    "ukphone": "ˌɪnfluˈɛnzə"
+  },
+  {
+    "name": "bronchitis",
+    "trans": [
+      "支气管炎"
+    ],
+    "usphone": "brɑːŋˈkaɪtɪs",
+    "ukphone": "brɒŋˈkaɪtɪs"
+  },
+  {
+    "name": "pneumonia",
+    "trans": [
+      "肺炎"
+    ],
+    "usphone": "nuːˈmoʊniə",
+    "ukphone": "njuːˈməʊniə"
+  },
+  {
+    "name": "asthma attack",
+    "trans": [
+      "哮喘发作"
+    ],
+    "usphone": "ˈæzmə əˌtæk",
+    "ukphone": "ˈæsmə əˌtæk"
+  },
+  {
+    "name": "tonsillitis",
+    "trans": [
+      "扁桃体炎"
+    ],
+    "usphone": "ˌtɑːnsəˈlaɪtɪs",
+    "ukphone": "ˌtɒnsəˈlaɪtɪs"
+  },
+  {
+    "name": "sinusitis",
+    "trans": [
+      "鼻窦炎"
+    ],
+    "usphone": "ˌsaɪnəˈsaɪtɪs",
+    "ukphone": "ˌsaɪnəˈsaɪtɪs"
+  },
+  {
+    "name": "pain reliever",
+    "trans": [
+      "止痛药"
+    ],
+    "usphone": "ˈpeɪn rɪˌliːvər",
+    "ukphone": "ˈpeɪn rɪˌliːvə"
+  },
+  {
+    "name": "cough syrup",
+    "trans": [
+      "止咳糖浆"
+    ],
+    "usphone": "ˈkɔːf ˌsɪrəp",
+    "ukphone": "ˈkɒf ˌsɪrəp"
+  },
+  {
+    "name": "nausea",
+    "trans": [
+      "恶心",
+      "反胃"
+    ],
+    "usphone": "ˈnɔːziə",
+    "ukphone": "ˈnɔːziə"
+  },
+  {
+    "name": "vomiting",
+    "trans": [
+      "呕吐"
+    ],
+    "usphone": "ˈvɑːmɪtɪŋ",
+    "ukphone": "ˈvɒmɪtɪŋ"
+  },
+  {
+    "name": "heartburn",
+    "trans": [
+      "烧心",
+      "胃灼热"
+    ],
+    "usphone": "ˈhɑːrtbɜːrn",
+    "ukphone": "ˈhɑːtbɜːn"
+  },
+  {
+    "name": "acid reflux",
+    "trans": [
+      "胃酸反流"
+    ],
+    "usphone": "ˌæsɪd ˈriːflʌks",
+    "ukphone": "ˌæsɪd ˈriːflʌks"
+  },
+  {
+    "name": "indigestion",
+    "trans": [
+      "消化不良"
+    ],
+    "usphone": "ˌɪndɪˈdʒɛstʃən",
+    "ukphone": "ˌɪndɪˈdʒɛstʃən"
+  },
+  {
+    "name": "bloating",
+    "trans": [
+      "腹胀"
+    ],
+    "usphone": "ˈbloʊtɪŋ",
+    "ukphone": "ˈbləʊtɪŋ"
+  },
+  {
+    "name": "stomachache",
+    "trans": [
+      "胃痛",
+      "肚子痛"
+    ],
+    "usphone": "ˈstʌməkeɪk",
+    "ukphone": "ˈstʌməkeɪk"
+  },
+  {
+    "name": "abdominal pain",
+    "trans": [
+      "腹痛"
+    ],
+    "usphone": "æbˈdɑːmɪnəl peɪn",
+    "ukphone": "æbˈdɒmɪnəl peɪn"
+  },
+  {
+    "name": "diarrhea",
+    "trans": [
+      "腹泻"
+    ],
+    "usphone": "ˌdaɪəˈriːə",
+    "ukphone": "ˌdaɪəˈrɪə"
+  },
+  {
+    "name": "constipation",
+    "trans": [
+      "便秘"
+    ],
+    "usphone": "ˌkɑːnstɪˈpeɪʃən",
+    "ukphone": "ˌkɒnstɪˈpeɪʃən"
+  },
+  {
+    "name": "food poisoning",
+    "trans": [
+      "食物中毒"
+    ],
+    "usphone": "ˈfuːd ˌpɔɪzənɪŋ",
+    "ukphone": "ˈfuːd ˌpɔɪzənɪŋ"
+  },
+  {
+    "name": "stomach flu",
+    "trans": [
+      "肠胃型感冒",
+      "病毒性肠胃炎"
+    ],
+    "usphone": "ˈstʌmək fluː",
+    "ukphone": "ˈstʌmək fluː"
+  },
+  {
+    "name": "dehydration",
+    "trans": [
+      "脱水"
+    ],
+    "usphone": "ˌdiːhaɪˈdreɪʃən",
+    "ukphone": "ˌdiːhaɪˈdreɪʃən"
+  },
+  {
+    "name": "rash",
+    "trans": [
+      "皮疹"
+    ],
+    "usphone": "ræʃ",
+    "ukphone": "ræʃ"
+  },
+  {
+    "name": "hives",
+    "trans": [
+      "荨麻疹"
+    ],
+    "usphone": "haɪvz",
+    "ukphone": "haɪvz"
+  },
+  {
+    "name": "itching",
+    "trans": [
+      "瘙痒"
+    ],
+    "usphone": "ˈɪtʃɪŋ",
+    "ukphone": "ˈɪtʃɪŋ"
+  },
+  {
+    "name": "eczema",
+    "trans": [
+      "湿疹"
+    ],
+    "usphone": "ˈɛksəmə",
+    "ukphone": "ˈɛksɪmə"
+  },
+  {
+    "name": "acne",
+    "trans": [
+      "痤疮",
+      "粉刺"
+    ],
+    "usphone": "ˈækni",
+    "ukphone": "ˈækni"
+  },
+  {
+    "name": "sunburn",
+    "trans": [
+      "晒伤"
+    ],
+    "usphone": "ˈsʌnbɜːrn",
+    "ukphone": "ˈsʌnbɜːn"
+  },
+  {
+    "name": "blister",
+    "trans": [
+      "水泡"
+    ],
+    "usphone": "ˈblɪstər",
+    "ukphone": "ˈblɪstə"
+  },
+  {
+    "name": "bruise",
+    "trans": [
+      "瘀伤",
+      "青肿"
+    ],
+    "usphone": "bruːz",
+    "ukphone": "bruːz"
+  },
+  {
+    "name": "dry skin",
+    "trans": [
+      "皮肤干燥"
+    ],
+    "usphone": "ˌdraɪ ˈskɪn",
+    "ukphone": "ˌdraɪ ˈskɪn"
+  },
+  {
+    "name": "insect bite",
+    "trans": [
+      "蚊虫叮咬"
+    ],
+    "usphone": "ˈɪnsɛkt baɪt",
+    "ukphone": "ˈɪnsɛkt baɪt"
+  },
+  {
+    "name": "allergic reaction",
+    "trans": [
+      "过敏反应"
+    ],
+    "usphone": "əˌlɜːrdʒɪk riˈækʃən",
+    "ukphone": "əˌlɜːdʒɪk riˈækʃən"
+  },
+  {
+    "name": "insomnia",
+    "trans": [
+      "失眠"
+    ],
+    "usphone": "ɪnˈsɑːmniə",
+    "ukphone": "ɪnˈsɒmniə"
+  },
+  {
+    "name": "fever",
+    "trans": [
+      "发烧"
+    ],
+    "usphone": "ˈfiːvər",
+    "ukphone": "ˈfiːvə"
+  },
+  {
+    "name": "fainting",
+    "trans": [
+      "昏厥"
+    ],
+    "usphone": "ˈfeɪntɪŋ",
+    "ukphone": "ˈfeɪntɪŋ"
+  },
+  {
+    "name": "swelling",
+    "trans": [
+      "肿胀"
+    ],
+    "usphone": "ˈswɛlɪŋ",
+    "ukphone": "ˈswɛlɪŋ"
+  },
+  {
+    "name": "inflammation",
+    "trans": [
+      "炎症"
+    ],
+    "usphone": "ˌɪnfləˈmeɪʃən",
+    "ukphone": "ˌɪnfləˈmeɪʃən"
+  },
+  {
+    "name": "sprained ankle",
+    "trans": [
+      "脚踝扭伤"
+    ],
+    "usphone": "ˌspreɪnd ˈæŋkəl",
+    "ukphone": "ˌspreɪnd ˈæŋkəl"
+  },
+  {
+    "name": "muscle cramp",
+    "trans": [
+      "肌肉抽筋"
+    ],
+    "usphone": "ˈmʌsəl kræmp",
+    "ukphone": "ˈmʌsəl kræmp"
+  },
+  {
+    "name": "numbness",
+    "trans": [
+      "麻木"
+    ],
+    "usphone": "ˈnʌmnəs",
+    "ukphone": "ˈnʌmnəs"
+  },
+  {
+    "name": "weight loss",
+    "trans": [
+      "体重减轻"
+    ],
+    "usphone": "ˈweɪt lɔːs",
+    "ukphone": "ˈweɪt lɒs"
+  },
+  {
+    "name": "refill",
+    "trans": [
+      "续配药",
+      "续方"
+    ],
+    "usphone": "ˈriːfɪl",
+    "ukphone": "ˈriːfɪl"
+  },
+  {
+    "name": "dosage",
+    "trans": [
+      "剂量",
+      "服用量"
+    ],
+    "usphone": "ˈdoʊsɪdʒ",
+    "ukphone": "ˈdəʊsɪdʒ"
+  },
+  {
+    "name": "side effect",
+    "trans": [
+      "副作用"
+    ],
+    "usphone": "ˈsaɪd ɪˌfɛkt",
+    "ukphone": "ˈsaɪd ɪˌfekt"
+  },
+  {
+    "name": "generic drug",
+    "trans": [
+      "仿制药"
+    ],
+    "usphone": "dʒəˈnɛrɪk drʌɡ",
+    "ukphone": "dʒəˈnerɪk drʌɡ"
+  },
+  {
+    "name": "antibiotic",
+    "trans": [
+      "抗生素"
+    ],
+    "usphone": "ˌæntibaɪˈɑːtɪk",
+    "ukphone": "ˌæntibaɪˈɒtɪk"
+  },
+  {
+    "name": "inhaler",
+    "trans": [
+      "吸入器"
+    ],
+    "usphone": "ɪnˈheɪlər",
+    "ukphone": "ɪnˈheɪlə"
+  },
+  {
+    "name": "eye drops",
+    "trans": [
+      "眼药水",
+      "滴眼液"
+    ],
+    "usphone": "ˈaɪ drɑːps",
+    "ukphone": "ˈaɪ drɒps"
+  },
+  {
+    "name": "ointment",
+    "trans": [
+      "软膏",
+      "药膏"
+    ],
+    "usphone": "ˈɔɪntmənt",
+    "ukphone": "ˈɔɪntmənt"
+  },
+  {
+    "name": "take with food",
+    "trans": [
+      "随餐服用"
+    ],
+    "usphone": "teɪk wɪð fuːd",
+    "ukphone": "teɪk wɪð fuːd"
+  },
+  {
+    "name": "pharmacist",
+    "trans": [
+      "药剂师"
+    ],
+    "usphone": "ˈfɑːrməsɪst",
+    "ukphone": "ˈfɑːməsɪst"
+  },
+  {
+    "name": "pharmacy",
+    "trans": [
+      "药房",
+      "药店"
+    ],
+    "usphone": "ˈfɑːrməsi",
+    "ukphone": "ˈfɑːməsi"
+  },
+  {
+    "name": "over-the-counter",
+    "trans": [
+      "非处方的"
+    ],
+    "usphone": "ˌoʊvər ðə ˈkaʊntər",
+    "ukphone": "ˌəʊvə ðə ˈkaʊntə"
+  },
+  {
+    "name": "painkiller",
+    "trans": [
+      "止痛药"
+    ],
+    "usphone": "ˈpeɪnˌkɪlər",
+    "ukphone": "ˈpeɪnˌkɪlə"
+  },
+  {
+    "name": "ibuprofen",
+    "trans": [
+      "布洛芬"
+    ],
+    "usphone": "ˌaɪbjuːˈproʊfən",
+    "ukphone": "ˌaɪbjuːˈprəʊfən"
+  },
+  {
+    "name": "acetaminophen",
+    "trans": [
+      "对乙酰氨基酚"
+    ],
+    "usphone": "əˌsiːtəˈmɪnəfən",
+    "ukphone": "əˌsiːtəˈmɪnəfən"
+  },
+  {
+    "name": "aspirin",
+    "trans": [
+      "阿司匹林"
+    ],
+    "usphone": "ˈæsprɪn",
+    "ukphone": "ˈæsprɪn"
+  },
+  {
+    "name": "antihistamine",
+    "trans": [
+      "抗组胺药",
+      "抗过敏药"
+    ],
+    "usphone": "ˌæntiˈhɪstəmiːn",
+    "ukphone": "ˌæntiˈhɪstəmiːn"
+  },
+  {
+    "name": "decongestant",
+    "trans": [
+      "减充血剂",
+      "通鼻药"
+    ],
+    "usphone": "ˌdiːkənˈdʒɛstənt",
+    "ukphone": "ˌdiːkənˈdʒestənt"
+  },
+  {
+    "name": "antacid",
+    "trans": [
+      "抗酸药",
+      "胃药"
+    ],
+    "usphone": "ˌæntˈæsɪd",
+    "ukphone": "ˌæntˈæsɪd"
+  },
+  {
+    "name": "laxative",
+    "trans": [
+      "泻药",
+      "通便药"
+    ],
+    "usphone": "ˈlæksətɪv",
+    "ukphone": "ˈlæksətɪv"
+  },
+  {
+    "name": "insulin",
+    "trans": [
+      "胰岛素"
+    ],
+    "usphone": "ˈɪnsəlɪn",
+    "ukphone": "ˈɪnsjəlɪn"
+  },
+  {
+    "name": "antidepressant",
+    "trans": [
+      "抗抑郁药"
+    ],
+    "usphone": "ˌæntidɪˈprɛsənt",
+    "ukphone": "ˌæntidɪˈpresənt"
+  },
+  {
+    "name": "sleeping pill",
+    "trans": [
+      "安眠药"
+    ],
+    "usphone": "ˈsliːpɪŋ pɪl",
+    "ukphone": "ˈsliːpɪŋ pɪl"
+  },
+  {
+    "name": "blood thinner",
+    "trans": [
+      "抗凝血药"
+    ],
+    "usphone": "ˈblʌd ˌθɪnər",
+    "ukphone": "ˈblʌd ˌθɪnə"
+  },
+  {
+    "name": "steroid",
+    "trans": [
+      "类固醇"
+    ],
+    "usphone": "ˈstɛrɔɪd",
+    "ukphone": "ˈstɪərɔɪd"
+  },
+  {
+    "name": "vaccine",
+    "trans": [
+      "疫苗"
+    ],
+    "usphone": "vækˈsiːn",
+    "ukphone": "ˈvæksiːn"
+  },
+  {
+    "name": "tablet",
+    "trans": [
+      "药片",
+      "片剂"
+    ],
+    "usphone": "ˈtæblət",
+    "ukphone": "ˈtæblət"
+  },
+  {
+    "name": "capsule",
+    "trans": [
+      "胶囊"
+    ],
+    "usphone": "ˈkæpsəl",
+    "ukphone": "ˈkæpsjuːl"
+  },
+  {
+    "name": "lozenge",
+    "trans": [
+      "含片",
+      "润喉糖"
+    ],
+    "usphone": "ˈlɑːzəndʒ",
+    "ukphone": "ˈlɒzɪndʒ"
+  },
+  {
+    "name": "nasal spray",
+    "trans": [
+      "鼻喷剂"
+    ],
+    "usphone": "ˈneɪzəl spreɪ",
+    "ukphone": "ˈneɪzəl spreɪ"
+  },
+  {
+    "name": "skin patch",
+    "trans": [
+      "透皮贴剂",
+      "药贴"
+    ],
+    "usphone": "skɪn pætʃ",
+    "ukphone": "skɪn pætʃ"
+  },
+  {
+    "name": "injection",
+    "trans": [
+      "注射",
+      "针剂"
+    ],
+    "usphone": "ɪnˈdʒɛkʃən",
+    "ukphone": "ɪnˈdʒekʃən"
+  },
+  {
+    "name": "overdose",
+    "trans": [
+      "用药过量"
+    ],
+    "usphone": "ˈoʊvərdoʊs",
+    "ukphone": "ˈəʊvədəʊs"
+  },
+  {
+    "name": "expiration date",
+    "trans": [
+      "有效期",
+      "失效日期"
+    ],
+    "usphone": "ˌɛkspəˈreɪʃən deɪt",
+    "ukphone": "ˌekspəˈreɪʃən deɪt"
+  },
+  {
+    "name": "drug interaction",
+    "trans": [
+      "药物相互作用"
+    ],
+    "usphone": "ˈdrʌɡ ˌɪntərˌækʃən",
+    "ukphone": "ˈdrʌɡ ˌɪntərˌækʃən"
+  },
+  {
+    "name": "empty stomach",
+    "trans": [
+      "空腹"
+    ],
+    "usphone": "ˈɛmpti ˈstʌmək",
+    "ukphone": "ˈempti ˈstʌmək"
+  },
+  {
+    "name": "missed dose",
+    "trans": [
+      "漏服剂量"
+    ],
+    "usphone": "mɪst doʊs",
+    "ukphone": "mɪst dəʊs"
+  },
+  {
+    "name": "bandage",
+    "trans": [
+      "绷带"
+    ],
+    "usphone": "ˈbændɪdʒ",
+    "ukphone": "ˈbændɪdʒ"
+  },
+  {
+    "name": "antiseptic",
+    "trans": [
+      "消毒剂",
+      "防腐剂"
+    ],
+    "usphone": "ˌæntiˈsɛptɪk",
+    "ukphone": "ˌæntiˈsɛptɪk"
+  },
+  {
+    "name": "ice pack",
+    "trans": [
+      "冰袋"
+    ],
+    "usphone": "ˈaɪs ˌpæk",
+    "ukphone": "ˈaɪs ˌpæk"
+  },
+  {
+    "name": "thermometer",
+    "trans": [
+      "体温计"
+    ],
+    "usphone": "θərˈmɑːmɪtər",
+    "ukphone": "θəˈmɒmɪtə"
+  },
+  {
+    "name": "throat lozenge",
+    "trans": [
+      "润喉糖",
+      "含片"
+    ],
+    "usphone": "ˈθroʊt ˌlɑːzɪndʒ",
+    "ukphone": "ˈθrəʊt ˌlɒzɪndʒ"
+  },
+  {
+    "name": "electrolyte",
+    "trans": [
+      "电解质"
+    ],
+    "usphone": "ɪˈlɛktrəlaɪt",
+    "ukphone": "ɪˈlɛktrəlaɪt"
+  },
+  {
+    "name": "sunscreen",
+    "trans": [
+      "防晒霜"
+    ],
+    "usphone": "ˈsʌnskriːn",
+    "ukphone": "ˈsʌnskriːn"
+  },
+  {
+    "name": "hydrocortisone cream",
+    "trans": [
+      "氢化可的松乳膏"
+    ],
+    "usphone": "ˌhaɪdrəˈkɔːrtɪzoʊn ˌkriːm",
+    "ukphone": "ˌhaɪdrəˈkɔːtɪzəʊn ˌkriːm"
+  },
+  {
+    "name": "first aid kit",
+    "trans": [
+      "急救箱"
+    ],
+    "usphone": "ˌfɜːrst ˈeɪd ˌkɪt",
+    "ukphone": "ˌfɜːst ˈeɪd ˌkɪt"
+  },
+  {
+    "name": "adhesive bandage",
+    "trans": [
+      "创可贴"
+    ],
+    "usphone": "ədˈhiːsɪv ˈbændɪdʒ",
+    "ukphone": "ədˈhiːsɪv ˈbændɪdʒ"
+  },
+  {
+    "name": "gauze",
+    "trans": [
+      "纱布"
+    ],
+    "usphone": "ɡɔːz",
+    "ukphone": "ɡɔːz"
+  },
+  {
+    "name": "medical tape",
+    "trans": [
+      "医用胶带"
+    ],
+    "usphone": "ˈmɛdɪkəl ˌteɪp",
+    "ukphone": "ˈmɛdɪkəl ˌteɪp"
+  },
+  {
+    "name": "cotton swab",
+    "trans": [
+      "棉签"
+    ],
+    "usphone": "ˈkɑːtən ˌswɑːb",
+    "ukphone": "ˈkɒtən ˌswɒb"
+  },
+  {
+    "name": "tweezers",
+    "trans": [
+      "镊子"
+    ],
+    "usphone": "ˈtwiːzərz",
+    "ukphone": "ˈtwiːzəz"
+  },
+  {
+    "name": "rubbing alcohol",
+    "trans": [
+      "外用酒精"
+    ],
+    "usphone": "ˈrʌbɪŋ ˌælkəhɔːl",
+    "ukphone": "ˈrʌbɪŋ ˌælkəhɒl"
+  },
+  {
+    "name": "hydrogen peroxide",
+    "trans": [
+      "过氧化氢",
+      "双氧水"
+    ],
+    "usphone": "ˈhaɪdrədʒən pəˈrɑːksaɪd",
+    "ukphone": "ˈhaɪdrədʒən pəˈrɒksaɪd"
+  },
+  {
+    "name": "heating pad",
+    "trans": [
+      "电热垫",
+      "热敷垫"
+    ],
+    "usphone": "ˈhiːtɪŋ ˌpæd",
+    "ukphone": "ˈhiːtɪŋ ˌpæd"
+  },
+  {
+    "name": "elastic wrap",
+    "trans": [
+      "弹性绷带"
+    ],
+    "usphone": "ɪˈlæstɪk ˌræp",
+    "ukphone": "ɪˈlæstɪk ˌræp"
+  },
+  {
+    "name": "splint",
+    "trans": [
+      "夹板"
+    ],
+    "usphone": "splɪnt",
+    "ukphone": "splɪnt"
+  },
+  {
+    "name": "tourniquet",
+    "trans": [
+      "止血带"
+    ],
+    "usphone": "ˈtɜːrnɪkət",
+    "ukphone": "ˈtʊənɪkeɪ"
+  },
+  {
+    "name": "insect repellent",
+    "trans": [
+      "驱虫剂",
+      "驱蚊液"
+    ],
+    "usphone": "ˈɪnsɛkt rɪˌpɛlənt",
+    "ukphone": "ˈɪnsɛkt rɪˌpɛlənt"
+  },
+  {
+    "name": "aloe vera gel",
+    "trans": [
+      "芦荟胶"
+    ],
+    "usphone": "ˌæloʊ ˈvɛrə ˌdʒɛl",
+    "ukphone": "ˌæləʊ ˈvɪərə ˌdʒɛl"
+  },
+  {
+    "name": "rehydration salts",
+    "trans": [
+      "补液盐"
+    ],
+    "usphone": "ˌriːhaɪˈdreɪʃən ˌsɔːlts",
+    "ukphone": "ˌriːhaɪˈdreɪʃən ˌsɔːlts"
+  },
+  {
+    "name": "motion sickness pill",
+    "trans": [
+      "晕车药"
+    ],
+    "usphone": "ˈmoʊʃən ˌsɪknəs ˌpɪl",
+    "ukphone": "ˈməʊʃən ˌsɪknəs ˌpɪl"
+  },
+  {
+    "name": "sleep aid",
+    "trans": [
+      "助眠药"
+    ],
+    "usphone": "ˈsliːp ˌeɪd",
+    "ukphone": "ˈsliːp ˌeɪd"
+  },
+  {
+    "name": "physical exam",
+    "trans": [
+      "体格检查",
+      "体检"
+    ],
+    "usphone": "ˈfɪzɪkəl ɪɡˈzæm",
+    "ukphone": "ˈfɪzɪkəl ɪɡˈzæm"
+  },
+  {
+    "name": "cholesterol",
+    "trans": [
+      "胆固醇"
+    ],
+    "usphone": "kəˈlɛstəˌrɔːl",
+    "ukphone": "kəˈlestərɒl"
+  },
+  {
+    "name": "blood sugar",
+    "trans": [
+      "血糖"
+    ],
+    "usphone": "ˈblʌd ˌʃʊɡər",
+    "ukphone": "ˈblʌd ˌʃʊɡə"
+  },
+  {
+    "name": "heart rate",
+    "trans": [
+      "心率"
+    ],
+    "usphone": "ˈhɑːrt ˌreɪt",
+    "ukphone": "ˈhɑːt ˌreɪt"
+  },
+  {
+    "name": "fasting test",
+    "trans": [
+      "空腹检查"
+    ],
+    "usphone": "ˈfæstɪŋ ˌtɛst",
+    "ukphone": "ˈfɑːstɪŋ ˌtest"
+  },
+  {
+    "name": "urinalysis",
+    "trans": [
+      "尿液分析",
+      "尿检"
+    ],
+    "usphone": "ˌjʊrəˈnæləsɪs",
+    "ukphone": "ˌjʊərɪˈnæləsɪs"
+  },
+  {
+    "name": "X-ray",
+    "trans": [
+      "X光检查",
+      "X射线"
+    ],
+    "usphone": "ˈɛks ˌreɪ",
+    "ukphone": "ˈeks ˌreɪ"
+  },
+  {
+    "name": "ultrasound",
+    "trans": [
+      "超声检查",
+      "B超"
+    ],
+    "usphone": "ˈʌltrəˌsaʊnd",
+    "ukphone": "ˈʌltrəsaʊnd"
+  },
+  {
+    "name": "MRI",
+    "trans": [
+      "磁共振成像"
+    ],
+    "usphone": "ˌɛm ɑːr ˈaɪ",
+    "ukphone": "ˌem ɑːr ˈaɪ"
+  },
+  {
+    "name": "vaccination",
+    "trans": [
+      "疫苗接种"
+    ],
+    "usphone": "ˌvæksəˈneɪʃən",
+    "ukphone": "ˌvæksɪˈneɪʃən"
+  },
+  {
+    "name": "CT scan",
+    "trans": [
+      "CT扫描"
+    ],
+    "usphone": "ˌsiː ˈtiː ˌskæn",
+    "ukphone": "ˌsiː ˈtiː ˌskæn"
+  },
+  {
+    "name": "blood test",
+    "trans": [
+      "血液检查",
+      "验血"
+    ],
+    "usphone": "ˈblʌd ˌtɛst",
+    "ukphone": "ˈblʌd ˌtest"
+  },
+  {
+    "name": "blood count",
+    "trans": [
+      "血细胞计数"
+    ],
+    "usphone": "ˈblʌd ˌkaʊnt",
+    "ukphone": "ˈblʌd ˌkaʊnt"
+  },
+  {
+    "name": "hemoglobin",
+    "trans": [
+      "血红蛋白"
+    ],
+    "usphone": "ˈhiːməˌɡloʊbɪn",
+    "ukphone": "ˌhiːməˈɡləʊbɪn"
+  },
+  {
+    "name": "platelet",
+    "trans": [
+      "血小板"
+    ],
+    "usphone": "ˈpleɪtlət",
+    "ukphone": "ˈpleɪtlət"
+  },
+  {
+    "name": "white blood cell",
+    "trans": [
+      "白细胞"
+    ],
+    "usphone": "ˌwaɪt ˈblʌd ˌsɛl",
+    "ukphone": "ˌwaɪt ˈblʌd ˌsel"
+  },
+  {
+    "name": "glucose",
+    "trans": [
+      "葡萄糖"
+    ],
+    "usphone": "ˈɡluːkoʊs",
+    "ukphone": "ˈɡluːkəʊs"
+  },
+  {
+    "name": "triglycerides",
+    "trans": [
+      "甘油三酯"
+    ],
+    "usphone": "traɪˈɡlɪsəˌraɪdz",
+    "ukphone": "traɪˈɡlɪsəraɪdz"
+  },
+  {
+    "name": "uric acid",
+    "trans": [
+      "尿酸"
+    ],
+    "usphone": "ˌjʊrɪk ˈæsɪd",
+    "ukphone": "ˌjʊərɪk ˈæsɪd"
+  },
+  {
+    "name": "liver function",
+    "trans": [
+      "肝功能"
+    ],
+    "usphone": "ˈlɪvər ˌfʌŋkʃən",
+    "ukphone": "ˈlɪvə ˌfʌŋkʃən"
+  },
+  {
+    "name": "kidney function",
+    "trans": [
+      "肾功能"
+    ],
+    "usphone": "ˈkɪdni ˌfʌŋkʃən",
+    "ukphone": "ˈkɪdni ˌfʌŋkʃən"
+  },
+  {
+    "name": "body mass index",
+    "trans": [
+      "身体质量指数",
+      "体重指数"
+    ],
+    "usphone": "ˌbɑːdi ˈmæs ˌɪndɛks",
+    "ukphone": "ˌbɒdi ˈmæs ˌɪndeks"
+  },
+  {
+    "name": "body temperature",
+    "trans": [
+      "体温"
+    ],
+    "usphone": "ˈbɑːdi ˌtɛmprətʃər",
+    "ukphone": "ˈbɒdi ˌtemprətʃə"
+  },
+  {
+    "name": "pulse",
+    "trans": [
+      "脉搏"
+    ],
+    "usphone": "pʌls",
+    "ukphone": "pʌls"
+  },
+  {
+    "name": "electrocardiogram",
+    "trans": [
+      "心电图"
+    ],
+    "usphone": "ɪˌlɛktroʊˈkɑːrdiəˌɡræm",
+    "ukphone": "ɪˌlektrəʊˈkɑːdiəɡræm"
+  },
+  {
+    "name": "mammogram",
+    "trans": [
+      "乳腺X光检查"
+    ],
+    "usphone": "ˈmæməˌɡræm",
+    "ukphone": "ˈmæməɡræm"
+  },
+  {
+    "name": "colonoscopy",
+    "trans": [
+      "结肠镜检查"
+    ],
+    "usphone": "ˌkoʊləˈnɑːskəpi",
+    "ukphone": "ˌkɒləˈnɒskəpi"
+  },
+  {
+    "name": "endoscopy",
+    "trans": [
+      "内窥镜检查"
+    ],
+    "usphone": "ɛnˈdɑːskəpi",
+    "ukphone": "enˈdɒskəpi"
+  },
+  {
+    "name": "biopsy",
+    "trans": [
+      "活组织检查",
+      "活检"
+    ],
+    "usphone": "ˈbaɪɑːpsi",
+    "ukphone": "ˈbaɪɒpsi"
+  },
+  {
+    "name": "bone density",
+    "trans": [
+      "骨密度"
+    ],
+    "usphone": "ˈboʊn ˌdɛnsəti",
+    "ukphone": "ˈbəʊn ˌdensəti"
+  },
+  {
+    "name": "eye test",
+    "trans": [
+      "视力检查"
+    ],
+    "usphone": "ˈaɪ ˌtɛst",
+    "ukphone": "ˈaɪ ˌtest"
+  },
+  {
+    "name": "hearing test",
+    "trans": [
+      "听力检查"
+    ],
+    "usphone": "ˈhɪrɪŋ ˌtɛst",
+    "ukphone": "ˈhɪərɪŋ ˌtest"
+  },
+  {
+    "name": "stool sample",
+    "trans": [
+      "粪便样本"
+    ],
+    "usphone": "ˈstuːl ˌsæmpəl",
+    "ukphone": "ˈstuːl ˌsɑːmpəl"
+  },
+  {
+    "name": "test results",
+    "trans": [
+      "检查结果",
+      "化验结果"
+    ],
+    "usphone": "ˈtɛst rɪˌzʌlts",
+    "ukphone": "ˈtest rɪˌzʌlts"
+  },
+  {
+    "name": "normal range",
+    "trans": [
+      "正常范围",
+      "参考区间"
+    ],
+    "usphone": "ˌnɔːrməl ˈreɪndʒ",
+    "ukphone": "ˌnɔːməl ˈreɪndʒ"
+  },
+  {
+    "name": "abnormal",
+    "trans": [
+      "异常的"
+    ],
+    "usphone": "æbˈnɔːrməl",
+    "ukphone": "æbˈnɔːməl"
+  },
+  {
+    "name": "dental cleaning",
+    "trans": [
+      "洗牙",
+      "牙齿清洁"
+    ],
+    "usphone": "ˈdɛntəl ˈkliːnɪŋ",
+    "ukphone": "ˈdɛntəl ˈkliːnɪŋ"
+  },
+  {
+    "name": "cavity",
+    "trans": [
+      "龋洞",
+      "蛀牙"
+    ],
+    "usphone": "ˈkævəti",
+    "ukphone": "ˈkævəti"
+  },
+  {
+    "name": "filling",
+    "trans": [
+      "补牙填充物"
+    ],
+    "usphone": "ˈfɪlɪŋ",
+    "ukphone": "ˈfɪlɪŋ"
+  },
+  {
+    "name": "root canal",
+    "trans": [
+      "根管治疗"
+    ],
+    "usphone": "ˈruːt kəˌnæl",
+    "ukphone": "ˈruːt kəˌnæl"
+  },
+  {
+    "name": "wisdom tooth",
+    "trans": [
+      "智齿"
+    ],
+    "usphone": "ˈwɪzdəm tuːθ",
+    "ukphone": "ˈwɪzdəm tuːθ"
+  },
+  {
+    "name": "tooth extraction",
+    "trans": [
+      "拔牙"
+    ],
+    "usphone": "ˈtuːθ ɪkˌstrækʃən",
+    "ukphone": "ˈtuːθ ɪkˌstrækʃən"
+  },
+  {
+    "name": "plaque",
+    "trans": [
+      "牙菌斑"
+    ],
+    "usphone": "plæk",
+    "ukphone": "plɑːk"
+  },
+  {
+    "name": "tartar",
+    "trans": [
+      "牙结石"
+    ],
+    "usphone": "ˈtɑːrtər",
+    "ukphone": "ˈtɑːtə"
+  },
+  {
+    "name": "gum disease",
+    "trans": [
+      "牙龈疾病",
+      "牙周病"
+    ],
+    "usphone": "ˈɡʌm dɪˌziːz",
+    "ukphone": "ˈɡʌm dɪˌziːz"
+  },
+  {
+    "name": "dental crown",
+    "trans": [
+      "牙冠"
+    ],
+    "usphone": "ˈdɛntəl kraʊn",
+    "ukphone": "ˈdɛntəl kraʊn"
+  },
+  {
+    "name": "dental implant",
+    "trans": [
+      "种植牙"
+    ],
+    "usphone": "ˈdɛntəl ˈɪmplænt",
+    "ukphone": "ˈdɛntəl ˈɪmplɑːnt"
+  },
+  {
+    "name": "braces",
+    "trans": [
+      "牙套",
+      "牙齿矫正器"
+    ],
+    "usphone": "ˈbreɪsɪz",
+    "ukphone": "ˈbreɪsɪz"
+  },
+  {
+    "name": "retainer",
+    "trans": [
+      "牙齿保持器"
+    ],
+    "usphone": "rɪˈteɪnər",
+    "ukphone": "rɪˈteɪnə"
+  },
+  {
+    "name": "fluoride treatment",
+    "trans": [
+      "涂氟处理"
+    ],
+    "usphone": "ˈflʊraɪd ˈtriːtmənt",
+    "ukphone": "ˈflʊəraɪd ˈtriːtmənt"
+  },
+  {
+    "name": "dental floss",
+    "trans": [
+      "牙线"
+    ],
+    "usphone": "ˈdɛntəl flɔːs",
+    "ukphone": "ˈdɛntəl flɒs"
+  },
+  {
+    "name": "toothache",
+    "trans": [
+      "牙痛"
+    ],
+    "usphone": "ˈtuːθeɪk",
+    "ukphone": "ˈtuːθeɪk"
+  },
+  {
+    "name": "orthodontist",
+    "trans": [
+      "正畸医生"
+    ],
+    "usphone": "ˌɔːrθəˈdɑːntɪst",
+    "ukphone": "ˌɔːθəˈdɒntɪst"
+  },
+  {
+    "name": "eye exam",
+    "trans": [
+      "眼科检查",
+      "验光检查"
+    ],
+    "usphone": "ˈaɪ ɪɡˌzæm",
+    "ukphone": "ˈaɪ ɪɡˌzæm"
+  },
+  {
+    "name": "astigmatism",
+    "trans": [
+      "散光"
+    ],
+    "usphone": "əˈstɪɡməˌtɪzəm",
+    "ukphone": "əˈstɪɡməˌtɪzəm"
+  },
+  {
+    "name": "contact lens",
+    "trans": [
+      "隐形眼镜"
+    ],
+    "usphone": "ˈkɑːntækt lɛnz",
+    "ukphone": "ˈkɒntækt lɛnz"
+  },
+  {
+    "name": "nearsightedness",
+    "trans": [
+      "近视"
+    ],
+    "usphone": "ˌnɪrˈsaɪtɪdnəs",
+    "ukphone": "ˌnɪəˈsaɪtɪdnəs"
+  },
+  {
+    "name": "farsightedness",
+    "trans": [
+      "远视"
+    ],
+    "usphone": "ˌfɑːrˈsaɪtɪdnəs",
+    "ukphone": "ˌfɑːˈsaɪtɪdnəs"
+  },
+  {
+    "name": "prescription glasses",
+    "trans": [
+      "处方眼镜",
+      "配镜"
+    ],
+    "usphone": "prɪˈskrɪpʃən ˈɡlæsɪz",
+    "ukphone": "prɪˈskrɪpʃən ˈɡlɑːsɪz"
+  },
+  {
+    "name": "optometrist",
+    "trans": [
+      "验光师"
+    ],
+    "usphone": "ɑːpˈtɑːmətrɪst",
+    "ukphone": "ɒpˈtɒmətrɪst"
+  },
+  {
+    "name": "ophthalmologist",
+    "trans": [
+      "眼科医生"
+    ],
+    "usphone": "ˌɑːfθəˈmɑːlədʒɪst",
+    "ukphone": "ˌɒfθælˈmɒlədʒɪst"
+  },
+  {
+    "name": "glaucoma",
+    "trans": [
+      "青光眼"
+    ],
+    "usphone": "ɡlaʊˈkoʊmə",
+    "ukphone": "ɡlɔːˈkəʊmə"
+  },
+  {
+    "name": "cataract",
+    "trans": [
+      "白内障"
+    ],
+    "usphone": "ˈkætəˌrækt",
+    "ukphone": "ˈkætərækt"
+  },
+  {
+    "name": "dry eye",
+    "trans": [
+      "干眼症"
+    ],
+    "usphone": "ˌdraɪ ˈaɪ",
+    "ukphone": "ˌdraɪ ˈaɪ"
+  },
+  {
+    "name": "allergy test",
+    "trans": [
+      "过敏测试"
+    ],
+    "usphone": "ˈælərdʒi tɛst",
+    "ukphone": "ˈælədʒi tɛst"
+  },
+  {
+    "name": "annual checkup",
+    "trans": [
+      "年度体检"
+    ],
+    "usphone": "ˈænjuəl ˈtʃɛkʌp",
+    "ukphone": "ˈænjuəl ˈtʃɛkʌp"
+  },
+  {
+    "name": "flu shot",
+    "trans": [
+      "流感疫苗针"
+    ],
+    "usphone": "ˈfluː ʃɑːt",
+    "ukphone": "ˈfluː ʃɒt"
+  },
+  {
+    "name": "booster shot",
+    "trans": [
+      "加强针"
+    ],
+    "usphone": "ˈbuːstər ʃɑːt",
+    "ukphone": "ˈbuːstə ʃɒt"
+  },
+  {
+    "name": "cholesterol level",
+    "trans": [
+      "胆固醇水平"
+    ],
+    "usphone": "kəˈlɛstəˌrɔːl ˈlɛvəl",
+    "ukphone": "kəˈlɛstərɒl ˈlɛvəl"
+  },
+  {
+    "name": "dumbbell",
+    "trans": [
+      "哑铃"
+    ],
+    "usphone": "ˈdʌmbɛl",
+    "ukphone": "ˈdʌmbel"
+  },
+  {
+    "name": "barbell",
+    "trans": [
+      "杠铃"
+    ],
+    "usphone": "ˈbɑːrbɛl",
+    "ukphone": "ˈbɑːbel"
+  },
+  {
+    "name": "kettlebell",
+    "trans": [
+      "壶铃"
+    ],
+    "usphone": "ˈkɛtəlbɛl",
+    "ukphone": "ˈketəlbel"
+  },
+  {
+    "name": "weight plate",
+    "trans": [
+      "杠铃片"
+    ],
+    "usphone": "ˈweɪt pleɪt",
+    "ukphone": "ˈweɪt pleɪt"
+  },
+  {
+    "name": "squat rack",
+    "trans": [
+      "深蹲架"
+    ],
+    "usphone": "ˈskwɑːt ræk",
+    "ukphone": "ˈskwɒt ræk"
+  },
+  {
+    "name": "power rack",
+    "trans": [
+      "力量架",
+      "框式深蹲架"
+    ],
+    "usphone": "ˈpaʊər ræk",
+    "ukphone": "ˈpaʊə ræk"
+  },
+  {
+    "name": "Smith machine",
+    "trans": [
+      "史密斯机"
+    ],
+    "usphone": "ˈsmɪθ məˌʃiːn",
+    "ukphone": "ˈsmɪθ məˌʃiːn"
+  },
+  {
+    "name": "cable machine",
+    "trans": [
+      "龙门架",
+      "绳索训练器"
+    ],
+    "usphone": "ˈkeɪbəl məˌʃiːn",
+    "ukphone": "ˈkeɪbəl məˌʃiːn"
+  },
+  {
+    "name": "leg press",
+    "trans": [
+      "腿举",
+      "腿举机"
+    ],
+    "usphone": "ˈlɛɡ prɛs",
+    "ukphone": "ˈleɡ pres"
+  },
+  {
+    "name": "weight bench",
+    "trans": [
+      "举重凳",
+      "训练椅"
+    ],
+    "usphone": "ˈweɪt bɛntʃ",
+    "ukphone": "ˈweɪt bentʃ"
+  },
+  {
+    "name": "bench press",
+    "trans": [
+      "卧推"
+    ],
+    "usphone": "ˈbɛntʃ prɛs",
+    "ukphone": "ˈbentʃ pres"
+  },
+  {
+    "name": "deadlift",
+    "trans": [
+      "硬拉"
+    ],
+    "usphone": "ˈdɛdlɪft",
+    "ukphone": "ˈdedlɪft"
+  },
+  {
+    "name": "back squat",
+    "trans": [
+      "颈后深蹲"
+    ],
+    "usphone": "ˈbæk skwɑːt",
+    "ukphone": "ˈbæk skwɒt"
+  },
+  {
+    "name": "overhead press",
+    "trans": [
+      "过头推举",
+      "站姿推举"
+    ],
+    "usphone": "ˌoʊvərˈhɛd prɛs",
+    "ukphone": "ˌəʊvəˈhed pres"
+  },
+  {
+    "name": "barbell row",
+    "trans": [
+      "杠铃划船"
+    ],
+    "usphone": "ˈbɑːrbɛl roʊ",
+    "ukphone": "ˈbɑːbel rəʊ"
+  },
+  {
+    "name": "lat pulldown",
+    "trans": [
+      "高位下拉"
+    ],
+    "usphone": "ˈlæt ˌpʊldaʊn",
+    "ukphone": "ˈlæt ˌpʊldaʊn"
+  },
+  {
+    "name": "pull-up",
+    "trans": [
+      "引体向上"
+    ],
+    "usphone": "ˈpʊl ʌp",
+    "ukphone": "ˈpʊl ʌp"
+  },
+  {
+    "name": "chin-up",
+    "trans": [
+      "反握引体向上"
+    ],
+    "usphone": "ˈtʃɪn ʌp",
+    "ukphone": "ˈtʃɪn ʌp"
+  },
+  {
+    "name": "push-up",
+    "trans": [
+      "俯卧撑"
+    ],
+    "usphone": "ˈpʊʃ ʌp",
+    "ukphone": "ˈpʊʃ ʌp"
+  },
+  {
+    "name": "lunge",
+    "trans": [
+      "弓步蹲",
+      "箭步蹲"
+    ],
+    "usphone": "lʌndʒ",
+    "ukphone": "lʌndʒ"
+  },
+  {
+    "name": "plank",
+    "trans": [
+      "平板支撑"
+    ],
+    "usphone": "plæŋk",
+    "ukphone": "plæŋk"
+  },
+  {
+    "name": "biceps curl",
+    "trans": [
+      "肱二头肌弯举"
+    ],
+    "usphone": "ˈbaɪsɛps kɜːrl",
+    "ukphone": "ˈbaɪseps kɜːl"
+  },
+  {
+    "name": "triceps extension",
+    "trans": [
+      "肱三头肌臂屈伸"
+    ],
+    "usphone": "ˈtraɪsɛps ɪkˌstɛnʃən",
+    "ukphone": "ˈtraɪseps ɪkˌstenʃən"
+  },
+  {
+    "name": "lateral raise",
+    "trans": [
+      "侧平举"
+    ],
+    "usphone": "ˈlætərəl reɪz",
+    "ukphone": "ˈlætərəl reɪz"
+  },
+  {
+    "name": "hip thrust",
+    "trans": [
+      "臀推"
+    ],
+    "usphone": "ˈhɪp θrʌst",
+    "ukphone": "ˈhɪp θrʌst"
+  },
+  {
+    "name": "resistance band",
+    "trans": [
+      "弹力带",
+      "阻力带"
+    ],
+    "usphone": "rɪˈzɪstəns bænd",
+    "ukphone": "rɪˈzɪstəns bænd"
+  },
+  {
+    "name": "medicine ball",
+    "trans": [
+      "药球",
+      "实心球"
+    ],
+    "usphone": "ˈmɛdəsən bɔːl",
+    "ukphone": "ˈmedsən bɔːl"
+  },
+  {
+    "name": "foam roller",
+    "trans": [
+      "泡沫轴"
+    ],
+    "usphone": "ˈfoʊm ˌroʊlər",
+    "ukphone": "ˈfəʊm ˌrəʊlə"
+  },
+  {
+    "name": "lifting belt",
+    "trans": [
+      "举重腰带"
+    ],
+    "usphone": "ˈlɪftɪŋ bɛlt",
+    "ukphone": "ˈlɪftɪŋ belt"
+  },
+  {
+    "name": "wrist wraps",
+    "trans": [
+      "护腕绑带"
+    ],
+    "usphone": "ˈrɪst ræps",
+    "ukphone": "ˈrɪst ræps"
+  },
+  {
+    "name": "progressive overload",
+    "trans": [
+      "渐进超负荷"
+    ],
+    "usphone": "prəˈɡrɛsɪv ˈoʊvərloʊd",
+    "ukphone": "prəˈɡresɪv ˈəʊvələʊd"
+  },
+  {
+    "name": "repetition",
+    "trans": [
+      "训练重复次数",
+      "动作次数"
+    ],
+    "usphone": "ˌrɛpəˈtɪʃən",
+    "ukphone": "ˌrepəˈtɪʃən"
+  },
+  {
+    "name": "working set",
+    "trans": [
+      "正式组"
+    ],
+    "usphone": "ˈwɜːrkɪŋ sɛt",
+    "ukphone": "ˈwɜːkɪŋ set"
+  },
+  {
+    "name": "warm-up",
+    "trans": [
+      "热身"
+    ],
+    "usphone": "ˈwɔːrm ʌp",
+    "ukphone": "ˈwɔːm ʌp"
+  },
+  {
+    "name": "rest interval",
+    "trans": [
+      "组间休息"
+    ],
+    "usphone": "ˈrɛst ˌɪntərvəl",
+    "ukphone": "ˈrest ˌɪntəvəl"
+  },
+  {
+    "name": "one-rep max",
+    "trans": [
+      "单次最大重量"
+    ],
+    "usphone": "ˌwʌn rɛp ˈmæks",
+    "ukphone": "ˌwʌn rep ˈmæks"
+  },
+  {
+    "name": "compound exercise",
+    "trans": [
+      "复合动作"
+    ],
+    "usphone": "ˈkɑːmpaʊnd ˈɛksərsaɪz",
+    "ukphone": "ˈkɒmpaʊnd ˈeksəsaɪz"
+  },
+  {
+    "name": "muscle hypertrophy",
+    "trans": [
+      "肌肥大",
+      "增肌"
+    ],
+    "usphone": "ˈmʌsəl haɪˈpɜːrtrəfi",
+    "ukphone": "ˈmʌsəl haɪˈpɜːtrəfi"
+  },
+  {
+    "name": "proper form",
+    "trans": [
+      "标准动作姿势"
+    ],
+    "usphone": "ˈprɑːpər fɔːrm",
+    "ukphone": "ˈprɒpə fɔːm"
+  },
+  {
+    "name": "spotter",
+    "trans": [
+      "保护者",
+      "辅助者"
+    ],
+    "usphone": "ˈspɑːtər",
+    "ukphone": "ˈspɒtə"
+  },
+  {
+    "name": "cool-down",
+    "trans": [
+      "整理放松运动"
+    ],
+    "usphone": "ˈkuːl daʊn",
+    "ukphone": "ˈkuːl daʊn"
+  },
+  {
+    "name": "cardio",
+    "trans": [
+      "有氧运动"
+    ],
+    "usphone": "ˈkɑːrdioʊ",
+    "ukphone": "ˈkɑːdiəʊ"
+  },
+  {
+    "name": "aerobic exercise",
+    "trans": [
+      "有氧锻炼"
+    ],
+    "usphone": "eˈroʊbɪk ˈɛksərsaɪz",
+    "ukphone": "eəˈrəʊbɪk ˈɛksəsaɪz"
+  },
+  {
+    "name": "treadmill",
+    "trans": [
+      "跑步机"
+    ],
+    "usphone": "ˈtrɛdmɪl",
+    "ukphone": "ˈtrɛdmɪl"
+  },
+  {
+    "name": "elliptical trainer",
+    "trans": [
+      "椭圆机"
+    ],
+    "usphone": "ɪˈlɪptɪkəl ˈtreɪnər",
+    "ukphone": "ɪˈlɪptɪkəl ˈtreɪnə"
+  },
+  {
+    "name": "stationary bike",
+    "trans": [
+      "健身单车",
+      "动感单车"
+    ],
+    "usphone": "ˈsteɪʃəˌnɛri baɪk",
+    "ukphone": "ˈsteɪʃənəri baɪk"
+  },
+  {
+    "name": "rowing machine",
+    "trans": [
+      "划船机"
+    ],
+    "usphone": "ˈroʊɪŋ məˈʃiːn",
+    "ukphone": "ˈrəʊɪŋ məˈʃiːn"
+  },
+  {
+    "name": "jump rope",
+    "trans": [
+      "跳绳"
+    ],
+    "usphone": "ˈdʒʌmp roʊp",
+    "ukphone": "ˈdʒʌmp rəʊp"
+  },
+  {
+    "name": "brisk walking",
+    "trans": [
+      "快走"
+    ],
+    "usphone": "ˌbrɪsk ˈwɔːkɪŋ",
+    "ukphone": "ˌbrɪsk ˈwɔːkɪŋ"
+  },
+  {
+    "name": "jogging",
+    "trans": [
+      "慢跑"
+    ],
+    "usphone": "ˈdʒɑːɡɪŋ",
+    "ukphone": "ˈdʒɒɡɪŋ"
+  },
+  {
+    "name": "interval training",
+    "trans": [
+      "间歇训练"
+    ],
+    "usphone": "ˈɪntərvəl ˈtreɪnɪŋ",
+    "ukphone": "ˈɪntəvəl ˈtreɪnɪŋ"
+  },
+  {
+    "name": "endurance",
+    "trans": [
+      "耐力"
+    ],
+    "usphone": "ɪnˈdʊrəns",
+    "ukphone": "ɪnˈdjʊərəns"
+  },
+  {
+    "name": "stamina",
+    "trans": [
+      "体力",
+      "持久力"
+    ],
+    "usphone": "ˈstæmɪnə",
+    "ukphone": "ˈstæmɪnə"
+  },
+  {
+    "name": "target zone",
+    "trans": [
+      "目标心率区间"
+    ],
+    "usphone": "ˈtɑːrɡət zoʊn",
+    "ukphone": "ˈtɑːɡɪt zəʊn"
+  },
+  {
+    "name": "calorie burn",
+    "trans": [
+      "热量消耗"
+    ],
+    "usphone": "ˈkæləri bɜːrn",
+    "ukphone": "ˈkæləri bɜːn"
+  },
+  {
+    "name": "stretching",
+    "trans": [
+      "拉伸"
+    ],
+    "usphone": "ˈstrɛtʃɪŋ",
+    "ukphone": "ˈstrɛtʃɪŋ"
+  },
+  {
+    "name": "static stretching",
+    "trans": [
+      "静态拉伸"
+    ],
+    "usphone": "ˈstætɪk ˈstrɛtʃɪŋ",
+    "ukphone": "ˈstætɪk ˈstrɛtʃɪŋ"
+  },
+  {
+    "name": "dynamic stretching",
+    "trans": [
+      "动态拉伸"
+    ],
+    "usphone": "daɪˈnæmɪk ˈstrɛtʃɪŋ",
+    "ukphone": "daɪˈnæmɪk ˈstrɛtʃɪŋ"
+  },
+  {
+    "name": "hamstring stretch",
+    "trans": [
+      "腘绳肌拉伸"
+    ],
+    "usphone": "ˈhæmstrɪŋ strɛtʃ",
+    "ukphone": "ˈhæmstrɪŋ strɛtʃ"
+  },
+  {
+    "name": "quad stretch",
+    "trans": [
+      "股四头肌拉伸"
+    ],
+    "usphone": "ˈkwɑːd strɛtʃ",
+    "ukphone": "ˈkwɒd strɛtʃ"
+  },
+  {
+    "name": "calf raise",
+    "trans": [
+      "提踵训练"
+    ],
+    "usphone": "ˈkæf reɪz",
+    "ukphone": "ˈkɑːf reɪz"
+  },
+  {
+    "name": "hip flexor",
+    "trans": [
+      "髋屈肌"
+    ],
+    "usphone": "ˈhɪp ˌflɛksər",
+    "ukphone": "ˈhɪp ˌflɛksə"
+  },
+  {
+    "name": "range of motion",
+    "trans": [
+      "关节活动范围"
+    ],
+    "usphone": "ˈreɪndʒ əv ˈmoʊʃən",
+    "ukphone": "ˈreɪndʒ əv ˈməʊʃən"
+  },
+  {
+    "name": "flexibility",
+    "trans": [
+      "柔韧性"
+    ],
+    "usphone": "ˌflɛksəˈbɪləti",
+    "ukphone": "ˌflɛksəˈbɪləti"
+  },
+  {
+    "name": "mobility",
+    "trans": [
+      "关节活动度",
+      "身体灵活性"
+    ],
+    "usphone": "moʊˈbɪləti",
+    "ukphone": "məʊˈbɪləti"
+  },
+  {
+    "name": "posture",
+    "trans": [
+      "姿势",
+      "体态"
+    ],
+    "usphone": "ˈpɑːstʃər",
+    "ukphone": "ˈpɒstʃə"
+  },
+  {
+    "name": "core stability",
+    "trans": [
+      "核心稳定性"
+    ],
+    "usphone": "ˈkɔːr stəˈbɪləti",
+    "ukphone": "ˈkɔː stəˈbɪləti"
+  },
+  {
+    "name": "massage gun",
+    "trans": [
+      "筋膜枪"
+    ],
+    "usphone": "məˈsɑːʒ ɡʌn",
+    "ukphone": "ˈmæsɑːʒ ɡʌn"
+  },
+  {
+    "name": "muscle soreness",
+    "trans": [
+      "肌肉酸痛"
+    ],
+    "usphone": "ˈmʌsəl ˈsɔːrnəs",
+    "ukphone": "ˈmʌsəl ˈsɔːnəs"
+  },
+  {
+    "name": "cramp",
+    "trans": [
+      "抽筋",
+      "痉挛"
+    ],
+    "usphone": "kræmp",
+    "ukphone": "kræmp"
+  },
+  {
+    "name": "muscle strain",
+    "trans": [
+      "肌肉拉伤"
+    ],
+    "usphone": "ˈmʌsəl streɪn",
+    "ukphone": "ˈmʌsəl streɪn"
+  },
+  {
+    "name": "recovery",
+    "trans": [
+      "恢复"
+    ],
+    "usphone": "rɪˈkʌvəri",
+    "ukphone": "rɪˈkʌvəri"
+  },
+  {
+    "name": "rest day",
+    "trans": [
+      "休息日"
+    ],
+    "usphone": "ˈrɛst deɪ",
+    "ukphone": "ˈrɛst deɪ"
+  },
+  {
+    "name": "hydration",
+    "trans": [
+      "补水"
+    ],
+    "usphone": "haɪˈdreɪʃən",
+    "ukphone": "haɪˈdreɪʃən"
+  },
+  {
+    "name": "overtraining",
+    "trans": [
+      "过度训练"
+    ],
+    "usphone": "ˌoʊvərˈtreɪnɪŋ",
+    "ukphone": "ˌəʊvəˈtreɪnɪŋ"
+  },
+  {
+    "name": "serving size",
+    "trans": [
+      "每份分量",
+      "食用份量"
+    ],
+    "usphone": "ˈsɜːrvɪŋ saɪz",
+    "ukphone": "ˈsɜːvɪŋ saɪz"
+  },
+  {
+    "name": "calorie intake",
+    "trans": [
+      "热量摄入"
+    ],
+    "usphone": "ˈkæləri ˈɪnteɪk",
+    "ukphone": "ˈkæləri ˈɪnteɪk"
+  },
+  {
+    "name": "daily value",
+    "trans": [
+      "每日营养参考值"
+    ],
+    "usphone": "ˈdeɪli ˈvæljuː",
+    "ukphone": "ˈdeɪli ˈvæljuː"
+  },
+  {
+    "name": "nutrition facts",
+    "trans": [
+      "营养成分表"
+    ],
+    "usphone": "nuˈtrɪʃən fækts",
+    "ukphone": "njuˈtrɪʃən fækts"
+  },
+  {
+    "name": "ingredient list",
+    "trans": [
+      "配料表"
+    ],
+    "usphone": "ɪnˈɡriːdiənt lɪst",
+    "ukphone": "ɪnˈɡriːdiənt lɪst"
+  },
+  {
+    "name": "saturated fat",
+    "trans": [
+      "饱和脂肪"
+    ],
+    "usphone": "ˈsætʃəreɪtɪd fæt",
+    "ukphone": "ˈsætʃəreɪtɪd fæt"
+  },
+  {
+    "name": "trans fat",
+    "trans": [
+      "反式脂肪"
+    ],
+    "usphone": "ˈtrænz fæt",
+    "ukphone": "ˈtrænz fæt"
+  },
+  {
+    "name": "unsaturated fat",
+    "trans": [
+      "不饱和脂肪"
+    ],
+    "usphone": "ʌnˈsætʃəreɪtɪd fæt",
+    "ukphone": "ʌnˈsætʃəreɪtɪd fæt"
+  },
+  {
+    "name": "sodium",
+    "trans": [
+      "钠"
+    ],
+    "usphone": "ˈsoʊdiəm",
+    "ukphone": "ˈsəʊdiəm"
+  },
+  {
+    "name": "carbohydrate",
+    "trans": [
+      "碳水化合物"
+    ],
+    "usphone": "ˌkɑːrboʊˈhaɪdreɪt",
+    "ukphone": "ˌkɑːbəʊˈhaɪdreɪt"
+  },
+  {
+    "name": "dietary fiber",
+    "trans": [
+      "膳食纤维"
+    ],
+    "usphone": "ˈdaɪəˌtɛri ˈfaɪbər",
+    "ukphone": "ˈdaɪətəri ˈfaɪbə"
+  },
+  {
+    "name": "added sugar",
+    "trans": [
+      "添加糖"
+    ],
+    "usphone": "ˈædɪd ˈʃʊɡər",
+    "ukphone": "ˈædɪd ˈʃʊɡə"
+  },
+  {
+    "name": "protein",
+    "trans": [
+      "蛋白质"
+    ],
+    "usphone": "ˈproʊtiːn",
+    "ukphone": "ˈprəʊtiːn"
+  },
+  {
+    "name": "lean protein",
+    "trans": [
+      "低脂蛋白质"
+    ],
+    "usphone": "liːn ˈproʊtiːn",
+    "ukphone": "liːn ˈprəʊtiːn"
+  },
+  {
+    "name": "whole grain",
+    "trans": [
+      "全谷物"
+    ],
+    "usphone": "hoʊl ɡreɪn",
+    "ukphone": "həʊl ɡreɪn"
+  },
+  {
+    "name": "vitamin",
+    "trans": [
+      "维生素"
+    ],
+    "usphone": "ˈvaɪtəmɪn",
+    "ukphone": "ˈvɪtəmɪn"
+  },
+  {
+    "name": "mineral",
+    "trans": [
+      "矿物质"
+    ],
+    "usphone": "ˈmɪnərəl",
+    "ukphone": "ˈmɪnərəl"
+  },
+  {
+    "name": "antioxidant",
+    "trans": [
+      "抗氧化剂"
+    ],
+    "usphone": "ˌæntiˈɑːksɪdənt",
+    "ukphone": "ˌæntiˈɒksɪdənt"
+  },
+  {
+    "name": "probiotics",
+    "trans": [
+      "益生菌"
+    ],
+    "usphone": "ˌproʊbaɪˈɑːtɪks",
+    "ukphone": "ˌprəʊbaɪˈɒtɪks"
+  },
+  {
+    "name": "food allergen",
+    "trans": [
+      "食物过敏原"
+    ],
+    "usphone": "fuːd ˈælərdʒən",
+    "ukphone": "fuːd ˈælədʒən"
+  },
+  {
+    "name": "gluten-free",
+    "trans": [
+      "无麸质的"
+    ],
+    "usphone": "ˌɡluːtən ˈfriː",
+    "ukphone": "ˌɡluːtən ˈfriː"
+  },
+  {
+    "name": "processed food",
+    "trans": [
+      "加工食品"
+    ],
+    "usphone": "ˈprɑːsɛst fuːd",
+    "ukphone": "ˈprəʊsɛst fuːd"
+  },
+  {
+    "name": "balanced diet",
+    "trans": [
+      "均衡饮食"
+    ],
+    "usphone": "ˈbælənst ˈdaɪət",
+    "ukphone": "ˈbælənst ˈdaɪət"
+  },
+  {
+    "name": "portion control",
+    "trans": [
+      "分量控制"
+    ],
+    "usphone": "ˈpɔːrʃən kənˈtroʊl",
+    "ukphone": "ˈpɔːʃən kənˈtrəʊl"
+  },
+  {
+    "name": "calorie deficit",
+    "trans": [
+      "热量缺口"
+    ],
+    "usphone": "ˈkæləri ˈdɛfəsɪt",
+    "ukphone": "ˈkæləri ˈdɛfɪsɪt"
+  },
+  {
+    "name": "intermittent fasting",
+    "trans": [
+      "间歇性禁食"
+    ],
+    "usphone": "ˌɪntərˈmɪtənt ˈfæstɪŋ",
+    "ukphone": "ˌɪntəˈmɪtənt ˈfɑːstɪŋ"
+  },
+  {
+    "name": "metabolism",
+    "trans": [
+      "新陈代谢"
+    ],
+    "usphone": "məˈtæbəˌlɪzəm",
+    "ukphone": "məˈtæbəlɪzəm"
+  },
+  {
+    "name": "electrolytes",
+    "trans": [
+      "电解质"
+    ],
+    "usphone": "ɪˈlɛktrəlaɪts",
+    "ukphone": "ɪˈlɛktrəlaɪts"
+  },
+  {
+    "name": "caffeine",
+    "trans": [
+      "咖啡因"
+    ],
+    "usphone": "kæˈfiːn",
+    "ukphone": "ˈkæfiːn"
+  },
+  {
+    "name": "circadian rhythm",
+    "trans": [
+      "昼夜节律",
+      "生物钟"
+    ],
+    "usphone": "sɜːrˈkeɪdiən ˈrɪðəm",
+    "ukphone": "sɜːˈkeɪdiən ˈrɪðəm"
+  },
+  {
+    "name": "sleep hygiene",
+    "trans": [
+      "睡眠卫生"
+    ],
+    "usphone": "sliːp ˈhaɪdʒiːn",
+    "ukphone": "sliːp ˈhaɪdʒiːn"
+  },
+  {
+    "name": "deep sleep",
+    "trans": [
+      "深度睡眠"
+    ],
+    "usphone": "diːp sliːp",
+    "ukphone": "diːp sliːp"
+  },
+  {
+    "name": "REM sleep",
+    "trans": [
+      "快速眼动睡眠"
+    ],
+    "usphone": "ˈrɛm sliːp",
+    "ukphone": "ˈrɛm sliːp"
+  },
+  {
+    "name": "melatonin",
+    "trans": [
+      "褪黑素"
+    ],
+    "usphone": "ˌmɛləˈtoʊnɪn",
+    "ukphone": "ˌmɛləˈtəʊnɪn"
+  },
+  {
+    "name": "sleep deprivation",
+    "trans": [
+      "睡眠不足",
+      "睡眠剥夺"
+    ],
+    "usphone": "sliːp ˌdɛprəˈveɪʃən",
+    "ukphone": "sliːp ˌdɛprɪˈveɪʃən"
+  }
+]

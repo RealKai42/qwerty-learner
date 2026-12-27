@@ -188,7 +188,7 @@ test('the practice goes on when the examples fail to load', async ({ page }) => 
 })
 
 test('a dictionary without examples looks as before', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('german2en')))
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('suffix word')))
   await page.goto('/')
   await expect(page.locator('span.font-mono').first()).toBeVisible()
   await expect(example(page)).toHaveCount(0)
@@ -199,7 +199,7 @@ test('a word of the word book shows the example of its dictionary', async ({ pag
     const word = { trans: ['释义'], usphone: '', ukphone: '', language: 'en', languageCategory: 'en' }
     const words = [
       { ...word, name: 'govern', dict: 'cet4' },
-      { ...word, name: 'cancel', dict: 'german2en' },
+      { ...word, name: 'cancel', dict: 'suffix word' },
       { ...word, name: 'abandon', dict: 'cet6' },
     ]
     localStorage.setItem('wordBookPractice', JSON.stringify({ words }))

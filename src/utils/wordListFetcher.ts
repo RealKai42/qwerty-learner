@@ -27,8 +27,7 @@ export async function fetchJson<T>(url: string): Promise<T> {
 
 const supportsExampleResources = (dictId: string): boolean => {
   const dictionary = idDictionaryMap[dictId]
-  if (!dictionary || dictionary.url.startsWith(CUSTOM_URL)) return false
-  return dictionary.language === 'en' || dictionary.language === 'romaji' || dictionary.language === 'ja' || dictionary.id === 'coder'
+  return Boolean(dictionary && !dictionary.url.startsWith(CUSTOM_URL))
 }
 
 /** Lookup key in per-dictionary example/notes JSON. Japanese entries include notation to separate homophones. */

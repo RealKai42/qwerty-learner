@@ -1,0 +1,2090 @@
+[
+  {
+    "name": "@SpringBootApplication",
+    "trans": [
+      "启动类注解，组合自动配置与组件扫描"
+    ]
+  },
+  {
+    "name": "SpringApplication.run()",
+    "trans": [
+      "启动 Spring Boot 应用并返回上下文"
+    ]
+  },
+  {
+    "name": "@Configuration",
+    "trans": [
+      "声明配置类，用于定义 Bean"
+    ]
+  },
+  {
+    "name": "@Bean",
+    "trans": [
+      "将方法返回值注册为容器 Bean"
+    ]
+  },
+  {
+    "name": "@Component",
+    "trans": [
+      "将类标记为通用的受管组件"
+    ]
+  },
+  {
+    "name": "@Service",
+    "trans": [
+      "标记业务逻辑层组件"
+    ]
+  },
+  {
+    "name": "@Repository",
+    "trans": [
+      "标记数据访问层组件并转换异常"
+    ]
+  },
+  {
+    "name": "@Controller",
+    "trans": [
+      "标记处理 Web 请求的控制器组件"
+    ]
+  },
+  {
+    "name": "@ComponentScan",
+    "trans": [
+      "指定要扫描组件的包路径"
+    ]
+  },
+  {
+    "name": "@Import",
+    "trans": [
+      "显式导入其他配置类或组件"
+    ]
+  },
+  {
+    "name": "@Autowired",
+    "trans": [
+      "按类型自动注入依赖"
+    ]
+  },
+  {
+    "name": "@Qualifier",
+    "trans": [
+      "按限定名指定要注入的 Bean"
+    ]
+  },
+  {
+    "name": "@Primary",
+    "trans": [
+      "同类型多个 Bean 时设为首选"
+    ]
+  },
+  {
+    "name": "@Value(\"${app.name}\")",
+    "trans": [
+      "将配置属性值注入字段或参数"
+    ]
+  },
+  {
+    "name": "@ConfigurationProperties",
+    "trans": [
+      "按前缀将配置批量绑定到对象"
+    ]
+  },
+  {
+    "name": "@EnableConfigurationProperties",
+    "trans": [
+      "启用并注册指定的属性绑定类"
+    ]
+  },
+  {
+    "name": "@ConfigurationPropertiesScan",
+    "trans": [
+      "扫描并注册属性绑定类"
+    ]
+  },
+  {
+    "name": "@DefaultValue",
+    "trans": [
+      "为构造器绑定的属性设置默认值"
+    ]
+  },
+  {
+    "name": "@PropertySource",
+    "trans": [
+      "向环境中加载指定的属性文件"
+    ]
+  },
+  {
+    "name": "@Profile(\"dev\")",
+    "trans": [
+      "仅在指定环境激活时注册 Bean"
+    ]
+  },
+  {
+    "name": "@ConditionalOnProperty",
+    "trans": [
+      "当配置属性匹配时才装配"
+    ]
+  },
+  {
+    "name": "@ConditionalOnMissingBean",
+    "trans": [
+      "容器中缺少该 Bean 时才装配"
+    ]
+  },
+  {
+    "name": "@ConditionalOnBean",
+    "trans": [
+      "容器中存在指定 Bean 时才装配"
+    ]
+  },
+  {
+    "name": "@ConditionalOnClass",
+    "trans": [
+      "类路径存在指定类时才装配"
+    ]
+  },
+  {
+    "name": "@AutoConfiguration",
+    "trans": [
+      "声明可被自动装配加载的配置类"
+    ]
+  },
+  {
+    "name": "@Scope(\"prototype\")",
+    "trans": [
+      "每次获取时都创建新的 Bean 实例"
+    ]
+  },
+  {
+    "name": "@Lazy",
+    "trans": [
+      "延迟到首次使用时才初始化 Bean"
+    ]
+  },
+  {
+    "name": "@DependsOn",
+    "trans": [
+      "指定须先行初始化的依赖 Bean"
+    ]
+  },
+  {
+    "name": "@Order(1)",
+    "trans": [
+      "指定组件执行或注入的顺序"
+    ]
+  },
+  {
+    "name": "@PostConstruct",
+    "trans": [
+      "依赖注入完成后执行初始化方法"
+    ]
+  },
+  {
+    "name": "@PreDestroy",
+    "trans": [
+      "Bean 销毁前执行清理方法"
+    ]
+  },
+  {
+    "name": "@EventListener",
+    "trans": [
+      "将方法声明为应用事件监听器"
+    ]
+  },
+  {
+    "name": "ApplicationEventPublisher",
+    "trans": [
+      "用于发布应用事件的接口"
+    ]
+  },
+  {
+    "name": "publisher.publishEvent(event)",
+    "trans": [
+      "向容器中的监听器发布事件"
+    ]
+  },
+  {
+    "name": "ApplicationReadyEvent",
+    "trans": [
+      "应用启动完毕可处理请求时的事件"
+    ]
+  },
+  {
+    "name": "ApplicationRunner",
+    "trans": [
+      "启动后执行逻辑，接收解析后的参数"
+    ]
+  },
+  {
+    "name": "CommandLineRunner",
+    "trans": [
+      "启动后执行逻辑，接收原始命令行参数"
+    ]
+  },
+  {
+    "name": "env.getProperty(\"server.port\")",
+    "trans": [
+      "从运行环境读取指定配置值"
+    ]
+  },
+  {
+    "name": "context.getBean(UserService.class)",
+    "trans": [
+      "按类型从应用上下文获取 Bean"
+    ]
+  },
+  {
+    "name": "ObjectProvider<T>",
+    "trans": [
+      "延迟且可选地获取依赖的提供者"
+    ]
+  },
+  {
+    "name": "Collectors.toList()",
+    "trans": [
+      "将流元素收集到 List 中"
+    ]
+  },
+  {
+    "name": "Collectors.toSet()",
+    "trans": [
+      "将流元素收集到 Set 中并去重"
+    ]
+  },
+  {
+    "name": "Collectors.toMap()",
+    "trans": [
+      "按键值映射函数收集为 Map"
+    ]
+  },
+  {
+    "name": "Collectors.groupingBy()",
+    "trans": [
+      "按分类函数对元素分组"
+    ]
+  },
+  {
+    "name": "Collectors.partitioningBy()",
+    "trans": [
+      "按断言条件分为真假两组"
+    ]
+  },
+  {
+    "name": "Collectors.joining()",
+    "trans": [
+      "将字符序列拼接成一个字符串"
+    ]
+  },
+  {
+    "name": "Collectors.counting()",
+    "trans": [
+      "下游收集器：统计元素数量"
+    ]
+  },
+  {
+    "name": "Collectors.mapping()",
+    "trans": [
+      "先映射元素再交给下游收集器"
+    ]
+  },
+  {
+    "name": "Collectors.filtering()",
+    "trans": [
+      "分组时先过滤再做下游收集"
+    ]
+  },
+  {
+    "name": "Collectors.flatMapping()",
+    "trans": [
+      "扁平化映射后交给下游收集器"
+    ]
+  },
+  {
+    "name": "Collectors.summingInt()",
+    "trans": [
+      "对元素的 int 属性求和"
+    ]
+  },
+  {
+    "name": "Collectors.averagingDouble()",
+    "trans": [
+      "计算元素 double 属性的平均值"
+    ]
+  },
+  {
+    "name": "Collectors.summarizingLong()",
+    "trans": [
+      "汇总 long 值的计数、和与极值"
+    ]
+  },
+  {
+    "name": "Collectors.teeing()",
+    "trans": [
+      "两个收集器并行处理后合并结果"
+    ]
+  },
+  {
+    "name": "Collectors.collectingAndThen()",
+    "trans": [
+      "收集完成后再做一次结果转换"
+    ]
+  },
+  {
+    "name": "Collectors.toUnmodifiableList()",
+    "trans": [
+      "收集为不可修改的 List"
+    ]
+  },
+  {
+    "name": "Collectors.toConcurrentMap()",
+    "trans": [
+      "收集为线程安全的并发 Map"
+    ]
+  },
+  {
+    "name": "Optional.of()",
+    "trans": [
+      "用非空值创建 Optional"
+    ]
+  },
+  {
+    "name": "Optional.ofNullable()",
+    "trans": [
+      "用可能为 null 的值创建 Optional"
+    ]
+  },
+  {
+    "name": "Optional.empty()",
+    "trans": [
+      "返回一个空的 Optional 实例"
+    ]
+  },
+  {
+    "name": "optional.isPresent()",
+    "trans": [
+      "判断 Optional 是否包含值"
+    ]
+  },
+  {
+    "name": "optional.isEmpty()",
+    "trans": [
+      "判断 Optional 是否为空"
+    ]
+  },
+  {
+    "name": "optional.ifPresentOrElse()",
+    "trans": [
+      "有值执行消费，否则执行备用动作"
+    ]
+  },
+  {
+    "name": "optional.orElse(null)",
+    "trans": [
+      "有值返回该值，否则返回默认值"
+    ]
+  },
+  {
+    "name": "optional.orElseGet()",
+    "trans": [
+      "为空时通过供应函数惰性取默认值"
+    ]
+  },
+  {
+    "name": "optional.orElseThrow()",
+    "trans": [
+      "有值则返回，为空则抛出异常"
+    ]
+  },
+  {
+    "name": "optional.map()",
+    "trans": [
+      "对值做转换并包装为 Optional"
+    ]
+  },
+  {
+    "name": "optional.flatMap()",
+    "trans": [
+      "映射为 Optional 且避免嵌套"
+    ]
+  },
+  {
+    "name": "optional.filter()",
+    "trans": [
+      "值满足条件才保留，否则为空"
+    ]
+  },
+  {
+    "name": "optional.stream()",
+    "trans": [
+      "将 Optional 转为零或一个元素的流"
+    ]
+  },
+  {
+    "name": "List.of()",
+    "trans": [
+      "创建不可变 List，禁止 null 元素"
+    ]
+  },
+  {
+    "name": "Set.of()",
+    "trans": [
+      "创建不可变 Set，重复元素会报错"
+    ]
+  },
+  {
+    "name": "Map.ofEntries()",
+    "trans": [
+      "用多个 Entry 创建不可变 Map"
+    ]
+  },
+  {
+    "name": "Map.entry(key, value)",
+    "trans": [
+      "创建一个不可变的键值对条目"
+    ]
+  },
+  {
+    "name": "List.copyOf()",
+    "trans": [
+      "复制集合生成不可变 List"
+    ]
+  },
+  {
+    "name": "Collections.unmodifiableList()",
+    "trans": [
+      "返回列表的只读视图"
+    ]
+  },
+  {
+    "name": "Objects.requireNonNull()",
+    "trans": [
+      "校验参数非空，否则抛空指针异常"
+    ]
+  },
+  {
+    "name": "map.computeIfAbsent()",
+    "trans": [
+      "键不存在时计算并放入值"
+    ]
+  },
+  {
+    "name": "map.getOrDefault()",
+    "trans": [
+      "按键取值，不存在则返回默认值"
+    ]
+  },
+  {
+    "name": "map.merge()",
+    "trans": [
+      "键存在则合并新旧值，否则插入"
+    ]
+  },
+  {
+    "name": "@Test",
+    "trans": [
+      "标记一个普通的单元测试方法"
+    ]
+  },
+  {
+    "name": "@BeforeEach",
+    "trans": [
+      "每个测试方法执行前运行的初始化"
+    ]
+  },
+  {
+    "name": "@AfterEach",
+    "trans": [
+      "每个测试方法执行后运行的清理"
+    ]
+  },
+  {
+    "name": "@BeforeAll",
+    "trans": [
+      "所有测试开始前仅执行一次的方法"
+    ]
+  },
+  {
+    "name": "@DisplayName",
+    "trans": [
+      "为测试类或方法设置可读名称"
+    ]
+  },
+  {
+    "name": "@Nested",
+    "trans": [
+      "声明嵌套测试类以分组组织用例"
+    ]
+  },
+  {
+    "name": "@ParameterizedTest",
+    "trans": [
+      "使用多组参数重复运行测试方法"
+    ]
+  },
+  {
+    "name": "@ValueSource",
+    "trans": [
+      "为参数化测试提供字面量数组"
+    ]
+  },
+  {
+    "name": "@CsvSource",
+    "trans": [
+      "以CSV文本行提供多参数测试数据"
+    ]
+  },
+  {
+    "name": "@MethodSource",
+    "trans": [
+      "用工厂方法为参数化测试供数"
+    ]
+  },
+  {
+    "name": "assertEquals()",
+    "trans": [
+      "断言期望值与实际值相等"
+    ]
+  },
+  {
+    "name": "assertThrows()",
+    "trans": [
+      "断言代码抛出指定类型的异常"
+    ]
+  },
+  {
+    "name": "assertAll()",
+    "trans": [
+      "分组执行多个断言并汇总失败"
+    ]
+  },
+  {
+    "name": "assertThat()",
+    "trans": [
+      "AssertJ流式断言的入口方法"
+    ]
+  },
+  {
+    "name": "@ExtendWith(MockitoExtension.class)",
+    "trans": [
+      "在JUnit 5中启用Mockito扩展"
+    ]
+  },
+  {
+    "name": "@Mock",
+    "trans": [
+      "创建依赖对象的模拟实例"
+    ]
+  },
+  {
+    "name": "@InjectMocks",
+    "trans": [
+      "创建被测对象并注入模拟依赖"
+    ]
+  },
+  {
+    "name": "@Spy",
+    "trans": [
+      "包装真实对象以部分打桩和验证"
+    ]
+  },
+  {
+    "name": "when().thenReturn()",
+    "trans": [
+      "打桩：指定方法调用的返回值"
+    ]
+  },
+  {
+    "name": "doThrow().when()",
+    "trans": [
+      "打桩：让void方法抛出异常"
+    ]
+  },
+  {
+    "name": "verify()",
+    "trans": [
+      "验证模拟对象的方法是否被调用"
+    ]
+  },
+  {
+    "name": "ArgumentCaptor.forClass()",
+    "trans": [
+      "创建捕获器以获取调用时的实参"
+    ]
+  },
+  {
+    "name": "any()",
+    "trans": [
+      "参数匹配器，匹配任意参数值"
+    ]
+  },
+  {
+    "name": "@SpringBootTest",
+    "trans": [
+      "加载完整应用上下文做集成测试"
+    ]
+  },
+  {
+    "name": "@WebMvcTest",
+    "trans": [
+      "仅加载Web层的切片测试"
+    ]
+  },
+  {
+    "name": "@DataJpaTest",
+    "trans": [
+      "仅加载JPA组件的数据层切片测试"
+    ]
+  },
+  {
+    "name": "@MockitoBean",
+    "trans": [
+      "用Mockito模拟替换容器中的Bean"
+    ]
+  },
+  {
+    "name": "@ActiveProfiles",
+    "trans": [
+      "指定测试时激活的配置环境"
+    ]
+  },
+  {
+    "name": "MockMvc",
+    "trans": [
+      "无需启动服务器即可测试MVC接口"
+    ]
+  },
+  {
+    "name": "mockMvc.perform()",
+    "trans": [
+      "执行一次模拟的HTTP请求"
+    ]
+  },
+  {
+    "name": "andExpect()",
+    "trans": [
+      "对请求执行结果添加断言"
+    ]
+  },
+  {
+    "name": "status().isOk()",
+    "trans": [
+      "断言响应状态码为200"
+    ]
+  },
+  {
+    "name": "jsonPath()",
+    "trans": [
+      "用路径表达式提取并断言JSON"
+    ]
+  },
+  {
+    "name": "ObjectMapper",
+    "trans": [
+      "Jackson序列化与反序列化核心类"
+    ]
+  },
+  {
+    "name": "writeValueAsString()",
+    "trans": [
+      "将Java对象序列化为JSON字符串"
+    ]
+  },
+  {
+    "name": "readValue()",
+    "trans": [
+      "将JSON内容反序列化为Java对象"
+    ]
+  },
+  {
+    "name": "@JsonProperty",
+    "trans": [
+      "指定字段对应的JSON属性名"
+    ]
+  },
+  {
+    "name": "@JsonIgnore",
+    "trans": [
+      "序列化与反序列化时忽略该属性"
+    ]
+  },
+  {
+    "name": "@JsonInclude",
+    "trans": [
+      "控制何种取值的属性才被序列化"
+    ]
+  },
+  {
+    "name": "@JsonFormat",
+    "trans": [
+      "指定日期等字段的序列化格式"
+    ]
+  },
+  {
+    "name": "@EnableWebSecurity",
+    "trans": [
+      "启用Spring Security的Web安全配置"
+    ]
+  },
+  {
+    "name": "SecurityFilterChain",
+    "trans": [
+      "定义HTTP请求的安全过滤器链"
+    ]
+  },
+  {
+    "name": "HttpSecurity",
+    "trans": [
+      "用于构建Web安全规则的配置器"
+    ]
+  },
+  {
+    "name": "authorizeHttpRequests()",
+    "trans": [
+      "配置HTTP请求的授权规则"
+    ]
+  },
+  {
+    "name": "requestMatchers()",
+    "trans": [
+      "按路径或方法匹配需授权的请求"
+    ]
+  },
+  {
+    "name": "authenticated()",
+    "trans": [
+      "要求请求必须已通过身份认证"
+    ]
+  },
+  {
+    "name": "permitAll()",
+    "trans": [
+      "允许所有用户无条件访问"
+    ]
+  },
+  {
+    "name": "hasRole(\"ADMIN\")",
+    "trans": [
+      "要求用户拥有指定角色"
+    ]
+  },
+  {
+    "name": "sessionManagement()",
+    "trans": [
+      "配置会话创建与并发控制策略"
+    ]
+  },
+  {
+    "name": "SessionCreationPolicy.STATELESS",
+    "trans": [
+      "无状态会话策略，常用于JWT"
+    ]
+  },
+  {
+    "name": "oauth2ResourceServer()",
+    "trans": [
+      "配置OAuth2资源服务器支持"
+    ]
+  },
+  {
+    "name": "JwtDecoder",
+    "trans": [
+      "解码并校验JWT令牌的接口"
+    ]
+  },
+  {
+    "name": "addFilterBefore()",
+    "trans": [
+      "在指定过滤器之前插入过滤器"
+    ]
+  },
+  {
+    "name": "OncePerRequestFilter",
+    "trans": [
+      "保证每次请求只执行一次的过滤器"
+    ]
+  },
+  {
+    "name": "SecurityContextHolder.getContext()",
+    "trans": [
+      "获取当前线程的安全上下文"
+    ]
+  },
+  {
+    "name": "@EnableMethodSecurity",
+    "trans": [
+      "启用方法级别的安全注解"
+    ]
+  },
+  {
+    "name": "@PreAuthorize",
+    "trans": [
+      "方法执行前进行权限表达式校验"
+    ]
+  },
+  {
+    "name": "@PostAuthorize",
+    "trans": [
+      "方法返回后基于结果校验权限"
+    ]
+  },
+  {
+    "name": "@AuthenticationPrincipal",
+    "trans": [
+      "向控制器参数注入当前登录主体"
+    ]
+  },
+  {
+    "name": "PasswordEncoder",
+    "trans": [
+      "密码加密与匹配校验接口"
+    ]
+  },
+  {
+    "name": "BCryptPasswordEncoder",
+    "trans": [
+      "基于BCrypt算法的密码编码器"
+    ]
+  },
+  {
+    "name": "UserDetailsService",
+    "trans": [
+      "按用户名加载用户信息的接口"
+    ]
+  },
+  {
+    "name": "AuthenticationManager",
+    "trans": [
+      "处理认证请求的核心接口"
+    ]
+  },
+  {
+    "name": "CorsConfigurationSource",
+    "trans": [
+      "提供跨域资源共享配置的接口"
+    ]
+  },
+  {
+    "name": "@EnableCaching",
+    "trans": [
+      "启用注解驱动的缓存功能"
+    ]
+  },
+  {
+    "name": "@Cacheable",
+    "trans": [
+      "缓存方法结果，命中则跳过执行"
+    ]
+  },
+  {
+    "name": "@CacheEvict",
+    "trans": [
+      "从缓存中移除指定条目"
+    ]
+  },
+  {
+    "name": "@CachePut",
+    "trans": [
+      "执行方法并用结果更新缓存"
+    ]
+  },
+  {
+    "name": "CacheManager",
+    "trans": [
+      "管理各个缓存实例的核心接口"
+    ]
+  },
+  {
+    "name": "@EnableScheduling",
+    "trans": [
+      "启用定时任务调度功能"
+    ]
+  },
+  {
+    "name": "@Scheduled",
+    "trans": [
+      "按cron或固定间隔执行方法"
+    ]
+  },
+  {
+    "name": "@EnableAsync",
+    "trans": [
+      "启用异步方法执行功能"
+    ]
+  },
+  {
+    "name": "@Async",
+    "trans": [
+      "让方法在独立线程中异步执行"
+    ]
+  },
+  {
+    "name": "ThreadPoolTaskExecutor",
+    "trans": [
+      "Spring提供的可配置线程池执行器"
+    ]
+  },
+  {
+    "name": "@Retryable",
+    "trans": [
+      "方法抛出异常时自动重试"
+    ]
+  },
+  {
+    "name": "@Recover",
+    "trans": [
+      "重试耗尽后执行的兜底方法"
+    ]
+  },
+  {
+    "name": "MeterRegistry",
+    "trans": [
+      "Micrometer指标注册与管理中心"
+    ]
+  },
+  {
+    "name": "HealthIndicator",
+    "trans": [
+      "自定义Actuator健康检查接口"
+    ]
+  },
+  {
+    "name": "Health.up()",
+    "trans": [
+      "构建状态为UP的健康检查结果"
+    ]
+  },
+  {
+    "name": "@Endpoint",
+    "trans": [
+      "声明自定义的Actuator管理端点"
+    ]
+  },
+  {
+    "name": "@Entity",
+    "trans": [
+      "将类声明为JPA持久化实体"
+    ]
+  },
+  {
+    "name": "@Table(name = \"users\")",
+    "trans": [
+      "指定实体映射的数据库表名"
+    ]
+  },
+  {
+    "name": "@Id",
+    "trans": [
+      "标记实体的主键字段"
+    ]
+  },
+  {
+    "name": "@GeneratedValue",
+    "trans": [
+      "配置主键的自动生成策略"
+    ]
+  },
+  {
+    "name": "GenerationType.IDENTITY",
+    "trans": [
+      "使用数据库自增列生成主键"
+    ]
+  },
+  {
+    "name": "@Column(nullable = false)",
+    "trans": [
+      "配置字段列映射并禁止为空"
+    ]
+  },
+  {
+    "name": "@ManyToOne(fetch = FetchType.LAZY)",
+    "trans": [
+      "多对一关联并启用懒加载"
+    ]
+  },
+  {
+    "name": "@OneToMany(mappedBy = \"user\")",
+    "trans": [
+      "一对多关联，由对方维护外键"
+    ]
+  },
+  {
+    "name": "@JoinColumn(name = \"user_id\")",
+    "trans": [
+      "指定关联关系的外键列"
+    ]
+  },
+  {
+    "name": "@ManyToMany",
+    "trans": [
+      "声明实体间的多对多关联"
+    ]
+  },
+  {
+    "name": "@Enumerated(EnumType.STRING)",
+    "trans": [
+      "以枚举名称字符串形式持久化"
+    ]
+  },
+  {
+    "name": "@Version",
+    "trans": [
+      "声明乐观锁版本号字段"
+    ]
+  },
+  {
+    "name": "@MappedSuperclass",
+    "trans": [
+      "让子实体继承父类的字段映射"
+    ]
+  },
+  {
+    "name": "@EntityGraph",
+    "trans": [
+      "指定查询时一并抓取的关联属性"
+    ]
+  },
+  {
+    "name": "@CreatedDate",
+    "trans": [
+      "审计：自动填充实体创建时间"
+    ]
+  },
+  {
+    "name": "@LastModifiedDate",
+    "trans": [
+      "审计：自动更新最后修改时间"
+    ]
+  },
+  {
+    "name": "@EnableJpaAuditing",
+    "trans": [
+      "启用JPA实体审计功能"
+    ]
+  },
+  {
+    "name": "JpaRepository<User, Long>",
+    "trans": [
+      "提供JPA增删改查与分页的仓储接口"
+    ]
+  },
+  {
+    "name": "CrudRepository",
+    "trans": [
+      "提供基础增删改查的仓储接口"
+    ]
+  },
+  {
+    "name": "findById()",
+    "trans": [
+      "按主键查询，返回Optional"
+    ]
+  },
+  {
+    "name": "saveAll()",
+    "trans": [
+      "批量保存多个实体"
+    ]
+  },
+  {
+    "name": "existsById()",
+    "trans": [
+      "判断指定主键的记录是否存在"
+    ]
+  },
+  {
+    "name": "saveAndFlush()",
+    "trans": [
+      "保存实体并立即刷新到数据库"
+    ]
+  },
+  {
+    "name": "Pageable",
+    "trans": [
+      "封装分页与排序参数的接口"
+    ]
+  },
+  {
+    "name": "PageRequest.of(0, 20)",
+    "trans": [
+      "创建指定页码和大小的分页请求"
+    ]
+  },
+  {
+    "name": "Page<User>",
+    "trans": [
+      "含总条数和总页数的分页结果"
+    ]
+  },
+  {
+    "name": "Slice<User>",
+    "trans": [
+      "仅知是否有下一页的分片结果"
+    ]
+  },
+  {
+    "name": "Sort.by(\"createdAt\")",
+    "trans": [
+      "按指定属性构造排序条件"
+    ]
+  },
+  {
+    "name": "@Query",
+    "trans": [
+      "在仓储方法上自定义查询语句"
+    ]
+  },
+  {
+    "name": "@Modifying",
+    "trans": [
+      "标记执行更新或删除的查询方法"
+    ]
+  },
+  {
+    "name": "@Transactional(readOnly = true)",
+    "trans": [
+      "声明只读事务以优化查询"
+    ]
+  },
+  {
+    "name": "Propagation.REQUIRES_NEW",
+    "trans": [
+      "挂起当前事务并开启新事务"
+    ]
+  },
+  {
+    "name": "Isolation.READ_COMMITTED",
+    "trans": [
+      "读已提交隔离级别，避免脏读"
+    ]
+  },
+  {
+    "name": "@Valid",
+    "trans": [
+      "触发对象及嵌套属性的级联校验"
+    ]
+  },
+  {
+    "name": "@Validated",
+    "trans": [
+      "启用Spring校验并支持分组"
+    ]
+  },
+  {
+    "name": "@NotNull",
+    "trans": [
+      "校验值不能为null"
+    ]
+  },
+  {
+    "name": "@NotBlank",
+    "trans": [
+      "校验字符串非null且含非空白字符"
+    ]
+  },
+  {
+    "name": "@Size(min = 2, max = 50)",
+    "trans": [
+      "校验字符串或集合的长度范围"
+    ]
+  },
+  {
+    "name": "@Email",
+    "trans": [
+      "校验字符串是否为合法邮箱格式"
+    ]
+  },
+  {
+    "name": "@Pattern(regexp = \"^[0-9]+$\")",
+    "trans": [
+      "校验字符串是否匹配正则表达式"
+    ]
+  },
+  {
+    "name": "LocalDate.now()",
+    "trans": [
+      "获取系统时区的当前日期"
+    ]
+  },
+  {
+    "name": "LocalDateTime.now()",
+    "trans": [
+      "获取不带时区的当前日期时间"
+    ]
+  },
+  {
+    "name": "Instant.now()",
+    "trans": [
+      "获取当前UTC时间戳瞬时点"
+    ]
+  },
+  {
+    "name": "ZonedDateTime.now(zoneId)",
+    "trans": [
+      "获取指定时区的当前日期时间"
+    ]
+  },
+  {
+    "name": "OffsetDateTime.now(ZoneOffset.UTC)",
+    "trans": [
+      "获取带UTC偏移量的当前时间"
+    ]
+  },
+  {
+    "name": "ZoneId.of(\"Asia/Shanghai\")",
+    "trans": [
+      "按地区名称获取时区对象"
+    ]
+  },
+  {
+    "name": "Duration.ofSeconds(30)",
+    "trans": [
+      "创建以秒为单位的时间量"
+    ]
+  },
+  {
+    "name": "Period.ofDays(7)",
+    "trans": [
+      "创建以天为单位的日期间隔"
+    ]
+  },
+  {
+    "name": "ChronoUnit.DAYS.between(start, end)",
+    "trans": [
+      "计算两个日期之间相差的天数"
+    ]
+  },
+  {
+    "name": "DateTimeFormatter.ofPattern()",
+    "trans": [
+      "按自定义模式创建日期格式化器"
+    ]
+  },
+  {
+    "name": "DateTimeFormatter.ISO_LOCAL_DATE",
+    "trans": [
+      "ISO标准本地日期格式常量"
+    ]
+  },
+  {
+    "name": "LocalDate.parse(text)",
+    "trans": [
+      "将ISO格式字符串解析为日期"
+    ]
+  },
+  {
+    "name": "plusDays(1)",
+    "trans": [
+      "返回增加指定天数后的新对象"
+    ]
+  },
+  {
+    "name": "truncatedTo(ChronoUnit.SECONDS)",
+    "trans": [
+      "将时间截断到秒级精度"
+    ]
+  },
+  {
+    "name": "Clock.systemUTC()",
+    "trans": [
+      "获取UTC系统时钟，便于注入测试"
+    ]
+  },
+  {
+    "name": "Files.readString(path)",
+    "trans": [
+      "将整个文件内容读取为字符串"
+    ]
+  },
+  {
+    "name": "Files.writeString(path, content)",
+    "trans": [
+      "将字符串直接写入文件"
+    ]
+  },
+  {
+    "name": "Files.lines(path)",
+    "trans": [
+      "按行惰性读取文件为流，需关闭"
+    ]
+  },
+  {
+    "name": "Files.createDirectories(path)",
+    "trans": [
+      "递归创建目录及缺失的父目录"
+    ]
+  },
+  {
+    "name": "Files.exists(path)",
+    "trans": [
+      "判断文件或目录是否存在"
+    ]
+  },
+  {
+    "name": "Files.walk(root)",
+    "trans": [
+      "深度优先遍历目录树返回路径流"
+    ]
+  },
+  {
+    "name": "Files.mismatch(path1, path2)",
+    "trans": [
+      "返回两文件首个不同字节的位置"
+    ]
+  },
+  {
+    "name": "Path.of(\"data\", \"app.log\")",
+    "trans": [
+      "由多段字符串构造文件路径"
+    ]
+  },
+  {
+    "name": "HttpClient.newHttpClient()",
+    "trans": [
+      "创建默认配置的HTTP客户端"
+    ]
+  },
+  {
+    "name": "HttpRequest.newBuilder()",
+    "trans": [
+      "创建HTTP请求构建器"
+    ]
+  },
+  {
+    "name": "HttpResponse.BodyHandlers.ofString()",
+    "trans": [
+      "将响应体按字符串处理"
+    ]
+  },
+  {
+    "name": "client.sendAsync(request, handler)",
+    "trans": [
+      "异步发送 HTTP 请求并返回 CompletableFuture"
+    ]
+  },
+  {
+    "name": "sealed interface Shape permits Circle",
+    "trans": [
+      "密封接口，限定允许的实现类"
+    ]
+  },
+  {
+    "name": "record User(Long id, String name) {}",
+    "trans": [
+      "声明不可变数据载体记录类"
+    ]
+  },
+  {
+    "name": "if (obj instanceof String s)",
+    "trans": [
+      "模式匹配判断类型并绑定变量"
+    ]
+  },
+  {
+    "name": "case Circle c when c.radius() > 0",
+    "trans": [
+      "带守卫条件的模式匹配分支"
+    ]
+  },
+  {
+    "name": "yield result",
+    "trans": [
+      "在switch表达式代码块中返回值"
+    ]
+  },
+  {
+    "name": "var list = List.of()",
+    "trans": [
+      "局部类型推断声明不可变空列表"
+    ]
+  },
+  {
+    "name": "\"Hello %s\".formatted(name)",
+    "trans": [
+      "以当前字符串为模板格式化"
+    ]
+  },
+  {
+    "name": "str.isBlank()",
+    "trans": [
+      "判断字符串是否为空或仅含空白"
+    ]
+  },
+  {
+    "name": "str.strip()",
+    "trans": [
+      "去除首尾空白，支持Unicode"
+    ]
+  },
+  {
+    "name": "Objects.requireNonNullElse(obj, def)",
+    "trans": [
+      "对象为空时返回指定默认值"
+    ]
+  },
+  {
+    "name": "throw new IllegalArgumentException()",
+    "trans": [
+      "抛出方法参数非法异常"
+    ]
+  },
+  {
+    "name": "throw new IllegalStateException()",
+    "trans": [
+      "抛出对象状态不合法异常"
+    ]
+  },
+  {
+    "name": "Executors.newVirtualThreadPerTaskExecutor()",
+    "trans": [
+      "为每个任务创建虚拟线程的执行器"
+    ]
+  },
+  {
+    "name": "CompletableFuture.supplyAsync()",
+    "trans": [
+      "异步执行任务并返回计算结果"
+    ]
+  },
+  {
+    "name": "CompletableFuture.runAsync()",
+    "trans": [
+      "异步执行无返回值的任务"
+    ]
+  },
+  {
+    "name": "thenApply()",
+    "trans": [
+      "对上一步结果做同步转换"
+    ]
+  },
+  {
+    "name": "thenCompose()",
+    "trans": [
+      "串联依赖前一结果的异步任务"
+    ]
+  },
+  {
+    "name": "thenCombine()",
+    "trans": [
+      "合并两个异步任务的结果"
+    ]
+  },
+  {
+    "name": "thenAccept()",
+    "trans": [
+      "消费上一步结果且无返回值"
+    ]
+  },
+  {
+    "name": "CompletableFuture.allOf()",
+    "trans": [
+      "等待所有异步任务全部完成"
+    ]
+  },
+  {
+    "name": "CompletableFuture.anyOf()",
+    "trans": [
+      "任一异步任务完成即返回"
+    ]
+  },
+  {
+    "name": "exceptionally()",
+    "trans": [
+      "异常时提供兜底返回值"
+    ]
+  },
+  {
+    "name": "whenComplete()",
+    "trans": [
+      "完成时回调且不改变结果"
+    ]
+  },
+  {
+    "name": "orTimeout()",
+    "trans": [
+      "超时未完成则以异常结束"
+    ]
+  },
+  {
+    "name": "completeOnTimeout()",
+    "trans": [
+      "超时后用默认值完成任务"
+    ]
+  },
+  {
+    "name": "join()",
+    "trans": [
+      "阻塞等待结果或线程结束"
+    ]
+  },
+  {
+    "name": "ExecutorService",
+    "trans": [
+      "管理任务提交与生命周期的线程池接口"
+    ]
+  },
+  {
+    "name": "CompletableFuture.completedFuture()",
+    "trans": [
+      "创建已完成状态的异步结果对象"
+    ]
+  },
+  {
+    "name": "Executors.newFixedThreadPool(8)",
+    "trans": [
+      "创建固定线程数的线程池"
+    ]
+  },
+  {
+    "name": "ThreadPoolExecutor",
+    "trans": [
+      "可精细配置参数的线程池实现"
+    ]
+  },
+  {
+    "name": "ScheduledExecutorService",
+    "trans": [
+      "支持延迟和周期调度的线程池"
+    ]
+  },
+  {
+    "name": "scheduleAtFixedRate()",
+    "trans": [
+      "按固定频率周期执行任务"
+    ]
+  },
+  {
+    "name": "invokeAll()",
+    "trans": [
+      "批量提交任务并等待全部完成"
+    ]
+  },
+  {
+    "name": "awaitTermination()",
+    "trans": [
+      "限时等待线程池任务结束"
+    ]
+  },
+  {
+    "name": "Thread.ofVirtual()",
+    "trans": [
+      "获取虚拟线程构建器"
+    ]
+  },
+  {
+    "name": "Thread.startVirtualThread()",
+    "trans": [
+      "创建并立即启动虚拟线程"
+    ]
+  },
+  {
+    "name": "Thread.currentThread().interrupt()",
+    "trans": [
+      "恢复当前线程的中断标记"
+    ]
+  },
+  {
+    "name": "ConcurrentHashMap",
+    "trans": [
+      "高并发线程安全的哈希表"
+    ]
+  },
+  {
+    "name": "CopyOnWriteArrayList",
+    "trans": [
+      "写时复制列表，适合读多写少"
+    ]
+  },
+  {
+    "name": "BlockingQueue",
+    "trans": [
+      "支持阻塞存取的线程安全队列"
+    ]
+  },
+  {
+    "name": "LinkedBlockingQueue",
+    "trans": [
+      "基于链表的可选有界阻塞队列"
+    ]
+  },
+  {
+    "name": "ReentrantLock",
+    "trans": [
+      "可重入、可中断的显式互斥锁"
+    ]
+  },
+  {
+    "name": "tryLock()",
+    "trans": [
+      "尝试获取锁，失败时返回假"
+    ]
+  },
+  {
+    "name": "ReentrantReadWriteLock",
+    "trans": [
+      "读共享写独占的可重入锁"
+    ]
+  },
+  {
+    "name": "StampedLock",
+    "trans": [
+      "支持乐观读的高性能读写锁"
+    ]
+  },
+  {
+    "name": "Semaphore",
+    "trans": [
+      "用许可证限制并发访问数量"
+    ]
+  },
+  {
+    "name": "CountDownLatch",
+    "trans": [
+      "一次性倒计数同步门闩"
+    ]
+  },
+  {
+    "name": "CyclicBarrier",
+    "trans": [
+      "可复用的多线程汇合屏障"
+    ]
+  },
+  {
+    "name": "AtomicInteger",
+    "trans": [
+      "无锁原子更新的整型变量"
+    ]
+  },
+  {
+    "name": "AtomicReference",
+    "trans": [
+      "原子更新对象引用的容器"
+    ]
+  },
+  {
+    "name": "LongAdder",
+    "trans": [
+      "高竞争下高效的累加计数器"
+    ]
+  },
+  {
+    "name": "ThreadLocal.withInitial()",
+    "trans": [
+      "创建带初始值的线程局部变量"
+    ]
+  },
+  {
+    "name": "stream()",
+    "trans": [
+      "从集合创建顺序流"
+    ]
+  },
+  {
+    "name": "parallelStream()",
+    "trans": [
+      "从集合创建可能并行的流"
+    ]
+  },
+  {
+    "name": "filter()",
+    "trans": [
+      "按断言条件过滤流元素"
+    ]
+  },
+  {
+    "name": "map()",
+    "trans": [
+      "将每个元素映射转换为新值"
+    ]
+  },
+  {
+    "name": "flatMap()",
+    "trans": [
+      "将元素映射为流并扁平合并"
+    ]
+  },
+  {
+    "name": "mapMulti()",
+    "trans": [
+      "Java 16 一对多推送式映射"
+    ]
+  },
+  {
+    "name": "distinct()",
+    "trans": [
+      "依据 equals 去除重复元素"
+    ]
+  },
+  {
+    "name": "sorted()",
+    "trans": [
+      "按自然顺序或比较器排序"
+    ]
+  },
+  {
+    "name": "limit()",
+    "trans": [
+      "截取流中前 N 个元素"
+    ]
+  },
+  {
+    "name": "skip()",
+    "trans": [
+      "跳过流中前 N 个元素"
+    ]
+  },
+  {
+    "name": "takeWhile()",
+    "trans": [
+      "持续取元素直到条件不满足"
+    ]
+  },
+  {
+    "name": "dropWhile()",
+    "trans": [
+      "丢弃开头满足条件的元素"
+    ]
+  },
+  {
+    "name": "collect()",
+    "trans": [
+      "用收集器将流汇总为结果"
+    ]
+  },
+  {
+    "name": "toList()",
+    "trans": [
+      "Java 16 收集为不可修改列表"
+    ]
+  },
+  {
+    "name": "reduce()",
+    "trans": [
+      "将元素累积归约为单个值"
+    ]
+  },
+  {
+    "name": "anyMatch()",
+    "trans": [
+      "判断是否有任一元素匹配"
+    ]
+  },
+  {
+    "name": "allMatch()",
+    "trans": [
+      "判断是否所有元素都匹配"
+    ]
+  },
+  {
+    "name": "noneMatch()",
+    "trans": [
+      "判断是否没有元素匹配"
+    ]
+  },
+  {
+    "name": "findFirst()",
+    "trans": [
+      "返回首个元素的 Optional"
+    ]
+  },
+  {
+    "name": "findAny()",
+    "trans": [
+      "返回任意元素的 Optional"
+    ]
+  },
+  {
+    "name": "mapToInt()",
+    "trans": [
+      "转换为 IntStream 原始类型流"
+    ]
+  },
+  {
+    "name": "boxed()",
+    "trans": [
+      "将原始类型流装箱为对象流"
+    ]
+  },
+  {
+    "name": "IntStream.range()",
+    "trans": [
+      "生成左闭右开的整数序列"
+    ]
+  },
+  {
+    "name": "IntStream.rangeClosed()",
+    "trans": [
+      "生成两端都包含的整数序列"
+    ]
+  },
+  {
+    "name": "Stream.of()",
+    "trans": [
+      "由给定的若干值创建流"
+    ]
+  },
+  {
+    "name": "Stream.concat()",
+    "trans": [
+      "按顺序连接两个流"
+    ]
+  },
+  {
+    "name": "Stream.iterate()",
+    "trans": [
+      "由种子值迭代生成序列流"
+    ]
+  },
+  {
+    "name": "Comparator.comparing()",
+    "trans": [
+      "按提取的键构造比较器"
+    ]
+  },
+  {
+    "name": "Predicate<T>",
+    "trans": [
+      "接收参数返回布尔值的接口"
+    ]
+  },
+  {
+    "name": "Function<T, R>",
+    "trans": [
+      "接收 T 返回 R 的函数接口"
+    ]
+  },
+  {
+    "name": "Consumer<T>",
+    "trans": [
+      "接收参数无返回值的消费接口"
+    ]
+  },
+  {
+    "name": "Supplier<T>",
+    "trans": [
+      "无参数返回结果的供给接口"
+    ]
+  },
+  {
+    "name": "BiFunction<T, U, R>",
+    "trans": [
+      "接收两个参数并返回结果"
+    ]
+  },
+  {
+    "name": "@RestController",
+    "trans": [
+      "声明REST控制器，返回值写入响应体"
+    ]
+  },
+  {
+    "name": "@RequestMapping",
+    "trans": [
+      "映射请求路径与方法到类或处理器"
+    ]
+  },
+  {
+    "name": "@GetMapping",
+    "trans": [
+      "映射HTTP GET请求到处理方法"
+    ]
+  },
+  {
+    "name": "@PostMapping",
+    "trans": [
+      "映射HTTP POST请求到处理方法"
+    ]
+  },
+  {
+    "name": "@PutMapping",
+    "trans": [
+      "映射HTTP PUT请求，整体更新资源"
+    ]
+  },
+  {
+    "name": "@PatchMapping",
+    "trans": [
+      "映射HTTP PATCH请求，局部更新资源"
+    ]
+  },
+  {
+    "name": "@DeleteMapping",
+    "trans": [
+      "映射HTTP DELETE请求，删除资源"
+    ]
+  },
+  {
+    "name": "@PathVariable",
+    "trans": [
+      "绑定URI路径模板变量到方法参数"
+    ]
+  },
+  {
+    "name": "@RequestParam",
+    "trans": [
+      "绑定查询参数或表单字段"
+    ]
+  },
+  {
+    "name": "@RequestBody",
+    "trans": [
+      "将请求体反序列化为Java对象"
+    ]
+  },
+  {
+    "name": "@RequestHeader",
+    "trans": [
+      "绑定HTTP请求头到方法参数"
+    ]
+  },
+  {
+    "name": "@CookieValue",
+    "trans": [
+      "绑定Cookie值到方法参数"
+    ]
+  },
+  {
+    "name": "@ModelAttribute",
+    "trans": [
+      "将请求参数绑定为模型对象"
+    ]
+  },
+  {
+    "name": "@RequestPart",
+    "trans": [
+      "绑定multipart请求中的某个部分"
+    ]
+  },
+  {
+    "name": "@ResponseBody",
+    "trans": [
+      "将返回值直接序列化到响应体"
+    ]
+  },
+  {
+    "name": "@ResponseStatus",
+    "trans": [
+      "指定处理方法或异常的响应状态码"
+    ]
+  },
+  {
+    "name": "ResponseEntity.ok()",
+    "trans": [
+      "构建200 OK响应"
+    ]
+  },
+  {
+    "name": "ResponseEntity.created(uri)",
+    "trans": [
+      "构建201响应并设置Location头"
+    ]
+  },
+  {
+    "name": "ResponseEntity.noContent()",
+    "trans": [
+      "构建204无内容响应"
+    ]
+  },
+  {
+    "name": "ResponseEntity.notFound()",
+    "trans": [
+      "构建404未找到响应"
+    ]
+  },
+  {
+    "name": "ResponseEntity.badRequest()",
+    "trans": [
+      "构建400错误请求响应"
+    ]
+  },
+  {
+    "name": "ResponseEntity.status(code)",
+    "trans": [
+      "以指定状态码构建响应"
+    ]
+  },
+  {
+    "name": "@RestControllerAdvice",
+    "trans": [
+      "全局REST异常处理与增强组件"
+    ]
+  },
+  {
+    "name": "@ExceptionHandler",
+    "trans": [
+      "声明处理指定异常类型的方法"
+    ]
+  },
+  {
+    "name": "ProblemDetail.forStatus(status)",
+    "trans": [
+      "按状态码创建RFC 7807错误详情"
+    ]
+  },
+  {
+    "name": "ResponseStatusException",
+    "trans": [
+      "携带HTTP状态码的可抛出异常"
+    ]
+  },
+  {
+    "name": "ResponseEntityExceptionHandler",
+    "trans": [
+      "处理Spring MVC内置异常的基类"
+    ]
+  },
+  {
+    "name": "MethodArgumentNotValidException",
+    "trans": [
+      "请求体参数校验失败时抛出的异常"
+    ]
+  },
+  {
+    "name": "RestClient.create()",
+    "trans": [
+      "创建同步流式HTTP客户端"
+    ]
+  },
+  {
+    "name": "WebClient.builder()",
+    "trans": [
+      "构建响应式非阻塞HTTP客户端"
+    ]
+  },
+  {
+    "name": "@CrossOrigin",
+    "trans": [
+      "为控制器或方法开启跨域访问"
+    ]
+  },
+  {
+    "name": "HandlerInterceptor",
+    "trans": [
+      "拦截处理器执行前后的接口"
+    ]
+  },
+  {
+    "name": "WebMvcConfigurer",
+    "trans": [
+      "自定义MVC配置的回调接口"
+    ]
+  },
+  {
+    "name": "addInterceptors(registry)",
+    "trans": [
+      "向MVC注册拦截器的配置方法"
+    ]
+  },
+  {
+    "name": "ServletUriComponentsBuilder",
+    "trans": [
+      "基于当前请求构建URI"
+    ]
+  },
+  {
+    "name": "SseEmitter",
+    "trans": [
+      "向客户端推送服务器发送事件"
+    ]
+  }
+]

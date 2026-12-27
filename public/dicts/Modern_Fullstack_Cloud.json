@@ -300,7 +300,7 @@
   {
     "name": "state",
     "trans": [
-      "状态"
+      "状态（前端与组件状态）"
     ],
     "usphone": "steɪt",
     "ukphone": "steɪt"
@@ -365,7 +365,7 @@
   {
     "name": "lifecycle",
     "trans": [
-      "生命周期"
+      "生命周期（组件与软件）"
     ],
     "usphone": "ˈlaɪfˌsaɪkl",
     "ukphone": "ˈlaɪfˌsaɪkl"
@@ -2354,7 +2354,7 @@
   {
     "name": "container",
     "trans": [
-      "容器"
+      "容器（应用隔离运行环境）"
     ],
     "usphone": "kənˈteɪnər",
     "ukphone": "kənˈteɪnə"
@@ -3561,7 +3561,7 @@
   {
     "name": "throughput",
     "trans": [
-      "吞吐量"
+      "吞吐量（系统处理速率）"
     ],
     "usphone": "ˈθruːpʊt",
     "ukphone": "ˈθruːpʊt"
@@ -3775,8 +3775,7 @@
   {
     "name": "quota",
     "trans": [
-      "配额",
-      "限额"
+      "配额; 限额（系统资源上限）"
     ],
     "usphone": "ˈkwoʊtə",
     "ukphone": "ˈkwəʊtə"
@@ -3936,7 +3935,7 @@
   {
     "name": "assertion",
     "trans": [
-      "断言"
+      "断言（测试结果校验）"
     ],
     "usphone": "əˈsɜːrʃn",
     "ukphone": "əˈsɜːʃn"

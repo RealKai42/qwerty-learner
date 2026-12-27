@@ -301,18 +301,26 @@ const japanese006: RenamedNotation[] = [
 const japanese007: RenamedNotation[] = [
   ['takadaka', '高(こう)々', 'takadaka', '高々(たかだか)'],
   ['kawarukawaru', '代(か)わる代(か)わる', 'kawarugawaru', '代(か)わる代(が)わる'],
+  ['wataridori', '渡(わたりど)り鳥()', 'wataridori', '渡(わた)り鳥(どり)'],
 ]
 
 const japanese008: RenamedNotation[] = [
   ['nobenobe', '延(のべ)々', "en'en", '延々(えんえん)'],
   ['morohiza', '両膝(もろひざ)', 'ryouhiza', '両膝(りょうひざ)'],
   ['busshitsu', '物資(ぶっしつ)', 'busshitsu', '物質(ぶっしつ)'],
+  ['yukiki', '行(ゆき)き来()', 'yukiki', '行(ゆ)き来(き)'],
+  ['nurigusuri', '塗(ぬりぐす)り薬()', 'nurigusuri', '塗(ぬ)り薬(ぐすり)'],
+  ['kaiireru', '買(かい)い入()れる', 'kaiireru', '買(か)い入(い)れる'],
 ]
 
 const japanese009: RenamedNotation[] = [
   ['sensengetsu', '先々(さきざき)月(つき)', 'sensengetsu', '先々月(せんせんげつ)'],
   ['sensenshuu', '先々(さきざき)週(しゅう)', 'sensenshuu', '先々週(せんせんしゅう)'],
   ['betsubetsu', '別(べつ)々', 'betsubetsu', '別々(べつべつ)'],
+  ['nidoto', 'ニ度(ど)と', 'nidoto', '二度(ど)と'],
+  ['wataridori', '渡(わたりど)り鳥()', 'wataridori', '渡(わた)り鳥(どり)'],
+  ['ikisaki/yukisaki', '行(いきさき/ゆきさ)き先()', 'ikisaki/yukisaki', '行(い/ゆ)き先(さき)'],
+  ['tsutsumigami', '包(つつみが)み紙()', 'tsutsumigami', '包(つつ)み紙(がみ)'],
 ]
 
 /**

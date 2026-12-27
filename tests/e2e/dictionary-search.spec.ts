@@ -74,9 +74,9 @@ const searches: [query: string, first: string, total?: number][] = [
   ['高一', '人教版 新教材 必修 1', 22],
   ['选必1', '人教版 新教材 选必 1', 6],
   ['学位英语', '成人学士学位英语', 3],
-  ['日语 N2', '日语单词 N2', 3],
+  ['日语 N2', '日语单词 N2', 4],
   ['Ｃ＃', 'C# 关键字', 3],
-  ['java', 'Java String'],
+  ['java', '现代 Java 8–21 与 Spring Boot 3 核心 API'],
 ]
 
 test('finds dictionaries of every language by their common names', async ({ page }) => {

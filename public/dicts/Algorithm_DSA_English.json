@@ -1,0 +1,2541 @@
+[
+  {
+    "name": "hash table",
+    "trans": [
+      "哈希表"
+    ],
+    "usphone": "ˈhæʃ ˌteɪbəl",
+    "ukphone": "ˈhæʃ ˌteɪbəl"
+  },
+  {
+    "name": "hash function",
+    "trans": [
+      "哈希函数"
+    ],
+    "usphone": "ˈhæʃ ˌfʌŋkʃən",
+    "ukphone": "ˈhæʃ ˌfʌŋkʃən"
+  },
+  {
+    "name": "hash collision",
+    "trans": [
+      "哈希冲突"
+    ],
+    "usphone": "ˈhæʃ kəˌlɪʒən",
+    "ukphone": "ˈhæʃ kəˌlɪʒən"
+  },
+  {
+    "name": "open addressing",
+    "trans": [
+      "开放寻址法"
+    ],
+    "usphone": "ˌoʊpən əˈdresɪŋ",
+    "ukphone": "ˌəʊpən əˈdresɪŋ"
+  },
+  {
+    "name": "separate chaining",
+    "trans": [
+      "链地址法"
+    ],
+    "usphone": "ˌsepərət ˈtʃeɪnɪŋ",
+    "ukphone": "ˌseprət ˈtʃeɪnɪŋ"
+  },
+  {
+    "name": "linear probing",
+    "trans": [
+      "线性探测"
+    ],
+    "usphone": "ˌlɪniər ˈproʊbɪŋ",
+    "ukphone": "ˌlɪniə ˈprəʊbɪŋ"
+  },
+  {
+    "name": "quadratic probing",
+    "trans": [
+      "二次探测"
+    ],
+    "usphone": "kwɑːˌdrætɪk ˈproʊbɪŋ",
+    "ukphone": "kwɒˌdrætɪk ˈprəʊbɪŋ"
+  },
+  {
+    "name": "double hashing",
+    "trans": [
+      "双重哈希"
+    ],
+    "usphone": "ˌdʌbəl ˈhæʃɪŋ",
+    "ukphone": "ˌdʌbəl ˈhæʃɪŋ"
+  },
+  {
+    "name": "load factor",
+    "trans": [
+      "装载因子"
+    ],
+    "usphone": "ˈloʊd ˌfæktər",
+    "ukphone": "ˈləʊd ˌfæktə"
+  },
+  {
+    "name": "rehashing",
+    "trans": [
+      "再哈希"
+    ],
+    "usphone": "ˌriːˈhæʃɪŋ",
+    "ukphone": "ˌriːˈhæʃɪŋ"
+  },
+  {
+    "name": "bucket array",
+    "trans": [
+      "桶数组"
+    ],
+    "usphone": "ˈbʌkɪt əˌreɪ",
+    "ukphone": "ˈbʌkɪt əˌreɪ"
+  },
+  {
+    "name": "hash set",
+    "trans": [
+      "哈希集合"
+    ],
+    "usphone": "ˈhæʃ ˌset",
+    "ukphone": "ˈhæʃ ˌset"
+  },
+  {
+    "name": "frequency map",
+    "trans": [
+      "频次映射表"
+    ],
+    "usphone": "ˈfriːkwənsi ˌmæp",
+    "ukphone": "ˈfriːkwənsi ˌmæp"
+  },
+  {
+    "name": "key-value pair",
+    "trans": [
+      "键值对"
+    ],
+    "usphone": "ˌkiː ˈvæljuː ˌper",
+    "ukphone": "ˌkiː ˈvæljuː ˌpeə"
+  },
+  {
+    "name": "bloom filter",
+    "trans": [
+      "布隆过滤器"
+    ],
+    "usphone": "ˈbluːm ˌfɪltər",
+    "ukphone": "ˈbluːm ˌfɪltə"
+  },
+  {
+    "name": "rolling hash",
+    "trans": [
+      "滚动哈希"
+    ],
+    "usphone": "ˌroʊlɪŋ ˈhæʃ",
+    "ukphone": "ˌrəʊlɪŋ ˈhæʃ"
+  },
+  {
+    "name": "trie",
+    "trans": [
+      "字典树"
+    ],
+    "usphone": "ˈtraɪ",
+    "ukphone": "ˈtraɪ"
+  },
+  {
+    "name": "suffix array",
+    "trans": [
+      "后缀数组"
+    ],
+    "usphone": "ˈsʌfɪks əˌreɪ",
+    "ukphone": "ˈsʌfɪks əˌreɪ"
+  },
+  {
+    "name": "suffix tree",
+    "trans": [
+      "后缀树"
+    ],
+    "usphone": "ˈsʌfɪks ˌtriː",
+    "ukphone": "ˈsʌfɪks ˌtriː"
+  },
+  {
+    "name": "palindrome",
+    "trans": [
+      "回文串"
+    ],
+    "usphone": "ˈpælɪndroʊm",
+    "ukphone": "ˈpælɪndrəʊm"
+  },
+  {
+    "name": "anagram",
+    "trans": [
+      "字母异位词"
+    ],
+    "usphone": "ˈænəɡræm",
+    "ukphone": "ˈænəɡræm"
+  },
+  {
+    "name": "substring",
+    "trans": [
+      "子串"
+    ],
+    "usphone": "ˈsʌbstrɪŋ",
+    "ukphone": "ˈsʌbstrɪŋ"
+  },
+  {
+    "name": "subsequence",
+    "trans": [
+      "子序列"
+    ],
+    "usphone": "ˈsʌbsɪkwəns",
+    "ukphone": "ˈsʌbsɪkwəns"
+  },
+  {
+    "name": "string matching",
+    "trans": [
+      "字符串匹配"
+    ],
+    "usphone": "ˈstrɪŋ ˌmætʃɪŋ",
+    "ukphone": "ˈstrɪŋ ˌmætʃɪŋ"
+  },
+  {
+    "name": "pattern string",
+    "trans": [
+      "模式串"
+    ],
+    "usphone": "ˈpætərn ˌstrɪŋ",
+    "ukphone": "ˈpætən ˌstrɪŋ"
+  },
+  {
+    "name": "KMP algorithm",
+    "trans": [
+      "克努斯-莫里斯-普拉特算法"
+    ],
+    "usphone": "ˌkeɪ em ˈpiː ˌælɡərɪðəm",
+    "ukphone": "ˌkeɪ em ˈpiː ˌælɡərɪðəm"
+  },
+  {
+    "name": "failure function",
+    "trans": [
+      "失配函数"
+    ],
+    "usphone": "ˈfeɪljər ˌfʌŋkʃən",
+    "ukphone": "ˈfeɪljə ˌfʌŋkʃən"
+  },
+  {
+    "name": "Z-algorithm",
+    "trans": [
+      "扩展匹配算法"
+    ],
+    "usphone": "ˈziː ˌælɡərɪðəm",
+    "ukphone": "ˈzed ˌælɡərɪðəm"
+  },
+  {
+    "name": "Manacher's algorithm",
+    "trans": [
+      "马拉车算法"
+    ],
+    "usphone": "ˈmænəkərz ˌælɡərɪðəm",
+    "ukphone": "ˈmænəkəz ˌælɡərɪðəm"
+  },
+  {
+    "name": "Aho-Corasick automaton",
+    "trans": [
+      "多模式匹配自动机"
+    ],
+    "usphone": "ˌɑːhoʊ ˈkɔːrəsɪk ɔːˈtɑːmətɑːn",
+    "ukphone": "ˌɑːhəʊ ˈkɒrəsɪk ɔːˈtɒmətən"
+  },
+  {
+    "name": "wildcard matching",
+    "trans": [
+      "通配符匹配"
+    ],
+    "usphone": "ˈwaɪldkɑːrd ˌmætʃɪŋ",
+    "ukphone": "ˈwaɪldkɑːd ˌmætʃɪŋ"
+  },
+  {
+    "name": "regular expression",
+    "trans": [
+      "正则表达式"
+    ],
+    "usphone": "ˌreɡjələr ɪkˈspreʃən",
+    "ukphone": "ˌreɡjələr ɪkˈspreʃən"
+  },
+  {
+    "name": "edit distance",
+    "trans": [
+      "编辑距离"
+    ],
+    "usphone": "ˈedɪt ˌdɪstəns",
+    "ukphone": "ˈedɪt ˌdɪstəns"
+  },
+  {
+    "name": "sliding window",
+    "trans": [
+      "滑动窗口"
+    ],
+    "usphone": "ˌslaɪdɪŋ ˈwɪndoʊ",
+    "ukphone": "ˌslaɪdɪŋ ˈwɪndəʊ"
+  },
+  {
+    "name": "longest common prefix",
+    "trans": [
+      "最长公共前缀"
+    ],
+    "usphone": "ˌlɔːŋɡɪst ˌkɑːmən ˈpriːfɪks",
+    "ukphone": "ˌlɒŋɡɪst ˌkɒmən ˈpriːfɪks"
+  },
+  {
+    "name": "character set",
+    "trans": [
+      "字符集"
+    ],
+    "usphone": "ˈkærəktər ˌset",
+    "ukphone": "ˈkærəktə ˌset"
+  },
+  {
+    "name": "lexicographical order",
+    "trans": [
+      "字典序"
+    ],
+    "usphone": "ˌleksɪkəˈɡræfɪkəl ˈɔːrdər",
+    "ukphone": "ˌleksɪkəˈɡræfɪkəl ˈɔːdə"
+  },
+  {
+    "name": "canonical form",
+    "trans": [
+      "规范形式"
+    ],
+    "usphone": "kəˌnɑːnɪkəl ˈfɔːrm",
+    "ukphone": "kəˌnɒnɪkəl ˈfɔːm"
+  },
+  {
+    "name": "delimiter",
+    "trans": [
+      "分隔符"
+    ],
+    "usphone": "dɪˈlɪmɪtər",
+    "ukphone": "dɪˈlɪmɪtə"
+  },
+  {
+    "name": "bitmask",
+    "trans": [
+      "位掩码"
+    ],
+    "usphone": "ˈbɪtmæsk",
+    "ukphone": "ˈbɪtmɑːsk"
+  },
+  {
+    "name": "bitwise XOR",
+    "trans": [
+      "按位异或"
+    ],
+    "usphone": "ˈbɪtwaɪz ˌeks ˈɔːr",
+    "ukphone": "ˈbɪtwaɪz ˌeks ˈɔː"
+  },
+  {
+    "name": "bitwise AND",
+    "trans": [
+      "按位与"
+    ],
+    "usphone": "ˈbɪtwaɪz ænd",
+    "ukphone": "ˈbɪtwaɪz ænd"
+  },
+  {
+    "name": "bitwise OR",
+    "trans": [
+      "按位或"
+    ],
+    "usphone": "ˈbɪtwaɪz ɔːr",
+    "ukphone": "ˈbɪtwaɪz ɔː"
+  },
+  {
+    "name": "left shift",
+    "trans": [
+      "左移"
+    ],
+    "usphone": "left ʃɪft",
+    "ukphone": "left ʃɪft"
+  },
+  {
+    "name": "right shift",
+    "trans": [
+      "右移"
+    ],
+    "usphone": "raɪt ʃɪft",
+    "ukphone": "raɪt ʃɪft"
+  },
+  {
+    "name": "two's complement",
+    "trans": [
+      "二进制补码"
+    ],
+    "usphone": "ˌtuːz ˈkɑːmpləmənt",
+    "ukphone": "ˌtuːz ˈkɒmplɪmənt"
+  },
+  {
+    "name": "set bit",
+    "trans": [
+      "置为1的位"
+    ],
+    "usphone": "set bɪt",
+    "ukphone": "set bɪt"
+  },
+  {
+    "name": "least significant bit",
+    "trans": [
+      "最低有效位"
+    ],
+    "usphone": "liːst sɪɡˈnɪfɪkənt bɪt",
+    "ukphone": "liːst sɪɡˈnɪfɪkənt bɪt"
+  },
+  {
+    "name": "most significant bit",
+    "trans": [
+      "最高有效位"
+    ],
+    "usphone": "moʊst sɪɡˈnɪfɪkənt bɪt",
+    "ukphone": "məʊst sɪɡˈnɪfɪkənt bɪt"
+  },
+  {
+    "name": "parity",
+    "trans": [
+      "奇偶性"
+    ],
+    "usphone": "ˈpærəti",
+    "ukphone": "ˈpærəti"
+  },
+  {
+    "name": "prime factorization",
+    "trans": [
+      "质因数分解"
+    ],
+    "usphone": "praɪm ˌfæktərəˈzeɪʃən",
+    "ukphone": "praɪm ˌfæktəraɪˈzeɪʃən"
+  },
+  {
+    "name": "sieve of Eratosthenes",
+    "trans": [
+      "埃拉托色尼筛法",
+      "埃氏筛"
+    ],
+    "usphone": "sɪv əv ˌerəˈtɑːsθəniːz",
+    "ukphone": "sɪv əv ˌerəˈtɒsθəniːz"
+  },
+  {
+    "name": "greatest common divisor",
+    "trans": [
+      "最大公约数"
+    ],
+    "usphone": "ˈɡreɪtəst ˈkɑːmən dɪˈvaɪzər",
+    "ukphone": "ˈɡreɪtɪst ˈkɒmən dɪˈvaɪzə"
+  },
+  {
+    "name": "least common multiple",
+    "trans": [
+      "最小公倍数"
+    ],
+    "usphone": "liːst ˈkɑːmən ˈmʌltəpəl",
+    "ukphone": "liːst ˈkɒmən ˈmʌltɪpəl"
+  },
+  {
+    "name": "Euclidean algorithm",
+    "trans": [
+      "欧几里得算法",
+      "辗转相除法"
+    ],
+    "usphone": "juːˈklɪdiən ˈælɡərɪðəm",
+    "ukphone": "juːˈklɪdiən ˈælɡərɪðəm"
+  },
+  {
+    "name": "modular arithmetic",
+    "trans": [
+      "模运算"
+    ],
+    "usphone": "ˈmɑːdʒələr əˈrɪθmətɪk",
+    "ukphone": "ˈmɒdjʊlə əˈrɪθmətɪk"
+  },
+  {
+    "name": "modular inverse",
+    "trans": [
+      "模逆元"
+    ],
+    "usphone": "ˈmɑːdʒələr ˈɪnvɜːrs",
+    "ukphone": "ˈmɒdjʊlə ˈɪnvɜːs"
+  },
+  {
+    "name": "modular exponentiation",
+    "trans": [
+      "模幂运算",
+      "快速幂取模"
+    ],
+    "usphone": "ˈmɑːdʒələr ˌekspoʊˌnenʃiˈeɪʃən",
+    "ukphone": "ˈmɒdjʊlə ˌekspəʊˌnenʃiˈeɪʃən"
+  },
+  {
+    "name": "binary exponentiation",
+    "trans": [
+      "二进制快速幂"
+    ],
+    "usphone": "ˈbaɪneri ˌekspoʊˌnenʃiˈeɪʃən",
+    "ukphone": "ˈbaɪnəri ˌekspəʊˌnenʃiˈeɪʃən"
+  },
+  {
+    "name": "coprime",
+    "trans": [
+      "互质的"
+    ],
+    "usphone": "ˌkoʊˈpraɪm",
+    "ukphone": "ˌkəʊˈpraɪm"
+  },
+  {
+    "name": "integer overflow",
+    "trans": [
+      "整数溢出"
+    ],
+    "usphone": "ˈɪntɪdʒər ˈoʊvərfloʊ",
+    "ukphone": "ˈɪntɪdʒə ˈəʊvəfləʊ"
+  },
+  {
+    "name": "combinatorics",
+    "trans": [
+      "组合数学"
+    ],
+    "usphone": "ˌkɑːmbənəˈtɔːrɪks",
+    "ukphone": "ˌkɒmbɪnəˈtɒrɪks"
+  },
+  {
+    "name": "permutation",
+    "trans": [
+      "排列"
+    ],
+    "usphone": "ˌpɜːrmjuˈteɪʃən",
+    "ukphone": "ˌpɜːmjuˈteɪʃən"
+  },
+  {
+    "name": "binomial coefficient",
+    "trans": [
+      "二项式系数"
+    ],
+    "usphone": "baɪˈnoʊmiəl ˌkoʊɪˈfɪʃənt",
+    "ukphone": "baɪˈnəʊmiəl ˌkəʊɪˈfɪʃənt"
+  },
+  {
+    "name": "Catalan number",
+    "trans": [
+      "卡特兰数"
+    ],
+    "usphone": "ˈkætəlæn ˈnʌmbər",
+    "ukphone": "ˈkætəlæn ˈnʌmbə"
+  },
+  {
+    "name": "pigeonhole principle",
+    "trans": [
+      "鸽巢原理",
+      "抽屉原理"
+    ],
+    "usphone": "ˈpɪdʒənhoʊl ˈprɪnsəpəl",
+    "ukphone": "ˈpɪdʒɪnhəʊl ˈprɪnsəpəl"
+  },
+  {
+    "name": "inclusion-exclusion principle",
+    "trans": [
+      "容斥原理"
+    ],
+    "usphone": "ɪnˈkluːʒən ɪkˈskluːʒən ˈprɪnsəpəl",
+    "ukphone": "ɪnˈkluːʒən ɪkˈskluːʒən ˈprɪnsəpəl"
+  },
+  {
+    "name": "expected value",
+    "trans": [
+      "期望值"
+    ],
+    "usphone": "ɪkˈspektəd ˈvæljuː",
+    "ukphone": "ɪkˈspektɪd ˈvæljuː"
+  },
+  {
+    "name": "computational geometry",
+    "trans": [
+      "计算几何"
+    ],
+    "usphone": "ˌkɑːmpjuˈteɪʃənəl dʒiˈɑːmətri",
+    "ukphone": "ˌkɒmpjuˈteɪʃənəl dʒiˈɒmətri"
+  },
+  {
+    "name": "convex hull",
+    "trans": [
+      "凸包"
+    ],
+    "usphone": "ˈkɑːnveks hʌl",
+    "ukphone": "ˈkɒnveks hʌl"
+  },
+  {
+    "name": "sweep line",
+    "trans": [
+      "扫描线"
+    ],
+    "usphone": "swiːp laɪn",
+    "ukphone": "swiːp laɪn"
+  },
+  {
+    "name": "cross product",
+    "trans": [
+      "叉积"
+    ],
+    "usphone": "krɔːs ˈprɑːdʌkt",
+    "ukphone": "krɒs ˈprɒdʌkt"
+  },
+  {
+    "name": "Manhattan distance",
+    "trans": [
+      "曼哈顿距离"
+    ],
+    "usphone": "mænˈhætən ˈdɪstəns",
+    "ukphone": "mænˈhætən ˈdɪstəns"
+  },
+  {
+    "name": "Euclidean distance",
+    "trans": [
+      "欧几里得距离",
+      "欧氏距离"
+    ],
+    "usphone": "juːˈklɪdiən ˈdɪstəns",
+    "ukphone": "juːˈklɪdiən ˈdɪstəns"
+  },
+  {
+    "name": "collinear points",
+    "trans": [
+      "共线点"
+    ],
+    "usphone": "koʊˈlɪniər pɔɪnts",
+    "ukphone": "kəʊˈlɪniə pɔɪnts"
+  },
+  {
+    "name": "randomized algorithm",
+    "trans": [
+      "随机化算法"
+    ],
+    "usphone": "ˈrændəmaɪzd ˈælɡərɪðəm",
+    "ukphone": "ˈrændəmaɪzd ˈælɡərɪðəm"
+  },
+  {
+    "name": "reservoir sampling",
+    "trans": [
+      "蓄水池抽样"
+    ],
+    "usphone": "ˈrezərvwɑːr ˈsæmplɪŋ",
+    "ukphone": "ˈrezəvwɑː ˈsɑːmplɪŋ"
+  },
+  {
+    "name": "input constraints",
+    "trans": [
+      "输入约束",
+      "数据范围"
+    ],
+    "usphone": "ˈɪnpʊt kənˈstreɪnts",
+    "ukphone": "ˈɪnpʊt kənˈstreɪnts"
+  },
+  {
+    "name": "edge case",
+    "trans": [
+      "边界情况",
+      "极端情况"
+    ],
+    "usphone": "edʒ keɪs",
+    "ukphone": "edʒ keɪs"
+  },
+  {
+    "name": "binary tree",
+    "trans": [
+      "二叉树"
+    ],
+    "usphone": "ˈbaɪnəri triː",
+    "ukphone": "ˈbaɪnəri triː"
+  },
+  {
+    "name": "binary search tree",
+    "trans": [
+      "二叉搜索树"
+    ],
+    "usphone": "ˈbaɪnəri sɜːrtʃ triː",
+    "ukphone": "ˈbaɪnəri sɜːtʃ triː"
+  },
+  {
+    "name": "root node",
+    "trans": [
+      "根节点"
+    ],
+    "usphone": "ruːt noʊd",
+    "ukphone": "ruːt nəʊd"
+  },
+  {
+    "name": "leaf node",
+    "trans": [
+      "叶节点"
+    ],
+    "usphone": "liːf noʊd",
+    "ukphone": "liːf nəʊd"
+  },
+  {
+    "name": "internal node",
+    "trans": [
+      "内部节点"
+    ],
+    "usphone": "ɪnˈtɜːrnəl noʊd",
+    "ukphone": "ɪnˈtɜːnəl nəʊd"
+  },
+  {
+    "name": "child node",
+    "trans": [
+      "子节点"
+    ],
+    "usphone": "tʃaɪld noʊd",
+    "ukphone": "tʃaɪld nəʊd"
+  },
+  {
+    "name": "sibling node",
+    "trans": [
+      "兄弟节点"
+    ],
+    "usphone": "ˈsɪblɪŋ noʊd",
+    "ukphone": "ˈsɪblɪŋ nəʊd"
+  },
+  {
+    "name": "subtree",
+    "trans": [
+      "子树"
+    ],
+    "usphone": "ˈsʌbtriː",
+    "ukphone": "ˈsʌbtriː"
+  },
+  {
+    "name": "tree depth",
+    "trans": [
+      "树的深度"
+    ],
+    "usphone": "triː depθ",
+    "ukphone": "triː depθ"
+  },
+  {
+    "name": "tree height",
+    "trans": [
+      "树的高度"
+    ],
+    "usphone": "triː haɪt",
+    "ukphone": "triː haɪt"
+  },
+  {
+    "name": "preorder traversal",
+    "trans": [
+      "前序遍历"
+    ],
+    "usphone": "ˌpriːˈɔːrdər trəˈvɜːrsəl",
+    "ukphone": "ˌpriːˈɔːdə trəˈvɜːsəl"
+  },
+  {
+    "name": "inorder traversal",
+    "trans": [
+      "中序遍历"
+    ],
+    "usphone": "ˌɪnˈɔːrdər trəˈvɜːrsəl",
+    "ukphone": "ˌɪnˈɔːdə trəˈvɜːsəl"
+  },
+  {
+    "name": "postorder traversal",
+    "trans": [
+      "后序遍历"
+    ],
+    "usphone": "ˌpoʊstˈɔːrdər trəˈvɜːrsəl",
+    "ukphone": "ˌpəʊstˈɔːdə trəˈvɜːsəl"
+  },
+  {
+    "name": "level-order traversal",
+    "trans": [
+      "层序遍历"
+    ],
+    "usphone": "ˈlevəl ˌɔːrdər trəˈvɜːrsəl",
+    "ukphone": "ˈlevəl ˌɔːdə trəˈvɜːsəl"
+  },
+  {
+    "name": "lowest common ancestor",
+    "trans": [
+      "最近公共祖先"
+    ],
+    "usphone": "ˈloʊɪst ˈkɑːmən ˈænsestər",
+    "ukphone": "ˈləʊɪst ˈkɒmən ˈænsestə"
+  },
+  {
+    "name": "tree diameter",
+    "trans": [
+      "树的直径"
+    ],
+    "usphone": "triː daɪˈæmɪtər",
+    "ukphone": "triː daɪˈæmɪtə"
+  },
+  {
+    "name": "balanced tree",
+    "trans": [
+      "平衡树"
+    ],
+    "usphone": "ˈbælənst triː",
+    "ukphone": "ˈbælənst triː"
+  },
+  {
+    "name": "AVL tree",
+    "trans": [
+      "自平衡二叉搜索树",
+      "高度平衡查找树"
+    ],
+    "usphone": "ˌeɪ viː ˈel triː",
+    "ukphone": "ˌeɪ viː ˈel triː"
+  },
+  {
+    "name": "red-black tree",
+    "trans": [
+      "红黑树"
+    ],
+    "usphone": "ˌred ˈblæk triː",
+    "ukphone": "ˌred ˈblæk triː"
+  },
+  {
+    "name": "segment tree",
+    "trans": [
+      "线段树"
+    ],
+    "usphone": "ˈseɡmənt triː",
+    "ukphone": "ˈseɡmənt triː"
+  },
+  {
+    "name": "Fenwick tree",
+    "trans": [
+      "树状数组"
+    ],
+    "usphone": "ˈfenwɪk triː",
+    "ukphone": "ˈfenwɪk triː"
+  },
+  {
+    "name": "lazy propagation",
+    "trans": [
+      "懒标记下传"
+    ],
+    "usphone": "ˈleɪzi ˌprɑːpəˈɡeɪʃən",
+    "ukphone": "ˈleɪzi ˌprɒpəˈɡeɪʃən"
+  },
+  {
+    "name": "range query",
+    "trans": [
+      "区间查询"
+    ],
+    "usphone": "reɪndʒ ˈkwɪri",
+    "ukphone": "reɪndʒ ˈkwɪəri"
+  },
+  {
+    "name": "point update",
+    "trans": [
+      "单点更新"
+    ],
+    "usphone": "pɔɪnt ˈʌpdeɪt",
+    "ukphone": "pɔɪnt ˈʌpdeɪt"
+  },
+  {
+    "name": "range update",
+    "trans": [
+      "区间更新"
+    ],
+    "usphone": "reɪndʒ ˈʌpdeɪt",
+    "ukphone": "reɪndʒ ˈʌpdeɪt"
+  },
+  {
+    "name": "prefix sum",
+    "trans": [
+      "前缀和"
+    ],
+    "usphone": "ˈpriːfɪks sʌm",
+    "ukphone": "ˈpriːfɪks sʌm"
+  },
+  {
+    "name": "sparse table",
+    "trans": [
+      "稀疏表"
+    ],
+    "usphone": "spɑːrs ˈteɪbəl",
+    "ukphone": "spɑːs ˈteɪbəl"
+  },
+  {
+    "name": "binary lifting",
+    "trans": [
+      "倍增跳跃法"
+    ],
+    "usphone": "ˈbaɪnəri ˈlɪftɪŋ",
+    "ukphone": "ˈbaɪnəri ˈlɪftɪŋ"
+  },
+  {
+    "name": "Euler tour",
+    "trans": [
+      "欧拉序遍历"
+    ],
+    "usphone": "ˈɔɪlər tʊr",
+    "ukphone": "ˈɔɪlə tʊə"
+  },
+  {
+    "name": "complete binary tree",
+    "trans": [
+      "完全二叉树"
+    ],
+    "usphone": "kəmˈpliːt ˈbaɪnəri triː",
+    "ukphone": "kəmˈpliːt ˈbaɪnəri triː"
+  },
+  {
+    "name": "perfect binary tree",
+    "trans": [
+      "满二叉树"
+    ],
+    "usphone": "ˈpɜːrfɪkt ˈbaɪnəri triː",
+    "ukphone": "ˈpɜːfɪkt ˈbaɪnəri triː"
+  },
+  {
+    "name": "degenerate tree",
+    "trans": [
+      "退化树"
+    ],
+    "usphone": "dɪˈdʒenərət triː",
+    "ukphone": "dɪˈdʒenərət triː"
+  },
+  {
+    "name": "tree rotation",
+    "trans": [
+      "树旋转"
+    ],
+    "usphone": "triː roʊˈteɪʃən",
+    "ukphone": "triː rəʊˈteɪʃən"
+  },
+  {
+    "name": "inorder successor",
+    "trans": [
+      "中序后继"
+    ],
+    "usphone": "ˌɪnˈɔːrdər səkˈsesər",
+    "ukphone": "ˌɪnˈɔːdə səkˈsesə"
+  },
+  {
+    "name": "balance factor",
+    "trans": [
+      "平衡因子"
+    ],
+    "usphone": "ˈbæləns ˈfæktər",
+    "ukphone": "ˈbæləns ˈfæktə"
+  },
+  {
+    "name": "Morris traversal",
+    "trans": [
+      "莫里斯遍历"
+    ],
+    "usphone": "ˈmɔːrɪs trəˈvɜːrsəl",
+    "ukphone": "ˈmɒrɪs trəˈvɜːsəl"
+  },
+  {
+    "name": "path sum",
+    "trans": [
+      "路径和"
+    ],
+    "usphone": "pæθ sʌm",
+    "ukphone": "pɑːθ sʌm"
+  },
+  {
+    "name": "heavy-light decomposition",
+    "trans": [
+      "重链剖分",
+      "树链剖分"
+    ],
+    "usphone": "ˌhevi ˈlaɪt ˌdiːkɑːmpəˈzɪʃən",
+    "ukphone": "ˌhevi ˈlaɪt ˌdiːkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "two pointers",
+    "trans": [
+      "双指针"
+    ],
+    "usphone": "tuː ˈpɔɪntɚz",
+    "ukphone": "tuː ˈpɔɪntəz"
+  },
+  {
+    "name": "difference array",
+    "trans": [
+      "差分数组"
+    ],
+    "usphone": "ˈdɪfrəns əˈreɪ",
+    "ukphone": "ˈdɪfrəns əˈreɪ"
+  },
+  {
+    "name": "binary search",
+    "trans": [
+      "二分查找"
+    ],
+    "usphone": "ˈbaɪnəri sɝːtʃ",
+    "ukphone": "ˈbaɪnəri sɜːtʃ"
+  },
+  {
+    "name": "search space",
+    "trans": [
+      "搜索空间"
+    ],
+    "usphone": "sɝːtʃ speɪs",
+    "ukphone": "sɜːtʃ speɪs"
+  },
+  {
+    "name": "partition",
+    "trans": [
+      "划分；分区"
+    ],
+    "usphone": "pɑːrˈtɪʃən",
+    "ukphone": "pɑːˈtɪʃən"
+  },
+  {
+    "name": "pivot element",
+    "trans": [
+      "基准元素"
+    ],
+    "usphone": "ˈpɪvət ˈɛləmənt",
+    "ukphone": "ˈpɪvət ˈelɪmənt"
+  },
+  {
+    "name": "merge sort",
+    "trans": [
+      "归并排序"
+    ],
+    "usphone": "mɝːdʒ sɔːrt",
+    "ukphone": "mɜːdʒ sɔːt"
+  },
+  {
+    "name": "quicksort",
+    "trans": [
+      "快速排序"
+    ],
+    "usphone": "ˈkwɪksɔːrt",
+    "ukphone": "ˈkwɪksɔːt"
+  },
+  {
+    "name": "counting sort",
+    "trans": [
+      "计数排序"
+    ],
+    "usphone": "ˈkaʊntɪŋ sɔːrt",
+    "ukphone": "ˈkaʊntɪŋ sɔːt"
+  },
+  {
+    "name": "bucket sort",
+    "trans": [
+      "桶排序"
+    ],
+    "usphone": "ˈbʌkɪt sɔːrt",
+    "ukphone": "ˈbʌkɪt sɔːt"
+  },
+  {
+    "name": "radix sort",
+    "trans": [
+      "基数排序"
+    ],
+    "usphone": "ˈreɪdɪks sɔːrt",
+    "ukphone": "ˈreɪdɪks sɔːt"
+  },
+  {
+    "name": "stable sort",
+    "trans": [
+      "稳定排序"
+    ],
+    "usphone": "ˈsteɪbəl sɔːrt",
+    "ukphone": "ˈsteɪbəl sɔːt"
+  },
+  {
+    "name": "inversion count",
+    "trans": [
+      "逆序对数量"
+    ],
+    "usphone": "ɪnˈvɝːʒən kaʊnt",
+    "ukphone": "ɪnˈvɜːʃən kaʊnt"
+  },
+  {
+    "name": "cyclic sort",
+    "trans": [
+      "循环排序；原地归位排序"
+    ],
+    "usphone": "ˈsaɪklɪk sɔːrt",
+    "ukphone": "ˈsaɪklɪk sɔːt"
+  },
+  {
+    "name": "monotonic property",
+    "trans": [
+      "单调性"
+    ],
+    "usphone": "ˌmɑːnəˈtɑːnɪk ˈprɑːpɚti",
+    "ukphone": "ˌmɒnəˈtɒnɪk ˈprɒpəti"
+  },
+  {
+    "name": "Dutch national flag",
+    "trans": [
+      "荷兰国旗问题"
+    ],
+    "usphone": "dʌtʃ ˈnæʃənəl flæɡ",
+    "ukphone": "dʌtʃ ˈnæʃənəl flæɡ"
+  },
+  {
+    "name": "sparse array",
+    "trans": [
+      "稀疏数组"
+    ],
+    "usphone": "spɑːrs əˈreɪ",
+    "ukphone": "spɑːs əˈreɪ"
+  },
+  {
+    "name": "matrix transpose",
+    "trans": [
+      "矩阵转置"
+    ],
+    "usphone": "ˈmeɪtrɪks trænsˈpoʊz",
+    "ukphone": "ˈmeɪtrɪks trænsˈpəʊz"
+  },
+  {
+    "name": "subarray",
+    "trans": [
+      "子数组"
+    ],
+    "usphone": "ˈsʌbəˌreɪ",
+    "ukphone": "ˈsʌbəˌreɪ"
+  },
+  {
+    "name": "time complexity",
+    "trans": [
+      "时间复杂度"
+    ],
+    "usphone": "taɪm kəmˈplɛksəti",
+    "ukphone": "taɪm kəmˈpleksəti"
+  },
+  {
+    "name": "window size",
+    "trans": [
+      "窗口大小"
+    ],
+    "usphone": "ˈwɪndoʊ saɪz",
+    "ukphone": "ˈwɪndəʊ saɪz"
+  },
+  {
+    "name": "fast pointer",
+    "trans": [
+      "快指针"
+    ],
+    "usphone": "fæst ˈpɔɪntɚ",
+    "ukphone": "fɑːst ˈpɔɪntə"
+  },
+  {
+    "name": "slow pointer",
+    "trans": [
+      "慢指针"
+    ],
+    "usphone": "sloʊ ˈpɔɪntɚ",
+    "ukphone": "sləʊ ˈpɔɪntə"
+  },
+  {
+    "name": "heap sort",
+    "trans": [
+      "堆排序"
+    ],
+    "usphone": "hiːp sɔːrt",
+    "ukphone": "hiːp sɔːt"
+  },
+  {
+    "name": "insertion sort",
+    "trans": [
+      "插入排序"
+    ],
+    "usphone": "ɪnˈsɝːʃən sɔːrt",
+    "ukphone": "ɪnˈsɜːʃən sɔːt"
+  },
+  {
+    "name": "lower bound",
+    "trans": [
+      "下界；首个不小于目标的位置"
+    ],
+    "usphone": "ˈloʊɚ baʊnd",
+    "ukphone": "ˈləʊə baʊnd"
+  },
+  {
+    "name": "upper bound",
+    "trans": [
+      "上界；首个大于目标的位置"
+    ],
+    "usphone": "ˈʌpɚ baʊnd",
+    "ukphone": "ˈʌpə baʊnd"
+  },
+  {
+    "name": "brute force",
+    "trans": [
+      "暴力枚举；蛮力法"
+    ],
+    "usphone": "bruːt fɔːrs",
+    "ukphone": "bruːt fɔːs"
+  },
+  {
+    "name": "sentinel value",
+    "trans": [
+      "哨兵值"
+    ],
+    "usphone": "ˈsɛntɪnəl ˈvæljuː",
+    "ukphone": "ˈsentɪnəl ˈvæljuː"
+  },
+  {
+    "name": "off-by-one error",
+    "trans": [
+      "差一错误"
+    ],
+    "usphone": "ˌɔːf baɪ ˈwʌn ˈɛrɚ",
+    "ukphone": "ˌɒf baɪ ˈwʌn ˈerə"
+  },
+  {
+    "name": "suffix sum",
+    "trans": [
+      "后缀和"
+    ],
+    "usphone": "ˈsʌfɪks sʌm",
+    "ukphone": "ˈsʌfɪks sʌm"
+  },
+  {
+    "name": "majority element",
+    "trans": [
+      "多数元素"
+    ],
+    "usphone": "məˈdʒɔːrəti ˈɛləmənt",
+    "ukphone": "məˈdʒɒrəti ˈelɪmənt"
+  },
+  {
+    "name": "custom comparator",
+    "trans": [
+      "自定义比较器"
+    ],
+    "usphone": "ˈkʌstəm kəmˈpærətɚ",
+    "ukphone": "ˈkʌstəm kəmˈpærətə"
+  },
+  {
+    "name": "coordinate compression",
+    "trans": [
+      "坐标压缩；离散化"
+    ],
+    "usphone": "koʊˈɔːrdənət kəmˈprɛʃən",
+    "ukphone": "kəʊˈɔːdɪnət kəmˈpreʃən"
+  },
+  {
+    "name": "rotated array",
+    "trans": [
+      "旋转数组"
+    ],
+    "usphone": "ˈroʊteɪtɪd əˈreɪ",
+    "ukphone": "rəʊˈteɪtɪd əˈreɪ"
+  },
+  {
+    "name": "quickselect",
+    "trans": [
+      "快速选择算法"
+    ],
+    "usphone": "ˈkwɪksəˌlɛkt",
+    "ukphone": "ˈkwɪksɪˌlekt"
+  },
+  {
+    "name": "adjacency list",
+    "trans": [
+      "邻接表"
+    ],
+    "usphone": "əˈdʒeɪsənsi lɪst",
+    "ukphone": "əˈdʒeɪsənsi lɪst"
+  },
+  {
+    "name": "adjacency matrix",
+    "trans": [
+      "邻接矩阵"
+    ],
+    "usphone": "əˈdʒeɪsənsi ˈmeɪtrɪks",
+    "ukphone": "əˈdʒeɪsənsi ˈmeɪtrɪks"
+  },
+  {
+    "name": "edge list",
+    "trans": [
+      "边列表"
+    ],
+    "usphone": "edʒ lɪst",
+    "ukphone": "edʒ lɪst"
+  },
+  {
+    "name": "directed graph",
+    "trans": [
+      "有向图"
+    ],
+    "usphone": "dəˈrektɪd ɡræf",
+    "ukphone": "daɪˈrektɪd ɡrɑːf"
+  },
+  {
+    "name": "undirected graph",
+    "trans": [
+      "无向图"
+    ],
+    "usphone": "ˌʌndəˈrektɪd ɡræf",
+    "ukphone": "ˌʌndaɪˈrektɪd ɡrɑːf"
+  },
+  {
+    "name": "directed acyclic graph",
+    "trans": [
+      "有向无环图"
+    ],
+    "usphone": "dəˈrektɪd ˌeɪˈsaɪklɪk ɡræf",
+    "ukphone": "daɪˈrektɪd ˌeɪˈsaɪklɪk ɡrɑːf"
+  },
+  {
+    "name": "weighted graph",
+    "trans": [
+      "带权图",
+      "加权图"
+    ],
+    "usphone": "ˈweɪtɪd ɡræf",
+    "ukphone": "ˈweɪtɪd ɡrɑːf"
+  },
+  {
+    "name": "bipartite graph",
+    "trans": [
+      "二分图"
+    ],
+    "usphone": "baɪˈpɑːrtaɪt ɡræf",
+    "ukphone": "baɪˈpɑːtaɪt ɡrɑːf"
+  },
+  {
+    "name": "sparse graph",
+    "trans": [
+      "稀疏图"
+    ],
+    "usphone": "spɑːrs ɡræf",
+    "ukphone": "spɑːs ɡrɑːf"
+  },
+  {
+    "name": "dense graph",
+    "trans": [
+      "稠密图"
+    ],
+    "usphone": "dens ɡræf",
+    "ukphone": "dens ɡrɑːf"
+  },
+  {
+    "name": "breadth-first search",
+    "trans": [
+      "广度优先搜索"
+    ],
+    "usphone": "ˌbredθ ˈfɜːrst sɜːrtʃ",
+    "ukphone": "ˌbredθ ˈfɜːst sɜːtʃ"
+  },
+  {
+    "name": "depth-first search",
+    "trans": [
+      "深度优先搜索"
+    ],
+    "usphone": "ˌdepθ ˈfɜːrst sɜːrtʃ",
+    "ukphone": "ˌdepθ ˈfɜːst sɜːtʃ"
+  },
+  {
+    "name": "topological sort",
+    "trans": [
+      "拓扑排序"
+    ],
+    "usphone": "ˌtɑːpəˈlɑːdʒɪkəl sɔːrt",
+    "ukphone": "ˌtɒpəˈlɒdʒɪkəl sɔːt"
+  },
+  {
+    "name": "in-degree",
+    "trans": [
+      "入度"
+    ],
+    "usphone": "ˈɪn dɪˌɡriː",
+    "ukphone": "ˈɪn dɪˌɡriː"
+  },
+  {
+    "name": "out-degree",
+    "trans": [
+      "出度"
+    ],
+    "usphone": "ˈaʊt dɪˌɡriː",
+    "ukphone": "ˈaʊt dɪˌɡriː"
+  },
+  {
+    "name": "shortest path",
+    "trans": [
+      "最短路径"
+    ],
+    "usphone": "ˈʃɔːrtɪst pæθ",
+    "ukphone": "ˈʃɔːtɪst pɑːθ"
+  },
+  {
+    "name": "Bellman-Ford",
+    "trans": [
+      "贝尔曼-福特算法"
+    ],
+    "usphone": "ˌbelmən ˈfɔːrd",
+    "ukphone": "ˌbelmən ˈfɔːd"
+  },
+  {
+    "name": "Dijkstra",
+    "trans": [
+      "迪杰斯特拉算法"
+    ],
+    "usphone": "ˈdaɪkstrə",
+    "ukphone": "ˈdaɪkstrə"
+  },
+  {
+    "name": "Floyd-Warshall",
+    "trans": [
+      "弗洛伊德算法"
+    ],
+    "usphone": "ˌflɔɪd ˈwɔːrʃɔːl",
+    "ukphone": "ˌflɔɪd ˈwɔːʃɔːl"
+  },
+  {
+    "name": "minimum spanning tree",
+    "trans": [
+      "最小生成树"
+    ],
+    "usphone": "ˈmɪnɪməm ˈspænɪŋ triː",
+    "ukphone": "ˈmɪnɪməm ˈspænɪŋ triː"
+  },
+  {
+    "name": "disjoint set union",
+    "trans": [
+      "并查集"
+    ],
+    "usphone": "dɪsˈdʒɔɪnt set ˈjuːnjən",
+    "ukphone": "dɪsˈdʒɔɪnt set ˈjuːniən"
+  },
+  {
+    "name": "path compression",
+    "trans": [
+      "路径压缩"
+    ],
+    "usphone": "pæθ kəmˈpreʃən",
+    "ukphone": "pɑːθ kəmˈpreʃən"
+  },
+  {
+    "name": "union by rank",
+    "trans": [
+      "按秩合并"
+    ],
+    "usphone": "ˈjuːnjən baɪ ræŋk",
+    "ukphone": "ˈjuːniən baɪ ræŋk"
+  },
+  {
+    "name": "Kruskal",
+    "trans": [
+      "克鲁斯卡尔算法"
+    ],
+    "usphone": "ˈkrʌskəl",
+    "ukphone": "ˈkrʌskəl"
+  },
+  {
+    "name": "Prim",
+    "trans": [
+      "普里姆算法"
+    ],
+    "usphone": "prɪm",
+    "ukphone": "prɪm"
+  },
+  {
+    "name": "connected component",
+    "trans": [
+      "连通分量",
+      "连通块"
+    ],
+    "usphone": "kəˈnektɪd kəmˈpoʊnənt",
+    "ukphone": "kəˈnektɪd kəmˈpəʊnənt"
+  },
+  {
+    "name": "strongly connected component",
+    "trans": [
+      "强连通分量"
+    ],
+    "usphone": "ˈstrɔːŋli kəˈnektɪd kəmˈpoʊnənt",
+    "ukphone": "ˈstrɒŋli kəˈnektɪd kəmˈpəʊnənt"
+  },
+  {
+    "name": "cycle detection",
+    "trans": [
+      "环检测"
+    ],
+    "usphone": "ˈsaɪkəl dɪˈtekʃən",
+    "ukphone": "ˈsaɪkəl dɪˈtekʃən"
+  },
+  {
+    "name": "negative cycle",
+    "trans": [
+      "负权环"
+    ],
+    "usphone": "ˈneɡətɪv ˈsaɪkəl",
+    "ukphone": "ˈneɡətɪv ˈsaɪkəl"
+  },
+  {
+    "name": "back edge",
+    "trans": [
+      "返祖边",
+      "回边"
+    ],
+    "usphone": "bæk edʒ",
+    "ukphone": "bæk edʒ"
+  },
+  {
+    "name": "edge relaxation",
+    "trans": [
+      "边松弛"
+    ],
+    "usphone": "edʒ ˌriːlækˈseɪʃən",
+    "ukphone": "edʒ ˌriːlækˈseɪʃən"
+  },
+  {
+    "name": "articulation point",
+    "trans": [
+      "割点",
+      "关节点"
+    ],
+    "usphone": "ɑːrˌtɪkjəˈleɪʃən pɔɪnt",
+    "ukphone": "ɑːˌtɪkjuˈleɪʃən pɔɪnt"
+  },
+  {
+    "name": "Eulerian path",
+    "trans": [
+      "欧拉路径"
+    ],
+    "usphone": "ɔɪˈlɪriən pæθ",
+    "ukphone": "ɔɪˈlɪəriən pɑːθ"
+  },
+  {
+    "name": "Hamiltonian cycle",
+    "trans": [
+      "哈密顿回路"
+    ],
+    "usphone": "ˌhæməlˈtoʊniən ˈsaɪkəl",
+    "ukphone": "ˌhæməlˈtəʊniən ˈsaɪkəl"
+  },
+  {
+    "name": "graph coloring",
+    "trans": [
+      "图着色"
+    ],
+    "usphone": "ɡræf ˈkʌlərɪŋ",
+    "ukphone": "ɡrɑːf ˈkʌlərɪŋ"
+  },
+  {
+    "name": "dynamic programming",
+    "trans": [
+      "动态规划"
+    ],
+    "usphone": "daɪˈnæmɪk ˈproʊɡræmɪŋ",
+    "ukphone": "daɪˈnæmɪk ˈprəʊɡræmɪŋ"
+  },
+  {
+    "name": "state transition",
+    "trans": [
+      "状态转移"
+    ],
+    "usphone": "steɪt trænˈzɪʃən",
+    "ukphone": "steɪt trænˈzɪʃən"
+  },
+  {
+    "name": "base case",
+    "trans": [
+      "边界条件",
+      "基本情形"
+    ],
+    "usphone": "beɪs keɪs",
+    "ukphone": "beɪs keɪs"
+  },
+  {
+    "name": "memoization",
+    "trans": [
+      "记忆化",
+      "记忆化搜索"
+    ],
+    "usphone": "ˌmemoʊɪˈzeɪʃən",
+    "ukphone": "ˌmeməʊɪˈzeɪʃən"
+  },
+  {
+    "name": "tabulation",
+    "trans": [
+      "制表法",
+      "递推填表"
+    ],
+    "usphone": "ˌtæbjəˈleɪʃən",
+    "ukphone": "ˌtæbjʊˈleɪʃən"
+  },
+  {
+    "name": "optimal substructure",
+    "trans": [
+      "最优子结构"
+    ],
+    "usphone": "ˈɑːptɪməl ˈsʌbˌstrʌktʃər",
+    "ukphone": "ˈɒptɪməl ˈsʌbˌstrʌktʃə"
+  },
+  {
+    "name": "overlapping subproblems",
+    "trans": [
+      "重叠子问题"
+    ],
+    "usphone": "ˌoʊvərˈlæpɪŋ ˈsʌbˌprɑːbləmz",
+    "ukphone": "ˌəʊvəˈlæpɪŋ ˈsʌbˌprɒbləmz"
+  },
+  {
+    "name": "knapsack problem",
+    "trans": [
+      "背包问题"
+    ],
+    "usphone": "ˈnæpˌsæk ˈprɑːbləm",
+    "ukphone": "ˈnæpsæk ˈprɒbləm"
+  },
+  {
+    "name": "longest common subsequence",
+    "trans": [
+      "最长公共子序列"
+    ],
+    "usphone": "ˈlɔːŋɡɪst ˈkɑːmən ˈsʌbsəˌkwens",
+    "ukphone": "ˈlɒŋɡɪst ˈkɒmən ˈsʌbsɪkwəns"
+  },
+  {
+    "name": "longest increasing subsequence",
+    "trans": [
+      "最长递增子序列"
+    ],
+    "usphone": "ˈlɔːŋɡɪst ɪnˈkriːsɪŋ ˈsʌbsəˌkwens",
+    "ukphone": "ˈlɒŋɡɪst ɪnˈkriːsɪŋ ˈsʌbsɪkwəns"
+  },
+  {
+    "name": "interval scheduling",
+    "trans": [
+      "区间调度"
+    ],
+    "usphone": "ˈɪntərvəl ˈskedʒuːlɪŋ",
+    "ukphone": "ˈɪntəvəl ˈʃedjuːlɪŋ"
+  },
+  {
+    "name": "greedy choice",
+    "trans": [
+      "贪心选择"
+    ],
+    "usphone": "ˈɡriːdi tʃɔɪs",
+    "ukphone": "ˈɡriːdi tʃɔɪs"
+  },
+  {
+    "name": "exchange argument",
+    "trans": [
+      "交换论证"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ ˈɑːrɡjəmənt",
+    "ukphone": "ɪksˈtʃeɪndʒ ˈɑːɡjʊmənt"
+  },
+  {
+    "name": "backtracking",
+    "trans": [
+      "回溯法"
+    ],
+    "usphone": "ˈbækˌtrækɪŋ",
+    "ukphone": "ˈbæktrækɪŋ"
+  },
+  {
+    "name": "pruning",
+    "trans": [
+      "剪枝"
+    ],
+    "usphone": "ˈpruːnɪŋ",
+    "ukphone": "ˈpruːnɪŋ"
+  },
+  {
+    "name": "decision tree",
+    "trans": [
+      "决策树"
+    ],
+    "usphone": "dɪˈsɪʒən triː",
+    "ukphone": "dɪˈsɪʒən triː"
+  },
+  {
+    "name": "recursion tree",
+    "trans": [
+      "递归树"
+    ],
+    "usphone": "rɪˈkɜːrʒən triː",
+    "ukphone": "rɪˈkɜːʃən triː"
+  },
+  {
+    "name": "divide and conquer",
+    "trans": [
+      "分治法"
+    ],
+    "usphone": "dɪˈvaɪd ænd ˈkɑːŋkər",
+    "ukphone": "dɪˈvaɪd ənd ˈkɒŋkə"
+  },
+  {
+    "name": "recurrence relation",
+    "trans": [
+      "递推关系",
+      "递归关系式"
+    ],
+    "usphone": "rɪˈkɜːrəns rɪˈleɪʃən",
+    "ukphone": "rɪˈkʌrəns rɪˈleɪʃən"
+  },
+  {
+    "name": "bitmask DP",
+    "trans": [
+      "状态压缩动态规划"
+    ],
+    "usphone": "ˈbɪtˌmæsk ˌdiːˈpiː",
+    "ukphone": "ˈbɪtmɑːsk ˌdiːˈpiː"
+  },
+  {
+    "name": "state compression",
+    "trans": [
+      "状态压缩"
+    ],
+    "usphone": "steɪt kəmˈpreʃən",
+    "ukphone": "steɪt kəmˈpreʃən"
+  },
+  {
+    "name": "rolling array",
+    "trans": [
+      "滚动数组"
+    ],
+    "usphone": "ˈroʊlɪŋ əˈreɪ",
+    "ukphone": "ˈrəʊlɪŋ əˈreɪ"
+  },
+  {
+    "name": "space optimization",
+    "trans": [
+      "空间优化"
+    ],
+    "usphone": "speɪs ˌɑːptəməˈzeɪʃən",
+    "ukphone": "speɪs ˌɒptɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "interval DP",
+    "trans": [
+      "区间动态规划"
+    ],
+    "usphone": "ˈɪntərvəl ˌdiːˈpiː",
+    "ukphone": "ˈɪntəvəl ˌdiːˈpiː"
+  },
+  {
+    "name": "tree DP",
+    "trans": [
+      "树形动态规划"
+    ],
+    "usphone": "triː ˌdiːˈpiː",
+    "ukphone": "triː ˌdiːˈpiː"
+  },
+  {
+    "name": "digit DP",
+    "trans": [
+      "数位动态规划"
+    ],
+    "usphone": "ˈdɪdʒɪt ˌdiːˈpiː",
+    "ukphone": "ˈdɪdʒɪt ˌdiːˈpiː"
+  },
+  {
+    "name": "memory limit",
+    "trans": [
+      "内存限制"
+    ],
+    "usphone": "ˈmeməri ˈlɪmɪt",
+    "ukphone": "ˈmeməri ˈlɪmɪt"
+  },
+  {
+    "name": "constraint propagation",
+    "trans": [
+      "约束传播"
+    ],
+    "usphone": "kənˈstreɪnt ˌprɑːpəˈɡeɪʃən",
+    "ukphone": "kənˈstreɪnt ˌprɒpəˈɡeɪʃən"
+  },
+  {
+    "name": "branch and bound",
+    "trans": [
+      "分支限界法"
+    ],
+    "usphone": "bræntʃ ænd baʊnd",
+    "ukphone": "brɑːntʃ ənd baʊnd"
+  },
+  {
+    "name": "meet in the middle",
+    "trans": [
+      "折半搜索",
+      "中间相遇法"
+    ],
+    "usphone": "miːt ɪn ðə ˈmɪdəl",
+    "ukphone": "miːt ɪn ðə ˈmɪdəl"
+  },
+  {
+    "name": "master theorem",
+    "trans": [
+      "主定理"
+    ],
+    "usphone": "ˈmæstər ˈθiːərəm",
+    "ukphone": "ˈmɑːstə ˈθɪərəm"
+  },
+  {
+    "name": "subset sum",
+    "trans": [
+      "子集和"
+    ],
+    "usphone": "ˈsʌbˌset sʌm",
+    "ukphone": "ˈsʌbset sʌm"
+  },
+  {
+    "name": "coin change",
+    "trans": [
+      "零钱兑换",
+      "硬币找零"
+    ],
+    "usphone": "kɔɪn tʃeɪndʒ",
+    "ukphone": "kɔɪn tʃeɪndʒ"
+  },
+  {
+    "name": "Huffman coding",
+    "trans": [
+      "哈夫曼编码"
+    ],
+    "usphone": "ˈhʌfmən ˈkoʊdɪŋ",
+    "ukphone": "ˈhʌfmən ˈkəʊdɪŋ"
+  },
+  {
+    "name": "singly linked list",
+    "trans": [
+      "单向链表"
+    ],
+    "usphone": "ˈsɪŋɡli lɪŋkt lɪst",
+    "ukphone": "ˈsɪŋɡli lɪŋkt lɪst"
+  },
+  {
+    "name": "doubly linked list",
+    "trans": [
+      "双向链表"
+    ],
+    "usphone": "ˈdʌbli lɪŋkt lɪst",
+    "ukphone": "ˈdʌbli lɪŋkt lɪst"
+  },
+  {
+    "name": "circular linked list",
+    "trans": [
+      "循环链表"
+    ],
+    "usphone": "ˈsɜːrkjələr lɪŋkt lɪst",
+    "ukphone": "ˈsɜːkjələ lɪŋkt lɪst"
+  },
+  {
+    "name": "skip list",
+    "trans": [
+      "跳表"
+    ],
+    "usphone": "skɪp lɪst",
+    "ukphone": "skɪp lɪst"
+  },
+  {
+    "name": "sentinel node",
+    "trans": [
+      "哨兵节点"
+    ],
+    "usphone": "ˈsentɪnəl noʊd",
+    "ukphone": "ˈsentɪnəl nəʊd"
+  },
+  {
+    "name": "dummy head",
+    "trans": [
+      "虚拟头节点"
+    ],
+    "usphone": "ˈdʌmi hed",
+    "ukphone": "ˈdʌmi hed"
+  },
+  {
+    "name": "tail pointer",
+    "trans": [
+      "尾指针"
+    ],
+    "usphone": "teɪl ˈpɔɪntər",
+    "ukphone": "teɪl ˈpɔɪntə"
+  },
+  {
+    "name": "in-place reversal",
+    "trans": [
+      "原地反转"
+    ],
+    "usphone": "ˌɪn ˈpleɪs rɪˈvɜːrsəl",
+    "ukphone": "ˌɪn ˈpleɪs rɪˈvɜːsəl"
+  },
+  {
+    "name": "fast and slow pointers",
+    "trans": [
+      "快慢指针"
+    ],
+    "usphone": "fæst ənd sloʊ ˈpɔɪntərz",
+    "ukphone": "fɑːst ənd sləʊ ˈpɔɪntəz"
+  },
+  {
+    "name": "monotonic stack",
+    "trans": [
+      "单调栈"
+    ],
+    "usphone": "ˌmɑːnəˈtɑːnɪk stæk",
+    "ukphone": "ˌmɒnəˈtɒnɪk stæk"
+  },
+  {
+    "name": "monotonic queue",
+    "trans": [
+      "单调队列"
+    ],
+    "usphone": "ˌmɑːnəˈtɑːnɪk kjuː",
+    "ukphone": "ˌmɒnəˈtɒnɪk kjuː"
+  },
+  {
+    "name": "deque",
+    "trans": [
+      "双端队列"
+    ],
+    "usphone": "dek",
+    "ukphone": "dek"
+  },
+  {
+    "name": "priority queue",
+    "trans": [
+      "优先队列"
+    ],
+    "usphone": "praɪˈɔːrəti kjuː",
+    "ukphone": "praɪˈɒrəti kjuː"
+  },
+  {
+    "name": "min-heap",
+    "trans": [
+      "小根堆",
+      "最小堆"
+    ],
+    "usphone": "ˈmɪn hiːp",
+    "ukphone": "ˈmɪn hiːp"
+  },
+  {
+    "name": "max-heap",
+    "trans": [
+      "大根堆",
+      "最大堆"
+    ],
+    "usphone": "ˈmæks hiːp",
+    "ukphone": "ˈmæks hiːp"
+  },
+  {
+    "name": "binary heap",
+    "trans": [
+      "二叉堆"
+    ],
+    "usphone": "ˈbaɪnəri hiːp",
+    "ukphone": "ˈbaɪnəri hiːp"
+  },
+  {
+    "name": "heapify",
+    "trans": [
+      "建堆",
+      "堆化"
+    ],
+    "usphone": "ˈhiːpɪfaɪ",
+    "ukphone": "ˈhiːpɪfaɪ"
+  },
+  {
+    "name": "sift up",
+    "trans": [
+      "上浮"
+    ],
+    "usphone": "sɪft ʌp",
+    "ukphone": "sɪft ʌp"
+  },
+  {
+    "name": "sift down",
+    "trans": [
+      "下沉"
+    ],
+    "usphone": "sɪft daʊn",
+    "ukphone": "sɪft daʊn"
+  },
+  {
+    "name": "lazy deletion",
+    "trans": [
+      "延迟删除",
+      "懒删除"
+    ],
+    "usphone": "ˈleɪzi dɪˈliːʃən",
+    "ukphone": "ˈleɪzi dɪˈliːʃən"
+  },
+  {
+    "name": "circular buffer",
+    "trans": [
+      "环形缓冲区"
+    ],
+    "usphone": "ˈsɜːrkjələr ˈbʌfər",
+    "ukphone": "ˈsɜːkjələ ˈbʌfə"
+  },
+  {
+    "name": "call stack",
+    "trans": [
+      "调用栈"
+    ],
+    "usphone": "kɔːl stæk",
+    "ukphone": "kɔːl stæk"
+  },
+  {
+    "name": "stack overflow",
+    "trans": [
+      "栈溢出"
+    ],
+    "usphone": "stæk ˈoʊvərfloʊ",
+    "ukphone": "stæk ˈəʊvəfləʊ"
+  },
+  {
+    "name": "balanced parentheses",
+    "trans": [
+      "匹配的括号",
+      "括号匹配"
+    ],
+    "usphone": "ˈbælənst pəˈrenθəsiːz",
+    "ukphone": "ˈbælənst pəˈrenθəsiːz"
+  },
+  {
+    "name": "LRU cache",
+    "trans": [
+      "最近最少使用缓存"
+    ],
+    "usphone": "ˌel ɑːr ˈjuː kæʃ",
+    "ukphone": "ˌel ɑː ˈjuː kæʃ"
+  },
+  {
+    "name": "LFU cache",
+    "trans": [
+      "最不经常使用缓存"
+    ],
+    "usphone": "ˌel ef ˈjuː kæʃ",
+    "ukphone": "ˌel ef ˈjuː kæʃ"
+  },
+  {
+    "name": "amortized push",
+    "trans": [
+      "均摊压入操作"
+    ],
+    "usphone": "ˈæmərtaɪzd pʊʃ",
+    "ukphone": "əˈmɔːtaɪzd pʊʃ"
+  },
+  {
+    "name": "next greater element",
+    "trans": [
+      "下一个更大元素"
+    ],
+    "usphone": "nekst ˈɡreɪtər ˈeləmənt",
+    "ukphone": "nekst ˈɡreɪtə ˈelɪmənt"
+  },
+  {
+    "name": "sliding window maximum",
+    "trans": [
+      "滑动窗口最大值"
+    ],
+    "usphone": "ˈslaɪdɪŋ ˈwɪndoʊ ˈmæksɪməm",
+    "ukphone": "ˈslaɪdɪŋ ˈwɪndəʊ ˈmæksɪməm"
+  },
+  {
+    "name": "k-way merge",
+    "trans": [
+      "多路归并"
+    ],
+    "usphone": "ˈkeɪ weɪ mɜːrdʒ",
+    "ukphone": "ˈkeɪ weɪ mɜːdʒ"
+  },
+  {
+    "name": "running median",
+    "trans": [
+      "动态中位数"
+    ],
+    "usphone": "ˈrʌnɪŋ ˈmiːdiən",
+    "ukphone": "ˈrʌnɪŋ ˈmiːdiən"
+  },
+  {
+    "name": "operand stack",
+    "trans": [
+      "操作数栈"
+    ],
+    "usphone": "ˈɑːpərænd stæk",
+    "ukphone": "ˈɒpərænd stæk"
+  },
+  {
+    "name": "postfix notation",
+    "trans": [
+      "后缀表示法",
+      "逆波兰表示法"
+    ],
+    "usphone": "ˈpoʊstfɪks noʊˈteɪʃən",
+    "ukphone": "ˈpəʊstfɪks nəʊˈteɪʃən"
+  },
+  {
+    "name": "operator precedence",
+    "trans": [
+      "运算符优先级"
+    ],
+    "usphone": "ˈɑːpəreɪtər ˈpresɪdəns",
+    "ukphone": "ˈɒpəreɪtə ˈpresɪdəns"
+  },
+  {
+    "name": "FIFO order",
+    "trans": [
+      "先进先出顺序"
+    ],
+    "usphone": "ˈfaɪfoʊ ˈɔːrdər",
+    "ukphone": "ˈfaɪfəʊ ˈɔːdə"
+  },
+  {
+    "name": "LIFO order",
+    "trans": [
+      "后进先出顺序"
+    ],
+    "usphone": "ˈlaɪfoʊ ˈɔːrdər",
+    "ukphone": "ˈlaɪfəʊ ˈɔːdə"
+  },
+  {
+    "name": "middle node",
+    "trans": [
+      "中间节点"
+    ],
+    "usphone": "ˈmɪdəl noʊd",
+    "ukphone": "ˈmɪdəl nəʊd"
+  },
+  {
+    "name": "space complexity",
+    "trans": [
+      "空间复杂度"
+    ],
+    "usphone": "speɪs kəmˈpleksəti",
+    "ukphone": "speɪs kəmˈpleksəti"
+  },
+  {
+    "name": "amortized time",
+    "trans": [
+      "均摊时间"
+    ],
+    "usphone": "ˈæmərtaɪzd taɪm",
+    "ukphone": "əˈmɔːtaɪzd taɪm"
+  },
+  {
+    "name": "asymptotic bound",
+    "trans": [
+      "渐近界"
+    ],
+    "usphone": "ˌæsɪmpˈtɑːtɪk baʊnd",
+    "ukphone": "ˌæsɪmpˈtɒtɪk baʊnd"
+  },
+  {
+    "name": "big O notation",
+    "trans": [
+      "大欧记法",
+      "渐近上界记号"
+    ],
+    "usphone": "bɪɡ oʊ noʊˈteɪʃən",
+    "ukphone": "bɪɡ əʊ nəʊˈteɪʃən"
+  },
+  {
+    "name": "auxiliary space",
+    "trans": [
+      "辅助空间",
+      "额外空间"
+    ],
+    "usphone": "ɔːɡˈzɪljəri speɪs",
+    "ukphone": "ɔːɡˈzɪliəri speɪs"
+  },
+  {
+    "name": "in-place",
+    "trans": [
+      "原地的"
+    ],
+    "usphone": "ˌɪn ˈpleɪs",
+    "ukphone": "ˌɪn ˈpleɪs"
+  },
+  {
+    "name": "modulo",
+    "trans": [
+      "取模",
+      "模运算"
+    ],
+    "usphone": "ˈmɑːdʒəloʊ",
+    "ukphone": "ˈmɒdjʊləʊ"
+  },
+  {
+    "name": "lexicographically smallest",
+    "trans": [
+      "字典序最小的"
+    ],
+    "usphone": "ˌleksɪkəˈɡræfɪkli ˈsmɔːlɪst",
+    "ukphone": "ˌleksɪkəˈɡræfɪkli ˈsmɔːlɪst"
+  },
+  {
+    "name": "strictly increasing",
+    "trans": [
+      "严格递增的"
+    ],
+    "usphone": "ˈstrɪktli ɪnˈkriːsɪŋ",
+    "ukphone": "ˈstrɪktli ɪnˈkriːsɪŋ"
+  },
+  {
+    "name": "non-decreasing",
+    "trans": [
+      "非递减的",
+      "单调不减的"
+    ],
+    "usphone": "ˌnɑːn dɪˈkriːsɪŋ",
+    "ukphone": "ˌnɒn dɪˈkriːsɪŋ"
+  },
+  {
+    "name": "contiguous subarray",
+    "trans": [
+      "连续子数组"
+    ],
+    "usphone": "kənˈtɪɡjuəs ˈsʌbəˌreɪ",
+    "ukphone": "kənˈtɪɡjuəs ˈsʌbəˌreɪ"
+  },
+  {
+    "name": "1-indexed",
+    "trans": [
+      "下标从一开始的"
+    ],
+    "usphone": "wʌn ˈɪndekst",
+    "ukphone": "wʌn ˈɪndekst"
+  },
+  {
+    "name": "tie-breaker",
+    "trans": [
+      "平局判定规则",
+      "次级排序依据"
+    ],
+    "usphone": "ˈtaɪ ˌbreɪkər",
+    "ukphone": "ˈtaɪ ˌbreɪkə"
+  },
+  {
+    "name": "worst-case",
+    "trans": [
+      "最坏情况的"
+    ],
+    "usphone": "ˌwɜːrst ˈkeɪs",
+    "ukphone": "ˌwɜːst ˈkeɪs"
+  },
+  {
+    "name": "average case",
+    "trans": [
+      "平均情况"
+    ],
+    "usphone": "ˈævərɪdʒ keɪs",
+    "ukphone": "ˈævərɪdʒ keɪs"
+  },
+  {
+    "name": "constant factor",
+    "trans": [
+      "常数因子"
+    ],
+    "usphone": "ˈkɑːnstənt ˈfæktər",
+    "ukphone": "ˈkɒnstənt ˈfæktə"
+  },
+  {
+    "name": "logarithmic",
+    "trans": [
+      "对数级的"
+    ],
+    "usphone": "ˌlɔːɡəˈrɪðmɪk",
+    "ukphone": "ˌlɒɡəˈrɪðmɪk"
+  },
+  {
+    "name": "linearithmic",
+    "trans": [
+      "线性对数级的"
+    ],
+    "usphone": "ˌlɪniəˈrɪðmɪk",
+    "ukphone": "ˌlɪniəˈrɪðmɪk"
+  },
+  {
+    "name": "quadratic",
+    "trans": [
+      "平方级的",
+      "二次的"
+    ],
+    "usphone": "kwɑːˈdrætɪk",
+    "ukphone": "kwɒˈdrætɪk"
+  },
+  {
+    "name": "exponential growth",
+    "trans": [
+      "指数增长"
+    ],
+    "usphone": "ˌekspəˈnenʃəl ɡroʊθ",
+    "ukphone": "ˌekspəˈnenʃəl ɡrəʊθ"
+  },
+  {
+    "name": "factorial",
+    "trans": [
+      "阶乘",
+      "阶乘级的"
+    ],
+    "usphone": "fækˈtɔːriəl",
+    "ukphone": "fækˈtɔːriəl"
+  },
+  {
+    "name": "pseudo-polynomial",
+    "trans": [
+      "伪多项式的"
+    ],
+    "usphone": "ˌsuːdoʊ ˌpɑːlɪˈnoʊmiəl",
+    "ukphone": "ˌsjuːdəʊ ˌpɒlɪˈnəʊmiəl"
+  },
+  {
+    "name": "input size",
+    "trans": [
+      "输入规模"
+    ],
+    "usphone": "ˈɪnpʊt saɪz",
+    "ukphone": "ˈɪnpʊt saɪz"
+  },
+  {
+    "name": "time limit",
+    "trans": [
+      "时间限制"
+    ],
+    "usphone": "taɪm ˈlɪmɪt",
+    "ukphone": "taɪm ˈlɪmɪt"
+  },
+  {
+    "name": "pairwise distinct",
+    "trans": [
+      "两两不同的"
+    ],
+    "usphone": "ˈperwaɪz dɪˈstɪŋkt",
+    "ukphone": "ˈpeəwaɪz dɪˈstɪŋkt"
+  },
+  {
+    "name": "inclusive",
+    "trans": [
+      "包含端点的"
+    ],
+    "usphone": "ɪnˈkluːsɪv",
+    "ukphone": "ɪnˈkluːsɪv"
+  },
+  {
+    "name": "absolute difference",
+    "trans": [
+      "差的绝对值"
+    ],
+    "usphone": "ˈæbsəluːt ˈdɪfrəns",
+    "ukphone": "ˈæbsəluːt ˈdɪfrəns"
+  },
+  {
+    "name": "bridge edge",
+    "trans": [
+      "桥边",
+      "割边"
+    ],
+    "usphone": "brɪdʒ edʒ",
+    "ukphone": "brɪdʒ edʒ"
+  },
+  {
+    "name": "Hamiltonian path",
+    "trans": [
+      "哈密顿路径"
+    ],
+    "usphone": "ˌhæməlˈtoʊniən pæθ",
+    "ukphone": "ˌhæməlˈtəʊniən pɑːθ"
+  },
+  {
+    "name": "network flow",
+    "trans": [
+      "网络流"
+    ],
+    "usphone": "ˈnetwɜːrk floʊ",
+    "ukphone": "ˈnetwɜːk fləʊ"
+  },
+  {
+    "name": "max flow",
+    "trans": [
+      "最大流"
+    ],
+    "usphone": "mæks floʊ",
+    "ukphone": "mæks fləʊ"
+  },
+  {
+    "name": "min cut",
+    "trans": [
+      "最小割"
+    ],
+    "usphone": "mɪn kʌt",
+    "ukphone": "mɪn kʌt"
+  },
+  {
+    "name": "augmenting path",
+    "trans": [
+      "增广路径"
+    ],
+    "usphone": "ɔːɡˈmentɪŋ pæθ",
+    "ukphone": "ɔːɡˈmentɪŋ pɑːθ"
+  },
+  {
+    "name": "residual graph",
+    "trans": [
+      "残量图",
+      "残余网络"
+    ],
+    "usphone": "rɪˈzɪdʒuəl ɡræf",
+    "ukphone": "rɪˈzɪdjuəl ɡrɑːf"
+  },
+  {
+    "name": "bipartite matching",
+    "trans": [
+      "二分图匹配"
+    ],
+    "usphone": "baɪˈpɑːrtaɪt ˈmætʃɪŋ",
+    "ukphone": "baɪˈpɑːtaɪt ˈmætʃɪŋ"
+  },
+  {
+    "name": "topological ordering",
+    "trans": [
+      "拓扑序"
+    ],
+    "usphone": "ˌtɑːpəˈlɑːdʒɪkəl ˈɔːrdərɪŋ",
+    "ukphone": "ˌtɒpəˈlɒdʒɪkəl ˈɔːdərɪŋ"
+  },
+  {
+    "name": "Bellman relaxation",
+    "trans": [
+      "贝尔曼松弛"
+    ],
+    "usphone": "ˈbelmən ˌriːlækˈseɪʃən",
+    "ukphone": "ˈbelmən ˌriːlækˈseɪʃən"
+  },
+  {
+    "name": "spanning forest",
+    "trans": [
+      "生成森林"
+    ],
+    "usphone": "ˈspænɪŋ ˈfɔːrɪst",
+    "ukphone": "ˈspænɪŋ ˈfɒrɪst"
+  },
+  {
+    "name": "centroid decomposition",
+    "trans": [
+      "点分治分解",
+      "重心分解"
+    ],
+    "usphone": "ˈsentrɔɪd ˌdiːkɑːmpəˈzɪʃən",
+    "ukphone": "ˈsentrɔɪd ˌdiːkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "Tarjan algorithm",
+    "trans": [
+      "塔扬算法"
+    ],
+    "usphone": "ˈtɑːrdʒən ˈælɡərɪðəm",
+    "ukphone": "ˈtɑːdʒən ˈælɡərɪðəm"
+  },
+  {
+    "name": "tree decomposition",
+    "trans": [
+      "树分解"
+    ],
+    "usphone": "triː ˌdiːkɑːmpəˈzɪʃən",
+    "ukphone": "triː ˌdiːkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "treewidth",
+    "trans": [
+      "树宽"
+    ],
+    "usphone": "ˈtriːwɪdθ",
+    "ukphone": "ˈtriːwɪdθ"
+  },
+  {
+    "name": "cross edge",
+    "trans": [
+      "横叉边"
+    ],
+    "usphone": "krɔːs edʒ",
+    "ukphone": "krɒs edʒ"
+  },
+  {
+    "name": "level graph",
+    "trans": [
+      "分层图"
+    ],
+    "usphone": "ˈlevəl ɡræf",
+    "ukphone": "ˈlevəl ɡrɑːf"
+  },
+  {
+    "name": "blocking flow",
+    "trans": [
+      "阻塞流"
+    ],
+    "usphone": "ˈblɑːkɪŋ floʊ",
+    "ukphone": "ˈblɒkɪŋ fləʊ"
+  },
+  {
+    "name": "edge capacity",
+    "trans": [
+      "边容量"
+    ],
+    "usphone": "edʒ kəˈpæsəti",
+    "ukphone": "edʒ kəˈpæsəti"
+  },
+  {
+    "name": "flow conservation",
+    "trans": [
+      "流量守恒"
+    ],
+    "usphone": "floʊ ˌkɑːnsərˈveɪʃən",
+    "ukphone": "fləʊ ˌkɒnsəˈveɪʃən"
+  },
+  {
+    "name": "bottleneck capacity",
+    "trans": [
+      "瓶颈容量"
+    ],
+    "usphone": "ˈbɑːtəlnek kəˈpæsəti",
+    "ukphone": "ˈbɒtəlnek kəˈpæsəti"
+  },
+  {
+    "name": "super source",
+    "trans": [
+      "超级源点"
+    ],
+    "usphone": "ˈsuːpər sɔːrs",
+    "ukphone": "ˈsuːpə sɔːs"
+  },
+  {
+    "name": "vertex cover",
+    "trans": [
+      "顶点覆盖"
+    ],
+    "usphone": "ˈvɜːrteks ˈkʌvər",
+    "ukphone": "ˈvɜːteks ˈkʌvə"
+  },
+  {
+    "name": "independent set",
+    "trans": [
+      "独立集"
+    ],
+    "usphone": "ˌɪndɪˈpendənt set",
+    "ukphone": "ˌɪndɪˈpendənt set"
+  },
+  {
+    "name": "chromatic number",
+    "trans": [
+      "色数"
+    ],
+    "usphone": "kroʊˈmætɪk ˈnʌmbər",
+    "ukphone": "krəʊˈmætɪk ˈnʌmbə"
+  },
+  {
+    "name": "condensation graph",
+    "trans": [
+      "缩点图"
+    ],
+    "usphone": "ˌkɑːndenˈseɪʃən ɡræf",
+    "ukphone": "ˌkɒndenˈseɪʃən ɡrɑːf"
+  },
+  {
+    "name": "biconnected component",
+    "trans": [
+      "双连通分量"
+    ],
+    "usphone": "ˌbaɪkəˈnektɪd kəmˈpoʊnənt",
+    "ukphone": "ˌbaɪkəˈnektɪd kəmˈpəʊnənt"
+  }
+]

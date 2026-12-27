@@ -1,3 +1,4 @@
+import { pickNote } from '../../scripts/examples'
 import { findTypedWords, splitAtWord } from '../../src/utils/exampleWord'
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'fs'
@@ -104,5 +105,69 @@ test.describe('the words to hide while a sentence is typed', () => {
       return matched.length < expected || parts.map(({ text }) => text).join('') !== en
     })
     expect(failures).toEqual([])
+  })
+})
+
+test.describe('sense-specific study notes lookup', () => {
+  test('uses other-meanings.json note when a sense override matches', () => {
+    const notes = { turkey: { c: [['visit Turkey', '游览土耳其']], k: 'use', m: '国家名大写' } }
+    const otherMeanings = {
+      turkey: [
+        {
+          for: ['n. 火鸡'],
+          en: 'We had roast turkey.',
+          zh: '我们吃了烤火鸡。',
+          c: [['roast turkey', '烤火鸡']],
+          k: 'diff',
+          m: '大写的 Turkey 指土耳其。',
+        },
+      ],
+    }
+    expect(pickNote(notes, otherMeanings, { name: 'turkey', trans: ['n. 火鸡'] })).toEqual({
+      c: [['roast turkey', '烤火鸡']],
+      k: 'diff',
+      m: '大写的 Turkey 指土耳其。',
+    })
+  })
+
+  test('returns undefined when a matched other-meanings entry specifies a none reason', () => {
+    const notes = { turkey: { c: [['roast turkey', '烤火鸡']], k: 'use', m: '常见食物' } }
+    const otherMeanings = { turkey: [{ for: ['n. 错误释义'], none: '原释义异常' }] }
+    expect(pickNote(notes, otherMeanings, { name: 'turkey', trans: ['n. 错误释义'] })).toBeUndefined()
+  })
+
+  test('falls back to notes.json when a matched other-meanings entry has neither c/m nor none', () => {
+    const notes = { margin: { c: [['profit margin', '利润率']], k: 'use', m: '复数 margins' } }
+    const otherMeanings = { margin: [{ for: ['n. 余地'] }] }
+    expect(pickNote(notes, otherMeanings, { name: 'margin', trans: ['n. 余地'] })).toEqual(notes.margin)
+  })
+
+  test('omits notes when notes.json gives a none reason', () => {
+    const notes = { paris: { none: '专有名词' } }
+    expect(pickNote(notes, {}, { name: 'Paris', trans: ['n. 巴黎'] })).toBeUndefined()
+  })
+
+  test('prefers exact-case note over lowercased fallback', () => {
+    const notes = {
+      may: { c: [['may well', '很可能']], k: 'use', m: '情态动词' },
+      May: { c: [['in May', '在五月']], k: 'spell', m: '月份首字母大写' },
+      china: { c: [['a china cup', '瓷杯']], k: 'diff', m: '小写指瓷器，大写指中国' },
+      China: { c: [['in China', '在中国']], k: 'diff', m: '大写指中国，小写指瓷器' },
+    }
+    expect(pickNote(notes, {}, { name: 'May', trans: ['n. 五月'] })).toEqual({
+      c: [['in May', '在五月']],
+      k: 'spell',
+      m: '月份首字母大写',
+    })
+    expect(pickNote(notes, {}, { name: 'may', trans: ['aux. 可能'] })).toEqual({
+      c: [['may well', '很可能']],
+      k: 'use',
+      m: '情态动词',
+    })
+    expect(pickNote(notes, {}, { name: 'China', trans: ['n. 中国'] })).toEqual({
+      c: [['in China', '在中国']],
+      k: 'diff',
+      m: '大写指中国，小写指瓷器',
+    })
   })
 })

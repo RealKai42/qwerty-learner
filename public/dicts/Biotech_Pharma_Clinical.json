@@ -1,0 +1,2371 @@
+[
+  {
+    "name": "monoclonal antibody",
+    "trans": [
+      "单克隆抗体"
+    ],
+    "usphone": "ˌmɑːnəˈkloʊnəl ˈæntiˌbɑːdi",
+    "ukphone": "ˌmɒnəˈkləʊnəl ˈæntiˌbɒdi"
+  },
+  {
+    "name": "bispecific antibody",
+    "trans": [
+      "双特异性抗体"
+    ],
+    "usphone": "ˌbaɪspəˈsɪfɪk ˈæntiˌbɑːdi",
+    "ukphone": "ˌbaɪspəˈsɪfɪk ˈæntiˌbɒdi"
+  },
+  {
+    "name": "antibody-drug conjugate",
+    "trans": [
+      "抗体偶联药物"
+    ],
+    "usphone": "ˈæntiˌbɑːdi drʌɡ ˈkɑːndʒəɡət",
+    "ukphone": "ˈæntiˌbɒdi drʌɡ ˈkɒndʒʊɡət"
+  },
+  {
+    "name": "immunotherapy",
+    "trans": [
+      "免疫疗法"
+    ],
+    "usphone": "ˌɪmjənoʊˈθerəpi",
+    "ukphone": "ˌɪmjʊnəʊˈθerəpi"
+  },
+  {
+    "name": "checkpoint inhibitor",
+    "trans": [
+      "免疫检查点抑制剂"
+    ],
+    "usphone": "ˈtʃekpɔɪnt ɪnˈhɪbɪtər",
+    "ukphone": "ˈtʃekpɔɪnt ɪnˈhɪbɪtə"
+  },
+  {
+    "name": "chimeric antigen receptor",
+    "trans": [
+      "嵌合抗原受体"
+    ],
+    "usphone": "kaɪˈmɪrɪk ˈæntɪdʒən rɪˈseptər",
+    "ukphone": "kaɪˈmerɪk ˈæntɪdʒən rɪˈseptə"
+  },
+  {
+    "name": "mRNA vaccine",
+    "trans": [
+      "信使核糖核酸疫苗"
+    ],
+    "usphone": "ˌem ɑːr en ˈeɪ vækˈsiːn",
+    "ukphone": "ˌem ɑːr en ˈeɪ ˈvæksiːn"
+  },
+  {
+    "name": "lipid nanoparticle",
+    "trans": [
+      "脂质纳米颗粒"
+    ],
+    "usphone": "ˈlɪpɪd ˈnænoʊˌpɑːrtɪkəl",
+    "ukphone": "ˈlɪpɪd ˈnænəʊˌpɑːtɪkəl"
+  },
+  {
+    "name": "peptide",
+    "trans": [
+      "肽",
+      "多肽"
+    ],
+    "usphone": "ˈpeptaɪd",
+    "ukphone": "ˈpeptaɪd"
+  },
+  {
+    "name": "recombinant protein",
+    "trans": [
+      "重组蛋白"
+    ],
+    "usphone": "riːˈkɑːmbɪnənt ˈproʊtiːn",
+    "ukphone": "riːˈkɒmbɪnənt ˈprəʊtiːn"
+  },
+  {
+    "name": "biosimilar",
+    "trans": [
+      "生物类似药"
+    ],
+    "usphone": "ˌbaɪoʊˈsɪmələr",
+    "ukphone": "ˌbaɪəʊˈsɪmɪlə"
+  },
+  {
+    "name": "cytokine",
+    "trans": [
+      "细胞因子"
+    ],
+    "usphone": "ˈsaɪtəˌkaɪn",
+    "ukphone": "ˈsaɪtəʊkaɪn"
+  },
+  {
+    "name": "antigen",
+    "trans": [
+      "抗原"
+    ],
+    "usphone": "ˈæntɪdʒən",
+    "ukphone": "ˈæntɪdʒən"
+  },
+  {
+    "name": "epitope",
+    "trans": [
+      "抗原表位"
+    ],
+    "usphone": "ˈepɪˌtoʊp",
+    "ukphone": "ˈepɪtəʊp"
+  },
+  {
+    "name": "immunogenicity",
+    "trans": [
+      "免疫原性"
+    ],
+    "usphone": "ˌɪmjənoʊdʒəˈnɪsəti",
+    "ukphone": "ˌɪmjʊnəʊdʒəˈnɪsəti"
+  },
+  {
+    "name": "half-life",
+    "trans": [
+      "半衰期"
+    ],
+    "usphone": "ˈhæf laɪf",
+    "ukphone": "ˈhɑːf laɪf"
+  },
+  {
+    "name": "Fc region",
+    "trans": [
+      "抗体恒定区片段",
+      "结晶片段区"
+    ],
+    "usphone": "ˌef ˈsiː ˈriːdʒən",
+    "ukphone": "ˌef ˈsiː ˈriːdʒən"
+  },
+  {
+    "name": "cell therapy",
+    "trans": [
+      "细胞疗法"
+    ],
+    "usphone": "sel ˈθerəpi",
+    "ukphone": "sel ˈθerəpi"
+  },
+  {
+    "name": "gene therapy",
+    "trans": [
+      "基因疗法"
+    ],
+    "usphone": "dʒiːn ˈθerəpi",
+    "ukphone": "dʒiːn ˈθerəpi"
+  },
+  {
+    "name": "adoptive transfer",
+    "trans": [
+      "过继转移",
+      "过继回输"
+    ],
+    "usphone": "əˈdɑːptɪv ˈtrænsfɜːr",
+    "ukphone": "əˈdɒptɪv ˈtrænsfɜː"
+  },
+  {
+    "name": "viral vector",
+    "trans": [
+      "病毒载体"
+    ],
+    "usphone": "ˈvaɪrəl ˈvektər",
+    "ukphone": "ˈvaɪrəl ˈvektə"
+  },
+  {
+    "name": "adeno-associated virus",
+    "trans": [
+      "腺相关病毒"
+    ],
+    "usphone": "ˈædənoʊ əˈsoʊʃiˌeɪtɪd ˈvaɪrəs",
+    "ukphone": "ˈædɪnəʊ əˈsəʊʃieɪtɪd ˈvaɪrəs"
+  },
+  {
+    "name": "lentiviral transduction",
+    "trans": [
+      "慢病毒转导"
+    ],
+    "usphone": "ˌlentɪˈvaɪrəl trænzˈdʌkʃən",
+    "ukphone": "ˌlentɪˈvaɪrəl trænzˈdʌkʃən"
+  },
+  {
+    "name": "gene editing",
+    "trans": [
+      "基因编辑"
+    ],
+    "usphone": "dʒiːn ˈedɪtɪŋ",
+    "ukphone": "dʒiːn ˈedɪtɪŋ"
+  },
+  {
+    "name": "guide RNA",
+    "trans": [
+      "向导核糖核酸"
+    ],
+    "usphone": "ɡaɪd ˌɑːr en ˈeɪ",
+    "ukphone": "ɡaɪd ˌɑːr en ˈeɪ"
+  },
+  {
+    "name": "off-target effect",
+    "trans": [
+      "脱靶效应"
+    ],
+    "usphone": "ˌɔːf ˈtɑːrɡət ɪˈfekt",
+    "ukphone": "ˌɒf ˈtɑːɡɪt ɪˈfekt"
+  },
+  {
+    "name": "cytokine release syndrome",
+    "trans": [
+      "细胞因子释放综合征"
+    ],
+    "usphone": "ˈsaɪtəˌkaɪn rɪˈliːs ˈsɪnˌdroʊm",
+    "ukphone": "ˈsaɪtəʊkaɪn rɪˈliːs ˈsɪndrəʊm"
+  },
+  {
+    "name": "binding affinity",
+    "trans": [
+      "结合亲和力"
+    ],
+    "usphone": "ˈbaɪndɪŋ əˈfɪnəti",
+    "ukphone": "ˈbaɪndɪŋ əˈfɪnəti"
+  },
+  {
+    "name": "effector function",
+    "trans": [
+      "效应功能"
+    ],
+    "usphone": "ɪˈfektər ˈfʌŋkʃən",
+    "ukphone": "ɪˈfektə ˈfʌŋkʃən"
+  },
+  {
+    "name": "humanized antibody",
+    "trans": [
+      "人源化抗体"
+    ],
+    "usphone": "ˈhjuːməˌnaɪzd ˈæntiˌbɑːdi",
+    "ukphone": "ˈhjuːmənaɪzd ˈæntiˌbɒdi"
+  },
+  {
+    "name": "hybridoma",
+    "trans": [
+      "杂交瘤"
+    ],
+    "usphone": "ˌhaɪbrɪˈdoʊmə",
+    "ukphone": "ˌhaɪbrɪˈdəʊmə"
+  },
+  {
+    "name": "phage display",
+    "trans": [
+      "噬菌体展示"
+    ],
+    "usphone": "feɪdʒ dɪˈspleɪ",
+    "ukphone": "feɪdʒ dɪˈspleɪ"
+  },
+  {
+    "name": "drug target",
+    "trans": [
+      "药物靶点"
+    ],
+    "usphone": "drʌɡ ˈtɑːrɡɪt",
+    "ukphone": "drʌɡ ˈtɑːɡɪt"
+  },
+  {
+    "name": "small molecule",
+    "trans": [
+      "小分子"
+    ],
+    "usphone": "smɔːl ˈmɑːlɪkjuːl",
+    "ukphone": "smɔːl ˈmɒlɪkjuːl"
+  },
+  {
+    "name": "lead compound",
+    "trans": [
+      "先导化合物"
+    ],
+    "usphone": "liːd ˈkɑːmpaʊnd",
+    "ukphone": "liːd ˈkɒmpaʊnd"
+  },
+  {
+    "name": "lead optimization",
+    "trans": [
+      "先导化合物优化"
+    ],
+    "usphone": "liːd ˌɑːptəməˈzeɪʃən",
+    "ukphone": "liːd ˌɒptɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "high-throughput screening",
+    "trans": [
+      "高通量筛选"
+    ],
+    "usphone": "ˌhaɪ ˈθruːpʊt ˈskriːnɪŋ",
+    "ukphone": "ˌhaɪ ˈθruːpʊt ˈskriːnɪŋ"
+  },
+  {
+    "name": "structure-activity relationship",
+    "trans": [
+      "构效关系"
+    ],
+    "usphone": "ˈstrʌktʃər ækˈtɪvəti rɪˈleɪʃənʃɪp",
+    "ukphone": "ˈstrʌktʃə ækˈtɪvəti rɪˈleɪʃənʃɪp"
+  },
+  {
+    "name": "molecular docking",
+    "trans": [
+      "分子对接"
+    ],
+    "usphone": "məˈlekjələr ˈdɑːkɪŋ",
+    "ukphone": "məˈlekjələ ˈdɒkɪŋ"
+  },
+  {
+    "name": "agonist",
+    "trans": [
+      "激动剂"
+    ],
+    "usphone": "ˈæɡənɪst",
+    "ukphone": "ˈæɡənɪst"
+  },
+  {
+    "name": "antagonist",
+    "trans": [
+      "拮抗剂"
+    ],
+    "usphone": "ænˈtæɡənɪst",
+    "ukphone": "ænˈtæɡənɪst"
+  },
+  {
+    "name": "allosteric modulator",
+    "trans": [
+      "变构调节剂"
+    ],
+    "usphone": "ˌæləˈsterɪk ˈmɑːdʒəleɪtər",
+    "ukphone": "ˌæləˈsterɪk ˈmɒdjəleɪtə"
+  },
+  {
+    "name": "inhibitor",
+    "trans": [
+      "抑制剂"
+    ],
+    "usphone": "ɪnˈhɪbɪtər",
+    "ukphone": "ɪnˈhɪbɪtə"
+  },
+  {
+    "name": "selectivity",
+    "trans": [
+      "选择性"
+    ],
+    "usphone": "səˌlekˈtɪvəti",
+    "ukphone": "sɪˌlekˈtɪvəti"
+  },
+  {
+    "name": "potency",
+    "trans": [
+      "效价强度"
+    ],
+    "usphone": "ˈpoʊtənsi",
+    "ukphone": "ˈpəʊtənsi"
+  },
+  {
+    "name": "efficacy",
+    "trans": [
+      "效能",
+      "疗效"
+    ],
+    "usphone": "ˈefɪkəsi",
+    "ukphone": "ˈefɪkəsi"
+  },
+  {
+    "name": "IC50",
+    "trans": [
+      "半数抑制浓度"
+    ],
+    "usphone": "ˌaɪ siː ˈfɪfti",
+    "ukphone": "ˌaɪ siː ˈfɪfti"
+  },
+  {
+    "name": "hit-to-lead",
+    "trans": [
+      "苗头到先导化合物阶段"
+    ],
+    "usphone": "ˌhɪt tə ˈliːd",
+    "ukphone": "ˌhɪt tə ˈliːd"
+  },
+  {
+    "name": "preclinical study",
+    "trans": [
+      "临床前研究"
+    ],
+    "usphone": "ˌpriːˈklɪnɪkəl ˈstʌdi",
+    "ukphone": "ˌpriːˈklɪnɪkəl ˈstʌdi"
+  },
+  {
+    "name": "animal model",
+    "trans": [
+      "动物模型"
+    ],
+    "usphone": "ˈænəməl ˈmɑːdəl",
+    "ukphone": "ˈænɪməl ˈmɒdəl"
+  },
+  {
+    "name": "proof of concept",
+    "trans": [
+      "概念验证"
+    ],
+    "usphone": "pruːf əv ˈkɑːnsept",
+    "ukphone": "pruːf əv ˈkɒnsept"
+  },
+  {
+    "name": "target identification",
+    "trans": [
+      "靶点发现",
+      "靶点鉴定"
+    ],
+    "usphone": "ˈtɑːrɡɪt aɪˌdentəfɪˈkeɪʃən",
+    "ukphone": "ˈtɑːɡɪt aɪˌdentɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "mechanism of action",
+    "trans": [
+      "作用机制"
+    ],
+    "usphone": "ˈmekənɪzəm əv ˈækʃən",
+    "ukphone": "ˈmekənɪzəm əv ˈækʃən"
+  },
+  {
+    "name": "compound library",
+    "trans": [
+      "化合物库"
+    ],
+    "usphone": "ˈkɑːmpaʊnd ˈlaɪbreri",
+    "ukphone": "ˈkɒmpaʊnd ˈlaɪbrəri"
+  },
+  {
+    "name": "virtual screening",
+    "trans": [
+      "虚拟筛选"
+    ],
+    "usphone": "ˈvɜːrtʃuəl ˈskriːnɪŋ",
+    "ukphone": "ˈvɜːtʃuəl ˈskriːnɪŋ"
+  },
+  {
+    "name": "phenotypic screening",
+    "trans": [
+      "表型筛选"
+    ],
+    "usphone": "ˌfiːnəˈtɪpɪk ˈskriːnɪŋ",
+    "ukphone": "ˌfiːnəʊˈtɪpɪk ˈskriːnɪŋ"
+  },
+  {
+    "name": "biochemical assay",
+    "trans": [
+      "生化测定"
+    ],
+    "usphone": "ˌbaɪoʊˈkemɪkəl ˈæseɪ",
+    "ukphone": "ˌbaɪəʊˈkemɪkəl ˈæseɪ"
+  },
+  {
+    "name": "dose-response curve",
+    "trans": [
+      "量效曲线"
+    ],
+    "usphone": "ˌdoʊs rɪˈspɑːns kɜːrv",
+    "ukphone": "ˌdəʊs rɪˈspɒns kɜːv"
+  },
+  {
+    "name": "hit compound",
+    "trans": [
+      "苗头化合物"
+    ],
+    "usphone": "hɪt ˈkɑːmpaʊnd",
+    "ukphone": "hɪt ˈkɒmpaʊnd"
+  },
+  {
+    "name": "pharmacophore",
+    "trans": [
+      "药效团"
+    ],
+    "usphone": "ˈfɑːrməkəfɔːr",
+    "ukphone": "ˈfɑːməkəfɔː"
+  },
+  {
+    "name": "bioavailability",
+    "trans": [
+      "生物利用度"
+    ],
+    "usphone": "ˌbaɪoʊəˌveɪləˈbɪləti",
+    "ukphone": "ˌbaɪəʊəˌveɪləˈbɪləti"
+  },
+  {
+    "name": "pharmacokinetics",
+    "trans": [
+      "药代动力学"
+    ],
+    "usphone": "ˌfɑːrməkoʊkɪˈnetɪks",
+    "ukphone": "ˌfɑːməkəʊkɪˈnetɪks"
+  },
+  {
+    "name": "pharmacodynamics",
+    "trans": [
+      "药效动力学"
+    ],
+    "usphone": "ˌfɑːrməkoʊdaɪˈnæmɪks",
+    "ukphone": "ˌfɑːməkəʊdaɪˈnæmɪks"
+  },
+  {
+    "name": "cytotoxicity",
+    "trans": [
+      "细胞毒性"
+    ],
+    "usphone": "ˌsaɪtoʊtɑːkˈsɪsəti",
+    "ukphone": "ˌsaɪtəʊtɒkˈsɪsəti"
+  },
+  {
+    "name": "druggability",
+    "trans": [
+      "成药性"
+    ],
+    "usphone": "ˌdrʌɡəˈbɪləti",
+    "ukphone": "ˌdrʌɡəˈbɪləti"
+  },
+  {
+    "name": "target engagement",
+    "trans": [
+      "靶点结合验证",
+      "靶点占据"
+    ],
+    "usphone": "ˈtɑːrɡɪt ɪnˈɡeɪdʒmənt",
+    "ukphone": "ˈtɑːɡɪt ɪnˈɡeɪdʒmənt"
+  },
+  {
+    "name": "drug repurposing",
+    "trans": [
+      "老药新用",
+      "药物重定位"
+    ],
+    "usphone": "drʌɡ ˌriːˈpɜːrpəsɪŋ",
+    "ukphone": "drʌɡ ˌriːˈpɜːpəsɪŋ"
+  },
+  {
+    "name": "active pharmaceutical ingredient",
+    "trans": [
+      "原料药",
+      "活性药物成分"
+    ],
+    "usphone": "ˈæktɪv ˌfɑːrməˈsuːtɪkəl ɪnˈɡriːdiənt",
+    "ukphone": "ˈæktɪv ˌfɑːməˈsjuːtɪkəl ɪnˈɡriːdiənt"
+  },
+  {
+    "name": "excipient",
+    "trans": [
+      "辅料",
+      "赋形剂"
+    ],
+    "usphone": "ɪkˈsɪpiənt",
+    "ukphone": "ɪkˈsɪpiənt"
+  },
+  {
+    "name": "formulation",
+    "trans": [
+      "制剂处方",
+      "配方"
+    ],
+    "usphone": "ˌfɔːrmjəˈleɪʃən",
+    "ukphone": "ˌfɔːmjəˈleɪʃən"
+  },
+  {
+    "name": "lyophilization",
+    "trans": [
+      "冷冻干燥",
+      "冻干"
+    ],
+    "usphone": "laɪˌɑːfələˈzeɪʃən",
+    "ukphone": "laɪˌɒfɪlaɪˈzeɪʃən"
+  },
+  {
+    "name": "sterile filtration",
+    "trans": [
+      "除菌过滤"
+    ],
+    "usphone": "ˈsterəl fɪlˈtreɪʃən",
+    "ukphone": "ˈsteraɪl fɪlˈtreɪʃən"
+  },
+  {
+    "name": "bioreactor",
+    "trans": [
+      "生物反应器"
+    ],
+    "usphone": "ˌbaɪoʊriˈæktər",
+    "ukphone": "ˌbaɪəʊriˈæktə"
+  },
+  {
+    "name": "upstream processing",
+    "trans": [
+      "上游工艺"
+    ],
+    "usphone": "ˌʌpˈstriːm ˈprɑːsesɪŋ",
+    "ukphone": "ˌʌpˈstriːm ˈprəʊsesɪŋ"
+  },
+  {
+    "name": "downstream processing",
+    "trans": [
+      "下游工艺"
+    ],
+    "usphone": "ˌdaʊnˈstriːm ˈprɑːsesɪŋ",
+    "ukphone": "ˌdaʊnˈstriːm ˈprəʊsesɪŋ"
+  },
+  {
+    "name": "chromatography",
+    "trans": [
+      "色谱法",
+      "层析"
+    ],
+    "usphone": "ˌkroʊməˈtɑːɡrəfi",
+    "ukphone": "ˌkrəʊməˈtɒɡrəfi"
+  },
+  {
+    "name": "stability testing",
+    "trans": [
+      "稳定性试验"
+    ],
+    "usphone": "stəˈbɪləti ˈtestɪŋ",
+    "ukphone": "stəˈbɪləti ˈtestɪŋ"
+  },
+  {
+    "name": "shelf life",
+    "trans": [
+      "有效期",
+      "货架期"
+    ],
+    "usphone": "ˈʃelf laɪf",
+    "ukphone": "ˈʃelf laɪf"
+  },
+  {
+    "name": "batch record",
+    "trans": [
+      "批生产记录"
+    ],
+    "usphone": "ˈbætʃ ˌrekərd",
+    "ukphone": "ˈbætʃ ˌrekɔːd"
+  },
+  {
+    "name": "quality control",
+    "trans": [
+      "质量控制"
+    ],
+    "usphone": "ˈkwɑːləti kənˌtroʊl",
+    "ukphone": "ˈkwɒləti kənˌtrəʊl"
+  },
+  {
+    "name": "quality assurance",
+    "trans": [
+      "质量保证"
+    ],
+    "usphone": "ˈkwɑːləti əˌʃʊrəns",
+    "ukphone": "ˈkwɒləti əˌʃɔːrəns"
+  },
+  {
+    "name": "Good Manufacturing Practice",
+    "trans": [
+      "药品生产质量管理规范"
+    ],
+    "usphone": "ˈɡʊd ˌmænjəˈfæktʃərɪŋ ˈpræktɪs",
+    "ukphone": "ˈɡʊd ˌmænjuˈfæktʃərɪŋ ˈpræktɪs"
+  },
+  {
+    "name": "process validation",
+    "trans": [
+      "工艺验证"
+    ],
+    "usphone": "ˈprɑːses ˌvælɪˈdeɪʃən",
+    "ukphone": "ˈprəʊses ˌvælɪˈdeɪʃən"
+  },
+  {
+    "name": "cleanroom",
+    "trans": [
+      "洁净室",
+      "洁净区"
+    ],
+    "usphone": "ˈkliːnruːm",
+    "ukphone": "ˈkliːnruːm"
+  },
+  {
+    "name": "cold chain",
+    "trans": [
+      "冷链"
+    ],
+    "usphone": "ˈkoʊld tʃeɪn",
+    "ukphone": "ˈkəʊld tʃeɪn"
+  },
+  {
+    "name": "scale-up",
+    "trans": [
+      "工艺放大"
+    ],
+    "usphone": "ˈskeɪl ʌp",
+    "ukphone": "ˈskeɪl ʌp"
+  },
+  {
+    "name": "CDMO",
+    "trans": [
+      "合同研发生产组织"
+    ],
+    "usphone": "ˌsiː diː em ˈoʊ",
+    "ukphone": "ˌsiː diː em ˈəʊ"
+  },
+  {
+    "name": "drug substance",
+    "trans": [
+      "原液",
+      "原料药物质"
+    ],
+    "usphone": "ˈdrʌɡ ˌsʌbstəns",
+    "ukphone": "ˈdrʌɡ ˌsʌbstəns"
+  },
+  {
+    "name": "drug product",
+    "trans": [
+      "制剂成品",
+      "药品制剂"
+    ],
+    "usphone": "ˈdrʌɡ ˌprɑːdʌkt",
+    "ukphone": "ˈdrʌɡ ˌprɒdʌkt"
+  },
+  {
+    "name": "critical quality attribute",
+    "trans": [
+      "关键质量属性"
+    ],
+    "usphone": "ˈkrɪtɪkəl ˈkwɑːləti ˈætrɪbjuːt",
+    "ukphone": "ˈkrɪtɪkəl ˈkwɒləti ˈætrɪbjuːt"
+  },
+  {
+    "name": "critical process parameter",
+    "trans": [
+      "关键工艺参数"
+    ],
+    "usphone": "ˈkrɪtɪkəl ˈprɑːses pəˈræmɪtər",
+    "ukphone": "ˈkrɪtɪkəl ˈprəʊses pəˈræmɪtə"
+  },
+  {
+    "name": "out-of-specification",
+    "trans": [
+      "检验结果超标的",
+      "不符合质量标准的"
+    ],
+    "usphone": "ˌaʊt əv ˌspesɪfɪˈkeɪʃən",
+    "ukphone": "ˌaʊt əv ˌspesɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "deviation",
+    "trans": [
+      "质量偏差",
+      "工艺偏差"
+    ],
+    "usphone": "ˌdiːviˈeɪʃən",
+    "ukphone": "ˌdiːviˈeɪʃən"
+  },
+  {
+    "name": "change control",
+    "trans": [
+      "变更控制"
+    ],
+    "usphone": "ˈtʃeɪndʒ kənˌtroʊl",
+    "ukphone": "ˈtʃeɪndʒ kənˌtrəʊl"
+  },
+  {
+    "name": "certificate of analysis",
+    "trans": [
+      "检验报告书",
+      "分析证书"
+    ],
+    "usphone": "sərˈtɪfɪkət əv əˈnæləsɪs",
+    "ukphone": "səˈtɪfɪkət əv əˈnæləsɪs"
+  },
+  {
+    "name": "endotoxin",
+    "trans": [
+      "内毒素"
+    ],
+    "usphone": "ˌendoʊˈtɑːksɪn",
+    "ukphone": "ˌendəʊˈtɒksɪn"
+  },
+  {
+    "name": "bioburden",
+    "trans": [
+      "微生物负荷"
+    ],
+    "usphone": "ˈbaɪoʊˌbɜːrdən",
+    "ukphone": "ˈbaɪəʊˌbɜːdən"
+  },
+  {
+    "name": "aseptic filling",
+    "trans": [
+      "无菌灌装"
+    ],
+    "usphone": "ˌeɪˈseptɪk ˈfɪlɪŋ",
+    "ukphone": "ˌeɪˈseptɪk ˈfɪlɪŋ"
+  },
+  {
+    "name": "tangential flow filtration",
+    "trans": [
+      "切向流过滤"
+    ],
+    "usphone": "tænˈdʒenʃəl ˈfloʊ fɪlˈtreɪʃən",
+    "ukphone": "tænˈdʒenʃəl ˈfləʊ fɪlˈtreɪʃən"
+  },
+  {
+    "name": "cell bank",
+    "trans": [
+      "细胞库"
+    ],
+    "usphone": "ˈsel bæŋk",
+    "ukphone": "ˈsel bæŋk"
+  },
+  {
+    "name": "release testing",
+    "trans": [
+      "放行检验"
+    ],
+    "usphone": "rɪˈliːs ˈtestɪŋ",
+    "ukphone": "rɪˈliːs ˈtestɪŋ"
+  },
+  {
+    "name": "reference standard",
+    "trans": [
+      "对照品",
+      "参比标准品"
+    ],
+    "usphone": "ˈrefrəns ˌstændərd",
+    "ukphone": "ˈrefrəns ˌstændəd"
+  },
+  {
+    "name": "dissolution",
+    "trans": [
+      "溶出",
+      "溶出度"
+    ],
+    "usphone": "ˌdɪsəˈluːʃən",
+    "ukphone": "ˌdɪsəˈluːʃən"
+  },
+  {
+    "name": "randomized controlled trial",
+    "trans": [
+      "随机对照试验"
+    ],
+    "usphone": "ˈrændəmaɪzd kənˈtroʊld ˈtraɪəl",
+    "ukphone": "ˈrændəmaɪzd kənˈtrəʊld ˈtraɪəl"
+  },
+  {
+    "name": "double-blind",
+    "trans": [
+      "双盲的"
+    ],
+    "usphone": "ˌdʌbəl ˈblaɪnd",
+    "ukphone": "ˌdʌbl ˈblaɪnd"
+  },
+  {
+    "name": "placebo-controlled",
+    "trans": [
+      "安慰剂对照的"
+    ],
+    "usphone": "pləˈsiːboʊ kənˈtroʊld",
+    "ukphone": "pləˈsiːbəʊ kənˈtrəʊld"
+  },
+  {
+    "name": "open-label",
+    "trans": [
+      "开放标签的",
+      "非盲的"
+    ],
+    "usphone": "ˌoʊpən ˈleɪbəl",
+    "ukphone": "ˌəʊpən ˈleɪbl"
+  },
+  {
+    "name": "phase I trial",
+    "trans": [
+      "一期临床试验"
+    ],
+    "usphone": "ˈfeɪz wʌn ˈtraɪəl",
+    "ukphone": "ˈfeɪz wʌn ˈtraɪəl"
+  },
+  {
+    "name": "phase II trial",
+    "trans": [
+      "二期临床试验"
+    ],
+    "usphone": "ˈfeɪz tuː ˈtraɪəl",
+    "ukphone": "ˈfeɪz tuː ˈtraɪəl"
+  },
+  {
+    "name": "phase III trial",
+    "trans": [
+      "三期临床试验"
+    ],
+    "usphone": "ˈfeɪz θriː ˈtraɪəl",
+    "ukphone": "ˈfeɪz θriː ˈtraɪəl"
+  },
+  {
+    "name": "cohort study",
+    "trans": [
+      "队列研究"
+    ],
+    "usphone": "ˈkoʊhɔːrt ˈstʌdi",
+    "ukphone": "ˈkəʊhɔːt ˈstʌdi"
+  },
+  {
+    "name": "case-control study",
+    "trans": [
+      "病例对照研究"
+    ],
+    "usphone": "ˌkeɪs kənˈtroʊl ˈstʌdi",
+    "ukphone": "ˌkeɪs kənˈtrəʊl ˈstʌdi"
+  },
+  {
+    "name": "crossover design",
+    "trans": [
+      "交叉设计"
+    ],
+    "usphone": "ˈkrɔːsoʊvər dɪˈzaɪn",
+    "ukphone": "ˈkrɒsəʊvə dɪˈzaɪn"
+  },
+  {
+    "name": "primary endpoint",
+    "trans": [
+      "主要终点"
+    ],
+    "usphone": "ˈpraɪmeri ˈendpɔɪnt",
+    "ukphone": "ˈpraɪməri ˈendpɔɪnt"
+  },
+  {
+    "name": "secondary endpoint",
+    "trans": [
+      "次要终点"
+    ],
+    "usphone": "ˈsekənderi ˈendpɔɪnt",
+    "ukphone": "ˈsekəndəri ˈendpɔɪnt"
+  },
+  {
+    "name": "surrogate endpoint",
+    "trans": [
+      "替代终点"
+    ],
+    "usphone": "ˈsɜːrəɡət ˈendpɔɪnt",
+    "ukphone": "ˈsʌrəɡət ˈendpɔɪnt"
+  },
+  {
+    "name": "overall survival",
+    "trans": [
+      "总生存期"
+    ],
+    "usphone": "ˌoʊvərˈɔːl sərˈvaɪvəl",
+    "ukphone": "ˌəʊvərˈɔːl səˈvaɪvl"
+  },
+  {
+    "name": "progression-free survival",
+    "trans": [
+      "无进展生存期"
+    ],
+    "usphone": "prəˌɡreʃən ˌfriː sərˈvaɪvəl",
+    "ukphone": "prəˌɡreʃn ˌfriː səˈvaɪvl"
+  },
+  {
+    "name": "objective response rate",
+    "trans": [
+      "客观缓解率"
+    ],
+    "usphone": "əbˈdʒektɪv rɪˈspɑːns reɪt",
+    "ukphone": "əbˈdʒektɪv rɪˈspɒns reɪt"
+  },
+  {
+    "name": "inclusion criteria",
+    "trans": [
+      "纳入标准",
+      "入选标准"
+    ],
+    "usphone": "ɪnˈkluːʒən kraɪˈtɪriə",
+    "ukphone": "ɪnˈkluːʒn kraɪˈtɪəriə"
+  },
+  {
+    "name": "exclusion criteria",
+    "trans": [
+      "排除标准"
+    ],
+    "usphone": "ɪkˈskluːʒən kraɪˈtɪriə",
+    "ukphone": "ɪkˈskluːʒn kraɪˈtɪəriə"
+  },
+  {
+    "name": "patient enrollment",
+    "trans": [
+      "患者入组"
+    ],
+    "usphone": "ˈpeɪʃənt ɪnˈroʊlmənt",
+    "ukphone": "ˈpeɪʃnt ɪnˈrəʊlmənt"
+  },
+  {
+    "name": "randomization",
+    "trans": [
+      "随机化",
+      "随机分组"
+    ],
+    "usphone": "ˌrændəməˈzeɪʃən",
+    "ukphone": "ˌrændəmaɪˈzeɪʃn"
+  },
+  {
+    "name": "stratification",
+    "trans": [
+      "分层"
+    ],
+    "usphone": "ˌstrætəfəˈkeɪʃən",
+    "ukphone": "ˌstrætɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "statistical power",
+    "trans": [
+      "统计效能",
+      "检验效能"
+    ],
+    "usphone": "stəˈtɪstɪkəl ˈpaʊər",
+    "ukphone": "stəˈtɪstɪkl ˈpaʊə"
+  },
+  {
+    "name": "p-value",
+    "trans": [
+      "显著性概率值"
+    ],
+    "usphone": "ˈpiː ˌvæljuː",
+    "ukphone": "ˈpiː ˌvæljuː"
+  },
+  {
+    "name": "confidence interval",
+    "trans": [
+      "置信区间"
+    ],
+    "usphone": "ˈkɑːnfədəns ˈɪntərvəl",
+    "ukphone": "ˈkɒnfɪdəns ˈɪntəvl"
+  },
+  {
+    "name": "hazard ratio",
+    "trans": [
+      "风险比"
+    ],
+    "usphone": "ˈhæzərd ˈreɪʃioʊ",
+    "ukphone": "ˈhæzəd ˈreɪʃiəʊ"
+  },
+  {
+    "name": "odds ratio",
+    "trans": [
+      "比值比",
+      "优势比"
+    ],
+    "usphone": "ˈɑːdz ˌreɪʃioʊ",
+    "ukphone": "ˈɒdz ˌreɪʃiəʊ"
+  },
+  {
+    "name": "relative risk",
+    "trans": [
+      "相对危险度",
+      "相对风险"
+    ],
+    "usphone": "ˈrelətɪv ˈrɪsk",
+    "ukphone": "ˈrelətɪv ˈrɪsk"
+  },
+  {
+    "name": "sample size",
+    "trans": [
+      "样本量"
+    ],
+    "usphone": "ˈsæmpəl saɪz",
+    "ukphone": "ˈsɑːmpl saɪz"
+  },
+  {
+    "name": "effect size",
+    "trans": [
+      "效应量"
+    ],
+    "usphone": "ɪˈfekt saɪz",
+    "ukphone": "ɪˈfekt saɪz"
+  },
+  {
+    "name": "null hypothesis",
+    "trans": [
+      "原假设",
+      "零假设"
+    ],
+    "usphone": "ˈnʌl haɪˈpɑːθəsɪs",
+    "ukphone": "ˈnʌl haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "type I error",
+    "trans": [
+      "一类错误",
+      "假阳性错误"
+    ],
+    "usphone": "ˈtaɪp wʌn ˈerər",
+    "ukphone": "ˈtaɪp wʌn ˈerə"
+  },
+  {
+    "name": "interim analysis",
+    "trans": [
+      "期中分析"
+    ],
+    "usphone": "ˈɪntərɪm əˈnæləsɪs",
+    "ukphone": "ˈɪntərɪm əˈnæləsɪs"
+  },
+  {
+    "name": "intention-to-treat",
+    "trans": [
+      "意向性治疗原则"
+    ],
+    "usphone": "ɪnˌtenʃən tə ˈtriːt",
+    "ukphone": "ɪnˌtenʃn tə ˈtriːt"
+  },
+  {
+    "name": "per-protocol analysis",
+    "trans": [
+      "符合方案分析"
+    ],
+    "usphone": "pər ˈproʊtəkɔːl əˈnæləsɪs",
+    "ukphone": "pə ˈprəʊtəkɒl əˈnæləsɪs"
+  },
+  {
+    "name": "adverse event",
+    "trans": [
+      "不良事件"
+    ],
+    "usphone": "ˈædvɜːrs ɪˈvent",
+    "ukphone": "ˈædvɜːs ɪˈvent"
+  },
+  {
+    "name": "protocol deviation",
+    "trans": [
+      "方案偏离"
+    ],
+    "usphone": "ˈproʊtəkɔːl ˌdiːviˈeɪʃən",
+    "ukphone": "ˈprəʊtəkɒl ˌdiːviˈeɪʃn"
+  },
+  {
+    "name": "confounding variable",
+    "trans": [
+      "混杂变量"
+    ],
+    "usphone": "kənˈfaʊndɪŋ ˈveriəbəl",
+    "ukphone": "kənˈfaʊndɪŋ ˈveəriəbl"
+  },
+  {
+    "name": "genome",
+    "trans": [
+      "基因组"
+    ],
+    "usphone": "ˈdʒiːnoʊm",
+    "ukphone": "ˈdʒiːnəʊm"
+  },
+  {
+    "name": "transcriptome",
+    "trans": [
+      "转录组"
+    ],
+    "usphone": "trænˈskrɪptoʊm",
+    "ukphone": "trænˈskrɪptəʊm"
+  },
+  {
+    "name": "epigenetics",
+    "trans": [
+      "表观遗传学"
+    ],
+    "usphone": "ˌepɪdʒəˈnetɪks",
+    "ukphone": "ˌepɪdʒəˈnetɪks"
+  },
+  {
+    "name": "transcription factor",
+    "trans": [
+      "转录因子"
+    ],
+    "usphone": "trænˈskrɪpʃən ˈfæktər",
+    "ukphone": "trænˈskrɪpʃən ˈfæktə"
+  },
+  {
+    "name": "gene expression",
+    "trans": [
+      "基因表达"
+    ],
+    "usphone": "dʒiːn ɪkˈspreʃən",
+    "ukphone": "dʒiːn ɪkˈspreʃən"
+  },
+  {
+    "name": "promoter",
+    "trans": [
+      "启动子"
+    ],
+    "usphone": "prəˈmoʊtər",
+    "ukphone": "prəˈməʊtə"
+  },
+  {
+    "name": "enhancer",
+    "trans": [
+      "增强子"
+    ],
+    "usphone": "ɪnˈhænsər",
+    "ukphone": "ɪnˈhɑːnsə"
+  },
+  {
+    "name": "exon",
+    "trans": [
+      "外显子"
+    ],
+    "usphone": "ˈeksɑːn",
+    "ukphone": "ˈeksɒn"
+  },
+  {
+    "name": "intron",
+    "trans": [
+      "内含子"
+    ],
+    "usphone": "ˈɪntrɑːn",
+    "ukphone": "ˈɪntrɒn"
+  },
+  {
+    "name": "codon",
+    "trans": [
+      "密码子"
+    ],
+    "usphone": "ˈkoʊdɑːn",
+    "ukphone": "ˈkəʊdɒn"
+  },
+  {
+    "name": "alternative splicing",
+    "trans": [
+      "可变剪接",
+      "选择性剪接"
+    ],
+    "usphone": "ɔːlˈtɜːrnətɪv ˈsplaɪsɪŋ",
+    "ukphone": "ɔːlˈtɜːnətɪv ˈsplaɪsɪŋ"
+  },
+  {
+    "name": "CRISPR",
+    "trans": [
+      "规律间隔成簇短回文重复序列"
+    ],
+    "usphone": "ˈkrɪspər",
+    "ukphone": "ˈkrɪspə"
+  },
+  {
+    "name": "plasmid",
+    "trans": [
+      "质粒"
+    ],
+    "usphone": "ˈplæzmɪd",
+    "ukphone": "ˈplæzmɪd"
+  },
+  {
+    "name": "knockout",
+    "trans": [
+      "基因敲除"
+    ],
+    "usphone": "ˈnɑːkaʊt",
+    "ukphone": "ˈnɒkaʊt"
+  },
+  {
+    "name": "knockdown",
+    "trans": [
+      "基因敲低"
+    ],
+    "usphone": "ˈnɑːkdaʊn",
+    "ukphone": "ˈnɒkdaʊn"
+  },
+  {
+    "name": "recombinant DNA",
+    "trans": [
+      "重组脱氧核糖核酸"
+    ],
+    "usphone": "riːˈkɑːmbɪnənt ˌdiː en ˈeɪ",
+    "ukphone": "riːˈkɒmbɪnənt ˌdiː en ˈeɪ"
+  },
+  {
+    "name": "RNA-seq",
+    "trans": [
+      "转录组测序"
+    ],
+    "usphone": "ˌɑːr en ˈeɪ siːk",
+    "ukphone": "ˌɑːr en ˈeɪ siːk"
+  },
+  {
+    "name": "single-cell sequencing",
+    "trans": [
+      "单细胞测序"
+    ],
+    "usphone": "ˌsɪŋɡəl sel ˈsiːkwənsɪŋ",
+    "ukphone": "ˌsɪŋɡəl sel ˈsiːkwənsɪŋ"
+  },
+  {
+    "name": "messenger RNA",
+    "trans": [
+      "信使核糖核酸"
+    ],
+    "usphone": "ˈmesɪndʒər ˌɑːr en ˈeɪ",
+    "ukphone": "ˈmesɪndʒə ˌɑːr en ˈeɪ"
+  },
+  {
+    "name": "base editing",
+    "trans": [
+      "碱基编辑"
+    ],
+    "usphone": "beɪs ˈedɪtɪŋ",
+    "ukphone": "beɪs ˈedɪtɪŋ"
+  },
+  {
+    "name": "prime editing",
+    "trans": [
+      "先导编辑"
+    ],
+    "usphone": "praɪm ˈedɪtɪŋ",
+    "ukphone": "praɪm ˈedɪtɪŋ"
+  },
+  {
+    "name": "DNA methylation",
+    "trans": [
+      "脱氧核糖核酸甲基化"
+    ],
+    "usphone": "ˌdiː en ˈeɪ ˌmeθəˈleɪʃən",
+    "ukphone": "ˌdiː en ˈeɪ ˌmiːθaɪˈleɪʃən"
+  },
+  {
+    "name": "histone modification",
+    "trans": [
+      "组蛋白修饰"
+    ],
+    "usphone": "ˈhɪstoʊn ˌmɑːdɪfɪˈkeɪʃən",
+    "ukphone": "ˈhɪstəʊn ˌmɒdɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "chromatin",
+    "trans": [
+      "染色质"
+    ],
+    "usphone": "ˈkroʊmətɪn",
+    "ukphone": "ˈkrəʊmətɪn"
+  },
+  {
+    "name": "allele",
+    "trans": [
+      "等位基因"
+    ],
+    "usphone": "əˈliːl",
+    "ukphone": "əˈliːl"
+  },
+  {
+    "name": "genotype",
+    "trans": [
+      "基因型"
+    ],
+    "usphone": "ˈdʒiːnətaɪp",
+    "ukphone": "ˈdʒenətaɪp"
+  },
+  {
+    "name": "phenotype",
+    "trans": [
+      "表型"
+    ],
+    "usphone": "ˈfiːnətaɪp",
+    "ukphone": "ˈfiːnətaɪp"
+  },
+  {
+    "name": "point mutation",
+    "trans": [
+      "点突变"
+    ],
+    "usphone": "pɔɪnt mjuːˈteɪʃən",
+    "ukphone": "pɔɪnt mjuːˈteɪʃən"
+  },
+  {
+    "name": "frameshift",
+    "trans": [
+      "移码",
+      "移码突变"
+    ],
+    "usphone": "ˈfreɪmʃɪft",
+    "ukphone": "ˈfreɪmʃɪft"
+  },
+  {
+    "name": "open reading frame",
+    "trans": [
+      "开放阅读框"
+    ],
+    "usphone": "ˈoʊpən ˈriːdɪŋ freɪm",
+    "ukphone": "ˈəʊpən ˈriːdɪŋ freɪm"
+  },
+  {
+    "name": "reporter gene",
+    "trans": [
+      "报告基因"
+    ],
+    "usphone": "rɪˈpɔːrtər dʒiːn",
+    "ukphone": "rɪˈpɔːtə dʒiːn"
+  },
+  {
+    "name": "transfection",
+    "trans": [
+      "转染"
+    ],
+    "usphone": "trænsˈfekʃən",
+    "ukphone": "trænsˈfekʃən"
+  },
+  {
+    "name": "homologous recombination",
+    "trans": [
+      "同源重组"
+    ],
+    "usphone": "hoʊˈmɑːləɡəs ˌriːkɑːmbɪˈneɪʃən",
+    "ukphone": "hɒˈmɒləɡəs ˌriːkɒmbɪˈneɪʃən"
+  },
+  {
+    "name": "polymerase chain reaction",
+    "trans": [
+      "聚合酶链式反应"
+    ],
+    "usphone": "ˈpɑːləməreɪs tʃeɪn riˈækʃən",
+    "ukphone": "ˈpɒlɪməreɪz tʃeɪn riˈækʃən"
+  },
+  {
+    "name": "investigational new drug",
+    "trans": [
+      "研究性新药",
+      "临床试验用新药"
+    ],
+    "usphone": "ɪnˌvestɪˈɡeɪʃənəl nuː drʌɡ",
+    "ukphone": "ɪnˌvestɪˈɡeɪʃənəl njuː drʌɡ"
+  },
+  {
+    "name": "new drug application",
+    "trans": [
+      "新药上市申请"
+    ],
+    "usphone": "nuː drʌɡ ˌæplɪˈkeɪʃən",
+    "ukphone": "njuː drʌɡ ˌæplɪˈkeɪʃən"
+  },
+  {
+    "name": "biologics license application",
+    "trans": [
+      "生物制品上市许可申请"
+    ],
+    "usphone": "ˌbaɪəˈlɑːdʒɪks ˈlaɪsəns ˌæplɪˈkeɪʃən",
+    "ukphone": "ˌbaɪəˈlɒdʒɪks ˈlaɪsəns ˌæplɪˈkeɪʃən"
+  },
+  {
+    "name": "breakthrough therapy",
+    "trans": [
+      "突破性疗法"
+    ],
+    "usphone": "ˈbreɪkθruː ˈθerəpi",
+    "ukphone": "ˈbreɪkθruː ˈθerəpi"
+  },
+  {
+    "name": "orphan drug",
+    "trans": [
+      "孤儿药",
+      "罕见病药物"
+    ],
+    "usphone": "ˈɔːrfən drʌɡ",
+    "ukphone": "ˈɔːfən drʌɡ"
+  },
+  {
+    "name": "fast-track designation",
+    "trans": [
+      "快速通道资格"
+    ],
+    "usphone": "ˌfæst ˈtræk ˌdezɪɡˈneɪʃən",
+    "ukphone": "ˌfɑːst ˈtræk ˌdezɪɡˈneɪʃən"
+  },
+  {
+    "name": "priority review",
+    "trans": [
+      "优先审评"
+    ],
+    "usphone": "praɪˈɔːrəti rɪˈvjuː",
+    "ukphone": "praɪˈɒrəti rɪˈvjuː"
+  },
+  {
+    "name": "accelerated approval",
+    "trans": [
+      "加速批准"
+    ],
+    "usphone": "əkˈseləreɪtɪd əˈpruːvəl",
+    "ukphone": "əkˈseləreɪtɪd əˈpruːvəl"
+  },
+  {
+    "name": "Good Clinical Practice",
+    "trans": [
+      "药物临床试验质量管理规范"
+    ],
+    "usphone": "ɡʊd ˈklɪnɪkəl ˈpræktɪs",
+    "ukphone": "ɡʊd ˈklɪnɪkəl ˈpræktɪs"
+  },
+  {
+    "name": "Good Laboratory Practice",
+    "trans": [
+      "药物非临床研究质量管理规范"
+    ],
+    "usphone": "ɡʊd ˈlæbrəˌtɔːri ˈpræktɪs",
+    "ukphone": "ɡʊd ləˈbɒrətri ˈpræktɪs"
+  },
+  {
+    "name": "regulatory submission",
+    "trans": [
+      "监管申报",
+      "注册申报资料"
+    ],
+    "usphone": "ˈreɡjələˌtɔːri səbˈmɪʃən",
+    "ukphone": "ˈreɡjələtəri səbˈmɪʃən"
+  },
+  {
+    "name": "clinical hold",
+    "trans": [
+      "临床试验暂停令"
+    ],
+    "usphone": "ˈklɪnɪkəl hoʊld",
+    "ukphone": "ˈklɪnɪkəl həʊld"
+  },
+  {
+    "name": "label expansion",
+    "trans": [
+      "适应症扩展"
+    ],
+    "usphone": "ˈleɪbəl ɪkˈspænʃən",
+    "ukphone": "ˈleɪbəl ɪkˈspænʃən"
+  },
+  {
+    "name": "black box warning",
+    "trans": [
+      "黑框警告"
+    ],
+    "usphone": "blæk bɑːks ˈwɔːrnɪŋ",
+    "ukphone": "blæk bɒks ˈwɔːnɪŋ"
+  },
+  {
+    "name": "post-marketing surveillance",
+    "trans": [
+      "上市后监测"
+    ],
+    "usphone": "ˌpoʊst ˈmɑːrkɪtɪŋ sərˈveɪləns",
+    "ukphone": "ˌpəʊst ˈmɑːkɪtɪŋ səˈveɪləns"
+  },
+  {
+    "name": "pharmacovigilance",
+    "trans": [
+      "药物警戒"
+    ],
+    "usphone": "ˌfɑːrməkoʊˈvɪdʒələns",
+    "ukphone": "ˌfɑːməkəʊˈvɪdʒɪləns"
+  },
+  {
+    "name": "real-world evidence",
+    "trans": [
+      "真实世界证据"
+    ],
+    "usphone": "ˌriːəl ˈwɜːrld ˈevɪdəns",
+    "ukphone": "ˌrɪəl ˈwɜːld ˈevɪdəns"
+  },
+  {
+    "name": "patent cliff",
+    "trans": [
+      "专利悬崖"
+    ],
+    "usphone": "ˈpætənt klɪf",
+    "ukphone": "ˈpeɪtənt klɪf"
+  },
+  {
+    "name": "market exclusivity",
+    "trans": [
+      "市场独占期"
+    ],
+    "usphone": "ˈmɑːrkɪt ˌekskluːˈsɪvəti",
+    "ukphone": "ˈmɑːkɪt ˌekskluːˈsɪvəti"
+  },
+  {
+    "name": "biomarker",
+    "trans": [
+      "生物标志物"
+    ],
+    "usphone": "ˈbaɪoʊˌmɑːrkər",
+    "ukphone": "ˈbaɪəʊˌmɑːkə"
+  },
+  {
+    "name": "companion diagnostic",
+    "trans": [
+      "伴随诊断"
+    ],
+    "usphone": "kəmˈpænjən ˌdaɪəɡˈnɑːstɪk",
+    "ukphone": "kəmˈpænjən ˌdaɪəɡˈnɒstɪk"
+  },
+  {
+    "name": "liquid biopsy",
+    "trans": [
+      "液体活检"
+    ],
+    "usphone": "ˈlɪkwɪd ˈbaɪɑːpsi",
+    "ukphone": "ˈlɪkwɪd ˈbaɪɒpsi"
+  },
+  {
+    "name": "circulating tumor DNA",
+    "trans": [
+      "循环肿瘤脱氧核糖核酸"
+    ],
+    "usphone": "ˈsɜːrkjəleɪtɪŋ ˈtuːmər ˌdiː en ˈeɪ",
+    "ukphone": "ˈsɜːkjəleɪtɪŋ ˈtjuːmə ˌdiː en ˈeɪ"
+  },
+  {
+    "name": "tumor microenvironment",
+    "trans": [
+      "肿瘤微环境"
+    ],
+    "usphone": "ˈtuːmər ˌmaɪkroʊɪnˈvaɪrənmənt",
+    "ukphone": "ˈtjuːmə ˌmaɪkrəʊɪnˈvaɪrənmənt"
+  },
+  {
+    "name": "metastasis",
+    "trans": [
+      "转移",
+      "癌转移"
+    ],
+    "usphone": "məˈtæstəsɪs",
+    "ukphone": "məˈtæstəsɪs"
+  },
+  {
+    "name": "drug resistance",
+    "trans": [
+      "耐药性"
+    ],
+    "usphone": "drʌɡ rɪˈzɪstəns",
+    "ukphone": "drʌɡ rɪˈzɪstəns"
+  },
+  {
+    "name": "targeted therapy",
+    "trans": [
+      "靶向治疗"
+    ],
+    "usphone": "ˈtɑːrɡɪtɪd ˈθerəpi",
+    "ukphone": "ˈtɑːɡɪtɪd ˈθerəpi"
+  },
+  {
+    "name": "precision medicine",
+    "trans": [
+      "精准医疗"
+    ],
+    "usphone": "prɪˈsɪʒən ˈmedɪsən",
+    "ukphone": "prɪˈsɪʒən ˈmedsən"
+  },
+  {
+    "name": "kinase inhibitor",
+    "trans": [
+      "激酶抑制剂"
+    ],
+    "usphone": "ˈkaɪneɪs ɪnˈhɪbɪtər",
+    "ukphone": "ˈkaɪneɪz ɪnˈhɪbɪtə"
+  },
+  {
+    "name": "serious adverse event",
+    "trans": [
+      "严重不良事件"
+    ],
+    "usphone": "ˈsɪriəs ædˈvɜːrs ɪˈvent",
+    "ukphone": "ˈsɪəriəs ˈædvɜːs ɪˈvent"
+  },
+  {
+    "name": "adverse drug reaction",
+    "trans": [
+      "药物不良反应"
+    ],
+    "usphone": "ædˈvɜːrs drʌɡ riˈækʃən",
+    "ukphone": "ˈædvɜːs drʌɡ riˈækʃən"
+  },
+  {
+    "name": "dose-limiting toxicity",
+    "trans": [
+      "剂量限制性毒性"
+    ],
+    "usphone": "doʊs ˈlɪmɪtɪŋ tɑːkˈsɪsəti",
+    "ukphone": "dəʊs ˈlɪmɪtɪŋ tɒkˈsɪsəti"
+  },
+  {
+    "name": "maximum tolerated dose",
+    "trans": [
+      "最大耐受剂量"
+    ],
+    "usphone": "ˈmæksɪməm ˈtɑːləreɪtɪd doʊs",
+    "ukphone": "ˈmæksɪməm ˈtɒləreɪtɪd dəʊs"
+  },
+  {
+    "name": "informed consent",
+    "trans": [
+      "知情同意"
+    ],
+    "usphone": "ɪnˈfɔːrmd kənˈsent",
+    "ukphone": "ɪnˈfɔːmd kənˈsent"
+  },
+  {
+    "name": "institutional review board",
+    "trans": [
+      "机构审查委员会",
+      "伦理审查委员会"
+    ],
+    "usphone": "ˌɪnstɪˈtuːʃənəl rɪˈvjuː bɔːrd",
+    "ukphone": "ˌɪnstɪˈtjuːʃənəl rɪˈvjuː bɔːd"
+  },
+  {
+    "name": "clinical trial protocol",
+    "trans": [
+      "临床试验方案"
+    ],
+    "usphone": "ˈklɪnɪkəl ˈtraɪəl ˈproʊtəkɔːl",
+    "ukphone": "ˈklɪnɪkəl ˈtraɪəl ˈprəʊtəkɒl"
+  },
+  {
+    "name": "case report form",
+    "trans": [
+      "病例报告表"
+    ],
+    "usphone": "keɪs rɪˈpɔːrt fɔːrm",
+    "ukphone": "keɪs rɪˈpɔːt fɔːm"
+  },
+  {
+    "name": "principal investigator",
+    "trans": [
+      "主要研究者"
+    ],
+    "usphone": "ˈprɪnsəpəl ɪnˈvestɪɡeɪtər",
+    "ukphone": "ˈprɪnsəpəl ɪnˈvestɪɡeɪtə"
+  },
+  {
+    "name": "contract research organization",
+    "trans": [
+      "合同研究组织"
+    ],
+    "usphone": "ˈkɑːntrækt ˈriːsɜːrtʃ ˌɔːrɡənəˈzeɪʃən",
+    "ukphone": "ˈkɒntrækt rɪˈsɜːtʃ ˌɔːɡənaɪˈzeɪʃən"
+  },
+  {
+    "name": "sponsor",
+    "trans": [
+      "申办方"
+    ],
+    "usphone": "ˈspɑːnsər",
+    "ukphone": "ˈspɒnsə"
+  },
+  {
+    "name": "site monitoring",
+    "trans": [
+      "中心监查"
+    ],
+    "usphone": "saɪt ˈmɑːnɪtərɪŋ",
+    "ukphone": "saɪt ˈmɒnɪtərɪŋ"
+  },
+  {
+    "name": "source data verification",
+    "trans": [
+      "原始数据核查"
+    ],
+    "usphone": "sɔːrs ˈdeɪtə ˌverɪfɪˈkeɪʃən",
+    "ukphone": "sɔːs ˈdeɪtə ˌverɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "data monitoring committee",
+    "trans": [
+      "数据监查委员会"
+    ],
+    "usphone": "ˈdeɪtə ˈmɑːnɪtərɪŋ kəˈmɪti",
+    "ukphone": "ˈdeɪtə ˈmɒnɪtərɪŋ kəˈmɪti"
+  },
+  {
+    "name": "unblinding",
+    "trans": [
+      "揭盲"
+    ],
+    "usphone": "ʌnˈblaɪndɪŋ",
+    "ukphone": "ʌnˈblaɪndɪŋ"
+  },
+  {
+    "name": "placebo",
+    "trans": [
+      "安慰剂"
+    ],
+    "usphone": "pləˈsiːboʊ",
+    "ukphone": "pləˈsiːbəʊ"
+  },
+  {
+    "name": "safety signal",
+    "trans": [
+      "安全性信号"
+    ],
+    "usphone": "ˈseɪfti ˈsɪɡnəl",
+    "ukphone": "ˈseɪfti ˈsɪɡnəl"
+  },
+  {
+    "name": "causality assessment",
+    "trans": [
+      "因果关系评价"
+    ],
+    "usphone": "kɔːˈzæləti əˈsesmənt",
+    "ukphone": "kɔːˈzæləti əˈsesmənt"
+  },
+  {
+    "name": "risk management plan",
+    "trans": [
+      "风险管理计划"
+    ],
+    "usphone": "rɪsk ˈmænɪdʒmənt plæn",
+    "ukphone": "rɪsk ˈmænɪdʒmənt plæn"
+  },
+  {
+    "name": "contraindication",
+    "trans": [
+      "禁忌证"
+    ],
+    "usphone": "ˌkɑːntrəˌɪndɪˈkeɪʃən",
+    "ukphone": "ˌkɒntrəˌɪndɪˈkeɪʃən"
+  },
+  {
+    "name": "dropout rate",
+    "trans": [
+      "脱落率"
+    ],
+    "usphone": "ˈdrɑːpaʊt reɪt",
+    "ukphone": "ˈdrɒpaʊt reɪt"
+  },
+  {
+    "name": "per-protocol",
+    "trans": [
+      "符合方案的"
+    ],
+    "usphone": "pər ˈproʊtəkɔːl",
+    "ukphone": "pə ˈprəʊtəkɒl"
+  },
+  {
+    "name": "washout period",
+    "trans": [
+      "洗脱期"
+    ],
+    "usphone": "ˈwɑːʃaʊt ˈpɪriəd",
+    "ukphone": "ˈwɒʃaʊt ˈpɪəriəd"
+  },
+  {
+    "name": "concomitant medication",
+    "trans": [
+      "合并用药"
+    ],
+    "usphone": "kənˈkɑːmɪtənt ˌmedɪˈkeɪʃən",
+    "ukphone": "kənˈkɒmɪtənt ˌmedɪˈkeɪʃən"
+  },
+  {
+    "name": "investigational product",
+    "trans": [
+      "试验用药品"
+    ],
+    "usphone": "ɪnˌvestɪˈɡeɪʃənəl ˈprɑːdʌkt",
+    "ukphone": "ɪnˌvestɪˈɡeɪʃənəl ˈprɒdʌkt"
+  },
+  {
+    "name": "quantitative PCR",
+    "trans": [
+      "定量聚合酶链反应"
+    ],
+    "usphone": "ˈkwɑːntəteɪtɪv ˌpiː siː ˈɑːr",
+    "ukphone": "ˈkwɒntɪtətɪv ˌpiː siː ˈɑː"
+  },
+  {
+    "name": "Western blot",
+    "trans": [
+      "蛋白质印迹法"
+    ],
+    "usphone": "ˈwestərn blɑːt",
+    "ukphone": "ˈwestən blɒt"
+  },
+  {
+    "name": "ELISA",
+    "trans": [
+      "酶联免疫吸附测定"
+    ],
+    "usphone": "ɪˈlaɪzə",
+    "ukphone": "ɪˈlaɪzə"
+  },
+  {
+    "name": "flow cytometry",
+    "trans": [
+      "流式细胞术"
+    ],
+    "usphone": "floʊ saɪˈtɑːmətri",
+    "ukphone": "fləʊ saɪˈtɒmətri"
+  },
+  {
+    "name": "mass spectrometry",
+    "trans": [
+      "质谱法"
+    ],
+    "usphone": "mæs spekˈtrɑːmətri",
+    "ukphone": "mæs spekˈtrɒmətri"
+  },
+  {
+    "name": "HPLC",
+    "trans": [
+      "高效液相色谱"
+    ],
+    "usphone": "ˌeɪtʃ piː el ˈsiː",
+    "ukphone": "ˌeɪtʃ piː el ˈsiː"
+  },
+  {
+    "name": "gel electrophoresis",
+    "trans": [
+      "凝胶电泳"
+    ],
+    "usphone": "dʒel ɪˌlektroʊfəˈriːsɪs",
+    "ukphone": "dʒel ɪˌlektrəʊfəˈriːsɪs"
+  },
+  {
+    "name": "immunofluorescence",
+    "trans": [
+      "免疫荧光"
+    ],
+    "usphone": "ˌɪmjənoʊflʊˈresəns",
+    "ukphone": "ˌɪmjʊnəʊflʊəˈresəns"
+  },
+  {
+    "name": "confocal microscopy",
+    "trans": [
+      "共聚焦显微术"
+    ],
+    "usphone": "kɑːnˈfoʊkəl maɪˈkrɑːskəpi",
+    "ukphone": "kɒnˈfəʊkəl maɪˈkrɒskəpi"
+  },
+  {
+    "name": "cell culture",
+    "trans": [
+      "细胞培养"
+    ],
+    "usphone": "sel ˈkʌltʃər",
+    "ukphone": "sel ˈkʌltʃə"
+  },
+  {
+    "name": "cell line",
+    "trans": [
+      "细胞系"
+    ],
+    "usphone": "sel laɪn",
+    "ukphone": "sel laɪn"
+  },
+  {
+    "name": "assay",
+    "trans": [
+      "检测法",
+      "测定"
+    ],
+    "usphone": "ˈæseɪ",
+    "ukphone": "əˈseɪ"
+  },
+  {
+    "name": "reagent",
+    "trans": [
+      "试剂"
+    ],
+    "usphone": "riˈeɪdʒənt",
+    "ukphone": "riˈeɪdʒənt"
+  },
+  {
+    "name": "buffer solution",
+    "trans": [
+      "缓冲溶液"
+    ],
+    "usphone": "ˈbʌfər səˈluːʃən",
+    "ukphone": "ˈbʌfə səˈluːʃən"
+  },
+  {
+    "name": "centrifugation",
+    "trans": [
+      "离心"
+    ],
+    "usphone": "ˌsentrɪfjəˈɡeɪʃən",
+    "ukphone": "ˌsentrɪfjʊˈɡeɪʃən"
+  },
+  {
+    "name": "supernatant",
+    "trans": [
+      "上清液"
+    ],
+    "usphone": "ˌsuːpərˈneɪtənt",
+    "ukphone": "ˌsuːpəˈneɪtənt"
+  },
+  {
+    "name": "cell lysis",
+    "trans": [
+      "细胞裂解"
+    ],
+    "usphone": "sel ˈlaɪsɪs",
+    "ukphone": "sel ˈlaɪsɪs"
+  },
+  {
+    "name": "titration",
+    "trans": [
+      "滴定"
+    ],
+    "usphone": "taɪˈtreɪʃən",
+    "ukphone": "taɪˈtreɪʃən"
+  },
+  {
+    "name": "staining",
+    "trans": [
+      "染色"
+    ],
+    "usphone": "ˈsteɪnɪŋ",
+    "ukphone": "ˈsteɪnɪŋ"
+  },
+  {
+    "name": "incubation",
+    "trans": [
+      "孵育",
+      "温育"
+    ],
+    "usphone": "ˌɪŋkjəˈbeɪʃən",
+    "ukphone": "ˌɪŋkjʊˈbeɪʃən"
+  },
+  {
+    "name": "pipette",
+    "trans": [
+      "移液器",
+      "移液管"
+    ],
+    "usphone": "paɪˈpet",
+    "ukphone": "pɪˈpet"
+  },
+  {
+    "name": "serial dilution",
+    "trans": [
+      "系列稀释",
+      "梯度稀释"
+    ],
+    "usphone": "ˈsɪriəl daɪˈluːʃən",
+    "ukphone": "ˈsɪəriəl daɪˈluːʃən"
+  },
+  {
+    "name": "standard curve",
+    "trans": [
+      "标准曲线"
+    ],
+    "usphone": "ˈstændərd kɜːrv",
+    "ukphone": "ˈstændəd kɜːv"
+  },
+  {
+    "name": "negative control",
+    "trans": [
+      "阴性对照"
+    ],
+    "usphone": "ˈneɡətɪv kənˈtroʊl",
+    "ukphone": "ˈneɡətɪv kənˈtrəʊl"
+  },
+  {
+    "name": "DNA sequencing",
+    "trans": [
+      "脱氧核糖核酸测序",
+      "基因测序"
+    ],
+    "usphone": "ˌdiː en ˈeɪ ˈsiːkwənsɪŋ",
+    "ukphone": "ˌdiː en ˈeɪ ˈsiːkwənsɪŋ"
+  },
+  {
+    "name": "RNA extraction",
+    "trans": [
+      "核糖核酸提取"
+    ],
+    "usphone": "ˌɑːr en ˈeɪ ɪkˈstrækʃən",
+    "ukphone": "ˌɑːr en ˈeɪ ɪkˈstrækʃən"
+  },
+  {
+    "name": "enzyme kinetics",
+    "trans": [
+      "酶动力学"
+    ],
+    "usphone": "ˈenzaɪm kɪˈnetɪks",
+    "ukphone": "ˈenzaɪm kɪˈnetɪks"
+  },
+  {
+    "name": "spectrophotometer",
+    "trans": [
+      "分光光度计"
+    ],
+    "usphone": "ˌspektroʊfoʊˈtɑːmətər",
+    "ukphone": "ˌspektrəʊfəʊˈtɒmɪtə"
+  },
+  {
+    "name": "absorbance",
+    "trans": [
+      "吸光度"
+    ],
+    "usphone": "əbˈzɔːrbəns",
+    "ukphone": "əbˈzɔːbəns"
+  },
+  {
+    "name": "cryopreservation",
+    "trans": [
+      "冷冻保存"
+    ],
+    "usphone": "ˌkraɪoʊˌprezərˈveɪʃən",
+    "ukphone": "ˌkraɪəʊˌprezəˈveɪʃən"
+  },
+  {
+    "name": "cell viability",
+    "trans": [
+      "细胞活力"
+    ],
+    "usphone": "sel ˌvaɪəˈbɪləti",
+    "ukphone": "sel ˌvaɪəˈbɪləti"
+  },
+  {
+    "name": "apoptosis",
+    "trans": [
+      "细胞凋亡"
+    ],
+    "usphone": "ˌæpəpˈtoʊsɪs",
+    "ukphone": "ˌæpəpˈtəʊsɪs"
+  },
+  {
+    "name": "fluorescent probe",
+    "trans": [
+      "荧光探针"
+    ],
+    "usphone": "flʊˈresənt proʊb",
+    "ukphone": "flʊəˈresənt prəʊb"
+  },
+  {
+    "name": "biosafety cabinet",
+    "trans": [
+      "生物安全柜"
+    ],
+    "usphone": "ˌbaɪoʊˈseɪfti ˈkæbɪnət",
+    "ukphone": "ˌbaɪəʊˈseɪfti ˈkæbɪnət"
+  },
+  {
+    "name": "autoclave",
+    "trans": [
+      "高压灭菌器"
+    ],
+    "usphone": "ˈɔːtoʊkleɪv",
+    "ukphone": "ˈɔːtəkleɪv"
+  },
+  {
+    "name": "clearance",
+    "trans": [
+      "清除率"
+    ],
+    "usphone": "ˈklɪrəns",
+    "ukphone": "ˈklɪərəns"
+  },
+  {
+    "name": "volume of distribution",
+    "trans": [
+      "分布容积"
+    ],
+    "usphone": "ˈvɑːljuːm əv ˌdɪstrɪˈbjuːʃən",
+    "ukphone": "ˈvɒljuːm əv ˌdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "drug metabolism",
+    "trans": [
+      "药物代谢"
+    ],
+    "usphone": "drʌɡ məˈtæbəlɪzəm",
+    "ukphone": "drʌɡ məˈtæbəlɪzəm"
+  },
+  {
+    "name": "first-pass effect",
+    "trans": [
+      "首过效应"
+    ],
+    "usphone": "ˌfɜːrst ˈpæs ɪˌfekt",
+    "ukphone": "ˌfɜːst ˈpɑːs ɪˌfekt"
+  },
+  {
+    "name": "dose-response",
+    "trans": [
+      "剂量反应"
+    ],
+    "usphone": "ˌdoʊs rɪˈspɑːns",
+    "ukphone": "ˌdəʊs rɪˈspɒns"
+  },
+  {
+    "name": "therapeutic window",
+    "trans": [
+      "治疗窗"
+    ],
+    "usphone": "ˌθerəˈpjuːtɪk ˈwɪndoʊ",
+    "ukphone": "ˌθerəˈpjuːtɪk ˈwɪndəʊ"
+  },
+  {
+    "name": "toxicity",
+    "trans": [
+      "毒性"
+    ],
+    "usphone": "tɑːkˈsɪsəti",
+    "ukphone": "tɒkˈsɪsɪti"
+  },
+  {
+    "name": "hepatotoxicity",
+    "trans": [
+      "肝毒性"
+    ],
+    "usphone": "ˌhepətoʊtɑːkˈsɪsəti",
+    "ukphone": "ˌhepətəʊtɒkˈsɪsɪti"
+  },
+  {
+    "name": "nephrotoxicity",
+    "trans": [
+      "肾毒性"
+    ],
+    "usphone": "ˌnefroʊtɑːkˈsɪsəti",
+    "ukphone": "ˌnefrəʊtɒkˈsɪsɪti"
+  },
+  {
+    "name": "cardiotoxicity",
+    "trans": [
+      "心脏毒性"
+    ],
+    "usphone": "ˌkɑːrdioʊtɑːkˈsɪsəti",
+    "ukphone": "ˌkɑːdiəʊtɒkˈsɪsɪti"
+  },
+  {
+    "name": "genotoxicity",
+    "trans": [
+      "遗传毒性"
+    ],
+    "usphone": "ˌdʒiːnoʊtɑːkˈsɪsəti",
+    "ukphone": "ˌdʒiːnəʊtɒkˈsɪsɪti"
+  },
+  {
+    "name": "carcinogenicity",
+    "trans": [
+      "致癌性"
+    ],
+    "usphone": "ˌkɑːrsənoʊdʒəˈnɪsəti",
+    "ukphone": "ˌkɑːsɪnəʊdʒəˈnɪsɪti"
+  },
+  {
+    "name": "teratogenicity",
+    "trans": [
+      "致畸性"
+    ],
+    "usphone": "ˌterətədʒəˈnɪsəti",
+    "ukphone": "ˌterətədʒəˈnɪsɪti"
+  },
+  {
+    "name": "EC50",
+    "trans": [
+      "半数有效浓度"
+    ],
+    "usphone": "ˌiː siː ˈfɪfti",
+    "ukphone": "ˌiː siː ˈfɪfti"
+  },
+  {
+    "name": "drug-drug interaction",
+    "trans": [
+      "药物相互作用"
+    ],
+    "usphone": "ˌdrʌɡ drʌɡ ˌɪntərˈækʃən",
+    "ukphone": "ˌdrʌɡ drʌɡ ˌɪntərˈækʃən"
+  },
+  {
+    "name": "ADME",
+    "trans": [
+      "吸收、分布、代谢与排泄"
+    ],
+    "usphone": "ˌeɪ diː ˌem ˈiː",
+    "ukphone": "ˌeɪ diː ˌem ˈiː"
+  },
+  {
+    "name": "dosing regimen",
+    "trans": [
+      "给药方案"
+    ],
+    "usphone": "ˈdoʊsɪŋ ˈredʒəmən",
+    "ukphone": "ˈdəʊsɪŋ ˈredʒɪmən"
+  },
+  {
+    "name": "trough concentration",
+    "trans": [
+      "谷浓度"
+    ],
+    "usphone": "trɔːf ˌkɑːnsənˈtreɪʃən",
+    "ukphone": "trɒf ˌkɒnsənˈtreɪʃən"
+  },
+  {
+    "name": "peak concentration",
+    "trans": [
+      "峰浓度"
+    ],
+    "usphone": "piːk ˌkɑːnsənˈtreɪʃən",
+    "ukphone": "piːk ˌkɒnsənˈtreɪʃən"
+  },
+  {
+    "name": "steady state",
+    "trans": [
+      "稳态"
+    ],
+    "usphone": "ˈstedi steɪt",
+    "ukphone": "ˈstedi steɪt"
+  },
+  {
+    "name": "area under the curve",
+    "trans": [
+      "曲线下面积"
+    ],
+    "usphone": "ˈeriə ˈʌndər ðə kɜːrv",
+    "ukphone": "ˈeəriə ˈʌndə ðə kɜːv"
+  },
+  {
+    "name": "loading dose",
+    "trans": [
+      "负荷剂量"
+    ],
+    "usphone": "ˈloʊdɪŋ doʊs",
+    "ukphone": "ˈləʊdɪŋ dəʊs"
+  },
+  {
+    "name": "maintenance dose",
+    "trans": [
+      "维持剂量"
+    ],
+    "usphone": "ˈmeɪntənəns doʊs",
+    "ukphone": "ˈmeɪntənəns dəʊs"
+  },
+  {
+    "name": "protein binding",
+    "trans": [
+      "蛋白结合"
+    ],
+    "usphone": "ˈproʊtiːn ˈbaɪndɪŋ",
+    "ukphone": "ˈprəʊtiːn ˈbaɪndɪŋ"
+  },
+  {
+    "name": "metabolite",
+    "trans": [
+      "代谢产物"
+    ],
+    "usphone": "məˈtæbəlaɪt",
+    "ukphone": "məˈtæbəlaɪt"
+  },
+  {
+    "name": "prodrug",
+    "trans": [
+      "前体药物"
+    ],
+    "usphone": "ˈproʊdrʌɡ",
+    "ukphone": "ˈprəʊdrʌɡ"
+  },
+  {
+    "name": "enzyme induction",
+    "trans": [
+      "酶诱导"
+    ],
+    "usphone": "ˈenzaɪm ɪnˈdʌkʃən",
+    "ukphone": "ˈenzaɪm ɪnˈdʌkʃən"
+  },
+  {
+    "name": "receptor occupancy",
+    "trans": [
+      "受体占有率"
+    ],
+    "usphone": "rɪˈseptər ˈɑːkjəpənsi",
+    "ukphone": "rɪˈseptə ˈɒkjəpənsi"
+  }
+]

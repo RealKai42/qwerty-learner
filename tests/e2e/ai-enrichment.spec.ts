@@ -56,7 +56,7 @@ test('lazily loads notes on hover with AI attribution, hides them in dictation, 
   await expect(dialog).toBeVisible()
   await expect(dialog).toContainText('I had to cancel the order')
   await expect(dialog).toContainText('cancel an order')
-  await expect(dialog).toContainText('英式 cancelled，美式 canceled')
+  await expect(dialog).toContainText('美式 canceled，英式 cancelled')
   await expect(dialog).toContainText('搭配和提示由 AI 生成，可能有错')
 })
 
@@ -79,7 +79,7 @@ test('dictionaries without example sentences still display lazy AI notes', async
   expect(noteRequests).toEqual([])
 
   await notesBadge.hover()
-  await expect(page.getByText('an excitable puppy')).toBeVisible()
+  await expect(page.getByText('a portable charger')).toBeVisible()
   await expect(page.getByTestId('notes')).toContainText('AI 生成')
   expect(noteRequests.length).toBe(1)
 })

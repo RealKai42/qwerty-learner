@@ -1,0 +1,3890 @@
+[
+  {
+    "name": "enrollment",
+    "trans": [
+      "注册入学",
+      "在读人数"
+    ],
+    "usphone": "ɪnˈroʊlmənt",
+    "ukphone": "ɪnˈrəʊlmənt"
+  },
+  {
+    "name": "registration",
+    "trans": [
+      "注册登记",
+      "选课注册"
+    ],
+    "usphone": "ˌrɛdʒɪˈstreɪʃən",
+    "ukphone": "ˌrɛdʒɪˈstreɪʃən"
+  },
+  {
+    "name": "admission",
+    "trans": [
+      "录取",
+      "入学许可"
+    ],
+    "usphone": "ədˈmɪʃən",
+    "ukphone": "ədˈmɪʃən"
+  },
+  {
+    "name": "orientation",
+    "trans": [
+      "新生迎新培训"
+    ],
+    "usphone": "ˌɔːriɛnˈteɪʃən",
+    "ukphone": "ˌɔːriənˈteɪʃən"
+  },
+  {
+    "name": "undergraduate",
+    "trans": [
+      "本科生"
+    ],
+    "usphone": "ˌʌndərˈɡrædʒuət",
+    "ukphone": "ˌʌndəˈɡrædʒuət"
+  },
+  {
+    "name": "graduate student",
+    "trans": [
+      "研究生"
+    ],
+    "usphone": "ˈɡrædʒuət ˈstuːdənt",
+    "ukphone": "ˈɡrædʒuət ˈstjuːdənt"
+  },
+  {
+    "name": "freshman",
+    "trans": [
+      "大一新生"
+    ],
+    "usphone": "ˈfrɛʃmən",
+    "ukphone": "ˈfrɛʃmən"
+  },
+  {
+    "name": "sophomore",
+    "trans": [
+      "大二学生"
+    ],
+    "usphone": "ˈsɑːfəmɔːr",
+    "ukphone": "ˈsɒfəmɔː"
+  },
+  {
+    "name": "transfer student",
+    "trans": [
+      "转学生"
+    ],
+    "usphone": "ˈtrænsfɜːr ˈstuːdənt",
+    "ukphone": "ˈtrænsfɜː ˈstjuːdənt"
+  },
+  {
+    "name": "full-time student",
+    "trans": [
+      "全日制学生"
+    ],
+    "usphone": "ˌfʊl ˈtaɪm ˈstuːdənt",
+    "ukphone": "ˌfʊl ˈtaɪm ˈstjuːdənt"
+  },
+  {
+    "name": "major",
+    "trans": [
+      "主修专业"
+    ],
+    "usphone": "ˈmeɪdʒər",
+    "ukphone": "ˈmeɪdʒə"
+  },
+  {
+    "name": "minor",
+    "trans": [
+      "辅修专业"
+    ],
+    "usphone": "ˈmaɪnər",
+    "ukphone": "ˈmaɪnə"
+  },
+  {
+    "name": "double major",
+    "trans": [
+      "双专业"
+    ],
+    "usphone": "ˌdʌbəl ˈmeɪdʒər",
+    "ukphone": "ˌdʌbəl ˈmeɪdʒə"
+  },
+  {
+    "name": "concentration",
+    "trans": [
+      "专业方向"
+    ],
+    "usphone": "ˌkɑːnsənˈtreɪʃən",
+    "ukphone": "ˌkɒnsənˈtreɪʃən"
+  },
+  {
+    "name": "undeclared",
+    "trans": [
+      "未定专业的"
+    ],
+    "usphone": "ˌʌndɪˈklɛrd",
+    "ukphone": "ˌʌndɪˈklɛəd"
+  },
+  {
+    "name": "curriculum",
+    "trans": [
+      "课程体系"
+    ],
+    "usphone": "kəˈrɪkjələm",
+    "ukphone": "kəˈrɪkjʊləm"
+  },
+  {
+    "name": "syllabus",
+    "trans": [
+      "教学大纲"
+    ],
+    "usphone": "ˈsɪləbəs",
+    "ukphone": "ˈsɪləbəs"
+  },
+  {
+    "name": "course catalog",
+    "trans": [
+      "课程目录"
+    ],
+    "usphone": "ˈkɔːrs ˌkætəlɔːɡ",
+    "ukphone": "ˈkɔːs ˌkætəlɒɡ"
+  },
+  {
+    "name": "elective",
+    "trans": [
+      "选修课"
+    ],
+    "usphone": "ɪˈlɛktɪv",
+    "ukphone": "ɪˈlɛktɪv"
+  },
+  {
+    "name": "required course",
+    "trans": [
+      "必修课"
+    ],
+    "usphone": "rɪˈkwaɪərd kɔːrs",
+    "ukphone": "rɪˈkwaɪəd kɔːs"
+  },
+  {
+    "name": "core curriculum",
+    "trans": [
+      "核心课程"
+    ],
+    "usphone": "ˌkɔːr kəˈrɪkjələm",
+    "ukphone": "ˌkɔː kəˈrɪkjʊləm"
+  },
+  {
+    "name": "general education",
+    "trans": [
+      "通识教育"
+    ],
+    "usphone": "ˌdʒɛnərəl ˌɛdʒəˈkeɪʃən",
+    "ukphone": "ˌdʒɛnərəl ˌɛdʒʊˈkeɪʃən"
+  },
+  {
+    "name": "prerequisite",
+    "trans": [
+      "先修课程",
+      "先决条件"
+    ],
+    "usphone": "ˌpriːˈrɛkwəzɪt",
+    "ukphone": "ˌpriːˈrɛkwɪzɪt"
+  },
+  {
+    "name": "corequisite",
+    "trans": [
+      "同修课程"
+    ],
+    "usphone": "ˌkoʊˈrɛkwəzɪt",
+    "ukphone": "ˌkəʊˈrɛkwɪzɪt"
+  },
+  {
+    "name": "credit hour",
+    "trans": [
+      "学分学时"
+    ],
+    "usphone": "ˈkrɛdɪt ˌaʊər",
+    "ukphone": "ˈkrɛdɪt ˌaʊə"
+  },
+  {
+    "name": "course load",
+    "trans": [
+      "课业量",
+      "修课学分量"
+    ],
+    "usphone": "ˈkɔːrs loʊd",
+    "ukphone": "ˈkɔːs ləʊd"
+  },
+  {
+    "name": "transfer credit",
+    "trans": [
+      "转学分"
+    ],
+    "usphone": "ˈtrænsfɜːr ˌkrɛdɪt",
+    "ukphone": "ˈtrænsfɜː ˌkrɛdɪt"
+  },
+  {
+    "name": "waitlist",
+    "trans": [
+      "候补名单"
+    ],
+    "usphone": "ˈweɪtlɪst",
+    "ukphone": "ˈweɪtlɪst"
+  },
+  {
+    "name": "add-drop period",
+    "trans": [
+      "加退课期"
+    ],
+    "usphone": "ˌæd ˈdrɑːp ˌpɪriəd",
+    "ukphone": "ˌæd ˈdrɒp ˌpɪəriəd"
+  },
+  {
+    "name": "withdrawal",
+    "trans": [
+      "退课",
+      "退学"
+    ],
+    "usphone": "wɪðˈdrɔːəl",
+    "ukphone": "wɪðˈdrɔːəl"
+  },
+  {
+    "name": "audit a course",
+    "trans": [
+      "旁听课程"
+    ],
+    "usphone": "ˈɔːdɪt ə kɔːrs",
+    "ukphone": "ˈɔːdɪt ə kɔːs"
+  },
+  {
+    "name": "pass/fail",
+    "trans": [
+      "通过/不通过计分"
+    ],
+    "usphone": "ˌpæs ˈfeɪl",
+    "ukphone": "ˌpɑːs ˈfeɪl"
+  },
+  {
+    "name": "academic advisor",
+    "trans": [
+      "学业导师"
+    ],
+    "usphone": "ˌækəˈdɛmɪk ədˈvaɪzər",
+    "ukphone": "ˌækəˈdɛmɪk ədˈvaɪzə"
+  },
+  {
+    "name": "registrar",
+    "trans": [
+      "教务注册主任"
+    ],
+    "usphone": "ˈrɛdʒɪstrɑːr",
+    "ukphone": "ˌrɛdʒɪˈstrɑː"
+  },
+  {
+    "name": "tuition",
+    "trans": [
+      "学费"
+    ],
+    "usphone": "tuˈɪʃən",
+    "ukphone": "tjuˈɪʃən"
+  },
+  {
+    "name": "semester",
+    "trans": [
+      "学期"
+    ],
+    "usphone": "səˈmɛstər",
+    "ukphone": "sɪˈmɛstə"
+  },
+  {
+    "name": "quarter system",
+    "trans": [
+      "学季制"
+    ],
+    "usphone": "ˈkwɔːrtər ˌsɪstəm",
+    "ukphone": "ˈkwɔːtə ˌsɪstəm"
+  },
+  {
+    "name": "lecture",
+    "trans": [
+      "讲座课",
+      "大课"
+    ],
+    "usphone": "ˈlɛktʃər",
+    "ukphone": "ˈlɛktʃə"
+  },
+  {
+    "name": "seminar",
+    "trans": [
+      "研讨课"
+    ],
+    "usphone": "ˈsɛmɪnɑːr",
+    "ukphone": "ˈsɛmɪnɑː"
+  },
+  {
+    "name": "degree requirements",
+    "trans": [
+      "学位要求"
+    ],
+    "usphone": "dɪˈɡriː rɪˈkwaɪərmənts",
+    "ukphone": "dɪˈɡriː rɪˈkwaɪəmənts"
+  },
+  {
+    "name": "rubric",
+    "trans": [
+      "评分标准",
+      "评分细则"
+    ],
+    "usphone": "ˈruːbrɪk",
+    "ukphone": "ˈruːbrɪk"
+  },
+  {
+    "name": "term paper",
+    "trans": [
+      "学期论文"
+    ],
+    "usphone": "ˈtɜːrm ˌpeɪpər",
+    "ukphone": "ˈtɜːm ˌpeɪpə"
+  },
+  {
+    "name": "lab report",
+    "trans": [
+      "实验报告"
+    ],
+    "usphone": "ˈlæb rɪˌpɔːrt",
+    "ukphone": "ˈlæb rɪˌpɔːt"
+  },
+  {
+    "name": "midterm",
+    "trans": [
+      "期中考试"
+    ],
+    "usphone": "ˈmɪdtɜːrm",
+    "ukphone": "ˌmɪdˈtɜːm"
+  },
+  {
+    "name": "final exam",
+    "trans": [
+      "期末考试"
+    ],
+    "usphone": "ˌfaɪnəl ɪɡˈzæm",
+    "ukphone": "ˌfaɪnəl ɪɡˈzæm"
+  },
+  {
+    "name": "open-book",
+    "trans": [
+      "开卷的"
+    ],
+    "usphone": "ˌoʊpən ˈbʊk",
+    "ukphone": "ˌəʊpən ˈbʊk"
+  },
+  {
+    "name": "closed-book",
+    "trans": [
+      "闭卷的"
+    ],
+    "usphone": "ˌkloʊzd ˈbʊk",
+    "ukphone": "ˌkləʊzd ˈbʊk"
+  },
+  {
+    "name": "deadline extension",
+    "trans": [
+      "截止日期延期"
+    ],
+    "usphone": "ˈdɛdlaɪn ɪkˌstɛnʃən",
+    "ukphone": "ˈdɛdlaɪn ɪkˌstɛnʃən"
+  },
+  {
+    "name": "extra credit",
+    "trans": [
+      "附加分"
+    ],
+    "usphone": "ˌɛkstrə ˈkrɛdɪt",
+    "ukphone": "ˌɛkstrə ˈkrɛdɪt"
+  },
+  {
+    "name": "grading curve",
+    "trans": [
+      "评分曲线",
+      "按分布调分"
+    ],
+    "usphone": "ˈɡreɪdɪŋ kɜːrv",
+    "ukphone": "ˈɡreɪdɪŋ kɜːv"
+  },
+  {
+    "name": "assignment",
+    "trans": [
+      "作业",
+      "课业任务"
+    ],
+    "usphone": "əˈsaɪnmənt",
+    "ukphone": "əˈsaɪnmənt"
+  },
+  {
+    "name": "coursework",
+    "trans": [
+      "课程作业"
+    ],
+    "usphone": "ˈkɔːrswɜːrk",
+    "ukphone": "ˈkɔːswɜːk"
+  },
+  {
+    "name": "problem set",
+    "trans": [
+      "习题集",
+      "题组作业"
+    ],
+    "usphone": "ˈprɑːbləm sɛt",
+    "ukphone": "ˈprɒbləm sɛt"
+  },
+  {
+    "name": "pop quiz",
+    "trans": [
+      "突击测验"
+    ],
+    "usphone": "ˌpɑːp ˈkwɪz",
+    "ukphone": "ˌpɒp ˈkwɪz"
+  },
+  {
+    "name": "group project",
+    "trans": [
+      "小组项目"
+    ],
+    "usphone": "ˈɡruːp ˌprɑːdʒɛkt",
+    "ukphone": "ˈɡruːp ˌprɒdʒɛkt"
+  },
+  {
+    "name": "oral presentation",
+    "trans": [
+      "口头报告",
+      "课堂展示"
+    ],
+    "usphone": "ˌɔːrəl ˌprɛzənˈteɪʃən",
+    "ukphone": "ˌɔːrəl ˌprɛzənˈteɪʃən"
+  },
+  {
+    "name": "research proposal",
+    "trans": [
+      "研究计划书"
+    ],
+    "usphone": "ˈriːsɜːrtʃ prəˌpoʊzəl",
+    "ukphone": "rɪˈsɜːtʃ prəˌpəʊzəl"
+  },
+  {
+    "name": "literature review",
+    "trans": [
+      "文献综述"
+    ],
+    "usphone": "ˈlɪtərətʃər rɪˌvjuː",
+    "ukphone": "ˈlɪtrətʃə rɪˌvjuː"
+  },
+  {
+    "name": "annotated bibliography",
+    "trans": [
+      "注释书目"
+    ],
+    "usphone": "ˈænəteɪtɪd ˌbɪbliˈɑːɡrəfi",
+    "ukphone": "ˈænəteɪtɪd ˌbɪbliˈɒɡrəfi"
+  },
+  {
+    "name": "thesis statement",
+    "trans": [
+      "论点陈述",
+      "中心论点"
+    ],
+    "usphone": "ˈθiːsɪs ˌsteɪtmənt",
+    "ukphone": "ˈθiːsɪs ˌsteɪtmənt"
+  },
+  {
+    "name": "first draft",
+    "trans": [
+      "初稿"
+    ],
+    "usphone": "ˌfɜːrst ˈdræft",
+    "ukphone": "ˌfɜːst ˈdrɑːft"
+  },
+  {
+    "name": "peer review",
+    "trans": [
+      "同伴互评",
+      "同行评审"
+    ],
+    "usphone": "ˌpɪr rɪˈvjuː",
+    "ukphone": "ˌpɪə rɪˈvjuː"
+  },
+  {
+    "name": "citation",
+    "trans": [
+      "引文",
+      "引用标注"
+    ],
+    "usphone": "saɪˈteɪʃən",
+    "ukphone": "saɪˈteɪʃən"
+  },
+  {
+    "name": "plagiarism",
+    "trans": [
+      "抄袭",
+      "剽窃"
+    ],
+    "usphone": "ˈpleɪdʒəˌrɪzəm",
+    "ukphone": "ˈpleɪdʒərɪzəm"
+  },
+  {
+    "name": "academic integrity",
+    "trans": [
+      "学术诚信"
+    ],
+    "usphone": "ˌækəˈdɛmɪk ɪnˈtɛɡrəti",
+    "ukphone": "ˌækəˈdɛmɪk ɪnˈtɛɡrəti"
+  },
+  {
+    "name": "word count",
+    "trans": [
+      "字数"
+    ],
+    "usphone": "ˈwɜːrd kaʊnt",
+    "ukphone": "ˈwɜːd kaʊnt"
+  },
+  {
+    "name": "due date",
+    "trans": [
+      "截止日期"
+    ],
+    "usphone": "ˈduː deɪt",
+    "ukphone": "ˈdjuː deɪt"
+  },
+  {
+    "name": "late penalty",
+    "trans": [
+      "迟交扣分"
+    ],
+    "usphone": "ˈleɪt ˌpɛnəlti",
+    "ukphone": "ˈleɪt ˌpɛnəlti"
+  },
+  {
+    "name": "submission portal",
+    "trans": [
+      "作业提交系统"
+    ],
+    "usphone": "səbˈmɪʃən ˌpɔːrtəl",
+    "ukphone": "səbˈmɪʃən ˌpɔːtəl"
+  },
+  {
+    "name": "makeup exam",
+    "trans": [
+      "补考"
+    ],
+    "usphone": "ˈmeɪkʌp ɪɡˌzæm",
+    "ukphone": "ˈmeɪkʌp ɪɡˌzæm"
+  },
+  {
+    "name": "take-home exam",
+    "trans": [
+      "带回家完成的考试"
+    ],
+    "usphone": "ˈteɪk hoʊm ɪɡˌzæm",
+    "ukphone": "ˈteɪk həʊm ɪɡˌzæm"
+  },
+  {
+    "name": "multiple choice",
+    "trans": [
+      "选择题"
+    ],
+    "usphone": "ˌmʌltəpəl ˈtʃɔɪs",
+    "ukphone": "ˌmʌltɪpəl ˈtʃɔɪs"
+  },
+  {
+    "name": "short answer",
+    "trans": [
+      "简答题"
+    ],
+    "usphone": "ˌʃɔːrt ˈænsər",
+    "ukphone": "ˌʃɔːt ˈɑːnsə"
+  },
+  {
+    "name": "essay question",
+    "trans": [
+      "论述题"
+    ],
+    "usphone": "ˈɛseɪ ˌkwɛstʃən",
+    "ukphone": "ˈɛseɪ ˌkwɛstʃən"
+  },
+  {
+    "name": "study guide",
+    "trans": [
+      "复习指南"
+    ],
+    "usphone": "ˈstʌdi ɡaɪd",
+    "ukphone": "ˈstʌdi ɡaɪd"
+  },
+  {
+    "name": "office hours",
+    "trans": [
+      "教师答疑时间"
+    ],
+    "usphone": "ˈɔːfɪs ˌaʊərz",
+    "ukphone": "ˈɒfɪs ˌaʊəz"
+  },
+  {
+    "name": "grade breakdown",
+    "trans": [
+      "成绩构成"
+    ],
+    "usphone": "ˈɡreɪd ˌbreɪkdaʊn",
+    "ukphone": "ˈɡreɪd ˌbreɪkdaʊn"
+  },
+  {
+    "name": "participation grade",
+    "trans": [
+      "课堂参与分"
+    ],
+    "usphone": "pɑːrˌtɪsəˈpeɪʃən ɡreɪd",
+    "ukphone": "pɑːˌtɪsɪˈpeɪʃən ɡreɪd"
+  },
+  {
+    "name": "proctor",
+    "trans": [
+      "监考员",
+      "监考"
+    ],
+    "usphone": "ˈprɑːktər",
+    "ukphone": "ˈprɒktə"
+  },
+  {
+    "name": "lecture hall",
+    "trans": [
+      "阶梯教室",
+      "演讲厅"
+    ],
+    "usphone": "ˈlɛktʃər hɔːl",
+    "ukphone": "ˈlɛktʃə hɔːl"
+  },
+  {
+    "name": "lecturer",
+    "trans": [
+      "讲师"
+    ],
+    "usphone": "ˈlɛktʃərər",
+    "ukphone": "ˈlɛktʃərə"
+  },
+  {
+    "name": "professor",
+    "trans": [
+      "教授"
+    ],
+    "usphone": "prəˈfɛsər",
+    "ukphone": "prəˈfɛsə"
+  },
+  {
+    "name": "tutorial",
+    "trans": [
+      "辅导课"
+    ],
+    "usphone": "tuːˈtɔːriəl",
+    "ukphone": "tjuːˈtɔːriəl"
+  },
+  {
+    "name": "tutor",
+    "trans": [
+      "导师",
+      "辅导教师"
+    ],
+    "usphone": "ˈtuːtər",
+    "ukphone": "ˈtjuːtə"
+  },
+  {
+    "name": "workshop",
+    "trans": [
+      "实践研讨课",
+      "工作坊"
+    ],
+    "usphone": "ˈwɜːrkʃɑːp",
+    "ukphone": "ˈwɜːkʃɒp"
+  },
+  {
+    "name": "lab session",
+    "trans": [
+      "实验课"
+    ],
+    "usphone": "ˈlæb ˌsɛʃən",
+    "ukphone": "ˈlæb ˌsɛʃən"
+  },
+  {
+    "name": "teaching assistant",
+    "trans": [
+      "助教"
+    ],
+    "usphone": "ˈtiːtʃɪŋ əˌsɪstənt",
+    "ukphone": "ˈtiːtʃɪŋ əˌsɪstənt"
+  },
+  {
+    "name": "group presentation",
+    "trans": [
+      "小组展示"
+    ],
+    "usphone": "ˈɡruːp ˌpriːzɛnˈteɪʃən",
+    "ukphone": "ˈɡruːp ˌprɛzənˈteɪʃən"
+  },
+  {
+    "name": "group discussion",
+    "trans": [
+      "小组讨论"
+    ],
+    "usphone": "ˈɡruːp dɪˌskʌʃən",
+    "ukphone": "ˈɡruːp dɪˌskʌʃən"
+  },
+  {
+    "name": "class participation",
+    "trans": [
+      "课堂参与"
+    ],
+    "usphone": "ˈklæs pɑːrˌtɪsɪˈpeɪʃən",
+    "ukphone": "ˈklɑːs pɑːˌtɪsɪˈpeɪʃən"
+  },
+  {
+    "name": "handout",
+    "trans": [
+      "讲义",
+      "课堂资料"
+    ],
+    "usphone": "ˈhændaʊt",
+    "ukphone": "ˈhændaʊt"
+  },
+  {
+    "name": "attendance",
+    "trans": [
+      "出勤",
+      "出勤率"
+    ],
+    "usphone": "əˈtɛndəns",
+    "ukphone": "əˈtɛndəns"
+  },
+  {
+    "name": "sign-in sheet",
+    "trans": [
+      "签到表"
+    ],
+    "usphone": "ˈsaɪn ɪn ˌʃiːt",
+    "ukphone": "ˈsaɪn ɪn ˌʃiːt"
+  },
+  {
+    "name": "roll call",
+    "trans": [
+      "点名"
+    ],
+    "usphone": "ˈroʊl kɔːl",
+    "ukphone": "ˈrəʊl kɔːl"
+  },
+  {
+    "name": "course outline",
+    "trans": [
+      "课程提纲"
+    ],
+    "usphone": "ˈkɔːrs ˌaʊtlaɪn",
+    "ukphone": "ˈkɔːs ˌaʊtlaɪn"
+  },
+  {
+    "name": "reading list",
+    "trans": [
+      "阅读书目"
+    ],
+    "usphone": "ˈriːdɪŋ lɪst",
+    "ukphone": "ˈriːdɪŋ lɪst"
+  },
+  {
+    "name": "required reading",
+    "trans": [
+      "必读材料"
+    ],
+    "usphone": "rɪˈkwaɪərd ˈriːdɪŋ",
+    "ukphone": "rɪˈkwaɪəd ˈriːdɪŋ"
+  },
+  {
+    "name": "lecture slides",
+    "trans": [
+      "课件幻灯片"
+    ],
+    "usphone": "ˈlɛktʃər slaɪdz",
+    "ukphone": "ˈlɛktʃə slaɪdz"
+  },
+  {
+    "name": "lecture notes",
+    "trans": [
+      "课堂笔记",
+      "讲义"
+    ],
+    "usphone": "ˈlɛktʃər noʊts",
+    "ukphone": "ˈlɛktʃə nəʊts"
+  },
+  {
+    "name": "take notes",
+    "trans": [
+      "记笔记"
+    ],
+    "usphone": "ˌteɪk ˈnoʊts",
+    "ukphone": "ˌteɪk ˈnəʊts"
+  },
+  {
+    "name": "lecture recording",
+    "trans": [
+      "课程录播"
+    ],
+    "usphone": "ˈlɛktʃər rɪˌkɔːrdɪŋ",
+    "ukphone": "ˈlɛktʃə rɪˌkɔːdɪŋ"
+  },
+  {
+    "name": "guest speaker",
+    "trans": [
+      "客座主讲人"
+    ],
+    "usphone": "ˌɡɛst ˈspiːkər",
+    "ukphone": "ˌɡɛst ˈspiːkə"
+  },
+  {
+    "name": "Q&A session",
+    "trans": [
+      "问答环节"
+    ],
+    "usphone": "ˌkjuː ən ˈeɪ ˌsɛʃən",
+    "ukphone": "ˌkjuː ən ˈeɪ ˌsɛʃən"
+  },
+  {
+    "name": "raise your hand",
+    "trans": [
+      "举手"
+    ],
+    "usphone": "ˌreɪz jʊr ˈhænd",
+    "ukphone": "ˌreɪz jɔː ˈhænd"
+  },
+  {
+    "name": "ask for clarification",
+    "trans": [
+      "请求解释清楚"
+    ],
+    "usphone": "ˈæsk fər ˌklærəfəˈkeɪʃən",
+    "ukphone": "ˈɑːsk fə ˌklærɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "icebreaker",
+    "trans": [
+      "破冰活动"
+    ],
+    "usphone": "ˈaɪsˌbreɪkər",
+    "ukphone": "ˈaɪsˌbreɪkə"
+  },
+  {
+    "name": "breakout group",
+    "trans": [
+      "分组讨论小组"
+    ],
+    "usphone": "ˈbreɪkaʊt ɡruːp",
+    "ukphone": "ˈbreɪkaʊt ɡruːp"
+  },
+  {
+    "name": "case study",
+    "trans": [
+      "案例分析"
+    ],
+    "usphone": "ˈkeɪs ˌstʌdi",
+    "ukphone": "ˈkeɪs ˌstʌdi"
+  },
+  {
+    "name": "critical thinking",
+    "trans": [
+      "批判性思维"
+    ],
+    "usphone": "ˌkrɪtɪkəl ˈθɪŋkɪŋ",
+    "ukphone": "ˌkrɪtɪkəl ˈθɪŋkɪŋ"
+  },
+  {
+    "name": "peer feedback",
+    "trans": [
+      "同伴反馈"
+    ],
+    "usphone": "ˌpɪr ˈfiːdbæk",
+    "ukphone": "ˌpɪə ˈfiːdbæk"
+  },
+  {
+    "name": "make an appointment",
+    "trans": [
+      "预约"
+    ],
+    "usphone": "ˌmeɪk ən əˈpɔɪntmənt",
+    "ukphone": "ˌmeɪk ən əˈpɔɪntmənt"
+  },
+  {
+    "name": "drop-in session",
+    "trans": [
+      "免预约答疑"
+    ],
+    "usphone": "ˈdrɑːp ɪn ˌsɛʃən",
+    "ukphone": "ˈdrɒp ɪn ˌsɛʃən"
+  },
+  {
+    "name": "contact hours",
+    "trans": [
+      "课堂面授学时"
+    ],
+    "usphone": "ˈkɑːntækt ˌaʊərz",
+    "ukphone": "ˈkɒntækt ˌaʊəz"
+  },
+  {
+    "name": "module",
+    "trans": [
+      "课程模块",
+      "单元"
+    ],
+    "usphone": "ˈmɑːdʒuːl",
+    "ukphone": "ˈmɒdjuːl"
+  },
+  {
+    "name": "bibliography",
+    "trans": [
+      "参考书目",
+      "文献目录"
+    ],
+    "usphone": "ˌbɪbliˈɑɡrəfi",
+    "ukphone": "ˌbɪbliˈɒɡrəfi"
+  },
+  {
+    "name": "peer-reviewed",
+    "trans": [
+      "经同行评审的"
+    ],
+    "usphone": "ˌpɪr rɪˈvjuːd",
+    "ukphone": "ˌpɪə rɪˈvjuːd"
+  },
+  {
+    "name": "interlibrary loan",
+    "trans": [
+      "馆际互借"
+    ],
+    "usphone": "ˌɪntərˈlaɪbreri loʊn",
+    "ukphone": "ˌɪntəˈlaɪbrəri ləʊn"
+  },
+  {
+    "name": "study carrel",
+    "trans": [
+      "个人自习隔间"
+    ],
+    "usphone": "ˈstʌdi ˈkærəl",
+    "ukphone": "ˈstʌdi ˈkærəl"
+  },
+  {
+    "name": "reserve desk",
+    "trans": [
+      "指定参考书借阅台"
+    ],
+    "usphone": "rɪˈzɜːrv desk",
+    "ukphone": "rɪˈzɜːv desk"
+  },
+  {
+    "name": "thesis advisor",
+    "trans": [
+      "论文导师"
+    ],
+    "usphone": "ˈθiːsɪs ədˈvaɪzər",
+    "ukphone": "ˈθiːsɪs ədˈvaɪzə"
+  },
+  {
+    "name": "fellowship",
+    "trans": [
+      "研究奖学金"
+    ],
+    "usphone": "ˈfeloʊʃɪp",
+    "ukphone": "ˈfeləʊʃɪp"
+  },
+  {
+    "name": "academic misconduct",
+    "trans": [
+      "学术不端"
+    ],
+    "usphone": "ˌækəˈdemɪk ˌmɪsˈkɑndʌkt",
+    "ukphone": "ˌækəˈdemɪk ˌmɪsˈkɒndʌkt"
+  },
+  {
+    "name": "honor code",
+    "trans": [
+      "荣誉准则"
+    ],
+    "usphone": "ˈɑnər koʊd",
+    "ukphone": "ˈɒnə kəʊd"
+  },
+  {
+    "name": "paraphrase",
+    "trans": [
+      "改述",
+      "转述"
+    ],
+    "usphone": "ˈpærəˌfreɪz",
+    "ukphone": "ˈpærəfreɪz"
+  },
+  {
+    "name": "quotation",
+    "trans": [
+      "引语",
+      "引文"
+    ],
+    "usphone": "kwoʊˈteɪʃən",
+    "ukphone": "kwəʊˈteɪʃən"
+  },
+  {
+    "name": "footnote",
+    "trans": [
+      "脚注"
+    ],
+    "usphone": "ˈfʊtˌnoʊt",
+    "ukphone": "ˈfʊtnəʊt"
+  },
+  {
+    "name": "reference list",
+    "trans": [
+      "参考文献列表"
+    ],
+    "usphone": "ˈrefərəns lɪst",
+    "ukphone": "ˈrefərəns lɪst"
+  },
+  {
+    "name": "in-text citation",
+    "trans": [
+      "文内引用"
+    ],
+    "usphone": "ˌɪn ˈtekst saɪˈteɪʃən",
+    "ukphone": "ˌɪn ˈtekst saɪˈteɪʃən"
+  },
+  {
+    "name": "abstract",
+    "trans": [
+      "摘要"
+    ],
+    "usphone": "ˈæbstrækt",
+    "ukphone": "ˈæbstrækt"
+  },
+  {
+    "name": "dissertation",
+    "trans": [
+      "学位论文",
+      "博士论文"
+    ],
+    "usphone": "ˌdɪsərˈteɪʃən",
+    "ukphone": "ˌdɪsəˈteɪʃən"
+  },
+  {
+    "name": "methodology",
+    "trans": [
+      "研究方法",
+      "方法论"
+    ],
+    "usphone": "ˌmeθəˈdɑlədʒi",
+    "ukphone": "ˌmeθəˈdɒlədʒi"
+  },
+  {
+    "name": "hypothesis",
+    "trans": [
+      "假设"
+    ],
+    "usphone": "haɪˈpɑθəsɪs",
+    "ukphone": "haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "primary source",
+    "trans": [
+      "一手资料"
+    ],
+    "usphone": "ˈpraɪmeri sɔːrs",
+    "ukphone": "ˈpraɪməri sɔːs"
+  },
+  {
+    "name": "secondary source",
+    "trans": [
+      "二手资料"
+    ],
+    "usphone": "ˈsekənderi sɔːrs",
+    "ukphone": "ˈsekəndəri sɔːs"
+  },
+  {
+    "name": "database",
+    "trans": [
+      "数据库"
+    ],
+    "usphone": "ˈdeɪtəˌbeɪs",
+    "ukphone": "ˈdeɪtəbeɪs"
+  },
+  {
+    "name": "academic journal",
+    "trans": [
+      "学术期刊"
+    ],
+    "usphone": "ˌækəˈdemɪk ˈdʒɜːrnəl",
+    "ukphone": "ˌækəˈdemɪk ˈdʒɜːnəl"
+  },
+  {
+    "name": "call number",
+    "trans": [
+      "索书号"
+    ],
+    "usphone": "ˈkɔːl ˌnʌmbər",
+    "ukphone": "ˈkɔːl ˌnʌmbə"
+  },
+  {
+    "name": "library catalog",
+    "trans": [
+      "图书馆目录"
+    ],
+    "usphone": "ˈlaɪbreri ˈkætəlɔːɡ",
+    "ukphone": "ˈlaɪbrəri ˈkætəlɒɡ"
+  },
+  {
+    "name": "circulation desk",
+    "trans": [
+      "借还书服务台"
+    ],
+    "usphone": "ˌsɜːrkjəˈleɪʃən desk",
+    "ukphone": "ˌsɜːkjəˈleɪʃən desk"
+  },
+  {
+    "name": "overdue fine",
+    "trans": [
+      "逾期罚款"
+    ],
+    "usphone": "ˌoʊvərˈduː faɪn",
+    "ukphone": "ˌəʊvəˈdjuː faɪn"
+  },
+  {
+    "name": "renewal",
+    "trans": [
+      "续借",
+      "续期"
+    ],
+    "usphone": "rɪˈnuːəl",
+    "ukphone": "rɪˈnjuːəl"
+  },
+  {
+    "name": "special collections",
+    "trans": [
+      "特藏文献"
+    ],
+    "usphone": "ˈspeʃəl kəˈlekʃənz",
+    "ukphone": "ˈspeʃəl kəˈlekʃənz"
+  },
+  {
+    "name": "research assistant",
+    "trans": [
+      "研究助理"
+    ],
+    "usphone": "ˈriːsɜːrtʃ əˈsɪstənt",
+    "ukphone": "rɪˈsɜːtʃ əˈsɪstənt"
+  },
+  {
+    "name": "principal investigator",
+    "trans": [
+      "项目首席研究员"
+    ],
+    "usphone": "ˈprɪnsəpəl ɪnˈvestəˌɡeɪtər",
+    "ukphone": "ˈprɪnsəpəl ɪnˈvestɪɡeɪtə"
+  },
+  {
+    "name": "research grant",
+    "trans": [
+      "科研经费"
+    ],
+    "usphone": "ˈriːsɜːrtʃ ɡrænt",
+    "ukphone": "rɪˈsɜːtʃ ɡrɑːnt"
+  },
+  {
+    "name": "informed consent",
+    "trans": [
+      "知情同意"
+    ],
+    "usphone": "ɪnˈfɔːrmd kənˈsent",
+    "ukphone": "ɪnˈfɔːmd kənˈsent"
+  },
+  {
+    "name": "thesis defense",
+    "trans": [
+      "论文答辩"
+    ],
+    "usphone": "ˈθiːsɪs dɪˈfens",
+    "ukphone": "ˈθiːsɪs dɪˈfens"
+  },
+  {
+    "name": "dormitory",
+    "trans": [
+      "学生宿舍"
+    ],
+    "usphone": "ˈdɔːrmətɔːri",
+    "ukphone": "ˈdɔːmətri"
+  },
+  {
+    "name": "residence hall",
+    "trans": [
+      "宿舍楼"
+    ],
+    "usphone": "ˈrɛzɪdəns hɔːl",
+    "ukphone": "ˈrɛzɪdəns hɔːl"
+  },
+  {
+    "name": "roommate",
+    "trans": [
+      "室友"
+    ],
+    "usphone": "ˈruːmmeɪt",
+    "ukphone": "ˈruːmmeɪt"
+  },
+  {
+    "name": "suitemate",
+    "trans": [
+      "套间室友"
+    ],
+    "usphone": "ˈswiːtmeɪt",
+    "ukphone": "ˈswiːtmeɪt"
+  },
+  {
+    "name": "resident advisor",
+    "trans": [
+      "宿舍楼层管理员",
+      "生活辅导员"
+    ],
+    "usphone": "ˈrɛzɪdənt ədˈvaɪzər",
+    "ukphone": "ˈrɛzɪdənt ədˈvaɪzə"
+  },
+  {
+    "name": "off-campus housing",
+    "trans": [
+      "校外住宿"
+    ],
+    "usphone": "ˌɔːf ˈkæmpəs ˈhaʊzɪŋ",
+    "ukphone": "ˌɒf ˈkæmpəs ˈhaʊzɪŋ"
+  },
+  {
+    "name": "common room",
+    "trans": [
+      "公共休息室"
+    ],
+    "usphone": "ˈkɑːmən ruːm",
+    "ukphone": "ˈkɒmən ruːm"
+  },
+  {
+    "name": "shared kitchen",
+    "trans": [
+      "公用厨房"
+    ],
+    "usphone": "ˌʃɛrd ˈkɪtʃən",
+    "ukphone": "ˌʃeəd ˈkɪtʃɪn"
+  },
+  {
+    "name": "laundry room",
+    "trans": [
+      "洗衣房"
+    ],
+    "usphone": "ˈlɔːndri ruːm",
+    "ukphone": "ˈlɔːndri ruːm"
+  },
+  {
+    "name": "move-in day",
+    "trans": [
+      "入住日"
+    ],
+    "usphone": "ˈmuːv ɪn deɪ",
+    "ukphone": "ˈmuːv ɪn deɪ"
+  },
+  {
+    "name": "curfew",
+    "trans": [
+      "门禁时间",
+      "宵禁"
+    ],
+    "usphone": "ˈkɜːrfjuː",
+    "ukphone": "ˈkɜːfjuː"
+  },
+  {
+    "name": "quiet hours",
+    "trans": [
+      "安静时段"
+    ],
+    "usphone": "ˈkwaɪət ˈaʊərz",
+    "ukphone": "ˈkwaɪət ˈaʊəz"
+  },
+  {
+    "name": "security deposit",
+    "trans": [
+      "住房押金"
+    ],
+    "usphone": "sɪˈkjʊrəti dɪˈpɑːzɪt",
+    "ukphone": "sɪˈkjʊərəti dɪˈpɒzɪt"
+  },
+  {
+    "name": "meal plan",
+    "trans": [
+      "校园餐饮套餐"
+    ],
+    "usphone": "ˈmiːl plæn",
+    "ukphone": "ˈmiːl plæn"
+  },
+  {
+    "name": "dining hall",
+    "trans": [
+      "学生食堂"
+    ],
+    "usphone": "ˈdaɪnɪŋ hɔːl",
+    "ukphone": "ˈdaɪnɪŋ hɔːl"
+  },
+  {
+    "name": "food court",
+    "trans": [
+      "美食广场"
+    ],
+    "usphone": "ˈfuːd kɔːrt",
+    "ukphone": "ˈfuːd kɔːt"
+  },
+  {
+    "name": "student union",
+    "trans": [
+      "学生活动中心",
+      "学生会"
+    ],
+    "usphone": "ˌstuːdənt ˈjuːnjən",
+    "ukphone": "ˌstjuːdənt ˈjuːniən"
+  },
+  {
+    "name": "orientation week",
+    "trans": [
+      "迎新周"
+    ],
+    "usphone": "ˌɔːriənˈteɪʃən wiːk",
+    "ukphone": "ˌɔːriənˈteɪʃən wiːk"
+  },
+  {
+    "name": "alumni",
+    "trans": [
+      "校友"
+    ],
+    "usphone": "əˈlʌmnaɪ",
+    "ukphone": "əˈlʌmnaɪ"
+  },
+  {
+    "name": "student ID",
+    "trans": [
+      "学生证"
+    ],
+    "usphone": "ˌstuːdənt ˌaɪ ˈdiː",
+    "ukphone": "ˌstjuːdənt ˌaɪ ˈdiː"
+  },
+  {
+    "name": "campus shuttle",
+    "trans": [
+      "校园班车"
+    ],
+    "usphone": "ˈkæmpəs ˈʃʌtəl",
+    "ukphone": "ˈkæmpəs ˈʃʌtəl"
+  },
+  {
+    "name": "student club",
+    "trans": [
+      "学生社团"
+    ],
+    "usphone": "ˌstuːdənt ˈklʌb",
+    "ukphone": "ˌstjuːdənt ˈklʌb"
+  },
+  {
+    "name": "club fair",
+    "trans": [
+      "社团招新会"
+    ],
+    "usphone": "ˈklʌb fɛr",
+    "ukphone": "ˈklʌb feə"
+  },
+  {
+    "name": "membership fee",
+    "trans": [
+      "会员费"
+    ],
+    "usphone": "ˈmɛmbərʃɪp fiː",
+    "ukphone": "ˈmɛmbəʃɪp fiː"
+  },
+  {
+    "name": "extracurricular activities",
+    "trans": [
+      "课外活动"
+    ],
+    "usphone": "ˌɛkstrəkəˈrɪkjələr ækˈtɪvətiz",
+    "ukphone": "ˌɛkstrəkəˈrɪkjələr ækˈtɪvətiz"
+  },
+  {
+    "name": "student government",
+    "trans": [
+      "学生自治会"
+    ],
+    "usphone": "ˌstuːdənt ˈɡʌvərnmənt",
+    "ukphone": "ˌstjuːdənt ˈɡʌvənmənt"
+  },
+  {
+    "name": "fraternity",
+    "trans": [
+      "兄弟会"
+    ],
+    "usphone": "frəˈtɜːrnəti",
+    "ukphone": "frəˈtɜːnəti"
+  },
+  {
+    "name": "sorority",
+    "trans": [
+      "姐妹会"
+    ],
+    "usphone": "səˈrɔːrəti",
+    "ukphone": "səˈrɒrəti"
+  },
+  {
+    "name": "intramural sports",
+    "trans": [
+      "校内体育赛事"
+    ],
+    "usphone": "ˌɪntrəˈmjʊrəl spɔːrts",
+    "ukphone": "ˌɪntrəˈmjʊərəl spɔːts"
+  },
+  {
+    "name": "varsity team",
+    "trans": [
+      "校队"
+    ],
+    "usphone": "ˈvɑːrsəti tiːm",
+    "ukphone": "ˈvɑːsəti tiːm"
+  },
+  {
+    "name": "recreation center",
+    "trans": [
+      "文体活动中心"
+    ],
+    "usphone": "ˌrɛkriˈeɪʃən ˈsɛntər",
+    "ukphone": "ˌrɛkriˈeɪʃən ˈsɛntə"
+  },
+  {
+    "name": "volunteer work",
+    "trans": [
+      "志愿服务"
+    ],
+    "usphone": "ˌvɑːlənˈtɪr wɜːrk",
+    "ukphone": "ˌvɒlənˈtɪə wɜːk"
+  },
+  {
+    "name": "fundraiser",
+    "trans": [
+      "募捐活动"
+    ],
+    "usphone": "ˈfʌndreɪzər",
+    "ukphone": "ˈfʌndreɪzə"
+  },
+  {
+    "name": "homecoming",
+    "trans": [
+      "返校节"
+    ],
+    "usphone": "ˈhoʊmkʌmɪŋ",
+    "ukphone": "ˈhəʊmkʌmɪŋ"
+  },
+  {
+    "name": "peer mentor",
+    "trans": [
+      "朋辈导师"
+    ],
+    "usphone": "ˌpɪr ˈmɛntɔːr",
+    "ukphone": "ˌpɪə ˈmɛntɔː"
+  },
+  {
+    "name": "counseling center",
+    "trans": [
+      "心理咨询中心"
+    ],
+    "usphone": "ˈkaʊnsəlɪŋ ˈsɛntər",
+    "ukphone": "ˈkaʊnsəlɪŋ ˈsɛntə"
+  },
+  {
+    "name": "health center",
+    "trans": [
+      "校医院",
+      "健康中心"
+    ],
+    "usphone": "ˈhɛlθ ˌsɛntər",
+    "ukphone": "ˈhɛlθ ˌsɛntə"
+  },
+  {
+    "name": "campus security",
+    "trans": [
+      "校园安保"
+    ],
+    "usphone": "ˈkæmpəs sɪˈkjʊrəti",
+    "ukphone": "ˈkæmpəs sɪˈkjʊərəti"
+  },
+  {
+    "name": "lease agreement",
+    "trans": [
+      "租赁协议",
+      "租约"
+    ],
+    "usphone": "ˈliːs əˌɡriːmənt",
+    "ukphone": "ˈliːs əˌɡriːmənt"
+  },
+  {
+    "name": "sublet",
+    "trans": [
+      "转租",
+      "分租"
+    ],
+    "usphone": "ˌsʌbˈlɛt",
+    "ukphone": "ˌsʌbˈlet"
+  },
+  {
+    "name": "landlord",
+    "trans": [
+      "房东"
+    ],
+    "usphone": "ˈlændlɔːrd",
+    "ukphone": "ˈlændlɔːd"
+  },
+  {
+    "name": "tenant",
+    "trans": [
+      "租客",
+      "房客"
+    ],
+    "usphone": "ˈtɛnənt",
+    "ukphone": "ˈtenənt"
+  },
+  {
+    "name": "furnished",
+    "trans": [
+      "配家具的"
+    ],
+    "usphone": "ˈfɜːrnɪʃt",
+    "ukphone": "ˈfɜːnɪʃt"
+  },
+  {
+    "name": "unfurnished",
+    "trans": [
+      "不带家具的"
+    ],
+    "usphone": "ʌnˈfɜːrnɪʃt",
+    "ukphone": "ʌnˈfɜːnɪʃt"
+  },
+  {
+    "name": "studio apartment",
+    "trans": [
+      "单间公寓"
+    ],
+    "usphone": "ˈstuːdioʊ əˌpɑːrtmənt",
+    "ukphone": "ˈstjuːdiəʊ əˌpɑːtmənt"
+  },
+  {
+    "name": "move-in inspection",
+    "trans": [
+      "入住验房"
+    ],
+    "usphone": "ˈmuːv ɪn ɪnˌspɛkʃən",
+    "ukphone": "ˈmuːv ɪn ɪnˌspekʃən"
+  },
+  {
+    "name": "eviction",
+    "trans": [
+      "驱逐租户",
+      "强制迁出"
+    ],
+    "usphone": "ɪˈvɪkʃən",
+    "ukphone": "ɪˈvɪkʃən"
+  },
+  {
+    "name": "monthly rent",
+    "trans": [
+      "月租金"
+    ],
+    "usphone": "ˈmʌnθli rɛnt",
+    "ukphone": "ˈmʌnθli rent"
+  },
+  {
+    "name": "utilities",
+    "trans": [
+      "水电燃气费"
+    ],
+    "usphone": "juːˈtɪlətiz",
+    "ukphone": "juːˈtɪlətiz"
+  },
+  {
+    "name": "utility bill",
+    "trans": [
+      "水电费账单"
+    ],
+    "usphone": "juːˈtɪləti bɪl",
+    "ukphone": "juːˈtɪləti bɪl"
+  },
+  {
+    "name": "application fee",
+    "trans": [
+      "申请费"
+    ],
+    "usphone": "ˌæplɪˈkeɪʃən fiː",
+    "ukphone": "ˌæplɪˈkeɪʃən fiː"
+  },
+  {
+    "name": "credit check",
+    "trans": [
+      "信用核查"
+    ],
+    "usphone": "ˈkrɛdɪt tʃɛk",
+    "ukphone": "ˈkredɪt tʃek"
+  },
+  {
+    "name": "guarantor",
+    "trans": [
+      "担保人"
+    ],
+    "usphone": "ˌɡærənˈtɔːr",
+    "ukphone": "ˌɡærənˈtɔː"
+  },
+  {
+    "name": "co-signer",
+    "trans": [
+      "联署担保人"
+    ],
+    "usphone": "ˈkoʊˌsaɪnər",
+    "ukphone": "ˈkəʊˌsaɪnə"
+  },
+  {
+    "name": "proof of income",
+    "trans": [
+      "收入证明"
+    ],
+    "usphone": "ˌpruːf əv ˈɪnkʌm",
+    "ukphone": "ˌpruːf əv ˈɪnkʌm"
+  },
+  {
+    "name": "lease term",
+    "trans": [
+      "租期"
+    ],
+    "usphone": "ˈliːs tɜːrm",
+    "ukphone": "ˈliːs tɜːm"
+  },
+  {
+    "name": "lease renewal",
+    "trans": [
+      "续租"
+    ],
+    "usphone": "ˈliːs rɪˌnuːəl",
+    "ukphone": "ˈliːs rɪˌnjuːəl"
+  },
+  {
+    "name": "early termination",
+    "trans": [
+      "提前解约"
+    ],
+    "usphone": "ˌɜːrli ˌtɜːrmɪˈneɪʃən",
+    "ukphone": "ˌɜːli ˌtɜːmɪˈneɪʃən"
+  },
+  {
+    "name": "notice period",
+    "trans": [
+      "提前通知期"
+    ],
+    "usphone": "ˈnoʊtɪs ˌpɪriəd",
+    "ukphone": "ˈnəʊtɪs ˌpɪəriəd"
+  },
+  {
+    "name": "late fee",
+    "trans": [
+      "滞纳金"
+    ],
+    "usphone": "ˈleɪt fiː",
+    "ukphone": "ˈleɪt fiː"
+  },
+  {
+    "name": "renters insurance",
+    "trans": [
+      "租客保险"
+    ],
+    "usphone": "ˈrɛntərz ɪnˌʃʊrəns",
+    "ukphone": "ˈrentəz ɪnˌʃʊərəns"
+  },
+  {
+    "name": "maintenance request",
+    "trans": [
+      "报修申请"
+    ],
+    "usphone": "ˈmeɪntənəns rɪˌkwɛst",
+    "ukphone": "ˈmeɪntənəns rɪˌkwest"
+  },
+  {
+    "name": "property manager",
+    "trans": [
+      "物业经理"
+    ],
+    "usphone": "ˈprɑːpərti ˌmænɪdʒər",
+    "ukphone": "ˈprɒpəti ˌmænɪdʒə"
+  },
+  {
+    "name": "wear and tear",
+    "trans": [
+      "正常损耗"
+    ],
+    "usphone": "ˌwɛr ən ˈtɛr",
+    "ukphone": "ˌweər ən ˈteə"
+  },
+  {
+    "name": "property damage",
+    "trans": [
+      "财产损坏"
+    ],
+    "usphone": "ˈprɑːpərti ˌdæmɪdʒ",
+    "ukphone": "ˈprɒpəti ˌdæmɪdʒ"
+  },
+  {
+    "name": "pest control",
+    "trans": [
+      "虫害防治"
+    ],
+    "usphone": "ˈpɛst kənˌtroʊl",
+    "ukphone": "ˈpest kənˌtrəʊl"
+  },
+  {
+    "name": "pet policy",
+    "trans": [
+      "宠物规定"
+    ],
+    "usphone": "ˈpɛt ˌpɑːləsi",
+    "ukphone": "ˈpet ˌpɒləsi"
+  },
+  {
+    "name": "common area",
+    "trans": [
+      "公共区域"
+    ],
+    "usphone": "ˌkɑːmən ˈɛriə",
+    "ukphone": "ˌkɒmən ˈeəriə"
+  },
+  {
+    "name": "appliances",
+    "trans": [
+      "家用电器"
+    ],
+    "usphone": "əˈplaɪənsɪz",
+    "ukphone": "əˈplaɪənsɪz"
+  },
+  {
+    "name": "central heating",
+    "trans": [
+      "集中供暖"
+    ],
+    "usphone": "ˌsɛntrəl ˈhiːtɪŋ",
+    "ukphone": "ˌsentrəl ˈhiːtɪŋ"
+  },
+  {
+    "name": "parking permit",
+    "trans": [
+      "停车许可证"
+    ],
+    "usphone": "ˈpɑːrkɪŋ ˌpɜːrmɪt",
+    "ukphone": "ˈpɑːkɪŋ ˌpɜːmɪt"
+  },
+  {
+    "name": "neighborhood",
+    "trans": [
+      "社区",
+      "街区"
+    ],
+    "usphone": "ˈneɪbərhʊd",
+    "ukphone": "ˈneɪbəhʊd"
+  },
+  {
+    "name": "commute",
+    "trans": [
+      "通勤"
+    ],
+    "usphone": "kəˈmjuːt",
+    "ukphone": "kəˈmjuːt"
+  },
+  {
+    "name": "homestay",
+    "trans": [
+      "寄宿家庭住宿"
+    ],
+    "usphone": "ˈhoʊmsteɪ",
+    "ukphone": "ˈhəʊmsteɪ"
+  },
+  {
+    "name": "electricity",
+    "trans": [
+      "电力",
+      "电费"
+    ],
+    "usphone": "ɪˌlɛkˈtrɪsəti",
+    "ukphone": "ɪˌlɛkˈtrɪsəti"
+  },
+  {
+    "name": "water heater",
+    "trans": [
+      "热水器"
+    ],
+    "usphone": "ˈwɔːtər ˈhiːtər",
+    "ukphone": "ˈwɔːtə ˈhiːtə"
+  },
+  {
+    "name": "heating",
+    "trans": [
+      "暖气",
+      "供暖"
+    ],
+    "usphone": "ˈhiːtɪŋ",
+    "ukphone": "ˈhiːtɪŋ"
+  },
+  {
+    "name": "air conditioner",
+    "trans": [
+      "空调"
+    ],
+    "usphone": "ˈɛr kənˌdɪʃənər",
+    "ukphone": "ˈeə kənˌdɪʃənə"
+  },
+  {
+    "name": "thermostat",
+    "trans": [
+      "恒温器",
+      "温控器"
+    ],
+    "usphone": "ˈθɜːrməstæt",
+    "ukphone": "ˈθɜːməstæt"
+  },
+  {
+    "name": "radiator",
+    "trans": [
+      "暖气片"
+    ],
+    "usphone": "ˈreɪdieɪtər",
+    "ukphone": "ˈreɪdieɪtə"
+  },
+  {
+    "name": "circuit breaker",
+    "trans": [
+      "断路器",
+      "电闸"
+    ],
+    "usphone": "ˈsɜːrkət ˈbreɪkər",
+    "ukphone": "ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "fuse box",
+    "trans": [
+      "保险丝盒",
+      "配电箱"
+    ],
+    "usphone": "ˈfjuːz bɑːks",
+    "ukphone": "ˈfjuːz bɒks"
+  },
+  {
+    "name": "power outage",
+    "trans": [
+      "停电"
+    ],
+    "usphone": "ˈpaʊər ˌaʊtɪdʒ",
+    "ukphone": "ˈpaʊər ˌaʊtɪdʒ"
+  },
+  {
+    "name": "electrical outlet",
+    "trans": [
+      "电源插座"
+    ],
+    "usphone": "ɪˈlɛktrɪkəl ˈaʊtlɛt",
+    "ukphone": "ɪˈlɛktrɪkəl ˈaʊtlɛt"
+  },
+  {
+    "name": "extension cord",
+    "trans": [
+      "延长线",
+      "接线板"
+    ],
+    "usphone": "ɪkˈstɛnʃən kɔːrd",
+    "ukphone": "ɪkˈstɛnʃən kɔːd"
+  },
+  {
+    "name": "light bulb",
+    "trans": [
+      "灯泡"
+    ],
+    "usphone": "ˈlaɪt bʌlb",
+    "ukphone": "ˈlaɪt bʌlb"
+  },
+  {
+    "name": "smoke detector",
+    "trans": [
+      "烟雾报警器"
+    ],
+    "usphone": "ˈsmoʊk dɪˌtɛktər",
+    "ukphone": "ˈsməʊk dɪˌtɛktə"
+  },
+  {
+    "name": "fire extinguisher",
+    "trans": [
+      "灭火器"
+    ],
+    "usphone": "ˈfaɪər ɪkˌstɪŋɡwɪʃər",
+    "ukphone": "ˈfaɪər ɪkˌstɪŋɡwɪʃə"
+  },
+  {
+    "name": "gas leak",
+    "trans": [
+      "燃气泄漏"
+    ],
+    "usphone": "ˈɡæs liːk",
+    "ukphone": "ˈɡæs liːk"
+  },
+  {
+    "name": "clogged drain",
+    "trans": [
+      "下水道堵塞"
+    ],
+    "usphone": "klɑːɡd dreɪn",
+    "ukphone": "klɒɡd dreɪn"
+  },
+  {
+    "name": "leaky faucet",
+    "trans": [
+      "漏水的水龙头"
+    ],
+    "usphone": "ˈliːki ˈfɔːsət",
+    "ukphone": "ˈliːki ˈfɔːsɪt"
+  },
+  {
+    "name": "burst pipe",
+    "trans": [
+      "水管爆裂"
+    ],
+    "usphone": "bɜːrst paɪp",
+    "ukphone": "bɜːst paɪp"
+  },
+  {
+    "name": "water damage",
+    "trans": [
+      "水渍损坏"
+    ],
+    "usphone": "ˈwɔːtər ˌdæmɪdʒ",
+    "ukphone": "ˈwɔːtə ˌdæmɪdʒ"
+  },
+  {
+    "name": "plunger",
+    "trans": [
+      "马桶搋子"
+    ],
+    "usphone": "ˈplʌndʒər",
+    "ukphone": "ˈplʌndʒə"
+  },
+  {
+    "name": "flush the toilet",
+    "trans": [
+      "冲马桶"
+    ],
+    "usphone": "flʌʃ ðə ˈtɔɪlət",
+    "ukphone": "flʌʃ ðə ˈtɔɪlət"
+  },
+  {
+    "name": "shower head",
+    "trans": [
+      "淋浴喷头"
+    ],
+    "usphone": "ˈʃaʊər hɛd",
+    "ukphone": "ˈʃaʊə hɛd"
+  },
+  {
+    "name": "plumber",
+    "trans": [
+      "水管工"
+    ],
+    "usphone": "ˈplʌmər",
+    "ukphone": "ˈplʌmə"
+  },
+  {
+    "name": "electrician",
+    "trans": [
+      "电工"
+    ],
+    "usphone": "ɪˌlɛkˈtrɪʃən",
+    "ukphone": "ɪˌlɛkˈtrɪʃən"
+  },
+  {
+    "name": "work order",
+    "trans": [
+      "维修工单"
+    ],
+    "usphone": "ˈwɜːrk ˌɔːrdər",
+    "ukphone": "ˈwɜːk ˌɔːdə"
+  },
+  {
+    "name": "spare key",
+    "trans": [
+      "备用钥匙"
+    ],
+    "usphone": "spɛr kiː",
+    "ukphone": "speə kiː"
+  },
+  {
+    "name": "locked out",
+    "trans": [
+      "被锁在门外"
+    ],
+    "usphone": "ˌlɑːkt ˈaʊt",
+    "ukphone": "ˌlɒkt ˈaʊt"
+  },
+  {
+    "name": "washing machine",
+    "trans": [
+      "洗衣机"
+    ],
+    "usphone": "ˈwɑːʃɪŋ məˌʃiːn",
+    "ukphone": "ˈwɒʃɪŋ məˌʃiːn"
+  },
+  {
+    "name": "tumble dryer",
+    "trans": [
+      "滚筒烘干机"
+    ],
+    "usphone": "ˈtʌmbəl ˌdraɪər",
+    "ukphone": "ˈtʌmbəl ˌdraɪə"
+  },
+  {
+    "name": "trash chute",
+    "trans": [
+      "垃圾投放道"
+    ],
+    "usphone": "ˈtræʃ ʃuːt",
+    "ukphone": "ˈtræʃ ʃuːt"
+  },
+  {
+    "name": "recycling bin",
+    "trans": [
+      "可回收垃圾桶"
+    ],
+    "usphone": "riːˈsaɪklɪŋ bɪn",
+    "ukphone": "riːˈsaɪklɪŋ bɪn"
+  },
+  {
+    "name": "cockroach",
+    "trans": [
+      "蟑螂"
+    ],
+    "usphone": "ˈkɑːkroʊtʃ",
+    "ukphone": "ˈkɒkrəʊtʃ"
+  },
+  {
+    "name": "bed bugs",
+    "trans": [
+      "臭虫",
+      "床虱"
+    ],
+    "usphone": "ˈbɛd bʌɡz",
+    "ukphone": "ˈbɛd bʌɡz"
+  },
+  {
+    "name": "mold",
+    "trans": [
+      "霉菌",
+      "霉斑"
+    ],
+    "usphone": "moʊld",
+    "ukphone": "məʊld"
+  },
+  {
+    "name": "checking account",
+    "trans": [
+      "支票账户",
+      "活期账户"
+    ],
+    "usphone": "ˈtʃɛkɪŋ əˌkaʊnt",
+    "ukphone": "ˈtʃɛkɪŋ əˌkaʊnt"
+  },
+  {
+    "name": "savings account",
+    "trans": [
+      "储蓄账户"
+    ],
+    "usphone": "ˈseɪvɪŋz əˌkaʊnt",
+    "ukphone": "ˈseɪvɪŋz əˌkaʊnt"
+  },
+  {
+    "name": "wire transfer",
+    "trans": [
+      "电汇"
+    ],
+    "usphone": "ˈwaɪər ˌtrænsfɜːr",
+    "ukphone": "ˈwaɪə ˌtrænsfɜː"
+  },
+  {
+    "name": "routing number",
+    "trans": [
+      "银行路由号码"
+    ],
+    "usphone": "ˈraʊtɪŋ ˌnʌmbər",
+    "ukphone": "ˈruːtɪŋ ˌnʌmbə"
+  },
+  {
+    "name": "account number",
+    "trans": [
+      "银行账号"
+    ],
+    "usphone": "əˈkaʊnt ˌnʌmbər",
+    "ukphone": "əˈkaʊnt ˌnʌmbə"
+  },
+  {
+    "name": "credit score",
+    "trans": [
+      "信用评分"
+    ],
+    "usphone": "ˈkrɛdɪt skɔːr",
+    "ukphone": "ˈkrɛdɪt skɔː"
+  },
+  {
+    "name": "credit history",
+    "trans": [
+      "信用记录"
+    ],
+    "usphone": "ˈkrɛdɪt ˌhɪstəri",
+    "ukphone": "ˈkrɛdɪt ˌhɪstri"
+  },
+  {
+    "name": "credit card",
+    "trans": [
+      "信用卡"
+    ],
+    "usphone": "ˈkrɛdɪt kɑːrd",
+    "ukphone": "ˈkrɛdɪt kɑːd"
+  },
+  {
+    "name": "debit card",
+    "trans": [
+      "借记卡"
+    ],
+    "usphone": "ˈdɛbɪt kɑːrd",
+    "ukphone": "ˈdɛbɪt kɑːd"
+  },
+  {
+    "name": "credit limit",
+    "trans": [
+      "信用额度"
+    ],
+    "usphone": "ˈkrɛdɪt ˌlɪmɪt",
+    "ukphone": "ˈkrɛdɪt ˌlɪmɪt"
+  },
+  {
+    "name": "overdraft fee",
+    "trans": [
+      "透支费"
+    ],
+    "usphone": "ˈoʊvərdræft fiː",
+    "ukphone": "ˈəʊvədrɑːft fiː"
+  },
+  {
+    "name": "direct deposit",
+    "trans": [
+      "直接存款",
+      "工资直存"
+    ],
+    "usphone": "dəˌrɛkt dɪˈpɑːzɪt",
+    "ukphone": "dəˌrɛkt dɪˈpɒzɪt"
+  },
+  {
+    "name": "ATM",
+    "trans": [
+      "自动取款机"
+    ],
+    "usphone": "ˌeɪ tiː ˈɛm",
+    "ukphone": "ˌeɪ tiː ˈɛm"
+  },
+  {
+    "name": "deposit slip",
+    "trans": [
+      "存款单"
+    ],
+    "usphone": "dɪˈpɑːzɪt slɪp",
+    "ukphone": "dɪˈpɒzɪt slɪp"
+  },
+  {
+    "name": "account balance",
+    "trans": [
+      "账户余额"
+    ],
+    "usphone": "əˈkaʊnt ˌbæləns",
+    "ukphone": "əˈkaʊnt ˌbæləns"
+  },
+  {
+    "name": "minimum balance",
+    "trans": [
+      "最低余额"
+    ],
+    "usphone": "ˈmɪnɪməm ˌbæləns",
+    "ukphone": "ˈmɪnɪməm ˌbæləns"
+  },
+  {
+    "name": "bank statement",
+    "trans": [
+      "银行对账单"
+    ],
+    "usphone": "ˈbæŋk ˌsteɪtmənt",
+    "ukphone": "ˈbæŋk ˌsteɪtmənt"
+  },
+  {
+    "name": "monthly fee",
+    "trans": [
+      "月费"
+    ],
+    "usphone": "ˌmʌnθli ˈfiː",
+    "ukphone": "ˌmʌnθli ˈfiː"
+  },
+  {
+    "name": "interest rate",
+    "trans": [
+      "利率"
+    ],
+    "usphone": "ˈɪntrəst reɪt",
+    "ukphone": "ˈɪntrəst reɪt"
+  },
+  {
+    "name": "annual percentage rate",
+    "trans": [
+      "年利率"
+    ],
+    "usphone": "ˌænjuəl pərˈsɛntɪdʒ reɪt",
+    "ukphone": "ˌænjuəl pəˈsɛntɪdʒ reɪt"
+  },
+  {
+    "name": "minimum payment",
+    "trans": [
+      "最低还款额"
+    ],
+    "usphone": "ˌmɪnɪməm ˈpeɪmənt",
+    "ukphone": "ˌmɪnɪməm ˈpeɪmənt"
+  },
+  {
+    "name": "autopay",
+    "trans": [
+      "自动扣款"
+    ],
+    "usphone": "ˈɔːtoʊpeɪ",
+    "ukphone": "ˈɔːtəʊpeɪ"
+  },
+  {
+    "name": "mobile banking",
+    "trans": [
+      "手机银行"
+    ],
+    "usphone": "ˌmoʊbəl ˈbæŋkɪŋ",
+    "ukphone": "ˌməʊbaɪl ˈbæŋkɪŋ"
+  },
+  {
+    "name": "PIN",
+    "trans": [
+      "个人识别密码"
+    ],
+    "usphone": "pɪn",
+    "ukphone": "pɪn"
+  },
+  {
+    "name": "exchange rate",
+    "trans": [
+      "汇率"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ reɪt",
+    "ukphone": "ɪksˈtʃeɪndʒ reɪt"
+  },
+  {
+    "name": "foreign transaction fee",
+    "trans": [
+      "境外交易手续费"
+    ],
+    "usphone": "ˌfɔːrən trænˈzækʃən fiː",
+    "ukphone": "ˌfɒrən trænˈzækʃən fiː"
+  },
+  {
+    "name": "money order",
+    "trans": [
+      "汇票"
+    ],
+    "usphone": "ˈmʌni ˌɔːrdər",
+    "ukphone": "ˈmʌni ˌɔːdə"
+  },
+  {
+    "name": "cashier's check",
+    "trans": [
+      "银行本票"
+    ],
+    "usphone": "kæˈʃɪrz tʃɛk",
+    "ukphone": "kæˈʃɪəz tʃɛk"
+  },
+  {
+    "name": "budget",
+    "trans": [
+      "预算"
+    ],
+    "usphone": "ˈbʌdʒət",
+    "ukphone": "ˈbʌdʒɪt"
+  },
+  {
+    "name": "tuition payment",
+    "trans": [
+      "学费缴纳"
+    ],
+    "usphone": "tuˈɪʃən ˌpeɪmənt",
+    "ukphone": "tjuˈɪʃən ˌpeɪmənt"
+  },
+  {
+    "name": "student loan",
+    "trans": [
+      "学生贷款"
+    ],
+    "usphone": "ˈstuːdənt loʊn",
+    "ukphone": "ˈstjuːdənt ləʊn"
+  },
+  {
+    "name": "installment plan",
+    "trans": [
+      "分期付款计划"
+    ],
+    "usphone": "ɪnˈstɔːlmənt plæn",
+    "ukphone": "ɪnˈstɔːlmənt plæn"
+  },
+  {
+    "name": "cash back",
+    "trans": [
+      "现金返还"
+    ],
+    "usphone": "ˈkæʃ bæk",
+    "ukphone": "ˈkæʃ bæk"
+  },
+  {
+    "name": "refund",
+    "trans": [
+      "退款"
+    ],
+    "usphone": "ˈriːfʌnd",
+    "ukphone": "ˈriːfʌnd"
+  },
+  {
+    "name": "receipt",
+    "trans": [
+      "收据"
+    ],
+    "usphone": "rɪˈsiːt",
+    "ukphone": "rɪˈsiːt"
+  },
+  {
+    "name": "fraud alert",
+    "trans": [
+      "欺诈警报"
+    ],
+    "usphone": "ˈfrɔːd əˌlɜːrt",
+    "ukphone": "ˈfrɔːd əˌlɜːt"
+  },
+  {
+    "name": "tax return",
+    "trans": [
+      "纳税申报表"
+    ],
+    "usphone": "ˈtæks rɪˌtɜːrn",
+    "ukphone": "ˈtæks rɪˌtɜːn"
+  },
+  {
+    "name": "withholding",
+    "trans": [
+      "预扣税款"
+    ],
+    "usphone": "wɪðˈhoʊldɪŋ",
+    "ukphone": "wɪðˈhəʊldɪŋ"
+  },
+  {
+    "name": "tax refund",
+    "trans": [
+      "退税"
+    ],
+    "usphone": "ˈtæks ˌriːfʌnd",
+    "ukphone": "ˈtæks ˌriːfʌnd"
+  },
+  {
+    "name": "tax treaty",
+    "trans": [
+      "税收协定"
+    ],
+    "usphone": "ˈtæks ˌtriːti",
+    "ukphone": "ˈtæks ˌtriːti"
+  },
+  {
+    "name": "taxable income",
+    "trans": [
+      "应纳税收入"
+    ],
+    "usphone": "ˈtæksəbəl ˈɪnkʌm",
+    "ukphone": "ˈtæksəbəl ˈɪŋkʌm"
+  },
+  {
+    "name": "tax exemption",
+    "trans": [
+      "免税"
+    ],
+    "usphone": "ˈtæks ɪɡˌzɛmpʃən",
+    "ukphone": "ˈtæks ɪɡˌzempʃən"
+  },
+  {
+    "name": "filing deadline",
+    "trans": [
+      "申报截止日期"
+    ],
+    "usphone": "ˈfaɪlɪŋ ˈdɛdlaɪn",
+    "ukphone": "ˈfaɪlɪŋ ˈdedlaɪn"
+  },
+  {
+    "name": "nonresident alien",
+    "trans": [
+      "非居民外国人"
+    ],
+    "usphone": "ˌnɑːnˈrɛzɪdənt ˈeɪliən",
+    "ukphone": "ˌnɒnˈrezɪdənt ˈeɪliən"
+  },
+  {
+    "name": "pay stub",
+    "trans": [
+      "工资单"
+    ],
+    "usphone": "ˈpeɪ stʌb",
+    "ukphone": "ˈpeɪ stʌb"
+  },
+  {
+    "name": "gross pay",
+    "trans": [
+      "税前工资"
+    ],
+    "usphone": "ˌɡroʊs ˈpeɪ",
+    "ukphone": "ˌɡrəʊs ˈpeɪ"
+  },
+  {
+    "name": "net pay",
+    "trans": [
+      "税后实得工资"
+    ],
+    "usphone": "ˌnɛt ˈpeɪ",
+    "ukphone": "ˌnet ˈpeɪ"
+  },
+  {
+    "name": "social security",
+    "trans": [
+      "社会保障"
+    ],
+    "usphone": "ˌsoʊʃəl sɪˈkjʊrəti",
+    "ukphone": "ˌsəʊʃəl sɪˈkjʊərəti"
+  },
+  {
+    "name": "deductible",
+    "trans": [
+      "保险免赔额",
+      "可抵扣的"
+    ],
+    "usphone": "dɪˈdʌktəbəl",
+    "ukphone": "dɪˈdʌktəbəl"
+  },
+  {
+    "name": "copay",
+    "trans": [
+      "定额自付费用"
+    ],
+    "usphone": "ˈkoʊpeɪ",
+    "ukphone": "ˈkəʊpeɪ"
+  },
+  {
+    "name": "coinsurance",
+    "trans": [
+      "共同保险分担比例"
+    ],
+    "usphone": "ˌkoʊɪnˈʃʊrəns",
+    "ukphone": "ˌkəʊɪnˈʃʊərəns"
+  },
+  {
+    "name": "premium",
+    "trans": [
+      "保险费"
+    ],
+    "usphone": "ˈpriːmiəm",
+    "ukphone": "ˈpriːmiəm"
+  },
+  {
+    "name": "health coverage",
+    "trans": [
+      "医疗保险保障"
+    ],
+    "usphone": "ˈhɛlθ ˌkʌvərɪdʒ",
+    "ukphone": "ˈhelθ ˌkʌvərɪdʒ"
+  },
+  {
+    "name": "insurance card",
+    "trans": [
+      "保险卡"
+    ],
+    "usphone": "ɪnˈʃʊrəns kɑːrd",
+    "ukphone": "ɪnˈʃʊərəns kɑːd"
+  },
+  {
+    "name": "insurance claim",
+    "trans": [
+      "保险理赔申请"
+    ],
+    "usphone": "ɪnˈʃʊrəns kleɪm",
+    "ukphone": "ɪnˈʃʊərəns kleɪm"
+  },
+  {
+    "name": "reimbursement",
+    "trans": [
+      "报销"
+    ],
+    "usphone": "ˌriːɪmˈbɜːrsmənt",
+    "ukphone": "ˌriːɪmˈbɜːsmənt"
+  },
+  {
+    "name": "out-of-pocket",
+    "trans": [
+      "自付的"
+    ],
+    "usphone": "ˌaʊt əv ˈpɑːkɪt",
+    "ukphone": "ˌaʊt əv ˈpɒkɪt"
+  },
+  {
+    "name": "in-network provider",
+    "trans": [
+      "保险网络内医疗机构"
+    ],
+    "usphone": "ˌɪn ˈnɛtwɜːrk prəˈvaɪdər",
+    "ukphone": "ˌɪn ˈnetwɜːk prəˈvaɪdə"
+  },
+  {
+    "name": "insurance waiver",
+    "trans": [
+      "保险豁免申请"
+    ],
+    "usphone": "ɪnˈʃʊrəns ˈweɪvər",
+    "ukphone": "ɪnˈʃʊərəns ˈweɪvə"
+  },
+  {
+    "name": "renter's insurance",
+    "trans": [
+      "租客保险"
+    ],
+    "usphone": "ˈrɛntərz ɪnˌʃʊrəns",
+    "ukphone": "ˈrentəz ɪnˌʃʊərəns"
+  },
+  {
+    "name": "liability coverage",
+    "trans": [
+      "责任险保障"
+    ],
+    "usphone": "ˌlaɪəˈbɪləti ˈkʌvərɪdʒ",
+    "ukphone": "ˌlaɪəˈbɪləti ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "policy number",
+    "trans": [
+      "保单号码"
+    ],
+    "usphone": "ˈpɑːləsi ˌnʌmbər",
+    "ukphone": "ˈpɒləsi ˌnʌmbə"
+  },
+  {
+    "name": "notarized copy",
+    "trans": [
+      "经公证的副本"
+    ],
+    "usphone": "ˈnoʊtəraɪzd ˈkɑːpi",
+    "ukphone": "ˈnəʊtəraɪzd ˈkɒpi"
+  },
+  {
+    "name": "certified translation",
+    "trans": [
+      "认证翻译件"
+    ],
+    "usphone": "ˈsɜːrtɪfaɪd trænzˈleɪʃən",
+    "ukphone": "ˈsɜːtɪfaɪd trænzˈleɪʃən"
+  },
+  {
+    "name": "proof of address",
+    "trans": [
+      "地址证明"
+    ],
+    "usphone": "ˌpruːf əv ˈædrɛs",
+    "ukphone": "ˌpruːf əv əˈdres"
+  },
+  {
+    "name": "proof of enrollment",
+    "trans": [
+      "在读证明"
+    ],
+    "usphone": "ˌpruːf əv ɪnˈroʊlmənt",
+    "ukphone": "ˌpruːf əv ɪnˈrəʊlmənt"
+  },
+  {
+    "name": "photo ID",
+    "trans": [
+      "带照片的身份证件"
+    ],
+    "usphone": "ˌfoʊtoʊ ˌaɪ ˈdiː",
+    "ukphone": "ˌfəʊtəʊ ˌaɪ ˈdiː"
+  },
+  {
+    "name": "application form",
+    "trans": [
+      "申请表"
+    ],
+    "usphone": "ˌæplɪˈkeɪʃən fɔːrm",
+    "ukphone": "ˌæplɪˈkeɪʃən fɔːm"
+  },
+  {
+    "name": "supporting documents",
+    "trans": [
+      "证明材料"
+    ],
+    "usphone": "səˈpɔːrtɪŋ ˈdɑːkjəmənts",
+    "ukphone": "səˈpɔːtɪŋ ˈdɒkjʊmənts"
+  },
+  {
+    "name": "signature",
+    "trans": [
+      "签名"
+    ],
+    "usphone": "ˈsɪɡnətʃər",
+    "ukphone": "ˈsɪɡnətʃə"
+  },
+  {
+    "name": "expiration date",
+    "trans": [
+      "到期日期"
+    ],
+    "usphone": "ˌɛkspəˈreɪʃən deɪt",
+    "ukphone": "ˌekspəˈreɪʃən deɪt"
+  },
+  {
+    "name": "National Insurance number",
+    "trans": [
+      "英国国民保险号"
+    ],
+    "usphone": "ˌnæʃənəl ɪnˈʃʊrəns ˌnʌmbər",
+    "ukphone": "ˌnæʃənəl ɪnˈʃʊərəns ˌnʌmbə"
+  },
+  {
+    "name": "council tax exemption",
+    "trans": [
+      "市政税豁免"
+    ],
+    "usphone": "ˈkaʊnsəl tæks ɪɡˈzɛmpʃən",
+    "ukphone": "ˈkaʊnsəl tæks ɪɡˈzempʃən"
+  },
+  {
+    "name": "produce section",
+    "trans": [
+      "生鲜果蔬区"
+    ],
+    "usphone": "ˈproʊduːs ˈsɛkʃən",
+    "ukphone": "ˈprɒdjuːs ˈsekʃən"
+  },
+  {
+    "name": "organic",
+    "trans": [
+      "有机的"
+    ],
+    "usphone": "ɔːrˈɡænɪk",
+    "ukphone": "ɔːˈɡænɪk"
+  },
+  {
+    "name": "cilantro",
+    "trans": [
+      "香菜"
+    ],
+    "usphone": "sɪˈlæntroʊ",
+    "ukphone": "sɪˈlæntrəʊ"
+  },
+  {
+    "name": "zucchini",
+    "trans": [
+      "西葫芦"
+    ],
+    "usphone": "zuˈkiːni",
+    "ukphone": "zuˈkiːni"
+  },
+  {
+    "name": "avocado",
+    "trans": [
+      "牛油果"
+    ],
+    "usphone": "ˌævəˈkɑːdoʊ",
+    "ukphone": "ˌævəˈkɑːdəʊ"
+  },
+  {
+    "name": "whole wheat",
+    "trans": [
+      "全麦"
+    ],
+    "usphone": "ˌhoʊl ˈwiːt",
+    "ukphone": "ˌhəʊl ˈwiːt"
+  },
+  {
+    "name": "ground beef",
+    "trans": [
+      "牛肉末"
+    ],
+    "usphone": "ˌɡraʊnd ˈbiːf",
+    "ukphone": "ˌɡraʊnd ˈbiːf"
+  },
+  {
+    "name": "checkout lane",
+    "trans": [
+      "结账通道"
+    ],
+    "usphone": "ˈtʃɛkaʊt leɪn",
+    "ukphone": "ˈtʃekaʊt leɪn"
+  },
+  {
+    "name": "self-checkout",
+    "trans": [
+      "自助结账"
+    ],
+    "usphone": "ˌsɛlf ˈtʃɛkaʊt",
+    "ukphone": "ˌself ˈtʃekaʊt"
+  },
+  {
+    "name": "grocery store",
+    "trans": [
+      "食品杂货店"
+    ],
+    "usphone": "ˈɡroʊsəri stɔːr",
+    "ukphone": "ˈɡrəʊsəri stɔː"
+  },
+  {
+    "name": "shopping cart",
+    "trans": [
+      "购物车"
+    ],
+    "usphone": "ˈʃɑːpɪŋ kɑːrt",
+    "ukphone": "ˈʃɒpɪŋ kɑːt"
+  },
+  {
+    "name": "aisle",
+    "trans": [
+      "货架过道"
+    ],
+    "usphone": "aɪl",
+    "ukphone": "aɪl"
+  },
+  {
+    "name": "coupon",
+    "trans": [
+      "优惠券"
+    ],
+    "usphone": "ˈkuːpɑːn",
+    "ukphone": "ˈkuːpɒn"
+  },
+  {
+    "name": "membership card",
+    "trans": [
+      "会员卡"
+    ],
+    "usphone": "ˈmɛmbərʃɪp kɑːrd",
+    "ukphone": "ˈmembəʃɪp kɑːd"
+  },
+  {
+    "name": "paper bag",
+    "trans": [
+      "纸袋"
+    ],
+    "usphone": "ˈpeɪpər bæɡ",
+    "ukphone": "ˈpeɪpə bæɡ"
+  },
+  {
+    "name": "bell pepper",
+    "trans": [
+      "甜椒"
+    ],
+    "usphone": "ˈbɛl ˌpɛpər",
+    "ukphone": "ˈbel ˌpepə"
+  },
+  {
+    "name": "eggplant",
+    "trans": [
+      "茄子"
+    ],
+    "usphone": "ˈɛɡplænt",
+    "ukphone": "ˈeɡplɑːnt"
+  },
+  {
+    "name": "broccoli",
+    "trans": [
+      "西兰花"
+    ],
+    "usphone": "ˈbrɑːkəli",
+    "ukphone": "ˈbrɒkəli"
+  },
+  {
+    "name": "spinach",
+    "trans": [
+      "菠菜"
+    ],
+    "usphone": "ˈspɪnɪtʃ",
+    "ukphone": "ˈspɪnɪdʒ"
+  },
+  {
+    "name": "lettuce",
+    "trans": [
+      "生菜"
+    ],
+    "usphone": "ˈlɛtɪs",
+    "ukphone": "ˈletɪs"
+  },
+  {
+    "name": "cucumber",
+    "trans": [
+      "黄瓜"
+    ],
+    "usphone": "ˈkjuːkʌmbər",
+    "ukphone": "ˈkjuːkʌmbə"
+  },
+  {
+    "name": "mushroom",
+    "trans": [
+      "蘑菇"
+    ],
+    "usphone": "ˈmʌʃruːm",
+    "ukphone": "ˈmʌʃruːm"
+  },
+  {
+    "name": "scallion",
+    "trans": [
+      "小葱"
+    ],
+    "usphone": "ˈskæljən",
+    "ukphone": "ˈskæliən"
+  },
+  {
+    "name": "garlic",
+    "trans": [
+      "大蒜"
+    ],
+    "usphone": "ˈɡɑːrlɪk",
+    "ukphone": "ˈɡɑːlɪk"
+  },
+  {
+    "name": "ginger",
+    "trans": [
+      "生姜"
+    ],
+    "usphone": "ˈdʒɪndʒər",
+    "ukphone": "ˈdʒɪndʒə"
+  },
+  {
+    "name": "sweet potato",
+    "trans": [
+      "红薯"
+    ],
+    "usphone": "ˌswiːt pəˈteɪtoʊ",
+    "ukphone": "ˌswiːt pəˈteɪtəʊ"
+  },
+  {
+    "name": "blueberry",
+    "trans": [
+      "蓝莓"
+    ],
+    "usphone": "ˈbluːˌbɛri",
+    "ukphone": "ˈbluːbəri"
+  },
+  {
+    "name": "chicken breast",
+    "trans": [
+      "鸡胸肉"
+    ],
+    "usphone": "ˈtʃɪkɪn brɛst",
+    "ukphone": "ˈtʃɪkɪn brest"
+  },
+  {
+    "name": "pork belly",
+    "trans": [
+      "五花肉"
+    ],
+    "usphone": "ˈpɔːrk ˌbɛli",
+    "ukphone": "ˈpɔːk ˌbeli"
+  },
+  {
+    "name": "seafood",
+    "trans": [
+      "海鲜"
+    ],
+    "usphone": "ˈsiːfuːd",
+    "ukphone": "ˈsiːfuːd"
+  },
+  {
+    "name": "deli counter",
+    "trans": [
+      "熟食柜台"
+    ],
+    "usphone": "ˈdɛli ˌkaʊntər",
+    "ukphone": "ˈdeli ˌkaʊntə"
+  },
+  {
+    "name": "dairy products",
+    "trans": [
+      "乳制品"
+    ],
+    "usphone": "ˈdɛri ˌprɑːdʌkts",
+    "ukphone": "ˈdeəri ˌprɒdʌkts"
+  },
+  {
+    "name": "skim milk",
+    "trans": [
+      "脱脂牛奶"
+    ],
+    "usphone": "ˌskɪm ˈmɪlk",
+    "ukphone": "ˌskɪm ˈmɪlk"
+  },
+  {
+    "name": "frozen food",
+    "trans": [
+      "冷冻食品"
+    ],
+    "usphone": "ˌfroʊzən ˈfuːd",
+    "ukphone": "ˌfrəʊzən ˈfuːd"
+  },
+  {
+    "name": "canned goods",
+    "trans": [
+      "罐头食品"
+    ],
+    "usphone": "ˌkænd ˈɡʊdz",
+    "ukphone": "ˌkænd ˈɡʊdz"
+  },
+  {
+    "name": "cereal",
+    "trans": [
+      "谷物麦片"
+    ],
+    "usphone": "ˈsɪriəl",
+    "ukphone": "ˈsɪəriəl"
+  },
+  {
+    "name": "condiments",
+    "trans": [
+      "调味品",
+      "佐料"
+    ],
+    "usphone": "ˈkɑːndɪmənts",
+    "ukphone": "ˈkɒndɪmənts"
+  },
+  {
+    "name": "store brand",
+    "trans": [
+      "超市自有品牌"
+    ],
+    "usphone": "ˈstɔːr brænd",
+    "ukphone": "ˈstɔː brænd"
+  },
+  {
+    "name": "laundry detergent",
+    "trans": [
+      "洗衣液",
+      "洗衣粉"
+    ],
+    "usphone": "ˈlɔːndri dɪˈtɜːrdʒənt",
+    "ukphone": "ˈlɔːndri dɪˈtɜːdʒənt"
+  },
+  {
+    "name": "fabric softener",
+    "trans": [
+      "衣物柔顺剂"
+    ],
+    "usphone": "ˈfæbrɪk ˈsɔːfənər",
+    "ukphone": "ˈfæbrɪk ˈsɒfnə"
+  },
+  {
+    "name": "dryer sheet",
+    "trans": [
+      "烘干纸"
+    ],
+    "usphone": "ˈdraɪər ʃiːt",
+    "ukphone": "ˈdraɪə ʃiːt"
+  },
+  {
+    "name": "bleach",
+    "trans": [
+      "漂白剂"
+    ],
+    "usphone": "bliːtʃ",
+    "ukphone": "bliːtʃ"
+  },
+  {
+    "name": "stain remover",
+    "trans": [
+      "去渍剂"
+    ],
+    "usphone": "ˈsteɪn rɪˌmuːvər",
+    "ukphone": "ˈsteɪn rɪˌmuːvə"
+  },
+  {
+    "name": "laundry basket",
+    "trans": [
+      "脏衣篮"
+    ],
+    "usphone": "ˈlɔːndri ˌbæskɪt",
+    "ukphone": "ˈlɔːndri ˌbɑːskɪt"
+  },
+  {
+    "name": "laundromat",
+    "trans": [
+      "自助洗衣店"
+    ],
+    "usphone": "ˈlɔːndrəmæt",
+    "ukphone": "ˈlɔːndrəmæt"
+  },
+  {
+    "name": "dry cleaning",
+    "trans": [
+      "干洗"
+    ],
+    "usphone": "ˌdraɪ ˈkliːnɪŋ",
+    "ukphone": "ˌdraɪ ˈkliːnɪŋ"
+  },
+  {
+    "name": "dish soap",
+    "trans": [
+      "洗洁精"
+    ],
+    "usphone": "ˈdɪʃ soʊp",
+    "ukphone": "ˈdɪʃ səʊp"
+  },
+  {
+    "name": "sponge",
+    "trans": [
+      "清洁海绵"
+    ],
+    "usphone": "spʌndʒ",
+    "ukphone": "spʌndʒ"
+  },
+  {
+    "name": "paper towel",
+    "trans": [
+      "厨房纸巾"
+    ],
+    "usphone": "ˌpeɪpər ˈtaʊəl",
+    "ukphone": "ˌpeɪpə ˈtaʊəl"
+  },
+  {
+    "name": "toilet paper",
+    "trans": [
+      "卫生纸"
+    ],
+    "usphone": "ˈtɔɪlət ˌpeɪpər",
+    "ukphone": "ˈtɔɪlət ˌpeɪpə"
+  },
+  {
+    "name": "trash bag",
+    "trans": [
+      "垃圾袋"
+    ],
+    "usphone": "ˈtræʃ bæɡ",
+    "ukphone": "ˈtræʃ bæɡ"
+  },
+  {
+    "name": "disinfectant wipes",
+    "trans": [
+      "消毒湿巾"
+    ],
+    "usphone": "ˌdɪsɪnˈfɛktənt waɪps",
+    "ukphone": "ˌdɪsɪnˈfɛktənt waɪps"
+  },
+  {
+    "name": "broom",
+    "trans": [
+      "扫帚"
+    ],
+    "usphone": "bruːm",
+    "ukphone": "bruːm"
+  },
+  {
+    "name": "dustpan",
+    "trans": [
+      "簸箕"
+    ],
+    "usphone": "ˈdʌstpæn",
+    "ukphone": "ˈdʌstpæn"
+  },
+  {
+    "name": "mop",
+    "trans": [
+      "拖把"
+    ],
+    "usphone": "mɑːp",
+    "ukphone": "mɒp"
+  },
+  {
+    "name": "vacuum cleaner",
+    "trans": [
+      "吸尘器"
+    ],
+    "usphone": "ˈvækjuːm ˌkliːnər",
+    "ukphone": "ˈvækjuːm ˌkliːnə"
+  },
+  {
+    "name": "batteries",
+    "trans": [
+      "电池"
+    ],
+    "usphone": "ˈbætəriz",
+    "ukphone": "ˈbætəriz"
+  },
+  {
+    "name": "hanger",
+    "trans": [
+      "衣架"
+    ],
+    "usphone": "ˈhæŋər",
+    "ukphone": "ˈhæŋə"
+  },
+  {
+    "name": "toiletries",
+    "trans": [
+      "洗漱用品"
+    ],
+    "usphone": "ˈtɔɪlətriz",
+    "ukphone": "ˈtɔɪlətriz"
+  },
+  {
+    "name": "grocery run",
+    "trans": [
+      "去超市采购"
+    ],
+    "usphone": "ˈɡroʊsəri rʌn",
+    "ukphone": "ˈɡrəʊsəri rʌn"
+  },
+  {
+    "name": "convenience store",
+    "trans": [
+      "便利店"
+    ],
+    "usphone": "kənˈviːniəns stɔːr",
+    "ukphone": "kənˈviːniəns stɔː"
+  },
+  {
+    "name": "hardware store",
+    "trans": [
+      "五金店"
+    ],
+    "usphone": "ˈhɑːrdwer stɔːr",
+    "ukphone": "ˈhɑːdweə stɔː"
+  },
+  {
+    "name": "thrift shop",
+    "trans": [
+      "二手店",
+      "旧货店"
+    ],
+    "usphone": "ˈθrɪft ʃɑːp",
+    "ukphone": "ˈθrɪft ʃɒp"
+  },
+  {
+    "name": "pharmacy",
+    "trans": [
+      "药房"
+    ],
+    "usphone": "ˈfɑːrməsi",
+    "ukphone": "ˈfɑːməsi"
+  },
+  {
+    "name": "post office",
+    "trans": [
+      "邮局"
+    ],
+    "usphone": "ˈpoʊst ˌɔːfɪs",
+    "ukphone": "ˈpəʊst ˌɒfɪs"
+  },
+  {
+    "name": "postage stamp",
+    "trans": [
+      "邮票"
+    ],
+    "usphone": "ˈpoʊstɪdʒ stæmp",
+    "ukphone": "ˈpəʊstɪdʒ stæmp"
+  },
+  {
+    "name": "zip code",
+    "trans": [
+      "邮政编码"
+    ],
+    "usphone": "ˈzɪp koʊd",
+    "ukphone": "ˈzɪp kəʊd"
+  },
+  {
+    "name": "tracking number",
+    "trans": [
+      "快递单号"
+    ],
+    "usphone": "ˈtrækɪŋ ˌnʌmbər",
+    "ukphone": "ˈtrækɪŋ ˌnʌmbə"
+  },
+  {
+    "name": "parcel locker",
+    "trans": [
+      "快递柜"
+    ],
+    "usphone": "ˈpɑːrsəl ˌlɑːkər",
+    "ukphone": "ˈpɑːsəl ˌlɒkə"
+  },
+  {
+    "name": "package pickup",
+    "trans": [
+      "包裹领取"
+    ],
+    "usphone": "ˈpækɪdʒ ˈpɪkʌp",
+    "ukphone": "ˈpækɪdʒ ˈpɪkʌp"
+  },
+  {
+    "name": "return label",
+    "trans": [
+      "退货标签"
+    ],
+    "usphone": "rɪˈtɜːrn ˌleɪbəl",
+    "ukphone": "rɪˈtɜːn ˌleɪbəl"
+  },
+  {
+    "name": "key duplication",
+    "trans": [
+      "配钥匙"
+    ],
+    "usphone": "ˈkiː ˌduːplɪˈkeɪʃən",
+    "ukphone": "ˈkiː ˌdjuːplɪˈkeɪʃən"
+  },
+  {
+    "name": "run errands",
+    "trans": [
+      "外出办事",
+      "跑腿"
+    ],
+    "usphone": "ˌrʌn ˈɛrəndz",
+    "ukphone": "ˌrʌn ˈɛrəndz"
+  },
+  {
+    "name": "DMV",
+    "trans": [
+      "车辆管理局"
+    ],
+    "usphone": "ˌdiː ɛm ˈviː",
+    "ukphone": "ˌdiː em ˈviː"
+  },
+  {
+    "name": "learner's permit",
+    "trans": [
+      "学车许可证",
+      "实习驾照"
+    ],
+    "usphone": "ˈlɜːrnərz ˈpɜːrmɪt",
+    "ukphone": "ˈlɜːnəz ˈpɜːmɪt"
+  },
+  {
+    "name": "driver's license",
+    "trans": [
+      "驾驶执照"
+    ],
+    "usphone": "ˈdraɪvərz ˈlaɪsəns",
+    "ukphone": "ˈdraɪvəz ˈlaɪsəns"
+  },
+  {
+    "name": "road test",
+    "trans": [
+      "路考"
+    ],
+    "usphone": "ˈroʊd tɛst",
+    "ukphone": "ˈrəʊd test"
+  },
+  {
+    "name": "written test",
+    "trans": [
+      "笔试",
+      "理论考试"
+    ],
+    "usphone": "ˈrɪtən tɛst",
+    "ukphone": "ˈrɪtən test"
+  },
+  {
+    "name": "vision test",
+    "trans": [
+      "视力检查"
+    ],
+    "usphone": "ˈvɪʒən tɛst",
+    "ukphone": "ˈvɪʒən test"
+  },
+  {
+    "name": "vehicle registration",
+    "trans": [
+      "车辆登记",
+      "车辆注册"
+    ],
+    "usphone": "ˈviːəkəl ˌrɛdʒɪˈstreɪʃən",
+    "ukphone": "ˈviːəkəl ˌredʒɪˈstreɪʃən"
+  },
+  {
+    "name": "license plate",
+    "trans": [
+      "车牌"
+    ],
+    "usphone": "ˈlaɪsəns pleɪt",
+    "ukphone": "ˈlaɪsəns pleɪt"
+  },
+  {
+    "name": "car insurance",
+    "trans": [
+      "汽车保险"
+    ],
+    "usphone": "ˈkɑːr ɪnˌʃʊrəns",
+    "ukphone": "ˈkɑːr ɪnˌʃʊərəns"
+  },
+  {
+    "name": "proof of residency",
+    "trans": [
+      "居住证明"
+    ],
+    "usphone": "ˈpruːf əv ˈrɛzɪdənsi",
+    "ukphone": "ˈpruːf əv ˈrezɪdənsi"
+  },
+  {
+    "name": "carpool",
+    "trans": [
+      "拼车",
+      "合伙用车"
+    ],
+    "usphone": "ˈkɑːrpuːl",
+    "ukphone": "ˈkɑːpuːl"
+  },
+  {
+    "name": "rideshare",
+    "trans": [
+      "网约车",
+      "拼车出行"
+    ],
+    "usphone": "ˈraɪdʃɛr",
+    "ukphone": "ˈraɪdʃeə"
+  },
+  {
+    "name": "commuter pass",
+    "trans": [
+      "通勤月票"
+    ],
+    "usphone": "kəˈmjuːtər pæs",
+    "ukphone": "kəˈmjuːtə pɑːs"
+  },
+  {
+    "name": "shuttle bus",
+    "trans": [
+      "接驳车",
+      "班车"
+    ],
+    "usphone": "ˈʃʌtəl bʌs",
+    "ukphone": "ˈʃʌtəl bʌs"
+  },
+  {
+    "name": "public transit",
+    "trans": [
+      "公共交通"
+    ],
+    "usphone": "ˈpʌblɪk ˈtrænzɪt",
+    "ukphone": "ˈpʌblɪk ˈtrænzɪt"
+  },
+  {
+    "name": "bus route",
+    "trans": [
+      "公交线路"
+    ],
+    "usphone": "ˈbʌs ruːt",
+    "ukphone": "ˈbʌs ruːt"
+  },
+  {
+    "name": "rush hour",
+    "trans": [
+      "高峰时段"
+    ],
+    "usphone": "ˈrʌʃ ˌaʊər",
+    "ukphone": "ˈrʌʃ ˌaʊə"
+  },
+  {
+    "name": "traffic jam",
+    "trans": [
+      "交通堵塞"
+    ],
+    "usphone": "ˈtræfɪk dʒæm",
+    "ukphone": "ˈtræfɪk dʒæm"
+  },
+  {
+    "name": "bike lane",
+    "trans": [
+      "自行车道"
+    ],
+    "usphone": "ˈbaɪk leɪn",
+    "ukphone": "ˈbaɪk leɪn"
+  },
+  {
+    "name": "bike rack",
+    "trans": [
+      "自行车停放架"
+    ],
+    "usphone": "ˈbaɪk ræk",
+    "ukphone": "ˈbaɪk ræk"
+  },
+  {
+    "name": "crosswalk",
+    "trans": [
+      "人行横道"
+    ],
+    "usphone": "ˈkrɔːswɔːk",
+    "ukphone": "ˈkrɒswɔːk"
+  },
+  {
+    "name": "pedestrian",
+    "trans": [
+      "行人"
+    ],
+    "usphone": "pəˈdɛstriən",
+    "ukphone": "pəˈdestriən"
+  },
+  {
+    "name": "intersection",
+    "trans": [
+      "十字路口"
+    ],
+    "usphone": "ˌɪntərˈsɛkʃən",
+    "ukphone": "ˌɪntəˈsekʃən"
+  },
+  {
+    "name": "stop sign",
+    "trans": [
+      "停车标志"
+    ],
+    "usphone": "ˈstɑːp saɪn",
+    "ukphone": "ˈstɒp saɪn"
+  },
+  {
+    "name": "right of way",
+    "trans": [
+      "优先通行权"
+    ],
+    "usphone": "ˌraɪt əv ˈweɪ",
+    "ukphone": "ˌraɪt əv ˈweɪ"
+  },
+  {
+    "name": "speed limit",
+    "trans": [
+      "限速"
+    ],
+    "usphone": "ˈspiːd ˌlɪmɪt",
+    "ukphone": "ˈspiːd ˌlɪmɪt"
+  },
+  {
+    "name": "turn signal",
+    "trans": [
+      "转向灯"
+    ],
+    "usphone": "ˈtɜːrn ˌsɪɡnəl",
+    "ukphone": "ˈtɜːn ˌsɪɡnəl"
+  },
+  {
+    "name": "blind spot",
+    "trans": [
+      "视线盲区"
+    ],
+    "usphone": "ˈblaɪnd spɑːt",
+    "ukphone": "ˈblaɪnd spɒt"
+  },
+  {
+    "name": "lane change",
+    "trans": [
+      "变道"
+    ],
+    "usphone": "ˈleɪn tʃeɪndʒ",
+    "ukphone": "ˈleɪn tʃeɪndʒ"
+  },
+  {
+    "name": "parallel parking",
+    "trans": [
+      "侧方停车"
+    ],
+    "usphone": "ˈpærəlɛl ˈpɑːrkɪŋ",
+    "ukphone": "ˈpærəlel ˈpɑːkɪŋ"
+  },
+  {
+    "name": "parking meter",
+    "trans": [
+      "停车计时收费器"
+    ],
+    "usphone": "ˈpɑːrkɪŋ ˌmiːtər",
+    "ukphone": "ˈpɑːkɪŋ ˌmiːtə"
+  },
+  {
+    "name": "tow away zone",
+    "trans": [
+      "违停拖车区"
+    ],
+    "usphone": "ˌtoʊ əˈweɪ zoʊn",
+    "ukphone": "ˌtəʊ əˈweɪ zəʊn"
+  },
+  {
+    "name": "traffic ticket",
+    "trans": [
+      "交通罚单"
+    ],
+    "usphone": "ˈtræfɪk ˌtɪkɪt",
+    "ukphone": "ˈtræfɪk ˌtɪkɪt"
+  },
+  {
+    "name": "gas station",
+    "trans": [
+      "加油站"
+    ],
+    "usphone": "ˈɡæs ˌsteɪʃən",
+    "ukphone": "ˈɡæs ˌsteɪʃən"
+  },
+  {
+    "name": "toll road",
+    "trans": [
+      "收费公路"
+    ],
+    "usphone": "ˈtoʊl roʊd",
+    "ukphone": "ˈtəʊl rəʊd"
+  },
+  {
+    "name": "jaywalking",
+    "trans": [
+      "乱穿马路"
+    ],
+    "usphone": "ˈdʒeɪˌwɔːkɪŋ",
+    "ukphone": "ˈdʒeɪˌwɔːkɪŋ"
+  },
+  {
+    "name": "fender bender",
+    "trans": [
+      "轻微碰撞事故"
+    ],
+    "usphone": "ˈfɛndər ˌbɛndər",
+    "ukphone": "ˈfendə ˌbendə"
+  },
+  {
+    "name": "roadside assistance",
+    "trans": [
+      "道路救援"
+    ],
+    "usphone": "ˈroʊdsaɪd əˈsɪstəns",
+    "ukphone": "ˈrəʊdsaɪd əˈsɪstəns"
+  },
+  {
+    "name": "student visa",
+    "trans": [
+      "学生签证"
+    ],
+    "usphone": "ˈstuːdənt ˈviːzə",
+    "ukphone": "ˈstjuːdənt ˈviːzə"
+  },
+  {
+    "name": "work permit",
+    "trans": [
+      "工作许可证"
+    ],
+    "usphone": "ˈwɜːrk ˌpɜːrmɪt",
+    "ukphone": "ˈwɜːk ˌpɜːmɪt"
+  },
+  {
+    "name": "visa renewal",
+    "trans": [
+      "签证续签"
+    ],
+    "usphone": "ˈviːzə rɪˈnuːəl",
+    "ukphone": "ˈviːzə rɪˈnjuːəl"
+  },
+  {
+    "name": "visa extension",
+    "trans": [
+      "签证延期"
+    ],
+    "usphone": "ˈviːzə ɪkˈstɛnʃən",
+    "ukphone": "ˈviːzə ɪkˈstɛnʃən"
+  },
+  {
+    "name": "passport",
+    "trans": [
+      "护照"
+    ],
+    "usphone": "ˈpæspɔːrt",
+    "ukphone": "ˈpɑːspɔːt"
+  },
+  {
+    "name": "immigration office",
+    "trans": [
+      "移民局"
+    ],
+    "usphone": "ˌɪməˈɡreɪʃən ˌɔːfɪs",
+    "ukphone": "ˌɪmɪˈɡreɪʃən ˌɒfɪs"
+  },
+  {
+    "name": "biometrics appointment",
+    "trans": [
+      "生物信息采集预约"
+    ],
+    "usphone": "ˌbaɪoʊˈmɛtrɪks əˈpɔɪntmənt",
+    "ukphone": "ˌbaɪəʊˈmɛtrɪks əˈpɔɪntmənt"
+  },
+  {
+    "name": "proof of funds",
+    "trans": [
+      "资金证明"
+    ],
+    "usphone": "ˈpruːf əv ˈfʌndz",
+    "ukphone": "ˈpruːf əv ˈfʌndz"
+  },
+  {
+    "name": "sponsorship",
+    "trans": [
+      "担保",
+      "赞助"
+    ],
+    "usphone": "ˈspɑːnsərʃɪp",
+    "ukphone": "ˈspɒnsəʃɪp"
+  },
+  {
+    "name": "legal status",
+    "trans": [
+      "合法身份"
+    ],
+    "usphone": "ˈliːɡəl ˈstætəs",
+    "ukphone": "ˈliːɡəl ˈsteɪtəs"
+  },
+  {
+    "name": "eligibility",
+    "trans": [
+      "资格",
+      "合格条件"
+    ],
+    "usphone": "ˌɛlɪdʒəˈbɪləti",
+    "ukphone": "ˌɛlɪdʒəˈbɪləti"
+  },
+  {
+    "name": "compliance",
+    "trans": [
+      "合规",
+      "遵守规定"
+    ],
+    "usphone": "kəmˈplaɪəns",
+    "ukphone": "kəmˈplaɪəns"
+  },
+  {
+    "name": "career center",
+    "trans": [
+      "就业指导中心"
+    ],
+    "usphone": "kəˈrɪr ˌsɛntər",
+    "ukphone": "kəˈrɪə ˌsɛntə"
+  },
+  {
+    "name": "career advisor",
+    "trans": [
+      "职业顾问"
+    ],
+    "usphone": "kəˈrɪr ədˌvaɪzər",
+    "ukphone": "kəˈrɪər ədˌvaɪzə"
+  },
+  {
+    "name": "internship",
+    "trans": [
+      "实习"
+    ],
+    "usphone": "ˈɪntɜːrnʃɪp",
+    "ukphone": "ˈɪntɜːnʃɪp"
+  },
+  {
+    "name": "part-time job",
+    "trans": [
+      "兼职工作"
+    ],
+    "usphone": "ˌpɑːrt taɪm ˈdʒɑːb",
+    "ukphone": "ˌpɑːt taɪm ˈdʒɒb"
+  },
+  {
+    "name": "full-time position",
+    "trans": [
+      "全职职位"
+    ],
+    "usphone": "ˌfʊl taɪm pəˈzɪʃən",
+    "ukphone": "ˌfʊl taɪm pəˈzɪʃən"
+  },
+  {
+    "name": "on-campus employment",
+    "trans": [
+      "校内工作"
+    ],
+    "usphone": "ˌɑːn ˈkæmpəs ɪmˈplɔɪmənt",
+    "ukphone": "ˌɒn ˈkæmpəs ɪmˈplɔɪmənt"
+  },
+  {
+    "name": "job posting",
+    "trans": [
+      "招聘启事"
+    ],
+    "usphone": "ˈdʒɑːb ˌpoʊstɪŋ",
+    "ukphone": "ˈdʒɒb ˌpəʊstɪŋ"
+  },
+  {
+    "name": "job application",
+    "trans": [
+      "求职申请"
+    ],
+    "usphone": "ˈdʒɑːb æplɪˌkeɪʃən",
+    "ukphone": "ˈdʒɒb æplɪˌkeɪʃən"
+  },
+  {
+    "name": "resume review",
+    "trans": [
+      "简历修改指导"
+    ],
+    "usphone": "ˈrɛzəmeɪ rɪˌvjuː",
+    "ukphone": "ˈrɛzjuːmeɪ rɪˌvjuː"
+  },
+  {
+    "name": "cover letter",
+    "trans": [
+      "求职信"
+    ],
+    "usphone": "ˈkʌvər ˌlɛtər",
+    "ukphone": "ˈkʌvə ˌlɛtə"
+  },
+  {
+    "name": "reference letter",
+    "trans": [
+      "推荐信"
+    ],
+    "usphone": "ˈrɛfərəns ˌlɛtər",
+    "ukphone": "ˈrɛfərəns ˌlɛtə"
+  },
+  {
+    "name": "portfolio",
+    "trans": [
+      "作品集"
+    ],
+    "usphone": "pɔːrtˈfoʊlioʊ",
+    "ukphone": "pɔːtˈfəʊliəʊ"
+  },
+  {
+    "name": "transferable skills",
+    "trans": [
+      "可迁移技能"
+    ],
+    "usphone": "trænsˈfɜːrəbəl ˈskɪlz",
+    "ukphone": "trænsˈfɜːrəbəl ˈskɪlz"
+  },
+  {
+    "name": "career fair",
+    "trans": [
+      "招聘会"
+    ],
+    "usphone": "kəˈrɪr ˌfɛr",
+    "ukphone": "kəˈrɪə ˌfeə"
+  },
+  {
+    "name": "networking event",
+    "trans": [
+      "社交交流活动"
+    ],
+    "usphone": "ˈnɛtwɜːrkɪŋ ɪˌvɛnt",
+    "ukphone": "ˈnɛtwɜːkɪŋ ɪˌvɛnt"
+  },
+  {
+    "name": "elevator pitch",
+    "trans": [
+      "电梯演讲",
+      "简短自我推介"
+    ],
+    "usphone": "ˈɛləveɪtər ˌpɪtʃ",
+    "ukphone": "ˈɛlɪveɪtə ˌpɪtʃ"
+  },
+  {
+    "name": "alumni network",
+    "trans": [
+      "校友网络"
+    ],
+    "usphone": "əˈlʌmnaɪ ˌnɛtwɜːrk",
+    "ukphone": "əˈlʌmnaɪ ˌnɛtwɜːk"
+  },
+  {
+    "name": "mentorship program",
+    "trans": [
+      "导师计划"
+    ],
+    "usphone": "ˈmɛntɔːrʃɪp ˌproʊɡræm",
+    "ukphone": "ˈmɛntɔːʃɪp ˌprəʊɡræm"
+  },
+  {
+    "name": "mock interview",
+    "trans": [
+      "模拟面试"
+    ],
+    "usphone": "ˈmɑːk ˈɪntərvjuː",
+    "ukphone": "ˈmɒk ˈɪntəvjuː"
+  },
+  {
+    "name": "behavioral interview",
+    "trans": [
+      "行为面试"
+    ],
+    "usphone": "bɪˈheɪvjərəl ˈɪntərvjuː",
+    "ukphone": "bɪˈheɪvjərəl ˈɪntəvjuː"
+  },
+  {
+    "name": "recruiter",
+    "trans": [
+      "招聘人员"
+    ],
+    "usphone": "rɪˈkruːtər",
+    "ukphone": "rɪˈkruːtə"
+  },
+  {
+    "name": "job offer",
+    "trans": [
+      "录用通知"
+    ],
+    "usphone": "ˈdʒɑːb ˌɔːfər",
+    "ukphone": "ˈdʒɒb ˌɒfə"
+  },
+  {
+    "name": "salary negotiation",
+    "trans": [
+      "薪资谈判"
+    ],
+    "usphone": "ˈsæləri nɪˌɡoʊʃiˈeɪʃən",
+    "ukphone": "ˈsæləri nɪˌɡəʊʃiˈeɪʃən"
+  },
+  {
+    "name": "probation period",
+    "trans": [
+      "试用期"
+    ],
+    "usphone": "proʊˈbeɪʃən ˌpɪriəd",
+    "ukphone": "prəˈbeɪʃən ˌpɪəriəd"
+  },
+  {
+    "name": "minimum wage",
+    "trans": [
+      "最低工资"
+    ],
+    "usphone": "ˈmɪnɪməm ˈweɪdʒ",
+    "ukphone": "ˈmɪnɪməm ˈweɪdʒ"
+  },
+  {
+    "name": "tax identification number",
+    "trans": [
+      "纳税人识别号"
+    ],
+    "usphone": "ˈtæks aɪˌdɛntɪfɪˈkeɪʃən ˌnʌmbər",
+    "ukphone": "ˈtæks aɪˌdɛntɪfɪˈkeɪʃən ˌnʌmbə"
+  },
+  {
+    "name": "graduate visa",
+    "trans": [
+      "毕业生签证"
+    ],
+    "usphone": "ˈɡrædʒuət ˈviːzə",
+    "ukphone": "ˈɡrædʒuət ˈviːzə"
+  }
+]

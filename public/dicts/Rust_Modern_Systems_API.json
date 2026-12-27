@@ -1,0 +1,1862 @@
+[
+  {
+    "name": "Option::unwrap_or",
+    "trans": [
+      "取出内部值，为空时返回给定默认值"
+    ]
+  },
+  {
+    "name": "Option::unwrap_or_else",
+    "trans": [
+      "为空时调用闭包惰性生成默认值"
+    ]
+  },
+  {
+    "name": "Option::unwrap_or_default",
+    "trans": [
+      "为空时返回类型的默认值"
+    ]
+  },
+  {
+    "name": "Option::map",
+    "trans": [
+      "对有值情况应用函数，空值原样保留"
+    ]
+  },
+  {
+    "name": "Option::and_then",
+    "trans": [
+      "链式调用返回可选值的闭包，自动展平"
+    ]
+  },
+  {
+    "name": "Option::ok_or",
+    "trans": [
+      "将可选值转为结果，空值时给定错误"
+    ]
+  },
+  {
+    "name": "Option::ok_or_else",
+    "trans": [
+      "转为结果类型，错误值由闭包惰性生成"
+    ]
+  },
+  {
+    "name": "Option::filter",
+    "trans": [
+      "仅当谓词成立时保留内部值"
+    ]
+  },
+  {
+    "name": "Option::take",
+    "trans": [
+      "取走内部值，原位置置为空"
+    ]
+  },
+  {
+    "name": "Option::as_ref",
+    "trans": [
+      "借用内部值，得到引用形式的可选值"
+    ]
+  },
+  {
+    "name": "Option::as_mut",
+    "trans": [
+      "可变借用内部值，便于原地修改"
+    ]
+  },
+  {
+    "name": "Option::as_deref",
+    "trans": [
+      "借用并解引用内部值，常用于字符串"
+    ]
+  },
+  {
+    "name": "Option::is_some_and",
+    "trans": [
+      "判断有值且内部值满足谓词"
+    ]
+  },
+  {
+    "name": "Option::is_none_or",
+    "trans": [
+      "判断为空，或内部值满足谓词"
+    ]
+  },
+  {
+    "name": "Option::map_or",
+    "trans": [
+      "有值时做映射，否则返回默认值"
+    ]
+  },
+  {
+    "name": "Option::map_or_else",
+    "trans": [
+      "两个闭包分别处理空值与有值情况"
+    ]
+  },
+  {
+    "name": "Option::get_or_insert_with",
+    "trans": [
+      "为空时用闭包填充，并返回可变引用"
+    ]
+  },
+  {
+    "name": "Option::replace",
+    "trans": [
+      "放入新值，同时返回原有的可选值"
+    ]
+  },
+  {
+    "name": "Option::zip",
+    "trans": [
+      "两者都有值时组合为元组"
+    ]
+  },
+  {
+    "name": "Option::transpose",
+    "trans": [
+      "将可选的结果翻转为结果包裹的可选值"
+    ]
+  },
+  {
+    "name": "Option::copied",
+    "trans": [
+      "将可选引用按位复制为拥有值"
+    ]
+  },
+  {
+    "name": "Option::cloned",
+    "trans": [
+      "将可选引用克隆为拥有所有权的值"
+    ]
+  },
+  {
+    "name": "Option::flatten",
+    "trans": [
+      "将嵌套的两层可选值压平为一层"
+    ]
+  },
+  {
+    "name": "Option::inspect",
+    "trans": [
+      "有值时窥视内部引用，不改变原值"
+    ]
+  },
+  {
+    "name": "Result::map_err",
+    "trans": [
+      "仅转换错误值，成功值保持不变"
+    ]
+  },
+  {
+    "name": "Result::or_else",
+    "trans": [
+      "出错时调用闭包尝试恢复或替换错误"
+    ]
+  },
+  {
+    "name": "Result::expect",
+    "trans": [
+      "解包成功值，失败时带指定消息恐慌"
+    ]
+  },
+  {
+    "name": "Result::ok",
+    "trans": [
+      "转为可选值，丢弃错误信息"
+    ]
+  },
+  {
+    "name": "Result::err",
+    "trans": [
+      "提取错误为可选值，丢弃成功值"
+    ]
+  },
+  {
+    "name": "Result::is_ok_and",
+    "trans": [
+      "判断成功且成功值满足谓词"
+    ]
+  },
+  {
+    "name": "Result::is_err_and",
+    "trans": [
+      "判断失败且错误值满足谓词"
+    ]
+  },
+  {
+    "name": "Result::inspect_err",
+    "trans": [
+      "出错时窥视错误，常用于记录日志"
+    ]
+  },
+  {
+    "name": "anyhow::Result",
+    "trans": [
+      "默认使用动态错误类型的结果别名"
+    ]
+  },
+  {
+    "name": "anyhow::Context",
+    "trans": [
+      "为错误附加上下文信息的扩展特征"
+    ]
+  },
+  {
+    "name": "with_context(|| ...)",
+    "trans": [
+      "惰性生成错误上下文，仅失败时执行"
+    ]
+  },
+  {
+    "name": "anyhow::bail!",
+    "trans": [
+      "立即构造错误并从当前函数返回"
+    ]
+  },
+  {
+    "name": "anyhow::ensure!",
+    "trans": [
+      "条件不满足时提前返回错误"
+    ]
+  },
+  {
+    "name": "thiserror::Error",
+    "trans": [
+      "派生宏，为自定义类型实现错误特征"
+    ]
+  },
+  {
+    "name": "#[from]",
+    "trans": [
+      "自动生成源错误到本类型的转换实现"
+    ]
+  },
+  {
+    "name": "Box<dyn std::error::Error>",
+    "trans": [
+      "装箱的特征对象，可容纳任意错误类型"
+    ]
+  },
+  {
+    "name": "From::from",
+    "trans": [
+      "从源类型进行无损且必定成功的值转换"
+    ]
+  },
+  {
+    "name": "Into::into",
+    "trans": [
+      "消费自身转为目标类型，由 From 自动提供"
+    ]
+  },
+  {
+    "name": "TryFrom::try_from",
+    "trans": [
+      "可能失败的类型转换，返回 Result"
+    ]
+  },
+  {
+    "name": "TryInto::try_into",
+    "trans": [
+      "消费自身尝试转换，失败时返回错误"
+    ]
+  },
+  {
+    "name": "AsRef::as_ref",
+    "trans": [
+      "廉价地将引用转换为另一类型的引用"
+    ]
+  },
+  {
+    "name": "AsMut::as_mut",
+    "trans": [
+      "廉价地将可变引用转换为目标可变引用"
+    ]
+  },
+  {
+    "name": "Deref::deref",
+    "trans": [
+      "定义解引用行为，支持智能指针自动解引用"
+    ]
+  },
+  {
+    "name": "DerefMut::deref_mut",
+    "trans": [
+      "定义可变解引用，返回目标的可变引用"
+    ]
+  },
+  {
+    "name": "Borrow::borrow",
+    "trans": [
+      "借用为等价类型，要求哈希与比较一致"
+    ]
+  },
+  {
+    "name": "BorrowMut::borrow_mut",
+    "trans": [
+      "以可变方式借用内部的目标类型数据"
+    ]
+  },
+  {
+    "name": "ToOwned::to_owned",
+    "trans": [
+      "从借用数据创建拥有所有权的副本"
+    ]
+  },
+  {
+    "name": "Clone::clone_from",
+    "trans": [
+      "从源值复制赋值，可复用已有内存分配"
+    ]
+  },
+  {
+    "name": "Default::default",
+    "trans": [
+      "返回类型的默认值，常用于结构体初始化"
+    ]
+  },
+  {
+    "name": "std::fmt::Display",
+    "trans": [
+      "面向用户的格式化特征，对应 {} 占位符"
+    ]
+  },
+  {
+    "name": "std::fmt::Debug",
+    "trans": [
+      "面向调试的格式化特征，对应 {:?} 占位符"
+    ]
+  },
+  {
+    "name": "PartialEq::eq",
+    "trans": [
+      "判断两值是否相等，支撑 == 运算符"
+    ]
+  },
+  {
+    "name": "std::cmp::Eq",
+    "trans": [
+      "标记完全等价关系，要求满足自反性"
+    ]
+  },
+  {
+    "name": "PartialOrd::partial_cmp",
+    "trans": [
+      "偏序比较，无法比较时返回 None"
+    ]
+  },
+  {
+    "name": "Ord::cmp",
+    "trans": [
+      "全序比较两值，返回 Ordering 枚举"
+    ]
+  },
+  {
+    "name": "Hash::hash",
+    "trans": [
+      "将值的内容写入给定的哈希器状态"
+    ]
+  },
+  {
+    "name": "std::marker::Send",
+    "trans": [
+      "标记类型的所有权可安全地跨线程转移"
+    ]
+  },
+  {
+    "name": "std::marker::Sync",
+    "trans": [
+      "标记类型的共享引用可安全地跨线程访问"
+    ]
+  },
+  {
+    "name": "std::marker::Unpin",
+    "trans": [
+      "标记类型即使被固定后仍可安全移动"
+    ]
+  },
+  {
+    "name": "#[derive(Debug, Clone)]",
+    "trans": [
+      "自动派生调试打印与克隆特征实现"
+    ]
+  },
+  {
+    "name": "format!()",
+    "trans": [
+      "按格式模板生成新的 String 字符串"
+    ]
+  },
+  {
+    "name": "println!()",
+    "trans": [
+      "向标准输出打印格式化内容并换行"
+    ]
+  },
+  {
+    "name": "eprintln!()",
+    "trans": [
+      "向标准错误输出打印内容并换行"
+    ]
+  },
+  {
+    "name": "writeln!()",
+    "trans": [
+      "向实现写入特征的目标写入一行格式文本"
+    ]
+  },
+  {
+    "name": "dbg!()",
+    "trans": [
+      "打印表达式位置与值，并原样返回该值"
+    ]
+  },
+  {
+    "name": "todo!()",
+    "trans": [
+      "占位未完成代码，执行到时触发恐慌"
+    ]
+  },
+  {
+    "name": "unreachable!()",
+    "trans": [
+      "声明不可达分支，若执行到则触发恐慌"
+    ]
+  },
+  {
+    "name": "matches!()",
+    "trans": [
+      "判断表达式是否匹配模式，返回布尔值"
+    ]
+  },
+  {
+    "name": "include_str!()",
+    "trans": [
+      "编译期将文件内容嵌入为静态字符串"
+    ]
+  },
+  {
+    "name": "include_bytes!()",
+    "trans": [
+      "编译期将文件嵌入为静态字节数组引用"
+    ]
+  },
+  {
+    "name": "assert_eq!()",
+    "trans": [
+      "断言两值相等，失败时打印双方内容"
+    ]
+  },
+  {
+    "name": "debug_assert!()",
+    "trans": [
+      "仅在启用调试断言时检查条件是否成立"
+    ]
+  },
+  {
+    "name": "FromStr::from_str",
+    "trans": [
+      "从字符串切片解析出目标类型的值"
+    ]
+  },
+  {
+    "name": "FromIterator::from_iter",
+    "trans": [
+      "由迭代器元素构建集合，支撑 collect 方法"
+    ]
+  },
+  {
+    "name": "Drop::drop",
+    "trans": [
+      "值离开作用域时自动执行资源清理逻辑"
+    ]
+  },
+  {
+    "name": "Box::new",
+    "trans": [
+      "在堆上分配值，返回独占所有权指针"
+    ]
+  },
+  {
+    "name": "Box::pin",
+    "trans": [
+      "在堆上分配并固定值，常用于异步任务"
+    ]
+  },
+  {
+    "name": "Box::leak",
+    "trans": [
+      "泄漏堆内存，换取静态生命周期引用"
+    ]
+  },
+  {
+    "name": "Box::into_raw",
+    "trans": [
+      "将盒子转为裸指针，需手动回收"
+    ]
+  },
+  {
+    "name": "Box::from_raw",
+    "trans": [
+      "由裸指针重建盒子，恢复所有权"
+    ]
+  },
+  {
+    "name": "Rc::new",
+    "trans": [
+      "创建单线程引用计数智能指针"
+    ]
+  },
+  {
+    "name": "Rc::clone",
+    "trans": [
+      "增加强引用计数，不深拷贝数据"
+    ]
+  },
+  {
+    "name": "Rc::strong_count",
+    "trans": [
+      "返回当前强引用的数量"
+    ]
+  },
+  {
+    "name": "Rc::ptr_eq",
+    "trans": [
+      "判断两个指针是否指向同一分配"
+    ]
+  },
+  {
+    "name": "Rc::try_unwrap",
+    "trans": [
+      "仅一个强引用时，取出内部值"
+    ]
+  },
+  {
+    "name": "Rc::make_mut",
+    "trans": [
+      "写时克隆，返回内部值的可变引用"
+    ]
+  },
+  {
+    "name": "Arc::new",
+    "trans": [
+      "创建线程安全的原子引用计数指针"
+    ]
+  },
+  {
+    "name": "Arc::clone",
+    "trans": [
+      "原子递增计数，跨线程共享所有权"
+    ]
+  },
+  {
+    "name": "Arc::downgrade",
+    "trans": [
+      "生成弱引用，用于打破循环引用"
+    ]
+  },
+  {
+    "name": "Arc::into_inner",
+    "trans": [
+      "最后一个强引用时，安全取出内部值"
+    ]
+  },
+  {
+    "name": "Arc::new_cyclic",
+    "trans": [
+      "构造持有自身弱引用的数据结构"
+    ]
+  },
+  {
+    "name": "Weak::upgrade",
+    "trans": [
+      "尝试升级为强引用，已释放则返回空"
+    ]
+  },
+  {
+    "name": "RefCell::new",
+    "trans": [
+      "创建运行时检查借用的内部可变容器"
+    ]
+  },
+  {
+    "name": "RefCell::borrow",
+    "trans": [
+      "获取不可变借用，冲突时触发恐慌"
+    ]
+  },
+  {
+    "name": "RefCell::borrow_mut",
+    "trans": [
+      "获取可变借用，冲突时触发恐慌"
+    ]
+  },
+  {
+    "name": "RefCell::try_borrow_mut",
+    "trans": [
+      "尝试可变借用，冲突时返回错误"
+    ]
+  },
+  {
+    "name": "Cell::new",
+    "trans": [
+      "创建按值读写的内部可变单元"
+    ]
+  },
+  {
+    "name": "Cell::get",
+    "trans": [
+      "复制并返回单元内的当前值"
+    ]
+  },
+  {
+    "name": "Cell::set",
+    "trans": [
+      "直接覆盖单元内的值，无需可变引用"
+    ]
+  },
+  {
+    "name": "Cow::Borrowed",
+    "trans": [
+      "写时克隆的借用变体，避免分配"
+    ]
+  },
+  {
+    "name": "Cow::Owned",
+    "trans": [
+      "写时克隆的拥有变体，持有数据"
+    ]
+  },
+  {
+    "name": "Cow::into_owned",
+    "trans": [
+      "提取拥有所有权的值，必要时克隆"
+    ]
+  },
+  {
+    "name": "Cow::to_mut",
+    "trans": [
+      "获取可变引用，借用状态下先克隆"
+    ]
+  },
+  {
+    "name": "OnceLock::new",
+    "trans": [
+      "创建仅可写入一次的线程安全容器"
+    ]
+  },
+  {
+    "name": "OnceLock::get_or_init",
+    "trans": [
+      "读取已有值，否则执行一次初始化"
+    ]
+  },
+  {
+    "name": "LazyLock::new",
+    "trans": [
+      "声明首次访问时才初始化的静态值"
+    ]
+  },
+  {
+    "name": "std::mem::replace",
+    "trans": [
+      "写入新值，并返回原来的旧值"
+    ]
+  },
+  {
+    "name": "std::mem::take",
+    "trans": [
+      "取走当前值，原处留下默认值"
+    ]
+  },
+  {
+    "name": "std::mem::swap",
+    "trans": [
+      "交换两个可变位置的值，不做拷贝"
+    ]
+  },
+  {
+    "name": "std::mem::drop",
+    "trans": [
+      "提前转移所有权，立即释放资源"
+    ]
+  },
+  {
+    "name": "std::mem::size_of",
+    "trans": [
+      "编译期获取类型占用的字节数"
+    ]
+  },
+  {
+    "name": "Pin::new",
+    "trans": [
+      "固定可安全移动类型的可变引用"
+    ]
+  },
+  {
+    "name": "NonNull::new",
+    "trans": [
+      "由裸指针构造非空指针，空则返回无"
+    ]
+  },
+  {
+    "name": "PhantomData",
+    "trans": [
+      "零大小标记，声明类型或生命周期关系"
+    ]
+  },
+  {
+    "name": "ManuallyDrop::new",
+    "trans": [
+      "包装值以禁止自动析构，需手动释放"
+    ]
+  },
+  {
+    "name": "#[tokio::main]",
+    "trans": [
+      "将异步主函数包装进运行时启动执行"
+    ]
+  },
+  {
+    "name": "#[tokio::test]",
+    "trans": [
+      "在独立运行时中执行异步单元测试"
+    ]
+  },
+  {
+    "name": "tokio::spawn",
+    "trans": [
+      "派生异步任务，返回可等待的句柄"
+    ]
+  },
+  {
+    "name": "tokio::select!",
+    "trans": [
+      "同时等待多个分支，执行最先就绪者"
+    ]
+  },
+  {
+    "name": "tokio::join!",
+    "trans": [
+      "并发等待多个异步操作全部完成"
+    ]
+  },
+  {
+    "name": "tokio::try_join!",
+    "trans": [
+      "并发等待多个操作，任一出错即返回"
+    ]
+  },
+  {
+    "name": "tokio::task::spawn_blocking",
+    "trans": [
+      "将阻塞操作交给专用线程池执行"
+    ]
+  },
+  {
+    "name": "tokio::task::JoinSet",
+    "trans": [
+      "管理一组任务，按完成顺序收集结果"
+    ]
+  },
+  {
+    "name": "tokio::time::sleep",
+    "trans": [
+      "异步休眠指定时长，不阻塞线程"
+    ]
+  },
+  {
+    "name": "tokio::time::timeout",
+    "trans": [
+      "为异步操作设置超时时间限制"
+    ]
+  },
+  {
+    "name": "tokio::time::interval",
+    "trans": [
+      "创建按固定周期触发的定时器"
+    ]
+  },
+  {
+    "name": "tokio::sync::mpsc::channel",
+    "trans": [
+      "创建有界的多生产者单消费者通道"
+    ]
+  },
+  {
+    "name": "tokio::sync::oneshot::channel",
+    "trans": [
+      "创建仅传递一次消息的单发通道"
+    ]
+  },
+  {
+    "name": "tokio::sync::broadcast::channel",
+    "trans": [
+      "创建多接收者都能收到消息的广播通道"
+    ]
+  },
+  {
+    "name": "tokio::sync::watch::channel",
+    "trans": [
+      "创建只保留最新值的状态监听通道"
+    ]
+  },
+  {
+    "name": "tokio::sync::Mutex",
+    "trans": [
+      "异步互斥锁，守卫可跨等待点持有"
+    ]
+  },
+  {
+    "name": "tokio::sync::RwLock",
+    "trans": [
+      "异步读写锁，支持多读单写访问"
+    ]
+  },
+  {
+    "name": "tokio::sync::Semaphore",
+    "trans": [
+      "异步信号量，用于限制并发数量"
+    ]
+  },
+  {
+    "name": "tokio::sync::Notify",
+    "trans": [
+      "用于任务间发送唤醒通知的原语"
+    ]
+  },
+  {
+    "name": "tokio::signal::ctrl_c",
+    "trans": [
+      "异步监听中断信号，常用于优雅停机"
+    ]
+  },
+  {
+    "name": "tokio::net::TcpListener::bind",
+    "trans": [
+      "绑定地址并创建异步监听套接字"
+    ]
+  },
+  {
+    "name": "tokio::fs::read_to_string",
+    "trans": [
+      "异步读取整个文件内容为字符串"
+    ]
+  },
+  {
+    "name": "#[serde(rename_all = \"camelCase\")]",
+    "trans": [
+      "将全部字段名按小驼峰格式映射"
+    ]
+  },
+  {
+    "name": "serde_json::to_string",
+    "trans": [
+      "将数据序列化为紧凑格式文本"
+    ]
+  },
+  {
+    "name": "serde_json::from_str",
+    "trans": [
+      "从文本反序列化出指定类型数据"
+    ]
+  },
+  {
+    "name": "serde_json::json!",
+    "trans": [
+      "用类似字面量语法构造动态值"
+    ]
+  },
+  {
+    "name": "serde_json::Value",
+    "trans": [
+      "表示任意结构数据的动态枚举类型"
+    ]
+  },
+  {
+    "name": "cargo check",
+    "trans": [
+      "快速检查编译错误，不生成可执行文件"
+    ]
+  },
+  {
+    "name": "cargo test",
+    "trans": [
+      "编译并运行项目中的全部测试"
+    ]
+  },
+  {
+    "name": "cargo clippy",
+    "trans": [
+      "运行静态检查，提示常见代码问题"
+    ]
+  },
+  {
+    "name": "cargo fmt",
+    "trans": [
+      "按统一风格自动格式化项目代码"
+    ]
+  },
+  {
+    "name": "cargo build --release",
+    "trans": [
+      "以优化配置构建发布版本产物"
+    ]
+  },
+  {
+    "name": "cargo add",
+    "trans": [
+      "向项目清单中添加依赖库"
+    ]
+  },
+  {
+    "name": "#[cfg(test)]",
+    "trans": [
+      "仅在测试构建时编译所标注代码"
+    ]
+  },
+  {
+    "name": "#[expect(dead_code)]",
+    "trans": [
+      "抑制未使用警告，若未触发则反向提醒"
+    ]
+  },
+  {
+    "name": "Path::new",
+    "trans": [
+      "由字符串切片创建借用路径，零分配"
+    ]
+  },
+  {
+    "name": "Path::join",
+    "trans": [
+      "拼接路径片段，返回新的路径缓冲区"
+    ]
+  },
+  {
+    "name": "Path::file_name",
+    "trans": [
+      "获取路径末尾的文件名或目录名"
+    ]
+  },
+  {
+    "name": "Path::extension",
+    "trans": [
+      "提取文件扩展名，不含前导点号"
+    ]
+  },
+  {
+    "name": "Path::parent",
+    "trans": [
+      "获取父级目录路径，根路径时返回空值"
+    ]
+  },
+  {
+    "name": "Path::exists",
+    "trans": [
+      "检查路径是否存在，出错时返回假"
+    ]
+  },
+  {
+    "name": "Path::try_exists",
+    "trans": [
+      "检查路径是否存在，并保留访问错误"
+    ]
+  },
+  {
+    "name": "Path::file_stem",
+    "trans": [
+      "获取不带扩展名的文件主名"
+    ]
+  },
+  {
+    "name": "Path::strip_prefix",
+    "trans": [
+      "移除路径前缀，得到相对路径部分"
+    ]
+  },
+  {
+    "name": "Path::with_extension",
+    "trans": [
+      "替换扩展名并返回新的路径缓冲区"
+    ]
+  },
+  {
+    "name": "PathBuf::from",
+    "trans": [
+      "由字符串等类型构造可变的拥有型路径"
+    ]
+  },
+  {
+    "name": "PathBuf::push",
+    "trans": [
+      "原地向路径末尾追加一个片段"
+    ]
+  },
+  {
+    "name": "fs::read_to_string",
+    "trans": [
+      "一次性读取整个文件为字符串"
+    ]
+  },
+  {
+    "name": "fs::read",
+    "trans": [
+      "一次性读取整个文件为字节向量"
+    ]
+  },
+  {
+    "name": "fs::write",
+    "trans": [
+      "写入全部内容，文件存在则覆盖"
+    ]
+  },
+  {
+    "name": "fs::create_dir_all",
+    "trans": [
+      "递归创建目录及所有缺失的父目录"
+    ]
+  },
+  {
+    "name": "fs::read_dir",
+    "trans": [
+      "返回目录项迭代器，用于遍历目录"
+    ]
+  },
+  {
+    "name": "fs::remove_file",
+    "trans": [
+      "删除指定路径的单个文件"
+    ]
+  },
+  {
+    "name": "fs::remove_dir_all",
+    "trans": [
+      "递归删除目录及其全部内容"
+    ]
+  },
+  {
+    "name": "fs::rename",
+    "trans": [
+      "重命名或移动文件，可覆盖目标文件"
+    ]
+  },
+  {
+    "name": "fs::copy",
+    "trans": [
+      "复制文件内容与权限，返回字节数"
+    ]
+  },
+  {
+    "name": "fs::metadata",
+    "trans": [
+      "查询文件元数据，会跟随符号链接"
+    ]
+  },
+  {
+    "name": "fs::canonicalize",
+    "trans": [
+      "解析符号链接，返回规范化绝对路径"
+    ]
+  },
+  {
+    "name": "File::open",
+    "trans": [
+      "以只读模式打开已存在的文件"
+    ]
+  },
+  {
+    "name": "File::create",
+    "trans": [
+      "以写模式创建文件，已存在则清空"
+    ]
+  },
+  {
+    "name": "OpenOptions::new",
+    "trans": [
+      "链式配置读写、追加等文件打开选项"
+    ]
+  },
+  {
+    "name": "BufReader::new",
+    "trans": [
+      "包装读取器，添加缓冲减少系统调用"
+    ]
+  },
+  {
+    "name": "BufWriter::new",
+    "trans": [
+      "包装写入器，批量缓冲以提升性能"
+    ]
+  },
+  {
+    "name": "BufRead::lines",
+    "trans": [
+      "按行迭代缓冲输入，并去除换行符"
+    ]
+  },
+  {
+    "name": "Read::read_to_end",
+    "trans": [
+      "持续读取至文件末尾，追加到向量"
+    ]
+  },
+  {
+    "name": "Write::write_all",
+    "trans": [
+      "循环写入直至整个缓冲区写完"
+    ]
+  },
+  {
+    "name": "Write::flush",
+    "trans": [
+      "将缓冲数据刷新到底层写入目标"
+    ]
+  },
+  {
+    "name": "io::copy",
+    "trans": [
+      "将读取器的数据流式拷贝到写入器"
+    ]
+  },
+  {
+    "name": "TcpListener::bind",
+    "trans": [
+      "绑定地址并开始监听传入连接"
+    ]
+  },
+  {
+    "name": "TcpStream::connect",
+    "trans": [
+      "向远程地址发起阻塞式连接"
+    ]
+  },
+  {
+    "name": "Duration::from_secs",
+    "trans": [
+      "按整秒数构造时间长度"
+    ]
+  },
+  {
+    "name": "Duration::from_millis",
+    "trans": [
+      "按毫秒数构造时间长度"
+    ]
+  },
+  {
+    "name": "Instant::now",
+    "trans": [
+      "获取单调时钟当前时刻，适合计时"
+    ]
+  },
+  {
+    "name": "env::var",
+    "trans": [
+      "读取环境变量，缺失或非法时报错"
+    ]
+  },
+  {
+    "name": "Command::new",
+    "trans": [
+      "构建子进程命令，指定可执行程序"
+    ]
+  },
+  {
+    "name": "iter()",
+    "trans": [
+      "创建按不可变引用遍历元素的迭代器"
+    ]
+  },
+  {
+    "name": "iter_mut()",
+    "trans": [
+      "创建按可变引用遍历元素的迭代器"
+    ]
+  },
+  {
+    "name": "into_iter()",
+    "trans": [
+      "将集合转换为迭代器，通常获取所有权"
+    ]
+  },
+  {
+    "name": "map()",
+    "trans": [
+      "对每个元素应用闭包，惰性生成新值"
+    ]
+  },
+  {
+    "name": "filter()",
+    "trans": [
+      "仅保留谓词返回真的元素"
+    ]
+  },
+  {
+    "name": "filter_map()",
+    "trans": [
+      "同时过滤与映射，仅保留 Some 中的值"
+    ]
+  },
+  {
+    "name": "flat_map()",
+    "trans": [
+      "将每个元素映射为迭代器后展平"
+    ]
+  },
+  {
+    "name": "flatten()",
+    "trans": [
+      "将嵌套的可迭代结构展平一层"
+    ]
+  },
+  {
+    "name": "enumerate()",
+    "trans": [
+      "为每个元素附加从零开始的索引"
+    ]
+  },
+  {
+    "name": "zip()",
+    "trans": [
+      "将两个迭代器按位置配对，短者结束即止"
+    ]
+  },
+  {
+    "name": "chain()",
+    "trans": [
+      "首尾相接串联两个迭代器"
+    ]
+  },
+  {
+    "name": "take()",
+    "trans": [
+      "最多产出前若干个元素"
+    ]
+  },
+  {
+    "name": "skip()",
+    "trans": [
+      "跳过前若干个元素后继续遍历"
+    ]
+  },
+  {
+    "name": "take_while()",
+    "trans": [
+      "持续产出元素，直到谓词首次为假"
+    ]
+  },
+  {
+    "name": "skip_while()",
+    "trans": [
+      "持续跳过元素，直到谓词首次为假"
+    ]
+  },
+  {
+    "name": "map_while()",
+    "trans": [
+      "持续映射元素，遇到首个 None 即停止"
+    ]
+  },
+  {
+    "name": "peekable()",
+    "trans": [
+      "包装迭代器，支持预览下一个元素"
+    ]
+  },
+  {
+    "name": "fold()",
+    "trans": [
+      "从初始值开始，将所有元素累积为结果"
+    ]
+  },
+  {
+    "name": "try_fold()",
+    "trans": [
+      "可失败的累积操作，遇错误提前返回"
+    ]
+  },
+  {
+    "name": "reduce()",
+    "trans": [
+      "以首元素为初值归约，空迭代器返回 None"
+    ]
+  },
+  {
+    "name": "scan()",
+    "trans": [
+      "携带内部状态遍历，并逐项产出结果"
+    ]
+  },
+  {
+    "name": "collect()",
+    "trans": [
+      "消费迭代器，收集为目标集合类型"
+    ]
+  },
+  {
+    "name": "partition()",
+    "trans": [
+      "按谓词将元素分成两个集合"
+    ]
+  },
+  {
+    "name": "position()",
+    "trans": [
+      "返回首个满足条件元素的索引"
+    ]
+  },
+  {
+    "name": "find()",
+    "trans": [
+      "返回首个满足谓词的元素"
+    ]
+  },
+  {
+    "name": "find_map()",
+    "trans": [
+      "返回闭包产生的首个 Some 值"
+    ]
+  },
+  {
+    "name": "any()",
+    "trans": [
+      "判断是否存在满足条件的元素，支持短路"
+    ]
+  },
+  {
+    "name": "all()",
+    "trans": [
+      "判断是否所有元素均满足条件，支持短路"
+    ]
+  },
+  {
+    "name": "sum()",
+    "trans": [
+      "消费迭代器，计算所有元素之和"
+    ]
+  },
+  {
+    "name": "product()",
+    "trans": [
+      "消费迭代器，计算所有元素之积"
+    ]
+  },
+  {
+    "name": "count()",
+    "trans": [
+      "消费迭代器，统计元素总数"
+    ]
+  },
+  {
+    "name": "rev()",
+    "trans": [
+      "反转双端迭代器的遍历方向"
+    ]
+  },
+  {
+    "name": "step_by()",
+    "trans": [
+      "从首元素起，按固定步长取元素"
+    ]
+  },
+  {
+    "name": "chunks()",
+    "trans": [
+      "将切片按指定长度分为不重叠的块"
+    ]
+  },
+  {
+    "name": "copied()",
+    "trans": [
+      "将引用元素按 Copy 语义复制为值"
+    ]
+  },
+  {
+    "name": "cloned()",
+    "trans": [
+      "克隆引用指向的元素，产出所有权值"
+    ]
+  },
+  {
+    "name": "inspect()",
+    "trans": [
+      "在链式处理中观察元素，常用于调试"
+    ]
+  },
+  {
+    "name": "max_by_key()",
+    "trans": [
+      "按提取的键查找最大元素"
+    ]
+  },
+  {
+    "name": "min_by_key()",
+    "trans": [
+      "按提取的键查找最小元素"
+    ]
+  },
+  {
+    "name": "std::thread::spawn",
+    "trans": [
+      "创建新线程，闭包须满足静态生命周期"
+    ]
+  },
+  {
+    "name": "std::thread::scope",
+    "trans": [
+      "创建作用域线程，可安全借用局部变量"
+    ]
+  },
+  {
+    "name": "JoinHandle::join",
+    "trans": [
+      "阻塞等待线程结束，并取得其返回值"
+    ]
+  },
+  {
+    "name": "JoinHandle::is_finished",
+    "trans": [
+      "非阻塞检查目标线程是否已执行完毕"
+    ]
+  },
+  {
+    "name": "thread::Builder::new",
+    "trans": [
+      "构建线程，可设置名称和栈大小"
+    ]
+  },
+  {
+    "name": "thread::current",
+    "trans": [
+      "获取当前线程的句柄"
+    ]
+  },
+  {
+    "name": "thread::park",
+    "trans": [
+      "挂起当前线程，等待被唤醒"
+    ]
+  },
+  {
+    "name": "Thread::unpark",
+    "trans": [
+      "唤醒指定的挂起线程"
+    ]
+  },
+  {
+    "name": "thread::sleep",
+    "trans": [
+      "让当前线程休眠指定时长"
+    ]
+  },
+  {
+    "name": "thread::yield_now",
+    "trans": [
+      "主动让出时间片给调度器"
+    ]
+  },
+  {
+    "name": "thread::available_parallelism",
+    "trans": [
+      "查询程序可用的并行度估计值"
+    ]
+  },
+  {
+    "name": "thread_local!",
+    "trans": [
+      "声明每个线程独立持有的局部变量"
+    ]
+  },
+  {
+    "name": "Mutex::new",
+    "trans": [
+      "创建保护共享数据的互斥锁"
+    ]
+  },
+  {
+    "name": "Mutex::lock",
+    "trans": [
+      "阻塞获取互斥锁，返回守卫对象"
+    ]
+  },
+  {
+    "name": "Mutex::try_lock",
+    "trans": [
+      "尝试加锁，失败时立即返回错误"
+    ]
+  },
+  {
+    "name": "PoisonError::into_inner",
+    "trans": [
+      "从中毒错误中强制取回锁守卫"
+    ]
+  },
+  {
+    "name": "RwLock::new",
+    "trans": [
+      "创建支持多读单写的读写锁"
+    ]
+  },
+  {
+    "name": "RwLock::read",
+    "trans": [
+      "获取共享读锁，允许多个读者并存"
+    ]
+  },
+  {
+    "name": "RwLock::write",
+    "trans": [
+      "获取独占写锁，阻止其他读写访问"
+    ]
+  },
+  {
+    "name": "Condvar::new",
+    "trans": [
+      "创建用于线程间通知的条件变量"
+    ]
+  },
+  {
+    "name": "Condvar::wait_while",
+    "trans": [
+      "条件成立时持续等待，避免虚假唤醒"
+    ]
+  },
+  {
+    "name": "Condvar::notify_one",
+    "trans": [
+      "唤醒一个等待该条件变量的线程"
+    ]
+  },
+  {
+    "name": "Condvar::notify_all",
+    "trans": [
+      "唤醒所有等待该条件变量的线程"
+    ]
+  },
+  {
+    "name": "Barrier::new",
+    "trans": [
+      "创建屏障，让多个线程在此同步"
+    ]
+  },
+  {
+    "name": "mpsc::channel",
+    "trans": [
+      "创建异步无界的多生产者单消费者通道"
+    ]
+  },
+  {
+    "name": "mpsc::sync_channel",
+    "trans": [
+      "创建有界同步通道，缓冲满时阻塞"
+    ]
+  },
+  {
+    "name": "Sender::send",
+    "trans": [
+      "向通道发送消息，接收端关闭则报错"
+    ]
+  },
+  {
+    "name": "Receiver::recv",
+    "trans": [
+      "阻塞接收消息，发送端全部关闭则报错"
+    ]
+  },
+  {
+    "name": "Receiver::recv_timeout",
+    "trans": [
+      "限时等待消息，超时则返回错误"
+    ]
+  },
+  {
+    "name": "Receiver::try_iter",
+    "trans": [
+      "非阻塞迭代取出当前可接收的消息"
+    ]
+  },
+  {
+    "name": "AtomicBool::new",
+    "trans": [
+      "创建可跨线程安全修改的原子布尔值"
+    ]
+  },
+  {
+    "name": "AtomicUsize::load",
+    "trans": [
+      "按指定内存顺序原子读取数值"
+    ]
+  },
+  {
+    "name": "AtomicU64::fetch_add",
+    "trans": [
+      "原子累加，并返回修改前的旧值"
+    ]
+  },
+  {
+    "name": "AtomicPtr::compare_exchange",
+    "trans": [
+      "比较并交换指针，常用于无锁结构"
+    ]
+  },
+  {
+    "name": "Ordering::Relaxed",
+    "trans": [
+      "仅保证原子性，不建立线程间同步"
+    ]
+  },
+  {
+    "name": "Ordering::Acquire",
+    "trans": [
+      "用于读取端，后续访问不可重排到其前"
+    ]
+  },
+  {
+    "name": "Ordering::Release",
+    "trans": [
+      "用于写入端，先前访问不可重排到其后"
+    ]
+  },
+  {
+    "name": "Entry::or_insert",
+    "trans": [
+      "键不存在时插入给定值，返回可变引用"
+    ]
+  },
+  {
+    "name": "Entry::or_insert_with",
+    "trans": [
+      "键不存在时才调用闭包生成值并插入"
+    ]
+  },
+  {
+    "name": "Entry::or_insert_with_key",
+    "trans": [
+      "键不存在时根据键计算默认值并插入"
+    ]
+  },
+  {
+    "name": "Entry::or_default",
+    "trans": [
+      "键不存在时插入该类型的默认值"
+    ]
+  },
+  {
+    "name": "Entry::and_modify",
+    "trans": [
+      "条目已存在时先原地修改其值"
+    ]
+  },
+  {
+    "name": "BTreeMap::range",
+    "trans": [
+      "按键区间有序遍历映射中的条目"
+    ]
+  },
+  {
+    "name": "BTreeMap::first_key_value",
+    "trans": [
+      "获取映射中键最小的键值对"
+    ]
+  },
+  {
+    "name": "BTreeMap::pop_last",
+    "trans": [
+      "移除并返回键最大的键值对"
+    ]
+  },
+  {
+    "name": "BTreeMap::split_off",
+    "trans": [
+      "从指定键处分裂出后半部分映射"
+    ]
+  },
+  {
+    "name": "BTreeMap::retain",
+    "trans": [
+      "仅保留满足谓词条件的键值对"
+    ]
+  },
+  {
+    "name": "BTreeSet::intersection",
+    "trans": [
+      "惰性遍历两个有序集合的交集元素"
+    ]
+  },
+  {
+    "name": "HashSet::difference",
+    "trans": [
+      "遍历在本集合但不在另一集合的元素"
+    ]
+  },
+  {
+    "name": "VecDeque::push_front",
+    "trans": [
+      "向双端队列头部插入一个元素"
+    ]
+  },
+  {
+    "name": "VecDeque::pop_front",
+    "trans": [
+      "弹出队首元素，队列为空时返回空值"
+    ]
+  },
+  {
+    "name": "VecDeque::make_contiguous",
+    "trans": [
+      "整理环形缓冲区，使元素内存连续"
+    ]
+  },
+  {
+    "name": "VecDeque::rotate_left",
+    "trans": [
+      "将队首若干元素循环移动到队尾"
+    ]
+  },
+  {
+    "name": "BinaryHeap::peek",
+    "trans": [
+      "查看堆顶最大元素但不弹出"
+    ]
+  },
+  {
+    "name": "BinaryHeap::into_sorted_vec",
+    "trans": [
+      "消费堆并返回升序排列的向量"
+    ]
+  },
+  {
+    "name": "std::cmp::Reverse",
+    "trans": [
+      "反转比较顺序，常用于构造最小堆"
+    ]
+  },
+  {
+    "name": "slice::binary_search_by_key",
+    "trans": [
+      "按提取出的键在有序切片中二分查找"
+    ]
+  },
+  {
+    "name": "slice::partition_point",
+    "trans": [
+      "二分定位首个不满足谓词的元素下标"
+    ]
+  },
+  {
+    "name": "slice::sort_by_key",
+    "trans": [
+      "按提取的键对切片进行稳定排序"
+    ]
+  },
+  {
+    "name": "slice::sort_unstable_by",
+    "trans": [
+      "用自定义比较器做不稳定原地排序"
+    ]
+  },
+  {
+    "name": "slice::select_nth_unstable",
+    "trans": [
+      "线性时间将第几小的元素放到目标位置"
+    ]
+  },
+  {
+    "name": "slice::split_at_mut",
+    "trans": [
+      "在指定下标处拆成两个可变子切片"
+    ]
+  },
+  {
+    "name": "slice::split_first",
+    "trans": [
+      "拆分出首元素与剩余部分，空则无值"
+    ]
+  },
+  {
+    "name": "slice::starts_with",
+    "trans": [
+      "判断切片是否以给定序列开头"
+    ]
+  },
+  {
+    "name": "slice::windows",
+    "trans": [
+      "以固定大小的重叠滑动窗口遍历切片"
+    ]
+  },
+  {
+    "name": "slice::chunks_exact",
+    "trans": [
+      "按固定长度分块遍历，余数单独保留"
+    ]
+  },
+  {
+    "name": "slice::chunk_by",
+    "trans": [
+      "将满足谓词的相邻元素分组遍历"
+    ]
+  },
+  {
+    "name": "slice::concat",
+    "trans": [
+      "将嵌套切片拼接展平为单一集合"
+    ]
+  },
+  {
+    "name": "slice::copy_from_slice",
+    "trans": [
+      "将等长源切片按位复制到目标切片"
+    ]
+  },
+  {
+    "name": "slice::rotate_right",
+    "trans": [
+      "将切片元素原地向右循环移动"
+    ]
+  },
+  {
+    "name": "str::split_once",
+    "trans": [
+      "按首个分隔符将字符串一分为二"
+    ]
+  },
+  {
+    "name": "str::trim_ascii",
+    "trans": [
+      "去除字符串首尾的英文标准空白字符"
+    ]
+  },
+  {
+    "name": "str::strip_prefix",
+    "trans": [
+      "去掉指定前缀，不匹配时返回空值"
+    ]
+  },
+  {
+    "name": "str::parse",
+    "trans": [
+      "将字符串解析为指定类型，返回结果"
+    ]
+  },
+  {
+    "name": "str::lines",
+    "trans": [
+      "按行迭代字符串，自动去除换行符"
+    ]
+  },
+  {
+    "name": "str::char_indices",
+    "trans": [
+      "遍历字符及其对应的字节偏移位置"
+    ]
+  },
+  {
+    "name": "str::split_whitespace",
+    "trans": [
+      "按连续空白字符切分并忽略空片段"
+    ]
+  }
+]

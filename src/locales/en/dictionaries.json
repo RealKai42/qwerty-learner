@@ -2394,6 +2394,106 @@
     "ja-onomatopoeia-300": {
       "name": "Japanese onomatopoeia",
       "description": "254 essential Japanese mimetic and onomatopoeic words grouped by real-life scenes"
+    },
+    "travel-survival-english": {
+      "name": "Travel survival English",
+      "description": "473 high-frequency travel terms for airports, hotels, dining, transit, and emergencies"
+    },
+    "study-abroad-campus-life": {
+      "name": "Study abroad & campus life",
+      "description": "478 practical terms for courses, housing, banking, campus life, and internships"
+    },
+    "health-clinic-fitness": {
+      "name": "Health, clinic & fitness",
+      "description": "393 practical terms for symptoms, clinics, pharmacy, insurance, nutrition, and workouts"
+    },
+    "global-media-idioms": {
+      "name": "Global media & idioms",
+      "description": "505 high-frequency commentary terms and idioms from international press and podcasts"
+    },
+    "modern-sql-databases": {
+      "name": "Modern SQL & databases",
+      "description": "323 modern SQL keywords, window functions, CTEs, PostgreSQL, and indexing terms"
+    },
+    "security-devsecops-arch": {
+      "name": "Security, DevSecOps & architecture",
+      "description": "364 engineering terms covering auth, Web security, cryptography, cloud security, and resilience"
+    },
+    "python-data-ai-api": {
+      "name": "Python stdlib, Data & AI core APIs",
+      "description": "398 high-frequency APIs across Python stdlib, NumPy, Pandas, PyTorch, FastAPI, and Hugging Face"
+    },
+    "job-interview-career": {
+      "name": "Job interviews & career growth",
+      "description": "307 workplace expressions for self-introductions, STAR interviews, leadership, executive updates, and compensation"
+    },
+    "cross-border-ecommerce": {
+      "name": "Cross-border e-commerce & DTC",
+      "description": "327 practical terms for storefronts, paid ads ROAS, retention, supply chain, Amazon FBA, and global compliance"
+    },
+    "ja-anime-daily-spoken": {
+      "name": "Japanese anime, drama & daily life",
+      "description": "362 authentic spoken Japanese expressions for reactions, casual talk, renting, clinics, banks, and everyday living"
+    },
+    "algorithm-dsa-english": {
+      "name": "Algorithms & data structures English",
+      "description": "313 core English terms for complexity, sliding window, trees, graphs, dynamic programming, and LeetCode interviews"
+    },
+    "modern-css-html-dom": {
+      "name": "Modern CSS, HTML5, ARIA & DOM",
+      "description": "347 essential frontend properties and methods covering Grid, Flexbox, modern selectors, ARIA accessibility, and DOM APIs"
+    },
+    "java-spring-backend-api": {
+      "name": "Modern Java 8–21 & Spring Boot 3 APIs",
+      "description": "348 backend APIs and annotations covering Streams, Optional, JUC concurrency, Spring Web, Data JPA, Security, and JUnit 5"
+    },
+    "go-modern-backend-api": {
+      "name": "Modern Go 1.22+ backend stdlib APIs",
+      "description": "309 engineering APIs covering context, sync, net/http, slog, slices/maps generics, database/sql, and testing"
+    },
+    "hardware-semiconductor-ev": {
+      "name": "Semiconductors, hardware & EV engineering",
+      "description": "332 core hardware terms covering wafer fab, IC design, embedded PCB, EV batteries/BMS, ADAS, and robotics"
+    },
+    "biotech-pharma-clinical": {
+      "name": "Biotech, pharma & clinical trials",
+      "description": "291 life-science R&D terms covering molecular assays, drug discovery, biologics, pharmacology, clinical trials, and regulatory affairs"
+    },
+    "psychology-cognitive-science": {
+      "name": "Psychology, cognitive biases & behavioral econ",
+      "description": "307 core terms covering cognitive biases, behavioral economics, memory, social psychology, and neuroscience"
+    },
+    "ja-jlpt-grammar-connectors": {
+      "name": "JLPT N3–N1 grammar connectors & adverbs",
+      "description": "281 high-frequency JLPT logical conjunctions, functional grammar chunks, and exam adverbs"
+    },
+    "rust-modern-systems-api": {
+      "name": "Modern Rust stdlib, smart pointers & Tokio async API",
+      "description": "310 essential Rust APIs covering Option/Result combinators, iterators, Arc/Pin, concurrency, Tokio async, Serde, and Cargo"
+    },
+    "cpp-modern-stl-api": {
+      "name": "Modern C++17/20/23 STL & CMake engineering API",
+      "description": "307 modern C++ APIs covering smart pointers, ranges/views, concurrency, filesystem/chrono, concepts, and modern CMake"
+    },
+    "math-physics-stem-english": {
+      "name": "University math, statistics & physics STEM English",
+      "description": "289 core STEM terms covering calculus, linear algebra, probability & statistics, mechanics, thermodynamics, electromagnetism, and quantum physics"
+    },
+    "film-music-art-photography": {
+      "name": "Film, photography, music & visual arts English",
+      "description": "286 creative-industry terms covering cinematography, editing, camera exposure, color grading, music theory, visual arts, and literary criticism"
+    },
+    "climate-clean-energy-esg": {
+      "name": "Clean energy, solar/storage, carbon markets & ESG",
+      "description": "267 industry terms covering solar/wind power, hydrogen & grid storage, decarbonization, carbon pricing, ESG reporting, and green finance"
+    },
+    "sports-outdoor-gaming-english": {
+      "name": "Sports, outdoor adventures & gaming English",
+      "description": "296 everyday interest terms covering basketball/football/F1 commentary, hiking, camping, skiing, esports, and console/PC gaming"
+    },
+    "ja-compound-verbs-idioms": {
+      "name": "Japanese compound verbs & everyday idioms",
+      "description": "312 practical Japanese compound verbs (~komu/~dasu/~kiru/~au) and high-frequency body/daily idioms"
     }
   },
   "shelves": {
@@ -2543,6 +2643,7 @@
     "湘少版 新教材": "Xiangshao, new edition",
     "闽教版 新教材": "Minjiao, new edition",
     "人教精通版 新教材": "PEP Jingtong, new edition",
-    "短语 · 句型": "Phrases & sentences"
+    "短语 · 句型": "Phrases & sentences",
+    "生活 · 场景": "Everyday scenes"
   }
 }
