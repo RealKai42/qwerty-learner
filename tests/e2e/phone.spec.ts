@@ -725,10 +725,11 @@ async function useStoppableSound(page: Page, startTime = 0) {
     }
     const { start } = AudioBufferSourceNode.prototype
     AudioBufferSourceNode.prototype.start = function (...times) {
-      // One without a length only asks whether there can be sound.
       const { context } = this
+      // One without a length only asks whether there can be sound. A computer without speakers never answers.
+      if ((this.buffer?.length ?? 0) <= 1) return void setTimeout(() => this.dispatchEvent(new Event('ended')))
       const canSound = !stopped.has(context) && !closed.has(context) && hasStarted(context) && hasOutput()
-      if ((this.buffer?.length ?? 0) > 1 && canSound) counts.heard += 1
+      if (canSound) counts.heard += 1
       return start.apply(this, times)
     }
     const stop = (state: string) => seen.forEach((context) => stopped.set(context, { state, time: performance.now() / 1000 }))
