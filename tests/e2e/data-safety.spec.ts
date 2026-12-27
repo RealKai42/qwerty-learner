@@ -165,7 +165,7 @@ test('a mistake that a closing page keeps late is saved by the page that is open
   const book = await context.newPage()
   await book.goto('/error-book')
   await expect(book.getByRole('listitem')).toHaveCount(1)
-  await page.goto(`${origin}/926.json`)
+  await page.goto(`${origin}/robots.txt`)
   await page.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), toRecord('cancel', 1, 1))
   await expect(book.getByRole('listitem')).toHaveCount(2)
   expect((await readTable(book, 'wordRecords')).map(({ word }) => word)).toEqual(['salary', 'cancel'])
@@ -194,7 +194,7 @@ test('tabs that cannot save a kept mistake keep it once and do not hand it to ea
   for (const book of books) await expect(book.getByText('还没有错词')).toBeVisible()
 
   const closing = await context.newPage()
-  await closing.goto(`${origin}/926.json`)
+  await closing.goto(`${origin}/robots.txt`)
   const record = toRecord('cancel', 1, 1)
   await closing.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), record)
   await closing.waitForTimeout(1000)
@@ -331,7 +331,7 @@ test('tabs that open at the same time save a kept mistake once', async ({ page, 
   const { origin } = new URL(page.url())
   const record = toRecord('cancel', 1, 1)
   // A page of the site that does not open the database.
-  await page.goto(`${origin}/926.json`)
+  await page.goto(`${origin}/robots.txt`)
   await page.evaluate((record) => localStorage.setItem('interruptedWords', JSON.stringify([record])), record)
   const tabs = await Promise.all([1, 2, 3, 4].map(() => context.newPage()))
   await Promise.all(tabs.map((tab) => tab.goto(origin)))

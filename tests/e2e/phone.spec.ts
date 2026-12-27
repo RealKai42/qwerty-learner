@@ -27,8 +27,9 @@ import {
   touchKey,
   touchKeys,
   typePhoneWord,
+  waitForResults,
 } from './phone-helpers'
-import { type Page, expect, test } from './setup'
+import { type Page, expect, readWord, test } from './setup'
 
 test.use(PHONE_OPTIONS)
 
@@ -673,14 +674,14 @@ test('the results lead on: from memory, only the missed words, again and to the 
     await expect(results.getByRole('button', { name })).toBeInViewport()
 
   // A thumb that was still typing does not choose anything.
-  await page.waitForTimeout(600)
+  await waitForResults(page)
   await results.getByRole('button', { name: '默写本章' }).click()
   await expect.poll(() => readPhoneWord(page)).toBe('______')
   await touchKeys(page, 'cancel')
   await touchKeys(page, 'remotq')
   // From memory, a wrong letter starts the word over.
   await touchKeys(page, 'remote')
-  await page.waitForTimeout(600)
+  await waitForResults(page)
   await results.getByRole('button', { name: '再练这 1 个词' }).click()
   await expect(results).toBeHidden()
   await touchKeys(page, 'remote')
@@ -830,7 +831,6 @@ for (const [name, state, isHidden] of [
     await page.waitForTimeout(400)
     const before = await sound.countHeard()
     await touchKey(page, 'a')
-    // One touch can be needed to see that the sound stands still.
     await page.waitForTimeout(400)
     await touchKey(page, 'n')
     if (isHidden) return expect.poll(sound.countHeard).toBe(before + 2)
@@ -870,9 +870,12 @@ test('the keys still sound when the phone gets the page of a computer', async ({
   await page.setViewportSize({ width: 1200, height: 800 })
   await expect(page.locator('html')).not.toHaveClass(/phone/)
   await expect(page.getByRole('button', { name: '开始', exact: true })).toBeVisible()
-  await page.waitForLoadState('networkidle')
-  await page.keyboard.press('Enter')
-  await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible()
+  await expect.poll(() => readWord(page)).not.toBe('')
+  // The page can be on show a moment before it listens to the keys.
+  await expect(async () => {
+    await page.keyboard.press('Enter')
+    await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible({ timeout: 2000 })
+  }).toPass()
   // That page only starts to load its sounds when it opens, so the first letter can be too early for them.
   await page.keyboard.press('c')
   await page.waitForTimeout(500)

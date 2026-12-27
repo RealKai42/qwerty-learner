@@ -1,3 +1,4 @@
+import { listDictionaries, loadResource } from '../../scripts/dictionaries'
 import { type Page, closeNewDialog, expect, readWord, test } from './setup'
 
 type ChapterRecord = { dict: string; chapter: number; timeStamp: number }
@@ -153,8 +154,9 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
       total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
     }
   }
-  // 633 with the 6 that have a better twin.
-  expect(total).toBe(627)
+  // Those with a better twin are not shown.
+  const { supersededDictionaries } = loadResource('dictionaryShelves.ts')
+  expect(total).toBe(listDictionaries().length - Object.keys(supersededDictionaries).length)
 })
 
 test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {

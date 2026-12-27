@@ -14,6 +14,17 @@ import Icons from 'unplugin-icons/vite'
 import { defineConfig } from 'vite'
 import type { PluginOption } from 'vite'
 
+/** The tests open the site thousands of times, and packing the same files each time took over a quarter of the processor. */
+const plainPreviewPlugin = (): PluginOption => ({
+  name: 'plain-preview',
+  configurePreviewServer({ middlewares }) {
+    middlewares.use((request, _response, next) => {
+      delete request.headers['accept-encoding']
+      next()
+    })
+  },
+})
+
 // https://vitejs.dev/config/
 export default defineConfig(async ({ mode }) => {
   const latestCommitHash = await new Promise<string>((resolve) => {
@@ -29,6 +40,7 @@ export default defineConfig(async ({ mode }) => {
       wordLibraryPlugin() as PluginOption,
       articleWordsPlugin() as PluginOption,
       introductionPlugin() as PluginOption,
+      plainPreviewPlugin(),
       Icons({
         compiler: 'jsx',
         jsx: 'react',
