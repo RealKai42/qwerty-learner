@@ -95,7 +95,9 @@ test('practices the mistakes of all dictionaries in the order of the list', asyn
   await page.keyboard.press('Enter')
   await page.waitForURL('**/error-book')
   await expect(page.getByRole('listitem').filter({ hasText: 'CET-6' })).toContainText('错 4 次')
-  await page.getByRole('button', { name: '回到 CET-4 第 1 章' }).click()
+  // All of its words are done, so the practice is at the dictionary again.
+  await expect(page.getByRole('button', { name: '回到 CET-4 第 1 章' })).toBeHidden()
+  await page.getByRole('button', { name: '返回练习' }).click()
   await expect(page.getByRole('link', { name: 'CET-4' })).toBeVisible()
   await expect.poll(() => readWord(page)).toBe('cancel')
 })

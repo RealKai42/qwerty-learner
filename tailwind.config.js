@@ -48,6 +48,11 @@ module.exports = {
       padding: {
         0.8: '0.2rem',
       },
+      spacing: {
+        // The edges of a phone, see `index.css`.
+        gutter: 'var(--gutter)',
+        column: 'var(--column)',
+      },
       width: {
         3.5: '0.875rem',
         5.5: '1.375rem',
@@ -94,5 +99,22 @@ module.exports = {
       backgroundOpacity: ['dark'],
     },
   },
-  plugins: [require('@headlessui/tailwindcss'), require('@tailwindcss/forms'), require('tailwindcss-animate')],
+  plugins: [
+    // The site of a phone. `src/index.tsx` sets the class.
+    ({ addVariant }) => {
+      addVariant('phone', 'html.phone &')
+      // A phone that lies on its side, see `useIsLow`.
+      addVariant('low', '@media (orientation: landscape) and (max-height: 480px)')
+      // Not even all of the lines above the keys fit at their usual size there.
+      addVariant('tight', '@media (orientation: landscape) and (max-height: 339px)')
+      // A page that is wider than a phone that is held upright.
+      // The dialog for a donation on a computer. On a phone, it is always the narrow one.
+      addVariant('big', '@media (min-width: 850px) { html:not(.phone) & }')
+      addVariant('small', ['@media (max-width: 849.98px)', 'html.phone &'])
+      addVariant('wide', '@media (min-width: 600px)')
+    },
+    require('@headlessui/tailwindcss'),
+    require('@tailwindcss/forms'),
+    require('tailwindcss-animate'),
+  ],
 }

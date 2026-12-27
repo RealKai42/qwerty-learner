@@ -121,13 +121,37 @@
     "picture": "纪念图片",
     "saveFailed": "图片没有保存成功，请再试一次。",
     "longPress": "长按图片，保存到手机。",
+    "cardSaved": "已经保存。相册里没有的话，长按图片再存一次。",
     "phone": {
       "payWithAlipay": "打开支付宝，付 {{amount}} 元",
       "openAlipay": "打开支付宝，自己填金额",
       "weChat": "微信暂时不能在手机上直接付。复制链接，在电脑上打开，再用微信扫码。",
       "scan": "有另一台手机的话，也可以直接扫：",
       "otherBrowser": "没有打开支付宝的话，请换手机浏览器打开这一页。",
-      "payWithWeChat": "用微信付"
+      "payWithWeChat": "用微信付",
+      "useAlipay": "改用支付宝",
+      "useWeChat": "改用微信付",
+      "paid": "付好了",
+      "notYet": "还没付，回去接着付",
+      "askTitle": "付好了吗？",
+      "askDetail": "付好了，就给你画一张纪念图片。",
+      "weChatTitle": "用微信付 {{amount}} 元",
+      "alipayTitle": "用支付宝付 {{amount}} 元",
+      "alipayTitleCustom": "用支付宝付",
+      "codeLabel": "Qwerty Learner · {{amount}} 元",
+      "saveCode": "保存收款码",
+      "codeFailed": "收款码没加载出来\n请检查网络",
+      "stepSave": "点下面的按钮，把收款码存到相册",
+      "stepSaveInMenu": "点下面的按钮，在弹出的菜单里选「存储图像」",
+      "stepPress": "长按上面的收款码，存到相册",
+      "stepSaved": "已经保存。相册里没有的话，长按上面的收款码再存一次",
+      "stepScan": "打开微信「扫一扫」，点「相册」，选这张图",
+      "stepReturn": "付好后回到这里，领纪念图片",
+      "copyDetail": "微信里打不开支付宝。复制付款链接，到手机浏览器里粘贴打开，就会直接到支付宝付 {{amount}} 元。",
+      "copyDetailCustom": "微信里打不开支付宝。复制付款链接，到手机浏览器里粘贴打开，就会直接到支付宝，自己填金额。",
+      "copy": "复制付款链接",
+      "copied": "已复制，去浏览器打开",
+      "copyFailed": "没有复制成功，请长按选中这个链接："
     },
     "yuan": "{{amount}}<unit> 元</unit>",
     "scanWith": "{{name}}扫码"
@@ -220,6 +244,7 @@
     },
     "calendar": {
       "label": "练习日历，用方向键选一天",
+      "labelOnPhone": "练习日历，点一天看练了什么",
       "none": "没有练习"
     },
     "day": {
@@ -255,6 +280,8 @@
       "note": "WPM 是每分钟打的单词数，和结算页的算法一样。",
       "weekly": "每周的速度",
       "best": "最快的一周是 {{value}} WPM。不到 20 个词的周不算。",
+      "onComputer": "只算在电脑上打的。",
+      "onPhone": "只算在手机上打的。",
       "week": "{{date}}那一周"
     },
     "accuracy": {
@@ -296,6 +323,7 @@
       "withTexts": "句子和文章里看着打的词也算在内。",
       "textsSince": "句子和文章里看着打的词也算在内，更早打的那些没有这项记录。",
       "textsLater": "这一组现在只有单词练习的数据，句子和文章从下一次练习起也会算进来。",
+      "noPhone": "手机上打的不算在内。",
       "noDictation": "默写时打错，分不出是拼错还是按错，所以 2026 年 12 月 24 日以后默写的单词不算在内。"
     },
     "mixUps": {
@@ -332,8 +360,9 @@
     "articles": {
       "title": "打完 {{total}} 篇文章",
       "started": "打过 {{total}} 篇文章",
-      "note": "每一行是一篇，最近打的在前面。点一行接着打。",
-      "again": "有 {{total}} 篇看着打完了不止一遍，其中 {{faster}} 篇比第一遍快了。点一行接着打。",
+      "note": "每一行是一篇，最近打的在前面。",
+      "again": "有 {{total}} 篇看着打完了不止一遍，其中 {{faster}} 篇比第一遍快了。",
+      "openRow": "点一行接着打。",
       "finished": "打完 {{total}} 遍",
       "inRound": "这一遍打到 {{share}}",
       "gain": "比第一遍 +{{value}}",
@@ -348,6 +377,8 @@
       "lines": "句",
       "time": "用时",
       "copySpeed": "看着打的速度",
+      "copySpeedOnComputer": "电脑上看着打的速度",
+      "copySpeedOnPhone": "手机上看着打的速度",
       "peeked": "，看过答案",
       "mistakesNote": "错得最多的排在前面。",
       "comma": "，"
@@ -888,7 +919,11 @@
     "restart": "重新开始",
     "restarted": "已重新开始本章",
     "resumed": "从第 {{number}} 个词继续",
-    "fromBeginning": "从头开始"
+    "fromBeginning": "从头开始",
+    "nextChapter": "{{from}}打完了，接着{{to}}",
+    "backTo": "回{{name}}",
+    "lastChapterDone": "最后一章打完了，可以再打一遍，或换一本词典",
+    "reviewDone": "{{review}}做完了，接着{{name}}"
   },
   "dictation": {
     "hideAll": "全部隐藏",
@@ -909,6 +944,8 @@
   "keyboard": {
     "title": "练习需要键盘",
     "detail": "接上外接键盘，按任意键就能开始。没有键盘的话，请在电脑上打开。",
+    "detailWithScreen": "接上外接键盘，按任意键就能开始。没有键盘，就用屏幕上的键盘。",
+    "onScreen": "用屏幕上的键盘打",
     "wideTitle": "窗口太窄了",
     "wideDetail": "把窗口拉宽，就能开始练习。",
     "browse": "先翻看单词",
@@ -979,6 +1016,7 @@
     "undo": "撤销",
     "empty": "还没有收藏单词",
     "emptyDetail": "练习时点击单词旁的书签图标，就能把单词加进来。",
+    "emptyDetailOnPhone": "练习时点键盘上方的「生词」，就能把单词加进来。",
     "emptyDetailWithHotkey": "练习时点击单词旁的书签图标，或按 {{key}}，就能把单词加进来。",
     "unavailable": "无法读取生词本",
     "unavailableDetail": "请检查浏览器是否允许本站存储数据，然后刷新页面。",
@@ -1032,6 +1070,7 @@
     "count_other": "{{count}} 词，所有词典的章节都会跳过",
     "empty": "还没有熟词",
     "emptyDetail": "练习时点击单词旁的对勾图标，以后所有词典都会跳过这个词。",
+    "emptyDetailOnPhone": "练习时点键盘上方的「熟词」，以后所有词典都会跳过这个词。",
     "emptyDetailWithHotkey": "练习时点击单词旁的对勾图标，或按 {{key}}，以后所有词典都会跳过这个词。",
     "unavailable": "无法读取熟词"
   },
@@ -1041,6 +1080,7 @@
     "tooltip": "练过的词，今天该复习 {{total}} 个",
     "note": "看释义默写。想不起来就按住 {{key}} 看答案，这个词明天会再来",
     "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案，这个词明天会再来",
+    "noteOnPhone": "看释义默写。想不起来，按住横线看一眼，这个词明天会再来",
     "introTitle": "现在每天可以复习学过的词",
     "introDetail": "练过的词会隔 {{days}} 天再来，打错或看过答案就从头开始。每次最多 20 个，看着释义默写。以前的练习记录也算在内。",
     "introKnown": "已经很熟的词，点单词旁的对勾，以后就不再出现。",
@@ -1495,10 +1535,104 @@
     "start": "再练这 {{total}} 个词",
     "note": "看释义默写。想不起来就按住 {{key}} 看答案",
     "noteWithoutHotkey": "看释义默写。想不起来就把鼠标移到单词上看答案",
+    "noteOnPhone": "看释义默写。想不起来，按住横线看一眼",
     "allRight": "这 {{total}} 个词都默写对了",
     "allTyped": "这 {{total}} 个词都打对了",
     "left": "对了 {{right}} 个，还有 {{total}} 个",
     "skipped": "跳过了",
     "peeked": "没有打错，有 {{total}} 个看过答案"
+  },
+  "phone": {
+    "practiced": "练过",
+    "takeSettings": "也换成备份里的设置",
+    "clear": "清空",
+    "recordsHere": "这部手机上的记录",
+    "saveImage": "保存图片",
+    "saveOrShare": "保存或分享",
+    "pressImage": "也可以长按图片，存到相册。",
+    "chapterSquares": "点小方块看这一章。",
+    "keyboard": "键盘",
+    "about": "关于",
+    "computerPage": "换成电脑版页面",
+    "row": {
+      "listen": "朗读",
+      "prev": "上一句",
+      "saved": "生词",
+      "known": "熟词"
+    },
+    "splitKeys": "分开键盘",
+    "ownDictsDetail": "在电脑上把单词表导入成词库，存一份备份，再到手机的「设置」里导入，就能在这里练。",
+    "menu": "菜单",
+    "typingSounds": "按键和提示音",
+    "listenAgain": "再听一遍",
+    "typeRevealed": "看着打一遍，再往下走",
+    "recallTip": "想不起来，按住横线看一眼",
+    "resumed": "接着上次，从第 {{number}} 个词开始",
+    "prevWord": "上一个词",
+    "nextWord": "下一个词",
+    "prevLine": "上一句",
+    "texts": "句子和文章",
+    "voice": {
+      "sentence": "使用手机自带的语音",
+      "words": "这部手机无法朗读整句，已改为逐词朗读",
+      "listen": "也可以点喇叭，再听一遍"
+    },
+    "paste": {
+      "place": "长按这里粘贴",
+      "paste": "粘贴",
+      "tidy": "整理",
+      "again": "重新粘贴",
+      "moreLines": "还有 {{total}} 句",
+      "blocked": "没能读到剪贴板，请长按上面的框粘贴。"
+    },
+    "short": {
+      "chapter": "{{number}} 章",
+      "group": "{{number}} 组",
+      "part": "{{number}}/{{total}} 段",
+      "line": "{{number}}/{{total}} 句",
+      "again": "再练",
+      "review": "复习"
+    },
+    "otherDictionary": "换一本词典",
+    "review": "今日复习",
+    "dictionaries": "词典",
+    "allSettings": "全部设置",
+    "muteTip": "听不到声音时，先看看手机的静音开关",
+    "turn": "把手机竖过来接着打",
+    "turnDetail": "进度还在",
+    "needsComputer": "这本词典要用电脑打",
+    "needsComputerDetail": "手机上的键盘只有 26 个字母，打不出这种文字。",
+    "homeScreen": {
+      "title": "把网站加到主屏幕，记录不会被清掉",
+      "detail": "Safari 会清掉太久没打开的网站。点「分享」，再选「添加到主屏幕」。从主屏幕打开时是空的，可以先存一份备份，到那里导入。",
+      "save": "先存备份",
+      "close": "知道了"
+    },
+    "practiceSettings": "练习",
+    "dictationDetail": "只看释义，把单词拼出来",
+    "records": "练习记录",
+    "recordsStay": "电脑或其他浏览器里的记录不会自动过来。",
+    "importBackup": "导入备份",
+    "backToPractice": "返回",
+    "practicing": "继续练习",
+    "startDetail": "不用注册，点开就能打",
+    "notHere": {
+      "practice": "先练单词",
+      "importDict": {
+        "title": "导入词库",
+        "reason": "导入自己的词库要用电脑",
+        "detail": "要选文件、核对单词，在电脑上做更方便。复制这个链接，到电脑上打开就是这一页。"
+      },
+      "ownDict": {
+        "title": "自己的词库",
+        "reason": "编辑自己的词库要用电脑",
+        "detail": "在电脑上改好以后，存一份备份，再到手机上导入，就能在手机上练。"
+      },
+      "yearReview": {
+        "title": "年度回顾",
+        "reason": "年度回顾要在电脑上看",
+        "detail": "它用的是那台电脑上的练习记录。复制这个链接，到电脑上打开就是这一页。"
+      }
+    }
   }
 }

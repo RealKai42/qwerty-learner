@@ -1,3 +1,4 @@
+import atomWithSafeStorage from './atomWithSafeStorage'
 import { keepChapterPlace } from './chapterPlaces'
 import { readStoredValue } from './readStoredValue'
 import { isPracticeListId, wordBookPracticeAtom } from './wordBookAtom'
@@ -49,16 +50,42 @@ savedPlacesAtom.onMount = (setPlaces) => {
   return () => window.removeEventListener('storage', onStorage)
 }
 
+type Chapter = { dictId: string; chapter: number }
+
+const FINISHED_KEY = 'finishedChapter'
+
+/**
+ * The chapter that was typed to its end last, as long as nothing was typed after it. The results are only on show until
+ * the page is closed, and then the practice goes on with the next chapter.
+ */
+export const finishedChapterAtom = atomWithSafeStorage<Chapter | null>(FINISHED_KEY, readFinishedChapter())
+
+function readFinishedChapter(): Chapter | null {
+  const finished = readStoredValue<Chapter | null>(FINISHED_KEY, null)
+  const progress = readStoredValue<ChapterProgress | null>('chapterProgress', null)
+  // An older version does not know it, and the user is in the middle of the same chapter again.
+  const isTypedAgain =
+    !!finished && !!progress && progress.index > 0 && progress.dictId === finished.dictId && progress.chapter === finished.chapter
+  return isTypedAgain ? null : finished
+}
+
 /**
  * The dictionary that the user practices, and the place in it. A review and the practice of a word list only
- * interrupt it: they give the place from before them.
+ * interrupt it: they give the place from before them. After a finished chapter, it is the start of the next one.
  */
 export const currentPlaceAtom = atom<(DictPlace & { dictId: string }) | undefined>((get) => {
   const { isReviewMode, returnTo } = get(reviewModeInfoAtom)
   const { dictId, chapter } = (isReviewMode ? returnTo : undefined) ?? { dictId: get(currentDictIdAtom), chapter: get(currentChapterAtom) }
 
-  // The chapter is -1 during a review.
-  if (dictId in idDictionaryMap) return chapter < 0 ? undefined : toPlace(dictId, chapter, get(chapterProgressAtom))
+  if (dictId in idDictionaryMap) {
+    // The chapter is -1 during a review.
+    if (chapter < 0) return undefined
+    const progress = get(chapterProgressAtom)
+    const finished = get(finishedChapterAtom)
+    const isFinished = finished?.dictId === dictId && finished.chapter === chapter
+    const isLast = chapter >= idDictionaryMap[dictId].chapterCount - 1
+    return isFinished && !isLast ? toPlace(dictId, chapter + 1, null) : toPlace(dictId, chapter, progress)
+  }
 
   // A dictionary that was removed has no place, and the last list has nothing to do with it.
   if (!isPracticeListId(dictId)) return undefined
@@ -119,6 +146,7 @@ export const openChapterAtom = atom(null, (get, set, { dictId, chapter, progress
   set(reviewModeInfoAtom, (old) => ({ ...old, isReviewMode: false }))
   set(currentDictIdAtom, dictId)
   set(currentChapterAtom, chapter)
+  set(finishedChapterAtom, null)
   if (!progress) return
   keepChapterPlace(progress)
   set(chapterProgressAtom, progress)

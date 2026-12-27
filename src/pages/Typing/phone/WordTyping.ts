@@ -1,0 +1,244 @@
+import type { KeyboardLayout, Reach } from './keyLayout'
+import { isNeighbour, isWithin, keyAt } from './keyLayout'
+
+/**
+ * After a mistake the hand types on until it is seen. A break this much longer than the usual time between two keys says
+ * that it was seen. Never shorter than MIN_BREAK, in milliseconds.
+ */
+const BREAK = 1.7
+const MIN_BREAK = 500
+/** The last letter of a word pressed again within this time belongs to that word. */
+const BOUNCE_TIME = 350
+/** After a mistake: more right letters in a row than these say that the user has started over. */
+const RESTART_LENGTH = 3
+/** The usual time between two keys at the start, in milliseconds. */
+const FIRST_PACE = 350
+
+export const toPlain = (char: string) => (char.normalize('NFD')[0] ?? '').toLowerCase()
+/** Whether the keyboard of the phone has a key for it. */
+export const isKeyLetter = (char: string) => /^[a-z]$/.test(toPlain(char))
+
+/** What goes on from one word to the next. */
+export type Rhythm = {
+  lastKeyAt: number | null
+  /** The usual time between two keys, in milliseconds. */
+  pace: number
+  /** The end of the last word. */
+  lastEnd: { letter: string; time: number } | null
+}
+
+export const createRhythm = (): Rhythm => ({ lastKeyAt: null, pace: FIRST_PACE, lastEnd: null })
+
+export type TypeResult =
+  | { kind: 'right'; from: number; isDone: boolean }
+  /** The word starts over. */
+  | { kind: 'wrong'; at: number; letter: string }
+  /** Letters that the hand still typed after a mistake looked right, and go away again. It is not another mistake. */
+  | { kind: 'back'; at: number }
+  /** Another letter after a mistake that is not seen yet, or a finger that bounced. */
+  | { kind: 'ignored' }
+  /** Not a key. */
+  | { kind: 'none' }
+
+type TypeOptions = {
+  /** The finger was on the half of its key that faces the right one. */
+  isFacing?: boolean
+}
+
+/**
+ * One word, typed on glass. `type` answers with what happened, and the page draws it.
+ *
+ * As on a computer, a wrong key is a mistake and starts the word over. A finger that comes down near the right key still
+ * means that key.
+ */
+export class WordTyping {
+  readonly text: string
+  /** The letter that comes next, as its index in the text. */
+  at = 0
+  isDone = false
+  isShown: boolean
+  /** The letters that a dictation hides. Without it, all of them. */
+  readonly hidden?: readonly boolean[]
+  isPeeked = false
+  wrongCount = 0
+  /** The right keys, also the ones that were typed again. */
+  rightCount = 0
+  /** When each letter of the text was typed. A sign that comes by itself has the time of the letter beside it. */
+  times: number[] = []
+  /** The wrong keys that count, for each place in the text. */
+  mistakes: Record<number, string[]> = {}
+  /**
+   * After a mistake, until it is clear that the user has started over: how many letters in a row were right. `isSeen`: there
+   * was a break since then, so the next wrong letter is another mistake.
+   */
+  private unseen: { right: number; isSeen: boolean } | null = null
+  /** The mistakes that say that the word is not remembered. */
+  forgottenCount = 0
+  private readonly firstPlace: number
+  /** The indexes of the letters that have a key. */
+  private readonly places: number[]
+  /** Those letters. */
+  private readonly letters: string
+  /** When the letters up to here were typed. */
+  private typedAt: number[] = []
+
+  constructor(
+    text: string,
+    isShown: boolean,
+    private readonly rhythm: Rhythm = createRhythm(),
+    hidden?: readonly boolean[],
+    /** After so many of these mistakes, a hidden word is shown. */
+    private readonly maxForgotten = 2,
+  ) {
+    this.text = text
+    this.isShown = isShown
+    this.hidden = hidden
+    this.places = text.split('').flatMap((char, index) => (isKeyLetter(char) ? [index] : []))
+    this.letters = this.places.map((index) => toPlain(text[index])).join('')
+    this.firstPlace = this.places[0] ?? text.length
+    this.at = this.firstPlace
+  }
+
+  get due(): string | null {
+    return this.letters[this.typedAt.length] ?? null
+  }
+
+  /** The letter after the one that is due. */
+  get following(): string | null {
+    return this.letters[this.typedAt.length + 1] ?? null
+  }
+
+  isLetterShown(index: number): boolean {
+    return this.isShown || (this.hidden !== undefined && !this.hidden[index])
+  }
+
+  get reach(): Reach {
+    return this.isLetterShown(this.at) ? 'copy' : 'recall'
+  }
+
+  /** What a point means now: the letter that is due, the first one when the word may be started over, or whatever key it is on. */
+  read(layout: KeyboardLayout, x: number, y: number): { letter: string | null; key: string | null } {
+    const key = keyAt(layout, x, y)
+    const { due } = this
+    if (!due) return { letter: key, key }
+    if (isWithin(layout, due, x, y, this.reach)) return { letter: due, key }
+    if (this.unseen && isWithin(layout, this.letters[0], x, y, this.reach)) return { letter: this.letters[0], key }
+    return { letter: key, key }
+  }
+
+  /** Whether the letter is right at this moment, so that it can count before the finger is up. */
+  isRight(letter: string | null): boolean {
+    return !this.isDone && letter !== null && letter === this.due
+  }
+
+  type(letter: string | null, now: number, { isFacing = false }: TypeOptions = {}): TypeResult {
+    if (this.isDone || !letter) return { kind: 'none' }
+    const { due, at, rhythm } = this
+    // A word without any letter that has a key. One tap goes on.
+    if (!due) {
+      rhythm.lastKeyAt = now
+      this.isDone = true
+      this.at = this.text.length
+      this.times = Array.from(this.text, () => now)
+      return { kind: 'right', from: at, isDone: true }
+    }
+
+    const { lastEnd } = rhythm
+    // The finger bounced. A letter typed twice on purpose is never this one.
+    if (lastEnd && letter === lastEnd.letter && letter !== due && at === this.firstPlace && now - lastEnd.time < BOUNCE_TIME) {
+      return { kind: 'ignored' }
+    }
+    const gap = rhythm.lastKeyAt === null ? Infinity : now - rhythm.lastKeyAt
+    const isBreak = gap > Math.max(MIN_BREAK, rhythm.pace * BREAK)
+    if (!isBreak) rhythm.pace += (gap - rhythm.pace) * 0.2
+    rhythm.lastKeyAt = now
+
+    if (this.unseen && isBreak) this.unseen = { right: 0, isSeen: true }
+
+    if (letter === due) return this.accept(now)
+    if (this.unseen) {
+      // The hand still types on, and some of it can look like the beginning of the word. Or the user has started over by now.
+      // A mistake in the first letters of the new try that looks like that, such as `cac` for `cancel`, goes back without being counted.
+      const count = this.countBeginning(letter)
+      if (count > 0 || !this.unseen.isSeen) {
+        this.unseen.right = count
+        if (count > 0) this.rightCount++
+        this.goTo(count > 0 ? [...this.typedAt, now].slice(-count) : [])
+        return this.at === at ? { kind: 'ignored' } : { kind: 'back', at: this.at }
+      }
+    }
+
+    this.wrongCount++
+    this.mistakes[at] = [...(this.mistakes[at] ?? []), letter]
+    this.goTo([])
+    this.unseen = { right: 0, isSeen: false }
+    // Some mistakes in hidden letters: the word is not remembered. Seeing it helps more than guessing on.
+    // A finger on the near half of the key beside the right one only missed it.
+    if (!this.isLetterShown(at) && !(isFacing && isNeighbour(letter, due)) && ++this.forgottenCount >= this.maxForgotten) {
+      this.isShown = true
+      this.isPeeked = true
+    }
+    return { kind: 'wrong', at, letter }
+  }
+
+  /** How many of the last letters are the beginning of the word, with a letter that is not the one that was due. */
+  private countBeginning(letter: string): number {
+    const typed = this.letters.slice(0, this.typedAt.length) + letter
+    let count = typed.length - 1
+    while (count > 0 && !typed.endsWith(this.letters.slice(0, count))) count--
+    return count
+  }
+
+  private accept(now: number): TypeResult {
+    const from = this.at
+    this.goTo([...this.typedAt, now])
+    this.rightCount++
+    if (this.unseen && ++this.unseen.right > RESTART_LENGTH) this.unseen = null
+    this.isDone = this.at >= this.text.length
+    if (this.isDone) this.rhythm.lastEnd = { letter: this.letters[this.letters.length - 1], time: now }
+    return { kind: 'right', from, isDone: this.isDone }
+  }
+
+  /** As many letters are typed as there are times. */
+  private goTo(typedAt: number[]) {
+    this.typedAt = typedAt
+    this.at = this.places[typedAt.length] ?? this.text.length
+    this.times = []
+    typedAt.forEach((time, i) => {
+      const end = this.places[i + 1] ?? this.text.length
+      while (this.times.length < end) this.times.push(time)
+    })
+  }
+
+  /** Another try from the first letter, for a word that was left. Its mistakes stay. */
+  restart() {
+    this.isDone = false
+    this.unseen = null
+    this.goTo([])
+  }
+
+  /** The mistakes from before a refresh. */
+  restoreMistakes(count: number, mistakes: Record<number, string[]>, isPeeked: boolean) {
+    this.wrongCount = count
+    this.mistakes = mistakes
+    if (this.isShown) return
+    this.forgottenCount = count
+    this.isShown = count >= this.maxForgotten
+    this.isPeeked = isPeeked || this.isShown
+  }
+
+  /** The time of a break is not typing time. */
+  addBreak(time: number) {
+    this.goTo(this.typedAt.map((typedAt) => typedAt + time))
+  }
+
+  /** The user turns the dictation on or off in the middle of the word. What is typed stays. */
+  setShown(isShown: boolean) {
+    this.isShown = isShown
+  }
+
+  /** The user looked at the answer. */
+  peek() {
+    if (!this.isShown) this.isPeeked = true
+  }
+}

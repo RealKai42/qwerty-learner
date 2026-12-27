@@ -40,6 +40,8 @@ export interface ISentenceRecord {
   keys?: WordKeys[]
   /** The user went on without typing it. */
   isSkipped?: boolean
+  /** Typed on the screen of a phone, as in the records of the words. */
+  isPhone?: boolean
 }
 
 const isCount = (value: unknown) => typeof value === 'number' && Number.isFinite(value) && value >= 0

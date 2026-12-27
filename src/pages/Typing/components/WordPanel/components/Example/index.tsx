@@ -26,14 +26,18 @@ type ExampleProps = {
   onHide: () => void
 }
 
+export function useExample(word: Word) {
+  const exampleUrl = getExampleUrl(useWordSource(word).id)
+  const { data: examples } = useSWR(exampleUrl ?? null, examplesFetcher, { revalidateOnFocus: false })
+  return { exampleUrl, example: exampleUrl ? examples?.[word.name] : undefined }
+}
+
 /** A sentence with the word, under its translation. Words without an example show nothing. */
 function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps) {
   const { t } = useTranslation()
   const { translateFont } = useAtomValue(fontSizeConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
-  const exampleUrl = getExampleUrl(useWordSource(word).id)
-  const { data: examples } = useSWR(exampleUrl ?? null, examplesFetcher, { revalidateOnFocus: false })
-  const example = exampleUrl ? examples?.[word.name] : undefined
+  const { exampleUrl, example } = useExample(word)
 
   // A low window, a large font or a long translation can leave no room for the sentence. It then stays out, before it covers what is below.
   const containerRef = useFadeOnChange<HTMLDivElement>(word)
@@ -69,14 +73,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
     >
       {example && (
         <div data-testid="example" className={`group relative text-center ${isTextSelectable ? 'select-text' : ''}`}>
-          {/* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */}
-          <p key={example.en} lang="en" translate="no" className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300">
-            <Sentence example={example} word={word.name} isWordHidden={isWordHidden} />
-          </p>
-          <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 dark:text-gray-400">
-            {showTrans && <span className="mr-2.5">{example.zh}</span>}
-            <Source example={example} />
-          </p>
+          <ExampleText example={example} word={word.name} showTrans={showTrans} isWordHidden={isWordHidden} />
           <div className="absolute -right-10 -top-0.5 opacity-0 transition-opacity focus-within:opacity-100 group-hover:opacity-100 [@media(hover:none)]:opacity-100">
             {/* Reaches over the gap, so that the pointer can get to the button. */}
             <span aria-hidden="true" className="absolute inset-y-0 -left-3 w-3" />
@@ -87,6 +84,28 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
         </div>
       )}
     </div>
+  )
+}
+
+type ExampleTextProps = { example: WordExample; word: string } & Pick<ExampleProps, 'showTrans' | 'isWordHidden'>
+
+export function ExampleText({ example, word, showTrans, isWordHidden }: ExampleTextProps) {
+  return (
+    <>
+      {/* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */}
+      <p
+        key={example.en}
+        lang="en"
+        translate="no"
+        className="text-[0.95em] leading-normal text-gray-600 phone:text-[1em] dark:text-gray-300"
+      >
+        <Sentence example={example} word={word} isWordHidden={isWordHidden} />
+      </p>
+      <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 phone:text-[0.867em] dark:text-gray-400">
+        {showTrans && <span className="mr-2.5">{example.zh}</span>}
+        <Source example={example} />
+      </p>
+    </>
   )
 }
 
@@ -117,7 +136,7 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
           : t('example.aiDetail')
       }
       placement="bottom"
-      className="inline-block whitespace-nowrap text-xs"
+      className="inline-block whitespace-nowrap text-xs phone:!text-[12px]"
     >
       {tatoeba ? (
         <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>

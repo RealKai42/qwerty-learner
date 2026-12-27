@@ -361,10 +361,11 @@ test('a backup whose place is in a dictionary that was deleted here does not ope
 test('the records can be saved when the dictionaries can not be read, and the page says what is missing', async ({ page }) => {
   await writeDicts(page, { dicts: [dict()], words: words() })
   await page.addInitScript(() => {
-    const open = indexedDB.open.bind(indexedDB)
-    indexedDB.open = (name: string, version?: number) => {
+    // WebKit can forget what was changed on indexedDB itself.
+    const { open } = IDBFactory.prototype
+    IDBFactory.prototype.open = function (name: string, version?: number) {
       if (name === 'CustomDictDB') throw new DOMException('Broken', 'UnknownError')
-      return open(name, version)
+      return open.call(this, name, version)
     }
   })
   await page.reload()

@@ -1,10 +1,9 @@
 import { Key } from './Flow'
-import { SettingChoice, SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
+import VoiceSettings from './VoiceSettings'
+import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { TOOL_ICON } from '@/components/ui/styles'
-import { useVoiceMode } from '@/hooks/useVoiceMode'
 import ToolPopover from '@/pages/Typing/components/ToolPopover'
 import { hotkeyConfigAtom } from '@/store'
-import type { ReadingUnit } from '@/store/sentenceAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { formatHotkey } from '@/utils/hotkeys'
 import { useAtom, useAtomValue } from 'jotai'
@@ -20,11 +19,9 @@ type SentenceSettingProps = {
 
 export default function SentenceSetting({ label, children }: SentenceSettingProps) {
   const { t } = useTranslation()
-  const [{ isReadAloud, readBy, onMistake, isStrict }, setConfig] = useAtom(sentenceConfigAtom)
-  const { peek, pronounce } = useAtomValue(hotkeyConfigAtom)
-  const voiceMode = useVoiceMode()
+  const [{ onMistake, isStrict }, setConfig] = useAtom(sentenceConfigAtom)
+  const { peek } = useAtomValue(hotkeyConfigAtom)
   // A setting from a backup can be anything.
-  const isByWord = readBy === 'word'
   const isKept = onMistake === 'continue'
 
   const keys = [
@@ -36,34 +33,7 @@ export default function SentenceSetting({ label, children }: SentenceSettingProp
   return (
     <ToolPopover label={label} button={<IconAdjustments className={TOOL_ICON} />} align="end">
       <SettingGroup>
-        <SettingSwitch
-          label={t('sentence.settings.readAloud')}
-          description={
-            pronounce ? t('sentence.settings.readAloudHint', { key: formatHotkey(pronounce) }) : t('sentence.settings.readAloudHintNoKey')
-          }
-          checked={isReadAloud}
-          onChange={(isReadAloud) => setConfig((old) => ({ ...old, isReadAloud }))}
-        />
-        <SettingChoice<ReadingUnit>
-          label={t('sentence.settings.readBy')}
-          description={t(
-            isByWord
-              ? voiceMode === 'unavailable'
-                ? 'sentence.settings.readByWordOffline'
-                : 'sentence.settings.readByWord'
-              : voiceMode === 'unavailable'
-              ? 'sentence.settings.readAloudNoVoice'
-              : voiceMode === 'words'
-              ? 'sentence.settings.readAloudWords'
-              : 'sentence.settings.readBySentence',
-          )}
-          options={[
-            { value: 'sentence', name: t('sentence.settings.sentence') },
-            { value: 'word', name: t('sentence.settings.word') },
-          ]}
-          value={isByWord ? 'word' : 'sentence'}
-          onChange={(readBy) => setConfig((old) => ({ ...old, readBy }))}
-        />
+        <VoiceSettings />
         {children}
         <SettingSwitch
           label={t('sentence.settings.keep')}

@@ -1,4 +1,5 @@
 import { formatDuration, formatNumber, formatPercent } from '../format'
+import { getCopySpeedName } from '../getCopySpeedName'
 import type { Stage } from '../stats/collect'
 import type { SentenceItem, TextStats } from '../stats/collectTexts'
 import { getTextSpeed } from '../stats/collectTexts'
@@ -63,7 +64,7 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
             aria-pressed={stage === selectedStage}
             data-tip={t(`analysis.sentences.stageDetail.${stage}`)}
             onClick={() => setSelectedStage((old) => (old === stage ? undefined : stage))}
-            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800 dark:aria-pressed:bg-gray-800"
+            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-gray-600 phone:h-11 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800 dark:aria-pressed:bg-gray-800"
           >
             <span className="h-2.5 w-2.5 rounded-full" style={{ background: `var(--stage-${stage})` }} />
             {t(`analysis.stage.${stage}`)}
@@ -77,7 +78,7 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
         totals={[
           { name: t('analysis.texts.typed'), value: formatNumber(totals.count), unit: t('analysis.texts.times') },
           { name: t('analysis.texts.time'), ...formatDuration(totals.ms / 1000) },
-          ...(copySpeed > 0 ? [{ name: t('analysis.texts.copySpeed'), value: `${copySpeed}`, unit: 'WPM' }] : []),
+          ...(copySpeed > 0 ? [{ name: getCopySpeedName(texts.sentenceCopy, t), value: `${copySpeed}`, unit: 'WPM' }] : []),
         ]}
       />
 

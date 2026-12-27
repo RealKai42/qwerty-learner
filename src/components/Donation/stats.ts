@@ -74,9 +74,11 @@ export async function readChapterResult(
     result.finishedDictionary = { id: dictionary.id, name, chapters: dictionary.chapterCount }
   }
 
+  // Typing on a phone and on a keyboard is not equally fast, so each is only compared with itself.
+  const isPhone = !!records[records.length - 1]?.isPhone
   const recent = records
     .slice(0, -1)
-    .filter(({ correctCount, time }) => correctCount > 0 && time > 0)
+    .filter((record) => record.correctCount > 0 && record.time > 0 && !!record.isPhone === isPhone)
     .slice(-10)
   if (recent.length > 0 && !state.isMissingStats) {
     const average = (values: number[]) => values.reduce((sum, value) => sum + value, 0) / values.length

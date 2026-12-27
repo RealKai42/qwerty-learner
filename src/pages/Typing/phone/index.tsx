@@ -1,0 +1,373 @@
+import { useMarkedWord } from '../hooks/useMarkedWord'
+import { useMovedOn } from '../hooks/useMovedOn'
+import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
+import { AfterPaint } from './AfterPaint'
+import ChapterNumbers from './ChapterNumbers'
+import type { Press } from './Fingers'
+import Keyboard from './Keyboard'
+import type { KeyboardRef } from './Keyboard'
+import Neighbours from './Neighbours'
+import PhoneHeader from './PhoneHeader'
+import PhoneSound from './PhoneSound'
+import PhoneWord from './PhoneWord'
+import TodaysReview from './TodaysReview'
+import WordButtons from './WordButtons'
+import WordDetails from './WordDetails'
+import type { TypeResult } from './WordTyping'
+import { createRhythm } from './WordTyping'
+import { allowSound, useCanPlaySound } from './allowSound'
+import { usePhoneKeyboard } from './usePhoneKeyboard'
+import { useWordAttempts } from './useWordAttempt'
+import type { WordAttempt } from './useWordAttempt'
+import { useWordTop } from './useWordTop'
+import UndoToast from '@/components/UndoToast'
+import { getPronunciationText } from '@/components/WordPronunciationIcon'
+import { useIsLow, useIsTight, useIsTooLow } from '@/components/phone/useIsLow'
+import { defaultFontSizeConfig } from '@/constants'
+import useKeySounds from '@/hooks/useKeySounds'
+import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
+import { useStableCallback } from '@/hooks/useStableCallback'
+import {
+  activeDictationConfigAtom,
+  currentDictInfoAtom,
+  fontSizeConfigAtom,
+  isShowExampleAtom,
+  keySoundsConfigAtom,
+  loopWordConfigAtom,
+  missedPracticeAtom,
+  pronunciationConfigAtom,
+} from '@/store'
+import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
+import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
+import { useAtom, useAtomValue } from 'jotai'
+import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
+import { useTranslation } from 'react-i18next'
+
+/** How long a wrong letter is on show, in milliseconds. */
+const WRONG_TIME = 260
+/** A finger that only brushes the word did not ask for the answer, in milliseconds. */
+const PEEK_DELAY = 150
+
+/** On its side, a phone has room for a smaller word only. */
+const LOW_WORD_SCALE = 0.8
+const TIGHT_WORD_SCALE = 0.6
+
+/** The sizes that a user sets for a computer can be too much for a phone. */
+const toScale = (scale: number) => Math.min(1.4, Math.max(0.7, scale))
+
+type PhonePracticeProps = {
+  /** The word that the practice goes on with after a break. */
+  resumedIndex: number | undefined
+}
+
+/** The practice on a phone: the word right above the keys of this page. The chapter, the records and the results are the ones of the computer. */
+export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
+  const { t } = useTranslation()
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const { practiceId, words, index, isTyping, isFinished, isTransVisible } = useContext(CurrentWordContext)!
+  // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
+  const dispatch = useContext(TypingDispatchContext)!
+  const { isOpen: isDictation, type: dictationType } = useAtomValue(activeDictationConfigAtom)
+  const dictation = isDictation ? dictationType : undefined
+  const { id: dictId, language } = useAtomValue(currentDictInfoAtom)
+  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  const hasReviewNote = isDictation && (dictId === DAILY_REVIEW_ID || isMissedPractice)
+  const { times: loopTimes } = useAtomValue(loopWordConfigAtom)
+  const { isAutoPlayInDictation } = useAtomValue(pronunciationConfigAtom)
+  const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
+  const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
+  const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
+  const canPlaySound = useCanPlaySound()
+  const isLow = useIsLow()
+  const isTight = useIsTight()
+  const wordScale = toScale(foreignFont / defaultFontSizeConfig.foreignFont) * (isTight ? TIGHT_WORD_SCALE : isLow ? LOW_WORD_SCALE : 1)
+  const textScale = toScale(translateFont / defaultFontSizeConfig.translateFont)
+  const wordAreaRef = useRef<HTMLDivElement>(null)
+  const wordTop = useWordTop({ areaRef: wordAreaRef, isLow, wordScale, textScale, hasExample: useAtomValue(isShowExampleAtom) })
+
+  const [later] = useState(() => new AfterPaint())
+  const attempts = useWordAttempts(later)
+  const [rhythm] = useState(createRhythm)
+  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, dictation, isTyping, rhythm })
+  // The word on show can be ahead of the state of the chapter, which follows once the word is painted.
+  const attemptRef = useRef<WordAttempt>()
+  attemptRef.current ??= openAttempt(index)
+  const placeRef = useRef(index)
+  const loopCountRef = useRef(0)
+  const isTypingRef = useRef(isTyping)
+  isTypingRef.current = isTyping
+  const [version, draw] = useReducer((old: number) => old + 1, 0)
+  const [isPeeking, setIsPeeking] = useState(false)
+
+  const [wrong, setWrong] = useState<{ at: number; letter: string } | null>(null)
+  const [shakeCount, shake] = useReducer((old: number) => old + 1, 0)
+  const wrongTimerRef = useRef(0)
+  const clearWrong = () => {
+    window.clearTimeout(wrongTimerRef.current)
+    setWrong(null)
+  }
+
+  const keyboardRef = useRef<KeyboardRef>(null)
+  const { areaRef, layout, width, noteTouch, learn } = usePhoneKeyboard()
+
+  const showWord = (place: number) => {
+    placeRef.current = place
+    attemptRef.current = openAttempt(place)
+    // A finger that stays down asked for the last word, not for this one.
+    setIsPeeking(false)
+    clearWrong()
+    draw()
+  }
+
+  // Another chapter, or a step that was not made by typing.
+  useLayoutEffect(() => {
+    const attempt = attemptRef.current
+    if (!later.isEmpty || !attempt || isFinished || !words[index]) return
+    if (attempt.practiceId === practiceId && attempt.word === words[index]) return
+    const isSameChapter = attempt.practiceId === practiceId && attempt.word === words[placeRef.current]
+    attempts.leave(attempt, isSameChapter ? placeRef.current : undefined)
+    loopCountRef.current = 0
+    showWord(index)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [practiceId, words, index])
+
+  // In the middle of a word, what is typed stays. The word was on show then, or it was looked up.
+  const dictationRef = useRef(dictation)
+  useLayoutEffect(() => {
+    const attempt = attemptRef.current
+    const before = dictationRef.current
+    if (before === dictation || !attempt) return
+    dictationRef.current = dictation
+    const { typing } = attempt
+    if (typing.times.length === 0 && typing.wrongCount === 0) attemptRef.current = openAttempt(placeRef.current)
+    else if (!before || !dictation) {
+      typing.setShown(!dictation)
+      attempt.dictation = undefined
+    }
+    clearWrong()
+    draw()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dictation])
+
+  // The time of a break is not typing time.
+  const stoppedAtRef = useRef<number>()
+  const endBreak = (now: number) => {
+    if (stoppedAtRef.current !== undefined) attemptRef.current?.typing.addBreak(now - stoppedAtRef.current)
+    stoppedAtRef.current = undefined
+  }
+  useLayoutEffect(() => {
+    if (isTyping) return endBreak(performance.now())
+    stoppedAtRef.current = performance.now()
+    if (attemptRef.current) attemptRef.current.appearedAt = undefined
+  }, [isTyping])
+
+  // The keys are out of sight then.
+  const isTooLow = useIsTooLow()
+  useEffect(() => {
+    if (!isTooLow) return
+    later.flush()
+    dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
+  }, [isTooLow, later, dispatch])
+
+  useEffect(() => {
+    const onHide = () => {
+      if (!document.hidden) return
+      // Without a frame, nothing would come after it. The place is only saved once the page is drawn again.
+      flushSync(() => {
+        later.flush()
+        dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
+      })
+    }
+    document.addEventListener('visibilitychange', onHide)
+    return () => {
+      document.removeEventListener('visibilitychange', onHide)
+      later.flush()
+      const attempt = attemptRef.current
+      if (attempt) attempts.leave(attempt)
+      window.clearTimeout(wrongTimerRef.current)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [later, attempts, dispatch])
+
+  const finishWord = (attempt: WordAttempt) => {
+    const isLoop = loopCountRef.current < loopTimes - 1
+    const place = placeRef.current
+    const isLast = place >= words.length - 1
+    loopCountRef.current = isLoop ? loopCountRef.current + 1 : 0
+    if (isLoop) showWord(place)
+    else if (!isLast) showWord(place + 1)
+    else draw()
+
+    later.add(() => {
+      playRightSound()
+      learn()
+      attempts.finish(attempt)
+      dispatch({
+        type: isLoop
+          ? TypingStateActionType.LOOP_CURRENT_WORD
+          : isLast
+          ? TypingStateActionType.FINISH_CHAPTER
+          : TypingStateActionType.NEXT_WORD,
+      })
+    })
+  }
+
+  const showMistake = (result: Extract<TypeResult, { kind: 'wrong' | 'back' }>, key: string | null) => {
+    if (result.kind === 'back') {
+      clearWrong()
+      shake()
+      return
+    }
+    if (key) keyboardRef.current?.showWrong(key)
+    setWrong({ at: result.at, letter: result.letter })
+    shake()
+    window.clearTimeout(wrongTimerRef.current)
+    wrongTimerRef.current = window.setTimeout(clearWrong, WRONG_TIME)
+  }
+
+  const onPress = (press: Press, now: number) => {
+    const attempt = attemptRef.current
+    if (!attempt) return
+    const { typing } = attempt
+    const { due } = typing
+    if (!press.isHardware) attempt.isTouched = true
+    const result = typing.type(press.letter, now, press)
+    if (result.kind === 'none') return
+    // The last word can still get a letter when this one is on show already. It is not the first one of this word.
+    if (attempt.appearedAt !== undefined && result.kind !== 'ignored') {
+      attempt.firstKeyTime = Math.max(0, Math.round(now - attempt.appearedAt))
+      attempt.appearedAt = undefined
+    }
+
+    if ('isDone' in result) {
+      if (press.start && due) noteTouch(due, press.start)
+      if (wrong) clearWrong()
+      if (result.isDone) finishWord(attempt)
+      else draw()
+      return
+    }
+    draw()
+    if (!('at' in result)) return
+    showMistake(result, press.key)
+    if (result.kind !== 'wrong') return
+    const { at, letter } = result
+    later.add(() => {
+      playWrongSound()
+      navigator.vibrate?.(24)
+      attempts.noteMistake(attempt, at, letter)
+    })
+  }
+
+  const hasKeySound = isKeySoundOpen && isOpenClickSound
+  // Until then, the word on show is where the user has left the chapter.
+  const hasBegunRef = useRef(false)
+  const onTouch = useStableCallback((now: number) => {
+    hasBegunRef.current = true
+    if (!isTypingRef.current) {
+      isTypingRef.current = true
+      // Before the time of this key is noted, not when the page knows that the practice goes on.
+      endBreak(now)
+      later.add(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }))
+    }
+    later.add(() => {
+      playKeySound()
+      if (hasKeySound) navigator.vibrate?.(8)
+    })
+  })
+
+  const step = useStableCallback((direction: 'prev' | 'next') => {
+    later.flush()
+    hasBegunRef.current = true
+    loopCountRef.current = 0
+    dispatch({ type: TypingStateActionType.STEP_WORD, direction })
+  })
+  const settle = useStableCallback(() => later.flush())
+  const { markedWord, onMarkedKnown, undoMarked } = useMarkedWord(step)
+
+  const [hasPeeked, setHasPeeked] = useAtom(hasPeekedOnPhoneAtom)
+  const peekTimerRef = useRef(0)
+  const onPeek = useStableCallback((isDown: boolean) => {
+    window.clearTimeout(peekTimerRef.current)
+    if (!isDown) {
+      setIsPeeking(false)
+      return
+    }
+    if (attemptRef.current?.typing.isShown) return
+    peekTimerRef.current = window.setTimeout(() => {
+      attemptRef.current?.typing.peek()
+      setHasPeeked(true)
+      setIsPeeking(true)
+    }, PEEK_DELAY)
+  })
+  useEffect(() => () => window.clearTimeout(peekTimerRef.current), [])
+
+  // The word that has been painted. Its sound, and the one of the next word, come after it.
+  const settledWord = words[index]
+  const nextWord = words[index + 1]
+  usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, language), nextWord?.notation, isTyping)
+
+  const { word, typing } = attemptRef.current
+  const isRevealed = isDictation && typing.isShown
+  const movedOn = useMovedOn()
+  const isFirstRecall = isDictation && !hasPeeked
+  const toast = markedWord ? (
+    <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
+  ) : movedOn && !isRevealed ? (
+    <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
+  ) : !isTyping && index === 0 && hasReviewNote ? (
+    <UndoToast text={t(isMissedPractice ? 'missedPractice.noteOnPhone' : 'dailyReview.noteOnPhone')} />
+  ) : null
+  const tip = isRevealed
+    ? t('phone.typeRevealed')
+    : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
+    ? t('phone.resumed', { number: index + 1 })
+    : isFirstRecall && !toast
+    ? t('phone.recallTip')
+    : null
+
+  return (
+    <div
+      ref={areaRef}
+      className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]"
+      data-testid="phone-practice"
+    >
+      <PhoneHeader beforeChange={settle} />
+      <div className="relative flex min-h-0 flex-1 flex-col text-center">
+        {!isLow && <Neighbours onStep={step} />}
+        <div ref={wordAreaRef} className="flex min-h-0 flex-1 flex-col">
+          <div className="relative shrink-0" style={{ height: wordTop }}>
+            {!isTyping && !isLow && <TodaysReview room={wordTop} />}
+          </div>
+          <PhoneWord
+            typing={typing}
+            version={version}
+            width={width}
+            scale={wordScale}
+            isPeeking={isPeeking}
+            wrong={wrong}
+            shakeCount={shakeCount}
+            onPeek={onPeek}
+          />
+          <div className="flex shrink-0 justify-center px-gutter low:-my-1.5 tight:-my-2.5">
+            <PhoneSound word={settledWord} canAutoPlay={isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)} />
+          </div>
+          <WordDetails word={word} isDictation={isDictation} isTransVisible={isTransVisible} scale={textScale} />
+        </div>
+        <ChapterNumbers
+          actions={<WordButtons word={settledWord} isTyping={isTyping} onMarkedKnown={onMarkedKnown} beforeChange={settle} />}
+          tip={tip}
+          toast={toast}
+        />
+      </div>
+      <Keyboard
+        ref={keyboardRef}
+        layout={layout}
+        getWord={() => (attemptRef.current as WordAttempt).typing}
+        onPress={onPress}
+        onTouch={onTouch}
+        onRelease={allowSound}
+      />
+    </div>
+  )
+}

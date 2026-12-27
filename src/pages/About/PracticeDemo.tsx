@@ -1,8 +1,10 @@
 import { DEMO_WORDS, usePracticeDemo } from './usePracticeDemo'
 import logo from '@/assets/logo.svg'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import wordStyles from '@/pages/Typing/components/WordPanel/components/Word/index.module.css'
 import type { ReactNode } from 'react'
 import { Fragment, useRef } from 'react'
+import { useNavigate } from 'react-router-dom'
 import IconSentences from '~icons/tabler/align-left'
 import IconArrowLeft from '~icons/tabler/arrow-narrow-left'
 import IconArrowRight from '~icons/tabler/arrow-narrow-right'
@@ -52,6 +54,8 @@ function NumberItem({ value, name, isExtra = false }: NumberItemProps) {
 export default function PracticeDemo() {
   const container = useRef<HTMLDivElement>(null)
   const { wordIndex, typed, letters, misses, seconds, press } = usePracticeDemo(container)
+  const isPhone = useIsPhone()
+  const navigate = useNavigate()
   const word = DEMO_WORDS[wordIndex]
   const previous = DEMO_WORDS[(wordIndex + DEMO_WORDS.length - 1) % DEMO_WORDS.length]
   const next = DEMO_WORDS[(wordIndex + 1) % DEMO_WORDS.length]
@@ -63,7 +67,7 @@ export default function PracticeDemo() {
       ref={container}
       role="img"
       aria-label="练习界面：左边是单词、句子、文章几种练习，屏幕中间是单词、音标和释义，打对的字母变成绿色，下面是时间、速度和正确率。"
-      onClick={() => press()}
+      onClick={() => (isPhone ? navigate('/') : press())}
       className="mt-9 flex min-h-[372px] cursor-default flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white text-center shadow-[0_24px_60px_-20px_rgb(49_46_129/0.22)] dark:border-gray-700 dark:bg-gray-900 dark:shadow-[0_24px_60px_-20px_rgb(0_0_0/0.6)] md:mt-16 md:min-h-[600px]"
     >
       <div className="flex min-h-[50px] items-center gap-3.5 px-3.5 text-sm text-gray-600 dark:text-gray-300 md:h-[60px] md:gap-5 md:px-5 md:text-[15px]">
@@ -96,7 +100,8 @@ export default function PracticeDemo() {
             <IconDots />
             <IconSettings />
           </div>
-          <div className="whitespace-nowrap rounded-md bg-gray-100 px-4 py-1 dark:bg-gray-800">暂停</div>
+          {/* It would look as if a tap on it did something else. */}
+          {!isPhone && <div className="whitespace-nowrap rounded-md bg-gray-100 px-4 py-1 dark:bg-gray-800">暂停</div>}
         </div>
       </div>
 

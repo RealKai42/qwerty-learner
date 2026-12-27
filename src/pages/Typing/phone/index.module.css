@@ -1,0 +1,131 @@
+.keyboard {
+  flex: none;
+  position: relative;
+  z-index: 2;
+  padding: 6px 0 calc(8px + env(safe-area-inset-bottom));
+  background: #f3f3f5;
+  touch-action: none;
+}
+:global(html.dark) .keyboard {
+  background: #242427;
+}
+
+.key {
+  --cap: #fff;
+  --cap-ink: #191919;
+  --cap-shade: rgb(0 0 0 / 0.16);
+  --bubble: #fff;
+  position: absolute;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+:global(html.dark) .key {
+  --cap: #3f3f45;
+  --cap-ink: #f3f3f5;
+  --cap-shade: rgb(0 0 0 / 0.5);
+  --bubble: #5d5d66;
+}
+.cap {
+  position: absolute;
+  inset: 4px 2.5px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: var(--cap);
+  color: var(--cap-ink);
+  box-shadow: 0 1px 0 var(--cap-shade);
+  font-size: 22px;
+  line-height: 1;
+}
+.largeKeys .cap {
+  inset: 4px 3.5px;
+  font-size: 25px;
+}
+.largeKeys .bubble {
+  display: none;
+}
+/* Above the finger, which hides the key itself. */
+.bubble {
+  position: absolute;
+  bottom: calc(100% - 2px);
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  margin-left: -25px;
+  border-radius: 12px;
+  background: var(--bubble);
+  color: var(--cap-ink);
+  box-shadow: 0 2px 10px var(--cap-shade);
+  font-size: 30px;
+  line-height: 1;
+  opacity: 0;
+  /* It lies over the buttons above the keys, also when it is not on show. */
+  pointer-events: none;
+}
+.key:first-child .bubble {
+  margin-left: -18px;
+}
+.key:nth-child(10) .bubble {
+  margin-left: -32px;
+}
+.pressedKey {
+  z-index: 3;
+  --cap: #dcdce2;
+}
+:global(html.dark) .pressedKey {
+  --cap: #5d5d66;
+}
+.pressedKey .bubble {
+  opacity: 1;
+}
+.wrongKey {
+  --cap: #dc2626 !important;
+  --cap-ink: #fff !important;
+}
+
+.letter {
+  display: inline-block;
+  min-width: 0.6em;
+  margin-right: 0.05em;
+}
+.typed {
+  color: #16a34a;
+}
+:global(html.dark) .typed {
+  color: #4ade80;
+}
+.wrong {
+  color: #dc2626;
+}
+:global(html.dark) .wrong {
+  color: #f87171;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shake {
+    animation: shake 0.24s;
+  }
+  .rise {
+    animation: rise 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
+@keyframes shake {
+  25% {
+    transform: translateX(-4px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+  75% {
+    transform: translateX(-2px);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}

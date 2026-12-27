@@ -50,7 +50,7 @@ export default function HoursChart({ stats }: { stats: Stats }) {
                     ))}
                   </g>
                 ))}
-                {[0, 3, 6, 9, 12, 15, 18, 21].map((hour) => (
+                {(width < 340 ? [0, 6, 12, 18] : [0, 3, 6, 9, 12, 15, 18, 21]).map((hour) => (
                   <text key={hour} x={LEFT + (hour + 0.5) * column} y={ROW * 7 + 20} textAnchor="middle">
                     {`${hour}:00`}
                   </text>

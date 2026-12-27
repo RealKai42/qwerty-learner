@@ -32,6 +32,8 @@ test('is reached from the gallery, and a corrected meaning is practiced', async 
   // While it is typed, without leaving the field.
   await expect.poll(async () => (await rowOf(page, 'edema'))?.trans).toEqual(['水肿'])
   await page.getByRole('button', { name: '返回练习' }).click()
+  // A key from before the word is on show does nothing.
+  await expect.poll(() => readWord(page)).not.toBe('')
   await page.keyboard.press('Enter')
   await expect(page.getByText(/按任意键/)).toBeHidden()
   await expect.poll(() => readWord(page)).toBe('edema')
@@ -313,6 +315,8 @@ test('a second tab follows what the first one changes', async ({ page, context }
   await expect(page.getByText(/按任意键/)).toBeHidden()
   await expect.poll(() => readWord(page)).toBe('edema')
   await expect(page.getByText('水肿', { exact: true })).toBeVisible()
+  // This tab hears of the missing word a moment later, and a chapter with other words starts over.
+  await expect(page.getByTitle('suture', { exact: true })).toBeVisible()
   await page.keyboard.type('edema', { delay: 30 })
   await expect.poll(() => readWord(page)).toBe('suture')
 

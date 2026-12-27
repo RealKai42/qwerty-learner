@@ -1,3 +1,4 @@
+import { UNDO_DURATION, useMarkedWord } from '../../hooks/useMarkedWord'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
@@ -17,15 +18,12 @@ import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { activeDictationConfigAtom, currentDictInfoAtom, isShowExampleAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom } from '@/store'
-import type { Word, WordWithIndex } from '@/typings'
-import { removeKnownWord } from '@/utils/db/known-words'
+import type { Word } from '@/typings'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtom, useAtomValue } from 'jotai'
 import { memo, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-
-const UNDO_DURATION = 6000
 
 type WordPanelProps = {
   /** How many words of the chapter are left out, because the user knows them. */
@@ -82,26 +80,11 @@ function WordPanel({ skippedCount }: WordPanelProps) {
     [dispatch],
   )
 
-  const [marked, setMarked] = useState<{ word: Word; index: number; words: WordWithIndex[] }>()
-  useEffect(() => {
-    if (!marked) return
-    const timer = window.setTimeout(() => setMarked(undefined), UNDO_DURATION)
-    return () => window.clearTimeout(timer)
-  }, [marked])
-
+  const { markedWord, onMarkedKnown: noteMarked, undoMarked, forgetMarked } = useMarkedWord(onSkipWord)
   const onMarkedKnown = useStableCallback((word: Word) => {
-    // The word was saved in the background. The user may have gone on by now.
-    if (word === currentWord) onSkipWord('next')
-    setMarked({ word, index: words.indexOf(word as WordWithIndex), words })
+    noteMarked(word)
     setIsExampleJustHidden(false)
   })
-
-  const undoMarked = async () => {
-    if (!marked) return
-    setMarked(undefined)
-    await removeKnownWord(marked.word, currentLanguage)
-    if (marked.words === words && index === marked.index + 1) onSkipWord('prev')
-  }
 
   const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
   const [isExampleJustHidden, setIsExampleJustHidden] = useState(false)
@@ -114,7 +97,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const toggleExample = (isShown: boolean) => {
     setIsShowExample(isShown)
     setIsExampleJustHidden(!isShown)
-    setMarked(undefined)
+    forgetMarked()
   }
   const hideExample = useStableCallback(() => toggleExample(false))
 
@@ -197,7 +180,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           </button>
         )}
         {/* The next word at the top can be long, so the notes for the start are down here. */}
-        {index === 0 && !isShowSkip && !marked && !isExampleJustHidden && (
+        {index === 0 && !isShowSkip && !markedWord && !isExampleJustHidden && (
           <>
             {!isWaitingForKeyboard && <ReviewNote className="px-6 text-center" />}
             {skippedCount > 0 && <SkippedNote total={words.length + skippedCount} skippedCount={skippedCount} />}
@@ -205,7 +188,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           </>
         )}
         <div role="status" className="z-20">
-          {marked && <UndoToast text={t('knownWords.added', { word: marked.word.name })} onUndo={undoMarked} />}
+          {markedWord && <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />}
           {isExampleJustHidden && <UndoToast text={t('example.hidden')} onUndo={() => toggleExample(true)} />}
         </div>
       </div>

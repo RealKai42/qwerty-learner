@@ -209,6 +209,14 @@ export async function previewMerge({ records, wordBook, knownWords, sentences, a
   }
 }
 
+type MergeOptions = {
+  /** Goes on in the dictionary of the newest backup, where the user left it. */
+  isTakingPlace: boolean
+  /** Uses the settings of the newest backup. */
+  isTakingSettings: boolean
+  onProgress: (progress: number) => void
+}
+
 export type MergeResult = {
   addedCount: number
   addedSentenceCount: number
@@ -232,10 +240,7 @@ function withNewIds(state: BackupState, wordIds: Map<unknown, number>): BackupSt
  * Adds what is only in the backup. The current records and words are never changed or removed, so whatever stops this
  * halfway, nothing is lost, and the same backup can be merged again.
  */
-export async function mergeBackup(
-  backup: Backup,
-  { isTakingState, onProgress }: { isTakingState: boolean; onProgress: (progress: number) => void },
-): Promise<MergeResult> {
+export async function mergeBackup(backup: Backup, { isTakingPlace, isTakingSettings, onProgress }: MergeOptions): Promise<MergeResult> {
   const store = getDefaultStore()
   const wasEmpty = (await countRecords()) === 0
   const undos: (() => unknown)[] = []
@@ -278,11 +283,11 @@ export async function mergeBackup(
       const restoreChapterPlaces = rememberChapterPlaces()
       const undoPlaces = store.set(mergePlacesAtom, state)
       if (undoPlaces) undos.push(undoPlaces, restoreChapterPlaces)
-      if (isTakingState) {
+      if (isTakingPlace) {
         const undoPlace = store.set(applyPlaceAtom, state)
         if (undoPlace) undos.push(undoPlace, restoreChapterPlaces)
-        undos.push(store.set(applySettingsAtom, state))
       }
+      if (isTakingSettings) undos.push(store.set(applySettingsAtom, state))
     }
 
     const [total, wordCount, chapterCount] = await Promise.all([countRecords(), db.wordRecords.count(), db.chapterRecords.count()])
@@ -342,10 +347,7 @@ export async function previewBackups(backups: Backup[]): Promise<MergePreview> {
 }
 
 /** Merges one backup after the other. When one of them fails, all of them are taken back. */
-export async function mergeBackups(
-  backups: Backup[],
-  { isTakingState, onProgress }: { isTakingState: boolean; onProgress: (progress: number) => void },
-): Promise<MergeResult> {
+export async function mergeBackups(backups: Backup[], { isTakingPlace, isTakingSettings, onProgress }: MergeOptions): Promise<MergeResult> {
   const sorted = withoutOlderTexts(byAge(backups))
   const results: MergeResult[] = []
   const undo = async () => {
@@ -355,7 +357,8 @@ export async function mergeBackups(
     for (const [index, backup] of Array.from(sorted.entries())) {
       results.push(
         await mergeBackup(backup, {
-          isTakingState: isTakingState && index === sorted.length - 1,
+          isTakingPlace: isTakingPlace && index === sorted.length - 1,
+          isTakingSettings: isTakingSettings && index === sorted.length - 1,
           onProgress: (progress) => onProgress((index + progress) / sorted.length),
         }),
       )

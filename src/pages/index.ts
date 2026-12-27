@@ -1,4 +1,5 @@
 import { lazyPage } from './lazyPage'
+import { isPhone } from '@/hooks/useIsPhone'
 
 export const AnalysisPage = lazyPage(() => import('./Analysis'))
 export const ArticlesPage = lazyPage(() => import('./Articles'))
@@ -9,6 +10,9 @@ export const KnownWordsPage = lazyPage(() => import('./KnownWords'))
 export const OwnDictPage = lazyPage(() => import('./OwnDict'))
 export const SentencePage = lazyPage(() => import('./Sentence'))
 export const WordBookPage = lazyPage(() => import('./WordBook'))
+export const PhoneArticlesPage = lazyPage(() => import('./Articles/phone'))
+export const PhoneSentencePage = lazyPage(() => import('./Sentence/phone'))
+export const PhoneSettingsPage = lazyPage(() => import('./PhoneSettings'))
 export const YearReviewPage = lazyPage(() => import('./YearReview'))
 export const AboutPage = lazyPage(() => import('./About'))
 export const EnglishAboutPage = lazyPage(() => import('./About/EnglishPage'))
@@ -18,5 +22,6 @@ export function preloadPages() {
   const { connection } = navigator as Navigator & { connection?: { saveData?: boolean } }
   if (connection?.saveData) return
   // Without a connection, the page is loaded again when it is opened.
-  for (const page of [GalleryPage, ErrorBookPage, WordBookPage, KnownWordsPage]) page.preload().catch(() => undefined)
+  const pages = [GalleryPage, ErrorBookPage, WordBookPage, KnownWordsPage, ...(isPhone() ? [PhoneSentencePage, PhoneArticlesPage] : [])]
+  for (const page of pages) page.preload().catch(() => undefined)
 }

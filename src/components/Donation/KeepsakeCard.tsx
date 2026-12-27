@@ -19,7 +19,7 @@ export default function KeepsakeCard({ keepsake: { design, seed }, edition, pict
     'data-seed': seed,
     'data-edition': edition,
     className:
-      'h-[440px] w-[330px] overflow-hidden rounded-xl shadow-[0_18px_44px_rgb(10_6_50/0.32)] max-[850px]:h-80 max-[850px]:w-60 [&>svg]:h-full [&>svg]:w-full',
+      'h-[440px] w-[330px] overflow-hidden rounded-xl shadow-[0_18px_44px_rgb(10_6_50/0.32)] small:h-80 small:w-60 [&>svg]:h-full [&>svg]:w-full',
   }
   if (pngUrl) return <img src={pngUrl} alt={t('donate.picture')} {...attributes} />
   return <div role="img" aria-label={t('donate.picture')} {...attributes} dangerouslySetInnerHTML={{ __html: picture }} />

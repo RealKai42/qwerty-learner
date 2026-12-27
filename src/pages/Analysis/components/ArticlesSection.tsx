@@ -1,10 +1,12 @@
 import { formatDay, formatDuration, formatNumber, formatPercent } from '../format'
+import { getCopySpeedName } from '../getCopySpeedName'
 import type { ArticleStats, RoundStats, TextStats } from '../stats/collectTexts'
 import { getTextAccuracy, getTextSpeed, isFinishedArticle } from '../stats/collectTexts'
 import Chips from './Chips'
 import { Figure, Section, Totals } from './Section'
 import { GHOST_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { getArticleUrl } from '@/pages/Articles/articleState'
 import { toDay } from '@/utils/review/schedule'
 import { useState } from 'react'
@@ -16,8 +18,12 @@ const MAX_WORDS = 12
 /** A second round is faster from this many words per minute on. Less is chance. */
 const MIN_GAIN = 2
 
-/** The rounds that can be compared: all of the article, with the English in view. */
-const getFullRounds = ({ rounds }: ArticleStats) => rounds.filter(({ isComplete, mode }) => isComplete && mode === 'copy')
+/** The rounds that can be compared: all of the article, with the English in view, in the same place as the last one. */
+function getFullRounds({ rounds }: ArticleStats): RoundStats[] {
+  const full = rounds.filter(({ isComplete, mode }) => isComplete && mode === 'copy')
+  const last = full[full.length - 1]
+  return full.filter(({ device }) => device === last.device)
+}
 
 function Rounds({ rounds }: { rounds: RoundStats[] }) {
   const speeds = rounds.map(getTextSpeed)
@@ -37,6 +43,7 @@ function Rounds({ rounds }: { rounds: RoundStats[] }) {
 
 function ArticleRow({ article, today }: { article: ArticleStats; today: number }) {
   const { t, i18n } = useTranslation()
+  const isPhone = useIsPhone()
   const navigate = useNavigate()
   const state = useNextPageState()
   const { id, name, nameZh, rounds, progress, lineCount } = article
@@ -69,7 +76,7 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
             {title ?? t('analysis.articles.deleted')}
           </span>
           <span className="block truncate text-[13px] text-gray-500 dark:text-gray-400">
-            {subtitle && `${subtitle} · `}
+            {subtitle && !isPhone && `${subtitle} · `}
             {formatDay(toDay(new Date(last.lastTime * 1000)), today)}
           </span>
         </span>
@@ -116,13 +123,13 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
           ? t('analysis.articles.title', { total: finished.length })
           : t('analysis.articles.started', { total: articles.length })
       }
-      note={note}
+      note={`${note}${t('analysis.articles.openRow')}`}
     >
       <Totals
         totals={[
           { name: t('analysis.texts.typed'), value: formatNumber(totals.count), unit: t('analysis.texts.lines') },
           { name: t('analysis.texts.time'), ...formatDuration(totals.ms / 1000) },
-          ...(copySpeed > 0 ? [{ name: t('analysis.texts.copySpeed'), value: `${copySpeed}`, unit: 'WPM' }] : []),
+          ...(copySpeed > 0 ? [{ name: getCopySpeedName(texts.articleCopy, t), value: `${copySpeed}`, unit: 'WPM' }] : []),
         ]}
       />
       <ul className="-mx-2 mt-5">

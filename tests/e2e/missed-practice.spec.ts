@@ -365,7 +365,7 @@ test('the word on show starts over when the next practice begins with it', async
 })
 
 for (const way of ['a refresh', 'another page']) {
-  test(`${way} in the middle leads to the start of the whole chapter, and loses no mistake`, async ({ page }) => {
+  test(`${way} in the middle leaves the finished chapter, which starts over as a whole, and loses no mistake`, async ({ page }) => {
     await finishChapter(page, ['remote', 'salary', 'kettle'])
     expect(await readStorage(page, 'chapterProgress')).toBeNull()
     await pressAgain(page, 3)
@@ -383,6 +383,9 @@ for (const way of ['a refresh', 'another page']) {
       await expect(page.getByRole('heading', { name: '错题本' })).toBeVisible()
       await page.getByRole('button', { name: '返回练习' }).click()
     }
+    await page.locator('header').getByRole('button', { name: '第 2 章' }).click()
+    await page.getByRole('option', { name: '第 1 章', exact: true }).click()
+    await expect(page.getByRole('listbox')).toHaveCount(0)
     await expect.poll(() => readWord(page)).toBe('cancel')
     await expect(page.getByText('按任意键开始')).toBeVisible()
     const extra = (await readTable<Row>(page, 'wordRecords')).slice(4)
@@ -517,6 +520,8 @@ test('the same chapter in another tab does not end it, and keeps its place', asy
   await expect.poll(() => readWord(tab)).toBe('remote')
   await tab.evaluate(() => window.dispatchEvent(new Event('blur')))
   await expect(tab.getByText('按任意键继续')).toBeVisible()
+  // The place is saved with the next word, and once more when the record of the last one is in the database.
+  await expect.poll(async () => (await readStorage(tab, 'chapterProgress'))?.stats.wordRecordIds).toHaveLength(1)
   const place = await readStorage(tab, 'chapterProgress')
   expect(place).toMatchObject({ dictId: 'cet6', chapter: 0, index: 1 })
 

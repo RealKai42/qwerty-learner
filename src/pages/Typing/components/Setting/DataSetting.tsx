@@ -4,6 +4,7 @@ import MergeSection, { ProgressRow } from '@/components/BackupFolder/MergeSectio
 import { useBackupMerge } from '@/components/BackupFolder/useBackupMerge'
 import { SettingGroup, SettingRow } from '@/components/ui/setting-row'
 import { OUTLINE_BUTTON } from '@/components/ui/styles'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
 import { folderStateAtom, saveToFolder } from '@/utils/backup-folder'
 import { countRecords } from '@/utils/db/count'
@@ -19,6 +20,7 @@ import IconDatabase from '~icons/tabler/database'
 
 export default function DataSetting() {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const recordCount = useLiveQuery(() => orFallback(countRecords, 0), [])
   const { backupAt } = useAtomValue(backupInfoAtom)
   const folder = useAtomValue(folderStateAtom)
@@ -104,9 +106,11 @@ export default function DataSetting() {
           </p>
         </div>
       </div>
-      <SettingGroup title={t('autoSave.title')}>
-        <AutoSavePanel />
-      </SettingGroup>
+      {!isPhone && (
+        <SettingGroup title={t('autoSave.title')}>
+          <AutoSavePanel />
+        </SettingGroup>
+      )}
       <SettingGroup title={t('settings.data.backup')}>
         <SettingRow label={t('settings.data.exportLabel')} description={t('settings.data.exportDescription')}>
           <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={onClickExport} disabled={isBusy}>

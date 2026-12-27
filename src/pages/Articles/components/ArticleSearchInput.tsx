@@ -1,3 +1,4 @@
+import { useIsPhone } from '@/hooks/useIsPhone'
 import type { KeyboardEvent } from 'react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -16,6 +17,7 @@ const isComposing = (event: KeyboardEvent) => event.nativeEvent.isComposing || e
 /** Finds articles by name, author or kind. The list leads the arrow keys from here to the results. */
 export default function ArticleSearchInput({ query, onSearch, onOpenFirst }: ArticleSearchInputProps) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const [value, setValue] = useState(query)
   const clear = () => {
     setValue('')
@@ -37,14 +39,23 @@ export default function ArticleSearchInput({ query, onSearch, onOpenFirst }: Art
   }
 
   return (
-    <label className="flex h-8 w-52 max-w-full cursor-text items-center gap-2 rounded-lg border border-gray-200 px-2.5 transition-colors focus-within:border-indigo-400 focus-within:ring-2 focus-within:ring-indigo-400/20 dark:border-gray-700 dark:focus-within:border-indigo-400">
-      <IconSearch className="h-4 w-4 shrink-0 text-gray-400" aria-hidden />
+    <label
+      className={`flex cursor-text items-center gap-2 transition-colors focus-within:ring-2 ${
+        isPhone
+          ? 'h-11 w-full rounded-xl bg-gray-100 px-3 focus-within:ring-indigo-400 dark:bg-gray-800'
+          : 'h-8 w-52 max-w-full rounded-lg border border-gray-200 px-2.5 focus-within:border-indigo-400 focus-within:ring-indigo-400/20 dark:border-gray-700 dark:focus-within:border-indigo-400'
+      }`}
+    >
+      <IconSearch
+        className={`shrink-0 ${isPhone ? 'h-[18px] w-[18px] text-gray-500 dark:text-gray-400' : 'h-4 w-4 text-gray-400'}`}
+        aria-hidden
+      />
       <input
         type="text"
         role="searchbox"
         aria-label={t('article.search.label')}
         placeholder={t('article.search.placeholder')}
-        className="min-w-0 flex-1 border-0 bg-transparent p-0 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-0 dark:text-gray-100 dark:placeholder:text-gray-500"
+        className="min-w-0 flex-1 border-0 bg-transparent p-0 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-0 phone:text-[17px] phone:placeholder:text-gray-500 dark:text-gray-100 dark:placeholder:text-gray-500"
         value={value}
         maxLength={50}
         autoComplete="off"
@@ -67,7 +78,7 @@ export default function ArticleSearchInput({ query, onSearch, onOpenFirst }: Art
             clear()
             event.currentTarget.parentElement?.querySelector('input')?.focus()
           }}
-          className="-mr-1 shrink-0 rounded px-1 text-base leading-5 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 dark:hover:text-gray-100"
+          className="-mr-1 shrink-0 rounded px-1 text-base leading-5 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:-mr-3 phone:h-11 phone:w-11 phone:text-[22px] dark:hover:bg-gray-800 dark:hover:text-gray-100"
         >
           ×
         </button>

@@ -26,7 +26,7 @@ function copyWithSelection(text: string): boolean {
   }
 }
 
-async function copy(text: string): Promise<boolean> {
+export async function copyText(text: string): Promise<boolean> {
   try {
     await navigator.clipboard.writeText(text)
     return true
@@ -72,7 +72,7 @@ export function CopyLinkButton({
       type="button"
       className={`gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} ${className}`}`}
       onClick={async () => {
-        const isCopied = await copy(url)
+        const isCopied = await copyText(url)
         setResult(isCopied ? 'copied' : 'failed')
         onCopy?.(isCopied)
       }}

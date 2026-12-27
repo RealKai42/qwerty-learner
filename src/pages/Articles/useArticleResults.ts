@@ -1,0 +1,141 @@
+import { getTroubleWords } from '../Sentence/session'
+import { getTotals } from '../Sentence/totals'
+import type { Article, Outcome, Results } from './article'
+import { findUntyped, preloadArticle, toRecord } from './article'
+import { readKind } from './articleState'
+import type { LibraryArticle } from '@/resources/articles'
+import { libraryArticles, needsCredit } from '@/resources/articles'
+import { readAllProgress } from '@/utils/db/articles'
+import type { SentenceMode } from '@/utils/db/sentences'
+import { useEffect, useMemo, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+
+/** How much of the start of the article the share picture shows. */
+const QUOTE_SENTENCES = 2
+
+/** The next article of the library that was never finished, of the kind that the user has chosen. */
+async function findNext({ library }: Article): Promise<LibraryArticle | undefined> {
+  if (!library) return undefined
+  const finished = new Set((await readAllProgress()).filter(({ finishCount }) => finishCount > 0).map(({ id }) => id))
+  const place = libraryArticles.indexOf(library)
+  const others = [...libraryArticles.slice(place + 1), ...libraryArticles.slice(0, place)].filter(({ id }) => !finished.has(id))
+  const kind = readKind()
+  return others.find((other) => other.kind === kind) ?? others[0]
+}
+
+export type ArticleResultsProps = {
+  article: Article
+  outcome: Outcome
+  results: Results
+  onOpen: (id: string) => void
+  onLeave: () => void
+  onRestart: (mode?: SentenceMode) => void
+  /** Goes on with the sentences that are not typed yet. */
+  onGoOn: () => void
+  /** Types only these sentences, by their place in the article. */
+  onExercise: (indexes: number[], kind: 'untyped' | 'missed') => void
+}
+
+/** What the end of an article says, and the ways to go on. */
+export function useArticleResults(props: ArticleResultsProps) {
+  const { article, outcome, results, onOpen, onLeave, onRestart, onGoOn, onExercise } = props
+  const { t, i18n } = useTranslation()
+  const { kind, mode, before } = outcome
+  const { library, text } = article
+  const record = useMemo(() => toRecord(results), [results])
+  const { count, cleanCount, wpm, accuracy, seconds } = getTotals({ results: record })
+  const troubleWords = useMemo(() => getTroubleWords({ results: record }), [record])
+  const untyped = useMemo(() => findUntyped(article, results), [article, results])
+  const missed = useMemo(
+    () => article.lines.flatMap(({ id }, index) => (results.get(id)?.mistakes.length ? index : [])),
+    [article, results],
+  )
+
+  /** `undefined` until it is known, `null` when there is none. */
+  const [next, setNext] = useState<LibraryArticle | null>()
+  useEffect(() => {
+    let isCurrent = true
+    findNext(article).then((found) => {
+      if (!isCurrent) return
+      setNext(found ?? null)
+      if (found) preloadArticle(found.id)
+    })
+    return () => {
+      isCurrent = false
+    }
+  }, [article])
+
+  const getName = ({ title, titleZh }: LibraryArticle) => (i18n.language === 'en' ? title : titleZh)
+  const shareSource = useMemo(
+    () => ({
+      name: (library ? (i18n.language === 'en' ? library.title : library.titleZh) : text?.name) ?? '',
+      wpm,
+      accuracy,
+      seconds,
+      // Some licenses ask for more credit than fits on a picture, and the English of the Chinese classics is not by their authors.
+      quote:
+        library && !library.authorZh && !needsCredit(library)
+          ? { lines: article.lines.slice(0, QUOTE_SENTENCES).map((line) => line.text), title: library.title, author: library.author }
+          : undefined,
+    }),
+    [article, library, text, i18n.language, wpm, accuracy, seconds],
+  )
+  const [goOnText, goOn]: [string, () => void] =
+    kind === 'open'
+      ? count > 0
+        ? [t('article.result.typeRest', { total: untyped.length }), onGoOn]
+        : [t('article.restart'), () => onRestart()]
+      : next
+      ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
+      : [t('article.back'), onLeave]
+  const isReady = kind === 'open' || next !== undefined
+
+  const title =
+    kind === 'exercise'
+      ? t(count > 0 ? 'article.result.exercise' : 'article.result.skipped')
+      : kind === 'finished'
+      ? t('article.result.finished')
+      : count > 0
+      ? t('article.result.open', { total: untyped.length })
+      : t('article.result.skipped')
+  const facts = [
+    { value: `${count}`, name: t('sentence.result.sentences') },
+    { value: `${cleanCount}`, name: t('sentence.result.clean') },
+    { value: `${wpm}`, name: 'WPM', before: before && t('article.result.before', { value: before.wpm }) },
+    { value: `${accuracy}%`, name: t('result.accuracy'), before: before && t('article.result.before', { value: `${before.accuracy}%` }) },
+  ]
+  const hasSkipped = kind === 'finished' && untyped.length > 0
+
+  /** What else there is to do, the most useful first. */
+  const others = [
+    ...(hasSkipped
+      ? [{ text: t('article.result.typeSkipped', { total: untyped.length }), onClick: () => onExercise(untyped, 'untyped') }]
+      : []),
+    ...(kind === 'finished' && missed.length > 0
+      ? [{ text: t('sentence.result.retry', { total: missed.length }), onClick: () => onExercise(missed, 'missed') }]
+      : []),
+    // The whole text from memory would be too hard. Whoever wants that finds it in the menu.
+    ...(kind === 'finished'
+      ? [
+          {
+            text: t(mode === 'copy' ? 'article.result.againCloze' : 'article.result.again'),
+            onClick: () => onRestart(mode === 'copy' ? 'cloze' : mode),
+          },
+        ]
+      : []),
+    ...(kind === 'open' || next ? [{ text: t('article.back'), onClick: onLeave }] : []),
+  ]
+
+  return {
+    title,
+    place: `${(library ? getName(library) : text?.name) ?? ''}${
+      hasSkipped ? t('article.result.skippedSome', { total: untyped.length }) : ''
+    }`,
+    facts: count > 0 ? facts : [],
+    troubleWords,
+    /** Until the next article is known, there is nowhere to go. */
+    main: { text: goOnText, onClick: goOn, isReady },
+    others,
+    shareSource: wpm > 0 ? shareSource : undefined,
+  }
+}

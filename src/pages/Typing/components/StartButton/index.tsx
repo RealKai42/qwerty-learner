@@ -1,3 +1,4 @@
+import { useMovedOn } from '../../hooks/useMovedOn'
 import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
@@ -72,6 +73,15 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
     // The same word can be the place in two chapters.
   }, [resumedIndex, currentDictId, currentChapter])
 
+  const movedOn = useMovedOn()
+  const hasMovedOn = movedOn !== undefined
+  const [isMovedOnShown, setIsMovedOnShown] = useState(true)
+  useEffect(() => {
+    if (!hasMovedOn) return
+    const timer = window.setTimeout(() => setIsMovedOnShown(false), UNDO_DURATION)
+    return () => window.clearTimeout(timer)
+  }, [hasMovedOn])
+
   const undoRestart = () => {
     if (!beforeRestart) return
     dispatch({ type: TypingStateActionType.RESTORE_CHAPTER, state: beforeRestart })
@@ -130,16 +140,25 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
         )}
       </div>
       <div role="status" className="pointer-events-none fixed inset-x-0 top-16 z-20 flex justify-center">
-        {isResumeShown && !beforeRestart && !isLoading && !isFinished && resumedIndex !== undefined && resumedIndex < words.length && (
-          <UndoToast
-            text={t('start.resumed', { number: resumedIndex + 1 })}
-            action={t('start.fromBeginning')}
-            onUndo={() => {
-              setIsResumeShown(false)
-              onClickRestart()
-            }}
-          />
+        {movedOn && isMovedOnShown && !beforeRestart && !isLoading && !isFinished && (
+          <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
         )}
+        {isResumeShown &&
+          !movedOn &&
+          !beforeRestart &&
+          !isLoading &&
+          !isFinished &&
+          resumedIndex !== undefined &&
+          resumedIndex < words.length && (
+            <UndoToast
+              text={t('start.resumed', { number: resumedIndex + 1 })}
+              action={t('start.fromBeginning')}
+              onUndo={() => {
+                setIsResumeShown(false)
+                onClickRestart()
+              }}
+            />
+          )}
         {beforeRestart && !isFinished && <UndoToast text={t('start.restarted')} onUndo={undoRestart} />}
       </div>
     </>

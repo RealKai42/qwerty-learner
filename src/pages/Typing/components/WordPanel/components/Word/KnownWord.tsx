@@ -20,14 +20,12 @@ type KnownWordProps = {
   onMarked: (word: Word) => void
 }
 
-/** Marks the word being typed as known, by click or by shortcut, so that later chapters skip it. */
-function KnownWord({ word, isTyping, onMarked }: KnownWordProps) {
+/** Marks the word being typed as known, so that later chapters skip it, and takes the mark back. */
+export function useKnownWordToggle({ word, isTyping, onMarked }: KnownWordProps) {
   const { t } = useTranslation()
   const source = useWordSource(word)
   const isKnown = useIsKnownWord(word, source.language)
   const isSavingRef = useRef(false)
-  const label = t(isKnown ? 'knownWords.remove' : 'knownWords.add')
-  const hotkey = useAtomValue(hotkeyConfigAtom).toggleKnown
 
   const toggle = async () => {
     if (isSavingRef.current) return
@@ -51,6 +49,15 @@ function KnownWord({ word, isTyping, onMarked }: KnownWordProps) {
     // The word is blurred while the practice is paused, so the change would go unseen.
     if (isTyping && !event.repeat) toggle()
   })
+
+  return { isKnown, toggle, label: t(isKnown ? 'knownWords.remove' : 'knownWords.add') }
+}
+
+/** The mark as a button beside the word. The shortcut works as well. */
+function KnownWord(props: KnownWordProps) {
+  const { t } = useTranslation()
+  const { isKnown, toggle, label } = useKnownWordToggle(props)
+  const hotkey = useAtomValue(hotkeyConfigAtom).toggleKnown
 
   return (
     <Tooltip content={withHotkey(isKnown ? label : t('knownWords.addHint'), hotkey)}>

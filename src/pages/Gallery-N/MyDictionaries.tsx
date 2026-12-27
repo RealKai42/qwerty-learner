@@ -2,6 +2,7 @@ import DictionaryCard from './DictionaryCard'
 import type { DictPractice } from './hooks/useDictPractices'
 import { GHOST_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { readIndex } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { showNotice } from '@/store/noticeAtom'
@@ -88,14 +89,17 @@ type MyDictionariesProps = {
 
 export default function MyDictionaries({ practices, currentDictId, onOpen }: MyDictionariesProps) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const dictionaries = useMyDictionaries()
 
   if (dictionaries.length === 0) {
     return (
       <div className="flex flex-col items-center px-6 py-14 text-center">
         <p className="text-lg font-medium text-gray-800 dark:text-gray-100">{t('gallery.myEmptyTitle')}</p>
-        <p className="mt-2 max-w-lg text-sm leading-6 text-gray-500 dark:text-gray-400">{t('gallery.myEmptyDetail')}</p>
-        <ImportLink className={`mt-6 ${PRIMARY_BUTTON}`} />
+        <p className="mt-2 max-w-lg text-sm leading-6 text-gray-500 dark:text-gray-400">
+          {t(isPhone ? 'phone.ownDictsDetail' : 'gallery.myEmptyDetail')}
+        </p>
+        {!isPhone && <ImportLink className={`mt-6 ${PRIMARY_BUTTON}`} />}
         <DeletedDictionaries />
       </div>
     )
@@ -103,7 +107,7 @@ export default function MyDictionaries({ practices, currentDictId, onOpen }: MyD
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3">
         {dictionaries.map((dictionary) => (
           <DictionaryCard
             key={dictionary.id}

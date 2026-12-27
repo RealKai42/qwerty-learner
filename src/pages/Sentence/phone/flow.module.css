@@ -1,0 +1,203 @@
+/* The flow reads --fade too. */
+.port {
+  --edge: 14px;
+  --fade: 22px;
+  --wait: #6b6b75;
+  --soft: #6b6b75;
+  --ground: #eef0f4;
+  --ink: #191919;
+  --rule: #c6c6ce;
+  --brand: #4f46e5;
+  --right: #15803d;
+  --wrong: #dc2626;
+  --wrong-surface: #fee2e2;
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  overflow: clip;
+  -webkit-mask-image: linear-gradient(transparent, #000 var(--edge), #000 calc(100% - var(--fade)), transparent);
+  mask-image: linear-gradient(transparent, #000 var(--edge), #000 calc(100% - var(--fade)), transparent);
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .port {
+    --fade: 10px;
+  }
+}
+:global(.dark) .port {
+  --wait: #9b9ba4;
+  --soft: #9b9ba4;
+  --ground: #34343b;
+  --ink: #ececef;
+  --rule: #55555e;
+  --brand: #a5b4fc;
+  --right: #4ade80;
+  --wrong: #f87171;
+  --wrong-surface: #4c1d1d;
+}
+.flow {
+  position: absolute;
+  inset: 0 var(--column) auto;
+  transition: transform 0.36s cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+.line {
+  position: relative;
+  padding-bottom: 38px;
+  opacity: 0.42;
+  transition: opacity 0.3s;
+}
+.now {
+  opacity: 1;
+}
+/* The next letter belongs to it. */
+.next {
+  opacity: 0.9;
+}
+.gone {
+  visibility: hidden;
+}
+.part {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--brand);
+}
+.sentence {
+  position: relative;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  font-size: 20px;
+  line-height: 1.55;
+}
+.long .sentence {
+  font-size: 18px;
+  line-height: 1.5;
+}
+/* Three rows and the translation fit. */
+@media (orientation: landscape) and (max-height: 480px) {
+  .sentence {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+}
+.heading {
+  padding-bottom: 12px;
+}
+.paragraph {
+  padding-top: 12px;
+}
+.pinned {
+  padding: 14px var(--column) 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #191919;
+}
+:global(.dark) .pinned {
+  color: #ececef;
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .pinned {
+    padding-top: 4px;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+.belowPinned {
+  --edge: 4px;
+}
+.secret {
+  visibility: hidden;
+}
+.translation {
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--soft);
+}
+.now .leading {
+  color: var(--ink);
+  font-size: 17px;
+}
+/* In the gap to the next sentence, so that all gaps are the same. */
+.note {
+  position: absolute;
+  right: 0;
+  bottom: 9px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 24px;
+  overflow: hidden;
+  font-size: 13px;
+  white-space: nowrap;
+  color: var(--soft);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.noteShown {
+  opacity: 1;
+}
+/* Only a word that is longer than the line breaks in itself. */
+.word {
+  position: relative;
+  display: inline-block;
+  overflow-wrap: anywhere;
+}
+.word span {
+  color: var(--wait);
+}
+.current {
+  z-index: 0;
+}
+.current::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 1px -4px;
+  border-radius: 6px;
+  background: var(--ground);
+}
+.current span {
+  color: var(--ink);
+}
+.word .right {
+  color: var(--right);
+}
+.word .wrong {
+  color: var(--wrong);
+  background: var(--wrong-surface);
+  border-radius: 4px;
+}
+.word .blank {
+  border-bottom: 2px solid var(--rule);
+}
+.current .blank {
+  border-color: var(--brand);
+}
+.word .empty {
+  color: transparent;
+}
+.word .hint {
+  color: var(--wait);
+}
+.target {
+  font-weight: 700;
+}
+.caret {
+  position: absolute;
+  z-index: 1;
+  top: 12%;
+  bottom: 12%;
+  left: -1px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--brand);
+}
+.letter {
+  position: relative;
+}
+@media (prefers-reduced-motion: reduce) {
+  .port * {
+    transition: none !important;
+  }
+}
