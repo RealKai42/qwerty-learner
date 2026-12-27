@@ -63,6 +63,11 @@ export async function typePhoneWord(page: Page, word: string) {
 }
 
 export const phoneResults = (page: Page) => page.getByRole('region', { name: '练习结果' })
+/** Until then, a tap could be meant for the last letter, and does nothing. */
+export async function waitForResults(page: Page) {
+  await expect(phoneResults(page)).toBeVisible()
+  await page.waitForTimeout(700)
+}
 export const openMenu = (page: Page) => page.getByRole('button', { name: '菜单' }).click()
 
 /** The sentence that is typed, on the pages of the sentences and of an article. */

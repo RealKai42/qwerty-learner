@@ -52,11 +52,16 @@ export const readFolder = (page: Page, name = FOLDER): Promise<FolderFile[]> =>
     for await (const entry of (folder as unknown as { values(): AsyncIterable<FileSystemFileHandle> }).values()) {
       // The temporary file of a write that is going on comes and goes.
       if (entry.kind !== 'file' || entry.name.endsWith('.crswap')) continue
-      const file = await entry.getFile()
+      let file = await entry.getFile()
+      // The site can put a new version in its place between the two, and the file from before can't be read any more.
+      const content = await file.arrayBuffer().catch(async () => {
+        file = await entry.getFile()
+        return file.arrayBuffer()
+      })
       let backup
       if (entry.name.endsWith('.gz')) {
         try {
-          const stream = file.stream().pipeThrough(new DecompressionStream('gzip'))
+          const stream = new Blob([content]).stream().pipeThrough(new DecompressionStream('gzip'))
           backup = JSON.parse(await new Response(stream).text())
         } catch {
           // Not a backup.

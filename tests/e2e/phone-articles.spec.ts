@@ -17,6 +17,7 @@ import {
   touchKeys,
   typeLine,
   useVoice,
+  waitForResults,
 } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 import { readFileSync } from 'node:fs'
@@ -86,7 +87,7 @@ test('an article from the list to the results, and the next time compares with t
   await expectToFitPhone(page)
 
   // The finger that has just typed is where the buttons are now.
-  await page.waitForTimeout(500)
+  await waitForResults(page)
   await phoneResults(page).getByRole('button', { name: '挖空再打一遍' }).tap()
   await expect(currentLine(page)).toHaveAttribute('data-mode', 'cloze')
   await expect(page.getByRole('button', { name: '提示：挖空' })).toBeVisible()
@@ -210,7 +211,7 @@ test('a refresh keeps the place and the mistakes, and the list goes on with the 
   await expect.poll(async () => (await readRecords(page))[1]?.wrongCount).toBe(1)
   await nextLine(page).tap()
   await expect(phoneResults(page).getByRole('listitem').filter({ hasText: '打错 1 次' })).toHaveCount(1)
-  await page.waitForTimeout(500)
+  await waitForResults(page)
   await phoneResults(page).getByRole('button', { name: '再打出错的 1 句' }).tap()
   await expect.poll(() => readLine(page)).toBe(LINES[1])
 })
@@ -269,7 +270,7 @@ test('left-out sentences are offered at the end', async ({ page }) => {
   await expect.poll(() => readLine(page)).toBe(LINES[0])
   await page.getByRole('button', { name: '跳过这句' }).tap()
   await typeLine(page, LINES[1])
-  await page.waitForTimeout(500)
+  await waitForResults(page)
   await phoneResults(page)
     .getByRole('button', { name: /(剩下|跳过)的 1 句/ })
     .tap()
