@@ -1,0 +1,3603 @@
+[
+  {
+    "name": "product-market fit",
+    "trans": [
+      "产品市场契合度"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈmɑːrkɪt fɪt",
+    "ukphone": "ˈprɒdʌkt ˈmɑːkɪt fɪt"
+  },
+  {
+    "name": "value proposition",
+    "trans": [
+      "价值主张"
+    ],
+    "usphone": "ˈvæljuː ˌprɑːpəˈzɪʃən",
+    "ukphone": "ˈvæljuː ˌprɒpəˈzɪʃən"
+  },
+  {
+    "name": "north star metric",
+    "trans": [
+      "北极星指标"
+    ],
+    "usphone": "ˌnɔːrθ ˈstɑːr ˈmɛtrɪk",
+    "ukphone": "ˌnɔːθ ˈstɑː ˈmetrɪk"
+  },
+  {
+    "name": "roadmap",
+    "trans": [
+      "路线图",
+      "产品规划"
+    ],
+    "usphone": "ˈroʊdmæp",
+    "ukphone": "ˈrəʊdmæp"
+  },
+  {
+    "name": "backlog",
+    "trans": [
+      "待办事项列表"
+    ],
+    "usphone": "ˈbæklɔːɡ",
+    "ukphone": "ˈbæklɒɡ"
+  },
+  {
+    "name": "problem space",
+    "trans": [
+      "问题空间"
+    ],
+    "usphone": "ˈprɑːbləm speɪs",
+    "ukphone": "ˈprɒbləm speɪs"
+  },
+  {
+    "name": "solution space",
+    "trans": [
+      "解决方案空间"
+    ],
+    "usphone": "səˈluːʃən speɪs",
+    "ukphone": "səˈluːʃən speɪs"
+  },
+  {
+    "name": "competitive moat",
+    "trans": [
+      "竞争护城河"
+    ],
+    "usphone": "kəmˈpɛtətɪv moʊt",
+    "ukphone": "kəmˈpetətɪv məʊt"
+  },
+  {
+    "name": "product vision",
+    "trans": [
+      "产品愿景"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈvɪʒən",
+    "ukphone": "ˈprɒdʌkt ˈvɪʒən"
+  },
+  {
+    "name": "product discovery",
+    "trans": [
+      "产品探索"
+    ],
+    "usphone": "ˈprɑːdʌkt dɪˈskʌvəri",
+    "ukphone": "ˈprɒdʌkt dɪˈskʌvəri"
+  },
+  {
+    "name": "user research",
+    "trans": [
+      "用户研究"
+    ],
+    "usphone": "ˈjuːzər ˈriːsɜːrtʃ",
+    "ukphone": "ˈjuːzə rɪˈsɜːtʃ"
+  },
+  {
+    "name": "user interview",
+    "trans": [
+      "用户访谈"
+    ],
+    "usphone": "ˈjuːzər ˈɪntərvjuː",
+    "ukphone": "ˈjuːzər ˈɪntəvjuː"
+  },
+  {
+    "name": "user persona",
+    "trans": [
+      "用户画像"
+    ],
+    "usphone": "ˈjuːzər pərˈsoʊnə",
+    "ukphone": "ˈjuːzə pəˈsəʊnə"
+  },
+  {
+    "name": "pain point",
+    "trans": [
+      "痛点"
+    ],
+    "usphone": "ˈpeɪn pɔɪnt",
+    "ukphone": "ˈpeɪn pɔɪnt"
+  },
+  {
+    "name": "jobs to be done",
+    "trans": [
+      "待办任务理论"
+    ],
+    "usphone": "ˈdʒɑːbz tə bi ˈdʌn",
+    "ukphone": "ˈdʒɒbz tə bi ˈdʌn"
+  },
+  {
+    "name": "use case",
+    "trans": [
+      "使用场景",
+      "用例"
+    ],
+    "usphone": "ˈjuːs keɪs",
+    "ukphone": "ˈjuːs keɪs"
+  },
+  {
+    "name": "target audience",
+    "trans": [
+      "目标受众"
+    ],
+    "usphone": "ˈtɑːrɡɪt ˈɔːdiəns",
+    "ukphone": "ˈtɑːɡɪt ˈɔːdiəns"
+  },
+  {
+    "name": "early adopter",
+    "trans": [
+      "早期采用者"
+    ],
+    "usphone": "ˈɜːrli əˈdɑːptər",
+    "ukphone": "ˈɜːli əˈdɒptə"
+  },
+  {
+    "name": "market segmentation",
+    "trans": [
+      "市场细分"
+    ],
+    "usphone": "ˈmɑːrkɪt ˌsɛɡmɛnˈteɪʃən",
+    "ukphone": "ˈmɑːkɪt ˌseɡmenˈteɪʃən"
+  },
+  {
+    "name": "total addressable market",
+    "trans": [
+      "潜在市场总量"
+    ],
+    "usphone": "ˈtoʊtəl əˈdrɛsəbəl ˈmɑːrkɪt",
+    "ukphone": "ˈtəʊtəl əˈdresəbəl ˈmɑːkɪt"
+  },
+  {
+    "name": "competitive analysis",
+    "trans": [
+      "竞品分析"
+    ],
+    "usphone": "kəmˈpɛtətɪv əˈnæləsɪs",
+    "ukphone": "kəmˈpetətɪv əˈnæləsɪs"
+  },
+  {
+    "name": "differentiation",
+    "trans": [
+      "差异化"
+    ],
+    "usphone": "ˌdɪfəˌrɛnʃiˈeɪʃən",
+    "ukphone": "ˌdɪfəˌrenʃiˈeɪʃən"
+  },
+  {
+    "name": "positioning",
+    "trans": [
+      "市场定位"
+    ],
+    "usphone": "pəˈzɪʃənɪŋ",
+    "ukphone": "pəˈzɪʃənɪŋ"
+  },
+  {
+    "name": "go-to-market strategy",
+    "trans": [
+      "上市策略"
+    ],
+    "usphone": "ˌɡoʊ tə ˈmɑːrkɪt ˈstrætədʒi",
+    "ukphone": "ˌɡəʊ tə ˈmɑːkɪt ˈstrætədʒi"
+  },
+  {
+    "name": "business model",
+    "trans": [
+      "商业模式"
+    ],
+    "usphone": "ˈbɪznəs ˈmɑːdəl",
+    "ukphone": "ˈbɪznəs ˈmɒdəl"
+  },
+  {
+    "name": "network effect",
+    "trans": [
+      "网络效应"
+    ],
+    "usphone": "ˈnɛtwɜːrk ɪˈfɛkt",
+    "ukphone": "ˈnetwɜːk ɪˈfekt"
+  },
+  {
+    "name": "switching cost",
+    "trans": [
+      "转换成本"
+    ],
+    "usphone": "ˈswɪtʃɪŋ kɔːst",
+    "ukphone": "ˈswɪtʃɪŋ kɒst"
+  },
+  {
+    "name": "hypothesis",
+    "trans": [
+      "假设"
+    ],
+    "usphone": "haɪˈpɑːθəsɪs",
+    "ukphone": "haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "assumption mapping",
+    "trans": [
+      "假设梳理图"
+    ],
+    "usphone": "əˈsʌmpʃən ˈmæpɪŋ",
+    "ukphone": "əˈsʌmpʃən ˈmæpɪŋ"
+  },
+  {
+    "name": "validation",
+    "trans": [
+      "验证"
+    ],
+    "usphone": "ˌvæləˈdeɪʃən",
+    "ukphone": "ˌvælɪˈdeɪʃən"
+  },
+  {
+    "name": "prototype",
+    "trans": [
+      "原型"
+    ],
+    "usphone": "ˈproʊtətaɪp",
+    "ukphone": "ˈprəʊtətaɪp"
+  },
+  {
+    "name": "minimum viable product",
+    "trans": [
+      "最小可行产品"
+    ],
+    "usphone": "ˈmɪnɪməm ˈvaɪəbəl ˈprɑːdʌkt",
+    "ukphone": "ˈmɪnɪməm ˈvaɪəbəl ˈprɒdʌkt"
+  },
+  {
+    "name": "prioritization",
+    "trans": [
+      "优先级排序"
+    ],
+    "usphone": "praɪˌɔːrətəˈzeɪʃən",
+    "ukphone": "praɪˌɒrɪtaɪˈzeɪʃən"
+  },
+  {
+    "name": "trade-off",
+    "trans": [
+      "权衡取舍"
+    ],
+    "usphone": "ˈtreɪd ɔːf",
+    "ukphone": "ˈtreɪd ɒf"
+  },
+  {
+    "name": "opportunity cost",
+    "trans": [
+      "机会成本"
+    ],
+    "usphone": "ˌɑːpərˈtuːnəti kɔːst",
+    "ukphone": "ˌɒpəˈtjuːnəti kɒst"
+  },
+  {
+    "name": "stakeholder alignment",
+    "trans": [
+      "利益相关方共识"
+    ],
+    "usphone": "ˈsteɪkhoʊldər əˈlaɪnmənt",
+    "ukphone": "ˈsteɪkhəʊldər əˈlaɪnmənt"
+  },
+  {
+    "name": "success metric",
+    "trans": [
+      "成功指标"
+    ],
+    "usphone": "səkˈsɛs ˈmɛtrɪk",
+    "ukphone": "səkˈses ˈmetrɪk"
+  },
+  {
+    "name": "feature creep",
+    "trans": [
+      "功能蔓延"
+    ],
+    "usphone": "ˈfiːtʃər kriːp",
+    "ukphone": "ˈfiːtʃə kriːp"
+  },
+  {
+    "name": "user story",
+    "trans": [
+      "用户故事"
+    ],
+    "usphone": "ˈjuːzər ˈstɔːri",
+    "ukphone": "ˈjuːzə ˈstɔːri"
+  },
+  {
+    "name": "product lifecycle",
+    "trans": [
+      "产品生命周期"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈlaɪfˌsaɪkəl",
+    "ukphone": "ˈprɒdʌkt ˈlaɪfˌsaɪkəl"
+  },
+  {
+    "name": "acceptance criteria",
+    "trans": [
+      "验收标准"
+    ],
+    "usphone": "əkˈsɛptəns kraɪˈtɪriə",
+    "ukphone": "əkˈsɛptəns kraɪˈtɪəriə"
+  },
+  {
+    "name": "MVP",
+    "trans": [
+      "最小可行产品"
+    ],
+    "usphone": "ˌɛm viː ˈpiː",
+    "ukphone": "ˌɛm viː ˈpiː"
+  },
+  {
+    "name": "sprint velocity",
+    "trans": [
+      "冲刺速率",
+      "迭代速度"
+    ],
+    "usphone": "sprɪnt vəˈlɑːsəti",
+    "ukphone": "sprɪnt vəˈlɒsəti"
+  },
+  {
+    "name": "scope creep",
+    "trans": [
+      "范围蔓延"
+    ],
+    "usphone": "skoʊp kriːp",
+    "ukphone": "skəʊp kriːp"
+  },
+  {
+    "name": "feature flag",
+    "trans": [
+      "功能开关"
+    ],
+    "usphone": "ˈfiːtʃər flæɡ",
+    "ukphone": "ˈfiːtʃə flæɡ"
+  },
+  {
+    "name": "product backlog",
+    "trans": [
+      "产品待办列表"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈbæklɔːɡ",
+    "ukphone": "ˈprɒdʌkt ˈbæklɒɡ"
+  },
+  {
+    "name": "sprint planning",
+    "trans": [
+      "冲刺规划会"
+    ],
+    "usphone": "sprɪnt ˈplænɪŋ",
+    "ukphone": "sprɪnt ˈplænɪŋ"
+  },
+  {
+    "name": "daily standup",
+    "trans": [
+      "每日站会"
+    ],
+    "usphone": "ˈdeɪli ˈstændʌp",
+    "ukphone": "ˈdeɪli ˈstændʌp"
+  },
+  {
+    "name": "sprint review",
+    "trans": [
+      "冲刺评审会"
+    ],
+    "usphone": "sprɪnt rɪˈvjuː",
+    "ukphone": "sprɪnt rɪˈvjuː"
+  },
+  {
+    "name": "retrospective",
+    "trans": [
+      "回顾会",
+      "复盘"
+    ],
+    "usphone": "ˌrɛtrəˈspɛktɪv",
+    "ukphone": "ˌrɛtrəˈspɛktɪv"
+  },
+  {
+    "name": "backlog grooming",
+    "trans": [
+      "待办列表梳理"
+    ],
+    "usphone": "ˈbæklɔːɡ ˈɡruːmɪŋ",
+    "ukphone": "ˈbæklɒɡ ˈɡruːmɪŋ"
+  },
+  {
+    "name": "story points",
+    "trans": [
+      "故事点"
+    ],
+    "usphone": "ˈstɔːri pɔɪnts",
+    "ukphone": "ˈstɔːri pɔɪnts"
+  },
+  {
+    "name": "planning poker",
+    "trans": [
+      "计划扑克估算"
+    ],
+    "usphone": "ˈplænɪŋ ˈpoʊkər",
+    "ukphone": "ˈplænɪŋ ˈpəʊkə"
+  },
+  {
+    "name": "epic",
+    "trans": [
+      "史诗级需求"
+    ],
+    "usphone": "ˈɛpɪk",
+    "ukphone": "ˈɛpɪk"
+  },
+  {
+    "name": "product roadmap",
+    "trans": [
+      "产品路线图"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈroʊdmæp",
+    "ukphone": "ˈprɒdʌkt ˈrəʊdmæp"
+  },
+  {
+    "name": "requirements document",
+    "trans": [
+      "需求文档"
+    ],
+    "usphone": "rɪˈkwaɪərmənts ˈdɑːkjumənt",
+    "ukphone": "rɪˈkwaɪəmənts ˈdɒkjumənt"
+  },
+  {
+    "name": "edge case",
+    "trans": [
+      "边界情况"
+    ],
+    "usphone": "ɛdʒ keɪs",
+    "ukphone": "ɛdʒ keɪs"
+  },
+  {
+    "name": "MoSCoW method",
+    "trans": [
+      "莫斯科优先级法则"
+    ],
+    "usphone": "ˈmɑːskaʊ ˈmɛθəd",
+    "ukphone": "ˈmɒskəʊ ˈmɛθəd"
+  },
+  {
+    "name": "definition of done",
+    "trans": [
+      "完成的定义"
+    ],
+    "usphone": "ˌdɛfəˈnɪʃən əv dʌn",
+    "ukphone": "ˌdɛfɪˈnɪʃən əv dʌn"
+  },
+  {
+    "name": "burndown chart",
+    "trans": [
+      "燃尽图"
+    ],
+    "usphone": "ˈbɜːrndaʊn tʃɑːrt",
+    "ukphone": "ˈbɜːndaʊn tʃɑːt"
+  },
+  {
+    "name": "Kanban board",
+    "trans": [
+      "看板"
+    ],
+    "usphone": "ˈkɑːnbɑːn bɔːrd",
+    "ukphone": "ˈkænbæn bɔːd"
+  },
+  {
+    "name": "work in progress",
+    "trans": [
+      "在制品",
+      "进行中的工作"
+    ],
+    "usphone": "wɜːrk ɪn ˈprɑːɡrɛs",
+    "ukphone": "wɜːk ɪn ˈprəʊɡrɛs"
+  },
+  {
+    "name": "Scrum master",
+    "trans": [
+      "敏捷教练",
+      "Scrum 主管"
+    ],
+    "usphone": "skrʌm ˈmæstər",
+    "ukphone": "skrʌm ˈmɑːstə"
+  },
+  {
+    "name": "product owner",
+    "trans": [
+      "产品负责人"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈoʊnər",
+    "ukphone": "ˈprɒdʌkt ˈəʊnə"
+  },
+  {
+    "name": "cross-functional team",
+    "trans": [
+      "跨职能团队"
+    ],
+    "usphone": "ˌkrɔːs ˈfʌŋkʃənəl tiːm",
+    "ukphone": "ˌkrɒs ˈfʌŋkʃənəl tiːm"
+  },
+  {
+    "name": "milestone",
+    "trans": [
+      "里程碑"
+    ],
+    "usphone": "ˈmaɪlstoʊn",
+    "ukphone": "ˈmaɪlstəʊn"
+  },
+  {
+    "name": "deliverable",
+    "trans": [
+      "可交付成果"
+    ],
+    "usphone": "dɪˈlɪvərəbəl",
+    "ukphone": "dɪˈlɪvərəbəl"
+  },
+  {
+    "name": "dependency",
+    "trans": [
+      "依赖项"
+    ],
+    "usphone": "dɪˈpɛndənsi",
+    "ukphone": "dɪˈpɛndənsi"
+  },
+  {
+    "name": "blocker",
+    "trans": [
+      "阻碍项",
+      "卡点"
+    ],
+    "usphone": "ˈblɑːkər",
+    "ukphone": "ˈblɒkə"
+  },
+  {
+    "name": "technical debt",
+    "trans": [
+      "技术债务"
+    ],
+    "usphone": "ˈtɛknɪkəl dɛt",
+    "ukphone": "ˈtɛknɪkəl dɛt"
+  },
+  {
+    "name": "release cycle",
+    "trans": [
+      "发布周期"
+    ],
+    "usphone": "rɪˈliːs ˈsaɪkəl",
+    "ukphone": "rɪˈliːs ˈsaɪkəl"
+  },
+  {
+    "name": "staged rollout",
+    "trans": [
+      "分阶段发布",
+      "灰度发布"
+    ],
+    "usphone": "steɪdʒd ˈroʊlaʊt",
+    "ukphone": "steɪdʒd ˈrəʊlaʊt"
+  },
+  {
+    "name": "rollback",
+    "trans": [
+      "版本回滚"
+    ],
+    "usphone": "ˈroʊlbæk",
+    "ukphone": "ˈrəʊlbæk"
+  },
+  {
+    "name": "hotfix",
+    "trans": [
+      "紧急修复"
+    ],
+    "usphone": "ˈhɑːtfɪks",
+    "ukphone": "ˈhɒtfɪks"
+  },
+  {
+    "name": "code freeze",
+    "trans": [
+      "代码冻结"
+    ],
+    "usphone": "koʊd friːz",
+    "ukphone": "kəʊd friːz"
+  },
+  {
+    "name": "user acceptance testing",
+    "trans": [
+      "用户验收测试"
+    ],
+    "usphone": "ˈjuːzər əkˈsɛptəns ˈtɛstɪŋ",
+    "ukphone": "ˈjuːzə əkˈsɛptəns ˈtɛstɪŋ"
+  },
+  {
+    "name": "user journey",
+    "trans": [
+      "用户旅程"
+    ],
+    "usphone": "ˈjuːzər ˈdʒɜːrni",
+    "ukphone": "ˈjuːzə ˈdʒɜːni"
+  },
+  {
+    "name": "information architecture",
+    "trans": [
+      "信息架构"
+    ],
+    "usphone": "ˌɪnfərˈmeɪʃən ˈɑːrkɪtɛktʃər",
+    "ukphone": "ˌɪnfəˈmeɪʃən ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "wireframe",
+    "trans": [
+      "线框图"
+    ],
+    "usphone": "ˈwaɪərfreɪm",
+    "ukphone": "ˈwaɪəfreɪm"
+  },
+  {
+    "name": "usability",
+    "trans": [
+      "可用性",
+      "易用性"
+    ],
+    "usphone": "ˌjuːzəˈbɪləti",
+    "ukphone": "ˌjuːzəˈbɪləti"
+  },
+  {
+    "name": "affordance",
+    "trans": [
+      "可供性",
+      "功能可见性"
+    ],
+    "usphone": "əˈfɔːrdəns",
+    "ukphone": "əˈfɔːdəns"
+  },
+  {
+    "name": "cognitive load",
+    "trans": [
+      "认知负荷"
+    ],
+    "usphone": "ˈkɑːɡnətɪv loʊd",
+    "ukphone": "ˈkɒɡnətɪv ləʊd"
+  },
+  {
+    "name": "micro-interaction",
+    "trans": [
+      "微交互"
+    ],
+    "usphone": "ˈmaɪkroʊ ˌɪntərˈækʃən",
+    "ukphone": "ˈmaɪkrəʊ ˌɪntərˈækʃən"
+  },
+  {
+    "name": "interaction design",
+    "trans": [
+      "交互设计"
+    ],
+    "usphone": "ˌɪntərˈækʃən dɪˈzaɪn",
+    "ukphone": "ˌɪntərˈækʃən dɪˈzaɪn"
+  },
+  {
+    "name": "user flow",
+    "trans": [
+      "用户流程"
+    ],
+    "usphone": "ˈjuːzər floʊ",
+    "ukphone": "ˈjuːzə fləʊ"
+  },
+  {
+    "name": "persona",
+    "trans": [
+      "用户画像",
+      "人物角色"
+    ],
+    "usphone": "pərˈsoʊnə",
+    "ukphone": "pəˈsəʊnə"
+  },
+  {
+    "name": "mental model",
+    "trans": [
+      "心智模型"
+    ],
+    "usphone": "ˈmɛntəl ˈmɑːdəl",
+    "ukphone": "ˈmɛntəl ˈmɒdəl"
+  },
+  {
+    "name": "feedback loop",
+    "trans": [
+      "反馈回路"
+    ],
+    "usphone": "ˈfiːdbæk luːp",
+    "ukphone": "ˈfiːdbæk luːp"
+  },
+  {
+    "name": "visual hierarchy",
+    "trans": [
+      "视觉层级"
+    ],
+    "usphone": "ˈvɪʒuəl ˈhaɪərɑːrki",
+    "ukphone": "ˈvɪʒuəl ˈhaɪərɑːki"
+  },
+  {
+    "name": "accessibility",
+    "trans": [
+      "无障碍性",
+      "可访问性"
+    ],
+    "usphone": "əkˌsɛsəˈbɪləti",
+    "ukphone": "əkˌsɛsəˈbɪləti"
+  },
+  {
+    "name": "consistency",
+    "trans": [
+      "一致性"
+    ],
+    "usphone": "kənˈsɪstənsi",
+    "ukphone": "kənˈsɪstənsi"
+  },
+  {
+    "name": "discoverability",
+    "trans": [
+      "可发现性"
+    ],
+    "usphone": "dɪˌskʌvərəˈbɪləti",
+    "ukphone": "dɪˌskʌvərəˈbɪləti"
+  },
+  {
+    "name": "learnability",
+    "trans": [
+      "易学性"
+    ],
+    "usphone": "ˌlɜːrnəˈbɪləti",
+    "ukphone": "ˌlɜːnəˈbɪləti"
+  },
+  {
+    "name": "signifier",
+    "trans": [
+      "意符",
+      "指示符号"
+    ],
+    "usphone": "ˈsɪɡnɪfaɪər",
+    "ukphone": "ˈsɪɡnɪfaɪə"
+  },
+  {
+    "name": "heuristic evaluation",
+    "trans": [
+      "启发式评估"
+    ],
+    "usphone": "hjʊˈrɪstɪk ɪˌvæljuˈeɪʃən",
+    "ukphone": "hjʊəˈrɪstɪk ɪˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "usability testing",
+    "trans": [
+      "可用性测试"
+    ],
+    "usphone": "ˌjuːzəˈbɪləti ˈtɛstɪŋ",
+    "ukphone": "ˌjuːzəˈbɪləti ˈtɛstɪŋ"
+  },
+  {
+    "name": "card sorting",
+    "trans": [
+      "卡片分类法"
+    ],
+    "usphone": "kɑːrd ˈsɔːrtɪŋ",
+    "ukphone": "kɑːd ˈsɔːtɪŋ"
+  },
+  {
+    "name": "empathy map",
+    "trans": [
+      "同理心地图"
+    ],
+    "usphone": "ˈɛmpəθi mæp",
+    "ukphone": "ˈɛmpəθi mæp"
+  },
+  {
+    "name": "design system",
+    "trans": [
+      "设计系统"
+    ],
+    "usphone": "dɪˈzaɪn ˈsɪstəm",
+    "ukphone": "dɪˈzaɪn ˈsɪstəm"
+  },
+  {
+    "name": "mockup",
+    "trans": [
+      "视觉稿",
+      "实物模型"
+    ],
+    "usphone": "ˈmɑːkʌp",
+    "ukphone": "ˈmɒkʌp"
+  },
+  {
+    "name": "navigation",
+    "trans": [
+      "导航"
+    ],
+    "usphone": "ˌnævəˈɡeɪʃən",
+    "ukphone": "ˌnævɪˈɡeɪʃən"
+  },
+  {
+    "name": "breadcrumb",
+    "trans": [
+      "面包屑导航"
+    ],
+    "usphone": "ˈbrɛdkrʌm",
+    "ukphone": "ˈbrɛdkrʌm"
+  },
+  {
+    "name": "onboarding",
+    "trans": [
+      "新用户引导"
+    ],
+    "usphone": "ˈɑːnˌbɔːrdɪŋ",
+    "ukphone": "ˈɒnˌbɔːdɪŋ"
+  },
+  {
+    "name": "empty state",
+    "trans": [
+      "空状态页面"
+    ],
+    "usphone": "ˈɛmpti steɪt",
+    "ukphone": "ˈɛmpti steɪt"
+  },
+  {
+    "name": "progressive disclosure",
+    "trans": [
+      "渐进式呈现"
+    ],
+    "usphone": "prəˈɡrɛsɪv dɪsˈkloʊʒər",
+    "ukphone": "prəˈɡrɛsɪv dɪsˈkləʊʒə"
+  },
+  {
+    "name": "error prevention",
+    "trans": [
+      "错误预防"
+    ],
+    "usphone": "ˈɛrər prɪˈvɛnʃən",
+    "ukphone": "ˈɛrə prɪˈvɛnʃən"
+  },
+  {
+    "name": "call to action",
+    "trans": [
+      "行动号召"
+    ],
+    "usphone": "kɔːl tə ˈækʃən",
+    "ukphone": "kɔːl tu ˈækʃən"
+  },
+  {
+    "name": "friction",
+    "trans": [
+      "操作阻力",
+      "摩擦"
+    ],
+    "usphone": "ˈfrɪkʃən",
+    "ukphone": "ˈfrɪkʃən"
+  },
+  {
+    "name": "responsive design",
+    "trans": [
+      "响应式设计"
+    ],
+    "usphone": "rɪˈspɑːnsɪv dɪˈzaɪn",
+    "ukphone": "rɪˈspɒnsɪv dɪˈzaɪn"
+  },
+  {
+    "name": "Fitts's law",
+    "trans": [
+      "费茨定律"
+    ],
+    "usphone": "ˈfɪtsɪz lɔː",
+    "ukphone": "ˈfɪtsɪz lɔː"
+  },
+  {
+    "name": "Hick's law",
+    "trans": [
+      "希克定律"
+    ],
+    "usphone": "hɪks lɔː",
+    "ukphone": "hɪks lɔː"
+  },
+  {
+    "name": "gesture",
+    "trans": [
+      "手势"
+    ],
+    "usphone": "ˈdʒɛstʃər",
+    "ukphone": "ˈdʒɛstʃə"
+  },
+  {
+    "name": "tooltip",
+    "trans": [
+      "工具提示"
+    ],
+    "usphone": "ˈtuːltɪp",
+    "ukphone": "ˈtuːltɪp"
+  },
+  {
+    "name": "design token",
+    "trans": [
+      "设计令牌",
+      "设计变量"
+    ],
+    "usphone": "dɪˈzaɪn ˈtoʊkən",
+    "ukphone": "dɪˈzaɪn ˈtəʊkən"
+  },
+  {
+    "name": "typography",
+    "trans": [
+      "字体排印",
+      "版式设计"
+    ],
+    "usphone": "taɪˈpɑːɡrəfi",
+    "ukphone": "taɪˈpɒɡrəfi"
+  },
+  {
+    "name": "responsive layout",
+    "trans": [
+      "响应式布局"
+    ],
+    "usphone": "rɪˈspɑːnsɪv ˈleɪaʊt",
+    "ukphone": "rɪˈspɒnsɪv ˈleɪaʊt"
+  },
+  {
+    "name": "dark mode",
+    "trans": [
+      "深色模式"
+    ],
+    "usphone": "dɑːrk moʊd",
+    "ukphone": "dɑːk məʊd"
+  },
+  {
+    "name": "breakpoint",
+    "trans": [
+      "响应式断点"
+    ],
+    "usphone": "ˈbreɪkpɔɪnt",
+    "ukphone": "ˈbreɪkpɔɪnt"
+  },
+  {
+    "name": "component library",
+    "trans": [
+      "组件库"
+    ],
+    "usphone": "kəmˈpoʊnənt ˈlaɪbrɛri",
+    "ukphone": "kəmˈpəʊnənt ˈlaɪbrəri"
+  },
+  {
+    "name": "style guide",
+    "trans": [
+      "风格指南",
+      "样式规范"
+    ],
+    "usphone": "staɪl ɡaɪd",
+    "ukphone": "staɪl ɡaɪd"
+  },
+  {
+    "name": "color palette",
+    "trans": [
+      "调色板",
+      "配色方案"
+    ],
+    "usphone": "ˈkʌlər ˈpælət",
+    "ukphone": "ˈkʌlə ˈpælət"
+  },
+  {
+    "name": "contrast ratio",
+    "trans": [
+      "对比度"
+    ],
+    "usphone": "ˈkɑːntræst ˈreɪʃioʊ",
+    "ukphone": "ˈkɒntrɑːst ˈreɪʃiəʊ"
+  },
+  {
+    "name": "white space",
+    "trans": [
+      "留白"
+    ],
+    "usphone": "waɪt speɪs",
+    "ukphone": "waɪt speɪs"
+  },
+  {
+    "name": "grid system",
+    "trans": [
+      "栅格系统"
+    ],
+    "usphone": "ɡrɪd ˈsɪstəm",
+    "ukphone": "ɡrɪd ˈsɪstəm"
+  },
+  {
+    "name": "spacing scale",
+    "trans": [
+      "间距梯度"
+    ],
+    "usphone": "ˈspeɪsɪŋ skeɪl",
+    "ukphone": "ˈspeɪsɪŋ skeɪl"
+  },
+  {
+    "name": "typeface",
+    "trans": [
+      "字体"
+    ],
+    "usphone": "ˈtaɪpfeɪs",
+    "ukphone": "ˈtaɪpfeɪs"
+  },
+  {
+    "name": "font weight",
+    "trans": [
+      "字重"
+    ],
+    "usphone": "fɑːnt weɪt",
+    "ukphone": "fɒnt weɪt"
+  },
+  {
+    "name": "line height",
+    "trans": [
+      "行高"
+    ],
+    "usphone": "laɪn haɪt",
+    "ukphone": "laɪn haɪt"
+  },
+  {
+    "name": "kerning",
+    "trans": [
+      "字偶间距调整"
+    ],
+    "usphone": "ˈkɜːrnɪŋ",
+    "ukphone": "ˈkɜːnɪŋ"
+  },
+  {
+    "name": "alignment",
+    "trans": [
+      "对齐"
+    ],
+    "usphone": "əˈlaɪnmənt",
+    "ukphone": "əˈlaɪnmənt"
+  },
+  {
+    "name": "padding",
+    "trans": [
+      "内边距"
+    ],
+    "usphone": "ˈpædɪŋ",
+    "ukphone": "ˈpædɪŋ"
+  },
+  {
+    "name": "margin",
+    "trans": [
+      "外边距",
+      "页边距"
+    ],
+    "usphone": "ˈmɑːrdʒən",
+    "ukphone": "ˈmɑːdʒɪn"
+  },
+  {
+    "name": "border radius",
+    "trans": [
+      "圆角半径"
+    ],
+    "usphone": "ˈbɔːrdər ˈreɪdiəs",
+    "ukphone": "ˈbɔːdə ˈreɪdiəs"
+  },
+  {
+    "name": "drop shadow",
+    "trans": [
+      "投影"
+    ],
+    "usphone": "drɑːp ˈʃædoʊ",
+    "ukphone": "drɒp ˈʃædəʊ"
+  },
+  {
+    "name": "iconography",
+    "trans": [
+      "图标体系"
+    ],
+    "usphone": "ˌaɪkəˈnɑːɡrəfi",
+    "ukphone": "ˌaɪkəˈnɒɡrəfi"
+  },
+  {
+    "name": "navigation bar",
+    "trans": [
+      "导航栏"
+    ],
+    "usphone": "ˌnævəˈɡeɪʃən bɑːr",
+    "ukphone": "ˌnævɪˈɡeɪʃən bɑː"
+  },
+  {
+    "name": "sidebar",
+    "trans": [
+      "侧边栏"
+    ],
+    "usphone": "ˈsaɪdbɑːr",
+    "ukphone": "ˈsaɪdbɑː"
+  },
+  {
+    "name": "modal window",
+    "trans": [
+      "模态窗口"
+    ],
+    "usphone": "ˈmoʊdəl ˈwɪndoʊ",
+    "ukphone": "ˈməʊdəl ˈwɪndəʊ"
+  },
+  {
+    "name": "dropdown menu",
+    "trans": [
+      "下拉菜单"
+    ],
+    "usphone": "ˈdrɑːpdaʊn ˈmɛnjuː",
+    "ukphone": "ˈdrɒpdaʊn ˈmɛnjuː"
+  },
+  {
+    "name": "toggle switch",
+    "trans": [
+      "切换开关"
+    ],
+    "usphone": "ˈtɑːɡəl swɪtʃ",
+    "ukphone": "ˈtɒɡəl swɪtʃ"
+  },
+  {
+    "name": "checkbox",
+    "trans": [
+      "复选框"
+    ],
+    "usphone": "ˈtʃɛkbɑːks",
+    "ukphone": "ˈtʃɛkbɒks"
+  },
+  {
+    "name": "radio button",
+    "trans": [
+      "单选按钮"
+    ],
+    "usphone": "ˈreɪdioʊ ˈbʌtən",
+    "ukphone": "ˈreɪdiəʊ ˈbʌtən"
+  },
+  {
+    "name": "input field",
+    "trans": [
+      "输入框"
+    ],
+    "usphone": "ˈɪnpʊt fiːld",
+    "ukphone": "ˈɪnpʊt fiːld"
+  },
+  {
+    "name": "hover state",
+    "trans": [
+      "悬停状态"
+    ],
+    "usphone": "ˈhʌvər steɪt",
+    "ukphone": "ˈhɒvə steɪt"
+  },
+  {
+    "name": "skeleton screen",
+    "trans": [
+      "骨架屏"
+    ],
+    "usphone": "ˈskɛlətən skriːn",
+    "ukphone": "ˈskɛlɪtən skriːn"
+  },
+  {
+    "name": "design handoff",
+    "trans": [
+      "设计交付"
+    ],
+    "usphone": "dɪˈzaɪn ˈhændɔːf",
+    "ukphone": "dɪˈzaɪn ˈhændɒf"
+  },
+  {
+    "name": "ARR",
+    "trans": [
+      "年度经常性收入"
+    ],
+    "usphone": "ˌeɪ ɑːr ˈɑːr",
+    "ukphone": "ˌeɪ ɑːr ˈɑː"
+  },
+  {
+    "name": "MRR",
+    "trans": [
+      "月度经常性收入"
+    ],
+    "usphone": "ˌɛm ɑːr ˈɑːr",
+    "ukphone": "ˌem ɑːr ˈɑː"
+  },
+  {
+    "name": "churn rate",
+    "trans": [
+      "流失率"
+    ],
+    "usphone": "ˈtʃɜːrn reɪt",
+    "ukphone": "ˈtʃɜːn reɪt"
+  },
+  {
+    "name": "logo churn",
+    "trans": [
+      "客户数流失"
+    ],
+    "usphone": "ˈloʊɡoʊ tʃɜːrn",
+    "ukphone": "ˈləʊɡəʊ tʃɜːn"
+  },
+  {
+    "name": "revenue churn",
+    "trans": [
+      "收入流失"
+    ],
+    "usphone": "ˈrɛvənuː tʃɜːrn",
+    "ukphone": "ˈrevənjuː tʃɜːn"
+  },
+  {
+    "name": "net dollar retention",
+    "trans": [
+      "净收入留存率"
+    ],
+    "usphone": "ˌnɛt ˈdɑːlər rɪˈtɛnʃən",
+    "ukphone": "ˌnet ˈdɒlə rɪˈtenʃən"
+  },
+  {
+    "name": "gross revenue retention",
+    "trans": [
+      "总收入留存率"
+    ],
+    "usphone": "ˌɡroʊs ˈrɛvənuː rɪˈtɛnʃən",
+    "ukphone": "ˌɡrəʊs ˈrevənjuː rɪˈtenʃən"
+  },
+  {
+    "name": "LTV",
+    "trans": [
+      "客户终身价值"
+    ],
+    "usphone": "ˌɛl tiː ˈviː",
+    "ukphone": "ˌel tiː ˈviː"
+  },
+  {
+    "name": "CAC",
+    "trans": [
+      "获客成本"
+    ],
+    "usphone": "kæk",
+    "ukphone": "kæk"
+  },
+  {
+    "name": "LTV/CAC ratio",
+    "trans": [
+      "终身价值与获客成本比"
+    ],
+    "usphone": "ˌɛl tiː ˈviː tə kæk ˈreɪʃioʊ",
+    "ukphone": "ˌel tiː ˈviː tə kæk ˈreɪʃiəʊ"
+  },
+  {
+    "name": "payback period",
+    "trans": [
+      "回本周期"
+    ],
+    "usphone": "ˈpeɪbæk ˌpɪriəd",
+    "ukphone": "ˈpeɪbæk ˌpɪəriəd"
+  },
+  {
+    "name": "burn rate",
+    "trans": [
+      "烧钱速度",
+      "资金消耗率"
+    ],
+    "usphone": "ˈbɜːrn reɪt",
+    "ukphone": "ˈbɜːn reɪt"
+  },
+  {
+    "name": "burn multiple",
+    "trans": [
+      "烧钱倍数"
+    ],
+    "usphone": "ˈbɜːrn ˌmʌltəpəl",
+    "ukphone": "ˈbɜːn ˌmʌltɪpəl"
+  },
+  {
+    "name": "cash runway",
+    "trans": [
+      "现金跑道",
+      "资金可维持期"
+    ],
+    "usphone": "ˈkæʃ ˌrʌnweɪ",
+    "ukphone": "ˈkæʃ ˌrʌnweɪ"
+  },
+  {
+    "name": "cohort analysis",
+    "trans": [
+      "同期群分析"
+    ],
+    "usphone": "ˈkoʊhɔːrt əˌnæləsɪs",
+    "ukphone": "ˈkəʊhɔːt əˌnæləsɪs"
+  },
+  {
+    "name": "gross margin",
+    "trans": [
+      "毛利率"
+    ],
+    "usphone": "ˌɡroʊs ˈmɑːrdʒən",
+    "ukphone": "ˌɡrəʊs ˈmɑːdʒɪn"
+  },
+  {
+    "name": "contribution margin",
+    "trans": [
+      "边际贡献"
+    ],
+    "usphone": "ˌkɑːntrəˈbjuːʃən ˌmɑːrdʒən",
+    "ukphone": "ˌkɒntrɪˈbjuːʃən ˌmɑːdʒɪn"
+  },
+  {
+    "name": "unit economics",
+    "trans": [
+      "单位经济效益"
+    ],
+    "usphone": "ˌjuːnət ˌɛkəˈnɑːmɪks",
+    "ukphone": "ˌjuːnɪt ˌiːkəˈnɒmɪks"
+  },
+  {
+    "name": "ARPU",
+    "trans": [
+      "每用户平均收入"
+    ],
+    "usphone": "ˈɑːrpuː",
+    "ukphone": "ˈɑːpuː"
+  },
+  {
+    "name": "ARPA",
+    "trans": [
+      "每账户平均收入"
+    ],
+    "usphone": "ˈɑːrpə",
+    "ukphone": "ˈɑːpə"
+  },
+  {
+    "name": "ACV",
+    "trans": [
+      "年度合同价值"
+    ],
+    "usphone": "ˌeɪ siː ˈviː",
+    "ukphone": "ˌeɪ siː ˈviː"
+  },
+  {
+    "name": "TCV",
+    "trans": [
+      "合同总价值"
+    ],
+    "usphone": "ˌtiː siː ˈviː",
+    "ukphone": "ˌtiː siː ˈviː"
+  },
+  {
+    "name": "bookings",
+    "trans": [
+      "签约额",
+      "订单额"
+    ],
+    "usphone": "ˈbʊkɪŋz",
+    "ukphone": "ˈbʊkɪŋz"
+  },
+  {
+    "name": "billings",
+    "trans": [
+      "开票金额"
+    ],
+    "usphone": "ˈbɪlɪŋz",
+    "ukphone": "ˈbɪlɪŋz"
+  },
+  {
+    "name": "deferred revenue",
+    "trans": [
+      "递延收入"
+    ],
+    "usphone": "dɪˈfɜːrd ˈrɛvənuː",
+    "ukphone": "dɪˈfɜːd ˈrevənjuː"
+  },
+  {
+    "name": "recognized revenue",
+    "trans": [
+      "已确认收入"
+    ],
+    "usphone": "ˈrɛkəɡnaɪzd ˈrɛvənuː",
+    "ukphone": "ˈrekəɡnaɪzd ˈrevənjuː"
+  },
+  {
+    "name": "expansion revenue",
+    "trans": [
+      "增购收入",
+      "扩展收入"
+    ],
+    "usphone": "ɪkˈspænʃən ˈrɛvənuː",
+    "ukphone": "ɪkˈspænʃən ˈrevənjuː"
+  },
+  {
+    "name": "contraction MRR",
+    "trans": [
+      "缩减月经常性收入"
+    ],
+    "usphone": "kənˈtrækʃən ˌɛm ɑːr ˈɑːr",
+    "ukphone": "kənˈtrækʃən ˌem ɑːr ˈɑː"
+  },
+  {
+    "name": "net new ARR",
+    "trans": [
+      "净新增年经常性收入"
+    ],
+    "usphone": "ˌnɛt ˌnuː ˌeɪ ɑːr ˈɑːr",
+    "ukphone": "ˌnet ˌnjuː ˌeɪ ɑːr ˈɑː"
+  },
+  {
+    "name": "magic number",
+    "trans": [
+      "销售效率指数"
+    ],
+    "usphone": "ˈmædʒɪk ˌnʌmbər",
+    "ukphone": "ˈmædʒɪk ˌnʌmbə"
+  },
+  {
+    "name": "Rule of 40",
+    "trans": [
+      "40法则"
+    ],
+    "usphone": "ˌruːl əv ˈfɔːrti",
+    "ukphone": "ˌruːl əv ˈfɔːti"
+  },
+  {
+    "name": "quick ratio",
+    "trans": [
+      "增长速动比率"
+    ],
+    "usphone": "ˌkwɪk ˈreɪʃioʊ",
+    "ukphone": "ˌkwɪk ˈreɪʃiəʊ"
+  },
+  {
+    "name": "conversion rate",
+    "trans": [
+      "转化率"
+    ],
+    "usphone": "kənˈvɜːrʒən reɪt",
+    "ukphone": "kənˈvɜːʃən reɪt"
+  },
+  {
+    "name": "retention curve",
+    "trans": [
+      "留存曲线"
+    ],
+    "usphone": "rɪˈtɛnʃən kɜːrv",
+    "ukphone": "rɪˈtenʃən kɜːv"
+  },
+  {
+    "name": "activation rate",
+    "trans": [
+      "激活率"
+    ],
+    "usphone": "ˌæktəˈveɪʃən reɪt",
+    "ukphone": "ˌæktɪˈveɪʃən reɪt"
+  },
+  {
+    "name": "DAU/MAU ratio",
+    "trans": [
+      "日活月活比"
+    ],
+    "usphone": "ˈdaʊ maʊ ˈreɪʃioʊ",
+    "ukphone": "ˈdaʊ maʊ ˈreɪʃiəʊ"
+  },
+  {
+    "name": "sales efficiency",
+    "trans": [
+      "销售效率"
+    ],
+    "usphone": "ˈseɪlz ɪˌfɪʃənsi",
+    "ukphone": "ˈseɪlz ɪˌfɪʃənsi"
+  },
+  {
+    "name": "operating leverage",
+    "trans": [
+      "经营杠杆"
+    ],
+    "usphone": "ˈɑːpəreɪtɪŋ ˌlɛvərɪdʒ",
+    "ukphone": "ˈɒpəreɪtɪŋ ˌliːvərɪdʒ"
+  },
+  {
+    "name": "free cash flow",
+    "trans": [
+      "自由现金流"
+    ],
+    "usphone": "ˌfriː ˈkæʃ floʊ",
+    "ukphone": "ˌfriː ˈkæʃ fləʊ"
+  },
+  {
+    "name": "customer concentration",
+    "trans": [
+      "客户集中度"
+    ],
+    "usphone": "ˈkʌstəmər ˌkɑːnsənˈtreɪʃən",
+    "ukphone": "ˈkʌstəmə ˌkɒnsənˈtreɪʃən"
+  },
+  {
+    "name": "aha moment",
+    "trans": [
+      "顿悟时刻",
+      "啊哈时刻"
+    ],
+    "usphone": "ɑːˈhɑː ˈmoʊmənt",
+    "ukphone": "ɑːˈhɑː ˈməʊmənt"
+  },
+  {
+    "name": "drop-off",
+    "trans": [
+      "流失",
+      "中途退出"
+    ],
+    "usphone": "ˈdrɑːp ɔːf",
+    "ukphone": "ˈdrɒp ɒf"
+  },
+  {
+    "name": "conversion funnel",
+    "trans": [
+      "转化漏斗"
+    ],
+    "usphone": "kənˈvɜːrʒən ˈfʌnəl",
+    "ukphone": "kənˈvɜːʃən ˈfʌnəl"
+  },
+  {
+    "name": "stickiness",
+    "trans": [
+      "用户黏性"
+    ],
+    "usphone": "ˈstɪkinəs",
+    "ukphone": "ˈstɪkinəs"
+  },
+  {
+    "name": "DAU/MAU",
+    "trans": [
+      "日活与月活比"
+    ],
+    "usphone": "ˌdiː eɪ ˈjuː ˌɛm eɪ ˈjuː",
+    "ukphone": "ˌdiː eɪ ˈjuː ˌɛm eɪ ˈjuː"
+  },
+  {
+    "name": "power user",
+    "trans": [
+      "高级用户",
+      "重度用户"
+    ],
+    "usphone": "ˈpaʊər ˌjuːzər",
+    "ukphone": "ˈpaʊə ˌjuːzə"
+  },
+  {
+    "name": "retention rate",
+    "trans": [
+      "留存率"
+    ],
+    "usphone": "rɪˈtɛnʃən reɪt",
+    "ukphone": "rɪˈtɛnʃən reɪt"
+  },
+  {
+    "name": "sign-up flow",
+    "trans": [
+      "注册流程"
+    ],
+    "usphone": "ˈsaɪn ʌp floʊ",
+    "ukphone": "ˈsaɪn ʌp fləʊ"
+  },
+  {
+    "name": "time to value",
+    "trans": [
+      "价值实现时间"
+    ],
+    "usphone": "ˈtaɪm tə ˈvæljuː",
+    "ukphone": "ˈtaɪm tə ˈvæljuː"
+  },
+  {
+    "name": "core action",
+    "trans": [
+      "核心行为"
+    ],
+    "usphone": "ˌkɔːr ˈækʃən",
+    "ukphone": "ˌkɔːr ˈækʃən"
+  },
+  {
+    "name": "habit loop",
+    "trans": [
+      "习惯回路"
+    ],
+    "usphone": "ˈhæbɪt luːp",
+    "ukphone": "ˈhæbɪt luːp"
+  },
+  {
+    "name": "trigger",
+    "trans": [
+      "触发器",
+      "诱因"
+    ],
+    "usphone": "ˈtrɪɡər",
+    "ukphone": "ˈtrɪɡə"
+  },
+  {
+    "name": "push notification",
+    "trans": [
+      "推送通知"
+    ],
+    "usphone": "ˈpʊʃ ˌnoʊtəfɪˈkeɪʃən",
+    "ukphone": "ˈpʊʃ ˌnəʊtɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "re-engagement",
+    "trans": [
+      "用户召回",
+      "再次互动"
+    ],
+    "usphone": "ˌriːɪnˈɡeɪdʒmənt",
+    "ukphone": "ˌriːɪnˈɡeɪdʒmənt"
+  },
+  {
+    "name": "win-back campaign",
+    "trans": [
+      "流失用户挽回活动"
+    ],
+    "usphone": "ˈwɪn bæk kæmˈpeɪn",
+    "ukphone": "ˈwɪn bæk kæmˈpeɪn"
+  },
+  {
+    "name": "dormant user",
+    "trans": [
+      "沉睡用户"
+    ],
+    "usphone": "ˈdɔːrmənt ˈjuːzər",
+    "ukphone": "ˈdɔːmənt ˈjuːzə"
+  },
+  {
+    "name": "session length",
+    "trans": [
+      "单次使用时长"
+    ],
+    "usphone": "ˈsɛʃən lɛŋθ",
+    "ukphone": "ˈsɛʃən lɛŋθ"
+  },
+  {
+    "name": "engagement",
+    "trans": [
+      "用户参与度"
+    ],
+    "usphone": "ɪnˈɡeɪdʒmənt",
+    "ukphone": "ɪnˈɡeɪdʒmənt"
+  },
+  {
+    "name": "feature adoption",
+    "trans": [
+      "功能采用率"
+    ],
+    "usphone": "ˈfiːtʃər əˈdɑːpʃən",
+    "ukphone": "ˈfiːtʃə əˈdɒpʃən"
+  },
+  {
+    "name": "product tour",
+    "trans": [
+      "产品导览"
+    ],
+    "usphone": "ˈprɑːdʌkt tʊr",
+    "ukphone": "ˈprɒdʌkt tʊə"
+  },
+  {
+    "name": "checklist",
+    "trans": [
+      "任务清单"
+    ],
+    "usphone": "ˈtʃɛklɪst",
+    "ukphone": "ˈtʃɛklɪst"
+  },
+  {
+    "name": "progress bar",
+    "trans": [
+      "进度条"
+    ],
+    "usphone": "ˈprɑːɡrɛs bɑːr",
+    "ukphone": "ˈprəʊɡrɛs bɑː"
+  },
+  {
+    "name": "gamification",
+    "trans": [
+      "游戏化"
+    ],
+    "usphone": "ˌɡeɪmɪfɪˈkeɪʃən",
+    "ukphone": "ˌɡeɪmɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "streak",
+    "trans": [
+      "连续打卡记录"
+    ],
+    "usphone": "striːk",
+    "ukphone": "striːk"
+  },
+  {
+    "name": "paywall",
+    "trans": [
+      "付费墙"
+    ],
+    "usphone": "ˈpeɪwɔːl",
+    "ukphone": "ˈpeɪwɔːl"
+  },
+  {
+    "name": "free trial",
+    "trans": [
+      "免费试用"
+    ],
+    "usphone": "ˌfriː ˈtraɪəl",
+    "ukphone": "ˌfriː ˈtraɪəl"
+  },
+  {
+    "name": "bounce rate",
+    "trans": [
+      "跳出率"
+    ],
+    "usphone": "ˈbaʊns reɪt",
+    "ukphone": "ˈbaʊns reɪt"
+  },
+  {
+    "name": "abandonment",
+    "trans": [
+      "中途放弃"
+    ],
+    "usphone": "əˈbændənmənt",
+    "ukphone": "əˈbændənmənt"
+  },
+  {
+    "name": "resurrected user",
+    "trans": [
+      "回流用户"
+    ],
+    "usphone": "ˌrɛzəˈrɛktɪd ˈjuːzər",
+    "ukphone": "ˌrɛzəˈrɛktɪd ˈjuːzə"
+  },
+  {
+    "name": "lifecycle email",
+    "trans": [
+      "生命周期邮件"
+    ],
+    "usphone": "ˈlaɪfˌsaɪkəl ˈiːmeɪl",
+    "ukphone": "ˈlaɪfˌsaɪkəl ˈiːmeɪl"
+  },
+  {
+    "name": "freemium",
+    "trans": [
+      "免费增值模式"
+    ],
+    "usphone": "ˈfriːmiəm",
+    "ukphone": "ˈfriːmiəm"
+  },
+  {
+    "name": "tiered pricing",
+    "trans": [
+      "分级定价",
+      "阶梯定价"
+    ],
+    "usphone": "tɪrd ˈpraɪsɪŋ",
+    "ukphone": "tɪəd ˈpraɪsɪŋ"
+  },
+  {
+    "name": "usage-based pricing",
+    "trans": [
+      "按用量计费"
+    ],
+    "usphone": "ˈjuːsɪdʒ beɪst ˈpraɪsɪŋ",
+    "ukphone": "ˈjuːsɪdʒ beɪst ˈpraɪsɪŋ"
+  },
+  {
+    "name": "upsell",
+    "trans": [
+      "追加销售",
+      "升级销售"
+    ],
+    "usphone": "ˈʌpsɛl",
+    "ukphone": "ˈʌpsɛl"
+  },
+  {
+    "name": "cross-sell",
+    "trans": [
+      "交叉销售"
+    ],
+    "usphone": "ˈkrɔːs sɛl",
+    "ukphone": "ˈkrɒs sɛl"
+  },
+  {
+    "name": "annual billing",
+    "trans": [
+      "按年计费"
+    ],
+    "usphone": "ˈænjuəl ˈbɪlɪŋ",
+    "ukphone": "ˈænjuəl ˈbɪlɪŋ"
+  },
+  {
+    "name": "subscription",
+    "trans": [
+      "订阅"
+    ],
+    "usphone": "səbˈskrɪpʃən",
+    "ukphone": "səbˈskrɪpʃən"
+  },
+  {
+    "name": "monetization",
+    "trans": [
+      "变现",
+      "商业化"
+    ],
+    "usphone": "ˌmɑːnətəˈzeɪʃən",
+    "ukphone": "ˌmʌnɪtaɪˈzeɪʃən"
+  },
+  {
+    "name": "price point",
+    "trans": [
+      "价位",
+      "价格点"
+    ],
+    "usphone": "ˈpraɪs pɔɪnt",
+    "ukphone": "ˈpraɪs pɔɪnt"
+  },
+  {
+    "name": "willingness to pay",
+    "trans": [
+      "支付意愿"
+    ],
+    "usphone": "ˈwɪlɪŋnəs tə peɪ",
+    "ukphone": "ˈwɪlɪŋnəs tə peɪ"
+  },
+  {
+    "name": "value metric",
+    "trans": [
+      "价值计量指标"
+    ],
+    "usphone": "ˈvæljuː ˈmɛtrɪk",
+    "ukphone": "ˈvæljuː ˈmɛtrɪk"
+  },
+  {
+    "name": "value-based pricing",
+    "trans": [
+      "价值定价法"
+    ],
+    "usphone": "ˈvæljuː beɪst ˈpraɪsɪŋ",
+    "ukphone": "ˈvæljuː beɪst ˈpraɪsɪŋ"
+  },
+  {
+    "name": "cost-plus pricing",
+    "trans": [
+      "成本加成定价"
+    ],
+    "usphone": "ˌkɔːst ˈplʌs ˈpraɪsɪŋ",
+    "ukphone": "ˌkɒst ˈplʌs ˈpraɪsɪŋ"
+  },
+  {
+    "name": "per-seat pricing",
+    "trans": [
+      "按席位定价"
+    ],
+    "usphone": "pər siːt ˈpraɪsɪŋ",
+    "ukphone": "pə siːt ˈpraɪsɪŋ"
+  },
+  {
+    "name": "flat-rate pricing",
+    "trans": [
+      "统一费率定价"
+    ],
+    "usphone": "ˌflæt ˈreɪt ˈpraɪsɪŋ",
+    "ukphone": "ˌflæt ˈreɪt ˈpraɪsɪŋ"
+  },
+  {
+    "name": "dynamic pricing",
+    "trans": [
+      "动态定价"
+    ],
+    "usphone": "daɪˈnæmɪk ˈpraɪsɪŋ",
+    "ukphone": "daɪˈnæmɪk ˈpraɪsɪŋ"
+  },
+  {
+    "name": "price anchoring",
+    "trans": [
+      "价格锚定"
+    ],
+    "usphone": "ˈpraɪs ˈæŋkərɪŋ",
+    "ukphone": "ˈpraɪs ˈæŋkərɪŋ"
+  },
+  {
+    "name": "decoy effect",
+    "trans": [
+      "诱饵效应"
+    ],
+    "usphone": "ˈdiːkɔɪ ɪˈfɛkt",
+    "ukphone": "ˈdiːkɔɪ ɪˈfɛkt"
+  },
+  {
+    "name": "price elasticity",
+    "trans": [
+      "价格弹性"
+    ],
+    "usphone": "ˈpraɪs ˌiːlæˈstɪsəti",
+    "ukphone": "ˈpraɪs ˌiːlæˈstɪsəti"
+  },
+  {
+    "name": "bundling",
+    "trans": [
+      "捆绑销售"
+    ],
+    "usphone": "ˈbʌndlɪŋ",
+    "ukphone": "ˈbʌndlɪŋ"
+  },
+  {
+    "name": "add-on",
+    "trans": [
+      "附加项",
+      "增购功能"
+    ],
+    "usphone": "ˈæd ɑːn",
+    "ukphone": "ˈæd ɒn"
+  },
+  {
+    "name": "feature gating",
+    "trans": [
+      "功能限制",
+      "功能门控"
+    ],
+    "usphone": "ˈfiːtʃər ˈɡeɪtɪŋ",
+    "ukphone": "ˈfiːtʃə ˈɡeɪtɪŋ"
+  },
+  {
+    "name": "usage cap",
+    "trans": [
+      "用量上限"
+    ],
+    "usphone": "ˈjuːsɪdʒ kæp",
+    "ukphone": "ˈjuːsɪdʒ kæp"
+  },
+  {
+    "name": "overage fee",
+    "trans": [
+      "超额费用"
+    ],
+    "usphone": "ˈoʊvərɪdʒ fiː",
+    "ukphone": "ˈəʊvərɪdʒ fiː"
+  },
+  {
+    "name": "discount",
+    "trans": [
+      "折扣"
+    ],
+    "usphone": "ˈdɪskaʊnt",
+    "ukphone": "ˈdɪskaʊnt"
+  },
+  {
+    "name": "promo code",
+    "trans": [
+      "优惠码"
+    ],
+    "usphone": "ˈproʊmoʊ koʊd",
+    "ukphone": "ˈprəʊməʊ kəʊd"
+  },
+  {
+    "name": "checkout",
+    "trans": [
+      "结账",
+      "结算页"
+    ],
+    "usphone": "ˈtʃɛkaʊt",
+    "ukphone": "ˈtʃɛkaʊt"
+  },
+  {
+    "name": "auto-renewal",
+    "trans": [
+      "自动续订"
+    ],
+    "usphone": "ˌɔːtoʊ rɪˈnuːəl",
+    "ukphone": "ˌɔːtəʊ rɪˈnjuːəl"
+  },
+  {
+    "name": "downgrade",
+    "trans": [
+      "降级套餐"
+    ],
+    "usphone": "ˈdaʊnɡreɪd",
+    "ukphone": "ˈdaʊnɡreɪd"
+  },
+  {
+    "name": "lifetime value",
+    "trans": [
+      "用户终身价值"
+    ],
+    "usphone": "ˈlaɪftaɪm ˈvæljuː",
+    "ukphone": "ˈlaɪftaɪm ˈvæljuː"
+  },
+  {
+    "name": "recurring revenue",
+    "trans": [
+      "经常性收入"
+    ],
+    "usphone": "rɪˈkɜːrɪŋ ˈrɛvənuː",
+    "ukphone": "rɪˈkɜːrɪŋ ˈrɛvənjuː"
+  },
+  {
+    "name": "in-app purchase",
+    "trans": [
+      "应用内购买"
+    ],
+    "usphone": "ˌɪn ˈæp ˈpɜːrtʃəs",
+    "ukphone": "ˌɪn ˈæp ˈpɜːtʃəs"
+  },
+  {
+    "name": "enterprise plan",
+    "trans": [
+      "企业版套餐"
+    ],
+    "usphone": "ˈɛntərpraɪz plæn",
+    "ukphone": "ˈɛntəpraɪz plæn"
+  },
+  {
+    "name": "grandfathering",
+    "trans": [
+      "老用户保留原价"
+    ],
+    "usphone": "ˈɡrænfɑːðərɪŋ",
+    "ukphone": "ˈɡrænfɑːðərɪŋ"
+  },
+  {
+    "name": "money-back guarantee",
+    "trans": [
+      "退款保证"
+    ],
+    "usphone": "ˌmʌni ˈbæk ˌɡærənˈtiː",
+    "ukphone": "ˌmʌni ˈbæk ˌɡærənˈtiː"
+  },
+  {
+    "name": "product-led growth",
+    "trans": [
+      "产品驱动增长"
+    ],
+    "usphone": "ˈprɑːdʌkt lɛd ɡroʊθ",
+    "ukphone": "ˈprɒdʌkt lɛd ɡrəʊθ"
+  },
+  {
+    "name": "growth loop",
+    "trans": [
+      "增长循环",
+      "增长飞轮回路"
+    ],
+    "usphone": "ɡroʊθ luːp",
+    "ukphone": "ɡrəʊθ luːp"
+  },
+  {
+    "name": "viral loop",
+    "trans": [
+      "病毒传播循环"
+    ],
+    "usphone": "ˈvaɪrəl luːp",
+    "ukphone": "ˈvaɪrəl luːp"
+  },
+  {
+    "name": "referral program",
+    "trans": [
+      "推荐奖励计划"
+    ],
+    "usphone": "rɪˈfɜːrəl ˈproʊɡræm",
+    "ukphone": "rɪˈfɜːrəl ˈprəʊɡræm"
+  },
+  {
+    "name": "self-serve",
+    "trans": [
+      "自助式的"
+    ],
+    "usphone": "ˌsɛlf ˈsɜːrv",
+    "ukphone": "ˌsɛlf ˈsɜːv"
+  },
+  {
+    "name": "reverse trial",
+    "trans": [
+      "反向试用"
+    ],
+    "usphone": "rɪˈvɜːrs ˈtraɪəl",
+    "ukphone": "rɪˈvɜːs ˈtraɪəl"
+  },
+  {
+    "name": "user onboarding",
+    "trans": [
+      "新用户引导"
+    ],
+    "usphone": "ˈjuːzər ˈɑːnˌbɔːrdɪŋ",
+    "ukphone": "ˈjuːzər ˈɒnˌbɔːdɪŋ"
+  },
+  {
+    "name": "user retention",
+    "trans": [
+      "用户留存"
+    ],
+    "usphone": "ˈjuːzər rɪˈtɛnʃən",
+    "ukphone": "ˈjuːzə rɪˈtɛnʃən"
+  },
+  {
+    "name": "usage limit",
+    "trans": [
+      "用量上限"
+    ],
+    "usphone": "ˈjuːsɪdʒ ˈlɪmɪt",
+    "ukphone": "ˈjuːsɪdʒ ˈlɪmɪt"
+  },
+  {
+    "name": "upgrade prompt",
+    "trans": [
+      "升级提示"
+    ],
+    "usphone": "ˈʌpɡreɪd prɑːmpt",
+    "ukphone": "ˈʌpɡreɪd prɒmpt"
+  },
+  {
+    "name": "acquisition channel",
+    "trans": [
+      "获客渠道"
+    ],
+    "usphone": "ˌækwɪˈzɪʃən ˈtʃænəl",
+    "ukphone": "ˌækwɪˈzɪʃən ˈtʃænəl"
+  },
+  {
+    "name": "word of mouth",
+    "trans": [
+      "口碑传播"
+    ],
+    "usphone": "wɜːrd əv maʊθ",
+    "ukphone": "wɜːd əv maʊθ"
+  },
+  {
+    "name": "viral coefficient",
+    "trans": [
+      "病毒系数"
+    ],
+    "usphone": "ˈvaɪrəl ˌkoʊɪˈfɪʃənt",
+    "ukphone": "ˈvaɪrəl ˌkəʊɪˈfɪʃənt"
+  },
+  {
+    "name": "invite flow",
+    "trans": [
+      "邀请流程"
+    ],
+    "usphone": "ˈɪnvaɪt floʊ",
+    "ukphone": "ˈɪnvaɪt fləʊ"
+  },
+  {
+    "name": "flywheel",
+    "trans": [
+      "增长飞轮"
+    ],
+    "usphone": "ˈflaɪwiːl",
+    "ukphone": "ˈflaɪwiːl"
+  },
+  {
+    "name": "in-app message",
+    "trans": [
+      "应用内消息"
+    ],
+    "usphone": "ˌɪn ˈæp ˈmɛsɪdʒ",
+    "ukphone": "ˌɪn ˈæp ˈmɛsɪdʒ"
+  },
+  {
+    "name": "drip campaign",
+    "trans": [
+      "定时培育邮件活动"
+    ],
+    "usphone": "drɪp kæmˈpeɪn",
+    "ukphone": "drɪp kæmˈpeɪn"
+  },
+  {
+    "name": "A/B testing",
+    "trans": [
+      "A/B测试"
+    ],
+    "usphone": "ˌeɪ ˈbiː ˈtɛstɪŋ",
+    "ukphone": "ˌeɪ ˈbiː ˈtɛstɪŋ"
+  },
+  {
+    "name": "product-qualified lead",
+    "trans": [
+      "产品合格线索"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈkwɑːlɪfaɪd liːd",
+    "ukphone": "ˈprɒdʌkt ˈkwɒlɪfaɪd liːd"
+  },
+  {
+    "name": "organic traffic",
+    "trans": [
+      "自然流量"
+    ],
+    "usphone": "ɔːrˈɡænɪk ˈtræfɪk",
+    "ukphone": "ɔːˈɡænɪk ˈtræfɪk"
+  },
+  {
+    "name": "search intent",
+    "trans": [
+      "搜索意图"
+    ],
+    "usphone": "ˈsɜːrtʃ ɪnˌtɛnt",
+    "ukphone": "ˈsɜːtʃ ɪnˌtɛnt"
+  },
+  {
+    "name": "backlink",
+    "trans": [
+      "反向链接",
+      "外链"
+    ],
+    "usphone": "ˈbækˌlɪŋk",
+    "ukphone": "ˈbæklɪŋk"
+  },
+  {
+    "name": "keyword density",
+    "trans": [
+      "关键词密度"
+    ],
+    "usphone": "ˈkiːˌwɜːrd ˈdɛnsəti",
+    "ukphone": "ˈkiːwɜːd ˈdɛnsəti"
+  },
+  {
+    "name": "landing page",
+    "trans": [
+      "落地页"
+    ],
+    "usphone": "ˈlændɪŋ peɪdʒ",
+    "ukphone": "ˈlændɪŋ peɪdʒ"
+  },
+  {
+    "name": "content moat",
+    "trans": [
+      "内容护城河"
+    ],
+    "usphone": "ˈkɑːntɛnt moʊt",
+    "ukphone": "ˈkɒntɛnt məʊt"
+  },
+  {
+    "name": "domain authority",
+    "trans": [
+      "域名权重"
+    ],
+    "usphone": "doʊˈmeɪn əˈθɔːrəti",
+    "ukphone": "dəˈmeɪn ɔːˈθɒrəti"
+  },
+  {
+    "name": "keyword research",
+    "trans": [
+      "关键词研究"
+    ],
+    "usphone": "ˈkiːˌwɜːrd ˈriːsɜːrtʃ",
+    "ukphone": "ˈkiːwɜːd rɪˈsɜːtʃ"
+  },
+  {
+    "name": "long-tail keyword",
+    "trans": [
+      "长尾关键词"
+    ],
+    "usphone": "ˌlɔːŋ ˈteɪl ˈkiːˌwɜːrd",
+    "ukphone": "ˌlɒŋ ˈteɪl ˈkiːwɜːd"
+  },
+  {
+    "name": "SERP",
+    "trans": [
+      "搜索结果页"
+    ],
+    "usphone": "sɜːrp",
+    "ukphone": "sɜːp"
+  },
+  {
+    "name": "click-through rate",
+    "trans": [
+      "点击率"
+    ],
+    "usphone": "ˈklɪk θruː reɪt",
+    "ukphone": "ˈklɪk θruː reɪt"
+  },
+  {
+    "name": "meta description",
+    "trans": [
+      "元描述",
+      "网页摘要"
+    ],
+    "usphone": "ˈmɛtə dɪˈskrɪpʃən",
+    "ukphone": "ˈmɛtə dɪˈskrɪpʃən"
+  },
+  {
+    "name": "title tag",
+    "trans": [
+      "标题标签"
+    ],
+    "usphone": "ˈtaɪtəl tæɡ",
+    "ukphone": "ˈtaɪtəl tæɡ"
+  },
+  {
+    "name": "anchor text",
+    "trans": [
+      "锚文本"
+    ],
+    "usphone": "ˈæŋkər tɛkst",
+    "ukphone": "ˈæŋkə tɛkst"
+  },
+  {
+    "name": "internal linking",
+    "trans": [
+      "内部链接建设"
+    ],
+    "usphone": "ɪnˈtɜːrnəl ˈlɪŋkɪŋ",
+    "ukphone": "ɪnˈtɜːnəl ˈlɪŋkɪŋ"
+  },
+  {
+    "name": "link building",
+    "trans": [
+      "外链建设"
+    ],
+    "usphone": "ˈlɪŋk ˌbɪldɪŋ",
+    "ukphone": "ˈlɪŋk ˌbɪldɪŋ"
+  },
+  {
+    "name": "crawl budget",
+    "trans": [
+      "抓取预算"
+    ],
+    "usphone": "ˈkrɔːl ˌbʌdʒət",
+    "ukphone": "ˈkrɔːl ˌbʌdʒɪt"
+  },
+  {
+    "name": "indexing",
+    "trans": [
+      "索引收录"
+    ],
+    "usphone": "ˈɪndɛksɪŋ",
+    "ukphone": "ˈɪndɛksɪŋ"
+  },
+  {
+    "name": "sitemap",
+    "trans": [
+      "网站地图"
+    ],
+    "usphone": "ˈsaɪtˌmæp",
+    "ukphone": "ˈsaɪtmæp"
+  },
+  {
+    "name": "canonical URL",
+    "trans": [
+      "规范网址"
+    ],
+    "usphone": "kəˈnɑːnɪkəl ˌjuː ɑːr ˈɛl",
+    "ukphone": "kəˈnɒnɪkəl ˌjuː ɑːr ˈɛl"
+  },
+  {
+    "name": "structured data",
+    "trans": [
+      "结构化数据"
+    ],
+    "usphone": "ˈstrʌktʃərd ˈdeɪtə",
+    "ukphone": "ˈstrʌktʃəd ˈdeɪtə"
+  },
+  {
+    "name": "featured snippet",
+    "trans": [
+      "精选摘要"
+    ],
+    "usphone": "ˈfiːtʃərd ˈsnɪpɪt",
+    "ukphone": "ˈfiːtʃəd ˈsnɪpɪt"
+  },
+  {
+    "name": "on-page SEO",
+    "trans": [
+      "站内优化"
+    ],
+    "usphone": "ˌɑːn ˈpeɪdʒ ˌɛs iː ˈoʊ",
+    "ukphone": "ˌɒn ˈpeɪdʒ ˌɛs iː ˈəʊ"
+  },
+  {
+    "name": "technical SEO",
+    "trans": [
+      "技术性搜索优化"
+    ],
+    "usphone": "ˈtɛknɪkəl ˌɛs iː ˈoʊ",
+    "ukphone": "ˈtɛknɪkəl ˌɛs iː ˈəʊ"
+  },
+  {
+    "name": "programmatic SEO",
+    "trans": [
+      "程序化搜索优化"
+    ],
+    "usphone": "ˌproʊɡrəˈmætɪk ˌɛs iː ˈoʊ",
+    "ukphone": "ˌprəʊɡrəˈmætɪk ˌɛs iː ˈəʊ"
+  },
+  {
+    "name": "content marketing",
+    "trans": [
+      "内容营销"
+    ],
+    "usphone": "ˈkɑːntɛnt ˈmɑːrkɪtɪŋ",
+    "ukphone": "ˈkɒntɛnt ˈmɑːkɪtɪŋ"
+  },
+  {
+    "name": "content calendar",
+    "trans": [
+      "内容排期表"
+    ],
+    "usphone": "ˈkɑːntɛnt ˈkæləndər",
+    "ukphone": "ˈkɒntɛnt ˈkæləndə"
+  },
+  {
+    "name": "topic cluster",
+    "trans": [
+      "主题集群"
+    ],
+    "usphone": "ˈtɑːpɪk ˈklʌstər",
+    "ukphone": "ˈtɒpɪk ˈklʌstə"
+  },
+  {
+    "name": "pillar page",
+    "trans": [
+      "支柱页面"
+    ],
+    "usphone": "ˈpɪlər peɪdʒ",
+    "ukphone": "ˈpɪlə peɪdʒ"
+  },
+  {
+    "name": "evergreen content",
+    "trans": [
+      "长青内容"
+    ],
+    "usphone": "ˈɛvərˌɡriːn ˈkɑːntɛnt",
+    "ukphone": "ˈɛvəɡriːn ˈkɒntɛnt"
+  },
+  {
+    "name": "user-generated content",
+    "trans": [
+      "用户生成内容"
+    ],
+    "usphone": "ˌjuːzər ˈdʒɛnəreɪtɪd ˈkɑːntɛnt",
+    "ukphone": "ˌjuːzə ˈdʒɛnəreɪtɪd ˈkɒntɛnt"
+  },
+  {
+    "name": "content audit",
+    "trans": [
+      "内容审核盘点"
+    ],
+    "usphone": "ˈkɑːntɛnt ˈɔːdɪt",
+    "ukphone": "ˈkɒntɛnt ˈɔːdɪt"
+  },
+  {
+    "name": "content decay",
+    "trans": [
+      "内容流量衰退"
+    ],
+    "usphone": "ˈkɑːntɛnt dɪˈkeɪ",
+    "ukphone": "ˈkɒntɛnt dɪˈkeɪ"
+  },
+  {
+    "name": "thought leadership",
+    "trans": [
+      "思想领导力"
+    ],
+    "usphone": "ˈθɔːt ˌliːdərʃɪp",
+    "ukphone": "ˈθɔːt ˌliːdəʃɪp"
+  },
+  {
+    "name": "dwell time",
+    "trans": [
+      "页面停留时间"
+    ],
+    "usphone": "ˈdwɛl taɪm",
+    "ukphone": "ˈdwɛl taɪm"
+  },
+  {
+    "name": "lead magnet",
+    "trans": [
+      "获客诱饵"
+    ],
+    "usphone": "ˈliːd ˌmæɡnət",
+    "ukphone": "ˈliːd ˌmæɡnət"
+  },
+  {
+    "name": "referral traffic",
+    "trans": [
+      "引荐流量"
+    ],
+    "usphone": "rɪˈfɜːrəl ˈtræfɪk",
+    "ukphone": "rɪˈfɜːrəl ˈtræfɪk"
+  },
+  {
+    "name": "CTR",
+    "trans": [
+      "点击率"
+    ],
+    "usphone": "ˌsiː tiː ˈɑːr",
+    "ukphone": "ˌsiː tiː ˈɑː"
+  },
+  {
+    "name": "CPC",
+    "trans": [
+      "每次点击成本"
+    ],
+    "usphone": "ˌsiː piː ˈsiː",
+    "ukphone": "ˌsiː piː ˈsiː"
+  },
+  {
+    "name": "CPM",
+    "trans": [
+      "千次展示成本"
+    ],
+    "usphone": "ˌsiː piː ˈɛm",
+    "ukphone": "ˌsiː piː ˈɛm"
+  },
+  {
+    "name": "CPA",
+    "trans": [
+      "每次获客行动成本"
+    ],
+    "usphone": "ˌsiː piː ˈeɪ",
+    "ukphone": "ˌsiː piː ˈeɪ"
+  },
+  {
+    "name": "ROAS",
+    "trans": [
+      "广告支出回报率"
+    ],
+    "usphone": "ˈroʊæs",
+    "ukphone": "ˈrəʊæs"
+  },
+  {
+    "name": "attribution model",
+    "trans": [
+      "归因模型"
+    ],
+    "usphone": "ˌætrɪˈbjuːʃən ˈmɑːdəl",
+    "ukphone": "ˌætrɪˈbjuːʃən ˈmɒdəl"
+  },
+  {
+    "name": "retargeting",
+    "trans": [
+      "重定向广告",
+      "再营销投放"
+    ],
+    "usphone": "ˌriːˈtɑːrɡɪtɪŋ",
+    "ukphone": "ˌriːˈtɑːɡɪtɪŋ"
+  },
+  {
+    "name": "lookalike audience",
+    "trans": [
+      "相似受众"
+    ],
+    "usphone": "ˈlʊkəˌlaɪk ˈɔːdiəns",
+    "ukphone": "ˈlʊkəlaɪk ˈɔːdiəns"
+  },
+  {
+    "name": "ad creative",
+    "trans": [
+      "广告素材",
+      "广告创意"
+    ],
+    "usphone": "ˈæd kriˌeɪtɪv",
+    "ukphone": "ˈæd kriˌeɪtɪv"
+  },
+  {
+    "name": "impression share",
+    "trans": [
+      "展示份额"
+    ],
+    "usphone": "ɪmˈprɛʃən ʃɛr",
+    "ukphone": "ɪmˈprɛʃən ʃeə"
+  },
+  {
+    "name": "ad spend",
+    "trans": [
+      "广告支出"
+    ],
+    "usphone": "ˈæd spɛnd",
+    "ukphone": "ˈæd spɛnd"
+  },
+  {
+    "name": "daily budget",
+    "trans": [
+      "日预算"
+    ],
+    "usphone": "ˈdeɪli ˈbʌdʒɪt",
+    "ukphone": "ˈdeɪli ˈbʌdʒɪt"
+  },
+  {
+    "name": "bid strategy",
+    "trans": [
+      "出价策略"
+    ],
+    "usphone": "ˈbɪd ˌstrætədʒi",
+    "ukphone": "ˈbɪd ˌstrætədʒi"
+  },
+  {
+    "name": "ad auction",
+    "trans": [
+      "广告竞价"
+    ],
+    "usphone": "ˈæd ˌɔːkʃən",
+    "ukphone": "ˈæd ˌɔːkʃən"
+  },
+  {
+    "name": "quality score",
+    "trans": [
+      "质量得分"
+    ],
+    "usphone": "ˈkwɑːləti skɔːr",
+    "ukphone": "ˈkwɒləti skɔː"
+  },
+  {
+    "name": "ad rank",
+    "trans": [
+      "广告评级",
+      "广告排名"
+    ],
+    "usphone": "ˈæd ræŋk",
+    "ukphone": "ˈæd ræŋk"
+  },
+  {
+    "name": "keyword targeting",
+    "trans": [
+      "关键词定向"
+    ],
+    "usphone": "ˈkiːwɜːrd ˈtɑːrɡɪtɪŋ",
+    "ukphone": "ˈkiːwɜːd ˈtɑːɡɪtɪŋ"
+  },
+  {
+    "name": "negative keyword",
+    "trans": [
+      "否定关键词"
+    ],
+    "usphone": "ˈnɛɡətɪv ˈkiːwɜːrd",
+    "ukphone": "ˈnɛɡətɪv ˈkiːwɜːd"
+  },
+  {
+    "name": "match type",
+    "trans": [
+      "匹配类型"
+    ],
+    "usphone": "ˈmætʃ taɪp",
+    "ukphone": "ˈmætʃ taɪp"
+  },
+  {
+    "name": "paid search",
+    "trans": [
+      "付费搜索"
+    ],
+    "usphone": "ˌpeɪd ˈsɜːrtʃ",
+    "ukphone": "ˌpeɪd ˈsɜːtʃ"
+  },
+  {
+    "name": "paid social",
+    "trans": [
+      "付费社交广告"
+    ],
+    "usphone": "ˌpeɪd ˈsoʊʃəl",
+    "ukphone": "ˌpeɪd ˈsəʊʃəl"
+  },
+  {
+    "name": "display network",
+    "trans": [
+      "展示广告网络"
+    ],
+    "usphone": "dɪˈspleɪ ˈnɛtwɜːrk",
+    "ukphone": "dɪˈspleɪ ˈnɛtwɜːk"
+  },
+  {
+    "name": "programmatic buying",
+    "trans": [
+      "程序化购买"
+    ],
+    "usphone": "ˌproʊɡrəˈmætɪk ˈbaɪɪŋ",
+    "ukphone": "ˌprəʊɡrəˈmætɪk ˈbaɪɪŋ"
+  },
+  {
+    "name": "native ad",
+    "trans": [
+      "原生广告"
+    ],
+    "usphone": "ˈneɪtɪv æd",
+    "ukphone": "ˈneɪtɪv æd"
+  },
+  {
+    "name": "audience segmentation",
+    "trans": [
+      "受众细分"
+    ],
+    "usphone": "ˈɔːdiəns ˌsɛɡmɛnˈteɪʃən",
+    "ukphone": "ˈɔːdiəns ˌsɛɡmɛnˈteɪʃən"
+  },
+  {
+    "name": "frequency cap",
+    "trans": [
+      "频次上限"
+    ],
+    "usphone": "ˈfriːkwənsi kæp",
+    "ukphone": "ˈfriːkwənsi kæp"
+  },
+  {
+    "name": "ad fatigue",
+    "trans": [
+      "广告疲劳"
+    ],
+    "usphone": "ˈæd fəˌtiːɡ",
+    "ukphone": "ˈæd fəˌtiːɡ"
+  },
+  {
+    "name": "split testing",
+    "trans": [
+      "分组对比测试"
+    ],
+    "usphone": "ˈsplɪt ˌtɛstɪŋ",
+    "ukphone": "ˈsplɪt ˌtɛstɪŋ"
+  },
+  {
+    "name": "ad copy",
+    "trans": [
+      "广告文案"
+    ],
+    "usphone": "ˈæd ˌkɑːpi",
+    "ukphone": "ˈæd ˌkɒpi"
+  },
+  {
+    "name": "tracking pixel",
+    "trans": [
+      "追踪像素"
+    ],
+    "usphone": "ˈtrækɪŋ ˈpɪksəl",
+    "ukphone": "ˈtrækɪŋ ˈpɪksəl"
+  },
+  {
+    "name": "conversion tracking",
+    "trans": [
+      "转化追踪"
+    ],
+    "usphone": "kənˈvɜːrʒən ˈtrækɪŋ",
+    "ukphone": "kənˈvɜːʃən ˈtrækɪŋ"
+  },
+  {
+    "name": "view-through conversion",
+    "trans": [
+      "浏览后转化"
+    ],
+    "usphone": "ˈvjuː θruː kənˈvɜːrʒən",
+    "ukphone": "ˈvjuː θruː kənˈvɜːʃən"
+  },
+  {
+    "name": "incrementality",
+    "trans": [
+      "增量效果"
+    ],
+    "usphone": "ˌɪŋkrəmɛnˈtæləti",
+    "ukphone": "ˌɪŋkrəmɛnˈtæləti"
+  },
+  {
+    "name": "customer acquisition cost",
+    "trans": [
+      "获客成本"
+    ],
+    "usphone": "ˈkʌstəmər ˌækwɪˈzɪʃən kɔːst",
+    "ukphone": "ˈkʌstəmər ˌækwɪˈzɪʃən kɒst"
+  },
+  {
+    "name": "campaign optimization",
+    "trans": [
+      "广告系列优化"
+    ],
+    "usphone": "kæmˈpeɪn ˌɑːptəməˈzeɪʃən",
+    "ukphone": "kæmˈpeɪn ˌɒptɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "ad placement",
+    "trans": [
+      "广告版位"
+    ],
+    "usphone": "ˈæd ˌpleɪsmənt",
+    "ukphone": "ˈæd ˌpleɪsmənt"
+  },
+  {
+    "name": "click fraud",
+    "trans": [
+      "点击欺诈"
+    ],
+    "usphone": "ˈklɪk frɔːd",
+    "ukphone": "ˈklɪk frɔːd"
+  },
+  {
+    "name": "go-to-market",
+    "trans": [
+      "市场进入策略",
+      "上市推广"
+    ],
+    "usphone": "ˌɡoʊ tə ˈmɑːrkɪt",
+    "ukphone": "ˌɡəʊ tə ˈmɑːkɪt"
+  },
+  {
+    "name": "localization",
+    "trans": [
+      "本地化"
+    ],
+    "usphone": "ˌloʊkələˈzeɪʃən",
+    "ukphone": "ˌləʊkəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "internationalization",
+    "trans": [
+      "国际化"
+    ],
+    "usphone": "ˌɪntərˌnæʃənələˈzeɪʃən",
+    "ukphone": "ˌɪntəˌnæʃənəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "ICP",
+    "trans": [
+      "理想客户画像"
+    ],
+    "usphone": "ˌaɪ siː ˈpiː",
+    "ukphone": "ˌaɪ siː ˈpiː"
+  },
+  {
+    "name": "launch playbook",
+    "trans": [
+      "发布行动手册"
+    ],
+    "usphone": "ˈlɔːntʃ ˌpleɪbʊk",
+    "ukphone": "ˈlɔːntʃ ˌpleɪbʊk"
+  },
+  {
+    "name": "channel partner",
+    "trans": [
+      "渠道合作伙伴"
+    ],
+    "usphone": "ˈtʃænəl ˌpɑːrtnər",
+    "ukphone": "ˈtʃænəl ˌpɑːtnə"
+  },
+  {
+    "name": "waitlist",
+    "trans": [
+      "候补名单"
+    ],
+    "usphone": "ˈweɪtlɪst",
+    "ukphone": "ˈweɪtlɪst"
+  },
+  {
+    "name": "target market",
+    "trans": [
+      "目标市场"
+    ],
+    "usphone": "ˌtɑːrɡɪt ˈmɑːrkɪt",
+    "ukphone": "ˌtɑːɡɪt ˈmɑːkɪt"
+  },
+  {
+    "name": "messaging",
+    "trans": [
+      "传播话术",
+      "信息传达"
+    ],
+    "usphone": "ˈmɛsɪdʒɪŋ",
+    "ukphone": "ˈmɛsɪdʒɪŋ"
+  },
+  {
+    "name": "buyer persona",
+    "trans": [
+      "买家画像"
+    ],
+    "usphone": "ˈbaɪər pərˌsoʊnə",
+    "ukphone": "ˈbaɪə pəˌsəʊnə"
+  },
+  {
+    "name": "market entry",
+    "trans": [
+      "市场准入",
+      "进入市场"
+    ],
+    "usphone": "ˈmɑːrkɪt ˌɛntri",
+    "ukphone": "ˈmɑːkɪt ˌɛntri"
+  },
+  {
+    "name": "beachhead market",
+    "trans": [
+      "滩头市场",
+      "首个突破市场"
+    ],
+    "usphone": "ˈbiːtʃhɛd ˌmɑːrkɪt",
+    "ukphone": "ˈbiːtʃhɛd ˌmɑːkɪt"
+  },
+  {
+    "name": "soft launch",
+    "trans": [
+      "试运营",
+      "小范围发布"
+    ],
+    "usphone": "ˌsɔːft ˈlɔːntʃ",
+    "ukphone": "ˌsɒft ˈlɔːntʃ"
+  },
+  {
+    "name": "rollout",
+    "trans": [
+      "分批推出",
+      "推广上线"
+    ],
+    "usphone": "ˈroʊlaʊt",
+    "ukphone": "ˈrəʊlaʊt"
+  },
+  {
+    "name": "beta program",
+    "trans": [
+      "公测计划"
+    ],
+    "usphone": "ˈbeɪtə ˌproʊɡræm",
+    "ukphone": "ˈbiːtə ˌprəʊɡræm"
+  },
+  {
+    "name": "sales enablement",
+    "trans": [
+      "销售赋能"
+    ],
+    "usphone": "ˈseɪlz ɪnˌeɪbəlmənt",
+    "ukphone": "ˈseɪlz ɪnˌeɪbəlmənt"
+  },
+  {
+    "name": "demand generation",
+    "trans": [
+      "需求挖掘",
+      "需求创造"
+    ],
+    "usphone": "dɪˈmænd ˌdʒɛnəˌreɪʃən",
+    "ukphone": "dɪˈmɑːnd ˌdʒɛnəˌreɪʃən"
+  },
+  {
+    "name": "brand awareness",
+    "trans": [
+      "品牌认知度"
+    ],
+    "usphone": "ˈbrænd əˌwɛrnəs",
+    "ukphone": "ˈbrænd əˌweənəs"
+  },
+  {
+    "name": "pricing strategy",
+    "trans": [
+      "定价策略"
+    ],
+    "usphone": "ˈpraɪsɪŋ ˌstrætədʒi",
+    "ukphone": "ˈpraɪsɪŋ ˌstrætədʒi"
+  },
+  {
+    "name": "reseller",
+    "trans": [
+      "经销商",
+      "转售商"
+    ],
+    "usphone": "ˌriːˈsɛlər",
+    "ukphone": "ˌriːˈsɛlə"
+  },
+  {
+    "name": "distributor",
+    "trans": [
+      "分销商"
+    ],
+    "usphone": "dɪˈstrɪbjətər",
+    "ukphone": "dɪˈstrɪbjʊtə"
+  },
+  {
+    "name": "co-marketing",
+    "trans": [
+      "联合营销"
+    ],
+    "usphone": "ˌkoʊ ˈmɑːrkɪtɪŋ",
+    "ukphone": "ˌkəʊ ˈmɑːkɪtɪŋ"
+  },
+  {
+    "name": "affiliate program",
+    "trans": [
+      "联盟营销计划"
+    ],
+    "usphone": "əˈfɪliət ˌproʊɡræm",
+    "ukphone": "əˈfɪliət ˌprəʊɡræm"
+  },
+  {
+    "name": "locale",
+    "trans": [
+      "语言区域设置"
+    ],
+    "usphone": "loʊˈkæl",
+    "ukphone": "ləʊˈkɑːl"
+  },
+  {
+    "name": "translation memory",
+    "trans": [
+      "翻译记忆库"
+    ],
+    "usphone": "trænzˈleɪʃən ˌmɛməri",
+    "ukphone": "trænzˈleɪʃən ˌmɛməri"
+  },
+  {
+    "name": "transcreation",
+    "trans": [
+      "创译",
+      "创意翻译"
+    ],
+    "usphone": "ˌtrænzkriˈeɪʃən",
+    "ukphone": "ˌtrænzkriˈeɪʃən"
+  },
+  {
+    "name": "cultural adaptation",
+    "trans": [
+      "文化适配"
+    ],
+    "usphone": "ˈkʌltʃərəl ˌædæpˈteɪʃən",
+    "ukphone": "ˈkʌltʃərəl ˌædæpˈteɪʃən"
+  },
+  {
+    "name": "string externalization",
+    "trans": [
+      "字符串外置"
+    ],
+    "usphone": "ˈstrɪŋ ɪkˌstɜːrnələˈzeɪʃən",
+    "ukphone": "ˈstrɪŋ ɪkˌstɜːnəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "pseudo-localization",
+    "trans": [
+      "伪本地化测试"
+    ],
+    "usphone": "ˌsuːdoʊ ˌloʊkələˈzeɪʃən",
+    "ukphone": "ˌsjuːdəʊ ˌləʊkəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "right-to-left",
+    "trans": [
+      "从右向左书写"
+    ],
+    "usphone": "ˌraɪt tə ˈlɛft",
+    "ukphone": "ˌraɪt tə ˈlɛft"
+  },
+  {
+    "name": "currency conversion",
+    "trans": [
+      "货币换算"
+    ],
+    "usphone": "ˈkɜːrənsi kənˌvɜːrʒən",
+    "ukphone": "ˈkʌrənsi kənˌvɜːʃən"
+  },
+  {
+    "name": "data residency",
+    "trans": [
+      "数据驻留",
+      "数据本地存储"
+    ],
+    "usphone": "ˈdeɪtə ˌrɛzədənsi",
+    "ukphone": "ˈdeɪtə ˌrɛzɪdənsi"
+  },
+  {
+    "name": "regulatory compliance",
+    "trans": [
+      "监管合规"
+    ],
+    "usphone": "ˈrɛɡjələˌtɔːri kəmˈplaɪəns",
+    "ukphone": "ˌrɛɡjʊˈleɪtəri kəmˈplaɪəns"
+  },
+  {
+    "name": "SKU",
+    "trans": [
+      "库存单位",
+      "商品货号"
+    ],
+    "usphone": "ˌɛs keɪ ˈjuː",
+    "ukphone": "ˌes keɪ ˈjuː"
+  },
+  {
+    "name": "fulfillment",
+    "trans": [
+      "订单履行"
+    ],
+    "usphone": "fʊlˈfɪlmənt",
+    "ukphone": "fʊlˈfɪlmənt"
+  },
+  {
+    "name": "dropshipping",
+    "trans": [
+      "一件代发"
+    ],
+    "usphone": "ˈdrɑːpˌʃɪpɪŋ",
+    "ukphone": "ˈdrɒpˌʃɪpɪŋ"
+  },
+  {
+    "name": "average order value",
+    "trans": [
+      "客单价",
+      "平均订单金额"
+    ],
+    "usphone": "ˈævərɪdʒ ˈɔːrdər ˈvæljuː",
+    "ukphone": "ˈævərɪdʒ ˈɔːdə ˈvæljuː"
+  },
+  {
+    "name": "cart abandonment",
+    "trans": [
+      "弃购",
+      "购物车放弃"
+    ],
+    "usphone": "ˈkɑːrt əˈbændənmənt",
+    "ukphone": "ˈkɑːt əˈbændənmənt"
+  },
+  {
+    "name": "checkout flow",
+    "trans": [
+      "结账流程"
+    ],
+    "usphone": "ˈtʃɛkaʊt floʊ",
+    "ukphone": "ˈtʃekaʊt fləʊ"
+  },
+  {
+    "name": "supply chain",
+    "trans": [
+      "供应链"
+    ],
+    "usphone": "səˈplaɪ tʃeɪn",
+    "ukphone": "səˈplaɪ tʃeɪn"
+  },
+  {
+    "name": "chargeback",
+    "trans": [
+      "拒付",
+      "信用卡退单"
+    ],
+    "usphone": "ˈtʃɑːrdʒbæk",
+    "ukphone": "ˈtʃɑːdʒbæk"
+  },
+  {
+    "name": "marketplace",
+    "trans": [
+      "电商平台",
+      "交易市场"
+    ],
+    "usphone": "ˈmɑːrkɪtpleɪs",
+    "ukphone": "ˈmɑːkɪtpleɪs"
+  },
+  {
+    "name": "storefront",
+    "trans": [
+      "店铺前台",
+      "网店页面"
+    ],
+    "usphone": "ˈstɔːrfrʌnt",
+    "ukphone": "ˈstɔːfrʌnt"
+  },
+  {
+    "name": "listing",
+    "trans": [
+      "商品详情页",
+      "上架信息"
+    ],
+    "usphone": "ˈlɪstɪŋ",
+    "ukphone": "ˈlɪstɪŋ"
+  },
+  {
+    "name": "inventory turnover",
+    "trans": [
+      "库存周转率"
+    ],
+    "usphone": "ˈɪnvəntɔːri ˈtɜːrnˌoʊvər",
+    "ukphone": "ˈɪnvəntri ˈtɜːnˌəʊvə"
+  },
+  {
+    "name": "stockout",
+    "trans": [
+      "缺货",
+      "断货"
+    ],
+    "usphone": "ˈstɑːkaʊt",
+    "ukphone": "ˈstɒkaʊt"
+  },
+  {
+    "name": "backorder",
+    "trans": [
+      "缺货预订",
+      "延期交货订单"
+    ],
+    "usphone": "ˈbækˌɔːrdər",
+    "ukphone": "ˈbækˌɔːdə"
+  },
+  {
+    "name": "replenishment",
+    "trans": [
+      "补货"
+    ],
+    "usphone": "rɪˈplɛnɪʃmənt",
+    "ukphone": "rɪˈplenɪʃmənt"
+  },
+  {
+    "name": "warehouse",
+    "trans": [
+      "仓库"
+    ],
+    "usphone": "ˈwɛrhaʊs",
+    "ukphone": "ˈweəhaʊs"
+  },
+  {
+    "name": "overseas warehouse",
+    "trans": [
+      "海外仓"
+    ],
+    "usphone": "ˌoʊvərˈsiːz ˈwɛrhaʊs",
+    "ukphone": "ˌəʊvəˈsiːz ˈweəhaʊs"
+  },
+  {
+    "name": "last-mile delivery",
+    "trans": [
+      "末端配送",
+      "最后一公里配送"
+    ],
+    "usphone": "ˌlæst ˈmaɪl dɪˈlɪvəri",
+    "ukphone": "ˌlɑːst ˈmaɪl dɪˈlɪvəri"
+  },
+  {
+    "name": "freight forwarder",
+    "trans": [
+      "货运代理"
+    ],
+    "usphone": "ˈfreɪt ˌfɔːrwərdər",
+    "ukphone": "ˈfreɪt ˌfɔːwədə"
+  },
+  {
+    "name": "customs clearance",
+    "trans": [
+      "清关"
+    ],
+    "usphone": "ˈkʌstəmz ˈklɪrəns",
+    "ukphone": "ˈkʌstəmz ˈklɪərəns"
+  },
+  {
+    "name": "import duty",
+    "trans": [
+      "进口关税"
+    ],
+    "usphone": "ˈɪmpɔːrt ˈduːti",
+    "ukphone": "ˈɪmpɔːt ˈdjuːti"
+  },
+  {
+    "name": "tariff",
+    "trans": [
+      "关税",
+      "税则"
+    ],
+    "usphone": "ˈtærɪf",
+    "ukphone": "ˈtærɪf"
+  },
+  {
+    "name": "HS code",
+    "trans": [
+      "海关编码"
+    ],
+    "usphone": "ˌeɪtʃ ˈɛs koʊd",
+    "ukphone": "ˌeɪtʃ ˈes kəʊd"
+  },
+  {
+    "name": "VAT",
+    "trans": [
+      "增值税"
+    ],
+    "usphone": "ˌviː eɪ ˈtiː",
+    "ukphone": "ˌviː eɪ ˈtiː"
+  },
+  {
+    "name": "landed cost",
+    "trans": [
+      "到岸总成本"
+    ],
+    "usphone": "ˈlændɪd kɔːst",
+    "ukphone": "ˈlændɪd kɒst"
+  },
+  {
+    "name": "payment gateway",
+    "trans": [
+      "支付网关"
+    ],
+    "usphone": "ˈpeɪmənt ˈɡeɪtweɪ",
+    "ukphone": "ˈpeɪmənt ˈɡeɪtweɪ"
+  },
+  {
+    "name": "exchange rate",
+    "trans": [
+      "汇率"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ reɪt",
+    "ukphone": "ɪksˈtʃeɪndʒ reɪt"
+  },
+  {
+    "name": "refund",
+    "trans": [
+      "退款"
+    ],
+    "usphone": "ˈriːfʌnd",
+    "ukphone": "ˈriːfʌnd"
+  },
+  {
+    "name": "return rate",
+    "trans": [
+      "退货率"
+    ],
+    "usphone": "rɪˈtɜːrn reɪt",
+    "ukphone": "rɪˈtɜːn reɪt"
+  },
+  {
+    "name": "reverse logistics",
+    "trans": [
+      "逆向物流"
+    ],
+    "usphone": "rɪˈvɜːrs ləˈdʒɪstɪks",
+    "ukphone": "rɪˈvɜːs ləˈdʒɪstɪks"
+  },
+  {
+    "name": "tracking number",
+    "trans": [
+      "物流单号",
+      "追踪号码"
+    ],
+    "usphone": "ˈtrækɪŋ ˈnʌmbər",
+    "ukphone": "ˈtrækɪŋ ˈnʌmbə"
+  },
+  {
+    "name": "free shipping",
+    "trans": [
+      "包邮",
+      "免运费"
+    ],
+    "usphone": "ˌfriː ˈʃɪpɪŋ",
+    "ukphone": "ˌfriː ˈʃɪpɪŋ"
+  },
+  {
+    "name": "upselling",
+    "trans": [
+      "追加销售",
+      "向上销售"
+    ],
+    "usphone": "ˈʌpˌsɛlɪŋ",
+    "ukphone": "ˈʌpˌselɪŋ"
+  },
+  {
+    "name": "cross-selling",
+    "trans": [
+      "交叉销售"
+    ],
+    "usphone": "ˈkrɔːs ˌsɛlɪŋ",
+    "ukphone": "ˈkrɒs ˌselɪŋ"
+  },
+  {
+    "name": "product bundling",
+    "trans": [
+      "商品捆绑销售"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈbʌndlɪŋ",
+    "ukphone": "ˈprɒdʌkt ˈbʌndlɪŋ"
+  },
+  {
+    "name": "flash sale",
+    "trans": [
+      "限时抢购",
+      "秒杀"
+    ],
+    "usphone": "ˈflæʃ seɪl",
+    "ukphone": "ˈflæʃ seɪl"
+  },
+  {
+    "name": "coupon code",
+    "trans": [
+      "优惠码"
+    ],
+    "usphone": "ˈkuːpɑːn koʊd",
+    "ukphone": "ˈkuːpɒn kəʊd"
+  },
+  {
+    "name": "repeat purchase",
+    "trans": [
+      "复购"
+    ],
+    "usphone": "rɪˈpiːt ˈpɜːrtʃəs",
+    "ukphone": "rɪˈpiːt ˈpɜːtʃəs"
+  },
+  {
+    "name": "statistical power",
+    "trans": [
+      "统计功效",
+      "检验效能"
+    ],
+    "usphone": "stəˈtɪstɪkəl ˈpaʊər",
+    "ukphone": "stəˈtɪstɪkəl ˈpaʊə"
+  },
+  {
+    "name": "customer interview",
+    "trans": [
+      "客户访谈"
+    ],
+    "usphone": "ˈkʌstəmər ˈɪntərvjuː",
+    "ukphone": "ˈkʌstəmər ˈɪntəvjuː"
+  },
+  {
+    "name": "NPS",
+    "trans": [
+      "净推荐值"
+    ],
+    "usphone": "ˌɛn piː ˈɛs",
+    "ukphone": "ˌɛn piː ˈɛs"
+  },
+  {
+    "name": "beta tester",
+    "trans": [
+      "内测用户",
+      "公测用户"
+    ],
+    "usphone": "ˈbeɪtə ˌtɛstər",
+    "ukphone": "ˈbiːtə ˌtɛstə"
+  },
+  {
+    "name": "community-led",
+    "trans": [
+      "社区驱动的"
+    ],
+    "usphone": "kəˈmjuːnəti lɛd",
+    "ukphone": "kəˈmjuːnəti lɛd"
+  },
+  {
+    "name": "control group",
+    "trans": [
+      "对照组"
+    ],
+    "usphone": "kənˈtroʊl ɡruːp",
+    "ukphone": "kənˈtrəʊl ɡruːp"
+  },
+  {
+    "name": "treatment group",
+    "trans": [
+      "实验组"
+    ],
+    "usphone": "ˈtriːtmənt ɡruːp",
+    "ukphone": "ˈtriːtmənt ɡruːp"
+  },
+  {
+    "name": "sample size",
+    "trans": [
+      "样本量"
+    ],
+    "usphone": "ˈsæmpəl saɪz",
+    "ukphone": "ˈsɑːmpəl saɪz"
+  },
+  {
+    "name": "statistical significance",
+    "trans": [
+      "统计显著性"
+    ],
+    "usphone": "stəˈtɪstɪkəl sɪɡˈnɪfɪkəns",
+    "ukphone": "stəˈtɪstɪkəl sɪɡˈnɪfɪkəns"
+  },
+  {
+    "name": "confidence interval",
+    "trans": [
+      "置信区间"
+    ],
+    "usphone": "ˈkɑːnfɪdəns ˈɪntərvəl",
+    "ukphone": "ˈkɒnfɪdəns ˈɪntəvəl"
+  },
+  {
+    "name": "p-value",
+    "trans": [
+      "P 值"
+    ],
+    "usphone": "ˈpiː ˌvæljuː",
+    "ukphone": "ˈpiː ˌvæljuː"
+  },
+  {
+    "name": "randomization",
+    "trans": [
+      "随机化",
+      "随机分组"
+    ],
+    "usphone": "ˌrændəməˈzeɪʃən",
+    "ukphone": "ˌrændəmaɪˈzeɪʃən"
+  },
+  {
+    "name": "minimum detectable effect",
+    "trans": [
+      "最小可检测效应"
+    ],
+    "usphone": "ˈmɪnɪməm dɪˈtɛktəbəl ɪˈfɛkt",
+    "ukphone": "ˈmɪnɪməm dɪˈtɛktəbəl ɪˈfɛkt"
+  },
+  {
+    "name": "false positive",
+    "trans": [
+      "假阳性",
+      "误报"
+    ],
+    "usphone": "ˌfɔːls ˈpɑːzətɪv",
+    "ukphone": "ˌfɔːls ˈpɒzətɪv"
+  },
+  {
+    "name": "holdout group",
+    "trans": [
+      "保留组",
+      "长期对照组"
+    ],
+    "usphone": "ˈhoʊldaʊt ɡruːp",
+    "ukphone": "ˈhəʊldaʊt ɡruːp"
+  },
+  {
+    "name": "multivariate testing",
+    "trans": [
+      "多变量测试"
+    ],
+    "usphone": "ˌmʌltiˈvɛriət ˈtɛstɪŋ",
+    "ukphone": "ˌmʌltiˈveəriət ˈtɛstɪŋ"
+  },
+  {
+    "name": "qualitative research",
+    "trans": [
+      "定性研究"
+    ],
+    "usphone": "ˈkwɑːləteɪtɪv ˈriːsɜːrtʃ",
+    "ukphone": "ˈkwɒlɪtətɪv rɪˈsɜːtʃ"
+  },
+  {
+    "name": "quantitative data",
+    "trans": [
+      "定量数据"
+    ],
+    "usphone": "ˈkwɑːntəteɪtɪv ˈdeɪtə",
+    "ukphone": "ˈkwɒntɪtətɪv ˈdeɪtə"
+  },
+  {
+    "name": "focus group",
+    "trans": [
+      "焦点小组"
+    ],
+    "usphone": "ˈfoʊkəs ɡruːp",
+    "ukphone": "ˈfəʊkəs ɡruːp"
+  },
+  {
+    "name": "survey",
+    "trans": [
+      "问卷调查"
+    ],
+    "usphone": "ˈsɜːrveɪ",
+    "ukphone": "ˈsɜːveɪ"
+  },
+  {
+    "name": "journey map",
+    "trans": [
+      "用户旅程图"
+    ],
+    "usphone": "ˈdʒɜːrni mæp",
+    "ukphone": "ˈdʒɜːni mæp"
+  },
+  {
+    "name": "heatmap",
+    "trans": [
+      "热力图"
+    ],
+    "usphone": "ˈhiːtmæp",
+    "ukphone": "ˈhiːtmæp"
+  },
+  {
+    "name": "session replay",
+    "trans": [
+      "会话回放"
+    ],
+    "usphone": "ˈsɛʃən ˈriːpleɪ",
+    "ukphone": "ˈsɛʃən ˈriːpleɪ"
+  },
+  {
+    "name": "brand advocate",
+    "trans": [
+      "品牌拥护者"
+    ],
+    "usphone": "ˈbrænd ˌædvəkət",
+    "ukphone": "ˈbrænd ˌædvəkət"
+  },
+  {
+    "name": "ambassador program",
+    "trans": [
+      "品牌大使计划"
+    ],
+    "usphone": "æmˈbæsədər ˈproʊɡræm",
+    "ukphone": "æmˈbæsədə ˈprəʊɡræm"
+  },
+  {
+    "name": "community engagement",
+    "trans": [
+      "社区参与度",
+      "社区互动"
+    ],
+    "usphone": "kəˈmjuːnəti ɪnˈɡeɪdʒmənt",
+    "ukphone": "kəˈmjuːnəti ɪnˈɡeɪdʒmənt"
+  }
+]
