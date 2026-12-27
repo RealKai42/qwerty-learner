@@ -75,7 +75,7 @@ test('the introduction of the mirror stays on the mirror', async ({ page }) => {
   await expect(page.getByRole('banner').getByRole('link', { name: '开始练习' })).toHaveAttribute('href', '../?start')
   await page.getByRole('group', { name: '选择金额' }).getByRole('link', { name: /50/ }).click()
   await expect(page.getByRole('dialog').getByRole('radio', { name: '50 元' })).toBeChecked()
-  await expect(page).toHaveURL(new RegExp(`${ROOT}\\?support=50$`))
+  await expect(page).toHaveURL(new RegExp(`${ROOT}\\?support=50&from=about$`))
   await page.keyboard.press('Escape')
   await expect(page).toHaveURL(new RegExp(`${ROOT}about/$`))
   await page.keyboard.press('Escape')

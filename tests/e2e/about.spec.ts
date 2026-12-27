@@ -94,6 +94,19 @@ test('the demo types on its own, and follows the keys of the visitor', async ({ 
   await expect.poll(() => readTyped(page)).toBe(word.slice(0, 3))
 })
 
+test('a click on the demo counts, also when the demo types in the middle of it', async ({ page }) => {
+  await page.goto('/about/')
+  await expect.poll(() => readTyped(page)).not.toBe('')
+  // The first word is govern. The demo presses every key of it while the button of the mouse is down.
+  await demo(page).locator('button', { hasText: /^v$/ }).hover()
+  const typed = await readTyped(page)
+  await page.mouse.down()
+  await expect.poll(() => readTyped(page)).not.toBe(typed)
+  await page.waitForTimeout(1500)
+  await page.mouse.up()
+  await expect(page.getByText('轮到你了')).toBeVisible()
+})
+
 test('nothing moves for people who ask for less motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/about/')
@@ -137,13 +150,24 @@ test('a dictionary closes in a tab of its own too, where nothing is behind it', 
   await expect(tab.getByRole('searchbox')).toHaveValue('红宝书')
 })
 
-test('the invitation in a tab of its own leads to the introduction', async ({ page }) => {
-  await page.goto('/about/')
-  const tab = await openInNewTab(amounts(page).nth(1))
-  await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
-  await tab.keyboard.press('Escape')
-  await expect(heading(tab)).toBeVisible()
-})
+for (const rel of ['opener', 'noreferrer']) {
+  // An iPhone does not say where the new tab comes from.
+  test(`the invitation in a tab of its own leads to the introduction, again and again: ${rel}`, async ({ page }) => {
+    await page.goto('/about/')
+    await amounts(page)
+      .nth(1)
+      .evaluate((link: HTMLAnchorElement, rel) => (link.rel = rel), rel)
+    const tab = await openInNewTab(amounts(page).nth(1))
+    await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+    await tab.keyboard.press('Escape')
+    await expect(heading(tab)).toBeVisible()
+    await amounts(tab).nth(0).click()
+    await expect(tab.getByRole('dialog').getByRole('radio', { name: '6 元', exact: true })).toBeChecked()
+    await tab.keyboard.press('Escape')
+    await expect(heading(tab)).toBeVisible()
+    await expect(amounts(tab).nth(0)).toBeInViewport()
+  })
+}
 
 test('the introduction does not promise more dictionaries than there are', async ({ page }) => {
   await page.goto('/about/')
@@ -426,11 +450,17 @@ test.describe('on a phone', () => {
 
   test('the invitation in a tab of its own leads to the introduction', async ({ page }) => {
     await page.goto('/about/')
+    await amounts(page)
+      .nth(1)
+      .evaluate((link: HTMLAnchorElement) => (link.rel = 'noreferrer'))
     const tab = await openInNewTab(amounts(page).nth(1))
-    await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
-    await tab.waitForTimeout(800)
-    await tab.getByRole('dialog').getByRole('button', { name: '关闭' }).first().tap()
-    await expect(heading(tab)).toBeVisible()
+    for (let i = 0; i < 2; i++) {
+      await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+      await tab.waitForTimeout(800)
+      await tab.getByRole('dialog').getByRole('button', { name: '关闭' }).first().tap()
+      await expect(heading(tab)).toBeVisible()
+      if (i === 0) await amounts(tab).nth(1).tap()
+    }
   })
 
   test('the menu of the practice opens the introduction, and Back leads to the practice', async ({ page }) => {

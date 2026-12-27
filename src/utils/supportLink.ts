@@ -5,3 +5,6 @@ export const isSupportLink = () => readSupport() !== null
 
 /** The amount as the address spells it. */
 export const getAskedAmount = readSupport
+
+/** Whether an amount of the introduction led here. The address says it, because an iPhone opens a new tab without a referrer. */
+export const isFromIntroduction = () => new URLSearchParams(window.location.search).get('from') === 'about'
