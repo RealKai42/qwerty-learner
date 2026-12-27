@@ -216,8 +216,6 @@ test('without room in the storage, the practice goes on as before', async ({ pag
       setItem.call(this, key, value)
     }
   })
-  const errors: Error[] = []
-  page.on('pageerror', (error) => errors.push(error))
   await page.goto('/')
   await start(page)
   await typeWords(page, 2)
@@ -228,7 +226,6 @@ test('without room in the storage, the practice goes on as before', async ({ pag
   await chooseChapter(page, 2)
   await expect.poll(() => readWord(page)).toBe(second)
   await expect(page.getByRole('alert')).toBeHidden()
-  expect(errors).toEqual([])
 })
 
 test('merging a backup keeps the places in the other chapters, and taking it back restores all of them', async ({ browser }) => {

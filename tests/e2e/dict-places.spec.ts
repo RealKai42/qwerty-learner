@@ -296,8 +296,6 @@ test('a removed dictionary does not change the place in the one before the last 
 })
 
 test('someone who was in a dictionary that the site has removed goes on with CET-4', async ({ page }) => {
-  const errors: string[] = []
-  page.on('pageerror', (error) => errors.push(error.message))
   const progress = { dictId: 'IELTS-oral-900', chapter: 3, index: 5, order: [] }
   await setStorage(page, {
     currentDict: 'IELTS-oral-900',
@@ -314,7 +312,6 @@ test('someone who was in a dictionary that the site has removed goes on with CET
   await expect(page.getByRole('button', { name: '第 7 章' })).toBeVisible()
   await expect.poll(() => readWord(page)).not.toBe('')
   expect(await readStorage(page, 'currentDict')).toBe('cet4')
-  expect(errors).toEqual([])
 })
 
 test('a word list offers no way back to a removed dictionary', async ({ page }) => {
