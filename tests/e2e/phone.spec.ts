@@ -707,8 +707,10 @@ async function useStoppableSound(page: Page, startTime = 0) {
     AudioContext.prototype.resume = function () {
       if (stopped.has(this)) return new Promise(() => undefined)
       if (!asked.has(this)) asked.set(this, performance.now())
+      // A computer without speakers can leave the real answer open.
+      resume.call(this).catch(() => undefined)
       const rest = startTime - (performance.now() - (asked.get(this) ?? 0))
-      return rest > 0 ? new Promise((resolve) => setTimeout(() => resolve(resume.call(this)), rest)) : resume.call(this)
+      return new Promise((resolve) => setTimeout(resolve, Math.max(0, rest)))
     }
     const { start } = AudioBufferSourceNode.prototype
     AudioBufferSourceNode.prototype.start = function (...times) {

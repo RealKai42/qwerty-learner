@@ -478,8 +478,10 @@ test('the saved picture has the code of its amount in it, square for square', as
     })
     await expect(picture).toHaveAttribute('src', /^data:image\/png/)
     const { original, difference } = await picture.evaluate(async (image: HTMLImageElement, file) => {
-      const read = (source: HTMLImageElement) => {
-        const canvas = Object.assign(document.createElement('canvas'), { width: source.naturalWidth, height: source.naturalHeight })
+      // WebKit can draw nothing for an image on the page that it has not shown yet. A bitmap is always complete.
+      const read = async (url: string) => {
+        const source = await createImageBitmap(await (await fetch(url)).blob())
+        const canvas = Object.assign(document.createElement('canvas'), { width: source.width, height: source.height })
         const context = canvas.getContext('2d') as CanvasRenderingContext2D
         context.fillStyle = '#fff'
         context.fillRect(0, 0, canvas.width, canvas.height)
@@ -487,11 +489,8 @@ test('the saved picture has the code of its amount in it, square for square', as
         return context.getImageData(0, 0, canvas.width, canvas.height)
       }
       const urls = performance.getEntriesByType('resource').map(({ name }) => name)
-      const code = new Image()
-      code.src = urls.filter((url) => new RegExp(`/${file}[-.]`).test(url)).at(-1) ?? ''
-      await code.decode()
-      await image.decode()
-      const [from, to] = [read(code), read(image)]
+      const original = urls.filter((url) => new RegExp(`/${file}[-.]`).test(url)).at(-1) ?? ''
+      const [from, to] = [await read(original), await read(image.src)]
       const edge = 100
       const scale = (to.width - edge * 2) / from.width
       let difference = 0
@@ -501,7 +500,7 @@ test('the saved picture has the code of its amount in it, square for square', as
           const middle = ((edge + y * scale + Math.floor(scale / 2)) * to.width + edge + x * scale + Math.floor(scale / 2)) * 4
           difference = Math.max(difference, Math.abs(from.data[at] - to.data[middle]))
         }
-      return { original: code.src, difference }
+      return { original, difference }
     }, file)
     expect(original).toContain(file)
     // A photo is not decoded to quite the same colors twice.

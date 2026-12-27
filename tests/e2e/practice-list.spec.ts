@@ -280,6 +280,44 @@ test('the keys scroll a list that opened before its words were there', async ({ 
   await expect.poll(readTop).toBeLessThan(top - 100)
 })
 
+test('a key scrolls the list while the earlier mistakes are still being read', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+  let load = (): void => undefined
+  const isLoaded = new Promise<void>((resolve) => (load = resolve))
+  await page.route('**/dicts/CET6_T.json', async (route) => {
+    await isLoaded
+    await route.continue()
+  })
+  await page.reload()
+  await page.getByRole('button', { name: '单词列表' }).click()
+  await expect(list(page).getByText('单词还在加载')).toBeVisible()
+  // Writes keep the records busy, and the list gets them right after the key.
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        let isPressed = false
+        window.addEventListener('keydown', () => (isPressed = true), { capture: true, once: true })
+        const open = indexedDB.open('RecordDB')
+        open.onsuccess = () => {
+          const records = open.result.transaction('wordRecords', 'readwrite').objectStore('wordRecords')
+          const wait = () => {
+            if (isPressed) return open.result.close()
+            records.count().onsuccess = wait
+          }
+          wait()
+          resolve()
+        }
+      }),
+  )
+  load()
+  await expect(row(page, 1)).toBeVisible()
+  await expect(row(page, 1)).toBeFocused()
+  const readTop = () => row(page, 1).evaluate((element) => element.getBoundingClientRect().top)
+  const top = await readTop()
+  await page.keyboard.press('PageDown')
+  await expect.poll(readTop).toBeLessThan(top - 100)
+})
+
 test('says that the words could not be loaded', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
   await page.route('**/dicts/CET6_T.json', (route) => route.abort())

@@ -134,9 +134,11 @@ print('打完了', js("!!document.querySelector('[aria-label=练习结果]')"), 
 notes()
 picture('结算')
 
-for round in ('等图画好再点', '马上点', '再点一次') if js(BUTTON('分享') + ' ? true : false') else []:
+SHARE = "[...document.querySelectorAll('button')].find(b => /分享/.test(b.ariaLabel || b.title || ''))"
+print('分享按钮', middle(SHARE), flush=True)
+for round in ('等图画好再点', '马上点', '再点一次'):
     print('=== 分享', round, flush=True)
-    if round != '再点一次': press('分享')
+    if round != '再点一次': (tap(*middle(SHARE)[:2]))
     time.sleep(5 if round == '等图画好再点' else 0)
     print('canShare', js("[typeof navigator.canShare, navigator.canShare && navigator.canShare({files: [new File(['x'], 'a.png', {type: 'image/png'})]})]"), flush=True)
     press('保存或分享') or press('保存图片')
@@ -153,24 +155,4 @@ for round in ('等图画好再点', '马上点', '再点一次') if js(BUTTON('�
         press('关闭对话框')
         time.sleep(1)
 
-print('=== 声音', flush=True)
-open_practice(['cancel', 'remote', 'govern'])
-STATE = "Promise.all(contexts.map(async c => { const from = c.currentTime; await new Promise(d => setTimeout(d, 400)); return [c.state, from, c.currentTime] }))"
-key('c'); time.sleep(.5); key('a'); time.sleep(.5); key('n')
-time.sleep(1)
-notes(); print('先前', js(STATE), flush=True)
-for away in (5, 40):
-    driver.execute_script('mobile: pressButton', dict(name='home'))
-    time.sleep(1)
-    try: driver.activate_app('com.apple.Preferences')
-    except Exception as error: print('没有打开设置', str(error)[:100], flush=True)
-    time.sleep(away)
-    driver.activate_app('com.apple.mobilesafari')
-    time.sleep(2)
-    print('切走', away, '秒，回来', js(STATE), flush=True)
-    word = js("document.querySelector('[data-testid=phone-word]').textContent")
-    for letter in ('c', 'e', 'l') if away == 5 else ('r', 'e', 'm'):
-        key(letter); time.sleep(.6)
-    notes(); print('按过以后', js(STATE), '词', word, flush=True)
-    picture(f'回来-{away}')
 driver.quit()
