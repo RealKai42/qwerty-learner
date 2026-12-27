@@ -1,5 +1,6 @@
 import type { PosterKind } from '../share/posters'
 import ShareButton from './ShareButton'
+import NumberTicker from '@/components/magicui/number-ticker'
 import type { ReactNode } from 'react'
 
 type HeadingProps = {
@@ -50,6 +51,19 @@ export function Figure({ title, note, actions, share, children }: HeadingProps &
 
 export type Total = { name: string; value: string; unit?: string }
 
+/** What is only a number counts up. */
+function Count({ value }: { value: string }) {
+  if (!/^[\d,]+(\.\d+)?%?$/.test(value)) return <>{value}</>
+  const end = value.endsWith('%') ? '%' : ''
+  const minimumFractionDigits = value.match(/\.(\d+)/)?.[1].length ?? 0
+  return (
+    <NumberTicker
+      value={Number(value.replace(/[,%]/g, ''))}
+      format={(value) => `${value.toLocaleString('en', { minimumFractionDigits })}${end}`}
+    />
+  )
+}
+
 /** A few large numbers. */
 export function Totals({ totals }: { totals: Total[] }) {
   return (
@@ -58,7 +72,7 @@ export function Totals({ totals }: { totals: Total[] }) {
         <div key={name} className="flex flex-col-reverse">
           <dt className="text-sm text-muted-foreground">{name}</dt>
           <dd className="flex items-baseline text-[28px] leading-9 font-semibold text-foreground tabular-nums">
-            {value}
+            <Count value={value} />
             {unit && <span className="ml-1 text-[15px] leading-none font-medium">{unit}</span>}
           </dd>
         </div>

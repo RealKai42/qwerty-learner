@@ -1,0 +1,66 @@
+/* A few effects after Magic UI, without its library for motion. */
+
+/* The edge of a card is lit where the pointer is. */
+@property --spotlight {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 0%;
+}
+@media (hover: hover) {
+  @supports (color: color-mix(in srgb, red, blue)) {
+    .spotlight {
+      border-color: transparent;
+      background:
+        radial-gradient(
+            15rem circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+            color-mix(in srgb, var(--primary) calc(var(--spotlight) * 0.12), var(--background)),
+            var(--background)
+          )
+          padding-box,
+        radial-gradient(
+            11rem circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+            color-mix(in srgb, var(--primary) var(--spotlight), var(--border)),
+            var(--border)
+          )
+          border-box;
+      transition: --spotlight 250ms ease-out;
+    }
+    .spotlight:hover {
+      --spotlight: 75%;
+    }
+  }
+}
+
+/* Light passes over a text, twice, and then leaves it alone. */
+.shiny-text {
+  color: transparent;
+  background: linear-gradient(
+      100deg,
+      var(--secondary-foreground) 42%,
+      var(--brand) 47%,
+      var(--shine) 50%,
+      var(--brand) 53%,
+      var(--secondary-foreground) 58%
+    )
+    100% 0 / 300% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shiny-text 1.8s ease-in-out 0.8s 2 both;
+}
+@keyframes shiny-text {
+  to {
+    background-position: 0 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shiny-text {
+    animation: none;
+  }
+}
+
+/* The new theme spreads in a circle. See `revealTheme`. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}

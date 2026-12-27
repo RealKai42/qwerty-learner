@@ -141,7 +141,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
               <div className="absolute flex h-full w-full justify-center">
                 <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-xs dark:bg-gray-900/60">
                   <p className="w-full text-center text-lg text-secondary-foreground select-none">
-                    {t(hasStarted ? 'practice.continue' : 'practice.start')}
+                    <span className="shiny-text">{t(hasStarted ? 'practice.continue' : 'practice.start')}</span>
                   </p>
                 </div>
               </div>

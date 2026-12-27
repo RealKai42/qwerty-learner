@@ -1,6 +1,7 @@
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import HandPositionIllustration from './HandPositionIllustration'
 import Tooltip from '@/components/Tooltip'
+import { revealTheme } from '@/components/magicui/theme-reveal'
 import { Menu, MenuCheckboxItem, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from '@/components/ui/menu'
 import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
@@ -67,7 +68,12 @@ export default function MoreMenu() {
             checked={hintSoundsConfig.isOpen}
             onChange={(isOpen) => setHintSoundsConfig((old) => ({ ...old, isOpen }))}
           />
-          <ToggleItem label={t('header.darkMode')} icon={IconMoon} checked={isOpenDarkMode} onChange={setIsOpenDarkMode} />
+          <ToggleItem
+            label={t('header.darkMode')}
+            icon={IconMoon}
+            checked={isOpenDarkMode}
+            onChange={(isOpen) => revealTheme(() => setIsOpenDarkMode(isOpen))}
+          />
           <MenuSeparator />
           <MenuItem onSelect={() => navigate('/known-words', { state: nextPageState })}>
             <IconKnown className="h-4 w-4 text-muted-foreground" />

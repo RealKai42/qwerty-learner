@@ -162,12 +162,13 @@ const ResultScreen = () => {
           <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem-var(--line-below,0rem)),23rem)]">
             <dl className="flex shrink-0 flex-col justify-between gap-3">
               <RemarkRing
-                value={practicedCount === 0 ? '–' : `${state.timerData.accuracy}%`}
+                value={practicedCount === 0 ? '–' : state.timerData.accuracy}
+                format={(value) => `${Math.round(value)}%`}
                 name={t('result.accuracy')}
                 percentage={practicedCount === 0 ? 0 : state.timerData.accuracy}
               />
-              <RemarkRing value={formatDuration(state.timerData.time)} name={t('result.time')} />
-              <RemarkRing value={`${state.timerData.wpm}`} name="WPM" />
+              <RemarkRing value={state.timerData.time} format={(value) => formatDuration(Math.round(value))} name={t('result.time')} />
+              <RemarkRing value={state.timerData.wpm} name="WPM" />
             </dl>
 
             <div className="ml-4 flex h-(--panel-height) min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">

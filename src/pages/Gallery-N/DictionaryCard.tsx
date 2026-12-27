@@ -1,4 +1,5 @@
 import type { DictPractice } from './hooks/useDictPractices'
+import { followPointer } from '@/components/magicui/spotlight'
 import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { useTranslation } from 'react-i18next'
@@ -27,8 +28,9 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       type="button"
       aria-current={isCurrent}
       onClick={() => onOpen(dictionary.id)}
+      onPointerMove={followPointer}
       // A search can find hundreds. The ones out of view are not laid out until they are scrolled to.
-      className={`flex h-23 flex-col rounded-lg border px-4 py-3 text-left [content-visibility:auto] hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:bg-accent phone:h-auto ${
+      className={`spotlight flex h-23 flex-col rounded-lg border px-4 py-3 text-left [content-visibility:auto] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:bg-accent phone:h-auto ${
         isMarked ? 'ring-2 ring-indigo-400' : ''
       }`}
     >

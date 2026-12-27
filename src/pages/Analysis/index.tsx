@@ -14,6 +14,7 @@ import type { PosterKind } from './share/posters'
 import { ShareContext } from './share/shareContext'
 import { hasKeyboardStats } from './stats/summarize'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import { revealTheme } from '@/components/magicui/theme-reveal'
 import { toPill } from '@/components/phone/styles'
 import { Button } from '@/components/ui/button'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
@@ -41,7 +42,7 @@ export default function Analysis() {
 
   const onBack = useBackToPractice()
   const scrollRef = useScrollMemory<HTMLDivElement>('analysis')
-  useHotkeys('ctrl+d', () => setIsOpenDarkMode((old) => !old), { enableOnFormTags: true, preventDefault: true })
+  useHotkeys('ctrl+d', () => revealTheme(() => setIsOpenDarkMode((old) => !old)), { enableOnFormTags: true, preventDefault: true })
   useLeaveOnEscape(onBack)
 
   const [sharing, setSharing] = useState<{ kind: PosterKind; dictId?: string }>()
