@@ -142,7 +142,7 @@ export default function PictureDialog<T extends string>({
               >
                 <Dialog.Title className="sr-only">{title}</Dialog.Title>
                 <button
-                  className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+                  className={`absolute right-3 top-3 phone:z-10 ${ICON_BUTTON}`}
                   type="button"
                   onClick={onClose}
                   aria-label={t('common.closeDialog')}
@@ -173,13 +173,13 @@ export default function PictureDialog<T extends string>({
                   )}
                 </div>
 
-                <div className="low:phone:min-w-0 low:phone:flex-1 low:phone:pt-6 tight:phone:pt-3">
+                <div className="low:phone:min-w-0 low:phone:flex-1 low:phone:pt-6 tight:phone:pt-0">
                   {/* As many as fit stand in the middle. More of them go from edge to edge, and scroll. */}
                   <div
                     ref={groupRef}
                     role="group"
                     aria-label={groupLabel}
-                    className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter low:phone:mx-0 low:phone:mt-0 low:phone:px-1 [&::-webkit-scrollbar]:hidden"
+                    className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter low:phone:mx-0 low:phone:mt-0 low:phone:px-1 tight:phone:mr-10 [&::-webkit-scrollbar]:hidden"
                   >
                     {assets &&
                       options.map(({ id, name, card }) => (
