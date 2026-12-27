@@ -90,7 +90,7 @@ def press(name, root='document'):
     return box
 
 def key(letter):
-    box = middle(f"[...document.querySelectorAll('[aria-label=键盘] button, [aria-label=键盘] [role=button]')].find(b => (b.ariaLabel || b.textContent).trim() === '{letter}')")
+    box = middle(f"[...document.querySelectorAll('section[aria-label] [role=button], [data-testid=phone-keyboard] [role=button], [role=button][aria-label]')].find(b => (b.ariaLabel || b.textContent).trim() === '{letter}')")
     if not box: return print('没有这个键', letter, flush=True)
     tap(box[0], box[1])
 
@@ -111,7 +111,7 @@ def open_practice(names, dark=False):
     post('/words', names)
     open_page('/')
     print('载入', wait_for('document.readyState === "complete"', 180), flush=True)
-    stored = js("""(localStorage.clear(), Object.entries({hasStartedOnPhone:'true',currentDict:'"cet6"',hasPeekedOnPhone:'true',currentChapter:'0',
+    stored = js("""(localStorage.clear(), Object.entries({hasStartedOnPhone:'true',currentDict:'"cet6"',hasPeekedOnPhone:'true',currentChapter:'0',interfaceLanguage:'zh',
       donation: JSON.stringify({supports:[{at:Date.now(),amount:12}],shown:{},dismissals:0,deferrals:0})}).forEach(([k,v]) => localStorage.setItem(k,v)), window.isOld = true, 1)""")
     print('存好', stored, flush=True)
     js("setTimeout(() => location.replace('/'), 50)")

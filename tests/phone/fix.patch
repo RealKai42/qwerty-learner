@@ -340,7 +340,7 @@ index 6c18475d..8c80959f 100644
              </Transition.Child>
            </div>
 diff --git a/src/components/ShareCard/usePicture.ts b/src/components/ShareCard/usePicture.ts
-index af793645..45dd65e6 100644
+index af793645..df4668be 100644
 --- a/src/components/ShareCard/usePicture.ts
 +++ b/src/components/ShareCard/usePicture.ts
 @@ -2,6 +2,7 @@ import type { Card } from './layout'
@@ -368,7 +368,7 @@ index af793645..45dd65e6 100644
          const url = isPhone ? await toDataUrl(blob) : URL.createObjectURL(blob)
          if (isCurrent) setShown({ url, blob, card })
        },
-@@ -91,22 +95,21 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting
+@@ -91,36 +95,43 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting
  
    const save = useCallback(async () => {
      if (!shown) return
@@ -377,11 +377,10 @@ index af793645..45dd65e6 100644
      saveAs(shown.blob, getFileName())
      recordShareAction('download', trackedStyle)
 -  }, [shown, getFileName, trackedStyle])
-+  }, [shown, getFileName, trackedStyle, isPhone])
- 
-   const share = useCallback(async () => {
-     if (!shown) return
-     const file = new File([shown.blob], getFileName(), { type: 'image/png' })
+-
+-  const share = useCallback(async () => {
+-    if (!shown) return
+-    const file = new File([shown.blob], getFileName(), { type: 'image/png' })
 -    try {
 -      if (!canShareFile(file)) return await save()
 -      await navigator.share({ files: [file] })
@@ -390,16 +389,36 @@ index af793645..45dd65e6 100644
 -      // The user has closed the list of apps.
 -      if ((error as DOMException).name !== 'AbortError') await save()
 -    }
-+    setHelp(undefined)
-+    if (!canShareFile(file)) return save()
-+    const result = await sharePicture(file)
-+    if (result === 'shared') recordShareAction('share', trackedStyle)
-+    if (result === 'late') setHelp('again')
-+    if (result === 'failed') await save()
-   }, [shown, getFileName, trackedStyle, save])
+-  }, [shown, getFileName, trackedStyle, save])
+-
+-  const run = useCallback((action: Action) => ({ copy, save, share }[action]()), [copy, save, share])
++  }, [shown, getFileName, trackedStyle, isPhone])
++
++  const share = useCallback(
++    async (hasWaited: boolean) => {
++      if (!shown) return
++      const file = new File([shown.blob], getFileName(), { type: 'image/png' })
++      setHelp(undefined)
++      if (!canShareFile(file)) return save()
++      const result = await sharePicture(file)
++      if (result === 'shared') recordShareAction('share', trackedStyle)
++      // A tap that did not have to wait is as new as the next one would be.
++      if (result === 'late') setHelp(hasWaited ? 'again' : 'press')
++      if (result === 'failed') await save()
++    },
++    [shown, getFileName, trackedStyle, save],
++  )
++
++  const run = useCallback(
++    (action: Action, hasWaited = false) => ({ copy, save, share: () => share(hasWaited) }[action]()),
++    [copy, save, share],
++  )
  
-   const run = useCallback((action: Action) => ({ copy, save, share }[action]()), [copy, save, share])
-@@ -118,9 +121,10 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting
+   useEffect(() => {
+     if (!queued || !isReady) return
+     setQueued(undefined)
+-    run(queued)
++    run(queued, true)
    }, [queued, isReady, run])
    /** An early press waits, so that it never takes the picture before. The browsers want the copying in the click itself. */
    const press = (action: Action) => {
@@ -469,7 +488,7 @@ index 95e9f777..6ff8599d 100644
    return [
      isKeyOpen && isOpenClickSound ? playClickSound : noop,
 diff --git a/src/locales/en/translation.json b/src/locales/en/translation.json
-index d19cc7ca..7046b44c 100644
+index d19cc7ca..11b48f44 100644
 --- a/src/locales/en/translation.json
 +++ b/src/locales/en/translation.json
 @@ -1549,6 +1549,9 @@
@@ -478,12 +497,12 @@ index d19cc7ca..7046b44c 100644
      "saveOrShare": "Save or share",
 +    "drawingImage": "Drawing the picture…",
 +    "shareAgain": "The picture is ready. Press the button again.",
-+    "pressImageInstead": "The button cannot save it here. Press and hold the picture instead.",
++    "pressImageInstead": "It cannot be saved here. Press and hold the large picture.",
      "pressImage": "You can also press and hold the picture to save it.",
      "chapterSquares": "Tap a square to see its chapter.",
      "keyboard": "Keyboard",
 diff --git a/src/locales/zh/translation.json b/src/locales/zh/translation.json
-index 5e86d2ec..9bf14a26 100644
+index 5e86d2ec..aef7e189 100644
 --- a/src/locales/zh/translation.json
 +++ b/src/locales/zh/translation.json
 @@ -1549,6 +1549,9 @@
@@ -492,7 +511,7 @@ index 5e86d2ec..9bf14a26 100644
      "saveOrShare": "保存或分享",
 +    "drawingImage": "正在画图片…",
 +    "shareAgain": "图片画好了，请再点一次。",
-+    "pressImageInstead": "这里存不了图片。请长按上面的图片，存到相册。",
++    "pressImageInstead": "这里存不了。请长按大图，存到相册。",
      "pressImage": "也可以长按图片，存到相册。",
      "chapterSquares": "点小方块看这一章。",
      "keyboard": "键盘",
