@@ -8,6 +8,7 @@ import { useNextPageState } from '@/hooks/useBackToPractice'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
+import { openIntroduction } from '@/utils/introduction'
 import { useAtom, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import type React from 'react'
@@ -92,7 +93,7 @@ const Footer: React.FC = () => {
 
       <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
         <div className="flex items-center gap-0.5">
-          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={() => navigate('/about', { state: nextPageState })} />
+          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={openIntroduction} />
           <FooterIcon
             name="GitHub"
             icon={IconGithub}

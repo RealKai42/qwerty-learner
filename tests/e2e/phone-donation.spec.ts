@@ -565,19 +565,16 @@ test.describe('in WeChat', () => {
   })
 })
 
-test('the introduction gives the reasons, but not twice', async ({ page }) => {
+test('the introduction gives the reasons itself, and closing leads back to it', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
-  await page.goto('/about')
-  const reason = dialogOf(page).getByText(/服务器的钱也是我自己付/)
-  await page.getByRole('banner').getByRole('button', { name: '支持我们' }).click()
-  await expect(reason).toBeVisible()
+  await page.goto('/about/')
+  await page.getByRole('group', { name: '选择金额' }).getByRole('link', { name: /36/ }).click()
+  await expect(radio(page, '36')).toBeChecked()
+  await expect(dialogOf(page).getByText(/服务器的钱也是我自己付/)).toHaveCount(0)
+  await expect(alipay(page)).toBeInViewport({ ratio: 1 })
+
   await waitForGrace(page)
   await button(page, '关闭').first().click()
-  await expect(dialogOf(page)).toHaveCount(0)
-
-  await page.getByRole('group', { name: '选择金额' }).getByRole('button', { name: '36 元' }).click()
-  await expect(radio(page, '36')).toBeChecked()
-  await expect(reason).toHaveCount(0)
-  await expect(alipay(page)).toBeInViewport({ ratio: 1 })
+  await expect(page).toHaveURL(/\/about\/$/)
 })
