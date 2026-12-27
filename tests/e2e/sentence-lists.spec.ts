@@ -1,3 +1,4 @@
+import { PHONE_OPTIONS, openWords } from './phone-helpers'
 import type { Page } from './setup'
 import { expect, test } from './setup'
 import { readFileSync } from 'node:fs'
@@ -62,5 +63,45 @@ test.describe('a dictionary of whole sentences', () => {
     await expect(current(page)).toBeVisible()
     // Chapter 3 starts with the word 41, and the sentences come in tens.
     expect(await readSentence(page)).toBe(list[40].name)
+  })
+
+  test('does not show the sentence and its translation a second time', async ({ page }) => {
+    await chooseInGallery(page)
+    await expect(current(page)).toBeVisible()
+    await page.keyboard.type(list[0].name)
+    const note = page.getByTestId('note').first()
+    await expect(note).toBeVisible()
+    await expect(note).not.toContainText(list[0].trans[0])
+    await expect(note).not.toContainText(list[0].name)
+  })
+
+  test('typed word by word, its practice page leads to the sentences', async ({ page }) => {
+    await page.addInitScript((dict) => localStorage.setItem('currentDict', JSON.stringify(dict)), DICT)
+    await page.goto('/')
+    await page.getByRole('button', { name: /^整句词典/ }).click()
+    await expect(page).toHaveURL(/\/sentences$/)
+    await expect(current(page)).toBeVisible()
+  })
+
+  test('has no such note for a dictionary of words', async ({ page }) => {
+    await page.goto('/')
+    await expect(page.getByRole('button', { name: '开始', exact: true })).toBeVisible()
+    await expect(page.getByRole('button', { name: /^整句词典/ })).toHaveCount(0)
+  })
+})
+
+test.describe('a dictionary of whole sentences on a phone', () => {
+  test.use(PHONE_OPTIONS)
+
+  test('typed word by word, its practice page leads to the sentences', async ({ page }) => {
+    await openWords(page, ['abandon'])
+    await expect(page.getByTestId('phone-word')).toBeVisible()
+    await expect(page.getByRole('button', { name: /整句/ })).toHaveCount(0)
+
+    await page.evaluate((dict) => sessionStorage.setItem('dictForTest', JSON.stringify(dict)), DICT)
+    await page.reload()
+    await page.getByRole('button', { name: '去「句子」里练整句' }).click()
+    await expect(page).toHaveURL(/\/sentences$/)
+    await expect(current(page)).toBeVisible()
   })
 })

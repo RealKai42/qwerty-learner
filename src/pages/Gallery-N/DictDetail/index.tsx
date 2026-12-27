@@ -135,9 +135,8 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
       )}
     </div>
   )
-  const summary = [getOwnDescription(dict), t('gallery.words', { words: dict.length, chapters: dict.chapterCount })]
-    .filter(Boolean)
-    .join(' · ')
+  const size = t(dict.content ? 'gallery.sentenceTotal' : 'gallery.words', { words: dict.length, chapters: dict.chapterCount })
+  const summary = [getOwnDescription(dict), size, dict.content && t('gallery.typedAsSentences')].filter(Boolean).join(' · ')
   const mistakes = <MistakeList dictionary={dict} words={errorWordData} isLoading={isLoading} error={error} onDelete={onDelete} />
 
   if (isPhone)
@@ -146,7 +145,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
         <SheetBody footer={actions}>
           <p className="text-[15px] leading-6 text-muted-foreground">{summary}</p>
           <FirstWords dictionary={dict} />
-          <PracticedWords dictionary={dict} />
+          {!dict.content && <PracticedWords dictionary={dict} />}
           {neighbors && <div className="mt-2 -ml-2">{neighbors}</div>}
           {/* A single tab would look like a button that does nothing. */}
           {hasTabs && (
@@ -195,7 +194,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
       )}
       <p className="mt-0.5 text-[15px] text-muted-foreground">{summary}</p>
       <FirstWords dictionary={dict} />
-      <PracticedWords dictionary={dict} />
+      {!dict.content && <PracticedWords dictionary={dict} />}
       <div className="mt-4 mb-3.5 flex items-center justify-between gap-3">
         {hasTabs ? (
           <Segmented
@@ -257,11 +256,12 @@ function PhoneChapters({ dictionary, current, onOpen }: PhoneChaptersProps) {
 }
 
 /** Tells how hard the words are, and in which order they come. The practice loads the same file. */
-function FirstWords({ dictionary: { url } }: { dictionary: Dictionary }) {
+function FirstWords({ dictionary: { url, content } }: { dictionary: Dictionary }) {
   const { t } = useTranslation()
   const { data: words } = useSWR(url, wordListFetcher)
+  // One sentence is as much as the line holds.
   const text = words
-    ?.slice(0, 8)
+    ?.slice(0, content ? 1 : 8)
     .map(({ name, notation }) => notation || name)
     .join(t('gallery.wordSeparator'))
 
@@ -269,7 +269,7 @@ function FirstWords({ dictionary: { url } }: { dictionary: Dictionary }) {
     <p className="mt-2 h-5 truncate text-sm leading-5 text-secondary-foreground">
       {text && (
         <>
-          <span className="text-muted-foreground">{t('gallery.firstWords')}</span>
+          <span className="text-muted-foreground">{t(content ? 'gallery.firstSentence' : 'gallery.firstWords')}</span>
           {text}
         </>
       )}

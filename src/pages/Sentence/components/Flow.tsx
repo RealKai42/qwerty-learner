@@ -124,12 +124,15 @@ function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, 
         {sentence.zh}
       </p>
       <div data-testid="note" className={classNames(styles.note, { [styles.noteShown]: isTyped })}>
-        <span className="truncate">
-          <strong translate="no" className="mr-2 font-mono text-[15px] font-semibold text-brand">
-            {sentence.word.name}
-          </strong>
-          {sentence.word.trans.join('；')}
-        </span>
+        {/* An entry of a list of sentences is the sentence above. */}
+        {!sentence.isEntry && (
+          <span className="truncate">
+            <strong translate="no" className="mr-2 font-mono text-[15px] font-semibold text-brand">
+              {sentence.word.name}
+            </strong>
+            {sentence.word.trans.join('；')}
+          </span>
+        )}
         <SentenceSource tatoeba={sentence.tatoeba} />
         <span className="flex items-center gap-1.5">
           <Kbd>{t('sentence.space')}</Kbd>

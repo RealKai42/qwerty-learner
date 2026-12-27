@@ -18,7 +18,8 @@
     "pageFailed": "This page could not be loaded",
     "pageFailedDetail": "Check your connection, then refresh. Your practice records are safe.",
     "reload": "Refresh",
-    "goPractice": "Go to practice"
+    "goPractice": "Go to practice",
+    "sentenceCount": "{{total}} sentences"
   },
   "donate": {
     "reasons": {
@@ -616,7 +617,10 @@
     "deletedDicts": "Deleted dictionaries ({{total}})",
     "restore": "Restore",
     "restoreName": "Restore {{name}}",
-    "noWordsLeft": "No words left"
+    "noWordsLeft": "No words left",
+    "sentenceTotal": "Sentences: {{words}}, chapters: {{chapters}}",
+    "typedAsSentences": "Typed as sentences",
+    "firstSentence": "First sentence: "
   },
   "language": {
     "en": "English",
@@ -1209,7 +1213,9 @@
       "retry": "Retype {{total}} with mistakes",
       "finishedDictionary": "You have typed all sentences of this dictionary.",
       "earlier": "This is the last group. Next are the earlier sentences that you have not typed yet."
-    }
+    },
+    "listHint": "Whole sentences: type them under Sentences, where a mistake only restarts its word",
+    "listHintOnPhone": "Type these as sentences"
   },
   "autoSave": {
     "title": "Auto-save",

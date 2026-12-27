@@ -9,6 +9,7 @@ import KeyboardNotice from './components/KeyboardNotice'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
 import RestoreHint from '@/components/BackupFolder/RestoreHint'
+import SentenceListHint from '@/components/SentenceListHint'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import { Button } from '@/components/ui/button'
@@ -17,10 +18,18 @@ import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import { activeDictationConfigAtom, currentDictInfoAtom, isShowExampleAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom } from '@/store'
+import {
+  activeDictationConfigAtom,
+  currentDictInfoAtom,
+  isReviewModeAtom,
+  isShowExampleAtom,
+  isShowPrevAndNextWordAtom,
+  loopWordConfigAtom,
+} from '@/store'
 import type { Word } from '@/typings'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
+import { isSentenceList } from '@/utils/sentenceList'
 import { useAtom, useAtomValue } from 'jotai'
 import { memo, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -40,7 +49,8 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const isWaitingForKeyboard = useNeedsKeyboard() && !isTyping
   const [wordComponentKey, setWordComponentKey] = useState(0)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
-  const currentLanguage = useAtomValue(currentDictInfoAtom).language
+  const { id: currentDictId, language: currentLanguage } = useAtomValue(currentDictInfoAtom)
+  const isReviewMode = useAtomValue(isReviewModeAtom)
   const { times: loopWordTimes } = useAtomValue(loopWordConfigAtom)
   // Looping the same word keeps this index. Skip, previous, and a new chapter do not.
   useEffect(() => {
@@ -179,6 +189,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             {t('practice.skip')}
           </Button>
         )}
+        {!isTyping && !isReviewMode && isSentenceList(currentDictId) && <SentenceListHint dictId={currentDictId} />}
         {/* The next word at the top can be long, so the notes for the start are down here. */}
         {index === 0 && !isShowSkip && !markedWord && !isExampleJustHidden && (
           <>
