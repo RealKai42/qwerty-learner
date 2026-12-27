@@ -8,6 +8,7 @@ const {
   LIBRARY,
   NOTES,
   OTHER_MEANINGS,
+  PHRASES,
   jaWordKey,
   listEnglishDictionaries,
   listJapaneseDictionaries,
@@ -155,6 +156,108 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
       .forEach((text) => errors.push(`${position} is for a meaning that no dictionary has: ${text}`))
     if (other.en || other.zh) checkExample(position, name, other)
   })
+})
+
+/** Whether a sentence contains all parts of a phrase form (string or ordered string[]) at letter boundaries. */
+const hasPhraseForm = (sentence, form) => {
+  if (typeof form === 'string') return hasWord(sentence, form)
+  if (!Array.isArray(form) || form.length === 0) return false
+  const lower = sentence.toLowerCase()
+  const isLetter = (character) => character !== undefined && /[a-z]/.test(character)
+  let from = 0
+  for (const rawPart of form) {
+    if (typeof rawPart !== 'string' || !rawPart.trim() || rawPart !== rawPart.trim().toLowerCase()) return false
+    let at = lower.indexOf(rawPart, from)
+    while (at >= 0) {
+      const end = at + rawPart.length
+      if (!isLetter(lower[at - 1]) && !isLetter(lower[end])) {
+        from = end
+        break
+      }
+      at = lower.indexOf(rawPart, at + 1)
+    }
+    if (at < 0) return false
+  }
+  return true
+}
+
+const PHRASE_STOPWORDS = new Set([
+  'a',
+  'an',
+  'the',
+  'to',
+  'of',
+  'in',
+  'on',
+  'at',
+  'for',
+  'with',
+  'by',
+  'from',
+  'up',
+  'down',
+  'out',
+  'off',
+  'over',
+  'into',
+  'about',
+  'after',
+  'around',
+  'through',
+  'back',
+  'away',
+  'as',
+  'be',
+  'or',
+  'and',
+  'someone',
+  'something',
+  'your',
+])
+
+const checkPhraseExample = (position, name, { en, zh, form = name.toLowerCase() }) => {
+  if (!en || !zh) {
+    errors.push(`${position} is incomplete`)
+    return
+  }
+  if (!/^[ -~]+$/.test(en)) errors.push(`${position} has characters that are not on the keyboard`)
+  if (!/[\u4e00-\u9fff]/.test(zh)) errors.push(`${position} has no Chinese translation`)
+  if (typeof form === 'string' && form !== form.trim().toLowerCase()) errors.push(`${position} form must be trimmed lowercase`)
+  if (!hasPhraseForm(en, form)) errors.push(`${position} does not contain ${JSON.stringify(form)}`)
+  const phraseTokens = new Set(
+    name
+      .toLowerCase()
+      .split(/[^a-z]+/)
+      .filter((token) => token.length >= 2 && !PHRASE_STOPWORDS.has(token)),
+  )
+  if (zh.split(/[^A-Za-z]+/).some((part) => part && phraseTokens.has(part.toLowerCase()))) {
+    errors.push(`${position} gives the phrase away in its translation, which dictation shows`)
+  }
+}
+
+Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
+  const position = `the phrase example of ${name} in ${PHRASES}`
+  if (!/\s/.test(name)) errors.push(`${position} must be a multi-word phrase (single words belong in ${LIBRARY})`)
+  if (!meanings.has(name)) errors.push(`${position} belongs to no English dictionary phrase`)
+  if (!entry || typeof entry !== 'object') {
+    errors.push(`${position} is not an object`)
+    return
+  }
+  checkPhraseExample(position, name, entry)
+  if (entry.other !== undefined) {
+    if (!Array.isArray(entry.other) || entry.other.length === 0) {
+      errors.push(`${position} has an invalid other list`)
+    } else {
+      const keys = entry.other.flatMap((other) => other.for.map(meaningKey))
+      if (new Set(keys).size !== keys.length) errors.push(`${position} lists an override meaning twice`)
+      entry.other.forEach((other) => {
+        other.for
+          .filter((text) => !meanings.get(name)?.has(meaningKey(text)))
+          .forEach((text) => errors.push(`${position} override is for a meaning that no dictionary has: ${text}`))
+        if (other.en || other.zh) checkPhraseExample(position, name, other)
+      })
+    }
+  }
 })
 
 const checkNoteFields = (position, { c, m }, requireContent) => {

@@ -36,8 +36,8 @@ export type WordExample = {
   /** Japanese sentence for Japanese dictionaries (when set, `en` is empty). */
   ja?: string
   zh: string
-  /** How the word is written in the sentence, in lower case, when it is not the word itself. */
-  form?: string
+  /** How the word or phrase is written in the sentence (lowercase), or ordered parts when split. */
+  form?: string | string[]
   /** Where the sentence comes from. Without it, the sentence is written by AI. */
   tatoeba?: {
     id: number
