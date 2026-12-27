@@ -101,23 +101,30 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
     recordShareAction('download', trackedStyle)
   }, [shown, getFileName, trackedStyle, isPhone])
 
-  const share = useCallback(async () => {
-    if (!shown) return
-    const file = new File([shown.blob], getFileName(), { type: 'image/png' })
-    setHelp(undefined)
-    if (!canShareFile(file)) return save()
-    const result = await sharePicture(file)
-    if (result === 'shared') recordShareAction('share', trackedStyle)
-    if (result === 'late') setHelp('again')
-    if (result === 'failed') await save()
-  }, [shown, getFileName, trackedStyle, save])
+  const share = useCallback(
+    async (hasWaited: boolean) => {
+      if (!shown) return
+      const file = new File([shown.blob], getFileName(), { type: 'image/png' })
+      setHelp(undefined)
+      if (!canShareFile(file)) return save()
+      const result = await sharePicture(file)
+      if (result === 'shared') recordShareAction('share', trackedStyle)
+      // A tap that did not have to wait is as new as the next one would be.
+      if (result === 'late') setHelp(hasWaited ? 'again' : 'press')
+      if (result === 'failed') await save()
+    },
+    [shown, getFileName, trackedStyle, save],
+  )
 
-  const run = useCallback((action: Action) => ({ copy, save, share }[action]()), [copy, save, share])
+  const run = useCallback(
+    (action: Action, hasWaited = false) => ({ copy, save, share: () => share(hasWaited) }[action]()),
+    [copy, save, share],
+  )
 
   useEffect(() => {
     if (!queued || !isReady) return
     setQueued(undefined)
-    run(queued)
+    run(queued, true)
   }, [queued, isReady, run])
   /** An early press waits, so that it never takes the picture before. The browsers want the copying in the click itself. */
   const press = (action: Action) => {
