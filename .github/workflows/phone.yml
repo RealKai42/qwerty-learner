@@ -1,0 +1,40 @@
+name: Phone
+on:
+  push:
+    branches: [test/phone-practice]
+permissions:
+  contents: read
+jobs:
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Simulators
+        run: xcrun simctl list devices available | grep -E "^--|iPhone" | head -40
+      - name: Build
+        run: |
+          corepack enable || npm i -g yarn
+          yarn install --frozen-lockfile >/dev/null 2>&1 || (yarn install --frozen-lockfile | tail -20; exit 1)
+          yarn -s build | tail -3
+      - name: Tools
+        run: |
+          npm i -g appium >/dev/null 2>&1
+          appium driver install xcuitest 2>&1 | tail -2
+          npm ls -g appium >/dev/null
+          python3 -m venv /tmp/venv && /tmp/venv/bin/pip -q install Appium-Python-Client
+      - name: Driver app
+        timeout-minutes: 35
+        run: |
+          WDA=$(dirname "$(find ~/.appium -path '*appium-webdriveragent/package.json' | head -1)")
+          V=$(node -p "require('$WDA/package.json').version")
+          echo "driver app $V"
+          time xcodebuild build-for-testing -project "$WDA/WebDriverAgent.xcodeproj" -scheme WebDriverAgentRunner -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/wda-build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > /tmp/build.log 2>&1 || (tail -30 /tmp/build.log; exit 1)
+          APP=$(find /tmp/wda-build -name 'WebDriverAgentRunner-Runner.app' -type d 2>/dev/null | head -1)
+          [ -n "$APP" ] && echo "WDA_APP=$APP" | tee -a "$GITHUB_ENV"
+      - name: Test
+        run: |
+          python3 tests/phone/serve.py build 4390 & 
+          appium --allow-insecure='*:*' >/tmp/appium.log 2>&1 &
+          sleep 8
+          /tmp/venv/bin/python tests/phone/ios.py || (tail -40 /tmp/appium.log; exit 1)
