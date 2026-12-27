@@ -9,6 +9,7 @@ import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentDictIdAtom, hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
+import { INTRODUCTION_URL } from '@/utils/introduction'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import { useContext } from 'react'
@@ -135,7 +136,7 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
           )}
           <Row text={t('phone.allSettings')} onClick={open('/settings')} />
           {openComputerPage && <Row text={t('phone.computerPage')} onClick={openComputerPage} />}
-          <Row text={t('phone.about')} onClick={open('/about')} />
+          <Row text={t('phone.about')} onClick={() => window.location.replace(INTRODUCTION_URL)} />
         </SettingGroup>
       </div>
     </>

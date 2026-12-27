@@ -105,7 +105,7 @@ for (const file of readdirSync(FOLDER)) {
       await expect(page.getByRole('main')).toContainText('22')
       await page.goto('/gallery')
       await expect(page.getByText('CET-4', { exact: true }).first()).toBeVisible()
-      for (const path of ['/sentences', '/articles', '/about']) {
+      for (const path of ['/sentences', '/articles', '/about/']) {
         await page.goto(path)
         await expect(page.getByRole('heading').first()).toBeVisible()
       }

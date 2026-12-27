@@ -3,15 +3,14 @@ import { donationDialogAtom } from '@/components/Donation'
 import Slogan from '@/components/Slogan'
 import { MENU_ITEM, PANEL } from '@/components/ui/styles'
 import { PROJECT_START } from '@/constants'
-import { useNextPageState } from '@/hooks/useBackToPractice'
 import { returnFocusIfTabbed } from '@/utils/hotkeys'
+import { openIntroduction } from '@/utils/introduction'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import dayjs from 'dayjs'
 import { useSetAtom } from 'jotai'
 import type { ReactNode } from 'react'
 import { useContext, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 import IconDonationHouse from '~icons/my-icons/donation-house'
 import IconInfo from '~icons/tabler/info-circle'
 
@@ -20,8 +19,6 @@ type BrandMenuProps = { className: string; children: ReactNode }
 /** Behind the name in the header: what this site is, and how to support it. */
 export default function BrandMenu({ className, children }: BrandMenuProps) {
   const { t } = useTranslation()
-  const navigate = useNavigate()
-  const nextPageState = useNextPageState()
   const dispatch = useContext(TypingDispatchContext)
   const setDonationDialog = useSetAtom(donationDialogAtom)
 
@@ -56,7 +53,7 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
             </p>
           </DropdownMenu.Label>
           <DropdownMenu.Separator className="mx-2.5 my-1.5 h-px bg-gray-200 dark:bg-gray-700" />
-          <DropdownMenu.Item className={MENU_ITEM} onSelect={() => navigate('/about', { state: nextPageState })}>
+          <DropdownMenu.Item className={MENU_ITEM} onSelect={openIntroduction}>
             <IconInfo className="h-4 w-4 text-gray-500 dark:text-gray-400" />
             {t('footer.links.about')}
           </DropdownMenu.Item>

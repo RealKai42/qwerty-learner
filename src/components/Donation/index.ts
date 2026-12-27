@@ -1,5 +1,6 @@
 export { AMOUNTS, SERVER_COST_PER_DAY } from './amounts'
 export type { Amount } from './amounts'
 export { default as DonationDialog } from './DonationDialog'
+export { readPayment } from './payment'
 export { donationDialogAtom } from './store'
 export { useArticleInvite, useChapterInvite, useSentenceInvite } from './useDonationInvite'

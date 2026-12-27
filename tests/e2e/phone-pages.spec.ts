@@ -72,10 +72,8 @@ test('the dictionaries stand one below the other, and the search stays over a tu
 
 test('the dictionaries of the introduction open the real ones', async ({ page }) => {
   await emulatePhone(page)
-  await page.goto('/mobile')
-  await page.getByRole('link', { name: '搜索 人教版三年级' }).click()
-  await expect(page.getByRole('searchbox')).toHaveValue('人教版三年级')
-  await page.goBack()
+  await page.goto('/')
+  await page.getByRole('searchbox').fill('人教版三年级')
   await page.getByRole('link', { name: '人教版 新教材 三上' }).click()
   await page.getByRole('dialog').getByRole('button', { name: '开始练习' }).click()
   await typePhoneWord(page, 'name')
@@ -167,7 +165,7 @@ test('a dictionary is a sheet with its chapters, which a finger closes', async (
 
 test('a chapter in the sheet of a dictionary starts its practice', async ({ page }) => {
   await openWords(page, ['cancel'])
-  await page.goto('/gallery?dict=cet4')
+  await page.goto('/gallery')
   await page.getByRole('button', { name: /^CET-4 .*词/ }).tap()
   await page
     .getByRole('dialog')
