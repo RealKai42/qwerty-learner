@@ -1,0 +1,18 @@
+const { webkit, devices } = require('@playwright/test')
+;(async () => {
+  const browser = await webkit.launch()
+  const context = await browser.newContext({ ...devices['iPhone 13'], locale: 'zh-CN' })
+  const page = await context.newPage()
+  await page.addInitScript(() => {
+    for (const [k, v] of Object.entries({ hasStartedOnPhone: 'true', currentDict: '"cet6"', hasPeekedOnPhone: 'true', currentChapter: '0', interfaceLanguage: 'zh' })) if (!localStorage.getItem(k)) localStorage.setItem(k, v)
+    localStorage.setItem('donation', JSON.stringify({ supports: [{ at: Date.now(), amount: 12 }], shown: {}, dismissals: 0, deferrals: 0 }))
+  })
+  await page.goto('http://127.0.0.1:4390/')
+  await page.getByTestId('phone-word').waitFor()
+  for (const l of 'go') await page.getByRole('region', { name: '键盘' }).getByRole('button', { name: l, exact: true }).tap()
+  await page.waitForTimeout(2500)
+  await page.getByRole('button', { name: /分享/ }).first().tap()
+  await page.waitForTimeout(2500)
+  console.log('@@IMG webkit ' + (await page.screenshot({ type: 'jpeg', quality: 45, scale: 'css' })).toString('base64'))
+  await browser.close()
+})().catch((e) => { console.log(e); process.exit(1) })
