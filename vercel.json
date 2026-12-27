@@ -8,7 +8,7 @@
   },
   "headers": [
     {
-      "source": "/(examples|meanings)/(.*)",
+      "source": "/(examples|notes|meanings)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
