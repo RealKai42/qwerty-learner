@@ -17,6 +17,8 @@ async function centerOf(button: Locator): Promise<Place> {
   return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
 }
 const tapAt = (page: Page, { x, y }: Place) => page.touchscreen.tap(x, y)
+/** Without a pause, which on a busy machine could be as long as between two separate taps. */
+const tapTwice = (page: Page, place: Place) => Promise.all([tapAt(page, place), tapAt(page, place)])
 
 /** Every way in which a phone closes a sheet. */
 const WAYS: Record<string, (page: Page) => Promise<unknown>> = {
@@ -142,13 +144,11 @@ test('two quick taps open the menu once, and close it once', async ({ page }) =>
   await expect(menu).toBeVisible()
   const place = await centerOf(menu)
   for (let time = 0; time < 3; time++) {
-    await tapAt(page, place)
-    await tapAt(page, place)
+    await tapTwice(page, place)
     await page.waitForTimeout(500)
     await expect(dialogOf(page)).toHaveAttribute('data-state', 'open')
     const close = await centerOf(dialogOf(page).getByRole('button', { name: '关闭', exact: true }))
-    await tapAt(page, close)
-    await tapAt(page, close)
+    await tapTwice(page, close)
     await page.waitForTimeout(500)
     await expect(dialogOf(page)).toHaveCount(0)
   }
@@ -174,4 +174,72 @@ test('a second finger on a sheet that is being pulled lets it go back', async ({
   }, top + 10)
   await page.waitForTimeout(400)
   await expectToBeOpen(page, top)
+})
+
+test('another word that opens while the last one leaves starts at its top', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 400 })
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await openWithRecords(page, [
+    { word: 'explosive', daysAgo: 1, wrongCount: 2 },
+    { word: 'numerous', daysAgo: 1, wrongCount: 1 },
+  ])
+  await page.goto('/error-book')
+  const [first, second] = ['explosive', 'numerous'].map((word) => page.getByRole('button', { name: new RegExp(word) }).first())
+  await second.scrollIntoViewIfNeeded()
+  const place = await centerOf(second)
+  await first.tap()
+  await expect(titleOf(page)).toHaveText('explosive')
+  await page.waitForTimeout(400)
+  const readScroll = () =>
+    dialogOf(page).evaluate((dialog) => Math.max(...Array.from(dialog.querySelectorAll('div'), ({ scrollTop }) => scrollTop)))
+  await dialogOf(page).evaluate((dialog) => dialog.querySelectorAll('div').forEach((element) => element.scrollBy(0, 1000)))
+  expect(await readScroll()).toBeGreaterThan(0)
+  await dialogOf(page).getByRole('button', { name: '关闭', exact: true }).tap()
+  await tapAt(page, place)
+  await expect(titleOf(page)).toHaveText('numerous')
+  expect(await readScroll()).toBe(0)
+})
+
+test('a field that is tapped while a sheet leaves keeps the focus', async ({ page }) => {
+  const opener = await SHEETS['a dictionary, which has its own step in the history'](page)
+  const search = page.getByRole('searchbox')
+  await expect(opener).toBeVisible()
+  const place = await centerOf(search)
+  await opener.tap()
+  await expect(titleOf(page)).toBeVisible()
+  await page.waitForTimeout(400)
+  await page.goBack()
+  await tapAt(page, place)
+  await expect(dialogOf(page)).toHaveCount(0)
+  await page.waitForTimeout(100)
+  await expect(search).toBeFocused()
+})
+
+test('the click of a second tap can be late, and still does not reach the page', async ({ page }) => {
+  const opener = await SHEETS['a dictionary, which has its own step in the history'](page)
+  await opener.tap()
+  await expect(titleOf(page)).toBeVisible()
+  await page.waitForTimeout(400)
+  const heard = await page.evaluate(async () => {
+    const clicks: Event[] = []
+    document.addEventListener('click', (event) => clicks.push(event))
+    const button = document.querySelector<HTMLElement>('[role="dialog"] button[aria-label="关闭"]')
+    if (!button) throw new Error('There is no button')
+    const { left, top, width, height } = button.getBoundingClientRect()
+    const place = { bubbles: true, cancelable: true, clientX: left + width / 2, clientY: top + height / 2 }
+    const touch = (type: string) => document.elementFromPoint(place.clientX, place.clientY)?.dispatchEvent(new PointerEvent(type, place))
+    touch('pointerdown')
+    touch('click')
+    await new Promise((resolve) => setTimeout(resolve, 100))
+    touch('pointerdown')
+    await new Promise((resolve) => setTimeout(resolve, 320))
+    touch('click')
+    const count = clicks.length
+    // A tap that begins later is one of its own.
+    touch('pointerdown')
+    touch('click')
+    return [count, clicks.length]
+  })
+  expect(heard).toEqual([1, 2])
 })
