@@ -1,440 +1,602 @@
 [
-    {
-        "name": "motor",
-        "trans": ["n. 汽车"],
-        "usphone": "ˈmoʊtər",
-        "ukphone": "ˈməʊtə"
-    },
-    {
-        "name": "hot balloon",
-        "trans": ["n. 热气球"]
-    },
-    {
-        "name": "register",
-        "trans": ["v. 注册"],
-        "usphone": "ˈredʒɪstər",
-        "ukphone": "ˈredʒɪstə"
-    },
-    {
-        "name": "calm",
-        "trans": ["adj. 平静的"],
-        "usphone": "kɑm",
-        "ukphone": "kɑːm"
-    },
-    {
-        "name": "postal",
-        "trans": ["adj. 邮政的"],
-        "usphone": "ˈpoʊstl",
-        "ukphone": "ˈpəʊstl"
-    },
-    {
-        "name": "bonus",
-        "trans": ["n. 奖金"],
-        "usphone": "ˈboʊnəs",
-        "ukphone": "ˈbəʊnəs"
-    },
-    {
-        "name": "insect",
-        "trans": ["n. 昆虫"],
-        "usphone": "ˈɪnsekt",
-        "ukphone": "ˈɪnsekt"
-    },
-    {
-        "name": "warning",
-        "trans": ["n. 警告"],
-        "usphone": "ˈwɔːrnɪŋ",
-        "ukphone": "ˈwɔːnɪŋ"
-    },
-    {
-        "name": "seed",
-        "trans": ["n. 种子"],
-        "usphone": "siːd",
-        "ukphone": "siːd"
-    },
-    {
-        "name": "custom",
-        "trans": ["n. 风俗习惯"],
-        "usphone": "ˈkʌstəm",
-        "ukphone": "ˈkʌstəm"
-    },
-    {
-        "name": "goods",
-        "trans": ["n. 商品"],
-        "usphone": "ɡʊdz",
-        "ukphone": "ɡʊdz"
-    },
-    {
-        "name": "belonging",
-        "trans": ["n. 所有物"],
-        "usphone": "bɪˈlɔːŋɪŋ",
-        "ukphone": "bɪˈlɒŋɪŋ"
-    },
-    {
-        "name": "monologue",
-        "trans": ["n. 独白"],
-        "usphone": "ˈmɑːnəlɔːɡ",
-        "ukphone": "ˈmɒnəlɒɡ"
-    },
-    {
-        "name": "label",
-        "trans": ["n. 标签"],
-        "usphone": "ˈleɪbl",
-        "ukphone": "ˈleɪbl"
-    },
-    {
-        "name": "applicant",
-        "trans": ["n. 申请人"],
-        "usphone": "ˈæplɪkənt",
-        "ukphone": "ˈæplɪkənt"
-    },
-    {
-        "name": "opportunity",
-        "trans": ["n. 机会"],
-        "usphone": "ˌɑːpərˈtuːnəti",
-        "ukphone": "ˌɒpəˈtjuːnəti"
-    },
-    {
-        "name": "document",
-        "trans": ["n. 文件"],
-        "usphone": "ˈdɑːkjumənt",
-        "ukphone": "ˈdɒkjumənt"
-    },
-    {
-        "name": "promotion",
-        "trans": ["n. 晋升"],
-        "usphone": "prəˈmoʊʃn",
-        "ukphone": "prəˈməʊʃn"
-    },
-    {
-        "name": "networking",
-        "trans": ["n. 一种互助性的网络体系"],
-        "usphone": "ˈnetwɜːrkɪŋ",
-        "ukphone": "ˈnetwɜːkɪŋ"
-    },
-    {
-        "name": "self-employment",
-        "trans": ["n. 自营"]
-    },
-    {
-        "name": "organization",
-        "trans": ["n. 组织"],
-        "usphone": "ˌɔːrɡənəˈzeɪʃn",
-        "ukphone": "ˌɔːɡənaɪˈzeɪʃn"
-    },
-    {
-        "name": "community",
-        "trans": ["n. 社区"],
-        "usphone": "kəˈmjuːnəti",
-        "ukphone": "kəˈmjuːnəti"
-    },
-    {
-        "name": "involvement",
-        "trans": ["n. 牵连"],
-        "usphone": "ɪnˈvɑːlvmənt",
-        "ukphone": "ɪnˈvɒlvmənt"
-    },
-    {
-        "name": "washroom",
-        "trans": ["n. 卫生间"],
-        "usphone": "ˈwɑːʃruːm",
-        "ukphone": "ˈwɒʃruːm"
-    },
-    {
-        "name": "corridor",
-        "trans": ["n. 走廊"],
-        "usphone": "ˈkɔːrɪdɔːr",
-        "ukphone": "ˈkɒrɪdɔː"
-    },
-    {
-        "name": "control",
-        "trans": ["v. 控制"],
-        "usphone": "kənˈtroʊl",
-        "ukphone": "kənˈtrəʊl"
-    },
-    {
-        "name": "reward",
-        "trans": ["n. 报酬"],
-        "usphone": "rɪˈwɔːrd",
-        "ukphone": "rɪˈwɔːd"
-    },
-    {
-        "name": "competitive",
-        "trans": ["adj. 竞争的"],
-        "usphone": "kəmˈpetətɪv",
-        "ukphone": "kəmˈpetətɪv"
-    },
-    {
-        "name": "waste",
-        "trans": ["n. 垃圾"],
-        "usphone": "weɪst",
-        "ukphone": "weɪst"
-    },
-    {
-        "name": "reduce",
-        "trans": ["v. 减少"],
-        "usphone": "rɪˈduːs",
-        "ukphone": "rɪˈdjuːs"
-    },
-    {
-        "name": "improvement",
-        "trans": ["n. 改善"],
-        "usphone": "ɪmˈpruːvmənt",
-        "ukphone": "ɪmˈpruːvmənt"
-    },
-    {
-        "name": "safety",
-        "trans": ["n. 安全"],
-        "usphone": "ˈseɪfti",
-        "ukphone": "ˈseɪfti"
-    },
-    {
-        "name": "soft",
-        "trans": ["adj. 柔软的"],
-        "usphone": "sɔːft",
-        "ukphone": "sɒft"
-    },
-    {
-        "name": "fire disaster",
-        "trans": ["n. 火灾"]
-    },
-    {
-        "name": "secure",
-        "trans": ["adj. 安全的"],
-        "usphone": "sɪˈkjʊr",
-        "ukphone": "sɪˈkjʊə"
-    },
-    {
-        "name": "leaf",
-        "trans": ["n. 叶子"],
-        "usphone": "liːf",
-        "ukphone": "liːf"
-    },
-    {
-        "name": "rubbish",
-        "trans": ["n. 垃圾"],
-        "usphone": "ˈrʌbɪʃ",
-        "ukphone": "ˈrʌbɪʃ"
-    },
-    {
-        "name": "roof",
-        "trans": ["n. 屋顶"],
-        "usphone": "ruːf",
-        "ukphone": "ruːf"
-    },
-    {
-        "name": "gas tank",
-        "trans": ["n. 煤气罐"]
-    },
-    {
-        "name": "gap",
-        "trans": ["n. 差距"],
-        "usphone": "ɡæp",
-        "ukphone": "gæp"
-    },
-    {
-        "name": "yard",
-        "trans": ["n. 院子"],
-        "usphone": "jɑːrd",
-        "ukphone": "jɑːd"
-    },
-    {
-        "name": "remove",
-        "trans": ["v. 迁移"],
-        "usphone": "rɪˈmuːv",
-        "ukphone": "rɪˈmuːv"
-    },
-    {
-        "name": "occur",
-        "trans": ["v. 发生"],
-        "usphone": "əˈkɜːr",
-        "ukphone": "əˈkɜː"
-    },
-    {
-        "name": "brushfire",
-        "trans": ["n. 山林火灾"]
-    },
-    {
-        "name": "volunteer",
-        "trans": ["n. 志愿者"],
-        "usphone": "ˌvɑːlənˈtɪr",
-        "ukphone": "ˌvɒlənˈtɪə"
-    },
-    {
-        "name": "battery",
-        "trans": ["n. 电池"],
-        "usphone": "ˈbætəri",
-        "ukphone": "ˈbætri"
-    },
-    {
-        "name": "bottom",
-        "trans": ["n. 底部"],
-        "usphone": "ˈbɑːtəm",
-        "ukphone": "ˈbɒtəm"
-    },
-    {
-        "name": "confirm",
-        "trans": ["v. 确认"],
-        "usphone": "kənˈfɜːrm",
-        "ukphone": "kənˈfɜːm"
-    },
-    {
-        "name": "wooden",
-        "trans": ["adj. 木制的"],
-        "usphone": "ˈwʊdn",
-        "ukphone": "ˈwʊdn"
-    },
-    {
-        "name": "urban",
-        "trans": ["adj. 城市的"],
-        "usphone": "ˈɜːrbən",
-        "ukphone": "ˈɜːbən"
-    },
-    {
-        "name": "souvenir",
-        "trans": ["n. 纪念品"],
-        "usphone": "ˌsuːvəˈnɪr",
-        "ukphone": "ˌsuːvəˈnɪə(r)"
-    },
-    {
-        "name": "recycled",
-        "trans": ["adj. 回收利用的"],
-        "usphone": "ˌriːˈsaɪkld",
-        "ukphone": "ˌriːˈsaɪkld"
-    },
-    {
-        "name": "golf",
-        "trans": ["n. 高尔夫球"],
-        "usphone": "gɔlf",
-        "ukphone": "gɒlf"
-    },
-    {
-        "name": "resort",
-        "trans": ["n. 度假胜地"],
-        "usphone": "rɪˈzɔːrt",
-        "ukphone": "rɪˈzɔːt"
-    },
-    {
-        "name": "weave",
-        "trans": ["v. 编织"],
-        "usphone": "wiv",
-        "ukphone": "wiːv"
-    },
-    {
-        "name": "car transfer",
-        "trans": ["n. 车辆中转"]
-    },
-    {
-        "name": "endangered",
-        "trans": ["adj. 濒危的"],
-        "usphone": "ɪnˈdeɪndʒəd",
-        "ukphone": "ɪnˈdeɪndʒəd"
-    },
-    {
-        "name": "herbal",
-        "trans": ["adj. 草本的"],
-        "usphone": "ˈɜːrbl",
-        "ukphone": "ˈhɜːbl"
-    },
-    {
-        "name": "length",
-        "trans": ["n. 长度"],
-        "usphone": "leŋθ",
-        "ukphone": "leŋθ"
-    },
-    {
-        "name": "fur",
-        "trans": ["n. 皮毛"],
-        "usphone": "fɜːr",
-        "ukphone": "fɜː(r)"
-    },
-    {
-        "name": "consumption",
-        "trans": ["n. 消费"],
-        "usphone": "kənˈsʌmpʃn",
-        "ukphone": "kənˈsʌmpʃn"
-    },
-    {
-        "name": "fuel",
-        "trans": ["n. 燃料"],
-        "usphone": "ˈfjuːəl",
-        "ukphone": "ˈfjuːəl"
-    },
-    {
-        "name": "natural gas",
-        "trans": ["n. 天然气"],
-        "usphone": "ˈnætʃrəl ˈɡæs",
-        "ukphone": "ˈnætʃrəl ˈɡæs"
-    },
-    {
-        "name": "alter",
-        "trans": ["v. 改变"],
-        "usphone": "ˈɔːltər",
-        "ukphone": "ˈɔːltə(r)"
-    },
-    {
-        "name": "smooth",
-        "trans": ["adj. 光滑的"],
-        "usphone": "smuːð",
-        "ukphone": "smuːð"
-    },
-    {
-        "name": "utilize",
-        "trans": ["v. 利用"],
-        "usphone": "ˈjuːtəlaɪz",
-        "ukphone": "ˈjuːtəlaɪz"
-    },
-    {
-        "name": "taste",
-        "trans": ["n. 品味"],
-        "usphone": "teɪst",
-        "ukphone": "teɪst"
-    },
-    {
-        "name": "petrol",
-        "trans": ["n. 汽油"],
-        "usphone": "ˈpetrəl",
-        "ukphone": "ˈpetrəl"
-    },
-    {
-        "name": "sheet",
-        "trans": ["n. 纸张"],
-        "usphone": "ʃiːt",
-        "ukphone": "ʃiːt"
-    },
-    {
-        "name": "storage",
-        "trans": ["n. 仓库"],
-        "usphone": "ˈstɔːrɪdʒ",
-        "ukphone": "ˈstɔːrɪdʒ"
-    },
-    {
-        "name": "rubber",
-        "trans": ["n. 橡胶"],
-        "usphone": "ˈrʌbər",
-        "ukphone": "ˈrʌbə(r)"
-    },
-    {
-        "name": "download",
-        "trans": ["v. 下载"],
-        "usphone": "ˌdaʊnˈloʊd",
-        "ukphone": "ˌdaʊnˈləʊd"
-    },
-    {
-        "name": "invoice",
-        "trans": ["n. 发票"],
-        "usphone": "ˈɪnvɔɪs",
-        "ukphone": "ˈɪnvɔɪs"
-    },
-    {
-        "name": "security",
-        "trans": ["n. 安保"],
-        "usphone": "sɪˈkjʊrəti",
-        "ukphone": "sɪˈkjʊərəti"
-    },
-    {
-        "name": "evidence",
-        "trans": ["n. 证据"],
-        "usphone": "ˈevɪdəns",
-        "ukphone": "ˈevɪdəns"
-    }
+  {
+    "name": "motor",
+    "trans": [
+      "n. 汽车"
+    ],
+    "usphone": "ˈmoʊtər",
+    "ukphone": "ˈməʊtə"
+  },
+  {
+    "name": "hot balloon",
+    "trans": [
+      "n. 热气球"
+    ],
+    "usphone": "ˌhɑt bəˈlun",
+    "ukphone": "ˌhɒt bəˈluːn"
+  },
+  {
+    "name": "register",
+    "trans": [
+      "v. 注册"
+    ],
+    "usphone": "ˈredʒɪstər",
+    "ukphone": "ˈredʒɪstə"
+  },
+  {
+    "name": "calm",
+    "trans": [
+      "adj. 平静的"
+    ],
+    "usphone": "kɑm",
+    "ukphone": "kɑːm"
+  },
+  {
+    "name": "postal",
+    "trans": [
+      "adj. 邮政的"
+    ],
+    "usphone": "ˈpoʊstl",
+    "ukphone": "ˈpəʊstl"
+  },
+  {
+    "name": "bonus",
+    "trans": [
+      "n. 奖金"
+    ],
+    "usphone": "ˈboʊnəs",
+    "ukphone": "ˈbəʊnəs"
+  },
+  {
+    "name": "insect",
+    "trans": [
+      "n. 昆虫"
+    ],
+    "usphone": "ˈɪnsekt",
+    "ukphone": "ˈɪnsekt"
+  },
+  {
+    "name": "warning",
+    "trans": [
+      "n. 警告"
+    ],
+    "usphone": "ˈwɔːrnɪŋ",
+    "ukphone": "ˈwɔːnɪŋ"
+  },
+  {
+    "name": "seed",
+    "trans": [
+      "n. 种子"
+    ],
+    "usphone": "siːd",
+    "ukphone": "siːd"
+  },
+  {
+    "name": "custom",
+    "trans": [
+      "n. 风俗习惯"
+    ],
+    "usphone": "ˈkʌstəm",
+    "ukphone": "ˈkʌstəm"
+  },
+  {
+    "name": "goods",
+    "trans": [
+      "n. 商品"
+    ],
+    "usphone": "ɡʊdz",
+    "ukphone": "ɡʊdz"
+  },
+  {
+    "name": "belonging",
+    "trans": [
+      "n. 所有物"
+    ],
+    "usphone": "bɪˈlɔːŋɪŋ",
+    "ukphone": "bɪˈlɒŋɪŋ"
+  },
+  {
+    "name": "monologue",
+    "trans": [
+      "n. 独白"
+    ],
+    "usphone": "ˈmɑːnəlɔːɡ",
+    "ukphone": "ˈmɒnəlɒɡ"
+  },
+  {
+    "name": "label",
+    "trans": [
+      "n. 标签"
+    ],
+    "usphone": "ˈleɪbl",
+    "ukphone": "ˈleɪbl"
+  },
+  {
+    "name": "applicant",
+    "trans": [
+      "n. 申请人"
+    ],
+    "usphone": "ˈæplɪkənt",
+    "ukphone": "ˈæplɪkənt"
+  },
+  {
+    "name": "opportunity",
+    "trans": [
+      "n. 机会"
+    ],
+    "usphone": "ˌɑːpərˈtuːnəti",
+    "ukphone": "ˌɒpəˈtjuːnəti"
+  },
+  {
+    "name": "document",
+    "trans": [
+      "n. 文件"
+    ],
+    "usphone": "ˈdɑːkjumənt",
+    "ukphone": "ˈdɒkjumənt"
+  },
+  {
+    "name": "promotion",
+    "trans": [
+      "n. 晋升"
+    ],
+    "usphone": "prəˈmoʊʃn",
+    "ukphone": "prəˈməʊʃn"
+  },
+  {
+    "name": "networking",
+    "trans": [
+      "n. 一种互助性的网络体系"
+    ],
+    "usphone": "ˈnetwɜːrkɪŋ",
+    "ukphone": "ˈnetwɜːkɪŋ"
+  },
+  {
+    "name": "self-employment",
+    "trans": [
+      "n. 自营"
+    ],
+    "usphone": "ˌsɛlf ɪmˈplɔɪmənt",
+    "ukphone": "ˌsɛlf ɪmˈplɔɪmənt"
+  },
+  {
+    "name": "organization",
+    "trans": [
+      "n. 组织"
+    ],
+    "usphone": "ˌɔːrɡənəˈzeɪʃn",
+    "ukphone": "ˌɔːɡənaɪˈzeɪʃn"
+  },
+  {
+    "name": "community",
+    "trans": [
+      "n. 社区"
+    ],
+    "usphone": "kəˈmjuːnəti",
+    "ukphone": "kəˈmjuːnəti"
+  },
+  {
+    "name": "involvement",
+    "trans": [
+      "n. 牵连"
+    ],
+    "usphone": "ɪnˈvɑːlvmənt",
+    "ukphone": "ɪnˈvɒlvmənt"
+  },
+  {
+    "name": "washroom",
+    "trans": [
+      "n. 卫生间"
+    ],
+    "usphone": "ˈwɑːʃruːm",
+    "ukphone": "ˈwɒʃruːm"
+  },
+  {
+    "name": "corridor",
+    "trans": [
+      "n. 走廊"
+    ],
+    "usphone": "ˈkɔːrɪdɔːr",
+    "ukphone": "ˈkɒrɪdɔː"
+  },
+  {
+    "name": "control",
+    "trans": [
+      "v. 控制"
+    ],
+    "usphone": "kənˈtroʊl",
+    "ukphone": "kənˈtrəʊl"
+  },
+  {
+    "name": "reward",
+    "trans": [
+      "n. 报酬"
+    ],
+    "usphone": "rɪˈwɔːrd",
+    "ukphone": "rɪˈwɔːd"
+  },
+  {
+    "name": "competitive",
+    "trans": [
+      "adj. 竞争的"
+    ],
+    "usphone": "kəmˈpetətɪv",
+    "ukphone": "kəmˈpetətɪv"
+  },
+  {
+    "name": "waste",
+    "trans": [
+      "n. 垃圾"
+    ],
+    "usphone": "weɪst",
+    "ukphone": "weɪst"
+  },
+  {
+    "name": "reduce",
+    "trans": [
+      "v. 减少"
+    ],
+    "usphone": "rɪˈduːs",
+    "ukphone": "rɪˈdjuːs"
+  },
+  {
+    "name": "improvement",
+    "trans": [
+      "n. 改善"
+    ],
+    "usphone": "ɪmˈpruːvmənt",
+    "ukphone": "ɪmˈpruːvmənt"
+  },
+  {
+    "name": "safety",
+    "trans": [
+      "n. 安全"
+    ],
+    "usphone": "ˈseɪfti",
+    "ukphone": "ˈseɪfti"
+  },
+  {
+    "name": "soft",
+    "trans": [
+      "adj. 柔软的"
+    ],
+    "usphone": "sɔːft",
+    "ukphone": "sɒft"
+  },
+  {
+    "name": "fire disaster",
+    "trans": [
+      "n. 火灾"
+    ],
+    "usphone": "ˈfaɪɚ dɪˌzæstɚ",
+    "ukphone": "ˈfaɪə dɪˌzɑːstə"
+  },
+  {
+    "name": "secure",
+    "trans": [
+      "adj. 安全的"
+    ],
+    "usphone": "sɪˈkjʊr",
+    "ukphone": "sɪˈkjʊə"
+  },
+  {
+    "name": "leaf",
+    "trans": [
+      "n. 叶子"
+    ],
+    "usphone": "liːf",
+    "ukphone": "liːf"
+  },
+  {
+    "name": "rubbish",
+    "trans": [
+      "n. 垃圾"
+    ],
+    "usphone": "ˈrʌbɪʃ",
+    "ukphone": "ˈrʌbɪʃ"
+  },
+  {
+    "name": "roof",
+    "trans": [
+      "n. 屋顶"
+    ],
+    "usphone": "ruːf",
+    "ukphone": "ruːf"
+  },
+  {
+    "name": "gas tank",
+    "trans": [
+      "n. 煤气罐"
+    ],
+    "usphone": "ˈɡæs tæŋk",
+    "ukphone": "ˈɡæs tæŋk"
+  },
+  {
+    "name": "gap",
+    "trans": [
+      "n. 差距"
+    ],
+    "usphone": "ɡæp",
+    "ukphone": "gæp"
+  },
+  {
+    "name": "yard",
+    "trans": [
+      "n. 院子"
+    ],
+    "usphone": "jɑːrd",
+    "ukphone": "jɑːd"
+  },
+  {
+    "name": "remove",
+    "trans": [
+      "v. 迁移"
+    ],
+    "usphone": "rɪˈmuːv",
+    "ukphone": "rɪˈmuːv"
+  },
+  {
+    "name": "occur",
+    "trans": [
+      "v. 发生"
+    ],
+    "usphone": "əˈkɜːr",
+    "ukphone": "əˈkɜː"
+  },
+  {
+    "name": "brushfire",
+    "trans": [
+      "n. 山林火灾"
+    ],
+    "usphone": "ˈbrʌʃˌfaɪɚ",
+    "ukphone": "ˈbrʌʃˌfaɪə"
+  },
+  {
+    "name": "volunteer",
+    "trans": [
+      "n. 志愿者"
+    ],
+    "usphone": "ˌvɑːlənˈtɪr",
+    "ukphone": "ˌvɒlənˈtɪə"
+  },
+  {
+    "name": "battery",
+    "trans": [
+      "n. 电池"
+    ],
+    "usphone": "ˈbætəri",
+    "ukphone": "ˈbætri"
+  },
+  {
+    "name": "bottom",
+    "trans": [
+      "n. 底部"
+    ],
+    "usphone": "ˈbɑːtəm",
+    "ukphone": "ˈbɒtəm"
+  },
+  {
+    "name": "confirm",
+    "trans": [
+      "v. 确认"
+    ],
+    "usphone": "kənˈfɜːrm",
+    "ukphone": "kənˈfɜːm"
+  },
+  {
+    "name": "wooden",
+    "trans": [
+      "adj. 木制的"
+    ],
+    "usphone": "ˈwʊdn",
+    "ukphone": "ˈwʊdn"
+  },
+  {
+    "name": "urban",
+    "trans": [
+      "adj. 城市的"
+    ],
+    "usphone": "ˈɜːrbən",
+    "ukphone": "ˈɜːbən"
+  },
+  {
+    "name": "souvenir",
+    "trans": [
+      "n. 纪念品"
+    ],
+    "usphone": "ˌsuːvəˈnɪr",
+    "ukphone": "ˌsuːvəˈnɪə(r)"
+  },
+  {
+    "name": "recycled",
+    "trans": [
+      "adj. 回收利用的"
+    ],
+    "usphone": "ˌriːˈsaɪkld",
+    "ukphone": "ˌriːˈsaɪkld"
+  },
+  {
+    "name": "golf",
+    "trans": [
+      "n. 高尔夫球"
+    ],
+    "usphone": "gɔlf",
+    "ukphone": "gɒlf"
+  },
+  {
+    "name": "resort",
+    "trans": [
+      "n. 度假胜地"
+    ],
+    "usphone": "rɪˈzɔːrt",
+    "ukphone": "rɪˈzɔːt"
+  },
+  {
+    "name": "weave",
+    "trans": [
+      "v. 编织"
+    ],
+    "usphone": "wiv",
+    "ukphone": "wiːv"
+  },
+  {
+    "name": "car transfer",
+    "trans": [
+      "n. 车辆中转"
+    ],
+    "usphone": "ˈkɑr ˌtrænsfɚ",
+    "ukphone": "ˈkɑː ˌtrænsfɜː"
+  },
+  {
+    "name": "endangered",
+    "trans": [
+      "adj. 濒危的"
+    ],
+    "usphone": "ɪnˈdeɪndʒəd",
+    "ukphone": "ɪnˈdeɪndʒəd"
+  },
+  {
+    "name": "herbal",
+    "trans": [
+      "adj. 草本的"
+    ],
+    "usphone": "ˈɜːrbl",
+    "ukphone": "ˈhɜːbl"
+  },
+  {
+    "name": "length",
+    "trans": [
+      "n. 长度"
+    ],
+    "usphone": "leŋθ",
+    "ukphone": "leŋθ"
+  },
+  {
+    "name": "fur",
+    "trans": [
+      "n. 皮毛"
+    ],
+    "usphone": "fɜːr",
+    "ukphone": "fɜː(r)"
+  },
+  {
+    "name": "consumption",
+    "trans": [
+      "n. 消费"
+    ],
+    "usphone": "kənˈsʌmpʃn",
+    "ukphone": "kənˈsʌmpʃn"
+  },
+  {
+    "name": "fuel",
+    "trans": [
+      "n. 燃料"
+    ],
+    "usphone": "ˈfjuːəl",
+    "ukphone": "ˈfjuːəl"
+  },
+  {
+    "name": "natural gas",
+    "trans": [
+      "n. 天然气"
+    ],
+    "usphone": "ˈnætʃrəl ˈɡæs",
+    "ukphone": "ˈnætʃrəl ˈɡæs"
+  },
+  {
+    "name": "alter",
+    "trans": [
+      "v. 改变"
+    ],
+    "usphone": "ˈɔːltər",
+    "ukphone": "ˈɔːltə(r)"
+  },
+  {
+    "name": "smooth",
+    "trans": [
+      "adj. 光滑的"
+    ],
+    "usphone": "smuːð",
+    "ukphone": "smuːð"
+  },
+  {
+    "name": "utilize",
+    "trans": [
+      "v. 利用"
+    ],
+    "usphone": "ˈjuːtəlaɪz",
+    "ukphone": "ˈjuːtəlaɪz"
+  },
+  {
+    "name": "taste",
+    "trans": [
+      "n. 品味"
+    ],
+    "usphone": "teɪst",
+    "ukphone": "teɪst"
+  },
+  {
+    "name": "petrol",
+    "trans": [
+      "n. 汽油"
+    ],
+    "usphone": "ˈpetrəl",
+    "ukphone": "ˈpetrəl"
+  },
+  {
+    "name": "sheet",
+    "trans": [
+      "n. 纸张"
+    ],
+    "usphone": "ʃiːt",
+    "ukphone": "ʃiːt"
+  },
+  {
+    "name": "storage",
+    "trans": [
+      "n. 仓库"
+    ],
+    "usphone": "ˈstɔːrɪdʒ",
+    "ukphone": "ˈstɔːrɪdʒ"
+  },
+  {
+    "name": "rubber",
+    "trans": [
+      "n. 橡胶"
+    ],
+    "usphone": "ˈrʌbər",
+    "ukphone": "ˈrʌbə(r)"
+  },
+  {
+    "name": "download",
+    "trans": [
+      "v. 下载"
+    ],
+    "usphone": "ˌdaʊnˈloʊd",
+    "ukphone": "ˌdaʊnˈləʊd"
+  },
+  {
+    "name": "invoice",
+    "trans": [
+      "n. 发票"
+    ],
+    "usphone": "ˈɪnvɔɪs",
+    "ukphone": "ˈɪnvɔɪs"
+  },
+  {
+    "name": "security",
+    "trans": [
+      "n. 安保"
+    ],
+    "usphone": "sɪˈkjʊrəti",
+    "ukphone": "sɪˈkjʊərəti"
+  },
+  {
+    "name": "evidence",
+    "trans": [
+      "n. 证据"
+    ],
+    "usphone": "ˈevɪdəns",
+    "ukphone": "ˈevɪdəns"
+  }
 ]

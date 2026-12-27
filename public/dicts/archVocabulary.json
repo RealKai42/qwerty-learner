@@ -1,4408 +1,4926 @@
 [
-    {
-        "name": "Environmental Design",
-        "trans": [
-            "环境设计"
-        ]
-    },
-    {
-        "name": "Architecture",
-        "trans": [
-            "n. 建筑学"
-        ],
-        "usphone": "ˈɑrkəˌtɛkʧər",
-        "ukphone": "ˈɑːkɪtɛkʧə"
-    },
-    {
-        "name": "Urban and Regional Planning",
-        "trans": [
-            "城市和区域规划 ，社区和区域规划，城市规划"
-        ]
-    },
-    {
-        "name": "Community and Regional Planning",
-        "trans": [
-            "城市和区域规划 ，社区和区域规划，城市规划"
-        ]
-    },
-    {
-        "name": "city planning",
-        "trans": [
-            "城市和区域规划 ，社区和区域规划，城市规划"
-        ]
-    },
-    {
-        "name": "Landscape architecture",
-        "trans": [
-            "风景园林"
-        ]
-    },
-    {
-        "name": "Urban Design",
-        "trans": [
-            "城市设计"
-        ]
-    },
-    {
-        "name": "related consultant and engineer",
-        "trans": [
-            "相关顾问和工程师"
-        ]
-    },
-    {
-        "name": "Architecture Aesthetics",
-        "trans": [
-            "建筑美学"
-        ]
-    },
-    {
-        "name": "Sustainable Architecture and passive solar design",
-        "trans": [
-            "可持续建筑与被动式太阳能设计"
-        ]
-    },
-    {
-        "name": "undergraduate student",
-        "trans": [
-            "本科生"
-        ]
-    },
-    {
-        "name": "freshman",
-        "trans": [
-            "n. 大一学生"
-        ],
-        "usphone": "'frɛʃmən",
-        "ukphone": "'freʃmən"
-    },
-    {
-        "name": "sophomore",
-        "trans": [
-            "n. 大二学生"
-        ],
-        "usphone": "'sɑfəmɔr",
-        "ukphone": "'sɒfəmɔː"
-    },
-    {
-        "name": "junior",
-        "trans": [
-            "n. 大三学生"
-        ],
-        "usphone": "'dʒunɪɚ",
-        "ukphone": "'dʒuːnɪə"
-    },
-    {
-        "name": "senior",
-        "trans": [
-            "n. 大四学生"
-        ],
-        "usphone": "'sinɪɚ",
-        "ukphone": "'siːniər"
-    },
-    {
-        "name": "School",
-        "trans": [
-            "n. 学院"
-        ],
-        "usphone": "skuːl",
-        "ukphone": "skuːl"
-    },
-    {
-        "name": "Department",
-        "trans": [
-            "n. 系"
-        ],
-        "usphone": "dɪˈpɑːrtmənt",
-        "ukphone": "dɪˈpɑːtmənt"
-    },
-    {
-        "name": "Post-graduate student",
-        "trans": [
-            "研究生"
-        ]
-    },
-    {
-        "name": "professor/associate professor",
-        "trans": [
-            "教授/副教授"
-        ]
-    },
-    {
-        "name": "lecturer/senior lecturer",
-        "trans": [
-            "讲师 ，高级讲师"
-        ]
-    },
-    {
-        "name": "assistant professor",
-        "trans": [
-            "助理教授"
-        ],
-        "usphone": "əˈsɪstənt prəˈfɛsər",
-        "ukphone": "əˈsɪstᵊnt prəˈfɛsə"
-    },
-    {
-        "name": "graduate school admission",
-        "trans": [
-            "研究生录取"
-        ]
-    },
-    {
-        "name": "master's and doctoral degrees",
-        "trans": [
-            "硕士和博士学位"
-        ]
-    },
-    {
-        "name": "undergraduate degree",
-        "trans": [
-            "本科学位",
-            "也作 bachelor's"
-        ]
-    },
-    {
-        "name": "grade point average",
-        "trans": [
-            "平均绩点",
-            "也作 GPA"
-        ]
-    },
-    {
-        "name": "Graphic Design",
-        "trans": [
-            "平面设计"
-        ]
-    },
-    {
-        "name": "Industrial Design",
-        "trans": [
-            "工业设计"
-        ]
-    },
-    {
-        "name": "Interior Design",
-        "trans": [
-            "室内设计"
-        ]
-    },
-    {
-        "name": "Architecture",
-        "trans": [
-            "n. 建筑"
-        ],
-        "usphone": "ˈɑrkəˌtɛkʧər",
-        "ukphone": "ˈɑːkɪtɛkʧə"
-    },
-    {
-        "name": "Landscape Architecture",
-        "trans": [
-            "风景园林"
-        ]
-    },
-    {
-        "name": "Urban Design",
-        "trans": [
-            "城市设计"
-        ]
-    },
-    {
-        "name": "Planning",
-        "trans": [
-            "n. 规划"
-        ],
-        "usphone": "ˈplænɪŋ",
-        "ukphone": "ˈplænɪŋ"
-    },
-    {
-        "name": "term",
-        "trans": [
-            "n. 术语"
-        ],
-        "usphone": "tɝm",
-        "ukphone": "tɜːm"
-    },
-    {
-        "name": "freeway",
-        "trans": [
-            "n. 高速公路"
-        ],
-        "usphone": "'friwe",
-        "ukphone": "'friːweɪ"
-    },
-    {
-        "name": "consultants",
-        "trans": [
-            "n. 顾问 ，咨询人员"
-        ]
-    },
-    {
-        "name": "profession",
-        "trans": [
-            "n. 专业 ，行业"
-        ],
-        "usphone": "prə'fɛʃən",
-        "ukphone": "prə'feʃn"
-    },
-    {
-        "name": "health, safety and welfare",
-        "trans": [
-            "幸福 ，福利"
-        ]
-    },
-    {
-        "name": "license",
-        "trans": [
-            "n. 执照"
-        ],
-        "usphone": "'laɪsns",
-        "ukphone": "'laɪsns"
-    },
-    {
-        "name": "developers",
-        "trans": [
-            "n. 开发商"
-        ]
-    },
-    {
-        "name": "studio",
-        "trans": [
-            "n. 工作室"
-        ],
-        "usphone": "'studɪo",
-        "ukphone": "'stjuːdɪəʊ"
-    },
-    {
-        "name": "Structural Engineer",
-        "trans": [
-            "结构工程师"
-        ]
-    },
-    {
-        "name": "Lighting Designer",
-        "trans": [
-            "灯光设计师"
-        ]
-    },
-    {
-        "name": "Mechanical Engineer",
-        "trans": [
-            "机械工程师"
-        ]
-    },
-    {
-        "name": "Architect",
-        "trans": [
-            "n. 建筑师"
-        ],
-        "usphone": "ˈɑːrkɪtekt",
-        "ukphone": "ˈɑːkɪtekt"
-    },
-    {
-        "name": "Drafting Technician",
-        "trans": [
-            "绘图技术员"
-        ]
-    },
-    {
-        "name": "Interior Designer",
-        "trans": [
-            "室内设计师"
-        ]
-    },
-    {
-        "name": "Fire Protection Consultant",
-        "trans": [
-            "消防顾问"
-        ]
-    },
-    {
-        "name": "Electrical Engineer",
-        "trans": [
-            "电气工程师"
-        ]
-    },
-    {
-        "name": "inclusive design",
-        "trans": [
-            "包容性设计"
-        ]
-    },
-    {
-        "name": "universal design",
-        "trans": [
-            "通用设计"
-        ]
-    },
-    {
-        "name": "interact with the public",
-        "trans": [
-            "参与公众互动"
-        ]
-    },
-    {
-        "name": "participatory planning",
-        "trans": [
-            "参与式规划"
-        ]
-    },
-    {
-        "name": "residential density",
-        "trans": [
-            "居住密度"
-        ]
-    },
-    {
-        "name": "set-back of structures from the property line",
-        "trans": [
-            "(用地红线) 建筑退线"
-        ]
-    },
-    {
-        "name": "land-use planning",
-        "trans": [
-            "土地利用规划"
-        ]
-    },
-    {
-        "name": "environmental planning",
-        "trans": [
-            "环境规划"
-        ]
-    },
-    {
-        "name": "transportation planning",
-        "trans": [
-            "交通规划"
-        ]
-    },
-    {
-        "name": "comprehensive planning",
-        "trans": [
-            "总体规划"
-        ]
-    },
-    {
-        "name": "regional planning",
-        "trans": [
-            "区域规划"
-        ]
-    },
-    {
-        "name": "city planning",
-        "trans": [
-            "城市规划"
-        ]
-    },
-    {
-        "name": "historic preservation",
-        "trans": [
-            "保护规划"
-        ]
-    },
-    {
-        "name": "neighborhood planning",
-        "trans": [
-            "小区规划"
-        ]
-    },
-    {
-        "name": "infrastructure",
-        "trans": [
-            "n. 基础设施"
-        ],
-        "usphone": "'ɪnfrə'strʌktʃɚ",
-        "ukphone": "'ɪnfrəˌstrʌktʃər"
-    },
-    {
-        "name": "transportation hub",
-        "trans": [
-            "交通枢纽"
-        ]
-    },
-    {
-        "name": "resilient",
-        "trans": [
-            "adj. 有弹性的"
-        ],
-        "usphone": "rɪ'zɪlɪənt",
-        "ukphone": "rɪ'zɪlɪənt"
-    },
-    {
-        "name": "urban comprehensive planning",
-        "trans": [
-            "城市总体规划"
-        ]
-    },
-    {
-        "name": "urban detailed planning",
-        "trans": [
-            "城市详细规划"
-        ]
-    },
-    {
-        "name": "constructive-detailed plan",
-        "trans": [
-            "修建性详细规划"
-        ]
-    },
-    {
-        "name": "regulatory detailed planning",
-        "trans": [
-            "控制性详细规划"
-        ]
-    },
-    {
-        "name": "utility",
-        "trans": [
-            "n. 公共设施"
-        ],
-        "usphone": "ju'tɪləti",
-        "ukphone": "juː'tɪləti"
-    },
-    {
-        "name": "sidewalk",
-        "trans": [
-            "n. 人行道"
-        ],
-        "usphone": "'saɪdwɔk",
-        "ukphone": "'saɪdwɔːk"
-    },
-    {
-        "name": "zoning",
-        "trans": [
-            "n. 分区"
-        ],
-        "usphone": "ˈzoʊnɪŋ",
-        "ukphone": "ˈzəʊnɪŋ"
-    },
-    {
-        "name": "amenity",
-        "trans": [
-            "n. 便利设施"
-        ],
-        "usphone": "ə'mɛnəti",
-        "ukphone": "ə'menəti"
-    },
-    {
-        "name": "pedestrian",
-        "trans": [
-            "n. 行人"
-        ],
-        "usphone": "pə'dɛstrɪən",
-        "ukphone": "pə'destriən"
-    },
-    {
-        "name": "transit system",
-        "trans": [
-            "交通运输线"
-        ]
-    },
-    {
-        "name": "highway",
-        "trans": [
-            "n. 公路"
-        ],
-        "usphone": "'haɪwe",
-        "ukphone": "'haɪweɪ"
-    },
-    {
-        "name": "bike lane",
-        "trans": [
-            "自行车道"
-        ]
-    },
-    {
-        "name": "freeway",
-        "trans": [
-            "n. 高速公路"
-        ],
-        "usphone": "'friwe",
-        "ukphone": "'friːweɪ"
-    },
-    {
-        "name": "express highway",
-        "trans": [
-            "高速公路"
-        ]
-    },
-    {
-        "name": "intersection",
-        "trans": [
-            "n. 交叉口"
-        ],
-        "usphone": ",ɪntɚ'sɛkʃən",
-        "ukphone": "ˌɪntər'sekʃn"
-    },
-    {
-        "name": "interstate highway",
-        "trans": [
-            "州际公路"
-        ]
-    },
-    {
-        "name": "housing complex",
-        "trans": [
-            "综合住宅区/楼"
-        ]
-    },
-    {
-        "name": "participatory planning",
-        "trans": [
-            "参与式规划"
-        ]
-    },
-    {
-        "name": "human scale",
-        "trans": [
-            "人类尺度"
-        ]
-    },
-    {
-        "name": "context",
-        "trans": [
-            "n. 背景"
-        ],
-        "usphone": "'kɑntɛkst",
-        "ukphone": "'kɑːntekst"
-    },
-    {
-        "name": "structure integrity",
-        "trans": [
-            "结构完整性"
-        ]
-    },
-    {
-        "name": "accessible",
-        "trans": [
-            "adj. 可进入的"
-        ],
-        "usphone": "ək'sɛsəbl",
-        "ukphone": "ək'sesəbl"
-    },
-    {
-        "name": "evacuation",
-        "trans": [
-            "n. 疏散"
-        ],
-        "usphone": "ɪ,vækjʊ'eʃən",
-        "ukphone": "ɪˌvækju'eɪʃn"
-    },
-    {
-        "name": "egress",
-        "trans": [
-            "n. 安全出口"
-        ],
-        "usphone": "'iɡrɛs",
-        "ukphone": "'iːgres"
-    },
-    {
-        "name": "residential architecture",
-        "trans": [
-            "住宅建筑"
-        ]
-    },
-    {
-        "name": "commercial architecture",
-        "trans": [
-            "商业建筑"
-        ]
-    },
-    {
-        "name": "institutional architecture",
-        "trans": [
-            "公共设施类建筑"
-        ]
-    },
-    {
-        "name": "industrial architecture",
-        "trans": [
-            "工业建筑"
-        ]
-    },
-    {
-        "name": "single family home",
-        "trans": [
-            "独栋别墅"
-        ]
-    },
-    {
-        "name": "client",
-        "trans": [
-            "n. 客户"
-        ],
-        "usphone": "'klaɪənt",
-        "ukphone": "'klaɪənt"
-    },
-    {
-        "name": "townhouse",
-        "trans": [
-            "n. 联排别墅"
-        ]
-    },
-    {
-        "name": "downtown",
-        "trans": [
-            "n. 市中心"
-        ],
-        "usphone": "'daʊn'taʊn",
-        "ukphone": "ˌdaun'taun"
-    },
-    {
-        "name": "suburban",
-        "trans": [
-            "adj. 郊外的"
-        ],
-        "usphone": "sə'bɝbən",
-        "ukphone": "sə'bɜːb(ə)n"
-    },
-    {
-        "name": "historic renovation",
-        "trans": [
-            "历史建筑翻新"
-        ]
-    },
-    {
-        "name": "re-use/conversion",
-        "trans": [
-            "转换"
-        ]
-    },
-    {
-        "name": "recycling",
-        "trans": [
-            "n. 回收"
-        ],
-        "usphone": ",ri'saɪklɪŋ",
-        "ukphone": "riː'saɪklɪŋ"
-    },
-    {
-        "name": "historic preservation",
-        "trans": [
-            "历史性保护"
-        ]
-    },
-    {
-        "name": "restoration",
-        "trans": [
-            "n. 修复"
-        ],
-        "usphone": "'rɛstə'reʃən",
-        "ukphone": "ˌrestə'reɪʃn"
-    },
-    {
-        "name": "adaptive reuse",
-        "trans": [
-            "适应性再利用"
-        ]
-    },
-    {
-        "name": "multi-family residential building",
-        "trans": [
-            "多户住宅"
-        ]
-    },
-    {
-        "name": "condominium",
-        "trans": [
-            "n. 公寓 (个人财产)"
-        ],
-        "usphone": ",kɑndə'mɪnɪəm",
-        "ukphone": "ˌkɑːndə'mɪniəm"
-    },
-    {
-        "name": "apartment",
-        "trans": [
-            "n. 公寓 (出租)"
-        ],
-        "usphone": "ə'pɑrtmənt",
-        "ukphone": "ə'pɑːrtmənt"
-    },
-    {
-        "name": "low-income housing",
-        "trans": [
-            "低收入保障房"
-        ]
-    },
-    {
-        "name": "high-rise residential tower",
-        "trans": [
-            "高层住宅"
-        ]
-    },
-    {
-        "name": "retail store",
-        "trans": [
-            "零售商店"
-        ]
-    },
-    {
-        "name": "skyscraper",
-        "trans": [
-            "n. 摩天大楼"
-        ],
-        "usphone": "'skaɪ'skrepɚ",
-        "ukphone": "'skaɪskreɪpər"
-    },
-    {
-        "name": "high-rise",
-        "trans": [
-            "n. 高层建筑"
-        ],
-        "usphone": "'hai'raiz",
-        "ukphone": "'hai'raiz"
-    },
-    {
-        "name": "historic restoration",
-        "trans": [
-            "古建修复"
-        ]
-    },
-    {
-        "name": "concert hall",
-        "trans": [
-            "音乐厅"
-        ]
-    },
-    {
-        "name": "form, space, and order",
-        "trans": [
-            "形式 ，空间和秩序"
-        ]
-    },
-    {
-        "name": "architectural component",
-        "trans": [
-            "建筑构件"
-        ]
-    },
-    {
-        "name": "roof",
-        "trans": [
-            "n. 屋面"
-        ],
-        "usphone": "ruf",
-        "ukphone": "ruːf"
-    },
-    {
-        "name": "ceiling",
-        "trans": [
-            "n. 吊顶"
-        ],
-        "usphone": "'silɪŋ",
-        "ukphone": "'siːlɪŋ"
-    },
-    {
-        "name": "wall",
-        "trans": [
-            "n. 墙"
-        ],
-        "usphone": "wɔl",
-        "ukphone": "wɔːl"
-    },
-    {
-        "name": "window",
-        "trans": [
-            "n. 窗户"
-        ],
-        "usphone": "'wɪndo",
-        "ukphone": "'wɪndəʊ"
-    },
-    {
-        "name": "floor",
-        "trans": [
-            "n. 地板"
-        ],
-        "usphone": "flɔr",
-        "ukphone": "flɔː"
-    },
-    {
-        "name": "mechanical system",
-        "trans": [
-            "机械系统"
-        ]
-    },
-    {
-        "name": "structure",
-        "trans": [
-            "n. 结构"
-        ],
-        "usphone": "'strʌktʃɚ",
-        "ukphone": "'strʌktʃə"
-    },
-    {
-        "name": "foundation",
-        "trans": [
-            "n. 基础"
-        ],
-        "usphone": "faʊn'deʃən",
-        "ukphone": "faʊn'deɪʃ(ə)n"
-    },
-    {
-        "name": "site",
-        "trans": [
-            "n. 场地"
-        ],
-        "usphone": "saɪt",
-        "ukphone": "saɪt"
-    },
-    {
-        "name": "flat roof",
-        "trans": [
-            "平屋顶"
-        ]
-    },
-    {
-        "name": "gable wall",
-        "trans": [
-            "山墙"
-        ]
-    },
-    {
-        "name": "pitched roof",
-        "trans": [
-            "坡屋面"
-        ]
-    },
-    {
-        "name": "ridge",
-        "trans": [
-            "n. 屋脊"
-        ],
-        "usphone": "rɪdʒ",
-        "ukphone": "rɪdʒ"
-    },
-    {
-        "name": "hip",
-        "trans": [
-            "n. 斜脊"
-        ],
-        "usphone": "hɪp",
-        "ukphone": "hɪp"
-    },
-    {
-        "name": "valley",
-        "trans": [
-            "n. 屋面排水沟"
-        ],
-        "usphone": "'væli",
-        "ukphone": "'vælɪ"
-    },
-    {
-        "name": "dormer",
-        "trans": [
-            "n. 老虎窗"
-        ]
-    },
-    {
-        "name": "truss",
-        "trans": [
-            "n. 桁架"
-        ],
-        "usphone": "trʌs",
-        "ukphone": "trʌs"
-    },
-    {
-        "name": "bearing wall",
-        "trans": [
-            "承重墙"
-        ]
-    },
-    {
-        "name": "pilaster",
-        "trans": [
-            "n. 壁柱"
-        ]
-    },
-    {
-        "name": "interior wall",
-        "trans": [
-            "内墙"
-        ]
-    },
-    {
-        "name": "exterior wall",
-        "trans": [
-            "外墙"
-        ]
-    },
-    {
-        "name": "party wall",
-        "trans": [
-            "共用墙"
-        ]
-    },
-    {
-        "name": "shell",
-        "trans": [
-            "n. 表皮"
-        ],
-        "usphone": "ʃɛl",
-        "ukphone": "ʃel"
-    },
-    {
-        "name": "envelope",
-        "trans": [
-            "n. 表皮"
-        ],
-        "usphone": "ˈenvəloʊp",
-        "ukphone": "ˈenvələʊp"
-    },
-    {
-        "name": "stud",
-        "trans": [
-            "n. 立柱"
-        ],
-        "usphone": "stʌd",
-        "ukphone": "stʌd"
-    },
-    {
-        "name": "curtain wall",
-        "trans": [
-            "幕墙"
-        ]
-    },
-    {
-        "name": "panel",
-        "trans": [
-            "n. 嵌板"
-        ],
-        "usphone": "'pænl",
-        "ukphone": "'pænl"
-    },
-    {
-        "name": "mullion",
-        "trans": [
-            "n. （窗户的）竖框，直棂"
-        ]
-    },
-    {
-        "name": "facade",
-        "trans": [
-            "n. 立面"
-        ],
-        "usphone": "fəˈsɑːd",
-        "ukphone": "fəˈsɑːd"
-    },
-    {
-        "name": "fenestration",
-        "trans": [
-            "n. 开洞"
-        ]
-    },
-    {
-        "name": "mortar",
-        "trans": [
-            "n. 砂浆"
-        ],
-        "usphone": "'mɔrtɚ",
-        "ukphone": "'mɔːtə"
-    },
-    {
-        "name": "gypsum/plaster",
-        "trans": [
-            "石膏"
-        ]
-    },
-    {
-        "name": "gravel",
-        "trans": [
-            "n. 碎石"
-        ],
-        "usphone": "'ɡrævl",
-        "ukphone": "'grævl"
-    },
-    {
-        "name": "adobe",
-        "trans": [
-            "n. 土坯"
-        ],
-        "usphone": "'ədobɪ",
-        "ukphone": "ə'doubi"
-    },
-    {
-        "name": "structural clay tile",
-        "trans": [
-            "空心黏土砖"
-        ]
-    },
-    {
-        "name": "cement",
-        "trans": [
-            "n. 水泥"
-        ],
-        "usphone": "sə'mɛnt",
-        "ukphone": "sɪ'ment"
-    },
-    {
-        "name": "aggregate",
-        "trans": [
-            "n. 骨料"
-        ],
-        "usphone": "'æɡrɪɡət; (for v.) æɡrɪˌɡet",
-        "ukphone": "'ægrɪgət; (for v.) ˈægrɪgeɪt"
-    },
-    {
-        "name": "rammed earth",
-        "trans": [
-            "夯土"
-        ]
-    },
-    {
-        "name": "terra cotta",
-        "trans": [
-            "陶"
-        ]
-    },
-    {
-        "name": "concrete",
-        "trans": [
-            "n. 混凝土"
-        ],
-        "usphone": "'kɑŋkrit",
-        "ukphone": "'kɑːŋkriːt"
-    },
-    {
-        "name": "right of way",
-        "trans": [
-            "先行权/路权"
-        ]
-    },
-    {
-        "name": "publicly-accessible open space",
-        "trans": [
-            "公共开放空间"
-        ]
-    },
-    {
-        "name": "civic building",
-        "trans": [
-            "民用房屋"
-        ]
-    },
-    {
-        "name": "urban sprawl",
-        "trans": [
-            "城市蔓延"
-        ]
-    },
-    {
-        "name": "smart growth",
-        "trans": [
-            "精明增长"
-        ]
-    },
-    {
-        "name": "compact city",
-        "trans": [
-            "紧凑城市"
-        ]
-    },
-    {
-        "name": "public space",
-        "trans": [
-            "公共空间"
-        ]
-    },
-    {
-        "name": "livability",
-        "trans": [
-            "n. 宜居性"
-        ]
-    },
-    {
-        "name": "sense of community",
-        "trans": [
-            "社区感"
-        ]
-    },
-    {
-        "name": "urbanity",
-        "trans": [
-            "n. 城市性"
-        ],
-        "usphone": "ɝ'bænəti",
-        "ukphone": "ɜː'bænɪtɪ"
-    },
-    {
-        "name": "sense of place",
-        "trans": [
-            "场所感"
-        ]
-    },
-    {
-        "name": "typology",
-        "trans": [
-            "n. 类型"
-        ]
-    },
-    {
-        "name": "private space",
-        "trans": [
-            "私人空间"
-        ]
-    },
-    {
-        "name": "back yard",
-        "trans": [
-            "后院"
-        ]
-    },
-    {
-        "name": "alley",
-        "trans": [
-            "n. 小巷"
-        ],
-        "usphone": "'æli",
-        "ukphone": "'æli"
-    },
-    {
-        "name": "entrance",
-        "trans": [
-            "n. 入口"
-        ],
-        "usphone": "'ɛntrəns",
-        "ukphone": "'entr(ə)ns"
-    },
-    {
-        "name": "front yard",
-        "trans": [
-            "前院"
-        ]
-    },
-    {
-        "name": "sidewalk",
-        "trans": [
-            "n. 人行道"
-        ],
-        "usphone": "'saɪdwɔk",
-        "ukphone": "'saɪdwɔːk"
-    },
-    {
-        "name": "parking lot",
-        "trans": [
-            "停车场"
-        ]
-    },
-    {
-        "name": "plaza/square",
-        "trans": [
-            "广场"
-        ]
-    },
-    {
-        "name": "pocket park",
-        "trans": [
-            "街心花园"
-        ]
-    },
-    {
-        "name": "street",
-        "trans": [
-            "n. 街道"
-        ],
-        "usphone": "strit",
-        "ukphone": "striːt"
-    },
-    {
-        "name": "park",
-        "trans": [
-            "n. 公园"
-        ],
-        "usphone": "pɑrk",
-        "ukphone": "pɑːk"
-    },
-    {
-        "name": "neighborhood",
-        "trans": [
-            "n. 邻里"
-        ],
-        "usphone": "'nebɚ,hʊd",
-        "ukphone": "'neɪbə,hʊd"
-    },
-    {
-        "name": "CBD",
-        "trans": [
-            "n. 中央商务中心",
-            "（Central Business District）"
-        ]
-    },
-    {
-        "name": "automobile",
-        "trans": [
-            "n. 汽车"
-        ],
-        "usphone": ",ɔtəmə'bil",
-        "ukphone": "'ɔːtəməbiːl"
-    },
-    {
-        "name": "suburban",
-        "trans": [
-            "adj. 郊区的"
-        ],
-        "usphone": "sə'bɝbən",
-        "ukphone": "sə'bɜːb(ə)n"
-    },
-    {
-        "name": "storage",
-        "trans": [
-            "n. 存储"
-        ],
-        "usphone": "'stɔrɪdʒ",
-        "ukphone": "'stɔːrɪdʒ"
-    },
-    {
-        "name": "walkable city/community",
-        "trans": [
-            "步行城市/社区"
-        ]
-    },
-    {
-        "name": "residential density",
-        "trans": [
-            "居住密度"
-        ]
-    },
-    {
-        "name": "street frontage",
-        "trans": [
-            "临街门面"
-        ]
-    },
-    {
-        "name": "placemaking",
-        "trans": [
-            "n. 场所营造"
-        ]
-    },
-    {
-        "name": "floor area ratio",
-        "trans": [
-            "容积率"
-        ]
-    },
-    {
-        "name": "urban renewal",
-        "trans": [
-            "城市更新"
-        ]
-    },
-    {
-        "name": "modernist",
-        "trans": [
-            "n. 现代主义者"
-        ],
-        "usphone": "ˈmɑːdərnɪst",
-        "ukphone": "ˈmɒdənɪst"
-    },
-    {
-        "name": "architectural language",
-        "trans": [
-            "建筑语言"
-        ]
-    },
-    {
-        "name": "modernism",
-        "trans": [
-            "n. 现代主义"
-        ],
-        "usphone": "'mɑdɚnɪzəm",
-        "ukphone": "'mɒd(ə)nɪz(ə)m"
-    },
-    {
-        "name": "physically",
-        "trans": [
-            "adv. 生理地"
-        ],
-        "usphone": "'fɪzɪkli",
-        "ukphone": "'fɪzɪkəllɪ"
-    },
-    {
-        "name": "psychologically",
-        "trans": [
-            "adv. 心理地"
-        ],
-        "usphone": "saɪkə'lɑdʒɪkli",
-        "ukphone": "saɪ'kɒlədʒɪklɪ"
-    },
-    {
-        "name": "shopping mall",
-        "trans": [
-            "大商场"
-        ],
-        "usphone": "ˈʃɑː.pɪŋ mɔːl",
-        "ukphone": "ˈʃɒp.ɪŋ mɔːl"
-    },
-    {
-        "name": "pedestrian zones/auto-free zones/car-free zones",
-        "trans": [
-            "步行区"
-        ]
-    },
-    {
-        "name": "morphology",
-        "trans": [
-            "n. 形态学"
-        ],
-        "usphone": "mɔr'fɑlədʒi",
-        "ukphone": "mɔːr'fɑːlədʒi"
-    },
-    {
-        "name": "accessibility",
-        "trans": [
-            "n. 可达性"
-        ],
-        "usphone": "æk,sɛsə'bɪləti",
-        "ukphone": "ək,sesə'bɪlətɪ"
-    },
-    {
-        "name": "mixed use",
-        "trans": [
-            "混合使用"
-        ]
-    },
-    {
-        "name": "city block",
-        "trans": [
-            "城市街区"
-        ]
-    },
-    {
-        "name": "intimate space",
-        "trans": [
-            "私密空间"
-        ]
-    },
-    {
-        "name": "sustainability",
-        "trans": [
-            "n. 可持续发展"
-        ],
-        "usphone": "sə,stenə'bɪlɪti",
-        "ukphone": "sə,stenə'bɪlɪti"
-    },
-    {
-        "name": "socialize",
-        "trans": [
-            "v. 社交"
-        ],
-        "usphone": "'soʃəlaɪz",
-        "ukphone": "ˈsəʊʃəlaɪz"
-    },
-    {
-        "name": "active participant",
-        "trans": [
-            "积极参与者"
-        ]
-    },
-    {
-        "name": "agricultural land",
-        "trans": [
-            "农业用地"
-        ]
-    },
-    {
-        "name": "habitable",
-        "trans": [
-            "adj. 宜居的"
-        ],
-        "usphone": "'hæbɪtəbl",
-        "ukphone": "'hæbitəbl"
-    },
-    {
-        "name": "natural light",
-        "trans": [
-            "自然光"
-        ]
-    },
-    {
-        "name": "mixed use",
-        "trans": [
-            "混合使用"
-        ]
-    },
-    {
-        "name": "citizen",
-        "trans": [
-            "n. 市民"
-        ],
-        "usphone": "'sɪtɪzn",
-        "ukphone": "'sɪtɪz(ə)n"
-    },
-    {
-        "name": "single family home",
-        "trans": [
-            "独栋别墅"
-        ]
-    },
-    {
-        "name": "pedestrian",
-        "trans": [
-            "n. 行人"
-        ],
-        "usphone": "pə'dɛstrɪən",
-        "ukphone": "pə'destriən"
-    },
-    {
-        "name": "transit system",
-        "trans": [
-            "公共交通"
-        ]
-    },
-    {
-        "name": "privacy",
-        "trans": [
-            "n. 私密性"
-        ],
-        "usphone": "'praɪvəsi",
-        "ukphone": "'privəsi"
-    },
-    {
-        "name": "civil engineer",
-        "trans": [
-            "土木工程师"
-        ]
-    },
-    {
-        "name": "structural engineer",
-        "trans": [
-            "结构工程师"
-        ]
-    },
-    {
-        "name": "mechanical engineer",
-        "trans": [
-            "机械工程师"
-        ]
-    },
-    {
-        "name": "electrical engineer",
-        "trans": [
-            "电气工程师"
-        ]
-    },
-    {
-        "name": "environmental engineer",
-        "trans": [
-            "环境工程师"
-        ]
-    },
-    {
-        "name": "geotechnical engineer",
-        "trans": [
-            "岩石工程师"
-        ]
-    },
-    {
-        "name": "acoustical engineer",
-        "trans": [
-            "声学工程师"
-        ]
-    },
-    {
-        "name": "civil engineering",
-        "trans": [
-            "土木工程"
-        ]
-    },
-    {
-        "name": "infrastructure",
-        "trans": [
-            "n. 基础设施"
-        ],
-        "usphone": "'ɪnfrə'strʌktʃɚ",
-        "ukphone": "'ɪnfrəˌstrʌktʃər"
-    },
-    {
-        "name": "sewer",
-        "trans": [
-            "n. 排水 (污水)"
-        ],
-        "usphone": "'suɚ",
-        "ukphone": "'suːə; 'sjuːə"
-    },
-    {
-        "name": "power",
-        "trans": [
-            "n. 电力"
-        ],
-        "usphone": "'paʊɚ",
-        "ukphone": "'paʊə"
-    },
-    {
-        "name": "drainage",
-        "trans": [
-            "n. 排水 (过量的水)"
-        ],
-        "usphone": "'drenɪdʒ",
-        "ukphone": "'dreɪnɪdʒ"
-    },
-    {
-        "name": "surveying",
-        "trans": [
-            "n. 测绘"
-        ],
-        "usphone": "sɝ'veɪŋ",
-        "ukphone": "sə'veɪɪŋ"
-    },
-    {
-        "name": "foundation",
-        "trans": [
-            "n. 基础"
-        ],
-        "usphone": "faʊn'deʃən",
-        "ukphone": "faʊn'deɪʃ(ə)n"
-    },
-    {
-        "name": "shallow/deep/pile foundation",
-        "trans": [
-            "浅/深/桩基础"
-        ]
-    },
-    {
-        "name": "column",
-        "trans": [
-            "n. 柱子"
-        ],
-        "usphone": "'kɑləm",
-        "ukphone": "'kɑːləm"
-    },
-    {
-        "name": "beam",
-        "trans": [
-            "n. 梁"
-        ],
-        "usphone": "bim",
-        "ukphone": "biːm"
-    },
-    {
-        "name": "concrete",
-        "trans": [
-            "n. 混凝土"
-        ],
-        "usphone": "'kɑŋkrit",
-        "ukphone": "'kɑːŋkriːt"
-    },
-    {
-        "name": "steel",
-        "trans": [
-            "n. 钢"
-        ],
-        "usphone": "stil",
-        "ukphone": "stiːl"
-    },
-    {
-        "name": "wood",
-        "trans": [
-            "n. 木头"
-        ],
-        "usphone": "wʊd",
-        "ukphone": "wʊd"
-    },
-    {
-        "name": "cantilever/overhang",
-        "trans": [
-            "悬挑"
-        ]
-    },
-    {
-        "name": "dead load",
-        "trans": [
-            "恒载 ；静负荷"
-        ]
-    },
-    {
-        "name": "live load",
-        "trans": [
-            "活载荷 ；活负载；动荷"
-        ]
-    },
-    {
-        "name": "environmental load",
-        "trans": [
-            "环境负载"
-        ]
-    },
-    {
-        "name": "compression",
-        "trans": [
-            "n. 压缩"
-        ],
-        "usphone": "kəm'prɛʃən",
-        "ukphone": "kəm'preʃ(ə)n"
-    },
-    {
-        "name": "tension",
-        "trans": [
-            "n. 拉"
-        ],
-        "usphone": "'tɛnʃən",
-        "ukphone": "'tenʃn"
-    },
-    {
-        "name": "bending",
-        "trans": [
-            "n. 弯"
-        ]
-    },
-    {
-        "name": "torsion",
-        "trans": [
-            "n. 扭"
-        ],
-        "usphone": "'tɔrʃən",
-        "ukphone": "'tɔːʃ(ə)n"
-    },
-    {
-        "name": "shear",
-        "trans": [
-            "n. 剪 (shear wall) 剪力墙"
-        ],
-        "usphone": "ʃɪr",
-        "ukphone": "ʃɪr"
-    },
-    {
-        "name": "trabeated structure",
-        "trans": [
-            "梁柱结构"
-        ]
-    },
-    {
-        "name": "post",
-        "trans": [
-            "n. 柱子"
-        ],
-        "usphone": "post",
-        "ukphone": "pəʊst"
-    },
-    {
-        "name": "lintel",
-        "trans": [
-            "n. 梁"
-        ],
-        "usphone": "'lɪntl",
-        "ukphone": "'lɪnt(ə)l"
-    },
-    {
-        "name": "trabeated system",
-        "trans": [
-            "横梁系统"
-        ]
-    },
-    {
-        "name": "vertical",
-        "trans": [
-            "adj. 垂直的"
-        ],
-        "usphone": "'vɝtɪkl",
-        "ukphone": "'vɜːrtɪkl"
-    },
-    {
-        "name": "horizontal",
-        "trans": [
-            "adj. 水平的"
-        ],
-        "usphone": "'hɔrə'zɑntl",
-        "ukphone": "ˌhɔːrə'zɑːntl"
-    },
-    {
-        "name": "beam",
-        "trans": [
-            "n. 梁"
-        ],
-        "usphone": "bim",
-        "ukphone": "biːm"
-    },
-    {
-        "name": "columns,pillars,or posts",
-        "trans": [
-            "柱"
-        ]
-    },
-    {
-        "name": "capitals",
-        "trans": [
-            "n. 柱头"
-        ]
-    },
-    {
-        "name": "load",
-        "trans": [
-            "n. 荷载"
-        ],
-        "usphone": "lod",
-        "ukphone": "loud"
-    },
-    {
-        "name": "truss",
-        "trans": [
-            "n. 桁架"
-        ],
-        "usphone": "trʌs",
-        "ukphone": "trʌs"
-    },
-    {
-        "name": "timber framing",
-        "trans": [
-            "木屋架"
-        ]
-    },
-    {
-        "name": "arcuated structure",
-        "trans": [
-            "拱式结构"
-        ]
-    },
-    {
-        "name": "tensile structure",
-        "trans": [
-            "张拉结构"
-        ]
-    },
-    {
-        "name": "arch",
-        "trans": [
-            "n. 券"
-        ],
-        "usphone": "ɑrtʃ",
-        "ukphone": "ɑːtʃ"
-    },
-    {
-        "name": "vault",
-        "trans": [
-            "n. 拱顶"
-        ],
-        "usphone": "vɔlt",
-        "ukphone": "vɔːlt"
-    },
-    {
-        "name": "barrel vault",
-        "trans": [
-            "筒形拱"
-        ]
-    },
-    {
-        "name": "dome",
-        "trans": [
-            "n. 穹顶"
-        ],
-        "usphone": "dom",
-        "ukphone": "dəʊm"
-    },
-    {
-        "name": "spring line",
-        "trans": [
-            "拱脚线"
-        ]
-    },
-    {
-        "name": "key stone",
-        "trans": [
-            "拱顶石"
-        ]
-    },
-    {
-        "name": "geothermal",
-        "trans": [
-            "adj. 地热的"
-        ],
-        "usphone": ",dʒio'θɝml",
-        "ukphone": "dʒiːə(ʊ)'θɜːm(ə)l"
-    },
-    {
-        "name": "plumbing",
-        "trans": [
-            "n. 管道工程"
-        ],
-        "usphone": "ˈplʌmɪŋ",
-        "ukphone": "ˈplʌmɪŋ"
-    },
-    {
-        "name": "potable water",
-        "trans": [
-            "饮用水"
-        ]
-    },
-    {
-        "name": "sewage",
-        "trans": [
-            "n. 污水"
-        ],
-        "usphone": "'sʊɪdʒ",
-        "ukphone": "'suːɪdʒ"
-    },
-    {
-        "name": "water treatment",
-        "trans": [
-            "水处理"
-        ]
-    },
-    {
-        "name": "heating,ventilating,air conditioning",
-        "trans": [
-            "采暖 ，通风，空调",
-            "也作 HVAC"
-        ]
-    },
-    {
-        "name": "temperature",
-        "trans": [
-            "n. 温度"
-        ],
-        "usphone": "ˈtemprətʃʊər; tɛmpɚ-ˌtʃʊr",
-        "ukphone": "temprətʃə(r)"
-    },
-    {
-        "name": "humidity",
-        "trans": [
-            "n. 湿度"
-        ],
-        "usphone": "hju'mɪdəti",
-        "ukphone": "hjuː'mɪdəti"
-    },
-    {
-        "name": "exhaust pollutant",
-        "trans": [
-            "排出污染物"
-        ]
-    },
-    {
-        "name": "passive system",
-        "trans": [
-            "被动系统"
-        ]
-    },
-    {
-        "name": "ventilate",
-        "trans": [
-            "vt. 通风"
-        ],
-        "usphone": "'vɛntɪlet",
-        "ukphone": "'ventɪleɪt"
-    },
-    {
-        "name": "interior",
-        "trans": [
-            "n. 室内"
-        ],
-        "usphone": "ɪn'tɪrɪɚ",
-        "ukphone": "ɪn'tɪriər"
-    },
-    {
-        "name": "exterior",
-        "trans": [
-            "n. 室外"
-        ],
-        "usphone": "ɪk'stɪrɪɚ",
-        "ukphone": "ɪk'stɪriər"
-    },
-    {
-        "name": "active system",
-        "trans": [
-            "主动式系统"
-        ]
-    },
-    {
-        "name": "interior wall",
-        "trans": [
-            "内墙"
-        ]
-    },
-    {
-        "name": "exterior wall",
-        "trans": [
-            "外墙"
-        ]
-    },
-    {
-        "name": "natural ventilation",
-        "trans": [
-            "自然通风"
-        ]
-    },
-    {
-        "name": "natural lighting",
-        "trans": [
-            "自然照明"
-        ]
-    },
-    {
-        "name": "sun shading device",
-        "trans": [
-            "遮阳装置"
-        ]
-    },
-    {
-        "name": "green roof/rain garden",
-        "trans": [
-            "绿色屋面/雨水花园"
-        ]
-    },
-    {
-        "name": "sun room/greenhouse",
-        "trans": [
-            "阳光房/温室"
-        ]
-    },
-    {
-        "name": "building orientation/air sealing",
-        "trans": [
-            "建筑朝向/气密性"
-        ]
-    },
-    {
-        "name": "solar panel",
-        "trans": [
-            "太阳能板"
-        ]
-    },
-    {
-        "name": "wind turbine",
-        "trans": [
-            "风力涡轮机"
-        ]
-    },
-    {
-        "name": "south facade",
-        "trans": [
-            "南立面"
-        ]
-    },
-    {
-        "name": "structure engineer",
-        "trans": [
-            "结构工程师"
-        ]
-    },
-    {
-        "name": "mechanical engineer",
-        "trans": [
-            "机械工程师"
-        ]
-    },
-    {
-        "name": "elevator",
-        "trans": [
-            "n. 电梯"
-        ],
-        "usphone": "'ɛlɪvetɚ",
-        "ukphone": "'elɪveɪtə"
-    },
-    {
-        "name": "pagoda",
-        "trans": [
-            "n. 宝塔"
-        ],
-        "usphone": "pə'ɡodə",
-        "ukphone": "pə'gəʊdə"
-    },
-    {
-        "name": "escalator",
-        "trans": [
-            "n. 自动扶梯"
-        ],
-        "usphone": "'ɛskə'letɚ",
-        "ukphone": "'eskəleɪtə"
-    },
-    {
-        "name": "horticultural",
-        "trans": [
-            "adj. 园艺"
-        ],
-        "usphone": ",hɔrtɪ'kʌltʃərəl",
-        "ukphone": ",hɔːtɪ'kʌltʃərəl"
-    },
-    {
-        "name": "orchard",
-        "trans": [
-            "n. 果园"
-        ],
-        "usphone": "'ɔrtʃɚd",
-        "ukphone": "'ɔːtʃəd"
-    },
-    {
-        "name": "lodge",
-        "trans": [
-            "n. 乡间小屋"
-        ],
-        "usphone": "lɑdʒ",
-        "ukphone": "lɑːdʒ"
-    },
-    {
-        "name": "term",
-        "trans": [
-            "n. 术语"
-        ],
-        "usphone": "tɝm",
-        "ukphone": "tɜːm"
-    },
-    {
-        "name": "client",
-        "trans": [
-            "n. 客户"
-        ],
-        "usphone": "'klaɪənt",
-        "ukphone": "'klaɪənt"
-    },
-    {
-        "name": "healing landscape",
-        "trans": [
-            "康复性景观"
-        ]
-    },
-    {
-        "name": "restorative landscape",
-        "trans": [
-            "恢复性景观"
-        ]
-    },
-    {
-        "name": "sewage",
-        "trans": [
-            "n. 下水道"
-        ],
-        "usphone": "'sʊɪdʒ",
-        "ukphone": "'suːɪdʒ"
-    },
-    {
-        "name": "cloister",
-        "trans": [
-            "n. 修道院回廊"
-        ],
-        "usphone": "'klɔɪstɚ",
-        "ukphone": "'klɒɪstə"
-    },
-    {
-        "name": "front yard",
-        "trans": [
-            "前院"
-        ]
-    },
-    {
-        "name": "back yard",
-        "trans": [
-            "后院"
-        ]
-    },
-    {
-        "name": "allee",
-        "trans": [
-            "n. 林荫小径"
-        ]
-    },
-    {
-        "name": "alley",
-        "trans": [
-            "n. 小巷"
-        ],
-        "usphone": "'æli",
-        "ukphone": "'æli"
-    },
-    {
-        "name": "orchard",
-        "trans": [
-            "n. 果园"
-        ],
-        "usphone": "'ɔrtʃɚd",
-        "ukphone": "'ɔːtʃəd"
-    },
-    {
-        "name": "bosque",
-        "trans": [
-            "n. 树丛"
-        ]
-    },
-    {
-        "name": "trail",
-        "trans": [
-            "n. 足迹"
-        ],
-        "usphone": "trel",
-        "ukphone": "treɪl"
-    },
-    {
-        "name": "waterfront park",
-        "trans": [
-            "滨水公园"
-        ]
-    },
-    {
-        "name": "residence hall",
-        "trans": [
-            "学生宿舍"
-        ]
-    },
-    {
-        "name": "courtyard",
-        "trans": [
-            "n. 庭院"
-        ],
-        "usphone": "'kɔrtjɑrd",
-        "ukphone": "'kɔːtjɑːd"
-    },
-    {
-        "name": "runoff",
-        "trans": [
-            "n. 径流"
-        ],
-        "usphone": "'rʌnɔf",
-        "ukphone": "'rʌnɒf"
-    },
-    {
-        "name": "marsh",
-        "trans": [
-            "n. 湿地"
-        ],
-        "usphone": "mɑrʃ",
-        "ukphone": "mɑːrʃ"
-    },
-    {
-        "name": "memorial",
-        "trans": [
-            "n. 纪念碑"
-        ],
-        "usphone": "mə'morɪəl",
-        "ukphone": "mə'mɔːrɪəl"
-    },
-    {
-        "name": "axis",
-        "trans": [
-            "n. 市政轴线"
-        ],
-        "usphone": "'æksɪs",
-        "ukphone": "'æksɪs"
-    },
-    {
-        "name": "renovate",
-        "trans": [
-            "vt. 更新"
-        ],
-        "usphone": "'rɛnəvet",
-        "ukphone": "'renəveɪt"
-    },
-    {
-        "name": "urban revitalization",
-        "trans": [
-            "城市更新"
-        ]
-    },
-    {
-        "name": "drainage",
-        "trans": [
-            "n. 排水"
-        ],
-        "usphone": "'drenɪdʒ",
-        "ukphone": "'dreɪnɪdʒ"
-    },
-    {
-        "name": "native material",
-        "trans": [
-            "本地材料"
-        ]
-    },
-    {
-        "name": "acre",
-        "trans": [
-            "n. 英亩"
-        ],
-        "usphone": "'ekɚ",
-        "ukphone": "'eɪkə"
-    },
-    {
-        "name": "restored",
-        "trans": [
-            "v. 恢复修复"
-        ],
-        "usphone": "ri'stɔ:d",
-        "ukphone": "rɪ'stɔːrd"
-    },
-    {
-        "name": "transportation corridor",
-        "trans": [
-            "交通走廊"
-        ]
-    },
-    {
-        "name": "linear",
-        "trans": [
-            "adj. 线性"
-        ],
-        "usphone": "'lɪnɪɚ",
-        "ukphone": "'lɪniər"
-    },
-    {
-        "name": "master plan",
-        "trans": [
-            "总平面"
-        ]
-    },
-    {
-        "name": "site inventory and analysis",
-        "trans": [
-            "场地清点分析"
-        ]
-    },
-    {
-        "name": "drainage",
-        "trans": [
-            "n. 排水"
-        ],
-        "usphone": "'drenɪdʒ",
-        "ukphone": "'dreɪnɪdʒ"
-    },
-    {
-        "name": "existing vegetation",
-        "trans": [
-            "现有植被"
-        ]
-    },
-    {
-        "name": "bubble diagram",
-        "trans": [
-            "泡泡图"
-        ]
-    },
-    {
-        "name": "topography",
-        "trans": [
-            "n. 地势"
-        ],
-        "usphone": "tə'pɑgrəfi",
-        "ukphone": "tə'pɑːgrəfi"
-    },
-    {
-        "name": "blend with",
-        "trans": [
-            "混合 ，融为一体"
-        ]
-    },
-    {
-        "name": "integrate",
-        "trans": [
-            "v. 整合"
-        ],
-        "usphone": "'ɪntɪɡret",
-        "ukphone": "'ɪntɪgreɪt"
-    },
-    {
-        "name": "layout",
-        "trans": [
-            "n. 布局"
-        ],
-        "usphone": "'leaʊt",
-        "ukphone": "'leɪaut"
-    },
-    {
-        "name": "enclose",
-        "trans": [
-            "v. 围合"
-        ],
-        "usphone": "ɪn'kloz",
-        "ukphone": "ɪn'klouz"
-    },
-    {
-        "name": "shelter",
-        "trans": [
-            "n. 庇护所"
-        ],
-        "usphone": "'ʃɛltɚ",
-        "ukphone": "'ʃeltər"
-    },
-    {
-        "name": "circulation",
-        "trans": [
-            "n. 流线"
-        ],
-        "usphone": ",sɝkjə'leʃən",
-        "ukphone": "sɜːkjʊ'leɪʃ(ə)n"
-    },
-    {
-        "name": "step",
-        "trans": [
-            "n. 踏步/台阶"
-        ],
-        "usphone": "stɛp",
-        "ukphone": "step"
-    },
-    {
-        "name": "shrub/bush",
-        "trans": [
-            "灌木"
-        ]
-    },
-    {
-        "name": "groundcover plant",
-        "trans": [
-            "地被植物"
-        ]
-    },
-    {
-        "name": "arbor",
-        "trans": [
-            "n. 藤架"
-        ],
-        "usphone": "'ɑrbɚ",
-        "ukphone": "'ɑːbə"
-    },
-    {
-        "name": "retaining wall",
-        "trans": [
-            "挡土墙"
-        ]
-    },
-    {
-        "name": "canopy",
-        "trans": [
-            "n. 雨棚 ，天棚"
-        ],
-        "usphone": "'kænəpi",
-        "ukphone": "'kænəpi"
-    },
-    {
-        "name": "shade structure",
-        "trans": [
-            "遮阳构筑物"
-        ]
-    },
-    {
-        "name": "coarse, medium and fine",
-        "trans": [
-            "粗糙的 ，中等的，好的"
-        ]
-    },
-    {
-        "name": "belvedere",
-        "trans": [
-            "n. 观景台"
-        ]
-    },
-    {
-        "name": "contour",
-        "trans": [
-            "n. 等高线"
-        ],
-        "usphone": "'kɑntʊr",
-        "ukphone": "'kɑːntur"
-    },
-    {
-        "name": "boulevard",
-        "trans": [
-            "n. 林荫大道"
-        ],
-        "usphone": "ˈbʊləˌvɑrd",
-        "ukphone": "'buːləvɑːd"
-    },
-    {
-        "name": "artificial lighting",
-        "trans": [
-            "人造灯光"
-        ]
-    },
-    {
-        "name": "land form",
-        "trans": [
-            "地形地貌"
-        ]
-    },
-    {
-        "name": "concrete",
-        "trans": [
-            "n. 混凝土"
-        ],
-        "usphone": "'kɑŋkrit",
-        "ukphone": "'kɑːŋkriːt"
-    },
-    {
-        "name": "deflection",
-        "trans": [
-            "n. 偏斜"
-        ],
-        "usphone": "dɪ'flɛkʃən",
-        "ukphone": "dɪ'flekʃ(ə)n"
-    },
-    {
-        "name": "water infiltration",
-        "trans": [
-            "渗水试验"
-        ]
-    },
-    {
-        "name": "construction managers",
-        "trans": [
-            "项目经理"
-        ]
-    },
-    {
-        "name": "estimator",
-        "trans": [
-            "n. 估算师"
-        ]
-    },
-    {
-        "name": "comitas (utilitas)",
-        "trans": [
-            "实用"
-        ]
-    },
-    {
-        "name": "firmitas",
-        "trans": [
-            "n. 坚固"
-        ]
-    },
-    {
-        "name": "venustas",
-        "trans": [
-            "n. 美观"
-        ]
-    },
-    {
-        "name": "commodity",
-        "trans": [
-            "n. 有益 ，适用，有价值"
-        ],
-        "usphone": "kə'mɑdəti",
-        "ukphone": "kə'mɑːdəti"
-    },
-    {
-        "name": "firmness",
-        "trans": [
-            "n. 坚固"
-        ],
-        "usphone": "'fɝmnɪs",
-        "ukphone": "'fɜ:mnɪs"
-    },
-    {
-        "name": "delight",
-        "trans": [
-            "v. 使 ...快乐；n. 乐趣"
-        ],
-        "usphone": "dɪ'laɪt",
-        "ukphone": "dɪ'laɪt"
-    },
-    {
-        "name": "problem identification",
-        "trans": [
-            "问题识别"
-        ]
-    },
-    {
-        "name": "programming",
-        "trans": [
-            "n. 编制任务书"
-        ],
-        "usphone": "'proɡræmɪŋ",
-        "ukphone": "'prəugræmiŋ"
-    },
-    {
-        "name": "research",
-        "trans": [
-            "n. & v. 研究"
-        ],
-        "usphone": "'risɝtʃ",
-        "ukphone": "rɪ'sɜːtʃ; 'riːsɜːtʃ"
-    },
-    {
-        "name": "concept generation",
-        "trans": [
-            "概念生成"
-        ]
-    },
-    {
-        "name": "schematic design",
-        "trans": [
-            "方案设计"
-        ]
-    },
-    {
-        "name": "design development",
-        "trans": [
-            "设计深化"
-        ]
-    },
-    {
-        "name": "bidding/negotiation",
-        "trans": [
-            "投标/谈判"
-        ]
-    },
-    {
-        "name": "construction documents",
-        "trans": [
-            "施工图"
-        ]
-    },
-    {
-        "name": "construction",
-        "trans": [
-            "n. 建设"
-        ],
-        "usphone": "kən'strʌkʃən",
-        "ukphone": "kən'strʌkʃn"
-    },
-    {
-        "name": "project evaluation",
-        "trans": [
-            "项目评估"
-        ]
-    },
-    {
-        "name": "post occupation evaluation",
-        "trans": [
-            "使用后评价"
-        ]
-    },
-    {
-        "name": "building performance",
-        "trans": [
-            "性能"
-        ]
-    },
-    {
-        "name": "interaction",
-        "trans": [
-            "n. 互动 ，交流"
-        ],
-        "usphone": "ˌɪntərˈækʃən",
-        "ukphone": "ˌɪntəˈrækʃən"
-    },
-    {
-        "name": "axonometric drawing",
-        "trans": [
-            "轴测图"
-        ]
-    },
-    {
-        "name": "isometric",
-        "trans": [
-            "n. 正等测"
-        ],
-        "usphone": "ˌaɪsəˈmetrɪk",
-        "ukphone": "ˌaɪsəˈmetrɪk"
-    },
-    {
-        "name": "site plan",
-        "trans": [
-            "总平面"
-        ]
-    },
-    {
-        "name": "elevation",
-        "trans": [
-            "n. 立面图"
-        ],
-        "usphone": ",ɛlɪ'veʃən",
-        "ukphone": ",elɪ'veɪʃ(ə)n"
-    },
-    {
-        "name": "floor plan",
-        "trans": [
-            "平面图"
-        ]
-    },
-    {
-        "name": "section",
-        "trans": [
-            "n. 剖面图"
-        ],
-        "usphone": "'sɛkʃən",
-        "ukphone": "'sekʃn"
-    },
-    {
-        "name": "analysis drawing",
-        "trans": [
-            "分析图"
-        ]
-    },
-    {
-        "name": "perspective drawing",
-        "trans": [
-            "透视图"
-        ]
-    },
-    {
-        "name": "two-point perspective",
-        "trans": [
-            "两点透视"
-        ]
-    },
-    {
-        "name": "length, breadth, width",
-        "trans": [
-            "长度；宽度"
-        ]
-    },
-    {
-        "name": "position",
-        "trans": [
-            "n. 位置"
-        ],
-        "usphone": "pə'zɪʃən",
-        "ukphone": "pə'zɪʃn"
-    },
-    {
-        "name": "motion",
-        "trans": [
-            "n. 移动"
-        ],
-        "usphone": "'moʃən",
-        "ukphone": "'mouʃn"
-    },
-    {
-        "name": "width",
-        "trans": [
-            "n. 宽度 (具体)"
-        ],
-        "usphone": "wɪdθ",
-        "ukphone": "wɪtθ; wɪdθ"
-    },
-    {
-        "name": "three dimensional",
-        "trans": [
-            "三维的"
-        ]
-    },
-    {
-        "name": "length, width, depth and height",
-        "trans": [
-            "长度 、宽度、深度、高度"
-        ]
-    },
-    {
-        "name": "non-dimensional element",
-        "trans": [
-            "无维度元素 (点)",
-            "也作 point"
-        ]
-    },
-    {
-        "name": "two dimensional element",
-        "trans": [
-            "二维元素 (直线和平面)",
-            "（line and plane）"
-        ]
-    },
-    {
-        "name": "three dimensional element",
-        "trans": [
-            "三维元素 (体积和空间)",
-            "（volume and space）"
-        ]
-    },
-    {
-        "name": "four dimension",
-        "trans": [
-            "四维 (时间和运动)",
-            "（time and motion）"
-        ]
-    },
-    {
-        "name": "visual focus",
-        "trans": [
-            "视觉焦点"
-        ]
-    },
-    {
-        "name": "intersection",
-        "trans": [
-            "n. 交叉口 ，十字路口"
-        ],
-        "usphone": ",ɪntɚ'sɛkʃən",
-        "ukphone": "ˌɪntər'sekʃn"
-    },
-    {
-        "name": "static",
-        "trans": [
-            "adj. 静态的"
-        ],
-        "usphone": "'stætɪk",
-        "ukphone": "'stætɪk"
-    },
-    {
-        "name": "tension",
-        "trans": [
-            "n. 张力"
-        ],
-        "usphone": "'tɛnʃən",
-        "ukphone": "'tenʃn"
-    },
-    {
-        "name": "array",
-        "trans": [
-            "n. 阵列"
-        ],
-        "usphone": "ə're",
-        "ukphone": "ə'reɪ"
-    },
-    {
-        "name": "straight",
-        "trans": [
-            "adj. 直的"
-        ],
-        "usphone": "stret",
-        "ukphone": "streɪt"
-    },
-    {
-        "name": "curved",
-        "trans": [
-            "adj. 弯曲的"
-        ],
-        "usphone": "kɜːrvd",
-        "ukphone": "kɜːvd"
-    },
-    {
-        "name": "bent",
-        "trans": [
-            "adj. 弯曲的"
-        ],
-        "usphone": "bɛnt",
-        "ukphone": "bent"
-    },
-    {
-        "name": "irregular",
-        "trans": [
-            "adj. 不规则的"
-        ],
-        "usphone": "ɪ'rɛɡjəlɚ",
-        "ukphone": "ɪ'regjələr"
-    },
-    {
-        "name": "horizontally",
-        "trans": [
-            "adv. 水平地"
-        ]
-    },
-    {
-        "name": "vertically",
-        "trans": [
-            "adv. 竖直地"
-        ],
-        "usphone": "'vɝtɪkli",
-        "ukphone": "'və:tikəli"
-    },
-    {
-        "name": "perpendicular",
-        "trans": [
-            "adj. 垂直的"
-        ],
-        "usphone": "'pɝpən'dɪkjəlɚ",
-        "ukphone": "ˌpɜːrpən'dɪkjələr"
-    },
-    {
-        "name": "triangle",
-        "trans": [
-            "n. 三角形"
-        ],
-        "usphone": "'traɪæŋɡl",
-        "ukphone": "'traɪæŋgl"
-    },
-    {
-        "name": "square",
-        "trans": [
-            "n. 正方形"
-        ],
-        "usphone": "skwɛr",
-        "ukphone": "skweə"
-    },
-    {
-        "name": "circle",
-        "trans": [
-            "n. 圆形"
-        ],
-        "usphone": "'sɝkl",
-        "ukphone": "'sɜːk(ə)l"
-    },
-    {
-        "name": "cube",
-        "trans": [
-            "n. 立方"
-        ],
-        "usphone": "kjʊb",
-        "ukphone": "kjuːb"
-    },
-    {
-        "name": "cylinder",
-        "trans": [
-            "n. 圆柱"
-        ],
-        "usphone": "'sɪlɪndɚ",
-        "ukphone": "'sɪlɪndər"
-    },
-    {
-        "name": "sphere",
-        "trans": [
-            "n. 圆球"
-        ],
-        "usphone": "sfɪr",
-        "ukphone": "sfɪr"
-    },
-    {
-        "name": "hemisphere",
-        "trans": [
-            "n. 半球"
-        ],
-        "usphone": "'hɛmɪsfɪr",
-        "ukphone": "'hemɪsfɪr"
-    },
-    {
-        "name": "cone",
-        "trans": [
-            "n. 圆锥"
-        ],
-        "usphone": "kon",
-        "ukphone": "kəʊn"
-    },
-    {
-        "name": "pyramid",
-        "trans": [
-            "n. 金字塔"
-        ],
-        "usphone": "'pɪrəmɪd",
-        "ukphone": "'pɪrəmɪd"
-    },
-    {
-        "name": "texture",
-        "trans": [
-            "n. 纹理质地"
-        ],
-        "usphone": "'tɛkstʃɚ",
-        "ukphone": "'tekstʃər"
-    },
-    {
-        "name": "orientation",
-        "trans": [
-            "n. 方向"
-        ],
-        "usphone": "orɪɛn'teʃən",
-        "ukphone": "ˌɔːriən'teɪʃn"
-    },
-    {
-        "name": "The Forbidden City",
-        "trans": [
-            "故宫"
-        ]
-    },
-    {
-        "name": "axis",
-        "trans": [
-            "n. 轴线"
-        ],
-        "usphone": "'æksɪs",
-        "ukphone": "'æksɪs"
-    },
-    {
-        "name": "overcast sky",
-        "trans": [
-            "阴天"
-        ]
-    },
-    {
-        "name": "built environment",
-        "trans": [
-            "建成环境"
-        ]
-    },
-    {
-        "name": "perspective",
-        "trans": [
-            "n. 透视图"
-        ],
-        "usphone": "pɚ'spɛktɪv",
-        "ukphone": "pər'spektɪv"
-    },
-    {
-        "name": "additive principle",
-        "trans": [
-            "附加原则"
-        ]
-    },
-    {
-        "name": "subtractive principle",
-        "trans": [
-            "减法原则"
-        ]
-    },
-    {
-        "name": "transformation principle",
-        "trans": [
-            "变形原则"
-        ]
-    },
-    {
-        "name": "balance",
-        "trans": [
-            "n. & v. 平衡"
-        ],
-        "usphone": "'bæləns",
-        "ukphone": "'bæləns"
-    },
-    {
-        "name": "symmetry",
-        "trans": [
-            "n. 对称"
-        ],
-        "usphone": "'sɪmətri",
-        "ukphone": "'sɪmətri"
-    },
-    {
-        "name": "architectural composition",
-        "trans": [
-            "建筑构图"
-        ]
-    },
-    {
-        "name": "asymmetry",
-        "trans": [
-            "n. 不对称"
-        ],
-        "usphone": "e'sɪmɪtri",
-        "ukphone": "ˌ3ɪ'sɪmətri"
-    },
-    {
-        "name": "hierarchy",
-        "trans": [
-            "n. 层级"
-        ],
-        "usphone": "'haɪərɑrki",
-        "ukphone": "'haɪərɑːrki"
-    },
-    {
-        "name": "repetition",
-        "trans": [
-            "n. 重复"
-        ],
-        "usphone": "'rɛpə'tɪʃən",
-        "ukphone": "ˌrepə'tɪʃn"
-    },
-    {
-        "name": "rhythm",
-        "trans": [
-            "n. 韵律"
-        ],
-        "usphone": "'rɪðəm",
-        "ukphone": "'rɪðəm"
-    },
-    {
-        "name": "bay",
-        "trans": [
-            "n. 开间"
-        ],
-        "usphone": "be",
-        "ukphone": "beɪ"
-    },
-    {
-        "name": "layering",
-        "trans": [
-            "n. 分层"
-        ],
-        "usphone": "ˈleərɪŋ",
-        "ukphone": "ˈleɪərɪŋ"
-    },
-    {
-        "name": "reinforce",
-        "trans": [
-            "v. 加强"
-        ],
-        "usphone": ",riɪn'fɔrs",
-        "ukphone": "ˌriːɪn'fɔːrs"
-    },
-    {
-        "name": "hallway",
-        "trans": [
-            "n. 走廊"
-        ],
-        "usphone": "'hɔlwe",
-        "ukphone": "'hɔːlweɪ"
-    },
-    {
-        "name": "form",
-        "trans": [
-            "n. 形式"
-        ],
-        "usphone": "fɔrm",
-        "ukphone": "fɔːm"
-    },
-    {
-        "name": "orientation",
-        "trans": [
-            "n. 方向"
-        ],
-        "usphone": "orɪɛn'teʃən",
-        "ukphone": "ˌɔːriən'teɪʃn"
-    },
-    {
-        "name": "circulation",
-        "trans": [
-            "n. 流通"
-        ],
-        "usphone": ",sɝkjə'leʃən",
-        "ukphone": "sɜːkjʊ'leɪʃ(ə)n"
-    },
-    {
-        "name": "linear",
-        "trans": [
-            "adj. 直线的"
-        ],
-        "usphone": "'lɪnɪɚ",
-        "ukphone": "'lɪniər"
-    },
-    {
-        "name": "topography",
-        "trans": [
-            "n. 地形学"
-        ],
-        "usphone": "tə'pɑgrəfi",
-        "ukphone": "tə'pɑːgrəfi"
-    },
-    {
-        "name": "slope",
-        "trans": [
-            "n. 斜坡"
-        ],
-        "usphone": "slop",
-        "ukphone": "sloup"
-    },
-    {
-        "name": "demolition",
-        "trans": [
-            "n. 拆除"
-        ]
-    },
-    {
-        "name": "proportion",
-        "trans": [
-            "n. 比例"
-        ],
-        "usphone": "prə'pɔrʃən",
-        "ukphone": "prə'pɔːrʃn"
-    },
-    {
-        "name": "deconstruction",
-        "trans": [
-            "n. 解构"
-        ],
-        "usphone": "ˌdikənˈstrʌkʃən",
-        "ukphone": "ˌdi:kən'strʌkʃən"
-    },
-    {
-        "name": "postmodern",
-        "trans": [
-            "adj. 后现代主义"
-        ],
-        "usphone": ",post'mɑdɚn",
-        "ukphone": "pəʊst'mɒdn"
-    },
-    {
-        "name": "appearance",
-        "trans": [
-            "n. 外貌"
-        ],
-        "usphone": "ə'pɪrəns",
-        "ukphone": "ə'pɪər(ə)ns"
-    },
-    {
-        "name": "proportioning",
-        "trans": [
-            "v. 使匀称"
-        ]
-    },
-    {
-        "name": "The Golden Section",
-        "trans": [
-            "黄金分割"
-        ]
-    },
-    {
-        "name": "regulating line",
-        "trans": [
-            "控制线"
-        ]
-    },
-    {
-        "name": "lintel",
-        "trans": [
-            "n. 过梁"
-        ],
-        "usphone": "'lɪntl",
-        "ukphone": "'lɪnt(ə)l"
-    },
-    {
-        "name": "beam",
-        "trans": [
-            "n. 横梁"
-        ],
-        "usphone": "bim",
-        "ukphone": "biːm"
-    },
-    {
-        "name": "vernacular design",
-        "trans": [
-            "乡土设计"
-        ]
-    },
-    {
-        "name": "vernacular",
-        "trans": [
-            "adj. 本地的"
-        ],
-        "usphone": "vɚ'nækjəlɚ",
-        "ukphone": "və'nækjulə"
-    },
-    {
-        "name": "granite",
-        "trans": [
-            "n. 花岗岩"
-        ],
-        "usphone": "'grænɪt",
-        "ukphone": "'grænɪt"
-    },
-    {
-        "name": "limestone",
-        "trans": [
-            "n. 石灰岩"
-        ],
-        "usphone": "'laɪmston",
-        "ukphone": "'laɪmstoun"
-    },
-    {
-        "name": "mortar",
-        "trans": [
-            "n. 砂浆"
-        ],
-        "usphone": "'mɔrtɚ",
-        "ukphone": "'mɔːtə"
-    },
-    {
-        "name": "arch",
-        "trans": [
-            "n. 券"
-        ],
-        "usphone": "ɑrtʃ",
-        "ukphone": "ɑːtʃ"
-    },
-    {
-        "name": "vault",
-        "trans": [
-            "n. 拱"
-        ],
-        "usphone": "vɔlt",
-        "ukphone": "vɔːlt"
-    },
-    {
-        "name": "barrel vault",
-        "trans": [
-            "筒形拱"
-        ]
-    },
-    {
-        "name": "dome",
-        "trans": [
-            "n. 穹顶"
-        ],
-        "usphone": "dom",
-        "ukphone": "dəʊm"
-    },
-    {
-        "name": "spring line",
-        "trans": [
-            "拱脚线"
-        ]
-    },
-    {
-        "name": "secular",
-        "trans": [
-            "adj. 世俗的"
-        ],
-        "usphone": "'sɛkjəlɚ",
-        "ukphone": "'sekjələr"
-    },
-    {
-        "name": "castle",
-        "trans": [
-            "n. 城堡"
-        ],
-        "usphone": "'kæsl",
-        "ukphone": "'kɑːs(ə)l"
-    },
-    {
-        "name": "cable",
-        "trans": [
-            "n. 电缆"
-        ],
-        "usphone": "'kebl",
-        "ukphone": "'keɪbl"
-    },
-    {
-        "name": "cathedral",
-        "trans": [
-            "n. 教堂"
-        ],
-        "usphone": "kə'θidrəl",
-        "ukphone": "kə'θiːdr(ə)l"
-    },
-    {
-        "name": "Renaissance",
-        "trans": [
-            "n. 文艺复兴"
-        ],
-        "usphone": "rɪˈneɪsns",
-        "ukphone": "rɪˈneɪsns"
-    },
-    {
-        "name": "baroque",
-        "trans": [
-            "n. 巴洛克风格"
-        ],
-        "usphone": "bəˈroʊk",
-        "ukphone": "bəˈrɒk"
-    },
-    {
-        "name": "Neo-Classicism",
-        "trans": [
-            "n. 新古典主义"
-        ]
-    },
-    {
-        "name": "prefabricated",
-        "trans": [
-            "adj. 预制的"
-        ],
-        "usphone": ",pri'fæbrɪketɪd",
-        "ukphone": "ˌpriː'fæbrɪkeɪtɪd"
-    },
-    {
-        "name": "parameter",
-        "trans": [
-            "n. 参数"
-        ],
-        "usphone": "pə'ræmɪtɚ",
-        "ukphone": "pə'ræmɪtər"
-    },
-    {
-        "name": "axis",
-        "trans": [
-            "n. 轴线"
-        ],
-        "usphone": "'æksɪs",
-        "ukphone": "'æksɪs"
-    },
-    {
-        "name": "courtyard",
-        "trans": [
-            "n. 庭院"
-        ],
-        "usphone": "'kɔrtjɑrd",
-        "ukphone": "'kɔːtjɑːd"
-    },
-    {
-        "name": "hierarchy",
-        "trans": [
-            "n. 等级"
-        ],
-        "usphone": "'haɪərɑrki",
-        "ukphone": "'haɪərɑːrki"
-    },
-    {
-        "name": "site selection",
-        "trans": [
-            "选址"
-        ]
-    },
-    {
-        "name": "pavilion",
-        "trans": [
-            "n. 亭"
-        ],
-        "usphone": "pə'vɪlɪən",
-        "ukphone": "pə'vɪljən"
-    },
-    {
-        "name": "pagoda",
-        "trans": [
-            "n. 塔"
-        ],
-        "usphone": "pə'ɡodə",
-        "ukphone": "pə'gəʊdə"
-    },
-    {
-        "name": "scale",
-        "trans": [
-            "n. 规模"
-        ],
-        "usphone": "skel",
-        "ukphone": "skeɪl"
-    },
-    {
-        "name": "The Forbidden City",
-        "trans": [
-            "紫禁城"
-        ]
-    },
-    {
-        "name": "720,000 square meters 720000",
-        "trans": [
-            "72万平方米"
-        ]
-    },
-    {
-        "name": "secular",
-        "trans": [
-            "adj. 世俗的"
-        ],
-        "usphone": "'sɛkjəlɚ",
-        "ukphone": "'sekjələr"
-    },
-    {
-        "name": "pavilion",
-        "trans": [
-            "n. 亭"
-        ],
-        "usphone": "pə'vɪlɪən",
-        "ukphone": "pə'vɪljən"
-    },
-    {
-        "name": "square",
-        "trans": [
-            "n. 正方形"
-        ],
-        "usphone": "skwɛr",
-        "ukphone": "skweə"
-    },
-    {
-        "name": "triangle",
-        "trans": [
-            "n. 三角形"
-        ],
-        "usphone": "'traɪæŋɡl",
-        "ukphone": "'traɪæŋgl"
-    },
-    {
-        "name": "column",
-        "trans": [
-            "n. 圆柱"
-        ],
-        "usphone": "'kɑləm",
-        "ukphone": "'kɑːləm"
-    },
-    {
-        "name": "waterfront",
-        "trans": [
-            "n. 滨水区"
-        ],
-        "usphone": "'wɔtɚfrʌnt",
-        "ukphone": "'wɔːtəfrʌnt"
-    },
-    {
-        "name": "kiosk",
-        "trans": [
-            "n. 凉亭"
-        ],
-        "usphone": "'kiɑsk",
-        "ukphone": "'kiːɒsk"
-    },
-    {
-        "name": "dormer window",
-        "trans": [
-            "老虎窗"
-        ]
-    },
-    {
-        "name": "elevated",
-        "trans": [
-            "adj. 抬高的"
-        ],
-        "usphone": "'ɛlɪvetɪd",
-        "ukphone": "'eliveitid"
-    },
-    {
-        "name": "belvedere",
-        "trans": [
-            "n. 观景台"
-        ]
-    },
-    {
-        "name": "ruin",
-        "trans": [
-            "n. 遗迹"
-        ],
-        "usphone": "'ruɪn",
-        "ukphone": "'ruːɪn"
-    },
-    {
-        "name": "main ridge",
-        "trans": [
-            "正脊"
-        ]
-    },
-    {
-        "name": "bell and drum tower",
-        "trans": [
-            "钟鼓楼"
-        ]
-    },
-    {
-        "name": "overhanging eave",
-        "trans": [
-            "挑檐"
-        ]
-    },
-    {
-        "name": "handrail",
-        "trans": [
-            "n. 扶手/栏杆"
-        ],
-        "usphone": "ˈhændreɪl",
-        "ukphone": "ˈhændreɪl"
-    },
-    {
-        "name": "railing",
-        "trans": [
-            "n. 扶手/栏杆"
-        ],
-        "usphone": "ˈreɪlɪŋ",
-        "ukphone": "ˈreɪlɪŋ"
-    },
-    {
-        "name": "Confucius Temple",
-        "trans": [
-            "孔庙"
-        ]
-    },
-    {
-        "name": "pagoda",
-        "trans": [
-            "n. 宝塔"
-        ],
-        "usphone": "pə'ɡodə",
-        "ukphone": "pə'gəʊdə"
-    },
-    {
-        "name": "metaphor",
-        "trans": [
-            "n. 暗喻"
-        ],
-        "usphone": "'mɛtəfɚ",
-        "ukphone": "'metəfər"
-    },
-    {
-        "name": "cottage",
-        "trans": [
-            "n. 小别墅"
-        ],
-        "usphone": "'kɑtɪdʒ",
-        "ukphone": "'kɒtɪdʒ"
-    },
-    {
-        "name": "intimacy",
-        "trans": [
-            "n. 隐私"
-        ],
-        "usphone": "'ɪntɪməsi",
-        "ukphone": "'ɪntɪməsɪ"
-    },
-    {
-        "name": "permeable",
-        "trans": [
-            "adj. 有渗透性的"
-        ],
-        "usphone": "'pɝmɪəbl",
-        "ukphone": "'pɜːmɪəb(ə)l"
-    },
-    {
-        "name": "explicit",
-        "trans": [
-            "adj. 明确的"
-        ],
-        "usphone": "ɪk'splɪsɪt",
-        "ukphone": "ɪk'splɪsɪt"
-    },
-    {
-        "name": "realm",
-        "trans": [
-            "n. 领域"
-        ],
-        "usphone": "rɛlm",
-        "ukphone": "relm"
-    },
-    {
-        "name": "adjacent",
-        "trans": [
-            "adj. 邻近的"
-        ],
-        "usphone": "ə'dʒesnt",
-        "ukphone": "ə'dʒeɪsnt"
-    },
-    {
-        "name": "sidewalk",
-        "trans": [
-            "n. 人行道"
-        ],
-        "usphone": "'saɪdwɔk",
-        "ukphone": "'saɪdwɔːk"
-    },
-    {
-        "name": "awning",
-        "trans": [
-            "n. 遮阳棚"
-        ],
-        "usphone": "'ɔnɪŋ",
-        "ukphone": "'ɔːnɪŋ"
-    },
-    {
-        "name": "trellis",
-        "trans": [
-            "n. 植物棚架"
-        ]
-    },
-    {
-        "name": "canopy/arbor",
-        "trans": [
-            "树冠"
-        ]
-    },
-    {
-        "name": "client",
-        "trans": [
-            "n. 客户"
-        ],
-        "usphone": "'klaɪənt",
-        "ukphone": "'klaɪənt"
-    },
-    {
-        "name": "mortar",
-        "trans": [
-            "n. 灰浆"
-        ],
-        "usphone": "'mɔrtɚ",
-        "ukphone": "'mɔːtə"
-    },
-    {
-        "name": "potted plant",
-        "trans": [
-            "盆栽"
-        ]
-    },
-    {
-        "name": "transit stop",
-        "trans": [
-            "公共交通停车点"
-        ]
-    },
-    {
-        "name": "pedestrian",
-        "trans": [
-            "n. 行人"
-        ],
-        "usphone": "pə'dɛstrɪən",
-        "ukphone": "pə'destriən"
-    },
-    {
-        "name": "kiosk",
-        "trans": [
-            "n. 公用电话亭"
-        ],
-        "usphone": "'kiɑsk",
-        "ukphone": "'kiːɒsk"
-    },
-    {
-        "name": "linger",
-        "trans": [
-            "vi. 徘徊"
-        ],
-        "usphone": "'lɪŋɡɚ",
-        "ukphone": "'lɪŋgər"
-    },
-    {
-        "name": "permeable",
-        "trans": [
-            "adj. 有渗透性"
-        ],
-        "usphone": "'pɝmɪəbl",
-        "ukphone": "'pɜːmɪəb(ə)l"
-    },
-    {
-        "name": "retrofit",
-        "trans": [
-            "vt. 翻新"
-        ],
-        "usphone": "'rɛtrofɪt",
-        "ukphone": "'retrəʊfɪt"
-    },
-    {
-        "name": "townhouse",
-        "trans": [
-            "n. 联排住宅"
-        ]
-    },
-    {
-        "name": "context",
-        "trans": [
-            "n. 文脉"
-        ],
-        "usphone": "'kɑntɛkst",
-        "ukphone": "'kɑːntekst"
-    },
-    {
-        "name": "permeable",
-        "trans": [
-            "adj. 渗透的"
-        ],
-        "usphone": "'pɝmɪəbl",
-        "ukphone": "'pɜːmɪəb(ə)l"
-    },
-    {
-        "name": "pedestrian-oriented",
-        "trans": [
-            "adj. 以行人为导向"
-        ]
-    },
-    {
-        "name": "blind",
-        "trans": [
-            "n. 百叶窗"
-        ],
-        "usphone": "blaɪnd",
-        "ukphone": "blaɪnd"
-    },
-    {
-        "name": "visibility",
-        "trans": [
-            "n. 可见性"
-        ],
-        "usphone": "'vɪzə'bɪləti",
-        "ukphone": "vɪzɪ'bɪlɪtɪ"
-    },
-    {
-        "name": "mixed-use building",
-        "trans": [
-            "多功能住宅"
-        ]
-    },
-    {
-        "name": "urban arterial",
-        "trans": [
-            "城市主干道"
-        ]
-    },
-    {
-        "name": "auto-oriented",
-        "trans": [
-            "adj. 汽车导向的"
-        ]
-    },
-    {
-        "name": "contextualism",
-        "trans": [
-            "n. 文脉主义"
-        ]
-    },
-    {
-        "name": "traffic calming",
-        "trans": [
-            "交通稳静化"
-        ]
-    },
-    {
-        "name": "geometry",
-        "trans": [
-            "n. 几何学"
-        ],
-        "usphone": "dʒɪ'ɑmətri",
-        "ukphone": "dʒi'ɑːmətri"
-    },
-    {
-        "name": "dimension",
-        "trans": [
-            "n. 维度"
-        ],
-        "usphone": "dəˈmɛnʃən, daɪ-",
-        "ukphone": "dɪ'menʃn"
-    },
-    {
-        "name": "pedestrian",
-        "trans": [
-            "n. 行人"
-        ],
-        "usphone": "pə'dɛstrɪən",
-        "ukphone": "pə'destriən"
-    },
-    {
-        "name": "curb",
-        "trans": [
-            "n. 路边石"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "street grid",
-        "trans": [
-            "街道方格网"
-        ]
-    },
-    {
-        "name": "block",
-        "trans": [
-            "n. 街区"
-        ],
-        "usphone": "blɑk",
-        "ukphone": "blɑːk"
-    },
-    {
-        "name": "short block",
-        "trans": [
-            "小街区"
-        ]
-    },
-    {
-        "name": "superblock",
-        "trans": [
-            "n. 超级街区"
-        ]
-    },
-    {
-        "name": "cul-de-sacs",
-        "trans": [
-            "n. 尽端路"
-        ]
-    },
-    {
-        "name": "turning radius",
-        "trans": [
-            "转弯半径"
-        ]
-    },
-    {
-        "name": "feet",
-        "trans": [
-            "n. 英尺"
-        ],
-        "usphone": "fiːt",
-        "ukphone": "fiːt"
-    },
-    {
-        "name": "intersection",
-        "trans": [
-            "n. 交叉口"
-        ],
-        "usphone": ",ɪntɚ'sɛkʃən",
-        "ukphone": "ˌɪntər'sekʃn"
-    },
-    {
-        "name": "roundabout",
-        "trans": [
-            "n. 环岛"
-        ],
-        "usphone": "'raʊndəbaʊt",
-        "ukphone": "'raʊndəbaʊt"
-    },
-    {
-        "name": "crosswalk",
-        "trans": [
-            "n. 人行横道"
-        ]
-    },
-    {
-        "name": "inch",
-        "trans": [
-            "n. 英寸"
-        ],
-        "usphone": "ɪntʃ",
-        "ukphone": "ɪn(t)ʃ"
-    },
-    {
-        "name": "pavement",
-        "trans": [
-            "n. 铺装"
-        ],
-        "usphone": "'pevmənt",
-        "ukphone": "'peɪvm(ə)nt"
-    },
-    {
-        "name": "speed hump",
-        "trans": [
-            "减速丘"
-        ]
-    },
-    {
-        "name": "transportation corridor",
-        "trans": [
-            "交通走廊"
-        ]
-    },
-    {
-        "name": "on-street parking",
-        "trans": [
-            "沿街停车"
-        ]
-    },
-    {
-        "name": "vehicle",
-        "trans": [
-            "n. 车辆"
-        ],
-        "usphone": "ˈviəkəl",
-        "ukphone": "'viːəkl"
-    },
-    {
-        "name": "buffer",
-        "trans": [
-            "vt. 缓冲"
-        ],
-        "usphone": "'bʌfɚ",
-        "ukphone": "'bʌfə"
-    },
-    {
-        "name": "loading",
-        "trans": [
-            "n. 装货；装载"
-        ]
-    },
-    {
-        "name": "steep",
-        "trans": [
-            "adj. 陡峭的"
-        ],
-        "usphone": "stip",
-        "ukphone": "stiːp"
-    },
-    {
-        "name": "topography",
-        "trans": [
-            "n. 地形"
-        ],
-        "usphone": "tə'pɑgrəfi",
-        "ukphone": "tə'pɑːgrəfi"
-    },
-    {
-        "name": "mass transit",
-        "trans": [
-            "公共交通"
-        ]
-    },
-    {
-        "name": "universal design",
-        "trans": [
-            "通用设计"
-        ]
-    },
-    {
-        "name": "ramp",
-        "trans": [
-            "n. 斜坡"
-        ],
-        "usphone": "ræmp",
-        "ukphone": "ræmp"
-    },
-    {
-        "name": "universal access",
-        "trans": [
-            "无障碍设计"
-        ]
-    },
-    {
-        "name": "porch",
-        "trans": [
-            "n. 门廊"
-        ],
-        "usphone": "pɔrtʃ",
-        "ukphone": "pɔːtʃ"
-    },
-    {
-        "name": "street vendor",
-        "trans": [
-            "街头小贩"
-        ]
-    },
-    {
-        "name": "node",
-        "trans": [
-            "n. 节点"
-        ],
-        "usphone": "nod",
-        "ukphone": "nəʊd"
-    },
-    {
-        "name": "stairwell",
-        "trans": [
-            "n. 楼梯间"
-        ],
-        "usphone": "ˈsterwel",
-        "ukphone": "ˈsteəwel"
-    },
-    {
-        "name": "code",
-        "trans": [
-            "n. 代码"
-        ],
-        "usphone": "kod",
-        "ukphone": "koud"
-    },
-    {
-        "name": "adjacent",
-        "trans": [
-            "adj. 邻近的"
-        ],
-        "usphone": "ə'dʒesnt",
-        "ukphone": "ə'dʒeɪsnt"
-    },
-    {
-        "name": "elevator core",
-        "trans": [
-            "电梯核心"
-        ]
-    },
-    {
-        "name": "energy efficient building",
-        "trans": [
-            "节能建筑"
-        ]
-    },
-    {
-        "name": "green building",
-        "trans": [
-            "绿色建筑"
-        ]
-    },
-    {
-        "name": "sustainable building",
-        "trans": [
-            "可持续建筑"
-        ]
-    },
-    {
-        "name": "net-zero building",
-        "trans": [
-            "净零建筑"
-        ]
-    },
-    {
-        "name": "passive house/building",
-        "trans": [
-            "被动房屋/建筑物"
-        ]
-    },
-    {
-        "name": "demolition",
-        "trans": [
-            "n. 拆除"
-        ],
-        "usphone": ",dɛmə'lɪʃən; ,dimə'lɪʃən",
-        "ukphone": "demə'lɪʃn"
-    },
-    {
-        "name": "walkable community",
-        "trans": [
-            "步行社区"
-        ]
-    },
-    {
-        "name": "recreation",
-        "trans": [
-            "n. 娱乐"
-        ],
-        "usphone": ",rɛkrɪ'eʃən",
-        "ukphone": "ˌrekri'eɪʃn"
-    },
-    {
-        "name": "daylight",
-        "trans": [
-            "n. 日光"
-        ],
-        "usphone": "'delaɪt",
-        "ukphone": "'deɪlaɪt"
-    },
-    {
-        "name": "artificial lighting",
-        "trans": [
-            "人造灯光"
-        ]
-    },
-    {
-        "name": "natural ventilation",
-        "trans": [
-            "自然通风"
-        ]
-    },
-    {
-        "name": "grey water",
-        "trans": [
-            "灰水 (生活用水中污染较轻可再次利 用的水)"
-        ]
-    },
-    {
-        "name": "potable water",
-        "trans": [
-            "饮用水"
-        ]
-    },
-    {
-        "name": "recycling",
-        "trans": [
-            "n. 回收"
-        ],
-        "usphone": ",ri'saɪklɪŋ",
-        "ukphone": "riː'saɪklɪŋ"
-    },
-    {
-        "name": "historic preservation",
-        "trans": [
-            "历史性保护"
-        ]
-    },
-    {
-        "name": "restoration",
-        "trans": [
-            "n. 修复"
-        ],
-        "usphone": "'rɛstə'reʃən",
-        "ukphone": "ˌrestə'reɪʃn"
-    },
-    {
-        "name": "adaptive reuse",
-        "trans": [
-            "适应性"
-        ]
-    },
-    {
-        "name": "intimate",
-        "trans": [
-            "adj. 私密性"
-        ],
-        "usphone": "ˈɪntəmɪt",
-        "ukphone": "'ɪntɪmət"
-    },
-    {
-        "name": "human scale",
-        "trans": [
-            "人体尺度"
-        ]
-    },
-    {
-        "name": "interstate",
-        "trans": [
-            "adj. 州际的"
-        ],
-        "usphone": "'ɪntɚstet",
-        "ukphone": "'ɪntərsteɪt"
-    },
-    {
-        "name": "convention center",
-        "trans": [
-            "会展中心"
-        ]
-    },
-    {
-        "name": "air well",
-        "trans": [
-            "通风井"
-        ]
-    },
-    {
-        "name": "mechanical ventilation",
-        "trans": [
-            "机械通风"
-        ]
-    },
-    {
-        "name": "right-of-way",
-        "trans": [
-            "n. 路权"
-        ]
-    },
-    {
-        "name": "backfill",
-        "trans": [
-            "n. & v. 回填"
-        ]
-    },
-    {
-        "name": "insulation",
-        "trans": [
-            "n. 保温"
-        ],
-        "usphone": ",ɪnsə'leʃən",
-        "ukphone": "ɪnsjʊ'leɪʃ(ə)n"
-    },
-    {
-        "name": "R-value",
-        "trans": [
-            "n. 热阻"
-        ]
-    },
-    {
-        "name": "air tightness",
-        "trans": [
-            "密封性"
-        ]
-    },
-    {
-        "name": "passive heating, passive cooling, passive lighting",
-        "trans": [
-            "被动加热 、被动冷却、被动照明"
-        ]
-    },
-    {
-        "name": "regionalism",
-        "trans": [
-            "n. 地区主义"
-        ]
-    },
-    {
-        "name": "mild",
-        "trans": [
-            "adj. 温和的"
-        ],
-        "usphone": "maɪld",
-        "ukphone": "maɪld"
-    },
-    {
-        "name": "massive",
-        "trans": [
-            "adj. 厚重的"
-        ],
-        "usphone": "'mæsɪv",
-        "ukphone": "'mæsɪv"
-    },
-    {
-        "name": "time-lag effect",
-        "trans": [
-            "时滞效应"
-        ]
-    },
-    {
-        "name": "solar radiation",
-        "trans": [
-            "太阳辐射"
-        ]
-    },
-    {
-        "name": "diffuse",
-        "trans": [
-            "adj. 弥漫的"
-        ],
-        "usphone": "dɪ'fjus",
-        "ukphone": "dɪ'fjuːz"
-    },
-    {
-        "name": "flat",
-        "trans": [
-            "n. 公寓"
-        ],
-        "usphone": "flæt",
-        "ukphone": "flæt"
-    },
-    {
-        "name": "clustered",
-        "trans": [
-            "adj. 组团的"
-        ]
-    },
-    {
-        "name": "humid",
-        "trans": [
-            "adj. 潮湿的"
-        ],
-        "usphone": "'hjumɪd",
-        "ukphone": "'hjuːmɪd"
-    },
-    {
-        "name": "evaporative cooling",
-        "trans": [
-            "蒸发冷却"
-        ]
-    },
-    {
-        "name": "direct solar radiation",
-        "trans": [
-            "直接太阳辐射"
-        ]
-    },
-    {
-        "name": "ventilation",
-        "trans": [
-            "n. 通风"
-        ],
-        "usphone": ",vɛntl'eʃən",
-        "ukphone": "ˌventɪ'leɪʃn"
-    },
-    {
-        "name": "winds scoop",
-        "trans": [
-            "招风斗"
-        ]
-    },
-    {
-        "name": "overhang",
-        "trans": [
-            "n. 悬挑"
-        ],
-        "usphone": ",ovɚ'hæŋ",
-        "ukphone": "əʊvə'hæŋ"
-    },
-    {
-        "name": "shutter",
-        "trans": [
-            "n. 百叶窗"
-        ],
-        "usphone": "'ʃʌtɚ",
-        "ukphone": "'ʃʌtə"
-    },
-    {
-        "name": "ceiling",
-        "trans": [
-            "n. 天花板"
-        ],
-        "usphone": "'silɪŋ",
-        "ukphone": "'siːlɪŋ"
-    },
-    {
-        "name": "clerestory window",
-        "trans": [
-            "高侧窗"
-        ]
-    },
-    {
-        "name": "gabled roof",
-        "trans": [
-            "人字形坡屋顶"
-        ]
-    },
-    {
-        "name": "bay window",
-        "trans": [
-            "飘窗"
-        ]
-    },
-    {
-        "name": "surface-area-to-volume ratio",
-        "trans": [
-            "体形系数"
-        ]
-    },
-    {
-        "name": "thermal resistance",
-        "trans": [
-            "热阻"
-        ]
-    },
-    {
-        "name": "greenhouse effect",
-        "trans": [
-            "温室效应"
-        ],
-        "usphone": "ˈɡrinˌhaʊs ɪˈfɛkt",
-        "ukphone": "ˈɡriːnhaʊs ɪˈfɛkt"
-    },
-    {
-        "name": "villa",
-        "trans": [
-            "n. 别墅"
-        ],
-        "usphone": "'vɪlə",
-        "ukphone": "'vɪlə"
-    },
-    {
-        "name": "conservatory",
-        "trans": [
-            "n. 温室暖房"
-        ],
-        "usphone": "kən'sɝvətɔri",
-        "ukphone": "kən'sɜːvət(ə)rɪ"
-    },
-    {
-        "name": "glazing",
-        "trans": [
-            "n. 玻璃"
-        ]
-    },
-    {
-        "name": "thermal mass",
-        "trans": [
-            "蓄热体"
-        ]
-    },
-    {
-        "name": "floor slab",
-        "trans": [
-            "楼板"
-        ]
-    },
-    {
-        "name": "cavity wall",
-        "trans": [
-            "空心墙"
-        ]
-    },
-    {
-        "name": "cross-ventilation",
-        "trans": [
-            "n. 穿堂风"
-        ]
-    },
-    {
-        "name": "active solar",
-        "trans": [
-            "主动式太阳能"
-        ]
-    },
-    {
-        "name": "phase change material",
-        "trans": [
-            "相变材料"
-        ]
-    },
-    {
-        "name": "latent heat",
-        "trans": [
-            "潜热"
-        ]
-    },
-    {
-        "name": "convection",
-        "trans": [
-            "n. 对流"
-        ],
-        "usphone": "kən'vɛkʃən",
-        "ukphone": "kən'vekʃn"
-    },
-    {
-        "name": "clerestory window",
-        "trans": [
-            "天窗"
-        ]
-    },
-    {
-        "name": "trombe wall",
-        "trans": [
-            "特隆布墙（一种被动式太阳能集热墙）"
-        ]
-    },
-    {
-        "name": "coating",
-        "trans": [
-            "n. 涂层"
-        ],
-        "usphone": "'kotɪŋ",
-        "ukphone": "'kəʊtɪŋ"
-    },
-    {
-        "name": "parapet wall",
-        "trans": [
-            "矮墙 ，女儿墙"
-        ]
-    },
-    {
-        "name": "awning",
-        "trans": [
-            "n. 遮阳棚"
-        ],
-        "usphone": "'ɔnɪŋ",
-        "ukphone": "'ɔːnɪŋ"
-    },
-    {
-        "name": "operable window",
-        "trans": [
-            "可操作窗口"
-        ]
-    }
+  {
+    "name": "Environmental Design",
+    "trans": [
+      "环境设计"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmɛntəl dɪˈzaɪn",
+    "ukphone": "ɪnˌvaɪrənˈmɛntəl dɪˈzaɪn"
+  },
+  {
+    "name": "Architecture",
+    "trans": [
+      "n. 建筑学"
+    ],
+    "usphone": "ˈɑrkəˌtɛkʧər",
+    "ukphone": "ˈɑːkɪtɛkʧə"
+  },
+  {
+    "name": "Urban and Regional Planning",
+    "trans": [
+      "城市和区域规划 ，社区和区域规划，城市规划"
+    ]
+  },
+  {
+    "name": "Community and Regional Planning",
+    "trans": [
+      "城市和区域规划 ，社区和区域规划，城市规划"
+    ]
+  },
+  {
+    "name": "city planning",
+    "trans": [
+      "城市和区域规划 ，社区和区域规划，城市规划"
+    ],
+    "usphone": "ˌsɪti ˈplænɪŋ",
+    "ukphone": "ˌsɪti ˈplænɪŋ"
+  },
+  {
+    "name": "Landscape architecture",
+    "trans": [
+      "风景园林"
+    ],
+    "usphone": "ˈlændˌskeɪp ˈɑrkəˌtɛktʃɚ",
+    "ukphone": "ˈlændskeɪp ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "Urban Design",
+    "trans": [
+      "城市设计"
+    ],
+    "usphone": "ˈɝbən dɪˈzaɪn",
+    "ukphone": "ˈɜːbən dɪˈzaɪn"
+  },
+  {
+    "name": "related consultant and engineer",
+    "trans": [
+      "相关顾问和工程师"
+    ]
+  },
+  {
+    "name": "Architecture Aesthetics",
+    "trans": [
+      "建筑美学"
+    ],
+    "usphone": "ˈɑrkəˌtɛktʃɚ ɛsˈθɛtɪks",
+    "ukphone": "ˈɑːkɪtɛktʃə iːsˈθɛtɪks"
+  },
+  {
+    "name": "Sustainable Architecture and passive solar design",
+    "trans": [
+      "可持续建筑与被动式太阳能设计"
+    ]
+  },
+  {
+    "name": "undergraduate student",
+    "trans": [
+      "本科生"
+    ],
+    "usphone": "ˌʌndɚˈɡrædʒuət ˈstudənt",
+    "ukphone": "ˌʌndəˈɡrædʒuət ˈstjuːdənt"
+  },
+  {
+    "name": "freshman",
+    "trans": [
+      "n. 大一学生"
+    ],
+    "usphone": "'frɛʃmən",
+    "ukphone": "'freʃmən"
+  },
+  {
+    "name": "sophomore",
+    "trans": [
+      "n. 大二学生"
+    ],
+    "usphone": "'sɑfəmɔr",
+    "ukphone": "'sɒfəmɔː"
+  },
+  {
+    "name": "junior",
+    "trans": [
+      "n. 大三学生"
+    ],
+    "usphone": "'dʒunɪɚ",
+    "ukphone": "'dʒuːnɪə"
+  },
+  {
+    "name": "senior",
+    "trans": [
+      "n. 大四学生"
+    ],
+    "usphone": "'sinɪɚ",
+    "ukphone": "'siːniər"
+  },
+  {
+    "name": "School",
+    "trans": [
+      "n. 学院"
+    ],
+    "usphone": "skuːl",
+    "ukphone": "skuːl"
+  },
+  {
+    "name": "Department",
+    "trans": [
+      "n. 系"
+    ],
+    "usphone": "dɪˈpɑːrtmənt",
+    "ukphone": "dɪˈpɑːtmənt"
+  },
+  {
+    "name": "Post-graduate student",
+    "trans": [
+      "研究生"
+    ],
+    "usphone": "ˌpoʊstˈɡrædʒuət ˈstudənt",
+    "ukphone": "ˌpəʊstˈɡrædʒuət ˈstjuːdənt"
+  },
+  {
+    "name": "professor/associate professor",
+    "trans": [
+      "教授/副教授"
+    ]
+  },
+  {
+    "name": "lecturer/senior lecturer",
+    "trans": [
+      "讲师 ，高级讲师"
+    ]
+  },
+  {
+    "name": "assistant professor",
+    "trans": [
+      "助理教授"
+    ],
+    "usphone": "əˈsɪstənt prəˈfɛsər",
+    "ukphone": "əˈsɪstᵊnt prəˈfɛsə"
+  },
+  {
+    "name": "graduate school admission",
+    "trans": [
+      "研究生录取"
+    ]
+  },
+  {
+    "name": "master's and doctoral degrees",
+    "trans": [
+      "硕士和博士学位"
+    ]
+  },
+  {
+    "name": "undergraduate degree",
+    "trans": [
+      "本科学位",
+      "也作 bachelor's"
+    ],
+    "usphone": "ˌʌndɚˈɡrædʒuət dɪˈɡri",
+    "ukphone": "ˌʌndəˈɡrædʒuət dɪˈɡriː"
+  },
+  {
+    "name": "grade point average",
+    "trans": [
+      "平均绩点",
+      "也作 GPA"
+    ]
+  },
+  {
+    "name": "Graphic Design",
+    "trans": [
+      "平面设计"
+    ],
+    "usphone": "ˌɡræfɪk dɪˈzaɪn",
+    "ukphone": "ˌɡræfɪk dɪˈzaɪn"
+  },
+  {
+    "name": "Industrial Design",
+    "trans": [
+      "工业设计"
+    ],
+    "usphone": "ɪnˈdʌstriəl dɪˈzaɪn",
+    "ukphone": "ɪnˈdʌstriəl dɪˈzaɪn"
+  },
+  {
+    "name": "Interior Design",
+    "trans": [
+      "室内设计"
+    ],
+    "usphone": "ɪnˈtɪriɚ dɪˈzaɪn",
+    "ukphone": "ɪnˈtɪəriə dɪˈzaɪn"
+  },
+  {
+    "name": "Architecture",
+    "trans": [
+      "n. 建筑"
+    ],
+    "usphone": "ˈɑrkəˌtɛkʧər",
+    "ukphone": "ˈɑːkɪtɛkʧə"
+  },
+  {
+    "name": "Landscape Architecture",
+    "trans": [
+      "风景园林"
+    ],
+    "usphone": "ˈlændˌskeɪp ˈɑrkəˌtɛktʃɚ",
+    "ukphone": "ˈlændskeɪp ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "Urban Design",
+    "trans": [
+      "城市设计"
+    ],
+    "usphone": "ˈɝbən dɪˈzaɪn",
+    "ukphone": "ˈɜːbən dɪˈzaɪn"
+  },
+  {
+    "name": "Planning",
+    "trans": [
+      "n. 规划"
+    ],
+    "usphone": "ˈplænɪŋ",
+    "ukphone": "ˈplænɪŋ"
+  },
+  {
+    "name": "term",
+    "trans": [
+      "n. 术语"
+    ],
+    "usphone": "tɝm",
+    "ukphone": "tɜːm"
+  },
+  {
+    "name": "freeway",
+    "trans": [
+      "n. 高速公路"
+    ],
+    "usphone": "'friwe",
+    "ukphone": "'friːweɪ"
+  },
+  {
+    "name": "consultants",
+    "trans": [
+      "n. 顾问 ，咨询人员"
+    ],
+    "usphone": "kənˈsʌltənts",
+    "ukphone": "kənˈsʌltənts"
+  },
+  {
+    "name": "profession",
+    "trans": [
+      "n. 专业 ，行业"
+    ],
+    "usphone": "prə'fɛʃən",
+    "ukphone": "prə'feʃn"
+  },
+  {
+    "name": "health, safety and welfare",
+    "trans": [
+      "幸福 ，福利"
+    ]
+  },
+  {
+    "name": "license",
+    "trans": [
+      "n. 执照"
+    ],
+    "usphone": "'laɪsns",
+    "ukphone": "'laɪsns"
+  },
+  {
+    "name": "developers",
+    "trans": [
+      "n. 开发商"
+    ],
+    "usphone": "dɪˈvɛləpɚz",
+    "ukphone": "dɪˈvɛləpəz"
+  },
+  {
+    "name": "studio",
+    "trans": [
+      "n. 工作室"
+    ],
+    "usphone": "'studɪo",
+    "ukphone": "'stjuːdɪəʊ"
+  },
+  {
+    "name": "Structural Engineer",
+    "trans": [
+      "结构工程师"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˌɛndʒəˈnɪr",
+    "ukphone": "ˈstrʌktʃərəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "Lighting Designer",
+    "trans": [
+      "灯光设计师"
+    ],
+    "usphone": "ˈlaɪtɪŋ dɪˌzaɪnɚ",
+    "ukphone": "ˈlaɪtɪŋ dɪˌzaɪnə"
+  },
+  {
+    "name": "Mechanical Engineer",
+    "trans": [
+      "机械工程师"
+    ],
+    "usphone": "məˌkænɪkəl ˌɛndʒəˈnɪr",
+    "ukphone": "mɪˌkænɪkəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "Architect",
+    "trans": [
+      "n. 建筑师"
+    ],
+    "usphone": "ˈɑːrkɪtekt",
+    "ukphone": "ˈɑːkɪtekt"
+  },
+  {
+    "name": "Drafting Technician",
+    "trans": [
+      "绘图技术员"
+    ],
+    "usphone": "ˈdræftɪŋ tɛkˈnɪʃən",
+    "ukphone": "ˈdrɑːftɪŋ tɛkˈnɪʃən"
+  },
+  {
+    "name": "Interior Designer",
+    "trans": [
+      "室内设计师"
+    ],
+    "usphone": "ɪnˈtɪriɚ dɪˈzaɪnɚ",
+    "ukphone": "ɪnˈtɪəriə dɪˈzaɪnə"
+  },
+  {
+    "name": "Fire Protection Consultant",
+    "trans": [
+      "消防顾问"
+    ]
+  },
+  {
+    "name": "Electrical Engineer",
+    "trans": [
+      "电气工程师"
+    ],
+    "usphone": "ɪˈlɛktrɪkəl ˌɛndʒəˈnɪr",
+    "ukphone": "ɪˈlɛktrɪkəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "inclusive design",
+    "trans": [
+      "包容性设计"
+    ],
+    "usphone": "ɪnˈklusɪv dɪˈzaɪn",
+    "ukphone": "ɪnˈkluːsɪv dɪˈzaɪn"
+  },
+  {
+    "name": "universal design",
+    "trans": [
+      "通用设计"
+    ],
+    "usphone": "ˌjunəˈvɝsəl dɪˈzaɪn",
+    "ukphone": "ˌjuːnɪˈvɜːsəl dɪˈzaɪn"
+  },
+  {
+    "name": "interact with the public",
+    "trans": [
+      "参与公众互动"
+    ]
+  },
+  {
+    "name": "participatory planning",
+    "trans": [
+      "参与式规划"
+    ],
+    "usphone": "pɑrˈtɪsəpəˌtɔri ˈplænɪŋ",
+    "ukphone": "pɑːˌtɪsɪˈpeɪtəri ˈplænɪŋ"
+  },
+  {
+    "name": "residential density",
+    "trans": [
+      "居住密度"
+    ],
+    "usphone": "ˌrɛzɪˈdɛnʃəl ˈdɛnsəti",
+    "ukphone": "ˌrɛzɪˈdɛnʃəl ˈdɛnsəti"
+  },
+  {
+    "name": "set-back of structures from the property line",
+    "trans": [
+      "(用地红线) 建筑退线"
+    ]
+  },
+  {
+    "name": "land-use planning",
+    "trans": [
+      "土地利用规划"
+    ],
+    "usphone": "ˈlænd jus ˌplænɪŋ",
+    "ukphone": "ˈlænd juːs ˌplænɪŋ"
+  },
+  {
+    "name": "environmental planning",
+    "trans": [
+      "环境规划"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmɛntəl ˈplænɪŋ",
+    "ukphone": "ɪnˌvaɪrənˈmɛntəl ˈplænɪŋ"
+  },
+  {
+    "name": "transportation planning",
+    "trans": [
+      "交通规划"
+    ],
+    "usphone": "ˌtrænspɚˈteɪʃən ˈplænɪŋ",
+    "ukphone": "ˌtrænspɔːˈteɪʃən ˈplænɪŋ"
+  },
+  {
+    "name": "comprehensive planning",
+    "trans": [
+      "总体规划"
+    ],
+    "usphone": "ˌkɑmprɪˈhɛnsɪv ˈplænɪŋ",
+    "ukphone": "ˌkɒmprɪˈhɛnsɪv ˈplænɪŋ"
+  },
+  {
+    "name": "regional planning",
+    "trans": [
+      "区域规划"
+    ],
+    "usphone": "ˈridʒənəl ˈplænɪŋ",
+    "ukphone": "ˈriːdʒənəl ˈplænɪŋ"
+  },
+  {
+    "name": "city planning",
+    "trans": [
+      "城市规划"
+    ],
+    "usphone": "ˌsɪti ˈplænɪŋ",
+    "ukphone": "ˌsɪti ˈplænɪŋ"
+  },
+  {
+    "name": "historic preservation",
+    "trans": [
+      "保护规划"
+    ],
+    "usphone": "hɪˈstɔrɪk ˌprɛzɚˈveɪʃən",
+    "ukphone": "hɪˈstɒrɪk ˌprɛzəˈveɪʃən"
+  },
+  {
+    "name": "neighborhood planning",
+    "trans": [
+      "小区规划"
+    ],
+    "usphone": "ˈneɪbɚˌhʊd ˌplænɪŋ",
+    "ukphone": "ˈneɪbəhʊd ˌplænɪŋ"
+  },
+  {
+    "name": "infrastructure",
+    "trans": [
+      "n. 基础设施"
+    ],
+    "usphone": "'ɪnfrə'strʌktʃɚ",
+    "ukphone": "'ɪnfrəˌstrʌktʃər"
+  },
+  {
+    "name": "transportation hub",
+    "trans": [
+      "交通枢纽"
+    ],
+    "usphone": "ˌtrænspɚˈteɪʃən hʌb",
+    "ukphone": "ˌtrænspɔːˈteɪʃən hʌb"
+  },
+  {
+    "name": "resilient",
+    "trans": [
+      "adj. 有弹性的"
+    ],
+    "usphone": "rɪ'zɪlɪənt",
+    "ukphone": "rɪ'zɪlɪənt"
+  },
+  {
+    "name": "urban comprehensive planning",
+    "trans": [
+      "城市总体规划"
+    ]
+  },
+  {
+    "name": "urban detailed planning",
+    "trans": [
+      "城市详细规划"
+    ]
+  },
+  {
+    "name": "constructive-detailed plan",
+    "trans": [
+      "修建性详细规划"
+    ],
+    "usphone": "kənˈstrʌktɪv ˈditeɪld plæn",
+    "ukphone": "kənˈstrʌktɪv ˈdiːteɪld plæn"
+  },
+  {
+    "name": "regulatory detailed planning",
+    "trans": [
+      "控制性详细规划"
+    ]
+  },
+  {
+    "name": "utility",
+    "trans": [
+      "n. 公共设施"
+    ],
+    "usphone": "ju'tɪləti",
+    "ukphone": "juː'tɪləti"
+  },
+  {
+    "name": "sidewalk",
+    "trans": [
+      "n. 人行道"
+    ],
+    "usphone": "'saɪdwɔk",
+    "ukphone": "'saɪdwɔːk"
+  },
+  {
+    "name": "zoning",
+    "trans": [
+      "n. 分区"
+    ],
+    "usphone": "ˈzoʊnɪŋ",
+    "ukphone": "ˈzəʊnɪŋ"
+  },
+  {
+    "name": "amenity",
+    "trans": [
+      "n. 便利设施"
+    ],
+    "usphone": "ə'mɛnəti",
+    "ukphone": "ə'menəti"
+  },
+  {
+    "name": "pedestrian",
+    "trans": [
+      "n. 行人"
+    ],
+    "usphone": "pə'dɛstrɪən",
+    "ukphone": "pə'destriən"
+  },
+  {
+    "name": "transit system",
+    "trans": [
+      "交通运输线"
+    ],
+    "usphone": "ˈtrænzɪt ˌsɪstəm",
+    "ukphone": "ˈtrænzɪt ˌsɪstəm"
+  },
+  {
+    "name": "highway",
+    "trans": [
+      "n. 公路"
+    ],
+    "usphone": "'haɪwe",
+    "ukphone": "'haɪweɪ"
+  },
+  {
+    "name": "bike lane",
+    "trans": [
+      "自行车道"
+    ],
+    "usphone": "ˈbaɪk leɪn",
+    "ukphone": "ˈbaɪk leɪn"
+  },
+  {
+    "name": "freeway",
+    "trans": [
+      "n. 高速公路"
+    ],
+    "usphone": "'friwe",
+    "ukphone": "'friːweɪ"
+  },
+  {
+    "name": "express highway",
+    "trans": [
+      "高速公路"
+    ],
+    "usphone": "ɪkˈsprɛs ˈhaɪˌweɪ",
+    "ukphone": "ɪkˈsprɛs ˈhaɪweɪ"
+  },
+  {
+    "name": "intersection",
+    "trans": [
+      "n. 交叉口"
+    ],
+    "usphone": ",ɪntɚ'sɛkʃən",
+    "ukphone": "ˌɪntər'sekʃn"
+  },
+  {
+    "name": "interstate highway",
+    "trans": [
+      "州际公路"
+    ],
+    "usphone": "ˈɪntɚˌsteɪt ˈhaɪˌweɪ",
+    "ukphone": "ˈɪntəsteɪt ˈhaɪweɪ"
+  },
+  {
+    "name": "housing complex",
+    "trans": [
+      "综合住宅区/楼"
+    ],
+    "usphone": "ˈhaʊzɪŋ ˌkɑmplɛks",
+    "ukphone": "ˈhaʊzɪŋ ˌkɒmplɛks"
+  },
+  {
+    "name": "participatory planning",
+    "trans": [
+      "参与式规划"
+    ],
+    "usphone": "pɑrˈtɪsəpəˌtɔri ˈplænɪŋ",
+    "ukphone": "pɑːˌtɪsɪˈpeɪtəri ˈplænɪŋ"
+  },
+  {
+    "name": "human scale",
+    "trans": [
+      "人类尺度"
+    ],
+    "usphone": "ˌhjumən ˈskeɪl",
+    "ukphone": "ˌhjuːmən ˈskeɪl"
+  },
+  {
+    "name": "context",
+    "trans": [
+      "n. 背景"
+    ],
+    "usphone": "'kɑntɛkst",
+    "ukphone": "'kɑːntekst"
+  },
+  {
+    "name": "structure integrity",
+    "trans": [
+      "结构完整性"
+    ],
+    "usphone": "ˈstrʌktʃɚ ɪnˈtɛɡrəti",
+    "ukphone": "ˈstrʌktʃə ɪnˈtɛɡrəti"
+  },
+  {
+    "name": "accessible",
+    "trans": [
+      "adj. 可进入的"
+    ],
+    "usphone": "ək'sɛsəbl",
+    "ukphone": "ək'sesəbl"
+  },
+  {
+    "name": "evacuation",
+    "trans": [
+      "n. 疏散"
+    ],
+    "usphone": "ɪ,vækjʊ'eʃən",
+    "ukphone": "ɪˌvækju'eɪʃn"
+  },
+  {
+    "name": "egress",
+    "trans": [
+      "n. 安全出口"
+    ],
+    "usphone": "'iɡrɛs",
+    "ukphone": "'iːgres"
+  },
+  {
+    "name": "residential architecture",
+    "trans": [
+      "住宅建筑"
+    ],
+    "usphone": "ˌrɛzɪˈdɛnʃəl ˈɑrkɪˌtɛktʃɚ",
+    "ukphone": "ˌrɛzɪˈdɛnʃəl ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "commercial architecture",
+    "trans": [
+      "商业建筑"
+    ],
+    "usphone": "kəˈmɝʃəl ˈɑrkəˌtɛktʃɚ",
+    "ukphone": "kəˈmɜːʃəl ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "institutional architecture",
+    "trans": [
+      "公共设施类建筑"
+    ],
+    "usphone": "ˌɪnstəˈtuʃənəl ˈɑrkəˌtɛktʃɚ",
+    "ukphone": "ˌɪnstɪˈtjuːʃənəl ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "industrial architecture",
+    "trans": [
+      "工业建筑"
+    ],
+    "usphone": "ɪnˈdʌstriəl ˈɑrkəˌtɛktʃɚ",
+    "ukphone": "ɪnˈdʌstriəl ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "single family home",
+    "trans": [
+      "独栋别墅"
+    ]
+  },
+  {
+    "name": "client",
+    "trans": [
+      "n. 客户"
+    ],
+    "usphone": "'klaɪənt",
+    "ukphone": "'klaɪənt"
+  },
+  {
+    "name": "townhouse",
+    "trans": [
+      "n. 联排别墅"
+    ],
+    "usphone": "ˈtaʊnˌhaʊs",
+    "ukphone": "'taun,haus"
+  },
+  {
+    "name": "downtown",
+    "trans": [
+      "n. 市中心"
+    ],
+    "usphone": "'daʊn'taʊn",
+    "ukphone": "ˌdaun'taun"
+  },
+  {
+    "name": "suburban",
+    "trans": [
+      "adj. 郊外的"
+    ],
+    "usphone": "sə'bɝbən",
+    "ukphone": "sə'bɜːb(ə)n"
+  },
+  {
+    "name": "historic renovation",
+    "trans": [
+      "历史建筑翻新"
+    ],
+    "usphone": "hɪˈstɔrɪk ˌrɛnəˈveɪʃən",
+    "ukphone": "hɪˈstɒrɪk ˌrɛnəˈveɪʃən"
+  },
+  {
+    "name": "re-use/conversion",
+    "trans": [
+      "转换"
+    ]
+  },
+  {
+    "name": "recycling",
+    "trans": [
+      "n. 回收"
+    ],
+    "usphone": ",ri'saɪklɪŋ",
+    "ukphone": "riː'saɪklɪŋ"
+  },
+  {
+    "name": "historic preservation",
+    "trans": [
+      "历史性保护"
+    ],
+    "usphone": "hɪˈstɔrɪk ˌprɛzɚˈveɪʃən",
+    "ukphone": "hɪˈstɒrɪk ˌprɛzəˈveɪʃən"
+  },
+  {
+    "name": "restoration",
+    "trans": [
+      "n. 修复"
+    ],
+    "usphone": "'rɛstə'reʃən",
+    "ukphone": "ˌrestə'reɪʃn"
+  },
+  {
+    "name": "adaptive reuse",
+    "trans": [
+      "适应性再利用"
+    ],
+    "usphone": "əˈdæptɪv riˈjus",
+    "ukphone": "əˈdæptɪv riːˈjuːs"
+  },
+  {
+    "name": "multi-family residential building",
+    "trans": [
+      "多户住宅"
+    ]
+  },
+  {
+    "name": "condominium",
+    "trans": [
+      "n. 公寓 (个人财产)"
+    ],
+    "usphone": ",kɑndə'mɪnɪəm",
+    "ukphone": "ˌkɑːndə'mɪniəm"
+  },
+  {
+    "name": "apartment",
+    "trans": [
+      "n. 公寓 (出租)"
+    ],
+    "usphone": "ə'pɑrtmənt",
+    "ukphone": "ə'pɑːrtmənt"
+  },
+  {
+    "name": "low-income housing",
+    "trans": [
+      "低收入保障房"
+    ],
+    "usphone": "ˌloʊ ˌɪnkʌm ˈhaʊzɪŋ",
+    "ukphone": "ˌləʊ ˌɪnkʌm ˈhaʊzɪŋ"
+  },
+  {
+    "name": "high-rise residential tower",
+    "trans": [
+      "高层住宅"
+    ]
+  },
+  {
+    "name": "retail store",
+    "trans": [
+      "零售商店"
+    ],
+    "usphone": "ˈriteɪl stɔr",
+    "ukphone": "ˈriːteɪl stɔː"
+  },
+  {
+    "name": "skyscraper",
+    "trans": [
+      "n. 摩天大楼"
+    ],
+    "usphone": "'skaɪ'skrepɚ",
+    "ukphone": "'skaɪskreɪpər"
+  },
+  {
+    "name": "high-rise",
+    "trans": [
+      "n. 高层建筑"
+    ],
+    "usphone": "'hai'raiz",
+    "ukphone": "'hai'raiz"
+  },
+  {
+    "name": "historic restoration",
+    "trans": [
+      "古建修复"
+    ],
+    "usphone": "hɪˈstɔrɪk ˌrɛstəˈreɪʃən",
+    "ukphone": "hɪˈstɒrɪk ˌrɛstəˈreɪʃən"
+  },
+  {
+    "name": "concert hall",
+    "trans": [
+      "音乐厅"
+    ],
+    "usphone": "ˈkɑnsɚt ˌhɔl",
+    "ukphone": "ˈkɒnsət ˌhɔːl"
+  },
+  {
+    "name": "form, space, and order",
+    "trans": [
+      "形式 ，空间和秩序"
+    ]
+  },
+  {
+    "name": "architectural component",
+    "trans": [
+      "建筑构件"
+    ],
+    "usphone": "ˌɑrkəˈtɛktʃərəl kəmˈpoʊnənt",
+    "ukphone": "ˌɑːkɪˈtɛktʃərəl kəmˈpəʊnənt"
+  },
+  {
+    "name": "roof",
+    "trans": [
+      "n. 屋面"
+    ],
+    "usphone": "ruf",
+    "ukphone": "ruːf"
+  },
+  {
+    "name": "ceiling",
+    "trans": [
+      "n. 吊顶"
+    ],
+    "usphone": "'silɪŋ",
+    "ukphone": "'siːlɪŋ"
+  },
+  {
+    "name": "wall",
+    "trans": [
+      "n. 墙"
+    ],
+    "usphone": "wɔl",
+    "ukphone": "wɔːl"
+  },
+  {
+    "name": "window",
+    "trans": [
+      "n. 窗户"
+    ],
+    "usphone": "'wɪndo",
+    "ukphone": "'wɪndəʊ"
+  },
+  {
+    "name": "floor",
+    "trans": [
+      "n. 地板"
+    ],
+    "usphone": "flɔr",
+    "ukphone": "flɔː"
+  },
+  {
+    "name": "mechanical system",
+    "trans": [
+      "机械系统"
+    ],
+    "usphone": "məˌkænɪkəl ˈsɪstəm",
+    "ukphone": "mɪˌkænɪkəl ˈsɪstəm"
+  },
+  {
+    "name": "structure",
+    "trans": [
+      "n. 结构"
+    ],
+    "usphone": "'strʌktʃɚ",
+    "ukphone": "'strʌktʃə"
+  },
+  {
+    "name": "foundation",
+    "trans": [
+      "n. 基础"
+    ],
+    "usphone": "faʊn'deʃən",
+    "ukphone": "faʊn'deɪʃ(ə)n"
+  },
+  {
+    "name": "site",
+    "trans": [
+      "n. 场地"
+    ],
+    "usphone": "saɪt",
+    "ukphone": "saɪt"
+  },
+  {
+    "name": "flat roof",
+    "trans": [
+      "平屋顶"
+    ],
+    "usphone": "ˌflæt ˈruf",
+    "ukphone": "ˌflæt ˈruːf"
+  },
+  {
+    "name": "gable wall",
+    "trans": [
+      "山墙"
+    ],
+    "usphone": "ˈɡeɪbəl wɔl",
+    "ukphone": "ˈɡeɪbəl wɔːl"
+  },
+  {
+    "name": "pitched roof",
+    "trans": [
+      "坡屋面"
+    ],
+    "usphone": "ˌpɪtʃt ˈruːf",
+    "ukphone": "ˌpɪtʃt ˈruːf"
+  },
+  {
+    "name": "ridge",
+    "trans": [
+      "n. 屋脊"
+    ],
+    "usphone": "rɪdʒ",
+    "ukphone": "rɪdʒ"
+  },
+  {
+    "name": "hip",
+    "trans": [
+      "n. 斜脊"
+    ],
+    "usphone": "hɪp",
+    "ukphone": "hɪp"
+  },
+  {
+    "name": "valley",
+    "trans": [
+      "n. 屋面排水沟"
+    ],
+    "usphone": "'væli",
+    "ukphone": "'vælɪ"
+  },
+  {
+    "name": "dormer",
+    "trans": [
+      "n. 老虎窗"
+    ],
+    "usphone": "ˈdɔrmɚ",
+    "ukphone": "ˈdɔːmə"
+  },
+  {
+    "name": "truss",
+    "trans": [
+      "n. 桁架"
+    ],
+    "usphone": "trʌs",
+    "ukphone": "trʌs"
+  },
+  {
+    "name": "bearing wall",
+    "trans": [
+      "承重墙"
+    ],
+    "usphone": "ˈbɛrɪŋ ˌwɔl",
+    "ukphone": "ˈbeərɪŋ ˌwɔːl"
+  },
+  {
+    "name": "pilaster",
+    "trans": [
+      "n. 壁柱"
+    ],
+    "usphone": "pɪˈlæstɚ",
+    "ukphone": "pɪˈlæstə"
+  },
+  {
+    "name": "interior wall",
+    "trans": [
+      "内墙"
+    ],
+    "usphone": "ɪnˈtɪriɚ wɔl",
+    "ukphone": "ɪnˈtɪəriə wɔːl"
+  },
+  {
+    "name": "exterior wall",
+    "trans": [
+      "外墙"
+    ],
+    "usphone": "ɪkˈstɪriɚ wɔl",
+    "ukphone": "ɪkˈstɪəriə wɔːl"
+  },
+  {
+    "name": "party wall",
+    "trans": [
+      "共用墙"
+    ],
+    "usphone": "ˌpɑrti ˈwɔl",
+    "ukphone": "ˌpɑːti ˈwɔːl"
+  },
+  {
+    "name": "shell",
+    "trans": [
+      "n. 表皮"
+    ],
+    "usphone": "ʃɛl",
+    "ukphone": "ʃel"
+  },
+  {
+    "name": "envelope",
+    "trans": [
+      "n. 表皮"
+    ],
+    "usphone": "ˈenvəloʊp",
+    "ukphone": "ˈenvələʊp"
+  },
+  {
+    "name": "stud",
+    "trans": [
+      "n. 立柱"
+    ],
+    "usphone": "stʌd",
+    "ukphone": "stʌd"
+  },
+  {
+    "name": "curtain wall",
+    "trans": [
+      "幕墙"
+    ],
+    "usphone": "ˈkɝtən ˌwɔl",
+    "ukphone": "ˈkɜːtən wɔːl"
+  },
+  {
+    "name": "panel",
+    "trans": [
+      "n. 嵌板"
+    ],
+    "usphone": "'pænl",
+    "ukphone": "'pænl"
+  },
+  {
+    "name": "mullion",
+    "trans": [
+      "n. （窗户的）竖框，直棂"
+    ],
+    "usphone": "ˈmʌljən",
+    "ukphone": "ˈmʌliən"
+  },
+  {
+    "name": "facade",
+    "trans": [
+      "n. 立面"
+    ],
+    "usphone": "fəˈsɑːd",
+    "ukphone": "fəˈsɑːd"
+  },
+  {
+    "name": "fenestration",
+    "trans": [
+      "n. 开洞"
+    ],
+    "usphone": "ˌfɛnəˈstreɪʃən",
+    "ukphone": "ˌfɛnɪˈstreɪʃən"
+  },
+  {
+    "name": "mortar",
+    "trans": [
+      "n. 砂浆"
+    ],
+    "usphone": "'mɔrtɚ",
+    "ukphone": "'mɔːtə"
+  },
+  {
+    "name": "gypsum/plaster",
+    "trans": [
+      "石膏"
+    ]
+  },
+  {
+    "name": "gravel",
+    "trans": [
+      "n. 碎石"
+    ],
+    "usphone": "'ɡrævl",
+    "ukphone": "'grævl"
+  },
+  {
+    "name": "adobe",
+    "trans": [
+      "n. 土坯"
+    ],
+    "usphone": "'ədobɪ",
+    "ukphone": "ə'doubi"
+  },
+  {
+    "name": "structural clay tile",
+    "trans": [
+      "空心黏土砖"
+    ]
+  },
+  {
+    "name": "cement",
+    "trans": [
+      "n. 水泥"
+    ],
+    "usphone": "sə'mɛnt",
+    "ukphone": "sɪ'ment"
+  },
+  {
+    "name": "aggregate",
+    "trans": [
+      "n. 骨料"
+    ],
+    "usphone": "'æɡrɪɡət; (for v.) æɡrɪˌɡet",
+    "ukphone": "'ægrɪgət; (for v.) ˈægrɪgeɪt"
+  },
+  {
+    "name": "rammed earth",
+    "trans": [
+      "夯土"
+    ],
+    "usphone": "ˌræmd ˈɝθ",
+    "ukphone": "ˌræmd ˈɜːθ"
+  },
+  {
+    "name": "terra cotta",
+    "trans": [
+      "陶"
+    ],
+    "usphone": "ˌtɛrə ˈkɑtə",
+    "ukphone": "ˌtɛrə ˈkɒtə"
+  },
+  {
+    "name": "concrete",
+    "trans": [
+      "n. 混凝土"
+    ],
+    "usphone": "'kɑŋkrit",
+    "ukphone": "'kɑːŋkriːt"
+  },
+  {
+    "name": "right of way",
+    "trans": [
+      "先行权/路权"
+    ]
+  },
+  {
+    "name": "publicly-accessible open space",
+    "trans": [
+      "公共开放空间"
+    ]
+  },
+  {
+    "name": "civic building",
+    "trans": [
+      "民用房屋"
+    ],
+    "usphone": "ˌsɪvɪk ˈbɪldɪŋ",
+    "ukphone": "ˌsɪvɪk ˈbɪldɪŋ"
+  },
+  {
+    "name": "urban sprawl",
+    "trans": [
+      "城市蔓延"
+    ],
+    "usphone": "ˈɝbən ˈsprɔl",
+    "ukphone": "ˈɜːbən ˈsprɔːl"
+  },
+  {
+    "name": "smart growth",
+    "trans": [
+      "精明增长"
+    ],
+    "usphone": "ˌsmɑrt ˈɡroʊθ",
+    "ukphone": "ˌsmɑːt ˈɡrəʊθ"
+  },
+  {
+    "name": "compact city",
+    "trans": [
+      "紧凑城市"
+    ],
+    "usphone": "ˈkɑmpækt ˈsɪti",
+    "ukphone": "ˈkɒmpækt ˈsɪti"
+  },
+  {
+    "name": "public space",
+    "trans": [
+      "公共空间"
+    ],
+    "usphone": "ˌpʌblɪk ˈspeɪs",
+    "ukphone": "ˌpʌblɪk ˈspeɪs"
+  },
+  {
+    "name": "livability",
+    "trans": [
+      "n. 宜居性"
+    ],
+    "usphone": "ˌlɪvəˈbɪləti",
+    "ukphone": "ˌlɪvəˈbɪləti"
+  },
+  {
+    "name": "sense of community",
+    "trans": [
+      "社区感"
+    ]
+  },
+  {
+    "name": "urbanity",
+    "trans": [
+      "n. 城市性"
+    ],
+    "usphone": "ɝ'bænəti",
+    "ukphone": "ɜː'bænɪtɪ"
+  },
+  {
+    "name": "sense of place",
+    "trans": [
+      "场所感"
+    ]
+  },
+  {
+    "name": "typology",
+    "trans": [
+      "n. 类型"
+    ],
+    "usphone": "taɪˈpɑ:lədʒi",
+    "ukphone": "taɪˈpɒlədʒi"
+  },
+  {
+    "name": "private space",
+    "trans": [
+      "私人空间"
+    ],
+    "usphone": "ˈpraɪvət ˈspeɪs",
+    "ukphone": "ˈpraɪvət ˈspeɪs"
+  },
+  {
+    "name": "back yard",
+    "trans": [
+      "后院"
+    ],
+    "usphone": "ˌbæk ˈjɑrd",
+    "ukphone": "ˌbæk ˈjɑːd"
+  },
+  {
+    "name": "alley",
+    "trans": [
+      "n. 小巷"
+    ],
+    "usphone": "'æli",
+    "ukphone": "'æli"
+  },
+  {
+    "name": "entrance",
+    "trans": [
+      "n. 入口"
+    ],
+    "usphone": "'ɛntrəns",
+    "ukphone": "'entr(ə)ns"
+  },
+  {
+    "name": "front yard",
+    "trans": [
+      "前院"
+    ],
+    "usphone": "ˌfrʌnt ˈjɑrd",
+    "ukphone": "ˌfrʌnt ˈjɑːd"
+  },
+  {
+    "name": "sidewalk",
+    "trans": [
+      "n. 人行道"
+    ],
+    "usphone": "'saɪdwɔk",
+    "ukphone": "'saɪdwɔːk"
+  },
+  {
+    "name": "parking lot",
+    "trans": [
+      "停车场"
+    ],
+    "usphone": "ˈpɑrkɪŋ ˌlɑt",
+    "ukphone": "ˈpɑːkɪŋ ˌlɒt"
+  },
+  {
+    "name": "plaza/square",
+    "trans": [
+      "广场"
+    ]
+  },
+  {
+    "name": "pocket park",
+    "trans": [
+      "街心花园"
+    ],
+    "usphone": "ˈpɑkət ˌpɑrk",
+    "ukphone": "ˈpɒkɪt ˌpɑːk"
+  },
+  {
+    "name": "street",
+    "trans": [
+      "n. 街道"
+    ],
+    "usphone": "strit",
+    "ukphone": "striːt"
+  },
+  {
+    "name": "park",
+    "trans": [
+      "n. 公园"
+    ],
+    "usphone": "pɑrk",
+    "ukphone": "pɑːk"
+  },
+  {
+    "name": "neighborhood",
+    "trans": [
+      "n. 邻里"
+    ],
+    "usphone": "'nebɚ,hʊd",
+    "ukphone": "'neɪbə,hʊd"
+  },
+  {
+    "name": "CBD",
+    "trans": [
+      "n. 中央商务中心",
+      "（Central Business District）"
+    ],
+    "usphone": "ˌsi bi ˈdi",
+    "ukphone": "ˌsiː biː ˈdiː"
+  },
+  {
+    "name": "automobile",
+    "trans": [
+      "n. 汽车"
+    ],
+    "usphone": ",ɔtəmə'bil",
+    "ukphone": "'ɔːtəməbiːl"
+  },
+  {
+    "name": "suburban",
+    "trans": [
+      "adj. 郊区的"
+    ],
+    "usphone": "sə'bɝbən",
+    "ukphone": "sə'bɜːb(ə)n"
+  },
+  {
+    "name": "storage",
+    "trans": [
+      "n. 存储"
+    ],
+    "usphone": "'stɔrɪdʒ",
+    "ukphone": "'stɔːrɪdʒ"
+  },
+  {
+    "name": "walkable city/community",
+    "trans": [
+      "步行城市/社区"
+    ]
+  },
+  {
+    "name": "residential density",
+    "trans": [
+      "居住密度"
+    ],
+    "usphone": "ˌrɛzɪˈdɛnʃəl ˈdɛnsəti",
+    "ukphone": "ˌrɛzɪˈdɛnʃəl ˈdɛnsəti"
+  },
+  {
+    "name": "street frontage",
+    "trans": [
+      "临街门面"
+    ],
+    "usphone": "ˈstrit ˌfrʌntɪdʒ",
+    "ukphone": "ˈstriːt ˌfrʌntɪdʒ"
+  },
+  {
+    "name": "placemaking",
+    "trans": [
+      "n. 场所营造"
+    ],
+    "usphone": "ˈpleɪsˌmeɪkɪŋ",
+    "ukphone": "ˈpleɪsˌmeɪkɪŋ"
+  },
+  {
+    "name": "floor area ratio",
+    "trans": [
+      "容积率"
+    ]
+  },
+  {
+    "name": "urban renewal",
+    "trans": [
+      "城市更新"
+    ],
+    "usphone": "ˈɝbən rɪˈnuːəl",
+    "ukphone": "ˈɜːbən rɪˈnjuːəl"
+  },
+  {
+    "name": "modernist",
+    "trans": [
+      "n. 现代主义者"
+    ],
+    "usphone": "ˈmɑːdərnɪst",
+    "ukphone": "ˈmɒdənɪst"
+  },
+  {
+    "name": "architectural language",
+    "trans": [
+      "建筑语言"
+    ],
+    "usphone": "ˌɑrkəˈtɛktʃərəl ˈlæŋɡwɪdʒ",
+    "ukphone": "ˌɑːkɪˈtɛktʃərəl ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "modernism",
+    "trans": [
+      "n. 现代主义"
+    ],
+    "usphone": "'mɑdɚnɪzəm",
+    "ukphone": "'mɒd(ə)nɪz(ə)m"
+  },
+  {
+    "name": "physically",
+    "trans": [
+      "adv. 生理地"
+    ],
+    "usphone": "'fɪzɪkli",
+    "ukphone": "'fɪzɪkəllɪ"
+  },
+  {
+    "name": "psychologically",
+    "trans": [
+      "adv. 心理地"
+    ],
+    "usphone": "saɪkə'lɑdʒɪkli",
+    "ukphone": "saɪ'kɒlədʒɪklɪ"
+  },
+  {
+    "name": "shopping mall",
+    "trans": [
+      "大商场"
+    ],
+    "usphone": "ˈʃɑː.pɪŋ mɔːl",
+    "ukphone": "ˈʃɒp.ɪŋ mɔːl"
+  },
+  {
+    "name": "pedestrian zones/auto-free zones/car-free zones",
+    "trans": [
+      "步行区"
+    ]
+  },
+  {
+    "name": "morphology",
+    "trans": [
+      "n. 形态学"
+    ],
+    "usphone": "mɔr'fɑlədʒi",
+    "ukphone": "mɔːr'fɑːlədʒi"
+  },
+  {
+    "name": "accessibility",
+    "trans": [
+      "n. 可达性"
+    ],
+    "usphone": "æk,sɛsə'bɪləti",
+    "ukphone": "ək,sesə'bɪlətɪ"
+  },
+  {
+    "name": "mixed use",
+    "trans": [
+      "混合使用"
+    ],
+    "usphone": "ˌmɪkst ˈjus",
+    "ukphone": "ˌmɪkst ˈjuːs"
+  },
+  {
+    "name": "city block",
+    "trans": [
+      "城市街区"
+    ],
+    "usphone": "ˌsɪti ˈblɑk",
+    "ukphone": "ˌsɪti ˈblɒk"
+  },
+  {
+    "name": "intimate space",
+    "trans": [
+      "私密空间"
+    ],
+    "usphone": "ˈɪntəmət ˈspeɪs",
+    "ukphone": "ˈɪntɪmət ˈspeɪs"
+  },
+  {
+    "name": "sustainability",
+    "trans": [
+      "n. 可持续发展"
+    ],
+    "usphone": "sə,stenə'bɪlɪti",
+    "ukphone": "sə,stenə'bɪlɪti"
+  },
+  {
+    "name": "socialize",
+    "trans": [
+      "v. 社交"
+    ],
+    "usphone": "'soʃəlaɪz",
+    "ukphone": "ˈsəʊʃəlaɪz"
+  },
+  {
+    "name": "active participant",
+    "trans": [
+      "积极参与者"
+    ],
+    "usphone": "ˈæktɪv pɑrˈtɪsəpənt",
+    "ukphone": "ˈæktɪv pɑːˈtɪsɪpənt"
+  },
+  {
+    "name": "agricultural land",
+    "trans": [
+      "农业用地"
+    ],
+    "usphone": "ˌæɡrɪˈkʌltʃərəl ˈlænd",
+    "ukphone": "ˌæɡrɪˈkʌltʃərəl ˈlænd"
+  },
+  {
+    "name": "habitable",
+    "trans": [
+      "adj. 宜居的"
+    ],
+    "usphone": "'hæbɪtəbl",
+    "ukphone": "'hæbitəbl"
+  },
+  {
+    "name": "natural light",
+    "trans": [
+      "自然光"
+    ],
+    "usphone": "ˌnætʃərəl ˈlaɪt",
+    "ukphone": "ˌnætʃrəl ˈlaɪt"
+  },
+  {
+    "name": "mixed use",
+    "trans": [
+      "混合使用"
+    ],
+    "usphone": "ˌmɪkst ˈjus",
+    "ukphone": "ˌmɪkst ˈjuːs"
+  },
+  {
+    "name": "citizen",
+    "trans": [
+      "n. 市民"
+    ],
+    "usphone": "'sɪtɪzn",
+    "ukphone": "'sɪtɪz(ə)n"
+  },
+  {
+    "name": "single family home",
+    "trans": [
+      "独栋别墅"
+    ]
+  },
+  {
+    "name": "pedestrian",
+    "trans": [
+      "n. 行人"
+    ],
+    "usphone": "pə'dɛstrɪən",
+    "ukphone": "pə'destriən"
+  },
+  {
+    "name": "transit system",
+    "trans": [
+      "公共交通"
+    ],
+    "usphone": "ˈtrænzɪt ˌsɪstəm",
+    "ukphone": "ˈtrænzɪt ˌsɪstəm"
+  },
+  {
+    "name": "privacy",
+    "trans": [
+      "n. 私密性"
+    ],
+    "usphone": "'praɪvəsi",
+    "ukphone": "'privəsi"
+  },
+  {
+    "name": "civil engineer",
+    "trans": [
+      "土木工程师"
+    ],
+    "usphone": "ˌsɪvəl ˌɛndʒəˈnɪr",
+    "ukphone": "ˌsɪvəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "structural engineer",
+    "trans": [
+      "结构工程师"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˌɛndʒəˈnɪr",
+    "ukphone": "ˈstrʌktʃərəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "mechanical engineer",
+    "trans": [
+      "机械工程师"
+    ],
+    "usphone": "məˌkænɪkəl ˌɛndʒəˈnɪr",
+    "ukphone": "mɪˌkænɪkəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "electrical engineer",
+    "trans": [
+      "电气工程师"
+    ],
+    "usphone": "ɪˈlɛktrɪkəl ˌɛndʒəˈnɪr",
+    "ukphone": "ɪˈlɛktrɪkəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "environmental engineer",
+    "trans": [
+      "环境工程师"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmɛntəl ˌɛndʒəˈnɪr",
+    "ukphone": "ɪnˌvaɪrənˈmɛntəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "geotechnical engineer",
+    "trans": [
+      "岩石工程师"
+    ],
+    "usphone": "ˌdʒiːoʊˈtɛknɪkəl ˌɛndʒəˈnɪr",
+    "ukphone": "ˌdʒiːəʊˈtɛknɪkəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "acoustical engineer",
+    "trans": [
+      "声学工程师"
+    ],
+    "usphone": "əˈkustɪkəl ˌɛndʒəˈnɪr",
+    "ukphone": "əˈkuːstɪkəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "civil engineering",
+    "trans": [
+      "土木工程"
+    ],
+    "usphone": "ˌsɪvəl ˌɛndʒəˈnɪrɪŋ",
+    "ukphone": "ˌsɪvəl ˌɛndʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "infrastructure",
+    "trans": [
+      "n. 基础设施"
+    ],
+    "usphone": "'ɪnfrə'strʌktʃɚ",
+    "ukphone": "'ɪnfrəˌstrʌktʃər"
+  },
+  {
+    "name": "sewer",
+    "trans": [
+      "n. 排水 (污水)"
+    ],
+    "usphone": "'suɚ",
+    "ukphone": "'suːə; 'sjuːə"
+  },
+  {
+    "name": "power",
+    "trans": [
+      "n. 电力"
+    ],
+    "usphone": "'paʊɚ",
+    "ukphone": "'paʊə"
+  },
+  {
+    "name": "drainage",
+    "trans": [
+      "n. 排水 (过量的水)"
+    ],
+    "usphone": "'drenɪdʒ",
+    "ukphone": "'dreɪnɪdʒ"
+  },
+  {
+    "name": "surveying",
+    "trans": [
+      "n. 测绘"
+    ],
+    "usphone": "sɝ'veɪŋ",
+    "ukphone": "sə'veɪɪŋ"
+  },
+  {
+    "name": "foundation",
+    "trans": [
+      "n. 基础"
+    ],
+    "usphone": "faʊn'deʃən",
+    "ukphone": "faʊn'deɪʃ(ə)n"
+  },
+  {
+    "name": "shallow/deep/pile foundation",
+    "trans": [
+      "浅/深/桩基础"
+    ]
+  },
+  {
+    "name": "column",
+    "trans": [
+      "n. 柱子"
+    ],
+    "usphone": "'kɑləm",
+    "ukphone": "'kɑːləm"
+  },
+  {
+    "name": "beam",
+    "trans": [
+      "n. 梁"
+    ],
+    "usphone": "bim",
+    "ukphone": "biːm"
+  },
+  {
+    "name": "concrete",
+    "trans": [
+      "n. 混凝土"
+    ],
+    "usphone": "'kɑŋkrit",
+    "ukphone": "'kɑːŋkriːt"
+  },
+  {
+    "name": "steel",
+    "trans": [
+      "n. 钢"
+    ],
+    "usphone": "stil",
+    "ukphone": "stiːl"
+  },
+  {
+    "name": "wood",
+    "trans": [
+      "n. 木头"
+    ],
+    "usphone": "wʊd",
+    "ukphone": "wʊd"
+  },
+  {
+    "name": "cantilever/overhang",
+    "trans": [
+      "悬挑"
+    ]
+  },
+  {
+    "name": "dead load",
+    "trans": [
+      "恒载 ；静负荷"
+    ],
+    "usphone": "ˈdɛd ˌloʊd",
+    "ukphone": "ˈdɛd ˌləʊd"
+  },
+  {
+    "name": "live load",
+    "trans": [
+      "活载荷 ；活负载；动荷"
+    ],
+    "usphone": "ˈlaɪv ˌloʊd",
+    "ukphone": "ˈlaɪv ˌləʊd"
+  },
+  {
+    "name": "environmental load",
+    "trans": [
+      "环境负载"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmɛntəl ˈloʊd",
+    "ukphone": "ɪnˌvaɪrənˈmɛntəl ˈləʊd"
+  },
+  {
+    "name": "compression",
+    "trans": [
+      "n. 压缩"
+    ],
+    "usphone": "kəm'prɛʃən",
+    "ukphone": "kəm'preʃ(ə)n"
+  },
+  {
+    "name": "tension",
+    "trans": [
+      "n. 拉"
+    ],
+    "usphone": "'tɛnʃən",
+    "ukphone": "'tenʃn"
+  },
+  {
+    "name": "bending",
+    "trans": [
+      "n. 弯"
+    ],
+    "usphone": "ˈbɛndɪŋ",
+    "ukphone": "ˈbɛndɪŋ"
+  },
+  {
+    "name": "torsion",
+    "trans": [
+      "n. 扭"
+    ],
+    "usphone": "'tɔrʃən",
+    "ukphone": "'tɔːʃ(ə)n"
+  },
+  {
+    "name": "shear",
+    "trans": [
+      "n. 剪 (shear wall) 剪力墙"
+    ],
+    "usphone": "ʃɪr",
+    "ukphone": "ʃɪr"
+  },
+  {
+    "name": "trabeated structure",
+    "trans": [
+      "梁柱结构"
+    ],
+    "usphone": "ˈtreɪbiˌeɪtɪd ˈstrʌktʃɚ",
+    "ukphone": "ˈtreɪbieɪtɪd ˈstrʌktʃə"
+  },
+  {
+    "name": "post",
+    "trans": [
+      "n. 柱子"
+    ],
+    "usphone": "post",
+    "ukphone": "pəʊst"
+  },
+  {
+    "name": "lintel",
+    "trans": [
+      "n. 梁"
+    ],
+    "usphone": "'lɪntl",
+    "ukphone": "'lɪnt(ə)l"
+  },
+  {
+    "name": "trabeated system",
+    "trans": [
+      "横梁系统"
+    ],
+    "usphone": "ˈtreɪbiˌeɪtɪd ˈsɪstəm",
+    "ukphone": "ˈtreɪbieɪtɪd ˈsɪstəm"
+  },
+  {
+    "name": "vertical",
+    "trans": [
+      "adj. 垂直的"
+    ],
+    "usphone": "'vɝtɪkl",
+    "ukphone": "'vɜːrtɪkl"
+  },
+  {
+    "name": "horizontal",
+    "trans": [
+      "adj. 水平的"
+    ],
+    "usphone": "'hɔrə'zɑntl",
+    "ukphone": "ˌhɔːrə'zɑːntl"
+  },
+  {
+    "name": "beam",
+    "trans": [
+      "n. 梁"
+    ],
+    "usphone": "bim",
+    "ukphone": "biːm"
+  },
+  {
+    "name": "columns,pillars,or posts",
+    "trans": [
+      "柱"
+    ]
+  },
+  {
+    "name": "capitals",
+    "trans": [
+      "n. 柱头"
+    ],
+    "usphone": "ˈkæpətəlz",
+    "ukphone": "ˈkæpɪtəlz"
+  },
+  {
+    "name": "load",
+    "trans": [
+      "n. 荷载"
+    ],
+    "usphone": "lod",
+    "ukphone": "loud"
+  },
+  {
+    "name": "truss",
+    "trans": [
+      "n. 桁架"
+    ],
+    "usphone": "trʌs",
+    "ukphone": "trʌs"
+  },
+  {
+    "name": "timber framing",
+    "trans": [
+      "木屋架"
+    ],
+    "usphone": "ˈtɪmbɚ ˌfreɪmɪŋ",
+    "ukphone": "ˈtɪmbə ˌfreɪmɪŋ"
+  },
+  {
+    "name": "arcuated structure",
+    "trans": [
+      "拱式结构"
+    ],
+    "usphone": "ˈɑrkjuˌeɪtɪd ˈstrʌktʃɚ",
+    "ukphone": "ˈɑːkjueɪtɪd ˈstrʌktʃə"
+  },
+  {
+    "name": "tensile structure",
+    "trans": [
+      "张拉结构"
+    ],
+    "usphone": "ˈtɛnsəl ˈstrʌktʃɚ",
+    "ukphone": "ˈtɛnsaɪl ˈstrʌktʃə"
+  },
+  {
+    "name": "arch",
+    "trans": [
+      "n. 券"
+    ],
+    "usphone": "ɑrtʃ",
+    "ukphone": "ɑːtʃ"
+  },
+  {
+    "name": "vault",
+    "trans": [
+      "n. 拱顶"
+    ],
+    "usphone": "vɔlt",
+    "ukphone": "vɔːlt"
+  },
+  {
+    "name": "barrel vault",
+    "trans": [
+      "筒形拱"
+    ],
+    "usphone": "ˈbærəl ˌvɔlt",
+    "ukphone": "ˈbærəl ˌvɔːlt"
+  },
+  {
+    "name": "dome",
+    "trans": [
+      "n. 穹顶"
+    ],
+    "usphone": "dom",
+    "ukphone": "dəʊm"
+  },
+  {
+    "name": "spring line",
+    "trans": [
+      "拱脚线"
+    ],
+    "usphone": "ˈsprɪŋ ˌlaɪn",
+    "ukphone": "ˈsprɪŋ ˌlaɪn"
+  },
+  {
+    "name": "key stone",
+    "trans": [
+      "拱顶石"
+    ],
+    "usphone": "ˈki ˌstoʊn",
+    "ukphone": "ˈkiː ˌstəʊn"
+  },
+  {
+    "name": "geothermal",
+    "trans": [
+      "adj. 地热的"
+    ],
+    "usphone": ",dʒio'θɝml",
+    "ukphone": "dʒiːə(ʊ)'θɜːm(ə)l"
+  },
+  {
+    "name": "plumbing",
+    "trans": [
+      "n. 管道工程"
+    ],
+    "usphone": "ˈplʌmɪŋ",
+    "ukphone": "ˈplʌmɪŋ"
+  },
+  {
+    "name": "potable water",
+    "trans": [
+      "饮用水"
+    ],
+    "usphone": "ˈpoʊtəbəl ˈwɔtɚ",
+    "ukphone": "ˈpəʊtəbəl ˈwɔːtə"
+  },
+  {
+    "name": "sewage",
+    "trans": [
+      "n. 污水"
+    ],
+    "usphone": "'sʊɪdʒ",
+    "ukphone": "'suːɪdʒ"
+  },
+  {
+    "name": "water treatment",
+    "trans": [
+      "水处理"
+    ],
+    "usphone": "ˈwɔtɚ ˌtritmənt",
+    "ukphone": "ˈwɔːtə ˌtriːtmənt"
+  },
+  {
+    "name": "heating,ventilating,air conditioning",
+    "trans": [
+      "采暖 ，通风，空调",
+      "也作 HVAC"
+    ]
+  },
+  {
+    "name": "temperature",
+    "trans": [
+      "n. 温度"
+    ],
+    "usphone": "ˈtemprətʃʊər; tɛmpɚ-ˌtʃʊr",
+    "ukphone": "temprətʃə(r)"
+  },
+  {
+    "name": "humidity",
+    "trans": [
+      "n. 湿度"
+    ],
+    "usphone": "hju'mɪdəti",
+    "ukphone": "hjuː'mɪdəti"
+  },
+  {
+    "name": "exhaust pollutant",
+    "trans": [
+      "排出污染物"
+    ],
+    "usphone": "ɪɡˈzɔst pəˈlutənt",
+    "ukphone": "ɪɡˈzɔːst pəˈluːtənt"
+  },
+  {
+    "name": "passive system",
+    "trans": [
+      "被动系统"
+    ],
+    "usphone": "ˌpæsɪv ˈsɪstəm",
+    "ukphone": "ˌpæsɪv ˈsɪstəm"
+  },
+  {
+    "name": "ventilate",
+    "trans": [
+      "vt. 通风"
+    ],
+    "usphone": "'vɛntɪlet",
+    "ukphone": "'ventɪleɪt"
+  },
+  {
+    "name": "interior",
+    "trans": [
+      "n. 室内"
+    ],
+    "usphone": "ɪn'tɪrɪɚ",
+    "ukphone": "ɪn'tɪriər"
+  },
+  {
+    "name": "exterior",
+    "trans": [
+      "n. 室外"
+    ],
+    "usphone": "ɪk'stɪrɪɚ",
+    "ukphone": "ɪk'stɪriər"
+  },
+  {
+    "name": "active system",
+    "trans": [
+      "主动式系统"
+    ],
+    "usphone": "ˈæktɪv ˈsɪstəm",
+    "ukphone": "ˈæktɪv ˈsɪstəm"
+  },
+  {
+    "name": "interior wall",
+    "trans": [
+      "内墙"
+    ],
+    "usphone": "ɪnˈtɪriɚ wɔl",
+    "ukphone": "ɪnˈtɪəriə wɔːl"
+  },
+  {
+    "name": "exterior wall",
+    "trans": [
+      "外墙"
+    ],
+    "usphone": "ɪkˈstɪriɚ wɔl",
+    "ukphone": "ɪkˈstɪəriə wɔːl"
+  },
+  {
+    "name": "natural ventilation",
+    "trans": [
+      "自然通风"
+    ],
+    "usphone": "ˌnætʃərəl ˌvɛntəˈleɪʃən",
+    "ukphone": "ˌnætʃrəl ˌvɛntɪˈleɪʃən"
+  },
+  {
+    "name": "natural lighting",
+    "trans": [
+      "自然照明"
+    ],
+    "usphone": "ˌnætʃərəl ˈlaɪtɪŋ",
+    "ukphone": "ˌnætʃrəl ˈlaɪtɪŋ"
+  },
+  {
+    "name": "sun shading device",
+    "trans": [
+      "遮阳装置"
+    ]
+  },
+  {
+    "name": "green roof/rain garden",
+    "trans": [
+      "绿色屋面/雨水花园"
+    ]
+  },
+  {
+    "name": "sun room/greenhouse",
+    "trans": [
+      "阳光房/温室"
+    ]
+  },
+  {
+    "name": "building orientation/air sealing",
+    "trans": [
+      "建筑朝向/气密性"
+    ]
+  },
+  {
+    "name": "solar panel",
+    "trans": [
+      "太阳能板"
+    ],
+    "usphone": "ˌsoʊlɚ ˈpænəl",
+    "ukphone": "ˌsəʊlə ˈpænəl"
+  },
+  {
+    "name": "wind turbine",
+    "trans": [
+      "风力涡轮机"
+    ],
+    "usphone": "ˈwɪnd ˌtɝbaɪn",
+    "ukphone": "ˈwɪnd ˌtɜːbaɪn"
+  },
+  {
+    "name": "south facade",
+    "trans": [
+      "南立面"
+    ],
+    "usphone": "ˌsaʊθ fəˈsɑd",
+    "ukphone": "ˌsaʊθ fəˈsɑːd"
+  },
+  {
+    "name": "structure engineer",
+    "trans": [
+      "结构工程师"
+    ],
+    "usphone": "ˈstrʌktʃɚ ˌɛndʒəˈnɪr",
+    "ukphone": "ˈstrʌktʃə ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "mechanical engineer",
+    "trans": [
+      "机械工程师"
+    ],
+    "usphone": "məˌkænɪkəl ˌɛndʒəˈnɪr",
+    "ukphone": "mɪˌkænɪkəl ˌɛndʒɪˈnɪə"
+  },
+  {
+    "name": "elevator",
+    "trans": [
+      "n. 电梯"
+    ],
+    "usphone": "'ɛlɪvetɚ",
+    "ukphone": "'elɪveɪtə"
+  },
+  {
+    "name": "pagoda",
+    "trans": [
+      "n. 宝塔"
+    ],
+    "usphone": "pə'ɡodə",
+    "ukphone": "pə'gəʊdə"
+  },
+  {
+    "name": "escalator",
+    "trans": [
+      "n. 自动扶梯"
+    ],
+    "usphone": "'ɛskə'letɚ",
+    "ukphone": "'eskəleɪtə"
+  },
+  {
+    "name": "horticultural",
+    "trans": [
+      "adj. 园艺"
+    ],
+    "usphone": ",hɔrtɪ'kʌltʃərəl",
+    "ukphone": ",hɔːtɪ'kʌltʃərəl"
+  },
+  {
+    "name": "orchard",
+    "trans": [
+      "n. 果园"
+    ],
+    "usphone": "'ɔrtʃɚd",
+    "ukphone": "'ɔːtʃəd"
+  },
+  {
+    "name": "lodge",
+    "trans": [
+      "n. 乡间小屋"
+    ],
+    "usphone": "lɑdʒ",
+    "ukphone": "lɑːdʒ"
+  },
+  {
+    "name": "term",
+    "trans": [
+      "n. 术语"
+    ],
+    "usphone": "tɝm",
+    "ukphone": "tɜːm"
+  },
+  {
+    "name": "client",
+    "trans": [
+      "n. 客户"
+    ],
+    "usphone": "'klaɪənt",
+    "ukphone": "'klaɪənt"
+  },
+  {
+    "name": "healing landscape",
+    "trans": [
+      "康复性景观"
+    ],
+    "usphone": "ˈhilɪŋ ˌlændskeɪp",
+    "ukphone": "ˈhiːlɪŋ ˌlændskeɪp"
+  },
+  {
+    "name": "restorative landscape",
+    "trans": [
+      "恢复性景观"
+    ],
+    "usphone": "rɪˈstɔrətɪv ˈlændˌskeɪp",
+    "ukphone": "rɪˈstɒrətɪv ˈlændskeɪp"
+  },
+  {
+    "name": "sewage",
+    "trans": [
+      "n. 下水道"
+    ],
+    "usphone": "'sʊɪdʒ",
+    "ukphone": "'suːɪdʒ"
+  },
+  {
+    "name": "cloister",
+    "trans": [
+      "n. 修道院回廊"
+    ],
+    "usphone": "'klɔɪstɚ",
+    "ukphone": "'klɒɪstə"
+  },
+  {
+    "name": "front yard",
+    "trans": [
+      "前院"
+    ],
+    "usphone": "ˌfrʌnt ˈjɑrd",
+    "ukphone": "ˌfrʌnt ˈjɑːd"
+  },
+  {
+    "name": "back yard",
+    "trans": [
+      "后院"
+    ],
+    "usphone": "ˌbæk ˈjɑrd",
+    "ukphone": "ˌbæk ˈjɑːd"
+  },
+  {
+    "name": "allee",
+    "trans": [
+      "n. 林荫小径"
+    ],
+    "usphone": "æˈleɪ",
+    "ukphone": "ˈæleɪ"
+  },
+  {
+    "name": "alley",
+    "trans": [
+      "n. 小巷"
+    ],
+    "usphone": "'æli",
+    "ukphone": "'æli"
+  },
+  {
+    "name": "orchard",
+    "trans": [
+      "n. 果园"
+    ],
+    "usphone": "'ɔrtʃɚd",
+    "ukphone": "'ɔːtʃəd"
+  },
+  {
+    "name": "bosque",
+    "trans": [
+      "n. 树丛"
+    ],
+    "usphone": "ˈbɑski",
+    "ukphone": "ˈbɒski"
+  },
+  {
+    "name": "trail",
+    "trans": [
+      "n. 足迹"
+    ],
+    "usphone": "trel",
+    "ukphone": "treɪl"
+  },
+  {
+    "name": "waterfront park",
+    "trans": [
+      "滨水公园"
+    ],
+    "usphone": "ˈwɔtɚˌfrʌnt ˈpɑrk",
+    "ukphone": "ˈwɔːtəfrʌnt ˈpɑːk"
+  },
+  {
+    "name": "residence hall",
+    "trans": [
+      "学生宿舍"
+    ],
+    "usphone": "ˈrɛzɪdəns hɔl",
+    "ukphone": "ˈrɛzɪdəns hɔːl"
+  },
+  {
+    "name": "courtyard",
+    "trans": [
+      "n. 庭院"
+    ],
+    "usphone": "'kɔrtjɑrd",
+    "ukphone": "'kɔːtjɑːd"
+  },
+  {
+    "name": "runoff",
+    "trans": [
+      "n. 径流"
+    ],
+    "usphone": "'rʌnɔf",
+    "ukphone": "'rʌnɒf"
+  },
+  {
+    "name": "marsh",
+    "trans": [
+      "n. 湿地"
+    ],
+    "usphone": "mɑrʃ",
+    "ukphone": "mɑːrʃ"
+  },
+  {
+    "name": "memorial",
+    "trans": [
+      "n. 纪念碑"
+    ],
+    "usphone": "mə'morɪəl",
+    "ukphone": "mə'mɔːrɪəl"
+  },
+  {
+    "name": "axis",
+    "trans": [
+      "n. 市政轴线"
+    ],
+    "usphone": "'æksɪs",
+    "ukphone": "'æksɪs"
+  },
+  {
+    "name": "renovate",
+    "trans": [
+      "vt. 更新"
+    ],
+    "usphone": "'rɛnəvet",
+    "ukphone": "'renəveɪt"
+  },
+  {
+    "name": "urban revitalization",
+    "trans": [
+      "城市更新"
+    ],
+    "usphone": "ˈɝbən riːˌvaɪtələˈzeɪʃən",
+    "ukphone": "ˈɜːbən riːˌvaɪtəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "drainage",
+    "trans": [
+      "n. 排水"
+    ],
+    "usphone": "'drenɪdʒ",
+    "ukphone": "'dreɪnɪdʒ"
+  },
+  {
+    "name": "native material",
+    "trans": [
+      "本地材料"
+    ],
+    "usphone": "ˌneɪtɪv məˈtɪriəl",
+    "ukphone": "ˌneɪtɪv məˈtɪəriəl"
+  },
+  {
+    "name": "acre",
+    "trans": [
+      "n. 英亩"
+    ],
+    "usphone": "'ekɚ",
+    "ukphone": "'eɪkə"
+  },
+  {
+    "name": "restored",
+    "trans": [
+      "v. 恢复修复"
+    ],
+    "usphone": "ri'stɔ:d",
+    "ukphone": "rɪ'stɔːrd"
+  },
+  {
+    "name": "transportation corridor",
+    "trans": [
+      "交通走廊"
+    ],
+    "usphone": "ˌtrænspɚˈteɪʃən ˈkɔrədɚ",
+    "ukphone": "ˌtrænspɔːˈteɪʃən ˈkɒrɪdɔː"
+  },
+  {
+    "name": "linear",
+    "trans": [
+      "adj. 线性"
+    ],
+    "usphone": "'lɪnɪɚ",
+    "ukphone": "'lɪniər"
+  },
+  {
+    "name": "master plan",
+    "trans": [
+      "总平面"
+    ],
+    "usphone": "ˈmæstɚ ˌplæn",
+    "ukphone": "ˈmɑːstə ˌplæn"
+  },
+  {
+    "name": "site inventory and analysis",
+    "trans": [
+      "场地清点分析"
+    ]
+  },
+  {
+    "name": "drainage",
+    "trans": [
+      "n. 排水"
+    ],
+    "usphone": "'drenɪdʒ",
+    "ukphone": "'dreɪnɪdʒ"
+  },
+  {
+    "name": "existing vegetation",
+    "trans": [
+      "现有植被"
+    ],
+    "usphone": "ɪɡˈzɪstɪŋ ˌvɛdʒəˈteɪʃən",
+    "ukphone": "ɪɡˈzɪstɪŋ ˌvedʒɪˈteɪʃən"
+  },
+  {
+    "name": "bubble diagram",
+    "trans": [
+      "泡泡图"
+    ],
+    "usphone": "ˈbʌbəl ˌdaɪəɡræm",
+    "ukphone": "ˈbʌbəl ˌdaɪəɡræm"
+  },
+  {
+    "name": "topography",
+    "trans": [
+      "n. 地势"
+    ],
+    "usphone": "tə'pɑgrəfi",
+    "ukphone": "tə'pɑːgrəfi"
+  },
+  {
+    "name": "blend with",
+    "trans": [
+      "混合 ，融为一体"
+    ],
+    "usphone": "ˈblɛnd wɪð",
+    "ukphone": "ˈblɛnd wɪð"
+  },
+  {
+    "name": "integrate",
+    "trans": [
+      "v. 整合"
+    ],
+    "usphone": "'ɪntɪɡret",
+    "ukphone": "'ɪntɪgreɪt"
+  },
+  {
+    "name": "layout",
+    "trans": [
+      "n. 布局"
+    ],
+    "usphone": "'leaʊt",
+    "ukphone": "'leɪaut"
+  },
+  {
+    "name": "enclose",
+    "trans": [
+      "v. 围合"
+    ],
+    "usphone": "ɪn'kloz",
+    "ukphone": "ɪn'klouz"
+  },
+  {
+    "name": "shelter",
+    "trans": [
+      "n. 庇护所"
+    ],
+    "usphone": "'ʃɛltɚ",
+    "ukphone": "'ʃeltər"
+  },
+  {
+    "name": "circulation",
+    "trans": [
+      "n. 流线"
+    ],
+    "usphone": ",sɝkjə'leʃən",
+    "ukphone": "sɜːkjʊ'leɪʃ(ə)n"
+  },
+  {
+    "name": "step",
+    "trans": [
+      "n. 踏步/台阶"
+    ],
+    "usphone": "stɛp",
+    "ukphone": "step"
+  },
+  {
+    "name": "shrub/bush",
+    "trans": [
+      "灌木"
+    ]
+  },
+  {
+    "name": "groundcover plant",
+    "trans": [
+      "地被植物"
+    ],
+    "usphone": "ˈɡraʊndˌkʌvɚ plænt",
+    "ukphone": "ˈɡraʊndˌkʌvə plɑːnt"
+  },
+  {
+    "name": "arbor",
+    "trans": [
+      "n. 藤架"
+    ],
+    "usphone": "'ɑrbɚ",
+    "ukphone": "'ɑːbə"
+  },
+  {
+    "name": "retaining wall",
+    "trans": [
+      "挡土墙"
+    ],
+    "usphone": "rɪˈteɪnɪŋ wɔl",
+    "ukphone": "rɪˈteɪnɪŋ wɔːl"
+  },
+  {
+    "name": "canopy",
+    "trans": [
+      "n. 雨棚 ，天棚"
+    ],
+    "usphone": "'kænəpi",
+    "ukphone": "'kænəpi"
+  },
+  {
+    "name": "shade structure",
+    "trans": [
+      "遮阳构筑物"
+    ],
+    "usphone": "ˈʃeɪd ˌstrʌktʃɚ",
+    "ukphone": "ˈʃeɪd ˌstrʌktʃə"
+  },
+  {
+    "name": "coarse, medium and fine",
+    "trans": [
+      "粗糙的 ，中等的，好的"
+    ]
+  },
+  {
+    "name": "belvedere",
+    "trans": [
+      "n. 观景台"
+    ],
+    "usphone": "ˈbɛlvəˌdɪr",
+    "ukphone": "ˈbɛlvədɪə"
+  },
+  {
+    "name": "contour",
+    "trans": [
+      "n. 等高线"
+    ],
+    "usphone": "'kɑntʊr",
+    "ukphone": "'kɑːntur"
+  },
+  {
+    "name": "boulevard",
+    "trans": [
+      "n. 林荫大道"
+    ],
+    "usphone": "ˈbʊləˌvɑrd",
+    "ukphone": "'buːləvɑːd"
+  },
+  {
+    "name": "artificial lighting",
+    "trans": [
+      "人造灯光"
+    ],
+    "usphone": "ˌɑrtəˈfɪʃəl ˈlaɪtɪŋ",
+    "ukphone": "ˌɑːtɪˈfɪʃəl ˈlaɪtɪŋ"
+  },
+  {
+    "name": "land form",
+    "trans": [
+      "地形地貌"
+    ],
+    "usphone": "ˈlænd fɔrm",
+    "ukphone": "ˈlænd fɔːm"
+  },
+  {
+    "name": "concrete",
+    "trans": [
+      "n. 混凝土"
+    ],
+    "usphone": "'kɑŋkrit",
+    "ukphone": "'kɑːŋkriːt"
+  },
+  {
+    "name": "deflection",
+    "trans": [
+      "n. 偏斜"
+    ],
+    "usphone": "dɪ'flɛkʃən",
+    "ukphone": "dɪ'flekʃ(ə)n"
+  },
+  {
+    "name": "water infiltration",
+    "trans": [
+      "渗水试验"
+    ],
+    "usphone": "ˈwɔtɚ ˌɪnfɪlˈtreɪʃən",
+    "ukphone": "ˈwɔːtə ˌɪnfɪlˈtreɪʃən"
+  },
+  {
+    "name": "construction managers",
+    "trans": [
+      "项目经理"
+    ],
+    "usphone": "kənˈstrʌkʃən ˈmænɪdʒɚz",
+    "ukphone": "kənˈstrʌkʃən ˈmænɪdʒəz"
+  },
+  {
+    "name": "estimator",
+    "trans": [
+      "n. 估算师"
+    ],
+    "usphone": "ˈɛstəˌmeɪtɚ",
+    "ukphone": "ˈɛstɪmeɪtə"
+  },
+  {
+    "name": "comitas (utilitas)",
+    "trans": [
+      "实用"
+    ]
+  },
+  {
+    "name": "firmitas",
+    "trans": [
+      "n. 坚固"
+    ],
+    "usphone": "ˈfɝmɪtæs",
+    "ukphone": "ˈfɜːmɪtæs"
+  },
+  {
+    "name": "venustas",
+    "trans": [
+      "n. 美观"
+    ],
+    "usphone": "vəˈnuːstɑs",
+    "ukphone": "vəˈnuːstæs"
+  },
+  {
+    "name": "commodity",
+    "trans": [
+      "n. 有益 ，适用，有价值"
+    ],
+    "usphone": "kə'mɑdəti",
+    "ukphone": "kə'mɑːdəti"
+  },
+  {
+    "name": "firmness",
+    "trans": [
+      "n. 坚固"
+    ],
+    "usphone": "'fɝmnɪs",
+    "ukphone": "'fɜ:mnɪs"
+  },
+  {
+    "name": "delight",
+    "trans": [
+      "v. 使 ...快乐；n. 乐趣"
+    ],
+    "usphone": "dɪ'laɪt",
+    "ukphone": "dɪ'laɪt"
+  },
+  {
+    "name": "problem identification",
+    "trans": [
+      "问题识别"
+    ],
+    "usphone": "ˈprɑbləm aɪˌdɛntəfəˈkeɪʃən",
+    "ukphone": "ˈprɒbləm aɪˌdɛntɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "programming",
+    "trans": [
+      "n. 编制任务书"
+    ],
+    "usphone": "'proɡræmɪŋ",
+    "ukphone": "'prəugræmiŋ"
+  },
+  {
+    "name": "research",
+    "trans": [
+      "n. & v. 研究"
+    ],
+    "usphone": "'risɝtʃ",
+    "ukphone": "rɪ'sɜːtʃ; 'riːsɜːtʃ"
+  },
+  {
+    "name": "concept generation",
+    "trans": [
+      "概念生成"
+    ],
+    "usphone": "ˈkɑnsɛpt ˌdʒɛnəˈreɪʃən",
+    "ukphone": "ˈkɒnsɛpt ˌdʒɛnəˈreɪʃən"
+  },
+  {
+    "name": "schematic design",
+    "trans": [
+      "方案设计"
+    ],
+    "usphone": "skiːˈmætɪk dɪˈzaɪn",
+    "ukphone": "skiːˈmætɪk dɪˈzaɪn"
+  },
+  {
+    "name": "design development",
+    "trans": [
+      "设计深化"
+    ],
+    "usphone": "dɪˈzaɪn dɪˈvɛləpmənt",
+    "ukphone": "dɪˈzaɪn dɪˈvɛləpmənt"
+  },
+  {
+    "name": "bidding/negotiation",
+    "trans": [
+      "投标/谈判"
+    ]
+  },
+  {
+    "name": "construction documents",
+    "trans": [
+      "施工图"
+    ],
+    "usphone": "kənˈstrʌkʃən ˈdɑkjəmənts",
+    "ukphone": "kənˈstrʌkʃən ˈdɒkjumənts"
+  },
+  {
+    "name": "construction",
+    "trans": [
+      "n. 建设"
+    ],
+    "usphone": "kən'strʌkʃən",
+    "ukphone": "kən'strʌkʃn"
+  },
+  {
+    "name": "project evaluation",
+    "trans": [
+      "项目评估"
+    ],
+    "usphone": "ˈprɑdʒɛkt ɪˌvæljuˈeɪʃən",
+    "ukphone": "ˈprɒdʒɛkt ɪˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "post occupation evaluation",
+    "trans": [
+      "使用后评价"
+    ]
+  },
+  {
+    "name": "building performance",
+    "trans": [
+      "性能"
+    ],
+    "usphone": "ˈbɪldɪŋ pɚˈfɔrməns",
+    "ukphone": "ˈbɪldɪŋ pəˈfɔːməns"
+  },
+  {
+    "name": "interaction",
+    "trans": [
+      "n. 互动 ，交流"
+    ],
+    "usphone": "ˌɪntərˈækʃən",
+    "ukphone": "ˌɪntəˈrækʃən"
+  },
+  {
+    "name": "axonometric drawing",
+    "trans": [
+      "轴测图"
+    ],
+    "usphone": "ˌæksənəˈmɛtrɪk ˈdrɔɪŋ",
+    "ukphone": "ˌæksənəˈmɛtrɪk ˈdrɔːɪŋ"
+  },
+  {
+    "name": "isometric",
+    "trans": [
+      "n. 正等测"
+    ],
+    "usphone": "ˌaɪsəˈmetrɪk",
+    "ukphone": "ˌaɪsəˈmetrɪk"
+  },
+  {
+    "name": "site plan",
+    "trans": [
+      "总平面"
+    ],
+    "usphone": "ˈsaɪt plæn",
+    "ukphone": "ˈsaɪt plæn"
+  },
+  {
+    "name": "elevation",
+    "trans": [
+      "n. 立面图"
+    ],
+    "usphone": ",ɛlɪ'veʃən",
+    "ukphone": ",elɪ'veɪʃ(ə)n"
+  },
+  {
+    "name": "floor plan",
+    "trans": [
+      "平面图"
+    ],
+    "usphone": "ˈflɔr ˌplæn",
+    "ukphone": "ˈflɔː ˌplæn"
+  },
+  {
+    "name": "section",
+    "trans": [
+      "n. 剖面图"
+    ],
+    "usphone": "'sɛkʃən",
+    "ukphone": "'sekʃn"
+  },
+  {
+    "name": "analysis drawing",
+    "trans": [
+      "分析图"
+    ],
+    "usphone": "əˈnæləsɪs ˈdrɔɪŋ",
+    "ukphone": "əˈnæləsɪs ˈdrɔːɪŋ"
+  },
+  {
+    "name": "perspective drawing",
+    "trans": [
+      "透视图"
+    ],
+    "usphone": "pɚˈspɛktɪv ˈdrɔɪŋ",
+    "ukphone": "pəˈspektɪv ˈdrɔːɪŋ"
+  },
+  {
+    "name": "two-point perspective",
+    "trans": [
+      "两点透视"
+    ],
+    "usphone": "ˌtu pɔɪnt pɚˈspɛktɪv",
+    "ukphone": "ˌtuː pɔɪnt pəˈspɛktɪv"
+  },
+  {
+    "name": "length, breadth, width",
+    "trans": [
+      "长度；宽度"
+    ]
+  },
+  {
+    "name": "position",
+    "trans": [
+      "n. 位置"
+    ],
+    "usphone": "pə'zɪʃən",
+    "ukphone": "pə'zɪʃn"
+  },
+  {
+    "name": "motion",
+    "trans": [
+      "n. 移动"
+    ],
+    "usphone": "'moʃən",
+    "ukphone": "'mouʃn"
+  },
+  {
+    "name": "width",
+    "trans": [
+      "n. 宽度 (具体)"
+    ],
+    "usphone": "wɪdθ",
+    "ukphone": "wɪtθ; wɪdθ"
+  },
+  {
+    "name": "three dimensional",
+    "trans": [
+      "三维的"
+    ],
+    "usphone": "ˌθri dɪˈmɛnʃənəl",
+    "ukphone": "ˌθriː daɪˈmɛnʃənəl"
+  },
+  {
+    "name": "length, width, depth and height",
+    "trans": [
+      "长度 、宽度、深度、高度"
+    ]
+  },
+  {
+    "name": "non-dimensional element",
+    "trans": [
+      "无维度元素 (点)",
+      "也作 point"
+    ],
+    "usphone": "ˌnɑndɪˈmɛnʃənəl ˈɛləmənt",
+    "ukphone": "ˌnɒndaɪˈmɛnʃənəl ˈɛlɪmənt"
+  },
+  {
+    "name": "two dimensional element",
+    "trans": [
+      "二维元素 (直线和平面)",
+      "（line and plane）"
+    ]
+  },
+  {
+    "name": "three dimensional element",
+    "trans": [
+      "三维元素 (体积和空间)",
+      "（volume and space）"
+    ]
+  },
+  {
+    "name": "four dimension",
+    "trans": [
+      "四维 (时间和运动)",
+      "（time and motion）"
+    ],
+    "usphone": "ˌfɔr dəˈmɛnʃən",
+    "ukphone": "ˌfɔː daɪˈmɛnʃən"
+  },
+  {
+    "name": "visual focus",
+    "trans": [
+      "视觉焦点"
+    ],
+    "usphone": "ˈvɪʒuəl ˈfoʊkəs",
+    "ukphone": "ˈvɪʒuəl ˈfəʊkəs"
+  },
+  {
+    "name": "intersection",
+    "trans": [
+      "n. 交叉口 ，十字路口"
+    ],
+    "usphone": ",ɪntɚ'sɛkʃən",
+    "ukphone": "ˌɪntər'sekʃn"
+  },
+  {
+    "name": "static",
+    "trans": [
+      "adj. 静态的"
+    ],
+    "usphone": "'stætɪk",
+    "ukphone": "'stætɪk"
+  },
+  {
+    "name": "tension",
+    "trans": [
+      "n. 张力"
+    ],
+    "usphone": "'tɛnʃən",
+    "ukphone": "'tenʃn"
+  },
+  {
+    "name": "array",
+    "trans": [
+      "n. 阵列"
+    ],
+    "usphone": "ə're",
+    "ukphone": "ə'reɪ"
+  },
+  {
+    "name": "straight",
+    "trans": [
+      "adj. 直的"
+    ],
+    "usphone": "stret",
+    "ukphone": "streɪt"
+  },
+  {
+    "name": "curved",
+    "trans": [
+      "adj. 弯曲的"
+    ],
+    "usphone": "kɜːrvd",
+    "ukphone": "kɜːvd"
+  },
+  {
+    "name": "bent",
+    "trans": [
+      "adj. 弯曲的"
+    ],
+    "usphone": "bɛnt",
+    "ukphone": "bent"
+  },
+  {
+    "name": "irregular",
+    "trans": [
+      "adj. 不规则的"
+    ],
+    "usphone": "ɪ'rɛɡjəlɚ",
+    "ukphone": "ɪ'regjələr"
+  },
+  {
+    "name": "horizontally",
+    "trans": [
+      "adv. 水平地"
+    ],
+    "usphone": "ˌhɑrɪˈzɑntəlɪ",
+    "ukphone": "ˌhɒrɪ'zɒntəlɪ"
+  },
+  {
+    "name": "vertically",
+    "trans": [
+      "adv. 竖直地"
+    ],
+    "usphone": "'vɝtɪkli",
+    "ukphone": "'və:tikəli"
+  },
+  {
+    "name": "perpendicular",
+    "trans": [
+      "adj. 垂直的"
+    ],
+    "usphone": "'pɝpən'dɪkjəlɚ",
+    "ukphone": "ˌpɜːrpən'dɪkjələr"
+  },
+  {
+    "name": "triangle",
+    "trans": [
+      "n. 三角形"
+    ],
+    "usphone": "'traɪæŋɡl",
+    "ukphone": "'traɪæŋgl"
+  },
+  {
+    "name": "square",
+    "trans": [
+      "n. 正方形"
+    ],
+    "usphone": "skwɛr",
+    "ukphone": "skweə"
+  },
+  {
+    "name": "circle",
+    "trans": [
+      "n. 圆形"
+    ],
+    "usphone": "'sɝkl",
+    "ukphone": "'sɜːk(ə)l"
+  },
+  {
+    "name": "cube",
+    "trans": [
+      "n. 立方"
+    ],
+    "usphone": "kjʊb",
+    "ukphone": "kjuːb"
+  },
+  {
+    "name": "cylinder",
+    "trans": [
+      "n. 圆柱"
+    ],
+    "usphone": "'sɪlɪndɚ",
+    "ukphone": "'sɪlɪndər"
+  },
+  {
+    "name": "sphere",
+    "trans": [
+      "n. 圆球"
+    ],
+    "usphone": "sfɪr",
+    "ukphone": "sfɪr"
+  },
+  {
+    "name": "hemisphere",
+    "trans": [
+      "n. 半球"
+    ],
+    "usphone": "'hɛmɪsfɪr",
+    "ukphone": "'hemɪsfɪr"
+  },
+  {
+    "name": "cone",
+    "trans": [
+      "n. 圆锥"
+    ],
+    "usphone": "kon",
+    "ukphone": "kəʊn"
+  },
+  {
+    "name": "pyramid",
+    "trans": [
+      "n. 金字塔"
+    ],
+    "usphone": "'pɪrəmɪd",
+    "ukphone": "'pɪrəmɪd"
+  },
+  {
+    "name": "texture",
+    "trans": [
+      "n. 纹理质地"
+    ],
+    "usphone": "'tɛkstʃɚ",
+    "ukphone": "'tekstʃər"
+  },
+  {
+    "name": "orientation",
+    "trans": [
+      "n. 方向"
+    ],
+    "usphone": "orɪɛn'teʃən",
+    "ukphone": "ˌɔːriən'teɪʃn"
+  },
+  {
+    "name": "The Forbidden City",
+    "trans": [
+      "故宫"
+    ]
+  },
+  {
+    "name": "axis",
+    "trans": [
+      "n. 轴线"
+    ],
+    "usphone": "'æksɪs",
+    "ukphone": "'æksɪs"
+  },
+  {
+    "name": "overcast sky",
+    "trans": [
+      "阴天"
+    ],
+    "usphone": "ˈoʊvɚˌkæst skaɪ",
+    "ukphone": "ˈəʊvəˌkɑːst skaɪ"
+  },
+  {
+    "name": "built environment",
+    "trans": [
+      "建成环境"
+    ],
+    "usphone": "ˌbɪlt ɪnˈvaɪrənmənt",
+    "ukphone": "ˌbɪlt ɪnˈvaɪrənmənt"
+  },
+  {
+    "name": "perspective",
+    "trans": [
+      "n. 透视图"
+    ],
+    "usphone": "pɚ'spɛktɪv",
+    "ukphone": "pər'spektɪv"
+  },
+  {
+    "name": "additive principle",
+    "trans": [
+      "附加原则"
+    ],
+    "usphone": "ˈædətɪv ˈprɪnsəpəl",
+    "ukphone": "ˈædɪtɪv ˈprɪnsɪpəl"
+  },
+  {
+    "name": "subtractive principle",
+    "trans": [
+      "减法原则"
+    ],
+    "usphone": "səbˈtræktɪv ˈprɪnsəpəl",
+    "ukphone": "səbˈtræktɪv ˈprɪnsɪpəl"
+  },
+  {
+    "name": "transformation principle",
+    "trans": [
+      "变形原则"
+    ],
+    "usphone": "ˌtrænsfɚˈmeɪʃən ˌprɪnsəpəl",
+    "ukphone": "ˌtrænsfəˈmeɪʃən ˌprɪnsəpəl"
+  },
+  {
+    "name": "balance",
+    "trans": [
+      "n. & v. 平衡"
+    ],
+    "usphone": "'bæləns",
+    "ukphone": "'bæləns"
+  },
+  {
+    "name": "symmetry",
+    "trans": [
+      "n. 对称"
+    ],
+    "usphone": "'sɪmətri",
+    "ukphone": "'sɪmətri"
+  },
+  {
+    "name": "architectural composition",
+    "trans": [
+      "建筑构图"
+    ],
+    "usphone": "ˌɑrkəˈtɛktʃərəl ˌkɑmpəˈzɪʃən",
+    "ukphone": "ˌɑːkɪˈtɛktʃərəl ˌkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "asymmetry",
+    "trans": [
+      "n. 不对称"
+    ],
+    "usphone": "e'sɪmɪtri",
+    "ukphone": "ˌ3ɪ'sɪmətri"
+  },
+  {
+    "name": "hierarchy",
+    "trans": [
+      "n. 层级"
+    ],
+    "usphone": "'haɪərɑrki",
+    "ukphone": "'haɪərɑːrki"
+  },
+  {
+    "name": "repetition",
+    "trans": [
+      "n. 重复"
+    ],
+    "usphone": "'rɛpə'tɪʃən",
+    "ukphone": "ˌrepə'tɪʃn"
+  },
+  {
+    "name": "rhythm",
+    "trans": [
+      "n. 韵律"
+    ],
+    "usphone": "'rɪðəm",
+    "ukphone": "'rɪðəm"
+  },
+  {
+    "name": "bay",
+    "trans": [
+      "n. 开间"
+    ],
+    "usphone": "be",
+    "ukphone": "beɪ"
+  },
+  {
+    "name": "layering",
+    "trans": [
+      "n. 分层"
+    ],
+    "usphone": "ˈleərɪŋ",
+    "ukphone": "ˈleɪərɪŋ"
+  },
+  {
+    "name": "reinforce",
+    "trans": [
+      "v. 加强"
+    ],
+    "usphone": ",riɪn'fɔrs",
+    "ukphone": "ˌriːɪn'fɔːrs"
+  },
+  {
+    "name": "hallway",
+    "trans": [
+      "n. 走廊"
+    ],
+    "usphone": "'hɔlwe",
+    "ukphone": "'hɔːlweɪ"
+  },
+  {
+    "name": "form",
+    "trans": [
+      "n. 形式"
+    ],
+    "usphone": "fɔrm",
+    "ukphone": "fɔːm"
+  },
+  {
+    "name": "orientation",
+    "trans": [
+      "n. 方向"
+    ],
+    "usphone": "orɪɛn'teʃən",
+    "ukphone": "ˌɔːriən'teɪʃn"
+  },
+  {
+    "name": "circulation",
+    "trans": [
+      "n. 流通"
+    ],
+    "usphone": ",sɝkjə'leʃən",
+    "ukphone": "sɜːkjʊ'leɪʃ(ə)n"
+  },
+  {
+    "name": "linear",
+    "trans": [
+      "adj. 直线的"
+    ],
+    "usphone": "'lɪnɪɚ",
+    "ukphone": "'lɪniər"
+  },
+  {
+    "name": "topography",
+    "trans": [
+      "n. 地形学"
+    ],
+    "usphone": "tə'pɑgrəfi",
+    "ukphone": "tə'pɑːgrəfi"
+  },
+  {
+    "name": "slope",
+    "trans": [
+      "n. 斜坡"
+    ],
+    "usphone": "slop",
+    "ukphone": "sloup"
+  },
+  {
+    "name": "demolition",
+    "trans": [
+      "n. 拆除"
+    ],
+    "usphone": "ˌdeməˈlɪʃn",
+    "ukphone": "ˌdeməˈlɪʃn"
+  },
+  {
+    "name": "proportion",
+    "trans": [
+      "n. 比例"
+    ],
+    "usphone": "prə'pɔrʃən",
+    "ukphone": "prə'pɔːrʃn"
+  },
+  {
+    "name": "deconstruction",
+    "trans": [
+      "n. 解构"
+    ],
+    "usphone": "ˌdikənˈstrʌkʃən",
+    "ukphone": "ˌdi:kən'strʌkʃən"
+  },
+  {
+    "name": "postmodern",
+    "trans": [
+      "adj. 后现代主义"
+    ],
+    "usphone": ",post'mɑdɚn",
+    "ukphone": "pəʊst'mɒdn"
+  },
+  {
+    "name": "appearance",
+    "trans": [
+      "n. 外貌"
+    ],
+    "usphone": "ə'pɪrəns",
+    "ukphone": "ə'pɪər(ə)ns"
+  },
+  {
+    "name": "proportioning",
+    "trans": [
+      "v. 使匀称"
+    ],
+    "usphone": "prəˈpɔrʃənɪŋ",
+    "ukphone": "prəˈpɔːʃənɪŋ"
+  },
+  {
+    "name": "The Golden Section",
+    "trans": [
+      "黄金分割"
+    ]
+  },
+  {
+    "name": "regulating line",
+    "trans": [
+      "控制线"
+    ],
+    "usphone": "ˈrɛɡjəˌleɪtɪŋ ˈlaɪn",
+    "ukphone": "ˈrɛɡjʊleɪtɪŋ ˈlaɪn"
+  },
+  {
+    "name": "lintel",
+    "trans": [
+      "n. 过梁"
+    ],
+    "usphone": "'lɪntl",
+    "ukphone": "'lɪnt(ə)l"
+  },
+  {
+    "name": "beam",
+    "trans": [
+      "n. 横梁"
+    ],
+    "usphone": "bim",
+    "ukphone": "biːm"
+  },
+  {
+    "name": "vernacular design",
+    "trans": [
+      "乡土设计"
+    ],
+    "usphone": "vɚˈnækjəlɚ dɪˈzaɪn",
+    "ukphone": "vəˈnækjələ dɪˈzaɪn"
+  },
+  {
+    "name": "vernacular",
+    "trans": [
+      "adj. 本地的"
+    ],
+    "usphone": "vɚ'nækjəlɚ",
+    "ukphone": "və'nækjulə"
+  },
+  {
+    "name": "granite",
+    "trans": [
+      "n. 花岗岩"
+    ],
+    "usphone": "'grænɪt",
+    "ukphone": "'grænɪt"
+  },
+  {
+    "name": "limestone",
+    "trans": [
+      "n. 石灰岩"
+    ],
+    "usphone": "'laɪmston",
+    "ukphone": "'laɪmstoun"
+  },
+  {
+    "name": "mortar",
+    "trans": [
+      "n. 砂浆"
+    ],
+    "usphone": "'mɔrtɚ",
+    "ukphone": "'mɔːtə"
+  },
+  {
+    "name": "arch",
+    "trans": [
+      "n. 券"
+    ],
+    "usphone": "ɑrtʃ",
+    "ukphone": "ɑːtʃ"
+  },
+  {
+    "name": "vault",
+    "trans": [
+      "n. 拱"
+    ],
+    "usphone": "vɔlt",
+    "ukphone": "vɔːlt"
+  },
+  {
+    "name": "barrel vault",
+    "trans": [
+      "筒形拱"
+    ],
+    "usphone": "ˈbærəl ˌvɔlt",
+    "ukphone": "ˈbærəl ˌvɔːlt"
+  },
+  {
+    "name": "dome",
+    "trans": [
+      "n. 穹顶"
+    ],
+    "usphone": "dom",
+    "ukphone": "dəʊm"
+  },
+  {
+    "name": "spring line",
+    "trans": [
+      "拱脚线"
+    ],
+    "usphone": "ˈsprɪŋ ˌlaɪn",
+    "ukphone": "ˈsprɪŋ ˌlaɪn"
+  },
+  {
+    "name": "secular",
+    "trans": [
+      "adj. 世俗的"
+    ],
+    "usphone": "'sɛkjəlɚ",
+    "ukphone": "'sekjələr"
+  },
+  {
+    "name": "castle",
+    "trans": [
+      "n. 城堡"
+    ],
+    "usphone": "'kæsl",
+    "ukphone": "'kɑːs(ə)l"
+  },
+  {
+    "name": "cable",
+    "trans": [
+      "n. 电缆"
+    ],
+    "usphone": "'kebl",
+    "ukphone": "'keɪbl"
+  },
+  {
+    "name": "cathedral",
+    "trans": [
+      "n. 教堂"
+    ],
+    "usphone": "kə'θidrəl",
+    "ukphone": "kə'θiːdr(ə)l"
+  },
+  {
+    "name": "Renaissance",
+    "trans": [
+      "n. 文艺复兴"
+    ],
+    "usphone": "rɪˈneɪsns",
+    "ukphone": "rɪˈneɪsns"
+  },
+  {
+    "name": "baroque",
+    "trans": [
+      "n. 巴洛克风格"
+    ],
+    "usphone": "bəˈroʊk",
+    "ukphone": "bəˈrɒk"
+  },
+  {
+    "name": "Neo-Classicism",
+    "trans": [
+      "n. 新古典主义"
+    ],
+    "usphone": "ˌnioʊˈklæsəˌsɪzəm",
+    "ukphone": "ˌniːəʊˈklæsɪsɪzəm"
+  },
+  {
+    "name": "prefabricated",
+    "trans": [
+      "adj. 预制的"
+    ],
+    "usphone": ",pri'fæbrɪketɪd",
+    "ukphone": "ˌpriː'fæbrɪkeɪtɪd"
+  },
+  {
+    "name": "parameter",
+    "trans": [
+      "n. 参数"
+    ],
+    "usphone": "pə'ræmɪtɚ",
+    "ukphone": "pə'ræmɪtər"
+  },
+  {
+    "name": "axis",
+    "trans": [
+      "n. 轴线"
+    ],
+    "usphone": "'æksɪs",
+    "ukphone": "'æksɪs"
+  },
+  {
+    "name": "courtyard",
+    "trans": [
+      "n. 庭院"
+    ],
+    "usphone": "'kɔrtjɑrd",
+    "ukphone": "'kɔːtjɑːd"
+  },
+  {
+    "name": "hierarchy",
+    "trans": [
+      "n. 等级"
+    ],
+    "usphone": "'haɪərɑrki",
+    "ukphone": "'haɪərɑːrki"
+  },
+  {
+    "name": "site selection",
+    "trans": [
+      "选址"
+    ],
+    "usphone": "ˈsaɪt səˌlɛkʃən",
+    "ukphone": "ˈsaɪt sɪˌlɛkʃən"
+  },
+  {
+    "name": "pavilion",
+    "trans": [
+      "n. 亭"
+    ],
+    "usphone": "pə'vɪlɪən",
+    "ukphone": "pə'vɪljən"
+  },
+  {
+    "name": "pagoda",
+    "trans": [
+      "n. 塔"
+    ],
+    "usphone": "pə'ɡodə",
+    "ukphone": "pə'gəʊdə"
+  },
+  {
+    "name": "scale",
+    "trans": [
+      "n. 规模"
+    ],
+    "usphone": "skel",
+    "ukphone": "skeɪl"
+  },
+  {
+    "name": "The Forbidden City",
+    "trans": [
+      "紫禁城"
+    ]
+  },
+  {
+    "name": "720,000 square meters 720000",
+    "trans": [
+      "72万平方米"
+    ]
+  },
+  {
+    "name": "secular",
+    "trans": [
+      "adj. 世俗的"
+    ],
+    "usphone": "'sɛkjəlɚ",
+    "ukphone": "'sekjələr"
+  },
+  {
+    "name": "pavilion",
+    "trans": [
+      "n. 亭"
+    ],
+    "usphone": "pə'vɪlɪən",
+    "ukphone": "pə'vɪljən"
+  },
+  {
+    "name": "square",
+    "trans": [
+      "n. 正方形"
+    ],
+    "usphone": "skwɛr",
+    "ukphone": "skweə"
+  },
+  {
+    "name": "triangle",
+    "trans": [
+      "n. 三角形"
+    ],
+    "usphone": "'traɪæŋɡl",
+    "ukphone": "'traɪæŋgl"
+  },
+  {
+    "name": "column",
+    "trans": [
+      "n. 圆柱"
+    ],
+    "usphone": "'kɑləm",
+    "ukphone": "'kɑːləm"
+  },
+  {
+    "name": "waterfront",
+    "trans": [
+      "n. 滨水区"
+    ],
+    "usphone": "'wɔtɚfrʌnt",
+    "ukphone": "'wɔːtəfrʌnt"
+  },
+  {
+    "name": "kiosk",
+    "trans": [
+      "n. 凉亭"
+    ],
+    "usphone": "'kiɑsk",
+    "ukphone": "'kiːɒsk"
+  },
+  {
+    "name": "dormer window",
+    "trans": [
+      "老虎窗"
+    ],
+    "usphone": "ˌdɔrmɚ ˈwɪndoʊ",
+    "ukphone": "ˌdɔːmə ˈwɪndəʊ"
+  },
+  {
+    "name": "elevated",
+    "trans": [
+      "adj. 抬高的"
+    ],
+    "usphone": "'ɛlɪvetɪd",
+    "ukphone": "'eliveitid"
+  },
+  {
+    "name": "belvedere",
+    "trans": [
+      "n. 观景台"
+    ],
+    "usphone": "ˈbɛlvəˌdɪr",
+    "ukphone": "ˈbɛlvədɪə"
+  },
+  {
+    "name": "ruin",
+    "trans": [
+      "n. 遗迹"
+    ],
+    "usphone": "'ruɪn",
+    "ukphone": "'ruːɪn"
+  },
+  {
+    "name": "main ridge",
+    "trans": [
+      "正脊"
+    ],
+    "usphone": "ˌmeɪn ˈrɪdʒ",
+    "ukphone": "ˌmeɪn ˈrɪdʒ"
+  },
+  {
+    "name": "bell and drum tower",
+    "trans": [
+      "钟鼓楼"
+    ]
+  },
+  {
+    "name": "overhanging eave",
+    "trans": [
+      "挑檐"
+    ],
+    "usphone": "ˈoʊvɚˌhæŋɪŋ iv",
+    "ukphone": "ˈəʊvəˌhæŋɪŋ iːv"
+  },
+  {
+    "name": "handrail",
+    "trans": [
+      "n. 扶手/栏杆"
+    ],
+    "usphone": "ˈhændreɪl",
+    "ukphone": "ˈhændreɪl"
+  },
+  {
+    "name": "railing",
+    "trans": [
+      "n. 扶手/栏杆"
+    ],
+    "usphone": "ˈreɪlɪŋ",
+    "ukphone": "ˈreɪlɪŋ"
+  },
+  {
+    "name": "Confucius Temple",
+    "trans": [
+      "孔庙"
+    ],
+    "usphone": "kənˈfjuːʃəs ˈtɛmpəl",
+    "ukphone": "kənˈfjuːʃəs ˈtɛmpəl"
+  },
+  {
+    "name": "pagoda",
+    "trans": [
+      "n. 宝塔"
+    ],
+    "usphone": "pə'ɡodə",
+    "ukphone": "pə'gəʊdə"
+  },
+  {
+    "name": "metaphor",
+    "trans": [
+      "n. 暗喻"
+    ],
+    "usphone": "'mɛtəfɚ",
+    "ukphone": "'metəfər"
+  },
+  {
+    "name": "cottage",
+    "trans": [
+      "n. 小别墅"
+    ],
+    "usphone": "'kɑtɪdʒ",
+    "ukphone": "'kɒtɪdʒ"
+  },
+  {
+    "name": "intimacy",
+    "trans": [
+      "n. 隐私"
+    ],
+    "usphone": "'ɪntɪməsi",
+    "ukphone": "'ɪntɪməsɪ"
+  },
+  {
+    "name": "permeable",
+    "trans": [
+      "adj. 有渗透性的"
+    ],
+    "usphone": "'pɝmɪəbl",
+    "ukphone": "'pɜːmɪəb(ə)l"
+  },
+  {
+    "name": "explicit",
+    "trans": [
+      "adj. 明确的"
+    ],
+    "usphone": "ɪk'splɪsɪt",
+    "ukphone": "ɪk'splɪsɪt"
+  },
+  {
+    "name": "realm",
+    "trans": [
+      "n. 领域"
+    ],
+    "usphone": "rɛlm",
+    "ukphone": "relm"
+  },
+  {
+    "name": "adjacent",
+    "trans": [
+      "adj. 邻近的"
+    ],
+    "usphone": "ə'dʒesnt",
+    "ukphone": "ə'dʒeɪsnt"
+  },
+  {
+    "name": "sidewalk",
+    "trans": [
+      "n. 人行道"
+    ],
+    "usphone": "'saɪdwɔk",
+    "ukphone": "'saɪdwɔːk"
+  },
+  {
+    "name": "awning",
+    "trans": [
+      "n. 遮阳棚"
+    ],
+    "usphone": "'ɔnɪŋ",
+    "ukphone": "'ɔːnɪŋ"
+  },
+  {
+    "name": "trellis",
+    "trans": [
+      "n. 植物棚架"
+    ],
+    "usphone": "ˈtrɛlɪs",
+    "ukphone": "ˈtrɛlɪs"
+  },
+  {
+    "name": "canopy/arbor",
+    "trans": [
+      "树冠"
+    ]
+  },
+  {
+    "name": "client",
+    "trans": [
+      "n. 客户"
+    ],
+    "usphone": "'klaɪənt",
+    "ukphone": "'klaɪənt"
+  },
+  {
+    "name": "mortar",
+    "trans": [
+      "n. 灰浆"
+    ],
+    "usphone": "'mɔrtɚ",
+    "ukphone": "'mɔːtə"
+  },
+  {
+    "name": "potted plant",
+    "trans": [
+      "盆栽"
+    ],
+    "usphone": "ˈpɑtɪd plænt",
+    "ukphone": "ˈpɒtɪd plɑːnt"
+  },
+  {
+    "name": "transit stop",
+    "trans": [
+      "公共交通停车点"
+    ],
+    "usphone": "ˈtrænzɪt ˌstɑp",
+    "ukphone": "ˈtrænzɪt ˌstɒp"
+  },
+  {
+    "name": "pedestrian",
+    "trans": [
+      "n. 行人"
+    ],
+    "usphone": "pə'dɛstrɪən",
+    "ukphone": "pə'destriən"
+  },
+  {
+    "name": "kiosk",
+    "trans": [
+      "n. 公用电话亭"
+    ],
+    "usphone": "'kiɑsk",
+    "ukphone": "'kiːɒsk"
+  },
+  {
+    "name": "linger",
+    "trans": [
+      "vi. 徘徊"
+    ],
+    "usphone": "'lɪŋɡɚ",
+    "ukphone": "'lɪŋgər"
+  },
+  {
+    "name": "permeable",
+    "trans": [
+      "adj. 有渗透性"
+    ],
+    "usphone": "'pɝmɪəbl",
+    "ukphone": "'pɜːmɪəb(ə)l"
+  },
+  {
+    "name": "retrofit",
+    "trans": [
+      "vt. 翻新"
+    ],
+    "usphone": "'rɛtrofɪt",
+    "ukphone": "'retrəʊfɪt"
+  },
+  {
+    "name": "townhouse",
+    "trans": [
+      "n. 联排住宅"
+    ],
+    "usphone": "ˈtaʊnˌhaʊs",
+    "ukphone": "'taun,haus"
+  },
+  {
+    "name": "context",
+    "trans": [
+      "n. 文脉"
+    ],
+    "usphone": "'kɑntɛkst",
+    "ukphone": "'kɑːntekst"
+  },
+  {
+    "name": "permeable",
+    "trans": [
+      "adj. 渗透的"
+    ],
+    "usphone": "'pɝmɪəbl",
+    "ukphone": "'pɜːmɪəb(ə)l"
+  },
+  {
+    "name": "pedestrian-oriented",
+    "trans": [
+      "adj. 以行人为导向"
+    ],
+    "usphone": "pəˈdɛstriən ˌɔriɛntɪd",
+    "ukphone": "pəˈdɛstriən ˌɔːriɛntɪd"
+  },
+  {
+    "name": "blind",
+    "trans": [
+      "n. 百叶窗"
+    ],
+    "usphone": "blaɪnd",
+    "ukphone": "blaɪnd"
+  },
+  {
+    "name": "visibility",
+    "trans": [
+      "n. 可见性"
+    ],
+    "usphone": "'vɪzə'bɪləti",
+    "ukphone": "vɪzɪ'bɪlɪtɪ"
+  },
+  {
+    "name": "mixed-use building",
+    "trans": [
+      "多功能住宅"
+    ],
+    "usphone": "ˌmɪkst jus ˈbɪldɪŋ",
+    "ukphone": "ˌmɪkst juːs ˈbɪldɪŋ"
+  },
+  {
+    "name": "urban arterial",
+    "trans": [
+      "城市主干道"
+    ],
+    "usphone": "ˈɝbən ɑrˈtɪriəl",
+    "ukphone": "ˈɜːbən ɑːˈtɪəriəl"
+  },
+  {
+    "name": "auto-oriented",
+    "trans": [
+      "adj. 汽车导向的"
+    ],
+    "usphone": "ˌɔtoʊˈɔriˌɛntɪd",
+    "ukphone": "ˌɔːtəʊˈɔːrientɪd"
+  },
+  {
+    "name": "contextualism",
+    "trans": [
+      "n. 文脉主义"
+    ]
+  },
+  {
+    "name": "traffic calming",
+    "trans": [
+      "交通稳静化"
+    ],
+    "usphone": "ˈtræfɪk ˌkɑmɪŋ",
+    "ukphone": "ˈtræfɪk ˌkɑːmɪŋ"
+  },
+  {
+    "name": "geometry",
+    "trans": [
+      "n. 几何学"
+    ],
+    "usphone": "dʒɪ'ɑmətri",
+    "ukphone": "dʒi'ɑːmətri"
+  },
+  {
+    "name": "dimension",
+    "trans": [
+      "n. 维度"
+    ],
+    "usphone": "dəˈmɛnʃən, daɪ-",
+    "ukphone": "dɪ'menʃn"
+  },
+  {
+    "name": "pedestrian",
+    "trans": [
+      "n. 行人"
+    ],
+    "usphone": "pə'dɛstrɪən",
+    "ukphone": "pə'destriən"
+  },
+  {
+    "name": "curb",
+    "trans": [
+      "n. 路边石"
+    ],
+    "usphone": "kɜːrb",
+    "ukphone": "kɜːb"
+  },
+  {
+    "name": "street grid",
+    "trans": [
+      "街道方格网"
+    ],
+    "usphone": "ˈstrit ɡrɪd",
+    "ukphone": "ˈstriːt ɡrɪd"
+  },
+  {
+    "name": "block",
+    "trans": [
+      "n. 街区"
+    ],
+    "usphone": "blɑk",
+    "ukphone": "blɑːk"
+  },
+  {
+    "name": "short block",
+    "trans": [
+      "小街区"
+    ],
+    "usphone": "ˌʃɔrt ˈblɑk",
+    "ukphone": "ˌʃɔːt ˈblɒk"
+  },
+  {
+    "name": "superblock",
+    "trans": [
+      "n. 超级街区"
+    ],
+    "usphone": "ˈsuːpɚˌblɑk",
+    "ukphone": "ˈsuːpəblɒk"
+  },
+  {
+    "name": "cul-de-sacs",
+    "trans": [
+      "n. 尽端路"
+    ],
+    "usphone": "ˈkʌl də ˌsæks",
+    "ukphone": "ˈkʌl də sæks"
+  },
+  {
+    "name": "turning radius",
+    "trans": [
+      "转弯半径"
+    ],
+    "usphone": "ˈtɝnɪŋ ˌreɪdiəs",
+    "ukphone": "ˈtɜːnɪŋ ˌreɪdiəs"
+  },
+  {
+    "name": "feet",
+    "trans": [
+      "n. 英尺"
+    ],
+    "usphone": "fiːt",
+    "ukphone": "fiːt"
+  },
+  {
+    "name": "intersection",
+    "trans": [
+      "n. 交叉口"
+    ],
+    "usphone": ",ɪntɚ'sɛkʃən",
+    "ukphone": "ˌɪntər'sekʃn"
+  },
+  {
+    "name": "roundabout",
+    "trans": [
+      "n. 环岛"
+    ],
+    "usphone": "'raʊndəbaʊt",
+    "ukphone": "'raʊndəbaʊt"
+  },
+  {
+    "name": "crosswalk",
+    "trans": [
+      "n. 人行横道"
+    ],
+    "usphone": "ˈkrɔsˌwɔk",
+    "ukphone": "ˈkrɒswɔːk"
+  },
+  {
+    "name": "inch",
+    "trans": [
+      "n. 英寸"
+    ],
+    "usphone": "ɪntʃ",
+    "ukphone": "ɪn(t)ʃ"
+  },
+  {
+    "name": "pavement",
+    "trans": [
+      "n. 铺装"
+    ],
+    "usphone": "'pevmənt",
+    "ukphone": "'peɪvm(ə)nt"
+  },
+  {
+    "name": "speed hump",
+    "trans": [
+      "减速丘"
+    ],
+    "usphone": "ˈspid ˌhʌmp",
+    "ukphone": "ˈspiːd hʌmp"
+  },
+  {
+    "name": "transportation corridor",
+    "trans": [
+      "交通走廊"
+    ],
+    "usphone": "ˌtrænspɚˈteɪʃən ˈkɔrədɚ",
+    "ukphone": "ˌtrænspɔːˈteɪʃən ˈkɒrɪdɔː"
+  },
+  {
+    "name": "on-street parking",
+    "trans": [
+      "沿街停车"
+    ],
+    "usphone": "ˌɑnˈstrit ˈpɑrkɪŋ",
+    "ukphone": "ˌɒnˈstriːt ˈpɑːkɪŋ"
+  },
+  {
+    "name": "vehicle",
+    "trans": [
+      "n. 车辆"
+    ],
+    "usphone": "ˈviəkəl",
+    "ukphone": "'viːəkl"
+  },
+  {
+    "name": "buffer",
+    "trans": [
+      "vt. 缓冲"
+    ],
+    "usphone": "'bʌfɚ",
+    "ukphone": "'bʌfə"
+  },
+  {
+    "name": "loading",
+    "trans": [
+      "n. 装货；装载"
+    ],
+    "usphone": "ˈloʊdɪŋ",
+    "ukphone": "ˈləʊdɪŋ"
+  },
+  {
+    "name": "steep",
+    "trans": [
+      "adj. 陡峭的"
+    ],
+    "usphone": "stip",
+    "ukphone": "stiːp"
+  },
+  {
+    "name": "topography",
+    "trans": [
+      "n. 地形"
+    ],
+    "usphone": "tə'pɑgrəfi",
+    "ukphone": "tə'pɑːgrəfi"
+  },
+  {
+    "name": "mass transit",
+    "trans": [
+      "公共交通"
+    ],
+    "usphone": "ˌmæs ˈtrænzɪt",
+    "ukphone": "ˌmæs ˈtrænzɪt"
+  },
+  {
+    "name": "universal design",
+    "trans": [
+      "通用设计"
+    ],
+    "usphone": "ˌjunəˈvɝsəl dɪˈzaɪn",
+    "ukphone": "ˌjuːnɪˈvɜːsəl dɪˈzaɪn"
+  },
+  {
+    "name": "ramp",
+    "trans": [
+      "n. 斜坡"
+    ],
+    "usphone": "ræmp",
+    "ukphone": "ræmp"
+  },
+  {
+    "name": "universal access",
+    "trans": [
+      "无障碍设计"
+    ],
+    "usphone": "ˌjunəˈvɝsəl ˈæksɛs",
+    "ukphone": "ˌjuːnɪˈvɜːsəl ˈæksɛs"
+  },
+  {
+    "name": "porch",
+    "trans": [
+      "n. 门廊"
+    ],
+    "usphone": "pɔrtʃ",
+    "ukphone": "pɔːtʃ"
+  },
+  {
+    "name": "street vendor",
+    "trans": [
+      "街头小贩"
+    ],
+    "usphone": "ˈstrit ˌvɛndɚ",
+    "ukphone": "ˈstriːt ˌvɛndə"
+  },
+  {
+    "name": "node",
+    "trans": [
+      "n. 节点"
+    ],
+    "usphone": "nod",
+    "ukphone": "nəʊd"
+  },
+  {
+    "name": "stairwell",
+    "trans": [
+      "n. 楼梯间"
+    ],
+    "usphone": "ˈsterwel",
+    "ukphone": "ˈsteəwel"
+  },
+  {
+    "name": "code",
+    "trans": [
+      "n. 代码"
+    ],
+    "usphone": "kod",
+    "ukphone": "koud"
+  },
+  {
+    "name": "adjacent",
+    "trans": [
+      "adj. 邻近的"
+    ],
+    "usphone": "ə'dʒesnt",
+    "ukphone": "ə'dʒeɪsnt"
+  },
+  {
+    "name": "elevator core",
+    "trans": [
+      "电梯核心"
+    ],
+    "usphone": "ˈɛləˌveɪtɚ ˌkɔr",
+    "ukphone": "ˈɛlɪveɪtə ˌkɔː"
+  },
+  {
+    "name": "energy efficient building",
+    "trans": [
+      "节能建筑"
+    ]
+  },
+  {
+    "name": "green building",
+    "trans": [
+      "绿色建筑"
+    ],
+    "usphone": "ˌɡrin ˈbɪldɪŋ",
+    "ukphone": "ˌɡriːn ˈbɪldɪŋ"
+  },
+  {
+    "name": "sustainable building",
+    "trans": [
+      "可持续建筑"
+    ],
+    "usphone": "səˈsteɪnəbəl ˈbɪldɪŋ",
+    "ukphone": "səˈsteɪnəbəl ˈbɪldɪŋ"
+  },
+  {
+    "name": "net-zero building",
+    "trans": [
+      "净零建筑"
+    ],
+    "usphone": "ˌnɛt ˌzɪroʊ ˈbɪldɪŋ",
+    "ukphone": "ˌnɛt ˌzɪərəʊ ˈbɪldɪŋ"
+  },
+  {
+    "name": "passive house/building",
+    "trans": [
+      "被动房屋/建筑物"
+    ]
+  },
+  {
+    "name": "demolition",
+    "trans": [
+      "n. 拆除"
+    ],
+    "usphone": ",dɛmə'lɪʃən; ,dimə'lɪʃən",
+    "ukphone": "demə'lɪʃn"
+  },
+  {
+    "name": "walkable community",
+    "trans": [
+      "步行社区"
+    ],
+    "usphone": "ˈwɔkəbəl kəˈmjunəti",
+    "ukphone": "ˈwɔːkəbəl kəˈmjuːnəti"
+  },
+  {
+    "name": "recreation",
+    "trans": [
+      "n. 娱乐"
+    ],
+    "usphone": ",rɛkrɪ'eʃən",
+    "ukphone": "ˌrekri'eɪʃn"
+  },
+  {
+    "name": "daylight",
+    "trans": [
+      "n. 日光"
+    ],
+    "usphone": "'delaɪt",
+    "ukphone": "'deɪlaɪt"
+  },
+  {
+    "name": "artificial lighting",
+    "trans": [
+      "人造灯光"
+    ],
+    "usphone": "ˌɑrtəˈfɪʃəl ˈlaɪtɪŋ",
+    "ukphone": "ˌɑːtɪˈfɪʃəl ˈlaɪtɪŋ"
+  },
+  {
+    "name": "natural ventilation",
+    "trans": [
+      "自然通风"
+    ],
+    "usphone": "ˌnætʃərəl ˌvɛntəˈleɪʃən",
+    "ukphone": "ˌnætʃrəl ˌvɛntɪˈleɪʃən"
+  },
+  {
+    "name": "grey water",
+    "trans": [
+      "灰水 (生活用水中污染较轻可再次利 用的水)"
+    ],
+    "usphone": "ˈɡreɪ ˌwɔtɚ",
+    "ukphone": "ˈɡreɪ ˌwɔːtə"
+  },
+  {
+    "name": "potable water",
+    "trans": [
+      "饮用水"
+    ],
+    "usphone": "ˈpoʊtəbəl ˈwɔtɚ",
+    "ukphone": "ˈpəʊtəbəl ˈwɔːtə"
+  },
+  {
+    "name": "recycling",
+    "trans": [
+      "n. 回收"
+    ],
+    "usphone": ",ri'saɪklɪŋ",
+    "ukphone": "riː'saɪklɪŋ"
+  },
+  {
+    "name": "historic preservation",
+    "trans": [
+      "历史性保护"
+    ],
+    "usphone": "hɪˈstɔrɪk ˌprɛzɚˈveɪʃən",
+    "ukphone": "hɪˈstɒrɪk ˌprɛzəˈveɪʃən"
+  },
+  {
+    "name": "restoration",
+    "trans": [
+      "n. 修复"
+    ],
+    "usphone": "'rɛstə'reʃən",
+    "ukphone": "ˌrestə'reɪʃn"
+  },
+  {
+    "name": "adaptive reuse",
+    "trans": [
+      "适应性"
+    ],
+    "usphone": "əˈdæptɪv riˈjus",
+    "ukphone": "əˈdæptɪv riːˈjuːs"
+  },
+  {
+    "name": "intimate",
+    "trans": [
+      "adj. 私密性"
+    ],
+    "usphone": "ˈɪntəmɪt",
+    "ukphone": "'ɪntɪmət"
+  },
+  {
+    "name": "human scale",
+    "trans": [
+      "人体尺度"
+    ],
+    "usphone": "ˌhjumən ˈskeɪl",
+    "ukphone": "ˌhjuːmən ˈskeɪl"
+  },
+  {
+    "name": "interstate",
+    "trans": [
+      "adj. 州际的"
+    ],
+    "usphone": "'ɪntɚstet",
+    "ukphone": "'ɪntərsteɪt"
+  },
+  {
+    "name": "convention center",
+    "trans": [
+      "会展中心"
+    ],
+    "usphone": "kənˈvɛnʃən ˈsɛntɚ",
+    "ukphone": "kənˈvɛnʃən ˈsɛntə"
+  },
+  {
+    "name": "air well",
+    "trans": [
+      "通风井"
+    ],
+    "usphone": "ˈɛr ˌwɛl",
+    "ukphone": "ˈeə ˌwɛl"
+  },
+  {
+    "name": "mechanical ventilation",
+    "trans": [
+      "机械通风"
+    ],
+    "usphone": "məˌkænɪkəl ˌvɛntəˈleɪʃən",
+    "ukphone": "mɪˌkænɪkəl ˌvɛntɪˈleɪʃən"
+  },
+  {
+    "name": "right-of-way",
+    "trans": [
+      "n. 路权"
+    ],
+    "usphone": "ˌraɪt əv ˈweɪ",
+    "ukphone": "ˌraɪt əv ˈweɪ"
+  },
+  {
+    "name": "backfill",
+    "trans": [
+      "n. & v. 回填"
+    ],
+    "usphone": "'bæk,fɪl",
+    "ukphone": "'bækfɪl"
+  },
+  {
+    "name": "insulation",
+    "trans": [
+      "n. 保温"
+    ],
+    "usphone": ",ɪnsə'leʃən",
+    "ukphone": "ɪnsjʊ'leɪʃ(ə)n"
+  },
+  {
+    "name": "R-value",
+    "trans": [
+      "n. 热阻"
+    ],
+    "usphone": "ˈɑr ˌvælju",
+    "ukphone": "ˈɑː ˌvæljuː"
+  },
+  {
+    "name": "air tightness",
+    "trans": [
+      "密封性"
+    ],
+    "usphone": "ˈɛr ˌtaɪtnəs",
+    "ukphone": "ˈeə ˌtaɪtnəs"
+  },
+  {
+    "name": "passive heating, passive cooling, passive lighting",
+    "trans": [
+      "被动加热 、被动冷却、被动照明"
+    ]
+  },
+  {
+    "name": "regionalism",
+    "trans": [
+      "n. 地区主义"
+    ],
+    "usphone": "ˈridʒənəˌlɪzəm",
+    "ukphone": "ˈriːdʒənəlɪzəm"
+  },
+  {
+    "name": "mild",
+    "trans": [
+      "adj. 温和的"
+    ],
+    "usphone": "maɪld",
+    "ukphone": "maɪld"
+  },
+  {
+    "name": "massive",
+    "trans": [
+      "adj. 厚重的"
+    ],
+    "usphone": "'mæsɪv",
+    "ukphone": "'mæsɪv"
+  },
+  {
+    "name": "time-lag effect",
+    "trans": [
+      "时滞效应"
+    ],
+    "usphone": "ˈtaɪm læɡ ɪˌfɛkt",
+    "ukphone": "ˈtaɪm læɡ ɪˌfɛkt"
+  },
+  {
+    "name": "solar radiation",
+    "trans": [
+      "太阳辐射"
+    ],
+    "usphone": "ˌsoʊlɚ ˌreɪdiˈeɪʃən",
+    "ukphone": "ˌsəʊlə ˌreɪdiˈeɪʃən"
+  },
+  {
+    "name": "diffuse",
+    "trans": [
+      "adj. 弥漫的"
+    ],
+    "usphone": "dɪ'fjus",
+    "ukphone": "dɪ'fjuːz"
+  },
+  {
+    "name": "flat",
+    "trans": [
+      "n. 公寓"
+    ],
+    "usphone": "flæt",
+    "ukphone": "flæt"
+  },
+  {
+    "name": "clustered",
+    "trans": [
+      "adj. 组团的"
+    ],
+    "usphone": "ˈklʌstɚd",
+    "ukphone": "ˈklʌstəd"
+  },
+  {
+    "name": "humid",
+    "trans": [
+      "adj. 潮湿的"
+    ],
+    "usphone": "'hjumɪd",
+    "ukphone": "'hjuːmɪd"
+  },
+  {
+    "name": "evaporative cooling",
+    "trans": [
+      "蒸发冷却"
+    ],
+    "usphone": "ɪˈvæpəˌreɪtɪv ˈkulɪŋ",
+    "ukphone": "ɪˈvæpərətɪv ˈkuːlɪŋ"
+  },
+  {
+    "name": "direct solar radiation",
+    "trans": [
+      "直接太阳辐射"
+    ]
+  },
+  {
+    "name": "ventilation",
+    "trans": [
+      "n. 通风"
+    ],
+    "usphone": ",vɛntl'eʃən",
+    "ukphone": "ˌventɪ'leɪʃn"
+  },
+  {
+    "name": "winds scoop",
+    "trans": [
+      "招风斗"
+    ],
+    "usphone": "ˈwɪndz skuːp",
+    "ukphone": "ˈwɪndz skuːp"
+  },
+  {
+    "name": "overhang",
+    "trans": [
+      "n. 悬挑"
+    ],
+    "usphone": ",ovɚ'hæŋ",
+    "ukphone": "əʊvə'hæŋ"
+  },
+  {
+    "name": "shutter",
+    "trans": [
+      "n. 百叶窗"
+    ],
+    "usphone": "'ʃʌtɚ",
+    "ukphone": "'ʃʌtə"
+  },
+  {
+    "name": "ceiling",
+    "trans": [
+      "n. 天花板"
+    ],
+    "usphone": "'silɪŋ",
+    "ukphone": "'siːlɪŋ"
+  },
+  {
+    "name": "clerestory window",
+    "trans": [
+      "高侧窗"
+    ],
+    "usphone": "ˈklɪrˌstɔri ˌwɪndoʊ",
+    "ukphone": "ˈklɪəˌstɔːri ˌwɪndəʊ"
+  },
+  {
+    "name": "gabled roof",
+    "trans": [
+      "人字形坡屋顶"
+    ],
+    "usphone": "ˈɡeɪbəld ruf",
+    "ukphone": "ˈɡeɪbəld ruːf"
+  },
+  {
+    "name": "bay window",
+    "trans": [
+      "飘窗"
+    ],
+    "usphone": "ˌbeɪ ˈwɪndoʊ",
+    "ukphone": "ˌbeɪ ˈwɪndəʊ"
+  },
+  {
+    "name": "surface-area-to-volume ratio",
+    "trans": [
+      "体形系数"
+    ],
+    "usphone": "ˌsɝfəs ˌɛriə tə ˈvɑljuːm ˌreɪʃioʊ",
+    "ukphone": "ˌsɜːfɪs ˌeəriə tə ˈvɒljuːm ˌreɪʃiəʊ"
+  },
+  {
+    "name": "thermal resistance",
+    "trans": [
+      "热阻"
+    ],
+    "usphone": "ˈθɝməl rɪˈzɪstəns",
+    "ukphone": "ˈθɜːməl rɪˈzɪstəns"
+  },
+  {
+    "name": "greenhouse effect",
+    "trans": [
+      "温室效应"
+    ],
+    "usphone": "ˈɡrinˌhaʊs ɪˈfɛkt",
+    "ukphone": "ˈɡriːnhaʊs ɪˈfɛkt"
+  },
+  {
+    "name": "villa",
+    "trans": [
+      "n. 别墅"
+    ],
+    "usphone": "'vɪlə",
+    "ukphone": "'vɪlə"
+  },
+  {
+    "name": "conservatory",
+    "trans": [
+      "n. 温室暖房"
+    ],
+    "usphone": "kən'sɝvətɔri",
+    "ukphone": "kən'sɜːvət(ə)rɪ"
+  },
+  {
+    "name": "glazing",
+    "trans": [
+      "n. 玻璃"
+    ],
+    "usphone": "ˈɡleɪzɪŋ",
+    "ukphone": "ˈɡleɪzɪŋ"
+  },
+  {
+    "name": "thermal mass",
+    "trans": [
+      "蓄热体"
+    ],
+    "usphone": "ˈθɝməl ˈmæs",
+    "ukphone": "ˈθɜːməl ˈmæs"
+  },
+  {
+    "name": "floor slab",
+    "trans": [
+      "楼板"
+    ],
+    "usphone": "ˈflɔr ˌslæb",
+    "ukphone": "ˈflɔː ˌslæb"
+  },
+  {
+    "name": "cavity wall",
+    "trans": [
+      "空心墙"
+    ],
+    "usphone": "ˈkævəti ˌwɔl",
+    "ukphone": "ˌkævəti ˈwɔːl"
+  },
+  {
+    "name": "cross-ventilation",
+    "trans": [
+      "n. 穿堂风"
+    ],
+    "usphone": "ˌkrɔs ˌvɛntəˈleɪʃən",
+    "ukphone": "ˌkrɒs ˌventɪˈleɪʃən"
+  },
+  {
+    "name": "active solar",
+    "trans": [
+      "主动式太阳能"
+    ],
+    "usphone": "ˈæktɪv ˈsoʊlɚ",
+    "ukphone": "ˈæktɪv ˈsəʊlə"
+  },
+  {
+    "name": "phase change material",
+    "trans": [
+      "相变材料"
+    ]
+  },
+  {
+    "name": "latent heat",
+    "trans": [
+      "潜热"
+    ],
+    "usphone": "ˌleɪtənt ˈhit",
+    "ukphone": "ˌleɪtənt ˈhiːt"
+  },
+  {
+    "name": "convection",
+    "trans": [
+      "n. 对流"
+    ],
+    "usphone": "kən'vɛkʃən",
+    "ukphone": "kən'vekʃn"
+  },
+  {
+    "name": "clerestory window",
+    "trans": [
+      "天窗"
+    ],
+    "usphone": "ˈklɪrˌstɔri ˌwɪndoʊ",
+    "ukphone": "ˈklɪəˌstɔːri ˌwɪndəʊ"
+  },
+  {
+    "name": "trombe wall",
+    "trans": [
+      "特隆布墙（一种被动式太阳能集热墙）"
+    ],
+    "usphone": "ˈtrɑm wɔl",
+    "ukphone": "ˈtrɒm wɔːl"
+  },
+  {
+    "name": "coating",
+    "trans": [
+      "n. 涂层"
+    ],
+    "usphone": "'kotɪŋ",
+    "ukphone": "'kəʊtɪŋ"
+  },
+  {
+    "name": "parapet wall",
+    "trans": [
+      "矮墙 ，女儿墙"
+    ],
+    "usphone": "ˈpærəpɪt ˌwɔl",
+    "ukphone": "ˈpærəpɪt ˌwɔːl"
+  },
+  {
+    "name": "awning",
+    "trans": [
+      "n. 遮阳棚"
+    ],
+    "usphone": "'ɔnɪŋ",
+    "ukphone": "'ɔːnɪŋ"
+  },
+  {
+    "name": "operable window",
+    "trans": [
+      "可操作窗口"
+    ],
+    "usphone": "ˌɑpərəbəl ˈwɪndoʊ",
+    "ukphone": "ˌɒpərəbəl ˈwɪndəʊ"
+  }
 ]

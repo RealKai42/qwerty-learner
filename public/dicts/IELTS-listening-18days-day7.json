@@ -1,426 +1,602 @@
 [
-    {
-        "name": "personal officer",
-        "trans": ["n. 人事部员工"]
-    },
-    {
-        "name": "booking form",
-        "trans": ["n. 预定表格"]
-    },
-    {
-        "name": "file",
-        "trans": ["n. 文件"],
-        "usphone": "faɪl",
-        "ukphone": "faɪl"
-    },
-    {
-        "name": "cabin",
-        "trans": ["n. 船舱"],
-        "usphone": "ˈkæbɪn",
-        "ukphone": "ˈkæbɪn"
-    },
-    {
-        "name": "bill",
-        "trans": ["n. 清单"],
-        "usphone": "bɪl",
-        "ukphone": "bɪl"
-    },
-    {
-        "name": "neutral",
-        "trans": ["adj. 中立的"],
-        "usphone": "ˈnuːtrəl",
-        "ukphone": "ˈnjuːtrəl"
-    },
-    {
-        "name": "luggage",
-        "trans": ["n. 行李"],
-        "usphone": "ˈlʌɡɪdʒ",
-        "ukphone": "ˈlʌɡɪdʒ"
-    },
-    {
-        "name": "documentary film",
-        "trans": ["n. 纪录片"]
-    },
-    {
-        "name": "unloaded",
-        "trans": ["adj. 卸货"]
-    },
-    {
-        "name": "parking lot",
-        "trans": ["n. 停车场"]
-    },
-    {
-        "name": "comedy",
-        "trans": ["n. 喜剧"],
-        "usphone": "ˈkɑːmədi",
-        "ukphone": "ˈkɒmədi"
-    },
-    {
-        "name": "campsite",
-        "trans": ["n. 营地"],
-        "usphone": "ˈkæmpsaɪt",
-        "ukphone": "ˈkæmpsaɪt"
-    },
-    {
-        "name": "fiction",
-        "trans": ["n. 小说"],
-        "usphone": "ˈfɪkʃn",
-        "ukphone": "ˈfɪkʃn"
-    },
-    {
-        "name": "metal paint",
-        "trans": ["n. 金属漆"]
-    },
-    {
-        "name": "meadow",
-        "trans": ["n. 草地"],
-        "usphone": "ˈmedoʊ",
-        "ukphone": "ˈmedəʊ"
-    },
-    {
-        "name": "metal detector",
-        "trans": ["n. 金属探测器"]
-    },
-    {
-        "name": "cash point",
-        "trans": ["n. 提款机"]
-    },
-    {
-        "name": "label",
-        "trans": ["n. 标签"],
-        "usphone": "ˈleɪbl",
-        "ukphone": "ˈleɪbl"
-    },
-    {
-        "name": "ink",
-        "trans": ["n. 墨水"],
-        "usphone": "ɪŋk",
-        "ukphone": "ɪŋk"
-    },
-    {
-        "name": "statue",
-        "trans": ["n. 雕塑"],
-        "usphone": "ˈstætʃuː",
-        "ukphone": "ˈstætʃuː"
-    },
-    {
-        "name": "seed",
-        "trans": ["n. 种子"],
-        "usphone": "siːd",
-        "ukphone": "siːd"
-    },
-    {
-        "name": "award",
-        "trans": ["n. 奖品"],
-        "usphone": "əˈwɔːrd",
-        "ukphone": "əˈwɔːd"
-    },
-    {
-        "name": "vehicle",
-        "trans": ["n. 车辆"],
-        "usphone": "ˈviːəkl",
-        "ukphone": "ˈviːəkl"
-    },
-    {
-        "name": "herb",
-        "trans": ["n. 草药"],
-        "usphone": "ɜːrb",
-        "ukphone": "hɜːb"
-    },
-    {
-        "name": "excursion",
-        "trans": ["n. 短途旅行"],
-        "usphone": "ɪkˈskɜːrʒn",
-        "ukphone": "ɪkˈskɜːʃn"
-    },
-    {
-        "name": "blanket",
-        "trans": ["n. 毛毯"],
-        "usphone": "ˈblæŋkɪt",
-        "ukphone": "ˈblæŋkɪt"
-    },
-    {
-        "name": "extra",
-        "trans": ["adj. 额外的"],
-        "usphone": "ˈekstrə",
-        "ukphone": "ˈekstrə"
-    },
-    {
-        "name": "coal",
-        "trans": ["n. 煤"],
-        "usphone": "koʊl",
-        "ukphone": "kəʊl"
-    },
-    {
-        "name": "terrain",
-        "trans": ["n. 地形"],
-        "usphone": "təˈreɪn",
-        "ukphone": "təˈreɪn"
-    },
-    {
-        "name": "aspect",
-        "trans": ["n. 方面"],
-        "usphone": "ˈæspekt",
-        "ukphone": "ˈæspekt"
-    },
-    {
-        "name": "allow",
-        "trans": ["v. 允许"],
-        "usphone": "əˈlaʊ",
-        "ukphone": "əˈlaʊ"
-    },
-    {
-        "name": "recommend",
-        "trans": ["v. 推荐"],
-        "usphone": "ˌrekəˈmend",
-        "ukphone": "ˌrekəˈmend"
-    },
-    {
-        "name": "mine",
-        "trans": ["n. 矿"],
-        "usphone": "maɪn",
-        "ukphone": "maɪn"
-    },
-    {
-        "name": "reception",
-        "trans": ["n. 接待处"],
-        "usphone": "rɪˈsepʃn",
-        "ukphone": "rɪˈsepʃn"
-    },
-    {
-        "name": "technological",
-        "trans": ["adj. 科技的"],
-        "usphone": "ˌteknəˈlɑːdʒɪkl",
-        "ukphone": "ˌteknəˈlɒdʒɪkl"
-    },
-    {
-        "name": "staff",
-        "trans": ["n. 职员"],
-        "usphone": "stæf",
-        "ukphone": "stæf"
-    },
-    {
-        "name": "insight",
-        "trans": ["n. 洞察力"],
-        "usphone": "ˈɪnsaɪt",
-        "ukphone": "ˈɪnsaɪt"
-    },
-    {
-        "name": "elevator",
-        "trans": ["n. 电梯"],
-        "usphone": "ˈelɪveɪtər",
-        "ukphone": "ˈelɪveɪtə"
-    },
-    {
-        "name": "underground",
-        "trans": ["n. 地铁"],
-        "usphone": "ˌʌndərˈɡraʊnd",
-        "ukphone": "ˌʌndəˈɡraʊnd"
-    },
-    {
-        "name": "employee",
-        "trans": ["n. 员工"],
-        "usphone": "ɪmˈplɔɪiː",
-        "ukphone": "ɪmˈplɔɪiː"
-    },
-    {
-        "name": "notice board",
-        "trans": ["n. 布告栏"]
-    },
-    {
-        "name": "supportive",
-        "trans": ["adj. 支持的"],
-        "usphone": "səˈpɔːrtɪv",
-        "ukphone": "səˈpɔːtɪv"
-    },
-    {
-        "name": "budget",
-        "trans": ["n. 预算"],
-        "usphone": "ˈbʌdʒɪt",
-        "ukphone": "ˈbʌdʒɪt"
-    },
-    {
-        "name": "responsibility",
-        "trans": ["n. 责任"],
-        "usphone": "rɪˌspɑːnsəˈbɪləti",
-        "ukphone": "rɪˌspɒnsəˈbɪləti"
-    },
-    {
-        "name": "atmosphere",
-        "trans": ["n. 气氛"],
-        "usphone": "ˈætməsfɪr",
-        "ukphone": "ˈætməsfɪə"
-    },
-    {
-        "name": "guest",
-        "trans": ["n. 客人"],
-        "usphone": "ɡest",
-        "ukphone": "ɡest"
-    },
-    {
-        "name": "screen",
-        "trans": ["n. 屏幕"],
-        "usphone": "skrin",
-        "ukphone": "skriːn"
-    },
-    {
-        "name": "deliver",
-        "trans": ["v. 递送"],
-        "usphone": "dɪˈlɪvər",
-        "ukphone": "dɪˈlɪvə"
-    },
-    {
-        "name": "store room",
-        "trans": ["n. 储藏室"]
-    },
-    {
-        "name": "main hall",
-        "trans": ["n. 大厅"]
-    },
-    {
-        "name": "lobby",
-        "trans": ["n. 大厅"],
-        "usphone": "ˈlɑːbi",
-        "ukphone": "ˈlɒbi"
-    },
-    {
-        "name": "tax",
-        "trans": ["n. 税"],
-        "usphone": "tæks",
-        "ukphone": "tæks"
-    },
-    {
-        "name": "accountant",
-        "trans": ["n. 会计师"],
-        "usphone": "əˈkaʊntənt",
-        "ukphone": "əˈkaʊntənt"
-    },
-    {
-        "name": "architecture",
-        "trans": ["n. 建筑"],
-        "usphone": "ˈɑːrkɪtektʃər",
-        "ukphone": "ˈɑːkɪtektʃə"
-    },
-    {
-        "name": "waterfall",
-        "trans": ["n. 瀑布"],
-        "usphone": "ˈwɔːtərfɔːl",
-        "ukphone": "ˈwɔːtəfɔːl"
-    },
-    {
-        "name": "rent",
-        "trans": ["n. 租金"],
-        "usphone": "rɛnt",
-        "ukphone": "rent"
-    },
-    {
-        "name": "solar energy",
-        "trans": ["n. 太阳能"]
-    },
-    {
-        "name": "villa",
-        "trans": ["n. 别墅"],
-        "usphone": "ˈvɪlə",
-        "ukphone": "ˈvɪlə"
-    },
-    {
-        "name": "picnic",
-        "trans": ["n. 野餐"],
-        "usphone": "ˈpɪknɪk",
-        "ukphone": "ˈpɪknɪk"
-    },
-    {
-        "name": "pond",
-        "trans": ["n. 池塘"],
-        "usphone": "pɑnd",
-        "ukphone": "pɒnd"
-    },
-    {
-        "name": "pool",
-        "trans": ["n. 游泳池"],
-        "usphone": "puːl",
-        "ukphone": "puːl"
-    },
-    {
-        "name": "agent",
-        "trans": ["n. 中介"],
-        "usphone": "ˈeɪdʒənt",
-        "ukphone": "ˈeɪdʒənt"
-    },
-    {
-        "name": "real estate",
-        "trans": ["n. 房地产"],
-        "usphone": "ˈriəl",
-        "ukphone": "ˈri:əl"
-    },
-    {
-        "name": "worthwhile",
-        "trans": ["adj. 值得的"],
-        "usphone": "ˌwɜːrθˈwaɪl",
-        "ukphone": "ˌwɜːθˈwaɪl"
-    },
-    {
-        "name": "location",
-        "trans": ["n. 位置"],
-        "usphone": "loʊˈkeɪʃn",
-        "ukphone": "ləʊˈkeɪʃn"
-    },
-    {
-        "name": "suitable",
-        "trans": ["adj. 适当的"],
-        "usphone": "ˈsuːtəbl",
-        "ukphone": "ˈsuːtəbl"
-    },
-    {
-        "name": "decorate",
-        "trans": ["v. 装饰"],
-        "usphone": "ˈdekəreɪt",
-        "ukphone": "ˈdekəreɪt"
-    },
-    {
-        "name": "appointment",
-        "trans": ["n. 约定"],
-        "usphone": "əˈpɔɪntmənt",
-        "ukphone": "əˈpɔɪntmənt"
-    },
-    {
-        "name": "single",
-        "trans": ["adj. 单一的"],
-        "usphone": "ˈsɪŋɡl",
-        "ukphone": "ˈsɪŋɡl"
-    },
-    {
-        "name": "garage",
-        "trans": ["n. 车库"],
-        "usphone": "ɡəˈrɑːʒ",
-        "ukphone": "ˈɡærɑːʒ"
-    },
-    {
-        "name": "spare room",
-        "trans": ["n. 空房"]
-    },
-    {
-        "name": "shade",
-        "trans": ["n. 树荫"],
-        "usphone": "ʃeɪd",
-        "ukphone": "ʃeɪd"
-    },
-    {
-        "name": "string",
-        "trans": ["n. 线"],
-        "usphone": "strɪŋ",
-        "ukphone": "strɪŋ"
-    },
-    {
-        "name": "lettuce",
-        "trans": ["n. 生菜"],
-        "usphone": "ˈletɪs",
-        "ukphone": "ˈletɪs"
-    },
-    {
-        "name": "spoon",
-        "trans": ["n. 勺子"],
-        "usphone": "spuːn",
-        "ukphone": "spuːn"
-    }
+  {
+    "name": "personal officer",
+    "trans": [
+      "n. 人事部员工"
+    ],
+    "usphone": "ˈpɝsənəl ˈɔfɪsɚ",
+    "ukphone": "ˈpɜːsənəl ˈɒfɪsə"
+  },
+  {
+    "name": "booking form",
+    "trans": [
+      "n. 预定表格"
+    ],
+    "usphone": "ˈbʊkɪŋ ˌfɔrm",
+    "ukphone": "ˈbʊkɪŋ ˌfɔːm"
+  },
+  {
+    "name": "file",
+    "trans": [
+      "n. 文件"
+    ],
+    "usphone": "faɪl",
+    "ukphone": "faɪl"
+  },
+  {
+    "name": "cabin",
+    "trans": [
+      "n. 船舱"
+    ],
+    "usphone": "ˈkæbɪn",
+    "ukphone": "ˈkæbɪn"
+  },
+  {
+    "name": "bill",
+    "trans": [
+      "n. 清单"
+    ],
+    "usphone": "bɪl",
+    "ukphone": "bɪl"
+  },
+  {
+    "name": "neutral",
+    "trans": [
+      "adj. 中立的"
+    ],
+    "usphone": "ˈnuːtrəl",
+    "ukphone": "ˈnjuːtrəl"
+  },
+  {
+    "name": "luggage",
+    "trans": [
+      "n. 行李"
+    ],
+    "usphone": "ˈlʌɡɪdʒ",
+    "ukphone": "ˈlʌɡɪdʒ"
+  },
+  {
+    "name": "documentary film",
+    "trans": [
+      "n. 纪录片"
+    ],
+    "usphone": "ˌdɑkjəˈmɛntəri fɪlm",
+    "ukphone": "ˌdɒkjuˈmɛntri fɪlm"
+  },
+  {
+    "name": "unloaded",
+    "trans": [
+      "adj. 卸货"
+    ],
+    "usphone": "ʌnˈloʊdɪd",
+    "ukphone": "ʌnˈləʊdɪd"
+  },
+  {
+    "name": "parking lot",
+    "trans": [
+      "n. 停车场"
+    ],
+    "usphone": "ˈpɑrkɪŋ ˌlɑt",
+    "ukphone": "ˈpɑːkɪŋ ˌlɒt"
+  },
+  {
+    "name": "comedy",
+    "trans": [
+      "n. 喜剧"
+    ],
+    "usphone": "ˈkɑːmədi",
+    "ukphone": "ˈkɒmədi"
+  },
+  {
+    "name": "campsite",
+    "trans": [
+      "n. 营地"
+    ],
+    "usphone": "ˈkæmpsaɪt",
+    "ukphone": "ˈkæmpsaɪt"
+  },
+  {
+    "name": "fiction",
+    "trans": [
+      "n. 小说"
+    ],
+    "usphone": "ˈfɪkʃn",
+    "ukphone": "ˈfɪkʃn"
+  },
+  {
+    "name": "metal paint",
+    "trans": [
+      "n. 金属漆"
+    ],
+    "usphone": "ˈmɛtəl peɪnt",
+    "ukphone": "ˈmɛtəl peɪnt"
+  },
+  {
+    "name": "meadow",
+    "trans": [
+      "n. 草地"
+    ],
+    "usphone": "ˈmedoʊ",
+    "ukphone": "ˈmedəʊ"
+  },
+  {
+    "name": "metal detector",
+    "trans": [
+      "n. 金属探测器"
+    ],
+    "usphone": "ˈmɛtəl dɪˌtɛktɚ",
+    "ukphone": "ˈmɛtəl dɪˌtɛktə"
+  },
+  {
+    "name": "cash point",
+    "trans": [
+      "n. 提款机"
+    ],
+    "usphone": "ˈkæʃ ˌpɔɪnt",
+    "ukphone": "ˈkæʃ ˌpɔɪnt"
+  },
+  {
+    "name": "label",
+    "trans": [
+      "n. 标签"
+    ],
+    "usphone": "ˈleɪbl",
+    "ukphone": "ˈleɪbl"
+  },
+  {
+    "name": "ink",
+    "trans": [
+      "n. 墨水"
+    ],
+    "usphone": "ɪŋk",
+    "ukphone": "ɪŋk"
+  },
+  {
+    "name": "statue",
+    "trans": [
+      "n. 雕塑"
+    ],
+    "usphone": "ˈstætʃuː",
+    "ukphone": "ˈstætʃuː"
+  },
+  {
+    "name": "seed",
+    "trans": [
+      "n. 种子"
+    ],
+    "usphone": "siːd",
+    "ukphone": "siːd"
+  },
+  {
+    "name": "award",
+    "trans": [
+      "n. 奖品"
+    ],
+    "usphone": "əˈwɔːrd",
+    "ukphone": "əˈwɔːd"
+  },
+  {
+    "name": "vehicle",
+    "trans": [
+      "n. 车辆"
+    ],
+    "usphone": "ˈviːəkl",
+    "ukphone": "ˈviːəkl"
+  },
+  {
+    "name": "herb",
+    "trans": [
+      "n. 草药"
+    ],
+    "usphone": "ɜːrb",
+    "ukphone": "hɜːb"
+  },
+  {
+    "name": "excursion",
+    "trans": [
+      "n. 短途旅行"
+    ],
+    "usphone": "ɪkˈskɜːrʒn",
+    "ukphone": "ɪkˈskɜːʃn"
+  },
+  {
+    "name": "blanket",
+    "trans": [
+      "n. 毛毯"
+    ],
+    "usphone": "ˈblæŋkɪt",
+    "ukphone": "ˈblæŋkɪt"
+  },
+  {
+    "name": "extra",
+    "trans": [
+      "adj. 额外的"
+    ],
+    "usphone": "ˈekstrə",
+    "ukphone": "ˈekstrə"
+  },
+  {
+    "name": "coal",
+    "trans": [
+      "n. 煤"
+    ],
+    "usphone": "koʊl",
+    "ukphone": "kəʊl"
+  },
+  {
+    "name": "terrain",
+    "trans": [
+      "n. 地形"
+    ],
+    "usphone": "təˈreɪn",
+    "ukphone": "təˈreɪn"
+  },
+  {
+    "name": "aspect",
+    "trans": [
+      "n. 方面"
+    ],
+    "usphone": "ˈæspekt",
+    "ukphone": "ˈæspekt"
+  },
+  {
+    "name": "allow",
+    "trans": [
+      "v. 允许"
+    ],
+    "usphone": "əˈlaʊ",
+    "ukphone": "əˈlaʊ"
+  },
+  {
+    "name": "recommend",
+    "trans": [
+      "v. 推荐"
+    ],
+    "usphone": "ˌrekəˈmend",
+    "ukphone": "ˌrekəˈmend"
+  },
+  {
+    "name": "mine",
+    "trans": [
+      "n. 矿"
+    ],
+    "usphone": "maɪn",
+    "ukphone": "maɪn"
+  },
+  {
+    "name": "reception",
+    "trans": [
+      "n. 接待处"
+    ],
+    "usphone": "rɪˈsepʃn",
+    "ukphone": "rɪˈsepʃn"
+  },
+  {
+    "name": "technological",
+    "trans": [
+      "adj. 科技的"
+    ],
+    "usphone": "ˌteknəˈlɑːdʒɪkl",
+    "ukphone": "ˌteknəˈlɒdʒɪkl"
+  },
+  {
+    "name": "staff",
+    "trans": [
+      "n. 职员"
+    ],
+    "usphone": "stæf",
+    "ukphone": "stæf"
+  },
+  {
+    "name": "insight",
+    "trans": [
+      "n. 洞察力"
+    ],
+    "usphone": "ˈɪnsaɪt",
+    "ukphone": "ˈɪnsaɪt"
+  },
+  {
+    "name": "elevator",
+    "trans": [
+      "n. 电梯"
+    ],
+    "usphone": "ˈelɪveɪtər",
+    "ukphone": "ˈelɪveɪtə"
+  },
+  {
+    "name": "underground",
+    "trans": [
+      "n. 地铁"
+    ],
+    "usphone": "ˌʌndərˈɡraʊnd",
+    "ukphone": "ˌʌndəˈɡraʊnd"
+  },
+  {
+    "name": "employee",
+    "trans": [
+      "n. 员工"
+    ],
+    "usphone": "ɪmˈplɔɪiː",
+    "ukphone": "ɪmˈplɔɪiː"
+  },
+  {
+    "name": "notice board",
+    "trans": [
+      "n. 布告栏"
+    ],
+    "usphone": "ˈnoʊtɪs bɔrd",
+    "ukphone": "ˈnəʊtɪs bɔːd"
+  },
+  {
+    "name": "supportive",
+    "trans": [
+      "adj. 支持的"
+    ],
+    "usphone": "səˈpɔːrtɪv",
+    "ukphone": "səˈpɔːtɪv"
+  },
+  {
+    "name": "budget",
+    "trans": [
+      "n. 预算"
+    ],
+    "usphone": "ˈbʌdʒɪt",
+    "ukphone": "ˈbʌdʒɪt"
+  },
+  {
+    "name": "responsibility",
+    "trans": [
+      "n. 责任"
+    ],
+    "usphone": "rɪˌspɑːnsəˈbɪləti",
+    "ukphone": "rɪˌspɒnsəˈbɪləti"
+  },
+  {
+    "name": "atmosphere",
+    "trans": [
+      "n. 气氛"
+    ],
+    "usphone": "ˈætməsfɪr",
+    "ukphone": "ˈætməsfɪə"
+  },
+  {
+    "name": "guest",
+    "trans": [
+      "n. 客人"
+    ],
+    "usphone": "ɡest",
+    "ukphone": "ɡest"
+  },
+  {
+    "name": "screen",
+    "trans": [
+      "n. 屏幕"
+    ],
+    "usphone": "skrin",
+    "ukphone": "skriːn"
+  },
+  {
+    "name": "deliver",
+    "trans": [
+      "v. 递送"
+    ],
+    "usphone": "dɪˈlɪvər",
+    "ukphone": "dɪˈlɪvə"
+  },
+  {
+    "name": "store room",
+    "trans": [
+      "n. 储藏室"
+    ],
+    "usphone": "ˈstɔr rum",
+    "ukphone": "ˈstɔː ruːm"
+  },
+  {
+    "name": "main hall",
+    "trans": [
+      "n. 大厅"
+    ],
+    "usphone": "ˌmeɪn ˈhɔl",
+    "ukphone": "ˌmeɪn ˈhɔːl"
+  },
+  {
+    "name": "lobby",
+    "trans": [
+      "n. 大厅"
+    ],
+    "usphone": "ˈlɑːbi",
+    "ukphone": "ˈlɒbi"
+  },
+  {
+    "name": "tax",
+    "trans": [
+      "n. 税"
+    ],
+    "usphone": "tæks",
+    "ukphone": "tæks"
+  },
+  {
+    "name": "accountant",
+    "trans": [
+      "n. 会计师"
+    ],
+    "usphone": "əˈkaʊntənt",
+    "ukphone": "əˈkaʊntənt"
+  },
+  {
+    "name": "architecture",
+    "trans": [
+      "n. 建筑"
+    ],
+    "usphone": "ˈɑːrkɪtektʃər",
+    "ukphone": "ˈɑːkɪtektʃə"
+  },
+  {
+    "name": "waterfall",
+    "trans": [
+      "n. 瀑布"
+    ],
+    "usphone": "ˈwɔːtərfɔːl",
+    "ukphone": "ˈwɔːtəfɔːl"
+  },
+  {
+    "name": "rent",
+    "trans": [
+      "n. 租金"
+    ],
+    "usphone": "rɛnt",
+    "ukphone": "rent"
+  },
+  {
+    "name": "solar energy",
+    "trans": [
+      "n. 太阳能"
+    ],
+    "usphone": "ˌsoʊlɚ ˈɛnɚdʒi",
+    "ukphone": "ˌsəʊlər ˈɛnədʒi"
+  },
+  {
+    "name": "villa",
+    "trans": [
+      "n. 别墅"
+    ],
+    "usphone": "ˈvɪlə",
+    "ukphone": "ˈvɪlə"
+  },
+  {
+    "name": "picnic",
+    "trans": [
+      "n. 野餐"
+    ],
+    "usphone": "ˈpɪknɪk",
+    "ukphone": "ˈpɪknɪk"
+  },
+  {
+    "name": "pond",
+    "trans": [
+      "n. 池塘"
+    ],
+    "usphone": "pɑnd",
+    "ukphone": "pɒnd"
+  },
+  {
+    "name": "pool",
+    "trans": [
+      "n. 游泳池"
+    ],
+    "usphone": "puːl",
+    "ukphone": "puːl"
+  },
+  {
+    "name": "agent",
+    "trans": [
+      "n. 中介"
+    ],
+    "usphone": "ˈeɪdʒənt",
+    "ukphone": "ˈeɪdʒənt"
+  },
+  {
+    "name": "real estate",
+    "trans": [
+      "n. 房地产"
+    ],
+    "usphone": "ˈriəl",
+    "ukphone": "ˈri:əl"
+  },
+  {
+    "name": "worthwhile",
+    "trans": [
+      "adj. 值得的"
+    ],
+    "usphone": "ˌwɜːrθˈwaɪl",
+    "ukphone": "ˌwɜːθˈwaɪl"
+  },
+  {
+    "name": "location",
+    "trans": [
+      "n. 位置"
+    ],
+    "usphone": "loʊˈkeɪʃn",
+    "ukphone": "ləʊˈkeɪʃn"
+  },
+  {
+    "name": "suitable",
+    "trans": [
+      "adj. 适当的"
+    ],
+    "usphone": "ˈsuːtəbl",
+    "ukphone": "ˈsuːtəbl"
+  },
+  {
+    "name": "decorate",
+    "trans": [
+      "v. 装饰"
+    ],
+    "usphone": "ˈdekəreɪt",
+    "ukphone": "ˈdekəreɪt"
+  },
+  {
+    "name": "appointment",
+    "trans": [
+      "n. 约定"
+    ],
+    "usphone": "əˈpɔɪntmənt",
+    "ukphone": "əˈpɔɪntmənt"
+  },
+  {
+    "name": "single",
+    "trans": [
+      "adj. 单一的"
+    ],
+    "usphone": "ˈsɪŋɡl",
+    "ukphone": "ˈsɪŋɡl"
+  },
+  {
+    "name": "garage",
+    "trans": [
+      "n. 车库"
+    ],
+    "usphone": "ɡəˈrɑːʒ",
+    "ukphone": "ˈɡærɑːʒ"
+  },
+  {
+    "name": "spare room",
+    "trans": [
+      "n. 空房"
+    ],
+    "usphone": "ˌspɛr ˈrum",
+    "ukphone": "ˌspeə ˈruːm"
+  },
+  {
+    "name": "shade",
+    "trans": [
+      "n. 树荫"
+    ],
+    "usphone": "ʃeɪd",
+    "ukphone": "ʃeɪd"
+  },
+  {
+    "name": "string",
+    "trans": [
+      "n. 线"
+    ],
+    "usphone": "strɪŋ",
+    "ukphone": "strɪŋ"
+  },
+  {
+    "name": "lettuce",
+    "trans": [
+      "n. 生菜"
+    ],
+    "usphone": "ˈletɪs",
+    "ukphone": "ˈletɪs"
+  },
+  {
+    "name": "spoon",
+    "trans": [
+      "n. 勺子"
+    ],
+    "usphone": "spuːn",
+    "ukphone": "spuːn"
+  }
 ]
