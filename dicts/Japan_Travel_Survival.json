@@ -1,0 +1,3254 @@
+[
+  {
+    "name": "kuukou",
+    "notation": "空港(くうこう)",
+    "trans": [
+      "机场"
+    ]
+  },
+  {
+    "name": "nyuukokushinsa",
+    "notation": "入国審査(にゅうこくしんさ)",
+    "trans": [
+      "入境审查"
+    ]
+  },
+  {
+    "name": "shukkokushinsa",
+    "notation": "出国審査(しゅっこくしんさ)",
+    "trans": [
+      "出境审查"
+    ]
+  },
+  {
+    "name": "zeikan",
+    "notation": "税関(ぜいかん)",
+    "trans": [
+      "海关"
+    ]
+  },
+  {
+    "name": "ken'eki",
+    "notation": "検疫(けんえき)",
+    "trans": [
+      "检疫"
+    ]
+  },
+  {
+    "name": "pasupooto",
+    "notation": "パスポート",
+    "trans": [
+      "护照"
+    ]
+  },
+  {
+    "name": "biza",
+    "notation": "ビザ",
+    "trans": [
+      "签证"
+    ]
+  },
+  {
+    "name": "zairyuukaado",
+    "notation": "在留(ざいりゅう)カード",
+    "trans": [
+      "在留卡"
+    ]
+  },
+  {
+    "name": "taizaikikan",
+    "notation": "滞在期間(たいざいきかん)",
+    "trans": [
+      "停留期限"
+    ]
+  },
+  {
+    "name": "nyuukokumokuteki",
+    "notation": "入国目的(にゅうこくもくてき)",
+    "trans": [
+      "入境目的"
+    ]
+  },
+  {
+    "name": "kankou",
+    "notation": "観光(かんこう)",
+    "trans": [
+      "观光旅游"
+    ]
+  },
+  {
+    "name": "shimon",
+    "notation": "指紋(しもん)",
+    "trans": [
+      "指纹"
+    ]
+  },
+  {
+    "name": "shinkokusho",
+    "notation": "申告書(しんこくしょ)",
+    "trans": [
+      "申报单"
+    ]
+  },
+  {
+    "name": "menzeiten",
+    "notation": "免税店(めんぜいてん)",
+    "trans": [
+      "免税店"
+    ]
+  },
+  {
+    "name": "mochikomikinshi",
+    "notation": "持(も)ち込(こ)み禁止(きんし)",
+    "trans": [
+      "禁止携带入内"
+    ]
+  },
+  {
+    "name": "tenimotsuuketori",
+    "notation": "手荷物受取(てにもつうけとり)",
+    "trans": [
+      "行李提取"
+    ]
+  },
+  {
+    "name": "azukeirenimotsu",
+    "notation": "預(あず)け入(い)れ荷物(にもつ)",
+    "trans": [
+      "托运行李"
+    ]
+  },
+  {
+    "name": "kinaimochikomi",
+    "notation": "機内持(きないも)ち込(こ)み",
+    "trans": [
+      "随身带上飞机"
+    ]
+  },
+  {
+    "name": "suutsukeesu",
+    "notation": "スーツケース",
+    "trans": [
+      "行李箱"
+    ]
+  },
+  {
+    "name": "taanteeburu",
+    "notation": "ターンテーブル",
+    "trans": [
+      "行李转盘"
+    ]
+  },
+  {
+    "name": "funshitsu",
+    "notation": "紛失(ふんしつ)",
+    "trans": [
+      "丢失"
+    ]
+  },
+  {
+    "name": "choukaryoukin",
+    "notation": "超過料金(ちょうかりょうきん)",
+    "trans": [
+      "超重费",
+      "超额费用"
+    ]
+  },
+  {
+    "name": "toujouguchi",
+    "notation": "搭乗口(とうじょうぐち)",
+    "trans": [
+      "登机口"
+    ]
+  },
+  {
+    "name": "toujouken",
+    "notation": "搭乗券(とうじょうけん)",
+    "trans": [
+      "登机牌"
+    ]
+  },
+  {
+    "name": "koukuuken",
+    "notation": "航空券(こうくうけん)",
+    "trans": [
+      "机票"
+    ]
+  },
+  {
+    "name": "chekkuinkauntaa",
+    "notation": "チェックインカウンター",
+    "trans": [
+      "值机柜台"
+    ]
+  },
+  {
+    "name": "hoankensa",
+    "notation": "保安検査(ほあんけんさ)",
+    "trans": [
+      "安全检查"
+    ]
+  },
+  {
+    "name": "shuppatsu",
+    "notation": "出発(しゅっぱつ)",
+    "trans": [
+      "出发"
+    ]
+  },
+  {
+    "name": "touchaku",
+    "notation": "到着(とうちゃく)",
+    "trans": [
+      "到达"
+    ]
+  },
+  {
+    "name": "touchakurobii",
+    "notation": "到着(とうちゃく)ロビー",
+    "trans": [
+      "到达大厅"
+    ]
+  },
+  {
+    "name": "chien",
+    "notation": "遅延(ちえん)",
+    "trans": [
+      "延误"
+    ]
+  },
+  {
+    "name": "kekkou",
+    "notation": "欠航(けっこう)",
+    "trans": [
+      "航班取消"
+    ]
+  },
+  {
+    "name": "noritsugi",
+    "notation": "乗(の)り継(つ)ぎ",
+    "trans": [
+      "转机",
+      "换乘"
+    ]
+  },
+  {
+    "name": "binmei",
+    "notation": "便名(びんめい)",
+    "trans": [
+      "航班号"
+    ]
+  },
+  {
+    "name": "taaminaru",
+    "notation": "ターミナル",
+    "trans": [
+      "航站楼"
+    ]
+  },
+  {
+    "name": "kokusaisen",
+    "notation": "国際線(こくさいせん)",
+    "trans": [
+      "国际航线"
+    ]
+  },
+  {
+    "name": "kokunaisen",
+    "notation": "国内線(こくないせん)",
+    "trans": [
+      "国内航线"
+    ]
+  },
+  {
+    "name": "ryougae",
+    "notation": "両替(りょうがえ)",
+    "trans": [
+      "货币兑换"
+    ]
+  },
+  {
+    "name": "annaijo",
+    "notation": "案内所(あんないじょ)",
+    "trans": [
+      "问询处"
+    ]
+  },
+  {
+    "name": "rimujinbasu",
+    "notation": "リムジンバス",
+    "trans": [
+      "机场大巴"
+    ]
+  },
+  {
+    "name": "kaisatsu",
+    "notation": "改札(かいさつ)",
+    "trans": [
+      "检票口"
+    ]
+  },
+  {
+    "name": "norikae",
+    "notation": "乗(の)り換(か)え",
+    "trans": [
+      "换乘"
+    ]
+  },
+  {
+    "name": "kippu",
+    "notation": "切符(きっぷ)",
+    "trans": [
+      "车票"
+    ]
+  },
+  {
+    "name": "kippuuriba",
+    "notation": "切符売(きっぷう)り場(ば)",
+    "trans": [
+      "售票处"
+    ]
+  },
+  {
+    "name": "shinkansen",
+    "notation": "新幹線(しんかんせん)",
+    "trans": [
+      "新干线"
+    ]
+  },
+  {
+    "name": "jiyuuseki",
+    "notation": "自由席(じゆうせき)",
+    "trans": [
+      "自由席",
+      "不对号座"
+    ]
+  },
+  {
+    "name": "shiteiseki",
+    "notation": "指定席(していせき)",
+    "trans": [
+      "对号座"
+    ]
+  },
+  {
+    "name": "tokkyuu",
+    "notation": "特急(とっきゅう)",
+    "trans": [
+      "特快列车"
+    ]
+  },
+  {
+    "name": "shuuden",
+    "notation": "終電(しゅうでん)",
+    "trans": [
+      "末班电车"
+    ]
+  },
+  {
+    "name": "rosenzu",
+    "notation": "路線図(ろせんず)",
+    "trans": [
+      "线路图"
+    ]
+  },
+  {
+    "name": "aishiikaado",
+    "notation": "ICカード",
+    "trans": [
+      "交通IC卡"
+    ]
+  },
+  {
+    "name": "unchin",
+    "notation": "運賃(うんちん)",
+    "trans": [
+      "车费",
+      "票价"
+    ]
+  },
+  {
+    "name": "shihatsu",
+    "notation": "始発(しはつ)",
+    "trans": [
+      "首班车",
+      "始发"
+    ]
+  },
+  {
+    "name": "kyuukou",
+    "notation": "急行(きゅうこう)",
+    "trans": [
+      "快速列车"
+    ]
+  },
+  {
+    "name": "kakuekiteisha",
+    "notation": "各駅停車(かくえきていしゃ)",
+    "trans": [
+      "站站停列车"
+    ]
+  },
+  {
+    "name": "kaisoku",
+    "notation": "快速(かいそく)",
+    "trans": [
+      "快速电车"
+    ]
+  },
+  {
+    "name": "hoomu",
+    "notation": "ホーム",
+    "trans": [
+      "站台"
+    ]
+  },
+  {
+    "name": "bansen",
+    "notation": "番線(ばんせん)",
+    "trans": [
+      "几号站台"
+    ]
+  },
+  {
+    "name": "jikokuhyou",
+    "notation": "時刻表(じこくひょう)",
+    "trans": [
+      "时刻表"
+    ]
+  },
+  {
+    "name": "katamichi",
+    "notation": "片道(かたみち)",
+    "trans": [
+      "单程"
+    ]
+  },
+  {
+    "name": "oufuku",
+    "notation": "往復(おうふく)",
+    "trans": [
+      "往返"
+    ]
+  },
+  {
+    "name": "joushaken",
+    "notation": "乗車券(じょうしゃけん)",
+    "trans": [
+      "乘车券"
+    ]
+  },
+  {
+    "name": "tokkyuuken",
+    "notation": "特急券(とっきゅうけん)",
+    "trans": [
+      "特快票"
+    ]
+  },
+  {
+    "name": "kenbaiki",
+    "notation": "券売機(けんばいき)",
+    "trans": [
+      "售票机"
+    ]
+  },
+  {
+    "name": "chaaji",
+    "notation": "チャージ",
+    "trans": [
+      "充值"
+    ]
+  },
+  {
+    "name": "seisanki",
+    "notation": "精算機(せいさんき)",
+    "trans": [
+      "补票机"
+    ]
+  },
+  {
+    "name": "ichinichijoushaken",
+    "notation": "一日乗車券(いちにちじょうしゃけん)",
+    "trans": [
+      "一日乘车券"
+    ]
+  },
+  {
+    "name": "norikoshi",
+    "notation": "乗(の)り越(こ)し",
+    "trans": [
+      "坐过站需补票"
+    ]
+  },
+  {
+    "name": "chikatetsu",
+    "notation": "地下鉄(ちかてつ)",
+    "trans": [
+      "地铁"
+    ]
+  },
+  {
+    "name": "deguchi",
+    "notation": "出口(でぐち)",
+    "trans": [
+      "出口"
+    ]
+  },
+  {
+    "name": "houmen",
+    "notation": "方面(ほうめん)",
+    "trans": [
+      "方向"
+    ]
+  },
+  {
+    "name": "shuuten",
+    "notation": "終点(しゅうてん)",
+    "trans": [
+      "终点站"
+    ]
+  },
+  {
+    "name": "basutei",
+    "notation": "バス停(てい)",
+    "trans": [
+      "公交车站"
+    ]
+  },
+  {
+    "name": "seiriken",
+    "notation": "整理券(せいりけん)",
+    "trans": [
+      "乘车号码券"
+    ]
+  },
+  {
+    "name": "koushabotan",
+    "notation": "降車(こうしゃ)ボタン",
+    "trans": [
+      "下车按钮"
+    ]
+  },
+  {
+    "name": "ryougaeki",
+    "notation": "両替機(りょうがえき)",
+    "trans": [
+      "零钱兑换机"
+    ]
+  },
+  {
+    "name": "yakoubasu",
+    "notation": "夜行(やこう)バス",
+    "trans": [
+      "夜行巴士"
+    ]
+  },
+  {
+    "name": "unkyuu",
+    "notation": "運休(うんきゅう)",
+    "trans": [
+      "停运"
+    ]
+  },
+  {
+    "name": "yuusenseki",
+    "notation": "優先席(ゆうせんせき)",
+    "trans": [
+      "爱心专座"
+    ]
+  },
+  {
+    "name": "iriguchi",
+    "notation": "入(い)り口(ぐち)",
+    "trans": [
+      "入口"
+    ]
+  },
+  {
+    "name": "kitaguchi",
+    "notation": "北口(きたぐち)",
+    "trans": [
+      "北出口"
+    ]
+  },
+  {
+    "name": "minamiguchi",
+    "notation": "南口(みなみぐち)",
+    "trans": [
+      "南出口"
+    ]
+  },
+  {
+    "name": "higashiguchi",
+    "notation": "東口(ひがしぐち)",
+    "trans": [
+      "东出口"
+    ]
+  },
+  {
+    "name": "nishiguchi",
+    "notation": "西口(にしぐち)",
+    "trans": [
+      "西出口"
+    ]
+  },
+  {
+    "name": "kaisatsuguchi",
+    "notation": "改札口(かいさつぐち)",
+    "trans": [
+      "检票口"
+    ]
+  },
+  {
+    "name": "koinrokkaa",
+    "notation": "コインロッカー",
+    "trans": [
+      "投币储物柜"
+    ]
+  },
+  {
+    "name": "machiaishitsu",
+    "notation": "待合室(まちあいしつ)",
+    "trans": [
+      "候车室",
+      "候诊室"
+    ]
+  },
+  {
+    "name": "otearai",
+    "notation": "お手洗(てあら)い",
+    "trans": [
+      "洗手间"
+    ]
+  },
+  {
+    "name": "baiten",
+    "notation": "売店(ばいてん)",
+    "trans": [
+      "小卖部"
+    ]
+  },
+  {
+    "name": "kaidan",
+    "notation": "階段(かいだん)",
+    "trans": [
+      "楼梯"
+    ]
+  },
+  {
+    "name": "erebeetaa",
+    "notation": "エレベーター",
+    "trans": [
+      "直梯"
+    ]
+  },
+  {
+    "name": "esukareetaa",
+    "notation": "エスカレーター",
+    "trans": [
+      "自动扶梯"
+    ]
+  },
+  {
+    "name": "takushiinoriba",
+    "notation": "タクシー乗(の)り場(ば)",
+    "trans": [
+      "出租车乘车处"
+    ]
+  },
+  {
+    "name": "rentakaa",
+    "notation": "レンタカー",
+    "trans": [
+      "租赁汽车"
+    ]
+  },
+  {
+    "name": "rentasaikuru",
+    "notation": "レンタサイクル",
+    "trans": [
+      "自行车租赁"
+    ]
+  },
+  {
+    "name": "kousaten",
+    "notation": "交差点(こうさてん)",
+    "trans": [
+      "十字路口"
+    ]
+  },
+  {
+    "name": "shingou",
+    "notation": "信号(しんごう)",
+    "trans": [
+      "红绿灯"
+    ]
+  },
+  {
+    "name": "oudanhodou",
+    "notation": "横断歩道(おうだんほどう)",
+    "trans": [
+      "人行横道"
+    ]
+  },
+  {
+    "name": "hodoukyou",
+    "notation": "歩道橋(ほどうきょう)",
+    "trans": [
+      "过街天桥"
+    ]
+  },
+  {
+    "name": "fumikiri",
+    "notation": "踏切(ふみきり)",
+    "trans": [
+      "铁路道口"
+    ]
+  },
+  {
+    "name": "tsukiatari",
+    "notation": "突(つ)き当(あ)たり",
+    "trans": [
+      "道路尽头"
+    ]
+  },
+  {
+    "name": "magarikado",
+    "notation": "曲(ま)がり角(かど)",
+    "trans": [
+      "拐角"
+    ]
+  },
+  {
+    "name": "massugu",
+    "notation": "まっすぐ",
+    "trans": [
+      "笔直",
+      "直走"
+    ]
+  },
+  {
+    "name": "usetsu",
+    "notation": "右折(うせつ)",
+    "trans": [
+      "右转"
+    ]
+  },
+  {
+    "name": "sasetsu",
+    "notation": "左折(させつ)",
+    "trans": [
+      "左转"
+    ]
+  },
+  {
+    "name": "mukaigawa",
+    "notation": "向(む)かい側(がわ)",
+    "trans": [
+      "对面"
+    ]
+  },
+  {
+    "name": "toho",
+    "notation": "徒歩(とほ)",
+    "trans": [
+      "步行"
+    ]
+  },
+  {
+    "name": "chikamichi",
+    "notation": "近道(ちかみち)",
+    "trans": [
+      "近路",
+      "捷径"
+    ]
+  },
+  {
+    "name": "maigo",
+    "notation": "迷子(まいご)",
+    "trans": [
+      "迷路的人",
+      "走失儿童"
+    ]
+  },
+  {
+    "name": "yoyaku",
+    "notation": "予約(よやく)",
+    "trans": [
+      "预订",
+      "预约"
+    ]
+  },
+  {
+    "name": "chekkuin",
+    "notation": "チェックイン",
+    "trans": [
+      "办理入住"
+    ]
+  },
+  {
+    "name": "chekkuauto",
+    "notation": "チェックアウト",
+    "trans": [
+      "退房"
+    ]
+  },
+  {
+    "name": "furonto",
+    "notation": "フロント",
+    "trans": [
+      "酒店前台"
+    ]
+  },
+  {
+    "name": "kin'enshitsu",
+    "notation": "禁煙室(きんえんしつ)",
+    "trans": [
+      "禁烟房"
+    ]
+  },
+  {
+    "name": "kitsuenshitsu",
+    "notation": "喫煙室(きつえんしつ)",
+    "trans": [
+      "吸烟房"
+    ]
+  },
+  {
+    "name": "choushokutsuki",
+    "notation": "朝食付(ちょうしょくつ)き",
+    "trans": [
+      "含早餐"
+    ]
+  },
+  {
+    "name": "sudomari",
+    "notation": "素泊(すど)まり",
+    "trans": [
+      "纯住宿（不含餐）"
+    ]
+  },
+  {
+    "name": "kagi",
+    "notation": "鍵(かぎ)",
+    "trans": [
+      "钥匙"
+    ]
+  },
+  {
+    "name": "ryoushuusho",
+    "notation": "領収書(りょうしゅうしょ)",
+    "trans": [
+      "收据",
+      "发票"
+    ]
+  },
+  {
+    "name": "nimotsuazukari",
+    "notation": "荷物預(にもつあず)かり",
+    "trans": [
+      "行李寄存"
+    ]
+  },
+  {
+    "name": "shukuhaku",
+    "notation": "宿泊(しゅくはく)",
+    "trans": [
+      "住宿"
+    ]
+  },
+  {
+    "name": "manshitsu",
+    "notation": "満室(まんしつ)",
+    "trans": [
+      "客满"
+    ]
+  },
+  {
+    "name": "kuushitsu",
+    "notation": "空室(くうしつ)",
+    "trans": [
+      "空房"
+    ]
+  },
+  {
+    "name": "shinguru",
+    "notation": "シングル",
+    "trans": [
+      "单人房"
+    ]
+  },
+  {
+    "name": "daburu",
+    "notation": "ダブル",
+    "trans": [
+      "大床房"
+    ]
+  },
+  {
+    "name": "tsuin",
+    "notation": "ツイン",
+    "trans": [
+      "双床房"
+    ]
+  },
+  {
+    "name": "washitsu",
+    "notation": "和室(わしつ)",
+    "trans": [
+      "和式房间"
+    ]
+  },
+  {
+    "name": "youshitsu",
+    "notation": "洋室(ようしつ)",
+    "trans": [
+      "西式房间"
+    ]
+  },
+  {
+    "name": "ippaku",
+    "notation": "一泊(いっぱく)",
+    "trans": [
+      "住一晚"
+    ]
+  },
+  {
+    "name": "renpaku",
+    "notation": "連泊(れんぱく)",
+    "trans": [
+      "连住"
+    ]
+  },
+  {
+    "name": "enchou",
+    "notation": "延長(えんちょう)",
+    "trans": [
+      "延长",
+      "续住"
+    ]
+  },
+  {
+    "name": "kyanseru",
+    "notation": "キャンセル",
+    "trans": [
+      "取消"
+    ]
+  },
+  {
+    "name": "kyanseruryou",
+    "notation": "キャンセル料(りょう)",
+    "trans": [
+      "取消手续费"
+    ]
+  },
+  {
+    "name": "shukuhakuryoukin",
+    "notation": "宿泊料金(しゅくはくりょうきん)",
+    "trans": [
+      "住宿费"
+    ]
+  },
+  {
+    "name": "shukuhakuzei",
+    "notation": "宿泊税(しゅくはくぜい)",
+    "trans": [
+      "住宿税"
+    ]
+  },
+  {
+    "name": "maebarai",
+    "notation": "前払(まえばら)い",
+    "trans": [
+      "预付款"
+    ]
+  },
+  {
+    "name": "genchikessai",
+    "notation": "現地決済(げんちけっさい)",
+    "trans": [
+      "到店支付"
+    ]
+  },
+  {
+    "name": "kaadokii",
+    "notation": "カードキー",
+    "trans": [
+      "房卡"
+    ]
+  },
+  {
+    "name": "heyabangou",
+    "notation": "部屋番号(へやばんごう)",
+    "trans": [
+      "房间号"
+    ]
+  },
+  {
+    "name": "ootorokku",
+    "notation": "オートロック",
+    "trans": [
+      "自动门锁"
+    ]
+  },
+  {
+    "name": "daiyokujou",
+    "notation": "大浴場(だいよくじょう)",
+    "trans": [
+      "大浴场"
+    ]
+  },
+  {
+    "name": "ameniti",
+    "notation": "アメニティ",
+    "trans": [
+      "客房备品"
+    ]
+  },
+  {
+    "name": "taoru",
+    "notation": "タオル",
+    "trans": [
+      "毛巾"
+    ]
+  },
+  {
+    "name": "seisou",
+    "notation": "清掃(せいそう)",
+    "trans": [
+      "打扫"
+    ]
+  },
+  {
+    "name": "ruumusaabisu",
+    "notation": "ルームサービス",
+    "trans": [
+      "客房服务"
+    ]
+  },
+  {
+    "name": "mooningukooru",
+    "notation": "モーニングコール",
+    "trans": [
+      "叫醒服务"
+    ]
+  },
+  {
+    "name": "sougeibasu",
+    "notation": "送迎(そうげい)バス",
+    "trans": [
+      "接送巴士"
+    ]
+  },
+  {
+    "name": "wasuremono",
+    "notation": "忘(わす)れ物(もの)",
+    "trans": [
+      "遗忘物品"
+    ]
+  },
+  {
+    "name": "onsen",
+    "notation": "温泉(おんせん)",
+    "trans": [
+      "温泉"
+    ]
+  },
+  {
+    "name": "rotenburo",
+    "notation": "露天風呂(ろてんぶろ)",
+    "trans": [
+      "露天浴池"
+    ]
+  },
+  {
+    "name": "kashikiri",
+    "notation": "貸切(かしきり)",
+    "trans": [
+      "包场",
+      "私人专用"
+    ]
+  },
+  {
+    "name": "yukata",
+    "notation": "浴衣(ゆかた)",
+    "trans": [
+      "浴衣"
+    ]
+  },
+  {
+    "name": "konsento",
+    "notation": "コンセント",
+    "trans": [
+      "电源插座"
+    ]
+  },
+  {
+    "name": "henkanpuragu",
+    "notation": "変換(へんかん)プラグ",
+    "trans": [
+      "转换插头"
+    ]
+  },
+  {
+    "name": "waifai",
+    "notation": "ワイファイ",
+    "trans": [
+      "无线网络"
+    ]
+  },
+  {
+    "name": "enpaku",
+    "notation": "延泊(えんぱく)",
+    "trans": [
+      "续住"
+    ]
+  },
+  {
+    "name": "ryokan",
+    "notation": "旅館(りょかん)",
+    "trans": [
+      "日式旅馆"
+    ]
+  },
+  {
+    "name": "kyakushitsu",
+    "notation": "客室(きゃくしつ)",
+    "trans": [
+      "客房"
+    ]
+  },
+  {
+    "name": "tatami",
+    "notation": "畳(たたみ)",
+    "trans": [
+      "榻榻米"
+    ]
+  },
+  {
+    "name": "futon",
+    "notation": "布団(ふとん)",
+    "trans": [
+      "被褥"
+    ]
+  },
+  {
+    "name": "makura",
+    "notation": "枕(まくら)",
+    "trans": [
+      "枕头"
+    ]
+  },
+  {
+    "name": "moufu",
+    "notation": "毛布(もうふ)",
+    "trans": [
+      "毛毯"
+    ]
+  },
+  {
+    "name": "oshiire",
+    "notation": "押(お)し入(い)れ",
+    "trans": [
+      "日式壁橱"
+    ]
+  },
+  {
+    "name": "zabuton",
+    "notation": "座布団(ざぶとん)",
+    "trans": [
+      "坐垫"
+    ]
+  },
+  {
+    "name": "surippa",
+    "notation": "スリッパ",
+    "trans": [
+      "拖鞋"
+    ]
+  },
+  {
+    "name": "datsuijo",
+    "notation": "脱衣所(だついじょ)",
+    "trans": [
+      "更衣处"
+    ]
+  },
+  {
+    "name": "kakenagashi",
+    "notation": "掛(か)け流(なが)し",
+    "trans": [
+      "源泉直流"
+    ]
+  },
+  {
+    "name": "ashiyu",
+    "notation": "足湯(あしゆ)",
+    "trans": [
+      "足浴温泉"
+    ]
+  },
+  {
+    "name": "ganban'yoku",
+    "notation": "岩盤浴(がんばんよく)",
+    "trans": [
+      "岩盘浴"
+    ]
+  },
+  {
+    "name": "sauna",
+    "notation": "サウナ",
+    "trans": [
+      "桑拿"
+    ]
+  },
+  {
+    "name": "senmenjo",
+    "notation": "洗面所(せんめんじょ)",
+    "trans": [
+      "盥洗室"
+    ]
+  },
+  {
+    "name": "haburashi",
+    "notation": "歯(は)ブラシ",
+    "trans": [
+      "牙刷"
+    ]
+  },
+  {
+    "name": "doraiyaa",
+    "notation": "ドライヤー",
+    "trans": [
+      "吹风机"
+    ]
+  },
+  {
+    "name": "shanpuu",
+    "notation": "シャンプー",
+    "trans": [
+      "洗发水"
+    ]
+  },
+  {
+    "name": "reizouko",
+    "notation": "冷蔵庫(れいぞうこ)",
+    "trans": [
+      "冰箱"
+    ]
+  },
+  {
+    "name": "eakon",
+    "notation": "エアコン",
+    "trans": [
+      "空调"
+    ]
+  },
+  {
+    "name": "kinko",
+    "notation": "金庫(きんこ)",
+    "trans": [
+      "保险箱"
+    ]
+  },
+  {
+    "name": "choushoku",
+    "notation": "朝食(ちょうしょく)",
+    "trans": [
+      "早餐"
+    ]
+  },
+  {
+    "name": "kaisekiryouri",
+    "notation": "懐石料理(かいせきりょうり)",
+    "trans": [
+      "怀石料理"
+    ]
+  },
+  {
+    "name": "nyuutouzei",
+    "notation": "入湯税(にゅうとうぜい)",
+    "trans": [
+      "温泉税"
+    ]
+  },
+  {
+    "name": "raamen",
+    "notation": "ラーメン",
+    "trans": [
+      "拉面"
+    ]
+  },
+  {
+    "name": "kaedama",
+    "notation": "替(か)え玉(だま)",
+    "trans": [
+      "加面",
+      "追加面条"
+    ]
+  },
+  {
+    "name": "tonkotsu",
+    "notation": "豚骨(とんこつ)",
+    "trans": [
+      "猪骨汤底"
+    ]
+  },
+  {
+    "name": "shouyu",
+    "notation": "醤油(しょうゆ)",
+    "trans": [
+      "酱油"
+    ]
+  },
+  {
+    "name": "miso",
+    "notation": "味噌(みそ)",
+    "trans": [
+      "味噌",
+      "日式豆酱"
+    ]
+  },
+  {
+    "name": "shio",
+    "notation": "塩(しお)",
+    "trans": [
+      "盐味",
+      "食盐"
+    ]
+  },
+  {
+    "name": "tsukemen",
+    "notation": "つけ麺(めん)",
+    "trans": [
+      "蘸面"
+    ]
+  },
+  {
+    "name": "chaashuu",
+    "notation": "チャーシュー",
+    "trans": [
+      "叉烧"
+    ]
+  },
+  {
+    "name": "ajitama",
+    "notation": "味玉(あじたま)",
+    "trans": [
+      "溏心卤蛋"
+    ]
+  },
+  {
+    "name": "menma",
+    "notation": "メンマ",
+    "trans": [
+      "笋干"
+    ]
+  },
+  {
+    "name": "katame",
+    "notation": "硬(かた)め",
+    "trans": [
+      "偏硬"
+    ]
+  },
+  {
+    "name": "koime",
+    "notation": "濃(こ)いめ",
+    "trans": [
+      "口味偏浓"
+    ]
+  },
+  {
+    "name": "oomori",
+    "notation": "大盛(おおも)り",
+    "trans": [
+      "大份"
+    ]
+  },
+  {
+    "name": "namimori",
+    "notation": "並盛(なみも)り",
+    "trans": [
+      "普通份"
+    ]
+  },
+  {
+    "name": "tokumori",
+    "notation": "特盛(とくも)り",
+    "trans": [
+      "特大份"
+    ]
+  },
+  {
+    "name": "sushi",
+    "notation": "寿司(すし)",
+    "trans": [
+      "寿司"
+    ]
+  },
+  {
+    "name": "sashimi",
+    "notation": "刺身(さしみ)",
+    "trans": [
+      "生鱼片"
+    ]
+  },
+  {
+    "name": "nigiri",
+    "notation": "握(にぎ)り",
+    "trans": [
+      "握寿司"
+    ]
+  },
+  {
+    "name": "makizushi",
+    "notation": "巻(ま)き寿司(ずし)",
+    "trans": [
+      "寿司卷"
+    ]
+  },
+  {
+    "name": "gunkanmaki",
+    "notation": "軍艦巻(ぐんかんま)き",
+    "trans": [
+      "军舰寿司"
+    ]
+  },
+  {
+    "name": "maguro",
+    "notation": "鮪(まぐろ)",
+    "trans": [
+      "金枪鱼"
+    ]
+  },
+  {
+    "name": "saamon",
+    "notation": "サーモン",
+    "trans": [
+      "三文鱼"
+    ]
+  },
+  {
+    "name": "wasabinuki",
+    "notation": "わさび抜(ぬ)き",
+    "trans": [
+      "不加芥末"
+    ]
+  },
+  {
+    "name": "gari",
+    "notation": "ガリ",
+    "trans": [
+      "寿司姜片"
+    ]
+  },
+  {
+    "name": "agari",
+    "notation": "あがり",
+    "trans": [
+      "寿司店的热茶"
+    ]
+  },
+  {
+    "name": "tenpura",
+    "notation": "天(てん)ぷら",
+    "trans": [
+      "天妇罗"
+    ]
+  },
+  {
+    "name": "udon",
+    "notation": "うどん",
+    "trans": [
+      "乌冬面"
+    ]
+  },
+  {
+    "name": "soba",
+    "notation": "蕎麦(そば)",
+    "trans": [
+      "荞麦面"
+    ]
+  },
+  {
+    "name": "zarusoba",
+    "notation": "ざるそば",
+    "trans": [
+      "笼屉荞麦凉面"
+    ]
+  },
+  {
+    "name": "kakeudon",
+    "notation": "かけうどん",
+    "trans": [
+      "清汤乌冬面"
+    ]
+  },
+  {
+    "name": "teishoku",
+    "notation": "定食(ていしょく)",
+    "trans": [
+      "套餐"
+    ]
+  },
+  {
+    "name": "donburi",
+    "notation": "丼(どんぶり)",
+    "trans": [
+      "盖饭",
+      "大碗"
+    ]
+  },
+  {
+    "name": "gyuudon",
+    "notation": "牛丼(ぎゅうどん)",
+    "trans": [
+      "牛肉盖饭"
+    ]
+  },
+  {
+    "name": "oyakodon",
+    "notation": "親子丼(おやこどん)",
+    "trans": [
+      "鸡肉鸡蛋盖饭"
+    ]
+  },
+  {
+    "name": "katsudon",
+    "notation": "カツ丼(どん)",
+    "trans": [
+      "炸猪排盖饭"
+    ]
+  },
+  {
+    "name": "kaisendon",
+    "notation": "海鮮丼(かいせんどん)",
+    "trans": [
+      "海鲜盖饭"
+    ]
+  },
+  {
+    "name": "misoshiru",
+    "notation": "味噌汁(みそしる)",
+    "trans": [
+      "味噌汤"
+    ]
+  },
+  {
+    "name": "okawari",
+    "notation": "お代(か)わり",
+    "trans": [
+      "续饭",
+      "再来一份"
+    ]
+  },
+  {
+    "name": "okaikei",
+    "notation": "お会計(かいけい)",
+    "trans": [
+      "结账"
+    ]
+  },
+  {
+    "name": "izakaya",
+    "notation": "居酒屋(いざかや)",
+    "trans": [
+      "居酒屋",
+      "日式小酒馆"
+    ]
+  },
+  {
+    "name": "yakiniku",
+    "notation": "焼肉(やきにく)",
+    "trans": [
+      "烤肉",
+      "日式烧肉"
+    ]
+  },
+  {
+    "name": "otooshi",
+    "notation": "お通(とお)し",
+    "trans": [
+      "餐前小菜（通常收费）"
+    ]
+  },
+  {
+    "name": "nomihoudai",
+    "notation": "飲(の)み放題(ほうだい)",
+    "trans": [
+      "饮品畅饮"
+    ]
+  },
+  {
+    "name": "tabehoudai",
+    "notation": "食(た)べ放題(ほうだい)",
+    "trans": [
+      "自助吃到饱"
+    ]
+  },
+  {
+    "name": "namabiiru",
+    "notation": "生(なま)ビール",
+    "trans": [
+      "生啤酒",
+      "扎啤"
+    ]
+  },
+  {
+    "name": "haibooru",
+    "notation": "ハイボール",
+    "trans": [
+      "威士忌苏打"
+    ]
+  },
+  {
+    "name": "nihonshu",
+    "notation": "日本酒(にほんしゅ)",
+    "trans": [
+      "日本清酒"
+    ]
+  },
+  {
+    "name": "shouchuu",
+    "notation": "焼酎(しょうちゅう)",
+    "trans": [
+      "烧酒"
+    ]
+  },
+  {
+    "name": "umeshu",
+    "notation": "梅酒(うめしゅ)",
+    "trans": [
+      "梅子酒"
+    ]
+  },
+  {
+    "name": "remonsawaa",
+    "notation": "レモンサワー",
+    "trans": [
+      "柠檬沙瓦"
+    ]
+  },
+  {
+    "name": "uuroncha",
+    "notation": "ウーロン茶(ちゃ)",
+    "trans": [
+      "乌龙茶"
+    ]
+  },
+  {
+    "name": "non'arukooru",
+    "notation": "ノンアルコール",
+    "trans": [
+      "无酒精饮料"
+    ]
+  },
+  {
+    "name": "ohiya",
+    "notation": "お冷(ひや)",
+    "trans": [
+      "冰水"
+    ]
+  },
+  {
+    "name": "atsukan",
+    "notation": "熱燗(あつかん)",
+    "trans": [
+      "烫热的清酒"
+    ]
+  },
+  {
+    "name": "mizuwari",
+    "notation": "水割(みずわ)り",
+    "trans": [
+      "兑水喝法"
+    ]
+  },
+  {
+    "name": "kanpai",
+    "notation": "乾杯(かんぱい)",
+    "trans": [
+      "干杯"
+    ]
+  },
+  {
+    "name": "yakitori",
+    "notation": "焼(や)き鳥(とり)",
+    "trans": [
+      "烤鸡肉串"
+    ]
+  },
+  {
+    "name": "edamame",
+    "notation": "枝豆(えだまめ)",
+    "trans": [
+      "盐水毛豆"
+    ]
+  },
+  {
+    "name": "karaage",
+    "notation": "唐揚(からあ)げ",
+    "trans": [
+      "日式炸鸡"
+    ]
+  },
+  {
+    "name": "tsukune",
+    "notation": "つくね",
+    "trans": [
+      "鸡肉丸串"
+    ]
+  },
+  {
+    "name": "gyuutan",
+    "notation": "牛(ぎゅう)タン",
+    "trans": [
+      "牛舌"
+    ]
+  },
+  {
+    "name": "karubi",
+    "notation": "カルビ",
+    "trans": [
+      "牛五花",
+      "牛小排"
+    ]
+  },
+  {
+    "name": "harami",
+    "notation": "ハラミ",
+    "trans": [
+      "牛横膈膜肉"
+    ]
+  },
+  {
+    "name": "horumon'yaki",
+    "notation": "ホルモン焼(や)き",
+    "trans": [
+      "日式烤内脏"
+    ]
+  },
+  {
+    "name": "moriawase",
+    "notation": "盛(も)り合(あ)わせ",
+    "trans": [
+      "拼盘"
+    ]
+  },
+  {
+    "name": "tare",
+    "notation": "タレ",
+    "trans": [
+      "酱汁",
+      "蘸酱"
+    ]
+  },
+  {
+    "name": "amikoukan",
+    "notation": "網交換(あみこうかん)",
+    "trans": [
+      "更换烤网"
+    ]
+  },
+  {
+    "name": "osusume",
+    "notation": "おすすめ",
+    "trans": [
+      "推荐菜品"
+    ]
+  },
+  {
+    "name": "chuumon",
+    "notation": "注文(ちゅうもん)",
+    "trans": [
+      "点单",
+      "点菜"
+    ]
+  },
+  {
+    "name": "tsuika",
+    "notation": "追加(ついか)",
+    "trans": [
+      "加点",
+      "追加"
+    ]
+  },
+  {
+    "name": "rasutooodaa",
+    "notation": "ラストオーダー",
+    "trans": [
+      "最后点单"
+    ]
+  },
+  {
+    "name": "koshitsu",
+    "notation": "個室(こしつ)",
+    "trans": [
+      "包间"
+    ]
+  },
+  {
+    "name": "kin'enseki",
+    "notation": "禁煙席(きんえんせき)",
+    "trans": [
+      "禁烟座位"
+    ]
+  },
+  {
+    "name": "warikan",
+    "notation": "割(わ)り勘(かん)",
+    "trans": [
+      "AA制",
+      "均摊费用"
+    ]
+  },
+  {
+    "name": "kafe",
+    "notation": "カフェ",
+    "trans": [
+      "咖啡馆"
+    ]
+  },
+  {
+    "name": "kissaten",
+    "notation": "喫茶店(きっさてん)",
+    "trans": [
+      "传统咖啡店",
+      "茶馆"
+    ]
+  },
+  {
+    "name": "maccha",
+    "notation": "抹茶(まっちゃ)",
+    "trans": [
+      "抹茶"
+    ]
+  },
+  {
+    "name": "koucha",
+    "notation": "紅茶(こうちゃ)",
+    "trans": [
+      "红茶"
+    ]
+  },
+  {
+    "name": "koohii",
+    "notation": "コーヒー",
+    "trans": [
+      "咖啡"
+    ]
+  },
+  {
+    "name": "kafeore",
+    "notation": "カフェオレ",
+    "trans": [
+      "欧蕾咖啡",
+      "牛奶咖啡"
+    ]
+  },
+  {
+    "name": "pafe",
+    "notation": "パフェ",
+    "trans": [
+      "芭菲",
+      "水果冰淇淋杯"
+    ]
+  },
+  {
+    "name": "keeki",
+    "notation": "ケーキ",
+    "trans": [
+      "蛋糕"
+    ]
+  },
+  {
+    "name": "purin",
+    "notation": "プリン",
+    "trans": [
+      "布丁"
+    ]
+  },
+  {
+    "name": "pankeeki",
+    "notation": "パンケーキ",
+    "trans": [
+      "松饼"
+    ]
+  },
+  {
+    "name": "wagashi",
+    "notation": "和菓子(わがし)",
+    "trans": [
+      "日式点心"
+    ]
+  },
+  {
+    "name": "dango",
+    "notation": "団子(だんご)",
+    "trans": [
+      "团子"
+    ]
+  },
+  {
+    "name": "kakigoori",
+    "notation": "かき氷(ごおり)",
+    "trans": [
+      "刨冰"
+    ]
+  },
+  {
+    "name": "sofutokuriimu",
+    "notation": "ソフトクリーム",
+    "trans": [
+      "软冰淇淋"
+    ]
+  },
+  {
+    "name": "aisu",
+    "notation": "アイス",
+    "trans": [
+      "冰的",
+      "冰淇淋"
+    ]
+  },
+  {
+    "name": "hotto",
+    "notation": "ホット",
+    "trans": [
+      "热饮",
+      "热的"
+    ]
+  },
+  {
+    "name": "iitoin",
+    "notation": "イートイン",
+    "trans": [
+      "堂食"
+    ]
+  },
+  {
+    "name": "teikuauto",
+    "notation": "テイクアウト",
+    "trans": [
+      "外带"
+    ]
+  },
+  {
+    "name": "mochikaeri",
+    "notation": "持(も)ち帰(かえ)り",
+    "trans": [
+      "打包带走"
+    ]
+  },
+  {
+    "name": "tennai",
+    "notation": "店内(てんない)",
+    "trans": [
+      "店内"
+    ]
+  },
+  {
+    "name": "satou",
+    "notation": "砂糖(さとう)",
+    "trans": [
+      "砂糖"
+    ]
+  },
+  {
+    "name": "gamushiroppu",
+    "notation": "ガムシロップ",
+    "trans": [
+      "糖浆"
+    ]
+  },
+  {
+    "name": "miruku",
+    "notation": "ミルク",
+    "trans": [
+      "牛奶",
+      "奶精"
+    ]
+  },
+  {
+    "name": "koorinuki",
+    "notation": "氷抜(こおりぬ)き",
+    "trans": [
+      "去冰"
+    ]
+  },
+  {
+    "name": "amasahikaeme",
+    "notation": "甘(あま)さ控(ひか)えめ",
+    "trans": [
+      "少糖",
+      "低甜度"
+    ]
+  },
+  {
+    "name": "saizu",
+    "notation": "サイズ",
+    "trans": [
+      "尺寸",
+      "杯型"
+    ]
+  },
+  {
+    "name": "kitsuenseki",
+    "notation": "喫煙席(きつえんせき)",
+    "trans": [
+      "吸烟座位"
+    ]
+  },
+  {
+    "name": "manseki",
+    "notation": "満席(まんせき)",
+    "trans": [
+      "客满"
+    ]
+  },
+  {
+    "name": "oshibori",
+    "notation": "おしぼり",
+    "trans": [
+      "湿毛巾"
+    ]
+  },
+  {
+    "name": "sutoroo",
+    "notation": "ストロー",
+    "trans": [
+      "吸管"
+    ]
+  },
+  {
+    "name": "supuun",
+    "notation": "スプーン",
+    "trans": [
+      "勺子"
+    ]
+  },
+  {
+    "name": "menyuu",
+    "notation": "メニュー",
+    "trans": [
+      "菜单"
+    ]
+  },
+  {
+    "name": "kikangentei",
+    "notation": "期間限定(きかんげんてい)",
+    "trans": [
+      "期间限定"
+    ]
+  },
+  {
+    "name": "konbini",
+    "notation": "コンビニ",
+    "trans": [
+      "便利店"
+    ]
+  },
+  {
+    "name": "suupaa",
+    "notation": "スーパー",
+    "trans": [
+      "超市"
+    ]
+  },
+  {
+    "name": "onigiri",
+    "notation": "おにぎり",
+    "trans": [
+      "饭团"
+    ]
+  },
+  {
+    "name": "bentou",
+    "notation": "弁当(べんとう)",
+    "trans": [
+      "盒饭",
+      "便当"
+    ]
+  },
+  {
+    "name": "atatameru",
+    "notation": "温(あたた)める",
+    "trans": [
+      "加热"
+    ]
+  },
+  {
+    "name": "rejibukuro",
+    "notation": "レジ袋(ぶくろ)",
+    "trans": [
+      "购物塑料袋"
+    ]
+  },
+  {
+    "name": "waribashi",
+    "notation": "割(わ)り箸(ばし)",
+    "trans": [
+      "一次性筷子"
+    ]
+  },
+  {
+    "name": "denshimanee",
+    "notation": "電子(でんし)マネー",
+    "trans": [
+      "电子货币"
+    ]
+  },
+  {
+    "name": "hangaku",
+    "notation": "半額(はんがく)",
+    "trans": [
+      "半价"
+    ]
+  },
+  {
+    "name": "shoumikigen",
+    "notation": "賞味期限(しょうみきげん)",
+    "trans": [
+      "最佳食用期限"
+    ]
+  },
+  {
+    "name": "serufureji",
+    "notation": "セルフレジ",
+    "trans": [
+      "自助收银机"
+    ]
+  },
+  {
+    "name": "shouhikigen",
+    "notation": "消費期限(しょうひきげん)",
+    "trans": [
+      "保质期限",
+      "安全食用期限"
+    ]
+  },
+  {
+    "name": "kaikei",
+    "notation": "会計(かいけい)",
+    "trans": [
+      "结账"
+    ]
+  },
+  {
+    "name": "reshiito",
+    "notation": "レシート",
+    "trans": [
+      "购物小票"
+    ]
+  },
+  {
+    "name": "otsuri",
+    "notation": "お釣(つ)り",
+    "trans": [
+      "找零"
+    ]
+  },
+  {
+    "name": "genkin",
+    "notation": "現金(げんきん)",
+    "trans": [
+      "现金"
+    ]
+  },
+  {
+    "name": "kozeni",
+    "notation": "小銭(こぜに)",
+    "trans": [
+      "零钱",
+      "硬币"
+    ]
+  },
+  {
+    "name": "zeikomi",
+    "notation": "税込(ぜいこみ)",
+    "trans": [
+      "含税"
+    ]
+  },
+  {
+    "name": "zeinuki",
+    "notation": "税抜(ぜいぬき)",
+    "trans": [
+      "不含税"
+    ]
+  },
+  {
+    "name": "waribiki",
+    "notation": "割引(わりびき)",
+    "trans": [
+      "折扣"
+    ]
+  },
+  {
+    "name": "nebiki",
+    "notation": "値引(ねび)き",
+    "trans": [
+      "降价",
+      "减价"
+    ]
+  },
+  {
+    "name": "tokubaihin",
+    "notation": "特売品(とくばいひん)",
+    "trans": [
+      "特卖商品"
+    ]
+  },
+  {
+    "name": "urikire",
+    "notation": "売(う)り切(き)れ",
+    "trans": [
+      "售罄"
+    ]
+  },
+  {
+    "name": "shinshouhin",
+    "notation": "新商品(しんしょうひん)",
+    "trans": [
+      "新品上市"
+    ]
+  },
+  {
+    "name": "pointokaado",
+    "notation": "ポイントカード",
+    "trans": [
+      "积分卡"
+    ]
+  },
+  {
+    "name": "ekobaggu",
+    "notation": "エコバッグ",
+    "trans": [
+      "环保购物袋"
+    ]
+  },
+  {
+    "name": "kaimonokago",
+    "notation": "買(か)い物(もの)かご",
+    "trans": [
+      "购物篮"
+    ]
+  },
+  {
+    "name": "souzai",
+    "notation": "惣菜(そうざい)",
+    "trans": [
+      "熟食",
+      "现成菜肴"
+    ]
+  },
+  {
+    "name": "sandoicchi",
+    "notation": "サンドイッチ",
+    "trans": [
+      "三明治"
+    ]
+  },
+  {
+    "name": "kappumen",
+    "notation": "カップ麺(めん)",
+    "trans": [
+      "杯面"
+    ]
+  },
+  {
+    "name": "nikuman",
+    "notation": "肉(にく)まん",
+    "trans": [
+      "肉包子"
+    ]
+  },
+  {
+    "name": "nomimono",
+    "notation": "飲(の)み物(もの)",
+    "trans": [
+      "饮料"
+    ]
+  },
+  {
+    "name": "pettobotoru",
+    "notation": "ペットボトル",
+    "trans": [
+      "塑料瓶"
+    ]
+  },
+  {
+    "name": "reitoushokuhin",
+    "notation": "冷凍食品(れいとうしょくひん)",
+    "trans": [
+      "冷冻食品"
+    ]
+  },
+  {
+    "name": "nichiyouhin",
+    "notation": "日用品(にちようひん)",
+    "trans": [
+      "日用品"
+    ]
+  },
+  {
+    "name": "nenreikakunin",
+    "notation": "年齢確認(ねんれいかくにん)",
+    "trans": [
+      "年龄确认"
+    ]
+  },
+  {
+    "name": "shiharaihouhou",
+    "notation": "支払(しはら)い方法(ほうほう)",
+    "trans": [
+      "支付方式"
+    ]
+  },
+  {
+    "name": "menzei",
+    "notation": "免税(めんぜい)",
+    "trans": [
+      "免税"
+    ]
+  },
+  {
+    "name": "menzeikauntaa",
+    "notation": "免税(めんぜい)カウンター",
+    "trans": [
+      "免税柜台"
+    ]
+  },
+  {
+    "name": "pasupoototeiji",
+    "notation": "パスポート提示(ていじ)",
+    "trans": [
+      "出示护照"
+    ]
+  },
+  {
+    "name": "shouhizei",
+    "notation": "消費税(しょうひぜい)",
+    "trans": [
+      "消费税"
+    ]
+  },
+  {
+    "name": "shichakushitsu",
+    "notation": "試着室(しちゃくしつ)",
+    "trans": [
+      "试衣间"
+    ]
+  },
+  {
+    "name": "shichaku",
+    "notation": "試着(しちゃく)",
+    "trans": [
+      "试穿"
+    ]
+  },
+  {
+    "name": "zaiko",
+    "notation": "在庫(ざいこ)",
+    "trans": [
+      "库存"
+    ]
+  },
+  {
+    "name": "shinagire",
+    "notation": "品切(しなぎ)れ",
+    "trans": [
+      "缺货",
+      "售罄"
+    ]
+  },
+  {
+    "name": "toriyose",
+    "notation": "取(と)り寄(よ)せ",
+    "trans": [
+      "调货",
+      "订货"
+    ]
+  },
+  {
+    "name": "irochigai",
+    "notation": "色違(いろちが)い",
+    "trans": [
+      "同款不同色"
+    ]
+  },
+  {
+    "name": "shinpin",
+    "notation": "新品(しんぴん)",
+    "trans": [
+      "全新商品"
+    ]
+  },
+  {
+    "name": "seeru",
+    "notation": "セール",
+    "trans": [
+      "大减价",
+      "促销"
+    ]
+  },
+  {
+    "name": "neage",
+    "notation": "値上(ねあ)げ",
+    "trans": [
+      "涨价"
+    ]
+  },
+  {
+    "name": "nesage",
+    "notation": "値下(ねさ)げ",
+    "trans": [
+      "降价"
+    ]
+  },
+  {
+    "name": "otokuyou",
+    "notation": "お得用(とくよう)",
+    "trans": [
+      "实惠装"
+    ]
+  },
+  {
+    "name": "kuupon",
+    "notation": "クーポン",
+    "trans": [
+      "优惠券"
+    ]
+  },
+  {
+    "name": "housou",
+    "notation": "包装(ほうそう)",
+    "trans": [
+      "包装"
+    ]
+  },
+  {
+    "name": "kurejittokaado",
+    "notation": "クレジットカード",
+    "trans": [
+      "信用卡"
+    ]
+  },
+  {
+    "name": "ikkatsubarai",
+    "notation": "一括払(いっかつばら)い",
+    "trans": [
+      "一次性付款"
+    ]
+  },
+  {
+    "name": "henpin",
+    "notation": "返品(へんぴん)",
+    "trans": [
+      "退货"
+    ]
+  },
+  {
+    "name": "koukan",
+    "notation": "交換(こうかん)",
+    "trans": [
+      "交换",
+      "换货"
+    ]
+  },
+  {
+    "name": "keshouhin",
+    "notation": "化粧品(けしょうひん)",
+    "trans": [
+      "化妆品"
+    ]
+  },
+  {
+    "name": "hiyakedome",
+    "notation": "日焼(ひや)け止(ど)め",
+    "trans": [
+      "防晒霜"
+    ]
+  },
+  {
+    "name": "keshousui",
+    "notation": "化粧水(けしょうすい)",
+    "trans": [
+      "化妆水"
+    ]
+  },
+  {
+    "name": "megusuri",
+    "notation": "目薬(めぐすり)",
+    "trans": [
+      "眼药水"
+    ]
+  },
+  {
+    "name": "kazegusuri",
+    "notation": "風邪薬(かぜぐすり)",
+    "trans": [
+      "感冒药"
+    ]
+  },
+  {
+    "name": "ichouyaku",
+    "notation": "胃腸薬(いちょうやく)",
+    "trans": [
+      "肠胃药"
+    ]
+  },
+  {
+    "name": "shippu",
+    "notation": "湿布(しっぷ)",
+    "trans": [
+      "膏药贴"
+    ]
+  },
+  {
+    "name": "jinja",
+    "notation": "神社(じんじゃ)",
+    "trans": [
+      "神社"
+    ]
+  },
+  {
+    "name": "otera",
+    "notation": "お寺(てら)",
+    "trans": [
+      "寺院",
+      "寺庙"
+    ]
+  },
+  {
+    "name": "sanpai",
+    "notation": "参拝(さんぱい)",
+    "trans": [
+      "参拜"
+    ]
+  },
+  {
+    "name": "omamori",
+    "notation": "お守(まも)り",
+    "trans": [
+      "护身符",
+      "御守"
+    ]
+  },
+  {
+    "name": "goshuin",
+    "notation": "御朱印(ごしゅいん)",
+    "trans": [
+      "寺社参拜朱印"
+    ]
+  },
+  {
+    "name": "goshuinchou",
+    "notation": "御朱印帳(ごしゅいんちょう)",
+    "trans": [
+      "朱印册"
+    ]
+  },
+  {
+    "name": "omikuji",
+    "notation": "おみくじ",
+    "trans": [
+      "神签",
+      "抽签"
+    ]
+  },
+  {
+    "name": "ema",
+    "notation": "絵馬(えま)",
+    "trans": [
+      "祈愿木牌",
+      "绘马"
+    ]
+  },
+  {
+    "name": "torii",
+    "notation": "鳥居(とりい)",
+    "trans": [
+      "鸟居"
+    ]
+  },
+  {
+    "name": "sandou",
+    "notation": "参道(さんどう)",
+    "trans": [
+      "参拜道路"
+    ]
+  },
+  {
+    "name": "temizuya",
+    "notation": "手水舎(てみずや)",
+    "trans": [
+      "参拜前净手处"
+    ]
+  },
+  {
+    "name": "saisenbako",
+    "notation": "賽銭箱(さいせんばこ)",
+    "trans": [
+      "香资箱",
+      "功德箱"
+    ]
+  },
+  {
+    "name": "gojuunotou",
+    "notation": "五重塔(ごじゅうのとう)",
+    "trans": [
+      "五重塔"
+    ]
+  },
+  {
+    "name": "daibutsu",
+    "notation": "大仏(だいぶつ)",
+    "trans": [
+      "大佛"
+    ]
+  },
+  {
+    "name": "nyuujouken",
+    "notation": "入場券(にゅうじょうけん)",
+    "trans": [
+      "入场券",
+      "门票"
+    ]
+  },
+  {
+    "name": "toujitsuken",
+    "notation": "当日券(とうじつけん)",
+    "trans": [
+      "当日票"
+    ]
+  },
+  {
+    "name": "maeuriken",
+    "notation": "前売(まえう)り券(けん)",
+    "trans": [
+      "预售票"
+    ]
+  },
+  {
+    "name": "haikanryou",
+    "notation": "拝観料(はいかんりょう)",
+    "trans": [
+      "寺社参观费"
+    ]
+  },
+  {
+    "name": "eigyoujikan",
+    "notation": "営業時間(えいぎょうじかん)",
+    "trans": [
+      "营业时间"
+    ]
+  },
+  {
+    "name": "kyuukanbi",
+    "notation": "休館日(きゅうかんび)",
+    "trans": [
+      "闭馆日"
+    ]
+  },
+  {
+    "name": "tenboudai",
+    "notation": "展望台(てんぼうだい)",
+    "trans": [
+      "观景台",
+      "瞭望台"
+    ]
+  },
+  {
+    "name": "bijutsukan",
+    "notation": "美術館(びじゅつかん)",
+    "trans": [
+      "美术馆"
+    ]
+  },
+  {
+    "name": "hakubutsukan",
+    "notation": "博物館(はくぶつかん)",
+    "trans": [
+      "博物馆"
+    ]
+  },
+  {
+    "name": "suizokukan",
+    "notation": "水族館(すいぞくかん)",
+    "trans": [
+      "水族馆"
+    ]
+  },
+  {
+    "name": "doubutsuen",
+    "notation": "動物園(どうぶつえん)",
+    "trans": [
+      "动物园"
+    ]
+  },
+  {
+    "name": "yuuenchi",
+    "notation": "遊園地(ゆうえんち)",
+    "trans": [
+      "游乐园"
+    ]
+  },
+  {
+    "name": "teien",
+    "notation": "庭園(ていえん)",
+    "trans": [
+      "庭园"
+    ]
+  },
+  {
+    "name": "oshiro",
+    "notation": "お城(しろ)",
+    "trans": [
+      "城堡",
+      "日式城郭"
+    ]
+  },
+  {
+    "name": "sekaiisan",
+    "notation": "世界遺産(せかいいさん)",
+    "trans": [
+      "世界遗产"
+    ]
+  },
+  {
+    "name": "sakura",
+    "notation": "桜(さくら)",
+    "trans": [
+      "樱花"
+    ]
+  },
+  {
+    "name": "ohanami",
+    "notation": "お花見(はなみ)",
+    "trans": [
+      "赏樱"
+    ]
+  },
+  {
+    "name": "kouyou",
+    "notation": "紅葉(こうよう)",
+    "trans": [
+      "红叶",
+      "树叶变色"
+    ]
+  },
+  {
+    "name": "hanabitaikai",
+    "notation": "花火大会(はなびたいかい)",
+    "trans": [
+      "烟花大会"
+    ]
+  },
+  {
+    "name": "omatsuri",
+    "notation": "お祭(まつ)り",
+    "trans": [
+      "祭典",
+      "庙会"
+    ]
+  },
+  {
+    "name": "yatai",
+    "notation": "屋台(やたい)",
+    "trans": [
+      "路边摊",
+      "小吃摊"
+    ]
+  },
+  {
+    "name": "raitoappu",
+    "notation": "ライトアップ",
+    "trans": [
+      "夜间亮灯"
+    ]
+  },
+  {
+    "name": "junro",
+    "notation": "順路(じゅんろ)",
+    "trans": [
+      "参观路线"
+    ]
+  },
+  {
+    "name": "satsueikinshi",
+    "notation": "撮影禁止(さつえいきんし)",
+    "trans": [
+      "禁止拍摄"
+    ]
+  },
+  {
+    "name": "kinenhin",
+    "notation": "記念品(きねんひん)",
+    "trans": [
+      "纪念品"
+    ]
+  },
+  {
+    "name": "tachiirikinshi",
+    "notation": "立入禁止(たちいりきんし)",
+    "trans": [
+      "禁止入内"
+    ]
+  },
+  {
+    "name": "teikyuubi",
+    "notation": "定休日(ていきゅうび)",
+    "trans": [
+      "固定休息日"
+    ]
+  },
+  {
+    "name": "kuuseki",
+    "notation": "空席(くうせき)",
+    "trans": [
+      "空位"
+    ]
+  },
+  {
+    "name": "junbichuu",
+    "notation": "準備中(じゅんびちゅう)",
+    "trans": [
+      "准备中（暂未营业）"
+    ]
+  },
+  {
+    "name": "koshouchuu",
+    "notation": "故障中(こしょうちゅう)",
+    "trans": [
+      "故障中"
+    ]
+  },
+  {
+    "name": "hijouguchi",
+    "notation": "非常口(ひじょうぐち)",
+    "trans": [
+      "紧急出口"
+    ]
+  },
+  {
+    "name": "osu",
+    "notation": "押(お)す",
+    "trans": [
+      "推",
+      "按"
+    ]
+  },
+  {
+    "name": "hiku",
+    "notation": "引(ひ)く",
+    "trans": [
+      "拉"
+    ]
+  },
+  {
+    "name": "eigyouchuu",
+    "notation": "営業中(えいぎょうちゅう)",
+    "trans": [
+      "营业中"
+    ]
+  },
+  {
+    "name": "honjitsukyuugyou",
+    "notation": "本日休業(ほんじつきゅうぎょう)",
+    "trans": [
+      "今日停业"
+    ]
+  },
+  {
+    "name": "rinjikyuugyou",
+    "notation": "臨時休業(りんじきゅうぎょう)",
+    "trans": [
+      "临时停业"
+    ]
+  },
+  {
+    "name": "kin'en",
+    "notation": "禁煙(きんえん)",
+    "trans": [
+      "禁止吸烟"
+    ]
+  },
+  {
+    "name": "kitsuenjo",
+    "notation": "喫煙所(きつえんじょ)",
+    "trans": [
+      "吸烟处"
+    ]
+  },
+  {
+    "name": "chuushakinshi",
+    "notation": "駐車禁止(ちゅうしゃきんし)",
+    "trans": [
+      "禁止停车"
+    ]
+  },
+  {
+    "name": "chuurinkinshi",
+    "notation": "駐輪禁止(ちゅうりんきんし)",
+    "trans": [
+      "禁停自行车"
+    ]
+  },
+  {
+    "name": "inshokukinshi",
+    "notation": "飲食禁止(いんしょくきんし)",
+    "trans": [
+      "禁止饮食"
+    ]
+  },
+  {
+    "name": "dosokugenkin",
+    "notation": "土足厳禁(どそくげんきん)",
+    "trans": [
+      "严禁穿鞋入内"
+    ]
+  },
+  {
+    "name": "kakigenkin",
+    "notation": "火気厳禁(かきげんきん)",
+    "trans": [
+      "严禁烟火"
+    ]
+  },
+  {
+    "name": "kankeishaigai",
+    "notation": "関係者以外(かんけいしゃいがい)",
+    "trans": [
+      "非工作人员"
+    ]
+  },
+  {
+    "name": "chuui",
+    "notation": "注意(ちゅうい)",
+    "trans": [
+      "注意",
+      "当心"
+    ]
+  },
+  {
+    "name": "ashimotochuui",
+    "notation": "足元注意(あしもとちゅうい)",
+    "trans": [
+      "注意脚下"
+    ]
+  },
+  {
+    "name": "zujouchuui",
+    "notation": "頭上注意(ずじょうちゅうい)",
+    "trans": [
+      "当心碰头"
+    ]
+  },
+  {
+    "name": "koujichuu",
+    "notation": "工事中(こうじちゅう)",
+    "trans": [
+      "施工中"
+    ]
+  },
+  {
+    "name": "seisouchuu",
+    "notation": "清掃中(せいそうちゅう)",
+    "trans": [
+      "清扫中"
+    ]
+  },
+  {
+    "name": "shiyouchuu",
+    "notation": "使用中(しようちゅう)",
+    "trans": [
+      "使用中"
+    ]
+  },
+  {
+    "name": "chouseichuu",
+    "notation": "調整中(ちょうせいちゅう)",
+    "trans": [
+      "调试中（暂停使用）"
+    ]
+  },
+  {
+    "name": "uketsuke",
+    "notation": "受付(うけつけ)",
+    "trans": [
+      "接待处",
+      "受理"
+    ]
+  },
+  {
+    "name": "yoyakuseki",
+    "notation": "予約席(よやくせき)",
+    "trans": [
+      "预订席"
+    ]
+  },
+  {
+    "name": "saikoubi",
+    "notation": "最後尾(さいこうび)",
+    "trans": [
+      "队尾"
+    ]
+  },
+  {
+    "name": "kouban",
+    "notation": "交番(こうばん)",
+    "trans": [
+      "派出所",
+      "岗亭"
+    ]
+  },
+  {
+    "name": "keisatsusho",
+    "notation": "警察署(けいさつしょ)",
+    "trans": [
+      "警察局"
+    ]
+  },
+  {
+    "name": "otoshimono",
+    "notation": "落(お)とし物(もの)",
+    "trans": [
+      "失物",
+      "遗落物品"
+    ]
+  },
+  {
+    "name": "tounan",
+    "notation": "盗難(とうなん)",
+    "trans": [
+      "失窃",
+      "被盗"
+    ]
+  },
+  {
+    "name": "higaitodoke",
+    "notation": "被害届(ひがいとどけ)",
+    "trans": [
+      "受害报案单"
+    ]
+  },
+  {
+    "name": "ishitsubutsu",
+    "notation": "遺失物(いしつぶつ)",
+    "trans": [
+      "遗失物"
+    ]
+  },
+  {
+    "name": "toiawase",
+    "notation": "問(と)い合(あ)わせ",
+    "trans": [
+      "咨询",
+      "查询"
+    ]
+  },
+  {
+    "name": "saihakkou",
+    "notation": "再発行(さいはっこう)",
+    "trans": [
+      "补发",
+      "重新签发"
+    ]
+  },
+  {
+    "name": "taishikan",
+    "notation": "大使館(たいしかん)",
+    "trans": [
+      "大使馆"
+    ]
+  },
+  {
+    "name": "ryoujikan",
+    "notation": "領事館(りょうじかん)",
+    "trans": [
+      "领事馆"
+    ]
+  },
+  {
+    "name": "saifu",
+    "notation": "財布(さいふ)",
+    "trans": [
+      "钱包"
+    ]
+  },
+  {
+    "name": "kichouhin",
+    "notation": "貴重品(きちょうひん)",
+    "trans": [
+      "贵重物品"
+    ]
+  },
+  {
+    "name": "tasukete",
+    "notation": "助(たす)けて",
+    "trans": [
+      "救命",
+      "帮帮我"
+    ]
+  },
+  {
+    "name": "dorobou",
+    "notation": "泥棒(どろぼう)",
+    "trans": [
+      "小偷"
+    ]
+  },
+  {
+    "name": "kyuukyuusha",
+    "notation": "救急車(きゅうきゅうしゃ)",
+    "trans": [
+      "救护车"
+    ]
+  },
+  {
+    "name": "byouin",
+    "notation": "病院(びょういん)",
+    "trans": [
+      "医院"
+    ]
+  },
+  {
+    "name": "yakkyoku",
+    "notation": "薬局(やっきょく)",
+    "trans": [
+      "药房",
+      "药店"
+    ]
+  },
+  {
+    "name": "shohousen",
+    "notation": "処方箋(しょほうせん)",
+    "trans": [
+      "处方笺"
+    ]
+  },
+  {
+    "name": "igusuri",
+    "notation": "胃薬(いぐすり)",
+    "trans": [
+      "胃药"
+    ]
+  },
+  {
+    "name": "itamidome",
+    "notation": "痛(いた)み止(ど)め",
+    "trans": [
+      "止痛药"
+    ]
+  },
+  {
+    "name": "genetsuzai",
+    "notation": "解熱剤(げねつざい)",
+    "trans": [
+      "退烧药"
+    ]
+  },
+  {
+    "name": "bansoukou",
+    "notation": "絆創膏(ばんそうこう)",
+    "trans": [
+      "创可贴"
+    ]
+  },
+  {
+    "name": "arerugii",
+    "notation": "アレルギー",
+    "trans": [
+      "过敏"
+    ]
+  },
+  {
+    "name": "hatsunetsu",
+    "notation": "発熱(はつねつ)",
+    "trans": [
+      "发烧"
+    ]
+  },
+  {
+    "name": "zutsuu",
+    "notation": "頭痛(ずつう)",
+    "trans": [
+      "头痛"
+    ]
+  },
+  {
+    "name": "fukutsuu",
+    "notation": "腹痛(ふくつう)",
+    "trans": [
+      "腹痛"
+    ]
+  },
+  {
+    "name": "hakike",
+    "notation": "吐(は)き気(け)",
+    "trans": [
+      "恶心",
+      "想吐"
+    ]
+  },
+  {
+    "name": "geri",
+    "notation": "下痢(げり)",
+    "trans": [
+      "腹泻"
+    ]
+  },
+  {
+    "name": "memai",
+    "notation": "めまい",
+    "trans": [
+      "头晕",
+      "眩晕"
+    ]
+  },
+  {
+    "name": "kega",
+    "notation": "怪我(けが)",
+    "trans": [
+      "受伤"
+    ]
+  },
+  {
+    "name": "yakedo",
+    "notation": "火傷(やけど)",
+    "trans": [
+      "烧伤",
+      "烫伤"
+    ]
+  },
+  {
+    "name": "kossetsu",
+    "notation": "骨折(こっせつ)",
+    "trans": [
+      "骨折"
+    ]
+  },
+  {
+    "name": "shinryoujo",
+    "notation": "診療所(しんりょうじょ)",
+    "trans": [
+      "诊所"
+    ]
+  },
+  {
+    "name": "hokenshou",
+    "notation": "保険証(ほけんしょう)",
+    "trans": [
+      "保险证"
+    ]
+  },
+  {
+    "name": "shindansho",
+    "notation": "診断書(しんだんしょ)",
+    "trans": [
+      "诊断书"
+    ]
+  }
+]
