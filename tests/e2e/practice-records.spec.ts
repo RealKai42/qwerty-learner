@@ -1,5 +1,5 @@
 import { readTable } from './backup-helpers'
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, test, typeMistake } from './setup'
 import { read, utils } from 'xlsx'
 
 /** Opens the practice with only these words. CET-6 is used, because the first chapter of CET-4 is built in. */
@@ -53,8 +53,7 @@ test('the export counts each mistake once', async ({ page }) => {
   await expect.poll(() => readWord(page)).toBe('cancel')
   await page.keyboard.press('Enter')
   for (let i = 0; i < 3; i++) {
-    await page.keyboard.press('z')
-    await page.waitForTimeout(500)
+    await typeMistake(page, 'z')
   }
   await typeWord(page, 'cancel')
   const download = page.waitForEvent('download')

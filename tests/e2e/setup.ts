@@ -116,6 +116,27 @@ export async function readWord(page: Page): Promise<string> {
   })
 }
 
+/** Types a wrong letter, and waits until it is gone. Until then, the word takes no keys, however long a busy computer needs. */
+export async function typeMistake(page: Page, letter: string) {
+  // The letter is there for only 300 milliseconds, so the page itself has to look out for it.
+  const mistake = await page.evaluateHandle(() => {
+    const state = { isCleared: false }
+    let wasShown = false
+    const observer = new MutationObserver(() => {
+      const isShown = document.querySelector('[class*="_wrong_"]') !== null
+      if (wasShown && !isShown) {
+        state.isCleared = true
+        observer.disconnect()
+      }
+      wasShown ||= isShown
+    })
+    observer.observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] })
+    return state
+  })
+  await page.keyboard.press(letter)
+  await expect.poll(() => mistake.evaluate(({ isCleared }) => isCleared)).toBe(true)
+}
+
 /**
  * Closes the dialog that has just opened, like a person who has seen it. It takes Esc a moment after the focus is inside, and a
  * test can be faster than that.

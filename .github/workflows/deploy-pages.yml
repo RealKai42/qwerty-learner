@@ -3,6 +3,10 @@ on:
   push:
     branches:
       - master
+# Two at the same time push to the same branch, and the one that comes second is refused.
+# While one runs, only the newest of the others waits.
+concurrency:
+  group: deploy-gh-pages
 env:
   REACT_APP_DEPLOY_ENV: pages
 jobs:
@@ -10,6 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Not the commit that started this run. The runs can come in another order, and the last one must leave the newest site.
+          ref: master
+      - name: Find the commit
+        id: commit
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -24,3 +34,4 @@ jobs:
         with:
           deploy_key: ${{ secrets.ACTIONS_DEPLOY_KEY }}
           publish_dir: ./build
+          full_commit_message: 'deploy: ${{ steps.commit.outputs.sha }}'
