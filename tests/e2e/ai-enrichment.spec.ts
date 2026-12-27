@@ -46,14 +46,14 @@ test('lazily loads notes on hover with AI attribution, hides them in dictation, 
   await expect(dialog).toContainText('搭配与助记由 AI 生成，可能有错')
 })
 
-test('phrase dictionaries without example sentences still display lazy AI notes', async ({ page }) => {
+test('dictionaries without example sentences still display lazy AI notes', async ({ page }) => {
   const noteRequests: string[] = []
   page.on('request', (request) => {
     if (request.url().includes('/notes/')) noteRequests.push(request.url())
   })
 
   await page.addInitScript(() => {
-    localStorage.setItem('currentDict', JSON.stringify('phrasal-verbs-core'))
+    localStorage.setItem('currentDict', JSON.stringify('suffix word'))
     localStorage.setItem('currentChapter', '0')
   })
   await page.goto('/')
@@ -65,9 +65,92 @@ test('phrase dictionaries without example sentences still display lazy AI notes'
   expect(noteRequests).toEqual([])
 
   await notesBadge.hover()
-  await expect(page.getByText('carry out research')).toBeVisible()
+  await expect(page.getByText('an excitable puppy')).toBeVisible()
   await expect(page.getByText('搭配与助记由 AI 生成，可能有错')).toBeVisible()
   expect(noteRequests.length).toBe(1)
+})
+
+test('phrase dictionaries highlight and mask inflected and split phrases in dictation without entering Sentence mode', async ({ page }) => {
+  await page.addInitScript(() => {
+    const words = [
+      {
+        name: 'put off',
+        trans: ['推迟', '拖延'],
+        usphone: '',
+        ukphone: '',
+        language: 'en',
+        languageCategory: 'en',
+        dict: 'phrasal-verbs-core',
+      },
+      {
+        name: 'keep someone posted',
+        trans: ['让某人随时了解最新情况'],
+        usphone: '',
+        ukphone: '',
+        language: 'en',
+        languageCategory: 'en',
+        dict: 'golden-collocations',
+      },
+      {
+        name: 'work out',
+        trans: ['制定出', '计算出', '进展顺利'],
+        usphone: '',
+        ukphone: '',
+        language: 'en',
+        languageCategory: 'en',
+        dict: 'phrasal-verbs-core',
+      },
+      {
+        name: 'work out',
+        trans: ['锻炼', '健身'],
+        usphone: '',
+        ukphone: '',
+        language: 'en',
+        languageCategory: 'en',
+        dict: 'golden-collocations',
+      },
+    ]
+    localStorage.setItem('wordBookPractice', JSON.stringify({ words }))
+    localStorage.setItem('currentDict', JSON.stringify('word-book'))
+  })
+  await page.goto('/')
+  const exampleBox = page.getByTestId('example')
+
+  // 1. Inflected contiguous phrase ("put off" -> "putting off")
+  await expect(exampleBox.locator('strong')).toHaveText('putting off')
+  await expect(exampleBox.getByText('AI 生成', { exact: true })).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+
+  // Dictation must mask the inflected phrase completely
+  await page.keyboard.press('Control+v')
+  await expect(exampleBox).not.toContainText(/putting/i)
+  await expect(exampleBox).not.toContainText(/\boff\b/i)
+  await expect(exampleBox).toContainText('dentist visit')
+  await page.keyboard.press('Control+v')
+
+  // 2. Split phrase ("keep someone posted" -> ["keep", "posted"])
+  await page.keyboard.press('Control+Shift+ArrowRight')
+  await expect(exampleBox.locator('strong')).toHaveText(['keep', 'posted'])
+  await page.keyboard.press('Control+v')
+  await expect(exampleBox).not.toContainText(/\bkeep\b/i)
+  await expect(exampleBox).not.toContainText(/\bposted\b/i)
+  await expect(exampleBox).toContainText('recovery')
+  await page.keyboard.press('Control+v')
+
+  // 3. Meaning-aware phrase override ("work out": plan vs exercise)
+  await page.keyboard.press('Control+Shift+ArrowRight')
+  await expect(exampleBox).toContainText('work out a plan')
+  await page.keyboard.press('Control+Shift+ArrowRight')
+  await expect(exampleBox).toContainText('works out at the gym')
+})
+
+test('phrase-only dictionaries stay excluded from Sentence mode', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', JSON.stringify('phrasal-verbs-core'))
+  })
+  await page.goto('/sentences')
+  await expect(page.getByText('这本词典还没有例句')).toBeVisible()
 })
 
 test('Japanese homophones show distinct examples keyed by romaji + notation', async ({ page }) => {
@@ -171,5 +254,20 @@ test.describe('mobile phone experience', () => {
     // Turn dictation back off: Japanese example returns
     await page.getByRole('button', { name: '默写', exact: true }).click()
     await expect(exampleBox).toBeVisible()
+  })
+
+  test('displays phrase examples on phone and masks inflected phrases in dictation', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true, currentDict: 'phrasal-verbs-core', currentChapter: 0 })
+    await page.goto('/')
+
+    const exampleBox = page.getByTestId('example')
+    await expect(exampleBox).toBeVisible()
+    await expect(exampleBox.locator('strong')).toHaveText(/carry out/i)
+    await expectToFitPhone(page)
+
+    await page.getByRole('button', { name: '默写', exact: true }).click()
+    await expect(exampleBox).toBeVisible()
+    await expect(exampleBox).not.toContainText(/carry out/i)
   })
 })

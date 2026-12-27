@@ -1,161 +1,258 @@
-<div align=center>
-  <img src="https://github.com/RealKai42/qwerty-learner/blob/master/src/assets/logo.svg"/>
+<div align="center">
+  <img src="../src/assets/logo.svg" width="84" alt="Qwerty Learner Logo" />
 </div>
 
 <h1 align="center">
-  QWERTY Learner
+  Qwerty Learner
 </h1>
+
+<p align="center">
+  <a href="../README.md">简体中文</a> ·
+  <strong>English</strong> ·
+  <a href="./README_JP.md">日本語</a>
+</p>
+
 <p align="center">
   Words learning and English muscle memory training software designed for keyboard workers
 </p>
 
 <p align="center">
-  <a href="https://github.com/RealKai42/qwerty-learner/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/RealKai42/qwerty-learner" alt="License">
-  </a>
-  <a>
-    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"/>
-  </a>
-  <a>
-    <img src="https://img.shields.io/badge/Powered%20by-React-blue"/>
-  </a>
+  Free, open-source, no sign-up required — works right in your browser on desktop and mobile
+</p>
+
+<p align="center">
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/RealKai42/qwerty-learner" alt="License" /></a>
+  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome" /></a>
+  <img src="https://img.shields.io/badge/Powered%20by-React%20%2B%20Vite-blue" alt="Powered by React + Vite" />
+  <a href="https://github.com/RealKai42/qwerty-learner/stargazers"><img src="https://img.shields.io/github/stars/RealKai42/qwerty-learner" alt="GitHub Stars" /></a>
+  <a href="https://github.com/RealKai42/qwerty-learner/network/members"><img src="https://img.shields.io/github/forks/RealKai42/qwerty-learner" alt="GitHub Forks" /></a>
 </p>
 
 <div align="center">
-  <img src="Screenshot.png"/>
+  <a href="https://trendshift.io/repositories/3239" target="_blank" rel="noreferrer">
+    <img src="https://trendshift.io/api/badge/repositories/3239" alt="RealKai42/qwerty-learner | Trendshift" width="250" height="55" />
+  </a>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Screenshot-dark.png" />
+    <img src="./Screenshot.png" alt="Qwerty Learner Desktop Practice" width="100%" />
+  </picture>
 </div>
 
 ## 📸 Online Access
 
-We have deployed QWERTY Learner on many platforms. You can try QWERTY Learner in following ways.
+We have deployed Qwerty Learner across multiple platforms so you can start practicing right away:
 
-- Vercel: <https://qwerty.kaiyi.cool/>, or <https://qwerty-learner.vercel.app/>.
-- GitHub Pages: <https://realkai42.github.io/qwerty-learner/>.
+- **Primary Site**: <https://qwerty.kaiyi.cool/> (responsive for desktop and mobile)
+- **GitHub Pages**: <https://realkai42.github.io/qwerty-learner/>
+- **Mirror Repositories**: [GitCode](https://gitcode.com/RealKai42/qwerty-learner/overview) · [Gitee](https://gitee.com/KaiyiWing/qwerty-learner)
 
-QWERTY Learner also has a Visual Studio Code plugin. With a single click and you will be able to practice anytime.
+Qwerty Learner also has a Visual Studio Code extension (50,000+ installs). With a single click you can practice anytime inside your editor:
 
-- Plugin: [VSCode Plugin Market](https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner)
-- Project: [GitHub](https://github.com/RealKai42/qwerty-learner-vscode)
+- **Plugin**: [VSCode Plugin Market](https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner)
+- **Project**: [GitHub](https://github.com/RealKai42/qwerty-learner-vscode)
+
+## 🚀 Quick Deploy
+
+### Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FRealKai42%2Fqwerty-learner)
+
+1. Update `Vercel Build & Development Settings` -> `Output Directory` to `build`
+2. Click Deploy
+
+### Docker
+
+```sh
+git clone https://github.com/RealKai42/qwerty-learner.git
+cd qwerty-learner
+docker compose up -d
+```
+
+Open `http://localhost:8990/` (Nginx listens on port `5173` inside the container; adjust the mapping in [docker-compose.yaml](../docker-compose.yaml)).
 
 ## ✨ Design Goals
 
-QWERTY Learner is designed for people who type English in their daily work and English is not their mother tongue. It is common for them to type faster in their native language than in English. This is mainly because they have built a strong [muscle memory][mm] in their years of experience of typing in native languages. Their muscle memory of English words and phrases is relatively weak. Therefore, people tend to “forget the words” when typing in English.
+Qwerty Learner is designed for people who type English in their daily work and English is not their mother tongue. It is common for them to type faster in their native language than in English. This is mainly because they have built strong [muscle memory][mm] through years of typing in their native language, while their muscle memory for English words and phrases is relatively weak — causing them to "forget how to spell" mid-typing.
 
-In order to consolidate English typing skills, you have to keep memorizing words. QWERTY Learner combines vocabulary memorization with typing practice, so you can consolidate muscle memory while reciting words.
+In order to consolidate English skills, you have to keep memorizing words. Qwerty Learner combines vocabulary memorization with typing practice, so you can consolidate muscle memory while reciting words.
 
-To avoid forming incorrect muscle memory, the software requires people to re-enter the entire word if they made any mistakes. This ensures that people form a correct muscle memory.
+To avoid forming incorrect muscle memory, the software requires re-entering the entire word on a typo by default (which can also be adjusted in Settings).
 
-QWERTY Learner is very useful for people who are going to take computer-based English tests , for example, TOEFL, GRE, and so on.
+Qwerty Learner is very useful for people preparing for computer-based English tests such as TOEFL, IELTS, and GRE. Today it connects **words → sentences → full articles** with spaced-repetition reviews to form a complete practice loop.
 
-QWERTY Learner is also helpful for developers. It has built-in dictionaries of words and phrases which are common in code and documentations. We believe these dictionaries will improve developers’ typing speed. Besides, It also has built-in API dictionaries of many languages, which helps developers quickly familiarize with common APIs. More and more APIs are coming soon.
+**For Coders**:
+
+Qwerty Learner is also helpful for developers. It has built-in dictionaries of words and phrases common in code and documentation to improve typing speed, as well as built-in API dictionaries across multiple programming languages to help developers quickly familiarize themselves with common APIs.
 
 <div align="center">
-  <img src="https://github.com/RealKai42/qwerty-learner/blob/master/docs/coder.png"/>
+  <img src="./coder.png" alt="For Coder API Practice" width="100%" />
 </div>
 
 [mm]: https://en.wikipedia.org/wiki/Muscle_memory
 
 ## 🛠 Features
 
-### Built-in Dictionaries
+### 600+ Built-in Dictionaries & Custom Import
 
-QWERTY Learner has many built-in dictionaries (word banks) for different purposes (examination, learning, and grading). Besides, it also provides dictionaries for developers learning APIs and common words and phrases used by programming languages and libraries.
+Qwerty Learner includes **600+ built-in dictionaries (650,000+ entries)** organized on purpose-based shelves with smart search and sequential textbook progression — covering K-12 textbooks, college & graduate exams, international exams, everyday & domain English, coding & APIs, and multiple other languages. You can also import your own word lists locally by pasting text or dragging in `.xlsx`, `.xls`, `.csv`, `.tsv`, `.txt`, or `.md` files. Community dictionary contributions are always welcome.
 
-Our goal is to be the best solution for word memorization and typing practice. Therefore, contribution of more dictionaries is welcome.
+<div align="center">
+  <img src="./gallery.png" alt="Qwerty Learner Dictionary Gallery" width="100%" />
+</div>
 
-### IPA and Pronunciation
+### IPA, Pronunciation & Example Sentences
 
-While typing, QWERTY Learner shows the [IPA][ipa] of current word and reads the word. This helps people memorize pronunciation and spelling together.
+While typing, Qwerty Learner shows the [IPA][ipa] of the current word and reads it aloud (US/UK and multi-language voices with adjustable speed). Over 90% of English entries and core Japanese dictionaries also include bilingual example sentences, parts of speech, and on-demand collocations & memory tips.
 
 [ipa]: https://en.wikipedia.org/wiki/International_Phonetic_Alphabet
 
-### Dictation Mode
+### Dictation Mode & Spaced-Repetition Loop
 
-After people finish a chapter, QWERTY Learner will ask if people are willing to dictate the chapter. This is intended to consolidate words learned in the chapter.
+After finishing a chapter, Qwerty Learner invites you to dictate the chapter to consolidate what you learned. You can also toggle dictation anytime across **4 modes** (hide all, hide vowels, hide consonants, random hide) and re-practice only missed words at the end of a chapter.
 
-<div align=center>
-  <img src="https://github.com/RealKai42/qwerty-learner/blob/master/docs/phonetic.jpeg"/>
+Built-in retention tools include:
+
+- **Daily Spaced Repetition**: Automatically schedules due words at expanding intervals (1, 2, 4, 7+ days).
+- **Error Book**: Records mistakes and counts, supports Excel export and direct re-practice.
+- **Word Book**: Bookmark words for dedicated review and export.
+- **Known Words**: Mark familiar words to skip across all dictionaries, with independent progress per dictionary.
+
+### Sentences & Full Articles
+
+- **Sentence Practice**: Pulls example sentences from your active dictionary in 10-sentence sets across three stages — copy, cloze (fill-in-the-blank), and next-day recall from translation — with whole-sentence or word-by-word speech.
+- **Article Practice**: Includes **300+ curated public-domain and open-licensed articles** (fables, classic excerpts, speeches, poetry, technical guides, etc.) with search, recommendations based on words you have practiced, and a **paste-your-own-article** editor.
+
+<div align="center">
+  <img src="./articles.png" alt="Qwerty Learner Article Practice" width="100%" />
 </div>
 
-### Speed and Accuracy
+### Speed, Accuracy & Analytics
 
-QWERTY Learner counts how many strokes people have typed and shows the speed and accuracy in real time. By doing so, people can acknowledge how much they have improved.
+Qwerty Learner counts strokes and displays real-time speed and accuracy so you can feel your improvement immediately.
 
-<div align=center>
-  <img src="https://github.com/RealKai42/qwerty-learner/blob/master/docs/dictation.png"/>
+The redesigned Statistics page visualizes every word's retention state, sentence and article totals, a daily practice heatmap, speed trends, and error-prone key & finger analysis — plus shareable result/stats cards and a year-in-review around New Year.
+
+<div align="center">
+  <img src="./analysis.png" alt="Qwerty Learner Statistics" width="100%" />
 </div>
+
+### Mobile Version, Local Auto-Backup & Customization
+
+- **Full Mobile Experience**: Built-in touch-friendly keyboard for practicing words, sentences, and articles on phones (and external keyboards on tablets).
+- **Local-First & Auto-Backup**: Zero accounts — records live in your browser's IndexedDB, with **automatic backup to a local folder** and merge/undo import across devices.
+- **Personalization**: English & Chinese UI, Dark Mode, 14 mechanical keyboard sound profiles, word loop, shuffle, finger-position guide, custom hotkeys, and adjustable font sizes.
+
+<div align="center">
+  <img src="./mobile.png" alt="Qwerty Learner Mobile Showcase" width="100%" />
+</div>
+
+## 🤝 How to Contribute
+
+- **Code**: [Call for Contributor](https://github.com/RealKai42/qwerty-learner/issues/390) · [Contribution Guidelines](./CONTRIBUTING.md)
+- **Dictionaries**: [How to Contribute a Dictionary](./toBuildDict.md) (run `yarn check:dicts` after adding)
+- **Articles & Examples**: [docs/articles.md](./articles.md) · [examples/README.md](../examples/README.md)
+
+## 💻 Running Locally
+
+Built with React 18, TypeScript, Vite, and Tailwind CSS. Requires **Node.js 20+**, **Git**, and **Yarn**.
+
+```sh
+git clone https://github.com/RealKai42/qwerty-learner.git
+cd qwerty-learner
+yarn install
+yarn dev
+```
+
+Open `http://localhost:5173/` in your browser.
+
+Useful checks and test commands:
+
+```sh
+yarn check:dicts   # Validate dictionaries, shelves, articles, and examples
+yarn type-check    # TypeScript type checking
+yarn lint:src      # ESLint check
+yarn test:unit     # Run unit tests
+yarn build         # Production build (outputs to build/)
+```
+
+Environment check & one-click install scripts:
+
+- Environment check: [scripts/pre-check.ps1](../scripts/pre-check.ps1) (Windows) / [scripts/pre-check.sh](../scripts/pre-check.sh) (macOS)
+- Install & start: [scripts/install.ps1](../scripts/install.ps1) (Windows 10 1709+ with `winget`) / [scripts/install.sh](../scripts/install.sh) (macOS with `homebrew`)
 
 ## 🏆 Honors
 
-- GitHub global trending projects
-- V2EX daily trending posts
-- Gitee trending projects
+- #1 Most-Starred Open-Source Typing Practice Project on GitHub (24,000+ Stars)
+- #1 on GitHub Global Trending
+- V2EX Daily Trending
+- Gitee Featured Project
 - [Recommended by sspai](https://sspai.com/post/67535)
+- GitCode Open-Source Star Program Graduate ([G-Star](https://gitcode.com/g-star))
+- Gitee Most Valuable Open-Source Project ([GVP](https://gitee.com/gvp))
+- Featured in Ruan Yifeng's _Technology Enthusiast Weekly_
+- Featured in _HelloGitHub_ Monthly
+- 50,000+ VS Code Marketplace Installs
 
-## 📕 Dictionaries
+## 📕 Dictionaries & API Thesaurus
 
-### 🔠 English Dictionaries
+Browse all **600+ dictionaries (650,000+ entries)** directly on the site's Dictionary Gallery:
 
-- [CET][cet]-4
-- [CET][cet]-6
-- [GMAT](https://en.wikipedia.org/wiki/Graduate_Management_Admission_Test)
-- [GRE](https://en.wikipedia.org/wiki/Graduate_Record_Examinations)
-- [IELTS](https://en.wikipedia.org/wiki/International_English_Language_Testing_System)
-- [SAT](https://en.wikipedia.org/wiki/SAT)
-- [TOEFL](https://en.wikipedia.org/wiki/Test_of_English_as_a_Foreign_Language)
-- [TEM][cet]-4
-- [TEM][cet]-8
-- Common words and phrases for developers
-- [Chinese National College Entrance Examination](https://en.wikipedia.org/wiki/Gaokao)
+| Category                 | Coverage                                                                                                                         |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| **K-12 Textbooks**       | Major Chinese primary, middle, and high school textbook series (new & classic), Zhongkao / Gaokao core vocabularies              |
+| **College & Grad Exams** | CET-4 / CET-6, Kaoyan, TEM-4 / TEM-8, PETS, college English textbooks                                                            |
+| **International Exams**  | IELTS, TOEFL, GRE, GMAT, SAT / ACT, PTE, KET / PET / FCE, CEFR C1/C2, BEC / TOEIC, Duolingo                                      |
+| **Everyday & Domain**    | High-frequency word lists (COCA, Oxford 3000/5000, NGSL), New Concept English, RAZ / EF leveled readers, roots, medical/aviation |
+| **Coding & APIs**        | Developer vocabulary, Linux commands, OI / XCPC, JavaScript, Python, Java, Rust, C#, Go, SQL APIs & keywords, AI terms           |
+| **Other Languages**      | Japanese (Kana, JLPT N1–N5, Hepburn & Kunrei romaji), German, Kazakh ([Hapin](https://ha-pin.js.org)), Indonesian                |
 
-There are also many other unlisted vocabularies. If you need more vocabularies, please come up with new issues according to our contribution guide.
+Special thanks to early community dictionary & API contributors:
 
-[cet]: https://en.wikipedia.org/wiki/College_English_Test
+- Wang Lu IELTS Listening Corpus [@Saigyouji_WKKun](https://github.com/ggehuliang)
+- Japanese Common Words & JLPT N1–N5 [@xiaojia](https://github.com/wetery)
+- Kazakh Basic 3000 (Hapin) from [@Elgar](https://github.com/Elgar17), powered by [@Herbert He](https://github.com/HerbertHe) with [Hapin](https://ha-pin.js.org)
+- JavaScript API [@sdu-gyf](https://github.com/sdu-gyf)
+- Node.js API [@chrysalis1215](https://github.com/chrysalis1215)
+- Java API [@darkSheep](https://github.com/darkSheep404)
+- Linux Command [@Riddler](https://github.com/vhxubo)
+- C#: List API [@nidbCN](https://github.com/nidbCN)
 
-### 📗 API Thesaurus
+## 🎙 Suggestions & 🏄‍♂️ Contribution Guidelines
 
-- JavaScript API. Thanks to [@sdu-gyf](https://github.com/sdu-gyf).
-- Node.js API. Thanks to [@chrysalis1215](https://github.com/chrysalis1215).
-- Java API. Thanks to [@darkSheep](https://github.com/SFAfreshman).
-- Linux Command. Thanks to [@Riddler](https://github.com/vhxubo).
-- C# List API. Thanks to [@nidbCN](https://github.com/nidbCN).
+We continue adding new features and polishing the experience. If you have any ideas, dictionary requests, or suggestions, please feel free to open an issue in [Issues](https://github.com/RealKai42/qwerty-learner/issues).
 
-If you want to contribute your own API thesaurus, please have a look at [issue #40](https://github.com/RealKai42/qwerty-learner/issues/40) and [PR #67][67] in order to learn how to contribute.
+If you are interested in improving Qwerty Learner, we encourage you to contribute directly — we will help as much as we can! Before contributing, please read our [Contribution Guidelines](./CONTRIBUTING.md), consider taking on issues labeled `Help Wanted`, or share a Draft PR once you have initial progress so collaborators can discuss together.
 
-[67]: https://github.com/RealKai42/qwerty-learner/pull/67
+Thanks for your contribution! 🎉
 
-## 🎙 Suggestions
+## ☕️ Buy Us A Coffee
 
-The project is still in the early stages of development. We are adding new features progressively. If you have any ideas and suggestions for the software, please feel free to ask in issues. We are glad to hear.
+Thank you for using Qwerty Learner! Since going open-source in January 2021, all features have remained completely free, with no memberships and no ads. It is maintained in spare time, with server and domain expenses covered out of pocket.
 
-The current progress and future plans are described in [this issue][issue-42]. The issue also contains comments on suggestions and developing features. If you are interested in the future of QWERTY Learner, feel free to join the discussion.
+If Qwerty Learner has helped you, you can support ongoing server and maintenance costs on the [Support Page](https://qwerty.kaiyi.cool/about?support) or via the QR codes below (all features stay 100% free either way).
 
-If you like the idea of QWERTY Learner, please feel free to submit PRs. We would be grateful for your contributions.
-
-[issue-42]: https://github.com/RealKai42/qwerty-learner/issues/42
-
-## 🏄‍♂️ Contribution Guidelines
-
-If you are interested in and willing to improve the project. We encourage you to contribute directly. We will help as much as we could.
-
-Before contribution, we recommend you to read [issue #42][issue-42] in order to understand our current iteration plan. We encourage you to undertake planned tasks or any issues labeled with “Help Wanted”. Of course, we are also very willing to accept completely new features and ideas, but that may takes more time.
-
-If you have decided the task you are willing to accomplish. Please create a draft PR after you make any progress. By doing so, you, us, and other contributors can discuss in the draft PR.
-
-After all, thanks for your contribution! 🎉
-
-## ☕️ Buy Me A Coffee
-
-Currently, QWERTY Learner is mainly maintained by three people in their spare time. In the future, we hope to purchase a separate domain and host an backend server for data synchronization. Therefore, if you like QWERTY Learner, please consider donation. This will definitely motivate us on the way of making QWERTY Learner better!
-
-<img src="https://github.com/RealKai42/qwerty-learner/blob/master/docs/alipay.png" width="200px"/>
-
-Note: we only accept donation from Alipay at present.
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="../src/assets/weChat.jpg" width="180" alt="WeChat Pay" /><br />
+        <sub>WeChat Pay</sub>
+      </td>
+      <td align="center">
+        <img src="../src/assets/alipay.jpg" width="180" alt="Alipay" /><br />
+        <sub>Alipay</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ## 👨‍💻 Contributors
 
 <a href="https://github.com/RealKai42/qwerty-learner/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=RealKai42/qwerty-learner" />
+  <img src="https://contrib.rocks/image?repo=RealKai42/qwerty-learner" alt="Contributors" />
 </a>
 
 ## 🎁 Acknowledgements
@@ -164,26 +261,32 @@ Note: we only accept donation from Alipay at present.
 
 This project is inspired by many other excellent works.
 
-- **[Keybr](https://www.keybr.com/)** This is a very popular typing practice website that well-known for its algorithm-generated “pseudo-English” corpus. It geneartes based on people’s accuracy and speed of typing each letter to help the user focus on individual letters that are slow to be typed. Most importantly, it generates a detailed statistics from typing practice history data.
+- **[Keybr](https://www.keybr.com/)** This is a very popular typing practice website well-known for its algorithm-generated "pseudo-English" corpus. It generates based on people's accuracy and speed of typing each letter to help the user focus on individual letters that are slow to be typed. Most importantly, it generates detailed statistics from typing practice history data.
 
-  Keybr is the original inspiration of this project. Because Keybr aims more at native English speakers. When I was practicing typing with Keybr, I felt that although the generated pseudo-English could practice letters and syllables, it did not improve entire words for non-native users. Hence I decide to make this project.
+  Keybr is the original inspiration of this project. Because Keybr aims more at native English speakers, when I was practicing typing with Keybr, I felt that although the generated pseudo-English could practice letters and syllables, it did not improve entire words for non-native users. Hence I decided to make this project.
 
-- **[Typing Academy](https://www.typing.academy)** This is an excellent typing practice website. Its user interface layout and the display of speed and accuracy greatly influenced this project
+- **[Typing Academy](https://www.typing.academy)** This is an excellent typing practice website. Its user interface layout and the display of speed and accuracy greatly influenced this project.
 
-- **[react-code-game](https://github.com/webzhd/react-code-game)** A very cool open source project implemented in TypeScript. You can practice typing while memorizing JavaScript’s built-in API. The idea of adding dictionaries of code snippets came from this project.
+- **[react-code-game](https://github.com/webzhd/react-code-game)** A very cool open-source project implemented in TypeScript. You can practice typing while memorizing JavaScript's built-in API. The idea of adding dictionaries of code snippets came from this project.
+
+### Examples & Content Licenses
+
+- **Example Sentences**: Attributed sentences come from [Tatoeba](https://tatoeba.org) contributors under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/); the rest are AI-generated. Full provenance and edits are listed in [examples/README.md](../examples/README.md).
+- **CEFR C1 & C2 Dictionaries**: Word lists are adapted from Octanove Learning Inc.'s [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (some entries removed, minor spelling edits, definitions and phonetics supplied separately) and are provided under the same license.
+- **Article Library**: Contains public-domain works and open-licensed texts (MIT / CC BY / CC0). See [docs/articles.md](./articles.md) and [public/article-licenses.txt](../public/article-licenses.txt) for sources, licenses, and modifications.
 
 ### Open Source Projects
 
-- **[React](https://github.com/facebook/react) and [create-react-app](https://github.com/facebook/create-react-app).** Their exhaustive documentation is very beginner-friendly, and the React documentation is by far the best I've read in my self-learning process, solving almost most of the problems in use. Many thanks to React for their contribution to the open source world, building a great foundation for us to build really great software for beginners.
-- **[Tailwind CSS](https://tailwindcss.com/).** Tailwind CSS mitigates my fear of writing complicated stylesheets. Without Tailwind CSS, this project would unquestionably delayed longer. It helps CSS beginners (like me) getting familiar with front-end development and design user interface in a progressive manner.
+- **[React](https://github.com/facebook/react) & [create-react-app](https://github.com/facebook/create-react-app) / [Vite](https://github.com/vitejs/vite).** Their exhaustive documentation is very beginner-friendly, and the React documentation is by far the best I've read in my self-learning process, solving almost every problem in use. Many thanks to React for its contribution to the open-source world, building a great foundation for beginners to create great software. (The project later migrated from CRA to Vite.)
+- **[Tailwind CSS](https://tailwindcss.com/).** Tailwind CSS mitigates the fear of writing complicated stylesheets. Without Tailwind CSS, this project would unquestionably have been delayed longer. It helps CSS beginners get familiar with front-end development and design user interfaces in a progressive manner.
 
-### Dictionary Sources
+### Data Sources
 
-English dictionaries are from [kajweb][kajweb]. The project collects a lot of common dictionaries. This is the project that let me see the hope of realizing this project.
+English dictionaries initially came from [kajweb][kajweb], which collects common dictionaries — this was the project that gave me hope of realizing Qwerty Learner.
 
-Phonetic data comes from open API of [Youdao Dictionary][yd]. I’m very grateful for Youdao's contribution so that small projects like ours can make use of professional pronunciation resources. Besides, thanks to Youdao team and Kao Shen team for their important contribution to Chinese education and communications between China and foreign countries and regions.
+Pronunciation audio comes from the open API of [Youdao Dictionary][yd]. I'm very grateful for Youdao's contribution so that small projects like ours can make use of professional pronunciation resources, and thanks to the Youdao team and Kao Shen team for their contributions to education and international exchange.
 
-JavaScript API is from [react-code-game][rcg]. I am really thankful to the project for crawling and compiling the JavaScript API.
+JavaScript API data comes from [react-code-game][rcg]. Mechanical keyboard sound effects come from [kbsim](https://github.com/tplai/kbsim).
 
 [kajweb]: https://github.com/kajweb/dict
 [yd]: https://www.youdao.com/
@@ -191,17 +294,17 @@ JavaScript API is from [react-code-game][rcg]. I am really thankful to the proje
 
 ### Project Icon
 
-Thanks to [libregd][libregd] for designing the icon, contributing several lovely icon designs to the project, as well as providing design advice, future planning and many other support to the project.
+Thanks to [libregd][libregd] for designing the icon, contributing several lovely icon designs to the project, as well as providing design advice, future planning, and much support.
 
 [libregd]: https://github.com/libregd
 
 ### People
 
-- Thanks to [Yunqian][sorrycc] and [Da Sheng][sheng], who starred the project when there were merely a dozen of stargazers. With their attentions, I felt motivated to invest more time in the project.
-- Thanks to people who discussed the idea with me at the beginning of the project, offered suggestions and pushed me from time to time, without you the idea might have been delayed for another year.
-- Thanks to [Pear Mini][pearmini], who discussed the idea with me at the beginning and gave me support, and whose project made me believe that even a student's idea can be cool. His [Gossip][gossip] project is definitely the next generation presentation authoring tool.
-- Thanks to [AZ][sailist] for encouraging me to get my idea out there (though I still procrastinated), his unparalleled drive has influenced me. He’s a really cool library author and has written a lot of great python packages, such as a framework for Chinese speech recognition [ASRFrame][asrframe].
-- Thanks to [Luyu Cheng][chengluyu], the coolest front-end guru I ever know, for giving the project and my front-end self-learning endless help. He helped me selecting the right tech stack at the beginning of the project, helped me with technical issues during the development phase, provided technical ideas for features I didn't know how to implement, and contributed a lot of very popular features to the project.
+- Thanks to [Yunqian][sorrycc] and [Da Sheng][sheng], who starred the project when there were merely a dozen stargazers. With their attention, I felt motivated to invest more time in the project.
+- Thanks to friends who discussed the idea with me at the beginning of the project, offered suggestions and pushed me from time to time — without you the idea might have been delayed for another year.
+- Thanks to [Pear Mini][pearmini], who discussed the idea with me at the beginning and gave me support, and whose project made me believe that even a student's idea can be cool. His [Gossip][gossip] project is definitely a next-generation presentation authoring tool!
+- Thanks to [AZ][sailist] for encouraging me to get my idea out there (though I still procrastinated); his unparalleled drive has influenced me. He's a really cool library author and has written great Python packages such as [ASRFrame][asrframe].
+- Thanks to [Luyu Cheng][chengluyu], the coolest front-end guru I know, for giving the project and my front-end self-learning endless help. He helped select the right tech stack at the beginning, solved technical issues during development, provided technical ideas for tricky features, and contributed many popular features himself.
 
 [sorrycc]: https://github.com/sorrycc
 [sheng]: https://github.com/shengxinjing
@@ -211,6 +314,16 @@ Thanks to [libregd][libregd] for designing the icon, contributing several lovely
 [asrframe]: https://github.com/sailist/ASRFrame
 [chengluyu]: https://github.com/chengluyu
 
-## 🌟 Stargazers over time
+## 🌟 Star History
 
-[![Stargazers over time](https://starchart.cc/RealKai42/qwerty-learner.svg)](https://starchart.cc/RealKai42/qwerty-learner)
+<a href="https://star-history.com/#RealKai42/qwerty-learner&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+  </picture>
+</a>
+
+## 📄 License
+
+Licensed under the [GNU General Public License v3.0](../LICENSE).

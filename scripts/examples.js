@@ -1,4 +1,5 @@
 // English example sentences are in examples/en.json (with meaning-specific overrides in examples/other-meanings.json).
+// English phrase/collocation example sentences live in examples/phrases.json (displayed on the typing page; skipped in Sentence mode).
 // Japanese JLPT examples live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
 // AI-generated collocations & memory tips live in examples/notes.json (and c/m in examples/ja.json), served lazily from /notes/.
 // The app downloads only the files of the dictionary in use. See examples/README.md.
@@ -7,12 +8,16 @@ const { generatedFilesPlugin } = require('./generatedFiles')
 
 const LIBRARY = 'examples/en.json'
 const OTHER_MEANINGS = 'examples/other-meanings.json'
+const PHRASES = 'examples/phrases.json'
 const NOTES = 'examples/notes.json'
 const JA_LIBRARY = 'examples/ja.json'
 
 const KANA_IDS = new Set(['japanese-hiragana', 'japanese-katakana'])
+/** Dictionaries whose phrase meanings have been verified for examples/phrases.json (pilot scope). */
+const PHRASE_DICT_IDS = new Set(['phrasal-verbs-core', 'golden-collocations'])
 
 const listEnglishDictionaries = () => listDictionaries().filter(({ language }) => language === 'en')
+const listPhraseDictionaries = () => listEnglishDictionaries().filter(({ id }) => PHRASE_DICT_IDS.has(id))
 const listJapaneseDictionaries = () =>
   listDictionaries().filter(({ id, language }) => (language === 'romaji' || language === 'ja') && !KANA_IDS.has(id))
 
@@ -25,21 +30,34 @@ const meaningKey = (trans) => {
   return text.replace(/[^\u4e00-\u9fff]/g, '') || text.trim()
 }
 
-/** The sentence that fits a word as the dictionary explains it, or nothing. */
-const pickExample = (library, otherMeanings, { name, trans }) => {
+/** The sentence that fits a word or phrase as the dictionary explains it, or nothing. */
+const pickExample = (library, otherMeanings, phrases, { name, trans }) => {
   const key = meaningKey(trans)
   const other =
     Object.hasOwn(otherMeanings, name) && otherMeanings[name].find((meaning) => meaning.for.some((text) => meaningKey(text) === key))
-  if (!other) return Object.hasOwn(library, name) ? library[name] : undefined
-  const { for: _, ...example } = other
-  return example.en ? example : undefined
+  if (other) {
+    const { for: _, ...example } = other
+    return example.en ? example : undefined
+  }
+  if (Object.hasOwn(library, name)) return library[name]
+  if (phrases && Object.hasOwn(phrases, name)) {
+    const phrase = phrases[name]
+    const phraseOther = phrase.other?.find((meaning) => meaning.for.some((text) => meaningKey(text) === key))
+    if (phraseOther) {
+      const { for: _, ...example } = phraseOther
+      return example.en ? example : undefined
+    }
+    const { other: _, ...example } = phrase
+    return example.en ? example : undefined
+  }
+  return undefined
 }
 
 /** The examples of the words of an English dictionary, as JSON, or nothing when no word has one. */
-const pickExamples = (library, otherMeanings, { url }) => {
+const pickExamples = (library, otherMeanings, phrases, { url }) => {
   const examples = new Map()
   readWords(url).forEach((word) => {
-    const example = pickExample(library, otherMeanings, word)
+    const example = pickExample(library, otherMeanings, phrases, word)
     // A word that is listed with several meanings has one example at most, which has to fit all of them.
     const fits = !examples.has(word.name) || JSON.stringify(examples.get(word.name)) === JSON.stringify(example)
     examples.set(word.name, fits ? example : undefined)
@@ -97,6 +115,7 @@ const pickJapaneseNotes = (jaLibrary, { url }) => {
 const examplesPlugin = () => {
   const library = readJson(LIBRARY)
   const otherMeanings = readJson(OTHER_MEANINGS)
+  const phrases = readJson(PHRASES)
   const jaLibrary = readJson(JA_LIBRARY)
   const files = new Map()
   const without = []
@@ -104,7 +123,9 @@ const examplesPlugin = () => {
   const allDicts = listDictionaries()
   const englishAndCoder = allDicts.filter(({ id, language }) => language === 'en' || id === 'coder')
   englishAndCoder.forEach((dictionary) => {
-    const json = pickExamples(library, otherMeanings, dictionary)
+    // Only apply phrase examples to verified pilot dictionaries so polysemous phrasal verbs never mismatch other dicts.
+    const dictPhrases = PHRASE_DICT_IDS.has(dictionary.id) ? phrases : undefined
+    const json = pickExamples(library, otherMeanings, dictPhrases, dictionary)
     if (json) files.set(dictionary.id, json)
     else without.push(dictionary.id)
   })
@@ -145,11 +166,13 @@ const notesPlugin = () => {
 module.exports = {
   LIBRARY,
   OTHER_MEANINGS,
+  PHRASES,
   NOTES,
   JA_LIBRARY,
   jaWordKey,
   meaningKey,
   listEnglishDictionaries,
+  listPhraseDictionaries,
   listJapaneseDictionaries,
   examplesPlugin,
   notesPlugin,

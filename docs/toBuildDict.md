@@ -1,6 +1,8 @@
 # 如何导入新的词典 📚
 
-注意，我们的词典主要来源于社区贡献。当你想要导入新的词典时，最好准备好词典的源文件，以便我们能够更好的帮助你。
+> 💡 如果只是想**自己练习个人生词表**，无需修改代码或提交 PR，可以直接在网站的「词库 → 导入词库」页面粘贴文本，或拖拽导入 `.xlsx` / `.xls` / `.csv` / `.tsv` / `.txt` / `.md` 文件。
+
+如果你希望将词典贡献给所有用户，请继续阅读下方步骤。我们的词典主要来源于社区贡献，当你想要贡献新的词典时，最好准备好词典的源文件，以便我们能够更好地帮助你。
 
 ## 0. 交给我们！🤝
 
@@ -63,60 +65,65 @@
 
 词典的目标文件位置是 `/public/dicts/`，请将处理好的词典文件放置在该目录下
 
-### 1.3 词典的索引建立 🔍
+### 1.3 词典的索引与书架分类 🔍
 
-词典的索引建立是在 `/resources/dictionary.ts` 中完成的，你需要在该文件中添加一行代码，格式如下：
+词典的索引建立是在 `src/resources/dictionary.ts` 中完成的，你需要在该文件中添加一条记录，格式如下：
 
-```json
+```ts
 {
-    "id": "xxx",
-    "name": "xxx",
-    "description": "xxx",
-    "category": "xxx",
-    "url": "./dicts/xxx.json",
-    "length": xxx
+  id: 'xxx',
+  name: 'xxx',
+  description: 'xxx',
+  category: 'xxx',
+  tags: ['xxx'],
+  url: '/dicts/xxx.json',
+  length: 100,
+  language: 'en',
+  languageCategory: 'en',
 }
 ```
 
-例如:
+例如：
 
-```json
+```ts
   {
-    "id": "cet4",
-    "name": "CET-4",
-    "description": "大学英语四级词库",
-    "category": "英语学习",
-    "url": "/dicts/CET4_T.json",
-    "length": 2607,
-    "language": "en",
-  },
-  {
-    "id": "cet6",
-    "name": "CET-6",
-    "description": "大学英语六级词库",
-    "category": "英语学习",
-    "url": "/dicts/CET6_T.json",
-    "length": 2345,
-    "language": "en",
+    id: 'cet4',
+    name: 'CET-4',
+    description: '大学英语四级词库',
+    category: '中国考试',
+    tags: ['大学英语'],
+    url: '/dicts/CET4_T.json',
+    length: 2607,
+    language: 'en',
+    languageCategory: 'en',
   },
 ```
 
-其中,  
-`id` 需要是所有词典中唯一的  
-`name` 是展示给所有用户的词典名  
-`description` 是词典描述  
-`category` 是词典分类（你可以事先阅读所有已存在的词典分类，来为新的词典选择合适的分类）  
-`url` 是词典的目标文件位置  
-`length` 是词典的单词数量（可以通过运行脚本 `scripts/update-dict-size.js` 来自动计算）  
-`language` 表示词典的语言
+其中：
+
+- `id` 需要是所有词典中唯一的
+- `name` 是展示给所有用户的词典名
+- `description` 是词典描述
+- `category` / `tags` 是词典分类与标签（可参考已存在的词典）
+- `url` 是词典的目标文件位置
+- `length` 是词典的单词数量（可以通过运行 `node scripts/update-dict-size.js` 自动计算）
+- `language` / `languageCategory` 表示词典的语言
+
+词库页的书架分组配置在 `src/resources/dictionaryShelves.ts` 中，你也可以按用途将新词典的 `id` 加入对应书架或系列套书中。
 
 界面切换为英文时，会显示 `src/locales/en/dictionaries.json` 中的英文名称和描述。你可以在其中用词典的 `id` 添加 `name` 和 `description`，不添加则显示原文。
 
-### 1.4 测试 🧪
+### 1.4 校验与测试 🧪
 
-使用 yarn 指令安装依赖，然后使用 yarn dev 启动开发服务器，访问 "http://localhost:5173"
+使用 yarn 安装依赖并运行校验脚本与本地开发服务器：
 
-如果你的词典已经成功导入，你将在词典列表中看到你的词典。🎉
+```sh
+yarn install
+yarn check:dicts
+yarn dev
+```
+
+`yarn check:dicts` 会自动校验词典文件格式、条目数量与书架索引是否完整无误。随后访问 `http://localhost:5173`，如果你在词库列表中看到了新词典且能正常练习，说明已经成功导入。🎉
 
 ### 1.5 提交 PR 📝
 
