@@ -1,3 +1,5 @@
+import { closeHowlerSound } from './howlerSound'
+import { isPhone } from '@/hooks/useIsPhone'
 import { Howler } from 'howler'
 
 /**
@@ -34,7 +36,14 @@ let missed: Request | undefined
 let isWatching = false
 
 /** For the trial: how the sound leaves the page. */
-export const WAYS = ['1 现在的做法', '2 不设「和音乐一起放」', '3 当作放音乐', '4 借用发音的通道', '5 和发音一样放', '6 关掉发音库多开的声音'] as const
+export const WAYS = [
+  '1 新的改法',
+  '2 不设「和音乐一起放」',
+  '3 当作放音乐',
+  '4 借用发音的通道',
+  '5 和发音一样放',
+  '6 网站上现在的做法',
+] as const
 let way = Number(sessionStorage.getItem('soundWay') ?? 0)
 export const getWay = () => way
 export const soundLog: string[] = []
@@ -54,6 +63,7 @@ export function setWay(next: number) {
   applySession()
   close()
   note('换做法')
+  if (next === 5) window.location.reload()
 }
 export function applySession() {
   const target = session()
@@ -217,6 +227,7 @@ function hasStopped(now: number): boolean {
 }
 
 function onGesture() {
+  if (isPhone() && way !== 5) closeHowlerSound()
   if (way === 4) {
     if (!unlocked) elements.forEach((list) => list.forEach((element) => element.load()))
     unlocked = true
@@ -226,7 +237,6 @@ function onGesture() {
   const Context = getClass()
   if (!Context) return
   close()
-  if (way === 5) Howler.ctx?.close().catch(() => undefined)
   context = new Context()
   const made = context
   made.onstatechange = () => note('状态变了')
@@ -248,6 +258,8 @@ function watch() {
   GESTURES.forEach((type) => window.addEventListener(type, onGesture, { capture: true, passive: true }))
   document.addEventListener('visibilitychange', () => {
     note(document.hidden ? '离开' : '回来')
-    if (document.hidden) close()
+    if (!document.hidden) return
+    close()
+    if (isPhone() && way !== 5) closeHowlerSound()
   })
 }
