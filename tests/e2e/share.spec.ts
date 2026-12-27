@@ -1,6 +1,6 @@
 import { pasteEntry, startPasted } from './paste-helpers'
 import type { Page } from './setup'
-import { expect, readWord, test } from './setup'
+import { expect, readWord, test, typeMistake } from './setup'
 import type { Download } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
@@ -79,8 +79,7 @@ async function finishChapter(page: Page) {
   while (!(await repeatButton.isVisible())) {
     const word = await readWord(page)
     if (isFirst) {
-      await page.keyboard.press('x')
-      await page.waitForTimeout(500)
+      await typeMistake(page, 'x')
       isFirst = false
     }
     await page.keyboard.type(word, { delay: 60 })

@@ -1,4 +1,4 @@
-import { expect, readWord, test } from './setup'
+import { expect, readWord, test, typeMistake } from './setup'
 import type { Page } from '@playwright/test'
 
 test.beforeEach(async ({ page }) => {
@@ -45,8 +45,7 @@ test('shows how far the chapter is and which letter went wrong', async ({ page }
   await expect(list(page).getByText('第 1 个，共 20 个', { exact: true })).toBeVisible()
   await closeList(page)
   await startTyping(page, 'cancel')
-  await page.keyboard.press('x')
-  await page.waitForTimeout(500)
+  await typeMistake(page, 'x')
   await typeWord(page, 'cancel')
   await typeWord(page, 'explosive')
   await page.getByRole('button', { name: '单词列表' }).click()
@@ -99,8 +98,7 @@ test('with mistakes that are corrected with Backspace, the letters after a mista
 test('the mistakes are still marked after a refresh', async ({ page }) => {
   await closeList(page)
   await startTyping(page, 'cancel')
-  await page.keyboard.press('x')
-  await page.waitForTimeout(500)
+  await typeMistake(page, 'x')
   await typeWord(page, 'cancel')
   await expect.poll(() => readWord(page)).toBe('explosive')
   await page.reload()
@@ -195,8 +193,7 @@ test('the mistakes of this practice do not count as earlier ones', async ({ page
   await page.reload()
   await startTyping(page, 'cancel')
   for (let i = 0; i < 3; i++) {
-    await page.keyboard.press('x')
-    await page.waitForTimeout(500)
+    await typeMistake(page, 'x')
     await page.keyboard.type('cancel', { delay: 40 })
     await page.waitForTimeout(300)
   }

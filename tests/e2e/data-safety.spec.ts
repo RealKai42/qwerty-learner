@@ -1,5 +1,5 @@
 import { merge, openData, readTable, rowsOf, saveBackup } from './backup-helpers'
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, test, typeMistake } from './setup'
 
 type Row = Record<string, unknown>
 
@@ -52,10 +52,7 @@ async function typeWord(page: Page, word: string) {
   await page.keyboard.type(word, { delay: 40 })
 }
 
-async function mistype(page: Page) {
-  await page.keyboard.press('z')
-  await page.waitForTimeout(500)
-}
+const mistype = (page: Page) => typeMistake(page, 'z')
 
 /** A tab loses the focus when the user goes to another one. Playwright keeps it. */
 const leave = (page: Page) => page.evaluate(() => window.dispatchEvent(new Event('blur')))
