@@ -45,7 +45,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
                     {i > 0 && isPause(times[i - 1], usual) && (
                       <span
                         className="mx-1 inline-block h-[3px] rounded-sm align-middle"
-                        style={{ width: Math.min(times[i - 1] / 14, 80), background: 'var(--accent)' }}
+                        style={{ width: Math.min(times[i - 1] / 14, 80), background: 'var(--series)' }}
                       />
                     )}
                     {letter}

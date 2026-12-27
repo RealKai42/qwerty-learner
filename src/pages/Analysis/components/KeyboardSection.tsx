@@ -55,7 +55,7 @@ function Keyboard({ keys, mode }: { keys: Map<string, KeyStat>; mode: Mode }) {
                   strength > 0.8 ? 'text-white dark:text-gray-900' : 'text-gray-900 dark:text-gray-100'
                 }`}
               >
-                <span className="absolute inset-0" style={{ background: 'var(--accent)', opacity: strength }} />
+                <span className="absolute inset-0" style={{ background: 'var(--series)', opacity: strength }} />
                 <span className="relative">{name}</span>
               </span>
             )

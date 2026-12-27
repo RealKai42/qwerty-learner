@@ -35,6 +35,9 @@ test('every word is a dot with its stage, and the stages can be told apart', asy
 
   await words.getByRole('button', { name: /在记/ }).click()
   await expect(words.getByRole('button', { name: /在记/ })).toHaveAttribute('aria-pressed', 'true')
+  // Its ground is a light one, not the color of the charts, which would hide the words on it.
+  const accent = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--accent'))
+  expect(await words.evaluate((element) => getComputedStyle(element).getPropertyValue('--accent'))).toBe(accent)
 })
 
 test('with a few words, the charts that need more practice are left out', async ({ page }) => {
