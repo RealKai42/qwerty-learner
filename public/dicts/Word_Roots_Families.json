@@ -1,0 +1,4816 @@
+[
+  {
+    "name": "inspect",
+    "trans": [
+      "v. 视察，检查 [in-入内+spect看→往里看]"
+    ],
+    "usphone": "ɪnˈspekt",
+    "ukphone": "ɪnˈspekt"
+  },
+  {
+    "name": "respect",
+    "trans": [
+      "v./n. 尊敬，尊重；n. 方面 [re-回/再+spect看→一再回看]"
+    ],
+    "usphone": "rɪˈspekt",
+    "ukphone": "rɪˈspekt"
+  },
+  {
+    "name": "expect",
+    "trans": [
+      "v. 期待，预料 [ex-外+(s)pect看→向外张望]"
+    ],
+    "usphone": "ɪkˈspekt",
+    "ukphone": "ɪkˈspekt"
+  },
+  {
+    "name": "suspect",
+    "trans": [
+      "v. 怀疑；n. 嫌疑犯 [sus-下+spect看→从下面偷看]"
+    ],
+    "usphone": "səˈspekt",
+    "ukphone": "səˈspekt"
+  },
+  {
+    "name": "aspect",
+    "trans": [
+      "n. 方面；外观 [a-向+spect看→看向的一面]"
+    ],
+    "usphone": "ˈæspekt",
+    "ukphone": "ˈæspekt"
+  },
+  {
+    "name": "prospect",
+    "trans": [
+      "n. 前景，前途；可能性 [pro-向前+spect看]"
+    ],
+    "usphone": "ˈprɑːspekt",
+    "ukphone": "ˈprɒspekt"
+  },
+  {
+    "name": "prospective",
+    "trans": [
+      "adj. 预期的，潜在的 [pro-向前+spect看+-ive形容词后缀]"
+    ],
+    "usphone": "prəˈspektɪv",
+    "ukphone": "prəˈspektɪv"
+  },
+  {
+    "name": "perspective",
+    "trans": [
+      "n. 观点，视角；透视法 [per-贯穿+spect看+-ive]"
+    ],
+    "usphone": "pərˈspektɪv",
+    "ukphone": "pəˈspektɪv"
+  },
+  {
+    "name": "retrospect",
+    "trans": [
+      "n./v. 回顾，追溯 [retro-向后+spect看]"
+    ],
+    "usphone": "ˈretrəspekt",
+    "ukphone": "ˈretrəspekt"
+  },
+  {
+    "name": "retrospective",
+    "trans": [
+      "adj. 回顾的；有追溯效力的；n. 回顾展 [retro-向后+spect看+-ive]"
+    ],
+    "usphone": "ˌretrəˈspektɪv",
+    "ukphone": "ˌretrəˈspektɪv"
+  },
+  {
+    "name": "introspection",
+    "trans": [
+      "n. 内省，反省 [intro-向内+spect看+-ion名词后缀]"
+    ],
+    "usphone": "ˌɪntrəˈspekʃn",
+    "ukphone": "ˌɪntrəˈspekʃn"
+  },
+  {
+    "name": "circumspect",
+    "trans": [
+      "adj. 谨慎的，周密的 [circum-周围+spect看→环顾四周]"
+    ],
+    "usphone": "ˈsɜːrkəmspekt",
+    "ukphone": "ˈsɜːkəmspekt"
+  },
+  {
+    "name": "spectator",
+    "trans": [
+      "n. 观众，旁观者 [spect看+-ator人]"
+    ],
+    "usphone": "ˈspekteɪtər",
+    "ukphone": "spekˈteɪtə"
+  },
+  {
+    "name": "spectacle",
+    "trans": [
+      "n. 壮观场面，奇观；(pl.) 眼镜 [spect看+-acle名词后缀]"
+    ],
+    "usphone": "ˈspektəkl",
+    "ukphone": "ˈspektəkl"
+  },
+  {
+    "name": "spectacular",
+    "trans": [
+      "adj. 壮观的，引人注目的 [spect看+-acular形容词后缀]"
+    ],
+    "usphone": "spekˈtækjələr",
+    "ukphone": "spekˈtækjələ"
+  },
+  {
+    "name": "spectrum",
+    "trans": [
+      "n. 光谱；范围，幅度 [spect看+-rum名词后缀→看到的景象]"
+    ],
+    "usphone": "ˈspektrəm",
+    "ukphone": "ˈspektrəm"
+  },
+  {
+    "name": "specimen",
+    "trans": [
+      "n. 标本，样本 [spec看+-imen名词后缀→供观看之物]"
+    ],
+    "usphone": "ˈspesɪmən",
+    "ukphone": "ˈspesɪmən"
+  },
+  {
+    "name": "speculate",
+    "trans": [
+      "v. 推测；投机 [spec看+-ulate动词后缀→观望揣测]"
+    ],
+    "usphone": "ˈspekjuleɪt",
+    "ukphone": "ˈspekjuleɪt"
+  },
+  {
+    "name": "conspicuous",
+    "trans": [
+      "adj. 显眼的，引人注目的 [con-完全+spic看+-uous]"
+    ],
+    "usphone": "kənˈspɪkjuəs",
+    "ukphone": "kənˈspɪkjuəs"
+  },
+  {
+    "name": "suspicious",
+    "trans": [
+      "adj. 可疑的，多疑的 [sus-下+spic看+-ious]"
+    ],
+    "usphone": "səˈspɪʃəs",
+    "ukphone": "səˈspɪʃəs"
+  },
+  {
+    "name": "auspicious",
+    "trans": [
+      "adj. 吉利的，吉兆的 [au-鸟+spic看→观鸟占卜]"
+    ],
+    "usphone": "ɔːˈspɪʃəs",
+    "ukphone": "ɔːˈspɪʃəs"
+  },
+  {
+    "name": "perspicacious",
+    "trans": [
+      "adj. 敏锐的，有洞察力的 [per-穿透+spic看+-acious]"
+    ],
+    "usphone": "ˌpɜːrspɪˈkeɪʃəs",
+    "ukphone": "ˌpɜːspɪˈkeɪʃəs"
+  },
+  {
+    "name": "despise",
+    "trans": [
+      "v. 鄙视，看不起 [de-向下+spis看]"
+    ],
+    "usphone": "dɪˈspaɪz",
+    "ukphone": "dɪˈspaɪz"
+  },
+  {
+    "name": "despicable",
+    "trans": [
+      "adj. 卑鄙的，可鄙的 [de-向下+spic看+-able可…的]"
+    ],
+    "usphone": "dɪˈspɪkəbl",
+    "ukphone": "dɪˈspɪkəbl"
+  },
+  {
+    "name": "visible",
+    "trans": [
+      "adj. 看得见的；明显的 [vis看+-ible能…的]"
+    ],
+    "usphone": "ˈvɪzəbəl",
+    "ukphone": "ˈvɪzəbəl"
+  },
+  {
+    "name": "invisible",
+    "trans": [
+      "adj. 看不见的，无形的 [in-不+vis看+-ible能…的]"
+    ],
+    "usphone": "ɪnˈvɪzəbəl",
+    "ukphone": "ɪnˈvɪzəbəl"
+  },
+  {
+    "name": "vision",
+    "trans": [
+      "n. 视力；眼光，远见；愿景 [vis看+-ion名词后缀]"
+    ],
+    "usphone": "ˈvɪʒən",
+    "ukphone": "ˈvɪʒən"
+  },
+  {
+    "name": "visual",
+    "trans": [
+      "adj. 视觉的，视力的 [vis看+-ual形容词后缀]"
+    ],
+    "usphone": "ˈvɪʒuəl",
+    "ukphone": "ˈvɪʒuəl"
+  },
+  {
+    "name": "visualize",
+    "trans": [
+      "v. 想象，构想；使可视化 [visual视觉的+-ize使…化]"
+    ],
+    "usphone": "ˈvɪʒuəlaɪz",
+    "ukphone": "ˈvɪʒuəlaɪz"
+  },
+  {
+    "name": "visionary",
+    "trans": [
+      "adj. 有远见的；空想的",
+      "n. 有远见卓识者 [vision眼光+-ary…的/…者]"
+    ],
+    "usphone": "ˈvɪʒəneri",
+    "ukphone": "ˈvɪʒənri"
+  },
+  {
+    "name": "revise",
+    "trans": [
+      "v. 修订，修改；复习 [re-再+vis看]"
+    ],
+    "usphone": "rɪˈvaɪz",
+    "ukphone": "rɪˈvaɪz"
+  },
+  {
+    "name": "revision",
+    "trans": [
+      "n. 修订，修改；复习 [re-再+vis看+-ion名词后缀]"
+    ],
+    "usphone": "rɪˈvɪʒən",
+    "ukphone": "rɪˈvɪʒən"
+  },
+  {
+    "name": "supervise",
+    "trans": [
+      "v. 监督，管理，指导 [super-在上+vis看]"
+    ],
+    "usphone": "ˈsuːpərvaɪz",
+    "ukphone": "ˈsuːpəvaɪz"
+  },
+  {
+    "name": "supervision",
+    "trans": [
+      "n. 监督，管理 [super-在上+vis看+-ion名词后缀]"
+    ],
+    "usphone": "ˌsuːpərˈvɪʒən",
+    "ukphone": "ˌsuːpəˈvɪʒən"
+  },
+  {
+    "name": "evident",
+    "trans": [
+      "adj. 明显的，显然的 [e-出+vid看+-ent形容词后缀]"
+    ],
+    "usphone": "ˈevɪdənt",
+    "ukphone": "ˈevɪdənt"
+  },
+  {
+    "name": "evidence",
+    "trans": [
+      "n. 证据；迹象 [e-出+vid看+-ence名词后缀]"
+    ],
+    "usphone": "ˈevɪdəns",
+    "ukphone": "ˈevɪdəns"
+  },
+  {
+    "name": "provide",
+    "trans": [
+      "v. 提供，供给 [pro-向前+vid看→预见而准备]"
+    ],
+    "usphone": "prəˈvaɪd",
+    "ukphone": "prəˈvaɪd"
+  },
+  {
+    "name": "provision",
+    "trans": [
+      "n. 供应；准备；条款 [pro-向前+vis看+-ion名词后缀]"
+    ],
+    "usphone": "prəˈvɪʒən",
+    "ukphone": "prəˈvɪʒən"
+  },
+  {
+    "name": "provisional",
+    "trans": [
+      "adj. 临时的，暂定的 [provision准备+-al形容词后缀]"
+    ],
+    "usphone": "prəˈvɪʒənəl",
+    "ukphone": "prəˈvɪʒənəl"
+  },
+  {
+    "name": "advise",
+    "trans": [
+      "v. 建议，劝告 [ad-向+vis看→表达看法]"
+    ],
+    "usphone": "ədˈvaɪz",
+    "ukphone": "ədˈvaɪz"
+  },
+  {
+    "name": "advisable",
+    "trans": [
+      "adj. 明智的，可取的 [advise建议+-able可…的]"
+    ],
+    "usphone": "ədˈvaɪzəbəl",
+    "ukphone": "ədˈvaɪzəbəl"
+  },
+  {
+    "name": "devise",
+    "trans": [
+      "v. 设计，想出 [de-分开+vis看→分辨后筹划]"
+    ],
+    "usphone": "dɪˈvaɪz",
+    "ukphone": "dɪˈvaɪz"
+  },
+  {
+    "name": "envisage",
+    "trans": [
+      "v. 设想，展望 [en-使+vis看+-age→呈现于眼前]"
+    ],
+    "usphone": "ɪnˈvɪzɪdʒ",
+    "ukphone": "ɪnˈvɪzɪdʒ"
+  },
+  {
+    "name": "envision",
+    "trans": [
+      "v. 想象，展望 [en-使+vis看+-ion]"
+    ],
+    "usphone": "ɪnˈvɪʒən",
+    "ukphone": "ɪnˈvɪʒən"
+  },
+  {
+    "name": "improvise",
+    "trans": [
+      "v. 即兴创作；临时拼凑 [im-不+pro-预先+vis看]"
+    ],
+    "usphone": "ˈɪmprəvaɪz",
+    "ukphone": "ˈɪmprəvaɪz"
+  },
+  {
+    "name": "visit",
+    "trans": [
+      "v. 访问，参观",
+      "n. 访问，参观 [vis看+-it走→去看望]"
+    ],
+    "usphone": "ˈvɪzɪt",
+    "ukphone": "ˈvɪzɪt"
+  },
+  {
+    "name": "vista",
+    "trans": [
+      "n. 远景，景色；前景 [vis看→所见景象]"
+    ],
+    "usphone": "ˈvɪstə",
+    "ukphone": "ˈvɪstə"
+  },
+  {
+    "name": "invidious",
+    "trans": [
+      "adj. 招人反感的；不公平的 [in-对着+vid看→嫉恨地看]"
+    ],
+    "usphone": "ɪnˈvɪdiəs",
+    "ukphone": "ɪnˈvɪdiəs"
+  },
+  {
+    "name": "conduct",
+    "trans": [
+      "v. 实施，指挥，传导 [con-共同+duct引导]",
+      "n. 行为，举止 [引导自己的方式]"
+    ],
+    "usphone": "kənˈdʌkt",
+    "ukphone": "kənˈdʌkt"
+  },
+  {
+    "name": "conductor",
+    "trans": [
+      "n. 指挥家；导体；列车员 [con-共同+duct引导+-or表人或物]"
+    ],
+    "usphone": "kənˈdʌktər",
+    "ukphone": "kənˈdʌktə"
+  },
+  {
+    "name": "conducive",
+    "trans": [
+      "adj. 有助于…的，有益的 [con-共同+duc引导+-ive形容词后缀]"
+    ],
+    "usphone": "kənˈduːsɪv",
+    "ukphone": "kənˈdjuːsɪv"
+  },
+  {
+    "name": "semiconductor",
+    "trans": [
+      "n. 半导体 [semi-半+conductor导体]"
+    ],
+    "usphone": "ˌsemikənˈdʌktər",
+    "ukphone": "ˌsemikənˈdʌktə"
+  },
+  {
+    "name": "deduce",
+    "trans": [
+      "v. 推断，演绎 [de-向下+duce引导→从前提引出结论]"
+    ],
+    "usphone": "dɪˈduːs",
+    "ukphone": "dɪˈdjuːs"
+  },
+  {
+    "name": "deduct",
+    "trans": [
+      "v. 扣除，减去 [de-离开+duct引→引走]"
+    ],
+    "usphone": "dɪˈdʌkt",
+    "ukphone": "dɪˈdʌkt"
+  },
+  {
+    "name": "deduction",
+    "trans": [
+      "n. 扣除额；推论，演绎 [de-向下/离开+duct引导+-ion名词后缀]"
+    ],
+    "usphone": "dɪˈdʌkʃn",
+    "ukphone": "dɪˈdʌkʃn"
+  },
+  {
+    "name": "induce",
+    "trans": [
+      "v. 诱使，引起；催产 [in-进入+duce引导]"
+    ],
+    "usphone": "ɪnˈduːs",
+    "ukphone": "ɪnˈdjuːs"
+  },
+  {
+    "name": "induction",
+    "trans": [
+      "n. 就职，入职培训；归纳法；感应 [in-进入+duct引导+-ion名词后缀]"
+    ],
+    "usphone": "ɪnˈdʌkʃn",
+    "ukphone": "ɪnˈdʌkʃn"
+  },
+  {
+    "name": "produce",
+    "trans": [
+      "v. 生产，产生；出示 [pro-向前+duce引导]",
+      "n. 农产品"
+    ],
+    "usphone": "prəˈduːs",
+    "ukphone": "prəˈdjuːs"
+  },
+  {
+    "name": "productive",
+    "trans": [
+      "adj. 多产的，富有成效的 [pro-向前+duct引导+-ive形容词后缀]"
+    ],
+    "usphone": "prəˈdʌktɪv",
+    "ukphone": "prəˈdʌktɪv"
+  },
+  {
+    "name": "productivity",
+    "trans": [
+      "n. 生产力，生产率 [productive多产的+-ity名词后缀]"
+    ],
+    "usphone": "ˌproʊdʌkˈtɪvəti",
+    "ukphone": "ˌprɒdʌkˈtɪvəti"
+  },
+  {
+    "name": "reduce",
+    "trans": [
+      "v. 减少，降低 [re-向后+duce引→往回引]"
+    ],
+    "usphone": "rɪˈduːs",
+    "ukphone": "rɪˈdjuːs"
+  },
+  {
+    "name": "reduction",
+    "trans": [
+      "n. 减少，削减；降价 [re-向后+duct引导+-ion名词后缀]"
+    ],
+    "usphone": "rɪˈdʌkʃn",
+    "ukphone": "rɪˈdʌkʃn"
+  },
+  {
+    "name": "introduce",
+    "trans": [
+      "v. 介绍；引进，推行 [intro-向内+duce引导]"
+    ],
+    "usphone": "ˌɪntrəˈduːs",
+    "ukphone": "ˌɪntrəˈdjuːs"
+  },
+  {
+    "name": "introductory",
+    "trans": [
+      "adj. 介绍性的，入门的 [intro-向内+duct引导+-ory形容词后缀]"
+    ],
+    "usphone": "ˌɪntrəˈdʌktəri",
+    "ukphone": "ˌɪntrəˈdʌktəri"
+  },
+  {
+    "name": "reproduce",
+    "trans": [
+      "v. 繁殖；复制，再现 [re-再+produce生产]"
+    ],
+    "usphone": "ˌriːprəˈduːs",
+    "ukphone": "ˌriːprəˈdjuːs"
+  },
+  {
+    "name": "seduce",
+    "trans": [
+      "v. 引诱，诱惑 [se-离开+duce引→引入歧途]"
+    ],
+    "usphone": "sɪˈduːs",
+    "ukphone": "sɪˈdjuːs"
+  },
+  {
+    "name": "abduct",
+    "trans": [
+      "v. 绑架，劫持 [ab-离开+duct引→强行带走]"
+    ],
+    "usphone": "æbˈdʌkt",
+    "ukphone": "æbˈdʌkt"
+  },
+  {
+    "name": "educate",
+    "trans": [
+      "v. 教育，培养 [e-向外+duc引导+-ate动词后缀]"
+    ],
+    "usphone": "ˈedʒukeɪt",
+    "ukphone": "ˈedʒukeɪt"
+  },
+  {
+    "name": "aqueduct",
+    "trans": [
+      "n. 渡槽，输水道 [aque水+duct引导]"
+    ],
+    "usphone": "ˈækwɪdʌkt",
+    "ukphone": "ˈækwɪdʌkt"
+  },
+  {
+    "name": "ductile",
+    "trans": [
+      "adj. 可延展的，易拉长的 [duct引导+-ile易…的]"
+    ],
+    "usphone": "ˈdʌktəl",
+    "ukphone": "ˈdʌktaɪl"
+  },
+  {
+    "name": "adduce",
+    "trans": [
+      "v. 引证，举出（理由或证据） [ad-向+duce引]"
+    ],
+    "usphone": "əˈduːs",
+    "ukphone": "əˈdjuːs"
+  },
+  {
+    "name": "duct",
+    "trans": [
+      "n. 管道，导管 [duct引导→引导流体的通道]"
+    ],
+    "usphone": "dʌkt",
+    "ukphone": "dʌkt"
+  },
+  {
+    "name": "confer",
+    "trans": [
+      "v. 授予；商议 [con-共同+fer带来→带到一起]"
+    ],
+    "usphone": "kənˈfɜːr",
+    "ukphone": "kənˈfɜː"
+  },
+  {
+    "name": "conference",
+    "trans": [
+      "n. 会议，研讨会 [con-共同+fer带来+-ence名词后缀]"
+    ],
+    "usphone": "ˈkɑːnfərəns",
+    "ukphone": "ˈkɒnfərəns"
+  },
+  {
+    "name": "defer",
+    "trans": [
+      "v. 推迟；听从 [de-向下/离开+fer带→带开或屈从]"
+    ],
+    "usphone": "dɪˈfɜːr",
+    "ukphone": "dɪˈfɜː"
+  },
+  {
+    "name": "deference",
+    "trans": [
+      "n. 尊重，顺从 [de-向下+fer带+-ence→放低自己]"
+    ],
+    "usphone": "ˈdefərəns",
+    "ukphone": "ˈdefərəns"
+  },
+  {
+    "name": "differ",
+    "trans": [
+      "v. 不同，有分歧 [dif-分开+fer带→分开带走]"
+    ],
+    "usphone": "ˈdɪfər",
+    "ukphone": "ˈdɪfə"
+  },
+  {
+    "name": "differentiate",
+    "trans": [
+      "v. 区分，辨别 [dif-分开+fer带+-ent+-iate动词后缀]"
+    ],
+    "usphone": "ˌdɪfəˈrenʃieɪt",
+    "ukphone": "ˌdɪfəˈrenʃieɪt"
+  },
+  {
+    "name": "indifferent",
+    "trans": [
+      "adj. 漠不关心的 [in-不+different有区别的→觉得无差别]"
+    ],
+    "usphone": "ɪnˈdɪfrənt",
+    "ukphone": "ɪnˈdɪfrənt"
+  },
+  {
+    "name": "infer",
+    "trans": [
+      "v. 推断，推论 [in-入+fer带→引出结论]"
+    ],
+    "usphone": "ɪnˈfɜːr",
+    "ukphone": "ɪnˈfɜː"
+  },
+  {
+    "name": "inference",
+    "trans": [
+      "n. 推断，推论 [in-入+fer带+-ence名词后缀]"
+    ],
+    "usphone": "ˈɪnfərəns",
+    "ukphone": "ˈɪnfərəns"
+  },
+  {
+    "name": "offer",
+    "trans": [
+      "v. 提供，提议 [of-朝向+fer带→带到面前]",
+      "n. 提议；报价"
+    ],
+    "usphone": "ˈɔːfər",
+    "ukphone": "ˈɒfə"
+  },
+  {
+    "name": "prefer",
+    "trans": [
+      "v. 更喜欢 [pre-前+fer带→放在前面]"
+    ],
+    "usphone": "prɪˈfɜːr",
+    "ukphone": "prɪˈfɜː"
+  },
+  {
+    "name": "preferable",
+    "trans": [
+      "adj. 更可取的 [pre-前+fer带+-able可…的]"
+    ],
+    "usphone": "ˈprefrəbl",
+    "ukphone": "ˈprefrəbl"
+  },
+  {
+    "name": "preference",
+    "trans": [
+      "n. 偏爱；优先权 [pre-前+fer带+-ence名词后缀]"
+    ],
+    "usphone": "ˈprefrəns",
+    "ukphone": "ˈprefrəns"
+  },
+  {
+    "name": "refer",
+    "trans": [
+      "v. 提及；参考 [re-回+fer带→带回出处]"
+    ],
+    "usphone": "rɪˈfɜːr",
+    "ukphone": "rɪˈfɜː"
+  },
+  {
+    "name": "reference",
+    "trans": [
+      "n. 参考；提及；推荐信 [re-回+fer带+-ence名词后缀]"
+    ],
+    "usphone": "ˈrefrəns",
+    "ukphone": "ˈrefrəns"
+  },
+  {
+    "name": "referendum",
+    "trans": [
+      "n. 全民公投 [re-回+fer带→将问题交回公众]"
+    ],
+    "usphone": "ˌrefəˈrendəm",
+    "ukphone": "ˌrefəˈrendəm"
+  },
+  {
+    "name": "suffer",
+    "trans": [
+      "v. 遭受，受苦 [suf-在下+fer承载→在下面承受]"
+    ],
+    "usphone": "ˈsʌfər",
+    "ukphone": "ˈsʌfə"
+  },
+  {
+    "name": "transfer",
+    "trans": [
+      "v. 转移；调动 [trans-跨越+fer带]",
+      "n. 转让；换乘"
+    ],
+    "usphone": "trænsˈfɜːr",
+    "ukphone": "trænsˈfɜː"
+  },
+  {
+    "name": "fertile",
+    "trans": [
+      "adj. 肥沃的；能生育的 [fer带来/结出+-tile易于…的]"
+    ],
+    "usphone": "ˈfɜːrtl",
+    "ukphone": "ˈfɜːtaɪl"
+  },
+  {
+    "name": "fertilizer",
+    "trans": [
+      "n. 肥料 [fertil肥沃+-ize使+-er表物]"
+    ],
+    "usphone": "ˈfɜːrtəlaɪzər",
+    "ukphone": "ˈfɜːtəlaɪzə"
+  },
+  {
+    "name": "circumference",
+    "trans": [
+      "n. 圆周，周长 [circum-环绕+fer带→绕一圈]"
+    ],
+    "usphone": "sərˈkʌmfərəns",
+    "ukphone": "səˈkʌmfərəns"
+  },
+  {
+    "name": "proliferate",
+    "trans": [
+      "v. 激增，扩散 [proli后代+fer带来+-ate动词后缀]"
+    ],
+    "usphone": "prəˈlɪfəreɪt",
+    "ukphone": "prəˈlɪfəreɪt"
+  },
+  {
+    "name": "vociferous",
+    "trans": [
+      "adj. 大声疾呼的，喧嚷的 [voci声音+fer带+-ous形容词后缀]"
+    ],
+    "usphone": "voʊˈsɪfərəs",
+    "ukphone": "vəˈsɪfərəs"
+  },
+  {
+    "name": "coniferous",
+    "trans": [
+      "adj. 针叶树的，结球果的 [coni球果+fer带有+-ous形容词后缀]"
+    ],
+    "usphone": "kəˈnɪfərəs",
+    "ukphone": "kəˈnɪfərəs"
+  },
+  {
+    "name": "abstract",
+    "trans": [
+      "adj. 抽象的 n. 摘要 v. 提取，概括 [abs-离开+tract拉→从具体中抽离]"
+    ],
+    "usphone": "ˈæbstrækt",
+    "ukphone": "ˈæbstrækt"
+  },
+  {
+    "name": "abstraction",
+    "trans": [
+      "n. 抽象概念；抽象化；提取 [abs-离开+tract拉+-ion名词后缀]"
+    ],
+    "usphone": "æbˈstrækʃən",
+    "ukphone": "æbˈstrækʃən"
+  },
+  {
+    "name": "attract",
+    "trans": [
+      "v. 吸引，引起 [at-(ad-)向+tract拉→拉过来]"
+    ],
+    "usphone": "əˈtrækt",
+    "ukphone": "əˈtrækt"
+  },
+  {
+    "name": "attraction",
+    "trans": [
+      "n. 吸引力；引力；景点 [at-向+tract拉+-ion名词后缀]"
+    ],
+    "usphone": "əˈtrækʃən",
+    "ukphone": "əˈtrækʃən"
+  },
+  {
+    "name": "attractive",
+    "trans": [
+      "adj. 有吸引力的，诱人的 [at-向+tract拉+-ive形容词后缀]"
+    ],
+    "usphone": "əˈtræktɪv",
+    "ukphone": "əˈtræktɪv"
+  },
+  {
+    "name": "contract",
+    "trans": [
+      "n. 合同 v. 收缩；签约；感染(疾病) [con-共同+tract拉→拉到一起]"
+    ],
+    "usphone": "ˈkɑːntrækt",
+    "ukphone": "ˈkɒntrækt"
+  },
+  {
+    "name": "contraction",
+    "trans": [
+      "n. 收缩，紧缩；缩略形式 [con-共同+tract拉+-ion名词后缀]"
+    ],
+    "usphone": "kənˈtrækʃən",
+    "ukphone": "kənˈtrækʃən"
+  },
+  {
+    "name": "contractor",
+    "trans": [
+      "n. 承包商，承包人 [con-共同+tract拉+-or人→订合同者]"
+    ],
+    "usphone": "ˈkɑːntræktər",
+    "ukphone": "kənˈtræktə"
+  },
+  {
+    "name": "contractual",
+    "trans": [
+      "adj. 合同的，契约规定的 [contract合同+-ual形容词后缀]"
+    ],
+    "usphone": "kənˈtræktʃuəl",
+    "ukphone": "kənˈtræktʃuəl"
+  },
+  {
+    "name": "distract",
+    "trans": [
+      "v. 使分心，转移注意力 [dis-分开+tract拉→把心思拉开]"
+    ],
+    "usphone": "dɪˈstrækt",
+    "ukphone": "dɪˈstrækt"
+  },
+  {
+    "name": "distraction",
+    "trans": [
+      "n. 分散注意力的事物；消遣 [dis-分开+tract拉+-ion名词后缀]"
+    ],
+    "usphone": "dɪˈstrækʃən",
+    "ukphone": "dɪˈstrækʃən"
+  },
+  {
+    "name": "extract",
+    "trans": [
+      "v. 提取，拔出 n. 摘录；提取物 [ex-出+tract拉→拉出]"
+    ],
+    "usphone": "ɪkˈstrækt",
+    "ukphone": "ɪkˈstrækt"
+  },
+  {
+    "name": "extraction",
+    "trans": [
+      "n. 提取，开采；拔出；血统 [ex-出+tract拉+-ion名词后缀]"
+    ],
+    "usphone": "ɪkˈstrækʃən",
+    "ukphone": "ɪkˈstrækʃən"
+  },
+  {
+    "name": "retract",
+    "trans": [
+      "v. 撤回，收回；缩回 [re-回+tract拉→拉回]"
+    ],
+    "usphone": "rɪˈtrækt",
+    "ukphone": "rɪˈtrækt"
+  },
+  {
+    "name": "retraction",
+    "trans": [
+      "n. 撤回，撤销声明；缩回 [re-回+tract拉+-ion名词后缀]"
+    ],
+    "usphone": "rɪˈtrækʃən",
+    "ukphone": "rɪˈtrækʃən"
+  },
+  {
+    "name": "subtract",
+    "trans": [
+      "v. 减去，扣除 [sub-下+tract拉→从下面抽走]"
+    ],
+    "usphone": "səbˈtrækt",
+    "ukphone": "səbˈtrækt"
+  },
+  {
+    "name": "subtraction",
+    "trans": [
+      "n. 减法；减去 [sub-下+tract拉+-ion名词后缀]"
+    ],
+    "usphone": "səbˈtrækʃən",
+    "ukphone": "səbˈtrækʃən"
+  },
+  {
+    "name": "detract",
+    "trans": [
+      "v. 减损，降低(价值或声誉) [de-向下+tract拉]"
+    ],
+    "usphone": "dɪˈtrækt",
+    "ukphone": "dɪˈtrækt"
+  },
+  {
+    "name": "protract",
+    "trans": [
+      "v. 拖延，延长 [pro-向前+tract拉→往前拖]"
+    ],
+    "usphone": "proʊˈtrækt",
+    "ukphone": "prəˈtrækt"
+  },
+  {
+    "name": "protracted",
+    "trans": [
+      "adj. 旷日持久的，拖延的 [pro-向前+tract拉+-ed形容词后缀]"
+    ],
+    "usphone": "proʊˈtræktɪd",
+    "ukphone": "prəˈtræktɪd"
+  },
+  {
+    "name": "tractor",
+    "trans": [
+      "n. 拖拉机；牵引车 [tract拉+-or表物]"
+    ],
+    "usphone": "ˈtræktər",
+    "ukphone": "ˈtræktə"
+  },
+  {
+    "name": "traction",
+    "trans": [
+      "n. 牵引力；抓地力；关注度 [tract拉+-ion名词后缀]"
+    ],
+    "usphone": "ˈtrækʃən",
+    "ukphone": "ˈtrækʃən"
+  },
+  {
+    "name": "tractable",
+    "trans": [
+      "adj. 易处理的；温顺的 [tract拉+-able可→拉得动的]"
+    ],
+    "usphone": "ˈtræktəbəl",
+    "ukphone": "ˈtræktəbəl"
+  },
+  {
+    "name": "intractable",
+    "trans": [
+      "adj. 棘手的；难驾驭的 [in-不+tract拉+-able可→拉不动的]"
+    ],
+    "usphone": "ɪnˈtræktəbəl",
+    "ukphone": "ɪnˈtræktəbəl"
+  },
+  {
+    "name": "press",
+    "trans": [
+      "v. 压，按；催促；n. 新闻界，出版社 [press压]"
+    ],
+    "usphone": "prɛs",
+    "ukphone": "pres"
+  },
+  {
+    "name": "pressure",
+    "trans": [
+      "n. 压力，压强；v. 迫使 [press压+-ure名词后缀]"
+    ],
+    "usphone": "ˈprɛʃər",
+    "ukphone": "ˈpreʃə"
+  },
+  {
+    "name": "pressing",
+    "trans": [
+      "adj. 紧迫的，迫切的 [press压+-ing→压在眼前的]"
+    ],
+    "usphone": "ˈprɛsɪŋ",
+    "ukphone": "ˈpresɪŋ"
+  },
+  {
+    "name": "compress",
+    "trans": [
+      "v. 压缩，压紧 [com-一起+press压]"
+    ],
+    "usphone": "kəmˈprɛs",
+    "ukphone": "kəmˈpres"
+  },
+  {
+    "name": "compression",
+    "trans": [
+      "n. 压缩，压紧 [com-一起+press压+-ion名词后缀]"
+    ],
+    "usphone": "kəmˈprɛʃən",
+    "ukphone": "kəmˈpreʃn"
+  },
+  {
+    "name": "compressor",
+    "trans": [
+      "n. 压缩机 [com-一起+press压+-or表物]"
+    ],
+    "usphone": "kəmˈprɛsər",
+    "ukphone": "kəmˈpresə"
+  },
+  {
+    "name": "decompress",
+    "trans": [
+      "v. 解压，减压 [de-解除+compress压缩]"
+    ],
+    "usphone": "ˌdiːkəmˈprɛs",
+    "ukphone": "ˌdiːkəmˈpres"
+  },
+  {
+    "name": "depress",
+    "trans": [
+      "v. 使沮丧；使萧条；按下 [de-向下+press压]"
+    ],
+    "usphone": "dɪˈprɛs",
+    "ukphone": "dɪˈpres"
+  },
+  {
+    "name": "depression",
+    "trans": [
+      "n. 抑郁症，沮丧；经济萧条 [de-向下+press压+-ion名词后缀]"
+    ],
+    "usphone": "dɪˈprɛʃən",
+    "ukphone": "dɪˈpreʃn"
+  },
+  {
+    "name": "express",
+    "trans": [
+      "v. 表达；adj. 快速的；n. 快车，快递 [ex-向外+press压]"
+    ],
+    "usphone": "ɪkˈsprɛs",
+    "ukphone": "ɪkˈspres"
+  },
+  {
+    "name": "expression",
+    "trans": [
+      "n. 表达；表情；措辞 [ex-向外+press压+-ion名词后缀]"
+    ],
+    "usphone": "ɪkˈsprɛʃən",
+    "ukphone": "ɪkˈspreʃn"
+  },
+  {
+    "name": "expressive",
+    "trans": [
+      "adj. 富于表现力的，意味深长的 [express表达+-ive形容词后缀]"
+    ],
+    "usphone": "ɪkˈsprɛsɪv",
+    "ukphone": "ɪkˈspresɪv"
+  },
+  {
+    "name": "expressly",
+    "trans": [
+      "adv. 明确地；特意地 [express明确的+-ly副词后缀]"
+    ],
+    "usphone": "ɪkˈsprɛsli",
+    "ukphone": "ɪkˈspresli"
+  },
+  {
+    "name": "impress",
+    "trans": [
+      "v. 给…留下深刻印象；印 [im-进入+press压]"
+    ],
+    "usphone": "ɪmˈprɛs",
+    "ukphone": "ɪmˈpres"
+  },
+  {
+    "name": "impression",
+    "trans": [
+      "n. 印象；印记 [im-进入+press压+-ion名词后缀]"
+    ],
+    "usphone": "ɪmˈprɛʃən",
+    "ukphone": "ɪmˈpreʃn"
+  },
+  {
+    "name": "impressive",
+    "trans": [
+      "adj. 给人深刻印象的，令人钦佩的 [impress留下印象+-ive形容词后缀]"
+    ],
+    "usphone": "ɪmˈprɛsɪv",
+    "ukphone": "ɪmˈpresɪv"
+  },
+  {
+    "name": "impressionable",
+    "trans": [
+      "adj. 易受影响的 [impression印象+-able易于…的]"
+    ],
+    "usphone": "ɪmˈprɛʃənəbəl",
+    "ukphone": "ɪmˈpreʃənəbl"
+  },
+  {
+    "name": "oppress",
+    "trans": [
+      "v. 压迫，压制；使苦恼 [op-对着+press压]"
+    ],
+    "usphone": "əˈprɛs",
+    "ukphone": "əˈpres"
+  },
+  {
+    "name": "oppression",
+    "trans": [
+      "n. 压迫，压制 [op-对着+press压+-ion名词后缀]"
+    ],
+    "usphone": "əˈprɛʃən",
+    "ukphone": "əˈpreʃn"
+  },
+  {
+    "name": "oppressive",
+    "trans": [
+      "adj. 压迫的；闷热难耐的 [oppress压迫+-ive形容词后缀]"
+    ],
+    "usphone": "əˈprɛsɪv",
+    "ukphone": "əˈpresɪv"
+  },
+  {
+    "name": "repress",
+    "trans": [
+      "v. 抑制(情感)；镇压 [re-向后+press压]"
+    ],
+    "usphone": "rɪˈprɛs",
+    "ukphone": "rɪˈpres"
+  },
+  {
+    "name": "irrepressible",
+    "trans": [
+      "adj. 抑制不住的，劲头十足的 [ir-不+repress抑制+-ible能…的]"
+    ],
+    "usphone": "ˌɪrɪˈprɛsəbəl",
+    "ukphone": "ˌɪrɪˈpresəbl"
+  },
+  {
+    "name": "suppress",
+    "trans": [
+      "v. 镇压；抑制；隐瞒 [sup-向下+press压]"
+    ],
+    "usphone": "səˈprɛs",
+    "ukphone": "səˈpres"
+  },
+  {
+    "name": "suppression",
+    "trans": [
+      "n. 镇压；抑制；隐瞒 [sup-向下+press压+-ion名词后缀]"
+    ],
+    "usphone": "səˈprɛʃən",
+    "ukphone": "səˈpreʃn"
+  },
+  {
+    "name": "admit",
+    "trans": [
+      "v. 承认；准许进入 [ad-向+mit放→放进来]"
+    ],
+    "usphone": "ədˈmɪt",
+    "ukphone": "ədˈmɪt"
+  },
+  {
+    "name": "admission",
+    "trans": [
+      "n. 准许进入；入场费；承认 [ad-向+miss放+-ion名词]"
+    ],
+    "usphone": "ədˈmɪʃən",
+    "ukphone": "ədˈmɪʃən"
+  },
+  {
+    "name": "commit",
+    "trans": [
+      "v. 犯（罪）；承诺，投入；托付 [com-共同/加强+mit送→交付出去]"
+    ],
+    "usphone": "kəˈmɪt",
+    "ukphone": "kəˈmɪt"
+  },
+  {
+    "name": "committee",
+    "trans": [
+      "n. 委员会 [commit托付+-ee被…者→受托的人]"
+    ],
+    "usphone": "kəˈmɪti",
+    "ukphone": "kəˈmɪti"
+  },
+  {
+    "name": "commission",
+    "trans": [
+      "n. 委员会；佣金 v. 委托 [com-加强+miss送+-ion→交付任务]"
+    ],
+    "usphone": "kəˈmɪʃən",
+    "ukphone": "kəˈmɪʃən"
+  },
+  {
+    "name": "emit",
+    "trans": [
+      "v. 发出，排放（光、热、气体）[e-出+mit送]"
+    ],
+    "usphone": "iˈmɪt",
+    "ukphone": "ɪˈmɪt"
+  },
+  {
+    "name": "emission",
+    "trans": [
+      "n. 排放；排放物 [e-出+miss送+-ion名词]"
+    ],
+    "usphone": "iˈmɪʃən",
+    "ukphone": "ɪˈmɪʃən"
+  },
+  {
+    "name": "omit",
+    "trans": [
+      "v. 省略；遗漏 [ob-离开/向外(缩为o-)+mit放→放到一边]"
+    ],
+    "usphone": "oʊˈmɪt",
+    "ukphone": "əˈmɪt"
+  },
+  {
+    "name": "omission",
+    "trans": [
+      "n. 省略；遗漏 [o-离开+miss放+-ion名词]"
+    ],
+    "usphone": "oʊˈmɪʃən",
+    "ukphone": "əˈmɪʃən"
+  },
+  {
+    "name": "permit",
+    "trans": [
+      "v. 允许 n. 许可证 [per-通过+mit放→放行]"
+    ],
+    "usphone": "pərˈmɪt",
+    "ukphone": "pəˈmɪt"
+  },
+  {
+    "name": "permission",
+    "trans": [
+      "n. 许可，准许 [per-通过+miss放+-ion名词]"
+    ],
+    "usphone": "pərˈmɪʃən",
+    "ukphone": "pəˈmɪʃən"
+  },
+  {
+    "name": "submit",
+    "trans": [
+      "v. 提交；屈服 [sub-在下+mit送→从下呈上]"
+    ],
+    "usphone": "səbˈmɪt",
+    "ukphone": "səbˈmɪt"
+  },
+  {
+    "name": "submissive",
+    "trans": [
+      "adj. 顺从的，服从的 [sub-在下+miss放+-ive形容词]"
+    ],
+    "usphone": "səbˈmɪsɪv",
+    "ukphone": "səbˈmɪsɪv"
+  },
+  {
+    "name": "transmit",
+    "trans": [
+      "v. 传送；传播；传染 [trans-跨越+mit送]"
+    ],
+    "usphone": "trænzˈmɪt",
+    "ukphone": "trænzˈmɪt"
+  },
+  {
+    "name": "transmission",
+    "trans": [
+      "n. 传输；传播；变速器 [trans-跨越+miss送+-ion名词]"
+    ],
+    "usphone": "trænzˈmɪʃən",
+    "ukphone": "trænzˈmɪʃən"
+  },
+  {
+    "name": "dismiss",
+    "trans": [
+      "v. 解雇；解散；不予考虑 [dis-分开+miss送→送走]"
+    ],
+    "usphone": "dɪsˈmɪs",
+    "ukphone": "dɪsˈmɪs"
+  },
+  {
+    "name": "mission",
+    "trans": [
+      "n. 使命；任务；使团 [miss派送+-ion名词]"
+    ],
+    "usphone": "ˈmɪʃən",
+    "ukphone": "ˈmɪʃən"
+  },
+  {
+    "name": "missile",
+    "trans": [
+      "n. 导弹；投掷物 [miss投送+-ile物]"
+    ],
+    "usphone": "ˈmɪsəl",
+    "ukphone": "ˈmɪsaɪl"
+  },
+  {
+    "name": "promise",
+    "trans": [
+      "v./n. 承诺，许诺 [pro-向前+mis送→预先送出话语]"
+    ],
+    "usphone": "ˈprɑːmɪs",
+    "ukphone": "ˈprɒmɪs"
+  },
+  {
+    "name": "compromise",
+    "trans": [
+      "v./n. 妥协，折中 v. 危及 [com-共同+promise承诺→双方共同承诺]"
+    ],
+    "usphone": "ˈkɑːmprəmaɪz",
+    "ukphone": "ˈkɒmprəmaɪz"
+  },
+  {
+    "name": "premise",
+    "trans": [
+      "n. 前提；(premises)经营场所 [pre-前+mis放→放在前面的]"
+    ],
+    "usphone": "ˈpremɪs",
+    "ukphone": "ˈpremɪs"
+  },
+  {
+    "name": "surmise",
+    "trans": [
+      "v./n. 推测，猜测 [sur-在上+mis放→把想法加上去]"
+    ],
+    "usphone": "sərˈmaɪz",
+    "ukphone": "səˈmaɪz"
+  },
+  {
+    "name": "intermittent",
+    "trans": [
+      "adj. 间歇的，断断续续的 [inter-之间+mitt放+-ent→中间放开]"
+    ],
+    "usphone": "ˌɪntərˈmɪtənt",
+    "ukphone": "ˌɪntəˈmɪtənt"
+  },
+  {
+    "name": "remit",
+    "trans": [
+      "v. 汇款；免除 n. 职权范围 [re-回+mit送→送回]"
+    ],
+    "usphone": "rɪˈmɪt",
+    "ukphone": "rɪˈmɪt"
+  },
+  {
+    "name": "cede",
+    "trans": [
+      "v. 割让，让出 [ced走/让→让出]"
+    ],
+    "usphone": "siːd",
+    "ukphone": "siːd"
+  },
+  {
+    "name": "concede",
+    "trans": [
+      "v. （勉强）承认；让步 [con-完全+cede让]"
+    ],
+    "usphone": "kənˈsiːd",
+    "ukphone": "kənˈsiːd"
+  },
+  {
+    "name": "concession",
+    "trans": [
+      "n. 让步；特许权 [con-完全+cess让+-ion名词后缀]"
+    ],
+    "usphone": "kənˈseʃn",
+    "ukphone": "kənˈseʃn"
+  },
+  {
+    "name": "exceed",
+    "trans": [
+      "v. 超过，超出 [ex-出+ceed走→走出界限]"
+    ],
+    "usphone": "ɪkˈsiːd",
+    "ukphone": "ɪkˈsiːd"
+  },
+  {
+    "name": "excess",
+    "trans": [
+      "n. 过量，超额 adj. 过量的 [ex-出+cess走]"
+    ],
+    "usphone": "ɪkˈses",
+    "ukphone": "ɪkˈses"
+  },
+  {
+    "name": "excessive",
+    "trans": [
+      "adj. 过度的，过分的 [ex-出+cess走+-ive形容词后缀]"
+    ],
+    "usphone": "ɪkˈsesɪv",
+    "ukphone": "ɪkˈsesɪv"
+  },
+  {
+    "name": "precede",
+    "trans": [
+      "v. 先于，在……之前 [pre-前+cede走]"
+    ],
+    "usphone": "prɪˈsiːd",
+    "ukphone": "prɪˈsiːd"
+  },
+  {
+    "name": "precedent",
+    "trans": [
+      "n. 先例，判例 [pre-前+ced走+-ent名词后缀]"
+    ],
+    "usphone": "ˈpresɪdənt",
+    "ukphone": "ˈpresɪdənt"
+  },
+  {
+    "name": "unprecedented",
+    "trans": [
+      "adj. 史无前例的，空前的 [un-无+precedent先例+-ed]"
+    ],
+    "usphone": "ʌnˈpresɪdentɪd",
+    "ukphone": "ʌnˈpresɪdentɪd"
+  },
+  {
+    "name": "predecessor",
+    "trans": [
+      "n. 前任；前身 [pre-前+de-离开+cess走+-or人/物]"
+    ],
+    "usphone": "ˈpredəsesər",
+    "ukphone": "ˈpriːdɪsesə"
+  },
+  {
+    "name": "proceed",
+    "trans": [
+      "v. 继续进行；前进 [pro-向前+ceed走]"
+    ],
+    "usphone": "proʊˈsiːd",
+    "ukphone": "prəˈsiːd"
+  },
+  {
+    "name": "procedure",
+    "trans": [
+      "n. 程序，步骤 [pro-向前+ced走+-ure名词后缀]"
+    ],
+    "usphone": "prəˈsiːdʒər",
+    "ukphone": "prəˈsiːdʒə"
+  },
+  {
+    "name": "process",
+    "trans": [
+      "n. 过程 v. 加工，处理 [pro-向前+cess走]"
+    ],
+    "usphone": "ˈprɑːses",
+    "ukphone": "ˈprəʊses"
+  },
+  {
+    "name": "recede",
+    "trans": [
+      "v. 后退；逐渐减弱 [re-向后+cede走]"
+    ],
+    "usphone": "rɪˈsiːd",
+    "ukphone": "rɪˈsiːd"
+  },
+  {
+    "name": "recession",
+    "trans": [
+      "n. 经济衰退；后退 [re-向后+cess走+-ion名词后缀]"
+    ],
+    "usphone": "rɪˈseʃn",
+    "ukphone": "rɪˈseʃn"
+  },
+  {
+    "name": "succeed",
+    "trans": [
+      "v. 成功；继任 [suc-在下/随后+ceed走→跟着上来]"
+    ],
+    "usphone": "səkˈsiːd",
+    "ukphone": "səkˈsiːd"
+  },
+  {
+    "name": "succession",
+    "trans": [
+      "n. 连续；继任，继承 [suc-随后+cess走+-ion名词后缀]"
+    ],
+    "usphone": "səkˈseʃn",
+    "ukphone": "səkˈseʃn"
+  },
+  {
+    "name": "successive",
+    "trans": [
+      "adj. 连续的，接连的 [suc-随后+cess走+-ive形容词后缀]"
+    ],
+    "usphone": "səkˈsesɪv",
+    "ukphone": "səkˈsesɪv"
+  },
+  {
+    "name": "access",
+    "trans": [
+      "n. 通道；使用权 v. 访问，存取 [ac-朝向+cess走]"
+    ],
+    "usphone": "ˈækses",
+    "ukphone": "ˈækses"
+  },
+  {
+    "name": "accessible",
+    "trans": [
+      "adj. 可到达的；易获得的 [ac-朝向+cess走+-ible可……的]"
+    ],
+    "usphone": "əkˈsesəbl",
+    "ukphone": "əkˈsesəbl"
+  },
+  {
+    "name": "intercede",
+    "trans": [
+      "v. 调解，代为求情 [inter-之间+cede走]"
+    ],
+    "usphone": "ˌɪntərˈsiːd",
+    "ukphone": "ˌɪntəˈsiːd"
+  },
+  {
+    "name": "secede",
+    "trans": [
+      "v. 脱离，退出（组织或国家） [se-分开+cede走]"
+    ],
+    "usphone": "sɪˈsiːd",
+    "ukphone": "sɪˈsiːd"
+  },
+  {
+    "name": "ancestor",
+    "trans": [
+      "n. 祖先，祖宗 [an(te)-前+cest走+-or人→先行者]"
+    ],
+    "usphone": "ˈænsestər",
+    "ukphone": "ˈænsestə"
+  },
+  {
+    "name": "incessant",
+    "trans": [
+      "adj. 不停的，持续不断的 [in-不+cess停止（由走/退让引申）+-ant形容词后缀]"
+    ],
+    "usphone": "ɪnˈsesnt",
+    "ukphone": "ɪnˈsesnt"
+  },
+  {
+    "name": "adverse",
+    "trans": [
+      "adj. 不利的，有害的 [ad-向+vers转→转而相对]"
+    ],
+    "usphone": "ædˈvɜːrs",
+    "ukphone": "ˈædvɜːs"
+  },
+  {
+    "name": "adversary",
+    "trans": [
+      "n. 对手，敌手 [ad-向+vers转+-ary人→转向对抗者]"
+    ],
+    "usphone": "ˈædvərseri",
+    "ukphone": "ˈædvəsəri"
+  },
+  {
+    "name": "adversity",
+    "trans": [
+      "n. 逆境，不幸 [ad-向+vers转+-ity名词后缀]"
+    ],
+    "usphone": "ədˈvɜːrsəti",
+    "ukphone": "ədˈvɜːsəti"
+  },
+  {
+    "name": "anniversary",
+    "trans": [
+      "n. 周年纪念日 [anni年+vers转+-ary→年年轮转]"
+    ],
+    "usphone": "ˌænɪˈvɜːrsəri",
+    "ukphone": "ˌænɪˈvɜːsəri"
+  },
+  {
+    "name": "averse",
+    "trans": [
+      "adj. 反感的，不愿意的 [a-离开+vers转→转身避开]"
+    ],
+    "usphone": "əˈvɜːrs",
+    "ukphone": "əˈvɜːs"
+  },
+  {
+    "name": "aversion",
+    "trans": [
+      "n. 厌恶，反感 [a-离开+vers转+-ion名词后缀]"
+    ],
+    "usphone": "əˈvɜːrʒn",
+    "ukphone": "əˈvɜːʃn"
+  },
+  {
+    "name": "avert",
+    "trans": [
+      "v. 避免，防止；移开（目光） [a-离开+vert转]"
+    ],
+    "usphone": "əˈvɜːrt",
+    "ukphone": "əˈvɜːt"
+  },
+  {
+    "name": "controversy",
+    "trans": [
+      "n. 争议，论战 [contro-相反+vers转→转向对立面]"
+    ],
+    "usphone": "ˈkɑːntrəvɜːrsi",
+    "ukphone": "ˈkɒntrəvɜːsi"
+  },
+  {
+    "name": "controversial",
+    "trans": [
+      "adj. 有争议的 [contro-相反+vers转+-ial形容词后缀]"
+    ],
+    "usphone": "ˌkɑːntrəˈvɜːrʃl",
+    "ukphone": "ˌkɒntrəˈvɜːʃl"
+  },
+  {
+    "name": "converse",
+    "trans": [
+      "v. 交谈 [con-共同+vers转→来回交往]",
+      "adj. 相反的"
+    ],
+    "usphone": "kənˈvɜːrs",
+    "ukphone": "kənˈvɜːs"
+  },
+  {
+    "name": "conversation",
+    "trans": [
+      "n. 谈话，会话 [con-共同+vers转+-ation名词后缀]"
+    ],
+    "usphone": "ˌkɑːnvərˈseɪʃn",
+    "ukphone": "ˌkɒnvəˈseɪʃn"
+  },
+  {
+    "name": "convert",
+    "trans": [
+      "v. 转变，转换；使改变信仰 [con-完全+vert转]"
+    ],
+    "usphone": "kənˈvɜːrt",
+    "ukphone": "kənˈvɜːt"
+  },
+  {
+    "name": "diverse",
+    "trans": [
+      "adj. 多样的，不同的 [di-分开+vers转→转向各方]"
+    ],
+    "usphone": "daɪˈvɜːrs",
+    "ukphone": "daɪˈvɜːs"
+  },
+  {
+    "name": "diversity",
+    "trans": [
+      "n. 多样性 [di-分开+vers转+-ity名词后缀]"
+    ],
+    "usphone": "daɪˈvɜːrsəti",
+    "ukphone": "daɪˈvɜːsəti"
+  },
+  {
+    "name": "divert",
+    "trans": [
+      "v. 使转向；转移注意力 [di-分开+vert转]"
+    ],
+    "usphone": "daɪˈvɜːrt",
+    "ukphone": "daɪˈvɜːt"
+  },
+  {
+    "name": "extrovert",
+    "trans": [
+      "n. 性格外向者 [extro-向外+vert转]"
+    ],
+    "usphone": "ˈekstrəvɜːrt",
+    "ukphone": "ˈekstrəvɜːt"
+  },
+  {
+    "name": "introvert",
+    "trans": [
+      "n. 性格内向者 [intro-向内+vert转]"
+    ],
+    "usphone": "ˈɪntrəvɜːrt",
+    "ukphone": "ˈɪntrəvɜːt"
+  },
+  {
+    "name": "invert",
+    "trans": [
+      "v. 使倒置，使颠倒 [in-向内+vert转→翻转]"
+    ],
+    "usphone": "ɪnˈvɜːrt",
+    "ukphone": "ɪnˈvɜːt"
+  },
+  {
+    "name": "revert",
+    "trans": [
+      "v. 恢复，回到（原状） [re-回+vert转]"
+    ],
+    "usphone": "rɪˈvɜːrt",
+    "ukphone": "rɪˈvɜːt"
+  },
+  {
+    "name": "reverse",
+    "trans": [
+      "v. 颠倒，逆转 [re-回+vers转]",
+      "adj. 相反的"
+    ],
+    "usphone": "rɪˈvɜːrs",
+    "ukphone": "rɪˈvɜːs"
+  },
+  {
+    "name": "subvert",
+    "trans": [
+      "v. 颠覆，推翻 [sub-在下+vert转→从底下翻转]"
+    ],
+    "usphone": "səbˈvɜːrt",
+    "ukphone": "səbˈvɜːt"
+  },
+  {
+    "name": "versatile",
+    "trans": [
+      "adj. 多才多艺的；多用途的 [vers转+-atile易于…的→转得灵活]"
+    ],
+    "usphone": "ˈvɜːrsətl",
+    "ukphone": "ˈvɜːsətaɪl"
+  },
+  {
+    "name": "version",
+    "trans": [
+      "n. 版本；说法 [vers转+-ion→转换出的形式]"
+    ],
+    "usphone": "ˈvɜːrʒn",
+    "ukphone": "ˈvɜːʃn"
+  },
+  {
+    "name": "vertical",
+    "trans": [
+      "adj. 垂直的 [vert转+-ical→原指天体旋转的顶点方向]"
+    ],
+    "usphone": "ˈvɜːrtɪkl",
+    "ukphone": "ˈvɜːtɪkl"
+  },
+  {
+    "name": "compose",
+    "trans": [
+      "v. 组成，构成；创作（乐曲）[com-共同+pos放]"
+    ],
+    "usphone": "kəmˈpoʊz",
+    "ukphone": "kəmˈpəʊz"
+  },
+  {
+    "name": "composition",
+    "trans": [
+      "n. 构成，成分；作品，作文 [com-共同+pos放+-ition名词后缀]"
+    ],
+    "usphone": "ˌkɑːmpəˈzɪʃn",
+    "ukphone": "ˌkɒmpəˈzɪʃn"
+  },
+  {
+    "name": "composite",
+    "trans": [
+      "adj. 合成的，复合的 n. 合成物 [com-共同+pos放+-ite]"
+    ],
+    "usphone": "kəmˈpɑːzət",
+    "ukphone": "ˈkɒmpəzɪt"
+  },
+  {
+    "name": "composure",
+    "trans": [
+      "n. 镇静，沉着 [com-共同+pos放+-ure→把心绪放在一起]"
+    ],
+    "usphone": "kəmˈpoʊʒər",
+    "ukphone": "kəmˈpəʊʒə"
+  },
+  {
+    "name": "component",
+    "trans": [
+      "n. 组成部分，部件 adj. 组成的 [com-共同+pon放+-ent]"
+    ],
+    "usphone": "kəmˈpoʊnənt",
+    "ukphone": "kəmˈpəʊnənt"
+  },
+  {
+    "name": "compound",
+    "trans": [
+      "n. 化合物，复合物 adj. 复合的 v. 加重 [com-共同+pound(=pon)放]"
+    ],
+    "usphone": "ˈkɑːmpaʊnd",
+    "ukphone": "ˈkɒmpaʊnd"
+  },
+  {
+    "name": "deposit",
+    "trans": [
+      "n. 存款，押金；沉积物 v. 存放，沉积 [de-向下+pos放]"
+    ],
+    "usphone": "dɪˈpɑːzɪt",
+    "ukphone": "dɪˈpɒzɪt"
+  },
+  {
+    "name": "depose",
+    "trans": [
+      "v. 罢免，废黜 [de-向下+pos放→从高位放下]"
+    ],
+    "usphone": "dɪˈpoʊz",
+    "ukphone": "dɪˈpəʊz"
+  },
+  {
+    "name": "dispose",
+    "trans": [
+      "v. 处理，处置（与of连用）；布置 [dis-分开+pos放]"
+    ],
+    "usphone": "dɪˈspoʊz",
+    "ukphone": "dɪˈspəʊz"
+  },
+  {
+    "name": "disposal",
+    "trans": [
+      "n. 处理，清除；支配权 [dis-分开+pos放+-al名词后缀]"
+    ],
+    "usphone": "dɪˈspoʊzl",
+    "ukphone": "dɪˈspəʊzl"
+  },
+  {
+    "name": "disposition",
+    "trans": [
+      "n. 性情，倾向；部署 [dis-分开+pos放+-ition]"
+    ],
+    "usphone": "ˌdɪspəˈzɪʃn",
+    "ukphone": "ˌdɪspəˈzɪʃn"
+  },
+  {
+    "name": "expose",
+    "trans": [
+      "v. 暴露，揭露；使接触 [ex-向外+pos放]"
+    ],
+    "usphone": "ɪkˈspoʊz",
+    "ukphone": "ɪkˈspəʊz"
+  },
+  {
+    "name": "exposure",
+    "trans": [
+      "n. 暴露，接触；曝光 [ex-向外+pos放+-ure]"
+    ],
+    "usphone": "ɪkˈspoʊʒər",
+    "ukphone": "ɪkˈspəʊʒə"
+  },
+  {
+    "name": "exponent",
+    "trans": [
+      "n. 倡导者，拥护者；指数 [ex-向外+pon放+-ent]"
+    ],
+    "usphone": "ɪkˈspoʊnənt",
+    "ukphone": "ɪkˈspəʊnənt"
+  },
+  {
+    "name": "impose",
+    "trans": [
+      "v. 强加；征收（税款）[im-在上+pos放]"
+    ],
+    "usphone": "ɪmˈpoʊz",
+    "ukphone": "ɪmˈpəʊz"
+  },
+  {
+    "name": "oppose",
+    "trans": [
+      "v. 反对，对抗 [op-相反+pos放]"
+    ],
+    "usphone": "əˈpoʊz",
+    "ukphone": "əˈpəʊz"
+  },
+  {
+    "name": "opponent",
+    "trans": [
+      "n. 对手，反对者 [op-相反+pon放+-ent表人]"
+    ],
+    "usphone": "əˈpoʊnənt",
+    "ukphone": "əˈpəʊnənt"
+  },
+  {
+    "name": "propose",
+    "trans": [
+      "v. 提议，建议；求婚 [pro-向前+pos放]"
+    ],
+    "usphone": "prəˈpoʊz",
+    "ukphone": "prəˈpəʊz"
+  },
+  {
+    "name": "proponent",
+    "trans": [
+      "n. 支持者，倡导者 [pro-向前+pon放+-ent表人]"
+    ],
+    "usphone": "prəˈpoʊnənt",
+    "ukphone": "prəˈpəʊnənt"
+  },
+  {
+    "name": "postpone",
+    "trans": [
+      "v. 推迟，延期 [post-后+pon放]"
+    ],
+    "usphone": "poʊˈspoʊn",
+    "ukphone": "pəˈspəʊn"
+  },
+  {
+    "name": "suppose",
+    "trans": [
+      "v. 假定，认为 [sup-下+pos放→放在下面作前提]"
+    ],
+    "usphone": "səˈpoʊz",
+    "ukphone": "səˈpəʊz"
+  },
+  {
+    "name": "superimpose",
+    "trans": [
+      "v. 叠加，使重叠 [super-上+im-在上+pos放]"
+    ],
+    "usphone": "ˌsuːpərɪmˈpoʊz",
+    "ukphone": "ˌsuːpərɪmˈpəʊz"
+  },
+  {
+    "name": "juxtapose",
+    "trans": [
+      "v. 并置，并列 [juxta-靠近+pos放]"
+    ],
+    "usphone": "ˌdʒʌkstəˈpoʊz",
+    "ukphone": "ˌdʒʌkstəˈpəʊz"
+  },
+  {
+    "name": "transpose",
+    "trans": [
+      "v. 调换，使换位；移调 [trans-跨越+pos放]"
+    ],
+    "usphone": "trænˈspoʊz",
+    "ukphone": "trænˈspəʊz"
+  },
+  {
+    "name": "ascribe",
+    "trans": [
+      "v. 把…归因于；认为…属于 [a-(ad-)向+scribe写→写到某人名下]"
+    ],
+    "usphone": "əˈskraɪb",
+    "ukphone": "əˈskraɪb"
+  },
+  {
+    "name": "describe",
+    "trans": [
+      "v. 描述，描写；形容 [de-下+scribe写→写下来]"
+    ],
+    "usphone": "dɪˈskraɪb",
+    "ukphone": "dɪˈskraɪb"
+  },
+  {
+    "name": "description",
+    "trans": [
+      "n. 描述，描写；种类 [de-下+script写+-ion名词后缀]"
+    ],
+    "usphone": "dɪˈskrɪpʃn",
+    "ukphone": "dɪˈskrɪpʃn"
+  },
+  {
+    "name": "descriptive",
+    "trans": [
+      "adj. 描写的，叙述的 [de-下+script写+-ive形容词后缀]"
+    ],
+    "usphone": "dɪˈskrɪptɪv",
+    "ukphone": "dɪˈskrɪptɪv"
+  },
+  {
+    "name": "inscribe",
+    "trans": [
+      "v. 刻，题写；铭记 [in-在上面+scribe写]"
+    ],
+    "usphone": "ɪnˈskraɪb",
+    "ukphone": "ɪnˈskraɪb"
+  },
+  {
+    "name": "inscription",
+    "trans": [
+      "n. 铭文，碑文；题词 [in-在上面+script写+-ion名词后缀]"
+    ],
+    "usphone": "ɪnˈskrɪpʃn",
+    "ukphone": "ɪnˈskrɪpʃn"
+  },
+  {
+    "name": "prescribe",
+    "trans": [
+      "v. 开处方；规定 [pre-预先+scribe写]"
+    ],
+    "usphone": "prɪˈskraɪb",
+    "ukphone": "prɪˈskraɪb"
+  },
+  {
+    "name": "prescription",
+    "trans": [
+      "n. 处方，药方；对策 [pre-预先+script写+-ion名词后缀]"
+    ],
+    "usphone": "prɪˈskrɪpʃn",
+    "ukphone": "prɪˈskrɪpʃn"
+  },
+  {
+    "name": "proscribe",
+    "trans": [
+      "v. 禁止，取缔 [pro-在前面、公开+scribe写→公布禁令]"
+    ],
+    "usphone": "proʊˈskraɪb",
+    "ukphone": "prəˈskraɪb"
+  },
+  {
+    "name": "subscribe",
+    "trans": [
+      "v. 订阅，订购；捐助；赞同 (to) [sub-下+scribe写→在下方签名]"
+    ],
+    "usphone": "səbˈskraɪb",
+    "ukphone": "səbˈskraɪb"
+  },
+  {
+    "name": "subscription",
+    "trans": [
+      "n. 订阅，订购费；会员费；捐款 [sub-下+script写+-ion名词后缀]"
+    ],
+    "usphone": "səbˈskrɪpʃn",
+    "ukphone": "səbˈskrɪpʃn"
+  },
+  {
+    "name": "transcribe",
+    "trans": [
+      "v. 抄写；把(录音)转成文字 [tran(s)-转移+scribe写]"
+    ],
+    "usphone": "trænˈskraɪb",
+    "ukphone": "trænˈskraɪb"
+  },
+  {
+    "name": "transcript",
+    "trans": [
+      "n. 文字记录，抄本；成绩单 [tran(s)-转移+script写]"
+    ],
+    "usphone": "ˈtrænskrɪpt",
+    "ukphone": "ˈtrænskrɪpt"
+  },
+  {
+    "name": "manuscript",
+    "trans": [
+      "n. 手稿，原稿 [manu手+script写]"
+    ],
+    "usphone": "ˈmænjuskrɪpt",
+    "ukphone": "ˈmænjuskrɪpt"
+  },
+  {
+    "name": "postscript",
+    "trans": [
+      "n. (信末的)附言；补充说明 [post-后+script写]"
+    ],
+    "usphone": "ˈpoʊstskrɪpt",
+    "ukphone": "ˈpəʊstskrɪpt"
+  },
+  {
+    "name": "script",
+    "trans": [
+      "n. 剧本，讲稿；字体；脚本 [script写→写下的东西]"
+    ],
+    "usphone": "skrɪpt",
+    "ukphone": "skrɪpt"
+  },
+  {
+    "name": "scripture",
+    "trans": [
+      "n. 经文，经典；(大写)《圣经》 [script写+-ure名词后缀]"
+    ],
+    "usphone": "ˈskrɪptʃər",
+    "ukphone": "ˈskrɪptʃə"
+  },
+  {
+    "name": "scribble",
+    "trans": [
+      "v./n. 潦草书写；乱涂 [scrib写+-le反复动作]"
+    ],
+    "usphone": "ˈskrɪbl",
+    "ukphone": "ˈskrɪbl"
+  },
+  {
+    "name": "scribe",
+    "trans": [
+      "n. (印刷术发明前的)抄写员，书记员 [scribe写→写字的人]"
+    ],
+    "usphone": "skraɪb",
+    "ukphone": "skraɪb"
+  },
+  {
+    "name": "conscription",
+    "trans": [
+      "n. 征兵，征募 [con-共同+script写→一起登记入册]"
+    ],
+    "usphone": "kənˈskrɪpʃn",
+    "ukphone": "kənˈskrɪpʃn"
+  },
+  {
+    "name": "circumscribe",
+    "trans": [
+      "v. 限制，约束；画外接圆 [circum-周围+scribe写、画]"
+    ],
+    "usphone": "ˈsɜːrkəmskraɪb",
+    "ukphone": "ˈsɜːkəmskraɪb"
+  },
+  {
+    "name": "superscript",
+    "trans": [
+      "n. 上标 adj. 上标的 [super-上+script写]"
+    ],
+    "usphone": "ˈsuːpərskrɪpt",
+    "ukphone": "ˈsuːpəskrɪpt"
+  },
+  {
+    "name": "subscript",
+    "trans": [
+      "n. 下标 adj. 下标的 [sub-下+script写]"
+    ],
+    "usphone": "ˈsʌbskrɪpt",
+    "ukphone": "ˈsʌbskrɪpt"
+  },
+  {
+    "name": "nondescript",
+    "trans": [
+      "adj. 平庸的，毫无特色的 [non-不+de-下+script写→难以描述的]"
+    ],
+    "usphone": "ˌnɑːndɪˈskrɪpt",
+    "ukphone": "ˈnɒndɪskrɪpt"
+  },
+  {
+    "name": "abject",
+    "trans": [
+      "adj. 悲惨的，卑微的 [ab-离开+ject投→被抛弃的]"
+    ],
+    "usphone": "ˈæbdʒekt",
+    "ukphone": "ˈæbdʒekt"
+  },
+  {
+    "name": "adjective",
+    "trans": [
+      "n. 形容词 [ad-向+ject投+-ive→添加到名词上的词]"
+    ],
+    "usphone": "ˈædʒɪktɪv",
+    "ukphone": "ˈædʒɪktɪv"
+  },
+  {
+    "name": "conjecture",
+    "trans": [
+      "n./v. 推测，猜想 [con-一起+ject投+-ure→把线索投到一处]"
+    ],
+    "usphone": "kənˈdʒektʃər",
+    "ukphone": "kənˈdʒektʃə"
+  },
+  {
+    "name": "deject",
+    "trans": [
+      "v. 使沮丧，使气馁 [de-向下+ject投]"
+    ],
+    "usphone": "dɪˈdʒekt",
+    "ukphone": "dɪˈdʒekt"
+  },
+  {
+    "name": "dejected",
+    "trans": [
+      "adj. 沮丧的，情绪低落的 [de-向下+ject投+-ed]"
+    ],
+    "usphone": "dɪˈdʒektɪd",
+    "ukphone": "dɪˈdʒektɪd"
+  },
+  {
+    "name": "eject",
+    "trans": [
+      "v. 驱逐；喷出；弹出 [e-向外+ject投]"
+    ],
+    "usphone": "ɪˈdʒekt",
+    "ukphone": "ɪˈdʒekt"
+  },
+  {
+    "name": "ejection",
+    "trans": [
+      "n. 驱逐；喷出；弹射 [e-向外+ject投+-ion]"
+    ],
+    "usphone": "ɪˈdʒekʃn",
+    "ukphone": "ɪˈdʒekʃn"
+  },
+  {
+    "name": "inject",
+    "trans": [
+      "v. 注射；注入(资金、活力等) [in-入+ject投]"
+    ],
+    "usphone": "ɪnˈdʒekt",
+    "ukphone": "ɪnˈdʒekt"
+  },
+  {
+    "name": "injection",
+    "trans": [
+      "n. 注射；(资金的)投入 [in-入+ject投+-ion]"
+    ],
+    "usphone": "ɪnˈdʒekʃn",
+    "ukphone": "ɪnˈdʒekʃn"
+  },
+  {
+    "name": "interject",
+    "trans": [
+      "v. 插话，打断 [inter-在中间+ject投]"
+    ],
+    "usphone": "ˌɪntərˈdʒekt",
+    "ukphone": "ˌɪntəˈdʒekt"
+  },
+  {
+    "name": "interjection",
+    "trans": [
+      "n. 感叹词；插话 [inter-在中间+ject投+-ion]"
+    ],
+    "usphone": "ˌɪntərˈdʒekʃn",
+    "ukphone": "ˌɪntəˈdʒekʃn"
+  },
+  {
+    "name": "object",
+    "trans": [
+      "n. 物体；目标 v. 反对 [ob-对着+ject投]"
+    ],
+    "usphone": "ˈɑːbdʒekt",
+    "ukphone": "ˈɒbdʒɪkt"
+  },
+  {
+    "name": "objection",
+    "trans": [
+      "n. 反对，异议 [ob-对着+ject投+-ion]"
+    ],
+    "usphone": "əbˈdʒekʃn",
+    "ukphone": "əbˈdʒekʃn"
+  },
+  {
+    "name": "objective",
+    "trans": [
+      "n. 目标 adj. 客观的 [ob-对着+ject投+-ive]"
+    ],
+    "usphone": "əbˈdʒektɪv",
+    "ukphone": "əbˈdʒektɪv"
+  },
+  {
+    "name": "objectivity",
+    "trans": [
+      "n. 客观性 [object投到面前之物+-ivity性质]"
+    ],
+    "usphone": "ˌɑːbdʒekˈtɪvəti",
+    "ukphone": "ˌɒbdʒekˈtɪvəti"
+  },
+  {
+    "name": "project",
+    "trans": [
+      "n. 项目 v. 投射；预测；突出 [pro-向前+ject投]"
+    ],
+    "usphone": "ˈprɑːdʒekt",
+    "ukphone": "ˈprɒdʒekt"
+  },
+  {
+    "name": "projection",
+    "trans": [
+      "n. 预测；投影；突出物 [pro-向前+ject投+-ion]"
+    ],
+    "usphone": "prəˈdʒekʃn",
+    "ukphone": "prəˈdʒekʃn"
+  },
+  {
+    "name": "projector",
+    "trans": [
+      "n. 投影仪，放映机 [pro-向前+ject投+-or器具]"
+    ],
+    "usphone": "prəˈdʒektər",
+    "ukphone": "prəˈdʒektə"
+  },
+  {
+    "name": "projectile",
+    "trans": [
+      "n. 抛射物，投射物 [pro-向前+ject投+-ile]"
+    ],
+    "usphone": "prəˈdʒektl",
+    "ukphone": "prəˈdʒektaɪl"
+  },
+  {
+    "name": "reject",
+    "trans": [
+      "v. 拒绝，驳回；排斥 [re-回+ject投]"
+    ],
+    "usphone": "rɪˈdʒekt",
+    "ukphone": "rɪˈdʒekt"
+  },
+  {
+    "name": "rejection",
+    "trans": [
+      "n. 拒绝；排斥反应 [re-回+ject投+-ion]"
+    ],
+    "usphone": "rɪˈdʒekʃn",
+    "ukphone": "rɪˈdʒekʃn"
+  },
+  {
+    "name": "subject",
+    "trans": [
+      "n. 主题；学科 adj. 易受...的 v. 使遭受 [sub-下+ject投]"
+    ],
+    "usphone": "ˈsʌbdʒɪkt",
+    "ukphone": "ˈsʌbdʒɪkt"
+  },
+  {
+    "name": "subjective",
+    "trans": [
+      "adj. 主观的 [sub-下+ject投+-ive]"
+    ],
+    "usphone": "səbˈdʒektɪv",
+    "ukphone": "səbˈdʒektɪv"
+  },
+  {
+    "name": "trajectory",
+    "trans": [
+      "n. 轨迹，弹道；发展轨迹 [tra-横越+ject投+-ory]"
+    ],
+    "usphone": "trəˈdʒektəri",
+    "ukphone": "trəˈdʒektəri"
+  },
+  {
+    "name": "append",
+    "trans": [
+      "v. 附加，添加 [ap-(ad-)向+pend挂→挂上去]"
+    ],
+    "usphone": "əˈpend",
+    "ukphone": "əˈpend"
+  },
+  {
+    "name": "appendix",
+    "trans": [
+      "n. 附录；阑尾 [ap-向+pend挂+-ix名词后缀→挂在后面的东西]"
+    ],
+    "usphone": "əˈpendɪks",
+    "ukphone": "əˈpendɪks"
+  },
+  {
+    "name": "depend",
+    "trans": [
+      "v. 依靠；取决于 [de-向下+pend挂→挂在某物之下]"
+    ],
+    "usphone": "dɪˈpend",
+    "ukphone": "dɪˈpend"
+  },
+  {
+    "name": "dependent",
+    "trans": [
+      "adj. 依赖的；取决于…的",
+      "n. 受抚养者 [depend依靠+-ent]"
+    ],
+    "usphone": "dɪˈpendənt",
+    "ukphone": "dɪˈpendənt"
+  },
+  {
+    "name": "independent",
+    "trans": [
+      "adj. 独立的；自主的 [in-不+depend依靠+-ent]"
+    ],
+    "usphone": "ˌɪndɪˈpendənt",
+    "ukphone": "ˌɪndɪˈpendənt"
+  },
+  {
+    "name": "pending",
+    "trans": [
+      "adj. 悬而未决的；即将发生的",
+      "prep. 在等待…期间 [pend悬挂+-ing]"
+    ],
+    "usphone": "ˈpendɪŋ",
+    "ukphone": "ˈpendɪŋ"
+  },
+  {
+    "name": "impending",
+    "trans": [
+      "adj. 即将发生的，迫近的 [im-在上+pend挂+-ing→悬在头上]"
+    ],
+    "usphone": "ɪmˈpendɪŋ",
+    "ukphone": "ɪmˈpendɪŋ"
+  },
+  {
+    "name": "pendant",
+    "trans": [
+      "n. 吊坠，垂饰 [pend悬挂+-ant表物]"
+    ],
+    "usphone": "ˈpendənt",
+    "ukphone": "ˈpendənt"
+  },
+  {
+    "name": "pendulum",
+    "trans": [
+      "n. 钟摆；摇摆不定的局面 [pend悬挂+-ulum表物]"
+    ],
+    "usphone": "ˈpendʒələm",
+    "ukphone": "ˈpendjələm"
+  },
+  {
+    "name": "perpendicular",
+    "trans": [
+      "adj. 垂直的",
+      "n. 垂线 [per-完全+pend悬挂→铅垂线般笔直]"
+    ],
+    "usphone": "ˌpɜːrpənˈdɪkjələr",
+    "ukphone": "ˌpɜːpənˈdɪkjələ(r)"
+  },
+  {
+    "name": "suspend",
+    "trans": [
+      "v. 悬挂；暂停；使停职或停学 [sus-(sub-)在下+pend挂]"
+    ],
+    "usphone": "səˈspend",
+    "ukphone": "səˈspend"
+  },
+  {
+    "name": "suspense",
+    "trans": [
+      "n. 悬念；焦虑 [sus-在下+pens挂→心悬着]"
+    ],
+    "usphone": "səˈspens",
+    "ukphone": "səˈspens"
+  },
+  {
+    "name": "suspension",
+    "trans": [
+      "n. 暂停；停职，停学；悬架 [sus-在下+pens挂+-ion]"
+    ],
+    "usphone": "səˈspenʃn",
+    "ukphone": "səˈspenʃn"
+  },
+  {
+    "name": "expend",
+    "trans": [
+      "v. 花费，耗费 [ex-出+pend称量→称出钱币付出去]"
+    ],
+    "usphone": "ɪkˈspend",
+    "ukphone": "ɪkˈspend"
+  },
+  {
+    "name": "expenditure",
+    "trans": [
+      "n. 支出，开支；消耗 [expend花费+-iture名词后缀]"
+    ],
+    "usphone": "ɪkˈspendɪtʃər",
+    "ukphone": "ɪkˈspendɪtʃə(r)"
+  },
+  {
+    "name": "expense",
+    "trans": [
+      "n. 费用，花费；代价 [ex-出+pens称量付钱]"
+    ],
+    "usphone": "ɪkˈspens",
+    "ukphone": "ɪkˈspens"
+  },
+  {
+    "name": "compensate",
+    "trans": [
+      "v. 补偿，赔偿；弥补 [com-共同+pens称量+-ate→称得两边平衡]"
+    ],
+    "usphone": "ˈkɑːmpenseɪt",
+    "ukphone": "ˈkɒmpenseɪt"
+  },
+  {
+    "name": "compensation",
+    "trans": [
+      "n. 补偿，赔偿金；报酬 [com-共同+pens称量+-ation]"
+    ],
+    "usphone": "ˌkɑːmpenˈseɪʃn",
+    "ukphone": "ˌkɒmpenˈseɪʃn"
+  },
+  {
+    "name": "dispense",
+    "trans": [
+      "v. 分发；配药；(with)免除 [dis-分开+pens称量→称好分发]"
+    ],
+    "usphone": "dɪˈspens",
+    "ukphone": "dɪˈspens"
+  },
+  {
+    "name": "indispensable",
+    "trans": [
+      "adj. 不可或缺的 [in-不+dispens(e)免除+-able可…的]"
+    ],
+    "usphone": "ˌɪndɪˈspensəbl",
+    "ukphone": "ˌɪndɪˈspensəbl"
+  },
+  {
+    "name": "pension",
+    "trans": [
+      "n. 养老金，退休金 [pens称量支付+-ion]"
+    ],
+    "usphone": "ˈpenʃn",
+    "ukphone": "ˈpenʃn"
+  },
+  {
+    "name": "stipend",
+    "trans": [
+      "n. 津贴，定期生活费 [sti(ps)小钱币+pend称量支付]"
+    ],
+    "usphone": "ˈstaɪpend",
+    "ukphone": "ˈstaɪpend"
+  },
+  {
+    "name": "pensive",
+    "trans": [
+      "adj. 沉思的，忧郁的 [pens称量→在心里掂量+-ive]"
+    ],
+    "usphone": "ˈpensɪv",
+    "ukphone": "ˈpensɪv"
+  },
+  {
+    "name": "propensity",
+    "trans": [
+      "n. 倾向，习性 [pro-向前+pens悬挂+-ity→向前倾垂]"
+    ],
+    "usphone": "prəˈpensəti",
+    "ukphone": "prəˈpensəti"
+  },
+  {
+    "name": "portable",
+    "trans": [
+      "adj. 便携的，手提的 [port搬运+able可…的]"
+    ],
+    "usphone": "ˈpɔːrtəbəl",
+    "ukphone": "ˈpɔːtəbəl"
+  },
+  {
+    "name": "portability",
+    "trans": [
+      "n. 便携性；可移植性 [port搬运+ability可…性]"
+    ],
+    "usphone": "ˌpɔːrtəˈbɪləti",
+    "ukphone": "ˌpɔːtəˈbɪləti"
+  },
+  {
+    "name": "porter",
+    "trans": [
+      "n. 搬运工，行李员 [port搬运+er人]"
+    ],
+    "usphone": "ˈpɔːrtər",
+    "ukphone": "ˈpɔːtə"
+  },
+  {
+    "name": "portfolio",
+    "trans": [
+      "n. 公文包；作品集；投资组合 [port携带+folio纸页]"
+    ],
+    "usphone": "pɔːrtˈfoʊlioʊ",
+    "ukphone": "pɔːtˈfəʊliəʊ"
+  },
+  {
+    "name": "portmanteau",
+    "trans": [
+      "n. 旅行皮箱；混成词 [port携带+manteau斗篷]"
+    ],
+    "usphone": "pɔːrtˈmæntoʊ",
+    "ukphone": "pɔːtˈmæntəʊ"
+  },
+  {
+    "name": "transport",
+    "trans": [
+      "v. 运输，运送 [trans-跨越+port搬运]",
+      "n. 运输；交通工具"
+    ],
+    "usphone": "v. trænˈspɔːrt; n. ˈtrænspɔːrt",
+    "ukphone": "v. trænˈspɔːt; n. ˈtrænspɔːt"
+  },
+  {
+    "name": "transportation",
+    "trans": [
+      "n. 运输；交通系统 [trans-跨越+port搬运+ation名词后缀]"
+    ],
+    "usphone": "ˌtrænspərˈteɪʃən",
+    "ukphone": "ˌtrænspɔːˈteɪʃən"
+  },
+  {
+    "name": "import",
+    "trans": [
+      "v. 进口；导入 [im-入+port运]",
+      "n. 进口商品；重要性"
+    ],
+    "usphone": "v. ɪmˈpɔːrt; n. ˈɪmpɔːrt",
+    "ukphone": "v. ɪmˈpɔːt; n. ˈɪmpɔːt"
+  },
+  {
+    "name": "export",
+    "trans": [
+      "v. 出口；导出 [ex-出+port运]",
+      "n. 出口商品"
+    ],
+    "usphone": "v. ɪkˈspɔːrt; n. ˈekspɔːrt",
+    "ukphone": "v. ɪkˈspɔːt; n. ˈekspɔːt"
+  },
+  {
+    "name": "report",
+    "trans": [
+      "v. 报告，报道 [re-回+port带：带回消息]",
+      "n. 报告；报道"
+    ],
+    "usphone": "rɪˈpɔːrt",
+    "ukphone": "rɪˈpɔːt"
+  },
+  {
+    "name": "reporter",
+    "trans": [
+      "n. 记者 [re-回+port带+er人：带回消息者]"
+    ],
+    "usphone": "rɪˈpɔːrtər",
+    "ukphone": "rɪˈpɔːtə"
+  },
+  {
+    "name": "support",
+    "trans": [
+      "v. 支撑；支持；供养 [sup-在下+port搬运：从下托起]",
+      "n. 支持；支撑物"
+    ],
+    "usphone": "səˈpɔːrt",
+    "ukphone": "səˈpɔːt"
+  },
+  {
+    "name": "supportive",
+    "trans": [
+      "adj. 支持的，给予鼓励的 [sup-在下+port托+ive形容词后缀]"
+    ],
+    "usphone": "səˈpɔːrtɪv",
+    "ukphone": "səˈpɔːtɪv"
+  },
+  {
+    "name": "deport",
+    "trans": [
+      "v. 驱逐出境 [de-离开+port运：运走]"
+    ],
+    "usphone": "dɪˈpɔːrt",
+    "ukphone": "dɪˈpɔːt"
+  },
+  {
+    "name": "deportation",
+    "trans": [
+      "n. 驱逐出境 [de-离开+port运+ation名词后缀]"
+    ],
+    "usphone": "ˌdiːpɔːrˈteɪʃən",
+    "ukphone": "ˌdiːpɔːˈteɪʃən"
+  },
+  {
+    "name": "deportment",
+    "trans": [
+      "n. 举止，仪态 [de-加强+port携带+ment：自身的举止]"
+    ],
+    "usphone": "dɪˈpɔːrtmənt",
+    "ukphone": "dɪˈpɔːtmənt"
+  },
+  {
+    "name": "comport",
+    "trans": [
+      "v. 举止表现；相称，符合 [com-共同+port携带]"
+    ],
+    "usphone": "kəmˈpɔːrt",
+    "ukphone": "kəmˈpɔːt"
+  },
+  {
+    "name": "purport",
+    "trans": [
+      "v. 声称，标榜 [pur-向前+port带]",
+      "n. 主旨，大意"
+    ],
+    "usphone": "pərˈpɔːrt",
+    "ukphone": "pəˈpɔːt"
+  },
+  {
+    "name": "rapport",
+    "trans": [
+      "n. 融洽关系，默契 [r(e)-回+ap-向+port带：彼此往来]"
+    ],
+    "usphone": "ræˈpɔːr",
+    "ukphone": "ræˈpɔː"
+  },
+  {
+    "name": "important",
+    "trans": [
+      "adj. 重要的 [im-入+port带+ant：带入重大意义的]"
+    ],
+    "usphone": "ɪmˈpɔːrtənt",
+    "ukphone": "ɪmˈpɔːtənt"
+  },
+  {
+    "name": "importance",
+    "trans": [
+      "n. 重要性 [im-入+port带+ance名词后缀]"
+    ],
+    "usphone": "ɪmˈpɔːrtəns",
+    "ukphone": "ɪmˈpɔːtəns"
+  },
+  {
+    "name": "passport",
+    "trans": [
+      "n. 护照 [pass通过+port港口：通过港口的凭证]"
+    ],
+    "usphone": "ˈpæspɔːrt",
+    "ukphone": "ˈpɑːspɔːt"
+  },
+  {
+    "name": "opportunity",
+    "trans": [
+      "n. 机会，时机 [op-朝向+port港口+unity：顺风驶向港口]"
+    ],
+    "usphone": "ˌɑːpərˈtuːnəti",
+    "ukphone": "ˌɒpəˈtjuːnəti"
+  },
+  {
+    "name": "opportune",
+    "trans": [
+      "adj. 适时的，恰好的 [op-朝向+port港口：正好驶向港口]"
+    ],
+    "usphone": "ˌɑːpərˈtuːn",
+    "ukphone": "ˈɒpətjuːn"
+  },
+  {
+    "name": "abrupt",
+    "trans": [
+      "adj. 突然的；唐突的 [ab-离开+rupt断：突然断开]"
+    ],
+    "usphone": "əˈbrʌpt",
+    "ukphone": "əˈbrʌpt"
+  },
+  {
+    "name": "abruptly",
+    "trans": [
+      "adv. 突然地；唐突地 [abrupt突然的+-ly副词后缀]"
+    ],
+    "usphone": "əˈbrʌptli",
+    "ukphone": "əˈbrʌptli"
+  },
+  {
+    "name": "abruptness",
+    "trans": [
+      "n. 突然；唐突 [abrupt突然的+-ness名词后缀]"
+    ],
+    "usphone": "əˈbrʌptnəs",
+    "ukphone": "əˈbrʌptnəs"
+  },
+  {
+    "name": "bankrupt",
+    "trans": [
+      "adj. 破产的 v. 使破产 [bank钱柜/长凳+rupt打破]"
+    ],
+    "usphone": "ˈbæŋkrʌpt",
+    "ukphone": "ˈbæŋkrʌpt"
+  },
+  {
+    "name": "bankruptcy",
+    "trans": [
+      "n. 破产，倒闭 [bankrupt破产的+-cy名词后缀]"
+    ],
+    "usphone": "ˈbæŋkrʌptsi",
+    "ukphone": "ˈbæŋkrʌptsi"
+  },
+  {
+    "name": "corrupt",
+    "trans": [
+      "adj. 腐败的 v. 使腐化；损坏 [cor-彻底+rupt破：彻底败坏]"
+    ],
+    "usphone": "kəˈrʌpt",
+    "ukphone": "kəˈrʌpt"
+  },
+  {
+    "name": "corruption",
+    "trans": [
+      "n. 腐败，贪污 [corrupt腐败的+-ion名词后缀]"
+    ],
+    "usphone": "kəˈrʌpʃn",
+    "ukphone": "kəˈrʌpʃn"
+  },
+  {
+    "name": "corruptible",
+    "trans": [
+      "adj. 易腐败的；可收买的 [corrupt使腐化+-ible可…的]"
+    ],
+    "usphone": "kəˈrʌptəbl",
+    "ukphone": "kəˈrʌptəbl"
+  },
+  {
+    "name": "incorruptible",
+    "trans": [
+      "adj. 廉洁的；不会腐蚀的 [in-不+corrupt腐化+-ible可…的]"
+    ],
+    "usphone": "ˌɪnkəˈrʌptəbl",
+    "ukphone": "ˌɪnkəˈrʌptəbl"
+  },
+  {
+    "name": "disrupt",
+    "trans": [
+      "v. 扰乱；使中断 [dis-分开+rupt打破]"
+    ],
+    "usphone": "dɪsˈrʌpt",
+    "ukphone": "dɪsˈrʌpt"
+  },
+  {
+    "name": "disruption",
+    "trans": [
+      "n. 扰乱；中断 [disrupt扰乱+-ion名词后缀]"
+    ],
+    "usphone": "dɪsˈrʌpʃn",
+    "ukphone": "dɪsˈrʌpʃn"
+  },
+  {
+    "name": "disruptive",
+    "trans": [
+      "adj. 扰乱性的；颠覆性的 [disrupt扰乱+-ive形容词后缀]"
+    ],
+    "usphone": "dɪsˈrʌptɪv",
+    "ukphone": "dɪsˈrʌptɪv"
+  },
+  {
+    "name": "disruptor",
+    "trans": [
+      "n. 扰乱者；颠覆性企业或技术 [disrupt扰乱+-or人或物]"
+    ],
+    "usphone": "dɪsˈrʌptər",
+    "ukphone": "dɪsˈrʌptə"
+  },
+  {
+    "name": "erupt",
+    "trans": [
+      "v. (火山)喷发；爆发 [e-出+rupt破：破口而出]"
+    ],
+    "usphone": "ɪˈrʌpt",
+    "ukphone": "ɪˈrʌpt"
+  },
+  {
+    "name": "eruption",
+    "trans": [
+      "n. 喷发；爆发 [erupt喷发+-ion名词后缀]"
+    ],
+    "usphone": "ɪˈrʌpʃn",
+    "ukphone": "ɪˈrʌpʃn"
+  },
+  {
+    "name": "eruptive",
+    "trans": [
+      "adj. 喷发的；爆发性的 [erupt喷发+-ive形容词后缀]"
+    ],
+    "usphone": "ɪˈrʌptɪv",
+    "ukphone": "ɪˈrʌptɪv"
+  },
+  {
+    "name": "interrupt",
+    "trans": [
+      "v. 打断；中断 [inter-在中间+rupt断]"
+    ],
+    "usphone": "ˌɪntəˈrʌpt",
+    "ukphone": "ˌɪntəˈrʌpt"
+  },
+  {
+    "name": "interruption",
+    "trans": [
+      "n. 打断；中断 [interrupt打断+-ion名词后缀]"
+    ],
+    "usphone": "ˌɪntəˈrʌpʃn",
+    "ukphone": "ˌɪntəˈrʌpʃn"
+  },
+  {
+    "name": "uninterrupted",
+    "trans": [
+      "adj. 不间断的，连续的 [un-不+interrupt打断+-ed]"
+    ],
+    "usphone": "ˌʌnˌɪntəˈrʌptɪd",
+    "ukphone": "ˌʌnˌɪntəˈrʌptɪd"
+  },
+  {
+    "name": "rupture",
+    "trans": [
+      "n. 破裂；决裂 v. (使)破裂 [rupt破+-ure名词后缀]"
+    ],
+    "usphone": "ˈrʌptʃər",
+    "ukphone": "ˈrʌptʃə"
+  },
+  {
+    "name": "irruption",
+    "trans": [
+      "n. 闯入；突然涌入 [ir-进入+rupt破+-ion：破门而入]"
+    ],
+    "usphone": "ɪˈrʌpʃn",
+    "ukphone": "ɪˈrʌpʃn"
+  },
+  {
+    "name": "route",
+    "trans": [
+      "n. 路线；途径 v. 按路线发送 [源自rupta：开辟出的道路]"
+    ],
+    "usphone": "ruːt",
+    "ukphone": "ruːt"
+  },
+  {
+    "name": "routine",
+    "trans": [
+      "n. 常规，惯例 adj. 例行的 [route路+-ine：常走的路]"
+    ],
+    "usphone": "ruːˈtiːn",
+    "ukphone": "ruːˈtiːn"
+  },
+  {
+    "name": "rout",
+    "trans": [
+      "n. 溃败 v. 彻底击溃 [源自rupta：队伍被打散]"
+    ],
+    "usphone": "raʊt",
+    "ukphone": "raʊt"
+  },
+  {
+    "name": "structure",
+    "trans": [
+      "n. 结构，建筑物；v. 组织，构建 [struct建造+ure名词后缀]"
+    ],
+    "usphone": "ˈstrʌktʃər",
+    "ukphone": "ˈstrʌktʃə"
+  },
+  {
+    "name": "structural",
+    "trans": [
+      "adj. 结构的，构造上的 [structur结构+al形容词后缀]"
+    ],
+    "usphone": "ˈstrʌktʃərəl",
+    "ukphone": "ˈstrʌktʃərəl"
+  },
+  {
+    "name": "restructure",
+    "trans": [
+      "v. 重组，改革结构 [re-再+structure结构]"
+    ],
+    "usphone": "ˌriːˈstrʌktʃər",
+    "ukphone": "ˌriːˈstrʌktʃə"
+  },
+  {
+    "name": "infrastructure",
+    "trans": [
+      "n. 基础设施 [infra-在下+structure结构]"
+    ],
+    "usphone": "ˈɪnfrəstrʌktʃər",
+    "ukphone": "ˈɪnfrəstrʌktʃə"
+  },
+  {
+    "name": "superstructure",
+    "trans": [
+      "n. 上层建筑，上部结构 [super-在上+structure结构]"
+    ],
+    "usphone": "ˈsuːpərstrʌktʃər",
+    "ukphone": "ˈsuːpəstrʌktʃə"
+  },
+  {
+    "name": "construct",
+    "trans": [
+      "v. 建造，构筑 [con-共同+struct建造]"
+    ],
+    "usphone": "kənˈstrʌkt",
+    "ukphone": "kənˈstrʌkt"
+  },
+  {
+    "name": "construction",
+    "trans": [
+      "n. 建设，建筑物 [construct建造+ion名词后缀]"
+    ],
+    "usphone": "kənˈstrʌkʃn",
+    "ukphone": "kənˈstrʌkʃn"
+  },
+  {
+    "name": "constructive",
+    "trans": [
+      "adj. 建设性的 [construct建造+ive形容词后缀]"
+    ],
+    "usphone": "kənˈstrʌktɪv",
+    "ukphone": "kənˈstrʌktɪv"
+  },
+  {
+    "name": "reconstruct",
+    "trans": [
+      "v. 重建，使重现 [re-再+construct建造]"
+    ],
+    "usphone": "ˌriːkənˈstrʌkt",
+    "ukphone": "ˌriːkənˈstrʌkt"
+  },
+  {
+    "name": "reconstruction",
+    "trans": [
+      "n. 重建，复原 [re-再+construction建设]"
+    ],
+    "usphone": "ˌriːkənˈstrʌkʃn",
+    "ukphone": "ˌriːkənˈstrʌkʃn"
+  },
+  {
+    "name": "deconstruct",
+    "trans": [
+      "v. 解构，拆析 [de-解除+construct构造]"
+    ],
+    "usphone": "ˌdiːkənˈstrʌkt",
+    "ukphone": "ˌdiːkənˈstrʌkt"
+  },
+  {
+    "name": "destruction",
+    "trans": [
+      "n. 破坏，毁灭 [de-相反+struct建造+ion名词后缀]"
+    ],
+    "usphone": "dɪˈstrʌkʃn",
+    "ukphone": "dɪˈstrʌkʃn"
+  },
+  {
+    "name": "destructive",
+    "trans": [
+      "adj. 破坏性的 [de-相反+struct建造+ive形容词后缀]"
+    ],
+    "usphone": "dɪˈstrʌktɪv",
+    "ukphone": "dɪˈstrʌktɪv"
+  },
+  {
+    "name": "indestructible",
+    "trans": [
+      "adj. 坚不可摧的 [in-不+destruct毁坏+ible能...的]"
+    ],
+    "usphone": "ˌɪndɪˈstrʌktəbl",
+    "ukphone": "ˌɪndɪˈstrʌktəbl"
+  },
+  {
+    "name": "instruct",
+    "trans": [
+      "v. 指导，指示 [in-向内+struct建造，在头脑中构建]"
+    ],
+    "usphone": "ɪnˈstrʌkt",
+    "ukphone": "ɪnˈstrʌkt"
+  },
+  {
+    "name": "instruction",
+    "trans": [
+      "n. 指示，教导；说明 [instruct指导+ion名词后缀]"
+    ],
+    "usphone": "ɪnˈstrʌkʃn",
+    "ukphone": "ɪnˈstrʌkʃn"
+  },
+  {
+    "name": "instructor",
+    "trans": [
+      "n. 教员，教练 [instruct指导+or人]"
+    ],
+    "usphone": "ɪnˈstrʌktər",
+    "ukphone": "ɪnˈstrʌktə"
+  },
+  {
+    "name": "instructive",
+    "trans": [
+      "adj. 有教益的，有启发性的 [instruct指导+ive形容词后缀]"
+    ],
+    "usphone": "ɪnˈstrʌktɪv",
+    "ukphone": "ɪnˈstrʌktɪv"
+  },
+  {
+    "name": "obstruct",
+    "trans": [
+      "v. 阻塞，妨碍 [ob-对着+struct建造，对着路筑物]"
+    ],
+    "usphone": "əbˈstrʌkt",
+    "ukphone": "əbˈstrʌkt"
+  },
+  {
+    "name": "obstruction",
+    "trans": [
+      "n. 阻塞，障碍物 [obstruct阻塞+ion名词后缀]"
+    ],
+    "usphone": "əbˈstrʌkʃn",
+    "ukphone": "əbˈstrʌkʃn"
+  },
+  {
+    "name": "instrument",
+    "trans": [
+      "n. 仪器，乐器，工具 [in-向内+stru建造+ment名词后缀]"
+    ],
+    "usphone": "ˈɪnstrəmənt",
+    "ukphone": "ˈɪnstrəmənt"
+  },
+  {
+    "name": "instrumental",
+    "trans": [
+      "adj. 起重要作用的；用乐器演奏的 [instrument工具+al形容词后缀]"
+    ],
+    "usphone": "ˌɪnstrəˈmentl",
+    "ukphone": "ˌɪnstrəˈmentl"
+  },
+  {
+    "name": "construe",
+    "trans": [
+      "v. 理解，解释 [con-共同+stru建造，组合词句]"
+    ],
+    "usphone": "kənˈstruː",
+    "ukphone": "kənˈstruː"
+  },
+  {
+    "name": "misconstrue",
+    "trans": [
+      "v. 误解，曲解 [mis-错误+construe理解]"
+    ],
+    "usphone": "ˌmɪskənˈstruː",
+    "ukphone": "ˌmɪskənˈstruː"
+  },
+  {
+    "name": "abstain",
+    "trans": [
+      "v. 戒除；弃权 [abs-离开+tain拿住→让自己远离]"
+    ],
+    "usphone": "əbˈsteɪn",
+    "ukphone": "əbˈsteɪn"
+  },
+  {
+    "name": "attain",
+    "trans": [
+      "v. 达到，获得 [at-朝向+tain(源自tang触及)；形似词根，并非源自tenere]"
+    ],
+    "usphone": "əˈteɪn",
+    "ukphone": "əˈteɪn"
+  },
+  {
+    "name": "contain",
+    "trans": [
+      "v. 包含，容纳；遏制 [con-一起+tain拿住]"
+    ],
+    "usphone": "kənˈteɪn",
+    "ukphone": "kənˈteɪn"
+  },
+  {
+    "name": "detain",
+    "trans": [
+      "v. 拘留；耽搁 [de-离开+tain扣住]"
+    ],
+    "usphone": "dɪˈteɪn",
+    "ukphone": "dɪˈteɪn"
+  },
+  {
+    "name": "entertain",
+    "trans": [
+      "v. 使娱乐；款待；考虑 [enter-在中间+tain保持]"
+    ],
+    "usphone": "ˌentərˈteɪn",
+    "ukphone": "ˌentəˈteɪn"
+  },
+  {
+    "name": "maintain",
+    "trans": [
+      "v. 维持；保养；坚称 [main-手+tain拿住]"
+    ],
+    "usphone": "meɪnˈteɪn",
+    "ukphone": "meɪnˈteɪn"
+  },
+  {
+    "name": "obtain",
+    "trans": [
+      "v. 获得，得到 [ob-加强+tain拿住]"
+    ],
+    "usphone": "əbˈteɪn",
+    "ukphone": "əbˈteɪn"
+  },
+  {
+    "name": "pertain",
+    "trans": [
+      "v. 关于，适用 [per-贯穿+tain持→牵涉到]"
+    ],
+    "usphone": "pərˈteɪn",
+    "ukphone": "pəˈteɪn"
+  },
+  {
+    "name": "retain",
+    "trans": [
+      "v. 保留，保持 [re-向后+tain拿住]"
+    ],
+    "usphone": "rɪˈteɪn",
+    "ukphone": "rɪˈteɪn"
+  },
+  {
+    "name": "sustain",
+    "trans": [
+      "v. 支撑，维持；遭受 [sus-从下+tain托住]"
+    ],
+    "usphone": "səˈsteɪn",
+    "ukphone": "səˈsteɪn"
+  },
+  {
+    "name": "tenable",
+    "trans": [
+      "adj. 站得住脚的，可维持的 [ten守住+-able可…的]"
+    ],
+    "usphone": "ˈtenəbl",
+    "ukphone": "ˈtenəbl"
+  },
+  {
+    "name": "tenacious",
+    "trans": [
+      "adj. 顽强的，紧抓不放的 [ten抓住+-acious有…倾向的]"
+    ],
+    "usphone": "təˈneɪʃəs",
+    "ukphone": "təˈneɪʃəs"
+  },
+  {
+    "name": "tenacity",
+    "trans": [
+      "n. 坚韧，顽强 [ten抓住+-acity性质]"
+    ],
+    "usphone": "təˈnæsəti",
+    "ukphone": "təˈnæsəti"
+  },
+  {
+    "name": "tenant",
+    "trans": [
+      "n. 房客，佃户 [ten持有+-ant人]"
+    ],
+    "usphone": "ˈtenənt",
+    "ukphone": "ˈtenənt"
+  },
+  {
+    "name": "tenet",
+    "trans": [
+      "n. 信条，原则 [拉丁语tenet他持有→所持观点]"
+    ],
+    "usphone": "ˈtenɪt",
+    "ukphone": "ˈtenɪt"
+  },
+  {
+    "name": "tenure",
+    "trans": [
+      "n. 任期；终身教职；土地保有权 [ten持有+-ure名词后缀]"
+    ],
+    "usphone": "ˈtenjər",
+    "ukphone": "ˈtenjə"
+  },
+  {
+    "name": "continent",
+    "trans": [
+      "n. 大陆，洲 [con-一起+tin保持→连成一体的土地]"
+    ],
+    "usphone": "ˈkɑːntɪnənt",
+    "ukphone": "ˈkɒntɪnənt"
+  },
+  {
+    "name": "continuous",
+    "trans": [
+      "adj. 连续不断的 [con-一起+tin保持+-uous形容词后缀]"
+    ],
+    "usphone": "kənˈtɪnjuəs",
+    "ukphone": "kənˈtɪnjuəs"
+  },
+  {
+    "name": "pertinent",
+    "trans": [
+      "adj. 相关的，切题的 [per-贯穿+tin持+-ent]"
+    ],
+    "usphone": "ˈpɜːrtnənt",
+    "ukphone": "ˈpɜːtɪnənt"
+  },
+  {
+    "name": "impertinent",
+    "trans": [
+      "adj. 无礼的，莽撞的 [im-不+pertinent得体相关的]"
+    ],
+    "usphone": "ɪmˈpɜːrtnənt",
+    "ukphone": "ɪmˈpɜːtɪnənt"
+  },
+  {
+    "name": "abstinence",
+    "trans": [
+      "n. 节制，戒除 [abs-离开+tin持+-ence]"
+    ],
+    "usphone": "ˈæbstɪnəns",
+    "ukphone": "ˈæbstɪnəns"
+  },
+  {
+    "name": "retention",
+    "trans": [
+      "n. 保留；记忆力 [re-向后+ten拿住+-tion]"
+    ],
+    "usphone": "rɪˈtenʃn",
+    "ukphone": "rɪˈtenʃn"
+  },
+  {
+    "name": "detention",
+    "trans": [
+      "n. 拘留；课后留校 [de-离开+ten扣住+-tion]"
+    ],
+    "usphone": "dɪˈtenʃn",
+    "ukphone": "dɪˈtenʃn"
+  },
+  {
+    "name": "sustenance",
+    "trans": [
+      "n. 食物，营养；维持 [sus-从下+ten托住+-ance]"
+    ],
+    "usphone": "ˈsʌstənəns",
+    "ukphone": "ˈsʌstənəns"
+  },
+  {
+    "name": "advent",
+    "trans": [
+      "n. 到来，出现 [ad-向+vent来]"
+    ],
+    "usphone": "ˈædvent",
+    "ukphone": "ˈædvent"
+  },
+  {
+    "name": "adventure",
+    "trans": [
+      "n. 冒险，奇遇 [ad-向+vent来+-ure名词后缀→将要发生的事]"
+    ],
+    "usphone": "ədˈventʃər",
+    "ukphone": "ədˈventʃə"
+  },
+  {
+    "name": "avenue",
+    "trans": [
+      "n. 林荫大道；途径 [a-向+ven来+-ue→通向某处的路]"
+    ],
+    "usphone": "ˈævənuː",
+    "ukphone": "ˈævənjuː"
+  },
+  {
+    "name": "circumvent",
+    "trans": [
+      "v. 规避，绕过 [circum-环绕+vent来→绕着走]"
+    ],
+    "usphone": "ˌsɜːrkəmˈvent",
+    "ukphone": "ˌsɜːkəmˈvent"
+  },
+  {
+    "name": "contravene",
+    "trans": [
+      "v. 违反，抵触 [contra-相反+ven来→反着来]"
+    ],
+    "usphone": "ˌkɑːntrəˈviːn",
+    "ukphone": "ˌkɒntrəˈviːn"
+  },
+  {
+    "name": "convene",
+    "trans": [
+      "v. 召集，召开 [con-共同+ven来→来到一起]"
+    ],
+    "usphone": "kənˈviːn",
+    "ukphone": "kənˈviːn"
+  },
+  {
+    "name": "convention",
+    "trans": [
+      "n. 大会；惯例；公约 [con-共同+vent来+-ion名词后缀]"
+    ],
+    "usphone": "kənˈvenʃn",
+    "ukphone": "kənˈvenʃn"
+  },
+  {
+    "name": "conventional",
+    "trans": [
+      "adj. 传统的，常规的 [convention惯例+-al形容词后缀]"
+    ],
+    "usphone": "kənˈvenʃənl",
+    "ukphone": "kənˈvenʃənl"
+  },
+  {
+    "name": "convenient",
+    "trans": [
+      "adj. 方便的，便利的 [con-共同+ven来+-ient→能凑到一起的、合适的]"
+    ],
+    "usphone": "kənˈviːniənt",
+    "ukphone": "kənˈviːniənt"
+  },
+  {
+    "name": "covenant",
+    "trans": [
+      "n. 盟约，契约",
+      "v. 立约承诺 [co-共同+ven来→走到一起达成约定]"
+    ],
+    "usphone": "ˈkʌvənənt",
+    "ukphone": "ˈkʌvənənt"
+  },
+  {
+    "name": "event",
+    "trans": [
+      "n. 事件；活动，赛事 [e-出+vent来→出现的事]"
+    ],
+    "usphone": "ɪˈvent",
+    "ukphone": "ɪˈvent"
+  },
+  {
+    "name": "eventual",
+    "trans": [
+      "adj. 最终的 [e-出+vent来+-ual→最后出来的]"
+    ],
+    "usphone": "ɪˈventʃuəl",
+    "ukphone": "ɪˈventʃuəl"
+  },
+  {
+    "name": "eventuality",
+    "trans": [
+      "n. 可能发生的事，不测 [eventual最终的+-ity名词后缀]"
+    ],
+    "usphone": "ɪˌventʃuˈæləti",
+    "ukphone": "ɪˌventʃuˈæləti"
+  },
+  {
+    "name": "intervene",
+    "trans": [
+      "v. 干预，介入 [inter-在中间+ven来]"
+    ],
+    "usphone": "ˌɪntərˈviːn",
+    "ukphone": "ˌɪntəˈviːn"
+  },
+  {
+    "name": "intervention",
+    "trans": [
+      "n. 干预，介入 [inter-在中间+vent来+-ion名词后缀]"
+    ],
+    "usphone": "ˌɪntərˈvenʃn",
+    "ukphone": "ˌɪntəˈvenʃn"
+  },
+  {
+    "name": "invent",
+    "trans": [
+      "v. 发明；编造 [in-进入+vent来→偶然遇上、发现]"
+    ],
+    "usphone": "ɪnˈvent",
+    "ukphone": "ɪnˈvent"
+  },
+  {
+    "name": "inventory",
+    "trans": [
+      "n. 库存；清单 [in-进入+vent来+-ory→清查时发现的物品]"
+    ],
+    "usphone": "ˈɪnvəntɔːri",
+    "ukphone": "ˈɪnvəntri"
+  },
+  {
+    "name": "prevent",
+    "trans": [
+      "v. 阻止，预防 [pre-在前+vent来→抢先来到以阻挡]"
+    ],
+    "usphone": "prɪˈvent",
+    "ukphone": "prɪˈvent"
+  },
+  {
+    "name": "prevention",
+    "trans": [
+      "n. 预防，阻止 [pre-在前+vent来+-ion名词后缀]"
+    ],
+    "usphone": "prɪˈvenʃn",
+    "ukphone": "prɪˈvenʃn"
+  },
+  {
+    "name": "revenue",
+    "trans": [
+      "n. 收入，税收 [re-回+ven来→回流的钱]"
+    ],
+    "usphone": "ˈrevənuː",
+    "ukphone": "ˈrevənjuː"
+  },
+  {
+    "name": "venture",
+    "trans": [
+      "n. 风险项目，企业",
+      "v. 冒险 [adventure的缩略，vent来]"
+    ],
+    "usphone": "ˈventʃər",
+    "ukphone": "ˈventʃə"
+  },
+  {
+    "name": "venue",
+    "trans": [
+      "n. 举办地点，场所 [ven来→人们前来之处]"
+    ],
+    "usphone": "ˈvenjuː",
+    "ukphone": "ˈvenjuː"
+  },
+  {
+    "name": "souvenir",
+    "trans": [
+      "n. 纪念品 [sou-在下+ven来→浮上心头的东西]"
+    ],
+    "usphone": "ˌsuːvəˈnɪr",
+    "ukphone": "ˌsuːvəˈnɪə"
+  },
+  {
+    "name": "provenance",
+    "trans": [
+      "n. 出处，来源 [pro-向前+ven来→从何而来]"
+    ],
+    "usphone": "ˈprɑːvənəns",
+    "ukphone": "ˈprɒvənəns"
+  },
+  {
+    "name": "advocate",
+    "trans": [
+      "v. 提倡，拥护；n. 倡导者，辩护律师 [ad-向+voc喊+-ate → 为…呼喊]"
+    ],
+    "usphone": "ˈædvəkeɪt",
+    "ukphone": "ˈædvəkeɪt"
+  },
+  {
+    "name": "advocacy",
+    "trans": [
+      "n. 拥护，提倡；辩护 [ad-向+voc喊+-acy名词后缀]"
+    ],
+    "usphone": "ˈædvəkəsi",
+    "ukphone": "ˈædvəkəsi"
+  },
+  {
+    "name": "vocal",
+    "trans": [
+      "adj. 嗓音的；直言不讳的 [voc声音+-al形容词后缀]"
+    ],
+    "usphone": "ˈvoʊkl",
+    "ukphone": "ˈvəʊkl"
+  },
+  {
+    "name": "vocalist",
+    "trans": [
+      "n. 歌手，声乐家 [vocal嗓音的+-ist人]"
+    ],
+    "usphone": "ˈvoʊkəlɪst",
+    "ukphone": "ˈvəʊkəlɪst"
+  },
+  {
+    "name": "vocabulary",
+    "trans": [
+      "n. 词汇，词汇量 [voc叫→称呼+-abulary词语集合]"
+    ],
+    "usphone": "voʊˈkæbjəleri",
+    "ukphone": "vəˈkæbjələri"
+  },
+  {
+    "name": "vocation",
+    "trans": [
+      "n. 职业；使命，天职 [voc召唤+-ation → 神的召唤]"
+    ],
+    "usphone": "voʊˈkeɪʃn",
+    "ukphone": "vəʊˈkeɪʃn"
+  },
+  {
+    "name": "vocational",
+    "trans": [
+      "adj. 职业的，职业培训的 [vocation职业+-al]"
+    ],
+    "usphone": "voʊˈkeɪʃənl",
+    "ukphone": "vəʊˈkeɪʃənl"
+  },
+  {
+    "name": "avocation",
+    "trans": [
+      "n. 副业，业余爱好 [a-离开+voc召唤+-ation → 从本职中叫开]"
+    ],
+    "usphone": "ˌævəˈkeɪʃn",
+    "ukphone": "ˌævəˈkeɪʃn"
+  },
+  {
+    "name": "evoke",
+    "trans": [
+      "v. 唤起，引起（记忆、情感） [e-出+vok喊 → 喊出来]"
+    ],
+    "usphone": "ɪˈvoʊk",
+    "ukphone": "ɪˈvəʊk"
+  },
+  {
+    "name": "evocative",
+    "trans": [
+      "adj. 引起回忆的，唤起情感的 [e-出+voc喊+-ative]"
+    ],
+    "usphone": "ɪˈvɑːkətɪv",
+    "ukphone": "ɪˈvɒkətɪv"
+  },
+  {
+    "name": "invoke",
+    "trans": [
+      "v. 援引（法律）；祈求；调用 [in-向内+vok喊 → 呼请]"
+    ],
+    "usphone": "ɪnˈvoʊk",
+    "ukphone": "ɪnˈvəʊk"
+  },
+  {
+    "name": "invocation",
+    "trans": [
+      "n. 祈祷；援引；调用 [in-向内+voc喊+-ation]"
+    ],
+    "usphone": "ˌɪnvəˈkeɪʃn",
+    "ukphone": "ˌɪnvəˈkeɪʃn"
+  },
+  {
+    "name": "provoke",
+    "trans": [
+      "v. 激怒，挑衅；激起 [pro-向前+vok喊 → 上前叫阵]"
+    ],
+    "usphone": "prəˈvoʊk",
+    "ukphone": "prəˈvəʊk"
+  },
+  {
+    "name": "provocation",
+    "trans": [
+      "n. 挑衅，激怒 [pro-向前+voc喊+-ation]"
+    ],
+    "usphone": "ˌprɑːvəˈkeɪʃn",
+    "ukphone": "ˌprɒvəˈkeɪʃn"
+  },
+  {
+    "name": "provocative",
+    "trans": [
+      "adj. 挑衅的，煽动性的；引人深思的 [pro-向前+voc喊+-ative]"
+    ],
+    "usphone": "prəˈvɑːkətɪv",
+    "ukphone": "prəˈvɒkətɪv"
+  },
+  {
+    "name": "revoke",
+    "trans": [
+      "v. 撤销，废除，吊销 [re-回+vok喊 → 叫回]"
+    ],
+    "usphone": "rɪˈvoʊk",
+    "ukphone": "rɪˈvəʊk"
+  },
+  {
+    "name": "revocation",
+    "trans": [
+      "n. 撤销，废除，吊销 [re-回+voc喊+-ation]"
+    ],
+    "usphone": "ˌrevəˈkeɪʃn",
+    "ukphone": "ˌrevəˈkeɪʃn"
+  },
+  {
+    "name": "irrevocable",
+    "trans": [
+      "adj. 不可撤销的，无法挽回的 [ir-不+re-回+voc喊+-able]"
+    ],
+    "usphone": "ɪˈrevəkəbl",
+    "ukphone": "ɪˈrevəkəbl"
+  },
+  {
+    "name": "equivocal",
+    "trans": [
+      "adj. 模棱两可的，含糊的 [equi-相等+voc声音+-al → 两种说法分量相同]"
+    ],
+    "usphone": "ɪˈkwɪvəkl",
+    "ukphone": "ɪˈkwɪvəkl"
+  },
+  {
+    "name": "unequivocal",
+    "trans": [
+      "adj. 明确的，毫不含糊的 [un-不+equivocal含糊的]"
+    ],
+    "usphone": "ˌʌnɪˈkwɪvəkl",
+    "ukphone": "ˌʌnɪˈkwɪvəkl"
+  },
+  {
+    "name": "equivocate",
+    "trans": [
+      "v. 含糊其辞，支吾 [equi-相等+voc声音+-ate]"
+    ],
+    "usphone": "ɪˈkwɪvəkeɪt",
+    "ukphone": "ɪˈkwɪvəkeɪt"
+  },
+  {
+    "name": "convoke",
+    "trans": [
+      "v. 召集（会议） [con-共同+vok喊 → 喊到一起]"
+    ],
+    "usphone": "kənˈvoʊk",
+    "ukphone": "kənˈvəʊk"
+  },
+  {
+    "name": "convocation",
+    "trans": [
+      "n. 召集；大会；毕业典礼 [con-共同+voc喊+-ation]"
+    ],
+    "usphone": "ˌkɑːnvəˈkeɪʃn",
+    "ukphone": "ˌkɒnvəˈkeɪʃn"
+  },
+  {
+    "name": "credit",
+    "trans": [
+      "n. 信用；信贷；学分 [cred相信+it]",
+      "v. 把…归功于；相信"
+    ],
+    "usphone": "ˈkredɪt",
+    "ukphone": "ˈkredɪt"
+  },
+  {
+    "name": "creditor",
+    "trans": [
+      "n. 债权人，贷方 [credit信贷+or人]"
+    ],
+    "usphone": "ˈkredɪtər",
+    "ukphone": "ˈkredɪtə"
+  },
+  {
+    "name": "creditable",
+    "trans": [
+      "adj. 值得称赞的，可嘉的 [credit荣誉+able可…的]"
+    ],
+    "usphone": "ˈkredɪtəbl",
+    "ukphone": "ˈkredɪtəbl"
+  },
+  {
+    "name": "discredit",
+    "trans": [
+      "v. 败坏…的名声；使不可信 [dis-否定+credit信任]",
+      "n. 丧失信誉，耻辱"
+    ],
+    "usphone": "dɪsˈkredɪt",
+    "ukphone": "dɪsˈkredɪt"
+  },
+  {
+    "name": "accredit",
+    "trans": [
+      "v. 认可，鉴定合格；委派 [ac-向+credit信任]"
+    ],
+    "usphone": "əˈkredɪt",
+    "ukphone": "əˈkredɪt"
+  },
+  {
+    "name": "credible",
+    "trans": [
+      "adj. 可信的，可靠的 [cred相信+ible可…的]"
+    ],
+    "usphone": "ˈkredəbl",
+    "ukphone": "ˈkredəbl"
+  },
+  {
+    "name": "credibility",
+    "trans": [
+      "n. 可信度，公信力 [cred相信+ibility可…性]"
+    ],
+    "usphone": "ˌkredəˈbɪləti",
+    "ukphone": "ˌkredəˈbɪləti"
+  },
+  {
+    "name": "incredible",
+    "trans": [
+      "adj. 难以置信的；极好的 [in-不+cred相信+ible可…的]"
+    ],
+    "usphone": "ɪnˈkredəbl",
+    "ukphone": "ɪnˈkredəbl"
+  },
+  {
+    "name": "credulous",
+    "trans": [
+      "adj. 轻信的，易受骗的 [cred相信+ulous易…的]"
+    ],
+    "usphone": "ˈkredʒələs",
+    "ukphone": "ˈkredjələs"
+  },
+  {
+    "name": "incredulous",
+    "trans": [
+      "adj. 不肯相信的，表示怀疑的 [in-不+credulous轻信的]"
+    ],
+    "usphone": "ɪnˈkredʒələs",
+    "ukphone": "ɪnˈkredjələs"
+  },
+  {
+    "name": "credence",
+    "trans": [
+      "n. 相信，信任；可信性 [cred相信+ence名词后缀]"
+    ],
+    "usphone": "ˈkriːdns",
+    "ukphone": "ˈkriːdns"
+  },
+  {
+    "name": "credential",
+    "trans": [
+      "n. 资格证明，证书；资历 [cred信任+ential→使人信任之物]"
+    ],
+    "usphone": "krəˈdenʃl",
+    "ukphone": "krəˈdenʃl"
+  },
+  {
+    "name": "creed",
+    "trans": [
+      "n. 信条，教义，信念 [creed=cred相信]"
+    ],
+    "usphone": "kriːd",
+    "ukphone": "kriːd"
+  },
+  {
+    "name": "confide",
+    "trans": [
+      "v. 吐露(秘密)；信赖 [con-完全+fid相信]"
+    ],
+    "usphone": "kənˈfaɪd",
+    "ukphone": "kənˈfaɪd"
+  },
+  {
+    "name": "confidence",
+    "trans": [
+      "n. 信心，自信；信任 [con-完全+fid相信+ence名词后缀]"
+    ],
+    "usphone": "ˈkɑːnfɪdəns",
+    "ukphone": "ˈkɒnfɪdəns"
+  },
+  {
+    "name": "confident",
+    "trans": [
+      "adj. 自信的，确信的 [con-完全+fid相信+ent形容词后缀]"
+    ],
+    "usphone": "ˈkɑːnfɪdənt",
+    "ukphone": "ˈkɒnfɪdənt"
+  },
+  {
+    "name": "confidant",
+    "trans": [
+      "n. 知己，心腹 [con-完全+fid信任+ant人]"
+    ],
+    "usphone": "ˈkɑːnfɪdænt",
+    "ukphone": "ˈkɒnfɪdænt"
+  },
+  {
+    "name": "confidential",
+    "trans": [
+      "adj. 机密的，保密的 [confident信任+ial→只对信任者说的]"
+    ],
+    "usphone": "ˌkɑːnfɪˈdenʃl",
+    "ukphone": "ˌkɒnfɪˈdenʃl"
+  },
+  {
+    "name": "diffident",
+    "trans": [
+      "adj. 缺乏自信的，羞怯的 [dif-不+fid相信+ent…的]"
+    ],
+    "usphone": "ˈdɪfɪdənt",
+    "ukphone": "ˈdɪfɪdənt"
+  },
+  {
+    "name": "fidelity",
+    "trans": [
+      "n. 忠诚，忠实；保真度 [fid信任+elity名词后缀]"
+    ],
+    "usphone": "fɪˈdeləti",
+    "ukphone": "fɪˈdeləti"
+  },
+  {
+    "name": "infidelity",
+    "trans": [
+      "n. 不忠，通奸 [in-不+fidelity忠诚]"
+    ],
+    "usphone": "ˌɪnfɪˈdeləti",
+    "ukphone": "ˌɪnfɪˈdeləti"
+  },
+  {
+    "name": "perfidious",
+    "trans": [
+      "adj. 背信弃义的，不忠的 [per-偏离+fid信任+ious…的]"
+    ],
+    "usphone": "pərˈfɪdiəs",
+    "ukphone": "pəˈfɪdiəs"
+  },
+  {
+    "name": "affidavit",
+    "trans": [
+      "n. 宣誓书 [af-向+fid信任+avit→他已宣誓保证]"
+    ],
+    "usphone": "ˌæfəˈdeɪvɪt",
+    "ukphone": "ˌæfəˈdeɪvɪt"
+  },
+  {
+    "name": "fiduciary",
+    "trans": [
+      "adj. 信托的，受托的 [fiduc信任+iary…的]",
+      "n. 受托人"
+    ],
+    "usphone": "fɪˈduːʃieri",
+    "ukphone": "fɪˈdjuːʃiəri"
+  },
+  {
+    "name": "contradict",
+    "trans": [
+      "v. 反驳；与…矛盾 [contra-相反+dict说]"
+    ],
+    "usphone": "ˌkɑːntrəˈdɪkt",
+    "ukphone": "ˌkɒntrəˈdɪkt"
+  },
+  {
+    "name": "predict",
+    "trans": [
+      "v. 预言，预测 [pre-预先+dict说]"
+    ],
+    "usphone": "prɪˈdɪkt",
+    "ukphone": "prɪˈdɪkt"
+  },
+  {
+    "name": "dictate",
+    "trans": [
+      "v. 口述；命令；支配 [dict说+-ate动词后缀]"
+    ],
+    "usphone": "ˈdɪkteɪt",
+    "ukphone": "dɪkˈteɪt"
+  },
+  {
+    "name": "dictator",
+    "trans": [
+      "n. 独裁者 [dictat命令+-or人]"
+    ],
+    "usphone": "ˈdɪkteɪtər",
+    "ukphone": "dɪkˈteɪtə"
+  },
+  {
+    "name": "diction",
+    "trans": [
+      "n. 措辞；发音方式 [dict说+-ion名词后缀]"
+    ],
+    "usphone": "ˈdɪkʃn",
+    "ukphone": "ˈdɪkʃn"
+  },
+  {
+    "name": "dictionary",
+    "trans": [
+      "n. 词典 [diction措辞+-ary表物]"
+    ],
+    "usphone": "ˈdɪkʃəneri",
+    "ukphone": "ˈdɪkʃənri"
+  },
+  {
+    "name": "edict",
+    "trans": [
+      "n. 法令，敕令 [e-出+dict说→公开宣告]"
+    ],
+    "usphone": "ˈiːdɪkt",
+    "ukphone": "ˈiːdɪkt"
+  },
+  {
+    "name": "verdict",
+    "trans": [
+      "n. 裁决，裁定；定论 [ver真实+dict说]"
+    ],
+    "usphone": "ˈvɜːrdɪkt",
+    "ukphone": "ˈvɜːdɪkt"
+  },
+  {
+    "name": "indict",
+    "trans": [
+      "v. 起诉，控告 [in-针对+dict说]"
+    ],
+    "usphone": "ɪnˈdaɪt",
+    "ukphone": "ɪnˈdaɪt"
+  },
+  {
+    "name": "jurisdiction",
+    "trans": [
+      "n. 司法权；管辖范围 [juris法律+dict说+-ion]"
+    ],
+    "usphone": "ˌdʒʊrɪsˈdɪkʃn",
+    "ukphone": "ˌdʒʊərɪsˈdɪkʃn"
+  },
+  {
+    "name": "benediction",
+    "trans": [
+      "n. 祝福，祝祷 [bene-好+dict说+-ion]"
+    ],
+    "usphone": "ˌbenɪˈdɪkʃn",
+    "ukphone": "ˌbenɪˈdɪkʃn"
+  },
+  {
+    "name": "addict",
+    "trans": [
+      "n. 成瘾者 v. 使上瘾 [ad-向+dict宣告→判归，沉溺于]"
+    ],
+    "usphone": "ˈædɪkt",
+    "ukphone": "ˈædɪkt"
+  },
+  {
+    "name": "dedicate",
+    "trans": [
+      "v. 奉献；把…献给 [de-加强+dic宣告+-ate]"
+    ],
+    "usphone": "ˈdedɪkeɪt",
+    "ukphone": "ˈdedɪkeɪt"
+  },
+  {
+    "name": "indicate",
+    "trans": [
+      "v. 指示；表明 [in-向+dic宣告+-ate]"
+    ],
+    "usphone": "ˈɪndɪkeɪt",
+    "ukphone": "ˈɪndɪkeɪt"
+  },
+  {
+    "name": "abdicate",
+    "trans": [
+      "v. 退位；放弃(职责) [ab-离开+dic宣告+-ate]"
+    ],
+    "usphone": "ˈæbdɪkeɪt",
+    "ukphone": "ˈæbdɪkeɪt"
+  },
+  {
+    "name": "analogy",
+    "trans": [
+      "n. 类比；相似 [ana-按照+log比例、言说+-y]"
+    ],
+    "usphone": "əˈnælədʒi",
+    "ukphone": "əˈnælədʒi"
+  },
+  {
+    "name": "prologue",
+    "trans": [
+      "n. 序言，序幕 [pro-前+logue说]"
+    ],
+    "usphone": "ˈproʊlɔːɡ",
+    "ukphone": "ˈprəʊlɒɡ"
+  },
+  {
+    "name": "epilogue",
+    "trans": [
+      "n. 结语，尾声 [epi-在后+logue说]"
+    ],
+    "usphone": "ˈepɪlɔːɡ",
+    "ukphone": "ˈepɪlɒɡ"
+  },
+  {
+    "name": "dialogue",
+    "trans": [
+      "n. 对话 [dia-相互之间+logue说]"
+    ],
+    "usphone": "ˈdaɪəlɔːɡ",
+    "ukphone": "ˈdaɪəlɒɡ"
+  },
+  {
+    "name": "monologue",
+    "trans": [
+      "n. 独白；长篇大论 [mono-单一+logue说]"
+    ],
+    "usphone": "ˈmɑːnəlɔːɡ",
+    "ukphone": "ˈmɒnəlɒɡ"
+  },
+  {
+    "name": "eulogy",
+    "trans": [
+      "n. 颂词；悼词 [eu-好+log说+-y]"
+    ],
+    "usphone": "ˈjuːlədʒi",
+    "ukphone": "ˈjuːlədʒi"
+  },
+  {
+    "name": "apology",
+    "trans": [
+      "n. 道歉；辩解 [apo-离开+log说→为脱罪而说]"
+    ],
+    "usphone": "əˈpɑːlədʒi",
+    "ukphone": "əˈpɒlədʒi"
+  },
+  {
+    "name": "neologism",
+    "trans": [
+      "n. 新词，新义 [neo-新+log词+-ism]"
+    ],
+    "usphone": "niˈɑːlədʒɪzəm",
+    "ukphone": "niˈɒlədʒɪzəm"
+  },
+  {
+    "name": "tautology",
+    "trans": [
+      "n. 同义反复，赘述 [tauto-相同+log说+-y]"
+    ],
+    "usphone": "tɔːˈtɑːlədʒi",
+    "ukphone": "tɔːˈtɒlədʒi"
+  },
+  {
+    "name": "autograph",
+    "trans": [
+      "n. 亲笔签名；v. 亲笔签名于 [auto-自己+graph写]"
+    ],
+    "usphone": "ˈɔːtəɡræf",
+    "ukphone": "ˈɔːtəɡrɑːf"
+  },
+  {
+    "name": "biography",
+    "trans": [
+      "n. 传记 [bio-生命+graph写+-y]"
+    ],
+    "usphone": "baɪˈɑːɡrəfi",
+    "ukphone": "baɪˈɒɡrəfi"
+  },
+  {
+    "name": "autobiography",
+    "trans": [
+      "n. 自传 [auto-自己+bio生命+graph写+-y]"
+    ],
+    "usphone": "ˌɔːtəbaɪˈɑːɡrəfi",
+    "ukphone": "ˌɔːtəbaɪˈɒɡrəfi"
+  },
+  {
+    "name": "bibliography",
+    "trans": [
+      "n. 参考书目；文献目录 [biblio-书+graph写+-y]"
+    ],
+    "usphone": "ˌbɪbliˈɑːɡrəfi",
+    "ukphone": "ˌbɪbliˈɒɡrəfi"
+  },
+  {
+    "name": "calligraphy",
+    "trans": [
+      "n. 书法 [calli-美+graph写+-y]"
+    ],
+    "usphone": "kəˈlɪɡrəfi",
+    "ukphone": "kəˈlɪɡrəfi"
+  },
+  {
+    "name": "demographic",
+    "trans": [
+      "adj. 人口统计的；n. 特定人口群体 [demo-人民+graph写+-ic]"
+    ],
+    "usphone": "ˌdeməˈɡræfɪk",
+    "ukphone": "ˌdeməˈɡræfɪk"
+  },
+  {
+    "name": "geography",
+    "trans": [
+      "n. 地理学；地形 [geo-地+graph写+-y]"
+    ],
+    "usphone": "dʒiˈɑːɡrəfi",
+    "ukphone": "dʒiˈɒɡrəfi"
+  },
+  {
+    "name": "photograph",
+    "trans": [
+      "n. 照片；v. 拍照 [photo-光+graph画]"
+    ],
+    "usphone": "ˈfoʊtəɡræf",
+    "ukphone": "ˈfəʊtəɡrɑːf"
+  },
+  {
+    "name": "paragraph",
+    "trans": [
+      "n. 段落 [para-旁边+graph写，原指段旁记号]"
+    ],
+    "usphone": "ˈpærəɡræf",
+    "ukphone": "ˈpærəɡrɑːf"
+  },
+  {
+    "name": "telegraph",
+    "trans": [
+      "n. 电报机；v. 发电报 [tele-远+graph写]"
+    ],
+    "usphone": "ˈtelɪɡræf",
+    "ukphone": "ˈtelɪɡrɑːf"
+  },
+  {
+    "name": "graphic",
+    "trans": [
+      "adj. 图表的；生动的 [graph写画+-ic]"
+    ],
+    "usphone": "ˈɡræfɪk",
+    "ukphone": "ˈɡræfɪk"
+  },
+  {
+    "name": "monograph",
+    "trans": [
+      "n. 专著；专题论文 [mono-单一+graph写]"
+    ],
+    "usphone": "ˈmɑːnəɡræf",
+    "ukphone": "ˈmɒnəɡrɑːf"
+  },
+  {
+    "name": "choreography",
+    "trans": [
+      "n. 编舞；舞蹈设计 [choreo-舞蹈+graph写+-y]"
+    ],
+    "usphone": "ˌkɔːriˈɑːɡrəfi",
+    "ukphone": "ˌkɒriˈɒɡrəfi"
+  },
+  {
+    "name": "cartography",
+    "trans": [
+      "n. 制图学；地图绘制 [carto-地图+graph画+-y]"
+    ],
+    "usphone": "kɑːrˈtɑːɡrəfi",
+    "ukphone": "kɑːˈtɒɡrəfi"
+  },
+  {
+    "name": "topography",
+    "trans": [
+      "n. 地形；地貌 [topo-地方+graph写+-y]"
+    ],
+    "usphone": "təˈpɑːɡrəfi",
+    "ukphone": "təˈpɒɡrəfi"
+  },
+  {
+    "name": "seismograph",
+    "trans": [
+      "n. 地震仪 [seismo-地震+graph记录]"
+    ],
+    "usphone": "ˈsaɪzməɡræf",
+    "ukphone": "ˈsaɪzməɡrɑːf"
+  },
+  {
+    "name": "lithograph",
+    "trans": [
+      "n. 石版画；v. 用石版印刷 [litho-石+graph画]"
+    ],
+    "usphone": "ˈlɪθəɡræf",
+    "ukphone": "ˈlɪθəɡrɑːf"
+  },
+  {
+    "name": "ethnography",
+    "trans": [
+      "n. 民族志；人种志 [ethno-民族+graph写+-y]"
+    ],
+    "usphone": "eθˈnɑːɡrəfi",
+    "ukphone": "eθˈnɒɡrəfi"
+  },
+  {
+    "name": "diagram",
+    "trans": [
+      "n. 图表；示意图 [dia-穿过+gram画]"
+    ],
+    "usphone": "ˈdaɪəɡræm",
+    "ukphone": "ˈdaɪəɡræm"
+  },
+  {
+    "name": "program",
+    "trans": [
+      "n. 节目；计划；程序；v. 编程 [pro-在前+gram写]"
+    ],
+    "usphone": "ˈproʊɡræm",
+    "ukphone": "ˈprəʊɡræm"
+  },
+  {
+    "name": "grammar",
+    "trans": [
+      "n. 语法 [gram(m)写、字母+-ar]"
+    ],
+    "usphone": "ˈɡræmər",
+    "ukphone": "ˈɡræmə"
+  },
+  {
+    "name": "epigram",
+    "trans": [
+      "n. 警句；讽刺短诗 [epi-在上+gram写]"
+    ],
+    "usphone": "ˈepɪɡræm",
+    "ukphone": "ˈepɪɡræm"
+  },
+  {
+    "name": "anagram",
+    "trans": [
+      "n. 变位词（字母重排而成的词） [ana-重新+gram字母]"
+    ],
+    "usphone": "ˈænəɡræm",
+    "ukphone": "ˈænəɡræm"
+  },
+  {
+    "name": "hologram",
+    "trans": [
+      "n. 全息图 [holo-完整+gram画]"
+    ],
+    "usphone": "ˈhɑːləɡræm",
+    "ukphone": "ˈhɒləɡræm"
+  },
+  {
+    "name": "compel",
+    "trans": [
+      "v. 强迫，迫使 [com-加强+pel驱使]"
+    ],
+    "usphone": "kəmˈpel",
+    "ukphone": "kəmˈpel"
+  },
+  {
+    "name": "compelling",
+    "trans": [
+      "adj. 令人信服的；引人入胜的 [com-加强+pel驱使+-ing]"
+    ],
+    "usphone": "kəmˈpelɪŋ",
+    "ukphone": "kəmˈpelɪŋ"
+  },
+  {
+    "name": "compulsion",
+    "trans": [
+      "n. 强迫；难以抑制的冲动 [com-加强+puls驱使+-ion名词]"
+    ],
+    "usphone": "kəmˈpʌlʃn",
+    "ukphone": "kəmˈpʌlʃn"
+  },
+  {
+    "name": "compulsive",
+    "trans": [
+      "adj. 强迫性的；难以自制的 [com-加强+puls驱使+-ive形容词]"
+    ],
+    "usphone": "kəmˈpʌlsɪv",
+    "ukphone": "kəmˈpʌlsɪv"
+  },
+  {
+    "name": "compulsory",
+    "trans": [
+      "adj. 强制的，义务的；必修的 [com-加强+puls驱使+-ory形容词]"
+    ],
+    "usphone": "kəmˈpʌlsəri",
+    "ukphone": "kəmˈpʌlsəri"
+  },
+  {
+    "name": "dispel",
+    "trans": [
+      "v. 驱散，消除（疑虑等） [dis-分散+pel驱赶]"
+    ],
+    "usphone": "dɪˈspel",
+    "ukphone": "dɪˈspel"
+  },
+  {
+    "name": "expel",
+    "trans": [
+      "v. 驱逐；开除；排出 [ex-向外+pel驱赶]"
+    ],
+    "usphone": "ɪkˈspel",
+    "ukphone": "ɪkˈspel"
+  },
+  {
+    "name": "expulsion",
+    "trans": [
+      "n. 驱逐；开除；排出 [ex-向外+puls驱赶+-ion名词]"
+    ],
+    "usphone": "ɪkˈspʌlʃn",
+    "ukphone": "ɪkˈspʌlʃn"
+  },
+  {
+    "name": "impel",
+    "trans": [
+      "v. 驱使，激励 [im-向内/向前+pel推]"
+    ],
+    "usphone": "ɪmˈpel",
+    "ukphone": "ɪmˈpel"
+  },
+  {
+    "name": "impulse",
+    "trans": [
+      "n. 冲动；推动力；脉冲 [im-向内/向前+puls推]"
+    ],
+    "usphone": "ˈɪmpʌls",
+    "ukphone": "ˈɪmpʌls"
+  },
+  {
+    "name": "impulsive",
+    "trans": [
+      "adj. 冲动的，易冲动的 [im-向内/向前+puls推+-ive形容词]"
+    ],
+    "usphone": "ɪmˈpʌlsɪv",
+    "ukphone": "ɪmˈpʌlsɪv"
+  },
+  {
+    "name": "propel",
+    "trans": [
+      "v. 推进，驱动；促使 [pro-向前+pel推]"
+    ],
+    "usphone": "prəˈpel",
+    "ukphone": "prəˈpel"
+  },
+  {
+    "name": "propeller",
+    "trans": [
+      "n. 螺旋桨，推进器 [pro-向前+pel推+-er物]"
+    ],
+    "usphone": "prəˈpelər",
+    "ukphone": "prəˈpelə"
+  },
+  {
+    "name": "propellant",
+    "trans": [
+      "n. 推进剂；发射火药 [pro-向前+pel推+-ant物]"
+    ],
+    "usphone": "prəˈpelənt",
+    "ukphone": "prəˈpelənt"
+  },
+  {
+    "name": "propulsion",
+    "trans": [
+      "n. 推进，推进力 [pro-向前+puls推+-ion名词]"
+    ],
+    "usphone": "prəˈpʌlʃn",
+    "ukphone": "prəˈpʌlʃn"
+  },
+  {
+    "name": "repel",
+    "trans": [
+      "v. 击退；排斥；使反感 [re-向后+pel推]"
+    ],
+    "usphone": "rɪˈpel",
+    "ukphone": "rɪˈpel"
+  },
+  {
+    "name": "repellent",
+    "trans": [
+      "n. 驱虫剂 adj. 令人厌恶的；防…的 [re-向后+pel推+-ent]"
+    ],
+    "usphone": "rɪˈpelənt",
+    "ukphone": "rɪˈpelənt"
+  },
+  {
+    "name": "repulse",
+    "trans": [
+      "v. 击退；严词拒绝；使厌恶 [re-向后+puls推]"
+    ],
+    "usphone": "rɪˈpʌls",
+    "ukphone": "rɪˈpʌls"
+  },
+  {
+    "name": "repulsion",
+    "trans": [
+      "n. 厌恶，反感；斥力 [re-向后+puls推+-ion名词]"
+    ],
+    "usphone": "rɪˈpʌlʃn",
+    "ukphone": "rɪˈpʌlʃn"
+  },
+  {
+    "name": "repulsive",
+    "trans": [
+      "adj. 令人厌恶的；排斥的 [re-向后+puls推+-ive形容词]"
+    ],
+    "usphone": "rɪˈpʌlsɪv",
+    "ukphone": "rɪˈpʌlsɪv"
+  },
+  {
+    "name": "pulse",
+    "trans": [
+      "n. 脉搏；脉冲 v. 搏动 [puls推击、跳动]"
+    ],
+    "usphone": "pʌls",
+    "ukphone": "pʌls"
+  },
+  {
+    "name": "pulsate",
+    "trans": [
+      "v. 搏动，有节奏地跳动 [puls跳动+-ate动词]"
+    ],
+    "usphone": "ˈpʌlseɪt",
+    "ukphone": "pʌlˈseɪt"
+  },
+  {
+    "name": "push",
+    "trans": [
+      "v. 推；催促 n. 推动 [经古法语源自拉丁语pulsare推击]"
+    ],
+    "usphone": "pʊʃ",
+    "ukphone": "pʊʃ"
+  },
+  {
+    "name": "appeal",
+    "trans": [
+      "v. 呼吁；上诉；吸引 n. 呼吁；吸引力 [ap-向+peal(同源pel)驱向→向…呼求]"
+    ],
+    "usphone": "əˈpiːl",
+    "ukphone": "əˈpiːl"
+  },
+  {
+    "name": "complicate",
+    "trans": [
+      "v. 使复杂化 [com-一起+plic折叠+-ate使]"
+    ],
+    "usphone": "ˈkɑːmplɪkeɪt",
+    "ukphone": "ˈkɒmplɪkeɪt"
+  },
+  {
+    "name": "complication",
+    "trans": [
+      "n. 复杂化；并发症 [com-一起+plic折叠+-ation名词后缀]"
+    ],
+    "usphone": "ˌkɑːmplɪˈkeɪʃn",
+    "ukphone": "ˌkɒmplɪˈkeɪʃn"
+  },
+  {
+    "name": "complex",
+    "trans": [
+      "adj. 复杂的 n. 综合体；情结 [com-一起+plex编织、折叠]"
+    ],
+    "usphone": "kəmˈpleks",
+    "ukphone": "ˈkɒmpleks"
+  },
+  {
+    "name": "complexity",
+    "trans": [
+      "n. 复杂性 [com-一起+plex折叠+-ity性质]"
+    ],
+    "usphone": "kəmˈpleksəti",
+    "ukphone": "kəmˈpleksəti"
+  },
+  {
+    "name": "comply",
+    "trans": [
+      "v. 遵从，服从 [com-完全+ply填满；词形受ply弯折影响]"
+    ],
+    "usphone": "kəmˈplaɪ",
+    "ukphone": "kəmˈplaɪ"
+  },
+  {
+    "name": "compliance",
+    "trans": [
+      "n. 遵从，合规 [compl(y)遵从+-iance名词后缀]"
+    ],
+    "usphone": "kəmˈplaɪəns",
+    "ukphone": "kəmˈplaɪəns"
+  },
+  {
+    "name": "duplicate",
+    "trans": [
+      "v. 复制 n. 复制品 adj. 完全一样的 [du-二+plic折叠]"
+    ],
+    "usphone": "ˈduːplɪkeɪt",
+    "ukphone": "ˈdjuːplɪkeɪt"
+  },
+  {
+    "name": "duplicity",
+    "trans": [
+      "n. 欺骗，口是心非 [du-二+plic折叠+-ity性质]"
+    ],
+    "usphone": "duːˈplɪsəti",
+    "ukphone": "djuːˈplɪsəti"
+  },
+  {
+    "name": "replicate",
+    "trans": [
+      "v. 复制；重复（实验） [re-再+plic折叠+-ate使]"
+    ],
+    "usphone": "ˈreplɪkeɪt",
+    "ukphone": "ˈreplɪkeɪt"
+  },
+  {
+    "name": "explicit",
+    "trans": [
+      "adj. 明确的，清楚的 [ex-向外+plic折叠→展开说明]"
+    ],
+    "usphone": "ɪkˈsplɪsɪt",
+    "ukphone": "ɪkˈsplɪsɪt"
+  },
+  {
+    "name": "implicit",
+    "trans": [
+      "adj. 含蓄的；内含的 [im-向内+plic折叠]"
+    ],
+    "usphone": "ɪmˈplɪsɪt",
+    "ukphone": "ɪmˈplɪsɪt"
+  },
+  {
+    "name": "implicate",
+    "trans": [
+      "v. 牵连，使卷入 [im-入+plic折叠+-ate使]"
+    ],
+    "usphone": "ˈɪmplɪkeɪt",
+    "ukphone": "ˈɪmplɪkeɪt"
+  },
+  {
+    "name": "implication",
+    "trans": [
+      "n. 含意；可能的影响；牵连 [im-入+plic折叠+-ation名词后缀]"
+    ],
+    "usphone": "ˌɪmplɪˈkeɪʃn",
+    "ukphone": "ˌɪmplɪˈkeɪʃn"
+  },
+  {
+    "name": "imply",
+    "trans": [
+      "v. 暗示，意味着 [im-入+ply折叠→意思藏在里面]"
+    ],
+    "usphone": "ɪmˈplaɪ",
+    "ukphone": "ɪmˈplaɪ"
+  },
+  {
+    "name": "apply",
+    "trans": [
+      "v. 申请；应用；涂抹 [ap-向+ply折叠→贴靠]"
+    ],
+    "usphone": "əˈplaɪ",
+    "ukphone": "əˈplaɪ"
+  },
+  {
+    "name": "application",
+    "trans": [
+      "n. 申请；应用；应用程序 [ap-向+plic折叠+-ation名词后缀]"
+    ],
+    "usphone": "ˌæplɪˈkeɪʃn",
+    "ukphone": "ˌæplɪˈkeɪʃn"
+  },
+  {
+    "name": "multiply",
+    "trans": [
+      "v. 乘；成倍增加；繁殖 [multi-多+ply折叠]"
+    ],
+    "usphone": "ˈmʌltɪplaɪ",
+    "ukphone": "ˈmʌltɪplaɪ"
+  },
+  {
+    "name": "perplex",
+    "trans": [
+      "v. 使困惑 [per-完全+plex缠绕]"
+    ],
+    "usphone": "pərˈpleks",
+    "ukphone": "pəˈpleks"
+  },
+  {
+    "name": "complicity",
+    "trans": [
+      "n. 共谋，串通 [com-共同+plic折叠+-ity名词后缀]"
+    ],
+    "usphone": "kəmˈplɪsəti",
+    "ukphone": "kəmˈplɪsəti"
+  },
+  {
+    "name": "accomplice",
+    "trans": [
+      "n. 同谋，帮凶 [ac-(受accompany影响)+com-共同+plic缠在一起]"
+    ],
+    "usphone": "əˈkɑːmplɪs",
+    "ukphone": "əˈkʌmplɪs"
+  },
+  {
+    "name": "pliable",
+    "trans": [
+      "adj. 柔韧的；易受影响的 [pli弯折+-able可…的]"
+    ],
+    "usphone": "ˈplaɪəbl",
+    "ukphone": "ˈplaɪəbl"
+  },
+  {
+    "name": "deploy",
+    "trans": [
+      "v. 部署，调配 [de-分开+ploy折叠→展开]"
+    ],
+    "usphone": "dɪˈplɔɪ",
+    "ukphone": "dɪˈplɔɪ"
+  },
+  {
+    "name": "employ",
+    "trans": [
+      "v. 雇用；使用 [em-入+ploy折叠→使卷入其中]"
+    ],
+    "usphone": "ɪmˈplɔɪ",
+    "ukphone": "ɪmˈplɔɪ"
+  },
+  {
+    "name": "inexplicable",
+    "trans": [
+      "adj. 无法解释的 [in-不+ex-向外+plic折叠+-able可…的]"
+    ],
+    "usphone": "ˌɪnɪkˈsplɪkəbl",
+    "ukphone": "ˌɪnɪkˈsplɪkəbl"
+  },
+  {
+    "name": "tend",
+    "trans": [
+      "v. 倾向于，易于；照料 [tend伸展→伸向；“照料”义源自attend]"
+    ],
+    "usphone": "tɛnd",
+    "ukphone": "tend"
+  },
+  {
+    "name": "tendency",
+    "trans": [
+      "n. 倾向，趋势 [tend伸向+-ency名词后缀]"
+    ],
+    "usphone": "ˈtɛndənsi",
+    "ukphone": "ˈtendənsi"
+  },
+  {
+    "name": "tense",
+    "trans": [
+      "adj. 紧张的；绷紧的 v. (使)绷紧 [tens伸展→拉紧]"
+    ],
+    "usphone": "tɛns",
+    "ukphone": "tens"
+  },
+  {
+    "name": "tension",
+    "trans": [
+      "n. 紧张；张力；紧张局势 [tens拉伸+-ion名词后缀]"
+    ],
+    "usphone": "ˈtɛnʃən",
+    "ukphone": "ˈtenʃn"
+  },
+  {
+    "name": "tentative",
+    "trans": [
+      "adj. 试探性的，暂定的；犹豫的 [tent尝试(拉丁语tentare，常与“伸手试探”联想)+-ative形容词后缀]"
+    ],
+    "usphone": "ˈtɛntətɪv",
+    "ukphone": "ˈtentətɪv"
+  },
+  {
+    "name": "attend",
+    "trans": [
+      "v. 出席；照料；专心 [at-向+tend伸展→把心思伸向]"
+    ],
+    "usphone": "əˈtɛnd",
+    "ukphone": "əˈtend"
+  },
+  {
+    "name": "attention",
+    "trans": [
+      "n. 注意，专心；关照 [at-向+tent伸展+-ion名词后缀]"
+    ],
+    "usphone": "əˈtɛnʃən",
+    "ukphone": "əˈtenʃn"
+  },
+  {
+    "name": "attentive",
+    "trans": [
+      "adj. 专心的；体贴的，周到的 [at-向+tent伸展+-ive形容词后缀]"
+    ],
+    "usphone": "əˈtɛntɪv",
+    "ukphone": "əˈtentɪv"
+  },
+  {
+    "name": "contend",
+    "trans": [
+      "v. 竞争；主张，声称 [con-共同/加强+tend伸展→奋力争夺]"
+    ],
+    "usphone": "kənˈtɛnd",
+    "ukphone": "kənˈtend"
+  },
+  {
+    "name": "contention",
+    "trans": [
+      "n. 争论；论点；竞争 [con-共同+tent伸展+-ion名词后缀]"
+    ],
+    "usphone": "kənˈtɛnʃən",
+    "ukphone": "kənˈtenʃn"
+  },
+  {
+    "name": "contentious",
+    "trans": [
+      "adj. 有争议的；好争辩的 [content争论+-ious形容词后缀]"
+    ],
+    "usphone": "kənˈtɛnʃəs",
+    "ukphone": "kənˈtenʃəs"
+  },
+  {
+    "name": "distend",
+    "trans": [
+      "v. (使)膨胀，(使)肿胀 [dis-分开+tend伸展→向四周撑开]"
+    ],
+    "usphone": "dɪˈstɛnd",
+    "ukphone": "dɪˈstend"
+  },
+  {
+    "name": "extend",
+    "trans": [
+      "v. 延伸；延长；扩展 [ex-向外+tend伸展]"
+    ],
+    "usphone": "ɪkˈstɛnd",
+    "ukphone": "ɪkˈstend"
+  },
+  {
+    "name": "extension",
+    "trans": [
+      "n. 延伸；延期；扩建部分；电话分机 [ex-向外+tens伸展+-ion名词后缀]"
+    ],
+    "usphone": "ɪkˈstɛnʃən",
+    "ukphone": "ɪkˈstenʃn"
+  },
+  {
+    "name": "extensive",
+    "trans": [
+      "adj. 广泛的；广阔的 [ex-向外+tens伸展+-ive形容词后缀]"
+    ],
+    "usphone": "ɪkˈstɛnsɪv",
+    "ukphone": "ɪkˈstensɪv"
+  },
+  {
+    "name": "extent",
+    "trans": [
+      "n. 范围；程度 [ex-向外+tent伸展→伸展所及]"
+    ],
+    "usphone": "ɪkˈstɛnt",
+    "ukphone": "ɪkˈstent"
+  },
+  {
+    "name": "intend",
+    "trans": [
+      "v. 打算，想要 [in-向+tend伸展→心思伸向目标]"
+    ],
+    "usphone": "ɪnˈtɛnd",
+    "ukphone": "ɪnˈtend"
+  },
+  {
+    "name": "intention",
+    "trans": [
+      "n. 意图，目的 [in-向+tent伸展+-ion名词后缀]"
+    ],
+    "usphone": "ɪnˈtɛnʃən",
+    "ukphone": "ɪnˈtenʃn"
+  },
+  {
+    "name": "intense",
+    "trans": [
+      "adj. 强烈的；紧张的 [in-加强+tens拉紧]"
+    ],
+    "usphone": "ɪnˈtɛns",
+    "ukphone": "ɪnˈtens"
+  },
+  {
+    "name": "intensify",
+    "trans": [
+      "v. (使)加剧，(使)增强 [intens强烈+-ify使]"
+    ],
+    "usphone": "ɪnˈtɛnsɪfaɪ",
+    "ukphone": "ɪnˈtensɪfaɪ"
+  },
+  {
+    "name": "intensive",
+    "trans": [
+      "adj. 密集的，集中的；精耕细作的 [in-加强+tens拉紧+-ive形容词后缀]"
+    ],
+    "usphone": "ɪnˈtɛnsɪv",
+    "ukphone": "ɪnˈtensɪv"
+  },
+  {
+    "name": "pretend",
+    "trans": [
+      "v. 假装；佯称 [pre-在前+tend伸展→在面前铺开作掩饰]"
+    ],
+    "usphone": "prɪˈtɛnd",
+    "ukphone": "prɪˈtend"
+  },
+  {
+    "name": "pretentious",
+    "trans": [
+      "adj. 自命不凡的，矫饰的 [pre-在前+tent伸展+-ious形容词后缀→摆在人前炫示]"
+    ],
+    "usphone": "prɪˈtɛnʃəs",
+    "ukphone": "prɪˈtenʃəs"
+  },
+  {
+    "name": "ostentatious",
+    "trans": [
+      "adj. 炫耀的，铺张的 [os-(ob-)在前+tent伸展+-atious形容词后缀→伸到人前展示]"
+    ],
+    "usphone": "ˌɑːstɛnˈteɪʃəs",
+    "ukphone": "ˌɒstenˈteɪʃəs"
+  }
+]
