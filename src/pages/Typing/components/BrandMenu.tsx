@@ -3,14 +3,13 @@ import { donationDialogAtom } from '@/components/Donation'
 import Slogan from '@/components/Slogan'
 import { Menu, MenuContent, MenuItem, MenuLabel, MenuSeparator, MenuTrigger } from '@/components/ui/menu'
 import { PROJECT_START } from '@/constants'
-import { useNextPageState } from '@/hooks/useBackToPractice'
 import { returnFocusIfTabbed } from '@/utils/hotkeys'
+import { openIntroduction } from '@/utils/introduction'
 import dayjs from 'dayjs'
 import { useSetAtom } from 'jotai'
 import type { ReactNode } from 'react'
 import { useContext, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
 import IconDonationHouse from '~icons/my-icons/donation-house'
 import IconInfo from '~icons/tabler/info-circle'
 
@@ -19,8 +18,6 @@ type BrandMenuProps = { className: string; children: ReactNode }
 /** Behind the name in the header: what this site is, and how to support it. */
 export default function BrandMenu({ className, children }: BrandMenuProps) {
   const { t } = useTranslation()
-  const navigate = useNavigate()
-  const nextPageState = useNextPageState()
   const dispatch = useContext(TypingDispatchContext)
   const setDonationDialog = useSetAtom(donationDialogAtom)
 
@@ -49,7 +46,7 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
           </p>
         </MenuLabel>
         <MenuSeparator />
-        <MenuItem onSelect={() => navigate('/about', { state: nextPageState })}>
+        <MenuItem onSelect={openIntroduction}>
           <IconInfo className="h-4 w-4 text-muted-foreground" />
           {t('footer.links.about')}
         </MenuItem>

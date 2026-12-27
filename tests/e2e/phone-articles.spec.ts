@@ -327,7 +327,7 @@ test('a text that is not started waits in the list, and can be pasted anew', asy
 })
 
 test('the search finds an article, and the back button leads to the list and then out', async ({ page }) => {
-  await open(page, '/about')
+  await open(page, '/settings')
   await page.goto('/articles')
   await page.getByRole('searchbox').tap()
   await page.getByRole('searchbox').fill('狐狸和葡萄')
@@ -349,7 +349,7 @@ test('the search finds an article, and the back button leads to the list and the
   await expect(page).toHaveURL(/\/sentences$/)
   await expect(currentLine(page)).toBeVisible()
   await page.goBack()
-  await expect(page).toHaveURL(/\/about$/)
+  await expect(page).toHaveURL(/\/settings$/)
 })
 
 test('a long text has parts, and each can be opened', async ({ page }) => {

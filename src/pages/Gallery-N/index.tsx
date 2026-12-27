@@ -22,6 +22,7 @@ import { currentPlaceAtom } from '@/store/dictPlaceAtom'
 import { sentenceDictIdAtom } from '@/store/sentenceAtom'
 import { goBack } from '@/utils/goBack'
 import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
+import { isIntroductionBehind } from '@/utils/introduction'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -34,6 +35,14 @@ export type GalleryLocationState = PageLocationState & {
   shelfOf?: string
   /** What to search for at first. */
   searchText?: string
+  /** Opened by an address, so there may be no gallery behind an open dictionary. */
+  isFromLink?: boolean
+}
+
+/** The introduction is outside of the app, so its links have the search and the dictionary in the address. */
+function readLink(address: string): GalleryLocationState {
+  const params = new URLSearchParams(address)
+  return { openedDictId: params.get('dict') ?? undefined, searchText: params.get('search') ?? undefined, isFromLink: true }
 }
 
 const NO_PRACTICES = new Map<string, DictPractice>()
@@ -49,8 +58,9 @@ export default function GalleryPage() {
   const practices = useDictPractices()
   // The current dictionary is read from the storage after the first render.
   const [chosenPosition, setChosenPosition] = useState<ShelfPosition>()
-  const { pathname, state } = useLocation()
-  const { openedDictId, shelfOf, searchText: firstText = '' } = (state as GalleryLocationState | null) ?? {}
+  const { pathname, search: address, state: ownState } = useLocation()
+  const state = (ownState as GalleryLocationState | null) ?? readLink(address)
+  const { openedDictId, shelfOf, searchText: firstText = '' } = state
   const position = chosenPosition ?? getShelfPosition(shelfOf ?? currentDictId)
 
   const onBack = useBackToPractice()
@@ -120,7 +130,8 @@ export default function GalleryPage() {
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
   const showDictionary = (dictId: string | undefined) => {
-    if (!dictId) goBack(navigate, 1)
+    if (!dictId && state.isFromLink && !isIntroductionBehind()) navigate(pathname, { replace: true, state: { searchText: firstText } })
+    else if (!dictId) goBack(navigate, 1)
     // Another volume takes the place of the one on show.
     else navigate(pathname, { replace: true, state: { ...state, openedDictId: dictId } })
   }

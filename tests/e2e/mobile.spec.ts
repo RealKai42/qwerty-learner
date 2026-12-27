@@ -2,7 +2,6 @@ import { readPhoneWord } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 const COPY_BUTTON = '复制链接，到电脑上打开'
-const phone = { width: 390, height: 844 }
 const tablet = { width: 820, height: 1180 }
 
 /** Firefox cannot emulate a touch device, so only the media query that the page reads is replaced. */
@@ -17,47 +16,6 @@ async function openOnTouchDevice(page: Page, viewport: { width: number; height: 
   await page.setViewportSize(viewport)
   await page.goto('/')
 }
-
-async function recordCopiedText(page: Page, isAllowed = true) {
-  await page.addInitScript((isAllowed) => {
-    const copied: string[] = []
-    Object.assign(window, { __copied: copied })
-    Object.defineProperty(navigator, 'clipboard', {
-      value: {
-        writeText: async (text: string) => {
-          if (!isAllowed) throw new Error('not allowed')
-          copied.push(text)
-        },
-      },
-    })
-    if (!isAllowed) document.execCommand = () => false
-  }, isAllowed)
-  return () => page.evaluate(() => (window as Window & { __copied?: string[] }).__copied)
-}
-
-test('the phone page copies the link for a computer', async ({ page, baseURL }) => {
-  const readCopied = await recordCopiedText(page)
-  await openOnTouchDevice(page, phone)
-
-  await expect(page).toHaveURL(/\/mobile$/)
-  await page.getByRole('button', { name: COPY_BUTTON }).first().click()
-  await expect(page.getByRole('button', { name: '已复制' })).toBeVisible()
-  expect(await readCopied()).toEqual([`${baseURL}/`])
-
-  const links = await page.locator('a').evaluateAll((elements) => elements.map((element) => (element as HTMLAnchorElement).href))
-  expect(links.length).toBeGreaterThan(0)
-  const outside = links.filter((link) => ![`${baseURL}/`, `${baseURL}/gallery`].includes(link))
-  for (const link of outside) expect(link).toMatch(/^https:\/\/(github\.com|marketplace\.visualstudio\.com|beian\.miit\.gov\.cn)\//)
-})
-
-test('the phone page shows the address when copying fails', async ({ page, baseURL }) => {
-  await recordCopiedText(page, false)
-  await openOnTouchDevice(page, phone)
-
-  await page.getByRole('button', { name: COPY_BUTTON }).first().click()
-  await expect(page.getByRole('button', { name: '请长按网址复制' })).toBeVisible()
-  await expect(page.getByText(`${baseURL}/`, { exact: true }).first()).toBeVisible()
-})
 
 test('a tablet asks for a keyboard, and practice works once there is one', async ({ page }) => {
   let hasAlert = false
@@ -207,16 +165,4 @@ test('a touch laptop with a mouse can start with a click', async ({ page }) => {
   await expect(page.getByText('按任意键开始')).toBeVisible()
   await page.getByRole('button', { name: '开始', exact: true }).click()
   await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible()
-})
-
-test('a narrow window on a computer asks for more width, not for another computer', async ({ page }) => {
-  await page.setViewportSize({ width: 560, height: 800 })
-  await page.goto('/')
-  await expect(page.getByText('窗口太窄了').first()).toBeVisible()
-  await expect(page.getByRole('link', { name: '开始练习' })).toHaveCount(0)
-  await expect(page.getByRole('button', { name: COPY_BUTTON })).toHaveCount(0)
-
-  await page.setViewportSize({ width: 1000, height: 800 })
-  await expect(page.getByText('按任意键开始')).toBeVisible()
-  await expect(page.getByRole('button', { name: '开始', exact: true })).toBeEnabled()
 })

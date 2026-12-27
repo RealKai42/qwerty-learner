@@ -14,8 +14,7 @@ export const PhoneArticlesPage = lazyPage(() => import('./Articles/phone'))
 export const PhoneSentencePage = lazyPage(() => import('./Sentence/phone'))
 export const PhoneSettingsPage = lazyPage(() => import('./PhoneSettings'))
 export const YearReviewPage = lazyPage(() => import('./YearReview'))
-export const AboutPage = lazyPage(() => import('./About'))
-export const EnglishAboutPage = lazyPage(() => import('./About/EnglishPage'))
+export const SupportPage = lazyPage(() => import('./Support'))
 
 /** Gets the small pages next to the practice, so that they open without a loading screen. The analysis is opened less often. */
 export function preloadPages() {

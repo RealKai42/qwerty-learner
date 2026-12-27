@@ -7,6 +7,7 @@ import { useNextPageState } from '@/hooks/useBackToPractice'
 import { changeInterfaceLanguage } from '@/i18n'
 import { hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom } from '@/store'
 import { returnFocusIfTabbed } from '@/utils/hotkeys'
+import { openIntroduction } from '@/utils/introduction'
 import { useAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import { useContext, useRef, useState } from 'react'
@@ -81,7 +82,7 @@ export default function MoreMenu() {
             <IconLanguage className="h-4 w-4 text-muted-foreground" />
             {nextLanguage.label}
           </MenuItem>
-          <MenuItem onSelect={() => navigate('/about', { state: nextPageState })}>
+          <MenuItem onSelect={openIntroduction}>
             <IconInfo className="h-4 w-4 text-muted-foreground" />
             {t('footer.links.about')}
           </MenuItem>
