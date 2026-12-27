@@ -1,6 +1,5 @@
 import { closeHowlerSound } from './howlerSound'
 import { isPhone } from '@/hooks/useIsPhone'
-import { Howler } from 'howler'
 
 /**
  * The short sounds of the keys on a phone. An iPhone stops the audio context of a page while another app is in front. It can
@@ -35,71 +34,6 @@ let restTimer = 0
 let missed: Request | undefined
 let isWatching = false
 
-/** For the trial: how the sound leaves the page. */
-export const WAYS = [
-  '1 新的改法',
-  '2 不设「和音乐一起放」',
-  '3 当作放音乐',
-  '4 借用发音的通道',
-  '5 和发音一样放',
-  '6 网站上现在的做法',
-] as const
-let way = Number(sessionStorage.getItem('soundWay') ?? 0)
-export const getWay = () => way
-export const soundLog: string[] = []
-const session = () => (navigator as unknown as { audioSession?: { type: string; state?: string } }).audioSession
-export const describeSound = () =>
-  `发音库 ${Howler.ctx?.state ?? '没有'} / ${
-    context ? `${context.state} ${context.currentTime.toFixed(2)}s ${context.sampleRate}` : '没有'
-  } / ${session()?.type ?? '无 audioSession'} ${session()?.state ?? ''}`
-export function note(what: string) {
-  soundLog.push(`${new Date().toTimeString().slice(0, 8)} [${way + 1}] ${what} | ${describeSound()}`)
-  if (soundLog.length > 200) soundLog.shift()
-  window.dispatchEvent(new Event('soundlog'))
-}
-export function setWay(next: number) {
-  way = next
-  sessionStorage.setItem('soundWay', String(next))
-  applySession()
-  close()
-  note('换做法')
-  if (next === 5) window.location.reload()
-}
-export function applySession() {
-  const target = session()
-  if (!target) return
-  try {
-    target.type = way === 1 ? 'auto' : way === 2 ? 'playback' : 'ambient'
-  } catch {
-    // Only a trial.
-  }
-}
-/** Way 4: the context plays through an element, as the words do. */
-let outlet: { element: HTMLAudioElement; node: MediaStreamAudioDestinationNode } | undefined
-/** Way 5: every sound is an element. */
-const elements = new Map<string, HTMLAudioElement[]>()
-function getElements(url: string) {
-  const old = elements.get(url)
-  if (old) return old
-  const list = [0, 1, 2].map(() => Object.assign(new Audio(url), { preload: 'auto' }))
-  elements.set(url, list)
-  return list
-}
-let unlocked = false
-function playElement({ url, volume }: Request) {
-  const list = getElements(url)
-  const element = list.shift()
-  if (!element) return
-  list.push(element)
-  element.volume = volume
-  element.currentTime = 0
-  const at = performance.now()
-  element.play().then(
-    () => note(`按键音 元素 ${Math.round(performance.now() - at)}ms`),
-    (error) => note(`按键音 元素 失败 ${error?.name}`),
-  )
-}
-
 const getClass = () => window.AudioContext ?? (window as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
 
 function decode(data: ArrayBuffer): Promise<AudioBuffer> {
@@ -111,7 +45,6 @@ function decode(data: ArrayBuffer): Promise<AudioBuffer> {
 
 export function loadPhoneSound(url: string): Promise<AudioBuffer> {
   watch()
-  getElements(url)
   const old = sounds.get(url)
   if (old) return old
   const sound = fetch(url)
@@ -131,8 +64,6 @@ function close() {
   isResting = false
   context?.close().catch(() => undefined)
   context = undefined
-  outlet?.element.pause()
-  outlet = undefined
   playing.clear()
 }
 
@@ -165,12 +96,11 @@ function start({ url, volume }: Request, buffer: AudioBuffer) {
   const gain = context.createGain()
   gain.gain.value = volume
   source.buffer = buffer
-  source.connect(gain).connect(outlet?.node ?? context.destination)
+  source.connect(gain).connect(context.destination)
   // Fast typing has one sound of a kind at a time.
   playing.get(url)?.stop()
   playing.set(url, source)
   source.start()
-  note('按键音')
   window.clearTimeout(restTimer)
   restTimer = window.setTimeout(rest, REST_AFTER)
 }
@@ -191,16 +121,13 @@ function playMissed() {
 }
 
 function play(request: Request) {
-  if (way === 4) return playElement(request)
   if (context && isResting) {
     isResting = false
     open(context)
   }
   // Without this, everything that came in the meantime would sound at once.
-  if (!context || isStarting()) {
-    missed = request
-    note('按键音 等着')
-  } else playWhenLoaded(request)
+  if (!context || isStarting()) missed = request
+  else playWhenLoaded(request)
 }
 
 export function playPhoneSound(url: string, volume: number) {
@@ -227,28 +154,12 @@ function hasStopped(now: number): boolean {
 }
 
 function onGesture() {
-  if (isPhone() && way !== 5) closeHowlerSound()
-  if (way === 4) {
-    if (!unlocked) elements.forEach((list) => list.forEach((element) => element.load()))
-    unlocked = true
-    return
-  }
+  if (isPhone()) closeHowlerSound()
   if (context && !hasStopped(performance.now())) return
   const Context = getClass()
   if (!Context) return
   close()
   context = new Context()
-  const made = context
-  made.onstatechange = () => note('状态变了')
-  if (way === 3) {
-    const node = made.createMediaStreamDestination()
-    const element = new Audio()
-    element.srcObject = node.stream
-    element.play().catch((error) => note(`通道打不开 ${error?.name}`))
-    outlet = { element, node }
-  }
-  note('新开声音')
-  ;[300, 1000, 3000].forEach((delay) => window.setTimeout(() => context === made && note(`开了 ${delay}ms，正在开 ${isOpening}`), delay))
   open(context)
 }
 
@@ -257,9 +168,8 @@ function watch() {
   isWatching = true
   GESTURES.forEach((type) => window.addEventListener(type, onGesture, { capture: true, passive: true }))
   document.addEventListener('visibilitychange', () => {
-    note(document.hidden ? '离开' : '回来')
     if (!document.hidden) return
     close()
-    if (isPhone() && way !== 5) closeHowlerSound()
+    if (isPhone()) closeHowlerSound()
   })
 }

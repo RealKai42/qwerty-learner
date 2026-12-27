@@ -189,6 +189,18 @@
         }
       })()
     </script>
+    <script>
+      (() => {
+        const asked = new URLSearchParams(location.search).get('try')
+        if (asked) sessionStorage.setItem('try', asked)
+        const css = {
+          a: '[id^=headlessui-dialog] > .fixed.overflow-y-auto { left: env(safe-area-inset-left) !important; right: env(safe-area-inset-right) !important }',
+          b: 'html, body { background: #fff !important }',
+          c: '[id^=headlessui-dialog] > .fixed { left: env(safe-area-inset-left) !important; right: env(safe-area-inset-right) !important }',
+        }[sessionStorage.getItem('try')]
+        if (css) document.head.appendChild(document.createElement('style')).textContent = css
+      })()
+    </script>
   </head>
   <body>
     <noscript>

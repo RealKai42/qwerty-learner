@@ -1,7 +1,6 @@
 import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { kanaReading } from '@/utils/kana'
-import { note } from '@/utils/sounds/phoneSounds'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useMemo, useState } from 'react'
@@ -115,10 +114,7 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
 
     const howl = (canUsePreloaded && takePreloadedSound(src)) || createSound(src)
     const onStopped = () => setIsPlaying(false)
-    howl.on('play', () => {
-      note('发音')
-      setIsPlaying(true)
-    })
+    howl.on('play', () => setIsPlaying(true))
     howl.on('end', onStopped)
     howl.on('pause', onStopped)
     howl.on('stop', onStopped)
