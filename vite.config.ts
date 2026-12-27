@@ -1,5 +1,6 @@
 import { articleWordsPlugin } from './scripts/articleWords'
 import { examplesPlugin, notesPlugin } from './scripts/examples'
+import { introductionPlugin } from './scripts/introduction'
 import { meaningsPlugin } from './scripts/meanings'
 import { wordLibraryPlugin } from './scripts/wordLibrary'
 import react from '@vitejs/plugin-react'
@@ -12,17 +13,6 @@ import { visualizer } from 'rollup-plugin-visualizer'
 import Icons from 'unplugin-icons/vite'
 import { defineConfig } from 'vite'
 import type { PluginOption } from 'vite'
-
-/** While developing, a folder in public has no index page. The introduction is one. */
-const introductionPlugin = (): PluginOption => ({
-  name: 'introduction',
-  configureServer({ middlewares }) {
-    middlewares.use((request, _response, next) => {
-      request.url = request.url?.replace(/^\/about\/(?=$|\?)/, '/about/index.html')
-      next()
-    })
-  },
-})
 
 // https://vitejs.dev/config/
 export default defineConfig(async ({ mode }) => {
@@ -38,7 +28,7 @@ export default defineConfig(async ({ mode }) => {
       meaningsPlugin() as PluginOption,
       wordLibraryPlugin() as PluginOption,
       articleWordsPlugin() as PluginOption,
-      introductionPlugin(),
+      introductionPlugin() as PluginOption,
       Icons({
         compiler: 'jsx',
         jsx: 'react',
