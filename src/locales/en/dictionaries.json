@@ -655,10 +655,6 @@
       "name": "IELTS 7000 in 100 sentences",
       "description": "Word list of the XDF book “7000 IELTS words in 100 sentences”"
     },
-    "IELTS-oral-900": {
-      "name": "IELTS Speaking 900 (beta)",
-      "description": "900 IELTS Speaking sentences. Make the word font smaller in Settings first"
-    },
     "IELTS-listening-NeworientalDirect-Task1": {
       "name": "XDF Listening, day 1",
       "description": "XDF IELTS Listening, intermediate, day 1"
@@ -2347,18 +2343,6 @@
       "name": "Modern full-stack & cloud-native terms",
       "description": "Core terminology across frontend, backend, databases, distributed systems, Docker/K8s, and observability"
     },
-    "code-review-github": {
-      "name": "Code review & GitHub expressions",
-      "description": "Authentic phrases and short sentences engineers write in PR descriptions, reviews, and feedback"
-    },
-    "tech-standup-meetings": {
-      "name": "Tech standups & engineering meetings",
-      "description": "Practical spoken expressions for daily standups, blockers, design trade-offs, and incident calls"
-    },
-    "tech-interview-system-design": {
-      "name": "Tech interview & system design phrases",
-      "description": "High-impact expressions for behavioral STAR stories, algorithm walkthroughs, and system design"
-    },
     "modern-dev-cli": {
       "name": "Modern Git, Docker & Linux CLI",
       "description": "Frequently used Git, Docker, kubectl, ripgrep/jq, and debugging commands for daily workflow"
@@ -2375,14 +2359,6 @@
       "name": "Essential English collocations",
       "description": "Authentic verb-noun and adjective-noun collocations for natural expression"
     },
-    "workplace-slack-email": {
-      "name": "Workplace Slack & email expressions",
-      "description": "Natural async communication sentences for remote teams, updates, requests, and scheduling"
-    },
-    "authentic-spoken-sentences": {
-      "name": "Authentic American spoken sentences",
-      "description": "Everyday natural spoken sentences covering small talk, opinions, travel, and reactions"
-    },
     "confusable-words-pairs": {
       "name": "Commonly confused English word pairs",
       "description": "Lookalike and confusable pairs placed side by side with concise contrast notes"
@@ -2390,10 +2366,6 @@
     "word-roots-families": {
       "name": "Core Latin & Greek root word families",
       "description": "Vocabulary grouped by 25 high-yield roots with root breakdowns in definitions"
-    },
-    "ielts-toefl-writing-sentences": {
-      "name": "IELTS & TOEFL high-band writing sentences",
-      "description": "Natural Band 8+ academic writing sentences covering arguments, cause-effect, concession, and trends"
     },
     "academic-paper-writing": {
       "name": "Academic paper writing",
