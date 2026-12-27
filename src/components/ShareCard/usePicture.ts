@@ -2,6 +2,7 @@ import type { Card } from './layout'
 import type { Assets } from './paint'
 import { SAVED_SCALE, paintCard, toBlob } from './paint'
 import { recordShareAction } from '@/utils'
+import { isIPhone, isInApp, sharePicture } from '@/utils/savePicture'
 import { toDataUrl } from '@/utils/toDataUrl'
 import { useCallback, useEffect, useState } from 'react'
 
@@ -37,6 +38,8 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
   /** What to do as soon as the picture that the user chose is there. */
   const [queued, setQueued] = useState<Action>()
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle')
+  /** What a phone asks for when the button did not do it: another tap, or a long press on the picture. */
+  const [help, setHelp] = useState<'again' | 'press'>()
 
   useEffect(() => {
     if (!card || !assets) return
@@ -53,6 +56,7 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
       async (blob) => {
         if (!isCurrent) return
         setCopyState('idle')
+        setHelp(undefined)
         const url = isPhone ? await toDataUrl(blob) : URL.createObjectURL(blob)
         if (isCurrent) setShown({ url, blob, card })
       },
@@ -91,22 +95,21 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
 
   const save = useCallback(async () => {
     if (!shown) return
+    if (isPhone && (isInApp || isIPhone)) return setHelp('press')
     const { saveAs } = await import('file-saver')
     saveAs(shown.blob, getFileName())
     recordShareAction('download', trackedStyle)
-  }, [shown, getFileName, trackedStyle])
+  }, [shown, getFileName, trackedStyle, isPhone])
 
   const share = useCallback(async () => {
     if (!shown) return
     const file = new File([shown.blob], getFileName(), { type: 'image/png' })
-    try {
-      if (!canShareFile(file)) return await save()
-      await navigator.share({ files: [file] })
-      recordShareAction('share', trackedStyle)
-    } catch (error) {
-      // The user has closed the list of apps.
-      if ((error as DOMException).name !== 'AbortError') await save()
-    }
+    setHelp(undefined)
+    if (!canShareFile(file)) return save()
+    const result = await sharePicture(file)
+    if (result === 'shared') recordShareAction('share', trackedStyle)
+    if (result === 'late') setHelp('again')
+    if (result === 'failed') await save()
   }, [shown, getFileName, trackedStyle, save])
 
   const run = useCallback((action: Action) => ({ copy, save, share }[action]()), [copy, save, share])
@@ -118,9 +121,10 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
   }, [queued, isReady, run])
   /** An early press waits, so that it never takes the picture before. The browsers want the copying in the click itself. */
   const press = (action: Action) => {
-    if (!isReady) return shown && setQueued(action)
+    // Before the first picture is there, nobody can see what would be copied.
+    if (!isReady) return (shown || isPhone) && setQueued(action)
     return run(action)
   }
 
-  return { shown, isReady, hasPaintFailed, copyState, hasCopy: canCopy(), press }
+  return { shown, isReady, isQueued: queued !== undefined, hasPaintFailed, copyState, help, hasCopy: canCopy(), press }
 }
