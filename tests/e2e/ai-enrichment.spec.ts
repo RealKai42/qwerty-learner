@@ -42,7 +42,7 @@ test('lazily loads notes on hover with AI attribution, hides them in dictation, 
   await expect(dialog).toBeVisible()
   await expect(dialog).toContainText('I had to cancel the order')
   await expect(dialog).toContainText('cancel an order')
-  await expect(dialog).toContainText('助记：')
+  await expect(dialog.getByText('助记', { exact: true })).toBeVisible()
   await expect(dialog).toContainText('搭配与助记由 AI 生成，可能有错')
 })
 

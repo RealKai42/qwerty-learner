@@ -439,7 +439,9 @@ test('a word can go on while a sheet is still leaving', async ({ page }) => {
   ]) {
     await expect.poll(() => readPhoneWord(page)).toBe(word)
     await openMenu(page)
+    await expect(dialog).toBeVisible()
     await page.waitForTimeout(400)
+    await expect(dialog).toBeVisible()
     const title = dialog.getByRole('heading').first()
     if (close === 'button') await dialog.getByRole('button', { name: '关闭', exact: true }).tap()
     else await swipe(page, { x: 180, y: ((await title.boundingBox())?.y ?? 0) + 10 }, 250, title)

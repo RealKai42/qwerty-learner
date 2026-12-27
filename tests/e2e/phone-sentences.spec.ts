@@ -289,7 +289,8 @@ test('the sheet has the whole name, other groups and other dictionaries', async 
   await page.getByRole('button', { name: 'CET-4 第 1 组' }).tap()
   const sheet = page.getByRole('dialog', { name: 'CET-4' })
   await expect(sheet.getByRole('button', { name: /第 1 组/ })).toBeVisible()
-  // The back button only closes the sheet.
+  // The back button only closes the sheet. Before the sheet is in the history, which nobody is fast enough for, it would leave the site.
+  await expect.poll(() => page.evaluate(() => Boolean(history.state?.hasOverlay))).toBe(true)
   await page.goBack()
   await expect(sheet).toBeHidden()
   // It is over the keys until it is down.
