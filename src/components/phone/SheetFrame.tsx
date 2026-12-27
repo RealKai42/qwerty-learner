@@ -1,6 +1,6 @@
 import { useNoSecondTap } from './useNoSecondTap'
 import { useSwipeDown } from './useSwipeDown'
-import { LeaveListener, focusAtFirst, useFocusReturn } from '@/components/ui/dialog'
+import { DialogLayer, LeaveListener, focusAtFirst, useFocusReturn } from '@/components/ui/dialog'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
 import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd'
 import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
@@ -68,32 +68,31 @@ export default function SheetFrame(props: SheetFrameProps) {
   return (
     <Dialog.Root open={isOpen} onOpenChange={(isOpen) => !isOpen && onClose()}>
       <Dialog.Portal>
-        <Dialog.Overlay
-          ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)}
-          className="window-overlay fixed inset-0 z-50 bg-black/40 dark:bg-black/60"
-        />
-        {/* Radix takes it away at once with the sheet in it, unless it has an animation of its own to wait for. */}
-        <div
-          ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)}
-          data-state={isOpen ? 'open' : 'closed'}
-          className={`sheet-place pointer-events-none fixed inset-x-0 bottom-0 z-50 flex flex-col wide:inset-y-0 wide:max-h-none wide:justify-center wide:py-4 ${heightClassName}`}
-        >
-          <Dialog.Content
-            ref={useLeaveWithoutAnimationEnd(setPanel)}
-            aria-describedby={undefined}
-            {...focus}
-            onPointerDownOutside={ignoreOldTouch}
-            onClickCapture={onClick}
-            className={`sheet pointer-events-auto relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-background text-foreground focus:outline-hidden wide:rounded-b-2xl ${className}`}
+        <DialogLayer isOpen={isOpen} className="z-50">
+          <Dialog.Overlay
+            ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)}
+            className="window-overlay fixed inset-0 bg-black/40 dark:bg-black/60"
+          />
+          <div
+            className={`pointer-events-none fixed inset-x-0 bottom-0 flex flex-col wide:inset-y-0 wide:max-h-none wide:justify-center wide:py-4 ${heightClassName}`}
           >
-            <span
-              aria-hidden
-              className="absolute top-1.5 left-1/2 z-10 h-1 w-9 -translate-x-1/2 rounded-full bg-gray-300 dark:bg-gray-600"
-            />
-            {children}
-            {onLeft && <LeaveListener onLeft={onLeft} />}
-          </Dialog.Content>
-        </div>
+            <Dialog.Content
+              ref={useLeaveWithoutAnimationEnd(setPanel)}
+              aria-describedby={undefined}
+              {...focus}
+              onPointerDownOutside={ignoreOldTouch}
+              onClickCapture={onClick}
+              className={`sheet pointer-events-auto relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-background text-foreground focus:outline-hidden wide:rounded-b-2xl ${className}`}
+            >
+              <span
+                aria-hidden
+                className="absolute top-1.5 left-1/2 z-10 h-1 w-9 -translate-x-1/2 rounded-full bg-gray-300 dark:bg-gray-600"
+              />
+              {children}
+              {onLeft && <LeaveListener onLeft={onLeft} />}
+            </Dialog.Content>
+          </div>
+        </DialogLayer>
       </Dialog.Portal>
     </Dialog.Root>
   )

@@ -453,28 +453,38 @@ test('a word can go on while a sheet is still leaving', async ({ page }) => {
   }
 })
 
-test('a sheet that is still leaving can open again', async ({ page }) => {
-  await openWords(page, ['cancel', 'remote'])
-  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
-  // A busy phone, on which the sheet takes its time.
-  await page.addStyleTag({ content: '[data-state="closed"] { animation-duration: 2s !important }' })
-  const menu = page.getByRole('button', { name: '菜单' })
-  const box = await menu.boundingBox()
-  if (!box) throw new Error('There is no menu')
-  const dialog = page.getByRole('dialog')
-  await menu.tap()
-  await expect(dialog).toBeVisible()
-  await page.waitForTimeout(400)
-  await dialog.getByRole('button', { name: '关闭', exact: true }).tap()
-  await expect(dialog).toHaveAttribute('data-state', 'closed')
-  await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
-  await expect(dialog).toHaveAttribute('data-state', 'open')
-  await page.waitForTimeout(600)
-  await expect(dialog).toHaveAttribute('data-state', 'open')
-  // A tap beside it closes it as always.
-  await page.touchscreen.tap(195, 20)
-  await expect(dialog).toHaveCount(0)
-})
+for (const shade of ['with its shade', 'after its shade']) {
+  test(`a sheet that is still leaving can open again: ${shade}`, async ({ page }) => {
+    await openWords(page, ['cancel', 'remote'])
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    // A busy phone, on which the sheet takes its time.
+    const shadeTime = shade === 'after its shade' ? '1ms' : '2s'
+    await page.addStyleTag({
+      content: `[data-state="closed"] { animation-duration: 2s !important }
+        .window-overlay[data-state="closed"] { animation-duration: ${shadeTime} !important }`,
+    })
+    const menu = page.getByRole('button', { name: '菜单' })
+    const box = await menu.boundingBox()
+    if (!box) throw new Error('There is no menu')
+    const dialog = page.getByRole('dialog')
+    await menu.tap()
+    await expect(dialog).toBeVisible()
+    await page.waitForTimeout(400)
+    await dialog.getByRole('button', { name: '关闭', exact: true }).tap()
+    await expect(dialog).toHaveAttribute('data-state', 'closed')
+    if (shade === 'after its shade') await expect(page.locator('.window-overlay')).toHaveCount(0)
+    await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
+    await expect(dialog).toHaveAttribute('data-state', 'open')
+    await page.waitForTimeout(600)
+    await expect(dialog).toHaveAttribute('data-state', 'open')
+    const sound = dialog.getByRole('switch', { name: '按键和提示音', exact: true })
+    await sound.tap()
+    await expect(sound).not.toBeChecked()
+    // A tap beside it closes it as always.
+    await page.touchscreen.tap(195, 20)
+    await expect(dialog).toHaveCount(0)
+  })
+}
 
 test('a second tap on a chapter does not reach the one that slides past', async ({ page }) => {
   await emulatePhone(page)

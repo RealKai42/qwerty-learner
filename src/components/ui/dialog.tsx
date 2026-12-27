@@ -26,6 +26,25 @@ type DialogContentProps = React.ComponentPropsWithoutRef<typeof DialogPrimitive.
   onLeft?: () => void
 }
 
+/**
+ * Holds the shade and the dialog over it, for a dialog that is not inside of its shade. Radix would put each of them on the
+ * page by itself, and leave when it has faded out. When the dialog opens again in between, only the shade would be new, and
+ * so lie over the dialog and take every touch.
+ */
+export const DialogLayer = React.forwardRef<HTMLDivElement, { isOpen: boolean; className: string; children: React.ReactNode }>(
+  function DialogLayer({ isOpen, className, children }, ref) {
+    return (
+      <div
+        ref={useLeaveWithoutAnimationEnd(ref)}
+        data-state={isOpen ? 'open' : 'closed'}
+        className={cn('dialog-layer relative', className)}
+      >
+        {children}
+      </div>
+    )
+  },
+)
+
 /** The dialog stays on the page while it fades out. */
 export function LeaveListener({ onLeft }: { onLeft: () => void }) {
   const markerRef = React.useRef<HTMLSpanElement>(null)
