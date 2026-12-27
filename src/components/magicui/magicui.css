@@ -57,10 +57,3 @@
     animation: none;
   }
 }
-
-/* The new theme spreads in a circle. See `revealTheme`. */
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
-}

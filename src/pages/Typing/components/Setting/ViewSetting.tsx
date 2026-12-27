@@ -1,5 +1,4 @@
 import SettingScroll from './SettingScroll'
-import { revealTheme } from '@/components/magicui/theme-reveal'
 import { Button } from '@/components/ui/button'
 import { SettingChoice, SettingGroup, SettingSlider, SettingSwitch } from '@/components/ui/setting-row'
 import { defaultFontSizeConfig } from '@/constants'
@@ -30,11 +29,7 @@ export default function ViewSetting() {
         />
       </SettingGroup>
       <SettingGroup title={t('settings.view.theme')}>
-        <SettingSwitch
-          label={t('header.darkMode')}
-          checked={isOpenDarkMode}
-          onChange={(isOpen) => revealTheme(() => setIsOpenDarkMode(isOpen))}
-        />
+        <SettingSwitch label={t('header.darkMode')} checked={isOpenDarkMode} onChange={setIsOpenDarkMode} />
       </SettingGroup>
       <SettingGroup title={t('settings.view.font')}>
         <SettingSlider
