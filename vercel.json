@@ -2,8 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "git": {
     "deploymentEnabled": {
-      "**": false,
-      "test/phone-practice": true
+      "**": false
     }
   },
   "headers": [
