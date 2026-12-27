@@ -58,6 +58,9 @@ test.describe('a pasted text', () => {
     await expect(dialog(page).locator('s')).toHaveText(['你好 https://example.com 😀'])
     await expect(field(page)).toBeHidden()
 
+    // The second click is on the one that is chosen already.
+    await page.getByRole('radio', { name: '整理后' }).click()
+    await page.getByRole('radio', { name: '整理后' }).click()
     await page.keyboard.press('Enter')
     await type(page, [FIRST])
     await expect(currentText(page)).toHaveText(SECOND)

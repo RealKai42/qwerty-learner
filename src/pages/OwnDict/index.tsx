@@ -107,6 +107,11 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
     [isLastWord, t],
   )
 
+  const search = (query: string) => {
+    setQuery(query)
+    scrollRef.current?.scrollTo(0, 0)
+  }
+
   return (
     <PageFrame
       title={name}
@@ -119,11 +124,8 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
         <NameField id={id} name={name} />
         <SearchField
           value={query}
-          onChange={(query) => {
-            setQuery(query)
-            scrollRef.current?.scrollTo(0, 0)
-          }}
-          onClear={() => setQuery('')}
+          onChange={search}
+          onClear={() => search('')}
           clearLabel={t('article.search.clear')}
           aria-label={t('ownDict.search')}
           placeholder={t('ownDict.search')}

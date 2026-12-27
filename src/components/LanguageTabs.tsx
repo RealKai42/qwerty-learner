@@ -19,7 +19,7 @@ export default function LanguageTabs({ languages, value, onChange }: LanguageTab
       options={languages.map((item) => ({ value: item, name: t(`wordBook.languages.${item}`) }))}
       value={value}
       onChange={onChange}
-      className="mt-4 w-fit phone:mt-1"
+      className="mt-4 w-fit max-w-full flex-wrap phone:mt-0 phone:mb-0"
     />
   )
 }

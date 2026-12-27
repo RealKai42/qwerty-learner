@@ -4,7 +4,7 @@ import React from 'react'
 /** Most waits are over before the eye would notice them, so the ring takes a moment to appear. */
 export const LoadingUI: React.FC<{ className?: string }> = ({ className }) => (
   <div role="status" className={cn('h-8 w-8 animate-[fadeIn_0.2s_0.15s_both]', className)}>
-    <div className="h-full w-full animate-spin rounded-full border-[3px] border-brand/20 border-t-brand motion-reduce:animate-[spin_1.5s_linear_infinite]" />
+    <div className="h-full w-full animate-spin rounded-full border-[3px] border-border border-t-brand motion-reduce:animate-[spin_1.5s_linear_infinite]" />
   </div>
 )
 

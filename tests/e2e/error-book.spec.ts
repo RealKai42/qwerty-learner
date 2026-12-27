@@ -1,3 +1,4 @@
+import { PHONE_OPTIONS, emulatePhone, setBefore } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import { readFileSync } from 'node:fs'
 
@@ -146,6 +147,27 @@ test('keeps the languages apart', async ({ page }) => {
   await startTyping(page, japanese)
   await typeWord(page, japanese)
   await expect(page.getByRole('button', { name: '返回错题本' })).toBeVisible()
+})
+
+test.describe('a narrow phone', () => {
+  test.use({ ...PHONE_OPTIONS, viewport: { width: 320, height: 640 } })
+
+  test('every language is in sight', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true })
+    const dicts = ['cet4', 'japanese001', 'javaString', 'indonesian_highFrequency_3043', 'kazakh_basic_3000_arabic_hapin']
+    await openErrorBook(
+      page,
+      dicts.map((dict) => ({ word: 'cancel', dict, wrongCount: 1 })),
+    )
+    // The names are longer in English.
+    await page.evaluate(() => localStorage.setItem('interfaceLanguage', 'en'))
+    await page.reload()
+    const tabs = page.getByRole('radio')
+    await expect(tabs.first()).toHaveText('English')
+    expect(await tabs.count()).toBeGreaterThan(3)
+    for (const tab of await tabs.all()) await expect(tab).toBeInViewport({ ratio: 0.99 })
+  })
 })
 
 test('offers no practice without a word to practice', async ({ page }) => {

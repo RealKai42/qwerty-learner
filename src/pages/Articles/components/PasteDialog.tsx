@@ -281,10 +281,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
               size="sm"
               options={(['text', 'original'] as const).map((value) => ({ value, name: t(`article.paste.views.${value}`) }))}
               value={view}
-              onChange={(view) => {
-                setView(view)
-                rootRef.current?.focus({ preventScroll: true })
-              }}
+              onChange={setView}
             />
           )}
         </div>

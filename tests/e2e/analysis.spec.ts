@@ -250,6 +250,9 @@ test('the keyboard marks the key that should have been pressed, by how often it 
   }).toPass()
   await keyboard.getByRole('radio', { name: '打得慢' }).click()
   await expect(keyboard.getByRole('heading', { name: /找得最慢/ })).toBeVisible()
+  // After a click, the arrow keys are for the page again.
+  await page.keyboard.press('ArrowDown')
+  await expect(keyboard.getByRole('radio', { name: '打得慢' })).toBeChecked()
 })
 
 test('words from dictation leave out the keys and fingers, and still count as words', async ({ page }) => {

@@ -1,7 +1,9 @@
 import { useIndicator } from '@/components/ui/indicator'
 import { FOCUS_RING } from '@/components/ui/styles'
+import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { cn } from '@/utils/ui'
 import { RadioGroup } from 'radix-ui'
+import type { MouseEvent } from 'react'
 
 type SegmentedProps<T extends string> = {
   label: string
@@ -12,6 +14,14 @@ type SegmentedProps<T extends string> = {
   className?: string
 }
 
+/** A click is no wish to go on with the arrow keys here. They scroll the page again, and Enter is for the page or the dialog. */
+function giveFocusBack({ currentTarget, detail }: MouseEvent<HTMLElement>) {
+  if (detail === 0 || isControlChosenByKeyboard()) return
+  const around = currentTarget.parentElement?.closest<HTMLElement>('[tabindex]')
+  if (around) around.focus({ preventScroll: true })
+  else if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
+}
+
 /** Two or three options side by side in a groove. A key cap lies on the chosen one, and slides to the next. */
 export function Segmented<T extends string>({ label, options, value, onChange, size = 'default', className }: SegmentedProps<T>) {
   const [ref, place] = useIndicator<HTMLDivElement>(value)
@@ -20,14 +30,17 @@ export function Segmented<T extends string>({ label, options, value, onChange, s
       ref={ref}
       value={value}
       onValueChange={(value) => onChange(value as T)}
+      onClick={giveFocusBack}
       aria-label={label}
-      className={cn('relative flex shrink-0 gap-0.5 rounded-lg bg-muted p-0.5', className)}
+      className={cn(
+        // On a phone, the groove looks lower than what a finger can touch.
+        'relative flex shrink-0 gap-0.5 rounded-lg bg-muted p-0.5 phone:-my-1.5 phone:bg-transparent phone:py-0 phone:before:absolute phone:before:inset-x-0 phone:before:inset-y-1 phone:before:rounded-lg phone:before:bg-muted',
+        className,
+      )}
     >
-      <span
-        aria-hidden
-        style={place}
-        className="absolute rounded-md bg-segment shadow-[0_1px_2px_var(--shadow-far),0_0_0_0.5px_var(--shadow-near)] motion-reduce:transition-none!"
-      />
+      <span aria-hidden style={place} className="absolute motion-reduce:transition-none! phone:py-1.5">
+        <span className="block h-full rounded-md bg-segment shadow-[0_1px_2px_var(--shadow-far),0_0_0_0.5px_var(--shadow-near)]" />
+      </span>
       {options.map(({ value, name, lang }) => (
         <RadioGroup.Item
           key={value}
