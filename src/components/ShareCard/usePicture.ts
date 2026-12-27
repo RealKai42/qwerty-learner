@@ -108,7 +108,10 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
       setHelp(undefined)
       if (!canShareFile(file)) return save()
       const result = await sharePicture(file)
-      if (result === 'shared') recordShareAction('share', trackedStyle)
+      if (result === 'shared') {
+        setHelp(undefined)
+        recordShareAction('share', trackedStyle)
+      }
       // A tap that did not have to wait is as new as the next one would be.
       if (result === 'late') setHelp(hasWaited ? 'again' : 'press')
       if (result === 'failed') await save()

@@ -303,7 +303,11 @@ test('the share picture can be saved on a phone', async ({ page }) => {
 })
 
 /** An iPhone whose list of apps does what `share` says. The number of times it was asked for is the title of the page. */
-async function openShareOnIPhone(browser: Browser, share: 'works' | 'is late once' | 'is always late' | 'fails', viewport = PHONE) {
+async function openShareOnIPhone(
+  browser: Browser,
+  share: 'works' | 'is late once' | 'is always late' | 'is open for a while' | 'fails',
+  viewport = PHONE,
+) {
   const userAgent = 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X)'
   const context = await browser.newContext({ ...PHONE_OPTIONS, viewport, userAgent })
   const page = await context.newPage()
@@ -316,6 +320,10 @@ async function openShareOnIPhone(browser: Browser, share: 'works' | 'is late onc
       count += 1
       document.title = `${count} ${data?.files?.[0].type} ${data?.files?.[0].name}`
       if (share === 'is always late' || (share === 'is late once' && count === 1)) throw new DOMException('', 'NotAllowedError')
+      if (share === 'is open for a while') {
+        if (count > 1) throw new DOMException('', 'InvalidStateError')
+        await new Promise((resolve) => setTimeout(resolve, 5000))
+      }
       // Some browsers inside other apps say at once that the user has closed it.
       if (share === 'fails') throw new DOMException('', 'AbortError')
     }
@@ -379,6 +387,19 @@ for (const [share, shown] of [
   })
 }
 
+test('two quick taps open the list of apps once, and nothing says that it did not work', async ({ browser }) => {
+  const { context, page } = await openShareOnIPhone(browser, 'is open for a while')
+  await openWithRecords(page, typed(true))
+  await page.getByRole('button', { name: '分享', exact: true }).tap()
+  const dialog = page.getByRole('dialog')
+  await expect(dialog.getByRole('img', { name: /^分享图/ })).toBeVisible()
+  await dialog.getByRole('button', { name: '保存或分享' }).tap()
+  await dialog.getByRole('button', { name: '保存或分享' }).tap()
+  await expect(page).toHaveTitle(/^2 /)
+  await expect(dialog.getByText('也可以长按图片，存到相册。')).toBeVisible()
+  await context.close()
+})
+
 test('an iPhone without its list of apps says how to keep the picture', async ({ browser }) => {
   const { context, page } = await openShareOnIPhone(browser, 'fails')
   let hasDownload = false
@@ -398,7 +419,7 @@ for (const [width, height] of [
   [667, 331],
   [568, 300],
 ]) {
-  test(`the button of the share picture is in view on a phone of ${width} by ${height}`, async ({ browser }) => {
+  test(`the share picture and its buttons are in view on a phone of ${width} by ${height}`, async ({ browser }) => {
     const { context, page } = await openShareOnIPhone(browser, 'works', { width, height })
     await openWithRecords(page, typed(true))
     await page.getByRole('button', { name: '分享', exact: true }).tap()
@@ -408,6 +429,9 @@ for (const [width, height] of [
     await expect(dialog.getByRole('button', { name: '保存或分享' })).toBeInViewport({ ratio: 1 })
     await dialog.getByRole('button', { name: '保存或分享' }).tap()
     await expect(page).toHaveTitle(/^1 /)
+    // Nothing lies over it.
+    await dialog.getByRole('button', { name: '关闭对话框' }).tap()
+    await expect(dialog).toBeHidden()
     await context.close()
   })
 }
