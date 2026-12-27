@@ -2,17 +2,17 @@ import { findTypedWords, splitAtWord } from '../../src/utils/exampleWord'
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'fs'
 
-const wordsOf = (sentence: string, form: string) =>
+const wordsOf = (sentence: string, form: string | string[]) =>
   splitAtWord(sentence, form)
     .filter(({ isWord }) => isWord)
     .map(({ text }) => text)
-const textOf = (sentence: string, form: string) =>
+const textOf = (sentence: string, form: string | string[]) =>
   splitAtWord(sentence, form)
     .map(({ text }) => text)
     .join('')
 
 test.describe('the word of an example sentence', () => {
-  const sentences: [string, string, string, string[]][] = [
+  const sentences: [string, string, string | string[], string[]][] = [
     ['a whole word', 'The cat sat on the mat.', 'cat', ['cat']],
     ['not part of a longer word', 'She put the cat in the category.', 'cat', ['cat']],
     ['whatever its case', 'Cats like fish, and cats sleep a lot.', 'cats', ['Cats', 'cats']],
@@ -26,6 +26,11 @@ test.describe('the word of an example sentence', () => {
     ['an abbreviation is not found inside a word', 'Mr. Jones met Mrs. Jones.', 'mr.', ['Mr.']],
     ['a title before a name', 'Dr. Smith told me to rest.', 'dr.', ['Dr.']],
     ['a word that the sentence does not have', 'The cat sat on the mat.', "dog's", []],
+    ['a contiguous phrase', 'The team will carry out the migration tonight.', 'carry out', ['carry out']],
+    ['an inflected phrase', 'We kept putting off the dentist visit until Monday.', 'putting off', ['putting off']],
+    ['a split phrasal verb', "Don't put it off any longer.", ['put', 'off'], ['put', 'off']],
+    ['a split collocation with object', 'I will keep you posted on her recovery.', ['keep', 'posted'], ['keep', 'posted']],
+    ['an inflected split phrase', 'Her honest speech won the skeptical audience over.', ['won', 'over'], ['won', 'over']],
   ]
   for (const [name, sentence, form, words] of sentences) {
     test(name, () => {
@@ -68,5 +73,24 @@ test.describe('the words to hide while a sentence is typed', () => {
       return hidden.length === 0 || new RegExp(`(?<![a-z0-9])${letters}(?![a-z0-9])`).test(rest.join(' '))
     })
     expect(shown.map(([, { en }]) => en)).toEqual([])
+  })
+
+  test('every phrase example matches its inflected or split form cleanly', () => {
+    type PhraseExample = { en: string; form?: string | string[]; other?: { en?: string; form?: string | string[] }[] }
+    const phrases: Record<string, PhraseExample> = JSON.parse(readFileSync('examples/phrases.json', 'utf-8'))
+    const entries: [string, string, string | string[]][] = []
+    Object.entries(phrases).forEach(([phrase, item]) => {
+      entries.push([phrase, item.en, item.form ?? phrase.toLowerCase()])
+      item.other?.forEach((other) => {
+        if (other.en) entries.push([phrase, other.en, other.form ?? phrase.toLowerCase()])
+      })
+    })
+    const failures = entries.filter(([, en, form]) => {
+      const parts = splitAtWord(en, form)
+      const matched = parts.filter(({ isWord }) => isWord)
+      const expected = Array.isArray(form) ? form.length : 1
+      return matched.length < expected || parts.map(({ text }) => text).join('') !== en
+    })
+    expect(failures).toEqual([])
   })
 })

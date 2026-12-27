@@ -210,7 +210,10 @@ function Sentence({ example, word, isWordHidden }: { example: WordExample; word:
     <>
       {splitAtWord(example.en, form).map(({ text, isWord }, index) => {
         if (!isWord) return text
-        if (isWordHidden) return <span key={index} className="mx-0.5 inline-block w-[4em] border-b border-current" />
+        if (isWordHidden)
+          return (
+            <span key={index} className={`mx-0.5 inline-block border-b border-current ${text.includes(' ') ? 'w-[5.5em]' : 'w-[4em]'}`} />
+          )
         return (
           <strong key={index} className="font-semibold text-gray-900 dark:text-white">
             {text}
