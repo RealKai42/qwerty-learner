@@ -31,6 +31,13 @@ test.describe('the word of an example sentence', () => {
     ['a split phrasal verb', "Don't put it off any longer.", ['put', 'off'], ['put', 'off']],
     ['a split collocation with object', 'I will keep you posted on her recovery.', ['keep', 'posted'], ['keep', 'posted']],
     ['an inflected split phrase', 'Her honest speech won the skeptical audience over.', ['won', 'over'], ['won', 'over']],
+    ['a hyphenated phrase matches cleanly', 'Designers make a trade-off between speed and cost.', 'make a trade-off', ['make a trade-off']],
+    [
+      'a split phrase does not match inside a hyphenated compound',
+      'It was a one-off issue, so we put the one-off check off until Monday.',
+      ['put', 'off'],
+      ['put', 'off'],
+    ],
   ]
   for (const [name, sentence, form, words] of sentences) {
     test(name, () => {
@@ -38,6 +45,11 @@ test.describe('the word of an example sentence', () => {
       expect(textOf(sentence, form)).toBe(sentence)
     })
   }
+
+  test('a split phrase skips a hyphenated compound between its parts', () => {
+    const parts = splitAtWord('We put the one-off check off until Monday.', ['put', 'off'])
+    expect(parts.map(({ text, isWord }) => (isWord ? `[${text}]` : text)).join('')).toBe('We [put] the one-off check [off] until Monday.')
+  })
 })
 
 test.describe('the words to hide while a sentence is typed', () => {

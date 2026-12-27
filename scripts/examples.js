@@ -13,8 +13,11 @@ const NOTES = 'examples/notes.json'
 const JA_LIBRARY = 'examples/ja.json'
 
 const KANA_IDS = new Set(['japanese-hiragana', 'japanese-katakana'])
+/** Dictionaries whose phrase meanings have been verified for examples/phrases.json (pilot scope). */
+const PHRASE_DICT_IDS = new Set(['phrasal-verbs-core', 'golden-collocations'])
 
 const listEnglishDictionaries = () => listDictionaries().filter(({ language }) => language === 'en')
+const listPhraseDictionaries = () => listEnglishDictionaries().filter(({ id }) => PHRASE_DICT_IDS.has(id))
 const listJapaneseDictionaries = () =>
   listDictionaries().filter(({ id, language }) => (language === 'romaji' || language === 'ja') && !KANA_IDS.has(id))
 
@@ -120,7 +123,9 @@ const examplesPlugin = () => {
   const allDicts = listDictionaries()
   const englishAndCoder = allDicts.filter(({ id, language }) => language === 'en' || id === 'coder')
   englishAndCoder.forEach((dictionary) => {
-    const json = pickExamples(library, otherMeanings, phrases, dictionary)
+    // Only apply phrase examples to verified pilot dictionaries so polysemous phrasal verbs never mismatch other dicts.
+    const dictPhrases = PHRASE_DICT_IDS.has(dictionary.id) ? phrases : undefined
+    const json = pickExamples(library, otherMeanings, dictPhrases, dictionary)
     if (json) files.set(dictionary.id, json)
     else without.push(dictionary.id)
   })
@@ -167,6 +172,7 @@ module.exports = {
   jaWordKey,
   meaningKey,
   listEnglishDictionaries,
+  listPhraseDictionaries,
   listJapaneseDictionaries,
   examplesPlugin,
   notesPlugin,

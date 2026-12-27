@@ -12,6 +12,7 @@ const {
   jaWordKey,
   listEnglishDictionaries,
   listJapaneseDictionaries,
+  listPhraseDictionaries,
   meaningKey,
 } = require('./examples')
 
@@ -158,19 +159,19 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
   })
 })
 
-/** Whether a sentence contains all parts of a phrase form (string or ordered string[]) at letter boundaries. */
+/** Whether a sentence contains all parts of a phrase form (string or ordered string[]) at word/hyphen boundaries. */
 const hasPhraseForm = (sentence, form) => {
-  if (typeof form === 'string') return hasWord(sentence, form)
-  if (!Array.isArray(form) || form.length === 0) return false
+  const isWordChar = (character) => character !== undefined && /[a-z-]/.test(character)
+  const parts = Array.isArray(form) ? form : [form]
+  if (parts.length === 0) return false
   const lower = sentence.toLowerCase()
-  const isLetter = (character) => character !== undefined && /[a-z]/.test(character)
   let from = 0
-  for (const rawPart of form) {
+  for (const rawPart of parts) {
     if (typeof rawPart !== 'string' || !rawPart.trim() || rawPart !== rawPart.trim().toLowerCase()) return false
     let at = lower.indexOf(rawPart, from)
     while (at >= 0) {
       const end = at + rawPart.length
-      if (!isLetter(lower[at - 1]) && !isLetter(lower[end])) {
+      if (!isWordChar(lower[at - 1]) && !isWordChar(lower[end])) {
         from = end
         break
       }
@@ -235,10 +236,16 @@ const checkPhraseExample = (position, name, { en, zh, form = name.toLowerCase() 
   }
 }
 
+/** The meanings that the verified phrase-example dictionaries give each phrase. */
+const phraseMeanings = new Map()
+listPhraseDictionaries().forEach(({ url }) =>
+  readWords(url).forEach(({ name, trans }) => phraseMeanings.set(name, (phraseMeanings.get(name) ?? new Set()).add(meaningKey(trans)))),
+)
+
 Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
   const position = `the phrase example of ${name} in ${PHRASES}`
   if (!/\s/.test(name)) errors.push(`${position} must be a multi-word phrase (single words belong in ${LIBRARY})`)
-  if (!meanings.has(name)) errors.push(`${position} belongs to no English dictionary phrase`)
+  if (!phraseMeanings.has(name)) errors.push(`${position} belongs to no verified phrase dictionary entry`)
   if (!entry || typeof entry !== 'object') {
     errors.push(`${position} is not an object`)
     return
@@ -252,8 +259,8 @@ Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
       if (new Set(keys).size !== keys.length) errors.push(`${position} lists an override meaning twice`)
       entry.other.forEach((other) => {
         other.for
-          .filter((text) => !meanings.get(name)?.has(meaningKey(text)))
-          .forEach((text) => errors.push(`${position} override is for a meaning that no dictionary has: ${text}`))
+          .filter((text) => !phraseMeanings.get(name)?.has(meaningKey(text)))
+          .forEach((text) => errors.push(`${position} override is for a meaning that no verified phrase dictionary has: ${text}`))
         if (other.en || other.zh) checkPhraseExample(position, name, other)
       })
     }
