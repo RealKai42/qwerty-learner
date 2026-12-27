@@ -1,3 +1,6 @@
+import { closeHowlerSound } from './howlerSound'
+import { isPhone } from '@/hooks/useIsPhone'
+
 /**
  * The short sounds of the keys on a phone. An iPhone stops the audio context of a page while another app is in front. It can
  * stay silent afterwards, also when it says that it is running. So every return gets a new context, as the first visit does.
@@ -151,6 +154,7 @@ function hasStopped(now: number): boolean {
 }
 
 function onGesture() {
+  if (isPhone()) closeHowlerSound()
   if (context && !hasStopped(performance.now())) return
   const Context = getClass()
   if (!Context) return
@@ -163,5 +167,9 @@ function watch() {
   if (isWatching) return
   isWatching = true
   GESTURES.forEach((type) => window.addEventListener(type, onGesture, { capture: true, passive: true }))
-  document.addEventListener('visibilitychange', () => document.hidden && close())
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) return
+    close()
+    if (isPhone()) closeHowlerSound()
+  })
 }

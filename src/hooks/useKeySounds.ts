@@ -2,6 +2,7 @@ import { isPhone } from './useIsPhone'
 import { KEY_SOUND_URL_PREFIX, SOUND_URL_PREFIX, keySoundResources } from '@/resources/soundResource'
 import { hintSoundsConfigAtom, keySoundsConfigAtom } from '@/store'
 import noop from '@/utils/noop'
+import { reopenHowlerSound } from '@/utils/sounds/howlerSound'
 import { loadPhoneSound, playPhoneSound } from '@/utils/sounds/phoneSounds'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useEffect, useState } from 'react'
@@ -44,7 +45,11 @@ export default function useKeySound(): [PlayFunction, PlayFunction, PlayFunction
   }, [keyResource, setKeySoundsConfig])
 
   // The pages of a phone and of a computer do not share a component that types, so this never changes.
-  const [useOneSound] = useState(() => (isPhone() ? usePhoneSound : useComputerSound))
+  const [useOneSound] = useState(() => {
+    if (isPhone()) return usePhoneSound
+    reopenHowlerSound()
+    return useComputerSound
+  })
   const playClickSound = useOneSound(keySoundUrl, keyVolume)
   const playWrongSound = useOneSound(`${SOUND_URL_PREFIX}${wrongResource.filename}`, hintVolume)
   const playCorrectSound = useOneSound(`${SOUND_URL_PREFIX}${correctResource.filename}`, hintVolume)
