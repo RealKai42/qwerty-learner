@@ -33,23 +33,16 @@ import Notice from '@/components/Notice'
 import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/store'
 import { hasUncheckedPlace } from '@/store/chapterPlaces'
 import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
-import { Analytics } from '@vercel/analytics/react'
 import 'animate.css'
 import { getDefaultStore, useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
-import process from 'process'
 import React, { Suspense, useLayoutEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
-if (process.env.NODE_ENV === 'production') {
-  // for prod
-  mixpanel.init('bdc492847e9340eeebd53cc35f321691')
-} else {
-  // for dev
-  mixpanel.init('5474177127e4767124c123b2d7846e2a', { debug: true })
-}
+// This trial sends nothing to the statistics of the site.
+mixpanel.init('trial', { opt_out_tracking_by_default: true })
 
 function Root() {
   const { i18n } = useTranslation()
@@ -123,7 +116,6 @@ function Root() {
       <AutoSaveDialog />
       <AutoSaveWatcher />
       <Notice />
-      <Analytics />
     </React.StrictMode>
   )
 }
