@@ -1,3 +1,4 @@
+import { applySession } from '@/utils/sounds/phoneSounds'
 import { useSyncExternalStore } from 'react'
 
 /** Phones allow sound once a finger is up again after its first touch, not while it is down. */
@@ -20,12 +21,4 @@ const subscribe = (listener: () => void) => {
 export const useCanPlaySound = () => useSyncExternalStore(subscribe, () => isAllowed)
 
 /** The words are read next to the music of the user, not instead of it. The mute switch of an iPhone holds for them then. */
-export function mixWithMusic() {
-  const { audioSession } = navigator as Navigator & { audioSession?: { type: string } }
-  if (!audioSession) return
-  try {
-    audioSession.type = 'ambient'
-  } catch {
-    // An older phone decides on its own.
-  }
-}
+export const mixWithMusic = () => applySession()
