@@ -17,6 +17,34 @@ const demo = (page: Page) => page.getByRole('group', { name: /^小练习/ })
 const readTyped = (page: Page) => demo(page).locator('p.font-mono > span').innerText()
 const amounts = (page: Page) => page.getByRole('group', { name: '选择金额' }).getByRole('link')
 
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as any
+    w.zz = { io: [], raf: 0, rafAt: 0, timers: 0, load: 0 }
+    const f = () => { w.zz.raf++; w.zz.rafAt = Math.round(performance.now()); requestAnimationFrame(f) }
+    requestAnimationFrame(f)
+    setInterval(() => w.zz.timers++, 200)
+    addEventListener('load', () => (w.zz.load = Math.round(performance.now())))
+    const Native = IntersectionObserver
+    w.IntersectionObserver = class extends Native {
+      constructor(callback: any, options: any) {
+        super((entries, me) => { w.zz.io.push([Math.round(performance.now()), entries[0].target.tagName + '.' + (entries[0].target.id || String(entries[0].target.className).slice(0, 14)), entries[0].isIntersecting, +entries[0].intersectionRatio.toFixed(2)]); callback(entries, me) }, options)
+        w.zz.made = (w.zz.made ?? 0) + 1
+      }
+    }
+  })
+})
+const started = (page: Page) =>
+  expect.poll(() => readTyped(page)).not.toBe('').catch(async (error) => {
+    const look = () => page.evaluate(() => ({ zz: (window as any).zz, now: Math.round(performance.now()), seen: document.visibilityState, focus: document.hasFocus(), ready: document.readyState,
+      hydrated: Object.keys(document.getElementById('root') ?? {}).join() + Object.keys(document.querySelector('[role=group]') ?? {}).join(),
+      box: JSON.stringify(document.querySelector('[role=group]')?.getBoundingClientRect()), scroll: scrollY }))
+    console.log('STUCK', JSON.stringify(await look()))
+    await page.waitForTimeout(3000)
+    console.log('STUCK later', JSON.stringify(await look()), JSON.stringify(await readTyped(page)))
+    throw error
+  })
+
 test('the footer opens the introduction, and practice is one click or key away', async ({ page }) => {
   await page.goto('/')
   await expectPractice(page)
@@ -84,7 +112,7 @@ test('a narrow window gets the practice once it is wide enough', async ({ page }
 
 test('the demo types on its own, and follows the keys of the visitor', async ({ page }) => {
   await page.goto('/about/')
-  await expect.poll(() => readTyped(page)).not.toBe('')
+  await started(page)
   // A wrong letter starts the word again, and the demo waits for the visitor.
   await page.keyboard.press('z')
   await expect(page.getByText('轮到你了')).toBeVisible()
@@ -96,7 +124,7 @@ test('the demo types on its own, and follows the keys of the visitor', async ({ 
 
 test('a click on the demo counts, also when the demo types in the middle of it', async ({ page }) => {
   await page.goto('/about/')
-  await expect.poll(() => readTyped(page)).not.toBe('')
+  await started(page)
   // The first word is govern. The demo presses every key of it while the button of the mouse is down.
   await demo(page).locator('button', { hasText: /^v$/ }).hover()
   const typed = await readTyped(page)
@@ -201,7 +229,7 @@ test('the introduction has all dictionaries of the site, in its numbers too', as
 test('without the list of dictionaries, the rest of the introduction is there', async ({ page }) => {
   await page.route('**/about/dictionaries.js', (route) => route.abort())
   await page.goto('/about/')
-  await expect.poll(() => readTyped(page)).not.toBe('')
+  await started(page)
   await page.keyboard.press('z')
   await expect(page.getByText('轮到你了')).toBeVisible()
   await expect(page.locator('#dictionaries').getByRole('heading', { level: 2 })).toHaveText(/^\d+\s多本词典，总有你要的$/)
@@ -376,7 +404,7 @@ test('a browser from before 2023 shows the introduction, also when the demo is f
     })
   })
   await page.goto('/about/')
-  await expect.poll(() => readTyped(page)).not.toBe('')
+  await started(page)
   await page.keyboard.press('z')
   await expect(page.getByText('轮到你了')).toBeVisible()
   await page.waitForTimeout(700)
@@ -507,7 +535,7 @@ test.describe('on a phone', () => {
 
   test('a finger types on the keys of the demo', async ({ page }) => {
     await page.goto('/about/')
-    await expect.poll(() => readTyped(page)).not.toBe('')
+    await started(page)
     await page.waitForTimeout(200)
     await demo(page).locator('button', { hasText: /^z$/ }).tap()
     await expect(page.getByText('轮到你了')).toBeAttached()
@@ -662,18 +690,7 @@ test.describe('a year after the introduction was built, in another part of the w
     page.on('console', (message) => message.type() === 'error' && /React|hydrat/i.test(message.text()) && errors.push(message.text()))
     await page.clock.setSystemTime(Date.now() + 365 * 86_400_000)
     await page.goto('/about/')
-    await expect.poll(() => readTyped(page)).not.toBe('').catch(async (error) => {
-      const look = () => page.evaluate(() => {
-        const group = document.querySelector('[role=group][aria-label^="小练习"]') as HTMLElement
-        return { now: Date.now(), perf: performance.now(), seen: document.visibilityState, ready: document.readyState,
-          react: Object.keys(document.getElementById('root') ?? {}).join(), key: Object.keys(group ?? {}).join(),
-          box: JSON.stringify(group?.getBoundingClientRect()), scripts: performance.getEntriesByType('resource').map((r) => r.name.split('/').pop() + ':' + Math.round((r as PerformanceResourceTiming).responseEnd)).join() }
-      })
-      console.log('STUCK', JSON.stringify(await look()), errors.join())
-      const timer = await page.evaluate(() => Promise.race([new Promise((r) => setTimeout(() => r('timer ok'), 100)), new Promise((r) => { let n = 0; const f = () => (n++ > 300 ? r('timer dead') : requestAnimationFrame(f)); f() })]).then((x) => x)).catch(String)
-      console.log('STUCK', timer, JSON.stringify(await look()), JSON.stringify(await readTyped(page)))
-      throw error
-    })
+    await started(page)
     expect(errors).toEqual([])
     // Every copy of the number is the one of today, also the one that is painted.
     const days = await page.evaluate(() => Math.floor((Date.now() - new Date('2021-01-21T00:00').getTime()) / 86_400_000))
