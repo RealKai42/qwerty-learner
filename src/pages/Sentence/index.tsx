@@ -9,6 +9,7 @@ import VoiceNotice from './components/VoiceNotice'
 import { useSentencePage } from './useSentencePage'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
+import { LoadingUI } from '@/components/Loading'
 import PageContent from '@/components/PageContent'
 import { EmptyMessage } from '@/components/PageFrame'
 import PracticeSidebar from '@/components/PracticeSidebar'
@@ -119,10 +120,7 @@ export default function SentencePage() {
 function Loading() {
   return (
     <div className="flex flex-1 items-center">
-      <div
-        role="status"
-        className="h-8 w-8 animate-spin rounded-full border-4 border-solid border-indigo-400 border-r-transparent motion-reduce:animate-[spin_1.5s_linear_infinite]"
-      />
+      <LoadingUI />
     </div>
   )
 }

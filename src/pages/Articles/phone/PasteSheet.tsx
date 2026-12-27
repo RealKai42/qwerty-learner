@@ -8,7 +8,8 @@ import type { PasteDraft } from '../pasteDraft'
 import { findOwnName, savePasteDraft, toPasteDraft } from '../pasteDraft'
 import Sheet from '@/components/phone/Sheet'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
-import { FOCUS_RING } from '@/components/ui/styles'
+import { FIELD, FOCUS_RING } from '@/components/ui/styles'
+import { cn } from '@/utils/ui'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -76,7 +77,7 @@ function PasteBox({ onPaste }: { onPaste: (draft: PasteDraft) => void }) {
         autoCapitalize="off"
         autoCorrect="off"
         spellCheck={false}
-        className={`h-36 w-full resize-none rounded-xl border border-input bg-transparent px-3.5 py-3 text-base text-foreground placeholder:text-muted-foreground ${FOCUS_RING}`}
+        className={cn(FIELD, 'h-36 w-full resize-none rounded-xl px-3.5 py-3 text-base placeholder:text-muted-foreground')}
         onPaste={(event) => {
           // In the middle of a text, it is only a part of it.
           if (text.trim()) return
@@ -91,7 +92,7 @@ function PasteBox({ onPaste }: { onPaste: (draft: PasteDraft) => void }) {
       />
       <p
         role={problem ? 'alert' : undefined}
-        className={`text-[13px] leading-relaxed ${problem ? 'text-red-600 dark:text-red-400' : 'text-gray-500 dark:text-gray-400'}`}
+        className={`text-[13px] leading-relaxed ${problem ? 'text-destructive' : 'text-muted-foreground'}`}
       >
         {problem ?? t('article.paste.detail')}
       </p>
@@ -149,7 +150,10 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
         aria-label={t('article.name')}
         placeholder={ownName}
         enterKeyHint="done"
-        className={`h-11 w-full rounded-xl border border-input bg-transparent px-3.5 text-base font-medium text-foreground placeholder:text-foreground focus:placeholder:text-faint-foreground ${FOCUS_RING}`}
+        className={cn(
+          FIELD,
+          'h-11 w-full rounded-xl px-3.5 text-base font-medium placeholder:text-foreground focus:placeholder:text-faint-foreground',
+        )}
         onChange={(event) => onChange({ ...draft, name: event.target.value })}
         onKeyDown={(event) => event.key === 'Enter' && !event.nativeEvent.isComposing && event.currentTarget.blur()}
       />
@@ -176,7 +180,7 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
             lang="en"
             translate="no"
             className={`border-b border-border py-1.5 wrap-break-word last:border-0 ${
-              clutter.has(row) ? 'text-gray-400 dark:text-gray-500' : 'text-gray-900 dark:text-gray-100'
+              clutter.has(row) ? 'text-faint-foreground' : 'text-foreground'
             }`}
           >
             {texts[row]}

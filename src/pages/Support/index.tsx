@@ -1,16 +1,21 @@
 import { SITE_URL } from '@/components/CopyLink'
 import { AMOUNTS, DonationDialog, donationDialogAtom, readPayment } from '@/components/Donation'
+import { runWhenClosed } from '@/hooks/useCloseOnBack'
 import { isPhone } from '@/hooks/useIsPhone'
 import { INTRODUCTION_URL, isIntroductionBehind } from '@/utils/introduction'
-import { getAskedAmount } from '@/utils/supportLink'
+import { getAskedAmount, isFromIntroduction } from '@/utils/supportLink'
 import { useAtom } from 'jotai'
 import { useEffect, useRef } from 'react'
 
 /** Until the dialog has faded out. */
 const FADE_TIME = 250
 
-/** Whether an amount of the introduction led here. An old link, /about?support, also comes from there, but nothing is behind it to go back to. */
-const isFromIntroduction = () => document.referrer.startsWith(INTRODUCTION_URL) && !/[?&]support\b/.test(document.referrer)
+function leave() {
+  if (!isFromIntroduction()) window.location.replace(SITE_URL)
+  else if (isIntroductionBehind()) window.history.back()
+  // The amount was opened in a tab of its own. The amounts are in this part of the introduction.
+  else window.location.replace(`${INTRODUCTION_URL}#support`)
+}
 
 /** Only the invitation, so that it is there at once. It leads back to the introduction, or to the practice. */
 export default function SupportPage() {
@@ -28,15 +33,17 @@ export default function SupportPage() {
     setDialog({ source: 'about', amount: AMOUNTS.find((amount) => String(amount) === asked) })
   }, [setDialog])
 
+  // A browser can keep the page as it was left, without the invitation, and show it again on the way forward.
+  useEffect(() => {
+    const onPageShow = ({ persisted }: PageTransitionEvent) => persisted && !dialog && window.location.reload()
+    window.addEventListener('pageshow', onPageShow)
+    return () => window.removeEventListener('pageshow', onPageShow)
+  }, [dialog])
+
   useEffect(() => {
     if (dialog) wasOpenRef.current = true
     if (dialog || !wasOpenRef.current) return
-    const timer = window.setTimeout(() => {
-      if (!isFromIntroduction()) window.location.replace(SITE_URL)
-      else if (isIntroductionBehind()) window.history.back()
-      // The amount was opened in a tab of its own.
-      else window.location.replace(INTRODUCTION_URL)
-    }, FADE_TIME)
+    const timer = window.setTimeout(() => runWhenClosed(leave), FADE_TIME)
     return () => window.clearTimeout(timer)
   }, [dialog])
 

@@ -26,9 +26,7 @@ function Note({ message }: { message?: Message }) {
   return (
     <p
       role={message.isError ? 'alert' : 'status'}
-      className={`py-2 text-left text-sm wrap-break-word ${
-        message.isError ? 'text-red-600 dark:text-red-400' : 'text-gray-600 dark:text-gray-300'
-      }`}
+      className={`py-2 text-left text-sm wrap-break-word ${message.isError ? 'text-destructive' : 'text-secondary-foreground'}`}
     >
       {message.text}
     </p>

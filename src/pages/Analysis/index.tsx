@@ -16,6 +16,7 @@ import { hasKeyboardStats } from './stats/summarize'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { toPill } from '@/components/phone/styles'
 import { Button } from '@/components/ui/button'
+import { FOCUS_RING, SURFACE } from '@/components/ui/styles'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
@@ -102,7 +103,7 @@ export default function Analysis() {
                 type="button"
                 aria-current={isPhone && group === shownGroup ? 'true' : undefined}
                 onClick={() => showGroup(group)}
-                className="h-8 rounded-md px-2.5 text-sm whitespace-nowrap text-secondary-foreground hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring phone:h-11 phone:min-w-11 phone:px-0"
+                className={`h-8 rounded-md px-2.5 text-sm whitespace-nowrap text-secondary-foreground hover:text-foreground ${SURFACE} ${FOCUS_RING} phone:h-11 phone:min-w-11 phone:px-0`}
               >
                 {isPhone ? (
                   <span className={toPill(group === shownGroup)}>{t(`analysis.groups.${group}`)}</span>
@@ -143,12 +144,14 @@ export default function Analysis() {
       {isEmpty && <EmptyMessage title={t('analysis.empty')} detail={t('analysis.emptyDetail')} onPractice={onBack} art="stats" />}
       {stats && !isEmpty && (
         <ShareContext.Provider value={share}>
+          {/* As wide as the text. The page below is wider, for what comes out of its edges. */}
+          <div aria-hidden className="mt-5 h-px shrink-0 bg-border phone:-mx-column phone:mt-0" />
           <HoverTips>
             <div
               ref={scrollRef}
               onScroll={isPhone ? followScroll : undefined}
               tabIndex={-1}
-              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-border overflow-x-hidden overflow-y-auto border-t border-border px-3 outline-hidden phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column`}
+              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 flex-1 divide-y divide-border overflow-x-hidden overflow-y-auto px-3 outline-hidden phone:-mx-column phone:overscroll-contain phone:px-column`}
             >
               <YearReviewBand days={stats.days} />
               {has.words && <WordsSection stats={stats} today={today} />}

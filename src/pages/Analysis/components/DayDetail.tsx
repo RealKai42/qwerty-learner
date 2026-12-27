@@ -47,7 +47,7 @@ export default function DayDetail({ day, today, stats, articleNames }: DayDetail
               <p className="mt-2.5 text-[13px] text-muted-foreground">{t('analysis.day.mistakes')}</p>
               <ul className="mt-1 flex flex-wrap gap-1">
                 {mistakes.slice(0, MAX_WORDS).map(([word]) => (
-                  <li key={word} className="max-w-full truncate rounded-sm bg-white px-1.5 text-[13px] leading-6 dark:bg-gray-700">
+                  <li key={word} className="max-w-full truncate rounded-sm bg-segment px-1.5 text-[13px] leading-6">
                     {word}
                   </li>
                 ))}

@@ -36,7 +36,7 @@ export default function TodaysReview({ room }: { room: number }) {
         <button
           type="button"
           onClick={() => start()}
-          className={`flex h-11 items-center gap-2 rounded-full bg-brand-soft pr-3 pl-4 text-[15px] font-medium whitespace-nowrap text-brand active:bg-indigo-100 dark:active:bg-indigo-500/30 ${FOCUS_RING}`}
+          className={`flex h-11 items-center gap-2 rounded-full bg-brand-soft pr-3 pl-4 text-[15px] font-medium whitespace-nowrap text-brand active:bg-brand-soft-hover ${FOCUS_RING}`}
         >
           <IconReview className="h-5 w-5" />
           {t('dailyReview.start', { total: count })}

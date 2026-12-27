@@ -82,7 +82,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       tabIndex={isCurrent ? -1 : undefined}
       aria-current={isCurrent || undefined}
       className={`group grid cursor-pointer items-start gap-x-3 rounded-lg py-1.5 pr-1.5 pl-2 transition-colors duration-100 select-text focus:outline-hidden ${
-        isCurrent ? 'bg-indigo-50 dark:bg-indigo-400/[0.14]' : 'hover:bg-gray-100/80 dark:hover:bg-gray-700/50'
+        isCurrent ? 'bg-brand-soft' : 'hover:bg-accent active:bg-accent-press'
       }`}
       style={{ gridTemplateColumns }}
       onPointerEnter={loadSound}
@@ -90,7 +90,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
     >
       <div
         className={`relative flex h-6 items-center justify-end text-xs tabular-nums select-none ${
-          isCurrent ? 'font-semibold text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
+          isCurrent ? 'font-semibold text-brand' : 'text-muted-foreground'
         }`}
       >
         {isWrong && <span className="absolute left-0.5 h-1.5 w-1.5 rounded-full bg-destructive" />}

@@ -15,6 +15,7 @@ import { showChapter } from './shownChapter'
 import { TypingStateActionType, initialState, typingReducer } from './store'
 import TypingProvider from './store/TypingProvider'
 import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
+import { LoadingUI } from '@/components/Loading'
 import PageContent from '@/components/PageContent'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { Button } from '@/components/ui/button'
@@ -300,10 +301,7 @@ const App: React.FC = () => {
                 </div>
               ) : isLoading ? (
                 <div className="flex flex-col items-center justify-center">
-                  <div
-                    className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-indigo-400 border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"
-                    role="status"
-                  ></div>
+                  <LoadingUI />
                 </div>
               ) : (
                 !state.isFinished && <WordPanel skippedCount={skippedCount} />

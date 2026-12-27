@@ -4,7 +4,8 @@ import { MIN_HABIT_DAYS } from '../stats/summarize'
 import DayDetail from './DayDetail'
 import HoursChart from './HoursChart'
 import PracticeCalendar from './PracticeCalendar'
-import { Section, Switch } from './Section'
+import { Section } from './Section'
+import { Segmented } from '@/components/ui/segmented'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -61,11 +62,14 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
       }`}
       actions={
         years.length > 0 && (
-          <Switch
+          <Segmented
             label={t('analysis.practice.range')}
-            value={year}
-            options={[{ value: 0, name: t('analysis.practice.pastYear') }, ...years.map((value) => ({ value, name: `${value}` }))]}
-            onChange={selectYear}
+            value={`${year}`}
+            options={[
+              { value: '0', name: t('analysis.practice.pastYear') },
+              ...years.map((value) => ({ value: `${value}`, name: `${value}` })),
+            ]}
+            onChange={(year) => selectYear(Number(year))}
           />
         )
       }

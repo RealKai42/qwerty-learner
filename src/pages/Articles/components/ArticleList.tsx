@@ -20,6 +20,7 @@ import PageFrame from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
 import { Button } from '@/components/ui/button'
 import { Kbd } from '@/components/ui/kbd'
+import { CHIP, FOCUS_RING, SURFACE } from '@/components/ui/styles'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useScrollMemory } from '@/hooks/usePageMemory'
@@ -34,8 +35,7 @@ import { useNavigate } from 'react-router-dom'
 
 const LEVELS = [1, 2, 3] as const
 const HEADING = 'text-[15px] font-semibold text-foreground'
-const ROW =
-  '-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring'
+const ROW = `-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left focus-visible:ring-inset ${SURFACE} ${FOCUS_RING}`
 
 /** An article can be in two lists, with a row in each. */
 type RowList = 'pick' | 'other'
@@ -224,9 +224,7 @@ function List({ data, onOpen }: ListProps) {
           {library && (
             <span
               data-testid="place"
-              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${
-                isPlaceShown ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
-              }`}
+              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${isPlaceShown ? 'text-brand' : 'text-muted-foreground'}`}
             >
               {isPlaceShown
                 ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
@@ -364,11 +362,7 @@ function List({ data, onOpen }: ListProps) {
                       key={value}
                       type="button"
                       aria-pressed={value === kind}
-                      className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
-                        value === kind
-                          ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
-                          : 'text-gray-500 dark:text-gray-400'
-                      }`}
+                      className={CHIP}
                       onClick={(e) => {
                         // Enter goes on with the last article, and the arrows go to the rows, unless the user came with Tab.
                         if (!isControlChosenByKeyboard())

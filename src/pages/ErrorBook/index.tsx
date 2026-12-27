@@ -243,7 +243,15 @@ export default function ErrorBook() {
           </ul>
         )}
         {totalPages > 1 && <Pagination className="pt-2" page={currentPage} setPage={setPage} totalPages={totalPages} />}
-        <div role="status" className="pointer-events-none absolute inset-x-0 bottom-16 flex justify-center">
+        {/* On a phone, over the line of the main button, and of the buttons that turn the page. */}
+        <div
+          role="status"
+          className={`pointer-events-none absolute inset-x-0 bottom-16 flex justify-center ${
+            totalPages > 1
+              ? 'phone:bottom-[calc(141px+env(safe-area-inset-bottom))]'
+              : 'phone:bottom-[calc(89px+env(safe-area-inset-bottom))]'
+          }`}
+        >
           {deleted && <UndoToast text={t('errorBook.deleted', { word: deleted.group.word })} onUndo={undoDelete} />}
         </div>
       </PageFrame>

@@ -38,7 +38,7 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
             {volume && <span className="shrink-0">{volume}</span>}
             {note && <span className="hidden min-w-0 shrink-99 truncate md:block">{note}</span>}
           </span>
-          <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
+          <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-faint-foreground md:block" />
         </NavLink>
       </Tooltip>
       {book && group !== undefined && (

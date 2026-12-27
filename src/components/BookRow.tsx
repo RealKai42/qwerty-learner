@@ -1,4 +1,4 @@
-import { FOCUS_RING, ICON_BUTTON } from '@/components/ui/styles'
+import { FOCUS_RING, ICON_BUTTON, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { generateWordSoundSrc } from '@/hooks/usePronunciation'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
@@ -79,7 +79,7 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
           aria-label={open?.label}
           aria-expanded={open ? undefined : isExpanded}
           onClick={() => (open ? open.onClick() : setIsExpanded((old) => !old))}
-          className={`min-w-0 flex-1 rounded-md py-2.5 text-left active:bg-gray-50 dark:active:bg-gray-800/60 ${FOCUS_RING}`}
+          className={`min-w-0 flex-1 rounded-md py-2.5 text-left active:bg-accent ${FOCUS_RING}`}
         >
           <span className="flex flex-wrap items-baseline gap-x-2.5">
             <span className="min-w-0 font-mono text-[17px] leading-snug wrap-break-word text-foreground">{name}</span>
@@ -104,12 +104,13 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
 
   return (
     // The line over a row is straight and as wide as the text. Only the colour under the pointer has round corners.
-    <li className="relative py-px before:absolute before:inset-x-2.5 before:top-0 before:h-px before:bg-gray-200 dark:before:bg-gray-800">
-      <div className="relative flex min-h-12 items-center gap-4 rounded-md py-1.5 pr-1 pl-2.5 transition-colors hover:bg-accent">
+    <li className="relative py-px before:absolute before:inset-x-2.5 before:top-0 before:h-px before:bg-border">
+      <div className="group relative flex min-h-12 items-center gap-4 rounded-md py-1.5 pr-1 pl-2.5 transition-colors hover:bg-accent has-[[data-open]:active]:bg-accent-press">
         <span className="flex w-1/4 min-w-0 shrink-0 items-center gap-1">
           {open ? (
             <button
               type="button"
+              data-open
               aria-label={open.label}
               onClick={open.onClick}
               className="min-w-0 rounded-md text-left font-mono text-base wrap-break-word text-foreground after:absolute after:inset-0 after:rounded-md focus:outline-hidden focus-visible:after:ring-2 focus-visible:after:ring-ring focus-visible:after:ring-inset"
@@ -124,7 +125,7 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
             onClick={play}
             aria-label={t('wordBook.playWord', { word })}
             title={t('common.playPronunciation')}
-            className={`relative ${ICON_BUTTON}`}
+            className={`relative ${ROW_ICON_BUTTON}`}
           >
             <IconVolume className="h-[18px] w-[18px]" />
           </button>
@@ -132,7 +133,13 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
         <span className="line-clamp-2 min-w-0 flex-1 text-sm wrap-break-word text-secondary-foreground">{meaning}</span>
         <span className="line-clamp-2 w-36 shrink-0 text-right text-sm text-muted-foreground max-lg:w-24 max-md:hidden">{note}</span>
         <span className="w-24 shrink-0 text-right text-sm text-muted-foreground tabular-nums">{value}</span>
-        <button type="button" onClick={remove.onClick} aria-label={remove.label} title={remove.title} className={`relative ${ICON_BUTTON}`}>
+        <button
+          type="button"
+          onClick={remove.onClick}
+          aria-label={remove.label}
+          title={remove.title}
+          className={`relative ${ROW_ICON_BUTTON}`}
+        >
           <IconTrash className="h-[18px] w-[18px]" />
         </button>
       </div>

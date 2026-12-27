@@ -13,6 +13,7 @@ import type { ShelfPosition } from './shelves'
 import { getShelfPosition, isListed } from './shelves'
 import PageFrame from '@/components/PageFrame'
 import { buttonVariants } from '@/components/ui/button'
+import { Disclosure } from '@/components/ui/disclosure'
 import type { PageLocationState } from '@/hooks/useBackToPractice'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
@@ -199,12 +200,12 @@ export default function GalleryPage() {
                 <DictRequest />
               </div>
             )}
-            <details className="pt-14 pb-6 text-xs leading-relaxed text-muted-foreground phone:pt-2">
-              <summary className="w-max cursor-pointer rounded-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring">
-                {t('gallery.disclaimerTitle')}
-              </summary>
+            <Disclosure
+              className="mt-14 mb-6 text-xs leading-relaxed text-muted-foreground phone:mt-2"
+              title={t('gallery.disclaimerTitle')}
+            >
               <p className="pt-2">{t('gallery.disclaimer')}</p>
-            </details>
+            </Disclosure>
           </>
         )}
       </div>

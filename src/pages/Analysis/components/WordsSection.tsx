@@ -7,6 +7,7 @@ import RecallChart, { getRecallPoints } from './RecallChart'
 import { Columns, Section, Totals } from './Section'
 import WordDots from './WordDots'
 import { Button } from '@/components/ui/button'
+import { FOCUS_RING, SURFACE } from '@/components/ui/styles'
 import { useReviewCount, useStartReview } from '@/pages/Typing/components/DailyReview/useDailyReview'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -74,7 +75,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
             aria-pressed={stage === selectedStage}
             data-tip={t(`analysis.stageDetail.${stage}`)}
             onClick={() => setSelectedStage((old) => (old === stage ? undefined : stage))}
-            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-secondary-foreground hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-accent phone:h-11"
+            className={`flex h-8 items-center gap-2 rounded-md px-2 text-sm text-secondary-foreground ${SURFACE} ${FOCUS_RING} aria-pressed:bg-accent-press aria-pressed:text-foreground phone:h-11`}
           >
             <span className="h-2.5 w-2.5 rounded-full" style={{ background: `var(--stage-${stage})` }} />
             {t(`analysis.stage.${stage}`)}

@@ -2,7 +2,11 @@ import { listDictionaries } from '../../scripts/dictionaries'
 import { type Page, expect, test } from './setup'
 
 const searchBox = (page: Page) => page.getByRole('searchbox', { name: '搜索词典' })
-const cards = (page: Page) => page.getByRole('main').getByRole('button').filter({ hasText: / [词句]/ })
+const cards = (page: Page) =>
+  page
+    .getByRole('main')
+    .getByRole('button')
+    .filter({ hasText: / [词句]/ })
 const count = (page: Page) => page.getByRole('status')
 
 test.beforeEach(async ({ page }) => {

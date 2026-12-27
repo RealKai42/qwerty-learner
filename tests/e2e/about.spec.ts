@@ -94,6 +94,19 @@ test('the demo types on its own, and follows the keys of the visitor', async ({ 
   await expect.poll(() => readTyped(page)).toBe(word.slice(0, 3))
 })
 
+test('a click on the demo counts, also when the demo types in the middle of it', async ({ page }) => {
+  await page.goto('/about/')
+  await expect.poll(() => readTyped(page)).not.toBe('')
+  // The first word is govern. The demo presses every key of it while the button of the mouse is down.
+  await demo(page).locator('button', { hasText: /^v$/ }).hover()
+  const typed = await readTyped(page)
+  await page.mouse.down()
+  await expect.poll(() => readTyped(page)).not.toBe(typed)
+  await page.waitForTimeout(1500)
+  await page.mouse.up()
+  await expect(page.getByText('轮到你了')).toBeVisible()
+})
+
 test('nothing moves for people who ask for less motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/about/')
@@ -137,19 +150,62 @@ test('a dictionary closes in a tab of its own too, where nothing is behind it', 
   await expect(tab.getByRole('searchbox')).toHaveValue('红宝书')
 })
 
-test('the invitation in a tab of its own leads to the introduction', async ({ page }) => {
+for (const rel of ['opener', 'noreferrer']) {
+  // An iPhone does not say where the new tab comes from.
+  test(`the invitation in a tab of its own leads to the introduction, again and again: ${rel}`, async ({ page }) => {
+    await page.goto('/about/')
+    await amounts(page)
+      .nth(1)
+      .evaluate((link: HTMLAnchorElement, rel) => (link.rel = rel), rel)
+    const tab = await openInNewTab(amounts(page).nth(1))
+    await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+    await tab.keyboard.press('Escape')
+    await expect(amounts(tab).nth(0)).toBeInViewport()
+    await amounts(tab).nth(0).click()
+    await expect(tab.getByRole('dialog').getByRole('radio', { name: '6 元', exact: true })).toBeChecked()
+    await tab.keyboard.press('Escape')
+    await expect(tab).toHaveURL(/\/about\/#support$/)
+    await expect(amounts(tab).nth(0)).toBeInViewport()
+  })
+}
+
+test('an invitation with nothing behind it closes, also where the browser says that a sheet was open', async ({ page }) => {
+  // This is how Safari comes back to the first page of a tab.
+  await page.context().addInitScript(() => {
+    if (window.location.search.includes('support')) window.history.replaceState({ hasOverlay: true }, '')
+  })
   await page.goto('/about/')
+  await amounts(page)
+    .nth(1)
+    .evaluate((link: HTMLAnchorElement) => (link.rel = 'noreferrer'))
   const tab = await openInNewTab(amounts(page).nth(1))
   await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
   await tab.keyboard.press('Escape')
-  await expect(heading(tab)).toBeVisible()
+  await expect(amounts(tab).nth(0)).toBeInViewport()
 })
 
-test('the introduction does not promise more dictionaries than there are', async ({ page }) => {
+test('the introduction has all dictionaries of the site, in its numbers too', async ({ page }) => {
+  // The page itself is built in another repository, and does not know about a new dictionary.
+  const lengths = listDictionaries().map(({ length }) => length)
+  const total = Math.floor((lengths.length - 1) / 10) * 10
+  const entries = Math.floor(lengths.reduce((sum, length) => sum + length) / 10000)
   await page.goto('/about/')
-  const promised = Number.parseInt(await page.getByRole('heading', { name: /^\d+\s多本词典，\s?总有你要的$/ }).innerText())
-  expect(promised).toBeGreaterThan(500)
-  expect(promised).toBeLessThanOrEqual(listDictionaries().length)
+  const section = page.locator('#dictionaries')
+  await expect(section.getByRole('heading', { level: 2 })).toHaveText(new RegExp(`^${total}\\s多本词典，总有你要的$`))
+  await expect(section).toContainText(new RegExp(`加起来\\s*${entries}\\s*万个词条`))
+  await expect
+    .poll(async () => (await section.locator('ul.shelves b').allInnerTexts()).reduce((sum, text) => sum + Number.parseInt(text), 0))
+    .toBe(lengths.length)
+})
+
+test('without the list of dictionaries, the rest of the introduction is there', async ({ page }) => {
+  await page.route('**/about/dictionaries.js', (route) => route.abort())
+  await page.goto('/about/')
+  await expect.poll(() => readTyped(page)).not.toBe('')
+  await page.keyboard.press('z')
+  await expect(page.getByText('轮到你了')).toBeVisible()
+  await expect(page.locator('#dictionaries').getByRole('heading', { level: 2 })).toHaveText(/^\d+\s多本词典，总有你要的$/)
+  await expect(page.getByText(/没有找到/)).toHaveCount(0)
 })
 
 test('the introduction and the practice share the dark mode', async ({ page }) => {
@@ -426,11 +482,17 @@ test.describe('on a phone', () => {
 
   test('the invitation in a tab of its own leads to the introduction', async ({ page }) => {
     await page.goto('/about/')
+    await amounts(page)
+      .nth(1)
+      .evaluate((link: HTMLAnchorElement) => (link.rel = 'noreferrer'))
     const tab = await openInNewTab(amounts(page).nth(1))
-    await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
-    await tab.waitForTimeout(800)
-    await tab.getByRole('dialog').getByRole('button', { name: '关闭' }).first().tap()
-    await expect(heading(tab)).toBeVisible()
+    for (let i = 0; i < 2; i++) {
+      await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+      await tab.waitForTimeout(800)
+      await tab.getByRole('dialog').getByRole('button', { name: '关闭' }).first().tap()
+      await expect(heading(tab)).toBeVisible()
+      if (i === 0) await amounts(tab).nth(1).tap()
+    }
   })
 
   test('the menu of the practice opens the introduction, and Back leads to the practice', async ({ page }) => {
@@ -456,6 +518,50 @@ test.describe('on a phone', () => {
       .tap()
     await expect.poll(() => readTyped(page)).toBe(word[0])
   })
+
+  for (const [place, label] of [
+    ['the first screen', /^小练习/],
+    ['the picture of a phone', /^手机版/],
+  ] as const) {
+    test(`the keys follow two fast thumbs, and not a finger that scrolls: ${place}`, async ({ page }) => {
+      await page.goto('/about/')
+      const practice = page.getByRole('group', { name: label })
+      const keyOf = (letter: string) => practice.locator('button', { hasText: new RegExp(`^${letter}$`) })
+      const word = practice.locator('p.font-mono')
+      const typed = word.locator('span').first()
+      await practice.evaluate((element) => element.scrollIntoView({ block: 'center', behavior: 'instant' }))
+      await expect.poll(() => typed.innerText()).not.toBe('')
+      await keyOf('z').tap()
+      await expect.poll(() => typed.innerText()).toBe('')
+      // Keys do not count while a mistake is on show.
+      await page.waitForTimeout(500)
+
+      const client = await page.context().newCDPSession(page)
+      const touch = (type: 'touchStart' | 'touchMove' | 'touchEnd', touchPoints: { x: number; y: number }[]) =>
+        client.send('Input.dispatchTouchEvent', { type, touchPoints: touchPoints.map((point, id) => ({ ...point, id })) })
+      const letters = (await word.innerText()).slice(0, 5)
+      const points: { x: number; y: number }[] = []
+      for (const letter of letters) {
+        const { x, y, width, height } = (await keyOf(letter).boundingBox()) as { x: number; y: number; width: number; height: number }
+        points.push({ x: x + width / 2, y: y + height / 2 })
+      }
+
+      // The second thumb comes down before the first one is up.
+      for (const pair of [points.slice(0, 2), points.slice(2, 4)]) {
+        await touch('touchStart', pair.slice(0, 1))
+        await touch('touchStart', pair)
+        await touch('touchEnd', [])
+      }
+      await expect.poll(() => typed.innerText()).toBe(letters.slice(0, 4))
+
+      const { x, y } = points[4]
+      await touch('touchStart', [{ x, y }])
+      for (let i = 1; i <= 6; i++) await touch('touchMove', [{ x, y: y - i * 20 }])
+      await touch('touchEnd', [])
+      await page.waitForTimeout(300)
+      expect(await typed.innerText()).toBe(letters.slice(0, 4))
+    })
+  }
 
   test('the practice starts without the script of the introduction, and without storage', async ({ page }) => {
     await page.route('**/about/assets/*.js', (route) => route.abort())

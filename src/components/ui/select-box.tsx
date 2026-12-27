@@ -34,7 +34,7 @@ function PhoneSelect<T extends string>({ label, value, options, onChange, render
         onClick={() => setIsOpen(true)}
       >
         {name}
-        <IconChevronRight className="h-5 w-5 text-gray-400" />
+        <IconChevronRight className="h-5 w-5 text-faint-foreground" />
       </button>
       <OptionSheet
         isOpen={isOpen}

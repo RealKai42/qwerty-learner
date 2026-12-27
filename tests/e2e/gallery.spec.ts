@@ -151,7 +151,10 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
     const shelves = await page.getByRole('radiogroup', { name: '分类' }).getByRole('radio').all()
     for (const shelf of shelves.length > 0 ? shelves : [tab]) {
       await shelf.click()
-      total += await page.getByRole('main').getByRole('button', { name: /\d [词句]/ }).count()
+      total += await page
+        .getByRole('main')
+        .getByRole('button', { name: /\d [词句]/ })
+        .count()
     }
   }
   // Those with a better twin are not shown.

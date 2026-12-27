@@ -803,7 +803,7 @@
       "foreign": "单词",
       "translation": "释义",
       "language": "界面语言",
-      "theme": "主题"
+      "theme": "界面"
     },
     "open": "打开设置对话框",
     "tabs": {
@@ -1400,6 +1400,7 @@
       "goOn": "继续练习",
       "placeholder": "按 {{key}} 粘贴，或直接输入英文。",
       "detail": "中文、网址、编号以及多余的换行会自动移除。",
+      "view": "显示哪一版",
       "views": {
         "text": "整理后",
         "original": "原文"

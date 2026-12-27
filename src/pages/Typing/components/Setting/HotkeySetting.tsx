@@ -2,6 +2,7 @@ import SettingScroll from './SettingScroll'
 import { Button } from '@/components/ui/button'
 import { Shortcut } from '@/components/ui/kbd'
 import { SettingGroup } from '@/components/ui/setting-row'
+import { CARD_OFF, FOCUS_RING, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { hotkeyConfigAtom } from '@/store'
 import type { HotkeyAction } from '@/utils/hotkeys'
 import { defaultHotkeyConfig, formatHotkey, hotkeyActions, readHotkey } from '@/utils/hotkeys'
@@ -63,24 +64,24 @@ export default function HotkeySetting() {
             const name = t(`hotkeys.actions.${id}`)
             const isRecording = recordingAction === id
             return (
-              <li key={id} className="flex flex-col py-2.5">
+              <li key={id} className="group flex flex-col py-2.5">
                 <div className="flex w-full items-center justify-between">
                   <span className="text-[15px] text-foreground">{name}</span>
                   <div className="flex items-center gap-1">
                     <button
                       type="button"
-                      className="rounded-md p-1.5 text-gray-400 outline-hidden transition-colors hover:bg-accent hover:text-secondary-foreground focus-visible:ring-2 focus-visible:ring-ring disabled:invisible"
+                      className={`${ROW_ICON_BUTTON} disabled:invisible`}
                       disabled={hotkeyConfig[id] === ''}
                       onClick={() => setHotkeyConfig((old) => ({ ...old, [id]: '' }))}
                       title={t('hotkeys.clear')}
                       aria-label={t('hotkeys.clearAction', { action: name })}
                     >
-                      <IconX className="h-3.5 w-3.5" />
+                      <IconX className="h-4 w-4" />
                     </button>
                     <button
                       type="button"
-                      className={`flex h-8 min-w-40 items-center justify-center rounded-md px-3 text-sm outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-ring ${
-                        isRecording ? 'bg-brand-soft text-brand ring-2 ring-ring' : 'bg-muted text-muted-foreground hover:bg-accent'
+                      className={`flex h-8 min-w-40 items-center justify-center rounded-md border px-3 text-sm ${FOCUS_RING} ${
+                        isRecording ? 'border-ring bg-brand-soft text-brand ring-3 ring-ring/25' : `text-muted-foreground ${CARD_OFF}`
                       }`}
                       onClick={() => startRecording(id)}
                       onBlur={() => setRecordingAction((old) => (old === id ? null : old))}

@@ -108,9 +108,7 @@ function List({ data }: { data: ArticleListData }) {
           </span>
           {library && (
             <span
-              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${
-                isPlaceShown ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
-              }`}
+              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${isPlaceShown ? 'text-brand' : 'text-muted-foreground'}`}
             >
               {isPlaceShown
                 ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
@@ -369,7 +367,7 @@ function OwnArticleSheet({ item, onClose, onRestart, onDelete }: OwnArticleSheet
         <button type="button" className={PHONE_BUTTON} onClick={choose(onRestart)}>
           {t('article.restart')}
         </button>
-        <button type="button" className={`${PHONE_BUTTON} text-red-600! dark:text-red-400!`} onClick={choose(onDelete)}>
+        <button type="button" className={`${PHONE_BUTTON} text-destructive!`} onClick={choose(onDelete)}>
           {t('article.delete')}
         </button>
       </div>

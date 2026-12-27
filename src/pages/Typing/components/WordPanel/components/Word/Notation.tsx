@@ -13,7 +13,7 @@ type NotationInfo = {
 export default function Notation({ notation }: NotationProps) {
   return (
     <div className="mx-auto flex h-20 items-end">
-      <NotationText notation={notation} className="mb-1 p-0 font-mono text-5xl text-gray-800 dark:text-gray-200" />
+      <NotationText notation={notation} className="mb-1 p-0 font-mono text-5xl text-foreground" />
     </div>
   )
 }

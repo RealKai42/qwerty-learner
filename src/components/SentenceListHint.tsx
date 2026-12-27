@@ -22,7 +22,7 @@ export default function SentenceListHint({ dictId, isPhone = false }: { dictId: 
       onClick={open}
       className={
         isPhone
-          ? `flex h-11 items-center gap-1 rounded-full bg-brand-soft pr-3 pl-4 text-[15px] font-medium whitespace-nowrap text-brand ${FOCUS_RING}`
+          ? `flex h-11 items-center gap-1 rounded-full bg-brand-soft pr-3 pl-4 text-[15px] font-medium whitespace-nowrap text-brand active:bg-brand-soft-hover ${FOCUS_RING}`
           : `flex items-center gap-1 text-sm text-muted-foreground ${TEXT_LINK}`
       }
     >

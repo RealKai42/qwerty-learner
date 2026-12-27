@@ -1,8 +1,8 @@
+import { SearchField, isComposing } from '@/components/ui/search-field'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import type { KeyboardEvent } from 'react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import IconSearch from '~icons/tabler/search'
 
 type ArticleSearchInputProps = {
   query: string
@@ -10,9 +10,6 @@ type ArticleSearchInputProps = {
   onSearch: (query: string) => void
   onOpenFirst: () => void
 }
-
-/** Safari ends the composition before the key press that confirms it, and only marks that key with 229. */
-const isComposing = (event: KeyboardEvent) => event.nativeEvent.isComposing || event.keyCode === 229
 
 /** Finds articles by name, author or kind. The list leads the arrow keys from here to the results. */
 export default function ArticleSearchInput({ query, onSearch, onOpenFirst }: ArticleSearchInputProps) {
@@ -39,50 +36,16 @@ export default function ArticleSearchInput({ query, onSearch, onOpenFirst }: Art
   }
 
   return (
-    <label
-      className={`flex cursor-text items-center gap-2 transition-colors focus-within:ring-2 ${
-        isPhone
-          ? 'h-11 w-full rounded-xl bg-gray-100 px-3 focus-within:ring-indigo-400 dark:bg-gray-800'
-          : 'h-8 w-52 max-w-full rounded-lg border border-border px-2.5 focus-within:border-indigo-400 focus-within:ring-indigo-400/20 dark:focus-within:border-indigo-400'
-      }`}
-    >
-      <IconSearch
-        className={`shrink-0 ${isPhone ? 'h-[18px] w-[18px] text-gray-500 dark:text-gray-400' : 'h-4 w-4 text-gray-400'}`}
-        aria-hidden
-      />
-      <input
-        type="text"
-        role="searchbox"
-        aria-label={t('article.search.label')}
-        placeholder={t('article.search.placeholder')}
-        className="min-w-0 flex-1 border-0 bg-transparent p-0 text-sm text-foreground placeholder:text-faint-foreground focus:ring-0 focus:outline-hidden phone:text-[17px] phone:placeholder:text-gray-500"
-        value={value}
-        maxLength={50}
-        autoComplete="off"
-        autoCorrect="off"
-        autoCapitalize="off"
-        spellCheck={false}
-        enterKeyHint="search"
-        onChange={(event) => {
-          setValue(event.target.value)
-          if (!(event.nativeEvent as InputEvent).isComposing) onSearch(event.target.value)
-        }}
-        onCompositionEnd={(event) => onSearch(event.currentTarget.value)}
-        onKeyDown={onKeyDown}
-      />
-      {value && (
-        <button
-          type="button"
-          aria-label={t('article.search.clear')}
-          onClick={(event) => {
-            clear()
-            event.currentTarget.parentElement?.querySelector('input')?.focus()
-          }}
-          className="-mr-1 shrink-0 rounded-sm px-1 text-base leading-5 text-gray-400 transition-colors hover:bg-accent hover:text-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring phone:-mr-3 phone:h-11 phone:w-11 phone:text-[22px]"
-        >
-          ×
-        </button>
-      )}
-    </label>
+    <SearchField
+      className={isPhone ? 'w-full' : 'w-52 max-w-full'}
+      aria-label={t('article.search.label')}
+      placeholder={t('article.search.placeholder')}
+      clearLabel={t('article.search.clear')}
+      value={value}
+      onChange={setValue}
+      onSearch={onSearch}
+      onClear={clear}
+      onKeyDown={onKeyDown}
+    />
   )
 }

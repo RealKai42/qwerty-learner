@@ -4,6 +4,8 @@ import WordRow from './WordRow'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import UndoToast from '@/components/UndoToast'
 import { Button } from '@/components/ui/button'
+import { SearchField } from '@/components/ui/search-field'
+import { FIELD } from '@/components/ui/styles'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useVisibleRows } from '@/hooks/useVisibleRows'
@@ -105,6 +107,11 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
     [isLastWord, t],
   )
 
+  const search = (query: string) => {
+    setQuery(query)
+    scrollRef.current?.scrollTo(0, 0)
+  }
+
   return (
     <PageFrame
       title={name}
@@ -115,16 +122,14 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
     >
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
         <NameField id={id} name={name} />
-        <input
-          type="search"
+        <SearchField
           value={query}
-          onChange={(event) => {
-            setQuery(event.target.value)
-            scrollRef.current?.scrollTo(0, 0)
-          }}
+          onChange={search}
+          onClear={() => search('')}
+          clearLabel={t('article.search.clear')}
           aria-label={t('ownDict.search')}
           placeholder={t('ownDict.search')}
-          className="h-9 w-48 rounded-md border border-border bg-background px-3 text-sm text-foreground placeholder:text-gray-400 focus:ring-2 focus:ring-ring focus:outline-hidden"
+          className="h-9 w-52"
         />
       </div>
       <AddWord dictId={id} wordCount={rows.length} isTaken={isTaken} />
@@ -192,7 +197,7 @@ function NameField({ id, name }: { id: string; name: string }) {
         onChange={(event) => setText(event.target.value)}
         onBlur={save}
         onKeyDown={(event) => event.key === 'Enter' && !event.nativeEvent.isComposing && event.currentTarget.blur()}
-        className="h-9 w-full max-w-xs rounded-md border border-border bg-background px-3 text-sm text-ellipsis text-foreground focus:ring-2 focus:ring-ring focus:outline-hidden"
+        className={`${FIELD} h-9 w-full max-w-xs px-3 text-sm text-ellipsis`}
       />
     </label>
   )

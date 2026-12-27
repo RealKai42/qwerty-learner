@@ -1,6 +1,7 @@
 import DictionaryCard from './DictionaryCard'
 import type { DictPractice } from './hooks/useDictPractices'
 import { Button, buttonVariants } from '@/components/ui/button'
+import { Disclosure } from '@/components/ui/disclosure'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { readIndex } from '@/resources/customDictionaryIndex'
@@ -48,10 +49,7 @@ function DeletedDictionaries() {
   const deleted = useDeletedDictionaries()
   if (deleted.length === 0) return null
   return (
-    <details className="pt-6 text-sm">
-      <summary className="w-max cursor-pointer rounded-sm text-muted-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring">
-        {t('gallery.deletedDicts', { total: deleted.length })}
-      </summary>
+    <Disclosure className="mt-6 text-sm text-muted-foreground" title={t('gallery.deletedDicts', { total: deleted.length })}>
       <ul className="mt-2 max-w-md">
         {deleted.map(({ id, name }) => (
           <li key={id} className="flex items-center gap-3 py-1">
@@ -67,7 +65,7 @@ function DeletedDictionaries() {
           </li>
         ))}
       </ul>
-    </details>
+    </Disclosure>
   )
 }
 

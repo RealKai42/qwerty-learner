@@ -1,3 +1,4 @@
+import { TOAST_BUTTON, Toast } from '@/components/ui/toast'
 import { noticeAtom } from '@/store/noticeAtom'
 import { useAtom } from 'jotai'
 import { useEffect } from 'react'
@@ -28,17 +29,17 @@ export default function Notice() {
       // Not a click outside of the dialog, which would close it.
       onPointerDown={(e) => e.stopPropagation()}
     >
-      <div className="pointer-events-auto flex max-w-md animate-in items-center gap-2 rounded-lg bg-gray-800 py-2 pr-2 pl-4 text-sm text-white shadow-lg duration-150 fade-in dark:bg-gray-700">
+      <Toast className="gap-2">
         <span>{notice.text}</span>
         <button
           type="button"
           onClick={() => setNotice(null)}
           aria-label={t('common.close')}
-          className="shrink-0 rounded-md p-1.5 text-gray-300 hover:bg-white/10 hover:text-white focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+          className={`${TOAST_BUTTON} w-8 text-white/70 hover:text-white phone:-my-2 phone:h-11 phone:w-11`}
         >
           <IconX className="h-4 w-4" />
         </button>
-      </div>
+      </Toast>
     </div>,
     document.body,
   )

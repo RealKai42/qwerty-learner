@@ -2,6 +2,7 @@ import { MAX_WORDS } from '../ImportDict/limits'
 import { normalizeName } from '../ImportDict/parseWordList'
 import { findBlockingIssue } from './WordRow'
 import { Button } from '@/components/ui/button'
+import { FIELD } from '@/components/ui/styles'
 import { showNotice } from '@/store/noticeAtom'
 import { addCustomWord } from '@/utils/db/custom-dicts'
 import { lookUpWord } from '@/utils/wordLibrary'
@@ -12,9 +13,6 @@ import { useTranslation } from 'react-i18next'
 /** The word is added without what the site knows when the network takes longer, in milliseconds. */
 const LOOK_UP_TIMEOUT = 4000
 const wait = (time: number) => new Promise<undefined>((resolve) => window.setTimeout(resolve, time))
-
-const FIELD =
-  'h-9 min-w-0 rounded-md border border-border bg-background px-3 text-sm text-foreground placeholder:text-gray-400 focus:outline-hidden focus:ring-2 focus:ring-ring'
 
 type AddWordProps = {
   dictId: string
@@ -68,20 +66,20 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
         onChange={(event) => setName(event.target.value)}
         aria-label={t('ownDict.newWord')}
         placeholder={t('ownDict.newWord')}
-        className={`${FIELD} w-[30%]`}
+        className={`${FIELD} h-9 w-[30%] min-w-0 px-3 text-sm`}
       />
       <input
         value={trans}
         onChange={(event) => setTrans(event.target.value)}
         aria-label={t('ownDict.newMeaning')}
         placeholder={t('ownDict.newMeaning')}
-        className={`${FIELD} flex-1`}
+        className={`${FIELD} h-9 min-w-0 flex-1 px-3 text-sm`}
       />
-      <Button type="submit" variant="outline" disabled={!canAdd}>
+      <Button type="submit" className="h-9" variant="outline" disabled={!canAdd}>
         {t('ownDict.add')}
       </Button>
       {(issue || isFull) && (
-        <p role="alert" className="w-full text-[13px] text-amber-700 dark:text-amber-400">
+        <p role="alert" className="w-full text-[13px] text-warning">
           {isFull
             ? t('ownDict.full', { max: MAX_WORDS.toLocaleString() })
             : issue && t(issue === 'duplicate' ? 'ownDict.duplicate' : `importDict.check.note.${issue}`)}

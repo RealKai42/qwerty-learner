@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/button'
+import { Disclosure } from '@/components/ui/disclosure'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
@@ -26,12 +27,17 @@ export default function AiPrompt() {
   }
 
   return (
-    <details className="group mt-6 rounded-lg border border-border text-sm">
-      <summary className="cursor-pointer rounded-lg px-4 py-3 font-medium text-foreground select-none focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring">
-        {t('importDict.ai.title')}
-        <span className="ml-2 font-normal text-muted-foreground">{t('importDict.ai.subtitle')}</span>
-      </summary>
-      <div className="px-4 pb-4">
+    <Disclosure
+      isFramed
+      className="mt-6 text-sm"
+      title={
+        <>
+          <span className="font-medium text-foreground">{t('importDict.ai.title')}</span>
+          <span className="ml-2 text-muted-foreground">{t('importDict.ai.subtitle')}</span>
+        </>
+      }
+    >
+      <div className="px-4 pt-1 pb-4">
         <ol className="list-decimal space-y-1 pl-5 leading-6 text-secondary-foreground">
           <li>{t('importDict.ai.step1')}</li>
           <li>{t('importDict.ai.step2')}</li>
@@ -58,6 +64,6 @@ export default function AiPrompt() {
           </span>
         </div>
       </div>
-    </details>
+    </Disclosure>
   )
 }
