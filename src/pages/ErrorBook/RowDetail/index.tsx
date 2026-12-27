@@ -3,21 +3,12 @@ import useGetWord from '../hooks/useGetWord'
 import { currentRowDetailAtom } from '../store'
 import type { groupedWordRecords } from '../type'
 import RowPagination from './RowPagination'
-import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
-import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
-import { SheetBody, SheetHeader } from '@/components/phone/Sheet'
-import SheetFrame from '@/components/phone/SheetFrame'
-import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
-import { ICON_BUTTON } from '@/components/ui/styles'
-import { useActionHotkey } from '@/hooks/useActionHotkey'
-import { useIsPhone } from '@/hooks/useIsPhone'
-import { StudyNotesCard, useDictExample, useDictNote } from '@/pages/Typing/components/WordPanel/components/Example'
-import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
+import { WordDetail, WordDialog } from '@/components/WordDetail'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { db } from '@/utils/db'
 import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import { useSetAtom } from 'jotai'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type RowDetailProps = {
@@ -29,34 +20,16 @@ type RowDetailProps = {
 export default function RowDetail({ currentRowDetail, allRecords }: RowDetailProps) {
   const { t } = useTranslation()
   const setCurrentRowDetail = useSetAtom(currentRowDetailAtom)
-  const isPhone = useIsPhone()
-  const close = () => setCurrentRowDetail(null)
-  // The content stays while the dialog fades out.
-  const shownRef = useRef(currentRowDetail)
-  if (currentRowDetail) shownRef.current = currentRowDetail
-  const shown = shownRef.current
-
-  if (isPhone)
-    return (
-      <SheetFrame isOpen={!!currentRowDetail} onClose={close}>
-        {shown && (
-          <>
-            <SheetHeader title={shown.word} titleClassName="select-text py-1.5 font-mono text-[26px] leading-8" onClose={close} />
-            <SheetBody>
-              <Details currentRowDetail={shown} allRecords={allRecords} />
-            </SheetBody>
-          </>
-        )}
-      </SheetFrame>
-    )
 
   return (
-    <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && close()}>
-      <DialogContent className="flex max-w-xl flex-col items-center px-8 pt-12 pb-5 select-text">
-        <DialogTitle className="sr-only">{shown && t('errorBook.detail', { word: shown.word })}</DialogTitle>
-        {shown && <Details currentRowDetail={shown} allRecords={allRecords} />}
-      </DialogContent>
-    </Dialog>
+    <WordDialog
+      item={currentRowDetail}
+      getName={({ word }) => word}
+      getLabel={({ word }) => t('errorBook.detail', { word })}
+      onClose={() => setCurrentRowDetail(null)}
+    >
+      {(shown) => <Details currentRowDetail={shown} allRecords={allRecords} />}
+    </WordDialog>
   )
 }
 
@@ -67,9 +40,6 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
 
   const dictInfo = idDictionaryMap[currentRowDetail.dict]
   const { word, isLoading, hasError } = useGetWord(currentRowDetail.word, dictInfo)
-  const { example } = useDictExample(dictInfo?.id, word?.name, word?.notation)
-  const { note } = useDictNote(dictInfo?.id, word?.name, word?.notation, Boolean(word))
-  const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
 
   const rowDetailData: RowDetailData = useMemo(() => {
     const time =
@@ -99,33 +69,14 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
   }, [currentRowDetail])
   const practiceCount = practice?.key === currentRowDetail ? practice.count : undefined
 
-  const isPhone = useIsPhone()
-  useActionHotkey('pronounce', () => wordPronunciationIconRef.current?.play(), undefined, true)
-
   return (
     <>
-      {!isPhone && <p className="max-w-full text-center font-mono text-4xl wrap-break-word text-foreground">{currentRowDetail.word}</p>}
-      <div className="mt-2 flex min-h-8 items-center gap-1.5 phone:mt-0">
-        {word ? (
-          <>
-            <Phonetic word={word} />
-            <WordPronunciationIcon
-              lang={dictInfo.language}
-              word={word}
-              label={t('common.playPronunciation')}
-              className={ICON_BUTTON}
-              iconClassName="h-[18px] w-[18px]"
-              ref={wordPronunciationIconRef}
-            />
-          </>
-        ) : (
-          <LoadingWordUI isLoading={isLoading} hasError={hasError} />
-        )}
-      </div>
-      {word && (
-        <p className="mt-2 text-center text-secondary-foreground phone:mt-1 phone:text-left phone:select-text">{word.trans.join('；')}</p>
-      )}
-      {word && (example || note) && <StudyNotesCard example={example} note={note} word={word.name} />}
+      <WordDetail
+        word={word}
+        dictId={dictInfo?.id}
+        language={dictInfo?.language ?? 'en'}
+        fallback={<LoadingWordUI isLoading={isLoading} hasError={hasError} />}
+      />
       <dl className="mt-8 grid w-full grid-cols-3 border-t border-border pt-5 phone:mt-5">
         <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
         <Metric name={t('errorBook.practiceCount')} value={practiceCount ?? '–'} />

@@ -1,6 +1,7 @@
 import { useResults } from '../../hooks/useResults'
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import ShareButton from '../ShareButton'
+import { MissedWordNotesSource } from '../WordPanel/components/Example'
 import BackupReminder from './BackupReminder'
 import MoreReviewButton from './MoreReviewButton'
 import RemarkRing from './RemarkRing'
@@ -159,7 +160,7 @@ const ResultScreen = () => {
           )}
 
           {/* In a low window the words and the rings shrink, so that the buttons and the line about the backup below stay in view. */}
-          <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem-var(--line-below,0rem)),23rem)]">
+          <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem-var(--line-below,0rem)),26rem)]">
             <dl className="flex shrink-0 flex-col justify-between gap-3">
               <RemarkRing
                 value={practicedCount === 0 ? '–' : state.timerData.accuracy}
@@ -173,11 +174,14 @@ const ResultScreen = () => {
 
             <div className="ml-4 flex h-(--panel-height) min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
               {listedWords.length > 0 ? (
-                <ul className="customized-scrollbar flex min-h-0 flex-1 flex-wrap content-start gap-3 overflow-y-auto p-6">
-                  {listedWords.map(({ word, wrongCount, isPeeked }, index) => (
-                    <WordChip key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} isPeeked={isPeeked} index={index} />
-                  ))}
-                </ul>
+                <div className="customized-scrollbar group min-h-0 flex-1 overflow-y-auto p-4">
+                  <ul className="grid grid-cols-2 gap-3">
+                    {listedWords.map(({ word, wrongCount, isPeeked }, index) => (
+                      <WordChip key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} isPeeked={isPeeked} index={index} />
+                    ))}
+                  </ul>
+                  <MissedWordNotesSource className="mt-3 px-1" />
+                </div>
               ) : (
                 <div className="flex flex-1 items-center justify-center">
                   <SummaryIcon className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />

@@ -55,6 +55,8 @@ export type WordNote = {
   c?: [string, string][]
   /** Concise Chinese memory, etymology, or usage note. */
   m?: string
+  /** What kind of help the note is: spelling and sound, a word that looks or means the same, the parts of the word, or its use. */
+  k?: 'spell' | 'diff' | 'split' | 'use'
 }
 
 /** The examples of a dictionary by word. */

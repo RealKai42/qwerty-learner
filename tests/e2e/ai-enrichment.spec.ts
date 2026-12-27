@@ -13,16 +13,24 @@ test('lazily loads notes on hover with AI attribution, hides them in dictation, 
   await expect(page.getByText(/按任意键/)).toBeHidden()
 
   const exampleBox = page.getByTestId('example')
-  const notesBadge = exampleBox.getByText('搭配 · 助记', { exact: true })
+  const notesBadge = exampleBox.getByText('用法', { exact: true })
   await expect(notesBadge).toBeVisible()
   // Notes file is NOT downloaded until the user hovers or opens it.
   expect(noteRequests).toEqual([])
 
   await notesBadge.hover()
-  await expect(exampleBox).toContainText('cancel an order')
-  await expect(exampleBox).toContainText('常见搭配')
-  await expect(exampleBox).toContainText('搭配与助记由 AI 生成，可能有错')
+  const notes = page.getByTestId('notes')
+  await expect(notes).toContainText('cancel an order')
+  await expect(notes).toContainText('AI 生成')
   expect(noteRequests.length).toBe(1)
+  await page.mouse.move(0, 0)
+  await expect(notes).toBeHidden()
+
+  // The key shows them for as long as it is held, and typing goes on after it.
+  await page.keyboard.down('Tab')
+  await expect(notes).toContainText('cancel an order')
+  await page.keyboard.up('Tab')
+  await expect(notes).toBeHidden()
 
   // Mistype once, then finish the word so it enters ErrorBook
   await page.keyboard.type('x')
@@ -32,7 +40,13 @@ test('lazily loads notes on hover with AI attribution, hides them in dictation, 
 
   // Dictation hides the notes badge so collocations never leak the word
   await page.keyboard.press('Control+v')
-  await expect(exampleBox.getByText('搭配 · 助记', { exact: true })).toHaveCount(0)
+  await expect(exampleBox.getByText('用法', { exact: true })).toHaveCount(0)
+  // To hold the key is to look at the answer, so the notes come with it.
+  await expect(notes).toBeHidden()
+  await page.keyboard.down('Tab')
+  await expect(notes).toContainText('explosive growth')
+  await page.keyboard.up('Tab')
+  await expect(notes).toBeHidden()
   await page.keyboard.press('Control+v')
 
   // Open ErrorBook and verify the detail dialog displays the example sentence + collocations + memory tip + AI label
@@ -42,8 +56,8 @@ test('lazily loads notes on hover with AI attribution, hides them in dictation, 
   await expect(dialog).toBeVisible()
   await expect(dialog).toContainText('I had to cancel the order')
   await expect(dialog).toContainText('cancel an order')
-  await expect(dialog.getByText('助记', { exact: true })).toBeVisible()
-  await expect(dialog).toContainText('搭配与助记由 AI 生成，可能有错')
+  await expect(dialog).toContainText('英式 cancelled，美式 canceled')
+  await expect(dialog).toContainText('搭配和提示由 AI 生成，可能有错')
 })
 
 test('dictionaries without example sentences still display lazy AI notes', async ({ page }) => {
@@ -57,7 +71,7 @@ test('dictionaries without example sentences still display lazy AI notes', async
     localStorage.setItem('currentChapter', '0')
   })
   await page.goto('/')
-  const notesBadge = page.getByText('搭配 · 助记', { exact: true })
+  const notesBadge = page.getByText('用法', { exact: true })
   await expect(notesBadge).toBeVisible()
   await expect(page.getByTestId('example')).toHaveCount(0)
   await page.keyboard.press('Enter')
@@ -66,7 +80,7 @@ test('dictionaries without example sentences still display lazy AI notes', async
 
   await notesBadge.hover()
   await expect(page.getByText('an excitable puppy')).toBeVisible()
-  await expect(page.getByText('搭配与助记由 AI 生成，可能有错')).toBeVisible()
+  await expect(page.getByTestId('notes')).toContainText('AI 生成')
   expect(noteRequests.length).toBe(1)
 })
 
@@ -215,7 +229,7 @@ test.describe('mobile phone experience', () => {
     await setBefore(page, { hasStartedOnPhone: true, currentDict: 'cet4', currentChapter: 0 })
     await page.goto('/')
 
-    const notesBtn = page.getByTestId('example').getByRole('button', { name: '搭配 · 助记' })
+    const notesBtn = page.getByTestId('example').getByRole('button', { name: '用法' })
     await expect(notesBtn).toBeVisible()
     await expectToFitPhone(page)
     expect(noteRequests).toEqual([])
@@ -225,12 +239,12 @@ test.describe('mobile phone experience', () => {
     const heading = sheet.getByRole('heading', { name: 'cancel' })
     await expect(heading).toBeVisible()
     await expect(sheet.getByText('cancel an order')).toBeVisible()
-    await expect(sheet.getByText('搭配与助记由 AI 生成，可能有错')).toBeVisible()
+    await expect(sheet.getByText('搭配和提示由 AI 生成，可能有错')).toBeVisible()
     expect(noteRequests.length).toBe(1)
 
     // Bottom sheet stays strictly within the phone viewport horizontally and meets touch-target checks
     await expectToFitPhone(page)
-    const aiLabelBox = await sheet.getByText('搭配与助记由 AI 生成，可能有错').boundingBox()
+    const aiLabelBox = await sheet.getByText('搭配和提示由 AI 生成，可能有错').boundingBox()
     const viewport = page.viewportSize()
     expect(aiLabelBox?.x ?? -1).toBeGreaterThanOrEqual(0)
     expect((aiLabelBox?.x ?? Infinity) + (aiLabelBox?.width ?? 0)).toBeLessThanOrEqual((viewport?.width ?? 0) + 1)

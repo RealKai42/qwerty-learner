@@ -1,14 +1,16 @@
 import Tooltip from '@/components/Tooltip'
 import { useWordSource } from '@/components/WordBookButton'
+import { Kbd } from '@/components/ui/kbd'
 import { useFadeOnChange } from '@/components/ui/motion'
-import { FOCUS_RING, ICON_BUTTON, PANEL, TEXT_LINK } from '@/components/ui/styles'
-import { fontSizeConfigAtom, isTextSelectableAtom } from '@/store'
+import { FOCUS_RING, ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { fontSizeConfigAtom, hotkeyConfigAtom, isTextSelectableAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample, WordNote } from '@/typings'
 import { splitAtWord } from '@/utils/exampleWord'
+import { formatHotkey } from '@/utils/hotkeys'
 import { examplesFetcher, getExampleUrl, getNotesUrl, getWordLookupKey, notesFetcher } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
-import { memo, useLayoutEffect, useState } from 'react'
+import { memo, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import useSWR from 'swr'
 import IconEyeOff from '~icons/tabler/eye-off'
@@ -24,6 +26,8 @@ type ExampleProps = {
   /** In dictation, the sentence must not give the word away. */
   isWordHidden: boolean
   onHide: () => void
+  /** The pointer is on the way to the notes. */
+  onLook: (isLooking: boolean) => void
 }
 
 /** Tracks /notes/ URLs already fetched in this session so subsequent words read SWR cache without eager downloads. */
@@ -58,7 +62,7 @@ export function useExample(word: Word) {
 }
 
 /** A sentence with the word, under its translation. Words without an example show nothing. */
-function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps) {
+function Example({ word, words, showTrans, isWordHidden, onHide, onLook }: ExampleProps) {
   const { t } = useTranslation()
   const { translateFont } = useAtomValue(fontSizeConfigAtom)
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
@@ -109,6 +113,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
             dictId={sourceDictId}
             showTrans={showTrans}
             isWordHidden={isWordHidden}
+            onLook={onLook}
           />
           <div className="absolute -top-0.5 -right-10 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100 [@media(hover:none)]:opacity-100">
             {/* Reaches over the gap, so that the pointer can get to the button. */}
@@ -124,7 +129,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
         showTrans &&
         !isWordHidden && (
           <div className="text-center">
-            <StudyNotesBadge dictId={sourceDictId} word={word.name} notation={word.notation} />
+            <StudyNotesHint dictId={sourceDictId} word={word.name} notation={word.notation} onLook={onLook} />
           </div>
         )
       )}
@@ -141,6 +146,7 @@ type ExampleTextProps = {
   inlineNotes?: boolean
   /** Optional mobile tap handler to open notes in a bottom sheet. */
   onOpenNotes?: () => void
+  onLook?: (isLooking: boolean) => void
 } & Pick<ExampleProps, 'showTrans' | 'isWordHidden'>
 
 export function ExampleText({
@@ -152,6 +158,7 @@ export function ExampleText({
   isWordHidden,
   inlineNotes = true,
   onOpenNotes,
+  onLook,
 }: ExampleTextProps) {
   const { t } = useTranslation()
   // In dictation, Japanese sentences contain the kanji/kana answer directly and cannot be masked by Latin word splitting.
@@ -175,7 +182,7 @@ export function ExampleText({
         {showTrans && <span className="mr-2.5">{example.zh}</span>}
         <Source example={example} />
         {inlineNotes && showTrans && !isWordHidden && hasNotesDict && dictId && (
-          <StudyNotesBadge dictId={dictId} word={word} notation={notation} />
+          <StudyNotesHint dictId={dictId} word={word} notation={notation} onLook={onLook} />
         )}
         {!inlineNotes && onOpenNotes && showTrans && !isWordHidden && hasNotesDict && (
           <button
@@ -237,68 +244,134 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
   )
 }
 
-/** What there is to say about a word. It can stand in a line of text, so it is made of nothing but `span`. */
-function StudyNotes({ note }: { note: WordNote }) {
+const TIP_LABELS = { spell: 'example.tipSpell', diff: 'example.tipDiff', split: 'example.tipSplit', use: 'example.tipUse' } as const
+
+/** The tip on a word, after a label that says what kind of help it is. */
+export function StudyTip({ note, className = '' }: { note: WordNote; className?: string }) {
   const { t } = useTranslation()
-  const collocations = note.c ?? []
+  if (!note.m) return null
   return (
-    <span className="block text-left text-[13px] leading-relaxed whitespace-normal text-secondary-foreground phone:text-[15px]">
-      {collocations.length > 0 && (
-        <>
-          <span className="block text-xs text-muted-foreground phone:text-[13px]">{t('example.collocations')}</span>
-          {collocations.map(([expression, meaning], index) => (
-            <span key={index} className="mt-1 flex flex-wrap items-baseline gap-x-2">
-              <span className="font-medium text-foreground">{expression}</span>
-              <span>{meaning}</span>
-            </span>
-          ))}
-        </>
-      )}
-      {note.m && (
-        <span className={`block ${collocations.length > 0 ? 'mt-2.5 border-t border-border pt-2.5' : ''}`}>
-          <span className="block text-xs text-muted-foreground phone:text-[13px]">{t('example.memoryTip')}</span>
-          <span className="mt-1 block">{note.m}</span>
-        </span>
-      )}
-      <span className="mt-2.5 block text-xs text-faint-foreground phone:text-[13px]">{t('example.notesAi')}</span>
+    <span className={`flex items-baseline gap-2 ${className}`}>
+      {note.k && TIP_LABELS[note.k] && <span className="shrink-0 text-xs font-medium text-brand">{t(TIP_LABELS[note.k])}</span>}
+      <span>{note.m}</span>
     </span>
   )
 }
 
-/** On a computer, the notes come out under the pointer. They are only loaded then. */
-function StudyNotesBadge({ dictId, word, notation }: { dictId: string; word: string; notation?: string }) {
+/** What there is to say about a word: one collocation in a line, and the tip under them. */
+function StudyNotes({ note }: { note: WordNote }) {
   const { t } = useTranslation()
-  const [open, setOpen] = useState(false)
-  const [requested, setRequested] = useState(false)
-  const { notesLoaded, note } = useDictNote(dictId, word, notation, requested)
+  const collocations = note.c ?? []
+  return (
+    <div className="text-left text-sm leading-relaxed text-secondary-foreground phone:text-[15px]">
+      {collocations.length > 0 && (
+        <ul className="space-y-1">
+          {collocations.map(([expression, meaning]) => (
+            <li key={expression} className="flex flex-wrap items-baseline gap-x-3">
+              <span className="font-medium text-foreground">{expression}</span>
+              <span className="text-muted-foreground">{meaning}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      <StudyTip note={note} className={collocations.length > 0 ? 'mt-3' : ''} />
+      <p className="mt-2.5 text-xs text-faint-foreground phone:text-[13px]">{t('example.notesAi')}</p>
+    </div>
+  )
+}
 
-  // Once the dictionary's notes have been loaded, hide the pill cleanly for words that have no note.
+/** The way to the notes on a computer: the key to hold. The pointer on it does the same. */
+function StudyNotesHint({
+  dictId,
+  word,
+  notation,
+  onLook,
+}: {
+  dictId: string
+  word: string
+  notation?: string
+  onLook?: (isLooking: boolean) => void
+}) {
+  const { t } = useTranslation()
+  const { peek } = useAtomValue(hotkeyConfigAtom)
+  const { notesLoaded, note } = useDictNote(dictId, word, notation, false)
   if (notesLoaded && !note) return null
-
-  const show = () => {
-    setRequested(true)
-    setOpen(true)
-  }
-
   return (
     <span
-      tabIndex={0}
-      className={`relative ml-2 inline-block cursor-default rounded-md text-xs whitespace-nowrap text-brand phone:hidden ${FOCUS_RING}`}
-      onMouseEnter={show}
-      onMouseLeave={() => setOpen(false)}
-      onFocus={show}
-      onBlur={() => setOpen(false)}
+      className="-my-1 ml-2 inline-flex cursor-default items-center gap-1.5 rounded-md px-1 py-0.5 align-middle text-xs whitespace-nowrap transition-colors hover:text-foreground phone:hidden"
+      onMouseEnter={() => onLook?.(true)}
+      onMouseLeave={() => onLook?.(false)}
+      // Without a key of its own, it can still be reached with the keyboard.
+      tabIndex={peek ? undefined : 0}
+      onFocus={peek ? undefined : () => onLook?.(true)}
+      onBlur={peek ? undefined : () => onLook?.(false)}
     >
-      <span className="rounded-md px-1.5 py-0.5 transition-colors hover:bg-brand-soft">{t('example.notes')}</span>
-      {open && note && (
-        <span className="pointer-events-none absolute top-full left-1/2 z-30 w-72 max-w-[calc(100vw-2rem)] -translate-x-1/2 pt-2">
-          <span className={`block animate-in px-3.5 py-3 duration-150 fade-in motion-safe:slide-in-from-top-1 ${PANEL}`}>
-            <StudyNotes note={note} />
-          </span>
-        </span>
-      )}
+      {peek && <Kbd>{formatHotkey(peek)}</Kbd>}
+      <span>{t('example.notes')}</span>
     </span>
   )
+}
+
+/** What the user sees while the key is held: the collocations beside each other, and the tip. Nothing on the page moves for it. */
+export function StudyNotesPeek({ word, isOpen }: { word: Word; isOpen: boolean }) {
+  const { t } = useTranslation()
+  const { id } = useWordSource(word)
+  const { note } = useDictNote(id, word.name, word.notation, isOpen)
+  // In a low window, it goes up as far as it has to, over the sentence.
+  const ref = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    const element = ref.current
+    if (!element) return
+    element.style.marginTop = ''
+    const overflow = element.getBoundingClientRect().bottom + 8 - window.innerHeight
+    if (overflow > 0) element.style.marginTop = `${-overflow}px`
+  }, [isOpen, note])
+  if (!isOpen || !note) return null
+  return (
+    <div ref={ref} data-testid="notes" className="pointer-events-none absolute inset-x-0 top-full z-20 flex justify-center pt-3">
+      <div className="w-max max-w-2xl shrink-0 animate-in rounded-xl bg-muted px-6 py-4 duration-150 fade-in motion-safe:slide-in-from-top-1 dark:bg-gray-800">
+        {note.c && (
+          <ul className="flex gap-x-9">
+            {note.c.map(([expression, meaning]) => (
+              <li key={expression} className="min-w-0">
+                <p className="text-[15px] font-medium text-foreground">{expression}</p>
+                <p className="mt-0.5 text-[13px] text-muted-foreground">{meaning}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className={`flex items-baseline justify-between gap-8 text-[13px] text-secondary-foreground ${note.c ? 'mt-3' : ''}`}>
+          <StudyTip note={note} />
+          <span className="ml-auto shrink-0 text-xs text-faint-foreground">{t('example.ai')}</span>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+/** For a word that was missed: the first collocation, and the tip. It can stand in a button, so it is made of nothing but `span`. */
+export function MissedWordNote({ word, className = '' }: { word: Word; className?: string }) {
+  const { id } = useWordSource(word)
+  const { note } = useDictNote(id, word.name, word.notation, true)
+  if (!note) return null
+  const collocation = note.c?.[0]
+  return (
+    <span data-note className={`block text-secondary-foreground ${className}`}>
+      {collocation && (
+        <span className="flex flex-wrap items-baseline gap-x-2">
+          <span className="font-medium text-foreground">{collocation[0]}</span>
+          <span className="text-muted-foreground">{collocation[1]}</span>
+        </span>
+      )}
+      <StudyTip note={note} className={collocation ? 'mt-1' : ''} />
+    </span>
+  )
+}
+
+/** Says where the notes in the `group` around it come from, when there are any. */
+export function MissedWordNotesSource({ className = '' }: { className?: string }) {
+  const { t } = useTranslation()
+  return <p className={`hidden text-xs text-muted-foreground group-has-data-note:block ${className}`}>{t('example.notesAi')}</p>
 }
 
 /** The example and the notes in a dialog, or only the notes in a sheet of a phone. */

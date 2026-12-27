@@ -267,7 +267,10 @@ Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
   }
 })
 
-const checkNoteFields = (position, { c, m }, requireContent) => {
+/** What kind of help a tip is. The app has a name for each of them. */
+const TIP_KINDS = new Set(['spell', 'diff', 'split', 'use'])
+
+const checkNoteFields = (position, { c, m, k, none }, requireContent) => {
   const hasC = Array.isArray(c) && c.length > 0
   const hasM = typeof m === 'string' && m.trim().length > 0
   if (c !== undefined) {
@@ -283,7 +286,10 @@ const checkNoteFields = (position, { c, m }, requireContent) => {
     }
   }
   if (m !== undefined && (typeof m !== 'string' || !m.trim())) errors.push(`${position} has an empty memory tip`)
-  if (requireContent && !hasC && !hasM) errors.push(`${position} has neither collocations nor a memory tip`)
+  if (k !== undefined && !TIP_KINDS.has(k)) errors.push(`${position} has an unknown kind of tip: ${k}`)
+  if (k !== undefined && !hasM) errors.push(`${position} has a kind, but no tip`)
+  if (none !== undefined && (typeof none !== 'string' || !none.trim())) errors.push(`${position} does not say why it has nothing`)
+  if (requireContent && !hasC && !hasM && !none) errors.push(`${position} has neither collocations nor a tip, and no reason for it`)
 }
 
 const KANA_2CHAR_VERBS = {
@@ -366,6 +372,10 @@ Object.entries(readJson(JA_LIBRARY)).forEach(([key, entry]) => {
   }
   checkNoteFields(position, entry, false)
 })
+
+Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) =>
+  others.forEach((other) => checkNoteFields(`the note of ${name} in ${OTHER_MEANINGS}`, other, false)),
+)
 
 /** Valid lowercased word names across English and Coder dictionaries. */
 const noteWordNames = new Set()
