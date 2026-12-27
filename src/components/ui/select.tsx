@@ -110,12 +110,7 @@ function Options({ children }: { children: React.ReactNode }) {
     list.scrollTop = Math.round((offsetTop - (list.clientHeight - offsetHeight) / 2) / offsetHeight) * offsetHeight
   }
   return (
-    <SelectPrimitive.Viewport
-      onFocus={place}
-      // The list is gone once Enter has chosen. The page below must see that the key was not for it.
-      onKeyDown={(event) => event.key === 'Enter' && event.preventDefault()}
-      className="relative p-1.5"
-    >
+    <SelectPrimitive.Viewport onFocus={place} className="relative p-1.5">
       {children}
     </SelectPrimitive.Viewport>
   )

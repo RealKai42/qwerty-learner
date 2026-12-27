@@ -75,9 +75,12 @@ export function isDialogOpen(): boolean {
   return document.querySelector('[role="dialog"], [role="menu"], [role="listbox"]') !== null
 }
 
+let keyOfDialog: KeyboardEvent | undefined
+window.addEventListener('keydown', (event) => (keyOfDialog = isDialogOpen() ? event : undefined), true)
+
 /** Whether a key was for a dialog, a menu or a list. The one that has just taken it can be gone already. */
 export function isKeyTaken(event: KeyboardEvent): boolean {
-  return event.defaultPrevented || isDialogOpen()
+  return event === keyOfDialog || isDialogOpen()
 }
 
 /** Enter belongs to the focused button or link, if there is one. */
