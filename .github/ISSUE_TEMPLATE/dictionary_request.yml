@@ -1,0 +1,51 @@
+name: 词库申请
+description: 申请向内置词库添加新的公共词典
+title: '[Dictionary Request] '
+labels:
+  - 'Category: Request'
+  - 'Area: Dictionary'
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 💡 **提示**：如果只是想自己练习个人生词表，无需等待合并词库，可以直接在网站的 **「词库 → 导入词库」** 页面粘贴文本，或拖拽导入 `.xlsx` / `.xls` / `.csv` / `.tsv` / `.txt` / `.md` 文件。
+
+        如果你希望将公共词典贡献给所有用户，也可以参考 [如何导入新的词典](https://github.com/RealKai42/qwerty-learner/blob/master/docs/toBuildDict.md) 直接提交 PR。
+  - type: input
+    id: dict_name
+    attributes:
+      label: 词典名称
+      description: 希望展示在词库列表中的词典名称。
+      placeholder: 例如：CET-4 核心词汇 / 人教版七年级上册
+    validations:
+      required: true
+  - type: textarea
+    id: source_url
+    attributes:
+      label: 词库来源链接
+      description: 请尽量提供开源或公开可获取的词库源文件链接（如 GitHub 仓库、JSON/CSV/TXT 下载地址等），并说明版权/许可情况（如有）。
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: language_category
+    attributes:
+      label: 语言与分类
+      description: 选择该词典主要所属的语言或分类（如不在列表中，请在下方补充说明中注明）。
+      options:
+        - 英语 - 中国考试（中小学 / 中高考 / 四六级 / 考研 / 专四专八等）
+        - 英语 - 国际考试（IELTS / TOEFL / GRE / GMAT / SAT / PTE / BEC 等）
+        - 英语 - 教材与通用词库（新概念 / 分级阅读 / 常用词汇等）
+        - 编程与技术（程序员常用词 / 编程语言 API / 命令等）
+        - 日语
+        - 德语
+        - 其他语种或分类（请在补充说明中注明）
+    validations:
+      required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: 补充说明
+      description: 可补充目标受众、词条数量、期望的书架/标签分类、词典简介或样例格式（选填）。
+    validations:
+      required: false
