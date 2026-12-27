@@ -1,6 +1,6 @@
 import { CUSTOM_URL, parseCustomUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
-import type { Word, WordExamples } from '@/typings'
+import type { Word, WordExamples, WordNotes } from '@/typings'
 
 /**
  * A full-width mark such as ， or ； has its own blank half. Many dictionaries put a space after it as well, and the gap
@@ -25,17 +25,31 @@ export async function fetchJson<T>(url: string): Promise<T> {
   return response.json()
 }
 
+const supportsExampleResources = (dictId: string): boolean => {
+  const dictionary = idDictionaryMap[dictId]
+  if (!dictionary || dictionary.url.startsWith(CUSTOM_URL)) return false
+  return dictionary.language === 'en' || dictionary.language === 'romaji' || dictionary.language === 'ja' || dictionary.id === 'coder'
+}
+
+/** Lookup key in per-dictionary example/notes JSON. Japanese entries include notation to separate homophones. */
+export function getWordLookupKey(wordName: string, notation?: string): string {
+  return notation ? `${wordName.trim()}\t${notation.trim()}` : wordName
+}
+
 /** The example sentences of a dictionary. The build makes these files, see examples/README.md. */
 export function getExampleUrl(dictId: string): string | undefined {
-  const dictionary = idDictionaryMap[dictId]
-  const supportsExamples =
-    dictionary?.language === 'en' || dictionary?.language === 'romaji' || dictionary?.language === 'ja' || dictionary?.id === 'coder'
-  // The dictionaries of the user are not in the build.
-  if (!supportsExamples || dictionary.url.startsWith(CUSTOM_URL) || EXAMPLES.without.includes(dictId)) return undefined
+  if (!supportsExampleResources(dictId) || EXAMPLES.without.includes(dictId)) return undefined
   return `/examples/${encodeURIComponent(dictId)}.${EXAMPLES.version}.json`
 }
 
+/** Lazy-loaded collocations & memory tips of a dictionary, fetched only when opened. */
+export function getNotesUrl(dictId: string): string | undefined {
+  if (!supportsExampleResources(dictId) || WORD_NOTES.without.includes(dictId)) return undefined
+  return `/notes/${encodeURIComponent(dictId)}.${WORD_NOTES.version}.json`
+}
+
 export const examplesFetcher = (url: string) => fetchJson<WordExamples>(url)
+export const notesFetcher = (url: string) => fetchJson<WordNotes>(url)
 
 export async function wordListFetcher(url: string): Promise<Word[]> {
   // The words of a dictionary of the user are in this browser.

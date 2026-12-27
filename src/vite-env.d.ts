@@ -6,6 +6,7 @@ declare module 'react-app-polyfill/stable'
 declare module 'regenerator-runtime/runtime'
 /** The version in the names of the example files, and the English dictionaries without any example. */
 declare const EXAMPLES: { version: string; without: string[] }
+declare const WORD_NOTES: { version: string; without: string[] }
 /** The version in the names of the files with the meanings of common words. */
 declare const MEANINGS_VERSION: string
 declare const WORD_LIBRARY_VERSION: string
