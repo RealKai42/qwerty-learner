@@ -363,4 +363,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },
   { words: ['词根', '词缀', '词根家族'], ids: ['word-roots-families'] },
   { words: ['雅思写作', '托福写作', '写作句型'], ids: ['ielts-toefl-writing-sentences'] },
+  { words: ['日本旅游', '日本旅行', '旅日', '旅行日语'], ids: ['ja-travel-survival'] },
+  { words: ['日本IT', '日本职场', '日语敬语', '商务日语', '对日开发'], ids: ['ja-it-workplace'] },
+  { words: ['拟声词', '拟态词', '拟声拟态词', 'オノマトペ'], ids: ['ja-onomatopoeia-300'] },
 ]
