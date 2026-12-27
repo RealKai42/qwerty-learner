@@ -1,312 +1,432 @@
 [
-    {
-        "name": "evidence",
-        "trans": ["n. 证据"],
-        "usphone": "ˈevɪdəns",
-        "ukphone": "ˈevɪdəns"
-    },
-    {
-        "name": "alternative",
-        "trans": ["adj. 可供选择的"],
-        "usphone": "ɔːlˈtɜːrnətɪv",
-        "ukphone": "ɔːlˈtɜːnətɪv"
-    },
-    {
-        "name": "intention",
-        "trans": ["n. 意图"],
-        "usphone": "ɪnˈtenʃn",
-        "ukphone": "ɪnˈtenʃn"
-    },
-    {
-        "name": "relevant",
-        "trans": ["adj. 相关的"],
-        "usphone": "ˈreləvənt",
-        "ukphone": "ˈreləvənt"
-    },
-    {
-        "name": "outline",
-        "trans": ["n. 轮廓", "n. 大纲"],
-        "usphone": "ˈaʊtlaɪn",
-        "ukphone": "ˈaʊtlaɪn"
-    },
-    {
-        "name": "extinct",
-        "trans": ["adj. 灭绝的"],
-        "usphone": "ɪkˈstɪŋkt",
-        "ukphone": "ɪkˈstɪŋkt"
-    },
-    {
-        "name": "wing",
-        "trans": ["n. 翅膀"],
-        "usphone": "wɪŋ",
-        "ukphone": "wɪŋ"
-    },
-    {
-        "name": "nest",
-        "trans": ["n. 巢", "n. 窝"],
-        "usphone": "nɛst",
-        "ukphone": "nest"
-    },
-    {
-        "name": "interference",
-        "trans": ["n. 干预", "n. 干涉"],
-        "usphone": "ˌɪntərˈfɪrəns",
-        "ukphone": "ˌɪntəˈfɪərəns"
-    },
-    {
-        "name": "standard",
-        "trans": ["n. 标准"],
-        "usphone": "ˈstændərd",
-        "ukphone": "ˈstændəd"
-    },
-    {
-        "name": "subtopic",
-        "trans": ["n. 副主题"],
-        "usphone": "ˈsʌbˌtɑːpɪk",
-        "ukphone": "ˌsʌbˈtɒpɪk"
-    },
-    {
-        "name": "therapy",
-        "trans": ["n. 治疗", "n. 疗法"],
-        "usphone": "ˈθerəpi",
-        "ukphone": "ˈθerəpi"
-    },
-    {
-        "name": "morality",
-        "trans": ["n. 道德"],
-        "usphone": "məˈræləti",
-        "ukphone": "məˈræləti"
-    },
-    {
-        "name": "participation",
-        "trans": ["n. 参加", "n. 参与"],
-        "usphone": "pɑːrˌtɪsɪˈpeɪʃn",
-        "ukphone": "pɑːˌtɪsɪˈpeɪʃn"
-    },
-    {
-        "name": "faculty",
-        "trans": ["n. 科", "n. 系", "n. 能力"],
-        "usphone": "ˈfæklti",
-        "ukphone": "ˈfæklti"
-    },
-    {
-        "name": "fit",
-        "trans": ["adj. 健康的"],
-        "usphone": "fɪt",
-        "ukphone": "fɪt"
-    },
-    {
-        "name": "useful",
-        "trans": ["adj. 有用的"],
-        "usphone": "ˈjuːsfl",
-        "ukphone": "ˈjuːsfl"
-    },
-    {
-        "name": "confuse",
-        "trans": ["vt. 使混乱"],
-        "usphone": "kənˈfjuːz",
-        "ukphone": "kənˈfjuːz"
-    },
-    {
-        "name": "inconvenient",
-        "trans": ["adj. 不便的"],
-        "usphone": "ˌɪnkənˈviːniənt",
-        "ukphone": "ˌɪnkənˈviːniənt"
-    },
-    {
-        "name": "valuable",
-        "trans": ["adj. 有价值的"],
-        "usphone": "ˈvæljuəbl",
-        "ukphone": "ˈvæljuəbl"
-    },
-    {
-        "name": "advisor",
-        "trans": ["n. 顾问"],
-        "usphone": "ædˈvaɪzər",
-        "ukphone": "ədˈvaɪzə"
-    },
-    {
-        "name": "forget",
-        "trans": ["v. 忘记"],
-        "usphone": "fərˈɡet",
-        "ukphone": "fəˈɡet"
-    },
-    {
-        "name": "lecturer",
-        "trans": ["n. 讲师"],
-        "usphone": "ˈlektʃərər",
-        "ukphone": "ˈlektʃərə"
-    },
-    {
-        "name": "content",
-        "trans": ["n. 内容"],
-        "usphone": "ˈkɑːntent",
-        "ukphone": "ˈkɒntent"
-    },
-    {
-        "name": "practical",
-        "trans": ["adj. 实际的"],
-        "usphone": "ˈpræktɪkl",
-        "ukphone": "ˈpræktɪkl"
-    },
-    {
-        "name": "improvement",
-        "trans": ["n. 改进"],
-        "usphone": "ɪmˈpruːvmənt",
-        "ukphone": "ɪmˈpruːvmənt"
-    },
-    {
-        "name": "repetitive",
-        "trans": ["adj. 重复性的"],
-        "usphone": "rɪˈpetətɪv",
-        "ukphone": "rɪˈpetətɪv"
-    },
-    {
-        "name": "village",
-        "trans": ["n. 村庄"],
-        "usphone": "ˈvɪlɪdʒ",
-        "ukphone": "ˈvɪlɪdʒ"
-    },
-    {
-        "name": "mission",
-        "trans": ["n. 使命"],
-        "usphone": "ˈmɪʃn",
-        "ukphone": "ˈmɪʃn"
-    },
-    {
-        "name": "qualification",
-        "trans": ["n. 资格"],
-        "usphone": "ˌkwɑːlɪfɪˈkeɪʃn",
-        "ukphone": "ˌkwɒlɪfɪˈkeɪʃn"
-    },
-    {
-        "name": "curriculum",
-        "trans": ["n. 课程"],
-        "usphone": "kəˈrɪkjələm",
-        "ukphone": "kəˈrɪkjələm"
-    },
-    {
-        "name": "training",
-        "trans": ["n. 训练"],
-        "usphone": "ˈtreɪnɪŋ",
-        "ukphone": "ˈtreɪnɪŋ"
-    },
-    {
-        "name": "colleague",
-        "trans": ["n. 同事"],
-        "usphone": "ˈkɑːliːɡ",
-        "ukphone": "ˈkɒliːɡ"
-    },
-    {
-        "name": "description",
-        "trans": ["n. 描述"],
-        "usphone": "dɪˈskrɪpʃn",
-        "ukphone": "dɪˈskrɪpʃn"
-    },
-    {
-        "name": "administration",
-        "trans": ["n. 管理"],
-        "usphone": "ədˌmɪnɪˈstreɪʃn",
-        "ukphone": "ədˌmɪnɪˈstreɪʃn"
-    },
-    {
-        "name": "farming",
-        "trans": ["n. 农业", "n. 耕作"],
-        "usphone": "ˈfɑːrmɪŋ",
-        "ukphone": "ˈfɑːmɪŋ"
-    },
-    {
-        "name": "damage",
-        "trans": ["n. & v. 损害", "n. & v. 损毁"],
-        "usphone": "ˈdæmɪdʒ",
-        "ukphone": "ˈdæmɪdʒ"
-    },
-    {
-        "name": "checklist",
-        "trans": ["n. 清单", "n. 检查表"],
-        "usphone": "ˈtʃeklɪst",
-        "ukphone": "ˈtʃeklɪst"
-    },
-    {
-        "name": "figures",
-        "trans": ["n. 价格", "n. 金额"]
-    },
-    {
-        "name": "presentation",
-        "trans": ["n. 陈述", "n. 展示"],
-        "usphone": "ˌpriːzenˈteɪʃn",
-        "ukphone": "ˌpreznˈteɪʃn"
-    },
-    {
-        "name": "professor",
-        "trans": ["n. 教授", "n. 教师"],
-        "usphone": "prəˈfesər",
-        "ukphone": "prəˈfesə"
-    },
-    {
-        "name": "seminar",
-        "trans": ["n. 讨论会"],
-        "usphone": "ˈsemɪnɑːr",
-        "ukphone": "ˈsemɪnɑː"
-    },
-    {
-        "name": "chemistry",
-        "trans": ["n. 化学"],
-        "usphone": "ˈkemɪstri",
-        "ukphone": "ˈkemɪstri"
-    },
-    {
-        "name": "trade",
-        "trans": ["n. 贸易", "n. & v. 交易"],
-        "usphone": "treɪd",
-        "ukphone": "treɪd"
-    },
-    {
-        "name": "payment",
-        "trans": ["n. 支付"],
-        "usphone": "ˈpeɪmənt",
-        "ukphone": "ˈpeɪmənt"
-    },
-    {
-        "name": "portable",
-        "trans": ["adj. 便携的"],
-        "usphone": "ˈpɔːrtəbl",
-        "ukphone": "ˈpɔːtəbl"
-    },
-    {
-        "name": "comedy",
-        "trans": ["n. 喜剧"],
-        "usphone": "ˈkɑːmədi",
-        "ukphone": "ˈkɒmədi"
-    },
-    {
-        "name": "pattern",
-        "trans": ["n. 模式"],
-        "usphone": "ˈpætərn",
-        "ukphone": "ˈpætn"
-    },
-    {
-        "name": "fresh",
-        "trans": ["adj. 新鲜的"],
-        "usphone": "freʃ",
-        "ukphone": "freʃ"
-    },
-    {
-        "name": "application",
-        "trans": ["n. 申请"],
-        "usphone": "ˌæplɪˈkeɪʃn",
-        "ukphone": "ˌæplɪˈkeɪʃn"
-    },
-    {
-        "name": "employee",
-        "trans": ["n. 雇员"],
-        "usphone": "ɪmˈplɔɪiː",
-        "ukphone": "ɪmˈplɔɪiː"
-    },
-    {
-        "name": "evaporate",
-        "trans": ["v. 蒸发"],
-        "usphone": "ɪˈvæpəreɪt",
-        "ukphone": "ɪˈvæpəreɪt"
-    }
+  {
+    "name": "evidence",
+    "trans": [
+      "n. 证据"
+    ],
+    "usphone": "ˈevɪdəns",
+    "ukphone": "ˈevɪdəns"
+  },
+  {
+    "name": "alternative",
+    "trans": [
+      "adj. 可供选择的"
+    ],
+    "usphone": "ɔːlˈtɜːrnətɪv",
+    "ukphone": "ɔːlˈtɜːnətɪv"
+  },
+  {
+    "name": "intention",
+    "trans": [
+      "n. 意图"
+    ],
+    "usphone": "ɪnˈtenʃn",
+    "ukphone": "ɪnˈtenʃn"
+  },
+  {
+    "name": "relevant",
+    "trans": [
+      "adj. 相关的"
+    ],
+    "usphone": "ˈreləvənt",
+    "ukphone": "ˈreləvənt"
+  },
+  {
+    "name": "outline",
+    "trans": [
+      "n. 轮廓",
+      "n. 大纲"
+    ],
+    "usphone": "ˈaʊtlaɪn",
+    "ukphone": "ˈaʊtlaɪn"
+  },
+  {
+    "name": "extinct",
+    "trans": [
+      "adj. 灭绝的"
+    ],
+    "usphone": "ɪkˈstɪŋkt",
+    "ukphone": "ɪkˈstɪŋkt"
+  },
+  {
+    "name": "wing",
+    "trans": [
+      "n. 翅膀"
+    ],
+    "usphone": "wɪŋ",
+    "ukphone": "wɪŋ"
+  },
+  {
+    "name": "nest",
+    "trans": [
+      "n. 巢",
+      "n. 窝"
+    ],
+    "usphone": "nɛst",
+    "ukphone": "nest"
+  },
+  {
+    "name": "interference",
+    "trans": [
+      "n. 干预",
+      "n. 干涉"
+    ],
+    "usphone": "ˌɪntərˈfɪrəns",
+    "ukphone": "ˌɪntəˈfɪərəns"
+  },
+  {
+    "name": "standard",
+    "trans": [
+      "n. 标准"
+    ],
+    "usphone": "ˈstændərd",
+    "ukphone": "ˈstændəd"
+  },
+  {
+    "name": "subtopic",
+    "trans": [
+      "n. 副主题"
+    ],
+    "usphone": "ˈsʌbˌtɑːpɪk",
+    "ukphone": "ˌsʌbˈtɒpɪk"
+  },
+  {
+    "name": "therapy",
+    "trans": [
+      "n. 治疗",
+      "n. 疗法"
+    ],
+    "usphone": "ˈθerəpi",
+    "ukphone": "ˈθerəpi"
+  },
+  {
+    "name": "morality",
+    "trans": [
+      "n. 道德"
+    ],
+    "usphone": "məˈræləti",
+    "ukphone": "məˈræləti"
+  },
+  {
+    "name": "participation",
+    "trans": [
+      "n. 参加",
+      "n. 参与"
+    ],
+    "usphone": "pɑːrˌtɪsɪˈpeɪʃn",
+    "ukphone": "pɑːˌtɪsɪˈpeɪʃn"
+  },
+  {
+    "name": "faculty",
+    "trans": [
+      "n. 科",
+      "n. 系",
+      "n. 能力"
+    ],
+    "usphone": "ˈfæklti",
+    "ukphone": "ˈfæklti"
+  },
+  {
+    "name": "fit",
+    "trans": [
+      "adj. 健康的"
+    ],
+    "usphone": "fɪt",
+    "ukphone": "fɪt"
+  },
+  {
+    "name": "useful",
+    "trans": [
+      "adj. 有用的"
+    ],
+    "usphone": "ˈjuːsfl",
+    "ukphone": "ˈjuːsfl"
+  },
+  {
+    "name": "confuse",
+    "trans": [
+      "vt. 使混乱"
+    ],
+    "usphone": "kənˈfjuːz",
+    "ukphone": "kənˈfjuːz"
+  },
+  {
+    "name": "inconvenient",
+    "trans": [
+      "adj. 不便的"
+    ],
+    "usphone": "ˌɪnkənˈviːniənt",
+    "ukphone": "ˌɪnkənˈviːniənt"
+  },
+  {
+    "name": "valuable",
+    "trans": [
+      "adj. 有价值的"
+    ],
+    "usphone": "ˈvæljuəbl",
+    "ukphone": "ˈvæljuəbl"
+  },
+  {
+    "name": "advisor",
+    "trans": [
+      "n. 顾问"
+    ],
+    "usphone": "ædˈvaɪzər",
+    "ukphone": "ədˈvaɪzə"
+  },
+  {
+    "name": "forget",
+    "trans": [
+      "v. 忘记"
+    ],
+    "usphone": "fərˈɡet",
+    "ukphone": "fəˈɡet"
+  },
+  {
+    "name": "lecturer",
+    "trans": [
+      "n. 讲师"
+    ],
+    "usphone": "ˈlektʃərər",
+    "ukphone": "ˈlektʃərə"
+  },
+  {
+    "name": "content",
+    "trans": [
+      "n. 内容"
+    ],
+    "usphone": "ˈkɑːntent",
+    "ukphone": "ˈkɒntent"
+  },
+  {
+    "name": "practical",
+    "trans": [
+      "adj. 实际的"
+    ],
+    "usphone": "ˈpræktɪkl",
+    "ukphone": "ˈpræktɪkl"
+  },
+  {
+    "name": "improvement",
+    "trans": [
+      "n. 改进"
+    ],
+    "usphone": "ɪmˈpruːvmənt",
+    "ukphone": "ɪmˈpruːvmənt"
+  },
+  {
+    "name": "repetitive",
+    "trans": [
+      "adj. 重复性的"
+    ],
+    "usphone": "rɪˈpetətɪv",
+    "ukphone": "rɪˈpetətɪv"
+  },
+  {
+    "name": "village",
+    "trans": [
+      "n. 村庄"
+    ],
+    "usphone": "ˈvɪlɪdʒ",
+    "ukphone": "ˈvɪlɪdʒ"
+  },
+  {
+    "name": "mission",
+    "trans": [
+      "n. 使命"
+    ],
+    "usphone": "ˈmɪʃn",
+    "ukphone": "ˈmɪʃn"
+  },
+  {
+    "name": "qualification",
+    "trans": [
+      "n. 资格"
+    ],
+    "usphone": "ˌkwɑːlɪfɪˈkeɪʃn",
+    "ukphone": "ˌkwɒlɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "curriculum",
+    "trans": [
+      "n. 课程"
+    ],
+    "usphone": "kəˈrɪkjələm",
+    "ukphone": "kəˈrɪkjələm"
+  },
+  {
+    "name": "training",
+    "trans": [
+      "n. 训练"
+    ],
+    "usphone": "ˈtreɪnɪŋ",
+    "ukphone": "ˈtreɪnɪŋ"
+  },
+  {
+    "name": "colleague",
+    "trans": [
+      "n. 同事"
+    ],
+    "usphone": "ˈkɑːliːɡ",
+    "ukphone": "ˈkɒliːɡ"
+  },
+  {
+    "name": "description",
+    "trans": [
+      "n. 描述"
+    ],
+    "usphone": "dɪˈskrɪpʃn",
+    "ukphone": "dɪˈskrɪpʃn"
+  },
+  {
+    "name": "administration",
+    "trans": [
+      "n. 管理"
+    ],
+    "usphone": "ədˌmɪnɪˈstreɪʃn",
+    "ukphone": "ədˌmɪnɪˈstreɪʃn"
+  },
+  {
+    "name": "farming",
+    "trans": [
+      "n. 农业",
+      "n. 耕作"
+    ],
+    "usphone": "ˈfɑːrmɪŋ",
+    "ukphone": "ˈfɑːmɪŋ"
+  },
+  {
+    "name": "damage",
+    "trans": [
+      "n. & v. 损害",
+      "n. & v. 损毁"
+    ],
+    "usphone": "ˈdæmɪdʒ",
+    "ukphone": "ˈdæmɪdʒ"
+  },
+  {
+    "name": "checklist",
+    "trans": [
+      "n. 清单",
+      "n. 检查表"
+    ],
+    "usphone": "ˈtʃeklɪst",
+    "ukphone": "ˈtʃeklɪst"
+  },
+  {
+    "name": "figures",
+    "trans": [
+      "n. 价格",
+      "n. 金额"
+    ],
+    "usphone": "ˈfɪɡjərz",
+    "ukphone": "ˈfɪɡəz"
+  },
+  {
+    "name": "presentation",
+    "trans": [
+      "n. 陈述",
+      "n. 展示"
+    ],
+    "usphone": "ˌpriːzenˈteɪʃn",
+    "ukphone": "ˌpreznˈteɪʃn"
+  },
+  {
+    "name": "professor",
+    "trans": [
+      "n. 教授",
+      "n. 教师"
+    ],
+    "usphone": "prəˈfesər",
+    "ukphone": "prəˈfesə"
+  },
+  {
+    "name": "seminar",
+    "trans": [
+      "n. 讨论会"
+    ],
+    "usphone": "ˈsemɪnɑːr",
+    "ukphone": "ˈsemɪnɑː"
+  },
+  {
+    "name": "chemistry",
+    "trans": [
+      "n. 化学"
+    ],
+    "usphone": "ˈkemɪstri",
+    "ukphone": "ˈkemɪstri"
+  },
+  {
+    "name": "trade",
+    "trans": [
+      "n. 贸易",
+      "n. & v. 交易"
+    ],
+    "usphone": "treɪd",
+    "ukphone": "treɪd"
+  },
+  {
+    "name": "payment",
+    "trans": [
+      "n. 支付"
+    ],
+    "usphone": "ˈpeɪmənt",
+    "ukphone": "ˈpeɪmənt"
+  },
+  {
+    "name": "portable",
+    "trans": [
+      "adj. 便携的"
+    ],
+    "usphone": "ˈpɔːrtəbl",
+    "ukphone": "ˈpɔːtəbl"
+  },
+  {
+    "name": "comedy",
+    "trans": [
+      "n. 喜剧"
+    ],
+    "usphone": "ˈkɑːmədi",
+    "ukphone": "ˈkɒmədi"
+  },
+  {
+    "name": "pattern",
+    "trans": [
+      "n. 模式"
+    ],
+    "usphone": "ˈpætərn",
+    "ukphone": "ˈpætn"
+  },
+  {
+    "name": "fresh",
+    "trans": [
+      "adj. 新鲜的"
+    ],
+    "usphone": "freʃ",
+    "ukphone": "freʃ"
+  },
+  {
+    "name": "application",
+    "trans": [
+      "n. 申请"
+    ],
+    "usphone": "ˌæplɪˈkeɪʃn",
+    "ukphone": "ˌæplɪˈkeɪʃn"
+  },
+  {
+    "name": "employee",
+    "trans": [
+      "n. 雇员"
+    ],
+    "usphone": "ɪmˈplɔɪiː",
+    "ukphone": "ɪmˈplɔɪiː"
+  },
+  {
+    "name": "evaporate",
+    "trans": [
+      "v. 蒸发"
+    ],
+    "usphone": "ɪˈvæpəreɪt",
+    "ukphone": "ɪˈvæpəreɪt"
+  }
 ]

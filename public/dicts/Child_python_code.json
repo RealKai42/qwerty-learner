@@ -1,116 +1,154 @@
 [
-    {
-        "name": "if",
-        "trans": [
-            "如果"
-        ]
-    },
-    {
-        "name": "else",
-        "trans": [
-            "否则"
-        ]
-    },
-    {
-        "name": "while",
-        "trans": [
-            "while 型循环"
-        ]
-    },
-    {
-        "name": "for",
-        "trans":[
-            "for 型循环"
-        ]
-    },
-    {
-        "name": "and",
-        "trans": [
-            "逻辑与运算符"
-        ]
-    },
-    {
-        "name": "or",
-        "trans": [
-            "逻辑或运算符"
-        ]
-    },
-    {
-        "name": "not",
-        "trans": [
-            "逻辑非运算符"
-        ]
-    },
-    {
-        "name": "TRUE",
-        "trans": [
-            "真"
-        ]
-    },
-    {
-        "name": "FALSE",
-        "trans": [
-            "假"
-        ]
-    },
-    {
-        "name": "None",
-        "trans": [
-            "空值"
-        ]
-    },
-    {
-        "name": "continue",
-        "trans": [
-            "跳出本次循环，继续下一轮循环"
-        ]
-    },
-    {
-        "name": "break",
-        "trans": [
-            "跳出整个循环"
-        ]
-    },
-    {
-        "name": "pass",
-        "trans": [
-            "空语句，不做任何事情"
-        ]
-    },
-    {
-        "name": "def",
-        "trans": [
-            "define的缩写，定义一个函数"
-        ]
-    },
-    {
-        "name": "return",
-        "trans": [
-            "返回语句，退出def语句块"
-        ]
-    },
-    {
-        "name": "global",
-        "trans": [
-            "声明全局变量"
-        ]
-    },
-    {
-        "name": "class",
-        "trans": [
-            "定义一个类"
-        ]
-    },
-    {
-        "name": "import",
-        "trans": [
-            "导入模块"
-        ]
-    },
-    {
-        "name": "from",
-        "trans": [
-            "与import配合导入模块"
-        ]
-    }
+  {
+    "name": "if",
+    "trans": [
+      "如果"
+    ],
+    "usphone": "ɪf",
+    "ukphone": "ɪf"
+  },
+  {
+    "name": "else",
+    "trans": [
+      "否则"
+    ],
+    "usphone": "els",
+    "ukphone": "els"
+  },
+  {
+    "name": "while",
+    "trans": [
+      "while 型循环"
+    ],
+    "usphone": "waɪl",
+    "ukphone": "waɪl"
+  },
+  {
+    "name": "for",
+    "trans": [
+      "for 型循环"
+    ],
+    "usphone": "fɔːr",
+    "ukphone": "fɔː(r)"
+  },
+  {
+    "name": "and",
+    "trans": [
+      "逻辑与运算符"
+    ],
+    "usphone": "ænd",
+    "ukphone": "ænd"
+  },
+  {
+    "name": "or",
+    "trans": [
+      "逻辑或运算符"
+    ],
+    "usphone": "ɔːr",
+    "ukphone": "ɔː(r)"
+  },
+  {
+    "name": "not",
+    "trans": [
+      "逻辑非运算符"
+    ],
+    "usphone": "nɑːt",
+    "ukphone": "nɒt"
+  },
+  {
+    "name": "TRUE",
+    "trans": [
+      "真"
+    ],
+    "usphone": "tru",
+    "ukphone": "truː"
+  },
+  {
+    "name": "FALSE",
+    "trans": [
+      "假"
+    ],
+    "usphone": "fɔːls",
+    "ukphone": "fɔːls"
+  },
+  {
+    "name": "None",
+    "trans": [
+      "空值"
+    ],
+    "usphone": "nʌn",
+    "ukphone": "nʌn"
+  },
+  {
+    "name": "continue",
+    "trans": [
+      "跳出本次循环，继续下一轮循环"
+    ],
+    "usphone": "kənˈtɪnjuː",
+    "ukphone": "kənˈtɪnjuː"
+  },
+  {
+    "name": "break",
+    "trans": [
+      "跳出整个循环"
+    ],
+    "usphone": "breɪk",
+    "ukphone": "breɪk"
+  },
+  {
+    "name": "pass",
+    "trans": [
+      "空语句，不做任何事情"
+    ],
+    "usphone": "pæs",
+    "ukphone": "pɑːs"
+  },
+  {
+    "name": "def",
+    "trans": [
+      "define的缩写，定义一个函数"
+    ],
+    "usphone": "dɛf",
+    "ukphone": "dɛf"
+  },
+  {
+    "name": "return",
+    "trans": [
+      "返回语句，退出def语句块"
+    ],
+    "usphone": "rɪˈtɜːrn",
+    "ukphone": "rɪˈtɜːn"
+  },
+  {
+    "name": "global",
+    "trans": [
+      "声明全局变量"
+    ],
+    "usphone": "ˈɡləʊbl",
+    "ukphone": "ˈɡloʊbl"
+  },
+  {
+    "name": "class",
+    "trans": [
+      "定义一个类"
+    ],
+    "usphone": "klæs",
+    "ukphone": "klɑːs"
+  },
+  {
+    "name": "import",
+    "trans": [
+      "导入模块"
+    ],
+    "usphone": "ˈɪmpɔːt , ɪmˈpɔːt",
+    "ukphone": "ˈɪmpɔːrt , ɪmˈpɔːrt"
+  },
+  {
+    "name": "from",
+    "trans": [
+      "与import配合导入模块"
+    ],
+    "usphone": "frʌm",
+    "ukphone": "frɒm"
+  }
 ]

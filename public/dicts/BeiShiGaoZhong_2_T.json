@@ -1,1960 +1,1960 @@
 [
-    {
-        "name": "likely",
-        "trans": [
-            "adj. 有可能的",
-            "adv. 可能"
-        ],
-        "usphone": "'laɪkli",
-        "ukphone": "'laɪklɪ"
-    },
-    {
-        "name": "concept",
-        "trans": [
-            "n. 概念"
-        ],
-        "usphone": "'kɑnsɛpt",
-        "ukphone": "'kɒnsept"
-    },
-    {
-        "name": "chart",
-        "trans": [
-            "n. 表格，图表"
-        ],
-        "usphone": "tʃɑrt",
-        "ukphone": "tʃɑːt"
-    },
-    {
-        "name": "focus",
-        "trans": [
-            "v. 集中注意"
-        ],
-        "usphone": "'fokəs",
-        "ukphone": "'fəʊkəs"
-    },
-    {
-        "name": "skip",
-        "trans": [
-            "vt. 跳过"
-        ],
-        "usphone": "skɪp",
-        "ukphone": "skɪp"
-    },
-    {
-        "name": "fist",
-        "trans": [
-            "n. 拳头"
-        ],
-        "usphone": "fɪst",
-        "ukphone": "fɪst"
-    },
-    {
-        "name": "waist",
-        "trans": [
-            "n. 腰"
-        ],
-        "usphone": "west",
-        "ukphone": "weɪst"
-    },
-    {
-        "name": "nail",
-        "trans": [
-            "n. 指甲；趾甲"
-        ],
-        "usphone": "nel",
-        "ukphone": "neɪl"
-    },
-    {
-        "name": "gallery",
-        "trans": [
-            "n. 画廊"
-        ],
-        "usphone": "'gæləri",
-        "ukphone": "'gæl(ə)rɪ"
-    },
-    {
-        "name": "cyberspace",
-        "trans": [
-            "n. 网络空间"
-        ],
-        "usphone": "'saɪbɚspes",
-        "ukphone": "'saɪbəspeɪs"
-    },
-    {
-        "name": "come true",
-        "trans": [
-            "(愿望、梦想等)实现"
-        ],
-        "usphone": "kʌm truː",
-        "ukphone": "kʌm truː"
-    },
-    {
-        "name": "artificial",
-        "trans": [
-            "adj. 人造的"
-        ],
-        "usphone": ",ɑrtɪ'fɪʃl",
-        "ukphone": "ɑːtɪ'fɪʃ(ə)l"
-    },
-    {
-        "name": "climate",
-        "trans": [
-            "n. 气候"
-        ],
-        "usphone": "ˈklaɪmət",
-        "ukphone": "ˈklaɪmɪt"
-    },
-    {
-        "name": "global",
-        "trans": [
-            "adj. 全球的，全世界的"
-        ],
-        "usphone": "'ɡlobl",
-        "ukphone": "'gləʊb(ə)l"
-    },
-    {
-        "name": "flood",
-        "trans": [
-            "n. 洪水，水灾",
-            "v. 淹没"
-        ],
-        "usphone": "flʌd",
-        "ukphone": "flʌd"
-    },
-    {
-        "name": "virtual",
-        "trans": [
-            "adj. 虚拟的"
-        ],
-        "usphone": "ˈvɝ​tʃʊəl",
-        "ukphone": "ˈvɜ:tʃuəl"
-    },
-    {
-        "name": "reality",
-        "trans": [
-            "n. 真实，现实"
-        ],
-        "usphone": "rɪ'æləti",
-        "ukphone": "rɪ'ælɪtɪ"
-    },
-    {
-        "name": "virus",
-        "trans": [
-            "n. 病毒"
-        ],
-        "usphone": "'vaɪrəs",
-        "ukphone": "'vaɪrəs"
-    },
-    {
-        "name": "affect",
-        "trans": [
-            "vt. 影响"
-        ],
-        "usphone": "ə'fɛkt",
-        "ukphone": "ə'fekt"
-    },
-    {
-        "name": "rapidly",
-        "trans": [
-            "adv. 快，迅速地"
-        ],
-        "usphone": "'ræpɪdli",
-        "ukphone": "'ræpɪdlɪ"
-    },
-    {
-        "name": "growth",
-        "trans": [
-            "n. 增长；生长"
-        ],
-        "usphone": "ɡroθ",
-        "ukphone": "grəʊθ"
-    },
-    {
-        "name": "pessimistic",
-        "trans": [
-            "adj. 悲观的，厌世的"
-        ],
-        "usphone": ",pɛsɪ'mɪstɪk",
-        "ukphone": ",pesɪ'mɪstɪk"
-    },
-    {
-        "name": "crime",
-        "trans": [
-            "n. 犯罪；罪行"
-        ],
-        "usphone": "kraɪm",
-        "ukphone": "kraɪm"
-    },
-    {
-        "name": "hacker",
-        "trans": [
-            "n. 电脑黑客"
-        ],
-        "usphone": "'hækɚ",
-        "ukphone": "'hækə"
-    },
-    {
-        "name": "terrorist",
-        "trans": [
-            "n. 恐怖分子"
-        ],
-        "usphone": "'tɛrərɪst",
-        "ukphone": "'terərɪst"
-    },
-    {
-        "name": "attack",
-        "trans": [
-            "n. & v. 攻击，进攻；袭击"
-        ],
-        "usphone": "ə'tæk",
-        "ukphone": "ə'tæk"
-    },
-    {
-        "name": "chaos",
-        "trans": [
-            "n. 混乱，无秩序"
-        ],
-        "usphone": "'keɑs",
-        "ukphone": "'keɪɒs"
-    },
-    {
-        "name": "crash",
-        "trans": [
-            "v. (汽车、飞机等)撞毁；坠毁"
-        ],
-        "usphone": "kræʃ",
-        "ukphone": "kræʃ"
-    },
-    {
-        "name": "optimistic",
-        "trans": [
-            "adj. 乐观的"
-        ],
-        "usphone": ",ɑptɪ'mɪstɪk",
-        "ukphone": "ɒptɪ'mɪstɪk"
-    },
-    {
-        "name": "entertainment",
-        "trans": [
-            "n. 娱乐；款待"
-        ],
-        "usphone": "ˌɛntɚ'tenmənt",
-        "ukphone": "ˌentə'teɪnmənt"
-    },
-    {
-        "name": "disappear",
-        "trans": [
-            "v. 消失"
-        ],
-        "usphone": "'dɪsə'pɪr",
-        "ukphone": "dɪsə'pɪə"
-    },
-    {
-        "name": "as if",
-        "trans": [
-            "好像，仿佛"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "harm",
-        "trans": [
-            "n. & v. 伤害，损害"
-        ],
-        "usphone": "hɑrm",
-        "ukphone": "hɑːm"
-    },
-    {
-        "name": "obvious",
-        "trans": [
-            "adj. 明显的，显而易见的"
-        ],
-        "usphone": "'ɑbvɪəs",
-        "ukphone": "'ɒbvɪəs"
-    },
-    {
-        "name": "destruction",
-        "trans": [
-            "n. 破坏，毁灭"
-        ],
-        "usphone": "dɪ'strʌkʃən",
-        "ukphone": "dɪ'strʌkʃ(ə)n"
-    },
-    {
-        "name": "military",
-        "trans": [
-            "adj. 军事的，军用的"
-        ],
-        "usphone": "'mɪlətɛri",
-        "ukphone": "'mɪlɪt(ə)rɪ"
-    },
-    {
-        "name": "scientific",
-        "trans": [
-            "adj. 科学的"
-        ],
-        "usphone": ",saɪən'tɪfɪk",
-        "ukphone": "saɪən'tɪfɪk"
-    },
-    {
-        "name": "the Pentagon",
-        "trans": [
-            "(美国)五角大楼"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "nuclear",
-        "trans": [
-            "adj. 原子能的"
-        ],
-        "usphone": "'nuklɪɚ",
-        "ukphone": "'njuːklɪə"
-    },
-    {
-        "name": "network",
-        "trans": [
-            "n. 网络"
-        ],
-        "usphone": "'nɛtwɝk",
-        "ukphone": "'netwɜːk"
-    },
-    {
-        "name": "project",
-        "trans": [
-            "n. 课题；方案；工程"
-        ],
-        "usphone": "prəˈdʒɛkt; prɑdʒɛkt",
-        "ukphone": "prəˈdʒekt; ˈprɒdʒekt"
-    },
-    {
-        "name": "get in touch",
-        "trans": [
-            "取得联系"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "hang on",
-        "trans": [
-            "(电话用语)别挂断"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "be up to",
-        "trans": [
-            "做，从事于"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "fashion",
-        "trans": [
-            "n. 时髦，时尚"
-        ],
-        "usphone": "'fæʃən",
-        "ukphone": "'fæʃ(ə)n"
-    },
-    {
-        "name": "fancy",
-        "trans": [
-            "v. 想要做；幻想"
-        ],
-        "usphone": "'fænsi",
-        "ukphone": "'fænsɪ"
-    },
-    {
-        "name": "suggestion",
-        "trans": [
-            "n. 建议，提议"
-        ],
-        "usphone": "sə'dʒɛstʃən",
-        "ukphone": "sə'dʒestʃ(ə)n"
-    },
-    {
-        "name": "reject",
-        "trans": [
-            "v. 拒绝，不接受"
-        ],
-        "usphone": "(for v.)rɪˈdʒɛkt; (for n.)ˈriːdʒɛkt",
-        "ukphone": "(for v.)rɪˈdʒɛkt; (for n.)ˈriːdʒɛkt"
-    },
-    {
-        "name": "arrangement",
-        "trans": [
-            "n. 安排"
-        ],
-        "usphone": "ə'rendʒmənt",
-        "ukphone": "ə'reɪn(d)ʒm(ə)nt"
-    },
-    {
-        "name": "title",
-        "trans": [
-            "n. 标题，题目"
-        ],
-        "usphone": "'taɪtl",
-        "ukphone": "'taɪt(ə)l"
-    },
-    {
-        "name": "destination",
-        "trans": [
-            "n. 目的地"
-        ],
-        "usphone": ",dɛstɪ'neʃən",
-        "ukphone": ",destɪ'neɪʃ(ə)n"
-    },
-    {
-        "name": "flesh",
-        "trans": [
-            "n. 肉，肉体"
-        ],
-        "usphone": "flɛʃ",
-        "ukphone": "fleʃ"
-    },
-    {
-        "name": "exit",
-        "trans": [
-            "vi. 出，离开"
-        ],
-        "usphone": "'ɛɡzɪt",
-        "ukphone": "'eksɪt; 'egzɪt"
-    },
-    {
-        "name": "historical",
-        "trans": [
-            "adj. 历史的，有关历史的"
-        ],
-        "usphone": "hɪ'stɔrɪkl",
-        "ukphone": "hɪ'stɒrɪk(ə)l"
-    },
-    {
-        "name": "site",
-        "trans": [
-            "n. （事物或事件发生的）场所，位置"
-        ],
-        "usphone": "saɪt",
-        "ukphone": "saɪt"
-    },
-    {
-        "name": "pack",
-        "trans": [
-            "v. 收拾（行李），打包"
-        ],
-        "usphone": "pæk",
-        "ukphone": "pæk"
-    },
-    {
-        "name": "dip",
-        "trans": [
-            "v. 浸"
-        ],
-        "usphone": "dɪp",
-        "ukphone": "dɪp"
-    },
-    {
-        "name": "toe",
-        "trans": [
-            "n. 脚趾"
-        ],
-        "usphone": "to",
-        "ukphone": "təʊ"
-    },
-    {
-        "name": "millionaire",
-        "trans": [
-            "n. 百万富翁"
-        ],
-        "usphone": ",mɪljə'nɛr",
-        "ukphone": "mɪljə'neə"
-    },
-    {
-        "name": "smoker",
-        "trans": [
-            "n. 吸烟者"
-        ],
-        "usphone": "'smokɚ",
-        "ukphone": "'sməʊkə"
-    },
-    {
-        "name": "tourism",
-        "trans": [
-            "n. 观光，游览"
-        ],
-        "usphone": "'tʊrɪzəm",
-        "ukphone": "'tʊərɪz(ə)m"
-    },
-    {
-        "name": "guide",
-        "trans": [
-            "n. 指南；导游，向导"
-        ],
-        "usphone": "ɡaɪd",
-        "ukphone": "gaɪd"
-    },
-    {
-        "name": "locate",
-        "trans": [
-            "v. 坐落于；位于"
-        ],
-        "usphone": "ˈloˌket; loˈket",
-        "ukphone": "lə(ʊ)'keɪt"
-    },
-    {
-        "name": "seaside",
-        "trans": [
-            "n. 海滨，海边"
-        ],
-        "usphone": "'sisaɪd",
-        "ukphone": "'siːsaɪd"
-    },
-    {
-        "name": "Maori",
-        "trans": [
-            "n. （新西兰）毛利人"
-        ],
-        "usphone": "'mauri",
-        "ukphone": "'mauri"
-    },
-    {
-        "name": "settle",
-        "trans": [
-            "v. 定居"
-        ],
-        "usphone": "'sɛtl",
-        "ukphone": "'set(ə)l"
-    },
-    {
-        "name": "settlement",
-        "trans": [
-            "n. （新）定居地"
-        ],
-        "usphone": "'sɛtlmənt",
-        "ukphone": "'set(ə)lm(ə)nt"
-    },
-    {
-        "name": "central",
-        "trans": [
-            "adj. 中央的，中心的"
-        ],
-        "usphone": "'sɛntrəl",
-        "ukphone": "'sentr(ə)l"
-    },
-    {
-        "name": "suburb",
-        "trans": [
-            "n. 市郊，郊区"
-        ],
-        "usphone": "'sʌbɝb",
-        "ukphone": "'sʌbɜːb"
-    },
-    {
-        "name": "zone",
-        "trans": [
-            "n. 地域，地区"
-        ],
-        "usphone": "zon",
-        "ukphone": "zəʊn"
-    },
-    {
-        "name": "volcano",
-        "trans": [
-            "n. 火山"
-        ],
-        "usphone": "vɑl'keno",
-        "ukphone": "vɒl'keɪnəʊ"
-    },
-    {
-        "name": "as well as",
-        "trans": [
-            "也，又"
-        ],
-        "usphone": "æz wel əz",
-        "ukphone": "æz wel əz"
-    },
-    {
-        "name": "harbour",
-        "trans": [
-            "n. 海港"
-        ],
-        "usphone": "hɑrbɚ",
-        "ukphone": "ˈhɑ:bə(r)"
-    },
-    {
-        "name": "view",
-        "trans": [
-            "n. 景色，风景，视野"
-        ],
-        "usphone": "vju",
-        "ukphone": "vjuː"
-    },
-    {
-        "name": "sunshine",
-        "trans": [
-            "n. 阳光"
-        ],
-        "usphone": "'sʌnʃaɪn",
-        "ukphone": "'sʌnʃaɪn"
-    },
-    {
-        "name": "average",
-        "trans": [
-            "adj. 平均的",
-            "n. 平均数"
-        ],
-        "usphone": "'ævərɪdʒ",
-        "ukphone": "'æv(ə)rɪdʒ"
-    },
-    {
-        "name": "surfing",
-        "trans": [
-            "n. 冲浪"
-        ],
-        "usphone": "'sɝfɪŋ",
-        "ukphone": "'sɜːfɪŋ"
-    },
-    {
-        "name": "regular",
-        "trans": [
-            "adj. 定期的；规则的"
-        ],
-        "usphone": "'rɛgjəlɚ",
-        "ukphone": "'regjʊlə"
-    },
-    {
-        "name": "location",
-        "trans": [
-            "n. 位置，场所"
-        ],
-        "usphone": "lo'keʃən",
-        "ukphone": "lə(ʊ)'keɪʃ(ə)n"
-    },
-    {
-        "name": "steel",
-        "trans": [
-            "n. 钢，钢铁"
-        ],
-        "usphone": "stil",
-        "ukphone": "stiːl"
-    },
-    {
-        "name": "material",
-        "trans": [
-            "n. 材料，原料"
-        ],
-        "usphone": "mə'tɪrɪəl",
-        "ukphone": "mə'tɪərɪəl"
-    },
-    {
-        "name": "be known as",
-        "trans": [
-            "被认为是，以……知名"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "Chinatown",
-        "trans": [
-            "n. 唐人街"
-        ],
-        "usphone": "'tʃaɪnə,taʊn",
-        "ukphone": "'tʃaɪnə,taʊn"
-    },
-    {
-        "name": "officially",
-        "trans": [
-            "adv. 正式地"
-        ],
-        "usphone": "ə'fɪʃəli",
-        "ukphone": "ə'fɪʃəlɪ"
-    },
-    {
-        "name": "scenery",
-        "trans": [
-            "n. 风景，景色"
-        ],
-        "usphone": "'sinəri",
-        "ukphone": "'siːn(ə)rɪ"
-    },
-    {
-        "name": "cuisine",
-        "trans": [
-            "n. 烹饪"
-        ],
-        "usphone": "kwɪ'zin",
-        "ukphone": "kwɪ'ziːn"
-    },
-    {
-        "name": "attractive",
-        "trans": [
-            "adj. 吸引人的，有魅力的"
-        ],
-        "usphone": "ə'træktɪv",
-        "ukphone": "ə'træktɪv"
-    },
-    {
-        "name": "spider",
-        "trans": [
-            "n. 蜘蛛"
-        ],
-        "usphone": "'spaɪdɚ",
-        "ukphone": "'spaɪdə"
-    },
-    {
-        "name": "web",
-        "trans": [
-            "n. 蜘蛛网；网状物"
-        ],
-        "usphone": "wɛb",
-        "ukphone": "web"
-    },
-    {
-        "name": "folk",
-        "trans": [
-            "adj. 民间的"
-        ],
-        "usphone": "fok",
-        "ukphone": "fəʊk"
-    },
-    {
-        "name": "jazz",
-        "trans": [
-            "n. 爵士乐"
-        ],
-        "usphone": "dʒæz",
-        "ukphone": "dʒæz"
-    },
-    {
-        "name": "rock 'n' roll",
-        "trans": [
-            "摇滚乐"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "disco",
-        "trans": [
-            "n. 迪斯科舞"
-        ],
-        "usphone": "'dɪsko",
-        "ukphone": "'dɪskəʊ"
-    },
-    {
-        "name": "ballet",
-        "trans": [
-            "n. 芭蕾舞"
-        ],
-        "usphone": "bæ'le",
-        "ukphone": "'bæleɪ; -lɪ"
-    },
-    {
-        "name": "effect",
-        "trans": [
-            "n. 效果，作用"
-        ],
-        "usphone": "ɪ'fɛkt",
-        "ukphone": "ɪ'fekt"
-    },
-    {
-        "name": "disappoint",
-        "trans": [
-            "vt. 使失望"
-        ],
-        "usphone": "'dɪsə'pɔɪnt",
-        "ukphone": "dɪsə'pɒɪnt"
-    },
-    {
-        "name": "extraordinary",
-        "trans": [
-            "adj. 非凡的，特别的"
-        ],
-        "usphone": "ɪkˈstrɔrdənerɪ; ɪkˈstrɔrdnˌɛrɪ",
-        "ukphone": "ɪkˈstrɔ:dnrɪ"
-    },
-    {
-        "name": "unclear",
-        "trans": [
-            "adj. 不清楚的"
-        ],
-        "usphone": ",ʌn'klɪr",
-        "ukphone": "ʌn'klɪə"
-    },
-    {
-        "name": "be used to",
-        "trans": [
-            "习惯于"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "album",
-        "trans": [
-            "n. 唱片；相册；集邮册"
-        ],
-        "usphone": "'ælbəm",
-        "ukphone": "'ælbəm"
-    },
-    {
-        "name": "performance",
-        "trans": [
-            "n. 表演；演奏；表现"
-        ],
-        "usphone": "pɚ'fɔrməns",
-        "ukphone": "pə'fɔːm(ə)ns"
-    },
-    {
-        "name": "perform",
-        "trans": [
-            "v. 表演；做"
-        ],
-        "usphone": "pɚ'fɔrm",
-        "ukphone": "pə'fɔːm"
-    },
-    {
-        "name": "award",
-        "trans": [
-            "n. 奖，奖品"
-        ],
-        "usphone": "ə'wɔrd",
-        "ukphone": "ə'wɔːd"
-    },
-    {
-        "name": "base",
-        "trans": [
-            "n. 基地，基础"
-        ],
-        "usphone": "bes",
-        "ukphone": "beɪs"
-    },
-    {
-        "name": "extremely",
-        "trans": [
-            "adv. 极端地，非常地"
-        ],
-        "usphone": "ɪk'strimli",
-        "ukphone": "ɪk'striːmlɪ; ek-"
-    },
-    {
-        "name": "creative",
-        "trans": [
-            "adj. 有创造力的，创造性的"
-        ],
-        "usphone": "krɪ'etɪv",
-        "ukphone": "kriː'eɪtɪv"
-    },
-    {
-        "name": "powerful",
-        "trans": [
-            "adj. 强大的，有力的"
-        ],
-        "usphone": "'paʊɚfl",
-        "ukphone": "'paʊəfʊl; -f(ə)l"
-    },
-    {
-        "name": "anger",
-        "trans": [
-            "n. 气愤，愤怒"
-        ],
-        "usphone": "'æŋɡɚ",
-        "ukphone": "'æŋgə"
-    },
-    {
-        "name": "system",
-        "trans": [
-            "n. 系统"
-        ],
-        "usphone": "'sɪstəm",
-        "ukphone": "'sɪstəm"
-    },
-    {
-        "name": "audience",
-        "trans": [
-            "n. 听众；观众"
-        ],
-        "usphone": "'ɔdɪəns",
-        "ukphone": "'ɔːdɪəns"
-    },
-    {
-        "name": "throughout",
-        "trans": [
-            "prep. 贯穿，遍及"
-        ],
-        "usphone": "θrʊ'aʊt",
-        "ukphone": "θruː'aʊt"
-    },
-    {
-        "name": "impress",
-        "trans": [
-            "v. 使（人）印象深刻"
-        ],
-        "usphone": "ɪm'prɛs",
-        "ukphone": "ɪm'pres"
-    },
-    {
-        "name": "performer",
-        "trans": [
-            "n. 表演者"
-        ],
-        "usphone": "pɚ'fɔrmɚ",
-        "ukphone": "pə'fɔːmə(r)"
-    },
-    {
-        "name": "instrument",
-        "trans": [
-            "n. 乐器；工具"
-        ],
-        "usphone": "'ɪnstrəmənt",
-        "ukphone": "'ɪnstrʊm(ə)nt"
-    },
-    {
-        "name": "male",
-        "trans": [
-            "adj. 男性的"
-        ],
-        "usphone": "mel",
-        "ukphone": "meɪl"
-    },
-    {
-        "name": "female",
-        "trans": [
-            "adj. 女性的"
-        ],
-        "usphone": "'fimel",
-        "ukphone": "'fiːmeɪl"
-    },
-    {
-        "name": "clown",
-        "trans": [
-            "n. 小丑"
-        ],
-        "usphone": "klaʊn",
-        "ukphone": "klaʊn"
-    },
-    {
-        "name": "carriage",
-        "trans": [
-            "n. 马车"
-        ],
-        "usphone": "'kærɪdʒ",
-        "ukphone": "'kærɪdʒ"
-    },
-    {
-        "name": "treasure",
-        "trans": [
-            "n. 财宝，财富"
-        ],
-        "usphone": "'trɛʒɚ",
-        "ukphone": "'treʒə"
-    },
-    {
-        "name": "combine",
-        "trans": [
-            "v. （使）结合，（使）联合"
-        ],
-        "usphone": "kəm'baɪn",
-        "ukphone": "kəm'baɪn"
-    },
-    {
-        "name": "mask",
-        "trans": [
-            "n. 面具，面罩；v. 伪装，掩饰"
-        ],
-        "usphone": "mæsk",
-        "ukphone": "mɑːsk"
-    },
-    {
-        "name": "acrobatics",
-        "trans": [
-            "n. 杂技"
-        ],
-        "usphone": ",ækrə'bætɪks",
-        "ukphone": "ækrə'bætɪks"
-    },
-    {
-        "name": "costume",
-        "trans": [
-            "n. 戏装；服装"
-        ],
-        "usphone": "ˈkɑsˌtum",
-        "ukphone": "kɒstjuːm"
-    },
-    {
-        "name": "represent",
-        "trans": [
-            "v. 代表"
-        ],
-        "usphone": ",rɛprɪ'zɛnt",
-        "ukphone": "reprɪ'zent"
-    },
-    {
-        "name": "general",
-        "trans": [
-            "n. 将军"
-        ],
-        "usphone": "'dʒɛnrəl",
-        "ukphone": "'dʒen(ə)r(ə)l"
-    },
-    {
-        "name": "in other words",
-        "trans": [
-            "换句话说"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "pianist",
-        "trans": [
-            "n. 钢琴家，钢琴演奏者"
-        ],
-        "usphone": "'pɪənɪst",
-        "ukphone": "'pɪənɪst"
-    },
-    {
-        "name": "musician",
-        "trans": [
-            "n. 音乐家"
-        ],
-        "usphone": "mjʊ'zɪʃən",
-        "ukphone": "mjuː'zɪʃ(ə)n"
-    },
-    {
-        "name": "at times",
-        "trans": [
-            "有时，不时"
-        ],
-        "usphone": "æt taɪmz",
-        "ukphone": "æt taɪmz"
-    },
-    {
-        "name": "quit",
-        "trans": [
-            "v. (quitted,quitted;quit,quit)停止；辞职"
-        ],
-        "usphone": "kwɪt",
-        "ukphone": "kwɪt"
-    },
-    {
-        "name": "talent",
-        "trans": [
-            "n. 才干，才能；天才，天赋"
-        ],
-        "usphone": "'tælənt",
-        "ukphone": "'tælənt"
-    },
-    {
-        "name": "worldwide",
-        "trans": [
-            "adv. 在全世界"
-        ],
-        "usphone": "'wɝldwaɪd",
-        "ukphone": "'wɜːl(d)waɪd; wɜːl(d)'waɪd"
-    },
-    {
-        "name": "in some ways",
-        "trans": [
-            "在某些方面"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "identity",
-        "trans": [
-            "n. 身份；特性"
-        ],
-        "usphone": "aɪ'dɛntəti",
-        "ukphone": "aɪ'dentɪtɪ"
-    },
-    {
-        "name": "root",
-        "trans": [
-            "n. 根"
-        ],
-        "usphone": "rut",
-        "ukphone": "ruːt"
-    },
-    {
-        "name": "rediscover",
-        "trans": [
-            "vt. 重新发现"
-        ],
-        "usphone": ",ridɪ'skʌvɚ",
-        "ukphone": "riːdɪ'skʌvə"
-    },
-    {
-        "name": "beauty",
-        "trans": [
-            "n. 美；美貌；美人"
-        ],
-        "usphone": "'bjuti",
-        "ukphone": "'bjuːtɪ"
-    },
-    {
-        "name": "appearance",
-        "trans": [
-            "n. 外貌，外观"
-        ],
-        "usphone": "ə'pɪrəns",
-        "ukphone": "ə'pɪər(ə)ns"
-    },
-    {
-        "name": "shave",
-        "trans": [
-            "v. 剃，刮"
-        ],
-        "usphone": "ʃev",
-        "ukphone": "ʃeɪv"
-    },
-    {
-        "name": "hairstyle",
-        "trans": [
-            "n. 发型"
-        ],
-        "usphone": "'hɛr'staɪl",
-        "ukphone": "'heəstaɪl"
-    },
-    {
-        "name": "transform",
-        "trans": [
-            "v. 转换，转化"
-        ],
-        "usphone": "træns'fɔrm",
-        "ukphone": "træns'fɔːm; trɑːns-; -nz-"
-    },
-    {
-        "name": "waltz",
-        "trans": [
-            "n. 华尔兹舞"
-        ],
-        "usphone": "wɔlts",
-        "ukphone": "wɔːl(t)s; wɒl-"
-    },
-    {
-        "name": "breakdance",
-        "trans": [
-            "n. 霹雳舞"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "encyclopedia",
-        "trans": [
-            "n. 百科全书"
-        ],
-        "usphone": "ɪnˌsaɪkləˈpidiɚ",
-        "ukphone": "ɪnˌsaɪkləˈpiːdiə"
-    },
-    {
-        "name": "sword",
-        "trans": [
-            "n. 剑"
-        ],
-        "usphone": "sɔrd",
-        "ukphone": "sɔːd"
-    },
-    {
-        "name": "peacock",
-        "trans": [
-            "n. 孔雀"
-        ],
-        "usphone": "'pikɑk",
-        "ukphone": "'piːkɒk"
-    },
-    {
-        "name": "Swan Lake",
-        "trans": [
-            "（芭蕾舞剧）天鹅湖"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "ordinary",
-        "trans": [
-            "adj. 普通的;平常的"
-        ],
-        "usphone": "'ɔrdnɛri",
-        "ukphone": "'ɔːdɪn(ə)rɪ; -d(ə)n-"
-    },
-    {
-        "name": "generation",
-        "trans": [
-            "n. 代，一代"
-        ],
-        "usphone": "'dʒɛnə'reʃən",
-        "ukphone": "dʒenə'reɪʃ(ə)n"
-    },
-    {
-        "name": "type",
-        "trans": [
-            "n. 类型，种类"
-        ],
-        "usphone": "taɪp",
-        "ukphone": "taɪp"
-    },
-    {
-        "name": "skip.",
-        "trans": [
-            "vi. 跳，蹦"
-        ],
-        "usphone": "skɪp",
-        "ukphone": "skɪp"
-    },
-    {
-        "name": "back and forth",
-        "trans": [
-            "往返，来回"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "unique",
-        "trans": [
-            "adj. 独特的，唯一的"
-        ],
-        "usphone": "jʊ'nik",
-        "ukphone": "juː'niːk"
-    },
-    {
-        "name": "noble",
-        "trans": [
-            "adj. 贵族的;高尚的，高贵的",
-            "n. 贵族"
-        ],
-        "usphone": "'nobl",
-        "ukphone": "'nəʊb(ə)l"
-    },
-    {
-        "name": "ballroom",
-        "trans": [
-            "n. 舞厅，跳舞场"
-        ],
-        "usphone": "'bɔl'rʊm",
-        "ukphone": "'bɔːlruːm; -rʊm"
-    },
-    {
-        "name": "immigrant",
-        "trans": [
-            "adj. 移民的，移居的"
-        ],
-        "usphone": "'ɪmɪɡrənt",
-        "ukphone": "'ɪmɪgr(ə)nt"
-    },
-    {
-        "name": "tap dancing",
-        "trans": [
-            "踢踏舞"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "tango",
-        "trans": [
-            "n. 探戈舞"
-        ],
-        "usphone": "'tæŋɡo",
-        "ukphone": "'tæŋgəʊ"
-    },
-    {
-        "name": "reaction",
-        "trans": [
-            "n. 反应"
-        ],
-        "usphone": "rɪ'ækʃən",
-        "ukphone": "rɪ'ækʃ(ə)n"
-    },
-    {
-        "name": "responsible",
-        "trans": [
-            "adj. 有责任的，应负责任的"
-        ],
-        "usphone": "rɪˈspɑnsəbəl",
-        "ukphone": "rɪ'spɒnsɪb(ə)l"
-    },
-    {
-        "name": "permission",
-        "trans": [
-            "n. 允许，许可"
-        ],
-        "usphone": "pɚ'mɪʃən",
-        "ukphone": "pə'mɪʃ(ə)n"
-    },
-    {
-        "name": "realistic",
-        "trans": [
-            "adj. 现实（主义）的"
-        ],
-        "usphone": ",riə'lɪstɪk",
-        "ukphone": "rɪə'lɪstɪk"
-    },
-    {
-        "name": "abstract",
-        "trans": [
-            "adj. 抽象的，深奥的"
-        ],
-        "usphone": "'æbstrækt",
-        "ukphone": "'æbstrækt"
-    },
-    {
-        "name": "straight",
-        "trans": [
-            "adj. 直的",
-            "adv. 直，直接"
-        ],
-        "usphone": "stret",
-        "ukphone": "streɪt"
-    },
-    {
-        "name": "wavy",
-        "trans": [
-            "adj. 波状的"
-        ],
-        "usphone": "'wevi",
-        "ukphone": "'weɪvɪ"
-    },
-    {
-        "name": "imagination",
-        "trans": [
-            "n. 想象；想象力"
-        ],
-        "usphone": "ɪ,mædʒɪ'neʃən",
-        "ukphone": "ɪ,mædʒɪ'neɪʃ(ə)n"
-    },
-    {
-        "name": "painter",
-        "trans": [
-            "n. 画家；油漆匠"
-        ],
-        "usphone": "'pentɚ",
-        "ukphone": "'peɪntə"
-    },
-    {
-        "name": "pain",
-        "trans": [
-            "n. 痛苦；疼，痛"
-        ],
-        "usphone": "pen",
-        "ukphone": "peɪn"
-    },
-    {
-        "name": "exhibition",
-        "trans": [
-            "n. 展览会"
-        ],
-        "usphone": "ˌɛksəˈbɪʃən",
-        "ukphone": "ˌeksɪˈbɪʃn"
-    },
-    {
-        "name": "poetry",
-        "trans": [
-            "n. 诗（总称）"
-        ],
-        "usphone": "'poətri",
-        "ukphone": "'pəʊɪtrɪ"
-    },
-    {
-        "name": "missile",
-        "trans": [
-            "n. 导弹"
-        ],
-        "usphone": "'mɪsl",
-        "ukphone": "'mɪsaɪl"
-    },
-    {
-        "name": "mane",
-        "trans": [
-            "n. 鬃毛"
-        ],
-        "usphone": "men",
-        "ukphone": "meɪn"
-    },
-    {
-        "name": "shade",
-        "trans": [
-            "n. (色彩的)浓淡；阴影"
-        ],
-        "usphone": "ʃed",
-        "ukphone": "ʃeɪd"
-    },
-    {
-        "name": "sweat",
-        "trans": [
-            "n. 汗"
-        ],
-        "usphone": "swɛt",
-        "ukphone": "swet"
-    },
-    {
-        "name": "youth",
-        "trans": [
-            "n. 青春；年轻人"
-        ],
-        "usphone": "jʊθ",
-        "ukphone": "juːθ"
-    },
-    {
-        "name": "insect",
-        "trans": [
-            "n. 昆虫"
-        ],
-        "usphone": "'ɪnsɛkt",
-        "ukphone": "'ɪnsekt"
-    },
-    {
-        "name": "fix one's eyes on",
-        "trans": [
-            "注视，凝视"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "creature",
-        "trans": [
-            "n. 动物；（有特性或特质的）人"
-        ],
-        "usphone": "'kritʃɚ",
-        "ukphone": "'kriːtʃə"
-    },
-    {
-        "name": "artist",
-        "trans": [
-            "n. 画家；艺术家"
-        ],
-        "usphone": "'ɑrtɪst",
-        "ukphone": "'ɑːtɪst"
-    },
-    {
-        "name": "valuable",
-        "trans": [
-            "adj. 贵重的，有价值的"
-        ],
-        "usphone": "ˈvæljuəbəl; ˈvæljə-",
-        "ukphone": "'væljʊəb(ə)l"
-    },
-    {
-        "name": "typical",
-        "trans": [
-            "adj. 典型的"
-        ],
-        "usphone": "'tɪpɪkl",
-        "ukphone": "'tɪpɪk(ə)l"
-    },
-    {
-        "name": "elegantly",
-        "trans": [
-            "adv. 优雅地"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "emphasize",
-        "trans": [
-            "vt. 强调"
-        ],
-        "usphone": "'ɛmfəsaɪz",
-        "ukphone": "'emfəsaɪz"
-    },
-    {
-        "name": "detail",
-        "trans": [
-            "n. 细节，详情"
-        ],
-        "usphone": "dɪˈtel",
-        "ukphone": "'diːteɪl"
-    },
-    {
-        "name": "cloth",
-        "trans": [
-            "n. 布，布料"
-        ],
-        "usphone": "klɔθ",
-        "ukphone": "klɒθ"
-    },
-    {
-        "name": "fold",
-        "trans": [
-            "n. 皱褶"
-        ],
-        "usphone": "fold",
-        "ukphone": "fəʊld"
-    },
-    {
-        "name": "shallow",
-        "trans": [
-            "adj. 浅的"
-        ],
-        "usphone": "'ʃælo",
-        "ukphone": "'ʃæləʊ"
-    },
-    {
-        "name": "shore",
-        "trans": [
-            "n. 岸边"
-        ],
-        "usphone": "ʃɔr",
-        "ukphone": "ʃɔː"
-    },
-    {
-        "name": "eyesight",
-        "trans": [
-            "n. 视力"
-        ],
-        "usphone": "'aɪsaɪt",
-        "ukphone": "'aɪsaɪt"
-    },
-    {
-        "name": "marble",
-        "trans": [
-            "n. 大理石"
-        ],
-        "usphone": "'mɑrbl",
-        "ukphone": "'mɑːb(ə)l"
-    },
-    {
-        "name": "concrete",
-        "trans": [
-            "n. 混凝土"
-        ],
-        "usphone": "'kɑŋkrit",
-        "ukphone": "'kɒŋkriːt"
-    },
-    {
-        "name": "feature",
-        "trans": [
-            "n. 特征，特色"
-        ],
-        "usphone": "'fitʃɚ",
-        "ukphone": "'fiːtʃə"
-    },
-    {
-        "name": "balcony",
-        "trans": [
-            "n. 阳台"
-        ],
-        "usphone": "'bælkənɪ",
-        "ukphone": "'bælkənɪ"
-    },
-    {
-        "name": "roof",
-        "trans": [
-            "n. 房顶"
-        ],
-        "usphone": "ruf",
-        "ukphone": "ruːf"
-    },
-    {
-        "name": "statue",
-        "trans": [
-            "n. 雕像"
-        ],
-        "usphone": "'stætʃu",
-        "ukphone": "ˈstætʃu:"
-    },
-    {
-        "name": "castle",
-        "trans": [
-            "n. 城堡"
-        ],
-        "usphone": "'kæsl",
-        "ukphone": "'kɑːs(ə)l"
-    },
-    {
-        "name": "skyscraper",
-        "trans": [
-            "n. 摩天大楼"
-        ],
-        "usphone": "'skaɪ'skrepɚ",
-        "ukphone": "'skaɪskreɪpə"
-    },
-    {
-        "name": "angel",
-        "trans": [
-            "n. 天使"
-        ],
-        "usphone": "'endʒl",
-        "ukphone": "'eɪndʒ(ə)l"
-    },
-    {
-        "name": "architect",
-        "trans": [
-            "n. 建筑师"
-        ],
-        "usphone": "'ɑrkɪtɛkt",
-        "ukphone": "'ɑːkɪtekt"
-    },
-    {
-        "name": "ruin",
-        "trans": [
-            "n. & v. 毁坏，毁灭"
-        ],
-        "usphone": "'ruɪn",
-        "ukphone": "'ruːɪn"
-    },
-    {
-        "name": "loch",
-        "trans": [
-            "n. 湖；海湾"
-        ],
-        "usphone": "lɑk",
-        "ukphone": "lɒk"
-    },
-    {
-        "name": "fairytale",
-        "trans": [
-            "n. 童话"
-        ],
-        "usphone": "'fɛrɪ,tel",
-        "ukphone": "ˈfeəriteil"
-    },
-    {
-        "name": "granite",
-        "trans": [
-            "n. 花岗岩"
-        ],
-        "usphone": "'grænɪt",
-        "ukphone": "'grænɪt"
-    },
-    {
-        "name": "sort of",
-        "trans": [
-            "有几分地"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "cafe",
-        "trans": [
-            "n. 咖啡馆"
-        ],
-        "usphone": "kæ'fe",
-        "ukphone": "'kæfeɪ; 'kæfɪ"
-    },
-    {
-        "name": "phoenix",
-        "trans": [
-            "n. 凤凰"
-        ],
-        "usphone": "'finɪks",
-        "ukphone": "'fiːnɪks"
-    },
-    {
-        "name": "rooster",
-        "trans": [
-            "n. 雄鸡，公鸡"
-        ],
-        "usphone": "'rustɚ",
-        "ukphone": "'ruːstə"
-    },
-    {
-        "name": "bat",
-        "trans": [
-            "n. 蝙蝠"
-        ],
-        "usphone": "bæt",
-        "ukphone": "bæt"
-    },
-    {
-        "name": "tomb",
-        "trans": [
-            "n. 坟墓"
-        ],
-        "usphone": "tum",
-        "ukphone": "tuːm"
-    },
-    {
-        "name": "date back to",
-        "trans": [
-            "追溯到"
-        ],
-        "usphone": "deɪt bæk tə",
-        "ukphone": "deɪt bæk tə"
-    },
-    {
-        "name": "dynasty",
-        "trans": [
-            "n. 朝代，王朝"
-        ],
-        "usphone": "'daɪnəsti",
-        "ukphone": "'dɪnəstɪ"
-    },
-    {
-        "name": "religious",
-        "trans": [
-            "adj. 宗教的；虔诚的"
-        ],
-        "usphone": "rɪ'lɪdʒəs",
-        "ukphone": "rɪ'lɪdʒəs"
-    },
-    {
-        "name": "purpose",
-        "trans": [
-            "n. 目的，意图"
-        ],
-        "usphone": "'pɝpəs",
-        "ukphone": "'pɜːpəs"
-    },
-    {
-        "name": "pattern",
-        "trans": [
-            "n. 式样，模式"
-        ],
-        "usphone": "ˈpætərn",
-        "ukphone": "'pæt(ə)n"
-    },
-    {
-        "name": "character",
-        "trans": [
-            "n. (书写或印刷的)字，字体"
-        ],
-        "usphone": "'kærɪktɚ",
-        "ukphone": "'kærəktə"
-    },
-    {
-        "name": "happiness",
-        "trans": [
-            "n. 幸福，快乐"
-        ],
-        "usphone": "'hæpɪnəs",
-        "ukphone": "'hæpɪnəs"
-    },
-    {
-        "name": "temple",
-        "trans": [
-            "n. 庙宇，寺庙"
-        ],
-        "usphone": "'tɛmpl",
-        "ukphone": "ˈtempl"
-    },
-    {
-        "name": "offering",
-        "trans": [
-            "n. 供品，祭品"
-        ],
-        "usphone": "'ɔfərɪŋ",
-        "ukphone": "'ɒf(ə)rɪŋ"
-    },
-    {
-        "name": "relate",
-        "trans": [
-            "v. 把……与……联系起来"
-        ],
-        "usphone": "rɪ'let",
-        "ukphone": "rɪ'leɪt"
-    },
-    {
-        "name": "jewellery",
-        "trans": [
-            "n. （总称）珠宝"
-        ],
-        "usphone": "'dʒu:əlri",
-        "ukphone": "'dʒuːəlrɪ"
-    },
-    {
-        "name": "try out",
-        "trans": [
-            "试用，试验"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "cottage",
-        "trans": [
-            "n. 村舍，小屋"
-        ],
-        "usphone": "'kɑtɪdʒ",
-        "ukphone": "'kɒtɪdʒ"
-    },
-    {
-        "name": "rent",
-        "trans": [
-            "n. 租金"
-        ],
-        "usphone": "rɛnt",
-        "ukphone": "rent"
-    },
-    {
-        "name": "landlord",
-        "trans": [
-            "n. 房东"
-        ],
-        "usphone": "'lændlɔrd",
-        "ukphone": "'læn(d)lɔːd"
-    },
-    {
-        "name": "worm",
-        "trans": [
-            "n. 虫，小虫"
-        ],
-        "usphone": "wɝm",
-        "ukphone": "wɜːm"
-    },
-    {
-        "name": "pipe",
-        "trans": [
-            "n. 管子"
-        ],
-        "usphone": "paɪp",
-        "ukphone": "paɪp"
-    },
-    {
-        "name": "mercy",
-        "trans": [
-            "n. 慈悲，怜悯，同情心"
-        ],
-        "usphone": "'mɝsi",
-        "ukphone": "'mɜːsɪ"
-    },
-    {
-        "name": "washroom",
-        "trans": [
-            "n. 盥洗室"
-        ],
-        "usphone": "'wɑʃrum",
-        "ukphone": "'wɒʃruːm; -rʊm"
-    },
-    {
-        "name": "damp",
-        "trans": [
-            "adj. 潮湿的"
-        ],
-        "usphone": "dæmp",
-        "ukphone": "dæmp"
-    },
-    {
-        "name": "bathtub",
-        "trans": [
-            "n. 浴缸，澡盆"
-        ],
-        "usphone": "bæθtʌb",
-        "ukphone": "'bɑːθtʌb"
-    },
-    {
-        "name": "basement",
-        "trans": [
-            "n. 地下室"
-        ],
-        "usphone": "'besmənt",
-        "ukphone": "'beɪsm(ə)nt"
-    },
-    {
-        "name": "bathe",
-        "trans": [
-            "v. 洗澡；沐浴"
-        ],
-        "usphone": "beð",
-        "ukphone": "beɪð"
-    },
-    {
-        "name": "fence",
-        "trans": [
-            "n. 栅栏，围墙"
-        ],
-        "usphone": "fɛns",
-        "ukphone": "fens"
-    },
-    {
-        "name": "narrow",
-        "trans": [
-            "adj. 狭窄的"
-        ],
-        "usphone": "'næro",
-        "ukphone": "'nærəʊ"
-    },
-    {
-        "name": "hold one's breath",
-        "trans": [
-            "屏住呼吸"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "garage",
-        "trans": [
-            "n. 车库"
-        ],
-        "usphone": "gəˈrɑ:ʒ; ɡəˈrɑʒ",
-        "ukphone": "ˈgærɑ:ʒ, ˈgærɪdʒ;"
-    },
-    {
-        "name": "garbage",
-        "trans": [
-            "n. 垃圾，废物"
-        ],
-        "usphone": "'ɡɑrbɪdʒ",
-        "ukphone": "'gɑːbɪdʒ"
-    },
-    {
-        "name": "apartment",
-        "trans": [
-            "n. 公寓住宅"
-        ],
-        "usphone": "ə'pɑrtmənt",
-        "ukphone": "ə'pɑːtm(ə)nt"
-    },
-    {
-        "name": "subway",
-        "trans": [
-            "n. 地铁"
-        ],
-        "usphone": "'sʌbwe",
-        "ukphone": "'sʌbweɪ"
-    },
-    {
-        "name": "downtown",
-        "trans": [
-            "adv. 在市区，往市区",
-            "adj. 市区的"
-        ],
-        "usphone": "'daʊn'taʊn",
-        "ukphone": "'daʊntaʊn"
-    },
-    {
-        "name": "lorry",
-        "trans": [
-            "n. 卡车，载重汽车"
-        ],
-        "usphone": "'lɔri",
-        "ukphone": "'lɒrɪ"
-    },
-    {
-        "name": "curtain",
-        "trans": [
-            "n. 窗帘"
-        ],
-        "usphone": "ˈkɜrtən",
-        "ukphone": "'kɜːt(ə)n"
-    },
-    {
-        "name": "air conditioner",
-        "trans": [
-            "空调"
-        ],
-        "usphone": "ˈeə kəndɪʃənə(r)",
-        "ukphone": "ˈeə kəndɪʃənə(r)"
-    },
-    {
-        "name": "conclusion",
-        "trans": [
-            "n. 结论；结束"
-        ],
-        "usphone": "kən'kluʒn",
-        "ukphone": "kən'kluːʒ(ə)n"
-    }
+  {
+    "name": "likely",
+    "trans": [
+      "adj. 有可能的",
+      "adv. 可能"
+    ],
+    "usphone": "'laɪkli",
+    "ukphone": "'laɪklɪ"
+  },
+  {
+    "name": "concept",
+    "trans": [
+      "n. 概念"
+    ],
+    "usphone": "'kɑnsɛpt",
+    "ukphone": "'kɒnsept"
+  },
+  {
+    "name": "chart",
+    "trans": [
+      "n. 表格，图表"
+    ],
+    "usphone": "tʃɑrt",
+    "ukphone": "tʃɑːt"
+  },
+  {
+    "name": "focus",
+    "trans": [
+      "v. 集中注意"
+    ],
+    "usphone": "'fokəs",
+    "ukphone": "'fəʊkəs"
+  },
+  {
+    "name": "skip",
+    "trans": [
+      "vt. 跳过"
+    ],
+    "usphone": "skɪp",
+    "ukphone": "skɪp"
+  },
+  {
+    "name": "fist",
+    "trans": [
+      "n. 拳头"
+    ],
+    "usphone": "fɪst",
+    "ukphone": "fɪst"
+  },
+  {
+    "name": "waist",
+    "trans": [
+      "n. 腰"
+    ],
+    "usphone": "west",
+    "ukphone": "weɪst"
+  },
+  {
+    "name": "nail",
+    "trans": [
+      "n. 指甲；趾甲"
+    ],
+    "usphone": "nel",
+    "ukphone": "neɪl"
+  },
+  {
+    "name": "gallery",
+    "trans": [
+      "n. 画廊"
+    ],
+    "usphone": "'gæləri",
+    "ukphone": "'gæl(ə)rɪ"
+  },
+  {
+    "name": "cyberspace",
+    "trans": [
+      "n. 网络空间"
+    ],
+    "usphone": "'saɪbɚspes",
+    "ukphone": "'saɪbəspeɪs"
+  },
+  {
+    "name": "come true",
+    "trans": [
+      "(愿望、梦想等)实现"
+    ],
+    "usphone": "kʌm truː",
+    "ukphone": "kʌm truː"
+  },
+  {
+    "name": "artificial",
+    "trans": [
+      "adj. 人造的"
+    ],
+    "usphone": ",ɑrtɪ'fɪʃl",
+    "ukphone": "ɑːtɪ'fɪʃ(ə)l"
+  },
+  {
+    "name": "climate",
+    "trans": [
+      "n. 气候"
+    ],
+    "usphone": "ˈklaɪmət",
+    "ukphone": "ˈklaɪmɪt"
+  },
+  {
+    "name": "global",
+    "trans": [
+      "adj. 全球的，全世界的"
+    ],
+    "usphone": "'ɡlobl",
+    "ukphone": "'gləʊb(ə)l"
+  },
+  {
+    "name": "flood",
+    "trans": [
+      "n. 洪水，水灾",
+      "v. 淹没"
+    ],
+    "usphone": "flʌd",
+    "ukphone": "flʌd"
+  },
+  {
+    "name": "virtual",
+    "trans": [
+      "adj. 虚拟的"
+    ],
+    "usphone": "ˈvɝ​tʃʊəl",
+    "ukphone": "ˈvɜ:tʃuəl"
+  },
+  {
+    "name": "reality",
+    "trans": [
+      "n. 真实，现实"
+    ],
+    "usphone": "rɪ'æləti",
+    "ukphone": "rɪ'ælɪtɪ"
+  },
+  {
+    "name": "virus",
+    "trans": [
+      "n. 病毒"
+    ],
+    "usphone": "'vaɪrəs",
+    "ukphone": "'vaɪrəs"
+  },
+  {
+    "name": "affect",
+    "trans": [
+      "vt. 影响"
+    ],
+    "usphone": "ə'fɛkt",
+    "ukphone": "ə'fekt"
+  },
+  {
+    "name": "rapidly",
+    "trans": [
+      "adv. 快，迅速地"
+    ],
+    "usphone": "'ræpɪdli",
+    "ukphone": "'ræpɪdlɪ"
+  },
+  {
+    "name": "growth",
+    "trans": [
+      "n. 增长；生长"
+    ],
+    "usphone": "ɡroθ",
+    "ukphone": "grəʊθ"
+  },
+  {
+    "name": "pessimistic",
+    "trans": [
+      "adj. 悲观的，厌世的"
+    ],
+    "usphone": ",pɛsɪ'mɪstɪk",
+    "ukphone": ",pesɪ'mɪstɪk"
+  },
+  {
+    "name": "crime",
+    "trans": [
+      "n. 犯罪；罪行"
+    ],
+    "usphone": "kraɪm",
+    "ukphone": "kraɪm"
+  },
+  {
+    "name": "hacker",
+    "trans": [
+      "n. 电脑黑客"
+    ],
+    "usphone": "'hækɚ",
+    "ukphone": "'hækə"
+  },
+  {
+    "name": "terrorist",
+    "trans": [
+      "n. 恐怖分子"
+    ],
+    "usphone": "'tɛrərɪst",
+    "ukphone": "'terərɪst"
+  },
+  {
+    "name": "attack",
+    "trans": [
+      "n. & v. 攻击，进攻；袭击"
+    ],
+    "usphone": "ə'tæk",
+    "ukphone": "ə'tæk"
+  },
+  {
+    "name": "chaos",
+    "trans": [
+      "n. 混乱，无秩序"
+    ],
+    "usphone": "'keɑs",
+    "ukphone": "'keɪɒs"
+  },
+  {
+    "name": "crash",
+    "trans": [
+      "v. (汽车、飞机等)撞毁；坠毁"
+    ],
+    "usphone": "kræʃ",
+    "ukphone": "kræʃ"
+  },
+  {
+    "name": "optimistic",
+    "trans": [
+      "adj. 乐观的"
+    ],
+    "usphone": ",ɑptɪ'mɪstɪk",
+    "ukphone": "ɒptɪ'mɪstɪk"
+  },
+  {
+    "name": "entertainment",
+    "trans": [
+      "n. 娱乐；款待"
+    ],
+    "usphone": "ˌɛntɚ'tenmənt",
+    "ukphone": "ˌentə'teɪnmənt"
+  },
+  {
+    "name": "disappear",
+    "trans": [
+      "v. 消失"
+    ],
+    "usphone": "'dɪsə'pɪr",
+    "ukphone": "dɪsə'pɪə"
+  },
+  {
+    "name": "as if",
+    "trans": [
+      "好像，仿佛"
+    ],
+    "usphone": "əz ˈɪf",
+    "ukphone": "əz ˈɪf"
+  },
+  {
+    "name": "harm",
+    "trans": [
+      "n. & v. 伤害，损害"
+    ],
+    "usphone": "hɑrm",
+    "ukphone": "hɑːm"
+  },
+  {
+    "name": "obvious",
+    "trans": [
+      "adj. 明显的，显而易见的"
+    ],
+    "usphone": "'ɑbvɪəs",
+    "ukphone": "'ɒbvɪəs"
+  },
+  {
+    "name": "destruction",
+    "trans": [
+      "n. 破坏，毁灭"
+    ],
+    "usphone": "dɪ'strʌkʃən",
+    "ukphone": "dɪ'strʌkʃ(ə)n"
+  },
+  {
+    "name": "military",
+    "trans": [
+      "adj. 军事的，军用的"
+    ],
+    "usphone": "'mɪlətɛri",
+    "ukphone": "'mɪlɪt(ə)rɪ"
+  },
+  {
+    "name": "scientific",
+    "trans": [
+      "adj. 科学的"
+    ],
+    "usphone": ",saɪən'tɪfɪk",
+    "ukphone": "saɪən'tɪfɪk"
+  },
+  {
+    "name": "the Pentagon",
+    "trans": [
+      "(美国)五角大楼"
+    ],
+    "usphone": "ðə ˈpɛntəˌɡɑn",
+    "ukphone": "ðə ˈpɛntəɡən"
+  },
+  {
+    "name": "nuclear",
+    "trans": [
+      "adj. 原子能的"
+    ],
+    "usphone": "'nuklɪɚ",
+    "ukphone": "'njuːklɪə"
+  },
+  {
+    "name": "network",
+    "trans": [
+      "n. 网络"
+    ],
+    "usphone": "'nɛtwɝk",
+    "ukphone": "'netwɜːk"
+  },
+  {
+    "name": "project",
+    "trans": [
+      "n. 课题；方案；工程"
+    ],
+    "usphone": "prəˈdʒɛkt; prɑdʒɛkt",
+    "ukphone": "prəˈdʒekt; ˈprɒdʒekt"
+  },
+  {
+    "name": "get in touch",
+    "trans": [
+      "取得联系"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hang on",
+    "trans": [
+      "(电话用语)别挂断"
+    ],
+    "usphone": "ˌhæŋ ˈɑn",
+    "ukphone": "ˌhæŋ ˈɒn"
+  },
+  {
+    "name": "be up to",
+    "trans": [
+      "做，从事于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fashion",
+    "trans": [
+      "n. 时髦，时尚"
+    ],
+    "usphone": "'fæʃən",
+    "ukphone": "'fæʃ(ə)n"
+  },
+  {
+    "name": "fancy",
+    "trans": [
+      "v. 想要做；幻想"
+    ],
+    "usphone": "'fænsi",
+    "ukphone": "'fænsɪ"
+  },
+  {
+    "name": "suggestion",
+    "trans": [
+      "n. 建议，提议"
+    ],
+    "usphone": "sə'dʒɛstʃən",
+    "ukphone": "sə'dʒestʃ(ə)n"
+  },
+  {
+    "name": "reject",
+    "trans": [
+      "v. 拒绝，不接受"
+    ],
+    "usphone": "(for v.)rɪˈdʒɛkt; (for n.)ˈriːdʒɛkt",
+    "ukphone": "(for v.)rɪˈdʒɛkt; (for n.)ˈriːdʒɛkt"
+  },
+  {
+    "name": "arrangement",
+    "trans": [
+      "n. 安排"
+    ],
+    "usphone": "ə'rendʒmənt",
+    "ukphone": "ə'reɪn(d)ʒm(ə)nt"
+  },
+  {
+    "name": "title",
+    "trans": [
+      "n. 标题，题目"
+    ],
+    "usphone": "'taɪtl",
+    "ukphone": "'taɪt(ə)l"
+  },
+  {
+    "name": "destination",
+    "trans": [
+      "n. 目的地"
+    ],
+    "usphone": ",dɛstɪ'neʃən",
+    "ukphone": ",destɪ'neɪʃ(ə)n"
+  },
+  {
+    "name": "flesh",
+    "trans": [
+      "n. 肉，肉体"
+    ],
+    "usphone": "flɛʃ",
+    "ukphone": "fleʃ"
+  },
+  {
+    "name": "exit",
+    "trans": [
+      "vi. 出，离开"
+    ],
+    "usphone": "'ɛɡzɪt",
+    "ukphone": "'eksɪt; 'egzɪt"
+  },
+  {
+    "name": "historical",
+    "trans": [
+      "adj. 历史的，有关历史的"
+    ],
+    "usphone": "hɪ'stɔrɪkl",
+    "ukphone": "hɪ'stɒrɪk(ə)l"
+  },
+  {
+    "name": "site",
+    "trans": [
+      "n. （事物或事件发生的）场所，位置"
+    ],
+    "usphone": "saɪt",
+    "ukphone": "saɪt"
+  },
+  {
+    "name": "pack",
+    "trans": [
+      "v. 收拾（行李），打包"
+    ],
+    "usphone": "pæk",
+    "ukphone": "pæk"
+  },
+  {
+    "name": "dip",
+    "trans": [
+      "v. 浸"
+    ],
+    "usphone": "dɪp",
+    "ukphone": "dɪp"
+  },
+  {
+    "name": "toe",
+    "trans": [
+      "n. 脚趾"
+    ],
+    "usphone": "to",
+    "ukphone": "təʊ"
+  },
+  {
+    "name": "millionaire",
+    "trans": [
+      "n. 百万富翁"
+    ],
+    "usphone": ",mɪljə'nɛr",
+    "ukphone": "mɪljə'neə"
+  },
+  {
+    "name": "smoker",
+    "trans": [
+      "n. 吸烟者"
+    ],
+    "usphone": "'smokɚ",
+    "ukphone": "'sməʊkə"
+  },
+  {
+    "name": "tourism",
+    "trans": [
+      "n. 观光，游览"
+    ],
+    "usphone": "'tʊrɪzəm",
+    "ukphone": "'tʊərɪz(ə)m"
+  },
+  {
+    "name": "guide",
+    "trans": [
+      "n. 指南；导游，向导"
+    ],
+    "usphone": "ɡaɪd",
+    "ukphone": "gaɪd"
+  },
+  {
+    "name": "locate",
+    "trans": [
+      "v. 坐落于；位于"
+    ],
+    "usphone": "ˈloˌket; loˈket",
+    "ukphone": "lə(ʊ)'keɪt"
+  },
+  {
+    "name": "seaside",
+    "trans": [
+      "n. 海滨，海边"
+    ],
+    "usphone": "'sisaɪd",
+    "ukphone": "'siːsaɪd"
+  },
+  {
+    "name": "Maori",
+    "trans": [
+      "n. （新西兰）毛利人"
+    ],
+    "usphone": "'mauri",
+    "ukphone": "'mauri"
+  },
+  {
+    "name": "settle",
+    "trans": [
+      "v. 定居"
+    ],
+    "usphone": "'sɛtl",
+    "ukphone": "'set(ə)l"
+  },
+  {
+    "name": "settlement",
+    "trans": [
+      "n. （新）定居地"
+    ],
+    "usphone": "'sɛtlmənt",
+    "ukphone": "'set(ə)lm(ə)nt"
+  },
+  {
+    "name": "central",
+    "trans": [
+      "adj. 中央的，中心的"
+    ],
+    "usphone": "'sɛntrəl",
+    "ukphone": "'sentr(ə)l"
+  },
+  {
+    "name": "suburb",
+    "trans": [
+      "n. 市郊，郊区"
+    ],
+    "usphone": "'sʌbɝb",
+    "ukphone": "'sʌbɜːb"
+  },
+  {
+    "name": "zone",
+    "trans": [
+      "n. 地域，地区"
+    ],
+    "usphone": "zon",
+    "ukphone": "zəʊn"
+  },
+  {
+    "name": "volcano",
+    "trans": [
+      "n. 火山"
+    ],
+    "usphone": "vɑl'keno",
+    "ukphone": "vɒl'keɪnəʊ"
+  },
+  {
+    "name": "as well as",
+    "trans": [
+      "也，又"
+    ],
+    "usphone": "æz wel əz",
+    "ukphone": "æz wel əz"
+  },
+  {
+    "name": "harbour",
+    "trans": [
+      "n. 海港"
+    ],
+    "usphone": "hɑrbɚ",
+    "ukphone": "ˈhɑ:bə(r)"
+  },
+  {
+    "name": "view",
+    "trans": [
+      "n. 景色，风景，视野"
+    ],
+    "usphone": "vju",
+    "ukphone": "vjuː"
+  },
+  {
+    "name": "sunshine",
+    "trans": [
+      "n. 阳光"
+    ],
+    "usphone": "'sʌnʃaɪn",
+    "ukphone": "'sʌnʃaɪn"
+  },
+  {
+    "name": "average",
+    "trans": [
+      "adj. 平均的",
+      "n. 平均数"
+    ],
+    "usphone": "'ævərɪdʒ",
+    "ukphone": "'æv(ə)rɪdʒ"
+  },
+  {
+    "name": "surfing",
+    "trans": [
+      "n. 冲浪"
+    ],
+    "usphone": "'sɝfɪŋ",
+    "ukphone": "'sɜːfɪŋ"
+  },
+  {
+    "name": "regular",
+    "trans": [
+      "adj. 定期的；规则的"
+    ],
+    "usphone": "'rɛgjəlɚ",
+    "ukphone": "'regjʊlə"
+  },
+  {
+    "name": "location",
+    "trans": [
+      "n. 位置，场所"
+    ],
+    "usphone": "lo'keʃən",
+    "ukphone": "lə(ʊ)'keɪʃ(ə)n"
+  },
+  {
+    "name": "steel",
+    "trans": [
+      "n. 钢，钢铁"
+    ],
+    "usphone": "stil",
+    "ukphone": "stiːl"
+  },
+  {
+    "name": "material",
+    "trans": [
+      "n. 材料，原料"
+    ],
+    "usphone": "mə'tɪrɪəl",
+    "ukphone": "mə'tɪərɪəl"
+  },
+  {
+    "name": "be known as",
+    "trans": [
+      "被认为是，以……知名"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Chinatown",
+    "trans": [
+      "n. 唐人街"
+    ],
+    "usphone": "'tʃaɪnə,taʊn",
+    "ukphone": "'tʃaɪnə,taʊn"
+  },
+  {
+    "name": "officially",
+    "trans": [
+      "adv. 正式地"
+    ],
+    "usphone": "ə'fɪʃəli",
+    "ukphone": "ə'fɪʃəlɪ"
+  },
+  {
+    "name": "scenery",
+    "trans": [
+      "n. 风景，景色"
+    ],
+    "usphone": "'sinəri",
+    "ukphone": "'siːn(ə)rɪ"
+  },
+  {
+    "name": "cuisine",
+    "trans": [
+      "n. 烹饪"
+    ],
+    "usphone": "kwɪ'zin",
+    "ukphone": "kwɪ'ziːn"
+  },
+  {
+    "name": "attractive",
+    "trans": [
+      "adj. 吸引人的，有魅力的"
+    ],
+    "usphone": "ə'træktɪv",
+    "ukphone": "ə'træktɪv"
+  },
+  {
+    "name": "spider",
+    "trans": [
+      "n. 蜘蛛"
+    ],
+    "usphone": "'spaɪdɚ",
+    "ukphone": "'spaɪdə"
+  },
+  {
+    "name": "web",
+    "trans": [
+      "n. 蜘蛛网；网状物"
+    ],
+    "usphone": "wɛb",
+    "ukphone": "web"
+  },
+  {
+    "name": "folk",
+    "trans": [
+      "adj. 民间的"
+    ],
+    "usphone": "fok",
+    "ukphone": "fəʊk"
+  },
+  {
+    "name": "jazz",
+    "trans": [
+      "n. 爵士乐"
+    ],
+    "usphone": "dʒæz",
+    "ukphone": "dʒæz"
+  },
+  {
+    "name": "rock 'n' roll",
+    "trans": [
+      "摇滚乐"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "disco",
+    "trans": [
+      "n. 迪斯科舞"
+    ],
+    "usphone": "'dɪsko",
+    "ukphone": "'dɪskəʊ"
+  },
+  {
+    "name": "ballet",
+    "trans": [
+      "n. 芭蕾舞"
+    ],
+    "usphone": "bæ'le",
+    "ukphone": "'bæleɪ; -lɪ"
+  },
+  {
+    "name": "effect",
+    "trans": [
+      "n. 效果，作用"
+    ],
+    "usphone": "ɪ'fɛkt",
+    "ukphone": "ɪ'fekt"
+  },
+  {
+    "name": "disappoint",
+    "trans": [
+      "vt. 使失望"
+    ],
+    "usphone": "'dɪsə'pɔɪnt",
+    "ukphone": "dɪsə'pɒɪnt"
+  },
+  {
+    "name": "extraordinary",
+    "trans": [
+      "adj. 非凡的，特别的"
+    ],
+    "usphone": "ɪkˈstrɔrdənerɪ; ɪkˈstrɔrdnˌɛrɪ",
+    "ukphone": "ɪkˈstrɔ:dnrɪ"
+  },
+  {
+    "name": "unclear",
+    "trans": [
+      "adj. 不清楚的"
+    ],
+    "usphone": ",ʌn'klɪr",
+    "ukphone": "ʌn'klɪə"
+  },
+  {
+    "name": "be used to",
+    "trans": [
+      "习惯于"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "album",
+    "trans": [
+      "n. 唱片；相册；集邮册"
+    ],
+    "usphone": "'ælbəm",
+    "ukphone": "'ælbəm"
+  },
+  {
+    "name": "performance",
+    "trans": [
+      "n. 表演；演奏；表现"
+    ],
+    "usphone": "pɚ'fɔrməns",
+    "ukphone": "pə'fɔːm(ə)ns"
+  },
+  {
+    "name": "perform",
+    "trans": [
+      "v. 表演；做"
+    ],
+    "usphone": "pɚ'fɔrm",
+    "ukphone": "pə'fɔːm"
+  },
+  {
+    "name": "award",
+    "trans": [
+      "n. 奖，奖品"
+    ],
+    "usphone": "ə'wɔrd",
+    "ukphone": "ə'wɔːd"
+  },
+  {
+    "name": "base",
+    "trans": [
+      "n. 基地，基础"
+    ],
+    "usphone": "bes",
+    "ukphone": "beɪs"
+  },
+  {
+    "name": "extremely",
+    "trans": [
+      "adv. 极端地，非常地"
+    ],
+    "usphone": "ɪk'strimli",
+    "ukphone": "ɪk'striːmlɪ; ek-"
+  },
+  {
+    "name": "creative",
+    "trans": [
+      "adj. 有创造力的，创造性的"
+    ],
+    "usphone": "krɪ'etɪv",
+    "ukphone": "kriː'eɪtɪv"
+  },
+  {
+    "name": "powerful",
+    "trans": [
+      "adj. 强大的，有力的"
+    ],
+    "usphone": "'paʊɚfl",
+    "ukphone": "'paʊəfʊl; -f(ə)l"
+  },
+  {
+    "name": "anger",
+    "trans": [
+      "n. 气愤，愤怒"
+    ],
+    "usphone": "'æŋɡɚ",
+    "ukphone": "'æŋgə"
+  },
+  {
+    "name": "system",
+    "trans": [
+      "n. 系统"
+    ],
+    "usphone": "'sɪstəm",
+    "ukphone": "'sɪstəm"
+  },
+  {
+    "name": "audience",
+    "trans": [
+      "n. 听众；观众"
+    ],
+    "usphone": "'ɔdɪəns",
+    "ukphone": "'ɔːdɪəns"
+  },
+  {
+    "name": "throughout",
+    "trans": [
+      "prep. 贯穿，遍及"
+    ],
+    "usphone": "θrʊ'aʊt",
+    "ukphone": "θruː'aʊt"
+  },
+  {
+    "name": "impress",
+    "trans": [
+      "v. 使（人）印象深刻"
+    ],
+    "usphone": "ɪm'prɛs",
+    "ukphone": "ɪm'pres"
+  },
+  {
+    "name": "performer",
+    "trans": [
+      "n. 表演者"
+    ],
+    "usphone": "pɚ'fɔrmɚ",
+    "ukphone": "pə'fɔːmə(r)"
+  },
+  {
+    "name": "instrument",
+    "trans": [
+      "n. 乐器；工具"
+    ],
+    "usphone": "'ɪnstrəmənt",
+    "ukphone": "'ɪnstrʊm(ə)nt"
+  },
+  {
+    "name": "male",
+    "trans": [
+      "adj. 男性的"
+    ],
+    "usphone": "mel",
+    "ukphone": "meɪl"
+  },
+  {
+    "name": "female",
+    "trans": [
+      "adj. 女性的"
+    ],
+    "usphone": "'fimel",
+    "ukphone": "'fiːmeɪl"
+  },
+  {
+    "name": "clown",
+    "trans": [
+      "n. 小丑"
+    ],
+    "usphone": "klaʊn",
+    "ukphone": "klaʊn"
+  },
+  {
+    "name": "carriage",
+    "trans": [
+      "n. 马车"
+    ],
+    "usphone": "'kærɪdʒ",
+    "ukphone": "'kærɪdʒ"
+  },
+  {
+    "name": "treasure",
+    "trans": [
+      "n. 财宝，财富"
+    ],
+    "usphone": "'trɛʒɚ",
+    "ukphone": "'treʒə"
+  },
+  {
+    "name": "combine",
+    "trans": [
+      "v. （使）结合，（使）联合"
+    ],
+    "usphone": "kəm'baɪn",
+    "ukphone": "kəm'baɪn"
+  },
+  {
+    "name": "mask",
+    "trans": [
+      "n. 面具，面罩；v. 伪装，掩饰"
+    ],
+    "usphone": "mæsk",
+    "ukphone": "mɑːsk"
+  },
+  {
+    "name": "acrobatics",
+    "trans": [
+      "n. 杂技"
+    ],
+    "usphone": ",ækrə'bætɪks",
+    "ukphone": "ækrə'bætɪks"
+  },
+  {
+    "name": "costume",
+    "trans": [
+      "n. 戏装；服装"
+    ],
+    "usphone": "ˈkɑsˌtum",
+    "ukphone": "kɒstjuːm"
+  },
+  {
+    "name": "represent",
+    "trans": [
+      "v. 代表"
+    ],
+    "usphone": ",rɛprɪ'zɛnt",
+    "ukphone": "reprɪ'zent"
+  },
+  {
+    "name": "general",
+    "trans": [
+      "n. 将军"
+    ],
+    "usphone": "'dʒɛnrəl",
+    "ukphone": "'dʒen(ə)r(ə)l"
+  },
+  {
+    "name": "in other words",
+    "trans": [
+      "换句话说"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pianist",
+    "trans": [
+      "n. 钢琴家，钢琴演奏者"
+    ],
+    "usphone": "'pɪənɪst",
+    "ukphone": "'pɪənɪst"
+  },
+  {
+    "name": "musician",
+    "trans": [
+      "n. 音乐家"
+    ],
+    "usphone": "mjʊ'zɪʃən",
+    "ukphone": "mjuː'zɪʃ(ə)n"
+  },
+  {
+    "name": "at times",
+    "trans": [
+      "有时，不时"
+    ],
+    "usphone": "æt taɪmz",
+    "ukphone": "æt taɪmz"
+  },
+  {
+    "name": "quit",
+    "trans": [
+      "v. (quitted,quitted;quit,quit)停止；辞职"
+    ],
+    "usphone": "kwɪt",
+    "ukphone": "kwɪt"
+  },
+  {
+    "name": "talent",
+    "trans": [
+      "n. 才干，才能；天才，天赋"
+    ],
+    "usphone": "'tælənt",
+    "ukphone": "'tælənt"
+  },
+  {
+    "name": "worldwide",
+    "trans": [
+      "adv. 在全世界"
+    ],
+    "usphone": "'wɝldwaɪd",
+    "ukphone": "'wɜːl(d)waɪd; wɜːl(d)'waɪd"
+  },
+  {
+    "name": "in some ways",
+    "trans": [
+      "在某些方面"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "identity",
+    "trans": [
+      "n. 身份；特性"
+    ],
+    "usphone": "aɪ'dɛntəti",
+    "ukphone": "aɪ'dentɪtɪ"
+  },
+  {
+    "name": "root",
+    "trans": [
+      "n. 根"
+    ],
+    "usphone": "rut",
+    "ukphone": "ruːt"
+  },
+  {
+    "name": "rediscover",
+    "trans": [
+      "vt. 重新发现"
+    ],
+    "usphone": ",ridɪ'skʌvɚ",
+    "ukphone": "riːdɪ'skʌvə"
+  },
+  {
+    "name": "beauty",
+    "trans": [
+      "n. 美；美貌；美人"
+    ],
+    "usphone": "'bjuti",
+    "ukphone": "'bjuːtɪ"
+  },
+  {
+    "name": "appearance",
+    "trans": [
+      "n. 外貌，外观"
+    ],
+    "usphone": "ə'pɪrəns",
+    "ukphone": "ə'pɪər(ə)ns"
+  },
+  {
+    "name": "shave",
+    "trans": [
+      "v. 剃，刮"
+    ],
+    "usphone": "ʃev",
+    "ukphone": "ʃeɪv"
+  },
+  {
+    "name": "hairstyle",
+    "trans": [
+      "n. 发型"
+    ],
+    "usphone": "'hɛr'staɪl",
+    "ukphone": "'heəstaɪl"
+  },
+  {
+    "name": "transform",
+    "trans": [
+      "v. 转换，转化"
+    ],
+    "usphone": "træns'fɔrm",
+    "ukphone": "træns'fɔːm; trɑːns-; -nz-"
+  },
+  {
+    "name": "waltz",
+    "trans": [
+      "n. 华尔兹舞"
+    ],
+    "usphone": "wɔlts",
+    "ukphone": "wɔːl(t)s; wɒl-"
+  },
+  {
+    "name": "breakdance",
+    "trans": [
+      "n. 霹雳舞"
+    ],
+    "usphone": "ˈbreɪkˌdæns",
+    "ukphone": "ˈbreɪkˌdɑːns"
+  },
+  {
+    "name": "encyclopedia",
+    "trans": [
+      "n. 百科全书"
+    ],
+    "usphone": "ɪnˌsaɪkləˈpidiɚ",
+    "ukphone": "ɪnˌsaɪkləˈpiːdiə"
+  },
+  {
+    "name": "sword",
+    "trans": [
+      "n. 剑"
+    ],
+    "usphone": "sɔrd",
+    "ukphone": "sɔːd"
+  },
+  {
+    "name": "peacock",
+    "trans": [
+      "n. 孔雀"
+    ],
+    "usphone": "'pikɑk",
+    "ukphone": "'piːkɒk"
+  },
+  {
+    "name": "Swan Lake",
+    "trans": [
+      "（芭蕾舞剧）天鹅湖"
+    ],
+    "usphone": "ˌswɑn ˈleɪk",
+    "ukphone": "ˌswɒn ˈleɪk"
+  },
+  {
+    "name": "ordinary",
+    "trans": [
+      "adj. 普通的;平常的"
+    ],
+    "usphone": "'ɔrdnɛri",
+    "ukphone": "'ɔːdɪn(ə)rɪ; -d(ə)n-"
+  },
+  {
+    "name": "generation",
+    "trans": [
+      "n. 代，一代"
+    ],
+    "usphone": "'dʒɛnə'reʃən",
+    "ukphone": "dʒenə'reɪʃ(ə)n"
+  },
+  {
+    "name": "type",
+    "trans": [
+      "n. 类型，种类"
+    ],
+    "usphone": "taɪp",
+    "ukphone": "taɪp"
+  },
+  {
+    "name": "skip.",
+    "trans": [
+      "vi. 跳，蹦"
+    ],
+    "usphone": "skɪp",
+    "ukphone": "skɪp"
+  },
+  {
+    "name": "back and forth",
+    "trans": [
+      "往返，来回"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "unique",
+    "trans": [
+      "adj. 独特的，唯一的"
+    ],
+    "usphone": "jʊ'nik",
+    "ukphone": "juː'niːk"
+  },
+  {
+    "name": "noble",
+    "trans": [
+      "adj. 贵族的;高尚的，高贵的",
+      "n. 贵族"
+    ],
+    "usphone": "'nobl",
+    "ukphone": "'nəʊb(ə)l"
+  },
+  {
+    "name": "ballroom",
+    "trans": [
+      "n. 舞厅，跳舞场"
+    ],
+    "usphone": "'bɔl'rʊm",
+    "ukphone": "'bɔːlruːm; -rʊm"
+  },
+  {
+    "name": "immigrant",
+    "trans": [
+      "adj. 移民的，移居的"
+    ],
+    "usphone": "'ɪmɪɡrənt",
+    "ukphone": "'ɪmɪgr(ə)nt"
+  },
+  {
+    "name": "tap dancing",
+    "trans": [
+      "踢踏舞"
+    ],
+    "usphone": "ˈtæp ˌdænsɪŋ",
+    "ukphone": "ˈtæp ˌdɑːnsɪŋ"
+  },
+  {
+    "name": "tango",
+    "trans": [
+      "n. 探戈舞"
+    ],
+    "usphone": "'tæŋɡo",
+    "ukphone": "'tæŋgəʊ"
+  },
+  {
+    "name": "reaction",
+    "trans": [
+      "n. 反应"
+    ],
+    "usphone": "rɪ'ækʃən",
+    "ukphone": "rɪ'ækʃ(ə)n"
+  },
+  {
+    "name": "responsible",
+    "trans": [
+      "adj. 有责任的，应负责任的"
+    ],
+    "usphone": "rɪˈspɑnsəbəl",
+    "ukphone": "rɪ'spɒnsɪb(ə)l"
+  },
+  {
+    "name": "permission",
+    "trans": [
+      "n. 允许，许可"
+    ],
+    "usphone": "pɚ'mɪʃən",
+    "ukphone": "pə'mɪʃ(ə)n"
+  },
+  {
+    "name": "realistic",
+    "trans": [
+      "adj. 现实（主义）的"
+    ],
+    "usphone": ",riə'lɪstɪk",
+    "ukphone": "rɪə'lɪstɪk"
+  },
+  {
+    "name": "abstract",
+    "trans": [
+      "adj. 抽象的，深奥的"
+    ],
+    "usphone": "'æbstrækt",
+    "ukphone": "'æbstrækt"
+  },
+  {
+    "name": "straight",
+    "trans": [
+      "adj. 直的",
+      "adv. 直，直接"
+    ],
+    "usphone": "stret",
+    "ukphone": "streɪt"
+  },
+  {
+    "name": "wavy",
+    "trans": [
+      "adj. 波状的"
+    ],
+    "usphone": "'wevi",
+    "ukphone": "'weɪvɪ"
+  },
+  {
+    "name": "imagination",
+    "trans": [
+      "n. 想象；想象力"
+    ],
+    "usphone": "ɪ,mædʒɪ'neʃən",
+    "ukphone": "ɪ,mædʒɪ'neɪʃ(ə)n"
+  },
+  {
+    "name": "painter",
+    "trans": [
+      "n. 画家；油漆匠"
+    ],
+    "usphone": "'pentɚ",
+    "ukphone": "'peɪntə"
+  },
+  {
+    "name": "pain",
+    "trans": [
+      "n. 痛苦；疼，痛"
+    ],
+    "usphone": "pen",
+    "ukphone": "peɪn"
+  },
+  {
+    "name": "exhibition",
+    "trans": [
+      "n. 展览会"
+    ],
+    "usphone": "ˌɛksəˈbɪʃən",
+    "ukphone": "ˌeksɪˈbɪʃn"
+  },
+  {
+    "name": "poetry",
+    "trans": [
+      "n. 诗（总称）"
+    ],
+    "usphone": "'poətri",
+    "ukphone": "'pəʊɪtrɪ"
+  },
+  {
+    "name": "missile",
+    "trans": [
+      "n. 导弹"
+    ],
+    "usphone": "'mɪsl",
+    "ukphone": "'mɪsaɪl"
+  },
+  {
+    "name": "mane",
+    "trans": [
+      "n. 鬃毛"
+    ],
+    "usphone": "men",
+    "ukphone": "meɪn"
+  },
+  {
+    "name": "shade",
+    "trans": [
+      "n. (色彩的)浓淡；阴影"
+    ],
+    "usphone": "ʃed",
+    "ukphone": "ʃeɪd"
+  },
+  {
+    "name": "sweat",
+    "trans": [
+      "n. 汗"
+    ],
+    "usphone": "swɛt",
+    "ukphone": "swet"
+  },
+  {
+    "name": "youth",
+    "trans": [
+      "n. 青春；年轻人"
+    ],
+    "usphone": "jʊθ",
+    "ukphone": "juːθ"
+  },
+  {
+    "name": "insect",
+    "trans": [
+      "n. 昆虫"
+    ],
+    "usphone": "'ɪnsɛkt",
+    "ukphone": "'ɪnsekt"
+  },
+  {
+    "name": "fix one's eyes on",
+    "trans": [
+      "注视，凝视"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "creature",
+    "trans": [
+      "n. 动物；（有特性或特质的）人"
+    ],
+    "usphone": "'kritʃɚ",
+    "ukphone": "'kriːtʃə"
+  },
+  {
+    "name": "artist",
+    "trans": [
+      "n. 画家；艺术家"
+    ],
+    "usphone": "'ɑrtɪst",
+    "ukphone": "'ɑːtɪst"
+  },
+  {
+    "name": "valuable",
+    "trans": [
+      "adj. 贵重的，有价值的"
+    ],
+    "usphone": "ˈvæljuəbəl; ˈvæljə-",
+    "ukphone": "'væljʊəb(ə)l"
+  },
+  {
+    "name": "typical",
+    "trans": [
+      "adj. 典型的"
+    ],
+    "usphone": "'tɪpɪkl",
+    "ukphone": "'tɪpɪk(ə)l"
+  },
+  {
+    "name": "elegantly",
+    "trans": [
+      "adv. 优雅地"
+    ],
+    "usphone": "ˈɛləɡəntlɪ",
+    "ukphone": "'elɪɡəntlɪ"
+  },
+  {
+    "name": "emphasize",
+    "trans": [
+      "vt. 强调"
+    ],
+    "usphone": "'ɛmfəsaɪz",
+    "ukphone": "'emfəsaɪz"
+  },
+  {
+    "name": "detail",
+    "trans": [
+      "n. 细节，详情"
+    ],
+    "usphone": "dɪˈtel",
+    "ukphone": "'diːteɪl"
+  },
+  {
+    "name": "cloth",
+    "trans": [
+      "n. 布，布料"
+    ],
+    "usphone": "klɔθ",
+    "ukphone": "klɒθ"
+  },
+  {
+    "name": "fold",
+    "trans": [
+      "n. 皱褶"
+    ],
+    "usphone": "fold",
+    "ukphone": "fəʊld"
+  },
+  {
+    "name": "shallow",
+    "trans": [
+      "adj. 浅的"
+    ],
+    "usphone": "'ʃælo",
+    "ukphone": "'ʃæləʊ"
+  },
+  {
+    "name": "shore",
+    "trans": [
+      "n. 岸边"
+    ],
+    "usphone": "ʃɔr",
+    "ukphone": "ʃɔː"
+  },
+  {
+    "name": "eyesight",
+    "trans": [
+      "n. 视力"
+    ],
+    "usphone": "'aɪsaɪt",
+    "ukphone": "'aɪsaɪt"
+  },
+  {
+    "name": "marble",
+    "trans": [
+      "n. 大理石"
+    ],
+    "usphone": "'mɑrbl",
+    "ukphone": "'mɑːb(ə)l"
+  },
+  {
+    "name": "concrete",
+    "trans": [
+      "n. 混凝土"
+    ],
+    "usphone": "'kɑŋkrit",
+    "ukphone": "'kɒŋkriːt"
+  },
+  {
+    "name": "feature",
+    "trans": [
+      "n. 特征，特色"
+    ],
+    "usphone": "'fitʃɚ",
+    "ukphone": "'fiːtʃə"
+  },
+  {
+    "name": "balcony",
+    "trans": [
+      "n. 阳台"
+    ],
+    "usphone": "'bælkənɪ",
+    "ukphone": "'bælkənɪ"
+  },
+  {
+    "name": "roof",
+    "trans": [
+      "n. 房顶"
+    ],
+    "usphone": "ruf",
+    "ukphone": "ruːf"
+  },
+  {
+    "name": "statue",
+    "trans": [
+      "n. 雕像"
+    ],
+    "usphone": "'stætʃu",
+    "ukphone": "ˈstætʃu:"
+  },
+  {
+    "name": "castle",
+    "trans": [
+      "n. 城堡"
+    ],
+    "usphone": "'kæsl",
+    "ukphone": "'kɑːs(ə)l"
+  },
+  {
+    "name": "skyscraper",
+    "trans": [
+      "n. 摩天大楼"
+    ],
+    "usphone": "'skaɪ'skrepɚ",
+    "ukphone": "'skaɪskreɪpə"
+  },
+  {
+    "name": "angel",
+    "trans": [
+      "n. 天使"
+    ],
+    "usphone": "'endʒl",
+    "ukphone": "'eɪndʒ(ə)l"
+  },
+  {
+    "name": "architect",
+    "trans": [
+      "n. 建筑师"
+    ],
+    "usphone": "'ɑrkɪtɛkt",
+    "ukphone": "'ɑːkɪtekt"
+  },
+  {
+    "name": "ruin",
+    "trans": [
+      "n. & v. 毁坏，毁灭"
+    ],
+    "usphone": "'ruɪn",
+    "ukphone": "'ruːɪn"
+  },
+  {
+    "name": "loch",
+    "trans": [
+      "n. 湖；海湾"
+    ],
+    "usphone": "lɑk",
+    "ukphone": "lɒk"
+  },
+  {
+    "name": "fairytale",
+    "trans": [
+      "n. 童话"
+    ],
+    "usphone": "'fɛrɪ,tel",
+    "ukphone": "ˈfeəriteil"
+  },
+  {
+    "name": "granite",
+    "trans": [
+      "n. 花岗岩"
+    ],
+    "usphone": "'grænɪt",
+    "ukphone": "'grænɪt"
+  },
+  {
+    "name": "sort of",
+    "trans": [
+      "有几分地"
+    ],
+    "usphone": "ˈsɔrt əv",
+    "ukphone": "ˈsɔːt əv"
+  },
+  {
+    "name": "cafe",
+    "trans": [
+      "n. 咖啡馆"
+    ],
+    "usphone": "kæ'fe",
+    "ukphone": "'kæfeɪ; 'kæfɪ"
+  },
+  {
+    "name": "phoenix",
+    "trans": [
+      "n. 凤凰"
+    ],
+    "usphone": "'finɪks",
+    "ukphone": "'fiːnɪks"
+  },
+  {
+    "name": "rooster",
+    "trans": [
+      "n. 雄鸡，公鸡"
+    ],
+    "usphone": "'rustɚ",
+    "ukphone": "'ruːstə"
+  },
+  {
+    "name": "bat",
+    "trans": [
+      "n. 蝙蝠"
+    ],
+    "usphone": "bæt",
+    "ukphone": "bæt"
+  },
+  {
+    "name": "tomb",
+    "trans": [
+      "n. 坟墓"
+    ],
+    "usphone": "tum",
+    "ukphone": "tuːm"
+  },
+  {
+    "name": "date back to",
+    "trans": [
+      "追溯到"
+    ],
+    "usphone": "deɪt bæk tə",
+    "ukphone": "deɪt bæk tə"
+  },
+  {
+    "name": "dynasty",
+    "trans": [
+      "n. 朝代，王朝"
+    ],
+    "usphone": "'daɪnəsti",
+    "ukphone": "'dɪnəstɪ"
+  },
+  {
+    "name": "religious",
+    "trans": [
+      "adj. 宗教的；虔诚的"
+    ],
+    "usphone": "rɪ'lɪdʒəs",
+    "ukphone": "rɪ'lɪdʒəs"
+  },
+  {
+    "name": "purpose",
+    "trans": [
+      "n. 目的，意图"
+    ],
+    "usphone": "'pɝpəs",
+    "ukphone": "'pɜːpəs"
+  },
+  {
+    "name": "pattern",
+    "trans": [
+      "n. 式样，模式"
+    ],
+    "usphone": "ˈpætərn",
+    "ukphone": "'pæt(ə)n"
+  },
+  {
+    "name": "character",
+    "trans": [
+      "n. (书写或印刷的)字，字体"
+    ],
+    "usphone": "'kærɪktɚ",
+    "ukphone": "'kærəktə"
+  },
+  {
+    "name": "happiness",
+    "trans": [
+      "n. 幸福，快乐"
+    ],
+    "usphone": "'hæpɪnəs",
+    "ukphone": "'hæpɪnəs"
+  },
+  {
+    "name": "temple",
+    "trans": [
+      "n. 庙宇，寺庙"
+    ],
+    "usphone": "'tɛmpl",
+    "ukphone": "ˈtempl"
+  },
+  {
+    "name": "offering",
+    "trans": [
+      "n. 供品，祭品"
+    ],
+    "usphone": "'ɔfərɪŋ",
+    "ukphone": "'ɒf(ə)rɪŋ"
+  },
+  {
+    "name": "relate",
+    "trans": [
+      "v. 把……与……联系起来"
+    ],
+    "usphone": "rɪ'let",
+    "ukphone": "rɪ'leɪt"
+  },
+  {
+    "name": "jewellery",
+    "trans": [
+      "n. （总称）珠宝"
+    ],
+    "usphone": "'dʒu:əlri",
+    "ukphone": "'dʒuːəlrɪ"
+  },
+  {
+    "name": "try out",
+    "trans": [
+      "试用，试验"
+    ],
+    "usphone": "ˌtraɪ ˈaʊt",
+    "ukphone": "ˌtraɪ ˈaʊt"
+  },
+  {
+    "name": "cottage",
+    "trans": [
+      "n. 村舍，小屋"
+    ],
+    "usphone": "'kɑtɪdʒ",
+    "ukphone": "'kɒtɪdʒ"
+  },
+  {
+    "name": "rent",
+    "trans": [
+      "n. 租金"
+    ],
+    "usphone": "rɛnt",
+    "ukphone": "rent"
+  },
+  {
+    "name": "landlord",
+    "trans": [
+      "n. 房东"
+    ],
+    "usphone": "'lændlɔrd",
+    "ukphone": "'læn(d)lɔːd"
+  },
+  {
+    "name": "worm",
+    "trans": [
+      "n. 虫，小虫"
+    ],
+    "usphone": "wɝm",
+    "ukphone": "wɜːm"
+  },
+  {
+    "name": "pipe",
+    "trans": [
+      "n. 管子"
+    ],
+    "usphone": "paɪp",
+    "ukphone": "paɪp"
+  },
+  {
+    "name": "mercy",
+    "trans": [
+      "n. 慈悲，怜悯，同情心"
+    ],
+    "usphone": "'mɝsi",
+    "ukphone": "'mɜːsɪ"
+  },
+  {
+    "name": "washroom",
+    "trans": [
+      "n. 盥洗室"
+    ],
+    "usphone": "'wɑʃrum",
+    "ukphone": "'wɒʃruːm; -rʊm"
+  },
+  {
+    "name": "damp",
+    "trans": [
+      "adj. 潮湿的"
+    ],
+    "usphone": "dæmp",
+    "ukphone": "dæmp"
+  },
+  {
+    "name": "bathtub",
+    "trans": [
+      "n. 浴缸，澡盆"
+    ],
+    "usphone": "bæθtʌb",
+    "ukphone": "'bɑːθtʌb"
+  },
+  {
+    "name": "basement",
+    "trans": [
+      "n. 地下室"
+    ],
+    "usphone": "'besmənt",
+    "ukphone": "'beɪsm(ə)nt"
+  },
+  {
+    "name": "bathe",
+    "trans": [
+      "v. 洗澡；沐浴"
+    ],
+    "usphone": "beð",
+    "ukphone": "beɪð"
+  },
+  {
+    "name": "fence",
+    "trans": [
+      "n. 栅栏，围墙"
+    ],
+    "usphone": "fɛns",
+    "ukphone": "fens"
+  },
+  {
+    "name": "narrow",
+    "trans": [
+      "adj. 狭窄的"
+    ],
+    "usphone": "'næro",
+    "ukphone": "'nærəʊ"
+  },
+  {
+    "name": "hold one's breath",
+    "trans": [
+      "屏住呼吸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "garage",
+    "trans": [
+      "n. 车库"
+    ],
+    "usphone": "gəˈrɑ:ʒ; ɡəˈrɑʒ",
+    "ukphone": "ˈgærɑ:ʒ, ˈgærɪdʒ;"
+  },
+  {
+    "name": "garbage",
+    "trans": [
+      "n. 垃圾，废物"
+    ],
+    "usphone": "'ɡɑrbɪdʒ",
+    "ukphone": "'gɑːbɪdʒ"
+  },
+  {
+    "name": "apartment",
+    "trans": [
+      "n. 公寓住宅"
+    ],
+    "usphone": "ə'pɑrtmənt",
+    "ukphone": "ə'pɑːtm(ə)nt"
+  },
+  {
+    "name": "subway",
+    "trans": [
+      "n. 地铁"
+    ],
+    "usphone": "'sʌbwe",
+    "ukphone": "'sʌbweɪ"
+  },
+  {
+    "name": "downtown",
+    "trans": [
+      "adv. 在市区，往市区",
+      "adj. 市区的"
+    ],
+    "usphone": "'daʊn'taʊn",
+    "ukphone": "'daʊntaʊn"
+  },
+  {
+    "name": "lorry",
+    "trans": [
+      "n. 卡车，载重汽车"
+    ],
+    "usphone": "'lɔri",
+    "ukphone": "'lɒrɪ"
+  },
+  {
+    "name": "curtain",
+    "trans": [
+      "n. 窗帘"
+    ],
+    "usphone": "ˈkɜrtən",
+    "ukphone": "'kɜːt(ə)n"
+  },
+  {
+    "name": "air conditioner",
+    "trans": [
+      "空调"
+    ],
+    "usphone": "ˈeə kəndɪʃənə(r)",
+    "ukphone": "ˈeə kəndɪʃənə(r)"
+  },
+  {
+    "name": "conclusion",
+    "trans": [
+      "n. 结论；结束"
+    ],
+    "usphone": "kən'kluʒn",
+    "ukphone": "kən'kluːʒ(ə)n"
+  }
 ]

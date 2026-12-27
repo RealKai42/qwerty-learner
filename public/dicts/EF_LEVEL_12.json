@@ -1,1354 +1,1362 @@
 [
-    {
-        "name": "platitude",
-        "usphone": "ˈplætɪtuːd",
-        "ukphone": "ˈplætɪtjuːd",
-        "trans": [
-            "n. 陈词滥调,老调重弹"
-        ]
-    },
-    {
-        "name": "sympathy",
-        "usphone": "ˈsɪmpəθi",
-        "ukphone": "ˈsɪmpəθi",
-        "trans": [
-            "n. 同情, 同情心"
-        ]
-    },
-    {
-        "name": "funeral",
-        "usphone": "ˈfjuːnərəl",
-        "ukphone": "ˈfjuːnərəl",
-        "trans": [
-            "n. 葬礼"
-        ]
-    },
-    {
-        "name": "condolence",
-        "usphone": "kənˈdoʊləns",
-        "ukphone": "kənˈdəʊləns",
-        "trans": [
-            "n. 吊唁;慰唁"
-        ]
-    },
-    {
-        "name": "favor",
-        "trans": [
-            "n. 帮助, 帮忙"
-        ],
-        "usphone": "'fevɚ",
-        "ukphone": "'feɪvər"
-    },
-    {
-        "name": "inappropriate",
-        "usphone": "ˌɪnəˈproʊpriət",
-        "ukphone": "ˌɪnəˈprəʊpriət",
-        "trans": [
-            "adj. (对某人[某事物])不恰当的, 不适合的"
-        ]
-    },
-    {
-        "name": "acceptable",
-        "usphone": "əkˈseptəbl",
-        "ukphone": "əkˈseptəbl",
-        "trans": [
-            "adj. 可接受的"
-        ]
-    },
-    {
-        "name": "criticism",
-        "usphone": "ˈkrɪtɪsɪzəm",
-        "ukphone": "ˈkrɪtɪsɪzəm",
-        "trans": [
-            "n. 批评, 指责"
-        ]
-    },
-    {
-        "name": "direct",
-        "usphone": "dəˈrekt",
-        "ukphone": "dəˈrekt",
-        "trans": [
-            "adj. 直截了当的"
-        ]
-    },
-    {
-        "name": "respect",
-        "usphone": "rɪˈspekt",
-        "ukphone": "rɪˈspekt",
-        "trans": [
-            "n. 敬重, 尊敬, 尊重, 重视, 注重, 敬意"
-        ]
-    },
-    {
-        "name": "joke",
-        "usphone": "dʒoʊk",
-        "ukphone": "dʒəʊk",
-        "trans": [
-            "v. 开玩笑, 戏弄"
-        ]
-    },
-    {
-        "name": "physical",
-        "usphone": "ˈfɪzɪkl",
-        "ukphone": "ˈfɪzɪkl",
-        "trans": [
-            "adj. 身体的"
-        ]
-    },
-    {
-        "name": "contact",
-        "usphone": "ˈkɑːntækt",
-        "ukphone": "ˈkɒntækt",
-        "trans": [
-            "n. & v. 接触"
-        ]
-    },
-    {
-        "name": "hug",
-        "usphone": "hʌɡ",
-        "ukphone": "hʌɡ",
-        "trans": [
-            "n. & v. 拥抱"
-        ]
-    },
-    {
-        "name": "slap",
-        "usphone": "slæp",
-        "ukphone": "slæp",
-        "trans": [
-            "v. 拍击,掌击,掴"
-        ]
-    },
-    {
-        "name": "back",
-        "usphone": "bæk",
-        "ukphone": "bæk",
-        "trans": [
-            "n. 背部, 后背"
-        ]
-    },
-    {
-        "name": "handshake",
-        "usphone": "ˈhændʃeɪk",
-        "ukphone": "ˈhændʃeɪk",
-        "trans": [
-            "n. 握手"
-        ]
-    },
-    {
-        "name": "consider",
-        "usphone": "kənˈsɪdər",
-        "ukphone": "kənˈsɪdə(r)",
-        "trans": [
-            "v. 考虑"
-        ]
-    },
-    {
-        "name": "common",
-        "usphone": "ˈkɑːmən",
-        "ukphone": "ˈkɒmən",
-        "trans": [
-            "adj. 普通的, 一般的"
-        ]
-    },
-    {
-        "name": "pleasure",
-        "usphone": "ˈpleʒər",
-        "ukphone": "ˈpleʒə(r)",
-        "trans": [
-            "n. 愉快, 高兴, 乐事, 满足, 乐趣"
-        ]
-    },
-    {
-        "name": "lack",
-        "usphone": "læk",
-        "ukphone": "læk",
-        "trans": [
-            "n. & v. 欠缺, 没有, 不足"
-        ]
-    },
-    {
-        "name": "cleanliness",
-        "usphone": "ˈklenlinəs",
-        "ukphone": "ˈklenlinəs",
-        "trans": [
-            "n. 清洁"
-        ]
-    },
-    {
-        "name": "disruptive",
-        "usphone": "dɪsˈrʌptɪv",
-        "ukphone": "dɪsˈrʌptɪv",
-        "trans": [
-            "adj. 破坏性"
-        ]
-    },
-    {
-        "name": "noise",
-        "usphone": "nɔɪz",
-        "ukphone": "nɔɪz",
-        "trans": [
-            "n. 噪音, 喧闹声"
-        ]
-    },
-    {
-        "name": "courtesy",
-        "usphone": "ˈkɜːrtəsi",
-        "ukphone": "ˈkɜːtəsi",
-        "trans": [
-            "n. 礼貌; 客气"
-        ]
-    },
-    {
-        "name": "express",
-        "usphone": "ɪkˈspres",
-        "ukphone": "ɪkˈspres",
-        "trans": [
-            "v. 表达, 传达"
-        ]
-    },
-    {
-        "name": "fond",
-        "usphone": "fɑːnd",
-        "ukphone": "fɒnd",
-        "trans": [
-            "adj. 溺爱的, 喜欢的"
-        ]
-    },
-    {
-        "name": "incorporate",
-        "usphone": "ɪnˈkɔːrpəreɪt",
-        "ukphone": "ɪnˈkɔːpəreɪt",
-        "trans": [
-            "vt. 把…合并,使并入"
-        ]
-    },
-    {
-        "name": "promote",
-        "usphone": "prəˈmoʊt",
-        "ukphone": "prəˈməʊt",
-        "trans": [
-            "vt. 促进, 提升"
-        ]
-    },
-    {
-        "name": "teamwork",
-        "usphone": "ˈtiːmwɜːrk",
-        "ukphone": "ˈtiːmwɜːk",
-        "trans": [
-            "n. 合作,协同工作"
-        ]
-    },
-    {
-        "name": "principle",
-        "usphone": "ˈprɪnsəpl",
-        "ukphone": "ˈprɪnsəpl",
-        "trans": [
-            "n. 原则, 主义, 原理, 信条"
-        ]
-    },
-    {
-        "name": "core",
-        "usphone": "kɔːr",
-        "ukphone": "kɔː(r)",
-        "trans": [
-            "adj. 重点的，重要的"
-        ]
-    },
-    {
-        "name": "value",
-        "usphone": "ˈvæljuː",
-        "ukphone": "ˈvæljuː",
-        "trans": [
-            "n. 价值观"
-        ]
-    },
-    {
-        "name": "adventurous",
-        "usphone": "ədˈventʃərəs",
-        "ukphone": "ədˈventʃərəs",
-        "trans": [
-            "adj. 爱冒险的,胆子大的"
-        ]
-    },
-    {
-        "name": "ethic",
-        "usphone": "ˈeθɪk",
-        "ukphone": "ˈeθɪk",
-        "trans": [
-            "n. 伦理"
-        ]
-    },
-    {
-        "name": "passionate",
-        "usphone": "ˈpæʃənət",
-        "ukphone": "ˈpæʃənət",
-        "trans": [
-            "adj. 热情的, 激情的, 易怒的"
-        ]
-    },
-    {
-        "name": "honesty",
-        "usphone": "ˈɑːnəsti",
-        "ukphone": "ˈɒnəsti",
-        "trans": [
-            "n. 诚实"
-        ]
-    },
-    {
-        "name": "quality",
-        "usphone": "ˈkwɑːləti",
-        "ukphone": "ˈkwɒləti",
-        "trans": [
-            "n. 质量, 品质"
-        ]
-    },
-    {
-        "name": "humility",
-        "usphone": "hjuːˈmɪləti",
-        "ukphone": "hjuːˈmɪləti",
-        "trans": [
-            "n. 谦逊"
-        ]
-    },
-    {
-        "name": "corporate",
-        "usphone": "ˈkɔːrpərət",
-        "ukphone": "ˈkɔːpərət",
-        "trans": [
-            "adj. 公司的,社团的"
-        ]
-    },
-    {
-        "name": "headquarters",
-        "usphone": "ˈhedkwɔːrtərz",
-        "ukphone": "ˌhedˈkwɔːtəz",
-        "trans": [
-            "n. 司令部"
-        ]
-    },
-    {
-        "name": "branch",
-        "usphone": "bræntʃ",
-        "ukphone": "brɑːntʃ",
-        "trans": [
-            "n. (机构, 企业)分部, 部门"
-        ]
-    },
-    {
-        "name": "vertical",
-        "usphone": "ˈvɜːrtɪkl",
-        "ukphone": "ˈvɜːtɪkl",
-        "trans": [
-            "adj. 垂直的, 直立的, 纵向的"
-        ]
-    },
-    {
-        "name": "rigid",
-        "usphone": "ˈrɪdʒɪd",
-        "ukphone": "ˈrɪdʒɪd",
-        "trans": [
-            "adj. 严格的; 坚强的; 不变的"
-        ]
-    },
-    {
-        "name": "restructure",
-        "usphone": "ˌriːˈstrʌktʃər",
-        "ukphone": "ˌriːˈstrʌktʃə(r)",
-        "trans": [
-            "v. 重组, 改组"
-        ]
-    },
-    {
-        "name": "top-heavy",
-        "trans": [
-            "adj. 头重脚轻的"
-        ]
-    },
-    {
-        "name": "flatten",
-        "usphone": "ˈflætn",
-        "ukphone": "ˈflætn",
-        "trans": [
-            "v. 弄平，使变平"
-        ]
-    },
-    {
-        "name": "hierarchy",
-        "usphone": "ˈhaɪərɑːrki",
-        "ukphone": "ˈhaɪərɑːki",
-        "trans": [
-            "n. 阶层"
-        ]
-    },
-    {
-        "name": "mission",
-        "usphone": "ˈmɪʃn",
-        "ukphone": "ˈmɪʃn",
-        "trans": [
-            "n. 责任,使命"
-        ]
-    },
-    {
-        "name": "statement",
-        "usphone": "ˈsteɪtmənt",
-        "ukphone": "ˈsteɪtmənt",
-        "trans": [
-            "n. 陈述, 声明, 说法"
-        ]
-    },
-    {
-        "name": "task",
-        "usphone": "tæsk",
-        "ukphone": "tɑːsk",
-        "trans": [
-            "n. 任务"
-        ]
-    },
-    {
-        "name": "politics",
-        "usphone": "ˈpɑːlətɪks",
-        "ukphone": "ˈpɒlətɪks",
-        "trans": [
-            "n. 政治"
-        ]
-    },
-    {
-        "name": "higher-up",
-        "trans": [
-            "n. 上级；高层人士"
-        ]
-    },
-    {
-        "name": "repercussion",
-        "usphone": "ˌriːpərˈkʌʃn",
-        "ukphone": "ˌriːpəˈkʌʃn",
-        "trans": [
-            "n. 后果,间接后果"
-        ]
-    },
-    {
-        "name": "participate",
-        "usphone": "pɑːrˈtɪsɪpeɪt",
-        "ukphone": "pɑːˈtɪsɪpeɪt",
-        "trans": [
-            "v. 参加, 参与"
-        ]
-    },
-    {
-        "name": "horizontal",
-        "usphone": "ˌhɔːrəˈzɑːntl",
-        "ukphone": "ˌhɒrɪˈzɒntl",
-        "trans": [
-            "adj. 水平的"
-        ]
-    },
-    {
-        "name": "throwback",
-        "usphone": "ˈθroʊbæk",
-        "ukphone": "ˈθrəʊbæk",
-        "trans": [
-            "n. 像过去存在过的人或事"
-        ]
-    },
-    {
-        "name": "underestimate",
-        "usphone": "ˌʌndərˈestɪmeɪt",
-        "ukphone": "ˌʌndərˈestɪmeɪt",
-        "trans": [
-            "vt. 低估"
-        ]
-    },
-    {
-        "name": "anachronism",
-        "usphone": "əˈnækrənɪzəm",
-        "ukphone": "əˈnækrənɪzəm",
-        "trans": [
-            "n. 过时的人(或风俗,思想)"
-        ]
-    },
-    {
-        "name": "autocrat",
-        "usphone": "ˈɔːtəkræt",
-        "ukphone": "ˈɔːtəkræt",
-        "trans": [
-            "n. 独裁者"
-        ]
-    },
-    {
-        "name": "drive",
-        "usphone": "draɪv",
-        "ukphone": "draɪv",
-        "trans": [
-            "n. 动力, 推动力"
-        ]
-    },
-    {
-        "name": "earn",
-        "usphone": "ɜːrn",
-        "ukphone": "ɜːn",
-        "trans": [
-            "v. 赚, 挣钱"
-        ]
-    },
-    {
-        "name": "empathy",
-        "usphone": "ˈempəθi",
-        "ukphone": "ˈempəθi",
-        "trans": [
-            "n. 换位思考"
-        ]
-    },
-    {
-        "name": "hardship",
-        "usphone": "ˈhɑːrdʃɪp",
-        "ukphone": "ˈhɑːdʃɪp",
-        "trans": [
-            "n. 困苦"
-        ]
-    },
-    {
-        "name": "hierarchy",
-        "usphone": "ˈhaɪərɑːrki",
-        "ukphone": "ˈhaɪərɑːki",
-        "trans": [
-            "n. 阶层"
-        ]
-    },
-    {
-        "name": "monetary",
-        "usphone": "ˈmʌnɪteri",
-        "ukphone": "ˈmʌnɪtri",
-        "trans": [
-            "adj. 钱的; 货币的"
-        ]
-    },
-    {
-        "name": "potential",
-        "usphone": "pəˈtenʃl",
-        "ukphone": "pəˈtenʃl",
-        "trans": [
-            "n. 可能性"
-        ]
-    },
-    {
-        "name": "mentor",
-        "usphone": "ˈmentɔːr",
-        "ukphone": "ˈmentɔː(r)",
-        "trans": [
-            "n. 有经验可信赖的顾问"
-        ]
-    },
-    {
-        "name": "development",
-        "usphone": "dɪˈveləpmənt",
-        "ukphone": "dɪˈveləpmənt",
-        "trans": [
-            "n. 发展；生长；开发"
-        ]
-    },
-    {
-        "name": "path",
-        "usphone": "pæθ",
-        "ukphone": "pɑːθ",
-        "trans": [
-            "n. 道路, 路"
-        ]
-    },
-    {
-        "name": "advance",
-        "usphone": "ədˈvæns",
-        "ukphone": "ədˈvɑːns",
-        "trans": [
-            "v. 促进, 改善, 加速"
-        ]
-    },
-    {
-        "name": "tailor",
-        "usphone": "ˈteɪlər",
-        "ukphone": "ˈteɪlə(r)",
-        "trans": [
-            "v. 裁制; 使合适; 修改; 做裁缝"
-        ]
-    },
-    {
-        "name": "charisma",
-        "usphone": "kəˈrɪzmə",
-        "ukphone": "kəˈrɪzmə",
-        "trans": [
-            "n. 个人魅力"
-        ]
-    },
-    {
-        "name": "deception",
-        "usphone": "dɪˈsepʃn",
-        "ukphone": "dɪˈsepʃn",
-        "trans": [
-            "n. 欺骗"
-        ]
-    },
-    {
-        "name": "just",
-        "usphone": "dʒʌst",
-        "ukphone": "dʒʌst",
-        "trans": [
-            "adj. 公道的, 公正的, 公平的"
-        ]
-    },
-    {
-        "name": "keen",
-        "usphone": "kiːn",
-        "ukphone": "kiːn",
-        "trans": [
-            "adj. 良好的, 敏锐的, 灵敏的, 敏捷的"
-        ]
-    },
-    {
-        "name": "fairness",
-        "usphone": "ˈfernəs",
-        "ukphone": "ˈfeənəs",
-        "trans": [
-            "n. 公平"
-        ]
-    },
-    {
-        "name": "approachable",
-        "usphone": "əˈproʊtʃəbl",
-        "ukphone": "əˈprəʊtʃəbl",
-        "trans": [
-            "adj. 随和的,可接近的"
-        ]
-    },
-    {
-        "name": "visionary",
-        "usphone": "ˈvɪʒəneri",
-        "ukphone": "ˈvɪʒənri",
-        "trans": [
-            "n. 空想家, 好幻想的人, 梦想者"
-        ]
-    },
-    {
-        "name": "fearless",
-        "usphone": "ˈfɪrləs",
-        "ukphone": "ˈfɪələs",
-        "trans": [
-            "adj. 不怕"
-        ]
-    },
-    {
-        "name": "inspiring",
-        "usphone": "ɪnˈspaɪərɪŋ",
-        "ukphone": "ɪnˈspaɪərɪŋ",
-        "trans": [
-            "adj. 令人振奋的, 激励人的, 鼓舞人心的"
-        ]
-    },
-    {
-        "name": "moral",
-        "usphone": "ˈmɔːrəl",
-        "ukphone": "ˈmɒrəl",
-        "trans": [
-            "adj. 道德(上)的"
-        ]
-    },
-    {
-        "name": "circumstance",
-        "usphone": "ˈsɜːrkəmstæns",
-        "ukphone": "ˈsɜːkəmstəns",
-        "trans": [
-            "n. 环境, 情况, 形式"
-        ]
-    },
-    {
-        "name": "persuade",
-        "usphone": "pərˈsweɪd",
-        "ukphone": "pəˈsweɪd",
-        "trans": [
-            "v. 劝说, 说服"
-        ]
-    },
-    {
-        "name": "connection",
-        "usphone": "kəˈnekʃn",
-        "ukphone": "kəˈnekʃn",
-        "trans": [
-            "n. 连接点, 接点"
-        ]
-    },
-    {
-        "name": "mute",
-        "usphone": "mjuːt",
-        "ukphone": "mjuːt",
-        "trans": [
-            "v. 使声音(尤指乐器声)减弱, 柔和"
-        ]
-    },
-    {
-        "name": "echo",
-        "usphone": "ˈekoʊ",
-        "ukphone": "ˈekəʊ",
-        "trans": [
-            "v. 呼应"
-        ]
-    },
-    {
-        "name": "type",
-        "usphone": "taɪp",
-        "ukphone": "taɪp",
-        "trans": [
-            "v. 打字"
-        ]
-    },
-    {
-        "name": "headset",
-        "usphone": "ˈhedset",
-        "ukphone": "ˈhedset",
-        "trans": [
-            "n. 耳机"
-        ]
-    },
-    {
-        "name": "attachment",
-        "usphone": "əˈtætʃmənt",
-        "ukphone": "əˈtætʃmənt",
-        "trans": [
-            "n. 爱慕"
-        ]
-    },
-    {
-        "name": "subject",
-        "usphone": "ˈsʌbdʒɪkt",
-        "ukphone": "ˈsʌbdʒɪkt",
-        "trans": [
-            "n. 主题"
-        ]
-    },
-    {
-        "name": "cc",
-        "usphone": "ˌsiːˈsiː",
-        "ukphone": "ˌsiːˈsiː",
-        "trans": [
-            "abbr. 副本"
-        ]
-    },
-    {
-        "name": "reply",
-        "usphone": "rɪˈplaɪ",
-        "ukphone": "rɪˈplaɪ",
-        "trans": [
-            "n. & v. 回复"
-        ]
-    },
-    {
-        "name": "emoticon",
-        "usphone": "ɪˈmoʊtɪkɑːn",
-        "ukphone": "ɪˈməʊtɪkɒn",
-        "trans": [
-            "n. 表情"
-        ]
-    },
-    {
-        "name": "model",
-        "usphone": "ˈmɑːdl",
-        "ukphone": "ˈmɒdl",
-        "trans": [
-            "n. 型号, 样式"
-        ]
-    },
-    {
-        "name": "retail",
-        "usphone": "ˈriːteɪl",
-        "ukphone": "ˈriːteɪl",
-        "trans": [
-            "n. & v. 零售; 零卖"
-        ]
-    },
-    {
-        "name": "bulk",
-        "usphone": "bʌlk",
-        "ukphone": "bʌlk",
-        "trans": [
-            "n. 大块,主体"
-        ]
-    },
-    {
-        "name": "discount",
-        "usphone": "ˈdɪskaʊnt",
-        "ukphone": "ˈdɪskaʊnt",
-        "trans": [
-            "n. 折扣"
-        ]
-    },
-    {
-        "name": "unit",
-        "usphone": "ˈjuːnɪt",
-        "ukphone": "ˈjuːnɪt",
-        "trans": [
-            "n. 单位"
-        ]
-    },
-    {
-        "name": "vendor",
-        "usphone": "ˈvendər",
-        "ukphone": "ˈvendə(r)",
-        "trans": [
-            "n. 小贩; 推销员"
-        ]
-    },
-    {
-        "name": "margin",
-        "usphone": "ˈmɑːrdʒən",
-        "ukphone": "ˈmɑːdʒɪn",
-        "trans": [
-            "n. 页边空白处"
-        ]
-    },
-    {
-        "name": "gesture",
-        "usphone": "ˈdʒestʃər",
-        "ukphone": "ˈdʒestʃə(r)",
-        "trans": [
-            "n. 手势"
-        ]
-    },
-    {
-        "name": "cultural",
-        "usphone": "ˈkʌltʃərəl",
-        "ukphone": "ˈkʌltʃərəl",
-        "trans": [
-            "adj. 文化的"
-        ]
-    },
-    {
-        "name": "sensitivity",
-        "usphone": "ˌsensəˈtɪvəti",
-        "ukphone": "ˌsensəˈtɪvəti",
-        "trans": [
-            "n. (话题等)棘手、敏感、容易引起纷争"
-        ]
-    },
-    {
-        "name": "point",
-        "usphone": "pɔɪnt",
-        "ukphone": "pɔɪnt",
-        "trans": [
-            "v. 指向, 指"
-        ]
-    },
-    {
-        "name": "comfortable",
-        "usphone": "ˈkʌmftəbl",
-        "ukphone": "ˈkʌmftəbl",
-        "trans": [
-            "adj. 自在的, 无忧无虑的"
-        ]
-    },
-    {
-        "name": "silence",
-        "usphone": "ˈsaɪləns",
-        "ukphone": "ˈsaɪləns",
-        "trans": [
-            "n. 寂静"
-        ]
-    },
-    {
-        "name": "indirect",
-        "usphone": "ˌɪndəˈrekt",
-        "ukphone": "ˌɪndəˈrekt",
-        "trans": [
-            "adj. 间接的"
-        ]
-    },
-    {
-        "name": "communication",
-        "usphone": "kəˌmjuːnɪˈkeɪʃn",
-        "ukphone": "kəˌmjuːnɪˈkeɪʃn",
-        "trans": [
-            "n. 交流, 交际"
-        ]
-    },
-    {
-        "name": "forward",
-        "usphone": "ˈfɔːrwərd",
-        "ukphone": "ˈfɔːwəd",
-        "trans": [
-            "vt. 运送"
-        ]
-    },
-    {
-        "name": "hesitate",
-        "usphone": "ˈhezɪteɪt",
-        "ukphone": "ˈhezɪteɪt",
-        "trans": [
-            "v. 踌躇"
-        ]
-    },
-    {
-        "name": "concern",
-        "usphone": "kənˈsɜːrn",
-        "ukphone": "kənˈsɜːn",
-        "trans": [
-            "n. 关注的事"
-        ]
-    },
-    {
-        "name": "consider",
-        "usphone": "kənˈsɪdər",
-        "ukphone": "kənˈsɪdə(r)",
-        "trans": [
-            "v. 考虑"
-        ]
-    },
-    {
-        "name": "reassure",
-        "usphone": "ˌriːəˈʃʊr",
-        "ukphone": "ˌriːəˈʃʊə(r)",
-        "trans": [
-            "v. 消除某人的恐惧或疑虑; 恢复某人的信心; 使某人放心"
-        ]
-    },
-    {
-        "name": "blunder",
-        "usphone": "ˈblʌndər",
-        "ukphone": "ˈblʌndə(r)",
-        "trans": [
-            "n. 愚蠢的错误,笨拙的错误"
-        ]
-    },
-    {
-        "name": "ashamed",
-        "usphone": "əˈʃeɪmd",
-        "ukphone": "əˈʃeɪmd",
-        "trans": [
-            "adj. 惭愧的, 羞耻的, 不要意思的"
-        ]
-    },
-    {
-        "name": "idiot",
-        "usphone": "ˈɪdiət",
-        "ukphone": "ˈɪdiət",
-        "trans": [
-            "n. 白痴"
-        ]
-    },
-    {
-        "name": "awkward",
-        "usphone": "ˈɔːkwərd",
-        "ukphone": "ˈɔːkwəd",
-        "trans": [
-            "adj. 尴尬的, 不合适的, 棘手的"
-        ]
-    },
-    {
-        "name": "ordinarily",
-        "usphone": "ˌɔːrdnˈerəli",
-        "ukphone": "ˈɔːdnrəli",
-        "trans": [
-            "adv. 通常, 大概, 普通"
-        ]
-    },
-    {
-        "name": "aspiration",
-        "usphone": "ˌæspəˈreɪʃn",
-        "ukphone": "ˌæspəˈreɪʃn",
-        "trans": [
-            "n. 抱负,野心"
-        ]
-    },
-    {
-        "name": "offensive",
-        "usphone": "əˈfensɪv",
-        "ukphone": "əˈfensɪv",
-        "trans": [
-            "adj. 冒犯的, 得罪人的, 唐突的, 无礼的"
-        ]
-    },
-    {
-        "name": "embarrassed",
-        "usphone": "ɪmˈbærəst",
-        "ukphone": "ɪmˈbærəst",
-        "trans": [
-            "adj. 感到尴尬的"
-        ]
-    },
-    {
-        "name": "support",
-        "usphone": "səˈpɔːrt",
-        "ukphone": "səˈpɔːt",
-        "trans": [
-            "n. & v. 支持"
-        ]
-    },
-    {
-        "name": "careless",
-        "usphone": "ˈkerləs",
-        "ukphone": "ˈkeələs",
-        "trans": [
-            "adj. 粗心的, 大意的"
-        ]
-    },
-    {
-        "name": "rude",
-        "usphone": "ruːd",
-        "ukphone": "ruːd",
-        "trans": [
-            "adj. 粗鲁的"
-        ]
-    },
-    {
-        "name": "inappropriate",
-        "usphone": "ˌɪnəˈproʊpriət",
-        "ukphone": "ˌɪnəˈprəʊpriət",
-        "trans": [
-            "adj. (对某人[某事物])不恰当的, 不适合的"
-        ]
-    },
-    {
-        "name": "criticize",
-        "usphone": "ˈkrɪtɪsaɪz",
-        "ukphone": "ˈkrɪtɪsaɪz",
-        "trans": [
-            "v. 批评, 抨击"
-        ]
-    },
-    {
-        "name": "hard",
-        "usphone": "hɑːrd",
-        "ukphone": "hɑːd",
-        "trans": [
-            "adj. 寒冷的, 恶劣的"
-        ]
-    },
-    {
-        "name": "right",
-        "usphone": "raɪt",
-        "ukphone": "raɪt",
-        "trans": [
-            "n. 权利"
-        ]
-    },
-    {
-        "name": "apologize",
-        "usphone": "əˈpɑːlədʒaɪz",
-        "ukphone": "əˈpɒlədʒaɪz",
-        "trans": [
-            "v. 道歉"
-        ]
-    },
-    {
-        "name": "sincere",
-        "usphone": "sɪnˈsɪr",
-        "ukphone": "sɪnˈsɪə(r)",
-        "trans": [
-            "adj. 真诚的, 诚挚的, 真实的"
-        ]
-    },
-    {
-        "name": "forgive",
-        "usphone": "fərˈɡɪv",
-        "ukphone": "fəˈɡɪv",
-        "trans": [
-            "v. 原谅, 饶恕"
-        ]
-    },
-    {
-        "name": "unacceptable",
-        "usphone": "ˌʌnəkˈseptəbl",
-        "ukphone": "ˌʌnəkˈseptəbl",
-        "trans": [
-            "adj. 难以接受的, 不受欢迎的"
-        ]
-    },
-    {
-        "name": "stupid",
-        "usphone": "ˈstuːpɪd",
-        "ukphone": "ˈstjuːpɪd",
-        "trans": [
-            "adj. 愚蠢的, 笨的, 迟钝的, 麻木的, 无知觉的"
-        ]
-    },
-    {
-        "name": "appropriate",
-        "usphone": "əˈproʊpriət",
-        "ukphone": "əˈprəʊpriət",
-        "trans": [
-            "adj. 合适的, 适当的"
-        ]
-    },
-    {
-        "name": "excuse",
-        "usphone": "ɪkˈskjuːs",
-        "ukphone": "ɪkˈskjuːs",
-        "trans": [
-            "n. 借口"
-        ]
-    },
-    {
-        "name": "beyond",
-        "usphone": "bɪˈjɑːnd",
-        "ukphone": "bɪˈjɒnd",
-        "trans": [
-            "prep. 在 较远的一边, 超越"
-        ]
-    },
-    {
-        "name": "tough",
-        "usphone": "tʌf",
-        "ukphone": "tʌf",
-        "trans": [
-            "adj. 困难的, 棘手的"
-        ]
-    },
-    {
-        "name": "regret",
-        "usphone": "rɪˈɡret",
-        "ukphone": "rɪˈɡret",
-        "trans": [
-            "n. & v. 遗憾"
-        ]
-    },
-    {
-        "name": "blood",
-        "usphone": "blʌd",
-        "ukphone": "blʌd",
-        "trans": [
-            "n. 血"
-        ]
-    },
-    {
-        "name": "nope",
-        "usphone": "noʊp",
-        "ukphone": "nəʊp",
-        "trans": [
-            "adv. 不,不是,没有"
-        ]
-    },
-    {
-        "name": "double",
-        "usphone": "ˈdʌbl",
-        "ukphone": "ˈdʌbl",
-        "trans": [
-            "adj. 两人的"
-        ]
-    },
-    {
-        "name": "suite",
-        "usphone": "swiːt",
-        "ukphone": "swiːt",
-        "trans": [
-            "n. 套房"
-        ]
-    },
-    {
-        "name": "king-size",
-        "trans": [
-            "adj. 特长且大的, 加长型的"
-        ]
-    },
-    {
-        "name": "queen-size",
-        "trans": [
-            "adj. 大号的"
-        ]
-    },
-    {
-        "name": "executive",
-        "usphone": "ɪɡˈzekjətɪv",
-        "ukphone": "ɪɡˈzekjətɪv",
-        "trans": [
-            "adj. 管理的, 行政的"
-        ]
-    },
-    {
-        "name": "complimentary",
-        "usphone": "ˌkɑːmplɪˈmentri",
-        "ukphone": "ˌkɒmplɪˈmentri",
-        "trans": [
-            "adj. 赞赏的,恭维的,表示敬意的"
-        ]
-    },
-    {
-        "name": "classic",
-        "usphone": "ˈklæsɪk",
-        "ukphone": "ˈklæsɪk",
-        "trans": [
-            "adj. 古典的"
-        ]
-    },
-    {
-        "name": "deposit",
-        "usphone": "dɪˈpɑːzɪt",
-        "ukphone": "dɪˈpɒzɪt",
-        "trans": [
-            "n. 保证金"
-        ]
-    },
-    {
-        "name": "minibar",
-        "usphone": "ˈmɪnibɑːr",
-        "ukphone": "ˈmɪnibɑː(r)",
-        "trans": [
-            "n. 迷你冰箱"
-        ]
-    },
-    {
-        "name": "long-distance",
-        "trans": [
-            "adj. 长途的"
-        ],
-        "usphone": "ˌlɔːŋ ˈdɪstəns",
-        "ukphone": "ˌlɒŋ ˈdɪstəns"
-    },
-    {
-        "name": "incidental",
-        "usphone": "ˌɪnsɪˈdentl",
-        "ukphone": "ˌɪnsɪˈdentl",
-        "trans": [
-            "adj. 偶然的;附带的"
-        ]
-    },
-    {
-        "name": "charge",
-        "usphone": "tʃɑːrdʒ",
-        "ukphone": "tʃɑːdʒ",
-        "trans": [
-            "n. 费用"
-        ]
-    },
-    {
-        "name": "broken",
-        "usphone": "ˈbroʊkən",
-        "ukphone": "ˈbrəʊkən",
-        "trans": [
-            "adj. 被破坏的, 受伤的, 断裂的"
-        ]
-    },
-    {
-        "name": "thermostat",
-        "usphone": "ˈθɜːrməstæt",
-        "ukphone": "ˈθɜːməstæt",
-        "trans": [
-            "n. 恒温器,定温器"
-        ]
-    },
-    {
-        "name": "detector",
-        "usphone": "dɪˈtektər",
-        "ukphone": "dɪˈtektə(r)",
-        "trans": [
-            "n. 探测器"
-        ]
-    },
-    {
-        "name": "sheet",
-        "usphone": "ʃiːt",
-        "ukphone": "ʃiːt",
-        "trans": [
-            "n. 床单"
-        ]
-    },
-    {
-        "name": "dirty",
-        "usphone": "ˈdɜːrti",
-        "ukphone": "ˈdɜːti",
-        "trans": [
-            "adj. 脏的"
-        ]
-    },
-    {
-        "name": "stain",
-        "usphone": "steɪn",
-        "ukphone": "steɪn",
-        "trans": [
-            "n. 斑点,污点"
-        ]
-    },
-    {
-        "name": "carpet",
-        "usphone": "ˈkɑːrpɪt",
-        "ukphone": "ˈkɑːpɪt",
-        "trans": [
-            "n. 地毯"
-        ]
-    },
-    {
-        "name": "option",
-        "usphone": "ˈɑːpʃn",
-        "ukphone": "ˈɒpʃn",
-        "trans": [
-            "n. 选择, 选择权, 选择自由"
-        ]
-    },
-    {
-        "name": "concierge",
-        "usphone": "kɔːnˈsjerʒ",
-        "ukphone": "ˈkɒnsieəʒ",
-        "trans": [
-            "n. (欧洲的)旅馆服务台职员"
-        ]
-    },
-    {
-        "name": "upscale",
-        "usphone": "ˌʌpˈskeɪl",
-        "ukphone": "ˌʌpˈskeɪl",
-        "trans": [
-            "adj. 高消费的, 高端的"
-        ]
-    },
-    {
-        "name": "amenity",
-        "usphone": "əˈmenəti",
-        "ukphone": "əˈmiːnəti",
-        "trans": [
-            "n. 生活便利设施"
-        ]
-    },
-    {
-        "name": "attentive",
-        "usphone": "əˈtentɪv",
-        "ukphone": "əˈtentɪv",
-        "trans": [
-            "adj. 专注的"
-        ]
-    },
-    {
-        "name": "spacious",
-        "usphone": "ˈspeɪʃəs",
-        "ukphone": "ˈspeɪʃəs",
-        "trans": [
-            "adj. 宽敞的"
-        ]
-    },
-    {
-        "name": "luxurious",
-        "usphone": "lʌɡˈʒʊriəs",
-        "ukphone": "lʌɡˈʒʊəriəs",
-        "trans": [
-            "adj. 奢侈的,极舒适的"
-        ]
-    },
-    {
-        "name": "incompetent",
-        "usphone": "ɪnˈkɑːmpɪtənt",
-        "ukphone": "ɪnˈkɒmpɪtənt",
-        "trans": [
-            "adj. 无能力的, 不称职的"
-        ]
-    },
-    {
-        "name": "cleanliness",
-        "usphone": "ˈklenlinəs",
-        "ukphone": "ˈklenlinəs",
-        "trans": [
-            "n. 清洁"
-        ]
-    },
-    {
-        "name": "quitter",
-        "usphone": "ˈkwɪtər",
-        "ukphone": "ˈkwɪtə(r)",
-        "trans": [
-            "n. 轻言放弃的人,无志气的人,懦夫"
-        ]
-    }
+  {
+    "name": "platitude",
+    "usphone": "ˈplætɪtuːd",
+    "ukphone": "ˈplætɪtjuːd",
+    "trans": [
+      "n. 陈词滥调,老调重弹"
+    ]
+  },
+  {
+    "name": "sympathy",
+    "usphone": "ˈsɪmpəθi",
+    "ukphone": "ˈsɪmpəθi",
+    "trans": [
+      "n. 同情, 同情心"
+    ]
+  },
+  {
+    "name": "funeral",
+    "usphone": "ˈfjuːnərəl",
+    "ukphone": "ˈfjuːnərəl",
+    "trans": [
+      "n. 葬礼"
+    ]
+  },
+  {
+    "name": "condolence",
+    "usphone": "kənˈdoʊləns",
+    "ukphone": "kənˈdəʊləns",
+    "trans": [
+      "n. 吊唁;慰唁"
+    ]
+  },
+  {
+    "name": "favor",
+    "trans": [
+      "n. 帮助, 帮忙"
+    ],
+    "usphone": "'fevɚ",
+    "ukphone": "'feɪvər"
+  },
+  {
+    "name": "inappropriate",
+    "usphone": "ˌɪnəˈproʊpriət",
+    "ukphone": "ˌɪnəˈprəʊpriət",
+    "trans": [
+      "adj. (对某人[某事物])不恰当的, 不适合的"
+    ]
+  },
+  {
+    "name": "acceptable",
+    "usphone": "əkˈseptəbl",
+    "ukphone": "əkˈseptəbl",
+    "trans": [
+      "adj. 可接受的"
+    ]
+  },
+  {
+    "name": "criticism",
+    "usphone": "ˈkrɪtɪsɪzəm",
+    "ukphone": "ˈkrɪtɪsɪzəm",
+    "trans": [
+      "n. 批评, 指责"
+    ]
+  },
+  {
+    "name": "direct",
+    "usphone": "dəˈrekt",
+    "ukphone": "dəˈrekt",
+    "trans": [
+      "adj. 直截了当的"
+    ]
+  },
+  {
+    "name": "respect",
+    "usphone": "rɪˈspekt",
+    "ukphone": "rɪˈspekt",
+    "trans": [
+      "n. 敬重, 尊敬, 尊重, 重视, 注重, 敬意"
+    ]
+  },
+  {
+    "name": "joke",
+    "usphone": "dʒoʊk",
+    "ukphone": "dʒəʊk",
+    "trans": [
+      "v. 开玩笑, 戏弄"
+    ]
+  },
+  {
+    "name": "physical",
+    "usphone": "ˈfɪzɪkl",
+    "ukphone": "ˈfɪzɪkl",
+    "trans": [
+      "adj. 身体的"
+    ]
+  },
+  {
+    "name": "contact",
+    "usphone": "ˈkɑːntækt",
+    "ukphone": "ˈkɒntækt",
+    "trans": [
+      "n. & v. 接触"
+    ]
+  },
+  {
+    "name": "hug",
+    "usphone": "hʌɡ",
+    "ukphone": "hʌɡ",
+    "trans": [
+      "n. & v. 拥抱"
+    ]
+  },
+  {
+    "name": "slap",
+    "usphone": "slæp",
+    "ukphone": "slæp",
+    "trans": [
+      "v. 拍击,掌击,掴"
+    ]
+  },
+  {
+    "name": "back",
+    "usphone": "bæk",
+    "ukphone": "bæk",
+    "trans": [
+      "n. 背部, 后背"
+    ]
+  },
+  {
+    "name": "handshake",
+    "usphone": "ˈhændʃeɪk",
+    "ukphone": "ˈhændʃeɪk",
+    "trans": [
+      "n. 握手"
+    ]
+  },
+  {
+    "name": "consider",
+    "usphone": "kənˈsɪdər",
+    "ukphone": "kənˈsɪdə(r)",
+    "trans": [
+      "v. 考虑"
+    ]
+  },
+  {
+    "name": "common",
+    "usphone": "ˈkɑːmən",
+    "ukphone": "ˈkɒmən",
+    "trans": [
+      "adj. 普通的, 一般的"
+    ]
+  },
+  {
+    "name": "pleasure",
+    "usphone": "ˈpleʒər",
+    "ukphone": "ˈpleʒə(r)",
+    "trans": [
+      "n. 愉快, 高兴, 乐事, 满足, 乐趣"
+    ]
+  },
+  {
+    "name": "lack",
+    "usphone": "læk",
+    "ukphone": "læk",
+    "trans": [
+      "n. & v. 欠缺, 没有, 不足"
+    ]
+  },
+  {
+    "name": "cleanliness",
+    "usphone": "ˈklenlinəs",
+    "ukphone": "ˈklenlinəs",
+    "trans": [
+      "n. 清洁"
+    ]
+  },
+  {
+    "name": "disruptive",
+    "usphone": "dɪsˈrʌptɪv",
+    "ukphone": "dɪsˈrʌptɪv",
+    "trans": [
+      "adj. 破坏性"
+    ]
+  },
+  {
+    "name": "noise",
+    "usphone": "nɔɪz",
+    "ukphone": "nɔɪz",
+    "trans": [
+      "n. 噪音, 喧闹声"
+    ]
+  },
+  {
+    "name": "courtesy",
+    "usphone": "ˈkɜːrtəsi",
+    "ukphone": "ˈkɜːtəsi",
+    "trans": [
+      "n. 礼貌; 客气"
+    ]
+  },
+  {
+    "name": "express",
+    "usphone": "ɪkˈspres",
+    "ukphone": "ɪkˈspres",
+    "trans": [
+      "v. 表达, 传达"
+    ]
+  },
+  {
+    "name": "fond",
+    "usphone": "fɑːnd",
+    "ukphone": "fɒnd",
+    "trans": [
+      "adj. 溺爱的, 喜欢的"
+    ]
+  },
+  {
+    "name": "incorporate",
+    "usphone": "ɪnˈkɔːrpəreɪt",
+    "ukphone": "ɪnˈkɔːpəreɪt",
+    "trans": [
+      "vt. 把…合并,使并入"
+    ]
+  },
+  {
+    "name": "promote",
+    "usphone": "prəˈmoʊt",
+    "ukphone": "prəˈməʊt",
+    "trans": [
+      "vt. 促进, 提升"
+    ]
+  },
+  {
+    "name": "teamwork",
+    "usphone": "ˈtiːmwɜːrk",
+    "ukphone": "ˈtiːmwɜːk",
+    "trans": [
+      "n. 合作,协同工作"
+    ]
+  },
+  {
+    "name": "principle",
+    "usphone": "ˈprɪnsəpl",
+    "ukphone": "ˈprɪnsəpl",
+    "trans": [
+      "n. 原则, 主义, 原理, 信条"
+    ]
+  },
+  {
+    "name": "core",
+    "usphone": "kɔːr",
+    "ukphone": "kɔː(r)",
+    "trans": [
+      "adj. 重点的，重要的"
+    ]
+  },
+  {
+    "name": "value",
+    "usphone": "ˈvæljuː",
+    "ukphone": "ˈvæljuː",
+    "trans": [
+      "n. 价值观"
+    ]
+  },
+  {
+    "name": "adventurous",
+    "usphone": "ədˈventʃərəs",
+    "ukphone": "ədˈventʃərəs",
+    "trans": [
+      "adj. 爱冒险的,胆子大的"
+    ]
+  },
+  {
+    "name": "ethic",
+    "usphone": "ˈeθɪk",
+    "ukphone": "ˈeθɪk",
+    "trans": [
+      "n. 伦理"
+    ]
+  },
+  {
+    "name": "passionate",
+    "usphone": "ˈpæʃənət",
+    "ukphone": "ˈpæʃənət",
+    "trans": [
+      "adj. 热情的, 激情的, 易怒的"
+    ]
+  },
+  {
+    "name": "honesty",
+    "usphone": "ˈɑːnəsti",
+    "ukphone": "ˈɒnəsti",
+    "trans": [
+      "n. 诚实"
+    ]
+  },
+  {
+    "name": "quality",
+    "usphone": "ˈkwɑːləti",
+    "ukphone": "ˈkwɒləti",
+    "trans": [
+      "n. 质量, 品质"
+    ]
+  },
+  {
+    "name": "humility",
+    "usphone": "hjuːˈmɪləti",
+    "ukphone": "hjuːˈmɪləti",
+    "trans": [
+      "n. 谦逊"
+    ]
+  },
+  {
+    "name": "corporate",
+    "usphone": "ˈkɔːrpərət",
+    "ukphone": "ˈkɔːpərət",
+    "trans": [
+      "adj. 公司的,社团的"
+    ]
+  },
+  {
+    "name": "headquarters",
+    "usphone": "ˈhedkwɔːrtərz",
+    "ukphone": "ˌhedˈkwɔːtəz",
+    "trans": [
+      "n. 司令部"
+    ]
+  },
+  {
+    "name": "branch",
+    "usphone": "bræntʃ",
+    "ukphone": "brɑːntʃ",
+    "trans": [
+      "n. (机构, 企业)分部, 部门"
+    ]
+  },
+  {
+    "name": "vertical",
+    "usphone": "ˈvɜːrtɪkl",
+    "ukphone": "ˈvɜːtɪkl",
+    "trans": [
+      "adj. 垂直的, 直立的, 纵向的"
+    ]
+  },
+  {
+    "name": "rigid",
+    "usphone": "ˈrɪdʒɪd",
+    "ukphone": "ˈrɪdʒɪd",
+    "trans": [
+      "adj. 严格的; 坚强的; 不变的"
+    ]
+  },
+  {
+    "name": "restructure",
+    "usphone": "ˌriːˈstrʌktʃər",
+    "ukphone": "ˌriːˈstrʌktʃə(r)",
+    "trans": [
+      "v. 重组, 改组"
+    ]
+  },
+  {
+    "name": "top-heavy",
+    "trans": [
+      "adj. 头重脚轻的"
+    ],
+    "usphone": "ˌtɑp ˈhɛvi",
+    "ukphone": "ˌtɒp ˈhɛvi"
+  },
+  {
+    "name": "flatten",
+    "usphone": "ˈflætn",
+    "ukphone": "ˈflætn",
+    "trans": [
+      "v. 弄平，使变平"
+    ]
+  },
+  {
+    "name": "hierarchy",
+    "usphone": "ˈhaɪərɑːrki",
+    "ukphone": "ˈhaɪərɑːki",
+    "trans": [
+      "n. 阶层"
+    ]
+  },
+  {
+    "name": "mission",
+    "usphone": "ˈmɪʃn",
+    "ukphone": "ˈmɪʃn",
+    "trans": [
+      "n. 责任,使命"
+    ]
+  },
+  {
+    "name": "statement",
+    "usphone": "ˈsteɪtmənt",
+    "ukphone": "ˈsteɪtmənt",
+    "trans": [
+      "n. 陈述, 声明, 说法"
+    ]
+  },
+  {
+    "name": "task",
+    "usphone": "tæsk",
+    "ukphone": "tɑːsk",
+    "trans": [
+      "n. 任务"
+    ]
+  },
+  {
+    "name": "politics",
+    "usphone": "ˈpɑːlətɪks",
+    "ukphone": "ˈpɒlətɪks",
+    "trans": [
+      "n. 政治"
+    ]
+  },
+  {
+    "name": "higher-up",
+    "trans": [
+      "n. 上级；高层人士"
+    ],
+    "usphone": "ˌhaɪɚˈʌp",
+    "ukphone": "ˌhaɪərˈʌp"
+  },
+  {
+    "name": "repercussion",
+    "usphone": "ˌriːpərˈkʌʃn",
+    "ukphone": "ˌriːpəˈkʌʃn",
+    "trans": [
+      "n. 后果,间接后果"
+    ]
+  },
+  {
+    "name": "participate",
+    "usphone": "pɑːrˈtɪsɪpeɪt",
+    "ukphone": "pɑːˈtɪsɪpeɪt",
+    "trans": [
+      "v. 参加, 参与"
+    ]
+  },
+  {
+    "name": "horizontal",
+    "usphone": "ˌhɔːrəˈzɑːntl",
+    "ukphone": "ˌhɒrɪˈzɒntl",
+    "trans": [
+      "adj. 水平的"
+    ]
+  },
+  {
+    "name": "throwback",
+    "usphone": "ˈθroʊbæk",
+    "ukphone": "ˈθrəʊbæk",
+    "trans": [
+      "n. 像过去存在过的人或事"
+    ]
+  },
+  {
+    "name": "underestimate",
+    "usphone": "ˌʌndərˈestɪmeɪt",
+    "ukphone": "ˌʌndərˈestɪmeɪt",
+    "trans": [
+      "vt. 低估"
+    ]
+  },
+  {
+    "name": "anachronism",
+    "usphone": "əˈnækrənɪzəm",
+    "ukphone": "əˈnækrənɪzəm",
+    "trans": [
+      "n. 过时的人(或风俗,思想)"
+    ]
+  },
+  {
+    "name": "autocrat",
+    "usphone": "ˈɔːtəkræt",
+    "ukphone": "ˈɔːtəkræt",
+    "trans": [
+      "n. 独裁者"
+    ]
+  },
+  {
+    "name": "drive",
+    "usphone": "draɪv",
+    "ukphone": "draɪv",
+    "trans": [
+      "n. 动力, 推动力"
+    ]
+  },
+  {
+    "name": "earn",
+    "usphone": "ɜːrn",
+    "ukphone": "ɜːn",
+    "trans": [
+      "v. 赚, 挣钱"
+    ]
+  },
+  {
+    "name": "empathy",
+    "usphone": "ˈempəθi",
+    "ukphone": "ˈempəθi",
+    "trans": [
+      "n. 换位思考"
+    ]
+  },
+  {
+    "name": "hardship",
+    "usphone": "ˈhɑːrdʃɪp",
+    "ukphone": "ˈhɑːdʃɪp",
+    "trans": [
+      "n. 困苦"
+    ]
+  },
+  {
+    "name": "hierarchy",
+    "usphone": "ˈhaɪərɑːrki",
+    "ukphone": "ˈhaɪərɑːki",
+    "trans": [
+      "n. 阶层"
+    ]
+  },
+  {
+    "name": "monetary",
+    "usphone": "ˈmʌnɪteri",
+    "ukphone": "ˈmʌnɪtri",
+    "trans": [
+      "adj. 钱的; 货币的"
+    ]
+  },
+  {
+    "name": "potential",
+    "usphone": "pəˈtenʃl",
+    "ukphone": "pəˈtenʃl",
+    "trans": [
+      "n. 可能性"
+    ]
+  },
+  {
+    "name": "mentor",
+    "usphone": "ˈmentɔːr",
+    "ukphone": "ˈmentɔː(r)",
+    "trans": [
+      "n. 有经验可信赖的顾问"
+    ]
+  },
+  {
+    "name": "development",
+    "usphone": "dɪˈveləpmənt",
+    "ukphone": "dɪˈveləpmənt",
+    "trans": [
+      "n. 发展；生长；开发"
+    ]
+  },
+  {
+    "name": "path",
+    "usphone": "pæθ",
+    "ukphone": "pɑːθ",
+    "trans": [
+      "n. 道路, 路"
+    ]
+  },
+  {
+    "name": "advance",
+    "usphone": "ədˈvæns",
+    "ukphone": "ədˈvɑːns",
+    "trans": [
+      "v. 促进, 改善, 加速"
+    ]
+  },
+  {
+    "name": "tailor",
+    "usphone": "ˈteɪlər",
+    "ukphone": "ˈteɪlə(r)",
+    "trans": [
+      "v. 裁制; 使合适; 修改; 做裁缝"
+    ]
+  },
+  {
+    "name": "charisma",
+    "usphone": "kəˈrɪzmə",
+    "ukphone": "kəˈrɪzmə",
+    "trans": [
+      "n. 个人魅力"
+    ]
+  },
+  {
+    "name": "deception",
+    "usphone": "dɪˈsepʃn",
+    "ukphone": "dɪˈsepʃn",
+    "trans": [
+      "n. 欺骗"
+    ]
+  },
+  {
+    "name": "just",
+    "usphone": "dʒʌst",
+    "ukphone": "dʒʌst",
+    "trans": [
+      "adj. 公道的, 公正的, 公平的"
+    ]
+  },
+  {
+    "name": "keen",
+    "usphone": "kiːn",
+    "ukphone": "kiːn",
+    "trans": [
+      "adj. 良好的, 敏锐的, 灵敏的, 敏捷的"
+    ]
+  },
+  {
+    "name": "fairness",
+    "usphone": "ˈfernəs",
+    "ukphone": "ˈfeənəs",
+    "trans": [
+      "n. 公平"
+    ]
+  },
+  {
+    "name": "approachable",
+    "usphone": "əˈproʊtʃəbl",
+    "ukphone": "əˈprəʊtʃəbl",
+    "trans": [
+      "adj. 随和的,可接近的"
+    ]
+  },
+  {
+    "name": "visionary",
+    "usphone": "ˈvɪʒəneri",
+    "ukphone": "ˈvɪʒənri",
+    "trans": [
+      "n. 空想家, 好幻想的人, 梦想者"
+    ]
+  },
+  {
+    "name": "fearless",
+    "usphone": "ˈfɪrləs",
+    "ukphone": "ˈfɪələs",
+    "trans": [
+      "adj. 不怕"
+    ]
+  },
+  {
+    "name": "inspiring",
+    "usphone": "ɪnˈspaɪərɪŋ",
+    "ukphone": "ɪnˈspaɪərɪŋ",
+    "trans": [
+      "adj. 令人振奋的, 激励人的, 鼓舞人心的"
+    ]
+  },
+  {
+    "name": "moral",
+    "usphone": "ˈmɔːrəl",
+    "ukphone": "ˈmɒrəl",
+    "trans": [
+      "adj. 道德(上)的"
+    ]
+  },
+  {
+    "name": "circumstance",
+    "usphone": "ˈsɜːrkəmstæns",
+    "ukphone": "ˈsɜːkəmstəns",
+    "trans": [
+      "n. 环境, 情况, 形式"
+    ]
+  },
+  {
+    "name": "persuade",
+    "usphone": "pərˈsweɪd",
+    "ukphone": "pəˈsweɪd",
+    "trans": [
+      "v. 劝说, 说服"
+    ]
+  },
+  {
+    "name": "connection",
+    "usphone": "kəˈnekʃn",
+    "ukphone": "kəˈnekʃn",
+    "trans": [
+      "n. 连接点, 接点"
+    ]
+  },
+  {
+    "name": "mute",
+    "usphone": "mjuːt",
+    "ukphone": "mjuːt",
+    "trans": [
+      "v. 使声音(尤指乐器声)减弱, 柔和"
+    ]
+  },
+  {
+    "name": "echo",
+    "usphone": "ˈekoʊ",
+    "ukphone": "ˈekəʊ",
+    "trans": [
+      "v. 呼应"
+    ]
+  },
+  {
+    "name": "type",
+    "usphone": "taɪp",
+    "ukphone": "taɪp",
+    "trans": [
+      "v. 打字"
+    ]
+  },
+  {
+    "name": "headset",
+    "usphone": "ˈhedset",
+    "ukphone": "ˈhedset",
+    "trans": [
+      "n. 耳机"
+    ]
+  },
+  {
+    "name": "attachment",
+    "usphone": "əˈtætʃmənt",
+    "ukphone": "əˈtætʃmənt",
+    "trans": [
+      "n. 爱慕"
+    ]
+  },
+  {
+    "name": "subject",
+    "usphone": "ˈsʌbdʒɪkt",
+    "ukphone": "ˈsʌbdʒɪkt",
+    "trans": [
+      "n. 主题"
+    ]
+  },
+  {
+    "name": "cc",
+    "usphone": "ˌsiːˈsiː",
+    "ukphone": "ˌsiːˈsiː",
+    "trans": [
+      "abbr. 副本"
+    ]
+  },
+  {
+    "name": "reply",
+    "usphone": "rɪˈplaɪ",
+    "ukphone": "rɪˈplaɪ",
+    "trans": [
+      "n. & v. 回复"
+    ]
+  },
+  {
+    "name": "emoticon",
+    "usphone": "ɪˈmoʊtɪkɑːn",
+    "ukphone": "ɪˈməʊtɪkɒn",
+    "trans": [
+      "n. 表情"
+    ]
+  },
+  {
+    "name": "model",
+    "usphone": "ˈmɑːdl",
+    "ukphone": "ˈmɒdl",
+    "trans": [
+      "n. 型号, 样式"
+    ]
+  },
+  {
+    "name": "retail",
+    "usphone": "ˈriːteɪl",
+    "ukphone": "ˈriːteɪl",
+    "trans": [
+      "n. & v. 零售; 零卖"
+    ]
+  },
+  {
+    "name": "bulk",
+    "usphone": "bʌlk",
+    "ukphone": "bʌlk",
+    "trans": [
+      "n. 大块,主体"
+    ]
+  },
+  {
+    "name": "discount",
+    "usphone": "ˈdɪskaʊnt",
+    "ukphone": "ˈdɪskaʊnt",
+    "trans": [
+      "n. 折扣"
+    ]
+  },
+  {
+    "name": "unit",
+    "usphone": "ˈjuːnɪt",
+    "ukphone": "ˈjuːnɪt",
+    "trans": [
+      "n. 单位"
+    ]
+  },
+  {
+    "name": "vendor",
+    "usphone": "ˈvendər",
+    "ukphone": "ˈvendə(r)",
+    "trans": [
+      "n. 小贩; 推销员"
+    ]
+  },
+  {
+    "name": "margin",
+    "usphone": "ˈmɑːrdʒən",
+    "ukphone": "ˈmɑːdʒɪn",
+    "trans": [
+      "n. 页边空白处"
+    ]
+  },
+  {
+    "name": "gesture",
+    "usphone": "ˈdʒestʃər",
+    "ukphone": "ˈdʒestʃə(r)",
+    "trans": [
+      "n. 手势"
+    ]
+  },
+  {
+    "name": "cultural",
+    "usphone": "ˈkʌltʃərəl",
+    "ukphone": "ˈkʌltʃərəl",
+    "trans": [
+      "adj. 文化的"
+    ]
+  },
+  {
+    "name": "sensitivity",
+    "usphone": "ˌsensəˈtɪvəti",
+    "ukphone": "ˌsensəˈtɪvəti",
+    "trans": [
+      "n. (话题等)棘手、敏感、容易引起纷争"
+    ]
+  },
+  {
+    "name": "point",
+    "usphone": "pɔɪnt",
+    "ukphone": "pɔɪnt",
+    "trans": [
+      "v. 指向, 指"
+    ]
+  },
+  {
+    "name": "comfortable",
+    "usphone": "ˈkʌmftəbl",
+    "ukphone": "ˈkʌmftəbl",
+    "trans": [
+      "adj. 自在的, 无忧无虑的"
+    ]
+  },
+  {
+    "name": "silence",
+    "usphone": "ˈsaɪləns",
+    "ukphone": "ˈsaɪləns",
+    "trans": [
+      "n. 寂静"
+    ]
+  },
+  {
+    "name": "indirect",
+    "usphone": "ˌɪndəˈrekt",
+    "ukphone": "ˌɪndəˈrekt",
+    "trans": [
+      "adj. 间接的"
+    ]
+  },
+  {
+    "name": "communication",
+    "usphone": "kəˌmjuːnɪˈkeɪʃn",
+    "ukphone": "kəˌmjuːnɪˈkeɪʃn",
+    "trans": [
+      "n. 交流, 交际"
+    ]
+  },
+  {
+    "name": "forward",
+    "usphone": "ˈfɔːrwərd",
+    "ukphone": "ˈfɔːwəd",
+    "trans": [
+      "vt. 运送"
+    ]
+  },
+  {
+    "name": "hesitate",
+    "usphone": "ˈhezɪteɪt",
+    "ukphone": "ˈhezɪteɪt",
+    "trans": [
+      "v. 踌躇"
+    ]
+  },
+  {
+    "name": "concern",
+    "usphone": "kənˈsɜːrn",
+    "ukphone": "kənˈsɜːn",
+    "trans": [
+      "n. 关注的事"
+    ]
+  },
+  {
+    "name": "consider",
+    "usphone": "kənˈsɪdər",
+    "ukphone": "kənˈsɪdə(r)",
+    "trans": [
+      "v. 考虑"
+    ]
+  },
+  {
+    "name": "reassure",
+    "usphone": "ˌriːəˈʃʊr",
+    "ukphone": "ˌriːəˈʃʊə(r)",
+    "trans": [
+      "v. 消除某人的恐惧或疑虑; 恢复某人的信心; 使某人放心"
+    ]
+  },
+  {
+    "name": "blunder",
+    "usphone": "ˈblʌndər",
+    "ukphone": "ˈblʌndə(r)",
+    "trans": [
+      "n. 愚蠢的错误,笨拙的错误"
+    ]
+  },
+  {
+    "name": "ashamed",
+    "usphone": "əˈʃeɪmd",
+    "ukphone": "əˈʃeɪmd",
+    "trans": [
+      "adj. 惭愧的, 羞耻的, 不要意思的"
+    ]
+  },
+  {
+    "name": "idiot",
+    "usphone": "ˈɪdiət",
+    "ukphone": "ˈɪdiət",
+    "trans": [
+      "n. 白痴"
+    ]
+  },
+  {
+    "name": "awkward",
+    "usphone": "ˈɔːkwərd",
+    "ukphone": "ˈɔːkwəd",
+    "trans": [
+      "adj. 尴尬的, 不合适的, 棘手的"
+    ]
+  },
+  {
+    "name": "ordinarily",
+    "usphone": "ˌɔːrdnˈerəli",
+    "ukphone": "ˈɔːdnrəli",
+    "trans": [
+      "adv. 通常, 大概, 普通"
+    ]
+  },
+  {
+    "name": "aspiration",
+    "usphone": "ˌæspəˈreɪʃn",
+    "ukphone": "ˌæspəˈreɪʃn",
+    "trans": [
+      "n. 抱负,野心"
+    ]
+  },
+  {
+    "name": "offensive",
+    "usphone": "əˈfensɪv",
+    "ukphone": "əˈfensɪv",
+    "trans": [
+      "adj. 冒犯的, 得罪人的, 唐突的, 无礼的"
+    ]
+  },
+  {
+    "name": "embarrassed",
+    "usphone": "ɪmˈbærəst",
+    "ukphone": "ɪmˈbærəst",
+    "trans": [
+      "adj. 感到尴尬的"
+    ]
+  },
+  {
+    "name": "support",
+    "usphone": "səˈpɔːrt",
+    "ukphone": "səˈpɔːt",
+    "trans": [
+      "n. & v. 支持"
+    ]
+  },
+  {
+    "name": "careless",
+    "usphone": "ˈkerləs",
+    "ukphone": "ˈkeələs",
+    "trans": [
+      "adj. 粗心的, 大意的"
+    ]
+  },
+  {
+    "name": "rude",
+    "usphone": "ruːd",
+    "ukphone": "ruːd",
+    "trans": [
+      "adj. 粗鲁的"
+    ]
+  },
+  {
+    "name": "inappropriate",
+    "usphone": "ˌɪnəˈproʊpriət",
+    "ukphone": "ˌɪnəˈprəʊpriət",
+    "trans": [
+      "adj. (对某人[某事物])不恰当的, 不适合的"
+    ]
+  },
+  {
+    "name": "criticize",
+    "usphone": "ˈkrɪtɪsaɪz",
+    "ukphone": "ˈkrɪtɪsaɪz",
+    "trans": [
+      "v. 批评, 抨击"
+    ]
+  },
+  {
+    "name": "hard",
+    "usphone": "hɑːrd",
+    "ukphone": "hɑːd",
+    "trans": [
+      "adj. 寒冷的, 恶劣的"
+    ]
+  },
+  {
+    "name": "right",
+    "usphone": "raɪt",
+    "ukphone": "raɪt",
+    "trans": [
+      "n. 权利"
+    ]
+  },
+  {
+    "name": "apologize",
+    "usphone": "əˈpɑːlədʒaɪz",
+    "ukphone": "əˈpɒlədʒaɪz",
+    "trans": [
+      "v. 道歉"
+    ]
+  },
+  {
+    "name": "sincere",
+    "usphone": "sɪnˈsɪr",
+    "ukphone": "sɪnˈsɪə(r)",
+    "trans": [
+      "adj. 真诚的, 诚挚的, 真实的"
+    ]
+  },
+  {
+    "name": "forgive",
+    "usphone": "fərˈɡɪv",
+    "ukphone": "fəˈɡɪv",
+    "trans": [
+      "v. 原谅, 饶恕"
+    ]
+  },
+  {
+    "name": "unacceptable",
+    "usphone": "ˌʌnəkˈseptəbl",
+    "ukphone": "ˌʌnəkˈseptəbl",
+    "trans": [
+      "adj. 难以接受的, 不受欢迎的"
+    ]
+  },
+  {
+    "name": "stupid",
+    "usphone": "ˈstuːpɪd",
+    "ukphone": "ˈstjuːpɪd",
+    "trans": [
+      "adj. 愚蠢的, 笨的, 迟钝的, 麻木的, 无知觉的"
+    ]
+  },
+  {
+    "name": "appropriate",
+    "usphone": "əˈproʊpriət",
+    "ukphone": "əˈprəʊpriət",
+    "trans": [
+      "adj. 合适的, 适当的"
+    ]
+  },
+  {
+    "name": "excuse",
+    "usphone": "ɪkˈskjuːs",
+    "ukphone": "ɪkˈskjuːs",
+    "trans": [
+      "n. 借口"
+    ]
+  },
+  {
+    "name": "beyond",
+    "usphone": "bɪˈjɑːnd",
+    "ukphone": "bɪˈjɒnd",
+    "trans": [
+      "prep. 在 较远的一边, 超越"
+    ]
+  },
+  {
+    "name": "tough",
+    "usphone": "tʌf",
+    "ukphone": "tʌf",
+    "trans": [
+      "adj. 困难的, 棘手的"
+    ]
+  },
+  {
+    "name": "regret",
+    "usphone": "rɪˈɡret",
+    "ukphone": "rɪˈɡret",
+    "trans": [
+      "n. & v. 遗憾"
+    ]
+  },
+  {
+    "name": "blood",
+    "usphone": "blʌd",
+    "ukphone": "blʌd",
+    "trans": [
+      "n. 血"
+    ]
+  },
+  {
+    "name": "nope",
+    "usphone": "noʊp",
+    "ukphone": "nəʊp",
+    "trans": [
+      "adv. 不,不是,没有"
+    ]
+  },
+  {
+    "name": "double",
+    "usphone": "ˈdʌbl",
+    "ukphone": "ˈdʌbl",
+    "trans": [
+      "adj. 两人的"
+    ]
+  },
+  {
+    "name": "suite",
+    "usphone": "swiːt",
+    "ukphone": "swiːt",
+    "trans": [
+      "n. 套房"
+    ]
+  },
+  {
+    "name": "king-size",
+    "trans": [
+      "adj. 特长且大的, 加长型的"
+    ],
+    "usphone": "ˈkɪŋˌsaɪz",
+    "ukphone": "ˈkɪŋsaɪz"
+  },
+  {
+    "name": "queen-size",
+    "trans": [
+      "adj. 大号的"
+    ],
+    "usphone": "ˈkwin ˌsaɪz",
+    "ukphone": "ˈkwiːn saɪz"
+  },
+  {
+    "name": "executive",
+    "usphone": "ɪɡˈzekjətɪv",
+    "ukphone": "ɪɡˈzekjətɪv",
+    "trans": [
+      "adj. 管理的, 行政的"
+    ]
+  },
+  {
+    "name": "complimentary",
+    "usphone": "ˌkɑːmplɪˈmentri",
+    "ukphone": "ˌkɒmplɪˈmentri",
+    "trans": [
+      "adj. 赞赏的,恭维的,表示敬意的"
+    ]
+  },
+  {
+    "name": "classic",
+    "usphone": "ˈklæsɪk",
+    "ukphone": "ˈklæsɪk",
+    "trans": [
+      "adj. 古典的"
+    ]
+  },
+  {
+    "name": "deposit",
+    "usphone": "dɪˈpɑːzɪt",
+    "ukphone": "dɪˈpɒzɪt",
+    "trans": [
+      "n. 保证金"
+    ]
+  },
+  {
+    "name": "minibar",
+    "usphone": "ˈmɪnibɑːr",
+    "ukphone": "ˈmɪnibɑː(r)",
+    "trans": [
+      "n. 迷你冰箱"
+    ]
+  },
+  {
+    "name": "long-distance",
+    "trans": [
+      "adj. 长途的"
+    ],
+    "usphone": "ˌlɔːŋ ˈdɪstəns",
+    "ukphone": "ˌlɒŋ ˈdɪstəns"
+  },
+  {
+    "name": "incidental",
+    "usphone": "ˌɪnsɪˈdentl",
+    "ukphone": "ˌɪnsɪˈdentl",
+    "trans": [
+      "adj. 偶然的;附带的"
+    ]
+  },
+  {
+    "name": "charge",
+    "usphone": "tʃɑːrdʒ",
+    "ukphone": "tʃɑːdʒ",
+    "trans": [
+      "n. 费用"
+    ]
+  },
+  {
+    "name": "broken",
+    "usphone": "ˈbroʊkən",
+    "ukphone": "ˈbrəʊkən",
+    "trans": [
+      "adj. 被破坏的, 受伤的, 断裂的"
+    ]
+  },
+  {
+    "name": "thermostat",
+    "usphone": "ˈθɜːrməstæt",
+    "ukphone": "ˈθɜːməstæt",
+    "trans": [
+      "n. 恒温器,定温器"
+    ]
+  },
+  {
+    "name": "detector",
+    "usphone": "dɪˈtektər",
+    "ukphone": "dɪˈtektə(r)",
+    "trans": [
+      "n. 探测器"
+    ]
+  },
+  {
+    "name": "sheet",
+    "usphone": "ʃiːt",
+    "ukphone": "ʃiːt",
+    "trans": [
+      "n. 床单"
+    ]
+  },
+  {
+    "name": "dirty",
+    "usphone": "ˈdɜːrti",
+    "ukphone": "ˈdɜːti",
+    "trans": [
+      "adj. 脏的"
+    ]
+  },
+  {
+    "name": "stain",
+    "usphone": "steɪn",
+    "ukphone": "steɪn",
+    "trans": [
+      "n. 斑点,污点"
+    ]
+  },
+  {
+    "name": "carpet",
+    "usphone": "ˈkɑːrpɪt",
+    "ukphone": "ˈkɑːpɪt",
+    "trans": [
+      "n. 地毯"
+    ]
+  },
+  {
+    "name": "option",
+    "usphone": "ˈɑːpʃn",
+    "ukphone": "ˈɒpʃn",
+    "trans": [
+      "n. 选择, 选择权, 选择自由"
+    ]
+  },
+  {
+    "name": "concierge",
+    "usphone": "kɔːnˈsjerʒ",
+    "ukphone": "ˈkɒnsieəʒ",
+    "trans": [
+      "n. (欧洲的)旅馆服务台职员"
+    ]
+  },
+  {
+    "name": "upscale",
+    "usphone": "ˌʌpˈskeɪl",
+    "ukphone": "ˌʌpˈskeɪl",
+    "trans": [
+      "adj. 高消费的, 高端的"
+    ]
+  },
+  {
+    "name": "amenity",
+    "usphone": "əˈmenəti",
+    "ukphone": "əˈmiːnəti",
+    "trans": [
+      "n. 生活便利设施"
+    ]
+  },
+  {
+    "name": "attentive",
+    "usphone": "əˈtentɪv",
+    "ukphone": "əˈtentɪv",
+    "trans": [
+      "adj. 专注的"
+    ]
+  },
+  {
+    "name": "spacious",
+    "usphone": "ˈspeɪʃəs",
+    "ukphone": "ˈspeɪʃəs",
+    "trans": [
+      "adj. 宽敞的"
+    ]
+  },
+  {
+    "name": "luxurious",
+    "usphone": "lʌɡˈʒʊriəs",
+    "ukphone": "lʌɡˈʒʊəriəs",
+    "trans": [
+      "adj. 奢侈的,极舒适的"
+    ]
+  },
+  {
+    "name": "incompetent",
+    "usphone": "ɪnˈkɑːmpɪtənt",
+    "ukphone": "ɪnˈkɒmpɪtənt",
+    "trans": [
+      "adj. 无能力的, 不称职的"
+    ]
+  },
+  {
+    "name": "cleanliness",
+    "usphone": "ˈklenlinəs",
+    "ukphone": "ˈklenlinəs",
+    "trans": [
+      "n. 清洁"
+    ]
+  },
+  {
+    "name": "quitter",
+    "usphone": "ˈkwɪtər",
+    "ukphone": "ˈkwɪtə(r)",
+    "trans": [
+      "n. 轻言放弃的人,无志气的人,懦夫"
+    ]
+  }
 ]
