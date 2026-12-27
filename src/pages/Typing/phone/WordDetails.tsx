@@ -113,7 +113,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
         <SheetHeader title={word.notation || word.name} onClose={() => setIsNotesOpen(false)} />
         <SheetBody>
           {note ? (
-            <StudyNotesCard note={note} word={word.name} />
+            <StudyNotesCard example={example} note={note} word={word.name} />
           ) : notesLoaded ? (
             <p className="py-6 text-center text-sm text-muted-foreground">{t('example.notesEmpty')}</p>
           ) : null}

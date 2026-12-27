@@ -998,6 +998,7 @@
     }
   },
   "wordBook": {
+    "openWord": "查看 {{word}}",
     "title": "生词本",
     "open": "查看生词本",
     "add": "加入生词本",
@@ -1050,11 +1051,13 @@
     "hidden": "已隐藏例句，可以在「设置 - 练习」里重新打开",
     "ai": "AI 生成",
     "aiDetail": "这句话由 AI 生成，可能有错",
-    "notes": "搭配 · 助记",
-    "notesAi": "搭配与助记由 AI 生成，可能有错",
-    "notesEmpty": "该词暂无搭配与助记",
-    "collocations": "常见搭配",
-    "memoryTip": "助记",
+    "notes": "用法",
+    "notesAi": "搭配和提示由 AI 生成，可能有错",
+    "notesEmpty": "这个词还没有搭配和提示",
+    "tipSpell": "拼写",
+    "tipDiff": "易混",
+    "tipSplit": "拆词",
+    "tipUse": "用法",
     "tatoeba": "来自 Tatoeba：英文 {{author}}，中文 {{zhAuthor}}（CC BY 2.0 FR）",
     "tatoebaEdited": "来自 Tatoeba：英文 {{author}}，中文 {{zhAuthor}}（CC BY 2.0 FR，有修改）"
   },

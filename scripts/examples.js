@@ -37,25 +37,31 @@ const meaningKey = (trans) => {
   return text.replace(/[^\u4e00-\u9fff]/g, '') || text.trim()
 }
 
+const findMeaning = (meanings, key) => meanings?.find((meaning) => meaning.for.some((text) => meaningKey(text) === key))
+
+/** What the app gets of a sentence. The entry of a meaning can have collocations and a tip as well, which are in the notes. */
+const toExample = ({ for: _for, other: _other, c: _c, m: _m, k: _k, none: _none, ...example }) => (example.en ? example : undefined)
+
+/** What the app gets of a note, or nothing when there is nothing to say about the word. */
+const toNote = ({ c, m, k } = {}) => {
+  const note = {}
+  if (c?.length > 0) note.c = c
+  if (m) {
+    note.m = m
+    if (k) note.k = k
+  }
+  return note.c || note.m ? note : undefined
+}
+
 /** The sentence that fits a word or phrase as the dictionary explains it, or nothing. */
 const pickExample = (library, otherMeanings, phrases, { name, trans }) => {
   const key = meaningKey(trans)
-  const other =
-    Object.hasOwn(otherMeanings, name) && otherMeanings[name].find((meaning) => meaning.for.some((text) => meaningKey(text) === key))
-  if (other) {
-    const { for: _, ...example } = other
-    return example.en ? example : undefined
-  }
+  const other = Object.hasOwn(otherMeanings, name) && findMeaning(otherMeanings[name], key)
+  if (other) return toExample(other)
   if (Object.hasOwn(library, name)) return library[name]
   if (phrases && Object.hasOwn(phrases, name)) {
     const phrase = phrases[name]
-    const phraseOther = phrase.other?.find((meaning) => meaning.for.some((text) => meaningKey(text) === key))
-    if (phraseOther) {
-      const { for: _, ...example } = phraseOther
-      return example.en ? example : undefined
-    }
-    const { other: _, ...example } = phrase
-    return example.en ? example : undefined
+    return toExample(findMeaning(phrase.other, key) ?? phrase)
   }
   return undefined
 }
@@ -87,15 +93,25 @@ const pickJapaneseExamples = (jaLibrary, { url }) => {
   return json === '{}' ? undefined : json
 }
 
+/**
+ * The collocations and the tip of a word as the dictionary explains it. A meaning with some of its own, or with a reason for
+ * having none, does not use those of the word.
+ */
+const pickNote = (notes, otherMeanings, { name, trans }) => {
+  const other = Object.hasOwn(otherMeanings, name) && findMeaning(otherMeanings[name], meaningKey(trans))
+  if (other && (other.c || other.m || other.none)) return toNote(other)
+  const key = (name || '').trim().toLowerCase()
+  return Object.hasOwn(notes, key) ? toNote(notes[key]) : undefined
+}
+
 /** Per-dictionary collocations & memory tips for English/Coder dictionaries (includes phrases without examples). */
-const pickEnglishNotes = (notes, { url }) => {
+const pickEnglishNotes = (notes, otherMeanings, { url }) => {
   const picked = new Map()
   readWords(url).forEach((word) => {
-    const key = (word.name || '').trim().toLowerCase()
-    if (!key || !Object.hasOwn(notes, key)) return
-    const item = notes[key]
-    if (!item || (!(item.c && item.c.length > 0) && !item.m)) return
-    picked.set(word.name, item)
+    const note = pickNote(notes, otherMeanings, word)
+    // As with the examples, a word that is listed with several meanings only has what fits all of them.
+    const fits = !picked.has(word.name) || JSON.stringify(picked.get(word.name)) === JSON.stringify(note)
+    picked.set(word.name, fits ? note : undefined)
   })
   const json = JSON.stringify(Object.fromEntries(picked))
   return json === '{}' ? undefined : json
@@ -107,12 +123,8 @@ const pickJapaneseNotes = (jaLibrary, { url }) => {
   readWords(url).forEach((word) => {
     const key = jaWordKey(word)
     if (!Object.hasOwn(jaLibrary, key)) return
-    const item = jaLibrary[key]
-    if (!item) return
-    const note = {}
-    if (item.c && item.c.length > 0) note.c = item.c
-    if (item.m) note.m = item.m
-    if (note.c || note.m) picked.set(key, note)
+    const note = jaLibrary[key] && toNote(jaLibrary[key])
+    if (note) picked.set(key, note)
   })
   const json = JSON.stringify(Object.fromEntries(picked))
   return json === '{}' ? undefined : json
@@ -149,6 +161,7 @@ const examplesPlugin = () => {
 /** Vite plugin that serves lazy-loaded /notes/<dictionary id>.<version>.json for collocations & memory tips. */
 const notesPlugin = () => {
   const notes = readJson(NOTES)
+  const otherMeanings = readJson(OTHER_MEANINGS)
   const jaLibrary = readJson(JA_LIBRARY)
   const files = new Map()
   const without = []
@@ -156,7 +169,7 @@ const notesPlugin = () => {
   const allDicts = listDictionaries()
   const englishAndCoder = allDicts.filter(({ id, language }) => language === 'en' || id === 'coder')
   englishAndCoder.forEach((dictionary) => {
-    const json = pickEnglishNotes(notes, dictionary)
+    const json = pickEnglishNotes(notes, otherMeanings, dictionary)
     if (json) files.set(dictionary.id, json)
     else without.push(dictionary.id)
   })
@@ -178,6 +191,8 @@ module.exports = {
   JA_LIBRARY,
   jaWordKey,
   meaningKey,
+  pickExample,
+  pickNote,
   listEnglishDictionaries,
   listPhraseDictionaries,
   listJapaneseDictionaries,

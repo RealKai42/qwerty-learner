@@ -4,7 +4,7 @@ import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
 import SkippedNote from '../SkippedNote'
-import Example from './components/Example'
+import Example, { StudyNotesPeek } from './components/Example'
 import KeyboardNotice from './components/KeyboardNotice'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
@@ -116,8 +116,20 @@ function WordPanel({ skippedCount }: WordPanelProps) {
     setIsHoveringTranslation(checked)
   }, [])
 
+  // The key shows all there is about the word: the answer, the meaning and how the word is used.
+  const [isPeeking, setIsPeeking] = useState(false)
+  const handlePeek = useCallback((isHeld: boolean) => {
+    setIsHoveringTranslation(isHeld)
+    setIsPeeking(isHeld)
+  }, [])
+
+  // The pointer can rest on the hint while the user types on. The next word must not come with its notes, or give itself away.
+  const [isOnHint, setIsOnHint] = useState(false)
+  useEffect(() => setIsOnHint(false), [currentWord, isDictation])
+  const isLooking = isPeeking || (isOnHint && !isDictation)
+
   // In dictation, the answer can be shown before the first key too.
-  useHoldHotkey('peek', handleShowTranslation, () => isTyping || (isDictation && !isControlChosenByKeyboard()))
+  useHoldHotkey('peek', handlePeek, () => isTyping || (isDictation && !isControlChosenByKeyboard()))
 
   const shouldShowTranslation = useMemo(() => {
     return isShowTranslation || isTransVisible
@@ -165,10 +177,12 @@ function WordPanel({ skippedCount }: WordPanelProps) {
                   word={currentWord}
                   words={words}
                   showTrans={shouldShowTranslation}
-                  isWordHidden={isDictation}
+                  isWordHidden={isDictation && !isPeeking}
                   onHide={hideExample}
+                  onLook={setIsOnHint}
                 />
               )}
+              <StudyNotesPeek word={currentWord} isOpen={isLooking} />
             </div>
           </div>
         )}

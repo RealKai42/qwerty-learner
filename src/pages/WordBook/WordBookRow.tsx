@@ -10,10 +10,11 @@ import { useTranslation } from 'react-i18next'
 type WordBookRowProps = {
   entry: IWordBookEntry
   removeText: string
+  onOpen: () => void
   onRemove: () => void
 }
 
-export default function WordBookRow({ entry, removeText, onRemove }: WordBookRowProps) {
+export default function WordBookRow({ entry, removeText, onOpen, onRemove }: WordBookRowProps) {
   const { t, i18n } = useTranslation()
   const { trans } = useCurrentEntry(entry)
   const dict = idDictionaryMap[entry.dict]
@@ -34,6 +35,7 @@ export default function WordBookRow({ entry, removeText, onRemove }: WordBookRow
           {added.format(formats[isThisYear ? 0 : 1])}
         </time>
       }
+      open={{ label: t('wordBook.openWord', { word: entry.name }), onClick: onOpen }}
       remove={{ label: t('wordBook.removeWord', { word: entry.name }), title: removeText, onClick: onRemove }}
     />
   )

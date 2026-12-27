@@ -1,3 +1,4 @@
+import { MissedWordNote } from '../WordPanel/components/Example'
 import styles from './index.module.css'
 import usePronunciationSound from '@/hooks/usePronunciation'
 import type { WordWithIndex } from '@/typings'
@@ -23,10 +24,10 @@ export default function WordChip({ word, wrongCount, index, isPeeked }: WordChip
   else if (isPeeked) reason = t('sentence.result.peeked')
 
   return (
-    <li className={`max-w-full ${styles.chip}`} style={{ animationDelay: `${150 + Math.min(index, MAX_DELAYED_CARDS) * 40}ms` }}>
+    <li className={`min-w-0 ${styles.chip}`} style={{ animationDelay: `${150 + Math.min(index, MAX_DELAYED_CARDS) * 40}ms` }}>
       <button
         type="button"
-        className="flex max-w-full flex-col items-start rounded-lg border-2 border-indigo-300 bg-card px-3.5 py-2 text-left transition duration-150 hover:border-indigo-400 hover:shadow-md focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:translate-y-0 active:shadow-none motion-safe:hover:-translate-y-0.5 dark:border-gray-600 dark:hover:border-indigo-400"
+        className="flex h-full w-full flex-col items-start rounded-lg border-2 border-indigo-300 bg-card px-3.5 py-2.5 text-left transition duration-150 hover:border-indigo-400 hover:shadow-md focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:translate-y-0 active:shadow-none motion-safe:hover:-translate-y-0.5 dark:border-gray-600 dark:hover:border-indigo-400"
         title={t('result.readWord', { word: word.name })}
         onClick={(e) => {
           stop()
@@ -38,9 +39,10 @@ export default function WordChip({ word, wrongCount, index, isPeeked }: WordChip
           <span className="min-w-0 font-mono text-[22px] leading-8 wrap-break-word text-foreground">{word.name}</span>
           <span className="shrink-0 text-xs text-brand tabular-nums">{reason}</span>
         </span>
-        <span className="line-clamp-2 max-w-60 text-[13px] leading-5 text-muted-foreground" title={trans}>
+        <span className="line-clamp-1 text-[13px] leading-5 text-muted-foreground" title={trans}>
           {trans}
         </span>
+        <MissedWordNote word={word} className="mt-1.5 text-[13px] leading-5" />
       </button>
     </li>
   )

@@ -2,6 +2,7 @@ import BackupReminder from '../components/ResultScreen/BackupReminder'
 import MoreReviewButton from '../components/ResultScreen/MoreReviewButton'
 import ReviewMoreButton from '../components/ResultScreen/ReviewMoreButton'
 import ShareButton from '../components/ShareButton'
+import { MissedWordNote, MissedWordNotesSource } from '../components/WordPanel/components/Example'
 import { useResults } from '../hooks/useResults'
 import HomeScreenTip from './HomeScreenTip'
 import PhoneHeader from './PhoneHeader'
@@ -51,7 +52,7 @@ export default function PhoneResults() {
     <div className="flex min-h-0 flex-1 flex-col" onClickCapture={ignoreEarlyTap} data-testid="phone-results">
       <PhoneHeader />
       <section aria-label={t('result.label')} className={`flex min-h-0 flex-1 flex-col ${style.rise}`}>
-        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-5">
+        <div className="group min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-5">
           <div className="flex items-start gap-2">
             <h2 className="min-w-0 flex-1 text-[22px] leading-snug font-semibold text-balance text-foreground">
               <Phrases text={summary} />
@@ -91,10 +92,12 @@ export default function PhoneResults() {
                     )}
                   </div>
                   <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-secondary-foreground">{word.trans.join('；')}</p>
+                  <MissedWordNote word={word} className="mt-1.5 text-sm leading-snug" />
                 </li>
               ))}
             </ul>
           )}
+          <MissedWordNotesSource className="border-t border-border pt-2.5 text-[13px]!" />
           <HomeScreenTip />
           <BackupReminder className="mt-4" />
           <SupportButton />
