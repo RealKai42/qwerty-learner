@@ -38,6 +38,24 @@
       })(window.location)
     </script>
 
+    <!-- Before the script that needs the width of the window: a phone has 980 pixels until it knows this. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script>
+      // The first visit on a phone starts with the introduction. The app would lead there too (PhoneRoutes and useIsPhone have the
+      // same conditions), but only after a phone has loaded all of it.
+      ;(function (l) {
+        if (!/^\/(qwerty-learner\/)?$/.test(l.pathname) || /[?&](support|start)\b/.test(l.search)) return
+        if (!window.matchMedia('(pointer: coarse)').matches) return
+        var isLarge = Math.min(screen.width, screen.height) > 600
+        if (innerWidth > 600 && (isLarge || innerWidth >= 980)) return
+        try {
+          if (localStorage.getItem('hasStartedOnPhone') !== 'true') l.replace('about/')
+        } catch (error) {
+          // The browser blocks the storage. The app decides.
+        }
+      })(window.location)
+    </script>
+
     <title>Qwerty Learner 官网 — 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件</title>
     <meta
       name="description"
@@ -76,7 +94,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="application-name" content="Qwerty Learner" />
     <meta name="msapplication-TileColor" content="#818CF8" />
@@ -199,8 +216,8 @@
         }
       })()
     </script>
-    <script type="module" crossorigin src="./assets/index-094cff50.js"></script>
-    <link rel="stylesheet" href="./assets/index-6531e6b2.css">
+    <script type="module" crossorigin src="./assets/index-d20fe305.js"></script>
+    <link rel="stylesheet" href="./assets/index-2412c96c.css">
   </head>
   <body>
     <noscript>
