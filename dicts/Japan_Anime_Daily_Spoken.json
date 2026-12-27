@@ -1,0 +1,2617 @@
+[
+  {
+    "name": "majide",
+    "notation": "マジで",
+    "trans": [
+      "真的假的；说真的"
+    ]
+  },
+  {
+    "name": "yabai",
+    "notation": "やばい",
+    "trans": [
+      "糟了；绝了"
+    ]
+  },
+  {
+    "name": "naruhodo",
+    "notation": "なるほど",
+    "trans": [
+      "原来如此"
+    ]
+  },
+  {
+    "name": "sasuga",
+    "notation": "さすが",
+    "trans": [
+      "不愧是"
+    ]
+  },
+  {
+    "name": "masaka",
+    "notation": "まさか",
+    "trans": [
+      "难道；不会吧"
+    ]
+  },
+  {
+    "name": "yappari",
+    "notation": "やっぱり",
+    "trans": [
+      "果然；还是"
+    ]
+  },
+  {
+    "name": "toriaezu",
+    "notation": "とりあえず",
+    "trans": [
+      "总之先；暂且"
+    ]
+  },
+  {
+    "name": "bucchake",
+    "notation": "ぶっちゃけ",
+    "trans": [
+      "说实话；坦白讲"
+    ]
+  },
+  {
+    "name": "shouganai",
+    "notation": "しょうがない",
+    "trans": [
+      "没办法"
+    ]
+  },
+  {
+    "name": "bimyou",
+    "notation": "微妙(びみょう)",
+    "trans": [
+      "不太行；很难说"
+    ]
+  },
+  {
+    "name": "tasukaru",
+    "notation": "助(たす)かる",
+    "trans": [
+      "帮大忙了"
+    ]
+  },
+  {
+    "name": "saikou",
+    "notation": "最高(さいこう)",
+    "trans": [
+      "太棒了"
+    ]
+  },
+  {
+    "name": "saiaku",
+    "notation": "最悪(さいあく)",
+    "trans": [
+      "糟透了"
+    ]
+  },
+  {
+    "name": "uso",
+    "notation": "うそ",
+    "trans": [
+      "不会吧；骗人"
+    ]
+  },
+  {
+    "name": "hontoni",
+    "notation": "ほんとに",
+    "trans": [
+      "真的；实在"
+    ]
+  },
+  {
+    "name": "tashikani",
+    "notation": "確(たし)かに",
+    "trans": [
+      "确实"
+    ]
+  },
+  {
+    "name": "sorena",
+    "notation": "それな",
+    "trans": [
+      "就是说啊"
+    ]
+  },
+  {
+    "name": "dayone",
+    "notation": "だよね",
+    "trans": [
+      "是吧；对吧"
+    ]
+  },
+  {
+    "name": "maane",
+    "notation": "まあね",
+    "trans": [
+      "还行吧；算是吧"
+    ]
+  },
+  {
+    "name": "betsuni",
+    "notation": "別(べつ)に",
+    "trans": [
+      "没什么；无所谓"
+    ]
+  },
+  {
+    "name": "nande",
+    "notation": "なんで",
+    "trans": [
+      "为什么；怎么"
+    ]
+  },
+  {
+    "name": "doushiyou",
+    "notation": "どうしよう",
+    "trans": [
+      "怎么办"
+    ]
+  },
+  {
+    "name": "yokatta",
+    "notation": "よかった",
+    "trans": [
+      "太好了"
+    ]
+  },
+  {
+    "name": "zannen",
+    "notation": "残念(ざんねん)",
+    "trans": [
+      "可惜；遗憾"
+    ]
+  },
+  {
+    "name": "meccha",
+    "notation": "めっちゃ",
+    "trans": [
+      "超；非常"
+    ]
+  },
+  {
+    "name": "chou",
+    "notation": "超(ちょう)",
+    "trans": [
+      "超级"
+    ]
+  },
+  {
+    "name": "muri",
+    "notation": "無理(むり)",
+    "trans": [
+      "不行；办不到"
+    ]
+  },
+  {
+    "name": "daijoubu",
+    "notation": "大丈夫(だいじょうぶ)",
+    "trans": [
+      "没事；不用了"
+    ]
+  },
+  {
+    "name": "kekkou",
+    "notation": "結構(けっこう)",
+    "trans": [
+      "相当；不用了"
+    ]
+  },
+  {
+    "name": "chotto",
+    "notation": "ちょっと",
+    "trans": [
+      "稍微；喂；不太方便"
+    ]
+  },
+  {
+    "name": "nanka",
+    "notation": "なんか",
+    "trans": [
+      "总觉得；那个"
+    ]
+  },
+  {
+    "name": "nanteiuka",
+    "notation": "なんていうか",
+    "trans": [
+      "怎么说呢"
+    ]
+  },
+  {
+    "name": "tteiuka",
+    "notation": "っていうか",
+    "trans": [
+      "话说；倒不如说"
+    ]
+  },
+  {
+    "name": "tsumari",
+    "notation": "つまり",
+    "trans": [
+      "也就是说"
+    ]
+  },
+  {
+    "name": "tokorode",
+    "notation": "ところで",
+    "trans": [
+      "对了；话说回来"
+    ]
+  },
+  {
+    "name": "souieba",
+    "notation": "そういえば",
+    "trans": [
+      "这么说来；对了"
+    ]
+  },
+  {
+    "name": "tonikaku",
+    "notation": "とにかく",
+    "trans": [
+      "总之；不管怎样"
+    ]
+  },
+  {
+    "name": "sassoku",
+    "notation": "早速(さっそく)",
+    "trans": [
+      "马上；赶紧"
+    ]
+  },
+  {
+    "name": "douse",
+    "notation": "どうせ",
+    "trans": [
+      "反正"
+    ]
+  },
+  {
+    "name": "sekkaku",
+    "notation": "せっかく",
+    "trans": [
+      "难得；好不容易"
+    ]
+  },
+  {
+    "name": "wazawaza",
+    "notation": "わざわざ",
+    "trans": [
+      "特意"
+    ]
+  },
+  {
+    "name": "yareyare",
+    "notation": "やれやれ",
+    "trans": [
+      "哎呀呀；真是的"
+    ]
+  },
+  {
+    "name": "yoshi",
+    "notation": "よし",
+    "trans": [
+      "好嘞；行"
+    ]
+  },
+  {
+    "name": "gomen",
+    "notation": "ごめん",
+    "trans": [
+      "抱歉；对不起"
+    ]
+  },
+  {
+    "name": "doumo",
+    "notation": "どうも",
+    "trans": [
+      "谢啦；总觉得"
+    ]
+  },
+  {
+    "name": "mendokusai",
+    "notation": "めんどくさい",
+    "trans": [
+      "好麻烦"
+    ]
+  },
+  {
+    "name": "ukeru",
+    "notation": "ウケる",
+    "trans": [
+      "笑死；好好笑"
+    ]
+  },
+  {
+    "name": "arienai",
+    "notation": "ありえない",
+    "trans": [
+      "离谱；不可能"
+    ]
+  },
+  {
+    "name": "otsukare",
+    "notation": "お疲(つか)れ",
+    "trans": [
+      "辛苦了"
+    ]
+  },
+  {
+    "name": "chau",
+    "notation": "ちゃう",
+    "trans": [
+      "～掉了；不小心就～（てしまう的缩略）"
+    ]
+  },
+  {
+    "name": "jau",
+    "notation": "じゃう",
+    "trans": [
+      "～掉了（でしまう的缩略）"
+    ]
+  },
+  {
+    "name": "chatta",
+    "notation": "ちゃった",
+    "trans": [
+      "（不小心）～了"
+    ]
+  },
+  {
+    "name": "nakya",
+    "notation": "なきゃ",
+    "trans": [
+      "必须～；得～"
+    ]
+  },
+  {
+    "name": "nakucha",
+    "notation": "なくちゃ",
+    "trans": [
+      "得～；不～不行"
+    ]
+  },
+  {
+    "name": "naito",
+    "notation": "ないと",
+    "trans": [
+      "不～就糟了；得～"
+    ]
+  },
+  {
+    "name": "toku",
+    "notation": "とく",
+    "trans": [
+      "事先～好（ておく的缩略）"
+    ]
+  },
+  {
+    "name": "teru",
+    "notation": "てる",
+    "trans": [
+      "正在～；～着（ている的缩略）"
+    ]
+  },
+  {
+    "name": "teta",
+    "notation": "てた",
+    "trans": [
+      "刚才在～；一直～来着"
+    ]
+  },
+  {
+    "name": "jan",
+    "notation": "じゃん",
+    "trans": [
+      "不是～嘛；～啊"
+    ]
+  },
+  {
+    "name": "kke",
+    "notation": "っけ",
+    "trans": [
+      "是～来着？"
+    ]
+  },
+  {
+    "name": "kana",
+    "notation": "かな",
+    "trans": [
+      "是不是～呢；～吧"
+    ]
+  },
+  {
+    "name": "kamo",
+    "notation": "かも",
+    "trans": [
+      "也许；说不定"
+    ]
+  },
+  {
+    "name": "wake",
+    "notation": "わけ",
+    "trans": [
+      "也就是说～；所以～"
+    ]
+  },
+  {
+    "name": "wakenai",
+    "notation": "わけない",
+    "trans": [
+      "不可能～；怎么会～"
+    ]
+  },
+  {
+    "name": "hazu",
+    "notation": "はず",
+    "trans": [
+      "应该～；按理说～"
+    ]
+  },
+  {
+    "name": "hazuganai",
+    "notation": "はずがない",
+    "trans": [
+      "不可能～"
+    ]
+  },
+  {
+    "name": "ppoi",
+    "notation": "っぽい",
+    "trans": [
+      "像～似的；有～倾向"
+    ]
+  },
+  {
+    "name": "gimi",
+    "notation": "気味(ぎみ)",
+    "trans": [
+      "有点～；稍有～倾向"
+    ]
+  },
+  {
+    "name": "dake",
+    "notation": "だけ",
+    "trans": [
+      "只；仅仅"
+    ]
+  },
+  {
+    "name": "koso",
+    "notation": "こそ",
+    "trans": [
+      "才是；正是"
+    ]
+  },
+  {
+    "name": "bakari",
+    "notation": "ばかり",
+    "trans": [
+      "刚刚～；净是～"
+    ]
+  },
+  {
+    "name": "bakkari",
+    "notation": "ばっかり",
+    "trans": [
+      "老是；光是"
+    ]
+  },
+  {
+    "name": "kuseni",
+    "notation": "くせに",
+    "trans": [
+      "明明～却～"
+    ]
+  },
+  {
+    "name": "tte",
+    "notation": "って",
+    "trans": [
+      "听说～；说是～"
+    ]
+  },
+  {
+    "name": "tteba",
+    "notation": "ってば",
+    "trans": [
+      "都说了～；我说你呀"
+    ]
+  },
+  {
+    "name": "nda",
+    "notation": "んだ",
+    "trans": [
+      "是～呢；原来～啊"
+    ]
+  },
+  {
+    "name": "mon",
+    "notation": "もん",
+    "trans": [
+      "因为～嘛"
+    ]
+  },
+  {
+    "name": "kashira",
+    "notation": "かしら",
+    "trans": [
+      "是不是～呢"
+    ]
+  },
+  {
+    "name": "ssho",
+    "notation": "っしょ",
+    "trans": [
+      "～吧；肯定～呗"
+    ]
+  },
+  {
+    "name": "mitai",
+    "notation": "みたい",
+    "trans": [
+      "好像～；像～一样"
+    ]
+  },
+  {
+    "name": "rashii",
+    "notation": "らしい",
+    "trans": [
+      "听说～；好像～"
+    ]
+  },
+  {
+    "name": "dokorojanai",
+    "notation": "どころじゃない",
+    "trans": [
+      "哪顾得上～"
+    ]
+  },
+  {
+    "name": "shikanai",
+    "notation": "しかない",
+    "trans": [
+      "只能～；只好～"
+    ]
+  },
+  {
+    "name": "teka",
+    "notation": "てか",
+    "trans": [
+      "话说；倒不如说"
+    ]
+  },
+  {
+    "name": "tsuuka",
+    "notation": "つーか",
+    "trans": [
+      "应该说；话说回来"
+    ]
+  },
+  {
+    "name": "nante",
+    "notation": "なんて",
+    "trans": [
+      "居然～；～什么的"
+    ]
+  },
+  {
+    "name": "sugee",
+    "notation": "すげえ",
+    "trans": [
+      "好厉害；超～"
+    ]
+  },
+  {
+    "name": "choudai",
+    "notation": "ちょうだい",
+    "trans": [
+      "给我～；请～"
+    ]
+  },
+  {
+    "name": "tegoran",
+    "notation": "てごらん",
+    "trans": [
+      "试着～看"
+    ]
+  },
+  {
+    "name": "kotonai",
+    "notation": "ことない",
+    "trans": [
+      "用不着～；没必要～"
+    ]
+  },
+  {
+    "name": "monka",
+    "notation": "もんか",
+    "trans": [
+      "才不～呢；绝不～"
+    ]
+  },
+  {
+    "name": "ppanashi",
+    "notation": "っぱなし",
+    "trans": [
+      "一直～着；～完不管"
+    ]
+  },
+  {
+    "name": "gachi",
+    "notation": "がち",
+    "trans": [
+      "容易～；往往～"
+    ]
+  },
+  {
+    "name": "darake",
+    "notation": "だらけ",
+    "trans": [
+      "满是～；净是～"
+    ]
+  },
+  {
+    "name": "nandakanda",
+    "notation": "なんだかんだ",
+    "trans": [
+      "说到底还是；这样那样"
+    ]
+  },
+  {
+    "name": "tsukkomu",
+    "notation": "突(つ)っ込(こ)む",
+    "trans": [
+      "吐槽",
+      "追问深究"
+    ]
+  },
+  {
+    "name": "bokeru",
+    "notation": "ボケる",
+    "trans": [
+      "装傻搞笑",
+      "犯迷糊"
+    ]
+  },
+  {
+    "name": "tereru",
+    "notation": "照(て)れる",
+    "trans": [
+      "害羞",
+      "不好意思"
+    ]
+  },
+  {
+    "name": "aseru",
+    "notation": "焦(あせ)る",
+    "trans": [
+      "着急",
+      "慌了"
+    ]
+  },
+  {
+    "name": "ochikomu",
+    "notation": "落(お)ち込(こ)む",
+    "trans": [
+      "消沉",
+      "沮丧"
+    ]
+  },
+  {
+    "name": "moriagaru",
+    "notation": "盛(も)り上(あ)がる",
+    "trans": [
+      "气氛热烈",
+      "聊得火热"
+    ]
+  },
+  {
+    "name": "kimazui",
+    "notation": "気(き)まずい",
+    "trans": [
+      "尴尬",
+      "难为情"
+    ]
+  },
+  {
+    "name": "natsukashii",
+    "notation": "懐(なつ)かしい",
+    "trans": [
+      "怀念",
+      "好怀旧"
+    ]
+  },
+  {
+    "name": "urayamashii",
+    "notation": "羨(うらや)ましい",
+    "trans": [
+      "羡慕"
+    ]
+  },
+  {
+    "name": "kuyashii",
+    "notation": "悔(くや)しい",
+    "trans": [
+      "不甘心",
+      "懊恼"
+    ]
+  },
+  {
+    "name": "akireru",
+    "notation": "呆(あき)れる",
+    "trans": [
+      "无语",
+      "傻眼"
+    ]
+  },
+  {
+    "name": "kanchigai",
+    "notation": "勘違(かんちが)い",
+    "trans": [
+      "误会",
+      "自作多情"
+    ]
+  },
+  {
+    "name": "kuukiwoyomu",
+    "notation": "空気(くうき)を読(よ)む",
+    "trans": [
+      "察言观色",
+      "看气氛"
+    ]
+  },
+  {
+    "name": "oshi",
+    "notation": "推(お)し",
+    "trans": [
+      "本命",
+      "最喜欢的偶像或角色"
+    ]
+  },
+  {
+    "name": "kamikai",
+    "notation": "神回(かみかい)",
+    "trans": [
+      "封神的一集"
+    ]
+  },
+  {
+    "name": "toutoi",
+    "notation": "尊(とうと)い",
+    "trans": [
+      "太美好了",
+      "磕到了"
+    ]
+  },
+  {
+    "name": "uzai",
+    "notation": "うざい",
+    "trans": [
+      "烦人",
+      "讨厌"
+    ]
+  },
+  {
+    "name": "kimoi",
+    "notation": "キモい",
+    "trans": [
+      "恶心",
+      "好变态"
+    ]
+  },
+  {
+    "name": "dasai",
+    "notation": "ダサい",
+    "trans": [
+      "土气",
+      "逊"
+    ]
+  },
+  {
+    "name": "mukatsuku",
+    "notation": "ムカつく",
+    "trans": [
+      "火大",
+      "来气"
+    ]
+  },
+  {
+    "name": "iraira",
+    "notation": "イライラ",
+    "trans": [
+      "烦躁",
+      "焦躁"
+    ]
+  },
+  {
+    "name": "dokidoki",
+    "notation": "ドキドキ",
+    "trans": [
+      "心怦怦跳",
+      "紧张"
+    ]
+  },
+  {
+    "name": "wakuwaku",
+    "notation": "ワクワク",
+    "trans": [
+      "兴奋期待"
+    ]
+  },
+  {
+    "name": "mojimoji",
+    "notation": "もじもじ",
+    "trans": [
+      "扭扭捏捏"
+    ]
+  },
+  {
+    "name": "gakkari",
+    "notation": "がっかり",
+    "trans": [
+      "失望",
+      "泄气"
+    ]
+  },
+  {
+    "name": "bikkuri",
+    "notation": "びっくり",
+    "trans": [
+      "吓一跳",
+      "吃惊"
+    ]
+  },
+  {
+    "name": "hekomu",
+    "notation": "へこむ",
+    "trans": [
+      "受打击",
+      "郁闷"
+    ]
+  },
+  {
+    "name": "kireru",
+    "notation": "キレる",
+    "trans": [
+      "发飙",
+      "暴怒"
+    ]
+  },
+  {
+    "name": "suneru",
+    "notation": "拗(す)ねる",
+    "trans": [
+      "闹别扭",
+      "赌气"
+    ]
+  },
+  {
+    "name": "amaeru",
+    "notation": "甘(あま)える",
+    "trans": [
+      "撒娇",
+      "承蒙好意"
+    ]
+  },
+  {
+    "name": "karakau",
+    "notation": "からかう",
+    "trans": [
+      "调侃",
+      "捉弄"
+    ]
+  },
+  {
+    "name": "gomakasu",
+    "notation": "誤魔化(ごまか)す",
+    "trans": [
+      "蒙混",
+      "糊弄"
+    ]
+  },
+  {
+    "name": "tobokeru",
+    "notation": "とぼける",
+    "trans": [
+      "装糊涂"
+    ]
+  },
+  {
+    "name": "dotakyan",
+    "notation": "ドタキャン",
+    "trans": [
+      "临时放鸽子"
+    ]
+  },
+  {
+    "name": "maji",
+    "notation": "マジ",
+    "trans": [
+      "真的",
+      "认真的"
+    ]
+  },
+  {
+    "name": "nandeyanen",
+    "notation": "なんでやねん",
+    "trans": [
+      "为啥啊",
+      "什么鬼"
+    ]
+  },
+  {
+    "name": "setsunai",
+    "notation": "切(せつ)ない",
+    "trans": [
+      "揪心",
+      "心酸"
+    ]
+  },
+  {
+    "name": "hazukashii",
+    "notation": "恥(は)ずかしい",
+    "trans": [
+      "害羞",
+      "丢脸"
+    ]
+  },
+  {
+    "name": "namaiki",
+    "notation": "生意気(なまいき)",
+    "trans": [
+      "嚣张",
+      "自大"
+    ]
+  },
+  {
+    "name": "yakimochi",
+    "notation": "やきもち",
+    "trans": [
+      "吃醋"
+    ]
+  },
+  {
+    "name": "tsundere",
+    "notation": "ツンデレ",
+    "trans": [
+      "傲娇"
+    ]
+  },
+  {
+    "name": "sasou",
+    "notation": "誘(さそ)う",
+    "trans": [
+      "邀请；约"
+    ]
+  },
+  {
+    "name": "kotowaru",
+    "notation": "断(ことわ)る",
+    "trans": [
+      "拒绝；推辞"
+    ]
+  },
+  {
+    "name": "ogoru",
+    "notation": "奢(おご)る",
+    "trans": [
+      "请客"
+    ]
+  },
+  {
+    "name": "warikan",
+    "notation": "割(わ)り勘(かん)",
+    "trans": [
+      "AA制；均摊"
+    ]
+  },
+  {
+    "name": "machiawase",
+    "notation": "待(ま)ち合(あ)わせ",
+    "trans": [
+      "约好碰头"
+    ]
+  },
+  {
+    "name": "kidokusuruu",
+    "notation": "既読(きどく)スルー",
+    "trans": [
+      "已读不回"
+    ]
+  },
+  {
+    "name": "renrakusaki",
+    "notation": "連絡先(れんらくさき)",
+    "trans": [
+      "联系方式"
+    ]
+  },
+  {
+    "name": "nakanaori",
+    "notation": "仲直(なかなお)り",
+    "trans": [
+      "和好"
+    ]
+  },
+  {
+    "name": "guchi",
+    "notation": "愚痴(ぐち)",
+    "trans": [
+      "牢骚；抱怨"
+    ]
+  },
+  {
+    "name": "soudan",
+    "notation": "相談(そうだん)",
+    "trans": [
+      "商量；咨询"
+    ]
+  },
+  {
+    "name": "himitsu",
+    "notation": "秘密(ひみつ)",
+    "trans": [
+      "秘密"
+    ]
+  },
+  {
+    "name": "shin'yuu",
+    "notation": "親友(しんゆう)",
+    "trans": [
+      "挚友；死党"
+    ]
+  },
+  {
+    "name": "senpai",
+    "notation": "先輩(せんぱい)",
+    "trans": [
+      "前辈；学长学姐"
+    ]
+  },
+  {
+    "name": "kouhai",
+    "notation": "後輩(こうはい)",
+    "trans": [
+      "后辈；学弟学妹"
+    ]
+  },
+  {
+    "name": "nomikai",
+    "notation": "飲(の)み会(かい)",
+    "trans": [
+      "酒局；聚餐"
+    ]
+  },
+  {
+    "name": "goukon",
+    "notation": "合(ごう)コン",
+    "trans": [
+      "联谊会"
+    ]
+  },
+  {
+    "name": "kokuhaku",
+    "notation": "告白(こくはく)",
+    "trans": [
+      "表白"
+    ]
+  },
+  {
+    "name": "furareru",
+    "notation": "振(ふ)られる",
+    "trans": [
+      "被甩；表白被拒"
+    ]
+  },
+  {
+    "name": "tsukiau",
+    "notation": "付(つ)き合(あ)う",
+    "trans": [
+      "交往；陪同"
+    ]
+  },
+  {
+    "name": "wakareru",
+    "notation": "別(わか)れる",
+    "trans": [
+      "分手；分别"
+    ]
+  },
+  {
+    "name": "kataomoi",
+    "notation": "片思(かたおも)い",
+    "trans": [
+      "单相思；暗恋"
+    ]
+  },
+  {
+    "name": "ryouomoi",
+    "notation": "両思(りょうおも)い",
+    "trans": [
+      "两情相悦"
+    ]
+  },
+  {
+    "name": "uwaki",
+    "notation": "浮気(うわき)",
+    "trans": [
+      "出轨；花心"
+    ]
+  },
+  {
+    "name": "hitomebore",
+    "notation": "一目惚(ひとめぼ)れ",
+    "trans": [
+      "一见钟情"
+    ]
+  },
+  {
+    "name": "motokare",
+    "notation": "元(もと)カレ",
+    "trans": [
+      "前男友"
+    ]
+  },
+  {
+    "name": "hitomishiri",
+    "notation": "人見知(ひとみし)り",
+    "trans": [
+      "怕生；认生"
+    ]
+  },
+  {
+    "name": "nakayoshi",
+    "notation": "仲良(なかよ)し",
+    "trans": [
+      "要好；好朋友"
+    ]
+  },
+  {
+    "name": "kenka",
+    "notation": "喧嘩(けんか)",
+    "trans": [
+      "吵架；打架"
+    ]
+  },
+  {
+    "name": "chikoku",
+    "notation": "遅刻(ちこく)",
+    "trans": [
+      "迟到"
+    ]
+  },
+  {
+    "name": "saakuru",
+    "notation": "サークル",
+    "trans": [
+      "大学社团；兴趣小组"
+    ]
+  },
+  {
+    "name": "baito",
+    "notation": "バイト",
+    "trans": [
+      "打工；兼职"
+    ]
+  },
+  {
+    "name": "saboru",
+    "notation": "サボる",
+    "trans": [
+      "翘课；偷懒"
+    ]
+  },
+  {
+    "name": "tan'i",
+    "notation": "単位(たんい)",
+    "trans": [
+      "学分"
+    ]
+  },
+  {
+    "name": "tetsuya",
+    "notation": "徹夜(てつや)",
+    "trans": [
+      "熬通宵"
+    ]
+  },
+  {
+    "name": "uchiage",
+    "notation": "打(う)ち上(あ)げ",
+    "trans": [
+      "庆功宴"
+    ]
+  },
+  {
+    "name": "nijikai",
+    "notation": "二次会(にじかい)",
+    "trans": [
+      "第二场；续摊"
+    ]
+  },
+  {
+    "name": "shuuden",
+    "notation": "終電(しゅうでん)",
+    "trans": [
+      "末班电车"
+    ]
+  },
+  {
+    "name": "hima",
+    "notation": "暇(ひま)",
+    "trans": [
+      "有空；闲"
+    ]
+  },
+  {
+    "name": "uwasa",
+    "notation": "噂(うわさ)",
+    "trans": [
+      "传言；八卦"
+    ]
+  },
+  {
+    "name": "hagemasu",
+    "notation": "励(はげ)ます",
+    "trans": [
+      "鼓励；安慰"
+    ]
+  },
+  {
+    "name": "yakusoku",
+    "notation": "約束(やくそく)",
+    "trans": [
+      "约定；承诺"
+    ]
+  },
+  {
+    "name": "suppokasu",
+    "notation": "すっぽかす",
+    "trans": [
+      "爽约；放鸽子"
+    ]
+  },
+  {
+    "name": "norokebanashi",
+    "notation": "のろけ話(ばなし)",
+    "trans": [
+      "秀恩爱的话"
+    ]
+  },
+  {
+    "name": "imechen",
+    "notation": "イメチェン",
+    "trans": [
+      "改变形象"
+    ]
+  },
+  {
+    "name": "shikikin",
+    "notation": "敷金(しききん)",
+    "trans": [
+      "押金"
+    ]
+  },
+  {
+    "name": "reikin",
+    "notation": "礼金(れいきん)",
+    "trans": [
+      "礼金（给房东的酬谢金）"
+    ]
+  },
+  {
+    "name": "koushinryou",
+    "notation": "更新料(こうしんりょう)",
+    "trans": [
+      "续约费"
+    ]
+  },
+  {
+    "name": "yachin",
+    "notation": "家賃(やちん)",
+    "trans": [
+      "房租"
+    ]
+  },
+  {
+    "name": "kanrihi",
+    "notation": "管理費(かんりひ)",
+    "trans": [
+      "管理费"
+    ]
+  },
+  {
+    "name": "fudousan",
+    "notation": "不動産(ふどうさん)",
+    "trans": [
+      "房产；房产中介"
+    ]
+  },
+  {
+    "name": "chintai",
+    "notation": "賃貸(ちんたい)",
+    "trans": [
+      "租赁；出租房"
+    ]
+  },
+  {
+    "name": "bukken",
+    "notation": "物件(ぶっけん)",
+    "trans": [
+      "房源"
+    ]
+  },
+  {
+    "name": "naiken",
+    "notation": "内見(ないけん)",
+    "trans": [
+      "看房"
+    ]
+  },
+  {
+    "name": "madori",
+    "notation": "間取(まど)り",
+    "trans": [
+      "户型；房间布局"
+    ]
+  },
+  {
+    "name": "ooya",
+    "notation": "大家(おおや)",
+    "trans": [
+      "房东"
+    ]
+  },
+  {
+    "name": "kanrinin",
+    "notation": "管理人(かんりにん)",
+    "trans": [
+      "公寓管理员"
+    ]
+  },
+  {
+    "name": "hoshounin",
+    "notation": "保証人(ほしょうにん)",
+    "trans": [
+      "担保人"
+    ]
+  },
+  {
+    "name": "keiyakusho",
+    "notation": "契約書(けいやくしょ)",
+    "trans": [
+      "合同"
+    ]
+  },
+  {
+    "name": "taikyo",
+    "notation": "退去(たいきょ)",
+    "trans": [
+      "退租；搬出"
+    ]
+  },
+  {
+    "name": "tachiai",
+    "notation": "立(た)ち会(あ)い",
+    "trans": [
+      "到场见证；验房"
+    ]
+  },
+  {
+    "name": "genjoukaifuku",
+    "notation": "原状回復(げんじょうかいふく)",
+    "trans": [
+      "恢复原状"
+    ]
+  },
+  {
+    "name": "hikkoshi",
+    "notation": "引(ひ)っ越(こ)し",
+    "trans": [
+      "搬家"
+    ]
+  },
+  {
+    "name": "danbooru",
+    "notation": "段(だん)ボール",
+    "trans": [
+      "纸箱；瓦楞纸"
+    ]
+  },
+  {
+    "name": "tennyuutodoke",
+    "notation": "転入届(てんにゅうとどけ)",
+    "trans": [
+      "迁入登记"
+    ]
+  },
+  {
+    "name": "tenshutsutodoke",
+    "notation": "転出届(てんしゅつとどけ)",
+    "trans": [
+      "迁出登记"
+    ]
+  },
+  {
+    "name": "juuminhyou",
+    "notation": "住民票(じゅうみんひょう)",
+    "trans": [
+      "居民票"
+    ]
+  },
+  {
+    "name": "madoguchi",
+    "notation": "窓口(まどぐち)",
+    "trans": [
+      "办事窗口"
+    ]
+  },
+  {
+    "name": "kounetsuhi",
+    "notation": "光熱費(こうねつひ)",
+    "trans": [
+      "水电燃气费"
+    ]
+  },
+  {
+    "name": "suidoudai",
+    "notation": "水道代(すいどうだい)",
+    "trans": [
+      "水费"
+    ]
+  },
+  {
+    "name": "denkidai",
+    "notation": "電気代(でんきだい)",
+    "trans": [
+      "电费"
+    ]
+  },
+  {
+    "name": "gasudai",
+    "notation": "ガス代(だい)",
+    "trans": [
+      "燃气费"
+    ]
+  },
+  {
+    "name": "kaisen",
+    "notation": "開栓(かいせん)",
+    "trans": [
+      "开通（燃气、水）"
+    ]
+  },
+  {
+    "name": "kouzafurikae",
+    "notation": "口座振替(こうざふりかえ)",
+    "trans": [
+      "账户自动扣款"
+    ]
+  },
+  {
+    "name": "hikiotoshi",
+    "notation": "引(ひ)き落(お)とし",
+    "trans": [
+      "自动扣款"
+    ]
+  },
+  {
+    "name": "bureekaa",
+    "notation": "ブレーカー",
+    "trans": [
+      "电闸；断路器"
+    ]
+  },
+  {
+    "name": "gomibunbetsu",
+    "notation": "ゴミ分別(ぶんべつ)",
+    "trans": [
+      "垃圾分类"
+    ]
+  },
+  {
+    "name": "moerugomi",
+    "notation": "燃(も)えるゴミ",
+    "trans": [
+      "可燃垃圾"
+    ]
+  },
+  {
+    "name": "moenaigomi",
+    "notation": "燃(も)えないゴミ",
+    "trans": [
+      "不可燃垃圾"
+    ]
+  },
+  {
+    "name": "sodaigomi",
+    "notation": "粗大(そだい)ゴミ",
+    "trans": [
+      "大件垃圾"
+    ]
+  },
+  {
+    "name": "shigengomi",
+    "notation": "資源(しげん)ゴミ",
+    "trans": [
+      "资源垃圾；可回收物"
+    ]
+  },
+  {
+    "name": "namagomi",
+    "notation": "生(なま)ゴミ",
+    "trans": [
+      "厨余垃圾"
+    ]
+  },
+  {
+    "name": "pettobotoru",
+    "notation": "ペットボトル",
+    "trans": [
+      "塑料瓶"
+    ]
+  },
+  {
+    "name": "shuushuubi",
+    "notation": "収集日(しゅうしゅうび)",
+    "trans": [
+      "垃圾收运日"
+    ]
+  },
+  {
+    "name": "gomishuusekijo",
+    "notation": "ゴミ集積所(しゅうせきじょ)",
+    "trans": [
+      "垃圾集中投放点"
+    ]
+  },
+  {
+    "name": "kairanban",
+    "notation": "回覧板(かいらんばん)",
+    "trans": [
+      "社区传阅板"
+    ]
+  },
+  {
+    "name": "takuhaibokkusu",
+    "notation": "宅配(たくはい)ボックス",
+    "trans": [
+      "快递柜"
+    ]
+  },
+  {
+    "name": "saihaitatsu",
+    "notation": "再配達(さいはいたつ)",
+    "trans": [
+      "重新派送"
+    ]
+  },
+  {
+    "name": "fuzaihyou",
+    "notation": "不在票(ふざいひょう)",
+    "trans": [
+      "未投递通知单"
+    ]
+  },
+  {
+    "name": "ootorokku",
+    "notation": "オートロック",
+    "trans": [
+      "自动门禁锁"
+    ]
+  },
+  {
+    "name": "aikagi",
+    "notation": "合鍵(あいかぎ)",
+    "trans": [
+      "备用钥匙"
+    ]
+  },
+  {
+    "name": "hiatari",
+    "notation": "日当(ひあ)たり",
+    "trans": [
+      "采光；日照"
+    ]
+  },
+  {
+    "name": "souon",
+    "notation": "騒音(そうおん)",
+    "trans": [
+      "噪音"
+    ]
+  },
+  {
+    "name": "shiyakusho",
+    "notation": "市役所(しやくしょ)",
+    "trans": [
+      "市政府",
+      "市役所"
+    ]
+  },
+  {
+    "name": "kuyakusho",
+    "notation": "区役所(くやくしょ)",
+    "trans": [
+      "区政府",
+      "区役所"
+    ]
+  },
+  {
+    "name": "zairyuukaado",
+    "notation": "在留(ざいりゅう)カード",
+    "trans": [
+      "在留卡"
+    ]
+  },
+  {
+    "name": "mainanbaa",
+    "notation": "マイナンバー",
+    "trans": [
+      "个人编号",
+      "My Number"
+    ]
+  },
+  {
+    "name": "inkan",
+    "notation": "印鑑(いんかん)",
+    "trans": [
+      "印章",
+      "图章"
+    ]
+  },
+  {
+    "name": "hanko",
+    "notation": "はんこ",
+    "trans": [
+      "图章",
+      "戳子"
+    ]
+  },
+  {
+    "name": "shorui",
+    "notation": "書類(しょるい)",
+    "trans": [
+      "文件",
+      "材料"
+    ]
+  },
+  {
+    "name": "shinseisho",
+    "notation": "申請書(しんせいしょ)",
+    "trans": [
+      "申请表",
+      "申请书"
+    ]
+  },
+  {
+    "name": "kinyuu",
+    "notation": "記入(きにゅう)",
+    "trans": [
+      "填写"
+    ]
+  },
+  {
+    "name": "teishutsu",
+    "notation": "提出(ていしゅつ)",
+    "trans": [
+      "提交"
+    ]
+  },
+  {
+    "name": "mibunshoumeisho",
+    "notation": "身分証明書(みぶんしょうめいしょ)",
+    "trans": [
+      "身份证件"
+    ]
+  },
+  {
+    "name": "honninkakunin",
+    "notation": "本人確認(ほんにんかくにん)",
+    "trans": [
+      "本人身份核实"
+    ]
+  },
+  {
+    "name": "menkyoshou",
+    "notation": "免許証(めんきょしょう)",
+    "trans": [
+      "驾照",
+      "执照"
+    ]
+  },
+  {
+    "name": "hokenshou",
+    "notation": "保険証(ほけんしょう)",
+    "trans": [
+      "健康保险证"
+    ]
+  },
+  {
+    "name": "nenkin",
+    "notation": "年金(ねんきん)",
+    "trans": [
+      "养老金",
+      "年金"
+    ]
+  },
+  {
+    "name": "juuminzei",
+    "notation": "住民税(じゅうみんぜい)",
+    "trans": [
+      "居民税"
+    ]
+  },
+  {
+    "name": "kouza",
+    "notation": "口座(こうざ)",
+    "trans": [
+      "账户"
+    ]
+  },
+  {
+    "name": "kouzakaisetsu",
+    "notation": "口座開設(こうざかいせつ)",
+    "trans": [
+      "开户"
+    ]
+  },
+  {
+    "name": "tsuuchou",
+    "notation": "通帳(つうちょう)",
+    "trans": [
+      "存折"
+    ]
+  },
+  {
+    "name": "kyasshukaado",
+    "notation": "キャッシュカード",
+    "trans": [
+      "银行卡",
+      "取款卡"
+    ]
+  },
+  {
+    "name": "anshoubangou",
+    "notation": "暗証番号(あんしょうばんごう)",
+    "trans": [
+      "密码",
+      "PIN码"
+    ]
+  },
+  {
+    "name": "zandaka",
+    "notation": "残高(ざんだか)",
+    "trans": [
+      "余额"
+    ]
+  },
+  {
+    "name": "furikomi",
+    "notation": "振(ふ)り込(こ)み",
+    "trans": [
+      "转账",
+      "汇款"
+    ]
+  },
+  {
+    "name": "hikidashi",
+    "notation": "引(ひ)き出(だ)し",
+    "trans": [
+      "取款",
+      "抽屉"
+    ]
+  },
+  {
+    "name": "azukeire",
+    "notation": "預(あず)け入(い)れ",
+    "trans": [
+      "存款",
+      "存入"
+    ]
+  },
+  {
+    "name": "tesuuryou",
+    "notation": "手数料(てすうりょう)",
+    "trans": [
+      "手续费"
+    ]
+  },
+  {
+    "name": "yuubinkyoku",
+    "notation": "郵便局(ゆうびんきょく)",
+    "trans": [
+      "邮局"
+    ]
+  },
+  {
+    "name": "kakitome",
+    "notation": "書留(かきとめ)",
+    "trans": [
+      "挂号信"
+    ]
+  },
+  {
+    "name": "sokutatsu",
+    "notation": "速達(そくたつ)",
+    "trans": [
+      "快信",
+      "加急邮件"
+    ]
+  },
+  {
+    "name": "kitte",
+    "notation": "切手(きって)",
+    "trans": [
+      "邮票"
+    ]
+  },
+  {
+    "name": "atesaki",
+    "notation": "宛先(あてさき)",
+    "trans": [
+      "收件人地址",
+      "收件处"
+    ]
+  },
+  {
+    "name": "yuubinbangou",
+    "notation": "郵便番号(ゆうびんばんごう)",
+    "trans": [
+      "邮政编码"
+    ]
+  },
+  {
+    "name": "keitaikeiyaku",
+    "notation": "携帯契約(けいたいけいやく)",
+    "trans": [
+      "手机签约"
+    ]
+  },
+  {
+    "name": "kishuhen",
+    "notation": "機種変(きしゅへん)",
+    "trans": [
+      "换手机"
+    ]
+  },
+  {
+    "name": "kakuyasushimu",
+    "notation": "格安(かくやす)シム",
+    "trans": [
+      "廉价SIM卡"
+    ]
+  },
+  {
+    "name": "norikae",
+    "notation": "乗(の)り換(か)え",
+    "trans": [
+      "转网",
+      "换乘"
+    ]
+  },
+  {
+    "name": "kaiyaku",
+    "notation": "解約(かいやく)",
+    "trans": [
+      "解约",
+      "销户"
+    ]
+  },
+  {
+    "name": "iyakukin",
+    "notation": "違約金(いやくきん)",
+    "trans": [
+      "违约金"
+    ]
+  },
+  {
+    "name": "ryoukinpuran",
+    "notation": "料金(りょうきん)プラン",
+    "trans": [
+      "资费套餐"
+    ]
+  },
+  {
+    "name": "shinsa",
+    "notation": "審査(しんさ)",
+    "trans": [
+      "审核"
+    ]
+  },
+  {
+    "name": "taichoufuryou",
+    "notation": "体調不良(たいちょうふりょう)",
+    "trans": [
+      "身体不适"
+    ]
+  },
+  {
+    "name": "hatsunetsu",
+    "notation": "発熱(はつねつ)",
+    "trans": [
+      "发烧"
+    ]
+  },
+  {
+    "name": "netsugaaru",
+    "notation": "熱(ねつ)がある",
+    "trans": [
+      "发烧了"
+    ]
+  },
+  {
+    "name": "nodogaitai",
+    "notation": "喉(のど)が痛(いた)い",
+    "trans": [
+      "嗓子疼"
+    ]
+  },
+  {
+    "name": "hanamizu",
+    "notation": "鼻水(はなみず)",
+    "trans": [
+      "鼻涕"
+    ]
+  },
+  {
+    "name": "seki",
+    "notation": "咳(せき)",
+    "trans": [
+      "咳嗽"
+    ]
+  },
+  {
+    "name": "kushami",
+    "notation": "くしゃみ",
+    "trans": [
+      "喷嚏"
+    ]
+  },
+  {
+    "name": "zutsuu",
+    "notation": "頭痛(ずつう)",
+    "trans": [
+      "头痛"
+    ]
+  },
+  {
+    "name": "fukutsuu",
+    "notation": "腹痛(ふくつう)",
+    "trans": [
+      "腹痛"
+    ]
+  },
+  {
+    "name": "imotare",
+    "notation": "胃(い)もたれ",
+    "trans": [
+      "胃胀",
+      "积食"
+    ]
+  },
+  {
+    "name": "geri",
+    "notation": "下痢(げり)",
+    "trans": [
+      "腹泻"
+    ]
+  },
+  {
+    "name": "benpi",
+    "notation": "便秘(べんぴ)",
+    "trans": [
+      "便秘"
+    ]
+  },
+  {
+    "name": "hakike",
+    "notation": "吐(は)き気(け)",
+    "trans": [
+      "恶心",
+      "想吐"
+    ]
+  },
+  {
+    "name": "memai",
+    "notation": "めまい",
+    "trans": [
+      "头晕",
+      "眩晕"
+    ]
+  },
+  {
+    "name": "samuke",
+    "notation": "寒気(さむけ)",
+    "trans": [
+      "发冷",
+      "寒战"
+    ]
+  },
+  {
+    "name": "darui",
+    "notation": "だるい",
+    "trans": [
+      "浑身乏力",
+      "懒得动"
+    ]
+  },
+  {
+    "name": "kazegimi",
+    "notation": "風邪気味(かぜぎみ)",
+    "trans": [
+      "有点感冒"
+    ]
+  },
+  {
+    "name": "infuruenza",
+    "notation": "インフルエンザ",
+    "trans": [
+      "流感"
+    ]
+  },
+  {
+    "name": "kafunshou",
+    "notation": "花粉症(かふんしょう)",
+    "trans": [
+      "花粉症"
+    ]
+  },
+  {
+    "name": "necchuushou",
+    "notation": "熱中症(ねっちゅうしょう)",
+    "trans": [
+      "中暑"
+    ]
+  },
+  {
+    "name": "suiminbusoku",
+    "notation": "睡眠不足(すいみんぶそく)",
+    "trans": [
+      "睡眠不足"
+    ]
+  },
+  {
+    "name": "kinnikutsuu",
+    "notation": "筋肉痛(きんにくつう)",
+    "trans": [
+      "肌肉酸痛"
+    ]
+  },
+  {
+    "name": "katakori",
+    "notation": "肩(かた)こり",
+    "trans": [
+      "肩膀僵硬酸痛"
+    ]
+  },
+  {
+    "name": "youtsuu",
+    "notation": "腰痛(ようつう)",
+    "trans": [
+      "腰痛"
+    ]
+  },
+  {
+    "name": "mushiba",
+    "notation": "虫歯(むしば)",
+    "trans": [
+      "蛀牙"
+    ]
+  },
+  {
+    "name": "kounaien",
+    "notation": "口内炎(こうないえん)",
+    "trans": [
+      "口腔溃疡"
+    ]
+  },
+  {
+    "name": "futsukayoi",
+    "notation": "二日酔(ふつかよ)い",
+    "trans": [
+      "宿醉"
+    ]
+  },
+  {
+    "name": "jinmashin",
+    "notation": "じんましん",
+    "trans": [
+      "荨麻疹"
+    ]
+  },
+  {
+    "name": "kayui",
+    "notation": "かゆい",
+    "trans": [
+      "痒"
+    ]
+  },
+  {
+    "name": "shohousen",
+    "notation": "処方箋(しょほうせん)",
+    "trans": [
+      "处方笺"
+    ]
+  },
+  {
+    "name": "yakkyoku",
+    "notation": "薬局(やっきょく)",
+    "trans": [
+      "药房",
+      "药店"
+    ]
+  },
+  {
+    "name": "yoyaku",
+    "notation": "予約(よやく)",
+    "trans": [
+      "预约"
+    ]
+  },
+  {
+    "name": "shinsatsuken",
+    "notation": "診察券(しんさつけん)",
+    "trans": [
+      "就诊卡"
+    ]
+  },
+  {
+    "name": "monshinhyou",
+    "notation": "問診票(もんしんひょう)",
+    "trans": [
+      "问诊表"
+    ]
+  },
+  {
+    "name": "uketsuke",
+    "notation": "受付(うけつけ)",
+    "trans": [
+      "挂号处",
+      "受理"
+    ]
+  },
+  {
+    "name": "machiaishitsu",
+    "notation": "待合室(まちあいしつ)",
+    "trans": [
+      "候诊室"
+    ]
+  },
+  {
+    "name": "naika",
+    "notation": "内科(ないか)",
+    "trans": [
+      "内科"
+    ]
+  },
+  {
+    "name": "jibika",
+    "notation": "耳鼻科(じびか)",
+    "trans": [
+      "耳鼻喉科"
+    ]
+  },
+  {
+    "name": "hifuka",
+    "notation": "皮膚科(ひふか)",
+    "trans": [
+      "皮肤科"
+    ]
+  },
+  {
+    "name": "okusuritechou",
+    "notation": "お薬手帳(くすりてちょう)",
+    "trans": [
+      "用药记录本"
+    ]
+  },
+  {
+    "name": "shihan'yaku",
+    "notation": "市販薬(しはんやく)",
+    "trans": [
+      "非处方药",
+      "成药"
+    ]
+  },
+  {
+    "name": "itamidome",
+    "notation": "痛(いた)み止(ど)め",
+    "trans": [
+      "止痛药"
+    ]
+  },
+  {
+    "name": "genetsuzai",
+    "notation": "解熱剤(げねつざい)",
+    "trans": [
+      "退烧药"
+    ]
+  },
+  {
+    "name": "megusuri",
+    "notation": "目薬(めぐすり)",
+    "trans": [
+      "眼药水"
+    ]
+  },
+  {
+    "name": "shippu",
+    "notation": "湿布(しっぷ)",
+    "trans": [
+      "膏药",
+      "湿敷贴"
+    ]
+  },
+  {
+    "name": "bansoukou",
+    "notation": "絆創膏(ばんそうこう)",
+    "trans": [
+      "创可贴"
+    ]
+  },
+  {
+    "name": "taionkei",
+    "notation": "体温計(たいおんけい)",
+    "trans": [
+      "体温计"
+    ]
+  },
+  {
+    "name": "atatameru",
+    "notation": "温(あたた)める",
+    "trans": [
+      "加热",
+      "热一下"
+    ]
+  },
+  {
+    "name": "rejibukuro",
+    "notation": "レジ袋(ぶくろ)",
+    "trans": [
+      "购物塑料袋"
+    ]
+  },
+  {
+    "name": "reshiito",
+    "notation": "レシート",
+    "trans": [
+      "收银小票"
+    ]
+  },
+  {
+    "name": "pointokaado",
+    "notation": "ポイントカード",
+    "trans": [
+      "积分卡"
+    ]
+  },
+  {
+    "name": "serufureji",
+    "notation": "セルフレジ",
+    "trans": [
+      "自助收银机"
+    ]
+  },
+  {
+    "name": "hangaku",
+    "notation": "半額(はんがく)",
+    "trans": [
+      "半价"
+    ]
+  },
+  {
+    "name": "kikangentei",
+    "notation": "期間限定(きかんげんてい)",
+    "trans": [
+      "限时供应"
+    ]
+  },
+  {
+    "name": "urikire",
+    "notation": "売(う)り切(き)れ",
+    "trans": [
+      "售罄",
+      "卖光了"
+    ]
+  },
+  {
+    "name": "mochikaeri",
+    "notation": "持(も)ち帰(かえ)り",
+    "trans": [
+      "打包带走",
+      "外带"
+    ]
+  },
+  {
+    "name": "tennai",
+    "notation": "店内(てんない)",
+    "trans": [
+      "店内",
+      "堂食"
+    ]
+  },
+  {
+    "name": "okawari",
+    "notation": "おかわり",
+    "trans": [
+      "续杯",
+      "再来一份"
+    ]
+  },
+  {
+    "name": "okaikei",
+    "notation": "お会計(かいけい)",
+    "trans": [
+      "结账",
+      "买单"
+    ]
+  },
+  {
+    "name": "tabehoudai",
+    "notation": "食(た)べ放題(ほうだい)",
+    "trans": [
+      "自助畅吃"
+    ]
+  },
+  {
+    "name": "teiban",
+    "notation": "定番(ていばん)",
+    "trans": [
+      "经典款",
+      "固定首选"
+    ]
+  },
+  {
+    "name": "nomihoudai",
+    "notation": "飲(の)み放題(ほうだい)",
+    "trans": [
+      "饮品畅饮"
+    ]
+  },
+  {
+    "name": "otsuri",
+    "notation": "お釣(つ)り",
+    "trans": [
+      "找零"
+    ]
+  },
+  {
+    "name": "kozeni",
+    "notation": "小銭(こぜに)",
+    "trans": [
+      "零钱",
+      "硬币"
+    ]
+  },
+  {
+    "name": "genkin",
+    "notation": "現金(げんきん)",
+    "trans": [
+      "现金"
+    ]
+  },
+  {
+    "name": "denshimanee",
+    "notation": "電子(でんし)マネー",
+    "trans": [
+      "电子货币"
+    ]
+  },
+  {
+    "name": "zeikomi",
+    "notation": "税込(ぜいこみ)",
+    "trans": [
+      "含税"
+    ]
+  },
+  {
+    "name": "waribiki",
+    "notation": "割引(わりびき)",
+    "trans": [
+      "折扣",
+      "打折"
+    ]
+  },
+  {
+    "name": "otoku",
+    "notation": "お得(とく)",
+    "trans": [
+      "划算",
+      "实惠"
+    ]
+  },
+  {
+    "name": "nedan",
+    "notation": "値段(ねだん)",
+    "trans": [
+      "价格"
+    ]
+  },
+  {
+    "name": "neage",
+    "notation": "値上(ねあ)げ",
+    "trans": [
+      "涨价"
+    ]
+  },
+  {
+    "name": "shinhatsubai",
+    "notation": "新発売(しんはつばい)",
+    "trans": [
+      "新品上市"
+    ]
+  },
+  {
+    "name": "shinamono",
+    "notation": "品物(しなもの)",
+    "trans": [
+      "商品",
+      "物品"
+    ]
+  },
+  {
+    "name": "shinagire",
+    "notation": "品切(しなぎ)れ",
+    "trans": [
+      "缺货",
+      "断货"
+    ]
+  },
+  {
+    "name": "zaiko",
+    "notation": "在庫(ざいこ)",
+    "trans": [
+      "库存"
+    ]
+  },
+  {
+    "name": "gyouretsu",
+    "notation": "行列(ぎょうれつ)",
+    "trans": [
+      "长队",
+      "排队队伍"
+    ]
+  },
+  {
+    "name": "narabu",
+    "notation": "並(なら)ぶ",
+    "trans": [
+      "排队"
+    ]
+  },
+  {
+    "name": "manseki",
+    "notation": "満席(まんせき)",
+    "trans": [
+      "客满",
+      "没有空位"
+    ]
+  },
+  {
+    "name": "aiseki",
+    "notation": "相席(あいせき)",
+    "trans": [
+      "拼桌"
+    ]
+  },
+  {
+    "name": "chuumon",
+    "notation": "注文(ちゅうもん)",
+    "trans": [
+      "点餐",
+      "订购"
+    ]
+  },
+  {
+    "name": "osusume",
+    "notation": "おすすめ",
+    "trans": [
+      "推荐"
+    ]
+  },
+  {
+    "name": "oomori",
+    "notation": "大盛(おおも)り",
+    "trans": [
+      "大份",
+      "加量"
+    ]
+  },
+  {
+    "name": "teishoku",
+    "notation": "定食(ていしょく)",
+    "trans": [
+      "套餐",
+      "定食"
+    ]
+  },
+  {
+    "name": "higawari",
+    "notation": "日替(ひが)わり",
+    "trans": [
+      "每日更换"
+    ]
+  },
+  {
+    "name": "omochi",
+    "notation": "お持(も)ち",
+    "trans": [
+      "携带",
+      "持有（敬语）"
+    ]
+  },
+  {
+    "name": "ohiya",
+    "notation": "お冷(ひや)",
+    "trans": [
+      "冰水",
+      "凉水"
+    ]
+  },
+  {
+    "name": "oshibori",
+    "notation": "おしぼり",
+    "trans": [
+      "湿毛巾",
+      "湿巾"
+    ]
+  },
+  {
+    "name": "waribashi",
+    "notation": "割(わ)り箸(ばし)",
+    "trans": [
+      "一次性筷子"
+    ]
+  },
+  {
+    "name": "nekojita",
+    "notation": "猫舌(ねこじた)",
+    "trans": [
+      "怕烫的人"
+    ]
+  },
+  {
+    "name": "shoushoku",
+    "notation": "小食(しょうしょく)",
+    "trans": [
+      "食量小；饭量小"
+    ]
+  },
+  {
+    "name": "amatou",
+    "notation": "甘党(あまとう)",
+    "trans": [
+      "爱吃甜食的人"
+    ]
+  },
+  {
+    "name": "kuchinaoshi",
+    "notation": "口直(くちなお)し",
+    "trans": [
+      "清口",
+      "换换口味"
+    ]
+  },
+  {
+    "name": "betsubara",
+    "notation": "別腹(べつばら)",
+    "trans": [
+      "另一个胃"
+    ]
+  },
+  {
+    "name": "kaigui",
+    "notation": "買(か)い食(ぐ)い",
+    "trans": [
+      "买零食边走边吃"
+    ]
+  }
+]

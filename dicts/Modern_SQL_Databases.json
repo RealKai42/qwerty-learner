@@ -1,0 +1,1940 @@
+[
+  {
+    "name": "SELECT",
+    "trans": [
+      "从表中检索指定列的查询语句"
+    ]
+  },
+  {
+    "name": "FROM",
+    "trans": [
+      "指定查询的数据来源表"
+    ]
+  },
+  {
+    "name": "DISTINCT",
+    "trans": [
+      "去除结果集中的重复行"
+    ]
+  },
+  {
+    "name": "DISTINCT ON",
+    "trans": [
+      "按指定表达式分组仅保留首行"
+    ]
+  },
+  {
+    "name": "AS",
+    "trans": [
+      "为列或表指定别名"
+    ]
+  },
+  {
+    "name": "WHERE",
+    "trans": [
+      "分组前按条件过滤数据行"
+    ]
+  },
+  {
+    "name": "AND",
+    "trans": [
+      "要求多个条件同时成立"
+    ]
+  },
+  {
+    "name": "OR",
+    "trans": [
+      "任一条件成立即匹配"
+    ]
+  },
+  {
+    "name": "NOT",
+    "trans": [
+      "对布尔条件取反"
+    ]
+  },
+  {
+    "name": "ORDER BY",
+    "trans": [
+      "按指定列对结果集排序"
+    ]
+  },
+  {
+    "name": "ASC",
+    "trans": [
+      "升序排列，从小到大"
+    ]
+  },
+  {
+    "name": "DESC",
+    "trans": [
+      "降序排列，从大到小"
+    ]
+  },
+  {
+    "name": "NULLS FIRST",
+    "trans": [
+      "排序时将空值排在最前"
+    ]
+  },
+  {
+    "name": "NULLS LAST",
+    "trans": [
+      "排序时将空值排在最后"
+    ]
+  },
+  {
+    "name": "LIMIT",
+    "trans": [
+      "限制查询返回的最大行数"
+    ]
+  },
+  {
+    "name": "OFFSET",
+    "trans": [
+      "跳过前若干行再返回结果"
+    ]
+  },
+  {
+    "name": "FETCH FIRST",
+    "trans": [
+      "标准语法截取结果前若干行"
+    ]
+  },
+  {
+    "name": "BETWEEN",
+    "trans": [
+      "匹配闭区间范围内的值"
+    ]
+  },
+  {
+    "name": "IN",
+    "trans": [
+      "判断值是否属于给定集合"
+    ]
+  },
+  {
+    "name": "NOT IN",
+    "trans": [
+      "排除集合内的值，需警惕空值"
+    ]
+  },
+  {
+    "name": "LIKE",
+    "trans": [
+      "用通配符进行字符串模式匹配"
+    ]
+  },
+  {
+    "name": "ILIKE",
+    "trans": [
+      "忽略大小写的通配符模式匹配"
+    ]
+  },
+  {
+    "name": "ESCAPE",
+    "trans": [
+      "指定模式匹配中的转义字符"
+    ]
+  },
+  {
+    "name": "SIMILAR TO",
+    "trans": [
+      "用标准正则风格匹配字符串"
+    ]
+  },
+  {
+    "name": "REGEXP_LIKE",
+    "trans": [
+      "判断字符串是否符合正则表达式"
+    ]
+  },
+  {
+    "name": "IS NULL",
+    "trans": [
+      "判断值是否为空缺未知"
+    ]
+  },
+  {
+    "name": "IS NOT NULL",
+    "trans": [
+      "筛选有实际取值的记录"
+    ]
+  },
+  {
+    "name": "IS DISTINCT FROM",
+    "trans": [
+      "将空值视为可比值的不等判断"
+    ]
+  },
+  {
+    "name": "COALESCE",
+    "trans": [
+      "返回参数中首个非空值"
+    ]
+  },
+  {
+    "name": "NULLIF",
+    "trans": [
+      "两参数相等时返回空值"
+    ]
+  },
+  {
+    "name": "CASE WHEN",
+    "trans": [
+      "按条件分支返回不同结果"
+    ]
+  },
+  {
+    "name": "CAST",
+    "trans": [
+      "将值显式转换为指定数据类型"
+    ]
+  },
+  {
+    "name": "EXISTS",
+    "trans": [
+      "子查询有返回行时条件为真"
+    ]
+  },
+  {
+    "name": "ANY",
+    "trans": [
+      "与子查询任一值比较成立即真"
+    ]
+  },
+  {
+    "name": "ALL",
+    "trans": [
+      "与子查询全部值比较均成立才真"
+    ]
+  },
+  {
+    "name": "GREATEST",
+    "trans": [
+      "返回参数列表中的最大值"
+    ]
+  },
+  {
+    "name": "LEAST",
+    "trans": [
+      "返回参数列表中的最小值"
+    ]
+  },
+  {
+    "name": "CONCAT",
+    "trans": [
+      "将多个字符串拼接为一个"
+    ]
+  },
+  {
+    "name": "SUBSTRING",
+    "trans": [
+      "按位置和长度截取部分字符串"
+    ]
+  },
+  {
+    "name": "TRIM",
+    "trans": [
+      "移除字符串首尾的空格或字符"
+    ]
+  },
+  {
+    "name": "INNER JOIN",
+    "trans": [
+      "内连接，仅返回两表中匹配条件的行"
+    ]
+  },
+  {
+    "name": "LEFT JOIN",
+    "trans": [
+      "左外连接，保留左表全部行，右侧缺失补空"
+    ]
+  },
+  {
+    "name": "RIGHT JOIN",
+    "trans": [
+      "右外连接，保留右表全部行，左侧缺失补空"
+    ]
+  },
+  {
+    "name": "FULL OUTER JOIN",
+    "trans": [
+      "全外连接，保留两侧所有行，无匹配处补空"
+    ]
+  },
+  {
+    "name": "CROSS JOIN",
+    "trans": [
+      "交叉连接，生成两表的笛卡尔积"
+    ]
+  },
+  {
+    "name": "SELF JOIN",
+    "trans": [
+      "同一张表借助别名与自身关联"
+    ]
+  },
+  {
+    "name": "NATURAL JOIN",
+    "trans": [
+      "按两表所有同名列自动匹配的连接"
+    ]
+  },
+  {
+    "name": "LATERAL",
+    "trans": [
+      "允许子查询引用前面数据源的列"
+    ]
+  },
+  {
+    "name": "LEFT JOIN LATERAL",
+    "trans": [
+      "逐行执行关联子查询，无结果也保留左行"
+    ]
+  },
+  {
+    "name": "STRAIGHT_JOIN",
+    "trans": [
+      "MySQL 中强制按书写顺序读取表"
+    ]
+  },
+  {
+    "name": "ON",
+    "trans": [
+      "指定两表关联匹配条件的子句"
+    ]
+  },
+  {
+    "name": "USING",
+    "trans": [
+      "按两表同名字段关联并合并该输出列"
+    ]
+  },
+  {
+    "name": "UNION",
+    "trans": [
+      "合并多个查询结果并去除重复行"
+    ]
+  },
+  {
+    "name": "UNION ALL",
+    "trans": [
+      "直接拼接多个查询结果，保留重复行"
+    ]
+  },
+  {
+    "name": "INTERSECT",
+    "trans": [
+      "取两个查询结果的交集并去重"
+    ]
+  },
+  {
+    "name": "INTERSECT ALL",
+    "trans": [
+      "取交集，重复行按两侧较少次数保留"
+    ]
+  },
+  {
+    "name": "EXCEPT",
+    "trans": [
+      "取差集，返回仅在前者中的去重行"
+    ]
+  },
+  {
+    "name": "EXCEPT ALL",
+    "trans": [
+      "差集运算，按出现次数逐一抵消重复行"
+    ]
+  },
+  {
+    "name": "NOT EXISTS",
+    "trans": [
+      "子查询没有返回任何行时条件为真"
+    ]
+  },
+  {
+    "name": "Correlated Subquery",
+    "trans": [
+      "引用外层查询字段的嵌套查询"
+    ]
+  },
+  {
+    "name": "Derived Table",
+    "trans": [
+      "写在数据来源子句中的临时结果集"
+    ]
+  },
+  {
+    "name": "Cartesian Product",
+    "trans": [
+      "两个集合所有行的两两组合"
+    ]
+  },
+  {
+    "name": "Equi Join",
+    "trans": [
+      "以等值比较作为匹配条件的关联"
+    ]
+  },
+  {
+    "name": "Semi Join",
+    "trans": [
+      "只判断右侧有无匹配，左行不因此重复"
+    ]
+  },
+  {
+    "name": "Anti Join",
+    "trans": [
+      "仅返回在另一侧找不到匹配的行"
+    ]
+  },
+  {
+    "name": "Nested Loop",
+    "trans": [
+      "遍历外层行并逐一探查内层的关联算法"
+    ]
+  },
+  {
+    "name": "Hash Join",
+    "trans": [
+      "先建散列表再探测匹配的关联算法"
+    ]
+  },
+  {
+    "name": "Merge Join",
+    "trans": [
+      "对两侧有序输入同步扫描的关联算法"
+    ]
+  },
+  {
+    "name": "Join Order",
+    "trans": [
+      "优化器决定各表参与关联的先后次序"
+    ]
+  },
+  {
+    "name": "SINTER",
+    "trans": [
+      "Redis 中返回多个无序集合的共同成员"
+    ]
+  },
+  {
+    "name": "SUNION",
+    "trans": [
+      "Redis 中返回多个无序集合的全部成员"
+    ]
+  },
+  {
+    "name": "SDIFF",
+    "trans": [
+      "Redis 中返回首个集合独有的成员"
+    ]
+  },
+  {
+    "name": "SINTERCARD",
+    "trans": [
+      "Redis 中只统计多集合共同成员的数量"
+    ]
+  },
+  {
+    "name": "ZUNIONSTORE",
+    "trans": [
+      "合并多个有序集合的成员并保存结果"
+    ]
+  },
+  {
+    "name": "ZINTERSTORE",
+    "trans": [
+      "计算有序集合的共同成员并写入新键"
+    ]
+  },
+  {
+    "name": "GROUP BY",
+    "trans": [
+      "按指定列的值将行归类汇总"
+    ]
+  },
+  {
+    "name": "HAVING",
+    "trans": [
+      "对分组汇总后的结果进行条件筛选"
+    ]
+  },
+  {
+    "name": "COUNT",
+    "trans": [
+      "统计行数或非空值个数的函数"
+    ]
+  },
+  {
+    "name": "SUM",
+    "trans": [
+      "计算数值列累加总和的函数"
+    ]
+  },
+  {
+    "name": "AVG",
+    "trans": [
+      "计算非空数值算术平均的函数"
+    ]
+  },
+  {
+    "name": "MIN",
+    "trans": [
+      "返回一组值中最小者的函数"
+    ]
+  },
+  {
+    "name": "MAX",
+    "trans": [
+      "返回一组值中最大者的函数"
+    ]
+  },
+  {
+    "name": "ROLLUP",
+    "trans": [
+      "按列层级逐级生成小计与总计"
+    ]
+  },
+  {
+    "name": "CUBE",
+    "trans": [
+      "为所有维度组合生成汇总结果"
+    ]
+  },
+  {
+    "name": "GROUPING SETS",
+    "trans": [
+      "一次查询中自定义多种汇总维度"
+    ]
+  },
+  {
+    "name": "STRING_AGG",
+    "trans": [
+      "用分隔符将组内文本拼接成串"
+    ]
+  },
+  {
+    "name": "ARRAY_AGG",
+    "trans": [
+      "将组内多行的值收集为数组"
+    ]
+  },
+  {
+    "name": "JSON_AGG",
+    "trans": [
+      "将组内多行聚合为文档数组"
+    ]
+  },
+  {
+    "name": "FILTER",
+    "trans": [
+      "仅让满足条件的行参与聚合计算"
+    ]
+  },
+  {
+    "name": "GROUP_CONCAT",
+    "trans": [
+      "MySQL中将组内值连接为字符串"
+    ]
+  },
+  {
+    "name": "JSONB_AGG",
+    "trans": [
+      "将组内值聚合为二进制格式数组"
+    ]
+  },
+  {
+    "name": "JSON_OBJECTAGG",
+    "trans": [
+      "将组内键值对聚合为单个对象"
+    ]
+  },
+  {
+    "name": "JSON_ARRAYAGG",
+    "trans": [
+      "标准语法下将多行合成文档数组"
+    ]
+  },
+  {
+    "name": "BOOL_AND",
+    "trans": [
+      "组内非空条件全为真时返回真"
+    ]
+  },
+  {
+    "name": "BOOL_OR",
+    "trans": [
+      "组内任一条件为真时返回真"
+    ]
+  },
+  {
+    "name": "BIT_XOR",
+    "trans": [
+      "对组内整数逐位执行异或聚合"
+    ]
+  },
+  {
+    "name": "ANY_VALUE",
+    "trans": [
+      "从组内任意选取一个值返回"
+    ]
+  },
+  {
+    "name": "COUNT DISTINCT",
+    "trans": [
+      "统计去重后的非空值个数"
+    ]
+  },
+  {
+    "name": "GROUPING",
+    "trans": [
+      "判断某列在结果行中是否被汇总"
+    ]
+  },
+  {
+    "name": "WITH ROLLUP",
+    "trans": [
+      "MySQL分组后追加层级小计的子句"
+    ]
+  },
+  {
+    "name": "WITHIN GROUP",
+    "trans": [
+      "为有序集聚合指定组内排序方式"
+    ]
+  },
+  {
+    "name": "PERCENTILE_CONT",
+    "trans": [
+      "通过插值计算连续型百分位数"
+    ]
+  },
+  {
+    "name": "PERCENTILE_DISC",
+    "trans": [
+      "返回实际存在值的离散型百分位数"
+    ]
+  },
+  {
+    "name": "MODE",
+    "trans": [
+      "求组内出现频率最高的值"
+    ]
+  },
+  {
+    "name": "STDDEV_SAMP",
+    "trans": [
+      "计算样本数据的标准差"
+    ]
+  },
+  {
+    "name": "VAR_POP",
+    "trans": [
+      "计算总体数据的方差"
+    ]
+  },
+  {
+    "name": "CORR",
+    "trans": [
+      "计算两列数值的相关系数"
+    ]
+  },
+  {
+    "name": "REGR_SLOPE",
+    "trans": [
+      "求最小二乘拟合直线的斜率"
+    ]
+  },
+  {
+    "name": "PIVOT",
+    "trans": [
+      "将行中的类别值转为多个列展示"
+    ]
+  },
+  {
+    "name": "UNPIVOT",
+    "trans": [
+      "将多个列逆向转换为多行记录"
+    ]
+  },
+  {
+    "name": "crosstab",
+    "trans": [
+      "扩展模块提供的行转列交叉表函数"
+    ]
+  },
+  {
+    "name": "HashAggregate",
+    "trans": [
+      "执行计划中基于散列表的分组算子"
+    ]
+  },
+  {
+    "name": "GroupAggregate",
+    "trans": [
+      "执行计划中基于有序输入的分组算子"
+    ]
+  },
+  {
+    "name": "PFCOUNT",
+    "trans": [
+      "用概率算法估算集合基数"
+    ]
+  },
+  {
+    "name": "WITH",
+    "trans": [
+      "定义公用表表达式的子句起始词"
+    ]
+  },
+  {
+    "name": "RECURSIVE",
+    "trans": [
+      "允许查询引用自身以遍历层级数据"
+    ]
+  },
+  {
+    "name": "OVER",
+    "trans": [
+      "为函数指定计算窗口的子句"
+    ]
+  },
+  {
+    "name": "PARTITION BY",
+    "trans": [
+      "将结果集分组后在各组内独立计算"
+    ]
+  },
+  {
+    "name": "WINDOW",
+    "trans": [
+      "命名可复用窗口定义的子句"
+    ]
+  },
+  {
+    "name": "ROW_NUMBER",
+    "trans": [
+      "为组内各行分配唯一连续序号"
+    ]
+  },
+  {
+    "name": "RANK",
+    "trans": [
+      "并列同名次且后续名次跳号"
+    ]
+  },
+  {
+    "name": "DENSE_RANK",
+    "trans": [
+      "并列同名次且后续名次不跳号"
+    ]
+  },
+  {
+    "name": "PERCENT_RANK",
+    "trans": [
+      "计算行的相对排名百分比"
+    ]
+  },
+  {
+    "name": "CUME_DIST",
+    "trans": [
+      "计算当前值的累积分布比例"
+    ]
+  },
+  {
+    "name": "NTILE",
+    "trans": [
+      "将有序行尽量均匀分成指定桶数"
+    ]
+  },
+  {
+    "name": "LAG",
+    "trans": [
+      "读取当前行之前某偏移行的值"
+    ]
+  },
+  {
+    "name": "LEAD",
+    "trans": [
+      "读取当前行之后某偏移行的值"
+    ]
+  },
+  {
+    "name": "FIRST_VALUE",
+    "trans": [
+      "返回窗口帧内首行的表达式值"
+    ]
+  },
+  {
+    "name": "LAST_VALUE",
+    "trans": [
+      "返回窗口帧内末行的表达式值"
+    ]
+  },
+  {
+    "name": "NTH_VALUE",
+    "trans": [
+      "返回窗口帧内指定序位行的值"
+    ]
+  },
+  {
+    "name": "ROWS BETWEEN",
+    "trans": [
+      "按物理行偏移界定窗口帧范围"
+    ]
+  },
+  {
+    "name": "RANGE BETWEEN",
+    "trans": [
+      "按排序值区间界定窗口帧范围"
+    ]
+  },
+  {
+    "name": "GROUPS BETWEEN",
+    "trans": [
+      "按同序值对等组界定窗口帧"
+    ]
+  },
+  {
+    "name": "UNBOUNDED PRECEDING",
+    "trans": [
+      "窗口帧从分区第一行开始"
+    ]
+  },
+  {
+    "name": "UNBOUNDED FOLLOWING",
+    "trans": [
+      "窗口帧延伸至分区最后一行"
+    ]
+  },
+  {
+    "name": "CURRENT ROW",
+    "trans": [
+      "以正在处理的记录作为帧边界"
+    ]
+  },
+  {
+    "name": "EXCLUDE TIES",
+    "trans": [
+      "从帧中剔除同序行但保留自身"
+    ]
+  },
+  {
+    "name": "EXCLUDE GROUP",
+    "trans": [
+      "从帧中剔除自身及其所有同序行"
+    ]
+  },
+  {
+    "name": "SUM OVER",
+    "trans": [
+      "不折叠行地计算累计或分区总和"
+    ]
+  },
+  {
+    "name": "AVG OVER",
+    "trans": [
+      "常用于计算移动平均值的开窗写法"
+    ]
+  },
+  {
+    "name": "COUNT OVER",
+    "trans": [
+      "保留明细行的同时统计窗口行数"
+    ]
+  },
+  {
+    "name": "FILTER WHERE",
+    "trans": [
+      "仅让满足条件的行参与聚合"
+    ]
+  },
+  {
+    "name": "MATERIALIZED",
+    "trans": [
+      "强制公用表表达式先独立计算暂存"
+    ]
+  },
+  {
+    "name": "NOT MATERIALIZED",
+    "trans": [
+      "允许公用表表达式内联进外层优化"
+    ]
+  },
+  {
+    "name": "anchor member",
+    "trans": [
+      "递归查询中产生初始结果的部分"
+    ]
+  },
+  {
+    "name": "recursive member",
+    "trans": [
+      "递归查询中反复迭代扩展的部分"
+    ]
+  },
+  {
+    "name": "SEARCH DEPTH FIRST",
+    "trans": [
+      "让层级遍历结果按纵深优先排序"
+    ]
+  },
+  {
+    "name": "SEARCH BREADTH FIRST",
+    "trans": [
+      "让层级遍历结果按逐层优先排序"
+    ]
+  },
+  {
+    "name": "CYCLE",
+    "trans": [
+      "检测递归遍历中的环路以防死循环"
+    ]
+  },
+  {
+    "name": "CREATE TABLE",
+    "trans": [
+      "新建数据表并定义列与约束"
+    ]
+  },
+  {
+    "name": "ALTER TABLE",
+    "trans": [
+      "修改现有数据表的结构定义"
+    ]
+  },
+  {
+    "name": "DROP TABLE",
+    "trans": [
+      "彻底删除数据表的结构与数据"
+    ]
+  },
+  {
+    "name": "TRUNCATE",
+    "trans": [
+      "快速清空全表数据但保留结构"
+    ]
+  },
+  {
+    "name": "PRIMARY KEY",
+    "trans": [
+      "唯一标识每行记录的主键约束"
+    ]
+  },
+  {
+    "name": "FOREIGN KEY",
+    "trans": [
+      "引用他表以保证参照完整性"
+    ]
+  },
+  {
+    "name": "UNIQUE",
+    "trans": [
+      "保证列值或列组合不重复"
+    ]
+  },
+  {
+    "name": "NOT NULL",
+    "trans": [
+      "禁止字段存储空值"
+    ]
+  },
+  {
+    "name": "CHECK",
+    "trans": [
+      "按布尔表达式校验写入数据"
+    ]
+  },
+  {
+    "name": "DEFAULT",
+    "trans": [
+      "插入时未指定则采用的预设值"
+    ]
+  },
+  {
+    "name": "GENERATED ALWAYS",
+    "trans": [
+      "声明值总由系统自动产生的列"
+    ]
+  },
+  {
+    "name": "ON DELETE CASCADE",
+    "trans": [
+      "父行移除时连带清除子行"
+    ]
+  },
+  {
+    "name": "ON UPDATE CASCADE",
+    "trans": [
+      "父键变更时子表引用同步修改"
+    ]
+  },
+  {
+    "name": "ON DELETE SET NULL",
+    "trans": [
+      "父行移除时子表引用置空"
+    ]
+  },
+  {
+    "name": "RESTRICT",
+    "trans": [
+      "存在依赖对象时拒绝执行操作"
+    ]
+  },
+  {
+    "name": "REFERENCES",
+    "trans": [
+      "指定外键指向的目标表和列"
+    ]
+  },
+  {
+    "name": "CONSTRAINT",
+    "trans": [
+      "为数据完整性规则命名或声明"
+    ]
+  },
+  {
+    "name": "ADD COLUMN",
+    "trans": [
+      "向已有表中增加新字段"
+    ]
+  },
+  {
+    "name": "DROP COLUMN",
+    "trans": [
+      "从已有表中移除某个字段"
+    ]
+  },
+  {
+    "name": "RENAME COLUMN",
+    "trans": [
+      "更改已有字段的名称"
+    ]
+  },
+  {
+    "name": "ADD CONSTRAINT",
+    "trans": [
+      "为已有表追加完整性规则"
+    ]
+  },
+  {
+    "name": "DROP CONSTRAINT",
+    "trans": [
+      "移除表上已定义的完整性规则"
+    ]
+  },
+  {
+    "name": "CREATE INDEX",
+    "trans": [
+      "建立加速查询的辅助数据结构"
+    ]
+  },
+  {
+    "name": "CREATE VIEW",
+    "trans": [
+      "将查询语句保存为虚拟表"
+    ]
+  },
+  {
+    "name": "MATERIALIZED VIEW",
+    "trans": [
+      "结果实际落盘、可刷新的查询对象"
+    ]
+  },
+  {
+    "name": "CREATE SCHEMA",
+    "trans": [
+      "新建用于组织对象的命名空间"
+    ]
+  },
+  {
+    "name": "CREATE SEQUENCE",
+    "trans": [
+      "新建独立的递增编号生成器"
+    ]
+  },
+  {
+    "name": "CREATE TYPE",
+    "trans": [
+      "定义用户自定义的数据类型"
+    ]
+  },
+  {
+    "name": "CREATE DOMAIN",
+    "trans": [
+      "基于基础类型定义带规则的类型"
+    ]
+  },
+  {
+    "name": "AS IDENTITY",
+    "trans": [
+      "符合标准的自增列声明子句"
+    ]
+  },
+  {
+    "name": "AUTO_INCREMENT",
+    "trans": [
+      "MySQL中整数列自动递增属性"
+    ]
+  },
+  {
+    "name": "IF NOT EXISTS",
+    "trans": [
+      "仅当对象尚未存在时才创建"
+    ]
+  },
+  {
+    "name": "TEMPORARY TABLE",
+    "trans": [
+      "仅在当前会话内可见的临时表"
+    ]
+  },
+  {
+    "name": "DEFERRABLE",
+    "trans": [
+      "允许约束推迟到事务提交时校验"
+    ]
+  },
+  {
+    "name": "INITIALLY DEFERRED",
+    "trans": [
+      "约束默认在事务结束时才检查"
+    ]
+  },
+  {
+    "name": "NOT VALID",
+    "trans": [
+      "添加约束时暂不扫描历史数据"
+    ]
+  },
+  {
+    "name": "VALIDATE CONSTRAINT",
+    "trans": [
+      "补充校验存量行是否符合规则"
+    ]
+  },
+  {
+    "name": "EXCLUDE USING",
+    "trans": [
+      "用索引运算符防止行间冲突"
+    ]
+  },
+  {
+    "name": "normalization",
+    "trans": [
+      "按范式拆分表以减少数据冗余"
+    ]
+  },
+  {
+    "name": "DROP INDEX",
+    "trans": [
+      "删除已有的检索加速结构"
+    ]
+  },
+  {
+    "name": "REINDEX",
+    "trans": [
+      "重建损坏或膨胀的检索结构"
+    ]
+  },
+  {
+    "name": "CONCURRENTLY",
+    "trans": [
+      "在线构建或刷新，尽量不阻塞读写"
+    ]
+  },
+  {
+    "name": "UNIQUE INDEX",
+    "trans": [
+      "保证键值不重复的检索结构"
+    ]
+  },
+  {
+    "name": "PARTIAL INDEX",
+    "trans": [
+      "仅收录满足条件行的部分索引"
+    ]
+  },
+  {
+    "name": "COVERING INDEX",
+    "trans": [
+      "包含查询所需全部列，可免回表"
+    ]
+  },
+  {
+    "name": "COMPOSITE INDEX",
+    "trans": [
+      "由多个列按顺序组合而成的索引"
+    ]
+  },
+  {
+    "name": "EXPRESSION INDEX",
+    "trans": [
+      "基于函数或计算结果建立的索引"
+    ]
+  },
+  {
+    "name": "CLUSTERED INDEX",
+    "trans": [
+      "数据行按键序与索引一起存储"
+    ]
+  },
+  {
+    "name": "SECONDARY INDEX",
+    "trans": [
+      "主键之外的辅助检索结构"
+    ]
+  },
+  {
+    "name": "INVISIBLE INDEX",
+    "trans": [
+      "仍被维护但优化器默认忽略的索引"
+    ]
+  },
+  {
+    "name": "FULLTEXT INDEX",
+    "trans": [
+      "用于文本分词匹配搜索的索引"
+    ]
+  },
+  {
+    "name": "SPATIAL INDEX",
+    "trans": [
+      "加速地理与几何数据查询的索引"
+    ]
+  },
+  {
+    "name": "B-TREE",
+    "trans": [
+      "默认的平衡树结构，适合等值与范围"
+    ]
+  },
+  {
+    "name": "HASH INDEX",
+    "trans": [
+      "基于散列值、适合等值匹配的索引"
+    ]
+  },
+  {
+    "name": "GIN",
+    "trans": [
+      "通用倒排结构，适合数组与文档"
+    ]
+  },
+  {
+    "name": "GiST",
+    "trans": [
+      "通用搜索树框架，适合几何与范围"
+    ]
+  },
+  {
+    "name": "SP-GiST",
+    "trans": [
+      "支持非平衡分区结构的搜索树"
+    ]
+  },
+  {
+    "name": "BRIN",
+    "trans": [
+      "按数据块记录摘要的轻量索引"
+    ]
+  },
+  {
+    "name": "INCLUDE",
+    "trans": [
+      "向索引附加非键列以支持免回表"
+    ]
+  },
+  {
+    "name": "FILLFACTOR",
+    "trans": [
+      "控制页面填充比例的存储参数"
+    ]
+  },
+  {
+    "name": "FORCE INDEX",
+    "trans": [
+      "强烈要求优化器走指定索引的提示"
+    ]
+  },
+  {
+    "name": "REFRESH MATERIALIZED VIEW",
+    "trans": [
+      "重新计算并更新预存的查询结果"
+    ]
+  },
+  {
+    "name": "WITH CHECK OPTION",
+    "trans": [
+      "限制经虚拟表写入的行须符合条件"
+    ]
+  },
+  {
+    "name": "EXPLAIN",
+    "trans": [
+      "显示语句的预估执行计划"
+    ]
+  },
+  {
+    "name": "EXPLAIN ANALYZE",
+    "trans": [
+      "实际运行语句并报告真实耗时与行数"
+    ]
+  },
+  {
+    "name": "ANALYZE",
+    "trans": [
+      "收集表的统计信息供优化器使用"
+    ]
+  },
+  {
+    "name": "SEQ SCAN",
+    "trans": [
+      "逐页读取整张表的顺序访问方式"
+    ]
+  },
+  {
+    "name": "INDEX SCAN",
+    "trans": [
+      "经索引定位后再读取表中数据行"
+    ]
+  },
+  {
+    "name": "INDEX ONLY SCAN",
+    "trans": [
+      "尽量只读索引即可返回结果的访问"
+    ]
+  },
+  {
+    "name": "BITMAP INDEX SCAN",
+    "trans": [
+      "遍历索引生成匹配位置的位图"
+    ]
+  },
+  {
+    "name": "BITMAP HEAP SCAN",
+    "trans": [
+      "依据位图按页批量读取表数据"
+    ]
+  },
+  {
+    "name": "CARDINALITY",
+    "trans": [
+      "列中不同值数量或结果行数估计"
+    ]
+  },
+  {
+    "name": "SELECTIVITY",
+    "trans": [
+      "条件过滤后保留行所占的比例"
+    ]
+  },
+  {
+    "name": "BEGIN",
+    "trans": [
+      "开启一个新的事务块"
+    ]
+  },
+  {
+    "name": "START TRANSACTION",
+    "trans": [
+      "标准语法显式开启事务，可指定访问模式"
+    ]
+  },
+  {
+    "name": "COMMIT",
+    "trans": [
+      "提交事务，使全部修改永久生效"
+    ]
+  },
+  {
+    "name": "ROLLBACK",
+    "trans": [
+      "撤销当前事务内的全部修改"
+    ]
+  },
+  {
+    "name": "SAVEPOINT",
+    "trans": [
+      "在事务内部设置可局部回退的标记点"
+    ]
+  },
+  {
+    "name": "ROLLBACK TO SAVEPOINT",
+    "trans": [
+      "撤销到指定标记点，事务保持打开"
+    ]
+  },
+  {
+    "name": "RELEASE SAVEPOINT",
+    "trans": [
+      "销毁指定标记点但保留其后的修改"
+    ]
+  },
+  {
+    "name": "SET TRANSACTION",
+    "trans": [
+      "设定当前事务的隔离级别等特性"
+    ]
+  },
+  {
+    "name": "ISOLATION LEVEL",
+    "trans": [
+      "控制并发事务间数据可见程度的设置"
+    ]
+  },
+  {
+    "name": "READ UNCOMMITTED",
+    "trans": [
+      "最低隔离级，标准上允许脏数据可见"
+    ]
+  },
+  {
+    "name": "READ COMMITTED",
+    "trans": [
+      "每条语句只能看到已提交的数据"
+    ]
+  },
+  {
+    "name": "REPEATABLE READ",
+    "trans": [
+      "事务内多次查询同一行结果保持一致"
+    ]
+  },
+  {
+    "name": "SERIALIZABLE",
+    "trans": [
+      "最严格隔离级，效果等同串行执行"
+    ]
+  },
+  {
+    "name": "DIRTY READ",
+    "trans": [
+      "读到其他事务尚未提交的数据"
+    ]
+  },
+  {
+    "name": "NONREPEATABLE READ",
+    "trans": [
+      "同一事务两次读同一行得到不同值"
+    ]
+  },
+  {
+    "name": "PHANTOM READ",
+    "trans": [
+      "重复范围查询时结果集出现新增行"
+    ]
+  },
+  {
+    "name": "LOST UPDATE",
+    "trans": [
+      "并发写入互相覆盖导致修改丢失"
+    ]
+  },
+  {
+    "name": "WRITE SKEW",
+    "trans": [
+      "并发事务基于旧快照各改不同行破坏约束"
+    ]
+  },
+  {
+    "name": "MVCC",
+    "trans": [
+      "多版本并发控制，使读写互不阻塞"
+    ]
+  },
+  {
+    "name": "SNAPSHOT ISOLATION",
+    "trans": [
+      "事务基于某一时刻的一致性数据视图运行"
+    ]
+  },
+  {
+    "name": "FOR UPDATE",
+    "trans": [
+      "查询时对命中行加排他行锁"
+    ]
+  },
+  {
+    "name": "FOR SHARE",
+    "trans": [
+      "查询时加共享行锁，阻止他人修改"
+    ]
+  },
+  {
+    "name": "FOR NO KEY UPDATE",
+    "trans": [
+      "较弱的排他行锁，不阻塞外键检查"
+    ]
+  },
+  {
+    "name": "SKIP LOCKED",
+    "trans": [
+      "忽略已被锁定的行，常用于任务队列"
+    ]
+  },
+  {
+    "name": "NOWAIT",
+    "trans": [
+      "无法立即获得锁时直接报错返回"
+    ]
+  },
+  {
+    "name": "LOCK TABLE",
+    "trans": [
+      "显式对整张数据表加锁"
+    ]
+  },
+  {
+    "name": "DEADLOCK",
+    "trans": [
+      "事务循环等待彼此资源而无法推进"
+    ]
+  },
+  {
+    "name": "lock_timeout",
+    "trans": [
+      "限定等待获取锁最长时间的参数"
+    ]
+  },
+  {
+    "name": "Gap Lock",
+    "trans": [
+      "锁住索引记录之间的区间以阻止插入"
+    ]
+  },
+  {
+    "name": "Next-Key Lock",
+    "trans": [
+      "记录锁与其前方间隙锁的组合"
+    ]
+  },
+  {
+    "name": "Advisory Lock",
+    "trans": [
+      "由应用自定义含义的协作式锁"
+    ]
+  },
+  {
+    "name": "Optimistic Locking",
+    "trans": [
+      "提交更新时校验版本号来检测冲突"
+    ]
+  },
+  {
+    "name": "WAL",
+    "trans": [
+      "数据页落盘前先持久化变更日志"
+    ]
+  },
+  {
+    "name": "CHECKPOINT",
+    "trans": [
+      "将脏页刷盘并缩短崩溃恢复时间"
+    ]
+  },
+  {
+    "name": "VACUUM",
+    "trans": [
+      "回收死元组占用的存储空间"
+    ]
+  },
+  {
+    "name": "Autovacuum",
+    "trans": [
+      "后台自动清理过期行版本的守护进程"
+    ]
+  },
+  {
+    "name": "Two-Phase Commit",
+    "trans": [
+      "先准备后确认的分布式原子提交协议"
+    ]
+  },
+  {
+    "name": "PREPARE TRANSACTION",
+    "trans": [
+      "持久化事务状态，等待后续最终决定"
+    ]
+  },
+  {
+    "name": "WATCH",
+    "trans": [
+      "Redis 监视键，若被改动则事务中止"
+    ]
+  },
+  {
+    "name": "MULTI",
+    "trans": [
+      "Redis 标记事务开始，后续命令入队"
+    ]
+  },
+  {
+    "name": "JSONB",
+    "trans": [
+      "二进制格式存储的半结构化文档类型"
+    ]
+  },
+  {
+    "name": "UPSERT",
+    "trans": [
+      "记录不存在则插入，存在则更新"
+    ]
+  },
+  {
+    "name": "ON CONFLICT",
+    "trans": [
+      "插入违反唯一约束时的处理子句"
+    ]
+  },
+  {
+    "name": "ON DUPLICATE KEY UPDATE",
+    "trans": [
+      "唯一键重复时改为修改原行的子句"
+    ]
+  },
+  {
+    "name": "RETURNING",
+    "trans": [
+      "写操作后直接返回受影响的行数据"
+    ]
+  },
+  {
+    "name": "MERGE",
+    "trans": [
+      "按匹配条件合并源表到目标表"
+    ]
+  },
+  {
+    "name": "TRIGGER",
+    "trans": [
+      "数据变更事件发生时自动执行的对象"
+    ]
+  },
+  {
+    "name": "STORED PROCEDURE",
+    "trans": [
+      "保存在服务端、可调用的程序单元"
+    ]
+  },
+  {
+    "name": "PARTITIONING",
+    "trans": [
+      "将大表按规则拆成多个物理子表"
+    ]
+  },
+  {
+    "name": "SHARDING",
+    "trans": [
+      "数据水平拆分到多台数据库节点"
+    ]
+  },
+  {
+    "name": "READ REPLICA",
+    "trans": [
+      "分担查询流量的只读副本"
+    ]
+  },
+  {
+    "name": "CONNECTION POOL",
+    "trans": [
+      "复用数据库会话以降低建连开销"
+    ]
+  },
+  {
+    "name": "PREPARED STATEMENT",
+    "trans": [
+      "预编译并可绑定参数反复执行的语句"
+    ]
+  },
+  {
+    "name": "CTE",
+    "trans": [
+      "查询内定义的命名临时结果集"
+    ]
+  },
+  {
+    "name": "WITH RECURSIVE",
+    "trans": [
+      "用于遍历树形层级数据的自引用查询"
+    ]
+  },
+  {
+    "name": "WINDOW FUNCTION",
+    "trans": [
+      "在相关行集合上计算且不折叠行"
+    ]
+  },
+  {
+    "name": "GENERATED COLUMN",
+    "trans": [
+      "值由表达式自动计算得出的字段"
+    ]
+  },
+  {
+    "name": "GIN INDEX",
+    "trans": [
+      "适合数组和全文检索的倒排结构"
+    ]
+  },
+  {
+    "name": "GiST INDEX",
+    "trans": [
+      "支持几何与范围查询的通用搜索树"
+    ]
+  },
+  {
+    "name": "BRIN INDEX",
+    "trans": [
+      "按数据块记录摘要的轻量级索引"
+    ]
+  },
+  {
+    "name": "LOGICAL REPLICATION",
+    "trans": [
+      "按行级变更订阅并同步数据"
+    ]
+  },
+  {
+    "name": "JSON_TABLE",
+    "trans": [
+      "将文档数据展开为关系行列的函数"
+    ]
+  },
+  {
+    "name": "jsonb_set",
+    "trans": [
+      "修改二进制文档中指定路径的值"
+    ]
+  },
+  {
+    "name": "FOREIGN DATA WRAPPER",
+    "trans": [
+      "像访问本地表一样查询外部数据源"
+    ]
+  },
+  {
+    "name": "ROW LEVEL SECURITY",
+    "trans": [
+      "按策略限制用户可见或可改的记录"
+    ]
+  },
+  {
+    "name": "GET",
+    "trans": [
+      "读取指定键的字符串值"
+    ]
+  },
+  {
+    "name": "SET",
+    "trans": [
+      "写入字符串键值，可附带过期与条件选项"
+    ]
+  },
+  {
+    "name": "SETEX",
+    "trans": [
+      "写入键值的同时指定秒级存活时间"
+    ]
+  },
+  {
+    "name": "MGET",
+    "trans": [
+      "一次往返批量读取多个键的值"
+    ]
+  },
+  {
+    "name": "INCR",
+    "trans": [
+      "将键中的整数原子性加一"
+    ]
+  },
+  {
+    "name": "EXPIRE",
+    "trans": [
+      "为已有键设置秒级过期时间"
+    ]
+  },
+  {
+    "name": "TTL",
+    "trans": [
+      "查询键的剩余存活秒数"
+    ]
+  },
+  {
+    "name": "PERSIST",
+    "trans": [
+      "移除键的过期时间，使其长期保留"
+    ]
+  },
+  {
+    "name": "DEL",
+    "trans": [
+      "同步删除一个或多个键"
+    ]
+  },
+  {
+    "name": "UNLINK",
+    "trans": [
+      "先摘除键名，再由后台异步回收内存"
+    ]
+  },
+  {
+    "name": "SCAN",
+    "trans": [
+      "基于游标增量遍历键空间，避免阻塞"
+    ]
+  },
+  {
+    "name": "HSET",
+    "trans": [
+      "设置哈希结构中的一个或多个字段"
+    ]
+  },
+  {
+    "name": "HGET",
+    "trans": [
+      "读取哈希结构中单个字段的值"
+    ]
+  },
+  {
+    "name": "HGETALL",
+    "trans": [
+      "返回哈希结构的全部字段与值"
+    ]
+  },
+  {
+    "name": "HINCRBY",
+    "trans": [
+      "对哈希字段中的整数做原子增减"
+    ]
+  },
+  {
+    "name": "LPUSH",
+    "trans": [
+      "从列表头部插入元素"
+    ]
+  },
+  {
+    "name": "RPOP",
+    "trans": [
+      "从列表尾部弹出并返回元素"
+    ]
+  },
+  {
+    "name": "BRPOP",
+    "trans": [
+      "阻塞等待并弹出列表尾部元素"
+    ]
+  },
+  {
+    "name": "LRANGE",
+    "trans": [
+      "按下标区间读取列表元素"
+    ]
+  },
+  {
+    "name": "SADD",
+    "trans": [
+      "向无序集合添加不重复成员"
+    ]
+  },
+  {
+    "name": "SISMEMBER",
+    "trans": [
+      "检查某个值是否属于指定集合"
+    ]
+  },
+  {
+    "name": "ZADD",
+    "trans": [
+      "向有序集合写入带分值的成员"
+    ]
+  },
+  {
+    "name": "ZRANGE",
+    "trans": [
+      "按排名或分值区间读取有序成员"
+    ]
+  },
+  {
+    "name": "ZINCRBY",
+    "trans": [
+      "原子增加有序集合成员的分值"
+    ]
+  },
+  {
+    "name": "XADD",
+    "trans": [
+      "向消息流追加一条记录"
+    ]
+  },
+  {
+    "name": "XREADGROUP",
+    "trans": [
+      "以消费者组身份读取消息流"
+    ]
+  },
+  {
+    "name": "XACK",
+    "trans": [
+      "确认消费组中的消息已处理完成"
+    ]
+  },
+  {
+    "name": "PUBLISH",
+    "trans": [
+      "向指定频道广播消息"
+    ]
+  },
+  {
+    "name": "SUBSCRIBE",
+    "trans": [
+      "监听频道以实时接收推送消息"
+    ]
+  },
+  {
+    "name": "EXEC",
+    "trans": [
+      "提交并顺序执行事务队列中的命令"
+    ]
+  },
+  {
+    "name": "pipelining",
+    "trans": [
+      "批量发送命令以减少网络往返开销"
+    ]
+  },
+  {
+    "name": "eviction policy",
+    "trans": [
+      "内存达到上限时淘汰数据的规则"
+    ]
+  },
+  {
+    "name": "LRU",
+    "trans": [
+      "优先淘汰最久未被访问数据的算法"
+    ]
+  },
+  {
+    "name": "LFU",
+    "trans": [
+      "优先淘汰访问频率最低数据的算法"
+    ]
+  },
+  {
+    "name": "cache stampede",
+    "trans": [
+      "热点数据失效后大量请求同时回源"
+    ]
+  },
+  {
+    "name": "cache-aside",
+    "trans": [
+      "应用先查缓存，未命中再读库并回填"
+    ]
+  }
+]

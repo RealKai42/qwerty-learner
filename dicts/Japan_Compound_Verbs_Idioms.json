@@ -1,0 +1,2344 @@
+[
+  {
+    "name": "torikumu",
+    "notation": "取(と)り組(く)む",
+    "trans": [
+      "致力于",
+      "认真对待"
+    ]
+  },
+  {
+    "name": "torikesu",
+    "notation": "取(と)り消(け)す",
+    "trans": [
+      "取消",
+      "撤销"
+    ]
+  },
+  {
+    "name": "torikaeru",
+    "notation": "取(と)り替(か)える",
+    "trans": [
+      "更换",
+      "交换"
+    ]
+  },
+  {
+    "name": "toriireru",
+    "notation": "取(と)り入(い)れる",
+    "trans": [
+      "引进",
+      "采纳"
+    ]
+  },
+  {
+    "name": "torinozoku",
+    "notation": "取(と)り除(のぞ)く",
+    "trans": [
+      "去除",
+      "消除"
+    ]
+  },
+  {
+    "name": "toriatsukau",
+    "notation": "取(と)り扱(あつか)う",
+    "trans": [
+      "处理",
+      "经营",
+      "操作"
+    ]
+  },
+  {
+    "name": "torikakomu",
+    "notation": "取(と)り囲(かこ)む",
+    "trans": [
+      "包围",
+      "围住"
+    ]
+  },
+  {
+    "name": "torimodosu",
+    "notation": "取(と)り戻(もど)す",
+    "trans": [
+      "取回",
+      "恢复"
+    ]
+  },
+  {
+    "name": "hikiukeru",
+    "notation": "引(ひ)き受(う)ける",
+    "trans": [
+      "承担",
+      "接受"
+    ]
+  },
+  {
+    "name": "hikiokosu",
+    "notation": "引(ひ)き起(お)こす",
+    "trans": [
+      "引起",
+      "引发"
+    ]
+  },
+  {
+    "name": "hikitsugu",
+    "notation": "引(ひ)き継(つ)ぐ",
+    "trans": [
+      "接替",
+      "继承"
+    ]
+  },
+  {
+    "name": "hikitomeru",
+    "notation": "引(ひ)き止(と)める",
+    "trans": [
+      "挽留",
+      "拉住"
+    ]
+  },
+  {
+    "name": "hikihanasu",
+    "notation": "引(ひ)き離(はな)す",
+    "trans": [
+      "拉开",
+      "甩开"
+    ]
+  },
+  {
+    "name": "hikikaesu",
+    "notation": "引(ひ)き返(かえ)す",
+    "trans": [
+      "折返",
+      "返回"
+    ]
+  },
+  {
+    "name": "hikidasu",
+    "notation": "引(ひ)き出(だ)す",
+    "trans": [
+      "取出",
+      "激发出"
+    ]
+  },
+  {
+    "name": "uchiawaseru",
+    "notation": "打(う)ち合(あ)わせる",
+    "trans": [
+      "商量",
+      "事先磋商"
+    ]
+  },
+  {
+    "name": "uchiakeru",
+    "notation": "打(う)ち明(あ)ける",
+    "trans": [
+      "坦率说出",
+      "吐露"
+    ]
+  },
+  {
+    "name": "uchikesu",
+    "notation": "打(う)ち消(け)す",
+    "trans": [
+      "否认",
+      "消除"
+    ]
+  },
+  {
+    "name": "uchikomu",
+    "notation": "打(う)ち込(こ)む",
+    "trans": [
+      "热衷于",
+      "打入"
+    ]
+  },
+  {
+    "name": "uchikiru",
+    "notation": "打(う)ち切(き)る",
+    "trans": [
+      "中止",
+      "截止"
+    ]
+  },
+  {
+    "name": "norikoeru",
+    "notation": "乗(の)り越(こ)える",
+    "trans": [
+      "克服",
+      "越过"
+    ]
+  },
+  {
+    "name": "norikaeru",
+    "notation": "乗(の)り換(か)える",
+    "trans": [
+      "换乘",
+      "改换"
+    ]
+  },
+  {
+    "name": "noriokureru",
+    "notation": "乗(の)り遅(おく)れる",
+    "trans": [
+      "没赶上车",
+      "落后于潮流"
+    ]
+  },
+  {
+    "name": "norisugosu",
+    "notation": "乗(の)り過(す)ごす",
+    "trans": [
+      "坐过站"
+    ]
+  },
+  {
+    "name": "norikomu",
+    "notation": "乗(の)り込(こ)む",
+    "trans": [
+      "乘上",
+      "开进"
+    ]
+  },
+  {
+    "name": "norikiru",
+    "notation": "乗(の)り切(き)る",
+    "trans": [
+      "渡过难关",
+      "撑过"
+    ]
+  },
+  {
+    "name": "uketomeru",
+    "notation": "受(う)け止(と)める",
+    "trans": [
+      "接住",
+      "认真对待"
+    ]
+  },
+  {
+    "name": "ukeireru",
+    "notation": "受(う)け入(い)れる",
+    "trans": [
+      "接受",
+      "接纳"
+    ]
+  },
+  {
+    "name": "uketsugu",
+    "notation": "受(う)け継(つ)ぐ",
+    "trans": [
+      "继承",
+      "传承"
+    ]
+  },
+  {
+    "name": "ukemotsu",
+    "notation": "受(う)け持(も)つ",
+    "trans": [
+      "担任",
+      "负责"
+    ]
+  },
+  {
+    "name": "uketoru",
+    "notation": "受(う)け取(と)る",
+    "trans": [
+      "领取",
+      "理解为"
+    ]
+  },
+  {
+    "name": "ukenagasu",
+    "notation": "受(う)け流(なが)す",
+    "trans": [
+      "巧妙应付",
+      "不当回事"
+    ]
+  },
+  {
+    "name": "atehamaru",
+    "notation": "当(あ)てはまる",
+    "trans": [
+      "适用",
+      "符合"
+    ]
+  },
+  {
+    "name": "naritatsu",
+    "notation": "成(な)り立(た)つ",
+    "trans": [
+      "成立",
+      "由……构成"
+    ]
+  },
+  {
+    "name": "sashitsukaeru",
+    "notation": "差(さ)し支(つか)える",
+    "trans": [
+      "妨碍",
+      "有影响"
+    ]
+  },
+  {
+    "name": "tsukitomeru",
+    "notation": "突(つ)き止(と)める",
+    "trans": [
+      "查明",
+      "追查到"
+    ]
+  },
+  {
+    "name": "hikkakaru",
+    "notation": "引(ひ)っ掛(か)かる",
+    "trans": [
+      "挂住",
+      "上当",
+      "放心不下"
+    ]
+  },
+  {
+    "name": "toritsukeru",
+    "notation": "取(と)り付(つ)ける",
+    "trans": [
+      "安装",
+      "取得同意"
+    ]
+  },
+  {
+    "name": "hikinobasu",
+    "notation": "引(ひ)き延(の)ばす",
+    "trans": [
+      "拖延",
+      "拉长"
+    ]
+  },
+  {
+    "name": "hanashikakeru",
+    "notation": "話(はな)しかける",
+    "trans": [
+      "搭话",
+      "向……攀谈"
+    ]
+  },
+  {
+    "name": "yobikakeru",
+    "notation": "呼(よ)びかける",
+    "trans": [
+      "呼吁",
+      "招呼"
+    ]
+  },
+  {
+    "name": "oikakeru",
+    "notation": "追(お)いかける",
+    "trans": [
+      "追赶",
+      "追求"
+    ]
+  },
+  {
+    "name": "dekakeru",
+    "notation": "出(で)かける",
+    "trans": [
+      "出门",
+      "外出"
+    ]
+  },
+  {
+    "name": "tabekakeru",
+    "notation": "食(た)べかける",
+    "trans": [
+      "吃到一半",
+      "刚要吃"
+    ]
+  },
+  {
+    "name": "yomikakeru",
+    "notation": "読(よ)みかける",
+    "trans": [
+      "读到一半",
+      "刚开始读"
+    ]
+  },
+  {
+    "name": "hatarakikakeru",
+    "notation": "働(はたら)きかける",
+    "trans": [
+      "做工作",
+      "推动",
+      "发动"
+    ]
+  },
+  {
+    "name": "toikakeru",
+    "notation": "問(と)いかける",
+    "trans": [
+      "发问",
+      "询问"
+    ]
+  },
+  {
+    "name": "mikakeru",
+    "notation": "見(み)かける",
+    "trans": [
+      "看见",
+      "偶然看到"
+    ]
+  },
+  {
+    "name": "yomitoru",
+    "notation": "読(よ)み取(と)る",
+    "trans": [
+      "读懂",
+      "读取"
+    ]
+  },
+  {
+    "name": "kikitoru",
+    "notation": "聞(き)き取(と)る",
+    "trans": [
+      "听清",
+      "听取"
+    ]
+  },
+  {
+    "name": "kiritoru",
+    "notation": "切(き)り取(と)る",
+    "trans": [
+      "剪下",
+      "截取"
+    ]
+  },
+  {
+    "name": "nukitoru",
+    "notation": "抜(ぬ)き取(と)る",
+    "trans": [
+      "抽出",
+      "拔取"
+    ]
+  },
+  {
+    "name": "kaitoru",
+    "notation": "買(か)い取(と)る",
+    "trans": [
+      "收购",
+      "买下"
+    ]
+  },
+  {
+    "name": "kakitoru",
+    "notation": "書(か)き取(と)る",
+    "trans": [
+      "记录下来",
+      "听写"
+    ]
+  },
+  {
+    "name": "hikitoru",
+    "notation": "引(ひ)き取(と)る",
+    "trans": [
+      "领回",
+      "收养",
+      "回收"
+    ]
+  },
+  {
+    "name": "hanashiau",
+    "notation": "話(はな)し合(あ)う",
+    "trans": [
+      "商量",
+      "讨论"
+    ]
+  },
+  {
+    "name": "tasukeau",
+    "notation": "助(たす)け合(あ)う",
+    "trans": [
+      "互相帮助"
+    ]
+  },
+  {
+    "name": "mukiau",
+    "notation": "向(む)き合(あ)う",
+    "trans": [
+      "面对面",
+      "正视"
+    ]
+  },
+  {
+    "name": "mitomeau",
+    "notation": "認(みと)め合(あ)う",
+    "trans": [
+      "互相认可",
+      "彼此接纳"
+    ]
+  },
+  {
+    "name": "sasoiau",
+    "notation": "誘(さそ)い合(あ)う",
+    "trans": [
+      "相互邀约",
+      "结伴"
+    ]
+  },
+  {
+    "name": "kisoiau",
+    "notation": "競(きそ)い合(あ)う",
+    "trans": [
+      "互相竞争",
+      "比赛"
+    ]
+  },
+  {
+    "name": "mitsumeau",
+    "notation": "見(み)つめ合(あ)う",
+    "trans": [
+      "互相凝视",
+      "对视"
+    ]
+  },
+  {
+    "name": "niau",
+    "notation": "似合(にあ)う",
+    "trans": [
+      "合适",
+      "相称"
+    ]
+  },
+  {
+    "name": "maniau",
+    "notation": "間(ま)に合(あ)う",
+    "trans": [
+      "赶得上",
+      "来得及"
+    ]
+  },
+  {
+    "name": "shiriau",
+    "notation": "知(し)り合(あ)う",
+    "trans": [
+      "相识",
+      "结识"
+    ]
+  },
+  {
+    "name": "sasaeau",
+    "notation": "支(ささ)え合(あ)う",
+    "trans": [
+      "互相支持",
+      "相互扶持"
+    ]
+  },
+  {
+    "name": "yuzuriau",
+    "notation": "譲(ゆず)り合(あ)う",
+    "trans": [
+      "互相谦让"
+    ]
+  },
+  {
+    "name": "oitsuku",
+    "notation": "追(お)い付(つ)く",
+    "trans": [
+      "追上",
+      "赶上"
+    ]
+  },
+  {
+    "name": "omoitsuku",
+    "notation": "思(おも)い付(つ)く",
+    "trans": [
+      "想到",
+      "想出"
+    ]
+  },
+  {
+    "name": "kiduku",
+    "notation": "気付(きづ)く",
+    "trans": [
+      "注意到",
+      "察觉"
+    ]
+  },
+  {
+    "name": "ochitsuku",
+    "notation": "落(お)ち着(つ)く",
+    "trans": [
+      "沉着",
+      "平静",
+      "安顿"
+    ]
+  },
+  {
+    "name": "tadoritsuku",
+    "notation": "たどり着(つ)く",
+    "trans": [
+      "好不容易到达",
+      "终于走到"
+    ]
+  },
+  {
+    "name": "musubitsuku",
+    "notation": "結(むす)び付(つ)く",
+    "trans": [
+      "联系在一起",
+      "结合"
+    ]
+  },
+  {
+    "name": "chikaduku",
+    "notation": "近付(ちかづ)く",
+    "trans": [
+      "靠近",
+      "临近"
+    ]
+  },
+  {
+    "name": "kataduku",
+    "notation": "片付(かたづ)く",
+    "trans": [
+      "收拾整齐",
+      "解决"
+    ]
+  },
+  {
+    "name": "kooritsuku",
+    "notation": "凍(こお)り付(つ)く",
+    "trans": [
+      "冻住",
+      "僵住"
+    ]
+  },
+  {
+    "name": "tobitsuku",
+    "notation": "飛(と)び付(つ)く",
+    "trans": [
+      "扑上来",
+      "急忙抓住"
+    ]
+  },
+  {
+    "name": "megamawaru",
+    "notation": "目(め)が回(まわ)る",
+    "trans": [
+      "头晕眼花；忙得团团转"
+    ]
+  },
+  {
+    "name": "megasameru",
+    "notation": "目(め)が覚(さ)める",
+    "trans": [
+      "睡醒；醒悟"
+    ]
+  },
+  {
+    "name": "megahanasenai",
+    "notation": "目(め)が離(はな)せない",
+    "trans": [
+      "不能不盯着；离不开视线"
+    ]
+  },
+  {
+    "name": "megakoeru",
+    "notation": "目(め)が肥(こ)える",
+    "trans": [
+      "眼力高；鉴赏力提高"
+    ]
+  },
+  {
+    "name": "mewomarukusuru",
+    "notation": "目(め)を丸(まる)くする",
+    "trans": [
+      "瞪圆眼睛；大吃一惊"
+    ]
+  },
+  {
+    "name": "mewosomukeru",
+    "notation": "目(め)を背(そむ)ける",
+    "trans": [
+      "移开视线；回避"
+    ]
+  },
+  {
+    "name": "mewoutagau",
+    "notation": "目(め)を疑(うたが)う",
+    "trans": [
+      "不敢相信自己的眼睛"
+    ]
+  },
+  {
+    "name": "mewotoosu",
+    "notation": "目(め)を通(とお)す",
+    "trans": [
+      "过目；浏览"
+    ]
+  },
+  {
+    "name": "menitsuku",
+    "notation": "目(め)につく",
+    "trans": [
+      "引人注目；看得到"
+    ]
+  },
+  {
+    "name": "meniamaru",
+    "notation": "目(め)に余(あま)る",
+    "trans": [
+      "看不下去；不能容忍"
+    ]
+  },
+  {
+    "name": "miminisuru",
+    "notation": "耳(みみ)にする",
+    "trans": [
+      "听到；听说"
+    ]
+  },
+  {
+    "name": "mimigaitai",
+    "notation": "耳(みみ)が痛(いた)い",
+    "trans": [
+      "刺耳；听着惭愧"
+    ]
+  },
+  {
+    "name": "mimiwokatamukeru",
+    "notation": "耳(みみ)を傾(かたむ)ける",
+    "trans": [
+      "倾听"
+    ]
+  },
+  {
+    "name": "mimiwoutagau",
+    "notation": "耳(みみ)を疑(うたが)う",
+    "trans": [
+      "不敢相信自己的耳朵"
+    ]
+  },
+  {
+    "name": "kuchigakatai",
+    "notation": "口(くち)が堅(かた)い",
+    "trans": [
+      "嘴严；守口如瓶"
+    ]
+  },
+  {
+    "name": "kuchigakarui",
+    "notation": "口(くち)が軽(かる)い",
+    "trans": [
+      "嘴不严；嘴快"
+    ]
+  },
+  {
+    "name": "kuchiwohasamu",
+    "notation": "口(くち)を挟(はさ)む",
+    "trans": [
+      "插嘴"
+    ]
+  },
+  {
+    "name": "kuchiwosoroeru",
+    "notation": "口(くち)をそろえる",
+    "trans": [
+      "异口同声"
+    ]
+  },
+  {
+    "name": "kuchiwowaru",
+    "notation": "口(くち)を割(わ)る",
+    "trans": [
+      "招供；吐露实情"
+    ]
+  },
+  {
+    "name": "kaogahiroi",
+    "notation": "顔(かお)が広(ひろ)い",
+    "trans": [
+      "交际广；人脉广"
+    ]
+  },
+  {
+    "name": "kaogakiku",
+    "notation": "顔(かお)が利(き)く",
+    "trans": [
+      "有面子；吃得开"
+    ]
+  },
+  {
+    "name": "kaowotateru",
+    "notation": "顔(かお)を立(た)てる",
+    "trans": [
+      "给面子；顾全面子"
+    ]
+  },
+  {
+    "name": "kaonideru",
+    "notation": "顔(かお)に出(で)る",
+    "trans": [
+      "表现在脸上"
+    ]
+  },
+  {
+    "name": "kaowoawaseru",
+    "notation": "顔(かお)を合(あ)わせる",
+    "trans": [
+      "见面；碰面"
+    ]
+  },
+  {
+    "name": "kaoirowoukagau",
+    "notation": "顔色(かおいろ)をうかがう",
+    "trans": [
+      "察言观色；看脸色"
+    ]
+  },
+  {
+    "name": "hanagatakai",
+    "notation": "鼻(はな)が高(たか)い",
+    "trans": [
+      "得意；自豪"
+    ]
+  },
+  {
+    "name": "hananikakeru",
+    "notation": "鼻(はな)にかける",
+    "trans": [
+      "自夸；炫耀"
+    ]
+  },
+  {
+    "name": "meganai",
+    "notation": "目(め)がない",
+    "trans": [
+      "非常喜欢；着迷"
+    ]
+  },
+  {
+    "name": "mewohiku",
+    "notation": "目(め)を引(ひ)く",
+    "trans": [
+      "引人注目"
+    ]
+  },
+  {
+    "name": "mewokubaru",
+    "notation": "目(め)を配(くば)る",
+    "trans": [
+      "留神照看；四处留意"
+    ]
+  },
+  {
+    "name": "meniukabu",
+    "notation": "目(め)に浮(う)かぶ",
+    "trans": [
+      "浮现在眼前"
+    ]
+  },
+  {
+    "name": "mimigahayai",
+    "notation": "耳(みみ)が早(はや)い",
+    "trans": [
+      "消息灵通"
+    ]
+  },
+  {
+    "name": "mimigatooi",
+    "notation": "耳(みみ)が遠(とお)い",
+    "trans": [
+      "耳背；听力差"
+    ]
+  },
+  {
+    "name": "kuchiniau",
+    "notation": "口(くち)に合(あ)う",
+    "trans": [
+      "合口味"
+    ]
+  },
+  {
+    "name": "kuchigasuberu",
+    "notation": "口(くち)が滑(すべ)る",
+    "trans": [
+      "说漏嘴"
+    ]
+  },
+  {
+    "name": "kaowodasu",
+    "notation": "顔(かお)を出(だ)す",
+    "trans": [
+      "露面；出席一下"
+    ]
+  },
+  {
+    "name": "kaowotsubusu",
+    "notation": "顔(かお)をつぶす",
+    "trans": [
+      "使丢脸；伤面子"
+    ]
+  },
+  {
+    "name": "hananitsuku",
+    "notation": "鼻(はな)につく",
+    "trans": [
+      "令人厌烦；惹人反感"
+    ]
+  },
+  {
+    "name": "hanadewarau",
+    "notation": "鼻(はな)で笑(わら)う",
+    "trans": [
+      "嗤笑；嗤之以鼻"
+    ]
+  },
+  {
+    "name": "mewohikaraseru",
+    "notation": "目(め)を光(ひか)らせる",
+    "trans": [
+      "严密监视"
+    ]
+  },
+  {
+    "name": "tenihairu",
+    "notation": "手(て)に入(はい)る",
+    "trans": [
+      "到手，能得到"
+    ]
+  },
+  {
+    "name": "teniireru",
+    "notation": "手(て)に入(い)れる",
+    "trans": [
+      "得到，弄到手"
+    ]
+  },
+  {
+    "name": "tegatodoku",
+    "notation": "手(て)が届(とど)く",
+    "trans": [
+      "够得着；买得起；照顾周到"
+    ]
+  },
+  {
+    "name": "tegahanasenai",
+    "notation": "手(て)が離(はな)せない",
+    "trans": [
+      "腾不开手，忙得走不开"
+    ]
+  },
+  {
+    "name": "tegakomu",
+    "notation": "手(て)が込(こ)む",
+    "trans": [
+      "做工精细，费工夫"
+    ]
+  },
+  {
+    "name": "tewonuku",
+    "notation": "手(て)を抜(ぬ)く",
+    "trans": [
+      "偷工减料，敷衍了事"
+    ]
+  },
+  {
+    "name": "tewokasu",
+    "notation": "手(て)を貸(か)す",
+    "trans": [
+      "帮忙，搭把手"
+    ]
+  },
+  {
+    "name": "tewoyaku",
+    "notation": "手(て)を焼(や)く",
+    "trans": [
+      "感到棘手，伤脑筋"
+    ]
+  },
+  {
+    "name": "tewoutsu",
+    "notation": "手(て)を打(う)つ",
+    "trans": [
+      "采取措施；达成妥协"
+    ]
+  },
+  {
+    "name": "tewotsukusu",
+    "notation": "手(て)を尽(つ)くす",
+    "trans": [
+      "想尽办法，用尽手段"
+    ]
+  },
+  {
+    "name": "tewokiru",
+    "notation": "手(て)を切(き)る",
+    "trans": [
+      "断绝关系"
+    ]
+  },
+  {
+    "name": "tenioenai",
+    "notation": "手(て)に負(お)えない",
+    "trans": [
+      "应付不了，束手无策"
+    ]
+  },
+  {
+    "name": "tenitoruyouni",
+    "notation": "手(て)に取(と)るように",
+    "trans": [
+      "了如指掌，非常清楚"
+    ]
+  },
+  {
+    "name": "tewodasu",
+    "notation": "手(て)を出(だ)す",
+    "trans": [
+      "插手，涉足；动手打人"
+    ]
+  },
+  {
+    "name": "tegaaku",
+    "notation": "手(て)が空(あ)く",
+    "trans": [
+      "有空，闲下来"
+    ]
+  },
+  {
+    "name": "tewokomaneku",
+    "notation": "手(て)をこまねく",
+    "trans": [
+      "袖手旁观"
+    ]
+  },
+  {
+    "name": "teniasewonigiru",
+    "notation": "手(て)に汗(あせ)を握(にぎ)る",
+    "trans": [
+      "捏一把汗，紧张万分"
+    ]
+  },
+  {
+    "name": "temoashimodenai",
+    "notation": "手(て)も足(あし)も出(で)ない",
+    "trans": [
+      "毫无办法，一筹莫展"
+    ]
+  },
+  {
+    "name": "ashigabouninaru",
+    "notation": "足(あし)が棒(ぼう)になる",
+    "trans": [
+      "腿累得发僵"
+    ]
+  },
+  {
+    "name": "ashiwohakobu",
+    "notation": "足(あし)を運(はこ)ぶ",
+    "trans": [
+      "特地前往"
+    ]
+  },
+  {
+    "name": "ashiwohipparu",
+    "notation": "足(あし)を引(ひ)っ張(ぱ)る",
+    "trans": [
+      "拖后腿，扯后腿"
+    ]
+  },
+  {
+    "name": "ashigaderu",
+    "notation": "足(あし)が出(で)る",
+    "trans": [
+      "超出预算，出现亏空"
+    ]
+  },
+  {
+    "name": "ashiwoarau",
+    "notation": "足(あし)を洗(あら)う",
+    "trans": [
+      "洗手不干，改邪归正"
+    ]
+  },
+  {
+    "name": "ashiwonobasu",
+    "notation": "足(あし)を伸(の)ばす",
+    "trans": [
+      "顺便走远一些"
+    ]
+  },
+  {
+    "name": "ashigamuku",
+    "notation": "足(あし)が向(む)く",
+    "trans": [
+      "信步走向，不自觉走去"
+    ]
+  },
+  {
+    "name": "ashigatoonoku",
+    "notation": "足(あし)が遠(とお)のく",
+    "trans": [
+      "渐渐不常去"
+    ]
+  },
+  {
+    "name": "ashimotowomiru",
+    "notation": "足元(あしもと)を見(み)る",
+    "trans": [
+      "乘人之危，抓人弱点"
+    ]
+  },
+  {
+    "name": "udewomigaku",
+    "notation": "腕(うで)を磨(みが)く",
+    "trans": [
+      "磨练本领"
+    ]
+  },
+  {
+    "name": "udegaagaru",
+    "notation": "腕(うで)が上(あ)がる",
+    "trans": [
+      "本领提高，手艺长进"
+    ]
+  },
+  {
+    "name": "udewofuruu",
+    "notation": "腕(うで)を振(ふ)るう",
+    "trans": [
+      "大显身手"
+    ]
+  },
+  {
+    "name": "udeganaru",
+    "notation": "腕(うで)が鳴(な)る",
+    "trans": [
+      "摩拳擦掌，跃跃欲试"
+    ]
+  },
+  {
+    "name": "udenioboegaaru",
+    "notation": "腕(うで)に覚(おぼ)えがある",
+    "trans": [
+      "对本领有自信"
+    ]
+  },
+  {
+    "name": "katawonaraberu",
+    "notation": "肩(かた)を並(なら)べる",
+    "trans": [
+      "并肩；势均力敌"
+    ]
+  },
+  {
+    "name": "katanonigaoriru",
+    "notation": "肩(かた)の荷(に)が下(お)りる",
+    "trans": [
+      "如释重负"
+    ]
+  },
+  {
+    "name": "katawootosu",
+    "notation": "肩(かた)を落(お)とす",
+    "trans": [
+      "垂头丧气，沮丧"
+    ]
+  },
+  {
+    "name": "katawomotsu",
+    "notation": "肩(かた)を持(も)つ",
+    "trans": [
+      "偏袒，袒护"
+    ]
+  },
+  {
+    "name": "katawokasu",
+    "notation": "肩(かた)を貸(か)す",
+    "trans": [
+      "让人搭肩搀扶；援助"
+    ]
+  },
+  {
+    "name": "katamigasemai",
+    "notation": "肩身(かたみ)が狭(せま)い",
+    "trans": [
+      "脸上无光，感到抬不起头"
+    ]
+  },
+  {
+    "name": "kubiwonagakusuru",
+    "notation": "首(くび)を長(なが)くする",
+    "trans": [
+      "翘首以盼"
+    ]
+  },
+  {
+    "name": "kubiwokashigeru",
+    "notation": "首(くび)をかしげる",
+    "trans": [
+      "歪头纳闷，表示怀疑"
+    ]
+  },
+  {
+    "name": "kinisuru",
+    "notation": "気(き)にする",
+    "trans": [
+      "介意，放在心上"
+    ]
+  },
+  {
+    "name": "kininaru",
+    "notation": "気(き)になる",
+    "trans": [
+      "在意，挂念"
+    ]
+  },
+  {
+    "name": "kiniiru",
+    "notation": "気(き)に入(い)る",
+    "trans": [
+      "喜欢，中意"
+    ]
+  },
+  {
+    "name": "kiwotsukeru",
+    "notation": "気(き)をつける",
+    "trans": [
+      "注意，小心"
+    ]
+  },
+  {
+    "name": "kigatsuku",
+    "notation": "気(き)がつく",
+    "trans": [
+      "注意到，发觉",
+      "细心周到"
+    ]
+  },
+  {
+    "name": "kigakiku",
+    "notation": "気(き)が利(き)く",
+    "trans": [
+      "机灵，体贴周到"
+    ]
+  },
+  {
+    "name": "kigaau",
+    "notation": "気(き)が合(あ)う",
+    "trans": [
+      "合得来，投缘"
+    ]
+  },
+  {
+    "name": "kigasusumanai",
+    "notation": "気(き)が進(すす)まない",
+    "trans": [
+      "不太愿意，没兴致"
+    ]
+  },
+  {
+    "name": "kiganagai",
+    "notation": "気(き)が長(なが)い",
+    "trans": [
+      "有耐性，慢性子"
+    ]
+  },
+  {
+    "name": "kigamijikai",
+    "notation": "気(き)が短(みじか)い",
+    "trans": [
+      "性急，没耐性"
+    ]
+  },
+  {
+    "name": "kigaomoi",
+    "notation": "気(き)が重(おも)い",
+    "trans": [
+      "心情沉重，发愁"
+    ]
+  },
+  {
+    "name": "kigarakuninaru",
+    "notation": "気(き)が楽(らく)になる",
+    "trans": [
+      "心里轻松，释然"
+    ]
+  },
+  {
+    "name": "kiwokubaru",
+    "notation": "気(き)を配(くば)る",
+    "trans": [
+      "留心照顾，关照周到"
+    ]
+  },
+  {
+    "name": "kiwonuku",
+    "notation": "気(き)を抜(ぬ)く",
+    "trans": [
+      "松懈，泄劲"
+    ]
+  },
+  {
+    "name": "kiwotorinaosu",
+    "notation": "気(き)を取(と)り直(なお)す",
+    "trans": [
+      "重新振作"
+    ]
+  },
+  {
+    "name": "kigasumu",
+    "notation": "気(き)が済(す)む",
+    "trans": [
+      "心满意足，舒心"
+    ]
+  },
+  {
+    "name": "kigachiru",
+    "notation": "気(き)が散(ち)る",
+    "trans": [
+      "分心，注意力分散"
+    ]
+  },
+  {
+    "name": "kiwotsukau",
+    "notation": "気(き)を使(つか)う",
+    "trans": [
+      "费心，顾虑"
+    ]
+  },
+  {
+    "name": "kigachiisai",
+    "notation": "気(き)が小(ちい)さい",
+    "trans": [
+      "胆小，气量小"
+    ]
+  },
+  {
+    "name": "kigahayai",
+    "notation": "気(き)が早(はや)い",
+    "trans": [
+      "性急，操之过早"
+    ]
+  },
+  {
+    "name": "kokoronikimeru",
+    "notation": "心(こころ)に決(き)める",
+    "trans": [
+      "下定决心"
+    ]
+  },
+  {
+    "name": "kokoroninokoru",
+    "notation": "心(こころ)に残(のこ)る",
+    "trans": [
+      "留在心中，难忘"
+    ]
+  },
+  {
+    "name": "kokorogahiroi",
+    "notation": "心(こころ)が広(ひろ)い",
+    "trans": [
+      "心胸宽广"
+    ]
+  },
+  {
+    "name": "kokorowoutsu",
+    "notation": "心(こころ)を打(う)つ",
+    "trans": [
+      "打动人心"
+    ]
+  },
+  {
+    "name": "kokorowokomeru",
+    "notation": "心(こころ)を込(こ)める",
+    "trans": [
+      "诚心诚意，倾注心意"
+    ]
+  },
+  {
+    "name": "kokorowohiraku",
+    "notation": "心(こころ)を開(ひら)く",
+    "trans": [
+      "敞开心扉"
+    ]
+  },
+  {
+    "name": "kokorogahazumu",
+    "notation": "心(こころ)が弾(はず)む",
+    "trans": [
+      "兴高采烈，雀跃"
+    ]
+  },
+  {
+    "name": "kokorowoyurusu",
+    "notation": "心(こころ)を許(ゆる)す",
+    "trans": [
+      "推心置腹，不设防"
+    ]
+  },
+  {
+    "name": "kokorogaitamu",
+    "notation": "心(こころ)が痛(いた)む",
+    "trans": [
+      "痛心，难过"
+    ]
+  },
+  {
+    "name": "atamagaitai",
+    "notation": "頭(あたま)が痛(いた)い",
+    "trans": [
+      "伤脑筋，头疼"
+    ]
+  },
+  {
+    "name": "atamagasagaru",
+    "notation": "頭(あたま)が下(さ)がる",
+    "trans": [
+      "令人钦佩，肃然起敬"
+    ]
+  },
+  {
+    "name": "atamagakatai",
+    "notation": "頭(あたま)が固(かた)い",
+    "trans": [
+      "死板，顽固"
+    ]
+  },
+  {
+    "name": "atamagakireru",
+    "notation": "頭(あたま)が切(き)れる",
+    "trans": [
+      "头脑敏锐，精明"
+    ]
+  },
+  {
+    "name": "atamanikuru",
+    "notation": "頭(あたま)に来(く)る",
+    "trans": [
+      "恼火，生气"
+    ]
+  },
+  {
+    "name": "atamawonayamasu",
+    "notation": "頭(あたま)を悩(なや)ます",
+    "trans": [
+      "伤透脑筋"
+    ]
+  },
+  {
+    "name": "atamawokakaeru",
+    "notation": "頭(あたま)を抱(かか)える",
+    "trans": [
+      "一筹莫展，大伤脑筋"
+    ]
+  },
+  {
+    "name": "atamaniukabu",
+    "notation": "頭(あたま)に浮(う)かぶ",
+    "trans": [
+      "浮现在脑海"
+    ]
+  },
+  {
+    "name": "atamawosageru",
+    "notation": "頭(あたま)を下(さ)げる",
+    "trans": [
+      "低头行礼",
+      "低头道歉或恳求"
+    ]
+  },
+  {
+    "name": "atamawohiyasu",
+    "notation": "頭(あたま)を冷(ひ)やす",
+    "trans": [
+      "冷静下来"
+    ]
+  },
+  {
+    "name": "atamawotsukau",
+    "notation": "頭(あたま)を使(つか)う",
+    "trans": [
+      "动脑筋"
+    ]
+  },
+  {
+    "name": "minaosu",
+    "notation": "見直(みなお)す",
+    "trans": [
+      "重新检查",
+      "重新评价"
+    ]
+  },
+  {
+    "name": "yarinaosu",
+    "notation": "やり直(なお)す",
+    "trans": [
+      "重做",
+      "重新开始"
+    ]
+  },
+  {
+    "name": "kangaenaosu",
+    "notation": "考(かんが)え直(なお)す",
+    "trans": [
+      "重新考虑",
+      "改变主意"
+    ]
+  },
+  {
+    "name": "kakinaosu",
+    "notation": "書(か)き直(なお)す",
+    "trans": [
+      "重写",
+      "改写"
+    ]
+  },
+  {
+    "name": "iinaosu",
+    "notation": "言(い)い直(なお)す",
+    "trans": [
+      "改口",
+      "重说"
+    ]
+  },
+  {
+    "name": "tsukurinaosu",
+    "notation": "作(つく)り直(なお)す",
+    "trans": [
+      "重新制作",
+      "重做"
+    ]
+  },
+  {
+    "name": "mochinaosu",
+    "notation": "持(も)ち直(なお)す",
+    "trans": [
+      "好转",
+      "恢复"
+    ]
+  },
+  {
+    "name": "tachinaoru",
+    "notation": "立(た)ち直(なお)る",
+    "trans": [
+      "重新振作",
+      "恢复"
+    ]
+  },
+  {
+    "name": "denaosu",
+    "notation": "出直(でなお)す",
+    "trans": [
+      "改天再来",
+      "从头再来"
+    ]
+  },
+  {
+    "name": "torinaosu",
+    "notation": "撮(と)り直(なお)す",
+    "trans": [
+      "重拍"
+    ]
+  },
+  {
+    "name": "moushikomu",
+    "notation": "申(もう)し込(こ)む",
+    "trans": [
+      "申请",
+      "报名"
+    ]
+  },
+  {
+    "name": "hikkomu",
+    "notation": "引(ひ)っ込(こ)む",
+    "trans": [
+      "缩进去",
+      "退隐"
+    ]
+  },
+  {
+    "name": "tobikomu",
+    "notation": "飛(と)び込(こ)む",
+    "trans": [
+      "跳入",
+      "闯进"
+    ]
+  },
+  {
+    "name": "omoikomu",
+    "notation": "思(おも)い込(こ)む",
+    "trans": [
+      "深信",
+      "误以为"
+    ]
+  },
+  {
+    "name": "hanashikomu",
+    "notation": "話(はな)し込(こ)む",
+    "trans": [
+      "长谈",
+      "聊得入神"
+    ]
+  },
+  {
+    "name": "nomikomu",
+    "notation": "飲(の)み込(こ)む",
+    "trans": [
+      "咽下",
+      "领会"
+    ]
+  },
+  {
+    "name": "tsumekomu",
+    "notation": "詰(つ)め込(こ)む",
+    "trans": [
+      "塞入",
+      "灌输"
+    ]
+  },
+  {
+    "name": "kakikomu",
+    "notation": "書(か)き込(こ)む",
+    "trans": [
+      "写入",
+      "填写"
+    ]
+  },
+  {
+    "name": "oikomu",
+    "notation": "追(お)い込(こ)む",
+    "trans": [
+      "赶进",
+      "逼入"
+    ]
+  },
+  {
+    "name": "hikikomu",
+    "notation": "引(ひ)き込(こ)む",
+    "trans": [
+      "吸引进来",
+      "拉拢"
+    ]
+  },
+  {
+    "name": "tokekomu",
+    "notation": "溶(と)け込(こ)む",
+    "trans": [
+      "融入",
+      "溶入"
+    ]
+  },
+  {
+    "name": "furikomu",
+    "notation": "振(ふ)り込(こ)む",
+    "trans": [
+      "汇款",
+      "转账"
+    ]
+  },
+  {
+    "name": "warikomu",
+    "notation": "割(わ)り込(こ)む",
+    "trans": [
+      "插队",
+      "插嘴"
+    ]
+  },
+  {
+    "name": "omoidasu",
+    "notation": "思(おも)い出(だ)す",
+    "trans": [
+      "想起",
+      "回忆起"
+    ]
+  },
+  {
+    "name": "tobidasu",
+    "notation": "飛(と)び出(だ)す",
+    "trans": [
+      "冲出",
+      "跳出"
+    ]
+  },
+  {
+    "name": "toridasu",
+    "notation": "取(と)り出(だ)す",
+    "trans": [
+      "取出",
+      "拿出"
+    ]
+  },
+  {
+    "name": "mitsukedasu",
+    "notation": "見(み)つけ出(だ)す",
+    "trans": [
+      "找出",
+      "发现"
+    ]
+  },
+  {
+    "name": "iidasu",
+    "notation": "言(い)い出(だ)す",
+    "trans": [
+      "开口说出",
+      "提议"
+    ]
+  },
+  {
+    "name": "arukidasu",
+    "notation": "歩(ある)き出(だ)す",
+    "trans": [
+      "迈步走起来"
+    ]
+  },
+  {
+    "name": "furidasu",
+    "notation": "降(ふ)り出(だ)す",
+    "trans": [
+      "下起（雨雪）"
+    ]
+  },
+  {
+    "name": "nigedasu",
+    "notation": "逃(に)げ出(だ)す",
+    "trans": [
+      "逃出",
+      "溜走"
+    ]
+  },
+  {
+    "name": "sagashidasu",
+    "notation": "探(さが)し出(だ)す",
+    "trans": [
+      "搜寻出",
+      "查找到"
+    ]
+  },
+  {
+    "name": "nakidasu",
+    "notation": "泣(な)き出(だ)す",
+    "trans": [
+      "哭起来"
+    ]
+  },
+  {
+    "name": "hashiridasu",
+    "notation": "走(はし)り出(だ)す",
+    "trans": [
+      "跑起来",
+      "开动"
+    ]
+  },
+  {
+    "name": "yobidasu",
+    "notation": "呼(よ)び出(だ)す",
+    "trans": [
+      "叫出来",
+      "传唤"
+    ]
+  },
+  {
+    "name": "kashidasu",
+    "notation": "貸(か)し出(だ)す",
+    "trans": [
+      "出借",
+      "外借"
+    ]
+  },
+  {
+    "name": "tsukuridasu",
+    "notation": "作(つく)り出(だ)す",
+    "trans": [
+      "创造出",
+      "生产出"
+    ]
+  },
+  {
+    "name": "tsukaikiru",
+    "notation": "使(つか)い切(き)る",
+    "trans": [
+      "用完，用光"
+    ]
+  },
+  {
+    "name": "tabekiru",
+    "notation": "食(た)べ切(き)る",
+    "trans": [
+      "吃完，吃光"
+    ]
+  },
+  {
+    "name": "urikireru",
+    "notation": "売(う)り切(き)れる",
+    "trans": [
+      "售罄，卖光"
+    ]
+  },
+  {
+    "name": "yomikiru",
+    "notation": "読(よ)み切(き)る",
+    "trans": [
+      "读完，通读"
+    ]
+  },
+  {
+    "name": "tsukarekiru",
+    "notation": "疲(つか)れ切(き)る",
+    "trans": [
+      "筋疲力尽"
+    ]
+  },
+  {
+    "name": "iikiru",
+    "notation": "言(い)い切(き)る",
+    "trans": [
+      "断言，一口咬定"
+    ]
+  },
+  {
+    "name": "warikiru",
+    "notation": "割(わ)り切(き)る",
+    "trans": [
+      "想得开，干脆地看待"
+    ]
+  },
+  {
+    "name": "fumikiru",
+    "notation": "踏(ふ)み切(き)る",
+    "trans": [
+      "下决心实行",
+      "起跳"
+    ]
+  },
+  {
+    "name": "harikiru",
+    "notation": "張(は)り切(き)る",
+    "trans": [
+      "干劲十足"
+    ]
+  },
+  {
+    "name": "shimekiru",
+    "notation": "締(し)め切(き)る",
+    "trans": [
+      "截止"
+    ]
+  },
+  {
+    "name": "yarinuku",
+    "notation": "やり抜(ぬ)く",
+    "trans": [
+      "坚持做完"
+    ]
+  },
+  {
+    "name": "ikinuku",
+    "notation": "生(い)き抜(ぬ)く",
+    "trans": [
+      "顽强活下去"
+    ]
+  },
+  {
+    "name": "kangaenuku",
+    "notation": "考(かんが)え抜(ぬ)く",
+    "trans": [
+      "反复深思，想透"
+    ]
+  },
+  {
+    "name": "kachinuku",
+    "notation": "勝(か)ち抜(ぬ)く",
+    "trans": [
+      "连胜晋级，胜出"
+    ]
+  },
+  {
+    "name": "oinuku",
+    "notation": "追(お)い抜(ぬ)く",
+    "trans": [
+      "赶超"
+    ]
+  },
+  {
+    "name": "uchinuku",
+    "notation": "打(う)ち抜(ぬ)く",
+    "trans": [
+      "打穿，冲压出"
+    ]
+  },
+  {
+    "name": "mamorinuku",
+    "notation": "守(まも)り抜(ぬ)く",
+    "trans": [
+      "坚守到底"
+    ]
+  },
+  {
+    "name": "hashirinuku",
+    "notation": "走(はし)り抜(ぬ)く",
+    "trans": [
+      "跑完全程"
+    ]
+  },
+  {
+    "name": "tsukuriageru",
+    "notation": "作(つく)り上(あ)げる",
+    "trans": [
+      "做成，打造出"
+    ]
+  },
+  {
+    "name": "shiageru",
+    "notation": "仕上(しあ)げる",
+    "trans": [
+      "完成，做好收尾"
+    ]
+  },
+  {
+    "name": "tachiageru",
+    "notation": "立(た)ち上(あ)げる",
+    "trans": [
+      "创立，启动"
+    ]
+  },
+  {
+    "name": "miageru",
+    "notation": "見上(みあ)げる",
+    "trans": [
+      "仰望，抬头看"
+    ]
+  },
+  {
+    "name": "toriageru",
+    "notation": "取(と)り上(あ)げる",
+    "trans": [
+      "提起，报道",
+      "没收"
+    ]
+  },
+  {
+    "name": "hikiageru",
+    "notation": "引(ひ)き上(あ)げる",
+    "trans": [
+      "提高，上调",
+      "打捞"
+    ]
+  },
+  {
+    "name": "tsumiageru",
+    "notation": "積(つ)み上(あ)げる",
+    "trans": [
+      "堆高，积累"
+    ]
+  },
+  {
+    "name": "migakiageru",
+    "notation": "磨(みが)き上(あ)げる",
+    "trans": [
+      "磨光，精心锤炼"
+    ]
+  },
+  {
+    "name": "sodateageru",
+    "notation": "育(そだ)て上(あ)げる",
+    "trans": [
+      "培养成才，养育成人"
+    ]
+  },
+  {
+    "name": "kakiageru",
+    "notation": "書(か)き上(あ)げる",
+    "trans": [
+      "写完"
+    ]
+  },
+  {
+    "name": "yomiageru",
+    "notation": "読(よ)み上(あ)げる",
+    "trans": [
+      "朗读，宣读"
+    ]
+  },
+  {
+    "name": "moriageru",
+    "notation": "盛(も)り上(あ)げる",
+    "trans": [
+      "使气氛热烈",
+      "堆高"
+    ]
+  },
+  {
+    "name": "mochiageru",
+    "notation": "持(も)ち上(あ)げる",
+    "trans": [
+      "抬起，举起",
+      "吹捧"
+    ]
+  },
+  {
+    "name": "uchiageru",
+    "notation": "打(う)ち上(あ)げる",
+    "trans": [
+      "发射，燃放"
+    ]
+  },
+  {
+    "name": "kiriageru",
+    "notation": "切(き)り上(あ)げる",
+    "trans": [
+      "告一段落，结束",
+      "进位"
+    ]
+  },
+  {
+    "name": "miorosu",
+    "notation": "見下(みお)ろす",
+    "trans": [
+      "俯视，俯瞰"
+    ]
+  },
+  {
+    "name": "hikisageru",
+    "notation": "引(ひ)き下(さ)げる",
+    "trans": [
+      "降低，下调"
+    ]
+  },
+  {
+    "name": "kirisageru",
+    "notation": "切(き)り下(さ)げる",
+    "trans": [
+      "削减，使贬值"
+    ]
+  },
+  {
+    "name": "nesagesuru",
+    "notation": "値下(ねさ)げする",
+    "trans": [
+      "降价"
+    ]
+  },
+  {
+    "name": "torisageru",
+    "notation": "取(と)り下(さ)げる",
+    "trans": [
+      "撤回，撤销"
+    ]
+  },
+  {
+    "name": "horisageru",
+    "notation": "掘(ほ)り下(さ)げる",
+    "trans": [
+      "深挖，深入探讨"
+    ]
+  },
+  {
+    "name": "misageru",
+    "notation": "見下(みさ)げる",
+    "trans": [
+      "看不起，轻视"
+    ]
+  },
+  {
+    "name": "haragatatsu",
+    "notation": "腹(はら)が立(た)つ",
+    "trans": [
+      "生气",
+      "恼火"
+    ]
+  },
+  {
+    "name": "harawokimeru",
+    "notation": "腹(はら)を決(き)める",
+    "trans": [
+      "下定决心",
+      "横下心来"
+    ]
+  },
+  {
+    "name": "harawowaru",
+    "notation": "腹(はら)を割(わ)る",
+    "trans": [
+      "推心置腹",
+      "坦诚相见"
+    ]
+  },
+  {
+    "name": "munegaitamu",
+    "notation": "胸(むね)が痛(いた)む",
+    "trans": [
+      "心痛",
+      "难过"
+    ]
+  },
+  {
+    "name": "munewoharu",
+    "notation": "胸(むね)を張(は)る",
+    "trans": [
+      "挺起胸膛",
+      "充满自信"
+    ]
+  },
+  {
+    "name": "munewonadeorosu",
+    "notation": "胸(むね)をなで下(お)ろす",
+    "trans": [
+      "松一口气",
+      "放下心来"
+    ]
+  },
+  {
+    "name": "koshigahikui",
+    "notation": "腰(こし)が低(ひく)い",
+    "trans": [
+      "谦虚有礼",
+      "态度谦恭"
+    ]
+  },
+  {
+    "name": "koshigaomoi",
+    "notation": "腰(こし)が重(おも)い",
+    "trans": [
+      "懒得行动",
+      "迟迟不动手"
+    ]
+  },
+  {
+    "name": "koshiwosueru",
+    "notation": "腰(こし)を据(す)える",
+    "trans": [
+      "沉下心来",
+      "安心专注地做"
+    ]
+  },
+  {
+    "name": "minitsuku",
+    "notation": "身(み)につく",
+    "trans": [
+      "掌握",
+      "养成"
+    ]
+  },
+  {
+    "name": "minitsukeru",
+    "notation": "身(み)につける",
+    "trans": [
+      "学会",
+      "掌握",
+      "穿戴"
+    ]
+  },
+  {
+    "name": "migahairu",
+    "notation": "身(み)が入(はい)る",
+    "trans": [
+      "专心投入",
+      "起劲"
+    ]
+  },
+  {
+    "name": "miwonoridasu",
+    "notation": "身(み)を乗(の)り出(だ)す",
+    "trans": [
+      "探出身子",
+      "兴趣十足"
+    ]
+  },
+  {
+    "name": "honegaoreru",
+    "notation": "骨(ほね)が折(お)れる",
+    "trans": [
+      "费力气",
+      "很辛苦"
+    ]
+  },
+  {
+    "name": "honewooru",
+    "notation": "骨(ほね)を折(お)る",
+    "trans": [
+      "尽力",
+      "费心帮忙"
+    ]
+  },
+  {
+    "name": "ikigaau",
+    "notation": "息(いき)が合(あ)う",
+    "trans": [
+      "合拍",
+      "默契"
+    ]
+  },
+  {
+    "name": "ikiwonomu",
+    "notation": "息(いき)を呑(の)む",
+    "trans": [
+      "倒吸一口气",
+      "屏息惊叹"
+    ]
+  },
+  {
+    "name": "ikiwonuku",
+    "notation": "息(いき)を抜(ぬ)く",
+    "trans": [
+      "歇口气",
+      "放松一下"
+    ]
+  },
+  {
+    "name": "hanewonobasu",
+    "notation": "羽(はね)を伸(の)ばす",
+    "trans": [
+      "无拘无束地放松",
+      "自由自在"
+    ]
+  },
+  {
+    "name": "makuwoakeru",
+    "notation": "幕(まく)を開(あ)ける",
+    "trans": [
+      "拉开帷幕",
+      "开始"
+    ]
+  },
+  {
+    "name": "mizuwosasu",
+    "notation": "水(みず)を差(さ)す",
+    "trans": [
+      "泼冷水",
+      "扫兴"
+    ]
+  },
+  {
+    "name": "aburawouru",
+    "notation": "油(あぶら)を売(う)る",
+    "trans": [
+      "偷懒闲聊",
+      "磨蹭"
+    ]
+  },
+  {
+    "name": "michikusawokuu",
+    "notation": "道草(みちくさ)を食(く)う",
+    "trans": [
+      "途中耽搁",
+      "路上闲逛"
+    ]
+  },
+  {
+    "name": "hakushawokakeru",
+    "notation": "拍車(はくしゃ)をかける",
+    "trans": [
+      "加速",
+      "进一步推动"
+    ]
+  },
+  {
+    "name": "oriaiwotsukeru",
+    "notation": "折(お)り合(あ)いをつける",
+    "trans": [
+      "达成妥协",
+      "找到平衡点"
+    ]
+  },
+  {
+    "name": "itanitsuku",
+    "notation": "板(いた)につく",
+    "trans": [
+      "熟练自然",
+      "像模像样"
+    ]
+  },
+  {
+    "name": "yakunitatsu",
+    "notation": "役(やく)に立(た)つ",
+    "trans": [
+      "有用",
+      "有帮助"
+    ]
+  },
+  {
+    "name": "sujigatooru",
+    "notation": "筋(すじ)が通(とお)る",
+    "trans": [
+      "合情合理",
+      "有条理"
+    ]
+  },
+  {
+    "name": "hagatatanai",
+    "notation": "歯(は)が立(た)たない",
+    "trans": [
+      "敌不过",
+      "应付不了"
+    ]
+  },
+  {
+    "name": "harawokakaeru",
+    "notation": "腹(はら)を抱(かか)える",
+    "trans": [
+      "捧腹大笑"
+    ]
+  },
+  {
+    "name": "munegaippaininaru",
+    "notation": "胸(むね)がいっぱいになる",
+    "trans": [
+      "百感交集",
+      "心中充满感动"
+    ]
+  },
+  {
+    "name": "munewoutsu",
+    "notation": "胸(むね)を打(う)つ",
+    "trans": [
+      "打动人心",
+      "感人"
+    ]
+  },
+  {
+    "name": "munewofukuramaseru",
+    "notation": "胸(むね)を膨(ふく)らませる",
+    "trans": [
+      "满怀期待",
+      "满心欢喜"
+    ]
+  },
+  {
+    "name": "koshiwonukasu",
+    "notation": "腰(こし)を抜(ぬ)かす",
+    "trans": [
+      "吓瘫",
+      "大吃一惊"
+    ]
+  },
+  {
+    "name": "miniamaru",
+    "notation": "身(み)に余(あま)る",
+    "trans": [
+      "过分的",
+      "承受不起的"
+    ]
+  },
+  {
+    "name": "minishimiru",
+    "notation": "身(み)にしみる",
+    "trans": [
+      "深切感受到",
+      "刺骨"
+    ]
+  },
+  {
+    "name": "kotobawonigosu",
+    "notation": "言葉(ことば)を濁(にご)す",
+    "trans": [
+      "含糊其辞",
+      "支吾"
+    ]
+  },
+  {
+    "name": "kotobanitsumaru",
+    "notation": "言葉(ことば)に詰(つ)まる",
+    "trans": [
+      "一时语塞",
+      "说不出话"
+    ]
+  }
+]

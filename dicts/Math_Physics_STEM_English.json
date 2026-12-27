@@ -1,0 +1,2383 @@
+[
+  {
+    "name": "electric charge",
+    "trans": [
+      "电荷"
+    ],
+    "usphone": "ɪˈlektrɪk tʃɑːrdʒ",
+    "ukphone": "ɪˈlektrɪk tʃɑːdʒ"
+  },
+  {
+    "name": "electric field",
+    "trans": [
+      "电场"
+    ],
+    "usphone": "ɪˈlektrɪk fiːld",
+    "ukphone": "ɪˈlektrɪk fiːld"
+  },
+  {
+    "name": "magnetic field",
+    "trans": [
+      "磁场"
+    ],
+    "usphone": "mæɡˈnetɪk fiːld",
+    "ukphone": "mæɡˈnetɪk fiːld"
+  },
+  {
+    "name": "electromagnetic induction",
+    "trans": [
+      "电磁感应"
+    ],
+    "usphone": "ɪˌlektroʊmæɡˈnetɪk ɪnˈdʌkʃən",
+    "ukphone": "ɪˌlektrəʊmæɡˈnetɪk ɪnˈdʌkʃən"
+  },
+  {
+    "name": "Faraday's law",
+    "trans": [
+      "法拉第电磁感应定律"
+    ],
+    "usphone": "ˈfærədeɪz lɔː",
+    "ukphone": "ˈfærədeɪz lɔː"
+  },
+  {
+    "name": "Lenz's law",
+    "trans": [
+      "楞次定律"
+    ],
+    "usphone": "ˈlentsɪz lɔː",
+    "ukphone": "ˈlentsɪz lɔː"
+  },
+  {
+    "name": "Coulomb's law",
+    "trans": [
+      "库仑定律"
+    ],
+    "usphone": "ˈkuːlɑːmz lɔː",
+    "ukphone": "ˈkuːlɒmz lɔː"
+  },
+  {
+    "name": "Gauss's law",
+    "trans": [
+      "高斯定律"
+    ],
+    "usphone": "ˈɡaʊsɪz lɔː",
+    "ukphone": "ˈɡaʊsɪz lɔː"
+  },
+  {
+    "name": "electric potential",
+    "trans": [
+      "电势",
+      "电位"
+    ],
+    "usphone": "ɪˈlektrɪk pəˈtenʃəl",
+    "ukphone": "ɪˈlektrɪk pəˈtenʃəl"
+  },
+  {
+    "name": "capacitance",
+    "trans": [
+      "电容",
+      "电容量"
+    ],
+    "usphone": "kəˈpæsɪtəns",
+    "ukphone": "kəˈpæsɪtəns"
+  },
+  {
+    "name": "inductance",
+    "trans": [
+      "电感",
+      "电感量"
+    ],
+    "usphone": "ɪnˈdʌktəns",
+    "ukphone": "ɪnˈdʌktəns"
+  },
+  {
+    "name": "resistance",
+    "trans": [
+      "电阻"
+    ],
+    "usphone": "rɪˈzɪstəns",
+    "ukphone": "rɪˈzɪstəns"
+  },
+  {
+    "name": "Ohm's law",
+    "trans": [
+      "欧姆定律"
+    ],
+    "usphone": "oʊmz lɔː",
+    "ukphone": "əʊmz lɔː"
+  },
+  {
+    "name": "Kirchhoff's laws",
+    "trans": [
+      "基尔霍夫定律"
+    ],
+    "usphone": "ˈkɪrkhɔːfs lɔːz",
+    "ukphone": "ˈkɜːkhɒfs lɔːz"
+  },
+  {
+    "name": "alternating current",
+    "trans": [
+      "交流电"
+    ],
+    "usphone": "ˈɔːltərneɪtɪŋ ˈkɜːrənt",
+    "ukphone": "ˈɔːltəneɪtɪŋ ˈkʌrənt"
+  },
+  {
+    "name": "direct current",
+    "trans": [
+      "直流电"
+    ],
+    "usphone": "dəˈrekt ˈkɜːrənt",
+    "ukphone": "dɪˈrekt ˈkʌrənt"
+  },
+  {
+    "name": "magnetic flux",
+    "trans": [
+      "磁通量"
+    ],
+    "usphone": "mæɡˈnetɪk flʌks",
+    "ukphone": "mæɡˈnetɪk flʌks"
+  },
+  {
+    "name": "Lorentz force",
+    "trans": [
+      "洛伦兹力"
+    ],
+    "usphone": "ˈlɔːrents fɔːrs",
+    "ukphone": "ˈlɒrənts fɔːs"
+  },
+  {
+    "name": "dielectric",
+    "trans": [
+      "电介质",
+      "介电材料"
+    ],
+    "usphone": "ˌdaɪɪˈlektrɪk",
+    "ukphone": "ˌdaɪɪˈlektrɪk"
+  },
+  {
+    "name": "superconductor",
+    "trans": [
+      "超导体"
+    ],
+    "usphone": "ˌsuːpərkənˈdʌktər",
+    "ukphone": "ˌsuːpəkənˈdʌktə"
+  },
+  {
+    "name": "semiconductor",
+    "trans": [
+      "半导体"
+    ],
+    "usphone": "ˌsemikənˈdʌktər",
+    "ukphone": "ˌsemikənˈdʌktə"
+  },
+  {
+    "name": "solenoid",
+    "trans": [
+      "螺线管"
+    ],
+    "usphone": "ˈsoʊlənɔɪd",
+    "ukphone": "ˈsəʊlənɔɪd"
+  },
+  {
+    "name": "transformer",
+    "trans": [
+      "变压器"
+    ],
+    "usphone": "trænsˈfɔːrmər",
+    "ukphone": "trænsˈfɔːmə"
+  },
+  {
+    "name": "dipole",
+    "trans": [
+      "偶极子"
+    ],
+    "usphone": "ˈdaɪpoʊl",
+    "ukphone": "ˈdaɪpəʊl"
+  },
+  {
+    "name": "Maxwell's equations",
+    "trans": [
+      "麦克斯韦方程组"
+    ],
+    "usphone": "ˈmækswelz ɪˈkweɪʒənz",
+    "ukphone": "ˈmækswəlz ɪˈkweɪʒənz"
+  },
+  {
+    "name": "electromagnetic wave",
+    "trans": [
+      "电磁波"
+    ],
+    "usphone": "ɪˌlektroʊmæɡˈnetɪk weɪv",
+    "ukphone": "ɪˌlektrəʊmæɡˈnetɪk weɪv"
+  },
+  {
+    "name": "impedance",
+    "trans": [
+      "阻抗"
+    ],
+    "usphone": "ɪmˈpiːdəns",
+    "ukphone": "ɪmˈpiːdəns"
+  },
+  {
+    "name": "reactance",
+    "trans": [
+      "电抗"
+    ],
+    "usphone": "riˈæktəns",
+    "ukphone": "riˈæktəns"
+  },
+  {
+    "name": "resonant frequency",
+    "trans": [
+      "谐振频率",
+      "共振频率"
+    ],
+    "usphone": "ˈrezənənt ˈfriːkwənsi",
+    "ukphone": "ˈrezənənt ˈfriːkwənsi"
+  },
+  {
+    "name": "eddy current",
+    "trans": [
+      "涡流",
+      "涡电流"
+    ],
+    "usphone": "ˈedi ˈkɜːrənt",
+    "ukphone": "ˈedi ˈkʌrənt"
+  },
+  {
+    "name": "electromotive force",
+    "trans": [
+      "电动势"
+    ],
+    "usphone": "ɪˌlektroʊˈmoʊtɪv fɔːrs",
+    "ukphone": "ɪˌlektrəʊˈməʊtɪv fɔːs"
+  },
+  {
+    "name": "permittivity",
+    "trans": [
+      "介电常数",
+      "电容率"
+    ],
+    "usphone": "ˌpɜːrmɪˈtɪvəti",
+    "ukphone": "ˌpɜːmɪˈtɪvəti"
+  },
+  {
+    "name": "permeability",
+    "trans": [
+      "磁导率"
+    ],
+    "usphone": "ˌpɜːrmiəˈbɪləti",
+    "ukphone": "ˌpɜːmiəˈbɪləti"
+  },
+  {
+    "name": "equipotential surface",
+    "trans": [
+      "等势面"
+    ],
+    "usphone": "ˌiːkwɪpəˈtenʃəl ˈsɜːrfɪs",
+    "ukphone": "ˌiːkwɪpəˈtenʃəl ˈsɜːfɪs"
+  },
+  {
+    "name": "series circuit",
+    "trans": [
+      "串联电路"
+    ],
+    "usphone": "ˈsɪriːz ˈsɜːrkət",
+    "ukphone": "ˈsɪəriːz ˈsɜːkɪt"
+  },
+  {
+    "name": "parallel circuit",
+    "trans": [
+      "并联电路"
+    ],
+    "usphone": "ˈpærəlel ˈsɜːrkət",
+    "ukphone": "ˈpærəlel ˈsɜːkɪt"
+  },
+  {
+    "name": "short circuit",
+    "trans": [
+      "短路"
+    ],
+    "usphone": "ʃɔːrt ˈsɜːrkət",
+    "ukphone": "ʃɔːt ˈsɜːkɪt"
+  },
+  {
+    "name": "diode",
+    "trans": [
+      "二极管"
+    ],
+    "usphone": "ˈdaɪoʊd",
+    "ukphone": "ˈdaɪəʊd"
+  },
+  {
+    "name": "transistor",
+    "trans": [
+      "晶体管",
+      "三极管"
+    ],
+    "usphone": "trænˈzɪstər",
+    "ukphone": "trænˈzɪstə"
+  },
+  {
+    "name": "thermodynamics",
+    "trans": [
+      "热力学"
+    ],
+    "usphone": "ˌθɜːrmoʊdaɪˈnæmɪks",
+    "ukphone": "ˌθɜːməʊdaɪˈnæmɪks"
+  },
+  {
+    "name": "entropy",
+    "trans": [
+      "熵"
+    ],
+    "usphone": "ˈentrəpi",
+    "ukphone": "ˈentrəpi"
+  },
+  {
+    "name": "enthalpy",
+    "trans": [
+      "焓"
+    ],
+    "usphone": "ˈenθælpi",
+    "ukphone": "ˈenθəlpi"
+  },
+  {
+    "name": "internal energy",
+    "trans": [
+      "内能"
+    ],
+    "usphone": "ɪnˈtɜːrnəl ˈenərdʒi",
+    "ukphone": "ɪnˈtɜːnəl ˈenədʒi"
+  },
+  {
+    "name": "specific heat",
+    "trans": [
+      "比热容"
+    ],
+    "usphone": "spəˈsɪfɪk hiːt",
+    "ukphone": "spəˈsɪfɪk hiːt"
+  },
+  {
+    "name": "thermal conductivity",
+    "trans": [
+      "热导率",
+      "导热系数"
+    ],
+    "usphone": "ˈθɜːrməl ˌkɑːndʌkˈtɪvəti",
+    "ukphone": "ˈθɜːməl ˌkɒndʌkˈtɪvəti"
+  },
+  {
+    "name": "convection",
+    "trans": [
+      "对流"
+    ],
+    "usphone": "kənˈvekʃən",
+    "ukphone": "kənˈvekʃən"
+  },
+  {
+    "name": "conduction",
+    "trans": [
+      "热传导"
+    ],
+    "usphone": "kənˈdʌkʃən",
+    "ukphone": "kənˈdʌkʃən"
+  },
+  {
+    "name": "thermal radiation",
+    "trans": [
+      "热辐射"
+    ],
+    "usphone": "ˈθɜːrməl ˌreɪdiˈeɪʃən",
+    "ukphone": "ˈθɜːməl ˌreɪdiˈeɪʃən"
+  },
+  {
+    "name": "ideal gas law",
+    "trans": [
+      "理想气体状态方程"
+    ],
+    "usphone": "aɪˈdiːəl ɡæs lɔː",
+    "ukphone": "aɪˈdɪəl ɡæs lɔː"
+  },
+  {
+    "name": "isothermal process",
+    "trans": [
+      "等温过程"
+    ],
+    "usphone": "ˌaɪsəˈθɜːrməl ˈprɑːses",
+    "ukphone": "ˌaɪsəʊˈθɜːməl ˈprəʊses"
+  },
+  {
+    "name": "adiabatic process",
+    "trans": [
+      "绝热过程"
+    ],
+    "usphone": "ˌædiəˈbætɪk ˈprɑːses",
+    "ukphone": "ˌædiəˈbætɪk ˈprəʊses"
+  },
+  {
+    "name": "isobaric process",
+    "trans": [
+      "等压过程"
+    ],
+    "usphone": "ˌaɪsəˈbærɪk ˈprɑːses",
+    "ukphone": "ˌaɪsəʊˈbærɪk ˈprəʊses"
+  },
+  {
+    "name": "Carnot cycle",
+    "trans": [
+      "卡诺循环"
+    ],
+    "usphone": "kɑːrˈnoʊ ˈsaɪkəl",
+    "ukphone": "ˈkɑːnəʊ ˈsaɪkəl"
+  },
+  {
+    "name": "phase transition",
+    "trans": [
+      "相变"
+    ],
+    "usphone": "feɪz trænˈzɪʃən",
+    "ukphone": "feɪz trænˈzɪʃən"
+  },
+  {
+    "name": "latent heat",
+    "trans": [
+      "潜热"
+    ],
+    "usphone": "ˈleɪtənt hiːt",
+    "ukphone": "ˈleɪtənt hiːt"
+  },
+  {
+    "name": "boiling point",
+    "trans": [
+      "沸点"
+    ],
+    "usphone": "ˈbɔɪlɪŋ pɔɪnt",
+    "ukphone": "ˈbɔɪlɪŋ pɔɪnt"
+  },
+  {
+    "name": "pressure",
+    "trans": [
+      "流体压强；表面压力"
+    ],
+    "usphone": "ˈpreʃər",
+    "ukphone": "ˈpreʃə"
+  },
+  {
+    "name": "buoyancy",
+    "trans": [
+      "浮力"
+    ],
+    "usphone": "ˈbɔɪənsi",
+    "ukphone": "ˈbɔɪənsi"
+  },
+  {
+    "name": "Archimedes' principle",
+    "trans": [
+      "阿基米德原理"
+    ],
+    "usphone": "ˌɑːrkəˈmiːdiːz ˈprɪnsəpəl",
+    "ukphone": "ˌɑːkɪˈmiːdiːz ˈprɪnsəpəl"
+  },
+  {
+    "name": "viscosity",
+    "trans": [
+      "黏度",
+      "黏性"
+    ],
+    "usphone": "vɪˈskɑːsəti",
+    "ukphone": "vɪˈskɒsəti"
+  },
+  {
+    "name": "laminar flow",
+    "trans": [
+      "层流"
+    ],
+    "usphone": "ˈlæmənər floʊ",
+    "ukphone": "ˈlæmɪnə fləʊ"
+  },
+  {
+    "name": "turbulent flow",
+    "trans": [
+      "湍流",
+      "紊流"
+    ],
+    "usphone": "ˈtɜːrbjələnt floʊ",
+    "ukphone": "ˈtɜːbjələnt fləʊ"
+  },
+  {
+    "name": "Bernoulli's principle",
+    "trans": [
+      "伯努利原理"
+    ],
+    "usphone": "bərˈnuːliz ˈprɪnsəpəl",
+    "ukphone": "bəˈnuːliz ˈprɪnsəpəl"
+  },
+  {
+    "name": "surface tension",
+    "trans": [
+      "表面张力"
+    ],
+    "usphone": "ˈsɜːrfəs ˈtenʃən",
+    "ukphone": "ˈsɜːfɪs ˈtenʃən"
+  },
+  {
+    "name": "sound wave",
+    "trans": [
+      "声波"
+    ],
+    "usphone": "saʊnd weɪv",
+    "ukphone": "saʊnd weɪv"
+  },
+  {
+    "name": "Doppler effect",
+    "trans": [
+      "多普勒效应"
+    ],
+    "usphone": "ˈdɑːplər ɪˈfekt",
+    "ukphone": "ˈdɒplər ɪˈfekt"
+  },
+  {
+    "name": "decibel",
+    "trans": [
+      "分贝"
+    ],
+    "usphone": "ˈdesɪbel",
+    "ukphone": "ˈdesɪbel"
+  },
+  {
+    "name": "thermal equilibrium",
+    "trans": [
+      "热平衡"
+    ],
+    "usphone": "ˈθɜːrməl ˌiːkwɪˈlɪbriəm",
+    "ukphone": "ˈθɜːməl ˌiːkwɪˈlɪbriəm"
+  },
+  {
+    "name": "heat engine",
+    "trans": [
+      "热机"
+    ],
+    "usphone": "hiːt ˈendʒɪn",
+    "ukphone": "hiːt ˈendʒɪn"
+  },
+  {
+    "name": "thermal expansion",
+    "trans": [
+      "热膨胀"
+    ],
+    "usphone": "ˈθɜːrməl ɪkˈspænʃən",
+    "ukphone": "ˈθɜːməl ɪkˈspænʃən"
+  },
+  {
+    "name": "sublimation",
+    "trans": [
+      "升华"
+    ],
+    "usphone": "ˌsʌbləˈmeɪʃən",
+    "ukphone": "ˌsʌblɪˈmeɪʃən"
+  },
+  {
+    "name": "Reynolds number",
+    "trans": [
+      "雷诺数"
+    ],
+    "usphone": "ˈrenəldz ˈnʌmbər",
+    "ukphone": "ˈrenəldz ˈnʌmbə"
+  },
+  {
+    "name": "capillary action",
+    "trans": [
+      "毛细作用"
+    ],
+    "usphone": "ˈkæpəleri ˈækʃən",
+    "ukphone": "kəˈpɪləri ˈækʃən"
+  },
+  {
+    "name": "streamline",
+    "trans": [
+      "流线"
+    ],
+    "usphone": "ˈstriːmlaɪn",
+    "ukphone": "ˈstriːmlaɪn"
+  },
+  {
+    "name": "resonance",
+    "trans": [
+      "共振",
+      "共鸣"
+    ],
+    "usphone": "ˈrezənəns",
+    "ukphone": "ˈrezənəns"
+  },
+  {
+    "name": "wavelength",
+    "trans": [
+      "波长"
+    ],
+    "usphone": "ˈweɪvleŋθ",
+    "ukphone": "ˈweɪvleŋθ"
+  },
+  {
+    "name": "standing wave",
+    "trans": [
+      "驻波"
+    ],
+    "usphone": "ˈstændɪŋ weɪv",
+    "ukphone": "ˈstændɪŋ weɪv"
+  },
+  {
+    "name": "absolute zero",
+    "trans": [
+      "绝对零度"
+    ],
+    "usphone": "ˈæbsəluːt ˈzɪroʊ",
+    "ukphone": "ˈæbsəluːt ˈzɪərəʊ"
+  },
+  {
+    "name": "condensation",
+    "trans": [
+      "冷凝",
+      "凝结"
+    ],
+    "usphone": "ˌkɑːndenˈseɪʃən",
+    "ukphone": "ˌkɒndenˈseɪʃən"
+  },
+  {
+    "name": "covariance",
+    "trans": [
+      "协方差"
+    ],
+    "usphone": "koʊˈveriəns",
+    "ukphone": "kəʊˈveəriəns"
+  },
+  {
+    "name": "correlation coefficient",
+    "trans": [
+      "相关系数"
+    ],
+    "usphone": "ˌkɔːrəˈleɪʃən ˌkoʊɪˈfɪʃənt",
+    "ukphone": "ˌkɒrəˈleɪʃən ˌkəʊɪˈfɪʃənt"
+  },
+  {
+    "name": "Bayes' theorem",
+    "trans": [
+      "贝叶斯定理"
+    ],
+    "usphone": "ˈbeɪz ˈθiːərəm",
+    "ukphone": "ˈbeɪz ˈθɪərəm"
+  },
+  {
+    "name": "central limit theorem",
+    "trans": [
+      "中心极限定理"
+    ],
+    "usphone": "ˈsentrəl ˈlɪmɪt ˈθiːərəm",
+    "ukphone": "ˈsentrəl ˈlɪmɪt ˈθɪərəm"
+  },
+  {
+    "name": "law of large numbers",
+    "trans": [
+      "大数定律"
+    ],
+    "usphone": "ˈlɔː əv ˈlɑːrdʒ ˈnʌmbərz",
+    "ukphone": "ˈlɔː əv ˈlɑːdʒ ˈnʌmbəz"
+  },
+  {
+    "name": "Poisson distribution",
+    "trans": [
+      "泊松分布"
+    ],
+    "usphone": "pwɑːˈsoʊn ˌdɪstrɪˈbjuːʃən",
+    "ukphone": "ˈpwʌsɒn ˌdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "binomial distribution",
+    "trans": [
+      "二项分布"
+    ],
+    "usphone": "baɪˈnoʊmiəl ˌdɪstrɪˈbjuːʃən",
+    "ukphone": "baɪˈnəʊmiəl ˌdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "Type I error",
+    "trans": [
+      "第一类错误",
+      "弃真错误"
+    ],
+    "usphone": "ˈtaɪp wʌn ˈerər",
+    "ukphone": "ˈtaɪp wʌn ˈerə"
+  },
+  {
+    "name": "Type II error",
+    "trans": [
+      "第二类错误",
+      "取伪错误"
+    ],
+    "usphone": "ˈtaɪp tuː ˈerər",
+    "ukphone": "ˈtaɪp tuː ˈerə"
+  },
+  {
+    "name": "quantile",
+    "trans": [
+      "分位数"
+    ],
+    "usphone": "ˈkwɑːntaɪl",
+    "ukphone": "ˈkwɒntaɪl"
+  },
+  {
+    "name": "skewness",
+    "trans": [
+      "偏度"
+    ],
+    "usphone": "ˈskjuːnəs",
+    "ukphone": "ˈskjuːnəs"
+  },
+  {
+    "name": "kurtosis",
+    "trans": [
+      "峰度"
+    ],
+    "usphone": "kɜːrˈtoʊsɪs",
+    "ukphone": "kɜːˈtəʊsɪs"
+  },
+  {
+    "name": "Markov chain",
+    "trans": [
+      "马尔可夫链"
+    ],
+    "usphone": "ˈmɑːrkɔːf tʃeɪn",
+    "ukphone": "ˈmɑːkɒf tʃeɪn"
+  },
+  {
+    "name": "stochastic process",
+    "trans": [
+      "随机过程"
+    ],
+    "usphone": "stəˈkæstɪk ˈprɑːses",
+    "ukphone": "stəˈkæstɪk ˈprəʊses"
+  },
+  {
+    "name": "conditional probability",
+    "trans": [
+      "条件概率"
+    ],
+    "usphone": "kənˈdɪʃənəl ˌprɑːbəˈbɪləti",
+    "ukphone": "kənˈdɪʃənəl ˌprɒbəˈbɪləti"
+  },
+  {
+    "name": "posterior distribution",
+    "trans": [
+      "后验分布"
+    ],
+    "usphone": "pɑːˈstɪriər ˌdɪstrɪˈbjuːʃən",
+    "ukphone": "pɒˈstɪəriə ˌdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "exponential distribution",
+    "trans": [
+      "指数分布"
+    ],
+    "usphone": "ˌekspəˈnenʃəl ˌdɪstrɪˈbjuːʃən",
+    "ukphone": "ˌekspəˈnenʃəl ˌdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "uniform distribution",
+    "trans": [
+      "均匀分布"
+    ],
+    "usphone": "ˈjuːnɪfɔːrm ˌdɪstrɪˈbjuːʃən",
+    "ukphone": "ˈjuːnɪfɔːm ˌdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "sample space",
+    "trans": [
+      "样本空间"
+    ],
+    "usphone": "ˈsæmpəl speɪs",
+    "ukphone": "ˈsɑːmpəl speɪs"
+  },
+  {
+    "name": "significance level",
+    "trans": [
+      "显著性水平"
+    ],
+    "usphone": "sɪɡˈnɪfɪkəns ˈlevəl",
+    "ukphone": "sɪɡˈnɪfɪkəns ˈlevəl"
+  },
+  {
+    "name": "unbiased estimator",
+    "trans": [
+      "无偏估计量"
+    ],
+    "usphone": "ʌnˈbaɪəst ˈestɪmeɪtər",
+    "ukphone": "ʌnˈbaɪəst ˈestɪmeɪtə"
+  },
+  {
+    "name": "kinematics",
+    "trans": [
+      "运动学"
+    ],
+    "usphone": "ˌkɪnəˈmætɪks",
+    "ukphone": "ˌkɪnɪˈmætɪks"
+  },
+  {
+    "name": "displacement",
+    "trans": [
+      "位移"
+    ],
+    "usphone": "dɪsˈpleɪsmənt",
+    "ukphone": "dɪsˈpleɪsmənt"
+  },
+  {
+    "name": "velocity",
+    "trans": [
+      "速度（矢量）"
+    ],
+    "usphone": "vəˈlɑːsəti",
+    "ukphone": "vəˈlɒsəti"
+  },
+  {
+    "name": "acceleration",
+    "trans": [
+      "加速度"
+    ],
+    "usphone": "əkˌseləˈreɪʃən",
+    "ukphone": "əkˌseləˈreɪʃən"
+  },
+  {
+    "name": "inertia",
+    "trans": [
+      "惯性"
+    ],
+    "usphone": "ɪˈnɜːrʃə",
+    "ukphone": "ɪˈnɜːʃə"
+  },
+  {
+    "name": "momentum",
+    "trans": [
+      "物体动量"
+    ],
+    "usphone": "moʊˈmentəm",
+    "ukphone": "məʊˈmentəm"
+  },
+  {
+    "name": "conservation of momentum",
+    "trans": [
+      "动量守恒"
+    ],
+    "usphone": "ˌkɑːnsərˈveɪʃən əv moʊˈmentəm",
+    "ukphone": "ˌkɒnsəˈveɪʃən əv məʊˈmentəm"
+  },
+  {
+    "name": "impulse",
+    "trans": [
+      "力学冲量"
+    ],
+    "usphone": "ˈɪmpʌls",
+    "ukphone": "ˈɪmpʌls"
+  },
+  {
+    "name": "angular momentum",
+    "trans": [
+      "角动量"
+    ],
+    "usphone": "ˈæŋɡjələr moʊˈmentəm",
+    "ukphone": "ˈæŋɡjələ məʊˈmentəm"
+  },
+  {
+    "name": "torque",
+    "trans": [
+      "力矩",
+      "扭矩"
+    ],
+    "usphone": "tɔːrk",
+    "ukphone": "tɔːk"
+  },
+  {
+    "name": "moment of inertia",
+    "trans": [
+      "转动惯量"
+    ],
+    "usphone": "ˈmoʊmənt əv ɪˈnɜːrʃə",
+    "ukphone": "ˈməʊmənt əv ɪˈnɜːʃə"
+  },
+  {
+    "name": "centripetal force",
+    "trans": [
+      "向心力"
+    ],
+    "usphone": "senˈtrɪpətəl fɔːrs",
+    "ukphone": "ˌsentrɪˈpiːtəl fɔːs"
+  },
+  {
+    "name": "centrifugal force",
+    "trans": [
+      "离心力"
+    ],
+    "usphone": "senˈtrɪfjəɡəl fɔːrs",
+    "ukphone": "ˌsentrɪˈfjuːɡəl fɔːs"
+  },
+  {
+    "name": "static friction",
+    "trans": [
+      "静摩擦力"
+    ],
+    "usphone": "ˈstætɪk ˈfrɪkʃən",
+    "ukphone": "ˈstætɪk ˈfrɪkʃən"
+  },
+  {
+    "name": "normal force",
+    "trans": [
+      "法向力",
+      "支持力"
+    ],
+    "usphone": "ˈnɔːrməl fɔːrs",
+    "ukphone": "ˈnɔːməl fɔːs"
+  },
+  {
+    "name": "tension",
+    "trans": [
+      "张力",
+      "拉力"
+    ],
+    "usphone": "ˈtenʃən",
+    "ukphone": "ˈtenʃən"
+  },
+  {
+    "name": "equilibrium",
+    "trans": [
+      "平衡",
+      "平衡状态"
+    ],
+    "usphone": "ˌiːkwɪˈlɪbriəm",
+    "ukphone": "ˌiːkwɪˈlɪbriəm"
+  },
+  {
+    "name": "work-energy theorem",
+    "trans": [
+      "动能定理"
+    ],
+    "usphone": "ˌwɜːrk ˈenərdʒi ˈθiːərəm",
+    "ukphone": "ˌwɜːk ˈenədʒi ˈθɪərəm"
+  },
+  {
+    "name": "kinetic energy",
+    "trans": [
+      "动能"
+    ],
+    "usphone": "kɪˈnetɪk ˈenərdʒi",
+    "ukphone": "kɪˈnetɪk ˈenədʒi"
+  },
+  {
+    "name": "potential energy",
+    "trans": [
+      "势能"
+    ],
+    "usphone": "pəˈtenʃəl ˈenərdʒi",
+    "ukphone": "pəˈtenʃəl ˈenədʒi"
+  },
+  {
+    "name": "harmonic motion",
+    "trans": [
+      "谐振动"
+    ],
+    "usphone": "hɑːrˈmɑːnɪk ˈmoʊʃən",
+    "ukphone": "hɑːˈmɒnɪk ˈməʊʃən"
+  },
+  {
+    "name": "pendulum",
+    "trans": [
+      "摆",
+      "钟摆"
+    ],
+    "usphone": "ˈpendʒələm",
+    "ukphone": "ˈpendjələm"
+  },
+  {
+    "name": "damping",
+    "trans": [
+      "阻尼"
+    ],
+    "usphone": "ˈdæmpɪŋ",
+    "ukphone": "ˈdæmpɪŋ"
+  },
+  {
+    "name": "gravitational field",
+    "trans": [
+      "引力场",
+      "重力场"
+    ],
+    "usphone": "ˌɡrævɪˈteɪʃənəl fiːld",
+    "ukphone": "ˌɡrævɪˈteɪʃənəl fiːld"
+  },
+  {
+    "name": "escape velocity",
+    "trans": [
+      "逃逸速度"
+    ],
+    "usphone": "ɪˈskeɪp vəˈlɑːsəti",
+    "ukphone": "ɪˈskeɪp vəˈlɒsəti"
+  },
+  {
+    "name": "projectile motion",
+    "trans": [
+      "抛体运动"
+    ],
+    "usphone": "prəˈdʒektəl ˈmoʊʃən",
+    "ukphone": "prəˈdʒektaɪl ˈməʊʃən"
+  },
+  {
+    "name": "rigid body",
+    "trans": [
+      "刚体"
+    ],
+    "usphone": "ˈrɪdʒɪd ˈbɑːdi",
+    "ukphone": "ˈrɪdʒɪd ˈbɒdi"
+  },
+  {
+    "name": "angular velocity",
+    "trans": [
+      "角速度"
+    ],
+    "usphone": "ˈæŋɡjələr vəˈlɑːsəti",
+    "ukphone": "ˈæŋɡjələ vəˈlɒsəti"
+  },
+  {
+    "name": "free fall",
+    "trans": [
+      "自由落体",
+      "自由下落"
+    ],
+    "usphone": "ˌfriː ˈfɔːl",
+    "ukphone": "ˌfriː ˈfɔːl"
+  },
+  {
+    "name": "elastic collision",
+    "trans": [
+      "弹性碰撞"
+    ],
+    "usphone": "ɪˈlæstɪk kəˈlɪʒən",
+    "ukphone": "ɪˈlæstɪk kəˈlɪʒən"
+  },
+  {
+    "name": "center of mass",
+    "trans": [
+      "质心"
+    ],
+    "usphone": "ˈsentər əv mæs",
+    "ukphone": "ˈsentər əv mæs"
+  },
+  {
+    "name": "lever arm",
+    "trans": [
+      "力臂"
+    ],
+    "usphone": "ˈlevər ɑːrm",
+    "ukphone": "ˈliːvər ɑːm"
+  },
+  {
+    "name": "precession",
+    "trans": [
+      "进动"
+    ],
+    "usphone": "priːˈseʃən",
+    "ukphone": "prɪˈseʃən"
+  },
+  {
+    "name": "restoring force",
+    "trans": [
+      "回复力"
+    ],
+    "usphone": "rɪˈstɔːrɪŋ fɔːrs",
+    "ukphone": "rɪˈstɔːrɪŋ fɔːs"
+  },
+  {
+    "name": "natural frequency",
+    "trans": [
+      "固有频率"
+    ],
+    "usphone": "ˈnætʃərəl ˈfriːkwənsi",
+    "ukphone": "ˈnætʃərəl ˈfriːkwənsi"
+  },
+  {
+    "name": "inclined plane",
+    "trans": [
+      "斜面"
+    ],
+    "usphone": "ɪnˈklaɪnd pleɪn",
+    "ukphone": "ɪnˈklaɪnd pleɪn"
+  },
+  {
+    "name": "terminal speed",
+    "trans": [
+      "终端速率",
+      "收尾速率"
+    ],
+    "usphone": "ˈtɜːrmənəl spiːd",
+    "ukphone": "ˈtɜːmɪnəl spiːd"
+  },
+  {
+    "name": "trajectory",
+    "trans": [
+      "轨迹",
+      "弹道"
+    ],
+    "usphone": "trəˈdʒektəri",
+    "ukphone": "trəˈdʒektəri"
+  },
+  {
+    "name": "vector space",
+    "trans": [
+      "向量空间",
+      "线性空间"
+    ],
+    "usphone": "ˈvektər speɪs",
+    "ukphone": "ˈvektə speɪs"
+  },
+  {
+    "name": "scalar",
+    "trans": [
+      "标量",
+      "纯量"
+    ],
+    "usphone": "ˈskeɪlər",
+    "ukphone": "ˈskeɪlə"
+  },
+  {
+    "name": "hypotenuse",
+    "trans": [
+      "（直角三角形的）斜边"
+    ],
+    "usphone": "haɪˈpɑːtənuːs",
+    "ukphone": "haɪˈpɒtənjuːz"
+  },
+  {
+    "name": "tangent line",
+    "trans": [
+      "切线"
+    ],
+    "usphone": "ˈtændʒənt laɪn",
+    "ukphone": "ˈtændʒənt laɪn"
+  },
+  {
+    "name": "secant",
+    "trans": [
+      "割线",
+      "正割"
+    ],
+    "usphone": "ˈsiːkænt",
+    "ukphone": "ˈsiːkənt"
+  },
+  {
+    "name": "radian",
+    "trans": [
+      "弧度"
+    ],
+    "usphone": "ˈreɪdiən",
+    "ukphone": "ˈreɪdiən"
+  },
+  {
+    "name": "trigonometric identity",
+    "trans": [
+      "三角恒等式"
+    ],
+    "usphone": "ˌtrɪɡənəˈmetrɪk aɪˈdentəti",
+    "ukphone": "ˌtrɪɡənəˈmetrɪk aɪˈdentəti"
+  },
+  {
+    "name": "sine wave",
+    "trans": [
+      "正弦波"
+    ],
+    "usphone": "saɪn weɪv",
+    "ukphone": "saɪn weɪv"
+  },
+  {
+    "name": "amplitude",
+    "trans": [
+      "振幅",
+      "幅度"
+    ],
+    "usphone": "ˈæmplɪtuːd",
+    "ukphone": "ˈæmplɪtjuːd"
+  },
+  {
+    "name": "phase shift",
+    "trans": [
+      "相移",
+      "相位偏移"
+    ],
+    "usphone": "feɪz ʃɪft",
+    "ukphone": "feɪz ʃɪft"
+  },
+  {
+    "name": "complex number",
+    "trans": [
+      "复数"
+    ],
+    "usphone": "ˈkɑːmpleks ˈnʌmbər",
+    "ukphone": "ˈkɒmpleks ˈnʌmbə"
+  },
+  {
+    "name": "imaginary unit",
+    "trans": [
+      "虚数单位"
+    ],
+    "usphone": "ɪˈmædʒəneri ˈjuːnɪt",
+    "ukphone": "ɪˈmædʒɪnəri ˈjuːnɪt"
+  },
+  {
+    "name": "complex conjugate",
+    "trans": [
+      "共轭复数",
+      "复共轭"
+    ],
+    "usphone": "ˈkɑːmpleks ˈkɑːndʒəɡət",
+    "ukphone": "ˈkɒmpleks ˈkɒndʒʊɡət"
+  },
+  {
+    "name": "polar coordinates",
+    "trans": [
+      "极坐标"
+    ],
+    "usphone": "ˈpoʊlər koʊˈɔːrdɪnəts",
+    "ukphone": "ˈpəʊlə kəʊˈɔːdɪnəts"
+  },
+  {
+    "name": "Cartesian coordinates",
+    "trans": [
+      "笛卡尔坐标",
+      "直角坐标"
+    ],
+    "usphone": "kɑːrˈtiːʒən koʊˈɔːrdɪnəts",
+    "ukphone": "kɑːˈtiːziən kəʊˈɔːdɪnəts"
+  },
+  {
+    "name": "conic section",
+    "trans": [
+      "圆锥曲线"
+    ],
+    "usphone": "ˈkɑːnɪk ˈsekʃən",
+    "ukphone": "ˈkɒnɪk ˈsekʃən"
+  },
+  {
+    "name": "parabola",
+    "trans": [
+      "抛物线"
+    ],
+    "usphone": "pəˈræbələ",
+    "ukphone": "pəˈræbələ"
+  },
+  {
+    "name": "ellipse",
+    "trans": [
+      "椭圆"
+    ],
+    "usphone": "ɪˈlɪps",
+    "ukphone": "ɪˈlɪps"
+  },
+  {
+    "name": "hyperbola",
+    "trans": [
+      "双曲线"
+    ],
+    "usphone": "haɪˈpɜːrbələ",
+    "ukphone": "haɪˈpɜːbələ"
+  },
+  {
+    "name": "polyhedron",
+    "trans": [
+      "多面体"
+    ],
+    "usphone": "ˌpɑːliˈhiːdrən",
+    "ukphone": "ˌpɒliˈhiːdrən"
+  },
+  {
+    "name": "symmetry",
+    "trans": [
+      "对称性",
+      "对称"
+    ],
+    "usphone": "ˈsɪmətri",
+    "ukphone": "ˈsɪmətri"
+  },
+  {
+    "name": "congruence",
+    "trans": [
+      "全等",
+      "同余"
+    ],
+    "usphone": "kənˈɡruːəns",
+    "ukphone": "ˈkɒŋɡruəns"
+  },
+  {
+    "name": "similarity",
+    "trans": [
+      "相似",
+      "相似性"
+    ],
+    "usphone": "ˌsɪməˈlerəti",
+    "ukphone": "ˌsɪməˈlærəti"
+  },
+  {
+    "name": "metric space",
+    "trans": [
+      "度量空间",
+      "距离空间"
+    ],
+    "usphone": "ˈmetrɪk speɪs",
+    "ukphone": "ˈmetrɪk speɪs"
+  },
+  {
+    "name": "topology",
+    "trans": [
+      "拓扑学",
+      "拓扑结构"
+    ],
+    "usphone": "təˈpɑːlədʒi",
+    "ukphone": "təˈpɒlədʒi"
+  },
+  {
+    "name": "bijection",
+    "trans": [
+      "双射",
+      "一一对应"
+    ],
+    "usphone": "baɪˈdʒekʃən",
+    "ukphone": "baɪˈdʒekʃən"
+  },
+  {
+    "name": "injective",
+    "trans": [
+      "单射的"
+    ],
+    "usphone": "ɪnˈdʒektɪv",
+    "ukphone": "ɪnˈdʒektɪv"
+  },
+  {
+    "name": "surjective",
+    "trans": [
+      "满射的"
+    ],
+    "usphone": "sərˈdʒektɪv",
+    "ukphone": "səˈdʒektɪv"
+  },
+  {
+    "name": "Cauchy sequence",
+    "trans": [
+      "柯西序列",
+      "基本列"
+    ],
+    "usphone": "koʊˈʃiː ˈsiːkwəns",
+    "ukphone": "ˈkəʊʃi ˈsiːkwəns"
+  },
+  {
+    "name": "supremum",
+    "trans": [
+      "上确界"
+    ],
+    "usphone": "suːˈpriːməm",
+    "ukphone": "suːˈpriːməm"
+  },
+  {
+    "name": "infimum",
+    "trans": [
+      "下确界"
+    ],
+    "usphone": "ɪnˈfaɪməm",
+    "ukphone": "ɪnˈfaɪməm"
+  },
+  {
+    "name": "open set",
+    "trans": [
+      "开集"
+    ],
+    "usphone": "ˈoʊpən set",
+    "ukphone": "ˈəʊpən set"
+  },
+  {
+    "name": "compact set",
+    "trans": [
+      "紧集"
+    ],
+    "usphone": "ˈkɑːmpækt set",
+    "ukphone": "ˈkɒmpækt set"
+  },
+  {
+    "name": "uniform convergence",
+    "trans": [
+      "一致收敛"
+    ],
+    "usphone": "ˈjuːnɪfɔːrm kənˈvɜːrdʒəns",
+    "ukphone": "ˈjuːnɪfɔːm kənˈvɜːdʒəns"
+  },
+  {
+    "name": "unit circle",
+    "trans": [
+      "单位圆"
+    ],
+    "usphone": "ˈjuːnɪt ˈsɜːrkəl",
+    "ukphone": "ˈjuːnɪt ˈsɜːkəl"
+  },
+  {
+    "name": "arc length",
+    "trans": [
+      "弧长"
+    ],
+    "usphone": "ɑːrk leŋθ",
+    "ukphone": "ɑːk leŋθ"
+  },
+  {
+    "name": "asymptote",
+    "trans": [
+      "渐近线"
+    ],
+    "usphone": "ˈæsɪmptoʊt",
+    "ukphone": "ˈæsɪmptəʊt"
+  },
+  {
+    "name": "eccentricity",
+    "trans": [
+      "离心率"
+    ],
+    "usphone": "ˌeksenˈtrɪsəti",
+    "ukphone": "ˌeksenˈtrɪsəti"
+  },
+  {
+    "name": "inner product",
+    "trans": [
+      "内积"
+    ],
+    "usphone": "ˈɪnər ˈprɑːdʌkt",
+    "ukphone": "ˈɪnə ˈprɒdʌkt"
+  },
+  {
+    "name": "triangle inequality",
+    "trans": [
+      "三角不等式"
+    ],
+    "usphone": "ˈtraɪæŋɡəl ˌɪnɪˈkwɑːləti",
+    "ukphone": "ˈtraɪæŋɡəl ˌɪnɪˈkwɒləti"
+  },
+  {
+    "name": "refraction",
+    "trans": [
+      "折射"
+    ],
+    "usphone": "rɪˈfrækʃən",
+    "ukphone": "rɪˈfrækʃən"
+  },
+  {
+    "name": "reflection",
+    "trans": [
+      "反射",
+      "倒影"
+    ],
+    "usphone": "rɪˈflekʃən",
+    "ukphone": "rɪˈflekʃən"
+  },
+  {
+    "name": "diffraction",
+    "trans": [
+      "衍射",
+      "绕射"
+    ],
+    "usphone": "dɪˈfrækʃən",
+    "ukphone": "dɪˈfrækʃən"
+  },
+  {
+    "name": "interference",
+    "trans": [
+      "干涉",
+      "干扰"
+    ],
+    "usphone": "ˌɪntərˈfɪrəns",
+    "ukphone": "ˌɪntəˈfɪərəns"
+  },
+  {
+    "name": "polarization",
+    "trans": [
+      "偏振",
+      "极化"
+    ],
+    "usphone": "ˌpoʊlərəˈzeɪʃən",
+    "ukphone": "ˌpəʊləraɪˈzeɪʃən"
+  },
+  {
+    "name": "refractive index",
+    "trans": [
+      "折射率"
+    ],
+    "usphone": "rɪˈfræktɪv ˈɪndeks",
+    "ukphone": "rɪˈfræktɪv ˈɪndeks"
+  },
+  {
+    "name": "focal length",
+    "trans": [
+      "焦距"
+    ],
+    "usphone": "ˈfoʊkəl leŋθ",
+    "ukphone": "ˈfəʊkəl leŋθ"
+  },
+  {
+    "name": "concave lens",
+    "trans": [
+      "凹透镜"
+    ],
+    "usphone": "kɑːnˈkeɪv lenz",
+    "ukphone": "ˈkɒnkeɪv lenz"
+  },
+  {
+    "name": "convex lens",
+    "trans": [
+      "凸透镜"
+    ],
+    "usphone": "kɑːnˈveks lenz",
+    "ukphone": "ˈkɒnveks lenz"
+  },
+  {
+    "name": "prism",
+    "trans": [
+      "棱镜",
+      "棱柱"
+    ],
+    "usphone": "ˈprɪzəm",
+    "ukphone": "ˈprɪzəm"
+  },
+  {
+    "name": "spectrum",
+    "trans": [
+      "光谱",
+      "频谱"
+    ],
+    "usphone": "ˈspektrəm",
+    "ukphone": "ˈspektrəm"
+  },
+  {
+    "name": "frequency",
+    "trans": [
+      "频率",
+      "频数"
+    ],
+    "usphone": "ˈfriːkwənsi",
+    "ukphone": "ˈfriːkwənsi"
+  },
+  {
+    "name": "photon",
+    "trans": [
+      "光子"
+    ],
+    "usphone": "ˈfoʊtɑːn",
+    "ukphone": "ˈfəʊtɒn"
+  },
+  {
+    "name": "photoelectric effect",
+    "trans": [
+      "光电效应"
+    ],
+    "usphone": "ˌfoʊtoʊɪˈlektrɪk ɪˈfekt",
+    "ukphone": "ˌfəʊtəʊɪˈlektrɪk ɪˈfekt"
+  },
+  {
+    "name": "wave-particle duality",
+    "trans": [
+      "波粒二象性"
+    ],
+    "usphone": "weɪv ˈpɑːrtɪkəl duːˈæləti",
+    "ukphone": "weɪv ˈpɑːtɪkəl djuːˈæləti"
+  },
+  {
+    "name": "uncertainty principle",
+    "trans": [
+      "不确定性原理",
+      "测不准原理"
+    ],
+    "usphone": "ʌnˈsɜːrtənti ˈprɪnsəpəl",
+    "ukphone": "ʌnˈsɜːtənti ˈprɪnsəpəl"
+  },
+  {
+    "name": "superposition",
+    "trans": [
+      "叠加"
+    ],
+    "usphone": "ˌsuːpərpəˈzɪʃən",
+    "ukphone": "ˌsuːpəpəˈzɪʃən"
+  },
+  {
+    "name": "quantum entanglement",
+    "trans": [
+      "量子纠缠"
+    ],
+    "usphone": "ˈkwɑːntəm ɪnˈtæŋɡəlmənt",
+    "ukphone": "ˈkwɒntəm ɪnˈtæŋɡəlmənt"
+  },
+  {
+    "name": "quantum tunneling",
+    "trans": [
+      "量子隧穿"
+    ],
+    "usphone": "ˈkwɑːntəm ˈtʌnəlɪŋ",
+    "ukphone": "ˈkwɒntəm ˈtʌnəlɪŋ"
+  },
+  {
+    "name": "energy level",
+    "trans": [
+      "能级"
+    ],
+    "usphone": "ˈenərdʒi ˈlevəl",
+    "ukphone": "ˈenədʒi ˈlevəl"
+  },
+  {
+    "name": "ground state",
+    "trans": [
+      "基态"
+    ],
+    "usphone": "ˈɡraʊnd steɪt",
+    "ukphone": "ˈɡraʊnd steɪt"
+  },
+  {
+    "name": "excited state",
+    "trans": [
+      "激发态"
+    ],
+    "usphone": "ɪkˈsaɪtɪd steɪt",
+    "ukphone": "ɪkˈsaɪtɪd steɪt"
+  },
+  {
+    "name": "radioactive decay",
+    "trans": [
+      "放射性衰变"
+    ],
+    "usphone": "ˌreɪdioʊˈæktɪv dɪˈkeɪ",
+    "ukphone": "ˌreɪdiəʊˈæktɪv dɪˈkeɪ"
+  },
+  {
+    "name": "nuclear fission",
+    "trans": [
+      "核裂变"
+    ],
+    "usphone": "ˈnuːkliər ˈfɪʃən",
+    "ukphone": "ˈnjuːkliə ˈfɪʃən"
+  },
+  {
+    "name": "nuclear fusion",
+    "trans": [
+      "核聚变"
+    ],
+    "usphone": "ˈnuːkliər ˈfjuːʒən",
+    "ukphone": "ˈnjuːkliə ˈfjuːʒən"
+  },
+  {
+    "name": "special relativity",
+    "trans": [
+      "狭义相对论"
+    ],
+    "usphone": "ˈspeʃəl ˌreləˈtɪvəti",
+    "ukphone": "ˈspeʃəl ˌreləˈtɪvəti"
+  },
+  {
+    "name": "time dilation",
+    "trans": [
+      "时间膨胀",
+      "钟慢效应"
+    ],
+    "usphone": "taɪm daɪˈleɪʃən",
+    "ukphone": "taɪm daɪˈleɪʃən"
+  },
+  {
+    "name": "spacetime",
+    "trans": [
+      "时空"
+    ],
+    "usphone": "ˈspeɪstaɪm",
+    "ukphone": "ˈspeɪstaɪm"
+  },
+  {
+    "name": "length contraction",
+    "trans": [
+      "长度收缩",
+      "尺缩效应"
+    ],
+    "usphone": "leŋθ kənˈtrækʃən",
+    "ukphone": "leŋθ kənˈtrækʃən"
+  },
+  {
+    "name": "half-life",
+    "trans": [
+      "半衰期"
+    ],
+    "usphone": "ˈhæf laɪf",
+    "ukphone": "ˈhɑːf laɪf"
+  },
+  {
+    "name": "wave function",
+    "trans": [
+      "波函数"
+    ],
+    "usphone": "ˈweɪv ˌfʌŋkʃən",
+    "ukphone": "ˈweɪv ˌfʌŋkʃən"
+  },
+  {
+    "name": "critical angle",
+    "trans": [
+      "临界角"
+    ],
+    "usphone": "ˈkrɪtɪkəl ˈæŋɡəl",
+    "ukphone": "ˈkrɪtɪkəl ˈæŋɡəl"
+  },
+  {
+    "name": "stimulated emission",
+    "trans": [
+      "受激辐射"
+    ],
+    "usphone": "ˈstɪmjəleɪtɪd ɪˈmɪʃən",
+    "ukphone": "ˈstɪmjʊleɪtɪd ɪˈmɪʃən"
+  },
+  {
+    "name": "isotope",
+    "trans": [
+      "同位素"
+    ],
+    "usphone": "ˈaɪsətoʊp",
+    "ukphone": "ˈaɪsətəʊp"
+  },
+  {
+    "name": "antimatter",
+    "trans": [
+      "反物质"
+    ],
+    "usphone": "ˈæntiˌmætər",
+    "ukphone": "ˈæntiˌmætə"
+  },
+  {
+    "name": "event horizon",
+    "trans": [
+      "事件视界"
+    ],
+    "usphone": "ɪˈvent həˈraɪzən",
+    "ukphone": "ɪˈvent həˈraɪzən"
+  },
+  {
+    "name": "blackbody radiation",
+    "trans": [
+      "黑体辐射"
+    ],
+    "usphone": "ˈblækˌbɑːdi ˌreɪdiˈeɪʃən",
+    "ukphone": "ˈblækˌbɒdi ˌreɪdiˈeɪʃən"
+  },
+  {
+    "name": "redshift",
+    "trans": [
+      "红移"
+    ],
+    "usphone": "ˈredʃɪft",
+    "ukphone": "ˈredʃɪft"
+  },
+  {
+    "name": "eigenvalue",
+    "trans": [
+      "特征值",
+      "本征值"
+    ],
+    "usphone": "ˈaɪɡənˌvæljuː",
+    "ukphone": "ˈaɪɡənˌvæljuː"
+  },
+  {
+    "name": "eigenvector",
+    "trans": [
+      "特征向量",
+      "本征向量"
+    ],
+    "usphone": "ˈaɪɡənˌvektər",
+    "ukphone": "ˈaɪɡənˌvektə"
+  },
+  {
+    "name": "determinant",
+    "trans": [
+      "行列式"
+    ],
+    "usphone": "dɪˈtɜːrmɪnənt",
+    "ukphone": "dɪˈtɜːmɪnənt"
+  },
+  {
+    "name": "matrix inverse",
+    "trans": [
+      "矩阵的逆",
+      "逆矩阵"
+    ],
+    "usphone": "ˈmeɪtrɪks ˈɪnvɜːrs",
+    "ukphone": "ˈmeɪtrɪks ˈɪnvɜːs"
+  },
+  {
+    "name": "transpose",
+    "trans": [
+      "转置",
+      "转置矩阵"
+    ],
+    "usphone": "trænsˈpoʊz",
+    "ukphone": "trænsˈpəʊz"
+  },
+  {
+    "name": "rank",
+    "trans": [
+      "秩"
+    ],
+    "usphone": "ræŋk",
+    "ukphone": "ræŋk"
+  },
+  {
+    "name": "null space",
+    "trans": [
+      "零空间",
+      "核空间"
+    ],
+    "usphone": "ˈnʌl speɪs",
+    "ukphone": "ˈnʌl speɪs"
+  },
+  {
+    "name": "column space",
+    "trans": [
+      "列空间"
+    ],
+    "usphone": "ˈkɑːləm speɪs",
+    "ukphone": "ˈkɒləm speɪs"
+  },
+  {
+    "name": "row space",
+    "trans": [
+      "行空间"
+    ],
+    "usphone": "ˈroʊ speɪs",
+    "ukphone": "ˈrəʊ speɪs"
+  },
+  {
+    "name": "linear independence",
+    "trans": [
+      "线性无关性",
+      "线性独立"
+    ],
+    "usphone": "ˈlɪniər ˌɪndɪˈpendəns",
+    "ukphone": "ˈlɪniə ˌɪndɪˈpendəns"
+  },
+  {
+    "name": "basis vector",
+    "trans": [
+      "基向量"
+    ],
+    "usphone": "ˈbeɪsɪs ˈvektər",
+    "ukphone": "ˈbeɪsɪs ˈvektə"
+  },
+  {
+    "name": "span",
+    "trans": [
+      "张成空间",
+      "生成子空间"
+    ],
+    "usphone": "spæn",
+    "ukphone": "spæn"
+  },
+  {
+    "name": "orthogonal",
+    "trans": [
+      "正交的"
+    ],
+    "usphone": "ɔːrˈθɑːɡənəl",
+    "ukphone": "ɔːˈθɒɡənəl"
+  },
+  {
+    "name": "orthonormal",
+    "trans": [
+      "标准正交的",
+      "规范正交的"
+    ],
+    "usphone": "ˌɔːrθoʊˈnɔːrməl",
+    "ukphone": "ˌɔːθəʊˈnɔːməl"
+  },
+  {
+    "name": "Gram-Schmidt process",
+    "trans": [
+      "格拉姆-施密特正交化过程"
+    ],
+    "usphone": "ˌɡræm ˈʃmɪt ˈprɑːses",
+    "ukphone": "ˌɡræm ˈʃmɪt ˈprəʊses"
+  },
+  {
+    "name": "dot product",
+    "trans": [
+      "点积",
+      "数量积"
+    ],
+    "usphone": "ˈdɑːt ˌprɑːdʌkt",
+    "ukphone": "ˈdɒt ˌprɒdʌkt"
+  },
+  {
+    "name": "outer product",
+    "trans": [
+      "外积",
+      "并矢积"
+    ],
+    "usphone": "ˈaʊtər ˈprɑːdʌkt",
+    "ukphone": "ˈaʊtə ˈprɒdʌkt"
+  },
+  {
+    "name": "singular value decomposition",
+    "trans": [
+      "奇异值分解"
+    ],
+    "usphone": "ˈsɪŋɡjələr ˈvæljuː ˌdiːkɑːmpəˈzɪʃən",
+    "ukphone": "ˈsɪŋɡjələ ˈvæljuː ˌdiːkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "diagonalization",
+    "trans": [
+      "对角化"
+    ],
+    "usphone": "daɪˌæɡənələˈzeɪʃən",
+    "ukphone": "daɪˌæɡənəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "positive definite",
+    "trans": [
+      "正定的"
+    ],
+    "usphone": "ˈpɑːzətɪv ˈdefɪnət",
+    "ukphone": "ˈpɒzətɪv ˈdefɪnət"
+  },
+  {
+    "name": "identity matrix",
+    "trans": [
+      "单位矩阵"
+    ],
+    "usphone": "aɪˈdentəti ˈmeɪtrɪks",
+    "ukphone": "aɪˈdentəti ˈmeɪtrɪks"
+  },
+  {
+    "name": "sparse matrix",
+    "trans": [
+      "稀疏矩阵"
+    ],
+    "usphone": "ˈspɑːrs ˈmeɪtrɪks",
+    "ukphone": "ˈspɑːs ˈmeɪtrɪks"
+  },
+  {
+    "name": "linear transformation",
+    "trans": [
+      "线性变换"
+    ],
+    "usphone": "ˈlɪniər ˌtrænsfərˈmeɪʃən",
+    "ukphone": "ˈlɪniə ˌtrænsfəˈmeɪʃən"
+  },
+  {
+    "name": "trace",
+    "trans": [
+      "迹"
+    ],
+    "usphone": "treɪs",
+    "ukphone": "treɪs"
+  },
+  {
+    "name": "norm",
+    "trans": [
+      "范数"
+    ],
+    "usphone": "nɔːrm",
+    "ukphone": "nɔːm"
+  },
+  {
+    "name": "projection matrix",
+    "trans": [
+      "投影矩阵"
+    ],
+    "usphone": "prəˈdʒekʃən ˈmeɪtrɪks",
+    "ukphone": "prəˈdʒekʃən ˈmeɪtrɪks"
+  },
+  {
+    "name": "subspace",
+    "trans": [
+      "子空间"
+    ],
+    "usphone": "ˈsʌbˌspeɪs",
+    "ukphone": "ˈsʌbˌspeɪs"
+  },
+  {
+    "name": "eigenspace",
+    "trans": [
+      "特征子空间"
+    ],
+    "usphone": "ˈaɪɡənˌspeɪs",
+    "ukphone": "ˈaɪɡənˌspeɪs"
+  },
+  {
+    "name": "characteristic polynomial",
+    "trans": [
+      "特征多项式"
+    ],
+    "usphone": "ˌkærəktəˈrɪstɪk ˌpɑːliˈnoʊmiəl",
+    "ukphone": "ˌkærəktəˈrɪstɪk ˌpɒliˈnəʊmiəl"
+  },
+  {
+    "name": "symmetric matrix",
+    "trans": [
+      "对称矩阵"
+    ],
+    "usphone": "sɪˈmetrɪk ˈmeɪtrɪks",
+    "ukphone": "sɪˈmetrɪk ˈmeɪtrɪks"
+  },
+  {
+    "name": "diagonal matrix",
+    "trans": [
+      "对角矩阵"
+    ],
+    "usphone": "daɪˈæɡənəl ˈmeɪtrɪks",
+    "ukphone": "daɪˈæɡənəl ˈmeɪtrɪks"
+  },
+  {
+    "name": "triangular matrix",
+    "trans": [
+      "三角矩阵"
+    ],
+    "usphone": "traɪˈæŋɡjələr ˈmeɪtrɪks",
+    "ukphone": "traɪˈæŋɡjələ ˈmeɪtrɪks"
+  },
+  {
+    "name": "Gaussian elimination",
+    "trans": [
+      "高斯消元法"
+    ],
+    "usphone": "ˈɡaʊsiən ɪˌlɪməˈneɪʃən",
+    "ukphone": "ˈɡaʊsiən ɪˌlɪmɪˈneɪʃən"
+  },
+  {
+    "name": "row echelon form",
+    "trans": [
+      "行阶梯形"
+    ],
+    "usphone": "ˈroʊ ˈeʃəlɑːn fɔːrm",
+    "ukphone": "ˈrəʊ ˈeʃəlɒn fɔːm"
+  },
+  {
+    "name": "linear combination",
+    "trans": [
+      "线性组合"
+    ],
+    "usphone": "ˈlɪniər ˌkɑːmbəˈneɪʃən",
+    "ukphone": "ˈlɪniə ˌkɒmbɪˈneɪʃən"
+  },
+  {
+    "name": "condition number",
+    "trans": [
+      "条件数"
+    ],
+    "usphone": "kənˈdɪʃən ˈnʌmbər",
+    "ukphone": "kənˈdɪʃən ˈnʌmbə"
+  },
+  {
+    "name": "derivative",
+    "trans": [
+      "导数",
+      "微商"
+    ],
+    "usphone": "dɪˈrɪvətɪv",
+    "ukphone": "dɪˈrɪvətɪv"
+  },
+  {
+    "name": "partial derivative",
+    "trans": [
+      "偏导数"
+    ],
+    "usphone": "ˈpɑːrʃəl dɪˈrɪvətɪv",
+    "ukphone": "ˈpɑːʃəl dɪˈrɪvətɪv"
+  },
+  {
+    "name": "integral",
+    "trans": [
+      "积分"
+    ],
+    "usphone": "ˈɪntɪɡrəl",
+    "ukphone": "ˈɪntɪɡrəl"
+  },
+  {
+    "name": "definite integral",
+    "trans": [
+      "定积分"
+    ],
+    "usphone": "ˈdefənət ˈɪntɪɡrəl",
+    "ukphone": "ˈdefɪnət ˈɪntɪɡrəl"
+  },
+  {
+    "name": "antiderivative",
+    "trans": [
+      "原函数",
+      "反导数"
+    ],
+    "usphone": "ˌæntidɪˈrɪvətɪv",
+    "ukphone": "ˌæntidɪˈrɪvətɪv"
+  },
+  {
+    "name": "limit",
+    "trans": [
+      "极限"
+    ],
+    "usphone": "ˈlɪmɪt",
+    "ukphone": "ˈlɪmɪt"
+  },
+  {
+    "name": "continuity",
+    "trans": [
+      "连续性"
+    ],
+    "usphone": "ˌkɑːntəˈnuːəti",
+    "ukphone": "ˌkɒntɪˈnjuːəti"
+  },
+  {
+    "name": "chain rule",
+    "trans": [
+      "链式法则"
+    ],
+    "usphone": "ˈtʃeɪn ruːl",
+    "ukphone": "ˈtʃeɪn ruːl"
+  },
+  {
+    "name": "product rule",
+    "trans": [
+      "乘积法则",
+      "积的求导法则"
+    ],
+    "usphone": "ˈprɑːdʌkt ruːl",
+    "ukphone": "ˈprɒdʌkt ruːl"
+  },
+  {
+    "name": "integration by parts",
+    "trans": [
+      "分部积分法"
+    ],
+    "usphone": "ˌɪntɪˈɡreɪʃən baɪ pɑːrts",
+    "ukphone": "ˌɪntɪˈɡreɪʃən baɪ pɑːts"
+  },
+  {
+    "name": "Taylor series",
+    "trans": [
+      "泰勒级数"
+    ],
+    "usphone": "ˈteɪlər ˈsɪriːz",
+    "ukphone": "ˈteɪlə ˈsɪəriːz"
+  },
+  {
+    "name": "Maclaurin series",
+    "trans": [
+      "麦克劳林级数"
+    ],
+    "usphone": "məˈklɔːrɪn ˈsɪriːz",
+    "ukphone": "məˈklɒrɪn ˈsɪəriːz"
+  },
+  {
+    "name": "gradient",
+    "trans": [
+      "梯度"
+    ],
+    "usphone": "ˈɡreɪdiənt",
+    "ukphone": "ˈɡreɪdiənt"
+  },
+  {
+    "name": "divergence",
+    "trans": [
+      "散度",
+      "发散"
+    ],
+    "usphone": "daɪˈvɜːrdʒəns",
+    "ukphone": "daɪˈvɜːdʒəns"
+  },
+  {
+    "name": "curl",
+    "trans": [
+      "旋度"
+    ],
+    "usphone": "kɜːrl",
+    "ukphone": "kɜːl"
+  },
+  {
+    "name": "Jacobian",
+    "trans": [
+      "雅可比矩阵",
+      "雅可比行列式"
+    ],
+    "usphone": "dʒəˈkoʊbiən",
+    "ukphone": "dʒəˈkəʊbiən"
+  },
+  {
+    "name": "Hessian",
+    "trans": [
+      "黑塞矩阵",
+      "海森矩阵"
+    ],
+    "usphone": "ˈheʃən",
+    "ukphone": "ˈhesiən"
+  },
+  {
+    "name": "saddle point",
+    "trans": [
+      "鞍点"
+    ],
+    "usphone": "ˈsædəl pɔɪnt",
+    "ukphone": "ˈsædəl pɔɪnt"
+  },
+  {
+    "name": "inflection point",
+    "trans": [
+      "拐点"
+    ],
+    "usphone": "ɪnˈflekʃən pɔɪnt",
+    "ukphone": "ɪnˈflekʃən pɔɪnt"
+  },
+  {
+    "name": "critical point",
+    "trans": [
+      "临界点"
+    ],
+    "usphone": "ˈkrɪtɪkəl pɔɪnt",
+    "ukphone": "ˈkrɪtɪkəl pɔɪnt"
+  },
+  {
+    "name": "concavity",
+    "trans": [
+      "凹凸性"
+    ],
+    "usphone": "kɑːnˈkævəti",
+    "ukphone": "kɒnˈkævəti"
+  },
+  {
+    "name": "differential equation",
+    "trans": [
+      "微分方程"
+    ],
+    "usphone": "ˌdɪfəˈrenʃəl ɪˈkweɪʒən",
+    "ukphone": "ˌdɪfəˈrenʃəl ɪˈkweɪʒən"
+  },
+  {
+    "name": "ordinary differential equation",
+    "trans": [
+      "常微分方程"
+    ],
+    "usphone": "ˈɔːrdəneri ˌdɪfəˈrenʃəl ɪˈkweɪʒən",
+    "ukphone": "ˈɔːdənəri ˌdɪfəˈrenʃəl ɪˈkweɪʒən"
+  },
+  {
+    "name": "Laplace transform",
+    "trans": [
+      "拉普拉斯变换"
+    ],
+    "usphone": "ləˈplɑːs ˈtrænsfɔːrm",
+    "ukphone": "ləˈplɑːs ˈtrænsfɔːm"
+  },
+  {
+    "name": "Fourier transform",
+    "trans": [
+      "傅里叶变换"
+    ],
+    "usphone": "ˈfʊrieɪ ˈtrænsfɔːrm",
+    "ukphone": "ˈfʊərieɪ ˈtrænsfɔːm"
+  },
+  {
+    "name": "line integral",
+    "trans": [
+      "曲线积分",
+      "线积分"
+    ],
+    "usphone": "ˈlaɪn ˈɪntɪɡrəl",
+    "ukphone": "ˈlaɪn ˈɪntɪɡrəl"
+  },
+  {
+    "name": "surface integral",
+    "trans": [
+      "曲面积分"
+    ],
+    "usphone": "ˈsɜːrfɪs ˈɪntɪɡrəl",
+    "ukphone": "ˈsɜːfɪs ˈɪntɪɡrəl"
+  },
+  {
+    "name": "double integral",
+    "trans": [
+      "二重积分"
+    ],
+    "usphone": "ˈdʌbəl ˈɪntɪɡrəl",
+    "ukphone": "ˈdʌbəl ˈɪntɪɡrəl"
+  },
+  {
+    "name": "improper integral",
+    "trans": [
+      "反常积分",
+      "广义积分"
+    ],
+    "usphone": "ɪmˈprɑːpər ˈɪntɪɡrəl",
+    "ukphone": "ɪmˈprɒpə ˈɪntɪɡrəl"
+  },
+  {
+    "name": "directional derivative",
+    "trans": [
+      "方向导数"
+    ],
+    "usphone": "dəˈrekʃənəl dɪˈrɪvətɪv",
+    "ukphone": "dəˈrekʃənəl dɪˈrɪvətɪv"
+  },
+  {
+    "name": "Lagrange multiplier",
+    "trans": [
+      "拉格朗日乘数",
+      "拉格朗日乘子"
+    ],
+    "usphone": "ləˈɡrɑːndʒ ˈmʌltəplaɪər",
+    "ukphone": "læˈɡrɒ̃ʒ ˈmʌltɪplaɪə"
+  },
+  {
+    "name": "power series",
+    "trans": [
+      "幂级数"
+    ],
+    "usphone": "ˈpaʊər ˈsɪriːz",
+    "ukphone": "ˈpaʊə ˈsɪəriːz"
+  },
+  {
+    "name": "radius of convergence",
+    "trans": [
+      "收敛半径"
+    ],
+    "usphone": "ˈreɪdiəs əv kənˈvɜːrdʒəns",
+    "ukphone": "ˈreɪdiəs əv kənˈvɜːdʒəns"
+  },
+  {
+    "name": "Riemann sum",
+    "trans": [
+      "黎曼和"
+    ],
+    "usphone": "ˈriːmɑːn sʌm",
+    "ukphone": "ˈriːmən sʌm"
+  },
+  {
+    "name": "implicit differentiation",
+    "trans": [
+      "隐函数求导法"
+    ],
+    "usphone": "ɪmˈplɪsɪt ˌdɪfəˌrenʃiˈeɪʃən",
+    "ukphone": "ɪmˈplɪsɪt ˌdɪfəˌrenʃiˈeɪʃən"
+  },
+  {
+    "name": "local maximum",
+    "trans": [
+      "局部极大值",
+      "极大值点"
+    ],
+    "usphone": "ˈloʊkəl ˈmæksəməm",
+    "ukphone": "ˈləʊkəl ˈmæksɪməm"
+  },
+  {
+    "name": "level curve",
+    "trans": [
+      "等值线",
+      "水平曲线"
+    ],
+    "usphone": "ˈlevəl kɜːrv",
+    "ukphone": "ˈlevəl kɜːv"
+  }
+]

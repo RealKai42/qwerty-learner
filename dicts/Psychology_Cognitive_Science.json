@@ -1,0 +1,2488 @@
+[
+  {
+    "name": "working memory",
+    "trans": [
+      "工作记忆"
+    ],
+    "usphone": "ˈwɜːrkɪŋ ˈmeməri",
+    "ukphone": "ˈwɜːkɪŋ ˈmeməri"
+  },
+  {
+    "name": "short-term memory",
+    "trans": [
+      "短时记忆"
+    ],
+    "usphone": "ˌʃɔːrt tɜːrm ˈmeməri",
+    "ukphone": "ˌʃɔːt tɜːm ˈmeməri"
+  },
+  {
+    "name": "long-term memory",
+    "trans": [
+      "长时记忆"
+    ],
+    "usphone": "ˌlɔːŋ tɜːrm ˈmeməri",
+    "ukphone": "ˌlɒŋ tɜːm ˈmeməri"
+  },
+  {
+    "name": "episodic memory",
+    "trans": [
+      "情景记忆"
+    ],
+    "usphone": "ˌepɪˈsɑːdɪk ˈmeməri",
+    "ukphone": "ˌepɪˈsɒdɪk ˈmeməri"
+  },
+  {
+    "name": "semantic memory",
+    "trans": [
+      "语义记忆"
+    ],
+    "usphone": "sɪˈmæntɪk ˈmeməri",
+    "ukphone": "sɪˈmæntɪk ˈmeməri"
+  },
+  {
+    "name": "procedural memory",
+    "trans": [
+      "程序性记忆"
+    ],
+    "usphone": "prəˈsiːdʒərəl ˈmeməri",
+    "ukphone": "prəˈsiːdʒərəl ˈmeməri"
+  },
+  {
+    "name": "sensory memory",
+    "trans": [
+      "感觉记忆"
+    ],
+    "usphone": "ˈsensəri ˈmeməri",
+    "ukphone": "ˈsensəri ˈmeməri"
+  },
+  {
+    "name": "prospective memory",
+    "trans": [
+      "前瞻记忆"
+    ],
+    "usphone": "prəˈspektɪv ˈmeməri",
+    "ukphone": "prəˈspektɪv ˈmeməri"
+  },
+  {
+    "name": "cognitive load",
+    "trans": [
+      "认知负荷"
+    ],
+    "usphone": "ˈkɑːɡnətɪv loʊd",
+    "ukphone": "ˈkɒɡnətɪv ləʊd"
+  },
+  {
+    "name": "selective attention",
+    "trans": [
+      "选择性注意"
+    ],
+    "usphone": "səˈlektɪv əˈtenʃən",
+    "ukphone": "sɪˈlektɪv əˈtenʃən"
+  },
+  {
+    "name": "divided attention",
+    "trans": [
+      "分配性注意"
+    ],
+    "usphone": "dɪˈvaɪdɪd əˈtenʃən",
+    "ukphone": "dɪˈvaɪdɪd əˈtenʃən"
+  },
+  {
+    "name": "sustained attention",
+    "trans": [
+      "持续性注意"
+    ],
+    "usphone": "səˈsteɪnd əˈtenʃən",
+    "ukphone": "səˈsteɪnd əˈtenʃən"
+  },
+  {
+    "name": "inattentional blindness",
+    "trans": [
+      "非注意盲视"
+    ],
+    "usphone": "ˌɪnəˈtenʃənəl ˈblaɪndnəs",
+    "ukphone": "ˌɪnəˈtenʃənəl ˈblaɪndnəs"
+  },
+  {
+    "name": "change blindness",
+    "trans": [
+      "变化盲视"
+    ],
+    "usphone": "tʃeɪndʒ ˈblaɪndnəs",
+    "ukphone": "tʃeɪndʒ ˈblaɪndnəs"
+  },
+  {
+    "name": "chunking",
+    "trans": [
+      "组块化"
+    ],
+    "usphone": "ˈtʃʌŋkɪŋ",
+    "ukphone": "ˈtʃʌŋkɪŋ"
+  },
+  {
+    "name": "spaced repetition",
+    "trans": [
+      "间隔重复"
+    ],
+    "usphone": "speɪst ˌrepəˈtɪʃən",
+    "ukphone": "speɪst ˌrepəˈtɪʃən"
+  },
+  {
+    "name": "retrieval practice",
+    "trans": [
+      "提取练习"
+    ],
+    "usphone": "rɪˈtriːvəl ˈpræktɪs",
+    "ukphone": "rɪˈtriːvəl ˈpræktɪs"
+  },
+  {
+    "name": "forgetting curve",
+    "trans": [
+      "遗忘曲线"
+    ],
+    "usphone": "fərˈɡetɪŋ kɜːrv",
+    "ukphone": "fəˈɡetɪŋ kɜːv"
+  },
+  {
+    "name": "priming",
+    "trans": [
+      "启动效应"
+    ],
+    "usphone": "ˈpraɪmɪŋ",
+    "ukphone": "ˈpraɪmɪŋ"
+  },
+  {
+    "name": "schema",
+    "trans": [
+      "图式"
+    ],
+    "usphone": "ˈskiːmə",
+    "ukphone": "ˈskiːmə"
+  },
+  {
+    "name": "metacognition",
+    "trans": [
+      "元认知"
+    ],
+    "usphone": "ˌmetəkɑːɡˈnɪʃən",
+    "ukphone": "ˌmetəkɒɡˈnɪʃən"
+  },
+  {
+    "name": "executive function",
+    "trans": [
+      "执行功能"
+    ],
+    "usphone": "ɪɡˈzekjətɪv ˈfʌŋkʃən",
+    "ukphone": "ɪɡˈzekjətɪv ˈfʌŋkʃən"
+  },
+  {
+    "name": "inhibitory control",
+    "trans": [
+      "抑制控制"
+    ],
+    "usphone": "ɪnˈhɪbətɔːri kənˈtroʊl",
+    "ukphone": "ɪnˈhɪbɪtəri kənˈtrəʊl"
+  },
+  {
+    "name": "flow state",
+    "trans": [
+      "心流状态"
+    ],
+    "usphone": "floʊ steɪt",
+    "ukphone": "fləʊ steɪt"
+  },
+  {
+    "name": "encoding",
+    "trans": [
+      "编码"
+    ],
+    "usphone": "ɪnˈkoʊdɪŋ",
+    "ukphone": "ɪnˈkəʊdɪŋ"
+  },
+  {
+    "name": "memory consolidation",
+    "trans": [
+      "记忆巩固"
+    ],
+    "usphone": "ˈmeməri kənˌsɑːləˈdeɪʃən",
+    "ukphone": "ˈmeməri kənˌsɒlɪˈdeɪʃən"
+  },
+  {
+    "name": "proactive interference",
+    "trans": [
+      "前摄干扰"
+    ],
+    "usphone": "proʊˈæktɪv ˌɪntərˈfɪrəns",
+    "ukphone": "prəʊˈæktɪv ˌɪntəˈfɪərəns"
+  },
+  {
+    "name": "retroactive interference",
+    "trans": [
+      "倒摄干扰"
+    ],
+    "usphone": "ˌretroʊˈæktɪv ˌɪntərˈfɪrəns",
+    "ukphone": "ˌretrəʊˈæktɪv ˌɪntəˈfɪərəns"
+  },
+  {
+    "name": "serial position effect",
+    "trans": [
+      "系列位置效应"
+    ],
+    "usphone": "ˈsɪriəl pəˈzɪʃən ɪˈfekt",
+    "ukphone": "ˈsɪəriəl pəˈzɪʃən ɪˈfekt"
+  },
+  {
+    "name": "primacy effect",
+    "trans": [
+      "首因效应"
+    ],
+    "usphone": "ˈpraɪməsi ɪˈfekt",
+    "ukphone": "ˈpraɪməsi ɪˈfekt"
+  },
+  {
+    "name": "recency effect",
+    "trans": [
+      "近因效应"
+    ],
+    "usphone": "ˈriːsənsi ɪˈfekt",
+    "ukphone": "ˈriːsənsi ɪˈfekt"
+  },
+  {
+    "name": "cocktail party effect",
+    "trans": [
+      "鸡尾酒会效应"
+    ],
+    "usphone": "ˈkɑːkteɪl ˈpɑːrti ɪˈfekt",
+    "ukphone": "ˈkɒkteɪl ˈpɑːti ɪˈfekt"
+  },
+  {
+    "name": "task switching",
+    "trans": [
+      "任务切换"
+    ],
+    "usphone": "tæsk ˈswɪtʃɪŋ",
+    "ukphone": "tɑːsk ˈswɪtʃɪŋ"
+  },
+  {
+    "name": "phonological loop",
+    "trans": [
+      "语音回路"
+    ],
+    "usphone": "ˌfoʊnəˈlɑːdʒɪkəl luːp",
+    "ukphone": "ˌfəʊnəˈlɒdʒɪkəl luːp"
+  },
+  {
+    "name": "central executive",
+    "trans": [
+      "中央执行系统"
+    ],
+    "usphone": "ˈsentrəl ɪɡˈzekjətɪv",
+    "ukphone": "ˈsentrəl ɪɡˈzekjətɪv"
+  },
+  {
+    "name": "false memory",
+    "trans": [
+      "错误记忆"
+    ],
+    "usphone": "fɔːls ˈmeməri",
+    "ukphone": "fɔːls ˈmeməri"
+  },
+  {
+    "name": "rehearsal",
+    "trans": [
+      "复述"
+    ],
+    "usphone": "rɪˈhɜːrsəl",
+    "ukphone": "rɪˈhɜːsəl"
+  },
+  {
+    "name": "automaticity",
+    "trans": [
+      "自动化"
+    ],
+    "usphone": "ˌɔːtəməˈtɪsəti",
+    "ukphone": "ˌɔːtəməˈtɪsəti"
+  },
+  {
+    "name": "attentional blink",
+    "trans": [
+      "注意瞬脱"
+    ],
+    "usphone": "əˈtenʃənəl blɪŋk",
+    "ukphone": "əˈtenʃənəl blɪŋk"
+  },
+  {
+    "name": "neuroplasticity",
+    "trans": [
+      "神经可塑性"
+    ],
+    "usphone": "ˌnʊroʊplæˈstɪsəti",
+    "ukphone": "ˌnjʊərəʊplæˈstɪsəti"
+  },
+  {
+    "name": "synapse",
+    "trans": [
+      "突触"
+    ],
+    "usphone": "ˈsɪnæps",
+    "ukphone": "ˈsaɪnæps"
+  },
+  {
+    "name": "neurotransmitter",
+    "trans": [
+      "神经递质"
+    ],
+    "usphone": "ˌnʊroʊtrænzˈmɪtər",
+    "ukphone": "ˌnjʊərəʊtrænzˈmɪtə"
+  },
+  {
+    "name": "dopamine",
+    "trans": [
+      "多巴胺"
+    ],
+    "usphone": "ˈdoʊpəmiːn",
+    "ukphone": "ˈdəʊpəmiːn"
+  },
+  {
+    "name": "serotonin",
+    "trans": [
+      "血清素",
+      "5-羟色胺"
+    ],
+    "usphone": "ˌsɛrəˈtoʊnɪn",
+    "ukphone": "ˌsɛrəˈtəʊnɪn"
+  },
+  {
+    "name": "cortisol",
+    "trans": [
+      "皮质醇"
+    ],
+    "usphone": "ˈkɔːrtɪsɔːl",
+    "ukphone": "ˈkɔːtɪsɒl"
+  },
+  {
+    "name": "prefrontal cortex",
+    "trans": [
+      "前额叶皮层"
+    ],
+    "usphone": "priːˈfrʌntəl ˈkɔːrtɛks",
+    "ukphone": "priːˈfrʌntəl ˈkɔːtɛks"
+  },
+  {
+    "name": "amygdala",
+    "trans": [
+      "杏仁核"
+    ],
+    "usphone": "əˈmɪɡdələ",
+    "ukphone": "əˈmɪɡdələ"
+  },
+  {
+    "name": "hippocampus",
+    "trans": [
+      "海马体"
+    ],
+    "usphone": "ˌhɪpəˈkæmpəs",
+    "ukphone": "ˌhɪpəˈkæmpəs"
+  },
+  {
+    "name": "circadian rhythm",
+    "trans": [
+      "昼夜节律"
+    ],
+    "usphone": "sɜːrˈkeɪdiən ˈrɪðəm",
+    "ukphone": "sɜːˈkeɪdiən ˈrɪðəm"
+  },
+  {
+    "name": "REM sleep",
+    "trans": [
+      "快速眼动睡眠"
+    ],
+    "usphone": "ˈrɛm sliːp",
+    "ukphone": "ˈrɛm sliːp"
+  },
+  {
+    "name": "autonomic nervous system",
+    "trans": [
+      "自主神经系统"
+    ],
+    "usphone": "ˌɔːtəˈnɑːmɪk ˈnɜːrvəs ˈsɪstəm",
+    "ukphone": "ˌɔːtəˈnɒmɪk ˈnɜːvəs ˈsɪstəm"
+  },
+  {
+    "name": "fight-or-flight response",
+    "trans": [
+      "战斗或逃跑反应"
+    ],
+    "usphone": "ˌfaɪt ɔːr ˈflaɪt rɪˈspɑːns",
+    "ukphone": "ˌfaɪt ɔː ˈflaɪt rɪˈspɒns"
+  },
+  {
+    "name": "mirror neuron",
+    "trans": [
+      "镜像神经元"
+    ],
+    "usphone": "ˈmɪrər ˈnʊrɑːn",
+    "ukphone": "ˈmɪrə ˈnjʊərɒn"
+  },
+  {
+    "name": "neural pathway",
+    "trans": [
+      "神经通路"
+    ],
+    "usphone": "ˈnʊrəl ˈpæθweɪ",
+    "ukphone": "ˈnjʊərəl ˈpɑːθweɪ"
+  },
+  {
+    "name": "brain wave",
+    "trans": [
+      "脑电波"
+    ],
+    "usphone": "ˈbreɪn weɪv",
+    "ukphone": "ˈbreɪn weɪv"
+  },
+  {
+    "name": "sensory perception",
+    "trans": [
+      "感官知觉"
+    ],
+    "usphone": "ˈsɛnsəri pərˈsɛpʃən",
+    "ukphone": "ˈsɛnsəri pəˈsɛpʃən"
+  },
+  {
+    "name": "motor cortex",
+    "trans": [
+      "运动皮层"
+    ],
+    "usphone": "ˈmoʊtər ˈkɔːrtɛks",
+    "ukphone": "ˈməʊtə ˈkɔːtɛks"
+  },
+  {
+    "name": "cognitive reserve",
+    "trans": [
+      "认知储备"
+    ],
+    "usphone": "ˈkɑːɡnətɪv rɪˈzɜːrv",
+    "ukphone": "ˈkɒɡnətɪv rɪˈzɜːv"
+  },
+  {
+    "name": "sleep deprivation",
+    "trans": [
+      "睡眠剥夺"
+    ],
+    "usphone": "ˈsliːp ˌdɛprɪˈveɪʃən",
+    "ukphone": "ˈsliːp ˌdɛprɪˈveɪʃən"
+  },
+  {
+    "name": "neuron",
+    "trans": [
+      "神经元"
+    ],
+    "usphone": "ˈnʊrɑːn",
+    "ukphone": "ˈnjʊərɒn"
+  },
+  {
+    "name": "axon",
+    "trans": [
+      "轴突"
+    ],
+    "usphone": "ˈæksɑːn",
+    "ukphone": "ˈæksɒn"
+  },
+  {
+    "name": "dendrite",
+    "trans": [
+      "树突"
+    ],
+    "usphone": "ˈdɛndraɪt",
+    "ukphone": "ˈdɛndraɪt"
+  },
+  {
+    "name": "myelin sheath",
+    "trans": [
+      "髓鞘"
+    ],
+    "usphone": "ˈmaɪəlɪn ʃiːθ",
+    "ukphone": "ˈmaɪəlɪn ʃiːθ"
+  },
+  {
+    "name": "action potential",
+    "trans": [
+      "动作电位"
+    ],
+    "usphone": "ˈækʃən pəˈtɛnʃəl",
+    "ukphone": "ˈækʃən pəˈtɛnʃəl"
+  },
+  {
+    "name": "glial cell",
+    "trans": [
+      "神经胶质细胞"
+    ],
+    "usphone": "ˈɡliːəl sɛl",
+    "ukphone": "ˈɡliːəl sɛl"
+  },
+  {
+    "name": "cerebral cortex",
+    "trans": [
+      "大脑皮层"
+    ],
+    "usphone": "səˈriːbrəl ˈkɔːrtɛks",
+    "ukphone": "ˈsɛrəbrəl ˈkɔːtɛks"
+  },
+  {
+    "name": "cerebellum",
+    "trans": [
+      "小脑"
+    ],
+    "usphone": "ˌsɛrəˈbɛləm",
+    "ukphone": "ˌsɛrəˈbɛləm"
+  },
+  {
+    "name": "brainstem",
+    "trans": [
+      "脑干"
+    ],
+    "usphone": "ˈbreɪnstɛm",
+    "ukphone": "ˈbreɪnstɛm"
+  },
+  {
+    "name": "hypothalamus",
+    "trans": [
+      "下丘脑"
+    ],
+    "usphone": "ˌhaɪpoʊˈθæləməs",
+    "ukphone": "ˌhaɪpəʊˈθæləməs"
+  },
+  {
+    "name": "thalamus",
+    "trans": [
+      "丘脑"
+    ],
+    "usphone": "ˈθæləməs",
+    "ukphone": "ˈθæləməs"
+  },
+  {
+    "name": "limbic system",
+    "trans": [
+      "边缘系统"
+    ],
+    "usphone": "ˈlɪmbɪk ˈsɪstəm",
+    "ukphone": "ˈlɪmbɪk ˈsɪstəm"
+  },
+  {
+    "name": "basal ganglia",
+    "trans": [
+      "基底神经节"
+    ],
+    "usphone": "ˈbeɪsəl ˈɡæŋɡliə",
+    "ukphone": "ˈbeɪsəl ˈɡæŋɡliə"
+  },
+  {
+    "name": "corpus callosum",
+    "trans": [
+      "胼胝体"
+    ],
+    "usphone": "ˈkɔːrpəs kəˈloʊsəm",
+    "ukphone": "ˈkɔːpəs kəˈləʊsəm"
+  },
+  {
+    "name": "endorphin",
+    "trans": [
+      "内啡肽"
+    ],
+    "usphone": "ɛnˈdɔːrfɪn",
+    "ukphone": "ɛnˈdɔːfɪn"
+  },
+  {
+    "name": "oxytocin",
+    "trans": [
+      "催产素"
+    ],
+    "usphone": "ˌɑːksɪˈtoʊsɪn",
+    "ukphone": "ˌɒksɪˈtəʊsɪn"
+  },
+  {
+    "name": "adrenaline",
+    "trans": [
+      "肾上腺素"
+    ],
+    "usphone": "əˈdrɛnəlɪn",
+    "ukphone": "əˈdrɛnəlɪn"
+  },
+  {
+    "name": "melatonin",
+    "trans": [
+      "褪黑素"
+    ],
+    "usphone": "ˌmɛləˈtoʊnɪn",
+    "ukphone": "ˌmɛləˈtəʊnɪn"
+  },
+  {
+    "name": "functional connectivity",
+    "trans": [
+      "功能连接"
+    ],
+    "usphone": "ˈfʌŋkʃənəl ˌkɑːnɛkˈtɪvəti",
+    "ukphone": "ˈfʌŋkʃənəl ˌkɒnɛkˈtɪvəti"
+  },
+  {
+    "name": "cognitive behavioral therapy",
+    "trans": [
+      "认知行为疗法"
+    ],
+    "usphone": "ˈkɑːɡnətɪv bɪˈheɪvjərəl ˈθerəpi",
+    "ukphone": "ˈkɒɡnətɪv bɪˈheɪvjərəl ˈθerəpi"
+  },
+  {
+    "name": "exposure therapy",
+    "trans": [
+      "暴露疗法"
+    ],
+    "usphone": "ɪkˈspoʊʒər ˈθerəpi",
+    "ukphone": "ɪkˈspəʊʒə ˈθerəpi"
+  },
+  {
+    "name": "psychoanalysis",
+    "trans": [
+      "精神分析"
+    ],
+    "usphone": "ˌsaɪkoʊəˈnæləsɪs",
+    "ukphone": "ˌsaɪkəʊəˈnæləsɪs"
+  },
+  {
+    "name": "psychotherapy",
+    "trans": [
+      "心理治疗"
+    ],
+    "usphone": "ˌsaɪkoʊˈθerəpi",
+    "ukphone": "ˌsaɪkəʊˈθerəpi"
+  },
+  {
+    "name": "placebo effect",
+    "trans": [
+      "安慰剂效应"
+    ],
+    "usphone": "pləˈsiːboʊ ɪˈfekt",
+    "ukphone": "pləˈsiːbəʊ ɪˈfekt"
+  },
+  {
+    "name": "nocebo effect",
+    "trans": [
+      "反安慰剂效应"
+    ],
+    "usphone": "noʊˈsiːboʊ ɪˈfekt",
+    "ukphone": "nəʊˈsiːbəʊ ɪˈfekt"
+  },
+  {
+    "name": "longitudinal study",
+    "trans": [
+      "纵向研究",
+      "追踪研究"
+    ],
+    "usphone": "ˌlɑːndʒəˈtuːdənəl ˈstʌdi",
+    "ukphone": "ˌlɒndʒɪˈtjuːdɪnəl ˈstʌdi"
+  },
+  {
+    "name": "cross-sectional study",
+    "trans": [
+      "横断面研究"
+    ],
+    "usphone": "ˌkrɔːs ˈsekʃənəl ˈstʌdi",
+    "ukphone": "ˌkrɒs ˈsekʃənəl ˈstʌdi"
+  },
+  {
+    "name": "control group",
+    "trans": [
+      "对照组"
+    ],
+    "usphone": "kənˈtroʊl ɡruːp",
+    "ukphone": "kənˈtrəʊl ɡruːp"
+  },
+  {
+    "name": "confounding variable",
+    "trans": [
+      "混淆变量"
+    ],
+    "usphone": "kənˈfaʊndɪŋ ˈveriəbəl",
+    "ukphone": "kənˈfaʊndɪŋ ˈveəriəbəl"
+  },
+  {
+    "name": "correlation versus causation",
+    "trans": [
+      "相关与因果之辨"
+    ],
+    "usphone": "ˌkɔːrəˈleɪʃən ˈvɜːrsəs kɔːˈzeɪʃən",
+    "ukphone": "ˌkɒrəˈleɪʃən ˈvɜːsəs kɔːˈzeɪʃən"
+  },
+  {
+    "name": "replication crisis",
+    "trans": [
+      "可重复性危机"
+    ],
+    "usphone": "ˌreplɪˈkeɪʃən ˈkraɪsɪs",
+    "ukphone": "ˌreplɪˈkeɪʃən ˈkraɪsɪs"
+  },
+  {
+    "name": "validity",
+    "trans": [
+      "效度"
+    ],
+    "usphone": "vəˈlɪdəti",
+    "ukphone": "vəˈlɪdəti"
+  },
+  {
+    "name": "reliability",
+    "trans": [
+      "信度"
+    ],
+    "usphone": "rɪˌlaɪəˈbɪləti",
+    "ukphone": "rɪˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "standard deviation",
+    "trans": [
+      "标准差"
+    ],
+    "usphone": "ˈstændərd ˌdiːviˈeɪʃən",
+    "ukphone": "ˈstændəd ˌdiːviˈeɪʃən"
+  },
+  {
+    "name": "normal distribution",
+    "trans": [
+      "正态分布"
+    ],
+    "usphone": "ˈnɔːrməl ˌdɪstrəˈbjuːʃən",
+    "ukphone": "ˈnɔːməl ˌdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "psychometric test",
+    "trans": [
+      "心理测量测验"
+    ],
+    "usphone": "ˌsaɪkəˈmetrɪk test",
+    "ukphone": "ˌsaɪkəˈmetrɪk test"
+  },
+  {
+    "name": "diagnostic criteria",
+    "trans": [
+      "诊断标准"
+    ],
+    "usphone": "ˌdaɪəɡˈnɑːstɪk kraɪˈtɪriə",
+    "ukphone": "ˌdaɪəɡˈnɒstɪk kraɪˈtɪəriə"
+  },
+  {
+    "name": "comorbidity",
+    "trans": [
+      "共病"
+    ],
+    "usphone": "ˌkoʊmɔːrˈbɪdəti",
+    "ukphone": "ˌkəʊmɔːˈbɪdəti"
+  },
+  {
+    "name": "intervention",
+    "trans": [
+      "干预"
+    ],
+    "usphone": "ˌɪntərˈvenʃən",
+    "ukphone": "ˌɪntəˈvenʃən"
+  },
+  {
+    "name": "randomized controlled trial",
+    "trans": [
+      "随机对照试验"
+    ],
+    "usphone": "ˈrændəmaɪzd kənˈtroʊld ˈtraɪəl",
+    "ukphone": "ˈrændəmaɪzd kənˈtrəʊld ˈtraɪəl"
+  },
+  {
+    "name": "double-blind procedure",
+    "trans": [
+      "双盲程序"
+    ],
+    "usphone": "ˌdʌbəl ˈblaɪnd prəˈsiːdʒər",
+    "ukphone": "ˌdʌbəl ˈblaɪnd prəˈsiːdʒə"
+  },
+  {
+    "name": "random assignment",
+    "trans": [
+      "随机分配"
+    ],
+    "usphone": "ˈrændəm əˈsaɪnmənt",
+    "ukphone": "ˈrændəm əˈsaɪnmənt"
+  },
+  {
+    "name": "sample size",
+    "trans": [
+      "样本量"
+    ],
+    "usphone": "ˈsæmpəl saɪz",
+    "ukphone": "ˈsɑːmpəl saɪz"
+  },
+  {
+    "name": "statistical significance",
+    "trans": [
+      "统计显著性"
+    ],
+    "usphone": "stəˈtɪstɪkəl sɪɡˈnɪfɪkəns",
+    "ukphone": "stəˈtɪstɪkəl sɪɡˈnɪfɪkəns"
+  },
+  {
+    "name": "effect size",
+    "trans": [
+      "效应量"
+    ],
+    "usphone": "ɪˈfekt saɪz",
+    "ukphone": "ɪˈfekt saɪz"
+  },
+  {
+    "name": "confidence interval",
+    "trans": [
+      "置信区间"
+    ],
+    "usphone": "ˈkɑːnfɪdəns ˈɪntərvəl",
+    "ukphone": "ˈkɒnfɪdəns ˈɪntəvəl"
+  },
+  {
+    "name": "null hypothesis",
+    "trans": [
+      "零假设",
+      "虚无假设"
+    ],
+    "usphone": "nʌl haɪˈpɑːθəsɪs",
+    "ukphone": "nʌl haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "independent variable",
+    "trans": [
+      "自变量"
+    ],
+    "usphone": "ˌɪndɪˈpendənt ˈveriəbəl",
+    "ukphone": "ˌɪndɪˈpendənt ˈveəriəbəl"
+  },
+  {
+    "name": "dependent variable",
+    "trans": [
+      "因变量"
+    ],
+    "usphone": "dɪˈpendənt ˈveriəbəl",
+    "ukphone": "dɪˈpendənt ˈveəriəbəl"
+  },
+  {
+    "name": "operational definition",
+    "trans": [
+      "操作性定义"
+    ],
+    "usphone": "ˌɑːpəˈreɪʃənəl ˌdefəˈnɪʃən",
+    "ukphone": "ˌɒpəˈreɪʃənəl ˌdefɪˈnɪʃən"
+  },
+  {
+    "name": "meta-analysis",
+    "trans": [
+      "元分析",
+      "荟萃分析"
+    ],
+    "usphone": "ˌmetə əˈnæləsɪs",
+    "ukphone": "ˌmetə əˈnæləsɪs"
+  },
+  {
+    "name": "publication bias",
+    "trans": [
+      "发表偏倚"
+    ],
+    "usphone": "ˌpʌblɪˈkeɪʃən ˈbaɪəs",
+    "ukphone": "ˌpʌblɪˈkeɪʃən ˈbaɪəs"
+  },
+  {
+    "name": "informed consent",
+    "trans": [
+      "知情同意"
+    ],
+    "usphone": "ɪnˈfɔːrmd kənˈsent",
+    "ukphone": "ɪnˈfɔːmd kənˈsent"
+  },
+  {
+    "name": "case study",
+    "trans": [
+      "个案研究"
+    ],
+    "usphone": "keɪs ˈstʌdi",
+    "ukphone": "keɪs ˈstʌdi"
+  },
+  {
+    "name": "self-report measure",
+    "trans": [
+      "自陈量表",
+      "自我报告测量"
+    ],
+    "usphone": "ˌself rɪˈpɔːrt ˈmeʒər",
+    "ukphone": "ˌself rɪˈpɔːt ˈmeʒə"
+  },
+  {
+    "name": "demand characteristics",
+    "trans": [
+      "要求特征"
+    ],
+    "usphone": "dɪˈmænd ˌkærəktəˈrɪstɪks",
+    "ukphone": "dɪˈmɑːnd ˌkærəktəˈrɪstɪks"
+  },
+  {
+    "name": "ecological validity",
+    "trans": [
+      "生态效度"
+    ],
+    "usphone": "ˌiːkəˈlɑːdʒɪkəl vəˈlɪdəti",
+    "ukphone": "ˌiːkəˈlɒdʒɪkəl vəˈlɪdəti"
+  },
+  {
+    "name": "differential diagnosis",
+    "trans": [
+      "鉴别诊断"
+    ],
+    "usphone": "ˌdɪfəˈrenʃəl ˌdaɪəɡˈnoʊsɪs",
+    "ukphone": "ˌdɪfəˈrenʃəl ˌdaɪəɡˈnəʊsɪs"
+  },
+  {
+    "name": "confirmation bias",
+    "trans": [
+      "确认偏误"
+    ],
+    "usphone": "ˌkɑːnfərˈmeɪʃən ˈbaɪəs",
+    "ukphone": "ˌkɒnfəˈmeɪʃən ˈbaɪəs"
+  },
+  {
+    "name": "availability heuristic",
+    "trans": [
+      "可得性启发法"
+    ],
+    "usphone": "əˌveɪləˈbɪləti hjʊˈrɪstɪk",
+    "ukphone": "əˌveɪləˈbɪləti hjʊəˈrɪstɪk"
+  },
+  {
+    "name": "anchoring effect",
+    "trans": [
+      "锚定效应"
+    ],
+    "usphone": "ˈæŋkərɪŋ ɪˈfekt",
+    "ukphone": "ˈæŋkərɪŋ ɪˈfekt"
+  },
+  {
+    "name": "framing effect",
+    "trans": [
+      "框架效应"
+    ],
+    "usphone": "ˈfreɪmɪŋ ɪˈfekt",
+    "ukphone": "ˈfreɪmɪŋ ɪˈfekt"
+  },
+  {
+    "name": "hindsight bias",
+    "trans": [
+      "后见之明偏误"
+    ],
+    "usphone": "ˈhaɪndsaɪt ˈbaɪəs",
+    "ukphone": "ˈhaɪndsaɪt ˈbaɪəs"
+  },
+  {
+    "name": "survivorship bias",
+    "trans": [
+      "幸存者偏差"
+    ],
+    "usphone": "sərˈvaɪvərʃɪp ˈbaɪəs",
+    "ukphone": "səˈvaɪvəʃɪp ˈbaɪəs"
+  },
+  {
+    "name": "selection bias",
+    "trans": [
+      "选择偏差"
+    ],
+    "usphone": "səˈlekʃən ˈbaɪəs",
+    "ukphone": "sɪˈlekʃən ˈbaɪəs"
+  },
+  {
+    "name": "Dunning-Kruger effect",
+    "trans": [
+      "邓宁-克鲁格效应"
+    ],
+    "usphone": "ˌdʌnɪŋ ˈkruːɡər ɪˈfekt",
+    "ukphone": "ˌdʌnɪŋ ˈkruːɡə ɪˈfekt"
+  },
+  {
+    "name": "halo effect",
+    "trans": [
+      "光环效应"
+    ],
+    "usphone": "ˈheɪloʊ ɪˈfekt",
+    "ukphone": "ˈheɪləʊ ɪˈfekt"
+  },
+  {
+    "name": "attribution bias",
+    "trans": [
+      "归因偏差"
+    ],
+    "usphone": "ˌætrɪˈbjuːʃən ˈbaɪəs",
+    "ukphone": "ˌætrɪˈbjuːʃən ˈbaɪəs"
+  },
+  {
+    "name": "status quo bias",
+    "trans": [
+      "现状偏好"
+    ],
+    "usphone": "ˌsteɪtəs ˈkwoʊ ˈbaɪəs",
+    "ukphone": "ˌsteɪtəs ˈkwəʊ ˈbaɪəs"
+  },
+  {
+    "name": "optimism bias",
+    "trans": [
+      "乐观偏差"
+    ],
+    "usphone": "ˈɑːptəmɪzəm ˈbaɪəs",
+    "ukphone": "ˈɒptɪmɪzəm ˈbaɪəs"
+  },
+  {
+    "name": "recency bias",
+    "trans": [
+      "近因偏差"
+    ],
+    "usphone": "ˈriːsənsi ˈbaɪəs",
+    "ukphone": "ˈriːsənsi ˈbaɪəs"
+  },
+  {
+    "name": "spotlight effect",
+    "trans": [
+      "聚光灯效应"
+    ],
+    "usphone": "ˈspɑːtlaɪt ɪˈfekt",
+    "ukphone": "ˈspɒtlaɪt ɪˈfekt"
+  },
+  {
+    "name": "base rate fallacy",
+    "trans": [
+      "基础比率谬误"
+    ],
+    "usphone": "ˈbeɪs reɪt ˈfæləsi",
+    "ukphone": "ˈbeɪs reɪt ˈfæləsi"
+  },
+  {
+    "name": "gambler's fallacy",
+    "trans": [
+      "赌徒谬误"
+    ],
+    "usphone": "ˈɡæmblərz ˈfæləsi",
+    "ukphone": "ˈɡæmbləz ˈfæləsi"
+  },
+  {
+    "name": "sunk cost fallacy",
+    "trans": [
+      "沉没成本谬误"
+    ],
+    "usphone": "ˌsʌŋk ˈkɔːst ˈfæləsi",
+    "ukphone": "ˌsʌŋk ˈkɒst ˈfæləsi"
+  },
+  {
+    "name": "cognitive bias",
+    "trans": [
+      "认知偏差"
+    ],
+    "usphone": "ˈkɑːɡnətɪv ˈbaɪəs",
+    "ukphone": "ˈkɒɡnətɪv ˈbaɪəs"
+  },
+  {
+    "name": "mental shortcut",
+    "trans": [
+      "思维捷径"
+    ],
+    "usphone": "ˈmentəl ˈʃɔːrtkʌt",
+    "ukphone": "ˈmentəl ˈʃɔːtkʌt"
+  },
+  {
+    "name": "blind spot",
+    "trans": [
+      "盲点",
+      "认知盲区"
+    ],
+    "usphone": "ˈblaɪnd spɑːt",
+    "ukphone": "ˈblaɪnd spɒt"
+  },
+  {
+    "name": "representativeness heuristic",
+    "trans": [
+      "代表性启发法"
+    ],
+    "usphone": "ˌreprɪˌzentətɪvnəs hjʊˈrɪstɪk",
+    "ukphone": "ˌreprɪˌzentətɪvnəs hjʊəˈrɪstɪk"
+  },
+  {
+    "name": "loss aversion",
+    "trans": [
+      "损失厌恶"
+    ],
+    "usphone": "ˈlɔːs əˌvɜːrʒən",
+    "ukphone": "ˈlɒs əˌvɜːʃən"
+  },
+  {
+    "name": "endowment effect",
+    "trans": [
+      "禀赋效应"
+    ],
+    "usphone": "ɪnˈdaʊmənt ɪˈfekt",
+    "ukphone": "ɪnˈdaʊmənt ɪˈfekt"
+  },
+  {
+    "name": "negativity bias",
+    "trans": [
+      "负面偏好",
+      "消极偏差"
+    ],
+    "usphone": "ˌneɡəˈtɪvəti ˈbaɪəs",
+    "ukphone": "ˌneɡəˈtɪvəti ˈbaɪəs"
+  },
+  {
+    "name": "self-serving bias",
+    "trans": [
+      "自利偏差"
+    ],
+    "usphone": "ˌself ˈsɜːrvɪŋ ˈbaɪəs",
+    "ukphone": "ˌself ˈsɜːvɪŋ ˈbaɪəs"
+  },
+  {
+    "name": "fundamental attribution error",
+    "trans": [
+      "基本归因错误"
+    ],
+    "usphone": "ˌfʌndəˈmentəl ˌætrɪˈbjuːʃən ˈerər",
+    "ukphone": "ˌfʌndəˈmentəl ˌætrɪˈbjuːʃən ˈerə"
+  },
+  {
+    "name": "bandwagon effect",
+    "trans": [
+      "从众效应",
+      "花车效应"
+    ],
+    "usphone": "ˈbændwæɡən ɪˈfekt",
+    "ukphone": "ˈbændwæɡən ɪˈfekt"
+  },
+  {
+    "name": "planning fallacy",
+    "trans": [
+      "规划谬误"
+    ],
+    "usphone": "ˈplænɪŋ ˈfæləsi",
+    "ukphone": "ˈplænɪŋ ˈfæləsi"
+  },
+  {
+    "name": "affect heuristic",
+    "trans": [
+      "情感启发法"
+    ],
+    "usphone": "ˈæfekt hjʊˈrɪstɪk",
+    "ukphone": "ˈæfekt hjʊəˈrɪstɪk"
+  },
+  {
+    "name": "illusory correlation",
+    "trans": [
+      "错觉相关"
+    ],
+    "usphone": "ɪˈluːsəri ˌkɔːrəˈleɪʃən",
+    "ukphone": "ɪˈluːsəri ˌkɒrəˈleɪʃən"
+  },
+  {
+    "name": "false consensus effect",
+    "trans": [
+      "虚假共识效应"
+    ],
+    "usphone": "ˌfɔːls kənˈsensəs ɪˈfekt",
+    "ukphone": "ˌfɔːls kənˈsensəs ɪˈfekt"
+  },
+  {
+    "name": "belief perseverance",
+    "trans": [
+      "信念固着"
+    ],
+    "usphone": "bɪˈliːf ˌpɜːrsəˈvɪrəns",
+    "ukphone": "bɪˈliːf ˌpɜːsɪˈvɪərəns"
+  },
+  {
+    "name": "overconfidence",
+    "trans": [
+      "过度自信"
+    ],
+    "usphone": "ˌoʊvərˈkɑːnfɪdəns",
+    "ukphone": "ˌəʊvəˈkɒnfɪdəns"
+  },
+  {
+    "name": "decoy effect",
+    "trans": [
+      "诱饵效应"
+    ],
+    "usphone": "ˈdiːkɔɪ ɪˈfekt",
+    "ukphone": "ˈdiːkɔɪ ɪˈfekt"
+  },
+  {
+    "name": "classical conditioning",
+    "trans": [
+      "经典条件反射"
+    ],
+    "usphone": "ˈklæsɪkəl kənˈdɪʃənɪŋ",
+    "ukphone": "ˈklæsɪkəl kənˈdɪʃənɪŋ"
+  },
+  {
+    "name": "operant conditioning",
+    "trans": [
+      "操作性条件反射"
+    ],
+    "usphone": "ˈɑːpərənt kənˈdɪʃənɪŋ",
+    "ukphone": "ˈɒpərənt kənˈdɪʃənɪŋ"
+  },
+  {
+    "name": "positive reinforcement",
+    "trans": [
+      "正强化"
+    ],
+    "usphone": "ˈpɑːzətɪv ˌriːɪnˈfɔːrsmənt",
+    "ukphone": "ˈpɒzətɪv ˌriːɪnˈfɔːsmənt"
+  },
+  {
+    "name": "negative reinforcement",
+    "trans": [
+      "负强化"
+    ],
+    "usphone": "ˈneɡətɪv ˌriːɪnˈfɔːrsmənt",
+    "ukphone": "ˈneɡətɪv ˌriːɪnˈfɔːsmənt"
+  },
+  {
+    "name": "punishment",
+    "trans": [
+      "行为惩罚",
+      "操作性惩罚"
+    ],
+    "usphone": "ˈpʌnɪʃmənt",
+    "ukphone": "ˈpʌnɪʃmənt"
+  },
+  {
+    "name": "extinction",
+    "trans": [
+      "消退"
+    ],
+    "usphone": "ɪkˈstɪŋkʃən",
+    "ukphone": "ɪkˈstɪŋkʃən"
+  },
+  {
+    "name": "spontaneous recovery",
+    "trans": [
+      "自发恢复"
+    ],
+    "usphone": "spɑːnˈteɪniəs rɪˈkʌvəri",
+    "ukphone": "spɒnˈteɪniəs rɪˈkʌvəri"
+  },
+  {
+    "name": "stimulus generalization",
+    "trans": [
+      "刺激泛化"
+    ],
+    "usphone": "ˈstɪmjələs ˌdʒenrələˈzeɪʃən",
+    "ukphone": "ˈstɪmjələs ˌdʒenrəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "conditioned response",
+    "trans": [
+      "条件反应"
+    ],
+    "usphone": "kənˈdɪʃənd rɪˈspɑːns",
+    "ukphone": "kənˈdɪʃənd rɪˈspɒns"
+  },
+  {
+    "name": "shaping",
+    "trans": [
+      "塑造法",
+      "行为塑造"
+    ],
+    "usphone": "ˈʃeɪpɪŋ",
+    "ukphone": "ˈʃeɪpɪŋ"
+  },
+  {
+    "name": "reinforcement schedule",
+    "trans": [
+      "强化程式"
+    ],
+    "usphone": "ˌriːɪnˈfɔːrsmənt ˈskedʒuːl",
+    "ukphone": "ˌriːɪnˈfɔːsmənt ˈʃedjuːl"
+  },
+  {
+    "name": "observational learning",
+    "trans": [
+      "观察学习"
+    ],
+    "usphone": "ˌɑːbzərˈveɪʃənəl ˈlɜːrnɪŋ",
+    "ukphone": "ˌɒbzəˈveɪʃənəl ˈlɜːnɪŋ"
+  },
+  {
+    "name": "latent learning",
+    "trans": [
+      "潜伏学习"
+    ],
+    "usphone": "ˈleɪtənt ˈlɜːrnɪŋ",
+    "ukphone": "ˈleɪtənt ˈlɜːnɪŋ"
+  },
+  {
+    "name": "intrinsic motivation",
+    "trans": [
+      "内在动机"
+    ],
+    "usphone": "ɪnˈtrɪnzɪk ˌmoʊtɪˈveɪʃən",
+    "ukphone": "ɪnˈtrɪnzɪk ˌməʊtɪˈveɪʃən"
+  },
+  {
+    "name": "extrinsic motivation",
+    "trans": [
+      "外在动机"
+    ],
+    "usphone": "ekˈstrɪnzɪk ˌmoʊtɪˈveɪʃən",
+    "ukphone": "ekˈstrɪnzɪk ˌməʊtɪˈveɪʃən"
+  },
+  {
+    "name": "overjustification effect",
+    "trans": [
+      "过度理由效应"
+    ],
+    "usphone": "ˌoʊvərˌdʒʌstɪfɪˈkeɪʃən ɪˈfekt",
+    "ukphone": "ˌəʊvəˌdʒʌstɪfɪˈkeɪʃən ɪˈfekt"
+  },
+  {
+    "name": "self-determination theory",
+    "trans": [
+      "自我决定理论"
+    ],
+    "usphone": "ˌself dɪˌtɜːrmɪˈneɪʃən ˈθiːəri",
+    "ukphone": "ˌself dɪˌtɜːmɪˈneɪʃən ˈθɪəri"
+  },
+  {
+    "name": "self-efficacy",
+    "trans": [
+      "自我效能感"
+    ],
+    "usphone": "ˌself ˈefɪkəsi",
+    "ukphone": "ˌself ˈefɪkəsi"
+  },
+  {
+    "name": "growth mindset",
+    "trans": [
+      "成长型思维"
+    ],
+    "usphone": "ɡroʊθ ˈmaɪndset",
+    "ukphone": "ɡrəʊθ ˈmaɪndset"
+  },
+  {
+    "name": "fixed mindset",
+    "trans": [
+      "固定型思维"
+    ],
+    "usphone": "fɪkst ˈmaɪndset",
+    "ukphone": "fɪkst ˈmaɪndset"
+  },
+  {
+    "name": "learned helplessness",
+    "trans": [
+      "习得性无助"
+    ],
+    "usphone": "ˈlɜːrnɪd ˈhelpləsnəs",
+    "ukphone": "ˈlɜːnɪd ˈhelpləsnəs"
+  },
+  {
+    "name": "locus of control",
+    "trans": [
+      "控制点"
+    ],
+    "usphone": "ˈloʊkəs əv kənˈtroʊl",
+    "ukphone": "ˈləʊkəs əv kənˈtrəʊl"
+  },
+  {
+    "name": "achievement motivation",
+    "trans": [
+      "成就动机"
+    ],
+    "usphone": "əˈtʃiːvmənt ˌmoʊtɪˈveɪʃən",
+    "ukphone": "əˈtʃiːvmənt ˌməʊtɪˈveɪʃən"
+  },
+  {
+    "name": "goal setting",
+    "trans": [
+      "目标设定"
+    ],
+    "usphone": "ɡoʊl ˈsetɪŋ",
+    "ukphone": "ɡəʊl ˈsetɪŋ"
+  },
+  {
+    "name": "implementation intention",
+    "trans": [
+      "执行意图"
+    ],
+    "usphone": "ˌɪmpləmenˈteɪʃən ɪnˈtenʃən",
+    "ukphone": "ˌɪmplɪmenˈteɪʃən ɪnˈtenʃən"
+  },
+  {
+    "name": "self-regulation",
+    "trans": [
+      "自我调节"
+    ],
+    "usphone": "ˌself ˌreɡjəˈleɪʃən",
+    "ukphone": "ˌself ˌreɡjuˈleɪʃən"
+  },
+  {
+    "name": "delayed gratification",
+    "trans": [
+      "延迟满足"
+    ],
+    "usphone": "dɪˈleɪd ˌɡrætɪfɪˈkeɪʃən",
+    "ukphone": "dɪˈleɪd ˌɡrætɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "willpower depletion",
+    "trans": [
+      "意志力耗竭"
+    ],
+    "usphone": "ˈwɪlˌpaʊər dɪˈpliːʃən",
+    "ukphone": "ˈwɪlˌpaʊə dɪˈpliːʃən"
+  },
+  {
+    "name": "procrastination",
+    "trans": [
+      "拖延",
+      "拖延症"
+    ],
+    "usphone": "proʊˌkræstɪˈneɪʃən",
+    "ukphone": "prəʊˌkræstɪˈneɪʃən"
+  },
+  {
+    "name": "habit loop",
+    "trans": [
+      "习惯回路"
+    ],
+    "usphone": "ˈhæbɪt luːp",
+    "ukphone": "ˈhæbɪt luːp"
+  },
+  {
+    "name": "cue-routine-reward",
+    "trans": [
+      "提示-惯例-奖励"
+    ],
+    "usphone": "kjuː ruːˈtiːn rɪˈwɔːrd",
+    "ukphone": "kjuː ruːˈtiːn rɪˈwɔːd"
+  },
+  {
+    "name": "habit stacking",
+    "trans": [
+      "习惯叠加"
+    ],
+    "usphone": "ˈhæbɪt ˈstækɪŋ",
+    "ukphone": "ˈhæbɪt ˈstækɪŋ"
+  },
+  {
+    "name": "deliberate practice",
+    "trans": [
+      "刻意练习"
+    ],
+    "usphone": "dɪˈlɪbərət ˈpræktɪs",
+    "ukphone": "dɪˈlɪbərət ˈpræktɪs"
+  },
+  {
+    "name": "mastery",
+    "trans": [
+      "精通",
+      "掌握"
+    ],
+    "usphone": "ˈmæstəri",
+    "ukphone": "ˈmɑːstəri"
+  },
+  {
+    "name": "spacing effect",
+    "trans": [
+      "间隔效应"
+    ],
+    "usphone": "ˈspeɪsɪŋ ɪˈfekt",
+    "ukphone": "ˈspeɪsɪŋ ɪˈfekt"
+  },
+  {
+    "name": "emotional intelligence",
+    "trans": [
+      "情绪智力"
+    ],
+    "usphone": "ɪˈmoʊʃənəl ɪnˈtelɪdʒəns",
+    "ukphone": "ɪˈməʊʃənəl ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "emotional regulation",
+    "trans": [
+      "情绪调节"
+    ],
+    "usphone": "ɪˈmoʊʃənəl ˌreɡjəˈleɪʃən",
+    "ukphone": "ɪˈməʊʃənəl ˌreɡjuˈleɪʃən"
+  },
+  {
+    "name": "resilience",
+    "trans": [
+      "心理韧性"
+    ],
+    "usphone": "rɪˈzɪliəns",
+    "ukphone": "rɪˈzɪliəns"
+  },
+  {
+    "name": "burnout",
+    "trans": [
+      "职业倦怠"
+    ],
+    "usphone": "ˈbɜːrnaʊt",
+    "ukphone": "ˈbɜːnaʊt"
+  },
+  {
+    "name": "imposter syndrome",
+    "trans": [
+      "冒名顶替综合征"
+    ],
+    "usphone": "ɪmˈpɑːstər ˈsɪndroʊm",
+    "ukphone": "ɪmˈpɒstə ˈsɪndrəʊm"
+  },
+  {
+    "name": "perfectionism",
+    "trans": [
+      "完美主义"
+    ],
+    "usphone": "pərˈfekʃəˌnɪzəm",
+    "ukphone": "pəˈfekʃənɪzəm"
+  },
+  {
+    "name": "self-esteem",
+    "trans": [
+      "自尊"
+    ],
+    "usphone": "ˌself ɪˈstiːm",
+    "ukphone": "ˌself ɪˈstiːm"
+  },
+  {
+    "name": "self-compassion",
+    "trans": [
+      "自我关怀"
+    ],
+    "usphone": "ˌself kəmˈpæʃən",
+    "ukphone": "ˌself kəmˈpæʃən"
+  },
+  {
+    "name": "neuroticism",
+    "trans": [
+      "神经质"
+    ],
+    "usphone": "nʊˈrɑːtɪˌsɪzəm",
+    "ukphone": "njʊəˈrɒtɪsɪzəm"
+  },
+  {
+    "name": "extraversion",
+    "trans": [
+      "外向性"
+    ],
+    "usphone": "ˌekstrəˈvɜːrʒən",
+    "ukphone": "ˌekstrəˈvɜːʃən"
+  },
+  {
+    "name": "conscientiousness",
+    "trans": [
+      "尽责性"
+    ],
+    "usphone": "ˌkɑːnʃiˈenʃəsnəs",
+    "ukphone": "ˌkɒnʃiˈenʃəsnəs"
+  },
+  {
+    "name": "openness to experience",
+    "trans": [
+      "经验开放性"
+    ],
+    "usphone": "ˈoʊpənnəs tu ɪkˈspɪriəns",
+    "ukphone": "ˈəʊpənnəs tu ɪkˈspɪəriəns"
+  },
+  {
+    "name": "agreeableness",
+    "trans": [
+      "宜人性"
+    ],
+    "usphone": "əˈɡriːəbəlnəs",
+    "ukphone": "əˈɡriːəblnəs"
+  },
+  {
+    "name": "defense mechanism",
+    "trans": [
+      "心理防御机制"
+    ],
+    "usphone": "dɪˈfens ˈmekəˌnɪzəm",
+    "ukphone": "dɪˈfens ˈmekənɪzəm"
+  },
+  {
+    "name": "projection",
+    "trans": [
+      "投射"
+    ],
+    "usphone": "prəˈdʒekʃən",
+    "ukphone": "prəˈdʒekʃən"
+  },
+  {
+    "name": "rationalization",
+    "trans": [
+      "心理合理化；自圆其说"
+    ],
+    "usphone": "ˌræʃənələˈzeɪʃən",
+    "ukphone": "ˌræʃənəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "rumination",
+    "trans": [
+      "反刍思维"
+    ],
+    "usphone": "ˌruːməˈneɪʃən",
+    "ukphone": "ˌruːmɪˈneɪʃən"
+  },
+  {
+    "name": "mindfulness",
+    "trans": [
+      "正念"
+    ],
+    "usphone": "ˈmaɪndfəlnəs",
+    "ukphone": "ˈmaɪndfəlnəs"
+  },
+  {
+    "name": "hedonic treadmill",
+    "trans": [
+      "享乐跑步机"
+    ],
+    "usphone": "hiːˈdɑːnɪk ˈtredˌmɪl",
+    "ukphone": "hiːˈdɒnɪk ˈtredmɪl"
+  },
+  {
+    "name": "coping strategy",
+    "trans": [
+      "应对策略"
+    ],
+    "usphone": "ˈkoʊpɪŋ ˈstrætədʒi",
+    "ukphone": "ˈkəʊpɪŋ ˈstrætədʒi"
+  },
+  {
+    "name": "cognitive reappraisal",
+    "trans": [
+      "认知重评"
+    ],
+    "usphone": "ˈkɑːɡnətɪv ˌriːəˈpreɪzəl",
+    "ukphone": "ˈkɒɡnətɪv ˌriːəˈpreɪzəl"
+  },
+  {
+    "name": "emotional contagion",
+    "trans": [
+      "情绪感染"
+    ],
+    "usphone": "ɪˈmoʊʃənəl kənˈteɪdʒən",
+    "ukphone": "ɪˈməʊʃənəl kənˈteɪdʒən"
+  },
+  {
+    "name": "affective forecasting",
+    "trans": [
+      "情感预测"
+    ],
+    "usphone": "əˈfektɪv ˈfɔːrˌkæstɪŋ",
+    "ukphone": "əˈfektɪv ˈfɔːkɑːstɪŋ"
+  },
+  {
+    "name": "attachment style",
+    "trans": [
+      "依恋类型"
+    ],
+    "usphone": "əˈtætʃmənt ˈstaɪl",
+    "ukphone": "əˈtætʃmənt ˈstaɪl"
+  },
+  {
+    "name": "self-concept",
+    "trans": [
+      "自我概念"
+    ],
+    "usphone": "ˌself ˈkɑːnsept",
+    "ukphone": "ˌself ˈkɒnsept"
+  },
+  {
+    "name": "stressor",
+    "trans": [
+      "应激源"
+    ],
+    "usphone": "ˈstresər",
+    "ukphone": "ˈstresə"
+  },
+  {
+    "name": "catastrophizing",
+    "trans": [
+      "灾难化思维"
+    ],
+    "usphone": "kəˈtæstrəˌfaɪzɪŋ",
+    "ukphone": "kəˈtæstrəfaɪzɪŋ"
+  },
+  {
+    "name": "alexithymia",
+    "trans": [
+      "述情障碍"
+    ],
+    "usphone": "əˌleksəˈθaɪmiə",
+    "ukphone": "eɪˌleksɪˈθaɪmiə"
+  },
+  {
+    "name": "empathy",
+    "trans": [
+      "共情"
+    ],
+    "usphone": "ˈempəθi",
+    "ukphone": "ˈempəθi"
+  },
+  {
+    "name": "repression",
+    "trans": [
+      "压抑"
+    ],
+    "usphone": "rɪˈpreʃən",
+    "ukphone": "rɪˈpreʃən"
+  },
+  {
+    "name": "sublimation",
+    "trans": [
+      "升华"
+    ],
+    "usphone": "ˌsʌbləˈmeɪʃən",
+    "ukphone": "ˌsʌblɪˈmeɪʃən"
+  },
+  {
+    "name": "temperament",
+    "trans": [
+      "气质"
+    ],
+    "usphone": "ˈtemprəmənt",
+    "ukphone": "ˈtemprəmənt"
+  },
+  {
+    "name": "prospect theory",
+    "trans": [
+      "前景理论"
+    ],
+    "usphone": "ˈprɑːspekt ˈθiːəri",
+    "ukphone": "ˈprɒspekt ˈθɪəri"
+  },
+  {
+    "name": "bounded rationality",
+    "trans": [
+      "有限理性"
+    ],
+    "usphone": "ˈbaʊndɪd ˌræʃəˈnæləti",
+    "ukphone": "ˈbaʊndɪd ˌræʃəˈnæləti"
+  },
+  {
+    "name": "choice overload",
+    "trans": [
+      "选择过载"
+    ],
+    "usphone": "tʃɔɪs ˈoʊvərloʊd",
+    "ukphone": "tʃɔɪs ˈəʊvələʊd"
+  },
+  {
+    "name": "nudge",
+    "trans": [
+      "助推；轻推引导"
+    ],
+    "usphone": "nʌdʒ",
+    "ukphone": "nʌdʒ"
+  },
+  {
+    "name": "default option",
+    "trans": [
+      "默认选项"
+    ],
+    "usphone": "dɪˈfɔːlt ˈɑːpʃən",
+    "ukphone": "dɪˈfɔːlt ˈɒpʃən"
+  },
+  {
+    "name": "hyperbolic discounting",
+    "trans": [
+      "双曲贴现"
+    ],
+    "usphone": "ˌhaɪpərˈbɑːlɪk ˈdɪskaʊntɪŋ",
+    "ukphone": "ˌhaɪpəˈbɒlɪk ˈdɪskaʊntɪŋ"
+  },
+  {
+    "name": "mental accounting",
+    "trans": [
+      "心理账户"
+    ],
+    "usphone": "ˈmentəl əˈkaʊntɪŋ",
+    "ukphone": "ˈmentəl əˈkaʊntɪŋ"
+  },
+  {
+    "name": "asymmetric information",
+    "trans": [
+      "信息不对称"
+    ],
+    "usphone": "ˌeɪsɪˈmetrɪk ˌɪnfərˈmeɪʃən",
+    "ukphone": "ˌeɪsɪˈmetrɪk ˌɪnfəˈmeɪʃən"
+  },
+  {
+    "name": "moral hazard",
+    "trans": [
+      "道德风险"
+    ],
+    "usphone": "ˈmɔːrəl ˈhæzərd",
+    "ukphone": "ˈmɒrəl ˈhæzəd"
+  },
+  {
+    "name": "risk aversion",
+    "trans": [
+      "风险厌恶"
+    ],
+    "usphone": "rɪsk əˈvɜːrʒən",
+    "ukphone": "rɪsk əˈvɜːʃən"
+  },
+  {
+    "name": "expected utility",
+    "trans": [
+      "期望效用"
+    ],
+    "usphone": "ɪkˈspektɪd juːˈtɪləti",
+    "ukphone": "ɪkˈspektɪd juːˈtɪləti"
+  },
+  {
+    "name": "game theory",
+    "trans": [
+      "博弈论"
+    ],
+    "usphone": "ɡeɪm ˈθiːəri",
+    "ukphone": "ɡeɪm ˈθɪəri"
+  },
+  {
+    "name": "prisoner's dilemma",
+    "trans": [
+      "囚徒困境"
+    ],
+    "usphone": "ˈprɪzənərz dɪˈlemə",
+    "ukphone": "ˈprɪzənəz dɪˈlemə"
+  },
+  {
+    "name": "tragedy of the commons",
+    "trans": [
+      "公地悲剧"
+    ],
+    "usphone": "ˈtrædʒədi əv ðə ˈkɑːmənz",
+    "ukphone": "ˈtrædʒədi əv ðə ˈkɒmənz"
+  },
+  {
+    "name": "zero-sum game",
+    "trans": [
+      "零和博弈"
+    ],
+    "usphone": "ˌzɪroʊ sʌm ˈɡeɪm",
+    "ukphone": "ˌzɪərəʊ sʌm ˈɡeɪm"
+  },
+  {
+    "name": "free rider",
+    "trans": [
+      "搭便车者"
+    ],
+    "usphone": "ˌfriː ˈraɪdər",
+    "ukphone": "ˌfriː ˈraɪdə"
+  },
+  {
+    "name": "incentive structure",
+    "trans": [
+      "激励结构"
+    ],
+    "usphone": "ɪnˈsentɪv ˈstrʌktʃər",
+    "ukphone": "ɪnˈsentɪv ˈstrʌktʃə"
+  },
+  {
+    "name": "herd behavior",
+    "trans": [
+      "羊群行为"
+    ],
+    "usphone": "hɜːrd bɪˈheɪvjər",
+    "ukphone": "hɜːd bɪˈheɪvjə"
+  },
+  {
+    "name": "social proof",
+    "trans": [
+      "社会认同"
+    ],
+    "usphone": "ˈsoʊʃəl pruːf",
+    "ukphone": "ˈsəʊʃəl pruːf"
+  },
+  {
+    "name": "satisficing",
+    "trans": [
+      "满意即可决策"
+    ],
+    "usphone": "ˈsætɪsfaɪsɪŋ",
+    "ukphone": "ˈsætɪsfaɪsɪŋ"
+  },
+  {
+    "name": "opportunity cost",
+    "trans": [
+      "机会成本"
+    ],
+    "usphone": "ˌɑːpərˈtuːnəti kɔːst",
+    "ukphone": "ˌɒpəˈtjuːnəti kɒst"
+  },
+  {
+    "name": "commitment device",
+    "trans": [
+      "承诺机制"
+    ],
+    "usphone": "kəˈmɪtmənt dɪˈvaɪs",
+    "ukphone": "kəˈmɪtmənt dɪˈvaɪs"
+  },
+  {
+    "name": "present bias",
+    "trans": [
+      "现时偏好"
+    ],
+    "usphone": "ˈprezənt ˈbaɪəs",
+    "ukphone": "ˈprezənt ˈbaɪəs"
+  },
+  {
+    "name": "certainty effect",
+    "trans": [
+      "确定性效应"
+    ],
+    "usphone": "ˈsɜːrtənti ɪˈfekt",
+    "ukphone": "ˈsɜːtənti ɪˈfekt"
+  },
+  {
+    "name": "reference point",
+    "trans": [
+      "参照点"
+    ],
+    "usphone": "ˈrefrəns pɔɪnt",
+    "ukphone": "ˈrefrəns pɔɪnt"
+  },
+  {
+    "name": "adverse selection",
+    "trans": [
+      "逆向选择"
+    ],
+    "usphone": "ˈædvɜːrs səˈlekʃən",
+    "ukphone": "ˈædvɜːs sɪˈlekʃən"
+  },
+  {
+    "name": "Nash equilibrium",
+    "trans": [
+      "纳什均衡"
+    ],
+    "usphone": "næʃ ˌiːkwɪˈlɪbriəm",
+    "ukphone": "næʃ ˌiːkwɪˈlɪbriəm"
+  },
+  {
+    "name": "ultimatum game",
+    "trans": [
+      "最后通牒博弈"
+    ],
+    "usphone": "ˌʌltɪˈmeɪtəm ɡeɪm",
+    "ukphone": "ˌʌltɪˈmeɪtəm ɡeɪm"
+  },
+  {
+    "name": "attachment theory",
+    "trans": [
+      "依恋理论"
+    ],
+    "usphone": "əˈtætʃmənt ˈθiːəri",
+    "ukphone": "əˈtætʃmənt ˈθɪəri"
+  },
+  {
+    "name": "secure attachment",
+    "trans": [
+      "安全型依恋"
+    ],
+    "usphone": "səˈkjʊr əˈtætʃmənt",
+    "ukphone": "sɪˈkjʊər əˈtætʃmənt"
+  },
+  {
+    "name": "anxious attachment",
+    "trans": [
+      "焦虑型依恋"
+    ],
+    "usphone": "ˈæŋkʃəs əˈtætʃmənt",
+    "ukphone": "ˈæŋkʃəs əˈtætʃmənt"
+  },
+  {
+    "name": "avoidant attachment",
+    "trans": [
+      "回避型依恋"
+    ],
+    "usphone": "əˈvɔɪdənt əˈtætʃmənt",
+    "ukphone": "əˈvɔɪdənt əˈtætʃmənt"
+  },
+  {
+    "name": "disorganized attachment",
+    "trans": [
+      "混乱型依恋"
+    ],
+    "usphone": "dɪsˈɔːrɡənaɪzd əˈtætʃmənt",
+    "ukphone": "dɪsˈɔːɡənaɪzd əˈtætʃmənt"
+  },
+  {
+    "name": "separation anxiety",
+    "trans": [
+      "分离焦虑"
+    ],
+    "usphone": "ˌsepəˈreɪʃən æŋˈzaɪəti",
+    "ukphone": "ˌsepəˈreɪʃən æŋˈzaɪəti"
+  },
+  {
+    "name": "object permanence",
+    "trans": [
+      "客体永久性"
+    ],
+    "usphone": "ˈɑːbdʒekt ˈpɜːrmənəns",
+    "ukphone": "ˈɒbdʒɪkt ˈpɜːmənəns"
+  },
+  {
+    "name": "theory of mind",
+    "trans": [
+      "心智理论",
+      "心理理论"
+    ],
+    "usphone": "ˈθiːəri əv maɪnd",
+    "ukphone": "ˈθɪəri əv maɪnd"
+  },
+  {
+    "name": "critical period",
+    "trans": [
+      "关键期"
+    ],
+    "usphone": "ˈkrɪtɪkəl ˈpɪriəd",
+    "ukphone": "ˈkrɪtɪkəl ˈpɪəriəd"
+  },
+  {
+    "name": "socialization",
+    "trans": [
+      "社会化"
+    ],
+    "usphone": "ˌsoʊʃələˈzeɪʃən",
+    "ukphone": "ˌsəʊʃəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "cognitive development",
+    "trans": [
+      "认知发展"
+    ],
+    "usphone": "ˈkɑːɡnətɪv dɪˈveləpmənt",
+    "ukphone": "ˈkɒɡnətɪv dɪˈveləpmənt"
+  },
+  {
+    "name": "identity formation",
+    "trans": [
+      "身份认同形成",
+      "同一性形成"
+    ],
+    "usphone": "aɪˈdentəti fɔːrˈmeɪʃən",
+    "ukphone": "aɪˈdentəti fɔːˈmeɪʃən"
+  },
+  {
+    "name": "parenting style",
+    "trans": [
+      "教养方式"
+    ],
+    "usphone": "ˈperəntɪŋ staɪl",
+    "ukphone": "ˈpeərəntɪŋ staɪl"
+  },
+  {
+    "name": "scaffolding",
+    "trans": [
+      "支架式教学",
+      "搭建支架"
+    ],
+    "usphone": "ˈskæfəldɪŋ",
+    "ukphone": "ˈskæfəldɪŋ"
+  },
+  {
+    "name": "zone of proximal development",
+    "trans": [
+      "最近发展区"
+    ],
+    "usphone": "zoʊn əv ˈprɑːksɪməl dɪˈveləpmənt",
+    "ukphone": "zəʊn əv ˈprɒksɪməl dɪˈveləpmənt"
+  },
+  {
+    "name": "co-regulation",
+    "trans": [
+      "协同调节",
+      "共同调节"
+    ],
+    "usphone": "ˌkoʊ ˌreɡjəˈleɪʃən",
+    "ukphone": "ˌkəʊ ˌreɡjuˈleɪʃən"
+  },
+  {
+    "name": "peer pressure",
+    "trans": [
+      "同伴压力"
+    ],
+    "usphone": "pɪr ˈpreʃər",
+    "ukphone": "pɪə ˈpreʃə"
+  },
+  {
+    "name": "joint attention",
+    "trans": [
+      "共同注意",
+      "联合注意"
+    ],
+    "usphone": "dʒɔɪnt əˈtenʃən",
+    "ukphone": "dʒɔɪnt əˈtenʃən"
+  },
+  {
+    "name": "boundary setting",
+    "trans": [
+      "设立界限"
+    ],
+    "usphone": "ˈbaʊndri ˈsetɪŋ",
+    "ukphone": "ˈbaʊndri ˈsetɪŋ"
+  },
+  {
+    "name": "active listening",
+    "trans": [
+      "积极倾听"
+    ],
+    "usphone": "ˈæktɪv ˈlɪsənɪŋ",
+    "ukphone": "ˈæktɪv ˈlɪsənɪŋ"
+  },
+  {
+    "name": "conflict resolution",
+    "trans": [
+      "冲突解决"
+    ],
+    "usphone": "ˈkɑːnflɪkt ˌrezəˈluːʃən",
+    "ukphone": "ˈkɒnflɪkt ˌrezəˈluːʃən"
+  },
+  {
+    "name": "psychological safety",
+    "trans": [
+      "心理安全感"
+    ],
+    "usphone": "ˌsaɪkəˈlɑːdʒɪkəl ˈseɪfti",
+    "ukphone": "ˌsaɪkəˈlɒdʒɪkəl ˈseɪfti"
+  },
+  {
+    "name": "codependency",
+    "trans": [
+      "共依存",
+      "关系依赖"
+    ],
+    "usphone": "ˌkoʊdɪˈpendənsi",
+    "ukphone": "ˌkəʊdɪˈpendənsi"
+  },
+  {
+    "name": "mirroring",
+    "trans": [
+      "镜映",
+      "模仿对方"
+    ],
+    "usphone": "ˈmɪrərɪŋ",
+    "ukphone": "ˈmɪrərɪŋ"
+  },
+  {
+    "name": "nonverbal cue",
+    "trans": [
+      "非语言线索"
+    ],
+    "usphone": "ˌnɑːnˈvɜːrbəl kjuː",
+    "ukphone": "ˌnɒnˈvɜːbəl kjuː"
+  },
+  {
+    "name": "rapport",
+    "trans": [
+      "融洽关系",
+      "默契"
+    ],
+    "usphone": "ræˈpɔːr",
+    "ukphone": "ræˈpɔː"
+  },
+  {
+    "name": "prosocial behavior",
+    "trans": [
+      "亲社会行为"
+    ],
+    "usphone": "proʊˈsoʊʃəl bɪˈheɪvjər",
+    "ukphone": "prəʊˈsəʊʃəl bɪˈheɪvjə"
+  },
+  {
+    "name": "reciprocity",
+    "trans": [
+      "互惠",
+      "相互性"
+    ],
+    "usphone": "ˌresɪˈprɑːsəti",
+    "ukphone": "ˌresɪˈprɒsəti"
+  },
+  {
+    "name": "self-disclosure",
+    "trans": [
+      "自我表露"
+    ],
+    "usphone": "ˌself dɪsˈkloʊʒər",
+    "ukphone": "ˌself dɪsˈkləʊʒə"
+  },
+  {
+    "name": "emotional intimacy",
+    "trans": [
+      "情感亲密"
+    ],
+    "usphone": "ɪˈmoʊʃənəl ˈɪntəməsi",
+    "ukphone": "ɪˈməʊʃənəl ˈɪntɪməsi"
+  },
+  {
+    "name": "stonewalling",
+    "trans": [
+      "冷处理",
+      "筑墙式回避"
+    ],
+    "usphone": "ˈstoʊnˌwɔːlɪŋ",
+    "ukphone": "ˈstəʊnˌwɔːlɪŋ"
+  },
+  {
+    "name": "emotional validation",
+    "trans": [
+      "情感认可",
+      "情绪确认"
+    ],
+    "usphone": "ɪˈmoʊʃənəl ˌvælɪˈdeɪʃən",
+    "ukphone": "ɪˈməʊʃənəl ˌvælɪˈdeɪʃən"
+  },
+  {
+    "name": "sibling rivalry",
+    "trans": [
+      "手足竞争"
+    ],
+    "usphone": "ˈsɪblɪŋ ˈraɪvəlri",
+    "ukphone": "ˈsɪblɪŋ ˈraɪvəlri"
+  },
+  {
+    "name": "cognitive dissonance",
+    "trans": [
+      "认知失调"
+    ],
+    "usphone": "ˈkɑːɡnətɪv ˈdɪsənəns",
+    "ukphone": "ˈkɒɡnətɪv ˈdɪsənəns"
+  },
+  {
+    "name": "conformity",
+    "trans": [
+      "从众",
+      "遵从"
+    ],
+    "usphone": "kənˈfɔːrməti",
+    "ukphone": "kənˈfɔːməti"
+  },
+  {
+    "name": "obedience",
+    "trans": [
+      "服从"
+    ],
+    "usphone": "oʊˈbiːdiəns",
+    "ukphone": "əˈbiːdiəns"
+  },
+  {
+    "name": "bystander effect",
+    "trans": [
+      "旁观者效应"
+    ],
+    "usphone": "ˈbaɪˌstændər ɪˈfekt",
+    "ukphone": "ˈbaɪˌstændə ɪˈfekt"
+  },
+  {
+    "name": "groupthink",
+    "trans": [
+      "群体迷思"
+    ],
+    "usphone": "ˈɡruːpθɪŋk",
+    "ukphone": "ˈɡruːpθɪŋk"
+  },
+  {
+    "name": "social loafing",
+    "trans": [
+      "社会惰化"
+    ],
+    "usphone": "ˈsoʊʃəl ˈloʊfɪŋ",
+    "ukphone": "ˈsəʊʃəl ˈləʊfɪŋ"
+  },
+  {
+    "name": "social facilitation",
+    "trans": [
+      "社会促进"
+    ],
+    "usphone": "ˈsoʊʃəl fəˌsɪləˈteɪʃən",
+    "ukphone": "ˈsəʊʃəl fəˌsɪlɪˈteɪʃən"
+  },
+  {
+    "name": "deindividuation",
+    "trans": [
+      "去个体化"
+    ],
+    "usphone": "ˌdiːˌɪndəˌvɪdʒuˈeɪʃən",
+    "ukphone": "ˌdiːˌɪndɪˌvɪdʒuˈeɪʃən"
+  },
+  {
+    "name": "diffusion of responsibility",
+    "trans": [
+      "责任分散"
+    ],
+    "usphone": "dɪˈfjuːʒən əv rɪˌspɑːnsəˈbɪləti",
+    "ukphone": "dɪˈfjuːʒən əv rɪˌspɒnsəˈbɪləti"
+  },
+  {
+    "name": "pluralistic ignorance",
+    "trans": [
+      "多数无知",
+      "人众无知"
+    ],
+    "usphone": "ˌplʊrəˈlɪstɪk ˈɪɡnərəns",
+    "ukphone": "ˌplʊərəˈlɪstɪk ˈɪɡnərəns"
+  },
+  {
+    "name": "in-group bias",
+    "trans": [
+      "内群体偏见",
+      "内群体偏爱"
+    ],
+    "usphone": "ˈɪnˌɡruːp ˈbaɪəs",
+    "ukphone": "ˈɪnˌɡruːp ˈbaɪəs"
+  },
+  {
+    "name": "out-group homogeneity",
+    "trans": [
+      "外群体同质性"
+    ],
+    "usphone": "ˈaʊtˌɡruːp ˌhoʊmədʒəˈniːəti",
+    "ukphone": "ˈaʊtˌɡruːp ˌhɒmədʒəˈniːəti"
+  },
+  {
+    "name": "stereotype threat",
+    "trans": [
+      "刻板印象威胁"
+    ],
+    "usphone": "ˈsteriəˌtaɪp θret",
+    "ukphone": "ˈsteriətaɪp θret"
+  },
+  {
+    "name": "actor-observer asymmetry",
+    "trans": [
+      "行动者与观察者不对称性"
+    ],
+    "usphone": "ˈæktər əbˈzɜːrvər eɪˈsɪmətri",
+    "ukphone": "ˈæktə əbˈzɜːvə eɪˈsɪmətri"
+  },
+  {
+    "name": "just-world hypothesis",
+    "trans": [
+      "公正世界假说"
+    ],
+    "usphone": "ˌdʒʌst ˈwɜːrld haɪˈpɑːθəsɪs",
+    "ukphone": "ˌdʒʌst ˈwɜːld haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "persuasion",
+    "trans": [
+      "说服"
+    ],
+    "usphone": "pərˈsweɪʒən",
+    "ukphone": "pəˈsweɪʒən"
+  },
+  {
+    "name": "social identity",
+    "trans": [
+      "社会身份认同"
+    ],
+    "usphone": "ˈsoʊʃəl aɪˈdentəti",
+    "ukphone": "ˈsəʊʃəl aɪˈdentəti"
+  },
+  {
+    "name": "altruism",
+    "trans": [
+      "利他主义",
+      "利他行为"
+    ],
+    "usphone": "ˈæltruˌɪzəm",
+    "ukphone": "ˈæltruɪzəm"
+  },
+  {
+    "name": "group polarization",
+    "trans": [
+      "群体极化"
+    ],
+    "usphone": "ˈɡruːp ˌpoʊlərəˈzeɪʃən",
+    "ukphone": "ˈɡruːp ˌpəʊləraɪˈzeɪʃən"
+  },
+  {
+    "name": "risky shift",
+    "trans": [
+      "冒险转移"
+    ],
+    "usphone": "ˈrɪski ʃɪft",
+    "ukphone": "ˈrɪski ʃɪft"
+  },
+  {
+    "name": "minority influence",
+    "trans": [
+      "少数派影响"
+    ],
+    "usphone": "məˈnɔːrəti ˈɪnfluəns",
+    "ukphone": "maɪˈnɒrəti ˈɪnfluəns"
+  },
+  {
+    "name": "compliance",
+    "trans": [
+      "依从",
+      "顺从"
+    ],
+    "usphone": "kəmˈplaɪəns",
+    "ukphone": "kəmˈplaɪəns"
+  },
+  {
+    "name": "foot-in-the-door technique",
+    "trans": [
+      "登门槛技术"
+    ],
+    "usphone": "ˌfʊt ɪn ðə ˈdɔːr tekˈniːk",
+    "ukphone": "ˌfʊt ɪn ðə ˈdɔː tekˈniːk"
+  },
+  {
+    "name": "door-in-the-face technique",
+    "trans": [
+      "留面子技术",
+      "门前技术"
+    ],
+    "usphone": "ˌdɔːr ɪn ðə ˈfeɪs tekˈniːk",
+    "ukphone": "ˌdɔːr ɪn ðə ˈfeɪs tekˈniːk"
+  },
+  {
+    "name": "mere exposure effect",
+    "trans": [
+      "单纯曝光效应"
+    ],
+    "usphone": "ˈmɪr ɪkˈspoʊʒər ɪˈfekt",
+    "ukphone": "ˈmɪə ɪkˈspəʊʒər ɪˈfekt"
+  },
+  {
+    "name": "social comparison",
+    "trans": [
+      "社会比较"
+    ],
+    "usphone": "ˈsoʊʃəl kəmˈpærɪsən",
+    "ukphone": "ˈsəʊʃəl kəmˈpærɪsən"
+  },
+  {
+    "name": "self-fulfilling prophecy",
+    "trans": [
+      "自我实现预言"
+    ],
+    "usphone": "ˌself fʊlˈfɪlɪŋ ˈprɑːfəsi",
+    "ukphone": "ˌself fʊlˈfɪlɪŋ ˈprɒfəsi"
+  },
+  {
+    "name": "scapegoating",
+    "trans": [
+      "替罪羊行为",
+      "寻找替罪羊"
+    ],
+    "usphone": "ˈskeɪpˌɡoʊtɪŋ",
+    "ukphone": "ˈskeɪpˌɡəʊtɪŋ"
+  }
+]

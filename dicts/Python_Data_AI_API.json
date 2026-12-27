@@ -1,0 +1,2390 @@
+[
+  {
+    "name": "enumerate()",
+    "trans": [
+      "遍历时同时获取索引和元素"
+    ]
+  },
+  {
+    "name": "zip()",
+    "trans": [
+      "并行组合多个可迭代对象"
+    ]
+  },
+  {
+    "name": "zip(strict=True)",
+    "trans": [
+      "并行遍历，长度不一致时报错"
+    ]
+  },
+  {
+    "name": "range()",
+    "trans": [
+      "生成整数序列，常用于循环"
+    ]
+  },
+  {
+    "name": "len()",
+    "trans": [
+      "返回容器中的元素个数"
+    ]
+  },
+  {
+    "name": "sorted(key=len)",
+    "trans": [
+      "按长度排序并返回新列表"
+    ]
+  },
+  {
+    "name": "sorted(reverse=True)",
+    "trans": [
+      "降序排序并返回新列表"
+    ]
+  },
+  {
+    "name": "list.sort()",
+    "trans": [
+      "原地对列表进行排序"
+    ]
+  },
+  {
+    "name": "reversed()",
+    "trans": [
+      "返回反向遍历序列的迭代器"
+    ]
+  },
+  {
+    "name": "any()",
+    "trans": [
+      "任一元素为真则返回True"
+    ]
+  },
+  {
+    "name": "all()",
+    "trans": [
+      "所有元素为真才返回True"
+    ]
+  },
+  {
+    "name": "sum()",
+    "trans": [
+      "对可迭代对象中的数值求和"
+    ]
+  },
+  {
+    "name": "max(key=d.get)",
+    "trans": [
+      "取字典中值最大的键"
+    ]
+  },
+  {
+    "name": "min(default=0)",
+    "trans": [
+      "取最小值，空序列时返回0"
+    ]
+  },
+  {
+    "name": "map()",
+    "trans": [
+      "将函数逐一应用到每个元素"
+    ]
+  },
+  {
+    "name": "filter()",
+    "trans": [
+      "保留使函数返回真值的元素"
+    ]
+  },
+  {
+    "name": "isinstance()",
+    "trans": [
+      "判断对象是否为指定类型"
+    ]
+  },
+  {
+    "name": "issubclass()",
+    "trans": [
+      "判断一个类是否为另一类的子类"
+    ]
+  },
+  {
+    "name": "getattr()",
+    "trans": [
+      "按名称获取属性，可设默认值"
+    ]
+  },
+  {
+    "name": "setattr()",
+    "trans": [
+      "按名称动态设置对象属性"
+    ]
+  },
+  {
+    "name": "hasattr()",
+    "trans": [
+      "检查对象是否具有某个属性"
+    ]
+  },
+  {
+    "name": "callable()",
+    "trans": [
+      "判断对象是否可以被调用"
+    ]
+  },
+  {
+    "name": "iter()",
+    "trans": [
+      "获取可迭代对象的迭代器"
+    ]
+  },
+  {
+    "name": "next(it, None)",
+    "trans": [
+      "取下一个元素，耗尽返回None"
+    ]
+  },
+  {
+    "name": "print(sep=\"\")",
+    "trans": [
+      "打印时各参数之间不加分隔符"
+    ]
+  },
+  {
+    "name": "open(encoding=\"utf-8\")",
+    "trans": [
+      "以UTF-8编码打开文本文件"
+    ]
+  },
+  {
+    "name": "dict.get()",
+    "trans": [
+      "按键取值，键缺失时返回默认值"
+    ]
+  },
+  {
+    "name": "dict.setdefault()",
+    "trans": [
+      "键缺失时写入默认值并返回"
+    ]
+  },
+  {
+    "name": "dict.items()",
+    "trans": [
+      "返回字典键值对的动态视图"
+    ]
+  },
+  {
+    "name": "dict.keys()",
+    "trans": [
+      "返回字典所有键的动态视图"
+    ]
+  },
+  {
+    "name": "dict.values()",
+    "trans": [
+      "返回字典所有值的动态视图"
+    ]
+  },
+  {
+    "name": "dict.update()",
+    "trans": [
+      "用另一映射原地更新字典"
+    ]
+  },
+  {
+    "name": "dict.pop()",
+    "trans": [
+      "删除指定键并返回对应的值"
+    ]
+  },
+  {
+    "name": "dict.fromkeys()",
+    "trans": [
+      "用一组键和同一值创建字典"
+    ]
+  },
+  {
+    "name": "list.append()",
+    "trans": [
+      "在列表末尾添加一个元素"
+    ]
+  },
+  {
+    "name": "list.extend()",
+    "trans": [
+      "将可迭代对象元素追加到列表"
+    ]
+  },
+  {
+    "name": "list.insert()",
+    "trans": [
+      "在指定索引位置插入元素"
+    ]
+  },
+  {
+    "name": "list.pop()",
+    "trans": [
+      "移除并返回指定位置元素"
+    ]
+  },
+  {
+    "name": "set.add()",
+    "trans": [
+      "向集合中添加一个元素"
+    ]
+  },
+  {
+    "name": "set.discard()",
+    "trans": [
+      "移除集合元素，不存在不报错"
+    ]
+  },
+  {
+    "name": "set.intersection()",
+    "trans": [
+      "返回多个集合的交集"
+    ]
+  },
+  {
+    "name": "set.union()",
+    "trans": [
+      "返回多个集合的并集"
+    ]
+  },
+  {
+    "name": "set.difference()",
+    "trans": [
+      "返回差集，即独有的元素"
+    ]
+  },
+  {
+    "name": "str.join()",
+    "trans": [
+      "用分隔符拼接字符串序列"
+    ]
+  },
+  {
+    "name": "str.split()",
+    "trans": [
+      "按分隔符将字符串切成列表"
+    ]
+  },
+  {
+    "name": "str.strip()",
+    "trans": [
+      "去除字符串首尾空白或指定字符"
+    ]
+  },
+  {
+    "name": "str.replace()",
+    "trans": [
+      "替换子串并返回新字符串"
+    ]
+  },
+  {
+    "name": "str.startswith()",
+    "trans": [
+      "判断字符串是否以某前缀开头"
+    ]
+  },
+  {
+    "name": "str.removeprefix()",
+    "trans": [
+      "去掉指定前缀，无则原样返回"
+    ]
+  },
+  {
+    "name": "str.lower()",
+    "trans": [
+      "将字符串全部转换为小写"
+    ]
+  },
+  {
+    "name": "defaultdict(list)",
+    "trans": [
+      "缺失键自动创建空列表的字典"
+    ]
+  },
+  {
+    "name": "Counter()",
+    "trans": [
+      "统计可哈希元素出现次数的计数器"
+    ]
+  },
+  {
+    "name": "Counter.most_common()",
+    "trans": [
+      "按出现次数降序返回元素与计数"
+    ]
+  },
+  {
+    "name": "deque(maxlen=100)",
+    "trans": [
+      "定长双端队列，满时自动丢弃旧元素"
+    ]
+  },
+  {
+    "name": "deque.popleft()",
+    "trans": [
+      "以O(1)复杂度弹出队首元素"
+    ]
+  },
+  {
+    "name": "deque.appendleft()",
+    "trans": [
+      "以O(1)复杂度在队首插入元素"
+    ]
+  },
+  {
+    "name": "namedtuple()",
+    "trans": [
+      "创建带字段名的轻量元组子类"
+    ]
+  },
+  {
+    "name": "OrderedDict.move_to_end()",
+    "trans": [
+      "将指定键移到有序字典首端或尾端"
+    ]
+  },
+  {
+    "name": "ChainMap()",
+    "trans": [
+      "将多个字典串联成单一查找视图"
+    ]
+  },
+  {
+    "name": "itertools.chain.from_iterable()",
+    "trans": [
+      "惰性展平一层嵌套的可迭代对象"
+    ]
+  },
+  {
+    "name": "itertools.product()",
+    "trans": [
+      "生成笛卡尔积，可替代嵌套循环"
+    ]
+  },
+  {
+    "name": "itertools.combinations()",
+    "trans": [
+      "生成不考虑顺序的r元组合"
+    ]
+  },
+  {
+    "name": "itertools.permutations()",
+    "trans": [
+      "生成考虑顺序的r元排列"
+    ]
+  },
+  {
+    "name": "itertools.groupby()",
+    "trans": [
+      "按键对相邻元素分组，通常需先排序"
+    ]
+  },
+  {
+    "name": "itertools.islice()",
+    "trans": [
+      "对任意迭代器做惰性切片"
+    ]
+  },
+  {
+    "name": "itertools.accumulate()",
+    "trans": [
+      "惰性计算累加或累积结果"
+    ]
+  },
+  {
+    "name": "itertools.zip_longest()",
+    "trans": [
+      "按最长序列打包，缺位用默认值填充"
+    ]
+  },
+  {
+    "name": "itertools.pairwise()",
+    "trans": [
+      "依次返回相邻元素对"
+    ]
+  },
+  {
+    "name": "itertools.cycle()",
+    "trans": [
+      "无限循环遍历可迭代对象"
+    ]
+  },
+  {
+    "name": "itertools.count(start=1)",
+    "trans": [
+      "从指定值开始无限递增计数"
+    ]
+  },
+  {
+    "name": "itertools.takewhile()",
+    "trans": [
+      "条件为真时持续取元素，否则停止"
+    ]
+  },
+  {
+    "name": "functools.lru_cache(maxsize=128)",
+    "trans": [
+      "按最近最少使用策略缓存函数结果"
+    ]
+  },
+  {
+    "name": "functools.cache",
+    "trans": [
+      "无容量上限的函数结果缓存装饰器"
+    ]
+  },
+  {
+    "name": "functools.cached_property",
+    "trans": [
+      "首次访问时计算并缓存的实例属性"
+    ]
+  },
+  {
+    "name": "functools.partial()",
+    "trans": [
+      "预绑定部分参数，生成新的可调用对象"
+    ]
+  },
+  {
+    "name": "functools.reduce()",
+    "trans": [
+      "用二元函数将序列累积为单个值"
+    ]
+  },
+  {
+    "name": "functools.wraps()",
+    "trans": [
+      "装饰器中保留原函数的名称与文档"
+    ]
+  },
+  {
+    "name": "functools.singledispatch",
+    "trans": [
+      "按首个参数类型分派的泛型函数"
+    ]
+  },
+  {
+    "name": "functools.total_ordering",
+    "trans": [
+      "根据部分比较方法补全其余比较方法"
+    ]
+  },
+  {
+    "name": "Path.glob()",
+    "trans": [
+      "按通配符模式匹配目录中的路径"
+    ]
+  },
+  {
+    "name": "Path.rglob()",
+    "trans": [
+      "递归匹配所有子目录中的路径"
+    ]
+  },
+  {
+    "name": "Path.read_text(encoding=\"utf-8\")",
+    "trans": [
+      "以UTF-8读取整个文本文件"
+    ]
+  },
+  {
+    "name": "Path.write_text()",
+    "trans": [
+      "将字符串写入文件并覆盖原内容"
+    ]
+  },
+  {
+    "name": "Path.read_bytes()",
+    "trans": [
+      "以字节形式读取整个文件"
+    ]
+  },
+  {
+    "name": "Path.mkdir(parents=True, exist_ok=True)",
+    "trans": [
+      "创建目录并自动补齐缺失的父目录"
+    ]
+  },
+  {
+    "name": "Path.exists()",
+    "trans": [
+      "检查路径指向的文件或目录是否存在"
+    ]
+  },
+  {
+    "name": "Path(__file__).resolve().parent",
+    "trans": [
+      "获取当前脚本所在目录的绝对路径"
+    ]
+  },
+  {
+    "name": "Path.with_suffix()",
+    "trans": [
+      "返回替换了扩展名的新路径"
+    ]
+  },
+  {
+    "name": "Path.iterdir()",
+    "trans": [
+      "遍历目录下的直接子项"
+    ]
+  },
+  {
+    "name": "@dataclass(frozen=True)",
+    "trans": [
+      "定义实例字段不可重新赋值的数据类"
+    ]
+  },
+  {
+    "name": "@dataclass(slots=True)",
+    "trans": [
+      "为数据类生成slots以节省内存"
+    ]
+  },
+  {
+    "name": "field(default_factory=list)",
+    "trans": [
+      "为每个实例生成独立的默认空列表"
+    ]
+  },
+  {
+    "name": "dataclasses.asdict()",
+    "trans": [
+      "将数据类实例递归转换为字典"
+    ]
+  },
+  {
+    "name": "dataclasses.replace()",
+    "trans": [
+      "复制数据类实例并替换指定字段"
+    ]
+  },
+  {
+    "name": "__post_init__()",
+    "trans": [
+      "数据类初始化后执行校验或派生计算"
+    ]
+  },
+  {
+    "name": "TypedDict",
+    "trans": [
+      "为字典的各个键声明值类型"
+    ]
+  },
+  {
+    "name": "typing.Protocol",
+    "trans": [
+      "定义结构化子类型接口，即鸭子类型"
+    ]
+  },
+  {
+    "name": "Literal[\"train\", \"eval\"]",
+    "trans": [
+      "限定取值只能是指定的字面量"
+    ]
+  },
+  {
+    "name": "Annotated[int, Field(gt=0)]",
+    "trans": [
+      "为类型附加校验约束等元数据"
+    ]
+  },
+  {
+    "name": "TypeVar(\"T\")",
+    "trans": [
+      "声明泛型类型变量以关联输入输出"
+    ]
+  },
+  {
+    "name": "asyncio.run()",
+    "trans": [
+      "启动事件循环并运行主协程"
+    ]
+  },
+  {
+    "name": "asyncio.gather()",
+    "trans": [
+      "并发执行多个协程并按序收集结果"
+    ]
+  },
+  {
+    "name": "asyncio.create_task()",
+    "trans": [
+      "将协程包装为任务并调度执行"
+    ]
+  },
+  {
+    "name": "asyncio.TaskGroup()",
+    "trans": [
+      "结构化并发任务组(3.11+)"
+    ]
+  },
+  {
+    "name": "asyncio.timeout()",
+    "trans": [
+      "异步超时上下文管理器(3.11+)"
+    ]
+  },
+  {
+    "name": "asyncio.wait_for()",
+    "trans": [
+      "限时等待协程，超时则取消"
+    ]
+  },
+  {
+    "name": "asyncio.as_completed()",
+    "trans": [
+      "按完成先后顺序迭代任务结果"
+    ]
+  },
+  {
+    "name": "asyncio.Semaphore()",
+    "trans": [
+      "信号量，限制协程并发数量"
+    ]
+  },
+  {
+    "name": "asyncio.Lock()",
+    "trans": [
+      "协程互斥锁，保护共享状态"
+    ]
+  },
+  {
+    "name": "asyncio.Queue()",
+    "trans": [
+      "协程安全的生产者消费者队列"
+    ]
+  },
+  {
+    "name": "asyncio.Event()",
+    "trans": [
+      "协程间的事件通知标志"
+    ]
+  },
+  {
+    "name": "asyncio.sleep()",
+    "trans": [
+      "非阻塞休眠并让出事件循环"
+    ]
+  },
+  {
+    "name": "asyncio.to_thread()",
+    "trans": [
+      "在线程中运行阻塞函数避免卡循环"
+    ]
+  },
+  {
+    "name": "asyncio.CancelledError",
+    "trans": [
+      "任务被取消时抛出的异常"
+    ]
+  },
+  {
+    "name": "async with",
+    "trans": [
+      "进入和退出异步上下文管理器"
+    ]
+  },
+  {
+    "name": "async for",
+    "trans": [
+      "遍历异步迭代器或异步生成器"
+    ]
+  },
+  {
+    "name": "ThreadPoolExecutor()",
+    "trans": [
+      "线程池，适合IO密集型任务"
+    ]
+  },
+  {
+    "name": "ProcessPoolExecutor()",
+    "trans": [
+      "进程池，适合CPU密集型任务"
+    ]
+  },
+  {
+    "name": "executor.submit()",
+    "trans": [
+      "提交任务到池中并返回Future"
+    ]
+  },
+  {
+    "name": "executor.map()",
+    "trans": [
+      "池中并行映射函数并按序返回"
+    ]
+  },
+  {
+    "name": "threading.Lock()",
+    "trans": [
+      "线程互斥锁，防止竞态条件"
+    ]
+  },
+  {
+    "name": "multiprocessing.Process()",
+    "trans": [
+      "创建独立子进程执行函数"
+    ]
+  },
+  {
+    "name": "contextlib.contextmanager",
+    "trans": [
+      "用生成器定义上下文管理器"
+    ]
+  },
+  {
+    "name": "contextlib.asynccontextmanager",
+    "trans": [
+      "用异步生成器定义异步上下文管理器"
+    ]
+  },
+  {
+    "name": "contextlib.suppress()",
+    "trans": [
+      "在代码块内忽略指定异常"
+    ]
+  },
+  {
+    "name": "__enter__()",
+    "trans": [
+      "上下文管理器的进入方法"
+    ]
+  },
+  {
+    "name": "subprocess.run()",
+    "trans": [
+      "运行外部命令并等待其结束"
+    ]
+  },
+  {
+    "name": "subprocess.Popen()",
+    "trans": [
+      "启动子进程并灵活控制输入输出"
+    ]
+  },
+  {
+    "name": "shutil.which()",
+    "trans": [
+      "查找可执行命令的完整路径"
+    ]
+  },
+  {
+    "name": "shutil.rmtree()",
+    "trans": [
+      "递归删除整个目录树"
+    ]
+  },
+  {
+    "name": "Path.resolve()",
+    "trans": [
+      "返回解析符号链接后的绝对路径"
+    ]
+  },
+  {
+    "name": "Path.unlink(missing_ok=True)",
+    "trans": [
+      "删除文件，不存在时不报错"
+    ]
+  },
+  {
+    "name": "tempfile.TemporaryDirectory()",
+    "trans": [
+      "创建自动清理的临时目录"
+    ]
+  },
+  {
+    "name": "os.environ.get()",
+    "trans": [
+      "读取环境变量，可给默认值"
+    ]
+  },
+  {
+    "name": "argparse.ArgumentParser()",
+    "trans": [
+      "构建命令行参数解析器"
+    ]
+  },
+  {
+    "name": "logging.getLogger()",
+    "trans": [
+      "获取指定名称的日志记录器"
+    ]
+  },
+  {
+    "name": "logging.basicConfig()",
+    "trans": [
+      "配置日志级别与输出格式"
+    ]
+  },
+  {
+    "name": "logger.exception()",
+    "trans": [
+      "记录错误日志并附带异常堆栈"
+    ]
+  },
+  {
+    "name": "json.loads()",
+    "trans": [
+      "将JSON字符串解析为Python对象"
+    ]
+  },
+  {
+    "name": "json.dumps()",
+    "trans": [
+      "将Python对象序列化为JSON串"
+    ]
+  },
+  {
+    "name": "re.sub()",
+    "trans": [
+      "按正则表达式替换匹配文本"
+    ]
+  },
+  {
+    "name": "re.compile()",
+    "trans": [
+      "预编译正则表达式以便复用"
+    ]
+  },
+  {
+    "name": "operator.itemgetter()",
+    "trans": [
+      "构造按索引或键提取元素的可调用对象"
+    ]
+  },
+  {
+    "name": "time.perf_counter()",
+    "trans": [
+      "高精度计时器，用于性能测量"
+    ]
+  },
+  {
+    "name": "pytest.fixture",
+    "trans": [
+      "定义可复用的测试前置资源"
+    ]
+  },
+  {
+    "name": "pytest.mark.parametrize",
+    "trans": [
+      "用多组参数重复运行同一测试"
+    ]
+  },
+  {
+    "name": "pytest.raises()",
+    "trans": [
+      "断言代码块抛出指定异常"
+    ]
+  },
+  {
+    "name": "monkeypatch.setattr()",
+    "trans": [
+      "测试中临时替换属性或函数"
+    ]
+  },
+  {
+    "name": "unittest.mock.patch()",
+    "trans": [
+      "临时用模拟对象替换目标"
+    ]
+  },
+  {
+    "name": "AsyncMock()",
+    "trans": [
+      "可被await的异步模拟对象"
+    ]
+  },
+  {
+    "name": "np.array()",
+    "trans": [
+      "从列表等数据创建多维数组"
+    ]
+  },
+  {
+    "name": "np.asarray()",
+    "trans": [
+      "转为数组，尽量避免复制数据"
+    ]
+  },
+  {
+    "name": "np.zeros()",
+    "trans": [
+      "创建指定形状的全零数组"
+    ]
+  },
+  {
+    "name": "np.ones()",
+    "trans": [
+      "创建指定形状的全一数组"
+    ]
+  },
+  {
+    "name": "np.full()",
+    "trans": [
+      "创建用指定值填充的数组"
+    ]
+  },
+  {
+    "name": "np.empty()",
+    "trans": [
+      "创建未初始化的数组"
+    ]
+  },
+  {
+    "name": "np.zeros_like()",
+    "trans": [
+      "按已有数组的形状创建全零数组"
+    ]
+  },
+  {
+    "name": "np.eye()",
+    "trans": [
+      "创建对角线为一的单位矩阵"
+    ]
+  },
+  {
+    "name": "np.arange()",
+    "trans": [
+      "按固定步长生成等差序列"
+    ]
+  },
+  {
+    "name": "np.linspace()",
+    "trans": [
+      "在区间内生成指定个数的等距值"
+    ]
+  },
+  {
+    "name": "np.random.default_rng()",
+    "trans": [
+      "创建新式随机数生成器"
+    ]
+  },
+  {
+    "name": "rng.integers()",
+    "trans": [
+      "生成指定范围内的随机整数"
+    ]
+  },
+  {
+    "name": "rng.standard_normal()",
+    "trans": [
+      "生成标准正态分布随机数"
+    ]
+  },
+  {
+    "name": "arr.astype()",
+    "trans": [
+      "转换数组元素的数据类型"
+    ]
+  },
+  {
+    "name": "arr.reshape(-1, 1)",
+    "trans": [
+      "变形为单列，行数自动推断"
+    ]
+  },
+  {
+    "name": "np.reshape()",
+    "trans": [
+      "不改变数据地调整数组形状"
+    ]
+  },
+  {
+    "name": "arr.ravel()",
+    "trans": [
+      "展平为一维，尽量返回视图"
+    ]
+  },
+  {
+    "name": "arr.flatten()",
+    "trans": [
+      "展平为一维并返回副本"
+    ]
+  },
+  {
+    "name": "arr.T",
+    "trans": [
+      "数组转置，反转各轴顺序"
+    ]
+  },
+  {
+    "name": "np.transpose()",
+    "trans": [
+      "按指定顺序重排数组的轴"
+    ]
+  },
+  {
+    "name": "np.expand_dims()",
+    "trans": [
+      "在指定位置插入长度为一的轴"
+    ]
+  },
+  {
+    "name": "np.squeeze()",
+    "trans": [
+      "移除长度为一的维度"
+    ]
+  },
+  {
+    "name": "arr[:, np.newaxis]",
+    "trans": [
+      "新增一个轴，常用于广播对齐"
+    ]
+  },
+  {
+    "name": "arr[..., -1]",
+    "trans": [
+      "用省略号选取最后一轴末元素"
+    ]
+  },
+  {
+    "name": "arr[arr > 0]",
+    "trans": [
+      "布尔索引筛选出正数元素"
+    ]
+  },
+  {
+    "name": "np.broadcast_to()",
+    "trans": [
+      "将数组广播为目标形状的只读视图"
+    ]
+  },
+  {
+    "name": "np.concatenate()",
+    "trans": [
+      "沿现有轴拼接多个数组"
+    ]
+  },
+  {
+    "name": "np.stack()",
+    "trans": [
+      "沿新轴堆叠多个数组"
+    ]
+  },
+  {
+    "name": "np.vstack()",
+    "trans": [
+      "按垂直方向（行）堆叠数组"
+    ]
+  },
+  {
+    "name": "np.hstack()",
+    "trans": [
+      "按水平方向（列）堆叠数组"
+    ]
+  },
+  {
+    "name": "np.split()",
+    "trans": [
+      "沿指定轴分割为多个子数组"
+    ]
+  },
+  {
+    "name": "np.where()",
+    "trans": [
+      "按条件从两组值中逐元素选择"
+    ]
+  },
+  {
+    "name": "np.nonzero()",
+    "trans": [
+      "返回非零元素的索引"
+    ]
+  },
+  {
+    "name": "np.argmax()",
+    "trans": [
+      "返回最大值所在的索引"
+    ]
+  },
+  {
+    "name": "np.argsort()",
+    "trans": [
+      "返回使数组有序的索引"
+    ]
+  },
+  {
+    "name": "np.take_along_axis()",
+    "trans": [
+      "按索引数组沿指定轴取值"
+    ]
+  },
+  {
+    "name": "np.unique()",
+    "trans": [
+      "返回排序后的不重复元素"
+    ]
+  },
+  {
+    "name": "np.sum(axis=0)",
+    "trans": [
+      "沿第零轴求和，即按列汇总"
+    ]
+  },
+  {
+    "name": "np.mean()",
+    "trans": [
+      "计算数组的算术平均值"
+    ]
+  },
+  {
+    "name": "np.std()",
+    "trans": [
+      "计算数组的标准差"
+    ]
+  },
+  {
+    "name": "np.cumsum()",
+    "trans": [
+      "计算元素的累积和"
+    ]
+  },
+  {
+    "name": "np.clip()",
+    "trans": [
+      "将数值限制在给定上下界内"
+    ]
+  },
+  {
+    "name": "np.isnan()",
+    "trans": [
+      "逐元素判断是否为缺失值NaN"
+    ]
+  },
+  {
+    "name": "np.nan_to_num()",
+    "trans": [
+      "将NaN和无穷大替换为有限数"
+    ]
+  },
+  {
+    "name": "np.allclose()",
+    "trans": [
+      "判断两数组是否在容差内相等"
+    ]
+  },
+  {
+    "name": "np.einsum()",
+    "trans": [
+      "用爱因斯坦求和约定做张量运算"
+    ]
+  },
+  {
+    "name": "np.matmul()",
+    "trans": [
+      "矩阵乘法，支持批量广播"
+    ]
+  },
+  {
+    "name": "np.linalg.norm()",
+    "trans": [
+      "计算向量或矩阵的范数"
+    ]
+  },
+  {
+    "name": "np.linalg.solve()",
+    "trans": [
+      "求解线性方程组"
+    ]
+  },
+  {
+    "name": "np.linalg.svd()",
+    "trans": [
+      "对矩阵做奇异值分解"
+    ]
+  },
+  {
+    "name": "pd.read_csv()",
+    "trans": [
+      "读取CSV文件为DataFrame"
+    ]
+  },
+  {
+    "name": "pd.read_parquet()",
+    "trans": [
+      "读取Parquet列式存储文件"
+    ]
+  },
+  {
+    "name": "pd.read_sql()",
+    "trans": [
+      "执行SQL查询并读入DataFrame"
+    ]
+  },
+  {
+    "name": "pd.read_json()",
+    "trans": [
+      "读取JSON数据为DataFrame"
+    ]
+  },
+  {
+    "name": "df.to_parquet()",
+    "trans": [
+      "将DataFrame写入Parquet文件"
+    ]
+  },
+  {
+    "name": "df.to_csv(index=False)",
+    "trans": [
+      "导出CSV且不写入行索引"
+    ]
+  },
+  {
+    "name": "df.head()",
+    "trans": [
+      "查看前几行数据，默认5行"
+    ]
+  },
+  {
+    "name": "df.info()",
+    "trans": [
+      "查看列类型、非空数与内存占用"
+    ]
+  },
+  {
+    "name": "df.describe()",
+    "trans": [
+      "生成数值列的描述性统计"
+    ]
+  },
+  {
+    "name": "df.loc[]",
+    "trans": [
+      "按标签或布尔条件选取行列"
+    ]
+  },
+  {
+    "name": "df.iloc[]",
+    "trans": [
+      "按整数位置选取行列"
+    ]
+  },
+  {
+    "name": "df.query()",
+    "trans": [
+      "用字符串表达式筛选行"
+    ]
+  },
+  {
+    "name": "df.isin()",
+    "trans": [
+      "判断元素是否在给定集合中"
+    ]
+  },
+  {
+    "name": "df.assign()",
+    "trans": [
+      "新增或覆盖列并返回新对象"
+    ]
+  },
+  {
+    "name": "df.rename(columns={})",
+    "trans": [
+      "按映射重命名列"
+    ]
+  },
+  {
+    "name": "df.drop(columns=[])",
+    "trans": [
+      "删除指定的列"
+    ]
+  },
+  {
+    "name": "df.astype()",
+    "trans": [
+      "转换列的数据类型"
+    ]
+  },
+  {
+    "name": "df.sort_values()",
+    "trans": [
+      "按指定列的值排序"
+    ]
+  },
+  {
+    "name": "df.reset_index()",
+    "trans": [
+      "重置索引，原索引可转为列"
+    ]
+  },
+  {
+    "name": "df.set_index()",
+    "trans": [
+      "将指定列设为行索引"
+    ]
+  },
+  {
+    "name": "df.drop_duplicates()",
+    "trans": [
+      "删除重复行"
+    ]
+  },
+  {
+    "name": "df.dropna()",
+    "trans": [
+      "删除含缺失值的行或列"
+    ]
+  },
+  {
+    "name": "df.fillna()",
+    "trans": [
+      "用指定值填充缺失值"
+    ]
+  },
+  {
+    "name": "df.ffill()",
+    "trans": [
+      "用前一个有效值向后填充"
+    ]
+  },
+  {
+    "name": "df.isna().sum()",
+    "trans": [
+      "统计每列缺失值数量"
+    ]
+  },
+  {
+    "name": "df.groupby()",
+    "trans": [
+      "按键分组以便聚合或变换"
+    ]
+  },
+  {
+    "name": "df.agg()",
+    "trans": [
+      "对列应用一个或多个聚合函数"
+    ]
+  },
+  {
+    "name": "df.groupby().agg()",
+    "trans": [
+      "分组后执行多种聚合统计"
+    ]
+  },
+  {
+    "name": "df.groupby().transform()",
+    "trans": [
+      "分组计算并按原行数对齐返回"
+    ]
+  },
+  {
+    "name": "df.value_counts()",
+    "trans": [
+      "统计唯一行组合的出现次数"
+    ]
+  },
+  {
+    "name": "df.nunique()",
+    "trans": [
+      "统计每列唯一值个数"
+    ]
+  },
+  {
+    "name": "df.nlargest()",
+    "trans": [
+      "取指定列最大的前N行"
+    ]
+  },
+  {
+    "name": "df.merge()",
+    "trans": [
+      "按键做SQL风格的表连接"
+    ]
+  },
+  {
+    "name": "pd.concat()",
+    "trans": [
+      "沿行或列方向拼接多个对象"
+    ]
+  },
+  {
+    "name": "df.join()",
+    "trans": [
+      "主要按索引连接另一张表"
+    ]
+  },
+  {
+    "name": "pd.merge_asof()",
+    "trans": [
+      "按最近键匹配的近似连接"
+    ]
+  },
+  {
+    "name": "df.pivot_table()",
+    "trans": [
+      "创建支持聚合的数据透视表"
+    ]
+  },
+  {
+    "name": "df.melt()",
+    "trans": [
+      "将宽表逆透视为长表"
+    ]
+  },
+  {
+    "name": "df.explode()",
+    "trans": [
+      "将列表元素展开为多行"
+    ]
+  },
+  {
+    "name": "df.apply()",
+    "trans": [
+      "沿行或列应用自定义函数"
+    ]
+  },
+  {
+    "name": "df.map()",
+    "trans": [
+      "对DataFrame逐元素应用函数"
+    ]
+  },
+  {
+    "name": "df.pipe()",
+    "trans": [
+      "链式调用接收整表的函数"
+    ]
+  },
+  {
+    "name": "pd.cut()",
+    "trans": [
+      "按区间边界将数值分箱"
+    ]
+  },
+  {
+    "name": "pd.to_datetime()",
+    "trans": [
+      "将数据解析为日期时间类型"
+    ]
+  },
+  {
+    "name": "pd.date_range()",
+    "trans": [
+      "生成固定频率的日期序列"
+    ]
+  },
+  {
+    "name": "df.resample()",
+    "trans": [
+      "按时间频率对时序数据重采样"
+    ]
+  },
+  {
+    "name": "df.rolling().mean()",
+    "trans": [
+      "计算滑动窗口移动平均"
+    ]
+  },
+  {
+    "name": "df.shift()",
+    "trans": [
+      "将数据按周期平移，用于滞后值"
+    ]
+  },
+  {
+    "name": "df.pct_change()",
+    "trans": [
+      "计算相对前期的变化比例"
+    ]
+  },
+  {
+    "name": "s.dt.tz_convert()",
+    "trans": [
+      "将时区感知序列转换到目标时区"
+    ]
+  },
+  {
+    "name": "torch.tensor()",
+    "trans": [
+      "从数据创建张量（复制数据）"
+    ]
+  },
+  {
+    "name": "torch.from_numpy()",
+    "trans": [
+      "由NumPy数组创建张量（共享内存）"
+    ]
+  },
+  {
+    "name": "torch.zeros()",
+    "trans": [
+      "创建指定形状的全零张量"
+    ]
+  },
+  {
+    "name": "torch.randn()",
+    "trans": [
+      "生成标准正态分布随机张量"
+    ]
+  },
+  {
+    "name": "torch.arange()",
+    "trans": [
+      "生成等差序列一维张量"
+    ]
+  },
+  {
+    "name": "torch.cat()",
+    "trans": [
+      "沿已有维度拼接多个张量"
+    ]
+  },
+  {
+    "name": "torch.stack()",
+    "trans": [
+      "沿新维度堆叠多个张量"
+    ]
+  },
+  {
+    "name": "tensor.view()",
+    "trans": [
+      "改变形状并共享底层数据"
+    ]
+  },
+  {
+    "name": "tensor.reshape()",
+    "trans": [
+      "改变形状，必要时复制数据"
+    ]
+  },
+  {
+    "name": "tensor.permute()",
+    "trans": [
+      "按给定顺序重排所有维度"
+    ]
+  },
+  {
+    "name": "tensor.transpose()",
+    "trans": [
+      "交换张量的两个维度"
+    ]
+  },
+  {
+    "name": "tensor.unsqueeze()",
+    "trans": [
+      "在指定位置插入长度为1的维度"
+    ]
+  },
+  {
+    "name": "tensor.squeeze()",
+    "trans": [
+      "移除长度为1的维度"
+    ]
+  },
+  {
+    "name": "tensor.to(device)",
+    "trans": [
+      "将张量移动到指定设备"
+    ]
+  },
+  {
+    "name": "torch.cuda.is_available()",
+    "trans": [
+      "检查CUDA GPU是否可用"
+    ]
+  },
+  {
+    "name": "torch.manual_seed()",
+    "trans": [
+      "设置随机种子以便复现结果"
+    ]
+  },
+  {
+    "name": "torch.einsum()",
+    "trans": [
+      "用爱因斯坦求和记号做张量运算"
+    ]
+  },
+  {
+    "name": "torch.matmul()",
+    "trans": [
+      "矩阵乘法，支持批量广播"
+    ]
+  },
+  {
+    "name": "tensor.masked_fill()",
+    "trans": [
+      "按布尔掩码将元素填充为指定值"
+    ]
+  },
+  {
+    "name": "torch.topk()",
+    "trans": [
+      "返回最大的k个值及其索引"
+    ]
+  },
+  {
+    "name": "tensor.item()",
+    "trans": [
+      "将单元素张量转为Python数值"
+    ]
+  },
+  {
+    "name": "tensor.detach()",
+    "trans": [
+      "从计算图分离，停止梯度追踪"
+    ]
+  },
+  {
+    "name": "tensor.requires_grad_()",
+    "trans": [
+      "原地设置是否需要计算梯度"
+    ]
+  },
+  {
+    "name": "loss.backward()",
+    "trans": [
+      "反向传播，计算并累积梯度"
+    ]
+  },
+  {
+    "name": "torch.no_grad()",
+    "trans": [
+      "上下文内禁用梯度计算"
+    ]
+  },
+  {
+    "name": "torch.inference_mode()",
+    "trans": [
+      "推理模式，比no_grad开销更低"
+    ]
+  },
+  {
+    "name": "nn.Module",
+    "trans": [
+      "所有神经网络模块的基类"
+    ]
+  },
+  {
+    "name": "nn.Linear()",
+    "trans": [
+      "全连接线性变换层"
+    ]
+  },
+  {
+    "name": "nn.Embedding()",
+    "trans": [
+      "将整数索引映射为稠密向量"
+    ]
+  },
+  {
+    "name": "nn.Conv2d()",
+    "trans": [
+      "二维卷积层，常用于图像"
+    ]
+  },
+  {
+    "name": "nn.LayerNorm()",
+    "trans": [
+      "层归一化，常用于Transformer"
+    ]
+  },
+  {
+    "name": "nn.Dropout()",
+    "trans": [
+      "训练时随机置零以抑制过拟合"
+    ]
+  },
+  {
+    "name": "nn.Sequential()",
+    "trans": [
+      "按顺序串联多个模块的容器"
+    ]
+  },
+  {
+    "name": "nn.ModuleList()",
+    "trans": [
+      "注册子模块的列表容器"
+    ]
+  },
+  {
+    "name": "nn.Parameter()",
+    "trans": [
+      "将张量注册为可学习参数"
+    ]
+  },
+  {
+    "name": "nn.MultiheadAttention()",
+    "trans": [
+      "多头注意力机制层"
+    ]
+  },
+  {
+    "name": "F.scaled_dot_product_attention()",
+    "trans": [
+      "缩放点积注意力，支持高效内核"
+    ]
+  },
+  {
+    "name": "F.cross_entropy()",
+    "trans": [
+      "接收logits计算交叉熵损失"
+    ]
+  },
+  {
+    "name": "F.softmax()",
+    "trans": [
+      "沿指定维度归一化为概率分布"
+    ]
+  },
+  {
+    "name": "torch.optim.AdamW()",
+    "trans": [
+      "解耦权重衰减的Adam优化器"
+    ]
+  },
+  {
+    "name": "optimizer.zero_grad()",
+    "trans": [
+      "清除上一步累积的梯度"
+    ]
+  },
+  {
+    "name": "optimizer.step()",
+    "trans": [
+      "根据梯度更新模型参数"
+    ]
+  },
+  {
+    "name": "clip_grad_norm_()",
+    "trans": [
+      "按总范数裁剪梯度防止爆炸"
+    ]
+  },
+  {
+    "name": "DataLoader()",
+    "trans": [
+      "按批次加载数据，支持多进程"
+    ]
+  },
+  {
+    "name": "model.train()",
+    "trans": [
+      "切换到训练模式"
+    ]
+  },
+  {
+    "name": "model.eval()",
+    "trans": [
+      "切换到评估模式"
+    ]
+  },
+  {
+    "name": "model.state_dict()",
+    "trans": [
+      "获取参数和缓冲区的状态字典"
+    ]
+  },
+  {
+    "name": "model.load_state_dict()",
+    "trans": [
+      "从状态字典加载模型权重"
+    ]
+  },
+  {
+    "name": "torch.compile()",
+    "trans": [
+      "编译模型以加速训练和推理"
+    ]
+  },
+  {
+    "name": "torch.autocast()",
+    "trans": [
+      "自动混合精度计算上下文"
+    ]
+  },
+  {
+    "name": "FastAPI()",
+    "trans": [
+      "创建 FastAPI 应用实例"
+    ]
+  },
+  {
+    "name": "APIRouter()",
+    "trans": [
+      "创建路由分组以拆分接口模块"
+    ]
+  },
+  {
+    "name": "app.include_router()",
+    "trans": [
+      "将子路由挂载到主应用"
+    ]
+  },
+  {
+    "name": "@app.get()",
+    "trans": [
+      "注册处理 GET 请求的路由"
+    ]
+  },
+  {
+    "name": "@app.post()",
+    "trans": [
+      "注册处理 POST 请求的路由"
+    ]
+  },
+  {
+    "name": "Depends()",
+    "trans": [
+      "声明依赖注入项"
+    ]
+  },
+  {
+    "name": "HTTPException()",
+    "trans": [
+      "抛出带状态码的 HTTP 错误"
+    ]
+  },
+  {
+    "name": "BackgroundTasks",
+    "trans": [
+      "响应发送后执行的后台任务"
+    ]
+  },
+  {
+    "name": "background_tasks.add_task()",
+    "trans": [
+      "向后台任务队列添加函数"
+    ]
+  },
+  {
+    "name": "StreamingResponse()",
+    "trans": [
+      "流式返回响应内容"
+    ]
+  },
+  {
+    "name": "JSONResponse()",
+    "trans": [
+      "返回自定义 JSON 响应"
+    ]
+  },
+  {
+    "name": "Query()",
+    "trans": [
+      "声明查询参数及校验规则"
+    ]
+  },
+  {
+    "name": "Path()",
+    "trans": [
+      "声明并校验 FastAPI 路径参数"
+    ]
+  },
+  {
+    "name": "Body()",
+    "trans": [
+      "声明请求体参数"
+    ]
+  },
+  {
+    "name": "Header()",
+    "trans": [
+      "从请求头中提取参数"
+    ]
+  },
+  {
+    "name": "UploadFile",
+    "trans": [
+      "接收上传文件的类型"
+    ]
+  },
+  {
+    "name": "CORSMiddleware",
+    "trans": [
+      "处理跨域请求的中间件"
+    ]
+  },
+  {
+    "name": "app.add_middleware()",
+    "trans": [
+      "为应用添加中间件"
+    ]
+  },
+  {
+    "name": "@app.exception_handler()",
+    "trans": [
+      "注册全局异常处理函数"
+    ]
+  },
+  {
+    "name": "app.dependency_overrides",
+    "trans": [
+      "测试时替换依赖项的字典"
+    ]
+  },
+  {
+    "name": "OAuth2PasswordBearer()",
+    "trans": [
+      "从请求中提取 Bearer 令牌"
+    ]
+  },
+  {
+    "name": "BaseModel",
+    "trans": [
+      "Pydantic 数据模型基类"
+    ]
+  },
+  {
+    "name": "Field()",
+    "trans": [
+      "配置字段默认值与约束"
+    ]
+  },
+  {
+    "name": "@field_validator()",
+    "trans": [
+      "定义单个或多个字段的校验器"
+    ]
+  },
+  {
+    "name": "@model_validator()",
+    "trans": [
+      "定义整个模型级别的校验器"
+    ]
+  },
+  {
+    "name": "@computed_field",
+    "trans": [
+      "将计算属性纳入序列化输出"
+    ]
+  },
+  {
+    "name": "ConfigDict()",
+    "trans": [
+      "配置 Pydantic 模型行为"
+    ]
+  },
+  {
+    "name": "model_dump()",
+    "trans": [
+      "将模型实例转换为字典"
+    ]
+  },
+  {
+    "name": "model_dump_json()",
+    "trans": [
+      "将模型序列化为 JSON 字符串"
+    ]
+  },
+  {
+    "name": "model_validate()",
+    "trans": [
+      "校验对象数据并创建模型实例"
+    ]
+  },
+  {
+    "name": "model_validate_json()",
+    "trans": [
+      "解析并校验 JSON 字符串"
+    ]
+  },
+  {
+    "name": "model_json_schema()",
+    "trans": [
+      "生成模型的 JSON Schema"
+    ]
+  },
+  {
+    "name": "model_copy()",
+    "trans": [
+      "复制模型并可更新部分字段"
+    ]
+  },
+  {
+    "name": "TypeAdapter()",
+    "trans": [
+      "校验任意类型而无需定义模型"
+    ]
+  },
+  {
+    "name": "BaseSettings",
+    "trans": [
+      "从环境变量加载应用配置"
+    ]
+  },
+  {
+    "name": "SecretStr",
+    "trans": [
+      "打印时自动脱敏的字符串类型"
+    ]
+  },
+  {
+    "name": "httpx.AsyncClient()",
+    "trans": [
+      "创建异步 HTTP 客户端"
+    ]
+  },
+  {
+    "name": "response.raise_for_status()",
+    "trans": [
+      "遇到错误状态码时抛出异常"
+    ]
+  },
+  {
+    "name": "client.stream()",
+    "trans": [
+      "以流式方式发起 HTTP 请求"
+    ]
+  },
+  {
+    "name": "response.aiter_lines()",
+    "trans": [
+      "异步逐行读取流式响应"
+    ]
+  },
+  {
+    "name": "httpx.Timeout()",
+    "trans": [
+      "精细配置请求超时时间"
+    ]
+  },
+  {
+    "name": "AsyncOpenAI()",
+    "trans": [
+      "创建 OpenAI 异步客户端"
+    ]
+  },
+  {
+    "name": "client.chat.completions.create()",
+    "trans": [
+      "调用聊天补全接口生成回复"
+    ]
+  },
+  {
+    "name": "client.responses.create()",
+    "trans": [
+      "调用 Responses API 生成回复"
+    ]
+  },
+  {
+    "name": "client.messages.create()",
+    "trans": [
+      "调用 AI 模型消息生成接口"
+    ]
+  },
+  {
+    "name": "uvicorn.run()",
+    "trans": [
+      "在代码中启动 ASGI 服务器"
+    ]
+  },
+  {
+    "name": "uv pip install",
+    "trans": [
+      "使用 uv 快速安装依赖包"
+    ]
+  },
+  {
+    "name": "ruff check --fix",
+    "trans": [
+      "检查代码并自动修复问题"
+    ]
+  },
+  {
+    "name": "train_test_split()",
+    "trans": [
+      "将数据随机划分为训练集和测试集"
+    ]
+  },
+  {
+    "name": "StandardScaler()",
+    "trans": [
+      "按均值和标准差对特征做标准化"
+    ]
+  },
+  {
+    "name": "MinMaxScaler()",
+    "trans": [
+      "将特征线性缩放到指定区间"
+    ]
+  },
+  {
+    "name": "OneHotEncoder()",
+    "trans": [
+      "将类别特征转换为独热编码"
+    ]
+  },
+  {
+    "name": "SimpleImputer()",
+    "trans": [
+      "用均值、中位数等填补缺失值"
+    ]
+  },
+  {
+    "name": "ColumnTransformer()",
+    "trans": [
+      "对不同列分别应用不同预处理"
+    ]
+  },
+  {
+    "name": "Pipeline()",
+    "trans": [
+      "串联预处理步骤与模型为流水线"
+    ]
+  },
+  {
+    "name": "make_pipeline()",
+    "trans": [
+      "自动命名步骤并快速构建流水线"
+    ]
+  },
+  {
+    "name": "fit_transform()",
+    "trans": [
+      "拟合转换器并立即转换数据"
+    ]
+  },
+  {
+    "name": "model.fit()",
+    "trans": [
+      "用训练数据拟合模型参数"
+    ]
+  },
+  {
+    "name": "model.predict()",
+    "trans": [
+      "用训练好的模型预测结果"
+    ]
+  },
+  {
+    "name": "model.predict_proba()",
+    "trans": [
+      "输出每个类别的预测概率"
+    ]
+  },
+  {
+    "name": "LogisticRegression()",
+    "trans": [
+      "逻辑回归分类器，常作基线模型"
+    ]
+  },
+  {
+    "name": "RandomForestClassifier()",
+    "trans": [
+      "随机森林分类器，集成多棵决策树"
+    ]
+  },
+  {
+    "name": "HistGradientBoostingClassifier()",
+    "trans": [
+      "基于直方图的快速梯度提升分类器"
+    ]
+  },
+  {
+    "name": "KMeans()",
+    "trans": [
+      "K均值聚类，划分为K个簇"
+    ]
+  },
+  {
+    "name": "PCA()",
+    "trans": [
+      "主成分分析，用于线性降维"
+    ]
+  },
+  {
+    "name": "TfidfVectorizer()",
+    "trans": [
+      "将文本转换为TF-IDF特征矩阵"
+    ]
+  },
+  {
+    "name": "cross_val_score()",
+    "trans": [
+      "交叉验证并返回每折得分"
+    ]
+  },
+  {
+    "name": "StratifiedKFold()",
+    "trans": [
+      "保持类别比例的K折划分器"
+    ]
+  },
+  {
+    "name": "GridSearchCV()",
+    "trans": [
+      "网格穷举搜索最优超参数"
+    ]
+  },
+  {
+    "name": "RandomizedSearchCV()",
+    "trans": [
+      "随机采样搜索最优超参数"
+    ]
+  },
+  {
+    "name": "classification_report()",
+    "trans": [
+      "汇总精确率、召回率和F1分数"
+    ]
+  },
+  {
+    "name": "confusion_matrix()",
+    "trans": [
+      "计算混淆矩阵以分析分类错误"
+    ]
+  },
+  {
+    "name": "accuracy_score()",
+    "trans": [
+      "计算预测正确样本所占比例"
+    ]
+  },
+  {
+    "name": "f1_score()",
+    "trans": [
+      "计算精确率与召回率的调和平均"
+    ]
+  },
+  {
+    "name": "roc_auc_score()",
+    "trans": [
+      "计算ROC曲线下面积AUC"
+    ]
+  },
+  {
+    "name": "mean_squared_error()",
+    "trans": [
+      "计算回归预测的均方误差"
+    ]
+  },
+  {
+    "name": "r2_score()",
+    "trans": [
+      "计算回归模型的决定系数R方"
+    ]
+  },
+  {
+    "name": "joblib.dump()",
+    "trans": [
+      "将训练好的模型序列化到文件"
+    ]
+  },
+  {
+    "name": "AutoTokenizer.from_pretrained()",
+    "trans": [
+      "按模型名称加载对应的分词器"
+    ]
+  },
+  {
+    "name": "AutoModelForCausalLM",
+    "trans": [
+      "自动加载因果语言模型的类"
+    ]
+  },
+  {
+    "name": "AutoModelForSequenceClassification",
+    "trans": [
+      "自动加载序列分类模型的类"
+    ]
+  },
+  {
+    "name": "AutoConfig.from_pretrained()",
+    "trans": [
+      "仅加载预训练模型的配置信息"
+    ]
+  },
+  {
+    "name": "model.generate()",
+    "trans": [
+      "根据输入自回归生成文本序列"
+    ]
+  },
+  {
+    "name": "tokenizer.apply_chat_template()",
+    "trans": [
+      "按模型对话模板格式化多轮消息"
+    ]
+  },
+  {
+    "name": "tokenizer.batch_decode()",
+    "trans": [
+      "将一批token ID解码为文本"
+    ]
+  },
+  {
+    "name": "pipeline(\"text-generation\")",
+    "trans": [
+      "创建开箱即用的文本生成管道"
+    ]
+  },
+  {
+    "name": "model.save_pretrained()",
+    "trans": [
+      "将模型权重和配置保存到目录"
+    ]
+  },
+  {
+    "name": "model.push_to_hub()",
+    "trans": [
+      "将模型上传到Hugging Face Hub"
+    ]
+  },
+  {
+    "name": "TrainingArguments()",
+    "trans": [
+      "配置训练轮数、批大小等参数"
+    ]
+  },
+  {
+    "name": "trainer.train()",
+    "trans": [
+      "启动Trainer的模型训练循环"
+    ]
+  },
+  {
+    "name": "DataCollatorWithPadding()",
+    "trans": [
+      "组批时将样本动态填充到等长"
+    ]
+  },
+  {
+    "name": "BitsAndBytesConfig()",
+    "trans": [
+      "配置模型的8位或4位量化加载"
+    ]
+  },
+  {
+    "name": "load_dataset()",
+    "trans": [
+      "从Hub或本地文件加载数据集"
+    ]
+  },
+  {
+    "name": "Dataset.map()",
+    "trans": [
+      "对数据集逐条或批量应用函数"
+    ]
+  },
+  {
+    "name": "Dataset.filter()",
+    "trans": [
+      "按条件函数筛选数据集样本"
+    ]
+  },
+  {
+    "name": "Dataset.from_pandas()",
+    "trans": [
+      "将Pandas数据框转为数据集"
+    ]
+  },
+  {
+    "name": "evaluate.load()",
+    "trans": [
+      "按名称加载评估指标模块"
+    ]
+  },
+  {
+    "name": "metric.compute()",
+    "trans": [
+      "根据预测与参考值计算指标结果"
+    ]
+  }
+]

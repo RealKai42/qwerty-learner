@@ -1,0 +1,3856 @@
+[
+  {
+    "name": "boarding pass",
+    "trans": [
+      "登机牌"
+    ],
+    "usphone": "ˈbɔːrdɪŋ pæs",
+    "ukphone": "ˈbɔːdɪŋ pɑːs"
+  },
+  {
+    "name": "check-in counter",
+    "trans": [
+      "值机柜台"
+    ],
+    "usphone": "ˈtʃɛk ɪn ˌkaʊntər",
+    "ukphone": "ˈtʃɛk ɪn ˌkaʊntə"
+  },
+  {
+    "name": "online check-in",
+    "trans": [
+      "网上值机"
+    ],
+    "usphone": "ˌɑːnˈlaɪn ˈtʃɛk ɪn",
+    "ukphone": "ˌɒnˈlaɪn ˈtʃɛk ɪn"
+  },
+  {
+    "name": "self-service kiosk",
+    "trans": [
+      "自助值机柜员机"
+    ],
+    "usphone": "ˌsɛlf ˈsɜːrvɪs ˈkiːɑːsk",
+    "ukphone": "ˌsɛlf ˈsɜːvɪs ˈkiːɒsk"
+  },
+  {
+    "name": "passport",
+    "trans": [
+      "护照"
+    ],
+    "usphone": "ˈpæspɔːrt",
+    "ukphone": "ˈpɑːspɔːt"
+  },
+  {
+    "name": "booking reference",
+    "trans": [
+      "订票参考号",
+      "预订编号"
+    ],
+    "usphone": "ˈbʊkɪŋ ˌrɛfrəns",
+    "ukphone": "ˈbʊkɪŋ ˌrɛfrəns"
+  },
+  {
+    "name": "e-ticket",
+    "trans": [
+      "电子机票"
+    ],
+    "usphone": "ˈiː ˌtɪkɪt",
+    "ukphone": "ˈiː ˌtɪkɪt"
+  },
+  {
+    "name": "carry-on",
+    "trans": [
+      "随身行李"
+    ],
+    "usphone": "ˈkæri ɑːn",
+    "ukphone": "ˈkæri ɒn"
+  },
+  {
+    "name": "checked baggage",
+    "trans": [
+      "托运行李"
+    ],
+    "usphone": "ˌtʃɛkt ˈbæɡɪdʒ",
+    "ukphone": "ˌtʃɛkt ˈbæɡɪdʒ"
+  },
+  {
+    "name": "baggage drop",
+    "trans": [
+      "行李托运处"
+    ],
+    "usphone": "ˈbæɡɪdʒ drɑːp",
+    "ukphone": "ˈbæɡɪdʒ drɒp"
+  },
+  {
+    "name": "baggage allowance",
+    "trans": [
+      "行李限额"
+    ],
+    "usphone": "ˈbæɡɪdʒ əˈlaʊəns",
+    "ukphone": "ˈbæɡɪdʒ əˌlaʊəns"
+  },
+  {
+    "name": "overweight fee",
+    "trans": [
+      "超重费"
+    ],
+    "usphone": "ˌoʊvərˈweɪt fiː",
+    "ukphone": "ˌəʊvəˈweɪt fiː"
+  },
+  {
+    "name": "excess baggage",
+    "trans": [
+      "超额行李"
+    ],
+    "usphone": "ˈɛksɛs ˈbæɡɪdʒ",
+    "ukphone": "ˈɛksɛs ˈbæɡɪdʒ"
+  },
+  {
+    "name": "weight limit",
+    "trans": [
+      "重量限制"
+    ],
+    "usphone": "ˈweɪt ˌlɪmɪt",
+    "ukphone": "ˈweɪt ˌlɪmɪt"
+  },
+  {
+    "name": "luggage tag",
+    "trans": [
+      "行李牌"
+    ],
+    "usphone": "ˈlʌɡɪdʒ tæɡ",
+    "ukphone": "ˈlʌɡɪdʒ tæɡ"
+  },
+  {
+    "name": "claim tag",
+    "trans": [
+      "行李认领凭条"
+    ],
+    "usphone": "ˈkleɪm tæɡ",
+    "ukphone": "ˈkleɪm tæɡ"
+  },
+  {
+    "name": "suitcase",
+    "trans": [
+      "行李箱"
+    ],
+    "usphone": "ˈsuːtkeɪs",
+    "ukphone": "ˈsuːtkeɪs"
+  },
+  {
+    "name": "personal item",
+    "trans": [
+      "个人随身物品"
+    ],
+    "usphone": "ˈpɜːrsənəl ˈaɪtəm",
+    "ukphone": "ˈpɜːsənəl ˈaɪtəm"
+  },
+  {
+    "name": "fragile",
+    "trans": [
+      "易碎的"
+    ],
+    "usphone": "ˈfrædʒəl",
+    "ukphone": "ˈfrædʒaɪl"
+  },
+  {
+    "name": "prohibited items",
+    "trans": [
+      "违禁物品"
+    ],
+    "usphone": "proʊˈhɪbɪtɪd ˈaɪtəmz",
+    "ukphone": "prəˈhɪbɪtɪd ˈaɪtəmz"
+  },
+  {
+    "name": "power bank",
+    "trans": [
+      "充电宝"
+    ],
+    "usphone": "ˈpaʊər bæŋk",
+    "ukphone": "ˈpaʊə bæŋk"
+  },
+  {
+    "name": "window seat",
+    "trans": [
+      "靠窗座位"
+    ],
+    "usphone": "ˈwɪndoʊ siːt",
+    "ukphone": "ˈwɪndəʊ siːt"
+  },
+  {
+    "name": "aisle seat",
+    "trans": [
+      "靠过道座位"
+    ],
+    "usphone": "ˈaɪl siːt",
+    "ukphone": "ˈaɪl siːt"
+  },
+  {
+    "name": "seat assignment",
+    "trans": [
+      "座位分配"
+    ],
+    "usphone": "ˈsiːt əˌsaɪnmənt",
+    "ukphone": "ˈsiːt əˌsaɪnmənt"
+  },
+  {
+    "name": "extra legroom",
+    "trans": [
+      "加大腿部空间"
+    ],
+    "usphone": "ˈɛkstrə ˈlɛɡruːm",
+    "ukphone": "ˈɛkstrə ˈlɛɡruːm"
+  },
+  {
+    "name": "upgrade",
+    "trans": [
+      "升舱"
+    ],
+    "usphone": "ˈʌpɡreɪd",
+    "ukphone": "ˈʌpɡreɪd"
+  },
+  {
+    "name": "economy class",
+    "trans": [
+      "经济舱"
+    ],
+    "usphone": "ɪˈkɑːnəmi klæs",
+    "ukphone": "ɪˈkɒnəmi klɑːs"
+  },
+  {
+    "name": "business class",
+    "trans": [
+      "商务舱"
+    ],
+    "usphone": "ˈbɪznəs klæs",
+    "ukphone": "ˈbɪznəs klɑːs"
+  },
+  {
+    "name": "priority boarding",
+    "trans": [
+      "优先登机"
+    ],
+    "usphone": "praɪˈɔːrəti ˈbɔːrdɪŋ",
+    "ukphone": "praɪˈɒrəti ˈbɔːdɪŋ"
+  },
+  {
+    "name": "boarding time",
+    "trans": [
+      "登机时间"
+    ],
+    "usphone": "ˈbɔːrdɪŋ taɪm",
+    "ukphone": "ˈbɔːdɪŋ taɪm"
+  },
+  {
+    "name": "departure gate",
+    "trans": [
+      "登机口"
+    ],
+    "usphone": "dɪˈpɑːrtʃər ɡeɪt",
+    "ukphone": "dɪˈpɑːtʃə ɡeɪt"
+  },
+  {
+    "name": "gate change",
+    "trans": [
+      "登机口变更"
+    ],
+    "usphone": "ˈɡeɪt tʃeɪndʒ",
+    "ukphone": "ˈɡeɪt tʃeɪndʒ"
+  },
+  {
+    "name": "terminal",
+    "trans": [
+      "航站楼"
+    ],
+    "usphone": "ˈtɜːrmɪnəl",
+    "ukphone": "ˈtɜːmɪnəl"
+  },
+  {
+    "name": "security checkpoint",
+    "trans": [
+      "安检口"
+    ],
+    "usphone": "sɪˈkjʊrəti ˈtʃɛkpɔɪnt",
+    "ukphone": "sɪˈkjʊərəti ˈtʃɛkpɔɪnt"
+  },
+  {
+    "name": "flight delay",
+    "trans": [
+      "航班延误"
+    ],
+    "usphone": "ˈflaɪt dɪˌleɪ",
+    "ukphone": "ˈflaɪt dɪˌleɪ"
+  },
+  {
+    "name": "layover",
+    "trans": [
+      "中途停留",
+      "转机停留"
+    ],
+    "usphone": "ˈleɪˌoʊvər",
+    "ukphone": "ˈleɪˌəʊvə"
+  },
+  {
+    "name": "connecting flight",
+    "trans": [
+      "转机航班"
+    ],
+    "usphone": "kəˈnɛktɪŋ flaɪt",
+    "ukphone": "kəˈnɛktɪŋ flaɪt"
+  },
+  {
+    "name": "baggage claim",
+    "trans": [
+      "行李提取处"
+    ],
+    "usphone": "ˈbæɡɪdʒ kleɪm",
+    "ukphone": "ˈbæɡɪdʒ kleɪm"
+  },
+  {
+    "name": "carousel",
+    "trans": [
+      "行李传送带"
+    ],
+    "usphone": "ˌkærəˈsɛl",
+    "ukphone": "ˌkærəˈsɛl"
+  },
+  {
+    "name": "lost luggage",
+    "trans": [
+      "丢失的行李"
+    ],
+    "usphone": "ˌlɔːst ˈlʌɡɪdʒ",
+    "ukphone": "ˌlɒst ˈlʌɡɪdʒ"
+  },
+  {
+    "name": "security screening",
+    "trans": [
+      "安检",
+      "安全检查"
+    ],
+    "usphone": "sɪˈkjʊrəti ˈskriːnɪŋ",
+    "ukphone": "sɪˈkjʊərəti ˈskriːnɪŋ"
+  },
+  {
+    "name": "metal detector",
+    "trans": [
+      "金属探测器"
+    ],
+    "usphone": "ˈmɛtəl dɪˌtɛktər",
+    "ukphone": "ˈmɛtəl dɪˌtɛktə"
+  },
+  {
+    "name": "body scanner",
+    "trans": [
+      "人体扫描仪"
+    ],
+    "usphone": "ˈbɑːdi ˌskænər",
+    "ukphone": "ˈbɒdi ˌskænə"
+  },
+  {
+    "name": "pat-down",
+    "trans": [
+      "搜身检查"
+    ],
+    "usphone": "ˈpæt daʊn",
+    "ukphone": "ˈpæt daʊn"
+  },
+  {
+    "name": "liquid restrictions",
+    "trans": [
+      "液体携带限制"
+    ],
+    "usphone": "ˈlɪkwɪd rɪˈstrɪkʃənz",
+    "ukphone": "ˈlɪkwɪd rɪˈstrɪkʃənz"
+  },
+  {
+    "name": "confiscate",
+    "trans": [
+      "没收"
+    ],
+    "usphone": "ˈkɑːnfɪskeɪt",
+    "ukphone": "ˈkɒnfɪskeɪt"
+  },
+  {
+    "name": "passport control",
+    "trans": [
+      "护照检查处"
+    ],
+    "usphone": "ˈpæspɔːrt kənˌtroʊl",
+    "ukphone": "ˈpɑːspɔːt kənˌtrəʊl"
+  },
+  {
+    "name": "immigration officer",
+    "trans": [
+      "移民官",
+      "边检人员"
+    ],
+    "usphone": "ˌɪmɪˈɡreɪʃən ˈɔːfɪsər",
+    "ukphone": "ˌɪmɪˈɡreɪʃən ˈɒfɪsə"
+  },
+  {
+    "name": "arrival card",
+    "trans": [
+      "入境卡"
+    ],
+    "usphone": "əˈraɪvəl kɑːrd",
+    "ukphone": "əˈraɪvəl kɑːd"
+  },
+  {
+    "name": "entry visa",
+    "trans": [
+      "入境签证"
+    ],
+    "usphone": "ˈɛntri ˌviːzə",
+    "ukphone": "ˈɛntri ˌviːzə"
+  },
+  {
+    "name": "transit visa",
+    "trans": [
+      "过境签证"
+    ],
+    "usphone": "ˈtrænzɪt ˌviːzə",
+    "ukphone": "ˈtrænzɪt ˌviːzə"
+  },
+  {
+    "name": "visa on arrival",
+    "trans": [
+      "落地签证"
+    ],
+    "usphone": "ˈviːzə ɑːn əˈraɪvəl",
+    "ukphone": "ˈviːzə ɒn əˈraɪvəl"
+  },
+  {
+    "name": "visa waiver",
+    "trans": [
+      "免签"
+    ],
+    "usphone": "ˈviːzə ˌweɪvər",
+    "ukphone": "ˈviːzə ˌweɪvə"
+  },
+  {
+    "name": "expiration date",
+    "trans": [
+      "有效期截止日"
+    ],
+    "usphone": "ˌɛkspəˈreɪʃən deɪt",
+    "ukphone": "ˌɛkspəˈreɪʃən deɪt"
+  },
+  {
+    "name": "purpose of visit",
+    "trans": [
+      "访问目的"
+    ],
+    "usphone": "ˈpɜːrpəs əv ˈvɪzɪt",
+    "ukphone": "ˈpɜːpəs əv ˈvɪzɪt"
+  },
+  {
+    "name": "length of stay",
+    "trans": [
+      "停留时长"
+    ],
+    "usphone": "ˈlɛŋθ əv ˈsteɪ",
+    "ukphone": "ˈlɛŋθ əv ˈsteɪ"
+  },
+  {
+    "name": "return ticket",
+    "trans": [
+      "返程机票",
+      "往返票"
+    ],
+    "usphone": "rɪˈtɜːrn ˈtɪkɪt",
+    "ukphone": "rɪˈtɜːn ˈtɪkɪt"
+  },
+  {
+    "name": "proof of funds",
+    "trans": [
+      "资金证明"
+    ],
+    "usphone": "ˈpruːf əv ˈfʌndz",
+    "ukphone": "ˈpruːf əv ˈfʌndz"
+  },
+  {
+    "name": "invitation letter",
+    "trans": [
+      "邀请函"
+    ],
+    "usphone": "ˌɪnvɪˈteɪʃən ˌlɛtər",
+    "ukphone": "ˌɪnvɪˈteɪʃən ˌlɛtə"
+  },
+  {
+    "name": "fingerprint scan",
+    "trans": [
+      "指纹扫描"
+    ],
+    "usphone": "ˈfɪŋɡərprɪnt skæn",
+    "ukphone": "ˈfɪŋɡəprɪnt skæn"
+  },
+  {
+    "name": "secondary inspection",
+    "trans": [
+      "二次审查"
+    ],
+    "usphone": "ˈsɛkənˌdɛri ɪnˈspɛkʃən",
+    "ukphone": "ˈsɛkəndəri ɪnˈspɛkʃən"
+  },
+  {
+    "name": "deportation",
+    "trans": [
+      "遣返",
+      "驱逐出境"
+    ],
+    "usphone": "ˌdiːpɔːrˈteɪʃən",
+    "ukphone": "ˌdiːpɔːˈteɪʃən"
+  },
+  {
+    "name": "customs declaration",
+    "trans": [
+      "海关申报"
+    ],
+    "usphone": "ˈkʌstəmz ˌdɛkləˈreɪʃən",
+    "ukphone": "ˈkʌstəmz ˌdɛkləˈreɪʃən"
+  },
+  {
+    "name": "nothing to declare",
+    "trans": [
+      "无申报物品"
+    ],
+    "usphone": "ˈnʌθɪŋ tə dɪˈklɛr",
+    "ukphone": "ˈnʌθɪŋ tə dɪˈklɛə"
+  },
+  {
+    "name": "duty-free",
+    "trans": [
+      "免税的"
+    ],
+    "usphone": "ˌduːti ˈfriː",
+    "ukphone": "ˌdjuːti ˈfriː"
+  },
+  {
+    "name": "import duty",
+    "trans": [
+      "进口关税"
+    ],
+    "usphone": "ˈɪmpɔːrt ˌduːti",
+    "ukphone": "ˈɪmpɔːt ˌdjuːti"
+  },
+  {
+    "name": "allowance",
+    "trans": [
+      "限额",
+      "免税额度"
+    ],
+    "usphone": "əˈlaʊəns",
+    "ukphone": "əˈlaʊəns"
+  },
+  {
+    "name": "personal belongings",
+    "trans": [
+      "个人物品"
+    ],
+    "usphone": "ˈpɜːrsənəl bɪˈlɔːŋɪŋz",
+    "ukphone": "ˈpɜːsənəl bɪˈlɒŋɪŋz"
+  },
+  {
+    "name": "quarantine",
+    "trans": [
+      "检疫",
+      "隔离"
+    ],
+    "usphone": "ˈkwɔːrəntiːn",
+    "ukphone": "ˈkwɒrəntiːn"
+  },
+  {
+    "name": "prescription medication",
+    "trans": [
+      "处方药"
+    ],
+    "usphone": "prɪˈskrɪpʃən ˌmɛdɪˈkeɪʃən",
+    "ukphone": "prɪˈskrɪpʃən ˌmɛdɪˈkeɪʃən"
+  },
+  {
+    "name": "turbulence",
+    "trans": [
+      "气流颠簸"
+    ],
+    "usphone": "ˈtɜːrbjələns",
+    "ukphone": "ˈtɜːbjələns"
+  },
+  {
+    "name": "overhead bin",
+    "trans": [
+      "头顶行李架"
+    ],
+    "usphone": "ˌoʊvərˈhɛd bɪn",
+    "ukphone": "ˌəʊvəˈhed bɪn"
+  },
+  {
+    "name": "rebook",
+    "trans": [
+      "改签",
+      "重新预订"
+    ],
+    "usphone": "ˌriːˈbʊk",
+    "ukphone": "ˌriːˈbʊk"
+  },
+  {
+    "name": "standby",
+    "trans": [
+      "候补机票",
+      "候补等位"
+    ],
+    "usphone": "ˈstændbaɪ",
+    "ukphone": "ˈstændbaɪ"
+  },
+  {
+    "name": "jet lag",
+    "trans": [
+      "时差反应"
+    ],
+    "usphone": "ˈdʒɛt læɡ",
+    "ukphone": "ˈdʒet læɡ"
+  },
+  {
+    "name": "middle seat",
+    "trans": [
+      "中间座位"
+    ],
+    "usphone": "ˈmɪdəl siːt",
+    "ukphone": "ˈmɪdəl siːt"
+  },
+  {
+    "name": "flight attendant",
+    "trans": [
+      "空乘人员"
+    ],
+    "usphone": "ˈflaɪt əˌtɛndənt",
+    "ukphone": "ˈflaɪt əˌtendənt"
+  },
+  {
+    "name": "boarding gate",
+    "trans": [
+      "登机口"
+    ],
+    "usphone": "ˈbɔːrdɪŋ ɡeɪt",
+    "ukphone": "ˈbɔːdɪŋ ɡeɪt"
+  },
+  {
+    "name": "final call",
+    "trans": [
+      "最后登机广播"
+    ],
+    "usphone": "ˌfaɪnəl ˈkɔːl",
+    "ukphone": "ˌfaɪnəl ˈkɔːl"
+  },
+  {
+    "name": "delay",
+    "trans": [
+      "延误"
+    ],
+    "usphone": "dɪˈleɪ",
+    "ukphone": "dɪˈleɪ"
+  },
+  {
+    "name": "cancellation",
+    "trans": [
+      "航班取消"
+    ],
+    "usphone": "ˌkænsəˈleɪʃən",
+    "ukphone": "ˌkænsəˈleɪʃən"
+  },
+  {
+    "name": "missed connection",
+    "trans": [
+      "错过转机"
+    ],
+    "usphone": "ˌmɪst kəˈnɛkʃən",
+    "ukphone": "ˌmɪst kəˈnekʃən"
+  },
+  {
+    "name": "overbooked",
+    "trans": [
+      "超额预订的"
+    ],
+    "usphone": "ˌoʊvərˈbʊkt",
+    "ukphone": "ˌəʊvəˈbʊkt"
+  },
+  {
+    "name": "compensation",
+    "trans": [
+      "赔偿",
+      "补偿金"
+    ],
+    "usphone": "ˌkɑːmpənˈseɪʃən",
+    "ukphone": "ˌkɒmpenˈseɪʃən"
+  },
+  {
+    "name": "meal voucher",
+    "trans": [
+      "餐券"
+    ],
+    "usphone": "ˈmiːl ˌvaʊtʃər",
+    "ukphone": "ˈmiːl ˌvaʊtʃə"
+  },
+  {
+    "name": "departure board",
+    "trans": [
+      "出发航班信息屏"
+    ],
+    "usphone": "dɪˈpɑːrtʃər bɔːrd",
+    "ukphone": "dɪˈpɑːtʃə bɔːd"
+  },
+  {
+    "name": "seat belt",
+    "trans": [
+      "安全带"
+    ],
+    "usphone": "ˈsiːt bɛlt",
+    "ukphone": "ˈsiːt belt"
+  },
+  {
+    "name": "tray table",
+    "trans": [
+      "小桌板"
+    ],
+    "usphone": "ˈtreɪ ˌteɪbəl",
+    "ukphone": "ˈtreɪ ˌteɪbəl"
+  },
+  {
+    "name": "armrest",
+    "trans": [
+      "座椅扶手"
+    ],
+    "usphone": "ˈɑːrmrɛst",
+    "ukphone": "ˈɑːmrest"
+  },
+  {
+    "name": "recline",
+    "trans": [
+      "放倒座椅靠背"
+    ],
+    "usphone": "rɪˈklaɪn",
+    "ukphone": "rɪˈklaɪn"
+  },
+  {
+    "name": "legroom",
+    "trans": [
+      "腿部空间"
+    ],
+    "usphone": "ˈlɛɡruːm",
+    "ukphone": "ˈleɡruːm"
+  },
+  {
+    "name": "blanket",
+    "trans": [
+      "毛毯"
+    ],
+    "usphone": "ˈblæŋkɪt",
+    "ukphone": "ˈblæŋkɪt"
+  },
+  {
+    "name": "pillow",
+    "trans": [
+      "枕头"
+    ],
+    "usphone": "ˈpɪloʊ",
+    "ukphone": "ˈpɪləʊ"
+  },
+  {
+    "name": "headphones",
+    "trans": [
+      "耳机"
+    ],
+    "usphone": "ˈhɛdfoʊnz",
+    "ukphone": "ˈhedfəʊnz"
+  },
+  {
+    "name": "earplugs",
+    "trans": [
+      "耳塞"
+    ],
+    "usphone": "ˈɪrplʌɡz",
+    "ukphone": "ˈɪəplʌɡz"
+  },
+  {
+    "name": "lavatory",
+    "trans": [
+      "机上洗手间"
+    ],
+    "usphone": "ˈlævəˌtɔːri",
+    "ukphone": "ˈlævətəri"
+  },
+  {
+    "name": "airsickness bag",
+    "trans": [
+      "呕吐袋",
+      "清洁袋"
+    ],
+    "usphone": "ˈɛrˌsɪknəs bæɡ",
+    "ukphone": "ˈeəˌsɪknəs bæɡ"
+  },
+  {
+    "name": "refreshments",
+    "trans": [
+      "茶点饮料"
+    ],
+    "usphone": "rɪˈfrɛʃmənts",
+    "ukphone": "rɪˈfreʃmənts"
+  },
+  {
+    "name": "special meal",
+    "trans": [
+      "特殊餐食"
+    ],
+    "usphone": "ˌspɛʃəl ˈmiːl",
+    "ukphone": "ˌspeʃəl ˈmiːl"
+  },
+  {
+    "name": "call button",
+    "trans": [
+      "呼叫按钮"
+    ],
+    "usphone": "ˈkɔːl ˌbʌtən",
+    "ukphone": "ˈkɔːl ˌbʌtən"
+  },
+  {
+    "name": "takeoff",
+    "trans": [
+      "起飞"
+    ],
+    "usphone": "ˈteɪkɔːf",
+    "ukphone": "ˈteɪkɒf"
+  },
+  {
+    "name": "landing",
+    "trans": [
+      "降落",
+      "着陆"
+    ],
+    "usphone": "ˈlændɪŋ",
+    "ukphone": "ˈlændɪŋ"
+  },
+  {
+    "name": "round-trip ticket",
+    "trans": [
+      "往返票"
+    ],
+    "usphone": "ˌraʊnd ˈtrɪp ˈtɪkɪt",
+    "ukphone": "ˌraʊnd ˈtrɪp ˈtɪkɪt"
+  },
+  {
+    "name": "one-way ticket",
+    "trans": [
+      "单程票"
+    ],
+    "usphone": "ˌwʌn ˈweɪ ˈtɪkɪt",
+    "ukphone": "ˌwʌn ˈweɪ ˈtɪkɪt"
+  },
+  {
+    "name": "day pass",
+    "trans": [
+      "一日通票"
+    ],
+    "usphone": "ˈdeɪ pæs",
+    "ukphone": "ˈdeɪ pɑːs"
+  },
+  {
+    "name": "fare",
+    "trans": [
+      "车费",
+      "票价"
+    ],
+    "usphone": "fɛr",
+    "ukphone": "feə"
+  },
+  {
+    "name": "fare card",
+    "trans": [
+      "交通卡",
+      "乘车卡"
+    ],
+    "usphone": "ˈfɛr kɑːrd",
+    "ukphone": "ˈfeə kɑːd"
+  },
+  {
+    "name": "ticket machine",
+    "trans": [
+      "自动售票机"
+    ],
+    "usphone": "ˈtɪkɪt məˌʃiːn",
+    "ukphone": "ˈtɪkɪt məˌʃiːn"
+  },
+  {
+    "name": "ticket office",
+    "trans": [
+      "售票处"
+    ],
+    "usphone": "ˈtɪkɪt ˌɔːfɪs",
+    "ukphone": "ˈtɪkɪt ˌɒfɪs"
+  },
+  {
+    "name": "turnstile",
+    "trans": [
+      "旋转闸机"
+    ],
+    "usphone": "ˈtɜːrnstaɪl",
+    "ukphone": "ˈtɜːnstaɪl"
+  },
+  {
+    "name": "platform",
+    "trans": [
+      "站台"
+    ],
+    "usphone": "ˈplætfɔːrm",
+    "ukphone": "ˈplætfɔːm"
+  },
+  {
+    "name": "track",
+    "trans": [
+      "轨道",
+      "股道"
+    ],
+    "usphone": "træk",
+    "ukphone": "træk"
+  },
+  {
+    "name": "express train",
+    "trans": [
+      "特快列车"
+    ],
+    "usphone": "ɪkˈsprɛs treɪn",
+    "ukphone": "ɪkˈsprɛs treɪn"
+  },
+  {
+    "name": "local train",
+    "trans": [
+      "普通列车",
+      "慢车"
+    ],
+    "usphone": "ˈloʊkəl treɪn",
+    "ukphone": "ˈləʊkəl treɪn"
+  },
+  {
+    "name": "high-speed rail",
+    "trans": [
+      "高速铁路"
+    ],
+    "usphone": "ˌhaɪ spiːd ˈreɪl",
+    "ukphone": "ˌhaɪ spiːd ˈreɪl"
+  },
+  {
+    "name": "subway",
+    "trans": [
+      "地铁"
+    ],
+    "usphone": "ˈsʌbweɪ",
+    "ukphone": "ˈsʌbweɪ"
+  },
+  {
+    "name": "light rail",
+    "trans": [
+      "轻轨"
+    ],
+    "usphone": "ˌlaɪt ˈreɪl",
+    "ukphone": "ˌlaɪt ˈreɪl"
+  },
+  {
+    "name": "tram",
+    "trans": [
+      "有轨电车"
+    ],
+    "usphone": "træm",
+    "ukphone": "træm"
+  },
+  {
+    "name": "shuttle bus",
+    "trans": [
+      "接驳车",
+      "班车"
+    ],
+    "usphone": "ˈʃʌtəl bʌs",
+    "ukphone": "ˈʃʌtəl bʌs"
+  },
+  {
+    "name": "bus stop",
+    "trans": [
+      "公交车站"
+    ],
+    "usphone": "ˈbʌs stɑːp",
+    "ukphone": "ˈbʌs stɒp"
+  },
+  {
+    "name": "terminus",
+    "trans": [
+      "终点站"
+    ],
+    "usphone": "ˈtɜːrmɪnəs",
+    "ukphone": "ˈtɜːmɪnəs"
+  },
+  {
+    "name": "transfer station",
+    "trans": [
+      "换乘站"
+    ],
+    "usphone": "ˈtrænsfɜːr ˌsteɪʃən",
+    "ukphone": "ˈtrænsfɜː ˌsteɪʃən"
+  },
+  {
+    "name": "route map",
+    "trans": [
+      "线路图"
+    ],
+    "usphone": "ˈruːt mæp",
+    "ukphone": "ˈruːt mæp"
+  },
+  {
+    "name": "timetable",
+    "trans": [
+      "时刻表"
+    ],
+    "usphone": "ˈtaɪmˌteɪbəl",
+    "ukphone": "ˈtaɪmˌteɪbəl"
+  },
+  {
+    "name": "departure time",
+    "trans": [
+      "发车时间"
+    ],
+    "usphone": "dɪˈpɑːrtʃər taɪm",
+    "ukphone": "dɪˈpɑːtʃə taɪm"
+  },
+  {
+    "name": "arrival time",
+    "trans": [
+      "到达时间"
+    ],
+    "usphone": "əˈraɪvəl taɪm",
+    "ukphone": "əˈraɪvəl taɪm"
+  },
+  {
+    "name": "rush hour",
+    "trans": [
+      "高峰时段"
+    ],
+    "usphone": "ˈrʌʃ ˌaʊər",
+    "ukphone": "ˈrʌʃ ˌaʊə"
+  },
+  {
+    "name": "seat reservation",
+    "trans": [
+      "座位预订"
+    ],
+    "usphone": "ˈsiːt ˌrɛzərˌveɪʃən",
+    "ukphone": "ˈsiːt ˌrɛzəˌveɪʃən"
+  },
+  {
+    "name": "sleeper car",
+    "trans": [
+      "卧铺车厢"
+    ],
+    "usphone": "ˈsliːpər kɑːr",
+    "ukphone": "ˈsliːpə kɑː"
+  },
+  {
+    "name": "luggage rack",
+    "trans": [
+      "行李架"
+    ],
+    "usphone": "ˈlʌɡɪdʒ ræk",
+    "ukphone": "ˈlʌɡɪdʒ ræk"
+  },
+  {
+    "name": "conductor",
+    "trans": [
+      "列车员",
+      "售票员"
+    ],
+    "usphone": "kənˈdʌktər",
+    "ukphone": "kənˈdʌktə"
+  },
+  {
+    "name": "taxi stand",
+    "trans": [
+      "出租车候车点"
+    ],
+    "usphone": "ˈtæksi stænd",
+    "ukphone": "ˈtæksi stænd"
+  },
+  {
+    "name": "ride-hailing",
+    "trans": [
+      "网约车服务"
+    ],
+    "usphone": "ˈraɪd ˌheɪlɪŋ",
+    "ukphone": "ˈraɪd ˌheɪlɪŋ"
+  },
+  {
+    "name": "pickup point",
+    "trans": [
+      "上车点"
+    ],
+    "usphone": "ˈpɪkʌp pɔɪnt",
+    "ukphone": "ˈpɪkʌp pɔɪnt"
+  },
+  {
+    "name": "drop-off point",
+    "trans": [
+      "下车点"
+    ],
+    "usphone": "ˈdrɑːp ɔːf pɔɪnt",
+    "ukphone": "ˈdrɒp ɒf pɔɪnt"
+  },
+  {
+    "name": "taxi meter",
+    "trans": [
+      "出租车计价器"
+    ],
+    "usphone": "ˈtæksi ˌmiːtər",
+    "ukphone": "ˈtæksi ˌmiːtə"
+  },
+  {
+    "name": "surge pricing",
+    "trans": [
+      "高峰加价",
+      "动态加价"
+    ],
+    "usphone": "ˈsɜːrdʒ ˌpraɪsɪŋ",
+    "ukphone": "ˈsɜːdʒ ˌpraɪsɪŋ"
+  },
+  {
+    "name": "keep the change",
+    "trans": [
+      "不用找零了"
+    ],
+    "usphone": "ˌkiːp ðə ˈtʃeɪndʒ",
+    "ukphone": "ˌkiːp ðə ˈtʃeɪndʒ"
+  },
+  {
+    "name": "rental agreement",
+    "trans": [
+      "租车合同",
+      "租赁协议"
+    ],
+    "usphone": "ˈrɛntəl əˈɡriːmənt",
+    "ukphone": "ˈrentəl əˈɡriːmənt"
+  },
+  {
+    "name": "collision waiver",
+    "trans": [
+      "碰撞免责险"
+    ],
+    "usphone": "kəˈlɪʒən ˈweɪvər",
+    "ukphone": "kəˈlɪʒən ˈweɪvə"
+  },
+  {
+    "name": "liability insurance",
+    "trans": [
+      "第三者责任险"
+    ],
+    "usphone": "ˌlaɪəˈbɪləti ɪnˈʃʊrəns",
+    "ukphone": "ˌlaɪəˈbɪləti ɪnˈʃʊərəns"
+  },
+  {
+    "name": "security deposit",
+    "trans": [
+      "押金",
+      "保证金"
+    ],
+    "usphone": "sɪˈkjʊrəti dɪˈpɑːzɪt",
+    "ukphone": "sɪˈkjʊərəti dɪˈpɒzɪt"
+  },
+  {
+    "name": "driver's license",
+    "trans": [
+      "驾驶执照"
+    ],
+    "usphone": "ˈdraɪvərz ˈlaɪsəns",
+    "ukphone": "ˈdraɪvəz ˈlaɪsəns"
+  },
+  {
+    "name": "international driving permit",
+    "trans": [
+      "国际驾驶许可证"
+    ],
+    "usphone": "ˌɪntərˈnæʃənəl ˈdraɪvɪŋ ˈpɜːrmɪt",
+    "ukphone": "ˌɪntəˈnæʃənəl ˈdraɪvɪŋ ˈpɜːmɪt"
+  },
+  {
+    "name": "pick-up location",
+    "trans": [
+      "取车地点"
+    ],
+    "usphone": "ˈpɪk ʌp loʊˈkeɪʃən",
+    "ukphone": "ˈpɪk ʌp ləʊˈkeɪʃən"
+  },
+  {
+    "name": "drop-off fee",
+    "trans": [
+      "异地还车费"
+    ],
+    "usphone": "ˈdrɑːp ɔːf fiː",
+    "ukphone": "ˈdrɒp ɒf fiː"
+  },
+  {
+    "name": "unlimited mileage",
+    "trans": [
+      "不限里程"
+    ],
+    "usphone": "ʌnˈlɪmɪtɪd ˈmaɪlɪdʒ",
+    "ukphone": "ʌnˈlɪmɪtɪd ˈmaɪlɪdʒ"
+  },
+  {
+    "name": "automatic transmission",
+    "trans": [
+      "自动挡"
+    ],
+    "usphone": "ˌɔːtəˈmætɪk trænzˈmɪʃən",
+    "ukphone": "ˌɔːtəˈmætɪk trænzˈmɪʃən"
+  },
+  {
+    "name": "manual transmission",
+    "trans": [
+      "手动挡"
+    ],
+    "usphone": "ˈmænjuəl trænzˈmɪʃən",
+    "ukphone": "ˈmænjuəl trænzˈmɪʃən"
+  },
+  {
+    "name": "child seat",
+    "trans": [
+      "儿童安全座椅"
+    ],
+    "usphone": "ˈtʃaɪld siːt",
+    "ukphone": "ˈtʃaɪld siːt"
+  },
+  {
+    "name": "gas station",
+    "trans": [
+      "加油站"
+    ],
+    "usphone": "ˈɡæs ˌsteɪʃən",
+    "ukphone": "ˈɡæs ˌsteɪʃən"
+  },
+  {
+    "name": "unleaded gasoline",
+    "trans": [
+      "无铅汽油"
+    ],
+    "usphone": "ʌnˈlɛdɪd ˈɡæsəliːn",
+    "ukphone": "ʌnˈledɪd ˈɡæsəliːn"
+  },
+  {
+    "name": "diesel",
+    "trans": [
+      "柴油"
+    ],
+    "usphone": "ˈdiːzəl",
+    "ukphone": "ˈdiːzəl"
+  },
+  {
+    "name": "charging station",
+    "trans": [
+      "充电站"
+    ],
+    "usphone": "ˈtʃɑːrdʒɪŋ ˌsteɪʃən",
+    "ukphone": "ˈtʃɑːdʒɪŋ ˌsteɪʃən"
+  },
+  {
+    "name": "full tank",
+    "trans": [
+      "满箱油"
+    ],
+    "usphone": "ˌfʊl ˈtæŋk",
+    "ukphone": "ˌfʊl ˈtæŋk"
+  },
+  {
+    "name": "toll road",
+    "trans": [
+      "收费公路"
+    ],
+    "usphone": "ˈtoʊl roʊd",
+    "ukphone": "ˈtəʊl rəʊd"
+  },
+  {
+    "name": "highway exit",
+    "trans": [
+      "高速公路出口"
+    ],
+    "usphone": "ˈhaɪweɪ ˈɛɡzɪt",
+    "ukphone": "ˈhaɪweɪ ˈeksɪt"
+  },
+  {
+    "name": "rest area",
+    "trans": [
+      "服务区",
+      "休息区"
+    ],
+    "usphone": "ˈrɛst ˌɛriə",
+    "ukphone": "ˈrest ˌeəriə"
+  },
+  {
+    "name": "roundabout",
+    "trans": [
+      "环岛"
+    ],
+    "usphone": "ˈraʊndəˌbaʊt",
+    "ukphone": "ˈraʊndəbaʊt"
+  },
+  {
+    "name": "intersection",
+    "trans": [
+      "十字路口"
+    ],
+    "usphone": "ˌɪntərˈsɛkʃən",
+    "ukphone": "ˌɪntəˈsekʃən"
+  },
+  {
+    "name": "traffic light",
+    "trans": [
+      "红绿灯"
+    ],
+    "usphone": "ˈtræfɪk laɪt",
+    "ukphone": "ˈtræfɪk laɪt"
+  },
+  {
+    "name": "pedestrian crossing",
+    "trans": [
+      "人行横道"
+    ],
+    "usphone": "pəˈdɛstriən ˈkrɔːsɪŋ",
+    "ukphone": "pəˈdestriən ˈkrɒsɪŋ"
+  },
+  {
+    "name": "one-way street",
+    "trans": [
+      "单行道"
+    ],
+    "usphone": "ˌwʌn weɪ ˈstriːt",
+    "ukphone": "ˌwʌn weɪ ˈstriːt"
+  },
+  {
+    "name": "speed limit",
+    "trans": [
+      "限速"
+    ],
+    "usphone": "ˈspiːd ˌlɪmɪt",
+    "ukphone": "ˈspiːd ˌlɪmɪt"
+  },
+  {
+    "name": "right of way",
+    "trans": [
+      "优先通行权"
+    ],
+    "usphone": "ˌraɪt əv ˈweɪ",
+    "ukphone": "ˌraɪt əv ˈweɪ"
+  },
+  {
+    "name": "yield sign",
+    "trans": [
+      "让行标志"
+    ],
+    "usphone": "ˈjiːld saɪn",
+    "ukphone": "ˈjiːld saɪn"
+  },
+  {
+    "name": "detour",
+    "trans": [
+      "绕行路线",
+      "绕道"
+    ],
+    "usphone": "ˈdiːtʊr",
+    "ukphone": "ˈdiːtʊə"
+  },
+  {
+    "name": "road closure",
+    "trans": [
+      "道路封闭"
+    ],
+    "usphone": "ˈroʊd ˌkloʊʒər",
+    "ukphone": "ˈrəʊd ˌkləʊʒə"
+  },
+  {
+    "name": "traffic jam",
+    "trans": [
+      "交通堵塞"
+    ],
+    "usphone": "ˈtræfɪk dʒæm",
+    "ukphone": "ˈtræfɪk dʒæm"
+  },
+  {
+    "name": "parking meter",
+    "trans": [
+      "停车计时收费器"
+    ],
+    "usphone": "ˈpɑːrkɪŋ ˌmiːtər",
+    "ukphone": "ˈpɑːkɪŋ ˌmiːtə"
+  },
+  {
+    "name": "parking garage",
+    "trans": [
+      "停车楼",
+      "室内停车场"
+    ],
+    "usphone": "ˈpɑːrkɪŋ ɡəˈrɑːʒ",
+    "ukphone": "ˈpɑːkɪŋ ˈɡærɑːʒ"
+  },
+  {
+    "name": "parking ticket",
+    "trans": [
+      "违停罚单"
+    ],
+    "usphone": "ˈpɑːrkɪŋ ˌtɪkɪt",
+    "ukphone": "ˈpɑːkɪŋ ˌtɪkɪt"
+  },
+  {
+    "name": "speeding ticket",
+    "trans": [
+      "超速罚单"
+    ],
+    "usphone": "ˈspiːdɪŋ ˌtɪkɪt",
+    "ukphone": "ˈspiːdɪŋ ˌtɪkɪt"
+  },
+  {
+    "name": "flat tire",
+    "trans": [
+      "爆胎",
+      "轮胎没气"
+    ],
+    "usphone": "ˌflæt ˈtaɪər",
+    "ukphone": "ˌflæt ˈtaɪə"
+  },
+  {
+    "name": "roadside assistance",
+    "trans": [
+      "道路救援"
+    ],
+    "usphone": "ˈroʊdsaɪd əˈsɪstəns",
+    "ukphone": "ˈrəʊdsaɪd əˈsɪstəns"
+  },
+  {
+    "name": "tow truck",
+    "trans": [
+      "拖车"
+    ],
+    "usphone": "ˈtoʊ trʌk",
+    "ukphone": "ˈtəʊ trʌk"
+  },
+  {
+    "name": "GPS navigation",
+    "trans": [
+      "卫星导航"
+    ],
+    "usphone": "ˌdʒiː piː ˈɛs ˌnævəˈɡeɪʃən",
+    "ukphone": "ˌdʒiː piː ˈes ˌnævɪˈɡeɪʃən"
+  },
+  {
+    "name": "estimated arrival time",
+    "trans": [
+      "预计到达时间"
+    ],
+    "usphone": "ˈɛstəˌmeɪtɪd əˈraɪvəl taɪm",
+    "ukphone": "ˈestɪmeɪtɪd əˈraɪvəl taɪm"
+  },
+  {
+    "name": "reservation",
+    "trans": [
+      "预订"
+    ],
+    "usphone": "ˌrɛzərˈveɪʃən",
+    "ukphone": "ˌrezəˈveɪʃən"
+  },
+  {
+    "name": "booking confirmation",
+    "trans": [
+      "预订确认单"
+    ],
+    "usphone": "ˈbʊkɪŋ ˌkɑːnfərˈmeɪʃən",
+    "ukphone": "ˈbʊkɪŋ ˌkɒnfəˈmeɪʃən"
+  },
+  {
+    "name": "check-in",
+    "trans": [
+      "入住登记"
+    ],
+    "usphone": "ˈtʃɛk ɪn",
+    "ukphone": "ˈtʃek ɪn"
+  },
+  {
+    "name": "check-out",
+    "trans": [
+      "退房"
+    ],
+    "usphone": "ˈtʃɛk aʊt",
+    "ukphone": "ˈtʃek aʊt"
+  },
+  {
+    "name": "early check-in",
+    "trans": [
+      "提前入住"
+    ],
+    "usphone": "ˈɜːrli ˈtʃɛk ɪn",
+    "ukphone": "ˈɜːli ˈtʃek ɪn"
+  },
+  {
+    "name": "late checkout",
+    "trans": [
+      "延迟退房"
+    ],
+    "usphone": "leɪt ˈtʃɛkaʊt",
+    "ukphone": "leɪt ˈtʃekaʊt"
+  },
+  {
+    "name": "front desk",
+    "trans": [
+      "前台"
+    ],
+    "usphone": "ˌfrʌnt ˈdɛsk",
+    "ukphone": "ˌfrʌnt ˈdesk"
+  },
+  {
+    "name": "receptionist",
+    "trans": [
+      "前台接待员"
+    ],
+    "usphone": "rɪˈsɛpʃənɪst",
+    "ukphone": "rɪˈsepʃənɪst"
+  },
+  {
+    "name": "concierge",
+    "trans": [
+      "礼宾员",
+      "礼宾部"
+    ],
+    "usphone": "kɔːnˈsjɛrʒ",
+    "ukphone": "ˈkɒnsieəʒ"
+  },
+  {
+    "name": "bellhop",
+    "trans": [
+      "行李员"
+    ],
+    "usphone": "ˈbɛlhɑːp",
+    "ukphone": "ˈbelhɒp"
+  },
+  {
+    "name": "vacancy",
+    "trans": [
+      "空房"
+    ],
+    "usphone": "ˈveɪkənsi",
+    "ukphone": "ˈveɪkənsi"
+  },
+  {
+    "name": "fully booked",
+    "trans": [
+      "客房已订满"
+    ],
+    "usphone": "ˌfʊli ˈbʊkt",
+    "ukphone": "ˌfʊli ˈbʊkt"
+  },
+  {
+    "name": "single room",
+    "trans": [
+      "单人间"
+    ],
+    "usphone": "ˌsɪŋɡəl ˈruːm",
+    "ukphone": "ˌsɪŋɡəl ˈruːm"
+  },
+  {
+    "name": "double room",
+    "trans": [
+      "大床房",
+      "双人间"
+    ],
+    "usphone": "ˌdʌbəl ˈruːm",
+    "ukphone": "ˌdʌbəl ˈruːm"
+  },
+  {
+    "name": "twin room",
+    "trans": [
+      "双床房"
+    ],
+    "usphone": "ˌtwɪn ˈruːm",
+    "ukphone": "ˌtwɪn ˈruːm"
+  },
+  {
+    "name": "suite",
+    "trans": [
+      "套房"
+    ],
+    "usphone": "swiːt",
+    "ukphone": "swiːt"
+  },
+  {
+    "name": "room upgrade",
+    "trans": [
+      "客房升级"
+    ],
+    "usphone": "ˌruːm ˈʌpɡreɪd",
+    "ukphone": "ˌruːm ˈʌpɡreɪd"
+  },
+  {
+    "name": "nightly rate",
+    "trans": [
+      "每晚房价"
+    ],
+    "usphone": "ˈnaɪtli reɪt",
+    "ukphone": "ˈnaɪtli reɪt"
+  },
+  {
+    "name": "credit card hold",
+    "trans": [
+      "信用卡预授权"
+    ],
+    "usphone": "ˈkrɛdɪt kɑːrd hoʊld",
+    "ukphone": "ˈkredɪt kɑːd həʊld"
+  },
+  {
+    "name": "cancellation policy",
+    "trans": [
+      "取消政策"
+    ],
+    "usphone": "ˌkænsəˈleɪʃən ˈpɑːləsi",
+    "ukphone": "ˌkænsəˈleɪʃən ˈpɒləsi"
+  },
+  {
+    "name": "non-refundable",
+    "trans": [
+      "不可退款的"
+    ],
+    "usphone": "ˌnɑːn rɪˈfʌndəbəl",
+    "ukphone": "ˌnɒn rɪˈfʌndəbəl"
+  },
+  {
+    "name": "complimentary breakfast",
+    "trans": [
+      "免费早餐"
+    ],
+    "usphone": "ˌkɑːmpləˈmɛntəri ˈbrɛkfəst",
+    "ukphone": "ˌkɒmplɪˈmentri ˈbrekfəst"
+  },
+  {
+    "name": "room service",
+    "trans": [
+      "客房送餐服务"
+    ],
+    "usphone": "ˈruːm ˌsɜːrvɪs",
+    "ukphone": "ˈruːm ˌsɜːvɪs"
+  },
+  {
+    "name": "housekeeping",
+    "trans": [
+      "客房清洁服务"
+    ],
+    "usphone": "ˈhaʊsˌkiːpɪŋ",
+    "ukphone": "ˈhaʊsˌkiːpɪŋ"
+  },
+  {
+    "name": "key card",
+    "trans": [
+      "房卡"
+    ],
+    "usphone": "ˈkiː kɑːrd",
+    "ukphone": "ˈkiː kɑːd"
+  },
+  {
+    "name": "room number",
+    "trans": [
+      "房间号"
+    ],
+    "usphone": "ˈruːm ˌnʌmbər",
+    "ukphone": "ˈruːm ˌnʌmbə"
+  },
+  {
+    "name": "luggage storage",
+    "trans": [
+      "行李寄存"
+    ],
+    "usphone": "ˈlʌɡɪdʒ ˌstɔːrɪdʒ",
+    "ukphone": "ˈlʌɡɪdʒ ˌstɔːrɪdʒ"
+  },
+  {
+    "name": "wake-up call",
+    "trans": [
+      "叫醒服务"
+    ],
+    "usphone": "ˈweɪk ʌp kɔːl",
+    "ukphone": "ˈweɪk ʌp kɔːl"
+  },
+  {
+    "name": "airport shuttle",
+    "trans": [
+      "机场班车"
+    ],
+    "usphone": "ˈɛrpɔːrt ˌʃʌtəl",
+    "ukphone": "ˈeəpɔːt ˌʃʌtəl"
+  },
+  {
+    "name": "amenities",
+    "trans": [
+      "便利设施",
+      "客房用品"
+    ],
+    "usphone": "əˈmɛnətiz",
+    "ukphone": "əˈmiːnətiz"
+  },
+  {
+    "name": "toiletries",
+    "trans": [
+      "洗漱用品"
+    ],
+    "usphone": "ˈtɔɪlətriz",
+    "ukphone": "ˈtɔɪlətriz"
+  },
+  {
+    "name": "extra towels",
+    "trans": [
+      "额外毛巾"
+    ],
+    "usphone": "ˌɛkstrə ˈtaʊəlz",
+    "ukphone": "ˌekstrə ˈtaʊəlz"
+  },
+  {
+    "name": "extra bed",
+    "trans": [
+      "加床"
+    ],
+    "usphone": "ˌɛkstrə ˈbɛd",
+    "ukphone": "ˌekstrə ˈbed"
+  },
+  {
+    "name": "air conditioning",
+    "trans": [
+      "空调"
+    ],
+    "usphone": "ˈɛr kənˌdɪʃənɪŋ",
+    "ukphone": "ˈeə kənˌdɪʃənɪŋ"
+  },
+  {
+    "name": "non-smoking room",
+    "trans": [
+      "无烟房"
+    ],
+    "usphone": "ˌnɑːn ˈsmoʊkɪŋ ruːm",
+    "ukphone": "ˌnɒn ˈsməʊkɪŋ ruːm"
+  },
+  {
+    "name": "ocean view",
+    "trans": [
+      "海景"
+    ],
+    "usphone": "ˈoʊʃən vjuː",
+    "ukphone": "ˈəʊʃən vjuː"
+  },
+  {
+    "name": "minibar",
+    "trans": [
+      "房内迷你吧"
+    ],
+    "usphone": "ˈmɪnibɑːr",
+    "ukphone": "ˈmɪnibɑː"
+  },
+  {
+    "name": "incidental charges",
+    "trans": [
+      "杂项费用"
+    ],
+    "usphone": "ˌɪnsɪˈdɛntəl ˈtʃɑːrdʒɪz",
+    "ukphone": "ˌɪnsɪˈdentəl ˈtʃɑːdʒɪz"
+  },
+  {
+    "name": "itemized bill",
+    "trans": [
+      "明细账单"
+    ],
+    "usphone": "ˈaɪtəmaɪzd bɪl",
+    "ukphone": "ˈaɪtəmaɪzd bɪl"
+  },
+  {
+    "name": "extra towel",
+    "trans": [
+      "额外的毛巾"
+    ],
+    "usphone": "ˌɛkstrə ˈtaʊəl",
+    "ukphone": "ˌɛkstrə ˈtaʊəl"
+  },
+  {
+    "name": "power adapter",
+    "trans": [
+      "电源适配器",
+      "转换插头"
+    ],
+    "usphone": "ˈpaʊər əˌdæptər",
+    "ukphone": "ˈpaʊər əˌdæptə"
+  },
+  {
+    "name": "blackout curtain",
+    "trans": [
+      "遮光窗帘"
+    ],
+    "usphone": "ˈblækaʊt ˌkɜːrtən",
+    "ukphone": "ˈblækaʊt ˌkɜːtən"
+  },
+  {
+    "name": "thermostat",
+    "trans": [
+      "温控器"
+    ],
+    "usphone": "ˈθɜːrməˌstæt",
+    "ukphone": "ˈθɜːməstæt"
+  },
+  {
+    "name": "heater",
+    "trans": [
+      "暖气",
+      "取暖器"
+    ],
+    "usphone": "ˈhiːtər",
+    "ukphone": "ˈhiːtə"
+  },
+  {
+    "name": "hair dryer",
+    "trans": [
+      "吹风机"
+    ],
+    "usphone": "ˈhɛr ˌdraɪər",
+    "ukphone": "ˈheə ˌdraɪə"
+  },
+  {
+    "name": "toothbrush",
+    "trans": [
+      "牙刷"
+    ],
+    "usphone": "ˈtuːθˌbrʌʃ",
+    "ukphone": "ˈtuːθbrʌʃ"
+  },
+  {
+    "name": "toothpaste",
+    "trans": [
+      "牙膏"
+    ],
+    "usphone": "ˈtuːθˌpeɪst",
+    "ukphone": "ˈtuːθpeɪst"
+  },
+  {
+    "name": "shampoo",
+    "trans": [
+      "洗发水"
+    ],
+    "usphone": "ʃæmˈpuː",
+    "ukphone": "ʃæmˈpuː"
+  },
+  {
+    "name": "body wash",
+    "trans": [
+      "沐浴露"
+    ],
+    "usphone": "ˈbɑːdi wɑːʃ",
+    "ukphone": "ˈbɒdi wɒʃ"
+  },
+  {
+    "name": "toilet paper",
+    "trans": [
+      "卫生纸"
+    ],
+    "usphone": "ˈtɔɪlət ˌpeɪpər",
+    "ukphone": "ˈtɔɪlət ˌpeɪpə"
+  },
+  {
+    "name": "slippers",
+    "trans": [
+      "拖鞋"
+    ],
+    "usphone": "ˈslɪpərz",
+    "ukphone": "ˈslɪpəz"
+  },
+  {
+    "name": "bathrobe",
+    "trans": [
+      "浴袍"
+    ],
+    "usphone": "ˈbæθˌroʊb",
+    "ukphone": "ˈbɑːθrəʊb"
+  },
+  {
+    "name": "extra pillow",
+    "trans": [
+      "额外的枕头"
+    ],
+    "usphone": "ˌɛkstrə ˈpɪloʊ",
+    "ukphone": "ˌɛkstrə ˈpɪləʊ"
+  },
+  {
+    "name": "bed sheets",
+    "trans": [
+      "床单"
+    ],
+    "usphone": "ˈbɛd ʃiːts",
+    "ukphone": "ˈbɛd ʃiːts"
+  },
+  {
+    "name": "mattress",
+    "trans": [
+      "床垫"
+    ],
+    "usphone": "ˈmætrəs",
+    "ukphone": "ˈmætrəs"
+  },
+  {
+    "name": "hanger",
+    "trans": [
+      "衣架"
+    ],
+    "usphone": "ˈhæŋər",
+    "ukphone": "ˈhæŋə"
+  },
+  {
+    "name": "iron",
+    "trans": [
+      "熨斗"
+    ],
+    "usphone": "ˈaɪərn",
+    "ukphone": "ˈaɪən"
+  },
+  {
+    "name": "ironing board",
+    "trans": [
+      "熨衣板"
+    ],
+    "usphone": "ˈaɪərnɪŋ bɔːrd",
+    "ukphone": "ˈaɪənɪŋ bɔːd"
+  },
+  {
+    "name": "kettle",
+    "trans": [
+      "电热水壶"
+    ],
+    "usphone": "ˈkɛtəl",
+    "ukphone": "ˈkɛtəl"
+  },
+  {
+    "name": "safe deposit box",
+    "trans": [
+      "保险箱"
+    ],
+    "usphone": "ˌseɪf dɪˈpɑːzɪt bɑːks",
+    "ukphone": "ˌseɪf dɪˈpɒzɪt bɒks"
+  },
+  {
+    "name": "remote control",
+    "trans": [
+      "遥控器"
+    ],
+    "usphone": "rɪˌmoʊt kənˈtroʊl",
+    "ukphone": "rɪˌməʊt kənˈtrəʊl"
+  },
+  {
+    "name": "Wi-Fi password",
+    "trans": [
+      "无线网络密码"
+    ],
+    "usphone": "ˈwaɪ faɪ ˌpæswɜːrd",
+    "ukphone": "ˈwaɪ faɪ ˌpɑːswɜːd"
+  },
+  {
+    "name": "power outlet",
+    "trans": [
+      "电源插座"
+    ],
+    "usphone": "ˈpaʊər ˌaʊtlɛt",
+    "ukphone": "ˈpaʊər ˌaʊtlɛt"
+  },
+  {
+    "name": "light switch",
+    "trans": [
+      "电灯开关"
+    ],
+    "usphone": "ˈlaɪt swɪtʃ",
+    "ukphone": "ˈlaɪt swɪtʃ"
+  },
+  {
+    "name": "shower head",
+    "trans": [
+      "淋浴喷头"
+    ],
+    "usphone": "ˈʃaʊər hɛd",
+    "ukphone": "ˈʃaʊə hɛd"
+  },
+  {
+    "name": "hot water",
+    "trans": [
+      "热水"
+    ],
+    "usphone": "ˌhɑːt ˈwɔːtər",
+    "ukphone": "ˌhɒt ˈwɔːtə"
+  },
+  {
+    "name": "clogged drain",
+    "trans": [
+      "下水道堵塞"
+    ],
+    "usphone": "ˌklɑːɡd ˈdreɪn",
+    "ukphone": "ˌklɒɡd ˈdreɪn"
+  },
+  {
+    "name": "laundry service",
+    "trans": [
+      "洗衣服务"
+    ],
+    "usphone": "ˈlɔːndri ˌsɜːrvɪs",
+    "ukphone": "ˈlɔːndri ˌsɜːvɪs"
+  },
+  {
+    "name": "do not disturb",
+    "trans": [
+      "请勿打扰"
+    ],
+    "usphone": "ˌduː nɑːt dɪˈstɜːrb",
+    "ukphone": "ˌduː nɒt dɪˈstɜːb"
+  },
+  {
+    "name": "room change",
+    "trans": [
+      "换房"
+    ],
+    "usphone": "ˈruːm tʃeɪndʒ",
+    "ukphone": "ˈruːm tʃeɪndʒ"
+  },
+  {
+    "name": "table for two",
+    "trans": [
+      "两人桌"
+    ],
+    "usphone": "ˈteɪbəl fər tuː",
+    "ukphone": "ˈteɪbəl fə tuː"
+  },
+  {
+    "name": "waiting list",
+    "trans": [
+      "候位名单"
+    ],
+    "usphone": "ˈweɪtɪŋ lɪst",
+    "ukphone": "ˈweɪtɪŋ lɪst"
+  },
+  {
+    "name": "booth",
+    "trans": [
+      "卡座"
+    ],
+    "usphone": "buːθ",
+    "ukphone": "buːð"
+  },
+  {
+    "name": "waiter",
+    "trans": [
+      "服务员",
+      "男侍者"
+    ],
+    "usphone": "ˈweɪtər",
+    "ukphone": "ˈweɪtə"
+  },
+  {
+    "name": "menu",
+    "trans": [
+      "菜单"
+    ],
+    "usphone": "ˈmɛnjuː",
+    "ukphone": "ˈmenjuː"
+  },
+  {
+    "name": "set menu",
+    "trans": [
+      "套餐菜单"
+    ],
+    "usphone": "ˌsɛt ˈmɛnjuː",
+    "ukphone": "ˌset ˈmenjuː"
+  },
+  {
+    "name": "wine list",
+    "trans": [
+      "酒单"
+    ],
+    "usphone": "ˈwaɪn lɪst",
+    "ukphone": "ˈwaɪn lɪst"
+  },
+  {
+    "name": "appetizer",
+    "trans": [
+      "开胃菜",
+      "前菜"
+    ],
+    "usphone": "ˈæpəˌtaɪzər",
+    "ukphone": "ˈæpɪtaɪzə"
+  },
+  {
+    "name": "main course",
+    "trans": [
+      "主菜"
+    ],
+    "usphone": "ˌmeɪn ˈkɔːrs",
+    "ukphone": "ˌmeɪn ˈkɔːs"
+  },
+  {
+    "name": "side dish",
+    "trans": [
+      "配菜"
+    ],
+    "usphone": "ˈsaɪd dɪʃ",
+    "ukphone": "ˈsaɪd dɪʃ"
+  },
+  {
+    "name": "dessert",
+    "trans": [
+      "甜点"
+    ],
+    "usphone": "dɪˈzɜːrt",
+    "ukphone": "dɪˈzɜːt"
+  },
+  {
+    "name": "beverage",
+    "trans": [
+      "饮料"
+    ],
+    "usphone": "ˈbɛvərɪdʒ",
+    "ukphone": "ˈbevərɪdʒ"
+  },
+  {
+    "name": "house special",
+    "trans": [
+      "招牌菜"
+    ],
+    "usphone": "ˌhaʊs ˈspɛʃəl",
+    "ukphone": "ˌhaʊs ˈspeʃəl"
+  },
+  {
+    "name": "recommendation",
+    "trans": [
+      "推荐"
+    ],
+    "usphone": "ˌrɛkəmɛnˈdeɪʃən",
+    "ukphone": "ˌrekəmenˈdeɪʃən"
+  },
+  {
+    "name": "take an order",
+    "trans": [
+      "接受点餐"
+    ],
+    "usphone": "ˌteɪk ən ˈɔːrdər",
+    "ukphone": "ˌteɪk ən ˈɔːdə"
+  },
+  {
+    "name": "rare",
+    "trans": [
+      "一分熟的"
+    ],
+    "usphone": "rɛr",
+    "ukphone": "reə"
+  },
+  {
+    "name": "medium rare",
+    "trans": [
+      "三分熟"
+    ],
+    "usphone": "ˌmiːdiəm ˈrɛr",
+    "ukphone": "ˌmiːdiəm ˈreə"
+  },
+  {
+    "name": "well done",
+    "trans": [
+      "全熟的"
+    ],
+    "usphone": "ˌwɛl ˈdʌn",
+    "ukphone": "ˌwel ˈdʌn"
+  },
+  {
+    "name": "vegetarian",
+    "trans": [
+      "素食的",
+      "素食者"
+    ],
+    "usphone": "ˌvɛdʒəˈtɛriən",
+    "ukphone": "ˌvedʒɪˈteəriən"
+  },
+  {
+    "name": "vegan",
+    "trans": [
+      "纯素的",
+      "纯素食者"
+    ],
+    "usphone": "ˈviːɡən",
+    "ukphone": "ˈviːɡən"
+  },
+  {
+    "name": "gluten-free",
+    "trans": [
+      "无麸质的"
+    ],
+    "usphone": "ˌɡluːtən ˈfriː",
+    "ukphone": "ˌɡluːtən ˈfriː"
+  },
+  {
+    "name": "food allergy",
+    "trans": [
+      "食物过敏"
+    ],
+    "usphone": "ˈfuːd ˌælərdʒi",
+    "ukphone": "ˈfuːd ˌælədʒi"
+  },
+  {
+    "name": "spicy",
+    "trans": [
+      "辣的"
+    ],
+    "usphone": "ˈspaɪsi",
+    "ukphone": "ˈspaɪsi"
+  },
+  {
+    "name": "seasoning",
+    "trans": [
+      "调味料"
+    ],
+    "usphone": "ˈsiːzənɪŋ",
+    "ukphone": "ˈsiːzənɪŋ"
+  },
+  {
+    "name": "dressing",
+    "trans": [
+      "沙拉酱"
+    ],
+    "usphone": "ˈdrɛsɪŋ",
+    "ukphone": "ˈdresɪŋ"
+  },
+  {
+    "name": "tap water",
+    "trans": [
+      "自来水"
+    ],
+    "usphone": "ˈtæp ˌwɔːtər",
+    "ukphone": "ˈtæp ˌwɔːtə"
+  },
+  {
+    "name": "sparkling water",
+    "trans": [
+      "气泡水"
+    ],
+    "usphone": "ˌspɑːrklɪŋ ˈwɔːtər",
+    "ukphone": "ˌspɑːklɪŋ ˈwɔːtə"
+  },
+  {
+    "name": "refill",
+    "trans": [
+      "续杯"
+    ],
+    "usphone": "ˈriːfɪl",
+    "ukphone": "ˈriːfɪl"
+  },
+  {
+    "name": "napkin",
+    "trans": [
+      "餐巾"
+    ],
+    "usphone": "ˈnæpkɪn",
+    "ukphone": "ˈnæpkɪn"
+  },
+  {
+    "name": "cutlery",
+    "trans": [
+      "刀叉餐具"
+    ],
+    "usphone": "ˈkʌtləri",
+    "ukphone": "ˈkʌtləri"
+  },
+  {
+    "name": "chopsticks",
+    "trans": [
+      "筷子"
+    ],
+    "usphone": "ˈtʃɑːpstɪks",
+    "ukphone": "ˈtʃɒpstɪks"
+  },
+  {
+    "name": "takeout",
+    "trans": [
+      "外带食品"
+    ],
+    "usphone": "ˈteɪkaʊt",
+    "ukphone": "ˈteɪkaʊt"
+  },
+  {
+    "name": "doggy bag",
+    "trans": [
+      "打包袋"
+    ],
+    "usphone": "ˈdɔːɡi bæɡ",
+    "ukphone": "ˈdɒɡi bæɡ"
+  },
+  {
+    "name": "check, please",
+    "trans": [
+      "请结账"
+    ],
+    "usphone": "ˌtʃɛk ˈpliːz",
+    "ukphone": "ˌtʃek ˈpliːz"
+  },
+  {
+    "name": "split the bill",
+    "trans": [
+      "分开结账",
+      "AA制"
+    ],
+    "usphone": "ˌsplɪt ðə ˈbɪl",
+    "ukphone": "ˌsplɪt ðə ˈbɪl"
+  },
+  {
+    "name": "service charge",
+    "trans": [
+      "服务费"
+    ],
+    "usphone": "ˈsɜːrvɪs tʃɑːrdʒ",
+    "ukphone": "ˈsɜːvɪs tʃɑːdʒ"
+  },
+  {
+    "name": "gratuity",
+    "trans": [
+      "小费"
+    ],
+    "usphone": "ɡrəˈtuːəti",
+    "ukphone": "ɡrəˈtjuːəti"
+  },
+  {
+    "name": "receipt",
+    "trans": [
+      "收据",
+      "小票"
+    ],
+    "usphone": "rɪˈsiːt",
+    "ukphone": "rɪˈsiːt"
+  },
+  {
+    "name": "dairy-free",
+    "trans": [
+      "无乳制品的"
+    ],
+    "usphone": "ˌdɛri ˈfriː",
+    "ukphone": "ˌdeəri ˈfriː"
+  },
+  {
+    "name": "nut allergy",
+    "trans": [
+      "坚果过敏"
+    ],
+    "usphone": "ˈnʌt ˌælərdʒi",
+    "ukphone": "ˈnʌt ˌælədʒi"
+  },
+  {
+    "name": "shellfish allergy",
+    "trans": [
+      "贝类及甲壳类过敏"
+    ],
+    "usphone": "ˈʃɛlfɪʃ ˌælərdʒi",
+    "ukphone": "ˈʃɛlfɪʃ ˌælədʒi"
+  },
+  {
+    "name": "lactose intolerant",
+    "trans": [
+      "乳糖不耐受的"
+    ],
+    "usphone": "ˌlæktoʊs ɪnˈtɑːlərənt",
+    "ukphone": "ˌlæktəʊs ɪnˈtɒlərənt"
+  },
+  {
+    "name": "peanut-free",
+    "trans": [
+      "不含花生的"
+    ],
+    "usphone": "ˌpiːnʌt ˈfriː",
+    "ukphone": "ˌpiːnʌt ˈfriː"
+  },
+  {
+    "name": "sugar-free",
+    "trans": [
+      "无糖的"
+    ],
+    "usphone": "ˌʃʊɡər ˈfriː",
+    "ukphone": "ˌʃʊɡə ˈfriː"
+  },
+  {
+    "name": "low-sodium",
+    "trans": [
+      "低钠的",
+      "低盐的"
+    ],
+    "usphone": "ˌloʊ ˈsoʊdiəm",
+    "ukphone": "ˌləʊ ˈsəʊdiəm"
+  },
+  {
+    "name": "halal",
+    "trans": [
+      "清真的"
+    ],
+    "usphone": "həˈlɑːl",
+    "ukphone": "həˈlɑːl"
+  },
+  {
+    "name": "kosher",
+    "trans": [
+      "符合犹太教规的"
+    ],
+    "usphone": "ˈkoʊʃər",
+    "ukphone": "ˈkəʊʃə"
+  },
+  {
+    "name": "pan-seared",
+    "trans": [
+      "香煎的"
+    ],
+    "usphone": "ˌpæn ˈsɪrd",
+    "ukphone": "ˌpæn ˈsɪəd"
+  },
+  {
+    "name": "grilled",
+    "trans": [
+      "炙烤的",
+      "烧烤的"
+    ],
+    "usphone": "ɡrɪld",
+    "ukphone": "ɡrɪld"
+  },
+  {
+    "name": "steamed",
+    "trans": [
+      "清蒸的"
+    ],
+    "usphone": "stiːmd",
+    "ukphone": "stiːmd"
+  },
+  {
+    "name": "deep-fried",
+    "trans": [
+      "油炸的"
+    ],
+    "usphone": "ˌdiːp ˈfraɪd",
+    "ukphone": "ˌdiːp ˈfraɪd"
+  },
+  {
+    "name": "stir-fried",
+    "trans": [
+      "翻炒的"
+    ],
+    "usphone": "ˌstɜːr ˈfraɪd",
+    "ukphone": "ˌstɜː ˈfraɪd"
+  },
+  {
+    "name": "roasted",
+    "trans": [
+      "烤制的"
+    ],
+    "usphone": "ˈroʊstɪd",
+    "ukphone": "ˈrəʊstɪd"
+  },
+  {
+    "name": "baked",
+    "trans": [
+      "烘烤的",
+      "焗的"
+    ],
+    "usphone": "beɪkt",
+    "ukphone": "beɪkt"
+  },
+  {
+    "name": "boiled",
+    "trans": [
+      "水煮的"
+    ],
+    "usphone": "bɔɪld",
+    "ukphone": "bɔɪld"
+  },
+  {
+    "name": "braised",
+    "trans": [
+      "红烧的",
+      "炖焖的"
+    ],
+    "usphone": "breɪzd",
+    "ukphone": "breɪzd"
+  },
+  {
+    "name": "smoked",
+    "trans": [
+      "烟熏的"
+    ],
+    "usphone": "smoʊkt",
+    "ukphone": "sməʊkt"
+  },
+  {
+    "name": "poached",
+    "trans": [
+      "水波煮的",
+      "汆熟的"
+    ],
+    "usphone": "poʊtʃt",
+    "ukphone": "pəʊtʃt"
+  },
+  {
+    "name": "sauteed",
+    "trans": [
+      "嫩煎的",
+      "快炒的"
+    ],
+    "usphone": "sɔːˈteɪd",
+    "ukphone": "ˈsəʊteɪd"
+  },
+  {
+    "name": "raw",
+    "trans": [
+      "生的"
+    ],
+    "usphone": "rɔː",
+    "ukphone": "rɔː"
+  },
+  {
+    "name": "well-done",
+    "trans": [
+      "全熟的"
+    ],
+    "usphone": "ˌwɛl ˈdʌn",
+    "ukphone": "ˌwɛl ˈdʌn"
+  },
+  {
+    "name": "crispy",
+    "trans": [
+      "酥脆的"
+    ],
+    "usphone": "ˈkrɪspi",
+    "ukphone": "ˈkrɪspi"
+  },
+  {
+    "name": "tender",
+    "trans": [
+      "鲜嫩的"
+    ],
+    "usphone": "ˈtɛndər",
+    "ukphone": "ˈtɛndə"
+  },
+  {
+    "name": "mild",
+    "trans": [
+      "微辣的",
+      "味道温和的"
+    ],
+    "usphone": "maɪld",
+    "ukphone": "maɪld"
+  },
+  {
+    "name": "savory",
+    "trans": [
+      "咸香的"
+    ],
+    "usphone": "ˈseɪvəri",
+    "ukphone": "ˈseɪvəri"
+  },
+  {
+    "name": "greasy",
+    "trans": [
+      "油腻的食物",
+      "油腻的"
+    ],
+    "usphone": "ˈɡriːsi",
+    "ukphone": "ˈɡriːsi"
+  },
+  {
+    "name": "dressing on the side",
+    "trans": [
+      "沙拉酱分开放"
+    ],
+    "usphone": "ˈdrɛsɪŋ ɑːn ðə saɪd",
+    "ukphone": "ˈdrɛsɪŋ ɒn ðə saɪd"
+  },
+  {
+    "name": "no cilantro",
+    "trans": [
+      "不要香菜"
+    ],
+    "usphone": "ˌnoʊ sɪˈlæntroʊ",
+    "ukphone": "ˌnəʊ sɪˈlæntrəʊ"
+  },
+  {
+    "name": "extra sauce",
+    "trans": [
+      "多加酱汁"
+    ],
+    "usphone": "ˌɛkstrə ˈsɔːs",
+    "ukphone": "ˌɛkstrə ˈsɔːs"
+  },
+  {
+    "name": "hold the onions",
+    "trans": [
+      "不要放洋葱"
+    ],
+    "usphone": "ˌhoʊld ði ˈʌnjənz",
+    "ukphone": "ˌhəʊld ði ˈʌnjənz"
+  },
+  {
+    "name": "substitute",
+    "trans": [
+      "替换",
+      "替代品"
+    ],
+    "usphone": "ˈsʌbstɪtuːt",
+    "ukphone": "ˈsʌbstɪtjuːt"
+  },
+  {
+    "name": "dietary restrictions",
+    "trans": [
+      "饮食限制",
+      "忌口"
+    ],
+    "usphone": "ˈdaɪəˌtɛri rɪˈstrɪkʃənz",
+    "ukphone": "ˈdaɪətəri rɪˈstrɪkʃənz"
+  },
+  {
+    "name": "cross-contamination",
+    "trans": [
+      "交叉污染"
+    ],
+    "usphone": "ˌkrɔːs kənˌtæmɪˈneɪʃən",
+    "ukphone": "ˌkrɒs kənˌtæmɪˈneɪʃən"
+  },
+  {
+    "name": "oat milk",
+    "trans": [
+      "燕麦奶"
+    ],
+    "usphone": "ˈoʊt mɪlk",
+    "ukphone": "ˈəʊt mɪlk"
+  },
+  {
+    "name": "soy milk",
+    "trans": [
+      "豆奶",
+      "豆浆"
+    ],
+    "usphone": "ˈsɔɪ mɪlk",
+    "ukphone": "ˈsɔɪ mɪlk"
+  },
+  {
+    "name": "decaf",
+    "trans": [
+      "低因咖啡"
+    ],
+    "usphone": "ˈdiːkæf",
+    "ukphone": "ˈdiːkæf"
+  },
+  {
+    "name": "espresso",
+    "trans": [
+      "意式浓缩咖啡"
+    ],
+    "usphone": "ɛˈsprɛsoʊ",
+    "ukphone": "ɛˈsprɛsəʊ"
+  },
+  {
+    "name": "americano",
+    "trans": [
+      "美式咖啡"
+    ],
+    "usphone": "əˌmɛrɪˈkɑːnoʊ",
+    "ukphone": "əˌmɛrɪˈkɑːnəʊ"
+  },
+  {
+    "name": "cappuccino",
+    "trans": [
+      "卡布奇诺"
+    ],
+    "usphone": "ˌkæpəˈtʃiːnoʊ",
+    "ukphone": "ˌkæpʊˈtʃiːnəʊ"
+  },
+  {
+    "name": "flat white",
+    "trans": [
+      "馥芮白",
+      "澳白咖啡"
+    ],
+    "usphone": "ˌflæt ˈwaɪt",
+    "ukphone": "ˌflæt ˈwaɪt"
+  },
+  {
+    "name": "iced latte",
+    "trans": [
+      "冰拿铁"
+    ],
+    "usphone": "ˌaɪst ˈlɑːteɪ",
+    "ukphone": "ˌaɪst ˈlæteɪ"
+  },
+  {
+    "name": "cold brew",
+    "trans": [
+      "冷萃咖啡"
+    ],
+    "usphone": "ˌkoʊld ˈbruː",
+    "ukphone": "ˌkəʊld ˈbruː"
+  },
+  {
+    "name": "pour-over",
+    "trans": [
+      "手冲咖啡"
+    ],
+    "usphone": "ˈpɔːr ˌoʊvər",
+    "ukphone": "ˈpɔːr ˌəʊvə"
+  },
+  {
+    "name": "extra shot",
+    "trans": [
+      "额外一份浓缩咖啡"
+    ],
+    "usphone": "ˌɛkstrə ˈʃɑːt",
+    "ukphone": "ˌɛkstrə ˈʃɒt"
+  },
+  {
+    "name": "whipped cream",
+    "trans": [
+      "掼奶油",
+      "鲜奶油"
+    ],
+    "usphone": "ˌwɪpt ˈkriːm",
+    "ukphone": "ˌwɪpt ˈkriːm"
+  },
+  {
+    "name": "sugar-free syrup",
+    "trans": [
+      "无糖糖浆"
+    ],
+    "usphone": "ˌʃʊɡər friː ˈsɪrəp",
+    "ukphone": "ˌʃʊɡə friː ˈsɪrəp"
+  },
+  {
+    "name": "hot chocolate",
+    "trans": [
+      "热巧克力"
+    ],
+    "usphone": "ˌhɑːt ˈtʃɔːklət",
+    "ukphone": "ˌhɒt ˈtʃɒklət"
+  },
+  {
+    "name": "herbal tea",
+    "trans": [
+      "花草茶"
+    ],
+    "usphone": "ˌɜːrbəl ˈtiː",
+    "ukphone": "ˌhɜːbəl ˈtiː"
+  },
+  {
+    "name": "to go",
+    "trans": [
+      "外带"
+    ],
+    "usphone": "tə ˈɡoʊ",
+    "ukphone": "tə ˈɡəʊ"
+  },
+  {
+    "name": "for here",
+    "trans": [
+      "堂食"
+    ],
+    "usphone": "fər ˈhɪr",
+    "ukphone": "fə ˈhɪə"
+  },
+  {
+    "name": "croissant",
+    "trans": [
+      "可颂",
+      "牛角面包"
+    ],
+    "usphone": "krwɑːˈsɑːnt",
+    "ukphone": "ˈkwæsɒ̃"
+  },
+  {
+    "name": "sourdough",
+    "trans": [
+      "酸面包"
+    ],
+    "usphone": "ˈsaʊərdoʊ",
+    "ukphone": "ˈsaʊədəʊ"
+  },
+  {
+    "name": "baguette",
+    "trans": [
+      "法棍面包"
+    ],
+    "usphone": "bæˈɡɛt",
+    "ukphone": "bæˈɡɛt"
+  },
+  {
+    "name": "bagel",
+    "trans": [
+      "贝果"
+    ],
+    "usphone": "ˈbeɪɡəl",
+    "ukphone": "ˈbeɪɡəl"
+  },
+  {
+    "name": "cream cheese",
+    "trans": [
+      "奶油奶酪"
+    ],
+    "usphone": "ˈkriːm tʃiːz",
+    "ukphone": "ˌkriːm ˈtʃiːz"
+  },
+  {
+    "name": "muffin",
+    "trans": [
+      "麦芬蛋糕",
+      "松饼"
+    ],
+    "usphone": "ˈmʌfɪn",
+    "ukphone": "ˈmʌfɪn"
+  },
+  {
+    "name": "cinnamon roll",
+    "trans": [
+      "肉桂卷"
+    ],
+    "usphone": "ˌsɪnəmən ˈroʊl",
+    "ukphone": "ˌsɪnəmən ˈrəʊl"
+  },
+  {
+    "name": "cheesecake",
+    "trans": [
+      "芝士蛋糕"
+    ],
+    "usphone": "ˈtʃiːzkeɪk",
+    "ukphone": "ˈtʃiːzkeɪk"
+  },
+  {
+    "name": "freshly baked",
+    "trans": [
+      "新鲜出炉的"
+    ],
+    "usphone": "ˌfrɛʃli ˈbeɪkt",
+    "ukphone": "ˌfrɛʃli ˈbeɪkt"
+  },
+  {
+    "name": "draft beer",
+    "trans": [
+      "生啤酒",
+      "扎啤"
+    ],
+    "usphone": "ˌdræft ˈbɪr",
+    "ukphone": "ˌdrɑːft ˈbɪə"
+  },
+  {
+    "name": "craft beer",
+    "trans": [
+      "精酿啤酒"
+    ],
+    "usphone": "ˌkræft ˈbɪr",
+    "ukphone": "ˌkrɑːft ˈbɪə"
+  },
+  {
+    "name": "pint",
+    "trans": [
+      "品脱杯",
+      "一品脱啤酒"
+    ],
+    "usphone": "paɪnt",
+    "ukphone": "paɪnt"
+  },
+  {
+    "name": "house wine",
+    "trans": [
+      "招牌佐餐酒"
+    ],
+    "usphone": "ˌhaʊs ˈwaɪn",
+    "ukphone": "ˌhaʊs ˈwaɪn"
+  },
+  {
+    "name": "cocktail",
+    "trans": [
+      "鸡尾酒"
+    ],
+    "usphone": "ˈkɑːkteɪl",
+    "ukphone": "ˈkɒkteɪl"
+  },
+  {
+    "name": "mocktail",
+    "trans": [
+      "无酒精鸡尾酒"
+    ],
+    "usphone": "ˈmɑːkteɪl",
+    "ukphone": "ˈmɒkteɪl"
+  },
+  {
+    "name": "on the rocks",
+    "trans": [
+      "加冰块"
+    ],
+    "usphone": "ˌɑːn ðə ˈrɑːks",
+    "ukphone": "ˌɒn ðə ˈrɒks"
+  },
+  {
+    "name": "happy hour",
+    "trans": [
+      "欢乐时光",
+      "限时优惠时段"
+    ],
+    "usphone": "ˈhæpi ˌaʊər",
+    "ukphone": "ˈhæpi ˌaʊə"
+  },
+  {
+    "name": "bartender",
+    "trans": [
+      "调酒师"
+    ],
+    "usphone": "ˈbɑːrˌtɛndər",
+    "ukphone": "ˈbɑːˌtɛndə"
+  },
+  {
+    "name": "open a tab",
+    "trans": [
+      "开单记账"
+    ],
+    "usphone": "ˌoʊpən ə ˈtæb",
+    "ukphone": "ˌəʊpən ə ˈtæb"
+  },
+  {
+    "name": "last call",
+    "trans": [
+      "最后点单"
+    ],
+    "usphone": "ˌlæst ˈkɔːl",
+    "ukphone": "ˌlɑːst ˈkɔːl"
+  },
+  {
+    "name": "ID check",
+    "trans": [
+      "身份证件查验"
+    ],
+    "usphone": "ˌaɪ ˈdiː tʃɛk",
+    "ukphone": "ˌaɪ ˈdiː tʃɛk"
+  },
+  {
+    "name": "audio guide",
+    "trans": [
+      "语音导览器",
+      "语音讲解"
+    ],
+    "usphone": "ˈɔːdioʊ ɡaɪd",
+    "ukphone": "ˈɔːdiəʊ ɡaɪd"
+  },
+  {
+    "name": "guided tour",
+    "trans": [
+      "导游讲解游览"
+    ],
+    "usphone": "ˈɡaɪdɪd tʊr",
+    "ukphone": "ˈɡaɪdɪd tʊə"
+  },
+  {
+    "name": "admission fee",
+    "trans": [
+      "入场费",
+      "门票费"
+    ],
+    "usphone": "ədˈmɪʃən fiː",
+    "ukphone": "ədˈmɪʃən fiː"
+  },
+  {
+    "name": "skip the line",
+    "trans": [
+      "免排队入场"
+    ],
+    "usphone": "skɪp ðə laɪn",
+    "ukphone": "skɪp ðə laɪn"
+  },
+  {
+    "name": "scenic overlook",
+    "trans": [
+      "观景点"
+    ],
+    "usphone": "ˈsiːnɪk ˈoʊvərlʊk",
+    "ukphone": "ˈsiːnɪk ˈəʊvəlʊk"
+  },
+  {
+    "name": "observation deck",
+    "trans": [
+      "观景台",
+      "瞭望台"
+    ],
+    "usphone": "ˌɑːbzərˈveɪʃən dɛk",
+    "ukphone": "ˌɒbzəˈveɪʃən dɛk"
+  },
+  {
+    "name": "itinerary",
+    "trans": [
+      "行程安排",
+      "旅行路线"
+    ],
+    "usphone": "aɪˈtɪnəˌrɛri",
+    "ukphone": "aɪˈtɪnərəri"
+  },
+  {
+    "name": "opening hours",
+    "trans": [
+      "开放时间"
+    ],
+    "usphone": "ˈoʊpənɪŋ ˈaʊərz",
+    "ukphone": "ˈəʊpənɪŋ ˈaʊəz"
+  },
+  {
+    "name": "box office",
+    "trans": [
+      "票房售票窗口"
+    ],
+    "usphone": "ˈbɑːks ˌɔːfɪs",
+    "ukphone": "ˈbɒks ˌɒfɪs"
+  },
+  {
+    "name": "student discount",
+    "trans": [
+      "学生优惠"
+    ],
+    "usphone": "ˈstuːdənt ˈdɪskaʊnt",
+    "ukphone": "ˈstjuːdənt ˈdɪskaʊnt"
+  },
+  {
+    "name": "senior discount",
+    "trans": [
+      "老年人优惠"
+    ],
+    "usphone": "ˈsiːnjər ˈdɪskaʊnt",
+    "ukphone": "ˈsiːniə ˈdɪskaʊnt"
+  },
+  {
+    "name": "concession",
+    "trans": [
+      "优惠票价"
+    ],
+    "usphone": "kənˈsɛʃən",
+    "ukphone": "kənˈsɛʃən"
+  },
+  {
+    "name": "free entry",
+    "trans": [
+      "免费入场"
+    ],
+    "usphone": "friː ˈɛntri",
+    "ukphone": "friː ˈɛntri"
+  },
+  {
+    "name": "advance booking",
+    "trans": [
+      "提前预订"
+    ],
+    "usphone": "ədˈvæns ˈbʊkɪŋ",
+    "ukphone": "ədˈvɑːns ˈbʊkɪŋ"
+  },
+  {
+    "name": "timed entry",
+    "trans": [
+      "分时段入场"
+    ],
+    "usphone": "taɪmd ˈɛntri",
+    "ukphone": "taɪmd ˈɛntri"
+  },
+  {
+    "name": "sold out",
+    "trans": [
+      "售罄"
+    ],
+    "usphone": "ˌsoʊld ˈaʊt",
+    "ukphone": "ˌsəʊld ˈaʊt"
+  },
+  {
+    "name": "city pass",
+    "trans": [
+      "城市观光通票"
+    ],
+    "usphone": "ˈsɪti pæs",
+    "ukphone": "ˈsɪti pɑːs"
+  },
+  {
+    "name": "museum",
+    "trans": [
+      "博物馆"
+    ],
+    "usphone": "mjuˈziːəm",
+    "ukphone": "mjuˈziːəm"
+  },
+  {
+    "name": "art gallery",
+    "trans": [
+      "美术馆",
+      "画廊"
+    ],
+    "usphone": "ˈɑːrt ˌɡæləri",
+    "ukphone": "ˈɑːt ˌɡæləri"
+  },
+  {
+    "name": "exhibition",
+    "trans": [
+      "展览"
+    ],
+    "usphone": "ˌɛksɪˈbɪʃən",
+    "ukphone": "ˌɛksɪˈbɪʃən"
+  },
+  {
+    "name": "exhibit",
+    "trans": [
+      "展品",
+      "陈列"
+    ],
+    "usphone": "ɪɡˈzɪbɪt",
+    "ukphone": "ɪɡˈzɪbɪt"
+  },
+  {
+    "name": "permanent collection",
+    "trans": [
+      "常设馆藏"
+    ],
+    "usphone": "ˈpɜːrmənənt kəˈlɛkʃən",
+    "ukphone": "ˈpɜːmənənt kəˈlɛkʃən"
+  },
+  {
+    "name": "masterpiece",
+    "trans": [
+      "杰作"
+    ],
+    "usphone": "ˈmæstərpiːs",
+    "ukphone": "ˈmɑːstəpiːs"
+  },
+  {
+    "name": "sculpture",
+    "trans": [
+      "雕塑"
+    ],
+    "usphone": "ˈskʌlptʃər",
+    "ukphone": "ˈskʌlptʃə"
+  },
+  {
+    "name": "landmark",
+    "trans": [
+      "地标"
+    ],
+    "usphone": "ˈlændmɑːrk",
+    "ukphone": "ˈlændmɑːk"
+  },
+  {
+    "name": "monument",
+    "trans": [
+      "纪念碑",
+      "历史遗迹"
+    ],
+    "usphone": "ˈmɑːnjəmənt",
+    "ukphone": "ˈmɒnjʊmənt"
+  },
+  {
+    "name": "historic site",
+    "trans": [
+      "历史遗址"
+    ],
+    "usphone": "hɪˈstɔːrɪk saɪt",
+    "ukphone": "hɪˈstɒrɪk saɪt"
+  },
+  {
+    "name": "cathedral",
+    "trans": [
+      "大教堂"
+    ],
+    "usphone": "kəˈθiːdrəl",
+    "ukphone": "kəˈθiːdrəl"
+  },
+  {
+    "name": "castle",
+    "trans": [
+      "城堡"
+    ],
+    "usphone": "ˈkæsəl",
+    "ukphone": "ˈkɑːsəl"
+  },
+  {
+    "name": "palace",
+    "trans": [
+      "宫殿"
+    ],
+    "usphone": "ˈpæləs",
+    "ukphone": "ˈpæləs"
+  },
+  {
+    "name": "visitor center",
+    "trans": [
+      "游客中心"
+    ],
+    "usphone": "ˈvɪzɪtər ˈsɛntər",
+    "ukphone": "ˈvɪzɪtə ˈsɛntə"
+  },
+  {
+    "name": "tour guide",
+    "trans": [
+      "导游"
+    ],
+    "usphone": "ˈtʊr ɡaɪd",
+    "ukphone": "ˈtʊə ɡaɪd"
+  },
+  {
+    "name": "walking tour",
+    "trans": [
+      "步行游览"
+    ],
+    "usphone": "ˈwɔːkɪŋ tʊr",
+    "ukphone": "ˈwɔːkɪŋ tʊə"
+  },
+  {
+    "name": "meeting point",
+    "trans": [
+      "集合地点"
+    ],
+    "usphone": "ˈmiːtɪŋ pɔɪnt",
+    "ukphone": "ˈmiːtɪŋ pɔɪnt"
+  },
+  {
+    "name": "souvenir shop",
+    "trans": [
+      "纪念品商店"
+    ],
+    "usphone": "ˌsuːvəˈnɪr ʃɑːp",
+    "ukphone": "ˌsuːvəˈnɪə ʃɒp"
+  },
+  {
+    "name": "cloakroom",
+    "trans": [
+      "衣帽寄存处"
+    ],
+    "usphone": "ˈkloʊkruːm",
+    "ukphone": "ˈkləʊkruːm"
+  },
+  {
+    "name": "locker",
+    "trans": [
+      "储物柜"
+    ],
+    "usphone": "ˈlɑːkər",
+    "ukphone": "ˈlɒkə"
+  },
+  {
+    "name": "no flash photography",
+    "trans": [
+      "禁止闪光拍照"
+    ],
+    "usphone": "noʊ flæʃ fəˈtɑːɡrəfi",
+    "ukphone": "nəʊ flæʃ fəˈtɒɡrəfi"
+  },
+  {
+    "name": "last admission",
+    "trans": [
+      "最晚入场时间"
+    ],
+    "usphone": "læst ədˈmɪʃən",
+    "ukphone": "lɑːst ədˈmɪʃən"
+  },
+  {
+    "name": "fitting room",
+    "trans": [
+      "试衣间"
+    ],
+    "usphone": "ˈfɪtɪŋ ruːm",
+    "ukphone": "ˈfɪtɪŋ ruːm"
+  },
+  {
+    "name": "try on",
+    "trans": [
+      "试穿",
+      "试戴"
+    ],
+    "usphone": "ˌtraɪ ˈɑːn",
+    "ukphone": "ˌtraɪ ˈɒn"
+  },
+  {
+    "name": "size chart",
+    "trans": [
+      "尺码表"
+    ],
+    "usphone": "ˈsaɪz tʃɑːrt",
+    "ukphone": "ˈsaɪz tʃɑːt"
+  },
+  {
+    "name": "extra small",
+    "trans": [
+      "加小号"
+    ],
+    "usphone": "ˌɛkstrə ˈsmɔːl",
+    "ukphone": "ˌɛkstrə ˈsmɔːl"
+  },
+  {
+    "name": "medium",
+    "trans": [
+      "中号"
+    ],
+    "usphone": "ˈmiːdiəm",
+    "ukphone": "ˈmiːdiəm"
+  },
+  {
+    "name": "extra large",
+    "trans": [
+      "加大号"
+    ],
+    "usphone": "ˌɛkstrə ˈlɑːrdʒ",
+    "ukphone": "ˌɛkstrə ˈlɑːdʒ"
+  },
+  {
+    "name": "one size",
+    "trans": [
+      "均码"
+    ],
+    "usphone": "ˌwʌn ˈsaɪz",
+    "ukphone": "ˌwʌn ˈsaɪz"
+  },
+  {
+    "name": "too tight",
+    "trans": [
+      "太紧"
+    ],
+    "usphone": "ˌtuː ˈtaɪt",
+    "ukphone": "ˌtuː ˈtaɪt"
+  },
+  {
+    "name": "loose fit",
+    "trans": [
+      "宽松版型"
+    ],
+    "usphone": "ˌluːs ˈfɪt",
+    "ukphone": "ˌluːs ˈfɪt"
+  },
+  {
+    "name": "shoe size",
+    "trans": [
+      "鞋码"
+    ],
+    "usphone": "ˈʃuː saɪz",
+    "ukphone": "ˈʃuː saɪz"
+  },
+  {
+    "name": "in stock",
+    "trans": [
+      "有现货"
+    ],
+    "usphone": "ˌɪn ˈstɑːk",
+    "ukphone": "ˌɪn ˈstɒk"
+  },
+  {
+    "name": "out of stock",
+    "trans": [
+      "缺货",
+      "无库存"
+    ],
+    "usphone": "ˌaʊt əv ˈstɑːk",
+    "ukphone": "ˌaʊt əv ˈstɒk"
+  },
+  {
+    "name": "price tag",
+    "trans": [
+      "价格标签"
+    ],
+    "usphone": "ˈpraɪs tæɡ",
+    "ukphone": "ˈpraɪs tæɡ"
+  },
+  {
+    "name": "discount",
+    "trans": [
+      "折扣"
+    ],
+    "usphone": "ˈdɪskaʊnt",
+    "ukphone": "ˈdɪskaʊnt"
+  },
+  {
+    "name": "clearance sale",
+    "trans": [
+      "清仓大甩卖"
+    ],
+    "usphone": "ˈklɪrəns seɪl",
+    "ukphone": "ˈklɪərəns seɪl"
+  },
+  {
+    "name": "on sale",
+    "trans": [
+      "打折促销"
+    ],
+    "usphone": "ˌɑːn ˈseɪl",
+    "ukphone": "ˌɒn ˈseɪl"
+  },
+  {
+    "name": "buy one get one",
+    "trans": [
+      "买一送一"
+    ],
+    "usphone": "ˌbaɪ wʌn ɡɛt ˈwʌn",
+    "ukphone": "ˌbaɪ wʌn ɡɛt ˈwʌn"
+  },
+  {
+    "name": "coupon",
+    "trans": [
+      "优惠券"
+    ],
+    "usphone": "ˈkuːpɑːn",
+    "ukphone": "ˈkuːpɒn"
+  },
+  {
+    "name": "membership card",
+    "trans": [
+      "会员卡"
+    ],
+    "usphone": "ˈmɛmbərʃɪp kɑːrd",
+    "ukphone": "ˈmɛmbəʃɪp kɑːd"
+  },
+  {
+    "name": "checkout counter",
+    "trans": [
+      "收银台"
+    ],
+    "usphone": "ˈtʃɛkaʊt ˌkaʊntər",
+    "ukphone": "ˈtʃɛkaʊt ˌkaʊntə"
+  },
+  {
+    "name": "cashier",
+    "trans": [
+      "收银员"
+    ],
+    "usphone": "kæˈʃɪr",
+    "ukphone": "kæˈʃɪə"
+  },
+  {
+    "name": "contactless payment",
+    "trans": [
+      "非接触式支付"
+    ],
+    "usphone": "ˈkɑːntæktləs ˈpeɪmənt",
+    "ukphone": "ˈkɒntæktləs ˈpeɪmənt"
+  },
+  {
+    "name": "credit card",
+    "trans": [
+      "信用卡"
+    ],
+    "usphone": "ˈkrɛdɪt kɑːrd",
+    "ukphone": "ˈkrɛdɪt kɑːd"
+  },
+  {
+    "name": "pay in cash",
+    "trans": [
+      "现金支付"
+    ],
+    "usphone": "ˌpeɪ ɪn ˈkæʃ",
+    "ukphone": "ˌpeɪ ɪn ˈkæʃ"
+  },
+  {
+    "name": "exchange rate",
+    "trans": [
+      "汇率"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ reɪt",
+    "ukphone": "ɪksˈtʃeɪndʒ reɪt"
+  },
+  {
+    "name": "installment",
+    "trans": [
+      "分期付款"
+    ],
+    "usphone": "ɪnˈstɔːlmənt",
+    "ukphone": "ɪnˈstɔːlmənt"
+  },
+  {
+    "name": "shopping bag",
+    "trans": [
+      "购物袋"
+    ],
+    "usphone": "ˈʃɑːpɪŋ bæɡ",
+    "ukphone": "ˈʃɒpɪŋ bæɡ"
+  },
+  {
+    "name": "gift wrap",
+    "trans": [
+      "礼品包装"
+    ],
+    "usphone": "ˈɡɪft ræp",
+    "ukphone": "ˈɡɪft ræp"
+  },
+  {
+    "name": "exchange policy",
+    "trans": [
+      "换货政策"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ ˌpɑːləsi",
+    "ukphone": "ɪksˈtʃeɪndʒ ˌpɒləsi"
+  },
+  {
+    "name": "return policy",
+    "trans": [
+      "退货政策"
+    ],
+    "usphone": "rɪˈtɜːrn ˌpɑːləsi",
+    "ukphone": "rɪˈtɜːn ˌpɒləsi"
+  },
+  {
+    "name": "refund",
+    "trans": [
+      "退款"
+    ],
+    "usphone": "ˈriːfʌnd",
+    "ukphone": "ˈriːfʌnd"
+  },
+  {
+    "name": "warranty card",
+    "trans": [
+      "保修卡"
+    ],
+    "usphone": "ˈwɔːrənti kɑːrd",
+    "ukphone": "ˈwɒrənti kɑːd"
+  },
+  {
+    "name": "duty-free shop",
+    "trans": [
+      "免税店"
+    ],
+    "usphone": "ˌduːti ˈfriː ʃɑːp",
+    "ukphone": "ˌdjuːti ˈfriː ʃɒp"
+  },
+  {
+    "name": "tax refund",
+    "trans": [
+      "退税"
+    ],
+    "usphone": "ˈtæks ˌriːfʌnd",
+    "ukphone": "ˈtæks ˌriːfʌnd"
+  },
+  {
+    "name": "tax-free form",
+    "trans": [
+      "免税退税单"
+    ],
+    "usphone": "ˌtæks ˈfriː fɔːrm",
+    "ukphone": "ˌtæks ˈfriː fɔːm"
+  },
+  {
+    "name": "sales tax",
+    "trans": [
+      "销售税"
+    ],
+    "usphone": "ˈseɪlz tæks",
+    "ukphone": "ˈseɪlz tæks"
+  },
+  {
+    "name": "customs stamp",
+    "trans": [
+      "海关盖章"
+    ],
+    "usphone": "ˈkʌstəmz stæmp",
+    "ukphone": "ˈkʌstəmz stæmp"
+  },
+  {
+    "name": "lost and found",
+    "trans": [
+      "失物招领处"
+    ],
+    "usphone": "ˌlɔːst ən ˈfaʊnd",
+    "ukphone": "ˌlɒst ən ˈfaʊnd"
+  },
+  {
+    "name": "embassy",
+    "trans": [
+      "大使馆"
+    ],
+    "usphone": "ˈɛmbəsi",
+    "ukphone": "ˈɛmbəsi"
+  },
+  {
+    "name": "consulate",
+    "trans": [
+      "领事馆"
+    ],
+    "usphone": "ˈkɑːnsələt",
+    "ukphone": "ˈkɒnsjʊlət"
+  },
+  {
+    "name": "travel insurance",
+    "trans": [
+      "旅行保险"
+    ],
+    "usphone": "ˈtrævəl ɪnˈʃʊrəns",
+    "ukphone": "ˈtrævəl ɪnˈʃʊərəns"
+  },
+  {
+    "name": "insurance claim",
+    "trans": [
+      "保险理赔"
+    ],
+    "usphone": "ɪnˈʃʊrəns kleɪm",
+    "ukphone": "ɪnˈʃʊərəns kleɪm"
+  },
+  {
+    "name": "pickpocket",
+    "trans": [
+      "扒手"
+    ],
+    "usphone": "ˈpɪkˌpɑːkɪt",
+    "ukphone": "ˈpɪkˌpɒkɪt"
+  },
+  {
+    "name": "theft",
+    "trans": [
+      "盗窃"
+    ],
+    "usphone": "θɛft",
+    "ukphone": "θɛft"
+  },
+  {
+    "name": "robbery",
+    "trans": [
+      "抢劫"
+    ],
+    "usphone": "ˈrɑːbəri",
+    "ukphone": "ˈrɒbəri"
+  },
+  {
+    "name": "scam",
+    "trans": [
+      "骗局",
+      "诈骗"
+    ],
+    "usphone": "skæm",
+    "ukphone": "skæm"
+  },
+  {
+    "name": "stolen wallet",
+    "trans": [
+      "被盗的钱包"
+    ],
+    "usphone": "ˈstoʊlən ˈwɑːlɪt",
+    "ukphone": "ˈstəʊlən ˈwɒlɪt"
+  },
+  {
+    "name": "lost passport",
+    "trans": [
+      "遗失的护照"
+    ],
+    "usphone": "ˌlɔːst ˈpæspɔːrt",
+    "ukphone": "ˌlɒst ˈpɑːspɔːt"
+  },
+  {
+    "name": "emergency passport",
+    "trans": [
+      "应急护照"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˈpæspɔːrt",
+    "ukphone": "ɪˈmɜːdʒənsi ˈpɑːspɔːt"
+  },
+  {
+    "name": "police station",
+    "trans": [
+      "警察局"
+    ],
+    "usphone": "pəˈliːs ˌsteɪʃən",
+    "ukphone": "pəˈliːs ˌsteɪʃən"
+  },
+  {
+    "name": "police report",
+    "trans": [
+      "报警记录",
+      "警方报告"
+    ],
+    "usphone": "pəˈliːs rɪˈpɔːrt",
+    "ukphone": "pəˈliːs rɪˈpɔːt"
+  },
+  {
+    "name": "witness",
+    "trans": [
+      "目击者",
+      "证人"
+    ],
+    "usphone": "ˈwɪtnəs",
+    "ukphone": "ˈwɪtnəs"
+  },
+  {
+    "name": "missing luggage",
+    "trans": [
+      "丢失的行李"
+    ],
+    "usphone": "ˈmɪsɪŋ ˈlʌɡɪdʒ",
+    "ukphone": "ˈmɪsɪŋ ˈlʌɡɪdʒ"
+  },
+  {
+    "name": "delayed baggage",
+    "trans": [
+      "延误行李"
+    ],
+    "usphone": "dɪˈleɪd ˈbæɡɪdʒ",
+    "ukphone": "dɪˈleɪd ˈbæɡɪdʒ"
+  },
+  {
+    "name": "claim form",
+    "trans": [
+      "索赔申请表"
+    ],
+    "usphone": "ˈkleɪm fɔːrm",
+    "ukphone": "ˈkleɪm fɔːm"
+  },
+  {
+    "name": "first aid",
+    "trans": [
+      "急救"
+    ],
+    "usphone": "ˌfɜːrst ˈeɪd",
+    "ukphone": "ˌfɜːst ˈeɪd"
+  },
+  {
+    "name": "first aid kit",
+    "trans": [
+      "急救箱"
+    ],
+    "usphone": "ˌfɜːrst ˈeɪd kɪt",
+    "ukphone": "ˌfɜːst ˈeɪd kɪt"
+  },
+  {
+    "name": "ambulance",
+    "trans": [
+      "救护车"
+    ],
+    "usphone": "ˈæmbjələns",
+    "ukphone": "ˈæmbjʊləns"
+  },
+  {
+    "name": "emergency room",
+    "trans": [
+      "急诊室"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ruːm",
+    "ukphone": "ɪˈmɜːdʒənsi ruːm"
+  },
+  {
+    "name": "pharmacy",
+    "trans": [
+      "药房"
+    ],
+    "usphone": "ˈfɑːrməsi",
+    "ukphone": "ˈfɑːməsi"
+  },
+  {
+    "name": "prescription",
+    "trans": [
+      "处方"
+    ],
+    "usphone": "prɪˈskrɪpʃən",
+    "ukphone": "prɪˈskrɪpʃən"
+  },
+  {
+    "name": "allergic reaction",
+    "trans": [
+      "过敏反应"
+    ],
+    "usphone": "əˈlɜːrdʒɪk riˈækʃən",
+    "ukphone": "əˈlɜːdʒɪk riˈækʃən"
+  },
+  {
+    "name": "food poisoning",
+    "trans": [
+      "食物中毒"
+    ],
+    "usphone": "ˈfuːd ˌpɔɪzənɪŋ",
+    "ukphone": "ˈfuːd ˌpɔɪzənɪŋ"
+  },
+  {
+    "name": "injury",
+    "trans": [
+      "受伤",
+      "损伤"
+    ],
+    "usphone": "ˈɪndʒəri",
+    "ukphone": "ˈɪndʒəri"
+  },
+  {
+    "name": "emergency exit",
+    "trans": [
+      "紧急出口"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˈɛɡzɪt",
+    "ukphone": "ɪˈmɜːdʒənsi ˈɛksɪt"
+  },
+  {
+    "name": "fire alarm",
+    "trans": [
+      "火灾警报器"
+    ],
+    "usphone": "ˈfaɪər əˌlɑːrm",
+    "ukphone": "ˈfaɪər əˌlɑːm"
+  },
+  {
+    "name": "fire extinguisher",
+    "trans": [
+      "灭火器"
+    ],
+    "usphone": "ˈfaɪər ɪkˌstɪŋɡwɪʃər",
+    "ukphone": "ˈfaɪər ɪkˌstɪŋɡwɪʃə"
+  },
+  {
+    "name": "evacuation",
+    "trans": [
+      "疏散",
+      "撤离"
+    ],
+    "usphone": "ɪˌvækjuˈeɪʃən",
+    "ukphone": "ɪˌvækjuˈeɪʃən"
+  },
+  {
+    "name": "earthquake",
+    "trans": [
+      "地震"
+    ],
+    "usphone": "ˈɜːrθkweɪk",
+    "ukphone": "ˈɜːθkweɪk"
+  },
+  {
+    "name": "helpline",
+    "trans": [
+      "求助热线"
+    ],
+    "usphone": "ˈhɛlplaɪn",
+    "ukphone": "ˈhɛlplaɪn"
+  },
+  {
+    "name": "emergency contact",
+    "trans": [
+      "紧急联系人"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˈkɑːntækt",
+    "ukphone": "ɪˈmɜːdʒənsi ˈkɒntækt"
+  },
+  {
+    "name": "block the card",
+    "trans": [
+      "冻结银行卡"
+    ],
+    "usphone": "ˈblɑːk ðə kɑːrd",
+    "ukphone": "ˈblɒk ðə kɑːd"
+  },
+  {
+    "name": "replacement card",
+    "trans": [
+      "补办的卡"
+    ],
+    "usphone": "rɪˈpleɪsmənt kɑːrd",
+    "ukphone": "rɪˈpleɪsmənt kɑːd"
+  },
+  {
+    "name": "flight cancellation",
+    "trans": [
+      "航班取消"
+    ],
+    "usphone": "ˈflaɪt ˌkænsəˈleɪʃən",
+    "ukphone": "ˈflaɪt ˌkænsəˈleɪʃən"
+  },
+  {
+    "name": "call for help",
+    "trans": [
+      "呼救",
+      "求助"
+    ],
+    "usphone": "ˌkɔːl fər ˈhɛlp",
+    "ukphone": "ˌkɔːl fə ˈhɛlp"
+  }
+]
