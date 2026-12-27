@@ -3,10 +3,14 @@ name: E2E
 on:
   pull_request:
   push:
-    branches:
-      - master
-      # A release is put together on these, before its pull request.
-      - 'release/**'
+    branches: [master]
+  # For a branch without a pull request. With one, every version is tested anyway.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # To look for a run that has tested the same files.
+  actions: read
 
 concurrency:
   group: e2e-${{ github.ref }}
@@ -14,8 +18,50 @@ concurrency:
   cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.plan.outputs.jobs }}
+      # The name of the note that says these files have passed everything. It is empty when not everything runs.
+      note: ${{ steps.plan.outputs.note }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # A pull request is tested as its merge with master, so the commit before is master.
+          fetch-depth: 2
+      - name: Choose what to run
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          note="e2e-passed-$(git rev-parse 'HEAD^{tree}')"
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            git diff --name-only --no-renames HEAD^1 HEAD > "$RUNNER_TEMP/files"
+          else
+            : > "$RUNNER_TEMP/files"
+          fi
+          jobs=$(node scripts/e2e-jobs.js < "$RUNNER_TEMP/files")
+          if [ "$jobs" != "$(node scripts/e2e-jobs.js < /dev/null)" ]; then note=; fi
+
+          # After the merge of a pull request that was up to date, master has exactly the files that have just passed.
+          # Only notes from this repository count. A fork could write one without running a test.
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            # When GitHub does not answer, everything runs. `gh` prints the error where the result would be.
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$note" --jq \
+              "[.artifacts[] | select(.expired | not) | .workflow_run | select(.head_repository_id == $GITHUB_REPOSITORY_ID) | .id][0] // empty") || run=
+            if [ -n "$run" ]; then
+              echo "The same files have passed in $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$run" | tee -a "$GITHUB_STEP_SUMMARY"
+              jobs='[]'
+              note=
+            fi
+          fi
+          echo "jobs=$jobs" | tee -a "$GITHUB_OUTPUT"
+          echo "note=$note" | tee -a "$GITHUB_OUTPUT"
+
   e2e:
     name: e2e (${{ matrix.name }})
+    needs: plan
+    if: needs.plan.outputs.jobs != '[]'
     runs-on: ubuntu-latest
     # The browsers and their system packages are in the image. Installing the packages with apt took up to 20 minutes.
     # Change the version together with @playwright/test in yarn.lock. The tests cannot find the browsers otherwise.
@@ -26,18 +72,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # All browsers run before the merge. Before 2026-12-25 only Chromium did, and releases failed in the others afterwards.
-        # Each browser is split over several machines, which run at the same time.
-        include:
-          - { name: chromium 1, command: 'test:e2e --project=chromium --shard=1/2' }
-          - { name: chromium 2, command: 'test:e2e --project=chromium --shard=2/2' }
-          - { name: firefox 1, command: 'test:e2e --project=firefox --shard=1/3' }
-          - { name: firefox 2, command: 'test:e2e --project=firefox --shard=2/3' }
-          - { name: firefox 3, command: 'test:e2e --project=firefox --shard=3/3' }
-          - { name: webkit 1, command: 'test:e2e --project=webkit --shard=1/3' }
-          - { name: webkit 2, command: 'test:e2e --project=webkit --shard=2/3' }
-          - { name: webkit 3, command: 'test:e2e --project=webkit --shard=3/3' }
-          - { name: mirror, command: 'test:mirror' }
+        include: ${{ fromJSON(needs.plan.outputs.jobs) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -47,16 +82,22 @@ jobs:
       - name: Install dependencies
         run: yarn install --frozen-lockfile
       - name: Run the tests
-        run: yarn ${{ matrix.command }}
+        run: yarn test:e2e ${{ matrix.args }}
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: playwright-report-${{ matrix.name }}
+          name: playwright-report-${{ strategy.job-index }}
           path: playwright-report/
           retention-days: 14
 
-  dictionaries:
+  # Two short ones together, because each machine needs about a minute to get ready.
+  dictionaries-and-mirror:
+    name: dictionaries and mirror
     runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.65.1-resolute
+      options: --user 1001 --ipc=host
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -66,13 +107,43 @@ jobs:
       - name: Install dependencies
         run: yarn install --frozen-lockfile
       - name: Check the dictionaries
+        id: dictionaries
         run: yarn check:dicts
+      - name: Test the mirror
+        if: success() || steps.dictionaries.outcome == 'failure'
+        run: yarn test:mirror
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report-mirror
+          path: playwright-report/
+          if-no-files-found: ignore
+          retention-days: 14
 
   # One check that says whether everything above has passed.
   all-passed:
     name: e2e passed
     if: always()
-    needs: [e2e, dictionaries]
+    needs: [plan, e2e, dictionaries-and-mirror]
     runs-on: ubuntu-latest
     steps:
-      - run: test "${{ needs.e2e.result }} ${{ needs.dictionaries.result }}" = "success success"
+      - name: Look at the results
+        env:
+          PLAN: ${{ needs.plan.result }}
+          JOBS: ${{ needs.plan.outputs.jobs }}
+          E2E: ${{ needs.e2e.result }}
+          REST: ${{ needs.dictionaries-and-mirror.result }}
+        # The browsers may be skipped only when the plan says so.
+        run: |
+          echo "plan $PLAN, e2e $E2E, dictionaries and mirror $REST"
+          if [ "$JOBS" = '[]' ]; then expected=skipped; else expected=success; fi
+          test "$PLAN $E2E $REST" = "success $expected success"
+      - name: Write down that these files have passed
+        if: needs.plan.outputs.note != ''
+        run: echo "$GITHUB_SHA" > passed.txt
+      - uses: actions/upload-artifact@v4
+        if: needs.plan.outputs.note != ''
+        with:
+          name: ${{ needs.plan.outputs.note }}
+          path: passed.txt
+          retention-days: 7

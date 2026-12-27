@@ -1,3 +1,4 @@
+import { listDictionaries } from '../../scripts/dictionaries'
 import { type Page, expect, test } from './setup'
 
 const searchBox = (page: Page) => page.getByRole('searchbox', { name: '搜索词典' })
@@ -178,8 +179,9 @@ test('suggests names that have results', async ({ page }) => {
 test('waits for the input method before it searches', async ({ page, browserName }) => {
   test.skip(browserName !== 'chromium', 'Only Chromium can simulate an input method')
   const client = await page.context().newCDPSession(page)
+  const japanese = listDictionaries().filter(({ languageCategory }) => languageCategory === 'ja').length
   await searchBox(page).fill('日语')
-  await expect(count(page)).toHaveText('18 本词典')
+  await expect(count(page)).toHaveText(`${japanese} 本词典`)
   await page.keyboard.press('ControlOrMeta+a')
 
   await client.send('Input.imeSetComposition', { text: "hong'bao'shu", selectionStart: 12, selectionEnd: 12 })
@@ -191,7 +193,7 @@ test('waits for the input method before it searches', async ({ page, browserName
   await expect(searchBox(page)).toBeFocused()
   await expect(searchBox(page)).toHaveValue("hong'bao'shu")
   await expect(page.getByRole('dialog')).toHaveCount(0)
-  await expect(count(page)).toHaveText('18 本词典')
+  await expect(count(page)).toHaveText(`${japanese} 本词典`)
 
   await client.send('Input.insertText', { text: '红宝书' })
   await expect(count(page)).toHaveText('4 本词典')
