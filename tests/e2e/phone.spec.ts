@@ -705,7 +705,10 @@ test('the sounds of the keys and the results are one switch in the menu, which i
   expect([await isOpen('keySoundsConfig'), await isOpen('hintSoundsConfig')]).toEqual([false, false])
 })
 
-/** An iPhone that stops the sound of a page while another app is in front. What it has stopped never sounds again. */
+/**
+ * An iPhone that stops the sound of a page while another app is in front. What it has stopped never sounds again. All contexts
+ * of the page share one output, so a new one says that it runs but stands still until everything that was stopped is closed.
+ */
 async function useStoppableSound(page: Page, startTime = 0) {
   await page.addInitScript((startTime) => {
     const seen = new Set<BaseAudioContext>()
@@ -713,6 +716,8 @@ async function useStoppableSound(page: Page, startTime = 0) {
     const asked = new Map<BaseAudioContext, number>()
     const hasStarted = (context: BaseAudioContext) => performance.now() - (asked.get(context) ?? performance.now()) >= startTime
     const stopped = new Map<BaseAudioContext, { state: string; time: number }>()
+    const closed = new Set<BaseAudioContext>()
+    const hasOutput = () => [...stopped.keys()].every((context) => closed.has(context))
     const counts = { heard: 0 }
     const prototype = BaseAudioContext.prototype
     const createGain = prototype.createGain
@@ -722,12 +727,13 @@ async function useStoppableSound(page: Page, startTime = 0) {
     }
     Object.defineProperty(prototype, 'state', {
       get(this: BaseAudioContext) {
+        if (closed.has(this)) return 'closed'
         return stopped.get(this)?.state ?? (hasStarted(this) ? 'running' : 'suspended')
       },
     })
     Object.defineProperty(prototype, 'currentTime', {
       get(this: BaseAudioContext) {
-        return stopped.get(this)?.time ?? (hasStarted(this) ? performance.now() / 1000 : 0)
+        return stopped.get(this)?.time ?? (hasStarted(this) && hasOutput() ? performance.now() / 1000 : 0)
       },
     })
     const { resume } = AudioContext.prototype
@@ -739,10 +745,18 @@ async function useStoppableSound(page: Page, startTime = 0) {
       const rest = startTime - (performance.now() - (asked.get(this) ?? 0))
       return new Promise((resolve) => setTimeout(resolve, Math.max(0, rest)))
     }
+    const { close } = AudioContext.prototype
+    AudioContext.prototype.close = function () {
+      closed.add(this)
+      return close.call(this)
+    }
     const { start } = AudioBufferSourceNode.prototype
     AudioBufferSourceNode.prototype.start = function (...times) {
-      // One without a length only asks whether there can be sound.
-      if ((this.buffer?.length ?? 0) > 1 && !stopped.has(this.context) && hasStarted(this.context)) counts.heard += 1
+      const { context } = this
+      // One without a length only asks whether there can be sound. A computer without speakers never answers.
+      if ((this.buffer?.length ?? 0) <= 1) return void setTimeout(() => this.dispatchEvent(new Event('ended')))
+      const canSound = !stopped.has(context) && !closed.has(context) && hasStarted(context) && hasOutput()
+      if (canSound) counts.heard += 1
       return start.apply(this, times)
     }
     const stop = (state: string) => seen.forEach((context) => stopped.set(context, { state, time: performance.now() / 1000 }))
@@ -788,6 +802,43 @@ for (const [name, state, isHidden] of [
     else await expect.poll(sound.countHeard).toBeGreaterThan(before)
   })
 }
+
+test('the keys sound after every return', async ({ page }) => {
+  const sound = await useStoppableSound(page)
+  await openWords(page, ['responsibility', 'cancel'])
+  await expect.poll(() => readPhoneWord(page)).toBe('responsibility')
+  await page.waitForLoadState('networkidle')
+  await touchKey(page, 'r')
+  await expect.poll(sound.countHeard).toBe(1)
+  for (const letter of 'esp') {
+    await setHidden(page, true)
+    await sound.stop('interrupted')
+    await setHidden(page, false)
+    const before = await sound.countHeard()
+    await touchKey(page, letter)
+    await expect.poll(sound.countHeard).toBe(before + 1)
+  }
+})
+
+test('the keys still sound when the phone gets the page of a computer', async ({ page }) => {
+  const sound = await useStoppableSound(page)
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await page.waitForLoadState('networkidle')
+  await touchKeys(page, 'ca')
+  await page.setViewportSize({ width: 1200, height: 800 })
+  await expect(page.locator('html')).not.toHaveClass(/phone/)
+  await expect(page.getByRole('button', { name: '开始', exact: true })).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible()
+  // That page only starts to load its sounds when it opens, so the first letter can be too early for them.
+  await page.keyboard.press('c')
+  await page.waitForTimeout(500)
+  const before = await sound.countHeard()
+  await page.keyboard.type('an', { delay: 150 })
+  await expect.poll(sound.countHeard).toBe(before + 2)
+})
 
 test('the keys sound as soon as a phone that takes its time has started the sound', async ({ page }) => {
   const sound = await useStoppableSound(page, 1200)
