@@ -492,9 +492,22 @@ test('a tab goes on where another tab has stopped in the same chapter', async ({
   await leave(second)
 
   await expect.poll(() => readWord(first)).toBe('analyse')
+  await first.evaluate(() => {
+    const log: unknown[] = []
+    Object.assign(window, { zlog: log })
+    const word = () => [...document.querySelectorAll('span.font-mono')].map((s) => s.textContent + (/_wrong_/.test(s.className + s.parentElement?.className) ? '!' : /_correct_/.test(s.className + s.parentElement?.className) ? '+' : '')).join('').slice(0, 30)
+    const at = () => Math.round(performance.now())
+    window.addEventListener('storage', (e) => e.key === 'chapterProgress' && log.push([at(), 'hears', JSON.parse(e.newValue ?? 'null')?.index]), true)
+    for (const type of ['keydown', 'blur', 'focus', 'visibilitychange']) window.addEventListener(type, (e) => log.push([at(), type, (e as KeyboardEvent).key, word()]), true)
+    const set = Storage.prototype.setItem
+    Storage.prototype.setItem = function (k: string, v: string) { if (k === 'chapterProgress') log.push([at(), 'writes', JSON.parse(v)?.index]); set.call(this, k, v) }
+  })
   await start(first, 'analyse')
   await typeWord(first, 'analyse')
-  await expect.poll(() => readWord(first)).toBe('discourage')
+  await expect.poll(() => readWord(first)).toBe('discourage').catch(async (error) => {
+    console.log('STUCK', JSON.stringify(await first.evaluate(() => (window as any).zlog)), await first.locator('body').innerText().then((t) => t.slice(0, 200).replace(/\n/g, '|')))
+    throw error
+  })
   await first.reload()
   await expect.poll(() => readWord(first)).toBe('discourage')
 })

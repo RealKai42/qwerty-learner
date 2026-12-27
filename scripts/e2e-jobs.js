@@ -32,7 +32,7 @@ const CHROMIUM = split('chromium', 4)
 const ALL = [
   ...[1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({
     name: `webkit ${n} ${n % 2 ? 'old' : 'new'}`,
-    args: `--version ${n % 2 ? '&& git config --global --add safe.directory "*" && git fetch --depth 1 origin master && git checkout FETCH_HEAD -- src' : ''} && yarn test:e2e e2e/missed-practice.spec.ts e2e/known-words.spec.ts --project=webkit --workers=5 --repeat-each=40 --retries=0 -g "a.change.of.the.words.keeps|can.be.taken.back.at.once"`,
+    args: `--version ${n % 2 ? '&& git config --global --add safe.directory "*" && git fetch --depth 1 origin fb0c0ddc5ae0f0242a7fba85c6053dbfa5b24df4 && git checkout FETCH_HEAD -- src' : ''} && yarn test:e2e e2e/data-safety.spec.ts --project=webkit --workers=5 --repeat-each=100 --retries=0 -g "a.tab.goes.on.where"`,
   })),
 ]
 
