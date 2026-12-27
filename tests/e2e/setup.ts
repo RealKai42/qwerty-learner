@@ -9,12 +9,15 @@ const isLocal = ({ protocol, hostname }: URL) => !protocol.startsWith('http') ||
 
 /** Keeps the pages of a context off the internet, and tells `report` what the user would not see but should not happen. */
 async function guard(context: BrowserContext, report: (problem: string) => void) {
+  let lateSizes = 0
   context.on('weberror', (webError) => {
     const error = webError.error()
     const text = error.stack || error.message || 'without a message'
     // WebKit says this when the user leaves a page that still loads something: a sound of the keys, or a count for the statistics.
     const left = /^(?:Fetch API|XMLHttpRequest) cannot load (\S+) due to access control checks/.exec(text)
     if (left && (isLocal(new URL(left[1])) || STATISTICS.test(new URL(left[1]).hostname))) return
+    // One size that is told a frame later harms nobody. Sizes that keep changing each other say this in every frame.
+    if (text.includes('ResizeObserver loop') && (lateSizes += 1) <= 3) return
     report(`An error that nothing caught: ${text}`)
   })
   await context.route(

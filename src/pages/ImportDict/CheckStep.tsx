@@ -32,6 +32,12 @@ const ROW_HEIGHT = 44
 /** These cannot be typed in the practice. */
 const isBlocking = (note: Note) => note === 'noWord' || note === 'chinese' || note === 'duplicate'
 
+/**
+ * An answer of the site can come between a letter in a field and its input event. Rows that are drawn right then put the old text
+ * back, and React never hears of the letter. In a task of its own, the answer waits until the event is over.
+ */
+const nextTask = () => new Promise<void>((resolve) => window.setTimeout(resolve))
+
 export default function CheckStep({ list, suggestedName, onBack, onSaved }: CheckStepProps) {
   const { t } = useTranslation()
   const [rows, setRows] = useState(() => toCheckRows(list.rows))
@@ -64,7 +70,8 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
     let isCancelled = false
     const run = async () => {
       let batch: Filling[] = []
-      const flush = () => {
+      const flush = async () => {
+        await nextTask()
         if (batch.length === 0 || isCancelled) return
         const fillings = batch
         batch = []
@@ -74,9 +81,9 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
         if (isCancelled) return
         const filling = await findFilling(row)
         if (filling) batch.push(filling)
-        if (batch.length >= 200) flush()
+        if (batch.length >= 200) await flush()
       }
-      flush()
+      await flush()
       if (!isCancelled) setIsFilling(false)
     }
     void run()
@@ -166,7 +173,9 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
   const fillRow = useCallback(async (key: number) => {
     const row = rowsRef.current.find((other) => other.key === key)
     const filling = row && (await findFilling(row))
-    if (filling) setRows((old) => applyFillings(old, [filling]))
+    if (!filling) return
+    await nextTask()
+    setRows((old) => applyFillings(old, [filling]))
   }, [])
 
   const { scrollRef, onScroll, first, last } = useVisibleRows(shownRows.length, ROW_HEIGHT)
