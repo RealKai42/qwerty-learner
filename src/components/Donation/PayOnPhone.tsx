@@ -8,7 +8,7 @@ import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
 import IconChevronDown from '~icons/tabler/chevron-down'
 
-const SUPPORT_URL = `${SITE_URL}about?support`
+const SUPPORT_URL = `${SITE_URL}?support`
 
 /** Its browser may refuse to open Alipay. */
 const isInWeChat = /MicroMessenger/i.test(navigator.userAgent)

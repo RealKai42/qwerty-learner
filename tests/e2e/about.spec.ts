@@ -1,143 +1,374 @@
+import { listDictionaries } from '../../scripts/dictionaries'
+import { PHONE_OPTIONS, emulatePhone, openMenu, readPhoneWord } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
+import type { Locator } from '@playwright/test'
 
-const heading = (page: Page) => page.getByRole('heading', { name: '为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件', level: 1 })
-const demo = (page: Page) => page.getByRole('img', { name: /^练习界面/ })
-/** The letters of the demo that are typed, and the ones that are left. */
-const readDemo = (page: Page) =>
-  demo(page)
-    .locator('p.font-mono')
-    .evaluate((word) => [word.firstChild?.textContent ?? '', word.lastChild?.textContent ?? ''])
+/** The introduction is built in another repository. These tests cover what the site needs from public/about. */
+const heading = (page: Page) => page.getByRole('heading', { name: /^为键盘工作者设计的\s*单词记忆与\s*英语肌肉记忆\s*锻炼软件$/, level: 1 })
+const englishHeading = (page: Page) =>
+  page.getByRole('heading', { name: 'Words learning and English muscle memory training software designed for keyboard workers', level: 1 })
+/** Another page has to load, unlike between the pages of the app. */
+async function expectPractice(page: Page) {
+  await expect(page).toHaveURL(/4173\/$/)
+  await expect.poll(() => readWord(page)).toBe('cancel')
+}
+const demo = (page: Page) => page.getByRole('group', { name: /^小练习/ })
+/** The letters of the demo that are typed. */
+const readTyped = (page: Page) => demo(page).locator('p.font-mono > span').innerText()
+const amounts = (page: Page) => page.getByRole('group', { name: '选择金额' }).getByRole('link')
 
 test('the footer opens the introduction, and practice is one click or key away', async ({ page }) => {
   await page.goto('/')
-  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expectPractice(page)
 
   await page.getByRole('button', { name: '关于 Qwerty Learner' }).click()
-  await expect(page).toHaveURL(/\/about$/)
+  await expect(page).toHaveURL(/\/about\/$/)
   await expect(heading(page)).toBeVisible()
-  await page.getByRole('link', { name: '开始练习' }).nth(1).click()
-  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('main').getByRole('link', { name: '开始练习' }).first().click()
+  await expectPractice(page)
 
-  await page.goto('/about')
+  await page.goto('/about/')
   await expect(heading(page)).toBeVisible()
   await page.keyboard.press('Escape')
-  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expectPractice(page)
 })
 
-test('the introduction stays open when its window becomes narrow and wide again', async ({ page }) => {
-  await page.goto('/about')
+test('Esc leads to the practice before the script of the introduction has loaded', async ({ page }) => {
+  await page.route('**/about/assets/*.js', (route) => route.abort())
+  await page.goto('/about/')
+  await expect(heading(page)).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expectPractice(page)
+  // And back to the practice that opened it.
+  await page.getByRole('button', { name: '关于 Qwerty Learner' }).click()
+  await expect(heading(page)).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expectPractice(page)
+})
+
+test('every address of the introduction leads to it', async ({ page }) => {
+  for (const address of ['/about', '/about/', '/about/index.html', '/about?from=blog#quotes']) {
+    await page.goto(address)
+    await expect(heading(page)).toBeVisible()
+    // The styles have loaded, although their addresses are relative.
+    await expect.poll(() => page.locator('header').evaluate((element) => getComputedStyle(element).position)).toBe('fixed')
+  }
+  await expect(page.getByRole('heading', { name: '每月 10 万多人在用' })).toBeInViewport()
+})
+
+test('the introduction has its text before any script runs', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false })
+  const page = await context.newPage()
+  await page.goto('/about/')
+  await expect(heading(page)).toBeVisible()
+  await expect(page.getByText('需要注册吗？')).toBeVisible()
+})
+
+test('a narrow window says so, and stays on the introduction that was opened', async ({ page }) => {
+  await page.goto('/about/')
   await page.setViewportSize({ width: 500, height: 800 })
   await expect(page.getByText('窗口太窄了').first()).toBeVisible()
+  await expect(page.getByRole('link', { name: '开始练习' }).first()).toBeHidden()
   await page.setViewportSize({ width: 1200, height: 800 })
   await expect(page.getByRole('link', { name: '开始练习' }).first()).toBeVisible()
-  await expect(page).toHaveURL(/\/about$/)
+  await expect(page).toHaveURL(/\/about\/$/)
+})
+
+test('a narrow window gets the practice once it is wide enough', async ({ page }) => {
+  await page.setViewportSize({ width: 500, height: 800 })
+  await page.goto('/')
+  await expect(page.getByText('窗口太窄了').first()).toBeVisible()
+  await page.setViewportSize({ width: 1200, height: 800 })
+  await expectPractice(page)
 })
 
 test('the demo types on its own, and follows the keys of the visitor', async ({ page }) => {
-  await page.goto('/about')
-  expect(await readDemo(page)).toEqual(['analy', 'se'])
-  await expect.poll(() => readDemo(page)).not.toEqual(['analy', 'se'])
-
-  // After a key, the demo waits for the next one.
-  await page.keyboard.press('Shift')
-  await demo(page).click()
-  const [typed, rest] = await readDemo(page)
-  await page.waitForTimeout(1500)
-  expect(await readDemo(page)).toEqual([typed, rest])
-
-  // A wrong letter starts the word again.
+  await page.goto('/about/')
+  await expect.poll(() => readTyped(page)).not.toBe('')
+  // A wrong letter starts the word again, and the demo waits for the visitor.
   await page.keyboard.press('z')
-  await expect.poll(async () => (await readDemo(page))[0]).toBe('')
-  const word = (await readDemo(page)).join('')
+  await expect(page.getByText('轮到你了')).toBeVisible()
+  await expect.poll(() => readTyped(page)).toBe('')
+  const word = await demo(page).locator('p.font-mono').innerText()
   await page.keyboard.type(word.slice(0, 3))
-  expect(await readDemo(page)).toEqual([word.slice(0, 3), word.slice(3)])
+  await expect.poll(() => readTyped(page)).toBe(word.slice(0, 3))
 })
 
 test('nothing moves for people who ask for less motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
-  await page.goto('/about')
+  await page.goto('/about/')
   await expect(heading(page)).toBeVisible()
   await page.waitForTimeout(2500)
-  expect(await readDemo(page)).toEqual(['analy', 'se'])
+  expect(await readTyped(page)).toBe('')
 })
 
-test('the numbers of dictionaries come from the dictionaries', async ({ page }) => {
-  await page.goto('/about')
-  const section = page.locator('section', { has: page.getByRole('heading', { name: /^\d+ 多本词典，总有你要的$/ }) })
-  // More than the six that are shown may be found, and the best one comes first.
-  const found = Number.parseInt(await section.getByText(/^\d+ 本词典$/).innerText())
-  expect(found).toBeGreaterThanOrEqual(6)
-  await expect(section.getByRole('listitem').first()).toContainText('人教版 新教材 三上')
-
-  const total = Number.parseInt(await section.getByRole('heading', { level: 2 }).innerText())
-  const counts = (await section.getByText(/^\d+ 本$/).allInnerTexts()).map((count) => Number.parseInt(count))
-  expect(counts).toHaveLength(6)
-  // Every dictionary is in one group.
-  const sum = counts.reduce((sum, count) => sum + count, 0)
-  expect(sum).toBeGreaterThan(total)
-  expect(sum).toBeLessThanOrEqual(total + 10)
+test('the search of the introduction finds the dictionaries, and opens the one that is chosen', async ({ page }) => {
+  await page.goto('/about/')
+  const section = page.locator('#dictionaries')
+  await section.getByRole('searchbox').fill('红宝书')
+  await expect(section.getByText(/^\d+\s本词典$/)).toBeVisible()
+  const first = section.getByRole('listitem').getByRole('link').first()
+  const name = await first.locator('span').first().innerText()
+  await first.click()
+  await expect(page.getByRole('dialog').getByRole('heading', { name })).toBeVisible()
+  // The dictionary is a step of its own, as in the gallery.
+  await page.keyboard.press('Escape')
+  await expect(section).toBeVisible()
 })
 
-for (const width of [320, 390, 620, 768, 1024, 1440]) {
-  test(`the introduction fits a window of ${width} pixels`, async ({ page }) => {
+/** Opens a link like a click on it with Ctrl, or a long press on a phone: with nothing behind it. */
+async function openInNewTab(link: Locator) {
+  const popup = link.page().context().waitForEvent('page')
+  await link.evaluate((element: HTMLAnchorElement) => {
+    element.target = '_blank'
+    element.click()
+  })
+  return popup
+}
+
+test('a dictionary closes in a tab of its own too, where nothing is behind it', async ({ page }) => {
+  await page.goto('/about/')
+  const section = page.locator('#dictionaries')
+  await section.getByRole('searchbox').fill('红宝书')
+  const tab = await openInNewTab(section.getByRole('listitem').getByRole('link').first())
+  await expect(tab.getByRole('dialog')).toBeVisible()
+  await tab.keyboard.press('Escape')
+  await expect(tab.getByRole('dialog')).toHaveCount(0)
+  await expect(tab.getByRole('searchbox')).toHaveValue('红宝书')
+})
+
+test('the invitation in a tab of its own leads to the introduction', async ({ page }) => {
+  await page.goto('/about/')
+  const tab = await openInNewTab(amounts(page).nth(1))
+  await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+  await tab.keyboard.press('Escape')
+  await expect(heading(tab)).toBeVisible()
+})
+
+test('the introduction does not promise more dictionaries than there are', async ({ page }) => {
+  await page.goto('/about/')
+  const promised = Number.parseInt(await page.getByRole('heading', { name: /^\d+\s多本词典，\s?总有你要的$/ }).innerText())
+  expect(promised).toBeGreaterThan(500)
+  expect(promised).toBeLessThanOrEqual(listDictionaries().length)
+})
+
+test('the introduction and the practice share the dark mode', async ({ page }) => {
+  await page.goto('/about/')
+  await page.getByRole('banner').getByRole('button', { name: '切换深色模式' }).click()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await page.keyboard.press('Escape')
+  await expectPractice(page)
+  await expect(page.locator('html')).toHaveClass(/dark/)
+})
+
+for (const [language, width] of ['zh', 'en'].flatMap((language) =>
+  [320, 390, 620, 768, 1024, 1440].map((width) => [language, width] as const),
+)) {
+  test(`the introduction fits a window of ${width} pixels: ${language}`, async ({ page }) => {
     await page.setViewportSize({ width, height: 800 })
-    await page.goto('/about')
-    await expect(heading(page)).toBeVisible()
-    // The page hides what sticks out at its sides, as a picture does with its own, so the elements are measured instead of the page.
-    const outside = await page.locator('main *:not(svg *)').evaluateAll((elements) =>
-      elements
-        .filter((element) => {
-          const { left, right, width } = element.getBoundingClientRect()
-          return width > 0 && (left < -1 || right > window.innerWidth + 1)
-        })
-        .map((element) => element.outerHTML.slice(0, 120)),
-    )
+    await page.goto(`/about/?lang=${language}`)
+    await expect((language === 'en' ? englishHeading : heading)(page)).toBeVisible()
+    // The parts of the header stay beside each other.
+    const header = await page
+      .locator('header nav > a, header nav > ul:visible a, header nav > div > :visible')
+      .evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect()).filter(({ width }) => width > 0))
+    header.slice(1).forEach(({ left }, index) => expect(left).toBeGreaterThanOrEqual(header[index].right - 1))
+    expect(header[header.length - 1].right).toBeLessThan(width)
+    // The page hides what sticks out at its sides, so the elements are measured instead of the page. A picture may stick out.
+    const outside = await page
+      .locator('main :is(a, button, input, p, h2, h3, span, li):not([aria-hidden], [aria-hidden] *, svg *)')
+      .evaluateAll((elements) =>
+        elements
+          .filter((element) => {
+            const { left, right, width } = element.getBoundingClientRect()
+            return width > 0 && (left < -1 || right > window.innerWidth + 1)
+          })
+          .map((element) => element.outerHTML.slice(0, 120)),
+      )
     expect(outside).toEqual([])
+  })
+}
+
+for (const address of ['/?support', '/about?support', '/about/?support']) {
+  test(`the link to pay from a computer opens the codes: ${address}`, async ({ page }) => {
+    await page.goto(address)
+    const dialog = page.getByRole('dialog')
+    await expect(dialog.getByRole('radio', { name: '12 元' })).toBeChecked()
+    await expect(dialog.getByRole('img', { name: /微信/ })).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expectPractice(page)
+    await expect(page).toHaveURL(/4173\/$/)
   })
 }
 
 test('the link to pay from a computer opens the codes in English too', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en'))
-  await page.goto('/about?support')
-  await expect(page.getByRole('heading', { name: 'Phonetics and pronunciation' })).toBeVisible()
+  await page.goto('/?support')
   const dialog = page.getByRole('dialog')
   await expect(dialog.getByRole('radio', { name: '12' })).toBeChecked()
   await expect(dialog.getByRole('img', { name: /WeChat/ })).toBeVisible()
-  await expect(page).toHaveURL(/\/about$/)
 })
 
-test('the English interface has its own introduction', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en'))
+test.describe('in English', () => {
+  test.use({ locale: 'en-US' })
+  const start = (page: Page) => page.getByRole('main').getByRole('link', { name: 'Start practicing' }).first()
+
+  test('a browser in English gets the introduction in English, and the invitation too', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('button', { name: 'About Qwerty Learner' }).click()
+    await expect(page).toHaveURL(/\/about\/$/)
+    await expect(englishHeading(page)).toBeVisible()
+    await expect(page).toHaveTitle(/^About Qwerty Learner/)
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+
+    const amounts = page.getByRole('group', { name: 'Choose an amount' }).getByRole('link')
+    await expect(amounts).toHaveText(['¥6', '¥12', '¥36', '¥50', '¥66', 'Any'])
+    await amounts.nth(2).click()
+    await expect(page.getByRole('dialog').getByRole('img', { name: /WeChat/ })).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page).toHaveURL(/\/about\/$/)
+    await expect(amounts.nth(2)).toBeInViewport()
+    await start(page).click()
+    await expectPractice(page)
+  })
+
+  test('its search has the English names of the dictionaries', async ({ page }) => {
+    await page.goto('/about/')
+    const section = page.locator('#dictionaries')
+    await section.getByRole('searchbox', { name: 'Search dictionaries' }).fill('IELTS')
+    await expect(section.getByText(/^\d+ dictionaries$/)).toBeVisible()
+    const first = section.getByRole('listitem').getByRole('link').first()
+    const name = await first.locator('span').first().innerText()
+    await first.click()
+    await expect(page.getByRole('dialog').getByRole('heading', { name })).toBeVisible()
+  })
+
+  test('people who used the site when it was only in Chinese keep it', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: true, type: 'us' })))
+    await page.goto('/about/')
+    await expect(heading(page)).toBeVisible()
+  })
+
+  test('a phone starts with it, and goes on to the practice', async ({ browser }) => {
+    const page = await (await browser.newContext({ ...PHONE_OPTIONS, locale: 'en-US' })).newPage()
+    await emulatePhone(page)
+    await page.goto('/')
+    await expect(englishHeading(page)).toBeVisible()
+    await expect(page).toHaveURL(/\/about\/$/)
+    await start(page).click()
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+  })
+})
+
+test('the introduction and the practice share the language', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('button', { name: 'About Qwerty Learner' }).click()
-  await expect(page.getByRole('heading', { name: 'Qwerty Learner', level: 1 })).toBeVisible()
-  await page.getByRole('link', { name: 'Start practicing' }).first().click()
-  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.getByRole('button', { name: '关于 Qwerty Learner' }).click()
+  await page.getByRole('banner').getByRole('button', { name: 'English' }).click()
+  await expect(englishHeading(page)).toBeVisible()
+  await expect(page).toHaveTitle(/^About Qwerty Learner/)
+  // The demo and the search start again in the new language.
+  await expect(page.getByRole('searchbox', { name: 'Search dictionaries' })).toHaveValue(/^I/)
+  await page.keyboard.press('Escape')
+  await expectPractice(page)
+  await expect(page.getByText('Press any key to start')).toBeVisible()
+
+  await page.getByRole('button', { name: 'More', exact: true }).click()
+  await page.getByRole('menuitem', { name: '切换为中文' }).click()
+  await page.goto('/about/')
+  await expect(heading(page)).toBeVisible()
+  // The switch is there on a phone too, with a shorter name to see.
+  await page.setViewportSize({ width: 390, height: 800 })
+  await page.getByRole('banner').getByRole('button', { name: 'English' }).click()
+  await expect(englishHeading(page)).toBeVisible()
+  await page.reload()
+  await expect(englishHeading(page)).toBeVisible()
 })
 
-test('the introduction offers the amounts, and Escape only closes the invitation', async ({ page }) => {
-  await page.goto('/about')
+test('changing the language keeps the place on the page', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 800 })
+  await page.goto('/about/')
+  for (const id of ['quotes', 'dictionaries', 'questions']) {
+    const section = page.locator(`#${id}`)
+    await section.evaluate((element) => window.scrollTo({ top: element.getBoundingClientRect().top + window.scrollY, behavior: 'instant' }))
+    const isOnScreen = () =>
+      section.evaluate((element) => {
+        const { top, bottom } = element.getBoundingClientRect()
+        return top <= 101 && bottom > 300
+      })
+    expect(await isOnScreen()).toBe(true)
+    const wasEnglish = (await page.locator('html').getAttribute('lang')) === 'en'
+    await page
+      .getByRole('banner')
+      .getByRole('button', { name: /^(English|中文)$/ })
+      .click()
+    await expect(page.locator('html')).toHaveAttribute('lang', wasEnglish ? 'zh-Hans' : 'en')
+    await page.waitForTimeout(200)
+    expect(await isOnScreen()).toBe(true)
+  }
+})
+
+test('a browser from before 2023 shows the introduction, also when the demo is finished', async ({ page }) => {
+  await page.addInitScript(() => {
+    // Safari 16.3 has neither.
+    Reflect.deleteProperty(window, 'OffscreenCanvas')
+    window.RegExp = new Proxy(RegExp, {
+      construct(target, args) {
+        if (/\(\?<[=!]/.test(String(args[0]))) throw new SyntaxError('Invalid regular expression: invalid group specifier name')
+        return Reflect.construct(target, args)
+      },
+    })
+  })
+  await page.goto('/about/')
+  await expect.poll(() => readTyped(page)).not.toBe('')
+  await page.keyboard.press('z')
+  await expect(page.getByText('轮到你了')).toBeVisible()
+  await page.waitForTimeout(700)
+  await page.keyboard.type('governanalyseremotediscouragekettle', { delay: 60 })
+  await expect(page.getByText(/^打完了，正确率/)).toBeVisible()
+  await expect(heading(page)).toBeVisible()
+})
+
+test('an address can ask for a language, until the visitor chooses one', async ({ page }) => {
+  await page.goto('/about?lang=en')
+  await expect(englishHeading(page)).toBeVisible()
+  await page.goto('/about/')
+  await expect(heading(page)).toBeVisible()
+
+  await page.goto('/about/?lang=en#questions')
+  await page.getByRole('banner').getByRole('button', { name: '中文' }).click()
+  await expect(heading(page)).toBeAttached()
+  await expect(page).toHaveURL(/\/about\/#questions$/)
+  await page.reload()
+  await expect(heading(page)).toBeAttached()
+})
+
+for (const language of ['zh', 'en']) {
+  test(`the page of the server is the one that goes on: ${language}`, async ({ page }) => {
+    const errors: string[] = []
+    page.on('pageerror', ({ message }) => errors.push(message))
+    await page.goto(`/about/?lang=${language}`)
+    await expect.poll(() => page.locator('p.font-mono > span').first().innerText()).not.toBe('')
+    expect(errors).toEqual([])
+  })
+}
+
+test('each amount of the introduction opens the invitation with it, and closing leads back', async ({ page }) => {
+  await page.goto('/about/')
+  await expect(amounts(page)).toHaveText(['6元', '12元', '36元', '50元', '66元', '随意'])
   const dialog = page.getByRole('dialog')
-  const amounts = page.getByRole('group', { name: '选择金额' }).getByRole('button')
-  await expect(amounts).toHaveText(['6 元', '12 元', '36 元', '50 元', '66 元', '随意'])
-  const link = page.getByRole('main').getByRole('button', { name: '支持我们' })
-  // The link does not name an amount, so it gets the usual one.
-  const cases = [
-    ...(await amounts.all()).map((button, i) => ({ button, amount: ['6 元', '12 元', '36 元', '50 元', '66 元', '随意'][i] })),
-    { button: link, amount: '12 元' },
-  ]
-  for (const { button, amount } of cases) {
-    await button.click()
+  for (const [i, amount] of ['6 元', '12 元', '36 元', '50 元', '66 元', '随意'].entries()) {
+    await amounts(page).nth(i).click()
     await expect(dialog.getByRole('radio', { name: amount, exact: true })).toBeChecked()
     // On a computer the codes are enough.
     await expect(page.getByRole('link', { name: /打开支付宝/ })).toBeHidden()
     await page.keyboard.press('Escape')
-    // It takes the keys until it has faded out.
-    await expect(dialog).toHaveCount(0)
-    await expect(heading(page)).toBeVisible()
+    await expect(page).toHaveURL(/\/about\/$/)
+    // The page is where it was left.
+    await expect(amounts(page).nth(i)).toBeInViewport()
   }
   await page.keyboard.press('Escape')
-  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expectPractice(page)
 })
 
 test.describe('on a phone', () => {
@@ -150,18 +381,16 @@ test.describe('on a phone', () => {
     await page.goto('/')
     const dialog = page.getByRole('dialog')
     for (const amount of ['6 元', '50 元', '随意']) {
-      await page.getByRole('group', { name: '选择金额' }).getByRole('button', { name: amount, exact: true }).click()
+      await amounts(page)
+        .filter({ hasText: new RegExp(`^${amount.replace(' ', '')}$`) })
+        .click()
       await expect(dialog.getByRole('link', { name: '支付宝' })).toBeInViewport({ ratio: 1 })
       await expect(dialog.getByRole('radio', { name: amount, exact: true })).toBeChecked()
       // Taps right after it has opened are for what was there before.
       await page.waitForTimeout(800)
       await dialog.getByRole('button', { name: '关闭' }).first().click()
-      await expect(dialog).toHaveCount(0)
+      await expect(heading(page)).toBeAttached()
     }
-    // The link in the text names no amount.
-    await page.getByRole('main').getByRole('button', { name: '支持我们' }).click()
-    await expect(dialog.getByRole('radio', { name: '12' })).toBeChecked()
-    await expect(dialog.getByRole('link', { name: '支付宝' })).toBeInViewport({ ratio: 1 })
   })
 
   for (const viewport of [
@@ -170,7 +399,7 @@ test.describe('on a phone', () => {
   ]) {
     test(`nothing covers the button to pay on its side, at ${viewport.width} x ${viewport.height}`, async ({ page }) => {
       await page.setViewportSize(viewport)
-      await page.goto('/about?support')
+      await page.goto('/?support')
       const dialog = page.getByRole('dialog')
       const pay = dialog.getByRole('link', { name: '支付宝' })
       await expect(pay).toBeInViewport({ ratio: 1 })
@@ -183,22 +412,88 @@ test.describe('on a phone', () => {
     })
   }
 
-  test('the top of the introduction leads to the invitation', async ({ page }) => {
+  test('the first visit starts with the introduction, before the app has loaded', async ({ page }) => {
+    // The app itself would go by /mobile.
+    const addresses: string[] = []
+    page.on('framenavigated', (frame) => addresses.push(new URL(frame.url()).pathname))
     await page.goto('/')
-    const button = page.getByRole('banner').getByRole('button', { name: '支持我们' })
-    await expect(button).toBeInViewport({ ratio: 1 })
-    await button.click()
-    const dialog = page.getByRole('dialog')
-    await expect(dialog.getByRole('radio', { name: '12' })).toBeChecked()
-    await expect(dialog.getByRole('link', { name: '支付宝' })).toBeInViewport({ ratio: 1 })
-    await page.setViewportSize({ width: 768, height: 1024 })
-    await expect(button).toHaveCount(0)
+    await expect(heading(page)).toBeVisible()
+    await expect(page).toHaveURL(/\/about\/$/)
+    expect(addresses).toEqual(['/', '/about/'])
+    // Back leads out of the site, and not to the same page again.
+    expect(await page.evaluate(() => history.length)).toBe(2)
+  })
+
+  test('the invitation in a tab of its own leads to the introduction', async ({ page }) => {
+    await page.goto('/about/')
+    const tab = await openInNewTab(amounts(page).nth(1))
+    await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+    await tab.waitForTimeout(800)
+    await tab.getByRole('dialog').getByRole('button', { name: '关闭' }).first().tap()
+    await expect(heading(tab)).toBeVisible()
+  })
+
+  test('the menu of the practice opens the introduction, and Back leads to the practice', async ({ page }) => {
+    await page.goto('/?start')
+    await expect(page).toHaveURL(/4173\/$/)
+    await openMenu(page)
+    await page.getByRole('button', { name: '关于', exact: true }).tap()
+    await expect(heading(page)).toBeVisible()
+    await page.goBack()
+    await expect(page.getByRole('button', { name: '菜单' })).toBeVisible()
+  })
+
+  test('a finger types on the keys of the demo', async ({ page }) => {
+    await page.goto('/about/')
+    await expect.poll(() => readTyped(page)).not.toBe('')
+    await page.waitForTimeout(200)
+    await demo(page).locator('button', { hasText: /^z$/ }).tap()
+    await expect(page.getByText('轮到你了')).toBeAttached()
+    await expect.poll(() => readTyped(page)).toBe('')
+    const word = await demo(page).locator('p.font-mono').innerText()
+    await demo(page)
+      .locator('button', { hasText: new RegExp(`^${word[0]}$`) })
+      .tap()
+    await expect.poll(() => readTyped(page)).toBe(word[0])
+  })
+
+  test('the practice starts without the script of the introduction, and without storage', async ({ page }) => {
+    await page.route('**/about/assets/*.js', (route) => route.abort())
+    await page.addInitScript(() => {
+      Storage.prototype.setItem = () => {
+        throw new DOMException('Full', 'QuotaExceededError')
+      }
+    })
+    await page.goto('/')
+    await expect(heading(page)).toBeVisible()
+    await page.getByRole('main').getByRole('link', { name: '开始练习' }).first().click()
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await expect(page).toHaveURL(/4173\/$/)
+  })
+
+  test('back from paying, a touch before the question does not take it away', async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem('donationPayment', JSON.stringify({ way: 'alipay', amount: 36, at: Date.now(), source: 'about' }))
+      const timer = setInterval(() => {
+        if (document.querySelector('[role=dialog]')) clearInterval(timer)
+        else window.dispatchEvent(new PointerEvent('pointerdown'))
+      }, 5)
+    })
+    await page.goto('/?support=36')
+    await expect(page.getByRole('dialog').getByRole('heading', { name: '付好了吗？' })).toBeVisible()
+  })
+
+  test('the records of a computer can come before the first word', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('link', { name: '导入备份' }).click()
+    await expect(page).toHaveURL(/\/settings#data$/)
+    await expect(page.getByRole('heading', { name: '练习记录' })).toBeInViewport()
   })
 
   test('on a tablet, people can pay without scanning their own screen, and save the picture', async ({ page, context }) => {
     await page.setViewportSize({ width: 620, height: 900 })
-    await page.goto('/about')
-    await page.getByRole('main').getByRole('button', { name: '36 元' }).click()
+    await page.goto('/about/')
+    await amounts(page).filter({ hasText: '36' }).click()
     const dialog = page.getByRole('dialog')
     await expect(dialog.getByRole('link', { name: '打开支付宝，付 36 元' })).toBeVisible()
     await dialog.getByRole('button', { name: '换个金额' }).click()
@@ -234,17 +529,16 @@ test.describe('on a phone', () => {
     await other.setViewportSize({ width: 1024, height: 768 })
     await other.goto(url)
     await expect(other.getByRole('button', { name: '我已支持' })).toBeVisible()
-    await expect(other).toHaveURL(/\/about$/)
     await other.close()
 
     // Without the clipboard, the address is there to copy by hand.
-    await expect(dialog.getByText(/about\?support$/)).toBeHidden()
+    await expect(dialog.getByText(/\/\?support$/)).toBeHidden()
     await page.evaluate(() => {
       navigator.clipboard.writeText = () => Promise.reject(new Error('refused'))
       document.execCommand = () => false
     })
     await dialog.getByRole('button', { name: '复制链接' }).click()
-    await expect(dialog.getByText(/about\?support$/)).toBeVisible()
+    await expect(dialog.getByText(/\/\?support$/)).toBeVisible()
 
     await dialog.getByRole('button', { name: '我已支持' }).click()
     await dialog.getByRole('button', { name: '保存图片' }).click()
@@ -253,20 +547,37 @@ test.describe('on a phone', () => {
   })
 })
 
+test.describe('a year after the introduction was built, in another part of the world', () => {
+  test.use({ timezoneId: 'America/Denver' })
+
+  test('the page of the server is the one that goes on', async ({ page }) => {
+    const errors: string[] = []
+    page.on('pageerror', ({ message }) => errors.push(message))
+    page.on('console', (message) => message.type() === 'error' && /React|hydrat/i.test(message.text()) && errors.push(message.text()))
+    await page.clock.setSystemTime(Date.now() + 365 * 86_400_000)
+    await page.goto('/about/')
+    await expect.poll(() => readTyped(page)).not.toBe('')
+    expect(errors).toEqual([])
+    // Every copy of the number is the one of today, also the one that is painted.
+    const days = await page.evaluate(() => Math.floor((Date.now() - new Date('2021-01-21T00:00').getTime()) / 86_400_000))
+    const text = days.toLocaleString('en-US')
+    await expect(page.locator('#open-source .normal-nums > span')).toHaveText([text, text, text])
+  })
+})
+
 test('the introduction counts the days since the project became open source', async ({ page }) => {
-  await page.goto('/about')
-  const section = page.locator('section', { has: page.getByRole('heading', { name: '开源、非盈利，一直免费' }) })
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/about/')
   // The date without its time, as the visitor sees it.
   const days = Math.floor((Date.now() - new Date('2021-01-21T00:00').getTime()) / 86_400_000)
-  await expect(section.getByText(`${days.toLocaleString('en-US')}天`, { exact: true })).toBeVisible()
-  await expect(section.getByText(/^\d{2,},\d{3}$/)).toBeVisible()
+  await expect(page.locator('#open-source').getByText(days.toLocaleString('en-US'), { exact: true }).first()).toBeAttached()
 })
 
 for (const width of [1280, 1000]) {
   test(`the name and the menu open the introduction in a window of ${width} pixels`, async ({ page }) => {
     await page.setViewportSize({ width, height: 700 })
     await page.goto('/')
-    await expect.poll(() => readWord(page)).toBe('cancel')
+    await expectPractice(page)
     const brand = page.getByRole('button', { name: 'Qwerty Learner', exact: true })
     await brand.click()
     await expect(page.getByText(/^开源、非盈利，已经免费开了 \d,\d{3} 天。$/)).toBeVisible()
@@ -274,7 +585,7 @@ for (const width of [1280, 1000]) {
     await expect(heading(page)).toBeVisible()
 
     await page.goBack()
-    await expect.poll(() => readWord(page)).toBe('cancel')
+    await expectPractice(page)
     await page.getByRole('button', { name: '更多' }).click()
     await page.getByRole('menuitem', { name: '关于 Qwerty Learner' }).click()
     await expect(heading(page)).toBeVisible()
@@ -283,7 +594,7 @@ for (const width of [1280, 1000]) {
 
 test('the menu behind the name pauses the practice, and gives the keys back', async ({ page }) => {
   await page.goto('/')
-  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expectPractice(page)
   await page.keyboard.press('Enter')
   await expect(page.getByText('按任意键开始')).toBeHidden()
 
