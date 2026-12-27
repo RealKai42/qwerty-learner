@@ -34,7 +34,10 @@ const GOODBYE_TIME = 2400
 
 const NO_STATS: PracticeStats = { chapters: 0, words: 0, sentences: 0, practiceDays: 0, streak: 0 }
 
-type Content = { dialog: DonationDialogState; stats: PracticeStats }
+/** Each time the dialog opens, it starts anew, also when the one before is still fading out. */
+let openings = 0
+
+type Content = { id: number; dialog: DonationDialogState; stats: PracticeStats }
 
 export default function DonationDialog() {
   const [dialog, setDialog] = useAtom(donationDialogAtom)
@@ -50,12 +53,12 @@ export default function DonationDialog() {
     setGoodbye(null)
     // An invitation knows the numbers and has loaded the fonts. It must not wait, or it could appear over the next chapter.
     if (dialog.stats) {
-      setContent({ dialog, stats: dialog.stats })
+      setContent({ id: ++openings, dialog, stats: dialog.stats })
       return
     }
     let isGone = false
     Promise.all([readPracticeStats().catch(() => NO_STATS), loadDonationFonts()]).then(([stats]) => {
-      if (!isGone) setContent({ dialog, stats })
+      if (!isGone) setContent({ id: ++openings, dialog, stats })
     })
     return () => {
       isGone = true
@@ -74,12 +77,13 @@ export default function DonationDialog() {
     <>
       {content && (
         <DialogContent
+          key={content.id}
           {...content.dialog}
           stats={content.stats}
           isOpen={dialog === content.dialog}
           close={() => setDialog(null)}
           onLeaveWithoutSupport={() => setGoodbye(content.stats)}
-          onLeft={() => setContent(null)}
+          onLeft={() => setContent((now) => (now === content ? null : now))}
         />
       )}
       {goodbye && <Goodbye stats={goodbye} />}
