@@ -169,6 +169,21 @@ for (const rel of ['opener', 'noreferrer']) {
   })
 }
 
+test('an invitation with nothing behind it closes, also where the browser says that a sheet was open', async ({ page }) => {
+  // This is how Safari comes back to the first page of a tab.
+  await page.context().addInitScript(() => {
+    if (window.location.search.includes('support')) window.history.replaceState({ hasOverlay: true }, '')
+  })
+  await page.goto('/about/')
+  await amounts(page)
+    .nth(1)
+    .evaluate((link: HTMLAnchorElement) => (link.rel = 'noreferrer'))
+  const tab = await openInNewTab(amounts(page).nth(1))
+  await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+  await tab.keyboard.press('Escape')
+  await expect(amounts(tab).nth(0)).toBeInViewport()
+})
+
 test('the introduction has all dictionaries of the site, in its numbers too', async ({ page }) => {
   // The page itself is built in another repository, and does not know about a new dictionary.
   const lengths = listDictionaries().map(({ length }) => length)
