@@ -6,7 +6,7 @@ import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd
 import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
 import { Dialog } from 'radix-ui'
 import type { MouseEvent, ReactNode, RefObject } from 'react'
-import { useCallback, useLayoutEffect, useRef } from 'react'
+import { Fragment, useCallback, useLayoutEffect, useRef, useState } from 'react'
 
 type SheetFrameProps = {
   isOpen: boolean
@@ -64,6 +64,13 @@ export default function SheetFrame(props: SheetFrameProps) {
     },
     [swipeRef, panelRef],
   )
+  // What it holds starts anew each time, also when the sheet opens again before it is gone: scrolled to the top, for one.
+  const [openings, setOpenings] = useState(0)
+  const [wasOpen, setWasOpen] = useState(isOpen)
+  if (isOpen !== wasOpen) {
+    setWasOpen(isOpen)
+    if (isOpen) setOpenings(openings + 1)
+  }
   useLayoutEffect(() => {
     // A sheet that opens again before it is gone is the same one, and still where the finger sent it.
     if (isOpen && panelRef.current) Object.assign(panelRef.current.style, { transition: '', transform: '' })
@@ -92,7 +99,7 @@ export default function SheetFrame(props: SheetFrameProps) {
                 aria-hidden
                 className="absolute top-1.5 left-1/2 z-10 h-1 w-9 -translate-x-1/2 rounded-full bg-gray-300 dark:bg-gray-600"
               />
-              {children}
+              <Fragment key={openings}>{children}</Fragment>
               {onLeft && <LeaveListener onLeft={onLeft} />}
             </Dialog.Content>
           </div>
