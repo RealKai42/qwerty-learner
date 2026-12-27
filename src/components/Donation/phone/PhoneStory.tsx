@@ -33,7 +33,7 @@ export default function PhoneStory({ donation, stats, isShort }: PhoneStoryProps
   useEffect(measure, [art])
 
   return (
-    <div className={`${styles.reason} relative min-h-[5rem] shrink-[1000] overflow-hidden low:hidden`} style={{ flexBasis: strip }}>
+    <div className={`${styles.reason} relative min-h-20 shrink-1000 overflow-hidden low:hidden`} style={{ flexBasis: strip }}>
       <div
         ref={artRef}
         aria-hidden

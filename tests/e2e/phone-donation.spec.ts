@@ -22,6 +22,13 @@ const waitForGrace = (page: Page) =>
     await new Promise((resolve) => setTimeout(resolve, 800))
   })
 
+/** Its place is on show before the picture is. Nobody can have saved the code until then, so nothing asks about it. */
+async function waitForCode(page: Page, amount: string) {
+  const code = dialogOf(page).getByRole('img', { name: `Qwerty Learner · ${amount} 元` })
+  await expect(code).toBeVisible()
+  await expect.poll(() => code.evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth > 0)).toBe(true)
+}
+
 /** Alipay does not open, but the page does what it does. */
 async function blockAlipay(page: Page) {
   await page.context().route('**://qr.alipay.com/**', (route) => route.fulfill({ body: 'Alipay' }))
@@ -85,6 +92,20 @@ async function finishChapter(page: Page, history: Record<string, unknown> = {}) 
   await openWords(page, ['cancel'], { donation: { supports: [], shown: {}, dismissals: 0, deferrals: 0, ...history } })
   await typePhoneWord(page, 'cancel')
   await expect(phoneResults(page)).toBeVisible()
+}
+
+for (const scheme of ['light', 'dark'] as const) {
+  test(`the chosen amount stands out, with the ${scheme} theme`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme })
+    await openOnPhone(page)
+    const colorOf = (state: string) =>
+      dialogOf(page)
+        .locator(`[role=radio][data-state=${state}]`)
+        .first()
+        .evaluate((element) => getComputedStyle(element).backgroundColor)
+    await expect.poll(() => colorOf('checked')).toBe('rgb(255, 201, 77)')
+    expect(await colorOf('unchecked')).not.toBe('rgb(255, 201, 77)')
+  })
 }
 
 for (const { width, height } of [
@@ -265,7 +286,7 @@ for (const [width, height] of [
     // It comes in from above.
     await page.waitForTimeout(1200)
     const { sheet, text, area, lowest } = await name.evaluate((text) => {
-      const sheet = text.closest('[id^="headlessui-dialog-panel"]') as HTMLElement
+      const sheet = text.closest('[role="dialog"]') as HTMLElement
       const group = sheet.querySelector('[role="radiogroup"]') as HTMLElement
       return {
         sheet: sheet.getBoundingClientRect().top,
@@ -400,7 +421,7 @@ test('whoever leaves while the code is on show is asked, because a long press sa
   await openOnPhone(page)
   await radio(page, '36').click()
   await button(page, '微信').click()
-  await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 36 元' })).toBeVisible()
+  await waitForCode(page, '36')
   await leaveAndComeBack(page)
   await expect(question(page)).toBeVisible()
   await page.reload()
@@ -453,7 +474,7 @@ test('a code that does not load says so, and can be loaded again', async ({ page
   await expect(dialogOf(page).getByRole('alert')).toBeVisible()
   await page.unroute(/\/w50[-.][^/]*png/)
   await button(page, '重试').click()
-  await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 50 元' })).toBeVisible()
+  await waitForCode(page, '50')
   await expect(dialogOf(page).getByRole('alert')).toHaveCount(0)
   await expect(button(page, '保存收款码')).toBeEnabled()
   await leaveAndComeBack(page)
@@ -577,4 +598,28 @@ test('the introduction gives the reasons itself, and closing leads back to it', 
   await waitForGrace(page)
   await button(page, '关闭').first().click()
   await expect(page).toHaveURL(/\/about\/$/)
+})
+
+test('the donation starts anew when it opens again before it is gone', async ({ page }) => {
+  await finishChapter(page, { mutedUntil: Date.now() + 24 * 60 * 60 * 1000 })
+  const opener = phoneResults(page).getByRole('button', { name: '支持我们' })
+  await opener.scrollIntoViewIfNeeded()
+  const box = await opener.boundingBox()
+  if (!box) throw new Error('The button is not on show')
+  const open = () => page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
+  await waitForGrace(page)
+  await open()
+  await expect(button(page, '微信')).toBeVisible()
+  await waitForGrace(page)
+  await button(page, '微信').tap()
+  await expect(button(page, '付好了')).toBeVisible()
+  await waitForGrace(page)
+  await button(page, '付好了').tap()
+  await waitForGrace(page)
+  await button(page, '完成').tap()
+  await open()
+  await expect(button(page, '微信')).toBeVisible()
+  await page.waitForTimeout(500)
+  await expect(button(page, '微信')).toBeVisible()
+  expect((await readHistory(page)).supports).toHaveLength(1)
 })

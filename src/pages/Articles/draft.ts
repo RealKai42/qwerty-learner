@@ -96,7 +96,7 @@ export function findClutter(text: string): Set<number> {
   const clutter = new Set<number>()
   if (lengths.length < 3 || lengths[Math.floor(lengths.length / 2)] < MIN_USUAL_LENGTH) return clutter
 
-  for (let start = 0; start < rows.length; ) {
+  for (let start = 0; start < rows.length;) {
     if (isText[start]) {
       start++
       continue
@@ -173,10 +173,10 @@ export function compareWithOriginal(original: string, lines: { text: string }[])
       code > 127
         ? toKey(keptText[at])
         : (code >= 97 && code <= 122) || (code >= 48 && code <= 57)
-        ? keptText[at]
-        : code >= 65 && code <= 90
-        ? keptText[at].toLowerCase()
-        : ''
+          ? keptText[at]
+          : code >= 65 && code <= 90
+            ? keptText[at].toLowerCase()
+            : ''
     for (let index = 0; index < key.length; index++) places.push(at)
     kept += key
   }

@@ -34,10 +34,10 @@ function getYearPoster(stats: Stats, lastDay: number, t: TFunction, dictId?: str
     ...(words > 0
       ? [{ value: formatNumber(words), unit: t('analysis.share.words.unit', { count: words }) }]
       : sentences > 0
-      ? [{ value: formatNumber(sentences), unit: t('analysis.share.sentences.unit', { count: sentences }) }]
-      : articles > 0
-      ? [{ value: formatNumber(articles), unit: t('yearReview.summary.articles', { count: articles }) }]
-      : []),
+        ? [{ value: formatNumber(sentences), unit: t('analysis.share.sentences.unit', { count: sentences }) }]
+        : articles > 0
+          ? [{ value: formatNumber(articles), unit: t('yearReview.summary.articles', { count: articles }) }]
+          : []),
     // A few words without a finished chapter are no time to speak of.
     ...(seconds >= 60 ? [{ value: value.replace(/\.0$/, ''), unit }] : []),
   ]
@@ -61,7 +61,7 @@ function getYearPoster(stats: Stats, lastDay: number, t: TFunction, dictId?: str
 export function getYearPosters(stats: Stats, today: number, t: TFunction, language: string): Poster[] {
   const lastDay = getReviewDay(today)
   const dictId = getMainDictionary(stats)
-  const chapterCount = dictId ? stats.chapters.get(dictId)?.size ?? 0 : 0
+  const chapterCount = dictId ? (stats.chapters.get(dictId)?.size ?? 0) : 0
   const hasDictionary = dictId !== undefined && chapterCount >= Math.min(MIN_CHAPTERS, idDictionaryMap[dictId].chapterCount)
 
   const posters = getPosters(stats, lastDay, t, language, { dictId, year: REVIEW_YEAR }).filter(

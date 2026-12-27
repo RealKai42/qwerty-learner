@@ -1,4 +1,4 @@
-import PictureDialog, { LARGE } from './PictureDialog'
+import PictureDialog from './PictureDialog'
 import type { ShareDays } from './days'
 import { MIN_STREAK, formatTime, getFileName, toShareDays } from './days'
 import { loadShareFonts } from './fonts'
@@ -7,7 +7,7 @@ import { layoutCard } from './layout'
 import type { Assets } from './paint'
 import { PICTURE_COUNT, loadAssets, measure } from './paint'
 import { readPracticeDays } from '@/components/Donation/stats'
-import { GHOST_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import atomWithSafeStorage from '@/store/atomWithSafeStorage'
 import dayjs from 'dayjs'
 import { useAtom } from 'jotai'
@@ -140,24 +140,26 @@ export default function ShareDialog({ isOpen, onClose, source, random }: ShareDi
       hasFailed={hasFailed}
       failedNote={t('share.otherFailed')}
     >
-      <button
+      <Button
         type="button"
-        className={`${GHOST_BUTTON} ${LARGE} !px-2.5`}
+        variant="ghost"
+        className={`h-10 px-3`}
         onClick={() => {
           setHasFailed(false)
           setPicture(getNextPicture)
         }}
       >
         {t('share.otherPicture')}
-      </button>
-      <button
+      </Button>
+      <Button
         type="button"
         aria-pressed={isDark}
-        className={`${GHOST_BUTTON} ${LARGE} !px-2.5 ${isDark ? '!text-indigo-600 dark:!text-indigo-300' : ''}`}
+        variant="ghost"
+        className={`h-10 px-3 ${isDark ? 'text-indigo-600 dark:text-indigo-300' : ''}`}
         onClick={() => setIsDark((current) => !current)}
       >
         {t('share.dark')}
-      </button>
+      </Button>
     </PictureDialog>
   )
 }

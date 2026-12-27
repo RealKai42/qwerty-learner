@@ -81,7 +81,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       ref={ref}
       tabIndex={isCurrent ? -1 : undefined}
       aria-current={isCurrent || undefined}
-      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg py-1.5 pl-2 pr-1.5 transition-colors duration-100 focus:outline-none ${
+      className={`group grid cursor-pointer items-start gap-x-3 rounded-lg py-1.5 pr-1.5 pl-2 transition-colors duration-100 select-text focus:outline-hidden ${
         isCurrent ? 'bg-indigo-50 dark:bg-indigo-400/[0.14]' : 'hover:bg-gray-100/80 dark:hover:bg-gray-700/50'
       }`}
       style={{ gridTemplateColumns }}
@@ -89,11 +89,11 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       onClick={handlePlay}
     >
       <div
-        className={`relative flex h-6 select-none items-center justify-end text-xs tabular-nums ${
+        className={`relative flex h-6 items-center justify-end text-xs tabular-nums select-none ${
           isCurrent ? 'font-semibold text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
         }`}
       >
-        {isWrong && <span className="absolute left-0.5 h-1.5 w-1.5 rounded-full bg-red-500 dark:bg-red-400" />}
+        {isWrong && <span className="absolute left-0.5 h-1.5 w-1.5 rounded-full bg-destructive" />}
         {index + 1}
       </div>
       <div className={isStacked ? 'flex min-w-0 flex-col gap-0.5' : 'contents'}>
@@ -104,14 +104,14 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
           onShow={() => onShowWord(word)}
         >
           <div className={isStacked ? 'flex items-baseline gap-2.5' : ''}>
-            <p className="break-words font-mono text-[17px] leading-6 text-gray-900 phone:max-w-full phone:shrink-0 dark:text-gray-50">
+            <p className="font-mono text-[17px] leading-6 wrap-break-word text-foreground phone:max-w-full phone:shrink-0">
               {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : typedWord}
             </p>
-            {reading && <p className="break-words text-[13px] leading-5 text-gray-500 phone:truncate dark:text-gray-400">{reading}</p>}
+            {reading && <p className="text-[13px] leading-5 wrap-break-word text-muted-foreground phone:truncate">{reading}</p>}
           </div>
         </Cell>
         <div className="min-w-0">
-          <div className="break-words text-sm leading-6 text-gray-700 dark:text-gray-200">
+          <div className="text-sm leading-6 wrap-break-word text-secondary-foreground">
             {!isStacked && word.trans.length <= MAX_MEANING_LINES
               ? word.trans.map((line, i) => (
                   <p key={i}>
@@ -125,9 +125,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
                   </Fragment>
                 ))}
           </div>
-          {oftenWrong && (
-            <p className="mt-0.5 text-xs leading-5 text-gray-500 dark:text-gray-400">{t('wordList.oftenWrong', oftenWrong)}</p>
-          )}
+          {oftenWrong && <p className="mt-0.5 text-xs leading-5 text-muted-foreground">{t('wordList.oftenWrong', oftenWrong)}</p>}
         </div>
       </div>
       <div className="-my-1 flex justify-end">
@@ -161,7 +159,7 @@ function TypedWord({ text, wrongLetters = [] }: { text: string; wrongLetters?: n
     <>
       {text.split('').map((letter, index) =>
         wrongLetters.includes(index) ? (
-          <span key={index} className={`font-bold text-red-600 dark:text-red-400 ${letter === ' ' ? 'underline' : ''}`}>
+          <span key={index} className={`font-bold text-destructive ${letter === ' ' ? 'underline' : ''}`}>
             {letter}
           </span>
         ) : (
@@ -186,7 +184,7 @@ function Meaning({ text }: { text: string }) {
   const partOfSpeech = match[1]
   return (
     <>
-      <span className="text-gray-500 dark:text-gray-400">{partOfSpeech}</span>
+      <span className="text-muted-foreground">{partOfSpeech}</span>
       {text.slice(partOfSpeech.length)}
     </>
   )
@@ -201,7 +199,7 @@ function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
 
   const isHidden = isCovered && !isShown
   return (
-    <div ref={cellRef} tabIndex={-1} className="relative min-w-0 focus:outline-none">
+    <div ref={cellRef} tabIndex={-1} className="relative min-w-0 focus:outline-hidden">
       <div className={isHidden ? 'invisible opacity-0' : 'opacity-100 motion-safe:transition-opacity motion-safe:duration-200'}>
         {children}
       </div>
@@ -217,7 +215,7 @@ function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
             onShow?.()
           }}
           // The bar is as high as the word, and a click anywhere in the cell shows it.
-          className="group/cover absolute inset-0 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+          className="group/cover absolute inset-0 rounded-md focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
         >
           <span
             className={`absolute inset-x-0 top-0.5 h-5 rounded-[5px] transition-colors ${

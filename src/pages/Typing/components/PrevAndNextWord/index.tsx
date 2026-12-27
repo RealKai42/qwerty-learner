@@ -1,7 +1,6 @@
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
 import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom } from '@/store'
-import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -42,17 +41,17 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
   return (
     <>
       {word ? (
-        <Tooltip content={withHotkey(t(type === 'prev' ? 'hotkeys.actions.prevWord' : 'hotkeys.actions.nextWord'), hotkey)}>
+        <Tooltip content={t(type === 'prev' ? 'hotkeys.actions.prevWord' : 'hotkeys.actions.nextWord')} hotkey={hotkey}>
           <div
             onClick={onClickWord}
-            className="flex max-w-xs cursor-pointer select-none items-center text-gray-500 transition-colors hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100"
+            className="flex max-w-xs cursor-pointer items-center text-muted-foreground transition-colors select-none hover:text-foreground"
           >
             {type === 'prev' && <IconPrev className="mr-3 shrink-0 grow-0 text-xl" />}
 
-            <div className={`grow-1 flex w-full flex-col ${type === 'next' ? 'items-end text-right' : ''}`}>
+            <div className={`flex w-full flex-col ${type === 'next' ? 'items-end text-right' : ''}`}>
               <p
                 title={headWord}
-                className={`line-clamp-1 break-all font-mono text-xl font-normal ${
+                className={`line-clamp-1 font-mono text-xl font-normal break-all ${
                   !wordDictationConfig.isOpen ? 'tracking-normal' : 'tracking-wider'
                 }`}
               >

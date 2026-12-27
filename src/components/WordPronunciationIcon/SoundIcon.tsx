@@ -39,7 +39,7 @@ export const SoundIcon = ({ duration, animated, onClick, iconClassName, classNam
       type="button"
       aria-label={label}
       aria-description={error}
-      className={`focus:outline-none dark:fill-gray-400 dark:opacity-80 ${className}`}
+      className={`focus:outline-hidden dark:fill-gray-400 dark:opacity-80 ${className}`}
       onClick={(e) => {
         onClick?.(e)
         // A focused button would take the next Space from the word.

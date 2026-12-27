@@ -17,10 +17,10 @@ export default function ToIntroduction({ isNarrow = false }: { isNarrow?: boolea
 
   if (!isMissing) return <Loading />
   return (
-    <main className="flex min-h-screen w-full items-center justify-center bg-white dark:bg-gray-900">
+    <main className="flex min-h-screen w-full items-center justify-center bg-background">
       <a
         href={`${SITE_URL}?start`}
-        className="flex h-[52px] items-center rounded-xl bg-indigo-600 px-9 text-[17px] font-semibold text-white dark:bg-indigo-500"
+        className="flex h-[52px] items-center rounded-xl bg-primary px-9 text-[17px] font-semibold text-primary-foreground"
       >
         {t('about.start')}
       </a>

@@ -110,7 +110,7 @@ export default function SoundSetting() {
                   const resource = keySoundResources.find((item) => item.key === key)
                   if (resource) playKeySoundResource(resource)
                 }}
-                className="invisible text-gray-500 hover:text-indigo-600 group-hover:visible phone:visible phone:h-6 phone:w-6 dark:text-gray-300 dark:hover:text-indigo-300"
+                className="invisible text-muted-foreground group-hover:visible hover:text-brand phone:visible phone:h-6 phone:w-6"
               />
             )}
           />

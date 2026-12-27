@@ -22,14 +22,14 @@ export default function MistakeList({ dictionary, words, isLoading, error, onDel
 
   if (sorted.length === 0) {
     return (
-      <div className="flex h-full items-center justify-center text-sm text-gray-500 phone:py-10 dark:text-gray-400">
+      <div className="flex h-full items-center justify-center text-sm text-muted-foreground phone:py-10">
         {isLoading ? <LoadingUI /> : error ? t('gallery.loadFailed') : t('gallery.noMistakes')}
       </div>
     )
   }
 
   return (
-    <ul className="customized-scrollbar -mx-2.5 h-full select-text overflow-y-auto phone:mx-0 phone:h-auto phone:overflow-visible">
+    <ul className="customized-scrollbar -mx-2.5 h-full overflow-y-auto select-text phone:mx-0 phone:h-auto phone:overflow-visible">
       {sorted.map(({ word, originData, errorCount, errorChar }) => (
         <BookRow
           key={word}
@@ -43,7 +43,7 @@ export default function MistakeList({ dictionary, words, isLoading, error, onDel
           note={
             errorChar.length > 0 && (
               <span title={t('gallery.mistypedLetters')}>
-                {t('gallery.mistypedLetters')} <span className="font-mono text-gray-700 dark:text-gray-200">{errorChar.join(' ')}</span>
+                {t('gallery.mistypedLetters')} <span className="font-mono text-secondary-foreground">{errorChar.join(' ')}</span>
               </span>
             )
           }

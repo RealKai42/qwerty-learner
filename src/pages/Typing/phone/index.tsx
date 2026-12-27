@@ -207,8 +207,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         type: isLoop
           ? TypingStateActionType.LOOP_CURRENT_WORD
           : isLast
-          ? TypingStateActionType.FINISH_CHAPTER
-          : TypingStateActionType.NEXT_WORD,
+            ? TypingStateActionType.FINISH_CHAPTER
+            : TypingStateActionType.NEXT_WORD,
       })
     })
   }
@@ -321,15 +321,15 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const tip = isRevealed
     ? t('phone.typeRevealed')
     : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
-    ? t('phone.resumed', { number: index + 1 })
-    : isFirstRecall && !toast
-    ? t('phone.recallTip')
-    : null
+      ? t('phone.resumed', { number: index + 1 })
+      : isFirstRecall && !toast
+        ? t('phone.recallTip')
+        : null
 
   return (
     <div
       ref={areaRef}
-      className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]"
+      className="flex min-h-0 flex-1 touch-manipulation flex-col select-none [-webkit-touch-callout:none]"
       data-testid="phone-practice"
     >
       <PhoneHeader beforeChange={settle} />

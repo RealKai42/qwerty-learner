@@ -68,7 +68,7 @@ const RowPagination: FC<IRowPaginationProps> = ({ className, allRecords }) => {
   return (
     <nav
       aria-label={t('errorBook.pagination')}
-      className={`flex select-none items-center gap-2 text-sm tabular-nums text-gray-600 dark:text-gray-300 ${className}`}
+      className={`flex items-center gap-2 text-sm text-secondary-foreground tabular-nums select-none ${className}`}
     >
       <button
         type="button"

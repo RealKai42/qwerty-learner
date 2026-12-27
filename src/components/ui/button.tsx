@@ -1,43 +1,46 @@
 import { cn } from '@/utils/ui'
-import { Slot } from '@radix-ui/react-slot'
 import { type VariantProps, cva } from 'class-variance-authority'
+import { Slot } from 'radix-ui'
 import * as React from 'react'
 
+/**
+ * The buttons look like the keys that people type on here: light on the upper edge, shade on the lower one, and they go down
+ * when they are pressed. On a phone, they look like the buttons above the keyboard, and what a finger can press is higher than
+ * what there is to see.
+ */
 const buttonVariants = cva(
-  'inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-950 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 dark:ring-offset-slate-950 dark:focus-visible:ring-slate-300',
+  'key-press flex h-8 shrink-0 items-center justify-center rounded-md px-3.5 text-sm font-medium whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-default disabled:opacity-40 phone:h-11 phone:rounded-full phone:border-[6px] phone:border-transparent phone:bg-clip-padding phone:px-3 phone:text-[15px]',
   {
     variants: {
       variant: {
-        default: 'bg-indigo-500 shadow text-white hover:opacity-90  dark:text-opacity-80 focus:outline-none rounded-lg',
-        destructive: 'bg-red-500 text-slate-50 hover:bg-red-500/90 dark:bg-red-900 dark:text-slate-50 dark:hover:bg-red-900/90',
+        default: 'bg-primary text-primary-foreground enabled:hover:bg-primary-hover not-phone:key-primary',
+        secondary:
+          'bg-secondary text-secondary-foreground enabled:hover:text-foreground not-phone:key-cap not-phone:enabled:hover:bg-accent',
         outline:
-          'border border-slate-200 bg-white hover:bg-slate-100 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-800 dark:hover:text-slate-50',
-        secondary: 'bg-slate-100 text-slate-900 hover:bg-slate-100/80 dark:bg-slate-800 dark:text-slate-50 dark:hover:bg-slate-800/80',
-        ghost: 'hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-50',
-        link: 'text-slate-900 underline-offset-4 hover:underline dark:text-slate-50',
+          'text-secondary-foreground enabled:hover:text-foreground phone:bg-gray-500/10 not-phone:key-cap not-phone:enabled:hover:bg-accent',
+        ghost: 'text-secondary-foreground enabled:hover:bg-accent enabled:hover:text-foreground',
+        destructive: 'bg-red-600 text-white enabled:hover:bg-red-700 not-phone:key-primary',
       },
       size: {
-        default: 'h-10 px-4 py-2',
-        sm: 'h-9 rounded-md px-3',
-        lg: 'h-11 rounded-md px-8',
-        icon: 'h-10 w-10',
+        default: '',
+        lg: 'h-10 px-5 text-[15px]',
       },
     },
-    defaultVariants: {
-      variant: 'default',
-      size: 'default',
-    },
+    defaultVariants: { variant: 'default', size: 'default' },
   },
 )
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement>, VariantProps<typeof buttonVariants> {
+  /** Gives its look to the only child, such as a link. */
   asChild?: boolean
 }
 
-const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(({ className, variant, size, asChild = false, ...props }, ref) => {
-  const Comp = asChild ? Slot : 'button'
-  return <Comp className={cn(buttonVariants({ variant, size, className }))} ref={ref} {...props} />
+const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(function Button(
+  { className, variant, size, asChild = false, ...props },
+  ref,
+) {
+  const Component = asChild ? Slot.Root : 'button'
+  return <Component ref={ref} data-slot="button" className={cn(buttonVariants({ variant, size }), className)} {...props} />
 })
-Button.displayName = 'Button'
 
 export { Button, buttonVariants }

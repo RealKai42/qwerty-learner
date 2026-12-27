@@ -41,7 +41,7 @@ export default function SupportPage() {
   }, [dialog])
 
   return (
-    <main className="min-h-screen w-full bg-white dark:bg-gray-900">
+    <main className="min-h-screen w-full bg-background">
       <DonationDialog />
     </main>
   )

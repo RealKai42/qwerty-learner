@@ -78,7 +78,7 @@ function tellPages(changedIds: string[]) {
 
 // Another tab has changed something.
 window.addEventListener('storage', ({ key, newValue }) => {
-  const [changedId] = key === CHANGE_KEY ? newValue?.split(' ') ?? [] : []
+  const [changedId] = key === CHANGE_KEY ? (newValue?.split(' ') ?? []) : []
   if (changedId) refreshWords(changedId)
   else if (key === INDEX_KEY || key === CHANGE_KEY || key === null) tellPages(readIndex().map(({ id }) => id))
 })

@@ -15,7 +15,7 @@ export default function SessionDots({ session, typer }: { session: Session; type
         <li
           key={part}
           aria-current={part === currentPart ? 'step' : undefined}
-          className={`flex flex-col items-center gap-1.5 whitespace-nowrap text-xs ${
+          className={`flex flex-col items-center gap-1.5 text-xs whitespace-nowrap ${
             part === currentPart ? 'text-gray-900 dark:text-gray-100' : 'text-gray-500 dark:text-gray-400'
           }`}
         >

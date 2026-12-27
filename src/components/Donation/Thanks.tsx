@@ -12,8 +12,8 @@ import { useIsPhone } from '@/hooks/useIsPhone'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { savePicture } from '@/utils/savePicture'
 import { toDataUrl } from '@/utils/toDataUrl'
-import { Dialog } from '@headlessui/react'
 import { useAtom } from 'jotai'
+import { Dialog } from 'radix-ui'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconX from '~icons/tabler/x'
@@ -27,7 +27,7 @@ type ThanksProps = {
 }
 
 const NIGHT_BUTTON =
-  'flex h-10 phone:h-12 phone:px-5 phone:text-[17px] items-center justify-center whitespace-nowrap rounded-[10px] px-[18px] text-[15px] font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC94D] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1B1D4F] disabled:opacity-60'
+  'flex h-10 phone:h-12 phone:px-5 phone:text-[17px] items-center justify-center whitespace-nowrap rounded-[10px] px-[18px] text-[15px] font-semibold transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[#FFC94D] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1B1D4F] disabled:opacity-60'
 
 const FILE_NAME = 'Qwerty-Learner-thanks.png'
 /** Drawing it takes a moment, in milliseconds. */
@@ -115,25 +115,25 @@ export default function Thanks({ reason, stats, onSave, onClose }: ThanksProps) 
     >
       <div
         aria-hidden
-        className="absolute inset-0 [&>svg]:h-full [&>svg]:w-full small:[&>svg]:object-cover"
+        className="absolute inset-0 [&>svg]:h-full [&>svg]:w-full [&>svg]:small:object-cover"
         dangerouslySetInnerHTML={{ __html: night }}
       />
       <button
         type="button"
-        className="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded-md text-white/75 transition-colors hover:bg-white/20 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC94D] phone:right-1.5 phone:top-1.5 phone:h-11 phone:w-11"
+        className="absolute top-3 right-3 z-10 flex h-8 w-8 items-center justify-center rounded-md text-white/75 transition-colors hover:bg-white/20 hover:text-white focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[#FFC94D] phone:top-1.5 phone:right-1.5 phone:h-11 phone:w-11"
         onClick={onClose}
         aria-label={t('common.close')}
       >
         <IconX className="h-5 w-5" />
       </button>
 
-      <div className="relative flex flex-col px-7 pb-[22px] pt-10 low:phone:px-6 low:phone:pt-8 big:pb-[34px] big:pr-0 min-[480px]:px-10">
+      <div className="relative flex flex-col px-7 pt-10 pb-[22px] min-[480px]:px-10 low:phone:px-6 low:phone:pt-8 big:pr-0 big:pb-[34px]">
         <Dialog.Title
-          className={`text-[min(10vw,38px)] font-semibold leading-[1.35] low:phone:text-[28px] [&:lang(en)]:text-[28px] ${styles.title}`}
+          className={`text-[min(10vw,38px)] leading-[1.35] font-semibold low:phone:text-[28px] [&:lang(en)]:text-[28px] ${styles.title}`}
         >
           {t('donate.thanks')}
         </Dialog.Title>
-        <p className="mt-3 whitespace-pre-line text-[15px] leading-[1.75] text-white/90">
+        <p className="mt-3 text-[15px] leading-[1.75] whitespace-pre-line text-white/90">
           {t(`donate.reasons.${reason ?? 'again'}.thanks`)}
         </p>
         <div className="mt-5">
@@ -167,7 +167,7 @@ export default function Thanks({ reason, stats, onSave, onClose }: ThanksProps) 
 
       {card && (
         <div
-          className={`${styles.picture} relative mx-auto mb-7 self-center low:phone:mb-0 low:phone:mr-12 big:mb-0 big:ml-0 low:phone:[&>*]:h-60 low:phone:[&>*]:w-[11.25rem]`}
+          className={`${styles.picture} relative mx-auto mb-7 self-center low:phone:mr-12 low:phone:mb-0 low:*:phone:h-60 low:*:phone:w-45 big:mb-0 big:ml-0`}
         >
           <KeepsakeCard {...card} pngUrl={pngUrl} edition={isSpecial ? 'special' : 'standard'} />
         </div>

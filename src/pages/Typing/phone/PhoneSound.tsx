@@ -39,7 +39,7 @@ function PhoneSound({ word, canAutoPlay }: PhoneSoundProps) {
     </span>
   )
   const look =
-    'flex h-11 min-w-0 items-center justify-center gap-2 rounded-lg px-3 text-base text-gray-500 dark:text-gray-400 max-[340px]:gap-1.5 max-[340px]:px-1.5 max-[340px]:text-sm'
+    'flex h-11 min-w-0 items-center justify-center gap-2 rounded-lg px-3 text-base text-muted-foreground max-[340px]:gap-1.5 max-[340px]:px-1.5 max-[340px]:text-sm'
   if (!isOpen) return <p className={look}>{text}</p>
 
   return (
@@ -47,7 +47,7 @@ function PhoneSound({ word, canAutoPlay }: PhoneSoundProps) {
       type="button"
       aria-label={t('common.playPronunciation')}
       aria-description={hasFailed ? t('common.pronunciationFailed') : undefined}
-      className={`${look} active:bg-gray-100 dark:active:bg-gray-800 ${FOCUS_RING}`}
+      className={`${look} active:bg-accent ${FOCUS_RING}`}
       onClick={() => {
         stop()
         if (hasFailed) reload()

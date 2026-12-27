@@ -18,11 +18,11 @@ import IconWords from '~icons/tabler/letter-case'
 import IconNotebook from '~icons/tabler/notebook'
 
 const ITEM =
-  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
-const ITEM_OFF = 'text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100'
-const ITEM_ON = 'font-semibold text-gray-900 dark:text-gray-100'
+  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
+const ITEM_OFF = 'text-muted-foreground hover:bg-accent hover:text-foreground'
+const ITEM_ON = 'font-semibold text-foreground'
 const ICON = 'h-5 w-5 shrink-0'
-const SEPARATOR = 'my-1 h-px w-8 shrink-0 bg-gray-200 dark:bg-gray-700'
+const SEPARATOR = 'my-1 h-px w-8 shrink-0 bg-border'
 
 const PRACTICES = [
   { name: 'words', path: '/', Icon: IconWords, preload: undefined },
@@ -75,7 +75,7 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const seenReview = useAtomValue(seenReviewAtom)
 
   return (
-    <div className="absolute inset-y-0 left-0 z-20 flex w-12 flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 [scrollbar-width:none] lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
+    <div className="absolute inset-y-0 left-0 z-20 flex w-12 scrollbar-none flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
       <nav aria-label={t('sentence.switch.label')} className="flex w-full shrink-0 flex-col gap-1">
         {PRACTICES.map(({ name, path, Icon, preload }) => (
           <SidebarLink
@@ -87,8 +87,8 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
               pathname === path && !isInArticle
                 ? 'page'
                 : practicePath === path && (isInArticle || PRACTICE_SUBPAGES.includes(pathname))
-                ? 'true'
-                : undefined
+                  ? 'true'
+                  : undefined
             }
             preload={preload}
             // Back to the list, as Esc does, and not a second list in the history.
@@ -165,7 +165,7 @@ function SidebarLink({ to, Icon, text, label, current, isNew = false, state, pre
       className={`${ITEM} ${current ? ITEM_ON : ITEM_OFF}`}
     >
       {current && <SidebarMark path={to} />}
-      {isNew && <span aria-hidden="true" className="absolute left-[calc(50%+7px)] top-[7px] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
+      {isNew && <span aria-hidden="true" className="absolute top-[7px] left-[calc(50%+7px)] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
       <Icon className={`${ICON} ${current ? 'text-indigo-600 dark:text-indigo-300' : ''}`} />
       <span>{text}</span>
     </Link>

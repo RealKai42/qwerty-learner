@@ -11,8 +11,8 @@ import WordComponent from './components/Word'
 import RestoreHint from '@/components/BackupFolder/RestoreHint'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
+import { Button } from '@/components/ui/button'
 import { useFadeOnChange } from '@/components/ui/motion'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
@@ -125,7 +125,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
-      <div ref={neighboursRef} className="flex h-20 w-full shrink-0 grow-0 justify-between pl-16 pr-6 pt-5 lg:pl-24 lg:pr-10">
+      <div ref={neighboursRef} className="flex h-20 w-full shrink-0 grow-0 justify-between pt-5 pr-6 pl-16 lg:pr-10 lg:pl-24">
         {isShowPrevAndNextWord && isTyping && (
           <>
             <PrevAndNextWord type="prev" />
@@ -133,15 +133,15 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           </>
         )}
       </div>
-      <div className="flex w-full flex-grow flex-col items-center justify-center">
+      <div className="flex w-full grow flex-col items-center justify-center">
         {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? onBrowse : undefined} />}
         {currentWord && (
           <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
             {!isTyping && (
               <div className="absolute flex h-full w-full justify-center">
-                <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-sm dark:bg-gray-900/60">
-                  <p className="w-full select-none text-center text-lg text-gray-600 dark:text-gray-200">
-                    {t(hasStarted ? 'practice.continue' : 'practice.start')}
+                <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-xs dark:bg-gray-900/60">
+                  <p className="w-full text-center text-lg text-secondary-foreground select-none">
+                    <span className="shiny-text">{t(hasStarted ? 'practice.continue' : 'practice.start')}</span>
                   </p>
                 </div>
               </div>
@@ -175,9 +175,9 @@ function WordPanel({ skippedCount }: WordPanelProps) {
       </div>
       <div className="flex h-12 shrink-0 items-start justify-center gap-3">
         {isShowSkip && (
-          <button type="button" className={OUTLINE_BUTTON} onClick={() => dispatch({ type: TypingStateActionType.SKIP_WORD })}>
+          <Button type="button" variant="outline" onClick={() => dispatch({ type: TypingStateActionType.SKIP_WORD })}>
             {t('practice.skip')}
-          </button>
+          </Button>
         )}
         {/* The next word at the top can be long, so the notes for the start are down here. */}
         {index === 0 && !isShowSkip && !markedWord && !isExampleJustHidden && (
@@ -192,7 +192,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           {isExampleJustHidden && <UndoToast text={t('example.hidden')} onUndo={() => toggleExample(true)} />}
         </div>
       </div>
-      <Progress className={`mb-6 mt-auto ${isTyping ? 'opacity-100' : 'opacity-0'}`} />
+      <Progress className={`mt-auto mb-6 ${isTyping ? 'opacity-100' : 'opacity-0'}`} />
     </div>
   )
 }

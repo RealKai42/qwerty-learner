@@ -1,0 +1,149 @@
+/*
+ * What the colors of the site are for. A component names the purpose, such as `text-muted-foreground`, and gets the right color
+ * in both themes. The names are those of shadcn/ui, with a few more: `brand` for text and icons in the color of the site,
+ * `faint-foreground` for what may be overlooked, and `key` for the edges of a button.
+ */
+:root {
+  --radius: 0.625rem;
+
+  --background: var(--color-white);
+  --foreground: var(--color-gray-900);
+  --card: var(--color-white);
+  --card-foreground: var(--color-gray-900);
+  --popover: var(--color-white);
+  --popover-foreground: var(--color-gray-900);
+  --primary: var(--color-indigo-600);
+  --primary-hover: #4338d8;
+  --primary-foreground: var(--color-white);
+  --secondary: var(--color-gray-100);
+  --secondary-foreground: #46464e;
+  --muted: var(--color-gray-100);
+  --muted-foreground: var(--color-gray-500);
+  --faint-foreground: var(--color-gray-400);
+  /* See-through, so that it can lie on a page, a card and a colored ground. */
+  --accent: rgb(24 24 48 / 0.055);
+  --accent-foreground: var(--color-gray-900);
+  --brand: var(--color-indigo-600);
+  --brand-soft: var(--color-indigo-50);
+  --destructive: var(--color-red-600);
+  --success: var(--color-green-700);
+  --border: var(--color-gray-200);
+  --input: #dcdce2;
+  --ring: var(--color-indigo-400);
+  --overlay: rgb(20 20 32 / 0.28);
+
+  /* A button is a key: light falls on its upper edge, and its lower edge is in the shade. */
+  --key-light: rgb(255 255 255 / 0.22);
+  --key-shade: rgb(30 20 110 / 0.34);
+  --key-cap: var(--color-white);
+  --key-cap-edge: #dcdce2;
+  --key-cap-shade: #d3d3db;
+
+  /* The light on a text. */
+  --shine: #a5b4fc;
+
+  --shadow-near: rgb(24 24 48 / 0.07);
+  --shadow-far: rgb(24 24 48 / 0.13);
+  --shadow-deep: rgb(24 24 48 / 0.26);
+}
+
+.dark {
+  --background: var(--color-gray-900);
+  --foreground: var(--color-gray-100);
+  --card: var(--color-gray-800);
+  --card-foreground: var(--color-gray-100);
+  --popover: #28282c;
+  --popover-foreground: var(--color-gray-100);
+  --primary: var(--color-indigo-500);
+  --primary-hover: #7578f5;
+  --secondary: rgb(255 255 255 / 0.08);
+  --secondary-foreground: #d4d4da;
+  --muted: rgb(255 255 255 / 0.07);
+  --muted-foreground: var(--color-gray-400);
+  --faint-foreground: var(--color-gray-500);
+  --accent: rgb(255 255 255 / 0.075);
+  --accent-foreground: var(--color-gray-100);
+  --brand: var(--color-indigo-300);
+  --brand-soft: rgb(99 102 241 / 0.2);
+  --destructive: var(--color-red-400);
+  --success: var(--color-green-400);
+  --border: rgb(255 255 255 / 0.115);
+  --input: rgb(255 255 255 / 0.17);
+  --overlay: rgb(0 0 0 / 0.55);
+
+  --key-light: rgb(255 255 255 / 0.2);
+  --key-shade: rgb(20 14 80 / 0.5);
+  --key-cap: rgb(255 255 255 / 0.06);
+  --key-cap-edge: rgb(255 255 255 / 0.13);
+  --key-cap-shade: rgb(0 0 0 / 0.38);
+
+  --shine: var(--color-white);
+
+  --shadow-near: rgb(0 0 0 / 0.3);
+  --shadow-far: rgb(0 0 0 / 0.42);
+  --shadow-deep: rgb(0 0 0 / 0.6);
+}
+
+/* The rounder corners are for the larger controls of a computer. */
+html.phone {
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-faint-foreground: var(--faint-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Two shadows each: a tight one that puts the surface on the page, and a wide one that lifts it. */
+  --shadow-lg: 0 2px 6px -1px var(--shadow-near), 0 12px 28px -6px var(--shadow-far);
+  --shadow-2xl: 0 4px 12px -2px var(--shadow-near), 0 32px 72px -16px var(--shadow-deep);
+}
+
+@utility key-primary {
+  background-image: linear-gradient(to bottom, rgb(255 255 255 / 0.1), transparent 60%);
+  box-shadow:
+    inset 0 1px 0 var(--key-light),
+    inset 0 -2px 0 var(--key-shade),
+    0 1px 2px var(--shadow-far);
+}
+@utility key-cap {
+  background-color: var(--key-cap);
+  box-shadow:
+    inset 0 0 0 1px var(--key-cap-edge),
+    inset 0 -2px 0 var(--key-cap-shade);
+}
+/* The key goes down, and its lower edge with it. */
+@utility key-press {
+  transition-property: color, background-color, border-color, box-shadow, translate, opacity;
+  transition-duration: 120ms;
+  &:active:not(:disabled) {
+    transition-duration: 30ms;
+    translate: 0 1px;
+  }
+}

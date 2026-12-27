@@ -134,14 +134,14 @@ export function useResults() {
     practicedCount === 0
       ? [IconSkip, t(isPartial ? 'result.allSkippedAfterResume' : 'result.allSkipped')]
       : practicedCount < wordCount && wrongWords.length === 0
-      ? [IconHeart, t(isPartial ? 'result.noMistakesAfterResume' : 'result.noMistakes', { total: practicedCount })]
-      : wrongWords.length === 0
-      ? [IconHeart, t('result.allCorrect')]
-      : correctRate >= 0.85
-      ? [IconHeart, t('result.onlyWrong', { total: wrongWords.length })]
-      : correctRate >= 0.7
-      ? [IconThumbUp, t('result.someMistakes')]
-      : [IconFire, t('result.manyMistakes')]
+        ? [IconHeart, t(isPartial ? 'result.noMistakesAfterResume' : 'result.noMistakes', { total: practicedCount })]
+        : wrongWords.length === 0
+          ? [IconHeart, t('result.allCorrect')]
+          : correctRate >= 0.85
+            ? [IconHeart, t('result.onlyWrong', { total: wrongWords.length })]
+            : correctRate >= 0.7
+              ? [IconThumbUp, t('result.someMistakes')]
+              : [IconFire, t('result.manyMistakes')]
 
   let missedSummary = ''
   if (isMissedPractice && missedWords.length > 0) {

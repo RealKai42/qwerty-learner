@@ -107,7 +107,7 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
           }}
         />
       </nav>
-      <div className="mt-2 border-t border-gray-200 pt-1 dark:border-gray-700">
+      <div className="mt-2 border-t border-border pt-1">
         <SettingGroup>
           <SettingSwitch
             label={t(isText ? 'sentence.settings.readAloud' : 'pronunciation.toggleWord')}
@@ -148,7 +148,7 @@ function Row({ text, onClick }: Pick<ItemProps, 'text' | 'onClick'>) {
     <button
       type="button"
       onClick={onClick}
-      className={`flex min-h-[3rem] w-full items-center justify-between py-2.5 text-left text-[17px] text-gray-800 dark:text-gray-100 ${FOCUS_RING}`}
+      className={`flex min-h-12 w-full items-center justify-between py-2.5 text-left text-[17px] text-foreground ${FOCUS_RING}`}
     >
       {text}
       <IconChevronRight className="-mr-1.5 h-5 w-5 text-gray-400" />
@@ -170,12 +170,12 @@ function Item({ Icon, text, badge, disabled, onClick }: ItemProps) {
       type="button"
       disabled={disabled}
       onClick={onClick}
-      className={`relative flex h-[68px] flex-col items-center justify-center gap-1.5 rounded-xl text-[13px] text-gray-700 active:bg-gray-100 disabled:opacity-40 dark:text-gray-200 dark:active:bg-gray-800 ${FOCUS_RING}`}
+      className={`relative flex h-[68px] flex-col items-center justify-center gap-1.5 rounded-xl text-[13px] text-secondary-foreground active:bg-accent disabled:opacity-40 ${FOCUS_RING}`}
     >
-      <Icon className="h-6 w-6 text-gray-500 dark:text-gray-400" />
+      <Icon className="h-6 w-6 text-muted-foreground" />
       <span className="max-w-full truncate px-0.5">{text}</span>
       {!!badge && (
-        <span className="absolute left-1/2 top-1.5 ml-1.5 min-w-[1.125rem] rounded-full bg-indigo-600 px-1 text-center text-[12px] font-semibold leading-[1.125rem] text-white dark:bg-indigo-500">
+        <span className="absolute top-1.5 left-1/2 ml-1.5 min-w-4.5 rounded-full bg-primary px-1 text-center text-[12px] leading-4.5 font-semibold text-white">
           {badge > 99 ? '99+' : badge}
         </span>
       )}

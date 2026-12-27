@@ -36,8 +36,8 @@ export default function KnownWordsPage() {
             isPhone
               ? t('knownWords.emptyDetailOnPhone')
               : hotkey
-              ? t('knownWords.emptyDetailWithHotkey', { key: formatHotkey(hotkey) })
-              : t('knownWords.emptyDetail')
+                ? t('knownWords.emptyDetailWithHotkey', { key: formatHotkey(hotkey) })
+                : t('knownWords.emptyDetail')
           }
           onPractice={close}
           art="known"

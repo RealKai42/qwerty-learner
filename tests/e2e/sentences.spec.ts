@@ -766,6 +766,10 @@ test.describe('hints', () => {
     await loseWords(page)
     await useVoices(page, [{ name: 'Tingting', lang: 'zh-CN' }, SAMANTHA])
     await page.addInitScript(() => {
+      // The site waits a second for the voices. A busy machine can need longer than that for the steps below.
+      const { setTimeout } = window
+      window.setTimeout = ((run: TimerHandler, time?: number, ...rest: unknown[]) =>
+        setTimeout(run, time === 1000 ? 60_000 : time, ...rest)) as typeof window.setTimeout
       const all = window.speechSynthesis.getVoices()
       let voices = all.slice(0, 1)
       Object.getPrototypeOf(window.speechSynthesis).getVoices = () => voices

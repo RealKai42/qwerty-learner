@@ -1,4 +1,4 @@
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconCheck from '~icons/tabler/check'
@@ -26,13 +26,13 @@ export default function AiPrompt() {
   }
 
   return (
-    <details className="group mt-6 rounded-lg border border-gray-200 text-sm dark:border-gray-700">
-      <summary className="cursor-pointer select-none rounded-lg px-4 py-3 font-medium text-gray-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100">
+    <details className="group mt-6 rounded-lg border border-border text-sm">
+      <summary className="cursor-pointer rounded-lg px-4 py-3 font-medium text-foreground select-none focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring">
         {t('importDict.ai.title')}
-        <span className="ml-2 font-normal text-gray-500 dark:text-gray-400">{t('importDict.ai.subtitle')}</span>
+        <span className="ml-2 font-normal text-muted-foreground">{t('importDict.ai.subtitle')}</span>
       </summary>
       <div className="px-4 pb-4">
-        <ol className="list-decimal space-y-1 pl-5 leading-6 text-gray-600 dark:text-gray-300">
+        <ol className="list-decimal space-y-1 pl-5 leading-6 text-secondary-foreground">
           <li>{t('importDict.ai.step1')}</li>
           <li>{t('importDict.ai.step2')}</li>
           <li>{t('importDict.ai.step3')}</li>
@@ -40,20 +40,20 @@ export default function AiPrompt() {
         <pre
           tabIndex={0}
           aria-label={t('importDict.ai.promptLabel')}
-          className="customized-scrollbar mt-3 max-h-56 overflow-y-auto whitespace-pre-wrap rounded-md bg-gray-50 px-3.5 py-3 font-sans text-[13px] leading-6 text-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:bg-gray-800 dark:text-gray-200"
+          className="customized-scrollbar mt-3 max-h-56 overflow-y-auto rounded-md bg-muted/60 px-3.5 py-3 font-sans text-[13px] leading-6 whitespace-pre-wrap text-secondary-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
         >
           {prompt}
         </pre>
         <div className="mt-3 flex items-center gap-3">
-          <button type="button" className={OUTLINE_BUTTON} onClick={copy}>
+          <Button type="button" variant="outline" onClick={copy}>
             {state === 'copied' ? (
-              <IconCheck className="-ml-0.5 mr-1.5 h-4 w-4" aria-hidden />
+              <IconCheck className="mr-1.5 -ml-0.5 h-4 w-4" aria-hidden />
             ) : (
-              <IconCopy className="-ml-0.5 mr-1.5 h-4 w-4" aria-hidden />
+              <IconCopy className="mr-1.5 -ml-0.5 h-4 w-4" aria-hidden />
             )}
             {state === 'copied' ? t('importDict.ai.copied') : t('importDict.ai.copy')}
-          </button>
-          <span role="status" className="text-[13px] text-gray-500 dark:text-gray-400">
+          </Button>
+          <span role="status" className="text-[13px] text-muted-foreground">
             {state === 'failed' && t('importDict.ai.copyFailed')}
           </span>
         </div>

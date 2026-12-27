@@ -2,7 +2,7 @@ import type { SentenceTyper } from './SentenceTyper'
 import { getCharacter } from './keys'
 import type { ReadAloud } from './useReadAloud'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
-import { isControlChosenByKeyboard, isControlFocused, isDialogOpen, leaveControl } from '@/utils/hotkeys'
+import { isControlChosenByKeyboard, isControlFocused, isKeyTaken, leaveControl } from '@/utils/hotkeys'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 
 type PracticeKeysOptions = {
@@ -20,7 +20,7 @@ export function usePracticeKeys({ typer, readAloud, onStep, onEnter, hasHiddenWo
   const [isAway, setIsAway] = useState(() => !document.hasFocus())
 
   const onKeyDown = (event: KeyboardEvent) => {
-    if (event.defaultPrevented || isDialogOpen()) return
+    if (event.defaultPrevented || isKeyTaken(event)) return
     if (event.key === 'Backspace') {
       event.preventDefault()
       typer.deleteBackward(event.altKey || event.ctrlKey || event.metaKey)

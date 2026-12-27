@@ -109,7 +109,7 @@ type TableName = keyof Rows
 /** A row to save, or to delete when there is none. */
 type Change = { [Name in TableName]: { table: Name; id: string; row?: Rows[Name] } }[TableName]
 
-const toChange = <Name extends TableName>(table: Name, row: Rows[Name]) => ({ table, id: row.id, row } as Change)
+const toChange = <Name extends TableName>(table: Name, row: Rows[Name]) => ({ table, id: row.id, row }) as Change
 
 const isText = (value: unknown): value is string => typeof value === 'string' && value !== ''
 const isCount = (value: unknown): value is number => typeof value === 'number' && Number.isFinite(value) && value >= 0
@@ -336,7 +336,7 @@ const CHUNK_LENGTH = 2000
 
 async function readAllRecords(): Promise<IArticleRecord[]> {
   const records: IArticleRecord[] = []
-  for (let lastId = ''; ; ) {
+  for (let lastId = ''; ;) {
     const chunk = await articleDB.records.where(':id').above(lastId).limit(CHUNK_LENGTH).toArray()
     records.push(...chunk)
     if (chunk.length < CHUNK_LENGTH) return records

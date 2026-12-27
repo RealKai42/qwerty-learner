@@ -6,7 +6,6 @@ import { hotkeyConfigAtom } from '@/store'
 import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
 import { addKnownWord, removeKnownWord, useIsKnownWord } from '@/utils/db/known-words'
-import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { memo, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -60,7 +59,7 @@ function KnownWord(props: KnownWordProps) {
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleKnown
 
   return (
-    <Tooltip content={withHotkey(isKnown ? label : t('knownWords.addHint'), hotkey)}>
+    <Tooltip content={isKnown ? label : t('knownWords.addHint')} hotkey={hotkey}>
       <button
         type="button"
         onClick={(e) => {
@@ -70,7 +69,7 @@ function KnownWord(props: KnownWordProps) {
         }}
         aria-label={label}
         aria-pressed={isKnown}
-        className={`${ICON_BUTTON} ${isKnown ? '!text-indigo-600 dark:!text-indigo-300' : ''}`}
+        className={`${ICON_BUTTON} ${isKnown ? 'text-indigo-600! dark:text-indigo-300!' : ''}`}
       >
         {isKnown ? <IconCheckFilled className="h-[18px] w-[18px]" /> : <IconCheck className="h-[18px] w-[18px]" />}
       </button>

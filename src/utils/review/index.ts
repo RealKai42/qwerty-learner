@@ -90,7 +90,7 @@ type SavedReview = {
 function readSavedReview(today: number): SavedReview {
   try {
     const saved: Partial<SavedReview> = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
-    return { day: today, words: saved.day === today ? saved.words ?? {} : {}, missing: saved.missing ?? [] }
+    return { day: today, words: saved.day === today ? (saved.words ?? {}) : {}, missing: saved.missing ?? [] }
   } catch {
     return { day: today, words: {}, missing: [] }
   }

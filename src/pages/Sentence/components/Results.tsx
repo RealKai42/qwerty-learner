@@ -1,7 +1,8 @@
 import type { Session } from '../session'
 import { useSessionResults } from '../useSessionResults'
 import ShareResultButton from '@/components/ShareCard/ShareResultButton'
-import { GHOST_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button, buttonVariants } from '@/components/ui/button'
+import { Kbd } from '@/components/ui/kbd'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import { isControlFocused, isDialogOpen } from '@/utils/hotkeys'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -9,8 +10,6 @@ import { useTranslation } from 'react-i18next'
 
 /** More would not fit without scrolling, and nobody looks at that many. */
 const MAX_TROUBLE_WORDS = 9
-const LARGE = '!h-10 !px-5 !text-[15px]'
-
 type ResultsProps = {
   session: Session
   title: string
@@ -50,32 +49,28 @@ export default function Results(props: ResultsProps) {
   return (
     <div className="scroll-fade flex w-full flex-1 overflow-y-auto px-16">
       <section aria-label={t('result.label')} className="m-auto w-full max-w-2xl py-6">
-        <h2 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{results.title}</h2>
-        <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{title}</p>
+        <h2 className="text-[26px] leading-9 font-semibold text-foreground">{results.title}</h2>
+        <p className="mt-0.5 text-[15px] text-muted-foreground">{title}</p>
         {results.facts.length > 0 && (
           <dl className="mt-6 flex gap-9">
             {results.facts.map(({ value, name }) => (
               <div key={name} className="flex flex-col-reverse">
-                <dt className="text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-                <dd className="text-[26px] font-semibold tabular-nums leading-9 text-gray-900 dark:text-gray-100">{value}</dd>
+                <dt className="text-[13px] text-muted-foreground">{name}</dt>
+                <dd className="text-[26px] leading-9 font-semibold text-foreground tabular-nums">{value}</dd>
               </div>
             ))}
           </dl>
         )}
         {troubleWords.length > 0 && (
           <>
-            <h3 className="mb-2.5 mt-7 text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('sentence.result.trouble')}</h3>
+            <h3 className="mt-7 mb-2.5 text-[15px] font-semibold text-foreground">{t('sentence.result.trouble')}</h3>
             <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-2.5">
               {troubleWords.map(({ word, count, isPeeked }) => (
-                <li key={word} className="rounded-lg border border-gray-200 px-3.5 py-2.5 dark:border-gray-700">
-                  <span
-                    lang="en"
-                    translate="no"
-                    className="block truncate font-mono text-[17px] font-semibold text-gray-900 dark:text-gray-100"
-                  >
+                <li key={word} className="rounded-lg border border-border px-3.5 py-2.5">
+                  <span lang="en" translate="no" className="block truncate font-mono text-[17px] font-semibold text-foreground">
                     {word}
                   </span>
-                  <span className="mt-0.5 block text-[13px] text-gray-500 dark:text-gray-400">
+                  <span className="mt-0.5 block text-[13px] text-muted-foreground">
                     {count > 0
                       ? t('sentence.result.mistakes', { total: count })
                       : t(isPeeked ? 'sentence.result.peeked' : 'sentence.result.slow')}
@@ -85,27 +80,27 @@ export default function Results(props: ResultsProps) {
             </ul>
           </>
         )}
-        <div className="mt-7 min-h-[1.5rem] text-[15px] text-gray-700 dark:text-gray-300">
+        <div className="mt-7 min-h-6 text-[15px] text-secondary-foreground">
           {isBackToEarlier && <p>{t('sentence.result.earlier')}</p>}
           {!hasMore && <p>{t('sentence.result.finishedDictionary')}</p>}
           {!!dueTomorrow && <p>{t('sentence.result.tomorrow', { total: dueTomorrow })}</p>}
         </div>
         <div className="mt-5 flex flex-wrap gap-3">
-          <button type="button" className={`gap-2 ${PRIMARY_BUTTON} ${LARGE}`} onClick={onNext}>
+          <Button type="button" size="lg" className="gap-2" onClick={onNext}>
             {t(hasMore ? 'sentence.result.more' : 'sentence.result.others')}
-            <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
-          </button>
+            <Kbd isOnColor>Enter</Kbd>
+          </Button>
           {missed.length > 0 && (
-            <button type="button" className={`${OUTLINE_BUTTON} ${LARGE}`} onClick={() => onRetry(missed)}>
+            <Button type="button" variant="outline" size="lg" onClick={() => onRetry(missed)}>
               {t('sentence.result.retry', { total: missed.length })}
-            </button>
+            </Button>
           )}
           {!hasMore && (
-            <button type="button" className={`${OUTLINE_BUTTON} ${LARGE}`} onClick={onRestart}>
+            <Button type="button" variant="outline" size="lg" onClick={onRestart}>
               {t('sentence.result.restart')}
-            </button>
+            </Button>
           )}
-          {shareSource && <ShareResultButton source={shareSource} className={`${GHOST_BUTTON} ${LARGE}`} />}
+          {shareSource && <ShareResultButton source={shareSource} className={buttonVariants({ variant: 'ghost', size: 'lg' })} />}
         </div>
         <BackupReminder className="mt-7" />
       </section>

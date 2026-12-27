@@ -1,10 +1,12 @@
 import { useNoSecondTap } from './useNoSecondTap'
 import { useSwipeDown } from './useSwipeDown'
-import { BACKDROP_TRANSITION } from '@/components/ui/transitions'
+import { DialogLayer, LeaveListener, focusAtFirst, useFocusReturn } from '@/components/ui/dialog'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
-import { Dialog, Transition } from '@headlessui/react'
+import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd'
+import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
+import { Dialog } from 'radix-ui'
 import type { MouseEvent, ReactNode, RefObject } from 'react'
-import { Fragment, useCallback, useRef } from 'react'
+import { Fragment, useCallback, useLayoutEffect, useRef, useState } from 'react'
 
 type SheetFrameProps = {
   isOpen: boolean
@@ -47,6 +49,8 @@ export default function SheetFrame(props: SheetFrameProps) {
   const panelRef = givenRef ?? ownRef
   const swipeRef = useSwipeDown(onPullDown)
   useNoSecondTap(isOpen)
+  const focus = useFocusReturn({ onOpenAutoFocus: (event) => focusAtFirst(event, panelRef) })
+  const ignoreOldTouch = useOwnTouchOutside(panelRef)
   const onClick = (event: MouseEvent) => {
     if (isOpen) return onClickCapture?.(event)
     // While the sheet leaves, its buttons are on the way to somewhere else.
@@ -60,40 +64,47 @@ export default function SheetFrame(props: SheetFrameProps) {
     },
     [swipeRef, panelRef],
   )
+  // What it holds starts anew each time, also when the sheet opens again before it is gone: scrolled to the top, for one.
+  const [openings, setOpenings] = useState(0)
+  const [wasOpen, setWasOpen] = useState(isOpen)
+  if (isOpen !== wasOpen) {
+    setWasOpen(isOpen)
+    if (isOpen) setOpenings(openings + 1)
+  }
+  useLayoutEffect(() => {
+    // A sheet that opens again before it is gone is the same one, and still where the finger sent it.
+    if (isOpen && panelRef.current) Object.assign(panelRef.current.style, { transition: '', transform: '' })
+  }, [isOpen, panelRef])
 
   return (
-    <Transition.Root appear show={isOpen} as={Fragment} afterLeave={onLeft}>
-      <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={panelRef}>
-        <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-          <div className="fixed inset-0 bg-black/40 dark:bg-black/60" />
-        </Transition.Child>
-        <div
-          className={`fixed inset-x-0 bottom-0 flex flex-col wide:inset-y-0 wide:max-h-none wide:justify-center wide:py-4 ${heightClassName}`}
-        >
-          <Transition.Child
-            as={Fragment}
-            enter="transition ease-out duration-200"
-            enterFrom="opacity-0 motion-safe:translate-y-8"
-            enterTo="opacity-100"
-            leave="transition ease-in duration-150"
-            leaveFrom="opacity-100"
-            leaveTo="opacity-0 motion-safe:translate-y-8"
+    <Dialog.Root open={isOpen} onOpenChange={(isOpen) => !isOpen && onClose()}>
+      <Dialog.Portal>
+        <DialogLayer isOpen={isOpen} className="z-50">
+          <Dialog.Overlay
+            ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)}
+            className="window-overlay fixed inset-0 bg-black/40 dark:bg-black/60"
+          />
+          <div
+            className={`pointer-events-none fixed inset-x-0 bottom-0 flex flex-col wide:inset-y-0 wide:max-h-none wide:justify-center wide:py-4 ${heightClassName}`}
           >
-            <Dialog.Panel
-              ref={setPanel}
-              tabIndex={-1}
+            <Dialog.Content
+              ref={useLeaveWithoutAnimationEnd(setPanel)}
+              aria-describedby={undefined}
+              {...focus}
+              onPointerDownOutside={ignoreOldTouch}
               onClickCapture={onClick}
-              className={`relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-white text-gray-900 focus:outline-none wide:rounded-b-2xl dark:bg-gray-900 dark:text-gray-100 ${className}`}
+              className={`sheet pointer-events-auto relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-background text-foreground focus:outline-hidden wide:rounded-b-2xl ${className}`}
             >
               <span
                 aria-hidden
-                className="absolute left-1/2 top-1.5 z-10 h-1 w-9 -translate-x-1/2 rounded-full bg-gray-300 dark:bg-gray-600"
+                className="absolute top-1.5 left-1/2 z-10 h-1 w-9 -translate-x-1/2 rounded-full bg-gray-300 dark:bg-gray-600"
               />
-              {children}
-            </Dialog.Panel>
-          </Transition.Child>
-        </div>
-      </Dialog>
-    </Transition.Root>
+              <Fragment key={openings}>{children}</Fragment>
+              {onLeft && <LeaveListener onLeft={onLeft} />}
+            </Dialog.Content>
+          </div>
+        </DialogLayer>
+      </Dialog.Portal>
+    </Dialog.Root>
   )
 }

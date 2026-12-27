@@ -29,13 +29,8 @@ export default function DayDetail({ day, today, stats, articleNames }: DayDetail
   const mistakes = Array.from(stats?.mistakes ?? []).sort((a, b) => b[1] - a[1])
 
   return (
-    <div
-      role="status"
-      className="min-h-[9.5rem] rounded-xl bg-gray-50 px-4 py-3.5 text-sm text-gray-600 dark:bg-gray-800 dark:text-gray-300"
-    >
-      <p className="text-[15px] font-semibold text-gray-900 dark:text-gray-100">
-        {day === today ? t('analysis.day.today') : formatDay(day, today)}
-      </p>
+    <div role="status" className="min-h-38 rounded-xl bg-muted/60 px-4 py-3.5 text-sm text-secondary-foreground">
+      <p className="text-[15px] font-semibold text-foreground">{day === today ? t('analysis.day.today') : formatDay(day, today)}</p>
       {stats ? (
         <>
           <p className="mt-1">
@@ -49,10 +44,10 @@ export default function DayDetail({ day, today, stats, articleNames }: DayDetail
           ))}
           {mistakes.length > 0 && (
             <>
-              <p className="mt-2.5 text-[13px] text-gray-500 dark:text-gray-400">{t('analysis.day.mistakes')}</p>
+              <p className="mt-2.5 text-[13px] text-muted-foreground">{t('analysis.day.mistakes')}</p>
               <ul className="mt-1 flex flex-wrap gap-1">
                 {mistakes.slice(0, MAX_WORDS).map(([word]) => (
-                  <li key={word} className="max-w-full truncate rounded bg-white px-1.5 text-[13px] leading-6 dark:bg-gray-700">
+                  <li key={word} className="max-w-full truncate rounded-sm bg-white px-1.5 text-[13px] leading-6 dark:bg-gray-700">
                     {word}
                   </li>
                 ))}

@@ -16,9 +16,9 @@ import SheetFrame from '@/components/phone/SheetFrame'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { isInWeChat } from '@/utils/savePicture'
-import { RadioGroup } from '@headlessui/react'
+import { RadioGroup } from 'radix-ui'
 import type { MouseEvent, ReactNode } from 'react'
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
 import IconWechat from '~icons/tabler/brand-wechat'
@@ -31,7 +31,7 @@ const GRACE_TIME = { open: 700, step: 350 }
 /** With Alipay beside this page, the page is never out of sight, so the question comes by itself, in milliseconds. */
 const ASK_DELAY = 1500
 
-const TEXT_BUTTON = `flex h-11 items-center justify-center whitespace-nowrap rounded-lg px-3 text-[15px] text-gray-600 active:bg-gray-100 dark:text-gray-300 dark:active:bg-gray-800 ${FOCUS_RING}`
+const TEXT_BUTTON = `flex h-11 items-center justify-center whitespace-nowrap rounded-lg px-3 text-[15px] text-secondary-foreground active:bg-accent ${FOCUS_RING}`
 
 type PhoneDonationProps = DonationProps & { donation: Donation }
 
@@ -128,6 +128,8 @@ export default function PhoneDonation(props: PhoneDonationProps) {
     event.stopPropagation()
   }
 
+  const labelId = useId()
+  const onChooseAmount = (value: string) => donation.onChooseAmount(AMOUNTS.find((option) => `${option}` === value) ?? amount)
   const amountValues = { amount }
   const isCustom = amount === 'custom'
   /** The same tap leads to another page here than in the browser of the phone. */
@@ -168,9 +170,9 @@ export default function PhoneDonation(props: PhoneDonationProps) {
           type="button"
           aria-label={t('common.close')}
           onClick={onClose}
-          className="absolute right-1.5 top-1.5 z-10 flex h-11 w-11 items-center justify-center focus:outline-none"
+          className="absolute top-1.5 right-1.5 z-10 flex h-11 w-11 items-center justify-center focus:outline-hidden"
         >
-          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-black/50 text-white low:bg-gray-100 low:text-gray-600 dark:low:bg-gray-800 dark:low:text-gray-300">
+          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-black/50 text-white low:bg-accent low:text-secondary-foreground">
             <IconX className="h-[18px] w-[18px]" />
           </span>
         </button>
@@ -180,29 +182,27 @@ export default function PhoneDonation(props: PhoneDonationProps) {
             className={`text-[22px] low:pr-10 ${donation.hasName ? 'line-clamp-3' : `min-[360px]:text-2xl ${styles.title}`}`}
           />
           {!isShort && (
-            <p className="mt-1.5 whitespace-pre-line text-[15px] leading-6 text-gray-600 [text-wrap:pretty] dark:text-gray-300 max-[359px]:text-[14px] max-[359px]:leading-[21px]">
+            <p className="mt-1.5 text-[15px] leading-6 text-pretty whitespace-pre-line text-secondary-foreground max-[359px]:text-[14px] max-[359px]:leading-[21px]">
               <ReasonWords reason={donation.reason} supportedDays={donation.supportedDays} />
             </p>
           )}
-          <RadioGroup value={amount} onChange={donation.onChooseAmount} className="mt-4 low:mt-3">
-            <RadioGroup.Label className="sr-only">{t('donate.chooseAmount')}</RadioGroup.Label>
+          <RadioGroup.Root value={`${amount}`} onValueChange={onChooseAmount} aria-labelledby={labelId} className="mt-4 low:mt-3">
+            <p id={labelId} className="sr-only">
+              {t('donate.chooseAmount')}
+            </p>
             <div className="grid grid-cols-3 gap-2 low:grid-cols-6">
               {AMOUNTS.map((option) => (
-                <RadioGroup.Option
+                <RadioGroup.Item
                   key={option}
-                  value={option}
-                  className={({ checked }) =>
-                    `${
-                      checked ? 'bg-[#FFC94D] text-[#3a2a00]' : 'bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-200'
-                    } flex h-12 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-[17px] font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 [@media(max-height:600px)]:h-11`
-                  }
+                  value={`${option}`}
+                  className="flex h-12 items-center justify-center rounded-xl bg-gray-100 text-[17px] font-semibold whitespace-nowrap text-gray-700 transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-primary data-[state=checked]:bg-[#FFC94D] data-[state=checked]:text-[#3a2a00] dark:data-[state=unchecked]:bg-gray-800 dark:data-[state=unchecked]:text-gray-200 [@media(max-height:600px)]:h-11"
                 >
                   {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
-                </RadioGroup.Option>
+                </RadioGroup.Item>
               ))}
             </div>
-          </RadioGroup>
-          <p className="pb-1 pt-2.5 text-[15px] leading-6 text-gray-600 dark:text-gray-300">{donation.amountText}</p>
+          </RadioGroup.Root>
+          <p className="pt-2.5 pb-1 text-[15px] leading-6 text-secondary-foreground">{donation.amountText}</p>
         </div>
         <div className={`${FOOTER} ${LOW_FOOTER}`}>
           <div className="flex min-w-0 flex-1 gap-2.5">
@@ -282,8 +282,8 @@ export default function PhoneDonation(props: PhoneDonationProps) {
     content = (
       <>
         <SheetHeader title={t('donate.phone.askTitle')} onClose={onClose} />
-        <p className="px-gutter text-[15px] leading-6 text-gray-600 dark:text-gray-300">{t('donate.phone.askDetail')}</p>
-        <div className={`${FOOTER} !pt-5`}>
+        <p className="px-gutter text-[15px] leading-6 text-secondary-foreground">{t('donate.phone.askDetail')}</p>
+        <div className={`${FOOTER} pt-5!`}>
           <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={donation.onConfirm}>
             {t('donate.phone.paid')}
           </button>
@@ -341,16 +341,16 @@ function CopyStep({ title, text, url, onClose, onCopied, onPaid, children }: Cop
   return (
     <>
       <SheetHeader title={title} onClose={onClose} />
-      <div className="min-h-0 overflow-y-auto overscroll-contain px-gutter text-[15px] leading-6 text-gray-600 dark:text-gray-300">
+      <div className="min-h-0 overflow-y-auto overscroll-contain px-gutter text-[15px] leading-6 text-secondary-foreground">
         <p>{text}</p>
         {result === 'failed' && (
           <p role="status" className="mt-2">
             {t('donate.phone.copyFailed')}
-            <span className="mt-1 block select-all break-all text-gray-900 dark:text-gray-100">{url}</span>
+            <span className="mt-1 block break-all text-foreground select-all">{url}</span>
           </p>
         )}
       </div>
-      <div className={`${FOOTER} !pt-5`}>
+      <div className={`${FOOTER} pt-5!`}>
         <button
           type="button"
           className={PHONE_PRIMARY_BUTTON}

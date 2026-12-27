@@ -1,8 +1,8 @@
-import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
+import { buttonVariants } from '@/components/ui/button'
+import { Menu, MenuContent, MenuItem, MenuTrigger } from '@/components/ui/menu'
 import { showNotice } from '@/store/noticeAtom'
 import type { ICustomWord } from '@/utils/db/custom-dict-db'
 import { stripPhoneticMarks } from '@/utils/phonetic'
-import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import { useTranslation } from 'react-i18next'
 
 const FORMATS = ['xlsx', 'csv'] as const
@@ -43,17 +43,15 @@ export default function ExportMenu({ name, rows }: { name: string; rows: ICustom
   }
 
   return (
-    <DropdownMenu.Root>
-      <DropdownMenu.Trigger className={GHOST_BUTTON}>{t('errorBook.export')}</DropdownMenu.Trigger>
-      <DropdownMenu.Portal>
-        <DropdownMenu.Content align="end" sideOffset={6} className={`${PANEL} z-40 w-40 p-1.5`}>
-          {FORMATS.map((format) => (
-            <DropdownMenu.Item key={format} className={MENU_ITEM} onSelect={() => save(format)}>
-              {t(`wordBook.format.${format}`)}
-            </DropdownMenu.Item>
-          ))}
-        </DropdownMenu.Content>
-      </DropdownMenu.Portal>
-    </DropdownMenu.Root>
+    <Menu>
+      <MenuTrigger className={buttonVariants({ variant: 'ghost' })}>{t('errorBook.export')}</MenuTrigger>
+      <MenuContent align="end" className="w-40">
+        {FORMATS.map((format) => (
+          <MenuItem key={format} onSelect={() => save(format)}>
+            {t(`wordBook.format.${format}`)}
+          </MenuItem>
+        ))}
+      </MenuContent>
+    </Menu>
   )
 }

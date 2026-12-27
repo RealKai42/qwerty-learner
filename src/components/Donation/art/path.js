@@ -155,7 +155,7 @@ export function ribbon(word, P, { x0 = 118, dx = 94, y0 = 560, dy = 235, width =
       P,
       i / N,
     )}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" fill="none" class="rb" style="--f:${p2(i / N)}"/>`
-  for (let i = 0; i < N; ) {
+  for (let i = 0; i < N;) {
     if (near[i] < 0) {
       s += colour(i++)
       continue

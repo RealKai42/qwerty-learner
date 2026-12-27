@@ -76,7 +76,7 @@ function PasteBox({ onPaste }: { onPaste: (draft: PasteDraft) => void }) {
         autoCapitalize="off"
         autoCorrect="off"
         spellCheck={false}
-        className={`h-36 w-full resize-none rounded-xl border border-gray-300 bg-transparent px-3.5 py-3 text-base text-gray-900 placeholder:text-gray-500 dark:border-gray-600 dark:text-gray-100 dark:placeholder:text-gray-400 ${FOCUS_RING}`}
+        className={`h-36 w-full resize-none rounded-xl border border-input bg-transparent px-3.5 py-3 text-base text-foreground placeholder:text-muted-foreground ${FOCUS_RING}`}
         onPaste={(event) => {
           // In the middle of a text, it is only a part of it.
           if (text.trim()) return
@@ -149,33 +149,33 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
         aria-label={t('article.name')}
         placeholder={ownName}
         enterKeyHint="done"
-        className={`h-11 w-full rounded-xl border border-gray-300 bg-transparent px-3.5 text-base font-medium text-gray-900 placeholder:text-gray-900 focus:placeholder:text-gray-400 dark:border-gray-600 dark:text-gray-100 dark:placeholder:text-gray-100 dark:focus:placeholder:text-gray-500 ${FOCUS_RING}`}
+        className={`h-11 w-full rounded-xl border border-input bg-transparent px-3.5 text-base font-medium text-foreground placeholder:text-foreground focus:placeholder:text-faint-foreground ${FOCUS_RING}`}
         onChange={(event) => onChange({ ...draft, name: event.target.value })}
         onKeyDown={(event) => event.key === 'Enter' && !event.nativeEvent.isComposing && event.currentTarget.blur()}
       />
-      <div role="status" className="text-[13px] leading-relaxed text-gray-500 dark:text-gray-400">
+      <div role="status" className="text-[13px] leading-relaxed text-muted-foreground">
         <p>{size.filter(Boolean).join(t('article.paste.comma'))}</p>
         {notes.length > 0 && <p>{notes.join(' ')}</p>}
       </div>
       {clutter.size > 0 && (
-        <div className="flex items-center gap-2 rounded-xl bg-gray-100 pl-3.5 text-[13px] leading-snug text-gray-700 dark:bg-gray-800 dark:text-gray-200">
+        <div className="flex items-center gap-2 rounded-xl bg-muted pl-3.5 text-[13px] leading-snug text-secondary-foreground">
           <span className="min-w-0 flex-1 py-2">{t('article.paste.clutter', { total: clutter.size })}</span>
           <button
             type="button"
-            className={`h-11 shrink-0 rounded-xl px-3.5 font-semibold text-indigo-600 dark:text-indigo-300 ${FOCUS_RING}`}
+            className={`h-11 shrink-0 rounded-xl px-3.5 font-semibold text-brand ${FOCUS_RING}`}
             onClick={() => onChange({ ...draft, text: removeRows(text, clutter) })}
           >
             {t('article.paste.removeClutter')}
           </button>
         </div>
       )}
-      <ol className="max-h-[32dvh] overflow-y-auto overscroll-contain rounded-xl border border-gray-200 px-3.5 py-1 text-[15px] leading-relaxed dark:border-gray-700">
+      <ol className="max-h-[32dvh] overflow-y-auto overscroll-contain rounded-xl border border-border px-3.5 py-1 text-[15px] leading-relaxed">
         {sentenceRows.slice(0, MAX_ROWS).map((row) => (
           <li
             key={row}
             lang="en"
             translate="no"
-            className={`break-words border-b border-gray-100 py-1.5 last:border-0 dark:border-gray-800 ${
+            className={`border-b border-border py-1.5 wrap-break-word last:border-0 ${
               clutter.has(row) ? 'text-gray-400 dark:text-gray-500' : 'text-gray-900 dark:text-gray-100'
             }`}
           >
@@ -183,13 +183,13 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
           </li>
         ))}
         {sentenceRows.length > MAX_ROWS && (
-          <li className="py-1.5 text-[13px] text-gray-500 dark:text-gray-400">
+          <li className="py-1.5 text-[13px] text-muted-foreground">
             {t('phone.paste.moreLines', { total: sentenceRows.length - MAX_ROWS })}
           </li>
         )}
       </ol>
       <div className="grid grid-cols-2 gap-2.5">
-        <button type="button" className={`${PHONE_BUTTON} !text-[15px]`} onClick={() => onChange(undefined)}>
+        <button type="button" className={`${PHONE_BUTTON} text-[15px]!`} onClick={() => onChange(undefined)}>
           {t('phone.paste.again')}
         </button>
         <button

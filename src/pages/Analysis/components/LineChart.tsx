@@ -52,13 +52,13 @@ function Lines({ width, points, range: [min, max], formatValue, names }: Omit<Li
       <polyline
         points={points.map(({ x, y }) => `${toX(x).toFixed(1)},${toY(y).toFixed(1)}`).join(' ')}
         fill="none"
-        stroke="var(--accent)"
+        stroke="var(--series)"
         strokeWidth={2}
         strokeLinejoin="round"
         strokeLinecap="round"
       />
       {(hasMarks ? points : [last]).map(({ x, y }) => (
-        <circle key={x} cx={toX(x)} cy={toY(y)} r={4.5} fill="var(--accent)" stroke="var(--surface)" strokeWidth={2} />
+        <circle key={x} cx={toX(x)} cy={toY(y)} r={4.5} fill="var(--series)" stroke="var(--surface)" strokeWidth={2} />
       ))}
       {points.map(
         ({ x, y, label }) =>

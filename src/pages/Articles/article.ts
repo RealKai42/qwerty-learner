@@ -87,7 +87,7 @@ export const findUntyped = ({ lines }: Article, results: Results) => lines.flatM
 export function placeAt(article: Article, results: Results, index: number) {
   const { lines, starts } = article
   const untyped = findUntyped(article, results)
-  const place = results.has(lines[index].id) && untyped.length > 0 ? untyped.find((other) => other > index) ?? untyped[0] : index
+  const place = results.has(lines[index].id) && untyped.length > 0 ? (untyped.find((other) => other > index) ?? untyped[0]) : index
   return {
     line: lines[place].id,
     index: place,

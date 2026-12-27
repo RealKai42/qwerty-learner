@@ -1,4 +1,4 @@
-import { type Page, expect, readWord, test } from './setup'
+import { type Locator, type Page, expect, readWord, test } from './setup'
 
 const practiceLink = (page: Page, name: string) => page.getByRole('navigation', { name: '练习内容' }).getByRole('link', { name })
 const title = (page: Page, name: string) => page.getByRole('heading', { name, exact: true })
@@ -40,6 +40,21 @@ test('Esc closes a panel of the footer and leaves the page open', async ({ page 
     await page.keyboard.press('Escape')
     await expect(page).toHaveURL(/4173\/$/)
   }
+})
+
+test('Esc is for the page, not for the tooltip of a button', async ({ page }) => {
+  await page.goto('/friend-links')
+  const button = page.locator('footer button').nth(1)
+  await button.click()
+  await expect(page.getByRole('dialog')).toHaveCount(1)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  // The pointer comes back to the button, which says what it does.
+  await page.mouse.move(5, 5)
+  await button.hover()
+  await expect(page.locator('.tooltip')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/4173\/$/)
 })
 
 test('the details of a mistake keep the focus, and give it back', async ({ page }) => {
@@ -305,6 +320,33 @@ test('Tab goes to every button above the word, and stays there after a closed pa
   await page.getByRole('option', { name: '第 2 章', exact: true }).click()
   await expect(page.getByRole('listbox')).toHaveCount(0)
   await expect(page.locator('body')).toBeFocused()
+})
+
+test('a list in a panel gives the focus back to its button, and Escape closes only the list', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const panel = page.getByRole('dialog', { name: '发音及音标切换' })
+  const list = page.getByRole('listbox')
+  const goTo = async (button: Locator) => {
+    const isFocused = () => button.evaluate((element) => element === document.activeElement)
+    for (let i = 0; i < 20 && !(await isFocused()); i += 1) await page.keyboard.press('Tab')
+    await expect(button).toBeFocused()
+  }
+  await goTo(page.locator('header').getByRole('button', { name: '发音及音标切换' }))
+  await page.keyboard.press('Enter')
+  const accent = panel.locator('[aria-haspopup=listbox]').first()
+  await expect(accent).toBeVisible()
+  await goTo(accent)
+  for (const key of ['Enter', 'Escape']) {
+    await page.keyboard.press('Enter')
+    await expect(list).toBeVisible()
+    // The list takes keys a moment after it is on show.
+    await page.waitForTimeout(100)
+    await page.keyboard.press(key)
+    await expect(list).toHaveCount(0)
+    await expect(panel).toBeVisible()
+    await expect(accent).toBeFocused()
+  }
 })
 
 test('a menu that was opened with the keyboard gives the focus back to its button', async ({ page }) => {

@@ -20,7 +20,7 @@ export default function ArticleDots({ article, indexes, current, results, label,
   const position = indexes.indexOf(current)
   const first = Math.max(0, Math.min(position - MAX_DOTS / 2, indexes.length - MAX_DOTS))
   return (
-    <div className="flex flex-col items-center gap-1.5 text-xs text-gray-900 dark:text-gray-100">
+    <div className="flex flex-col items-center gap-1.5 text-xs text-foreground">
       <span className="flex gap-1">
         {indexes.slice(first, first + MAX_DOTS).map((index) => {
           const result = results.get(article.lines[index].id)

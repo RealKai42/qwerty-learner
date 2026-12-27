@@ -1,5 +1,5 @@
 import Loading, { LoadingUI } from './Loading'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useBackToPractice, usePracticePath } from '@/hooks/useBackToPractice'
 import type { ReactNode } from 'react'
 import { Component } from 'react'
@@ -98,16 +98,16 @@ function PageError({ isInShell }: { isInShell: boolean }) {
       role="alert"
       className={`flex flex-col items-center justify-center gap-2 px-6 text-center ${isInShell ? 'flex-1 pb-16' : 'h-screen'}`}
     >
-      <h1 className="text-lg font-medium text-gray-900 dark:text-gray-100">{t('common.pageFailed')}</h1>
-      <p className="text-sm text-gray-500 dark:text-gray-400">{t('common.pageFailedDetail')}</p>
+      <h1 className="text-lg font-medium text-foreground">{t('common.pageFailed')}</h1>
+      <p className="text-sm text-muted-foreground">{t('common.pageFailedDetail')}</p>
       <div className="mt-3 flex gap-2">
-        <button type="button" className={PRIMARY_BUTTON} onClick={() => window.location.reload()}>
+        <Button type="button" onClick={() => window.location.reload()}>
           {t('common.reload')}
-        </button>
+        </Button>
         {pathname !== practicePath && (
-          <button type="button" className={OUTLINE_BUTTON} onClick={goBack}>
+          <Button type="button" variant="outline" onClick={goBack}>
             {t('common.backToPractice')}
-          </button>
+          </Button>
         )}
       </div>
     </div>

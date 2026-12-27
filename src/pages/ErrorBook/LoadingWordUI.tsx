@@ -14,7 +14,7 @@ export const LoadingWordUI: FC<LoadingWordUIProps> = ({ className, isLoading, ha
   return (
     <div className={`${className}`}>
       {hasError ? (
-        <div className="tooltip !bg-transparent" data-tip={t('errorBook.loadFailed')}>
+        <div className="tooltip bg-transparent!" data-tip={t('errorBook.loadFailed')}>
           <ErrorIcon className="text-red-500" />
         </div>
       ) : (

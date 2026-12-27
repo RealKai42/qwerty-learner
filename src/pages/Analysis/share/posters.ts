@@ -53,15 +53,7 @@ export type YearPoster = Base & {
 }
 /** The ones that the page of the statistics offers. */
 export type SharePoster =
-  | DotsPoster
-  | DaysPoster
-  | HoursPoster
-  | SpeedPoster
-  | DictPoster
-  | KeyPoster
-  | MixPoster
-  | PausesPoster
-  | BooksPoster
+  DotsPoster | DaysPoster | HoursPoster | SpeedPoster | DictPoster | KeyPoster | MixPoster | PausesPoster | BooksPoster
 export type Poster = SharePoster | YearPoster
 export type PosterKind = Poster['kind']
 
@@ -194,18 +186,16 @@ function layoutDays({ months }: DaysPoster, { sub }: Colors): Op[] {
     const monthTop = top + Math.floor(index / columns) * pitch
     return [
       label(name, left, monthTop - 6, { family: 'sans', size: 9.5, weight: 400 }, sub),
-      ...levels.map(
-        (level, day): Op => ({
-          type: 'box',
-          x: left + ((day + offset) % 7) * cell,
-          y: monthTop + Math.floor((day + offset) / 7) * cell,
-          width: cell * 0.82,
-          height: cell * 0.82,
-          radius: cell * 0.2,
-          // The days to come are there, but fainter.
-          color: day >= futureFrom ? '#fde6da' : DAY_COLORS[level],
-        }),
-      ),
+      ...levels.map((level, day): Op => ({
+        type: 'box',
+        x: left + ((day + offset) % 7) * cell,
+        y: monthTop + Math.floor((day + offset) / 7) * cell,
+        width: cell * 0.82,
+        height: cell * 0.82,
+        radius: cell * 0.2,
+        // The days to come are there, but fainter.
+        color: day >= futureFrom ? '#fde6da' : DAY_COLORS[level],
+      })),
     ]
   })
 }
@@ -216,19 +206,17 @@ function layoutHours({ counts, start, end }: HoursPoster): Op[] {
   const [x, y, inner, outer] = [CARD_WIDTH / 2, 282, 40, 107]
   const max = Math.max(...counts, 1)
   return [
-    ...counts.map(
-      (count, hour): Op => ({
-        type: 'sector',
-        x,
-        y,
-        inner,
-        // Hours without practice are there too, as the edge of the clock.
-        outer: inner + 5 + (outer - inner - 5) * Math.sqrt(count / max),
-        from: hour / 24 + 0.0045,
-        to: (hour + 1) / 24 - 0.0045,
-        color: hour >= start && hour < end ? on : off,
-      }),
-    ),
+    ...counts.map((count, hour): Op => ({
+      type: 'sector',
+      x,
+      y,
+      inner,
+      // Hours without practice are there too, as the edge of the clock.
+      outer: inner + 5 + (outer - inner - 5) * Math.sqrt(count / max),
+      from: hour / 24 + 0.0045,
+      to: (hour + 1) / 24 - 0.0045,
+      color: hour >= start && hour < end ? on : off,
+    })),
     ...[0, 6, 12, 18].map((hour) => {
       const angle = (hour / 24) * 2 * Math.PI
       const font: Font = { family: 'number', size: 11, weight: 600 }
@@ -246,9 +234,10 @@ function layoutSpeed({ speeds, first, recent }: SpeedPoster, { ink, sub }: Color
   })
   const min = Math.min(...smooth)
   const range = Math.max(...smooth) - min || 1
-  const points = smooth.map(
-    (speed, index): Point => [(index / Math.max(1, smooth.length - 1)) * (CARD_WIDTH - 62), 352 - ((speed - min) / range) * 112],
-  )
+  const points = smooth.map((speed, index): Point => [
+    (index / Math.max(1, smooth.length - 1)) * (CARD_WIDTH - 62),
+    352 - ((speed - min) / range) * 112,
+  ])
   const last = points[points.length - 1]
   const firstTop = Math.min(...points.filter(([x], index) => x < MARGIN + 34 || index < 2).map(([, y]) => y))
   return [
@@ -272,17 +261,15 @@ function layoutDict({ name, status, note: text, levels }: DictPoster, colors: Co
     label(fitText(name, font, ROOM, measure), MARGIN - 2, 102, font, colors.ink),
     label(status, MARGIN, 139, UNIT, colors.ink),
     label(text, CARD_WIDTH - MARGIN, 139, noteFont, colors.sub, 'right'),
-    ...levels.map(
-      (level, index): Op => ({
-        type: 'box',
-        x: MARGIN + (index % columns) * size,
-        y: top + Math.floor(index / columns) * size,
-        width: size * 0.84,
-        height: size * 0.84,
-        radius: size * 0.2,
-        color: level === undefined ? NO_CHAPTER : CHAPTER_COLORS[level],
-      }),
-    ),
+    ...levels.map((level, index): Op => ({
+      type: 'box',
+      x: MARGIN + (index % columns) * size,
+      y: top + Math.floor(index / columns) * size,
+      width: size * 0.84,
+      height: size * 0.84,
+      radius: size * 0.2,
+      color: level === undefined ? NO_CHAPTER : CHAPTER_COLORS[level],
+    })),
   ]
 }
 

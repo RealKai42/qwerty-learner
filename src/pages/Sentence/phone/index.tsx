@@ -163,7 +163,7 @@ function Practice({ later, getAction, ...props }: PhonePracticeProps) {
           note: (
             <>
               <span className="min-w-0 truncate">
-                <strong lang="en" translate="no" className="mr-2 font-mono text-[15px] font-semibold text-indigo-600 dark:text-indigo-300">
+                <strong lang="en" translate="no" className="mr-2 font-mono text-[15px] font-semibold text-brand">
                   {word.name}
                 </strong>
                 {word.trans.join('；')}

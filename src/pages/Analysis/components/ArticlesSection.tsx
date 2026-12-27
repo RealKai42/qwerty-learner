@@ -4,7 +4,7 @@ import type { ArticleStats, RoundStats, TextStats } from '../stats/collectTexts'
 import { getTextAccuracy, getTextSpeed, isFinishedArticle } from '../stats/collectTexts'
 import Chips from './Chips'
 import { Figure, Section, Totals } from './Section'
-import { GHOST_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { getArticleUrl } from '@/pages/Articles/articleState'
@@ -33,7 +33,7 @@ function Rounds({ rounds }: { rounds: RoundStats[] }) {
       {speeds.slice(-6).map((speed, i, shown) => (
         <span
           key={i}
-          className="w-1.5 rounded-t-sm"
+          className="w-1.5 rounded-t-xs"
           style={{ height: `${Math.max(15, (speed / max) * 100)}%`, background: `var(--stage-${i === shown.length - 1 ? 2 : 1})` }}
         />
       ))}
@@ -69,26 +69,22 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
         type="button"
         disabled={name === undefined}
         onClick={() => navigate(getArticleUrl(id), { state: { ...state, isFromList: false } })}
-        className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 enabled:hover:bg-gray-100 dark:enabled:hover:bg-gray-800 md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
+        className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset enabled:hover:bg-accent md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
       >
         <span className="min-w-0">
-          <span className="block truncate text-[15px] font-medium text-gray-900 dark:text-gray-100">
-            {title ?? t('analysis.articles.deleted')}
-          </span>
-          <span className="block truncate text-[13px] text-gray-500 dark:text-gray-400">
+          <span className="block truncate text-[15px] font-medium text-foreground">{title ?? t('analysis.articles.deleted')}</span>
+          <span className="block truncate text-[13px] text-muted-foreground">
             {subtitle && !isPhone && `${subtitle} · `}
             {formatDay(toDay(new Date(last.lastTime * 1000)), today)}
           </span>
         </span>
-        <span className="hidden text-sm text-gray-600 dark:text-gray-300 md:block">{status}</span>
+        <span className="hidden text-sm text-secondary-foreground md:block">{status}</span>
         <span className="hidden md:block">{full.length > 1 && <Rounds rounds={full} />}</span>
-        <span className="text-right text-sm tabular-nums text-gray-900 dark:text-gray-100">
+        <span className="text-right text-sm text-foreground tabular-nums">
           {Math.round(getTextSpeed(shown))} WPM
-          {gain >= MIN_GAIN && (
-            <span className="block text-[13px] text-indigo-600 dark:text-indigo-300">{t('analysis.articles.gain', { value: gain })}</span>
-          )}
+          {gain >= MIN_GAIN && <span className="block text-[13px] text-brand">{t('analysis.articles.gain', { value: gain })}</span>}
         </span>
-        <span className="hidden text-right text-sm tabular-nums text-gray-500 dark:text-gray-400 md:block">
+        <span className="hidden text-right text-sm text-muted-foreground tabular-nums md:block">
           {formatPercent(getTextAccuracy(shown))}
         </span>
       </button>
@@ -138,11 +134,11 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
         ))}
       </ul>
       {articles.length > SHOWN_COUNT && !isShowingAll && (
-        <button type="button" className={`mt-1 !px-2 ${GHOST_BUTTON}`} onClick={() => setIsShowingAll(true)}>
+        <Button type="button" variant="ghost" className="mt-1 px-2" onClick={() => setIsShowingAll(true)}>
           {t('analysis.articles.showAll', { total: articles.length })}
-        </button>
+        </Button>
       )}
-      <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">{t('analysis.articles.rowsNote')}</p>
+      <p className="mt-2 text-sm text-muted-foreground">{t('analysis.articles.rowsNote')}</p>
       {articleMistakes.length > 0 && (
         <div className="mt-9">
           <Figure title={t('analysis.articles.mistakes')} note={t('analysis.texts.mistakesNote')}>

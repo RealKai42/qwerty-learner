@@ -41,7 +41,7 @@ test('the body does not cut off what lies over the page', async ({ page }) => {
   await expect(page.getByRole('dialog').getByRole('button', { name: '全部设置' })).toBeVisible()
   expect(await page.evaluate(() => getComputedStyle(document.body).overflow)).toBe('visible')
   // An iPhone shows a ring around a button that gets the focus by itself.
-  await expect(page.locator('[id^=headlessui-dialog-panel]')).toBeFocused()
+  await expect(page.locator('[role=dialog].sheet')).toBeFocused()
 })
 
 test('the dictionaries stand one below the other, and the search stays over a turn of the phone', async ({ page }) => {
@@ -139,7 +139,8 @@ test('a dictionary is a sheet with its chapters, which a finger closes', async (
   await expect(chapters).toHaveCount(6)
   const boxes = await chapters.evaluateAll((all) => all.map((one) => one.getBoundingClientRect().toJSON() as DOMRect))
   expect(boxes.map(({ top }) => top === boxes[0].top)).toEqual([true, true, true, true, true, false])
-  for (const { height } of boxes) expect(height).toBeGreaterThanOrEqual(44)
+  // While the sheet moves, the browser can say 43.99997.
+  for (const { height } of boxes) expect(height).toBeGreaterThan(43.99)
 
   // The tabs stay under the finger, also when there is little in the next one.
   const mistakes = dialog.getByRole('button', { name: '错题', exact: true })

@@ -5,7 +5,7 @@ import { getFingerStats, getKeyStats, getMistakenWords, getMixUps, getWorst, has
 import Bars from './Bars'
 import { useShowTip } from './HoverTips'
 import { Figure, Section, Switch } from './Section'
-import { SECONDARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useListPractice } from '@/hooks/useListPractice'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
@@ -51,11 +51,11 @@ function Keyboard({ keys, mode }: { keys: Map<string, KeyStat>; mode: Mode }) {
               <span
                 key={letter}
                 data-tip={`${name}\n${tip}`}
-                className={`relative flex aspect-square w-[9%] select-none items-center justify-center overflow-hidden rounded-md bg-gray-100 text-sm dark:bg-gray-800 ${
+                className={`relative flex aspect-square w-[9%] items-center justify-center overflow-hidden rounded-md bg-muted text-sm select-none ${
                   strength > 0.8 ? 'text-white dark:text-gray-900' : 'text-gray-900 dark:text-gray-100'
                 }`}
               >
-                <span className="absolute inset-0" style={{ background: 'var(--accent)', opacity: strength }} />
+                <span className="absolute inset-0" style={{ background: 'var(--series)', opacity: strength }} />
                 <span className="relative">{name}</span>
               </span>
             )
@@ -82,10 +82,10 @@ function Fingers({ fingers, mode, worst }: { fingers: (KeyStat | undefined)[]; m
                 data-tip={`${t(`analysis.hands.${hand as 0 | 1}`)}${names[hand * 4 + i]}\n${
                   finger ? format(finger[mode]) : t('analysis.keys.rare')
                 }`}
-                className="flex h-[88px] flex-1 flex-col justify-end text-center text-xs leading-5 text-gray-500 dark:text-gray-400"
+                className="flex h-[88px] flex-1 flex-col justify-end text-center text-xs leading-5 text-muted-foreground"
               >
                 <span
-                  className="rounded-t"
+                  className="rounded-t-sm"
                   style={{
                     height: finger && max > 0 ? (finger[mode] / max) * 64 : 0,
                     background: `var(--stage-${hand * 4 + i === worst ? 2 : 1})`,
@@ -95,7 +95,7 @@ function Fingers({ fingers, mode, worst }: { fingers: (KeyStat | undefined)[]; m
               </div>
             ))}
           </div>
-          <p className="mt-0.5 border-t border-gray-200 pt-0.5 text-center text-xs leading-5 text-gray-500 dark:border-gray-700 dark:text-gray-400">
+          <p className="mt-0.5 border-t border-border pt-0.5 text-center text-xs leading-5 text-muted-foreground">
             {t(`analysis.hands.${hand as 0 | 1}`)}
           </p>
         </div>
@@ -138,16 +138,16 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
                 key={word.word}
                 onPointerMove={show}
                 onPointerUp={show}
-                className="max-w-full cursor-default truncate rounded-lg bg-indigo-50 px-3 py-1.5 text-base text-gray-900 dark:bg-indigo-500/20 dark:text-gray-100"
+                className="max-w-full cursor-default truncate rounded-lg bg-brand-soft px-3 py-1.5 text-base text-foreground"
               >
                 {word.word}
               </li>
             )
           })}
         </ul>
-        <button type="button" className={`mt-4 ${SECONDARY_BUTTON}`} disabled={isPreparing} onClick={startPractice}>
+        <Button type="button" variant="secondary" className="mt-4" disabled={isPreparing} onClick={startPractice}>
           {isPreparing ? t('errorBook.preparing') : t('analysis.mistakes.practice', { total: words.length })}
-        </button>
+        </Button>
       </Figure>
     </div>
   )
@@ -160,8 +160,8 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
   const textsNote = hasKeys
     ? t(hasNoKeys ? 'analysis.keys.textsSince' : 'analysis.keys.withTexts')
     : hasNoKeys
-    ? t('analysis.keys.textsLater')
-    : ''
+      ? t('analysis.keys.textsLater')
+      : ''
   const [mode, setMode] = useState<Mode>('missRate')
   const { language } = useAtomValue(currentDictInfoAtom)
   const keys = useMemo(() => getKeyStats(stats), [stats])

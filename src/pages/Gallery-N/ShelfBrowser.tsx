@@ -4,10 +4,12 @@ import MyDictionaries from './MyDictionaries'
 import type { DictPractice } from './hooks/useDictPractices'
 import type { ArrangedShelf, ShelfPosition } from './shelves'
 import { MY_TAB, arrangedTabs, isListed } from './shelves'
+import { useIndicator } from '@/components/ui/indicator'
+import { FOCUS_RING } from '@/components/ui/styles'
 import { getShelfText } from '@/i18n/dictionary'
 import type { DictionaryTab } from '@/resources/dictionaryShelves'
-import { RadioGroup } from '@headlessui/react'
-import type { ComponentType, SVGProps } from 'react'
+import { RadioGroup } from 'radix-ui'
+import type { ComponentType, RefObject, SVGProps } from 'react'
 import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconBackpack from '~icons/tabler/backpack'
@@ -41,8 +43,7 @@ type ShelfBrowserProps = ShelfListProps & {
 }
 
 /** On a narrow screen, the choice can be beyond the edge of its row. */
-function useChoiceInView(choice: unknown) {
-  const ref = useRef<HTMLDivElement>(null)
+function useChoiceInView(ref: RefObject<HTMLElement>, choice: unknown) {
   useEffect(() => {
     const row = ref.current
     const checked = row?.querySelector('[aria-checked=true]')
@@ -50,99 +51,69 @@ function useChoiceInView(choice: unknown) {
     const rowRect = row.getBoundingClientRect()
     const { left, width } = checked.getBoundingClientRect()
     row.scrollLeft += left - rowRect.left - (rowRect.width - width) / 2
-  }, [choice])
-  return ref
+  }, [ref, choice])
 }
+
+const TAB = `group relative flex shrink-0 items-center gap-1.5 pt-1 pb-3 text-[15px] whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground focus-visible:ring-inset data-[state=checked]:font-medium data-[state=checked]:text-foreground phone:py-3 ${FOCUS_RING}`
+const TAB_ICON = 'hidden h-[18px] w-[18px] transition-colors group-data-[state=checked]:text-brand lg:block'
 
 export default function ShelfBrowser({ position, onChangePosition, ...listProps }: ShelfBrowserProps) {
   const { t } = useTranslation()
   const isMine = position.tab === MY_TAB
-  const tabsRef = useChoiceInView(position.tab)
-  const shelvesRef = useChoiceInView(position)
+  const [tabsRef, line] = useIndicator<HTMLDivElement>(position.tab)
+  const shelvesRef = useRef<HTMLDivElement>(null)
+  useChoiceInView(tabsRef, position.tab)
+  useChoiceInView(shelvesRef, position)
   // The dictionaries of the user have a tab of their own, after the ones of the site.
   const { shelves, isOnePage } = isMine ? { shelves: [], isOnePage: false } : arrangedTabs[position.tab]
 
   return (
     <>
-      <RadioGroup
+      <RadioGroup.Root
         ref={tabsRef}
-        value={position.tab}
-        onChange={(tab: number) => onChangePosition({ tab, shelf: 0 })}
+        value={`${position.tab}`}
+        onValueChange={(tab) => onChangePosition({ tab: Number(tab), shelf: 0 })}
         aria-label={t('gallery.tabs')}
-        className="flex w-full gap-5 overflow-x-auto border-b border-gray-200 [scrollbar-width:none] dark:border-gray-700 lg:gap-6"
+        className="relative flex w-full scrollbar-none gap-5 overflow-x-auto border-b border-border lg:gap-6"
       >
         {arrangedTabs.map(({ name, icon }, index) => {
           const Icon = ICONS[icon]
           return (
-            <RadioGroup.Option
-              key={name}
-              value={index}
-              className={({ checked }) =>
-                `flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap border-b-2 pb-2.5 pt-1 text-[15px] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 phone:py-3 ${
-                  checked
-                    ? 'border-indigo-600 font-medium text-gray-900 dark:border-indigo-400 dark:text-gray-100'
-                    : 'border-transparent text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
-                }`
-              }
-            >
-              {({ checked }) => (
-                <>
-                  <Icon
-                    className={`hidden h-[18px] w-[18px] lg:block ${checked ? 'text-indigo-600 dark:text-indigo-400' : ''}`}
-                    aria-hidden
-                  />
-                  {getShelfText(name)}
-                </>
-              )}
-            </RadioGroup.Option>
+            <RadioGroup.Item key={name} value={`${index}`} className={TAB}>
+              <Icon className={TAB_ICON} aria-hidden />
+              {getShelfText(name)}
+            </RadioGroup.Item>
           )
         })}
-        <RadioGroup.Option
-          value={MY_TAB}
-          className={({ checked }) =>
-            `flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap border-b-2 pb-2.5 pt-1 text-[15px] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 phone:py-3 ${
-              checked
-                ? 'border-indigo-600 font-medium text-gray-900 dark:border-indigo-400 dark:text-gray-100'
-                : 'border-transparent text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
-            }`
-          }
-        >
-          {({ checked }) => (
-            <>
-              <IconUser
-                className={`hidden h-[18px] w-[18px] lg:block ${checked ? 'text-indigo-600 dark:text-indigo-400' : ''}`}
-                aria-hidden
-              />
-              {t('gallery.myTab')}
-            </>
-          )}
-        </RadioGroup.Option>
-      </RadioGroup>
+        <RadioGroup.Item value={`${MY_TAB}`} className={TAB}>
+          <IconUser className={TAB_ICON} aria-hidden />
+          {t('gallery.myTab')}
+        </RadioGroup.Item>
+        <span
+          aria-hidden
+          style={{ ...line, top: undefined, height: undefined }}
+          className="absolute bottom-0 h-0.5 rounded-full bg-primary motion-reduce:transition-none!"
+        />
+      </RadioGroup.Root>
 
       {shelves.length > 1 && !isOnePage && (
-        <RadioGroup
+        <RadioGroup.Root
           ref={shelvesRef}
-          value={position.shelf}
-          onChange={(shelf: number) => onChangePosition({ ...position, shelf })}
+          value={`${position.shelf}`}
+          onValueChange={(shelf) => onChangePosition({ ...position, shelf: Number(shelf) })}
           aria-label={t('gallery.shelves')}
-          className="-mx-2.5 mt-4 flex flex-wrap gap-1 [scrollbar-width:none] phone:mt-2 phone:flex-nowrap phone:overflow-x-auto"
+          className="-mx-2.5 mt-4 flex scrollbar-none flex-wrap gap-1 phone:mt-2 phone:flex-nowrap phone:overflow-x-auto"
         >
           {shelves.map(({ name }, index) => (
-            <RadioGroup.Option
+            <RadioGroup.Item
               key={name}
-              value={index}
-              className={({ checked }) =>
-                `cursor-pointer whitespace-nowrap rounded-md px-2.5 py-1 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:py-3 ${
-                  checked
-                    ? 'bg-indigo-50 font-medium text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200'
-                    : 'text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800'
-                }`
-              }
+              value={`${index}`}
+              className={`rounded-md px-2.5 py-1 text-sm whitespace-nowrap text-secondary-foreground transition-colors not-data-[state=checked]:hover:bg-accent data-[state=checked]:bg-brand-soft data-[state=checked]:font-medium data-[state=checked]:text-brand phone:py-3 ${FOCUS_RING}`}
             >
               {getShelfText(name)}
-            </RadioGroup.Option>
+            </RadioGroup.Item>
           ))}
-        </RadioGroup>
+        </RadioGroup.Root>
       )}
 
       <div className="pt-4">
@@ -152,7 +123,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
           <div className="flex flex-col gap-6">
             {shelves.map((shelf) => (
               <section key={shelf.name}>
-                <h2 className="mb-2.5 text-[15px] font-medium text-gray-900 dark:text-gray-100">{getShelfText(shelf.name)}</h2>
+                <h2 className="mb-2.5 text-[15px] font-medium text-foreground">{getShelfText(shelf.name)}</h2>
                 <ShelfContent shelf={shelf} {...listProps} />
               </section>
             ))}
@@ -168,7 +139,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
 function ShelfContent({ shelf: { hint, blocks }, practices, currentDictId, onOpen }: ShelfListProps & { shelf: ArrangedShelf }) {
   return (
     <>
-      {hint && <p className="mb-1.5 text-[13px] text-gray-500 dark:text-gray-400">{getShelfText(hint)}</p>}
+      {hint && <p className="mb-1.5 text-[13px] text-muted-foreground">{getShelfText(hint)}</p>}
       <div>
         {blocks.map((block) =>
           'set' in block ? (
@@ -182,7 +153,7 @@ function ShelfContent({ shelf: { hint, blocks }, practices, currentDictId, onOpe
           ) : (
             <div
               key={block.dictionaries[0].id}
-              className="grid grid-cols-2 gap-3 py-3 first:pt-0 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3"
+              className="grid grid-cols-2 gap-3 py-3 first:pt-0 lg:grid-cols-3 phone:grid-cols-1 phone:gap-2"
             >
               {block.dictionaries
                 .filter(({ id }) => isListed(id, practices, currentDictId))

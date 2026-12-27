@@ -51,7 +51,7 @@ export default function GroupSheet({ isOpen, onClose, dictionary, book, group, s
               >
                 {t('sentence.group', { number: index + 1 })}
                 {hasNames && (
-                  <span className="ml-3 text-[13px] font-normal text-gray-500 dark:text-gray-400">
+                  <span className="ml-3 text-[13px] font-normal text-muted-foreground">
                     {getChapterName(dictionary, book.sentences.get(words[0])?.chapter ?? 0)}
                   </span>
                 )}

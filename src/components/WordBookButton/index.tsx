@@ -13,7 +13,7 @@ import IconBookmarkFilled from '~icons/tabler/bookmark-filled'
 export function useWordSource(word: Word) {
   const { id, language, languageCategory } = useAtomValue(currentDictInfoAtom)
   // A word practiced from the word book or the error book keeps the dictionary it came from.
-  const dict = isPracticeListId(id) ? (word as Word & Partial<PracticeWord>).dict ?? id : id
+  const dict = isPracticeListId(id) ? ((word as Word & Partial<PracticeWord>).dict ?? id) : id
   return { id: dict, language, languageCategory }
 }
 
@@ -41,7 +41,7 @@ export function WordBookButton({ isSaved, onToggle }: WordBookButtonProps) {
       }}
       aria-label={t(isSaved ? 'wordBook.remove' : 'wordBook.add')}
       aria-pressed={isSaved}
-      className={`${ICON_BUTTON} ${isSaved ? '!text-indigo-600 dark:!text-indigo-300' : ''}`}
+      className={`${ICON_BUTTON} ${isSaved ? 'text-indigo-600! dark:text-indigo-300!' : ''}`}
     >
       {isSaved ? <IconBookmarkFilled className="h-[18px] w-[18px]" /> : <IconBookmark className="h-[18px] w-[18px]" />}
     </button>

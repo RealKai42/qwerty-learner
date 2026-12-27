@@ -5,6 +5,7 @@ import { getTargets } from '../useSentences'
 import styles from './Flow.module.css'
 import SentenceSource from './SentenceSource'
 import TypedSentence from './TypedSentence'
+import { Kbd } from '@/components/ui/kbd'
 import classNames from 'classnames'
 import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -124,25 +125,17 @@ function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, 
       </p>
       <div data-testid="note" className={classNames(styles.note, { [styles.noteShown]: isTyped })}>
         <span className="truncate">
-          <strong translate="no" className="mr-2 font-mono text-[15px] font-semibold text-indigo-600 dark:text-indigo-300">
+          <strong translate="no" className="mr-2 font-mono text-[15px] font-semibold text-brand">
             {sentence.word.name}
           </strong>
           {sentence.word.trans.join('；')}
         </span>
         <SentenceSource tatoeba={sentence.tatoeba} />
         <span className="flex items-center gap-1.5">
-          <Key name={t('sentence.space')} />
+          <Kbd>{t('sentence.space')}</Kbd>
           <span>{t(isLast ? 'sentence.showResult' : 'sentence.nextLine')}</span>
         </span>
       </div>
     </div>
-  )
-}
-
-export function Key({ name }: { name: string }) {
-  return (
-    <kbd className="inline-flex h-5 items-center rounded border border-gray-200 bg-gray-50 px-1.5 font-sans text-xs text-gray-500 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-300">
-      {name}
-    </kbd>
   )
 }

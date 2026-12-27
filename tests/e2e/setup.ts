@@ -110,7 +110,7 @@ export async function readWord(page: Page): Promise<string> {
   return page.evaluate(() => {
     return [...document.querySelectorAll('span.font-mono')]
       .filter((span) => Number.parseFloat(getComputedStyle(span).fontSize) >= 40)
-      .map((span) => (span.textContent === '\u2423' ? ' ' : span.textContent ?? ''))
+      .map((span) => (span.textContent === '\u2423' ? ' ' : (span.textContent ?? '')))
       .join('')
   })
 }

@@ -11,7 +11,7 @@ export default function PhoneDots({ parts, typer }: { parts: DotState[][]; typer
       {parts.map((dots, part) => (
         <span key={part} className={`flex min-w-0 flex-1 ${dots.length > 20 ? 'gap-0.5' : 'gap-1'}`}>
           {dots.map((state, index) => (
-            <SentenceDot key={index} state={state} typer={typer} className="!h-[3px] min-w-0 flex-1" />
+            <SentenceDot key={index} state={state} typer={typer} className="h-[3px]! min-w-0 flex-1" />
           ))}
         </span>
       ))}

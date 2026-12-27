@@ -3,7 +3,6 @@ import { WordBookButton, useWordBookToggle } from '@/components/WordBookButton'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { hotkeyConfigAtom } from '@/store'
 import type { Word } from '@/typings'
-import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { memo } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -31,7 +30,7 @@ function SaveWord(props: SaveWordProps) {
   return (
     // Drop the focus after a click, so Space and Enter still belong to the practice.
     <div onClick={() => (document.activeElement as HTMLElement | null)?.blur()}>
-      <Tooltip content={withHotkey(label, hotkey)}>
+      <Tooltip content={label} hotkey={hotkey}>
         <WordBookButton isSaved={isSaved} onToggle={toggle} />
       </Tooltip>
     </div>

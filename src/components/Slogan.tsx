@@ -8,7 +8,7 @@ export default function Slogan() {
   const slogan = t('about.slogan')
   const isSplit = slogan.startsWith(FIRST_PART)
   return (
-    <span className="[text-wrap:balance] [word-break:keep-all]">
+    <span className="text-balance break-keep">
       {isSplit && FIRST_PART}
       {isSplit && <wbr />}
       {isSplit ? slogan.slice(FIRST_PART.length) : slogan}

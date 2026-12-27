@@ -1,6 +1,6 @@
 import DictionaryCard from './DictionaryCard'
 import type { DictPractice } from './hooks/useDictPractices'
-import { GHOST_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button, buttonVariants } from '@/components/ui/button'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { readIndex } from '@/resources/customDictionaryIndex'
@@ -8,6 +8,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import { showNotice } from '@/store/noticeAtom'
 import type { Dictionary } from '@/typings'
 import { getCustomDictsVersion, restoreCustomDict, subscribeToCustomDicts } from '@/utils/db/custom-dicts'
+import { cn } from '@/utils/ui'
 import { useMemo, useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
@@ -48,21 +49,21 @@ function DeletedDictionaries() {
   if (deleted.length === 0) return null
   return (
     <details className="pt-6 text-sm">
-      <summary className="w-max cursor-pointer rounded text-gray-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-400">
+      <summary className="w-max cursor-pointer rounded-sm text-muted-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring">
         {t('gallery.deletedDicts', { total: deleted.length })}
       </summary>
       <ul className="mt-2 max-w-md">
         {deleted.map(({ id, name }) => (
           <li key={id} className="flex items-center gap-3 py-1">
-            <span className="min-w-0 flex-1 truncate text-gray-700 dark:text-gray-200">{name}</span>
-            <button
+            <span className="min-w-0 flex-1 truncate text-secondary-foreground">{name}</span>
+            <Button
               type="button"
-              className={GHOST_BUTTON}
+              variant="ghost"
               aria-label={t('gallery.restoreName', { name })}
               onClick={() => void restoreCustomDict(id).catch(() => showNotice(t('ownDict.saveFailed')))}
             >
               {t('gallery.restore')}
-            </button>
+            </Button>
           </li>
         ))}
       </ul>
@@ -75,7 +76,7 @@ export function ImportLink({ className }: { className: string }) {
   const state = useNextPageState()
   return (
     <Link to="/import-dict" state={state} className={className}>
-      <IconPlus className="-ml-0.5 mr-1 h-4 w-4" aria-hidden />
+      <IconPlus className="mr-1 -ml-0.5 h-4 w-4" aria-hidden />
       {t('gallery.import')}
     </Link>
   )
@@ -95,11 +96,11 @@ export default function MyDictionaries({ practices, currentDictId, onOpen }: MyD
   if (dictionaries.length === 0) {
     return (
       <div className="flex flex-col items-center px-6 py-14 text-center">
-        <p className="text-lg font-medium text-gray-800 dark:text-gray-100">{t('gallery.myEmptyTitle')}</p>
-        <p className="mt-2 max-w-lg text-sm leading-6 text-gray-500 dark:text-gray-400">
+        <p className="text-lg font-medium text-foreground">{t('gallery.myEmptyTitle')}</p>
+        <p className="mt-2 max-w-lg text-sm leading-6 text-muted-foreground">
           {t(isPhone ? 'phone.ownDictsDetail' : 'gallery.myEmptyDetail')}
         </p>
-        {!isPhone && <ImportLink className={`mt-6 ${PRIMARY_BUTTON}`} />}
+        {!isPhone && <ImportLink className={cn(buttonVariants(), 'mt-6')} />}
         <DeletedDictionaries />
       </div>
     )
@@ -107,7 +108,7 @@ export default function MyDictionaries({ practices, currentDictId, onOpen }: MyD
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-3 phone:grid-cols-1 phone:gap-2">
         {dictionaries.map((dictionary) => (
           <DictionaryCard
             key={dictionary.id}

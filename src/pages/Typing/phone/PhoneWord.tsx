@@ -60,7 +60,7 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
       lang="en"
       translate="no"
       data-testid="phone-word"
-      className="mx-3 shrink-0 text-center font-mono text-gray-600 dark:text-gray-200"
+      className="mx-3 shrink-0 text-center font-mono text-secondary-foreground"
       style={toSize(text, width, scale)}
       onPointerDown={() => onPeek(true)}
       onPointerUp={() => onPeek(false)}

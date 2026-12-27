@@ -16,12 +16,14 @@ import { donationDialogAtom, donationHistoryAtom } from './store'
 import { toTown } from './town'
 import type { Donation, DonationProps } from './useDonation'
 import { useDonation } from './useDonation'
-import { GHOST_BUTTON, ICON_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { Dialog, DialogContent as WindowContent } from '@/components/ui/dialog'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
-import { Dialog, RadioGroup, Transition } from '@headlessui/react'
 import { useAtom, useAtomValue, useStore } from 'jotai'
-import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import { RadioGroup } from 'radix-ui'
+import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
@@ -32,7 +34,10 @@ const GOODBYE_TIME = 2400
 
 const NO_STATS: PracticeStats = { chapters: 0, words: 0, sentences: 0, practiceDays: 0, streak: 0 }
 
-type Content = { dialog: DonationDialogState; stats: PracticeStats }
+/** Each time the dialog opens, it starts anew, also when the one before is still fading out. */
+let openings = 0
+
+type Content = { id: number; dialog: DonationDialogState; stats: PracticeStats }
 
 export default function DonationDialog() {
   const [dialog, setDialog] = useAtom(donationDialogAtom)
@@ -48,12 +53,12 @@ export default function DonationDialog() {
     setGoodbye(null)
     // An invitation knows the numbers and has loaded the fonts. It must not wait, or it could appear over the next chapter.
     if (dialog.stats) {
-      setContent({ dialog, stats: dialog.stats })
+      setContent({ id: ++openings, dialog, stats: dialog.stats })
       return
     }
     let isGone = false
     Promise.all([readPracticeStats().catch(() => NO_STATS), loadDonationFonts()]).then(([stats]) => {
-      if (!isGone) setContent({ dialog, stats })
+      if (!isGone) setContent({ id: ++openings, dialog, stats })
     })
     return () => {
       isGone = true
@@ -72,12 +77,13 @@ export default function DonationDialog() {
     <>
       {content && (
         <DialogContent
+          key={content.id}
           {...content.dialog}
           stats={content.stats}
           isOpen={dialog === content.dialog}
           close={() => setDialog(null)}
           onLeaveWithoutSupport={() => setGoodbye(content.stats)}
-          onLeft={() => setContent(null)}
+          onLeft={() => setContent((now) => (now === content ? null : now))}
         />
       )}
       {goodbye && <Goodbye stats={goodbye} />}
@@ -130,8 +136,10 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
   // The introduction has given the reasons. On a tablet, repeating them would push the button to pay out of view.
   const isShort = isTouchDevice && source === 'about'
   const [showsAmounts, setShowsAmounts] = useState(!isShort || chosenAmount === undefined)
-  const amountsRef = useRef<HTMLElement>(null)
-  const panelRef = useRef<HTMLDivElement>(null)
+  const amountsRef = useRef<HTMLDivElement>(null)
+
+  const labelId = useId()
+  const onChooseAmount = (value: string) => donation.onChooseAmount(AMOUNTS.find((option) => `${option}` === value) ?? amount)
 
   const onChangeAmount = () => {
     // The amounts take the place of the button, and its focus.
@@ -147,143 +155,102 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
   )
 
   return (
-    <Transition.Root appear show={isOpen} as={Fragment} afterLeave={onLeft}>
+    <Dialog open={isOpen} onOpenChange={(isOpen) => !isOpen && onClose()}>
       {/* No button has the focus at first, because Enter and Space can be meant for the results that an invitation covers. */}
-      <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={panelRef}>
-        <Transition.Child
-          as={Fragment}
-          enter="ease-out duration-200"
-          enterFrom="opacity-0"
-          enterTo="opacity-100"
-          leave="ease-in duration-150"
-          leaveFrom="opacity-100"
-          leaveTo="opacity-0"
-        >
-          <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />
-        </Transition.Child>
-
-        <div className="fixed inset-0 overflow-y-auto">
-          <div className="flex min-h-full items-center justify-center p-4">
-            <Transition.Child
-              as={Fragment}
-              enter="ease-out duration-300 motion-reduce:transition-none"
-              enterFrom="opacity-0 translate-y-3 scale-[0.97]"
-              enterTo="opacity-100 translate-y-0 scale-100"
-              leave="ease-in duration-150"
-              leaveFrom="opacity-100 scale-100"
-              leaveTo="opacity-0 motion-safe:scale-[0.98]"
-            >
-              <Dialog.Panel
-                ref={panelRef}
-                tabIndex={-1}
-                className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl focus:outline-none dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]"
-              >
-                {donation.isThanks ? (
-                  <Thanks stats={stats} reason={reason} onSave={() => record('save-card')} onClose={onClose} />
-                ) : (
-                  <>
-                    {/* It stays in view when a low window scrolls the dialog. */}
-                    <div className="sticky top-3 z-10 flex h-0 justify-end pr-3">
-                      <button
-                        type="button"
-                        className={`mt-3 bg-white dark:bg-gray-800 ${ICON_BUTTON}`}
-                        onClick={onClose}
-                        aria-label={t('common.close')}
-                      >
-                        <IconX className="h-5 w-5" />
-                      </button>
-                    </div>
-                    <div className="grid min-h-[520px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[360px_1fr]">
-                      <Story
-                        title={title}
-                        hasName={hasName}
-                        reason={isShort ? undefined : reason}
-                        supportedDays={supportedDays}
-                        stats={stats}
-                        town={town}
-                        isSpecial={isSpecialAmount(amount)}
-                        isShort={isShort}
-                      />
-                      <div className="flex min-w-0 flex-col px-5 pt-4 min-[480px]:px-8 min-[850px]:px-9 min-[850px]:pt-9">
-                        {showsAmounts && (
-                          <RadioGroup ref={amountsRef} value={amount} onChange={donation.onChooseAmount}>
-                            <RadioGroup.Label className="sr-only min-[850px]:not-sr-only min-[850px]:text-[17px] min-[850px]:font-semibold">
-                              {t('donate.chooseAmount')}
-                            </RadioGroup.Label>
-                            <div className="grid grid-cols-6 gap-2 max-[480px]:gap-1.5 min-[850px]:mt-3.5 min-[850px]:grid-cols-3">
-                              {AMOUNTS.map((option) => (
-                                <RadioGroup.Option
-                                  key={option}
-                                  value={option}
-                                  className={({ checked }) =>
-                                    `${
-                                      checked
-                                        ? 'bg-[#FFC94D] text-[#3a2a00]'
-                                        : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                                    } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-base font-semibold transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
-                                  }
-                                >
-                                  {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
-                                </RadioGroup.Option>
-                              ))}
-                            </div>
-                          </RadioGroup>
-                        )}
-                        {showsAmounts ? (
-                          <p className="mt-2.5 text-[15px] leading-6 text-gray-600 dark:text-gray-300">{amountText}</p>
-                        ) : (
-                          <div className="flex items-center justify-between gap-3">
-                            <p className="text-[15px] leading-6 text-gray-600 dark:text-gray-300">{amountText}</p>
-                            <button type="button" className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`} onClick={onChangeAmount}>
-                              {t('donate.changeAmount')}
-                            </button>
-                          </div>
-                        )}
-
-                        {isTouchDevice ? (
-                          <PayOnPhone amount={amount} codes={codes} onAction={record} />
-                        ) : (
-                          <div className="mt-5">{codes}</div>
-                        )}
-                        <p className="mt-3 text-[13px] leading-5 text-gray-500 dark:text-gray-400">{t('donate.hint')}</p>
-
-                        {/* It stays in view too, except on a phone on its side, where it would cover the button to pay. */}
-                        <div
-                          className={`sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-4 dark:bg-gray-800 ${
-                            isTouchDevice ? '[@media(max-height:480px)]:static' : ''
-                          }`}
+      <WindowContent
+        className="w-[460px] max-w-none rounded-[22px] p-0 min-[850px]:w-[800px]"
+        initialFocus="window"
+        closeLabel={null}
+        onLeft={onLeft}
+      >
+        {donation.isThanks ? (
+          <Thanks stats={stats} reason={reason} onSave={() => record('save-card')} onClose={onClose} />
+        ) : (
+          <>
+            {/* It stays in view when a low window scrolls the dialog. */}
+            <div className="sticky top-3 z-10 flex h-0 justify-end pr-3">
+              <button type="button" className={`mt-3 bg-card ${ICON_BUTTON}`} onClick={onClose} aria-label={t('common.close')}>
+                <IconX className="h-5 w-5" />
+              </button>
+            </div>
+            <div className="grid min-h-[520px] overflow-clip rounded-[22px] min-[850px]:grid-cols-[360px_1fr]">
+              <Story
+                title={title}
+                hasName={hasName}
+                reason={isShort ? undefined : reason}
+                supportedDays={supportedDays}
+                stats={stats}
+                town={town}
+                isSpecial={isSpecialAmount(amount)}
+                isShort={isShort}
+              />
+              <div className="flex min-w-0 flex-col px-5 pt-4 min-[480px]:px-8 min-[850px]:px-9 min-[850px]:pt-9">
+                {showsAmounts && (
+                  <RadioGroup.Root ref={amountsRef} value={`${amount}`} onValueChange={onChooseAmount} aria-labelledby={labelId}>
+                    <p id={labelId} className="sr-only min-[850px]:not-sr-only min-[850px]:text-[17px] min-[850px]:font-semibold">
+                      {t('donate.chooseAmount')}
+                    </p>
+                    <div className="grid grid-cols-6 gap-2 max-[480px]:gap-1.5 min-[850px]:mt-3.5 min-[850px]:grid-cols-3">
+                      {AMOUNTS.map((option) => (
+                        <RadioGroup.Item
+                          key={option}
+                          value={`${option}`}
+                          className="flex h-11 items-center justify-center rounded-xl bg-secondary text-base font-semibold whitespace-nowrap text-secondary-foreground transition-colors duration-150 hover:bg-border focus:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-card data-[state=checked]:bg-[#FFC94D] data-[state=checked]:text-[#3a2a00] max-[340px]:text-[13px]"
                         >
-                          <button type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
-                            {t(scene ? 'donate.later' : 'common.close')}
-                          </button>
-                          {donation.hasPicture && (
-                            <button type="button" className={`!h-10 ${GHOST_BUTTON}`} onClick={donation.openPicture}>
-                              {t('donate.openCard')}
-                            </button>
-                          )}
-                          {donation.offersMute && (
-                            <button type="button" className={`!h-10 ${GHOST_BUTTON}`} onClick={donation.onMute}>
-                              {t('donate.mute', { days: RULES.muteDays })}
-                            </button>
-                          )}
-                          <button
-                            type="button"
-                            className={`ml-auto !h-10 !rounded-[10px] !px-5 !text-[15px] dark:!bg-gray-700 dark:hover:!bg-gray-600 ${SECONDARY_BUTTON}`}
-                            onClick={donation.onConfirm}
-                          >
-                            {t('donate.confirm')}
-                          </button>
-                        </div>
-                      </div>
+                          {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
+                        </RadioGroup.Item>
+                      ))}
                     </div>
-                  </>
+                  </RadioGroup.Root>
                 )}
-              </Dialog.Panel>
-            </Transition.Child>
-          </div>
-        </div>
-      </Dialog>
-    </Transition.Root>
+                {showsAmounts ? (
+                  <p className="mt-2.5 text-[15px] leading-6 text-secondary-foreground">{amountText}</p>
+                ) : (
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="text-[15px] leading-6 text-secondary-foreground">{amountText}</p>
+                    <Button type="button" variant="ghost" className="-mr-3.5 h-11 shrink-0" onClick={onChangeAmount}>
+                      {t('donate.changeAmount')}
+                    </Button>
+                  </div>
+                )}
+
+                {isTouchDevice ? <PayOnPhone amount={amount} codes={codes} onAction={record} /> : <div className="mt-5">{codes}</div>}
+                <p className="mt-3 text-[13px] leading-5 text-muted-foreground">{t('donate.hint')}</p>
+
+                {/* It stays in view too, except on a phone on its side, where it would cover the button to pay. */}
+                <div
+                  className={`sticky bottom-0 mt-auto flex items-center bg-card pt-4 pb-5 ${
+                    isTouchDevice ? '[@media(max-height:480px)]:static' : ''
+                  }`}
+                >
+                  <Button type="button" variant="ghost" className="-ml-3.5 h-10" onClick={onClose}>
+                    {t(scene ? 'donate.later' : 'common.close')}
+                  </Button>
+                  {donation.hasPicture && (
+                    <Button type="button" variant="ghost" className="h-10" onClick={donation.openPicture}>
+                      {t('donate.openCard')}
+                    </Button>
+                  )}
+                  {donation.offersMute && (
+                    <Button type="button" variant="ghost" className="h-10" onClick={donation.onMute}>
+                      {t('donate.mute', { days: RULES.muteDays })}
+                    </Button>
+                  )}
+                  <Button
+                    type="button"
+                    variant="secondary"
+                    className="ml-auto h-10 rounded-[10px] px-5 text-[15px] dark:bg-gray-700 dark:hover:bg-gray-600"
+                    onClick={donation.onConfirm}
+                  >
+                    {t('donate.confirm')}
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </>
+        )}
+      </WindowContent>
+    </Dialog>
   )
 }
 
@@ -295,7 +262,7 @@ function Goodbye({ stats }: { stats: PracticeStats }) {
     <div className="pointer-events-none fixed inset-x-0 bottom-6 z-50 flex justify-center px-4 phone:bottom-44 low:phone:bottom-24">
       <div
         role="status"
-        className={`${styles.goodbye} flex items-center gap-3 rounded-2xl bg-white py-2.5 pl-3.5 pr-[22px] text-[15px] text-gray-900 shadow-[0_10px_34px_rgb(16_12_50/0.24)] dark:bg-gray-800 dark:text-gray-100`}
+        className={`${styles.goodbye} flex items-center gap-3 rounded-2xl bg-card py-2.5 pr-[22px] pl-3.5 text-[15px] text-foreground shadow-[0_10px_34px_rgb(16_12_50/0.24)]`}
       >
         <div
           aria-hidden
@@ -311,10 +278,10 @@ function Goodbye({ stats }: { stats: PracticeStats }) {
 function QrCode({ image, name, icon }: { image: string; name: string; icon: JSX.Element }) {
   const { t } = useTranslation()
   return (
-    <figure className="min-w-0 max-w-[168px] flex-1">
+    <figure className="max-w-[168px] min-w-0 flex-1">
       {/* The codes need a white edge to scan, also in the dark. */}
       <img src={image} alt={name} className="aspect-square w-full bg-white dark:rounded-xl dark:p-2.5" />
-      <figcaption className="mt-2 flex items-center justify-center gap-1.5 text-sm leading-[18px] text-gray-600 dark:text-gray-300">
+      <figcaption className="mt-2 flex items-center justify-center gap-1.5 text-sm leading-[18px] text-secondary-foreground">
         {icon}
         {t('donate.scanWith', { name })}
       </figcaption>

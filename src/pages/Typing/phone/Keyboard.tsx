@@ -55,22 +55,18 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
 
   const getKey = (letter: string) => padRef.current?.children[LETTERS.indexOf(letter)]
 
-  useImperativeHandle(
-    ref,
-    () => {
-      let timer = 0
-      return {
-        showWrong(letter) {
-          const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
-          clear()
-          window.clearTimeout(timer)
-          getKey(letter)?.classList.add(style.wrongKey)
-          timer = window.setTimeout(clear, WRONG_TIME)
-        },
-      }
-    },
-    [],
-  )
+  useImperativeHandle(ref, () => {
+    let timer = 0
+    return {
+      showWrong(letter) {
+        const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
+        clear()
+        window.clearTimeout(timer)
+        getKey(letter)?.classList.add(style.wrongKey)
+        timer = window.setTimeout(clear, WRONG_TIME)
+      },
+    }
+  }, [])
 
   useLayoutEffect(() => {
     const area = areaRef.current

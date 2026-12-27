@@ -36,7 +36,7 @@ export default function Practice(props: PracticeProps) {
         />
         {isAway && <AwayButton onClick={comeBack} />}
       </div>
-      <div className="flex w-full shrink-0 flex-col items-center gap-4 pb-5 pt-3">
+      <div className="flex w-full shrink-0 flex-col items-center gap-4 pt-3 pb-5">
         <SessionDots session={session} typer={typer} />
         <TotalsRow results={session.results} typer={typer} getKey={(line) => items[line].key} />
       </div>

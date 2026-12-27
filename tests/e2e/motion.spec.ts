@@ -8,9 +8,15 @@ async function recordMovement(page: Page) {
     const look = () => {
       document.getAnimations().forEach((animation) => {
         const { target } = animation.effect as KeyframeEffect
+        // A window that only fades can still name a movement, one of zero.
         const isMoving = (animation.effect as KeyframeEffect)
           .getKeyframes()
-          .some(({ transform, width }) => (transform && transform !== 'none') || width)
+          .some(
+            ({ transform, translate, width }) =>
+              (transform && !new DOMMatrixReadOnly(`${transform}`).isIdentity) ||
+              (translate && translate !== 'none' && parseFloat(`${translate}`.split(' ').join('')) !== 0) ||
+              width,
+          )
         // The loading spinner turns for everyone, and a switch still slides.
         if (isMoving && target && !target.closest('.animate-spin, [role="switch"]')) moved.add(target.className)
       })

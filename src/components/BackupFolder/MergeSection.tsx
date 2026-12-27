@@ -1,9 +1,9 @@
 import type { BackupMerge } from './useBackupMerge'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { Progress } from '@/components/ui/progress'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { isEarlierName } from '@/utils/backup-folder/files'
 import type { MergePreview } from '@/utils/db/data-export'
-import * as Progress from '@radix-ui/react-progress'
 import { useTranslation } from 'react-i18next'
 
 /** The buttons of the question are below the edge of the settings otherwise. */
@@ -34,20 +34,20 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
       {progress !== undefined && <ProgressRow label={t('settings.data.importProgress')} progress={progress} />}
       {pending && (
         <div ref={scrollIntoView} role="group" aria-label={t('settings.data.confirm')} className="scroll-mb-6 py-4 text-left">
-          <p className="text-[15px] font-medium text-gray-900 dark:text-gray-100">{t('settings.data.confirm')}</p>
-          <p className="mt-0.5 break-words text-[13px] text-gray-500 dark:text-gray-400">
+          <p className="text-[15px] font-medium text-foreground">{t('settings.data.confirm')}</p>
+          <p className="mt-0.5 text-[13px] wrap-break-word text-muted-foreground">
             {pending.folder
               ? t('autoSave.foundInFolder', { folder: pending.source, count: countFiles(pending.backups) })
               : newest
-              ? t('settings.data.confirmFile', {
-                  file: pending.source,
-                  date: new Date(newest).toLocaleDateString(i18n.language, { dateStyle: 'long' }),
-                })
-              : pending.source}
+                ? t('settings.data.confirmFile', {
+                    file: pending.source,
+                    date: new Date(newest).toLocaleDateString(i18n.language, { dateStyle: 'long' }),
+                  })
+                : pending.source}
           </p>
           {/* Without any words, all of it would be zero. */}
           {(pending.preview.current > 0 || pending.preview.backup > 0) && <MergeTable preview={pending.preview} />}
-          <p className="mt-3 text-[13px] leading-relaxed text-gray-500 dark:text-gray-400">
+          <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground">
             {pending.preview.newSavedWords > 0 && `${t('settings.data.newSavedWords', { total: pending.preview.newSavedWords })} `}
             {pending.preview.newKnownWords > 0 && `${t('settings.data.newKnownWords', { total: pending.preview.newKnownWords })} `}
             {pending.preview.newSentences > 0 && `${t('settings.data.newSentences', { total: pending.preview.newSentences })} `}
@@ -58,7 +58,7 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
             {t('settings.data.deletedComeBack')}
           </p>
           {pending.backups.some(({ state }) => state) && (
-            <label className="mt-3 flex w-fit cursor-pointer items-center gap-2 text-sm text-gray-700 phone:min-h-[2.75rem] phone:text-[15px] dark:text-gray-200">
+            <label className="mt-3 flex w-fit cursor-pointer items-center gap-2 text-sm text-secondary-foreground phone:min-h-11 phone:text-[15px]">
               <input
                 type="checkbox"
                 className="h-4 w-4 accent-indigo-600"
@@ -69,18 +69,18 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
             </label>
           )}
           <div className="mt-4 flex gap-2">
-            <button type="button" className={PRIMARY_BUTTON} onClick={onConfirm} disabled={isBusy}>
+            <Button type="button" onClick={onConfirm} disabled={isBusy}>
               {confirmLabel ?? t('settings.data.confirmImport')}
-            </button>
-            <button type="button" className={OUTLINE_BUTTON} onClick={() => setPending(undefined)}>
+            </Button>
+            <Button type="button" variant="outline" onClick={() => setPending(undefined)}>
               {t('settings.data.cancel')}
-            </button>
+            </Button>
           </div>
         </div>
       )}
       {lastMerge && !pending && progress === undefined && (
         <div className="flex items-center justify-between gap-6 py-3 text-left">
-          <p role="status" className="text-sm text-gray-700 dark:text-gray-200">
+          <p role="status" className="text-sm text-secondary-foreground">
             {lastMerge.addedCount > 0
               ? t('settings.data.imported', { total: lastMerge.addedCount.toLocaleString() })
               : t('settings.data.importedOther')}
@@ -89,9 +89,9 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
             {lastMerge.addedArticleCount > 0 &&
               ` ${t('settings.data.importedArticles', { total: lastMerge.addedArticleCount.toLocaleString() })}`}
           </p>
-          <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={onUndo} disabled={isBusy}>
+          <Button type="button" variant="outline" className="shrink-0" onClick={onUndo} disabled={isBusy}>
             {t('wordBook.undo')}
-          </button>
+          </Button>
         </div>
       )}
     </>
@@ -131,10 +131,8 @@ function MergeTable({ preview: { current, backup, added } }: { preview: MergePre
 export function ProgressRow({ label, progress }: { label: string; progress: number }) {
   return (
     <div className="flex items-center gap-4 py-3">
-      <Progress.Root aria-label={label} value={progress} className="h-1 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
-        <Progress.Indicator className="h-full rounded-full bg-indigo-500 transition-all duration-500" style={{ width: `${progress}%` }} />
-      </Progress.Root>
-      <span className="w-10 text-right text-[13px] tabular-nums text-gray-500 dark:text-gray-400">{progress}%</span>
+      <Progress label={label} value={progress} />
+      <span className="w-10 text-right text-[13px] text-muted-foreground tabular-nums">{progress}%</span>
     </div>
   )
 }

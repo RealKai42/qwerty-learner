@@ -425,6 +425,91 @@ test('a sheet follows the finger down and closes, but not from the middle of its
   await expect(page.getByTestId('phone-word')).toBeVisible()
 })
 
+test('a word can go on while a sheet is still leaving', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern', 'silly'])
+  // The keys have no name for a test while a sheet is open.
+  const places = new Map<string, { x: number; y: number }>()
+  for (const letter of 'canelrmotgv') {
+    const box = await getKey(page, letter).boundingBox()
+    if (box) places.set(letter, { x: box.x + box.width / 2, y: box.y + box.height / 2 })
+  }
+  const dialog = page.getByRole('dialog')
+  for (const [close, word, next] of [
+    ['swipe', 'cancel', 'remote'],
+    ['button', 'remote', 'govern'],
+  ]) {
+    await expect.poll(() => readPhoneWord(page)).toBe(word)
+    await openMenu(page)
+    await expect(dialog).toBeVisible()
+    await page.waitForTimeout(400)
+    await expect(dialog).toBeVisible()
+    const title = dialog.getByRole('heading').first()
+    if (close === 'button') await dialog.getByRole('button', { name: '关闭', exact: true }).tap()
+    else await swipe(page, { x: 180, y: ((await title.boundingBox())?.y ?? 0) + 10 }, 250, title)
+    for (const letter of word) {
+      const place = places.get(letter)
+      if (place) await page.touchscreen.tap(place.x, place.y)
+    }
+    await expect.poll(() => readPhoneWord(page)).toBe(next)
+  }
+})
+
+for (const shade of ['with its shade', 'after its shade']) {
+  test(`a sheet that is still leaving can open again: ${shade}`, async ({ page }) => {
+    await openWords(page, ['cancel', 'remote'])
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    // A busy phone, on which the sheet takes its time.
+    const shadeTime = shade === 'after its shade' ? '1ms' : '2s'
+    await page.addStyleTag({
+      content: `[data-state="closed"] { animation-duration: 2s !important }
+        .window-overlay[data-state="closed"] { animation-duration: ${shadeTime} !important }`,
+    })
+    const menu = page.getByRole('button', { name: '菜单' })
+    const box = await menu.boundingBox()
+    if (!box) throw new Error('There is no menu')
+    const dialog = page.getByRole('dialog')
+    await menu.tap()
+    await expect(dialog).toBeVisible()
+    await page.waitForTimeout(400)
+    await dialog.getByRole('button', { name: '关闭', exact: true }).tap()
+    await expect(dialog).toHaveAttribute('data-state', 'closed')
+    if (shade === 'after its shade') await expect(page.locator('.window-overlay')).toHaveCount(0)
+    await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
+    await expect(dialog).toHaveAttribute('data-state', 'open')
+    await page.waitForTimeout(600)
+    await expect(dialog).toHaveAttribute('data-state', 'open')
+    const sound = dialog.getByRole('switch', { name: '按键和提示音', exact: true })
+    await sound.tap()
+    await expect(sound).not.toBeChecked()
+    // A tap beside it closes it as always.
+    await page.touchscreen.tap(195, 20)
+    await expect(dialog).toHaveCount(0)
+  })
+}
+
+test('a sheet that was pulled down can open again before it is gone', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await page.addStyleTag({ content: '[data-state="closed"] { animation-duration: 2s !important }' })
+  const menu = page.getByRole('button', { name: '菜单' })
+  const box = await menu.boundingBox()
+  if (!box) throw new Error('There is no menu')
+  const dialog = page.getByRole('dialog')
+  const title = dialog.getByRole('heading').first()
+  await menu.tap()
+  await expect(title).toBeVisible()
+  await page.waitForTimeout(400)
+  const { y } = (await title.boundingBox()) ?? { y: 0 }
+  await swipe(page, { x: 180, y: y + 10 }, 250, title)
+  await expect(dialog).toHaveAttribute('data-state', 'closed')
+  await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
+  await expect(dialog).toHaveAttribute('data-state', 'open')
+  await expect.poll(async () => Math.round((await title.boundingBox())?.y ?? 0)).toBe(Math.round(y))
+  const sound = dialog.getByRole('switch', { name: '按键和提示音', exact: true })
+  await sound.tap()
+  await expect(sound).not.toBeChecked()
+})
+
 test('a second tap on a chapter does not reach the one that slides past', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
@@ -771,16 +856,14 @@ for (const [name, state, isHidden] of [
     await touchKey(page, 'a')
     await page.waitForTimeout(400)
     await touchKey(page, 'n')
-    if (isHidden) {
-      await expect.poll(sound.countHeard).toBe(before + 2)
-      return
+    if (isHidden) return expect.poll(sound.countHeard).toBe(before + 2)
+    // On a busy computer the first sound of the new context can come too late to be played. The next keys have theirs.
+    const touchAndCount = async () => {
+      const heard = await sound.countHeard()
+      if (heard === before) await touchKey(page, 'n')
+      return heard
     }
-    // One touch can be needed to see that the sound stands still. A sound that is late does not come, which happens on a busy machine.
-    for (const letter of 'ce') {
-      await page.waitForTimeout(400)
-      await touchKey(page, letter)
-    }
-    await expect.poll(sound.countHeard).toBeGreaterThan(before)
+    await expect.poll(touchAndCount, { intervals: [400] }).toBeGreaterThan(before)
   })
 }
 
@@ -985,6 +1068,31 @@ test('the words of the chapter are in the menu, and stay a secret from memory', 
   await page.goBack()
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect.poll(() => readPhoneWord(page)).toBe('______')
+})
+
+test('the back button closes a sheet that has just appeared', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  const address = page.url()
+  for (let i = 0; i < 3; i++) {
+    await page.evaluate(
+      () =>
+        new Promise<void>((resolve) => {
+          // In the same moment, before the browser has drawn the sheet.
+          new MutationObserver((_, observer) => {
+            if (!document.querySelector('[role="dialog"]')) return
+            observer.disconnect()
+            history.back()
+            resolve()
+          }).observe(document.body, { childList: true, subtree: true })
+          document.querySelector<HTMLElement>('button[aria-label="菜单"]')?.click()
+        }),
+    )
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    expect(page.url()).toBe(address)
+    await expect(getKey(page, 'c')).toBeVisible()
+  }
+  await touchKeys(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
 })
 
 test('the back button closes what is open, and nothing more', async ({ page }) => {

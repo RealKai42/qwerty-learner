@@ -19,13 +19,13 @@ export default function YearReviewBand({ days }: Pick<Stats, 'days'>) {
   if (isPhone || !isTime || ofYear.length < MIN_REVIEW_DAYS) return null
 
   return (
-    <div className="pb-7 pt-6">
+    <div className="pt-6 pb-7">
       <Link
         to={REVIEW_PATH}
         state={nextPageState}
         onPointerEnter={() => YearReviewPage.preload().catch(() => undefined)}
         style={{ backgroundColor: getPosterGround('year') }}
-        className="flex items-center gap-7 rounded-xl py-5 pl-7 pr-6 text-[#fff6e6] transition-[filter] hover:brightness-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900"
+        className="flex items-center gap-7 rounded-xl py-5 pr-6 pl-7 text-[#fff6e6] transition-[filter] hover:brightness-95 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900"
       >
         <svg viewBox="0 0 38 15" className="h-[58px] shrink-0" aria-hidden="true">
           {getYearCells().map(([x, y], index) => (

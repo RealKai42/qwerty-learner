@@ -70,9 +70,19 @@ export function withHotkey(text: string, hotkey: string): string {
 /** Keys that browsers keep for tabs, reload and the address bar, or that would be missed if a page took them. */
 const BROWSER_KEYS = ['w', 't', 'n', 'q', 'r', 'l']
 
+const DIALOG = '[role="dialog"], [role="menu"], [role="listbox"]'
+
 /** Page hotkeys must not act behind an open dialog, or take Tab, Space and Enter from it. */
 export function isDialogOpen(): boolean {
-  return document.querySelector('[role="dialog"], [role="menu"], [role="listbox"]') !== null
+  return document.querySelector(DIALOG) !== null
+}
+
+let keyOfDialog: KeyboardEvent | undefined
+window.addEventListener('keydown', (event) => (keyOfDialog = isDialogOpen() ? event : undefined), true)
+
+/** Whether a key was for a dialog, a menu or a list. The one that has just taken it can be gone already. */
+export function isKeyTaken(event: KeyboardEvent): boolean {
+  return event === keyOfDialog || isDialogOpen()
 }
 
 /** Enter belongs to the focused button or link, if there is one. */
@@ -100,6 +110,16 @@ window.addEventListener(
   true,
 )
 window.addEventListener('focusin', ({ target }) => isTabbing && target && tabbedControls.add(target))
+let lastLeft: { element: EventTarget | null; at: number } = { element: null, at: -Infinity }
+window.addEventListener('focusout', ({ target }) => (lastLeft = { element: target, at: performance.now() }))
+
+/** What gets the focus back when a dialog closes. Many buttons give up the focus as they open one. */
+export function findOpener(): Element | null {
+  const { activeElement: element } = document
+  if (element && element !== document.body) return element
+  const { element: left, at } = lastLeft
+  return left instanceof Element && tabbedControls.has(left) && performance.now() - at < 200 ? left : null
+}
 
 /**
  * Whether the user went to a button or link with Tab. One that has the focus for another reason, such as the button of
@@ -123,7 +143,9 @@ export function blurUnlessTabbed(element: HTMLElement) {
  */
 export function returnFocusIfTabbed(event: Event, button: HTMLElement | null) {
   event.preventDefault()
-  if (button && tabbedControls.has(button) && !isDialogOpen()) button.focus()
+  if (!button || !tabbedControls.has(button)) return
+  // Something else that has opened keeps the focus, but not the dialog that the button is in.
+  if (!isDialogOpen() || button.closest(DIALOG)) button.focus()
 }
 
 /** Whether the key presses the control that the user went to with the keyboard. Space does nothing on a link. */

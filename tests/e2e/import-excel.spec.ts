@@ -250,9 +250,9 @@ test('a formula that was never worked out keeps its row', async ({ page }) => {
   const sheet = `<worksheet><sheetData>${row(cell('单词'), cell('释义'))}${row(cell('cat'), cell('猫'))}
     ${row('<c><f>LOWER("DOG")</f><v></v></c>', cell('狗'))}${row(cell('bird'), '<c><f>X</f></c>')}
     ${row(cell('bank'), cell('银行'))}${row('<c t="str"><f>IF(A9="","",A9)</f><v></v></c>', cell('河岸'))}${row(
-    '<c t="s"/>',
-    cell('岸'),
-  )}</sheetData></worksheet>`
+      '<c t="s"/>',
+      cell('岸'),
+    )}</sheetData></worksheet>`
   await openImport(page)
   await choose(page, 'words.xlsx', rawWorkbook(sheet, { 'xl/sharedStrings.xml': '<sst><si><t>wrong</t></si></sst>' }))
   await expect(list(page)).toHaveValue('单词\t释义\ncat\t猫\n#CALC!\t狗\nbird\t\nbank\t银行；河岸；岸')

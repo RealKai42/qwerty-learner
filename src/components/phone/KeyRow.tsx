@@ -58,12 +58,12 @@ export function RowButton({ onClick, isOn, isMain, disabled, label, className = 
       className={`group h-11 items-center rounded-full disabled:opacity-40 ${FOCUS_RING} ${className}`}
     >
       <span
-        className={`flex h-8 items-center gap-1 whitespace-nowrap rounded-full px-3 text-[15px] font-medium [@media(max-width:359px)]:px-2 ${
+        className={`flex h-8 items-center gap-1 rounded-full px-3 text-[15px] font-medium whitespace-nowrap [@media(max-width:359px)]:px-2 ${
           isMain
             ? 'bg-indigo-600 text-white group-active:bg-indigo-700 dark:bg-indigo-500 dark:group-active:bg-indigo-400'
             : isOn
-            ? 'bg-indigo-100 text-indigo-700 group-active:bg-indigo-200 dark:bg-indigo-500/40 dark:text-indigo-100 dark:group-active:bg-indigo-500/60'
-            : 'bg-gray-100 text-gray-700 group-active:bg-gray-200 dark:bg-gray-800 dark:text-gray-200 dark:group-active:bg-gray-700'
+              ? 'bg-indigo-100 text-indigo-700 group-active:bg-indigo-200 dark:bg-indigo-500/40 dark:text-indigo-100 dark:group-active:bg-indigo-500/60'
+              : 'bg-gray-100 text-gray-700 group-active:bg-gray-200 dark:bg-gray-800 dark:text-gray-200 dark:group-active:bg-gray-700'
         }`}
       >
         {children}
