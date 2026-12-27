@@ -3,8 +3,10 @@ FROM node:20 AS build
 # 设置工作目录
 WORKDIR /app
 
+COPY package.json yarn.lock .yarnrc ./
+RUN yarn install --frozen-lockfile
+
 COPY . .
-RUN yarn install --frozen-lockfile --registry=https://registry.npmmirror.com
 RUN yarn build
 # 源码目录的权限可能只允许所有者读取，nginx 会因此读不到词库
 RUN chmod -R a+rX build
