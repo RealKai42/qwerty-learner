@@ -2,16 +2,6 @@
 <html lang="zh-Hans">
   <head>
     <meta charset="UTF-8" />
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
-    <script>
-      window.dataLayer = window.dataLayer || []
-      function gtag() {
-        dataLayer.push(arguments)
-      }
-      gtag('js', new Date())
-
-      gtag('config', 'G-3FTEQXFKNF')
-    </script>
 
     <script type="text/javascript">
       // Single Page Apps for GitHub Pages
@@ -197,6 +187,18 @@
           // The bar of the browser, or of the window of the installed app, has the color of the page.
           document.querySelector('meta[name="theme-color"]').setAttribute('content', '#191919')
         }
+      })()
+    </script>
+    <script>
+      (() => {
+        const asked = new URLSearchParams(location.search).get('try')
+        if (asked) sessionStorage.setItem('try', asked)
+        const css = {
+          a: '[id^=headlessui-dialog] > .fixed.overflow-y-auto { left: env(safe-area-inset-left) !important; right: env(safe-area-inset-right) !important }',
+          b: 'html, body { background: #fff !important }',
+          c: '[id^=headlessui-dialog] > .fixed { left: env(safe-area-inset-left) !important; right: env(safe-area-inset-right) !important }',
+        }[sessionStorage.getItem('try')]
+        if (css) document.head.appendChild(document.createElement('style')).textContent = css
       })()
     </script>
   </head>
