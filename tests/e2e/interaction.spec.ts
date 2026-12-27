@@ -42,6 +42,20 @@ test('Esc closes a panel of the footer and leaves the page open', async ({ page 
   }
 })
 
+test('Esc is for the page, not for the tooltip of a button', async ({ page }) => {
+  await page.goto('/friend-links')
+  const button = page.locator('footer button').nth(1)
+  await button.click()
+  await expect(page.getByRole('dialog')).toHaveCount(1)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  // The pointer is still over the button, which says what it does.
+  await button.hover()
+  await expect(page.locator('.tooltip')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/4173\/$/)
+})
+
 test('the details of a mistake keep the focus, and give it back', async ({ page }) => {
   await makeMistakes(page, 2)
   await page.getByRole('link', { name: '查看错题本' }).click()

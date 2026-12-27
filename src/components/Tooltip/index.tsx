@@ -3,7 +3,8 @@ import { formatHotkey } from '@/utils/hotkeys'
 import { cn } from '@/utils/ui'
 import { Tooltip as TooltipPrimitive } from 'radix-ui'
 import type { PointerEvent, ReactNode, SyntheticEvent } from 'react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 
 export type TooltipProps = {
   children: ReactNode
@@ -70,6 +71,16 @@ export default function Tooltip({ children, className, ...rest }: TooltipProps) 
 }
 
 function Bubble({ content, hotkey, placement = 'top', onClose }: Omit<TooltipProps, 'children' | 'className'> & { onClose: () => void }) {
+  // Radix would take Esc for the tooltip alone, but the key is meant for the dialog or the page. So the tooltip is gone
+  // before Radix hears of the key.
+  useLayoutEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') flushSync(onClose)
+    }
+    window.addEventListener('keydown', onKeyDown, true)
+    return () => window.removeEventListener('keydown', onKeyDown, true)
+  }, [onClose])
+
   return (
     <TooltipPrimitive.Provider>
       <TooltipPrimitive.Root open disableHoverableContent onOpenChange={(isOpen) => !isOpen && onClose()}>
