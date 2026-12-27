@@ -1,4 +1,4 @@
-# Keep .git in the build context: vite.config.ts calls git-last-commit during build and hangs without .git.
+# Keep .git in the build context so vite.config.ts (git-last-commit) embeds the real commit hash in the footer.
 node_modules
 build
 build-mirror

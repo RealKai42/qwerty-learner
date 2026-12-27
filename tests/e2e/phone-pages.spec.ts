@@ -190,10 +190,11 @@ test('a chapter in the sheet of a dictionary starts its practice', async ({ page
   await openWords(page, ['cancel'])
   await page.goto('/gallery')
   await page.getByRole('button', { name: /^CET-4 .*词/ }).tap()
-  await page
-    .getByRole('dialog')
-    .getByRole('button', { name: /^第 3 章/ })
-    .tap()
+  const chapter = page.getByRole('dialog').getByRole('button', { name: /^第 3 章/ })
+  await expect(chapter).toBeVisible()
+  // It is right where the dictionary was. So soon, another tap would count as the second one of the same finger.
+  await page.waitForTimeout(400)
+  await chapter.tap()
   await expect(page.getByRole('button', { name: /^CET-4 第 3 章/ })).toBeVisible()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 })
