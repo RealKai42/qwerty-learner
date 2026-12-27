@@ -33,6 +33,6 @@ if (!(Test-CommandInstalled node)) {
         Start-Sleep 4
         Start-Process http://localhost:5173/
     } | Out-Null
-    npm run start
+    yarn dev
     Set-Location $location
 }

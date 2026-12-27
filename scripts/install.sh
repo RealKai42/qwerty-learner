@@ -1,4 +1,4 @@
-cd `dirname $0`
+cd "$(dirname "$0")" || exit
 
 # 判断是否安装了 Node
 if ! type node >/dev/null 2>&1; then
@@ -11,7 +11,7 @@ if ! type node >/dev/null 2>&1; then
 	fi
 fi
 
-cd ..
+cd .. || exit
 echo "开始安装依赖..."
 yarn install --registry=https://registry.npmmirror.com
 echo "依赖安装完成，启动程序..."
@@ -20,8 +20,4 @@ echo "依赖安装完成，启动程序..."
 open http://localhost:5173/
 
 # 本地开启服务
-npm run start
-
-# 返回原始目录并退出
-cd `dirname $0`
-exit
+yarn dev

@@ -4,9 +4,8 @@ FROM node:20 AS build
 WORKDIR /app
 
 COPY . .
-RUN npm config set registry  https://registry.npmmirror.com  
-RUN npm install
-RUN npm run build
+RUN yarn install --frozen-lockfile --registry=https://registry.npmmirror.com
+RUN yarn build
 # 源码目录的权限可能只允许所有者读取，nginx 会因此读不到词库
 RUN chmod -R a+rX build
 
