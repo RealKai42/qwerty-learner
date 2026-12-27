@@ -297,6 +297,28 @@ test('going back asks once when rows were corrected, and Esc does not throw them
   await expect(page.getByText('按任意键开始')).toBeVisible()
 })
 
+test('a correction is kept when the phonetics arrive in the middle of it', async ({ page }) => {
+  // They come after the letters are in the field, and before the page hears of them. In WebKit, that happens by itself now and then.
+  await page.addInitScript(() => {
+    const { json } = Response.prototype
+    let arrive: (() => void) | undefined
+    Response.prototype.json = async function () {
+      const data = await json.call(this)
+      if (this.url.includes('/word-library/')) await new Promise<void>((resolve) => (arrive = resolve))
+      return data
+    }
+    window.addEventListener('input', () => arrive?.(), true)
+    Object.assign(window, { __isWaiting: () => !!arrive })
+  })
+  await openImport(page)
+  await list(page).fill('abandon 放弃\nability 能力')
+  await page.getByRole('button', { name: '下一步' }).click()
+  await page.waitForFunction(() => (window as unknown as { __isWaiting: () => boolean }).__isWaiting())
+  await meaning(page, 'abandon').fill('改过的')
+  await page.waitForTimeout(300)
+  await expect(meaning(page, 'abandon')).toHaveValue('改过的')
+})
+
 test('a long list is scrolled through without drawing every row, and the limit is told', async ({ page }) => {
   await openImport(page)
   const text = Array.from({ length: 20001 }, (_, index) => `w${index.toString(36)} 释义${index}`).join('\n')

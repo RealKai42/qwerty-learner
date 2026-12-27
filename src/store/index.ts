@@ -4,7 +4,7 @@ import { customDictsVersionAtom } from './customDictsAtom'
 import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
 import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
-import { DISMISS_START_CARD_DATE_KEY, defaultFontSizeConfig } from '@/constants'
+import { defaultFontSizeConfig } from '@/constants'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { correctSoundResources, keySoundResources, wrongSoundResources } from '@/resources/soundResource'
 import type {
@@ -177,11 +177,3 @@ export const activeDictationConfigAtom = atom(
 )
 
 export const hasSeenReviewIntroAtom = atomWithSafeStorage('hasSeenReviewIntro', readStoredValue('hasSeenReviewIntro', false))
-
-export const dismissStartCardDateAtom = atomWithSafeStorage<Date | null>(DISMISS_START_CARD_DATE_KEY, null)
-
-// Enhanced version promotion popup state
-export const hasSeenEnhancedPromotionAtom = atomWithSafeStorage('hasSeenEnhancedPromotion', false)
-
-// for dev test
-//   dismissStartCardDateAtom = atom<Date | null>(new Date())
