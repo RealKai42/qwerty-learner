@@ -116,14 +116,11 @@ test('a few letters or one quick word do not decide what is worst or best', asyn
   await openWithRecords(
     page,
     [
-      ...Array.from(
-        { length: 40 },
-        (_, i): WordRecord => ({
-          word: 'cancel',
-          daysAgo: 35 - (i % 5) * 7,
-          ...(i < 4 ? { wrongCount: 1, mistakes: { 0: ['v'] } } : {}),
-        }),
-      ),
+      ...Array.from({ length: 40 }, (_, i): WordRecord => ({
+        word: 'cancel',
+        daysAgo: 35 - (i % 5) * 7,
+        ...(i < 4 ? { wrongCount: 1, mistakes: { 0: ['v'] } } : {}),
+      })),
       ...Array.from({ length: 40 }, (): WordRecord => ({ word: 'sadfghjkrtyuio', daysAgo: 7 })),
       { word: 'pop', daysAgo: 7, wrongCount: 1, mistakes: { 0: ['o'] } },
     ],
@@ -386,14 +383,12 @@ test.describe('sentences', () => {
         ...words.map((word): SentenceRecord => ({ word, daysAgo: 5 })),
         ...words.slice(0, 9).map((word): SentenceRecord => ({ word, daysAgo: 5, mode: 'cloze' })),
         // Four of ten have a mistake, or a look at the word.
-        ...words.map(
-          (word, i): SentenceRecord => ({
-            word,
-            daysAgo: 4,
-            mode: 'translation',
-            mistakes: i < 3 ? [{ word, count: 1 }] : i === 3 ? [{ word, count: 0, isPeeked: true }] : [],
-          }),
-        ),
+        ...words.map((word, i): SentenceRecord => ({
+          word,
+          daysAgo: 4,
+          mode: 'translation',
+          mistakes: i < 3 ? [{ word, count: 1 }] : i === 3 ? [{ word, count: 0, isPeeked: true }] : [],
+        })),
       ],
     })
     const sentences = group(page, 'sentences')
