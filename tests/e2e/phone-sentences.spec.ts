@@ -17,6 +17,7 @@ import {
   typeLine,
   typePhoneWord,
   useVoice,
+  waitForResults,
 } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
@@ -66,11 +67,21 @@ const readRecords = (page: Page) =>
 const right = (page: Page) => currentLine(page).locator('[data-state="right"]')
 const blanks = (page: Page) => currentLine(page).locator('[data-word]:has([data-state="blank"], [data-state="hint"])')
 /** The height that the sentence begins at, once it has come to rest. */
+/** Where the sentence is once it has stopped moving, which takes a busy machine longer. */
 async function topOf(page: Page) {
+  const sentence = currentLine(page).locator('[data-sentence]')
+  const read = () => sentence.evaluate((line) => Math.round(line.getBoundingClientRect().top))
   await page.waitForTimeout(500)
-  return currentLine(page)
-    .locator('[data-sentence]')
-    .evaluate((line) => Math.round(line.getBoundingClientRect().top))
+  let top = await read()
+  await expect
+    .poll(async () => {
+      const before = top
+      await page.waitForTimeout(200)
+      top = await read()
+      return top - before
+    })
+    .toBe(0)
+  return top
 }
 
 async function chooseHint(page: Page, name: string) {
@@ -253,7 +264,7 @@ test('mistakes are hidden the second time, and lead to another try from the resu
   for (const text of [FIRST, SECOND, THIRD]) await typeLine(page, text)
   await expect(phoneResults(page).getByRole('listitem').filter({ hasText: '打错 1 次' })).toHaveCount(1)
   // The finger that has just typed is where the buttons are now.
-  await page.waitForTimeout(500)
+  await waitForResults(page)
   await phoneResults(page).getByRole('button', { name: '再打出错的 1 句' }).tap()
   await typeLine(page, FIRST)
   await expect(phoneResults(page).getByRole('heading', { name: '又打了一遍' })).toBeVisible()
