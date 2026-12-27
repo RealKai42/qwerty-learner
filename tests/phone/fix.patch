@@ -1,0 +1,699 @@
+diff --git a/src/components/Donation/Thanks.tsx b/src/components/Donation/Thanks.tsx
+index 20c2123c..de055cfa 100644
+--- a/src/components/Donation/Thanks.tsx
++++ b/src/components/Donation/Thanks.tsx
+@@ -4,13 +4,13 @@ import { townNight } from './art/dialog.js'
+ import { drawKeepsake, toPng } from './art/picture'
+ import styles from './index.module.css'
+ import { keepsakeOf } from './keepsake'
+-import { savePicture } from './phone/savePicture'
+ import type { Reason } from './reasons'
+ import type { PracticeStats } from './rules'
+ import { donationHistoryAtom } from './store'
+ import { toTown } from './town'
+ import { useIsPhone } from '@/hooks/useIsPhone'
+ import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
++import { savePicture } from '@/utils/savePicture'
+ import { toDataUrl } from '@/utils/toDataUrl'
+ import { Dialog } from '@headlessui/react'
+ import { useAtom } from 'jotai'
+diff --git a/src/components/Donation/phone/PhoneDonation.tsx b/src/components/Donation/phone/PhoneDonation.tsx
+index ac286c6c..d86c521a 100644
+--- a/src/components/Donation/phone/PhoneDonation.tsx
++++ b/src/components/Donation/phone/PhoneDonation.tsx
+@@ -9,13 +9,13 @@ import { RULES } from '../rules'
+ import type { Donation, DonationProps } from '../useDonation'
+ import PhoneStory from './PhoneStory'
+ import WeChatStep from './WeChatStep'
+-import { isInWeChat } from './savePicture'
+ import { FOOTER, LOW_FOOTER } from './styles'
+ import { copyText } from '@/components/CopyLink'
+ import { SheetHeader } from '@/components/phone/Sheet'
+ import SheetFrame from '@/components/phone/SheetFrame'
+ import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
+ import { FOCUS_RING } from '@/components/ui/styles'
++import { isInWeChat } from '@/utils/savePicture'
+ import { RadioGroup } from '@headlessui/react'
+ import type { MouseEvent, ReactNode } from 'react'
+ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+diff --git a/src/components/Donation/phone/WeChatStep.tsx b/src/components/Donation/phone/WeChatStep.tsx
+index 12bd15a5..f2c95fd7 100644
+--- a/src/components/Donation/phone/WeChatStep.tsx
++++ b/src/components/Donation/phone/WeChatStep.tsx
+@@ -1,10 +1,10 @@
+ import type { Amount } from '../amounts'
+ import type { PayCode } from './payCode'
+ import { drawPayCode } from './payCode'
+-import { opensMenu, savePicture } from './savePicture'
+ import { FOOTER, LOW_FOOTER } from './styles'
+ import { SheetHeader } from '@/components/phone/Sheet'
+ import { PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
++import { opensMenu, savePicture } from '@/utils/savePicture'
+ import type { ReactNode } from 'react'
+ import { useEffect, useRef, useState } from 'react'
+ import { useTranslation } from 'react-i18next'
+diff --git a/src/components/Donation/phone/savePicture.ts b/src/components/Donation/phone/savePicture.ts
+deleted file mode 100644
+index 10548d42..00000000
+--- a/src/components/Donation/phone/savePicture.ts
++++ /dev/null
+@@ -1,27 +0,0 @@
+-/** Its browser does not open Alipay. */
+-export const isInWeChat = /MicroMessenger/i.test(navigator.userAgent)
+-
+-/** The browsers inside other apps do not download. */
+-const isInApp = isInWeChat || /\bQQ\/|Weibo|DingTalk|AlipayClient|aweme|NewsArticle|; wv\)/i.test(navigator.userAgent)
+-const isAndroid = /Android/i.test(navigator.userAgent)
+-
+-/** Whether the way to the photos is the menu of an iPhone, with many other ways to go wrong. */
+-export const opensMenu = !isInApp && !isAndroid && typeof navigator.canShare === 'function'
+-
+-/** Saves a picture to the phone. `press` means that only a long press on the picture can do it, and `closed` that the user did not want to. */
+-export async function savePicture(file: File): Promise<'saved' | 'press' | 'closed'> {
+-  if (isInApp) return 'press'
+-  try {
+-    if (isAndroid) {
+-      const { saveAs } = await import('file-saver')
+-      saveAs(file, file.name)
+-      return 'saved'
+-    }
+-    // An iPhone puts a download into its files. Its list of apps is the way to the photos.
+-    if (typeof navigator.canShare !== 'function' || !navigator.canShare({ files: [file] })) return 'press'
+-    await navigator.share({ files: [file] })
+-    return 'saved'
+-  } catch (error) {
+-    return (error as DOMException).name === 'AbortError' ? 'closed' : 'press'
+-  }
+-}
+diff --git a/src/components/ShareCard/PictureDialog.tsx b/src/components/ShareCard/PictureDialog.tsx
+index 6c18475d..8c80959f 100644
+--- a/src/components/ShareCard/PictureDialog.tsx
++++ b/src/components/ShareCard/PictureDialog.tsx
+@@ -8,6 +8,7 @@ import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/sty
+ import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
+ import { useCloseOnBack } from '@/hooks/useCloseOnBack'
+ import { useIsPhone } from '@/hooks/useIsPhone'
++import { isIPhone } from '@/utils/savePicture'
+ import { Dialog, Transition } from '@headlessui/react'
+ import type { KeyboardEvent, ReactNode } from 'react'
+ import { Fragment, useEffect, useRef, useState } from 'react'
+@@ -44,6 +45,7 @@ type PictureDialogProps<T extends string> = {
+ }
+ 
+ const THUMB_WIDTH = 57
++const HELP = { again: 'phone.shareAgain', press: 'phone.pressImageInstead' }
+ export const LARGE = 'h-9 !px-4'
+ 
+ function Thumb({ card, assets }: { card: Card; assets: Assets }) {
+@@ -79,9 +81,10 @@ export default function PictureDialog<T extends string>({
+   const [canShare] = useState(canSharePicture)
+   const primaryRef = useRef<HTMLButtonElement>(null)
+   const groupRef = useRef<HTMLDivElement>(null)
++  const statusRef = useRef<HTMLParagraphElement>(null)
+ 
+   const card = options.find(({ id }) => id === selected)?.card
+-  const { shown, isReady, hasPaintFailed, copyState, hasCopy, press } = usePicture({
++  const { shown, isReady, isQueued, hasPaintFailed, copyState, help, hasCopy, press } = usePicture({
+     card,
+     assets,
+     getFileName,
+@@ -90,6 +93,10 @@ export default function PictureDialog<T extends string>({
+     isPhone,
+   })
+ 
++  useEffect(() => {
++    if (help) statusRef.current?.scrollIntoView({ block: 'nearest' })
++  }, [help])
++
+   // With many pictures, the chosen one can be outside of the row.
+   const hasOptions = options.length > 0 && !!assets
+   useEffect(() => {
+@@ -112,11 +119,12 @@ export default function PictureDialog<T extends string>({
+     if (groupRef.current?.contains(document.activeElement)) buttons?.[options.indexOf(next)]?.focus({ preventScroll: true })
+   }
+ 
+-  // An iPhone puts a download into its files. Its list of apps is the way to the photos.
+-  const savesByShare = canShare && /iPhone|iPod/.test(navigator.userAgent)
++  const savesByShare = canShare && isIPhone
+   const hasNoPicture = !shown && (hasFailed || hasPaintFailed)
+   // A disabled button cannot take the focus that the dialog opens with, so these only look and say that they wait.
+-  const waiting = shown ? '' : 'cursor-default opacity-40'
++  // On a phone, they already take a tap, which counts as soon as the picture is there.
++  const isWaitingForPicture = isPhone ? hasNoPicture : !shown
++  const waiting = isWaitingForPicture ? 'cursor-default opacity-40' : ''
+ 
+   return (
+     <Transition.Root show={isOpen}>
+@@ -129,7 +137,7 @@ export default function PictureDialog<T extends string>({
+           <div className="flex min-h-full items-center justify-center p-4">
+             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
+               <Dialog.Panel
+-                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-gutter phone:pt-12 dark:bg-gray-800"
++                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-gutter phone:pt-12 low:phone:flex low:phone:max-w-[640px] low:phone:items-center low:phone:gap-6 low:phone:py-4 dark:bg-gray-800"
+                 onKeyDown={onKeyDown}
+               >
+                 <Dialog.Title className="sr-only">{title}</Dialog.Title>
+@@ -144,7 +152,7 @@ export default function PictureDialog<T extends string>({
+                 </button>
+ 
+                 {/* In a low window, the picture gives way, so that the buttons stay on the screen. */}
+-                <div className="mx-auto flex aspect-[3/4] h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-22rem))] dark:bg-gray-700">
++                <div className="mx-auto flex aspect-[3/4] h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-23rem))] phone:min-h-[190px] low:phone:mx-0 low:phone:h-[calc(100dvh-4rem)] low:phone:min-h-0 low:phone:shrink-0 dark:bg-gray-700">
+                   {shown ? (
+                     <img
+                       src={shown.url}
+@@ -165,85 +173,102 @@ export default function PictureDialog<T extends string>({
+                   )}
+                 </div>
+ 
+-                {/* As many as fit stand in the middle. More of them go from edge to edge, and scroll. */}
+-                <div
+-                  ref={groupRef}
+-                  role="group"
+-                  aria-label={groupLabel}
+-                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter [&::-webkit-scrollbar]:hidden"
+-                >
+-                  {assets &&
+-                    options.map(({ id, name, card }) => (
++                <div className="low:phone:min-w-0 low:phone:flex-1 low:phone:pt-6 tight:phone:pt-3">
++                  {/* As many as fit stand in the middle. More of them go from edge to edge, and scroll. */}
++                  <div
++                    ref={groupRef}
++                    role="group"
++                    aria-label={groupLabel}
++                    className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter low:phone:mx-0 low:phone:mt-0 low:phone:px-1 [&::-webkit-scrollbar]:hidden"
++                  >
++                    {assets &&
++                      options.map(({ id, name, card }) => (
++                        <button
++                          key={id}
++                          type="button"
++                          aria-pressed={id === selected}
++                          onClick={() => onSelect(id)}
++                          className={`group shrink-0 whitespace-nowrap rounded-md text-[11.5px] leading-[18px] first:ml-auto last:mr-auto focus:outline-none ${
++                            id === selected ? 'font-medium text-gray-900 dark:text-gray-100' : 'text-gray-500 dark:text-gray-400'
++                          }`}
++                        >
++                          <span
++                            className={`mx-auto mb-1.5 block w-[57px] rounded-md ring-offset-white transition-shadow group-focus-visible:ring-2 group-focus-visible:ring-indigo-400 group-focus-visible:ring-offset-2 dark:ring-offset-gray-800 ${
++                              id === selected
++                                ? 'ring-2 ring-indigo-500 ring-offset-2'
++                                : 'ring-1 ring-gray-200 group-hover:ring-gray-300 dark:ring-gray-600 dark:group-hover:ring-gray-500'
++                            }`}
++                          >
++                            <Thumb card={card} assets={assets} />
++                          </span>
++                          {name}
++                        </button>
++                      ))}
++                  </div>
++
++                  <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 low:phone:mt-3">
++                    {isPhone && (
+                       <button
+-                        key={id}
++                        ref={primaryRef}
+                         type="button"
+-                        aria-pressed={id === selected}
+-                        onClick={() => onSelect(id)}
+-                        className={`group shrink-0 whitespace-nowrap rounded-md text-[11.5px] leading-[18px] first:ml-auto last:mr-auto focus:outline-none ${
+-                          id === selected ? 'font-medium text-gray-900 dark:text-gray-100' : 'text-gray-500 dark:text-gray-400'
+-                        }`}
++                        className={`${PHONE_PRIMARY_BUTTON} ${waiting}`}
++                        aria-disabled={isWaitingForPicture}
++                        onClick={() => press(savesByShare ? 'share' : 'save')}
+                       >
+-                        <span
+-                          className={`mx-auto mb-1.5 block w-[57px] rounded-md ring-offset-white transition-shadow group-focus-visible:ring-2 group-focus-visible:ring-indigo-400 group-focus-visible:ring-offset-2 dark:ring-offset-gray-800 ${
+-                            id === selected
+-                              ? 'ring-2 ring-indigo-500 ring-offset-2'
+-                              : 'ring-1 ring-gray-200 group-hover:ring-gray-300 dark:ring-gray-600 dark:group-hover:ring-gray-500'
+-                          }`}
+-                        >
+-                          <Thumb card={card} assets={assets} />
+-                        </span>
+-                        {name}
++                        {t(isQueued && !hasNoPicture ? 'phone.drawingImage' : savesByShare ? 'phone.saveOrShare' : 'phone.saveImage')}
+                       </button>
+-                    ))}
+-                </div>
+-
+-                <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5">
+-                  {isPhone && (
+-                    <button
+-                      ref={primaryRef}
+-                      type="button"
+-                      className={`${PHONE_PRIMARY_BUTTON} ${waiting}`}
+-                      aria-disabled={!shown}
+-                      onClick={() => press(savesByShare ? 'share' : 'save')}
+-                    >
+-                      {t(savesByShare ? 'phone.saveOrShare' : 'phone.saveImage')}
+-                    </button>
+-                  )}
+-                  {isPhone && canShare && !savesByShare && (
+-                    <button type="button" className={`${OUTLINE_BUTTON} ${waiting}`} aria-disabled={!shown} onClick={() => press('share')}>
+-                      {t('analysis.share.button')}
+-                    </button>
+-                  )}
+-                  {!isPhone && hasCopy && (
+-                    <button
+-                      ref={primaryRef}
+-                      type="button"
+-                      className={`${PRIMARY_BUTTON} ${LARGE} ${waiting}`}
+-                      aria-disabled={!shown}
+-                      onClick={() => press('copy')}
+-                    >
+-                      {t(copyState === 'copied' ? 'share.copied' : 'share.copy')}
+-                    </button>
+-                  )}
+-                  {!isPhone && (
+-                    <button
+-                      ref={hasCopy ? undefined : primaryRef}
+-                      type="button"
+-                      className={`${hasCopy ? OUTLINE_BUTTON : PRIMARY_BUTTON} ${LARGE} ${waiting}`}
+-                      aria-disabled={!shown}
+-                      onClick={() => press('save')}
+-                    >
+-                      {t('share.save')}
+-                    </button>
+-                  )}
+-                  {children}
++                    )}
++                    {isPhone && canShare && !savesByShare && (
++                      <button
++                        type="button"
++                        className={`${OUTLINE_BUTTON} ${waiting}`}
++                        aria-disabled={isWaitingForPicture}
++                        onClick={() => press('share')}
++                      >
++                        {t('analysis.share.button')}
++                      </button>
++                    )}
++                    {!isPhone && hasCopy && (
++                      <button
++                        ref={primaryRef}
++                        type="button"
++                        className={`${PRIMARY_BUTTON} ${LARGE} ${waiting}`}
++                        aria-disabled={isWaitingForPicture}
++                        onClick={() => press('copy')}
++                      >
++                        {t(copyState === 'copied' ? 'share.copied' : 'share.copy')}
++                      </button>
++                    )}
++                    {!isPhone && (
++                      <button
++                        ref={hasCopy ? undefined : primaryRef}
++                        type="button"
++                        className={`${hasCopy ? OUTLINE_BUTTON : PRIMARY_BUTTON} ${LARGE} ${waiting}`}
++                        aria-disabled={isWaitingForPicture}
++                        onClick={() => press('save')}
++                      >
++                        {t('share.save')}
++                      </button>
++                    )}
++                    {children}
++                  </div>
++                  <p
++                    ref={statusRef}
++                    role="status"
++                    className={`mt-2 min-h-[1.25rem] text-center text-[13px] ${
++                      help ? 'font-medium text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
++                    }`}
++                  >
++                    {copyState === 'failed'
++                      ? t('share.copyFailed')
++                      : shown &&
++                        (hasPaintFailed
++                          ? t('share.failed')
++                          : hasFailed && failedNote
++                          ? failedNote
++                          : isPhone && t(help ? HELP[help] : 'phone.pressImage'))}
++                  </p>
+                 </div>
+-                <p role="status" className="mt-2 min-h-[1.25rem] text-center text-[13px] text-gray-500 dark:text-gray-400">
+-                  {copyState === 'failed'
+-                    ? t('share.copyFailed')
+-                    : shown &&
+-                      (hasPaintFailed ? t('share.failed') : hasFailed && failedNote ? failedNote : isPhone && t('phone.pressImage'))}
+-                </p>
+               </Dialog.Panel>
+             </Transition.Child>
+           </div>
+diff --git a/src/components/ShareCard/usePicture.ts b/src/components/ShareCard/usePicture.ts
+index af793645..45dd65e6 100644
+--- a/src/components/ShareCard/usePicture.ts
++++ b/src/components/ShareCard/usePicture.ts
+@@ -2,6 +2,7 @@ import type { Card } from './layout'
+ import type { Assets } from './paint'
+ import { SAVED_SCALE, paintCard, toBlob } from './paint'
+ import { recordShareAction } from '@/utils'
++import { isIPhone, isInApp, sharePicture } from '@/utils/savePicture'
+ import { toDataUrl } from '@/utils/toDataUrl'
+ import { useCallback, useEffect, useState } from 'react'
+ 
+@@ -37,6 +38,8 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting
+   /** What to do as soon as the picture that the user chose is there. */
+   const [queued, setQueued] = useState<Action>()
+   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle')
++  /** What a phone asks for when the button did not do it: another tap, or a long press on the picture. */
++  const [help, setHelp] = useState<'again' | 'press'>()
+ 
+   useEffect(() => {
+     if (!card || !assets) return
+@@ -53,6 +56,7 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting
+       async (blob) => {
+         if (!isCurrent) return
+         setCopyState('idle')
++        setHelp(undefined)
+         const url = isPhone ? await toDataUrl(blob) : URL.createObjectURL(blob)
+         if (isCurrent) setShown({ url, blob, card })
+       },
+@@ -91,22 +95,21 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting
+ 
+   const save = useCallback(async () => {
+     if (!shown) return
++    if (isPhone && (isInApp || isIPhone)) return setHelp('press')
+     const { saveAs } = await import('file-saver')
+     saveAs(shown.blob, getFileName())
+     recordShareAction('download', trackedStyle)
+-  }, [shown, getFileName, trackedStyle])
++  }, [shown, getFileName, trackedStyle, isPhone])
+ 
+   const share = useCallback(async () => {
+     if (!shown) return
+     const file = new File([shown.blob], getFileName(), { type: 'image/png' })
+-    try {
+-      if (!canShareFile(file)) return await save()
+-      await navigator.share({ files: [file] })
+-      recordShareAction('share', trackedStyle)
+-    } catch (error) {
+-      // The user has closed the list of apps.
+-      if ((error as DOMException).name !== 'AbortError') await save()
+-    }
++    setHelp(undefined)
++    if (!canShareFile(file)) return save()
++    const result = await sharePicture(file)
++    if (result === 'shared') recordShareAction('share', trackedStyle)
++    if (result === 'late') setHelp('again')
++    if (result === 'failed') await save()
+   }, [shown, getFileName, trackedStyle, save])
+ 
+   const run = useCallback((action: Action) => ({ copy, save, share }[action]()), [copy, save, share])
+@@ -118,9 +121,10 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting
+   }, [queued, isReady, run])
+   /** An early press waits, so that it never takes the picture before. The browsers want the copying in the click itself. */
+   const press = (action: Action) => {
+-    if (!isReady) return shown && setQueued(action)
++    // Before the first picture is there, nobody can see what would be copied.
++    if (!isReady) return (shown || isPhone) && setQueued(action)
+     return run(action)
+   }
+ 
+-  return { shown, isReady, hasPaintFailed, copyState, hasCopy: canCopy(), press }
++  return { shown, isReady, isQueued: queued !== undefined, hasPaintFailed, copyState, help, hasCopy: canCopy(), press }
+ }
+diff --git a/src/hooks/useKeySounds.ts b/src/hooks/useKeySounds.ts
+index 95e9f777..6ff8599d 100644
+--- a/src/hooks/useKeySounds.ts
++++ b/src/hooks/useKeySounds.ts
+@@ -1,11 +1,25 @@
++import { isPhone } from './useIsPhone'
+ import { KEY_SOUND_URL_PREFIX, SOUND_URL_PREFIX, keySoundResources } from '@/resources/soundResource'
+ import { hintSoundsConfigAtom, keySoundsConfigAtom } from '@/store'
+ import noop from '@/utils/noop'
++import { loadPhoneSound, playPhoneSound } from '@/utils/sounds/phoneSounds'
+ import { useAtomValue, useSetAtom } from 'jotai'
+-import { useEffect, useState } from 'react'
++import { useCallback, useEffect, useState } from 'react'
+ import useSound from 'use-sound'
+ 
+-export type PlayFunction = ReturnType<typeof useSound>[0]
++export type PlayFunction = () => void
++
++function useComputerSound(url: string, volume: number): PlayFunction {
++  const [play] = useSound(url, { volume, interrupt: true })
++  return play
++}
++
++function usePhoneSound(url: string, volume: number): PlayFunction {
++  useEffect(() => {
++    loadPhoneSound(url).catch(() => undefined)
++  }, [url])
++  return useCallback(() => playPhoneSound(url, volume), [url, volume])
++}
+ 
+ export default function useKeySound(): [PlayFunction, PlayFunction, PlayFunction] {
+   const { isOpen: isKeyOpen, isOpenClickSound, volume: keyVolume, resource: keyResource } = useAtomValue(keySoundsConfigAtom)
+@@ -29,18 +43,11 @@ export default function useKeySound(): [PlayFunction, PlayFunction, PlayFunction
+     }
+   }, [keyResource, setKeySoundsConfig])
+ 
+-  const [playClickSound] = useSound(keySoundUrl, {
+-    volume: keyVolume,
+-    interrupt: true,
+-  })
+-  const [playWrongSound] = useSound(`${SOUND_URL_PREFIX}${wrongResource.filename}`, {
+-    volume: hintVolume,
+-    interrupt: true,
+-  })
+-  const [playCorrectSound] = useSound(`${SOUND_URL_PREFIX}${correctResource.filename}`, {
+-    volume: hintVolume,
+-    interrupt: true,
+-  })
++  // The pages of a phone and of a computer do not share a component that types, so this never changes.
++  const [useOneSound] = useState(() => (isPhone() ? usePhoneSound : useComputerSound))
++  const playClickSound = useOneSound(keySoundUrl, keyVolume)
++  const playWrongSound = useOneSound(`${SOUND_URL_PREFIX}${wrongResource.filename}`, hintVolume)
++  const playCorrectSound = useOneSound(`${SOUND_URL_PREFIX}${correctResource.filename}`, hintVolume)
+ 
+   return [
+     isKeyOpen && isOpenClickSound ? playClickSound : noop,
+diff --git a/src/locales/en/translation.json b/src/locales/en/translation.json
+index d19cc7ca..7046b44c 100644
+--- a/src/locales/en/translation.json
++++ b/src/locales/en/translation.json
+@@ -1549,6 +1549,9 @@
+     "recordsHere": "Records on this phone",
+     "saveImage": "Save image",
+     "saveOrShare": "Save or share",
++    "drawingImage": "Drawing the picture…",
++    "shareAgain": "The picture is ready. Press the button again.",
++    "pressImageInstead": "The button cannot save it here. Press and hold the picture instead.",
+     "pressImage": "You can also press and hold the picture to save it.",
+     "chapterSquares": "Tap a square to see its chapter.",
+     "keyboard": "Keyboard",
+diff --git a/src/locales/zh/translation.json b/src/locales/zh/translation.json
+index 5e86d2ec..9bf14a26 100644
+--- a/src/locales/zh/translation.json
++++ b/src/locales/zh/translation.json
+@@ -1549,6 +1549,9 @@
+     "recordsHere": "这部手机上的记录",
+     "saveImage": "保存图片",
+     "saveOrShare": "保存或分享",
++    "drawingImage": "正在画图片…",
++    "shareAgain": "图片画好了，请再点一次。",
++    "pressImageInstead": "这里存不了图片。请长按上面的图片，存到相册。",
+     "pressImage": "也可以长按图片，存到相册。",
+     "chapterSquares": "点小方块看这一章。",
+     "keyboard": "键盘",
+diff --git a/src/utils/savePicture.ts b/src/utils/savePicture.ts
+new file mode 100644
+index 00000000..013b1a7c
+--- /dev/null
++++ b/src/utils/savePicture.ts
+@@ -0,0 +1,44 @@
++/** Its browser does not open Alipay. */
++export const isInWeChat = /MicroMessenger/i.test(navigator.userAgent)
++
++/** The browsers inside other apps do not download. */
++export const isInApp = isInWeChat || /\bQQ\/|Weibo|DingTalk|AlipayClient|aweme|NewsArticle|; wv\)/i.test(navigator.userAgent)
++/** It puts a download into its files. Its list of apps is the way to the photos. */
++export const isIPhone = /iPhone|iPod/.test(navigator.userAgent)
++const isAndroid = /Android/i.test(navigator.userAgent)
++
++/** Whether the way to the photos is the menu of an iPhone, with many other ways to go wrong. */
++export const opensMenu = !isInApp && !isAndroid && typeof navigator.canShare === 'function'
++
++/** No finger closes the menu so soon after it came, in milliseconds. Some browsers inside other apps say so without a menu. */
++const MIN_OPEN_TIME = 500
++
++/** Hands a picture to the apps of the phone. `late` means that too much time has passed since the tap, so it takes another one. */
++export async function sharePicture(file: File): Promise<'shared' | 'closed' | 'late' | 'failed'> {
++  const startedAt = performance.now()
++  try {
++    await navigator.share({ files: [file] })
++    return 'shared'
++  } catch (error) {
++    const { name } = error as DOMException
++    if (name === 'NotAllowedError') return 'late'
++    return name === 'AbortError' && performance.now() - startedAt > MIN_OPEN_TIME ? 'closed' : 'failed'
++  }
++}
++
++/** Saves a picture to the phone. `press` means that only a long press on the picture can do it, and `closed` that the user did not want to. */
++export async function savePicture(file: File): Promise<'saved' | 'press' | 'closed'> {
++  if (isInApp) return 'press'
++  try {
++    if (isAndroid) {
++      const { saveAs } = await import('file-saver')
++      saveAs(file, file.name)
++      return 'saved'
++    }
++    if (typeof navigator.canShare !== 'function' || !navigator.canShare({ files: [file] })) return 'press'
++    const result = await sharePicture(file)
++    return result === 'shared' ? 'saved' : result === 'closed' ? 'closed' : 'press'
++  } catch {
++    return 'press'
++  }
++}
+diff --git a/src/utils/sounds/keySounds.ts b/src/utils/sounds/keySounds.ts
+index d592bee8..3aef084d 100644
+--- a/src/utils/sounds/keySounds.ts
++++ b/src/utils/sounds/keySounds.ts
+@@ -1,9 +1,12 @@
++import { playPhoneSound } from './phoneSounds'
++import { isPhone } from '@/hooks/useIsPhone'
+ import { KEY_SOUND_URL_PREFIX } from '@/resources/soundResource'
+ import type { SoundResource } from '@/typings'
+ import { Howl, Howler } from 'howler'
+ 
+ export function playKeySoundResource(soundResource: SoundResource) {
+   const path = KEY_SOUND_URL_PREFIX + soundResource.filename
++  if (isPhone()) return playPhoneSound(path, 1)
+   const sound = new Howl({
+     src: path,
+     format: ['wav'],
+diff --git a/src/utils/sounds/phoneSounds.ts b/src/utils/sounds/phoneSounds.ts
+new file mode 100644
+index 00000000..876ea6d7
+--- /dev/null
++++ b/src/utils/sounds/phoneSounds.ts
+@@ -0,0 +1,128 @@
++/**
++ * The short sounds of the keys on a phone. An iPhone stops the audio context of a page while another app is in front. It can
++ * stay silent afterwards, also when it says that it is running. So every return gets a new context, as the first visit does.
++ */
++
++/** Longer than this after a touch, its sound would seem to come from nowhere, in milliseconds. */
++const MAX_DELAY = 250
++/** Between two looks at the clock of the context, in milliseconds. */
++const CHECK_TIME = 300
++/** Without a sound for this long, the phone can rest, in milliseconds. */
++const REST_AFTER = 30_000
++/** A phone only lets a page start with sound in these. A finger that comes down is not enough. */
++const GESTURES = ['touchend', 'click', 'keydown'] as const
++
++type Request = { url: string; volume: number; at: number }
++
++const sounds = new Map<string, Promise<AudioBuffer>>()
++const playing = new Map<string, AudioBufferSourceNode>()
++let context: AudioContext | undefined
++/** What the clock of the context said, and when. */
++let clock = { at: 0, time: 0 }
++let isResting = false
++let restTimer = 0
++/** It came while there was no sound. */
++let missed: Request | undefined
++let isWatching = false
++
++const getClass = () => window.AudioContext ?? (window as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
++
++function decode(data: ArrayBuffer): Promise<AudioBuffer> {
++  const Offline =
++    window.OfflineAudioContext ?? (window as { webkitOfflineAudioContext?: typeof OfflineAudioContext }).webkitOfflineAudioContext
++  // Older phones have no promise here.
++  return new Promise((resolve, reject) => new Offline(1, 1, 44100).decodeAudioData(data, resolve, reject))
++}
++
++export function loadPhoneSound(url: string): Promise<AudioBuffer> {
++  watch()
++  const old = sounds.get(url)
++  if (old) return old
++  const sound = fetch(url)
++    .then((response) => {
++      if (!response.ok) throw new Error(`${response.status} ${url}`)
++      return response.arrayBuffer()
++    })
++    .then(decode)
++  sounds.set(url, sound)
++  // The next key tries again.
++  sound.catch(() => sounds.delete(url))
++  return sound
++}
++
++function close() {
++  window.clearTimeout(restTimer)
++  isResting = false
++  context?.close().catch(() => undefined)
++  context = undefined
++  playing.clear()
++}
++
++function rest() {
++  isResting = true
++  context?.suspend().catch(() => undefined)
++}
++
++function start({ url, volume }: Request, buffer: AudioBuffer) {
++  if (!context) return
++  const source = context.createBufferSource()
++  const gain = context.createGain()
++  gain.gain.value = volume
++  source.buffer = buffer
++  source.connect(gain).connect(context.destination)
++  // Fast typing has one sound of a kind at a time.
++  playing.get(url)?.stop()
++  playing.set(url, source)
++  source.start()
++  window.clearTimeout(restTimer)
++  restTimer = window.setTimeout(rest, REST_AFTER)
++}
++
++export function playPhoneSound(url: string, volume: number) {
++  const request = { url, volume, at: performance.now() }
++  const sound = loadPhoneSound(url)
++  if (isResting) {
++    isResting = false
++    clock = { at: request.at, time: -1 }
++    context?.resume().catch(() => undefined)
++  }
++  if (!context) {
++    missed = request
++    return
++  }
++  sound.then(
++    (buffer) => performance.now() - request.at < MAX_DELAY && start(request, buffer),
++    () => undefined,
++  )
++}
++
++/** Whether the context has stopped although it does not say so. */
++function hasStopped(now: number): boolean {
++  if (!context || isResting) return false
++  if (now - clock.at < CHECK_TIME) return false
++  const isStill = context.currentTime === clock.time
++  clock = { at: now, time: context.currentTime }
++  return isStill || context.state !== 'running'
++}
++
++function onGesture() {
++  const now = performance.now()
++  if (context && !hasStopped(now)) return
++  const Context = getClass()
++  if (!Context) return
++  close()
++  context = new Context()
++  context.resume().catch(() => undefined)
++  // It takes a moment to start.
++  clock = { at: now, time: -1 }
++  const request = missed
++  missed = undefined
++  if (request && now - request.at < MAX_DELAY) playPhoneSound(request.url, request.volume)
++}
++
++function watch() {
++  if (isWatching) return
++  isWatching = true
++  GESTURES.forEach((type) => window.addEventListener(type, onGesture, { capture: true, passive: true }))
++  document.addEventListener('visibilitychange', () => document.hidden && close())
++}

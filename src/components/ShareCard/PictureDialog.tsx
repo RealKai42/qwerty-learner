@@ -8,6 +8,7 @@ import { ICON_BUTTON, OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/sty
 import { BACKDROP_TRANSITION, DIALOG_TRANSITION } from '@/components/ui/transitions'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
 import { useIsPhone } from '@/hooks/useIsPhone'
+import { isIPhone } from '@/utils/savePicture'
 import { Dialog, Transition } from '@headlessui/react'
 import type { KeyboardEvent, ReactNode } from 'react'
 import { Fragment, useEffect, useRef, useState } from 'react'
@@ -44,6 +45,7 @@ type PictureDialogProps<T extends string> = {
 }
 
 const THUMB_WIDTH = 57
+const HELP = { again: 'phone.shareAgain', press: 'phone.pressImageInstead' }
 export const LARGE = 'h-9 !px-4'
 
 function Thumb({ card, assets }: { card: Card; assets: Assets }) {
@@ -79,9 +81,10 @@ export default function PictureDialog<T extends string>({
   const [canShare] = useState(canSharePicture)
   const primaryRef = useRef<HTMLButtonElement>(null)
   const groupRef = useRef<HTMLDivElement>(null)
+  const statusRef = useRef<HTMLParagraphElement>(null)
 
   const card = options.find(({ id }) => id === selected)?.card
-  const { shown, isReady, hasPaintFailed, copyState, hasCopy, press } = usePicture({
+  const { shown, isReady, isQueued, hasPaintFailed, copyState, help, hasCopy, press } = usePicture({
     card,
     assets,
     getFileName,
@@ -89,6 +92,10 @@ export default function PictureDialog<T extends string>({
     isWaiting,
     isPhone,
   })
+
+  useEffect(() => {
+    if (help) statusRef.current?.scrollIntoView({ block: 'nearest' })
+  }, [help])
 
   // With many pictures, the chosen one can be outside of the row.
   const hasOptions = options.length > 0 && !!assets
@@ -112,11 +119,12 @@ export default function PictureDialog<T extends string>({
     if (groupRef.current?.contains(document.activeElement)) buttons?.[options.indexOf(next)]?.focus({ preventScroll: true })
   }
 
-  // An iPhone puts a download into its files. Its list of apps is the way to the photos.
-  const savesByShare = canShare && /iPhone|iPod/.test(navigator.userAgent)
+  const savesByShare = canShare && isIPhone
   const hasNoPicture = !shown && (hasFailed || hasPaintFailed)
   // A disabled button cannot take the focus that the dialog opens with, so these only look and say that they wait.
-  const waiting = shown ? '' : 'cursor-default opacity-40'
+  // On a phone, they already take a tap, which counts as soon as the picture is there.
+  const isWaitingForPicture = isPhone ? hasNoPicture : !shown
+  const waiting = isWaitingForPicture ? 'cursor-default opacity-40' : ''
 
   return (
     <Transition.Root show={isOpen}>
@@ -129,7 +137,7 @@ export default function PictureDialog<T extends string>({
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
               <Dialog.Panel
-                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-gutter phone:pt-12 dark:bg-gray-800"
+                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-gutter phone:pt-12 low:phone:flex low:phone:max-w-[640px] low:phone:items-center low:phone:gap-6 low:phone:py-4 dark:bg-gray-800"
                 onKeyDown={onKeyDown}
               >
                 <Dialog.Title className="sr-only">{title}</Dialog.Title>
@@ -144,7 +152,7 @@ export default function PictureDialog<T extends string>({
                 </button>
 
                 {/* In a low window, the picture gives way, so that the buttons stay on the screen. */}
-                <div className="mx-auto flex aspect-[3/4] h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-22rem))] dark:bg-gray-700">
+                <div className="mx-auto flex aspect-[3/4] h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-23rem))] phone:min-h-[190px] low:phone:mx-0 low:phone:h-[calc(100dvh-4rem)] low:phone:min-h-0 low:phone:shrink-0 dark:bg-gray-700">
                   {shown ? (
                     <img
                       src={shown.url}
@@ -165,85 +173,102 @@ export default function PictureDialog<T extends string>({
                   )}
                 </div>
 
-                {/* As many as fit stand in the middle. More of them go from edge to edge, and scroll. */}
-                <div
-                  ref={groupRef}
-                  role="group"
-                  aria-label={groupLabel}
-                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter [&::-webkit-scrollbar]:hidden"
-                >
-                  {assets &&
-                    options.map(({ id, name, card }) => (
-                      <button
-                        key={id}
-                        type="button"
-                        aria-pressed={id === selected}
-                        onClick={() => onSelect(id)}
-                        className={`group shrink-0 whitespace-nowrap rounded-md text-[11.5px] leading-[18px] first:ml-auto last:mr-auto focus:outline-none ${
-                          id === selected ? 'font-medium text-gray-900 dark:text-gray-100' : 'text-gray-500 dark:text-gray-400'
-                        }`}
-                      >
-                        <span
-                          className={`mx-auto mb-1.5 block w-[57px] rounded-md ring-offset-white transition-shadow group-focus-visible:ring-2 group-focus-visible:ring-indigo-400 group-focus-visible:ring-offset-2 dark:ring-offset-gray-800 ${
-                            id === selected
-                              ? 'ring-2 ring-indigo-500 ring-offset-2'
-                              : 'ring-1 ring-gray-200 group-hover:ring-gray-300 dark:ring-gray-600 dark:group-hover:ring-gray-500'
+                <div className="low:phone:min-w-0 low:phone:flex-1 low:phone:pt-6 tight:phone:pt-3">
+                  {/* As many as fit stand in the middle. More of them go from edge to edge, and scroll. */}
+                  <div
+                    ref={groupRef}
+                    role="group"
+                    aria-label={groupLabel}
+                    className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter low:phone:mx-0 low:phone:mt-0 low:phone:px-1 [&::-webkit-scrollbar]:hidden"
+                  >
+                    {assets &&
+                      options.map(({ id, name, card }) => (
+                        <button
+                          key={id}
+                          type="button"
+                          aria-pressed={id === selected}
+                          onClick={() => onSelect(id)}
+                          className={`group shrink-0 whitespace-nowrap rounded-md text-[11.5px] leading-[18px] first:ml-auto last:mr-auto focus:outline-none ${
+                            id === selected ? 'font-medium text-gray-900 dark:text-gray-100' : 'text-gray-500 dark:text-gray-400'
                           }`}
                         >
-                          <Thumb card={card} assets={assets} />
-                        </span>
-                        {name}
-                      </button>
-                    ))}
-                </div>
+                          <span
+                            className={`mx-auto mb-1.5 block w-[57px] rounded-md ring-offset-white transition-shadow group-focus-visible:ring-2 group-focus-visible:ring-indigo-400 group-focus-visible:ring-offset-2 dark:ring-offset-gray-800 ${
+                              id === selected
+                                ? 'ring-2 ring-indigo-500 ring-offset-2'
+                                : 'ring-1 ring-gray-200 group-hover:ring-gray-300 dark:ring-gray-600 dark:group-hover:ring-gray-500'
+                            }`}
+                          >
+                            <Thumb card={card} assets={assets} />
+                          </span>
+                          {name}
+                        </button>
+                      ))}
+                  </div>
 
-                <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5">
-                  {isPhone && (
-                    <button
-                      ref={primaryRef}
-                      type="button"
-                      className={`${PHONE_PRIMARY_BUTTON} ${waiting}`}
-                      aria-disabled={!shown}
-                      onClick={() => press(savesByShare ? 'share' : 'save')}
-                    >
-                      {t(savesByShare ? 'phone.saveOrShare' : 'phone.saveImage')}
-                    </button>
-                  )}
-                  {isPhone && canShare && !savesByShare && (
-                    <button type="button" className={`${OUTLINE_BUTTON} ${waiting}`} aria-disabled={!shown} onClick={() => press('share')}>
-                      {t('analysis.share.button')}
-                    </button>
-                  )}
-                  {!isPhone && hasCopy && (
-                    <button
-                      ref={primaryRef}
-                      type="button"
-                      className={`${PRIMARY_BUTTON} ${LARGE} ${waiting}`}
-                      aria-disabled={!shown}
-                      onClick={() => press('copy')}
-                    >
-                      {t(copyState === 'copied' ? 'share.copied' : 'share.copy')}
-                    </button>
-                  )}
-                  {!isPhone && (
-                    <button
-                      ref={hasCopy ? undefined : primaryRef}
-                      type="button"
-                      className={`${hasCopy ? OUTLINE_BUTTON : PRIMARY_BUTTON} ${LARGE} ${waiting}`}
-                      aria-disabled={!shown}
-                      onClick={() => press('save')}
-                    >
-                      {t('share.save')}
-                    </button>
-                  )}
-                  {children}
+                  <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 low:phone:mt-3">
+                    {isPhone && (
+                      <button
+                        ref={primaryRef}
+                        type="button"
+                        className={`${PHONE_PRIMARY_BUTTON} ${waiting}`}
+                        aria-disabled={isWaitingForPicture}
+                        onClick={() => press(savesByShare ? 'share' : 'save')}
+                      >
+                        {t(isQueued && !hasNoPicture ? 'phone.drawingImage' : savesByShare ? 'phone.saveOrShare' : 'phone.saveImage')}
+                      </button>
+                    )}
+                    {isPhone && canShare && !savesByShare && (
+                      <button
+                        type="button"
+                        className={`${OUTLINE_BUTTON} ${waiting}`}
+                        aria-disabled={isWaitingForPicture}
+                        onClick={() => press('share')}
+                      >
+                        {t('analysis.share.button')}
+                      </button>
+                    )}
+                    {!isPhone && hasCopy && (
+                      <button
+                        ref={primaryRef}
+                        type="button"
+                        className={`${PRIMARY_BUTTON} ${LARGE} ${waiting}`}
+                        aria-disabled={isWaitingForPicture}
+                        onClick={() => press('copy')}
+                      >
+                        {t(copyState === 'copied' ? 'share.copied' : 'share.copy')}
+                      </button>
+                    )}
+                    {!isPhone && (
+                      <button
+                        ref={hasCopy ? undefined : primaryRef}
+                        type="button"
+                        className={`${hasCopy ? OUTLINE_BUTTON : PRIMARY_BUTTON} ${LARGE} ${waiting}`}
+                        aria-disabled={isWaitingForPicture}
+                        onClick={() => press('save')}
+                      >
+                        {t('share.save')}
+                      </button>
+                    )}
+                    {children}
+                  </div>
+                  <p
+                    ref={statusRef}
+                    role="status"
+                    className={`mt-2 min-h-[1.25rem] text-center text-[13px] ${
+                      help ? 'font-medium text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
+                    }`}
+                  >
+                    {copyState === 'failed'
+                      ? t('share.copyFailed')
+                      : shown &&
+                        (hasPaintFailed
+                          ? t('share.failed')
+                          : hasFailed && failedNote
+                          ? failedNote
+                          : isPhone && t(help ? HELP[help] : 'phone.pressImage'))}
+                  </p>
                 </div>
-                <p role="status" className="mt-2 min-h-[1.25rem] text-center text-[13px] text-gray-500 dark:text-gray-400">
-                  {copyState === 'failed'
-                    ? t('share.copyFailed')
-                    : shown &&
-                      (hasPaintFailed ? t('share.failed') : hasFailed && failedNote ? failedNote : isPhone && t('phone.pressImage'))}
-                </p>
               </Dialog.Panel>
             </Transition.Child>
           </div>

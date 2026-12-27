@@ -678,6 +678,82 @@ test('the sounds of the keys and the results are one switch in the menu, which i
   expect([await isOpen('keySoundsConfig'), await isOpen('hintSoundsConfig')]).toEqual([false, false])
 })
 
+/** An iPhone that stops the sound of a page while another app is in front. What it has stopped never sounds again. */
+async function useStoppableSound(page: Page) {
+  await page.addInitScript(() => {
+    const seen = new Set<BaseAudioContext>()
+    const stopped = new Map<BaseAudioContext, { state: string; time: number }>()
+    const counts = { heard: 0, unheard: 0 }
+    const prototype = BaseAudioContext.prototype
+    const createGain = prototype.createGain
+    prototype.createGain = function () {
+      seen.add(this)
+      return createGain.call(this)
+    }
+    Object.defineProperty(prototype, 'state', {
+      get(this: BaseAudioContext) {
+        return stopped.get(this)?.state ?? 'running'
+      },
+    })
+    Object.defineProperty(prototype, 'currentTime', {
+      get(this: BaseAudioContext) {
+        return stopped.get(this)?.time ?? performance.now() / 1000
+      },
+    })
+    const { resume } = AudioContext.prototype
+    AudioContext.prototype.resume = function () {
+      return stopped.has(this) ? new Promise(() => undefined) : resume.call(this)
+    }
+    const { start } = AudioBufferSourceNode.prototype
+    AudioBufferSourceNode.prototype.start = function (...times) {
+      if (stopped.has(this.context)) counts.unheard += 1
+      else counts.heard += 1
+      return start.apply(this, times)
+    }
+    const stop = (state: string) => seen.forEach((context) => stopped.set(context, { state, time: performance.now() / 1000 }))
+    Object.assign(window, { __sound: { counts, stop } })
+  })
+  type Sound = { __sound: { counts: { heard: number }; stop: (state: string) => void } }
+  return {
+    countHeard: () => page.evaluate(() => (window as unknown as Sound).__sound.counts.heard),
+    stop: (state: string) => page.evaluate((state) => (window as unknown as Sound).__sound.stop(state), state),
+  }
+}
+
+const setHidden = (page: Page, isHidden: boolean) =>
+  page.evaluate((isHidden) => {
+    Object.defineProperty(document, 'hidden', { configurable: true, get: () => isHidden })
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => (isHidden ? 'hidden' : 'visible') })
+    document.dispatchEvent(new Event('visibilitychange'))
+  }, isHidden)
+
+for (const [name, state, isHidden] of [
+  ['another app stopped them', 'interrupted', true],
+  ['another app stopped them, although the phone says that they run', 'running', true],
+  ['something stopped them in front of the page', 'running', false],
+] as const) {
+  test(`the keys sound again after ${name}`, async ({ page }) => {
+    const sound = await useStoppableSound(page)
+    await openWords(page, ['cancel', 'remote'])
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await page.waitForLoadState('networkidle')
+    await touchKey(page, 'c')
+    await expect.poll(sound.countHeard).toBeGreaterThan(0)
+    if (isHidden) await setHidden(page, true)
+    await sound.stop(state)
+    if (isHidden) await setHidden(page, false)
+    // The pause between two letters, which the clock of the sound can be compared over.
+    await page.waitForTimeout(400)
+    const before = await sound.countHeard()
+    await touchKey(page, 'a')
+    // One touch can be needed to see that the sound stands still.
+    await page.waitForTimeout(400)
+    await touchKey(page, 'n')
+    if (isHidden) await expect.poll(sound.countHeard).toBe(before + 2)
+    else await expect.poll(sound.countHeard).toBeGreaterThan(before)
+  })
+}
+
 test('a tap in the place of the last one counts again as soon as another place was tapped', async ({ page }) => {
   await openWords(page, ['cancel', 'remote'])
   await openMenu(page)

@@ -24,6 +24,7 @@ options.set_capability('appium:shouldTerminateApp', False)
 options.set_capability('appium:platformVersion', phone[0].replace('-', '.'))
 options.set_capability('appium:wdaLaunchTimeout', 240000)
 options.set_capability('appium:simulatorStartupTimeout', 600000)
+options.set_capability('appium:newCommandTimeout', 1800)
 from appium.webdriver.client_config import AppiumClientConfig
 driver = webdriver.Remote(options=options, client_config=AppiumClientConfig(remote_server_addr='http://127.0.0.1:4723', timeout=600))
 print('已连上', flush=True)
@@ -109,11 +110,15 @@ def on_screen():
 def open_practice(names, dark=False):
     post('/words', names)
     open_page('/')
-    wait_for('document.readyState === "complete"')
-    js("""(localStorage.clear(), Object.entries({hasStartedOnPhone:'true',currentDict:'"cet6"',hasPeekedOnPhone:'true',currentChapter:'0',
-      donation: JSON.stringify({supports:[{at:Date.now(),amount:12}],shown:{},dismissals:0,deferrals:0})}).forEach(([k,v]) => localStorage.setItem(k,v)), setTimeout(() => location.reload(), 50), 0)""")
+    print('载入', wait_for('document.readyState === "complete"', 180), flush=True)
+    stored = js("""(localStorage.clear(), Object.entries({hasStartedOnPhone:'true',currentDict:'"cet6"',hasPeekedOnPhone:'true',currentChapter:'0',
+      donation: JSON.stringify({supports:[{at:Date.now(),amount:12}],shown:{},dismissals:0,deferrals:0})}).forEach(([k,v]) => localStorage.setItem(k,v)), window.isOld = true, 1)""")
+    print('存好', stored, flush=True)
+    js("setTimeout(() => location.replace('/'), 50)")
     time.sleep(3)
-    print('打开了', wait_for("!!document.querySelector('[data-testid=phone-word]')", 60), js('[innerWidth, innerHeight, navigator.userAgent]'), flush=True)
+    is_open = wait_for("!window.isOld && !!document.querySelector('[data-testid=phone-word]')", 120)
+    if not is_open: picture('没打开'); print(js('[location.href, document.body.innerText.slice(0, 300)]'), flush=True)
+    print('打开了', is_open, js('[innerWidth, innerHeight, navigator.userAgent]'), flush=True)
     time.sleep(1)
     calibrate()
 
@@ -140,7 +145,7 @@ for round in ('等图画好再点', '马上点', '再点一次'):
     notes()
     picture('关掉-' + round)
     if round == '等图画好再点':
-        press('关闭弹窗')
+        press('关闭对话框')
         time.sleep(1)
 
 print('=== 声音', flush=True)

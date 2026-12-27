@@ -8,12 +8,17 @@ jobs:
   ios:
     runs-on: macos-26
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        code: [old, new]
     steps:
       - uses: actions/checkout@v4
       - name: Simulators
         run: xcrun simctl list devices available | grep -E "^--|iPhone" | head -40
       - name: Build
         run: |
+          [ "${{ matrix.code }}" = new ] || git apply -R tests/phone/fix.patch
           corepack enable || npm i -g yarn
           yarn install --frozen-lockfile >/dev/null 2>&1 || (yarn install --frozen-lockfile | tail -20; exit 1)
           yarn -s build | tail -3
