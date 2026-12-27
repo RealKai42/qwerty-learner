@@ -1,12 +1,14 @@
 export type SentencePart = { text: string; isWord: boolean }
 
 const isLetter = (character: string | undefined) => character !== undefined && /[A-Za-z]/.test(character)
+const isWordChar = (character: string | undefined) => character !== undefined && /[A-Za-z-]/.test(character)
 
 /**
  * A sentence in parts, to show its word or phrase apart.
  * - Single word of letters: matches whole words of the sentence.
- * - Multi-word string or word with apostrophe/period: matched at letter boundaries.
- * - Array of strings (for split/separable phrases, e.g. ["keep", "posted"]): matched sequentially left-to-right at letter boundaries.
+ * - Multi-word string: matched at letter/hyphen boundaries so parts never match inside hyphenated compounds.
+ * - Single word with apostrophe/period (such as o'clock or a.m.): matched at letter boundaries.
+ * - Array of strings (for split/separable phrases, e.g. ["keep", "posted"]): matched sequentially left-to-right at letter/hyphen boundaries.
  * scripts/check-dicts.js finds the word or phrase the same way.
  */
 export function splitAtWord(sentence: string, form: string | string[]): SentencePart[] {
@@ -20,7 +22,7 @@ export function splitAtWord(sentence: string, form: string | string[]): Sentence
       let at = lower.indexOf(piece, from)
       while (at >= 0) {
         const end = at + piece.length
-        if (!isLetter(lower[at - 1]) && !isLetter(lower[end])) break
+        if (!isWordChar(lower[at - 1]) && !isWordChar(lower[end])) break
         at = lower.indexOf(piece, at + 1)
       }
       if (at < 0) return [{ text: sentence, isWord: false }]
@@ -35,13 +37,14 @@ export function splitAtWord(sentence: string, form: string | string[]): Sentence
   if (/^[a-z]+(?:-[a-z]+)*$/.test(form)) {
     return sentence.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).map((text) => ({ text, isWord: text.toLowerCase() === form }))
   }
+  const isBoundary = /\s/.test(form) ? isWordChar : isLetter
   const lower = sentence.toLowerCase()
   const parts: SentencePart[] = []
   let from = 0
   let at = form ? lower.indexOf(form) : -1
   while (at >= 0) {
     const end = at + form.length
-    if (isLetter(lower[at - 1]) || isLetter(lower[end])) {
+    if (isBoundary(lower[at - 1]) || isBoundary(lower[end])) {
       at = lower.indexOf(form, at + 1)
       continue
     }
