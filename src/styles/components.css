@@ -36,7 +36,26 @@
 }
 
 .tooltip {
-  @apply flex items-center gap-2 rounded-md bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-white shadow-lg dark:bg-gray-700 dark:text-gray-100;
+  @apply flex items-center gap-2 rounded-md bg-tip px-2 py-1 text-xs whitespace-nowrap text-tip-foreground shadow-lg;
+}
+
+/* Where the browser can, a line that opens moves the rest of the page down instead of throwing it there. */
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    .disclosure {
+      interpolate-size: allow-keywords;
+    }
+    .disclosure::details-content {
+      height: 0;
+      overflow-y: clip;
+      transition:
+        height 200ms ease-out,
+        content-visibility 200ms allow-discrete;
+    }
+    .disclosure[open]::details-content {
+      height: auto;
+    }
+  }
 }
 
 .switch-root {

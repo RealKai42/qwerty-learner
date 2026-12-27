@@ -28,7 +28,7 @@ export function RadioList<T extends string | number>({ title, options, value, on
         <RadioGroup.Item
           key={value}
           value={`${value}`}
-          className="-mx-2 flex h-9 w-[calc(100%+1rem)] items-center justify-between rounded-md px-2 text-left text-[15px] text-foreground transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+          className="-mx-2 flex h-9 w-[calc(100%+1rem)] items-center justify-between rounded-md px-2 text-left text-[15px] text-foreground transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:bg-accent-press"
         >
           {name}
           <RadioGroup.Indicator>
