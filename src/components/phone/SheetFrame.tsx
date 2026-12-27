@@ -3,6 +3,7 @@ import { useSwipeDown } from './useSwipeDown'
 import { LeaveListener, focusAtFirst, useFocusReturn } from '@/components/ui/dialog'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
 import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd'
+import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
 import { Dialog } from 'radix-ui'
 import type { MouseEvent, ReactNode, RefObject } from 'react'
 import { useCallback, useRef } from 'react'
@@ -49,6 +50,7 @@ export default function SheetFrame(props: SheetFrameProps) {
   const swipeRef = useSwipeDown(onPullDown)
   useNoSecondTap(isOpen)
   const focus = useFocusReturn({ onOpenAutoFocus: (event) => focusAtFirst(event, panelRef) })
+  const ignoreOldTouch = useOwnTouchOutside(panelRef)
   const onClick = (event: MouseEvent) => {
     if (isOpen) return onClickCapture?.(event)
     // While the sheet leaves, its buttons are on the way to somewhere else.
@@ -80,6 +82,7 @@ export default function SheetFrame(props: SheetFrameProps) {
             ref={useLeaveWithoutAnimationEnd(setPanel)}
             aria-describedby={undefined}
             {...focus}
+            onPointerDownOutside={ignoreOldTouch}
             onClickCapture={onClick}
             className={`sheet pointer-events-auto relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-background text-foreground focus:outline-hidden wide:rounded-b-2xl ${className}`}
           >

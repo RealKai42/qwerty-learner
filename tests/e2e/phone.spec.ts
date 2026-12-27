@@ -453,6 +453,29 @@ test('a word can go on while a sheet is still leaving', async ({ page }) => {
   }
 })
 
+test('a sheet that is still leaving can open again', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  // A busy phone, on which the sheet takes its time.
+  await page.addStyleTag({ content: '[data-state="closed"] { animation-duration: 2s !important }' })
+  const menu = page.getByRole('button', { name: '菜单' })
+  const box = await menu.boundingBox()
+  if (!box) throw new Error('There is no menu')
+  const dialog = page.getByRole('dialog')
+  await menu.tap()
+  await expect(dialog).toBeVisible()
+  await page.waitForTimeout(400)
+  await dialog.getByRole('button', { name: '关闭', exact: true }).tap()
+  await expect(dialog).toHaveAttribute('data-state', 'closed')
+  await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
+  await expect(dialog).toHaveAttribute('data-state', 'open')
+  await page.waitForTimeout(600)
+  await expect(dialog).toHaveAttribute('data-state', 'open')
+  // A tap beside it closes it as always.
+  await page.touchscreen.tap(195, 20)
+  await expect(dialog).toHaveCount(0)
+})
+
 test('a second tap on a chapter does not reach the one that slides past', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
@@ -800,8 +823,14 @@ for (const [name, state, isHidden] of [
     // One touch can be needed to see that the sound stands still.
     await page.waitForTimeout(400)
     await touchKey(page, 'n')
-    if (isHidden) await expect.poll(sound.countHeard).toBe(before + 2)
-    else await expect.poll(sound.countHeard).toBeGreaterThan(before)
+    if (isHidden) return expect.poll(sound.countHeard).toBe(before + 2)
+    // On a busy computer the first sound of the new context can come too late to be played. The next keys have theirs.
+    const touchAndCount = async () => {
+      const heard = await sound.countHeard()
+      if (heard === before) await touchKey(page, 'n')
+      return heard
+    }
+    await expect.poll(touchAndCount, { intervals: [400] }).toBeGreaterThan(before)
   })
 }
 

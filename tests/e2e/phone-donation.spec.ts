@@ -22,6 +22,13 @@ const waitForGrace = (page: Page) =>
     await new Promise((resolve) => setTimeout(resolve, 800))
   })
 
+/** Its place is on show before the picture is. Nobody can have saved the code until then, so nothing asks about it. */
+async function waitForCode(page: Page, amount: string) {
+  const code = dialogOf(page).getByRole('img', { name: `Qwerty Learner · ${amount} 元` })
+  await expect(code).toBeVisible()
+  await expect.poll(() => code.evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth > 0)).toBe(true)
+}
+
 /** Alipay does not open, but the page does what it does. */
 async function blockAlipay(page: Page) {
   await page.context().route('**://qr.alipay.com/**', (route) => route.fulfill({ body: 'Alipay' }))
@@ -414,7 +421,7 @@ test('whoever leaves while the code is on show is asked, because a long press sa
   await openOnPhone(page)
   await radio(page, '36').click()
   await button(page, '微信').click()
-  await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 36 元' })).toBeVisible()
+  await waitForCode(page, '36')
   await leaveAndComeBack(page)
   await expect(question(page)).toBeVisible()
   await page.reload()
@@ -467,7 +474,7 @@ test('a code that does not load says so, and can be loaded again', async ({ page
   await expect(dialogOf(page).getByRole('alert')).toBeVisible()
   await page.unroute(/\/w50[-.][^/]*png/)
   await button(page, '重试').click()
-  await expect(dialogOf(page).getByRole('img', { name: 'Qwerty Learner · 50 元' })).toBeVisible()
+  await waitForCode(page, '50')
   await expect(dialogOf(page).getByRole('alert')).toHaveCount(0)
   await expect(button(page, '保存收款码')).toBeEnabled()
   await leaveAndComeBack(page)

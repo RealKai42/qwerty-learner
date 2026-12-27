@@ -1,6 +1,7 @@
 /* eslint-disable react/prop-types */
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd'
+import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
 import { findOpener } from '@/utils/hotkeys'
 import { cn } from '@/utils/ui'
 import { Dialog as DialogPrimitive } from 'radix-ui'
@@ -95,6 +96,7 @@ const DialogContent = React.forwardRef<HTMLDivElement, DialogContentProps>(funct
     onCloseAutoFocus,
   })
   const closeRef = React.useRef<HTMLButtonElement>(null)
+  const ignoreOldTouch = useOwnTouchOutside(closeRef)
   return (
     <DialogPrimitive.Portal>
       <DialogPrimitive.Overlay
@@ -107,6 +109,7 @@ const DialogContent = React.forwardRef<HTMLDivElement, DialogContentProps>(funct
             aria-describedby={undefined}
             {...focus}
             onPointerDownOutside={(event) => {
+              ignoreOldTouch(event)
               onPointerDownOutside?.(event)
               // The scrollbar belongs to the dialog.
               const { offsetX, target } = event.detail.originalEvent
