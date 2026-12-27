@@ -487,6 +487,29 @@ for (const shade of ['with its shade', 'after its shade']) {
   })
 }
 
+test('a sheet that was pulled down can open again before it is gone', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await page.addStyleTag({ content: '[data-state="closed"] { animation-duration: 2s !important }' })
+  const menu = page.getByRole('button', { name: '菜单' })
+  const box = await menu.boundingBox()
+  if (!box) throw new Error('There is no menu')
+  const dialog = page.getByRole('dialog')
+  const title = dialog.getByRole('heading').first()
+  await menu.tap()
+  await expect(title).toBeVisible()
+  await page.waitForTimeout(400)
+  const { y } = (await title.boundingBox()) ?? { y: 0 }
+  await swipe(page, { x: 180, y: y + 10 }, 250, title)
+  await expect(dialog).toHaveAttribute('data-state', 'closed')
+  await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
+  await expect(dialog).toHaveAttribute('data-state', 'open')
+  await expect.poll(async () => Math.round((await title.boundingBox())?.y ?? 0)).toBe(Math.round(y))
+  const sound = dialog.getByRole('switch', { name: '按键和提示音', exact: true })
+  await sound.tap()
+  await expect(sound).not.toBeChecked()
+})
+
 test('a second tap on a chapter does not reach the one that slides past', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
