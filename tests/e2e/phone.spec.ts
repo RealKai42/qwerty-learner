@@ -1005,6 +1005,31 @@ test('the words of the chapter are in the menu, and stay a secret from memory', 
   await expect.poll(() => readPhoneWord(page)).toBe('______')
 })
 
+test('the back button closes a sheet that has just appeared', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote'])
+  const address = page.url()
+  for (let i = 0; i < 3; i++) {
+    await page.evaluate(
+      () =>
+        new Promise<void>((resolve) => {
+          // In the same moment, before the browser has drawn the sheet.
+          new MutationObserver((_, observer) => {
+            if (!document.querySelector('[role="dialog"]')) return
+            observer.disconnect()
+            history.back()
+            resolve()
+          }).observe(document.body, { childList: true, subtree: true })
+          document.querySelector<HTMLElement>('button[aria-label="菜单"]')?.click()
+        }),
+    )
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    expect(page.url()).toBe(address)
+    await expect(getKey(page, 'c')).toBeVisible()
+  }
+  await touchKeys(page, 'cancel')
+  await expect.poll(() => readPhoneWord(page)).toBe('remote')
+})
+
 test('the back button closes what is open, and nothing more', async ({ page }) => {
   await openWords(page, ['cancel', 'remote', 'govern'])
   await typePhoneWord(page, 'cancel')
