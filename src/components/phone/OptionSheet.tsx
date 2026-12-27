@@ -25,7 +25,7 @@ export default function OptionSheet<T extends string>(props: OptionSheetProps<T>
             <button
               type="button"
               aria-pressed={value === current}
-              className={`flex min-h-[3.25rem] min-w-0 flex-1 items-center gap-3 py-2 text-left ${FOCUS_RING}`}
+              className={`flex min-h-13 min-w-0 flex-1 items-center gap-3 py-2 text-left ${FOCUS_RING}`}
               onClick={() => {
                 onClose()
                 if (value !== current) onChange(value)

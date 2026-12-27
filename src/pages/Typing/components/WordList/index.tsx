@@ -171,7 +171,7 @@ export function List({ skippedCount, emptyText, focusRef, isNarrow = false }: Li
       <div
         ref={focusRef as RefObject<HTMLDivElement>}
         tabIndex={-1}
-        className="px-5 text-sm text-gray-500 focus:outline-none dark:text-gray-400"
+        className="px-5 text-sm text-gray-500 focus:outline-hidden dark:text-gray-400"
       >
         {emptyText}
       </div>

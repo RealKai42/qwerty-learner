@@ -40,12 +40,12 @@ export default function PracticeTabs({ current, onCurrent }: PracticeTabsProps) 
           type="button"
           aria-current={id === current ? 'page' : undefined}
           onClick={() => (id === current ? onCurrent?.() : open(path))}
-          className={`-my-1.5 flex h-11 min-w-[2.75rem] items-center justify-center rounded-md ${FOCUS_RING}`}
+          className={`-my-1.5 flex h-11 min-w-11 items-center justify-center rounded-md ${FOCUS_RING}`}
         >
           <span
             className={`rounded-md py-1 text-center leading-5 ${size} ${
               id === current
-                ? 'bg-white font-semibold text-gray-900 shadow-sm dark:bg-gray-600 dark:text-gray-100'
+                ? 'bg-white font-semibold text-gray-900 shadow-xs dark:bg-gray-600 dark:text-gray-100'
                 : 'text-gray-600 dark:text-gray-300'
             }`}
           >

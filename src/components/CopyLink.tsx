@@ -46,7 +46,7 @@ type CopyLinkButtonProps = {
 /** Copies the address of the home page, or another one. */
 export function CopyLinkButton({
   compact = false,
-  className = '!h-11 min-w-[15rem] !rounded-lg !px-5 !text-base',
+  className = 'h-11! min-w-60 rounded-lg! px-5! text-base!',
   url = SITE_URL,
   onCopy,
 }: CopyLinkButtonProps) {

@@ -94,7 +94,7 @@ export default function Analysis() {
         !isEmpty && (
           <nav
             aria-label={t('analysis.title')}
-            className="flex phone:-mx-1 phone:min-w-0 phone:flex-1 phone:gap-1 phone:overflow-x-auto phone:[scrollbar-width:none]"
+            className="flex phone:-mx-1 phone:min-w-0 phone:flex-1 phone:gap-1 phone:overflow-x-auto phone:scrollbar-none"
           >
             {groups.map((group) => (
               <button
@@ -102,7 +102,7 @@ export default function Analysis() {
                 type="button"
                 aria-current={isPhone && group === shownGroup ? 'true' : undefined}
                 onClick={() => showGroup(group)}
-                className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:min-w-[2.75rem] phone:px-0 dark:text-gray-300 dark:hover:bg-gray-800"
+                className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:min-w-11 phone:px-0 dark:text-gray-300 dark:hover:bg-gray-800"
               >
                 {isPhone ? (
                   <span className={toPill(group === shownGroup)}>{t(`analysis.groups.${group}`)}</span>
@@ -121,7 +121,7 @@ export default function Analysis() {
           <button
             type="button"
             aria-label={t('analysis.share.button')}
-            className={`ml-1 gap-1.5 !px-3 ${OUTLINE_BUTTON} phone:!border-0`}
+            className={`ml-1 gap-1.5 px-3! ${OUTLINE_BUTTON} phone:border-0!`}
             onClick={() => openShare(posters[0].kind)}
           >
             <IconShare className="h-4 w-4 phone:h-5 phone:w-5" />
@@ -150,7 +150,7 @@ export default function Analysis() {
               ref={scrollRef}
               onScroll={isPhone ? followScroll : undefined}
               tabIndex={-1}
-              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-none phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column dark:divide-gray-700 dark:border-gray-700`}
+              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-hidden phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column dark:divide-gray-700 dark:border-gray-700`}
             >
               <YearReviewBand days={stats.days} />
               {has.words && <WordsSection stats={stats} today={today} />}

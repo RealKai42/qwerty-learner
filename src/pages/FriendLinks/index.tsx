@@ -45,7 +45,7 @@ export const FriendLinks: React.FC = () => {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-4 rounded-md px-2.5 py-3.5 transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800"
+              className="flex items-center gap-4 rounded-md px-2.5 py-3.5 transition-colors hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800"
             >
               <img src={link.imgSrc} alt="" className="h-9 w-9 shrink-0 rounded-md bg-white object-cover" />
               <span className="min-w-0">

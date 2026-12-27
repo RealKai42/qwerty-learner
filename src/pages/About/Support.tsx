@@ -15,7 +15,7 @@ function useOpenDonation() {
 }
 
 const AMOUNT_BUTTON =
-  'h-14 whitespace-nowrap rounded-[14px] text-xl font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 md:h-16 md:text-[23px]'
+  'h-14 whitespace-nowrap rounded-[14px] text-xl font-bold transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 md:h-16 md:text-[23px]'
 
 /** Each amount opens the invitation with its codes. None stands out, so that a small one is as welcome as a large one. */
 export function SupportAmounts() {
@@ -27,7 +27,7 @@ export function SupportAmounts() {
           <button
             key={amount}
             type="button"
-            className={`border border-gray-200 bg-white hover:bg-gray-100 dark:border-gray-600 dark:bg-gray-700 dark:hover:bg-gray-600 ${AMOUNT_BUTTON} !text-[17px]`}
+            className={`border border-gray-200 bg-white hover:bg-gray-100 dark:border-gray-600 dark:bg-gray-700 dark:hover:bg-gray-600 ${AMOUNT_BUTTON} text-[17px]!`}
             onClick={() => openDonation(amount)}
           >
             随意
@@ -61,7 +61,7 @@ export function SupportLink({ children }: PropsWithChildren) {
   return (
     <button
       type="button"
-      className="rounded text-indigo-600 underline underline-offset-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
+      className="rounded-sm text-indigo-600 underline underline-offset-4 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
       onClick={() => openDonation()}
     >
       {children}

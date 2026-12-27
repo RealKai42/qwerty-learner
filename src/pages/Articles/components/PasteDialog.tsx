@@ -26,7 +26,7 @@ const MAX_NAME_LENGTH = 60
 const MAX_COMPARED_LENGTH = 60_000
 
 const LINK =
-  'shrink-0 rounded font-medium text-indigo-600 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300'
+  'shrink-0 rounded-sm font-medium text-indigo-600 hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300'
 
 /** What the dialog is opened with: a new text, or an article that the user has pasted before. */
 export type PasteSession = {
@@ -223,7 +223,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       ref={rootRef}
       // It has the focus after a paste, so that Enter starts.
       tabIndex={-1}
-      className="flex min-h-0 flex-1 flex-col outline-none"
+      className="flex min-h-0 flex-1 flex-col outline-hidden"
       onPaste={(event) => {
         if (!(event.target as Element).matches('input')) takePasted(event)
       }}
@@ -245,7 +245,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
             value={name}
             maxLength={MAX_NAME_LENGTH}
             aria-label={t('article.name')}
-            className="peer block w-full truncate border-0 bg-transparent p-0 text-xl font-semibold leading-8 text-gray-900 focus:outline-none focus:ring-0 dark:text-gray-100"
+            className="peer block w-full truncate border-0 bg-transparent p-0 text-xl font-semibold leading-8 text-gray-900 focus:outline-hidden focus:ring-0 dark:text-gray-100"
             onChange={(e) => keep({ ...draftRef.current, name: e.target.value })}
           />
           {/* A placeholder that changes would end the undo of the browser with each letter. */}
@@ -282,9 +282,9 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
                   key={value}
                   type="button"
                   aria-pressed={view === value}
-                  className={`h-6 rounded px-2.5 text-[13px] focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                  className={`h-6 rounded px-2.5 text-[13px] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 ${
                     view === value
-                      ? 'bg-white font-medium text-gray-900 shadow-sm dark:bg-gray-700 dark:text-gray-100'
+                      ? 'bg-white font-medium text-gray-900 shadow-xs dark:bg-gray-700 dark:text-gray-100'
                       : 'hover:text-gray-900 dark:hover:text-gray-100'
                   }`}
                   onClick={() => {
@@ -368,7 +368,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
             {t('article.paste.canEdit')}
           </span>
         )}
-        <button type="button" className={`!h-9 gap-2 ${PRIMARY_BUTTON}`} disabled={lines.length === 0} onClick={done}>
+        <button type="button" className={`h-9! gap-2 ${PRIMARY_BUTTON}`} disabled={lines.length === 0} onClick={done}>
           {t(article ? 'article.edit.save' : sameId !== undefined ? 'article.paste.goOn' : 'article.paste.start')}
           <kbd className="font-sans text-xs font-normal opacity-75">{kbd}</kbd>
         </button>
@@ -382,7 +382,7 @@ function Original({ original, lines }: { original: string; lines: CleanLine[] })
   const { t } = useTranslation()
   const parts = useMemo(() => compareWithOriginal(original.slice(0, MAX_COMPARED_LENGTH), lines), [original, lines])
   return (
-    <div className="whitespace-pre-wrap break-words px-12 pb-6 pt-1 text-[15px] leading-7 text-gray-900 dark:text-gray-100">
+    <div className="whitespace-pre-wrap wrap-break-word px-12 pb-6 pt-1 text-[15px] leading-7 text-gray-900 dark:text-gray-100">
       {parts.map(({ text, isRemoved }, index) =>
         isRemoved ? (
           <s key={index} className="text-gray-400 decoration-gray-300 dark:text-gray-500 dark:decoration-gray-600">

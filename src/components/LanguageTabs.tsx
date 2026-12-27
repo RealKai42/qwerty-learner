@@ -24,9 +24,9 @@ export default function LanguageTabs({ languages, value, onChange }: LanguageTab
           type="button"
           aria-pressed={item === value}
           onClick={() => onChange(item)}
-          className={`rounded-md px-3 py-1 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:text-[15px] ${
+          className={`rounded-md px-3 py-1 text-sm transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:text-[15px] ${
             item === value
-              ? 'bg-white font-medium text-gray-900 shadow-sm dark:bg-gray-600 dark:text-white'
+              ? 'bg-white font-medium text-gray-900 shadow-xs dark:bg-gray-600 dark:text-white'
               : 'text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
           }`}
         >

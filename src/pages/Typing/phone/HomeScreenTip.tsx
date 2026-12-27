@@ -42,12 +42,12 @@ export default function HomeScreenTip() {
       <div className="mt-3 grid grid-cols-2 gap-2">
         <button
           type="button"
-          className={`${PHONE_BUTTON} !h-11 !bg-white !text-[15px] dark:!bg-gray-700`}
+          className={`${PHONE_BUTTON} h-11! bg-white! text-[15px]! dark:bg-gray-700!`}
           onClick={() => setIsClosed(true)}
         >
           {t('phone.homeScreen.close')}
         </button>
-        <button type="button" className={`${PHONE_BUTTON} !h-11 !bg-white !text-[15px] dark:!bg-gray-700`} onClick={save}>
+        <button type="button" className={`${PHONE_BUTTON} h-11! bg-white! text-[15px]! dark:bg-gray-700!`} onClick={save}>
           {t('phone.homeScreen.save')}
         </button>
       </div>

@@ -13,7 +13,7 @@ import { useTranslation } from 'react-i18next'
 const MAX_TROUBLE_WORDS = 9
 /** Two quick presses of Enter at the end must not pass over the results. In milliseconds. */
 const MIN_TIME_TO_GO_ON = 500
-const LARGE = '!h-10 !px-5 !text-[15px]'
+const LARGE = 'h-10! px-5! text-[15px]!'
 
 export default function ArticleResults(props: ArticleResultsProps) {
   const { library } = props.article

@@ -141,7 +141,7 @@ function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, 
 
 export function Key({ name }: { name: string }) {
   return (
-    <kbd className="inline-flex h-5 items-center rounded border border-gray-200 bg-gray-50 px-1.5 font-sans text-xs text-gray-500 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-300">
+    <kbd className="inline-flex h-5 items-center rounded-sm border border-gray-200 bg-gray-50 px-1.5 font-sans text-xs text-gray-500 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-300">
       {name}
     </kbd>
   )

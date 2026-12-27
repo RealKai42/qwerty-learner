@@ -68,7 +68,7 @@ export default function HotkeySetting() {
                   <div className="flex items-center gap-1">
                     <button
                       type="button"
-                      className="rounded-md p-1.5 text-gray-400 outline-none transition-colors hover:bg-gray-100 hover:text-gray-600 focus-visible:ring-2 focus-visible:ring-indigo-400 disabled:invisible dark:hover:bg-gray-700 dark:hover:text-gray-200"
+                      className="rounded-md p-1.5 text-gray-400 outline-hidden transition-colors hover:bg-gray-100 hover:text-gray-600 focus-visible:ring-2 focus-visible:ring-indigo-400 disabled:invisible dark:hover:bg-gray-700 dark:hover:text-gray-200"
                       disabled={hotkeyConfig[id] === ''}
                       onClick={() => setHotkeyConfig((old) => ({ ...old, [id]: '' }))}
                       title={t('hotkeys.clear')}
@@ -78,7 +78,7 @@ export default function HotkeySetting() {
                     </button>
                     <button
                       type="button"
-                      className={`h-8 min-w-[10rem] rounded-md px-3 text-sm outline-none transition-colors focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                      className={`h-8 min-w-40 rounded-md px-3 text-sm outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-indigo-400 ${
                         isRecording
                           ? 'bg-indigo-50 text-indigo-600 ring-2 ring-indigo-400 dark:bg-indigo-900/40 dark:text-indigo-200'
                           : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'

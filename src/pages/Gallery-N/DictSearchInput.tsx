@@ -57,7 +57,7 @@ const DictSearchInput = forwardRef<HTMLInputElement, DictSearchInputProps>(funct
         role="searchbox"
         aria-label={t('gallery.search.label')}
         placeholder={t('gallery.search.placeholder')}
-        className="min-w-0 flex-1 border-0 bg-transparent p-0 text-[15px] text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-0 phone:text-[17px] dark:text-gray-100 dark:placeholder:text-gray-500"
+        className="min-w-0 flex-1 border-0 bg-transparent p-0 text-[15px] text-gray-900 placeholder:text-gray-400 focus:outline-hidden focus:ring-0 phone:text-[17px] dark:text-gray-100 dark:placeholder:text-gray-500"
         value={value}
         maxLength={50}
         autoComplete="off"
@@ -79,7 +79,7 @@ const DictSearchInput = forwardRef<HTMLInputElement, DictSearchInputProps>(funct
         <button
           type="button"
           onClick={onClear}
-          className="-mr-1.5 shrink-0 rounded px-1.5 py-0.5 text-[13px] text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:-mr-3 phone:h-11 phone:px-3 phone:text-[15px] dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100"
+          className="-mr-1.5 shrink-0 rounded-sm px-1.5 py-0.5 text-[13px] text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:-mr-3 phone:h-11 phone:px-3 phone:text-[15px] dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100"
         >
           {t(isPhone ? 'phone.clear' : 'gallery.search.clear')}
         </button>

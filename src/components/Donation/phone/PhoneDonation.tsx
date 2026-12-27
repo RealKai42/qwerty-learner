@@ -168,7 +168,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
           type="button"
           aria-label={t('common.close')}
           onClick={onClose}
-          className="absolute right-1.5 top-1.5 z-10 flex h-11 w-11 items-center justify-center focus:outline-none"
+          className="absolute right-1.5 top-1.5 z-10 flex h-11 w-11 items-center justify-center focus:outline-hidden"
         >
           <span className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-black/50 text-white low:bg-gray-100 low:text-gray-600 dark:low:bg-gray-800 dark:low:text-gray-300">
             <IconX className="h-[18px] w-[18px]" />
@@ -180,7 +180,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
             className={`text-[22px] low:pr-10 ${donation.hasName ? 'line-clamp-3' : `min-[360px]:text-2xl ${styles.title}`}`}
           />
           {!isShort && (
-            <p className="mt-1.5 whitespace-pre-line text-[15px] leading-6 text-gray-600 [text-wrap:pretty] dark:text-gray-300 max-[359px]:text-[14px] max-[359px]:leading-[21px]">
+            <p className="mt-1.5 whitespace-pre-line text-[15px] leading-6 text-gray-600 text-pretty dark:text-gray-300 max-[359px]:text-[14px] max-[359px]:leading-[21px]">
               <ReasonWords reason={donation.reason} supportedDays={donation.supportedDays} />
             </p>
           )}
@@ -194,7 +194,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
                   className={({ checked }) =>
                     `${
                       checked ? 'bg-[#FFC94D] text-[#3a2a00]' : 'bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-200'
-                    } flex h-12 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-[17px] font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 [@media(max-height:600px)]:h-11`
+                    } flex h-12 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-[17px] font-semibold transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-500 [@media(max-height:600px)]:h-11`
                   }
                 >
                   {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
@@ -283,7 +283,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
       <>
         <SheetHeader title={t('donate.phone.askTitle')} onClose={onClose} />
         <p className="px-gutter text-[15px] leading-6 text-gray-600 dark:text-gray-300">{t('donate.phone.askDetail')}</p>
-        <div className={`${FOOTER} !pt-5`}>
+        <div className={`${FOOTER} pt-5!`}>
           <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={donation.onConfirm}>
             {t('donate.phone.paid')}
           </button>
@@ -350,7 +350,7 @@ function CopyStep({ title, text, url, onClose, onCopied, onPaid, children }: Cop
           </p>
         )}
       </div>
-      <div className={`${FOOTER} !pt-5`}>
+      <div className={`${FOOTER} pt-5!`}>
         <button
           type="button"
           className={PHONE_PRIMARY_BUTTON}

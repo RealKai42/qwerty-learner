@@ -31,7 +31,7 @@ function PhoneSelect<T extends string>({ label, value, options, onChange, render
       <button
         type="button"
         aria-label={`${label} ${name}`}
-        className="-my-2 -mr-1.5 flex min-h-[2.75rem] min-w-0 shrink-0 items-center gap-0.5 text-[17px] text-gray-500 before:absolute before:inset-0 dark:text-gray-400"
+        className="-my-2 -mr-1.5 flex min-h-11 min-w-0 shrink-0 items-center gap-0.5 text-[17px] text-gray-500 before:absolute before:inset-0 dark:text-gray-400"
         onClick={() => setIsOpen(true)}
       >
         {name}

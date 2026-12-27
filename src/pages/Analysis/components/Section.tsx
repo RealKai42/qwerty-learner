@@ -82,7 +82,7 @@ export function Switch<T extends string | number>({ label, value, options, onCha
           type="button"
           aria-pressed={option.value === value}
           onClick={() => onChange(option.value)}
-          className="h-7 whitespace-nowrap rounded-md px-3 text-sm text-gray-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-gray-900 aria-pressed:shadow-sm phone:h-11 phone:px-4 phone:text-[15px] dark:text-gray-300 dark:aria-pressed:bg-gray-700 dark:aria-pressed:text-gray-100"
+          className="h-7 whitespace-nowrap rounded-md px-3 text-sm text-gray-600 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-gray-900 aria-pressed:shadow-xs phone:h-11 phone:px-4 phone:text-[15px] dark:text-gray-300 dark:aria-pressed:bg-gray-700 dark:aria-pressed:text-gray-100"
         >
           {option.name}
         </button>

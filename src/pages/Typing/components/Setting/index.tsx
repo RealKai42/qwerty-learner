@@ -72,7 +72,7 @@ export default function Setting() {
           <div className="fixed inset-0 overflow-y-auto">
             <div className="flex min-h-full items-center justify-center p-4 text-center">
               <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
-                <Dialog.Panel className="flex h-[36rem] max-h-[calc(100vh-2rem)] w-[54rem] overflow-hidden rounded-xl bg-white shadow-2xl dark:bg-gray-800">
+                <Dialog.Panel className="flex h-144 max-h-[calc(100vh-2rem)] w-216 overflow-hidden rounded-xl bg-white shadow-2xl dark:bg-gray-800">
                   <Tab.Group vertical>
                     <div className="flex w-48 shrink-0 flex-col border-r border-gray-200 px-2.5 py-4 dark:border-gray-700">
                       <Dialog.Title className="px-2.5 pb-3 text-left text-[15px] font-semibold text-gray-900 dark:text-gray-100">
@@ -84,7 +84,7 @@ export default function Setting() {
                             key={id}
                             className={({ selected }) =>
                               classNames(
-                                'flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400',
+                                'flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-sm transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400',
                                 selected
                                   ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-700 dark:text-gray-100'
                                   : 'text-gray-600 hover:bg-gray-50 dark:text-gray-300 dark:hover:bg-gray-700/50',
@@ -109,7 +109,7 @@ export default function Setting() {
                       </button>
                       <Tab.Panels className="h-full">
                         {tabs.map(({ id, panel: Panel }) => (
-                          <Tab.Panel key={id} className="h-full focus:outline-none">
+                          <Tab.Panel key={id} className="h-full focus:outline-hidden">
                             <Panel />
                           </Tab.Panel>
                         ))}

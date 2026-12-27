@@ -8,7 +8,7 @@ import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 
 const LINK =
-  'inline-flex items-center justify-center whitespace-nowrap font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900'
+  'inline-flex items-center justify-center whitespace-nowrap font-semibold transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900'
 const PRIMARY =
   'bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:active:bg-indigo-400'
 
@@ -27,7 +27,7 @@ export default function StartPractice() {
         </Link>
         <CopyAddress
           url={SITE_URL}
-          className="mt-2.5 !h-11 !bg-transparent !text-[15px] !text-gray-600 active:!bg-gray-100 dark:!text-gray-300 dark:active:!bg-gray-800"
+          className="mt-2.5 h-11! bg-transparent! text-[15px]! text-gray-600! active:bg-gray-100! dark:text-gray-300! dark:active:bg-gray-800!"
         />
         <ImportHint className="mt-2" />
       </>
@@ -53,7 +53,7 @@ export default function StartPractice() {
 
   return (
     <>
-      <CopyLinkButton className="!h-[52px] w-full !rounded-xl !text-[17px] !font-semibold" />
+      <CopyLinkButton className="h-[52px]! w-full rounded-xl! text-[17px]! font-semibold!" />
       <p className="mt-2.5 select-all break-all text-[15px] text-gray-500 dark:text-gray-400">{SITE_URL}</p>
     </>
   )

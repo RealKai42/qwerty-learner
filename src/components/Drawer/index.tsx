@@ -34,13 +34,13 @@ export default function Drawer(props: DrawerProps) {
     <Transition show={open} appear as={Fragment}>
       <Dialog as="div" className="relative z-30" onClose={onCloseDrawer} initialFocus={initialFocus}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-          <div className="fixed inset-0 bg-black bg-opacity-25" />
+          <div className="fixed inset-0 bg-black/25" />
         </Transition.Child>
 
         <div className="fixed inset-0 h-full w-full">
           <Transition.Child
             as={Fragment}
-            enter="transition ease-out duration-[250ms]"
+            enter="transition ease-out duration-250"
             enterFrom={`motion-reduce:opacity-0 ${transitionDirection}`}
             enterTo="opacity-100"
             leave="transition ease-in duration-200"
@@ -48,7 +48,7 @@ export default function Drawer(props: DrawerProps) {
             leaveTo={`motion-reduce:opacity-0 ${transitionDirection}`}
           >
             <Dialog.Panel
-              className={classNames(`${placement}-0`, props.classNames || '', 'absolute flex h-full w-[35rem] flex-col shadow-2xl')}
+              className={classNames(`${placement}-0`, props.classNames || '', 'absolute flex h-full w-140 flex-col shadow-2xl')}
             >
               {children}
             </Dialog.Panel>

@@ -33,7 +33,7 @@ function Rounds({ rounds }: { rounds: RoundStats[] }) {
       {speeds.slice(-6).map((speed, i, shown) => (
         <span
           key={i}
-          className="w-1.5 rounded-t-sm"
+          className="w-1.5 rounded-t-xs"
           style={{ height: `${Math.max(15, (speed / max) * 100)}%`, background: `var(--stage-${i === shown.length - 1 ? 2 : 1})` }}
         />
       ))}
@@ -69,7 +69,7 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
         type="button"
         disabled={name === undefined}
         onClick={() => navigate(getArticleUrl(id), { state: { ...state, isFromList: false } })}
-        className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 enabled:hover:bg-gray-100 dark:enabled:hover:bg-gray-800 md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
+        className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 enabled:hover:bg-gray-100 dark:enabled:hover:bg-gray-800 md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
       >
         <span className="min-w-0">
           <span className="block truncate text-[15px] font-medium text-gray-900 dark:text-gray-100">
@@ -138,7 +138,7 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
         ))}
       </ul>
       {articles.length > SHOWN_COUNT && !isShowingAll && (
-        <button type="button" className={`mt-1 !px-2 ${GHOST_BUTTON}`} onClick={() => setIsShowingAll(true)}>
+        <button type="button" className={`mt-1 px-2! ${GHOST_BUTTON}`} onClick={() => setIsShowingAll(true)}>
           {t('analysis.articles.showAll', { total: articles.length })}
         </button>
       )}

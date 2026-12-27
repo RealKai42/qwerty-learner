@@ -35,7 +35,7 @@ export default function Notice({ text, actions = [], onHide }: NoticeProps) {
         <button
           key={name}
           type="button"
-          className="shrink-0 rounded font-medium text-indigo-600 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
+          className="shrink-0 rounded-sm font-medium text-indigo-600 hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
           onClick={(e) => {
             // The next Space belongs to the sentence.
             e.currentTarget.blur()

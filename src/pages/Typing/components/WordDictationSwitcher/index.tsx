@@ -51,7 +51,7 @@ export default function WordDictationSwitcher() {
       <ToolPopover
         label={t('dictation.mode')}
         isOn={isOpen}
-        buttonClassName="!w-4 !min-w-0 !px-0"
+        buttonClassName="w-4! min-w-0! px-0!"
         button={<IconChevronDown className="h-3.5 w-3.5" />}
       >
         <RadioGroup
@@ -65,7 +65,7 @@ export default function WordDictationSwitcher() {
             <RadioGroup.Option
               key={type}
               value={type}
-              className="-mx-2 flex h-9 cursor-pointer items-center justify-between rounded-md px-2 text-[15px] text-gray-800 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
+              className="-mx-2 flex h-9 cursor-pointer items-center justify-between rounded-md px-2 text-[15px] text-gray-800 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
             >
               {t(`dictation.${type}`)}
               <IconCheck className="hidden h-4 w-4 text-indigo-600 ui-checked:block dark:text-indigo-300" />

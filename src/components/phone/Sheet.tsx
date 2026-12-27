@@ -53,7 +53,7 @@ export function SheetHeader({ title, titleClassName = 'py-2.5 text-[17px] font-s
   const { t } = useTranslation()
   return (
     <header className="flex shrink-0 items-start pl-gutter pr-[calc(var(--gutter)-12px)] pt-3">
-      <Dialog.Title className={`min-w-0 flex-1 break-words ${titleClassName}`}>{title}</Dialog.Title>
+      <Dialog.Title className={`min-w-0 flex-1 wrap-break-word ${titleClassName}`}>{title}</Dialog.Title>
       <button
         type="button"
         onClick={onClose}

@@ -68,7 +68,7 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
     const names = knownNames.length > 0 ? knownNames : t('gallery.search.examples').split('|')
     return (
       <div className="flex flex-col items-center gap-2 px-4 pb-16 pt-20 text-center">
-        <p role="status" className="max-w-full break-words text-lg font-medium text-gray-700 dark:text-gray-200">
+        <p role="status" className="max-w-full wrap-break-word text-lg font-medium text-gray-700 dark:text-gray-200">
           {t('gallery.search.noResults', { query: query.trim() })}
         </p>
         <p className="text-sm text-gray-500 dark:text-gray-400">

@@ -68,7 +68,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
   return (
     <div
       ref={containerRef}
-      className="mx-auto min-h-[4.75em] w-[42rem] max-w-full"
+      className="mx-auto min-h-[4.75em] w-2xl max-w-full"
       style={{ fontSize: Math.min(translateFont, MAX_FONT_SIZE) }}
     >
       {example && (
@@ -136,7 +136,7 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
           : t('example.aiDetail')
       }
       placement="bottom"
-      className="inline-block whitespace-nowrap text-xs phone:!text-[12px]"
+      className="inline-block whitespace-nowrap text-xs phone:text-[12px]!"
     >
       {tatoeba ? (
         <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>

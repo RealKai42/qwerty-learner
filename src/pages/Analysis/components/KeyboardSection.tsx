@@ -85,7 +85,7 @@ function Fingers({ fingers, mode, worst }: { fingers: (KeyStat | undefined)[]; m
                 className="flex h-[88px] flex-1 flex-col justify-end text-center text-xs leading-5 text-gray-500 dark:text-gray-400"
               >
                 <span
-                  className="rounded-t"
+                  className="rounded-t-sm"
                   style={{
                     height: finger && max > 0 ? (finger[mode] / max) * 64 : 0,
                     background: `var(--stage-${hand * 4 + i === worst ? 2 : 1})`,

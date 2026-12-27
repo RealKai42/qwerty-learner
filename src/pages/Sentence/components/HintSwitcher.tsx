@@ -41,7 +41,7 @@ export default function HintSwitcher<Hint extends SentenceHint>({ hints, value: 
         >
           <DropdownMenu.RadioGroup value={hint} onValueChange={(value) => onChange(value as Hint)}>
             {hints.map((value) => (
-              <DropdownMenu.RadioItem key={value} value={value} className={`${MENU_ITEM} !h-auto py-2`}>
+              <DropdownMenu.RadioItem key={value} value={value} className={`${MENU_ITEM} h-auto! py-2`}>
                 <span className="flex-1">
                   <span className="block font-medium text-gray-900 dark:text-gray-100">{t(`sentence.hint.${value}`)}</span>
                   <span className="block text-[13px] leading-snug text-gray-500 dark:text-gray-400">

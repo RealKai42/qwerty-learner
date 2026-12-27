@@ -54,7 +54,7 @@ export default function RowDetail({ currentRowDetail, allRecords }: RowDetailPro
     <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && close()}>
       <DialogContent
         aria-describedby={undefined}
-        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto !rounded-xl px-8 pb-5 pt-12"
+        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto rounded-xl! px-8 pb-5 pt-12"
         onOpenAutoFocus={() => (openerRef.current = document.activeElement)}
         onCloseAutoFocus={(event) => {
           event.preventDefault()
@@ -111,9 +111,9 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
   return (
     <>
       {!isPhone && (
-        <p className="max-w-full break-words text-center font-mono text-4xl text-gray-900 dark:text-gray-100">{currentRowDetail.word}</p>
+        <p className="max-w-full wrap-break-word text-center font-mono text-4xl text-gray-900 dark:text-gray-100">{currentRowDetail.word}</p>
       )}
-      <div className="mt-2 flex min-h-[2rem] items-center gap-1.5 phone:mt-0">
+      <div className="mt-2 flex min-h-8 items-center gap-1.5 phone:mt-0">
         {word ? (
           <>
             <Phonetic word={word} />

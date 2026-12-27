@@ -34,7 +34,7 @@ export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, o
     <div className="flex h-[52px] items-center pl-[calc(var(--gutter)-8px)] pr-[calc(var(--gutter)-14px)] low:h-11">
       <Place {...place} onClick={onPlace} />
       <PracticeTabs current={tab} onCurrent={onTab} />
-      <button type="button" className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`} aria-label={t('phone.menu')} onClick={onMenu}>
+      <button type="button" className={`${PHONE_ICON_BUTTON} min-w-11`} aria-label={t('phone.menu')} onClick={onMenu}>
         <IconMenu className="h-[22px] w-[22px]" />
       </button>
     </div>
@@ -42,8 +42,8 @@ export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, o
 }
 
 const ONE_LINE = 'block max-w-full truncate text-[17px] font-semibold leading-[22px]'
-const TWO_LINES = 'line-clamp-2 max-w-full break-words text-[15px] font-semibold leading-[17px]'
-const SMALL_LINES = 'line-clamp-2 max-w-full break-words text-[13px] font-semibold leading-[16px]'
+const TWO_LINES = 'line-clamp-2 max-w-full wrap-break-word text-[15px] font-semibold leading-[17px]'
+const SMALL_LINES = 'line-clamp-2 max-w-full wrap-break-word text-[13px] font-semibold leading-[16px]'
 
 function Place({ name, detail, shortDetail, onClick }: PracticePlace & { onClick?: () => void }) {
   const boxRef = useRef<HTMLButtonElement>(null)

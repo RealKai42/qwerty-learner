@@ -25,7 +25,7 @@ export default function EnglishAboutPage() {
         <section className="text-center">
           <img src={logo} className="mx-auto h-16 w-16" alt="" />
           <h1 className="mt-4 text-3xl font-bold md:text-5xl">Qwerty Learner</h1>
-          <p className="mb-7 mt-3 text-gray-600 [text-wrap:balance] dark:text-gray-300 md:text-lg">
+          <p className="mb-7 mt-3 text-gray-600 text-balance dark:text-gray-300 md:text-lg">
             <Slogan />
           </p>
           <StartPractice />

@@ -29,9 +29,9 @@ import IconX from '~icons/tabler/x'
 const STEPS: Record<string, number> = { ArrowRight: 1, ArrowLeft: -1, ' ': 1, Enter: 1 }
 
 const BUTTON =
-  'flex h-10 min-w-[6rem] items-center justify-center whitespace-nowrap rounded-lg px-5 text-sm transition-opacity focus:outline-none focus-visible:ring-2 focus-visible:ring-current focus-visible:ring-offset-2 focus-visible:ring-offset-transparent'
-const QUIET = `${BUTTON} bg-[color:var(--quiet)] enabled:hover:opacity-80 disabled:opacity-40`
-const LOUD = `${BUTTON} bg-[color:var(--ink)] font-medium text-[color:var(--ground)] hover:opacity-90`
+  'flex h-10 min-w-24 items-center justify-center whitespace-nowrap rounded-lg px-5 text-sm transition-opacity focus:outline-hidden focus-visible:ring-2 focus-visible:ring-current focus-visible:ring-offset-2 focus-visible:ring-offset-transparent'
+const QUIET = `${BUTTON} bg-(--quiet) enabled:hover:opacity-80 disabled:opacity-40`
+const LOUD = `${BUTTON} bg-(--ink) font-medium text-(--ground) hover:opacity-90`
 
 /** A click must not leave the focus on its button, which would take the next Space or Enter from the pictures. */
 const act = (action: () => void) => (event: MouseEvent<HTMLElement>) => {
@@ -163,7 +163,7 @@ function Pictures({ posters, assets, now, onClose }: { posters: Poster[]; assets
           onClick={onClose}
           aria-label={t('common.close')}
           title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
-          className="absolute right-5 top-4 flex h-10 w-10 items-center justify-center rounded-lg hover:bg-[color:var(--quiet)] focus:outline-none focus-visible:ring-2 focus-visible:ring-current"
+          className="absolute right-5 top-4 flex h-10 w-10 items-center justify-center rounded-lg hover:bg-(--quiet) focus:outline-hidden focus-visible:ring-2 focus-visible:ring-current"
         >
           <IconX className="h-5 w-5" />
         </button>
@@ -175,13 +175,13 @@ function Pictures({ posters, assets, now, onClose }: { posters: Poster[]; assets
               src={shown.url}
               alt={t('analysis.share.picture', { text: posters[shownIndex]?.summary ?? '' })}
               data-style={posters[shownIndex]?.kind}
-              className="aspect-[3/4] h-full max-h-[660px] animate-[fadeIn_0.3s_ease-out] motion-reduce:animate-none"
+              className="aspect-3/4 h-full max-h-[660px] animate-[fadeIn_0.3s_ease-out] motion-reduce:animate-none"
             />
           )}
           {!shown && hasPaintFailed && <p role="alert">{t('share.failed')}</p>}
         </div>
 
-        <p className="min-h-[1.25rem] shrink-0 px-4 text-center text-[13px] leading-5" style={{ color: sub }}>
+        <p className="min-h-5 shrink-0 px-4 text-center text-[13px] leading-5" style={{ color: sub }}>
           {copyState === 'failed' ? <span role="alert">{t('share.copyFailed')}</span> : (index === 0 || isLast) && t('yearReview.basis')}
           {isLast && copyState !== 'failed' && (
             <>
@@ -192,7 +192,7 @@ function Pictures({ posters, assets, now, onClose }: { posters: Poster[]; assets
               <button
                 type="button"
                 onClick={act(() => setDonationDialog({ source: 'yearReview' }))}
-                className="rounded underline underline-offset-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-current"
+                className="rounded-sm underline underline-offset-4 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-current"
                 style={{ color: ink }}
               >
                 {t('yearReview.supportLink')}

@@ -175,7 +175,7 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
             key={row}
             lang="en"
             translate="no"
-            className={`break-words border-b border-gray-100 py-1.5 last:border-0 dark:border-gray-800 ${
+            className={`wrap-break-word border-b border-gray-100 py-1.5 last:border-0 dark:border-gray-800 ${
               clutter.has(row) ? 'text-gray-400 dark:text-gray-500' : 'text-gray-900 dark:text-gray-100'
             }`}
           >
@@ -189,7 +189,7 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
         )}
       </ol>
       <div className="grid grid-cols-2 gap-2.5">
-        <button type="button" className={`${PHONE_BUTTON} !text-[15px]`} onClick={() => onChange(undefined)}>
+        <button type="button" className={`${PHONE_BUTTON} text-[15px]!`} onClick={() => onChange(undefined)}>
           {t('phone.paste.again')}
         </button>
         <button

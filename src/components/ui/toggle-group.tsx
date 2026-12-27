@@ -34,7 +34,7 @@ const ToggleGroupItem = React.forwardRef<
           variant: context.variant || variant,
           size: context.size || size,
         }),
-        'focus:outline-none',
+        'focus:outline-hidden',
         className,
       )}
       {...props}

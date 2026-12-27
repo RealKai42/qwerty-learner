@@ -57,7 +57,7 @@ const EnhancedPromotionModal: React.FC = () => {
           leaveFrom="opacity-100"
           leaveTo="opacity-0"
         >
-          <div className="fixed inset-0 bg-black bg-opacity-40 backdrop-blur-sm transition-opacity" />
+          <div className="fixed inset-0 bg-black/40 backdrop-blur-xs transition-opacity" />
         </Transition.Child>
 
         <div className="fixed inset-0 z-10 overflow-y-auto">
@@ -71,7 +71,7 @@ const EnhancedPromotionModal: React.FC = () => {
               leaveFrom="opacity-100 translate-y-0 sm:scale-100"
               leaveTo="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
             >
-              <Dialog.Panel className="dark:via-gray-850 relative transform overflow-hidden rounded-2xl border border-blue-200 bg-gradient-to-br from-white via-blue-50 to-indigo-100 p-0 text-left shadow-2xl transition-all dark:border-gray-700 dark:from-gray-800 dark:to-gray-900 sm:my-8 sm:w-full sm:max-w-xl">
+              <Dialog.Panel className="dark:via-gray-850 relative transform overflow-hidden rounded-2xl border border-blue-200 bg-linear-to-br from-white via-blue-50 to-indigo-100 p-0 text-left shadow-2xl transition-all dark:border-gray-700 dark:from-gray-800 dark:to-gray-900 sm:my-8 sm:w-full sm:max-w-xl">
                 {/* Header with close button */}
                 <div className="absolute right-4 top-4 z-10">
                   <button
@@ -88,10 +88,10 @@ const EnhancedPromotionModal: React.FC = () => {
                 <div className="px-8 pb-8 pt-10">
                   {/* Icon and title */}
                   <div className="mb-6 text-center">
-                    <div className="mx-auto mb-4 flex h-20 w-20 animate-pulse items-center justify-center rounded-full bg-gradient-to-r from-blue-500 to-purple-600 shadow-lg">
+                    <div className="mx-auto mb-4 flex h-20 w-20 animate-pulse items-center justify-center rounded-full bg-linear-to-r from-blue-500 to-purple-600 shadow-lg">
                       <IconStar className="h-10 w-10 text-white" />
                     </div>
-                    <h3 className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-3xl font-bold text-transparent">
+                    <h3 className="bg-linear-to-r from-blue-600 to-purple-600 bg-clip-text text-3xl font-bold text-transparent">
                       体验 QwertyLearner.ai
                     </h3>
 
@@ -107,7 +107,7 @@ const EnhancedPromotionModal: React.FC = () => {
                       那么，推荐您尝试由英国 DeepLearningAI 专业团队开发运营的 QwertyLearner.ai
                     </p>
 
-                    <div className="rounded-lg bg-white p-4 shadow-sm dark:bg-gray-800">
+                    <div className="rounded-lg bg-white p-4 shadow-xs dark:bg-gray-800">
                       <h4 className="mb-3 font-semibold text-gray-900 dark:text-white">🚀 专业功能</h4>
                       <ul className="space-y-2.5">
                         <li className="flex items-start">
@@ -150,7 +150,7 @@ const EnhancedPromotionModal: React.FC = () => {
                     <button
                       type="button"
                       onClick={handleTryNow}
-                      className="w-full transform rounded-lg bg-gradient-to-r from-blue-500 to-purple-600 px-8 py-4 text-lg font-bold text-white shadow-lg transition-all duration-200 hover:scale-105 hover:from-blue-600 hover:to-purple-700 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                      className="w-full transform rounded-lg bg-linear-to-r from-blue-500 to-purple-600 px-8 py-4 text-lg font-bold text-white shadow-lg transition-all duration-200 hover:scale-105 hover:from-blue-600 hover:to-purple-700 hover:shadow-xl focus:outline-hidden focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
                     >
                       🚀 立即体验 QwertyLearner.ai
                     </button>

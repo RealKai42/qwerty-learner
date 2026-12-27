@@ -189,7 +189,7 @@ export default function GalleryPage() {
               </div>
             )}
             <details className="pb-6 pt-14 text-xs leading-relaxed text-gray-500 phone:pt-2 dark:text-gray-400">
-              <summary className="w-max cursor-pointer rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
+              <summary className="w-max cursor-pointer rounded-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400">
                 {t('gallery.disclaimerTitle')}
               </summary>
               <p className="pt-2">{t('gallery.disclaimer')}</p>

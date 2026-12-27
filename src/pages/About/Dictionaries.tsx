@@ -59,7 +59,7 @@ export default function Dictionaries() {
           {results.slice(0, 6).map((dictionary) => (
             <li
               key={dictionary.id}
-              className="relative rounded-xl border border-gray-200 bg-white px-3 py-3 text-[13px] text-gray-500 first:border-indigo-500 first:ring-1 first:ring-indigo-500 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:first:border-indigo-400 md:px-4 md:py-3.5 max-md:[&:nth-child(n+5)]:hidden"
+              className="relative rounded-xl border border-gray-200 bg-white px-3 py-3 text-[13px] text-gray-500 first:border-indigo-500 first:ring-1 first:ring-indigo-500 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:first:border-indigo-400 md:px-4 md:py-3.5 max-md:nth-[n+5]:hidden"
             >
               <p className="line-clamp-2 break-keep text-sm font-medium text-gray-900 dark:text-gray-100 min-[420px]:text-[15px] md:text-base">
                 {getDictionaryName(dictionary)}

@@ -50,7 +50,7 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
   return (
     <div className="grid gap-x-4 gap-y-2.5 border-t border-gray-200 py-4 first:border-t-0 dark:border-gray-700 lg:grid-cols-[10.5rem_minmax(0,1fr)]">
       <div id={headingId} className="flex items-baseline gap-2 lg:block lg:pt-2">
-        <h3 className="text-[15px] font-medium leading-[1.375rem] text-gray-900 dark:text-gray-100">{getShelfText(set.name)}</h3>
+        <h3 className="text-[15px] font-medium leading-5.5 text-gray-900 dark:text-gray-100">{getShelfText(set.name)}</h3>
         {set.note && <p className="text-[13px] text-gray-500 dark:text-gray-400">{getShelfText(set.note)}</p>}
       </div>
       <div
@@ -81,7 +81,7 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
               tabIndex={index === focusedIndex ? 0 : -1}
               onFocus={() => setFocusedIndex(index)}
               onClick={() => onOpen(id)}
-              className={`relative flex h-[2.375rem] items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 dark:hover:bg-gray-800 ${
+              className={`relative flex h-9.5 items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 dark:hover:bg-gray-800 ${
                 isCurrent
                   ? 'border-indigo-300 font-medium text-indigo-700 dark:border-indigo-500/60 dark:text-indigo-200'
                   : 'border-gray-200 text-gray-800 dark:border-gray-700 dark:text-gray-200'

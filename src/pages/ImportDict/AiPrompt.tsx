@@ -27,7 +27,7 @@ export default function AiPrompt() {
 
   return (
     <details className="group mt-6 rounded-lg border border-gray-200 text-sm dark:border-gray-700">
-      <summary className="cursor-pointer select-none rounded-lg px-4 py-3 font-medium text-gray-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100">
+      <summary className="cursor-pointer select-none rounded-lg px-4 py-3 font-medium text-gray-800 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100">
         {t('importDict.ai.title')}
         <span className="ml-2 font-normal text-gray-500 dark:text-gray-400">{t('importDict.ai.subtitle')}</span>
       </summary>
@@ -40,7 +40,7 @@ export default function AiPrompt() {
         <pre
           tabIndex={0}
           aria-label={t('importDict.ai.promptLabel')}
-          className="customized-scrollbar mt-3 max-h-56 overflow-y-auto whitespace-pre-wrap rounded-md bg-gray-50 px-3.5 py-3 font-sans text-[13px] leading-6 text-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:bg-gray-800 dark:text-gray-200"
+          className="customized-scrollbar mt-3 max-h-56 overflow-y-auto whitespace-pre-wrap rounded-md bg-gray-50 px-3.5 py-3 font-sans text-[13px] leading-6 text-gray-700 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:bg-gray-800 dark:text-gray-200"
         >
           {prompt}
         </pre>

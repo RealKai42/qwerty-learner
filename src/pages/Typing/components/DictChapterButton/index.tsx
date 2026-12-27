@@ -68,10 +68,10 @@ export const DictChapterButton = () => {
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
         <NavLink className={CHIP} to="/gallery" state={nextPageState}>
-          <span className="flex min-w-0 max-w-[9rem] whitespace-pre lg:max-w-[16rem]">
+          <span className="flex min-w-0 max-w-36 whitespace-pre lg:max-w-[16rem]">
             <span className="min-w-0 truncate">{set}</span>
             {volume && <span className="shrink-0">{volume}</span>}
-            {note && <span className="hidden min-w-0 shrink-[99] truncate md:block">{note}</span>}
+            {note && <span className="hidden min-w-0 shrink-99 truncate md:block">{note}</span>}
           </span>
           {isReviewMode && <span className="shrink-0">{t('header.reviewMode')}</span>}
           <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
@@ -102,7 +102,7 @@ export const DictChapterButton = () => {
                           <div className="group flex cursor-pointer items-center justify-between">
                             {selected ? (
                               <span className="listbox-options-icon">
-                                <IconCheck className="focus:outline-none" />
+                                <IconCheck className="focus:outline-hidden" />
                               </span>
                             ) : null}
                             <span>{getChapterName(currentDictInfo, index)}</span>

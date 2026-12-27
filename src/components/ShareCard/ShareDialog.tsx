@@ -142,7 +142,7 @@ export default function ShareDialog({ isOpen, onClose, source, random }: ShareDi
     >
       <button
         type="button"
-        className={`${GHOST_BUTTON} ${LARGE} !px-2.5`}
+        className={`${GHOST_BUTTON} ${LARGE} px-2.5!`}
         onClick={() => {
           setHasFailed(false)
           setPicture(getNextPicture)
@@ -153,7 +153,7 @@ export default function ShareDialog({ isOpen, onClose, source, random }: ShareDi
       <button
         type="button"
         aria-pressed={isDark}
-        className={`${GHOST_BUTTON} ${LARGE} !px-2.5 ${isDark ? '!text-indigo-600 dark:!text-indigo-300' : ''}`}
+        className={`${GHOST_BUTTON} ${LARGE} px-2.5! ${isDark ? 'text-indigo-600! dark:text-indigo-300!' : ''}`}
         onClick={() => setIsDark((current) => !current)}
       >
         {t('share.dark')}

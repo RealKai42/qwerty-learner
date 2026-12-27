@@ -1,0 +1,100 @@
+/* Well, TailwindCSS does’t have `text-shadow` classes. */
+.text-shadow {
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.16), 0 2px 4px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+/*
+ * A page that scrolls ends at the footer. Its last line fades out there, so that half a line of text does not look cut.
+ * The area needs 24px of padding at its end, for the last line to be clear once the page is scrolled to it.
+ */
+.scroll-fade {
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
+}
+
+/* The list of chapters ends with a whole row. Browsers without round() keep the plain height. */
+.chapter-options {
+  max-height: 60vh !important;
+  max-height: calc(round(down, 60vh - 6px, 2rem) + 6px) !important;
+}
+
+.icon {
+  @apply h-5.5 w-5.5 focus:outline-hidden;
+}
+
+.tooltip {
+  @apply whitespace-nowrap rounded-md bg-gray-800 px-2 py-1 text-xs text-white shadow-md dark:bg-gray-700 dark:text-gray-100;
+}
+
+.switch-root {
+  @apply relative inline-flex h-[22px] w-[38px] shrink-0 cursor-pointer items-center rounded-full bg-gray-300 transition-colors duration-200 ease-in-out focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:bg-gray-600 dark:focus-visible:ring-offset-gray-800;
+}
+.switch-root[data-headlessui-state='checked'] {
+  @apply bg-indigo-600 dark:bg-indigo-500;
+}
+.switch-thumb {
+  @apply pointer-events-none inline-block h-[18px] w-[18px] translate-x-0.5 transform rounded-full bg-white shadow-sm ring-0 transition duration-200 ease-in-out;
+}
+[data-headlessui-state='checked'] .switch-thumb {
+  @apply translate-x-[18px];
+}
+
+.listbox-button {
+  @apply relative h-8 w-full cursor-pointer rounded-md border border-gray-200 bg-white pl-3 pr-9 text-left text-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-600 dark:bg-gray-700;
+}
+.listbox-button span:nth-of-type(1) {
+  @apply block truncate text-gray-800 dark:text-gray-100;
+}
+.listbox-button span:nth-of-type(2) {
+  @apply pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2 text-gray-500 focus:outline-hidden dark:text-gray-300;
+}
+.listbox-options {
+  @apply absolute mt-1 max-h-60 w-full overflow-auto rounded-lg border border-gray-200 bg-white p-1 text-sm shadow-lg focus:outline-hidden dark:border-gray-600 dark:bg-gray-700;
+}
+.listbox-options > li {
+  @apply relative cursor-pointer select-none rounded-md py-1.5 pl-8 pr-3 text-gray-700 ui-active:bg-gray-100 dark:text-gray-200 dark:ui-active:bg-gray-600;
+}
+.listbox-options > li > span:first-child {
+  @apply block truncate font-normal ui-selected:font-medium;
+}
+.listbox-options-icon {
+  @apply absolute inset-y-0 left-0 flex items-center pl-2 text-indigo-600 dark:text-indigo-300;
+}
+
+.slider {
+  @apply relative flex h-10 w-full cursor-pointer select-none items-center;
+}
+/* All of it fades, the knob too, so that a slider that is off looks off in both themes. */
+.slider[data-disabled] {
+  @apply pointer-events-none opacity-40;
+}
+.slider > span:nth-child(1) {
+  @apply relative h-1 grow rounded-full bg-gray-200 dark:bg-gray-600;
+}
+.slider > span:nth-child(1) > span:nth-child(1) {
+  @apply absolute h-full rounded-full bg-indigo-600 dark:bg-indigo-400;
+}
+.slider > span:nth-child(2) {
+  @apply block h-[18px] w-[18px] cursor-pointer rounded-full border border-gray-300 bg-white shadow-[0_1px_3px_rgb(0_0_0/0.25)] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-transparent;
+}
+
+/* A finger needs 44 pixels. */
+html.phone .slider > span:nth-child(2)::before {
+  content: '';
+  @apply absolute -inset-3;
+}
+/* The whole row turns the switch on and off. */
+html.phone .switch-root {
+  @apply static;
+}
+html.phone .switch-root::before {
+  content: '';
+  @apply absolute inset-0;
+}
+/* Only the knob moves the slider, so that a finger that scrolls the page over it changes nothing. */
+html.phone .slider {
+  @apply pointer-events-none;
+}
+html.phone .slider:not([data-disabled]) > span:nth-child(2) {
+  @apply pointer-events-auto touch-none;
+}

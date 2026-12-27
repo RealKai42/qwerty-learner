@@ -64,7 +64,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
                     if (isPhone)
                       return (
                         <span key={chapter} data-tip={tip} className="p-[1.5px]">
-                          <span className="block h-[17px] w-[17px] rounded" style={{ background: getColor(share) }} />
+                          <span className="block h-[17px] w-[17px] rounded-sm" style={{ background: getColor(share) }} />
                         </span>
                       )
                     return (
@@ -91,7 +91,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
           })}
         </ul>
         {dictIds.length > SHOWN_COUNT && !isShowingAll && (
-          <button type="button" className={`mt-2 !px-2 ${GHOST_BUTTON}`} onClick={() => setIsShowingAll(true)}>
+          <button type="button" className={`mt-2 px-2! ${GHOST_BUTTON}`} onClick={() => setIsShowingAll(true)}>
             {t('analysis.chapters.showAll', { total: dictIds.length })}
           </button>
         )}

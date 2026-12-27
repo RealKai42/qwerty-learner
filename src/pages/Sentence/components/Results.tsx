@@ -9,7 +9,7 @@ import { useTranslation } from 'react-i18next'
 
 /** More would not fit without scrolling, and nobody looks at that many. */
 const MAX_TROUBLE_WORDS = 9
-const LARGE = '!h-10 !px-5 !text-[15px]'
+const LARGE = 'h-10! px-5! text-[15px]!'
 
 type ResultsProps = {
   session: Session
@@ -85,7 +85,7 @@ export default function Results(props: ResultsProps) {
             </ul>
           </>
         )}
-        <div className="mt-7 min-h-[1.5rem] text-[15px] text-gray-700 dark:text-gray-300">
+        <div className="mt-7 min-h-6 text-[15px] text-gray-700 dark:text-gray-300">
           {isBackToEarlier && <p>{t('sentence.result.earlier')}</p>}
           {!hasMore && <p>{t('sentence.result.finishedDictionary')}</p>}
           {!!dueTomorrow && <p>{t('sentence.result.tomorrow', { total: dueTomorrow })}</p>}

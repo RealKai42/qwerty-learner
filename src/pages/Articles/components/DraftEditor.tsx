@@ -4,7 +4,7 @@ import { forwardRef, memo, useImperativeHandle, useLayoutEffect, useMemo, useRef
 import { useTranslation } from 'react-i18next'
 
 /** Both layers need the same line breaks, so they share everything that has to do with the text. */
-const TEXT = 'whitespace-pre-wrap break-words pl-12 pr-6 text-[15px] leading-7 tracking-normal'
+const TEXT = 'whitespace-pre-wrap wrap-break-word pl-12 pr-6 text-[15px] leading-7 tracking-normal'
 
 /** The browser takes seconds to put a book in place letter by letter, so the undo of the browser is for shorter texts. */
 const MAX_UNDO_LENGTH = 30_000
@@ -87,7 +87,7 @@ const DraftEditor = forwardRef<DraftEditorHandle, DraftEditorProps>(function Dra
           if (isUndo && area.selectionStart === 0 && area.selectionEnd === area.value.length)
             area.setSelectionRange(area.value.length, area.value.length)
         }}
-        className={`${textStyle} absolute inset-0 block h-full w-full resize-none overflow-hidden border-0 bg-transparent pb-6 pt-1 text-transparent caret-gray-900 outline-none selection:bg-indigo-200/60 selection:text-transparent focus:ring-0 dark:caret-gray-100 dark:selection:bg-indigo-400/30`}
+        className={`${textStyle} absolute inset-0 block h-full w-full resize-none overflow-hidden border-0 bg-transparent pb-6 pt-1 text-transparent caret-gray-900 outline-hidden selection:bg-indigo-200/60 selection:text-transparent focus:ring-0 dark:caret-gray-100 dark:selection:bg-indigo-400/30`}
       />
     </div>
   )

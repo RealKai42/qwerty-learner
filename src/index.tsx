@@ -34,7 +34,6 @@ import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/sto
 import { hasUncheckedPlace } from '@/store/chapterPlaces'
 import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { Analytics } from '@vercel/analytics/react'
-import 'animate.css'
 import { getDefaultStore, useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import process from 'process'

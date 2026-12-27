@@ -211,7 +211,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
             value={name}
             maxLength={40}
             onChange={(event) => setName(event.target.value)}
-            className="h-9 w-full max-w-xs rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+            className="h-9 w-full max-w-xs rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-hidden focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
           />
         </label>
         {hasGroups && (
@@ -220,7 +220,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
               type="checkbox"
               checked={isByGroups}
               onChange={(event) => setIsByGroups(event.target.checked)}
-              className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-400"
+              className="h-4 w-4 rounded-sm border-gray-300 text-indigo-600 focus:ring-indigo-400"
             />
             {t('importDict.check.byGroups', { count: list.titles.length })}
           </label>
@@ -236,7 +236,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
               type="button"
               aria-pressed={filter.kind === kind}
               onClick={() => chooseFilter(kind)}
-              className={`whitespace-nowrap rounded-md px-2.5 py-1 tabular-nums transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+              className={`whitespace-nowrap rounded-md px-2.5 py-1 tabular-nums transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 ${
                 filter.kind === kind
                   ? 'bg-indigo-50 font-medium text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200'
                   : 'text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800'
@@ -313,9 +313,9 @@ type RowProps = {
 }
 
 const CELL =
-  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-400 disabled:text-gray-400 disabled:line-through disabled:hover:border-transparent dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900 dark:disabled:text-gray-500'
+  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-indigo-400 disabled:text-gray-400 disabled:line-through disabled:hover:border-transparent dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900 dark:disabled:text-gray-500'
 
-const DOUBTFUL = '!border-amber-400 dark:!border-amber-500/70'
+const DOUBTFUL = 'border-amber-400! dark:border-amber-500/70!'
 
 const Row = memo(function Row({ row, position, note, onChange, onNameDone }: RowProps) {
   const { t } = useTranslation()

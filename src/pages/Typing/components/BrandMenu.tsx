@@ -51,7 +51,7 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
             <p className="text-[15px] font-semibold leading-snug text-gray-900 dark:text-gray-100">
               <Slogan />
             </p>
-            <p className="mt-0.5 text-sm font-normal leading-relaxed text-gray-600 [text-wrap:balance] dark:text-gray-300">
+            <p className="mt-0.5 text-sm font-normal leading-relaxed text-gray-600 text-balance dark:text-gray-300">
               {t('about.freeFor', { days: dayjs().diff(PROJECT_START, 'day') })}
             </p>
           </DropdownMenu.Label>

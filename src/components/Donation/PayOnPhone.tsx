@@ -38,7 +38,7 @@ export default function PayOnPhone({ amount, codes, onAction }: PayOnPhoneProps)
   return (
     <div className="mt-4 text-sm leading-6 text-gray-600 dark:text-gray-300">
       <a
-        className={`!h-12 gap-2 !rounded-xl !text-base ${PRIMARY_BUTTON}`}
+        className={`h-12! gap-2 rounded-xl! text-base! ${PRIMARY_BUTTON}`}
         href={ALIPAY_LINKS[amount]}
         target="_blank"
         rel="noreferrer"
@@ -53,7 +53,7 @@ export default function PayOnPhone({ amount, codes, onAction }: PayOnPhoneProps)
       {hasOpened && <p className="mt-1.5 text-[13px] leading-5">{t('donate.phone.otherBrowser')}</p>}
       <button
         type="button"
-        className={`mt-2.5 !h-12 w-full gap-2 !rounded-xl !text-base min-[640px]:hidden ${OUTLINE_BUTTON}`}
+        className={`mt-2.5 h-12! w-full gap-2 rounded-xl! text-base! sm:hidden ${OUTLINE_BUTTON}`}
         aria-expanded={showsWeChat}
         onClick={() => {
           hasAskedRef.current = true
@@ -65,8 +65,8 @@ export default function PayOnPhone({ amount, codes, onAction }: PayOnPhoneProps)
         <IconChevronDown className={`h-4 w-4 shrink-0 text-gray-500 ${showsWeChat ? 'rotate-180' : ''}`} aria-hidden />
       </button>
       {/* A tablet has the room for the codes, and often a phone beside it. */}
-      <div className={`mt-4 ${showsWeChat ? '' : 'hidden min-[640px]:block'}`}>
-        <div className="mb-4 min-[640px]:hidden">
+      <div className={`mt-4 ${showsWeChat ? '' : 'hidden sm:block'}`}>
+        <div className="mb-4 sm:hidden">
           <p>{t('donate.phone.weChat')}</p>
           <div ref={copyRef} className="mt-2 flex scroll-mb-24">
             <CopyLinkButton

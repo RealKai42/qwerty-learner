@@ -76,7 +76,7 @@ export default function PracticeDemo() {
           <b className="hidden whitespace-nowrap font-semibold text-gray-900 dark:text-gray-100 lg:inline">Qwerty Learner</b>
         </span>
         {['CET-4', '第 1 章'].map((name) => (
-          <span key={name} className="flex items-center gap-1.5 whitespace-nowrap last-of-type:max-[350px]:hidden">
+          <span key={name} className="flex items-center gap-1.5 whitespace-nowrap max-[350px]:last-of-type:hidden">
             {name}
             <IconChevronDown className="h-3.5 w-3.5 text-gray-500 dark:text-gray-400" />
           </span>
@@ -85,7 +85,7 @@ export default function PracticeDemo() {
           <div className="hidden items-center gap-4 whitespace-nowrap md:flex [&_svg]:h-[19px] [&_svg]:w-[19px]">
             <span className="flex items-center gap-1.5">
               美音
-              <IconChevronDown className="!h-3.5 !w-3.5 text-gray-500 dark:text-gray-400" />
+              <IconChevronDown className="h-3.5! w-3.5! text-gray-500 dark:text-gray-400" />
             </span>
             <IconRepeat />
             <span className="flex items-center gap-1.5">

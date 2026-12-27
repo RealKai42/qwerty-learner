@@ -49,7 +49,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
           >
             {type === 'prev' && <IconPrev className="mr-3 shrink-0 grow-0 text-xl" />}
 
-            <div className={`grow-1 flex w-full flex-col ${type === 'next' ? 'items-end text-right' : ''}`}>
+            <div className={`flex w-full flex-col ${type === 'next' ? 'items-end text-right' : ''}`}>
               <p
                 title={headWord}
                 className={`line-clamp-1 break-all font-mono text-xl font-normal ${

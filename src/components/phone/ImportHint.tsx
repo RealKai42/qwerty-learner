@@ -19,7 +19,7 @@ export default function ImportHint({ className = '' }: { className?: string }) {
       <button
         type="button"
         onClick={() => navigate('/settings#data', { state })}
-        className={`-my-3 inline-flex h-11 items-center rounded px-1.5 font-medium text-indigo-600 dark:text-indigo-300 ${FOCUS_RING}`}
+        className={`-my-3 inline-flex h-11 items-center rounded-sm px-1.5 font-medium text-indigo-600 dark:text-indigo-300 ${FOCUS_RING}`}
       >
         {t('phone.importBackup')}
       </button>

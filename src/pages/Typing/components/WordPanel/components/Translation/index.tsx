@@ -50,7 +50,7 @@ function Translation({ word, trans, showTrans = true, onHoverChange }: Translati
         // A new meaning starts at its top.
         key={trans}
         // The meanings of a few words are longer than the window. The word has to stay on the page.
-        className={`max-h-[35vh] max-w-4xl overflow-y-auto text-center font-sans transition-colors duration-300 dark:text-white dark:text-opacity-80 ${
+        className={`max-h-[35vh] max-w-4xl overflow-y-auto text-center font-sans transition-colors duration-300 dark:text-white/80 ${
           isShowTransRead && 'pl-8'
         } ${isTextSelectable && 'select-text'}`}
         style={{ fontSize: fontSizeConfig.translateFont.toString() + 'px' }}

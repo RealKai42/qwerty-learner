@@ -3,7 +3,7 @@ import type { PropsWithChildren, ReactNode } from 'react'
 import type React from 'react'
 import { NavLink } from 'react-router-dom'
 
-const BRAND = 'flex shrink-0 items-center gap-2.5 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400'
+const BRAND = 'flex shrink-0 items-center gap-2.5 rounded-md focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400'
 
 type HeaderProps = PropsWithChildren<{
   /** Gets the look and the content of the name, for a page where the name is more than a link to the practice. */

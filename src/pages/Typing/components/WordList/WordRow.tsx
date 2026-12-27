@@ -81,7 +81,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       ref={ref}
       tabIndex={isCurrent ? -1 : undefined}
       aria-current={isCurrent || undefined}
-      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg py-1.5 pl-2 pr-1.5 transition-colors duration-100 focus:outline-none ${
+      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg py-1.5 pl-2 pr-1.5 transition-colors duration-100 focus:outline-hidden ${
         isCurrent ? 'bg-indigo-50 dark:bg-indigo-400/[0.14]' : 'hover:bg-gray-100/80 dark:hover:bg-gray-700/50'
       }`}
       style={{ gridTemplateColumns }}
@@ -104,14 +104,14 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
           onShow={() => onShowWord(word)}
         >
           <div className={isStacked ? 'flex items-baseline gap-2.5' : ''}>
-            <p className="break-words font-mono text-[17px] leading-6 text-gray-900 phone:max-w-full phone:shrink-0 dark:text-gray-50">
+            <p className="wrap-break-word font-mono text-[17px] leading-6 text-gray-900 phone:max-w-full phone:shrink-0 dark:text-gray-50">
               {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : typedWord}
             </p>
-            {reading && <p className="break-words text-[13px] leading-5 text-gray-500 phone:truncate dark:text-gray-400">{reading}</p>}
+            {reading && <p className="wrap-break-word text-[13px] leading-5 text-gray-500 phone:truncate dark:text-gray-400">{reading}</p>}
           </div>
         </Cell>
         <div className="min-w-0">
-          <div className="break-words text-sm leading-6 text-gray-700 dark:text-gray-200">
+          <div className="wrap-break-word text-sm leading-6 text-gray-700 dark:text-gray-200">
             {!isStacked && word.trans.length <= MAX_MEANING_LINES
               ? word.trans.map((line, i) => (
                   <p key={i}>
@@ -201,7 +201,7 @@ function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
 
   const isHidden = isCovered && !isShown
   return (
-    <div ref={cellRef} tabIndex={-1} className="relative min-w-0 focus:outline-none">
+    <div ref={cellRef} tabIndex={-1} className="relative min-w-0 focus:outline-hidden">
       <div className={isHidden ? 'invisible opacity-0' : 'opacity-100 motion-safe:transition-opacity motion-safe:duration-200'}>
         {children}
       </div>
@@ -217,7 +217,7 @@ function Cell({ isCurrent, isCovered, label, onShow, children }: CellProps) {
             onShow?.()
           }}
           // The bar is as high as the word, and a click anywhere in the cell shows it.
-          className="group/cover absolute inset-0 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+          className="group/cover absolute inset-0 rounded-md focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400"
         >
           <span
             className={`absolute inset-x-0 top-0.5 h-5 rounded-[5px] transition-colors ${

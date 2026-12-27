@@ -82,11 +82,11 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
           className={`min-w-0 flex-1 rounded-md py-2.5 text-left active:bg-gray-50 dark:active:bg-gray-800/60 ${FOCUS_RING}`}
         >
           <span className="flex flex-wrap items-baseline gap-x-2.5">
-            <span className="min-w-0 break-words font-mono text-[17px] leading-snug text-gray-900 dark:text-gray-100">{name}</span>
+            <span className="min-w-0 wrap-break-word font-mono text-[17px] leading-snug text-gray-900 dark:text-gray-100">{name}</span>
             <span className="text-[13px] tabular-nums text-gray-500 dark:text-gray-400">{value}</span>
           </span>
           <span
-            className={`mt-0.5 block break-words text-sm leading-snug text-gray-600 dark:text-gray-300 ${isExpanded ? '' : 'line-clamp-2'}`}
+            className={`mt-0.5 block wrap-break-word text-sm leading-snug text-gray-600 dark:text-gray-300 ${isExpanded ? '' : 'line-clamp-2'}`}
           >
             {meaning}
           </span>
@@ -105,19 +105,19 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
   return (
     // The line over a row is straight and as wide as the text. Only the colour under the pointer has round corners.
     <li className="relative py-px before:absolute before:inset-x-2.5 before:top-0 before:h-px before:bg-gray-200 dark:before:bg-gray-800">
-      <div className="relative flex min-h-[3rem] items-center gap-4 rounded-md py-1.5 pl-2.5 pr-1 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800">
+      <div className="relative flex min-h-12 items-center gap-4 rounded-md py-1.5 pl-2.5 pr-1 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800">
         <span className="flex w-1/4 min-w-0 shrink-0 items-center gap-1">
           {open ? (
             <button
               type="button"
               aria-label={open.label}
               onClick={open.onClick}
-              className="min-w-0 break-words rounded-md text-left font-mono text-base text-gray-900 after:absolute after:inset-0 after:rounded-md focus:outline-none focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-indigo-400 dark:text-gray-100"
+              className="min-w-0 wrap-break-word rounded-md text-left font-mono text-base text-gray-900 after:absolute after:inset-0 after:rounded-md focus:outline-hidden focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-indigo-400 dark:text-gray-100"
             >
               {name}
             </button>
           ) : (
-            <span className="min-w-0 break-words font-mono text-base text-gray-900 dark:text-gray-100">{name}</span>
+            <span className="min-w-0 wrap-break-word font-mono text-base text-gray-900 dark:text-gray-100">{name}</span>
           )}
           <button
             type="button"
@@ -129,7 +129,7 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
             <IconVolume className="h-[18px] w-[18px]" />
           </button>
         </span>
-        <span className="line-clamp-2 min-w-0 flex-1 break-words text-sm text-gray-600 dark:text-gray-300">{meaning}</span>
+        <span className="line-clamp-2 min-w-0 flex-1 wrap-break-word text-sm text-gray-600 dark:text-gray-300">{meaning}</span>
         <span className="line-clamp-2 w-36 shrink-0 text-right text-sm text-gray-500 dark:text-gray-400 max-lg:w-24 max-md:hidden">
           {note}
         </span>

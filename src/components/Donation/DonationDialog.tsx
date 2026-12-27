@@ -176,7 +176,7 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
               <Dialog.Panel
                 ref={panelRef}
                 tabIndex={-1}
-                className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl focus:outline-none dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]"
+                className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl focus:outline-hidden dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]"
               >
                 {donation.isThanks ? (
                   <Thanks stats={stats} reason={reason} onSave={() => record('save-card')} onClose={onClose} />
@@ -220,7 +220,7 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
                                       checked
                                         ? 'bg-[#FFC94D] text-[#3a2a00]'
                                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                                    } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-base font-semibold transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
+                                    } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-base font-semibold transition-colors duration-150 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
                                   }
                                 >
                                   {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
@@ -234,7 +234,7 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
                         ) : (
                           <div className="flex items-center justify-between gap-3">
                             <p className="text-[15px] leading-6 text-gray-600 dark:text-gray-300">{amountText}</p>
-                            <button type="button" className={`-mr-3.5 !h-11 shrink-0 ${GHOST_BUTTON}`} onClick={onChangeAmount}>
+                            <button type="button" className={`-mr-3.5 h-11! shrink-0 ${GHOST_BUTTON}`} onClick={onChangeAmount}>
                               {t('donate.changeAmount')}
                             </button>
                           </div>
@@ -253,22 +253,22 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
                             isTouchDevice ? '[@media(max-height:480px)]:static' : ''
                           }`}
                         >
-                          <button type="button" className={`-ml-3.5 !h-10 ${GHOST_BUTTON}`} onClick={onClose}>
+                          <button type="button" className={`-ml-3.5 h-10! ${GHOST_BUTTON}`} onClick={onClose}>
                             {t(scene ? 'donate.later' : 'common.close')}
                           </button>
                           {donation.hasPicture && (
-                            <button type="button" className={`!h-10 ${GHOST_BUTTON}`} onClick={donation.openPicture}>
+                            <button type="button" className={`h-10! ${GHOST_BUTTON}`} onClick={donation.openPicture}>
                               {t('donate.openCard')}
                             </button>
                           )}
                           {donation.offersMute && (
-                            <button type="button" className={`!h-10 ${GHOST_BUTTON}`} onClick={donation.onMute}>
+                            <button type="button" className={`h-10! ${GHOST_BUTTON}`} onClick={donation.onMute}>
                               {t('donate.mute', { days: RULES.muteDays })}
                             </button>
                           )}
                           <button
                             type="button"
-                            className={`ml-auto !h-10 !rounded-[10px] !px-5 !text-[15px] dark:!bg-gray-700 dark:hover:!bg-gray-600 ${SECONDARY_BUTTON}`}
+                            className={`ml-auto h-10! rounded-[10px]! px-5! text-[15px]! dark:bg-gray-700! dark:hover:bg-gray-600! ${SECONDARY_BUTTON}`}
                             onClick={donation.onConfirm}
                           >
                             {t('donate.confirm')}

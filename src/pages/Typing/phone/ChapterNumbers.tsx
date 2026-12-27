@@ -34,7 +34,7 @@ export default function ChapterNumbers({ actions, tip, toast }: ChapterNumbersPr
         </div>
       }
     >
-      <div className="min-w-0 text-right text-[13px] leading-[17px] text-gray-500 [text-wrap:balance] dark:text-gray-400">
+      <div className="min-w-0 text-right text-[13px] leading-[17px] text-gray-500 text-balance dark:text-gray-400">
         <div role="status">{tip}</div>
         {!tip && (
           <p data-testid="chapter-numbers" className="whitespace-nowrap tabular-nums">

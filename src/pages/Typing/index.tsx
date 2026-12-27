@@ -284,7 +284,7 @@ const App: React.FC = () => {
         <div className="relative flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
           {sidebar}
           <PageContent className="relative flex w-full flex-1 flex-col items-center" isReady={isAllKnown || !isLoading || !!error}>
-            <div className="flex w-full flex-grow items-center justify-center">
+            <div className="flex w-full grow items-center justify-center">
               {isAllKnown ? (
                 <AllKnown key={currentChapter} total={chapterWords.length} />
               ) : isLoading && error ? (

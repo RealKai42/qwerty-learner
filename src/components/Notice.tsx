@@ -24,7 +24,7 @@ export default function Notice() {
   return createPortal(
     <div
       role="alert"
-      className="pointer-events-none fixed inset-x-0 bottom-28 z-[60] flex justify-center px-4"
+      className="pointer-events-none fixed inset-x-0 bottom-28 z-60 flex justify-center px-4"
       // Not a click outside of the dialog, which would close it.
       onPointerDown={(e) => e.stopPropagation()}
     >
@@ -34,7 +34,7 @@ export default function Notice() {
           type="button"
           onClick={() => setNotice(null)}
           aria-label={t('common.close')}
-          className="shrink-0 rounded-md p-1.5 text-gray-300 hover:bg-white/10 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+          className="shrink-0 rounded-md p-1.5 text-gray-300 hover:bg-white/10 hover:text-white focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400"
         >
           <IconX className="h-4 w-4" />
         </button>

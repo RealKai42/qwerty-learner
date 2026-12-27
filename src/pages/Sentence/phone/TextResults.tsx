@@ -54,12 +54,12 @@ export default function TextResults(props: TextResultsProps) {
     >
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-3 pt-4">
         <div className="flex items-start gap-2">
-          <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 [text-wrap:balance] dark:text-gray-100">
+          <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 text-balance dark:text-gray-100">
             {title}
           </h2>
           {shareSource && <ShareResultButton source={shareSource} isIcon className={PHONE_ICON_BUTTON} />}
         </div>
-        <p className="mt-0.5 break-words text-sm text-gray-500 dark:text-gray-400">{place}</p>
+        <p className="mt-0.5 wrap-break-word text-sm text-gray-500 dark:text-gray-400">{place}</p>
         {facts.length > 0 && (
           <dl className="mt-4 flex justify-between gap-2 pr-2">
             {facts.map(({ value, name, before }) => (
@@ -92,13 +92,13 @@ export default function TextResults(props: TextResultsProps) {
         <SupportButton />
       </div>
       <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
-        <div className="grid grid-cols-2 gap-2.5 low:flex low:[&>*]:flex-1">
+        <div className="grid grid-cols-2 gap-2.5 low:flex low:*:flex-1">
           {others.map(({ text, onClick }, i) => (
             <button
               key={text}
               type="button"
               onClick={onClick}
-              className={`${PHONE_BUTTON} !h-12 !text-[15px] ${others.length % 2 === 1 && i === others.length - 1 ? 'col-span-2' : ''}`}
+              className={`${PHONE_BUTTON} h-12! text-[15px]! ${others.length % 2 === 1 && i === others.length - 1 ? 'col-span-2' : ''}`}
             >
               <span className="truncate">{text}</span>
             </button>
@@ -123,7 +123,7 @@ function TroubleWordRow({ word, count, isPeeked, known }: TroubleWord & { known?
     <li className="flex items-center gap-1 py-2.5">
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-baseline gap-x-2.5">
-          <p lang="en" translate="no" className={`min-w-0 break-words font-mono text-[17px] leading-snug ${count > 0 ? UNTYPED : TYPED}`}>
+          <p lang="en" translate="no" className={`min-w-0 wrap-break-word font-mono text-[17px] leading-snug ${count > 0 ? UNTYPED : TYPED}`}>
             {word}
           </p>
           <p className="text-sm text-gray-500 dark:text-gray-400">

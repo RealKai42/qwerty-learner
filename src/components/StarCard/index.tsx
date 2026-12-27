@@ -58,13 +58,13 @@ export default function StarCard() {
         {isCounting ? (
           <div className="mt-6 flex w-full flex-col items-center gap-4">
             <div className="flex max-w-full items-center text-sm">
-              <div className="flex h-7 min-w-[12rem] items-center justify-between rounded-full bg-gray-100 pl-5 text-black dark:bg-zinc-900 dark:text-white">
+              <div className="flex h-7 min-w-48 items-center justify-between rounded-full bg-gray-100 pl-5 text-black dark:bg-zinc-900 dark:text-white">
                 <div className="flex-0 min-w-0 overflow-hidden text-ellipsis whitespace-nowrap">{`${
                   location.hostname
                 }${location.pathname.replace(/\/$/, '')}`}</div>
-                <IconStarOutline className="ml-4 mr-2 h-4 w-4 flex-shrink-0 text-neutral-400" />
+                <IconStarOutline className="ml-4 mr-2 h-4 w-4 shrink-0 text-neutral-400" />
               </div>
-              <div className="flex flex-shrink-0 items-center">
+              <div className="flex shrink-0 items-center">
                 <div className="ml-0.5">👈</div>
                 <IconStar className="h-4 w-4 text-indigo-600" />
                 <div className="ml-1 text-gray-600 dark:text-gray-300">点亮它！</div>
@@ -77,7 +77,7 @@ export default function StarCard() {
         ) : (
           <div className="flex pb-0 pt-6">
             <button
-              className="rounded-lg bg-indigo-600 px-6 py-2 text-lg text-white transition-colors duration-300 focus:outline-none"
+              className="rounded-lg bg-indigo-600 px-6 py-2 text-lg text-white transition-colors duration-300 focus:outline-hidden"
               type="button"
               onClick={onClickWantStar}
               title="我想收藏"

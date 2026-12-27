@@ -41,7 +41,7 @@ export function WordBookButton({ isSaved, onToggle }: WordBookButtonProps) {
       }}
       aria-label={t(isSaved ? 'wordBook.remove' : 'wordBook.add')}
       aria-pressed={isSaved}
-      className={`${ICON_BUTTON} ${isSaved ? '!text-indigo-600 dark:!text-indigo-300' : ''}`}
+      className={`${ICON_BUTTON} ${isSaved ? 'text-indigo-600! dark:text-indigo-300!' : ''}`}
     >
       {isSaved ? <IconBookmarkFilled className="h-[18px] w-[18px]" /> : <IconBookmark className="h-[18px] w-[18px]" />}
     </button>

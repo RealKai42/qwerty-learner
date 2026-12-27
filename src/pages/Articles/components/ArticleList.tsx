@@ -34,7 +34,7 @@ import { useNavigate } from 'react-router-dom'
 const LEVELS = [1, 2, 3] as const
 const HEADING = 'text-[15px] font-semibold text-gray-900 dark:text-gray-100'
 const ROW =
-  '-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
+  '-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
 
 /** An article can be in two lists, with a row in each. */
 type RowList = 'pick' | 'other'
@@ -275,7 +275,7 @@ function List({ data, onOpen }: ListProps) {
         ref={scrollRef}
         data-scroll
         tabIndex={-1}
-        className="scroll-fade -mx-2 mt-1 min-h-0 flex-1 overflow-y-auto px-2 outline-none"
+        className="scroll-fade -mx-2 mt-1 min-h-0 flex-1 overflow-y-auto px-2 outline-hidden"
         onKeyDown={onKeyDown}
       >
         <div ref={listRef} className="w-full max-w-2xl pb-10">
@@ -334,7 +334,7 @@ function List({ data, onOpen }: ListProps) {
               {list.ownCount > shownOwn.length && (
                 <button
                   type="button"
-                  className="mt-1 rounded px-2 py-2 text-sm text-indigo-600 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
+                  className="mt-1 rounded-sm px-2 py-2 text-sm text-indigo-600 hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
                   onClick={list.showAllOwn}
                 >
                   {t('article.showAll', { total: list.ownCount })}
@@ -366,7 +366,7 @@ function List({ data, onOpen }: ListProps) {
                       key={value}
                       type="button"
                       aria-pressed={value === kind}
-                      className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
+                      className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
                         value === kind
                           ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
                           : 'text-gray-500 dark:text-gray-400'

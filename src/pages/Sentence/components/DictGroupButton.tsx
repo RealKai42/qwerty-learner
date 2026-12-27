@@ -34,10 +34,10 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
         <NavLink className={CHIP} to="/gallery" state={nextPageState}>
-          <span className="flex min-w-0 max-w-[9rem] whitespace-pre lg:max-w-[16rem]">
+          <span className="flex min-w-0 max-w-36 whitespace-pre lg:max-w-[16rem]">
             <span className="min-w-0 truncate">{set}</span>
             {volume && <span className="shrink-0">{volume}</span>}
-            {note && <span className="hidden min-w-0 shrink-[99] truncate md:block">{note}</span>}
+            {note && <span className="hidden min-w-0 shrink-99 truncate md:block">{note}</span>}
           </span>
           <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
         </NavLink>
@@ -51,7 +51,7 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
               <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
             </Listbox.Button>
             <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-              <Listbox.Options className={`listbox-options z-30 !max-h-[60vh] ${dictionary.sections ? 'w-72' : 'w-52'}`}>
+              <Listbox.Options className={`listbox-options z-30 max-h-[60vh]! ${dictionary.sections ? 'w-72' : 'w-52'}`}>
                 {book.groups.map((words, index) => {
                   const chapter = book.sentences.get(words[0])?.chapter ?? 0
                   return (

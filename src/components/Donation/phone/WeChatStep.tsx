@@ -67,7 +67,7 @@ export default function WeChatStep({ amount, onClose, onDrawn, onSaved, others }
       <SheetHeader title={isCustom ? t('donate.phone.payWithWeChat') : t('donate.phone.weChatTitle', { amount })} onClose={onClose} />
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-gutter pt-2 low:flex low:gap-6">
         <div className="mx-auto w-[min(13.25rem,38dvh)] shrink-0 overflow-hidden rounded-2xl border border-gray-200 bg-white low:mx-0 low:w-[min(12rem,50dvh)] dark:border-transparent">
-          <div className="flex aspect-[1210/1260] items-center justify-center">
+          <div className="flex aspect-1210/1260 items-center justify-center">
             {code && (
               <img
                 ref={imageRef}
@@ -116,7 +116,7 @@ export default function WeChatStep({ amount, onClose, onDrawn, onSaved, others }
             {t('donate.phone.saveCode')}
           </button>
         )}
-        <div className="mt-1 flex justify-center gap-2 low:mt-0 low:gap-0 [&>*]:flex-1">{others}</div>
+        <div className="mt-1 flex justify-center gap-2 low:mt-0 low:gap-0 *:flex-1">{others}</div>
       </div>
     </>
   )

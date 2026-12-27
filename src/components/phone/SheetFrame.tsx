@@ -81,7 +81,7 @@ export default function SheetFrame(props: SheetFrameProps) {
               ref={setPanel}
               tabIndex={-1}
               onClickCapture={onClick}
-              className={`relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-white text-gray-900 focus:outline-none wide:rounded-b-2xl dark:bg-gray-900 dark:text-gray-100 ${className}`}
+              className={`relative mx-auto flex min-h-0 w-full max-w-lg flex-col overflow-clip rounded-t-2xl bg-white text-gray-900 focus:outline-hidden wide:rounded-b-2xl dark:bg-gray-900 dark:text-gray-100 ${className}`}
             >
               <span
                 aria-hidden

@@ -754,7 +754,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
             ))}
           </div>
         </div>
-        <div ref={detailsRef} className="flex min-h-[2rem] items-center justify-center gap-1.5">
+        <div ref={detailsRef} className="flex min-h-8 items-center justify-center gap-1.5">
           {phoneticConfig.isOpen && <Phonetic word={word} />}
           {pronunciationIsOpen && (
             <WordPronunciationIcon

@@ -18,7 +18,7 @@ import IconWords from '~icons/tabler/letter-case'
 import IconNotebook from '~icons/tabler/notebook'
 
 const ITEM =
-  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
+  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
 const ITEM_OFF = 'text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100'
 const ITEM_ON = 'font-semibold text-gray-900 dark:text-gray-100'
 const ICON = 'h-5 w-5 shrink-0'
@@ -75,7 +75,7 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const seenReview = useAtomValue(seenReviewAtom)
 
   return (
-    <div className="absolute inset-y-0 left-0 z-20 flex w-12 flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 [scrollbar-width:none] lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
+    <div className="absolute inset-y-0 left-0 z-20 flex w-12 flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 scrollbar-none lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
       <nav aria-label={t('sentence.switch.label')} className="flex w-full shrink-0 flex-col gap-1">
         {PRACTICES.map(({ name, path, Icon, preload }) => (
           <SidebarLink

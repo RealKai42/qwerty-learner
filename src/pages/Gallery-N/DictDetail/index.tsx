@@ -120,7 +120,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
       {previous && (
         <button
           type="button"
-          className={`!gap-1 !px-2 ${GHOST_BUTTON}`}
+          className={`gap-1! px-2! ${GHOST_BUTTON}`}
           title={getDictionaryName(previous.dictionary)}
           onClick={() => onOpen(previous.dictionary.id)}
         >
@@ -131,7 +131,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
       {next && (
         <button
           type="button"
-          className={`!gap-1 !px-2 ${GHOST_BUTTON}`}
+          className={`gap-1! px-2! ${GHOST_BUTTON}`}
           title={getDictionaryName(next.dictionary)}
           onClick={() => onOpen(next.dictionary.id)}
         >

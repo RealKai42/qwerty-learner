@@ -26,7 +26,7 @@ export function ArticleNameButton({ article, onLeave }: { article: Article; onLe
           onLeave()
         }}
       >
-        <span className="max-w-[9rem] truncate lg:max-w-[16rem]">{name}</span>
+        <span className="max-w-36 truncate lg:max-w-[16rem]">{name}</span>
         <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
       </button>
     </Tooltip>
@@ -53,7 +53,7 @@ export function PartButton({ article, results, index, onChange }: PartButtonProp
           <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 md:block" />
         </Listbox.Button>
         <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-          <Listbox.Options className="listbox-options z-30 !max-h-[60vh] w-80">
+          <Listbox.Options className="listbox-options z-30 max-h-[60vh]! w-80">
             {starts.map((start, part) => (
               <Listbox.Option key={start} value={part}>
                 {({ selected }) => (

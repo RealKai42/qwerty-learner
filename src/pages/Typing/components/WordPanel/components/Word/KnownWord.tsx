@@ -70,7 +70,7 @@ function KnownWord(props: KnownWordProps) {
         }}
         aria-label={label}
         aria-pressed={isKnown}
-        className={`${ICON_BUTTON} ${isKnown ? '!text-indigo-600 dark:!text-indigo-300' : ''}`}
+        className={`${ICON_BUTTON} ${isKnown ? 'text-indigo-600! dark:text-indigo-300!' : ''}`}
       >
         {isKnown ? <IconCheckFilled className="h-[18px] w-[18px]" /> : <IconCheck className="h-[18px] w-[18px]" />}
       </button>

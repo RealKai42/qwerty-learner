@@ -34,8 +34,8 @@ const GalleryPage: React.FC = () => {
         </Tooltip>
       </Header>
       <div className="mb-auto mt-auto flex w-auto space-x-4 overflow-y-auto">
-        <div className="flex flex-col space-y-2 overflow-y-auto rounded-lg bg-indigo-50 p-6 dark:bg-slate-800">
-          <h2 className="text-shadow sticky top-0 z-10 mb-2 text-lg font-bold text-gray-700 dark:text-white dark:text-opacity-70">
+        <div className="flex flex-col space-y-2 overflow-y-auto rounded-lg bg-indigo-50 p-6 dark:bg-gray-800">
+          <h2 className="text-shadow sticky top-0 z-10 mb-2 text-lg font-bold text-gray-700 dark:text-white/70">
             词典选择
           </h2>
           <div className="customized-scrollbar overflow-y-auto">
@@ -44,8 +44,8 @@ const GalleryPage: React.FC = () => {
             ))}
           </div>
         </div>
-        <div className="flex flex-col overflow-y-auto rounded-lg bg-indigo-50 p-6 dark:bg-slate-800">
-          <h2 className="text-shadow sticky top-0 z-10 mb-4 text-lg font-bold text-gray-700 dark:text-white dark:text-opacity-70">
+        <div className="flex flex-col overflow-y-auto rounded-lg bg-indigo-50 p-6 dark:bg-gray-800">
+          <h2 className="text-shadow sticky top-0 z-10 mb-4 text-lg font-bold text-gray-700 dark:text-white/70">
             章节选择
           </h2>
           <div className="customized-scrollbar overflow-y-auto">

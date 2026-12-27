@@ -120,7 +120,7 @@ export default function InputStep({ text, notes, onNotes, onChange, onNext }: In
         onKeyDown={(event) => {
           if (event.key === 'Enter' && (event.metaKey || event.ctrlKey) && hasText) onNext()
         }}
-        className={`mt-3 min-h-[12rem] w-full flex-1 resize-none rounded-lg border bg-white px-4 py-3 font-mono text-sm leading-6 text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:bg-gray-900 dark:text-gray-100 dark:placeholder:text-gray-500 ${
+        className={`mt-3 min-h-48 w-full flex-1 resize-none rounded-lg border bg-white px-4 py-3 font-mono text-sm leading-6 text-gray-900 placeholder:text-gray-400 focus:outline-hidden focus:ring-2 focus:ring-indigo-400 dark:bg-gray-900 dark:text-gray-100 dark:placeholder:text-gray-500 ${
           isOver ? 'border-indigo-400 ring-2 ring-indigo-400' : 'border-gray-200 dark:border-gray-700'
         }`}
       />

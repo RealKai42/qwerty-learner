@@ -133,13 +133,13 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           </>
         )}
       </div>
-      <div className="flex w-full flex-grow flex-col items-center justify-center">
+      <div className="flex w-full grow flex-col items-center justify-center">
         {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? onBrowse : undefined} />}
         {currentWord && (
           <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
             {!isTyping && (
               <div className="absolute flex h-full w-full justify-center">
-                <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-sm dark:bg-gray-900/60">
+                <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-xs dark:bg-gray-900/60">
                   <p className="w-full select-none text-center text-lg text-gray-600 dark:text-gray-200">
                     {t(hasStarted ? 'practice.continue' : 'practice.start')}
                   </p>

@@ -48,7 +48,7 @@ function DeletedDictionaries() {
   if (deleted.length === 0) return null
   return (
     <details className="pt-6 text-sm">
-      <summary className="w-max cursor-pointer rounded text-gray-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-400">
+      <summary className="w-max cursor-pointer rounded-sm text-gray-500 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-400">
         {t('gallery.deletedDicts', { total: deleted.length })}
       </summary>
       <ul className="mt-2 max-w-md">

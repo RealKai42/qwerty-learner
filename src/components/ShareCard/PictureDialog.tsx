@@ -44,7 +44,7 @@ type PictureDialogProps<T extends string> = {
 }
 
 const THUMB_WIDTH = 57
-export const LARGE = 'h-9 !px-4'
+export const LARGE = 'h-9 px-4!'
 
 function Thumb({ card, assets }: { card: Card; assets: Assets }) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -144,7 +144,7 @@ export default function PictureDialog<T extends string>({
                 </button>
 
                 {/* In a low window, the picture gives way, so that the buttons stay on the screen. */}
-                <div className="mx-auto flex aspect-[3/4] h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-22rem))] dark:bg-gray-700">
+                <div className="mx-auto flex aspect-3/4 h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-22rem))] dark:bg-gray-700">
                   {shown ? (
                     <img
                       src={shown.url}
@@ -170,7 +170,7 @@ export default function PictureDialog<T extends string>({
                   ref={groupRef}
                   role="group"
                   aria-label={groupLabel}
-                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter [&::-webkit-scrollbar]:hidden"
+                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 scrollbar-none phone:-mx-gutter phone:px-gutter [&::-webkit-scrollbar]:hidden"
                 >
                   {assets &&
                     options.map(({ id, name, card }) => (
@@ -179,7 +179,7 @@ export default function PictureDialog<T extends string>({
                         type="button"
                         aria-pressed={id === selected}
                         onClick={() => onSelect(id)}
-                        className={`group shrink-0 whitespace-nowrap rounded-md text-[11.5px] leading-[18px] first:ml-auto last:mr-auto focus:outline-none ${
+                        className={`group shrink-0 whitespace-nowrap rounded-md text-[11.5px] leading-[18px] first:ml-auto last:mr-auto focus:outline-hidden ${
                           id === selected ? 'font-medium text-gray-900 dark:text-gray-100' : 'text-gray-500 dark:text-gray-400'
                         }`}
                       >
@@ -238,7 +238,7 @@ export default function PictureDialog<T extends string>({
                   )}
                   {children}
                 </div>
-                <p role="status" className="mt-2 min-h-[1.25rem] text-center text-[13px] text-gray-500 dark:text-gray-400">
+                <p role="status" className="mt-2 min-h-5 text-center text-[13px] text-gray-500 dark:text-gray-400">
                   {copyState === 'failed'
                     ? t('share.copyFailed')
                     : shown &&

@@ -17,7 +17,7 @@ export function AboutHeader({ className, children }: PropsWithChildren<{ classNa
       className={`flex h-14 items-center gap-2.5 bg-white dark:bg-gray-900 phone:sticky phone:top-0 phone:z-10 phone:h-[calc(3.5rem+env(safe-area-inset-top))] phone:pt-[env(safe-area-inset-top)] md:h-16 ${className}`}
     >
       <img src={logo} className="h-[30px] w-[30px]" alt="" />
-      <span className="whitespace-nowrap font-semibold phone:max-[350px]:hidden">Qwerty Learner</span>
+      <span className="whitespace-nowrap font-semibold max-[350px]:phone:hidden">Qwerty Learner</span>
       <div className="-mr-2.5 ml-auto flex items-center gap-2 max-[340px]:gap-0 min-[601px]:mr-0">
         {children}
         {!isPhone && (

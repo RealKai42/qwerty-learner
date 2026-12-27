@@ -98,7 +98,7 @@ function List({ data }: { data: ArticleListData }) {
           <span className="min-w-0 flex-1">
             <span
               translate={text ? 'no' : undefined}
-              className="line-clamp-2 break-words text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
+              className="line-clamp-2 wrap-break-word text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
             >
               {name}
             </span>
@@ -125,7 +125,7 @@ function List({ data }: { data: ArticleListData }) {
   const renderMore = (item: ArticleItem) => (
     <button
       type="button"
-      className={`${PHONE_ICON_BUTTON} -mr-3 min-w-[2.75rem]`}
+      className={`${PHONE_ICON_BUTTON} -mr-3 min-w-11`}
       aria-label={t('article.more', { name: item.name })}
       onClick={() => setChosen(item)}
     >
@@ -141,7 +141,7 @@ function List({ data }: { data: ArticleListData }) {
           scrollRef(element)
         }}
         tabIndex={-1}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-none"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-hidden"
       >
         <ArticleSearchInput
           query={query}
@@ -180,7 +180,7 @@ function List({ data }: { data: ArticleListData }) {
                   <span className="min-w-0 flex-1">
                     <span
                       translate={last.text ? 'no' : undefined}
-                      className="line-clamp-2 break-words text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
+                      className="line-clamp-2 wrap-break-word text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
                     >
                       {last.name}
                     </span>
@@ -231,14 +231,14 @@ function List({ data }: { data: ArticleListData }) {
               <div
                 role="group"
                 aria-label={t('article.kind')}
-                className="-mx-column flex gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                className="-mx-column flex gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] scrollbar-none [&::-webkit-scrollbar]:hidden"
               >
                 {kinds.map((value) => (
                   <button
                     key={value}
                     type="button"
                     aria-pressed={kind === value}
-                    className={`flex h-11 min-w-[2.75rem] shrink-0 items-center justify-center rounded-lg ${FOCUS_RING}`}
+                    className={`flex h-11 min-w-11 shrink-0 items-center justify-center rounded-lg ${FOCUS_RING}`}
                     onClick={() => list.setKind(value)}
                   >
                     <span className={toPill(kind === value)}>{t(`article.kinds.${value}`)}</span>
@@ -324,7 +324,7 @@ function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps) {
     <div className="mt-3 flex items-center rounded-xl border border-gray-200 dark:border-gray-700">
       <button
         type="button"
-        className={`flex min-h-[3rem] min-w-0 flex-1 items-center gap-2.5 rounded-xl px-3.5 py-2 text-left text-base text-gray-700 dark:text-gray-200 ${FOCUS_RING}`}
+        className={`flex min-h-12 min-w-0 flex-1 items-center gap-2.5 rounded-xl px-3.5 py-2 text-left text-base text-gray-700 dark:text-gray-200 ${FOCUS_RING}`}
         onClick={onOpen}
       >
         <IconClipboard className="h-5 w-5 shrink-0 text-gray-500 dark:text-gray-400" />
@@ -344,7 +344,7 @@ function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps) {
       {waiting && (
         <button
           type="button"
-          className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`}
+          className={`${PHONE_ICON_BUTTON} min-w-11`}
           aria-label={t('article.paste.discard')}
           onClick={() => onDiscard(waiting.draft)}
         >
@@ -378,7 +378,7 @@ function OwnArticleSheet({ item, onClose, onRestart, onDelete }: OwnArticleSheet
         <button type="button" className={PHONE_BUTTON} onClick={choose(onRestart)}>
           {t('article.restart')}
         </button>
-        <button type="button" className={`${PHONE_BUTTON} !text-red-600 dark:!text-red-400`} onClick={choose(onDelete)}>
+        <button type="button" className={`${PHONE_BUTTON} text-red-600! dark:text-red-400!`} onClick={choose(onDelete)}>
           {t('article.delete')}
         </button>
       </div>

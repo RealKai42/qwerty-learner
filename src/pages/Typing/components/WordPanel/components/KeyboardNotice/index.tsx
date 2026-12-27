@@ -16,13 +16,13 @@ export default function KeyboardNotice({ onBrowse }: { onBrowse?: () => void }) 
     <div className="flex max-w-lg flex-col items-center px-6 text-center">
       <IconKeyboard className="h-9 w-9 text-indigo-500 dark:text-indigo-400" aria-hidden />
       <h2 className="mt-2 text-xl font-semibold text-gray-900 dark:text-gray-100">{t('keyboard.title')}</h2>
-      <p className="mb-5 mt-1.5 text-gray-600 [text-wrap:balance] dark:text-gray-300">
+      <p className="mb-5 mt-1.5 text-gray-600 text-balance dark:text-gray-300">
         {t(canTypeOnScreen ? 'keyboard.detailWithScreen' : 'keyboard.detail')}
       </p>
       {canTypeOnScreen && (
         <button
           type="button"
-          className={`${PRIMARY_BUTTON} mb-2.5 !h-11 min-w-[15rem] !rounded-lg !px-5 !text-base`}
+          className={`${PRIMARY_BUTTON} mb-2.5 h-11! min-w-60 rounded-lg! px-5! text-base!`}
           onClick={() => setHasStartedOnPhone(true)}
         >
           {t('keyboard.onScreen')}
@@ -30,7 +30,7 @@ export default function KeyboardNotice({ onBrowse }: { onBrowse?: () => void }) 
       )}
       <CopyLink>
         {onBrowse && (
-          <button type="button" className={`${SECONDARY_BUTTON} !h-11 !rounded-lg !px-5 !text-base`} onClick={onBrowse}>
+          <button type="button" className={`${SECONDARY_BUTTON} h-11! rounded-lg! px-5! text-base!`} onClick={onBrowse}>
             {t('keyboard.browse')}
           </button>
         )}

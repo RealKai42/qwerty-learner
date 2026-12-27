@@ -67,7 +67,7 @@ export function RetypePicture() {
           key={label}
           className="flex items-center justify-between rounded-[14px] border border-gray-200 bg-white px-[18px] py-3.5 text-sm text-gray-500 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 md:px-6 md:py-5 md:text-[15px]"
         >
-          <span className="font-mono text-[29px] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-4xl">{word}</span>
+          <span className="font-mono text-[29px] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-4xl md:leading-10">{word}</span>
           {label}
         </li>
       ))}
@@ -194,7 +194,7 @@ export function ResultPicture() {
   return (
     <div className={`${PICTURE} px-3 pb-3.5 pt-5 text-center lg:p-6`}>
       <p className={PICTURE_TITLE}>CET-4 第 1 章</p>
-      <dl className="my-4 flex justify-center gap-2 [--panel-height:14.25rem] min-[360px]:[--panel-height:18rem] lg:my-5 lg:gap-4 lg:[--panel-height:22.5rem] max-[359px]:[&_dd]:!text-base">
+      <dl className="my-4 flex justify-center gap-2 [--panel-height:14.25rem] min-[360px]:[--panel-height:18rem] lg:my-5 lg:gap-4 lg:[--panel-height:22.5rem] max-[359px]:[&_dd]:text-base!">
         <RemarkRing value="97%" name="正确率" percentage={97} />
         <RemarkRing value="01:12" name="用时" />
         <RemarkRing value="57" name="WPM" />

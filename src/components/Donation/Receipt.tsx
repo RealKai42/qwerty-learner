@@ -10,7 +10,7 @@ function Rows({ rows }: { rows: [string, string][] }) {
         <div
           key={name}
           className={`flex justify-between gap-3 whitespace-nowrap tabular-nums ${
-            index > 0 ? 'phone:[@media(max-height:600px)]:hidden' : ''
+            index > 0 ? '[@media(max-height:600px)]:phone:hidden' : ''
           }`}
         >
           <dt className="text-gray-600">{name}</dt>
@@ -26,7 +26,7 @@ export default function Receipt({ words }: { words: number }) {
   const { t } = useTranslation()
   const text = (key: string) => t(`donate.reasons.receipt.${key}`, { words })
   return (
-    <div className="mx-auto w-[264px] big:w-[228px] [&:lang(en)]:w-[336px] big:[&:lang(en)]:w-[228px]">
+    <div className="mx-auto w-[264px] big:w-[228px] [&:lang(en)]:w-[336px] [&:lang(en)]:big:w-[228px]">
       <div className={`${styles.receipt} drop-shadow-[0_6px_10px_rgb(40_36_110/0.25)]`}>
         <div className={`${styles.paper} bg-white px-5 pb-4 pt-3 text-gray-900 big:pb-5 big:pt-4`}>
           <div className="flex items-baseline justify-between gap-3 whitespace-nowrap big:block">

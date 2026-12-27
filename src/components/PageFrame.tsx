@@ -104,7 +104,7 @@ export function EmptyMessage({ title, detail, onPractice, art }: EmptyMessagePro
           />
           <div
             aria-hidden
-            className="mb-2 hidden dark:block [@media(max-height:520px)]:!hidden"
+            className="mb-2 hidden dark:block [@media(max-height:520px)]:hidden!"
             dangerouslySetInnerHTML={{ __html: drawEmptyArt(art, true) }}
           />
         </>

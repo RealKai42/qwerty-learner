@@ -111,11 +111,11 @@ export default function AboutPage() {
       <main>
         <div className={WRAPPER}>
           <section className="pt-9 text-center md:pt-[76px]">
-            <h1 className={`text-[min(5.8vw,30px)] font-bold leading-[1.25] md:text-[42px] lg:text-[54px] ${PHRASES}`}>
+            <h1 className={`text-[min(5.8vw,30px)] font-bold leading-tight md:text-[42px] lg:text-[54px] ${PHRASES}`}>
               <Slogan />
             </h1>
             <p
-              className={`mb-6 mt-3 text-[17px] text-gray-600 [text-wrap:balance] dark:text-gray-300 md:mb-8 md:mt-[18px] md:text-xl ${PHRASES}`}
+              className={`mb-6 mt-3 text-[17px] text-gray-600 text-balance dark:text-gray-300 md:mb-8 md:mt-[18px] md:text-xl ${PHRASES}`}
             >
               免费，开源，打开就能用。
             </p>
@@ -217,7 +217,7 @@ export default function AboutPage() {
               {QUOTES.map(({ text, source }) => (
                 <li
                   key={text}
-                  className="mb-3 break-inside-avoid rounded-[14px] border border-gray-200 bg-white px-[22px] py-5 dark:border-gray-700 dark:bg-gray-800 md:mb-4 max-md:[&:nth-child(n+6)]:hidden"
+                  className="mb-3 break-inside-avoid rounded-[14px] border border-gray-200 bg-white px-[22px] py-5 dark:border-gray-700 dark:bg-gray-800 md:mb-4 max-md:nth-[n+6]:hidden"
                 >
                   <figure>
                     <blockquote className="text-[17px] leading-relaxed">{text}</blockquote>
@@ -226,7 +226,7 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
-            <p className={`mt-7 text-center text-[15px] text-gray-500 [text-wrap:balance] dark:text-gray-400 md:text-base ${PHRASES}`}>
+            <p className={`mt-7 text-center text-[15px] text-gray-500 text-balance dark:text-gray-400 md:text-base ${PHRASES}`}>
               V2EX 全站热搜，少数派首页推荐，GitCode G-Star 毕业项目
             </p>
           </div>

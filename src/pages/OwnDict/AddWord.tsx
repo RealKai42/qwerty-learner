@@ -14,7 +14,7 @@ const LOOK_UP_TIMEOUT = 4000
 const wait = (time: number) => new Promise<undefined>((resolve) => window.setTimeout(resolve, time))
 
 const FIELD =
-  'h-9 min-w-0 rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100'
+  'h-9 min-w-0 rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-hidden focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100'
 
 type AddWordProps = {
   dictId: string

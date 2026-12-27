@@ -29,7 +29,7 @@ const GRACE_TIME = 600
 const STRIP_BUTTON = `flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-gray-600 transition-colors hover:bg-white/60 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-white/10 dark:hover:text-gray-100 ${FOCUS_RING}`
 
 /** The buttons below the results are larger than the ones in the settings. */
-const LARGE = '!h-10 !px-5 !text-[15px]'
+const LARGE = 'h-10! px-5! text-[15px]!'
 
 /** The key that starts the practice is held a little longer, and its repeats are not letters of the first word. */
 function ignoreUntilKeyUp(code: string) {
@@ -143,7 +143,7 @@ const ResultScreen = () => {
         <div className="relative flex min-h-screen items-center justify-center p-4">
           <section
             aria-label={t('result.label')}
-            className="relative w-full max-w-4xl rounded-3xl bg-white px-9 pb-9 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40 [&:has([data-backup-line])]:[--line-below:3.5rem]"
+            className="relative w-full max-w-4xl rounded-3xl bg-white px-9 pb-9 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40 has-data-backup-line:[--line-below:3.5rem]"
           >
             <button
               type="button"
@@ -155,7 +155,7 @@ const ResultScreen = () => {
               <IconX className="h-5 w-5" />
             </button>
 
-            <h2 className="px-10 text-center text-[22px] leading-8 [text-wrap:balance]">
+            <h2 className="px-10 text-center text-[22px] leading-8 text-balance">
               {getDictionaryName(currentDictInfo)}{' '}
               {isReviewMode ? t('header.reviewMode') : !isDailyReview && getChapterName(currentDictInfo, currentChapter)}
               {isMissedPractice && ` · ${t('missedPractice.title')}`}
@@ -179,7 +179,7 @@ const ResultScreen = () => {
                 <RemarkRing value={`${state.timerData.wpm}`} name="WPM" />
               </dl>
 
-              <div className="ml-4 flex h-[--panel-height] min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
+              <div className="ml-4 flex h-(--panel-height) min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
                 {listedWords.length > 0 ? (
                   <ul className="customized-scrollbar flex min-h-0 flex-1 flex-wrap content-start gap-3 overflow-y-auto p-6">
                     {listedWords.map(({ word, wrongCount, isPeeked }, index) => (
@@ -191,7 +191,7 @@ const ResultScreen = () => {
                     <SummaryIcon className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
                   </div>
                 )}
-                <div className="flex min-h-[3rem] shrink-0 items-center gap-3 bg-indigo-200 py-2 pl-5 pr-2.5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
+                <div className="flex min-h-12 shrink-0 items-center gap-3 bg-indigo-200 py-2 pl-5 pr-2.5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
                   <p className="flex min-w-0 flex-1 items-center gap-2">
                     <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
                     <span className="flex flex-wrap items-baseline gap-x-2">
@@ -214,7 +214,7 @@ const ResultScreen = () => {
                     )}
                     <button
                       type="button"
-                      className={`ml-1 flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-white pl-2.5 pr-3 text-sm font-medium text-gray-800 shadow-sm transition-colors hover:text-amber-600 dark:bg-amber-400/10 dark:text-amber-100 dark:shadow-none dark:ring-1 dark:ring-inset dark:ring-amber-300/40 dark:hover:bg-amber-400/20 dark:hover:text-amber-50 ${FOCUS_RING}`}
+                      className={`ml-1 flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-white pl-2.5 pr-3 text-sm font-medium text-gray-800 shadow-xs transition-colors hover:text-amber-600 dark:bg-amber-400/10 dark:text-amber-100 dark:shadow-none dark:ring-1 dark:ring-inset dark:ring-amber-300/40 dark:hover:bg-amber-400/20 dark:hover:text-amber-50 ${FOCUS_RING}`}
                       onClick={(e) => {
                         recordOpenInfoPanelAction('donate', 'resultScreen')
                         setDonationDialog({ source: 'resultScreen' })

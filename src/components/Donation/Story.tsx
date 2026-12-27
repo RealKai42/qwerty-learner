@@ -94,17 +94,17 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
     >
       <div
         aria-hidden
-        className={`absolute inset-x-0 top-0 h-[var(--strip)] overflow-hidden min-[850px]:h-full`}
+        className={`absolute inset-x-0 top-0 h-(--strip) overflow-hidden min-[850px]:h-full`}
         style={{ '--top': `${top}px` } as CSSProperties}
       >
         <div
-          className="absolute inset-x-0 top-[var(--top)] h-[644px] min-[850px]:top-0 min-[850px]:h-full [&>svg]:h-full [&>svg]:w-full"
+          className="absolute inset-x-0 top-(--top) h-[644px] min-[850px]:top-0 min-[850px]:h-full [&>svg]:h-full [&>svg]:w-full"
           dangerouslySetInnerHTML={{ __html: art }}
         />
       </div>
 
       <div
-        className={`relative flex h-[var(--strip)] shrink-0 flex-col justify-end min-[850px]:order-2 min-[850px]:h-auto min-[850px]:px-8 ${
+        className={`relative flex h-(--strip) shrink-0 flex-col justify-end min-[850px]:order-2 min-[850px]:h-auto min-[850px]:px-8 ${
           hasReceipt ? '' : 'px-5 pb-3 min-[480px]:px-8 min-[850px]:pb-0'
         }`}
       >
@@ -147,7 +147,7 @@ export function StoryTitle({ title, className }: StoryTitleProps) {
   return (
     <Dialog.Title
       // Chinese only breaks after a comma or a space. WebKit does not break after the comma by itself.
-      className={`break-keep font-semibold leading-[1.35] [overflow-wrap:anywhere] [text-wrap:balance] ${className}`}
+      className={`break-keep font-semibold leading-[1.35] wrap-anywhere text-balance ${className}`}
     >
       {title.split('，').map((part, index) => (
         <Fragment key={index}>

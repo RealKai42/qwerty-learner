@@ -174,7 +174,7 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
         isWhole &&
         heading && (
           <>
-            <h1 translate="no" className="break-words text-[17px] font-semibold leading-snug text-gray-900 dark:text-gray-100">
+            <h1 translate="no" className="wrap-break-word text-[17px] font-semibold leading-snug text-gray-900 dark:text-gray-100">
               {heading}
             </h1>
             {library && <p className="text-[13px] text-gray-500 dark:text-gray-400">{getByline(library, i18n.language === 'en')}</p>}
