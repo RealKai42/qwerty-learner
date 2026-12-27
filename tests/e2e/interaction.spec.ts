@@ -49,7 +49,8 @@ test('Esc is for the page, not for the tooltip of a button', async ({ page }) =>
   await expect(page.getByRole('dialog')).toHaveCount(1)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
-  // The pointer is still over the button, which says what it does.
+  // The pointer comes back to the button, which says what it does.
+  await page.mouse.move(5, 5)
   await button.hover()
   await expect(page.locator('.tooltip')).toBeVisible()
   await page.keyboard.press('Escape')
