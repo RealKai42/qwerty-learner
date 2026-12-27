@@ -264,6 +264,43 @@ test('a removed dictionary does not change the place in the one before the last 
   expect((await readStorage(page, 'dictPlaces')).cet6.chapter).toBe(8)
 })
 
+test('someone who was in a dictionary that the site has removed goes on with CET-4', async ({ page }) => {
+  const errors: string[] = []
+  page.on('pageerror', (error) => errors.push(error.message))
+  const progress = { dictId: 'IELTS-oral-900', chapter: 3, index: 5, order: [] }
+  await setStorage(page, {
+    currentDict: 'IELTS-oral-900',
+    currentChapter: 3,
+    chapterProgress: progress,
+    dictPlaces: { cet4: { chapter: 6, progress: null, leftAt: 5000 }, 'IELTS-oral-900': { chapter: 3, progress, leftAt: 6000 } },
+    sentenceDict: { dictId: 'code-review-github', wordDictId: 'IELTS-oral-900' },
+  })
+  await page.goto('/sentences')
+  await expect(page.getByText(/CET-4/).first()).toBeVisible()
+  await page.goto('/gallery')
+  await expect(page.getByRole('button', { name: /^CET-4 四级/ }).first()).toBeVisible()
+  await page.goto('/')
+  await expect(page.getByRole('button', { name: '第 7 章' })).toBeVisible()
+  await expect.poll(() => readWord(page)).not.toBe('')
+  expect(await readStorage(page, 'currentDict')).toBe('cet4')
+  expect(errors).toEqual([])
+})
+
+test('a word list offers no way back to a removed dictionary', async ({ page }) => {
+  await setStorage(page, {
+    currentDict: 'word-book',
+    wordBookPractice: {
+      words: [
+        { name: 'cancel', trans: ['取消'], usphone: '', ukphone: '', language: 'en', languageCategory: 'en', dict: 'IELTS-oral-900' },
+      ],
+      previous: { dictId: 'IELTS-oral-900', chapter: 2, name: '雅思口语 900 句 第 3 章', progress: null },
+    },
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expect(page.getByText(/雅思口语/)).toHaveCount(0)
+})
+
 test('a finished chapter leads to the next one, except after the last', async ({ page }) => {
   const finishChapter = async () => {
     await expect.poll(() => readWord(page)).not.toBe('')

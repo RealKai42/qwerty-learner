@@ -22,7 +22,8 @@ export function useListPractice() {
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const navigate = useNavigate()
 
-  const previous = isPracticeListId(currentDictId) ? practice.previous : undefined
+  // A dictionary that the site does not have any more is no way back.
+  const previous = isPracticeListId(currentDictId) && (practice.previous?.dictId ?? '') in idDictionaryMap ? practice.previous : undefined
 
   const open = useCallback(
     (dictId: string, chapter: number, progress: ChapterProgress | null) => {

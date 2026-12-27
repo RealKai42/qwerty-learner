@@ -26,7 +26,8 @@ async function makeMistakes(page: Page, counts: number[]) {
 
 test('a long sentence stays inside the window', async ({ page }) => {
   await page.setViewportSize({ width: 1024, height: 720 })
-  await setStorage(page, { currentDict: 'IELTS-oral-900' })
+  const name = "I'm taking the IELTS test because I want to study overseas."
+  await page.route('**/dicts/CET4_T.json', (route) => route.fulfill({ json: [{ name, trans: ['我要参加雅思考试，因为我想出国留学。'] }] }))
   await page.goto('/')
   const letters = page.locator('[lang] span.font-mono')
   await expect(letters.first()).toBeVisible()

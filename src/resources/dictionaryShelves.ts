@@ -762,9 +762,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'IELTS9988wangyong',
           'IELTSKingLu807',
           'IELTSXDF7000',
-          'IELTS-oral-900',
           'ielts-phrases',
-          'ielts-toefl-writing-sentences',
           {
             name: '雅思 real 词汇',
             note: '按考过的次数分',
@@ -1063,7 +1061,7 @@ export const dictionaryTabs: DictionaryTab[] = [
       },
       {
         name: '短语 · 句型',
-        items: ['phrasal-verbs-core', 'golden-collocations', 'workplace-slack-email', 'authentic-spoken-sentences'],
+        items: ['phrasal-verbs-core', 'golden-collocations'],
       },
       {
         name: '词根词缀',
@@ -1098,9 +1096,6 @@ export const dictionaryTabs: DictionaryTab[] = [
           'coder',
           'ai-llm-agent',
           'modern-fullstack-cloud',
-          'code-review-github',
-          'tech-standup-meetings',
-          'tech-interview-system-design',
           'modern-dev-cli',
           'typescript-react-api',
           'linuxCommand',
