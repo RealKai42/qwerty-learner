@@ -392,12 +392,12 @@ export function parseWordList(text: string): ParsedList {
       const found = inOneCell
         ? inOneCell
         : isLoneMeaning
-        ? { name: '', trans: line, phone: '' }
-        : !cells
-        ? fromLine(part)
-        : isUnderHead
-        ? fromColumns(cells, headCells)
-        : fromCells(cells)
+          ? { name: '', trans: line, phone: '' }
+          : !cells
+            ? fromLine(part)
+            : isUnderHead
+              ? fromColumns(cells, headCells)
+              : fromCells(cells)
       found.name = normalizeName(found.name)
       const key = isExcelError(found.name) ? '' : found.name.toLowerCase()
       const first = key ? seen.get(key) : undefined

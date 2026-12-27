@@ -39,7 +39,7 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
       type="button"
       aria-label={t(isNext ? 'phone.nextWord' : 'phone.prevWord')}
       onClick={() => onStep(direction)}
-      className={`flex h-11 min-w-[2.75rem] max-w-[48%] items-center gap-2 rounded-lg px-2 text-gray-500 active:bg-gray-100 dark:text-gray-400 dark:active:bg-gray-800 ${
+      className={`flex h-11 max-w-[48%] min-w-11 items-center gap-2 rounded-lg px-2 text-muted-foreground active:bg-accent ${
         isNext ? 'flex-row-reverse text-right' : 'text-left'
       } ${FOCUS_RING}`}
     >

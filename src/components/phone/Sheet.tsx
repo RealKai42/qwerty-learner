@@ -1,6 +1,6 @@
 import SheetFrame from './SheetFrame'
 import { FOCUS_RING } from '@/components/ui/styles'
-import { Dialog } from '@headlessui/react'
+import { Dialog } from 'radix-ui'
 import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconX from '~icons/tabler/x'
@@ -39,7 +39,7 @@ export function SheetBody({ children, footer }: SheetBodyProps) {
         {children}
       </div>
       {footer && (
-        <div className="flex shrink-0 gap-2.5 border-t border-gray-200 px-gutter pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
+        <div className="flex shrink-0 gap-2.5 border-t border-border px-gutter pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
           {footer}
         </div>
       )}
@@ -52,13 +52,13 @@ type SheetHeaderProps = { title: string; titleClassName?: string; onClose: () =>
 export function SheetHeader({ title, titleClassName = 'py-2.5 text-[17px] font-semibold leading-6', onClose }: SheetHeaderProps) {
   const { t } = useTranslation()
   return (
-    <header className="flex shrink-0 items-start pl-gutter pr-[calc(var(--gutter)-12px)] pt-3">
-      <Dialog.Title className={`min-w-0 flex-1 break-words ${titleClassName}`}>{title}</Dialog.Title>
+    <header className="flex shrink-0 items-start pt-3 pr-[calc(var(--gutter)-12px)] pl-gutter">
+      <Dialog.Title className={`min-w-0 flex-1 wrap-break-word ${titleClassName}`}>{title}</Dialog.Title>
       <button
         type="button"
         onClick={onClose}
         aria-label={t('common.close')}
-        className={`flex h-11 w-11 items-center justify-center rounded-lg text-gray-500 active:bg-gray-100 dark:text-gray-400 dark:active:bg-gray-800 ${FOCUS_RING}`}
+        className={`flex h-11 w-11 items-center justify-center rounded-lg text-muted-foreground active:bg-accent ${FOCUS_RING}`}
       >
         <IconX className="h-5 w-5" />
       </button>

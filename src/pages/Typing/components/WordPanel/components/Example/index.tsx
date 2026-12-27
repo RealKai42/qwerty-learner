@@ -1,7 +1,7 @@
 import Tooltip from '@/components/Tooltip'
 import { useWordSource } from '@/components/WordBookButton'
 import { useFadeOnChange } from '@/components/ui/motion'
-import { ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { FOCUS_RING, ICON_BUTTON, PANEL, TEXT_LINK } from '@/components/ui/styles'
 import { fontSizeConfigAtom, isTextSelectableAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample, WordNote } from '@/typings'
@@ -33,7 +33,7 @@ export function useDictExample(dictId: string | undefined, wordName: string | un
   const exampleUrl = dictId ? getExampleUrl(dictId) : undefined
   const { data: examples } = useSWR(exampleUrl ?? null, examplesFetcher, { revalidateOnFocus: false })
   const key = wordName ? getWordLookupKey(wordName, notation) : undefined
-  const example = exampleUrl && wordName && key ? examples?.[key] ?? examples?.[wordName] : undefined
+  const example = exampleUrl && wordName && key ? (examples?.[key] ?? examples?.[wordName]) : undefined
   return { exampleUrl, examplesLoaded: examples !== undefined, example }
 }
 
@@ -48,7 +48,7 @@ export function useDictNote(dictId: string | undefined, wordName: string | undef
     },
   })
   const key = wordName ? getWordLookupKey(wordName, notation) : undefined
-  const note = notes && wordName && key ? notes[key] ?? notes[wordName] : undefined
+  const note = notes && wordName && key ? (notes[key] ?? notes[wordName]) : undefined
   return { notesUrl, notesLoaded: notes !== undefined, isLoading, note }
 }
 
@@ -97,7 +97,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
   return (
     <div
       ref={containerRef}
-      className={`mx-auto w-[42rem] max-w-full ${hasExamples ? 'min-h-[4.75em]' : 'min-h-[1.75em]'}`}
+      className={`mx-auto w-2xl max-w-full ${hasExamples ? 'min-h-[4.75em]' : 'min-h-[1.75em]'}`}
       style={{ fontSize: Math.min(translateFont, MAX_FONT_SIZE) }}
     >
       {showSentence && example ? (
@@ -110,7 +110,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
             showTrans={showTrans}
             isWordHidden={isWordHidden}
           />
-          <div className="absolute -right-10 -top-0.5 opacity-0 transition-opacity focus-within:opacity-100 group-hover:opacity-100 [@media(hover:none)]:opacity-100">
+          <div className="absolute -top-0.5 -right-10 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100 [@media(hover:none)]:opacity-100">
             {/* Reaches over the gap, so that the pointer can get to the button. */}
             <span aria-hidden="true" className="absolute inset-y-0 -left-3 w-3" />
             <button type="button" onClick={onHide} aria-label={t('example.hide')} title={t('example.hide')} className={ICON_BUTTON}>
@@ -162,26 +162,16 @@ export function ExampleText({
   return (
     <>
       {example.ja && !example.en ? (
-        <p
-          key={example.ja}
-          lang="ja"
-          translate="no"
-          className="text-[0.95em] leading-normal text-gray-600 phone:text-[1em] dark:text-gray-300"
-        >
+        <p key={example.ja} lang="ja" translate="no" className="text-[0.95em] leading-normal text-secondary-foreground phone:text-[1em]">
           {example.ja}
         </p>
       ) : (
         /* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */
-        <p
-          key={example.en}
-          lang="en"
-          translate="no"
-          className="text-[0.95em] leading-normal text-gray-600 phone:text-[1em] dark:text-gray-300"
-        >
+        <p key={example.en} lang="en" translate="no" className="text-[0.95em] leading-normal text-secondary-foreground phone:text-[1em]">
           <Sentence example={example} word={word} isWordHidden={isWordHidden} />
         </p>
       )}
-      <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 phone:text-[0.867em] dark:text-gray-400">
+      <p className="mt-0.5 text-[0.8em] leading-normal text-muted-foreground phone:text-[0.867em]">
         {showTrans && <span className="mr-2.5">{example.zh}</span>}
         <Source example={example} />
         {inlineNotes && showTrans && !isWordHidden && hasNotesDict && dictId && (
@@ -194,7 +184,7 @@ export function ExampleText({
               e.stopPropagation()
               onOpenNotes()
             }}
-            className="-my-3 ml-1 inline-flex min-h-[44px] items-center whitespace-nowrap rounded px-1.5 align-middle text-xs text-indigo-500 active:bg-indigo-50 dark:text-indigo-400 dark:active:bg-indigo-950/60"
+            className={`-my-3 ml-1 inline-flex min-h-11 items-center rounded-md px-1.5 align-middle text-xs whitespace-nowrap text-brand active:bg-brand-soft ${FOCUS_RING}`}
           >
             {t('example.notes')}
           </button>
@@ -210,9 +200,12 @@ function Sentence({ example, word, isWordHidden }: { example: WordExample; word:
     <>
       {splitAtWord(example.en, form).map(({ text, isWord }, index) => {
         if (!isWord) return text
-        if (isWordHidden) return <span key={index} className="mx-0.5 inline-block w-[4em] border-b border-current" />
+        if (isWordHidden)
+          return (
+            <span key={index} className={`mx-0.5 inline-block border-b border-current ${text.includes(' ') ? 'w-[5.5em]' : 'w-[4em]'}`} />
+          )
         return (
-          <strong key={index} className="font-semibold text-gray-900 dark:text-white">
+          <strong key={index} className="font-semibold text-foreground">
             {text}
           </strong>
         )
@@ -231,7 +224,7 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
           : t('example.aiDetail')
       }
       placement="bottom"
-      className="inline-block whitespace-nowrap text-xs phone:!text-[12px]"
+      className="inline-block text-xs whitespace-nowrap phone:text-[12px]!"
     >
       {tatoeba ? (
         <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>
@@ -244,7 +237,35 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
   )
 }
 
-/** Hover/focus popover pill on desktop that lazily loads /notes/ on demand and labels content as AI-generated. */
+/** What there is to say about a word. It can stand in a line of text, so it is made of nothing but `span`. */
+function StudyNotes({ note }: { note: WordNote }) {
+  const { t } = useTranslation()
+  const collocations = note.c ?? []
+  return (
+    <span className="block text-left text-[13px] leading-relaxed whitespace-normal text-secondary-foreground phone:text-[15px]">
+      {collocations.length > 0 && (
+        <>
+          <span className="block text-xs text-muted-foreground phone:text-[13px]">{t('example.collocations')}</span>
+          {collocations.map(([expression, meaning], index) => (
+            <span key={index} className="mt-1 flex flex-wrap items-baseline gap-x-2">
+              <span className="font-medium text-foreground">{expression}</span>
+              <span>{meaning}</span>
+            </span>
+          ))}
+        </>
+      )}
+      {note.m && (
+        <span className={`block ${collocations.length > 0 ? 'mt-2.5 border-t border-border pt-2.5' : ''}`}>
+          <span className="block text-xs text-muted-foreground phone:text-[13px]">{t('example.memoryTip')}</span>
+          <span className="mt-1 block">{note.m}</span>
+        </span>
+      )}
+      <span className="mt-2.5 block text-xs text-faint-foreground phone:text-[13px]">{t('example.notesAi')}</span>
+    </span>
+  )
+}
+
+/** On a computer, the notes come out under the pointer. They are only loaded then. */
 function StudyNotesBadge({ dictId, word, notation }: { dictId: string; word: string; notation?: string }) {
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
@@ -262,42 +283,17 @@ function StudyNotesBadge({ dictId, word, notation }: { dictId: string; word: str
   return (
     <span
       tabIndex={0}
-      className="relative ml-2 inline-block cursor-default whitespace-nowrap text-xs text-indigo-500/80 transition-colors hover:text-indigo-600 focus:outline-none phone:hidden dark:text-indigo-400/80 dark:hover:text-indigo-300"
+      className={`relative ml-2 inline-block cursor-default rounded-md text-xs whitespace-nowrap text-brand phone:hidden ${FOCUS_RING}`}
       onMouseEnter={show}
       onMouseLeave={() => setOpen(false)}
       onFocus={show}
       onBlur={() => setOpen(false)}
     >
-      <span className="rounded px-1 py-0.5 hover:bg-indigo-50 dark:hover:bg-indigo-950/60">{t('example.notes')}</span>
+      <span className="rounded-md px-1.5 py-0.5 transition-colors hover:bg-brand-soft">{t('example.notes')}</span>
       {open && note && (
-        <span className="pointer-events-none absolute left-1/2 top-full z-30 w-72 max-w-[calc(100vw-2rem)] -translate-x-1/2 pt-2 text-left">
-          <span className="block rounded-xl border border-gray-200/80 bg-white/95 p-3 text-xs leading-relaxed text-gray-700 shadow-lg backdrop-blur-sm dark:border-gray-700 dark:bg-gray-800/95 dark:text-gray-200">
-            {note?.c && note.c.length > 0 && (
-              <span className="block space-y-1">
-                <span className="block text-[11px] font-medium text-gray-400 dark:text-gray-400">{t('example.collocations')}</span>
-                {note.c.map(([expr, zh], idx) => (
-                  <span key={idx} className="block whitespace-normal">
-                    <span className="font-medium text-indigo-600 dark:text-indigo-300">{expr}</span>
-                    {' · '}
-                    {zh}
-                  </span>
-                ))}
-              </span>
-            )}
-            {note?.m && (
-              <span
-                className={`block whitespace-normal text-amber-700 dark:text-amber-300/90 ${
-                  note.c && note.c.length > 0 ? 'mt-2 border-t border-gray-100 pt-2 dark:border-gray-700' : ''
-                }`}
-              >
-                {note.m}
-              </span>
-            )}
-            {note && (
-              <span className="mt-2 block border-t border-gray-100 pt-1.5 text-[11px] text-gray-400 dark:border-gray-700 dark:text-gray-500">
-                {t('example.notesAi')}
-              </span>
-            )}
+        <span className="pointer-events-none absolute top-full left-1/2 z-30 w-72 max-w-[calc(100vw-2rem)] -translate-x-1/2 pt-2">
+          <span className={`block animate-in px-3.5 py-3 duration-150 fade-in motion-safe:slide-in-from-top-1 ${PANEL}`}>
+            <StudyNotes note={note} />
           </span>
         </span>
       )}
@@ -305,38 +301,21 @@ function StudyNotesBadge({ dictId, word, notation }: { dictId: string; word: str
   )
 }
 
-/** Expanded study card for review dialogs (ErrorBook) and mobile bottom sheets. */
+/** The example and the notes in a dialog, or only the notes in a sheet of a phone. */
 export function StudyNotesCard({ example, note, word }: { example?: WordExample; note?: WordNote; word: string }) {
-  const { t } = useTranslation()
   const hasNote = Boolean((note?.c && note.c.length > 0) || note?.m)
   if (!example && !hasNote) return null
 
   return (
-    <div className="mt-4 w-full rounded-xl bg-gray-50/90 px-4 py-3 text-center text-sm phone:text-left dark:bg-gray-800/60">
-      {example && <ExampleText example={example} word={word} showTrans isWordHidden={false} inlineNotes={false} />}
-      {hasNote && (
-        <div className={example ? 'mt-3 border-t border-gray-200/70 pt-2.5 dark:border-gray-700/70' : ''}>
-          {note?.c && note.c.length > 0 && (
-            <div className="flex flex-wrap items-center justify-center gap-1.5 phone:justify-start">
-              {note.c.map(([expr, zh], idx) => (
-                <span
-                  key={idx}
-                  className="rounded-md bg-white px-2 py-0.5 text-xs text-gray-600 shadow-sm ring-1 ring-gray-200/70 dark:bg-gray-900/60 dark:text-gray-300 dark:ring-gray-700"
-                >
-                  <span className="font-medium text-indigo-600 dark:text-indigo-300">{expr}</span>
-                  {' · '}
-                  {zh}
-                </span>
-              ))}
-            </div>
-          )}
-          {note?.m && (
-            <p className="mt-2 text-xs leading-relaxed text-amber-700/90 dark:text-amber-300/80">
-              <span className="mr-1 font-medium">{t('example.memoryTip')}：</span>
-              {note.m}
-            </p>
-          )}
-          <p className="mt-2 text-[11px] text-gray-400 dark:text-gray-500">{t('example.notesAi')}</p>
+    <div className="mt-4 w-full rounded-lg bg-muted px-4 py-3 text-sm">
+      {example && (
+        <div className="text-center phone:text-left">
+          <ExampleText example={example} word={word} showTrans isWordHidden={false} inlineNotes={false} />
+        </div>
+      )}
+      {note && hasNote && (
+        <div className={example ? 'mt-3 border-t border-border pt-3' : ''}>
+          <StudyNotes note={note} />
         </div>
       )}
     </div>

@@ -1,5 +1,5 @@
-import { Key } from './Flow'
 import VoiceSettings from './VoiceSettings'
+import { Kbd } from '@/components/ui/kbd'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { TOOL_ICON } from '@/components/ui/styles'
 import ToolPopover from '@/pages/Typing/components/ToolPopover'
@@ -48,12 +48,12 @@ export default function SentenceSetting({ label, children }: SentenceSettingProp
           onChange={(isStrict) => setConfig((old) => ({ ...old, isStrict }))}
         />
         <div className="py-3">
-          <p className="pb-2 text-[13px] font-medium text-gray-500 dark:text-gray-400">{t('sentence.settings.keys')}</p>
-          <dl className="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-2 text-[13px] text-gray-700 dark:text-gray-200">
+          <p className="pb-2 text-[13px] font-medium text-muted-foreground">{t('sentence.settings.keys')}</p>
+          <dl className="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-2 text-[13px] text-secondary-foreground">
             {keys.map(({ key, text }) => (
               <div key={key} className="contents">
                 <dt>
-                  <Key name={key} />
+                  <Kbd>{key}</Kbd>
                 </dt>
                 <dd>{text}</dd>
               </div>

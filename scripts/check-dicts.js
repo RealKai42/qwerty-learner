@@ -8,9 +8,11 @@ const {
   LIBRARY,
   NOTES,
   OTHER_MEANINGS,
+  PHRASES,
   jaWordKey,
   listEnglishDictionaries,
   listJapaneseDictionaries,
+  listPhraseDictionaries,
   meaningKey,
 } = require('./examples')
 
@@ -167,6 +169,114 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
   })
 })
 
+/** Whether a sentence contains all parts of a phrase form (string or ordered string[]) at word/hyphen boundaries. */
+const hasPhraseForm = (sentence, form) => {
+  const isWordChar = (character) => character !== undefined && /[a-z-]/.test(character)
+  const parts = Array.isArray(form) ? form : [form]
+  if (parts.length === 0) return false
+  const lower = sentence.toLowerCase()
+  let from = 0
+  for (const rawPart of parts) {
+    if (typeof rawPart !== 'string' || !rawPart.trim() || rawPart !== rawPart.trim().toLowerCase()) return false
+    let at = lower.indexOf(rawPart, from)
+    while (at >= 0) {
+      const end = at + rawPart.length
+      if (!isWordChar(lower[at - 1]) && !isWordChar(lower[end])) {
+        from = end
+        break
+      }
+      at = lower.indexOf(rawPart, at + 1)
+    }
+    if (at < 0) return false
+  }
+  return true
+}
+
+const PHRASE_STOPWORDS = new Set([
+  'a',
+  'an',
+  'the',
+  'to',
+  'of',
+  'in',
+  'on',
+  'at',
+  'for',
+  'with',
+  'by',
+  'from',
+  'up',
+  'down',
+  'out',
+  'off',
+  'over',
+  'into',
+  'about',
+  'after',
+  'around',
+  'through',
+  'back',
+  'away',
+  'as',
+  'be',
+  'or',
+  'and',
+  'someone',
+  'something',
+  'your',
+])
+
+const checkPhraseExample = (position, name, { en, zh, form = name.toLowerCase() }) => {
+  if (!en || !zh) {
+    errors.push(`${position} is incomplete`)
+    return
+  }
+  if (!/^[ -~]+$/.test(en)) errors.push(`${position} has characters that are not on the keyboard`)
+  if (!/[\u4e00-\u9fff]/.test(zh)) errors.push(`${position} has no Chinese translation`)
+  if (typeof form === 'string' && form !== form.trim().toLowerCase()) errors.push(`${position} form must be trimmed lowercase`)
+  if (!hasPhraseForm(en, form)) errors.push(`${position} does not contain ${JSON.stringify(form)}`)
+  const phraseTokens = new Set(
+    name
+      .toLowerCase()
+      .split(/[^a-z]+/)
+      .filter((token) => token.length >= 2 && !PHRASE_STOPWORDS.has(token)),
+  )
+  if (zh.split(/[^A-Za-z]+/).some((part) => part && phraseTokens.has(part.toLowerCase()))) {
+    errors.push(`${position} gives the phrase away in its translation, which dictation shows`)
+  }
+}
+
+/** The meanings that the verified phrase-example dictionaries give each phrase. */
+const phraseMeanings = new Map()
+listPhraseDictionaries().forEach(({ url }) =>
+  readWords(url).forEach(({ name, trans }) => phraseMeanings.set(name, (phraseMeanings.get(name) ?? new Set()).add(meaningKey(trans)))),
+)
+
+Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
+  const position = `the phrase example of ${name} in ${PHRASES}`
+  if (!/\s/.test(name)) errors.push(`${position} must be a multi-word phrase (single words belong in ${LIBRARY})`)
+  if (!phraseMeanings.has(name)) errors.push(`${position} belongs to no verified phrase dictionary entry`)
+  if (!entry || typeof entry !== 'object') {
+    errors.push(`${position} is not an object`)
+    return
+  }
+  checkPhraseExample(position, name, entry)
+  if (entry.other !== undefined) {
+    if (!Array.isArray(entry.other) || entry.other.length === 0) {
+      errors.push(`${position} has an invalid other list`)
+    } else {
+      const keys = entry.other.flatMap((other) => other.for.map(meaningKey))
+      if (new Set(keys).size !== keys.length) errors.push(`${position} lists an override meaning twice`)
+      entry.other.forEach((other) => {
+        other.for
+          .filter((text) => !phraseMeanings.get(name)?.has(meaningKey(text)))
+          .forEach((text) => errors.push(`${position} override is for a meaning that no verified phrase dictionary has: ${text}`))
+        if (other.en || other.zh) checkPhraseExample(position, name, other)
+      })
+    }
+  }
+})
+
 const checkNoteFields = (position, { c, m }, requireContent) => {
   const hasC = Array.isArray(c) && c.length > 0
   const hasM = typeof m === 'string' && m.trim().length > 0
@@ -196,6 +306,7 @@ const KANA_2CHAR_VERBS = {
   はく: ['はく', 'はき', 'はい', 'はけ'],
   がる: ['がる', 'がり', 'がっ', 'がれ'],
   すく: ['すく', 'すき', 'すい', 'すけ'],
+  おる: ['おる', 'おり', 'おっ', 'おれ'],
 }
 
 /** Whether a Japanese sentence contains the target word (exact form or standard verb/adjective stem). */

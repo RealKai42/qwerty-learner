@@ -1,0 +1,3231 @@
+[
+  {
+    "name": "agreement",
+    "trans": [
+      "协议",
+      "合意"
+    ],
+    "usphone": "əˈɡriːmənt",
+    "ukphone": "əˈɡriːmənt"
+  },
+  {
+    "name": "contract",
+    "trans": [
+      "合同",
+      "契约"
+    ],
+    "usphone": "ˈkɑːntrækt",
+    "ukphone": "ˈkɒntrækt"
+  },
+  {
+    "name": "offer",
+    "trans": [
+      "要约"
+    ],
+    "usphone": "ˈɔːfər",
+    "ukphone": "ˈɒfə"
+  },
+  {
+    "name": "acceptance",
+    "trans": [
+      "承诺",
+      "接受要约"
+    ],
+    "usphone": "əkˈsɛptəns",
+    "ukphone": "əkˈsɛptəns"
+  },
+  {
+    "name": "counteroffer",
+    "trans": [
+      "反要约",
+      "还价"
+    ],
+    "usphone": "ˈkaʊntərˌɔːfər",
+    "ukphone": "ˈkaʊntərˌɒfə"
+  },
+  {
+    "name": "consideration",
+    "trans": [
+      "对价",
+      "约因"
+    ],
+    "usphone": "kənˌsɪdəˈreɪʃən",
+    "ukphone": "kənˌsɪdəˈreɪʃən"
+  },
+  {
+    "name": "mutual consent",
+    "trans": [
+      "双方同意",
+      "合意"
+    ],
+    "usphone": "ˈmjuːtʃuəl kənˈsɛnt",
+    "ukphone": "ˈmjuːtʃuəl kənˈsɛnt"
+  },
+  {
+    "name": "binding",
+    "trans": [
+      "有约束力的"
+    ],
+    "usphone": "ˈbaɪndɪŋ",
+    "ukphone": "ˈbaɪndɪŋ"
+  },
+  {
+    "name": "enforceable",
+    "trans": [
+      "可强制执行的"
+    ],
+    "usphone": "ɪnˈfɔːrsəbəl",
+    "ukphone": "ɪnˈfɔːsəbəl"
+  },
+  {
+    "name": "counterparty",
+    "trans": [
+      "合同相对方",
+      "交易对手"
+    ],
+    "usphone": "ˈkaʊntərˌpɑːrti",
+    "ukphone": "ˈkaʊntəˌpɑːti"
+  },
+  {
+    "name": "party",
+    "trans": [
+      "当事人",
+      "一方"
+    ],
+    "usphone": "ˈpɑːrti",
+    "ukphone": "ˈpɑːti"
+  },
+  {
+    "name": "third party",
+    "trans": [
+      "第三方"
+    ],
+    "usphone": "ˌθɜːrd ˈpɑːrti",
+    "ukphone": "ˌθɜːd ˈpɑːti"
+  },
+  {
+    "name": "signatory",
+    "trans": [
+      "签署人",
+      "签约方"
+    ],
+    "usphone": "ˈsɪɡnəˌtɔːri",
+    "ukphone": "ˈsɪɡnətəri"
+  },
+  {
+    "name": "effective date",
+    "trans": [
+      "生效日期"
+    ],
+    "usphone": "ɪˈfɛktɪv deɪt",
+    "ukphone": "ɪˈfɛktɪv deɪt"
+  },
+  {
+    "name": "execution",
+    "trans": [
+      "签署",
+      "履行"
+    ],
+    "usphone": "ˌɛksɪˈkjuːʃən",
+    "ukphone": "ˌɛksɪˈkjuːʃən"
+  },
+  {
+    "name": "recital",
+    "trans": [
+      "合同序言",
+      "鉴于条款"
+    ],
+    "usphone": "rɪˈsaɪtəl",
+    "ukphone": "rɪˈsaɪtəl"
+  },
+  {
+    "name": "preamble",
+    "trans": [
+      "序言",
+      "前言"
+    ],
+    "usphone": "ˈpriːæmbəl",
+    "ukphone": "priˈæmbəl"
+  },
+  {
+    "name": "clause",
+    "trans": [
+      "条款"
+    ],
+    "usphone": "klɔːz",
+    "ukphone": "klɔːz"
+  },
+  {
+    "name": "provision",
+    "trans": [
+      "规定",
+      "条款"
+    ],
+    "usphone": "prəˈvɪʒən",
+    "ukphone": "prəˈvɪʒən"
+  },
+  {
+    "name": "terms and conditions",
+    "trans": [
+      "条款和条件"
+    ],
+    "usphone": "ˈtɜːrmz ənd kənˈdɪʃənz",
+    "ukphone": "ˈtɜːmz ənd kənˈdɪʃənz"
+  },
+  {
+    "name": "definitions",
+    "trans": [
+      "定义条款"
+    ],
+    "usphone": "ˌdɛfəˈnɪʃənz",
+    "ukphone": "ˌdɛfɪˈnɪʃənz"
+  },
+  {
+    "name": "obligation",
+    "trans": [
+      "义务",
+      "责任"
+    ],
+    "usphone": "ˌɑːblɪˈɡeɪʃən",
+    "ukphone": "ˌɒblɪˈɡeɪʃən"
+  },
+  {
+    "name": "covenant",
+    "trans": [
+      "契约承诺",
+      "约定事项"
+    ],
+    "usphone": "ˈkʌvənənt",
+    "ukphone": "ˈkʌvənənt"
+  },
+  {
+    "name": "warranty",
+    "trans": [
+      "保证",
+      "担保"
+    ],
+    "usphone": "ˈwɔːrənti",
+    "ukphone": "ˈwɒrənti"
+  },
+  {
+    "name": "representation",
+    "trans": [
+      "陈述"
+    ],
+    "usphone": "ˌrɛprɪzɛnˈteɪʃən",
+    "ukphone": "ˌrɛprɪzɛnˈteɪʃən"
+  },
+  {
+    "name": "condition precedent",
+    "trans": [
+      "先决条件"
+    ],
+    "usphone": "kənˈdɪʃən ˈprɛsɪdənt",
+    "ukphone": "kənˈdɪʃən ˈprɛsɪdənt"
+  },
+  {
+    "name": "scope of work",
+    "trans": [
+      "工作范围"
+    ],
+    "usphone": "ˌskoʊp əv ˈwɜːrk",
+    "ukphone": "ˌskəʊp əv ˈwɜːk"
+  },
+  {
+    "name": "deliverable",
+    "trans": [
+      "交付成果"
+    ],
+    "usphone": "dɪˈlɪvərəbəl",
+    "ukphone": "dɪˈlɪvərəbəl"
+  },
+  {
+    "name": "term sheet",
+    "trans": [
+      "条款清单",
+      "投资意向书"
+    ],
+    "usphone": "ˈtɜːrm ʃiːt",
+    "ukphone": "ˈtɜːm ʃiːt"
+  },
+  {
+    "name": "letter of intent",
+    "trans": [
+      "意向书"
+    ],
+    "usphone": "ˌlɛtər əv ɪnˈtɛnt",
+    "ukphone": "ˌlɛtər əv ɪnˈtɛnt"
+  },
+  {
+    "name": "master agreement",
+    "trans": [
+      "主协议",
+      "框架协议"
+    ],
+    "usphone": "ˈmæstər əˈɡriːmənt",
+    "ukphone": "ˈmɑːstər əˈɡriːmənt"
+  },
+  {
+    "name": "addendum",
+    "trans": [
+      "附录",
+      "补充协议"
+    ],
+    "usphone": "əˈdɛndəm",
+    "ukphone": "əˈdɛndəm"
+  },
+  {
+    "name": "amendment",
+    "trans": [
+      "修订",
+      "修正案"
+    ],
+    "usphone": "əˈmɛndmənt",
+    "ukphone": "əˈmɛndmənt"
+  },
+  {
+    "name": "appendix",
+    "trans": [
+      "附录"
+    ],
+    "usphone": "əˈpɛndɪks",
+    "ukphone": "əˈpɛndɪks"
+  },
+  {
+    "name": "exhibit",
+    "trans": [
+      "附件",
+      "证物"
+    ],
+    "usphone": "ɪɡˈzɪbɪt",
+    "ukphone": "ɪɡˈzɪbɪt"
+  },
+  {
+    "name": "counterpart",
+    "trans": [
+      "合同副本",
+      "对应文本"
+    ],
+    "usphone": "ˈkaʊntərˌpɑːrt",
+    "ukphone": "ˈkaʊntəˌpɑːt"
+  },
+  {
+    "name": "entire agreement",
+    "trans": [
+      "完整协议"
+    ],
+    "usphone": "ɪnˈtaɪər əˈɡriːmənt",
+    "ukphone": "ɪnˈtaɪər əˈɡriːmənt"
+  },
+  {
+    "name": "legal capacity",
+    "trans": [
+      "法律行为能力"
+    ],
+    "usphone": "ˈliːɡəl kəˈpæsəti",
+    "ukphone": "ˈliːɡəl kəˈpæsəti"
+  },
+  {
+    "name": "duly authorized",
+    "trans": [
+      "经正式授权的"
+    ],
+    "usphone": "ˈduːli ˈɔːθəˌraɪzd",
+    "ukphone": "ˈdjuːli ˈɔːθəraɪzd"
+  },
+  {
+    "name": "hereinafter",
+    "trans": [
+      "以下简称",
+      "在下文中"
+    ],
+    "usphone": "ˌhɪrɪnˈæftər",
+    "ukphone": "ˌhɪərɪnˈɑːftə"
+  },
+  {
+    "name": "renewal",
+    "trans": [
+      "续约",
+      "续期"
+    ],
+    "usphone": "rɪˈnuːəl",
+    "ukphone": "rɪˈnjuːəl"
+  },
+  {
+    "name": "auto-renewal",
+    "trans": [
+      "自动续约"
+    ],
+    "usphone": "ˌɔːtoʊ rɪˈnuːəl",
+    "ukphone": "ˌɔːtəʊ rɪˈnjuːəl"
+  },
+  {
+    "name": "termination for cause",
+    "trans": [
+      "因故终止"
+    ],
+    "usphone": "ˌtɜːrmɪˈneɪʃən fər kɔːz",
+    "ukphone": "ˌtɜːmɪˈneɪʃən fə kɔːz"
+  },
+  {
+    "name": "termination for convenience",
+    "trans": [
+      "任意终止",
+      "无因解约"
+    ],
+    "usphone": "ˌtɜːrmɪˈneɪʃən fər kənˈviːniəns",
+    "ukphone": "ˌtɜːmɪˈneɪʃən fə kənˈviːniəns"
+  },
+  {
+    "name": "notice period",
+    "trans": [
+      "通知期"
+    ],
+    "usphone": "ˈnoʊtɪs ˈpɪriəd",
+    "ukphone": "ˈnəʊtɪs ˈpɪəriəd"
+  },
+  {
+    "name": "survival clause",
+    "trans": [
+      "存续条款"
+    ],
+    "usphone": "sərˈvaɪvəl klɔːz",
+    "ukphone": "səˈvaɪvəl klɔːz"
+  },
+  {
+    "name": "waiver",
+    "trans": [
+      "弃权",
+      "权利放弃书"
+    ],
+    "usphone": "ˈweɪvər",
+    "ukphone": "ˈweɪvə"
+  },
+  {
+    "name": "expiration date",
+    "trans": [
+      "到期日"
+    ],
+    "usphone": "ˌɛkspəˈreɪʃən deɪt",
+    "ukphone": "ˌɛkspɪˈreɪʃən deɪt"
+  },
+  {
+    "name": "initial term",
+    "trans": [
+      "初始期限"
+    ],
+    "usphone": "ɪˈnɪʃəl tɜːrm",
+    "ukphone": "ɪˈnɪʃəl tɜːm"
+  },
+  {
+    "name": "renewal term",
+    "trans": [
+      "续约期限"
+    ],
+    "usphone": "rɪˈnuːəl tɜːrm",
+    "ukphone": "rɪˈnjuːəl tɜːm"
+  },
+  {
+    "name": "extension",
+    "trans": [
+      "延期",
+      "展期"
+    ],
+    "usphone": "ɪkˈstɛnʃən",
+    "ukphone": "ɪkˈstɛnʃən"
+  },
+  {
+    "name": "redline",
+    "trans": [
+      "修订标记稿",
+      "标红修改"
+    ],
+    "usphone": "ˈrɛdˌlaɪn",
+    "ukphone": "ˈrɛdlaɪn"
+  },
+  {
+    "name": "negotiation",
+    "trans": [
+      "谈判",
+      "磋商"
+    ],
+    "usphone": "nɪˌɡoʊʃiˈeɪʃən",
+    "ukphone": "nɪˌɡəʊʃiˈeɪʃən"
+  },
+  {
+    "name": "assignment",
+    "trans": [
+      "合同转让",
+      "权利让与"
+    ],
+    "usphone": "əˈsaɪnmənt",
+    "ukphone": "əˈsaɪnmənt"
+  },
+  {
+    "name": "novation",
+    "trans": [
+      "合同更新",
+      "债务更替"
+    ],
+    "usphone": "noʊˈveɪʃən",
+    "ukphone": "nəʊˈveɪʃən"
+  },
+  {
+    "name": "change order",
+    "trans": [
+      "变更单"
+    ],
+    "usphone": "tʃeɪndʒ ˈɔːrdər",
+    "ukphone": "tʃeɪndʒ ˈɔːdə"
+  },
+  {
+    "name": "change of control",
+    "trans": [
+      "控制权变更"
+    ],
+    "usphone": "tʃeɪndʒ əv kənˈtroʊl",
+    "ukphone": "tʃeɪndʒ əv kənˈtrəʊl"
+  },
+  {
+    "name": "supersede",
+    "trans": [
+      "取代",
+      "替代"
+    ],
+    "usphone": "ˌsuːpərˈsiːd",
+    "ukphone": "ˌsuːpəˈsiːd"
+  },
+  {
+    "name": "restatement",
+    "trans": [
+      "重述协议"
+    ],
+    "usphone": "ˌriːˈsteɪtmənt",
+    "ukphone": "ˌriːˈsteɪtmənt"
+  },
+  {
+    "name": "side letter",
+    "trans": [
+      "附函",
+      "附属协议书"
+    ],
+    "usphone": "saɪd ˈlɛtər",
+    "ukphone": "saɪd ˈlɛtə"
+  },
+  {
+    "name": "material breach",
+    "trans": [
+      "重大违约"
+    ],
+    "usphone": "məˈtɪriəl briːtʃ",
+    "ukphone": "məˈtɪəriəl briːtʃ"
+  },
+  {
+    "name": "cure period",
+    "trans": [
+      "补救期",
+      "纠正期"
+    ],
+    "usphone": "kjʊr ˈpɪriəd",
+    "ukphone": "kjʊə ˈpɪəriəd"
+  },
+  {
+    "name": "suspension",
+    "trans": [
+      "中止",
+      "暂停履行"
+    ],
+    "usphone": "səˈspɛnʃən",
+    "ukphone": "səˈspɛnʃən"
+  },
+  {
+    "name": "rescission",
+    "trans": [
+      "合同撤销",
+      "解除"
+    ],
+    "usphone": "rɪˈsɪʒən",
+    "ukphone": "rɪˈsɪʒən"
+  },
+  {
+    "name": "written notice",
+    "trans": [
+      "书面通知"
+    ],
+    "usphone": "ˈrɪtən ˈnoʊtɪs",
+    "ukphone": "ˈrɪtən ˈnəʊtɪs"
+  },
+  {
+    "name": "opt-out",
+    "trans": [
+      "选择退出"
+    ],
+    "usphone": "ˈɑːpt aʊt",
+    "ukphone": "ˈɒpt aʊt"
+  },
+  {
+    "name": "lapse",
+    "trans": [
+      "失效",
+      "权利终止"
+    ],
+    "usphone": "læps",
+    "ukphone": "læps"
+  },
+  {
+    "name": "wind-down",
+    "trans": [
+      "逐步终止",
+      "收尾"
+    ],
+    "usphone": "ˈwaɪnd daʊn",
+    "ukphone": "ˈwaɪnd daʊn"
+  },
+  {
+    "name": "transition assistance",
+    "trans": [
+      "过渡期协助"
+    ],
+    "usphone": "trænˈzɪʃən əˈsɪstəns",
+    "ukphone": "trænˈzɪʃən əˈsɪstəns"
+  },
+  {
+    "name": "non-disclosure",
+    "trans": [
+      "保密",
+      "不披露"
+    ],
+    "usphone": "ˌnɑːn dɪsˈkloʊʒər",
+    "ukphone": "ˌnɒn dɪsˈkləʊʒə"
+  },
+  {
+    "name": "confidentiality",
+    "trans": [
+      "保密性",
+      "保密义务"
+    ],
+    "usphone": "ˌkɑːnfɪˌdɛnʃiˈæləti",
+    "ukphone": "ˌkɒnfɪˌdɛnʃiˈæləti"
+  },
+  {
+    "name": "confidential information",
+    "trans": [
+      "保密信息"
+    ],
+    "usphone": "ˌkɑːnfɪˈdɛnʃəl ˌɪnfərˈmeɪʃən",
+    "ukphone": "ˌkɒnfɪˈdɛnʃəl ˌɪnfəˈmeɪʃən"
+  },
+  {
+    "name": "trade secret",
+    "trans": [
+      "商业秘密"
+    ],
+    "usphone": "ˌtreɪd ˈsiːkrət",
+    "ukphone": "ˌtreɪd ˈsiːkrət"
+  },
+  {
+    "name": "proprietary",
+    "trans": [
+      "专有的",
+      "专属的"
+    ],
+    "usphone": "prəˈpraɪəˌtɛri",
+    "ukphone": "prəˈpraɪətri"
+  },
+  {
+    "name": "unauthorized disclosure",
+    "trans": [
+      "未经授权的披露"
+    ],
+    "usphone": "ʌnˈɔːθəˌraɪzd dɪsˈkloʊʒər",
+    "ukphone": "ʌnˈɔːθəraɪzd dɪsˈkləʊʒə"
+  },
+  {
+    "name": "carve-out",
+    "trans": [
+      "除外条款",
+      "例外情形"
+    ],
+    "usphone": "ˈkɑːrv aʊt",
+    "ukphone": "ˈkɑːv aʊt"
+  },
+  {
+    "name": "return of materials",
+    "trans": [
+      "资料返还"
+    ],
+    "usphone": "rɪˈtɜːrn əv məˈtɪriəlz",
+    "ukphone": "rɪˈtɜːn əv məˈtɪəriəlz"
+  },
+  {
+    "name": "disclosing party",
+    "trans": [
+      "披露方"
+    ],
+    "usphone": "dɪsˈkloʊzɪŋ ˈpɑːrti",
+    "ukphone": "dɪsˈkləʊzɪŋ ˈpɑːti"
+  },
+  {
+    "name": "receiving party",
+    "trans": [
+      "接收方"
+    ],
+    "usphone": "rɪˈsiːvɪŋ ˈpɑːrti",
+    "ukphone": "rɪˈsiːvɪŋ ˈpɑːti"
+  },
+  {
+    "name": "mutual NDA",
+    "trans": [
+      "双向保密协议"
+    ],
+    "usphone": "ˈmjuːtʃuəl ˌɛn diː ˈeɪ",
+    "ukphone": "ˈmjuːtʃuəl ˌɛn diː ˈeɪ"
+  },
+  {
+    "name": "unilateral",
+    "trans": [
+      "单方的",
+      "单向的"
+    ],
+    "usphone": "ˌjuːnɪˈlætərəl",
+    "ukphone": "ˌjuːnɪˈlætrəl"
+  },
+  {
+    "name": "permitted purpose",
+    "trans": [
+      "许可用途"
+    ],
+    "usphone": "pərˈmɪtɪd ˈpɜːrpəs",
+    "ukphone": "pəˈmɪtɪd ˈpɜːpəs"
+  },
+  {
+    "name": "need-to-know basis",
+    "trans": [
+      "按需知悉原则"
+    ],
+    "usphone": "ˌniːd tə ˈnoʊ ˈbeɪsɪs",
+    "ukphone": "ˌniːd tə ˈnəʊ ˈbeɪsɪs"
+  },
+  {
+    "name": "authorized representative",
+    "trans": [
+      "授权代表"
+    ],
+    "usphone": "ˈɔːθəˌraɪzd ˌrɛprɪˈzɛntətɪv",
+    "ukphone": "ˈɔːθəraɪzd ˌrɛprɪˈzɛntətɪv"
+  },
+  {
+    "name": "affiliate",
+    "trans": [
+      "关联公司",
+      "关联方"
+    ],
+    "usphone": "əˈfɪliət",
+    "ukphone": "əˈfɪliət"
+  },
+  {
+    "name": "public domain",
+    "trans": [
+      "公共领域"
+    ],
+    "usphone": "ˌpʌblɪk doʊˈmeɪn",
+    "ukphone": "ˌpʌblɪk dəˈmeɪn"
+  },
+  {
+    "name": "publicly available",
+    "trans": [
+      "可公开获得的"
+    ],
+    "usphone": "ˈpʌblɪkli əˈveɪləbəl",
+    "ukphone": "ˈpʌblɪkli əˈveɪləbəl"
+  },
+  {
+    "name": "prior knowledge",
+    "trans": [
+      "事先知悉"
+    ],
+    "usphone": "ˈpraɪər ˈnɑːlɪdʒ",
+    "ukphone": "ˈpraɪə ˈnɒlɪdʒ"
+  },
+  {
+    "name": "independently developed",
+    "trans": [
+      "独立开发的"
+    ],
+    "usphone": "ˌɪndɪˈpɛndəntli dɪˈvɛləpt",
+    "ukphone": "ˌɪndɪˈpɛndəntli dɪˈvɛləpt"
+  },
+  {
+    "name": "compelled disclosure",
+    "trans": [
+      "强制披露"
+    ],
+    "usphone": "kəmˈpɛld dɪsˈkloʊʒər",
+    "ukphone": "kəmˈpɛld dɪsˈkləʊʒə"
+  },
+  {
+    "name": "court order",
+    "trans": [
+      "法院命令"
+    ],
+    "usphone": "ˌkɔːrt ˈɔːrdər",
+    "ukphone": "ˌkɔːt ˈɔːdə"
+  },
+  {
+    "name": "prompt notice",
+    "trans": [
+      "及时通知"
+    ],
+    "usphone": "ˌprɑːmpt ˈnoʊtɪs",
+    "ukphone": "ˌprɒmpt ˈnəʊtɪs"
+  },
+  {
+    "name": "protective order",
+    "trans": [
+      "保护令"
+    ],
+    "usphone": "prəˈtɛktɪv ˈɔːrdər",
+    "ukphone": "prəˈtɛktɪv ˈɔːdə"
+  },
+  {
+    "name": "standard of care",
+    "trans": [
+      "注意义务标准"
+    ],
+    "usphone": "ˈstændərd əv ˈkɛr",
+    "ukphone": "ˈstændəd əv ˈkeə"
+  },
+  {
+    "name": "reasonable measures",
+    "trans": [
+      "合理措施"
+    ],
+    "usphone": "ˈriːzənəbəl ˈmɛʒərz",
+    "ukphone": "ˈriːzənəbəl ˈmɛʒəz"
+  },
+  {
+    "name": "safeguard",
+    "trans": [
+      "保护",
+      "保障措施"
+    ],
+    "usphone": "ˈseɪfˌɡɑːrd",
+    "ukphone": "ˈseɪfɡɑːd"
+  },
+  {
+    "name": "misappropriation",
+    "trans": [
+      "盗用",
+      "侵占"
+    ],
+    "usphone": "ˌmɪsəˌproʊpriˈeɪʃən",
+    "ukphone": "ˌmɪsəˌprəʊpriˈeɪʃən"
+  },
+  {
+    "name": "reverse engineering",
+    "trans": [
+      "逆向工程"
+    ],
+    "usphone": "rɪˈvɜːrs ˌɛndʒɪˈnɪrɪŋ",
+    "ukphone": "rɪˈvɜːs ˌɛndʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "non-use obligation",
+    "trans": [
+      "不使用义务"
+    ],
+    "usphone": "ˌnɑːn ˈjuːs ˌɑːblɪˈɡeɪʃən",
+    "ukphone": "ˌnɒn ˈjuːs ˌɒblɪˈɡeɪʃən"
+  },
+  {
+    "name": "non-solicitation",
+    "trans": [
+      "禁止招揽"
+    ],
+    "usphone": "ˌnɑːn səˌlɪsɪˈteɪʃən",
+    "ukphone": "ˌnɒn səˌlɪsɪˈteɪʃən"
+  },
+  {
+    "name": "residuals clause",
+    "trans": [
+      "剩余记忆条款"
+    ],
+    "usphone": "rɪˈzɪdʒuəlz ˌklɔːz",
+    "ukphone": "rɪˈzɪdjuəlz ˌklɔːz"
+  },
+  {
+    "name": "survival period",
+    "trans": [
+      "存续期"
+    ],
+    "usphone": "sərˈvaɪvəl ˈpɪriəd",
+    "ukphone": "səˈvaɪvəl ˈpɪəriəd"
+  },
+  {
+    "name": "certificate of destruction",
+    "trans": [
+      "销毁证明"
+    ],
+    "usphone": "sərˈtɪfɪkət əv dɪˈstrʌkʃən",
+    "ukphone": "səˈtɪfɪkət əv dɪˈstrʌkʃən"
+  },
+  {
+    "name": "injunctive relief",
+    "trans": [
+      "禁令救济"
+    ],
+    "usphone": "ɪnˈdʒʌŋktɪv rɪˈliːf",
+    "ukphone": "ɪnˈdʒʌŋktɪv rɪˈliːf"
+  },
+  {
+    "name": "irreparable harm",
+    "trans": [
+      "不可弥补的损害"
+    ],
+    "usphone": "ɪˈrɛpərəbəl ˈhɑːrm",
+    "ukphone": "ɪˈrɛpərəbəl ˈhɑːm"
+  },
+  {
+    "name": "equitable remedy",
+    "trans": [
+      "衡平法救济"
+    ],
+    "usphone": "ˈɛkwɪtəbəl ˈrɛmədi",
+    "ukphone": "ˈɛkwɪtəbəl ˈrɛmədi"
+  },
+  {
+    "name": "breach of confidence",
+    "trans": [
+      "违反保密义务",
+      "泄密"
+    ],
+    "usphone": "ˈbriːtʃ əv ˈkɑːnfɪdəns",
+    "ukphone": "ˈbriːtʃ əv ˈkɒnfɪdəns"
+  },
+  {
+    "name": "no license granted",
+    "trans": [
+      "未授予许可"
+    ],
+    "usphone": "ˌnoʊ ˈlaɪsəns ˈɡræntɪd",
+    "ukphone": "ˌnəʊ ˈlaɪsəns ˈɡrɑːntɪd"
+  },
+  {
+    "name": "whistleblower immunity",
+    "trans": [
+      "举报人豁免"
+    ],
+    "usphone": "ˈwɪsəlˌbloʊər ɪˈmjuːnəti",
+    "ukphone": "ˈwɪsəlˌbləʊər ɪˈmjuːnəti"
+  },
+  {
+    "name": "indemnification",
+    "trans": [
+      "赔偿保障",
+      "补偿"
+    ],
+    "usphone": "ɪnˌdɛmnəfəˈkeɪʃən",
+    "ukphone": "ɪnˌdɛmnɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "indemnify",
+    "trans": [
+      "赔偿",
+      "使免受损失"
+    ],
+    "usphone": "ɪnˈdɛmnəˌfaɪ",
+    "ukphone": "ɪnˈdɛmnɪfaɪ"
+  },
+  {
+    "name": "indemnitor",
+    "trans": [
+      "赔偿义务人"
+    ],
+    "usphone": "ɪnˈdɛmnətər",
+    "ukphone": "ɪnˈdɛmnɪtə"
+  },
+  {
+    "name": "indemnitee",
+    "trans": [
+      "受偿方"
+    ],
+    "usphone": "ɪnˌdɛmnəˈtiː",
+    "ukphone": "ɪnˌdɛmnɪˈtiː"
+  },
+  {
+    "name": "hold harmless",
+    "trans": [
+      "使免受损害",
+      "免责保证"
+    ],
+    "usphone": "ˌhoʊld ˈhɑːrmləs",
+    "ukphone": "ˌhəʊld ˈhɑːmləs"
+  },
+  {
+    "name": "duty to defend",
+    "trans": [
+      "抗辩义务"
+    ],
+    "usphone": "ˈduːti tə dɪˈfɛnd",
+    "ukphone": "ˈdjuːti tə dɪˈfɛnd"
+  },
+  {
+    "name": "third-party claim",
+    "trans": [
+      "第三方索赔"
+    ],
+    "usphone": "ˌθɜːrd ˈpɑːrti kleɪm",
+    "ukphone": "ˌθɜːd ˈpɑːti kleɪm"
+  },
+  {
+    "name": "limitation of liability",
+    "trans": [
+      "责任限制"
+    ],
+    "usphone": "ˌlɪmɪˈteɪʃən əv ˌlaɪəˈbɪləti",
+    "ukphone": "ˌlɪmɪˈteɪʃən əv ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "liability cap",
+    "trans": [
+      "责任上限"
+    ],
+    "usphone": "ˌlaɪəˈbɪləti ˈkæp",
+    "ukphone": "ˌlaɪəˈbɪləti kæp"
+  },
+  {
+    "name": "joint and several",
+    "trans": [
+      "连带的",
+      "共同及个别的"
+    ],
+    "usphone": "ˌdʒɔɪnt ənd ˈsɛvrəl",
+    "ukphone": "ˌdʒɔɪnt ənd ˈsɛvrəl"
+  },
+  {
+    "name": "strict liability",
+    "trans": [
+      "严格责任",
+      "无过错责任"
+    ],
+    "usphone": "ˌstrɪkt ˌlaɪəˈbɪləti",
+    "ukphone": "ˌstrɪkt ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "vicarious liability",
+    "trans": [
+      "替代责任",
+      "转承责任"
+    ],
+    "usphone": "vaɪˈkɛriəs ˌlaɪəˈbɪləti",
+    "ukphone": "vɪˈkeəriəs ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "direct damages",
+    "trans": [
+      "直接损失赔偿"
+    ],
+    "usphone": "dəˈrɛkt ˈdæmɪdʒɪz",
+    "ukphone": "dɪˈrɛkt ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "consequential damages",
+    "trans": [
+      "间接损失赔偿",
+      "后果性损害赔偿"
+    ],
+    "usphone": "ˌkɑːnsəˈkwɛnʃəl ˈdæmɪdʒɪz",
+    "ukphone": "ˌkɒnsɪˈkwɛnʃəl ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "incidental damages",
+    "trans": [
+      "附带损害赔偿"
+    ],
+    "usphone": "ˌɪnsəˈdɛntəl ˈdæmɪdʒɪz",
+    "ukphone": "ˌɪnsɪˈdɛntəl ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "punitive damages",
+    "trans": [
+      "惩罚性赔偿"
+    ],
+    "usphone": "ˈpjuːnətɪv ˈdæmɪdʒɪz",
+    "ukphone": "ˈpjuːnɪtɪv ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "liquidated damages",
+    "trans": [
+      "约定违约金"
+    ],
+    "usphone": "ˈlɪkwəˌdeɪtɪd ˈdæmɪdʒɪz",
+    "ukphone": "ˈlɪkwɪdeɪtɪd ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "lost profits",
+    "trans": [
+      "利润损失"
+    ],
+    "usphone": "ˌlɔːst ˈprɑːfɪts",
+    "ukphone": "ˌlɒst ˈprɒfɪts"
+  },
+  {
+    "name": "gross negligence",
+    "trans": [
+      "重大过失"
+    ],
+    "usphone": "ˌɡroʊs ˈnɛɡlɪdʒəns",
+    "ukphone": "ˌɡrəʊs ˈnɛɡlɪdʒəns"
+  },
+  {
+    "name": "willful misconduct",
+    "trans": [
+      "故意不当行为"
+    ],
+    "usphone": "ˌwɪlfəl ˌmɪsˈkɑːndʌkt",
+    "ukphone": "ˌwɪlfəl ˌmɪsˈkɒndʌkt"
+  },
+  {
+    "name": "duty of care",
+    "trans": [
+      "注意义务"
+    ],
+    "usphone": "ˌduːti əv ˈkɛr",
+    "ukphone": "ˌdjuːti əv ˈkeə"
+  },
+  {
+    "name": "breach of warranty",
+    "trans": [
+      "违反保证"
+    ],
+    "usphone": "ˌbriːtʃ əv ˈwɔːrənti",
+    "ukphone": "ˌbriːtʃ əv ˈwɒrənti"
+  },
+  {
+    "name": "express warranty",
+    "trans": [
+      "明示保证"
+    ],
+    "usphone": "ɪkˈsprɛs ˈwɔːrənti",
+    "ukphone": "ɪkˈsprɛs ˈwɒrənti"
+  },
+  {
+    "name": "implied warranty",
+    "trans": [
+      "默示保证"
+    ],
+    "usphone": "ɪmˈplaɪd ˈwɔːrənti",
+    "ukphone": "ɪmˈplaɪd ˈwɒrənti"
+  },
+  {
+    "name": "warranty disclaimer",
+    "trans": [
+      "保证免责声明"
+    ],
+    "usphone": "ˈwɔːrənti dɪsˈkleɪmər",
+    "ukphone": "ˈwɒrənti dɪsˈkleɪmə"
+  },
+  {
+    "name": "merchantability",
+    "trans": [
+      "适销性"
+    ],
+    "usphone": "ˌmɜːrtʃəntəˈbɪləti",
+    "ukphone": "ˌmɜːtʃəntəˈbɪləti"
+  },
+  {
+    "name": "fitness for purpose",
+    "trans": [
+      "特定用途适用性"
+    ],
+    "usphone": "ˈfɪtnəs fər ˈpɜːrpəs",
+    "ukphone": "ˈfɪtnəs fə ˈpɜːpəs"
+  },
+  {
+    "name": "non-infringement",
+    "trans": [
+      "不侵权"
+    ],
+    "usphone": "ˌnɑːnɪnˈfrɪndʒmənt",
+    "ukphone": "ˌnɒnɪnˈfrɪndʒmənt"
+  },
+  {
+    "name": "as is",
+    "trans": [
+      "按现状"
+    ],
+    "usphone": "ˌæz ˈɪz",
+    "ukphone": "ˌæz ˈɪz"
+  },
+  {
+    "name": "warranty period",
+    "trans": [
+      "保修期",
+      "保证期"
+    ],
+    "usphone": "ˈwɔːrənti ˈpɪriəd",
+    "ukphone": "ˈwɒrənti ˈpɪəriəd"
+  },
+  {
+    "name": "representations and warranties",
+    "trans": [
+      "陈述与保证"
+    ],
+    "usphone": "ˌrɛprɪzɛnˈteɪʃənz ənd ˈwɔːrəntiz",
+    "ukphone": "ˌrɛprɪzɛnˈteɪʃənz ənd ˈwɒrəntiz"
+  },
+  {
+    "name": "misrepresentation",
+    "trans": [
+      "虚假陈述",
+      "不实陈述"
+    ],
+    "usphone": "ˌmɪsˌrɛprɪzɛnˈteɪʃən",
+    "ukphone": "ˌmɪsˌrɛprɪzɛnˈteɪʃən"
+  },
+  {
+    "name": "force majeure",
+    "trans": [
+      "不可抗力"
+    ],
+    "usphone": "ˌfɔːrs mɑːˈʒɜːr",
+    "ukphone": "ˌfɔːs mæˈʒɜː"
+  },
+  {
+    "name": "act of God",
+    "trans": [
+      "天灾",
+      "不可抗力事件"
+    ],
+    "usphone": "ˌækt əv ˈɡɑːd",
+    "ukphone": "ˌækt əv ˈɡɒd"
+  },
+  {
+    "name": "mitigation of damages",
+    "trans": [
+      "减轻损失"
+    ],
+    "usphone": "ˌmɪtəˈɡeɪʃən əv ˈdæmɪdʒɪz",
+    "ukphone": "ˌmɪtɪˈɡeɪʃən əv ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "sole remedy",
+    "trans": [
+      "唯一救济"
+    ],
+    "usphone": "ˌsoʊl ˈrɛmədi",
+    "ukphone": "ˌsəʊl ˈrɛmədi"
+  },
+  {
+    "name": "waiver of subrogation",
+    "trans": [
+      "放弃代位求偿权"
+    ],
+    "usphone": "ˈweɪvər əv ˌsʌbrəˈɡeɪʃən",
+    "ukphone": "ˈweɪvər əv ˌsʌbrəˈɡeɪʃən"
+  },
+  {
+    "name": "liability insurance",
+    "trans": [
+      "责任保险"
+    ],
+    "usphone": "ˌlaɪəˈbɪləti ɪnˈʃʊrəns",
+    "ukphone": "ˌlaɪəˈbɪləti ɪnˈʃʊərəns"
+  },
+  {
+    "name": "intellectual property",
+    "trans": [
+      "知识产权"
+    ],
+    "usphone": "ˌɪntəˈlɛktʃuəl ˈprɑːpərti",
+    "ukphone": "ˌɪntəˈlɛktʃuəl ˈprɒpəti"
+  },
+  {
+    "name": "copyright",
+    "trans": [
+      "版权",
+      "著作权"
+    ],
+    "usphone": "ˈkɑːpiraɪt",
+    "ukphone": "ˈkɒpiraɪt"
+  },
+  {
+    "name": "patent",
+    "trans": [
+      "专利",
+      "专利权"
+    ],
+    "usphone": "ˈpætənt",
+    "ukphone": "ˈpeɪtənt"
+  },
+  {
+    "name": "trademark",
+    "trans": [
+      "商标"
+    ],
+    "usphone": "ˈtreɪdmɑːrk",
+    "ukphone": "ˈtreɪdmɑːk"
+  },
+  {
+    "name": "infringement",
+    "trans": [
+      "侵权"
+    ],
+    "usphone": "ɪnˈfrɪndʒmənt",
+    "ukphone": "ɪnˈfrɪndʒmənt"
+  },
+  {
+    "name": "royalty",
+    "trans": [
+      "特许权使用费",
+      "版税"
+    ],
+    "usphone": "ˈrɔɪəlti",
+    "ukphone": "ˈrɔɪəlti"
+  },
+  {
+    "name": "work for hire",
+    "trans": [
+      "雇佣作品",
+      "职务作品"
+    ],
+    "usphone": "ˌwɜːrk fər ˈhaɪər",
+    "ukphone": "ˌwɜːk fə ˈhaɪə"
+  },
+  {
+    "name": "license",
+    "trans": [
+      "授权许可",
+      "许可证"
+    ],
+    "usphone": "ˈlaɪsəns",
+    "ukphone": "ˈlaɪsəns"
+  },
+  {
+    "name": "licensor",
+    "trans": [
+      "许可方"
+    ],
+    "usphone": "ˈlaɪsənsər",
+    "ukphone": "ˈlaɪsənsə"
+  },
+  {
+    "name": "licensee",
+    "trans": [
+      "被许可方"
+    ],
+    "usphone": "ˌlaɪsənˈsiː",
+    "ukphone": "ˌlaɪsənˈsiː"
+  },
+  {
+    "name": "exclusive license",
+    "trans": [
+      "独占许可"
+    ],
+    "usphone": "ɪkˈskluːsɪv ˈlaɪsəns",
+    "ukphone": "ɪkˈskluːsɪv ˈlaɪsəns"
+  },
+  {
+    "name": "sublicense",
+    "trans": [
+      "分许可",
+      "再许可"
+    ],
+    "usphone": "ˈsʌbˌlaɪsəns",
+    "ukphone": "ˈsʌbˌlaɪsəns"
+  },
+  {
+    "name": "fair use",
+    "trans": [
+      "合理使用"
+    ],
+    "usphone": "ˌfɛr ˈjuːs",
+    "ukphone": "ˌfeə ˈjuːs"
+  },
+  {
+    "name": "prior art",
+    "trans": [
+      "现有技术"
+    ],
+    "usphone": "ˌpraɪər ˈɑːrt",
+    "ukphone": "ˌpraɪər ˈɑːt"
+  },
+  {
+    "name": "invention",
+    "trans": [
+      "发明"
+    ],
+    "usphone": "ɪnˈvɛnʃən",
+    "ukphone": "ɪnˈvɛnʃən"
+  },
+  {
+    "name": "inventor",
+    "trans": [
+      "发明人"
+    ],
+    "usphone": "ɪnˈvɛntər",
+    "ukphone": "ɪnˈvɛntə"
+  },
+  {
+    "name": "novelty",
+    "trans": [
+      "新颖性"
+    ],
+    "usphone": "ˈnɑːvəlti",
+    "ukphone": "ˈnɒvəlti"
+  },
+  {
+    "name": "patent application",
+    "trans": [
+      "专利申请"
+    ],
+    "usphone": "ˈpætənt ˌæplɪˈkeɪʃən",
+    "ukphone": "ˈpeɪtənt ˌæplɪˈkeɪʃən"
+  },
+  {
+    "name": "patent claim",
+    "trans": [
+      "专利权利要求"
+    ],
+    "usphone": "ˈpætənt kleɪm",
+    "ukphone": "ˈpeɪtənt kleɪm"
+  },
+  {
+    "name": "registration",
+    "trans": [
+      "注册",
+      "登记"
+    ],
+    "usphone": "ˌrɛdʒɪˈstreɪʃən",
+    "ukphone": "ˌrɛdʒɪˈstreɪʃən"
+  },
+  {
+    "name": "service mark",
+    "trans": [
+      "服务商标"
+    ],
+    "usphone": "ˈsɜːrvəs mɑːrk",
+    "ukphone": "ˈsɜːvɪs mɑːk"
+  },
+  {
+    "name": "trade dress",
+    "trans": [
+      "商业外观"
+    ],
+    "usphone": "ˈtreɪd drɛs",
+    "ukphone": "ˈtreɪd drɛs"
+  },
+  {
+    "name": "brand name",
+    "trans": [
+      "品牌名称"
+    ],
+    "usphone": "ˈbrænd neɪm",
+    "ukphone": "ˈbrænd neɪm"
+  },
+  {
+    "name": "counterfeit",
+    "trans": [
+      "假冒的",
+      "仿冒品"
+    ],
+    "usphone": "ˈkaʊntərfɪt",
+    "ukphone": "ˈkaʊntəfɪt"
+  },
+  {
+    "name": "piracy",
+    "trans": [
+      "盗版"
+    ],
+    "usphone": "ˈpaɪrəsi",
+    "ukphone": "ˈpaɪrəsi"
+  },
+  {
+    "name": "plagiarism",
+    "trans": [
+      "剽窃",
+      "抄袭"
+    ],
+    "usphone": "ˈpleɪdʒəˌrɪzəm",
+    "ukphone": "ˈpleɪdʒəˌrɪzəm"
+  },
+  {
+    "name": "derivative work",
+    "trans": [
+      "衍生作品",
+      "演绎作品"
+    ],
+    "usphone": "dɪˈrɪvətɪv wɜːrk",
+    "ukphone": "dɪˈrɪvətɪv wɜːk"
+  },
+  {
+    "name": "moral rights",
+    "trans": [
+      "著作人身权",
+      "精神权利"
+    ],
+    "usphone": "ˌmɔːrəl ˈraɪts",
+    "ukphone": "ˌmɒrəl ˈraɪts"
+  },
+  {
+    "name": "authorship",
+    "trans": [
+      "作者身份"
+    ],
+    "usphone": "ˈɔːθərʃɪp",
+    "ukphone": "ˈɔːθəʃɪp"
+  },
+  {
+    "name": "ownership",
+    "trans": [
+      "所有权"
+    ],
+    "usphone": "ˈoʊnərʃɪp",
+    "ukphone": "ˈəʊnəʃɪp"
+  },
+  {
+    "name": "cease and desist",
+    "trans": [
+      "停止侵权要求"
+    ],
+    "usphone": "ˌsiːs ən dɪˈzɪst",
+    "ukphone": "ˌsiːs ən dɪˈzɪst"
+  },
+  {
+    "name": "injunction",
+    "trans": [
+      "禁令"
+    ],
+    "usphone": "ɪnˈdʒʌŋkʃən",
+    "ukphone": "ɪnˈdʒʌŋkʃən"
+  },
+  {
+    "name": "damages",
+    "trans": [
+      "损害赔偿金"
+    ],
+    "usphone": "ˈdæmɪdʒɪz",
+    "ukphone": "ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "open source",
+    "trans": [
+      "开源"
+    ],
+    "usphone": "ˌoʊpən ˈsɔːrs",
+    "ukphone": "ˌəʊpən ˈsɔːs"
+  },
+  {
+    "name": "permissive license",
+    "trans": [
+      "宽松型许可证"
+    ],
+    "usphone": "pərˈmɪsɪv ˈlaɪsəns",
+    "ukphone": "pəˈmɪsɪv ˈlaɪsəns"
+  },
+  {
+    "name": "copyleft",
+    "trans": [
+      "著佐权",
+      "反版权许可"
+    ],
+    "usphone": "ˈkɑːpilɛft",
+    "ukphone": "ˈkɒpilɛft"
+  },
+  {
+    "name": "attribution",
+    "trans": [
+      "署名",
+      "归属声明"
+    ],
+    "usphone": "ˌætrəˈbjuːʃən",
+    "ukphone": "ˌætrɪˈbjuːʃən"
+  },
+  {
+    "name": "sublicensing",
+    "trans": [
+      "再许可",
+      "分许可"
+    ],
+    "usphone": "ˈsʌbˌlaɪsənsɪŋ",
+    "ukphone": "ˈsʌbˌlaɪsənsɪŋ"
+  },
+  {
+    "name": "commercial use",
+    "trans": [
+      "商业用途"
+    ],
+    "usphone": "kəˈmɜːrʃəl juːs",
+    "ukphone": "kəˈmɜːʃəl juːs"
+  },
+  {
+    "name": "dual licensing",
+    "trans": [
+      "双重许可"
+    ],
+    "usphone": "ˈduːəl ˈlaɪsənsɪŋ",
+    "ukphone": "ˈdjuːəl ˈlaɪsənsɪŋ"
+  },
+  {
+    "name": "source-available",
+    "trans": [
+      "源码可见的"
+    ],
+    "usphone": "ˌsɔːrs əˈveɪləbəl",
+    "ukphone": "ˌsɔːs əˈveɪləbəl"
+  },
+  {
+    "name": "proprietary software",
+    "trans": [
+      "专有软件"
+    ],
+    "usphone": "prəˈpraɪəˌtɛri ˈsɔːftwɛr",
+    "ukphone": "prəˈpraɪətri ˈsɒftweə"
+  },
+  {
+    "name": "source code",
+    "trans": [
+      "源代码"
+    ],
+    "usphone": "ˈsɔːrs koʊd",
+    "ukphone": "ˈsɔːs kəʊd"
+  },
+  {
+    "name": "object code",
+    "trans": [
+      "目标代码"
+    ],
+    "usphone": "ˈɑːbdʒɛkt koʊd",
+    "ukphone": "ˈɒbdʒɛkt kəʊd"
+  },
+  {
+    "name": "redistribution",
+    "trans": [
+      "再分发"
+    ],
+    "usphone": "ˌriːdɪstrəˈbjuːʃən",
+    "ukphone": "ˌriːdɪstrɪˈbjuːʃən"
+  },
+  {
+    "name": "modification",
+    "trans": [
+      "修改"
+    ],
+    "usphone": "ˌmɑːdəfəˈkeɪʃən",
+    "ukphone": "ˌmɒdɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "license compatibility",
+    "trans": [
+      "许可证兼容性"
+    ],
+    "usphone": "ˈlaɪsəns kəmˌpætəˈbɪləti",
+    "ukphone": "ˈlaɪsəns kəmˌpætəˈbɪləti"
+  },
+  {
+    "name": "copyright notice",
+    "trans": [
+      "版权声明"
+    ],
+    "usphone": "ˈkɑːpiraɪt ˈnoʊtɪs",
+    "ukphone": "ˈkɒpiraɪt ˈnəʊtɪs"
+  },
+  {
+    "name": "copyright holder",
+    "trans": [
+      "版权持有人"
+    ],
+    "usphone": "ˈkɑːpiraɪt ˈhoʊldər",
+    "ukphone": "ˈkɒpiraɪt ˈhəʊldə"
+  },
+  {
+    "name": "patent grant",
+    "trans": [
+      "专利授权"
+    ],
+    "usphone": "ˈpætənt ɡrænt",
+    "ukphone": "ˈpeɪtənt ɡrɑːnt"
+  },
+  {
+    "name": "patent retaliation",
+    "trans": [
+      "专利报复条款"
+    ],
+    "usphone": "ˈpætənt rɪˌtæliˈeɪʃən",
+    "ukphone": "ˈpeɪtənt rɪˌtæliˈeɪʃən"
+  },
+  {
+    "name": "end-user license agreement",
+    "trans": [
+      "最终用户许可协议"
+    ],
+    "usphone": "ˌɛnd ˈjuːzər ˈlaɪsəns əˈɡriːmənt",
+    "ukphone": "ˌɛnd ˈjuːzə ˈlaɪsəns əˈɡriːmənt"
+  },
+  {
+    "name": "contributor license agreement",
+    "trans": [
+      "贡献者许可协议"
+    ],
+    "usphone": "kənˈtrɪbjətər ˈlaɪsəns əˈɡriːmənt",
+    "ukphone": "kənˈtrɪbjʊtə ˈlaɪsəns əˈɡriːmənt"
+  },
+  {
+    "name": "royalty-free",
+    "trans": [
+      "免版税的"
+    ],
+    "usphone": "ˌrɔɪəlti ˈfriː",
+    "ukphone": "ˌrɔɪəlti ˈfriː"
+  },
+  {
+    "name": "perpetual license",
+    "trans": [
+      "永久许可"
+    ],
+    "usphone": "pərˈpɛtʃuəl ˈlaɪsəns",
+    "ukphone": "pəˈpɛtʃuəl ˈlaɪsəns"
+  },
+  {
+    "name": "non-exclusive",
+    "trans": [
+      "非独占的"
+    ],
+    "usphone": "ˌnɑːn ɪkˈskluːsɪv",
+    "ukphone": "ˌnɒn ɪkˈskluːsɪv"
+  },
+  {
+    "name": "irrevocable",
+    "trans": [
+      "不可撤销的"
+    ],
+    "usphone": "ɪˈrɛvəkəbəl",
+    "ukphone": "ɪˈrɛvəkəbəl"
+  },
+  {
+    "name": "static linking",
+    "trans": [
+      "静态链接"
+    ],
+    "usphone": "ˈstætɪk ˈlɪŋkɪŋ",
+    "ukphone": "ˈstætɪk ˈlɪŋkɪŋ"
+  },
+  {
+    "name": "dynamic linking",
+    "trans": [
+      "动态链接"
+    ],
+    "usphone": "daɪˈnæmɪk ˈlɪŋkɪŋ",
+    "ukphone": "daɪˈnæmɪk ˈlɪŋkɪŋ"
+  },
+  {
+    "name": "third-party component",
+    "trans": [
+      "第三方组件"
+    ],
+    "usphone": "ˌθɜːrd ˈpɑːrti kəmˈpoʊnənt",
+    "ukphone": "ˌθɜːd ˈpɑːti kəmˈpəʊnənt"
+  },
+  {
+    "name": "license scanning",
+    "trans": [
+      "许可证扫描"
+    ],
+    "usphone": "ˈlaɪsəns ˈskænɪŋ",
+    "ukphone": "ˈlaɪsəns ˈskænɪŋ"
+  },
+  {
+    "name": "software composition analysis",
+    "trans": [
+      "软件成分分析"
+    ],
+    "usphone": "ˈsɔːftwɛr ˌkɑːmpəˈzɪʃən əˈnæləsɪs",
+    "ukphone": "ˈsɒftweə ˌkɒmpəˈzɪʃən əˈnæləsɪs"
+  },
+  {
+    "name": "software bill of materials",
+    "trans": [
+      "软件物料清单"
+    ],
+    "usphone": "ˈsɔːftwɛr bɪl əv məˈtɪriəlz",
+    "ukphone": "ˈsɒftweə bɪl əv məˈtɪəriəlz"
+  },
+  {
+    "name": "license violation",
+    "trans": [
+      "违反许可条款"
+    ],
+    "usphone": "ˈlaɪsəns ˌvaɪəˈleɪʃən",
+    "ukphone": "ˈlaɪsəns ˌvaɪəˈleɪʃən"
+  },
+  {
+    "name": "fork",
+    "trans": [
+      "分叉",
+      "派生项目"
+    ],
+    "usphone": "fɔːrk",
+    "ukphone": "fɔːk"
+  },
+  {
+    "name": "upstream",
+    "trans": [
+      "上游开源项目",
+      "上游代码库"
+    ],
+    "usphone": "ˌʌpˈstriːm",
+    "ukphone": "ˌʌpˈstriːm"
+  },
+  {
+    "name": "relicensing",
+    "trans": [
+      "更换许可证",
+      "重新授权"
+    ],
+    "usphone": "ˌriːˈlaɪsənsɪŋ",
+    "ukphone": "ˌriːˈlaɪsənsɪŋ"
+  },
+  {
+    "name": "license key",
+    "trans": [
+      "许可证密钥"
+    ],
+    "usphone": "ˈlaɪsəns kiː",
+    "ukphone": "ˈlaɪsəns kiː"
+  },
+  {
+    "name": "terms of service",
+    "trans": [
+      "服务条款"
+    ],
+    "usphone": "ˌtɜːrmz əv ˈsɜːrvɪs",
+    "ukphone": "ˌtɜːmz əv ˈsɜːvɪs"
+  },
+  {
+    "name": "acceptable use",
+    "trans": [
+      "可接受使用（规范）"
+    ],
+    "usphone": "əkˈsɛptəbəl ˈjuːs",
+    "ukphone": "əkˈsɛptəbəl ˈjuːs"
+  },
+  {
+    "name": "service level agreement",
+    "trans": [
+      "服务等级协议"
+    ],
+    "usphone": "ˈsɜːrvɪs ˌlɛvəl əˈɡriːmənt",
+    "ukphone": "ˈsɜːvɪs ˌlɛvəl əˈɡriːmənt"
+  },
+  {
+    "name": "uptime guarantee",
+    "trans": [
+      "正常运行时间保证"
+    ],
+    "usphone": "ˈʌptaɪm ˌɡærənˈtiː",
+    "ukphone": "ˈʌptaɪm ˌɡærənˈtiː"
+  },
+  {
+    "name": "service credit",
+    "trans": [
+      "服务抵扣额度",
+      "服务补偿积分"
+    ],
+    "usphone": "ˈsɜːrvɪs ˌkrɛdɪt",
+    "ukphone": "ˈsɜːvɪs ˌkrɛdɪt"
+  },
+  {
+    "name": "subscription term",
+    "trans": [
+      "订阅期限"
+    ],
+    "usphone": "səbˈskrɪpʃən tɜːrm",
+    "ukphone": "səbˈskrɪpʃən tɜːm"
+  },
+  {
+    "name": "seat license",
+    "trans": [
+      "按席位授权许可"
+    ],
+    "usphone": "ˈsiːt ˌlaɪsəns",
+    "ukphone": "ˈsiːt ˌlaɪsəns"
+  },
+  {
+    "name": "downtime",
+    "trans": [
+      "停机时间"
+    ],
+    "usphone": "ˈdaʊntaɪm",
+    "ukphone": "ˈdaʊntaɪm"
+  },
+  {
+    "name": "scheduled maintenance",
+    "trans": [
+      "计划内维护"
+    ],
+    "usphone": "ˈskɛdʒuːld ˈmeɪntənəns",
+    "ukphone": "ˈʃɛdjuːld ˈmeɪntənəns"
+  },
+  {
+    "name": "response time",
+    "trans": [
+      "响应时间"
+    ],
+    "usphone": "rɪˈspɑːns taɪm",
+    "ukphone": "rɪˈspɒns taɪm"
+  },
+  {
+    "name": "resolution time",
+    "trans": [
+      "问题解决时间"
+    ],
+    "usphone": "ˌrɛzəˈluːʃən taɪm",
+    "ukphone": "ˌrɛzəˈluːʃən taɪm"
+  },
+  {
+    "name": "severity level",
+    "trans": [
+      "故障严重级别"
+    ],
+    "usphone": "səˈvɛrəti ˌlɛvəl",
+    "ukphone": "sɪˈvɛrəti ˌlɛvəl"
+  },
+  {
+    "name": "escalation procedure",
+    "trans": [
+      "问题升级流程"
+    ],
+    "usphone": "ˌɛskəˈleɪʃən prəˈsiːdʒər",
+    "ukphone": "ˌɛskəˈleɪʃən prəˈsiːdʒə"
+  },
+  {
+    "name": "technical support",
+    "trans": [
+      "技术支持"
+    ],
+    "usphone": "ˈtɛknɪkəl səˈpɔːrt",
+    "ukphone": "ˈtɛknɪkəl səˈpɔːt"
+  },
+  {
+    "name": "service availability",
+    "trans": [
+      "服务可用性"
+    ],
+    "usphone": "ˈsɜːrvɪs əˌveɪləˈbɪləti",
+    "ukphone": "ˈsɜːvɪs əˌveɪləˈbɪləti"
+  },
+  {
+    "name": "account suspension",
+    "trans": [
+      "账户暂停"
+    ],
+    "usphone": "əˈkaʊnt səˈspɛnʃən",
+    "ukphone": "əˈkaʊnt səˈspɛnʃən"
+  },
+  {
+    "name": "subscription fee",
+    "trans": [
+      "订阅费"
+    ],
+    "usphone": "səbˈskrɪpʃən fiː",
+    "ukphone": "səbˈskrɪpʃən fiː"
+  },
+  {
+    "name": "billing cycle",
+    "trans": [
+      "计费周期"
+    ],
+    "usphone": "ˈbɪlɪŋ ˌsaɪkəl",
+    "ukphone": "ˈbɪlɪŋ ˌsaɪkəl"
+  },
+  {
+    "name": "late payment",
+    "trans": [
+      "逾期付款"
+    ],
+    "usphone": "ˌleɪt ˈpeɪmənt",
+    "ukphone": "ˌleɪt ˈpeɪmənt"
+  },
+  {
+    "name": "overage charge",
+    "trans": [
+      "超额使用费"
+    ],
+    "usphone": "ˈoʊvərɪdʒ tʃɑːrdʒ",
+    "ukphone": "ˈəʊvərɪdʒ tʃɑːdʒ"
+  },
+  {
+    "name": "usage limit",
+    "trans": [
+      "使用限额"
+    ],
+    "usphone": "ˈjuːsɪdʒ ˌlɪmɪt",
+    "ukphone": "ˈjuːsɪdʒ ˌlɪmɪt"
+  },
+  {
+    "name": "free trial",
+    "trans": [
+      "免费试用"
+    ],
+    "usphone": "ˌfriː ˈtraɪəl",
+    "ukphone": "ˌfriː ˈtraɪəl"
+  },
+  {
+    "name": "order form",
+    "trans": [
+      "订购单"
+    ],
+    "usphone": "ˈɔːrdər fɔːrm",
+    "ukphone": "ˈɔːdə fɔːm"
+  },
+  {
+    "name": "authorized user",
+    "trans": [
+      "授权用户"
+    ],
+    "usphone": "ˈɔːθəraɪzd ˈjuːzər",
+    "ukphone": "ˈɔːθəraɪzd ˈjuːzə"
+  },
+  {
+    "name": "access credentials",
+    "trans": [
+      "访问凭证"
+    ],
+    "usphone": "ˈæksɛs krəˈdɛnʃəlz",
+    "ukphone": "ˈæksɛs krɪˈdɛnʃəlz"
+  },
+  {
+    "name": "customer data",
+    "trans": [
+      "客户数据"
+    ],
+    "usphone": "ˈkʌstəmər ˈdeɪtə",
+    "ukphone": "ˈkʌstəmə ˈdeɪtə"
+  },
+  {
+    "name": "data retention",
+    "trans": [
+      "数据保留"
+    ],
+    "usphone": "ˈdeɪtə rɪˈtɛnʃən",
+    "ukphone": "ˈdeɪtə rɪˈtɛnʃən"
+  },
+  {
+    "name": "data portability",
+    "trans": [
+      "数据可携性"
+    ],
+    "usphone": "ˈdeɪtə ˌpɔːrtəˈbɪləti",
+    "ukphone": "ˈdeɪtə ˌpɔːtəˈbɪləti"
+  },
+  {
+    "name": "personal data",
+    "trans": [
+      "个人数据"
+    ],
+    "usphone": "ˈpɜːrsənəl ˈdeɪtə",
+    "ukphone": "ˈpɜːsənəl ˈdeɪtə"
+  },
+  {
+    "name": "data subject",
+    "trans": [
+      "数据主体"
+    ],
+    "usphone": "ˈdeɪtə ˈsʌbdʒɛkt",
+    "ukphone": "ˈdeɪtə ˈsʌbdʒɛkt"
+  },
+  {
+    "name": "data controller",
+    "trans": [
+      "数据控制者"
+    ],
+    "usphone": "ˈdeɪtə kənˈtroʊlər",
+    "ukphone": "ˈdeɪtə kənˈtrəʊlə"
+  },
+  {
+    "name": "data processor",
+    "trans": [
+      "数据处理者"
+    ],
+    "usphone": "ˈdeɪtə ˈprɑːsɛsər",
+    "ukphone": "ˈdeɪtə ˈprəʊsɛsə"
+  },
+  {
+    "name": "GDPR",
+    "trans": [
+      "通用数据保护条例"
+    ],
+    "usphone": "ˌdʒiː diː piː ˈɑːr",
+    "ukphone": "ˌdʒiː diː piː ˈɑː"
+  },
+  {
+    "name": "informed consent",
+    "trans": [
+      "知情同意"
+    ],
+    "usphone": "ɪnˈfɔːrmd kənˈsɛnt",
+    "ukphone": "ɪnˈfɔːmd kənˈsɛnt"
+  },
+  {
+    "name": "explicit consent",
+    "trans": [
+      "明示同意"
+    ],
+    "usphone": "ɪkˈsplɪsɪt kənˈsɛnt",
+    "ukphone": "ɪkˈsplɪsɪt kənˈsɛnt"
+  },
+  {
+    "name": "withdrawal of consent",
+    "trans": [
+      "撤回同意"
+    ],
+    "usphone": "wɪðˈdrɔːəl əv kənˈsɛnt",
+    "ukphone": "wɪðˈdrɔːəl əv kənˈsɛnt"
+  },
+  {
+    "name": "right of access",
+    "trans": [
+      "访问权",
+      "查阅权"
+    ],
+    "usphone": "ˈraɪt əv ˈæksɛs",
+    "ukphone": "ˈraɪt əv ˈæksɛs"
+  },
+  {
+    "name": "right to erasure",
+    "trans": [
+      "删除权",
+      "被遗忘权"
+    ],
+    "usphone": "ˈraɪt tu ɪˈreɪʃər",
+    "ukphone": "ˈraɪt tu ɪˈreɪʒə"
+  },
+  {
+    "name": "right to rectification",
+    "trans": [
+      "更正权"
+    ],
+    "usphone": "ˈraɪt tə ˌrɛktɪfɪˈkeɪʃən",
+    "ukphone": "ˈraɪt tə ˌrɛktɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "data breach",
+    "trans": [
+      "数据泄露"
+    ],
+    "usphone": "ˈdeɪtə briːtʃ",
+    "ukphone": "ˈdeɪtə briːtʃ"
+  },
+  {
+    "name": "breach notification",
+    "trans": [
+      "泄露通知"
+    ],
+    "usphone": "ˈbriːtʃ ˌnoʊtɪfɪˈkeɪʃən",
+    "ukphone": "ˈbriːtʃ ˌnəʊtɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "cross-border transfer",
+    "trans": [
+      "跨境传输"
+    ],
+    "usphone": "ˌkrɔːs ˈbɔːrdər ˈtrænsfɜːr",
+    "ukphone": "ˌkrɒs ˈbɔːdə ˈtrænsfɜː"
+  },
+  {
+    "name": "data localization",
+    "trans": [
+      "数据本地化"
+    ],
+    "usphone": "ˈdeɪtə ˌloʊkələˈzeɪʃən",
+    "ukphone": "ˈdeɪtə ˌləʊkəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "adequacy decision",
+    "trans": [
+      "充分性认定"
+    ],
+    "usphone": "ˈædɪkwəsi dɪˈsɪʒən",
+    "ukphone": "ˈædɪkwəsi dɪˈsɪʒən"
+  },
+  {
+    "name": "standard contractual clauses",
+    "trans": [
+      "标准合同条款"
+    ],
+    "usphone": "ˈstændərd kənˈtræktʃuəl ˈklɔːzɪz",
+    "ukphone": "ˈstændəd kənˈtræktʃuəl ˈklɔːzɪz"
+  },
+  {
+    "name": "binding corporate rules",
+    "trans": [
+      "约束性公司规则"
+    ],
+    "usphone": "ˈbaɪndɪŋ ˈkɔːrpərət ruːlz",
+    "ukphone": "ˈbaɪndɪŋ ˈkɔːpərət ruːlz"
+  },
+  {
+    "name": "privacy policy",
+    "trans": [
+      "隐私政策"
+    ],
+    "usphone": "ˈpraɪvəsi ˈpɑːləsi",
+    "ukphone": "ˈprɪvəsi ˈpɒləsi"
+  },
+  {
+    "name": "privacy by design",
+    "trans": [
+      "设计阶段保护隐私"
+    ],
+    "usphone": "ˈpraɪvəsi baɪ dɪˈzaɪn",
+    "ukphone": "ˈprɪvəsi baɪ dɪˈzaɪn"
+  },
+  {
+    "name": "data minimization",
+    "trans": [
+      "数据最小化"
+    ],
+    "usphone": "ˈdeɪtə ˌmɪnəməˈzeɪʃən",
+    "ukphone": "ˈdeɪtə ˌmɪnɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "purpose limitation",
+    "trans": [
+      "目的限制"
+    ],
+    "usphone": "ˈpɜːrpəs ˌlɪməˈteɪʃən",
+    "ukphone": "ˈpɜːpəs ˌlɪmɪˈteɪʃən"
+  },
+  {
+    "name": "retention period",
+    "trans": [
+      "保存期限"
+    ],
+    "usphone": "rɪˈtɛnʃən ˈpɪriəd",
+    "ukphone": "rɪˈtɛnʃən ˈpɪəriəd"
+  },
+  {
+    "name": "lawful basis",
+    "trans": [
+      "合法性基础"
+    ],
+    "usphone": "ˈlɔːfəl ˈbeɪsɪs",
+    "ukphone": "ˈlɔːfəl ˈbeɪsɪs"
+  },
+  {
+    "name": "legitimate interest",
+    "trans": [
+      "正当利益"
+    ],
+    "usphone": "ləˈdʒɪtəmət ˈɪntrəst",
+    "ukphone": "lɪˈdʒɪtɪmət ˈɪntrəst"
+  },
+  {
+    "name": "sensitive data",
+    "trans": [
+      "敏感数据"
+    ],
+    "usphone": "ˈsɛnsətɪv ˈdeɪtə",
+    "ukphone": "ˈsɛnsətɪv ˈdeɪtə"
+  },
+  {
+    "name": "anonymization",
+    "trans": [
+      "匿名化"
+    ],
+    "usphone": "əˌnɑːnəməˈzeɪʃən",
+    "ukphone": "əˌnɒnɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "pseudonymization",
+    "trans": [
+      "假名化"
+    ],
+    "usphone": "suːˌdɑːnəməˈzeɪʃən",
+    "ukphone": "sjuːˌdɒnɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "encryption",
+    "trans": [
+      "加密"
+    ],
+    "usphone": "ɪnˈkrɪpʃən",
+    "ukphone": "ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "access control",
+    "trans": [
+      "访问控制"
+    ],
+    "usphone": "ˈæksɛs kənˈtroʊl",
+    "ukphone": "ˈæksɛs kənˈtrəʊl"
+  },
+  {
+    "name": "impact assessment",
+    "trans": [
+      "影响评估"
+    ],
+    "usphone": "ˈɪmpækt əˈsɛsmənt",
+    "ukphone": "ˈɪmpækt əˈsɛsmənt"
+  },
+  {
+    "name": "data protection officer",
+    "trans": [
+      "数据保护官"
+    ],
+    "usphone": "ˈdeɪtə prəˈtɛkʃən ˈɔːfəsər",
+    "ukphone": "ˈdeɪtə prəˈtɛkʃən ˈɒfɪsə"
+  },
+  {
+    "name": "supervisory authority",
+    "trans": [
+      "监管机构"
+    ],
+    "usphone": "ˌsuːpərˈvaɪzəri əˈθɔːrəti",
+    "ukphone": "ˌsuːpəˈvaɪzəri ɔːˈθɒrəti"
+  },
+  {
+    "name": "compliance audit",
+    "trans": [
+      "合规审计"
+    ],
+    "usphone": "kəmˈplaɪəns ˈɔːdɪt",
+    "ukphone": "kəmˈplaɪəns ˈɔːdɪt"
+  },
+  {
+    "name": "accountability principle",
+    "trans": [
+      "问责原则"
+    ],
+    "usphone": "əˌkaʊntəˈbɪləti ˈprɪnsəpəl",
+    "ukphone": "əˌkaʊntəˈbɪləti ˈprɪnsəpəl"
+  },
+  {
+    "name": "third-party vendor",
+    "trans": [
+      "第三方供应商"
+    ],
+    "usphone": "ˌθɜːrd ˈpɑːrti ˈvɛndər",
+    "ukphone": "ˌθɜːd ˈpɑːti ˈvɛndə"
+  },
+  {
+    "name": "processing agreement",
+    "trans": [
+      "数据处理协议"
+    ],
+    "usphone": "ˈprɑːsɛsɪŋ əˈɡriːmənt",
+    "ukphone": "ˈprəʊsɛsɪŋ əˈɡriːmənt"
+  },
+  {
+    "name": "automated decision-making",
+    "trans": [
+      "自动化决策"
+    ],
+    "usphone": "ˈɔːtəmeɪtɪd dɪˈsɪʒən ˌmeɪkɪŋ",
+    "ukphone": "ˈɔːtəmeɪtɪd dɪˈsɪʒən ˌmeɪkɪŋ"
+  },
+  {
+    "name": "administrative fine",
+    "trans": [
+      "行政罚款"
+    ],
+    "usphone": "ədˈmɪnəstreɪtɪv faɪn",
+    "ukphone": "ədˈmɪnɪstrətɪv faɪn"
+  },
+  {
+    "name": "incorporation",
+    "trans": [
+      "公司注册成立"
+    ],
+    "usphone": "ɪnˌkɔːrpəˈreɪʃən",
+    "ukphone": "ɪnˌkɔːpəˈreɪʃən"
+  },
+  {
+    "name": "bylaws",
+    "trans": [
+      "公司章程细则"
+    ],
+    "usphone": "ˈbaɪlɔːz",
+    "ukphone": "ˈbaɪlɔːz"
+  },
+  {
+    "name": "articles of association",
+    "trans": [
+      "公司章程"
+    ],
+    "usphone": "ˈɑːrtɪkəlz əv əˌsoʊsiˈeɪʃən",
+    "ukphone": "ˈɑːtɪkəlz əv əˌsəʊsiˈeɪʃən"
+  },
+  {
+    "name": "fiduciary duty",
+    "trans": [
+      "信义义务",
+      "受信责任"
+    ],
+    "usphone": "fɪˈduːʃiɛri ˈduːti",
+    "ukphone": "fɪˈdjuːʃiəri ˈdjuːti"
+  },
+  {
+    "name": "duty of loyalty",
+    "trans": [
+      "忠实义务"
+    ],
+    "usphone": "ˈduːti əv ˈlɔɪəlti",
+    "ukphone": "ˈdjuːti əv ˈlɔɪəlti"
+  },
+  {
+    "name": "board resolution",
+    "trans": [
+      "董事会决议"
+    ],
+    "usphone": "ˈbɔːrd ˌrɛzəˈluːʃən",
+    "ukphone": "ˈbɔːd ˌrezəˈluːʃən"
+  },
+  {
+    "name": "board of directors",
+    "trans": [
+      "董事会"
+    ],
+    "usphone": "ˈbɔːrd əv dəˈrɛktərz",
+    "ukphone": "ˈbɔːd əv dəˈrektəz"
+  },
+  {
+    "name": "quorum",
+    "trans": [
+      "法定人数"
+    ],
+    "usphone": "ˈkwɔːrəm",
+    "ukphone": "ˈkwɔːrəm"
+  },
+  {
+    "name": "limited liability",
+    "trans": [
+      "有限责任"
+    ],
+    "usphone": "ˈlɪmɪtɪd ˌlaɪəˈbɪləti",
+    "ukphone": "ˈlɪmɪtɪd ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "subsidiary",
+    "trans": [
+      "子公司"
+    ],
+    "usphone": "səbˈsɪdiɛri",
+    "ukphone": "səbˈsɪdiəri"
+  },
+  {
+    "name": "parent company",
+    "trans": [
+      "母公司"
+    ],
+    "usphone": "ˈpɛrənt ˌkʌmpəni",
+    "ukphone": "ˈpeərənt ˌkʌmpəni"
+  },
+  {
+    "name": "holding company",
+    "trans": [
+      "控股公司"
+    ],
+    "usphone": "ˈhoʊldɪŋ ˌkʌmpəni",
+    "ukphone": "ˈhəʊldɪŋ ˌkʌmpəni"
+  },
+  {
+    "name": "joint venture",
+    "trans": [
+      "合资企业"
+    ],
+    "usphone": "ˌdʒɔɪnt ˈvɛntʃər",
+    "ukphone": "ˌdʒɔɪnt ˈventʃə"
+  },
+  {
+    "name": "general partnership",
+    "trans": [
+      "普通合伙"
+    ],
+    "usphone": "ˈdʒɛnərəl ˈpɑːrtnərʃɪp",
+    "ukphone": "ˈdʒenərəl ˈpɑːtnəʃɪp"
+  },
+  {
+    "name": "sole proprietorship",
+    "trans": [
+      "个人独资企业"
+    ],
+    "usphone": "ˈsoʊl prəˈpraɪətərʃɪp",
+    "ukphone": "ˈsəʊl prəˈpraɪətəʃɪp"
+  },
+  {
+    "name": "shareholder",
+    "trans": [
+      "股东"
+    ],
+    "usphone": "ˈʃɛrˌhoʊldər",
+    "ukphone": "ˈʃeəˌhəʊldə"
+  },
+  {
+    "name": "stakeholder",
+    "trans": [
+      "利益相关者"
+    ],
+    "usphone": "ˈsteɪkˌhoʊldər",
+    "ukphone": "ˈsteɪkˌhəʊldə"
+  },
+  {
+    "name": "chairperson",
+    "trans": [
+      "董事长",
+      "主席"
+    ],
+    "usphone": "ˈtʃɛrˌpɜːrsən",
+    "ukphone": "ˈtʃeəˌpɜːsən"
+  },
+  {
+    "name": "independent director",
+    "trans": [
+      "独立董事"
+    ],
+    "usphone": "ˌɪndɪˈpɛndənt dəˈrɛktər",
+    "ukphone": "ˌɪndɪˈpendənt dəˈrektə"
+  },
+  {
+    "name": "corporate secretary",
+    "trans": [
+      "公司秘书",
+      "董事会秘书"
+    ],
+    "usphone": "ˈkɔːrpərət ˈsɛkrəˌtɛri",
+    "ukphone": "ˈkɔːpərət ˈsekrətri"
+  },
+  {
+    "name": "audit committee",
+    "trans": [
+      "审计委员会"
+    ],
+    "usphone": "ˈɔːdɪt kəˌmɪti",
+    "ukphone": "ˈɔːdɪt kəˌmɪti"
+  },
+  {
+    "name": "annual general meeting",
+    "trans": [
+      "年度股东大会"
+    ],
+    "usphone": "ˈænjuəl ˈdʒɛnərəl ˈmiːtɪŋ",
+    "ukphone": "ˈænjuəl ˈdʒenərəl ˈmiːtɪŋ"
+  },
+  {
+    "name": "meeting minutes",
+    "trans": [
+      "会议纪要"
+    ],
+    "usphone": "ˈmiːtɪŋ ˈmɪnɪts",
+    "ukphone": "ˈmiːtɪŋ ˈmɪnɪts"
+  },
+  {
+    "name": "voting rights",
+    "trans": [
+      "表决权"
+    ],
+    "usphone": "ˈvoʊtɪŋ raɪts",
+    "ukphone": "ˈvəʊtɪŋ raɪts"
+  },
+  {
+    "name": "proxy",
+    "trans": [
+      "委托代理人",
+      "代理投票权"
+    ],
+    "usphone": "ˈprɑːksi",
+    "ukphone": "ˈprɒksi"
+  },
+  {
+    "name": "power of attorney",
+    "trans": [
+      "授权委托书"
+    ],
+    "usphone": "ˈpaʊər əv əˈtɜːrni",
+    "ukphone": "ˈpaʊər əv əˈtɜːni"
+  },
+  {
+    "name": "authorized signatory",
+    "trans": [
+      "授权签字人"
+    ],
+    "usphone": "ˈɔːθəˌraɪzd ˈsɪɡnəˌtɔːri",
+    "ukphone": "ˈɔːθəraɪzd ˈsɪɡnətəri"
+  },
+  {
+    "name": "share capital",
+    "trans": [
+      "股本"
+    ],
+    "usphone": "ˈʃɛr ˌkæpɪtəl",
+    "ukphone": "ˈʃeə ˌkæpɪtəl"
+  },
+  {
+    "name": "preferred stock",
+    "trans": [
+      "优先股"
+    ],
+    "usphone": "prɪˈfɜːrd stɑːk",
+    "ukphone": "prɪˈfɜːd stɒk"
+  },
+  {
+    "name": "dividend",
+    "trans": [
+      "股息",
+      "红利"
+    ],
+    "usphone": "ˈdɪvɪˌdɛnd",
+    "ukphone": "ˈdɪvɪdend"
+  },
+  {
+    "name": "conflict of interest",
+    "trans": [
+      "利益冲突"
+    ],
+    "usphone": "ˈkɑːnflɪkt əv ˈɪntrəst",
+    "ukphone": "ˈkɒnflɪkt əv ˈɪntrəst"
+  },
+  {
+    "name": "business judgment rule",
+    "trans": [
+      "商业判断规则"
+    ],
+    "usphone": "ˈbɪznəs ˈdʒʌdʒmənt ruːl",
+    "ukphone": "ˈbɪznəs ˈdʒʌdʒmənt ruːl"
+  },
+  {
+    "name": "corporate veil",
+    "trans": [
+      "公司面纱"
+    ],
+    "usphone": "ˈkɔːrpərət veɪl",
+    "ukphone": "ˈkɔːpərət veɪl"
+  },
+  {
+    "name": "registered agent",
+    "trans": [
+      "注册代理人"
+    ],
+    "usphone": "ˈrɛdʒɪstərd ˈeɪdʒənt",
+    "ukphone": "ˈredʒɪstəd ˈeɪdʒənt"
+  },
+  {
+    "name": "beneficial owner",
+    "trans": [
+      "受益所有人"
+    ],
+    "usphone": "ˌbɛnəˈfɪʃəl ˈoʊnər",
+    "ukphone": "ˌbenɪˈfɪʃəl ˈəʊnə"
+  },
+  {
+    "name": "merger",
+    "trans": [
+      "合并"
+    ],
+    "usphone": "ˈmɜːrdʒər",
+    "ukphone": "ˈmɜːdʒə"
+  },
+  {
+    "name": "dissolution",
+    "trans": [
+      "解散"
+    ],
+    "usphone": "ˌdɪsəˈluːʃən",
+    "ukphone": "ˌdɪsəˈluːʃən"
+  },
+  {
+    "name": "liquidation",
+    "trans": [
+      "清算"
+    ],
+    "usphone": "ˌlɪkwɪˈdeɪʃən",
+    "ukphone": "ˌlɪkwɪˈdeɪʃən"
+  },
+  {
+    "name": "vesting schedule",
+    "trans": [
+      "股权归属时间表"
+    ],
+    "usphone": "ˈvɛstɪŋ ˈskɛdʒuːl",
+    "ukphone": "ˈvestɪŋ ˈʃedjuːl"
+  },
+  {
+    "name": "cliff vesting",
+    "trans": [
+      "悬崖式归属",
+      "期满一次性归属"
+    ],
+    "usphone": "klɪf ˈvɛstɪŋ",
+    "ukphone": "klɪf ˈvestɪŋ"
+  },
+  {
+    "name": "stock option",
+    "trans": [
+      "股票期权"
+    ],
+    "usphone": "stɑːk ˈɑːpʃən",
+    "ukphone": "stɒk ˈɒpʃən"
+  },
+  {
+    "name": "restricted stock unit",
+    "trans": [
+      "限制性股票单位"
+    ],
+    "usphone": "rɪˈstrɪktɪd stɑːk ˈjuːnɪt",
+    "ukphone": "rɪˈstrɪktɪd stɒk ˈjuːnɪt"
+  },
+  {
+    "name": "exercise price",
+    "trans": [
+      "行权价"
+    ],
+    "usphone": "ˈɛksərsaɪz praɪs",
+    "ukphone": "ˈeksəsaɪz praɪs"
+  },
+  {
+    "name": "grant date",
+    "trans": [
+      "授予日"
+    ],
+    "usphone": "ɡrænt deɪt",
+    "ukphone": "ɡrɑːnt deɪt"
+  },
+  {
+    "name": "accelerated vesting",
+    "trans": [
+      "加速归属"
+    ],
+    "usphone": "əkˈsɛləreɪtɪd ˈvɛstɪŋ",
+    "ukphone": "əkˈseləreɪtɪd ˈvestɪŋ"
+  },
+  {
+    "name": "equity compensation",
+    "trans": [
+      "股权薪酬"
+    ],
+    "usphone": "ˈɛkwəti ˌkɑːmpənˈseɪʃən",
+    "ukphone": "ˈekwəti ˌkɒmpenˈseɪʃən"
+  },
+  {
+    "name": "option pool",
+    "trans": [
+      "期权池"
+    ],
+    "usphone": "ˈɑːpʃən puːl",
+    "ukphone": "ˈɒpʃən puːl"
+  },
+  {
+    "name": "dilution",
+    "trans": [
+      "股权稀释"
+    ],
+    "usphone": "daɪˈluːʃən",
+    "ukphone": "daɪˈluːʃən"
+  },
+  {
+    "name": "common stock",
+    "trans": [
+      "普通股"
+    ],
+    "usphone": "ˈkɑːmən stɑːk",
+    "ukphone": "ˈkɒmən stɒk"
+  },
+  {
+    "name": "buyback",
+    "trans": [
+      "股份回购"
+    ],
+    "usphone": "ˈbaɪbæk",
+    "ukphone": "ˈbaɪbæk"
+  },
+  {
+    "name": "forfeiture",
+    "trans": [
+      "没收",
+      "权利丧失"
+    ],
+    "usphone": "ˈfɔːrfɪtʃər",
+    "ukphone": "ˈfɔːfɪtʃə"
+  },
+  {
+    "name": "non-compete",
+    "trans": [
+      "竞业限制"
+    ],
+    "usphone": "ˌnɑːn kəmˈpiːt",
+    "ukphone": "ˌnɒn kəmˈpiːt"
+  },
+  {
+    "name": "non-disclosure agreement",
+    "trans": [
+      "保密协议"
+    ],
+    "usphone": "ˌnɑːn dɪsˈkloʊʒər əˈɡriːmənt",
+    "ukphone": "ˌnɒn dɪsˈkləʊʒər əˈɡriːmənt"
+  },
+  {
+    "name": "at-will employment",
+    "trans": [
+      "任意雇佣制"
+    ],
+    "usphone": "ət ˈwɪl ɪmˈplɔɪmənt",
+    "ukphone": "ət ˈwɪl ɪmˈplɔɪmənt"
+  },
+  {
+    "name": "severance pay",
+    "trans": [
+      "离职补偿金",
+      "遣散费"
+    ],
+    "usphone": "ˈsɛvərəns peɪ",
+    "ukphone": "ˈsevərəns peɪ"
+  },
+  {
+    "name": "independent contractor",
+    "trans": [
+      "独立承包人"
+    ],
+    "usphone": "ˌɪndɪˈpɛndənt ˈkɑːntræktər",
+    "ukphone": "ˌɪndɪˈpendənt kənˈtræktə"
+  },
+  {
+    "name": "IP assignment",
+    "trans": [
+      "知识产权转让"
+    ],
+    "usphone": "ˌaɪ ˈpiː əˈsaɪnmənt",
+    "ukphone": "ˌaɪ ˈpiː əˈsaɪnmənt"
+  },
+  {
+    "name": "offer letter",
+    "trans": [
+      "录用通知书"
+    ],
+    "usphone": "ˈɔːfər ˈlɛtər",
+    "ukphone": "ˈɒfə ˈletə"
+  },
+  {
+    "name": "probation period",
+    "trans": [
+      "试用期"
+    ],
+    "usphone": "proʊˈbeɪʃən ˈpɪriəd",
+    "ukphone": "prəˈbeɪʃən ˈpɪəriəd"
+  },
+  {
+    "name": "wrongful termination",
+    "trans": [
+      "非法解雇"
+    ],
+    "usphone": "ˈrɔːŋfəl ˌtɜːrmɪˈneɪʃən",
+    "ukphone": "ˈrɒŋfəl ˌtɜːmɪˈneɪʃən"
+  },
+  {
+    "name": "constructive dismissal",
+    "trans": [
+      "推定解雇",
+      "变相辞退"
+    ],
+    "usphone": "kənˈstrʌktɪv dɪsˈmɪsəl",
+    "ukphone": "kənˈstrʌktɪv dɪsˈmɪsəl"
+  },
+  {
+    "name": "redundancy",
+    "trans": [
+      "裁员",
+      "冗员"
+    ],
+    "usphone": "rɪˈdʌndənsi",
+    "ukphone": "rɪˈdʌndənsi"
+  },
+  {
+    "name": "garden leave",
+    "trans": [
+      "带薪休假待离职"
+    ],
+    "usphone": "ˈɡɑːrdən liːv",
+    "ukphone": "ˈɡɑːdən liːv"
+  },
+  {
+    "name": "collective bargaining",
+    "trans": [
+      "集体谈判"
+    ],
+    "usphone": "kəˈlɛktɪv ˈbɑːrɡənɪŋ",
+    "ukphone": "kəˈlektɪv ˈbɑːɡənɪŋ"
+  },
+  {
+    "name": "overtime pay",
+    "trans": [
+      "加班费"
+    ],
+    "usphone": "ˈoʊvərtaɪm peɪ",
+    "ukphone": "ˈəʊvətaɪm peɪ"
+  },
+  {
+    "name": "exempt employee",
+    "trans": [
+      "豁免加班费员工"
+    ],
+    "usphone": "ɪɡˈzɛmpt ɪmˈplɔɪiː",
+    "ukphone": "ɪɡˈzempt ɪmˈplɔɪiː"
+  },
+  {
+    "name": "minimum wage",
+    "trans": [
+      "最低工资"
+    ],
+    "usphone": "ˈmɪnɪməm weɪdʒ",
+    "ukphone": "ˈmɪnɪməm weɪdʒ"
+  },
+  {
+    "name": "anti-discrimination",
+    "trans": [
+      "反歧视"
+    ],
+    "usphone": "ˌænti dɪˌskrɪmɪˈneɪʃən",
+    "ukphone": "ˌænti dɪˌskrɪmɪˈneɪʃən"
+  },
+  {
+    "name": "workplace harassment",
+    "trans": [
+      "职场骚扰"
+    ],
+    "usphone": "ˈwɜːrkpleɪs həˈræsmənt",
+    "ukphone": "ˈwɜːkpleɪs ˈhærəsmənt"
+  },
+  {
+    "name": "whistleblower",
+    "trans": [
+      "举报人",
+      "吹哨人"
+    ],
+    "usphone": "ˈwɪsəlˌbloʊər",
+    "ukphone": "ˈwɪsəlˌbləʊə"
+  },
+  {
+    "name": "retaliation",
+    "trans": [
+      "打击报复"
+    ],
+    "usphone": "rɪˌtæliˈeɪʃən",
+    "ukphone": "rɪˌtæliˈeɪʃən"
+  },
+  {
+    "name": "fringe benefits",
+    "trans": [
+      "附加福利"
+    ],
+    "usphone": "frɪndʒ ˈbɛnəfɪts",
+    "ukphone": "frɪndʒ ˈbenɪfɪts"
+  },
+  {
+    "name": "misclassification",
+    "trans": [
+      "用工身份错误归类"
+    ],
+    "usphone": "ˌmɪsˌklæsəfəˈkeɪʃən",
+    "ukphone": "ˌmɪsˌklæsɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "arbitration",
+    "trans": [
+      "仲裁"
+    ],
+    "usphone": "ˌɑːrbɪˈtreɪʃən",
+    "ukphone": "ˌɑːbɪˈtreɪʃən"
+  },
+  {
+    "name": "mediation",
+    "trans": [
+      "调解"
+    ],
+    "usphone": "ˌmiːdiˈeɪʃən",
+    "ukphone": "ˌmiːdiˈeɪʃən"
+  },
+  {
+    "name": "jurisdiction",
+    "trans": [
+      "管辖权",
+      "司法辖区"
+    ],
+    "usphone": "ˌdʒʊrɪsˈdɪkʃən",
+    "ukphone": "ˌdʒʊərɪsˈdɪkʃən"
+  },
+  {
+    "name": "governing law",
+    "trans": [
+      "准据法",
+      "管辖法律"
+    ],
+    "usphone": "ˈɡʌvərnɪŋ lɔː",
+    "ukphone": "ˈɡʌvənɪŋ lɔː"
+  },
+  {
+    "name": "subpoena",
+    "trans": [
+      "传票",
+      "传唤"
+    ],
+    "usphone": "səˈpiːnə",
+    "ukphone": "səˈpiːnə"
+  },
+  {
+    "name": "class action",
+    "trans": [
+      "集体诉讼"
+    ],
+    "usphone": "ˌklæs ˈækʃən",
+    "ukphone": "ˌklɑːs ˈækʃən"
+  },
+  {
+    "name": "regulatory compliance",
+    "trans": [
+      "监管合规"
+    ],
+    "usphone": "ˈrɛɡjələtɔːri kəmˈplaɪəns",
+    "ukphone": "ˈrɛɡjələtəri kəmˈplaɪəns"
+  },
+  {
+    "name": "litigation",
+    "trans": [
+      "诉讼"
+    ],
+    "usphone": "ˌlɪtɪˈɡeɪʃən",
+    "ukphone": "ˌlɪtɪˈɡeɪʃən"
+  },
+  {
+    "name": "plaintiff",
+    "trans": [
+      "原告"
+    ],
+    "usphone": "ˈpleɪntɪf",
+    "ukphone": "ˈpleɪntɪf"
+  },
+  {
+    "name": "defendant",
+    "trans": [
+      "被告"
+    ],
+    "usphone": "dɪˈfɛndənt",
+    "ukphone": "dɪˈfɛndənt"
+  },
+  {
+    "name": "claimant",
+    "trans": [
+      "索赔人",
+      "申请人"
+    ],
+    "usphone": "ˈkleɪmənt",
+    "ukphone": "ˈkleɪmənt"
+  },
+  {
+    "name": "respondent",
+    "trans": [
+      "被申请人",
+      "答辩人"
+    ],
+    "usphone": "rɪˈspɑːndənt",
+    "ukphone": "rɪˈspɒndənt"
+  },
+  {
+    "name": "arbitral tribunal",
+    "trans": [
+      "仲裁庭"
+    ],
+    "usphone": "ˈɑːrbɪtrəl traɪˈbjuːnəl",
+    "ukphone": "ˈɑːbɪtrəl traɪˈbjuːnəl"
+  },
+  {
+    "name": "arbitral award",
+    "trans": [
+      "仲裁裁决"
+    ],
+    "usphone": "ˈɑːrbɪtrəl əˈwɔːrd",
+    "ukphone": "ˈɑːbɪtrəl əˈwɔːd"
+  },
+  {
+    "name": "settlement agreement",
+    "trans": [
+      "和解协议"
+    ],
+    "usphone": "ˈsɛtəlmənt əˈɡriːmənt",
+    "ukphone": "ˈsɛtəlmənt əˈɡriːmənt"
+  },
+  {
+    "name": "cause of action",
+    "trans": [
+      "诉因",
+      "诉由"
+    ],
+    "usphone": "ˌkɔːz əv ˈækʃən",
+    "ukphone": "ˌkɔːz əv ˈækʃən"
+  },
+  {
+    "name": "statute of limitations",
+    "trans": [
+      "诉讼时效"
+    ],
+    "usphone": "ˈstætʃuːt əv ˌlɪmɪˈteɪʃənz",
+    "ukphone": "ˈstætʃuːt əv ˌlɪmɪˈteɪʃənz"
+  },
+  {
+    "name": "burden of proof",
+    "trans": [
+      "举证责任"
+    ],
+    "usphone": "ˌbɜːrdən əv ˈpruːf",
+    "ukphone": "ˌbɜːdən əv ˈpruːf"
+  },
+  {
+    "name": "due process",
+    "trans": [
+      "正当程序"
+    ],
+    "usphone": "ˌduː ˈprɑːsɛs",
+    "ukphone": "ˌdjuː ˈprəʊsɛs"
+  },
+  {
+    "name": "discovery",
+    "trans": [
+      "证据开示"
+    ],
+    "usphone": "dɪˈskʌvəri",
+    "ukphone": "dɪˈskʌvəri"
+  },
+  {
+    "name": "deposition",
+    "trans": [
+      "庭外取证",
+      "宣誓证词"
+    ],
+    "usphone": "ˌdɛpəˈzɪʃən",
+    "ukphone": "ˌdɛpəˈzɪʃən"
+  },
+  {
+    "name": "affidavit",
+    "trans": [
+      "宣誓书"
+    ],
+    "usphone": "ˌæfɪˈdeɪvɪt",
+    "ukphone": "ˌæfɪˈdeɪvɪt"
+  },
+  {
+    "name": "testimony",
+    "trans": [
+      "证词"
+    ],
+    "usphone": "ˈtɛstɪmoʊni",
+    "ukphone": "ˈtɛstɪməni"
+  },
+  {
+    "name": "judgment",
+    "trans": [
+      "判决"
+    ],
+    "usphone": "ˈdʒʌdʒmənt",
+    "ukphone": "ˈdʒʌdʒmənt"
+  },
+  {
+    "name": "appeal",
+    "trans": [
+      "法律上诉",
+      "提起上诉"
+    ],
+    "usphone": "əˈpiːl",
+    "ukphone": "əˈpiːl"
+  },
+  {
+    "name": "enforcement",
+    "trans": [
+      "强制执行",
+      "执法"
+    ],
+    "usphone": "ɪnˈfɔːrsmənt",
+    "ukphone": "ɪnˈfɔːsmənt"
+  },
+  {
+    "name": "specific performance",
+    "trans": [
+      "实际履行",
+      "强制履行"
+    ],
+    "usphone": "spəˈsɪfɪk pərˈfɔːrməns",
+    "ukphone": "spəˈsɪfɪk pəˈfɔːməns"
+  },
+  {
+    "name": "breach of contract",
+    "trans": [
+      "违约"
+    ],
+    "usphone": "ˌbriːtʃ əv ˈkɑːntrækt",
+    "ukphone": "ˌbriːtʃ əv ˈkɒntrækt"
+  },
+  {
+    "name": "regulator",
+    "trans": [
+      "监管机构"
+    ],
+    "usphone": "ˈrɛɡjəleɪtər",
+    "ukphone": "ˈrɛɡjəleɪtə"
+  },
+  {
+    "name": "statute",
+    "trans": [
+      "成文法",
+      "法规"
+    ],
+    "usphone": "ˈstætʃuːt",
+    "ukphone": "ˈstætʃuːt"
+  },
+  {
+    "name": "sanctions",
+    "trans": [
+      "制裁",
+      "处罚"
+    ],
+    "usphone": "ˈsæŋkʃənz",
+    "ukphone": "ˈsæŋkʃənz"
+  },
+  {
+    "name": "civil penalty",
+    "trans": [
+      "民事罚款"
+    ],
+    "usphone": "ˌsɪvəl ˈpɛnəlti",
+    "ukphone": "ˌsɪvəl ˈpɛnəlti"
+  },
+  {
+    "name": "due diligence",
+    "trans": [
+      "尽职调查"
+    ],
+    "usphone": "ˌduː ˈdɪlɪdʒəns",
+    "ukphone": "ˌdjuː ˈdɪlɪdʒəns"
+  },
+  {
+    "name": "audit trail",
+    "trans": [
+      "审计轨迹"
+    ],
+    "usphone": "ˈɔːdɪt treɪl",
+    "ukphone": "ˈɔːdɪt treɪl"
+  },
+  {
+    "name": "anti-money laundering",
+    "trans": [
+      "反洗钱"
+    ],
+    "usphone": "ˌænti ˈmʌni ˌlɔːndərɪŋ",
+    "ukphone": "ˌænti ˈmʌni ˌlɔːndərɪŋ"
+  },
+  {
+    "name": "consent decree",
+    "trans": [
+      "和解判令",
+      "同意令"
+    ],
+    "usphone": "kənˈsɛnt dɪˈkriː",
+    "ukphone": "kənˈsɛnt dɪˈkriː"
+  }
+]

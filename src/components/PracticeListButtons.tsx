@@ -1,5 +1,5 @@
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { buttonVariants } from '@/components/ui/button'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useListPractice } from '@/hooks/useListPractice'
 import type { PracticeListId } from '@/store/wordBookAtom'
@@ -18,8 +18,8 @@ export default function PracticeListButtons({ listId, isPreparing = false, disab
   const { isUnfinished, goOn } = useListPractice()
   const canGoOn = isUnfinished(listId)
   const isPhone = useIsPhone()
-  const main = isPhone ? PHONE_PRIMARY_BUTTON : PRIMARY_BUTTON
-  const other = isPhone ? PHONE_BUTTON : OUTLINE_BUTTON
+  const main = isPhone ? PHONE_PRIMARY_BUTTON : buttonVariants()
+  const other = isPhone ? PHONE_BUTTON : buttonVariants({ variant: 'outline' })
 
   return (
     <>

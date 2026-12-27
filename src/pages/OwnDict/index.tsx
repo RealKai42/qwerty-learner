@@ -3,7 +3,7 @@ import ExportMenu from './ExportMenu'
 import WordRow from './WordRow'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import UndoToast from '@/components/UndoToast'
-import { DANGER_BUTTON, GHOST_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useVisibleRows } from '@/hooks/useVisibleRows'
@@ -124,7 +124,7 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
           }}
           aria-label={t('ownDict.search')}
           placeholder={t('ownDict.search')}
-          className="h-9 w-48 rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+          className="h-9 w-48 rounded-md border border-border bg-background px-3 text-sm text-foreground placeholder:text-gray-400 focus:ring-2 focus:ring-ring focus:outline-hidden"
         />
       </div>
       <AddWord dictId={id} wordCount={rows.length} isTaken={isTaken} />
@@ -132,10 +132,10 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
       <div
         ref={scrollRef}
         onScroll={onScroll}
-        className="customized-scrollbar mt-3 min-h-0 flex-1 overflow-y-auto rounded-lg border border-gray-200 dark:border-gray-700"
+        className="customized-scrollbar mt-3 min-h-0 flex-1 overflow-y-auto rounded-lg border border-border"
       >
         {shown.length === 0 ? (
-          <p className="px-4 py-10 text-center text-sm text-gray-500 dark:text-gray-400">{t('ownDict.noResults')}</p>
+          <p className="px-4 py-10 text-center text-sm text-muted-foreground">{t('ownDict.noResults')}</p>
         ) : (
           <ol aria-label={t('ownDict.words')} className="relative" style={{ height: shown.length * ROW_HEIGHT }}>
             {shown.slice(first, last).map((row, offset) => (
@@ -152,11 +152,11 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
           </ol>
         )}
       </div>
-      <div className="flex flex-wrap items-center gap-3 pb-2 pt-3">
-        <button type="button" className={GHOST_BUTTON} onClick={() => navigate('/gallery', { state: { ...nextPageState, shelfOf: id } })}>
+      <div className="flex flex-wrap items-center gap-3 pt-3 pb-2">
+        <Button type="button" variant="ghost" onClick={() => navigate('/gallery', { state: { ...nextPageState, shelfOf: id } })}>
           {t('ownDict.toGallery')}
-        </button>
-        <span className="text-[13px] text-gray-500 dark:text-gray-400">{t('ownDict.savedAtOnce')}</span>
+        </Button>
+        <span className="text-[13px] text-muted-foreground">{t('ownDict.savedAtOnce')}</span>
         <DeleteDict id={id} name={name} />
       </div>
       <div role="status" className="pointer-events-none absolute inset-x-0 bottom-16 flex justify-center">
@@ -184,7 +184,7 @@ function NameField({ id, name }: { id: string; name: string }) {
     else if (next !== name) void updateCustomDict(id, { name: next }).catch(() => showNotice(t('ownDict.saveFailed')))
   }
   return (
-    <label className="flex min-w-0 flex-1 items-center gap-2.5 text-sm text-gray-600 dark:text-gray-300">
+    <label className="flex min-w-0 flex-1 items-center gap-2.5 text-sm text-secondary-foreground">
       <span className="shrink-0">{t('importDict.check.name')}</span>
       <input
         value={text}
@@ -192,7 +192,7 @@ function NameField({ id, name }: { id: string; name: string }) {
         onChange={(event) => setText(event.target.value)}
         onBlur={save}
         onKeyDown={(event) => event.key === 'Enter' && !event.nativeEvent.isComposing && event.currentTarget.blur()}
-        className="h-9 w-full max-w-xs text-ellipsis rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+        className="h-9 w-full max-w-xs rounded-md border border-border bg-background px-3 text-sm text-ellipsis text-foreground focus:ring-2 focus:ring-ring focus:outline-hidden"
       />
     </label>
   )
@@ -221,20 +221,20 @@ function DeleteDict({ id, name }: { id: string; name: string }) {
 
   if (!isAsking) {
     return (
-      <button type="button" className={`ml-auto ${GHOST_BUTTON}`} onClick={() => setIsAsking(true)}>
+      <Button type="button" variant="ghost" className="ml-auto" onClick={() => setIsAsking(true)}>
         {t('ownDict.delete')}
-      </button>
+      </Button>
     )
   }
   return (
     <div role="group" aria-label={t('ownDict.delete')} className="ml-auto flex flex-wrap items-center gap-2">
-      <span className="text-sm text-gray-600 dark:text-gray-300">{t('ownDict.deleteQuestion', { name })}</span>
-      <button type="button" className={SECONDARY_BUTTON} onClick={() => setIsAsking(false)}>
+      <span className="text-sm text-secondary-foreground">{t('ownDict.deleteQuestion', { name })}</span>
+      <Button type="button" variant="secondary" onClick={() => setIsAsking(false)}>
         {t('ownDict.keep')}
-      </button>
-      <button type="button" autoFocus className={DANGER_BUTTON} onClick={remove}>
+      </Button>
+      <Button type="button" autoFocus variant="destructive" onClick={remove}>
         {t('ownDict.deleteConfirm')}
-      </button>
+      </Button>
     </div>
   )
 }

@@ -1,5 +1,5 @@
-<div align=center>
-<img  src="../src/assets/logo.svg"/>
+<div align="center">
+  <img src="../src/assets/logo.svg" width="84" alt="Qwerty Learner Logo" />
 </div>
 
 <h1 align="center">
@@ -7,9 +7,9 @@
 </h1>
 
 <p align="center">
-  <a href="../README.md">中文</a>
-  <a href="./README_EN.md">English</a>
-  <a href="./README_JP.md">日本語</a>
+  <a href="../README.md">简体中文</a> ·
+  <a href="./README_EN.md">English</a> ·
+  <strong>日本語</strong>
 </p>
 
 <p align="center">
@@ -17,29 +17,40 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Realkai42/qwerty-learner/blob/master/LICENSE"><img src="https://img.shields.io/github/license/Realkai42/qwerty-learner" alt="License"></a>
-  <a><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"/></a>
-  <a><img src="https://img.shields.io/badge/Powered%20by-React-blue"/></a>
+  無料・オープンソース・登録不要、PC でもスマホでも開いてすぐ練習
 </p>
 
-<div align=center>
-<img  src="../docs/Screenshot.png"/>
+<p align="center">
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/RealKai42/qwerty-learner" alt="License" /></a>
+  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome" /></a>
+  <img src="https://img.shields.io/badge/Powered%20by-React%20%2B%20Vite-blue" alt="Powered by React + Vite" />
+  <a href="https://github.com/RealKai42/qwerty-learner/stargazers"><img src="https://img.shields.io/github/stars/RealKai42/qwerty-learner" alt="GitHub Stars" /></a>
+  <a href="https://github.com/RealKai42/qwerty-learner/network/members"><img src="https://img.shields.io/github/forks/RealKai42/qwerty-learner" alt="GitHub Forks" /></a>
+</p>
+
+<div align="center">
+  <a href="https://trendshift.io/repositories/3239" target="_blank" rel="noreferrer">
+    <img src="https://trendshift.io/api/badge/repositories/3239" alt="RealKai42/qwerty-learner | Trendshift" width="250" height="55" />
+  </a>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Screenshot-dark.png" />
+    <img src="./Screenshot.png" alt="Qwerty Learner デスクトップ練習画面" width="100%" />
+  </picture>
 </div>
 
 ## 📸 オンラインアクセス
 
-Vercel: <https://qwerty.kaiyi.cool/> , <https://qwerty-learner.vercel.app/>
-GitHub Pages: <https://realkai42.github.io/qwerty-learner/>
-<br/>
-<br/>
+- **公式サイト**：<https://qwerty.kaiyi.cool/>（PC・スマートフォン両対応）
+- **GitHub Pages**：<https://realkai42.github.io/qwerty-learner/>
+- **ミラーリポジトリ**：[GitCode](https://gitcode.com/RealKai42/qwerty-learner/overview) · [Gitee](https://gitee.com/KaiyiWing/qwerty-learner)
 
-プロジェクトは VSCode プラグイン版をリリースしました。ワンクリックで起動し、いつでも練習を開始できます。
-[VSCode Plugin Market](https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner)
-[GitHub](https://github.com/Realkai42/qwerty-learner-vscode)
+プロジェクトは VS Code プラグイン版（インストール数 5 万+）も公開しています。ワンクリックで起動し、いつでも練習を開始できます：
+[VSCode Plugin Market](https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner) · [GitHub](https://github.com/RealKai42/qwerty-learner-vscode)
 
-<br />
-
-## クイックデプロイ
+## 🚀 クイックデプロイ
 
 ### Vercel
 
@@ -47,10 +58,18 @@ GitHub Pages: <https://realkai42.github.io/qwerty-learner/>
 
 #### デプロイ手順
 
-1. `Vercel Build & Development Settings` -> `Output Directory` を "build" に更新します。
-2. デプロイボタンをクリックします。
+1. `Vercel Build & Development Settings` -> `Output Directory` を `build` に更新します
+2. デプロイボタンをクリックします
 
-<br />
+### Docker
+
+```sh
+git clone https://github.com/RealKai42/qwerty-learner.git
+cd qwerty-learner
+docker compose up -d
+```
+
+起動後、`http://localhost:8990/` にアクセスしてください（ポート設定は [docker-compose.yaml](../docker-compose.yaml) で変更可能です）。
 
 ## ✨ 設計思想
 
@@ -58,183 +77,186 @@ GitHub Pages: <https://realkai42.github.io/qwerty-learner/>
 
 同時に、英語のスキルを強化するためには、単語の暗記を継続する必要があります 📕。このソフトウェアは、英語の単語記憶と英語キーボード入力の筋肉記憶のトレーニングを組み合わせており、単語を暗記しながら筋肉記憶を強化することができます。
 
-誤った筋肉記憶を形成しないようにするために、設計上、ユーザーが単語を間違って入力した場合、単語を再入力する必要があります。これにより、ユーザーが正しい筋肉記憶を維持することができます。
+誤った筋肉記憶を形成しないようにするために、設計上、ユーザーが単語を間違って入力した場合、単語を再入力する必要があります（設定から入力を保持するモードにも切替可能です）。これにより、ユーザーが正しい筋肉記憶を維持することができます。
 
-このソフトウェアは、英語のコンピュータベースの試験を受ける必要がある人々にも役立ちます。
+このソフトウェアは、英語のコンピュータベースの試験を受ける必要がある人々にも役立ちます。現在はさらに**単語 → 例文 → 記事**と間隔反復復習までを一貫してカバーしています。
 
 **For Coder**：
 
 プログラマーが仕事でよく使う単語の辞書が内蔵されており、仕事でよく使う単語を練習し、入力速度を向上させることができます。また、多くのプログラミング言語の API の練習も内蔵されており、プログラマーが一般的な API に迅速に慣れるのに役立ちます。さらに多くの言語の API が順次追加されています...
 
-<div align=center>
-<img  src="https://github.com/Realkai42/qwerty-learner/blob/master/docs/coder.png"/>
+<div align="center">
+  <img src="./coder.png" alt="For Coder API 練習画面" width="100%" />
 </div>
-
-<br />
-<br />
 
 ## 🛠 機能一覧
 
-### 辞書
+### 辞書 & カスタム辞書のインポート
 
-CET-4、CET-6、GMAT、GRE、IELTS、SAT、TOEFL、大学院英語、専門英語 4 級、専門英語 8 級などの一般的な辞書が内蔵されています。また、プログラマーがよく使う英単語や多くのプログラミング言語の API の辞書も内蔵されています。できる限り多くのユーザーの単語記憶のニーズを満たすよう努めており、コミュニティからのさらなる辞書の貢献も歓迎します。
-<br />
-<br />
+**600+ 種類・65 万語以上**の辞書を内蔵し、学習目的別の本棚ビューと検索機能を備えています。小中高校の教科書、CET-4 / CET-6、大学院入試、IELTS / TOEFL / GRE / GMAT / SAT / PTE、日常・専門英語、プログラマー向け英単語や各種プログラミング言語の API、さらには日本語・ドイツ語・カザフ語・インドネシア語など多言語に対応。テキスト貼り付けや `.xlsx` / `.xls` / `.csv` / `.tsv` / `.txt` / `.md` のドラッグ＆ドロップで自分だけの辞書をインポートすることもできます。
 
-### 音声記号表示、発音機能
-
-単語を記憶する際に、発音と音声記号を同時に記憶するのに役立ちます。
-
-<div align=center>
-<img  src="https://github.com/Realkai42/qwerty-learner/blob/master/docs/phonetic.jpeg"/>
+<div align="center">
+  <img src="./gallery.png" alt="Qwerty Learner 辞書ギャラリー" width="100%" />
 </div>
-<br />
-<br />
 
-### 書き取りモード
+### 音声記号表示・発音・例文機能
 
-ユーザーが章の練習を完了した後、その章を暗記するかどうかのオプションが表示されます。これにより、ユーザーがその章で学んだ単語を強化するのに役立ちます。
+単語を記憶する際に、発音と音声記号を同時に記憶するのに役立ちます。米音／英音および多言語の発音と再生速度調整に対応し、英語見出し語の 90% 以上および主要日本語辞書に品詞・対訳例文を収録、頻出コロケーションや覚え方のヒントも確認できます。
 
-<div align=center>
-<img  src="https://github.com/Realkai42/qwerty-learner/blob/master/docs/dictation.png"/>
+### 書き取りモードと復習サイクル
+
+ユーザーが章の練習を完了した後、その章を暗記するかどうかのオプションが表示されます。さらに**全隠し・母音隠し・子音隠し・ランダム隠し**の 4 種類の書き取りモードや、章末の「覚えきれなかった単語だけ再練習」にも対応しています。
+
+- **間隔反復による毎日の復習**：1 日・2 日・4 日・7 日と間隔を広げながら忘却前に自動で出題。
+- **ミス帳**：間違えた単語と回数を記録し、Excel エクスポートや直接再練習が可能。
+- **単語帳**：覚えたい単語をブックマークして単独練習・エクスポートが可能。
+- **既知語管理**：覚えた単語を全辞書で自動スキップし、辞書ごとに進捗を独立保存。
+
+### 例文・記事タイピング練習
+
+- **例文練習**：練習中の辞書から 10 文ずつのセットを作成し、「見ながら入力 → 穴埋め入力 → 翌日に訳文のみから復習」の 3 段階で定着を支援。文全体／単語ごとの読み上げにも対応。
+- **記事練習**：パブリックドメインおよびオープンライセンスの **300 記事以上**（寓話、名作抜粋、スピーチ、詩、漢詩文、技術ガイドなど）を収録。検索や学習済み単語に基づくおすすめ表示に加え、**自分の英文を貼り付けて練習**することもできます。
+
+<div align="center">
+  <img src="./articles.png" alt="Qwerty Learner 記事練習画面" width="100%" />
 </div>
-<br />
-<br />
 
-### 速度、正確性の表示
+### 速度・正確性の表示と学習統計
 
-ユーザーの入力速度と正確性を定量化し、ユーザーが自分のスキルの向上を実感できるようにします。
+ユーザーの入力速度と正確性を定量化し、自分のスキルの向上を実感できるようにします。
 
-<div align=center>
-<img  src="https://github.com/Realkai42/qwerty-learner/blob/master/docs/speed.jpeg"/>
+新しい学習統計ページでは、単語ごとの定着状況、例文・記事の累計記録、日次ヒートマップ、入力速度の推移、ミスしやすいキーと指の分析を可視化。章の結果や統計のシェア画像生成、年末の年間振り返りにも対応しています。
+
+<div align="center">
+  <img src="./analysis.png" alt="Qwerty Learner 学習統計画面" width="100%" />
 </div>
-<br />
-<br />
 
-## 貢献方法
+### モバイル版・ローカル自動バックアップ・快適な細部
 
-### コードの貢献
+- **フル機能モバイル版**：タッチ操作に最適化した内蔵キーボードを備え、スマートフォン単体で単語・例文・記事を練習可能（タブレットの外付けキーボードにも対応）。
+- **ローカル保存 & 自動バックアップ**：アカウント不要でブラウザの IndexedDB に保存。ローカルフォルダへの**自動バックアップ**や、デバイス間でのバックアップ統合・取り消しに対応。
+- **カスタマイズ性**：中国語／英語 UI 切替、ダークモード、14 種類のメカニカルキーボード打鍵音、単語ループ、シャッフル、運指ガイド、カスタムショートカット、フォントサイズ調整。
 
-[Call for Contributor](https://github.com/Realkai42/qwerty-learner/issues/390)
-[貢献ガイドライン](./docs/CONTRIBUTING.md)
+<div align="center">
+  <img src="./mobile.png" alt="Qwerty Learner モバイル版画面" width="100%" />
+</div>
 
-### 辞書の貢献
+## 🤝 貢献方法
 
-[辞書のインポート](./docs/toBuildDict.md)
+- **コードの貢献**：[Call for Contributor](https://github.com/RealKai42/qwerty-learner/issues/390) · [貢献ガイドライン](./CONTRIBUTING.md)
+- **辞書の貢献**：[辞書のインポート](./toBuildDict.md)（追加後に `yarn check:dicts` を実行してください）
+- **記事・例文の貢献**：[docs/articles.md](./articles.md) · [examples/README.md](../examples/README.md)
 
-## プロジェクトの実行
+## 💻 プロジェクトの実行
 
-このプロジェクトは `React` をベースに開発されており、実行には node 環境が必要です。
+このプロジェクトは `React`、`TypeScript`、`Vite` をベースに開発されており、実行には Node.js（20+ 推奨）環境が必要です。
 
 ### 手動インストール
 
-1. NodeJS をインストールします。参考：[公式ドキュメント](https://nodejs.org/en/download)
-2. `git clone` を使用してプロジェクトをローカルにダウンロードします。git を使用しない場合、依存関係が不足して実行できない可能性があります。
-3. コマンドラインを開き、プロジェクトのルートディレクトリで `yarn install` を実行して依存関係をダウンロードします。
-4. `yarn start` を実行してプロジェクトを起動します。プロジェクトのデフォルトアドレスは `http://localhost:5173/` です。
-5. ブラウザで `http://localhost:5173/` を開いてプロジェクトにアクセスします。
+1. NodeJS（20+ 推奨）をインストールします。参考：[公式ドキュメント](https://nodejs.org/en/download)
+2. `git clone https://github.com/RealKai42/qwerty-learner.git` でプロジェクトをローカルにダウンロードします。git を使用しない場合、依存関係が不足して実行できない可能性があります
+3. コマンドラインを開き、プロジェクトのルートディレクトリで `yarn install` を実行して依存関係をダウンロードします
+4. `yarn start`（または `yarn dev`）を実行してプロジェクトを起動します。デフォルトアドレスは `http://localhost:5173/` です
+5. ブラウザで `http://localhost:5173/` を開いてアクセスします
+
+主な検証・テストコマンド：
+
+```sh
+yarn check:dicts   # 辞書・本棚・記事・例文データの整合性チェック
+yarn type-check    # TypeScript 型チェック
+yarn lint:src      # ESLint チェック
+yarn test:unit     # ユニットテスト
+yarn build         # 本番ビルド（build/ に出力）
+```
 
 ### スクリプトの実行
 
-Windows ユーザーの場合、[install.ps1](scripts/install.ps1) スクリプトを直接実行して、依存関係を一括でインストールし、プロジェクトを起動できます。
+環境チェック：[pre-check.ps1](../scripts/pre-check.ps1)（Windows）/ [pre-check.sh](../scripts/pre-check.sh)（macOS）
 
-1. PowerShell を開き、プロジェクトのルートディレクトリ内の `scripts` ディレクトリに移動します。
-2. コマンドラインで `.\install.ps1` を実行します。
-3. スクリプトの完了を待ちます。
+Windows ユーザーの場合、[install.ps1](../scripts/install.ps1) スクリプトを実行して依存関係を一括インストール・起動できます。
 
-> 注記
-> スクリプトは `winget` を使用して node をインストールします。Windows 10 1709（バージョン 16299）以降でのみサポートされています！
+1. PowerShell を開き、プロジェクトルート内の `scripts` ディレクトリに移動します
+2. コマンドラインで `.\install.ps1` を実行します
+3. スクリプトの完了を待ちます
 
-MacOS ユーザーの場合、[install.sh](scripts/install.sh) スクリプトを直接実行して、依存関係を一括でインストールし、プロジェクトを起動できます。
+> 注記：スクリプトは `winget` を使用して node をインストールします。Windows 10 1709（バージョン 16299）以降でのみサポートされています！
 
-1. ターミナルを開き、このプロジェクトのフォルダに移動します。
-2. コマンドラインで `scripts/install.sh` を実行します。
-3. スクリプトの完了を待ちます。
+macOS ユーザーの場合、[install.sh](../scripts/install.sh) スクリプトを実行して依存関係を一括インストール・起動できます。
 
-> このスクリプトは `homebrew` に依存しています。`brew` コマンドが実行できることを確認してください。
+1. ターミナルを開き、このプロジェクトのフォルダに移動します
+2. コマンドラインで `scripts/install.sh` を実行します
+3. スクリプトの完了を待ちます
+
+> 注記：このスクリプトは `homebrew` に依存しています。`brew` コマンドが実行できることを確認してください。
 
 ## 🏆 栄誉
 
-- GitHub グローバルトレンドプロジェクト
+- GitHub タイピング練習系オープンソースプロジェクト Star 数 1 位（24,000+ Stars）
+- GitHub グローバルトレンド（Trending）1 位
 - V2EX 全サイトトレンドプロジェクト
-- Gitee トレンドプロジェクト
+- Gitee 全サイト推奨プロジェクト
 - [少数派のホームページで推奨](https://sspai.com/post/67535)
-- Gitee 最も価値のあるオープンソースプロジェクト([GVP](https://gitee.com/gvp))
+- GitCode オープンソース G-Star プログラム卒業プロジェクト（[G-Star](https://gitcode.com/g-star)）
+- Gitee 最も価値のあるオープンソースプロジェクト（[GVP](https://gitee.com/gvp)）
+- 阮一峰『科技愛好者週刊』掲載
+- 『HelloGitHub』月刊掲載
+- VS Code Marketplace インストール数 5 万+
 
-## 📕 辞書リスト
+## 📕 辞書一覧 & API 辞書
 
-- CET-4
-- CET-6
-- GMAT
-- GRE
-- IELTS
-- SAT
-- TOEFL
-- 大学院英語
-- 専門英語 4 級
-- 専門英語 8 級
-- Coder Dict プログラマーがよく使う単語
-- 高考
-- 中考
-- ビジネス英語
-- BEC
-- 人教版英語 3-9 年級
+現在 **600+ 辞書・65 万+ 語**を収録しています：
+
+| カテゴリ             | 収録内容                                                                                                                                  |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| **小中高校教材**     | 中国の小中高校向け新旧主要教科書シリーズ、高校入試・大学入試向けコア語彙                                                                  |
+| **大学・大学院試験** | CET-4 / CET-6、大学院入試（考研）、TEM-4 / TEM-8、PETS、大学英語教材                                                                      |
+| **国際試験**         | IELTS、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、Duolingo                                               |
+| **日常・専門英語**   | 頻出単語（COCA / Oxford / NGSL など）、New Concept English、RAZ / EF レベル別読本、語根・接辞、医学・航空・IT 専門用語                    |
+| **プログラミング**   | 開発者向け英単語、Linux コマンド、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL の API・キーワード                         |
+| **その他言語**       | 日本語（五十音・JLPT N1〜N5・頻出語、ヘボン式／訓令式ローマ字対応）、ドイツ語、カザフ語（[Hapin](https://ha-pin.js.org)）、インドネシア語 |
+
+初期から辞書・API 辞書に貢献いただいたコミュニティの皆さまに感謝いたします：
+
 - 王陆雅思王听力語料庫 [@Saigyouji_WKKun](https://github.com/ggehuliang)
 - 日本語常用単語、N1 ～ N5 [@xiaojia](https://github.com/wetery)
 - カザフ語基礎 3000 語（ハピン版） [@Elgar](https://github.com/Elgar17) 提供、[@Herbert He](https://github.com/HerbertHe) による [ハピン](https://ha-pin.js.org) 技術サポート
-
-他の辞書を暗記する必要がある場合は、Issue で提案してください。
-
-<br />
-<br />
-
-## 📗 API 辞書
-
-- JavaScript API. [@sdu-gyf](https://github.com/sdu-gyf)
-- Node.js API. [@chrysalis1215](https://github.com/chrysalis1215)
-- Java API. [@darkSheep](https://github.com/SFAfreshman)
-- Linux Command. [@归谜](https://github.com/vhxubo)
+- JavaScript API [@sdu-gyf](https://github.com/sdu-gyf)
+- Node.js API [@chrysalis1215](https://github.com/chrysalis1215)
+- Java API [@darkSheep](https://github.com/darkSheep404)
+- Linux Command [@归谜](https://github.com/vhxubo)
 - C#: List API [@nidbCN](https://github.com/nidbCN)
 
-現在、API 関連の辞書は主にコミュニティの貢献に依存しています。自分の必要な API 辞書を貢献したい場合は、[Issue #42](https://github.com/Realkai42/qwerty-learner/issues/40) [pr #67](https://github.com/Realkai42/qwerty-learner/pull/67) を参考にして辞書を貢献してください。
+## 🎙 機能と提案 & 🏄‍♂️ 貢献ガイドライン
 
-<br />
-<br />
+新機能は継続的に追加されています。ソフトウェアに関するご提案やご要望は [Issues](https://github.com/RealKai42/qwerty-learner/issues) でお気軽にお知らせください。
 
-## 🎙 機能と提案
-
-現在、プロジェクトは開発初期段階にあり、新機能が継続的に追加されています。ソフトウェアに関する機能や提案がある場合は、Issues で提案してください。
-
-プロジェクトの進捗と将来の計画は [Issue](https://github.com/Realkai42/qwerty-learner/issues/42) で詳しく説明されています。内部には将来の機能に関する意見募集なども含まれています。Qwerty Learner の将来に興味がある場合は、議論に参加してください。
-
-このソフトウェアの設計思想が気に入った場合は、pr を提出してください。ご支援いただき、誠にありがとうございます！
-<br />
-<br />
-
-## 🏄‍♂️ 貢献ガイドライン
-
-このプロジェクトに興味がある場合、貢献を歓迎します。できる限りのサポートを提供します。
-
-貢献する前に、[Issue #42](https://github.com/Realkai42/qwerty-learner/issues/42) を読んで、現在の開発計画を理解することをお勧めします。計画中の作業や Issue 区の "Help Wanted" ラベルの付いた作業に参加することをお勧めします。もちろん、完全に新しい機能やアイデアを実現することも歓迎しますが、それには時間がかかるかもしれません。
-
-参加したい作業が決まったら、基本的な進捗があった後に draft pr を提出することをお勧めします。これにより、draft pr で議論を行い、他のコラボレーターの意見を聞くことができます。
-
-プロジェクトへの貢献に感謝します！🎉
-
-<br />
+このプロジェクトに興味がある場合、貢献を歓迎します。貢献する前に [貢献ガイドライン](./CONTRIBUTING.md) をご確認いただき、"Help Wanted" ラベルの付いた Issue への参加や、進捗が出た段階での Draft PR の提出をおすすめします。プロジェクトへの貢献に感謝します！🎉
 
 ## ☕️ コーヒーを買ってください
 
-Qwerty Learner をご利用いただき、誠にありがとうございます。現在、このウェブサイトは 3 人のメンバーが余暇を利用して維持しています。将来的には、独自のドメインを購入し（現在は vercel を使用してデプロイ）、国内ユーザーのアクセスとクラウド同期データのためにサーバーを購入する予定です。
+Qwerty Learner をご利用いただき、誠にありがとうございます。2021 年 1 月のオープンソース公開以来、全機能無料・会員課金なし・広告なしで、余暇の時間を使ってメンテナンスしています。サーバーとドメイン費用は個人で負担しています。
 
-このソフトウェアが気に入った場合、将来のサポートに感謝します！
+もしこのソフトウェアが気に入っていただけましたら、[サポートページ](https://qwerty.kaiyi.cool/about?support)または以下の QR コードよりご支援いただけますと幸いです（ご支援の有無に関わらず全機能をご利用いただけます）。
 
-<img  src="https://github.com/Realkai42/qwerty-learner/blob/master/docs/alipay.png" width="200px"/>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="../src/assets/weChat.jpg" width="180" alt="WeChat Pay" /><br />
+        <sub>WeChat Pay</sub>
+      </td>
+      <td align="center">
+        <img src="../src/assets/alipay.jpg" width="180" alt="Alipay" /><br />
+        <sub>Alipay</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ## 👨‍💻 貢献者
 
-<a href="https://github.com/Realkai42/qwerty-learner/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Realkai42/qwerty-learner" />
+<a href="https://github.com/RealKai42/qwerty-learner/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=RealKai42/qwerty-learner" alt="Contributors" />
 </a>
 
 ## 🎁 大感謝
@@ -251,16 +273,22 @@ Qwerty Learner をご利用いただき、誠にありがとうございます�
 
 [react-code-game](https://github.com/webzhd/react-code-game)
 非常にクールなオープンソースプロジェクトで、TypeScript で実装されています。タイピングを練習しながら JavaScript の内蔵 API を練習できるプロジェクトです。このプロジェクトからコード API を追加するアイデアが生まれました。
-<br/><br/>
+
+### 例文とコンテンツライセンス
+
+出典付きの例文は [Tatoeba](https://tatoeba.org) の貢献者によるもので、[CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) に基づき利用しています（その他は AI 生成）。詳細は [examples/README.md](../examples/README.md) をご覧ください。
+
+CEFR C1・C2 辞書は Octanove Learning Inc. の [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj) より [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) に基づき作成しており、両辞書も同一ライセンスで提供されます。
+
+記事ライブラリはパブリックドメイン作品および MIT / CC BY / CC0 ライセンスのオープン記事を収録しています。出典・ライセンス・改変箇所は [docs/articles.md](./articles.md) および [public/article-licenses.txt](../public/article-licenses.txt) をご参照ください。
 
 ### オープンソースプロジェクト
 
-[React](https://github.com/facebook/react) & [CRA](https://github.com/facebook/create-react-app)
-詳細で包括的なドキュメントは初心者に非常に優しく、React のドキュメントは私が自学中に読んだ中で最も優れたドキュメントです。使用中のほとんどの問題を解決してくれます。React のオープンソース世界への貢献に感謝し、初心者でも非常に優れたソフトウェアを構築できる基盤を提供してくれました。
+[React](https://github.com/facebook/react) & [CRA](https://github.com/facebook/create-react-app) / [Vite](https://github.com/vitejs/vite)
+詳細で包括的なドキュメントは初心者に非常に優しく、React のドキュメントは私が自学中に読んだ中で最も優れたドキュメントです。使用中のほとんどの問題を解決してくれます。React のオープンソース世界への貢献に感謝し、初心者でも非常に優れたソフトウェアを構築できる基盤を提供してくれました。（プロジェクトはその後 CRA から Vite へ移行しています。）
 
 [Tailwindcss](https://tailwindcss.com/docs)
 Tailwind がなければ、このプロジェクトはさらに遅れることになったでしょう。Tailwind の設計思想は、複雑な CSS を書くことへの恐怖を解消し、新しい方法で UI を設計するのに役立ちました。
-<br/><br/>
 
 ### データソース
 
@@ -269,7 +297,8 @@ Tailwind がなければ、このプロジェクトはさらに遅れること�
 音声データは [有道辞書](https://www.youdao.com/) のオープン API から提供されています。小規模なプロジェクトでも非常に専門的な発音リソースを利用できるようにしてくれた有道に感謝します。有道チームと考神チームの中国教育と中外交流への重要な貢献に感謝します。
 
 JS API は [react-code-game](https://github.com/webzhd/react-code-game) から提供されています。JS API の収集と前処理に感謝します。
-<br/><br/>
+
+メカニカルキーボードの打鍵音は [kbsim](https://github.com/tplai/kbsim) を利用しています。
 
 ### プロジェクトアイコン
 
@@ -279,8 +308,6 @@ JS API は [react-code-game](https://github.com/webzhd/react-code-game) から�
 
 [云谦](https://github.com/sorrycc)、[大圣](https://github.com/shengxinjing) に感謝します。プロジェクトがまだ十数個のスターしかなかったときにプロジェクトに注目してくれ、プロジェクトを進める動機を与えてくれました。
 
-<br/>
-
 プロジェクトの初期段階でアイデアを議論し、提案を提供し、時折プッシュしてくれた友人たちにも感謝します。彼らがいなければ、このアイデアはさらに 1 年遅れることになったかもしれません（🐶
 
 [Pear Mini](https://github.com/pearmini) に感謝します。最初にアイデアを議論し、プロジェクトにサポートを提供してくれました。また、彼のプロジェクトは、学生のアイデアでもクールなものになることを信じさせてくれました。彼の [Gossip](https://github.com/gossip-ink/gossip) プロジェクトは次世代のプレゼンテーションツールです！
@@ -289,6 +316,16 @@ JS API は [react-code-game](https://github.com/webzhd/react-code-game) から�
 
 [Luyu Cheng](https://github.com/chengluyu) に感謝します。私が知っている最もクールなフロントエンドの達人であり、プロジェクトと私のフロントエンド自学に無限の助けを提供してくれました。プロジェクトの初期段階で技術スタックの選定を手伝い、開発段階で技術的な問題を解決し、実装方法がわからない機能に技術的なアイデアを提供し、プロジェクトに多くの非常に人気のある機能を貢献してくれました。
 
-## 🌟 時間経過によるスターゲイザー
+## 🌟 Star History
 
-[![Stargazers over time](https://starchart.cc/Realkai42/qwerty-learner.svg)](https://starchart.cc/Realkai42/qwerty-learner)
+<a href="https://star-history.com/#RealKai42/qwerty-learner&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+  </picture>
+</a>
+
+## 📄 License
+
+[GNU General Public License v3.0](../LICENSE) の下で公開されています。

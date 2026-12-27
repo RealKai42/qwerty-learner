@@ -6,7 +6,7 @@ export default function AwayButton({ onClick }: { onClick: () => void }) {
   return (
     <button
       type="button"
-      className="absolute bottom-3 left-1/2 z-10 h-9 -translate-x-1/2 whitespace-nowrap rounded-full bg-gray-900 px-4 text-sm text-white shadow-lg dark:bg-gray-100 dark:text-gray-900"
+      className="absolute bottom-3 left-1/2 z-10 h-9 -translate-x-1/2 rounded-full bg-gray-900 px-4 text-sm whitespace-nowrap text-white shadow-lg dark:bg-gray-100 dark:text-gray-900"
       onClick={(e) => {
         e.currentTarget.blur()
         onClick()

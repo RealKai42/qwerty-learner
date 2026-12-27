@@ -1,0 +1,3124 @@
+[
+  {
+    "name": "depuroi",
+    "notation": "デプロイ",
+    "trans": [
+      "部署"
+    ]
+  },
+  {
+    "name": "ririisu",
+    "notation": "リリース",
+    "trans": [
+      "发布",
+      "上线"
+    ]
+  },
+  {
+    "name": "roorubakku",
+    "notation": "ロールバック",
+    "trans": [
+      "回滚"
+    ]
+  },
+  {
+    "name": "saaba",
+    "notation": "サーバ",
+    "trans": [
+      "服务器"
+    ]
+  },
+  {
+    "name": "kuraudo",
+    "notation": "クラウド",
+    "trans": [
+      "云",
+      "云服务"
+    ]
+  },
+  {
+    "name": "kontena",
+    "notation": "コンテナ",
+    "trans": [
+      "容器"
+    ]
+  },
+  {
+    "name": "rogu",
+    "notation": "ログ",
+    "trans": [
+      "日志"
+    ]
+  },
+  {
+    "name": "monitaringu",
+    "notation": "モニタリング",
+    "trans": [
+      "监控"
+    ]
+  },
+  {
+    "name": "araato",
+    "notation": "アラート",
+    "trans": [
+      "告警"
+    ]
+  },
+  {
+    "name": "dauntaimu",
+    "notation": "ダウンタイム",
+    "trans": [
+      "停机时间"
+    ]
+  },
+  {
+    "name": "infura",
+    "notation": "インフラ",
+    "trans": [
+      "基础设施"
+    ]
+  },
+  {
+    "name": "birudo",
+    "notation": "ビルド",
+    "trans": [
+      "构建"
+    ]
+  },
+  {
+    "name": "patchi",
+    "notation": "パッチ",
+    "trans": [
+      "补丁"
+    ]
+  },
+  {
+    "name": "hottofikkusu",
+    "notation": "ホットフィックス",
+    "trans": [
+      "热修复",
+      "紧急修补"
+    ]
+  },
+  {
+    "name": "buranchi",
+    "notation": "ブランチ",
+    "trans": [
+      "分支"
+    ]
+  },
+  {
+    "name": "maaji",
+    "notation": "マージ",
+    "trans": [
+      "合并"
+    ]
+  },
+  {
+    "name": "komitto",
+    "notation": "コミット",
+    "trans": [
+      "提交"
+    ]
+  },
+  {
+    "name": "ripojitori",
+    "notation": "リポジトリ",
+    "trans": [
+      "代码仓库"
+    ]
+  },
+  {
+    "name": "paipurain",
+    "notation": "パイプライン",
+    "trans": [
+      "流水线"
+    ]
+  },
+  {
+    "name": "insutansu",
+    "notation": "インスタンス",
+    "trans": [
+      "实例"
+    ]
+  },
+  {
+    "name": "kurasuta",
+    "notation": "クラスタ",
+    "trans": [
+      "集群"
+    ]
+  },
+  {
+    "name": "sukeeruauto",
+    "notation": "スケールアウト",
+    "trans": [
+      "横向扩容"
+    ]
+  },
+  {
+    "name": "sukeeruappu",
+    "notation": "スケールアップ",
+    "trans": [
+      "纵向扩容"
+    ]
+  },
+  {
+    "name": "roodobaransa",
+    "notation": "ロードバランサ",
+    "trans": [
+      "负载均衡器"
+    ]
+  },
+  {
+    "name": "kyasshumemori",
+    "notation": "キャッシュメモリ",
+    "trans": [
+      "缓存",
+      "高速缓存"
+    ]
+  },
+  {
+    "name": "deetabeesu",
+    "notation": "データベース",
+    "trans": [
+      "数据库"
+    ]
+  },
+  {
+    "name": "bakkuappu",
+    "notation": "バックアップ",
+    "trans": [
+      "备份"
+    ]
+  },
+  {
+    "name": "risutoa",
+    "notation": "リストア",
+    "trans": [
+      "数据恢复",
+      "还原"
+    ]
+  },
+  {
+    "name": "feiruoobaa",
+    "notation": "フェイルオーバー",
+    "trans": [
+      "故障切换"
+    ]
+  },
+  {
+    "name": "reitenshi",
+    "notation": "レイテンシ",
+    "trans": [
+      "延迟"
+    ]
+  },
+  {
+    "name": "suruuputto",
+    "notation": "スループット",
+    "trans": [
+      "吞吐量"
+    ]
+  },
+  {
+    "name": "metorikusu",
+    "notation": "メトリクス",
+    "trans": [
+      "监控指标"
+    ]
+  },
+  {
+    "name": "dasshuboodo",
+    "notation": "ダッシュボード",
+    "trans": [
+      "仪表盘"
+    ]
+  },
+  {
+    "name": "inshidento",
+    "notation": "インシデント",
+    "trans": [
+      "故障事件",
+      "事故"
+    ]
+  },
+  {
+    "name": "esukareeshon",
+    "notation": "エスカレーション",
+    "trans": [
+      "问题升级",
+      "上报"
+    ]
+  },
+  {
+    "name": "mentenansu",
+    "notation": "メンテナンス",
+    "trans": [
+      "系统维护"
+    ]
+  },
+  {
+    "name": "suteejingu",
+    "notation": "ステージング",
+    "trans": [
+      "预发布环境"
+    ]
+  },
+  {
+    "name": "taimuauto",
+    "notation": "タイムアウト",
+    "trans": [
+      "超时"
+    ]
+  },
+  {
+    "name": "botorunekku",
+    "notation": "ボトルネック",
+    "trans": [
+      "性能瓶颈"
+    ]
+  },
+  {
+    "name": "midoruwea",
+    "notation": "ミドルウェア",
+    "trans": [
+      "中间件"
+    ]
+  },
+  {
+    "name": "aakitekucha",
+    "notation": "アーキテクチャ",
+    "trans": [
+      "系统架构"
+    ]
+  },
+  {
+    "name": "sukeeru",
+    "notation": "スケール",
+    "trans": [
+      "规模伸缩"
+    ]
+  },
+  {
+    "name": "sukeerabiriti",
+    "notation": "スケーラビリティ",
+    "trans": [
+      "可扩展性"
+    ]
+  },
+  {
+    "name": "repurikeeshon",
+    "notation": "レプリケーション",
+    "trans": [
+      "数据复制",
+      "主从复制"
+    ]
+  },
+  {
+    "name": "jouchouka",
+    "notation": "冗長化(じょうちょうか)",
+    "trans": [
+      "冗余化"
+    ]
+  },
+  {
+    "name": "ootosukeeringu",
+    "notation": "オートスケーリング",
+    "trans": [
+      "自动伸缩"
+    ]
+  },
+  {
+    "name": "foorutotoreransu",
+    "notation": "フォールトトレランス",
+    "trans": [
+      "容错能力"
+    ]
+  },
+  {
+    "name": "kurasutaringu",
+    "notation": "クラスタリング",
+    "trans": [
+      "集群化"
+    ]
+  },
+  {
+    "name": "shaadingu",
+    "notation": "シャーディング",
+    "trans": [
+      "数据分片"
+    ]
+  },
+  {
+    "name": "paatishoningu",
+    "notation": "パーティショニング",
+    "trans": [
+      "分区"
+    ]
+  },
+  {
+    "name": "maikurosaabisu",
+    "notation": "マイクロサービス",
+    "trans": [
+      "微服务"
+    ]
+  },
+  {
+    "name": "monorisu",
+    "notation": "モノリス",
+    "trans": [
+      "单体架构"
+    ]
+  },
+  {
+    "name": "ookesutoreeshon",
+    "notation": "オーケストレーション",
+    "trans": [
+      "服务编排"
+    ]
+  },
+  {
+    "name": "purokishi",
+    "notation": "プロキシ",
+    "trans": [
+      "代理服务器"
+    ]
+  },
+  {
+    "name": "geetowei",
+    "notation": "ゲートウェイ",
+    "trans": [
+      "网关"
+    ]
+  },
+  {
+    "name": "indekkusu",
+    "notation": "インデックス",
+    "trans": [
+      "数据库索引"
+    ]
+  },
+  {
+    "name": "chuuningu",
+    "notation": "チューニング",
+    "trans": [
+      "性能调优"
+    ]
+  },
+  {
+    "name": "pafoomansu",
+    "notation": "パフォーマンス",
+    "trans": [
+      "性能"
+    ]
+  },
+  {
+    "name": "oobaaheddo",
+    "notation": "オーバーヘッド",
+    "trans": [
+      "额外开销"
+    ]
+  },
+  {
+    "name": "torafikku",
+    "notation": "トラフィック",
+    "trans": [
+      "访问流量"
+    ]
+  },
+  {
+    "name": "supaiku",
+    "notation": "スパイク",
+    "trans": [
+      "流量突增"
+    ]
+  },
+  {
+    "name": "surottoringu",
+    "notation": "スロットリング",
+    "trans": [
+      "限流"
+    ]
+  },
+  {
+    "name": "deddorokku",
+    "notation": "デッドロック",
+    "trans": [
+      "死锁"
+    ]
+  },
+  {
+    "name": "memoririiku",
+    "notation": "メモリリーク",
+    "trans": [
+      "内存泄漏"
+    ]
+  },
+  {
+    "name": "gabeejikorekushon",
+    "notation": "ガベージコレクション",
+    "trans": [
+      "垃圾回收"
+    ]
+  },
+  {
+    "name": "purofairingu",
+    "notation": "プロファイリング",
+    "trans": [
+      "性能剖析"
+    ]
+  },
+  {
+    "name": "benchimaaku",
+    "notation": "ベンチマーク",
+    "trans": [
+      "基准测试"
+    ]
+  },
+  {
+    "name": "hidoukishori",
+    "notation": "非同期処理(ひどうきしょり)",
+    "trans": [
+      "异步处理"
+    ]
+  },
+  {
+    "name": "asain",
+    "notation": "アサイン",
+    "trans": [
+      "分配任务",
+      "指派人员"
+    ]
+  },
+  {
+    "name": "risuke",
+    "notation": "リスケ",
+    "trans": [
+      "调整日程",
+      "改期"
+    ]
+  },
+  {
+    "name": "mairusutoon",
+    "notation": "マイルストーン",
+    "trans": [
+      "里程碑"
+    ]
+  },
+  {
+    "name": "supurinto",
+    "notation": "スプリント",
+    "trans": [
+      "冲刺迭代"
+    ]
+  },
+  {
+    "name": "bakkurogu",
+    "notation": "バックログ",
+    "trans": [
+      "待办列表",
+      "积压工作"
+    ]
+  },
+  {
+    "name": "tasuku",
+    "notation": "タスク",
+    "trans": [
+      "任务"
+    ]
+  },
+  {
+    "name": "chikettokanri",
+    "notation": "チケット管理(かんり)",
+    "trans": [
+      "工单管理",
+      "任务单管理"
+    ]
+  },
+  {
+    "name": "baffa",
+    "notation": "バッファ",
+    "trans": [
+      "缓冲时间",
+      "余量"
+    ]
+  },
+  {
+    "name": "sukoopu",
+    "notation": "スコープ",
+    "trans": [
+      "项目范围"
+    ]
+  },
+  {
+    "name": "roodomappu",
+    "notation": "ロードマップ",
+    "trans": [
+      "路线图"
+    ]
+  },
+  {
+    "name": "ajairu",
+    "notation": "アジャイル",
+    "trans": [
+      "敏捷开发"
+    ]
+  },
+  {
+    "name": "sukuramu",
+    "notation": "スクラム",
+    "trans": [
+      "Scrum敏捷框架"
+    ]
+  },
+  {
+    "name": "wootaafooru",
+    "notation": "ウォーターフォール",
+    "trans": [
+      "瀑布式开发"
+    ]
+  },
+  {
+    "name": "kanban",
+    "notation": "カンバン",
+    "trans": [
+      "看板"
+    ]
+  },
+  {
+    "name": "rebyuu",
+    "notation": "レビュー",
+    "trans": [
+      "评审"
+    ]
+  },
+  {
+    "name": "retorosupekutibu",
+    "notation": "レトロスペクティブ",
+    "trans": [
+      "迭代回顾会"
+    ]
+  },
+  {
+    "name": "deiriisukuramu",
+    "notation": "デイリースクラム",
+    "trans": [
+      "每日站会"
+    ]
+  },
+  {
+    "name": "kikkuofu",
+    "notation": "キックオフ",
+    "trans": [
+      "项目启动会"
+    ]
+  },
+  {
+    "name": "purodakutooonaa",
+    "notation": "プロダクトオーナー",
+    "trans": [
+      "产品负责人"
+    ]
+  },
+  {
+    "name": "sukuramumasutaa",
+    "notation": "スクラムマスター",
+    "trans": [
+      "敏捷教练"
+    ]
+  },
+  {
+    "name": "suteekuhorudaa",
+    "notation": "ステークホルダー",
+    "trans": [
+      "利益相关方"
+    ]
+  },
+  {
+    "name": "yuuzaasutoorii",
+    "notation": "ユーザーストーリー",
+    "trans": [
+      "用户故事"
+    ]
+  },
+  {
+    "name": "sutooriipointo",
+    "notation": "ストーリーポイント",
+    "trans": [
+      "故事点"
+    ]
+  },
+  {
+    "name": "beroshiti",
+    "notation": "ベロシティ",
+    "trans": [
+      "团队速率"
+    ]
+  },
+  {
+    "name": "baandaunchaato",
+    "notation": "バーンダウンチャート",
+    "trans": [
+      "燃尽图"
+    ]
+  },
+  {
+    "name": "gantochaato",
+    "notation": "ガントチャート",
+    "trans": [
+      "甘特图"
+    ]
+  },
+  {
+    "name": "sukejuuru",
+    "notation": "スケジュール",
+    "trans": [
+      "日程安排"
+    ]
+  },
+  {
+    "name": "deddorain",
+    "notation": "デッドライン",
+    "trans": [
+      "截止日期"
+    ]
+  },
+  {
+    "name": "feezu",
+    "notation": "フェーズ",
+    "trans": [
+      "项目阶段"
+    ]
+  },
+  {
+    "name": "puraioriti",
+    "notation": "プライオリティ",
+    "trans": [
+      "优先级"
+    ]
+  },
+  {
+    "name": "risuku",
+    "notation": "リスク",
+    "trans": [
+      "风险"
+    ]
+  },
+  {
+    "name": "ishuu",
+    "notation": "イシュー",
+    "trans": [
+      "议题",
+      "待解决问题"
+    ]
+  },
+  {
+    "name": "konsensasu",
+    "notation": "コンセンサス",
+    "trans": [
+      "共识"
+    ]
+  },
+  {
+    "name": "fiidobakku",
+    "notation": "フィードバック",
+    "trans": [
+      "反馈"
+    ]
+  },
+  {
+    "name": "risoosu",
+    "notation": "リソース",
+    "trans": [
+      "资源",
+      "人力"
+    ]
+  },
+  {
+    "name": "ajenda",
+    "notation": "アジェンダ",
+    "trans": [
+      "会议议程"
+    ]
+  },
+  {
+    "name": "purototaipu",
+    "notation": "プロトタイプ",
+    "trans": [
+      "原型"
+    ]
+  },
+  {
+    "name": "endopointo",
+    "notation": "エンドポイント",
+    "trans": [
+      "接口端点"
+    ]
+  },
+  {
+    "name": "rikuesuto",
+    "notation": "リクエスト",
+    "trans": [
+      "请求"
+    ]
+  },
+  {
+    "name": "resuponsu",
+    "notation": "レスポンス",
+    "trans": [
+      "响应"
+    ]
+  },
+  {
+    "name": "peiroodo",
+    "notation": "ペイロード",
+    "trans": [
+      "有效载荷"
+    ]
+  },
+  {
+    "name": "sukiima",
+    "notation": "スキーマ",
+    "trans": [
+      "数据库模式",
+      "数据结构定义"
+    ]
+  },
+  {
+    "name": "maigureeshon",
+    "notation": "マイグレーション",
+    "trans": [
+      "数据迁移"
+    ]
+  },
+  {
+    "name": "tookun",
+    "notation": "トークン",
+    "trans": [
+      "令牌"
+    ]
+  },
+  {
+    "name": "sesshon",
+    "notation": "セッション",
+    "trans": [
+      "会话"
+    ]
+  },
+  {
+    "name": "sekyuriti",
+    "notation": "セキュリティ",
+    "trans": [
+      "安全性"
+    ]
+  },
+  {
+    "name": "zeijakusei",
+    "notation": "脆弱性(ぜいじゃくせい)",
+    "trans": [
+      "漏洞",
+      "脆弱性"
+    ]
+  },
+  {
+    "name": "parameetaa",
+    "notation": "パラメーター",
+    "trans": [
+      "参数"
+    ]
+  },
+  {
+    "name": "heddaa",
+    "notation": "ヘッダー",
+    "trans": [
+      "请求头",
+      "标头"
+    ]
+  },
+  {
+    "name": "kuerii",
+    "notation": "クエリー",
+    "trans": [
+      "查询"
+    ]
+  },
+  {
+    "name": "teeburusekkei",
+    "notation": "テーブル設計(せっけい)",
+    "trans": [
+      "数据表设计"
+    ]
+  },
+  {
+    "name": "rekoodo",
+    "notation": "レコード",
+    "trans": [
+      "记录"
+    ]
+  },
+  {
+    "name": "karamu",
+    "notation": "カラム",
+    "trans": [
+      "列",
+      "字段"
+    ]
+  },
+  {
+    "name": "toranzakushon",
+    "notation": "トランザクション",
+    "trans": [
+      "事务"
+    ]
+  },
+  {
+    "name": "shiriaraizu",
+    "notation": "シリアライズ",
+    "trans": [
+      "序列化"
+    ]
+  },
+  {
+    "name": "paasu",
+    "notation": "パース",
+    "trans": [
+      "解析"
+    ]
+  },
+  {
+    "name": "barideeshon",
+    "notation": "バリデーション",
+    "trans": [
+      "数据校验"
+    ]
+  },
+  {
+    "name": "ritorai",
+    "notation": "リトライ",
+    "trans": [
+      "重试"
+    ]
+  },
+  {
+    "name": "suteetasukoodo",
+    "notation": "ステータスコード",
+    "trans": [
+      "状态码"
+    ]
+  },
+  {
+    "name": "roguin",
+    "notation": "ログイン",
+    "trans": [
+      "登录"
+    ]
+  },
+  {
+    "name": "pasuwaado",
+    "notation": "パスワード",
+    "trans": [
+      "密码"
+    ]
+  },
+  {
+    "name": "hasshuka",
+    "notation": "ハッシュ化(か)",
+    "trans": [
+      "哈希处理"
+    ]
+  },
+  {
+    "name": "angouka",
+    "notation": "暗号化(あんごうか)",
+    "trans": [
+      "加密"
+    ]
+  },
+  {
+    "name": "fukugouka",
+    "notation": "復号化(ふくごうか)",
+    "trans": [
+      "解密"
+    ]
+  },
+  {
+    "name": "ninshou",
+    "notation": "認証(にんしょう)",
+    "trans": [
+      "身份认证"
+    ]
+  },
+  {
+    "name": "ninka",
+    "notation": "認可(にんか)",
+    "trans": [
+      "授权"
+    ]
+  },
+  {
+    "name": "faiawooru",
+    "notation": "ファイアウォール",
+    "trans": [
+      "防火墙"
+    ]
+  },
+  {
+    "name": "maruwea",
+    "notation": "マルウェア",
+    "trans": [
+      "恶意软件"
+    ]
+  },
+  {
+    "name": "injekushon",
+    "notation": "インジェクション",
+    "trans": [
+      "注入攻击"
+    ]
+  },
+  {
+    "name": "tesutokeesu",
+    "notation": "テストケース",
+    "trans": [
+      "测试用例"
+    ]
+  },
+  {
+    "name": "mokku",
+    "notation": "モック",
+    "trans": [
+      "模拟对象"
+    ]
+  },
+  {
+    "name": "pendingu",
+    "notation": "ペンディング",
+    "trans": [
+      "搁置",
+      "暂缓决定"
+    ]
+  },
+  {
+    "name": "ebidensu",
+    "notation": "エビデンス",
+    "trans": [
+      "证据",
+      "凭证"
+    ]
+  },
+  {
+    "name": "kosuto",
+    "notation": "コスト",
+    "trans": [
+      "成本"
+    ]
+  },
+  {
+    "name": "komittomento",
+    "notation": "コミットメント",
+    "trans": [
+      "承诺",
+      "责任投入"
+    ]
+  },
+  {
+    "name": "onboodingu",
+    "notation": "オンボーディング",
+    "trans": [
+      "入职培训",
+      "新人融入"
+    ]
+  },
+  {
+    "name": "miitingu",
+    "notation": "ミーティング",
+    "trans": [
+      "会议",
+      "碰头会"
+    ]
+  },
+  {
+    "name": "bureinsutoomingu",
+    "notation": "ブレインストーミング",
+    "trans": [
+      "头脑风暴"
+    ]
+  },
+  {
+    "name": "fashiriteeshon",
+    "notation": "ファシリテーション",
+    "trans": [
+      "会议引导"
+    ]
+  },
+  {
+    "name": "negoshieeshon",
+    "notation": "ネゴシエーション",
+    "trans": [
+      "谈判",
+      "交涉"
+    ]
+  },
+  {
+    "name": "komyunikeeshon",
+    "notation": "コミュニケーション",
+    "trans": [
+      "沟通",
+      "交流"
+    ]
+  },
+  {
+    "name": "purezenteeshon",
+    "notation": "プレゼンテーション",
+    "trans": [
+      "演示汇报"
+    ]
+  },
+  {
+    "name": "kuraianto",
+    "notation": "クライアント",
+    "trans": [
+      "客户",
+      "委托方"
+    ]
+  },
+  {
+    "name": "araiansu",
+    "notation": "アライアンス",
+    "trans": [
+      "企业联盟",
+      "战略合作"
+    ]
+  },
+  {
+    "name": "autosooshingu",
+    "notation": "アウトソーシング",
+    "trans": [
+      "业务外包"
+    ]
+  },
+  {
+    "name": "soryuushon",
+    "notation": "ソリューション",
+    "trans": [
+      "解决方案"
+    ]
+  },
+  {
+    "name": "shinajii",
+    "notation": "シナジー",
+    "trans": [
+      "协同效应"
+    ]
+  },
+  {
+    "name": "inishiatibu",
+    "notation": "イニシアティブ",
+    "trans": [
+      "主导权",
+      "主动权"
+    ]
+  },
+  {
+    "name": "mochibeeshon",
+    "notation": "モチベーション",
+    "trans": [
+      "积极性",
+      "工作动力"
+    ]
+  },
+  {
+    "name": "manejimento",
+    "notation": "マネジメント",
+    "trans": [
+      "管理",
+      "经营管理"
+    ]
+  },
+  {
+    "name": "konpuraiansu",
+    "notation": "コンプライアンス",
+    "trans": [
+      "合规"
+    ]
+  },
+  {
+    "name": "gabanansu",
+    "notation": "ガバナンス",
+    "trans": [
+      "治理",
+      "管控"
+    ]
+  },
+  {
+    "name": "nouhau",
+    "notation": "ノウハウ",
+    "trans": [
+      "专业知识",
+      "实践诀窍"
+    ]
+  },
+  {
+    "name": "sukiimu",
+    "notation": "スキーム",
+    "trans": [
+      "方案框架",
+      "机制"
+    ]
+  },
+  {
+    "name": "fikkusu",
+    "notation": "フィックス",
+    "trans": [
+      "敲定",
+      "最终确定"
+    ]
+  },
+  {
+    "name": "burasshuappu",
+    "notation": "ブラッシュアップ",
+    "trans": [
+      "打磨完善",
+      "提升"
+    ]
+  },
+  {
+    "name": "rimaindo",
+    "notation": "リマインド",
+    "trans": [
+      "提醒"
+    ]
+  },
+  {
+    "name": "jasutoaidea",
+    "notation": "ジャストアイデア",
+    "trans": [
+      "初步想法",
+      "临时想到的点子"
+    ]
+  },
+  {
+    "name": "hourensou",
+    "notation": "報連相(ほうれんそう)",
+    "trans": [
+      "报联商（报告、联络、商量）"
+    ]
+  },
+  {
+    "name": "houkoku",
+    "notation": "報告(ほうこく)",
+    "trans": [
+      "报告",
+      "汇报"
+    ]
+  },
+  {
+    "name": "renraku",
+    "notation": "連絡(れんらく)",
+    "trans": [
+      "联络",
+      "通知"
+    ]
+  },
+  {
+    "name": "soudan",
+    "notation": "相談(そうだん)",
+    "trans": [
+      "商量",
+      "咨询"
+    ]
+  },
+  {
+    "name": "shinchoku",
+    "notation": "進捗(しんちょく)",
+    "trans": [
+      "进度",
+      "进展"
+    ]
+  },
+  {
+    "name": "kyouyuu",
+    "notation": "共有(きょうゆう)",
+    "trans": [
+      "共享",
+      "同步信息"
+    ]
+  },
+  {
+    "name": "chousei",
+    "notation": "調整(ちょうせい)",
+    "trans": [
+      "协调",
+      "调整"
+    ]
+  },
+  {
+    "name": "kakunin",
+    "notation": "確認(かくにん)",
+    "trans": [
+      "确认",
+      "核实"
+    ]
+  },
+  {
+    "name": "irai",
+    "notation": "依頼(いらい)",
+    "trans": [
+      "委托",
+      "请求"
+    ]
+  },
+  {
+    "name": "taiou",
+    "notation": "対応(たいおう)",
+    "trans": [
+      "处理",
+      "应对"
+    ]
+  },
+  {
+    "name": "horyuu",
+    "notation": "保留(ほりゅう)",
+    "trans": [
+      "搁置",
+      "暂缓"
+    ]
+  },
+  {
+    "name": "kanryou",
+    "notation": "完了(かんりょう)",
+    "trans": [
+      "完成"
+    ]
+  },
+  {
+    "name": "chien",
+    "notation": "遅延(ちえん)",
+    "trans": [
+      "延迟",
+      "延误"
+    ]
+  },
+  {
+    "name": "maedaoshi",
+    "notation": "前倒(まえだお)し",
+    "trans": [
+      "提前进行"
+    ]
+  },
+  {
+    "name": "atodaoshi",
+    "notation": "後倒(あとだお)し",
+    "trans": [
+      "推后进行"
+    ]
+  },
+  {
+    "name": "chakushu",
+    "notation": "着手(ちゃくしゅ)",
+    "trans": [
+      "着手",
+      "开始处理"
+    ]
+  },
+  {
+    "name": "michakushu",
+    "notation": "未着手(みちゃくしゅ)",
+    "trans": [
+      "尚未开始"
+    ]
+  },
+  {
+    "name": "shikakarichuu",
+    "notation": "仕掛(しか)かり中(ちゅう)",
+    "trans": [
+      "进行中",
+      "尚未完成"
+    ]
+  },
+  {
+    "name": "nouki",
+    "notation": "納期(のうき)",
+    "trans": [
+      "交付期限"
+    ]
+  },
+  {
+    "name": "shimekiri",
+    "notation": "締(し)め切(き)り",
+    "trans": [
+      "截止日期"
+    ]
+  },
+  {
+    "name": "yuusendo",
+    "notation": "優先度(ゆうせんど)",
+    "trans": [
+      "优先级"
+    ]
+  },
+  {
+    "name": "kadai",
+    "notation": "課題(かだい)",
+    "trans": [
+      "待解决问题",
+      "课题"
+    ]
+  },
+  {
+    "name": "kenen",
+    "notation": "懸念(けねん)",
+    "trans": [
+      "顾虑",
+      "隐患"
+    ]
+  },
+  {
+    "name": "ninshikiawase",
+    "notation": "認識合(にんしきあ)わせ",
+    "trans": [
+      "对齐理解"
+    ]
+  },
+  {
+    "name": "suriawase",
+    "notation": "擦(す)り合(あ)わせ",
+    "trans": [
+      "磨合意见",
+      "对齐方案"
+    ]
+  },
+  {
+    "name": "uchiawase",
+    "notation": "打(う)ち合(あ)わせ",
+    "trans": [
+      "碰头会",
+      "商谈"
+    ]
+  },
+  {
+    "name": "asakai",
+    "notation": "朝会(あさかい)",
+    "trans": [
+      "晨会"
+    ]
+  },
+  {
+    "name": "gijiroku",
+    "notation": "議事録(ぎじろく)",
+    "trans": [
+      "会议纪要"
+    ]
+  },
+  {
+    "name": "hikitsugi",
+    "notation": "引(ひ)き継(つ)ぎ",
+    "trans": [
+      "工作交接"
+    ]
+  },
+  {
+    "name": "sashimodoshi",
+    "notation": "差(さ)し戻(もど)し",
+    "trans": [
+      "退回",
+      "打回修改"
+    ]
+  },
+  {
+    "name": "temodori",
+    "notation": "手戻(てもど)り",
+    "trans": [
+      "返工"
+    ]
+  },
+  {
+    "name": "mitsumori",
+    "notation": "見積(みつ)もり",
+    "trans": [
+      "估算",
+      "报价"
+    ]
+  },
+  {
+    "name": "kousuu",
+    "notation": "工数(こうすう)",
+    "trans": [
+      "工时",
+      "工作量"
+    ]
+  },
+  {
+    "name": "makikaeshi",
+    "notation": "巻(ま)き返(かえ)し",
+    "trans": [
+      "追赶落后进度"
+    ]
+  },
+  {
+    "name": "shiryou",
+    "notation": "資料(しりょう)",
+    "trans": [
+      "资料",
+      "材料"
+    ]
+  },
+  {
+    "name": "gidai",
+    "notation": "議題(ぎだい)",
+    "trans": [
+      "议题"
+    ]
+  },
+  {
+    "name": "teireikaigi",
+    "notation": "定例会議(ていれいかいぎ)",
+    "trans": [
+      "例会",
+      "定期会议"
+    ]
+  },
+  {
+    "name": "ringi",
+    "notation": "稟議(りんぎ)",
+    "trans": [
+      "书面传阅审批"
+    ]
+  },
+  {
+    "name": "shounin",
+    "notation": "承認(しょうにん)",
+    "trans": [
+      "批准",
+      "认可"
+    ]
+  },
+  {
+    "name": "kessai",
+    "notation": "決裁(けっさい)",
+    "trans": [
+      "裁决",
+      "审批"
+    ]
+  },
+  {
+    "name": "goui",
+    "notation": "合意(ごうい)",
+    "trans": [
+      "共识",
+      "达成一致"
+    ]
+  },
+  {
+    "name": "tenkai",
+    "notation": "展開(てんかい)",
+    "trans": [
+      "展开",
+      "分发共享",
+      "推广"
+    ]
+  },
+  {
+    "name": "shuuchi",
+    "notation": "周知(しゅうち)",
+    "trans": [
+      "广而告之",
+      "通知全员"
+    ]
+  },
+  {
+    "name": "shikai",
+    "notation": "司会(しかい)",
+    "trans": [
+      "主持人",
+      "主持"
+    ]
+  },
+  {
+    "name": "shinkou",
+    "notation": "進行(しんこう)",
+    "trans": [
+      "推进会议流程"
+    ]
+  },
+  {
+    "name": "fashiriteetaa",
+    "notation": "ファシリテーター",
+    "trans": [
+      "会议引导者"
+    ]
+  },
+  {
+    "name": "kaisai",
+    "notation": "開催(かいさい)",
+    "trans": [
+      "召开",
+      "举办"
+    ]
+  },
+  {
+    "name": "shusseki",
+    "notation": "出席(しゅっせき)",
+    "trans": [
+      "出席"
+    ]
+  },
+  {
+    "name": "kesseki",
+    "notation": "欠席(けっせき)",
+    "trans": [
+      "缺席"
+    ]
+  },
+  {
+    "name": "nittei",
+    "notation": "日程(にってい)",
+    "trans": [
+      "日程"
+    ]
+  },
+  {
+    "name": "ketteijikou",
+    "notation": "決定事項(けっていじこう)",
+    "trans": [
+      "决定事项"
+    ]
+  },
+  {
+    "name": "mochikaerikentou",
+    "notation": "持(も)ち帰(かえ)り検討(けんとう)",
+    "trans": [
+      "带回研讨",
+      "会后内部讨论"
+    ]
+  },
+  {
+    "name": "shitsugioutou",
+    "notation": "質疑応答(しつぎおうとう)",
+    "trans": [
+      "问答环节"
+    ]
+  },
+  {
+    "name": "sakiokuri",
+    "notation": "先送(さきおく)り",
+    "trans": [
+      "推迟处理"
+    ]
+  },
+  {
+    "name": "nemawashi",
+    "notation": "根回(ねまわ)し",
+    "trans": [
+      "事先疏通"
+    ]
+  },
+  {
+    "name": "kian",
+    "notation": "起案(きあん)",
+    "trans": [
+      "起草提案"
+    ]
+  },
+  {
+    "name": "shinsei",
+    "notation": "申請(しんせい)",
+    "trans": [
+      "申请"
+    ]
+  },
+  {
+    "name": "kyakka",
+    "notation": "却下(きゃっか)",
+    "trans": [
+      "驳回"
+    ]
+  },
+  {
+    "name": "kairan",
+    "notation": "回覧(かいらん)",
+    "trans": [
+      "传阅"
+    ]
+  },
+  {
+    "name": "ouin",
+    "notation": "押印(おういん)",
+    "trans": [
+      "盖章"
+    ]
+  },
+  {
+    "name": "shomei",
+    "notation": "署名(しょめい)",
+    "trans": [
+      "签名"
+    ]
+  },
+  {
+    "name": "gichou",
+    "notation": "議長(ぎちょう)",
+    "trans": [
+      "会议主席"
+    ]
+  },
+  {
+    "name": "hinagata",
+    "notation": "雛形(ひながた)",
+    "trans": [
+      "模板",
+      "范本"
+    ]
+  },
+  {
+    "name": "shiyousho",
+    "notation": "仕様書(しようしょ)",
+    "trans": [
+      "规格说明书"
+    ]
+  },
+  {
+    "name": "tejunsho",
+    "notation": "手順書(てじゅんしょ)",
+    "trans": [
+      "操作步骤手册"
+    ]
+  },
+  {
+    "name": "kaitei",
+    "notation": "改訂(かいてい)",
+    "trans": [
+      "修订"
+    ]
+  },
+  {
+    "name": "hansuu",
+    "notation": "版数(はんすう)",
+    "trans": [
+      "版本号"
+    ]
+  },
+  {
+    "name": "youkenteigi",
+    "notation": "要件定義(ようけんていぎ)",
+    "trans": [
+      "需求定义"
+    ]
+  },
+  {
+    "name": "youbou",
+    "notation": "要望(ようぼう)",
+    "trans": [
+      "需求期望",
+      "要求"
+    ]
+  },
+  {
+    "name": "youkyuubunseki",
+    "notation": "要求分析(ようきゅうぶんせき)",
+    "trans": [
+      "需求分析"
+    ]
+  },
+  {
+    "name": "kihonsekkei",
+    "notation": "基本設計(きほんせっけい)",
+    "trans": [
+      "概要设计",
+      "基本设计"
+    ]
+  },
+  {
+    "name": "shousaisekkei",
+    "notation": "詳細設計(しょうさいせっけい)",
+    "trans": [
+      "详细设计"
+    ]
+  },
+  {
+    "name": "gaibusekkei",
+    "notation": "外部設計(がいぶせっけい)",
+    "trans": [
+      "外部设计"
+    ]
+  },
+  {
+    "name": "naibusekkei",
+    "notation": "内部設計(ないぶせっけい)",
+    "trans": [
+      "内部设计"
+    ]
+  },
+  {
+    "name": "sekkeisho",
+    "notation": "設計書(せっけいしょ)",
+    "trans": [
+      "设计文档"
+    ]
+  },
+  {
+    "name": "teiansho",
+    "notation": "提案書(ていあんしょ)",
+    "trans": [
+      "方案建议书"
+    ]
+  },
+  {
+    "name": "mitsumorisho",
+    "notation": "見積書(みつもりしょ)",
+    "trans": [
+      "报价单"
+    ]
+  },
+  {
+    "name": "shiyouhenkou",
+    "notation": "仕様変更(しようへんこう)",
+    "trans": [
+      "需求规格变更"
+    ]
+  },
+  {
+    "name": "jissou",
+    "notation": "実装(じっそう)",
+    "trans": [
+      "编码实现"
+    ]
+  },
+  {
+    "name": "kaihatsukoutei",
+    "notation": "開発工程(かいはつこうてい)",
+    "trans": [
+      "开发工序"
+    ]
+  },
+  {
+    "name": "tantaitesuto",
+    "notation": "単体(たんたい)テスト",
+    "trans": [
+      "单元测试"
+    ]
+  },
+  {
+    "name": "ketsugoutesuto",
+    "notation": "結合(けつごう)テスト",
+    "trans": [
+      "集成测试"
+    ]
+  },
+  {
+    "name": "sougoutesuto",
+    "notation": "総合(そうごう)テスト",
+    "trans": [
+      "系统测试"
+    ]
+  },
+  {
+    "name": "ukeiretesuto",
+    "notation": "受入(うけいれ)テスト",
+    "trans": [
+      "验收测试"
+    ]
+  },
+  {
+    "name": "kaikitesuto",
+    "notation": "回帰(かいき)テスト",
+    "trans": [
+      "回归测试"
+    ]
+  },
+  {
+    "name": "tesutokoumoku",
+    "notation": "テスト項目(こうもく)",
+    "trans": [
+      "测试项"
+    ]
+  },
+  {
+    "name": "fuguai",
+    "notation": "不具合(ふぐあい)",
+    "trans": [
+      "缺陷",
+      "故障"
+    ]
+  },
+  {
+    "name": "kaishuu",
+    "notation": "改修(かいしゅう)",
+    "trans": [
+      "修改",
+      "整改"
+    ]
+  },
+  {
+    "name": "nouhin",
+    "notation": "納品(のうひん)",
+    "trans": [
+      "交付"
+    ]
+  },
+  {
+    "name": "kenshuu",
+    "notation": "検収(けんしゅう)",
+    "trans": [
+      "验收"
+    ]
+  },
+  {
+    "name": "seikabutsu",
+    "notation": "成果物(せいかぶつ)",
+    "trans": [
+      "交付成果"
+    ]
+  },
+  {
+    "name": "hoshuun'you",
+    "notation": "保守運用(ほしゅうんよう)",
+    "trans": [
+      "运行维护"
+    ]
+  },
+  {
+    "name": "ikou",
+    "notation": "移行(いこう)",
+    "trans": [
+      "迁移",
+      "切换"
+    ]
+  },
+  {
+    "name": "shinchokukanri",
+    "notation": "進捗管理(しんちょくかんり)",
+    "trans": [
+      "进度管理"
+    ]
+  },
+  {
+    "name": "hankanri",
+    "notation": "版管理(はんかんり)",
+    "trans": [
+      "版本管理"
+    ]
+  },
+  {
+    "name": "kashitanpo",
+    "notation": "瑕疵担保(かしたんぽ)",
+    "trans": [
+      "瑕疵担保"
+    ]
+  },
+  {
+    "name": "ukeoikeiyaku",
+    "notation": "請負契約(うけおいけいやく)",
+    "trans": [
+      "承揽合同"
+    ]
+  },
+  {
+    "name": "shougai",
+    "notation": "障害(しょうがい)",
+    "trans": [
+      "故障",
+      "系统故障"
+    ]
+  },
+  {
+    "name": "kiriwake",
+    "notation": "切(き)り分(わ)け",
+    "trans": [
+      "问题定位",
+      "隔离排查"
+    ]
+  },
+  {
+    "name": "gen'inchousa",
+    "notation": "原因調査(げんいんちょうさ)",
+    "trans": [
+      "原因调查"
+    ]
+  },
+  {
+    "name": "saigentejun",
+    "notation": "再現手順(さいげんてじゅん)",
+    "trans": [
+      "复现步骤"
+    ]
+  },
+  {
+    "name": "ichijitaiou",
+    "notation": "一次対応(いちじたいおう)",
+    "trans": [
+      "初步响应",
+      "首次处置"
+    ]
+  },
+  {
+    "name": "zanteitaiou",
+    "notation": "暫定対応(ざんていたいおう)",
+    "trans": [
+      "临时处置"
+    ]
+  },
+  {
+    "name": "koukyuutaisaku",
+    "notation": "恒久対策(こうきゅうたいさく)",
+    "trans": [
+      "根治措施",
+      "长期对策"
+    ]
+  },
+  {
+    "name": "eikyouhan'i",
+    "notation": "影響範囲(えいきょうはんい)",
+    "trans": [
+      "影响范围"
+    ]
+  },
+  {
+    "name": "fukkyuu",
+    "notation": "復旧(ふっきゅう)",
+    "trans": [
+      "恢复",
+      "修复"
+    ]
+  },
+  {
+    "name": "saihatsuboushi",
+    "notation": "再発防止(さいはつぼうし)",
+    "trans": [
+      "防止复发"
+    ]
+  },
+  {
+    "name": "furikaeri",
+    "notation": "振(ふ)り返(かえ)り",
+    "trans": [
+      "复盘",
+      "回顾"
+    ]
+  },
+  {
+    "name": "kinkyuutaiou",
+    "notation": "緊急対応(きんきゅうたいおう)",
+    "trans": [
+      "应急响应"
+    ]
+  },
+  {
+    "name": "konpongen'in",
+    "notation": "根本原因(こんぽんげんいん)",
+    "trans": [
+      "根本原因"
+    ]
+  },
+  {
+    "name": "jishouhassei",
+    "notation": "事象発生(じしょうはっせい)",
+    "trans": [
+      "事件发生"
+    ]
+  },
+  {
+    "name": "kanshi",
+    "notation": "監視(かんし)",
+    "trans": [
+      "监控"
+    ]
+  },
+  {
+    "name": "kenchi",
+    "notation": "検知(けんち)",
+    "trans": [
+      "检测发现"
+    ]
+  },
+  {
+    "name": "jikeiretsu",
+    "notation": "時系列(じけいれつ)",
+    "trans": [
+      "时间线"
+    ]
+  },
+  {
+    "name": "houkokusho",
+    "notation": "報告書(ほうこくしょ)",
+    "trans": [
+      "报告书"
+    ]
+  },
+  {
+    "name": "saikidou",
+    "notation": "再起動(さいきどう)",
+    "trans": [
+      "重启"
+    ]
+  },
+  {
+    "name": "kirimodoshi",
+    "notation": "切(き)り戻(もど)し",
+    "trans": [
+      "回切",
+      "回退"
+    ]
+  },
+  {
+    "name": "kirikae",
+    "notation": "切(き)り替(か)え",
+    "trans": [
+      "切换"
+    ]
+  },
+  {
+    "name": "hanguappu",
+    "notation": "ハングアップ",
+    "trans": [
+      "卡死无响应",
+      "程序挂起"
+    ]
+  },
+  {
+    "name": "eraa",
+    "notation": "エラー",
+    "trans": [
+      "错误"
+    ]
+  },
+  {
+    "name": "rogukaiseki",
+    "notation": "ログ解析(かいせき)",
+    "trans": [
+      "日志分析"
+    ]
+  },
+  {
+    "name": "saabaadaun",
+    "notation": "サーバーダウン",
+    "trans": [
+      "服务器宕机"
+    ]
+  },
+  {
+    "name": "posutomootemu",
+    "notation": "ポストモーテム",
+    "trans": [
+      "事后复盘报告"
+    ]
+  },
+  {
+    "name": "waakuaraundo",
+    "notation": "ワークアラウンド",
+    "trans": [
+      "临时规避方案"
+    ]
+  },
+  {
+    "name": "yokotenkai",
+    "notation": "横展開(よこてんかい)",
+    "trans": [
+      "举一反三排查",
+      "经验推广"
+    ]
+  },
+  {
+    "name": "kakuninsuru",
+    "notation": "確認(かくにん)する",
+    "trans": [
+      "确认",
+      "核实"
+    ]
+  },
+  {
+    "name": "shouchisuru",
+    "notation": "承知(しょうち)する",
+    "trans": [
+      "知悉，明白（谦让）"
+    ]
+  },
+  {
+    "name": "haikensuru",
+    "notation": "拝見(はいけん)する",
+    "trans": [
+      "拜读，看（谦让语）"
+    ]
+  },
+  {
+    "name": "ukagau",
+    "notation": "伺(うかが)う",
+    "trans": [
+      "请教；拜访（谦让语）"
+    ]
+  },
+  {
+    "name": "moushiageru",
+    "notation": "申(もう)し上(あ)げる",
+    "trans": [
+      "说，禀告（谦让语）"
+    ]
+  },
+  {
+    "name": "sashiageru",
+    "notation": "差(さ)し上(あ)げる",
+    "trans": [
+      "呈送，赠予（谦让语）"
+    ]
+  },
+  {
+    "name": "itadaku",
+    "notation": "いただく",
+    "trans": [
+      "领受；吃喝（谦让语）"
+    ]
+  },
+  {
+    "name": "nasaru",
+    "notation": "なさる",
+    "trans": [
+      "做（尊敬语）"
+    ]
+  },
+  {
+    "name": "irassharu",
+    "notation": "いらっしゃる",
+    "trans": [
+      "在，来，去（尊敬语）"
+    ]
+  },
+  {
+    "name": "zonjiageru",
+    "notation": "存(ぞん)じ上(あ)げる",
+    "trans": [
+      "认识，知道某人（谦让语）"
+    ]
+  },
+  {
+    "name": "ossharu",
+    "notation": "おっしゃる",
+    "trans": [
+      "说（尊敬语）"
+    ]
+  },
+  {
+    "name": "goranninaru",
+    "notation": "ご覧(らん)になる",
+    "trans": [
+      "看，过目（尊敬语）"
+    ]
+  },
+  {
+    "name": "kashikomaru",
+    "notation": "かしこまる",
+    "trans": [
+      "遵命，明白（郑重语）"
+    ]
+  },
+  {
+    "name": "uketamawaru",
+    "notation": "承(うけたまわ)る",
+    "trans": [
+      "恭听；承接（谦让语）"
+    ]
+  },
+  {
+    "name": "mairu",
+    "notation": "参(まい)る",
+    "trans": [
+      "去，来（谦让语）"
+    ]
+  },
+  {
+    "name": "mousu",
+    "notation": "申(もう)す",
+    "trans": [
+      "叫做；说（谦让语）"
+    ]
+  },
+  {
+    "name": "itasu",
+    "notation": "いたす",
+    "trans": [
+      "做（谦让语）"
+    ]
+  },
+  {
+    "name": "oru",
+    "notation": "おる",
+    "trans": [
+      "在（谦让语）"
+    ]
+  },
+  {
+    "name": "zonjiru",
+    "notation": "存(ぞん)じる",
+    "trans": [
+      "知道；认为（谦让语）"
+    ]
+  },
+  {
+    "name": "meshiagaru",
+    "notation": "召(め)し上(あ)がる",
+    "trans": [
+      "吃，喝（尊敬语）"
+    ]
+  },
+  {
+    "name": "kudasaru",
+    "notation": "くださる",
+    "trans": [
+      "给我（尊敬语）"
+    ]
+  },
+  {
+    "name": "omieninaru",
+    "notation": "お見(み)えになる",
+    "trans": [
+      "光临，莅临（尊敬语）"
+    ]
+  },
+  {
+    "name": "okoshininaru",
+    "notation": "お越(こ)しになる",
+    "trans": [
+      "驾临（尊敬语）"
+    ]
+  },
+  {
+    "name": "omenikakaru",
+    "notation": "お目(め)にかかる",
+    "trans": [
+      "拜会，见面（谦让语）"
+    ]
+  },
+  {
+    "name": "omenikakeru",
+    "notation": "お目(め)にかける",
+    "trans": [
+      "给您过目（谦让语）"
+    ]
+  },
+  {
+    "name": "haishakusuru",
+    "notation": "拝借(はいしゃく)する",
+    "trans": [
+      "借用（谦让语）"
+    ]
+  },
+  {
+    "name": "haijusuru",
+    "notation": "拝受(はいじゅ)する",
+    "trans": [
+      "收悉，敬领（谦让语）"
+    ]
+  },
+  {
+    "name": "haidokusuru",
+    "notation": "拝読(はいどく)する",
+    "trans": [
+      "拜读"
+    ]
+  },
+  {
+    "name": "haichousuru",
+    "notation": "拝聴(はいちょう)する",
+    "trans": [
+      "聆听（谦让语）"
+    ]
+  },
+  {
+    "name": "choudaisuru",
+    "notation": "頂戴(ちょうだい)する",
+    "trans": [
+      "领受，收下（谦让语）"
+    ]
+  },
+  {
+    "name": "ryoushousuru",
+    "notation": "了承(りょうしょう)する",
+    "trans": [
+      "谅解，同意"
+    ]
+  },
+  {
+    "name": "goranniireru",
+    "notation": "ご覧(らん)に入(い)れる",
+    "trans": [
+      "请您观看（谦让语）"
+    ]
+  },
+  {
+    "name": "oomoidesu",
+    "notation": "お思(おも)いです",
+    "trans": [
+      "您认为（尊敬语）"
+    ]
+  },
+  {
+    "name": "gozonjidearu",
+    "notation": "ご存(ぞん)じである",
+    "trans": [
+      "您知道（尊敬语）"
+    ]
+  },
+  {
+    "name": "oyasumininaru",
+    "notation": "お休(やす)みになる",
+    "trans": [
+      "休息，就寝（尊敬语）"
+    ]
+  },
+  {
+    "name": "omeshininaru",
+    "notation": "お召(め)しになる",
+    "trans": [
+      "穿着（尊敬语）"
+    ]
+  },
+  {
+    "name": "tsutsushinde",
+    "notation": "謹(つつし)んで",
+    "trans": [
+      "谨，恭敬地"
+    ]
+  },
+  {
+    "name": "gozaimasu",
+    "notation": "ございます",
+    "trans": [
+      "有，是（郑重语）"
+    ]
+  },
+  {
+    "name": "osoreiru",
+    "notation": "恐(おそ)れ入(い)る",
+    "trans": [
+      "不好意思；深感惶恐"
+    ]
+  },
+  {
+    "name": "moushitsutaeru",
+    "notation": "申(もう)し伝(つた)える",
+    "trans": [
+      "代为转告（谦让语）"
+    ]
+  },
+  {
+    "name": "atesaki",
+    "notation": "宛先(あてさき)",
+    "trans": [
+      "收件人",
+      "收件地址"
+    ]
+  },
+  {
+    "name": "kenmei",
+    "notation": "件名(けんめい)",
+    "trans": [
+      "邮件主题"
+    ]
+  },
+  {
+    "name": "tenpu",
+    "notation": "添付(てんぷ)",
+    "trans": [
+      "添加附件"
+    ]
+  },
+  {
+    "name": "henshin",
+    "notation": "返信(へんしん)",
+    "trans": [
+      "回复邮件"
+    ]
+  },
+  {
+    "name": "tensou",
+    "notation": "転送(てんそう)",
+    "trans": [
+      "转发"
+    ]
+  },
+  {
+    "name": "soushin",
+    "notation": "送信(そうしん)",
+    "trans": [
+      "发送"
+    ]
+  },
+  {
+    "name": "jushin",
+    "notation": "受信(じゅしん)",
+    "trans": [
+      "接收"
+    ]
+  },
+  {
+    "name": "ikkatsusoushin",
+    "notation": "一括送信(いっかつそうしん)",
+    "trans": [
+      "群发",
+      "批量发送"
+    ]
+  },
+  {
+    "name": "honbun",
+    "notation": "本文(ほんぶん)",
+    "trans": [
+      "正文"
+    ]
+  },
+  {
+    "name": "gotabou",
+    "notation": "ご多忙(たぼう)",
+    "trans": [
+      "百忙之中"
+    ]
+  },
+  {
+    "name": "osoreirimasu",
+    "notation": "恐(おそ)れ入(い)ります",
+    "trans": [
+      "不好意思",
+      "实在抱歉"
+    ]
+  },
+  {
+    "name": "otesuu",
+    "notation": "お手数(てすう)",
+    "trans": [
+      "麻烦您",
+      "劳驾"
+    ]
+  },
+  {
+    "name": "gokyouji",
+    "notation": "ご教示(きょうじ)",
+    "trans": [
+      "赐教",
+      "告知"
+    ]
+  },
+  {
+    "name": "gokakunin",
+    "notation": "ご確認(かくにん)",
+    "trans": [
+      "请您确认"
+    ]
+  },
+  {
+    "name": "gosashuu",
+    "notation": "ご査収(さしゅう)",
+    "trans": [
+      "查收"
+    ]
+  },
+  {
+    "name": "yoroshikuonegaiitashimasu",
+    "notation": "よろしくお願(ねが)いいたします",
+    "trans": [
+      "请多关照",
+      "拜托您了"
+    ]
+  },
+  {
+    "name": "shitsurei",
+    "notation": "失礼(しつれい)",
+    "trans": [
+      "失礼",
+      "抱歉"
+    ]
+  },
+  {
+    "name": "toriisogi",
+    "notation": "取(と)り急(いそ)ぎ",
+    "trans": [
+      "匆匆告知",
+      "先行奉告"
+    ]
+  },
+  {
+    "name": "osewaninatteorimasu",
+    "notation": "お世話(せわ)になっております",
+    "trans": [
+      "承蒙关照"
+    ]
+  },
+  {
+    "name": "otsukaresamadesu",
+    "notation": "お疲(つか)れ様(さま)です",
+    "trans": [
+      "辛苦了"
+    ]
+  },
+  {
+    "name": "haikei",
+    "notation": "拝啓(はいけい)",
+    "trans": [
+      "敬启者"
+    ]
+  },
+  {
+    "name": "keigu",
+    "notation": "敬具(けいぐ)",
+    "trans": [
+      "谨上",
+      "此致敬礼"
+    ]
+  },
+  {
+    "name": "onchuu",
+    "notation": "御中(おんちゅう)",
+    "trans": [
+      "公启(用于单位收件)"
+    ]
+  },
+  {
+    "name": "kisha",
+    "notation": "貴社(きしゃ)",
+    "trans": [
+      "贵公司(书面语)"
+    ]
+  },
+  {
+    "name": "heisha",
+    "notation": "弊社(へいしゃ)",
+    "trans": [
+      "敝公司"
+    ]
+  },
+  {
+    "name": "haiju",
+    "notation": "拝受(はいじゅ)",
+    "trans": [
+      "敬悉",
+      "收到"
+    ]
+  },
+  {
+    "name": "haiken",
+    "notation": "拝見(はいけん)",
+    "trans": [
+      "拜读",
+      "看过"
+    ]
+  },
+  {
+    "name": "shouchiitashimashita",
+    "notation": "承知(しょうち)いたしました",
+    "trans": [
+      "知悉",
+      "明白了"
+    ]
+  },
+  {
+    "name": "kashikomarimashita",
+    "notation": "かしこまりました",
+    "trans": [
+      "遵命",
+      "好的"
+    ]
+  },
+  {
+    "name": "goryoushou",
+    "notation": "ご了承(りょうしょう)",
+    "trans": [
+      "谅解",
+      "同意"
+    ]
+  },
+  {
+    "name": "gokentou",
+    "notation": "ご検討(けんとう)",
+    "trans": [
+      "请您考虑研究"
+    ]
+  },
+  {
+    "name": "gorenraku",
+    "notation": "ご連絡(れんらく)",
+    "trans": [
+      "联系",
+      "通知"
+    ]
+  },
+  {
+    "name": "gotaiou",
+    "notation": "ご対応(たいおう)",
+    "trans": [
+      "您的处理应对"
+    ]
+  },
+  {
+    "name": "goriyou",
+    "notation": "ご利用(りよう)",
+    "trans": [
+      "惠顾使用"
+    ]
+  },
+  {
+    "name": "owabi",
+    "notation": "お詫(わ)び",
+    "trans": [
+      "道歉",
+      "致歉"
+    ]
+  },
+  {
+    "name": "saisoku",
+    "notation": "催促(さいそく)",
+    "trans": [
+      "催促"
+    ]
+  },
+  {
+    "name": "nitteichousei",
+    "notation": "日程調整(にっていちょうせい)",
+    "trans": [
+      "协调日程"
+    ]
+  },
+  {
+    "name": "sashitsukaenakereba",
+    "notation": "差(さ)し支(つか)えなければ",
+    "trans": [
+      "如果方便的话"
+    ]
+  },
+  {
+    "name": "ainiku",
+    "notation": "あいにく",
+    "trans": [
+      "不凑巧",
+      "遗憾的是"
+    ]
+  },
+  {
+    "name": "rirekisho",
+    "notation": "履歴書(りれきしょ)",
+    "trans": [
+      "履历表"
+    ]
+  },
+  {
+    "name": "shokumukeirekisho",
+    "notation": "職務経歴書(しょくむけいれきしょ)",
+    "trans": [
+      "工作经历书"
+    ]
+  },
+  {
+    "name": "shiboudouki",
+    "notation": "志望動機(しぼうどうき)",
+    "trans": [
+      "应聘动机"
+    ]
+  },
+  {
+    "name": "jikoapiiru",
+    "notation": "自己(じこ)アピール",
+    "trans": [
+      "自我推销",
+      "自我展示"
+    ]
+  },
+  {
+    "name": "jikoshoukai",
+    "notation": "自己紹介(じこしょうかい)",
+    "trans": [
+      "自我介绍"
+    ]
+  },
+  {
+    "name": "mensetsu",
+    "notation": "面接(めんせつ)",
+    "trans": [
+      "面试"
+    ]
+  },
+  {
+    "name": "shoruisenkou",
+    "notation": "書類選考(しょるいせんこう)",
+    "trans": [
+      "简历筛选",
+      "书面选拔"
+    ]
+  },
+  {
+    "name": "naitei",
+    "notation": "内定(ないてい)",
+    "trans": [
+      "内定",
+      "录用意向"
+    ]
+  },
+  {
+    "name": "chuutosaiyou",
+    "notation": "中途採用(ちゅうとさいよう)",
+    "trans": [
+      "社会招聘"
+    ]
+  },
+  {
+    "name": "shinsotsu",
+    "notation": "新卒(しんそつ)",
+    "trans": [
+      "应届毕业生"
+    ]
+  },
+  {
+    "name": "tenshoku",
+    "notation": "転職(てんしょく)",
+    "trans": [
+      "跳槽",
+      "换工作"
+    ]
+  },
+  {
+    "name": "nyuusha",
+    "notation": "入社(にゅうしゃ)",
+    "trans": [
+      "入职"
+    ]
+  },
+  {
+    "name": "taishoku",
+    "notation": "退職(たいしょく)",
+    "trans": [
+      "离职"
+    ]
+  },
+  {
+    "name": "shiyoukikan",
+    "notation": "試用期間(しようきかん)",
+    "trans": [
+      "试用期"
+    ]
+  },
+  {
+    "name": "nenshuu",
+    "notation": "年収(ねんしゅう)",
+    "trans": [
+      "年收入",
+      "年薪"
+    ]
+  },
+  {
+    "name": "tedori",
+    "notation": "手取(てど)り",
+    "trans": [
+      "税后实得工资"
+    ]
+  },
+  {
+    "name": "shouyo",
+    "notation": "賞与(しょうよ)",
+    "trans": [
+      "奖金"
+    ]
+  },
+  {
+    "name": "fukurikousei",
+    "notation": "福利厚生(ふくりこうせい)",
+    "trans": [
+      "员工福利"
+    ]
+  },
+  {
+    "name": "zangyou",
+    "notation": "残業(ざんぎょう)",
+    "trans": [
+      "加班"
+    ]
+  },
+  {
+    "name": "yuukyuukyuuka",
+    "notation": "有給休暇(ゆうきゅうきゅうか)",
+    "trans": [
+      "带薪休假"
+    ]
+  },
+  {
+    "name": "zaitakukinmu",
+    "notation": "在宅勤務(ざいたくきんむ)",
+    "trans": [
+      "居家办公"
+    ]
+  },
+  {
+    "name": "shussha",
+    "notation": "出社(しゅっしゃ)",
+    "trans": [
+      "到公司上班"
+    ]
+  },
+  {
+    "name": "taikin",
+    "notation": "退勤(たいきん)",
+    "trans": [
+      "下班"
+    ]
+  },
+  {
+    "name": "soutai",
+    "notation": "早退(そうたい)",
+    "trans": [
+      "早退"
+    ]
+  },
+  {
+    "name": "otsukaresama",
+    "notation": "お疲(つか)れ様(さま)",
+    "trans": [
+      "辛苦了"
+    ]
+  },
+  {
+    "name": "osewa",
+    "notation": "お世話(せわ)",
+    "trans": [
+      "关照",
+      "照顾"
+    ]
+  },
+  {
+    "name": "yoroshikuonegaishimasu",
+    "notation": "よろしくお願(ねが)いします",
+    "trans": [
+      "请多关照",
+      "拜托了"
+    ]
+  },
+  {
+    "name": "joushi",
+    "notation": "上司(じょうし)",
+    "trans": [
+      "上司"
+    ]
+  },
+  {
+    "name": "douryou",
+    "notation": "同僚(どうりょう)",
+    "trans": [
+      "同事"
+    ]
+  },
+  {
+    "name": "chiimuwaaku",
+    "notation": "チームワーク",
+    "trans": [
+      "团队协作"
+    ]
+  },
+  {
+    "name": "pururikuesuto",
+    "notation": "プルリクエスト",
+    "trans": [
+      "拉取请求",
+      "合并请求"
+    ]
+  },
+  {
+    "name": "koodorebyuu",
+    "notation": "コードレビュー",
+    "trans": [
+      "代码审查"
+    ]
+  },
+  {
+    "name": "rifakutaringu",
+    "notation": "リファクタリング",
+    "trans": [
+      "代码重构"
+    ]
+  },
+  {
+    "name": "debaggu",
+    "notation": "デバッグ",
+    "trans": [
+      "调试"
+    ]
+  },
+  {
+    "name": "bagu",
+    "notation": "バグ",
+    "trans": [
+      "程序缺陷",
+      "漏洞"
+    ]
+  },
+  {
+    "name": "puroguramingu",
+    "notation": "プログラミング",
+    "trans": [
+      "编程"
+    ]
+  },
+  {
+    "name": "soosukoodo",
+    "notation": "ソースコード",
+    "trans": [
+      "源代码"
+    ]
+  },
+  {
+    "name": "konfurikuto",
+    "notation": "コンフリクト",
+    "trans": [
+      "代码冲突"
+    ]
+  },
+  {
+    "name": "kuroon",
+    "notation": "クローン",
+    "trans": [
+      "克隆仓库"
+    ]
+  },
+  {
+    "name": "fooku",
+    "notation": "フォーク",
+    "trans": [
+      "派生仓库"
+    ]
+  },
+  {
+    "name": "pusshu",
+    "notation": "プッシュ",
+    "trans": [
+      "推送"
+    ]
+  },
+  {
+    "name": "chekkuautosuru",
+    "notation": "チェックアウトする",
+    "trans": [
+      "检出代码",
+      "切换分支"
+    ]
+  },
+  {
+    "name": "ribeesu",
+    "notation": "リベース",
+    "trans": [
+      "变基"
+    ]
+  },
+  {
+    "name": "ribaato",
+    "notation": "リバート",
+    "trans": [
+      "撤销提交"
+    ]
+  },
+  {
+    "name": "konpairu",
+    "notation": "コンパイル",
+    "trans": [
+      "编译"
+    ]
+  },
+  {
+    "name": "fureemuwaaku",
+    "notation": "フレームワーク",
+    "trans": [
+      "开发框架"
+    ]
+  },
+  {
+    "name": "raiburari",
+    "notation": "ライブラリ",
+    "trans": [
+      "程序库"
+    ]
+  },
+  {
+    "name": "mojuuru",
+    "notation": "モジュール",
+    "trans": [
+      "模块"
+    ]
+  },
+  {
+    "name": "konpoonento",
+    "notation": "コンポーネント",
+    "trans": [
+      "组件"
+    ]
+  },
+  {
+    "name": "kurasuteigi",
+    "notation": "クラス定義(ていぎ)",
+    "trans": [
+      "类定义"
+    ]
+  },
+  {
+    "name": "mesoddo",
+    "notation": "メソッド",
+    "trans": [
+      "方法"
+    ]
+  },
+  {
+    "name": "arugorizumu",
+    "notation": "アルゴリズム",
+    "trans": [
+      "算法"
+    ]
+  },
+  {
+    "name": "parameeta",
+    "notation": "パラメータ",
+    "trans": [
+      "参数"
+    ]
+  },
+  {
+    "name": "bureekupointo",
+    "notation": "ブレークポイント",
+    "trans": [
+      "断点"
+    ]
+  },
+  {
+    "name": "sutakkutoreesu",
+    "notation": "スタックトレース",
+    "trans": [
+      "堆栈跟踪"
+    ]
+  },
+  {
+    "name": "ekusepushon",
+    "notation": "エクセプション",
+    "trans": [
+      "程序异常"
+    ]
+  },
+  {
+    "name": "yunittotesuto",
+    "notation": "ユニットテスト",
+    "trans": [
+      "单元测试"
+    ]
+  },
+  {
+    "name": "degure",
+    "notation": "デグレ",
+    "trans": [
+      "功能退化",
+      "改出旧问题"
+    ]
+  },
+  {
+    "name": "haadokoodo",
+    "notation": "ハードコード",
+    "trans": [
+      "硬编码"
+    ]
+  },
+  {
+    "name": "komentoauto",
+    "notation": "コメントアウト",
+    "trans": [
+      "注释掉代码"
+    ]
+  }
+]

@@ -82,7 +82,7 @@ test('shows and changes the shortcuts in English', async ({ page }) => {
   await page.keyboard.press('Control+j')
   await expect(page.getByRole('alert')).toContainText('is already used for “Play pronunciation”')
   await page.keyboard.press('Alt+d')
-  await expect(recorder).toHaveText(/^(Alt|Option) \+ D$/)
+  await expect(recorder).toHaveAccessibleName(/(Alt|Option) \+ D$/)
 })
 
 test('switches the language from the settings', async ({ page }) => {

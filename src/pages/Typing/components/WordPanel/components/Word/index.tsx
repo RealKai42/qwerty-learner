@@ -42,7 +42,7 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
-import { formatHotkey, isControlChosenByKeyboard, withHotkey } from '@/utils/hotkeys'
+import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
@@ -719,7 +719,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       <InputHandler updateInput={typeLetter} onImeText={showImeTipForAWhile} />
       <div
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
-        className="flex flex-col items-center justify-center pb-1 pt-4"
+        className="flex flex-col items-center justify-center pt-4 pb-1"
       >
         {['romaji', 'hapin'].includes(currentLanguage) && word.notation && <Notation notation={word.notation} />}
         <div
@@ -754,7 +754,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
             ))}
           </div>
         </div>
-        <div ref={detailsRef} className="flex min-h-[2rem] items-center justify-center gap-1.5">
+        <div ref={detailsRef} className="flex min-h-8 items-center justify-center gap-1.5">
           {phoneticConfig.isOpen && <Phonetic word={word} />}
           {pronunciationIsOpen && (
             <WordPronunciationIcon
@@ -764,7 +764,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
               canUsePreloaded
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}
-              tooltip={withHotkey(t('common.playPronunciation'), hotkeyConfig.pronounce)}
+              tooltip={t('common.playPronunciation')}
+              hotkey={hotkeyConfig.pronounce}
               className={ICON_BUTTON}
               iconClassName="h-[18px] w-[18px]"
             />
@@ -777,7 +778,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         // Placed below the translation by the word panel, so that the word does not move.
         <p
           role="status"
-          className="absolute left-1/2 top-full mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-gray-500 dark:text-gray-400"
+          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-gray-500 dark:text-gray-400"
         >
           {hint}
         </p>

@@ -14,12 +14,12 @@ export default function ImportHint({ className = '' }: { className?: string }) {
   const count = useLiveQuery(() => orFallback(countRecords, undefined), [])
   if (count !== 0) return null
   return (
-    <p className={`text-sm text-gray-500 dark:text-gray-400 ${className}`}>
+    <p className={`text-sm text-muted-foreground ${className}`}>
       {t('phone.recordsStay')}
       <button
         type="button"
         onClick={() => navigate('/settings#data', { state })}
-        className={`-my-3 inline-flex h-11 items-center rounded px-1.5 font-medium text-indigo-600 dark:text-indigo-300 ${FOCUS_RING}`}
+        className={`-my-3 inline-flex h-11 items-center rounded-sm px-1.5 font-medium text-brand ${FOCUS_RING}`}
       >
         {t('phone.importBackup')}
       </button>

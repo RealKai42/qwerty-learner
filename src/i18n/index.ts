@@ -47,6 +47,14 @@ i18n.use(initReactI18next).init({
   interpolation: { escapeValue: false },
 })
 
+// The introduction can change the language, in another tab or while this page waits behind it in the history.
+function followLanguage() {
+  const saved = safeStorage.getItem(STORAGE_KEY)
+  if ((saved === 'zh' || saved === 'en') && saved !== i18n.language) i18n.changeLanguage(saved)
+}
+window.addEventListener('storage', ({ key }) => key === STORAGE_KEY && followLanguage())
+window.addEventListener('pageshow', ({ persisted }) => persisted && followLanguage())
+
 export function changeInterfaceLanguage(language: InterfaceLanguage) {
   safeStorage.setItem(STORAGE_KEY, language)
   i18n.changeLanguage(language)

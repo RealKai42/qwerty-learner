@@ -1,12 +1,11 @@
 import OptionSheet from '@/components/phone/OptionSheet'
+import { SELECT_BUTTON, Select } from '@/components/ui/select'
 import { useIsPhone } from '@/hooks/useIsPhone'
-import { classNames } from '@/utils'
-import { Listbox, Transition } from '@headlessui/react'
+import { cn } from '@/utils/ui'
 import type { ReactNode } from 'react'
-import { Fragment, useState } from 'react'
-import IconCheck from '~icons/tabler/check'
-import IconChevronDown from '~icons/tabler/chevron-down'
+import { useState } from 'react'
 import IconChevronRight from '~icons/tabler/chevron-right'
+import IconSelector from '~icons/tabler/selector'
 
 type SelectBoxProps<T extends string> = {
   label: string
@@ -31,7 +30,7 @@ function PhoneSelect<T extends string>({ label, value, options, onChange, render
       <button
         type="button"
         aria-label={`${label} ${name}`}
-        className="-my-2 -mr-1.5 flex min-h-[2.75rem] min-w-0 shrink-0 items-center gap-0.5 text-[17px] text-gray-500 before:absolute before:inset-0 dark:text-gray-400"
+        className="-my-2 -mr-1.5 flex min-h-11 min-w-0 shrink-0 items-center gap-0.5 text-[17px] text-muted-foreground before:absolute before:inset-0"
         onClick={() => setIsOpen(true)}
       >
         {name}
@@ -52,34 +51,17 @@ function PhoneSelect<T extends string>({ label, value, options, onChange, render
 
 function ComputerSelect<T extends string>({ label, value, options, onChange, className = 'w-32', renderAction }: SelectBoxProps<T>) {
   return (
-    <Listbox value={value} onChange={onChange}>
-      <div className={classNames('relative shrink-0', className)}>
-        <Listbox.Button className="listbox-button" aria-label={label}>
-          <span>{options.find((option) => option.value === value)?.name}</span>
-          <span>
-            <IconChevronDown />
-          </span>
-        </Listbox.Button>
-        <Transition as={Fragment} leave="transition ease-in duration-100" leaveFrom="opacity-100" leaveTo="opacity-0">
-          <Listbox.Options className="listbox-options right-0 z-10">
-            {options.map((option) => (
-              <Listbox.Option key={option.value} value={option.value}>
-                {({ selected }) => (
-                  <div className="group flex items-center justify-between">
-                    <span>{option.name}</span>
-                    {selected && (
-                      <span className="listbox-options-icon">
-                        <IconCheck />
-                      </span>
-                    )}
-                    {renderAction?.(option.value)}
-                  </div>
-                )}
-              </Listbox.Option>
-            ))}
-          </Listbox.Options>
-        </Transition>
-      </div>
-    </Listbox>
+    <div className={cn('shrink-0', className)}>
+      <Select
+        value={value}
+        onChoose={(value) => onChange(value as T)}
+        options={options.map(({ value, name }) => ({ value, content: name, text: name, action: renderAction?.(value) }))}
+      >
+        <button type="button" className={SELECT_BUTTON} aria-label={label}>
+          <span className="truncate">{options.find((option) => option.value === value)?.name}</span>
+          <IconSelector className="h-4 w-4 shrink-0 text-muted-foreground" />
+        </button>
+      </Select>
+    </div>
   )
 }

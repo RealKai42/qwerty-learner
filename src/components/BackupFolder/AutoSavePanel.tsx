@@ -1,7 +1,7 @@
 import MergeSection from './MergeSection'
 import { hasSomethingNew, useBackupMerge } from './useBackupMerge'
+import { Button } from '@/components/ui/button'
 import { SettingRow, SettingSwitch } from '@/components/ui/setting-row'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
 import {
   connectFolder,
@@ -26,7 +26,7 @@ function Note({ message }: { message?: Message }) {
   return (
     <p
       role={message.isError ? 'alert' : 'status'}
-      className={`break-words py-2 text-left text-sm ${
+      className={`py-2 text-left text-sm wrap-break-word ${
         message.isError ? 'text-red-600 dark:text-red-400' : 'text-gray-600 dark:text-gray-300'
       }`}
     >
@@ -153,27 +153,27 @@ function FolderPanel({ isRestoring }: { isRestoring: boolean }) {
       <SettingRow label={label} description={description}>
         <div className="flex shrink-0 gap-2">
           {status === 'paused' && (
-            <button type="button" className={PRIMARY_BUTTON} onClick={onResume} disabled={isBusy}>
+            <Button type="button" onClick={onResume} disabled={isBusy}>
               {t('autoSave.resume')}
-            </button>
+            </Button>
           )}
           {status === 'failed' && (
-            <button type="button" className={PRIMARY_BUTTON} onClick={() => run(saveToFolder)} disabled={isBusy}>
+            <Button type="button" onClick={() => run(saveToFolder)} disabled={isBusy}>
               {t('autoSave.retry')}
-            </button>
+            </Button>
           )}
-          <button
+          <Button
             type="button"
-            className={status === 'off' || status === 'missing' ? PRIMARY_BUTTON : OUTLINE_BUTTON}
+            variant={status === 'off' || status === 'missing' ? 'default' : 'outline'}
             onClick={onPick}
             disabled={isBusy}
           >
             {t(status === 'off' ? 'autoSave.pick' : status === 'missing' ? 'autoSave.pickAgain' : 'autoSave.change')}
-          </button>
+          </Button>
           {status !== 'off' && (
-            <button type="button" className={OUTLINE_BUTTON} onClick={onStop} disabled={isBusy}>
+            <Button type="button" variant="outline" onClick={onStop} disabled={isBusy}>
               {t('autoSave.stop')}
-            </button>
+            </Button>
           )}
         </div>
       </SettingRow>
@@ -215,9 +215,9 @@ function FileRestore() {
   return (
     <>
       <SettingRow label={t('autoSave.fromFile')} description={t('autoSave.fromFileDescription')}>
-        <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={() => pickBackupFile(onPickBackup)} disabled={merge.isBusy}>
+        <Button type="button" variant="outline" className="shrink-0" onClick={() => pickBackupFile(onPickBackup)} disabled={merge.isBusy}>
           {t('settings.data.importButton')}
-        </button>
+        </Button>
       </SettingRow>
       <MergeSection
         merge={merge}

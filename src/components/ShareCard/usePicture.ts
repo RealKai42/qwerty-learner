@@ -120,7 +120,7 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
   )
 
   const run = useCallback(
-    (action: Action, hasWaited = false) => ({ copy, save, share: () => share(hasWaited) }[action]()),
+    (action: Action, hasWaited = false) => ({ copy, save, share: () => share(hasWaited) })[action](),
     [copy, save, share],
   )
 

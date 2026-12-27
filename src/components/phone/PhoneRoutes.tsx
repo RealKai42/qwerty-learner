@@ -2,6 +2,7 @@ import NotOnPhone from './NotOnPhone'
 import PhoneFrame from './PhoneFrame'
 import PageErrorBoundary from '@/components/PageErrorBoundary'
 import { PageLoading } from '@/components/PageShell'
+import ToIntroduction from '@/components/ToIntroduction'
 import {
   AnalysisPage,
   ErrorBookPage,
@@ -17,7 +18,6 @@ import TypingPage from '@/pages/Typing'
 import { hasStartedOnPhoneAtom } from '@/store/phoneAtom'
 import { REVIEW_PATH } from '@/utils/yearReview'
 import { useAtomValue } from 'jotai'
-import type { ReactNode } from 'react'
 import { Suspense } from 'react'
 import { Navigate, Outlet, Route, useLocation } from 'react-router-dom'
 
@@ -42,11 +42,11 @@ function Shell() {
 }
 
 /** The site of a phone. What it does not have yet says so, and keeps its address. */
-export function renderPhoneRoutes(aboutPage: ReactNode) {
+export function renderPhoneRoutes() {
   return (
     <>
       <Route index element={<Practice />} />
-      <Route path="/mobile" element={aboutPage} />
+      <Route path="/mobile" element={<ToIntroduction />} />
       <Route path="/sentences" element={<PhoneSentencePage />} />
       <Route path="/articles" element={<PhoneArticlesPage />} />
       <Route element={<Shell />}>

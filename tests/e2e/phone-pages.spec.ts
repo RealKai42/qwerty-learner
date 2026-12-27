@@ -41,7 +41,7 @@ test('the body does not cut off what lies over the page', async ({ page }) => {
   await expect(page.getByRole('dialog').getByRole('button', { name: '全部设置' })).toBeVisible()
   expect(await page.evaluate(() => getComputedStyle(document.body).overflow)).toBe('visible')
   // An iPhone shows a ring around a button that gets the focus by itself.
-  await expect(page.locator('[id^=headlessui-dialog-panel]')).toBeFocused()
+  await expect(page.locator('[role=dialog].sheet')).toBeFocused()
 })
 
 test('the dictionaries stand one below the other, and the search stays over a turn of the phone', async ({ page }) => {
@@ -72,10 +72,8 @@ test('the dictionaries stand one below the other, and the search stays over a tu
 
 test('the dictionaries of the introduction open the real ones', async ({ page }) => {
   await emulatePhone(page)
-  await page.goto('/mobile')
-  await page.getByRole('link', { name: '搜索 人教版三年级' }).click()
-  await expect(page.getByRole('searchbox')).toHaveValue('人教版三年级')
-  await page.goBack()
+  await page.goto('/')
+  await page.getByRole('searchbox').fill('人教版三年级')
   await page.getByRole('link', { name: '人教版 新教材 三上' }).click()
   await page.getByRole('dialog').getByRole('button', { name: '开始练习' }).click()
   await typePhoneWord(page, 'name')
@@ -141,7 +139,8 @@ test('a dictionary is a sheet with its chapters, which a finger closes', async (
   await expect(chapters).toHaveCount(6)
   const boxes = await chapters.evaluateAll((all) => all.map((one) => one.getBoundingClientRect().toJSON() as DOMRect))
   expect(boxes.map(({ top }) => top === boxes[0].top)).toEqual([true, true, true, true, true, false])
-  for (const { height } of boxes) expect(height).toBeGreaterThanOrEqual(44)
+  // While the sheet moves, the browser can say 43.99997.
+  for (const { height } of boxes) expect(height).toBeGreaterThan(43.99)
 
   // The tabs stay under the finger, also when there is little in the next one.
   const mistakes = dialog.getByRole('button', { name: '错题', exact: true })
@@ -167,7 +166,7 @@ test('a dictionary is a sheet with its chapters, which a finger closes', async (
 
 test('a chapter in the sheet of a dictionary starts its practice', async ({ page }) => {
   await openWords(page, ['cancel'])
-  await page.goto('/gallery?dict=cet4')
+  await page.goto('/gallery')
   await page.getByRole('button', { name: /^CET-4 .*词/ }).tap()
   await page
     .getByRole('dialog')

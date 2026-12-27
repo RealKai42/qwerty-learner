@@ -128,7 +128,7 @@ const CHUNK_LENGTH = 2000
 /** All records, also those that could not be saved yet. Throws when the database can't be read. */
 export async function readAllSentences(): Promise<ISentenceRecord[]> {
   const records: ISentenceRecord[] = []
-  for (let lastId = ''; ; ) {
+  for (let lastId = ''; ;) {
     const chunk = await sentenceDB.records.where(':id').above(lastId).limit(CHUNK_LENGTH).toArray()
     records.push(...chunk)
     if (chunk.length < CHUNK_LENGTH) break

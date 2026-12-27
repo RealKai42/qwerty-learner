@@ -1,7 +1,7 @@
 import { MAX_WORDS } from '../ImportDict/limits'
 import { normalizeName } from '../ImportDict/parseWordList'
 import { findBlockingIssue } from './WordRow'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { showNotice } from '@/store/noticeAtom'
 import { addCustomWord } from '@/utils/db/custom-dicts'
 import { lookUpWord } from '@/utils/wordLibrary'
@@ -14,7 +14,7 @@ const LOOK_UP_TIMEOUT = 4000
 const wait = (time: number) => new Promise<undefined>((resolve) => window.setTimeout(resolve, time))
 
 const FIELD =
-  'h-9 min-w-0 rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100'
+  'h-9 min-w-0 rounded-md border border-border bg-background px-3 text-sm text-foreground placeholder:text-gray-400 focus:outline-hidden focus:ring-2 focus:ring-ring'
 
 type AddWordProps = {
   dictId: string
@@ -44,7 +44,7 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
       const own = trans.trim()
       await addCustomWord(dictId, {
         name: clean,
-        trans: own ? [own] : found?.word.trans ?? [],
+        trans: own ? [own] : (found?.word.trans ?? []),
         usphone: found && !found.from ? found.word.usphone : '',
         ukphone: found && !found.from ? found.word.ukphone : '',
       })
@@ -77,9 +77,9 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
         placeholder={t('ownDict.newMeaning')}
         className={`${FIELD} flex-1`}
       />
-      <button type="submit" className={OUTLINE_BUTTON} disabled={!canAdd}>
+      <Button type="submit" variant="outline" disabled={!canAdd}>
         {t('ownDict.add')}
-      </button>
+      </Button>
       {(issue || isFull) && (
         <p role="alert" className="w-full text-[13px] text-amber-700 dark:text-amber-400">
           {isFull

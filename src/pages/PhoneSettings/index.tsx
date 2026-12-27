@@ -42,7 +42,7 @@ export default function PhoneSettingsPage() {
 
   return (
     <PageFrame title={t('settings.title')} onClose={useBackToPractice()}>
-      <div className="-mx-column flex min-h-0 flex-1 flex-col gap-7 overflow-y-auto overscroll-contain px-column pb-[calc(2rem+env(safe-area-inset-bottom))] pt-2">
+      <div className="-mx-column flex min-h-0 flex-1 flex-col gap-7 overflow-y-auto overscroll-contain px-column pt-2 pb-[calc(2rem+env(safe-area-inset-bottom))]">
         <SettingGroup title={t('phone.practiceSettings')}>
           <SettingSwitch
             label={t('header.dictation')}
@@ -92,7 +92,7 @@ export default function PhoneSettingsPage() {
         <SoundSetting />
         <ViewSetting />
         <section ref={dataRef} id="data" className="scroll-mt-2">
-          <h2 className="mb-3 text-[17px] font-semibold text-gray-900 dark:text-gray-100">{t('phone.records')}</h2>
+          <h2 className="mb-3 text-[17px] font-semibold text-foreground">{t('phone.records')}</h2>
           <DataSetting />
         </section>
       </div>

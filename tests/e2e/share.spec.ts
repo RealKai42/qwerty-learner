@@ -106,6 +106,8 @@ const typeArticle = async (page: Page, sentences: string[]) => {
 
 test.describe('after a chapter of words', () => {
   test('the picture shows the result of the chapter, in the style that the user chose last', async ({ page }) => {
+    // The numbers are there at once, instead of counting up.
+    await page.emulateMedia({ reducedMotion: 'reduce' })
     await finishChapter(page)
     // The speed as the result screen shows it.
     const wpm = await page.evaluate(() => {

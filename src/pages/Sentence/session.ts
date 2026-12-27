@@ -82,7 +82,7 @@ export function createRetry(session: Session, items: SessionPart['items']): Sess
 /** The words with a mistake in any part, so that the next time hides them too. */
 export function getMissedWords({ results, missedBefore }: Session, word: string): string[] {
   const missed = Object.entries(results).flatMap(([key, result]) =>
-    key.slice(key.indexOf('/') + 1) === word ? result?.mistakes.map((mistake) => mistake.word.toLowerCase()) ?? [] : [],
+    key.slice(key.indexOf('/') + 1) === word ? (result?.mistakes.map((mistake) => mistake.word.toLowerCase()) ?? []) : [],
   )
   return [...missed, ...(missedBefore?.[word] ?? [])]
 }

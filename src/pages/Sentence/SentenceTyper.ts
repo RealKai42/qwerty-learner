@@ -170,7 +170,11 @@ export class SentenceTyper implements LineTyper {
   private leftover: { until: number; max: number; rest: string } | undefined
   private clearTimer = 0
 
-  constructor(lines: TyperLine[], private readonly getSettings: () => TyperSettings, private readonly events: TyperEvents) {
+  constructor(
+    lines: TyperLine[],
+    private readonly getSettings: () => TyperSettings,
+    private readonly events: TyperEvents,
+  ) {
     this.lines = lines.map(() => ({ correctCount: 0, wrongCount: 0, time: 0, isTyped: false }))
     this.hides = lines.map(({ hides }) => hides)
     this.words = lines.flatMap(({ text, blanks }, line) =>

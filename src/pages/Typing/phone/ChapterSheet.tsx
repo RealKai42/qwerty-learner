@@ -31,7 +31,7 @@ export default function ChapterSheet({ isOpen, onClose }: { isOpen: boolean; onC
       <div className="flex flex-col gap-3">
         <button
           type="button"
-          className={`-mt-1 flex h-12 items-center justify-between border-b border-gray-200 text-[17px] dark:border-gray-700 ${FOCUS_RING}`}
+          className={`-mt-1 flex h-12 items-center justify-between border-b border-border text-[17px] ${FOCUS_RING}`}
           onClick={() => {
             navigate('/gallery', { replace: true, state: nextPageState })
             onClose()

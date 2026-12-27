@@ -64,3 +64,26 @@ test('the sentences and an article load their texts on the mirror', async ({ pag
   await expect(page.locator('[data-testid="sentence"][aria-current]')).toBeVisible()
   expect(missing).toEqual([])
 })
+
+test('the introduction of the mirror stays on the mirror', async ({ page }) => {
+  const missing = watchMissing(page)
+  const title = page.getByRole('heading', { name: /键盘工作者/, level: 1 })
+  await page.goto(ROOT)
+  await page.getByRole('button', { name: '关于 Qwerty Learner' }).click()
+  await expect(title).toBeVisible()
+  await expect(page).toHaveURL(new RegExp(`${ROOT}about/$`))
+  await expect(page.getByRole('banner').getByRole('link', { name: '开始练习' })).toHaveAttribute('href', '../?start')
+  await page.getByRole('group', { name: '选择金额' }).getByRole('link', { name: /50/ }).click()
+  await expect(page.getByRole('dialog').getByRole('radio', { name: '50 元' })).toBeChecked()
+  await expect(page).toHaveURL(new RegExp(`${ROOT}\\?support=50$`))
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(new RegExp(`${ROOT}about/$`))
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(new RegExp(`${ROOT}$`))
+  await expect.poll(() => readWord(page)).toBe('cancel')
+
+  // Without the slash, the mirror has no file.
+  await page.goto(`${ROOT}about`)
+  await expect(title).toBeVisible()
+  expect(missing).toEqual([])
+})

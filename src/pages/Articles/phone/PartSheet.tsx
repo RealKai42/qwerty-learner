@@ -66,7 +66,7 @@ export default function PartSheet(props: PartSheetProps) {
                 }}
               >
                 {t('article.part', { number: part + 1 })}
-                <span lang="en" translate="no" className="ml-3 text-[13px] font-normal text-gray-500 dark:text-gray-400">
+                <span lang="en" translate="no" className="ml-3 text-[13px] font-normal text-muted-foreground">
                   {lines[start].text}
                 </span>
               </SheetChoice>

@@ -12,5 +12,6 @@ module.exports = {
       options: { parser: 'json' },
     },
   ],
-  plugins: ['@trivago/prettier-plugin-sort-imports', require('prettier-plugin-tailwindcss')],
+  tailwindStylesheet: './src/index.css',
+  plugins: ['@trivago/prettier-plugin-sort-imports', 'prettier-plugin-tailwindcss'],
 }

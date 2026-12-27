@@ -31,11 +31,11 @@ export default function Switcher() {
 
   return (
     // In a narrow window, the name of the dictionary needs the space more.
-    <div className="flex items-center gap-0.5 max-md:gap-0 lg:gap-1.5 max-md:[&_button]:min-w-[1.75rem] max-md:[&_button]:px-1">
+    <div className="flex items-center gap-0.5 max-md:gap-0 lg:gap-1.5 max-md:[&_button]:min-w-7 max-md:[&_button]:px-1">
       <PronunciationSwitcher />
       <LoopWordSwitcher />
       <WordDictationSwitcher />
-      <Tooltip content={translationLabel} placement="bottom">
+      <Tooltip content={t('hotkeys.actions.toggleTranslation')} hotkey={hotkeyConfig.toggleTranslation} placement="bottom">
         <button
           className={`${TOOL_BUTTON} ${status?.isTransVisible ? TOOL_ON : TOOL_OFF}`}
           type="button"
@@ -50,7 +50,7 @@ export default function Switcher() {
           <span className={TOOL_LABEL}>{t('header.translation')}</span>
         </button>
       </Tooltip>
-      <span aria-hidden="true" className="mx-1 hidden h-4 w-px bg-gray-200 dark:bg-gray-700 md:block" />
+      <span aria-hidden="true" className="mx-1 hidden h-4 w-px bg-border md:block" />
       <MoreMenu />
       <Tooltip content={t('settings.title')} placement="bottom">
         <Setting />

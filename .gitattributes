@@ -1,5 +1,8 @@
 # .gitattributes
 * text eol=lf
+# 介绍页的编译结果
+public/about/** linguist-generated
+*.mp3 binary
 *.png binary
 *.jpeg binary
 *.ico binary

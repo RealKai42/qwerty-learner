@@ -1,16 +1,17 @@
 import { usePracticeWholeChapter } from '../hooks/useIsSkippingKnown'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { Kbd } from '@/components/ui/kbd'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
-import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
+import { isKeyForControl, isKeyTaken } from '@/utils/hotkeys'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
-const isEnterIgnored = (event: KeyboardEvent) => isDialogOpen() || isKeyForControl(event)
+const isEnterIgnored = (event: KeyboardEvent) => isKeyTaken(event) || isKeyForControl(event)
 
 /** In place of the word, when the user knows every word of the chapter. */
 export default function AllKnown({ total }: { total: number }) {
@@ -46,16 +47,16 @@ export default function AllKnown({ total }: { total: number }) {
 
   return (
     <div role="status" className="flex flex-col items-center gap-2 text-center">
-      <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('knownWords.allKnown', { total })}</p>
-      <p className="text-sm text-gray-500 dark:text-gray-400">{t('knownWords.allKnownDetail')}</p>
+      <p className="text-lg font-medium text-secondary-foreground">{t('knownWords.allKnown', { total })}</p>
+      <p className="text-sm text-muted-foreground">{t('knownWords.allKnownDetail')}</p>
       <div className="mt-3 flex gap-3">
-        <button type="button" className={OUTLINE_BUTTON} onClick={practiceAnyway}>
+        <Button type="button" variant="outline" onClick={practiceAnyway}>
           {t('knownWords.practiceAnyway')}
-        </button>
-        <button type="button" className={`gap-2 ${PRIMARY_BUTTON}`} onClick={goOn}>
+        </Button>
+        <Button type="button" className="gap-2" onClick={goOn}>
           {t(isLastChapter ? 'result.otherDictionary' : 'result.next')}
-          <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
-        </button>
+          <Kbd isOnColor>Enter</Kbd>
+        </Button>
       </div>
     </div>
   )

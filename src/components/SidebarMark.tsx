@@ -41,5 +41,5 @@ export default function SidebarMark({ path }: { path: string }) {
     }
   }, [path])
 
-  return <span ref={ref} aria-hidden="true" className="absolute inset-0 -z-10 rounded-lg bg-gray-100 dark:bg-gray-800" />
+  return <span ref={ref} aria-hidden="true" className="absolute inset-0 -z-10 rounded-lg bg-muted" />
 }

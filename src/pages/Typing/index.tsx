@@ -17,7 +17,7 @@ import TypingProvider from './store/TypingProvider'
 import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
 import PageContent from '@/components/PageContent'
 import PracticeSidebar from '@/components/PracticeSidebar'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
@@ -37,7 +37,7 @@ import { leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
-import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
+import { isKeyForControl, isKeyTaken, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { holdResults } from '@/utils/openResults'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
@@ -122,7 +122,7 @@ const App: React.FC = () => {
     if (state.isTyping || state.isFinished || isPhone) return
 
     const onKeyDown = (e: KeyboardEvent) => {
-      if (isDialogOpen() || isKeyForControl(e)) return
+      if (isKeyTaken(e) || isKeyForControl(e)) return
       if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true, key: e.key })
@@ -213,13 +213,16 @@ const App: React.FC = () => {
     let lastTick = Date.now() - unfinishedSecondRef.current
     let timer = 0
     const wait = () => {
-      timer = window.setTimeout(() => {
-        const now = Date.now()
-        // A late timer catches up. After the computer slept, it does not.
-        lastTick = now - lastTick > MAX_TICK_DELAY ? now : lastTick + 1000
-        dispatch({ type: TypingStateActionType.TICK_TIMER })
-        wait()
-      }, Math.max(0, lastTick + 1000 - Date.now()))
+      timer = window.setTimeout(
+        () => {
+          const now = Date.now()
+          // A late timer catches up. After the computer slept, it does not.
+          lastTick = now - lastTick > MAX_TICK_DELAY ? now : lastTick + 1000
+          dispatch({ type: TypingStateActionType.TICK_TIMER })
+          wait()
+        },
+        Math.max(0, lastTick + 1000 - Date.now()),
+      )
     }
     wait()
     return () => {
@@ -284,21 +287,21 @@ const App: React.FC = () => {
         <div className="relative flex h-full w-full flex-1 flex-col items-center justify-center pb-4">
           {sidebar}
           <PageContent className="relative flex w-full flex-1 flex-col items-center" isReady={isAllKnown || !isLoading || !!error}>
-            <div className="flex w-full flex-grow items-center justify-center">
+            <div className="flex w-full grow items-center justify-center">
               {isAllKnown ? (
                 <AllKnown key={currentChapter} total={chapterWords.length} />
               ) : isLoading && error ? (
                 <div role="alert" className="flex flex-col items-center gap-2 text-center">
-                  <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('practice.loadFailed')}</p>
-                  <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
-                  <button type="button" className={`mt-2 ${PRIMARY_BUTTON}`} onClick={retry}>
+                  <p className="text-lg font-medium text-secondary-foreground">{t('practice.loadFailed')}</p>
+                  <p className="text-sm text-muted-foreground">{t('practice.loadFailedDetail')}</p>
+                  <Button type="button" className="mt-2" onClick={retry}>
                     {t('common.retry')}
-                  </button>
+                  </Button>
                 </div>
               ) : isLoading ? (
-                <div className="flex flex-col items-center justify-center ">
+                <div className="flex flex-col items-center justify-center">
                   <div
-                    className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid  border-indigo-400 border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"
+                    className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-indigo-400 border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"
                     role="status"
                   ></div>
                 </div>

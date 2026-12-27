@@ -11,7 +11,7 @@ export default function SupportButton() {
   return (
     <button
       type="button"
-      className="my-3 flex h-11 items-center gap-2 text-[15px] text-gray-600 dark:text-gray-300"
+      className="my-3 flex h-11 items-center gap-2 text-[15px] text-secondary-foreground"
       onClick={() => {
         recordOpenInfoPanelAction('donate', 'resultScreen')
         setDonationDialog({ source: 'resultScreen' })

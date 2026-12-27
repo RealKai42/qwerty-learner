@@ -4,7 +4,7 @@ import { getChapterLevel } from '../stats/levels'
 import { getPracticedDictionaries } from '../stats/summarize'
 import { Figure } from './Section'
 import ShareButton from './ShareButton'
-import { GHOST_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -45,9 +45,9 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
             const name = getDictionaryName(dictionary)
             return (
               <li key={dictId} aria-label={name}>
-                <div className="mb-1 flex items-center text-sm text-gray-500 dark:text-gray-400">
+                <div className="mb-1 flex items-center text-sm text-muted-foreground">
                   <p>
-                    <span className="mr-2 font-medium text-gray-900 dark:text-gray-100">{name}</span>
+                    <span className="mr-2 font-medium text-foreground">{name}</span>
                     {t('analysis.chapters.count', { done: chapters?.size ?? 0, total: dictionary.chapterCount })}
                   </p>
                   <ShareButton kind="dict" dictId={dictId} title={name} />
@@ -64,7 +64,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
                     if (isPhone)
                       return (
                         <span key={chapter} data-tip={tip} className="p-[1.5px]">
-                          <span className="block h-[17px] w-[17px] rounded" style={{ background: getColor(share) }} />
+                          <span className="block h-[17px] w-[17px] rounded-sm" style={{ background: getColor(share) }} />
                         </span>
                       )
                     return (
@@ -79,7 +79,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
                         className="group p-[1.5px]"
                       >
                         <span
-                          className="block h-[13px] w-[13px] rounded-[3px] group-hover:ring-2 group-hover:ring-indigo-400"
+                          className="block h-[13px] w-[13px] rounded-[3px] group-hover:ring-2 group-hover:ring-ring"
                           style={{ background: getColor(share) }}
                         />
                       </button>
@@ -91,9 +91,9 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
           })}
         </ul>
         {dictIds.length > SHOWN_COUNT && !isShowingAll && (
-          <button type="button" className={`mt-2 !px-2 ${GHOST_BUTTON}`} onClick={() => setIsShowingAll(true)}>
+          <Button type="button" variant="ghost" className="mt-2 px-2" onClick={() => setIsShowingAll(true)}>
             {t('analysis.chapters.showAll', { total: dictIds.length })}
-          </button>
+          </Button>
         )}
       </Figure>
     </div>

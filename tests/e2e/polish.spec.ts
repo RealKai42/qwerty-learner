@@ -278,17 +278,17 @@ test('the footer names its icons for the mouse and the keyboard', async ({ page 
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
   const footer = page.locator('footer')
-  const name = footer.getByText('微信群', { exact: true }).locator('..')
-  await expect(name).toHaveCSS('opacity', '0')
+  const name = page.getByRole('tooltip', { name: '微信群' })
+  await expect(name).toHaveCount(0)
   await footer.getByRole('button', { name: '微信群' }).hover()
-  await expect(name).toHaveCSS('opacity', '1')
+  await expect(name).toHaveCount(1)
   await page.mouse.move(0, 0)
-  await expect(name).toHaveCSS('opacity', '0')
+  await expect(name).toHaveCount(0)
   // Tab shows the word on the practice page, so the keyboard is tried on another one.
   await page.getByRole('link', { name: '查看错题本' }).click()
   await footer.getByRole('button', { name: '小红书' }).focus()
   await page.keyboard.press('Tab')
-  await expect(name).toHaveCSS('opacity', '1')
+  await expect(name).toHaveCount(1)
 })
 
 test('the names of the footer icons do not cover the numbers', async ({ page }) => {
@@ -300,9 +300,12 @@ test('the names of the footer icons do not cover the numbers', async ({ page }) 
     [640, 400],
   ]) {
     await page.setViewportSize({ width, height })
-    const name = await page.locator('footer').getByText('小红书', { exact: true }).boundingBox()
+    await page.locator('footer').getByRole('button', { name: '小红书' }).hover()
+    await expect(page.getByRole('tooltip', { name: '小红书' })).toHaveCount(1)
+    const name = await page.locator('[data-side]').boundingBox()
     const count = await page.getByText('输入数', { exact: true }).boundingBox()
     expect(name?.y).toBeGreaterThan((count?.y ?? Infinity) + (count?.height ?? 0))
+    await page.mouse.move(0, 0)
   }
 })
 
@@ -468,6 +471,7 @@ for (const input of ['mouse', 'keyboard']) {
       await page.getByRole('option', { name: '第 2 章' }).click()
     } else {
       await page.keyboard.press('ArrowDown')
+      await expect(page.getByRole('option', { name: '第 2 章' })).toBeFocused()
       await page.keyboard.press('Enter')
     }
     await expect(page.getByRole('listbox')).toHaveCount(0)

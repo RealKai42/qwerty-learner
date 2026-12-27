@@ -28,14 +28,14 @@ export default function Notice({ text, actions = [], onHide }: NoticeProps) {
     <div
       ref={ref}
       role="status"
-      className="absolute left-1/2 top-2 z-10 flex w-max max-w-[calc(100%-8rem)] -translate-x-1/2 items-center gap-4 rounded-lg bg-gray-100 px-4 py-2 text-sm text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+      className="absolute top-2 left-1/2 z-10 flex w-max max-w-[calc(100%-8rem)] -translate-x-1/2 items-center gap-4 rounded-lg bg-muted px-4 py-2 text-sm text-secondary-foreground"
     >
       <span>{text}</span>
       {actions.map(({ name, onClick }) => (
         <button
           key={name}
           type="button"
-          className="shrink-0 rounded font-medium text-indigo-600 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
+          className="shrink-0 rounded-sm font-medium text-brand hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
           onClick={(e) => {
             // The next Space belongs to the sentence.
             e.currentTarget.blur()

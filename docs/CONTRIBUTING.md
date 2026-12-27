@@ -18,6 +18,15 @@
 2. 遇到任何技术问题和实现路线问题，可以在 开发者社群或 issue 区 进行讨论。确保 PR 满足项目的开发规范和质量标准，经过充分测试和文档支持
 3. 在 PR 中友好协作，回应 Code Review。接受反馈并进行改进，遵守代码风格和注释规范，确保代码的可读性和可维护性
 4. 其他人也可以对 PR 进行 Review，帮助发现代码中的问题，提出自己的建议和想法
+5. 在推送代码前，建议先在本地运行常用检查（对应 `.github/workflows/quality.yml` 与 `.github/workflows/e2e.yml` 中的核心校验）：
+
+   ```sh
+   yarn type-check    # TypeScript 类型检查
+   yarn lint:src      # ESLint 代码检查
+   yarn test:romaji   # 日语罗马音输入测试
+   yarn test:unit     # 单元测试
+   yarn check:dicts   # 校验词典、书架与文章/例句数据完整性
+   ```
 
 不需要担心自己的 pr 没有完整的覆盖掉所有 corner case 或者是否会与项目的其他功能产生冲突（对于 new contributor 来说，很难有时间完整理解项目所有代码和逻辑，so take easy ❤️），只需要尽自己所能去实现，我们会在 review 的过程中一起讨论和完善。 我们都贡献自己擅长的部分就可以打造一个优秀 pr 和更好的 Qwerty！
 

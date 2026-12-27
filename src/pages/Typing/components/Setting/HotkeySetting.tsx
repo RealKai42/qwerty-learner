@@ -1,6 +1,7 @@
 import SettingScroll from './SettingScroll'
+import { Button } from '@/components/ui/button'
+import { Shortcut } from '@/components/ui/kbd'
 import { SettingGroup } from '@/components/ui/setting-row'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { hotkeyConfigAtom } from '@/store'
 import type { HotkeyAction } from '@/utils/hotkeys'
 import { defaultHotkeyConfig, formatHotkey, hotkeyActions, readHotkey } from '@/utils/hotkeys'
@@ -56,19 +57,19 @@ export default function HotkeySetting() {
   return (
     <SettingScroll>
       <SettingGroup title={t('hotkeys.title')}>
-        <p className="pb-2 text-[13px] text-gray-500 dark:text-gray-400">{t('hotkeys.description')}</p>
-        <ul className="flex w-full flex-col divide-y divide-gray-200 dark:divide-gray-700">
+        <p className="pb-2 text-[13px] text-muted-foreground">{t('hotkeys.description')}</p>
+        <ul className="flex w-full flex-col divide-y divide-border">
           {hotkeyActions.map(({ id }) => {
             const name = t(`hotkeys.actions.${id}`)
             const isRecording = recordingAction === id
             return (
               <li key={id} className="flex flex-col py-2.5">
                 <div className="flex w-full items-center justify-between">
-                  <span className="text-[15px] text-gray-800 dark:text-gray-100">{name}</span>
+                  <span className="text-[15px] text-foreground">{name}</span>
                   <div className="flex items-center gap-1">
                     <button
                       type="button"
-                      className="rounded-md p-1.5 text-gray-400 outline-none transition-colors hover:bg-gray-100 hover:text-gray-600 focus-visible:ring-2 focus-visible:ring-indigo-400 disabled:invisible dark:hover:bg-gray-700 dark:hover:text-gray-200"
+                      className="rounded-md p-1.5 text-gray-400 outline-hidden transition-colors hover:bg-accent hover:text-secondary-foreground focus-visible:ring-2 focus-visible:ring-ring disabled:invisible"
                       disabled={hotkeyConfig[id] === ''}
                       onClick={() => setHotkeyConfig((old) => ({ ...old, [id]: '' }))}
                       title={t('hotkeys.clear')}
@@ -78,21 +79,25 @@ export default function HotkeySetting() {
                     </button>
                     <button
                       type="button"
-                      className={`h-8 min-w-[10rem] rounded-md px-3 text-sm outline-none transition-colors focus-visible:ring-2 focus-visible:ring-indigo-400 ${
-                        isRecording
-                          ? 'bg-indigo-50 text-indigo-600 ring-2 ring-indigo-400 dark:bg-indigo-900/40 dark:text-indigo-200'
-                          : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
+                      className={`flex h-8 min-w-40 items-center justify-center rounded-md px-3 text-sm outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-ring ${
+                        isRecording ? 'bg-brand-soft text-brand ring-2 ring-ring' : 'bg-muted text-muted-foreground hover:bg-accent'
                       }`}
                       onClick={() => startRecording(id)}
                       onBlur={() => setRecordingAction((old) => (old === id ? null : old))}
                       aria-label={t('hotkeys.changeAction', { action: name, key: formatHotkey(hotkeyConfig[id]) })}
                     >
-                      {isRecording ? t('hotkeys.recording') : formatHotkey(hotkeyConfig[id])}
+                      {isRecording ? (
+                        t('hotkeys.recording')
+                      ) : hotkeyConfig[id] ? (
+                        <Shortcut keys={formatHotkey(hotkeyConfig[id])} />
+                      ) : (
+                        formatHotkey('')
+                      )}
                     </button>
                   </div>
                 </div>
                 {isRecording && error && (
-                  <span role="alert" className="mt-1.5 self-end text-xs text-red-500 dark:text-red-400">
+                  <span role="alert" className="mt-1.5 self-end text-xs text-destructive">
                     {error}
                   </span>
                 )}
@@ -101,14 +106,15 @@ export default function HotkeySetting() {
           })}
         </ul>
       </SettingGroup>
-      <button
+      <Button
         type="button"
-        className={`${OUTLINE_BUTTON} self-start`}
+        variant="outline"
+        className="self-start"
         disabled={isDefault}
         onClick={() => setHotkeyConfig({ ...defaultHotkeyConfig })}
       >
         {t('hotkeys.reset')}
-      </button>
+      </Button>
     </SettingScroll>
   )
 }

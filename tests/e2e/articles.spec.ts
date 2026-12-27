@@ -921,6 +921,8 @@ test.describe('what is saved', () => {
     await open(other)
     await openArticle(other)
     await expect(text(other)).toHaveText(FOX[2])
+    // It goes away after 8 seconds, which typing the rest can take. It stays while the mouse is on it.
+    await notice(other).hover()
     await type(page, FOX.slice(2))
     await expect(results(page)).toContainText('整篇打完了')
     await expect.poll(() => readFinishCount(page)).toBe(1)

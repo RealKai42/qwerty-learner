@@ -1,0 +1,10 @@
+# Keep .git in the build context: vite.config.ts calls git-last-commit during build and hangs without .git.
+node_modules
+build
+build-mirror
+coverage
+playwright-report
+test-results
+blob-report
+.DS_Store
+stats.html

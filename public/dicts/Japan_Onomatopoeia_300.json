@@ -1,0 +1,1919 @@
+[
+  {
+    "name": "wakuwaku",
+    "notation": "わくわく",
+    "trans": [
+      "兴奋期待",
+      "欢欣雀跃"
+    ]
+  },
+  {
+    "name": "dokidoki",
+    "notation": "どきどき",
+    "trans": [
+      "心怦怦跳",
+      "紧张又期待"
+    ]
+  },
+  {
+    "name": "ukiuki",
+    "notation": "うきうき",
+    "trans": [
+      "喜不自禁",
+      "兴冲冲"
+    ]
+  },
+  {
+    "name": "runrun",
+    "notation": "るんるん",
+    "trans": [
+      "心情雀跃",
+      "美滋滋"
+    ]
+  },
+  {
+    "name": "sukkiri",
+    "notation": "すっきり",
+    "trans": [
+      "舒畅",
+      "神清气爽"
+    ]
+  },
+  {
+    "name": "hotto",
+    "notation": "ほっと",
+    "trans": [
+      "松一口气",
+      "放心"
+    ]
+  },
+  {
+    "name": "uttori",
+    "notation": "うっとり",
+    "trans": [
+      "陶醉",
+      "出神"
+    ]
+  },
+  {
+    "name": "nikoniko",
+    "notation": "にこにこ",
+    "trans": [
+      "笑眯眯"
+    ]
+  },
+  {
+    "name": "niyaniya",
+    "notation": "にやにや",
+    "trans": [
+      "暗自发笑",
+      "咧嘴偷笑"
+    ]
+  },
+  {
+    "name": "waiwai",
+    "notation": "わいわい",
+    "trans": [
+      "热热闹闹",
+      "喧闹说笑"
+    ]
+  },
+  {
+    "name": "nikkori",
+    "notation": "にっこり",
+    "trans": [
+      "嫣然一笑",
+      "莞尔"
+    ]
+  },
+  {
+    "name": "kerakera",
+    "notation": "けらけら",
+    "trans": [
+      "咯咯大笑"
+    ]
+  },
+  {
+    "name": "geragera",
+    "notation": "げらげら",
+    "trans": [
+      "哈哈大笑"
+    ]
+  },
+  {
+    "name": "kusukusu",
+    "notation": "くすくす",
+    "trans": [
+      "窃笑",
+      "哧哧地笑"
+    ]
+  },
+  {
+    "name": "nitanita",
+    "notation": "にたにた",
+    "trans": [
+      "龇着嘴傻笑"
+    ]
+  },
+  {
+    "name": "hokuhoku",
+    "notation": "ほくほく",
+    "trans": [
+      "喜滋滋",
+      "心中暗喜"
+    ]
+  },
+  {
+    "name": "hokkori",
+    "notation": "ほっこり",
+    "trans": [
+      "温馨治愈",
+      "心里暖暖的"
+    ]
+  },
+  {
+    "name": "honobono",
+    "notation": "ほのぼの",
+    "trans": [
+      "温馨",
+      "暖融融"
+    ]
+  },
+  {
+    "name": "nonbiri",
+    "notation": "のんびり",
+    "trans": [
+      "悠闲自在"
+    ]
+  },
+  {
+    "name": "yuttari",
+    "notation": "ゆったり",
+    "trans": [
+      "舒适放松",
+      "从容"
+    ]
+  },
+  {
+    "name": "kutsurogi",
+    "notation": "くつろぎ",
+    "trans": [
+      "惬意放松",
+      "舒心休憩"
+    ]
+  },
+  {
+    "name": "sawayaka",
+    "notation": "爽(さわ)やか",
+    "trans": [
+      "清爽",
+      "爽朗"
+    ]
+  },
+  {
+    "name": "sappari",
+    "notation": "さっぱり",
+    "trans": [
+      "爽快",
+      "清爽利落"
+    ]
+  },
+  {
+    "name": "seisei",
+    "notation": "せいせい",
+    "trans": [
+      "痛快",
+      "如释重负"
+    ]
+  },
+  {
+    "name": "harebare",
+    "notation": "晴(は)れ晴(ば)れ",
+    "trans": [
+      "豁然开朗",
+      "心情舒畅"
+    ]
+  },
+  {
+    "name": "ikiiki",
+    "notation": "生(い)き生(い)き",
+    "trans": [
+      "生气勃勃",
+      "神采奕奕"
+    ]
+  },
+  {
+    "name": "hatsuratsu",
+    "notation": "はつらつ",
+    "trans": [
+      "朝气蓬勃",
+      "精神焕发"
+    ]
+  },
+  {
+    "name": "pinpin",
+    "notation": "ぴんぴん",
+    "trans": [
+      "活蹦乱跳",
+      "硬朗"
+    ]
+  },
+  {
+    "name": "pichipichi",
+    "notation": "ぴちぴち",
+    "trans": [
+      "活泼水灵",
+      "朝气十足"
+    ]
+  },
+  {
+    "name": "kirakira",
+    "notation": "きらきら",
+    "trans": [
+      "闪闪发光",
+      "眼神发亮"
+    ]
+  },
+  {
+    "name": "sowasowa",
+    "notation": "そわそわ",
+    "trans": [
+      "坐立不安",
+      "心神不定"
+    ]
+  },
+  {
+    "name": "zokuzoku",
+    "notation": "ぞくぞく",
+    "trans": [
+      "发冷发颤",
+      "激动得发颤"
+    ]
+  },
+  {
+    "name": "jiin",
+    "notation": "じいん",
+    "trans": [
+      "深受感动",
+      "感动得发热"
+    ]
+  },
+  {
+    "name": "horori",
+    "notation": "ほろり",
+    "trans": [
+      "感动落泪"
+    ]
+  },
+  {
+    "name": "kyunkyun",
+    "notation": "きゅんきゅん",
+    "trans": [
+      "怦然心动"
+    ]
+  },
+  {
+    "name": "meromero",
+    "notation": "めろめろ",
+    "trans": [
+      "神魂颠倒",
+      "被迷住"
+    ]
+  },
+  {
+    "name": "norinori",
+    "notation": "ノリノリ",
+    "trans": [
+      "兴致高涨",
+      "嗨起来"
+    ]
+  },
+  {
+    "name": "hoyahoya",
+    "notation": "ほやほや",
+    "trans": [
+      "刚出炉的",
+      "新鲜热乎"
+    ]
+  },
+  {
+    "name": "raburabu",
+    "notation": "ラブラブ",
+    "trans": [
+      "恩爱甜蜜"
+    ]
+  },
+  {
+    "name": "pokapoka",
+    "notation": "ぽかぽか",
+    "trans": [
+      "暖洋洋"
+    ]
+  },
+  {
+    "name": "iraira",
+    "notation": "いらいら",
+    "trans": [
+      "焦躁",
+      "烦躁不安"
+    ]
+  },
+  {
+    "name": "moyamoya",
+    "notation": "もやもや",
+    "trans": [
+      "心里不痛快",
+      "郁闷纠结"
+    ]
+  },
+  {
+    "name": "gakkari",
+    "notation": "がっかり",
+    "trans": [
+      "失望",
+      "灰心"
+    ]
+  },
+  {
+    "name": "shonbori",
+    "notation": "しょんぼり",
+    "trans": [
+      "垂头丧气",
+      "无精打采"
+    ]
+  },
+  {
+    "name": "hiyahiya",
+    "notation": "ひやひや",
+    "trans": [
+      "提心吊胆",
+      "捏一把汗"
+    ]
+  },
+  {
+    "name": "harahara",
+    "notation": "はらはら",
+    "trans": [
+      "忧心忡忡",
+      "为他人捏把汗"
+    ]
+  },
+  {
+    "name": "bikubiku",
+    "notation": "びくびく",
+    "trans": [
+      "战战兢兢",
+      "害怕"
+    ]
+  },
+  {
+    "name": "odoodo",
+    "notation": "おどおど",
+    "trans": [
+      "怯生生",
+      "惶恐不安"
+    ]
+  },
+  {
+    "name": "kuyokuyo",
+    "notation": "くよくよ",
+    "trans": [
+      "想不开",
+      "耿耿于怀"
+    ]
+  },
+  {
+    "name": "mukamuka",
+    "notation": "むかむか",
+    "trans": [
+      "怒火上涌",
+      "恶心反胃"
+    ]
+  },
+  {
+    "name": "yakimoki",
+    "notation": "やきもき",
+    "trans": [
+      "焦虑不安",
+      "干着急"
+    ]
+  },
+  {
+    "name": "jirijiri",
+    "notation": "じりじり",
+    "trans": [
+      "焦急难耐"
+    ]
+  },
+  {
+    "name": "karikari",
+    "notation": "かりかり",
+    "trans": [
+      "气呼呼",
+      "神经焦躁"
+    ]
+  },
+  {
+    "name": "piripiri",
+    "notation": "ぴりぴり",
+    "trans": [
+      "神经紧绷",
+      "气氛紧张"
+    ]
+  },
+  {
+    "name": "mushakusha",
+    "notation": "むしゃくしゃ",
+    "trans": [
+      "心烦意乱",
+      "窝火"
+    ]
+  },
+  {
+    "name": "kusakusa",
+    "notation": "くさくさ",
+    "trans": [
+      "烦闷",
+      "心情不畅"
+    ]
+  },
+  {
+    "name": "monmon",
+    "notation": "もんもん",
+    "trans": [
+      "苦闷",
+      "愁闷难解"
+    ]
+  },
+  {
+    "name": "ujiuji",
+    "notation": "うじうじ",
+    "trans": [
+      "犹豫不决",
+      "磨磨唧唧"
+    ]
+  },
+  {
+    "name": "ijiiji",
+    "notation": "いじいじ",
+    "trans": [
+      "畏缩别扭",
+      "扭扭捏捏"
+    ]
+  },
+  {
+    "name": "orooro",
+    "notation": "おろおろ",
+    "trans": [
+      "惊慌失措"
+    ]
+  },
+  {
+    "name": "atafuta",
+    "notation": "あたふた",
+    "trans": [
+      "手忙脚乱",
+      "慌慌张张"
+    ]
+  },
+  {
+    "name": "magomago",
+    "notation": "まごまご",
+    "trans": [
+      "不知所措",
+      "张皇迟疑"
+    ]
+  },
+  {
+    "name": "mesomeso",
+    "notation": "めそめそ",
+    "trans": [
+      "低声抽泣",
+      "爱哭哭啼啼"
+    ]
+  },
+  {
+    "name": "shikushiku",
+    "notation": "しくしく",
+    "trans": [
+      "抽抽搭搭地哭",
+      "隐隐作痛"
+    ]
+  },
+  {
+    "name": "gakkuri",
+    "notation": "がっくり",
+    "trans": [
+      "颓丧",
+      "大失所望"
+    ]
+  },
+  {
+    "name": "shunto",
+    "notation": "しゅんと",
+    "trans": [
+      "沮丧消沉",
+      "蔫了下来"
+    ]
+  },
+  {
+    "name": "gennari",
+    "notation": "げんなり",
+    "trans": [
+      "腻烦",
+      "扫兴无力"
+    ]
+  },
+  {
+    "name": "unzari",
+    "notation": "うんざり",
+    "trans": [
+      "厌烦",
+      "受够了"
+    ]
+  },
+  {
+    "name": "guttari",
+    "notation": "ぐったり",
+    "trans": [
+      "精疲力竭",
+      "瘫软无力"
+    ]
+  },
+  {
+    "name": "don'yori",
+    "notation": "どんより",
+    "trans": [
+      "阴郁沉闷"
+    ]
+  },
+  {
+    "name": "zotto",
+    "notation": "ぞっと",
+    "trans": [
+      "毛骨悚然"
+    ]
+  },
+  {
+    "name": "gyotto",
+    "notation": "ぎょっと",
+    "trans": [
+      "大吃一惊",
+      "吓一跳"
+    ]
+  },
+  {
+    "name": "gikutto",
+    "notation": "ぎくっと",
+    "trans": [
+      "心里咯噔一下"
+    ]
+  },
+  {
+    "name": "hiyatto",
+    "notation": "ひやっと",
+    "trans": [
+      "吓出冷汗",
+      "心里一凉"
+    ]
+  },
+  {
+    "name": "mutto",
+    "notation": "むっと",
+    "trans": [
+      "面露不快",
+      "心头火起"
+    ]
+  },
+  {
+    "name": "katto",
+    "notation": "かっと",
+    "trans": [
+      "勃然大怒",
+      "一时冲动"
+    ]
+  },
+  {
+    "name": "punpun",
+    "notation": "ぷんぷん",
+    "trans": [
+      "气鼓鼓",
+      "怒气冲冲"
+    ]
+  },
+  {
+    "name": "mochimochi",
+    "notation": "もちもち",
+    "trans": [
+      "软糯有嚼劲"
+    ]
+  },
+  {
+    "name": "sakusaku",
+    "notation": "さくさく",
+    "trans": [
+      "酥脆",
+      "松脆爽口"
+    ]
+  },
+  {
+    "name": "puripuri",
+    "notation": "ぷりぷり",
+    "trans": [
+      "饱满弹牙"
+    ]
+  },
+  {
+    "name": "fuwafuwa",
+    "notation": "ふわふわ",
+    "trans": [
+      "松软",
+      "蓬松"
+    ]
+  },
+  {
+    "name": "torotoro",
+    "notation": "とろとろ",
+    "trans": [
+      "浓稠滑嫩",
+      "入口即化"
+    ]
+  },
+  {
+    "name": "atsuatsu",
+    "notation": "あつあつ",
+    "trans": [
+      "滚烫",
+      "热乎乎"
+    ]
+  },
+  {
+    "name": "hokahoka",
+    "notation": "ほかほか",
+    "trans": [
+      "热气腾腾"
+    ]
+  },
+  {
+    "name": "kotteri",
+    "notation": "こってり",
+    "trans": [
+      "味道浓厚",
+      "油腻浓郁"
+    ]
+  },
+  {
+    "name": "assari",
+    "notation": "あっさり",
+    "trans": [
+      "干脆利落",
+      "清淡爽口"
+    ]
+  },
+  {
+    "name": "nebaneba",
+    "notation": "ねばねば",
+    "trans": [
+      "黏糊拉丝"
+    ]
+  },
+  {
+    "name": "pasapasa",
+    "notation": "ぱさぱさ",
+    "trans": [
+      "干巴巴",
+      "干柴"
+    ]
+  },
+  {
+    "name": "shakishaki",
+    "notation": "しゃきしゃき",
+    "trans": [
+      "爽脆多汁"
+    ]
+  },
+  {
+    "name": "paripari",
+    "notation": "ぱりぱり",
+    "trans": [
+      "薄脆"
+    ]
+  },
+  {
+    "name": "poripori",
+    "notation": "ぽりぽり",
+    "trans": [
+      "嚼硬物的咯吱声"
+    ]
+  },
+  {
+    "name": "korikori",
+    "notation": "こりこり",
+    "trans": [
+      "脆韧弹牙"
+    ]
+  },
+  {
+    "name": "shikoshiko",
+    "notation": "しこしこ",
+    "trans": [
+      "筋道弹牙"
+    ]
+  },
+  {
+    "name": "tsurutsuru",
+    "notation": "つるつる",
+    "trans": [
+      "光滑",
+      "滑溜顺口"
+    ]
+  },
+  {
+    "name": "purupuru",
+    "notation": "ぷるぷる",
+    "trans": [
+      "Q弹颤动"
+    ]
+  },
+  {
+    "name": "shittori",
+    "notation": "しっとり",
+    "trans": [
+      "湿润绵密"
+    ]
+  },
+  {
+    "name": "juushii",
+    "notation": "ジューシー",
+    "trans": [
+      "多汁"
+    ]
+  },
+  {
+    "name": "gitogito",
+    "notation": "ぎとぎと",
+    "trans": [
+      "油腻腻"
+    ]
+  },
+  {
+    "name": "hiriri",
+    "notation": "ひりり",
+    "trans": [
+      "一阵辛辣"
+    ]
+  },
+  {
+    "name": "shuwashuwa",
+    "notation": "しゅわしゅわ",
+    "trans": [
+      "气泡滋滋作响"
+    ]
+  },
+  {
+    "name": "kinkin",
+    "notation": "きんきん",
+    "trans": [
+      "冰镇透凉"
+    ]
+  },
+  {
+    "name": "hin'yari",
+    "notation": "ひんやり",
+    "trans": [
+      "冰凉",
+      "凉丝丝"
+    ]
+  },
+  {
+    "name": "gutsugutsu",
+    "notation": "ぐつぐつ",
+    "trans": [
+      "咕嘟咕嘟地炖煮"
+    ]
+  },
+  {
+    "name": "juujuu",
+    "notation": "じゅうじゅう",
+    "trans": [
+      "煎烤的滋滋声"
+    ]
+  },
+  {
+    "name": "fuufuu",
+    "notation": "ふうふう",
+    "trans": [
+      "呼呼地吹凉"
+    ]
+  },
+  {
+    "name": "nurunuru",
+    "notation": "ぬるぬる",
+    "trans": [
+      "黏滑"
+    ]
+  },
+  {
+    "name": "betabeta",
+    "notation": "べたべた",
+    "trans": [
+      "黏手",
+      "黏糊糊"
+    ]
+  },
+  {
+    "name": "gochagocha",
+    "notation": "ごちゃごちゃ",
+    "trans": [
+      "杂乱无章",
+      "乱七八糟"
+    ]
+  },
+  {
+    "name": "horohoro",
+    "notation": "ほろほろ",
+    "trans": [
+      "酥烂易散"
+    ]
+  },
+  {
+    "name": "fukkura",
+    "notation": "ふっくら",
+    "trans": [
+      "饱满松软"
+    ]
+  },
+  {
+    "name": "gorogoro",
+    "notation": "ごろごろ",
+    "trans": [
+      "闲躺无事",
+      "配料大块且多"
+    ]
+  },
+  {
+    "name": "kachikachi",
+    "notation": "かちかち",
+    "trans": [
+      "硬邦邦"
+    ]
+  },
+  {
+    "name": "mattari",
+    "notation": "まったり",
+    "trans": [
+      "味道醇厚柔和"
+    ]
+  },
+  {
+    "name": "kutakuta",
+    "notation": "くたくた",
+    "trans": [
+      "筋疲力尽",
+      "累瘫了"
+    ]
+  },
+  {
+    "name": "herohero",
+    "notation": "へろへろ",
+    "trans": [
+      "虚脱无力",
+      "累得发软"
+    ]
+  },
+  {
+    "name": "furafura",
+    "notation": "ふらふら",
+    "trans": [
+      "摇摇晃晃",
+      "头晕脚软"
+    ]
+  },
+  {
+    "name": "zukizuki",
+    "notation": "ずきずき",
+    "trans": [
+      "一跳一跳地疼"
+    ]
+  },
+  {
+    "name": "chikuchiku",
+    "notation": "ちくちく",
+    "trans": [
+      "针扎似的刺痛"
+    ]
+  },
+  {
+    "name": "kirikiri",
+    "notation": "きりきり",
+    "trans": [
+      "绞痛",
+      "钻心地疼"
+    ]
+  },
+  {
+    "name": "gussuri",
+    "notation": "ぐっすり",
+    "trans": [
+      "酣睡",
+      "睡得很沉"
+    ]
+  },
+  {
+    "name": "utouto",
+    "notation": "うとうと",
+    "trans": [
+      "迷迷糊糊打盹"
+    ]
+  },
+  {
+    "name": "ukkari",
+    "notation": "うっかり",
+    "trans": [
+      "不留神",
+      "一时疏忽"
+    ]
+  },
+  {
+    "name": "bacchiri",
+    "notation": "ばっちり",
+    "trans": [
+      "状态极好",
+      "完美"
+    ]
+  },
+  {
+    "name": "darudaru",
+    "notation": "だるだる",
+    "trans": [
+      "浑身懒散",
+      "软绵无力"
+    ]
+  },
+  {
+    "name": "hetoheto",
+    "notation": "へとへと",
+    "trans": [
+      "累得精疲力竭"
+    ]
+  },
+  {
+    "name": "guruguru",
+    "notation": "ぐるぐる",
+    "trans": [
+      "天旋地转",
+      "肚子咕噜响"
+    ]
+  },
+  {
+    "name": "kurakura",
+    "notation": "くらくら",
+    "trans": [
+      "头晕目眩"
+    ]
+  },
+  {
+    "name": "gangan",
+    "notation": "がんがん",
+    "trans": [
+      "头痛欲裂"
+    ]
+  },
+  {
+    "name": "hirihiri",
+    "notation": "ひりひり",
+    "trans": [
+      "火辣辣地疼"
+    ]
+  },
+  {
+    "name": "jinjin",
+    "notation": "じんじん",
+    "trans": [
+      "阵阵发麻作痛"
+    ]
+  },
+  {
+    "name": "gakugaku",
+    "notation": "がくがく",
+    "trans": [
+      "哆嗦",
+      "腿脚发软"
+    ]
+  },
+  {
+    "name": "muzumuzu",
+    "notation": "むずむず",
+    "trans": [
+      "发痒",
+      "痒痒的"
+    ]
+  },
+  {
+    "name": "gowagowa",
+    "notation": "ごわごわ",
+    "trans": [
+      "僵硬粗糙"
+    ]
+  },
+  {
+    "name": "panpan",
+    "notation": "ぱんぱん",
+    "trans": [
+      "肿胀紧绷"
+    ]
+  },
+  {
+    "name": "karakara",
+    "notation": "からから",
+    "trans": [
+      "口干舌燥"
+    ]
+  },
+  {
+    "name": "pekopeko",
+    "notation": "ぺこぺこ",
+    "trans": [
+      "肚子饿瘪了"
+    ]
+  },
+  {
+    "name": "suyasuya",
+    "notation": "すやすや",
+    "trans": [
+      "安稳地熟睡"
+    ]
+  },
+  {
+    "name": "guuguu",
+    "notation": "ぐうぐう",
+    "trans": [
+      "呼呼大睡",
+      "肚子咕咕叫"
+    ]
+  },
+  {
+    "name": "kokkuri",
+    "notation": "こっくり",
+    "trans": [
+      "打瞌睡点头"
+    ]
+  },
+  {
+    "name": "utsurautsura",
+    "notation": "うつらうつら",
+    "trans": [
+      "似睡非睡"
+    ]
+  },
+  {
+    "name": "bon'yari",
+    "notation": "ぼんやり",
+    "trans": [
+      "发呆",
+      "意识模糊"
+    ]
+  },
+  {
+    "name": "shakitto",
+    "notation": "しゃきっと",
+    "trans": [
+      "精神抖擞"
+    ]
+  },
+  {
+    "name": "zaazaa",
+    "notation": "ざあざあ",
+    "trans": [
+      "哗啦啦（大雨声）"
+    ]
+  },
+  {
+    "name": "shitoshito",
+    "notation": "しとしと",
+    "trans": [
+      "淅淅沥沥（细雨绵绵）"
+    ]
+  },
+  {
+    "name": "potsupotsu",
+    "notation": "ぽつぽつ",
+    "trans": [
+      "滴滴答答（雨点零落）"
+    ]
+  },
+  {
+    "name": "parapara",
+    "notation": "ぱらぱら",
+    "trans": [
+      "稀稀拉拉地下（雨、雪粒）"
+    ]
+  },
+  {
+    "name": "shoboshobo",
+    "notation": "しょぼしょぼ",
+    "trans": [
+      "蒙蒙细雨貌"
+    ]
+  },
+  {
+    "name": "pikapika",
+    "notation": "ぴかぴか",
+    "trans": [
+      "闪闪发光",
+      "锃亮"
+    ]
+  },
+  {
+    "name": "byuubyuu",
+    "notation": "びゅうびゅう",
+    "trans": [
+      "呼呼（强风声）"
+    ]
+  },
+  {
+    "name": "soyosoyo",
+    "notation": "そよそよ",
+    "trans": [
+      "微风习习"
+    ]
+  },
+  {
+    "name": "shinshin",
+    "notation": "しんしん",
+    "trans": [
+      "雪静静飘落",
+      "寒气刺骨"
+    ]
+  },
+  {
+    "name": "mushimushi",
+    "notation": "むしむし",
+    "trans": [
+      "闷热潮湿"
+    ]
+  },
+  {
+    "name": "kankan",
+    "notation": "かんかん",
+    "trans": [
+      "勃然大怒",
+      "烈日炎炎"
+    ]
+  },
+  {
+    "name": "gingin",
+    "notation": "ぎんぎん",
+    "trans": [
+      "阳光刺眼强烈"
+    ]
+  },
+  {
+    "name": "karatto",
+    "notation": "からっと",
+    "trans": [
+      "晴朗干爽"
+    ]
+  },
+  {
+    "name": "jimejime",
+    "notation": "じめじめ",
+    "trans": [
+      "潮湿阴郁"
+    ]
+  },
+  {
+    "name": "uraraka",
+    "notation": "うららか",
+    "trans": [
+      "风和日丽"
+    ]
+  },
+  {
+    "name": "hyuuhyuu",
+    "notation": "ひゅうひゅう",
+    "trans": [
+      "嗖嗖（冷风声）"
+    ]
+  },
+  {
+    "name": "gougou",
+    "notation": "ごうごう",
+    "trans": [
+      "轰轰（风、水轰鸣声）"
+    ]
+  },
+  {
+    "name": "sawasawa",
+    "notation": "さわさわ",
+    "trans": [
+      "树叶沙沙轻响"
+    ]
+  },
+  {
+    "name": "zawazawa",
+    "notation": "ざわざわ",
+    "trans": [
+      "树木哗哗作响"
+    ]
+  },
+  {
+    "name": "kasakasa",
+    "notation": "かさかさ",
+    "trans": [
+      "干燥粗糙",
+      "沙沙作响"
+    ]
+  },
+  {
+    "name": "hirahira",
+    "notation": "ひらひら",
+    "trans": [
+      "（花瓣、树叶）翩翩飘落"
+    ]
+  },
+  {
+    "name": "chirahora",
+    "notation": "ちらほら",
+    "trans": [
+      "零星可见"
+    ]
+  },
+  {
+    "name": "chirachira",
+    "notation": "ちらちら",
+    "trans": [
+      "雪花纷飞",
+      "微光闪烁"
+    ]
+  },
+  {
+    "name": "sarasara",
+    "notation": "さらさら",
+    "trans": [
+      "潺潺流水声",
+      "沙沙作响"
+    ]
+  },
+  {
+    "name": "seseragi",
+    "notation": "せせらぎ",
+    "trans": [
+      "小溪潺潺声"
+    ]
+  },
+  {
+    "name": "zabuun",
+    "notation": "ざぶーん",
+    "trans": [
+      "哗啦（浪涛拍打声）"
+    ]
+  },
+  {
+    "name": "chapuchapu",
+    "notation": "ちゃぷちゃぷ",
+    "trans": [
+      "水轻轻拍打声"
+    ]
+  },
+  {
+    "name": "pochan",
+    "notation": "ぽちゃん",
+    "trans": [
+      "扑通（小物落水声）"
+    ]
+  },
+  {
+    "name": "dokaan",
+    "notation": "どかーん",
+    "trans": [
+      "轰隆（落雷、爆炸声）"
+    ]
+  },
+  {
+    "name": "gatagata",
+    "notation": "がたがた",
+    "trans": [
+      "（门窗被风吹得）咔嗒作响"
+    ]
+  },
+  {
+    "name": "miinmiin",
+    "notation": "みーんみーん",
+    "trans": [
+      "知了鸣叫声"
+    ]
+  },
+  {
+    "name": "tekipaki",
+    "notation": "てきぱき",
+    "trans": [
+      "麻利",
+      "干脆利落"
+    ]
+  },
+  {
+    "name": "sassato",
+    "notation": "さっさと",
+    "trans": [
+      "赶快",
+      "迅速地"
+    ]
+  },
+  {
+    "name": "kibikibi",
+    "notation": "きびきび",
+    "trans": [
+      "动作敏捷",
+      "干练"
+    ]
+  },
+  {
+    "name": "burabura",
+    "notation": "ぶらぶら",
+    "trans": [
+      "闲逛",
+      "游手好闲"
+    ]
+  },
+  {
+    "name": "urouro",
+    "notation": "うろうろ",
+    "trans": [
+      "转来转去",
+      "徘徊"
+    ]
+  },
+  {
+    "name": "batabata",
+    "notation": "ばたばた",
+    "trans": [
+      "手忙脚乱"
+    ]
+  },
+  {
+    "name": "jikkuri",
+    "notation": "じっくり",
+    "trans": [
+      "仔细地",
+      "慢慢琢磨"
+    ]
+  },
+  {
+    "name": "kotsukotsu",
+    "notation": "こつこつ",
+    "trans": [
+      "孜孜不倦",
+      "踏实积累"
+    ]
+  },
+  {
+    "name": "surasura",
+    "notation": "すらすら",
+    "trans": [
+      "流利",
+      "顺畅无阻"
+    ]
+  },
+  {
+    "name": "perapera",
+    "notation": "ぺらぺら",
+    "trans": [
+      "(外语)流利",
+      "喋喋不休"
+    ]
+  },
+  {
+    "name": "motamota",
+    "notation": "もたもた",
+    "trans": [
+      "磨磨蹭蹭",
+      "慢吞吞"
+    ]
+  },
+  {
+    "name": "guzuguzu",
+    "notation": "ぐずぐず",
+    "trans": [
+      "拖拖拉拉"
+    ]
+  },
+  {
+    "name": "noronoro",
+    "notation": "のろのろ",
+    "trans": [
+      "慢腾腾"
+    ]
+  },
+  {
+    "name": "sutasuta",
+    "notation": "すたすた",
+    "trans": [
+      "快步走"
+    ]
+  },
+  {
+    "name": "tobotobo",
+    "notation": "とぼとぼ",
+    "trans": [
+      "无精打采地走"
+    ]
+  },
+  {
+    "name": "yochiyochi",
+    "notation": "よちよち",
+    "trans": [
+      "摇摇晃晃地学步"
+    ]
+  },
+  {
+    "name": "yoroyoro",
+    "notation": "よろよろ",
+    "trans": [
+      "踉踉跄跄"
+    ]
+  },
+  {
+    "name": "nosonoso",
+    "notation": "のそのそ",
+    "trans": [
+      "慢吞吞地挪动"
+    ]
+  },
+  {
+    "name": "sorosoro",
+    "notation": "そろそろ",
+    "trans": [
+      "慢慢地",
+      "快要"
+    ]
+  },
+  {
+    "name": "dotabata",
+    "notation": "どたばた",
+    "trans": [
+      "乱跑乱闹",
+      "忙乱"
+    ]
+  },
+  {
+    "name": "sekaseka",
+    "notation": "せかせか",
+    "trans": [
+      "急急忙忙",
+      "慌张"
+    ]
+  },
+  {
+    "name": "akuseku",
+    "notation": "あくせく",
+    "trans": [
+      "忙忙碌碌",
+      "辛辛苦苦"
+    ]
+  },
+  {
+    "name": "sesse",
+    "notation": "せっせ",
+    "trans": [
+      "勤勤恳恳",
+      "一个劲儿地"
+    ]
+  },
+  {
+    "name": "dandan",
+    "notation": "だんだん",
+    "trans": [
+      "渐渐"
+    ]
+  },
+  {
+    "name": "dondon",
+    "notation": "どんどん",
+    "trans": [
+      "接连不断",
+      "进展迅速"
+    ]
+  },
+  {
+    "name": "gungun",
+    "notation": "ぐんぐん",
+    "trans": [
+      "突飞猛进"
+    ]
+  },
+  {
+    "name": "chakuchaku",
+    "notation": "着々(ちゃくちゃく)",
+    "trans": [
+      "稳步地"
+    ]
+  },
+  {
+    "name": "tontonbyoushi",
+    "notation": "とんとん拍子(びょうし)",
+    "trans": [
+      "一帆风顺",
+      "顺顺当当"
+    ]
+  },
+  {
+    "name": "daradara",
+    "notation": "だらだら",
+    "trans": [
+      "拖沓",
+      "懒散"
+    ]
+  },
+  {
+    "name": "chintara",
+    "notation": "ちんたら",
+    "trans": [
+      "磨洋工"
+    ]
+  },
+  {
+    "name": "tekuteku",
+    "notation": "てくてく",
+    "trans": [
+      "一步步地走"
+    ]
+  },
+  {
+    "name": "zorozoro",
+    "notation": "ぞろぞろ",
+    "trans": [
+      "成群结队地走"
+    ]
+  },
+  {
+    "name": "guigui",
+    "notation": "ぐいぐい",
+    "trans": [
+      "用力推进"
+    ]
+  },
+  {
+    "name": "kossori",
+    "notation": "こっそり",
+    "trans": [
+      "悄悄地"
+    ]
+  },
+  {
+    "name": "pappato",
+    "notation": "ぱっぱと",
+    "trans": [
+      "三下五除二"
+    ]
+  },
+  {
+    "name": "tsuyatsuya",
+    "notation": "つやつや",
+    "trans": [
+      "光润有光泽"
+    ]
+  },
+  {
+    "name": "tekateka",
+    "notation": "てかてか",
+    "trans": [
+      "油光发亮"
+    ]
+  },
+  {
+    "name": "subesube",
+    "notation": "すべすべ",
+    "trans": [
+      "光滑细腻"
+    ]
+  },
+  {
+    "name": "zarazara",
+    "notation": "ざらざら",
+    "trans": [
+      "粗糙",
+      "沙沙拉拉的触感"
+    ]
+  },
+  {
+    "name": "dekoboko",
+    "notation": "でこぼこ",
+    "trans": [
+      "凹凸不平"
+    ]
+  },
+  {
+    "name": "gotsugotsu",
+    "notation": "ごつごつ",
+    "trans": [
+      "嶙峋",
+      "粗硬不平"
+    ]
+  },
+  {
+    "name": "gasagasa",
+    "notation": "がさがさ",
+    "trans": [
+      "干裂粗糙"
+    ]
+  },
+  {
+    "name": "fukafuka",
+    "notation": "ふかふか",
+    "trans": [
+      "暄软蓬松"
+    ]
+  },
+  {
+    "name": "mofumofu",
+    "notation": "もふもふ",
+    "trans": [
+      "毛茸茸"
+    ]
+  },
+  {
+    "name": "gunyagunya",
+    "notation": "ぐにゃぐにゃ",
+    "trans": [
+      "软塌弯曲"
+    ]
+  },
+  {
+    "name": "boroboro",
+    "notation": "ぼろぼろ",
+    "trans": [
+      "破破烂烂"
+    ]
+  },
+  {
+    "name": "zutazuta",
+    "notation": "ずたずた",
+    "trans": [
+      "支离破碎",
+      "破成碎条"
+    ]
+  },
+  {
+    "name": "barabara",
+    "notation": "ばらばら",
+    "trans": [
+      "七零八落",
+      "散乱"
+    ]
+  },
+  {
+    "name": "yoreyore",
+    "notation": "よれよれ",
+    "trans": [
+      "皱巴走形"
+    ]
+  },
+  {
+    "name": "shiwashiwa",
+    "notation": "しわしわ",
+    "trans": [
+      "满是皱纹"
+    ]
+  },
+  {
+    "name": "kushakusha",
+    "notation": "くしゃくしゃ",
+    "trans": [
+      "揉得皱巴巴"
+    ]
+  },
+  {
+    "name": "bosabosa",
+    "notation": "ぼさぼさ",
+    "trans": [
+      "头发蓬乱"
+    ]
+  },
+  {
+    "name": "guchagucha",
+    "notation": "ぐちゃぐちゃ",
+    "trans": [
+      "乱七八糟",
+      "稀烂"
+    ]
+  },
+  {
+    "name": "kicchiri",
+    "notation": "きっちり",
+    "trans": [
+      "严格准确",
+      "整齐严实"
+    ]
+  },
+  {
+    "name": "pitchiri",
+    "notation": "ぴっちり",
+    "trans": [
+      "紧密贴合"
+    ]
+  },
+  {
+    "name": "paritto",
+    "notation": "ぱりっと",
+    "trans": [
+      "笔挺",
+      "挺括"
+    ]
+  },
+  {
+    "name": "gisshiri",
+    "notation": "ぎっしり",
+    "trans": [
+      "塞得满满的"
+    ]
+  },
+  {
+    "name": "sukasuka",
+    "notation": "すかすか",
+    "trans": [
+      "空荡稀疏"
+    ]
+  },
+  {
+    "name": "bishobisho",
+    "notation": "びしょびしょ",
+    "trans": [
+      "湿透"
+    ]
+  },
+  {
+    "name": "girigiri",
+    "notation": "ぎりぎり",
+    "trans": [
+      "勉强赶上",
+      "极限边缘"
+    ]
+  },
+  {
+    "name": "tamatama",
+    "notation": "たまたま",
+    "trans": [
+      "偶然",
+      "碰巧"
+    ]
+  },
+  {
+    "name": "wazawaza",
+    "notation": "わざわざ",
+    "trans": [
+      "特意",
+      "专程"
+    ]
+  },
+  {
+    "name": "masumasu",
+    "notation": "ますます",
+    "trans": [
+      "越来越",
+      "更加"
+    ]
+  },
+  {
+    "name": "shikkari",
+    "notation": "しっかり",
+    "trans": [
+      "扎实地",
+      "牢牢地"
+    ]
+  },
+  {
+    "name": "chanto",
+    "notation": "ちゃんと",
+    "trans": [
+      "好好地",
+      "规规矩矩地"
+    ]
+  },
+  {
+    "name": "sokkuri",
+    "notation": "そっくり",
+    "trans": [
+      "一模一样",
+      "全部"
+    ]
+  },
+  {
+    "name": "hakkiri",
+    "notation": "はっきり",
+    "trans": [
+      "清楚",
+      "明确"
+    ]
+  },
+  {
+    "name": "pittari",
+    "notation": "ぴったり",
+    "trans": [
+      "正合适",
+      "紧密贴合"
+    ]
+  },
+  {
+    "name": "tappuri",
+    "notation": "たっぷり",
+    "trans": [
+      "充分",
+      "足量"
+    ]
+  },
+  {
+    "name": "battari",
+    "notation": "ばったり",
+    "trans": [
+      "突然遇见",
+      "突然倒下"
+    ]
+  },
+  {
+    "name": "sassoku",
+    "notation": "早速(さっそく)",
+    "trans": [
+      "立刻",
+      "马上"
+    ]
+  },
+  {
+    "name": "sukkari",
+    "notation": "すっかり",
+    "trans": [
+      "完全",
+      "彻底"
+    ]
+  },
+  {
+    "name": "yukkuri",
+    "notation": "ゆっくり",
+    "trans": [
+      "慢慢地",
+      "悠闲地"
+    ]
+  },
+  {
+    "name": "kichinto",
+    "notation": "きちんと",
+    "trans": [
+      "整齐地",
+      "妥当地"
+    ]
+  },
+  {
+    "name": "bikkuri",
+    "notation": "びっくり",
+    "trans": [
+      "吃惊",
+      "吓一跳"
+    ]
+  },
+  {
+    "name": "baribari",
+    "notation": "ばりばり",
+    "trans": [
+      "干劲十足地"
+    ]
+  },
+  {
+    "name": "madamada",
+    "notation": "まだまだ",
+    "trans": [
+      "还差得远",
+      "仍然"
+    ]
+  },
+  {
+    "name": "iyoiyo",
+    "notation": "いよいよ",
+    "trans": [
+      "终于",
+      "即将"
+    ]
+  },
+  {
+    "name": "tokidoki",
+    "notation": "時々(ときどき)",
+    "trans": [
+      "有时",
+      "偶尔"
+    ]
+  },
+  {
+    "name": "tsugitsugi",
+    "notation": "次々(つぎつぎ)",
+    "trans": [
+      "接二连三"
+    ]
+  },
+  {
+    "name": "sorezore",
+    "notation": "それぞれ",
+    "trans": [
+      "各自",
+      "分别"
+    ]
+  }
+]

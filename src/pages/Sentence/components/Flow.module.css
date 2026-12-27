@@ -49,7 +49,9 @@
   transform-origin: 0 50%;
   opacity: 0.45;
   cursor: pointer;
-  transition: transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1), opacity 0.4s;
+  transition:
+    transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1),
+    opacity 0.4s;
 }
 .line:hover {
   opacity: 0.75;
@@ -142,7 +144,9 @@
   visibility: hidden;
   opacity: 0;
   transform: translateY(3px);
-  transition: opacity 0.25s, transform 0.25s;
+  transition:
+    opacity 0.25s,
+    transform 0.25s;
 }
 .now .noteShown {
   visibility: visible;

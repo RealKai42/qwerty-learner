@@ -1,60 +1,43 @@
-import { BACKDROP_TRANSITION } from '@/components/ui/transitions'
-import { Dialog, Transition } from '@headlessui/react'
-import classNames from 'classnames'
-import { Fragment } from 'react'
+import { DialogLayer, focusAtFirst, useFocusReturn } from '@/components/ui/dialog'
+import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd'
+import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
+import { cn } from '@/utils/ui'
+import { Dialog } from 'radix-ui'
+import type { ReactNode, RefObject } from 'react'
+import { useRef } from 'react'
 
-export type Placement = 'left' | 'top' | 'right' | 'bottom'
-
-interface DrawerProps {
-  open?: boolean
-  placement?: Placement
-  onClose?: () => void
-  children?: React.ReactNode
-  classNames?: string
+type DrawerProps = {
+  open: boolean
+  onClose: () => void
+  children: ReactNode
+  className?: string
   /** Gets the focus when the drawer opens, instead of its first button. */
-  initialFocus?: React.MutableRefObject<HTMLElement | null>
+  initialFocus?: RefObject<HTMLElement>
 }
 
-const transitionDirectionMap = {
-  left: 'motion-safe:-translate-x-full',
-  right: 'motion-safe:translate-x-full',
-  top: 'motion-safe:-translate-y-full',
-  bottom: 'motion-safe:translate-y-full',
-}
-
-export default function Drawer(props: DrawerProps) {
-  const { open = false, placement = 'left', onClose, children, initialFocus } = props
-
-  function onCloseDrawer() {
-    onClose?.()
-  }
-  const transitionDirection = transitionDirectionMap[placement]
-
+/** Comes in from the left edge, as high as the page. */
+export default function Drawer({ open, onClose, children, className, initialFocus }: DrawerProps) {
+  const focus = useFocusReturn({ onOpenAutoFocus: (event) => focusAtFirst(event, initialFocus) })
+  const panelRef = useRef<HTMLDivElement>(null)
   return (
-    <Transition show={open} appear as={Fragment}>
-      <Dialog as="div" className="relative z-30" onClose={onCloseDrawer} initialFocus={initialFocus}>
-        <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-          <div className="fixed inset-0 bg-black bg-opacity-25" />
-        </Transition.Child>
-
-        <div className="fixed inset-0 h-full w-full">
-          <Transition.Child
-            as={Fragment}
-            enter="transition ease-out duration-[250ms]"
-            enterFrom={`motion-reduce:opacity-0 ${transitionDirection}`}
-            enterTo="opacity-100"
-            leave="transition ease-in duration-200"
-            leaveFrom="opacity-100"
-            leaveTo={`motion-reduce:opacity-0 ${transitionDirection}`}
+    <Dialog.Root open={open} onOpenChange={(isOpen) => !isOpen && onClose()}>
+      <Dialog.Portal>
+        <DialogLayer isOpen={open} className="z-30">
+          <Dialog.Overlay ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)} className="window-overlay fixed inset-0 bg-overlay" />
+          <Dialog.Content
+            ref={useLeaveWithoutAnimationEnd(panelRef)}
+            aria-describedby={undefined}
+            {...focus}
+            onPointerDownOutside={useOwnTouchOutside(panelRef)}
+            className={cn(
+              'fixed inset-y-0 left-0 flex w-140 max-w-[calc(100vw-3rem)] flex-col bg-card shadow-2xl focus:outline-hidden data-[state=closed]:pointer-events-none! data-[state=closed]:animate-out data-[state=closed]:duration-200 data-[state=closed]:ease-in data-[state=open]:animate-in data-[state=open]:duration-300 data-[state=open]:ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-safe:data-[state=closed]:slide-out-to-left motion-safe:data-[state=open]:slide-in-from-left motion-reduce:data-[state=closed]:fade-out-0 motion-reduce:data-[state=open]:fade-in-0',
+              className,
+            )}
           >
-            <Dialog.Panel
-              className={classNames(`${placement}-0`, props.classNames || '', 'absolute flex h-full w-[35rem] flex-col shadow-2xl')}
-            >
-              {children}
-            </Dialog.Panel>
-          </Transition.Child>
-        </div>
-      </Dialog>
-    </Transition>
+            {children}
+          </Dialog.Content>
+        </DialogLayer>
+      </Dialog.Portal>
+    </Dialog.Root>
   )
 }

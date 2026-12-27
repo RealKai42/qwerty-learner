@@ -35,6 +35,9 @@ test('every word is a dot with its stage, and the stages can be told apart', asy
 
   await words.getByRole('button', { name: /在记/ }).click()
   await expect(words.getByRole('button', { name: /在记/ })).toHaveAttribute('aria-pressed', 'true')
+  // Its ground is a light one, not the color of the charts, which would hide the words on it.
+  const accent = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--accent'))
+  expect(await words.evaluate((element) => getComputedStyle(element).getPropertyValue('--accent'))).toBe(accent)
 })
 
 test('with a few words, the charts that need more practice are left out', async ({ page }) => {
@@ -116,14 +119,11 @@ test('a few letters or one quick word do not decide what is worst or best', asyn
   await openWithRecords(
     page,
     [
-      ...Array.from(
-        { length: 40 },
-        (_, i): WordRecord => ({
-          word: 'cancel',
-          daysAgo: 35 - (i % 5) * 7,
-          ...(i < 4 ? { wrongCount: 1, mistakes: { 0: ['v'] } } : {}),
-        }),
-      ),
+      ...Array.from({ length: 40 }, (_, i): WordRecord => ({
+        word: 'cancel',
+        daysAgo: 35 - (i % 5) * 7,
+        ...(i < 4 ? { wrongCount: 1, mistakes: { 0: ['v'] } } : {}),
+      })),
       ...Array.from({ length: 40 }, (): WordRecord => ({ word: 'sadfghjkrtyuio', daysAgo: 7 })),
       { word: 'pop', daysAgo: 7, wrongCount: 1, mistakes: { 0: ['o'] } },
     ],
@@ -386,14 +386,12 @@ test.describe('sentences', () => {
         ...words.map((word): SentenceRecord => ({ word, daysAgo: 5 })),
         ...words.slice(0, 9).map((word): SentenceRecord => ({ word, daysAgo: 5, mode: 'cloze' })),
         // Four of ten have a mistake, or a look at the word.
-        ...words.map(
-          (word, i): SentenceRecord => ({
-            word,
-            daysAgo: 4,
-            mode: 'translation',
-            mistakes: i < 3 ? [{ word, count: 1 }] : i === 3 ? [{ word, count: 0, isPeeked: true }] : [],
-          }),
-        ),
+        ...words.map((word, i): SentenceRecord => ({
+          word,
+          daysAgo: 4,
+          mode: 'translation',
+          mistakes: i < 3 ? [{ word, count: 1 }] : i === 3 ? [{ word, count: 0, isPeeked: true }] : [],
+        })),
       ],
     })
     const sentences = group(page, 'sentences')

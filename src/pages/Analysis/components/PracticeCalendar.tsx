@@ -56,7 +56,7 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
       aria-label={t(isPhone ? 'analysis.calendar.labelOnPhone' : 'analysis.calendar.label')}
       tabIndex={0}
       onKeyDown={onKeyDown}
-      className="rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-4 phone:-mx-column phone:overflow-x-auto phone:px-column phone:[scrollbar-width:none] dark:focus-visible:ring-offset-gray-900"
+      className="rounded-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 dark:focus-visible:ring-offset-gray-900 phone:-mx-column phone:scrollbar-none phone:overflow-x-auto phone:px-column"
       style={{ height: TOP + 7 * cell }}
     >
       <svg width={isPhone ? columns * cell : width} height={TOP + 7 * cell} className="block overflow-visible">
@@ -78,7 +78,7 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
               height={size}
               rx={size * 0.22}
               fill={`var(--level-${getDayLevel(stats?.letters ?? 0)})`}
-              stroke={day === selectedDay ? 'var(--accent)' : 'transparent'}
+              stroke={day === selectedDay ? 'var(--series)' : 'transparent'}
               strokeWidth={2}
               data-day={day}
               // The box below says the same, and a finger has no pointer to rest.

@@ -2,6 +2,7 @@ import { ExampleText, StudyNotesCard, useDictExample, useDictNote } from '../com
 import { useWordSource } from '@/components/WordBookButton'
 import { SheetBody, SheetHeader } from '@/components/phone/Sheet'
 import SheetFrame from '@/components/phone/SheetFrame'
+import { FOCUS_RING } from '@/components/ui/styles'
 import { fontSizeConfigAtom, isShowExampleAtom } from '@/store'
 import type { Word } from '@/typings'
 import { getNotesUrl } from '@/utils/wordListFetcher'
@@ -67,13 +68,13 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
 
   return (
     <>
-      <div ref={boxRef} className="flex min-h-[3.5rem] flex-1 flex-col px-column low:min-h-[2rem] tight:min-h-0">
+      <div ref={boxRef} className="flex min-h-14 flex-1 flex-col px-column low:min-h-8 tight:min-h-0">
         <div
           ref={meaningRef}
           onScroll={update}
           style={{ fontSize: 17 * scale }}
-          className={`min-h-0 overflow-y-auto overscroll-contain pb-2.5 pt-1 leading-snug text-gray-900 [text-wrap:balance] low:pb-1.5 tight:pb-0 tight:pt-0 dark:text-gray-100 ${
-            hasMore ? '[mask-image:linear-gradient(#000_calc(100%-34px),transparent)]' : ''
+          className={`min-h-0 overflow-y-auto overscroll-contain pt-1 pb-2.5 leading-snug text-balance text-foreground low:pb-1.5 tight:pt-0 tight:pb-0 ${
+            hasMore ? 'mask-[linear-gradient(#000_calc(100%-34px),transparent)]' : ''
           }`}
         >
           {isTransVisible ? word.trans.join('；') : '\u00a0'}
@@ -100,7 +101,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
                   e.stopPropagation()
                   setIsNotesOpen(true)
                 }}
-                className="inline-flex min-h-[44px] items-center whitespace-nowrap rounded px-3 text-xs text-indigo-500 active:bg-indigo-50 dark:text-indigo-400 dark:active:bg-indigo-950/60"
+                className={`-ml-1.5 inline-flex min-h-11 items-center rounded-md px-1.5 text-xs whitespace-nowrap text-brand active:bg-brand-soft ${FOCUS_RING}`}
               >
                 {t('example.notes')}
               </button>
@@ -114,7 +115,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
           {note ? (
             <StudyNotesCard note={note} word={word.name} />
           ) : notesLoaded ? (
-            <p className="py-6 text-center text-sm text-gray-500 dark:text-gray-400">{t('example.notesEmpty')}</p>
+            <p className="py-6 text-center text-sm text-muted-foreground">{t('example.notesEmpty')}</p>
           ) : null}
         </SheetBody>
       </SheetFrame>

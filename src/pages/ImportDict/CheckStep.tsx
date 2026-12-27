@@ -5,7 +5,8 @@ import { applyFillings, findFilling, planChapters } from './fillMeanings'
 import { MAX_WORDS } from './limits'
 import type { ParsedList } from './parseWordList'
 import { findIssue, normalizeName } from './parseWordList'
-import { GHOST_BUTTON, ICON_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { ICON_BUTTON } from '@/components/ui/styles'
 import { useVisibleRows } from '@/hooks/useVisibleRows'
 import type { NewWord } from '@/utils/db/custom-dicts'
 import { createCustomDict, toNameKey } from '@/utils/db/custom-dicts'
@@ -205,22 +206,22 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
   return (
     <div className="mt-3 flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <label className="flex min-w-0 flex-1 items-center gap-2.5 text-sm text-gray-600 dark:text-gray-300">
+        <label className="flex min-w-0 flex-1 items-center gap-2.5 text-sm text-secondary-foreground">
           <span className="shrink-0">{t('importDict.check.name')}</span>
           <input
             value={name}
             maxLength={40}
             onChange={(event) => setName(event.target.value)}
-            className="h-9 w-full max-w-xs rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+            className="h-9 w-full max-w-xs rounded-md border border-border bg-background px-3 text-sm text-foreground focus:ring-2 focus:ring-ring focus:outline-hidden"
           />
         </label>
         {hasGroups && (
-          <label className="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-300">
+          <label className="flex items-center gap-2 text-sm text-secondary-foreground">
             <input
               type="checkbox"
               checked={isByGroups}
               onChange={(event) => setIsByGroups(event.target.checked)}
-              className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-400"
+              className="h-4 w-4 rounded-sm border-gray-300 text-indigo-600 focus:ring-ring"
             />
             {t('importDict.check.byGroups', { count: list.titles.length })}
           </label>
@@ -236,7 +237,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
               type="button"
               aria-pressed={filter.kind === kind}
               onClick={() => chooseFilter(kind)}
-              className={`whitespace-nowrap rounded-md px-2.5 py-1 tabular-nums transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+              className={`rounded-md px-2.5 py-1 whitespace-nowrap tabular-nums transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
                 filter.kind === kind
                   ? 'bg-indigo-50 font-medium text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200'
                   : 'text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800'
@@ -245,7 +246,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
               {t(`importDict.check.filter.${kind}`, { count })}
             </button>
           ))}
-        <span role="status" className="ml-auto text-[13px] text-gray-500 dark:text-gray-400">
+        <span role="status" className="ml-auto text-[13px] text-muted-foreground">
           {[
             isFilling ? t('importDict.check.filling') : counts.filled > 0 ? t('importDict.check.filled', { count: counts.filled }) : '',
             list.merged > 0 ? t('importDict.check.merged', { count: list.merged }) : '',
@@ -258,10 +259,10 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
       <div
         ref={scrollRef}
         onScroll={onScroll}
-        className="customized-scrollbar mt-2 min-h-0 flex-1 overflow-y-auto rounded-lg border border-gray-200 dark:border-gray-700"
+        className="customized-scrollbar mt-2 min-h-0 flex-1 overflow-y-auto rounded-lg border border-border"
       >
         {shownRows.length === 0 ? (
-          <p className="px-4 py-10 text-center text-sm text-gray-500 dark:text-gray-400">{t('importDict.check.empty')}</p>
+          <p className="px-4 py-10 text-center text-sm text-muted-foreground">{t('importDict.check.empty')}</p>
         ) : (
           <ol aria-label={t('importDict.check.rows')} className="relative" style={{ height: shownRows.length * ROW_HEIGHT }}>
             {shownRows.slice(first, last).map((row, offset) => (
@@ -278,27 +279,27 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
         )}
       </div>
 
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pb-2 pt-3">
-        <button
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-3 pb-2">
+        <Button
           type="button"
-          className={GHOST_BUTTON}
+          variant="ghost"
           onClick={() => {
             if (isEdited && !isBackArmed) setIsBackArmed(true)
             else onBack()
           }}
         >
           {isBackArmed ? t('importDict.check.backConfirm') : t('importDict.check.back')}
-        </button>
-        <span role="alert" className="ml-auto text-sm text-red-600 dark:text-red-400">
+        </Button>
+        <span role="alert" className="ml-auto text-sm text-destructive">
           {isTooMany
             ? t('importDict.check.tooMany', { max: MAX_WORDS.toLocaleString(), count: counts.words })
             : saveState === 'failed'
-            ? t('importDict.check.saveFailed')
-            : ''}
+              ? t('importDict.check.saveFailed')
+              : ''}
         </span>
-        <button type="button" className={PRIMARY_BUTTON} disabled={!canSave} onClick={save}>
+        <Button type="button" disabled={!canSave} onClick={save}>
           {saveState === 'saving' ? t('importDict.check.saving') : t('importDict.check.save', { count: counts.words })}
-        </button>
+        </Button>
       </div>
     </div>
   )
@@ -313,9 +314,9 @@ type RowProps = {
 }
 
 const CELL =
-  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-400 disabled:text-gray-400 disabled:line-through disabled:hover:border-transparent dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900 dark:disabled:text-gray-500'
+  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 py-0 text-sm text-foreground hover:border-border focus:border-indigo-400 focus:bg-background focus:outline-hidden focus:ring-1 focus:ring-ring disabled:text-faint-foreground disabled:line-through disabled:hover:border-transparent'
 
-const DOUBTFUL = '!border-amber-400 dark:!border-amber-500/70'
+const DOUBTFUL = 'border-amber-400! dark:border-amber-500/70!'
 
 const Row = memo(function Row({ row, position, note, onChange, onNameDone }: RowProps) {
   const { t } = useTranslation()
@@ -325,21 +326,21 @@ const Row = memo(function Row({ row, position, note, onChange, onNameDone }: Row
   const remark = note
     ? t(`importDict.check.note.${note}`)
     : isRemoved
-    ? ''
-    : typeof filled === 'string'
-    ? t('importDict.check.note.fromForm', { word: filled })
-    : filled
-    ? t('importDict.check.note.filled')
-    : !trans.trim()
-    ? t('importDict.check.note.noMeaning')
-    : ''
+      ? ''
+      : typeof filled === 'string'
+        ? t('importDict.check.note.fromForm', { word: filled })
+        : filled
+          ? t('importDict.check.note.filled')
+          : !trans.trim()
+            ? t('importDict.check.note.noMeaning')
+            : ''
 
   return (
     <li
-      className="absolute inset-x-0 flex items-center gap-1.5 border-b border-gray-100 pl-1 pr-1.5 dark:border-gray-800"
+      className="absolute inset-x-0 flex items-center gap-1.5 border-b border-border pr-1.5 pl-1"
       style={{ top: position * ROW_HEIGHT, height: ROW_HEIGHT }}
     >
-      <span className="w-12 shrink-0 pr-1 text-right text-xs tabular-nums text-gray-400 dark:text-gray-500">{key + 1}</span>
+      <span className="w-12 shrink-0 pr-1 text-right text-xs text-faint-foreground tabular-nums">{key + 1}</span>
       <input
         value={name}
         disabled={isRemoved}

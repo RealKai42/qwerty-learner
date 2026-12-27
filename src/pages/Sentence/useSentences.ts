@@ -38,8 +38,16 @@ export async function loadSentences(dictId: string): Promise<Map<string, Sentenc
   const texts = new Set<string>()
   words.forEach((word, index) => {
     const example = Object.prototype.hasOwnProperty.call(examples, word.name) ? examples[word.name] : undefined
-    // Some dictionaries have a word twice, and some words share a sentence.
-    if (!example || !example.en || sentences.has(word.name) || texts.has(example.en)) return
+    // Sentence mode currently masks single-word targets only; skip multi-word phrase examples and duplicates.
+    if (
+      !example ||
+      !example.en ||
+      Array.isArray(example.form) ||
+      /\s/.test(example.form ?? word.name) ||
+      sentences.has(word.name) ||
+      texts.has(example.en)
+    )
+      return
     texts.add(example.en)
     sentences.set(word.name, { ...example, word, chapter: getChapterOf(dictId, index) })
   })

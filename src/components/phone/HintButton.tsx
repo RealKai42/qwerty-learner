@@ -32,7 +32,7 @@ export default function HintButton<Hint extends SentenceHint>({ hints, value, mo
         }}
       >
         {t(`sentence.hint.${mode}`)}
-        <IconChevronDown className="-mr-1 h-4 w-4 text-gray-500 dark:text-gray-400" />
+        <IconChevronDown className="-mr-1 h-4 w-4 text-muted-foreground" />
       </RowButton>
       <OptionSheet
         isOpen={isOpen}

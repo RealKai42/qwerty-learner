@@ -1,112 +1,189 @@
 /* eslint-disable react/prop-types */
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd'
+import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
+import { findOpener } from '@/utils/hotkeys'
 import { cn } from '@/utils/ui'
-import * as DialogPrimitive from '@radix-ui/react-dialog'
-import { X } from 'lucide-react'
+import { Dialog as DialogPrimitive } from 'radix-ui'
 import * as React from 'react'
 import { useTranslation } from 'react-i18next'
+import IconX from '~icons/tabler/x'
 
 const Dialog = DialogPrimitive.Root
-
 const DialogTrigger = DialogPrimitive.Trigger
-
-const DialogPortal = DialogPrimitive.Portal
-
 const DialogClose = DialogPrimitive.Close
 
-const DialogOverlay = React.forwardRef<
-  React.ElementRef<typeof DialogPrimitive.Overlay>,
-  React.ComponentPropsWithoutRef<typeof DialogPrimitive.Overlay>
->(({ className, ...props }, ref) => (
-  <DialogPrimitive.Overlay
-    ref={useLeaveWithoutAnimationEnd(ref)}
-    className={cn(
-      'fixed inset-0 z-50 bg-black/25 duration-200 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:duration-150 dark:bg-black/50',
-      className,
-    )}
-    {...props}
-  />
-))
-DialogOverlay.displayName = DialogPrimitive.Overlay.displayName
-
-function CloseLabel() {
-  const { t } = useTranslation()
-  return <span className="sr-only">{t('common.close')}</span>
+type DialogContentProps = React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content> & {
+  /** What the button to close is called. Without a name, the dialog brings its own button. */
+  closeLabel?: string | null
+  closeClassName?: string
+  /**
+   * Gets the focus when the dialog opens, instead of the first button. With 'window', no button has it, because Enter and
+   * Space can be meant for what was there before.
+   */
+  initialFocus?: 'window' | React.RefObject<HTMLElement>
+  /** The dialog has closed and is out of sight. */
+  onLeft?: () => void
 }
 
-const DialogContent = React.forwardRef<
-  React.ElementRef<typeof DialogPrimitive.Content>,
-  React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>
->(({ className, children, onKeyDown, ...props }, ref) => {
-  const closeRef = React.useRef<HTMLButtonElement>(null)
-  return (
-    <DialogPortal>
-      <DialogOverlay />
-      <DialogPrimitive.Content
+/**
+ * Holds the shade and the dialog over it, for a dialog that is not inside of its shade. Radix would put each of them on the
+ * page by itself, and leave when it has faded out. When the dialog opens again in between, only the shade would be new, and
+ * so lie over the dialog and take every touch.
+ */
+export const DialogLayer = React.forwardRef<HTMLDivElement, { isOpen: boolean; className: string; children: React.ReactNode }>(
+  function DialogLayer({ isOpen, className, children }, ref) {
+    return (
+      <div
         ref={useLeaveWithoutAnimationEnd(ref)}
-        onKeyDown={(event) => {
-          onKeyDown?.(event)
-          if (event.key !== 'Escape' || event.nativeEvent.isComposing) return
-          // Radix hears Esc only once it has drawn the dialog a third time. On a busy computer the key can come before that,
-          // and nothing happened. When Radix has let the key pass, the dialog closes here.
-          const { nativeEvent, currentTarget } = event
-          window.setTimeout(() => {
-            if (!nativeEvent.defaultPrevented && currentTarget.dataset.state === 'open') closeRef.current?.click()
-          })
-        }}
-        className={cn(
-          'fixed left-[50%] top-[50%] z-50 grid w-full max-w-lg translate-x-[-50%] translate-y-[-50%] gap-4 border border-slate-200 bg-white p-6 shadow-lg duration-200 focus:outline-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:slide-out-to-left-1/2 data-[state=closed]:slide-out-to-top-1/2 data-[state=open]:slide-in-from-left-1/2 data-[state=open]:slide-in-from-top-1/2 data-[state=closed]:duration-150 motion-safe:data-[state=closed]:zoom-out-95 motion-safe:data-[state=open]:zoom-in-95 motion-safe:data-[state=closed]:slide-out-to-top-[48%] motion-safe:data-[state=open]:slide-in-from-top-[48%] dark:border-gray-700 dark:bg-gray-800 sm:rounded-lg',
-          className,
-        )}
-        {...props}
+        data-state={isOpen ? 'open' : 'closed'}
+        className={cn('dialog-layer relative', className)}
       >
         {children}
-        <DialogPrimitive.Close ref={closeRef} className={`absolute right-3 top-3 ${ICON_BUTTON}`}>
-          <X className="h-5 w-5" />
-          <CloseLabel />
-        </DialogPrimitive.Close>
-      </DialogPrimitive.Content>
-    </DialogPortal>
+      </div>
+    )
+  },
+)
+
+/** The dialog stays on the page while it fades out. */
+export function LeaveListener({ onLeft }: { onLeft: () => void }) {
+  const markerRef = React.useRef<HTMLSpanElement>(null)
+  const latestRef = React.useRef(onLeft)
+  latestRef.current = onLeft
+  React.useLayoutEffect(() => {
+    const dialog = markerRef.current?.closest<HTMLElement>('[role="dialog"]')
+    return () => {
+      if (dialog?.dataset.state === 'closed') latestRef.current()
+    }
+  }, [])
+  return <span ref={markerRef} hidden />
+}
+
+/**
+ * Gives the focus back to where it was before the dialog opened. Radix only does that for a button of its own. Goes on the
+ * content of the dialog, which can still keep it from happening.
+ */
+export function useFocusReturn(props: FocusProps) {
+  const openerRef = React.useRef<Element | null>(null)
+  return {
+    onOpenAutoFocus: (event: Event) => {
+      openerRef.current = findOpener()
+      props.onOpenAutoFocus?.(event)
+    },
+    onCloseAutoFocus: (event: Event) => {
+      props.onCloseAutoFocus?.(event)
+      if (event.defaultPrevented) return
+      event.preventDefault()
+      // While the dialog was fading out, the user may have gone on to a field of the page.
+      if (document.activeElement && document.activeElement !== document.body) return
+      if (openerRef.current instanceof HTMLElement) openerRef.current.focus({ preventScroll: true })
+    },
+  }
+}
+type FocusProps = Pick<React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>, 'onOpenAutoFocus' | 'onCloseAutoFocus'>
+
+/** For `onOpenAutoFocus`. */
+export function focusAtFirst(event: Event, target?: 'window' | React.RefObject<HTMLElement>) {
+  if (event.defaultPrevented || !target) return
+  const element = target === 'window' ? event.currentTarget : target.current
+  if (!(element instanceof HTMLElement)) return
+  event.preventDefault()
+  element.focus({ preventScroll: true })
+}
+
+/** A window over the page. One that is higher than the page scrolls. */
+const DialogContent = React.forwardRef<HTMLDivElement, DialogContentProps>(function DialogContent(
+  {
+    className,
+    children,
+    onKeyDown,
+    closeLabel,
+    closeClassName,
+    initialFocus,
+    onOpenAutoFocus,
+    onCloseAutoFocus,
+    onPointerDownOutside,
+    onLeft,
+    ...props
+  },
+  ref,
+) {
+  const { t } = useTranslation()
+  const focus = useFocusReturn({
+    onOpenAutoFocus: (event) => {
+      onOpenAutoFocus?.(event)
+      focusAtFirst(event, initialFocus)
+    },
+    onCloseAutoFocus,
+  })
+  const closeRef = React.useRef<HTMLButtonElement>(null)
+  const ignoreOldTouch = useOwnTouchOutside(closeRef)
+  return (
+    <DialogPrimitive.Portal>
+      <DialogPrimitive.Overlay
+        ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)}
+        className="window-overlay fixed inset-0 z-50 overflow-y-auto bg-overlay"
+      >
+        <div className="flex min-h-full items-center justify-center p-4">
+          <DialogPrimitive.Content
+            ref={useLeaveWithoutAnimationEnd(ref)}
+            aria-describedby={undefined}
+            {...focus}
+            onPointerDownOutside={(event) => {
+              ignoreOldTouch(event)
+              onPointerDownOutside?.(event)
+              // The scrollbar belongs to the dialog.
+              const { offsetX, target } = event.detail.originalEvent
+              if (target instanceof HTMLElement && offsetX > target.clientWidth) event.preventDefault()
+            }}
+            onKeyDown={(event) => {
+              onKeyDown?.(event)
+              // A list that belongs to the dialog is not inside of it.
+              const isInside = event.currentTarget.contains(event.target as Node)
+              if (event.key !== 'Escape' || event.nativeEvent.isComposing || !isInside) return
+              // Radix hears Esc only once it has drawn the dialog a third time. On a busy computer the key can come before that,
+              // and nothing happened. When Radix has let the key pass, the dialog closes here.
+              const { nativeEvent, currentTarget } = event
+              window.setTimeout(() => {
+                if (!nativeEvent.defaultPrevented && currentTarget.dataset.state === 'open') closeRef.current?.click()
+              })
+            }}
+            className={cn(
+              'relative w-full max-w-lg rounded-xl bg-card p-6 text-left text-foreground shadow-2xl ease-out focus:outline-hidden data-[state=closed]:animate-out data-[state=closed]:duration-150 data-[state=open]:animate-in data-[state=open]:duration-200 motion-safe:data-[state=closed]:zoom-out-97 motion-safe:data-[state=open]:slide-in-from-bottom-2 motion-safe:data-[state=open]:zoom-in-96 dark:ring-1 dark:ring-white/10',
+              className,
+            )}
+            {...props}
+          >
+            {children}
+            <DialogPrimitive.Close
+              ref={closeRef}
+              type="button"
+              aria-label={closeLabel ?? t('common.close')}
+              title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
+              hidden={closeLabel === null}
+              className={cn(ICON_BUTTON, 'absolute top-3 right-3', closeClassName)}
+            >
+              <IconX className="h-5 w-5" />
+            </DialogPrimitive.Close>
+            {onLeft && <LeaveListener onLeft={onLeft} />}
+          </DialogPrimitive.Content>
+        </div>
+      </DialogPrimitive.Overlay>
+    </DialogPrimitive.Portal>
   )
 })
-DialogContent.displayName = DialogPrimitive.Content.displayName
 
-const DialogHeader = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div className={cn('flex flex-col space-y-1.5 text-center sm:text-left', className)} {...props} />
+const DialogTitle = React.forwardRef<HTMLHeadingElement, React.ComponentPropsWithoutRef<typeof DialogPrimitive.Title>>(function DialogTitle(
+  { className, ...props },
+  ref,
+) {
+  return <DialogPrimitive.Title ref={ref} className={cn('text-[17px] leading-6 font-semibold text-foreground', className)} {...props} />
+})
+
+const DialogDescription = React.forwardRef<HTMLParagraphElement, React.ComponentPropsWithoutRef<typeof DialogPrimitive.Description>>(
+  function DialogDescription({ className, ...props }, ref) {
+    return <DialogPrimitive.Description ref={ref} className={cn('text-sm text-muted-foreground', className)} {...props} />
+  },
 )
-DialogHeader.displayName = 'DialogHeader'
 
-const DialogFooter = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div className={cn('flex flex-col-reverse sm:flex-row sm:justify-end sm:space-x-2', className)} {...props} />
-)
-DialogFooter.displayName = 'DialogFooter'
-
-const DialogTitle = React.forwardRef<
-  React.ElementRef<typeof DialogPrimitive.Title>,
-  React.ComponentPropsWithoutRef<typeof DialogPrimitive.Title>
->(({ className, ...props }, ref) => (
-  <DialogPrimitive.Title ref={ref} className={cn('text-lg font-semibold leading-none tracking-tight', className)} {...props} />
-))
-DialogTitle.displayName = DialogPrimitive.Title.displayName
-
-const DialogDescription = React.forwardRef<
-  React.ElementRef<typeof DialogPrimitive.Description>,
-  React.ComponentPropsWithoutRef<typeof DialogPrimitive.Description>
->(({ className, ...props }, ref) => (
-  <DialogPrimitive.Description ref={ref} className={cn('text-sm text-slate-500 dark:text-slate-400', className)} {...props} />
-))
-DialogDescription.displayName = DialogPrimitive.Description.displayName
-
-export {
-  Dialog,
-  DialogPortal,
-  DialogOverlay,
-  DialogClose,
-  DialogTrigger,
-  DialogContent,
-  DialogHeader,
-  DialogFooter,
-  DialogTitle,
-  DialogDescription,
-}
+export { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger }

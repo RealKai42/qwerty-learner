@@ -18,7 +18,8 @@ import PasteEntry from './PasteEntry'
 import PageContent from '@/components/PageContent'
 import PageFrame from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { Kbd } from '@/components/ui/kbd'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useScrollMemory } from '@/hooks/usePageMemory'
@@ -32,9 +33,9 @@ import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
 const LEVELS = [1, 2, 3] as const
-const HEADING = 'text-[15px] font-semibold text-gray-900 dark:text-gray-100'
+const HEADING = 'text-[15px] font-semibold text-foreground'
 const ROW =
-  '-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 dark:hover:bg-gray-800'
+  '-ml-2 flex min-w-0 flex-1 items-center gap-4 rounded-lg px-2 py-3 text-left transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring'
 
 /** An article can be in two lists, with a row in each. */
 type RowList = 'pick' | 'other'
@@ -151,9 +152,9 @@ function List({ data, onOpen }: ListProps) {
           ? rows[isSearching ? 1 : 0]
           : undefined
         : !isDown && (at === 0 || (isSearching && at === 1))
-        ? search
-        : // From anywhere else, the first article is next.
-          rows[Math.max(0, at) + (isDown ? 1 : -1)]
+          ? search
+          : // From anywhere else, the first article is next.
+            rows[Math.max(0, at) + (isDown ? 1 : -1)]
     event.preventDefault()
     next?.focus()
     if (next === rows[0]) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
@@ -186,13 +187,10 @@ function List({ data, onOpen }: ListProps) {
 
   const renderName = (item: ArticleItem): ReactNode => (
     <span className="min-w-0 flex-1">
-      <span
-        translate={item.text ? 'no' : undefined}
-        className="block truncate text-[15px] font-medium leading-6 text-gray-900 dark:text-gray-100"
-      >
+      <span translate={item.text ? 'no' : undefined} className="block truncate text-[15px] leading-6 font-medium text-foreground">
         {item.name}
       </span>
-      <span className="block truncate text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+      <span className="block truncate text-[13px] leading-5 text-muted-foreground">
         {item.text ? `${t('common.wordCount', { total: item.text.wordCount.toLocaleString() })}，${getPlace(item)}` : item.detail}
       </span>
     </span>
@@ -206,7 +204,7 @@ function List({ data, onOpen }: ListProps) {
       <li
         key={id}
         data-row-id={rowId}
-        className={`flex items-center border-b border-gray-200 dark:border-gray-700 ${
+        className={`flex items-center border-b border-border ${
           shownBefore?.rowId === rowId ? 'animate-[rowBack_1.4s_ease-out] motion-reduce:animate-none' : ''
         }`}
       >
@@ -226,7 +224,7 @@ function List({ data, onOpen }: ListProps) {
           {library && (
             <span
               data-testid="place"
-              className={`shrink-0 whitespace-nowrap text-[13px] tabular-nums ${
+              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${
                 isPlaceShown ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
               }`}
             >
@@ -275,11 +273,11 @@ function List({ data, onOpen }: ListProps) {
         ref={scrollRef}
         data-scroll
         tabIndex={-1}
-        className="scroll-fade -mx-2 mt-1 min-h-0 flex-1 overflow-y-auto px-2 outline-none"
+        className="scroll-fade -mx-2 mt-1 min-h-0 flex-1 overflow-y-auto px-2 outline-hidden"
         onKeyDown={onKeyDown}
       >
         <div ref={listRef} className="w-full max-w-2xl pb-10">
-          <p className="mb-5 text-[15px] text-gray-500 dark:text-gray-400">{t('article.intro')}</p>
+          <p className="mb-5 text-[15px] text-muted-foreground">{t('article.intro')}</p>
           <PasteEntry
             draft={draft}
             onOpen={() => setSession({ draft: draft ?? EMPTY_DRAFT })}
@@ -304,7 +302,7 @@ function List({ data, onOpen }: ListProps) {
           {last && !isSearching && (
             <section aria-label={t('article.goOn')} className="mt-7">
               <h2 className={`mb-2.5 ${HEADING}`}>{t('article.goOn')}</h2>
-              <div className="flex items-center gap-1.5 rounded-lg border border-gray-200 px-1.5 py-0.5 dark:border-gray-700">
+              <div className="flex items-center gap-1.5 rounded-lg border border-border px-1.5 py-0.5">
                 <button
                   type="button"
                   data-row
@@ -318,10 +316,10 @@ function List({ data, onOpen }: ListProps) {
                   )}
                 </button>
                 {/* The same as the row, for those who look for a button. */}
-                <button type="button" tabIndex={-1} className={`gap-2 ${PRIMARY_BUTTON}`} onClick={goOn}>
+                <Button type="button" tabIndex={-1} className="gap-2" onClick={goOn}>
                   {t('article.goOn')}
-                  <kbd className="font-sans text-xs font-normal opacity-75">Enter</kbd>
-                </button>
+                  <Kbd isOnColor>Enter</Kbd>
+                </Button>
                 {renderMenu(last)}
               </div>
             </section>
@@ -334,7 +332,7 @@ function List({ data, onOpen }: ListProps) {
               {list.ownCount > shownOwn.length && (
                 <button
                   type="button"
-                  className="mt-1 rounded px-2 py-2 text-sm text-indigo-600 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300"
+                  className="mt-1 rounded-sm px-2 py-2 text-sm text-brand hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
                   onClick={list.showAllOwn}
                 >
                   {t('article.showAll', { total: list.ownCount })}
@@ -354,7 +352,7 @@ function List({ data, onOpen }: ListProps) {
             <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1">
               <h2 className={HEADING}>{t(isSearching ? 'article.search.results' : 'article.library')}</h2>
               {isSearching ? (
-                <p role="status" className="py-1 text-[13px] text-gray-500 dark:text-gray-400">
+                <p role="status" className="py-1 text-[13px] text-muted-foreground">
                   {shown.length > 0
                     ? t('article.search.found', { total: shown.length })
                     : t('article.search.none', { query: query.trim() })}
@@ -366,7 +364,7 @@ function List({ data, onOpen }: ListProps) {
                       key={value}
                       type="button"
                       aria-pressed={value === kind}
-                      className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:bg-gray-800 ${
+                      className={`rounded-full px-2.5 py-1 text-[13px] transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
                         value === kind
                           ? 'bg-gray-100 font-medium text-gray-900 dark:bg-gray-800 dark:text-gray-100'
                           : 'text-gray-500 dark:text-gray-400'
@@ -384,9 +382,7 @@ function List({ data, onOpen }: ListProps) {
                 </div>
               )}
             </div>
-            {isSearching && shown.length === 0 && (
-              <p className="text-[13px] text-gray-500 dark:text-gray-400">{t('article.search.noneHint')}</p>
-            )}
+            {isSearching && shown.length === 0 && <p className="text-[13px] text-muted-foreground">{t('article.search.noneHint')}</p>}
             {isSearching || kind !== 'all' ? (
               <ul>{shown.map((item) => renderRow(item))}</ul>
             ) : (
@@ -395,7 +391,7 @@ function List({ data, onOpen }: ListProps) {
                 const items = shown.filter(({ library }) => library?.level === level)
                 return (
                   <div key={level} className="mt-5 first-of-type:mt-3">
-                    <h3 className="pb-1 text-[13px] text-gray-500 dark:text-gray-400">
+                    <h3 className="pb-1 text-[13px] text-muted-foreground">
                       {t('article.levelCount', { level: t(`article.levels.${level}`), total: items.length })}
                     </h3>
                     <ul>{items.map((item) => renderRow(item))}</ul>

@@ -31,10 +31,10 @@ export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, o
   const { t } = useTranslation()
   return (
     // The name and the lines of the icon are what stand at the edges, not the buttons around them.
-    <div className="flex h-[52px] items-center pl-[calc(var(--gutter)-8px)] pr-[calc(var(--gutter)-14px)] low:h-11">
+    <div className="flex h-[52px] items-center pr-[calc(var(--gutter)-14px)] pl-[calc(var(--gutter)-8px)] low:h-11">
       <Place {...place} onClick={onPlace} />
       <PracticeTabs current={tab} onCurrent={onTab} />
-      <button type="button" className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`} aria-label={t('phone.menu')} onClick={onMenu}>
+      <button type="button" className={`${PHONE_ICON_BUTTON} min-w-11`} aria-label={t('phone.menu')} onClick={onMenu}>
         <IconMenu className="h-[22px] w-[22px]" />
       </button>
     </div>
@@ -42,8 +42,8 @@ export default function PracticeHeader({ tab, place, onPlace, onTab = onPlace, o
 }
 
 const ONE_LINE = 'block max-w-full truncate text-[17px] font-semibold leading-[22px]'
-const TWO_LINES = 'line-clamp-2 max-w-full break-words text-[15px] font-semibold leading-[17px]'
-const SMALL_LINES = 'line-clamp-2 max-w-full break-words text-[13px] font-semibold leading-[16px]'
+const TWO_LINES = 'line-clamp-2 max-w-full wrap-break-word text-[15px] font-semibold leading-[17px]'
+const SMALL_LINES = 'line-clamp-2 max-w-full wrap-break-word text-[13px] font-semibold leading-[16px]'
 
 function Place({ name, detail, shortDetail, onClick }: PracticePlace & { onClick?: () => void }) {
   const boxRef = useRef<HTMLButtonElement>(null)
@@ -88,13 +88,13 @@ function Place({ name, detail, shortDetail, onClick }: PracticePlace & { onClick
       disabled={!onClick}
       onClick={onClick}
       aria-label={[name, detail].filter(Boolean).join(' ')}
-      className={`flex h-[52px] min-w-0 flex-1 flex-col items-start justify-center rounded-lg px-2 text-left enabled:active:bg-gray-100 low:h-11 dark:enabled:active:bg-gray-800 ${FOCUS_RING}`}
+      className={`flex h-[52px] min-w-0 flex-1 flex-col items-start justify-center rounded-lg px-2 text-left enabled:active:bg-accent low:h-11 ${FOCUS_RING}`}
     >
-      <span ref={nameRef} className={`${look} text-gray-900 dark:text-gray-100`}>
+      <span ref={nameRef} className={`${look} text-foreground`}>
         {name}
       </span>
       {detail && (
-        <span className="flex max-w-full items-center gap-0.5 text-[13px] leading-4 text-gray-500 dark:text-gray-400">
+        <span className="flex max-w-full items-center gap-0.5 text-[13px] leading-4 text-muted-foreground">
           <span ref={detailRef} className="truncate">
             {(isDetailLong && shortDetail) || detail}
           </span>

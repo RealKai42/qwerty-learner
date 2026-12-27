@@ -33,7 +33,13 @@ export function useSwipeDown(onClose: () => void): RefCallback<HTMLElement> {
       let isPulling = false
       let last = { y: 0, time: 0, speed: 0 }
 
+      const moveTo = (transform: string) => {
+        sheet.style.transition = `transform ${CLOSE_TIME}ms cubic-bezier(0.2, 0.8, 0.2, 1)`
+        sheet.style.transform = transform
+      }
       const onStart = (event: TouchEvent) => {
+        // A second finger ends the pull, and the sheet does not stay halfway.
+        if (isPulling) moveTo('')
         isPulling = false
         const { clientX: x, clientY: y } = event.touches[0]
         start = event.touches.length === 1 && !isTaken(event.target, sheet) ? { x, y } : undefined
@@ -66,9 +72,9 @@ export function useSwipeDown(onClose: () => void): RefCallback<HTMLElement> {
         start = undefined
         isPulling = false
         if (isClosing && !canMove()) return close()
-        sheet.style.transition = `transform ${CLOSE_TIME}ms cubic-bezier(0.2, 0.8, 0.2, 1)`
-        sheet.style.transform = isClosing ? `translateY(${window.innerHeight - sheet.getBoundingClientRect().top + pull}px)` : ''
-        if (isClosing) window.setTimeout(close, CLOSE_TIME)
+        moveTo(isClosing ? `translateY(${window.innerHeight - sheet.getBoundingClientRect().top + pull}px)` : '')
+        // It fades on its way down, and the next tap is for the page already.
+        if (isClosing) close()
       }
 
       // React listens passively, and could not keep the page from scrolling along.

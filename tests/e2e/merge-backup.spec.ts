@@ -264,6 +264,8 @@ test.describe('records', () => {
 
     const results = []
     for (const device of [together, page]) {
+      // The numbers are there at once, instead of counting up.
+      await device.emulateMedia({ reducedMotion: 'reduce' })
       await device.goto('/analysis')
       await expect(device.getByText('记牢').first()).toBeVisible()
       await expect(device.getByRole('button', { name: /今日复习/ })).toBeVisible()

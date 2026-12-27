@@ -1,9 +1,10 @@
 import type { SentenceTyper, TyperWord } from '../../Sentence/SentenceTyper'
-import { HEIGHT_OF_CURRENT, Key } from '../../Sentence/components/Flow'
+import { HEIGHT_OF_CURRENT } from '../../Sentence/components/Flow'
 import styles from '../../Sentence/components/Flow.module.css'
 import TypedSentence from '../../Sentence/components/TypedSentence'
 import type { Article, Results } from '../article'
 import { getHeading } from '../article'
+import { Kbd } from '@/components/ui/kbd'
 import { TEXT_LINK } from '@/components/ui/styles'
 import { getByline, needsCredit } from '@/resources/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
@@ -144,7 +145,7 @@ export function GoOnKey({ text }: { text: string }) {
   const { t } = useTranslation()
   return (
     <span className="flex shrink-0 items-center gap-1.5">
-      <Key name={t('sentence.space')} />
+      <Kbd>{t('sentence.space')}</Kbd>
       <span>{text}</span>
     </span>
   )
@@ -158,11 +159,11 @@ function ArticleTitle({ article, isGone }: { article: Article; isGone: boolean }
   const { library } = article
   return (
     <div className={classNames(styles.title, { [styles.gone]: isGone })}>
-      <h1 translate="no" className="text-[17px] font-semibold text-gray-900 dark:text-gray-100">
+      <h1 translate="no" className="text-[17px] font-semibold text-foreground">
         {heading}
       </h1>
       {library && (
-        <p className="text-[13px] text-gray-500 dark:text-gray-400">
+        <p className="text-[13px] text-muted-foreground">
           {`${library.titleZh}，${getByline(library, i18n.language === 'en')}`}
           {/* Nobody should take the words for those of a known translation. The end of the article names the license. */}
           {library.authorZh && ` · ${t('article.aiEnglish')}`}

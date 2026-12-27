@@ -1,22 +1,22 @@
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
 import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
+import ToIntroduction from './components/ToIntroduction'
 import { renderPhoneRoutes } from './components/phone/PhoneRoutes'
 import { useIsPhone } from './hooks/useIsPhone'
 import { useIsPhoneWidth } from './hooks/useIsPhoneWidth'
 import './i18n'
 import './index.css'
 import {
-  AboutPage,
   AnalysisPage,
   ArticlesPage,
-  EnglishAboutPage,
   ErrorBookPage,
   GalleryPage,
   ImportDictPage,
   KnownWordsPage,
   OwnDictPage,
   SentencePage,
+  SupportPage,
   WordBookPage,
   YearReviewPage,
 } from './pages'
@@ -26,6 +26,7 @@ import { applyTheme } from './utils/applyTheme'
 import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { areResultsOpen } from './utils/openResults'
 import { loadPolyfills } from './utils/polyfills'
+import { isSupportLink } from './utils/supportLink'
 import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
@@ -33,14 +34,13 @@ import Notice from '@/components/Notice'
 import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/store'
 import { hasUncheckedPlace } from '@/store/chapterPlaces'
 import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
+import { readStoredValue } from '@/store/readStoredValue'
 import { Analytics } from '@vercel/analytics/react'
-import 'animate.css'
-import { getDefaultStore, useAtomValue } from 'jotai'
+import { getDefaultStore, useAtom } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import process from 'process'
-import React, { Suspense, useLayoutEffect } from 'react'
+import React, { Suspense, useEffect, useLayoutEffect } from 'react'
 import { createRoot } from 'react-dom/client'
-import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
 if (process.env.NODE_ENV === 'production') {
@@ -52,71 +52,81 @@ if (process.env.NODE_ENV === 'production') {
 }
 
 function Root() {
-  const { i18n } = useTranslation()
-  const darkMode = useAtomValue(isOpenDarkModeAtom)
+  const [darkMode, setDarkMode] = useAtom(isOpenDarkModeAtom)
   // In the same frame as the switch that changes it.
   useLayoutEffect(() => applyTheme(darkMode), [darkMode])
+  // The introduction can change it, while this page waits behind it in the history.
+  useEffect(() => {
+    const onPageShow = ({ persisted }: PageTransitionEvent) => {
+      if (persisted) setDarkMode((isDark) => readStoredValue('isOpenDarkModeAtom', isDark))
+    }
+    window.addEventListener('pageshow', onPageShow)
+    return () => window.removeEventListener('pageshow', onPageShow)
+  }, [setDarkMode])
 
   const isPhone = useIsPhone()
   // For the styles of a phone, before the first paint.
   useLayoutEffect(() => void document.documentElement.classList.toggle('phone', isPhone), [isPhone])
   const isPhoneWidth = useIsPhoneWidth()
-  const aboutPage = i18n.language === 'en' ? <EnglishAboutPage /> : <AboutPage />
 
   return (
     <React.StrictMode>
       <BrowserRouter basename={REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''}>
         <PageErrorBoundary>
           <Suspense fallback={<Loading />}>
-            <Routes>
-              {isPhone ? (
-                renderPhoneRoutes(aboutPage)
-              ) : isPhoneWidth ? (
-                <Route path="/*" element={<Navigate to="/mobile" replace />} />
-              ) : (
-                <>
-                  <Route index element={<TypingPage />} />
-                  {/* These bring their own header. */}
-                  {[
-                    { path: '/sentences', Page: SentencePage },
-                    { path: '/articles', Page: ArticlesPage },
-                  ].map(({ path, Page }) => (
-                    <Route
-                      key={path}
-                      path={path}
-                      element={
-                        <Suspense
-                          fallback={
-                            <PageShell>
-                              <PageLoading />
-                            </PageShell>
-                          }
-                        >
-                          <Page />
-                        </Suspense>
-                      }
-                    />
-                  ))}
-                  {/* It takes the whole window. */}
-                  <Route path={REVIEW_PATH} element={<YearReviewPage />} />
-                  <Route element={<PageShellRoute />}>
-                    <Route path="/gallery" element={<GalleryPage />} />
-                    <Route path="/import-dict" element={<ImportDictPage />} />
-                    {/* With the id behind the question mark: the files are found relative to the address. */}
-                    <Route path="/own-dict" element={<OwnDictPage />} />
-                    <Route path="/analysis" element={<AnalysisPage />} />
-                    <Route path="/error-book" element={<ErrorBookPage />} />
-                    <Route path="/word-book" element={<WordBookPage />} />
-                    <Route path="/known-words" element={<KnownWordsPage />} />
-                    <Route path="/friend-links" element={<FriendLinks />} />
-                  </Route>
-                  <Route path="/*" element={<Navigate to="/" />} />
-                </>
-              )}
-              <Route path="/about" element={aboutPage} />
-              {/* Where narrow windows land. Unlike /about, it makes room for the practice once the window is wide enough. */}
-              <Route path="/mobile" element={isPhoneWidth ? aboutPage : <Navigate to="/" replace />} />
-            </Routes>
+            {isSupportLink() ? (
+              <SupportPage />
+            ) : (
+              <Routes>
+                {isPhone ? (
+                  renderPhoneRoutes()
+                ) : isPhoneWidth ? (
+                  <Route path="/*" element={<Navigate to="/mobile" replace />} />
+                ) : (
+                  <>
+                    <Route index element={<TypingPage />} />
+                    {/* These bring their own header. */}
+                    {[
+                      { path: '/sentences', Page: SentencePage },
+                      { path: '/articles', Page: ArticlesPage },
+                    ].map(({ path, Page }) => (
+                      <Route
+                        key={path}
+                        path={path}
+                        element={
+                          <Suspense
+                            fallback={
+                              <PageShell>
+                                <PageLoading />
+                              </PageShell>
+                            }
+                          >
+                            <Page />
+                          </Suspense>
+                        }
+                      />
+                    ))}
+                    {/* It takes the whole window. */}
+                    <Route path={REVIEW_PATH} element={<YearReviewPage />} />
+                    <Route element={<PageShellRoute />}>
+                      <Route path="/gallery" element={<GalleryPage />} />
+                      <Route path="/import-dict" element={<ImportDictPage />} />
+                      {/* With the id behind the question mark: the files are found relative to the address. */}
+                      <Route path="/own-dict" element={<OwnDictPage />} />
+                      <Route path="/analysis" element={<AnalysisPage />} />
+                      <Route path="/error-book" element={<ErrorBookPage />} />
+                      <Route path="/word-book" element={<WordBookPage />} />
+                      <Route path="/known-words" element={<KnownWordsPage />} />
+                      <Route path="/friend-links" element={<FriendLinks />} />
+                    </Route>
+                    <Route path="/*" element={<Navigate to="/" />} />
+                  </>
+                )}
+                <Route path="/about" element={<ToIntroduction />} />
+                {/* Where narrow windows land. Unlike /about, it makes room for the practice once the window is wide enough. */}
+                <Route path="/mobile" element={isPhoneWidth ? <ToIntroduction isNarrow /> : <Navigate to="/" replace />} />
+              </Routes>
+            )}
           </Suspense>
         </PageErrorBoundary>
       </BrowserRouter>

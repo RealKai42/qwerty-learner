@@ -3,11 +3,13 @@ import redBookCode from '@/assets/redBook-code.jpg'
 import weChatGroupCode from '@/assets/weChat-group.png'
 import InfoPanel, { InfoPanelCode, InfoPanelLetter } from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
-import { COLORED_ICON_BUTTON, OUTLINE_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { buttonVariants } from '@/components/ui/button'
+import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import { recordOpenInfoPanelAction } from '@/utils'
+import { openIntroduction } from '@/utils/introduction'
 import { useAtom, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import type React from 'react'
@@ -25,7 +27,7 @@ import IconLink from '~icons/tabler/link'
 import IconMail from '~icons/tabler/mail'
 
 const panels = [
-  { type: 'redBook', icon: IconXiaoHongShuOutline, color: 'hover:text-red-500 dark:hover:text-red-400' },
+  { type: 'redBook', icon: IconXiaoHongShuOutline, color: 'hover:text-destructive' },
   { type: 'community', icon: IconWechat, color: 'hover:text-green-600 dark:hover:text-green-400' },
   { type: 'vsc', icon: IconVscode, color: 'hover:text-sky-600 dark:hover:text-sky-400' },
   { type: 'donate', icon: IconDonationHouse, color: 'hover:text-amber-600 dark:hover:text-amber-400' },
@@ -65,14 +67,19 @@ const Footer: React.FC = () => {
         <p>{t('footer.vscodeDescription')}</p>
         <div className="mt-4 flex gap-2">
           <a
-            className={OUTLINE_BUTTON}
+            className={buttonVariants({ variant: 'outline' })}
             href="https://marketplace.visualstudio.com/items?itemName=Kaiyi.qwerty-learner"
             target="_blank"
             rel="noreferrer"
           >
             {t('footer.vscodeMarketplace')}
           </a>
-          <a className={OUTLINE_BUTTON} href="https://github.com/RealKai42/qwerty-learner-vscode" target="_blank" rel="noreferrer">
+          <a
+            className={buttonVariants({ variant: 'outline' })}
+            href="https://github.com/RealKai42/qwerty-learner-vscode"
+            target="_blank"
+            rel="noreferrer"
+          >
             {t('footer.vscodeGithub')}
           </a>
         </div>
@@ -90,24 +97,14 @@ const Footer: React.FC = () => {
         <InfoPanelCode src={redBookCode} hint={t('footer.redBookScan')} />
       </InfoPanel>
 
-      <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-gray-500 dark:text-gray-400">
+      <footer className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 text-xs text-muted-foreground">
         <div className="flex items-center gap-0.5">
-          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={() => navigate('/about', { state: nextPageState })} />
-          <FooterIcon
-            name="GitHub"
-            icon={IconGithub}
-            color="hover:text-gray-900 dark:hover:text-gray-100"
-            href="https://github.com/RealKai42/qwerty-learner"
-          />
+          <FooterIcon name={t('footer.links.about')} icon={IconInfo} onClick={openIntroduction} />
+          <FooterIcon name="GitHub" icon={IconGithub} color="hover:text-foreground" href="https://github.com/RealKai42/qwerty-learner" />
           {panels.map(({ type, icon, color }) => (
             <FooterIcon key={type} name={t(`footer.links.${type}`)} icon={icon} color={color} onClick={() => handleOpenInfoPanel(type)} />
           ))}
-          <FooterIcon
-            name="X"
-            icon={IconBrandX}
-            color="hover:text-gray-900 dark:hover:text-gray-100"
-            href="https://twitter.com/real_kai42"
-          />
+          <FooterIcon name="X" icon={IconBrandX} color="hover:text-foreground" href="https://twitter.com/real_kai42" />
           <FooterIcon name={t('footer.links.email')} icon={IconMail} href="mailto:me@kaiyi.cool" />
           <FooterIcon
             name={t('footer.links.friendLinks')}
@@ -134,7 +131,7 @@ type FooterIconProps = {
   href?: string
 }
 
-function FooterIcon({ name, icon: Icon, color = 'hover:text-indigo-600 dark:hover:text-indigo-300', onClick, href }: FooterIconProps) {
+function FooterIcon({ name, icon: Icon, color = 'hover:text-brand', onClick, href }: FooterIconProps) {
   // A control that keeps the focus after a click would take the next Space or Enter from the practice.
   const className = `${COLORED_ICON_BUTTON} ${color}`
   const icon = <Icon className="h-[18px] w-[18px]" />

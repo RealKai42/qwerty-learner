@@ -37,7 +37,7 @@ export type LibraryArticle = {
 
 /** The author as the user calls them, with the year. */
 export const getByline = ({ author, authorZh, year }: LibraryArticle, isEnglish: boolean) =>
-  [isEnglish ? author : authorZh ?? author, year].filter(Boolean).join(isEnglish ? ', ' : '，')
+  [isEnglish ? author : (authorZh ?? author), year].filter(Boolean).join(isEnglish ? ', ' : '，')
 
 /** MIT and CC BY ask to name the author and the license where the text is shown. CC0 and the public domain do not. */
 export const needsCredit = ({ license }: LibraryArticle) => license !== undefined && /^(MIT|CC BY)/.test(license)

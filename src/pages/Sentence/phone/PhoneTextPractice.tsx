@@ -101,7 +101,7 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
   return (
     <div
       ref={areaRef}
-      className="flex min-h-0 flex-1 touch-manipulation select-none flex-col [-webkit-touch-callout:none]"
+      className="flex min-h-0 flex-1 touch-manipulation flex-col select-none [-webkit-touch-callout:none]"
       data-testid="phone-practice"
     >
       <PhoneFlow typer={typer} getLine={getLine} heading={heading} onNext={run(onForward)} onPeek={() => setHasPeeked(true)} />

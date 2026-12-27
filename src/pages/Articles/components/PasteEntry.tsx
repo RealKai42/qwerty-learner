@@ -2,6 +2,7 @@ import { countWords } from '../cleanText'
 import { parseDraft } from '../draft'
 import type { PasteDraft } from '../pasteDraft'
 import { findOwnName } from '../pasteDraft'
+import { Shortcut } from '@/components/ui/kbd'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { CTRL } from '@/utils'
 import { formatHotkey } from '@/utils/hotkeys'
@@ -23,29 +24,27 @@ export default function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps
   const lines = useMemo(() => (draft ? parseDraft(draft.text, draft.isTypedByHand).lines : []), [draft])
   const name = useMemo(() => (draft && lines.length > 0 ? draft.name || findOwnName(draft) : undefined), [draft, lines])
   return (
-    <div className="flex items-center rounded-lg border border-gray-300 pr-2 transition-colors focus-within:border-indigo-400 hover:border-gray-400 dark:border-gray-600 dark:hover:border-gray-500">
+    <div className="flex items-center rounded-lg border border-input pr-2 transition-colors focus-within:border-indigo-400 hover:border-gray-400 dark:hover:border-gray-500">
       <button
         type="button"
         data-row
-        className="flex min-w-0 flex-1 items-center gap-3 rounded-lg py-3 pl-4 pr-2 text-left text-[15px] leading-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+        className="flex min-w-0 flex-1 items-center gap-3 rounded-lg py-3 pr-2 pl-4 text-left text-[15px] leading-6 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
         onClick={onOpen}
       >
-        <IconClipboard className="h-5 w-5 shrink-0 text-gray-400 dark:text-gray-500" />
+        <IconClipboard className="h-5 w-5 shrink-0 text-faint-foreground" />
         {name ? (
           <>
-            <span translate="no" className="min-w-0 truncate font-medium text-gray-900 dark:text-gray-100">
+            <span translate="no" className="min-w-0 truncate font-medium text-foreground">
               {name}
             </span>
-            <span className="shrink-0 text-[13px] text-gray-500 dark:text-gray-400">
+            <span className="shrink-0 text-[13px] text-muted-foreground">
               {t('article.paste.draft', { words: countWords(lines).toLocaleString() })}
             </span>
           </>
         ) : (
           <>
-            <span className="min-w-0 flex-1 truncate text-gray-600 dark:text-gray-300">{t('article.paste.open')}</span>
-            <kbd className="shrink-0 pr-2 font-sans text-[13px] text-gray-400 dark:text-gray-500">
-              {formatHotkey(CTRL === 'Control' ? 'meta+v' : 'ctrl+v')}
-            </kbd>
+            <span className="min-w-0 flex-1 truncate text-secondary-foreground">{t('article.paste.open')}</span>
+            <Shortcut keys={formatHotkey(CTRL === 'Control' ? 'meta+v' : 'ctrl+v')} />
           </>
         )}
       </button>

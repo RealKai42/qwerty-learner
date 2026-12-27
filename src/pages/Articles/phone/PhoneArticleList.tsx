@@ -35,7 +35,7 @@ import IconDots from '~icons/tabler/dots'
 import IconX from '~icons/tabler/x'
 
 const LEVELS = [1, 2, 3] as const
-const HEADING = 'text-[15px] font-semibold text-gray-900 dark:text-gray-100'
+const HEADING = 'text-[15px] font-semibold text-foreground'
 /** How long a message is on show, in milliseconds. */
 const MESSAGE_TIME = 8000
 
@@ -88,7 +88,7 @@ function List({ data }: { data: ArticleListData }) {
     const { id, name, detail, text, library, progress } = item
     const isPlaceShown = hasPlace(progress)
     return (
-      <li key={id} className="flex items-center border-b border-gray-200 dark:border-gray-700">
+      <li key={id} className="flex items-center border-b border-border">
         <button
           type="button"
           className={`flex min-h-[3.75rem] min-w-0 flex-1 items-center gap-3 py-2 text-left ${FOCUS_RING}`}
@@ -98,17 +98,17 @@ function List({ data }: { data: ArticleListData }) {
           <span className="min-w-0 flex-1">
             <span
               translate={text ? 'no' : undefined}
-              className="line-clamp-2 break-words text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
+              className="line-clamp-2 text-base leading-6 font-medium wrap-break-word text-foreground"
             >
               {name}
             </span>
-            <span className="block truncate text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+            <span className="block truncate text-[13px] leading-5 text-muted-foreground">
               {text ? `${t('common.wordCount', { total: text.wordCount.toLocaleString() })}，${getPlace(item)}` : detail}
             </span>
           </span>
           {library && (
             <span
-              className={`shrink-0 whitespace-nowrap text-[13px] tabular-nums ${
+              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${
                 isPlaceShown ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
               }`}
             >
@@ -125,7 +125,7 @@ function List({ data }: { data: ArticleListData }) {
   const renderMore = (item: ArticleItem) => (
     <button
       type="button"
-      className={`${PHONE_ICON_BUTTON} -mr-3 min-w-[2.75rem]`}
+      className={`${PHONE_ICON_BUTTON} -mr-3 min-w-11`}
       aria-label={t('article.more', { name: item.name })}
       onClick={() => setChosen(item)}
     >
@@ -141,7 +141,7 @@ function List({ data }: { data: ArticleListData }) {
           scrollRef(element)
         }}
         tabIndex={-1}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-none"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-1 pb-[calc(1.5rem+env(safe-area-inset-bottom))] outline-hidden"
       >
         <ArticleSearchInput
           query={query}
@@ -157,7 +157,7 @@ function List({ data }: { data: ArticleListData }) {
         />
         {isSearching ? (
           <section aria-label={t('article.search.results')}>
-            <p role="status" className="pb-1 pt-3 text-[13px] text-gray-500 dark:text-gray-400">
+            <p role="status" className="pt-3 pb-1 text-[13px] text-muted-foreground">
               {shown.length > 0
                 ? t('article.search.found', { total: shown.length })
                 : `${t('article.search.none', { query: query.trim() })}。${t('article.search.noneHint')}`}
@@ -167,10 +167,7 @@ function List({ data }: { data: ArticleListData }) {
         ) : (
           <>
             {last && (
-              <section
-                aria-label={t('article.goOn')}
-                className="mt-3 flex items-center rounded-xl border border-gray-200 pr-3.5 dark:border-gray-700"
-              >
+              <section aria-label={t('article.goOn')} className="mt-3 flex items-center rounded-xl border border-border pr-3.5">
                 <button
                   type="button"
                   className={`flex min-w-0 flex-1 items-center gap-3 rounded-xl py-3 pl-3.5 text-left ${FOCUS_RING}`}
@@ -180,15 +177,13 @@ function List({ data }: { data: ArticleListData }) {
                   <span className="min-w-0 flex-1">
                     <span
                       translate={last.text ? 'no' : undefined}
-                      className="line-clamp-2 break-words text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
+                      className="line-clamp-2 text-base leading-6 font-medium wrap-break-word text-foreground"
                     >
                       {last.name}
                     </span>
-                    <span className="block truncate text-[13px] leading-5 text-gray-500 dark:text-gray-400">{getPlace(last)}</span>
+                    <span className="block truncate text-[13px] leading-5 text-muted-foreground">{getPlace(last)}</span>
                   </span>
-                  <span className="shrink-0 rounded-lg bg-indigo-600 px-3.5 py-2 text-[15px] font-medium text-white dark:bg-indigo-500">
-                    {t('article.goOn')}
-                  </span>
+                  <span className="shrink-0 rounded-lg bg-primary px-3.5 py-2 text-[15px] font-medium text-white">{t('article.goOn')}</span>
                 </button>
                 {last.text && renderMore(last)}
               </section>
@@ -210,11 +205,7 @@ function List({ data }: { data: ArticleListData }) {
                 <h2 className={HEADING}>{t('article.own')}</h2>
                 <ul>{shownOwn.map(renderRow)}</ul>
                 {ownCount > shownOwn.length && (
-                  <button
-                    type="button"
-                    className={`h-11 text-[15px] text-indigo-600 dark:text-indigo-300 ${FOCUS_RING}`}
-                    onClick={list.showAllOwn}
-                  >
+                  <button type="button" className={`h-11 text-[15px] text-brand ${FOCUS_RING}`} onClick={list.showAllOwn}>
                     {t('article.showAll', { total: ownCount })}
                   </button>
                 )}
@@ -231,14 +222,14 @@ function List({ data }: { data: ArticleListData }) {
               <div
                 role="group"
                 aria-label={t('article.kind')}
-                className="-mx-column flex gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                className="-mx-column flex scrollbar-none gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] [&::-webkit-scrollbar]:hidden"
               >
                 {kinds.map((value) => (
                   <button
                     key={value}
                     type="button"
                     aria-pressed={kind === value}
-                    className={`flex h-11 min-w-[2.75rem] shrink-0 items-center justify-center rounded-lg ${FOCUS_RING}`}
+                    className={`flex h-11 min-w-11 shrink-0 items-center justify-center rounded-lg ${FOCUS_RING}`}
                     onClick={() => list.setKind(value)}
                   >
                     <span className={toPill(kind === value)}>{t(`article.kinds.${value}`)}</span>
@@ -253,7 +244,7 @@ function List({ data }: { data: ArticleListData }) {
                   const items = shown.filter(({ library }) => library?.level === level)
                   return (
                     <div key={level} className="mt-4 first-of-type:mt-2">
-                      <h3 className="text-[13px] text-gray-500 dark:text-gray-400">
+                      <h3 className="text-[13px] text-muted-foreground">
                         {t('article.levelCount', { level: t(`article.levels.${level}`), total: items.length })}
                       </h3>
                       <ul>{items.map(renderRow)}</ul>
@@ -321,19 +312,19 @@ function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps) {
     return lines.length > 0 ? { draft, name: draft.name || findOwnName(draft), wordCount: countWords(lines) } : undefined
   }, [draft])
   return (
-    <div className="mt-3 flex items-center rounded-xl border border-gray-200 dark:border-gray-700">
+    <div className="mt-3 flex items-center rounded-xl border border-border">
       <button
         type="button"
-        className={`flex min-h-[3rem] min-w-0 flex-1 items-center gap-2.5 rounded-xl px-3.5 py-2 text-left text-base text-gray-700 dark:text-gray-200 ${FOCUS_RING}`}
+        className={`flex min-h-12 min-w-0 flex-1 items-center gap-2.5 rounded-xl px-3.5 py-2 text-left text-base text-secondary-foreground ${FOCUS_RING}`}
         onClick={onOpen}
       >
-        <IconClipboard className="h-5 w-5 shrink-0 text-gray-500 dark:text-gray-400" />
+        <IconClipboard className="h-5 w-5 shrink-0 text-muted-foreground" />
         {waiting ? (
           <span className="min-w-0">
-            <span translate="no" className="block truncate font-medium text-gray-900 dark:text-gray-100">
+            <span translate="no" className="block truncate font-medium text-foreground">
               {waiting.name}
             </span>
-            <span className="block text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+            <span className="block text-[13px] leading-5 text-muted-foreground">
               {t('article.paste.draft', { words: waiting.wordCount.toLocaleString() })}
             </span>
           </span>
@@ -344,7 +335,7 @@ function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps) {
       {waiting && (
         <button
           type="button"
-          className={`${PHONE_ICON_BUTTON} min-w-[2.75rem]`}
+          className={`${PHONE_ICON_BUTTON} min-w-11`}
           aria-label={t('article.paste.discard')}
           onClick={() => onDiscard(waiting.draft)}
         >
@@ -378,7 +369,7 @@ function OwnArticleSheet({ item, onClose, onRestart, onDelete }: OwnArticleSheet
         <button type="button" className={PHONE_BUTTON} onClick={choose(onRestart)}>
           {t('article.restart')}
         </button>
-        <button type="button" className={`${PHONE_BUTTON} !text-red-600 dark:!text-red-400`} onClick={choose(onDelete)}>
+        <button type="button" className={`${PHONE_BUTTON} text-red-600! dark:text-red-400!`} onClick={choose(onDelete)}>
           {t('article.delete')}
         </button>
       </div>

@@ -29,8 +29,9 @@ const Icon = React.forwardRef<
     canLoad?: boolean
     label?: string
     tooltip?: string
+    hotkey?: string
   }
->(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, canLoad = true, label, tooltip }, ref) => {
+>(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, canLoad = true, label, tooltip, hotkey }, ref) => {
   const { t } = useTranslation()
   const { play, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
     canLoad ? getPronunciationText(word, lang) : '',
@@ -92,7 +93,13 @@ const Icon = React.forwardRef<
       label={label}
     />
   )
-  return tooltip ? <Tooltip content={hasFailed ? t('common.pronunciationFailed') : tooltip}>{icon}</Tooltip> : icon
+  return tooltip ? (
+    <Tooltip content={hasFailed ? t('common.pronunciationFailed') : tooltip} hotkey={hotkey}>
+      {icon}
+    </Tooltip>
+  ) : (
+    icon
+  )
 })
 
 Icon.displayName = 'WordPronunciationIcon'

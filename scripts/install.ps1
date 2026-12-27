@@ -26,13 +26,13 @@ if (!(Test-CommandInstalled node)) {
     Write-Host "已安装nodejs!"
     Set-Location ..
     Write-Host "开始安装依赖..."
-    yarn install --registry=https://registry.npm.taobao.org
+    yarn install --registry=https://registry.npmmirror.com
     Write-Host "依赖安装完成，启动程序..."
     
     Start-Job -ScriptBlock {
         Start-Sleep 4
         Start-Process http://localhost:5173/
     } | Out-Null
-    npm run start
+    yarn dev
     Set-Location $location
 }

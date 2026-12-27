@@ -16,9 +16,9 @@ export default function SentenceDot({ state, typer, className = 'w-2.5 lg:w-4' }
       data-testid="dot"
       data-state={state}
       className={classNames('h-1 overflow-hidden rounded-full transition-colors duration-300', className, {
-        'bg-gray-200 dark:bg-gray-700': state === 'open' || state === 'current',
+        'bg-border': state === 'open' || state === 'current',
         'bg-amber-500 dark:bg-amber-400': state === 'missed',
-        'bg-green-600 dark:bg-green-400': state === 'right',
+        'bg-success': state === 'right',
       })}
     >
       {state === 'current' && <Filling typer={typer} />}

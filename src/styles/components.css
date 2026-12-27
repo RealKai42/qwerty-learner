@@ -1,0 +1,140 @@
+/* Well, TailwindCSS does’t have `text-shadow` classes. */
+.text-shadow {
+  text-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.16),
+    0 2px 4px rgba(0, 0, 0, 0.12),
+    0 4px 8px rgba(0, 0, 0, 0.08),
+    0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+/*
+ * A page that scrolls ends at the footer. Its last line fades out there, so that half a line of text does not look cut.
+ * The area needs 24px of padding at its end, for the last line to be clear once the page is scrolled to it.
+ */
+.scroll-fade {
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
+}
+
+/* A list to choose from ends with a whole row, below 6px of padding and the border. Browsers without round() keep the plain height. */
+.select-list {
+  max-height: min(60vh, var(--radix-select-content-available-height));
+}
+/* With a variable in it, a browser finds out too late that it does not know round(), and would then have no height at all. */
+@supports (max-height: round(down, 1px, 1px)) {
+  .select-list {
+    max-height: calc(round(down, min(60vh, var(--radix-select-content-available-height)) - 8px, 2rem) + 8px);
+  }
+}
+/* Radix hides the scrollbar. */
+.select-list > [data-radix-select-viewport] {
+  scrollbar-width: thin !important;
+}
+
+.icon {
+  @apply h-5.5 w-5.5 focus:outline-hidden;
+}
+
+.tooltip {
+  @apply flex items-center gap-2 rounded-md bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-white shadow-lg dark:bg-gray-700 dark:text-gray-100;
+}
+
+.switch-root {
+  @apply relative inline-flex h-[22px] w-[38px] shrink-0 cursor-pointer items-center rounded-full bg-gray-300 transition-colors duration-200 ease-in-out focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 dark:bg-gray-600 dark:focus-visible:ring-offset-gray-800;
+}
+.switch-root[data-state='checked'] {
+  @apply bg-primary;
+}
+.switch-thumb {
+  @apply pointer-events-none inline-block h-[18px] w-[18px] translate-x-0.5 transform rounded-full bg-white shadow-sm ring-0 transition duration-200 ease-in-out;
+}
+.switch-thumb[data-state='checked'] {
+  @apply translate-x-[18px];
+}
+
+.slider {
+  @apply relative flex h-10 w-full cursor-pointer items-center select-none;
+}
+/* All of it fades, the knob too, so that a slider that is off looks off in both themes. */
+.slider[data-disabled] {
+  @apply pointer-events-none opacity-40;
+}
+.slider > span:nth-child(1) {
+  @apply relative h-1 grow rounded-full bg-border;
+}
+.slider > span:nth-child(1) > span:nth-child(1) {
+  @apply absolute h-full rounded-full bg-primary;
+}
+.slider > span:nth-child(2) {
+  @apply block h-[18px] w-[18px] cursor-pointer rounded-full border border-gray-300 bg-white shadow-[0_1px_3px_rgb(0_0_0/0.25)] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring dark:border-transparent;
+}
+
+/* A finger needs 44 pixels. */
+html.phone .slider > span:nth-child(2)::before {
+  content: '';
+  @apply absolute -inset-3;
+}
+/* The whole row turns the switch on and off. */
+html.phone .switch-root {
+  @apply static;
+}
+html.phone .switch-root::before {
+  content: '';
+  @apply absolute inset-0;
+}
+/* Only the knob moves the slider, so that a finger that scrolls the page over it changes nothing. */
+html.phone .slider {
+  @apply pointer-events-none;
+}
+html.phone .slider:not([data-disabled]) > span:nth-child(2) {
+  @apply pointer-events-auto touch-none;
+}
+
+/* What is behind a window over the page. */
+.window-overlay[data-state='open'] {
+  @apply animate-in duration-200 ease-out fade-in-0;
+}
+.window-overlay[data-state='closed'] {
+  @apply animate-out duration-150 ease-in fade-out-0;
+  /* The next touch is for the page already. Radix sets it on the element. */
+  pointer-events: none !important;
+}
+
+/*
+ * A sheet of a phone comes up a little and leaves the same way. It moves with `translate`, because a finger that pulls it
+ * down has moved it with `transform`.
+ */
+.sheet[data-state='open'] {
+  animation: sheet-in 200ms ease-out;
+}
+.sheet[data-state='closed'] {
+  animation: sheet-out 150ms ease-in forwards;
+  /* The keyboard below it can be used at once. */
+  pointer-events: none !important;
+}
+/* Radix takes it away at once with all that is in it, unless it has an animation of its own to wait for. */
+.dialog-layer[data-state='closed'] {
+  animation: dialog-layer-stay 200ms;
+}
+@keyframes dialog-layer-stay {
+  to {
+    visibility: visible;
+  }
+}
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    translate: 0 var(--sheet-way, 2rem);
+  }
+}
+@keyframes sheet-out {
+  to {
+    opacity: 0;
+    translate: 0 var(--sheet-way, 2rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sheet {
+    --sheet-way: 0px;
+  }
+}

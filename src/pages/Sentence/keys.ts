@@ -32,7 +32,7 @@ const SHIFTED_DIGITS = ')!@#$%^&*('
  */
 export function getCharacter(event: KeyboardEvent): string {
   const isTaken = event.keyCode === 229 || event.isComposing || event.key === 'Process'
-  if (!isTaken) return event.key.length === 1 ? FULL_WIDTH[event.key] ?? straightenQuotes(event.key) : ''
+  if (!isTaken) return event.key.length === 1 ? (FULL_WIDTH[event.key] ?? straightenQuotes(event.key)) : ''
 
   const { code, shiftKey } = event
   if (/^Key[A-Z]$/.test(code)) return shiftKey ? code[3] : code[3].toLowerCase()

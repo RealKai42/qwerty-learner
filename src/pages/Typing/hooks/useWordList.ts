@@ -80,8 +80,8 @@ export function useWordList(): UseWordListResult {
       newWords = isOwnDict
         ? wordList.filter(({ chapter }) => chapter === currentChapter)
         : section
-        ? wordList.slice(section.start, section.end)
-        : wordList.slice(currentChapter * CHAPTER_LENGTH, (currentChapter + 1) * CHAPTER_LENGTH)
+          ? wordList.slice(section.start, section.end)
+          : wordList.slice(currentChapter * CHAPTER_LENGTH, (currentChapter + 1) * CHAPTER_LENGTH)
     } else {
       newWords = []
     }

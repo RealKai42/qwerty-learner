@@ -1,0 +1,180 @@
+@theme {
+  /* Without the blue tint of the default gray, surfaces stay neutral in both themes. */
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f3f3f5;
+  --color-gray-200: #e6e6ea;
+  --color-gray-300: #d0d0d6;
+  --color-gray-400: #9b9ba4;
+  --color-gray-500: #6b6b75;
+  --color-gray-600: #4b4b54;
+  --color-gray-700: #3a3a3f;
+  --color-gray-800: #242427;
+  --color-gray-900: #191919;
+  --color-gray-950: #111111;
+
+  /* Written as sRGB. The defaults of Tailwind 4 are a little more vivid, and the indigo of the site would change. */
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-200: #fde68a;
+  --color-amber-300: #fcd34d;
+  --color-amber-400: #fbbf24;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-700: #b45309;
+  --color-amber-800: #92400e;
+  --color-amber-900: #78350f;
+  --color-amber-950: #451a03;
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-200: #bfdbfe;
+  --color-blue-300: #93c5fd;
+  --color-blue-400: #60a5fa;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+  --color-blue-800: #1e40af;
+  --color-blue-900: #1e3a8a;
+  --color-blue-950: #172554;
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-200: #bbf7d0;
+  --color-green-300: #86efac;
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  --color-green-700: #15803d;
+  --color-green-800: #166534;
+  --color-green-900: #14532d;
+  --color-green-950: #052e16;
+  --color-indigo-50: #eef2ff;
+  --color-indigo-100: #e0e7ff;
+  --color-indigo-200: #c7d2fe;
+  --color-indigo-300: #a5b4fc;
+  --color-indigo-400: #818cf8;
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-700: #4338ca;
+  --color-indigo-800: #3730a3;
+  --color-indigo-900: #312e81;
+  --color-indigo-950: #1e1b4b;
+  --color-red-50: #fef2f2;
+  --color-red-100: #fee2e2;
+  --color-red-200: #fecaca;
+  --color-red-300: #fca5a5;
+  --color-red-400: #f87171;
+  --color-red-500: #ef4444;
+  --color-red-600: #dc2626;
+  --color-red-700: #b91c1c;
+  --color-red-800: #991b1b;
+  --color-red-900: #7f1d1d;
+  --color-red-950: #450a0a;
+  --color-neutral-400: #a3a3a3;
+  --color-purple-600: #9333ea;
+  --color-purple-700: #7e22ce;
+  --color-sky-400: #38bdf8;
+  --color-sky-600: #0284c7;
+  --color-zinc-900: #18181b;
+
+  /* In rem, as in Tailwind 3. A ratio would change the lines of an element that also sets a size of its own, like `text-sm text-[15px]`. */
+  --text-xs--line-height: 1rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl--line-height: 2rem;
+  --text-3xl--line-height: 2.25rem;
+  --text-4xl--line-height: 2.5rem;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif,
+    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+  --breakpoint-dic3: 68.75rem;
+  --breakpoint-dic4: 90rem;
+
+  /* Shows which row the user comes back to. */
+  @keyframes rowBack {
+    0%,
+    30% {
+      background-color: rgb(156 163 175 / 0.2);
+    }
+  }
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+@theme inline {
+  /* The edges of a phone, see `index.css`. */
+  --spacing-gutter: var(--gutter);
+  --spacing-column: var(--column);
+}
+
+@custom-variant dark (&:is(.dark *));
+/* Also where the browser says that there is no pointer: some buttons only come on show under it. */
+@custom-variant hover (&:hover);
+
+/* The site of a phone. `src/index.tsx` sets the class. */
+@custom-variant phone (html.phone &);
+/* A phone that lies on its side, see `useIsLow`. */
+@custom-variant low (@media (orientation: landscape) and (max-height: 480px));
+/* Not even all of the lines above the keys fit at their usual size there. */
+@custom-variant tight (@media (orientation: landscape) and (max-height: 339px));
+/* A page that is wider than a phone that is held upright. */
+@custom-variant wide (@media (min-width: 600px));
+/* The dialog for a donation on a computer. On a phone, it is always the narrow one. */
+@custom-variant big {
+  @media (min-width: 850px) {
+    html:not(.phone) & {
+      @slot;
+    }
+  }
+}
+@custom-variant small {
+  @media (max-width: 849.98px) {
+    @slot;
+  }
+  html.phone & {
+    @slot;
+  }
+}
+
+/* A phone has these sizes of text only: 22, 17, 15, 13 and 12, which is for the source of an example. */
+@utility text-xs {
+  html.phone & {
+    font-size: 13px;
+    line-height: 18px;
+  }
+}
+@utility text-sm {
+  html.phone & {
+    font-size: 15px;
+    line-height: 21px;
+  }
+}
+@utility text-base {
+  html.phone & {
+    font-size: 17px;
+    line-height: 24px;
+  }
+}
+@utility text-lg {
+  html.phone & {
+    font-size: 17px;
+    line-height: 24px;
+  }
+}
+@utility text-xl {
+  html.phone & {
+    font-size: 22px;
+    line-height: 28px;
+  }
+}
+@utility text-2xl {
+  html.phone & {
+    font-size: 22px;
+    line-height: 28px;
+  }
+}
