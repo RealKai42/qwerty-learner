@@ -77,7 +77,11 @@ export default function EntryList({ name, entries, language, removeText, getRemo
         </>
       )}
 
-      <div role="status" className="pointer-events-none absolute inset-x-0 bottom-14 flex justify-center">
+      {/* On a phone, over the line of the main button. */}
+      <div
+        role="status"
+        className="pointer-events-none absolute inset-x-0 bottom-14 flex justify-center phone:bottom-[calc(89px+env(safe-area-inset-bottom))]"
+      >
         {removed && <UndoToast text={getRemovedText(removed.name)} onUndo={undo} />}
       </div>
     </>
