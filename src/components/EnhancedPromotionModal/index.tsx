@@ -71,9 +71,9 @@ const EnhancedPromotionModal: React.FC = () => {
               leaveFrom="opacity-100 translate-y-0 sm:scale-100"
               leaveTo="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
             >
-              <Dialog.Panel className="dark:via-gray-850 relative transform overflow-hidden rounded-2xl border border-blue-200 bg-linear-to-br from-white via-blue-50 to-indigo-100 p-0 text-left shadow-2xl transition-all dark:border-gray-700 dark:from-gray-800 dark:to-gray-900 sm:my-8 sm:w-full sm:max-w-xl">
+              <Dialog.Panel className="dark:via-gray-850 relative transform overflow-hidden rounded-2xl border border-blue-200 bg-linear-to-br from-white via-blue-50 to-indigo-100 p-0 text-left shadow-2xl transition-all sm:my-8 sm:w-full sm:max-w-xl dark:border-gray-700 dark:from-gray-800 dark:to-gray-900">
                 {/* Header with close button */}
-                <div className="absolute right-4 top-4 z-10">
+                <div className="absolute top-4 right-4 z-10">
                   <button
                     type="button"
                     onClick={handleDismiss}
@@ -85,7 +85,7 @@ const EnhancedPromotionModal: React.FC = () => {
                 </div>
 
                 {/* Content */}
-                <div className="px-8 pb-8 pt-10">
+                <div className="px-8 pt-10 pb-8">
                   {/* Icon and title */}
                   <div className="mb-6 text-center">
                     <div className="mx-auto mb-4 flex h-20 w-20 animate-pulse items-center justify-center rounded-full bg-linear-to-r from-blue-500 to-purple-600 shadow-lg">
@@ -111,25 +111,25 @@ const EnhancedPromotionModal: React.FC = () => {
                       <h4 className="mb-3 font-semibold text-gray-900 dark:text-white">🚀 专业功能</h4>
                       <ul className="space-y-2.5">
                         <li className="flex items-start">
-                          <span className="mr-2 mt-0.5 text-blue-500">•</span>
+                          <span className="mt-0.5 mr-2 text-blue-500">•</span>
                           <span>
                             <strong>AI 智能词库</strong> - 一键上传，智能生成释义和词性，打造专属自定义词库
                           </span>
                         </li>
                         <li className="flex items-start">
-                          <span className="mr-2 mt-0.5 text-blue-500">•</span>
+                          <span className="mt-0.5 mr-2 text-blue-500">•</span>
                           <span>
                             <strong>文章练习</strong> - 自定义文章内容，提升实战能力
                           </span>
                         </li>
                         <li className="flex items-start">
-                          <span className="mr-2 mt-0.5 text-blue-500">•</span>
+                          <span className="mt-0.5 mr-2 text-blue-500">•</span>
                           <span>
                             <strong>云端同步</strong> - 多设备练习记录、错题库同步
                           </span>
                         </li>
                         <li className="flex items-start">
-                          <span className="mr-2 mt-0.5 text-blue-500">•</span>
+                          <span className="mt-0.5 mr-2 text-blue-500">•</span>
                           <span>
                             <strong>词典选择</strong> - 更多丰富的专业词库
                           </span>
@@ -150,7 +150,7 @@ const EnhancedPromotionModal: React.FC = () => {
                     <button
                       type="button"
                       onClick={handleTryNow}
-                      className="w-full transform rounded-lg bg-linear-to-r from-blue-500 to-purple-600 px-8 py-4 text-lg font-bold text-white shadow-lg transition-all duration-200 hover:scale-105 hover:from-blue-600 hover:to-purple-700 hover:shadow-xl focus:outline-hidden focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                      className="w-full transform rounded-lg bg-linear-to-r from-blue-500 to-purple-600 px-8 py-4 text-lg font-bold text-white shadow-lg transition-all duration-200 hover:scale-105 hover:from-blue-600 hover:to-purple-700 hover:shadow-xl focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:outline-hidden"
                     >
                       🚀 立即体验 QwertyLearner.ai
                     </button>

@@ -94,7 +94,7 @@ export default function Analysis() {
         !isEmpty && (
           <nav
             aria-label={t('analysis.title')}
-            className="flex phone:-mx-1 phone:min-w-0 phone:flex-1 phone:gap-1 phone:overflow-x-auto phone:scrollbar-none"
+            className="flex phone:-mx-1 phone:min-w-0 phone:flex-1 phone:scrollbar-none phone:gap-1 phone:overflow-x-auto"
           >
             {groups.map((group) => (
               <button
@@ -102,7 +102,7 @@ export default function Analysis() {
                 type="button"
                 aria-current={isPhone && group === shownGroup ? 'true' : undefined}
                 onClick={() => showGroup(group)}
-                className="h-8 whitespace-nowrap rounded-md px-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:h-11 phone:min-w-11 phone:px-0 dark:text-gray-300 dark:hover:bg-gray-800"
+                className="h-8 rounded-md px-2.5 text-sm whitespace-nowrap text-gray-600 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-300 dark:hover:bg-gray-800 phone:h-11 phone:min-w-11 phone:px-0"
               >
                 {isPhone ? (
                   <span className={toPill(group === shownGroup)}>{t(`analysis.groups.${group}`)}</span>
@@ -150,7 +150,7 @@ export default function Analysis() {
               ref={scrollRef}
               onScroll={isPhone ? followScroll : undefined}
               tabIndex={-1}
-              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-y-auto overflow-x-hidden border-t border-gray-200 px-3 outline-hidden phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column dark:divide-gray-700 dark:border-gray-700`}
+              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 mt-5 flex-1 divide-y divide-gray-200 overflow-x-hidden overflow-y-auto border-t border-gray-200 px-3 outline-hidden dark:divide-gray-700 dark:border-gray-700 phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column`}
             >
               <YearReviewBand days={stats.days} />
               {has.words && <WordsSection stats={stats} today={today} />}

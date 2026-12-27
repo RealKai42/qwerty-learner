@@ -74,7 +74,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide }: ExampleProps)
       {example && (
         <div data-testid="example" className={`group relative text-center ${isTextSelectable ? 'select-text' : ''}`}>
           <ExampleText example={example} word={word.name} showTrans={showTrans} isWordHidden={isWordHidden} />
-          <div className="absolute -right-10 -top-0.5 opacity-0 transition-opacity focus-within:opacity-100 group-hover:opacity-100 [@media(hover:none)]:opacity-100">
+          <div className="absolute -top-0.5 -right-10 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100 [@media(hover:none)]:opacity-100">
             {/* Reaches over the gap, so that the pointer can get to the button. */}
             <span aria-hidden="true" className="absolute inset-y-0 -left-3 w-3" />
             <button type="button" onClick={onHide} aria-label={t('example.hide')} title={t('example.hide')} className={ICON_BUTTON}>
@@ -97,11 +97,11 @@ export function ExampleText({ example, word, showTrans, isWordHidden }: ExampleT
         key={example.en}
         lang="en"
         translate="no"
-        className="text-[0.95em] leading-normal text-gray-600 phone:text-[1em] dark:text-gray-300"
+        className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300 phone:text-[1em]"
       >
         <Sentence example={example} word={word} isWordHidden={isWordHidden} />
       </p>
-      <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 phone:text-[0.867em] dark:text-gray-400">
+      <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 dark:text-gray-400 phone:text-[0.867em]">
         {showTrans && <span className="mr-2.5">{example.zh}</span>}
         <Source example={example} />
       </p>
@@ -136,7 +136,7 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
           : t('example.aiDetail')
       }
       placement="bottom"
-      className="inline-block whitespace-nowrap text-xs phone:text-[12px]!"
+      className="inline-block text-xs whitespace-nowrap phone:text-[12px]!"
     >
       {tatoeba ? (
         <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>

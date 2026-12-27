@@ -175,7 +175,7 @@ function Preview({ draft, onChange, onStart }: PreviewProps) {
             key={row}
             lang="en"
             translate="no"
-            className={`wrap-break-word border-b border-gray-100 py-1.5 last:border-0 dark:border-gray-800 ${
+            className={`border-b border-gray-100 py-1.5 wrap-break-word last:border-0 dark:border-gray-800 ${
               clutter.has(row) ? 'text-gray-400 dark:text-gray-500' : 'text-gray-900 dark:text-gray-100'
             }`}
           >

@@ -66,7 +66,7 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
         stage={selectedStage}
         getTip={(word) => ({ title: word.word, word, detail: t(`analysis.stageDetail.${getStage(word)}`) })}
       />
-      <div className="-ml-2 mt-3 flex flex-wrap gap-1">
+      <div className="mt-3 -ml-2 flex flex-wrap gap-1">
         {STAGES.map((stage) => (
           <button
             key={stage}
@@ -74,11 +74,11 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
             aria-pressed={stage === selectedStage}
             data-tip={t(`analysis.stageDetail.${stage}`)}
             onClick={() => setSelectedStage((old) => (old === stage ? undefined : stage))}
-            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-gray-600 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-gray-100 phone:h-11 dark:text-gray-300 dark:hover:bg-gray-800 dark:aria-pressed:bg-gray-800"
+            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-gray-600 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800 dark:aria-pressed:bg-gray-800 phone:h-11"
           >
             <span className="h-2.5 w-2.5 rounded-full" style={{ background: `var(--stage-${stage})` }} />
             {t(`analysis.stage.${stage}`)}
-            <span className="font-medium tabular-nums text-gray-900 dark:text-gray-100">{formatNumber(counts[stage])}</span>
+            <span className="font-medium text-gray-900 tabular-nums dark:text-gray-100">{formatNumber(counts[stage])}</span>
           </button>
         ))}
       </div>

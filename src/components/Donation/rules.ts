@@ -195,8 +195,7 @@ export function findScenes(stats: PracticeStats, chapter: ChapterResult): Invite
 }
 
 export type InviteDecision =
-  | { scene: InviteScene }
-  | { reason: 'new' | 'skipped' | 'muted' | 'supported' | 'interval' | 'noScene'; days?: number }
+  { scene: InviteScene } | { reason: 'new' | 'skipped' | 'muted' | 'supported' | 'interval' | 'noScene'; days?: number }
 
 /** Decides if the results lead to an invitation, and to which one. */
 export function chooseInvite(stats: PracticeStats, chapter: ChapterResult, history: DonationHistory, now: number): InviteDecision {
@@ -214,7 +213,7 @@ export function chooseInvite(stats: PracticeStats, chapter: ChapterResult, histo
   if (history.lastShownAt) {
     const interval = lastSupport
       ? RULES.supporterIntervalDays
-      : RULES.intervals.find(({ dismissals }) => history.dismissals >= dismissals)?.days ?? 3
+      : (RULES.intervals.find(({ dismissals }) => history.dismissals >= dismissals)?.days ?? 3)
     const daysLeft = interval - daysBetween(history.lastShownAt, now)
     if (daysLeft > 0) return { reason: 'interval', days: daysLeft }
   }

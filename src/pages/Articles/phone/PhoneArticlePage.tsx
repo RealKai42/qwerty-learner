@@ -59,12 +59,12 @@ export default function PhoneArticlePage({ id }: { id: string }) {
   const place = !article
     ? undefined
     : !isTyping
-    ? { detail: t('article.others') }
-    : !isWhole
-    ? { detail: practice?.label }
-    : hasParts
-    ? toPlace('part', article.starts.filter((start) => start <= index).length, article.starts.length)
-    : toPlace('line', index + 1, article.lines.length)
+      ? { detail: t('article.others') }
+      : !isWhole
+        ? { detail: practice?.label }
+        : hasParts
+          ? toPlace('part', article.starts.filter((start) => start <= index).length, article.starts.length)
+          : toPlace('line', index + 1, article.lines.length)
 
   function toPlace(kind: 'part' | 'line', number: number, total: number) {
     return {
@@ -174,7 +174,7 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
         isWhole &&
         heading && (
           <>
-            <h1 translate="no" className="wrap-break-word text-[17px] font-semibold leading-snug text-gray-900 dark:text-gray-100">
+            <h1 translate="no" className="text-[17px] leading-snug font-semibold wrap-break-word text-gray-900 dark:text-gray-100">
               {heading}
             </h1>
             {library && <p className="text-[13px] text-gray-500 dark:text-gray-400">{getByline(library, i18n.language === 'en')}</p>}

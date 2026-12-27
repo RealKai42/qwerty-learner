@@ -239,13 +239,13 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       }}
     >
       <DialogTitle className="sr-only">{t(article ? 'article.edit.title' : 'article.paste.title')}</DialogTitle>
-      <div className="flex shrink-0 items-center gap-2 py-4 pl-12 pr-14">
-        <div className="relative min-w-0 flex-1 text-xl font-semibold leading-8">
+      <div className="flex shrink-0 items-center gap-2 py-4 pr-14 pl-12">
+        <div className="relative min-w-0 flex-1 text-xl leading-8 font-semibold">
           <input
             value={name}
             maxLength={MAX_NAME_LENGTH}
             aria-label={t('article.name')}
-            className="peer block w-full truncate border-0 bg-transparent p-0 text-xl font-semibold leading-8 text-gray-900 focus:outline-hidden focus:ring-0 dark:text-gray-100"
+            className="peer block w-full truncate border-0 bg-transparent p-0 text-xl leading-8 font-semibold text-gray-900 focus:ring-0 focus:outline-hidden dark:text-gray-100"
             onChange={(e) => keep({ ...draftRef.current, name: e.target.value })}
           />
           {/* A placeholder that changes would end the undo of the browser with each letter. */}
@@ -261,7 +261,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       </div>
 
       {(infos.length > 0 || canCompare || message) && !isEmpty && (
-        <div className="flex shrink-0 items-center gap-4 pb-3 pl-12 pr-6 text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+        <div className="flex shrink-0 items-center gap-4 pr-6 pb-3 pl-12 text-[13px] leading-5 text-gray-500 dark:text-gray-400">
           <p role="status" className="min-w-0 flex-1">
             {message && (
               <>
@@ -301,7 +301,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       )}
 
       {clutter.size > 0 && view === 'text' && (
-        <div className="mx-6 mb-2 flex shrink-0 items-center gap-4 rounded-lg bg-gray-100 py-2 pl-6 pr-4 text-[13px] text-gray-700 dark:bg-gray-900 dark:text-gray-200">
+        <div className="mx-6 mb-2 flex shrink-0 items-center gap-4 rounded-lg bg-gray-100 py-2 pr-4 pl-6 text-[13px] text-gray-700 dark:bg-gray-900 dark:text-gray-200">
           <span className="min-w-0 flex-1">{t('article.paste.clutter', { total: clutter.size })}</span>
           <button
             type="button"
@@ -333,7 +333,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
 
       <div data-scroll className="relative min-h-0 flex-1 overflow-y-auto border-t border-gray-100 pt-2 dark:border-gray-700">
         {isEmpty && (
-          <div className="pointer-events-none absolute inset-x-0 top-3 pl-12 pr-6 text-[15px] leading-7 text-gray-500 dark:text-gray-400">
+          <div className="pointer-events-none absolute inset-x-0 top-3 pr-6 pl-12 text-[15px] leading-7 text-gray-500 dark:text-gray-400">
             {hasNothing ? (
               <p role="alert" className="text-red-600 dark:text-red-400">
                 {t('article.box.nothing')}
@@ -352,8 +352,8 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
         {view === 'original' && original && <Original original={original} lines={lines} />}
       </div>
 
-      <div className="flex shrink-0 items-center gap-3 border-t border-gray-100 py-3 pl-12 pr-6 dark:border-gray-700">
-        <p className="min-w-0 flex-1 truncate text-[13px] tabular-nums text-gray-500 dark:text-gray-400">
+      <div className="flex shrink-0 items-center gap-3 border-t border-gray-100 py-3 pr-6 pl-12 dark:border-gray-700">
+        <p className="min-w-0 flex-1 truncate text-[13px] text-gray-500 tabular-nums dark:text-gray-400">
           {lines.length > 0 &&
             [
               t('article.paste.size', { words: wordCount.toLocaleString(), sentences: lines.length.toLocaleString() }),
@@ -382,7 +382,7 @@ function Original({ original, lines }: { original: string; lines: CleanLine[] })
   const { t } = useTranslation()
   const parts = useMemo(() => compareWithOriginal(original.slice(0, MAX_COMPARED_LENGTH), lines), [original, lines])
   return (
-    <div className="whitespace-pre-wrap wrap-break-word px-12 pb-6 pt-1 text-[15px] leading-7 text-gray-900 dark:text-gray-100">
+    <div className="px-12 pt-1 pb-6 text-[15px] leading-7 wrap-break-word whitespace-pre-wrap text-gray-900 dark:text-gray-100">
       {parts.map(({ text, isRemoved }, index) =>
         isRemoved ? (
           <s key={index} className="text-gray-400 decoration-gray-300 dark:text-gray-500 dark:decoration-gray-600">

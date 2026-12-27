@@ -15,9 +15,7 @@ let hasEnoughDays = false
 async function readHasEnoughDays(): Promise<boolean> {
   const days = await findDays(
     async (from, before) =>
-      (
-        await db.wordRecords.where('timeStamp').between(from, before, true, false).limit(1).keys()
-      )[0] as number | undefined,
+      (await db.wordRecords.where('timeStamp').between(from, before, true, false).limit(1).keys())[0] as number | undefined,
     MIN_REVIEW_DAYS,
   )
   if (days.size >= MIN_REVIEW_DAYS) return true

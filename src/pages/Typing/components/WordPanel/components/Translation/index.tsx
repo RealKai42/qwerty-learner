@@ -42,7 +42,7 @@ function Translation({ word, trans, showTrans = true, onHoverChange }: Translati
   return (
     <div
       ref={ref}
-      className={`flex items-center justify-center  pb-4 pt-5`}
+      className={`flex items-center justify-center pt-5 pb-4`}
       onMouseEnter={() => onHoverChange?.(true)}
       onMouseLeave={() => onHoverChange?.(false)}
     >

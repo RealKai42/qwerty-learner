@@ -24,7 +24,7 @@ export default function RemarkRing({ value, name, percentage = 0 }: RemarkRingPr
         )}
       </svg>
       <dt className="text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-      <dd className="text-xl font-medium tabular-nums text-gray-800 dark:text-gray-100">{value}</dd>
+      <dd className="text-xl font-medium text-gray-800 tabular-nums dark:text-gray-100">{value}</dd>
     </div>
   )
 }

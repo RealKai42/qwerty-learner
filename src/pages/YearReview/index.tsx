@@ -163,7 +163,7 @@ function Pictures({ posters, assets, now, onClose }: { posters: Poster[]; assets
           onClick={onClose}
           aria-label={t('common.close')}
           title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
-          className="absolute right-5 top-4 flex h-10 w-10 items-center justify-center rounded-lg hover:bg-(--quiet) focus:outline-hidden focus-visible:ring-2 focus-visible:ring-current"
+          className="absolute top-4 right-5 flex h-10 w-10 items-center justify-center rounded-lg hover:bg-(--quiet) focus:outline-hidden focus-visible:ring-2 focus-visible:ring-current"
         >
           <IconX className="h-5 w-5" />
         </button>
@@ -200,7 +200,7 @@ function Pictures({ posters, assets, now, onClose }: { posters: Poster[]; assets
             </>
           )}
         </p>
-        <div className="mb-7 mt-3 flex shrink-0 gap-2.5">
+        <div className="mt-3 mb-7 flex shrink-0 gap-2.5">
           {/* The buttons stay in their places, so that a click after the other goes through all pictures. */}
           <button type="button" className={QUIET} disabled={index === 0} onClick={act(() => go(-1))}>
             {t('yearReview.previous')}

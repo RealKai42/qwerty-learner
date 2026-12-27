@@ -151,9 +151,9 @@ function List({ data, onOpen }: ListProps) {
           ? rows[isSearching ? 1 : 0]
           : undefined
         : !isDown && (at === 0 || (isSearching && at === 1))
-        ? search
-        : // From anywhere else, the first article is next.
-          rows[Math.max(0, at) + (isDown ? 1 : -1)]
+          ? search
+          : // From anywhere else, the first article is next.
+            rows[Math.max(0, at) + (isDown ? 1 : -1)]
     event.preventDefault()
     next?.focus()
     if (next === rows[0]) listRef.current?.closest('[data-scroll]')?.scrollTo({ top: 0 })
@@ -188,7 +188,7 @@ function List({ data, onOpen }: ListProps) {
     <span className="min-w-0 flex-1">
       <span
         translate={item.text ? 'no' : undefined}
-        className="block truncate text-[15px] font-medium leading-6 text-gray-900 dark:text-gray-100"
+        className="block truncate text-[15px] leading-6 font-medium text-gray-900 dark:text-gray-100"
       >
         {item.name}
       </span>
@@ -226,7 +226,7 @@ function List({ data, onOpen }: ListProps) {
           {library && (
             <span
               data-testid="place"
-              className={`shrink-0 whitespace-nowrap text-[13px] tabular-nums ${
+              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${
                 isPlaceShown ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
               }`}
             >

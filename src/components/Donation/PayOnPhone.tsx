@@ -78,7 +78,7 @@ export default function PayOnPhone({ amount, codes, onAction }: PayOnPhoneProps)
               }}
             />
           </div>
-          {showsUrl && <p className="mt-2 select-all break-all">{SUPPORT_URL}</p>}
+          {showsUrl && <p className="mt-2 break-all select-all">{SUPPORT_URL}</p>}
           <p className="mt-4">{t('donate.phone.scan')}</p>
         </div>
         {codes}

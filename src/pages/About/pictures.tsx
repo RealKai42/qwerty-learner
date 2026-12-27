@@ -15,7 +15,7 @@ const PICTURE_TITLE = 'text-[19px] font-medium leading-snug text-gray-900 dark:t
 
 function Note({ children }: { children: string }) {
   return (
-    <p className="flex items-center justify-center gap-2 rounded-xl bg-indigo-50 px-1.5 py-2.5 text-[13px] font-medium text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200 min-[360px]:text-[14.5px] lg:text-base">
+    <p className="flex items-center justify-center gap-2 rounded-xl bg-indigo-50 px-1.5 py-2.5 text-[13px] font-medium text-indigo-700 min-[360px]:text-[14.5px] lg:text-base dark:bg-indigo-500/20 dark:text-indigo-200">
       <IconHeart className="h-[1.2em] w-[1.2em] shrink-0" />
       {children}
     </p>
@@ -27,7 +27,7 @@ type WordPictureProps = { word: ReactNode; phonetic: ReactNode; translation: str
 function WordPicture({ word, phonetic, translation, children }: WordPictureProps) {
   return (
     <div className="w-full py-3.5 text-center">
-      <p className="break-all font-mono text-[min(12vw,46px)] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-[42px] lg:text-[54px]">
+      <p className="font-mono text-[min(12vw,46px)] leading-tight tracking-wide break-all text-gray-600 md:text-[42px] lg:text-[54px] dark:text-gray-200">
         {word}
       </p>
       <div className="mt-2.5 flex flex-wrap justify-center gap-x-6 gap-y-1 text-base text-gray-500 dark:text-gray-400">{phonetic}</div>
@@ -65,9 +65,11 @@ export function RetypePicture() {
       {attempts.map(({ label, word }) => (
         <li
           key={label}
-          className="flex items-center justify-between rounded-[14px] border border-gray-200 bg-white px-[18px] py-3.5 text-sm text-gray-500 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 md:px-6 md:py-5 md:text-[15px]"
+          className="flex items-center justify-between rounded-[14px] border border-gray-200 bg-white px-[18px] py-3.5 text-sm text-gray-500 md:px-6 md:py-5 md:text-[15px] dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400"
         >
-          <span className="font-mono text-[29px] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-4xl md:leading-10">{word}</span>
+          <span className="font-mono text-[29px] leading-tight tracking-wide text-gray-600 md:text-4xl md:leading-10 dark:text-gray-200">
+            {word}
+          </span>
           {label}
         </li>
       ))}
@@ -131,17 +133,17 @@ const REVIEWS_DONE = 3
 
 export function ReviewPicture() {
   return (
-    <div className={`${PICTURE} px-3.5 pb-3.5 pt-5 text-center lg:p-6`}>
+    <div className={`${PICTURE} px-3.5 pt-5 pb-3.5 text-center lg:p-6`}>
       <p className={PICTURE_TITLE}>今日复习</p>
       <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">今天练了 20 词 · 连续 17 天</p>
-      <ol className="my-5 grid grid-cols-6 text-xs text-gray-500 dark:text-gray-400 min-[360px]:text-sm lg:my-6">
+      <ol className="my-5 grid grid-cols-6 text-xs text-gray-500 min-[360px]:text-sm lg:my-6 dark:text-gray-400">
         {REVIEW_INTERVALS.map((days, index) => {
           const isDone = index < REVIEWS_DONE
           return (
             <li key={days} className={`relative ${isDone ? 'text-gray-900 dark:text-gray-100' : ''}`}>
               {index > 0 && (
                 <span
-                  className={`absolute right-1/2 top-3.5 h-0.5 w-full ${
+                  className={`absolute top-3.5 right-1/2 h-0.5 w-full ${
                     isDone ? 'bg-indigo-600 dark:bg-indigo-500' : 'bg-indigo-200 dark:bg-gray-600'
                   }`}
                 />
@@ -175,11 +177,11 @@ const MISTAKES = [
 export function MistakesPicture() {
   return (
     <ul
-      className={`${PICTURE} divide-y divide-gray-200 px-3 py-1 text-[12.5px] text-gray-600 dark:divide-gray-700 dark:text-gray-300 min-[360px]:px-4 min-[360px]:text-sm lg:px-6 lg:py-1.5 lg:text-[15px]`}
+      className={`${PICTURE} divide-y divide-gray-200 px-3 py-1 text-[12.5px] text-gray-600 min-[360px]:px-4 min-[360px]:text-sm lg:px-6 lg:py-1.5 lg:text-[15px] dark:divide-gray-700 dark:text-gray-300`}
     >
       {MISTAKES.map(({ word, translation, count }) => (
-        <li key={word} className="flex items-center gap-2 whitespace-nowrap py-3 lg:gap-3">
-          <span className="min-w-[78px] shrink-0 font-mono text-[13.5px] text-gray-900 dark:text-gray-100 min-[360px]:min-w-[104px] min-[360px]:text-base lg:min-w-[128px] lg:text-lg">
+        <li key={word} className="flex items-center gap-2 py-3 whitespace-nowrap lg:gap-3">
+          <span className="min-w-[78px] shrink-0 font-mono text-[13.5px] text-gray-900 min-[360px]:min-w-[104px] min-[360px]:text-base lg:min-w-[128px] lg:text-lg dark:text-gray-100">
             {word}
           </span>
           <span className="min-w-0 flex-1 truncate">{translation}</span>
@@ -192,7 +194,7 @@ export function MistakesPicture() {
 
 export function ResultPicture() {
   return (
-    <div className={`${PICTURE} px-3 pb-3.5 pt-5 text-center lg:p-6`}>
+    <div className={`${PICTURE} px-3 pt-5 pb-3.5 text-center lg:p-6`}>
       <p className={PICTURE_TITLE}>CET-4 第 1 章</p>
       <dl className="my-4 flex justify-center gap-2 [--panel-height:14.25rem] min-[360px]:[--panel-height:18rem] lg:my-5 lg:gap-4 lg:[--panel-height:22.5rem] max-[359px]:[&_dd]:text-base!">
         <RemarkRing value="97%" name="正确率" percentage={97} />
@@ -226,9 +228,9 @@ const HEAT_DAYS = HEAT_WEEKS.join('').replace(/0/g, '').length
 
 export function HeatmapPicture() {
   return (
-    <div className={`${PICTURE} px-3.5 pb-3.5 pt-5 lg:p-6`}>
+    <div className={`${PICTURE} px-3.5 pt-5 pb-3.5 lg:p-6`}>
       <p className={PICTURE_TITLE}>一共练了 {HEAT_DAYS} 天</p>
-      <svg className="mb-3 mt-[18px] w-full" viewBox="0 0 327 102" aria-hidden>
+      <svg className="mt-[18px] mb-3 w-full" viewBox="0 0 327 102" aria-hidden>
         {HEAT_WEEKS.map((levels, day) =>
           levels
             .split('')
@@ -263,7 +265,7 @@ export function SentencePicture() {
   return (
     <div className={`${PICTURE} px-5 py-6 text-center md:px-7 md:py-8`}>
       <p className="text-[13px] text-gray-500 dark:text-gray-400">possess · vt. 占用，拥有</p>
-      <p className="mt-3 font-mono text-[19px] leading-relaxed text-gray-400 dark:text-gray-500 md:text-[22px]">
+      <p className="mt-3 font-mono text-[19px] leading-relaxed text-gray-400 md:text-[22px] dark:text-gray-500">
         <span className={CORRECT}>He possesses a great tal</span>
         <span className="border-l-2 border-indigo-500">ent</span> for music.
       </p>
@@ -277,7 +279,7 @@ export function ArticlePicture() {
     <div className={`${PICTURE} px-5 py-5 md:px-7 md:py-6`}>
       <p className={PICTURE_TITLE}>The Fox and the Grapes</p>
       <p className="mt-0.5 text-[13px] text-gray-500 dark:text-gray-400">狐狸和葡萄 · 寓言 · 116 词</p>
-      <p className="mt-4 font-mono text-[15px] leading-[1.75] text-gray-400 dark:text-gray-500 md:text-base md:leading-[1.75]">
+      <p className="mt-4 font-mono text-[15px] leading-[1.75] text-gray-400 md:text-base md:leading-[1.75] dark:text-gray-500">
         <span className={CORRECT}>
           One hot summer&apos;s day a Fox was strolling through an orchard till he came to a bunch of Grapes just ripening on a vine which
           had been trained

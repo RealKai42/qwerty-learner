@@ -24,11 +24,11 @@ export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: 
                   onClick={onClose}
                   aria-label={t('common.closeDialog')}
                   title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
-                  className={`absolute right-4 top-4 ${ICON_BUTTON}`}
+                  className={`absolute top-4 right-4 ${ICON_BUTTON}`}
                 >
                   <IconX className="h-5 w-5" />
                 </button>
-                <Dialog.Title as="h3" className="text-center text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-200">
+                <Dialog.Title as="h3" className="text-center text-[17px] leading-6 font-semibold text-gray-900 dark:text-gray-200">
                   {t('header.fingerPositionTitle')}
                 </Dialog.Title>
                 {/* The hands in the picture fade into white, so it keeps a white ground in the dark. */}

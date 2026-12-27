@@ -125,7 +125,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
-      <div ref={neighboursRef} className="flex h-20 w-full shrink-0 grow-0 justify-between pl-16 pr-6 pt-5 lg:pl-24 lg:pr-10">
+      <div ref={neighboursRef} className="flex h-20 w-full shrink-0 grow-0 justify-between pt-5 pr-6 pl-16 lg:pr-10 lg:pl-24">
         {isShowPrevAndNextWord && isTyping && (
           <>
             <PrevAndNextWord type="prev" />
@@ -140,7 +140,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             {!isTyping && (
               <div className="absolute flex h-full w-full justify-center">
                 <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-xs dark:bg-gray-900/60">
-                  <p className="w-full select-none text-center text-lg text-gray-600 dark:text-gray-200">
+                  <p className="w-full text-center text-lg text-gray-600 select-none dark:text-gray-200">
                     {t(hasStarted ? 'practice.continue' : 'practice.start')}
                   </p>
                 </div>
@@ -192,7 +192,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           {isExampleJustHidden && <UndoToast text={t('example.hidden')} onUndo={() => toggleExample(true)} />}
         </div>
       </div>
-      <Progress className={`mb-6 mt-auto ${isTyping ? 'opacity-100' : 'opacity-0'}`} />
+      <Progress className={`mt-auto mb-6 ${isTyping ? 'opacity-100' : 'opacity-0'}`} />
     </div>
   )
 }

@@ -58,15 +58,15 @@ export default function WeChatStep({ amount, onClose, onDrawn, onSaved, others }
     saving === 'press'
       ? 'donate.phone.stepPress'
       : saving === 'saved'
-      ? 'donate.phone.stepSaved'
-      : opensMenu
-      ? 'donate.phone.stepSaveInMenu'
-      : 'donate.phone.stepSave'
+        ? 'donate.phone.stepSaved'
+        : opensMenu
+          ? 'donate.phone.stepSaveInMenu'
+          : 'donate.phone.stepSave'
   return (
     <>
       <SheetHeader title={isCustom ? t('donate.phone.payWithWeChat') : t('donate.phone.weChatTitle', { amount })} onClose={onClose} />
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-gutter pt-2 low:flex low:gap-6">
-        <div className="mx-auto w-[min(13.25rem,38dvh)] shrink-0 overflow-hidden rounded-2xl border border-gray-200 bg-white low:mx-0 low:w-[min(12rem,50dvh)] dark:border-transparent">
+        <div className="mx-auto w-[min(13.25rem,38dvh)] shrink-0 overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-transparent low:mx-0 low:w-[min(12rem,50dvh)]">
           <div className="flex aspect-1210/1260 items-center justify-center">
             {code && (
               <img
@@ -80,13 +80,13 @@ export default function WeChatStep({ amount, onClose, onDrawn, onSaved, others }
               />
             )}
             {isFailed && (
-              <p role="alert" className="whitespace-pre-line px-4 text-center text-[15px] leading-[22px] text-gray-800">
+              <p role="alert" className="px-4 text-center text-[15px] leading-[22px] whitespace-pre-line text-gray-800">
                 {t('donate.phone.codeFailed')}
               </p>
             )}
           </div>
         </div>
-        <ol className="space-y-2.5 pb-1 pt-4 text-[15px] leading-[22px] text-gray-800 low:my-auto low:pt-0 dark:text-gray-200">
+        <ol className="space-y-2.5 pt-4 pb-1 text-[15px] leading-[22px] text-gray-800 dark:text-gray-200 low:my-auto low:pt-0">
           {[first, 'donate.phone.stepScan', 'donate.phone.stepReturn'].map((step, index) => (
             <li key={index} className="flex gap-2.5">
               <span
@@ -116,7 +116,7 @@ export default function WeChatStep({ amount, onClose, onDrawn, onSaved, others }
             {t('donate.phone.saveCode')}
           </button>
         )}
-        <div className="mt-1 flex justify-center gap-2 low:mt-0 low:gap-0 *:flex-1">{others}</div>
+        <div className="mt-1 flex justify-center gap-2 *:flex-1 low:mt-0 low:gap-0">{others}</div>
       </div>
     </>
   )

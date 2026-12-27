@@ -22,7 +22,7 @@ export default function PhoneFrame({ children, hasKeys = false }: PhoneFrameProp
   }, [])
 
   return (
-    <main className="fixed inset-0 flex h-dvh flex-col bg-white pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)] dark:bg-gray-900">
+    <main className="fixed inset-0 flex h-dvh flex-col bg-white pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] dark:bg-gray-900">
       {children}
       {isTooLow && (
         <div

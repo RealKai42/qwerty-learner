@@ -23,14 +23,14 @@ export default function VoiceSettings() {
       ? 'sentence.settings.readByWordOffline'
       : 'sentence.settings.readByWord'
     : voiceMode === 'unavailable'
-    ? 'sentence.settings.readAloudNoVoice'
-    : voiceMode === 'words'
-    ? isPhone
-      ? 'phone.voice.words'
-      : 'sentence.settings.readAloudWords'
-    : isPhone
-    ? 'phone.voice.sentence'
-    : 'sentence.settings.readBySentence'
+      ? 'sentence.settings.readAloudNoVoice'
+      : voiceMode === 'words'
+        ? isPhone
+          ? 'phone.voice.words'
+          : 'sentence.settings.readAloudWords'
+        : isPhone
+          ? 'phone.voice.sentence'
+          : 'sentence.settings.readBySentence'
 
   return (
     <>
@@ -40,8 +40,8 @@ export default function VoiceSettings() {
           isPhone
             ? t('phone.voice.listen')
             : pronounce
-            ? t('sentence.settings.readAloudHint', { key: formatHotkey(pronounce) })
-            : t('sentence.settings.readAloudHintNoKey')
+              ? t('sentence.settings.readAloudHint', { key: formatHotkey(pronounce) })
+              : t('sentence.settings.readAloudHintNoKey')
         }
         checked={isReadAloud}
         onChange={(isReadAloud) => setConfig((old) => ({ ...old, isReadAloud }))}

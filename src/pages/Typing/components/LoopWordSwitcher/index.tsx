@@ -43,7 +43,7 @@ export default function LoopWordSwitcher() {
             className="-mx-2 flex h-9 cursor-pointer items-center justify-between rounded-md px-2 text-[15px] text-gray-800 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
           >
             {getLoopName(t, times)}
-            <IconCheck className="hidden h-4 w-4 text-indigo-600 ui-checked:block dark:text-indigo-300" />
+            <IconCheck className="hidden h-4 w-4 text-indigo-600 dark:text-indigo-300 ui-checked:block" />
           </RadioGroup.Option>
         ))}
       </RadioGroup>

@@ -50,7 +50,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
         ref={meaningRef}
         onScroll={update}
         style={{ fontSize: 17 * scale }}
-        className={`min-h-0 overflow-y-auto overscroll-contain pb-2.5 pt-1 leading-snug text-gray-900 text-balance low:pb-1.5 tight:pb-0 tight:pt-0 dark:text-gray-100 ${
+        className={`min-h-0 overflow-y-auto overscroll-contain pt-1 pb-2.5 leading-snug text-balance text-gray-900 dark:text-gray-100 low:pb-1.5 tight:pt-0 tight:pb-0 ${
           hasMore ? 'mask-[linear-gradient(#000_calc(100%-34px),transparent)]' : ''
         }`}
       >

@@ -29,10 +29,7 @@ export default function DayDetail({ day, today, stats, articleNames }: DayDetail
   const mistakes = Array.from(stats?.mistakes ?? []).sort((a, b) => b[1] - a[1])
 
   return (
-    <div
-      role="status"
-      className="min-h-38 rounded-xl bg-gray-50 px-4 py-3.5 text-sm text-gray-600 dark:bg-gray-800 dark:text-gray-300"
-    >
+    <div role="status" className="min-h-38 rounded-xl bg-gray-50 px-4 py-3.5 text-sm text-gray-600 dark:bg-gray-800 dark:text-gray-300">
       <p className="text-[15px] font-semibold text-gray-900 dark:text-gray-100">
         {day === today ? t('analysis.day.today') : formatDay(day, today)}
       </p>

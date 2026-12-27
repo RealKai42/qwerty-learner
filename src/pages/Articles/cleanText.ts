@@ -122,7 +122,7 @@ const CHUNK_LENGTH = 3000
 
 function toChunks(row: string): string[] {
   const chunks: string[] = []
-  for (let rest = row; rest; ) {
+  for (let rest = row; rest;) {
     const space = rest.length > CHUNK_LENGTH ? rest.lastIndexOf(' ', CHUNK_LENGTH) : -1
     const end = rest.length <= CHUNK_LENGTH ? rest.length : space > 0 ? space + 1 : CHUNK_LENGTH
     chunks.push(rest.slice(0, end))
@@ -417,7 +417,7 @@ function splitLong(words: string[]): string[][] {
   let lastMark = words.length - 1
   while (lastMark >= 0 && !/[.!?,;:]["')]*$/.test(words[lastMark])) lastMark--
 
-  for (let start = 0; ; ) {
+  for (let start = 0; ;) {
     const length = words.length - start
     const max = lastMark >= start ? MAX_WORDS : MAX_BARE_WORDS
     if (length <= max) return keepSigns([...parts, words.slice(start)])

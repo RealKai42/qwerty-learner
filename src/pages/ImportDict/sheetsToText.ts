@@ -150,7 +150,7 @@ function readTable({ rows: sparse, merges }: Sheet): Table | undefined {
     // "word, 单词" is a word like any other. A head names more than the word, and has no meaning in it.
     return kinds.includes('word') && kinds.some((kind) => kind && kind !== 'word') && kinds.filter(Boolean).length >= cells.length / 2
   })
-  const headRow = headAt === undefined ? undefined : rows.get(headAt) ?? []
+  const headRow = headAt === undefined ? undefined : (rows.get(headAt) ?? [])
   const isHeading = (cells: string[]) => cells.filter(Boolean).length === 1 && HEAD.test(cells.find(Boolean) ?? '')
   // Above the head stands the title of the table, or that of the first group.
   let body = headAt === undefined ? numbers : numbers.filter((number) => number > headAt || isHeading(rows.get(number) ?? []))
@@ -162,9 +162,8 @@ function readTable({ rows: sparse, merges }: Sheet): Table | undefined {
       .map((number) => rows.get(number) ?? [])
       .filter((cells) => !isTitle(cells))
       .map((cells) => cells[column] ?? '')
-  const kinds = Array.from(
-    { length: width },
-    (_, column): Kind => (headRow ? getHeadKind(headRow[column] ?? '') ?? 'other' : guessKind(columnOf(column))),
+  const kinds = Array.from({ length: width }, (_, column): Kind =>
+    headRow ? (getHeadKind(headRow[column] ?? '') ?? 'other') : guessKind(columnOf(column)),
   )
   if (headRow) {
     leaveOutTranslations(kinds, headRow, (column) => {
@@ -176,7 +175,7 @@ function readTable({ rows: sparse, merges }: Sheet): Table | undefined {
   if (wordColumn < 0) return undefined
   // A head with other names: "动物", "叫声" above "cat", "meow".
   const first = headRow ? undefined : body.find((number) => !isTitle(rows.get(number) ?? []))
-  const firstCells = first === undefined ? [] : rows.get(first) ?? []
+  const firstCells = first === undefined ? [] : (rows.get(first) ?? [])
   // With a word in another column, the two can just be the wrong way round.
   if (first !== undefined && HAN.test(firstCells[wordColumn] ?? '') && !firstCells.some((cell) => /[A-Za-z]/.test(cell))) leftOut.add(first)
   if (!kinds.includes('meaning')) {

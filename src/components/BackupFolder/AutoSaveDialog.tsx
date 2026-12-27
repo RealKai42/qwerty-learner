@@ -30,12 +30,12 @@ export default function AutoSaveDialog() {
         <div className="fixed inset-0 overflow-y-auto">
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
-              <Dialog.Panel className="relative w-xl max-w-full rounded-xl bg-white px-7 pb-5 pt-6 text-left shadow-2xl dark:bg-gray-800">
+              <Dialog.Panel className="relative w-xl max-w-full rounded-xl bg-white px-7 pt-6 pb-5 text-left shadow-2xl dark:bg-gray-800">
                 <button
                   type="button"
                   onClick={close}
                   aria-label={t('common.closeDialog')}
-                  className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+                  className={`absolute top-3 right-3 ${ICON_BUTTON}`}
                 >
                   <IconX className="h-5 w-5" />
                 </button>

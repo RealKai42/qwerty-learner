@@ -132,7 +132,7 @@ const ResultScreen = () => {
 
   return (
     <div className="fixed inset-0 z-30 overflow-y-auto">
-      <div className="fixed inset-0 bg-indigo-50/80 backdrop-blur-[2px] animate-in fade-in duration-200 dark:bg-gray-900/80"></div>
+      <div className="fixed inset-0 animate-in bg-indigo-50/80 backdrop-blur-[2px] duration-200 fade-in dark:bg-gray-900/80"></div>
       <Transition
         show={true}
         appear
@@ -143,11 +143,11 @@ const ResultScreen = () => {
         <div className="relative flex min-h-screen items-center justify-center p-4">
           <section
             aria-label={t('result.label')}
-            className="relative w-full max-w-4xl rounded-3xl bg-white px-9 pb-9 pt-8 text-gray-900 shadow-2xl shadow-indigo-200/60 dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40 has-data-backup-line:[--line-below:3.5rem]"
+            className="relative w-full max-w-4xl rounded-3xl bg-white px-9 pt-8 pb-9 text-gray-900 shadow-2xl shadow-indigo-200/60 has-data-backup-line:[--line-below:3.5rem] dark:bg-gray-800 dark:text-gray-100 dark:shadow-black/40"
           >
             <button
               type="button"
-              className={`absolute right-5 top-5 ${ICON_BUTTON}`}
+              className={`absolute top-5 right-5 ${ICON_BUTTON}`}
               onClick={exit}
               aria-label={t('common.close')}
               title={isDailyReview ? t('common.close') : t(isReviewMode ? 'result.exitReview' : 'result.closeHint')}
@@ -191,7 +191,7 @@ const ResultScreen = () => {
                     <SummaryIcon className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
                   </div>
                 )}
-                <div className="flex min-h-12 shrink-0 items-center gap-3 bg-indigo-200 py-2 pl-5 pr-2.5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
+                <div className="flex min-h-12 shrink-0 items-center gap-3 bg-indigo-200 py-2 pr-2.5 pl-5 text-[15px] font-medium text-gray-700 dark:bg-indigo-500/30 dark:text-gray-100">
                   <p className="flex min-w-0 flex-1 items-center gap-2">
                     <SummaryIcon className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-300" />
                     <span className="flex flex-wrap items-baseline gap-x-2">
@@ -214,7 +214,7 @@ const ResultScreen = () => {
                     )}
                     <button
                       type="button"
-                      className={`ml-1 flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-white pl-2.5 pr-3 text-sm font-medium text-gray-800 shadow-xs transition-colors hover:text-amber-600 dark:bg-amber-400/10 dark:text-amber-100 dark:shadow-none dark:ring-1 dark:ring-inset dark:ring-amber-300/40 dark:hover:bg-amber-400/20 dark:hover:text-amber-50 ${FOCUS_RING}`}
+                      className={`ml-1 flex h-8 shrink-0 items-center gap-1.5 rounded-full bg-white pr-3 pl-2.5 text-sm font-medium whitespace-nowrap text-gray-800 shadow-xs transition-colors hover:text-amber-600 dark:bg-amber-400/10 dark:text-amber-100 dark:shadow-none dark:ring-1 dark:ring-amber-300/40 dark:ring-inset dark:hover:bg-amber-400/20 dark:hover:text-amber-50 ${FOCUS_RING}`}
                       onClick={(e) => {
                         recordOpenInfoPanelAction('donate', 'resultScreen')
                         setDonationDialog({ source: 'resultScreen' })

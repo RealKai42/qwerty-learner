@@ -211,7 +211,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
             value={name}
             maxLength={40}
             onChange={(event) => setName(event.target.value)}
-            className="h-9 w-full max-w-xs rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-hidden focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+            className="h-9 w-full max-w-xs rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:ring-2 focus:ring-indigo-400 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
           />
         </label>
         {hasGroups && (
@@ -236,7 +236,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
               type="button"
               aria-pressed={filter.kind === kind}
               onClick={() => chooseFilter(kind)}
-              className={`whitespace-nowrap rounded-md px-2.5 py-1 tabular-nums transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+              className={`rounded-md px-2.5 py-1 whitespace-nowrap tabular-nums transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 ${
                 filter.kind === kind
                   ? 'bg-indigo-50 font-medium text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200'
                   : 'text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800'
@@ -278,7 +278,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
         )}
       </div>
 
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pb-2 pt-3">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-3 pb-2">
         <button
           type="button"
           className={GHOST_BUTTON}
@@ -293,8 +293,8 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
           {isTooMany
             ? t('importDict.check.tooMany', { max: MAX_WORDS.toLocaleString(), count: counts.words })
             : saveState === 'failed'
-            ? t('importDict.check.saveFailed')
-            : ''}
+              ? t('importDict.check.saveFailed')
+              : ''}
         </span>
         <button type="button" className={PRIMARY_BUTTON} disabled={!canSave} onClick={save}>
           {saveState === 'saving' ? t('importDict.check.saving') : t('importDict.check.save', { count: counts.words })}
@@ -325,21 +325,21 @@ const Row = memo(function Row({ row, position, note, onChange, onNameDone }: Row
   const remark = note
     ? t(`importDict.check.note.${note}`)
     : isRemoved
-    ? ''
-    : typeof filled === 'string'
-    ? t('importDict.check.note.fromForm', { word: filled })
-    : filled
-    ? t('importDict.check.note.filled')
-    : !trans.trim()
-    ? t('importDict.check.note.noMeaning')
-    : ''
+      ? ''
+      : typeof filled === 'string'
+        ? t('importDict.check.note.fromForm', { word: filled })
+        : filled
+          ? t('importDict.check.note.filled')
+          : !trans.trim()
+            ? t('importDict.check.note.noMeaning')
+            : ''
 
   return (
     <li
-      className="absolute inset-x-0 flex items-center gap-1.5 border-b border-gray-100 pl-1 pr-1.5 dark:border-gray-800"
+      className="absolute inset-x-0 flex items-center gap-1.5 border-b border-gray-100 pr-1.5 pl-1 dark:border-gray-800"
       style={{ top: position * ROW_HEIGHT, height: ROW_HEIGHT }}
     >
-      <span className="w-12 shrink-0 pr-1 text-right text-xs tabular-nums text-gray-400 dark:text-gray-500">{key + 1}</span>
+      <span className="w-12 shrink-0 pr-1 text-right text-xs text-gray-400 tabular-nums dark:text-gray-500">{key + 1}</span>
       <input
         value={name}
         disabled={isRemoved}

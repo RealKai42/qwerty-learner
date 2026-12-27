@@ -54,7 +54,7 @@ export default function StartPractice() {
   return (
     <>
       <CopyLinkButton className="h-[52px]! w-full rounded-xl! text-[17px]! font-semibold!" />
-      <p className="mt-2.5 select-all break-all text-[15px] text-gray-500 dark:text-gray-400">{SITE_URL}</p>
+      <p className="mt-2.5 text-[15px] break-all text-gray-500 select-all dark:text-gray-400">{SITE_URL}</p>
     </>
   )
 }

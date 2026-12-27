@@ -26,17 +26,17 @@ const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, childr
         <div className="fixed inset-0 overflow-y-auto">
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
-              <Dialog.Panel className="relative w-full max-w-md rounded-xl bg-white px-6 pb-6 pt-5 text-left shadow-2xl dark:bg-gray-800">
+              <Dialog.Panel className="relative w-full max-w-md rounded-xl bg-white px-6 pt-5 pb-6 text-left shadow-2xl dark:bg-gray-800">
                 <button
                   type="button"
                   onClick={() => onClose()}
                   aria-label={t('common.closeDialog')}
                   title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
-                  className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+                  className={`absolute top-3 right-3 ${ICON_BUTTON}`}
                 >
                   <IconX className="h-5 w-5" />
                 </button>
-                <Dialog.Title as="h3" className="pr-8 text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-100">
+                <Dialog.Title as="h3" className="pr-8 text-[17px] leading-6 font-semibold text-gray-900 dark:text-gray-100">
                   {title}
                 </Dialog.Title>
                 <div className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">{children}</div>

@@ -174,7 +174,7 @@ function Item({ Icon, text, badge, disabled, onClick }: ItemProps) {
       <Icon className="h-6 w-6 text-gray-500 dark:text-gray-400" />
       <span className="max-w-full truncate px-0.5">{text}</span>
       {!!badge && (
-        <span className="absolute left-1/2 top-1.5 ml-1.5 min-w-4.5 rounded-full bg-indigo-600 px-1 text-center text-[12px] font-semibold leading-4.5 text-white dark:bg-indigo-500">
+        <span className="absolute top-1.5 left-1/2 ml-1.5 min-w-4.5 rounded-full bg-indigo-600 px-1 text-center text-[12px] leading-4.5 font-semibold text-white dark:bg-indigo-500">
           {badge > 99 ? '99+' : badge}
         </span>
       )}

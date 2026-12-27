@@ -45,7 +45,7 @@ function SaveFailureNotice() {
   return (
     // Above the results, which cover the page. Between the previous and the next word.
     <div className="pointer-events-none fixed inset-x-0 top-14 z-40 flex justify-center px-4">
-      <div role="alert" className={`${PANEL} pointer-events-auto flex max-w-xl items-center gap-3 py-2.5 pl-4 pr-2`}>
+      <div role="alert" className={`${PANEL} pointer-events-auto flex max-w-xl items-center gap-3 py-2.5 pr-2 pl-4`}>
         <IconAlert className="h-5 w-5 shrink-0 text-amber-500" aria-hidden />
         <div className="text-sm">
           <p className="font-medium text-gray-900 dark:text-gray-100">

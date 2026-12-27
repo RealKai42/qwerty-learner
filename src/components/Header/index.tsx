@@ -14,7 +14,7 @@ const Header: React.FC<HeaderProps> = ({ renderBrand, children }) => {
   const brand = (
     <>
       <img src={logo} className="h-7 w-7" alt="" />
-      <span className="whitespace-nowrap text-[15px] font-semibold text-gray-900 dark:text-gray-100">Qwerty Learner</span>
+      <span className="text-[15px] font-semibold whitespace-nowrap text-gray-900 dark:text-gray-100">Qwerty Learner</span>
     </>
   )
 

@@ -119,7 +119,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
         </button>
         {/* Restart also starts practice, so the panel waits with the button. The padding joins the panel to the button, so that the pointer can move between them. */}
         {!isDisabled && (
-          <div className="invisible absolute right-0 top-full z-30 pt-1.5 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+          <div className="invisible absolute top-full right-0 z-30 pt-1.5 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
             <div className={`${PANEL} w-36 p-1.5 text-sm`}>
               <p className="flex items-center justify-between px-2.5 py-1.5 text-gray-500 dark:text-gray-400">
                 <span>{label}</span>

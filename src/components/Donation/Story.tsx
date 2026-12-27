@@ -129,7 +129,7 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
         />
         {!isShort && (
           <p
-            className={`mt-2 whitespace-pre-line text-[15px] leading-[1.7] text-gray-600 dark:text-gray-300 min-[850px]:mt-3 ${
+            className={`mt-2 text-[15px] leading-[1.7] whitespace-pre-line text-gray-600 min-[850px]:mt-3 dark:text-gray-300 ${
               isNight ? 'min-[850px]:text-white/80' : 'min-[850px]:text-[#3d3c66]'
             } ${hasReceipt ? 'min-[850px]:hidden' : ''}`}
           >
@@ -147,7 +147,7 @@ export function StoryTitle({ title, className }: StoryTitleProps) {
   return (
     <Dialog.Title
       // Chinese only breaks after a comma or a space. WebKit does not break after the comma by itself.
-      className={`break-keep font-semibold leading-[1.35] wrap-anywhere text-balance ${className}`}
+      className={`leading-[1.35] font-semibold text-balance wrap-anywhere break-keep ${className}`}
     >
       {title.split('，').map((part, index) => (
         <Fragment key={index}>
@@ -165,7 +165,7 @@ export function RunningDays({ className = '' }: { className?: string }) {
   const { t } = useTranslation()
   return (
     <p
-      className={`flex items-center gap-2.5 self-start whitespace-nowrap rounded-full bg-white py-1.5 pl-3.5 pr-4 text-sm font-medium tabular-nums text-gray-900 ${className}`}
+      className={`flex items-center gap-2.5 self-start rounded-full bg-white py-1.5 pr-4 pl-3.5 text-sm font-medium whitespace-nowrap text-gray-900 tabular-nums ${className}`}
     >
       <span aria-hidden className={`${styles.running} h-2.5 w-2.5 shrink-0 rounded-full bg-[#2EA66F]`} />
       {t('donate.reasons.server.running', { days: dayjs().diff(PROJECT_START, 'day') })}

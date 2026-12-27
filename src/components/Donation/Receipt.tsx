@@ -28,10 +28,10 @@ export default function Receipt({ words }: { words: number }) {
   return (
     <div className="mx-auto w-[264px] big:w-[228px] [&:lang(en)]:w-[336px] [&:lang(en)]:big:w-[228px]">
       <div className={`${styles.receipt} drop-shadow-[0_6px_10px_rgb(40_36_110/0.25)]`}>
-        <div className={`${styles.paper} bg-white px-5 pb-4 pt-3 text-gray-900 big:pb-5 big:pt-4`}>
+        <div className={`${styles.paper} bg-white px-5 pt-3 pb-4 text-gray-900 big:pt-4 big:pb-5`}>
           <div className="flex items-baseline justify-between gap-3 whitespace-nowrap big:block">
             <p className="text-[15px] font-semibold">Qwerty Learner</p>
-            <p className="flex justify-between text-[13px] tabular-nums text-gray-500 big:mt-0.5">
+            <p className="flex justify-between text-[13px] text-gray-500 tabular-nums big:mt-0.5">
               <span>{text('about')}</span>
               <span className="hidden big:inline [&:lang(en)]:hidden">{dayjs().format('YYYY.MM.DD')}</span>
             </p>
@@ -48,7 +48,7 @@ export default function Receipt({ words }: { words: number }) {
           </div>
           <p className="mt-2 flex items-baseline justify-between big:mt-2.5">
             <span className="text-sm font-medium">{text('total')}</span>
-            <span className="text-[26px] font-semibold tabular-nums leading-none">{text('free')}</span>
+            <span className="text-[26px] leading-none font-semibold tabular-nums">{text('free')}</span>
           </p>
           <p className="mt-2 hidden text-[13px] leading-5 text-gray-600 big:block">{text('note')}</p>
         </div>

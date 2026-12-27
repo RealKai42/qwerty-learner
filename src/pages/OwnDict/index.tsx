@@ -124,7 +124,7 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
           }}
           aria-label={t('ownDict.search')}
           placeholder={t('ownDict.search')}
-          className="h-9 w-48 rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-hidden focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+          className="h-9 w-48 rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 focus:ring-2 focus:ring-indigo-400 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
         />
       </div>
       <AddWord dictId={id} wordCount={rows.length} isTaken={isTaken} />
@@ -152,7 +152,7 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
           </ol>
         )}
       </div>
-      <div className="flex flex-wrap items-center gap-3 pb-2 pt-3">
+      <div className="flex flex-wrap items-center gap-3 pt-3 pb-2">
         <button type="button" className={GHOST_BUTTON} onClick={() => navigate('/gallery', { state: { ...nextPageState, shelfOf: id } })}>
           {t('ownDict.toGallery')}
         </button>
@@ -192,7 +192,7 @@ function NameField({ id, name }: { id: string; name: string }) {
         onChange={(event) => setText(event.target.value)}
         onBlur={save}
         onKeyDown={(event) => event.key === 'Enter' && !event.nativeEvent.isComposing && event.currentTarget.blur()}
-        className="h-9 w-full max-w-xs text-ellipsis rounded-md border border-gray-200 bg-white px-3 text-sm text-gray-900 focus:outline-hidden focus:ring-2 focus:ring-indigo-400 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+        className="h-9 w-full max-w-xs rounded-md border border-gray-200 bg-white px-3 text-sm text-ellipsis text-gray-900 focus:ring-2 focus:ring-indigo-400 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
       />
     </label>
   )

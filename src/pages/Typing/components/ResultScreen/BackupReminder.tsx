@@ -132,10 +132,10 @@ function Reminder({ className }: { className: string }) {
         {status === 'saved'
           ? t('result.autoDownloadOn')
           : status === 'failed'
-          ? t('settings.data.exportFailed')
-          : t(hasFolder ? 'result.backupReminderFolder' : IS_SAFARI ? 'result.backupReminderSafari' : 'result.backupReminder', {
-              total: count.toLocaleString(),
-            })}
+            ? t('settings.data.exportFailed')
+            : t(hasFolder ? 'result.backupReminderFolder' : IS_SAFARI ? 'result.backupReminderSafari' : 'result.backupReminder', {
+                total: count.toLocaleString(),
+              })}
       </span>
       {status !== 'saved' && (
         <>

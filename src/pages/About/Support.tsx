@@ -76,7 +76,7 @@ export function SupportHeaderButton() {
   return (
     <button
       type="button"
-      className={`h-11 whitespace-nowrap px-1 text-[15px] font-medium text-gray-700 dark:text-gray-200 ${TEXT_LINK}`}
+      className={`h-11 px-1 text-[15px] font-medium whitespace-nowrap text-gray-700 dark:text-gray-200 ${TEXT_LINK}`}
       onClick={() => openDonation()}
     >
       支持我们

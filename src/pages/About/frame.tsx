@@ -14,10 +14,10 @@ export function AboutHeader({ className, children }: PropsWithChildren<{ classNa
   return (
     // On a phone, the way to the practice stays in reach on the way down.
     <header
-      className={`flex h-14 items-center gap-2.5 bg-white dark:bg-gray-900 phone:sticky phone:top-0 phone:z-10 phone:h-[calc(3.5rem+env(safe-area-inset-top))] phone:pt-[env(safe-area-inset-top)] md:h-16 ${className}`}
+      className={`flex h-14 items-center gap-2.5 bg-white md:h-16 dark:bg-gray-900 phone:sticky phone:top-0 phone:z-10 phone:h-[calc(3.5rem+env(safe-area-inset-top))] phone:pt-[env(safe-area-inset-top)] ${className}`}
     >
       <img src={logo} className="h-[30px] w-[30px]" alt="" />
-      <span className="whitespace-nowrap font-semibold max-[350px]:phone:hidden">Qwerty Learner</span>
+      <span className="font-semibold whitespace-nowrap max-[350px]:phone:hidden">Qwerty Learner</span>
       <div className="-mr-2.5 ml-auto flex items-center gap-2 max-[340px]:gap-0 min-[601px]:mr-0">
         {children}
         {!isPhone && (
@@ -40,7 +40,7 @@ export function AboutHeader({ className, children }: PropsWithChildren<{ classNa
 export function AboutFooter({ className }: { className: string }) {
   const { t } = useTranslation()
   return (
-    <footer className="border-t border-gray-200 pb-8 pt-4 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
+    <footer className="border-t border-gray-200 pt-4 pb-8 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
       <div className={`flex flex-wrap items-center justify-center gap-x-6 md:justify-start ${className}`}>
         <a className={`py-2.5 ${TEXT_LINK}`} href={GITHUB_URL} target="_blank" rel="noreferrer">
           GitHub

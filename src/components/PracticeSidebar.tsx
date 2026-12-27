@@ -75,7 +75,7 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const seenReview = useAtomValue(seenReviewAtom)
 
   return (
-    <div className="absolute inset-y-0 left-0 z-20 flex w-12 flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 scrollbar-none lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
+    <div className="absolute inset-y-0 left-0 z-20 flex w-12 scrollbar-none flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
       <nav aria-label={t('sentence.switch.label')} className="flex w-full shrink-0 flex-col gap-1">
         {PRACTICES.map(({ name, path, Icon, preload }) => (
           <SidebarLink
@@ -87,8 +87,8 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
               pathname === path && !isInArticle
                 ? 'page'
                 : practicePath === path && (isInArticle || PRACTICE_SUBPAGES.includes(pathname))
-                ? 'true'
-                : undefined
+                  ? 'true'
+                  : undefined
             }
             preload={preload}
             // Back to the list, as Esc does, and not a second list in the history.
@@ -165,7 +165,7 @@ function SidebarLink({ to, Icon, text, label, current, isNew = false, state, pre
       className={`${ITEM} ${current ? ITEM_ON : ITEM_OFF}`}
     >
       {current && <SidebarMark path={to} />}
-      {isNew && <span aria-hidden="true" className="absolute left-[calc(50%+7px)] top-[7px] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
+      {isNew && <span aria-hidden="true" className="absolute top-[7px] left-[calc(50%+7px)] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
       <Icon className={`${ICON} ${current ? 'text-indigo-600 dark:text-indigo-300' : ''}`} />
       <span>{text}</span>
     </Link>

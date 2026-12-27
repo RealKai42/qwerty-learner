@@ -59,10 +59,10 @@ export default function StarCard() {
           <div className="mt-6 flex w-full flex-col items-center gap-4">
             <div className="flex max-w-full items-center text-sm">
               <div className="flex h-7 min-w-48 items-center justify-between rounded-full bg-gray-100 pl-5 text-black dark:bg-zinc-900 dark:text-white">
-                <div className="flex-0 min-w-0 overflow-hidden text-ellipsis whitespace-nowrap">{`${
+                <div className="min-w-0 flex-0 overflow-hidden text-ellipsis whitespace-nowrap">{`${
                   location.hostname
                 }${location.pathname.replace(/\/$/, '')}`}</div>
-                <IconStarOutline className="ml-4 mr-2 h-4 w-4 shrink-0 text-neutral-400" />
+                <IconStarOutline className="mr-2 ml-4 h-4 w-4 shrink-0 text-neutral-400" />
               </div>
               <div className="flex shrink-0 items-center">
                 <div className="ml-0.5">👈</div>
@@ -75,7 +75,7 @@ export default function StarCard() {
             </span>
           </div>
         ) : (
-          <div className="flex pb-0 pt-6">
+          <div className="flex pt-6 pb-0">
             <button
               className="rounded-lg bg-indigo-600 px-6 py-2 text-lg text-white transition-colors duration-300 focus:outline-hidden"
               type="button"
@@ -102,8 +102,8 @@ export default function StarCard() {
       leaveTo="translate-x-full -translate-y-full"
       className="fixed inset-0 z-30 hidden h-0 justify-center md:flex"
     >
-      <div className="fixed right-1 top-4 flex w-150 flex-col items-center justify-evenly rounded-2xl bg-white p-12 shadow-2xl dark:bg-gray-800">
-        <div className="absolute right-3 top-3 flex h-5 items-center">
+      <div className="fixed top-4 right-1 flex w-150 flex-col items-center justify-evenly rounded-2xl bg-white p-12 shadow-2xl dark:bg-gray-800">
+        <div className="absolute top-3 right-3 flex h-5 items-center">
           {isCounting && (
             <span className="mx-1.5 dark:text-gray-100">
               <span className="text-indigo-600">{countdown}s </span>

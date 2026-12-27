@@ -54,7 +54,7 @@ export default function RowDetail({ currentRowDetail, allRecords }: RowDetailPro
     <Dialog open={!!currentRowDetail} onOpenChange={(isOpen) => !isOpen && close()}>
       <DialogContent
         aria-describedby={undefined}
-        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl select-text flex-col items-center gap-0 overflow-y-auto rounded-xl! px-8 pb-5 pt-12"
+        className="flex max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl flex-col items-center gap-0 overflow-y-auto rounded-xl! px-8 pt-12 pb-5 select-text"
         onOpenAutoFocus={() => (openerRef.current = document.activeElement)}
         onCloseAutoFocus={(event) => {
           event.preventDefault()
@@ -111,7 +111,9 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
   return (
     <>
       {!isPhone && (
-        <p className="max-w-full wrap-break-word text-center font-mono text-4xl text-gray-900 dark:text-gray-100">{currentRowDetail.word}</p>
+        <p className="max-w-full text-center font-mono text-4xl wrap-break-word text-gray-900 dark:text-gray-100">
+          {currentRowDetail.word}
+        </p>
       )}
       <div className="mt-2 flex min-h-8 items-center gap-1.5 phone:mt-0">
         {word ? (
@@ -131,11 +133,11 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
         )}
       </div>
       {word && (
-        <p className="mt-2 text-center text-gray-700 phone:mt-1 phone:select-text phone:text-left dark:text-gray-200">
+        <p className="mt-2 text-center text-gray-700 dark:text-gray-200 phone:mt-1 phone:text-left phone:select-text">
           {word.trans.join('；')}
         </p>
       )}
-      <dl className="mt-8 grid w-full grid-cols-3 border-t border-gray-200 pt-5 phone:mt-5 dark:border-gray-700">
+      <dl className="mt-8 grid w-full grid-cols-3 border-t border-gray-200 pt-5 dark:border-gray-700 phone:mt-5">
         <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
         <Metric name={t('errorBook.practiceCount')} value={practiceCount ?? '–'} />
         <Metric name={t('errorBook.averageTime')} value={t('settings.advanced.seconds', { seconds: rowDetailData.time })} />
@@ -149,7 +151,7 @@ function Metric({ name, value }: { name: string; value: number | string }) {
   return (
     <div className="flex flex-col-reverse items-center">
       <dt className="mt-0.5 text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-      <dd className="text-xl font-semibold tabular-nums text-gray-900 dark:text-gray-100">{value}</dd>
+      <dd className="text-xl font-semibold text-gray-900 tabular-nums dark:text-gray-100">{value}</dd>
     </div>
   )
 }

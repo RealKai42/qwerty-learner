@@ -719,7 +719,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       <InputHandler updateInput={typeLetter} onImeText={showImeTipForAWhile} />
       <div
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
-        className="flex flex-col items-center justify-center pb-1 pt-4"
+        className="flex flex-col items-center justify-center pt-4 pb-1"
       >
         {['romaji', 'hapin'].includes(currentLanguage) && word.notation && <Notation notation={word.notation} />}
         <div
@@ -777,7 +777,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         // Placed below the translation by the word panel, so that the word does not move.
         <p
           role="status"
-          className="absolute left-1/2 top-full mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-gray-500 dark:text-gray-400"
+          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-gray-500 dark:text-gray-400"
         >
           {hint}
         </p>

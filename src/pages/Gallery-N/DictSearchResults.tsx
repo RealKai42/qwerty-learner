@@ -67,8 +67,8 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
     const knownNames = findKnownNames(query)
     const names = knownNames.length > 0 ? knownNames : t('gallery.search.examples').split('|')
     return (
-      <div className="flex flex-col items-center gap-2 px-4 pb-16 pt-20 text-center">
-        <p role="status" className="max-w-full wrap-break-word text-lg font-medium text-gray-700 dark:text-gray-200">
+      <div className="flex flex-col items-center gap-2 px-4 pt-20 pb-16 text-center">
+        <p role="status" className="max-w-full text-lg font-medium wrap-break-word text-gray-700 dark:text-gray-200">
           {t('gallery.search.noResults', { query: query.trim() })}
         </p>
         <p className="text-sm text-gray-500 dark:text-gray-400">
@@ -86,13 +86,13 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
   }
 
   return (
-    <div className="pb-6 pt-1">
+    <div className="pt-1 pb-6">
       <div className="flex items-center justify-between gap-4 text-[13px] text-gray-500 dark:text-gray-400">
         <p role="status">{t('gallery.search.count', { count: results.length })}</p>
         <p className="hidden sm:block">{t('gallery.search.keys')}</p>
       </div>
       {/* The arrow keys move between the cards, which are buttons themselves. */}
-      <div ref={ref} onKeyDown={onKeyDown} className="mt-3 grid grid-cols-2 gap-3 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3">
+      <div ref={ref} onKeyDown={onKeyDown} className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-3 phone:grid-cols-1 phone:gap-2">
         {results.map((dictionary, position) => (
           <DictionaryCard
             key={dictionary.id}

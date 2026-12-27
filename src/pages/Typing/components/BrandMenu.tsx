@@ -47,11 +47,11 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
           className={`${PANEL} z-40 w-80 p-1.5`}
           onCloseAutoFocus={(e) => returnFocusIfTabbed(e, triggerRef.current)}
         >
-          <DropdownMenu.Label className="px-2.5 pb-1 pt-2">
-            <p className="text-[15px] font-semibold leading-snug text-gray-900 dark:text-gray-100">
+          <DropdownMenu.Label className="px-2.5 pt-2 pb-1">
+            <p className="text-[15px] leading-snug font-semibold text-gray-900 dark:text-gray-100">
               <Slogan />
             </p>
-            <p className="mt-0.5 text-sm font-normal leading-relaxed text-gray-600 text-balance dark:text-gray-300">
+            <p className="mt-0.5 text-sm leading-relaxed font-normal text-balance text-gray-600 dark:text-gray-300">
               {t('about.freeFor', { days: dayjs().diff(PROJECT_START, 'day') })}
             </p>
           </DropdownMenu.Label>

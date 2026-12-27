@@ -51,7 +51,7 @@ function Keyboard({ keys, mode }: { keys: Map<string, KeyStat>; mode: Mode }) {
               <span
                 key={letter}
                 data-tip={`${name}\n${tip}`}
-                className={`relative flex aspect-square w-[9%] select-none items-center justify-center overflow-hidden rounded-md bg-gray-100 text-sm dark:bg-gray-800 ${
+                className={`relative flex aspect-square w-[9%] items-center justify-center overflow-hidden rounded-md bg-gray-100 text-sm select-none dark:bg-gray-800 ${
                   strength > 0.8 ? 'text-white dark:text-gray-900' : 'text-gray-900 dark:text-gray-100'
                 }`}
               >
@@ -160,8 +160,8 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
   const textsNote = hasKeys
     ? t(hasNoKeys ? 'analysis.keys.textsSince' : 'analysis.keys.withTexts')
     : hasNoKeys
-    ? t('analysis.keys.textsLater')
-    : ''
+      ? t('analysis.keys.textsLater')
+      : ''
   const [mode, setMode] = useState<Mode>('missRate')
   const { language } = useAtomValue(currentDictInfoAtom)
   const keys = useMemo(() => getKeyStats(stats), [stats])

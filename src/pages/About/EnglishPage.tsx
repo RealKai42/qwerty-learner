@@ -19,13 +19,13 @@ export default function EnglishAboutPage() {
   useLeaveWithEscape()
 
   return (
-    <div className="flex min-h-screen w-full select-text flex-col bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+    <div className="flex min-h-screen w-full flex-col bg-white text-gray-900 select-text dark:bg-gray-900 dark:text-gray-100">
       <AboutHeader className={WRAPPER} />
       <main className={`flex flex-1 flex-col justify-center gap-12 py-12 ${WRAPPER}`}>
         <section className="text-center">
           <img src={logo} className="mx-auto h-16 w-16" alt="" />
           <h1 className="mt-4 text-3xl font-bold md:text-5xl">Qwerty Learner</h1>
-          <p className="mb-7 mt-3 text-gray-600 text-balance dark:text-gray-300 md:text-lg">
+          <p className="mt-3 mb-7 text-balance text-gray-600 md:text-lg dark:text-gray-300">
             <Slogan />
           </p>
           <StartPractice />
@@ -34,7 +34,7 @@ export default function EnglishAboutPage() {
           {FEATURES.map(({ title, description }) => (
             <li key={title}>
               <h2 className="font-semibold">{title}</h2>
-              <p className="mt-1 text-sm text-gray-600 dark:text-gray-300 md:text-base">{description}</p>
+              <p className="mt-1 text-sm text-gray-600 md:text-base dark:text-gray-300">{description}</p>
             </li>
           ))}
         </ul>

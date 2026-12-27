@@ -75,7 +75,7 @@ export function ImportLink({ className }: { className: string }) {
   const state = useNextPageState()
   return (
     <Link to="/import-dict" state={state} className={className}>
-      <IconPlus className="-ml-0.5 mr-1 h-4 w-4" aria-hidden />
+      <IconPlus className="mr-1 -ml-0.5 h-4 w-4" aria-hidden />
       {t('gallery.import')}
     </Link>
   )
@@ -107,7 +107,7 @@ export default function MyDictionaries({ practices, currentDictId, onOpen }: MyD
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-3 phone:grid-cols-1 phone:gap-2">
         {dictionaries.map((dictionary) => (
           <DictionaryCard
             key={dictionary.id}

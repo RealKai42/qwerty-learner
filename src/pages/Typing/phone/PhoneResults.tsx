@@ -27,10 +27,10 @@ export default function PhoneResults() {
   const nextText = isReviewMode
     ? t('result.others')
     : isDailyReview && results.previous
-    ? t('dailyReview.continue', { name: results.previous.name })
-    : results.isLastChapter && results.listPage
-    ? t(results.listPage.back)
-    : t(results.isLastChapter ? 'result.otherDictionary' : 'result.next')
+      ? t('dailyReview.continue', { name: results.previous.name })
+      : results.isLastChapter && results.listPage
+        ? t(results.listPage.back)
+        : t(results.isLastChapter ? 'result.otherDictionary' : 'result.next')
 
   const others: { id: string; text: string; action: () => void }[] = [
     ...(canRepeat
@@ -53,7 +53,7 @@ export default function PhoneResults() {
       <section aria-label={t('result.label')} className={`flex min-h-0 flex-1 flex-col ${style.rise}`}>
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-5">
           <div className="flex items-start gap-2">
-            <h2 className="min-w-0 flex-1 text-[22px] font-semibold leading-snug text-gray-900 text-balance dark:text-gray-100">
+            <h2 className="min-w-0 flex-1 text-[22px] leading-snug font-semibold text-balance text-gray-900 dark:text-gray-100">
               <Phrases text={summary} />
             </h2>
             {canRepeat && <ShareButton className={PHONE_ICON_BUTTON} />}
@@ -83,7 +83,7 @@ export default function PhoneResults() {
               {listedWords.map(({ word, wrongCount, isPeeked }) => (
                 <li key={word.name} className="py-2.5">
                   <div className="flex flex-wrap items-baseline gap-x-2.5">
-                    <p className={`min-w-0 wrap-break-word font-mono text-[17px] leading-snug ${wrongCount > 0 ? UNTYPED : TYPED}`}>
+                    <p className={`min-w-0 font-mono text-[17px] leading-snug wrap-break-word ${wrongCount > 0 ? UNTYPED : TYPED}`}>
                       {word.name}
                     </p>
                     {(wrongCount > 0 || isPeeked) && (
@@ -101,7 +101,7 @@ export default function PhoneResults() {
           <BackupReminder className="mt-4" />
           <SupportButton />
         </div>
-        <div className="shrink-0 border-t border-gray-200 px-column pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
+        <div className="shrink-0 border-t border-gray-200 px-column pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] dark:border-gray-700">
           <div className="grid grid-cols-2 gap-2.5 low:flex low:*:flex-1">
             {others.map(({ id, text, action }, i) => (
               <button
@@ -145,7 +145,7 @@ function Number({ name, children }: { name: string; children: ReactNode }) {
   return (
     <div className="flex flex-col-reverse">
       <dt className="text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-      <dd className="text-[22px] font-semibold tabular-nums leading-tight text-gray-900 dark:text-gray-100">{children}</dd>
+      <dd className="text-[22px] leading-tight font-semibold text-gray-900 tabular-nums dark:text-gray-100">{children}</dd>
     </div>
   )
 }

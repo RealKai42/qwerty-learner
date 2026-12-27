@@ -1,6 +1,10 @@
 /* Well, TailwindCSS does’t have `text-shadow` classes. */
 .text-shadow {
-  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.16), 0 2px 4px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+  text-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.16),
+    0 2px 4px rgba(0, 0, 0, 0.12),
+    0 4px 8px rgba(0, 0, 0, 0.08),
+    0 2px 4px rgba(0, 0, 0, 0.04);
 }
 
 /*
@@ -23,7 +27,7 @@
 }
 
 .tooltip {
-  @apply whitespace-nowrap rounded-md bg-gray-800 px-2 py-1 text-xs text-white shadow-md dark:bg-gray-700 dark:text-gray-100;
+  @apply rounded-md bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-white shadow-md dark:bg-gray-700 dark:text-gray-100;
 }
 
 .switch-root {
@@ -40,7 +44,7 @@
 }
 
 .listbox-button {
-  @apply relative h-8 w-full cursor-pointer rounded-md border border-gray-200 bg-white pl-3 pr-9 text-left text-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-600 dark:bg-gray-700;
+  @apply relative h-8 w-full cursor-pointer rounded-md border border-gray-200 bg-white pr-9 pl-3 text-left text-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-600 dark:bg-gray-700;
 }
 .listbox-button span:nth-of-type(1) {
   @apply block truncate text-gray-800 dark:text-gray-100;
@@ -52,7 +56,7 @@
   @apply absolute mt-1 max-h-60 w-full overflow-auto rounded-lg border border-gray-200 bg-white p-1 text-sm shadow-lg focus:outline-hidden dark:border-gray-600 dark:bg-gray-700;
 }
 .listbox-options > li {
-  @apply relative cursor-pointer select-none rounded-md py-1.5 pl-8 pr-3 text-gray-700 ui-active:bg-gray-100 dark:text-gray-200 dark:ui-active:bg-gray-600;
+  @apply relative cursor-pointer rounded-md py-1.5 pr-3 pl-8 text-gray-700 select-none dark:text-gray-200 ui-active:bg-gray-100 dark:ui-active:bg-gray-600;
 }
 .listbox-options > li > span:first-child {
   @apply block truncate font-normal ui-selected:font-medium;
@@ -62,7 +66,7 @@
 }
 
 .slider {
-  @apply relative flex h-10 w-full cursor-pointer select-none items-center;
+  @apply relative flex h-10 w-full cursor-pointer items-center select-none;
 }
 /* All of it fades, the knob too, so that a slider that is off looks off in both themes. */
 .slider[data-disabled] {

@@ -44,7 +44,7 @@ type NumberItemProps = { value: ReactNode; name: string; isExtra?: boolean }
 function NumberItem({ value, name, isExtra = false }: NumberItemProps) {
   return (
     <span className={isExtra ? 'hidden md:inline' : undefined}>
-      <b className="mr-1 text-[17px] font-semibold text-gray-900 dark:text-gray-100 md:mr-1.5 md:text-[19px]">{value}</b>
+      <b className="mr-1 text-[17px] font-semibold text-gray-900 md:mr-1.5 md:text-[19px] dark:text-gray-100">{value}</b>
       {name}
     </span>
   )
@@ -68,12 +68,12 @@ export default function PracticeDemo() {
       role="img"
       aria-label="练习界面：左边是单词、句子、文章几种练习，屏幕中间是单词、音标和释义，打对的字母变成绿色，下面是时间、速度和正确率。"
       onClick={() => (isPhone ? navigate('/') : press())}
-      className="mt-9 flex min-h-[372px] cursor-default flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white text-center shadow-[0_24px_60px_-20px_rgb(49_46_129/0.22)] dark:border-gray-700 dark:bg-gray-900 dark:shadow-[0_24px_60px_-20px_rgb(0_0_0/0.6)] md:mt-16 md:min-h-[600px]"
+      className="mt-9 flex min-h-[372px] cursor-default flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white text-center shadow-[0_24px_60px_-20px_rgb(49_46_129/0.22)] md:mt-16 md:min-h-[600px] dark:border-gray-700 dark:bg-gray-900 dark:shadow-[0_24px_60px_-20px_rgb(0_0_0/0.6)]"
     >
-      <div className="flex min-h-[50px] items-center gap-3.5 px-3.5 text-sm text-gray-600 dark:text-gray-300 md:h-[60px] md:gap-5 md:px-5 md:text-[15px]">
+      <div className="flex min-h-[50px] items-center gap-3.5 px-3.5 text-sm text-gray-600 md:h-[60px] md:gap-5 md:px-5 md:text-[15px] dark:text-gray-300">
         <span className="flex items-center gap-2.5">
           <img src={logo} className="h-6 w-6 md:h-7 md:w-7" alt="" />
-          <b className="hidden whitespace-nowrap font-semibold text-gray-900 dark:text-gray-100 lg:inline">Qwerty Learner</b>
+          <b className="hidden font-semibold whitespace-nowrap text-gray-900 lg:inline dark:text-gray-100">Qwerty Learner</b>
         </span>
         {['CET-4', '第 1 章'].map((name) => (
           <span key={name} className="flex items-center gap-1.5 whitespace-nowrap max-[350px]:last-of-type:hidden">
@@ -101,12 +101,12 @@ export default function PracticeDemo() {
             <IconSettings />
           </div>
           {/* It would look as if a tap on it did something else. */}
-          {!isPhone && <div className="whitespace-nowrap rounded-md bg-gray-100 px-4 py-1 dark:bg-gray-800">暂停</div>}
+          {!isPhone && <div className="rounded-md bg-gray-100 px-4 py-1 whitespace-nowrap dark:bg-gray-800">暂停</div>}
         </div>
       </div>
 
       <div className="relative flex flex-1 flex-col">
-        <div className="absolute inset-y-0 left-0 hidden w-[76px] flex-col items-center gap-1 px-2 pt-2 text-xs leading-none text-gray-500 dark:text-gray-400 md:flex">
+        <div className="absolute inset-y-0 left-0 hidden w-[76px] flex-col items-center gap-1 px-2 pt-2 text-xs leading-none text-gray-500 md:flex dark:text-gray-400">
           {SIDEBAR.map((group, index) => (
             <Fragment key={index}>
               {index > 0 && <span className="my-1 h-px w-8 shrink-0 bg-gray-200 dark:bg-gray-700" />}
@@ -125,7 +125,7 @@ export default function PracticeDemo() {
           ))}
         </div>
 
-        <div className="hidden justify-between py-3.5 pl-[108px] pr-8 text-left text-sm text-gray-500 dark:text-gray-400 lg:flex">
+        <div className="hidden justify-between py-3.5 pr-8 pl-[108px] text-left text-sm text-gray-500 lg:flex dark:text-gray-400">
           <div className="flex items-center gap-3.5">
             <IconArrowLeft className="h-[22px] w-[22px]" />
             <p>
@@ -146,7 +146,7 @@ export default function PracticeDemo() {
           {/* Each mistake is a new element, so that the word shakes again. */}
           <p
             key={misses}
-            className={`break-all px-2 font-mono text-[min(12.5vw,58px)] leading-tight tracking-wide text-gray-600 dark:text-gray-200 md:text-[64px] ${
+            className={`px-2 font-mono text-[min(12.5vw,58px)] leading-tight tracking-wide break-all text-gray-600 md:text-[64px] dark:text-gray-200 ${
               misses ? wordStyles.wrong : ''
             }`}
           >
@@ -159,16 +159,16 @@ export default function PracticeDemo() {
             <IconBookmark className="hidden h-[19px] w-[19px] md:block" />
             <IconCircleCheck className="hidden h-[19px] w-[19px] md:block" />
           </p>
-          <p className="mt-3.5 text-[17px] text-gray-900 dark:text-gray-100 md:mt-5 md:text-[19px]">{word.translation}</p>
+          <p className="mt-3.5 text-[17px] text-gray-900 md:mt-5 md:text-[19px] dark:text-gray-100">{word.translation}</p>
         </div>
 
-        <div className="mx-auto h-1 w-[56%] overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700 md:w-[34%]">
+        <div className="mx-auto h-1 w-[56%] overflow-hidden rounded-full bg-gray-200 md:w-[34%] dark:bg-gray-700">
           <div
             className="h-full rounded-full bg-indigo-600 transition-[width] duration-300 motion-reduce:transition-none dark:bg-indigo-500"
             style={{ width: `${((wordIndex + typed / word.name.length) / DEMO_WORDS.length) * 100}%` }}
           />
         </div>
-        <div className="flex flex-wrap justify-center gap-x-3 whitespace-nowrap px-2 pb-5 pt-4 text-[13px] tabular-nums text-gray-500 dark:text-gray-400 min-[360px]:gap-x-6 md:gap-x-10 md:pb-7 md:pt-5 md:text-sm">
+        <div className="flex flex-wrap justify-center gap-x-3 px-2 pt-4 pb-5 text-[13px] whitespace-nowrap text-gray-500 tabular-nums min-[360px]:gap-x-6 md:gap-x-10 md:pt-5 md:pb-7 md:text-sm dark:text-gray-400">
           <NumberItem value={`00:${String(Math.floor(seconds)).padStart(2, '0')}`} name="时间" />
           <NumberItem value={letters + misses} name="输入数" isExtra />
           <NumberItem value={wpm} name="WPM" />

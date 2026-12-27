@@ -44,7 +44,7 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
       const own = trans.trim()
       await addCustomWord(dictId, {
         name: clean,
-        trans: own ? [own] : found?.word.trans ?? [],
+        trans: own ? [own] : (found?.word.trans ?? []),
         usphone: found && !found.from ? found.word.usphone : '',
         ukphone: found && !found.from ? found.word.ukphone : '',
       })

@@ -97,7 +97,7 @@ function placeRows(rows: Row[], timeOf: (row: Row) => number, { ids, times }: Cu
   const placed: { row: Row; id?: number }[] = []
   let position = 0
 
-  for (let start = 0; start < sorted.length; ) {
+  for (let start = 0; start < sorted.length;) {
     const time = timeOf(sorted[start])
     while (position < ids.length && times[position] <= time) position += 1
     if (position === ids.length) return [...placed, ...sorted.slice(start).map((row) => ({ row }))]

@@ -109,7 +109,7 @@ export function usePicture({ card, assets, getFileName, trackedStyle, isWaiting 
     }
   }, [shown, getFileName, trackedStyle, save])
 
-  const run = useCallback((action: Action) => ({ copy, save, share }[action]()), [copy, save, share])
+  const run = useCallback((action: Action) => ({ copy, save, share })[action](), [copy, save, share])
 
   useEffect(() => {
     if (!queued || !isReady) return

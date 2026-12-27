@@ -63,8 +63,8 @@ export function CopyLinkButton({
     result === 'copied'
       ? t('keyboard.copied')
       : result === 'failed'
-      ? t('keyboard.copyFailed')
-      : t(compact ? 'keyboard.copyShort' : 'keyboard.copyLink')
+        ? t('keyboard.copyFailed')
+        : t(compact ? 'keyboard.copyShort' : 'keyboard.copyLink')
   const Icon = result === 'copied' ? IconCheck : IconCopy
 
   return (
@@ -91,7 +91,7 @@ export default function CopyLink({ children }: PropsWithChildren) {
         <CopyLinkButton />
         {children}
       </div>
-      <span className="select-all break-all text-sm text-gray-500 dark:text-gray-400">{SITE_URL}</span>
+      <span className="text-sm break-all text-gray-500 select-all dark:text-gray-400">{SITE_URL}</span>
     </div>
   )
 }

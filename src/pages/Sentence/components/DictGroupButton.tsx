@@ -34,7 +34,7 @@ export default function DictGroupButton({ dictionary, book, group, seen, onChang
     <div className="flex min-w-0 items-center">
       <Tooltip content={t('header.switchDictionary')} placement="bottom" className="min-w-0">
         <NavLink className={CHIP} to="/gallery" state={nextPageState}>
-          <span className="flex min-w-0 max-w-36 whitespace-pre lg:max-w-[16rem]">
+          <span className="flex max-w-36 min-w-0 whitespace-pre lg:max-w-[16rem]">
             <span className="min-w-0 truncate">{set}</span>
             {volume && <span className="shrink-0">{volume}</span>}
             {note && <span className="hidden min-w-0 shrink-99 truncate md:block">{note}</span>}

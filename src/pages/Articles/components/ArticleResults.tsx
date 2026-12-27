@@ -38,22 +38,22 @@ export default function ArticleResults(props: ArticleResultsProps) {
   return (
     <div className="scroll-fade flex w-full flex-1 overflow-y-auto px-16">
       <section aria-label={t('result.label')} className="m-auto w-full max-w-2xl py-6">
-        <h2 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{title}</h2>
+        <h2 className="text-[26px] leading-9 font-semibold text-gray-900 dark:text-gray-100">{title}</h2>
         <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{place}</p>
         {facts.length > 0 && (
           <dl className="mt-6 flex gap-9">
             {facts.map(({ value, name, before }) => (
               <div key={name} className="flex flex-col">
                 <dt className="order-2 text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-                <dd className="order-1 text-[26px] font-semibold tabular-nums leading-9 text-gray-900 dark:text-gray-100">{value}</dd>
-                {before && <dd className="order-3 text-[13px] tabular-nums text-gray-500 dark:text-gray-400">{before}</dd>}
+                <dd className="order-1 text-[26px] leading-9 font-semibold text-gray-900 tabular-nums dark:text-gray-100">{value}</dd>
+                {before && <dd className="order-3 text-[13px] text-gray-500 tabular-nums dark:text-gray-400">{before}</dd>}
               </div>
             ))}
           </dl>
         )}
         {troubleWords.length > 0 && (
           <>
-            <h3 className="mb-2.5 mt-7 text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('sentence.result.trouble')}</h3>
+            <h3 className="mt-7 mb-2.5 text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('sentence.result.trouble')}</h3>
             <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-2.5">
               {troubleWords.slice(0, MAX_TROUBLE_WORDS).map((word) => (
                 <TroubleWordCard key={word.word} {...word} />

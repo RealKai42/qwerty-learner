@@ -7,6 +7,6 @@ export const getCopySpeedName = ({ from }: TextStats['sentenceCopy'], t: TFuncti
     from === 'phone'
       ? 'analysis.texts.copySpeedOnPhone'
       : from === 'computer'
-      ? 'analysis.texts.copySpeedOnComputer'
-      : 'analysis.texts.copySpeed',
+        ? 'analysis.texts.copySpeedOnComputer'
+        : 'analysis.texts.copySpeed',
   )

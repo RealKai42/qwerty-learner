@@ -73,7 +73,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
         />
         {isAway && <AwayButton onClick={comeBack} />}
       </div>
-      <div className="flex w-full shrink-0 flex-col items-center gap-4 pb-5 pt-3">
+      <div className="flex w-full shrink-0 flex-col items-center gap-4 pt-3 pb-5">
         <ArticleDots
           article={article}
           indexes={partIndexes}

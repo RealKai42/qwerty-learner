@@ -69,7 +69,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
         value={position.tab}
         onChange={(tab: number) => onChangePosition({ tab, shelf: 0 })}
         aria-label={t('gallery.tabs')}
-        className="flex w-full gap-5 overflow-x-auto border-b border-gray-200 scrollbar-none dark:border-gray-700 lg:gap-6"
+        className="flex w-full scrollbar-none gap-5 overflow-x-auto border-b border-gray-200 lg:gap-6 dark:border-gray-700"
       >
         {arrangedTabs.map(({ name, icon }, index) => {
           const Icon = ICONS[icon]
@@ -78,7 +78,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
               key={name}
               value={index}
               className={({ checked }) =>
-                `flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap border-b-2 pb-2.5 pt-1 text-[15px] transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 phone:py-3 ${
+                `flex shrink-0 cursor-pointer items-center gap-1.5 border-b-2 pt-1 pb-2.5 text-[15px] whitespace-nowrap transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-inset phone:py-3 ${
                   checked
                     ? 'border-indigo-600 font-medium text-gray-900 dark:border-indigo-400 dark:text-gray-100'
                     : 'border-transparent text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
@@ -100,7 +100,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
         <RadioGroup.Option
           value={MY_TAB}
           className={({ checked }) =>
-            `flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap border-b-2 pb-2.5 pt-1 text-[15px] transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 phone:py-3 ${
+            `flex shrink-0 cursor-pointer items-center gap-1.5 border-b-2 pt-1 pb-2.5 text-[15px] whitespace-nowrap transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-inset phone:py-3 ${
               checked
                 ? 'border-indigo-600 font-medium text-gray-900 dark:border-indigo-400 dark:text-gray-100'
                 : 'border-transparent text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100'
@@ -125,14 +125,14 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
           value={position.shelf}
           onChange={(shelf: number) => onChangePosition({ ...position, shelf })}
           aria-label={t('gallery.shelves')}
-          className="-mx-2.5 mt-4 flex flex-wrap gap-1 scrollbar-none phone:mt-2 phone:flex-nowrap phone:overflow-x-auto"
+          className="-mx-2.5 mt-4 flex scrollbar-none flex-wrap gap-1 phone:mt-2 phone:flex-nowrap phone:overflow-x-auto"
         >
           {shelves.map(({ name }, index) => (
             <RadioGroup.Option
               key={name}
               value={index}
               className={({ checked }) =>
-                `cursor-pointer whitespace-nowrap rounded-md px-2.5 py-1 text-sm transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:py-3 ${
+                `cursor-pointer rounded-md px-2.5 py-1 text-sm whitespace-nowrap transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:py-3 ${
                   checked
                     ? 'bg-indigo-50 font-medium text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200'
                     : 'text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800'
@@ -182,7 +182,7 @@ function ShelfContent({ shelf: { hint, blocks }, practices, currentDictId, onOpe
           ) : (
             <div
               key={block.dictionaries[0].id}
-              className="grid grid-cols-2 gap-3 py-3 first:pt-0 phone:grid-cols-1 phone:gap-2 lg:grid-cols-3"
+              className="grid grid-cols-2 gap-3 py-3 first:pt-0 lg:grid-cols-3 phone:grid-cols-1 phone:gap-2"
             >
               {block.dictionaries
                 .filter(({ id }) => isListed(id, practices, currentDictId))

@@ -129,12 +129,12 @@ export default function PictureDialog<T extends string>({
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
               <Dialog.Panel
-                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-gutter phone:pt-12 dark:bg-gray-800"
+                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pt-8 pb-3 shadow-2xl dark:bg-gray-800 phone:px-gutter phone:pt-12"
                 onKeyDown={onKeyDown}
               >
                 <Dialog.Title className="sr-only">{title}</Dialog.Title>
                 <button
-                  className={`absolute right-3 top-3 ${ICON_BUTTON}`}
+                  className={`absolute top-3 right-3 ${ICON_BUTTON}`}
                   type="button"
                   onClick={onClose}
                   aria-label={t('common.closeDialog')}
@@ -144,7 +144,7 @@ export default function PictureDialog<T extends string>({
                 </button>
 
                 {/* In a low window, the picture gives way, so that the buttons stay on the screen. */}
-                <div className="mx-auto flex aspect-3/4 h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] phone:h-[min(400px,calc(100dvh-22rem))] dark:bg-gray-700">
+                <div className="mx-auto flex aspect-3/4 h-[min(400px,calc(100vh-17rem))] min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-gray-100 shadow-[0_8px_28px_rgba(20,18,50,0.14)] dark:bg-gray-700 phone:h-[min(400px,calc(100dvh-22rem))]">
                   {shown ? (
                     <img
                       src={shown.url}
@@ -170,7 +170,7 @@ export default function PictureDialog<T extends string>({
                   ref={groupRef}
                   role="group"
                   aria-label={groupLabel}
-                  className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 scrollbar-none phone:-mx-gutter phone:px-gutter [&::-webkit-scrollbar]:hidden"
+                  className="relative -mx-9 mt-[18px] -mb-1 flex min-h-[108px] scrollbar-none gap-3.5 overflow-x-auto px-9 pt-1 pb-1 phone:-mx-gutter phone:px-gutter [&::-webkit-scrollbar]:hidden"
                 >
                   {assets &&
                     options.map(({ id, name, card }) => (
@@ -179,7 +179,7 @@ export default function PictureDialog<T extends string>({
                         type="button"
                         aria-pressed={id === selected}
                         onClick={() => onSelect(id)}
-                        className={`group shrink-0 whitespace-nowrap rounded-md text-[11.5px] leading-[18px] first:ml-auto last:mr-auto focus:outline-hidden ${
+                        className={`group shrink-0 rounded-md text-[11.5px] leading-[18px] whitespace-nowrap first:ml-auto last:mr-auto focus:outline-hidden ${
                           id === selected ? 'font-medium text-gray-900 dark:text-gray-100' : 'text-gray-500 dark:text-gray-400'
                         }`}
                       >

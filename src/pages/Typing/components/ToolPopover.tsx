@@ -55,7 +55,7 @@ export default function ToolPopover({ label, button, isOn = false, buttonClassNa
               aria-label={label}
               className={`absolute top-full z-30 mt-1.5 ${align === 'end' ? 'right-0' : 'left-1/2 -translate-x-1/2'}`}
             >
-              <div className={`${PANEL} w-72 select-none px-4 py-1.5`}>{children}</div>
+              <div className={`${PANEL} w-72 px-4 py-1.5 select-none`}>{children}</div>
             </Popover.Panel>
           </Transition>
         </>

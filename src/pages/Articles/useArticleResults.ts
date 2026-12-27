@@ -86,18 +86,18 @@ export function useArticleResults(props: ArticleResultsProps) {
         ? [t('article.result.typeRest', { total: untyped.length }), onGoOn]
         : [t('article.restart'), () => onRestart()]
       : next
-      ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
-      : [t('article.back'), onLeave]
+        ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
+        : [t('article.back'), onLeave]
   const isReady = kind === 'open' || next !== undefined
 
   const title =
     kind === 'exercise'
       ? t(count > 0 ? 'article.result.exercise' : 'article.result.skipped')
       : kind === 'finished'
-      ? t('article.result.finished')
-      : count > 0
-      ? t('article.result.open', { total: untyped.length })
-      : t('article.result.skipped')
+        ? t('article.result.finished')
+        : count > 0
+          ? t('article.result.open', { total: untyped.length })
+          : t('article.result.skipped')
   const facts = [
     { value: `${count}`, name: t('sentence.result.sentences') },
     { value: `${cleanCount}`, name: t('sentence.result.clean') },

@@ -81,7 +81,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       ref={ref}
       tabIndex={isCurrent ? -1 : undefined}
       aria-current={isCurrent || undefined}
-      className={`group grid cursor-pointer select-text items-start gap-x-3 rounded-lg py-1.5 pl-2 pr-1.5 transition-colors duration-100 focus:outline-hidden ${
+      className={`group grid cursor-pointer items-start gap-x-3 rounded-lg py-1.5 pr-1.5 pl-2 transition-colors duration-100 select-text focus:outline-hidden ${
         isCurrent ? 'bg-indigo-50 dark:bg-indigo-400/[0.14]' : 'hover:bg-gray-100/80 dark:hover:bg-gray-700/50'
       }`}
       style={{ gridTemplateColumns }}
@@ -89,7 +89,7 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
       onClick={handlePlay}
     >
       <div
-        className={`relative flex h-6 select-none items-center justify-end text-xs tabular-nums ${
+        className={`relative flex h-6 items-center justify-end text-xs tabular-nums select-none ${
           isCurrent ? 'font-semibold text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
         }`}
       >
@@ -104,14 +104,14 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
           onShow={() => onShowWord(word)}
         >
           <div className={isStacked ? 'flex items-baseline gap-2.5' : ''}>
-            <p className="wrap-break-word font-mono text-[17px] leading-6 text-gray-900 phone:max-w-full phone:shrink-0 dark:text-gray-50">
+            <p className="font-mono text-[17px] leading-6 wrap-break-word text-gray-900 dark:text-gray-50 phone:max-w-full phone:shrink-0">
               {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : typedWord}
             </p>
-            {reading && <p className="wrap-break-word text-[13px] leading-5 text-gray-500 phone:truncate dark:text-gray-400">{reading}</p>}
+            {reading && <p className="text-[13px] leading-5 wrap-break-word text-gray-500 dark:text-gray-400 phone:truncate">{reading}</p>}
           </div>
         </Cell>
         <div className="min-w-0">
-          <div className="wrap-break-word text-sm leading-6 text-gray-700 dark:text-gray-200">
+          <div className="text-sm leading-6 wrap-break-word text-gray-700 dark:text-gray-200">
             {!isStacked && word.trans.length <= MAX_MEANING_LINES
               ? word.trans.map((line, i) => (
                   <p key={i}>

@@ -358,7 +358,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     practice,
     outcome: isResult ? outcome : undefined,
     /** Missing while they are read, after a refresh. */
-    results: missingRound ? undefined : shown?.results ?? NO_RESULTS,
+    results: missingRound ? undefined : (shown?.results ?? NO_RESULTS),
     readAloud,
     voiceNotice: {
       isAsked: hasAskedForVoice,

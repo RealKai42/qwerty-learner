@@ -16,7 +16,7 @@ export default function LanguageTabs({ languages, value, onChange }: LanguageTab
     <div
       role="group"
       aria-label={t('wordBook.language')}
-      className="mt-4 flex w-fit gap-0.5 rounded-lg bg-gray-100 p-0.5 phone:mt-1 dark:bg-gray-800"
+      className="mt-4 flex w-fit gap-0.5 rounded-lg bg-gray-100 p-0.5 dark:bg-gray-800 phone:mt-1"
     >
       {languages.map((item) => (
         <button

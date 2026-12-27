@@ -19,7 +19,7 @@ const leaves = Array.from({ length: PAIRS_OF_LEAVES }, (_, index) => {
 function Laurel({ isMirrored = false }: { isMirrored?: boolean }) {
   return (
     <svg
-      className={`h-[74px] w-8 shrink-0 fill-indigo-500 dark:fill-indigo-400 lg:h-[84px] lg:w-9 ${isMirrored ? '-scale-x-100' : ''}`}
+      className={`h-[74px] w-8 shrink-0 fill-indigo-500 lg:h-[84px] lg:w-9 dark:fill-indigo-400 ${isMirrored ? '-scale-x-100' : ''}`}
       viewBox="-6 -8 42 98"
       aria-hidden
     >
@@ -40,10 +40,10 @@ export default function Awards() {
   return (
     <ul className="mx-auto grid max-w-[960px] gap-6 pt-14 md:grid-cols-3 md:gap-2 md:pt-[76px] lg:gap-5">
       {AWARDS.map(({ title, source }) => (
-        <li key={title} className="flex items-center justify-center gap-3 whitespace-nowrap text-center md:gap-1 lg:gap-3">
+        <li key={title} className="flex items-center justify-center gap-3 text-center whitespace-nowrap md:gap-1 lg:gap-3">
           <Laurel />
           <p className="min-w-[170px] md:min-w-0">
-            <b className="block text-[19px] font-bold leading-snug text-gray-900 dark:text-gray-100 md:text-[17px] lg:text-[19px]">
+            <b className="block text-[19px] leading-snug font-bold text-gray-900 md:text-[17px] lg:text-[19px] dark:text-gray-100">
               {title}
             </b>
             <span className="text-[15px] text-gray-500 dark:text-gray-400">{source}</span>

@@ -66,8 +66,8 @@ const DraftEditor = forwardRef<DraftEditorHandle, DraftEditorProps>(function Dra
   }))
 
   return (
-    <div className="relative min-h-full pb-6 pt-1">
-      <div ref={layerRef} aria-hidden className={`${textStyle} pointer-events-none select-none text-gray-900 dark:text-gray-100`}>
+    <div className="relative min-h-full pt-1 pb-6">
+      <div ref={layerRef} aria-hidden className={`${textStyle} pointer-events-none text-gray-900 select-none dark:text-gray-100`}>
         {texts.map((row, index) => (
           <Row key={index} text={row} kind={rows[index]?.kind ?? 'empty'} number={rows[index]?.number} isMarked={marked.has(index)} />
         ))}
@@ -87,7 +87,7 @@ const DraftEditor = forwardRef<DraftEditorHandle, DraftEditorProps>(function Dra
           if (isUndo && area.selectionStart === 0 && area.selectionEnd === area.value.length)
             area.setSelectionRange(area.value.length, area.value.length)
         }}
-        className={`${textStyle} absolute inset-0 block h-full w-full resize-none overflow-hidden border-0 bg-transparent pb-6 pt-1 text-transparent caret-gray-900 outline-hidden selection:bg-indigo-200/60 selection:text-transparent focus:ring-0 dark:caret-gray-100 dark:selection:bg-indigo-400/30`}
+        className={`${textStyle} absolute inset-0 block h-full w-full resize-none overflow-hidden border-0 bg-transparent pt-1 pb-6 text-transparent caret-gray-900 outline-hidden selection:bg-indigo-200/60 selection:text-transparent focus:ring-0 dark:caret-gray-100 dark:selection:bg-indigo-400/30`}
       />
     </div>
   )
@@ -104,7 +104,7 @@ const Row = memo(function Row({ text, kind, number, isMarked }: RowProps) {
     <div className={`relative ${isMarked ? GONE : ''}`}>
       {number !== undefined && (
         <span
-          className={`absolute -left-12 top-0 w-9 text-right text-xs tabular-nums leading-7 ${
+          className={`absolute top-0 -left-12 w-9 text-right text-xs leading-7 tabular-nums ${
             isMarked ? 'text-gray-300 dark:text-gray-600' : 'text-gray-400 dark:text-gray-500'
           }`}
         >

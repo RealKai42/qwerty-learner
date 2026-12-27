@@ -42,14 +42,14 @@ export function FeatureCard({ title, description, isWide = false, children }: Fe
         isWide ? 'md:col-span-2 md:grid md:min-h-[380px] md:grid-cols-[5fr_7fr] md:items-center' : ''
       }`}
     >
-      <div className={isWide ? 'px-[22px] pt-6 md:py-6 md:pl-8 md:pr-0 lg:pl-12' : 'px-[22px] pt-6 md:px-7 md:pt-8 lg:px-9'}>
+      <div className={isWide ? 'px-[22px] pt-6 md:py-6 md:pr-0 md:pl-8 lg:pl-12' : 'px-[22px] pt-6 md:px-7 md:pt-8 lg:px-9'}>
         <h3 className={`text-[22px] leading-tight ${isWide ? 'md:text-[26px] lg:text-[30px]' : 'lg:text-[25px]'} ${HEADING}`}>{title}</h3>
-        <p className="mt-1.5 text-base text-gray-600 text-pretty dark:text-gray-300 md:mt-2 lg:text-[17px] lg:leading-relaxed">
+        <p className="mt-1.5 text-base text-pretty text-gray-600 md:mt-2 lg:text-[17px] lg:leading-relaxed dark:text-gray-300">
           {description}
         </p>
       </div>
       <div
-        className={`flex flex-1 items-center justify-center px-[22px] pb-6 pt-6 ${
+        className={`flex flex-1 items-center justify-center px-[22px] pt-6 pb-6 ${
           isWide ? 'md:px-7 md:py-8 lg:px-12' : 'md:min-h-[270px] md:px-6 lg:px-9 lg:pb-9'
         }`}
       >

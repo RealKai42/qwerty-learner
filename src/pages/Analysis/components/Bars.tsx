@@ -7,7 +7,7 @@ export default function Bars({ bars, max, color }: { bars: Bar[]; max: number; c
         <li key={name} className="contents">
           <span className="min-w-7 text-[15px] text-gray-900 dark:text-gray-100">{name}</span>
           <span className="h-2.5 rounded-r-sm" style={{ width: `${(value / max) * 100}%`, background: color }} />
-          <span className="text-right text-sm tabular-nums text-gray-500 dark:text-gray-400">{text}</span>
+          <span className="text-right text-sm text-gray-500 tabular-nums dark:text-gray-400">{text}</span>
         </li>
       ))}
     </ul>

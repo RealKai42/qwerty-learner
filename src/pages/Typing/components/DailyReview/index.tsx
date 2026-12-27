@@ -37,7 +37,7 @@ export default function DailyReviewButton() {
             e.currentTarget.blur()
             start()
           }}
-          className="flex h-8 items-center whitespace-nowrap rounded-md bg-indigo-50 px-1.5 text-sm font-medium tabular-nums text-indigo-600 transition-colors hover:bg-indigo-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:bg-indigo-500/20 dark:text-indigo-300 dark:hover:bg-indigo-500/30 lg:px-3"
+          className="flex h-8 items-center rounded-md bg-indigo-50 px-1.5 text-sm font-medium whitespace-nowrap text-indigo-600 tabular-nums transition-colors hover:bg-indigo-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 lg:px-3 dark:bg-indigo-500/20 dark:text-indigo-300 dark:hover:bg-indigo-500/30"
         >
           <span className="flex items-center gap-1 lg:hidden lg:[&:lang(en)]:flex xl:[&:lang(en)]:hidden">
             <IconReview className="h-4 w-4" />
@@ -71,7 +71,7 @@ function Intro({ onStart, isTyping }: { onStart: () => void; isTyping: boolean }
   return (
     <section
       aria-label={t('dailyReview.introTitle')}
-      className={`${PANEL} absolute left-0 top-full z-20 mt-2 w-80 whitespace-normal p-4 text-left`}
+      className={`${PANEL} absolute top-full left-0 z-20 mt-2 w-80 p-4 text-left whitespace-normal`}
     >
       <h2 className="text-[15px] font-medium text-gray-900 dark:text-gray-100">{t('dailyReview.introTitle')}</h2>
       <p className="mt-1.5 text-[13px] leading-relaxed text-gray-600 dark:text-gray-300">

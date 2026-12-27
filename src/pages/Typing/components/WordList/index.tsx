@@ -60,7 +60,7 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
       <Drawer open={isOpen} onClose={closeModal} initialFocus={focusRef} classNames="max-w-[calc(100vw-3rem)] bg-white dark:bg-gray-800">
         <Dialog.Title
           as="h3"
-          className="flex items-center justify-between py-3 pl-5 pr-3 text-[17px] font-semibold leading-6 text-gray-900 dark:text-gray-100"
+          className="flex items-center justify-between py-3 pr-3 pl-5 text-[17px] leading-6 font-semibold text-gray-900 dark:text-gray-100"
         >
           {title}
           <button
@@ -196,7 +196,7 @@ export function List({ skippedCount, emptyText, focusRef, isNarrow = false }: Li
         onKeyDown={onStartScroll}
         onWheel={onStartScroll}
         onScroll={(e) => setIsScrolled(e.currentTarget.scrollTop > 0)}
-        className={`mt-3 min-h-0 flex-1 overflow-y-auto border-t px-3 pb-6 pt-1 transition-colors duration-200 ${
+        className={`mt-3 min-h-0 flex-1 overflow-y-auto border-t px-3 pt-1 pb-6 transition-colors duration-200 ${
           isScrolled ? 'border-gray-200 dark:border-gray-700' : 'border-transparent'
         }`}
       >

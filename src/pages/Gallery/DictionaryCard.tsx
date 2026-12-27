@@ -22,7 +22,7 @@ const DictionaryCard: React.FC<DictionaryCardProps> = ({ dictionary }) => {
   return (
     <button
       ref={buttonRef}
-      className="relative w-48 overflow-hidden rounded-md border border-gray-300 bg-gray-50 p-4 text-left shadow-lg focus:outline-hidden dark:border-gray-500 dark:bg-gray-700/10 "
+      className="relative w-48 overflow-hidden rounded-md border border-gray-300 bg-gray-50 p-4 text-left shadow-lg focus:outline-hidden dark:border-gray-500 dark:bg-gray-700/10"
       type="button"
       onClick={() => {
         setCurrentDictId(dictionary.id)
@@ -34,7 +34,7 @@ const DictionaryCard: React.FC<DictionaryCardProps> = ({ dictionary }) => {
       <p className="mb-1 text-xs text-gray-900 dark:text-white/90">{dictionary.description}</p>
       <p className="text-sm font-bold text-gray-600 dark:text-white/60">{dictionary.length} 词</p>
       {currentDictId === dictionary.id ? (
-        <IconCheckCircle className="absolute -bottom-4 -right-4 h-18 w-18 text-6xl text-green-500 opacity-60 dark:text-green-300" />
+        <IconCheckCircle className="absolute -right-4 -bottom-4 h-18 w-18 text-6xl text-green-500 opacity-60 dark:text-green-300" />
       ) : null}
     </button>
   )

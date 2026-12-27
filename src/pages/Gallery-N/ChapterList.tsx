@@ -41,10 +41,10 @@ export default function ChapterList({ dictionary, current, progress, className =
         const status = isEmpty
           ? t('gallery.noWordsLeft')
           : progress?.chapter === index
-          ? t('gallery.inProgress', { word: progress.index + 1 })
-          : count
-          ? t('gallery.practiced', { times: count })
-          : undefined
+            ? t('gallery.inProgress', { word: progress.index + 1 })
+            : count
+              ? t('gallery.practiced', { times: count })
+              : undefined
         return (
           <button
             key={index}

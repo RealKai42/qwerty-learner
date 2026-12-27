@@ -39,7 +39,7 @@ export function SheetBody({ children, footer }: SheetBodyProps) {
         {children}
       </div>
       {footer && (
-        <div className="flex shrink-0 gap-2.5 border-t border-gray-200 px-gutter pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 dark:border-gray-700">
+        <div className="flex shrink-0 gap-2.5 border-t border-gray-200 px-gutter pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] dark:border-gray-700">
           {footer}
         </div>
       )}
@@ -52,7 +52,7 @@ type SheetHeaderProps = { title: string; titleClassName?: string; onClose: () =>
 export function SheetHeader({ title, titleClassName = 'py-2.5 text-[17px] font-semibold leading-6', onClose }: SheetHeaderProps) {
   const { t } = useTranslation()
   return (
-    <header className="flex shrink-0 items-start pl-gutter pr-[calc(var(--gutter)-12px)] pt-3">
+    <header className="flex shrink-0 items-start pt-3 pr-[calc(var(--gutter)-12px)] pl-gutter">
       <Dialog.Title className={`min-w-0 flex-1 wrap-break-word ${titleClassName}`}>{title}</Dialog.Title>
       <button
         type="button"

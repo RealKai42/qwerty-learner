@@ -50,21 +50,21 @@ export default function Results(props: ResultsProps) {
   return (
     <div className="scroll-fade flex w-full flex-1 overflow-y-auto px-16">
       <section aria-label={t('result.label')} className="m-auto w-full max-w-2xl py-6">
-        <h2 className="text-[26px] font-semibold leading-9 text-gray-900 dark:text-gray-100">{results.title}</h2>
+        <h2 className="text-[26px] leading-9 font-semibold text-gray-900 dark:text-gray-100">{results.title}</h2>
         <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{title}</p>
         {results.facts.length > 0 && (
           <dl className="mt-6 flex gap-9">
             {results.facts.map(({ value, name }) => (
               <div key={name} className="flex flex-col-reverse">
                 <dt className="text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-                <dd className="text-[26px] font-semibold tabular-nums leading-9 text-gray-900 dark:text-gray-100">{value}</dd>
+                <dd className="text-[26px] leading-9 font-semibold text-gray-900 tabular-nums dark:text-gray-100">{value}</dd>
               </div>
             ))}
           </dl>
         )}
         {troubleWords.length > 0 && (
           <>
-            <h3 className="mb-2.5 mt-7 text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('sentence.result.trouble')}</h3>
+            <h3 className="mt-7 mb-2.5 text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('sentence.result.trouble')}</h3>
             <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-2.5">
               {troubleWords.map(({ word, count, isPeeked }) => (
                 <li key={word} className="rounded-lg border border-gray-200 px-3.5 py-2.5 dark:border-gray-700">

@@ -42,7 +42,7 @@ export default function PhoneSettingsPage() {
 
   return (
     <PageFrame title={t('settings.title')} onClose={useBackToPractice()}>
-      <div className="-mx-column flex min-h-0 flex-1 flex-col gap-7 overflow-y-auto overscroll-contain px-column pb-[calc(2rem+env(safe-area-inset-bottom))] pt-2">
+      <div className="-mx-column flex min-h-0 flex-1 flex-col gap-7 overflow-y-auto overscroll-contain px-column pt-2 pb-[calc(2rem+env(safe-area-inset-bottom))]">
         <SettingGroup title={t('phone.practiceSettings')}>
           <SettingSwitch
             label={t('header.dictation')}

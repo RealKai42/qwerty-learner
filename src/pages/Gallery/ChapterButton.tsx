@@ -35,12 +35,8 @@ export const ChapterButton: React.FC<ChapterButtonProps> = ({ index, selected, w
         <>
           {chapterStatus.exerciseCount > 0 ? (
             <>
-              <p className="text-xs font-medium text-gray-600 dark:text-white/60">
-                练习次数: {chapterStatus.exerciseCount}
-              </p>
-              <p className="text-xs font-medium text-gray-600 dark:text-white/60">
-                平均错误数: {chapterStatus.avgWrongCount}
-              </p>
+              <p className="text-xs font-medium text-gray-600 dark:text-white/60">练习次数: {chapterStatus.exerciseCount}</p>
+              <p className="text-xs font-medium text-gray-600 dark:text-white/60">平均错误数: {chapterStatus.avgWrongCount}</p>
             </>
           ) : (
             <>
@@ -51,7 +47,7 @@ export const ChapterButton: React.FC<ChapterButtonProps> = ({ index, selected, w
       )}
 
       {selected ? (
-        <IconCheckCircle className="absolute -bottom-4 -right-4 h-18 w-18 text-6xl text-green-500 opacity-60 dark:text-green-300" />
+        <IconCheckCircle className="absolute -right-4 -bottom-4 h-18 w-18 text-6xl text-green-500 opacity-60 dark:text-green-300" />
       ) : null}
     </button>
   )

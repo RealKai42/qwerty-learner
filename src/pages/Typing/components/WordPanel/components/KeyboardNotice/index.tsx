@@ -16,7 +16,7 @@ export default function KeyboardNotice({ onBrowse }: { onBrowse?: () => void }) 
     <div className="flex max-w-lg flex-col items-center px-6 text-center">
       <IconKeyboard className="h-9 w-9 text-indigo-500 dark:text-indigo-400" aria-hidden />
       <h2 className="mt-2 text-xl font-semibold text-gray-900 dark:text-gray-100">{t('keyboard.title')}</h2>
-      <p className="mb-5 mt-1.5 text-gray-600 text-balance dark:text-gray-300">
+      <p className="mt-1.5 mb-5 text-balance text-gray-600 dark:text-gray-300">
         {t(canTypeOnScreen ? 'keyboard.detailWithScreen' : 'keyboard.detail')}
       </p>
       {canTypeOnScreen && (

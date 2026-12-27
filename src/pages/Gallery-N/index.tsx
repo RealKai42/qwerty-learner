@@ -45,7 +45,7 @@ export default function GalleryPage() {
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const isForSentences = useIsForSentences()
   const sentenceDictId = useAtomValue(sentenceDictIdAtom)
-  const currentDictId = isForSentences ? sentenceDictId : currentPlace?.dictId ?? currentDictInfo.id
+  const currentDictId = isForSentences ? sentenceDictId : (currentPlace?.dictId ?? currentDictInfo.id)
   const practices = useDictPractices()
   // The current dictionary is read from the storage after the first render.
   const [chosenPosition, setChosenPosition] = useState<ShelfPosition>()
@@ -157,7 +157,7 @@ export default function GalleryPage() {
       />
       <div
         ref={scrollRef}
-        className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pb-6 pt-1 phone:-mx-column phone:mt-3 phone:overscroll-contain phone:px-column"
+        className="customized-scrollbar scroll-fade -mx-3 mt-4 flex-1 overflow-y-auto px-3 pt-1 pb-6 phone:-mx-column phone:mt-3 phone:overscroll-contain phone:px-column"
       >
         {isSearching && (
           <DictSearchResults
@@ -188,7 +188,7 @@ export default function GalleryPage() {
                 <DictRequest />
               </div>
             )}
-            <details className="pb-6 pt-14 text-xs leading-relaxed text-gray-500 phone:pt-2 dark:text-gray-400">
+            <details className="pt-14 pb-6 text-xs leading-relaxed text-gray-500 dark:text-gray-400 phone:pt-2">
               <summary className="w-max cursor-pointer rounded-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400">
                 {t('gallery.disclaimerTitle')}
               </summary>

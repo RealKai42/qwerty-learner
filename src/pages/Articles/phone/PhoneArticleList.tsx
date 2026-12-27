@@ -98,7 +98,7 @@ function List({ data }: { data: ArticleListData }) {
           <span className="min-w-0 flex-1">
             <span
               translate={text ? 'no' : undefined}
-              className="line-clamp-2 wrap-break-word text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
+              className="line-clamp-2 text-base leading-6 font-medium wrap-break-word text-gray-900 dark:text-gray-100"
             >
               {name}
             </span>
@@ -108,7 +108,7 @@ function List({ data }: { data: ArticleListData }) {
           </span>
           {library && (
             <span
-              className={`shrink-0 whitespace-nowrap text-[13px] tabular-nums ${
+              className={`shrink-0 text-[13px] whitespace-nowrap tabular-nums ${
                 isPlaceShown ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500 dark:text-gray-400'
               }`}
             >
@@ -141,7 +141,7 @@ function List({ data }: { data: ArticleListData }) {
           scrollRef(element)
         }}
         tabIndex={-1}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pb-[calc(1.5rem+env(safe-area-inset-bottom))] pt-1 outline-hidden"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-1 pb-[calc(1.5rem+env(safe-area-inset-bottom))] outline-hidden"
       >
         <ArticleSearchInput
           query={query}
@@ -157,7 +157,7 @@ function List({ data }: { data: ArticleListData }) {
         />
         {isSearching ? (
           <section aria-label={t('article.search.results')}>
-            <p role="status" className="pb-1 pt-3 text-[13px] text-gray-500 dark:text-gray-400">
+            <p role="status" className="pt-3 pb-1 text-[13px] text-gray-500 dark:text-gray-400">
               {shown.length > 0
                 ? t('article.search.found', { total: shown.length })
                 : `${t('article.search.none', { query: query.trim() })}。${t('article.search.noneHint')}`}
@@ -180,7 +180,7 @@ function List({ data }: { data: ArticleListData }) {
                   <span className="min-w-0 flex-1">
                     <span
                       translate={last.text ? 'no' : undefined}
-                      className="line-clamp-2 wrap-break-word text-base font-medium leading-6 text-gray-900 dark:text-gray-100"
+                      className="line-clamp-2 text-base leading-6 font-medium wrap-break-word text-gray-900 dark:text-gray-100"
                     >
                       {last.name}
                     </span>
@@ -231,7 +231,7 @@ function List({ data }: { data: ArticleListData }) {
               <div
                 role="group"
                 aria-label={t('article.kind')}
-                className="-mx-column flex gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] scrollbar-none [&::-webkit-scrollbar]:hidden"
+                className="-mx-column flex scrollbar-none gap-1 overflow-x-auto overscroll-x-contain px-[calc(var(--column)-0.25rem)] [&::-webkit-scrollbar]:hidden"
               >
                 {kinds.map((value) => (
                   <button

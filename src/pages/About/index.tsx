@@ -102,7 +102,7 @@ export default function AboutPage() {
   const isPhone = useIsPhone()
 
   return (
-    <div className="w-full select-text overflow-x-clip bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+    <div className="w-full overflow-x-clip bg-white text-gray-900 select-text dark:bg-gray-900 dark:text-gray-100">
       <ReviewMetadata />
       <AboutHeader className={WRAPPER}>
         <SupportHeaderButton />
@@ -111,12 +111,10 @@ export default function AboutPage() {
       <main>
         <div className={WRAPPER}>
           <section className="pt-9 text-center md:pt-[76px]">
-            <h1 className={`text-[min(5.8vw,30px)] font-bold leading-tight md:text-[42px] lg:text-[54px] ${PHRASES}`}>
+            <h1 className={`text-[min(5.8vw,30px)] leading-tight font-bold md:text-[42px] lg:text-[54px] ${PHRASES}`}>
               <Slogan />
             </h1>
-            <p
-              className={`mb-6 mt-3 text-[17px] text-gray-600 text-balance dark:text-gray-300 md:mb-8 md:mt-[18px] md:text-xl ${PHRASES}`}
-            >
+            <p className={`mt-3 mb-6 text-[17px] text-balance text-gray-600 md:mt-[18px] md:mb-8 md:text-xl dark:text-gray-300 ${PHRASES}`}>
               免费，开源，打开就能用。
             </p>
             <StartPractice />
@@ -205,11 +203,11 @@ export default function AboutPage() {
         <section className={`mt-[92px] py-[72px] md:mt-[136px] md:py-[104px] ${PANEL_COLOR}`}>
           <div className={WRAPPER}>
             <h2 className={`text-center ${SECTION_TITLE}`}>每月 10 万多人在用</h2>
-            <dl className="mb-8 mt-6 flex justify-around text-center md:mb-14 md:mt-9 md:justify-center md:gap-[88px]">
+            <dl className="mt-6 mb-8 flex justify-around text-center md:mt-9 md:mb-14 md:justify-center md:gap-[88px]">
               {NUMBERS.map(({ value, label }) => (
                 <div key={label} className="flex flex-col-reverse justify-end">
-                  <dt className="text-[13px] text-gray-500 dark:text-gray-400 md:text-base">{label}</dt>
-                  <dd className="text-[26px] font-bold leading-tight tracking-tight md:text-[42px]">{value}</dd>
+                  <dt className="text-[13px] text-gray-500 md:text-base dark:text-gray-400">{label}</dt>
+                  <dd className="text-[26px] leading-tight font-bold tracking-tight md:text-[42px]">{value}</dd>
                 </div>
               ))}
             </dl>
@@ -217,7 +215,7 @@ export default function AboutPage() {
               {QUOTES.map(({ text, source }) => (
                 <li
                   key={text}
-                  className="mb-3 break-inside-avoid rounded-[14px] border border-gray-200 bg-white px-[22px] py-5 dark:border-gray-700 dark:bg-gray-800 md:mb-4 max-md:nth-[n+6]:hidden"
+                  className="mb-3 break-inside-avoid rounded-[14px] border border-gray-200 bg-white px-[22px] py-5 max-md:nth-[n+6]:hidden md:mb-4 dark:border-gray-700 dark:bg-gray-800"
                 >
                   <figure>
                     <blockquote className="text-[17px] leading-relaxed">{text}</blockquote>
@@ -226,7 +224,7 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
-            <p className={`mt-7 text-center text-[15px] text-gray-500 text-balance dark:text-gray-400 md:text-base ${PHRASES}`}>
+            <p className={`mt-7 text-center text-[15px] text-balance text-gray-500 md:text-base dark:text-gray-400 ${PHRASES}`}>
               V2EX 全站热搜，少数派首页推荐，GitCode G-Star 毕业项目
             </p>
           </div>
@@ -247,9 +245,9 @@ export default function AboutPage() {
             </dl>
           </section>
 
-          <section className="pb-[72px] pt-20 text-center md:pb-[110px] md:pt-[120px]">
+          <section className="pt-20 pb-[72px] text-center md:pt-[120px] md:pb-[110px]">
             <img src={logo} className="mx-auto mb-3.5 w-[76px] md:w-[92px]" alt="" />
-            <h2 className="text-[31px] font-bold leading-tight md:text-[44px]">现在就打几个词</h2>
+            <h2 className="text-[31px] leading-tight font-bold md:text-[44px]">现在就打几个词</h2>
             <p className={`mb-6 ${LEAD}`}>不用注册，不用下载。</p>
             <StartPractice />
           </section>

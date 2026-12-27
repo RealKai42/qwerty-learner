@@ -153,7 +153,7 @@ function addKeys(stats: Stats, { word, timing, mistakes, dictation }: TypedKeys,
     if (!isLetter(letter)) continue
 
     // With "continue" after a mistake, one missed letter makes all later ones wrong. Only the first one says something.
-    const wrongKeys = mistakes[i - 1]?.length ? [] : mistakes[i] ?? []
+    const wrongKeys = mistakes[i - 1]?.length ? [] : (mistakes[i] ?? [])
     // The right letter without Shift is not a mix-up of two keys.
     const mixedUp = wrongKeys.map((key) => key.toLowerCase()).filter((key) => key !== letter)
     if (!isComplete && mixedUp.length === 0) continue
@@ -313,7 +313,7 @@ export async function collectStats(year?: number): Promise<Stats> {
   const collector = new WordCollector(stats)
 
   let lastTime: number | undefined
-  for (let lastId = 0; ; ) {
+  for (let lastId = 0; ;) {
     const records = (await db.wordRecords.where(':id').above(lastId).limit(CHUNK_LENGTH).toArray()) as (IWordRecord & { id: number })[]
     records.forEach((record) => {
       const repaired = repairWordRecord(record)

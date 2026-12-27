@@ -13,7 +13,7 @@ import IconBookmarkFilled from '~icons/tabler/bookmark-filled'
 export function useWordSource(word: Word) {
   const { id, language, languageCategory } = useAtomValue(currentDictInfoAtom)
   // A word practiced from the word book or the error book keeps the dictionary it came from.
-  const dict = isPracticeListId(id) ? (word as Word & Partial<PracticeWord>).dict ?? id : id
+  const dict = isPracticeListId(id) ? ((word as Word & Partial<PracticeWord>).dict ?? id) : id
   return { id: dict, language, languageCategory }
 }
 

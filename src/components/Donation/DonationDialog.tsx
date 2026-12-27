@@ -176,7 +176,7 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
               <Dialog.Panel
                 ref={panelRef}
                 tabIndex={-1}
-                className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl focus:outline-hidden dark:bg-gray-800 dark:text-gray-100 min-[850px]:w-[800px]"
+                className="relative w-[460px] rounded-[22px] bg-white text-gray-900 shadow-2xl focus:outline-hidden min-[850px]:w-[800px] dark:bg-gray-800 dark:text-gray-100"
               >
                 {donation.isThanks ? (
                   <Thanks stats={stats} reason={reason} onSave={() => record('save-card')} onClose={onClose} />
@@ -220,7 +220,7 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
                                       checked
                                         ? 'bg-[#FFC94D] text-[#3a2a00]'
                                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                                    } flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl text-base font-semibold transition-colors duration-150 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800 max-[340px]:text-[13px]`
+                                    } flex h-11 cursor-pointer items-center justify-center rounded-xl text-base font-semibold whitespace-nowrap transition-colors duration-150 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 max-[340px]:text-[13px] dark:focus-visible:ring-offset-gray-800`
                                   }
                                 >
                                   {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
@@ -249,7 +249,7 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
 
                         {/* It stays in view too, except on a phone on its side, where it would cover the button to pay. */}
                         <div
-                          className={`sticky bottom-0 mt-auto flex items-center bg-white pb-5 pt-4 dark:bg-gray-800 ${
+                          className={`sticky bottom-0 mt-auto flex items-center bg-white pt-4 pb-5 dark:bg-gray-800 ${
                             isTouchDevice ? '[@media(max-height:480px)]:static' : ''
                           }`}
                         >
@@ -295,7 +295,7 @@ function Goodbye({ stats }: { stats: PracticeStats }) {
     <div className="pointer-events-none fixed inset-x-0 bottom-6 z-50 flex justify-center px-4 phone:bottom-44 low:phone:bottom-24">
       <div
         role="status"
-        className={`${styles.goodbye} flex items-center gap-3 rounded-2xl bg-white py-2.5 pl-3.5 pr-[22px] text-[15px] text-gray-900 shadow-[0_10px_34px_rgb(16_12_50/0.24)] dark:bg-gray-800 dark:text-gray-100`}
+        className={`${styles.goodbye} flex items-center gap-3 rounded-2xl bg-white py-2.5 pr-[22px] pl-3.5 text-[15px] text-gray-900 shadow-[0_10px_34px_rgb(16_12_50/0.24)] dark:bg-gray-800 dark:text-gray-100`}
       >
         <div
           aria-hidden
@@ -311,7 +311,7 @@ function Goodbye({ stats }: { stats: PracticeStats }) {
 function QrCode({ image, name, icon }: { image: string; name: string; icon: JSX.Element }) {
   const { t } = useTranslation()
   return (
-    <figure className="min-w-0 max-w-[168px] flex-1">
+    <figure className="max-w-[168px] min-w-0 flex-1">
       {/* The codes need a white edge to scan, also in the dark. */}
       <img src={image} alt={name} className="aspect-square w-full bg-white dark:rounded-xl dark:p-2.5" />
       <figcaption className="mt-2 flex items-center justify-center gap-1.5 text-sm leading-[18px] text-gray-600 dark:text-gray-300">

@@ -59,8 +59,8 @@ export default function WordBookPage() {
             isPhone
               ? t('wordBook.emptyDetailOnPhone')
               : hotkey
-              ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) })
-              : t('wordBook.emptyDetail')
+                ? t('wordBook.emptyDetailWithHotkey', { key: formatHotkey(hotkey) })
+                : t('wordBook.emptyDetail')
           }
           onPractice={close}
           art="words"

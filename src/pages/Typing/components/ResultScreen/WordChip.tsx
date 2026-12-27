@@ -35,8 +35,8 @@ export default function WordChip({ word, wrongCount, index, isPeeked }: WordChip
         }}
       >
         <span className="flex max-w-full items-baseline gap-2.5">
-          <span className="min-w-0 wrap-break-word font-mono text-[22px] leading-8 text-gray-700 dark:text-gray-100">{word.name}</span>
-          <span className="shrink-0 text-xs tabular-nums text-indigo-500 dark:text-indigo-300">{reason}</span>
+          <span className="min-w-0 font-mono text-[22px] leading-8 wrap-break-word text-gray-700 dark:text-gray-100">{word.name}</span>
+          <span className="shrink-0 text-xs text-indigo-500 tabular-nums dark:text-indigo-300">{reason}</span>
         </span>
         <span className="line-clamp-2 max-w-60 text-[13px] leading-5 text-gray-500 dark:text-gray-400" title={trans}>
           {trans}

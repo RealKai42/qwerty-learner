@@ -153,7 +153,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
           <p className="text-[15px] leading-6 text-gray-500 dark:text-gray-400">{summary}</p>
           <FirstWords dictionary={dict} />
           <PracticedWords dictionary={dict} />
-          {neighbors && <div className="-ml-2 mt-2">{neighbors}</div>}
+          {neighbors && <div className="mt-2 -ml-2">{neighbors}</div>}
           {/* A single tab would look like a button that does nothing. */}
           {hasTabs && (
             <div role="group" aria-label={t('gallery.content')} className="mt-2 flex">
@@ -186,21 +186,21 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
   return (
     <div className="flex min-w-0 flex-col text-gray-800 dark:text-gray-300">
       <div className="flex flex-wrap items-start gap-x-3 pr-8">
-        <DialogTitle className="mr-auto text-[22px] font-semibold leading-8 text-gray-900 dark:text-gray-100">
+        <DialogTitle className="mr-auto text-[22px] leading-8 font-semibold text-gray-900 dark:text-gray-100">
           {getDictionaryName(dict)}
         </DialogTitle>
         {neighbors}
       </div>
       {isCustomDictId(dict.id) && (
-        <Link to={`/own-dict?id=${dict.id}`} state={nextPageState} className={`absolute right-14 top-3.5 ${GHOST_BUTTON}`}>
-          <IconPencil className="-ml-0.5 mr-1.5 h-4 w-4" aria-hidden />
+        <Link to={`/own-dict?id=${dict.id}`} state={nextPageState} className={`absolute top-3.5 right-14 ${GHOST_BUTTON}`}>
+          <IconPencil className="mr-1.5 -ml-0.5 h-4 w-4" aria-hidden />
           {t('gallery.edit')}
         </Link>
       )}
       <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{summary}</p>
       <FirstWords dictionary={dict} />
       <PracticedWords dictionary={dict} />
-      <div className="mb-3.5 mt-4 flex items-center justify-between gap-3">
+      <div className="mt-4 mb-3.5 flex items-center justify-between gap-3">
         <ToggleGroup
           type="single"
           value={curTab}

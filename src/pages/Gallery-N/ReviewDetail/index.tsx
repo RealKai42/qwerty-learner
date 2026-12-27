@@ -44,11 +44,11 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
   const secondary = isPhone ? PHONE_BUTTON : OUTLINE_BUTTON
 
   return (
-    <div className="mx-auto flex h-full max-w-md flex-col items-center justify-center gap-5 pb-10 text-center phone:h-auto phone:pb-2 phone:pt-6">
+    <div className="mx-auto flex h-full max-w-md flex-col items-center justify-center gap-5 pb-10 text-center phone:h-auto phone:pt-6 phone:pb-2">
       <p className="text-lg font-medium text-gray-900 dark:text-gray-100">{t('gallery.reviewMistakeCount', { total: errorData.length })}</p>
       <p className="text-sm leading-relaxed text-gray-500 dark:text-gray-400">{t('gallery.reviewDescription', { total: REVIEW_LENGTH })}</p>
       {latestReviewRecord && (
-        <div className="flex w-full flex-col items-center gap-2 text-[13px] tabular-nums text-gray-500 dark:text-gray-400">
+        <div className="flex w-full flex-col items-center gap-2 text-[13px] text-gray-500 tabular-nums dark:text-gray-400">
           <div className="flex w-full items-center gap-3">
             <Progress.Root
               value={latestReviewRecord.index + 1}

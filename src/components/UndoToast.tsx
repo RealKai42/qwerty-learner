@@ -15,9 +15,9 @@ export default function UndoToast({ text, action, onUndo }: UndoToastProps) {
     <div
       className={`pointer-events-auto flex max-w-md items-center gap-3 rounded-lg bg-gray-800 py-2 pl-4 ${
         onUndo ? 'pr-2' : 'pr-4'
-      } text-sm text-white shadow-lg animate-in fade-in duration-150 dark:bg-gray-700`}
+      } animate-in text-sm text-white shadow-lg duration-150 fade-in dark:bg-gray-700`}
     >
-      <span className="truncate phone:whitespace-normal phone:text-left phone:leading-snug phone:text-balance">{text}</span>
+      <span className="truncate phone:text-left phone:leading-snug phone:text-balance phone:whitespace-normal">{text}</span>
       {onUndo && (
         <button
           type="button"

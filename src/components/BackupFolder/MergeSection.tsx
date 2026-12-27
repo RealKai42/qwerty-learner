@@ -35,15 +35,15 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
       {pending && (
         <div ref={scrollIntoView} role="group" aria-label={t('settings.data.confirm')} className="scroll-mb-6 py-4 text-left">
           <p className="text-[15px] font-medium text-gray-900 dark:text-gray-100">{t('settings.data.confirm')}</p>
-          <p className="mt-0.5 wrap-break-word text-[13px] text-gray-500 dark:text-gray-400">
+          <p className="mt-0.5 text-[13px] wrap-break-word text-gray-500 dark:text-gray-400">
             {pending.folder
               ? t('autoSave.foundInFolder', { folder: pending.source, count: countFiles(pending.backups) })
               : newest
-              ? t('settings.data.confirmFile', {
-                  file: pending.source,
-                  date: new Date(newest).toLocaleDateString(i18n.language, { dateStyle: 'long' }),
-                })
-              : pending.source}
+                ? t('settings.data.confirmFile', {
+                    file: pending.source,
+                    date: new Date(newest).toLocaleDateString(i18n.language, { dateStyle: 'long' }),
+                  })
+                : pending.source}
           </p>
           {/* Without any words, all of it would be zero. */}
           {(pending.preview.current > 0 || pending.preview.backup > 0) && <MergeTable preview={pending.preview} />}
@@ -58,7 +58,7 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
             {t('settings.data.deletedComeBack')}
           </p>
           {pending.backups.some(({ state }) => state) && (
-            <label className="mt-3 flex w-fit cursor-pointer items-center gap-2 text-sm text-gray-700 phone:min-h-11 phone:text-[15px] dark:text-gray-200">
+            <label className="mt-3 flex w-fit cursor-pointer items-center gap-2 text-sm text-gray-700 dark:text-gray-200 phone:min-h-11 phone:text-[15px]">
               <input
                 type="checkbox"
                 className="h-4 w-4 accent-indigo-600"
@@ -134,7 +134,7 @@ export function ProgressRow({ label, progress }: { label: string; progress: numb
       <Progress.Root aria-label={label} value={progress} className="h-1 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
         <Progress.Indicator className="h-full rounded-full bg-indigo-500 transition-all duration-500" style={{ width: `${progress}%` }} />
       </Progress.Root>
-      <span className="w-10 text-right text-[13px] tabular-nums text-gray-500 dark:text-gray-400">{progress}%</span>
+      <span className="w-10 text-right text-[13px] text-gray-500 tabular-nums dark:text-gray-400">{progress}%</span>
     </div>
   )
 }

@@ -213,13 +213,16 @@ const App: React.FC = () => {
     let lastTick = Date.now() - unfinishedSecondRef.current
     let timer = 0
     const wait = () => {
-      timer = window.setTimeout(() => {
-        const now = Date.now()
-        // A late timer catches up. After the computer slept, it does not.
-        lastTick = now - lastTick > MAX_TICK_DELAY ? now : lastTick + 1000
-        dispatch({ type: TypingStateActionType.TICK_TIMER })
-        wait()
-      }, Math.max(0, lastTick + 1000 - Date.now()))
+      timer = window.setTimeout(
+        () => {
+          const now = Date.now()
+          // A late timer catches up. After the computer slept, it does not.
+          lastTick = now - lastTick > MAX_TICK_DELAY ? now : lastTick + 1000
+          dispatch({ type: TypingStateActionType.TICK_TIMER })
+          wait()
+        },
+        Math.max(0, lastTick + 1000 - Date.now()),
+      )
     }
     wait()
     return () => {
@@ -296,9 +299,9 @@ const App: React.FC = () => {
                   </button>
                 </div>
               ) : isLoading ? (
-                <div className="flex flex-col items-center justify-center ">
+                <div className="flex flex-col items-center justify-center">
                   <div
-                    className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid  border-indigo-400 border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"
+                    className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-indigo-400 border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"
                     role="status"
                   ></div>
                 </div>

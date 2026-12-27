@@ -100,8 +100,8 @@ export default function DataSetting() {
                   backupDays === undefined
                     ? t('settings.data.neverBackedUp')
                     : backupDays <= 0
-                    ? t('settings.data.backedUpToday')
-                    : t('settings.data.backedUpAgo', { days: backupDays })
+                      ? t('settings.data.backedUpToday')
+                      : t('settings.data.backedUpAgo', { days: backupDays })
                 }`}
           </p>
         </div>
@@ -128,7 +128,7 @@ export default function DataSetting() {
       {message && (
         <p
           role={message.isError ? 'alert' : 'status'}
-          className={`wrap-break-word text-left text-sm ${
+          className={`text-left text-sm wrap-break-word ${
             message.isError ? 'text-red-600 dark:text-red-400' : 'text-gray-600 dark:text-gray-300'
           }`}
         >

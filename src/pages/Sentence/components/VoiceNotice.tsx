@@ -25,8 +25,8 @@ export default function VoiceNotice({ isDictation, isAsked, way, onClose, onLeav
       ? 'sentence.noWordForDictation'
       : 'sentence.noVoiceForDictation'
     : isByWord
-    ? 'sentence.noWord'
-    : 'sentence.noVoice'
+      ? 'sentence.noWord'
+      : 'sentence.noVoice'
 
   return (
     <div

@@ -29,7 +29,9 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
 
   const articleNames = useMemo(
     () =>
-      new Map(stats.texts.articles.flatMap(({ id, name, nameZh }) => (name ? [[id, i18n.language === 'en' ? name : nameZh ?? name]] : []))),
+      new Map(
+        stats.texts.articles.flatMap(({ id, name, nameZh }) => (name ? [[id, i18n.language === 'en' ? name : (nameZh ?? name)]] : [])),
+      ),
     [stats.texts, i18n.language],
   )
 
