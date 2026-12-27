@@ -154,8 +154,9 @@ function hasStopped(now: number): boolean {
 }
 
 function onGesture() {
-  if (isPhone()) closeHowlerSound()
-  if (context && !hasStopped(performance.now())) return
+  const isStopped = hasStopped(performance.now())
+  if (isPhone()) closeHowlerSound(isStopped)
+  if (context && !isStopped) return
   const Context = getClass()
   if (!Context) return
   close()
@@ -170,6 +171,6 @@ function watch() {
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) return
     close()
-    if (isPhone()) closeHowlerSound()
+    if (isPhone()) closeHowlerSound(true)
   })
 }
