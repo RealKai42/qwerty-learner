@@ -7417,6 +7417,28 @@ const programming: DictionaryResource[] = [
     language: 'code',
     languageCategory: 'code',
   },
+  {
+    id: 'modern-sql-databases',
+    name: '现代 SQL 与数据库实战词库',
+    description: '覆盖基础查询、窗口函数、CTE、PostgreSQL 与索引调优的 323 个现代 SQL 关键字与函数',
+    category: '代码练习',
+    tags: ['SQL'],
+    url: '/dicts/Modern_SQL_Databases.json',
+    length: 323,
+    language: 'code',
+    languageCategory: 'code',
+  },
+  {
+    id: 'security-devsecops-arch',
+    name: '网络安全与系统架构工程词典',
+    description: '覆盖认证鉴权、Web 安全、密码学、云安全与高可用容灾架构的 364 个核心工程词汇',
+    category: '代码练习',
+    tags: ['云原生', '通用'],
+    url: '/dicts/Security_DevSecOps_Arch.json',
+    length: 364,
+    language: 'en',
+    languageCategory: 'code',
+  },
 ]
 
 // 日语词典

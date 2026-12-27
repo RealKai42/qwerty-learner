@@ -2394,6 +2394,14 @@
     "ielts-toefl-writing-sentences": {
       "name": "IELTS & TOEFL high-band writing sentences",
       "description": "Natural Band 8+ academic writing sentences covering arguments, cause-effect, concession, and trends"
+    },
+    "modern-sql-databases": {
+      "name": "Modern SQL & databases",
+      "description": "323 modern SQL keywords, window functions, CTEs, PostgreSQL, and indexing terms"
+    },
+    "security-devsecops-arch": {
+      "name": "Security, DevSecOps & architecture",
+      "description": "364 engineering terms covering auth, Web security, cryptography, cloud security, and resilience"
     }
   },
   "shelves": {

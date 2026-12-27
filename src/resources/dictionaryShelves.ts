@@ -1092,6 +1092,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           'tech-interview-system-design',
           'modern-dev-cli',
           'typescript-react-api',
+          'modern-sql-databases',
+          'security-devsecops-arch',
           'linuxCommand',
           'oi-xcpc',
           {

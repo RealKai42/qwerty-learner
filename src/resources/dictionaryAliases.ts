@@ -363,4 +363,6 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },
   { words: ['词根', '词缀', '词根家族'], ids: ['word-roots-families'] },
   { words: ['雅思写作', '托福写作', '写作句型'], ids: ['ielts-toefl-writing-sentences'] },
+  { words: ['SQL', 'PostgreSQL', '数据库', '窗口函数', 'MySQL'], ids: ['modern-sql-databases', 'sql-lower-case', 'sql-upper-case'] },
+  { words: ['网络安全', '信息安全', 'DevSecOps', '零信任', 'OAuth', '架构'], ids: ['security-devsecops-arch'] },
 ]
