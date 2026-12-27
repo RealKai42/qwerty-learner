@@ -363,4 +363,8 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },
   { words: ['词根', '词缀', '词根家族'], ids: ['word-roots-families'] },
   { words: ['雅思写作', '托福写作', '写作句型'], ids: ['ielts-toefl-writing-sentences'] },
+  { words: ['旅行英语', '出国旅游', '机场', '点餐', '自由行'], ids: ['travel-survival-english'] },
+  { words: ['留学生活', '校园英语', '海外租房', '实习求职'], ids: ['study-abroad-campus-life'] },
+  { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
+  { words: ['外刊', '经济学人', '习语', '播客英语', 'Economist'], ids: ['global-media-idioms'] },
 ]

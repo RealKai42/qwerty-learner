@@ -1062,8 +1062,12 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       {
+        name: '生活 · 场景',
+        items: ['travel-survival-english', 'study-abroad-campus-life', 'health-clinic-fitness'],
+      },
+      {
         name: '短语 · 句型',
-        items: ['phrasal-verbs-core', 'golden-collocations', 'workplace-slack-email', 'authentic-spoken-sentences'],
+        items: ['phrasal-verbs-core', 'golden-collocations', 'global-media-idioms', 'workplace-slack-email', 'authentic-spoken-sentences'],
       },
       {
         name: '词根词缀',

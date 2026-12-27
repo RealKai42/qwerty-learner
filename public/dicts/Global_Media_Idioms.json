@@ -1,0 +1,4281 @@
+[
+  {
+    "name": "echo chamber",
+    "trans": [
+      "回音室效应",
+      "同温层"
+    ],
+    "usphone": "ˈɛkoʊ ˌtʃeɪmbər",
+    "ukphone": "ˈɛkəʊ ˌtʃeɪmbə"
+  },
+  {
+    "name": "filter bubble",
+    "trans": [
+      "信息过滤泡",
+      "信息茧房"
+    ],
+    "usphone": "ˈfɪltər ˌbʌbəl",
+    "ukphone": "ˈfɪltə ˌbʌbəl"
+  },
+  {
+    "name": "doomscrolling",
+    "trans": [
+      "沉迷刷负面消息"
+    ],
+    "usphone": "ˈduːmˌskroʊlɪŋ",
+    "ukphone": "ˈduːmˌskrəʊlɪŋ"
+  },
+  {
+    "name": "viral sensation",
+    "trans": [
+      "爆红人物",
+      "网络爆款"
+    ],
+    "usphone": "ˈvaɪrəl sɛnˈseɪʃən",
+    "ukphone": "ˈvaɪrəl sɛnˈseɪʃən"
+  },
+  {
+    "name": "digital footprint",
+    "trans": [
+      "数字足迹"
+    ],
+    "usphone": "ˈdɪdʒɪtəl ˈfʊtˌprɪnt",
+    "ukphone": "ˈdɪdʒɪtəl ˈfʊtˌprɪnt"
+  },
+  {
+    "name": "attention economy",
+    "trans": [
+      "注意力经济"
+    ],
+    "usphone": "əˈtɛnʃən ɪˈkɑːnəmi",
+    "ukphone": "əˈtɛnʃən ɪˈkɒnəmi"
+  },
+  {
+    "name": "deepfake",
+    "trans": [
+      "深度伪造内容"
+    ],
+    "usphone": "ˈdiːpˌfeɪk",
+    "ukphone": "ˈdiːpˌfeɪk"
+  },
+  {
+    "name": "gig economy",
+    "trans": [
+      "零工经济"
+    ],
+    "usphone": "ˈɡɪɡ ɪˌkɑːnəmi",
+    "ukphone": "ˈɡɪɡ ɪˌkɒnəmi"
+  },
+  {
+    "name": "creator economy",
+    "trans": [
+      "创作者经济"
+    ],
+    "usphone": "kriˈeɪtər ɪˌkɑːnəmi",
+    "ukphone": "kriˈeɪtər ɪˌkɒnəmi"
+  },
+  {
+    "name": "clickbait",
+    "trans": [
+      "标题党",
+      "诱饵链接"
+    ],
+    "usphone": "ˈklɪkˌbeɪt",
+    "ukphone": "ˈklɪkˌbeɪt"
+  },
+  {
+    "name": "influencer",
+    "trans": [
+      "网红",
+      "意见领袖"
+    ],
+    "usphone": "ˈɪnfluənsər",
+    "ukphone": "ˈɪnfluənsə"
+  },
+  {
+    "name": "cancel culture",
+    "trans": [
+      "取消文化",
+      "网络抵制风气"
+    ],
+    "usphone": "ˈkænsəl ˌkʌltʃər",
+    "ukphone": "ˈkænsəl ˌkʌltʃə"
+  },
+  {
+    "name": "fake news",
+    "trans": [
+      "假新闻"
+    ],
+    "usphone": "ˌfeɪk ˈnuːz",
+    "ukphone": "ˌfeɪk ˈnjuːz"
+  },
+  {
+    "name": "misinformation",
+    "trans": [
+      "错误信息",
+      "不实信息"
+    ],
+    "usphone": "ˌmɪsɪnfərˈmeɪʃən",
+    "ukphone": "ˌmɪsɪnfəˈmeɪʃən"
+  },
+  {
+    "name": "disinformation",
+    "trans": [
+      "蓄意散布的假信息"
+    ],
+    "usphone": "ˌdɪsɪnfərˈmeɪʃən",
+    "ukphone": "ˌdɪsɪnfəˈmeɪʃən"
+  },
+  {
+    "name": "troll farm",
+    "trans": [
+      "网络水军工厂"
+    ],
+    "usphone": "ˈtroʊl ˌfɑːrm",
+    "ukphone": "ˈtrəʊl ˌfɑːm"
+  },
+  {
+    "name": "keyboard warrior",
+    "trans": [
+      "键盘侠"
+    ],
+    "usphone": "ˈkiːˌbɔːrd ˌwɔːriər",
+    "ukphone": "ˈkiːˌbɔːd ˌwɒriə"
+  },
+  {
+    "name": "digital detox",
+    "trans": [
+      "数字排毒",
+      "暂别电子设备"
+    ],
+    "usphone": "ˈdɪdʒɪtəl ˈdiːtɑːks",
+    "ukphone": "ˈdɪdʒɪtəl ˈdiːtɒks"
+  },
+  {
+    "name": "screen time",
+    "trans": [
+      "屏幕使用时间"
+    ],
+    "usphone": "ˈskriːn ˌtaɪm",
+    "ukphone": "ˈskriːn ˌtaɪm"
+  },
+  {
+    "name": "digital native",
+    "trans": [
+      "数字原住民"
+    ],
+    "usphone": "ˈdɪdʒɪtəl ˈneɪtɪv",
+    "ukphone": "ˈdɪdʒɪtəl ˈneɪtɪv"
+  },
+  {
+    "name": "digital divide",
+    "trans": [
+      "数字鸿沟"
+    ],
+    "usphone": "ˈdɪdʒɪtəl dɪˈvaɪd",
+    "ukphone": "ˈdɪdʒɪtəl dɪˈvaɪd"
+  },
+  {
+    "name": "big tech",
+    "trans": [
+      "科技巨头"
+    ],
+    "usphone": "ˌbɪɡ ˈtɛk",
+    "ukphone": "ˌbɪɡ ˈtɛk"
+  },
+  {
+    "name": "surveillance capitalism",
+    "trans": [
+      "监控资本主义"
+    ],
+    "usphone": "sərˈveɪləns ˈkæpɪtəˌlɪzəm",
+    "ukphone": "səˈveɪləns ˈkæpɪtəˌlɪzəm"
+  },
+  {
+    "name": "data mining",
+    "trans": [
+      "数据挖掘"
+    ],
+    "usphone": "ˈdeɪtə ˌmaɪnɪŋ",
+    "ukphone": "ˈdeɪtə ˌmaɪnɪŋ"
+  },
+  {
+    "name": "data breach",
+    "trans": [
+      "数据泄露"
+    ],
+    "usphone": "ˈdeɪtə ˌbriːtʃ",
+    "ukphone": "ˈdeɪtə ˌbriːtʃ"
+  },
+  {
+    "name": "algorithmic bias",
+    "trans": [
+      "算法偏见"
+    ],
+    "usphone": "ˌælɡəˈrɪðmɪk ˈbaɪəs",
+    "ukphone": "ˌælɡəˈrɪðmɪk ˈbaɪəs"
+  },
+  {
+    "name": "generative AI",
+    "trans": [
+      "生成式人工智能"
+    ],
+    "usphone": "ˈdʒɛnərətɪv ˌeɪ ˈaɪ",
+    "ukphone": "ˈdʒɛnərətɪv ˌeɪ ˈaɪ"
+  },
+  {
+    "name": "chatbot",
+    "trans": [
+      "聊天机器人"
+    ],
+    "usphone": "ˈtʃætˌbɑːt",
+    "ukphone": "ˈtʃætˌbɒt"
+  },
+  {
+    "name": "tech-savvy",
+    "trans": [
+      "精通科技的"
+    ],
+    "usphone": "ˈtɛk ˌsævi",
+    "ukphone": "ˈtɛk ˌsævi"
+  },
+  {
+    "name": "early adopter",
+    "trans": [
+      "早期采用者",
+      "尝鲜者"
+    ],
+    "usphone": "ˌɜːrli əˈdɑːptər",
+    "ukphone": "ˌɜːli əˈdɒptə"
+  },
+  {
+    "name": "go viral",
+    "trans": [
+      "疯传",
+      "爆红网络"
+    ],
+    "usphone": "ˌɡoʊ ˈvaɪrəl",
+    "ukphone": "ˌɡəʊ ˈvaɪrəl"
+  },
+  {
+    "name": "trending topic",
+    "trans": [
+      "热门话题",
+      "热搜"
+    ],
+    "usphone": "ˈtrɛndɪŋ ˈtɑːpɪk",
+    "ukphone": "ˈtrɛndɪŋ ˈtɒpɪk"
+  },
+  {
+    "name": "content moderation",
+    "trans": [
+      "内容审核"
+    ],
+    "usphone": "ˈkɑːntɛnt ˌmɑːdəˈreɪʃən",
+    "ukphone": "ˈkɒntɛnt ˌmɒdəˈreɪʃən"
+  },
+  {
+    "name": "shadow ban",
+    "trans": [
+      "影子封禁",
+      "限流"
+    ],
+    "usphone": "ˈʃædoʊ ˌbæn",
+    "ukphone": "ˈʃædəʊ ˌbæn"
+  },
+  {
+    "name": "binge-watch",
+    "trans": [
+      "刷剧",
+      "连续追剧"
+    ],
+    "usphone": "ˈbɪndʒ ˌwɑːtʃ",
+    "ukphone": "ˈbɪndʒ ˌwɒtʃ"
+  },
+  {
+    "name": "FOMO",
+    "trans": [
+      "错失恐惧症"
+    ],
+    "usphone": "ˈfoʊmoʊ",
+    "ukphone": "ˈfəʊməʊ"
+  },
+  {
+    "name": "meme",
+    "trans": [
+      "网络迷因",
+      "梗图"
+    ],
+    "usphone": "miːm",
+    "ukphone": "miːm"
+  },
+  {
+    "name": "catfishing",
+    "trans": [
+      "网络假身份诈骗"
+    ],
+    "usphone": "ˈkætˌfɪʃɪŋ",
+    "ukphone": "ˈkætˌfɪʃɪŋ"
+  },
+  {
+    "name": "phishing scam",
+    "trans": [
+      "网络钓鱼诈骗"
+    ],
+    "usphone": "ˈfɪʃɪŋ ˌskæm",
+    "ukphone": "ˈfɪʃɪŋ ˌskæm"
+  },
+  {
+    "name": "tech backlash",
+    "trans": [
+      "对科技的强烈抵制"
+    ],
+    "usphone": "ˈtɛk ˌbæklæʃ",
+    "ukphone": "ˈtɛk ˌbæklæʃ"
+  },
+  {
+    "name": "game changer",
+    "trans": [
+      "改变格局的事物",
+      "颠覆性因素"
+    ],
+    "usphone": "ˈɡeɪm ˌtʃeɪndʒər",
+    "ukphone": "ˈɡeɪm ˌtʃeɪndʒə"
+  },
+  {
+    "name": "paradigm shift",
+    "trans": [
+      "范式转变"
+    ],
+    "usphone": "ˈpærəˌdaɪm ʃɪft",
+    "ukphone": "ˈpærədaɪm ʃɪft"
+  },
+  {
+    "name": "tipping point",
+    "trans": [
+      "临界点",
+      "引爆点"
+    ],
+    "usphone": "ˈtɪpɪŋ pɔɪnt",
+    "ukphone": "ˈtɪpɪŋ pɔɪnt"
+  },
+  {
+    "name": "frictionless",
+    "trans": [
+      "无摩擦的",
+      "顺畅无阻的"
+    ],
+    "usphone": "ˈfrɪkʃənləs",
+    "ukphone": "ˈfrɪkʃənləs"
+  },
+  {
+    "name": "moonshot",
+    "trans": [
+      "登月式宏大计划"
+    ],
+    "usphone": "ˈmuːnʃɑːt",
+    "ukphone": "ˈmuːnʃɒt"
+  },
+  {
+    "name": "bleeding edge",
+    "trans": [
+      "最尖端",
+      "前沿(风险较高)"
+    ],
+    "usphone": "ˌbliːdɪŋ ˈɛdʒ",
+    "ukphone": "ˌbliːdɪŋ ˈɛdʒ"
+  },
+  {
+    "name": "incumbent",
+    "trans": [
+      "在位企业",
+      "现有巨头"
+    ],
+    "usphone": "ɪnˈkʌmbənt",
+    "ukphone": "ɪnˈkʌmbənt"
+  },
+  {
+    "name": "legacy player",
+    "trans": [
+      "老牌企业",
+      "传统厂商"
+    ],
+    "usphone": "ˈlɛɡəsi ˌpleɪər",
+    "ukphone": "ˈlɛɡəsi ˌpleɪə"
+  },
+  {
+    "name": "disruptor",
+    "trans": [
+      "颠覆者"
+    ],
+    "usphone": "dɪsˈrʌptər",
+    "ukphone": "dɪsˈrʌptə"
+  },
+  {
+    "name": "upstart",
+    "trans": [
+      "后起之秀",
+      "新贵"
+    ],
+    "usphone": "ˈʌpstɑːrt",
+    "ukphone": "ˈʌpstɑːt"
+  },
+  {
+    "name": "first mover",
+    "trans": [
+      "先行者",
+      "先发企业"
+    ],
+    "usphone": "ˌfɜːrst ˈmuːvər",
+    "ukphone": "ˌfɜːst ˈmuːvə"
+  },
+  {
+    "name": "breakthrough",
+    "trans": [
+      "重大突破"
+    ],
+    "usphone": "ˈbreɪkθruː",
+    "ukphone": "ˈbreɪkθruː"
+  },
+  {
+    "name": "cutting edge",
+    "trans": [
+      "尖端",
+      "最前沿"
+    ],
+    "usphone": "ˌkʌtɪŋ ˈɛdʒ",
+    "ukphone": "ˌkʌtɪŋ ˈɛdʒ"
+  },
+  {
+    "name": "killer app",
+    "trans": [
+      "杀手级应用"
+    ],
+    "usphone": "ˌkɪlər ˈæp",
+    "ukphone": "ˌkɪlər ˈæp"
+  },
+  {
+    "name": "hype cycle",
+    "trans": [
+      "技术炒作周期"
+    ],
+    "usphone": "ˈhaɪp ˌsaɪkəl",
+    "ukphone": "ˈhaɪp ˌsaɪkəl"
+  },
+  {
+    "name": "buzzword",
+    "trans": [
+      "流行术语",
+      "时髦词"
+    ],
+    "usphone": "ˈbʌzwɜːrd",
+    "ukphone": "ˈbʌzwɜːd"
+  },
+  {
+    "name": "vaporware",
+    "trans": [
+      "雾件",
+      "空头产品"
+    ],
+    "usphone": "ˈveɪpərwɛr",
+    "ukphone": "ˈveɪpəweə"
+  },
+  {
+    "name": "unicorn",
+    "trans": [
+      "独角兽企业"
+    ],
+    "usphone": "ˈjuːnɪkɔːrn",
+    "ukphone": "ˈjuːnɪkɔːn"
+  },
+  {
+    "name": "scale-up",
+    "trans": [
+      "高速成长型企业"
+    ],
+    "usphone": "ˈskeɪl ʌp",
+    "ukphone": "ˈskeɪl ʌp"
+  },
+  {
+    "name": "pivot",
+    "trans": [
+      "战略转型",
+      "转向"
+    ],
+    "usphone": "ˈpɪvət",
+    "ukphone": "ˈpɪvət"
+  },
+  {
+    "name": "leapfrog",
+    "trans": [
+      "跨越式超越"
+    ],
+    "usphone": "ˈliːpfrɔːɡ",
+    "ukphone": "ˈliːpfrɒɡ"
+  },
+  {
+    "name": "inflection point",
+    "trans": [
+      "拐点",
+      "转折点"
+    ],
+    "usphone": "ɪnˈflɛkʃən pɔɪnt",
+    "ukphone": "ɪnˈflɛkʃən pɔɪnt"
+  },
+  {
+    "name": "sea change",
+    "trans": [
+      "巨变",
+      "根本性转变"
+    ],
+    "usphone": "ˈsiː tʃeɪndʒ",
+    "ukphone": "ˈsiː tʃeɪndʒ"
+  },
+  {
+    "name": "watershed moment",
+    "trans": [
+      "分水岭时刻"
+    ],
+    "usphone": "ˈwɔːtərʃɛd ˌmoʊmənt",
+    "ukphone": "ˈwɔːtəʃɛd ˌməʊmənt"
+  },
+  {
+    "name": "level playing field",
+    "trans": [
+      "公平竞争环境"
+    ],
+    "usphone": "ˌlɛvəl ˈpleɪɪŋ fiːld",
+    "ukphone": "ˌlɛvəl ˈpleɪɪŋ fiːld"
+  },
+  {
+    "name": "arms race",
+    "trans": [
+      "军备竞赛",
+      "激烈角逐"
+    ],
+    "usphone": "ˈɑːrmz reɪs",
+    "ukphone": "ˈɑːmz reɪs"
+  },
+  {
+    "name": "gold rush",
+    "trans": [
+      "淘金热",
+      "跟风热潮"
+    ],
+    "usphone": "ˈɡoʊld rʌʃ",
+    "ukphone": "ˈɡəʊld rʌʃ"
+  },
+  {
+    "name": "low-hanging fruit",
+    "trans": [
+      "唾手可得的成果"
+    ],
+    "usphone": "ˌloʊ hæŋɪŋ ˈfruːt",
+    "ukphone": "ˌləʊ hæŋɪŋ ˈfruːt"
+  },
+  {
+    "name": "secret sauce",
+    "trans": [
+      "独门秘诀",
+      "制胜法宝"
+    ],
+    "usphone": "ˌsiːkrət ˈsɔːs",
+    "ukphone": "ˌsiːkrət ˈsɔːs"
+  },
+  {
+    "name": "mass adoption",
+    "trans": [
+      "大规模普及"
+    ],
+    "usphone": "ˌmæs əˈdɑːpʃən",
+    "ukphone": "ˌmæs əˈdɒpʃən"
+  },
+  {
+    "name": "network effect",
+    "trans": [
+      "网络效应"
+    ],
+    "usphone": "ˈnɛtwɜːrk ɪˌfɛkt",
+    "ukphone": "ˈnɛtwɜːk ɪˌfɛkt"
+  },
+  {
+    "name": "walled garden",
+    "trans": [
+      "封闭生态",
+      "围墙花园"
+    ],
+    "usphone": "ˌwɔːld ˈɡɑːrdən",
+    "ukphone": "ˌwɔːld ˈɡɑːdən"
+  },
+  {
+    "name": "tech titan",
+    "trans": [
+      "科技巨头"
+    ],
+    "usphone": "ˈtɛk ˌtaɪtən",
+    "ukphone": "ˈtɛk ˌtaɪtən"
+  },
+  {
+    "name": "make waves",
+    "trans": [
+      "引起轰动",
+      "掀起波澜"
+    ],
+    "usphone": "ˌmeɪk ˈweɪvz",
+    "ukphone": "ˌmeɪk ˈweɪvz"
+  },
+  {
+    "name": "gain traction",
+    "trans": [
+      "获得关注",
+      "逐渐流行"
+    ],
+    "usphone": "ˌɡeɪn ˈtrækʃən",
+    "ukphone": "ˌɡeɪn ˈtrækʃən"
+  },
+  {
+    "name": "shake up",
+    "trans": [
+      "彻底改组",
+      "重塑格局"
+    ],
+    "usphone": "ˌʃeɪk ˈʌp",
+    "ukphone": "ˌʃeɪk ˈʌp"
+  },
+  {
+    "name": "move the needle",
+    "trans": [
+      "带来显著改变"
+    ],
+    "usphone": "ˌmuːv ðə ˈniːdəl",
+    "ukphone": "ˌmuːv ðə ˈniːdəl"
+  },
+  {
+    "name": "push the envelope",
+    "trans": [
+      "突破极限",
+      "挑战边界"
+    ],
+    "usphone": "ˌpʊʃ ði ˈɛnvəloʊp",
+    "ukphone": "ˌpʊʃ ði ˈɛnvələʊp"
+  },
+  {
+    "name": "future-proof",
+    "trans": [
+      "经得起未来考验的",
+      "面向未来"
+    ],
+    "usphone": "ˈfjuːtʃər pruːf",
+    "ukphone": "ˈfjuːtʃə pruːf"
+  },
+  {
+    "name": "bellwether",
+    "trans": [
+      "风向标",
+      "领头羊"
+    ],
+    "usphone": "ˈbɛlˌwɛðər",
+    "ukphone": "ˈbɛlˌwɛðə"
+  },
+  {
+    "name": "windfall",
+    "trans": [
+      "意外之财",
+      "暴利"
+    ],
+    "usphone": "ˈwɪndˌfɔːl",
+    "ukphone": "ˈwɪndfɔːl"
+  },
+  {
+    "name": "headwind",
+    "trans": [
+      "逆风",
+      "不利因素"
+    ],
+    "usphone": "ˈhɛdˌwɪnd",
+    "ukphone": "ˈhɛdwɪnd"
+  },
+  {
+    "name": "tailwind",
+    "trans": [
+      "顺风",
+      "有利因素"
+    ],
+    "usphone": "ˈteɪlˌwɪnd",
+    "ukphone": "ˈteɪlwɪnd"
+  },
+  {
+    "name": "bottleneck",
+    "trans": [
+      "瓶颈",
+      "阻碍"
+    ],
+    "usphone": "ˈbɑːtəlˌnɛk",
+    "ukphone": "ˈbɒtəlnɛk"
+  },
+  {
+    "name": "consolidation",
+    "trans": [
+      "行业整合",
+      "盘整"
+    ],
+    "usphone": "kənˌsɑːlɪˈdeɪʃən",
+    "ukphone": "kənˌsɒlɪˈdeɪʃən"
+  },
+  {
+    "name": "price war",
+    "trans": [
+      "价格战"
+    ],
+    "usphone": "ˈpraɪs wɔːr",
+    "ukphone": "ˈpraɪs wɔː"
+  },
+  {
+    "name": "market share",
+    "trans": [
+      "市场份额"
+    ],
+    "usphone": "ˌmɑːrkɪt ˈʃɛr",
+    "ukphone": "ˌmɑːkɪt ˈʃeə"
+  },
+  {
+    "name": "bottom line",
+    "trans": [
+      "净利润",
+      "底线"
+    ],
+    "usphone": "ˌbɑːtəm ˈlaɪn",
+    "ukphone": "ˌbɒtəm ˈlaɪn"
+  },
+  {
+    "name": "flagship product",
+    "trans": [
+      "旗舰产品"
+    ],
+    "usphone": "ˈflæɡˌʃɪp ˈprɑːdʌkt",
+    "ukphone": "ˈflæɡʃɪp ˈprɒdʌkt"
+  },
+  {
+    "name": "top line",
+    "trans": [
+      "营业收入",
+      "营收"
+    ],
+    "usphone": "ˌtɑːp ˈlaɪn",
+    "ukphone": "ˌtɒp ˈlaɪn"
+  },
+  {
+    "name": "bull market",
+    "trans": [
+      "牛市"
+    ],
+    "usphone": "ˈbʊl ˌmɑːrkɪt",
+    "ukphone": "ˈbʊl ˌmɑːkɪt"
+  },
+  {
+    "name": "bear market",
+    "trans": [
+      "熊市"
+    ],
+    "usphone": "ˈbɛr ˌmɑːrkɪt",
+    "ukphone": "ˈbeə ˌmɑːkɪt"
+  },
+  {
+    "name": "sell-off",
+    "trans": [
+      "抛售潮"
+    ],
+    "usphone": "ˈsɛl ˌɔːf",
+    "ukphone": "ˈsɛl ˌɒf"
+  },
+  {
+    "name": "rally",
+    "trans": [
+      "反弹",
+      "大涨"
+    ],
+    "usphone": "ˈræli",
+    "ukphone": "ˈræli"
+  },
+  {
+    "name": "volatility",
+    "trans": [
+      "波动性"
+    ],
+    "usphone": "ˌvɑːləˈtɪləti",
+    "ukphone": "ˌvɒləˈtɪləti"
+  },
+  {
+    "name": "blue chip",
+    "trans": [
+      "蓝筹股"
+    ],
+    "usphone": "ˌbluː ˈtʃɪp",
+    "ukphone": "ˌbluː ˈtʃɪp"
+  },
+  {
+    "name": "earnings beat",
+    "trans": [
+      "业绩超预期"
+    ],
+    "usphone": "ˈɜːrnɪŋz biːt",
+    "ukphone": "ˈɜːnɪŋz biːt"
+  },
+  {
+    "name": "profit warning",
+    "trans": [
+      "盈利预警"
+    ],
+    "usphone": "ˈprɑːfɪt ˌwɔːrnɪŋ",
+    "ukphone": "ˈprɒfɪt ˌwɔːnɪŋ"
+  },
+  {
+    "name": "profit margin",
+    "trans": [
+      "利润率"
+    ],
+    "usphone": "ˈprɑːfɪt ˌmɑːrdʒɪn",
+    "ukphone": "ˈprɒfɪt ˌmɑːdʒɪn"
+  },
+  {
+    "name": "cash cow",
+    "trans": [
+      "摇钱树",
+      "现金牛业务"
+    ],
+    "usphone": "ˈkæʃ kaʊ",
+    "ukphone": "ˈkæʃ kaʊ"
+  },
+  {
+    "name": "merger",
+    "trans": [
+      "合并"
+    ],
+    "usphone": "ˈmɜːrdʒər",
+    "ukphone": "ˈmɜːdʒə"
+  },
+  {
+    "name": "acquisition",
+    "trans": [
+      "收购"
+    ],
+    "usphone": "ˌækwɪˈzɪʃən",
+    "ukphone": "ˌækwɪˈzɪʃən"
+  },
+  {
+    "name": "hostile takeover",
+    "trans": [
+      "恶意收购"
+    ],
+    "usphone": "ˌhɑːstəl ˈteɪkˌoʊvər",
+    "ukphone": "ˌhɒstaɪl ˈteɪkˌəʊvə"
+  },
+  {
+    "name": "spin-off",
+    "trans": [
+      "分拆上市",
+      "分拆公司"
+    ],
+    "usphone": "ˈspɪn ˌɔːf",
+    "ukphone": "ˈspɪn ˌɒf"
+  },
+  {
+    "name": "shake-up",
+    "trans": [
+      "重大改组"
+    ],
+    "usphone": "ˈʃeɪk ˌʌp",
+    "ukphone": "ˈʃeɪk ˌʌp"
+  },
+  {
+    "name": "downsizing",
+    "trans": [
+      "裁员",
+      "缩减规模"
+    ],
+    "usphone": "ˈdaʊnˌsaɪzɪŋ",
+    "ukphone": "ˈdaʊnsaɪzɪŋ"
+  },
+  {
+    "name": "bailout",
+    "trans": [
+      "紧急救助",
+      "纾困"
+    ],
+    "usphone": "ˈbeɪlˌaʊt",
+    "ukphone": "ˈbeɪlaʊt"
+  },
+  {
+    "name": "downturn",
+    "trans": [
+      "经济下行",
+      "低迷"
+    ],
+    "usphone": "ˈdaʊnˌtɜːrn",
+    "ukphone": "ˈdaʊntɜːn"
+  },
+  {
+    "name": "soft landing",
+    "trans": [
+      "软着陆"
+    ],
+    "usphone": "ˌsɔːft ˈlændɪŋ",
+    "ukphone": "ˌsɒft ˈlændɪŋ"
+  },
+  {
+    "name": "supply glut",
+    "trans": [
+      "供应过剩"
+    ],
+    "usphone": "səˈplaɪ ɡlʌt",
+    "ukphone": "səˈplaɪ ɡlʌt"
+  },
+  {
+    "name": "supply chain",
+    "trans": [
+      "供应链"
+    ],
+    "usphone": "səˈplaɪ tʃeɪn",
+    "ukphone": "səˈplaɪ tʃeɪn"
+  },
+  {
+    "name": "front-runner",
+    "trans": [
+      "领跑者",
+      "热门人选"
+    ],
+    "usphone": "ˌfrʌnt ˈrʌnər",
+    "ukphone": "ˌfrʌnt ˈrʌnə"
+  },
+  {
+    "name": "market leader",
+    "trans": [
+      "市场领导者"
+    ],
+    "usphone": "ˌmɑːrkɪt ˈliːdər",
+    "ukphone": "ˌmɑːkɪt ˈliːdə"
+  },
+  {
+    "name": "valuation",
+    "trans": [
+      "估值"
+    ],
+    "usphone": "ˌvæljuˈeɪʃən",
+    "ukphone": "ˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "stake",
+    "trans": [
+      "股份",
+      "持股"
+    ],
+    "usphone": "steɪk",
+    "ukphone": "steɪk"
+  },
+  {
+    "name": "go public",
+    "trans": [
+      "上市"
+    ],
+    "usphone": "ˌɡoʊ ˈpʌblɪk",
+    "ukphone": "ˌɡəʊ ˈpʌblɪk"
+  },
+  {
+    "name": "antitrust probe",
+    "trans": [
+      "反垄断调查"
+    ],
+    "usphone": "ˌæntiˈtrʌst proʊb",
+    "ukphone": "ˌæntiˈtrʌst prəʊb"
+  },
+  {
+    "name": "break even",
+    "trans": [
+      "收支平衡"
+    ],
+    "usphone": "ˌbreɪk ˈiːvən",
+    "ukphone": "ˌbreɪk ˈiːvən"
+  },
+  {
+    "name": "austerity",
+    "trans": [
+      "财政紧缩",
+      "紧缩政策"
+    ],
+    "usphone": "ɔˈstɛrəti",
+    "ukphone": "ɒˈstɛrəti"
+  },
+  {
+    "name": "stimulus package",
+    "trans": [
+      "经济刺激计划",
+      "一揽子刺激措施"
+    ],
+    "usphone": "ˈstɪmjələs ˈpækɪdʒ",
+    "ukphone": "ˈstɪmjʊləs ˈpækɪdʒ"
+  },
+  {
+    "name": "supply shock",
+    "trans": [
+      "供给冲击"
+    ],
+    "usphone": "səˈplaɪ ʃɑːk",
+    "ukphone": "səˈplaɪ ʃɒk"
+  },
+  {
+    "name": "hard landing",
+    "trans": [
+      "经济硬着陆"
+    ],
+    "usphone": "ˌhɑːrd ˈlændɪŋ",
+    "ukphone": "ˌhɑːd ˈlændɪŋ"
+  },
+  {
+    "name": "cost of living",
+    "trans": [
+      "生活成本"
+    ],
+    "usphone": "ˌkɔːst əv ˈlɪvɪŋ",
+    "ukphone": "ˌkɒst əv ˈlɪvɪŋ"
+  },
+  {
+    "name": "safety net",
+    "trans": [
+      "社会保障网",
+      "兜底保障"
+    ],
+    "usphone": "ˈseɪfti nɛt",
+    "ukphone": "ˈseɪfti nɛt"
+  },
+  {
+    "name": "bipartisan",
+    "trans": [
+      "两党的",
+      "获两党支持的"
+    ],
+    "usphone": "ˌbaɪˈpɑːrtəzən",
+    "ukphone": "ˌbaɪpɑːtɪˈzæn"
+  },
+  {
+    "name": "regulatory crackdown",
+    "trans": [
+      "监管整治",
+      "监管重拳"
+    ],
+    "usphone": "ˈrɛɡjələtɔːri ˈkrækdaʊn",
+    "ukphone": "ˌrɛɡjʊˈleɪtəri ˈkrækdaʊn"
+  },
+  {
+    "name": "gridlock",
+    "trans": [
+      "政治僵局"
+    ],
+    "usphone": "ˈɡrɪdlɑːk",
+    "ukphone": "ˈɡrɪdlɒk"
+  },
+  {
+    "name": "rate hike",
+    "trans": [
+      "加息"
+    ],
+    "usphone": "ˈreɪt haɪk",
+    "ukphone": "ˈreɪt haɪk"
+  },
+  {
+    "name": "rate cut",
+    "trans": [
+      "降息"
+    ],
+    "usphone": "ˈreɪt kʌt",
+    "ukphone": "ˈreɪt kʌt"
+  },
+  {
+    "name": "monetary tightening",
+    "trans": [
+      "货币紧缩"
+    ],
+    "usphone": "ˈmɑːnəteri ˈtaɪtənɪŋ",
+    "ukphone": "ˈmʌnɪtəri ˈtaɪtənɪŋ"
+  },
+  {
+    "name": "quantitative easing",
+    "trans": [
+      "量化宽松"
+    ],
+    "usphone": "ˈkwɑːntəteɪtɪv ˈiːzɪŋ",
+    "ukphone": "ˈkwɒntɪtətɪv ˈiːzɪŋ"
+  },
+  {
+    "name": "fiscal cliff",
+    "trans": [
+      "财政悬崖"
+    ],
+    "usphone": "ˈfɪskəl klɪf",
+    "ukphone": "ˈfɪskəl klɪf"
+  },
+  {
+    "name": "debt ceiling",
+    "trans": [
+      "债务上限"
+    ],
+    "usphone": "ˈdɛt ˌsiːlɪŋ",
+    "ukphone": "ˈdɛt ˌsiːlɪŋ"
+  },
+  {
+    "name": "budget deficit",
+    "trans": [
+      "预算赤字"
+    ],
+    "usphone": "ˈbʌdʒɪt ˈdɛfəsɪt",
+    "ukphone": "ˈbʌdʒɪt ˈdɛfɪsɪt"
+  },
+  {
+    "name": "trade war",
+    "trans": [
+      "贸易战"
+    ],
+    "usphone": "ˈtreɪd wɔːr",
+    "ukphone": "ˈtreɪd wɔː"
+  },
+  {
+    "name": "tariff hike",
+    "trans": [
+      "上调关税"
+    ],
+    "usphone": "ˈtærɪf haɪk",
+    "ukphone": "ˈtærɪf haɪk"
+  },
+  {
+    "name": "headline inflation",
+    "trans": [
+      "总体通胀率"
+    ],
+    "usphone": "ˈhɛdlaɪn ɪnˈfleɪʃən",
+    "ukphone": "ˈhɛdlaɪn ɪnˈfleɪʃən"
+  },
+  {
+    "name": "core inflation",
+    "trans": [
+      "核心通胀"
+    ],
+    "usphone": "ˌkɔːr ɪnˈfleɪʃən",
+    "ukphone": "ˌkɔːr ɪnˈfleɪʃən"
+  },
+  {
+    "name": "stagflation",
+    "trans": [
+      "滞胀"
+    ],
+    "usphone": "ˌstæɡˈfleɪʃən",
+    "ukphone": "ˌstæɡˈfleɪʃən"
+  },
+  {
+    "name": "recession fears",
+    "trans": [
+      "衰退担忧"
+    ],
+    "usphone": "rɪˈsɛʃən fɪrz",
+    "ukphone": "rɪˈsɛʃən fɪəz"
+  },
+  {
+    "name": "economic headwinds",
+    "trans": [
+      "经济逆风",
+      "经济阻力"
+    ],
+    "usphone": "ˌɛkəˈnɑːmɪk ˈhɛdwɪndz",
+    "ukphone": "ˌiːkəˈnɒmɪk ˈhɛdwɪndz"
+  },
+  {
+    "name": "belt-tightening",
+    "trans": [
+      "勒紧裤腰带",
+      "节省开支"
+    ],
+    "usphone": "ˈbɛlt ˌtaɪtənɪŋ",
+    "ukphone": "ˈbɛlt ˌtaɪtənɪŋ"
+  },
+  {
+    "name": "windfall tax",
+    "trans": [
+      "暴利税"
+    ],
+    "usphone": "ˈwɪndfɔːl tæks",
+    "ukphone": "ˈwɪndfɔːl tæks"
+  },
+  {
+    "name": "tax relief",
+    "trans": [
+      "税收减免"
+    ],
+    "usphone": "ˈtæks rɪˌliːf",
+    "ukphone": "ˈtæks rɪˌliːf"
+  },
+  {
+    "name": "trickle-down economics",
+    "trans": [
+      "涓滴经济学"
+    ],
+    "usphone": "ˌtrɪkəl daʊn ˌɛkəˈnɑːmɪks",
+    "ukphone": "ˌtrɪkəl daʊn ˌiːkəˈnɒmɪks"
+  },
+  {
+    "name": "sticker shock",
+    "trans": [
+      "价格惊吓",
+      "标价过高的震惊"
+    ],
+    "usphone": "ˈstɪkər ʃɑːk",
+    "ukphone": "ˈstɪkə ʃɒk"
+  },
+  {
+    "name": "wage stagnation",
+    "trans": [
+      "工资停滞"
+    ],
+    "usphone": "ˈweɪdʒ stæɡˈneɪʃən",
+    "ukphone": "ˈweɪdʒ stæɡˈneɪʃən"
+  },
+  {
+    "name": "labor crunch",
+    "trans": [
+      "用工荒",
+      "劳动力短缺"
+    ],
+    "usphone": "ˈleɪbər krʌntʃ",
+    "ukphone": "ˈleɪbə krʌntʃ"
+  },
+  {
+    "name": "supply chain bottleneck",
+    "trans": [
+      "供应链瓶颈"
+    ],
+    "usphone": "səˈplaɪ tʃeɪn ˈbɑːtəlnɛk",
+    "ukphone": "səˈplaɪ tʃeɪn ˈbɒtəlnɛk"
+  },
+  {
+    "name": "lame duck",
+    "trans": [
+      "跛脚鸭",
+      "即将卸任的掌权者"
+    ],
+    "usphone": "ˌleɪm ˈdʌk",
+    "ukphone": "ˌleɪm ˈdʌk"
+  },
+  {
+    "name": "red tape",
+    "trans": [
+      "繁文缛节",
+      "官僚手续"
+    ],
+    "usphone": "ˌrɛd ˈteɪp",
+    "ukphone": "ˌrɛd ˈteɪp"
+  },
+  {
+    "name": "policy U-turn",
+    "trans": [
+      "政策大转弯"
+    ],
+    "usphone": "ˈpɑːləsi ˈjuː tɜːrn",
+    "ukphone": "ˈpɒləsi ˈjuː tɜːn"
+  },
+  {
+    "name": "kick the can",
+    "trans": [
+      "拖延问题",
+      "把难题往后推"
+    ],
+    "usphone": "ˌkɪk ðə ˈkæn",
+    "ukphone": "ˌkɪk ðə ˈkæn"
+  },
+  {
+    "name": "sweeping reforms",
+    "trans": [
+      "全面改革",
+      "大刀阔斧的改革"
+    ],
+    "usphone": "ˈswiːpɪŋ rɪˈfɔːrmz",
+    "ukphone": "ˈswiːpɪŋ rɪˈfɔːmz"
+  },
+  {
+    "name": "diplomatic row",
+    "trans": [
+      "外交争端",
+      "外交风波"
+    ],
+    "usphone": "ˌdɪpləˈmætɪk raʊ",
+    "ukphone": "ˌdɪpləˈmætɪk raʊ"
+  },
+  {
+    "name": "sanctions",
+    "trans": [
+      "制裁措施"
+    ],
+    "usphone": "ˈsæŋkʃənz",
+    "ukphone": "ˈsæŋkʃənz"
+  },
+  {
+    "name": "trade bloc",
+    "trans": [
+      "贸易集团"
+    ],
+    "usphone": "ˈtreɪd blɑːk",
+    "ukphone": "ˈtreɪd blɒk"
+  },
+  {
+    "name": "sphere of influence",
+    "trans": [
+      "势力范围"
+    ],
+    "usphone": "ˌsfɪr əv ˈɪnfluəns",
+    "ukphone": "ˌsfɪər əv ˈɪnfluəns"
+  },
+  {
+    "name": "flashpoint",
+    "trans": [
+      "冲突引爆点",
+      "热点地区"
+    ],
+    "usphone": "ˈflæʃpɔɪnt",
+    "ukphone": "ˈflæʃpɔɪnt"
+  },
+  {
+    "name": "ceasefire",
+    "trans": [
+      "停火",
+      "停火协议"
+    ],
+    "usphone": "ˈsiːsˌfaɪər",
+    "ukphone": "ˈsiːsˌfaɪə"
+  },
+  {
+    "name": "proxy conflict",
+    "trans": [
+      "代理人冲突"
+    ],
+    "usphone": "ˈprɑːksi ˈkɑːnflɪkt",
+    "ukphone": "ˈprɒksi ˈkɒnflɪkt"
+  },
+  {
+    "name": "soft power",
+    "trans": [
+      "软实力"
+    ],
+    "usphone": "ˌsɔːft ˈpaʊər",
+    "ukphone": "ˌsɒft ˈpaʊə"
+  },
+  {
+    "name": "multilateral",
+    "trans": [
+      "多边的"
+    ],
+    "usphone": "ˌmʌltiˈlætərəl",
+    "ukphone": "ˌmʌltiˈlætərəl"
+  },
+  {
+    "name": "bilateral talks",
+    "trans": [
+      "双边会谈"
+    ],
+    "usphone": "ˌbaɪˈlætərəl tɔːks",
+    "ukphone": "ˌbaɪˈlætərəl tɔːks"
+  },
+  {
+    "name": "summit",
+    "trans": [
+      "峰会",
+      "首脑会议"
+    ],
+    "usphone": "ˈsʌmɪt",
+    "ukphone": "ˈsʌmɪt"
+  },
+  {
+    "name": "standoff",
+    "trans": [
+      "僵持",
+      "对峙"
+    ],
+    "usphone": "ˈstændˌɔːf",
+    "ukphone": "ˈstændɒf"
+  },
+  {
+    "name": "stalemate",
+    "trans": [
+      "僵局"
+    ],
+    "usphone": "ˈsteɪlmeɪt",
+    "ukphone": "ˈsteɪlmeɪt"
+  },
+  {
+    "name": "brinkmanship",
+    "trans": [
+      "边缘政策"
+    ],
+    "usphone": "ˈbrɪŋkmənʃɪp",
+    "ukphone": "ˈbrɪŋkmənʃɪp"
+  },
+  {
+    "name": "saber-rattling",
+    "trans": [
+      "武力恫吓",
+      "炫耀武力"
+    ],
+    "usphone": "ˈseɪbər ˌrætəlɪŋ",
+    "ukphone": "ˈseɪbə ˌrætəlɪŋ"
+  },
+  {
+    "name": "detente",
+    "trans": [
+      "关系缓和"
+    ],
+    "usphone": "deɪˈtɑːnt",
+    "ukphone": "ˈdeɪtɒnt"
+  },
+  {
+    "name": "rapprochement",
+    "trans": [
+      "和解",
+      "恢复邦交"
+    ],
+    "usphone": "ˌræproʊʃˈmɑːn",
+    "ukphone": "ræˈprɒʃmɒŋ"
+  },
+  {
+    "name": "olive branch",
+    "trans": [
+      "橄榄枝",
+      "和解姿态"
+    ],
+    "usphone": "ˈɑːlɪv bræntʃ",
+    "ukphone": "ˈɒlɪv brɑːntʃ"
+  },
+  {
+    "name": "arms embargo",
+    "trans": [
+      "武器禁运"
+    ],
+    "usphone": "ˈɑːrmz ɪmˌbɑːrɡoʊ",
+    "ukphone": "ˈɑːmz ɪmˌbɑːɡəʊ"
+  },
+  {
+    "name": "tariff war",
+    "trans": [
+      "关税战"
+    ],
+    "usphone": "ˈtærɪf wɔːr",
+    "ukphone": "ˈtærɪf wɔː"
+  },
+  {
+    "name": "peace talks",
+    "trans": [
+      "和平谈判"
+    ],
+    "usphone": "ˈpiːs tɔːks",
+    "ukphone": "ˈpiːs tɔːks"
+  },
+  {
+    "name": "buffer zone",
+    "trans": [
+      "缓冲区"
+    ],
+    "usphone": "ˈbʌfər zoʊn",
+    "ukphone": "ˈbʌfə zəʊn"
+  },
+  {
+    "name": "power vacuum",
+    "trans": [
+      "权力真空"
+    ],
+    "usphone": "ˈpaʊər ˌvækjuːm",
+    "ukphone": "ˈpaʊə ˌvækjuːm"
+  },
+  {
+    "name": "regime change",
+    "trans": [
+      "政权更迭"
+    ],
+    "usphone": "reɪˈʒiːm tʃeɪndʒ",
+    "ukphone": "reɪˈʒiːm tʃeɪndʒ"
+  },
+  {
+    "name": "coup",
+    "trans": [
+      "政变"
+    ],
+    "usphone": "kuː",
+    "ukphone": "kuː"
+  },
+  {
+    "name": "sovereignty",
+    "trans": [
+      "主权"
+    ],
+    "usphone": "ˈsɑːvrənti",
+    "ukphone": "ˈsɒvrənti"
+  },
+  {
+    "name": "territorial dispute",
+    "trans": [
+      "领土争端"
+    ],
+    "usphone": "ˌterəˈtɔːriəl dɪˈspjuːt",
+    "ukphone": "ˌterɪˈtɔːriəl dɪˈspjuːt"
+  },
+  {
+    "name": "annexation",
+    "trans": [
+      "吞并",
+      "兼并"
+    ],
+    "usphone": "ˌænekˈseɪʃən",
+    "ukphone": "ˌænekˈseɪʃən"
+  },
+  {
+    "name": "humanitarian corridor",
+    "trans": [
+      "人道主义走廊"
+    ],
+    "usphone": "hjuːˌmænəˈteriən ˈkɔːrədər",
+    "ukphone": "hjuːˌmænɪˈteəriən ˈkɒrɪdɔː"
+  },
+  {
+    "name": "refugee crisis",
+    "trans": [
+      "难民危机"
+    ],
+    "usphone": "ˌrefjuˈdʒiː ˈkraɪsɪs",
+    "ukphone": "ˌrefjuˈdʒiː ˈkraɪsɪs"
+  },
+  {
+    "name": "peacekeeping force",
+    "trans": [
+      "维和部队"
+    ],
+    "usphone": "ˈpiːsˌkiːpɪŋ fɔːrs",
+    "ukphone": "ˈpiːsˌkiːpɪŋ fɔːs"
+  },
+  {
+    "name": "veto power",
+    "trans": [
+      "否决权"
+    ],
+    "usphone": "ˈviːtoʊ ˌpaʊər",
+    "ukphone": "ˈviːtəʊ ˌpaʊə"
+  },
+  {
+    "name": "envoy",
+    "trans": [
+      "特使",
+      "使节"
+    ],
+    "usphone": "ˈɑːnvɔɪ",
+    "ukphone": "ˈenvɔɪ"
+  },
+  {
+    "name": "persona non grata",
+    "trans": [
+      "不受欢迎的人"
+    ],
+    "usphone": "pərˌsoʊnə nɑːn ˈɡrɑːtə",
+    "ukphone": "pəˌsəʊnə nɒn ˈɡrɑːtə"
+  },
+  {
+    "name": "back-channel diplomacy",
+    "trans": [
+      "秘密渠道外交"
+    ],
+    "usphone": "ˈbæk ˌtʃænəl dɪˈploʊməsi",
+    "ukphone": "ˈbæk ˌtʃænəl dɪˈpləʊməsi"
+  },
+  {
+    "name": "hawkish stance",
+    "trans": [
+      "鹰派立场",
+      "强硬态度"
+    ],
+    "usphone": "ˈhɔːkɪʃ stæns",
+    "ukphone": "ˈhɔːkɪʃ stɑːns"
+  },
+  {
+    "name": "strategic autonomy",
+    "trans": [
+      "战略自主"
+    ],
+    "usphone": "strəˈtiːdʒɪk ɔːˈtɑːnəmi",
+    "ukphone": "strəˈtiːdʒɪk ɔːˈtɒnəmi"
+  },
+  {
+    "name": "decoupling",
+    "trans": [
+      "脱钩"
+    ],
+    "usphone": "diːˈkʌpəlɪŋ",
+    "ukphone": "diːˈkʌpəlɪŋ"
+  },
+  {
+    "name": "global south",
+    "trans": [
+      "全球南方"
+    ],
+    "usphone": "ˌɡloʊbəl ˈsaʊθ",
+    "ukphone": "ˌɡləʊbəl ˈsaʊθ"
+  },
+  {
+    "name": "net zero",
+    "trans": [
+      "净零排放"
+    ],
+    "usphone": "ˌnɛt ˈzɪroʊ",
+    "ukphone": "ˌnet ˈzɪərəʊ"
+  },
+  {
+    "name": "carbon footprint",
+    "trans": [
+      "碳足迹"
+    ],
+    "usphone": "ˌkɑːrbən ˈfʊtprɪnt",
+    "ukphone": "ˌkɑːbən ˈfʊtprɪnt"
+  },
+  {
+    "name": "greenwashing",
+    "trans": [
+      "漂绿",
+      "虚假环保宣传"
+    ],
+    "usphone": "ˈɡriːnˌwɑːʃɪŋ",
+    "ukphone": "ˈɡriːnˌwɒʃɪŋ"
+  },
+  {
+    "name": "energy transition",
+    "trans": [
+      "能源转型"
+    ],
+    "usphone": "ˈɛnərdʒi trænˈzɪʃən",
+    "ukphone": "ˈenədʒi trænˈzɪʃən"
+  },
+  {
+    "name": "heatwave",
+    "trans": [
+      "热浪"
+    ],
+    "usphone": "ˈhiːtweɪv",
+    "ukphone": "ˈhiːtweɪv"
+  },
+  {
+    "name": "urban sprawl",
+    "trans": [
+      "城市无序扩张"
+    ],
+    "usphone": "ˌɜːrbən ˈsprɔːl",
+    "ukphone": "ˌɜːbən ˈsprɔːl"
+  },
+  {
+    "name": "grid resilience",
+    "trans": [
+      "电网韧性"
+    ],
+    "usphone": "ˈɡrɪd rɪˈzɪliəns",
+    "ukphone": "ˈɡrɪd rɪˈzɪliəns"
+  },
+  {
+    "name": "circular economy",
+    "trans": [
+      "循环经济"
+    ],
+    "usphone": "ˌsɜːrkjələr ɪˈkɑːnəmi",
+    "ukphone": "ˌsɜːkjələr ɪˈkɒnəmi"
+  },
+  {
+    "name": "biodiversity",
+    "trans": [
+      "生物多样性"
+    ],
+    "usphone": "ˌbaɪoʊdaɪˈvɜːrsəti",
+    "ukphone": "ˌbaɪəʊdaɪˈvɜːsəti"
+  },
+  {
+    "name": "carbon neutrality",
+    "trans": [
+      "碳中和"
+    ],
+    "usphone": "ˌkɑːrbən nuːˈtræləti",
+    "ukphone": "ˌkɑːbən njuːˈtræləti"
+  },
+  {
+    "name": "climate crisis",
+    "trans": [
+      "气候危机"
+    ],
+    "usphone": "ˈklaɪmət ˌkraɪsɪs",
+    "ukphone": "ˈklaɪmət ˌkraɪsɪs"
+  },
+  {
+    "name": "global warming",
+    "trans": [
+      "全球变暖"
+    ],
+    "usphone": "ˌɡloʊbəl ˈwɔːrmɪŋ",
+    "ukphone": "ˌɡləʊbəl ˈwɔːmɪŋ"
+  },
+  {
+    "name": "extreme weather",
+    "trans": [
+      "极端天气"
+    ],
+    "usphone": "ɪkˌstriːm ˈwɛðər",
+    "ukphone": "ɪkˌstriːm ˈweðə"
+  },
+  {
+    "name": "fossil fuels",
+    "trans": [
+      "化石燃料"
+    ],
+    "usphone": "ˈfɑːsəl ˌfjuːəlz",
+    "ukphone": "ˈfɒsəl ˌfjuːəlz"
+  },
+  {
+    "name": "renewable energy",
+    "trans": [
+      "可再生能源"
+    ],
+    "usphone": "rɪˌnuːəbəl ˈɛnərdʒi",
+    "ukphone": "rɪˌnjuːəbəl ˈenədʒi"
+  },
+  {
+    "name": "solar farm",
+    "trans": [
+      "太阳能发电场"
+    ],
+    "usphone": "ˈsoʊlər fɑːrm",
+    "ukphone": "ˈsəʊlə fɑːm"
+  },
+  {
+    "name": "wind turbine",
+    "trans": [
+      "风力涡轮机"
+    ],
+    "usphone": "ˈwɪnd ˌtɜːrbaɪn",
+    "ukphone": "ˈwɪnd ˌtɜːbaɪn"
+  },
+  {
+    "name": "heat pump",
+    "trans": [
+      "热泵"
+    ],
+    "usphone": "ˈhiːt pʌmp",
+    "ukphone": "ˈhiːt pʌmp"
+  },
+  {
+    "name": "electric vehicle",
+    "trans": [
+      "电动汽车"
+    ],
+    "usphone": "ɪˌlɛktrɪk ˈviːəkəl",
+    "ukphone": "ɪˌlektrɪk ˈviːəkəl"
+  },
+  {
+    "name": "range anxiety",
+    "trans": [
+      "续航焦虑"
+    ],
+    "usphone": "ˈreɪndʒ æŋˌzaɪəti",
+    "ukphone": "ˈreɪndʒ æŋˌzaɪəti"
+  },
+  {
+    "name": "carbon offset",
+    "trans": [
+      "碳抵消"
+    ],
+    "usphone": "ˈkɑːrbən ˌɔːfsɛt",
+    "ukphone": "ˈkɑːbən ˌɒfset"
+  },
+  {
+    "name": "emissions trading",
+    "trans": [
+      "排放权交易"
+    ],
+    "usphone": "ɪˈmɪʃənz ˌtreɪdɪŋ",
+    "ukphone": "ɪˈmɪʃənz ˌtreɪdɪŋ"
+  },
+  {
+    "name": "carbon capture",
+    "trans": [
+      "碳捕集"
+    ],
+    "usphone": "ˈkɑːrbən ˌkæptʃər",
+    "ukphone": "ˈkɑːbən ˌkæptʃə"
+  },
+  {
+    "name": "phase out",
+    "trans": [
+      "逐步淘汰"
+    ],
+    "usphone": "ˌfeɪz ˈaʊt",
+    "ukphone": "ˌfeɪz ˈaʊt"
+  },
+  {
+    "name": "energy security",
+    "trans": [
+      "能源安全"
+    ],
+    "usphone": "ˈɛnərdʒi sɪˌkjʊrəti",
+    "ukphone": "ˈenədʒi sɪˌkjʊərəti"
+  },
+  {
+    "name": "rolling blackout",
+    "trans": [
+      "轮流停电"
+    ],
+    "usphone": "ˌroʊlɪŋ ˈblækaʊt",
+    "ukphone": "ˌrəʊlɪŋ ˈblækaʊt"
+  },
+  {
+    "name": "water scarcity",
+    "trans": [
+      "水资源短缺"
+    ],
+    "usphone": "ˈwɔːtər ˌskɛrsəti",
+    "ukphone": "ˈwɔːtə ˌskeəsəti"
+  },
+  {
+    "name": "wildfire",
+    "trans": [
+      "野火",
+      "山火"
+    ],
+    "usphone": "ˈwaɪldˌfaɪər",
+    "ukphone": "ˈwaɪldˌfaɪə"
+  },
+  {
+    "name": "flash flood",
+    "trans": [
+      "山洪暴发",
+      "骤发洪水"
+    ],
+    "usphone": "ˌflæʃ ˈflʌd",
+    "ukphone": "ˌflæʃ ˈflʌd"
+  },
+  {
+    "name": "heat island",
+    "trans": [
+      "热岛"
+    ],
+    "usphone": "ˈhiːt ˌaɪlənd",
+    "ukphone": "ˈhiːt ˌaɪlənd"
+  },
+  {
+    "name": "sponge city",
+    "trans": [
+      "海绵城市"
+    ],
+    "usphone": "ˈspʌndʒ ˌsɪti",
+    "ukphone": "ˈspʌndʒ ˌsɪti"
+  },
+  {
+    "name": "smart city",
+    "trans": [
+      "智慧城市"
+    ],
+    "usphone": "ˌsmɑːrt ˈsɪti",
+    "ukphone": "ˌsmɑːt ˈsɪti"
+  },
+  {
+    "name": "gentrification",
+    "trans": [
+      "城区士绅化"
+    ],
+    "usphone": "ˌdʒɛntrɪfɪˈkeɪʃən",
+    "ukphone": "ˌdʒentrɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "affordable housing",
+    "trans": [
+      "经济适用房",
+      "可负担住房"
+    ],
+    "usphone": "əˌfɔːrdəbəl ˈhaʊzɪŋ",
+    "ukphone": "əˌfɔːdəbəl ˈhaʊzɪŋ"
+  },
+  {
+    "name": "walkable city",
+    "trans": [
+      "步行友好城市"
+    ],
+    "usphone": "ˌwɔːkəbəl ˈsɪti",
+    "ukphone": "ˌwɔːkəbəl ˈsɪti"
+  },
+  {
+    "name": "congestion pricing",
+    "trans": [
+      "拥堵收费"
+    ],
+    "usphone": "kənˈdʒɛstʃən ˌpraɪsɪŋ",
+    "ukphone": "kənˈdʒestʃən ˌpraɪsɪŋ"
+  },
+  {
+    "name": "public transit",
+    "trans": [
+      "公共交通"
+    ],
+    "usphone": "ˌpʌblɪk ˈtrænzɪt",
+    "ukphone": "ˌpʌblɪk ˈtrænzɪt"
+  },
+  {
+    "name": "food waste",
+    "trans": [
+      "食物浪费",
+      "厨余垃圾"
+    ],
+    "usphone": "ˈfuːd weɪst",
+    "ukphone": "ˈfuːd weɪst"
+  },
+  {
+    "name": "single-use plastic",
+    "trans": [
+      "一次性塑料"
+    ],
+    "usphone": "ˌsɪŋɡəl juːs ˈplæstɪk",
+    "ukphone": "ˌsɪŋɡəl juːs ˈplæstɪk"
+  },
+  {
+    "name": "quiet quitting",
+    "trans": [
+      "安静离职",
+      "只做分内工作"
+    ],
+    "usphone": "ˈkwaɪət ˈkwɪtɪŋ",
+    "ukphone": "ˌkwaɪət ˈkwɪtɪŋ"
+  },
+  {
+    "name": "burnout",
+    "trans": [
+      "职业倦怠",
+      "身心耗竭"
+    ],
+    "usphone": "ˈbɜːrnaʊt",
+    "ukphone": "ˈbɜːnaʊt"
+  },
+  {
+    "name": "work-life balance",
+    "trans": [
+      "工作与生活的平衡"
+    ],
+    "usphone": "ˌwɜːrk laɪf ˈbæləns",
+    "ukphone": "ˌwɜːk laɪf ˈbæləns"
+  },
+  {
+    "name": "demographic shift",
+    "trans": [
+      "人口结构变化"
+    ],
+    "usphone": "ˌdɛməˈɡræfɪk ʃɪft",
+    "ukphone": "ˌdɛməˈɡræfɪk ʃɪft"
+  },
+  {
+    "name": "social mobility",
+    "trans": [
+      "社会流动性"
+    ],
+    "usphone": "ˌsoʊʃəl moʊˈbɪləti",
+    "ukphone": "ˌsəʊʃəl məʊˈbɪləti"
+  },
+  {
+    "name": "polarization",
+    "trans": [
+      "两极分化"
+    ],
+    "usphone": "ˌpoʊlərəˈzeɪʃən",
+    "ukphone": "ˌpəʊləraɪˈzeɪʃən"
+  },
+  {
+    "name": "civic trust",
+    "trans": [
+      "公民信任",
+      "社会公信"
+    ],
+    "usphone": "ˌsɪvɪk ˈtrʌst",
+    "ukphone": "ˌsɪvɪk ˈtrʌst"
+  },
+  {
+    "name": "meritocracy",
+    "trans": [
+      "精英择优制度",
+      "唯才是举"
+    ],
+    "usphone": "ˌmɛrɪˈtɑːkrəsi",
+    "ukphone": "ˌmɛrɪˈtɒkrəsi"
+  },
+  {
+    "name": "side hustle",
+    "trans": [
+      "副业"
+    ],
+    "usphone": "ˈsaɪd ˌhʌsəl",
+    "ukphone": "ˈsaɪd ˌhʌsəl"
+  },
+  {
+    "name": "remote work",
+    "trans": [
+      "远程办公"
+    ],
+    "usphone": "rɪˌmoʊt ˈwɜːrk",
+    "ukphone": "rɪˌməʊt ˈwɜːk"
+  },
+  {
+    "name": "hybrid working",
+    "trans": [
+      "混合办公"
+    ],
+    "usphone": "ˌhaɪbrɪd ˈwɜːrkɪŋ",
+    "ukphone": "ˌhaɪbrɪd ˈwɜːkɪŋ"
+  },
+  {
+    "name": "hustle culture",
+    "trans": [
+      "奋斗文化",
+      "拼命工作文化"
+    ],
+    "usphone": "ˈhʌsəl ˌkʌltʃər",
+    "ukphone": "ˈhʌsəl ˌkʌltʃə"
+  },
+  {
+    "name": "glass ceiling",
+    "trans": [
+      "玻璃天花板",
+      "隐性晋升障碍"
+    ],
+    "usphone": "ˌɡlæs ˈsiːlɪŋ",
+    "ukphone": "ˌɡlɑːs ˈsiːlɪŋ"
+  },
+  {
+    "name": "pay gap",
+    "trans": [
+      "薪酬差距"
+    ],
+    "usphone": "ˈpeɪ ɡæp",
+    "ukphone": "ˈpeɪ ɡæp"
+  },
+  {
+    "name": "housing affordability",
+    "trans": [
+      "住房可负担性"
+    ],
+    "usphone": "ˈhaʊzɪŋ əˌfɔːrdəˈbɪləti",
+    "ukphone": "ˈhaʊzɪŋ əˌfɔːdəˈbɪləti"
+  },
+  {
+    "name": "income inequality",
+    "trans": [
+      "收入不平等"
+    ],
+    "usphone": "ˈɪnkʌm ˌɪnɪˈkwɑːləti",
+    "ukphone": "ˈɪnkʌm ˌɪnɪˈkwɒləti"
+  },
+  {
+    "name": "wealth gap",
+    "trans": [
+      "贫富差距"
+    ],
+    "usphone": "ˈwɛlθ ɡæp",
+    "ukphone": "ˈwɛlθ ɡæp"
+  },
+  {
+    "name": "aging population",
+    "trans": [
+      "人口老龄化"
+    ],
+    "usphone": "ˌeɪdʒɪŋ ˌpɑːpjəˈleɪʃən",
+    "ukphone": "ˌeɪdʒɪŋ ˌpɒpjəˈleɪʃən"
+  },
+  {
+    "name": "birth rate",
+    "trans": [
+      "出生率"
+    ],
+    "usphone": "ˈbɜːrθ reɪt",
+    "ukphone": "ˈbɜːθ reɪt"
+  },
+  {
+    "name": "brain drain",
+    "trans": [
+      "人才流失"
+    ],
+    "usphone": "ˈbreɪn dreɪn",
+    "ukphone": "ˈbreɪn dreɪn"
+  },
+  {
+    "name": "culture war",
+    "trans": [
+      "文化战争",
+      "价值观对立"
+    ],
+    "usphone": "ˈkʌltʃər wɔːr",
+    "ukphone": "ˈkʌltʃə wɔː"
+  },
+  {
+    "name": "identity politics",
+    "trans": [
+      "身份政治"
+    ],
+    "usphone": "aɪˈdɛntəti ˌpɑːlətɪks",
+    "ukphone": "aɪˈdɛntəti ˌpɒlətɪks"
+  },
+  {
+    "name": "grassroots movement",
+    "trans": [
+      "草根运动",
+      "基层运动"
+    ],
+    "usphone": "ˌɡræsruːts ˈmuːvmənt",
+    "ukphone": "ˌɡrɑːsruːts ˈmuːvmənt"
+  },
+  {
+    "name": "social cohesion",
+    "trans": [
+      "社会凝聚力"
+    ],
+    "usphone": "ˌsoʊʃəl koʊˈhiːʒən",
+    "ukphone": "ˌsəʊʃəl kəʊˈhiːʒən"
+  },
+  {
+    "name": "loneliness epidemic",
+    "trans": [
+      "孤独流行病",
+      "普遍的孤独现象"
+    ],
+    "usphone": "ˈloʊnlinəs ˌɛpɪˈdɛmɪk",
+    "ukphone": "ˈləʊnlinəs ˌɛpɪˈdɛmɪk"
+  },
+  {
+    "name": "mental health",
+    "trans": [
+      "心理健康"
+    ],
+    "usphone": "ˌmɛntəl ˈhɛlθ",
+    "ukphone": "ˌmɛntəl ˈhɛlθ"
+  },
+  {
+    "name": "lifestyle creep",
+    "trans": [
+      "生活方式膨胀",
+      "消费随收入攀升"
+    ],
+    "usphone": "ˈlaɪfstaɪl kriːp",
+    "ukphone": "ˈlaɪfstaɪl kriːp"
+  },
+  {
+    "name": "minimalism",
+    "trans": [
+      "极简主义"
+    ],
+    "usphone": "ˈmɪnɪməˌlɪzəm",
+    "ukphone": "ˈmɪnɪməlɪzəm"
+  },
+  {
+    "name": "great resignation",
+    "trans": [
+      "大辞职潮"
+    ],
+    "usphone": "ˌɡreɪt ˌrɛzɪɡˈneɪʃən",
+    "ukphone": "ˌɡreɪt ˌrɛzɪɡˈneɪʃən"
+  },
+  {
+    "name": "job hopping",
+    "trans": [
+      "频繁跳槽"
+    ],
+    "usphone": "ˈdʒɑːb ˌhɑːpɪŋ",
+    "ukphone": "ˈdʒɒb ˌhɒpɪŋ"
+  },
+  {
+    "name": "generational divide",
+    "trans": [
+      "代际鸿沟"
+    ],
+    "usphone": "ˌdʒɛnəˈreɪʃənəl dɪˈvaɪd",
+    "ukphone": "ˌdʒɛnəˈreɪʃənəl dɪˈvaɪd"
+  },
+  {
+    "name": "confirmation bias",
+    "trans": [
+      "确认偏误"
+    ],
+    "usphone": "ˌkɑːnfərˈmeɪʃən ˈbaɪəs",
+    "ukphone": "ˌkɒnfəˈmeɪʃən ˈbaɪəs"
+  },
+  {
+    "name": "impostor syndrome",
+    "trans": [
+      "冒名顶替综合征"
+    ],
+    "usphone": "ɪmˈpɑːstər ˈsɪndroʊm",
+    "ukphone": "ɪmˈpɒstə ˈsɪndrəʊm"
+  },
+  {
+    "name": "cognitive dissonance",
+    "trans": [
+      "认知失调"
+    ],
+    "usphone": "ˈkɑːɡnətɪv ˈdɪsənəns",
+    "ukphone": "ˈkɒɡnətɪv ˈdɪsənəns"
+  },
+  {
+    "name": "sunk cost",
+    "trans": [
+      "沉没成本"
+    ],
+    "usphone": "ˌsʌŋk ˈkɔːst",
+    "ukphone": "ˌsʌŋk ˈkɒst"
+  },
+  {
+    "name": "silver bullet",
+    "trans": [
+      "万能良方",
+      "高招"
+    ],
+    "usphone": "ˌsɪlvər ˈbʊlɪt",
+    "ukphone": "ˌsɪlvə ˈbʊlɪt"
+  },
+  {
+    "name": "blind spot",
+    "trans": [
+      "盲点",
+      "认知盲区"
+    ],
+    "usphone": "ˈblaɪnd spɑːt",
+    "ukphone": "ˈblaɪnd spɒt"
+  },
+  {
+    "name": "groupthink",
+    "trans": [
+      "群体思维"
+    ],
+    "usphone": "ˈɡruːpθɪŋk",
+    "ukphone": "ˈɡruːpθɪŋk"
+  },
+  {
+    "name": "resilience",
+    "trans": [
+      "韧性",
+      "复原力"
+    ],
+    "usphone": "rɪˈzɪliəns",
+    "ukphone": "rɪˈzɪliəns"
+  },
+  {
+    "name": "mindfulness",
+    "trans": [
+      "正念"
+    ],
+    "usphone": "ˈmaɪndfəlnəs",
+    "ukphone": "ˈmaɪndfəlnəs"
+  },
+  {
+    "name": "comfort zone",
+    "trans": [
+      "舒适区"
+    ],
+    "usphone": "ˈkʌmfərt zoʊn",
+    "ukphone": "ˈkʌmfət zəʊn"
+  },
+  {
+    "name": "growth mindset",
+    "trans": [
+      "成长型思维"
+    ],
+    "usphone": "ˌɡroʊθ ˈmaɪndset",
+    "ukphone": "ˌɡrəʊθ ˈmaɪndset"
+  },
+  {
+    "name": "halo effect",
+    "trans": [
+      "光环效应"
+    ],
+    "usphone": "ˈheɪloʊ ɪˌfɛkt",
+    "ukphone": "ˈheɪləʊ ɪˌfɛkt"
+  },
+  {
+    "name": "placebo effect",
+    "trans": [
+      "安慰剂效应"
+    ],
+    "usphone": "pləˈsiːboʊ ɪˌfɛkt",
+    "ukphone": "pləˈsiːbəʊ ɪˌfɛkt"
+  },
+  {
+    "name": "peer pressure",
+    "trans": [
+      "同伴压力"
+    ],
+    "usphone": "ˈpɪr ˌprɛʃər",
+    "ukphone": "ˈpɪə ˌprɛʃə"
+  },
+  {
+    "name": "gut feeling",
+    "trans": [
+      "直觉",
+      "预感"
+    ],
+    "usphone": "ˌɡʌt ˈfiːlɪŋ",
+    "ukphone": "ˌɡʌt ˈfiːlɪŋ"
+  },
+  {
+    "name": "wishful thinking",
+    "trans": [
+      "一厢情愿"
+    ],
+    "usphone": "ˌwɪʃfəl ˈθɪŋkɪŋ",
+    "ukphone": "ˌwɪʃfəl ˈθɪŋkɪŋ"
+  },
+  {
+    "name": "critical thinking",
+    "trans": [
+      "批判性思维"
+    ],
+    "usphone": "ˌkrɪtɪkəl ˈθɪŋkɪŋ",
+    "ukphone": "ˌkrɪtɪkəl ˈθɪŋkɪŋ"
+  },
+  {
+    "name": "tunnel vision",
+    "trans": [
+      "视野狭隘"
+    ],
+    "usphone": "ˌtʌnəl ˈvɪʒən",
+    "ukphone": "ˌtʌnəl ˈvɪʒən"
+  },
+  {
+    "name": "knee-jerk reaction",
+    "trans": [
+      "本能反应",
+      "不假思索的反应"
+    ],
+    "usphone": "ˌniː dʒɜːrk riˈækʃən",
+    "ukphone": "ˌniː dʒɜːk riˈækʃən"
+  },
+  {
+    "name": "self-fulfilling prophecy",
+    "trans": [
+      "自证预言"
+    ],
+    "usphone": "ˌsɛlf fʊlˌfɪlɪŋ ˈprɑːfəsi",
+    "ukphone": "ˌsɛlf fʊlˌfɪlɪŋ ˈprɒfəsi"
+  },
+  {
+    "name": "analysis paralysis",
+    "trans": [
+      "分析瘫痪",
+      "过度分析而无法决断"
+    ],
+    "usphone": "əˈnæləsɪs pəˈræləsɪs",
+    "ukphone": "əˈnæləsɪs pəˈræləsɪs"
+  },
+  {
+    "name": "decision fatigue",
+    "trans": [
+      "决策疲劳"
+    ],
+    "usphone": "dɪˈsɪʒən fəˌtiːɡ",
+    "ukphone": "dɪˈsɪʒən fəˌtiːɡ"
+  },
+  {
+    "name": "procrastination",
+    "trans": [
+      "拖延"
+    ],
+    "usphone": "prəˌkræstɪˈneɪʃən",
+    "ukphone": "prəˌkræstɪˈneɪʃən"
+  },
+  {
+    "name": "overthinking",
+    "trans": [
+      "过度思虑",
+      "想太多"
+    ],
+    "usphone": "ˌoʊvərˈθɪŋkɪŋ",
+    "ukphone": "ˌəʊvəˈθɪŋkɪŋ"
+  },
+  {
+    "name": "self-esteem",
+    "trans": [
+      "自尊",
+      "自我价值感"
+    ],
+    "usphone": "ˌsɛlf ɪˈstiːm",
+    "ukphone": "ˌsɛlf ɪˈstiːm"
+  },
+  {
+    "name": "emotional intelligence",
+    "trans": [
+      "情商"
+    ],
+    "usphone": "ɪˈmoʊʃənəl ɪnˈtɛlɪdʒəns",
+    "ukphone": "ɪˈməʊʃənəl ɪnˈtɛlɪdʒəns"
+  },
+  {
+    "name": "coping mechanism",
+    "trans": [
+      "应对机制"
+    ],
+    "usphone": "ˈkoʊpɪŋ ˌmɛkənɪzəm",
+    "ukphone": "ˈkəʊpɪŋ ˌmɛkənɪzəm"
+  },
+  {
+    "name": "delayed gratification",
+    "trans": [
+      "延迟满足"
+    ],
+    "usphone": "dɪˈleɪd ˌɡrætəfɪˈkeɪʃən",
+    "ukphone": "dɪˈleɪd ˌɡrætɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "hindsight bias",
+    "trans": [
+      "后见之明偏误"
+    ],
+    "usphone": "ˈhaɪndsaɪt ˈbaɪəs",
+    "ukphone": "ˈhaɪndsaɪt ˌbaɪəs"
+  },
+  {
+    "name": "herd mentality",
+    "trans": [
+      "从众心理"
+    ],
+    "usphone": "ˈhɜːrd mɛnˌtæləti",
+    "ukphone": "ˈhɜːd mɛnˌtæləti"
+  },
+  {
+    "name": "learned helplessness",
+    "trans": [
+      "习得性无助"
+    ],
+    "usphone": "ˌlɜːrnd ˈhɛlpləsnəs",
+    "ukphone": "ˌlɜːnd ˈhɛlpləsnəs"
+  },
+  {
+    "name": "defense mechanism",
+    "trans": [
+      "心理防御机制"
+    ],
+    "usphone": "dɪˈfɛns ˌmɛkənɪzəm",
+    "ukphone": "dɪˈfɛns ˌmɛkənɪzəm"
+  },
+  {
+    "name": "mental model",
+    "trans": [
+      "心智模型"
+    ],
+    "usphone": "ˌmɛntəl ˈmɑːdəl",
+    "ukphone": "ˌmɛntəl ˈmɒdəl"
+  },
+  {
+    "name": "self-sabotage",
+    "trans": [
+      "自我破坏",
+      "自毁行为"
+    ],
+    "usphone": "ˌsɛlf ˈsæbətɑːʒ",
+    "ukphone": "ˌsɛlf ˈsæbətɑːʒ"
+  },
+  {
+    "name": "slippery slope",
+    "trans": [
+      "滑坡效应"
+    ],
+    "usphone": "ˌslɪpəri ˈsloʊp",
+    "ukphone": "ˌslɪpəri ˈsləʊp"
+  },
+  {
+    "name": "red herring",
+    "trans": [
+      "转移注意力的话题"
+    ],
+    "usphone": "ˌrɛd ˈhɛrɪŋ",
+    "ukphone": "ˌrɛd ˈhɛrɪŋ"
+  },
+  {
+    "name": "second-guess",
+    "trans": [
+      "事后怀疑",
+      "猜疑"
+    ],
+    "usphone": "ˌsɛkənd ˈɡɛs",
+    "ukphone": "ˌsɛkənd ˈɡɛs"
+  },
+  {
+    "name": "food for thought",
+    "trans": [
+      "发人深省的事"
+    ],
+    "usphone": "ˌfuːd fər ˈθɔːt",
+    "ukphone": "ˌfuːd fə ˈθɔːt"
+  },
+  {
+    "name": "elephant in the room",
+    "trans": [
+      "显而易见却无人愿提的问题"
+    ],
+    "usphone": "ˈɛləfənt ɪn ðə ruːm",
+    "ukphone": "ˈelɪfənt ɪn ðə ruːm"
+  },
+  {
+    "name": "double-edged sword",
+    "trans": [
+      "双刃剑"
+    ],
+    "usphone": "ˌdʌbəl ɛdʒd ˈsɔːrd",
+    "ukphone": "ˌdʌbəl edʒd ˈsɔːd"
+  },
+  {
+    "name": "silver lining",
+    "trans": [
+      "不幸中的一线希望"
+    ],
+    "usphone": "ˌsɪlvər ˈlaɪnɪŋ",
+    "ukphone": "ˌsɪlvə ˈlaɪnɪŋ"
+  },
+  {
+    "name": "blessing in disguise",
+    "trans": [
+      "因祸得福",
+      "塞翁失马"
+    ],
+    "usphone": "ˈblɛsɪŋ ɪn dɪsˈɡaɪz",
+    "ukphone": "ˈblesɪŋ ɪn dɪsˈɡaɪz"
+  },
+  {
+    "name": "red flag",
+    "trans": [
+      "危险信号",
+      "警示迹象"
+    ],
+    "usphone": "ˌrɛd ˈflæɡ",
+    "ukphone": "ˌred ˈflæɡ"
+  },
+  {
+    "name": "fine line",
+    "trans": [
+      "微妙的界限"
+    ],
+    "usphone": "ˌfaɪn ˈlaɪn",
+    "ukphone": "ˌfaɪn ˈlaɪn"
+  },
+  {
+    "name": "wake-up call",
+    "trans": [
+      "警钟",
+      "促人警醒的事"
+    ],
+    "usphone": "ˈweɪk ʌp ˌkɔːl",
+    "ukphone": "ˈweɪk ʌp ˌkɔːl"
+  },
+  {
+    "name": "vicious cycle",
+    "trans": [
+      "恶性循环"
+    ],
+    "usphone": "ˌvɪʃəs ˈsaɪkəl",
+    "ukphone": "ˌvɪʃəs ˈsaɪkəl"
+  },
+  {
+    "name": "tip of the iceberg",
+    "trans": [
+      "冰山一角"
+    ],
+    "usphone": "ˌtɪp əv ði ˈaɪsbɜːrɡ",
+    "ukphone": "ˌtɪp əv ði ˈaɪsbɜːɡ"
+  },
+  {
+    "name": "uphill battle",
+    "trans": [
+      "艰难的斗争",
+      "苦战"
+    ],
+    "usphone": "ˌʌphɪl ˈbætəl",
+    "ukphone": "ˌʌphɪl ˈbætəl"
+  },
+  {
+    "name": "gray area",
+    "trans": [
+      "灰色地带"
+    ],
+    "usphone": "ˈɡreɪ ˌɛriə",
+    "ukphone": "ˈɡreɪ ˌeəriə"
+  },
+  {
+    "name": "last straw",
+    "trans": [
+      "最后一根稻草",
+      "忍无可忍的事"
+    ],
+    "usphone": "ˌlæst ˈstrɔː",
+    "ukphone": "ˌlɑːst ˈstrɔː"
+  },
+  {
+    "name": "perfect storm",
+    "trans": [
+      "多重不利因素叠加的危局"
+    ],
+    "usphone": "ˌpɜːrfɪkt ˈstɔːrm",
+    "ukphone": "ˌpɜːfɪkt ˈstɔːm"
+  },
+  {
+    "name": "hot potato",
+    "trans": [
+      "烫手山芋",
+      "棘手问题"
+    ],
+    "usphone": "ˌhɑːt pəˈteɪtoʊ",
+    "ukphone": "ˌhɒt pəˈteɪtəʊ"
+  },
+  {
+    "name": "can of worms",
+    "trans": [
+      "一堆麻烦",
+      "复杂难题"
+    ],
+    "usphone": "ˌkæn əv ˈwɜːrmz",
+    "ukphone": "ˌkæn əv ˈwɜːmz"
+  },
+  {
+    "name": "moving the goalposts",
+    "trans": [
+      "任意改变规则或标准"
+    ],
+    "usphone": "ˌmuːvɪŋ ðə ˈɡoʊlpoʊsts",
+    "ukphone": "ˌmuːvɪŋ ðə ˈɡəʊlpəʊsts"
+  },
+  {
+    "name": "call the shots",
+    "trans": [
+      "发号施令",
+      "做主"
+    ],
+    "usphone": "ˌkɔːl ðə ˈʃɑːts",
+    "ukphone": "ˌkɔːl ðə ˈʃɒts"
+  },
+  {
+    "name": "raise the bar",
+    "trans": [
+      "提高标准"
+    ],
+    "usphone": "ˌreɪz ðə ˈbɑːr",
+    "ukphone": "ˌreɪz ðə ˈbɑː"
+  },
+  {
+    "name": "break the ice",
+    "trans": [
+      "打破僵局",
+      "打破冷场"
+    ],
+    "usphone": "ˌbreɪk ði ˈaɪs",
+    "ukphone": "ˌbreɪk ði ˈaɪs"
+  },
+  {
+    "name": "bite the bullet",
+    "trans": [
+      "咬紧牙关",
+      "硬着头皮应对"
+    ],
+    "usphone": "ˌbaɪt ðə ˈbʊlɪt",
+    "ukphone": "ˌbaɪt ðə ˈbʊlɪt"
+  },
+  {
+    "name": "cut corners",
+    "trans": [
+      "偷工减料",
+      "走捷径"
+    ],
+    "usphone": "ˌkʌt ˈkɔːrnərz",
+    "ukphone": "ˌkʌt ˈkɔːnəz"
+  },
+  {
+    "name": "back to square one",
+    "trans": [
+      "回到原点",
+      "从头再来"
+    ],
+    "usphone": "ˌbæk tə ˌskwɛr ˈwʌn",
+    "ukphone": "ˌbæk tə ˌskweə ˈwʌn"
+  },
+  {
+    "name": "on thin ice",
+    "trans": [
+      "如履薄冰",
+      "处境危险"
+    ],
+    "usphone": "ɑːn ˌθɪn ˈaɪs",
+    "ukphone": "ɒn ˌθɪn ˈaɪs"
+  },
+  {
+    "name": "in hot water",
+    "trans": [
+      "惹上麻烦",
+      "陷入困境"
+    ],
+    "usphone": "ɪn ˌhɑːt ˈwɔːtər",
+    "ukphone": "ɪn ˌhɒt ˈwɔːtə"
+  },
+  {
+    "name": "under the radar",
+    "trans": [
+      "不引人注意地",
+      "悄然"
+    ],
+    "usphone": "ˌʌndər ðə ˈreɪdɑːr",
+    "ukphone": "ˌʌndə ðə ˈreɪdɑː"
+  },
+  {
+    "name": "across the board",
+    "trans": [
+      "全面地",
+      "全体适用地"
+    ],
+    "usphone": "əˌkrɔːs ðə ˈbɔːrd",
+    "ukphone": "əˌkrɒs ðə ˈbɔːd"
+  },
+  {
+    "name": "behind closed doors",
+    "trans": [
+      "秘密地",
+      "闭门进行"
+    ],
+    "usphone": "bɪˌhaɪnd ˌkloʊzd ˈdɔːrz",
+    "ukphone": "bɪˌhaɪnd ˌkləʊzd ˈdɔːz"
+  },
+  {
+    "name": "up in the air",
+    "trans": [
+      "悬而未决"
+    ],
+    "usphone": "ˌʌp ɪn ði ˈɛr",
+    "ukphone": "ˌʌp ɪn ði ˈeə"
+  },
+  {
+    "name": "once and for all",
+    "trans": [
+      "彻底地",
+      "一劳永逸地"
+    ],
+    "usphone": "ˌwʌns ən fər ˈɔːl",
+    "ukphone": "ˌwʌns ən fər ˈɔːl"
+  },
+  {
+    "name": "the bottom line",
+    "trans": [
+      "底线",
+      "最关键的一点"
+    ],
+    "usphone": "ðə ˌbɑːtəm ˈlaɪn",
+    "ukphone": "ðə ˌbɒtəm ˈlaɪn"
+  },
+  {
+    "name": "learning curve",
+    "trans": [
+      "学习曲线",
+      "上手过程"
+    ],
+    "usphone": "ˈlɜːrnɪŋ kɜːrv",
+    "ukphone": "ˈlɜːnɪŋ kɜːv"
+  },
+  {
+    "name": "ripple effect",
+    "trans": [
+      "连锁反应",
+      "涟漪效应"
+    ],
+    "usphone": "ˈrɪpəl ɪˌfɛkt",
+    "ukphone": "ˈrɪpəl ɪˌfekt"
+  },
+  {
+    "name": "turning point",
+    "trans": [
+      "转折点"
+    ],
+    "usphone": "ˈtɜːrnɪŋ pɔɪnt",
+    "ukphone": "ˈtɜːnɪŋ pɔɪnt"
+  },
+  {
+    "name": "rule of thumb",
+    "trans": [
+      "经验法则"
+    ],
+    "usphone": "ˌruːl əv ˈθʌm",
+    "ukphone": "ˌruːl əv ˈθʌm"
+  },
+  {
+    "name": "reality check",
+    "trans": [
+      "认清现实",
+      "现实提醒"
+    ],
+    "usphone": "riˈæləti tʃɛk",
+    "ukphone": "riˈæləti tʃek"
+  },
+  {
+    "name": "see eye to eye",
+    "trans": [
+      "看法一致"
+    ],
+    "usphone": "ˌsiː ˌaɪ tə ˈaɪ",
+    "ukphone": "ˌsiː ˌaɪ tu ˈaɪ"
+  },
+  {
+    "name": "steep learning curve",
+    "trans": [
+      "陡峭的学习曲线",
+      "上手难度大"
+    ],
+    "usphone": "ˌstiːp ˈlɜːrnɪŋ kɜːrv",
+    "ukphone": "ˌstiːp ˈlɜːnɪŋ kɜːv"
+  },
+  {
+    "name": "ballpark figure",
+    "trans": [
+      "大致数字",
+      "粗略估算"
+    ],
+    "usphone": "ˌbɔːlpɑːrk ˈfɪɡjər",
+    "ukphone": "ˌbɔːlpɑːk ˈfɪɡə"
+  },
+  {
+    "name": "on the fence",
+    "trans": [
+      "犹豫不决",
+      "持观望态度"
+    ],
+    "usphone": "ˌɑːn ðə ˈfɛns",
+    "ukphone": "ˌɒn ðə ˈfɛns"
+  },
+  {
+    "name": "the last straw",
+    "trans": [
+      "压垮骆驼的最后一根稻草",
+      "忍耐的极限"
+    ],
+    "usphone": "ðə ˌlæst ˈstrɔː",
+    "ukphone": "ðə ˌlɑːst ˈstrɔː"
+  },
+  {
+    "name": "big picture",
+    "trans": [
+      "大局",
+      "全貌"
+    ],
+    "usphone": "ˌbɪɡ ˈpɪktʃər",
+    "ukphone": "ˌbɪɡ ˈpɪktʃə"
+  },
+  {
+    "name": "long shot",
+    "trans": [
+      "成功率很低的尝试"
+    ],
+    "usphone": "ˈlɔːŋ ʃɑːt",
+    "ukphone": "ˈlɒŋ ʃɒt"
+  },
+  {
+    "name": "close call",
+    "trans": [
+      "侥幸脱险",
+      "千钧一发"
+    ],
+    "usphone": "ˌkloʊs ˈkɔːl",
+    "ukphone": "ˌkləʊs ˈkɔːl"
+  },
+  {
+    "name": "no-brainer",
+    "trans": [
+      "无需多想的决定"
+    ],
+    "usphone": "ˌnoʊ ˈbreɪnər",
+    "ukphone": "ˌnəʊ ˈbreɪnə"
+  },
+  {
+    "name": "jump the gun",
+    "trans": [
+      "操之过急",
+      "抢跑"
+    ],
+    "usphone": "ˌdʒʌmp ðə ˈɡʌn",
+    "ukphone": "ˌdʒʌmp ðə ˈɡʌn"
+  },
+  {
+    "name": "miss the mark",
+    "trans": [
+      "未达目标",
+      "没说到点上"
+    ],
+    "usphone": "ˌmɪs ðə ˈmɑːrk",
+    "ukphone": "ˌmɪs ðə ˈmɑːk"
+  },
+  {
+    "name": "pass the buck",
+    "trans": [
+      "推卸责任"
+    ],
+    "usphone": "ˌpæs ðə ˈbʌk",
+    "ukphone": "ˌpɑːs ðə ˈbʌk"
+  },
+  {
+    "name": "weather the storm",
+    "trans": [
+      "渡过难关"
+    ],
+    "usphone": "ˌwɛðər ðə ˈstɔːrm",
+    "ukphone": "ˌwɛðə ðə ˈstɔːm"
+  },
+  {
+    "name": "turn the tide",
+    "trans": [
+      "扭转局势"
+    ],
+    "usphone": "ˌtɜːrn ðə ˈtaɪd",
+    "ukphone": "ˌtɜːn ðə ˈtaɪd"
+  },
+  {
+    "name": "read the room",
+    "trans": [
+      "察言观色",
+      "看场合"
+    ],
+    "usphone": "ˌriːd ðə ˈruːm",
+    "ukphone": "ˌriːd ðə ˈruːm"
+  },
+  {
+    "name": "touch base",
+    "trans": [
+      "联系沟通",
+      "碰个头"
+    ],
+    "usphone": "ˌtʌtʃ ˈbeɪs",
+    "ukphone": "ˌtʌtʃ ˈbeɪs"
+  },
+  {
+    "name": "in the loop",
+    "trans": [
+      "知情",
+      "掌握最新情况"
+    ],
+    "usphone": "ˌɪn ðə ˈluːp",
+    "ukphone": "ˌɪn ðə ˈluːp"
+  },
+  {
+    "name": "grain of salt",
+    "trans": [
+      "有所保留的态度",
+      "存疑"
+    ],
+    "usphone": "ˌɡreɪn əv ˈsɔːlt",
+    "ukphone": "ˌɡreɪn əv ˈsɔːlt"
+  },
+  {
+    "name": "read between the lines",
+    "trans": [
+      "领会言外之意"
+    ],
+    "usphone": "ˌriːd bɪˌtwiːn ðə ˈlaɪnz",
+    "ukphone": "ˌriːd bɪˌtwiːn ðə ˈlaɪnz"
+  },
+  {
+    "name": "play devil's advocate",
+    "trans": [
+      "故意唱反调"
+    ],
+    "usphone": "ˌpleɪ ˌdɛvəlz ˈædvəkət",
+    "ukphone": "ˌpleɪ ˌdɛvəlz ˈædvəkət"
+  },
+  {
+    "name": "hit the nail",
+    "trans": [
+      "一语中的",
+      "说到点子上"
+    ],
+    "usphone": "ˌhɪt ðə ˈneɪl",
+    "ukphone": "ˌhɪt ðə ˈneɪl"
+  },
+  {
+    "name": "turn a blind eye",
+    "trans": [
+      "视而不见",
+      "睁一只眼闭一只眼"
+    ],
+    "usphone": "ˌtɜːrn ə ˌblaɪnd ˈaɪ",
+    "ukphone": "ˌtɜːn ə ˌblaɪnd ˈaɪ"
+  },
+  {
+    "name": "move the goalposts",
+    "trans": [
+      "擅自改变规则或标准"
+    ],
+    "usphone": "ˌmuːv ðə ˈɡoʊlpoʊsts",
+    "ukphone": "ˌmuːv ðə ˈɡəʊlpəʊsts"
+  },
+  {
+    "name": "open a can of worms",
+    "trans": [
+      "捅马蜂窝",
+      "引出一堆麻烦"
+    ],
+    "usphone": "ˌoʊpən ə ˌkæn əv ˈwɜːrmz",
+    "ukphone": "ˌəʊpən ə ˌkæn əv ˈwɜːmz"
+  },
+  {
+    "name": "add fuel to fire",
+    "trans": [
+      "火上浇油"
+    ],
+    "usphone": "ˌæd ˌfjuːəl tə ˈfaɪər",
+    "ukphone": "ˌæd ˌfjuːəl tə ˈfaɪə"
+  },
+  {
+    "name": "pull the plug",
+    "trans": [
+      "终止",
+      "停止资助"
+    ],
+    "usphone": "ˌpʊl ðə ˈplʌɡ",
+    "ukphone": "ˌpʊl ðə ˈplʌɡ"
+  },
+  {
+    "name": "clear the air",
+    "trans": [
+      "消除误会",
+      "缓和气氛"
+    ],
+    "usphone": "ˌklɪr ði ˈɛr",
+    "ukphone": "ˈklɪə ði ˈeə"
+  },
+  {
+    "name": "draw the line",
+    "trans": [
+      "划清界限",
+      "设定底线"
+    ],
+    "usphone": "ˌdrɔː ðə ˈlaɪn",
+    "ukphone": "ˌdrɔː ðə ˈlaɪn"
+  },
+  {
+    "name": "face the music",
+    "trans": [
+      "承担后果"
+    ],
+    "usphone": "ˌfeɪs ðə ˈmjuːzɪk",
+    "ukphone": "ˌfeɪs ðə ˈmjuːzɪk"
+  },
+  {
+    "name": "spill the beans",
+    "trans": [
+      "泄露秘密"
+    ],
+    "usphone": "ˌspɪl ðə ˈbiːnz",
+    "ukphone": "ˌspɪl ðə ˈbiːnz"
+  },
+  {
+    "name": "steal the spotlight",
+    "trans": [
+      "抢风头"
+    ],
+    "usphone": "ˌstiːl ðə ˈspɑːtlaɪt",
+    "ukphone": "ˌstiːl ðə ˈspɒtlaɪt"
+  },
+  {
+    "name": "test the waters",
+    "trans": [
+      "试探反应"
+    ],
+    "usphone": "ˌtɛst ðə ˈwɔːtərz",
+    "ukphone": "ˌtɛst ðə ˈwɔːtəz"
+  },
+  {
+    "name": "stir the pot",
+    "trans": [
+      "搬弄是非",
+      "挑起事端"
+    ],
+    "usphone": "ˌstɜːr ðə ˈpɑːt",
+    "ukphone": "ˌstɜː ðə ˈpɒt"
+  },
+  {
+    "name": "toe the line",
+    "trans": [
+      "服从规定",
+      "遵从立场"
+    ],
+    "usphone": "ˌtoʊ ðə ˈlaɪn",
+    "ukphone": "ˌtəʊ ðə ˈlaɪn"
+  },
+  {
+    "name": "cut to the chase",
+    "trans": [
+      "开门见山",
+      "直奔主题"
+    ],
+    "usphone": "ˌkʌt tə ðə ˈtʃeɪs",
+    "ukphone": "ˌkʌt tə ðə ˈtʃeɪs"
+  },
+  {
+    "name": "under fire",
+    "trans": [
+      "受到抨击"
+    ],
+    "usphone": "ˌʌndər ˈfaɪər",
+    "ukphone": "ˌʌndə ˈfaɪə"
+  },
+  {
+    "name": "a double-edged sword",
+    "trans": [
+      "双刃剑"
+    ],
+    "usphone": "ə ˌdʌbəl ˌɛdʒd ˈsɔːrd",
+    "ukphone": "ə ˌdʌbəl ˌɛdʒd ˈsɔːd"
+  },
+  {
+    "name": "a wake-up call",
+    "trans": [
+      "警钟",
+      "警示"
+    ],
+    "usphone": "ə ˈweɪk ʌp ˌkɔːl",
+    "ukphone": "ə ˈweɪk ʌp ˌkɔːl"
+  },
+  {
+    "name": "a slippery slope",
+    "trans": [
+      "滑坡效应",
+      "易致恶果的开端"
+    ],
+    "usphone": "ə ˌslɪpəri ˈsloʊp",
+    "ukphone": "ə ˌslɪpəri ˈsləʊp"
+  },
+  {
+    "name": "sit on the fence",
+    "trans": [
+      "持观望态度",
+      "骑墙"
+    ],
+    "usphone": "ˌsɪt ɑːn ðə ˈfɛns",
+    "ukphone": "ˌsɪt ɒn ðə ˈfɛns"
+  },
+  {
+    "name": "fair enough",
+    "trans": [
+      "有道理",
+      "说得过去"
+    ],
+    "usphone": "ˌfer ɪˈnʌf",
+    "ukphone": "ˌfeər ɪˈnʌf"
+  },
+  {
+    "name": "long story short",
+    "trans": [
+      "长话短说"
+    ],
+    "usphone": "ˌlɔːŋ ˌstɔːri ˈʃɔːrt",
+    "ukphone": "ˌlɒŋ ˌstɔːri ˈʃɔːt"
+  },
+  {
+    "name": "for what it's worth",
+    "trans": [
+      "不管有没有用",
+      "仅供参考"
+    ],
+    "usphone": "fər ˌwʌt ɪts ˈwɜːrθ",
+    "ukphone": "fə ˌwɒt ɪts ˈwɜːθ"
+  },
+  {
+    "name": "at the end of",
+    "trans": [
+      "在……结束时"
+    ],
+    "usphone": "ət ði ˈend əv",
+    "ukphone": "ət ði ˈend əv"
+  },
+  {
+    "name": "off the top",
+    "trans": [
+      "开门见山地",
+      "一开始"
+    ],
+    "usphone": "ˌɔːf ðə ˈtɑːp",
+    "ukphone": "ˌɒf ðə ˈtɒp"
+  },
+  {
+    "name": "in a nutshell",
+    "trans": [
+      "简而言之"
+    ],
+    "usphone": "ˌɪn ə ˈnʌtʃel",
+    "ukphone": "ˌɪn ə ˈnʌtʃel"
+  },
+  {
+    "name": "spot on",
+    "trans": [
+      "完全正确",
+      "一针见血"
+    ],
+    "usphone": "ˌspɑːt ˈɑːn",
+    "ukphone": "ˌspɒt ˈɒn"
+  },
+  {
+    "name": "that being said",
+    "trans": [
+      "话虽如此"
+    ],
+    "usphone": "ˌðæt ˌbiːɪŋ ˈsed",
+    "ukphone": "ˌðæt ˌbiːɪŋ ˈsed"
+  },
+  {
+    "name": "having said that",
+    "trans": [
+      "尽管这么说"
+    ],
+    "usphone": "ˌhævɪŋ ˈsed ðæt",
+    "ukphone": "ˌhævɪŋ ˈsed ðæt"
+  },
+  {
+    "name": "to be fair",
+    "trans": [
+      "平心而论"
+    ],
+    "usphone": "tə bi ˈfer",
+    "ukphone": "tə bi ˈfeə"
+  },
+  {
+    "name": "to be honest",
+    "trans": [
+      "说实话"
+    ],
+    "usphone": "tə bi ˈɑːnɪst",
+    "ukphone": "tə bi ˈɒnɪst"
+  },
+  {
+    "name": "if you will",
+    "trans": [
+      "可以这么说"
+    ],
+    "usphone": "ɪf ju ˈwɪl",
+    "ukphone": "ɪf ju ˈwɪl"
+  },
+  {
+    "name": "so to speak",
+    "trans": [
+      "打个比方说",
+      "可谓"
+    ],
+    "usphone": "ˌsoʊ tə ˈspiːk",
+    "ukphone": "ˌsəʊ tə ˈspiːk"
+  },
+  {
+    "name": "by the way",
+    "trans": [
+      "顺便说一下"
+    ],
+    "usphone": "ˌbaɪ ðə ˈweɪ",
+    "ukphone": "ˌbaɪ ðə ˈweɪ"
+  },
+  {
+    "name": "on that note",
+    "trans": [
+      "说到这里",
+      "就此"
+    ],
+    "usphone": "ˌɑːn ðæt ˈnoʊt",
+    "ukphone": "ˌɒn ðæt ˈnəʊt"
+  },
+  {
+    "name": "speaking of which",
+    "trans": [
+      "说到这个"
+    ],
+    "usphone": "ˌspiːkɪŋ əv ˈwɪtʃ",
+    "ukphone": "ˌspiːkɪŋ əv ˈwɪtʃ"
+  },
+  {
+    "name": "off the record",
+    "trans": [
+      "私下说的",
+      "不供发表"
+    ],
+    "usphone": "ˌɔːf ðə ˈrekərd",
+    "ukphone": "ˌɒf ðə ˈrekɔːd"
+  },
+  {
+    "name": "off the cuff",
+    "trans": [
+      "即兴地",
+      "脱口而出"
+    ],
+    "usphone": "ˌɔːf ðə ˈkʌf",
+    "ukphone": "ˌɒf ðə ˈkʌf"
+  },
+  {
+    "name": "deep dive",
+    "trans": [
+      "深入探讨"
+    ],
+    "usphone": "ˌdiːp ˈdaɪv",
+    "ukphone": "ˌdiːp ˈdaɪv"
+  },
+  {
+    "name": "hot take",
+    "trans": [
+      "犀利观点",
+      "即时评论"
+    ],
+    "usphone": "ˌhɑːt ˈteɪk",
+    "ukphone": "ˌhɒt ˈteɪk"
+  },
+  {
+    "name": "down the line",
+    "trans": [
+      "将来",
+      "日后"
+    ],
+    "usphone": "ˌdaʊn ðə ˈlaɪn",
+    "ukphone": "ˌdaʊn ðə ˈlaɪn"
+  },
+  {
+    "name": "go down the rabbit hole",
+    "trans": [
+      "越钻越深",
+      "陷入无尽探究"
+    ],
+    "usphone": "ˌɡoʊ ˌdaʊn ðə ˈræbɪt hoʊl",
+    "ukphone": "ˌɡəʊ ˌdaʊn ðə ˈræbɪt həʊl"
+  },
+  {
+    "name": "wrap things up",
+    "trans": [
+      "收尾",
+      "做个总结"
+    ],
+    "usphone": "ˌræp θɪŋz ˈʌp",
+    "ukphone": "ˌræp θɪŋz ˈʌp"
+  },
+  {
+    "name": "circle back",
+    "trans": [
+      "回头再谈"
+    ],
+    "usphone": "ˌsɜːrkəl ˈbæk",
+    "ukphone": "ˌsɜːkəl ˈbæk"
+  },
+  {
+    "name": "unpack that",
+    "trans": [
+      "细细剖析一下"
+    ],
+    "usphone": "ˌʌnˈpæk ðæt",
+    "ukphone": "ˌʌnˈpæk ðæt"
+  },
+  {
+    "name": "bear with me",
+    "trans": [
+      "请稍等",
+      "耐心听我说"
+    ],
+    "usphone": "ˈber wɪð mi",
+    "ukphone": "ˈbeə wɪð mi"
+  },
+  {
+    "name": "don't get me wrong",
+    "trans": [
+      "别误会我"
+    ],
+    "usphone": "ˌdoʊnt ɡet mi ˈrɔːŋ",
+    "ukphone": "ˌdəʊnt ɡet mi ˈrɒŋ"
+  },
+  {
+    "name": "you know what",
+    "trans": [
+      "跟你说",
+      "这样吧"
+    ],
+    "usphone": "ju ˌnoʊ ˈwʌt",
+    "ukphone": "ju ˌnəʊ ˈwɒt"
+  },
+  {
+    "name": "mind you",
+    "trans": [
+      "不过要注意",
+      "话说回来"
+    ],
+    "usphone": "ˈmaɪnd ju",
+    "ukphone": "ˈmaɪnd ju"
+  },
+  {
+    "name": "as it were",
+    "trans": [
+      "似乎可以说",
+      "姑且这么说"
+    ],
+    "usphone": "ˌæz ɪt ˈwɜːr",
+    "ukphone": "ˌæz ɪt ˈwɜː"
+  },
+  {
+    "name": "hands down",
+    "trans": [
+      "毫无疑问地"
+    ],
+    "usphone": "ˌhændz ˈdaʊn",
+    "ukphone": "ˌhændz ˈdaʊn"
+  },
+  {
+    "name": "stay tuned",
+    "trans": [
+      "敬请关注",
+      "别走开"
+    ],
+    "usphone": "ˌsteɪ ˈtuːnd",
+    "ukphone": "ˌsteɪ ˈtjuːnd"
+  },
+  {
+    "name": "shout-out",
+    "trans": [
+      "公开致意",
+      "点名感谢"
+    ],
+    "usphone": "ˈʃaʊt aʊt",
+    "ukphone": "ˈʃaʊt aʊt"
+  },
+  {
+    "name": "underscore",
+    "trans": [
+      "强调",
+      "凸显"
+    ],
+    "usphone": "ˌʌndərˈskɔːr",
+    "ukphone": "ˌʌndəˈskɔː"
+  },
+  {
+    "name": "galvanize",
+    "trans": [
+      "激励",
+      "促使行动"
+    ],
+    "usphone": "ˈɡælvənaɪz",
+    "ukphone": "ˈɡælvənaɪz"
+  },
+  {
+    "name": "erode",
+    "trans": [
+      "侵蚀",
+      "逐渐削弱"
+    ],
+    "usphone": "ɪˈroʊd",
+    "ukphone": "ɪˈrəʊd"
+  },
+  {
+    "name": "bolster",
+    "trans": [
+      "加强",
+      "支撑"
+    ],
+    "usphone": "ˈboʊlstər",
+    "ukphone": "ˈbəʊlstə"
+  },
+  {
+    "name": "spearhead",
+    "trans": [
+      "带头",
+      "充当先锋"
+    ],
+    "usphone": "ˈspɪrhɛd",
+    "ukphone": "ˈspɪəhɛd"
+  },
+  {
+    "name": "grapple with",
+    "trans": [
+      "努力应对"
+    ],
+    "usphone": "ˈɡræpəl wɪð",
+    "ukphone": "ˈɡræpəl wɪð"
+  },
+  {
+    "name": "unravel",
+    "trans": [
+      "瓦解",
+      "解开谜团"
+    ],
+    "usphone": "ʌnˈrævəl",
+    "ukphone": "ʌnˈrævəl"
+  },
+  {
+    "name": "eclipse",
+    "trans": [
+      "使黯然失色",
+      "超越"
+    ],
+    "usphone": "ɪˈklɪps",
+    "ukphone": "ɪˈklɪps"
+  },
+  {
+    "name": "stem from",
+    "trans": [
+      "源于"
+    ],
+    "usphone": "ˈstɛm frʌm",
+    "ukphone": "ˈstɛm frɒm"
+  },
+  {
+    "name": "trigger",
+    "trans": [
+      "引发",
+      "触发"
+    ],
+    "usphone": "ˈtrɪɡər",
+    "ukphone": "ˈtrɪɡə"
+  },
+  {
+    "name": "curb",
+    "trans": [
+      "遏制",
+      "限制"
+    ],
+    "usphone": "kɜːrb",
+    "ukphone": "kɜːb"
+  },
+  {
+    "name": "overhaul",
+    "trans": [
+      "彻底改革",
+      "全面检修"
+    ],
+    "usphone": "ˌoʊvərˈhɔːl",
+    "ukphone": "ˌəʊvəˈhɔːl"
+  },
+  {
+    "name": "spark",
+    "trans": [
+      "引发",
+      "激起"
+    ],
+    "usphone": "spɑːrk",
+    "ukphone": "spɑːk"
+  },
+  {
+    "name": "fuel",
+    "trans": [
+      "加剧",
+      "助长"
+    ],
+    "usphone": "ˈfjuːəl",
+    "ukphone": "ˈfjuːəl"
+  },
+  {
+    "name": "stoke",
+    "trans": [
+      "煽动",
+      "激起"
+    ],
+    "usphone": "stoʊk",
+    "ukphone": "stəʊk"
+  },
+  {
+    "name": "slam",
+    "trans": [
+      "猛烈抨击"
+    ],
+    "usphone": "slæm",
+    "ukphone": "slæm"
+  },
+  {
+    "name": "lambaste",
+    "trans": [
+      "痛斥"
+    ],
+    "usphone": "læmˈbeɪst",
+    "ukphone": "læmˈbeɪst"
+  },
+  {
+    "name": "tout",
+    "trans": [
+      "吹捧",
+      "极力宣扬"
+    ],
+    "usphone": "taʊt",
+    "ukphone": "taʊt"
+  },
+  {
+    "name": "vow",
+    "trans": [
+      "誓言",
+      "郑重承诺"
+    ],
+    "usphone": "vaʊ",
+    "ukphone": "vaʊ"
+  },
+  {
+    "name": "unveil",
+    "trans": [
+      "公布",
+      "推出"
+    ],
+    "usphone": "ˌʌnˈveɪl",
+    "ukphone": "ˌʌnˈveɪl"
+  },
+  {
+    "name": "thwart",
+    "trans": [
+      "阻挠",
+      "挫败"
+    ],
+    "usphone": "θwɔːrt",
+    "ukphone": "θwɔːt"
+  },
+  {
+    "name": "hamper",
+    "trans": [
+      "妨碍",
+      "阻碍"
+    ],
+    "usphone": "ˈhæmpər",
+    "ukphone": "ˈhæmpə"
+  },
+  {
+    "name": "undermine",
+    "trans": [
+      "暗中破坏",
+      "削弱"
+    ],
+    "usphone": "ˌʌndərˈmaɪn",
+    "ukphone": "ˌʌndəˈmaɪn"
+  },
+  {
+    "name": "exacerbate",
+    "trans": [
+      "使恶化",
+      "加剧"
+    ],
+    "usphone": "ɪɡˈzæsərbeɪt",
+    "ukphone": "ɪɡˈzæsəbeɪt"
+  },
+  {
+    "name": "mitigate",
+    "trans": [
+      "缓解",
+      "减轻"
+    ],
+    "usphone": "ˈmɪtɪɡeɪt",
+    "ukphone": "ˈmɪtɪɡeɪt"
+  },
+  {
+    "name": "escalate",
+    "trans": [
+      "升级",
+      "加剧"
+    ],
+    "usphone": "ˈɛskəleɪt",
+    "ukphone": "ˈɛskəleɪt"
+  },
+  {
+    "name": "plummet",
+    "trans": [
+      "暴跌"
+    ],
+    "usphone": "ˈplʌmɪt",
+    "ukphone": "ˈplʌmɪt"
+  },
+  {
+    "name": "soar",
+    "trans": [
+      "飙升",
+      "猛增"
+    ],
+    "usphone": "sɔːr",
+    "ukphone": "sɔː"
+  },
+  {
+    "name": "rattle",
+    "trans": [
+      "使不安",
+      "扰乱"
+    ],
+    "usphone": "ˈrætəl",
+    "ukphone": "ˈrætəl"
+  },
+  {
+    "name": "topple",
+    "trans": [
+      "推翻",
+      "使倒台"
+    ],
+    "usphone": "ˈtɑːpəl",
+    "ukphone": "ˈtɒpəl"
+  },
+  {
+    "name": "oust",
+    "trans": [
+      "罢免",
+      "赶下台"
+    ],
+    "usphone": "aʊst",
+    "ukphone": "aʊst"
+  },
+  {
+    "name": "quash",
+    "trans": [
+      "撤销",
+      "镇压"
+    ],
+    "usphone": "kwɑːʃ",
+    "ukphone": "kwɒʃ"
+  },
+  {
+    "name": "clamp down on",
+    "trans": [
+      "严厉打击",
+      "取缔"
+    ],
+    "usphone": "ˌklæmp ˈdaʊn ɑːn",
+    "ukphone": "ˌklæmp ˈdaʊn ɒn"
+  },
+  {
+    "name": "crack down on",
+    "trans": [
+      "严厉整治"
+    ],
+    "usphone": "ˌkræk ˈdaʊn ɑːn",
+    "ukphone": "ˌkræk ˈdaʊn ɒn"
+  },
+  {
+    "name": "weigh in",
+    "trans": [
+      "发表意见",
+      "介入讨论"
+    ],
+    "usphone": "ˌweɪ ˈɪn",
+    "ukphone": "ˌweɪ ˈɪn"
+  },
+  {
+    "name": "double down on",
+    "trans": [
+      "加倍坚持",
+      "加大投入"
+    ],
+    "usphone": "ˌdʌbəl ˈdaʊn ɑːn",
+    "ukphone": "ˌdʌbəl ˈdaʊn ɒn"
+  },
+  {
+    "name": "roll back",
+    "trans": [
+      "撤销",
+      "削减"
+    ],
+    "usphone": "ˌroʊl ˈbæk",
+    "ukphone": "ˌrəʊl ˈbæk"
+  },
+  {
+    "name": "usher in",
+    "trans": [
+      "开启",
+      "迎来"
+    ],
+    "usphone": "ˌʌʃər ˈɪn",
+    "ukphone": "ˌʌʃər ˈɪn"
+  },
+  {
+    "name": "shed light on",
+    "trans": [
+      "阐明",
+      "揭示"
+    ],
+    "usphone": "ˌʃɛd ˈlaɪt ɑːn",
+    "ukphone": "ˌʃɛd ˈlaɪt ɒn"
+  },
+  {
+    "name": "allege",
+    "trans": [
+      "指称",
+      "声称"
+    ],
+    "usphone": "əˈlɛdʒ",
+    "ukphone": "əˈlɛdʒ"
+  },
+  {
+    "name": "ubiquitous",
+    "trans": [
+      "无处不在的"
+    ],
+    "usphone": "juːˈbɪkwətəs",
+    "ukphone": "juːˈbɪkwɪtəs"
+  },
+  {
+    "name": "unprecedented",
+    "trans": [
+      "史无前例的",
+      "空前的"
+    ],
+    "usphone": "ʌnˈprɛsəˌdɛntɪd",
+    "ukphone": "ʌnˈprɛsɪdentɪd"
+  },
+  {
+    "name": "contentious",
+    "trans": [
+      "有争议的"
+    ],
+    "usphone": "kənˈtɛnʃəs",
+    "ukphone": "kənˈtɛnʃəs"
+  },
+  {
+    "name": "nuanced",
+    "trans": [
+      "细致入微的",
+      "有微妙差别的"
+    ],
+    "usphone": "ˈnuːɑːnst",
+    "ukphone": "ˈnjuːɑːnst"
+  },
+  {
+    "name": "pragmatic",
+    "trans": [
+      "务实的"
+    ],
+    "usphone": "præɡˈmætɪk",
+    "ukphone": "præɡˈmætɪk"
+  },
+  {
+    "name": "lucrative",
+    "trans": [
+      "利润丰厚的"
+    ],
+    "usphone": "ˈluːkrətɪv",
+    "ukphone": "ˈluːkrətɪv"
+  },
+  {
+    "name": "precarious",
+    "trans": [
+      "岌岌可危的",
+      "不稳定的"
+    ],
+    "usphone": "prɪˈkɛriəs",
+    "ukphone": "prɪˈkeəriəs"
+  },
+  {
+    "name": "tenuous",
+    "trans": [
+      "薄弱的",
+      "站不住脚的"
+    ],
+    "usphone": "ˈtɛnjuəs",
+    "ukphone": "ˈtɛnjuəs"
+  },
+  {
+    "name": "formidable",
+    "trans": [
+      "令人敬畏的",
+      "难对付的"
+    ],
+    "usphone": "ˈfɔːrmɪdəbəl",
+    "ukphone": "ˈfɔːmɪdəbəl"
+  },
+  {
+    "name": "tangible",
+    "trans": [
+      "切实的",
+      "有形的"
+    ],
+    "usphone": "ˈtændʒəbəl",
+    "ukphone": "ˈtændʒəbəl"
+  },
+  {
+    "name": "stark",
+    "trans": [
+      "鲜明的",
+      "严峻的"
+    ],
+    "usphone": "stɑːrk",
+    "ukphone": "stɑːk"
+  },
+  {
+    "name": "poignant",
+    "trans": [
+      "令人心酸的",
+      "辛酸的"
+    ],
+    "usphone": "ˈpɔɪnjənt",
+    "ukphone": "ˈpɔɪnjənt"
+  },
+  {
+    "name": "compelling",
+    "trans": [
+      "令人信服的",
+      "引人入胜的"
+    ],
+    "usphone": "kəmˈpɛlɪŋ",
+    "ukphone": "kəmˈpɛlɪŋ"
+  },
+  {
+    "name": "controversial",
+    "trans": [
+      "引发争议的"
+    ],
+    "usphone": "ˌkɑːntrəˈvɜːrʃəl",
+    "ukphone": "ˌkɒntrəˈvɜːʃəl"
+  },
+  {
+    "name": "unwavering",
+    "trans": [
+      "坚定不移的"
+    ],
+    "usphone": "ʌnˈweɪvərɪŋ",
+    "ukphone": "ʌnˈweɪvərɪŋ"
+  },
+  {
+    "name": "blatant",
+    "trans": [
+      "明目张胆的",
+      "公然的"
+    ],
+    "usphone": "ˈbleɪtənt",
+    "ukphone": "ˈbleɪtənt"
+  },
+  {
+    "name": "subtle",
+    "trans": [
+      "微妙的",
+      "不易察觉的"
+    ],
+    "usphone": "ˈsʌtəl",
+    "ukphone": "ˈsʌtəl"
+  },
+  {
+    "name": "pivotal",
+    "trans": [
+      "关键性的"
+    ],
+    "usphone": "ˈpɪvətəl",
+    "ukphone": "ˈpɪvətəl"
+  },
+  {
+    "name": "daunting",
+    "trans": [
+      "令人生畏的",
+      "艰巨的"
+    ],
+    "usphone": "ˈdɔːntɪŋ",
+    "ukphone": "ˈdɔːntɪŋ"
+  },
+  {
+    "name": "volatile",
+    "trans": [
+      "动荡的",
+      "易变的"
+    ],
+    "usphone": "ˈvɑːlətəl",
+    "ukphone": "ˈvɒlətaɪl"
+  },
+  {
+    "name": "resilient",
+    "trans": [
+      "有韧性的",
+      "适应力强的"
+    ],
+    "usphone": "rɪˈzɪliənt",
+    "ukphone": "rɪˈzɪliənt"
+  },
+  {
+    "name": "pervasive",
+    "trans": [
+      "普遍弥漫的",
+      "渗透各处的"
+    ],
+    "usphone": "pərˈveɪsɪv",
+    "ukphone": "pəˈveɪsɪv"
+  },
+  {
+    "name": "profound",
+    "trans": [
+      "深远的",
+      "深刻的"
+    ],
+    "usphone": "prəˈfaʊnd",
+    "ukphone": "prəˈfaʊnd"
+  },
+  {
+    "name": "dubious",
+    "trans": [
+      "可疑的",
+      "靠不住的"
+    ],
+    "usphone": "ˈduːbiəs",
+    "ukphone": "ˈdjuːbiəs"
+  },
+  {
+    "name": "plausible",
+    "trans": [
+      "貌似合理的",
+      "可信的"
+    ],
+    "usphone": "ˈplɔːzəbəl",
+    "ukphone": "ˈplɔːzəbəl"
+  },
+  {
+    "name": "glaring",
+    "trans": [
+      "显眼的",
+      "明显而严重的"
+    ],
+    "usphone": "ˈɡlɛrɪŋ",
+    "ukphone": "ˈɡleərɪŋ"
+  },
+  {
+    "name": "staggering",
+    "trans": [
+      "惊人的",
+      "令人震惊的"
+    ],
+    "usphone": "ˈstæɡərɪŋ",
+    "ukphone": "ˈstæɡərɪŋ"
+  },
+  {
+    "name": "bleak",
+    "trans": [
+      "黯淡的",
+      "无望的"
+    ],
+    "usphone": "bliːk",
+    "ukphone": "bliːk"
+  },
+  {
+    "name": "dire",
+    "trans": [
+      "极其严重的",
+      "危急的"
+    ],
+    "usphone": "ˈdaɪər",
+    "ukphone": "ˈdaɪə"
+  },
+  {
+    "name": "robust",
+    "trans": [
+      "强劲的",
+      "稳健的"
+    ],
+    "usphone": "roʊˈbʌst",
+    "ukphone": "rəʊˈbʌst"
+  },
+  {
+    "name": "elusive",
+    "trans": [
+      "难以捉摸的",
+      "难以实现的"
+    ],
+    "usphone": "iˈluːsɪv",
+    "ukphone": "ɪˈluːsɪv"
+  },
+  {
+    "name": "divisive",
+    "trans": [
+      "造成分裂的"
+    ],
+    "usphone": "dɪˈvaɪsɪv",
+    "ukphone": "dɪˈvaɪsɪv"
+  },
+  {
+    "name": "groundbreaking",
+    "trans": [
+      "开创性的"
+    ],
+    "usphone": "ˈɡraʊndˌbreɪkɪŋ",
+    "ukphone": "ˈɡraʊndˌbreɪkɪŋ"
+  },
+  {
+    "name": "seamless",
+    "trans": [
+      "无缝衔接的",
+      "流畅的"
+    ],
+    "usphone": "ˈsiːmləs",
+    "ukphone": "ˈsiːmləs"
+  },
+  {
+    "name": "arbitrary",
+    "trans": [
+      "任意的",
+      "武断的"
+    ],
+    "usphone": "ˈɑːrbəˌtrɛri",
+    "ukphone": "ˈɑːbɪtrəri"
+  },
+  {
+    "name": "meticulous",
+    "trans": [
+      "一丝不苟的"
+    ],
+    "usphone": "məˈtɪkjələs",
+    "ukphone": "məˈtɪkjʊləs"
+  },
+  {
+    "name": "ambivalent",
+    "trans": [
+      "态度矛盾的"
+    ],
+    "usphone": "æmˈbɪvələnt",
+    "ukphone": "æmˈbɪvələnt"
+  },
+  {
+    "name": "egregious",
+    "trans": [
+      "极其恶劣的"
+    ],
+    "usphone": "ɪˈɡriːdʒəs",
+    "ukphone": "ɪˈɡriːdʒəs"
+  },
+  {
+    "name": "salient",
+    "trans": [
+      "显著的",
+      "最重要的"
+    ],
+    "usphone": "ˈseɪliənt",
+    "ukphone": "ˈseɪliənt"
+  },
+  {
+    "name": "unsettling",
+    "trans": [
+      "令人不安的"
+    ],
+    "usphone": "ʌnˈsɛtəlɪŋ",
+    "ukphone": "ʌnˈsɛtəlɪŋ"
+  },
+  {
+    "name": "viable",
+    "trans": [
+      "切实可行的"
+    ],
+    "usphone": "ˈvaɪəbəl",
+    "ukphone": "ˈvaɪəbəl"
+  },
+  {
+    "name": "obsolete",
+    "trans": [
+      "过时的",
+      "淘汰的"
+    ],
+    "usphone": "ˌɑːbsəˈliːt",
+    "ukphone": "ˈɒbsəliːt"
+  },
+  {
+    "name": "overt",
+    "trans": [
+      "公开的",
+      "明显的"
+    ],
+    "usphone": "oʊˈvɜːrt",
+    "ukphone": "əʊˈvɜːt"
+  },
+  {
+    "name": "candid",
+    "trans": [
+      "坦率的",
+      "直言不讳的"
+    ],
+    "usphone": "ˈkændɪd",
+    "ukphone": "ˈkændɪd"
+  },
+  {
+    "name": "watershed",
+    "trans": [
+      "分水岭式的",
+      "转折点"
+    ],
+    "usphone": "ˈwɔːtərʃɛd",
+    "ukphone": "ˈwɔːtəʃɛd"
+  },
+  {
+    "name": "staunch",
+    "trans": [
+      "坚定的",
+      "忠实的"
+    ],
+    "usphone": "stɔːntʃ",
+    "ukphone": "stɔːntʃ"
+  },
+  {
+    "name": "scathing",
+    "trans": [
+      "严厉抨击的",
+      "尖刻的"
+    ],
+    "usphone": "ˈskeɪðɪŋ",
+    "ukphone": "ˈskeɪðɪŋ"
+  },
+  {
+    "name": "lackluster",
+    "trans": [
+      "平淡无奇的",
+      "低迷的"
+    ],
+    "usphone": "ˈlækˌlʌstər",
+    "ukphone": "ˈlækˌlʌstə"
+  },
+  {
+    "name": "fledgling",
+    "trans": [
+      "新兴的",
+      "羽翼未丰的"
+    ],
+    "usphone": "ˈflɛdʒlɪŋ",
+    "ukphone": "ˈflɛdʒlɪŋ"
+  },
+  {
+    "name": "seminal",
+    "trans": [
+      "开创性的",
+      "影响深远的"
+    ],
+    "usphone": "ˈsɛmɪnəl",
+    "ukphone": "ˈsɛmɪnəl"
+  },
+  {
+    "name": "far-reaching",
+    "trans": [
+      "影响深远的"
+    ],
+    "usphone": "ˌfɑːr ˈriːtʃɪŋ",
+    "ukphone": "ˌfɑː ˈriːtʃɪŋ"
+  },
+  {
+    "name": "clear-cut",
+    "trans": [
+      "明确的",
+      "清晰的"
+    ],
+    "usphone": "ˌklɪr ˈkʌt",
+    "ukphone": "ˌklɪə ˈkʌt"
+  },
+  {
+    "name": "thorny",
+    "trans": [
+      "棘手的"
+    ],
+    "usphone": "ˈθɔːrni",
+    "ukphone": "ˈθɔːni"
+  },
+  {
+    "name": "high-profile",
+    "trans": [
+      "备受瞩目的",
+      "高调的"
+    ],
+    "usphone": "ˌhaɪ ˈproʊfaɪl",
+    "ukphone": "ˌhaɪ ˈprəʊfaɪl"
+  },
+  {
+    "name": "short-sighted",
+    "trans": [
+      "目光短浅的"
+    ],
+    "usphone": "ˌʃɔːrt ˈsaɪtɪd",
+    "ukphone": "ˌʃɔːt ˈsaɪtɪd"
+  },
+  {
+    "name": "tone-deaf",
+    "trans": [
+      "不顾公众感受的",
+      "不合时宜的"
+    ],
+    "usphone": "ˈtoʊn dɛf",
+    "ukphone": "ˌtəʊn ˈdɛf"
+  }
+]

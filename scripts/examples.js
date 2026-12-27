@@ -14,7 +14,14 @@ const JA_LIBRARY = 'examples/ja.json'
 
 const KANA_IDS = new Set(['japanese-hiragana', 'japanese-katakana'])
 /** Dictionaries whose phrase meanings have been verified for examples/phrases.json (pilot scope). */
-const PHRASE_DICT_IDS = new Set(['phrasal-verbs-core', 'golden-collocations'])
+const PHRASE_DICT_IDS = new Set([
+  'phrasal-verbs-core',
+  'golden-collocations',
+  'travel-survival-english',
+  'study-abroad-campus-life',
+  'health-clinic-fitness',
+  'global-media-idioms',
+])
 
 const listEnglishDictionaries = () => listDictionaries().filter(({ language }) => language === 'en')
 const listPhraseDictionaries = () => listEnglishDictionaries().filter(({ id }) => PHRASE_DICT_IDS.has(id))
