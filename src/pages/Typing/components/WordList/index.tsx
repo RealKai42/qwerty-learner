@@ -190,7 +190,7 @@ export function List({ skippedCount, emptyText, focusRef, isNarrow = false }: Li
         onWheel={onStartScroll}
         onScroll={(e) => setIsScrolled(e.currentTarget.scrollTop > 0)}
         className={`mt-3 min-h-0 flex-1 overflow-y-auto border-t px-3 pt-1 pb-6 transition-colors duration-200 ${
-          isScrolled ? 'border-gray-200 dark:border-gray-700' : 'border-transparent'
+          isScrolled ? 'border-border' : 'border-transparent'
         }`}
       >
         <ol className="grid" style={{ gridTemplateColumns: '100%' }}>

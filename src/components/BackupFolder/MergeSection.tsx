@@ -1,5 +1,6 @@
 import type { BackupMerge } from './useBackupMerge'
 import { Button } from '@/components/ui/button'
+import { Checkbox } from '@/components/ui/checkbox'
 import { Progress } from '@/components/ui/progress'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { isEarlierName } from '@/utils/backup-folder/files'
@@ -59,12 +60,7 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
           </p>
           {pending.backups.some(({ state }) => state) && (
             <label className="mt-3 flex w-fit cursor-pointer items-center gap-2 text-sm text-secondary-foreground phone:min-h-11 phone:text-[15px]">
-              <input
-                type="checkbox"
-                className="h-4 w-4 accent-indigo-600"
-                checked={pending.isTakingState}
-                onChange={(event) => setPending({ ...pending, isTakingState: event.target.checked })}
-              />
+              <Checkbox checked={pending.isTakingState} onChange={(isTakingState) => setPending({ ...pending, isTakingState })} />
               {t(isPhone && pending.isTakingPlace ? 'phone.takeSettings' : 'settings.data.takeState')}
             </label>
           )}
@@ -111,7 +107,7 @@ function MergeTable({ preview: { current, backup, added } }: { preview: MergePre
   return (
     <dl className="mt-3 space-y-1.5 text-sm">
       {rows.map(({ name, count, isTotal }) => (
-        <div key={name} className={`flex items-center gap-3 ${isTotal ? 'font-medium text-gray-900 dark:text-gray-100' : ''}`}>
+        <div key={name} className={`flex items-center gap-3 ${isTotal ? 'font-medium text-foreground' : ''}`}>
           <dt className="w-24 shrink-0">{name}</dt>
           <dd className="flex flex-1 items-center gap-3">
             <span aria-hidden="true" className="h-1.5 flex-1">

@@ -27,7 +27,7 @@ import IconX from '~icons/tabler/x'
 const GRACE_TIME = 600
 
 /** An icon button on the coloured strip under the words. */
-const STRIP_BUTTON = `flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-secondary-foreground transition-colors hover:bg-white/60 hover:text-foreground dark:hover:bg-white/10 ${FOCUS_RING}`
+const STRIP_BUTTON = `flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-secondary-foreground transition-colors hover:bg-white/60 hover:text-foreground active:bg-white/90 dark:hover:bg-white/10 dark:active:bg-white/20 ${FOCUS_RING}`
 
 /** The key that starts the practice is held a little longer, and its repeats are not letters of the first word. */
 function ignoreUntilKeyUp(code: string) {

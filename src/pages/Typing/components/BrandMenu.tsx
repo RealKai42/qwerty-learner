@@ -31,7 +31,7 @@ export default function BrandMenu({ className, children }: BrandMenuProps) {
     <Menu onOpenChange={onOpenChange}>
       <MenuTrigger
         ref={triggerRef}
-        className={`-mx-2 px-2 py-1 transition-colors hover:bg-accent data-[state=open]:bg-accent ${className}`}
+        className={`-mx-2 px-2 py-1 transition-colors hover:bg-accent active:bg-accent-press data-[state=open]:bg-accent ${className}`}
         aria-label="Qwerty Learner"
       >
         {children}

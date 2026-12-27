@@ -799,7 +799,7 @@
       "foreign": "Word",
       "translation": "Translation",
       "language": "Interface language",
-      "theme": "Theme"
+      "theme": "Interface"
     },
     "open": "Open settings",
     "tabs": {
@@ -1394,6 +1394,7 @@
       "goOn": "Go on",
       "placeholder": "Press {{key}} to paste, or type some English.",
       "detail": "Chinese, links, numbers of rows and extra line breaks are removed.",
+      "view": "Version of the text",
       "views": {
         "text": "Cleaned",
         "original": "Original"
