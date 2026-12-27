@@ -70,7 +70,7 @@ for (const delay of [70, 130, 200]) {
     await page.waitForTimeout(600)
     await page.getByRole('button', { name: '单词列表' }).click()
     await expect(row(page, 1)).toContainText('打错了第 3 个字母')
-    await expect(row(page, 1).locator('.text-red-600')).toHaveText(['n'])
+    await expect(row(page, 1).locator('.text-destructive')).toHaveText(['n'])
   })
 }
 
@@ -93,7 +93,7 @@ test('with mistakes that are corrected with Backspace, the letters after a mista
   await page.keyboard.type('cacel', { delay: 60 })
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(row(page, 1)).toContainText('打错了第 3 个字母')
-  await expect(row(page, 1).locator('.text-red-600')).toHaveText(['n'])
+  await expect(row(page, 1).locator('.text-destructive')).toHaveText(['n'])
 })
 
 test('the mistakes are still marked after a refresh', async ({ page }) => {

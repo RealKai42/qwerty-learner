@@ -45,7 +45,7 @@
     100% 0 / 300% 100%;
   background-clip: text;
   -webkit-background-clip: text;
-  animation: shiny-text 1.8s ease-in-out 0.8s 2 both;
+  animation: shiny-text 1.8s ease-in-out 0.8s 2;
 }
 @keyframes shiny-text {
   to {

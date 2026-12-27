@@ -30,7 +30,6 @@ import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
-import { TooltipProvider } from '@/components/Tooltip'
 import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/store'
 import { hasUncheckedPlace } from '@/store/chapterPlaces'
 import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
@@ -66,61 +65,59 @@ function Root() {
   return (
     <React.StrictMode>
       <BrowserRouter basename={REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''}>
-        <TooltipProvider>
-          <PageErrorBoundary>
-            <Suspense fallback={<Loading />}>
-              <Routes>
-                {isPhone ? (
-                  renderPhoneRoutes(aboutPage)
-                ) : isPhoneWidth ? (
-                  <Route path="/*" element={<Navigate to="/mobile" replace />} />
-                ) : (
-                  <>
-                    <Route index element={<TypingPage />} />
-                    {/* These bring their own header. */}
-                    {[
-                      { path: '/sentences', Page: SentencePage },
-                      { path: '/articles', Page: ArticlesPage },
-                    ].map(({ path, Page }) => (
-                      <Route
-                        key={path}
-                        path={path}
-                        element={
-                          <Suspense
-                            fallback={
-                              <PageShell>
-                                <PageLoading />
-                              </PageShell>
-                            }
-                          >
-                            <Page />
-                          </Suspense>
-                        }
-                      />
-                    ))}
-                    {/* It takes the whole window. */}
-                    <Route path={REVIEW_PATH} element={<YearReviewPage />} />
-                    <Route element={<PageShellRoute />}>
-                      <Route path="/gallery" element={<GalleryPage />} />
-                      <Route path="/import-dict" element={<ImportDictPage />} />
-                      {/* With the id behind the question mark: the files are found relative to the address. */}
-                      <Route path="/own-dict" element={<OwnDictPage />} />
-                      <Route path="/analysis" element={<AnalysisPage />} />
-                      <Route path="/error-book" element={<ErrorBookPage />} />
-                      <Route path="/word-book" element={<WordBookPage />} />
-                      <Route path="/known-words" element={<KnownWordsPage />} />
-                      <Route path="/friend-links" element={<FriendLinks />} />
-                    </Route>
-                    <Route path="/*" element={<Navigate to="/" />} />
-                  </>
-                )}
-                <Route path="/about" element={aboutPage} />
-                {/* Where narrow windows land. Unlike /about, it makes room for the practice once the window is wide enough. */}
-                <Route path="/mobile" element={isPhoneWidth ? aboutPage : <Navigate to="/" replace />} />
-              </Routes>
-            </Suspense>
-          </PageErrorBoundary>
-        </TooltipProvider>
+        <PageErrorBoundary>
+          <Suspense fallback={<Loading />}>
+            <Routes>
+              {isPhone ? (
+                renderPhoneRoutes(aboutPage)
+              ) : isPhoneWidth ? (
+                <Route path="/*" element={<Navigate to="/mobile" replace />} />
+              ) : (
+                <>
+                  <Route index element={<TypingPage />} />
+                  {/* These bring their own header. */}
+                  {[
+                    { path: '/sentences', Page: SentencePage },
+                    { path: '/articles', Page: ArticlesPage },
+                  ].map(({ path, Page }) => (
+                    <Route
+                      key={path}
+                      path={path}
+                      element={
+                        <Suspense
+                          fallback={
+                            <PageShell>
+                              <PageLoading />
+                            </PageShell>
+                          }
+                        >
+                          <Page />
+                        </Suspense>
+                      }
+                    />
+                  ))}
+                  {/* It takes the whole window. */}
+                  <Route path={REVIEW_PATH} element={<YearReviewPage />} />
+                  <Route element={<PageShellRoute />}>
+                    <Route path="/gallery" element={<GalleryPage />} />
+                    <Route path="/import-dict" element={<ImportDictPage />} />
+                    {/* With the id behind the question mark: the files are found relative to the address. */}
+                    <Route path="/own-dict" element={<OwnDictPage />} />
+                    <Route path="/analysis" element={<AnalysisPage />} />
+                    <Route path="/error-book" element={<ErrorBookPage />} />
+                    <Route path="/word-book" element={<WordBookPage />} />
+                    <Route path="/known-words" element={<KnownWordsPage />} />
+                    <Route path="/friend-links" element={<FriendLinks />} />
+                  </Route>
+                  <Route path="/*" element={<Navigate to="/" />} />
+                </>
+              )}
+              <Route path="/about" element={aboutPage} />
+              {/* Where narrow windows land. Unlike /about, it makes room for the practice once the window is wide enough. */}
+              <Route path="/mobile" element={isPhoneWidth ? aboutPage : <Navigate to="/" replace />} />
+            </Routes>
+          </Suspense>
+        </PageErrorBoundary>
       </BrowserRouter>
       <AutoSaveDialog />
       <AutoSaveWatcher />

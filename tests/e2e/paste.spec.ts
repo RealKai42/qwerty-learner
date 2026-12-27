@@ -322,6 +322,7 @@ test.describe('an edit of a pasted article', () => {
     await edit(page)
     await nameField(page).fill('The sun')
     await nameField(page).press('Enter')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
     await expect(page.getByRole('heading', { name: 'The sun' })).toBeVisible()
     await expect(currentText(page)).toHaveText(FIRST)
     await backToList(page)

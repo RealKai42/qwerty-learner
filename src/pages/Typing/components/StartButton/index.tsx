@@ -9,7 +9,7 @@ import { PANEL } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, missedPracticeAtom, randomConfigAtom } from '@/store'
-import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
+import { isKeyForControl, isKeyTaken } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useLayoutEffect, useState } from 'react'
@@ -90,7 +90,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
     setBeforeRestart(undefined)
   }
 
-  const isIgnored = useStableCallback((event: KeyboardEvent) => isDialogOpen() || (!isTyping && isKeyForControl(event)))
+  const isIgnored = useStableCallback((event: KeyboardEvent) => isKeyTaken(event) || (!isTyping && isKeyForControl(event)))
   // The result screen owns Enter once the chapter is finished.
   useHotkeys(
     'enter',

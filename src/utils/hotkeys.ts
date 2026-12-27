@@ -75,6 +75,11 @@ export function isDialogOpen(): boolean {
   return document.querySelector('[role="dialog"], [role="menu"], [role="listbox"]') !== null
 }
 
+/** Whether a key was for a dialog, a menu or a list. The one that has just taken it can be gone already. */
+export function isKeyTaken(event: KeyboardEvent): boolean {
+  return event.defaultPrevented || isDialogOpen()
+}
+
 /** Enter belongs to the focused button or link, if there is one. */
 export function isControlFocused(): boolean {
   return document.activeElement?.matches('button, a[href], input, textarea, select, [role="button"], [role="radio"]') ?? false

@@ -37,7 +37,7 @@ import { leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
-import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
+import { isKeyForControl, isKeyTaken, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { holdResults } from '@/utils/openResults'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
@@ -122,7 +122,7 @@ const App: React.FC = () => {
     if (state.isTyping || state.isFinished || isPhone) return
 
     const onKeyDown = (e: KeyboardEvent) => {
-      if (isDialogOpen() || isKeyForControl(e)) return
+      if (isKeyTaken(e) || isKeyForControl(e)) return
       if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true, key: e.key })

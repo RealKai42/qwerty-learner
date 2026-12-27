@@ -68,8 +68,11 @@ export default function SheetFrame(props: SheetFrameProps) {
           ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)}
           className="window-overlay fixed inset-0 z-50 bg-black/40 dark:bg-black/60"
         />
+        {/* Radix takes it away at once with the sheet in it, unless it has an animation of its own to wait for. */}
         <div
-          className={`pointer-events-none fixed inset-x-0 bottom-0 z-50 flex flex-col wide:inset-y-0 wide:max-h-none wide:justify-center wide:py-4 ${heightClassName}`}
+          ref={useLeaveWithoutAnimationEnd<HTMLDivElement>(null)}
+          data-state={isOpen ? 'open' : 'closed'}
+          className={`sheet-place pointer-events-none fixed inset-x-0 bottom-0 z-50 flex flex-col wide:inset-y-0 wide:max-h-none wide:justify-center wide:py-4 ${heightClassName}`}
         >
           <Dialog.Content
             ref={useLeaveWithoutAnimationEnd(setPanel)}

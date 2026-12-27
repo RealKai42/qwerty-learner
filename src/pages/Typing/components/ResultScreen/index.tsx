@@ -14,7 +14,7 @@ import { Kbd, Shortcut } from '@/components/ui/kbd'
 import { FOCUS_RING, ICON_BUTTON } from '@/components/ui/styles'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { formatDuration, getChapterName, recordOpenInfoPanelAction } from '@/utils'
-import { isDialogOpen } from '@/utils/hotkeys'
+import { isDialogOpen, isKeyTaken } from '@/utils/hotkeys'
 import { useSetAtom } from 'jotai'
 import { useEffect, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -82,7 +82,7 @@ const ResultScreen = () => {
     () => {
       goNext()
     },
-    { preventDefault: true, ignoreEventWhen: isDialogOpen },
+    { preventDefault: true, ignoreEventWhen: isKeyTaken },
   )
 
   useHotkeys('esc', (event) => {
@@ -125,7 +125,7 @@ const ResultScreen = () => {
     () => {
       dictate()
     },
-    { preventDefault: true, ignoreEventWhen: isDialogOpen },
+    { preventDefault: true, ignoreEventWhen: isKeyTaken },
   )
 
   return (

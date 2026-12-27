@@ -4,14 +4,14 @@ import { Button } from '@/components/ui/button'
 import { Kbd } from '@/components/ui/kbd'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
-import { isDialogOpen, isKeyForControl } from '@/utils/hotkeys'
+import { isKeyForControl, isKeyTaken } from '@/utils/hotkeys'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
 
-const isEnterIgnored = (event: KeyboardEvent) => isDialogOpen() || isKeyForControl(event)
+const isEnterIgnored = (event: KeyboardEvent) => isKeyTaken(event) || isKeyForControl(event)
 
 /** In place of the word, when the user knows every word of the chapter. */
 export default function AllKnown({ total }: { total: number }) {
