@@ -11,6 +11,7 @@ import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { useIsPhone } from '@/hooks/useIsPhone'
+import { StudyNotesCard, useDictExample } from '@/pages/Typing/components/WordPanel/components/Example'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { db } from '@/utils/db'
@@ -75,6 +76,7 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
 
   const dictInfo = idDictionaryMap[currentRowDetail.dict]
   const { word, isLoading, hasError } = useGetWord(currentRowDetail.word, dictInfo)
+  const { example } = useDictExample(dictInfo?.id, word?.name)
   const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
 
   const rowDetailData: RowDetailData = useMemo(() => {
@@ -135,6 +137,7 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
           {word.trans.join('；')}
         </p>
       )}
+      {word && example && <StudyNotesCard example={example} word={word.name} />}
       <dl className="mt-8 grid w-full grid-cols-3 border-t border-gray-200 pt-5 phone:mt-5 dark:border-gray-700">
         <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
         <Metric name={t('errorBook.practiceCount')} value={practiceCount ?? '–'} />
