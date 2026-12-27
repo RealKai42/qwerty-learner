@@ -169,11 +169,28 @@ for (const rel of ['opener', 'noreferrer']) {
   })
 }
 
-test('the introduction does not promise more dictionaries than there are', async ({ page }) => {
+test('the introduction has all dictionaries of the site, in its numbers too', async ({ page }) => {
+  // The page itself is built in another repository, and does not know about a new dictionary.
+  const lengths = listDictionaries().map(({ length }) => length)
+  const total = Math.floor((lengths.length - 1) / 10) * 10
+  const entries = Math.floor(lengths.reduce((sum, length) => sum + length) / 10000)
   await page.goto('/about/')
-  const promised = Number.parseInt(await page.getByRole('heading', { name: /^\d+\s多本词典，\s?总有你要的$/ }).innerText())
-  expect(promised).toBeGreaterThan(500)
-  expect(promised).toBeLessThanOrEqual(listDictionaries().length)
+  const section = page.locator('#dictionaries')
+  await expect(section.getByRole('heading', { level: 2 })).toHaveText(new RegExp(`^${total}\\s多本词典，总有你要的$`))
+  await expect(section).toContainText(new RegExp(`加起来\\s*${entries}\\s*万个词条`))
+  await expect
+    .poll(async () => (await section.locator('ul.shelves b').allInnerTexts()).reduce((sum, text) => sum + Number.parseInt(text), 0))
+    .toBe(lengths.length)
+})
+
+test('without the list of dictionaries, the rest of the introduction is there', async ({ page }) => {
+  await page.route('**/about/dictionaries.js', (route) => route.abort())
+  await page.goto('/about/')
+  await expect.poll(() => readTyped(page)).not.toBe('')
+  await page.keyboard.press('z')
+  await expect(page.getByText('轮到你了')).toBeVisible()
+  await expect(page.locator('#dictionaries').getByRole('heading', { level: 2 })).toHaveText(/^\d+\s多本词典，总有你要的$/)
+  await expect(page.getByText(/没有找到/)).toHaveCount(0)
 })
 
 test('the introduction and the practice share the dark mode', async ({ page }) => {
