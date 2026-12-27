@@ -4,7 +4,7 @@ import { BACKDROP_TRANSITION } from '@/components/ui/transitions'
 import { useCloseOnBack } from '@/hooks/useCloseOnBack'
 import { Dialog, Transition } from '@headlessui/react'
 import type { MouseEvent, ReactNode, RefObject } from 'react'
-import { Fragment, useCallback } from 'react'
+import { Fragment, useCallback, useRef } from 'react'
 
 type SheetFrameProps = {
   isOpen: boolean
@@ -19,7 +19,7 @@ type SheetFrameProps = {
   /** The sheet is out of sight. */
   onLeft?: () => void
   onClickCapture?: (event: MouseEvent) => void
-  /** Gets the focus instead of the first button. */
+  /** Gets the focus. On the first button, an iPhone would show a ring, as if someone used a keyboard. */
   panelRef?: RefObject<HTMLDivElement>
   /** How much of the screen it can take. */
   heightClassName?: string
@@ -36,13 +36,15 @@ export default function SheetFrame(props: SheetFrameProps) {
     onBack = onClose,
     onLeft,
     onClickCapture,
-    panelRef,
+    panelRef: givenRef,
     isInHistory = false,
     className = '',
     children,
   } = props
   const { heightClassName = 'max-h-[85dvh]' } = props
   useCloseOnBack(isOpen && !isInHistory, onBack)
+  const ownRef = useRef<HTMLDivElement>(null)
+  const panelRef = givenRef ?? ownRef
   const swipeRef = useSwipeDown(onPullDown)
   useNoSecondTap(isOpen)
   const onClick = (event: MouseEvent) => {
@@ -54,7 +56,7 @@ export default function SheetFrame(props: SheetFrameProps) {
   const setPanel = useCallback(
     (panel: HTMLDivElement | null) => {
       swipeRef(panel)
-      if (panelRef) (panelRef as { current: HTMLDivElement | null }).current = panel
+      ;(panelRef as { current: HTMLDivElement | null }).current = panel
     },
     [swipeRef, panelRef],
   )
