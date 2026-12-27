@@ -63,6 +63,7 @@ function PanelKeyboard({ onClose }: { onClose: () => void }) {
   useEffect(() => {
     dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
   }, [dispatch])
-  useHotkeys('esc', () => onClose(), { enableOnFormTags: true })
+  // A list that is open in the panel has taken the key for itself.
+  useHotkeys('esc', (event) => !event.defaultPrevented && onClose(), { enableOnFormTags: true })
   return null
 }

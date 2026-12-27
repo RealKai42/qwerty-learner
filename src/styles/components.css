@@ -19,7 +19,12 @@
 /* A list to choose from ends with a whole row, below 6px of padding and the border. Browsers without round() keep the plain height. */
 .select-list {
   max-height: min(60vh, var(--radix-select-content-available-height));
-  max-height: calc(round(down, min(60vh, var(--radix-select-content-available-height)) - 8px, 2rem) + 8px);
+}
+/* With a variable in it, a browser finds out too late that it does not know round(), and would then have no height at all. */
+@supports (max-height: round(down, 1px, 1px)) {
+  .select-list {
+    max-height: calc(round(down, min(60vh, var(--radix-select-content-available-height)) - 8px, 2rem) + 8px);
+  }
 }
 /* Radix hides the scrollbar. */
 .select-list > [data-radix-select-viewport] {
