@@ -662,7 +662,18 @@ test.describe('a year after the introduction was built, in another part of the w
     page.on('console', (message) => message.type() === 'error' && /React|hydrat/i.test(message.text()) && errors.push(message.text()))
     await page.clock.setSystemTime(Date.now() + 365 * 86_400_000)
     await page.goto('/about/')
-    await expect.poll(() => readTyped(page)).not.toBe('')
+    await expect.poll(() => readTyped(page)).not.toBe('').catch(async (error) => {
+      const look = () => page.evaluate(() => {
+        const group = document.querySelector('[role=group][aria-label^="小练习"]') as HTMLElement
+        return { now: Date.now(), perf: performance.now(), seen: document.visibilityState, ready: document.readyState,
+          react: Object.keys(document.getElementById('root') ?? {}).join(), key: Object.keys(group ?? {}).join(),
+          box: JSON.stringify(group?.getBoundingClientRect()), scripts: performance.getEntriesByType('resource').map((r) => r.name.split('/').pop() + ':' + Math.round((r as PerformanceResourceTiming).responseEnd)).join() }
+      })
+      console.log('STUCK', JSON.stringify(await look()), errors.join())
+      const timer = await page.evaluate(() => Promise.race([new Promise((r) => setTimeout(() => r('timer ok'), 100)), new Promise((r) => { let n = 0; const f = () => (n++ > 300 ? r('timer dead') : requestAnimationFrame(f)); f() })]).then((x) => x)).catch(String)
+      console.log('STUCK', timer, JSON.stringify(await look()), JSON.stringify(await readTyped(page)))
+      throw error
+    })
     expect(errors).toEqual([])
     // Every copy of the number is the one of today, also the one that is painted.
     const days = await page.evaluate(() => Math.floor((Date.now() - new Date('2021-01-21T00:00').getTime()) / 86_400_000))
