@@ -63,6 +63,44 @@ test('in dictation, the key shows the word in the sentence too, and the word cou
   await expect(example).not.toContainText('cancel')
 })
 
+test('in dictation, the key shows neither the sentence nor the notes when the answer may not be looked at', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('isShowAnswerOnHover', 'false'))
+  await start(page)
+  await page.keyboard.down('Tab')
+  await expect(notes(page)).toContainText('cancel an order')
+  await page.keyboard.up('Tab')
+  await page.keyboard.press('Control+v')
+  await page.keyboard.down('Tab')
+  // The notes are loaded already, so they would be there at once.
+  await page.waitForTimeout(300)
+  await expect(notes(page)).toHaveCount(0)
+  await expect(page.getByTestId('example')).not.toContainText('cancel')
+  await page.keyboard.up('Tab')
+})
+
+test('a key that is still held after the last letter does not show the sentence and the notes of the next word', async ({ page }) => {
+  await start(page)
+  await page.keyboard.press('Control+v')
+  await page.keyboard.down('Tab')
+  await expect(notes(page)).toContainText('cancel an order')
+  // Any key that comes up ends the look, so the key is pressed again for the last letter, which stays down.
+  await page.keyboard.type('cance', { delay: 40 })
+  await page.keyboard.up('Tab')
+  await page.keyboard.down('Tab')
+  await expect(notes(page)).toContainText('cancel an order')
+  await page.keyboard.down('l')
+  await expect(page.getByTestId('example')).toContainText('警方')
+  await page.waitForTimeout(300)
+  await expect(notes(page)).toHaveCount(0)
+  await expect(page.getByTestId('example')).not.toContainText('explosive')
+  await page.keyboard.up('l')
+  await page.keyboard.up('Tab')
+  await page.keyboard.down('Tab')
+  await expect(notes(page)).toContainText('explosive growth')
+  await expect(page.getByTestId('example')).toContainText('explosive')
+  await page.keyboard.up('Tab')
+})
+
 test('a tip names its kind once the data has one, and a word without notes shows no empty box', async ({ page }) => {
   await changeNotes(page, (all) => {
     all.cancel = { c: [['cancel an order', '取消订单']], m: '美式 canceled', k: 'spell' }

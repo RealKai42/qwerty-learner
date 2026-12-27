@@ -17,12 +17,19 @@ import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import { activeDictationConfigAtom, currentDictInfoAtom, isShowExampleAtom, isShowPrevAndNextWordAtom, loopWordConfigAtom } from '@/store'
+import {
+  activeDictationConfigAtom,
+  currentDictInfoAtom,
+  isShowAnswerOnHoverAtom,
+  isShowExampleAtom,
+  isShowPrevAndNextWordAtom,
+  loopWordConfigAtom,
+} from '@/store'
 import type { Word } from '@/typings'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtom, useAtomValue } from 'jotai'
-import { memo, useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { memo, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type WordPanelProps = {
@@ -116,12 +123,19 @@ function WordPanel({ skippedCount }: WordPanelProps) {
     setIsHoveringTranslation(checked)
   }, [])
 
-  // The key shows all there is about the word: the answer, the meaning and how the word is used.
-  const [isPeeking, setIsPeeking] = useState(false)
-  const handlePeek = useCallback((isHeld: boolean) => {
+  // The key shows all there is about the word: the answer, the meaning and how the word is used. That is for the word it was
+  // pressed for. When it is still held after the last letter, the next word keeps its sentence and its notes to itself.
+  const isHeldRef = useRef(false)
+  const [peekedWord, setPeekedWord] = useState<Word>()
+  const handlePeek = useStableCallback((isHeld: boolean) => {
     setIsHoveringTranslation(isHeld)
-    setIsPeeking(isHeld)
-  }, [])
+    // A held key repeats.
+    if (isHeld === isHeldRef.current) return
+    isHeldRef.current = isHeld
+    setPeekedWord(isHeld ? currentWord : undefined)
+  })
+  const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
+  const isPeeking = peekedWord !== undefined && peekedWord === currentWord && (!isDictation || isShowAnswerOnHover)
 
   // The pointer can rest on the hint while the user types on. The next word must not come with its notes, or give itself away.
   const [isOnHint, setIsOnHint] = useState(false)
