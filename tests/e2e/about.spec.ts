@@ -198,6 +198,72 @@ test('the introduction has all dictionaries of the site, in its numbers too', as
     .toBe(lengths.length)
 })
 
+test('what is typed into the search before the script has loaded stays, and is found', async ({ page }) => {
+  let load: () => void = () => undefined
+  const isWanted = new Promise<void>((resolve) => (load = resolve))
+  await page.route('**/about/assets/*.js', async (route) => {
+    await isWanted
+    await route.continue()
+  })
+  await page.goto('/about/', { waitUntil: 'commit' })
+  const section = page.locator('#dictionaries')
+  const box = section.getByRole('searchbox')
+  // The example is in the way of nobody.
+  await box.click()
+  await page.keyboard.type('红宝')
+  await expect(box).toHaveValue('红宝')
+  load()
+  const results = section.getByRole('listitem').getByRole('link')
+  await expect(results.first()).toContainText('hongbaoshu')
+  await page.keyboard.type('书')
+  // Long enough for the examples to go on, if they did.
+  await page.waitForTimeout(3500)
+  await expect(box).toHaveValue('红宝书')
+  await expect(results.first()).toContainText('hongbaoshu')
+
+  // They come back when nobody searches any more.
+  await box.fill('')
+  await box.blur()
+  await expect(box).not.toHaveValue('')
+  await box.click()
+  await expect(box).toHaveValue('')
+})
+
+for (const [name, isTogether] of [
+  ['reports two changes at once', true],
+  ['says nothing when the demo has come in', false],
+] as const) {
+  test(`the demo starts in a browser that ${name}`, async ({ page }) => {
+    await page.addInitScript((isTogether) => {
+      const Observer = window.IntersectionObserver
+      /** Only answers when it is asked to observe, and the first time it is too early. */
+      window.IntersectionObserver = class extends Observer {
+        private asked = new Map<Element, { times: number; isAnswered: boolean }>()
+        constructor(callback: IntersectionObserverCallback, options?: IntersectionObserverInit) {
+          super((entries, observer) => {
+            const answers = entries.flatMap((entry) => {
+              const question = this.asked.get(entry.target)
+              if (!question || question.isAnswered) return []
+              question.isAnswered = true
+              const { target, boundingClientRect } = entry
+              const early = { target, boundingClientRect, isIntersecting: false, intersectionRatio: 0.14 } as IntersectionObserverEntry
+              if (question.times > 1) return [entry]
+              return isTogether ? [early, entry] : [early]
+            })
+            if (answers.length > 0) callback(answers, observer)
+          }, options)
+        }
+        observe(target: Element) {
+          this.asked.set(target, { times: (this.asked.get(target)?.times ?? 0) + 1, isAnswered: false })
+          super.observe(target)
+        }
+      }
+    }, isTogether)
+    await page.goto('/about/')
+    await expect.poll(() => readTyped(page)).not.toBe('')
+  })
+}
+
 test('without the list of dictionaries, the rest of the introduction is there', async ({ page }) => {
   await page.route('**/about/dictionaries.js', (route) => route.abort())
   await page.goto('/about/')
