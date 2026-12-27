@@ -1,0 +1,31 @@
+name: 功能建议
+description: 为 Qwerty Learner 提出新功能或体验改进建议
+title: '[Feature] '
+labels:
+  - 'Category: Request'
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提出建议！提交前建议先搜索已有 Issue 或 [Discussions](https://github.com/RealKai42/qwerty-learner/discussions)，看看是否已有类似讨论。
+  - type: textarea
+    id: description
+    attributes:
+      label: 功能描述
+      description: 清晰地描述你希望新增或改进的功能。
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景
+      description: 这个功能能解决你在练习或学习中的什么痛点？你希望它如何交互？
+    validations:
+      required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: 补充说明
+      description: 可补充截图、参考产品、实现思路或其他背景信息（选填）。
+    validations:
+      required: false

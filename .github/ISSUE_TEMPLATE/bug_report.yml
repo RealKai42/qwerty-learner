@@ -1,0 +1,48 @@
+name: Bug 反馈
+description: 反馈在使用 Qwerty Learner 时遇到的异常或问题
+title: '[Bug] '
+labels:
+  - 'Category: Bug Report'
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈问题！提交前请先搜索已有 Issue，避免重复提交。
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰简洁地说明遇到了什么问题。
+      placeholder: 例如：在默写模式下输入某些单词时出现……
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 请列出能稳定复现该问题的操作步骤。
+      placeholder: |
+        1. 打开页面……
+        2. 选择词典 / 切换设置……
+        3. 执行操作……
+        4. 出现错误……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      description: 说明你期望的正常表现。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 设备与浏览器环境
+      description: 请提供操作系统、设备类型、浏览器及访问地址（如官网、GitHub Pages、本地部署等），如有报错截图或控制台日志也欢迎一并贴出。
+      placeholder: |
+        - 系统与设备：例如 macOS 15 / Windows 11 / iOS 18（桌面端 / 手机端）
+        - 浏览器：例如 Chrome 131 / Safari 18 / Edge
+        - 访问地址：例如 https://qwerty.kaiyi.cool/
+    validations:
+      required: true
