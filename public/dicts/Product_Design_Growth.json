@@ -693,7 +693,7 @@
     "name": "persona",
     "trans": [
       "用户画像",
-      "人物角色"
+      "目标用户角色"
     ],
     "usphone": "pərˈsoʊnə",
     "ukphone": "pəˈsəʊnə"
@@ -758,8 +758,8 @@
   {
     "name": "signifier",
     "trans": [
-      "意符",
-      "指示符号"
+      "界面意符",
+      "交互提示符号"
     ],
     "usphone": "ˈsɪɡnɪfaɪər",
     "ukphone": "ˈsɪɡnɪfaɪə"
@@ -816,7 +816,8 @@
   {
     "name": "navigation",
     "trans": [
-      "导航"
+      "界面导航",
+      "导航栏"
     ],
     "usphone": "ˌnævəˈɡeɪʃən",
     "ukphone": "ˌnævɪˈɡeɪʃən"
@@ -872,8 +873,8 @@
   {
     "name": "friction",
     "trans": [
-      "操作阻力",
-      "摩擦"
+      "交互阻力",
+      "操作摩擦"
     ],
     "usphone": "ˈfrɪkʃən",
     "ukphone": "ˈfrɪkʃən"

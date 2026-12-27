@@ -1295,7 +1295,7 @@
   {
     "name": "license",
     "trans": [
-      "许可",
+      "授权许可",
       "许可证"
     ],
     "usphone": "ˈlaɪsəns",
@@ -1770,8 +1770,8 @@
   {
     "name": "upstream",
     "trans": [
-      "上游项目",
-      "上游的"
+      "上游开源项目",
+      "上游代码库"
     ],
     "usphone": "ˌʌpˈstriːm",
     "ukphone": "ˌʌpˈstriːm"
@@ -3129,7 +3129,8 @@
   {
     "name": "appeal",
     "trans": [
-      "上诉"
+      "法律上诉",
+      "提起上诉"
     ],
     "usphone": "əˈpiːl",
     "ukphone": "əˈpiːl"
