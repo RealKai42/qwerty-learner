@@ -1,452 +1,630 @@
 [
-    {
-        "name": "intelligence",
-        "trans": ["n. 智力"],
-        "usphone": "ɪnˈtelɪdʒəns",
-        "ukphone": "ɪnˈtelɪdʒəns"
-    },
-    {
-        "name": "gene",
-        "trans": ["n. [遗]基因"],
-        "usphone": "dʒin",
-        "ukphone": "dʒiːn"
-    },
-    {
-        "name": "seasonal",
-        "trans": ["adj. 季节的"],
-        "usphone": "ˈsiːzənl",
-        "ukphone": "ˈsiːzənl"
-    },
-    {
-        "name": "science",
-        "trans": ["n. 科学", "n. 技术"],
-        "usphone": "ˈsaɪəns",
-        "ukphone": "ˈsaɪəns"
-    },
-    {
-        "name": "crocodile",
-        "trans": ["n. 鳄鱼"],
-        "usphone": "ˈkrɑːkədaɪl",
-        "ukphone": "ˈkrɒkədaɪl"
-    },
-    {
-        "name": "wetland",
-        "trans": ["n. 湿地", "n. 沼泽地"],
-        "usphone": "ˈwetlənd",
-        "ukphone": "ˈwetlənd"
-    },
-    {
-        "name": "population",
-        "trans": ["n. 人口"],
-        "usphone": "ˌpɑːpjuˈleɪʃn",
-        "ukphone": "ˌpɒpjuˈleɪʃn"
-    },
-    {
-        "name": "depth",
-        "trans": ["n. 深度", "n. 深奥"],
-        "usphone": "depθ",
-        "ukphone": "depθ"
-    },
-    {
-        "name": "cultivation",
-        "trans": ["n. 培养", "n. 耕作"],
-        "usphone": "ˌkʌltɪˈveɪʃn",
-        "ukphone": "ˌkʌltɪˈveɪʃn"
-    },
-    {
-        "name": "relationship",
-        "trans": ["n. 关系", "n. 关联"],
-        "usphone": "rɪˈleɪʃnʃɪp",
-        "ukphone": "rɪˈleɪʃnʃɪp"
-    },
-    {
-        "name": "ingredients",
-        "trans": ["n. 材料", "n. 作料"],
-        "usphone": "ɪnˈɡriːdiənts",
-        "ukphone": "ɪnˈɡriːdiənts"
-    },
-    {
-        "name": "motivation",
-        "trans": ["n. 动机"],
-        "usphone": "ˌmoʊtɪˈveɪʃn",
-        "ukphone": "ˌməʊtɪˈveɪʃn"
-    },
-    {
-        "name": "organic",
-        "trans": ["adj. 有机的"],
-        "usphone": "ɔːrˈɡænɪk",
-        "ukphone": "ɔːˈɡænɪk"
-    },
-    {
-        "name": "business",
-        "trans": ["n. 商人"],
-        "usphone": "ˈbɪznəs",
-        "ukphone": "ˈbɪznəs"
-    },
-    {
-        "name": "preparation",
-        "trans": ["n. 准备"],
-        "usphone": "ˌprepəˈreɪʃn",
-        "ukphone": "ˌprepəˈreɪʃn"
-    },
-    {
-        "name": "senior",
-        "trans": ["adj. 资深的"],
-        "usphone": "ˈsiːniər",
-        "ukphone": "ˈsiːniə"
-    },
-    {
-        "name": "outdoor",
-        "trans": ["adj. 户外的"],
-        "usphone": "ˈaʊtdɔːr",
-        "ukphone": "ˈaʊtdɔː(r)"
-    },
-    {
-        "name": "display",
-        "trans": ["n. & v. 展示"],
-        "usphone": "dɪˈspleɪ",
-        "ukphone": "dɪˈspleɪ"
-    },
-    {
-        "name": "merchandiser",
-        "trans": ["n. 商人"]
-    },
-    {
-        "name": "lateral",
-        "trans": ["adj. 侧面的"],
-        "usphone": "ˈlætərəl",
-        "ukphone": "ˈlætərəl"
-    },
-    {
-        "name": "rope",
-        "trans": ["n. 绳子"],
-        "usphone": "roʊp",
-        "ukphone": "rəʊp"
-    },
-    {
-        "name": "lack",
-        "trans": ["n. & v. 缺少"],
-        "usphone": "læk",
-        "ukphone": "læk"
-    },
-    {
-        "name": "danger",
-        "trans": ["n. 危险"],
-        "usphone": "ˈdeɪndʒər",
-        "ukphone": "ˈdeɪndʒə"
-    },
-    {
-        "name": "sensitive",
-        "trans": ["adj. 敏感的"],
-        "usphone": "ˈsensətɪv",
-        "ukphone": "ˈsensətɪv"
-    },
-    {
-        "name": "history",
-        "trans": ["n. 历史"],
-        "usphone": "ˈhɪstri",
-        "ukphone": "ˈhɪstri"
-    },
-    {
-        "name": "lifestyle",
-        "trans": ["n. 生活方式"],
-        "usphone": "ˈlaɪfstaɪl",
-        "ukphone": "ˈlaɪfstaɪl"
-    },
-    {
-        "name": "create",
-        "trans": ["vt. 创造"],
-        "usphone": "kriˈeɪt",
-        "ukphone": "kriˈeɪt"
-    },
-    {
-        "name": "social class",
-        "trans": ["社会地位"]
-    },
-    {
-        "name": "reason",
-        "trans": ["n. 原因"],
-        "usphone": "ˈriːzn",
-        "ukphone": "ˈriːzn"
-    },
-    {
-        "name": "training",
-        "trans": ["n. 训练"],
-        "usphone": "ˈtreɪnɪŋ",
-        "ukphone": "ˈtreɪnɪŋ"
-    },
-    {
-        "name": "fear",
-        "trans": ["n. & v. 害怕"],
-        "usphone": "fɪr",
-        "ukphone": "fɪə"
-    },
-    {
-        "name": "instead of",
-        "trans": ["代替"],
-        "usphone": "ɪnˈsted əv",
-        "ukphone": "ɪnˈsted əv"
-    },
-    {
-        "name": "competition",
-        "trans": ["n. 竞争"],
-        "usphone": "ˌkɑːmpəˈtɪʃn",
-        "ukphone": "ˌkɒmpəˈtɪʃn"
-    },
-    {
-        "name": "conflict",
-        "trans": ["n. & v. 冲突"],
-        "usphone": "ˈkɑːnflɪkt",
-        "ukphone": "ˈkɒnflɪkt"
-    },
-    {
-        "name": "a sense of community",
-        "trans": ["集体归属感"]
-    },
-    {
-        "name": "inefficient",
-        "trans": ["adj. 无效率的"],
-        "usphone": "ˌɪnɪˈfɪʃnt",
-        "ukphone": "ˌɪnɪˈfɪʃnt"
-    },
-    {
-        "name": "rate",
-        "trans": ["n. 率"],
-        "usphone": "ret",
-        "ukphone": "reɪt"
-    },
-    {
-        "name": "attitude",
-        "trans": ["n. 态度"],
-        "usphone": "ˈætɪtuːd",
-        "ukphone": "ˈætɪtjuːd"
-    },
-    {
-        "name": "completion",
-        "trans": ["n. 完成"],
-        "usphone": "kəmˈpliːʃn",
-        "ukphone": "kəmˈpliːʃn"
-    },
-    {
-        "name": "psychology",
-        "trans": ["n. 心理学"],
-        "usphone": "saɪˈkɑːlədʒi",
-        "ukphone": "saɪˈkɒlədʒi"
-    },
-    {
-        "name": "desert",
-        "trans": ["v. 遗弃"],
-        "usphone": "ˈdezərt",
-        "ukphone": "ˈdezət"
-    },
-    {
-        "name": "olive oil",
-        "trans": ["橄榄油"]
-    },
-    {
-        "name": "vegetation",
-        "trans": ["n. 植被", "n. 植物"],
-        "usphone": "ˌvedʒəˈteɪʃn",
-        "ukphone": "ˌvedʒəˈteɪʃn"
-    },
-    {
-        "name": "underground",
-        "trans": ["adj. 地下的", "adj. 秘密的"],
-        "usphone": "ˌʌndərˈɡraʊnd",
-        "ukphone": "ˌʌndəˈɡraʊnd"
-    },
-    {
-        "name": "desert",
-        "trans": ["v. 遗弃", "n. 沙漠"],
-        "usphone": "ˈdezərt",
-        "ukphone": "ˈdezət"
-    },
-    {
-        "name": "migration",
-        "trans": ["n. 迁移", "n. 移民"],
-        "usphone": "maɪˈɡreɪʃn",
-        "ukphone": "maɪˈɡreɪʃn"
-    },
-    {
-        "name": "shrimp",
-        "trans": ["n. 虾", "n. 小虾"],
-        "usphone": "ʃrɪmp",
-        "ukphone": "ʃrɪmp"
-    },
-    {
-        "name": "worm",
-        "trans": ["n. 虫", "n. 蠕虫"],
-        "usphone": "wɜːrm",
-        "ukphone": "wɜːm"
-    },
-    {
-        "name": "nutrition",
-        "trans": ["n. 营养"],
-        "usphone": "nuˈtrɪʃn",
-        "ukphone": "njuˈtrɪʃn"
-    },
-    {
-        "name": "temperature",
-        "trans": ["n. 温度"],
-        "usphone": "ˈtemprətʃər",
-        "ukphone": "ˈtemprətʃə"
-    },
-    {
-        "name": "entertainment",
-        "trans": ["n. 娱乐", "n. 消遣"],
-        "usphone": "ˌentərˈteɪnmənt",
-        "ukphone": "ˌentəˈteɪnmənt"
-    },
-    {
-        "name": "journalism",
-        "trans": ["n. 新闻业"],
-        "usphone": "ˈdʒɜːrnəlɪzəm",
-        "ukphone": "ˈdʒɜːnəlɪzəm"
-    },
-    {
-        "name": "symbolism",
-        "trans": ["n. 象征"],
-        "usphone": "ˈsɪmbəlɪzəm",
-        "ukphone": "ˈsɪmbəlɪzəm"
-    },
-    {
-        "name": "castle",
-        "trans": ["n. 城堡"],
-        "usphone": "ˈkæsl",
-        "ukphone": "ˈkɑːsl"
-    },
-    {
-        "name": "method",
-        "trans": ["n. 方式"],
-        "usphone": "ˈmeθəd",
-        "ukphone": "ˈmeθəd"
-    },
-    {
-        "name": "portrait",
-        "trans": ["n. 肖像"],
-        "usphone": "ˈpɔːrtrət",
-        "ukphone": "ˈpɔːtreɪt"
-    },
-    {
-        "name": "poet",
-        "trans": ["n. 诗人"],
-        "usphone": "ˈpoʊət",
-        "ukphone": "ˈpəʊɪt"
-    },
-    {
-        "name": "male",
-        "trans": ["n. 男性"],
-        "usphone": "mel",
-        "ukphone": "meɪl"
-    },
-    {
-        "name": "female",
-        "trans": ["n. 女性"],
-        "usphone": "ˈfiːmeɪl",
-        "ukphone": "ˈfiːmeɪl"
-    },
-    {
-        "name": "elephant",
-        "trans": ["n. 大象"],
-        "usphone": "ˈelɪfənt",
-        "ukphone": "ˈelɪfənt"
-    },
-    {
-        "name": "weight",
-        "trans": ["n. 重量"],
-        "usphone": "weɪt",
-        "ukphone": "weɪt"
-    },
-    {
-        "name": "wild",
-        "trans": ["n. 荒野"],
-        "usphone": "waɪld",
-        "ukphone": "waɪld"
-    },
-    {
-        "name": "ancient",
-        "trans": ["adj. 古代的"],
-        "usphone": "ˈeɪnʃənt",
-        "ukphone": "ˈeɪnʃənt"
-    },
-    {
-        "name": "extreme sport",
-        "trans": ["极限运动"]
-    },
-    {
-        "name": "equipment",
-        "trans": ["n. 设备"],
-        "usphone": "ɪˈkwɪpmənt",
-        "ukphone": "ɪˈkwɪpmənt"
-    },
-    {
-        "name": "golf",
-        "trans": ["n. 高尔夫球"],
-        "usphone": "gɔlf",
-        "ukphone": "gɒlf"
-    },
-    {
-        "name": "regulation",
-        "trans": ["n. 规则"],
-        "usphone": "ˌreɡjuˈleɪʃn",
-        "ukphone": "ˌreɡjuˈleɪʃn"
-    },
-    {
-        "name": "restricted",
-        "trans": ["adj. 有受限制的"],
-        "usphone": "rɪˈstrɪktɪd",
-        "ukphone": "rɪˈstrɪktɪd"
-    },
-    {
-        "name": "confront",
-        "trans": ["vt. 面对"],
-        "usphone": "kənˈfrʌnt",
-        "ukphone": "kənˈfrʌnt"
-    },
-    {
-        "name": "entertainment",
-        "trans": ["n. 娱乐节目"],
-        "usphone": "ˌentərˈteɪnmənt",
-        "ukphone": "ˌentəˈteɪnmənt"
-    },
-    {
-        "name": "individual",
-        "trans": ["adj. 个人的"],
-        "usphone": "ˌɪndɪˈvɪdʒuəl",
-        "ukphone": "ˌɪndɪˈvɪdʒuəl"
-    },
-    {
-        "name": "tend to",
-        "trans": ["倾向于"]
-    },
-    {
-        "name": "authority",
-        "trans": ["n. 权威"],
-        "usphone": "əˈθɔːrəti",
-        "ukphone": "ɔːˈθɒrəti"
-    },
-    {
-        "name": "lecture",
-        "trans": ["n. 讲座"],
-        "usphone": "ˈlektʃər",
-        "ukphone": "ˈlektʃə"
-    },
-    {
-        "name": "absent",
-        "trans": ["adj. 缺席的"],
-        "usphone": "ˈæbsənt",
-        "ukphone": "ˈæbsənt"
-    },
-    {
-        "name": "recall",
-        "trans": ["n. & v. 召回", "v. 回忆起"],
-        "usphone": "rɪˈkɔːl",
-        "ukphone": "rɪˈkɔːl"
-    },
-    {
-        "name": "sentence",
-        "trans": ["n. 句子"],
-        "usphone": "ˈsentəns",
-        "ukphone": "ˈsentəns"
-    }
+  {
+    "name": "intelligence",
+    "trans": [
+      "n. 智力"
+    ],
+    "usphone": "ɪnˈtelɪdʒəns",
+    "ukphone": "ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "gene",
+    "trans": [
+      "n. [遗]基因"
+    ],
+    "usphone": "dʒin",
+    "ukphone": "dʒiːn"
+  },
+  {
+    "name": "seasonal",
+    "trans": [
+      "adj. 季节的"
+    ],
+    "usphone": "ˈsiːzənl",
+    "ukphone": "ˈsiːzənl"
+  },
+  {
+    "name": "science",
+    "trans": [
+      "n. 科学",
+      "n. 技术"
+    ],
+    "usphone": "ˈsaɪəns",
+    "ukphone": "ˈsaɪəns"
+  },
+  {
+    "name": "crocodile",
+    "trans": [
+      "n. 鳄鱼"
+    ],
+    "usphone": "ˈkrɑːkədaɪl",
+    "ukphone": "ˈkrɒkədaɪl"
+  },
+  {
+    "name": "wetland",
+    "trans": [
+      "n. 湿地",
+      "n. 沼泽地"
+    ],
+    "usphone": "ˈwetlənd",
+    "ukphone": "ˈwetlənd"
+  },
+  {
+    "name": "population",
+    "trans": [
+      "n. 人口"
+    ],
+    "usphone": "ˌpɑːpjuˈleɪʃn",
+    "ukphone": "ˌpɒpjuˈleɪʃn"
+  },
+  {
+    "name": "depth",
+    "trans": [
+      "n. 深度",
+      "n. 深奥"
+    ],
+    "usphone": "depθ",
+    "ukphone": "depθ"
+  },
+  {
+    "name": "cultivation",
+    "trans": [
+      "n. 培养",
+      "n. 耕作"
+    ],
+    "usphone": "ˌkʌltɪˈveɪʃn",
+    "ukphone": "ˌkʌltɪˈveɪʃn"
+  },
+  {
+    "name": "relationship",
+    "trans": [
+      "n. 关系",
+      "n. 关联"
+    ],
+    "usphone": "rɪˈleɪʃnʃɪp",
+    "ukphone": "rɪˈleɪʃnʃɪp"
+  },
+  {
+    "name": "ingredients",
+    "trans": [
+      "n. 材料",
+      "n. 作料"
+    ],
+    "usphone": "ɪnˈɡriːdiənts",
+    "ukphone": "ɪnˈɡriːdiənts"
+  },
+  {
+    "name": "motivation",
+    "trans": [
+      "n. 动机"
+    ],
+    "usphone": "ˌmoʊtɪˈveɪʃn",
+    "ukphone": "ˌməʊtɪˈveɪʃn"
+  },
+  {
+    "name": "organic",
+    "trans": [
+      "adj. 有机的"
+    ],
+    "usphone": "ɔːrˈɡænɪk",
+    "ukphone": "ɔːˈɡænɪk"
+  },
+  {
+    "name": "business",
+    "trans": [
+      "n. 商人"
+    ],
+    "usphone": "ˈbɪznəs",
+    "ukphone": "ˈbɪznəs"
+  },
+  {
+    "name": "preparation",
+    "trans": [
+      "n. 准备"
+    ],
+    "usphone": "ˌprepəˈreɪʃn",
+    "ukphone": "ˌprepəˈreɪʃn"
+  },
+  {
+    "name": "senior",
+    "trans": [
+      "adj. 资深的"
+    ],
+    "usphone": "ˈsiːniər",
+    "ukphone": "ˈsiːniə"
+  },
+  {
+    "name": "outdoor",
+    "trans": [
+      "adj. 户外的"
+    ],
+    "usphone": "ˈaʊtdɔːr",
+    "ukphone": "ˈaʊtdɔː(r)"
+  },
+  {
+    "name": "display",
+    "trans": [
+      "n. & v. 展示"
+    ],
+    "usphone": "dɪˈspleɪ",
+    "ukphone": "dɪˈspleɪ"
+  },
+  {
+    "name": "merchandiser",
+    "trans": [
+      "n. 商人"
+    ],
+    "usphone": "ˈmɝtʃənˌdaɪzɚ",
+    "ukphone": "ˈmɜːtʃəndaɪzə"
+  },
+  {
+    "name": "lateral",
+    "trans": [
+      "adj. 侧面的"
+    ],
+    "usphone": "ˈlætərəl",
+    "ukphone": "ˈlætərəl"
+  },
+  {
+    "name": "rope",
+    "trans": [
+      "n. 绳子"
+    ],
+    "usphone": "roʊp",
+    "ukphone": "rəʊp"
+  },
+  {
+    "name": "lack",
+    "trans": [
+      "n. & v. 缺少"
+    ],
+    "usphone": "læk",
+    "ukphone": "læk"
+  },
+  {
+    "name": "danger",
+    "trans": [
+      "n. 危险"
+    ],
+    "usphone": "ˈdeɪndʒər",
+    "ukphone": "ˈdeɪndʒə"
+  },
+  {
+    "name": "sensitive",
+    "trans": [
+      "adj. 敏感的"
+    ],
+    "usphone": "ˈsensətɪv",
+    "ukphone": "ˈsensətɪv"
+  },
+  {
+    "name": "history",
+    "trans": [
+      "n. 历史"
+    ],
+    "usphone": "ˈhɪstri",
+    "ukphone": "ˈhɪstri"
+  },
+  {
+    "name": "lifestyle",
+    "trans": [
+      "n. 生活方式"
+    ],
+    "usphone": "ˈlaɪfstaɪl",
+    "ukphone": "ˈlaɪfstaɪl"
+  },
+  {
+    "name": "create",
+    "trans": [
+      "vt. 创造"
+    ],
+    "usphone": "kriˈeɪt",
+    "ukphone": "kriˈeɪt"
+  },
+  {
+    "name": "social class",
+    "trans": [
+      "社会地位"
+    ],
+    "usphone": "ˌsoʊʃəl ˈklæs",
+    "ukphone": "ˌsəʊʃəl ˈklɑːs"
+  },
+  {
+    "name": "reason",
+    "trans": [
+      "n. 原因"
+    ],
+    "usphone": "ˈriːzn",
+    "ukphone": "ˈriːzn"
+  },
+  {
+    "name": "training",
+    "trans": [
+      "n. 训练"
+    ],
+    "usphone": "ˈtreɪnɪŋ",
+    "ukphone": "ˈtreɪnɪŋ"
+  },
+  {
+    "name": "fear",
+    "trans": [
+      "n. & v. 害怕"
+    ],
+    "usphone": "fɪr",
+    "ukphone": "fɪə"
+  },
+  {
+    "name": "instead of",
+    "trans": [
+      "代替"
+    ],
+    "usphone": "ɪnˈsted əv",
+    "ukphone": "ɪnˈsted əv"
+  },
+  {
+    "name": "competition",
+    "trans": [
+      "n. 竞争"
+    ],
+    "usphone": "ˌkɑːmpəˈtɪʃn",
+    "ukphone": "ˌkɒmpəˈtɪʃn"
+  },
+  {
+    "name": "conflict",
+    "trans": [
+      "n. & v. 冲突"
+    ],
+    "usphone": "ˈkɑːnflɪkt",
+    "ukphone": "ˈkɒnflɪkt"
+  },
+  {
+    "name": "a sense of community",
+    "trans": [
+      "集体归属感"
+    ]
+  },
+  {
+    "name": "inefficient",
+    "trans": [
+      "adj. 无效率的"
+    ],
+    "usphone": "ˌɪnɪˈfɪʃnt",
+    "ukphone": "ˌɪnɪˈfɪʃnt"
+  },
+  {
+    "name": "rate",
+    "trans": [
+      "n. 率"
+    ],
+    "usphone": "ret",
+    "ukphone": "reɪt"
+  },
+  {
+    "name": "attitude",
+    "trans": [
+      "n. 态度"
+    ],
+    "usphone": "ˈætɪtuːd",
+    "ukphone": "ˈætɪtjuːd"
+  },
+  {
+    "name": "completion",
+    "trans": [
+      "n. 完成"
+    ],
+    "usphone": "kəmˈpliːʃn",
+    "ukphone": "kəmˈpliːʃn"
+  },
+  {
+    "name": "psychology",
+    "trans": [
+      "n. 心理学"
+    ],
+    "usphone": "saɪˈkɑːlədʒi",
+    "ukphone": "saɪˈkɒlədʒi"
+  },
+  {
+    "name": "desert",
+    "trans": [
+      "v. 遗弃"
+    ],
+    "usphone": "ˈdezərt",
+    "ukphone": "ˈdezət"
+  },
+  {
+    "name": "olive oil",
+    "trans": [
+      "橄榄油"
+    ],
+    "usphone": "ˌɑlɪv ˈɔɪl",
+    "ukphone": "ˌɒlɪv ˈɔɪl"
+  },
+  {
+    "name": "vegetation",
+    "trans": [
+      "n. 植被",
+      "n. 植物"
+    ],
+    "usphone": "ˌvedʒəˈteɪʃn",
+    "ukphone": "ˌvedʒəˈteɪʃn"
+  },
+  {
+    "name": "underground",
+    "trans": [
+      "adj. 地下的",
+      "adj. 秘密的"
+    ],
+    "usphone": "ˌʌndərˈɡraʊnd",
+    "ukphone": "ˌʌndəˈɡraʊnd"
+  },
+  {
+    "name": "desert",
+    "trans": [
+      "v. 遗弃",
+      "n. 沙漠"
+    ],
+    "usphone": "ˈdezərt",
+    "ukphone": "ˈdezət"
+  },
+  {
+    "name": "migration",
+    "trans": [
+      "n. 迁移",
+      "n. 移民"
+    ],
+    "usphone": "maɪˈɡreɪʃn",
+    "ukphone": "maɪˈɡreɪʃn"
+  },
+  {
+    "name": "shrimp",
+    "trans": [
+      "n. 虾",
+      "n. 小虾"
+    ],
+    "usphone": "ʃrɪmp",
+    "ukphone": "ʃrɪmp"
+  },
+  {
+    "name": "worm",
+    "trans": [
+      "n. 虫",
+      "n. 蠕虫"
+    ],
+    "usphone": "wɜːrm",
+    "ukphone": "wɜːm"
+  },
+  {
+    "name": "nutrition",
+    "trans": [
+      "n. 营养"
+    ],
+    "usphone": "nuˈtrɪʃn",
+    "ukphone": "njuˈtrɪʃn"
+  },
+  {
+    "name": "temperature",
+    "trans": [
+      "n. 温度"
+    ],
+    "usphone": "ˈtemprətʃər",
+    "ukphone": "ˈtemprətʃə"
+  },
+  {
+    "name": "entertainment",
+    "trans": [
+      "n. 娱乐",
+      "n. 消遣"
+    ],
+    "usphone": "ˌentərˈteɪnmənt",
+    "ukphone": "ˌentəˈteɪnmənt"
+  },
+  {
+    "name": "journalism",
+    "trans": [
+      "n. 新闻业"
+    ],
+    "usphone": "ˈdʒɜːrnəlɪzəm",
+    "ukphone": "ˈdʒɜːnəlɪzəm"
+  },
+  {
+    "name": "symbolism",
+    "trans": [
+      "n. 象征"
+    ],
+    "usphone": "ˈsɪmbəlɪzəm",
+    "ukphone": "ˈsɪmbəlɪzəm"
+  },
+  {
+    "name": "castle",
+    "trans": [
+      "n. 城堡"
+    ],
+    "usphone": "ˈkæsl",
+    "ukphone": "ˈkɑːsl"
+  },
+  {
+    "name": "method",
+    "trans": [
+      "n. 方式"
+    ],
+    "usphone": "ˈmeθəd",
+    "ukphone": "ˈmeθəd"
+  },
+  {
+    "name": "portrait",
+    "trans": [
+      "n. 肖像"
+    ],
+    "usphone": "ˈpɔːrtrət",
+    "ukphone": "ˈpɔːtreɪt"
+  },
+  {
+    "name": "poet",
+    "trans": [
+      "n. 诗人"
+    ],
+    "usphone": "ˈpoʊət",
+    "ukphone": "ˈpəʊɪt"
+  },
+  {
+    "name": "male",
+    "trans": [
+      "n. 男性"
+    ],
+    "usphone": "mel",
+    "ukphone": "meɪl"
+  },
+  {
+    "name": "female",
+    "trans": [
+      "n. 女性"
+    ],
+    "usphone": "ˈfiːmeɪl",
+    "ukphone": "ˈfiːmeɪl"
+  },
+  {
+    "name": "elephant",
+    "trans": [
+      "n. 大象"
+    ],
+    "usphone": "ˈelɪfənt",
+    "ukphone": "ˈelɪfənt"
+  },
+  {
+    "name": "weight",
+    "trans": [
+      "n. 重量"
+    ],
+    "usphone": "weɪt",
+    "ukphone": "weɪt"
+  },
+  {
+    "name": "wild",
+    "trans": [
+      "n. 荒野"
+    ],
+    "usphone": "waɪld",
+    "ukphone": "waɪld"
+  },
+  {
+    "name": "ancient",
+    "trans": [
+      "adj. 古代的"
+    ],
+    "usphone": "ˈeɪnʃənt",
+    "ukphone": "ˈeɪnʃənt"
+  },
+  {
+    "name": "extreme sport",
+    "trans": [
+      "极限运动"
+    ],
+    "usphone": "ɪkˈstrim spɔrt",
+    "ukphone": "ɪkˈstriːm spɔːt"
+  },
+  {
+    "name": "equipment",
+    "trans": [
+      "n. 设备"
+    ],
+    "usphone": "ɪˈkwɪpmənt",
+    "ukphone": "ɪˈkwɪpmənt"
+  },
+  {
+    "name": "golf",
+    "trans": [
+      "n. 高尔夫球"
+    ],
+    "usphone": "gɔlf",
+    "ukphone": "gɒlf"
+  },
+  {
+    "name": "regulation",
+    "trans": [
+      "n. 规则"
+    ],
+    "usphone": "ˌreɡjuˈleɪʃn",
+    "ukphone": "ˌreɡjuˈleɪʃn"
+  },
+  {
+    "name": "restricted",
+    "trans": [
+      "adj. 有受限制的"
+    ],
+    "usphone": "rɪˈstrɪktɪd",
+    "ukphone": "rɪˈstrɪktɪd"
+  },
+  {
+    "name": "confront",
+    "trans": [
+      "vt. 面对"
+    ],
+    "usphone": "kənˈfrʌnt",
+    "ukphone": "kənˈfrʌnt"
+  },
+  {
+    "name": "entertainment",
+    "trans": [
+      "n. 娱乐节目"
+    ],
+    "usphone": "ˌentərˈteɪnmənt",
+    "ukphone": "ˌentəˈteɪnmənt"
+  },
+  {
+    "name": "individual",
+    "trans": [
+      "adj. 个人的"
+    ],
+    "usphone": "ˌɪndɪˈvɪdʒuəl",
+    "ukphone": "ˌɪndɪˈvɪdʒuəl"
+  },
+  {
+    "name": "tend to",
+    "trans": [
+      "倾向于"
+    ],
+    "usphone": "ˈtɛnd tu",
+    "ukphone": "ˈtɛnd tuː"
+  },
+  {
+    "name": "authority",
+    "trans": [
+      "n. 权威"
+    ],
+    "usphone": "əˈθɔːrəti",
+    "ukphone": "ɔːˈθɒrəti"
+  },
+  {
+    "name": "lecture",
+    "trans": [
+      "n. 讲座"
+    ],
+    "usphone": "ˈlektʃər",
+    "ukphone": "ˈlektʃə"
+  },
+  {
+    "name": "absent",
+    "trans": [
+      "adj. 缺席的"
+    ],
+    "usphone": "ˈæbsənt",
+    "ukphone": "ˈæbsənt"
+  },
+  {
+    "name": "recall",
+    "trans": [
+      "n. & v. 召回",
+      "v. 回忆起"
+    ],
+    "usphone": "rɪˈkɔːl",
+    "ukphone": "rɪˈkɔːl"
+  },
+  {
+    "name": "sentence",
+    "trans": [
+      "n. 句子"
+    ],
+    "usphone": "ˈsentəns",
+    "ukphone": "ˈsentəns"
+  }
 ]

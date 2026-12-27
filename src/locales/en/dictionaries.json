@@ -35,7 +35,16 @@
     "CEFR": "CEFR",
     "湘少版": "Xiangshao",
     "闽教版": "Minjiao",
-    "人教精通版": "PEP Jingtong"
+    "人教精通版": "PEP Jingtong",
+    "AI": "AI",
+    "云原生": "Cloud-native",
+    "职场实战": "Workplace",
+    "CLI": "CLI",
+    "TypeScript": "TypeScript",
+    "短语搭配": "Phrases & collocations",
+    "口语": "Spoken English",
+    "易混辨析": "Confusable words",
+    "词根词缀": "Roots & affixes"
   },
   "dictionaries": {
     "926": {
@@ -2329,6 +2338,62 @@
     "ielts-phrases": {
       "name": "IELTS phrases",
       "description": "Common phrases and collocations for all four parts of IELTS, in alphabetical order"
+    },
+    "ai-llm-agent": {
+      "name": "AI, LLM & Agent vocabulary",
+      "description": "Modern large language model, agent, RAG, inference, and safety terms from engineering and papers"
+    },
+    "modern-fullstack-cloud": {
+      "name": "Modern full-stack & cloud-native terms",
+      "description": "Core terminology across frontend, backend, databases, distributed systems, Docker/K8s, and observability"
+    },
+    "code-review-github": {
+      "name": "Code review & GitHub expressions",
+      "description": "Authentic phrases and short sentences engineers write in PR descriptions, reviews, and feedback"
+    },
+    "tech-standup-meetings": {
+      "name": "Tech standups & engineering meetings",
+      "description": "Practical spoken expressions for daily standups, blockers, design trade-offs, and incident calls"
+    },
+    "tech-interview-system-design": {
+      "name": "Tech interview & system design phrases",
+      "description": "High-impact expressions for behavioral STAR stories, algorithm walkthroughs, and system design"
+    },
+    "modern-dev-cli": {
+      "name": "Modern Git, Docker & Linux CLI",
+      "description": "Frequently used Git, Docker, kubectl, ripgrep/jq, and debugging commands for daily workflow"
+    },
+    "typescript-react-api": {
+      "name": "Modern TypeScript & React APIs",
+      "description": "TypeScript utility types, React 18/19 hooks, and modern Web/ECMAScript built-in APIs"
+    },
+    "phrasal-verbs-core": {
+      "name": "Essential English phrasal verbs",
+      "description": "High-frequency phrasal verbs organized by theme and core verb, with definitions and phonetics"
+    },
+    "golden-collocations": {
+      "name": "Essential English collocations",
+      "description": "Authentic verb-noun and adjective-noun collocations for natural expression"
+    },
+    "workplace-slack-email": {
+      "name": "Workplace Slack & email expressions",
+      "description": "Natural async communication sentences for remote teams, updates, requests, and scheduling"
+    },
+    "authentic-spoken-sentences": {
+      "name": "Authentic American spoken sentences",
+      "description": "Everyday natural spoken sentences covering small talk, opinions, travel, and reactions"
+    },
+    "confusable-words-pairs": {
+      "name": "Commonly confused English word pairs",
+      "description": "Lookalike and confusable pairs placed side by side with concise contrast notes"
+    },
+    "word-roots-families": {
+      "name": "Core Latin & Greek root word families",
+      "description": "Vocabulary grouped by 25 high-yield roots with root breakdowns in definitions"
+    },
+    "ielts-toefl-writing-sentences": {
+      "name": "IELTS & TOEFL high-band writing sentences",
+      "description": "Natural Band 8+ academic writing sentences covering arguments, cause-effect, concession, and trends"
     }
   },
   "shelves": {
@@ -2477,6 +2542,7 @@
     "三年级起点，孙有中主编": "From grade 3, editor Sun Youzhong",
     "湘少版 新教材": "Xiangshao, new edition",
     "闽教版 新教材": "Minjiao, new edition",
-    "人教精通版 新教材": "PEP Jingtong, new edition"
+    "人教精通版 新教材": "PEP Jingtong, new edition",
+    "短语 · 句型": "Phrases & sentences"
   }
 }

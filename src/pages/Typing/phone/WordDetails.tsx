@@ -1,8 +1,14 @@
-import { ExampleText, useExample } from '../components/WordPanel/components/Example'
+import { ExampleText, StudyNotesCard, useDictExample, useDictNote } from '../components/WordPanel/components/Example'
+import { useWordSource } from '@/components/WordBookButton'
+import { SheetBody, SheetHeader } from '@/components/phone/Sheet'
+import SheetFrame from '@/components/phone/SheetFrame'
+import { FOCUS_RING } from '@/components/ui/styles'
 import { fontSizeConfigAtom, isShowExampleAtom } from '@/store'
 import type { Word } from '@/typings'
+import { getNotesUrl } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
-import { memo, useLayoutEffect, useRef, useState } from 'react'
+import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
 type WordDetailsProps = {
   word: Word
@@ -14,13 +20,29 @@ type WordDetailsProps = {
 
 /** The meaning, and the example as long as there is room for all of it. */
 function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsProps) {
+  const { t } = useTranslation()
   const isShowExample = useAtomValue(isShowExampleAtom)
   const { translateFont } = useAtomValue(fontSizeConfigAtom)
-  const { example } = useExample(word)
+  const { id: sourceDictId } = useWordSource(word)
+  const { exampleUrl, examplesLoaded, example } = useDictExample(sourceDictId, word.name, word.notation)
+  const notesUrl = getNotesUrl(sourceDictId)
+  const [isNotesOpen, setIsNotesOpen] = useState(false)
+  const { note, notesLoaded } = useDictNote(sourceDictId, word.name, word.notation, isNotesOpen)
+
   const boxRef = useRef<HTMLDivElement>(null)
   const meaningRef = useRef<HTMLDivElement>(null)
   const exampleRef = useRef<HTMLDivElement>(null)
   const [hasMore, setHasMore] = useState(false)
+
+  useEffect(() => {
+    setIsNotesOpen(false)
+  }, [word.name, word.notation])
+
+  const showExample = Boolean(isShowExample && example && !(isDictation && example.ja && !example.en))
+  const canOpenNotes = Boolean(notesUrl && !(notesLoaded && !note))
+  const showStandaloneNotes = Boolean(
+    !showExample && isShowExample && (!exampleUrl || examplesLoaded) && canOpenNotes && isTransVisible && !isDictation,
+  )
 
   const update = () => {
     const meaning = meaningRef.current
@@ -30,11 +52,11 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
     const box = boxRef.current
     if (!box) return
     const fit = () => {
-      const example = exampleRef.current
-      if (example) {
-        example.style.display = ''
-        const hasRoom = (meaningRef.current?.scrollHeight ?? 0) + example.offsetHeight <= box.clientHeight
-        example.style.display = hasRoom ? '' : 'none'
+      const exampleEl = exampleRef.current
+      if (exampleEl) {
+        exampleEl.style.display = ''
+        const hasRoom = (meaningRef.current?.scrollHeight ?? 0) + exampleEl.offsetHeight <= box.clientHeight
+        exampleEl.style.display = hasRoom ? '' : 'none'
       }
       update()
     }
@@ -42,26 +64,62 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
     const observer = new ResizeObserver(fit)
     observer.observe(box)
     return () => observer.disconnect()
-  }, [word, example, isShowExample, translateFont, isDictation, isTransVisible])
+  }, [word, example, showExample, isShowExample, translateFont, isDictation, isTransVisible])
 
   return (
-    <div ref={boxRef} className="flex min-h-14 flex-1 flex-col px-column low:min-h-8 tight:min-h-0">
-      <div
-        ref={meaningRef}
-        onScroll={update}
-        style={{ fontSize: 17 * scale }}
-        className={`min-h-0 overflow-y-auto overscroll-contain pt-1 pb-2.5 leading-snug text-balance text-foreground low:pb-1.5 tight:pt-0 tight:pb-0 ${
-          hasMore ? 'mask-[linear-gradient(#000_calc(100%-34px),transparent)]' : ''
-        }`}
-      >
-        {isTransVisible ? word.trans.join('；') : '\u00a0'}
-      </div>
-      {isShowExample && example && (
-        <div ref={exampleRef} data-testid="example" className="shrink-0" style={{ fontSize: 15 * scale }}>
-          <ExampleText example={example} word={word.name} showTrans={isTransVisible} isWordHidden={isDictation} />
+    <>
+      <div ref={boxRef} className="flex min-h-14 flex-1 flex-col px-column low:min-h-8 tight:min-h-0">
+        <div
+          ref={meaningRef}
+          onScroll={update}
+          style={{ fontSize: 17 * scale }}
+          className={`min-h-0 overflow-y-auto overscroll-contain pt-1 pb-2.5 leading-snug text-balance text-foreground low:pb-1.5 tight:pt-0 tight:pb-0 ${
+            hasMore ? 'mask-[linear-gradient(#000_calc(100%-34px),transparent)]' : ''
+          }`}
+        >
+          {isTransVisible ? word.trans.join('；') : '\u00a0'}
         </div>
-      )}
-    </div>
+        {showExample && example ? (
+          <div ref={exampleRef} data-testid="example" className="shrink-0" style={{ fontSize: 15 * scale }}>
+            <ExampleText
+              example={example}
+              word={word.name}
+              notation={word.notation}
+              dictId={sourceDictId}
+              showTrans={isTransVisible}
+              isWordHidden={isDictation}
+              inlineNotes={false}
+              onOpenNotes={canOpenNotes ? () => setIsNotesOpen(true) : undefined}
+            />
+          </div>
+        ) : (
+          showStandaloneNotes && (
+            <div ref={exampleRef} className="shrink-0">
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation()
+                  setIsNotesOpen(true)
+                }}
+                className={`-ml-1.5 inline-flex min-h-11 items-center rounded-md px-1.5 text-xs whitespace-nowrap text-brand active:bg-brand-soft ${FOCUS_RING}`}
+              >
+                {t('example.notes')}
+              </button>
+            </div>
+          )
+        )}
+      </div>
+      <SheetFrame isOpen={isNotesOpen} onClose={() => setIsNotesOpen(false)}>
+        <SheetHeader title={word.notation || word.name} onClose={() => setIsNotesOpen(false)} />
+        <SheetBody>
+          {note ? (
+            <StudyNotesCard note={note} word={word.name} />
+          ) : notesLoaded ? (
+            <p className="py-6 text-center text-sm text-muted-foreground">{t('example.notesEmpty')}</p>
+          ) : null}
+        </SheetBody>
+      </SheetFrame>
+    </>
   )
 }
 

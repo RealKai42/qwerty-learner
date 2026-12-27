@@ -1,866 +1,866 @@
 [
-    {
-        "name": "younger",
-        "trans": [
-            "adj. 更年轻的"
-        ],
-        "usphone": "'jʌŋɡɚ",
-        "ukphone": "'jʌŋɡə"
-    },
-    {
-        "name": "older",
-        "trans": [
-            "adj. 更年长的"
-        ],
-        "usphone": "oldə",
-        "ukphone": "'əʊldə"
-    },
-    {
-        "name": "taller",
-        "trans": [
-            "adj. 更高的"
-        ],
-        "usphone": "'tɔlɚ",
-        "ukphone": "'tɔ:lə(r)"
-    },
-    {
-        "name": "shorter",
-        "trans": [
-            "adj. 更矮的"
-        ],
-        "usphone": "",
-        "ukphone": "ʃɔːtə"
-    },
-    {
-        "name": "longer",
-        "trans": [
-            "adj. 更长的"
-        ],
-        "usphone": "'lɔŋɡɚ",
-        "ukphone": "'lɒŋɡə"
-    },
-    {
-        "name": "thinner",
-        "trans": [
-            "adj. 更瘦的"
-        ],
-        "usphone": "'θɪnɚ",
-        "ukphone": "'θɪnə"
-    },
-    {
-        "name": "heavier",
-        "trans": [
-            "adj. 更重的"
-        ],
-        "usphone": "ˈheviər",
-        "ukphone": "'hevɪə"
-    },
-    {
-        "name": "bigger",
-        "trans": [
-            "adj. 更大的"
-        ],
-        "usphone": "bɪgə(r)",
-        "ukphone": "bɪgə(r)"
-    },
-    {
-        "name": "smaller",
-        "trans": [
-            "adj. 更小的"
-        ],
-        "usphone": "smɔlər",
-        "ukphone": "smɔ:lə(r)"
-    },
-    {
-        "name": "stronger",
-        "trans": [
-            "adj. 更强壮的"
-        ],
-        "usphone": "strɔ:ŋɡər",
-        "ukphone": "strɒŋgə(r)"
-    },
-    {
-        "name": "dinosaur",
-        "trans": [
-            "n. 恐龙"
-        ],
-        "usphone": "ˈdaɪnəˌsɔr",
-        "ukphone": "'daɪnəsɔː"
-    },
-    {
-        "name": "hall",
-        "trans": [
-            "n. 大厅"
-        ],
-        "usphone": "hɔl",
-        "ukphone": "hɔːl"
-    },
-    {
-        "name": "metre",
-        "trans": [
-            "n. 米"
-        ],
-        "usphone": "ˈmitɚ",
-        "ukphone": "'mi:tə(r)"
-    },
-    {
-        "name": "meter",
-        "trans": [
-            "n. 米"
-        ],
-        "usphone": "mitɚ",
-        "ukphone": "ˈmi:tə(r)"
-    },
-    {
-        "name": "than",
-        "trans": [
-            "conj. 比"
-        ],
-        "usphone": "ðæn",
-        "ukphone": "ðæn; ð(ə)n"
-    },
-    {
-        "name": "both",
-        "trans": [
-            "pron. 两个都"
-        ],
-        "usphone": "boθ",
-        "ukphone": "bəʊθ"
-    },
-    {
-        "name": "kilogram",
-        "trans": [
-            "n. 千克"
-        ],
-        "usphone": "'kɪləɡræm",
-        "ukphone": "ˈkɪləɡræm"
-    },
-    {
-        "name": "countryside",
-        "trans": [
-            "n. 乡村"
-        ],
-        "usphone": "'kʌntrɪsaɪd",
-        "ukphone": "'kʌntrɪsaɪd"
-    },
-    {
-        "name": "lower",
-        "trans": [
-            "adv. 更低地"
-        ],
-        "usphone": "'loɚ",
-        "ukphone": "'ləʊə"
-    },
-    {
-        "name": "shadow",
-        "trans": [
-            "n. 影子"
-        ],
-        "usphone": "'ʃædo",
-        "ukphone": "'ʃædəʊ"
-    },
-    {
-        "name": "smarter",
-        "trans": [
-            "adj. 更聪明的"
-        ],
-        "usphone": "",
-        "ukphone": "'smɑ:tə"
-    },
-    {
-        "name": "become",
-        "trans": [
-            "vi. 变成"
-        ],
-        "usphone": "bɪ'kʌm",
-        "ukphone": "bɪ'kʌm"
-    },
-    {
-        "name": "cleaned",
-        "trans": [
-            "v. 打扫"
-        ],
-        "usphone": "klind",
-        "ukphone": "kliːnd"
-    },
-    {
-        "name": "stayed",
-        "trans": [
-            "v. 待"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "washed",
-        "trans": [
-            "v. 洗"
-        ],
-        "usphone": "wɔʃt",
-        "ukphone": "wɔʃt"
-    },
-    {
-        "name": "watched",
-        "trans": [
-            "v. 看"
-        ],
-        "usphone": "wɑtʃ",
-        "ukphone": "wɒtʃ"
-    },
-    {
-        "name": "had",
-        "trans": [
-            "v. 得病（例如 had a cold 得了感冒）"
-        ],
-        "usphone": "hæd",
-        "ukphone": "hæd"
-    },
-    {
-        "name": "had a cold",
-        "trans": [
-            "感冒"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "slept",
-        "trans": [
-            "v. 睡觉"
-        ],
-        "usphone": "slɛpt",
-        "ukphone": "slept"
-    },
-    {
-        "name": "read",
-        "trans": [
-            "vi. 读"
-        ],
-        "usphone": "rid; rɛd",
-        "ukphone": "ri:d;red"
-    },
-    {
-        "name": "saw",
-        "trans": [
-            "v. 看"
-        ],
-        "usphone": "sɔ",
-        "ukphone": "sɔː"
-    },
-    {
-        "name": "last",
-        "trans": [
-            "adv. 最近"
-        ],
-        "usphone": "læst",
-        "ukphone": "lɑːst"
-    },
-    {
-        "name": "yesterday",
-        "trans": [
-            "n. & adv. 昨天"
-        ],
-        "usphone": "ˈjɛstɚdɪ;-de",
-        "ukphone": "ˈjestədɪ;-deɪ"
-    },
-    {
-        "name": "before",
-        "trans": [
-            "prep. 在⋯⋯之前"
-        ],
-        "usphone": "bɪ'fɔr",
-        "ukphone": "bɪ'fɔː"
-    },
-    {
-        "name": "drank",
-        "trans": [
-            "v. 喝"
-        ],
-        "usphone": "dræŋk",
-        "ukphone": "dræŋk"
-    },
-    {
-        "name": "show",
-        "trans": [
-            "n. 演出"
-        ],
-        "usphone": "ʃo",
-        "ukphone": "ʃəʊ"
-    },
-    {
-        "name": "magazine",
-        "trans": [
-            "n. 杂志"
-        ],
-        "usphone": "'mæɡəzin",
-        "ukphone": "mægə'ziːn"
-    },
-    {
-        "name": "better",
-        "trans": [
-            "adj. 更好的"
-        ],
-        "usphone": "'bɛtɚ",
-        "ukphone": "'betə"
-    },
-    {
-        "name": "faster",
-        "trans": [
-            "adj. 更快的"
-        ],
-        "usphone": "'fastə",
-        "ukphone": "fɑ:stə(r)"
-    },
-    {
-        "name": "hotel",
-        "trans": [
-            "n. 旅馆"
-        ],
-        "usphone": "ho'tɛl",
-        "ukphone": "həʊˈtel"
-    },
-    {
-        "name": "fixed",
-        "trans": [
-            "v. 修理"
-        ],
-        "usphone": "fɪkst",
-        "ukphone": "fɪkst"
-    },
-    {
-        "name": "broken",
-        "trans": [
-            "adj. 破损的"
-        ],
-        "usphone": "'brokən",
-        "ukphone": "'brəʊk(ə)n"
-    },
-    {
-        "name": "lamp",
-        "trans": [
-            "n. 台灯"
-        ],
-        "usphone": "læmp",
-        "ukphone": "læmp"
-    },
-    {
-        "name": "loud",
-        "trans": [
-            "adj. 大声的"
-        ],
-        "usphone": "laʊd",
-        "ukphone": "laʊd"
-    },
-    {
-        "name": "enjoy",
-        "trans": [
-            "v. 享受⋯⋯的乐趣"
-        ],
-        "usphone": "ɪn'dʒɔɪ",
-        "ukphone": "ɪnˈdʒɔɪ"
-    },
-    {
-        "name": "stay",
-        "trans": [
-            "v. 暂住"
-        ],
-        "usphone": "ste",
-        "ukphone": "steɪ"
-    },
-    {
-        "name": "went",
-        "trans": [
-            "v. 去"
-        ],
-        "usphone": "wɛnt",
-        "ukphone": "went"
-    },
-    {
-        "name": "camp",
-        "trans": [
-            "n. & v. 野营"
-        ],
-        "usphone": "kæmp",
-        "ukphone": "kæmp"
-    },
-    {
-        "name": "went camping",
-        "trans": [
-            "去野营"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "fish",
-        "trans": [
-            "v. 钓鱼"
-        ],
-        "usphone": "fɪʃ",
-        "ukphone": "fɪʃ"
-    },
-    {
-        "name": "went fishing",
-        "trans": [
-            "去钓鱼"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "rode",
-        "trans": [
-            "v. 骑"
-        ],
-        "usphone": "rod",
-        "ukphone": "rəʊd"
-    },
-    {
-        "name": "hurt",
-        "trans": [
-            "vt. 受伤"
-        ],
-        "usphone": "hɝ​t",
-        "ukphone": "hɜːt"
-    },
-    {
-        "name": "ate",
-        "trans": [
-            "v. 吃"
-        ],
-        "usphone": "ɛt; et",
-        "ukphone": "et; eit"
-    },
-    {
-        "name": "took",
-        "trans": [
-            "v. 拍照"
-        ],
-        "usphone": "tʊk",
-        "ukphone": "tʊk"
-    },
-    {
-        "name": "took pictures",
-        "trans": [
-            "照相"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "bought",
-        "trans": [
-            "v. 买"
-        ],
-        "usphone": "bɔt",
-        "ukphone": "bɔːt"
-    },
-    {
-        "name": "gift",
-        "trans": [
-            "n. 礼物"
-        ],
-        "usphone": "ɡɪft",
-        "ukphone": "gɪft"
-    },
-    {
-        "name": "fell",
-        "trans": [
-            "v. 摔倒"
-        ],
-        "usphone": "fɛl",
-        "ukphone": "fel"
-    },
-    {
-        "name": "off",
-        "trans": [
-            "adv. 落下"
-        ],
-        "usphone": "ɔf",
-        "ukphone": "ɒf"
-    },
-    {
-        "name": "Labour Day",
-        "trans": [
-            "劳动节"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "mule",
-        "trans": [
-            "n. 骡子"
-        ],
-        "usphone": "mjul",
-        "ukphone": "mjuːl"
-    },
-    {
-        "name": "Turpan",
-        "trans": [
-            "n. 吐鲁番"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "could",
-        "trans": [
-            "v. 能"
-        ],
-        "usphone": "kəd; kʊd",
-        "ukphone": "kəd; kʊd"
-    },
-    {
-        "name": "till",
-        "trans": [
-            "prep. 直到"
-        ],
-        "usphone": "tɪl",
-        "ukphone": "tɪl"
-    },
-    {
-        "name": "beach",
-        "trans": [
-            "n. 沙滩"
-        ],
-        "usphone": "bitʃ",
-        "ukphone": "biːtʃ"
-    },
-    {
-        "name": "basket",
-        "trans": [
-            "n. 篮子"
-        ],
-        "usphone": "'bæskɪt",
-        "ukphone": "'bɑːskɪt"
-    },
-    {
-        "name": "part",
-        "trans": [
-            "n. 角色"
-        ],
-        "usphone": "pɑrt",
-        "ukphone": "pɑːt"
-    },
-    {
-        "name": "licked",
-        "trans": [
-            "v. 舔"
-        ],
-        "usphone": "lɪkt",
-        "ukphone": "lɪkt"
-    },
-    {
-        "name": "laughed",
-        "trans": [
-            "v. 笑"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "dining hall",
-        "trans": [
-            "饭厅"
-        ],
-        "usphone": "ˈdaɪnɪŋ hɔːl",
-        "ukphone": "ˈdaɪnɪŋ hɔːl"
-    },
-    {
-        "name": "grass",
-        "trans": [
-            "n. 草坪"
-        ],
-        "usphone": "ɡræs",
-        "ukphone": "grɑːs"
-    },
-    {
-        "name": "gym",
-        "trans": [
-            "n. 体育馆"
-        ],
-        "usphone": "dʒɪm",
-        "ukphone": "dʒɪm"
-    },
-    {
-        "name": "ago",
-        "trans": [
-            "adv. 以前"
-        ],
-        "usphone": "ə'ɡo",
-        "ukphone": "ə'gəʊ"
-    },
-    {
-        "name": "cycling",
-        "trans": [
-            "n. 骑自行车运动"
-        ],
-        "usphone": "'saɪklɪŋ",
-        "ukphone": "'saɪklɪŋ"
-    },
-    {
-        "name": "go cycling",
-        "trans": [
-            "去骑自行车"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "ice-skate",
-        "trans": [
-            "v. 滑冰"
-        ],
-        "usphone": "'aisskeit",
-        "ukphone": "ˈaɪs skeɪt"
-    },
-    {
-        "name": "badminton",
-        "trans": [
-            "n. 羽毛球运动"
-        ],
-        "usphone": "'bædmɪntən",
-        "ukphone": "'bædmɪnt(ə)n"
-    },
-    {
-        "name": "star",
-        "trans": [
-            "n. 星"
-        ],
-        "usphone": "stɑr",
-        "ukphone": "stɑː"
-    },
-    {
-        "name": "easy",
-        "trans": [
-            "adj. 容易的"
-        ],
-        "usphone": "'izi",
-        "ukphone": "'iːzɪ"
-    },
-    {
-        "name": "look up",
-        "trans": [
-            "查阅"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "Internet",
-        "trans": [
-            "n. 互联网"
-        ],
-        "usphone": "'ɪntɚnɛt",
-        "ukphone": "'ɪntənet"
-    },
-    {
-        "name": "different",
-        "trans": [
-            "adj. 不同的"
-        ],
-        "usphone": "'dɪfrənt",
-        "ukphone": "ˈdɪfrənt"
-    },
-    {
-        "name": "active",
-        "trans": [
-            "adj. 活跃的"
-        ],
-        "usphone": "'æktɪv",
-        "ukphone": "'æktɪv"
-    },
-    {
-        "name": "race",
-        "trans": [
-            "n. 赛跑"
-        ],
-        "usphone": "res",
-        "ukphone": "reɪs"
-    },
-    {
-        "name": "nothing",
-        "trans": [
-            "pron. 没有什么"
-        ],
-        "usphone": "'nʌθɪŋ",
-        "ukphone": "'nʌθɪŋ"
-    },
-    {
-        "name": "thought",
-        "trans": [
-            "v. 想"
-        ],
-        "usphone": "θɔt",
-        "ukphone": "θɔːt"
-    },
-    {
-        "name": "felt",
-        "trans": [
-            "v. 感觉"
-        ],
-        "usphone": "fɛlt",
-        "ukphone": "felt"
-    },
-    {
-        "name": "cheetah",
-        "trans": [
-            "n. 猎豹"
-        ],
-        "usphone": "'tʃitə",
-        "ukphone": "'tʃiːtə"
-    },
-    {
-        "name": "trip",
-        "trans": [
-            "v. 绊倒"
-        ],
-        "usphone": "trɪp",
-        "ukphone": "trɪp"
-    },
-    {
-        "name": "woke",
-        "trans": [
-            "vi. 醒"
-        ],
-        "usphone": "woʊk",
-        "ukphone": "wəʊk"
-    },
-    {
-        "name": "dream",
-        "trans": [
-            "n. 梦"
-        ],
-        "usphone": "drim",
-        "ukphone": "driːm"
-    },
-    {
-        "name": "straight",
-        "trans": [
-            "adj. 笔直的"
-        ],
-        "usphone": "stret",
-        "ukphone": "streɪt"
-    },
-    {
-        "name": "right",
-        "trans": [
-            "n. 右"
-        ],
-        "usphone": "raɪt",
-        "ukphone": "raɪt"
-    },
-    {
-        "name": "ask",
-        "trans": [
-            "v. 问"
-        ],
-        "usphone": "æsk",
-        "ukphone": "ɑːsk"
-    },
-    {
-        "name": "sir",
-        "trans": [
-            "n. 先生"
-        ],
-        "usphone": "sɝ",
-        "ukphone": "sɜː"
-    },
-    {
-        "name": "interesting",
-        "trans": [
-            "adj. 有趣的"
-        ],
-        "usphone": "'ɪntrəstɪŋ",
-        "ukphone": "ˈɪntrəstɪŋ"
-    },
-    {
-        "name": "Italian",
-        "trans": [
-            "adj. 意大利的"
-        ],
-        "usphone": "ɪˈtæljən",
-        "ukphone": "ɪˈtælɪən"
-    },
-    {
-        "name": "restaurant",
-        "trans": [
-            "n. 餐馆"
-        ],
-        "usphone": "ˈrestərənt; rɛstərənt",
-        "ukphone": "ˈrestrɒnt"
-    },
-    {
-        "name": "pizza",
-        "trans": [
-            "n. 比萨饼"
-        ],
-        "usphone": "'pitsə",
-        "ukphone": "'piːtsə; 'pɪtsə"
-    },
-    {
-        "name": "street",
-        "trans": [
-            "n. 大街"
-        ],
-        "usphone": "strit",
-        "ukphone": "striːt"
-    },
-    {
-        "name": "get",
-        "trans": [
-            "vi. 到达"
-        ],
-        "usphone": "ɡɛt",
-        "ukphone": "get"
-    },
-    {
-        "name": "GPS",
-        "trans": [
-            "abbr. 全球（卫星）"
-        ],
-        "usphone": "ˌdʒiː piː ˈes",
-        "ukphone": "ˌdʒiː piː ˈes"
-    },
-    {
-        "name": "gave",
-        "trans": [
-            "v. 提供"
-        ],
-        "usphone": "ɡev",
-        "ukphone": "ɡeɪv"
-    },
-    {
-        "name": "feature",
-        "trans": [
-            "n. 特点"
-        ],
-        "usphone": "'fitʃɚ",
-        "ukphone": "'fiːtʃə"
-    },
-    {
-        "name": "follow",
-        "trans": [
-            "v. 跟着"
-        ],
-        "usphone": "'fɑlo",
-        "ukphone": "'fɒləʊ"
-    },
-    {
-        "name": "far",
-        "trans": [
-            "adj. 较远的"
-        ],
-        "usphone": "fɑr",
-        "ukphone": "fɑː"
-    },
-    {
-        "name": "tell",
-        "trans": [
-            "vt. 告诉"
-        ],
-        "usphone": "tel",
-        "ukphone": "tel"
-    }
+  {
+    "name": "younger",
+    "trans": [
+      "adj. 更年轻的"
+    ],
+    "usphone": "'jʌŋɡɚ",
+    "ukphone": "'jʌŋɡə"
+  },
+  {
+    "name": "older",
+    "trans": [
+      "adj. 更年长的"
+    ],
+    "usphone": "oldə",
+    "ukphone": "'əʊldə"
+  },
+  {
+    "name": "taller",
+    "trans": [
+      "adj. 更高的"
+    ],
+    "usphone": "'tɔlɚ",
+    "ukphone": "'tɔ:lə(r)"
+  },
+  {
+    "name": "shorter",
+    "trans": [
+      "adj. 更矮的"
+    ],
+    "usphone": "ˈʃɔːrtɚ",
+    "ukphone": "ʃɔːtə"
+  },
+  {
+    "name": "longer",
+    "trans": [
+      "adj. 更长的"
+    ],
+    "usphone": "'lɔŋɡɚ",
+    "ukphone": "'lɒŋɡə"
+  },
+  {
+    "name": "thinner",
+    "trans": [
+      "adj. 更瘦的"
+    ],
+    "usphone": "'θɪnɚ",
+    "ukphone": "'θɪnə"
+  },
+  {
+    "name": "heavier",
+    "trans": [
+      "adj. 更重的"
+    ],
+    "usphone": "ˈheviər",
+    "ukphone": "'hevɪə"
+  },
+  {
+    "name": "bigger",
+    "trans": [
+      "adj. 更大的"
+    ],
+    "usphone": "bɪgə(r)",
+    "ukphone": "bɪgə(r)"
+  },
+  {
+    "name": "smaller",
+    "trans": [
+      "adj. 更小的"
+    ],
+    "usphone": "smɔlər",
+    "ukphone": "smɔ:lə(r)"
+  },
+  {
+    "name": "stronger",
+    "trans": [
+      "adj. 更强壮的"
+    ],
+    "usphone": "strɔ:ŋɡər",
+    "ukphone": "strɒŋgə(r)"
+  },
+  {
+    "name": "dinosaur",
+    "trans": [
+      "n. 恐龙"
+    ],
+    "usphone": "ˈdaɪnəˌsɔr",
+    "ukphone": "'daɪnəsɔː"
+  },
+  {
+    "name": "hall",
+    "trans": [
+      "n. 大厅"
+    ],
+    "usphone": "hɔl",
+    "ukphone": "hɔːl"
+  },
+  {
+    "name": "metre",
+    "trans": [
+      "n. 米"
+    ],
+    "usphone": "ˈmitɚ",
+    "ukphone": "'mi:tə(r)"
+  },
+  {
+    "name": "meter",
+    "trans": [
+      "n. 米"
+    ],
+    "usphone": "mitɚ",
+    "ukphone": "ˈmi:tə(r)"
+  },
+  {
+    "name": "than",
+    "trans": [
+      "conj. 比"
+    ],
+    "usphone": "ðæn",
+    "ukphone": "ðæn; ð(ə)n"
+  },
+  {
+    "name": "both",
+    "trans": [
+      "pron. 两个都"
+    ],
+    "usphone": "boθ",
+    "ukphone": "bəʊθ"
+  },
+  {
+    "name": "kilogram",
+    "trans": [
+      "n. 千克"
+    ],
+    "usphone": "'kɪləɡræm",
+    "ukphone": "ˈkɪləɡræm"
+  },
+  {
+    "name": "countryside",
+    "trans": [
+      "n. 乡村"
+    ],
+    "usphone": "'kʌntrɪsaɪd",
+    "ukphone": "'kʌntrɪsaɪd"
+  },
+  {
+    "name": "lower",
+    "trans": [
+      "adv. 更低地"
+    ],
+    "usphone": "'loɚ",
+    "ukphone": "'ləʊə"
+  },
+  {
+    "name": "shadow",
+    "trans": [
+      "n. 影子"
+    ],
+    "usphone": "'ʃædo",
+    "ukphone": "'ʃædəʊ"
+  },
+  {
+    "name": "smarter",
+    "trans": [
+      "adj. 更聪明的"
+    ],
+    "usphone": "ˈsmɑrtɚ",
+    "ukphone": "'smɑ:tə"
+  },
+  {
+    "name": "become",
+    "trans": [
+      "vi. 变成"
+    ],
+    "usphone": "bɪ'kʌm",
+    "ukphone": "bɪ'kʌm"
+  },
+  {
+    "name": "cleaned",
+    "trans": [
+      "v. 打扫"
+    ],
+    "usphone": "klind",
+    "ukphone": "kliːnd"
+  },
+  {
+    "name": "stayed",
+    "trans": [
+      "v. 待"
+    ],
+    "usphone": "ˈsteɪd",
+    "ukphone": "ˈsteɪd"
+  },
+  {
+    "name": "washed",
+    "trans": [
+      "v. 洗"
+    ],
+    "usphone": "wɔʃt",
+    "ukphone": "wɔʃt"
+  },
+  {
+    "name": "watched",
+    "trans": [
+      "v. 看"
+    ],
+    "usphone": "wɑtʃ",
+    "ukphone": "wɒtʃ"
+  },
+  {
+    "name": "had",
+    "trans": [
+      "v. 得病（例如 had a cold 得了感冒）"
+    ],
+    "usphone": "hæd",
+    "ukphone": "hæd"
+  },
+  {
+    "name": "had a cold",
+    "trans": [
+      "感冒"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "slept",
+    "trans": [
+      "v. 睡觉"
+    ],
+    "usphone": "slɛpt",
+    "ukphone": "slept"
+  },
+  {
+    "name": "read",
+    "trans": [
+      "vi. 读"
+    ],
+    "usphone": "rid; rɛd",
+    "ukphone": "ri:d;red"
+  },
+  {
+    "name": "saw",
+    "trans": [
+      "v. 看"
+    ],
+    "usphone": "sɔ",
+    "ukphone": "sɔː"
+  },
+  {
+    "name": "last",
+    "trans": [
+      "adv. 最近"
+    ],
+    "usphone": "læst",
+    "ukphone": "lɑːst"
+  },
+  {
+    "name": "yesterday",
+    "trans": [
+      "n. & adv. 昨天"
+    ],
+    "usphone": "ˈjɛstɚdɪ;-de",
+    "ukphone": "ˈjestədɪ;-deɪ"
+  },
+  {
+    "name": "before",
+    "trans": [
+      "prep. 在⋯⋯之前"
+    ],
+    "usphone": "bɪ'fɔr",
+    "ukphone": "bɪ'fɔː"
+  },
+  {
+    "name": "drank",
+    "trans": [
+      "v. 喝"
+    ],
+    "usphone": "dræŋk",
+    "ukphone": "dræŋk"
+  },
+  {
+    "name": "show",
+    "trans": [
+      "n. 演出"
+    ],
+    "usphone": "ʃo",
+    "ukphone": "ʃəʊ"
+  },
+  {
+    "name": "magazine",
+    "trans": [
+      "n. 杂志"
+    ],
+    "usphone": "'mæɡəzin",
+    "ukphone": "mægə'ziːn"
+  },
+  {
+    "name": "better",
+    "trans": [
+      "adj. 更好的"
+    ],
+    "usphone": "'bɛtɚ",
+    "ukphone": "'betə"
+  },
+  {
+    "name": "faster",
+    "trans": [
+      "adj. 更快的"
+    ],
+    "usphone": "'fastə",
+    "ukphone": "fɑ:stə(r)"
+  },
+  {
+    "name": "hotel",
+    "trans": [
+      "n. 旅馆"
+    ],
+    "usphone": "ho'tɛl",
+    "ukphone": "həʊˈtel"
+  },
+  {
+    "name": "fixed",
+    "trans": [
+      "v. 修理"
+    ],
+    "usphone": "fɪkst",
+    "ukphone": "fɪkst"
+  },
+  {
+    "name": "broken",
+    "trans": [
+      "adj. 破损的"
+    ],
+    "usphone": "'brokən",
+    "ukphone": "'brəʊk(ə)n"
+  },
+  {
+    "name": "lamp",
+    "trans": [
+      "n. 台灯"
+    ],
+    "usphone": "læmp",
+    "ukphone": "læmp"
+  },
+  {
+    "name": "loud",
+    "trans": [
+      "adj. 大声的"
+    ],
+    "usphone": "laʊd",
+    "ukphone": "laʊd"
+  },
+  {
+    "name": "enjoy",
+    "trans": [
+      "v. 享受⋯⋯的乐趣"
+    ],
+    "usphone": "ɪn'dʒɔɪ",
+    "ukphone": "ɪnˈdʒɔɪ"
+  },
+  {
+    "name": "stay",
+    "trans": [
+      "v. 暂住"
+    ],
+    "usphone": "ste",
+    "ukphone": "steɪ"
+  },
+  {
+    "name": "went",
+    "trans": [
+      "v. 去"
+    ],
+    "usphone": "wɛnt",
+    "ukphone": "went"
+  },
+  {
+    "name": "camp",
+    "trans": [
+      "n. & v. 野营"
+    ],
+    "usphone": "kæmp",
+    "ukphone": "kæmp"
+  },
+  {
+    "name": "went camping",
+    "trans": [
+      "去野营"
+    ],
+    "usphone": "ˌwɛnt ˈkæmpɪŋ",
+    "ukphone": "ˌwɛnt ˈkæmpɪŋ"
+  },
+  {
+    "name": "fish",
+    "trans": [
+      "v. 钓鱼"
+    ],
+    "usphone": "fɪʃ",
+    "ukphone": "fɪʃ"
+  },
+  {
+    "name": "went fishing",
+    "trans": [
+      "去钓鱼"
+    ],
+    "usphone": "ˌwɛnt ˈfɪʃɪŋ",
+    "ukphone": "ˌwɛnt ˈfɪʃɪŋ"
+  },
+  {
+    "name": "rode",
+    "trans": [
+      "v. 骑"
+    ],
+    "usphone": "rod",
+    "ukphone": "rəʊd"
+  },
+  {
+    "name": "hurt",
+    "trans": [
+      "vt. 受伤"
+    ],
+    "usphone": "hɝ​t",
+    "ukphone": "hɜːt"
+  },
+  {
+    "name": "ate",
+    "trans": [
+      "v. 吃"
+    ],
+    "usphone": "ɛt; et",
+    "ukphone": "et; eit"
+  },
+  {
+    "name": "took",
+    "trans": [
+      "v. 拍照"
+    ],
+    "usphone": "tʊk",
+    "ukphone": "tʊk"
+  },
+  {
+    "name": "took pictures",
+    "trans": [
+      "照相"
+    ],
+    "usphone": "ˌtʊk ˈpɪktʃɚz",
+    "ukphone": "ˌtʊk ˈpɪktʃəz"
+  },
+  {
+    "name": "bought",
+    "trans": [
+      "v. 买"
+    ],
+    "usphone": "bɔt",
+    "ukphone": "bɔːt"
+  },
+  {
+    "name": "gift",
+    "trans": [
+      "n. 礼物"
+    ],
+    "usphone": "ɡɪft",
+    "ukphone": "gɪft"
+  },
+  {
+    "name": "fell",
+    "trans": [
+      "v. 摔倒"
+    ],
+    "usphone": "fɛl",
+    "ukphone": "fel"
+  },
+  {
+    "name": "off",
+    "trans": [
+      "adv. 落下"
+    ],
+    "usphone": "ɔf",
+    "ukphone": "ɒf"
+  },
+  {
+    "name": "Labour Day",
+    "trans": [
+      "劳动节"
+    ],
+    "usphone": "ˈleɪbɚ deɪ",
+    "ukphone": "ˈleɪbə deɪ"
+  },
+  {
+    "name": "mule",
+    "trans": [
+      "n. 骡子"
+    ],
+    "usphone": "mjul",
+    "ukphone": "mjuːl"
+  },
+  {
+    "name": "Turpan",
+    "trans": [
+      "n. 吐鲁番"
+    ],
+    "usphone": "ˈtʊrˌpɑn",
+    "ukphone": "ˈtʊəpɑːn"
+  },
+  {
+    "name": "could",
+    "trans": [
+      "v. 能"
+    ],
+    "usphone": "kəd; kʊd",
+    "ukphone": "kəd; kʊd"
+  },
+  {
+    "name": "till",
+    "trans": [
+      "prep. 直到"
+    ],
+    "usphone": "tɪl",
+    "ukphone": "tɪl"
+  },
+  {
+    "name": "beach",
+    "trans": [
+      "n. 沙滩"
+    ],
+    "usphone": "bitʃ",
+    "ukphone": "biːtʃ"
+  },
+  {
+    "name": "basket",
+    "trans": [
+      "n. 篮子"
+    ],
+    "usphone": "'bæskɪt",
+    "ukphone": "'bɑːskɪt"
+  },
+  {
+    "name": "part",
+    "trans": [
+      "n. 角色"
+    ],
+    "usphone": "pɑrt",
+    "ukphone": "pɑːt"
+  },
+  {
+    "name": "licked",
+    "trans": [
+      "v. 舔"
+    ],
+    "usphone": "lɪkt",
+    "ukphone": "lɪkt"
+  },
+  {
+    "name": "laughed",
+    "trans": [
+      "v. 笑"
+    ],
+    "usphone": "læft",
+    "ukphone": "lɑːft"
+  },
+  {
+    "name": "dining hall",
+    "trans": [
+      "饭厅"
+    ],
+    "usphone": "ˈdaɪnɪŋ hɔːl",
+    "ukphone": "ˈdaɪnɪŋ hɔːl"
+  },
+  {
+    "name": "grass",
+    "trans": [
+      "n. 草坪"
+    ],
+    "usphone": "ɡræs",
+    "ukphone": "grɑːs"
+  },
+  {
+    "name": "gym",
+    "trans": [
+      "n. 体育馆"
+    ],
+    "usphone": "dʒɪm",
+    "ukphone": "dʒɪm"
+  },
+  {
+    "name": "ago",
+    "trans": [
+      "adv. 以前"
+    ],
+    "usphone": "ə'ɡo",
+    "ukphone": "ə'gəʊ"
+  },
+  {
+    "name": "cycling",
+    "trans": [
+      "n. 骑自行车运动"
+    ],
+    "usphone": "'saɪklɪŋ",
+    "ukphone": "'saɪklɪŋ"
+  },
+  {
+    "name": "go cycling",
+    "trans": [
+      "去骑自行车"
+    ],
+    "usphone": "ˌɡoʊ ˈsaɪklɪŋ",
+    "ukphone": "ˌɡəʊ ˈsaɪklɪŋ"
+  },
+  {
+    "name": "ice-skate",
+    "trans": [
+      "v. 滑冰"
+    ],
+    "usphone": "'aisskeit",
+    "ukphone": "ˈaɪs skeɪt"
+  },
+  {
+    "name": "badminton",
+    "trans": [
+      "n. 羽毛球运动"
+    ],
+    "usphone": "'bædmɪntən",
+    "ukphone": "'bædmɪnt(ə)n"
+  },
+  {
+    "name": "star",
+    "trans": [
+      "n. 星"
+    ],
+    "usphone": "stɑr",
+    "ukphone": "stɑː"
+  },
+  {
+    "name": "easy",
+    "trans": [
+      "adj. 容易的"
+    ],
+    "usphone": "'izi",
+    "ukphone": "'iːzɪ"
+  },
+  {
+    "name": "look up",
+    "trans": [
+      "查阅"
+    ],
+    "usphone": "ˌlʊk ˈʌp",
+    "ukphone": "ˌlʊk ˈʌp"
+  },
+  {
+    "name": "Internet",
+    "trans": [
+      "n. 互联网"
+    ],
+    "usphone": "'ɪntɚnɛt",
+    "ukphone": "'ɪntənet"
+  },
+  {
+    "name": "different",
+    "trans": [
+      "adj. 不同的"
+    ],
+    "usphone": "'dɪfrənt",
+    "ukphone": "ˈdɪfrənt"
+  },
+  {
+    "name": "active",
+    "trans": [
+      "adj. 活跃的"
+    ],
+    "usphone": "'æktɪv",
+    "ukphone": "'æktɪv"
+  },
+  {
+    "name": "race",
+    "trans": [
+      "n. 赛跑"
+    ],
+    "usphone": "res",
+    "ukphone": "reɪs"
+  },
+  {
+    "name": "nothing",
+    "trans": [
+      "pron. 没有什么"
+    ],
+    "usphone": "'nʌθɪŋ",
+    "ukphone": "'nʌθɪŋ"
+  },
+  {
+    "name": "thought",
+    "trans": [
+      "v. 想"
+    ],
+    "usphone": "θɔt",
+    "ukphone": "θɔːt"
+  },
+  {
+    "name": "felt",
+    "trans": [
+      "v. 感觉"
+    ],
+    "usphone": "fɛlt",
+    "ukphone": "felt"
+  },
+  {
+    "name": "cheetah",
+    "trans": [
+      "n. 猎豹"
+    ],
+    "usphone": "'tʃitə",
+    "ukphone": "'tʃiːtə"
+  },
+  {
+    "name": "trip",
+    "trans": [
+      "v. 绊倒"
+    ],
+    "usphone": "trɪp",
+    "ukphone": "trɪp"
+  },
+  {
+    "name": "woke",
+    "trans": [
+      "vi. 醒"
+    ],
+    "usphone": "woʊk",
+    "ukphone": "wəʊk"
+  },
+  {
+    "name": "dream",
+    "trans": [
+      "n. 梦"
+    ],
+    "usphone": "drim",
+    "ukphone": "driːm"
+  },
+  {
+    "name": "straight",
+    "trans": [
+      "adj. 笔直的"
+    ],
+    "usphone": "stret",
+    "ukphone": "streɪt"
+  },
+  {
+    "name": "right",
+    "trans": [
+      "n. 右"
+    ],
+    "usphone": "raɪt",
+    "ukphone": "raɪt"
+  },
+  {
+    "name": "ask",
+    "trans": [
+      "v. 问"
+    ],
+    "usphone": "æsk",
+    "ukphone": "ɑːsk"
+  },
+  {
+    "name": "sir",
+    "trans": [
+      "n. 先生"
+    ],
+    "usphone": "sɝ",
+    "ukphone": "sɜː"
+  },
+  {
+    "name": "interesting",
+    "trans": [
+      "adj. 有趣的"
+    ],
+    "usphone": "'ɪntrəstɪŋ",
+    "ukphone": "ˈɪntrəstɪŋ"
+  },
+  {
+    "name": "Italian",
+    "trans": [
+      "adj. 意大利的"
+    ],
+    "usphone": "ɪˈtæljən",
+    "ukphone": "ɪˈtælɪən"
+  },
+  {
+    "name": "restaurant",
+    "trans": [
+      "n. 餐馆"
+    ],
+    "usphone": "ˈrestərənt; rɛstərənt",
+    "ukphone": "ˈrestrɒnt"
+  },
+  {
+    "name": "pizza",
+    "trans": [
+      "n. 比萨饼"
+    ],
+    "usphone": "'pitsə",
+    "ukphone": "'piːtsə; 'pɪtsə"
+  },
+  {
+    "name": "street",
+    "trans": [
+      "n. 大街"
+    ],
+    "usphone": "strit",
+    "ukphone": "striːt"
+  },
+  {
+    "name": "get",
+    "trans": [
+      "vi. 到达"
+    ],
+    "usphone": "ɡɛt",
+    "ukphone": "get"
+  },
+  {
+    "name": "GPS",
+    "trans": [
+      "abbr. 全球（卫星）"
+    ],
+    "usphone": "ˌdʒiː piː ˈes",
+    "ukphone": "ˌdʒiː piː ˈes"
+  },
+  {
+    "name": "gave",
+    "trans": [
+      "v. 提供"
+    ],
+    "usphone": "ɡev",
+    "ukphone": "ɡeɪv"
+  },
+  {
+    "name": "feature",
+    "trans": [
+      "n. 特点"
+    ],
+    "usphone": "'fitʃɚ",
+    "ukphone": "'fiːtʃə"
+  },
+  {
+    "name": "follow",
+    "trans": [
+      "v. 跟着"
+    ],
+    "usphone": "'fɑlo",
+    "ukphone": "'fɒləʊ"
+  },
+  {
+    "name": "far",
+    "trans": [
+      "adj. 较远的"
+    ],
+    "usphone": "fɑr",
+    "ukphone": "fɑː"
+  },
+  {
+    "name": "tell",
+    "trans": [
+      "vt. 告诉"
+    ],
+    "usphone": "tel",
+    "ukphone": "tel"
+  }
 ]

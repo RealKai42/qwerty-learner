@@ -1,0 +1,6159 @@
+[
+  {
+    "name": "make a decision",
+    "trans": [
+      "做出决定"
+    ]
+  },
+  {
+    "name": "reach a consensus",
+    "trans": [
+      "达成共识"
+    ]
+  },
+  {
+    "name": "strike a balance",
+    "trans": [
+      "取得平衡"
+    ]
+  },
+  {
+    "name": "weigh the options",
+    "trans": [
+      "权衡各种选择"
+    ]
+  },
+  {
+    "name": "mitigate risks",
+    "trans": [
+      "降低风险"
+    ],
+    "usphone": "ˈmɪtɪɡeɪt rɪsks",
+    "ukphone": "ˈmɪtɪɡeɪt rɪsks"
+  },
+  {
+    "name": "viable alternative",
+    "trans": [
+      "可行的替代方案"
+    ],
+    "usphone": "ˈvaɪəbəl ɔːlˈtɝːnətɪv",
+    "ukphone": "ˈvaɪəbəl ɔːlˈtɜːnətɪv"
+  },
+  {
+    "name": "informed decision",
+    "trans": [
+      "明智的决定",
+      "知情决策"
+    ],
+    "usphone": "ɪnˈfɔːrmd dɪˈsɪʒən",
+    "ukphone": "ɪnˈfɔːmd dɪˈsɪʒən"
+  },
+  {
+    "name": "tough call",
+    "trans": [
+      "艰难的决定",
+      "难以判断的事"
+    ],
+    "usphone": "tʌf kɔːl",
+    "ukphone": "tʌf kɔːl"
+  },
+  {
+    "name": "judgment call",
+    "trans": [
+      "主观判断",
+      "酌情决定"
+    ],
+    "usphone": "ˈdʒʌdʒmənt kɔːl",
+    "ukphone": "ˈdʒʌdʒmənt kɔːl"
+  },
+  {
+    "name": "sound judgment",
+    "trans": [
+      "准确的判断力"
+    ],
+    "usphone": "saʊnd ˈdʒʌdʒmənt",
+    "ukphone": "saʊnd ˈdʒʌdʒmənt"
+  },
+  {
+    "name": "snap decision",
+    "trans": [
+      "仓促的决定"
+    ],
+    "usphone": "snæp dɪˈsɪʒən",
+    "ukphone": "snæp dɪˈsɪʒən"
+  },
+  {
+    "name": "pass judgment on",
+    "trans": [
+      "对…做出评判"
+    ]
+  },
+  {
+    "name": "exercise discretion",
+    "trans": [
+      "行使自由裁量权",
+      "酌情处理"
+    ],
+    "usphone": "ˈeksərsaɪz dɪˈskreʃən",
+    "ukphone": "ˈeksəsaɪz dɪˈskreʃən"
+  },
+  {
+    "name": "reserve judgment",
+    "trans": [
+      "暂不下结论"
+    ],
+    "usphone": "rɪˈzɝːv ˈdʒʌdʒmənt",
+    "ukphone": "rɪˈzɜːv ˈdʒʌdʒmənt"
+  },
+  {
+    "name": "jump to conclusions",
+    "trans": [
+      "草率下结论"
+    ]
+  },
+  {
+    "name": "draw a conclusion",
+    "trans": [
+      "得出结论"
+    ]
+  },
+  {
+    "name": "second-guess yourself",
+    "trans": [
+      "怀疑自己的决定"
+    ],
+    "usphone": "ˌsekənd ˈɡes jʊrˈself",
+    "ukphone": "ˌsekənd ˈɡes jɔːˈself"
+  },
+  {
+    "name": "have second thoughts",
+    "trans": [
+      "改变主意",
+      "产生犹豫"
+    ]
+  },
+  {
+    "name": "take into account",
+    "trans": [
+      "把…考虑在内"
+    ]
+  },
+  {
+    "name": "give due consideration",
+    "trans": [
+      "给予应有的考虑"
+    ]
+  },
+  {
+    "name": "err on the side of caution",
+    "trans": [
+      "宁可谨慎行事"
+    ]
+  },
+  {
+    "name": "calculated risk",
+    "trans": [
+      "经过权衡的风险"
+    ],
+    "usphone": "ˈkælkjəleɪtɪd rɪsk",
+    "ukphone": "ˈkælkjuleɪtɪd rɪsk"
+  },
+  {
+    "name": "hedge your bets",
+    "trans": [
+      "两面下注",
+      "留有后路"
+    ]
+  },
+  {
+    "name": "assess the situation",
+    "trans": [
+      "评估形势"
+    ]
+  },
+  {
+    "name": "set priorities",
+    "trans": [
+      "确定优先事项"
+    ],
+    "usphone": "set praɪˈɔːrətiz",
+    "ukphone": "set praɪˈɒrətiz"
+  },
+  {
+    "name": "devise a strategy",
+    "trans": [
+      "制定策略"
+    ]
+  },
+  {
+    "name": "implement a plan",
+    "trans": [
+      "实施计划"
+    ]
+  },
+  {
+    "name": "contingency plan",
+    "trans": [
+      "应急预案"
+    ],
+    "usphone": "kənˈtɪndʒənsi plæn",
+    "ukphone": "kənˈtɪndʒənsi plæn"
+  },
+  {
+    "name": "long-term vision",
+    "trans": [
+      "长远愿景"
+    ],
+    "usphone": "ˌlɔːŋ ˈtɝːm ˈvɪʒən",
+    "ukphone": "ˌlɒŋ ˈtɜːm ˈvɪʒən"
+  },
+  {
+    "name": "strategic priority",
+    "trans": [
+      "战略重点"
+    ],
+    "usphone": "strəˈtiːdʒɪk praɪˈɔːrəti",
+    "ukphone": "strəˈtiːdʒɪk praɪˈɒrəti"
+  },
+  {
+    "name": "competitive edge",
+    "trans": [
+      "竞争优势"
+    ],
+    "usphone": "kəmˈpetətɪv edʒ",
+    "ukphone": "kəmˈpetətɪv edʒ"
+  },
+  {
+    "name": "pursue a goal",
+    "trans": [
+      "追求目标"
+    ]
+  },
+  {
+    "name": "course of action",
+    "trans": [
+      "行动方案"
+    ]
+  },
+  {
+    "name": "change tack",
+    "trans": [
+      "改变策略",
+      "改变方针"
+    ],
+    "usphone": "tʃeɪndʒ tæk",
+    "ukphone": "tʃeɪndʒ tæk"
+  },
+  {
+    "name": "gain leverage",
+    "trans": [
+      "获得筹码",
+      "取得优势"
+    ],
+    "usphone": "ɡeɪn ˈlevərɪdʒ",
+    "ukphone": "ɡeɪn ˈliːvərɪdʒ"
+  },
+  {
+    "name": "make a trade-off",
+    "trans": [
+      "做出取舍"
+    ]
+  },
+  {
+    "name": "pros and cons",
+    "trans": [
+      "利弊",
+      "优缺点"
+    ]
+  },
+  {
+    "name": "deciding factor",
+    "trans": [
+      "决定性因素"
+    ],
+    "usphone": "dɪˈsaɪdɪŋ ˈfæktər",
+    "ukphone": "dɪˈsaɪdɪŋ ˈfæktə"
+  },
+  {
+    "name": "foregone conclusion",
+    "trans": [
+      "预料中的结局",
+      "定局"
+    ],
+    "usphone": "ˈfɔːrɡɔːn kənˈkluːʒən",
+    "ukphone": "ˈfɔːɡɒn kənˈkluːʒən"
+  },
+  {
+    "name": "reach a verdict",
+    "trans": [
+      "作出裁决"
+    ]
+  },
+  {
+    "name": "overturn a decision",
+    "trans": [
+      "推翻决定"
+    ]
+  },
+  {
+    "name": "defer a decision",
+    "trans": [
+      "推迟决定"
+    ]
+  },
+  {
+    "name": "break the deadlock",
+    "trans": [
+      "打破僵局"
+    ]
+  },
+  {
+    "name": "call the shots",
+    "trans": [
+      "发号施令",
+      "做主"
+    ]
+  },
+  {
+    "name": "think things through",
+    "trans": [
+      "把事情考虑周全"
+    ]
+  },
+  {
+    "name": "solve a problem",
+    "trans": [
+      "解决问题"
+    ]
+  },
+  {
+    "name": "tackle an issue",
+    "trans": [
+      "着手处理问题"
+    ]
+  },
+  {
+    "name": "address concerns",
+    "trans": [
+      "回应关切",
+      "消除顾虑"
+    ],
+    "usphone": "əˈdres kənˈsɜːrnz",
+    "ukphone": "əˈdres kənˈsɜːnz"
+  },
+  {
+    "name": "resolve a dispute",
+    "trans": [
+      "解决争端"
+    ]
+  },
+  {
+    "name": "assess risks",
+    "trans": [
+      "评估风险"
+    ],
+    "usphone": "əˈses rɪsks",
+    "ukphone": "əˈses rɪsks"
+  },
+  {
+    "name": "pose a threat",
+    "trans": [
+      "构成威胁"
+    ]
+  },
+  {
+    "name": "pose a challenge",
+    "trans": [
+      "构成挑战"
+    ]
+  },
+  {
+    "name": "face challenges",
+    "trans": [
+      "面临挑战"
+    ],
+    "usphone": "feɪs ˈtʃælɪndʒɪz",
+    "ukphone": "feɪs ˈtʃælɪndʒɪz"
+  },
+  {
+    "name": "overcome obstacles",
+    "trans": [
+      "克服障碍"
+    ],
+    "usphone": "ˌoʊvərˈkʌm ˈɑːbstəkəlz",
+    "ukphone": "ˌəʊvəˈkʌm ˈɒbstəkəlz"
+  },
+  {
+    "name": "rise to the challenge",
+    "trans": [
+      "迎接挑战",
+      "成功应对难题"
+    ]
+  },
+  {
+    "name": "take a risk",
+    "trans": [
+      "冒风险"
+    ]
+  },
+  {
+    "name": "run the risk of",
+    "trans": [
+      "冒着……的风险"
+    ]
+  },
+  {
+    "name": "at stake",
+    "trans": [
+      "处于危急关头",
+      "利害攸关"
+    ],
+    "usphone": "æt steɪk",
+    "ukphone": "æt steɪk"
+  },
+  {
+    "name": "potential hazard",
+    "trans": [
+      "潜在危险",
+      "隐患"
+    ],
+    "usphone": "pəˈtenʃəl ˈhæzərd",
+    "ukphone": "pəˈtenʃəl ˈhæzəd"
+  },
+  {
+    "name": "feasible solution",
+    "trans": [
+      "可行的解决方案"
+    ],
+    "usphone": "ˈfiːzəbəl səˈluːʃən",
+    "ukphone": "ˈfiːzəbəl səˈluːʃən"
+  },
+  {
+    "name": "quick fix",
+    "trans": [
+      "权宜之计",
+      "快速补救办法"
+    ],
+    "usphone": "kwɪk fɪks",
+    "ukphone": "kwɪk fɪks"
+  },
+  {
+    "name": "root cause",
+    "trans": [
+      "根本原因"
+    ],
+    "usphone": "ruːt kɔːz",
+    "ukphone": "ruːt kɔːz"
+  },
+  {
+    "name": "pressing issue",
+    "trans": [
+      "紧迫问题"
+    ],
+    "usphone": "ˈpresɪŋ ˈɪʃuː",
+    "ukphone": "ˈpresɪŋ ˈɪʃuː"
+  },
+  {
+    "name": "daunting task",
+    "trans": [
+      "艰巨的任务"
+    ],
+    "usphone": "ˈdɔːntɪŋ tæsk",
+    "ukphone": "ˈdɔːntɪŋ tɑːsk"
+  },
+  {
+    "name": "formidable challenge",
+    "trans": [
+      "严峻的挑战"
+    ],
+    "usphone": "ˈfɔːrmɪdəbəl ˈtʃælɪndʒ",
+    "ukphone": "ˈfɔːmɪdəbəl ˈtʃælɪndʒ"
+  },
+  {
+    "name": "unforeseen circumstances",
+    "trans": [
+      "不可预见的情况"
+    ],
+    "usphone": "ˌʌnfɔːrˈsiːn ˈsɜːrkəmstænsɪz",
+    "ukphone": "ˌʌnfɔːˈsiːn ˈsɜːkəmstɑːnsɪz"
+  },
+  {
+    "name": "damage control",
+    "trans": [
+      "损害控制",
+      "善后补救"
+    ],
+    "usphone": "ˈdæmɪdʒ kənˈtroʊl",
+    "ukphone": "ˈdæmɪdʒ kənˈtrəʊl"
+  },
+  {
+    "name": "take precautions",
+    "trans": [
+      "采取预防措施"
+    ],
+    "usphone": "teɪk prɪˈkɔːʃənz",
+    "ukphone": "teɪk prɪˈkɔːʃənz"
+  },
+  {
+    "name": "take drastic measures",
+    "trans": [
+      "采取严厉措施"
+    ]
+  },
+  {
+    "name": "come up with",
+    "trans": [
+      "想出",
+      "提出"
+    ]
+  },
+  {
+    "name": "think outside the box",
+    "trans": [
+      "跳出框框思考"
+    ]
+  },
+  {
+    "name": "reach a compromise",
+    "trans": [
+      "达成妥协"
+    ]
+  },
+  {
+    "name": "hit a snag",
+    "trans": [
+      "遇到意外困难"
+    ]
+  },
+  {
+    "name": "run into trouble",
+    "trans": [
+      "陷入麻烦",
+      "遇到困难"
+    ]
+  },
+  {
+    "name": "get to grips with",
+    "trans": [
+      "开始认真应对",
+      "理解并掌握"
+    ]
+  },
+  {
+    "name": "nip in the bud",
+    "trans": [
+      "防患于未然",
+      "扼杀在萌芽状态"
+    ]
+  },
+  {
+    "name": "exacerbate the problem",
+    "trans": [
+      "使问题恶化"
+    ]
+  },
+  {
+    "name": "alleviate pressure",
+    "trans": [
+      "缓解压力"
+    ],
+    "usphone": "əˈliːvieɪt ˈpreʃər",
+    "ukphone": "əˈliːvieɪt ˈpreʃə"
+  },
+  {
+    "name": "avert a crisis",
+    "trans": [
+      "避免危机"
+    ]
+  },
+  {
+    "name": "weather the storm",
+    "trans": [
+      "渡过难关"
+    ]
+  },
+  {
+    "name": "minimize losses",
+    "trans": [
+      "尽量减少损失"
+    ],
+    "usphone": "ˈmɪnɪmaɪz ˈlɔːsɪz",
+    "ukphone": "ˈmɪnɪmaɪz ˈlɒsɪz"
+  },
+  {
+    "name": "troubleshoot errors",
+    "trans": [
+      "排查错误"
+    ],
+    "usphone": "ˈtrʌbəlʃuːt ˈerərz",
+    "ukphone": "ˈtrʌbəlʃuːt ˈerəz"
+  },
+  {
+    "name": "bear the brunt of",
+    "trans": [
+      "首当其冲",
+      "承受主要冲击"
+    ]
+  },
+  {
+    "name": "conduct research",
+    "trans": [
+      "开展研究",
+      "进行调研"
+    ],
+    "usphone": "kənˈdʌkt ˈriːsɜːrtʃ",
+    "ukphone": "kənˈdʌkt rɪˈsɜːtʃ"
+  },
+  {
+    "name": "empirical evidence",
+    "trans": [
+      "实证证据",
+      "经验证据"
+    ],
+    "usphone": "ɪmˈpɪrɪkəl ˈevɪdəns",
+    "ukphone": "ɪmˈpɪrɪkəl ˈevɪdəns"
+  },
+  {
+    "name": "gather data",
+    "trans": [
+      "收集数据"
+    ],
+    "usphone": "ˈɡæðər ˈdeɪtə",
+    "ukphone": "ˈɡæðə ˈdeɪtə"
+  },
+  {
+    "name": "raw data",
+    "trans": [
+      "原始数据"
+    ],
+    "usphone": "rɔː ˈdeɪtə",
+    "ukphone": "rɔː ˈdeɪtə"
+  },
+  {
+    "name": "analyze the results",
+    "trans": [
+      "分析结果"
+    ]
+  },
+  {
+    "name": "compelling evidence",
+    "trans": [
+      "令人信服的证据",
+      "有力证据"
+    ],
+    "usphone": "kəmˈpelɪŋ ˈevɪdəns",
+    "ukphone": "kəmˈpelɪŋ ˈevɪdəns"
+  },
+  {
+    "name": "anecdotal evidence",
+    "trans": [
+      "轶事证据",
+      "个案性证据"
+    ],
+    "usphone": "ˌænɪkˈdoʊtəl ˈevɪdəns",
+    "ukphone": "ˌænɪkˈdəʊtəl ˈevɪdəns"
+  },
+  {
+    "name": "shed light on",
+    "trans": [
+      "阐明",
+      "使某事更清楚"
+    ]
+  },
+  {
+    "name": "statistically significant",
+    "trans": [
+      "具有统计学显著性的"
+    ],
+    "usphone": "stəˈtɪstɪkli sɪɡˈnɪfɪkənt",
+    "ukphone": "stəˈtɪstɪkli sɪɡˈnɪfɪkənt"
+  },
+  {
+    "name": "sample size",
+    "trans": [
+      "样本量"
+    ],
+    "usphone": "ˈsæmpəl saɪz",
+    "ukphone": "ˈsɑːmpəl saɪz"
+  },
+  {
+    "name": "control group",
+    "trans": [
+      "对照组"
+    ],
+    "usphone": "kənˈtroʊl ɡruːp",
+    "ukphone": "kənˈtrəʊl ɡruːp"
+  },
+  {
+    "name": "test a hypothesis",
+    "trans": [
+      "检验假设"
+    ]
+  },
+  {
+    "name": "working hypothesis",
+    "trans": [
+      "工作假设",
+      "暂定假设"
+    ],
+    "usphone": "ˈwɜːrkɪŋ haɪˈpɑːθəsɪs",
+    "ukphone": "ˈwɜːkɪŋ haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "literature review",
+    "trans": [
+      "文献综述"
+    ],
+    "usphone": "ˈlɪtərətʃər rɪˈvjuː",
+    "ukphone": "ˈlɪtrətʃə rɪˈvjuː"
+  },
+  {
+    "name": "peer review",
+    "trans": [
+      "同行评审"
+    ],
+    "usphone": "pɪr rɪˈvjuː",
+    "ukphone": "pɪə rɪˈvjuː"
+  },
+  {
+    "name": "carry out a survey",
+    "trans": [
+      "开展问卷调查"
+    ]
+  },
+  {
+    "name": "response rate",
+    "trans": [
+      "回复率",
+      "应答率"
+    ],
+    "usphone": "rɪˈspɑːns reɪt",
+    "ukphone": "rɪˈspɒns reɪt"
+  },
+  {
+    "name": "in-depth analysis",
+    "trans": [
+      "深入分析"
+    ],
+    "usphone": "ˌɪn ˈdepθ əˈnæləsɪs",
+    "ukphone": "ˌɪn ˈdepθ əˈnæləsɪs"
+  },
+  {
+    "name": "comparative study",
+    "trans": [
+      "比较研究"
+    ],
+    "usphone": "kəmˈpærətɪv ˈstʌdi",
+    "ukphone": "kəmˈpærətɪv ˈstʌdi"
+  },
+  {
+    "name": "longitudinal study",
+    "trans": [
+      "纵向研究",
+      "追踪研究"
+    ],
+    "usphone": "ˌlɑːndʒəˈtuːdənəl ˈstʌdi",
+    "ukphone": "ˌlɒndʒɪˈtjuːdɪnəl ˈstʌdi"
+  },
+  {
+    "name": "pilot study",
+    "trans": [
+      "试点研究",
+      "预研究"
+    ],
+    "usphone": "ˈpaɪlət ˈstʌdi",
+    "ukphone": "ˈpaɪlət ˈstʌdi"
+  },
+  {
+    "name": "key findings",
+    "trans": [
+      "主要研究结果"
+    ],
+    "usphone": "kiː ˈfaɪndɪŋz",
+    "ukphone": "kiː ˈfaɪndɪŋz"
+  },
+  {
+    "name": "preliminary results",
+    "trans": [
+      "初步结果"
+    ],
+    "usphone": "prɪˈlɪməneri rɪˈzʌlts",
+    "ukphone": "prɪˈlɪmɪnəri rɪˈzʌlts"
+  },
+  {
+    "name": "yield results",
+    "trans": [
+      "产生结果",
+      "取得成果"
+    ],
+    "usphone": "jiːld rɪˈzʌlts",
+    "ukphone": "jiːld rɪˈzʌlts"
+  },
+  {
+    "name": "lend support to",
+    "trans": [
+      "为某观点提供支持",
+      "佐证"
+    ]
+  },
+  {
+    "name": "cast doubt on",
+    "trans": [
+      "使人对某事产生怀疑"
+    ]
+  },
+  {
+    "name": "bear out a theory",
+    "trans": [
+      "证实某一理论"
+    ]
+  },
+  {
+    "name": "strong correlation",
+    "trans": [
+      "强相关性"
+    ],
+    "usphone": "strɔːŋ ˌkɔːrəˈleɪʃən",
+    "ukphone": "strɒŋ ˌkɒrəˈleɪʃən"
+  },
+  {
+    "name": "causal link",
+    "trans": [
+      "因果联系"
+    ],
+    "usphone": "ˈkɔːzəl lɪŋk",
+    "ukphone": "ˈkɔːzəl lɪŋk"
+  },
+  {
+    "name": "confounding factor",
+    "trans": [
+      "混杂因素",
+      "干扰因素"
+    ],
+    "usphone": "kənˈfaʊndɪŋ ˈfæktər",
+    "ukphone": "kənˈfaʊndɪŋ ˈfæktə"
+  },
+  {
+    "name": "margin of error",
+    "trans": [
+      "误差范围",
+      "误差幅度"
+    ]
+  },
+  {
+    "name": "data set",
+    "trans": [
+      "数据集"
+    ],
+    "usphone": "ˈdeɪtə set",
+    "ukphone": "ˈdeɪtə set"
+  },
+  {
+    "name": "data collection",
+    "trans": [
+      "数据采集"
+    ],
+    "usphone": "ˈdeɪtə kəˈlekʃən",
+    "ukphone": "ˈdeɪtə kəˈlekʃən"
+  },
+  {
+    "name": "interpret the data",
+    "trans": [
+      "解读数据"
+    ]
+  },
+  {
+    "name": "identify a trend",
+    "trans": [
+      "识别趋势"
+    ]
+  },
+  {
+    "name": "upward trend",
+    "trans": [
+      "上升趋势"
+    ],
+    "usphone": "ˈʌpwərd trend",
+    "ukphone": "ˈʌpwəd trend"
+  },
+  {
+    "name": "account for variation",
+    "trans": [
+      "解释差异",
+      "说明变异原因"
+    ]
+  },
+  {
+    "name": "rule out",
+    "trans": [
+      "排除(可能性)"
+    ],
+    "usphone": "ruːl aʊt",
+    "ukphone": "ruːl aʊt"
+  },
+  {
+    "name": "replicate a study",
+    "trans": [
+      "重复验证一项研究"
+    ]
+  },
+  {
+    "name": "reliable source",
+    "trans": [
+      "可靠来源"
+    ],
+    "usphone": "rɪˈlaɪəbəl sɔːrs",
+    "ukphone": "rɪˈlaɪəbəl sɔːs"
+  },
+  {
+    "name": "cite a source",
+    "trans": [
+      "引用来源",
+      "注明出处"
+    ]
+  },
+  {
+    "name": "research gap",
+    "trans": [
+      "研究空白"
+    ],
+    "usphone": "ˈriːsɜːrtʃ ɡæp",
+    "ukphone": "rɪˈsɜːtʃ ɡæp"
+  },
+  {
+    "name": "theoretical framework",
+    "trans": [
+      "理论框架"
+    ],
+    "usphone": "ˌθiːəˈretɪkəl ˈfreɪmwɜːrk",
+    "ukphone": "ˌθɪəˈretɪkəl ˈfreɪmwɜːk"
+  },
+  {
+    "name": "a growing body of evidence",
+    "trans": [
+      "越来越多的证据"
+    ]
+  },
+  {
+    "name": "make a case",
+    "trans": [
+      "提出充分理由;论证"
+    ]
+  },
+  {
+    "name": "put forward an argument",
+    "trans": [
+      "提出论点"
+    ]
+  },
+  {
+    "name": "compelling argument",
+    "trans": [
+      "令人信服的论点"
+    ],
+    "usphone": "kəmˈpelɪŋ ˈɑːrɡjumənt",
+    "ukphone": "kəmˈpelɪŋ ˈɑːɡjumənt"
+  },
+  {
+    "name": "sound reasoning",
+    "trans": [
+      "严密的推理;合理的论证"
+    ],
+    "usphone": "saʊnd ˈriːzənɪŋ",
+    "ukphone": "saʊnd ˈriːzənɪŋ"
+  },
+  {
+    "name": "refute a claim",
+    "trans": [
+      "驳斥某种说法"
+    ]
+  },
+  {
+    "name": "raise an objection",
+    "trans": [
+      "提出异议"
+    ]
+  },
+  {
+    "name": "voice concerns",
+    "trans": [
+      "表达担忧"
+    ],
+    "usphone": "vɔɪs kənˈsɜːrnz",
+    "ukphone": "vɔɪs kənˈsɜːnz"
+  },
+  {
+    "name": "express reservations",
+    "trans": [
+      "表示保留意见"
+    ],
+    "usphone": "ɪkˈspres ˌrezərˈveɪʃənz",
+    "ukphone": "ɪkˈspres ˌrezəˈveɪʃənz"
+  },
+  {
+    "name": "common ground",
+    "trans": [
+      "共同点;共识"
+    ],
+    "usphone": "ˈkɑːmən ɡraʊnd",
+    "ukphone": "ˈkɒmən ɡraʊnd"
+  },
+  {
+    "name": "get the message across",
+    "trans": [
+      "把意思传达清楚"
+    ]
+  },
+  {
+    "name": "convey a message",
+    "trans": [
+      "传达信息"
+    ]
+  },
+  {
+    "name": "win someone over",
+    "trans": [
+      "说服某人;赢得某人支持"
+    ]
+  },
+  {
+    "name": "sway public opinion",
+    "trans": [
+      "左右舆论"
+    ]
+  },
+  {
+    "name": "persuasive evidence",
+    "trans": [
+      "有说服力的证据"
+    ],
+    "usphone": "pərˈsweɪsɪv ˈevɪdəns",
+    "ukphone": "pəˈsweɪsɪv ˈevɪdəns"
+  },
+  {
+    "name": "cite an example",
+    "trans": [
+      "举例为证"
+    ]
+  },
+  {
+    "name": "draw a distinction",
+    "trans": [
+      "作出区分"
+    ]
+  },
+  {
+    "name": "miss the point",
+    "trans": [
+      "没抓住要点"
+    ]
+  },
+  {
+    "name": "get to the point",
+    "trans": [
+      "直奔主题;说到要点"
+    ]
+  },
+  {
+    "name": "beat around the bush",
+    "trans": [
+      "拐弯抹角"
+    ]
+  },
+  {
+    "name": "clear up a misunderstanding",
+    "trans": [
+      "消除误会"
+    ]
+  },
+  {
+    "name": "open dialogue",
+    "trans": [
+      "坦诚对话"
+    ],
+    "usphone": "ˈoʊpən ˈdaɪəlɔːɡ",
+    "ukphone": "ˈəʊpən ˈdaɪəlɒɡ"
+  },
+  {
+    "name": "heated debate",
+    "trans": [
+      "激烈的辩论"
+    ],
+    "usphone": "ˈhiːtɪd dɪˈbeɪt",
+    "ukphone": "ˈhiːtɪd dɪˈbeɪt"
+  },
+  {
+    "name": "spark a controversy",
+    "trans": [
+      "引发争议"
+    ]
+  },
+  {
+    "name": "settle a dispute",
+    "trans": [
+      "解决争端"
+    ]
+  },
+  {
+    "name": "take sides",
+    "trans": [
+      "偏袒一方;表明立场"
+    ],
+    "usphone": "teɪk saɪdz",
+    "ukphone": "teɪk saɪdz"
+  },
+  {
+    "name": "play devil's advocate",
+    "trans": [
+      "故意唱反调(以检验论点)"
+    ]
+  },
+  {
+    "name": "hold the view",
+    "trans": [
+      "持某种观点"
+    ]
+  },
+  {
+    "name": "strongly advocate",
+    "trans": [
+      "大力提倡"
+    ],
+    "usphone": "ˈstrɔːŋli ˈædvəkeɪt",
+    "ukphone": "ˈstrɒŋli ˈædvəkeɪt"
+  },
+  {
+    "name": "back up a claim",
+    "trans": [
+      "用证据支持说法"
+    ]
+  },
+  {
+    "name": "hold water",
+    "trans": [
+      "(论点)站得住脚"
+    ],
+    "usphone": "hoʊld ˈwɔːtər",
+    "ukphone": "həʊld ˈwɔːtə"
+  },
+  {
+    "name": "logical fallacy",
+    "trans": [
+      "逻辑谬误"
+    ],
+    "usphone": "ˈlɑːdʒɪkəl ˈfæləsi",
+    "ukphone": "ˈlɒdʒɪkəl ˈfæləsi"
+  },
+  {
+    "name": "valid point",
+    "trans": [
+      "有道理的观点"
+    ],
+    "usphone": "ˈvælɪd pɔɪnt",
+    "ukphone": "ˈvælɪd pɔɪnt"
+  },
+  {
+    "name": "concede a point",
+    "trans": [
+      "承认对方某一论点"
+    ]
+  },
+  {
+    "name": "agree to disagree",
+    "trans": [
+      "求同存异;保留各自意见"
+    ]
+  },
+  {
+    "name": "strike the right tone",
+    "trans": [
+      "语气恰到好处"
+    ]
+  },
+  {
+    "name": "read between the lines",
+    "trans": [
+      "领会言外之意"
+    ]
+  },
+  {
+    "name": "keep someone posted",
+    "trans": [
+      "随时向某人通报情况"
+    ]
+  },
+  {
+    "name": "provide feedback",
+    "trans": [
+      "提供反馈"
+    ],
+    "usphone": "prəˈvaɪd ˈfiːdbæk",
+    "ukphone": "prəˈvaɪd ˈfiːdbæk"
+  },
+  {
+    "name": "constructive criticism",
+    "trans": [
+      "建设性批评"
+    ],
+    "usphone": "kənˈstrʌktɪv ˈkrɪtɪsɪzəm",
+    "ukphone": "kənˈstrʌktɪv ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "deliver a speech",
+    "trans": [
+      "发表演讲"
+    ]
+  },
+  {
+    "name": "articulate ideas",
+    "trans": [
+      "清晰地表达想法"
+    ],
+    "usphone": "ɑːrˈtɪkjuleɪt aɪˈdiːəz",
+    "ukphone": "ɑːˈtɪkjuleɪt aɪˈdɪəz"
+  },
+  {
+    "name": "meet a deadline",
+    "trans": [
+      "按期完成",
+      "赶上截止日期"
+    ]
+  },
+  {
+    "name": "miss a deadline",
+    "trans": [
+      "错过截止日期"
+    ]
+  },
+  {
+    "name": "set a deadline",
+    "trans": [
+      "设定截止日期"
+    ]
+  },
+  {
+    "name": "extend the deadline",
+    "trans": [
+      "延长截止期限"
+    ]
+  },
+  {
+    "name": "tight deadline",
+    "trans": [
+      "紧迫的截止期限"
+    ],
+    "usphone": "taɪt ˈdedlaɪn",
+    "ukphone": "taɪt ˈdedlaɪn"
+  },
+  {
+    "name": "looming deadline",
+    "trans": [
+      "日益临近的截止日期"
+    ],
+    "usphone": "ˈluːmɪŋ ˈdedlaɪn",
+    "ukphone": "ˈluːmɪŋ ˈdedlaɪn"
+  },
+  {
+    "name": "work against the clock",
+    "trans": [
+      "争分夺秒地工作"
+    ]
+  },
+  {
+    "name": "run out of time",
+    "trans": [
+      "时间用完",
+      "来不及"
+    ]
+  },
+  {
+    "name": "make up for lost time",
+    "trans": [
+      "弥补失去的时间"
+    ]
+  },
+  {
+    "name": "save time",
+    "trans": [
+      "节省时间"
+    ],
+    "usphone": "seɪv taɪm",
+    "ukphone": "seɪv taɪm"
+  },
+  {
+    "name": "kill time",
+    "trans": [
+      "消磨时间"
+    ],
+    "usphone": "kɪl taɪm",
+    "ukphone": "kɪl taɪm"
+  },
+  {
+    "name": "spare time",
+    "trans": [
+      "空闲时间"
+    ],
+    "usphone": "sper taɪm",
+    "ukphone": "speə taɪm"
+  },
+  {
+    "name": "time-consuming task",
+    "trans": [
+      "耗时的任务"
+    ],
+    "usphone": "ˈtaɪm kənˌsuːmɪŋ tæsk",
+    "ukphone": "ˈtaɪm kənˌsjuːmɪŋ tɑːsk"
+  },
+  {
+    "name": "time management skills",
+    "trans": [
+      "时间管理技能"
+    ]
+  },
+  {
+    "name": "allocate time",
+    "trans": [
+      "分配时间"
+    ],
+    "usphone": "ˈæləkeɪt taɪm",
+    "ukphone": "ˈæləkeɪt taɪm"
+  },
+  {
+    "name": "set aside time",
+    "trans": [
+      "留出时间"
+    ]
+  },
+  {
+    "name": "make time for",
+    "trans": [
+      "为…腾出时间"
+    ]
+  },
+  {
+    "name": "free up time",
+    "trans": [
+      "腾出时间"
+    ]
+  },
+  {
+    "name": "waste precious time",
+    "trans": [
+      "浪费宝贵时间"
+    ]
+  },
+  {
+    "name": "on short notice",
+    "trans": [
+      "临时通知",
+      "仓促间"
+    ]
+  },
+  {
+    "name": "ahead of schedule",
+    "trans": [
+      "提前于计划"
+    ]
+  },
+  {
+    "name": "behind schedule",
+    "trans": [
+      "落后于计划"
+    ],
+    "usphone": "bɪˈhaɪnd ˈskedʒuːl",
+    "ukphone": "bɪˈhaɪnd ˈʃedjuːl"
+  },
+  {
+    "name": "on schedule",
+    "trans": [
+      "按计划进行",
+      "按时"
+    ],
+    "usphone": "ɑːn ˈskedʒuːl",
+    "ukphone": "ɒn ˈʃedjuːl"
+  },
+  {
+    "name": "tight schedule",
+    "trans": [
+      "紧凑的日程"
+    ],
+    "usphone": "taɪt ˈskedʒuːl",
+    "ukphone": "taɪt ˈʃedjuːl"
+  },
+  {
+    "name": "hectic schedule",
+    "trans": [
+      "忙乱的日程"
+    ],
+    "usphone": "ˈhektɪk ˈskedʒuːl",
+    "ukphone": "ˈhektɪk ˈʃedjuːl"
+  },
+  {
+    "name": "flexible hours",
+    "trans": [
+      "弹性工作时间"
+    ],
+    "usphone": "ˈfleksəbl ˈaʊərz",
+    "ukphone": "ˈfleksəbl ˈaʊəz"
+  },
+  {
+    "name": "draw up a timetable",
+    "trans": [
+      "制定时间表"
+    ]
+  },
+  {
+    "name": "stick to a schedule",
+    "trans": [
+      "遵守日程安排"
+    ]
+  },
+  {
+    "name": "fit into your schedule",
+    "trans": [
+      "排进你的日程"
+    ]
+  },
+  {
+    "name": "clear your calendar",
+    "trans": [
+      "清空日程安排"
+    ]
+  },
+  {
+    "name": "scheduling conflict",
+    "trans": [
+      "日程冲突"
+    ],
+    "usphone": "ˈskedʒuːlɪŋ ˈkɑːnflɪkt",
+    "ukphone": "ˈʃedjuːlɪŋ ˈkɒnflɪkt"
+  },
+  {
+    "name": "arrange a meeting",
+    "trans": [
+      "安排会议"
+    ]
+  },
+  {
+    "name": "postpone a meeting",
+    "trans": [
+      "推迟会议"
+    ]
+  },
+  {
+    "name": "call off",
+    "trans": [
+      "取消"
+    ],
+    "usphone": "kɔːl ɔːf",
+    "ukphone": "kɔːl ɒf"
+  },
+  {
+    "name": "push back",
+    "trans": [
+      "推迟",
+      "延后"
+    ],
+    "usphone": "pʊʃ bæk",
+    "ukphone": "pʊʃ bæk"
+  },
+  {
+    "name": "bring forward",
+    "trans": [
+      "提前"
+    ],
+    "usphone": "brɪŋ ˈfɔːrwərd",
+    "ukphone": "brɪŋ ˈfɔːwəd"
+  },
+  {
+    "name": "prioritize tasks",
+    "trans": [
+      "给任务排优先级"
+    ],
+    "usphone": "praɪˈɔːrətaɪz tæsks",
+    "ukphone": "praɪˈɒrətaɪz tɑːsks"
+  },
+  {
+    "name": "top priority",
+    "trans": [
+      "首要任务"
+    ],
+    "usphone": "tɑːp praɪˈɔːrəti",
+    "ukphone": "tɒp praɪˈɒrəti"
+  },
+  {
+    "name": "put off until tomorrow",
+    "trans": [
+      "拖到明天"
+    ]
+  },
+  {
+    "name": "at the last minute",
+    "trans": [
+      "在最后一刻"
+    ]
+  },
+  {
+    "name": "in due course",
+    "trans": [
+      "在适当的时候"
+    ]
+  },
+  {
+    "name": "around the clock",
+    "trans": [
+      "昼夜不停地"
+    ]
+  },
+  {
+    "name": "keep track of time",
+    "trans": [
+      "留意时间"
+    ]
+  },
+  {
+    "name": "time frame",
+    "trans": [
+      "时间范围",
+      "期限"
+    ],
+    "usphone": "taɪm freɪm",
+    "ukphone": "taɪm freɪm"
+  },
+  {
+    "name": "lead time",
+    "trans": [
+      "前置时间",
+      "交付周期"
+    ],
+    "usphone": "liːd taɪm",
+    "ukphone": "liːd taɪm"
+  },
+  {
+    "name": "achieve success",
+    "trans": [
+      "取得成功"
+    ],
+    "usphone": "əˈtʃiv səkˈsɛs",
+    "ukphone": "əˈtʃiːv səkˈses"
+  },
+  {
+    "name": "resounding success",
+    "trans": [
+      "巨大的成功",
+      "圆满成功"
+    ],
+    "usphone": "rɪˈzaʊndɪŋ səkˈsɛs",
+    "ukphone": "rɪˈzaʊndɪŋ səkˈses"
+  },
+  {
+    "name": "runaway success",
+    "trans": [
+      "空前的成功",
+      "一炮而红"
+    ],
+    "usphone": "ˈrʌnəˌweɪ səkˈsɛs",
+    "ukphone": "ˈrʌnəweɪ səkˈses"
+  },
+  {
+    "name": "a recipe for success",
+    "trans": [
+      "成功的秘诀"
+    ]
+  },
+  {
+    "name": "the key to success",
+    "trans": [
+      "成功的关键"
+    ]
+  },
+  {
+    "name": "make steady progress",
+    "trans": [
+      "稳步前进",
+      "取得稳步进展"
+    ]
+  },
+  {
+    "name": "rapid progress",
+    "trans": [
+      "快速进步",
+      "迅速进展"
+    ],
+    "usphone": "ˈræpɪd ˈprɑɡrɛs",
+    "ukphone": "ˈræpɪd ˈprəʊɡres"
+  },
+  {
+    "name": "significant headway",
+    "trans": [
+      "重大进展"
+    ],
+    "usphone": "sɪɡˈnɪfɪkənt ˈhɛdˌweɪ",
+    "ukphone": "sɪɡˈnɪfɪkənt ˈhedweɪ"
+  },
+  {
+    "name": "major breakthrough",
+    "trans": [
+      "重大突破"
+    ],
+    "usphone": "ˈmeɪdʒər ˈbreɪkˌθru",
+    "ukphone": "ˈmeɪdʒə ˈbreɪkθruː"
+  },
+  {
+    "name": "gain momentum",
+    "trans": [
+      "势头增强",
+      "发展加快"
+    ],
+    "usphone": "ɡeɪn moʊˈmɛntəm",
+    "ukphone": "ɡeɪn məˈmentəm"
+  },
+  {
+    "name": "lose momentum",
+    "trans": [
+      "失去势头",
+      "后劲不足"
+    ],
+    "usphone": "luz moʊˈmɛntəm",
+    "ukphone": "luːz məˈmentəm"
+  },
+  {
+    "name": "reach a milestone",
+    "trans": [
+      "达到里程碑"
+    ]
+  },
+  {
+    "name": "attain a goal",
+    "trans": [
+      "实现目标"
+    ]
+  },
+  {
+    "name": "exceed expectations",
+    "trans": [
+      "超出预期"
+    ],
+    "usphone": "ɪkˈsid ˌɛkspɛkˈteɪʃənz",
+    "ukphone": "ɪkˈsiːd ˌekspekˈteɪʃənz"
+  },
+  {
+    "name": "fall short of expectations",
+    "trans": [
+      "未达预期"
+    ]
+  },
+  {
+    "name": "bear fruit",
+    "trans": [
+      "取得成果",
+      "奏效"
+    ],
+    "usphone": "bɛr frut",
+    "ukphone": "beə fruːt"
+  },
+  {
+    "name": "pay off handsomely",
+    "trans": [
+      "带来丰厚回报"
+    ]
+  },
+  {
+    "name": "reap the rewards",
+    "trans": [
+      "收获回报",
+      "坐享成果"
+    ]
+  },
+  {
+    "name": "rise to prominence",
+    "trans": [
+      "崭露头角",
+      "声名鹊起"
+    ]
+  },
+  {
+    "name": "climb the career ladder",
+    "trans": [
+      "在职场上步步高升"
+    ]
+  },
+  {
+    "name": "go from strength to strength",
+    "trans": [
+      "蒸蒸日上",
+      "日益壮大"
+    ]
+  },
+  {
+    "name": "sustained growth",
+    "trans": [
+      "持续增长"
+    ],
+    "usphone": "səˈsteɪnd ɡroʊθ",
+    "ukphone": "səˈsteɪnd ɡrəʊθ"
+  },
+  {
+    "name": "exponential growth",
+    "trans": [
+      "指数级增长"
+    ],
+    "usphone": "ˌɛkspəˈnɛnʃəl ɡroʊθ",
+    "ukphone": "ˌekspəˈnenʃəl ɡrəʊθ"
+  },
+  {
+    "name": "robust growth",
+    "trans": [
+      "强劲增长"
+    ],
+    "usphone": "roʊˈbʌst ɡroʊθ",
+    "ukphone": "rəʊˈbʌst ɡrəʊθ"
+  },
+  {
+    "name": "sluggish growth",
+    "trans": [
+      "增长乏力",
+      "增长缓慢"
+    ],
+    "usphone": "ˈslʌɡɪʃ ɡroʊθ",
+    "ukphone": "ˈslʌɡɪʃ ɡrəʊθ"
+  },
+  {
+    "name": "stunt growth",
+    "trans": [
+      "阻碍生长",
+      "抑制增长"
+    ],
+    "usphone": "stʌnt ɡroʊθ",
+    "ukphone": "stʌnt ɡrəʊθ"
+  },
+  {
+    "name": "spur growth",
+    "trans": [
+      "刺激增长"
+    ],
+    "usphone": "spɜr ɡroʊθ",
+    "ukphone": "spɜː ɡrəʊθ"
+  },
+  {
+    "name": "personal growth",
+    "trans": [
+      "个人成长"
+    ],
+    "usphone": "ˈpɜrsənəl ɡroʊθ",
+    "ukphone": "ˈpɜːsənəl ɡrəʊθ"
+  },
+  {
+    "name": "suffer a setback",
+    "trans": [
+      "遭受挫折"
+    ]
+  },
+  {
+    "name": "a temporary setback",
+    "trans": [
+      "暂时的挫折"
+    ]
+  },
+  {
+    "name": "encounter obstacles",
+    "trans": [
+      "遇到障碍"
+    ],
+    "usphone": "ɪnˈkaʊntər ˈɑbstəkəlz",
+    "ukphone": "ɪnˈkaʊntə ˈɒbstəkəlz"
+  },
+  {
+    "name": "overcome adversity",
+    "trans": [
+      "战胜逆境"
+    ],
+    "usphone": "ˌoʊvərˈkʌm ədˈvɜrsəti",
+    "ukphone": "ˌəʊvəˈkʌm ədˈvɜːsəti"
+  },
+  {
+    "name": "bounce back from failure",
+    "trans": [
+      "从失败中重新振作"
+    ]
+  },
+  {
+    "name": "crushing defeat",
+    "trans": [
+      "惨败"
+    ],
+    "usphone": "ˈkrʌʃɪŋ dɪˈfit",
+    "ukphone": "ˈkrʌʃɪŋ dɪˈfiːt"
+  },
+  {
+    "name": "abject failure",
+    "trans": [
+      "彻底的失败",
+      "惨败"
+    ],
+    "usphone": "ˈæbdʒɛkt ˈfeɪljər",
+    "ukphone": "ˈæbdʒekt ˈfeɪljə"
+  },
+  {
+    "name": "end in failure",
+    "trans": [
+      "以失败告终"
+    ]
+  },
+  {
+    "name": "hit rock bottom",
+    "trans": [
+      "跌至谷底"
+    ]
+  },
+  {
+    "name": "reach a plateau",
+    "trans": [
+      "进入平台期"
+    ]
+  },
+  {
+    "name": "deal a blow",
+    "trans": [
+      "给予打击"
+    ]
+  },
+  {
+    "name": "learn from mistakes",
+    "trans": [
+      "从错误中吸取教训"
+    ]
+  },
+  {
+    "name": "against all odds",
+    "trans": [
+      "排除万难",
+      "出乎意料地"
+    ]
+  },
+  {
+    "name": "back to square one",
+    "trans": [
+      "回到原点",
+      "从头再来"
+    ]
+  },
+  {
+    "name": "make a comeback",
+    "trans": [
+      "东山再起",
+      "卷土重来"
+    ]
+  },
+  {
+    "name": "stand the test of time",
+    "trans": [
+      "经得起时间考验"
+    ]
+  },
+  {
+    "name": "digital transformation",
+    "trans": [
+      "数字化转型"
+    ],
+    "usphone": "ˈdɪdʒɪtl ˌtrænsfərˈmeɪʃn",
+    "ukphone": "ˈdɪdʒɪtl ˌtrænsfəˈmeɪʃn"
+  },
+  {
+    "name": "cutting-edge technology",
+    "trans": [
+      "尖端技术",
+      "前沿科技"
+    ],
+    "usphone": "ˌkʌtɪŋ ˈedʒ tekˈnɑːlədʒi",
+    "ukphone": "ˌkʌtɪŋ ˈedʒ tekˈnɒlədʒi"
+  },
+  {
+    "name": "artificial intelligence",
+    "trans": [
+      "人工智能"
+    ],
+    "usphone": "ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns",
+    "ukphone": "ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "machine learning",
+    "trans": [
+      "机器学习"
+    ],
+    "usphone": "məˈʃiːn ˈlɜːrnɪŋ",
+    "ukphone": "məˈʃiːn ˈlɜːnɪŋ"
+  },
+  {
+    "name": "drive innovation",
+    "trans": [
+      "推动创新"
+    ],
+    "usphone": "draɪv ˌɪnəˈveɪʃn",
+    "ukphone": "draɪv ˌɪnəˈveɪʃn"
+  },
+  {
+    "name": "foster innovation",
+    "trans": [
+      "培育创新",
+      "鼓励创新"
+    ],
+    "usphone": "ˈfɔːstər ˌɪnəˈveɪʃn",
+    "ukphone": "ˈfɒstər ˌɪnəˈveɪʃn"
+  },
+  {
+    "name": "disruptive technology",
+    "trans": [
+      "颠覆性技术"
+    ],
+    "usphone": "dɪsˈrʌptɪv tekˈnɑːlədʒi",
+    "ukphone": "dɪsˈrʌptɪv tekˈnɒlədʒi"
+  },
+  {
+    "name": "technological breakthrough",
+    "trans": [
+      "技术突破"
+    ],
+    "usphone": "ˌteknəˈlɑːdʒɪkl ˈbreɪkθruː",
+    "ukphone": "ˌteknəˈlɒdʒɪkl ˈbreɪkθruː"
+  },
+  {
+    "name": "make a breakthrough",
+    "trans": [
+      "取得突破"
+    ]
+  },
+  {
+    "name": "emerging technologies",
+    "trans": [
+      "新兴技术"
+    ],
+    "usphone": "ɪˈmɜːrdʒɪŋ tekˈnɑːlədʒiz",
+    "ukphone": "ɪˈmɜːdʒɪŋ tekˈnɒlədʒiz"
+  },
+  {
+    "name": "cloud computing",
+    "trans": [
+      "云计算"
+    ],
+    "usphone": "klaʊd kəmˈpjuːtɪŋ",
+    "ukphone": "klaʊd kəmˈpjuːtɪŋ"
+  },
+  {
+    "name": "big data",
+    "trans": [
+      "大数据"
+    ],
+    "usphone": "bɪɡ ˈdeɪtə",
+    "ukphone": "bɪɡ ˈdeɪtə"
+  },
+  {
+    "name": "data analytics",
+    "trans": [
+      "数据分析"
+    ],
+    "usphone": "ˈdeɪtə ˌænəˈlɪtɪks",
+    "ukphone": "ˈdeɪtə ˌænəˈlɪtɪks"
+  },
+  {
+    "name": "data privacy",
+    "trans": [
+      "数据隐私"
+    ],
+    "usphone": "ˈdeɪtə ˈpraɪvəsi",
+    "ukphone": "ˈdeɪtə ˈprɪvəsi"
+  },
+  {
+    "name": "data breach",
+    "trans": [
+      "数据泄露"
+    ],
+    "usphone": "ˈdeɪtə briːtʃ",
+    "ukphone": "ˈdeɪtə briːtʃ"
+  },
+  {
+    "name": "cyber attack",
+    "trans": [
+      "网络攻击"
+    ],
+    "usphone": "ˈsaɪbər əˈtæk",
+    "ukphone": "ˈsaɪbər əˈtæk"
+  },
+  {
+    "name": "enhance cybersecurity",
+    "trans": [
+      "加强网络安全"
+    ],
+    "usphone": "ɪnˈhæns ˌsaɪbərsɪˈkjʊrəti",
+    "ukphone": "ɪnˈhɑːns ˌsaɪbəsɪˈkjʊərəti"
+  },
+  {
+    "name": "user experience",
+    "trans": [
+      "用户体验"
+    ],
+    "usphone": "ˈjuːzər ɪkˈspɪriəns",
+    "ukphone": "ˈjuːzər ɪkˈspɪəriəns"
+  },
+  {
+    "name": "user-friendly interface",
+    "trans": [
+      "用户友好界面"
+    ],
+    "usphone": "ˌjuːzər ˈfrendli ˈɪntərfeɪs",
+    "ukphone": "ˌjuːzə ˈfrendli ˈɪntəfeɪs"
+  },
+  {
+    "name": "seamless integration",
+    "trans": [
+      "无缝集成"
+    ],
+    "usphone": "ˈsiːmləs ˌɪntɪˈɡreɪʃn",
+    "ukphone": "ˈsiːmləs ˌɪntɪˈɡreɪʃn"
+  },
+  {
+    "name": "streamline workflows",
+    "trans": [
+      "简化工作流程"
+    ],
+    "usphone": "ˈstriːmlaɪn ˈwɜːrkfloʊz",
+    "ukphone": "ˈstriːmlaɪn ˈwɜːkfləʊz"
+  },
+  {
+    "name": "automate repetitive tasks",
+    "trans": [
+      "使重复性任务自动化"
+    ]
+  },
+  {
+    "name": "boost productivity",
+    "trans": [
+      "提高生产力"
+    ],
+    "usphone": "buːst ˌproʊdʌkˈtɪvəti",
+    "ukphone": "buːst ˌprɒdʌkˈtɪvəti"
+  },
+  {
+    "name": "improve operational efficiency",
+    "trans": [
+      "提高运营效率"
+    ]
+  },
+  {
+    "name": "harness the power of",
+    "trans": [
+      "利用……的力量"
+    ]
+  },
+  {
+    "name": "stay ahead of the curve",
+    "trans": [
+      "保持领先",
+      "走在潮流前面"
+    ]
+  },
+  {
+    "name": "keep pace with",
+    "trans": [
+      "跟上……的步伐"
+    ]
+  },
+  {
+    "name": "pave the way for",
+    "trans": [
+      "为……铺平道路"
+    ]
+  },
+  {
+    "name": "at the forefront of",
+    "trans": [
+      "处于……的最前沿"
+    ]
+  },
+  {
+    "name": "roll out updates",
+    "trans": [
+      "推送更新",
+      "发布更新"
+    ]
+  },
+  {
+    "name": "launch a product",
+    "trans": [
+      "发布产品"
+    ]
+  },
+  {
+    "name": "bring to market",
+    "trans": [
+      "推向市场"
+    ]
+  },
+  {
+    "name": "proof of concept",
+    "trans": [
+      "概念验证"
+    ]
+  },
+  {
+    "name": "research and development",
+    "trans": [
+      "研究与开发",
+      "研发"
+    ]
+  },
+  {
+    "name": "intellectual property",
+    "trans": [
+      "知识产权"
+    ],
+    "usphone": "ˌɪntəˈlektʃuəl ˈprɑːpərti",
+    "ukphone": "ˌɪntəˈlektʃuəl ˈprɒpəti"
+  },
+  {
+    "name": "file a patent",
+    "trans": [
+      "申请专利"
+    ]
+  },
+  {
+    "name": "widespread adoption",
+    "trans": [
+      "广泛采用",
+      "普及"
+    ],
+    "usphone": "ˈwaɪdspred əˈdɑːpʃn",
+    "ukphone": "ˈwaɪdspred əˈdɒpʃn"
+  },
+  {
+    "name": "digital divide",
+    "trans": [
+      "数字鸿沟"
+    ],
+    "usphone": "ˈdɪdʒɪtl dɪˈvaɪd",
+    "ukphone": "ˈdɪdʒɪtl dɪˈvaɪd"
+  },
+  {
+    "name": "digital literacy",
+    "trans": [
+      "数字素养"
+    ],
+    "usphone": "ˈdɪdʒɪtl ˈlɪtərəsi",
+    "ukphone": "ˈdɪdʒɪtl ˈlɪtərəsi"
+  },
+  {
+    "name": "legacy systems",
+    "trans": [
+      "遗留系统",
+      "老旧系统"
+    ],
+    "usphone": "ˈleɡəsi ˈsɪstəmz",
+    "ukphone": "ˈleɡəsi ˈsɪstəmz"
+  },
+  {
+    "name": "upgrade infrastructure",
+    "trans": [
+      "升级基础设施"
+    ],
+    "usphone": "ˌʌpˈɡreɪd ˈɪnfrəstrʌktʃər",
+    "ukphone": "ˌʌpˈɡreɪd ˈɪnfrəstrʌktʃə"
+  },
+  {
+    "name": "scalable solution",
+    "trans": [
+      "可扩展的解决方案"
+    ],
+    "usphone": "ˈskeɪləbl səˈluːʃn",
+    "ukphone": "ˈskeɪləbl səˈluːʃn"
+  },
+  {
+    "name": "real-time monitoring",
+    "trans": [
+      "实时监控"
+    ],
+    "usphone": "ˌriːəl ˈtaɪm ˈmɑːnɪtərɪŋ",
+    "ukphone": "ˌrɪəl ˈtaɪm ˈmɒnɪtərɪŋ"
+  },
+  {
+    "name": "technical glitch",
+    "trans": [
+      "技术故障",
+      "小故障"
+    ],
+    "usphone": "ˈteknɪkl ɡlɪtʃ",
+    "ukphone": "ˈteknɪkl ɡlɪtʃ"
+  },
+  {
+    "name": "become obsolete",
+    "trans": [
+      "过时",
+      "被淘汰"
+    ],
+    "usphone": "bɪˈkʌm ˌɑːbsəˈliːt",
+    "ukphone": "bɪˈkʌm ˈɒbsəliːt"
+  },
+  {
+    "name": "market share",
+    "trans": [
+      "市场份额"
+    ],
+    "usphone": "ˈmɑːrkɪt ʃer",
+    "ukphone": "ˈmɑːkɪt ʃeə"
+  },
+  {
+    "name": "gain a foothold",
+    "trans": [
+      "站稳脚跟",
+      "取得立足点"
+    ]
+  },
+  {
+    "name": "generate revenue",
+    "trans": [
+      "创造营收"
+    ],
+    "usphone": "ˈdʒenəreɪt ˈrevənuː",
+    "ukphone": "ˈdʒenəreɪt ˈrevənjuː"
+  },
+  {
+    "name": "revenue stream",
+    "trans": [
+      "收入来源"
+    ],
+    "usphone": "ˈrevənuː striːm",
+    "ukphone": "ˈrevənjuː striːm"
+  },
+  {
+    "name": "profit margin",
+    "trans": [
+      "利润率"
+    ],
+    "usphone": "ˈprɑːfɪt ˈmɑːrdʒɪn",
+    "ukphone": "ˈprɒfɪt ˈmɑːdʒɪn"
+  },
+  {
+    "name": "break even",
+    "trans": [
+      "收支平衡",
+      "不赚不亏"
+    ],
+    "usphone": "breɪk ˈiːvən",
+    "ukphone": "breɪk ˈiːvən"
+  },
+  {
+    "name": "turn a profit",
+    "trans": [
+      "实现盈利"
+    ]
+  },
+  {
+    "name": "bottom line",
+    "trans": [
+      "净利润",
+      "最终盈亏"
+    ],
+    "usphone": "ˌbɑːtəm ˈlaɪn",
+    "ukphone": "ˌbɒtəm ˈlaɪn"
+  },
+  {
+    "name": "cash flow",
+    "trans": [
+      "现金流"
+    ],
+    "usphone": "ˈkæʃ floʊ",
+    "ukphone": "ˈkæʃ fləʊ"
+  },
+  {
+    "name": "cut costs",
+    "trans": [
+      "削减成本"
+    ],
+    "usphone": "kʌt kɔːsts",
+    "ukphone": "kʌt kɒsts"
+  },
+  {
+    "name": "overhead costs",
+    "trans": [
+      "间接费用",
+      "日常运营开支"
+    ],
+    "usphone": "ˈoʊvərhed kɔːsts",
+    "ukphone": "ˈəʊvəhed kɒsts"
+  },
+  {
+    "name": "return on investment",
+    "trans": [
+      "投资回报率"
+    ]
+  },
+  {
+    "name": "raise capital",
+    "trans": [
+      "筹集资金"
+    ],
+    "usphone": "reɪz ˈkæpɪtəl",
+    "ukphone": "reɪz ˈkæpɪtəl"
+  },
+  {
+    "name": "seed funding",
+    "trans": [
+      "种子轮融资",
+      "启动资金"
+    ],
+    "usphone": "siːd ˈfʌndɪŋ",
+    "ukphone": "siːd ˈfʌndɪŋ"
+  },
+  {
+    "name": "go public",
+    "trans": [
+      "公开上市"
+    ],
+    "usphone": "ɡoʊ ˈpʌblɪk",
+    "ukphone": "ɡəʊ ˈpʌblɪk"
+  },
+  {
+    "name": "hostile takeover",
+    "trans": [
+      "恶意收购"
+    ],
+    "usphone": "ˈhɑːstəl ˈteɪkoʊvər",
+    "ukphone": "ˈhɒstaɪl ˈteɪkəʊvə"
+  },
+  {
+    "name": "mergers and acquisitions",
+    "trans": [
+      "并购"
+    ]
+  },
+  {
+    "name": "market leader",
+    "trans": [
+      "市场领导者",
+      "行业龙头"
+    ],
+    "usphone": "ˈmɑːrkɪt ˈliːdər",
+    "ukphone": "ˈmɑːkɪt ˈliːdə"
+  },
+  {
+    "name": "niche market",
+    "trans": [
+      "利基市场",
+      "细分市场"
+    ],
+    "usphone": "nɪtʃ ˈmɑːrkɪt",
+    "ukphone": "niːʃ ˈmɑːkɪt"
+  },
+  {
+    "name": "emerging markets",
+    "trans": [
+      "新兴市场"
+    ],
+    "usphone": "ɪˈmɜːrdʒɪŋ ˈmɑːrkɪts",
+    "ukphone": "ɪˈmɜːdʒɪŋ ˈmɑːkɪts"
+  },
+  {
+    "name": "saturated market",
+    "trans": [
+      "饱和市场"
+    ],
+    "usphone": "ˈsætʃəreɪtɪd ˈmɑːrkɪt",
+    "ukphone": "ˈsætʃəreɪtɪd ˈmɑːkɪt"
+  },
+  {
+    "name": "enter the market",
+    "trans": [
+      "进入市场"
+    ]
+  },
+  {
+    "name": "corner the market",
+    "trans": [
+      "垄断市场"
+    ]
+  },
+  {
+    "name": "flood the market",
+    "trans": [
+      "充斥市场",
+      "向市场大量倾销"
+    ]
+  },
+  {
+    "name": "market volatility",
+    "trans": [
+      "市场波动"
+    ],
+    "usphone": "ˈmɑːrkɪt ˌvɑːləˈtɪləti",
+    "ukphone": "ˈmɑːkɪt ˌvɒləˈtɪləti"
+  },
+  {
+    "name": "supply and demand",
+    "trans": [
+      "供求关系"
+    ]
+  },
+  {
+    "name": "meet demand",
+    "trans": [
+      "满足需求"
+    ],
+    "usphone": "miːt dɪˈmænd",
+    "ukphone": "miːt dɪˈmɑːnd"
+  },
+  {
+    "name": "boost sales",
+    "trans": [
+      "提升销量"
+    ],
+    "usphone": "buːst seɪlz",
+    "ukphone": "buːst seɪlz"
+  },
+  {
+    "name": "sales forecast",
+    "trans": [
+      "销售预测"
+    ],
+    "usphone": "seɪlz ˈfɔːrkæst",
+    "ukphone": "seɪlz ˈfɔːkɑːst"
+  },
+  {
+    "name": "customer retention",
+    "trans": [
+      "客户留存"
+    ],
+    "usphone": "ˈkʌstəmər rɪˈtenʃən",
+    "ukphone": "ˈkʌstəmə rɪˈtenʃən"
+  },
+  {
+    "name": "brand loyalty",
+    "trans": [
+      "品牌忠诚度"
+    ],
+    "usphone": "brænd ˈlɔɪəlti",
+    "ukphone": "brænd ˈlɔɪəlti"
+  },
+  {
+    "name": "target audience",
+    "trans": [
+      "目标受众"
+    ],
+    "usphone": "ˈtɑːrɡɪt ˈɔːdiəns",
+    "ukphone": "ˈtɑːɡɪt ˈɔːdiəns"
+  },
+  {
+    "name": "pricing strategy",
+    "trans": [
+      "定价策略"
+    ],
+    "usphone": "ˈpraɪsɪŋ ˈstrætədʒi",
+    "ukphone": "ˈpraɪsɪŋ ˈstrætədʒi"
+  },
+  {
+    "name": "price war",
+    "trans": [
+      "价格战"
+    ],
+    "usphone": "ˈpraɪs wɔːr",
+    "ukphone": "ˈpraɪs wɔː"
+  },
+  {
+    "name": "undercut competitors",
+    "trans": [
+      "以低价抢占对手生意"
+    ],
+    "usphone": "ˌʌndərˈkʌt kəmˈpetɪtərz",
+    "ukphone": "ˌʌndəˈkʌt kəmˈpetɪtəz"
+  },
+  {
+    "name": "fierce competition",
+    "trans": [
+      "激烈的竞争"
+    ],
+    "usphone": "fɪrs ˌkɑːmpəˈtɪʃən",
+    "ukphone": "fɪəs ˌkɒmpəˈtɪʃən"
+  },
+  {
+    "name": "outperform the market",
+    "trans": [
+      "跑赢大盘",
+      "表现优于市场"
+    ]
+  },
+  {
+    "name": "business model",
+    "trans": [
+      "商业模式"
+    ],
+    "usphone": "ˈbɪznəs ˈmɑːdəl",
+    "ukphone": "ˈbɪznəs ˈmɒdəl"
+  },
+  {
+    "name": "value proposition",
+    "trans": [
+      "价值主张"
+    ],
+    "usphone": "ˈvæljuː ˌprɑːpəˈzɪʃən",
+    "ukphone": "ˈvæljuː ˌprɒpəˈzɪʃən"
+  },
+  {
+    "name": "close a deal",
+    "trans": [
+      "达成交易"
+    ]
+  },
+  {
+    "name": "economies of scale",
+    "trans": [
+      "规模经济"
+    ]
+  },
+  {
+    "name": "scale up production",
+    "trans": [
+      "扩大生产规模"
+    ]
+  },
+  {
+    "name": "build consensus",
+    "trans": [
+      "建立共识"
+    ],
+    "usphone": "bɪld kənˈsensəs",
+    "ukphone": "bɪld kənˈsensəs"
+  },
+  {
+    "name": "delegate authority",
+    "trans": [
+      "下放权力",
+      "授权"
+    ],
+    "usphone": "ˈdelɪɡeɪt əˈθɔːrəti",
+    "ukphone": "ˈdelɪɡeɪt ɔːˈθɒrəti"
+  },
+  {
+    "name": "foster collaboration",
+    "trans": [
+      "促进协作"
+    ],
+    "usphone": "ˈfɔːstər kəˌlæbəˈreɪʃn",
+    "ukphone": "ˈfɒstə kəˌlæbəˈreɪʃn"
+  },
+  {
+    "name": "boost morale",
+    "trans": [
+      "提振士气"
+    ],
+    "usphone": "buːst məˈræl",
+    "ukphone": "buːst məˈrɑːl"
+  },
+  {
+    "name": "allocate resources",
+    "trans": [
+      "分配资源"
+    ],
+    "usphone": "ˈæləkeɪt ˈriːsɔːrsɪz",
+    "ukphone": "ˈæləkeɪt rɪˈzɔːsɪz"
+  },
+  {
+    "name": "lead by example",
+    "trans": [
+      "以身作则"
+    ]
+  },
+  {
+    "name": "take the initiative",
+    "trans": [
+      "采取主动",
+      "带头行动"
+    ]
+  },
+  {
+    "name": "resolve conflicts",
+    "trans": [
+      "解决冲突"
+    ],
+    "usphone": "rɪˈzɑːlv ˈkɑːnflɪkts",
+    "ukphone": "rɪˈzɒlv ˈkɒnflɪkts"
+  },
+  {
+    "name": "provide constructive feedback",
+    "trans": [
+      "提供建设性反馈"
+    ]
+  },
+  {
+    "name": "team spirit",
+    "trans": [
+      "团队精神"
+    ],
+    "usphone": "tiːm ˈspɪrɪt",
+    "ukphone": "tiːm ˈspɪrɪt"
+  },
+  {
+    "name": "common goal",
+    "trans": [
+      "共同目标"
+    ],
+    "usphone": "ˈkɑːmən ɡoʊl",
+    "ukphone": "ˈkɒmən ɡəʊl"
+  },
+  {
+    "name": "pull your weight",
+    "trans": [
+      "尽自己的本分",
+      "做好分内工作"
+    ]
+  },
+  {
+    "name": "join forces",
+    "trans": [
+      "联手",
+      "通力合作"
+    ],
+    "usphone": "dʒɔɪn ˈfɔːrsɪz",
+    "ukphone": "dʒɔɪn ˈfɔːsɪz"
+  },
+  {
+    "name": "assume responsibility",
+    "trans": [
+      "承担责任"
+    ],
+    "usphone": "əˈsuːm rɪˌspɑːnsəˈbɪləti",
+    "ukphone": "əˈsjuːm rɪˌspɒnsəˈbɪləti"
+  },
+  {
+    "name": "hold someone accountable",
+    "trans": [
+      "追究某人责任",
+      "要求某人负责"
+    ]
+  },
+  {
+    "name": "make a tough call",
+    "trans": [
+      "做出艰难决定"
+    ]
+  },
+  {
+    "name": "strategic vision",
+    "trans": [
+      "战略眼光",
+      "战略愿景"
+    ],
+    "usphone": "strəˈtiːdʒɪk ˈvɪʒn",
+    "ukphone": "strəˈtiːdʒɪk ˈvɪʒn"
+  },
+  {
+    "name": "leadership skills",
+    "trans": [
+      "领导能力"
+    ],
+    "usphone": "ˈliːdərʃɪp skɪlz",
+    "ukphone": "ˈliːdəʃɪp skɪlz"
+  },
+  {
+    "name": "management style",
+    "trans": [
+      "管理风格"
+    ],
+    "usphone": "ˈmænɪdʒmənt staɪl",
+    "ukphone": "ˈmænɪdʒmənt staɪl"
+  },
+  {
+    "name": "chain of command",
+    "trans": [
+      "指挥链",
+      "层级汇报关系"
+    ]
+  },
+  {
+    "name": "run a meeting",
+    "trans": [
+      "主持会议"
+    ]
+  },
+  {
+    "name": "bridge the gap",
+    "trans": [
+      "弥合分歧",
+      "缩小差距"
+    ]
+  },
+  {
+    "name": "on the same page",
+    "trans": [
+      "看法一致",
+      "达成共识"
+    ]
+  },
+  {
+    "name": "keep someone in the loop",
+    "trans": [
+      "让某人及时知情"
+    ]
+  },
+  {
+    "name": "play a pivotal role",
+    "trans": [
+      "发挥关键作用"
+    ]
+  },
+  {
+    "name": "empower employees",
+    "trans": [
+      "赋能员工"
+    ],
+    "usphone": "ɪmˈpaʊər ɪmˈplɔɪiːz",
+    "ukphone": "ɪmˈpaʊər ɪmˈplɔɪiːz"
+  },
+  {
+    "name": "motivate staff",
+    "trans": [
+      "激励员工"
+    ],
+    "usphone": "ˈmoʊtɪveɪt stæf",
+    "ukphone": "ˈməʊtɪveɪt stɑːf"
+  },
+  {
+    "name": "retain talent",
+    "trans": [
+      "留住人才"
+    ],
+    "usphone": "rɪˈteɪn ˈtælənt",
+    "ukphone": "rɪˈteɪn ˈtælənt"
+  },
+  {
+    "name": "performance review",
+    "trans": [
+      "绩效评估"
+    ],
+    "usphone": "pərˈfɔːrməns rɪˈvjuː",
+    "ukphone": "pəˈfɔːməns rɪˈvjuː"
+  },
+  {
+    "name": "streamline workflow",
+    "trans": [
+      "简化工作流程"
+    ],
+    "usphone": "ˈstriːmlaɪn ˈwɜːrkfloʊ",
+    "ukphone": "ˈstriːmlaɪn ˈwɜːkfləʊ"
+  },
+  {
+    "name": "oversee operations",
+    "trans": [
+      "监管运营"
+    ],
+    "usphone": "ˌoʊvərˈsiː ˌɑːpəˈreɪʃnz",
+    "ukphone": "ˌəʊvəˈsiː ˌɒpəˈreɪʃnz"
+  },
+  {
+    "name": "mutual trust",
+    "trans": [
+      "相互信任"
+    ],
+    "usphone": "ˈmjuːtʃuəl trʌst",
+    "ukphone": "ˈmjuːtʃuəl trʌst"
+  },
+  {
+    "name": "open communication",
+    "trans": [
+      "开诚布公的沟通"
+    ],
+    "usphone": "ˈoʊpən kəˌmjuːnɪˈkeɪʃn",
+    "ukphone": "ˈəʊpən kəˌmjuːnɪˈkeɪʃn"
+  },
+  {
+    "name": "collective effort",
+    "trans": [
+      "集体努力"
+    ],
+    "usphone": "kəˈlektɪv ˈefərt",
+    "ukphone": "kəˈlektɪv ˈefət"
+  },
+  {
+    "name": "cross-functional team",
+    "trans": [
+      "跨职能团队"
+    ],
+    "usphone": "ˌkrɔːs ˈfʌŋkʃənl tiːm",
+    "ukphone": "ˌkrɒs ˈfʌŋkʃənl tiːm"
+  },
+  {
+    "name": "command respect",
+    "trans": [
+      "赢得尊重",
+      "令人敬重"
+    ],
+    "usphone": "kəˈmænd rɪˈspekt",
+    "ukphone": "kəˈmɑːnd rɪˈspekt"
+  },
+  {
+    "name": "exert influence",
+    "trans": [
+      "施加影响"
+    ],
+    "usphone": "ɪɡˈzɜːrt ˈɪnfluəns",
+    "ukphone": "ɪɡˈzɜːt ˈɪnfluəns"
+  },
+  {
+    "name": "set the tone",
+    "trans": [
+      "定下基调"
+    ]
+  },
+  {
+    "name": "step down as leader",
+    "trans": [
+      "卸任领导职务"
+    ]
+  },
+  {
+    "name": "clarify expectations",
+    "trans": [
+      "明确期望"
+    ],
+    "usphone": "ˈklærəfaɪ ˌekspekˈteɪʃnz",
+    "ukphone": "ˈklærəfaɪ ˌekspekˈteɪʃnz"
+  },
+  {
+    "name": "division of labor",
+    "trans": [
+      "分工"
+    ]
+  },
+  {
+    "name": "monitor progress",
+    "trans": [
+      "跟踪进展"
+    ],
+    "usphone": "ˈmɑːnɪtər ˈprɑːɡres",
+    "ukphone": "ˈmɒnɪtə ˈprəʊɡres"
+  },
+  {
+    "name": "acquire expertise",
+    "trans": [
+      "获得专业知识",
+      "掌握专长"
+    ],
+    "usphone": "əˈkwaɪər ˌekspɜːrˈtiːz",
+    "ukphone": "əˈkwaɪər ˌekspɜːˈtiːz"
+  },
+  {
+    "name": "hone your skills",
+    "trans": [
+      "磨练技能"
+    ]
+  },
+  {
+    "name": "broaden your horizons",
+    "trans": [
+      "开阔眼界"
+    ]
+  },
+  {
+    "name": "steep learning curve",
+    "trans": [
+      "陡峭的学习曲线",
+      "上手难度大"
+    ]
+  },
+  {
+    "name": "lifelong learning",
+    "trans": [
+      "终身学习"
+    ],
+    "usphone": "ˈlaɪflɔːŋ ˈlɜːrnɪŋ",
+    "ukphone": "ˈlaɪflɒŋ ˈlɜːnɪŋ"
+  },
+  {
+    "name": "career path",
+    "trans": [
+      "职业发展路径"
+    ],
+    "usphone": "kəˈrɪr pæθ",
+    "ukphone": "kəˈrɪə pɑːθ"
+  },
+  {
+    "name": "career ladder",
+    "trans": [
+      "职业阶梯",
+      "晋升阶梯"
+    ],
+    "usphone": "kəˈrɪr ˈlædər",
+    "ukphone": "kəˈrɪə ˈlædə"
+  },
+  {
+    "name": "climb the corporate ladder",
+    "trans": [
+      "在公司里步步高升"
+    ]
+  },
+  {
+    "name": "professional development",
+    "trans": [
+      "职业发展",
+      "专业进修"
+    ],
+    "usphone": "prəˈfeʃənl dɪˈveləpmənt",
+    "ukphone": "prəˈfeʃənl dɪˈveləpmənt"
+  },
+  {
+    "name": "transferable skills",
+    "trans": [
+      "可迁移技能"
+    ],
+    "usphone": "trænsˈfɜːrəbl skɪlz",
+    "ukphone": "trænsˈfɜːrəbl skɪlz"
+  },
+  {
+    "name": "hands-on experience",
+    "trans": [
+      "实践经验",
+      "实操经验"
+    ],
+    "usphone": "ˌhændz ˈɑːn ɪkˈspɪriəns",
+    "ukphone": "ˌhændz ˈɒn ɪkˈspɪəriəns"
+  },
+  {
+    "name": "gain insight into",
+    "trans": [
+      "深入了解"
+    ]
+  },
+  {
+    "name": "master a craft",
+    "trans": [
+      "精通一门手艺"
+    ]
+  },
+  {
+    "name": "pursue a degree",
+    "trans": [
+      "攻读学位"
+    ]
+  },
+  {
+    "name": "vocational training",
+    "trans": [
+      "职业培训"
+    ],
+    "usphone": "voʊˈkeɪʃənl ˈtreɪnɪŋ",
+    "ukphone": "vəʊˈkeɪʃənl ˈtreɪnɪŋ"
+  },
+  {
+    "name": "on-the-job training",
+    "trans": [
+      "在职培训",
+      "岗上培训"
+    ],
+    "usphone": "ˌɑːn ðə ˌdʒɑːb ˈtreɪnɪŋ",
+    "ukphone": "ˌɒn ðə ˌdʒɒb ˈtreɪnɪŋ"
+  },
+  {
+    "name": "track record",
+    "trans": [
+      "过往业绩",
+      "履历记录"
+    ],
+    "usphone": "ˈtræk ˌrekərd",
+    "ukphone": "ˈtræk ˌrekɔːd"
+  },
+  {
+    "name": "core competency",
+    "trans": [
+      "核心能力"
+    ],
+    "usphone": "kɔːr ˈkɑːmpɪtənsi",
+    "ukphone": "kɔː ˈkɒmpɪtənsi"
+  },
+  {
+    "name": "skill set",
+    "trans": [
+      "技能组合"
+    ],
+    "usphone": "ˈskɪl set",
+    "ukphone": "ˈskɪl set"
+  },
+  {
+    "name": "bridge the skills gap",
+    "trans": [
+      "弥合技能差距"
+    ]
+  },
+  {
+    "name": "seek constructive feedback",
+    "trans": [
+      "寻求建设性反馈"
+    ]
+  },
+  {
+    "name": "set achievable goals",
+    "trans": [
+      "设定可实现的目标"
+    ]
+  },
+  {
+    "name": "reach your full potential",
+    "trans": [
+      "充分发挥潜能"
+    ]
+  },
+  {
+    "name": "step out of your comfort zone",
+    "trans": [
+      "走出舒适区"
+    ]
+  },
+  {
+    "name": "keep abreast of",
+    "trans": [
+      "跟上……的最新动态"
+    ]
+  },
+  {
+    "name": "brush up on",
+    "trans": [
+      "温习",
+      "复习提高"
+    ]
+  },
+  {
+    "name": "learn by doing",
+    "trans": [
+      "在实践中学习"
+    ]
+  },
+  {
+    "name": "trial and error",
+    "trans": [
+      "反复试验",
+      "试错"
+    ]
+  },
+  {
+    "name": "deliberate practice",
+    "trans": [
+      "刻意练习"
+    ],
+    "usphone": "dɪˈlɪbərət ˈpræktɪs",
+    "ukphone": "dɪˈlɪbərət ˈpræktɪs"
+  },
+  {
+    "name": "solid foundation",
+    "trans": [
+      "扎实的基础"
+    ],
+    "usphone": "ˈsɑːlɪd faʊnˈdeɪʃn",
+    "ukphone": "ˈsɒlɪd faʊnˈdeɪʃn"
+  },
+  {
+    "name": "in-depth knowledge",
+    "trans": [
+      "深入的知识",
+      "精深的了解"
+    ],
+    "usphone": "ˌɪn ˈdepθ ˈnɑːlɪdʒ",
+    "ukphone": "ˌɪn ˈdepθ ˈnɒlɪdʒ"
+  },
+  {
+    "name": "working knowledge",
+    "trans": [
+      "实用知识",
+      "足以应付工作的了解"
+    ],
+    "usphone": "ˈwɜːrkɪŋ ˈnɑːlɪdʒ",
+    "ukphone": "ˈwɜːkɪŋ ˈnɒlɪdʒ"
+  },
+  {
+    "name": "subject matter expert",
+    "trans": [
+      "领域专家"
+    ]
+  },
+  {
+    "name": "seasoned professional",
+    "trans": [
+      "经验丰富的专业人士"
+    ],
+    "usphone": "ˈsiːznd prəˈfeʃənl",
+    "ukphone": "ˈsiːznd prəˈfeʃənl"
+  },
+  {
+    "name": "mentorship program",
+    "trans": [
+      "导师辅导计划"
+    ],
+    "usphone": "ˈmentɔːrʃɪp ˈproʊɡræm",
+    "ukphone": "ˈmentɔːʃɪp ˈprəʊɡræm"
+  },
+  {
+    "name": "shadow a colleague",
+    "trans": [
+      "跟岗观摩同事"
+    ]
+  },
+  {
+    "name": "share best practices",
+    "trans": [
+      "分享最佳实践"
+    ]
+  },
+  {
+    "name": "earn a certification",
+    "trans": [
+      "取得资格认证"
+    ]
+  },
+  {
+    "name": "land a job",
+    "trans": [
+      "找到工作",
+      "拿到职位"
+    ]
+  },
+  {
+    "name": "career change",
+    "trans": [
+      "转行",
+      "职业转换"
+    ],
+    "usphone": "kəˈrɪr tʃeɪndʒ",
+    "ukphone": "kəˈrɪə tʃeɪndʒ"
+  },
+  {
+    "name": "job prospects",
+    "trans": [
+      "就业前景"
+    ],
+    "usphone": "dʒɑːb ˈprɑːspekts",
+    "ukphone": "dʒɒb ˈprɒspekts"
+  },
+  {
+    "name": "take on new challenges",
+    "trans": [
+      "迎接新挑战"
+    ]
+  },
+  {
+    "name": "earn a promotion",
+    "trans": [
+      "获得晋升"
+    ]
+  },
+  {
+    "name": "build a professional network",
+    "trans": [
+      "建立职业人脉"
+    ]
+  },
+  {
+    "name": "balanced diet",
+    "trans": [
+      "均衡饮食"
+    ],
+    "usphone": "ˈbælənst ˈdaɪət",
+    "ukphone": "ˈbælənst ˈdaɪət"
+  },
+  {
+    "name": "regular exercise",
+    "trans": [
+      "规律锻炼"
+    ],
+    "usphone": "ˈreɡjələr ˈeksərsaɪz",
+    "ukphone": "ˈreɡjələ ˈeksəsaɪz"
+  },
+  {
+    "name": "sedentary lifestyle",
+    "trans": [
+      "久坐的生活方式"
+    ],
+    "usphone": "ˈsednteri ˈlaɪfstaɪl",
+    "ukphone": "ˈsedntri ˈlaɪfstaɪl"
+  },
+  {
+    "name": "stay in shape",
+    "trans": [
+      "保持身材",
+      "保持健康体态"
+    ]
+  },
+  {
+    "name": "boost immunity",
+    "trans": [
+      "增强免疫力"
+    ],
+    "usphone": "buːst ɪˈmjuːnəti",
+    "ukphone": "buːst ɪˈmjuːnəti"
+  },
+  {
+    "name": "relieve stress",
+    "trans": [
+      "缓解压力"
+    ],
+    "usphone": "rɪˈliːv stres",
+    "ukphone": "rɪˈliːv stres"
+  },
+  {
+    "name": "sleep deprivation",
+    "trans": [
+      "睡眠不足",
+      "睡眠剥夺"
+    ],
+    "usphone": "sliːp ˌdeprɪˈveɪʃn",
+    "ukphone": "sliːp ˌdeprɪˈveɪʃn"
+  },
+  {
+    "name": "get enough sleep",
+    "trans": [
+      "保证充足睡眠"
+    ]
+  },
+  {
+    "name": "stay up late",
+    "trans": [
+      "熬夜"
+    ]
+  },
+  {
+    "name": "sleep like a log",
+    "trans": [
+      "睡得很沉"
+    ]
+  },
+  {
+    "name": "break a habit",
+    "trans": [
+      "改掉习惯"
+    ]
+  },
+  {
+    "name": "form a habit",
+    "trans": [
+      "养成习惯"
+    ]
+  },
+  {
+    "name": "daily routine",
+    "trans": [
+      "日常作息",
+      "日常惯例"
+    ],
+    "usphone": "ˈdeɪli ruːˈtiːn",
+    "ukphone": "ˈdeɪli ruːˈtiːn"
+  },
+  {
+    "name": "junk food",
+    "trans": [
+      "垃圾食品"
+    ],
+    "usphone": "dʒʌŋk fuːd",
+    "ukphone": "dʒʌŋk fuːd"
+  },
+  {
+    "name": "processed food",
+    "trans": [
+      "加工食品"
+    ],
+    "usphone": "ˈprɑːsest fuːd",
+    "ukphone": "ˈprəʊsest fuːd"
+  },
+  {
+    "name": "skip breakfast",
+    "trans": [
+      "不吃早餐"
+    ],
+    "usphone": "skɪp ˈbrekfəst",
+    "ukphone": "skɪp ˈbrekfəst"
+  },
+  {
+    "name": "quit smoking",
+    "trans": [
+      "戒烟"
+    ],
+    "usphone": "kwɪt ˈsmoʊkɪŋ",
+    "ukphone": "kwɪt ˈsməʊkɪŋ"
+  },
+  {
+    "name": "cut down on sugar",
+    "trans": [
+      "减少糖的摄入"
+    ]
+  },
+  {
+    "name": "lose weight",
+    "trans": [
+      "减肥",
+      "减重"
+    ],
+    "usphone": "luːz weɪt",
+    "ukphone": "luːz weɪt"
+  },
+  {
+    "name": "gain weight",
+    "trans": [
+      "体重增加",
+      "增重"
+    ],
+    "usphone": "ɡeɪn weɪt",
+    "ukphone": "ɡeɪn weɪt"
+  },
+  {
+    "name": "work out",
+    "trans": [
+      "锻炼",
+      "健身"
+    ],
+    "usphone": "wɜːrk aʊt",
+    "ukphone": "wɜːk aʊt"
+  },
+  {
+    "name": "warm-up exercises",
+    "trans": [
+      "热身运动"
+    ],
+    "usphone": "ˈwɔːrm ʌp ˈeksərsaɪzɪz",
+    "ukphone": "ˈwɔːm ʌp ˈeksəsaɪzɪz"
+  },
+  {
+    "name": "brisk walk",
+    "trans": [
+      "快步走"
+    ],
+    "usphone": "brɪsk wɔːk",
+    "ukphone": "brɪsk wɔːk"
+  },
+  {
+    "name": "catch a cold",
+    "trans": [
+      "感冒",
+      "着凉"
+    ]
+  },
+  {
+    "name": "run a fever",
+    "trans": [
+      "发烧"
+    ]
+  },
+  {
+    "name": "sore throat",
+    "trans": [
+      "喉咙痛"
+    ],
+    "usphone": "sɔːr θroʊt",
+    "ukphone": "sɔː θrəʊt"
+  },
+  {
+    "name": "splitting headache",
+    "trans": [
+      "剧烈头痛"
+    ],
+    "usphone": "ˈsplɪtɪŋ ˈhedeɪk",
+    "ukphone": "ˈsplɪtɪŋ ˈhedeɪk"
+  },
+  {
+    "name": "side effects",
+    "trans": [
+      "副作用"
+    ],
+    "usphone": "saɪd ɪˈfekts",
+    "ukphone": "saɪd ɪˈfekts"
+  },
+  {
+    "name": "take medication",
+    "trans": [
+      "服药"
+    ],
+    "usphone": "teɪk ˌmedɪˈkeɪʃn",
+    "ukphone": "teɪk ˌmedɪˈkeɪʃn"
+  },
+  {
+    "name": "medical checkup",
+    "trans": [
+      "体检"
+    ],
+    "usphone": "ˈmedɪkl ˈtʃekʌp",
+    "ukphone": "ˈmedɪkl ˈtʃekʌp"
+  },
+  {
+    "name": "make an appointment",
+    "trans": [
+      "预约"
+    ]
+  },
+  {
+    "name": "make a full recovery",
+    "trans": [
+      "完全康复"
+    ]
+  },
+  {
+    "name": "chronic disease",
+    "trans": [
+      "慢性病"
+    ],
+    "usphone": "ˈkrɑːnɪk dɪˈziːz",
+    "ukphone": "ˈkrɒnɪk dɪˈziːz"
+  },
+  {
+    "name": "mental health",
+    "trans": [
+      "心理健康"
+    ],
+    "usphone": "ˈmentl helθ",
+    "ukphone": "ˈmentl helθ"
+  },
+  {
+    "name": "life expectancy",
+    "trans": [
+      "预期寿命"
+    ],
+    "usphone": "laɪf ɪkˈspektənsi",
+    "ukphone": "laɪf ɪkˈspektənsi"
+  },
+  {
+    "name": "personal hygiene",
+    "trans": [
+      "个人卫生"
+    ],
+    "usphone": "ˈpɜːrsənl ˈhaɪdʒiːn",
+    "ukphone": "ˈpɜːsənl ˈhaɪdʒiːn"
+  },
+  {
+    "name": "stay hydrated",
+    "trans": [
+      "保持水分充足"
+    ],
+    "usphone": "steɪ ˈhaɪdreɪtɪd",
+    "ukphone": "steɪ haɪˈdreɪtɪd"
+  },
+  {
+    "name": "eye strain",
+    "trans": [
+      "眼疲劳"
+    ],
+    "usphone": "aɪ streɪn",
+    "ukphone": "aɪ streɪn"
+  },
+  {
+    "name": "screen time",
+    "trans": [
+      "屏幕使用时间"
+    ],
+    "usphone": "skriːn taɪm",
+    "ukphone": "skriːn taɪm"
+  },
+  {
+    "name": "take a nap",
+    "trans": [
+      "小睡一会儿"
+    ]
+  },
+  {
+    "name": "burn calories",
+    "trans": [
+      "消耗热量"
+    ],
+    "usphone": "bɜːrn ˈkæləriz",
+    "ukphone": "bɜːn ˈkæləriz"
+  },
+  {
+    "name": "household chores",
+    "trans": [
+      "家务活"
+    ],
+    "usphone": "ˈhaʊshoʊld tʃɔːrz",
+    "ukphone": "ˈhaʊshəʊld tʃɔːz"
+  },
+  {
+    "name": "work-life balance",
+    "trans": [
+      "工作与生活的平衡"
+    ],
+    "usphone": "ˌwɜːrk laɪf ˈbæləns",
+    "ukphone": "ˌwɜːk laɪf ˈbæləns"
+  },
+  {
+    "name": "lead a healthy life",
+    "trans": [
+      "过健康的生活"
+    ]
+  },
+  {
+    "name": "under the weather",
+    "trans": [
+      "身体不适"
+    ]
+  },
+  {
+    "name": "climate change",
+    "trans": [
+      "气候变化"
+    ],
+    "usphone": "ˈklaɪmət tʃeɪndʒ",
+    "ukphone": "ˈklaɪmət tʃeɪndʒ"
+  },
+  {
+    "name": "global warming",
+    "trans": [
+      "全球变暖"
+    ],
+    "usphone": "ˈɡloʊbəl ˈwɔːrmɪŋ",
+    "ukphone": "ˈɡləʊbəl ˈwɔːmɪŋ"
+  },
+  {
+    "name": "carbon footprint",
+    "trans": [
+      "碳足迹"
+    ],
+    "usphone": "ˈkɑːrbən ˈfʊtprɪnt",
+    "ukphone": "ˈkɑːbən ˈfʊtprɪnt"
+  },
+  {
+    "name": "carbon neutrality",
+    "trans": [
+      "碳中和"
+    ],
+    "usphone": "ˈkɑːrbən nuːˈtræləti",
+    "ukphone": "ˈkɑːbən njuːˈtræləti"
+  },
+  {
+    "name": "greenhouse gases",
+    "trans": [
+      "温室气体"
+    ],
+    "usphone": "ˈɡriːnhaʊs ˈɡæsɪz",
+    "ukphone": "ˈɡriːnhaʊs ˈɡæsɪz"
+  },
+  {
+    "name": "curb emissions",
+    "trans": [
+      "遏制排放"
+    ],
+    "usphone": "kɜːrb ɪˈmɪʃənz",
+    "ukphone": "kɜːb ɪˈmɪʃənz"
+  },
+  {
+    "name": "cut carbon emissions",
+    "trans": [
+      "削减碳排放"
+    ]
+  },
+  {
+    "name": "fossil fuels",
+    "trans": [
+      "化石燃料"
+    ],
+    "usphone": "ˈfɑːsəl ˈfjuːəlz",
+    "ukphone": "ˈfɒsəl ˈfjuːəlz"
+  },
+  {
+    "name": "renewable energy",
+    "trans": [
+      "可再生能源"
+    ],
+    "usphone": "rɪˈnuːəbəl ˈenərdʒi",
+    "ukphone": "rɪˈnjuːəbəl ˈenədʒi"
+  },
+  {
+    "name": "solar power",
+    "trans": [
+      "太阳能发电",
+      "太阳能"
+    ],
+    "usphone": "ˈsoʊlər ˈpaʊər",
+    "ukphone": "ˈsəʊlə ˈpaʊə"
+  },
+  {
+    "name": "wind farm",
+    "trans": [
+      "风力发电场"
+    ],
+    "usphone": "wɪnd fɑːrm",
+    "ukphone": "wɪnd fɑːm"
+  },
+  {
+    "name": "energy efficiency",
+    "trans": [
+      "能源效率"
+    ],
+    "usphone": "ˈenərdʒi ɪˈfɪʃənsi",
+    "ukphone": "ˈenədʒi ɪˈfɪʃənsi"
+  },
+  {
+    "name": "energy transition",
+    "trans": [
+      "能源转型"
+    ],
+    "usphone": "ˈenərdʒi trænˈzɪʃən",
+    "ukphone": "ˈenədʒi trænˈzɪʃən"
+  },
+  {
+    "name": "phase out coal",
+    "trans": [
+      "逐步淘汰煤炭"
+    ]
+  },
+  {
+    "name": "sustainable development",
+    "trans": [
+      "可持续发展"
+    ],
+    "usphone": "səˈsteɪnəbəl dɪˈveləpmənt",
+    "ukphone": "səˈsteɪnəbəl dɪˈveləpmənt"
+  },
+  {
+    "name": "circular economy",
+    "trans": [
+      "循环经济"
+    ],
+    "usphone": "ˈsɜːrkjələr ɪˈkɑːnəmi",
+    "ukphone": "ˈsɜːkjələ ɪˈkɒnəmi"
+  },
+  {
+    "name": "environmental protection",
+    "trans": [
+      "环境保护"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmentəl prəˈtekʃən",
+    "ukphone": "ɪnˌvaɪrənˈmentəl prəˈtekʃən"
+  },
+  {
+    "name": "environmentally friendly",
+    "trans": [
+      "环保的",
+      "对环境无害的"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmentəli ˈfrendli",
+    "ukphone": "ɪnˌvaɪrənˈmentəli ˈfrendli"
+  },
+  {
+    "name": "natural resources",
+    "trans": [
+      "自然资源"
+    ],
+    "usphone": "ˈnætʃərəl ˈriːsɔːrsɪz",
+    "ukphone": "ˈnætʃərəl rɪˈzɔːsɪz"
+  },
+  {
+    "name": "deplete resources",
+    "trans": [
+      "耗尽资源"
+    ],
+    "usphone": "dɪˈpliːt ˈriːsɔːrsɪz",
+    "ukphone": "dɪˈpliːt rɪˈzɔːsɪz"
+  },
+  {
+    "name": "conserve water",
+    "trans": [
+      "节约用水"
+    ],
+    "usphone": "kənˈsɜːrv ˈwɔːtər",
+    "ukphone": "kənˈsɜːv ˈwɔːtə"
+  },
+  {
+    "name": "water scarcity",
+    "trans": [
+      "水资源短缺"
+    ],
+    "usphone": "ˈwɔːtər ˈskersəti",
+    "ukphone": "ˈwɔːtə ˈskeəsəti"
+  },
+  {
+    "name": "air pollution",
+    "trans": [
+      "空气污染"
+    ],
+    "usphone": "er pəˈluːʃən",
+    "ukphone": "eə pəˈluːʃən"
+  },
+  {
+    "name": "tackle pollution",
+    "trans": [
+      "治理污染"
+    ],
+    "usphone": "ˈtækəl pəˈluːʃən",
+    "ukphone": "ˈtækəl pəˈluːʃən"
+  },
+  {
+    "name": "toxic waste",
+    "trans": [
+      "有毒废物"
+    ],
+    "usphone": "ˈtɑːksɪk weɪst",
+    "ukphone": "ˈtɒksɪk weɪst"
+  },
+  {
+    "name": "waste disposal",
+    "trans": [
+      "废物处理"
+    ],
+    "usphone": "weɪst dɪˈspoʊzəl",
+    "ukphone": "weɪst dɪˈspəʊzəl"
+  },
+  {
+    "name": "recycle household waste",
+    "trans": [
+      "回收生活垃圾"
+    ]
+  },
+  {
+    "name": "single-use plastics",
+    "trans": [
+      "一次性塑料制品"
+    ],
+    "usphone": "ˌsɪŋɡəl ˈjuːs ˈplæstɪks",
+    "ukphone": "ˌsɪŋɡəl ˈjuːs ˈplæstɪks"
+  },
+  {
+    "name": "oil spill",
+    "trans": [
+      "石油泄漏"
+    ],
+    "usphone": "ɔɪl spɪl",
+    "ukphone": "ɔɪl spɪl"
+  },
+  {
+    "name": "extreme weather",
+    "trans": [
+      "极端天气"
+    ],
+    "usphone": "ɪkˈstriːm ˈweðər",
+    "ukphone": "ɪkˈstriːm ˈweðə"
+  },
+  {
+    "name": "rising sea levels",
+    "trans": [
+      "海平面上升"
+    ]
+  },
+  {
+    "name": "melting ice caps",
+    "trans": [
+      "不断融化的冰盖"
+    ]
+  },
+  {
+    "name": "severe drought",
+    "trans": [
+      "严重干旱"
+    ],
+    "usphone": "sɪˈvɪr draʊt",
+    "ukphone": "sɪˈvɪə draʊt"
+  },
+  {
+    "name": "flash flood",
+    "trans": [
+      "山洪暴发",
+      "骤发洪水"
+    ],
+    "usphone": "flæʃ flʌd",
+    "ukphone": "flæʃ flʌd"
+  },
+  {
+    "name": "heat wave",
+    "trans": [
+      "热浪"
+    ],
+    "usphone": "hiːt weɪv",
+    "ukphone": "hiːt weɪv"
+  },
+  {
+    "name": "endangered species",
+    "trans": [
+      "濒危物种"
+    ],
+    "usphone": "ɪnˈdeɪndʒərd ˈspiːʃiːz",
+    "ukphone": "ɪnˈdeɪndʒəd ˈspiːʃiːz"
+  },
+  {
+    "name": "on the verge of extinction",
+    "trans": [
+      "濒临灭绝"
+    ]
+  },
+  {
+    "name": "biodiversity loss",
+    "trans": [
+      "生物多样性丧失"
+    ],
+    "usphone": "ˌbaɪoʊdaɪˈvɜːrsəti lɔːs",
+    "ukphone": "ˌbaɪəʊdaɪˈvɜːsəti lɒs"
+  },
+  {
+    "name": "natural habitat",
+    "trans": [
+      "自然栖息地"
+    ],
+    "usphone": "ˈnætʃərəl ˈhæbɪtæt",
+    "ukphone": "ˈnætʃərəl ˈhæbɪtæt"
+  },
+  {
+    "name": "wildlife conservation",
+    "trans": [
+      "野生动物保护"
+    ],
+    "usphone": "ˈwaɪldlaɪf ˌkɑːnsərˈveɪʃən",
+    "ukphone": "ˈwaɪldlaɪf ˌkɒnsəˈveɪʃən"
+  },
+  {
+    "name": "fragile ecosystem",
+    "trans": [
+      "脆弱的生态系统"
+    ],
+    "usphone": "ˈfrædʒəl ˈiːkoʊˌsɪstəm",
+    "ukphone": "ˈfrædʒaɪl ˈiːkəʊˌsɪstəm"
+  },
+  {
+    "name": "illegal logging",
+    "trans": [
+      "非法砍伐"
+    ],
+    "usphone": "ɪˈliːɡəl ˈlɔːɡɪŋ",
+    "ukphone": "ɪˈliːɡəl ˈlɒɡɪŋ"
+  },
+  {
+    "name": "ecological balance",
+    "trans": [
+      "生态平衡"
+    ],
+    "usphone": "ˌiːkəˈlɑːdʒɪkəl ˈbæləns",
+    "ukphone": "ˌiːkəˈlɒdʒɪkəl ˈbæləns"
+  },
+  {
+    "name": "mitigate the impact",
+    "trans": [
+      "减轻影响"
+    ]
+  },
+  {
+    "name": "raise environmental awareness",
+    "trans": [
+      "提高环保意识"
+    ]
+  },
+  {
+    "name": "public opinion",
+    "trans": [
+      "公众舆论",
+      "民意"
+    ],
+    "usphone": "ˈpʌblɪk əˈpɪnjən",
+    "ukphone": "ˈpʌblɪk əˈpɪnjən"
+  },
+  {
+    "name": "mass media",
+    "trans": [
+      "大众传媒"
+    ],
+    "usphone": "ˌmæs ˈmiːdiə",
+    "ukphone": "ˌmæs ˈmiːdiə"
+  },
+  {
+    "name": "social fabric",
+    "trans": [
+      "社会结构",
+      "社会纽带"
+    ],
+    "usphone": "ˈsoʊʃəl ˈfæbrɪk",
+    "ukphone": "ˈsəʊʃəl ˈfæbrɪk"
+  },
+  {
+    "name": "cultural heritage",
+    "trans": [
+      "文化遗产"
+    ],
+    "usphone": "ˈkʌltʃərəl ˈherɪtɪdʒ",
+    "ukphone": "ˈkʌltʃərəl ˈherɪtɪdʒ"
+  },
+  {
+    "name": "cultural diversity",
+    "trans": [
+      "文化多样性"
+    ],
+    "usphone": "ˈkʌltʃərəl dəˈvɜːrsəti",
+    "ukphone": "ˈkʌltʃərəl daɪˈvɜːsəti"
+  },
+  {
+    "name": "media coverage",
+    "trans": [
+      "媒体报道"
+    ],
+    "usphone": "ˈmiːdiə ˈkʌvərɪdʒ",
+    "ukphone": "ˈmiːdiə ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "spark controversy",
+    "trans": [
+      "引发争议"
+    ],
+    "usphone": "spɑːrk ˈkɑːntrəvɜːrsi",
+    "ukphone": "spɑːk ˈkɒntrəvɜːsi"
+  },
+  {
+    "name": "raise awareness",
+    "trans": [
+      "提高认识",
+      "增强意识"
+    ],
+    "usphone": "reɪz əˈwernəs",
+    "ukphone": "reɪz əˈweənəs"
+  },
+  {
+    "name": "breaking news",
+    "trans": [
+      "突发新闻"
+    ],
+    "usphone": "ˈbreɪkɪŋ nuːz",
+    "ukphone": "ˈbreɪkɪŋ njuːz"
+  },
+  {
+    "name": "make headlines",
+    "trans": [
+      "成为头条新闻"
+    ],
+    "usphone": "meɪk ˈhedlaɪnz",
+    "ukphone": "meɪk ˈhedlaɪnz"
+  },
+  {
+    "name": "go viral",
+    "trans": [
+      "爆红网络",
+      "疯传"
+    ],
+    "usphone": "ɡoʊ ˈvaɪrəl",
+    "ukphone": "ɡəʊ ˈvaɪrəl"
+  },
+  {
+    "name": "fake news",
+    "trans": [
+      "假新闻"
+    ],
+    "usphone": "ˌfeɪk ˈnuːz",
+    "ukphone": "ˌfeɪk ˈnjuːz"
+  },
+  {
+    "name": "spread misinformation",
+    "trans": [
+      "传播错误信息"
+    ],
+    "usphone": "spred ˌmɪsɪnfərˈmeɪʃən",
+    "ukphone": "spred ˌmɪsɪnfəˈmeɪʃən"
+  },
+  {
+    "name": "press freedom",
+    "trans": [
+      "新闻自由"
+    ],
+    "usphone": "pres ˈfriːdəm",
+    "ukphone": "pres ˈfriːdəm"
+  },
+  {
+    "name": "biased reporting",
+    "trans": [
+      "有偏见的报道"
+    ],
+    "usphone": "ˈbaɪəst rɪˈpɔːrtɪŋ",
+    "ukphone": "ˈbaɪəst rɪˈpɔːtɪŋ"
+  },
+  {
+    "name": "public outcry",
+    "trans": [
+      "公众的强烈抗议"
+    ],
+    "usphone": "ˈpʌblɪk ˈaʊtkraɪ",
+    "ukphone": "ˈpʌblɪk ˈaʊtkraɪ"
+  },
+  {
+    "name": "widespread concern",
+    "trans": [
+      "普遍关注",
+      "广泛担忧"
+    ],
+    "usphone": "ˈwaɪdspred kənˈsɜːrn",
+    "ukphone": "ˈwaɪdspred kənˈsɜːn"
+  },
+  {
+    "name": "social inequality",
+    "trans": [
+      "社会不平等"
+    ],
+    "usphone": "ˈsoʊʃəl ˌɪnɪˈkwɑːləti",
+    "ukphone": "ˈsəʊʃəl ˌɪnɪˈkwɒləti"
+  },
+  {
+    "name": "social mobility",
+    "trans": [
+      "社会流动性"
+    ],
+    "usphone": "ˈsoʊʃəl moʊˈbɪləti",
+    "ukphone": "ˈsəʊʃəl məʊˈbɪləti"
+  },
+  {
+    "name": "social cohesion",
+    "trans": [
+      "社会凝聚力"
+    ],
+    "usphone": "ˈsoʊʃəl koʊˈhiːʒən",
+    "ukphone": "ˈsəʊʃəl kəʊˈhiːʒən"
+  },
+  {
+    "name": "generation gap",
+    "trans": [
+      "代沟"
+    ],
+    "usphone": "ˌdʒenəˈreɪʃən ɡæp",
+    "ukphone": "ˌdʒenəˈreɪʃən ɡæp"
+  },
+  {
+    "name": "aging population",
+    "trans": [
+      "老龄化人口"
+    ],
+    "usphone": "ˈeɪdʒɪŋ ˌpɑːpjəˈleɪʃən",
+    "ukphone": "ˈeɪdʒɪŋ ˌpɒpjəˈleɪʃən"
+  },
+  {
+    "name": "vulnerable groups",
+    "trans": [
+      "弱势群体"
+    ],
+    "usphone": "ˈvʌlnərəbəl ɡruːps",
+    "ukphone": "ˈvʌlnərəbəl ɡruːps"
+  },
+  {
+    "name": "civic duty",
+    "trans": [
+      "公民义务"
+    ],
+    "usphone": "ˈsɪvɪk ˈduːti",
+    "ukphone": "ˈsɪvɪk ˈdjuːti"
+  },
+  {
+    "name": "social norms",
+    "trans": [
+      "社会规范"
+    ],
+    "usphone": "ˈsoʊʃəl nɔːrmz",
+    "ukphone": "ˈsəʊʃəl nɔːmz"
+  },
+  {
+    "name": "break down stereotypes",
+    "trans": [
+      "打破刻板印象"
+    ]
+  },
+  {
+    "name": "deep-rooted prejudice",
+    "trans": [
+      "根深蒂固的偏见"
+    ],
+    "usphone": "ˌdiːp ˈruːtɪd ˈpredʒədɪs",
+    "ukphone": "ˌdiːp ˈruːtɪd ˈpredʒədɪs"
+  },
+  {
+    "name": "bridge the divide",
+    "trans": [
+      "弥合分歧"
+    ]
+  },
+  {
+    "name": "foster mutual understanding",
+    "trans": [
+      "增进相互理解"
+    ]
+  },
+  {
+    "name": "preserve local traditions",
+    "trans": [
+      "保护地方传统"
+    ]
+  },
+  {
+    "name": "popular culture",
+    "trans": [
+      "流行文化"
+    ],
+    "usphone": "ˈpɑːpjələr ˈkʌltʃər",
+    "ukphone": "ˈpɒpjələ ˈkʌltʃə"
+  },
+  {
+    "name": "cultural identity",
+    "trans": [
+      "文化认同"
+    ],
+    "usphone": "ˈkʌltʃərəl aɪˈdentəti",
+    "ukphone": "ˈkʌltʃərəl aɪˈdentəti"
+  },
+  {
+    "name": "culture shock",
+    "trans": [
+      "文化冲击"
+    ],
+    "usphone": "ˈkʌltʃər ʃɑːk",
+    "ukphone": "ˈkʌltʃə ʃɒk"
+  },
+  {
+    "name": "set a trend",
+    "trans": [
+      "引领潮流"
+    ]
+  },
+  {
+    "name": "in the spotlight",
+    "trans": [
+      "备受瞩目",
+      "处于舆论焦点"
+    ]
+  },
+  {
+    "name": "come under fire",
+    "trans": [
+      "受到猛烈批评"
+    ]
+  },
+  {
+    "name": "conduct a poll",
+    "trans": [
+      "开展民意调查"
+    ]
+  },
+  {
+    "name": "invasion of privacy",
+    "trans": [
+      "侵犯隐私"
+    ]
+  },
+  {
+    "name": "shape public perception",
+    "trans": [
+      "塑造公众认知"
+    ]
+  },
+  {
+    "name": "enact legislation",
+    "trans": [
+      "制定法律",
+      "颁布法规"
+    ],
+    "usphone": "ɪˈnækt ˌledʒɪsˈleɪʃən",
+    "ukphone": "ɪˈnækt ˌledʒɪsˈleɪʃən"
+  },
+  {
+    "name": "draft a bill",
+    "trans": [
+      "起草法案"
+    ]
+  },
+  {
+    "name": "pass a law",
+    "trans": [
+      "通过一项法律"
+    ]
+  },
+  {
+    "name": "repeal a law",
+    "trans": [
+      "废除一项法律"
+    ]
+  },
+  {
+    "name": "enforce regulations",
+    "trans": [
+      "执行法规"
+    ],
+    "usphone": "ɪnˈfɔːrs ˌreɡjəˈleɪʃənz",
+    "ukphone": "ɪnˈfɔːs ˌreɡjuˈleɪʃənz"
+  },
+  {
+    "name": "tighten restrictions",
+    "trans": [
+      "收紧限制"
+    ],
+    "usphone": "ˈtaɪtən rɪˈstrɪkʃənz",
+    "ukphone": "ˈtaɪtən rɪˈstrɪkʃənz"
+  },
+  {
+    "name": "lift a ban",
+    "trans": [
+      "解除禁令"
+    ]
+  },
+  {
+    "name": "impose a ban",
+    "trans": [
+      "实施禁令"
+    ]
+  },
+  {
+    "name": "impose sanctions",
+    "trans": [
+      "实施制裁"
+    ],
+    "usphone": "ɪmˈpoʊz ˈsæŋkʃənz",
+    "ukphone": "ɪmˈpəʊz ˈsæŋkʃənz"
+  },
+  {
+    "name": "comply with regulations",
+    "trans": [
+      "遵守法规"
+    ]
+  },
+  {
+    "name": "regulatory compliance",
+    "trans": [
+      "监管合规"
+    ],
+    "usphone": "ˈreɡjələtɔːri kəmˈplaɪəns",
+    "ukphone": "ˌreɡjuˈleɪtəri kəmˈplaɪəns"
+  },
+  {
+    "name": "regulatory framework",
+    "trans": [
+      "监管框架"
+    ],
+    "usphone": "ˈreɡjələtɔːri ˈfreɪmwɜːrk",
+    "ukphone": "ˌreɡjuˈleɪtəri ˈfreɪmwɜːk"
+  },
+  {
+    "name": "legal loophole",
+    "trans": [
+      "法律漏洞"
+    ],
+    "usphone": "ˈliːɡəl ˈluːphoʊl",
+    "ukphone": "ˈliːɡəl ˈluːphəʊl"
+  },
+  {
+    "name": "close a loophole",
+    "trans": [
+      "堵塞漏洞"
+    ]
+  },
+  {
+    "name": "legal liability",
+    "trans": [
+      "法律责任"
+    ],
+    "usphone": "ˈliːɡəl ˌlaɪəˈbɪləti",
+    "ukphone": "ˈliːɡəl ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "legal proceedings",
+    "trans": [
+      "法律诉讼程序"
+    ],
+    "usphone": "ˈliːɡəl prəˈsiːdɪŋz",
+    "ukphone": "ˈliːɡəl prəˈsiːdɪŋz"
+  },
+  {
+    "name": "file a lawsuit",
+    "trans": [
+      "提起诉讼"
+    ]
+  },
+  {
+    "name": "uphold a ruling",
+    "trans": [
+      "维持原判",
+      "维持裁决"
+    ]
+  },
+  {
+    "name": "burden of proof",
+    "trans": [
+      "举证责任"
+    ]
+  },
+  {
+    "name": "presumption of innocence",
+    "trans": [
+      "无罪推定"
+    ]
+  },
+  {
+    "name": "due process",
+    "trans": [
+      "正当法律程序"
+    ],
+    "usphone": "ˌduː ˈprɑːses",
+    "ukphone": "ˌdjuː ˈprəʊses"
+  },
+  {
+    "name": "rule of law",
+    "trans": [
+      "法治"
+    ]
+  },
+  {
+    "name": "breach of contract",
+    "trans": [
+      "违约"
+    ]
+  },
+  {
+    "name": "binding agreement",
+    "trans": [
+      "具有约束力的协议"
+    ],
+    "usphone": "ˈbaɪndɪŋ əˈɡriːmənt",
+    "ukphone": "ˈbaɪndɪŋ əˈɡriːmənt"
+  },
+  {
+    "name": "infringe a patent",
+    "trans": [
+      "侵犯专利权"
+    ]
+  },
+  {
+    "name": "data protection",
+    "trans": [
+      "数据保护"
+    ],
+    "usphone": "ˈdeɪtə prəˈtekʃən",
+    "ukphone": "ˈdeɪtə prəˈtekʃən"
+  },
+  {
+    "name": "informed consent",
+    "trans": [
+      "知情同意"
+    ],
+    "usphone": "ɪnˈfɔːrmd kənˈsent",
+    "ukphone": "ɪnˈfɔːmd kənˈsent"
+  },
+  {
+    "name": "conflict of interest",
+    "trans": [
+      "利益冲突"
+    ]
+  },
+  {
+    "name": "ethical dilemma",
+    "trans": [
+      "道德困境",
+      "伦理两难"
+    ],
+    "usphone": "ˈeθɪkəl dɪˈlemə",
+    "ukphone": "ˈeθɪkəl dɪˈlemə"
+  },
+  {
+    "name": "moral obligation",
+    "trans": [
+      "道德义务"
+    ],
+    "usphone": "ˈmɔːrəl ˌɑːblɪˈɡeɪʃən",
+    "ukphone": "ˈmɒrəl ˌɒblɪˈɡeɪʃən"
+  },
+  {
+    "name": "code of conduct",
+    "trans": [
+      "行为准则"
+    ]
+  },
+  {
+    "name": "professional misconduct",
+    "trans": [
+      "职业失当行为"
+    ],
+    "usphone": "prəˈfeʃənəl ˌmɪsˈkɑːndʌkt",
+    "ukphone": "prəˈfeʃənəl ˌmɪsˈkɒndʌkt"
+  },
+  {
+    "name": "blow the whistle",
+    "trans": [
+      "检举揭发"
+    ]
+  },
+  {
+    "name": "combat corruption",
+    "trans": [
+      "打击腐败"
+    ],
+    "usphone": "ˈkɑːmbæt kəˈrʌpʃən",
+    "ukphone": "ˈkɒmbæt kəˈrʌpʃən"
+  },
+  {
+    "name": "implement a policy",
+    "trans": [
+      "实施政策"
+    ]
+  },
+  {
+    "name": "policy reform",
+    "trans": [
+      "政策改革"
+    ],
+    "usphone": "ˈpɑːləsi rɪˈfɔːrm",
+    "ukphone": "ˈpɒləsi rɪˈfɔːm"
+  },
+  {
+    "name": "public consultation",
+    "trans": [
+      "公众咨询",
+      "公开征求意见"
+    ],
+    "usphone": "ˈpʌblɪk ˌkɑːnsəlˈteɪʃən",
+    "ukphone": "ˈpʌblɪk ˌkɒnsəlˈteɪʃən"
+  },
+  {
+    "name": "come into force",
+    "trans": [
+      "生效",
+      "开始实施"
+    ]
+  },
+  {
+    "name": "crack down on",
+    "trans": [
+      "严厉打击",
+      "整治"
+    ]
+  },
+  {
+    "name": "safeguard civil liberties",
+    "trans": [
+      "捍卫公民自由"
+    ]
+  },
+  {
+    "name": "mixed feelings",
+    "trans": [
+      "复杂的心情",
+      "百感交集"
+    ],
+    "usphone": "mɪkst ˈfiːlɪŋz",
+    "ukphone": "mɪkst ˈfiːlɪŋz"
+  },
+  {
+    "name": "deep gratitude",
+    "trans": [
+      "深切的感激"
+    ],
+    "usphone": "diːp ˈɡrætɪtuːd",
+    "ukphone": "diːp ˈɡrætɪtjuːd"
+  },
+  {
+    "name": "heartfelt apology",
+    "trans": [
+      "诚挚的道歉"
+    ],
+    "usphone": "ˈhɑːrtfelt əˈpɑːlədʒi",
+    "ukphone": "ˈhɑːtfelt əˈpɒlədʒi"
+  },
+  {
+    "name": "genuine concern",
+    "trans": [
+      "真诚的关心",
+      "切实的担忧"
+    ],
+    "usphone": "ˈdʒenjuɪn kənˈsɜːrn",
+    "ukphone": "ˈdʒenjuɪn kənˈsɜːn"
+  },
+  {
+    "name": "mutual respect",
+    "trans": [
+      "相互尊重"
+    ],
+    "usphone": "ˈmjuːtʃuəl rɪˈspekt",
+    "ukphone": "ˈmjuːtʃuəl rɪˈspekt"
+  },
+  {
+    "name": "lasting impression",
+    "trans": [
+      "持久的印象",
+      "深刻印象"
+    ],
+    "usphone": "ˈlæstɪŋ ɪmˈpreʃn",
+    "ukphone": "ˈlɑːstɪŋ ɪmˈpreʃn"
+  },
+  {
+    "name": "positive outlook",
+    "trans": [
+      "乐观的态度",
+      "积极的人生观"
+    ],
+    "usphone": "ˈpɑːzətɪv ˈaʊtlʊk",
+    "ukphone": "ˈpɒzətɪv ˈaʊtlʊk"
+  },
+  {
+    "name": "dismissive attitude",
+    "trans": [
+      "轻蔑的态度",
+      "不屑一顾的态度"
+    ],
+    "usphone": "dɪsˈmɪsɪv ˈætɪtuːd",
+    "ukphone": "dɪsˈmɪsɪv ˈætɪtjuːd"
+  },
+  {
+    "name": "bitter disappointment",
+    "trans": [
+      "极度失望"
+    ],
+    "usphone": "ˈbɪtər ˌdɪsəˈpɔɪntmənt",
+    "ukphone": "ˈbɪtə ˌdɪsəˈpɔɪntmənt"
+  },
+  {
+    "name": "righteous indignation",
+    "trans": [
+      "义愤"
+    ],
+    "usphone": "ˈraɪtʃəs ˌɪndɪɡˈneɪʃn",
+    "ukphone": "ˈraɪtʃəs ˌɪndɪɡˈneɪʃn"
+  },
+  {
+    "name": "quiet confidence",
+    "trans": [
+      "从容的自信"
+    ],
+    "usphone": "ˈkwaɪət ˈkɑːnfɪdəns",
+    "ukphone": "ˈkwaɪət ˈkɒnfɪdəns"
+  },
+  {
+    "name": "emotional support",
+    "trans": [
+      "情感支持"
+    ],
+    "usphone": "ɪˈmoʊʃənl səˈpɔːrt",
+    "ukphone": "ɪˈməʊʃənl səˈpɔːt"
+  },
+  {
+    "name": "strained relationship",
+    "trans": [
+      "紧张的关系"
+    ],
+    "usphone": "streɪnd rɪˈleɪʃnʃɪp",
+    "ukphone": "streɪnd rɪˈleɪʃnʃɪp"
+  },
+  {
+    "name": "tactful reminder",
+    "trans": [
+      "委婉的提醒"
+    ],
+    "usphone": "ˈtæktfl rɪˈmaɪndər",
+    "ukphone": "ˈtæktfl rɪˈmaɪndə"
+  },
+  {
+    "name": "backhanded compliment",
+    "trans": [
+      "明褒暗贬的话"
+    ],
+    "usphone": "ˈbækhændɪd ˈkɑːmplɪmənt",
+    "ukphone": "ˌbækˈhændɪd ˈkɒmplɪmənt"
+  },
+  {
+    "name": "harbor resentment",
+    "trans": [
+      "心怀怨恨"
+    ],
+    "usphone": "ˈhɑːrbər rɪˈzentmənt",
+    "ukphone": "ˈhɑːbə rɪˈzentmənt"
+  },
+  {
+    "name": "express sympathy",
+    "trans": [
+      "表示同情",
+      "表示慰问"
+    ],
+    "usphone": "ɪkˈspres ˈsɪmpəθi",
+    "ukphone": "ɪkˈspres ˈsɪmpəθi"
+  },
+  {
+    "name": "arouse suspicion",
+    "trans": [
+      "引起怀疑"
+    ],
+    "usphone": "əˈraʊz səˈspɪʃn",
+    "ukphone": "əˈraʊz səˈspɪʃn"
+  },
+  {
+    "name": "ease tensions",
+    "trans": [
+      "缓和紧张局势",
+      "缓解矛盾"
+    ],
+    "usphone": "iːz ˈtenʃnz",
+    "ukphone": "iːz ˈtenʃnz"
+  },
+  {
+    "name": "earn trust",
+    "trans": [
+      "赢得信任"
+    ],
+    "usphone": "ɜːrn trʌst",
+    "ukphone": "ɜːn trʌst"
+  },
+  {
+    "name": "betray confidence",
+    "trans": [
+      "辜负信任",
+      "泄露秘密"
+    ],
+    "usphone": "bɪˈtreɪ ˈkɑːnfɪdəns",
+    "ukphone": "bɪˈtreɪ ˈkɒnfɪdəns"
+  },
+  {
+    "name": "vent frustration",
+    "trans": [
+      "发泄不满",
+      "宣泄沮丧情绪"
+    ],
+    "usphone": "vent frʌˈstreɪʃn",
+    "ukphone": "vent frʌˈstreɪʃn"
+  },
+  {
+    "name": "suppress anger",
+    "trans": [
+      "压抑怒火"
+    ],
+    "usphone": "səˈpres ˈæŋɡər",
+    "ukphone": "səˈpres ˈæŋɡə"
+  },
+  {
+    "name": "overcome shyness",
+    "trans": [
+      "克服害羞"
+    ],
+    "usphone": "ˌoʊvərˈkʌm ˈʃaɪnəs",
+    "ukphone": "ˌəʊvəˈkʌm ˈʃaɪnəs"
+  },
+  {
+    "name": "hurt feelings",
+    "trans": [
+      "伤害感情"
+    ],
+    "usphone": "hɜːrt ˈfiːlɪŋz",
+    "ukphone": "hɜːt ˈfiːlɪŋz"
+  },
+  {
+    "name": "take offense",
+    "trans": [
+      "生气",
+      "感到被冒犯"
+    ],
+    "usphone": "teɪk əˈfens",
+    "ukphone": "teɪk əˈfens"
+  },
+  {
+    "name": "bear a grudge",
+    "trans": [
+      "怀恨在心",
+      "记仇"
+    ]
+  },
+  {
+    "name": "lose your temper",
+    "trans": [
+      "发脾气"
+    ]
+  },
+  {
+    "name": "keep your composure",
+    "trans": [
+      "保持镇定"
+    ]
+  },
+  {
+    "name": "give the cold shoulder",
+    "trans": [
+      "冷落",
+      "故意冷淡对待"
+    ]
+  },
+  {
+    "name": "break the ice",
+    "trans": [
+      "打破僵局",
+      "活跃气氛"
+    ]
+  },
+  {
+    "name": "clear the air",
+    "trans": [
+      "消除误会",
+      "化解紧张气氛"
+    ]
+  },
+  {
+    "name": "read the room",
+    "trans": [
+      "察言观色",
+      "看清场合气氛"
+    ]
+  },
+  {
+    "name": "strike a chord",
+    "trans": [
+      "引起共鸣"
+    ]
+  },
+  {
+    "name": "on good terms",
+    "trans": [
+      "关系融洽"
+    ]
+  },
+  {
+    "name": "see eye to eye",
+    "trans": [
+      "看法一致"
+    ]
+  },
+  {
+    "name": "get on my nerves",
+    "trans": [
+      "让我心烦"
+    ]
+  },
+  {
+    "name": "benefit of the doubt",
+    "trans": [
+      "姑且相信",
+      "善意的推定"
+    ]
+  },
+  {
+    "name": "take something to heart",
+    "trans": [
+      "对某事耿耿于怀",
+      "认真对待某事"
+    ]
+  },
+  {
+    "name": "burst into tears",
+    "trans": [
+      "突然大哭"
+    ]
+  },
+  {
+    "name": "a sigh of relief",
+    "trans": [
+      "如释重负地松一口气"
+    ]
+  },
+  {
+    "name": "with open arms",
+    "trans": [
+      "热情地欢迎",
+      "欣然接受"
+    ]
+  },
+  {
+    "name": "quality assurance",
+    "trans": [
+      "质量保证"
+    ],
+    "usphone": "ˈkwɑːləti əˈʃʊrəns",
+    "ukphone": "ˈkwɒləti əˈʃʊərəns"
+  },
+  {
+    "name": "quality control",
+    "trans": [
+      "质量控制",
+      "质检"
+    ],
+    "usphone": "ˈkwɑːləti kənˈtroʊl",
+    "ukphone": "ˈkwɒləti kənˈtrəʊl"
+  },
+  {
+    "name": "meet the standards",
+    "trans": [
+      "达到标准"
+    ]
+  },
+  {
+    "name": "set a benchmark",
+    "trans": [
+      "树立标杆",
+      "设定基准"
+    ]
+  },
+  {
+    "name": "raise the bar",
+    "trans": [
+      "提高标准",
+      "抬高门槛"
+    ]
+  },
+  {
+    "name": "up to par",
+    "trans": [
+      "达到应有水平",
+      "合格"
+    ]
+  },
+  {
+    "name": "industry standard",
+    "trans": [
+      "行业标准"
+    ],
+    "usphone": "ˈɪndəstri ˈstændərd",
+    "ukphone": "ˈɪndəstri ˈstændəd"
+  },
+  {
+    "name": "stringent requirements",
+    "trans": [
+      "严格的要求"
+    ],
+    "usphone": "ˈstrɪndʒənt rɪˈkwaɪərmənts",
+    "ukphone": "ˈstrɪndʒənt rɪˈkwaɪəmənts"
+  },
+  {
+    "name": "rigorous testing",
+    "trans": [
+      "严格测试"
+    ],
+    "usphone": "ˈrɪɡərəs ˈtestɪŋ",
+    "ukphone": "ˈrɪɡərəs ˈtestɪŋ"
+  },
+  {
+    "name": "strict compliance",
+    "trans": [
+      "严格遵守"
+    ],
+    "usphone": "strɪkt kəmˈplaɪəns",
+    "ukphone": "strɪkt kəmˈplaɪəns"
+  },
+  {
+    "name": "adhere to guidelines",
+    "trans": [
+      "遵循准则"
+    ]
+  },
+  {
+    "name": "uphold standards",
+    "trans": [
+      "坚持标准",
+      "维护标准"
+    ],
+    "usphone": "ʌpˈhoʊld ˈstændərdz",
+    "ukphone": "ʌpˈhəʊld ˈstændədz"
+  },
+  {
+    "name": "consistent quality",
+    "trans": [
+      "稳定的质量"
+    ],
+    "usphone": "kənˈsɪstənt ˈkwɑːləti",
+    "ukphone": "kənˈsɪstənt ˈkwɒləti"
+  },
+  {
+    "name": "superior quality",
+    "trans": [
+      "卓越品质"
+    ],
+    "usphone": "suːˈpɪriər ˈkwɑːləti",
+    "ukphone": "suːˈpɪəriə ˈkwɒləti"
+  },
+  {
+    "name": "attention to detail",
+    "trans": [
+      "注重细节"
+    ]
+  },
+  {
+    "name": "quality over quantity",
+    "trans": [
+      "重质不重量"
+    ]
+  },
+  {
+    "name": "improve efficiency",
+    "trans": [
+      "提高效率"
+    ],
+    "usphone": "ɪmˈpruːv ɪˈfɪʃənsi",
+    "ukphone": "ɪmˈpruːv ɪˈfɪʃənsi"
+  },
+  {
+    "name": "maximize output",
+    "trans": [
+      "使产出最大化"
+    ],
+    "usphone": "ˈmæksɪmaɪz ˈaʊtpʊt",
+    "ukphone": "ˈmæksɪmaɪz ˈaʊtpʊt"
+  },
+  {
+    "name": "minimize waste",
+    "trans": [
+      "尽量减少浪费"
+    ],
+    "usphone": "ˈmɪnɪmaɪz weɪst",
+    "ukphone": "ˈmɪnɪmaɪz weɪst"
+  },
+  {
+    "name": "streamline processes",
+    "trans": [
+      "简化流程",
+      "精简流程"
+    ],
+    "usphone": "ˈstriːmlaɪn ˈprɑːsesɪz",
+    "ukphone": "ˈstriːmlaɪn ˈprəʊsesɪz"
+  },
+  {
+    "name": "optimize performance",
+    "trans": [
+      "优化性能"
+    ],
+    "usphone": "ˈɑːptɪmaɪz pərˈfɔːrməns",
+    "ukphone": "ˈɒptɪmaɪz pəˈfɔːməns"
+  },
+  {
+    "name": "peak performance",
+    "trans": [
+      "最佳性能",
+      "巅峰状态"
+    ],
+    "usphone": "piːk pərˈfɔːrməns",
+    "ukphone": "piːk pəˈfɔːməns"
+  },
+  {
+    "name": "cost-effective solution",
+    "trans": [
+      "高性价比的方案"
+    ],
+    "usphone": "ˌkɔːst ɪˈfektɪv səˈluːʃən",
+    "ukphone": "ˌkɒst ɪˈfektɪv səˈluːʃən"
+  },
+  {
+    "name": "value for money",
+    "trans": [
+      "物有所值",
+      "性价比"
+    ]
+  },
+  {
+    "name": "turnaround time",
+    "trans": [
+      "周转时间",
+      "处理时长"
+    ],
+    "usphone": "ˈtɜːrnəraʊnd taɪm",
+    "ukphone": "ˈtɜːnəraʊnd taɪm"
+  },
+  {
+    "name": "eliminate bottlenecks",
+    "trans": [
+      "消除瓶颈"
+    ],
+    "usphone": "ɪˈlɪmɪneɪt ˈbɑːtəlneks",
+    "ukphone": "ɪˈlɪmɪneɪt ˈbɒtəlneks"
+  },
+  {
+    "name": "run smoothly",
+    "trans": [
+      "运转顺畅"
+    ],
+    "usphone": "rʌn ˈsmuːðli",
+    "ukphone": "rʌn ˈsmuːðli"
+  },
+  {
+    "name": "in working order",
+    "trans": [
+      "运转正常",
+      "状况良好"
+    ]
+  },
+  {
+    "name": "proven track record",
+    "trans": [
+      "经过验证的业绩记录"
+    ]
+  },
+  {
+    "name": "highly reliable",
+    "trans": [
+      "高度可靠的"
+    ],
+    "usphone": "ˈhaɪli rɪˈlaɪəbəl",
+    "ukphone": "ˈhaɪli rɪˈlaɪəbəl"
+  },
+  {
+    "name": "built to last",
+    "trans": [
+      "经久耐用"
+    ]
+  },
+  {
+    "name": "wear and tear",
+    "trans": [
+      "磨损",
+      "损耗"
+    ]
+  },
+  {
+    "name": "routine maintenance",
+    "trans": [
+      "例行维护"
+    ],
+    "usphone": "ruːˈtiːn ˈmeɪntənəns",
+    "ukphone": "ruːˈtiːn ˈmeɪntənəns"
+  },
+  {
+    "name": "prone to errors",
+    "trans": [
+      "容易出错"
+    ]
+  },
+  {
+    "name": "rectify defects",
+    "trans": [
+      "修复缺陷"
+    ],
+    "usphone": "ˈrektɪfaɪ ˈdiːfekts",
+    "ukphone": "ˈrektɪfaɪ ˈdiːfekts"
+  },
+  {
+    "name": "product recall",
+    "trans": [
+      "产品召回"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈriːkɔːl",
+    "ukphone": "ˈprɒdʌkt ˈriːkɔːl"
+  },
+  {
+    "name": "thorough inspection",
+    "trans": [
+      "彻底检查"
+    ],
+    "usphone": "ˈθɜːroʊ ɪnˈspekʃən",
+    "ukphone": "ˈθʌrə ɪnˈspekʃən"
+  },
+  {
+    "name": "continuous improvement",
+    "trans": [
+      "持续改进"
+    ],
+    "usphone": "kənˈtɪnjuəs ɪmˈpruːvmənt",
+    "ukphone": "kənˈtɪnjuəs ɪmˈpruːvmənt"
+  },
+  {
+    "name": "best practice",
+    "trans": [
+      "最佳实践"
+    ],
+    "usphone": "best ˈpræktɪs",
+    "ukphone": "best ˈpræktɪs"
+  },
+  {
+    "name": "adapt to change",
+    "trans": [
+      "适应变化"
+    ]
+  },
+  {
+    "name": "embrace change",
+    "trans": [
+      "欣然接受变化",
+      "拥抱变革"
+    ],
+    "usphone": "ɪmˈbreɪs tʃeɪndʒ",
+    "ukphone": "ɪmˈbreɪs tʃeɪndʒ"
+  },
+  {
+    "name": "resist change",
+    "trans": [
+      "抵制变革"
+    ],
+    "usphone": "rɪˈzɪst tʃeɪndʒ",
+    "ukphone": "rɪˈzɪst tʃeɪndʒ"
+  },
+  {
+    "name": "bring about change",
+    "trans": [
+      "带来改变",
+      "促成变革"
+    ]
+  },
+  {
+    "name": "undergo a transformation",
+    "trans": [
+      "经历转型",
+      "发生巨变"
+    ]
+  },
+  {
+    "name": "radical change",
+    "trans": [
+      "根本性变革",
+      "剧变"
+    ],
+    "usphone": "ˈrædɪkəl tʃeɪndʒ",
+    "ukphone": "ˈrædɪkəl tʃeɪndʒ"
+  },
+  {
+    "name": "gradual shift",
+    "trans": [
+      "逐步转变"
+    ],
+    "usphone": "ˈɡrædʒuəl ʃɪft",
+    "ukphone": "ˈɡrædʒuəl ʃɪft"
+  },
+  {
+    "name": "sweeping reforms",
+    "trans": [
+      "全面改革"
+    ],
+    "usphone": "ˈswiːpɪŋ rɪˈfɔːrmz",
+    "ukphone": "ˈswiːpɪŋ rɪˈfɔːmz"
+  },
+  {
+    "name": "seismic shift",
+    "trans": [
+      "翻天覆地的变化"
+    ],
+    "usphone": "ˈsaɪzmɪk ʃɪft",
+    "ukphone": "ˈsaɪzmɪk ʃɪft"
+  },
+  {
+    "name": "paradigm shift",
+    "trans": [
+      "范式转变"
+    ],
+    "usphone": "ˈpærədaɪm ʃɪft",
+    "ukphone": "ˈpærədaɪm ʃɪft"
+  },
+  {
+    "name": "turning point",
+    "trans": [
+      "转折点"
+    ],
+    "usphone": "ˈtɜːrnɪŋ pɔɪnt",
+    "ukphone": "ˈtɜːnɪŋ pɔɪnt"
+  },
+  {
+    "name": "tipping point",
+    "trans": [
+      "临界点",
+      "引爆点"
+    ],
+    "usphone": "ˈtɪpɪŋ pɔɪnt",
+    "ukphone": "ˈtɪpɪŋ pɔɪnt"
+  },
+  {
+    "name": "gather momentum",
+    "trans": [
+      "势头增强"
+    ],
+    "usphone": "ˈɡæðər moʊˈmentəm",
+    "ukphone": "ˈɡæðə məˈmentəm"
+  },
+  {
+    "name": "in a state of flux",
+    "trans": [
+      "处于不断变化之中"
+    ]
+  },
+  {
+    "name": "face uncertainty",
+    "trans": [
+      "面临不确定性"
+    ],
+    "usphone": "feɪs ʌnˈsɜːrtənti",
+    "ukphone": "feɪs ʌnˈsɜːtənti"
+  },
+  {
+    "name": "mounting uncertainty",
+    "trans": [
+      "日益增加的不确定性"
+    ],
+    "usphone": "ˈmaʊntɪŋ ʌnˈsɜːrtənti",
+    "ukphone": "ˈmaʊntɪŋ ʌnˈsɜːtənti"
+  },
+  {
+    "name": "cope with uncertainty",
+    "trans": [
+      "应对不确定性"
+    ]
+  },
+  {
+    "name": "shrouded in uncertainty",
+    "trans": [
+      "前景未明",
+      "笼罩在不确定性中"
+    ]
+  },
+  {
+    "name": "hang in the balance",
+    "trans": [
+      "悬而未决"
+    ]
+  },
+  {
+    "name": "up in the air",
+    "trans": [
+      "尚未确定"
+    ]
+  },
+  {
+    "name": "remain to be seen",
+    "trans": [
+      "尚待观察"
+    ]
+  },
+  {
+    "name": "unpredictable outcome",
+    "trans": [
+      "难以预料的结果"
+    ],
+    "usphone": "ˌʌnprɪˈdɪktəbəl ˈaʊtkʌm",
+    "ukphone": "ˌʌnprɪˈdɪktəbəl ˈaʊtkʌm"
+  },
+  {
+    "name": "volatile market",
+    "trans": [
+      "动荡的市场"
+    ],
+    "usphone": "ˈvɑːlətəl ˈmɑːrkɪt",
+    "ukphone": "ˈvɒlətaɪl ˈmɑːkɪt"
+  },
+  {
+    "name": "wild fluctuations",
+    "trans": [
+      "剧烈波动"
+    ],
+    "usphone": "waɪld ˌflʌktʃuˈeɪʃənz",
+    "ukphone": "waɪld ˌflʌktʃuˈeɪʃənz"
+  },
+  {
+    "name": "ride out the crisis",
+    "trans": [
+      "安然度过危机"
+    ]
+  },
+  {
+    "name": "adjust your expectations",
+    "trans": [
+      "调整预期"
+    ]
+  },
+  {
+    "name": "change course",
+    "trans": [
+      "改变方向",
+      "改变方针"
+    ],
+    "usphone": "tʃeɪndʒ kɔːrs",
+    "ukphone": "tʃeɪndʒ kɔːs"
+  },
+  {
+    "name": "shift gears",
+    "trans": [
+      "换挡",
+      "转变做法"
+    ],
+    "usphone": "ʃɪft ɡɪrz",
+    "ukphone": "ʃɪft ɡɪəz"
+  },
+  {
+    "name": "fall behind the times",
+    "trans": [
+      "落后于时代"
+    ]
+  },
+  {
+    "name": "get used to",
+    "trans": [
+      "习惯于"
+    ]
+  },
+  {
+    "name": "come to terms with",
+    "trans": [
+      "接受现实",
+      "与之和解"
+    ]
+  },
+  {
+    "name": "make the transition",
+    "trans": [
+      "完成过渡",
+      "实现转型"
+    ]
+  },
+  {
+    "name": "smooth transition",
+    "trans": [
+      "平稳过渡"
+    ],
+    "usphone": "smuːð trænˈzɪʃən",
+    "ukphone": "smuːð trænˈzɪʃən"
+  },
+  {
+    "name": "highly adaptable",
+    "trans": [
+      "适应力很强的"
+    ],
+    "usphone": "ˈhaɪli əˈdæptəbəl",
+    "ukphone": "ˈhaɪli əˈdæptəbəl"
+  },
+  {
+    "name": "build resilience",
+    "trans": [
+      "增强韧性"
+    ],
+    "usphone": "bɪld rɪˈzɪliəns",
+    "ukphone": "bɪld rɪˈzɪliəns"
+  },
+  {
+    "name": "flexible approach",
+    "trans": [
+      "灵活的方法"
+    ],
+    "usphone": "ˈfleksəbəl əˈproʊtʃ",
+    "ukphone": "ˈfleksəbəl əˈprəʊtʃ"
+  },
+  {
+    "name": "hedge against risk",
+    "trans": [
+      "对冲风险",
+      "防范风险"
+    ]
+  },
+  {
+    "name": "play it by ear",
+    "trans": [
+      "见机行事"
+    ]
+  },
+  {
+    "name": "take it in stride",
+    "trans": [
+      "从容应对"
+    ]
+  },
+  {
+    "name": "make headway",
+    "trans": [
+      "取得进展"
+    ],
+    "usphone": "meɪk ˈhɛdˌweɪ",
+    "ukphone": "meɪk ˈhedweɪ"
+  },
+  {
+    "name": "make amends",
+    "trans": [
+      "赔罪；弥补过失"
+    ],
+    "usphone": "meɪk əˈmɛndz",
+    "ukphone": "meɪk əˈmendz"
+  },
+  {
+    "name": "make a concerted effort",
+    "trans": [
+      "齐心协力；做出一致努力"
+    ]
+  },
+  {
+    "name": "make a compelling case",
+    "trans": [
+      "提出有说服力的理由"
+    ]
+  },
+  {
+    "name": "make provision for",
+    "trans": [
+      "为……做好准备"
+    ]
+  },
+  {
+    "name": "make allowances for",
+    "trans": [
+      "体谅；考虑到"
+    ]
+  },
+  {
+    "name": "make inroads into",
+    "trans": [
+      "打入；在……取得进展"
+    ]
+  },
+  {
+    "name": "make a distinction",
+    "trans": [
+      "加以区分"
+    ]
+  },
+  {
+    "name": "take precedence",
+    "trans": [
+      "优先；处于首位"
+    ],
+    "usphone": "teɪk ˈprɛsədəns",
+    "ukphone": "teɪk ˈpresɪdəns"
+  },
+  {
+    "name": "take effect",
+    "trans": [
+      "生效；见效"
+    ],
+    "usphone": "teɪk ɪˈfɛkt",
+    "ukphone": "teɪk ɪˈfekt"
+  },
+  {
+    "name": "take action",
+    "trans": [
+      "采取行动"
+    ],
+    "usphone": "teɪk ˈækʃən",
+    "ukphone": "teɪk ˈækʃn"
+  },
+  {
+    "name": "take charge",
+    "trans": [
+      "掌管；负责"
+    ],
+    "usphone": "teɪk tʃɑrdʒ",
+    "ukphone": "teɪk tʃɑːdʒ"
+  },
+  {
+    "name": "take stock of",
+    "trans": [
+      "评估；盘点"
+    ]
+  },
+  {
+    "name": "take a toll on",
+    "trans": [
+      "对……造成损害"
+    ]
+  },
+  {
+    "name": "take issue with",
+    "trans": [
+      "对……提出异议"
+    ]
+  },
+  {
+    "name": "take a firm stance",
+    "trans": [
+      "采取坚定立场"
+    ]
+  },
+  {
+    "name": "pose risks",
+    "trans": [
+      "带来风险"
+    ],
+    "usphone": "poʊz rɪsks",
+    "ukphone": "pəʊz rɪsks"
+  },
+  {
+    "name": "pose a dilemma",
+    "trans": [
+      "造成两难困境"
+    ]
+  },
+  {
+    "name": "pose a hazard",
+    "trans": [
+      "构成危害"
+    ]
+  },
+  {
+    "name": "pose a question",
+    "trans": [
+      "提出问题"
+    ]
+  },
+  {
+    "name": "pose an obstacle",
+    "trans": [
+      "构成障碍"
+    ]
+  },
+  {
+    "name": "draw conclusions",
+    "trans": [
+      "得出结论"
+    ],
+    "usphone": "drɔ kənˈkluʒənz",
+    "ukphone": "drɔː kənˈkluːʒnz"
+  },
+  {
+    "name": "draw attention to",
+    "trans": [
+      "引起对……的注意"
+    ]
+  },
+  {
+    "name": "draw a parallel",
+    "trans": [
+      "进行类比；指出相似之处"
+    ]
+  },
+  {
+    "name": "draw on experience",
+    "trans": [
+      "借鉴经验"
+    ]
+  },
+  {
+    "name": "draw criticism",
+    "trans": [
+      "招致批评"
+    ],
+    "usphone": "drɔ ˈkrɪtəˌsɪzəm",
+    "ukphone": "drɔː ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "draw inspiration from",
+    "trans": [
+      "从……中汲取灵感"
+    ]
+  },
+  {
+    "name": "draw the line",
+    "trans": [
+      "划定界限"
+    ]
+  },
+  {
+    "name": "raise concerns",
+    "trans": [
+      "引发担忧；提出顾虑"
+    ],
+    "usphone": "reɪz kənˈsɜrnz",
+    "ukphone": "reɪz kənˈsɜːnz"
+  },
+  {
+    "name": "raise funds",
+    "trans": [
+      "筹集资金"
+    ],
+    "usphone": "reɪz fʌndz",
+    "ukphone": "reɪz fʌndz"
+  },
+  {
+    "name": "raise objections",
+    "trans": [
+      "提出反对意见"
+    ],
+    "usphone": "reɪz əbˈdʒɛkʃənz",
+    "ukphone": "reɪz əbˈdʒekʃnz"
+  },
+  {
+    "name": "raise eyebrows",
+    "trans": [
+      "令人侧目；引起惊讶"
+    ],
+    "usphone": "reɪz ˈaɪˌbraʊz",
+    "ukphone": "reɪz ˈaɪbraʊz"
+  },
+  {
+    "name": "yield dividends",
+    "trans": [
+      "带来回报"
+    ],
+    "usphone": "jild ˈdɪvəˌdɛndz",
+    "ukphone": "jiːld ˈdɪvɪdendz"
+  },
+  {
+    "name": "yield insights",
+    "trans": [
+      "带来深刻见解"
+    ],
+    "usphone": "jild ˈɪnˌsaɪts",
+    "ukphone": "jiːld ˈɪnsaɪts"
+  },
+  {
+    "name": "yield to pressure",
+    "trans": [
+      "屈服于压力"
+    ]
+  },
+  {
+    "name": "yield a profit",
+    "trans": [
+      "产生利润"
+    ]
+  },
+  {
+    "name": "deeply rooted",
+    "trans": [
+      "根深蒂固的"
+    ],
+    "usphone": "ˈdiːpli ˈruːtɪd",
+    "ukphone": "ˈdiːpli ˈruːtɪd"
+  },
+  {
+    "name": "keenly aware",
+    "trans": [
+      "敏锐地意识到的",
+      "深知的"
+    ],
+    "usphone": "ˈkiːnli əˈwer",
+    "ukphone": "ˈkiːnli əˈweə"
+  },
+  {
+    "name": "utterly ridiculous",
+    "trans": [
+      "荒唐至极的"
+    ],
+    "usphone": "ˈʌtərli rɪˈdɪkjələs",
+    "ukphone": "ˈʌtəli rɪˈdɪkjələs"
+  },
+  {
+    "name": "highly unlikely",
+    "trans": [
+      "极不可能的"
+    ],
+    "usphone": "ˈhaɪli ʌnˈlaɪkli",
+    "ukphone": "ˈhaɪli ʌnˈlaɪkli"
+  },
+  {
+    "name": "bitterly disappointed",
+    "trans": [
+      "极度失望的"
+    ],
+    "usphone": "ˈbɪtərli ˌdɪsəˈpɔɪntɪd",
+    "ukphone": "ˈbɪtəli ˌdɪsəˈpɔɪntɪd"
+  },
+  {
+    "name": "painfully obvious",
+    "trans": [
+      "明显得令人难堪的"
+    ],
+    "usphone": "ˈpeɪnfəli ˈɑːbviəs",
+    "ukphone": "ˈpeɪnfəli ˈɒbviəs"
+  },
+  {
+    "name": "fiercely competitive",
+    "trans": [
+      "竞争异常激烈的"
+    ],
+    "usphone": "ˈfɪrsli kəmˈpetətɪv",
+    "ukphone": "ˈfɪəsli kəmˈpetətɪv"
+  },
+  {
+    "name": "vitally important",
+    "trans": [
+      "至关重要的"
+    ],
+    "usphone": "ˈvaɪtəli ɪmˈpɔːrtənt",
+    "ukphone": "ˈvaɪtəli ɪmˈpɔːtənt"
+  },
+  {
+    "name": "perfectly capable",
+    "trans": [
+      "完全有能力的"
+    ],
+    "usphone": "ˈpɜːrfɪktli ˈkeɪpəbəl",
+    "ukphone": "ˈpɜːfɪktli ˈkeɪpəbl"
+  },
+  {
+    "name": "fully committed",
+    "trans": [
+      "全力投入的"
+    ],
+    "usphone": "ˈfʊli kəˈmɪtɪd",
+    "ukphone": "ˈfʊli kəˈmɪtɪd"
+  },
+  {
+    "name": "strongly opposed",
+    "trans": [
+      "强烈反对的"
+    ],
+    "usphone": "ˈstrɔːŋli əˈpoʊzd",
+    "ukphone": "ˈstrɒŋli əˈpəʊzd"
+  },
+  {
+    "name": "widely available",
+    "trans": [
+      "普遍可获得的"
+    ],
+    "usphone": "ˈwaɪdli əˈveɪləbəl",
+    "ukphone": "ˈwaɪdli əˈveɪləbl"
+  },
+  {
+    "name": "readily accessible",
+    "trans": [
+      "易于获取的",
+      "方便到达的"
+    ],
+    "usphone": "ˈredɪli əkˈsesəbəl",
+    "ukphone": "ˈredɪli əkˈsesəbl"
+  },
+  {
+    "name": "blissfully unaware",
+    "trans": [
+      "浑然不觉而自在的"
+    ],
+    "usphone": "ˈblɪsfəli ˌʌnəˈwer",
+    "ukphone": "ˈblɪsfəli ˌʌnəˈweə"
+  },
+  {
+    "name": "acutely conscious",
+    "trans": [
+      "强烈意识到的"
+    ],
+    "usphone": "əˈkjuːtli ˈkɑːnʃəs",
+    "ukphone": "əˈkjuːtli ˈkɒnʃəs"
+  },
+  {
+    "name": "wildly inaccurate",
+    "trans": [
+      "严重失实的"
+    ],
+    "usphone": "ˈwaɪldli ɪnˈækjərət",
+    "ukphone": "ˈwaɪldli ɪnˈækjərət"
+  },
+  {
+    "name": "hugely popular",
+    "trans": [
+      "大受欢迎的"
+    ],
+    "usphone": "ˈhjuːdʒli ˈpɑːpjələr",
+    "ukphone": "ˈhjuːdʒli ˈpɒpjələ"
+  },
+  {
+    "name": "immensely grateful",
+    "trans": [
+      "万分感激的"
+    ],
+    "usphone": "ɪˈmensli ˈɡreɪtfəl",
+    "ukphone": "ɪˈmensli ˈɡreɪtfəl"
+  },
+  {
+    "name": "thoroughly enjoyable",
+    "trans": [
+      "非常愉快的"
+    ],
+    "usphone": "ˈθɜːroʊli ɪnˈdʒɔɪəbəl",
+    "ukphone": "ˈθʌrəli ɪnˈdʒɔɪəbl"
+  },
+  {
+    "name": "entirely appropriate",
+    "trans": [
+      "完全恰当的"
+    ],
+    "usphone": "ɪnˈtaɪərli əˈproʊpriət",
+    "ukphone": "ɪnˈtaɪəli əˈprəʊpriət"
+  },
+  {
+    "name": "wholly inadequate",
+    "trans": [
+      "完全不足的"
+    ],
+    "usphone": "ˈhoʊlli ɪnˈædɪkwət",
+    "ukphone": "ˈhəʊlli ɪnˈædɪkwət"
+  },
+  {
+    "name": "grossly unfair",
+    "trans": [
+      "极不公平的"
+    ],
+    "usphone": "ˈɡroʊsli ˌʌnˈfer",
+    "ukphone": "ˈɡrəʊsli ˌʌnˈfeə"
+  },
+  {
+    "name": "seriously flawed",
+    "trans": [
+      "存在严重缺陷的"
+    ],
+    "usphone": "ˈsɪriəsli flɔːd",
+    "ukphone": "ˈsɪəriəsli flɔːd"
+  },
+  {
+    "name": "sorely needed",
+    "trans": [
+      "迫切需要的"
+    ],
+    "usphone": "ˈsɔːrli ˈniːdɪd",
+    "ukphone": "ˈsɔːli ˈniːdɪd"
+  },
+  {
+    "name": "desperately short",
+    "trans": [
+      "极度短缺的"
+    ],
+    "usphone": "ˈdespərətli ʃɔːrt",
+    "ukphone": "ˈdespərətli ʃɔːt"
+  },
+  {
+    "name": "notoriously difficult",
+    "trans": [
+      "出了名地难的"
+    ],
+    "usphone": "noʊˈtɔːriəsli ˈdɪfɪkəlt",
+    "ukphone": "nəʊˈtɔːriəsli ˈdɪfɪkəlt"
+  },
+  {
+    "name": "inextricably linked",
+    "trans": [
+      "密不可分的"
+    ],
+    "usphone": "ˌɪnɪkˈstrɪkəbli lɪŋkt",
+    "ukphone": "ˌɪnɪkˈstrɪkəbli lɪŋkt"
+  },
+  {
+    "name": "diametrically opposed",
+    "trans": [
+      "截然相反的"
+    ],
+    "usphone": "ˌdaɪəˈmetrɪkli əˈpoʊzd",
+    "ukphone": "ˌdaɪəˈmetrɪkli əˈpəʊzd"
+  },
+  {
+    "name": "eminently suitable",
+    "trans": [
+      "非常合适的"
+    ],
+    "usphone": "ˈemɪnəntli ˈsuːtəbəl",
+    "ukphone": "ˈemɪnəntli ˈsuːtəbl"
+  },
+  {
+    "name": "supremely confident",
+    "trans": [
+      "极其自信的"
+    ],
+    "usphone": "suːˈpriːmli ˈkɑːnfɪdənt",
+    "ukphone": "suːˈpriːmli ˈkɒnfɪdənt"
+  },
+  {
+    "name": "glaringly obvious",
+    "trans": [
+      "显而易见的"
+    ],
+    "usphone": "ˈɡlerɪŋli ˈɑːbviəs",
+    "ukphone": "ˈɡleərɪŋli ˈɒbviəs"
+  },
+  {
+    "name": "perilously close",
+    "trans": [
+      "危险地接近的"
+    ],
+    "usphone": "ˈperələsli kloʊs",
+    "ukphone": "ˈperələsli kləʊs"
+  },
+  {
+    "name": "staunchly loyal",
+    "trans": [
+      "忠心耿耿的"
+    ],
+    "usphone": "ˈstɔːntʃli ˈlɔɪəl",
+    "ukphone": "ˈstɔːntʃli ˈlɔɪəl"
+  },
+  {
+    "name": "profoundly moving",
+    "trans": [
+      "深深打动人心的"
+    ],
+    "usphone": "prəˈfaʊndli ˈmuːvɪŋ",
+    "ukphone": "prəˈfaʊndli ˈmuːvɪŋ"
+  },
+  {
+    "name": "remarkably resilient",
+    "trans": [
+      "韧性惊人的"
+    ],
+    "usphone": "rɪˈmɑːrkəbli rɪˈzɪliənt",
+    "ukphone": "rɪˈmɑːkəbli rɪˈzɪliənt"
+  },
+  {
+    "name": "strikingly similar",
+    "trans": [
+      "惊人地相似的"
+    ],
+    "usphone": "ˈstraɪkɪŋli ˈsɪmələr",
+    "ukphone": "ˈstraɪkɪŋli ˈsɪmələ"
+  },
+  {
+    "name": "vastly superior",
+    "trans": [
+      "远胜一筹的"
+    ],
+    "usphone": "ˈvæstli suːˈpɪriər",
+    "ukphone": "ˈvɑːstli suːˈpɪəriə"
+  },
+  {
+    "name": "ideally suited",
+    "trans": [
+      "非常适合的"
+    ],
+    "usphone": "aɪˈdiːəli ˈsuːtɪd",
+    "ukphone": "aɪˈdɪəli ˈsuːtɪd"
+  },
+  {
+    "name": "heavily dependent",
+    "trans": [
+      "严重依赖的"
+    ],
+    "usphone": "ˈhevɪli dɪˈpendənt",
+    "ukphone": "ˈhevɪli dɪˈpendənt"
+  },
+  {
+    "name": "blatantly obvious",
+    "trans": [
+      "明摆着的"
+    ],
+    "usphone": "ˈbleɪtəntli ˈɑːbviəs",
+    "ukphone": "ˈbleɪtəntli ˈɒbviəs"
+  },
+  {
+    "name": "hopelessly outdated",
+    "trans": [
+      "完全过时的"
+    ],
+    "usphone": "ˈhoʊpləsli ˌaʊtˈdeɪtɪd",
+    "ukphone": "ˈhəʊpləsli ˌaʊtˈdeɪtɪd"
+  },
+  {
+    "name": "downright dangerous",
+    "trans": [
+      "简直危险的"
+    ],
+    "usphone": "ˈdaʊnraɪt ˈdeɪndʒərəs",
+    "ukphone": "ˈdaʊnraɪt ˈdeɪndʒərəs"
+  },
+  {
+    "name": "fundamentally different",
+    "trans": [
+      "根本不同的"
+    ],
+    "usphone": "ˌfʌndəˈmentəli ˈdɪfrənt",
+    "ukphone": "ˌfʌndəˈmentəli ˈdɪfrənt"
+  },
+  {
+    "name": "exceedingly rare",
+    "trans": [
+      "极其罕见的"
+    ],
+    "usphone": "ɪkˈsiːdɪŋli rer",
+    "ukphone": "ɪkˈsiːdɪŋli reə"
+  },
+  {
+    "name": "genuinely interested",
+    "trans": [
+      "真正感兴趣的"
+    ],
+    "usphone": "ˈdʒenjuɪnli ˈɪntrəstɪd",
+    "ukphone": "ˈdʒenjuɪnli ˈɪntrəstɪd"
+  },
+  {
+    "name": "overarching goal",
+    "trans": [
+      "总体目标",
+      "首要目标"
+    ],
+    "usphone": "ˌoʊvərˈɑːrtʃɪŋ ɡoʊl",
+    "ukphone": "ˌəʊvərˈɑːtʃɪŋ ɡəʊl"
+  },
+  {
+    "name": "empirical research",
+    "trans": [
+      "实证研究"
+    ],
+    "usphone": "ɪmˈpɪrɪkəl ˈriːsɜːrtʃ",
+    "ukphone": "ɪmˈpɪrɪkəl rɪˈsɜːtʃ"
+  },
+  {
+    "name": "seminal work",
+    "trans": [
+      "开创性著作",
+      "奠基之作"
+    ],
+    "usphone": "ˈsemɪnəl wɜːrk",
+    "ukphone": "ˈsemɪnəl wɜːk"
+  },
+  {
+    "name": "growing body of literature",
+    "trans": [
+      "日益增多的文献"
+    ]
+  },
+  {
+    "name": "warrant further investigation",
+    "trans": [
+      "值得进一步研究"
+    ]
+  },
+  {
+    "name": "positive correlation",
+    "trans": [
+      "正相关"
+    ],
+    "usphone": "ˈpɑːzətɪv ˌkɔːrəˈleɪʃən",
+    "ukphone": "ˈpɒzətɪv ˌkɒrəˈleɪʃən"
+  },
+  {
+    "name": "causal relationship",
+    "trans": [
+      "因果关系"
+    ],
+    "usphone": "ˈkɔːzəl rɪˈleɪʃənʃɪp",
+    "ukphone": "ˈkɔːzəl rɪˈleɪʃənʃɪp"
+  },
+  {
+    "name": "underlying mechanism",
+    "trans": [
+      "潜在机制",
+      "内在机理"
+    ],
+    "usphone": "ˌʌndərˈlaɪɪŋ ˈmekənɪzəm",
+    "ukphone": "ˌʌndəˈlaɪɪŋ ˈmekənɪzəm"
+  },
+  {
+    "name": "salient feature",
+    "trans": [
+      "显著特征"
+    ],
+    "usphone": "ˈseɪliənt ˈfiːtʃər",
+    "ukphone": "ˈseɪliənt ˈfiːtʃə"
+  },
+  {
+    "name": "inherent limitations",
+    "trans": [
+      "固有局限"
+    ],
+    "usphone": "ɪnˈhɪrənt ˌlɪmɪˈteɪʃənz",
+    "ukphone": "ɪnˈhɪərənt ˌlɪmɪˈteɪʃənz"
+  },
+  {
+    "name": "pivotal role",
+    "trans": [
+      "关键作用"
+    ],
+    "usphone": "ˈpɪvətəl roʊl",
+    "ukphone": "ˈpɪvətəl rəʊl"
+  },
+  {
+    "name": "profound implications",
+    "trans": [
+      "深远影响"
+    ],
+    "usphone": "prəˈfaʊnd ˌɪmplɪˈkeɪʃənz",
+    "ukphone": "prəˈfaʊnd ˌɪmplɪˈkeɪʃənz"
+  },
+  {
+    "name": "nuanced understanding",
+    "trans": [
+      "细致入微的理解"
+    ],
+    "usphone": "ˈnuːɑːnst ˌʌndərˈstændɪŋ",
+    "ukphone": "ˈnjuːɑːnst ˌʌndəˈstændɪŋ"
+  },
+  {
+    "name": "comprehensive overview",
+    "trans": [
+      "全面概述"
+    ],
+    "usphone": "ˌkɑːmprɪˈhensɪv ˈoʊvərvjuː",
+    "ukphone": "ˌkɒmprɪˈhensɪv ˈəʊvəvjuː"
+  },
+  {
+    "name": "rigorous analysis",
+    "trans": [
+      "严谨的分析"
+    ],
+    "usphone": "ˈrɪɡərəs əˈnæləsɪs",
+    "ukphone": "ˈrɪɡərəs əˈnæləsɪs"
+  },
+  {
+    "name": "preliminary findings",
+    "trans": [
+      "初步研究结果"
+    ],
+    "usphone": "prɪˈlɪmɪneri ˈfaɪndɪŋz",
+    "ukphone": "prɪˈlɪmɪnəri ˈfaɪndɪŋz"
+  },
+  {
+    "name": "conflicting results",
+    "trans": [
+      "相互矛盾的结果"
+    ],
+    "usphone": "kənˈflɪktɪŋ rɪˈzʌlts",
+    "ukphone": "kənˈflɪktɪŋ rɪˈzʌlts"
+  },
+  {
+    "name": "prevailing view",
+    "trans": [
+      "主流观点"
+    ],
+    "usphone": "prɪˈveɪlɪŋ vjuː",
+    "ukphone": "prɪˈveɪlɪŋ vjuː"
+  },
+  {
+    "name": "widely acknowledged",
+    "trans": [
+      "得到广泛认可的"
+    ],
+    "usphone": "ˈwaɪdli əkˈnɑːlɪdʒd",
+    "ukphone": "ˈwaɪdli əkˈnɒlɪdʒd"
+  },
+  {
+    "name": "address a gap",
+    "trans": [
+      "填补空白",
+      "弥补不足"
+    ]
+  },
+  {
+    "name": "lay the foundation for",
+    "trans": [
+      "为……奠定基础"
+    ]
+  },
+  {
+    "name": "in light of",
+    "trans": [
+      "鉴于",
+      "根据"
+    ]
+  },
+  {
+    "name": "with respect to",
+    "trans": [
+      "关于",
+      "就……而言"
+    ]
+  },
+  {
+    "name": "to a lesser extent",
+    "trans": [
+      "在较小程度上"
+    ]
+  },
+  {
+    "name": "by the same token",
+    "trans": [
+      "同样地",
+      "由于同样的原因"
+    ]
+  },
+  {
+    "name": "conduct a survey",
+    "trans": [
+      "开展调查"
+    ]
+  },
+  {
+    "name": "formulate a hypothesis",
+    "trans": [
+      "提出假设"
+    ]
+  },
+  {
+    "name": "mutually exclusive",
+    "trans": [
+      "相互排斥的"
+    ],
+    "usphone": "ˈmjuːtʃuəli ɪkˈskluːsɪv",
+    "ukphone": "ˈmjuːtʃuəli ɪkˈskluːsɪv"
+  },
+  {
+    "name": "broader context",
+    "trans": [
+      "更广阔的背景"
+    ],
+    "usphone": "ˈbrɔːdər ˈkɑːntekst",
+    "ukphone": "ˈbrɔːdə ˈkɒntekst"
+  },
+  {
+    "name": "scholarly discourse",
+    "trans": [
+      "学术话语",
+      "学术讨论"
+    ],
+    "usphone": "ˈskɑːlərli ˈdɪskɔːrs",
+    "ukphone": "ˈskɒləli ˈdɪskɔːs"
+  }
+]

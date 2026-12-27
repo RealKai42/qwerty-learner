@@ -1,13 +1,23 @@
-// All example sentences are in one library, examples/en.json. A dictionary that gives a word another meaning gets
-// its sentence from examples/other-meanings.json, or none. The app downloads only the sentences of the dictionary
-// in use, so a build writes one file for each dictionary. See examples/README.md.
+// English example sentences are in examples/en.json (with meaning-specific overrides in examples/other-meanings.json).
+// Japanese JLPT examples live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
+// AI-generated collocations & memory tips live in examples/notes.json (and c/m in examples/ja.json), served lazily from /notes/.
+// The app downloads only the files of the dictionary in use. See examples/README.md.
 const { listDictionaries, readJson, readWords } = require('./dictionaries')
 const { generatedFilesPlugin } = require('./generatedFiles')
 
 const LIBRARY = 'examples/en.json'
 const OTHER_MEANINGS = 'examples/other-meanings.json'
+const NOTES = 'examples/notes.json'
+const JA_LIBRARY = 'examples/ja.json'
+
+const KANA_IDS = new Set(['japanese-hiragana', 'japanese-katakana'])
 
 const listEnglishDictionaries = () => listDictionaries().filter(({ language }) => language === 'en')
+const listJapaneseDictionaries = () =>
+  listDictionaries().filter(({ id, language }) => (language === 'romaji' || language === 'ja') && !KANA_IDS.has(id))
+
+/** Stable lookup key for Japanese dictionaries (romaji + notation), avoiding homophone collisions. */
+const jaWordKey = ({ name, notation }) => `${(name || '').trim()}\t${(notation || '').trim()}`
 
 /** What identifies a meaning: its Chinese characters, so parts of speech and punctuation do not matter. */
 const meaningKey = (trans) => {
@@ -25,7 +35,7 @@ const pickExample = (library, otherMeanings, { name, trans }) => {
   return example.en ? example : undefined
 }
 
-/** The examples of the words of a dictionary, as JSON, or nothing when no word has one. */
+/** The examples of the words of an English dictionary, as JSON, or nothing when no word has one. */
 const pickExamples = (library, otherMeanings, { url }) => {
   const examples = new Map()
   readWords(url).forEach((word) => {
@@ -38,14 +48,69 @@ const pickExamples = (library, otherMeanings, { url }) => {
   return json === '{}' ? undefined : json
 }
 
-/** Vite plugin that serves /examples/<dictionary id>.<version>.json, and tells the app the version. */
+/** The examples of a Japanese dictionary, keyed by "name\tnotation", or nothing when no word has one. */
+const pickJapaneseExamples = (jaLibrary, { url }) => {
+  const examples = new Map()
+  readWords(url).forEach((word) => {
+    const key = jaWordKey(word)
+    if (!Object.hasOwn(jaLibrary, key)) return
+    const item = jaLibrary[key]
+    if (!item || !item.ja || !item.zh) return
+    examples.set(key, { en: '', ja: item.ja, zh: item.zh })
+  })
+  const json = JSON.stringify(Object.fromEntries(examples))
+  return json === '{}' ? undefined : json
+}
+
+/** Per-dictionary collocations & memory tips for English/Coder dictionaries (includes phrases without examples). */
+const pickEnglishNotes = (notes, { url }) => {
+  const picked = new Map()
+  readWords(url).forEach((word) => {
+    const key = (word.name || '').trim().toLowerCase()
+    if (!key || !Object.hasOwn(notes, key)) return
+    const item = notes[key]
+    if (!item || (!(item.c && item.c.length > 0) && !item.m)) return
+    picked.set(word.name, item)
+  })
+  const json = JSON.stringify(Object.fromEntries(picked))
+  return json === '{}' ? undefined : json
+}
+
+/** Per-dictionary collocations & usage notes for Japanese dictionaries, keyed by "name\tnotation". */
+const pickJapaneseNotes = (jaLibrary, { url }) => {
+  const picked = new Map()
+  readWords(url).forEach((word) => {
+    const key = jaWordKey(word)
+    if (!Object.hasOwn(jaLibrary, key)) return
+    const item = jaLibrary[key]
+    if (!item) return
+    const note = {}
+    if (item.c && item.c.length > 0) note.c = item.c
+    if (item.m) note.m = item.m
+    if (note.c || note.m) picked.set(key, note)
+  })
+  const json = JSON.stringify(Object.fromEntries(picked))
+  return json === '{}' ? undefined : json
+}
+
+/** Vite plugin that serves lean /examples/<dictionary id>.<version>.json, and tells the app the version. */
 const examplesPlugin = () => {
   const library = readJson(LIBRARY)
   const otherMeanings = readJson(OTHER_MEANINGS)
+  const jaLibrary = readJson(JA_LIBRARY)
   const files = new Map()
   const without = []
-  listEnglishDictionaries().forEach((dictionary) => {
+
+  const allDicts = listDictionaries()
+  const englishAndCoder = allDicts.filter(({ id, language }) => language === 'en' || id === 'coder')
+  englishAndCoder.forEach((dictionary) => {
     const json = pickExamples(library, otherMeanings, dictionary)
+    if (json) files.set(dictionary.id, json)
+    else without.push(dictionary.id)
+  })
+
+  listJapaneseDictionaries().forEach((dictionary) => {
+    const json = pickJapaneseExamples(jaLibrary, dictionary)
     if (json) files.set(dictionary.id, json)
     else without.push(dictionary.id)
   })
@@ -53,4 +118,39 @@ const examplesPlugin = () => {
   return generatedFilesPlugin('examples', files, (version) => ({ EXAMPLES: JSON.stringify({ version, without }) }))
 }
 
-module.exports = { LIBRARY, OTHER_MEANINGS, meaningKey, listEnglishDictionaries, examplesPlugin }
+/** Vite plugin that serves lazy-loaded /notes/<dictionary id>.<version>.json for collocations & memory tips. */
+const notesPlugin = () => {
+  const notes = readJson(NOTES)
+  const jaLibrary = readJson(JA_LIBRARY)
+  const files = new Map()
+  const without = []
+
+  const allDicts = listDictionaries()
+  const englishAndCoder = allDicts.filter(({ id, language }) => language === 'en' || id === 'coder')
+  englishAndCoder.forEach((dictionary) => {
+    const json = pickEnglishNotes(notes, dictionary)
+    if (json) files.set(dictionary.id, json)
+    else without.push(dictionary.id)
+  })
+
+  listJapaneseDictionaries().forEach((dictionary) => {
+    const json = pickJapaneseNotes(jaLibrary, dictionary)
+    if (json) files.set(dictionary.id, json)
+    else without.push(dictionary.id)
+  })
+
+  return generatedFilesPlugin('notes', files, (version) => ({ WORD_NOTES: JSON.stringify({ version, without }) }))
+}
+
+module.exports = {
+  LIBRARY,
+  OTHER_MEANINGS,
+  NOTES,
+  JA_LIBRARY,
+  jaWordKey,
+  meaningKey,
+  listEnglishDictionaries,
+  listJapaneseDictionaries,
+  examplesPlugin,
+  notesPlugin,
+}

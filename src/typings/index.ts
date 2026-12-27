@@ -33,6 +33,8 @@ export type Word = {
 
 export type WordExample = {
   en: string
+  /** Japanese sentence for Japanese dictionaries (when set, `en` is empty). */
+  ja?: string
   zh: string
   /** How the word is written in the sentence, in lower case, when it is not the word itself. */
   form?: string
@@ -47,8 +49,19 @@ export type WordExample = {
   }
 }
 
+/** AI-generated collocations and concise memory/usage tip for a word, loaded lazily from /notes/. */
+export type WordNote = {
+  /** High-frequency collocations: [expression, chinese]. */
+  c?: [string, string][]
+  /** Concise Chinese memory, etymology, or usage note. */
+  m?: string
+}
+
 /** The examples of a dictionary by word. */
 export type WordExamples = Record<string, WordExample | undefined>
+
+/** The AI collocations & memory notes of a dictionary by word. */
+export type WordNotes = Record<string, WordNote | undefined>
 
 export type WordWithIndex = Word & {
   // 在 chapter 中的原始索引

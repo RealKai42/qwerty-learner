@@ -1,0 +1,175 @@
+import { PHONE_OPTIONS, emulatePhone, expectToFitPhone, setBefore } from './phone-helpers'
+import { expect, readWord, test } from './setup'
+
+test('lazily loads notes on hover with AI attribution, hides them in dictation, and displays them in ErrorBook', async ({ page }) => {
+  const noteRequests: string[] = []
+  page.on('request', (request) => {
+    if (request.url().includes('/notes/')) noteRequests.push(request.url())
+  })
+
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+
+  const exampleBox = page.getByTestId('example')
+  const notesBadge = exampleBox.getByText('搭配 · 助记', { exact: true })
+  await expect(notesBadge).toBeVisible()
+  // Notes file is NOT downloaded until the user hovers or opens it.
+  expect(noteRequests).toEqual([])
+
+  await notesBadge.hover()
+  await expect(exampleBox).toContainText('cancel an order')
+  await expect(exampleBox).toContainText('常见搭配')
+  await expect(exampleBox).toContainText('搭配与助记由 AI 生成，可能有错')
+  expect(noteRequests.length).toBe(1)
+
+  // Mistype once, then finish the word so it enters ErrorBook
+  await page.keyboard.type('x')
+  await page.waitForTimeout(350)
+  await page.keyboard.type('cancel')
+  await expect.poll(() => readWord(page)).toBe('explosive')
+
+  // Dictation hides the notes badge so collocations never leak the word
+  await page.keyboard.press('Control+v')
+  await expect(exampleBox.getByText('搭配 · 助记', { exact: true })).toHaveCount(0)
+  await page.keyboard.press('Control+v')
+
+  // Open ErrorBook and verify the detail dialog displays the example sentence + collocations + memory tip + AI label
+  await page.goto('/error-book')
+  await page.getByText('cancel', { exact: true }).first().click()
+  const dialog = page.getByRole('dialog')
+  await expect(dialog).toBeVisible()
+  await expect(dialog).toContainText('I had to cancel the order')
+  await expect(dialog).toContainText('cancel an order')
+  await expect(dialog).toContainText('助记：')
+  await expect(dialog).toContainText('搭配与助记由 AI 生成，可能有错')
+})
+
+test('phrase dictionaries without example sentences still display lazy AI notes', async ({ page }) => {
+  const noteRequests: string[] = []
+  page.on('request', (request) => {
+    if (request.url().includes('/notes/')) noteRequests.push(request.url())
+  })
+
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', JSON.stringify('phrasal-verbs-core'))
+    localStorage.setItem('currentChapter', '0')
+  })
+  await page.goto('/')
+  const notesBadge = page.getByText('搭配 · 助记', { exact: true })
+  await expect(notesBadge).toBeVisible()
+  await expect(page.getByTestId('example')).toHaveCount(0)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  expect(noteRequests).toEqual([])
+
+  await notesBadge.hover()
+  await expect(page.getByText('carry out research')).toBeVisible()
+  await expect(page.getByText('搭配与助记由 AI 生成，可能有错')).toBeVisible()
+  expect(noteRequests.length).toBe(1)
+})
+
+test('Japanese homophones show distinct examples keyed by romaji + notation', async ({ page }) => {
+  await page.addInitScript(() => {
+    const words = [
+      {
+        name: 'hashi',
+        notation: '橋(はし)',
+        trans: ['n. 桥'],
+        usphone: '',
+        ukphone: '',
+        language: 'romaji',
+        languageCategory: 'ja',
+        dict: 'japanese002-zh',
+      },
+      {
+        name: 'hashi',
+        notation: '箸(はし)',
+        trans: ['n. 筷子'],
+        usphone: '',
+        ukphone: '',
+        language: 'romaji',
+        languageCategory: 'ja',
+        dict: 'japanese002-zh',
+      },
+    ]
+    localStorage.setItem('wordBookPractice', JSON.stringify({ words }))
+    localStorage.setItem('currentDict', JSON.stringify('word-book'))
+  })
+  await page.goto('/')
+  const exampleBox = page.getByTestId('example')
+  await expect(exampleBox).toContainText('橋')
+  await expect(exampleBox).not.toContainText('箸')
+  await expect(exampleBox.getByText('AI 生成', { exact: true })).toBeVisible()
+
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('hashi', { delay: 30 })
+  await expect(exampleBox).toContainText('箸')
+  await expect(exampleBox).not.toContainText('橋')
+})
+
+test('gallery search finds the new curated developer and English dictionaries', async ({ page }) => {
+  await page.goto('/gallery')
+  const search = page.getByRole('searchbox')
+  await search.fill('LLM')
+  await expect(page.getByRole('button', { name: /AI \/ LLM & Agent 前沿词库/ }).first()).toBeVisible()
+
+  await search.fill('易混词')
+  await expect(page.getByRole('button', { name: /英语高频形近易混词精辨/ }).first()).toBeVisible()
+})
+
+test.describe('mobile phone experience', () => {
+  test.use(PHONE_OPTIONS)
+
+  test('opens AI study notes in a bottom sheet without overflowing screen or covering keyboard', async ({ page }) => {
+    const noteRequests: string[] = []
+    page.on('request', (request) => {
+      if (request.url().includes('/notes/')) noteRequests.push(request.url())
+    })
+
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true, currentDict: 'cet4', currentChapter: 0 })
+    await page.goto('/')
+
+    const notesBtn = page.getByTestId('example').getByRole('button', { name: '搭配 · 助记' })
+    await expect(notesBtn).toBeVisible()
+    await expectToFitPhone(page)
+    expect(noteRequests).toEqual([])
+
+    await notesBtn.click()
+    const sheet = page.getByRole('dialog')
+    const heading = sheet.getByRole('heading', { name: 'cancel' })
+    await expect(heading).toBeVisible()
+    await expect(sheet.getByText('cancel an order')).toBeVisible()
+    await expect(sheet.getByText('搭配与助记由 AI 生成，可能有错')).toBeVisible()
+    expect(noteRequests.length).toBe(1)
+
+    // Bottom sheet stays strictly within the phone viewport horizontally and meets touch-target checks
+    await expectToFitPhone(page)
+    const aiLabelBox = await sheet.getByText('搭配与助记由 AI 生成，可能有错').boundingBox()
+    const viewport = page.viewportSize()
+    expect(aiLabelBox?.x ?? -1).toBeGreaterThanOrEqual(0)
+    expect((aiLabelBox?.x ?? Infinity) + (aiLabelBox?.width ?? 0)).toBeLessThanOrEqual((viewport?.width ?? 0) + 1)
+
+    await sheet.getByRole('button', { name: '关闭' }).click()
+    await expect(heading).toBeHidden()
+  })
+
+  test('hides Japanese example sentences during phone dictation so the answer never leaks', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true, currentDict: 'japanese002-zh', currentChapter: 0 })
+    await page.goto('/')
+
+    const exampleBox = page.getByTestId('example')
+    await expect(exampleBox).toBeVisible()
+
+    // Turn on dictation on phone: Japanese example must disappear completely
+    await page.getByRole('button', { name: '默写', exact: true }).click()
+    await expect(exampleBox).toHaveCount(0)
+
+    // Turn dictation back off: Japanese example returns
+    await page.getByRole('button', { name: '默写', exact: true }).click()
+    await expect(exampleBox).toBeVisible()
+  })
+})

@@ -1,5 +1,5 @@
 import { articleWordsPlugin } from './scripts/articleWords'
-import { examplesPlugin } from './scripts/examples'
+import { examplesPlugin, notesPlugin } from './scripts/examples'
 import { meaningsPlugin } from './scripts/meanings'
 import { wordLibraryPlugin } from './scripts/wordLibrary'
 import react from '@vitejs/plugin-react'
@@ -38,6 +38,7 @@ export default defineConfig(async ({ command, mode }) => {
       react({ babel: { plugins: [jotaiDebugLabel, jotaiReactRefresh] } }),
       visualizer() as PluginOption,
       examplesPlugin() as PluginOption,
+      notesPlugin() as PluginOption,
       meaningsPlugin() as PluginOption,
       wordLibraryPlugin() as PluginOption,
       articleWordsPlugin() as PluginOption,

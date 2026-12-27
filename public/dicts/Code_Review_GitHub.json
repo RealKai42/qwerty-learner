@@ -1,0 +1,2142 @@
+[
+  {
+    "name": "This PR adds support for dark mode.",
+    "trans": [
+      "这个 PR 新增了深色模式支持。"
+    ]
+  },
+  {
+    "name": "This PR fixes a race condition.",
+    "trans": [
+      "这个 PR 修复了一个竞态条件问题。"
+    ]
+  },
+  {
+    "name": "Closes #123",
+    "trans": [
+      "关闭 #123（合并后自动关闭该 issue）"
+    ]
+  },
+  {
+    "name": "Part of a larger refactor.",
+    "trans": [
+      "这是一次大型重构的一部分。"
+    ]
+  },
+  {
+    "name": "Follow-up to #456.",
+    "trans": [
+      "这是 #456 的后续改动。"
+    ]
+  },
+  {
+    "name": "Motivation and context",
+    "trans": [
+      "动机与背景"
+    ]
+  },
+  {
+    "name": "Summary of changes",
+    "trans": [
+      "改动摘要"
+    ]
+  },
+  {
+    "name": "What changed and why",
+    "trans": [
+      "改了什么，为什么改"
+    ]
+  },
+  {
+    "name": "No functional changes intended.",
+    "trans": [
+      "本次改动不应影响任何功能。"
+    ]
+  },
+  {
+    "name": "This is a pure refactor.",
+    "trans": [
+      "这是纯重构。"
+    ]
+  },
+  {
+    "name": "Currently, the app crashes on startup.",
+    "trans": [
+      "目前应用启动时会崩溃。"
+    ]
+  },
+  {
+    "name": "The root cause is a stale cache.",
+    "trans": [
+      "根本原因是缓存过期未更新。"
+    ]
+  },
+  {
+    "name": "Instead, we now lazy-load the config.",
+    "trans": [
+      "现在改为延迟加载配置。"
+    ]
+  },
+  {
+    "name": "This improves startup time by 30%.",
+    "trans": [
+      "这使启动耗时改善了 30%。"
+    ]
+  },
+  {
+    "name": "This removes a lot of boilerplate.",
+    "trans": [
+      "这消除了大量样板代码。"
+    ]
+  },
+  {
+    "name": "Breaking change: the old API is removed.",
+    "trans": [
+      "破坏性变更：旧 API 已移除。"
+    ]
+  },
+  {
+    "name": "Fully backward compatible.",
+    "trans": [
+      "完全向后兼容。"
+    ]
+  },
+  {
+    "name": "Out of scope for this PR:",
+    "trans": [
+      "不在本 PR 范围内："
+    ]
+  },
+  {
+    "name": "I'll handle that in a separate PR.",
+    "trans": [
+      "那部分我会另开 PR 处理。"
+    ]
+  },
+  {
+    "name": "How to test this change",
+    "trans": [
+      "如何测试本次改动"
+    ]
+  },
+  {
+    "name": "Steps to reproduce the bug:",
+    "trans": [
+      "复现该 bug 的步骤："
+    ]
+  },
+  {
+    "name": "Added unit tests for edge cases.",
+    "trans": [
+      "已为边界情况添加单元测试。"
+    ]
+  },
+  {
+    "name": "See screenshots below.",
+    "trans": [
+      "见下方截图。"
+    ]
+  },
+  {
+    "name": "Before and after comparison",
+    "trans": [
+      "改动前后对比"
+    ]
+  },
+  {
+    "name": "Depends on #789 being merged first.",
+    "trans": [
+      "依赖 #789 先合并。"
+    ]
+  },
+  {
+    "name": "Still a work in progress.",
+    "trans": [
+      "仍在开发中。"
+    ]
+  },
+  {
+    "name": "Feedback on the approach is welcome.",
+    "trans": [
+      "欢迎对实现方案提出意见。"
+    ]
+  },
+  {
+    "name": "Best reviewed commit by commit.",
+    "trans": [
+      "建议逐个提交进行审查。"
+    ]
+  },
+  {
+    "name": "Most of the diff is auto-generated.",
+    "trans": [
+      "大部分 diff 是自动生成的。"
+    ]
+  },
+  {
+    "name": "Gated behind a feature flag.",
+    "trans": [
+      "通过功能开关控制启用。"
+    ]
+  },
+  {
+    "name": "Nit: extra blank line here.",
+    "trans": [
+      "小问题：这里多了一个空行。"
+    ]
+  },
+  {
+    "name": "Nit: trailing whitespace.",
+    "trans": [
+      "小问题：行尾有多余空格。"
+    ]
+  },
+  {
+    "name": "Super minor, feel free to ignore.",
+    "trans": [
+      "非常小的点，可以忽略。"
+    ]
+  },
+  {
+    "name": "Not a blocker, just a thought.",
+    "trans": [
+      "不影响合并，只是个想法。"
+    ]
+  },
+  {
+    "name": "Take it or leave it.",
+    "trans": [
+      "采纳与否都行。"
+    ]
+  },
+  {
+    "name": "Totally optional, but I'd rename this.",
+    "trans": [
+      "完全可选，不过我会给它改个名。"
+    ]
+  },
+  {
+    "name": "Could we use a clearer name?",
+    "trans": [
+      "能换个更清晰的名字吗？"
+    ]
+  },
+  {
+    "name": "This name is a bit misleading.",
+    "trans": [
+      "这个命名有点误导人。"
+    ]
+  },
+  {
+    "name": "Tiny typo: \"recieve\" should be \"receive\".",
+    "trans": [
+      "小拼写错误：recieve 应为 receive。"
+    ]
+  },
+  {
+    "name": "Consider using an early return here.",
+    "trans": [
+      "这里可以考虑提前返回。"
+    ]
+  },
+  {
+    "name": "Might be cleaner as a one-liner.",
+    "trans": [
+      "写成一行可能更简洁。"
+    ]
+  },
+  {
+    "name": "Could we extract this into a helper?",
+    "trans": [
+      "能把这段提取成辅助函数吗？"
+    ]
+  },
+  {
+    "name": "This could be simplified a bit.",
+    "trans": [
+      "这里可以稍微简化一下。"
+    ]
+  },
+  {
+    "name": "Personal preference, but I'd inline it.",
+    "trans": [
+      "个人偏好，但我会把它内联。"
+    ]
+  },
+  {
+    "name": "For consistency, let's use camelCase.",
+    "trans": [
+      "为保持一致，用驼峰命名吧。"
+    ]
+  },
+  {
+    "name": "Let's match the surrounding style.",
+    "trans": [
+      "和周围代码风格保持一致吧。"
+    ]
+  },
+  {
+    "name": "Can you run the formatter?",
+    "trans": [
+      "能跑一下格式化工具吗？"
+    ]
+  },
+  {
+    "name": "The linter should catch this.",
+    "trans": [
+      "代码检查工具应该能发现这个。"
+    ]
+  },
+  {
+    "name": "Maybe add a short comment here?",
+    "trans": [
+      "这里加条简短注释如何？"
+    ]
+  },
+  {
+    "name": "This comment seems outdated.",
+    "trans": [
+      "这条注释似乎过时了。"
+    ]
+  },
+  {
+    "name": "Is this leftover debug code?",
+    "trans": [
+      "这是遗留的调试代码吗？"
+    ]
+  },
+  {
+    "name": "We can probably drop this variable.",
+    "trans": [
+      "这个变量大概可以去掉。"
+    ]
+  },
+  {
+    "name": "Magic number: maybe make it a constant?",
+    "trans": [
+      "魔法数字：要不定义成常量？"
+    ]
+  },
+  {
+    "name": "Small suggestion to improve readability.",
+    "trans": [
+      "一个提升可读性的小建议。"
+    ]
+  },
+  {
+    "name": "What do you think about this instead?",
+    "trans": [
+      "换成这样你觉得如何？"
+    ]
+  },
+  {
+    "name": "Happy to leave as is.",
+    "trans": [
+      "保持原样我也没意见。"
+    ]
+  },
+  {
+    "name": "Fine to address in a follow-up.",
+    "trans": [
+      "可以在后续 PR 中处理。"
+    ]
+  },
+  {
+    "name": "No strong opinion either way.",
+    "trans": [
+      "两种方式我都没有强烈意见。"
+    ]
+  },
+  {
+    "name": "LGTM, just a few nits.",
+    "trans": [
+      "整体没问题，只有几个小点。"
+    ]
+  },
+  {
+    "name": "Feel free to resolve after fixing.",
+    "trans": [
+      "改完后可直接标记为已解决。"
+    ]
+  },
+  {
+    "name": "This variable name is a bit vague.",
+    "trans": [
+      "这个变量名有点含糊。"
+    ]
+  },
+  {
+    "name": "Could we use a more descriptive name?",
+    "trans": [
+      "能换个更具描述性的名字吗？"
+    ]
+  },
+  {
+    "name": "nit: rename this to userCount",
+    "trans": [
+      "小建议：把它改名为 userCount"
+    ]
+  },
+  {
+    "name": "The name doesn't match the behavior.",
+    "trans": [
+      "名称和实际行为不符。"
+    ]
+  },
+  {
+    "name": "This reads like a boolean.",
+    "trans": [
+      "这名字看起来像个布尔值。"
+    ]
+  },
+  {
+    "name": "Maybe prefix booleans with is or has.",
+    "trans": [
+      "布尔变量也许可以加 is 或 has 前缀。"
+    ]
+  },
+  {
+    "name": "Avoid single-letter names outside loops.",
+    "trans": [
+      "除循环外避免使用单字母命名。"
+    ]
+  },
+  {
+    "name": "Can we spell out this abbreviation?",
+    "trans": [
+      "这个缩写能写全吗？"
+    ]
+  },
+  {
+    "name": "Let's keep the naming consistent.",
+    "trans": [
+      "命名保持一致吧。"
+    ]
+  },
+  {
+    "name": "We call this tenant elsewhere.",
+    "trans": [
+      "别处我们把它叫作 tenant。"
+    ]
+  },
+  {
+    "name": "Should this be plural?",
+    "trans": [
+      "这里是不是应该用复数？"
+    ]
+  },
+  {
+    "name": "Please include the unit in the name.",
+    "trans": [
+      "请在名称里带上单位。"
+    ]
+  },
+  {
+    "name": "This magic number needs a named constant.",
+    "trans": [
+      "这个魔法数字应该定义成具名常量。"
+    ]
+  },
+  {
+    "name": "This is hard to follow.",
+    "trans": [
+      "这段代码很难看懂。"
+    ]
+  },
+  {
+    "name": "It took me a while to parse.",
+    "trans": [
+      "我花了好一会儿才看明白。"
+    ]
+  },
+  {
+    "name": "Consider using early returns here.",
+    "trans": [
+      "这里可以考虑提前返回。"
+    ]
+  },
+  {
+    "name": "Can we flatten this nested logic?",
+    "trans": [
+      "能把这段嵌套逻辑拍平吗？"
+    ]
+  },
+  {
+    "name": "Let's extract this into a helper function.",
+    "trans": [
+      "把这部分抽成一个辅助函数吧。"
+    ]
+  },
+  {
+    "name": "This function is doing too much.",
+    "trans": [
+      "这个函数做的事情太多了。"
+    ]
+  },
+  {
+    "name": "A nested ternary hurts readability.",
+    "trans": [
+      "嵌套三元表达式影响可读性。"
+    ]
+  },
+  {
+    "name": "This one-liner is too clever.",
+    "trans": [
+      "这行单行写法有点炫技了。"
+    ]
+  },
+  {
+    "name": "I'd favor clarity over brevity here.",
+    "trans": [
+      "这里我宁可清晰一些，而不是追求简短。"
+    ]
+  },
+  {
+    "name": "Could you add a comment explaining why?",
+    "trans": [
+      "能加个注释说明原因吗？"
+    ]
+  },
+  {
+    "name": "This comment just restates the code.",
+    "trans": [
+      "这条注释只是在复述代码。"
+    ]
+  },
+  {
+    "name": "The comment seems out of date.",
+    "trans": [
+      "这条注释好像过时了。"
+    ]
+  },
+  {
+    "name": "The intent isn't obvious to me.",
+    "trans": [
+      "我看不太出这里的意图。"
+    ]
+  },
+  {
+    "name": "The double negative is confusing.",
+    "trans": [
+      "双重否定让人困惑。"
+    ]
+  },
+  {
+    "name": "Maybe split this long condition up.",
+    "trans": [
+      "也许可以把这个长条件拆开。"
+    ]
+  },
+  {
+    "name": "The code is pretty self-explanatory now.",
+    "trans": [
+      "现在代码基本不言自明了。"
+    ]
+  },
+  {
+    "name": "Much cleaner, thanks for the refactor!",
+    "trans": [
+      "清爽多了，感谢重构！"
+    ]
+  },
+  {
+    "name": "This can throw a null pointer exception.",
+    "trans": [
+      "这里可能会抛出空指针异常。"
+    ]
+  },
+  {
+    "name": "What if the list is empty?",
+    "trans": [
+      "如果列表为空呢？"
+    ]
+  },
+  {
+    "name": "Missing a null check here.",
+    "trans": [
+      "这里漏了空值检查。"
+    ]
+  },
+  {
+    "name": "This looks like an off-by-one error.",
+    "trans": [
+      "这看起来像是差一错误。"
+    ]
+  },
+  {
+    "name": "Can this value ever be negative?",
+    "trans": [
+      "这个值有可能是负数吗？"
+    ]
+  },
+  {
+    "name": "We should guard against division by zero.",
+    "trans": [
+      "我们应该防范除以零的情况。"
+    ]
+  },
+  {
+    "name": "This edge case isn't handled.",
+    "trans": [
+      "这个边界情况没有处理。"
+    ]
+  },
+  {
+    "name": "Consider adding an early return.",
+    "trans": [
+      "考虑加一个提前返回。"
+    ]
+  },
+  {
+    "name": "The condition seems to be inverted.",
+    "trans": [
+      "这个条件好像写反了。"
+    ]
+  },
+  {
+    "name": "Should this be >= instead of >?",
+    "trans": [
+      "这里是不是该用 >= 而不是 >？"
+    ]
+  },
+  {
+    "name": "There's a potential race condition here.",
+    "trans": [
+      "这里可能存在竞态条件。"
+    ]
+  },
+  {
+    "name": "This fails silently on invalid input.",
+    "trans": [
+      "遇到无效输入时，这里会静默失败。"
+    ]
+  },
+  {
+    "name": "We're swallowing the exception here.",
+    "trans": [
+      "我们在这里把异常吞掉了。"
+    ]
+  },
+  {
+    "name": "This branch is unreachable.",
+    "trans": [
+      "这个分支永远不会执行到。"
+    ]
+  },
+  {
+    "name": "What happens if the request times out?",
+    "trans": [
+      "如果请求超时会怎样？"
+    ]
+  },
+  {
+    "name": "0 is falsy, so this breaks.",
+    "trans": [
+      "0 会被当作假值，所以这里会出错。"
+    ]
+  },
+  {
+    "name": "Use ?? instead of || here.",
+    "trans": [
+      "这里用 ?? 代替 || 吧。"
+    ]
+  },
+  {
+    "name": "This could loop forever.",
+    "trans": [
+      "这里可能会无限循环。"
+    ]
+  },
+  {
+    "name": "The index might be out of bounds.",
+    "trans": [
+      "索引可能越界。"
+    ]
+  },
+  {
+    "name": "This mutates the input array.",
+    "trans": [
+      "这会修改传入的数组。"
+    ]
+  },
+  {
+    "name": "Looks like a missing await.",
+    "trans": [
+      "看起来漏写了 await。"
+    ]
+  },
+  {
+    "name": "Is this safe with concurrent writes?",
+    "trans": [
+      "并发写入时这样安全吗？"
+    ]
+  },
+  {
+    "name": "We never close the file handle.",
+    "trans": [
+      "我们一直没有关闭文件句柄。"
+    ]
+  },
+  {
+    "name": "This might overflow for large inputs.",
+    "trans": [
+      "输入很大时这里可能溢出。"
+    ]
+  },
+  {
+    "name": "Does this handle Unicode characters correctly?",
+    "trans": [
+      "这里能正确处理 Unicode 字符吗？"
+    ]
+  },
+  {
+    "name": "Timezones could bite us here.",
+    "trans": [
+      "时区问题可能会在这里坑到我们。"
+    ]
+  },
+  {
+    "name": "The default case is missing.",
+    "trans": [
+      "缺少默认分支。"
+    ]
+  },
+  {
+    "name": "Let's fail fast if config is missing.",
+    "trans": [
+      "如果缺少配置，就让它快速失败吧。"
+    ]
+  },
+  {
+    "name": "Can you add a test for this?",
+    "trans": [
+      "能为这种情况加个测试吗？"
+    ]
+  },
+  {
+    "name": "Good catch, fixed in the latest commit.",
+    "trans": [
+      "发现得好，最新提交里已修复。"
+    ]
+  },
+  {
+    "name": "This loop is O(n^2).",
+    "trans": [
+      "这个循环的复杂度是 O(n^2)。"
+    ]
+  },
+  {
+    "name": "Can we make this O(n)?",
+    "trans": [
+      "能把这里优化到 O(n) 吗？"
+    ]
+  },
+  {
+    "name": "This won't scale.",
+    "trans": [
+      "数据量一大这里就扛不住了。"
+    ]
+  },
+  {
+    "name": "This is on the hot path.",
+    "trans": [
+      "这段代码在热点路径上。"
+    ]
+  },
+  {
+    "name": "Looks like a memory leak.",
+    "trans": [
+      "看起来像是内存泄漏。"
+    ]
+  },
+  {
+    "name": "We never remove this event listener.",
+    "trans": [
+      "这个事件监听器一直没有移除。"
+    ]
+  },
+  {
+    "name": "Don't forget to clear the timer.",
+    "trans": [
+      "别忘了清除定时器。"
+    ]
+  },
+  {
+    "name": "This cache can grow without bound.",
+    "trans": [
+      "这个缓存可能无限增长。"
+    ]
+  },
+  {
+    "name": "Should we add an eviction policy?",
+    "trans": [
+      "要不要加个缓存淘汰策略？"
+    ]
+  },
+  {
+    "name": "This looks like an N+1 query.",
+    "trans": [
+      "这看起来是 N+1 查询问题。"
+    ]
+  },
+  {
+    "name": "Can we batch these requests?",
+    "trans": [
+      "这些请求能合并批量发送吗？"
+    ]
+  },
+  {
+    "name": "Let's memoize this.",
+    "trans": [
+      "这里做一下记忆化缓存吧。"
+    ]
+  },
+  {
+    "name": "This triggers unnecessary re-renders.",
+    "trans": [
+      "这会触发不必要的重新渲染。"
+    ]
+  },
+  {
+    "name": "Move this out of the loop.",
+    "trans": [
+      "把这个挪到循环外面。"
+    ]
+  },
+  {
+    "name": "Use a Set for constant-time lookups.",
+    "trans": [
+      "用 Set 实现常数时间查找。"
+    ]
+  },
+  {
+    "name": "This copies the whole array every time.",
+    "trans": [
+      "这样每次都会复制整个数组。"
+    ]
+  },
+  {
+    "name": "Did you profile this?",
+    "trans": [
+      "这个做过性能分析吗？"
+    ]
+  },
+  {
+    "name": "Do we have any benchmarks?",
+    "trans": [
+      "有基准测试数据吗？"
+    ]
+  },
+  {
+    "name": "This feels like premature optimization.",
+    "trans": [
+      "这感觉像是过早优化。"
+    ]
+  },
+  {
+    "name": "This blocks the main thread.",
+    "trans": [
+      "这会阻塞主线程。"
+    ]
+  },
+  {
+    "name": "Can we lazy-load this module?",
+    "trans": [
+      "这个模块能懒加载吗？"
+    ]
+  },
+  {
+    "name": "Stream the file instead.",
+    "trans": [
+      "改用流式处理这个文件。"
+    ]
+  },
+  {
+    "name": "This could OOM on large inputs.",
+    "trans": [
+      "输入很大时可能会内存溢出。"
+    ]
+  },
+  {
+    "name": "The connection is never closed.",
+    "trans": [
+      "这个连接从未关闭。"
+    ]
+  },
+  {
+    "name": "This closure keeps the object alive.",
+    "trans": [
+      "这个闭包让对象一直无法被回收。"
+    ]
+  },
+  {
+    "name": "We're adding too much GC pressure.",
+    "trans": [
+      "这样给垃圾回收增加了太大压力。"
+    ]
+  },
+  {
+    "name": "Is there an index on this column?",
+    "trans": [
+      "这一列建索引了吗？"
+    ]
+  },
+  {
+    "name": "Fine for small inputs.",
+    "trans": [
+      "输入规模小的话没问题。"
+    ]
+  },
+  {
+    "name": "The speedup isn't worth the complexity.",
+    "trans": [
+      "为这点提速增加复杂度不划算。"
+    ]
+  },
+  {
+    "name": "We need to validate this input.",
+    "trans": [
+      "我们需要校验这个输入。"
+    ]
+  },
+  {
+    "name": "Never trust client-side validation alone.",
+    "trans": [
+      "永远不要只依赖客户端校验。"
+    ]
+  },
+  {
+    "name": "This is vulnerable to SQL injection.",
+    "trans": [
+      "这里存在 SQL 注入风险。"
+    ]
+  },
+  {
+    "name": "Please use parameterized queries here.",
+    "trans": [
+      "这里请使用参数化查询。"
+    ]
+  },
+  {
+    "name": "Escape user input before rendering it.",
+    "trans": [
+      "渲染前先对用户输入做转义。"
+    ]
+  },
+  {
+    "name": "This opens us up to XSS.",
+    "trans": [
+      "这会让我们暴露在 XSS 攻击之下。"
+    ]
+  },
+  {
+    "name": "Don't log sensitive data like tokens.",
+    "trans": [
+      "不要把令牌之类的敏感数据写进日志。"
+    ]
+  },
+  {
+    "name": "Looks like a secret got committed.",
+    "trans": [
+      "好像有密钥被提交进来了。"
+    ]
+  },
+  {
+    "name": "Please rotate this API key immediately.",
+    "trans": [
+      "请立即轮换这个 API 密钥。"
+    ]
+  },
+  {
+    "name": "Move credentials into environment variables.",
+    "trans": [
+      "把凭据挪到环境变量里。"
+    ]
+  },
+  {
+    "name": "Are we checking permissions here?",
+    "trans": [
+      "这里做权限检查了吗？"
+    ]
+  },
+  {
+    "name": "Any logged-in user can access this.",
+    "trans": [
+      "任何登录用户都能访问这个。",
+      "这里有越权风险。"
+    ]
+  },
+  {
+    "name": "Enforce this check on the server side.",
+    "trans": [
+      "这个检查要在服务端强制执行。"
+    ]
+  },
+  {
+    "name": "Sanitize the filename to prevent path traversal.",
+    "trans": [
+      "清理文件名，防止路径穿越。"
+    ]
+  },
+  {
+    "name": "Can we add rate limiting here?",
+    "trans": [
+      "这里能加个限流吗？"
+    ]
+  },
+  {
+    "name": "Set a max size for uploads.",
+    "trans": [
+      "给上传文件设个大小上限。"
+    ]
+  },
+  {
+    "name": "Prefer an allowlist over a blocklist.",
+    "trans": [
+      "优先用白名单，而不是黑名单。"
+    ]
+  },
+  {
+    "name": "What happens if this is null?",
+    "trans": [
+      "如果这里是 null 会怎样？"
+    ]
+  },
+  {
+    "name": "This doesn't handle the empty case.",
+    "trans": [
+      "这里没处理空值的情况。"
+    ]
+  },
+  {
+    "name": "We're silently swallowing the exception here.",
+    "trans": [
+      "这里把异常悄悄吞掉了。"
+    ]
+  },
+  {
+    "name": "Catch a more specific exception type.",
+    "trans": [
+      "捕获更具体的异常类型。"
+    ]
+  },
+  {
+    "name": "Don't expose stack traces to users.",
+    "trans": [
+      "不要把堆栈信息暴露给用户。"
+    ]
+  },
+  {
+    "name": "Can we make this error message actionable?",
+    "trans": [
+      "这条报错能不能写得让人知道该怎么办？"
+    ]
+  },
+  {
+    "name": "Let's fail fast on invalid config.",
+    "trans": [
+      "配置无效时就尽早报错退出吧。"
+    ]
+  },
+  {
+    "name": "Should we retry with exponential backoff?",
+    "trans": [
+      "要不要用指数退避来重试？"
+    ]
+  },
+  {
+    "name": "This request needs a timeout.",
+    "trans": [
+      "这个请求需要设置超时。"
+    ]
+  },
+  {
+    "name": "Make sure the connection always gets closed.",
+    "trans": [
+      "确保连接在任何情况下都会关闭。"
+    ]
+  },
+  {
+    "name": "Return a 400 instead of 500.",
+    "trans": [
+      "应该返回 400，而不是 500。"
+    ]
+  },
+  {
+    "name": "This dependency has a known CVE.",
+    "trans": [
+      "这个依赖有一个已知的 CVE 漏洞。"
+    ]
+  },
+  {
+    "name": "Can we extract this into a helper?",
+    "trans": [
+      "能把这段提取成一个辅助函数吗？"
+    ]
+  },
+  {
+    "name": "This class is doing too much.",
+    "trans": [
+      "这个类承担的职责太多了。"
+    ]
+  },
+  {
+    "name": "This feels like a leaky abstraction.",
+    "trans": [
+      "这感觉像是一个有泄漏的抽象。"
+    ]
+  },
+  {
+    "name": "Let's not over-engineer this.",
+    "trans": [
+      "这里别过度设计了。"
+    ]
+  },
+  {
+    "name": "This abstraction seems premature.",
+    "trans": [
+      "现在做这层抽象似乎为时过早。"
+    ]
+  },
+  {
+    "name": "Consider splitting this into smaller modules.",
+    "trans": [
+      "考虑把它拆分成更小的模块。"
+    ]
+  },
+  {
+    "name": "This belongs in the service layer.",
+    "trans": [
+      "这部分应该放在服务层。"
+    ]
+  },
+  {
+    "name": "Can we decouple these two components?",
+    "trans": [
+      "能把这两个组件解耦吗？"
+    ]
+  },
+  {
+    "name": "This introduces a circular dependency.",
+    "trans": [
+      "这会引入循环依赖。"
+    ]
+  },
+  {
+    "name": "Prefer composition over inheritance here.",
+    "trans": [
+      "这里更适合用组合而不是继承。"
+    ]
+  },
+  {
+    "name": "We could inject this dependency instead.",
+    "trans": [
+      "我们可以改为注入这个依赖。"
+    ]
+  },
+  {
+    "name": "Let's keep a single source of truth.",
+    "trans": [
+      "我们保持单一数据源吧。"
+    ]
+  },
+  {
+    "name": "This logic is duplicated in three places.",
+    "trans": [
+      "这段逻辑在三个地方重复了。"
+    ]
+  },
+  {
+    "name": "Could we reuse the existing utility?",
+    "trans": [
+      "能复用现有的工具函数吗？"
+    ]
+  },
+  {
+    "name": "This breaks separation of concerns.",
+    "trans": [
+      "这破坏了关注点分离。"
+    ]
+  },
+  {
+    "name": "Let's refactor this in a follow-up PR.",
+    "trans": [
+      "这个放到后续 PR 里重构吧。"
+    ]
+  },
+  {
+    "name": "The coupling here is too tight.",
+    "trans": [
+      "这里耦合得太紧了。"
+    ]
+  },
+  {
+    "name": "Should this be part of the public API?",
+    "trans": [
+      "这个应该作为公开 API 暴露吗？"
+    ]
+  },
+  {
+    "name": "Hide the implementation details behind an interface.",
+    "trans": [
+      "用接口把实现细节隐藏起来。"
+    ]
+  },
+  {
+    "name": "This won't scale as we add providers.",
+    "trans": [
+      "随着接入的提供方增多，这样难以扩展。"
+    ]
+  },
+  {
+    "name": "A strategy pattern might fit here.",
+    "trans": [
+      "这里也许适合用策略模式。"
+    ]
+  },
+  {
+    "name": "An early return would simplify this.",
+    "trans": [
+      "提前返回可以让这里更简洁。"
+    ]
+  },
+  {
+    "name": "This layer of indirection adds little value.",
+    "trans": [
+      "这层间接调用没什么价值。"
+    ]
+  },
+  {
+    "name": "Let's avoid global mutable state.",
+    "trans": [
+      "避免使用全局可变状态吧。"
+    ]
+  },
+  {
+    "name": "Could this be a pure function?",
+    "trans": [
+      "这个能写成纯函数吗？"
+    ]
+  },
+  {
+    "name": "This is a good candidate for cleanup.",
+    "trans": [
+      "这里很值得清理一下。"
+    ]
+  },
+  {
+    "name": "Worth opening an issue for tech debt.",
+    "trans": [
+      "值得开个 issue 记录这笔技术债。"
+    ]
+  },
+  {
+    "name": "I'd keep it simple for now.",
+    "trans": [
+      "我建议目前先保持简单。"
+    ]
+  },
+  {
+    "name": "The naming hides what this module does.",
+    "trans": [
+      "这个命名让人看不出模块是做什么的。"
+    ]
+  },
+  {
+    "name": "Could you add a test for this?",
+    "trans": [
+      "能给这块补个测试吗？"
+    ]
+  },
+  {
+    "name": "This needs test coverage.",
+    "trans": [
+      "这里需要测试覆盖。"
+    ]
+  },
+  {
+    "name": "Please add a regression test.",
+    "trans": [
+      "请加一个回归测试。"
+    ]
+  },
+  {
+    "name": "What happens if the list is empty?",
+    "trans": [
+      "如果列表为空会怎样？"
+    ]
+  },
+  {
+    "name": "Can we cover the null case?",
+    "trans": [
+      "能覆盖一下 null 的情况吗？"
+    ]
+  },
+  {
+    "name": "Let's test the unhappy path too.",
+    "trans": [
+      "异常路径也测一下吧。"
+    ]
+  },
+  {
+    "name": "Only the happy path is tested.",
+    "trans": [
+      "目前只测了正常流程。"
+    ]
+  },
+  {
+    "name": "Consider adding boundary value tests.",
+    "trans": [
+      "建议补充边界值测试。"
+    ]
+  },
+  {
+    "name": "Watch out for off-by-one errors here.",
+    "trans": [
+      "这里要当心差一错误。"
+    ]
+  },
+  {
+    "name": "Can you mock the external API?",
+    "trans": [
+      "能把外部 API mock 掉吗？"
+    ]
+  },
+  {
+    "name": "Stub out the network call.",
+    "trans": [
+      "把网络调用打桩替换掉。"
+    ]
+  },
+  {
+    "name": "Avoid hitting the real database.",
+    "trans": [
+      "避免访问真实数据库。"
+    ]
+  },
+  {
+    "name": "This mock hides the actual bug.",
+    "trans": [
+      "这个 mock 掩盖了真正的 bug。"
+    ]
+  },
+  {
+    "name": "We're over-mocking here.",
+    "trans": [
+      "这里 mock 过度了。"
+    ]
+  },
+  {
+    "name": "A fake would be cleaner here.",
+    "trans": [
+      "这里用 fake 实现会更干净。"
+    ]
+  },
+  {
+    "name": "Assert that the callback fires once.",
+    "trans": [
+      "断言回调只触发一次。"
+    ]
+  },
+  {
+    "name": "This assertion is too loose.",
+    "trans": [
+      "这个断言太宽松了。"
+    ]
+  },
+  {
+    "name": "Does this test fail without the fix?",
+    "trans": [
+      "去掉修复后，这个测试会失败吗？"
+    ]
+  },
+  {
+    "name": "This test seems flaky.",
+    "trans": [
+      "这个测试似乎不稳定。"
+    ]
+  },
+  {
+    "name": "Don't rely on sleep in tests.",
+    "trans": [
+      "测试里别依赖 sleep 等待。"
+    ]
+  },
+  {
+    "name": "Use fake timers instead.",
+    "trans": [
+      "改用模拟定时器吧。"
+    ]
+  },
+  {
+    "name": "Could this be a parameterized test?",
+    "trans": [
+      "这个能改成参数化测试吗？"
+    ]
+  },
+  {
+    "name": "Please extract a shared test fixture.",
+    "trans": [
+      "请抽取一个共享的测试夹具。"
+    ]
+  },
+  {
+    "name": "Tests shouldn't depend on execution order.",
+    "trans": [
+      "测试不应依赖执行顺序。"
+    ]
+  },
+  {
+    "name": "How about concurrent requests?",
+    "trans": [
+      "并发请求的情况呢？"
+    ]
+  },
+  {
+    "name": "We should simulate a timeout.",
+    "trans": [
+      "我们应该模拟一下超时。"
+    ]
+  },
+  {
+    "name": "What about non-ASCII input?",
+    "trans": [
+      "非 ASCII 输入怎么处理？"
+    ]
+  },
+  {
+    "name": "An integration test would help here.",
+    "trans": [
+      "这里加个集成测试会更好。"
+    ]
+  },
+  {
+    "name": "Coverage dropped on this PR.",
+    "trans": [
+      "这个 PR 让覆盖率下降了。"
+    ]
+  },
+  {
+    "name": "Tests can go in a follow-up.",
+    "trans": [
+      "测试可以放到后续 PR 里补。"
+    ]
+  },
+  {
+    "name": "Please rebase onto the latest main.",
+    "trans": [
+      "请 rebase 到最新的 main 分支上。"
+    ]
+  },
+  {
+    "name": "This branch has merge conflicts.",
+    "trans": [
+      "这个分支有合并冲突。"
+    ]
+  },
+  {
+    "name": "Could you resolve the conflicts?",
+    "trans": [
+      "能解决一下冲突吗？"
+    ]
+  },
+  {
+    "name": "Please squash these fixup commits.",
+    "trans": [
+      "请把这些修补提交压缩合并一下。"
+    ]
+  },
+  {
+    "name": "I force-pushed after rebasing.",
+    "trans": [
+      "我 rebase 之后强制推送了。"
+    ]
+  },
+  {
+    "name": "Use --force-with-lease to be safe.",
+    "trans": [
+      "保险起见，用 --force-with-lease。"
+    ]
+  },
+  {
+    "name": "Keep each commit atomic.",
+    "trans": [
+      "保持每个提交的原子性。",
+      "一个提交只做一件事。"
+    ]
+  },
+  {
+    "name": "Can you reword the commit message?",
+    "trans": [
+      "能改一下提交信息的措辞吗？"
+    ]
+  },
+  {
+    "name": "Let's split this into two commits.",
+    "trans": [
+      "咱们把它拆成两个提交吧。"
+    ]
+  },
+  {
+    "name": "This commit mixes unrelated changes.",
+    "trans": [
+      "这个提交混入了不相关的改动。"
+    ]
+  },
+  {
+    "name": "Please drop the merge commit.",
+    "trans": [
+      "请把这个合并提交去掉。"
+    ]
+  },
+  {
+    "name": "We prefer a linear history.",
+    "trans": [
+      "我们倾向于保持线性的提交历史。"
+    ]
+  },
+  {
+    "name": "Your branch is behind main.",
+    "trans": [
+      "你的分支落后于 main 了。"
+    ]
+  },
+  {
+    "name": "I'll cherry-pick the fix into release.",
+    "trans": [
+      "我会把这个修复 cherry-pick 到发布分支。"
+    ]
+  },
+  {
+    "name": "Let's revert this and reland later.",
+    "trans": [
+      "先回滚，之后再重新合入吧。"
+    ]
+  },
+  {
+    "name": "Did you commit this by accident?",
+    "trans": [
+      "这个是不是不小心提交上来的？"
+    ]
+  },
+  {
+    "name": "Please add this file to .gitignore.",
+    "trans": [
+      "请把这个文件加到 .gitignore 里。"
+    ]
+  },
+  {
+    "name": "Never rewrite shared branch history.",
+    "trans": [
+      "千万不要改写共享分支的历史。"
+    ]
+  },
+  {
+    "name": "Try git rebase -i to tidy up.",
+    "trans": [
+      "试试用 git rebase -i 整理一下。"
+    ]
+  },
+  {
+    "name": "The diff includes unrelated formatting noise.",
+    "trans": [
+      "diff 里混杂了无关的格式改动。"
+    ]
+  },
+  {
+    "name": "Follow the Conventional Commits format.",
+    "trans": [
+      "请遵循 Conventional Commits 提交规范。"
+    ]
+  },
+  {
+    "name": "Explain why, not just what.",
+    "trans": [
+      "要说明为什么改，而不只是改了什么。"
+    ]
+  },
+  {
+    "name": "This is a stacked PR.",
+    "trans": [
+      "这是一个堆叠式 PR。"
+    ]
+  },
+  {
+    "name": "I'll retarget it once #42 lands.",
+    "trans": [
+      "等 #42 合入后，我再改它的目标分支。"
+    ]
+  },
+  {
+    "name": "Squash and merge when CI passes.",
+    "trans": [
+      "CI 通过后用 Squash and merge 合并。"
+    ]
+  },
+  {
+    "name": "I accidentally committed a secret.",
+    "trans": [
+      "我不小心把密钥提交上去了。"
+    ]
+  },
+  {
+    "name": "Rotate the key and scrub history.",
+    "trans": [
+      "轮换密钥，并从历史记录中清除。"
+    ]
+  },
+  {
+    "name": "git bisect points to this commit.",
+    "trans": [
+      "git bisect 定位到了这个提交。"
+    ]
+  },
+  {
+    "name": "Please sign off your commits.",
+    "trans": [
+      "请给你的提交加上 Signed-off-by。"
+    ]
+  },
+  {
+    "name": "Feel free to delete the branch.",
+    "trans": [
+      "这个分支可以放心删掉了。"
+    ]
+  },
+  {
+    "name": "LGTM, ship it!",
+    "trans": [
+      "看起来没问题，发吧！"
+    ]
+  },
+  {
+    "name": "Approved. Great work on this!",
+    "trans": [
+      "已批准，这次干得漂亮！"
+    ]
+  },
+  {
+    "name": "Looks solid to me.",
+    "trans": [
+      "我看很扎实。"
+    ]
+  },
+  {
+    "name": "Nice catch!",
+    "trans": [
+      "眼真尖！",
+      "这个问题抓得好！"
+    ]
+  },
+  {
+    "name": "This is a huge improvement.",
+    "trans": [
+      "这是很大的改进。"
+    ]
+  },
+  {
+    "name": "Love how clean this is.",
+    "trans": [
+      "喜欢这代码的简洁清爽。"
+    ]
+  },
+  {
+    "name": "Much easier to read now.",
+    "trans": [
+      "现在好读多了。"
+    ]
+  },
+  {
+    "name": "Approving with a few minor nits.",
+    "trans": [
+      "先批准了，还有几个小细节。"
+    ]
+  },
+  {
+    "name": "Feel free to merge when ready.",
+    "trans": [
+      "准备好了就可以合并。"
+    ]
+  },
+  {
+    "name": "Non-blocking, up to you.",
+    "trans": [
+      "不阻塞合并，你决定。"
+    ]
+  },
+  {
+    "name": "Thanks for tackling this!",
+    "trans": [
+      "感谢你解决这个问题！"
+    ]
+  },
+  {
+    "name": "Thanks for the thorough tests.",
+    "trans": [
+      "感谢你写了这么周全的测试。"
+    ]
+  },
+  {
+    "name": "Great PR description, very helpful.",
+    "trans": [
+      "PR 描述写得很好，很有帮助。"
+    ]
+  },
+  {
+    "name": "I learned something new here.",
+    "trans": [
+      "从这里学到了新东西。"
+    ]
+  },
+  {
+    "name": "Elegant solution!",
+    "trans": [
+      "解法很优雅！"
+    ]
+  },
+  {
+    "name": "Nice use of early returns.",
+    "trans": [
+      "提前返回用得很好。"
+    ]
+  },
+  {
+    "name": "Thanks for addressing all the feedback.",
+    "trans": [
+      "感谢你处理了所有反馈意见。"
+    ]
+  },
+  {
+    "name": "All my concerns are resolved.",
+    "trans": [
+      "我的顾虑都解决了。"
+    ]
+  },
+  {
+    "name": "LGTM once CI passes.",
+    "trans": [
+      "CI 通过后就没问题了。"
+    ]
+  },
+  {
+    "name": "Great first contribution!",
+    "trans": [
+      "首次贡献很出色！"
+    ]
+  },
+  {
+    "name": "You're on the right track.",
+    "trans": [
+      "你的方向是对的。"
+    ]
+  },
+  {
+    "name": "Almost there, just one more thing.",
+    "trans": [
+      "快好了，只差一点。"
+    ]
+  },
+  {
+    "name": "Good call on splitting this up.",
+    "trans": [
+      "把它拆开是个明智的决定。"
+    ]
+  },
+  {
+    "name": "Kudos for cleaning up legacy code.",
+    "trans": [
+      "清理遗留代码，值得称赞。"
+    ]
+  },
+  {
+    "name": "Nice, this removes so much boilerplate.",
+    "trans": [
+      "不错，这样省掉了大量样板代码。"
+    ]
+  },
+  {
+    "name": "Well-documented and easy to follow.",
+    "trans": [
+      "文档完善，容易理解。"
+    ]
+  },
+  {
+    "name": "No further comments from my side.",
+    "trans": [
+      "我这边没有其他意见了。"
+    ]
+  },
+  {
+    "name": "Happy to approve as is.",
+    "trans": [
+      "可以按现状直接批准。"
+    ]
+  },
+  {
+    "name": "Great attention to edge cases.",
+    "trans": [
+      "边界情况考虑得很细致。"
+    ]
+  },
+  {
+    "name": "Keep up the great work!",
+    "trans": [
+      "继续保持！",
+      "再接再厉！"
+    ]
+  },
+  {
+    "name": "Let's keep this PR focused.",
+    "trans": [
+      "这个 PR 还是聚焦一点吧。"
+    ]
+  },
+  {
+    "name": "That's out of scope here.",
+    "trans": [
+      "这超出本次改动范围了。"
+    ]
+  },
+  {
+    "name": "Can we split this PR?",
+    "trans": [
+      "能把这个 PR 拆一下吗？"
+    ]
+  },
+  {
+    "name": "I'll handle it in a follow-up.",
+    "trans": [
+      "我会在后续 PR 里处理。"
+    ]
+  },
+  {
+    "name": "Not a blocker for me.",
+    "trans": [
+      "在我看来这不阻塞合并。"
+    ]
+  },
+  {
+    "name": "Non-blocking, feel free to ignore.",
+    "trans": [
+      "非阻塞意见，忽略也没问题。"
+    ]
+  },
+  {
+    "name": "Can be done later.",
+    "trans": [
+      "可以以后再做。"
+    ]
+  },
+  {
+    "name": "I opened an issue to track this.",
+    "trans": [
+      "我开了个 issue 来跟踪这件事。"
+    ]
+  },
+  {
+    "name": "Could you file a ticket?",
+    "trans": [
+      "能建个工单吗？"
+    ]
+  },
+  {
+    "name": "Let's not block the release.",
+    "trans": [
+      "别因为这个耽误发版。"
+    ]
+  },
+  {
+    "name": "This feels like scope creep.",
+    "trans": [
+      "这有点像范围蔓延了。"
+    ]
+  },
+  {
+    "name": "Let's revisit this later.",
+    "trans": [
+      "这个我们以后再回头看。"
+    ]
+  },
+  {
+    "name": "Deferring this to the next iteration.",
+    "trans": [
+      "这项推迟到下个迭代。"
+    ]
+  },
+  {
+    "name": "Worth a separate PR.",
+    "trans": [
+      "值得单独提一个 PR。"
+    ]
+  },
+  {
+    "name": "I'd rather not expand the scope.",
+    "trans": [
+      "我不太想扩大改动范围。"
+    ]
+  },
+  {
+    "name": "Unrelated change, please revert.",
+    "trans": [
+      "这是无关改动，请撤掉。"
+    ]
+  },
+  {
+    "name": "Leaving a TODO for now.",
+    "trans": [
+      "先留个 TODO。"
+    ]
+  },
+  {
+    "name": "Good enough for this iteration.",
+    "trans": [
+      "对这个迭代来说够用了。"
+    ]
+  },
+  {
+    "name": "We can iterate on this.",
+    "trans": [
+      "这个可以后续迭代完善。"
+    ]
+  },
+  {
+    "name": "Ship it and refine later.",
+    "trans": [
+      "先上线，之后再打磨。"
+    ]
+  },
+  {
+    "name": "This predates my change.",
+    "trans": [
+      "这是我改动之前就存在的。"
+    ]
+  },
+  {
+    "name": "Pre-existing issue, not introduced here.",
+    "trans": [
+      "历史遗留问题，并非本次引入。"
+    ]
+  },
+  {
+    "name": "Tracked in the linked issue.",
+    "trans": [
+      "已在关联的 issue 中跟踪。"
+    ]
+  },
+  {
+    "name": "Follow-up PR is up.",
+    "trans": [
+      "后续 PR 已经提了。"
+    ]
+  },
+  {
+    "name": "Let's do the refactor separately.",
+    "trans": [
+      "重构单独做吧。"
+    ]
+  },
+  {
+    "name": "This PR is getting too big.",
+    "trans": [
+      "这个 PR 越来越大了。"
+    ]
+  },
+  {
+    "name": "Minimal fix for now.",
+    "trans": [
+      "目前先做最小化修复。"
+    ]
+  },
+  {
+    "name": "Let's punt on this.",
+    "trans": [
+      "这个先搁置吧。"
+    ]
+  },
+  {
+    "name": "nit: fine to address later",
+    "trans": [
+      "小问题：以后再改也行。"
+    ]
+  },
+  {
+    "name": "Approving, with a few follow-ups.",
+    "trans": [
+      "先批准了，还有几项留待后续跟进。"
+    ]
+  },
+  {
+    "name": "Done. Please take another look.",
+    "trans": [
+      "改好了，请再看一下。"
+    ]
+  },
+  {
+    "name": "Addressed all your comments.",
+    "trans": [
+      "你的意见我都处理了。"
+    ]
+  },
+  {
+    "name": "Thanks for the thorough review!",
+    "trans": [
+      "感谢这么细致的评审！"
+    ]
+  },
+  {
+    "name": "Could you clarify what you mean?",
+    "trans": [
+      "能说清楚一下你的意思吗？"
+    ]
+  },
+  {
+    "name": "Just to make sure I understand correctly:",
+    "trans": [
+      "确认一下我理解得对不对："
+    ]
+  },
+  {
+    "name": "Are you suggesting we extract this?",
+    "trans": [
+      "你是建议把这部分抽出来吗？"
+    ]
+  },
+  {
+    "name": "Can you share an example?",
+    "trans": [
+      "可以举个例子吗？"
+    ]
+  },
+  {
+    "name": "Is this a blocker for merging?",
+    "trans": [
+      "这个问题会阻塞合并吗？"
+    ]
+  },
+  {
+    "name": "Fair point, I'll update it.",
+    "trans": [
+      "说得有道理，我来改。"
+    ]
+  },
+  {
+    "name": "You're right, I missed that edge case.",
+    "trans": [
+      "你说得对，我漏了这个边界情况。"
+    ]
+  },
+  {
+    "name": "I went with your suggestion.",
+    "trans": [
+      "我采纳了你的建议。"
+    ]
+  },
+  {
+    "name": "This is intentional. Here's why:",
+    "trans": [
+      "这是有意为之，原因如下："
+    ]
+  },
+  {
+    "name": "I'd prefer to keep it as is.",
+    "trans": [
+      "我倾向于保持现状。"
+    ]
+  },
+  {
+    "name": "I see it a bit differently.",
+    "trans": [
+      "我的看法稍有不同。"
+    ]
+  },
+  {
+    "name": "Happy to change it if you feel strongly.",
+    "trans": [
+      "如果你很坚持，我可以改。"
+    ]
+  },
+  {
+    "name": "Out of scope for this PR.",
+    "trans": [
+      "这超出了本次 PR 的范围。"
+    ]
+  },
+  {
+    "name": "I'll handle this in a follow-up PR.",
+    "trans": [
+      "我会在后续 PR 中处理。"
+    ]
+  },
+  {
+    "name": "Opened an issue to track this.",
+    "trans": [
+      "已开 issue 跟踪此事。"
+    ]
+  },
+  {
+    "name": "Added a test to cover this.",
+    "trans": [
+      "已补充测试覆盖这一情况。"
+    ]
+  },
+  {
+    "name": "Renamed it for clarity.",
+    "trans": [
+      "为了更清晰，已重命名。"
+    ]
+  },
+  {
+    "name": "Added a comment explaining the workaround.",
+    "trans": [
+      "加了注释说明这个变通方案。"
+    ]
+  },
+  {
+    "name": "Does this address your concern?",
+    "trans": [
+      "这样能打消你的顾虑吗？"
+    ]
+  },
+  {
+    "name": "Let me double-check and get back.",
+    "trans": [
+      "我再核实一下，稍后回复你。"
+    ]
+  },
+  {
+    "name": "Verified locally, works as expected.",
+    "trans": [
+      "本地验证过了，运行符合预期。"
+    ]
+  },
+  {
+    "name": "I couldn't reproduce this on my end.",
+    "trans": [
+      "我这边没能复现这个问题。"
+    ]
+  },
+  {
+    "name": "Resolving this, feel free to reopen.",
+    "trans": [
+      "先标记为已解决，如有需要请重新打开。"
+    ]
+  },
+  {
+    "name": "Rebased and resolved the merge conflicts.",
+    "trans": [
+      "已变基并解决合并冲突。"
+    ]
+  },
+  {
+    "name": "Ready for another round of review.",
+    "trans": [
+      "可以开始下一轮评审了。"
+    ]
+  },
+  {
+    "name": "Let's discuss this offline and circle back.",
+    "trans": [
+      "我们私下讨论，之后再回到这里同步。"
+    ]
+  }
+]

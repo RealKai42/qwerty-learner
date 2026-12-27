@@ -3,7 +3,16 @@
 const fs = require('fs')
 const path = require('path')
 const { listDictionaries, loadResource, readJson, readWords } = require('./dictionaries')
-const { LIBRARY, OTHER_MEANINGS, listEnglishDictionaries, meaningKey } = require('./examples')
+const {
+  JA_LIBRARY,
+  LIBRARY,
+  NOTES,
+  OTHER_MEANINGS,
+  jaWordKey,
+  listEnglishDictionaries,
+  listJapaneseDictionaries,
+  meaningKey,
+} = require('./examples')
 
 const root = path.join(__dirname, '..')
 const entries = listDictionaries()
@@ -146,6 +155,123 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
       .forEach((text) => errors.push(`${position} is for a meaning that no dictionary has: ${text}`))
     if (other.en || other.zh) checkExample(position, name, other)
   })
+})
+
+const checkNoteFields = (position, { c, m }, requireContent) => {
+  const hasC = Array.isArray(c) && c.length > 0
+  const hasM = typeof m === 'string' && m.trim().length > 0
+  if (c !== undefined) {
+    if (!Array.isArray(c) || c.length === 0) errors.push(`${position} has an empty collocations list`)
+    else {
+      c.forEach((pair, idx) => {
+        if (!Array.isArray(pair) || pair.length !== 2 || typeof pair[0] !== 'string' || typeof pair[1] !== 'string') {
+          errors.push(`${position} collocation #${idx + 1} is malformed`)
+        } else if (!pair[0].trim() || !pair[1].trim()) {
+          errors.push(`${position} collocation #${idx + 1} has an empty field`)
+        }
+      })
+    }
+  }
+  if (m !== undefined && (typeof m !== 'string' || !m.trim())) errors.push(`${position} has an empty memory tip`)
+  if (requireContent && !hasC && !hasM) errors.push(`${position} has neither collocations nor a memory tip`)
+}
+
+const KANA_2CHAR_VERBS = {
+  ある: ['ある', 'あり', 'あっ', 'あれ'],
+  なる: ['なる', 'なり', 'なっ', 'なれ'],
+  やる: ['やる', 'やり', 'やっ', 'やれ'],
+  する: ['する', 'し', 'すれ', 'せ'],
+  くる: ['くる', 'き', 'こ', 'くれ'],
+  いる: ['いる', 'い'],
+  はく: ['はく', 'はき', 'はい', 'はけ'],
+  がる: ['がる', 'がり', 'がっ', 'がれ'],
+  すく: ['すく', 'すき', 'すい', 'すけ'],
+}
+
+/** Whether a Japanese sentence contains the target word (exact form or standard verb/adjective stem). */
+const jaHasWord = (sentence, notation) => {
+  if (!sentence || !notation) return false
+  const surf = notation
+    .replace(/[(（][^）)]*[)）]/g, '')
+    .replace(/[①②③④⑤⑥⑦⑧⑨⑩]/g, '')
+    .trim()
+  const rawParts = surf
+    .split(/[/／・,、\s-]+/)
+    .map((part) => part.replace(/^[～〜~・]+|[～〜~・]+$/g, ''))
+    .filter(Boolean)
+  const parts = rawParts.length > 1 ? rawParts.filter((part) => part !== 'する') : rawParts
+  const candidates = parts.length > 0 ? parts : rawParts
+
+  return candidates.some((part) => {
+    if (sentence.includes(part)) return true
+    if (part.endsWith('する') && part.length >= 3 && sentence.includes(part.slice(0, -2))) return true
+    if (Object.hasOwn(KANA_2CHAR_VERBS, part) && KANA_2CHAR_VERBS[part].some((form) => sentence.includes(form))) return true
+    const hasKanji = /[\u4e00-\u9fff々]/.test(part)
+    if (hasKanji) {
+      if (part.length >= 2 && /[\u3040-\u309f]$/.test(part)) {
+        if (sentence.includes(part.slice(0, -1))) return true
+        if (part.length >= 3 && /[\u3040-\u309f]{2}$/.test(part) && sentence.includes(part.slice(0, -2))) return true
+        const lead = part.match(/^[\u4e00-\u9fff々]+/)
+        if (lead && sentence.includes(lead[0])) return true
+      }
+      const kanjis = part.match(/[\u4e00-\u9fff々]+/g) ?? []
+      if (kanjis.some((chunk) => chunk.length >= 2 && sentence.includes(chunk))) return true
+      if (kanjis.length >= 2 && kanjis.every((chunk) => sentence.includes(chunk))) return true
+    } else if (part.length >= 3 && /[\u3040-\u309f]$/.test(part) && sentence.includes(part.slice(0, -1))) {
+      return true
+    }
+    return false
+  })
+}
+
+/** Valid "name\tnotation" keys across all non-kana Japanese dictionaries. */
+const japaneseWordKeys = new Set()
+listJapaneseDictionaries().forEach(({ url }) =>
+  readWords(url).forEach((word) => {
+    if (word?.name && word?.notation) japaneseWordKeys.add(jaWordKey(word))
+  }),
+)
+
+Object.entries(readJson(JA_LIBRARY)).forEach(([key, entry]) => {
+  const position = `the Japanese example of ${key} in ${JA_LIBRARY}`
+  const tabAt = key.indexOf('\t')
+  if (tabAt <= 0 || tabAt === key.length - 1) {
+    errors.push(`${position} must use "name\\tnotation" as its key`)
+    return
+  }
+  if (!japaneseWordKeys.has(key)) errors.push(`${position} belongs to no Japanese dictionary entry`)
+  const notation = key.slice(tabAt + 1)
+  if (!entry || typeof entry !== 'object') {
+    errors.push(`${position} is not an object`)
+    return
+  }
+  const { ja, zh } = entry
+  if (typeof ja !== 'string' || !ja.trim() || typeof zh !== 'string' || !zh.trim()) {
+    errors.push(`${position} is incomplete`)
+  } else {
+    if (!/[\u3040-\u30ff\u4e00-\u9fff]/.test(ja)) errors.push(`${position} has no Japanese text`)
+    if (!/[\u4e00-\u9fff]/.test(zh)) errors.push(`${position} has no Chinese translation`)
+    if (!jaHasWord(ja, notation)) errors.push(`${position} does not contain ${notation}: ${ja}`)
+  }
+  checkNoteFields(position, entry, false)
+})
+
+/** Valid lowercased word names across English and Coder dictionaries. */
+const noteWordNames = new Set()
+entries
+  .filter(({ id, language }) => language === 'en' || id === 'coder')
+  .forEach(({ url }) =>
+    readWords(url).forEach(({ name }) => {
+      if (typeof name === 'string' && name.trim()) noteWordNames.add(name.trim().toLowerCase())
+    }),
+  )
+
+Object.entries(readJson(NOTES)).forEach(([key, note]) => {
+  const position = `the note of ${key} in ${NOTES}`
+  if (!key || key !== key.trim().toLowerCase()) errors.push(`${position} key must be trimmed lowercase`)
+  if (!noteWordNames.has(key)) errors.push(`${position} belongs to no English or Coder dictionary word`)
+  if (!note || typeof note !== 'object') errors.push(`${position} is not an object`)
+  else checkNoteFields(position, note, true)
 })
 
 // Practice records find a corrected word under its new spelling. The old one must be gone, or its records would move too.
