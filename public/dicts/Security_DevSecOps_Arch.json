@@ -1217,7 +1217,7 @@
   {
     "name": "entropy",
     "trans": [
-      "熵",
+      "密码学熵",
       "随机性度量"
     ],
     "usphone": "ˈɛntrəpi",
@@ -1648,8 +1648,8 @@
   {
     "name": "vulnerability",
     "trans": [
-      "漏洞",
-      "脆弱性"
+      "安全漏洞",
+      "系统脆弱性"
     ],
     "usphone": "ˌvʌlnərəˈbɪləti",
     "ukphone": "ˌvʌlnərəˈbɪləti"
@@ -1657,8 +1657,8 @@
   {
     "name": "remediation",
     "trans": [
-      "修复",
-      "补救措施"
+      "漏洞修复",
+      "安全整改"
     ],
     "usphone": "rɪˌmiːdiˈeɪʃən",
     "ukphone": "rɪˌmiːdiˈeɪʃən"
@@ -1666,7 +1666,8 @@
   {
     "name": "mitigation",
     "trans": [
-      "缓解措施"
+      "安全缓解措施",
+      "风险缓释"
     ],
     "usphone": "ˌmɪtɪˈɡeɪʃən",
     "ukphone": "ˌmɪtɪˈɡeɪʃən"
@@ -1707,8 +1708,8 @@
   {
     "name": "provenance",
     "trans": [
-      "来源证明",
-      "出处"
+      "构建溯源",
+      "供应链来源证明"
     ],
     "usphone": "ˈprɑːvənəns",
     "ukphone": "ˈprɒvənəns"
@@ -2549,7 +2550,8 @@
   {
     "name": "abstraction",
     "trans": [
-      "抽象"
+      "系统抽象",
+      "抽象层"
     ],
     "usphone": "æbˈstrækʃən",
     "ukphone": "æbˈstrækʃən"
@@ -2557,7 +2559,8 @@
   {
     "name": "polymorphism",
     "trans": [
-      "多态性"
+      "编程多态性",
+      "多态"
     ],
     "usphone": "ˌpɑːliˈmɔːrfɪzəm",
     "ukphone": "ˌpɒliˈmɔːfɪzəm"
@@ -2565,7 +2568,8 @@
   {
     "name": "inheritance",
     "trans": [
-      "继承"
+      "类继承",
+      "面向对象继承"
     ],
     "usphone": "ɪnˈhɛrɪtəns",
     "ukphone": "ɪnˈhɛrɪtəns"
@@ -2655,7 +2659,7 @@
     "name": "facade",
     "trans": [
       "外观模式",
-      "门面"
+      "门面接口"
     ],
     "usphone": "fəˈsɑːd",
     "ukphone": "fəˈsɑːd"
@@ -2938,7 +2942,7 @@
   {
     "name": "resilience",
     "trans": [
-      "韧性",
+      "系统韧性",
       "弹性恢复能力"
     ],
     "usphone": "rɪˈzɪljəns",
