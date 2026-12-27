@@ -47,9 +47,12 @@ body,
 }
 
 /* On a phone, only what is in the page scrolls, so that the bars of the browser stay where they are. */
+html.phone-page {
+  /* Not on the body too. Everything in it is fixed, so it has no height, and an iPhone would cut off the windows over the page. */
+  overflow: hidden;
+}
 html.phone-page,
 html.phone-page body {
-  overflow: hidden;
   overscroll-behavior: none;
 }
 html.phone {
