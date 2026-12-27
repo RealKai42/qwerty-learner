@@ -35,7 +35,9 @@
     "name": "ooh",
     "trans": [
       "int. 嗬"
-    ]
+    ],
+    "usphone": "u",
+    "ukphone": "uː"
   },
   {
     "name": "goodbye",
@@ -59,7 +61,7 @@
       "你好么？"
     ],
     "usphone": "haʊ ɑr ju",
-    "ukphone": ""
+    "ukphone": "haʊ ɑr ju"
   },
   {
     "name": "good",
@@ -153,7 +155,9 @@
     "name": "ha ha",
     "trans": [
       "哈哈"
-    ]
+    ],
+    "usphone": "hɑ ˈhɑ",
+    "ukphone": "hɑː ˈhɑː"
   },
   {
     "name": "what",
@@ -464,7 +468,9 @@
     "name": "how many",
     "trans": [
       "多少"
-    ]
+    ],
+    "usphone": "ˌhaʊ ˈmɛni",
+    "ukphone": "ˌhaʊ ˈmɛni"
   },
   {
     "name": "one",
@@ -662,7 +668,9 @@
     "name": "you're",
     "trans": [
       "你是（= you are）"
-    ]
+    ],
+    "usphone": "jʊr",
+    "ukphone": "jɔː"
   },
   {
     "name": "teacher",
@@ -788,7 +796,9 @@
     "name": "don't",
     "trans": [
       "不（= do not）"
-    ]
+    ],
+    "usphone": "doʊnt",
+    "ukphone": "dəʊnt"
   },
   {
     "name": "know",
@@ -906,7 +916,9 @@
     "name": "that's",
     "trans": [
       "那是（= that is）"
-    ]
+    ],
+    "usphone": "ðæts",
+    "ukphone": "ðæts"
   },
   {
     "name": "me",

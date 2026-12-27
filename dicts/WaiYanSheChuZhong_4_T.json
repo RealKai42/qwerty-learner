@@ -1,2143 +1,2143 @@
 [
-    {
-        "name": "smell",
-        "trans": [
-            "v. (smelled, smelled; smelt, smelt) 有……的气味；闻；闻出",
-            "n. 气味"
-        ],
-        "usphone": "smɛl",
-        "ukphone": "smel"
-    },
-    {
-        "name": "soft",
-        "trans": [
-            "adj. 软的；柔软的"
-        ],
-        "usphone": "sɔft",
-        "ukphone": "sɒft"
-    },
-    {
-        "name": "sour",
-        "trans": [
-            "adj. 酸的；馊的"
-        ],
-        "usphone": "'saʊɚ",
-        "ukphone": "saʊə"
-    },
-    {
-        "name": "cookie",
-        "trans": [
-            "n. 小甜饼；曲奇饼"
-        ],
-        "usphone": "'kʊki",
-        "ukphone": "'kʊkɪ"
-    },
-    {
-        "name": "mm",
-        "trans": [
-            "int. 呣（用于表示食物味道好）"
-        ],
-        "usphone": "əm",
-        "ukphone": "əm"
-    },
-    {
-        "name": "pizza",
-        "trans": [
-            "n. 比萨饼"
-        ],
-        "usphone": "'pitsə",
-        "ukphone": "'piːtsə; 'pɪtsə"
-    },
-    {
-        "name": "lovely",
-        "trans": [
-            "adj. 令人愉快的；可爱的"
-        ],
-        "usphone": "'lʌvli",
-        "ukphone": "'lʌvlɪ"
-    },
-    {
-        "name": "done",
-        "trans": [
-            "adj. 做完的"
-        ],
-        "usphone": "dʌn",
-        "ukphone": "dʌn"
-    },
-    {
-        "name": "try",
-        "trans": [
-            "n. & v. 尝试；努力"
-        ],
-        "usphone": "traɪ",
-        "ukphone": "traɪ"
-    },
-    {
-        "name": "have a try",
-        "trans": [
-            "尝一尝；试试看"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "pie",
-        "trans": [
-            "n. 馅饼；派"
-        ],
-        "usphone": "paɪ",
-        "ukphone": "paɪ"
-    },
-    {
-        "name": "sound",
-        "trans": [
-            "v. 听起来；令人觉得"
-        ],
-        "usphone": "saʊnd",
-        "ukphone": "saʊnd"
-    },
-    {
-        "name": "sweet tooth",
-        "trans": [
-            "对甜食的爱好"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "salt",
-        "trans": [
-            "n. 盐；食盐"
-        ],
-        "usphone": "sɔlt",
-        "ukphone": "sɔːlt; sɒlt"
-    },
-    {
-        "name": "jam",
-        "trans": [
-            "n. 果酱"
-        ],
-        "usphone": "dʒæm",
-        "ukphone": "dʒæm"
-    },
-    {
-        "name": "for",
-        "trans": [
-            "prep. 用于；（表示持续的时间）达，计"
-        ],
-        "usphone": "fɚ; strong form fɔr",
-        "ukphone": "fə(r); strong form fɔ:(r)"
-    },
-    {
-        "name": "favourite",
-        "trans": [
-            "n. 最喜欢的人或者事"
-        ],
-        "usphone": "'fevərɪt",
-        "ukphone": "'feɪv(ə)rɪt"
-    },
-    {
-        "name": "ear",
-        "trans": [
-            "n. 耳朵"
-        ],
-        "usphone": "ɪr",
-        "ukphone": "ɪə"
-    },
-    {
-        "name": "glasses",
-        "trans": [
-            "n. [用复数] 眼镜"
-        ],
-        "usphone": "'glæsɪz",
-        "ukphone": "'glɑːsɪz"
-    },
-    {
-        "name": "jeans",
-        "trans": [
-            "n. [用复数] 牛仔裤"
-        ],
-        "usphone": "dʒiːnz",
-        "ukphone": "dʒiːnz"
-    },
-    {
-        "name": "nervous",
-        "trans": [
-            "adj. 情绪不安的；紧张的"
-        ],
-        "usphone": "'nɝvəs",
-        "ukphone": "'nɜːvəs"
-    },
-    {
-        "name": "fair",
-        "trans": [
-            "adj. （头发）金色的，浅褐色的"
-        ],
-        "usphone": "fɛr",
-        "ukphone": "feə"
-    },
-    {
-        "name": "pretty",
-        "trans": [
-            "adj. 秀丽的；标致的"
-        ],
-        "usphone": "ˈprɪtɪ",
-        "ukphone": "'prɪtɪ"
-    },
-    {
-        "name": "proud",
-        "trans": [
-            "adj. 感到自豪的；感到骄傲的"
-        ],
-        "usphone": "praʊd",
-        "ukphone": "praʊd"
-    },
-    {
-        "name": "be proud of ...",
-        "trans": [
-            "为……而感到到骄傲"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "stranger",
-        "trans": [
-            "n. 陌生人"
-        ],
-        "usphone": "'strendʒɚ",
-        "ukphone": "'streɪn(d)ʒə"
-    },
-    {
-        "name": "message",
-        "trans": [
-            "n. 电子邮件；口信；信息"
-        ],
-        "usphone": "'mɛsɪdʒ",
-        "ukphone": "'mesɪdʒ"
-    },
-    {
-        "name": "sb. can't wait",
-        "trans": [
-            "某人等不及了"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "hobby",
-        "trans": [
-            "n. 业余爱好"
-        ],
-        "usphone": "'hɑbi",
-        "ukphone": "'hɒbɪ"
-    },
-    {
-        "name": "at school",
-        "trans": [
-            "在学校；上学"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "in",
-        "trans": [
-            "adv. 参加；加入；prep. 在……期间,用，按照，以（某方式或风格）"
-        ],
-        "usphone": "ɪn",
-        "ukphone": "ɪn"
-    },
-    {
-        "name": "mark",
-        "trans": [
-            "n. 分数"
-        ],
-        "usphone": "mɑːrk",
-        "ukphone": "mɑːk"
-    },
-    {
-        "name": "love",
-        "trans": [
-            "n. （用于信尾）爱你的……"
-        ],
-        "usphone": "lʌv",
-        "ukphone": "lʌv"
-    },
-    {
-        "name": "ever",
-        "trans": [
-            "adv. 曾经；从来；在任何时候"
-        ],
-        "usphone": "'ɛvɚ",
-        "ukphone": "'evə"
-    },
-    {
-        "name": "enter",
-        "trans": [
-            "v. （使）参加；（使）报名"
-        ],
-        "usphone": "'ɛntɚ",
-        "ukphone": "'entə"
-    },
-    {
-        "name": "competition",
-        "trans": [
-            "n. 比赛；竞争"
-        ],
-        "usphone": ",kɑmpə'tɪʃən",
-        "ukphone": "ˌkɒmpəˈtɪʃn"
-    },
-    {
-        "name": "prize",
-        "trans": [
-            "n. 奖品；奖项"
-        ],
-        "usphone": "praɪz",
-        "ukphone": "praɪz"
-    },
-    {
-        "name": "first prize",
-        "trans": [
-            "一等奖"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "dream",
-        "trans": [
-            "n. 梦；梦想；adj. [只用于名词前] 梦寐以求的",
-            "v. (dreamed, dreamed; dreamt, dreamt) 做梦；梦到；梦想"
-        ],
-        "usphone": "drim",
-        "ukphone": "driːm"
-    },
-    {
-        "name": "afford",
-        "trans": [
-            "v. （有财力）买得起，付得起"
-        ],
-        "usphone": "ə'fɔrd",
-        "ukphone": "ə'fɔːd"
-    },
-    {
-        "name": "write about",
-        "trans": [
-            "编写；写作"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "make up",
-        "trans": [
-            "编写；创作"
-        ],
-        "usphone": "ˈmeɪk ʌp",
-        "ukphone": "ˈmeɪkʌp"
-    },
-    {
-        "name": "invite",
-        "trans": [
-            "vt. 邀请"
-        ],
-        "usphone": "ɪn'vaɪt",
-        "ukphone": "ɪn'vaɪt"
-    },
-    {
-        "name": "move",
-        "trans": [
-            "v. 搬家；改变……的位置"
-        ],
-        "usphone": "muv",
-        "ukphone": "muːv"
-    },
-    {
-        "name": "send",
-        "trans": [
-            "v. (sent, sent) 派遣去；命令……去"
-        ],
-        "usphone": "sɛnd",
-        "ukphone": "send"
-    },
-    {
-        "name": "Germany",
-        "trans": [
-            "n. 德国"
-        ],
-        "usphone": "'dʒɝməni",
-        "ukphone": "'dʒɜːmənɪ"
-    },
-    {
-        "name": "France",
-        "trans": [
-            "n. 法国"
-        ],
-        "usphone": "fræns",
-        "ukphone": "frɑːns"
-    },
-    {
-        "name": "tower",
-        "trans": [
-            "n. 塔"
-        ],
-        "usphone": "'taʊɚ",
-        "ukphone": "'taʊə"
-    },
-    {
-        "name": "ancient",
-        "trans": [
-            "adj. 古老的；古代的"
-        ],
-        "usphone": "ˈenʃənt",
-        "ukphone": "ˈeɪnʃənt"
-    },
-    {
-        "name": "king",
-        "trans": [
-            "n. 国王；君王"
-        ],
-        "usphone": "kɪŋ",
-        "ukphone": "kɪŋ"
-    },
-    {
-        "name": "queen",
-        "trans": [
-            "n. 女王；王后"
-        ],
-        "usphone": "kwin",
-        "ukphone": "kwiːn"
-    },
-    {
-        "name": "Arabic",
-        "trans": [
-            "n. 阿拉伯语"
-        ],
-        "usphone": "ˈærəbɪk",
-        "ukphone": "'ærəbik"
-    },
-    {
-        "name": "way",
-        "trans": [
-            "n. 方面；态度"
-        ],
-        "usphone": "we",
-        "ukphone": "weɪ"
-    },
-    {
-        "name": "mix",
-        "trans": [
-            "v. 相混合；融合"
-        ],
-        "usphone": "mɪks",
-        "ukphone": "mɪks"
-    },
-    {
-        "name": "miss",
-        "trans": [
-            "v. 惦念；怀念；想念"
-        ],
-        "usphone": "mɪs",
-        "ukphone": "mɪs"
-    },
-    {
-        "name": "count",
-        "trans": [
-            "v. 数；清点"
-        ],
-        "usphone": "kaʊnt",
-        "ukphone": "kaʊnt"
-    },
-    {
-        "name": "count down",
-        "trans": [
-            "倒数；倒计时"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "earth",
-        "trans": [
-            "n. 地球"
-        ],
-        "usphone": "ɝθ",
-        "ukphone": "ɜːθ"
-    },
-    {
-        "name": "moon",
-        "trans": [
-            "n. 月亮；月球"
-        ],
-        "usphone": "mun",
-        "ukphone": "muːn"
-    },
-    {
-        "name": "news",
-        "trans": [
-            "n. 新闻；消息"
-        ],
-        "usphone": "nuz",
-        "ukphone": "njuːz"
-    },
-    {
-        "name": "planet",
-        "trans": [
-            "n. 行星"
-        ],
-        "usphone": "'plænɪt",
-        "ukphone": "'plænɪt"
-    },
-    {
-        "name": "reach",
-        "trans": [
-            "v. 到达；抵达"
-        ],
-        "usphone": "ritʃ",
-        "ukphone": "riːtʃ"
-    },
-    {
-        "name": "yet",
-        "trans": [
-            "adv. 还，尚（用于表示某事在某一时间尚未发生，但未来也许会发生）"
-        ],
-        "usphone": "jɛt",
-        "ukphone": "jet"
-    },
-    {
-        "name": "just",
-        "trans": [
-            "adv. 刚才；刚刚"
-        ],
-        "usphone": "dʒʌst",
-        "ukphone": "dʒʌst"
-    },
-    {
-        "name": "model",
-        "trans": [
-            "n. 模型"
-        ],
-        "usphone": "'mɑdl",
-        "ukphone": "'mɒdl"
-    },
-    {
-        "name": "spaceship",
-        "trans": [
-            "n. 航天器；宇宙飞船"
-        ],
-        "usphone": "'spesʃɪp",
-        "ukphone": "'speɪsʃɪp"
-    },
-    {
-        "name": "project",
-        "trans": [
-            "n. 计划；工程；项目"
-        ],
-        "usphone": "prəˈdʒɛkt; prɑdʒɛkt",
-        "ukphone": "prəˈdʒekt; ˈprɒdʒekt"
-    },
-    {
-        "name": "no problem",
-        "trans": [
-            "没问题（用于表示乐于做某人要求做的事）"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "latest",
-        "trans": [
-            "adj. 最近的；最新的"
-        ],
-        "usphone": "'letɪst",
-        "ukphone": "'leɪtɪst"
-    },
-    {
-        "name": "on",
-        "trans": [
-            "prep. 在（播放）中；关于……"
-        ],
-        "usphone": "ɑn",
-        "ukphone": "ɒn"
-    },
-    {
-        "name": "discover",
-        "trans": [
-            "v. 发现；找到"
-        ],
-        "usphone": "dɪ'skʌvɚ",
-        "ukphone": "dɪ'skʌvə"
-    },
-    {
-        "name": "astronaut",
-        "trans": [
-            "n. 宇航员"
-        ],
-        "usphone": "'æstrəˌnɔt",
-        "ukphone": "'æstrənɔːt"
-    },
-    {
-        "name": "space travel",
-        "trans": [
-            "航天旅行"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "none",
-        "trans": [
-            "pron. 没有一人；没有一个；一点儿也没有"
-        ],
-        "usphone": "nʌn",
-        "ukphone": "nʌn"
-    },
-    {
-        "name": "environment",
-        "trans": [
-            "n. 环境"
-        ],
-        "usphone": "ɪn'vaɪrənmənt",
-        "ukphone": "ɪnˈvaɪrənmənt"
-    },
-    {
-        "name": "that",
-        "trans": [
-            "pron. 那；那个（指代已被提及的事物）"
-        ],
-        "usphone": "ðæt",
-        "ukphone": "ðæt; ðət"
-    },
-    {
-        "name": "solar",
-        "trans": [
-            "adj. 太阳的；与太阳有关的"
-        ],
-        "usphone": "'solɚ",
-        "ukphone": "'səʊlə"
-    },
-    {
-        "name": "system",
-        "trans": [
-            "n. 系统；体系"
-        ],
-        "usphone": "'sɪstəm",
-        "ukphone": "'sɪstəm"
-    },
-    {
-        "name": "solar system",
-        "trans": [
-            "太阳系"
-        ],
-        "usphone": "",
-        "ukphone": "ˈsəʊlə sɪstəm"
-    },
-    {
-        "name": "group",
-        "trans": [
-            "n. 群；组"
-        ],
-        "usphone": "ɡrup",
-        "ukphone": "gruːp"
-    },
-    {
-        "name": "galaxy",
-        "trans": [
-            "n. 星系"
-        ],
-        "usphone": "'ɡæləksi",
-        "ukphone": "'gæləksɪ"
-    },
-    {
-        "name": "universe",
-        "trans": [
-            "n. 宇宙"
-        ],
-        "usphone": "'junɪvɝs",
-        "ukphone": "'juːnɪvɜːs"
-    },
-    {
-        "name": "light",
-        "trans": [
-            "n. 光；光线；光亮"
-        ],
-        "usphone": "laɪt",
-        "ukphone": "laɪt"
-    },
-    {
-        "name": "impossible",
-        "trans": [
-            "adj. （事情）办不到的，不可能的"
-        ],
-        "usphone": "ɪm'pɑsəbl",
-        "ukphone": "ɪm'pɒsɪb(ə)l"
-    },
-    {
-        "name": "out",
-        "trans": [
-            "adv. 在远方"
-        ],
-        "usphone": "aʊt",
-        "ukphone": "aʊt"
-    },
-    {
-        "name": "communicate",
-        "trans": [
-            "v. 联系；交流"
-        ],
-        "usphone": "kə'mjunɪket",
-        "ukphone": "kə'mjuːnɪkeɪt"
-    },
-    {
-        "name": "cough",
-        "trans": [
-            "v. 咳嗽",
-            "n. 咳嗽"
-        ],
-        "usphone": "kɔf",
-        "ukphone": "kɒf"
-    },
-    {
-        "name": "fever",
-        "trans": [
-            "n. 发烧；发热"
-        ],
-        "usphone": "'fivɚ",
-        "ukphone": "'fiːvə"
-    },
-    {
-        "name": "headache",
-        "trans": [
-            "n. 头痛"
-        ],
-        "usphone": "ˈhɛdˌek",
-        "ukphone": "'hedeɪk"
-    },
-    {
-        "name": "stomach",
-        "trans": [
-            "n. 腹部；肚子"
-        ],
-        "usphone": "'stʌmək",
-        "ukphone": "'stʌmək"
-    },
-    {
-        "name": "ache",
-        "trans": [
-            "n. & v. 痛；疼痛"
-        ],
-        "usphone": "ek",
-        "ukphone": "eɪk"
-    },
-    {
-        "name": "stomach ache",
-        "trans": [
-            "胃痛；腹痛"
-        ],
-        "usphone": "ˈstʌmək eɪk",
-        "ukphone": "ˈstʌmək eɪk"
-    },
-    {
-        "name": "toothache",
-        "trans": [
-            "n. 牙痛"
-        ],
-        "usphone": "'tuθek",
-        "ukphone": "'tuːθeɪk"
-    },
-    {
-        "name": "ill",
-        "trans": [
-            "adj. 不健康的；有病的"
-        ],
-        "usphone": "ɪl",
-        "ukphone": "ɪl"
-    },
-    {
-        "name": "this",
-        "trans": [
-            "pron. 这，这个（指刚提到的或显而易见的人、物或事实等）"
-        ],
-        "usphone": "ðɪs",
-        "ukphone": "ðɪs"
-    },
-    {
-        "name": "since",
-        "trans": [
-            "prep. 自……以来",
-            "conj. 自……以来"
-        ],
-        "usphone": "sɪns",
-        "ukphone": "sɪns"
-    },
-    {
-        "name": "cold",
-        "trans": [
-            "n. 感冒；伤风"
-        ],
-        "usphone": "kold",
-        "ukphone": "kəʊld"
-    },
-    {
-        "name": "catch a cold",
-        "trans": [
-            "感冒"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "take",
-        "trans": [
-            "v. (took, taken) （用机器）测定，量取，拍摄",
-            "v. （尤指有规律地）吃，喝"
-        ],
-        "usphone": "tek",
-        "ukphone": "teɪk"
-    },
-    {
-        "name": "take sb.'s temperature",
-        "trans": [
-            "量某人的体温"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "fast food",
-        "trans": [
-            "快餐食品"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "health",
-        "trans": [
-            "n. 健康（状况）"
-        ],
-        "usphone": "hɛlθ",
-        "ukphone": "helθ"
-    },
-    {
-        "name": "well",
-        "trans": [
-            "adj. 健康的"
-        ],
-        "usphone": "wɛl",
-        "ukphone": "wel"
-    },
-    {
-        "name": "heart",
-        "trans": [
-            "n. 心；心脏"
-        ],
-        "usphone": "hɑrt",
-        "ukphone": "hɑːt"
-    },
-    {
-        "name": "active",
-        "trans": [
-            "adj. 积极的；活跃的"
-        ],
-        "usphone": "'æktɪv",
-        "ukphone": "'æktɪv"
-    },
-    {
-        "name": "pet",
-        "trans": [
-            "n. 宠物；宠畜"
-        ],
-        "usphone": "pɛt",
-        "ukphone": "pet"
-    },
-    {
-        "name": "member",
-        "trans": [
-            "n. 成员；会员"
-        ],
-        "usphone": "'mɛmbɚ",
-        "ukphone": "'membə"
-    },
-    {
-        "name": "take part in sth.",
-        "trans": [
-            "参加，参与（某事）"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "condition",
-        "trans": [
-            "n. 状况；身体状况"
-        ],
-        "usphone": "kən'dɪʃən",
-        "ukphone": "kən'dɪʃ(ə)n"
-    },
-    {
-        "name": "in excellent condition",
-        "trans": [
-            "健康状况很好"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "sleepy",
-        "trans": [
-            "adj. 困的；想睡的"
-        ],
-        "usphone": "'slipi",
-        "ukphone": "'sliːpɪ"
-    },
-    {
-        "name": "then",
-        "trans": [
-            "adv. 当时；那时"
-        ],
-        "usphone": "ðɛn",
-        "ukphone": "ðen"
-    },
-    {
-        "name": "daily",
-        "trans": [
-            "adj. 每天的；天天的"
-        ],
-        "usphone": "'delɪ",
-        "ukphone": "'deɪlɪ"
-    },
-    {
-        "name": "weak",
-        "trans": [
-            "adj. 弱的；虚弱的"
-        ],
-        "usphone": "wik",
-        "ukphone": "wiːk"
-    },
-    {
-        "name": "illness",
-        "trans": [
-            "n. 病；疾病"
-        ],
-        "usphone": "'ɪlnəs",
-        "ukphone": "ˈɪlnəs"
-    },
-    {
-        "name": "exercise",
-        "trans": [
-            "n. & v. 运动；锻炼"
-        ],
-        "usphone": "'ɛksɚsaɪz",
-        "ukphone": "'eksəsaɪz"
-    },
-    {
-        "name": "awful",
-        "trans": [
-            "adj. 极讨厌的；极坏的"
-        ],
-        "usphone": "'ɔfl",
-        "ukphone": "'ɔːfʊl"
-    },
-    {
-        "name": "feel awful",
-        "trans": [
-            "感到不舒服"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "all over",
-        "trans": [
-            "浑身；到处"
-        ],
-        "usphone": "ɔːl ˈoʊvər",
-        "ukphone": "ɔːl ˈəʊvə(r)"
-    },
-    {
-        "name": "perhaps",
-        "trans": [
-            "adv. 可能；也许"
-        ],
-        "usphone": "pərˈhæps",
-        "ukphone": "pəˈhæps"
-    },
-    {
-        "name": "cartoon",
-        "trans": [
-            "n. 漫画；动画片"
-        ],
-        "usphone": "kɑr'tun",
-        "ukphone": "kɑː'tuːn"
-    },
-    {
-        "name": "handsome",
-        "trans": [
-            "adj. 漂亮的；英俊的"
-        ],
-        "usphone": "'hænsəm",
-        "ukphone": "'hæns(ə)m"
-    },
-    {
-        "name": "smart",
-        "trans": [
-            "adj. 聪明的；机灵的"
-        ],
-        "usphone": "smɑrt",
-        "ukphone": "smɑːt"
-    },
-    {
-        "name": "sky",
-        "trans": [
-            "n. 天；天空"
-        ],
-        "usphone": "skaɪ",
-        "ukphone": "skaɪ"
-    },
-    {
-        "name": "fight",
-        "trans": [
-            "v. (fought, fought) 与……战斗",
-            "v. 战斗；斗争"
-        ],
-        "usphone": "faɪt",
-        "ukphone": "faɪt"
-    },
-    {
-        "name": "cool",
-        "trans": [
-            "adj. 时髦的；酷的"
-        ],
-        "usphone": "kul",
-        "ukphone": "kuːl"
-    },
-    {
-        "name": "hero",
-        "trans": [
-            "n. 英雄；男主角"
-        ],
-        "usphone": "'hɪro",
-        "ukphone": "'hɪərəʊ"
-    },
-    {
-        "name": "humorous",
-        "trans": [
-            "adj. 幽默的；滑稽的"
-        ],
-        "usphone": "'hjumərəs",
-        "ukphone": "'hjuːm(ə)rəs"
-    },
-    {
-        "name": "can't help doing sth.",
-        "trans": [
-            "忍不住做某事"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "laugh",
-        "trans": [
-            "n. & v. 笑；发笑"
-        ],
-        "usphone": "læf",
-        "ukphone": "lɑːf"
-    },
-    {
-        "name": "lesson",
-        "trans": [
-            "n. 经验；教训"
-        ],
-        "usphone": "'lɛsn",
-        "ukphone": "'les(ə)n"
-    },
-    {
-        "name": "orange-and-white",
-        "trans": [
-            "adj. 橙白相间的"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "ugly",
-        "trans": [
-            "adj. 难看的；丑陋的"
-        ],
-        "usphone": "'ʌɡli",
-        "ukphone": "'ʌglɪ"
-    },
-    {
-        "name": "win the heart of sb.",
-        "trans": [
-            "赢得某人的心"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "schoolbag",
-        "trans": [
-            "n. 书包"
-        ],
-        "usphone": "ˈskulˌbæɡ",
-        "ukphone": "'skuːlbæɡ"
-    },
-    {
-        "name": "lead",
-        "trans": [
-            "v. (led, led) 领导；率领"
-        ],
-        "usphone": "lid; lɛd",
-        "ukphone": "li:d;led"
-    },
-    {
-        "name": "clever",
-        "trans": [
-            "adj. 聪明的；机灵的"
-        ],
-        "usphone": "'klɛvɚ",
-        "ukphone": "'klevə"
-    },
-    {
-        "name": "as",
-        "trans": [
-            "conj. 当……时"
-        ],
-        "usphone": "æz; əz",
-        "ukphone": "æz; əz"
-    },
-    {
-        "name": "mess",
-        "trans": [
-            "n. 脏乱；凌乱"
-        ],
-        "usphone": "mɛs",
-        "ukphone": "mes"
-    },
-    {
-        "name": "heaven",
-        "trans": [
-            "n. 天国；天堂"
-        ],
-        "usphone": "ˈhɛvən",
-        "ukphone": "'hev(ə)n"
-    },
-    {
-        "name": "expect",
-        "trans": [
-            "v. 期盼；等待"
-        ],
-        "usphone": "ɪk'spɛkt",
-        "ukphone": "ɪkˈspekt"
-    },
-    {
-        "name": "artist",
-        "trans": [
-            "n. 艺术家；画家"
-        ],
-        "usphone": "'ɑrtɪst",
-        "ukphone": "'ɑːtɪst"
-    },
-    {
-        "name": "invent",
-        "trans": [
-            "v. 发明；创造"
-        ],
-        "usphone": "ɪn'vɛnt",
-        "ukphone": "ɪn'vent"
-    },
-    {
-        "name": "copy",
-        "trans": [
-            "n. （一）本；（一）份"
-        ],
-        "usphone": "'kɑpi",
-        "ukphone": "'kɒpɪ"
-    },
-    {
-        "name": "black-and-white",
-        "trans": [
-            "adj. 黑白的"
-        ],
-        "usphone": "'blækən'hwait",
-        "ukphone": "'blækən'hwait"
-    },
-    {
-        "name": "own",
-        "trans": [
-            "adj. 自己的"
-        ],
-        "usphone": "on",
-        "ukphone": "əʊn"
-    },
-    {
-        "name": "private",
-        "trans": [
-            "adj. 私人的；个人的"
-        ],
-        "usphone": "ˈpraɪvɪt",
-        "ukphone": "ˈpraɪvɪt"
-    },
-    {
-        "name": "create",
-        "trans": [
-            "vt. 创造"
-        ],
-        "usphone": "krɪ'et",
-        "ukphone": "kriː'eɪt"
-    },
-    {
-        "name": "satisfy",
-        "trans": [
-            "v. 满足；使满意"
-        ],
-        "usphone": "'sætɪsfaɪ",
-        "ukphone": "'sætɪsfaɪ"
-    },
-    {
-        "name": "fan",
-        "trans": [
-            "n. 扇子"
-        ],
-        "usphone": "fæn",
-        "ukphone": "fæn"
-    },
-    {
-        "name": "stamp",
-        "trans": [
-            "n. 邮票"
-        ],
-        "usphone": "stæmp",
-        "ukphone": "stæmp"
-    },
-    {
-        "name": "tidy up",
-        "trans": [
-            "使整齐；使整洁"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "shelf",
-        "trans": [
-            "n. 隔板；架子"
-        ],
-        "usphone": "ʃɛlf",
-        "ukphone": "ʃelf"
-    },
-    {
-        "name": "have a look",
-        "trans": [
-            "看一看"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "As",
-        "trans": [
-            "prep. 作为；conj. 当"
-        ],
-        "usphone": "əz",
-        "ukphone": "əz"
-    },
-    {
-        "name": "coin",
-        "trans": [
-            "n. 硬币"
-        ],
-        "usphone": "kɔɪn",
-        "ukphone": "kɒɪn"
-    },
-    {
-        "name": "note",
-        "trans": [
-            "n. 纸币"
-        ],
-        "usphone": "not",
-        "ukphone": "nəʊt"
-    },
-    {
-        "name": "pound",
-        "trans": [
-            "n. 英镑"
-        ],
-        "usphone": "paʊnd",
-        "ukphone": "paʊnd"
-    },
-    {
-        "name": "dollar",
-        "trans": [
-            "n. （美国、加拿大、澳大利亚等国的货币单位）元"
-        ],
-        "usphone": "'dɑlɚ",
-        "ukphone": "'dɒlə"
-    },
-    {
-        "name": "must",
-        "trans": [
-            "v. 一定，肯定（用于表示某事可能是真实的）"
-        ],
-        "usphone": "mʌst",
-        "ukphone": "mʌst"
-    },
-    {
-        "name": "valuable",
-        "trans": [
-            "adj. 值钱的；有价值的"
-        ],
-        "usphone": "ˈvæljuəbəl; ˈvæljə-",
-        "ukphone": "'væljʊəb(ə)l"
-    },
-    {
-        "name": "with",
-        "trans": [
-            "prep. 用……"
-        ],
-        "usphone": "wɪð; wɪθ",
-        "ukphone": "wɪð"
-    },
-    {
-        "name": "value",
-        "trans": [
-            "n. 价值；有用性"
-        ],
-        "usphone": "'vælju",
-        "ukphone": "'væljuː"
-    },
-    {
-        "name": "Just",
-        "trans": [
-            "adv. 只是；仅仅"
-        ],
-        "usphone": "dʒʌst",
-        "ukphone": "dʒʌst"
-    },
-    {
-        "name": "person",
-        "trans": [
-            "n. 人（通常指成年人）"
-        ],
-        "usphone": "'pɝsn",
-        "ukphone": "'pɜːs(ə)n"
-    },
-    {
-        "name": "interest",
-        "trans": [
-            "n. 兴趣；爱好"
-        ],
-        "usphone": "'ɪntrəst",
-        "ukphone": "'ɪnt(ə)rɪst"
-    },
-    {
-        "name": "skill",
-        "trans": [
-            "n. 技能；技艺"
-        ],
-        "usphone": "skɪl",
-        "ukphone": "skɪl"
-    },
-    {
-        "name": "activity",
-        "trans": [
-            "n. 活动"
-        ],
-        "usphone": "ækˈtɪvətɪ",
-        "ukphone": "ækˈtɪvətɪ"
-    },
-    {
-        "name": "sailing",
-        "trans": [
-            "n. 航海；航行"
-        ],
-        "usphone": "'selɪŋ",
-        "ukphone": "'seɪlɪŋ"
-    },
-    {
-        "name": "come out",
-        "trans": [
-            "出版；问世"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "result",
-        "trans": [
-            "n. 结果；后果"
-        ],
-        "usphone": "rɪ'zʌlt",
-        "ukphone": "rɪ'zʌlt"
-    },
-    {
-        "name": "as a result",
-        "trans": [
-            "结果；因此"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "pleasure",
-        "trans": [
-            "n. 愉悦；快乐"
-        ],
-        "usphone": "ˈplɛʒɚ",
-        "ukphone": "'pleʒə"
-    },
-    {
-        "name": "success",
-        "trans": [
-            "n. 成功；成就"
-        ],
-        "usphone": "sək'sɛs",
-        "ukphone": "sək'ses"
-    },
-    {
-        "name": "list",
-        "trans": [
-            "n. 名单；清单"
-        ],
-        "usphone": "lɪst",
-        "ukphone": "lɪst"
-    },
-    {
-        "name": "make a list",
-        "trans": [
-            "列清单"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "crazy",
-        "trans": [
-            "adj. 发疯的；荒唐的"
-        ],
-        "usphone": "'krezi",
-        "ukphone": "'kreɪzɪ"
-    },
-    {
-        "name": "at the end of",
-        "trans": [
-            "在……的结尾；在……的末端"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "shorts",
-        "trans": [
-            "n. [用复数] 短裤"
-        ],
-        "usphone": "ʃɔrts",
-        "ukphone": "ʃɔːts"
-    },
-    {
-        "name": "trousers",
-        "trans": [
-            "n. [用复数] 裤子"
-        ],
-        "usphone": "'traʊzɚz",
-        "ukphone": "'traʊzəz"
-    },
-    {
-        "name": "sunglasses",
-        "trans": [
-            "n. [用复数] 太阳镜；墨镜"
-        ],
-        "usphone": "'sʌnɡlæsɪz",
-        "ukphone": "'sʌnglɑːsɪz"
-    },
-    {
-        "name": "homestay",
-        "trans": [
-            "n. 家庭寄宿"
-        ],
-        "usphone": "'homste",
-        "ukphone": "'həʊmsteɪ"
-    },
-    {
-        "name": "weigh",
-        "trans": [
-            "v. 重量有……；重……"
-        ],
-        "usphone": "weɪ",
-        "ukphone": "weɪ"
-    },
-    {
-        "name": "total",
-        "trans": [
-            "adj. 总的；全部的"
-        ],
-        "usphone": "'totl",
-        "ukphone": "'təʊt(ə)l"
-    },
-    {
-        "name": "weight",
-        "trans": [
-            "n. 重量"
-        ],
-        "usphone": "wet",
-        "ukphone": "weɪt"
-    },
-    {
-        "name": "passport",
-        "trans": [
-            "n. 护照"
-        ],
-        "usphone": "'pæspɔrt",
-        "ukphone": "'pɑːspɔːt"
-    },
-    {
-        "name": "culture",
-        "trans": [
-            "n. 文化"
-        ],
-        "usphone": "'kʌltʃɚ",
-        "ukphone": "'kʌltʃə"
-    },
-    {
-        "name": "at the same time",
-        "trans": [
-            "同时"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "last",
-        "trans": [
-            "v. 持续；延续"
-        ],
-        "usphone": "læst",
-        "ukphone": "lɑːst"
-    },
-    {
-        "name": "depend",
-        "trans": [
-            "v. 视……而定；决定（于）"
-        ],
-        "usphone": "dɪ'pɛnd",
-        "ukphone": "dɪ'pend"
-    },
-    {
-        "name": "depend on",
-        "trans": [
-            "取决于；决定于"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "provide",
-        "trans": [
-            "v. 提供；供应"
-        ],
-        "usphone": "prə'vaɪd",
-        "ukphone": "prə'vaɪd"
-    },
-    {
-        "name": "test",
-        "trans": [
-            "n. 测验；考试",
-            "v. 测验；考察"
-        ],
-        "usphone": "tɛst",
-        "ukphone": "test"
-    },
-    {
-        "name": "progress",
-        "trans": [
-            "n. 进步；进展",
-            "v. （继续）发展，推进"
-        ],
-        "usphone": "'prɑɡrɛs",
-        "ukphone": "'prəʊgres"
-    },
-    {
-        "name": "guest",
-        "trans": [
-            "n. 客人；宾客"
-        ],
-        "usphone": "ɡɛst",
-        "ukphone": "gest"
-    },
-    {
-        "name": "daily life",
-        "trans": [
-            "日常生活"
-        ],
-        "usphone": "ˈdeɪli laɪf",
-        "ukphone": "ˈdeɪli laɪf"
-    },
-    {
-        "name": "form",
-        "trans": [
-            "v. 形成",
-            "n. 表格"
-        ],
-        "usphone": "fɔrm",
-        "ukphone": "fɔːm"
-    },
-    {
-        "name": "friendship",
-        "trans": [
-            "n. 友谊；友好"
-        ],
-        "usphone": "'frɛndʃɪp",
-        "ukphone": "'fren(d)ʃɪp"
-    },
-    {
-        "name": "stay in touch with sb.",
-        "trans": [
-            "（与某人）保持联系"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "prefer",
-        "trans": [
-            "v. 更喜爱；钟爱"
-        ],
-        "usphone": "prɪ'fɝ",
-        "ukphone": "prɪ'fɜː"
-    },
-    {
-        "name": "certain",
-        "trans": [
-            "adj. 确定的；无疑的"
-        ],
-        "usphone": "'sɝtn",
-        "ukphone": "'sɜːt(ə)n; -tɪn"
-    },
-    {
-        "name": "fill",
-        "trans": [
-            "v. 填满；填充"
-        ],
-        "usphone": "fɪl",
-        "ukphone": "fɪl"
-    },
-    {
-        "name": "fill out",
-        "trans": [
-            "填写；填充"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "hardly",
-        "trans": [
-            "adv. 几乎不；几乎没"
-        ],
-        "usphone": "'hɑrdli",
-        "ukphone": "'hɑːdlɪ"
-    },
-    {
-        "name": "take up",
-        "trans": [
-            "占去（时间或空间）"
-        ],
-        "usphone": "ˈteɪk ʌp",
-        "ukphone": "ˈteɪk ʌp"
-    },
-    {
-        "name": "point out",
-        "trans": [
-            "指出；指明"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "sights",
-        "trans": [
-            "n. [用复数] 风景；名胜"
-        ],
-        "usphone": "saits",
-        "ukphone": "saits"
-    },
-    {
-        "name": "thirsty",
-        "trans": [
-            "adj. 渴的"
-        ],
-        "usphone": "'θɝsti",
-        "ukphone": "'θɜːstɪ"
-    },
-    {
-        "name": "at the top of",
-        "trans": [
-            "在……的顶端"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "waste",
-        "trans": [
-            "v. 浪费；滥用",
-            "n. 浪费；滥用"
-        ],
-        "usphone": "west",
-        "ukphone": "weɪst"
-    },
-    {
-        "name": "square",
-        "trans": [
-            "adj. （表示面积单位）平方的"
-        ],
-        "usphone": "skwɛr",
-        "ukphone": "skweə"
-    },
-    {
-        "name": "kilometre",
-        "trans": [
-            "n. 千米；公里"
-        ],
-        "usphone": "kɪ'lɔmɪtɚ",
-        "ukphone": "'kɪlə,miːtə; kɪ'lɒmɪtə"
-    },
-    {
-        "name": "shape",
-        "trans": [
-            "n. 外形；形状"
-        ],
-        "usphone": "ʃep",
-        "ukphone": "ʃeɪp"
-    },
-    {
-        "name": "human",
-        "trans": [
-            "n. 人"
-        ],
-        "usphone": "'hjumən",
-        "ukphone": "'hjuːmən"
-    },
-    {
-        "name": "wake",
-        "trans": [
-            "v. (woke, woken) 唤醒；醒来"
-        ],
-        "usphone": "wek",
-        "ukphone": "weɪk"
-    },
-    {
-        "name": "wake sb. up",
-        "trans": [
-            "唤醒某人"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "somebody",
-        "trans": [
-            "pron. 某人；有人"
-        ],
-        "usphone": "'sʌmbədi",
-        "ukphone": "'sʌmbədɪ"
-    },
-    {
-        "name": "about",
-        "trans": [
-            "adv. 向四周；向各处"
-        ],
-        "usphone": "ə'baʊt",
-        "ukphone": "ə'baʊt"
-    },
-    {
-        "name": "path",
-        "trans": [
-            "n. 小路；路径"
-        ],
-        "usphone": "pæθ",
-        "ukphone": "pɑːθ"
-    },
-    {
-        "name": "pull",
-        "trans": [
-            "v. （用手）拉，牵，扯"
-        ],
-        "usphone": "pʊl",
-        "ukphone": "pʊl"
-    },
-    {
-        "name": "freshwater",
-        "trans": [
-            "adj. 淡水的"
-        ],
-        "usphone": "'frɛʃwɔtɚ",
-        "ukphone": "'freʃwɔːtə"
-    },
-    {
-        "name": "helpline",
-        "trans": [
-            "n. 服务热线"
-        ],
-        "usphone": "'hɛlplaɪn",
-        "ukphone": "ˈhelplaɪn"
-    },
-    {
-        "name": "separate",
-        "trans": [
-            "v. 使分开；分隔",
-            "adj. 分开的；单独的"
-        ],
-        "usphone": "(for v.) sɛpəˌret; (for adj.) sɛprɪt",
-        "ukphone": "(for v.) ˈsepəreɪt; (for adj.) ˈseprət"
-    },
-    {
-        "name": "explain",
-        "trans": [
-            "v. 解释；说明"
-        ],
-        "usphone": "ɪk'splen",
-        "ukphone": "ɪk'spleɪn"
-    },
-    {
-        "name": "mention",
-        "trans": [
-            "vt. 提及；谈到"
-        ],
-        "usphone": "'mɛnʃən",
-        "ukphone": "'menʃ(ə)n"
-    },
-    {
-        "name": "refuse",
-        "trans": [
-            "v. 拒绝"
-        ],
-        "usphone": "ri'fjʊz",
-        "ukphone": "rɪ'fjuːz"
-    },
-    {
-        "name": "treat",
-        "trans": [
-            "v. 对待；看待"
-        ],
-        "usphone": "trit",
-        "ukphone": "triːt"
-    },
-    {
-        "name": "herself",
-        "trans": [
-            "pron. 她自己"
-        ],
-        "usphone": "hɝ'sɛlf",
-        "ukphone": "hɜː'self"
-    },
-    {
-        "name": "whether",
-        "trans": [
-            "conj. 是否"
-        ],
-        "usphone": "'wɛðɚ",
-        "ukphone": "'weðə"
-    },
-    {
-        "name": "lonely",
-        "trans": [
-            "adj. 孤独的；寂寞的"
-        ],
-        "usphone": "'lonli",
-        "ukphone": "'ləʊnlɪ"
-    },
-    {
-        "name": "regret",
-        "trans": [
-            "n. & v. 懊悔；遗憾"
-        ],
-        "usphone": "rɪ'ɡrɛt",
-        "ukphone": "rɪ'gret"
-    },
-    {
-        "name": "patient",
-        "trans": [
-            "adj. 有耐心的；能忍耐的"
-        ],
-        "usphone": "ˈpeʃənt",
-        "ukphone": "'peɪʃ(ə)nt"
-    },
-    {
-        "name": "introduce",
-        "trans": [
-            "v. 介绍；引见"
-        ],
-        "usphone": "ˌɪntrə'dus",
-        "ukphone": "ɪntrə'djuːs"
-    },
-    {
-        "name": "encourage",
-        "trans": [
-            "v. 鼓励；激励"
-        ],
-        "usphone": "ɪn'kɝrɪdʒ",
-        "ukphone": "ɪn'kʌrɪdʒ; en-"
-    },
-    {
-        "name": "join in",
-        "trans": [
-            "参加"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "No problem",
-        "trans": [
-            "没什么，没关系（用于礼貌地回答某人的感谢或道歉）"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "silence",
-        "trans": [
-            "n. 寂静；无声"
-        ],
-        "usphone": "'saɪləns",
-        "ukphone": "'saɪləns"
-    },
-    {
-        "name": "in silence",
-        "trans": [
-            "安静地；沉默地"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "pass",
-        "trans": [
-            "v. 经过；通过"
-        ],
-        "usphone": "pæs",
-        "ukphone": "pɑːs"
-    },
-    {
-        "name": "bright",
-        "trans": [
-            "adj. 欢快的；明亮的"
-        ],
-        "usphone": "braɪt",
-        "ukphone": "braɪt"
-    },
-    {
-        "name": "treasure",
-        "trans": [
-            "n. 珍宝；珍贵之物"
-        ],
-        "usphone": "'trɛʒɚ",
-        "ukphone": "'treʒə"
-    },
-    {
-        "name": "day by day",
-        "trans": [
-            "一天天地；渐渐地"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "trust",
-        "trans": [
-            "v. 信任；信赖",
-            "n. 信任；信赖"
-        ],
-        "usphone": "trʌst",
-        "ukphone": "trʌst"
-    },
-    {
-        "name": "include",
-        "trans": [
-            "v. 包括；把……列为一部分"
-        ],
-        "usphone": "ɪn'klud",
-        "ukphone": "ɪn'kluːd"
-    },
-    {
-        "name": "circle",
-        "trans": [
-            "n. （熟悉的、相关的人形成的）圈子"
-        ],
-        "usphone": "'sɝkl",
-        "ukphone": "'sɜːk(ə)l"
-    },
-    {
-        "name": "stick",
-        "trans": [
-            "v. (stuck, stuck) 粘；粘贴"
-        ],
-        "usphone": "stɪk",
-        "ukphone": "stɪk"
-    },
-    {
-        "name": "glue",
-        "trans": [
-            "n. 胶水"
-        ],
-        "usphone": "ɡlu",
-        "ukphone": "gluː"
-    },
-    {
-        "name": "suggestion",
-        "trans": [
-            "n. 提议；建议"
-        ],
-        "usphone": "sə'dʒɛstʃən",
-        "ukphone": "sə'dʒestʃ(ə)n"
-    },
-    {
-        "name": "director",
-        "trans": [
-            "n. 导演；主管；经理"
-        ],
-        "usphone": "dɪˈrɛktɚ, daɪ-",
-        "ukphone": "dɪ'rektə; daɪ-"
-    },
-    {
-        "name": "show",
-        "trans": [
-            "v. 引领；带领"
-        ],
-        "usphone": "ʃo",
-        "ukphone": "ʃəʊ"
-    },
-    {
-        "name": "around",
-        "trans": [
-            "adv. 到处；向各处"
-        ],
-        "usphone": "ə'raʊnd",
-        "ukphone": "ə'raʊnd"
-    },
-    {
-        "name": "show sb. around",
-        "trans": [
-            "带某人参观；给某人做向导"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "on air",
-        "trans": [
-            "（广播或电视）播出"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "avoid",
-        "trans": [
-            "v. 避免；防止"
-        ],
-        "usphone": "ə'vɔɪd",
-        "ukphone": "ə'vɒɪd"
-    },
-    {
-        "name": "background",
-        "trans": [
-            "n. 背景；后景"
-        ],
-        "usphone": "'bækɡraʊnd",
-        "ukphone": "'bækgraʊnd"
-    },
-    {
-        "name": "national",
-        "trans": [
-            "adj. 国家的；国内的"
-        ],
-        "usphone": "'næʃnəl",
-        "ukphone": "'næʃ(ə)n(ə)l"
-    },
-    {
-        "name": "international",
-        "trans": [
-            "adj. 国际的；世界的"
-        ],
-        "usphone": ",ɪntɚ'næʃnəl",
-        "ukphone": "ɪntə'næʃ(ə)n(ə)l"
-    },
-    {
-        "name": "presenter",
-        "trans": [
-            "n. 主持人"
-        ],
-        "usphone": "prɪ'zɛntɚ",
-        "ukphone": "prɪ'zentə"
-    },
-    {
-        "name": "interview",
-        "trans": [
-            "v. 采访；访谈",
-            "n. 采访；访问"
-        ],
-        "usphone": "'ɪntɚvju",
-        "ukphone": "'ɪntəvjuː"
-    },
-    {
-        "name": "seem",
-        "trans": [
-            "v. 看来；似乎"
-        ],
-        "usphone": "sim",
-        "ukphone": "siːm"
-    },
-    {
-        "name": "listener",
-        "trans": [
-            "n. 听众；听者"
-        ],
-        "usphone": "'lɪsənɚ",
-        "ukphone": "'lɪs(ə)nə"
-    },
-    {
-        "name": "in person",
-        "trans": [
-            "亲自；本人"
-        ],
-        "usphone": "",
-        "ukphone": ""
-    },
-    {
-        "name": "part-time",
-        "trans": [
-            "adj. 兼职的"
-        ],
-        "usphone": ",pɑrt'taɪm",
-        "ukphone": ",pɑ:t'taɪm"
-    },
-    {
-        "name": "article",
-        "trans": [
-            "n. 文章；报道"
-        ],
-        "usphone": "'ɑrtɪkl",
-        "ukphone": "'ɑːtɪk(ə)l"
-    },
-    {
-        "name": "studio",
-        "trans": [
-            "n. 录制室；录音室"
-        ],
-        "usphone": "'studɪo",
-        "ukphone": "'stjuːdɪəʊ"
-    },
-    {
-        "name": "purpose",
-        "trans": [
-            "n. 意图；目的"
-        ],
-        "usphone": "'pɝpəs",
-        "ukphone": "'pɜːpəs"
-    }
+  {
+    "name": "smell",
+    "trans": [
+      "v. (smelled, smelled; smelt, smelt) 有……的气味；闻；闻出",
+      "n. 气味"
+    ],
+    "usphone": "smɛl",
+    "ukphone": "smel"
+  },
+  {
+    "name": "soft",
+    "trans": [
+      "adj. 软的；柔软的"
+    ],
+    "usphone": "sɔft",
+    "ukphone": "sɒft"
+  },
+  {
+    "name": "sour",
+    "trans": [
+      "adj. 酸的；馊的"
+    ],
+    "usphone": "'saʊɚ",
+    "ukphone": "saʊə"
+  },
+  {
+    "name": "cookie",
+    "trans": [
+      "n. 小甜饼；曲奇饼"
+    ],
+    "usphone": "'kʊki",
+    "ukphone": "'kʊkɪ"
+  },
+  {
+    "name": "mm",
+    "trans": [
+      "int. 呣（用于表示食物味道好）"
+    ],
+    "usphone": "əm",
+    "ukphone": "əm"
+  },
+  {
+    "name": "pizza",
+    "trans": [
+      "n. 比萨饼"
+    ],
+    "usphone": "'pitsə",
+    "ukphone": "'piːtsə; 'pɪtsə"
+  },
+  {
+    "name": "lovely",
+    "trans": [
+      "adj. 令人愉快的；可爱的"
+    ],
+    "usphone": "'lʌvli",
+    "ukphone": "'lʌvlɪ"
+  },
+  {
+    "name": "done",
+    "trans": [
+      "adj. 做完的"
+    ],
+    "usphone": "dʌn",
+    "ukphone": "dʌn"
+  },
+  {
+    "name": "try",
+    "trans": [
+      "n. & v. 尝试；努力"
+    ],
+    "usphone": "traɪ",
+    "ukphone": "traɪ"
+  },
+  {
+    "name": "have a try",
+    "trans": [
+      "尝一尝；试试看"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pie",
+    "trans": [
+      "n. 馅饼；派"
+    ],
+    "usphone": "paɪ",
+    "ukphone": "paɪ"
+  },
+  {
+    "name": "sound",
+    "trans": [
+      "v. 听起来；令人觉得"
+    ],
+    "usphone": "saʊnd",
+    "ukphone": "saʊnd"
+  },
+  {
+    "name": "sweet tooth",
+    "trans": [
+      "对甜食的爱好"
+    ],
+    "usphone": "ˌswit ˈtuθ",
+    "ukphone": "ˌswiːt ˈtuːθ"
+  },
+  {
+    "name": "salt",
+    "trans": [
+      "n. 盐；食盐"
+    ],
+    "usphone": "sɔlt",
+    "ukphone": "sɔːlt; sɒlt"
+  },
+  {
+    "name": "jam",
+    "trans": [
+      "n. 果酱"
+    ],
+    "usphone": "dʒæm",
+    "ukphone": "dʒæm"
+  },
+  {
+    "name": "for",
+    "trans": [
+      "prep. 用于；（表示持续的时间）达，计"
+    ],
+    "usphone": "fɚ; strong form fɔr",
+    "ukphone": "fə(r); strong form fɔ:(r)"
+  },
+  {
+    "name": "favourite",
+    "trans": [
+      "n. 最喜欢的人或者事"
+    ],
+    "usphone": "'fevərɪt",
+    "ukphone": "'feɪv(ə)rɪt"
+  },
+  {
+    "name": "ear",
+    "trans": [
+      "n. 耳朵"
+    ],
+    "usphone": "ɪr",
+    "ukphone": "ɪə"
+  },
+  {
+    "name": "glasses",
+    "trans": [
+      "n. [用复数] 眼镜"
+    ],
+    "usphone": "'glæsɪz",
+    "ukphone": "'glɑːsɪz"
+  },
+  {
+    "name": "jeans",
+    "trans": [
+      "n. [用复数] 牛仔裤"
+    ],
+    "usphone": "dʒiːnz",
+    "ukphone": "dʒiːnz"
+  },
+  {
+    "name": "nervous",
+    "trans": [
+      "adj. 情绪不安的；紧张的"
+    ],
+    "usphone": "'nɝvəs",
+    "ukphone": "'nɜːvəs"
+  },
+  {
+    "name": "fair",
+    "trans": [
+      "adj. （头发）金色的，浅褐色的"
+    ],
+    "usphone": "fɛr",
+    "ukphone": "feə"
+  },
+  {
+    "name": "pretty",
+    "trans": [
+      "adj. 秀丽的；标致的"
+    ],
+    "usphone": "ˈprɪtɪ",
+    "ukphone": "'prɪtɪ"
+  },
+  {
+    "name": "proud",
+    "trans": [
+      "adj. 感到自豪的；感到骄傲的"
+    ],
+    "usphone": "praʊd",
+    "ukphone": "praʊd"
+  },
+  {
+    "name": "be proud of ...",
+    "trans": [
+      "为……而感到到骄傲"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "stranger",
+    "trans": [
+      "n. 陌生人"
+    ],
+    "usphone": "'strendʒɚ",
+    "ukphone": "'streɪn(d)ʒə"
+  },
+  {
+    "name": "message",
+    "trans": [
+      "n. 电子邮件；口信；信息"
+    ],
+    "usphone": "'mɛsɪdʒ",
+    "ukphone": "'mesɪdʒ"
+  },
+  {
+    "name": "sb. can't wait",
+    "trans": [
+      "某人等不及了"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hobby",
+    "trans": [
+      "n. 业余爱好"
+    ],
+    "usphone": "'hɑbi",
+    "ukphone": "'hɒbɪ"
+  },
+  {
+    "name": "at school",
+    "trans": [
+      "在学校；上学"
+    ],
+    "usphone": "ət ˈskul",
+    "ukphone": "ət ˈskuːl"
+  },
+  {
+    "name": "in",
+    "trans": [
+      "adv. 参加；加入；prep. 在……期间,用，按照，以（某方式或风格）"
+    ],
+    "usphone": "ɪn",
+    "ukphone": "ɪn"
+  },
+  {
+    "name": "mark",
+    "trans": [
+      "n. 分数"
+    ],
+    "usphone": "mɑːrk",
+    "ukphone": "mɑːk"
+  },
+  {
+    "name": "love",
+    "trans": [
+      "n. （用于信尾）爱你的……"
+    ],
+    "usphone": "lʌv",
+    "ukphone": "lʌv"
+  },
+  {
+    "name": "ever",
+    "trans": [
+      "adv. 曾经；从来；在任何时候"
+    ],
+    "usphone": "'ɛvɚ",
+    "ukphone": "'evə"
+  },
+  {
+    "name": "enter",
+    "trans": [
+      "v. （使）参加；（使）报名"
+    ],
+    "usphone": "'ɛntɚ",
+    "ukphone": "'entə"
+  },
+  {
+    "name": "competition",
+    "trans": [
+      "n. 比赛；竞争"
+    ],
+    "usphone": ",kɑmpə'tɪʃən",
+    "ukphone": "ˌkɒmpəˈtɪʃn"
+  },
+  {
+    "name": "prize",
+    "trans": [
+      "n. 奖品；奖项"
+    ],
+    "usphone": "praɪz",
+    "ukphone": "praɪz"
+  },
+  {
+    "name": "first prize",
+    "trans": [
+      "一等奖"
+    ],
+    "usphone": "ˌfɝst ˈpraɪz",
+    "ukphone": "ˌfɜːst ˈpraɪz"
+  },
+  {
+    "name": "dream",
+    "trans": [
+      "n. 梦；梦想；adj. [只用于名词前] 梦寐以求的",
+      "v. (dreamed, dreamed; dreamt, dreamt) 做梦；梦到；梦想"
+    ],
+    "usphone": "drim",
+    "ukphone": "driːm"
+  },
+  {
+    "name": "afford",
+    "trans": [
+      "v. （有财力）买得起，付得起"
+    ],
+    "usphone": "ə'fɔrd",
+    "ukphone": "ə'fɔːd"
+  },
+  {
+    "name": "write about",
+    "trans": [
+      "编写；写作"
+    ],
+    "usphone": "ˈraɪt əˌbaʊt",
+    "ukphone": "ˈraɪt əˌbaʊt"
+  },
+  {
+    "name": "make up",
+    "trans": [
+      "编写；创作"
+    ],
+    "usphone": "ˈmeɪk ʌp",
+    "ukphone": "ˈmeɪkʌp"
+  },
+  {
+    "name": "invite",
+    "trans": [
+      "vt. 邀请"
+    ],
+    "usphone": "ɪn'vaɪt",
+    "ukphone": "ɪn'vaɪt"
+  },
+  {
+    "name": "move",
+    "trans": [
+      "v. 搬家；改变……的位置"
+    ],
+    "usphone": "muv",
+    "ukphone": "muːv"
+  },
+  {
+    "name": "send",
+    "trans": [
+      "v. (sent, sent) 派遣去；命令……去"
+    ],
+    "usphone": "sɛnd",
+    "ukphone": "send"
+  },
+  {
+    "name": "Germany",
+    "trans": [
+      "n. 德国"
+    ],
+    "usphone": "'dʒɝməni",
+    "ukphone": "'dʒɜːmənɪ"
+  },
+  {
+    "name": "France",
+    "trans": [
+      "n. 法国"
+    ],
+    "usphone": "fræns",
+    "ukphone": "frɑːns"
+  },
+  {
+    "name": "tower",
+    "trans": [
+      "n. 塔"
+    ],
+    "usphone": "'taʊɚ",
+    "ukphone": "'taʊə"
+  },
+  {
+    "name": "ancient",
+    "trans": [
+      "adj. 古老的；古代的"
+    ],
+    "usphone": "ˈenʃənt",
+    "ukphone": "ˈeɪnʃənt"
+  },
+  {
+    "name": "king",
+    "trans": [
+      "n. 国王；君王"
+    ],
+    "usphone": "kɪŋ",
+    "ukphone": "kɪŋ"
+  },
+  {
+    "name": "queen",
+    "trans": [
+      "n. 女王；王后"
+    ],
+    "usphone": "kwin",
+    "ukphone": "kwiːn"
+  },
+  {
+    "name": "Arabic",
+    "trans": [
+      "n. 阿拉伯语"
+    ],
+    "usphone": "ˈærəbɪk",
+    "ukphone": "'ærəbik"
+  },
+  {
+    "name": "way",
+    "trans": [
+      "n. 方面；态度"
+    ],
+    "usphone": "we",
+    "ukphone": "weɪ"
+  },
+  {
+    "name": "mix",
+    "trans": [
+      "v. 相混合；融合"
+    ],
+    "usphone": "mɪks",
+    "ukphone": "mɪks"
+  },
+  {
+    "name": "miss",
+    "trans": [
+      "v. 惦念；怀念；想念"
+    ],
+    "usphone": "mɪs",
+    "ukphone": "mɪs"
+  },
+  {
+    "name": "count",
+    "trans": [
+      "v. 数；清点"
+    ],
+    "usphone": "kaʊnt",
+    "ukphone": "kaʊnt"
+  },
+  {
+    "name": "count down",
+    "trans": [
+      "倒数；倒计时"
+    ],
+    "usphone": "ˌkaʊnt ˈdaʊn",
+    "ukphone": "ˌkaʊnt ˈdaʊn"
+  },
+  {
+    "name": "earth",
+    "trans": [
+      "n. 地球"
+    ],
+    "usphone": "ɝθ",
+    "ukphone": "ɜːθ"
+  },
+  {
+    "name": "moon",
+    "trans": [
+      "n. 月亮；月球"
+    ],
+    "usphone": "mun",
+    "ukphone": "muːn"
+  },
+  {
+    "name": "news",
+    "trans": [
+      "n. 新闻；消息"
+    ],
+    "usphone": "nuz",
+    "ukphone": "njuːz"
+  },
+  {
+    "name": "planet",
+    "trans": [
+      "n. 行星"
+    ],
+    "usphone": "'plænɪt",
+    "ukphone": "'plænɪt"
+  },
+  {
+    "name": "reach",
+    "trans": [
+      "v. 到达；抵达"
+    ],
+    "usphone": "ritʃ",
+    "ukphone": "riːtʃ"
+  },
+  {
+    "name": "yet",
+    "trans": [
+      "adv. 还，尚（用于表示某事在某一时间尚未发生，但未来也许会发生）"
+    ],
+    "usphone": "jɛt",
+    "ukphone": "jet"
+  },
+  {
+    "name": "just",
+    "trans": [
+      "adv. 刚才；刚刚"
+    ],
+    "usphone": "dʒʌst",
+    "ukphone": "dʒʌst"
+  },
+  {
+    "name": "model",
+    "trans": [
+      "n. 模型"
+    ],
+    "usphone": "'mɑdl",
+    "ukphone": "'mɒdl"
+  },
+  {
+    "name": "spaceship",
+    "trans": [
+      "n. 航天器；宇宙飞船"
+    ],
+    "usphone": "'spesʃɪp",
+    "ukphone": "'speɪsʃɪp"
+  },
+  {
+    "name": "project",
+    "trans": [
+      "n. 计划；工程；项目"
+    ],
+    "usphone": "prəˈdʒɛkt; prɑdʒɛkt",
+    "ukphone": "prəˈdʒekt; ˈprɒdʒekt"
+  },
+  {
+    "name": "no problem",
+    "trans": [
+      "没问题（用于表示乐于做某人要求做的事）"
+    ],
+    "usphone": "ˌnoʊ ˈprɑbləm",
+    "ukphone": "ˌnəʊ ˈprɒbləm"
+  },
+  {
+    "name": "latest",
+    "trans": [
+      "adj. 最近的；最新的"
+    ],
+    "usphone": "'letɪst",
+    "ukphone": "'leɪtɪst"
+  },
+  {
+    "name": "on",
+    "trans": [
+      "prep. 在（播放）中；关于……"
+    ],
+    "usphone": "ɑn",
+    "ukphone": "ɒn"
+  },
+  {
+    "name": "discover",
+    "trans": [
+      "v. 发现；找到"
+    ],
+    "usphone": "dɪ'skʌvɚ",
+    "ukphone": "dɪ'skʌvə"
+  },
+  {
+    "name": "astronaut",
+    "trans": [
+      "n. 宇航员"
+    ],
+    "usphone": "'æstrəˌnɔt",
+    "ukphone": "'æstrənɔːt"
+  },
+  {
+    "name": "space travel",
+    "trans": [
+      "航天旅行"
+    ],
+    "usphone": "ˈspeɪs ˌtrævəl",
+    "ukphone": "ˈspeɪs ˌtrævəl"
+  },
+  {
+    "name": "none",
+    "trans": [
+      "pron. 没有一人；没有一个；一点儿也没有"
+    ],
+    "usphone": "nʌn",
+    "ukphone": "nʌn"
+  },
+  {
+    "name": "environment",
+    "trans": [
+      "n. 环境"
+    ],
+    "usphone": "ɪn'vaɪrənmənt",
+    "ukphone": "ɪnˈvaɪrənmənt"
+  },
+  {
+    "name": "that",
+    "trans": [
+      "pron. 那；那个（指代已被提及的事物）"
+    ],
+    "usphone": "ðæt",
+    "ukphone": "ðæt; ðət"
+  },
+  {
+    "name": "solar",
+    "trans": [
+      "adj. 太阳的；与太阳有关的"
+    ],
+    "usphone": "'solɚ",
+    "ukphone": "'səʊlə"
+  },
+  {
+    "name": "system",
+    "trans": [
+      "n. 系统；体系"
+    ],
+    "usphone": "'sɪstəm",
+    "ukphone": "'sɪstəm"
+  },
+  {
+    "name": "solar system",
+    "trans": [
+      "太阳系"
+    ],
+    "usphone": "ˈsoʊlɚ ˌsɪstəm",
+    "ukphone": "ˈsəʊlə sɪstəm"
+  },
+  {
+    "name": "group",
+    "trans": [
+      "n. 群；组"
+    ],
+    "usphone": "ɡrup",
+    "ukphone": "gruːp"
+  },
+  {
+    "name": "galaxy",
+    "trans": [
+      "n. 星系"
+    ],
+    "usphone": "'ɡæləksi",
+    "ukphone": "'gæləksɪ"
+  },
+  {
+    "name": "universe",
+    "trans": [
+      "n. 宇宙"
+    ],
+    "usphone": "'junɪvɝs",
+    "ukphone": "'juːnɪvɜːs"
+  },
+  {
+    "name": "light",
+    "trans": [
+      "n. 光；光线；光亮"
+    ],
+    "usphone": "laɪt",
+    "ukphone": "laɪt"
+  },
+  {
+    "name": "impossible",
+    "trans": [
+      "adj. （事情）办不到的，不可能的"
+    ],
+    "usphone": "ɪm'pɑsəbl",
+    "ukphone": "ɪm'pɒsɪb(ə)l"
+  },
+  {
+    "name": "out",
+    "trans": [
+      "adv. 在远方"
+    ],
+    "usphone": "aʊt",
+    "ukphone": "aʊt"
+  },
+  {
+    "name": "communicate",
+    "trans": [
+      "v. 联系；交流"
+    ],
+    "usphone": "kə'mjunɪket",
+    "ukphone": "kə'mjuːnɪkeɪt"
+  },
+  {
+    "name": "cough",
+    "trans": [
+      "v. 咳嗽",
+      "n. 咳嗽"
+    ],
+    "usphone": "kɔf",
+    "ukphone": "kɒf"
+  },
+  {
+    "name": "fever",
+    "trans": [
+      "n. 发烧；发热"
+    ],
+    "usphone": "'fivɚ",
+    "ukphone": "'fiːvə"
+  },
+  {
+    "name": "headache",
+    "trans": [
+      "n. 头痛"
+    ],
+    "usphone": "ˈhɛdˌek",
+    "ukphone": "'hedeɪk"
+  },
+  {
+    "name": "stomach",
+    "trans": [
+      "n. 腹部；肚子"
+    ],
+    "usphone": "'stʌmək",
+    "ukphone": "'stʌmək"
+  },
+  {
+    "name": "ache",
+    "trans": [
+      "n. & v. 痛；疼痛"
+    ],
+    "usphone": "ek",
+    "ukphone": "eɪk"
+  },
+  {
+    "name": "stomach ache",
+    "trans": [
+      "胃痛；腹痛"
+    ],
+    "usphone": "ˈstʌmək eɪk",
+    "ukphone": "ˈstʌmək eɪk"
+  },
+  {
+    "name": "toothache",
+    "trans": [
+      "n. 牙痛"
+    ],
+    "usphone": "'tuθek",
+    "ukphone": "'tuːθeɪk"
+  },
+  {
+    "name": "ill",
+    "trans": [
+      "adj. 不健康的；有病的"
+    ],
+    "usphone": "ɪl",
+    "ukphone": "ɪl"
+  },
+  {
+    "name": "this",
+    "trans": [
+      "pron. 这，这个（指刚提到的或显而易见的人、物或事实等）"
+    ],
+    "usphone": "ðɪs",
+    "ukphone": "ðɪs"
+  },
+  {
+    "name": "since",
+    "trans": [
+      "prep. 自……以来",
+      "conj. 自……以来"
+    ],
+    "usphone": "sɪns",
+    "ukphone": "sɪns"
+  },
+  {
+    "name": "cold",
+    "trans": [
+      "n. 感冒；伤风"
+    ],
+    "usphone": "kold",
+    "ukphone": "kəʊld"
+  },
+  {
+    "name": "catch a cold",
+    "trans": [
+      "感冒"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "take",
+    "trans": [
+      "v. (took, taken) （用机器）测定，量取，拍摄",
+      "v. （尤指有规律地）吃，喝"
+    ],
+    "usphone": "tek",
+    "ukphone": "teɪk"
+  },
+  {
+    "name": "take sb.'s temperature",
+    "trans": [
+      "量某人的体温"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fast food",
+    "trans": [
+      "快餐食品"
+    ],
+    "usphone": "ˌfæst ˈfud",
+    "ukphone": "ˌfɑːst ˈfuːd"
+  },
+  {
+    "name": "health",
+    "trans": [
+      "n. 健康（状况）"
+    ],
+    "usphone": "hɛlθ",
+    "ukphone": "helθ"
+  },
+  {
+    "name": "well",
+    "trans": [
+      "adj. 健康的"
+    ],
+    "usphone": "wɛl",
+    "ukphone": "wel"
+  },
+  {
+    "name": "heart",
+    "trans": [
+      "n. 心；心脏"
+    ],
+    "usphone": "hɑrt",
+    "ukphone": "hɑːt"
+  },
+  {
+    "name": "active",
+    "trans": [
+      "adj. 积极的；活跃的"
+    ],
+    "usphone": "'æktɪv",
+    "ukphone": "'æktɪv"
+  },
+  {
+    "name": "pet",
+    "trans": [
+      "n. 宠物；宠畜"
+    ],
+    "usphone": "pɛt",
+    "ukphone": "pet"
+  },
+  {
+    "name": "member",
+    "trans": [
+      "n. 成员；会员"
+    ],
+    "usphone": "'mɛmbɚ",
+    "ukphone": "'membə"
+  },
+  {
+    "name": "take part in sth.",
+    "trans": [
+      "参加，参与（某事）"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "condition",
+    "trans": [
+      "n. 状况；身体状况"
+    ],
+    "usphone": "kən'dɪʃən",
+    "ukphone": "kən'dɪʃ(ə)n"
+  },
+  {
+    "name": "in excellent condition",
+    "trans": [
+      "健康状况很好"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sleepy",
+    "trans": [
+      "adj. 困的；想睡的"
+    ],
+    "usphone": "'slipi",
+    "ukphone": "'sliːpɪ"
+  },
+  {
+    "name": "then",
+    "trans": [
+      "adv. 当时；那时"
+    ],
+    "usphone": "ðɛn",
+    "ukphone": "ðen"
+  },
+  {
+    "name": "daily",
+    "trans": [
+      "adj. 每天的；天天的"
+    ],
+    "usphone": "'delɪ",
+    "ukphone": "'deɪlɪ"
+  },
+  {
+    "name": "weak",
+    "trans": [
+      "adj. 弱的；虚弱的"
+    ],
+    "usphone": "wik",
+    "ukphone": "wiːk"
+  },
+  {
+    "name": "illness",
+    "trans": [
+      "n. 病；疾病"
+    ],
+    "usphone": "'ɪlnəs",
+    "ukphone": "ˈɪlnəs"
+  },
+  {
+    "name": "exercise",
+    "trans": [
+      "n. & v. 运动；锻炼"
+    ],
+    "usphone": "'ɛksɚsaɪz",
+    "ukphone": "'eksəsaɪz"
+  },
+  {
+    "name": "awful",
+    "trans": [
+      "adj. 极讨厌的；极坏的"
+    ],
+    "usphone": "'ɔfl",
+    "ukphone": "'ɔːfʊl"
+  },
+  {
+    "name": "feel awful",
+    "trans": [
+      "感到不舒服"
+    ],
+    "usphone": "ˌfil ˈɔfəl",
+    "ukphone": "ˌfiːl ˈɔːfəl"
+  },
+  {
+    "name": "all over",
+    "trans": [
+      "浑身；到处"
+    ],
+    "usphone": "ɔːl ˈoʊvər",
+    "ukphone": "ɔːl ˈəʊvə(r)"
+  },
+  {
+    "name": "perhaps",
+    "trans": [
+      "adv. 可能；也许"
+    ],
+    "usphone": "pərˈhæps",
+    "ukphone": "pəˈhæps"
+  },
+  {
+    "name": "cartoon",
+    "trans": [
+      "n. 漫画；动画片"
+    ],
+    "usphone": "kɑr'tun",
+    "ukphone": "kɑː'tuːn"
+  },
+  {
+    "name": "handsome",
+    "trans": [
+      "adj. 漂亮的；英俊的"
+    ],
+    "usphone": "'hænsəm",
+    "ukphone": "'hæns(ə)m"
+  },
+  {
+    "name": "smart",
+    "trans": [
+      "adj. 聪明的；机灵的"
+    ],
+    "usphone": "smɑrt",
+    "ukphone": "smɑːt"
+  },
+  {
+    "name": "sky",
+    "trans": [
+      "n. 天；天空"
+    ],
+    "usphone": "skaɪ",
+    "ukphone": "skaɪ"
+  },
+  {
+    "name": "fight",
+    "trans": [
+      "v. (fought, fought) 与……战斗",
+      "v. 战斗；斗争"
+    ],
+    "usphone": "faɪt",
+    "ukphone": "faɪt"
+  },
+  {
+    "name": "cool",
+    "trans": [
+      "adj. 时髦的；酷的"
+    ],
+    "usphone": "kul",
+    "ukphone": "kuːl"
+  },
+  {
+    "name": "hero",
+    "trans": [
+      "n. 英雄；男主角"
+    ],
+    "usphone": "'hɪro",
+    "ukphone": "'hɪərəʊ"
+  },
+  {
+    "name": "humorous",
+    "trans": [
+      "adj. 幽默的；滑稽的"
+    ],
+    "usphone": "'hjumərəs",
+    "ukphone": "'hjuːm(ə)rəs"
+  },
+  {
+    "name": "can't help doing sth.",
+    "trans": [
+      "忍不住做某事"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "laugh",
+    "trans": [
+      "n. & v. 笑；发笑"
+    ],
+    "usphone": "læf",
+    "ukphone": "lɑːf"
+  },
+  {
+    "name": "lesson",
+    "trans": [
+      "n. 经验；教训"
+    ],
+    "usphone": "'lɛsn",
+    "ukphone": "'les(ə)n"
+  },
+  {
+    "name": "orange-and-white",
+    "trans": [
+      "adj. 橙白相间的"
+    ],
+    "usphone": "ˌɔrɪndʒ ən ˈwaɪt",
+    "ukphone": "ˌɒrɪndʒ ən ˈwaɪt"
+  },
+  {
+    "name": "ugly",
+    "trans": [
+      "adj. 难看的；丑陋的"
+    ],
+    "usphone": "'ʌɡli",
+    "ukphone": "'ʌglɪ"
+  },
+  {
+    "name": "win the heart of sb.",
+    "trans": [
+      "赢得某人的心"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "schoolbag",
+    "trans": [
+      "n. 书包"
+    ],
+    "usphone": "ˈskulˌbæɡ",
+    "ukphone": "'skuːlbæɡ"
+  },
+  {
+    "name": "lead",
+    "trans": [
+      "v. (led, led) 领导；率领"
+    ],
+    "usphone": "lid; lɛd",
+    "ukphone": "li:d;led"
+  },
+  {
+    "name": "clever",
+    "trans": [
+      "adj. 聪明的；机灵的"
+    ],
+    "usphone": "'klɛvɚ",
+    "ukphone": "'klevə"
+  },
+  {
+    "name": "as",
+    "trans": [
+      "conj. 当……时"
+    ],
+    "usphone": "æz; əz",
+    "ukphone": "æz; əz"
+  },
+  {
+    "name": "mess",
+    "trans": [
+      "n. 脏乱；凌乱"
+    ],
+    "usphone": "mɛs",
+    "ukphone": "mes"
+  },
+  {
+    "name": "heaven",
+    "trans": [
+      "n. 天国；天堂"
+    ],
+    "usphone": "ˈhɛvən",
+    "ukphone": "'hev(ə)n"
+  },
+  {
+    "name": "expect",
+    "trans": [
+      "v. 期盼；等待"
+    ],
+    "usphone": "ɪk'spɛkt",
+    "ukphone": "ɪkˈspekt"
+  },
+  {
+    "name": "artist",
+    "trans": [
+      "n. 艺术家；画家"
+    ],
+    "usphone": "'ɑrtɪst",
+    "ukphone": "'ɑːtɪst"
+  },
+  {
+    "name": "invent",
+    "trans": [
+      "v. 发明；创造"
+    ],
+    "usphone": "ɪn'vɛnt",
+    "ukphone": "ɪn'vent"
+  },
+  {
+    "name": "copy",
+    "trans": [
+      "n. （一）本；（一）份"
+    ],
+    "usphone": "'kɑpi",
+    "ukphone": "'kɒpɪ"
+  },
+  {
+    "name": "black-and-white",
+    "trans": [
+      "adj. 黑白的"
+    ],
+    "usphone": "'blækən'hwait",
+    "ukphone": "'blækən'hwait"
+  },
+  {
+    "name": "own",
+    "trans": [
+      "adj. 自己的"
+    ],
+    "usphone": "on",
+    "ukphone": "əʊn"
+  },
+  {
+    "name": "private",
+    "trans": [
+      "adj. 私人的；个人的"
+    ],
+    "usphone": "ˈpraɪvɪt",
+    "ukphone": "ˈpraɪvɪt"
+  },
+  {
+    "name": "create",
+    "trans": [
+      "vt. 创造"
+    ],
+    "usphone": "krɪ'et",
+    "ukphone": "kriː'eɪt"
+  },
+  {
+    "name": "satisfy",
+    "trans": [
+      "v. 满足；使满意"
+    ],
+    "usphone": "'sætɪsfaɪ",
+    "ukphone": "'sætɪsfaɪ"
+  },
+  {
+    "name": "fan",
+    "trans": [
+      "n. 扇子"
+    ],
+    "usphone": "fæn",
+    "ukphone": "fæn"
+  },
+  {
+    "name": "stamp",
+    "trans": [
+      "n. 邮票"
+    ],
+    "usphone": "stæmp",
+    "ukphone": "stæmp"
+  },
+  {
+    "name": "tidy up",
+    "trans": [
+      "使整齐；使整洁"
+    ],
+    "usphone": "ˌtaɪdi ˈʌp",
+    "ukphone": "ˌtaɪdi ˈʌp"
+  },
+  {
+    "name": "shelf",
+    "trans": [
+      "n. 隔板；架子"
+    ],
+    "usphone": "ʃɛlf",
+    "ukphone": "ʃelf"
+  },
+  {
+    "name": "have a look",
+    "trans": [
+      "看一看"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "As",
+    "trans": [
+      "prep. 作为；conj. 当"
+    ],
+    "usphone": "əz",
+    "ukphone": "əz"
+  },
+  {
+    "name": "coin",
+    "trans": [
+      "n. 硬币"
+    ],
+    "usphone": "kɔɪn",
+    "ukphone": "kɒɪn"
+  },
+  {
+    "name": "note",
+    "trans": [
+      "n. 纸币"
+    ],
+    "usphone": "not",
+    "ukphone": "nəʊt"
+  },
+  {
+    "name": "pound",
+    "trans": [
+      "n. 英镑"
+    ],
+    "usphone": "paʊnd",
+    "ukphone": "paʊnd"
+  },
+  {
+    "name": "dollar",
+    "trans": [
+      "n. （美国、加拿大、澳大利亚等国的货币单位）元"
+    ],
+    "usphone": "'dɑlɚ",
+    "ukphone": "'dɒlə"
+  },
+  {
+    "name": "must",
+    "trans": [
+      "v. 一定，肯定（用于表示某事可能是真实的）"
+    ],
+    "usphone": "mʌst",
+    "ukphone": "mʌst"
+  },
+  {
+    "name": "valuable",
+    "trans": [
+      "adj. 值钱的；有价值的"
+    ],
+    "usphone": "ˈvæljuəbəl; ˈvæljə-",
+    "ukphone": "'væljʊəb(ə)l"
+  },
+  {
+    "name": "with",
+    "trans": [
+      "prep. 用……"
+    ],
+    "usphone": "wɪð; wɪθ",
+    "ukphone": "wɪð"
+  },
+  {
+    "name": "value",
+    "trans": [
+      "n. 价值；有用性"
+    ],
+    "usphone": "'vælju",
+    "ukphone": "'væljuː"
+  },
+  {
+    "name": "Just",
+    "trans": [
+      "adv. 只是；仅仅"
+    ],
+    "usphone": "dʒʌst",
+    "ukphone": "dʒʌst"
+  },
+  {
+    "name": "person",
+    "trans": [
+      "n. 人（通常指成年人）"
+    ],
+    "usphone": "'pɝsn",
+    "ukphone": "'pɜːs(ə)n"
+  },
+  {
+    "name": "interest",
+    "trans": [
+      "n. 兴趣；爱好"
+    ],
+    "usphone": "'ɪntrəst",
+    "ukphone": "'ɪnt(ə)rɪst"
+  },
+  {
+    "name": "skill",
+    "trans": [
+      "n. 技能；技艺"
+    ],
+    "usphone": "skɪl",
+    "ukphone": "skɪl"
+  },
+  {
+    "name": "activity",
+    "trans": [
+      "n. 活动"
+    ],
+    "usphone": "ækˈtɪvətɪ",
+    "ukphone": "ækˈtɪvətɪ"
+  },
+  {
+    "name": "sailing",
+    "trans": [
+      "n. 航海；航行"
+    ],
+    "usphone": "'selɪŋ",
+    "ukphone": "'seɪlɪŋ"
+  },
+  {
+    "name": "come out",
+    "trans": [
+      "出版；问世"
+    ],
+    "usphone": "ˌkʌm ˈaʊt",
+    "ukphone": "ˌkʌm ˈaʊt"
+  },
+  {
+    "name": "result",
+    "trans": [
+      "n. 结果；后果"
+    ],
+    "usphone": "rɪ'zʌlt",
+    "ukphone": "rɪ'zʌlt"
+  },
+  {
+    "name": "as a result",
+    "trans": [
+      "结果；因此"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pleasure",
+    "trans": [
+      "n. 愉悦；快乐"
+    ],
+    "usphone": "ˈplɛʒɚ",
+    "ukphone": "'pleʒə"
+  },
+  {
+    "name": "success",
+    "trans": [
+      "n. 成功；成就"
+    ],
+    "usphone": "sək'sɛs",
+    "ukphone": "sək'ses"
+  },
+  {
+    "name": "list",
+    "trans": [
+      "n. 名单；清单"
+    ],
+    "usphone": "lɪst",
+    "ukphone": "lɪst"
+  },
+  {
+    "name": "make a list",
+    "trans": [
+      "列清单"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "crazy",
+    "trans": [
+      "adj. 发疯的；荒唐的"
+    ],
+    "usphone": "'krezi",
+    "ukphone": "'kreɪzɪ"
+  },
+  {
+    "name": "at the end of",
+    "trans": [
+      "在……的结尾；在……的末端"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "shorts",
+    "trans": [
+      "n. [用复数] 短裤"
+    ],
+    "usphone": "ʃɔrts",
+    "ukphone": "ʃɔːts"
+  },
+  {
+    "name": "trousers",
+    "trans": [
+      "n. [用复数] 裤子"
+    ],
+    "usphone": "'traʊzɚz",
+    "ukphone": "'traʊzəz"
+  },
+  {
+    "name": "sunglasses",
+    "trans": [
+      "n. [用复数] 太阳镜；墨镜"
+    ],
+    "usphone": "'sʌnɡlæsɪz",
+    "ukphone": "'sʌnglɑːsɪz"
+  },
+  {
+    "name": "homestay",
+    "trans": [
+      "n. 家庭寄宿"
+    ],
+    "usphone": "'homste",
+    "ukphone": "'həʊmsteɪ"
+  },
+  {
+    "name": "weigh",
+    "trans": [
+      "v. 重量有……；重……"
+    ],
+    "usphone": "weɪ",
+    "ukphone": "weɪ"
+  },
+  {
+    "name": "total",
+    "trans": [
+      "adj. 总的；全部的"
+    ],
+    "usphone": "'totl",
+    "ukphone": "'təʊt(ə)l"
+  },
+  {
+    "name": "weight",
+    "trans": [
+      "n. 重量"
+    ],
+    "usphone": "wet",
+    "ukphone": "weɪt"
+  },
+  {
+    "name": "passport",
+    "trans": [
+      "n. 护照"
+    ],
+    "usphone": "'pæspɔrt",
+    "ukphone": "'pɑːspɔːt"
+  },
+  {
+    "name": "culture",
+    "trans": [
+      "n. 文化"
+    ],
+    "usphone": "'kʌltʃɚ",
+    "ukphone": "'kʌltʃə"
+  },
+  {
+    "name": "at the same time",
+    "trans": [
+      "同时"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "last",
+    "trans": [
+      "v. 持续；延续"
+    ],
+    "usphone": "læst",
+    "ukphone": "lɑːst"
+  },
+  {
+    "name": "depend",
+    "trans": [
+      "v. 视……而定；决定（于）"
+    ],
+    "usphone": "dɪ'pɛnd",
+    "ukphone": "dɪ'pend"
+  },
+  {
+    "name": "depend on",
+    "trans": [
+      "取决于；决定于"
+    ],
+    "usphone": "dɪˈpɛnd ɑn",
+    "ukphone": "dɪˈpɛnd ɒn"
+  },
+  {
+    "name": "provide",
+    "trans": [
+      "v. 提供；供应"
+    ],
+    "usphone": "prə'vaɪd",
+    "ukphone": "prə'vaɪd"
+  },
+  {
+    "name": "test",
+    "trans": [
+      "n. 测验；考试",
+      "v. 测验；考察"
+    ],
+    "usphone": "tɛst",
+    "ukphone": "test"
+  },
+  {
+    "name": "progress",
+    "trans": [
+      "n. 进步；进展",
+      "v. （继续）发展，推进"
+    ],
+    "usphone": "'prɑɡrɛs",
+    "ukphone": "'prəʊgres"
+  },
+  {
+    "name": "guest",
+    "trans": [
+      "n. 客人；宾客"
+    ],
+    "usphone": "ɡɛst",
+    "ukphone": "gest"
+  },
+  {
+    "name": "daily life",
+    "trans": [
+      "日常生活"
+    ],
+    "usphone": "ˈdeɪli laɪf",
+    "ukphone": "ˈdeɪli laɪf"
+  },
+  {
+    "name": "form",
+    "trans": [
+      "v. 形成",
+      "n. 表格"
+    ],
+    "usphone": "fɔrm",
+    "ukphone": "fɔːm"
+  },
+  {
+    "name": "friendship",
+    "trans": [
+      "n. 友谊；友好"
+    ],
+    "usphone": "'frɛndʃɪp",
+    "ukphone": "'fren(d)ʃɪp"
+  },
+  {
+    "name": "stay in touch with sb.",
+    "trans": [
+      "（与某人）保持联系"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "prefer",
+    "trans": [
+      "v. 更喜爱；钟爱"
+    ],
+    "usphone": "prɪ'fɝ",
+    "ukphone": "prɪ'fɜː"
+  },
+  {
+    "name": "certain",
+    "trans": [
+      "adj. 确定的；无疑的"
+    ],
+    "usphone": "'sɝtn",
+    "ukphone": "'sɜːt(ə)n; -tɪn"
+  },
+  {
+    "name": "fill",
+    "trans": [
+      "v. 填满；填充"
+    ],
+    "usphone": "fɪl",
+    "ukphone": "fɪl"
+  },
+  {
+    "name": "fill out",
+    "trans": [
+      "填写；填充"
+    ],
+    "usphone": "ˌfɪl ˈaʊt",
+    "ukphone": "ˌfɪl ˈaʊt"
+  },
+  {
+    "name": "hardly",
+    "trans": [
+      "adv. 几乎不；几乎没"
+    ],
+    "usphone": "'hɑrdli",
+    "ukphone": "'hɑːdlɪ"
+  },
+  {
+    "name": "take up",
+    "trans": [
+      "占去（时间或空间）"
+    ],
+    "usphone": "ˈteɪk ʌp",
+    "ukphone": "ˈteɪk ʌp"
+  },
+  {
+    "name": "point out",
+    "trans": [
+      "指出；指明"
+    ],
+    "usphone": "ˌpɔɪnt ˈaʊt",
+    "ukphone": "ˌpɔɪnt ˈaʊt"
+  },
+  {
+    "name": "sights",
+    "trans": [
+      "n. [用复数] 风景；名胜"
+    ],
+    "usphone": "saits",
+    "ukphone": "saits"
+  },
+  {
+    "name": "thirsty",
+    "trans": [
+      "adj. 渴的"
+    ],
+    "usphone": "'θɝsti",
+    "ukphone": "'θɜːstɪ"
+  },
+  {
+    "name": "at the top of",
+    "trans": [
+      "在……的顶端"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "waste",
+    "trans": [
+      "v. 浪费；滥用",
+      "n. 浪费；滥用"
+    ],
+    "usphone": "west",
+    "ukphone": "weɪst"
+  },
+  {
+    "name": "square",
+    "trans": [
+      "adj. （表示面积单位）平方的"
+    ],
+    "usphone": "skwɛr",
+    "ukphone": "skweə"
+  },
+  {
+    "name": "kilometre",
+    "trans": [
+      "n. 千米；公里"
+    ],
+    "usphone": "kɪ'lɔmɪtɚ",
+    "ukphone": "'kɪlə,miːtə; kɪ'lɒmɪtə"
+  },
+  {
+    "name": "shape",
+    "trans": [
+      "n. 外形；形状"
+    ],
+    "usphone": "ʃep",
+    "ukphone": "ʃeɪp"
+  },
+  {
+    "name": "human",
+    "trans": [
+      "n. 人"
+    ],
+    "usphone": "'hjumən",
+    "ukphone": "'hjuːmən"
+  },
+  {
+    "name": "wake",
+    "trans": [
+      "v. (woke, woken) 唤醒；醒来"
+    ],
+    "usphone": "wek",
+    "ukphone": "weɪk"
+  },
+  {
+    "name": "wake sb. up",
+    "trans": [
+      "唤醒某人"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "somebody",
+    "trans": [
+      "pron. 某人；有人"
+    ],
+    "usphone": "'sʌmbədi",
+    "ukphone": "'sʌmbədɪ"
+  },
+  {
+    "name": "about",
+    "trans": [
+      "adv. 向四周；向各处"
+    ],
+    "usphone": "ə'baʊt",
+    "ukphone": "ə'baʊt"
+  },
+  {
+    "name": "path",
+    "trans": [
+      "n. 小路；路径"
+    ],
+    "usphone": "pæθ",
+    "ukphone": "pɑːθ"
+  },
+  {
+    "name": "pull",
+    "trans": [
+      "v. （用手）拉，牵，扯"
+    ],
+    "usphone": "pʊl",
+    "ukphone": "pʊl"
+  },
+  {
+    "name": "freshwater",
+    "trans": [
+      "adj. 淡水的"
+    ],
+    "usphone": "'frɛʃwɔtɚ",
+    "ukphone": "'freʃwɔːtə"
+  },
+  {
+    "name": "helpline",
+    "trans": [
+      "n. 服务热线"
+    ],
+    "usphone": "'hɛlplaɪn",
+    "ukphone": "ˈhelplaɪn"
+  },
+  {
+    "name": "separate",
+    "trans": [
+      "v. 使分开；分隔",
+      "adj. 分开的；单独的"
+    ],
+    "usphone": "(for v.) sɛpəˌret; (for adj.) sɛprɪt",
+    "ukphone": "(for v.) ˈsepəreɪt; (for adj.) ˈseprət"
+  },
+  {
+    "name": "explain",
+    "trans": [
+      "v. 解释；说明"
+    ],
+    "usphone": "ɪk'splen",
+    "ukphone": "ɪk'spleɪn"
+  },
+  {
+    "name": "mention",
+    "trans": [
+      "vt. 提及；谈到"
+    ],
+    "usphone": "'mɛnʃən",
+    "ukphone": "'menʃ(ə)n"
+  },
+  {
+    "name": "refuse",
+    "trans": [
+      "v. 拒绝"
+    ],
+    "usphone": "ri'fjʊz",
+    "ukphone": "rɪ'fjuːz"
+  },
+  {
+    "name": "treat",
+    "trans": [
+      "v. 对待；看待"
+    ],
+    "usphone": "trit",
+    "ukphone": "triːt"
+  },
+  {
+    "name": "herself",
+    "trans": [
+      "pron. 她自己"
+    ],
+    "usphone": "hɝ'sɛlf",
+    "ukphone": "hɜː'self"
+  },
+  {
+    "name": "whether",
+    "trans": [
+      "conj. 是否"
+    ],
+    "usphone": "'wɛðɚ",
+    "ukphone": "'weðə"
+  },
+  {
+    "name": "lonely",
+    "trans": [
+      "adj. 孤独的；寂寞的"
+    ],
+    "usphone": "'lonli",
+    "ukphone": "'ləʊnlɪ"
+  },
+  {
+    "name": "regret",
+    "trans": [
+      "n. & v. 懊悔；遗憾"
+    ],
+    "usphone": "rɪ'ɡrɛt",
+    "ukphone": "rɪ'gret"
+  },
+  {
+    "name": "patient",
+    "trans": [
+      "adj. 有耐心的；能忍耐的"
+    ],
+    "usphone": "ˈpeʃənt",
+    "ukphone": "'peɪʃ(ə)nt"
+  },
+  {
+    "name": "introduce",
+    "trans": [
+      "v. 介绍；引见"
+    ],
+    "usphone": "ˌɪntrə'dus",
+    "ukphone": "ɪntrə'djuːs"
+  },
+  {
+    "name": "encourage",
+    "trans": [
+      "v. 鼓励；激励"
+    ],
+    "usphone": "ɪn'kɝrɪdʒ",
+    "ukphone": "ɪn'kʌrɪdʒ; en-"
+  },
+  {
+    "name": "join in",
+    "trans": [
+      "参加"
+    ],
+    "usphone": "ˌdʒɔɪn ˈɪn",
+    "ukphone": "ˌdʒɔɪn ˈɪn"
+  },
+  {
+    "name": "No problem",
+    "trans": [
+      "没什么，没关系（用于礼貌地回答某人的感谢或道歉）"
+    ],
+    "usphone": "ˌnoʊ ˈprɑbləm",
+    "ukphone": "ˌnəʊ ˈprɒbləm"
+  },
+  {
+    "name": "silence",
+    "trans": [
+      "n. 寂静；无声"
+    ],
+    "usphone": "'saɪləns",
+    "ukphone": "'saɪləns"
+  },
+  {
+    "name": "in silence",
+    "trans": [
+      "安静地；沉默地"
+    ],
+    "usphone": "ɪn ˈsaɪləns",
+    "ukphone": "ɪn ˈsaɪləns"
+  },
+  {
+    "name": "pass",
+    "trans": [
+      "v. 经过；通过"
+    ],
+    "usphone": "pæs",
+    "ukphone": "pɑːs"
+  },
+  {
+    "name": "bright",
+    "trans": [
+      "adj. 欢快的；明亮的"
+    ],
+    "usphone": "braɪt",
+    "ukphone": "braɪt"
+  },
+  {
+    "name": "treasure",
+    "trans": [
+      "n. 珍宝；珍贵之物"
+    ],
+    "usphone": "'trɛʒɚ",
+    "ukphone": "'treʒə"
+  },
+  {
+    "name": "day by day",
+    "trans": [
+      "一天天地；渐渐地"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "trust",
+    "trans": [
+      "v. 信任；信赖",
+      "n. 信任；信赖"
+    ],
+    "usphone": "trʌst",
+    "ukphone": "trʌst"
+  },
+  {
+    "name": "include",
+    "trans": [
+      "v. 包括；把……列为一部分"
+    ],
+    "usphone": "ɪn'klud",
+    "ukphone": "ɪn'kluːd"
+  },
+  {
+    "name": "circle",
+    "trans": [
+      "n. （熟悉的、相关的人形成的）圈子"
+    ],
+    "usphone": "'sɝkl",
+    "ukphone": "'sɜːk(ə)l"
+  },
+  {
+    "name": "stick",
+    "trans": [
+      "v. (stuck, stuck) 粘；粘贴"
+    ],
+    "usphone": "stɪk",
+    "ukphone": "stɪk"
+  },
+  {
+    "name": "glue",
+    "trans": [
+      "n. 胶水"
+    ],
+    "usphone": "ɡlu",
+    "ukphone": "gluː"
+  },
+  {
+    "name": "suggestion",
+    "trans": [
+      "n. 提议；建议"
+    ],
+    "usphone": "sə'dʒɛstʃən",
+    "ukphone": "sə'dʒestʃ(ə)n"
+  },
+  {
+    "name": "director",
+    "trans": [
+      "n. 导演；主管；经理"
+    ],
+    "usphone": "dɪˈrɛktɚ, daɪ-",
+    "ukphone": "dɪ'rektə; daɪ-"
+  },
+  {
+    "name": "show",
+    "trans": [
+      "v. 引领；带领"
+    ],
+    "usphone": "ʃo",
+    "ukphone": "ʃəʊ"
+  },
+  {
+    "name": "around",
+    "trans": [
+      "adv. 到处；向各处"
+    ],
+    "usphone": "ə'raʊnd",
+    "ukphone": "ə'raʊnd"
+  },
+  {
+    "name": "show sb. around",
+    "trans": [
+      "带某人参观；给某人做向导"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "on air",
+    "trans": [
+      "（广播或电视）播出"
+    ],
+    "usphone": "ˌɑn ˈɛr",
+    "ukphone": "ˌɒn ˈeə"
+  },
+  {
+    "name": "avoid",
+    "trans": [
+      "v. 避免；防止"
+    ],
+    "usphone": "ə'vɔɪd",
+    "ukphone": "ə'vɒɪd"
+  },
+  {
+    "name": "background",
+    "trans": [
+      "n. 背景；后景"
+    ],
+    "usphone": "'bækɡraʊnd",
+    "ukphone": "'bækgraʊnd"
+  },
+  {
+    "name": "national",
+    "trans": [
+      "adj. 国家的；国内的"
+    ],
+    "usphone": "'næʃnəl",
+    "ukphone": "'næʃ(ə)n(ə)l"
+  },
+  {
+    "name": "international",
+    "trans": [
+      "adj. 国际的；世界的"
+    ],
+    "usphone": ",ɪntɚ'næʃnəl",
+    "ukphone": "ɪntə'næʃ(ə)n(ə)l"
+  },
+  {
+    "name": "presenter",
+    "trans": [
+      "n. 主持人"
+    ],
+    "usphone": "prɪ'zɛntɚ",
+    "ukphone": "prɪ'zentə"
+  },
+  {
+    "name": "interview",
+    "trans": [
+      "v. 采访；访谈",
+      "n. 采访；访问"
+    ],
+    "usphone": "'ɪntɚvju",
+    "ukphone": "'ɪntəvjuː"
+  },
+  {
+    "name": "seem",
+    "trans": [
+      "v. 看来；似乎"
+    ],
+    "usphone": "sim",
+    "ukphone": "siːm"
+  },
+  {
+    "name": "listener",
+    "trans": [
+      "n. 听众；听者"
+    ],
+    "usphone": "'lɪsənɚ",
+    "ukphone": "'lɪs(ə)nə"
+  },
+  {
+    "name": "in person",
+    "trans": [
+      "亲自；本人"
+    ],
+    "usphone": "ɪn ˈpɝsən",
+    "ukphone": "ɪn ˈpɜːsən"
+  },
+  {
+    "name": "part-time",
+    "trans": [
+      "adj. 兼职的"
+    ],
+    "usphone": ",pɑrt'taɪm",
+    "ukphone": ",pɑ:t'taɪm"
+  },
+  {
+    "name": "article",
+    "trans": [
+      "n. 文章；报道"
+    ],
+    "usphone": "'ɑrtɪkl",
+    "ukphone": "'ɑːtɪk(ə)l"
+  },
+  {
+    "name": "studio",
+    "trans": [
+      "n. 录制室；录音室"
+    ],
+    "usphone": "'studɪo",
+    "ukphone": "'stjuːdɪəʊ"
+  },
+  {
+    "name": "purpose",
+    "trans": [
+      "n. 意图；目的"
+    ],
+    "usphone": "'pɝpəs",
+    "ukphone": "'pɜːpəs"
+  }
 ]

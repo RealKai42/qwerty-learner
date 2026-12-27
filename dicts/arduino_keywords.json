@@ -1,470 +1,622 @@
 [
-    {
-        "name": "do",
-        "trans": [
-            "做; 执行代码块"
-        ]
-    },
-    {
-        "name": "if",
-        "trans": [
-            "如果; 条件语句"
-        ]
-    },
-    {
-        "name": "for",
-        "trans": [
-            "循环; 循环结构"
-        ]
-    },
-    {
-        "name": "abs",
-        "trans": [
-            "绝对值; 返回绝对值"
-        ]
-    },
-    {
-        "name": "max",
-        "trans": [
-            "最大; 返回最大值"
-        ]
-    },
-    {
-        "name": "sin",
-        "trans": [
-            "正弦; 计算角度的正弦值"
-        ]
-    },
-    {
-        "name": "int",
-        "trans": [
-            "整数; 定义整数变量"
-        ]
-    },
-    {
-        "name": "LOW",
-        "trans": [
-            "低; 低电平"
-        ]
-    },
-    {
-        "name": "min",
-        "trans": [
-            "最小; 返回最小值"
-        ]
-    },
-    {
-        "name": "map",
-        "trans": [
-            "映射; 将一个范围内的值映射到另一个范围"
-        ]
-    },
-    {
-        "name": "tan",
-        "trans": [
-            "正切; 计算角度的正切值"
-        ]
-    },
-    {
-        "name": "pow",
-        "trans": [
-            "幂; 计算一个数的幂"
-        ]
-    },
-    {
-        "name": "bit",
-        "trans": [
-            "位; 单个二进制位"
-        ]
-    },
-    {
-        "name": "cos",
-        "trans": [
-            "余弦; 计算角度的余弦值"
-        ]
-    },
-    {
-        "name": "true",
-        "trans": [
-            "真; 布尔值“真”"
-        ]
-    },
-    {
-        "name": "data",
-        "trans": [
-            "数据; 存储在变量中的信息"
-        ]
-    },
-    {
-        "name": "void",
-        "trans": [
-            "无效; 表示无返回值"
-        ]
-    },
-    {
-        "name": "else",
-        "trans": [
-            "否则; 条件的替代分支"
-        ]
-    },
-    {
-        "name": "word",
-        "trans": [
-            "单词; 16位无符号数据类型"
-        ]
-    },
-    {
-        "name": "sqrt",
-        "trans": [
-            "平方根; 计算平方根"
-        ]
-    },
-    {
-        "name": "HIGH",
-        "trans": [
-            "高; 高电平"
-        ]
-    },
-    {
-        "name": "case",
-        "trans": [
-            "情况; switch语句中的情况"
-        ]
-    },
-    {
-        "name": "long",
-        "trans": [
-            "长; 定义长整数变量"
-        ]
-    },
-    {
-        "name": "code",
-        "trans": [
-            "代码; 编程指令"
-        ]
-    },
-    {
-        "name": "tone",
-        "trans": [
-            "音调; 生成音频频率"
-        ]
-    },
-    {
-        "name": "char",
-        "trans": [
-            "字符; 定义字符变量"
-        ]
-    },
-    {
-        "name": "byte",
-        "trans": [
-            "字节; 8位无符号数据类型"
-        ]
-    },
-    {
-        "name": "array",
-        "trans": [
-            "数组; 元素的集合"
-        ]
-    },
-    {
-        "name": "index",
-        "trans": [
-            "索引; 数组中的位置"
-        ]
-    },
-    {
-        "name": "const",
-        "trans": [
-            "常量; 常量值"
-        ]
-    },
-    {
-        "name": "float",
-        "trans": [
-            "浮点; 定义浮点变量"
-        ]
-    },
-    {
-        "name": "INPUT",
-        "trans": [
-            "输入; 将引脚设置为输入"
-        ]
-    },
-    {
-        "name": "maker",
-        "trans": [
-            "制造者; 指制造者或创建者"
-        ]
-    },
-    {
-        "name": "types",
-        "trans": [
-            "类型; 变量的不同类型"
-        ]
-    },
-    {
-        "name": "break",
-        "trans": [
-            "中断; 退出循环或switch"
-        ]
-    },
-    {
-        "name": "while",
-        "trans": [
-            "当; 条件为真时循环"
-        ]
-    },
-    {
-        "name": "false",
-        "trans": [
-            "假; 布尔值“假”"
-        ]
-    },
-    {
-        "name": "delay",
-        "trans": [
-            "延迟; 暂停程序执行"
-        ]
-    },
-    {
-        "name": "sizeof",
-        "trans": [
-            "大小; 返回数据类型的大小"
-        ]
-    },
-    {
-        "name": "static",
-        "trans": [
-            "静态; 在函数调用之间保留变量值"
-        ]
-    },
-    {
-        "name": "noTone",
-        "trans": [
-            "无音调; 停止声音生成"
-        ]
-    },
-    {
-        "name": "millis",
-        "trans": [
-            "毫秒; 返回经过的毫秒数"
-        ]
-    },
-    {
-        "name": "micros",
-        "trans": [
-            "微秒; 返回经过的微秒数"
-        ]
-    },
-    {
-        "name": "switch",
-        "trans": [
-            "开关; 选择要执行的代码块"
-        ]
-    },
-    {
-        "name": "define",
-        "trans": [
-            "定义; 定义宏"
-        ]
-    },
-    {
-        "name": "Stream",
-        "trans": [
-            "流; 处理数据输入/输出"
-        ]
-    },
-    {
-        "name": "double",
-        "trans": [
-            "双精度; 定义双精度浮点变量"
-        ]
-    },
-    {
-        "name": "bitSet",
-        "trans": [
-            "设置位; 在特定位置设置位"
-        ]
-    },
-    {
-        "name": "OUTPUT",
-        "trans": [
-            "输出; 将引脚设置为输出"
-        ]
-    },
-    {
-        "name": "random",
-        "trans": [
-            "随机; 生成随机数"
-        ]
-    },
-    {
-        "name": "Serial",
-        "trans": [
-            "串行; 处理串行通信"
-        ]
-    },
-    {
-        "name": "string",
-        "trans": [
-            "字符串; 字符序列"
-        ]
-    },
-    {
-        "name": "return",
-        "trans": [
-            "返回; 退出函数并可选地返回值"
-        ]
-    },
-    {
-        "name": "boolean",
-        "trans": [
-            "布尔值; 定义布尔变量"
-        ]
-    },
-    {
-        "name": "pulseIn",
-        "trans": [
-            "脉冲输入; 读取引脚上的脉冲宽度"
-        ]
-    },
-    {
-        "name": "lowByte",
-        "trans": [
-            "低字节; 返回值的低字节"
-        ]
-    },
-    {
-        "name": "bitRead",
-        "trans": [
-            "读取位; 读取特定位上的值"
-        ]
-    },
-    {
-        "name": "shiftIn",
-        "trans": [
-            "移入; 逐位移入数据"
-        ]
-    },
-    {
-        "name": "arduino",
-        "trans": [
-            "arduino; 微控制器平台"
-        ]
-    },
-    {
-        "name": "include",
-        "trans": [
-            "包含; 在程序中包含文件"
-        ]
-    },
-    {
-        "name": "pinMode",
-        "trans": [
-            "引脚模式; 将引脚配置为输入或输出"
-        ]
-    },
-    {
-        "name": "shiftOut",
-        "trans": [
-            "移出; 逐位移出数据"
-        ]
-    },
-    {
-        "name": "volatile",
-        "trans": [
-            "易变的; 表示变量可能会意外更改"
-        ]
-    },
-    {
-        "name": "bitClear",
-        "trans": [
-            "清除位; 清除特定位上的值"
-        ]
-    },
-    {
-        "name": "unsigned",
-        "trans": [
-            "无符号; 表示变量不能为负值"
-        ]
-    },
-    {
-        "name": "continue",
-        "trans": [
-            "继续; 跳过当前循环的剩余部分"
-        ]
-    },
-    {
-        "name": "bitWrite",
-        "trans": [
-            "写入位; 在特定位上写入值"
-        ]
-    },
-    {
-        "name": "highByte",
-        "trans": [
-            "高字节; 返回值的高字节"
-        ]
-    },
-    {
-        "name": "constrain",
-        "trans": [
-            "限制; 将值限制在范围内"
-        ]
-    },
-    {
-        "name": "reference",
-        "trans": [
-            "参考; 指向变量或函数"
-        ]
-    },
-    {
-        "name": "analogRead",
-        "trans": [
-            "模拟读取; 从模拟引脚读取值"
-        ]
-    },
-    {
-        "name": "randomSeed",
-        "trans": [
-            "随机种子; 设置生成随机数的起始点"
-        ]
-    },
-    {
-        "name": "digitalRead",
-        "trans": [
-            "数字读取; 从数字引脚读取值"
-        ]
-    },
-    {
-        "name": "analogWrite",
-        "trans": [
-            "模拟写入; 向引脚写入模拟值"
-        ]
-    },
-    {
-        "name": "digitalWrite",
-        "trans": [
-            "数字写入; 向引脚写入数字值"
-        ]
-    },
-    {
-        "name": "detachInterrupt",
-        "trans": [
-            "分离中断; 禁用引脚上的中断"
-        ]
-    },
-    {
-        "name": "attachInterrupt",
-        "trans": [
-            "连接中断; 启用引脚上的中断"
-        ]
-    },
-    {
-        "name": "delayMicroseconds",
-        "trans": [
-            "微秒延迟; 暂停程序执行几微秒"
-        ]
-    }
+  {
+    "name": "do",
+    "trans": [
+      "做; 执行代码块"
+    ],
+    "usphone": "duː",
+    "ukphone": "duː"
+  },
+  {
+    "name": "if",
+    "trans": [
+      "如果; 条件语句"
+    ],
+    "usphone": "ɪf",
+    "ukphone": "ɪf"
+  },
+  {
+    "name": "for",
+    "trans": [
+      "循环; 循环结构"
+    ],
+    "usphone": "fɔːr",
+    "ukphone": "fɔː(r)"
+  },
+  {
+    "name": "abs",
+    "trans": [
+      "绝对值; 返回绝对值"
+    ],
+    "usphone": "æbz",
+    "ukphone": "æbz"
+  },
+  {
+    "name": "max",
+    "trans": [
+      "最大; 返回最大值"
+    ],
+    "usphone": "mæks",
+    "ukphone": "mæks"
+  },
+  {
+    "name": "sin",
+    "trans": [
+      "正弦; 计算角度的正弦值"
+    ],
+    "usphone": "sɪn",
+    "ukphone": "sɪn"
+  },
+  {
+    "name": "int",
+    "trans": [
+      "整数; 定义整数变量"
+    ],
+    "usphone": "ɪnt",
+    "ukphone": "ɪnt"
+  },
+  {
+    "name": "LOW",
+    "trans": [
+      "低; 低电平"
+    ],
+    "usphone": "loʊ",
+    "ukphone": "ləʊ"
+  },
+  {
+    "name": "min",
+    "trans": [
+      "最小; 返回最小值"
+    ],
+    "usphone": "mɪn",
+    "ukphone": "mɪn"
+  },
+  {
+    "name": "map",
+    "trans": [
+      "映射; 将一个范围内的值映射到另一个范围"
+    ],
+    "usphone": "mæp",
+    "ukphone": "mæp"
+  },
+  {
+    "name": "tan",
+    "trans": [
+      "正切; 计算角度的正切值"
+    ],
+    "usphone": "tæn",
+    "ukphone": "tæn"
+  },
+  {
+    "name": "pow",
+    "trans": [
+      "幂; 计算一个数的幂"
+    ],
+    "usphone": "oʊ",
+    "ukphone": "ˌpi:"
+  },
+  {
+    "name": "bit",
+    "trans": [
+      "位; 单个二进制位"
+    ],
+    "usphone": "bɪt",
+    "ukphone": "bɪt"
+  },
+  {
+    "name": "cos",
+    "trans": [
+      "余弦; 计算角度的余弦值"
+    ],
+    "usphone": "kɑs",
+    "ukphone": "kɒz"
+  },
+  {
+    "name": "true",
+    "trans": [
+      "真; 布尔值“真”"
+    ],
+    "usphone": "tru",
+    "ukphone": "truː"
+  },
+  {
+    "name": "data",
+    "trans": [
+      "数据; 存储在变量中的信息"
+    ],
+    "usphone": "ˈdeɪtə",
+    "ukphone": "ˈdeɪtə"
+  },
+  {
+    "name": "void",
+    "trans": [
+      "无效; 表示无返回值"
+    ],
+    "usphone": "vɔɪd",
+    "ukphone": "vɔɪd"
+  },
+  {
+    "name": "else",
+    "trans": [
+      "否则; 条件的替代分支"
+    ],
+    "usphone": "els",
+    "ukphone": "els"
+  },
+  {
+    "name": "word",
+    "trans": [
+      "单词; 16位无符号数据类型"
+    ],
+    "usphone": "wɜːrd",
+    "ukphone": "wɜːd"
+  },
+  {
+    "name": "sqrt",
+    "trans": [
+      "平方根; 计算平方根"
+    ],
+    "usphone": "ˌskwɛr ˈrut",
+    "ukphone": "ˌskweə ˈruːt"
+  },
+  {
+    "name": "HIGH",
+    "trans": [
+      "高; 高电平"
+    ],
+    "usphone": "haɪ",
+    "ukphone": "haɪ"
+  },
+  {
+    "name": "case",
+    "trans": [
+      "情况; switch语句中的情况"
+    ],
+    "usphone": "keɪs",
+    "ukphone": "keɪs"
+  },
+  {
+    "name": "long",
+    "trans": [
+      "长; 定义长整数变量"
+    ],
+    "usphone": "lɔːŋ",
+    "ukphone": "lɒŋ"
+  },
+  {
+    "name": "code",
+    "trans": [
+      "代码; 编程指令"
+    ],
+    "usphone": "koʊd",
+    "ukphone": "kəʊd"
+  },
+  {
+    "name": "tone",
+    "trans": [
+      "音调; 生成音频频率"
+    ],
+    "usphone": "toʊn",
+    "ukphone": "təʊn"
+  },
+  {
+    "name": "char",
+    "trans": [
+      "字符; 定义字符变量"
+    ],
+    "usphone": "tʃɑr",
+    "ukphone": "tʃɑːr"
+  },
+  {
+    "name": "byte",
+    "trans": [
+      "字节; 8位无符号数据类型"
+    ],
+    "usphone": "baɪt",
+    "ukphone": "baɪt"
+  },
+  {
+    "name": "array",
+    "trans": [
+      "数组; 元素的集合"
+    ],
+    "usphone": "əˈreɪ",
+    "ukphone": "əˈreɪ"
+  },
+  {
+    "name": "index",
+    "trans": [
+      "索引; 数组中的位置"
+    ],
+    "usphone": "ˈɪndeks",
+    "ukphone": "ˈɪndeks"
+  },
+  {
+    "name": "const",
+    "trans": [
+      "常量; 常量值"
+    ],
+    "usphone": "kɑnst",
+    "ukphone": "kɒnst"
+  },
+  {
+    "name": "float",
+    "trans": [
+      "浮点; 定义浮点变量"
+    ],
+    "usphone": "floʊt",
+    "ukphone": "fləʊt"
+  },
+  {
+    "name": "INPUT",
+    "trans": [
+      "输入; 将引脚设置为输入"
+    ],
+    "usphone": "ˈɪnpʊt",
+    "ukphone": "ˈɪnpʊt"
+  },
+  {
+    "name": "maker",
+    "trans": [
+      "制造者; 指制造者或创建者"
+    ],
+    "usphone": "'mekɚ",
+    "ukphone": "'meɪkə"
+  },
+  {
+    "name": "types",
+    "trans": [
+      "类型; 变量的不同类型"
+    ],
+    "usphone": "taɪps",
+    "ukphone": "taɪps"
+  },
+  {
+    "name": "break",
+    "trans": [
+      "中断; 退出循环或switch"
+    ],
+    "usphone": "breɪk",
+    "ukphone": "breɪk"
+  },
+  {
+    "name": "while",
+    "trans": [
+      "当; 条件为真时循环"
+    ],
+    "usphone": "waɪl",
+    "ukphone": "waɪl"
+  },
+  {
+    "name": "false",
+    "trans": [
+      "假; 布尔值“假”"
+    ],
+    "usphone": "fɔːls",
+    "ukphone": "fɔːls"
+  },
+  {
+    "name": "delay",
+    "trans": [
+      "延迟; 暂停程序执行"
+    ],
+    "usphone": "dɪˈleɪ",
+    "ukphone": "dɪˈleɪ"
+  },
+  {
+    "name": "sizeof",
+    "trans": [
+      "大小; 返回数据类型的大小"
+    ],
+    "usphone": "ˈsaɪzˌʌv",
+    "ukphone": "ˈsaɪzˌɒv"
+  },
+  {
+    "name": "static",
+    "trans": [
+      "静态; 在函数调用之间保留变量值"
+    ],
+    "usphone": "ˈstætɪk",
+    "ukphone": "ˈstætɪk"
+  },
+  {
+    "name": "noTone",
+    "trans": [
+      "无音调; 停止声音生成"
+    ]
+  },
+  {
+    "name": "millis",
+    "trans": [
+      "毫秒; 返回经过的毫秒数"
+    ],
+    "usphone": "ˈmɪliz",
+    "ukphone": "ˈmɪliz"
+  },
+  {
+    "name": "micros",
+    "trans": [
+      "微秒; 返回经过的微秒数"
+    ],
+    "usphone": "ˈmaɪkroʊz",
+    "ukphone": "ˈmaɪkrəʊz"
+  },
+  {
+    "name": "switch",
+    "trans": [
+      "开关; 选择要执行的代码块"
+    ],
+    "usphone": "swɪtʃ",
+    "ukphone": "swɪtʃ"
+  },
+  {
+    "name": "define",
+    "trans": [
+      "定义; 定义宏"
+    ],
+    "usphone": "dɪ'faɪn",
+    "ukphone": "dɪ'faɪn"
+  },
+  {
+    "name": "Stream",
+    "trans": [
+      "流; 处理数据输入/输出"
+    ],
+    "usphone": "striːm",
+    "ukphone": "striːm"
+  },
+  {
+    "name": "double",
+    "trans": [
+      "双精度; 定义双精度浮点变量"
+    ],
+    "usphone": "ˈdʌbl",
+    "ukphone": "ˈdʌbl"
+  },
+  {
+    "name": "bitSet",
+    "trans": [
+      "设置位; 在特定位置设置位"
+    ],
+    "usphone": "ˈbɪtˌsɛt",
+    "ukphone": "ˈbɪtˌsɛt"
+  },
+  {
+    "name": "OUTPUT",
+    "trans": [
+      "输出; 将引脚设置为输出"
+    ],
+    "usphone": "ˈaʊtpʊt",
+    "ukphone": "ˈaʊtpʊt"
+  },
+  {
+    "name": "random",
+    "trans": [
+      "随机; 生成随机数"
+    ],
+    "usphone": "ˈrændəm",
+    "ukphone": "ˈrændəm"
+  },
+  {
+    "name": "Serial",
+    "trans": [
+      "串行; 处理串行通信"
+    ],
+    "usphone": "ˈsɪəriəl",
+    "ukphone": "ˈsɪriəl"
+  },
+  {
+    "name": "string",
+    "trans": [
+      "字符串; 字符序列"
+    ],
+    "usphone": "strɪŋ",
+    "ukphone": "strɪŋ"
+  },
+  {
+    "name": "return",
+    "trans": [
+      "返回; 退出函数并可选地返回值"
+    ],
+    "usphone": "rɪˈtɜːrn",
+    "ukphone": "rɪˈtɜːn"
+  },
+  {
+    "name": "boolean",
+    "trans": [
+      "布尔值; 定义布尔变量"
+    ],
+    "usphone": "ˈbuliən",
+    "ukphone": "ˈbuːliən"
+  },
+  {
+    "name": "pulseIn",
+    "trans": [
+      "脉冲输入; 读取引脚上的脉冲宽度"
+    ],
+    "usphone": "ˈpʌlsˌɪn",
+    "ukphone": "ˈpʌlsˌɪn"
+  },
+  {
+    "name": "lowByte",
+    "trans": [
+      "低字节; 返回值的低字节"
+    ],
+    "usphone": "ˈloʊˌbaɪt",
+    "ukphone": "ˈləʊˌbaɪt"
+  },
+  {
+    "name": "bitRead",
+    "trans": [
+      "读取位; 读取特定位上的值"
+    ],
+    "usphone": "ˈbɪtˌrid",
+    "ukphone": "ˈbɪtˌriːd"
+  },
+  {
+    "name": "shiftIn",
+    "trans": [
+      "移入; 逐位移入数据"
+    ],
+    "usphone": "ˈʃɪftɪn",
+    "ukphone": "ˈʃɪftɪn"
+  },
+  {
+    "name": "arduino",
+    "trans": [
+      "arduino; 微控制器平台"
+    ],
+    "usphone": "ɑrˈdwinoʊ",
+    "ukphone": "ɑːˈdwiːnəʊ"
+  },
+  {
+    "name": "include",
+    "trans": [
+      "包含; 在程序中包含文件"
+    ],
+    "usphone": "ɪnˈkluːd",
+    "ukphone": "ɪnˈkluːd"
+  },
+  {
+    "name": "pinMode",
+    "trans": [
+      "引脚模式; 将引脚配置为输入或输出"
+    ],
+    "usphone": "ˈpɪnmoʊd",
+    "ukphone": "ˈpɪnməʊd"
+  },
+  {
+    "name": "shiftOut",
+    "trans": [
+      "移出; 逐位移出数据"
+    ],
+    "usphone": "ˈʃɪftaʊt",
+    "ukphone": "ˈʃɪftaʊt"
+  },
+  {
+    "name": "volatile",
+    "trans": [
+      "易变的; 表示变量可能会意外更改"
+    ],
+    "usphone": "ˈvɑːlətl",
+    "ukphone": "ˈvɒlətaɪl"
+  },
+  {
+    "name": "bitClear",
+    "trans": [
+      "清除位; 清除特定位上的值"
+    ],
+    "usphone": "ˈbɪtˌklɪr",
+    "ukphone": "ˈbɪtˌklɪə"
+  },
+  {
+    "name": "unsigned",
+    "trans": [
+      "无符号; 表示变量不能为负值"
+    ],
+    "usphone": "ʌn'saɪnd",
+    "ukphone": "ʌnˈsaɪnd"
+  },
+  {
+    "name": "continue",
+    "trans": [
+      "继续; 跳过当前循环的剩余部分"
+    ],
+    "usphone": "kənˈtɪnjuː",
+    "ukphone": "kənˈtɪnjuː"
+  },
+  {
+    "name": "bitWrite",
+    "trans": [
+      "写入位; 在特定位上写入值"
+    ],
+    "usphone": "ˈbɪtˌraɪt",
+    "ukphone": "ˈbɪtˌraɪt"
+  },
+  {
+    "name": "highByte",
+    "trans": [
+      "高字节; 返回值的高字节"
+    ],
+    "usphone": "ˈhaɪˌbaɪt",
+    "ukphone": "ˈhaɪbaɪt"
+  },
+  {
+    "name": "constrain",
+    "trans": [
+      "限制; 将值限制在范围内"
+    ],
+    "usphone": "kənˈstreɪn",
+    "ukphone": "kənˈstreɪn"
+  },
+  {
+    "name": "reference",
+    "trans": [
+      "参考; 指向变量或函数"
+    ],
+    "usphone": "ˈrefrəns",
+    "ukphone": "ˈrefrəns"
+  },
+  {
+    "name": "analogRead",
+    "trans": [
+      "模拟读取; 从模拟引脚读取值"
+    ],
+    "usphone": "ˈænəˌlɔɡ rid",
+    "ukphone": "ˈænəlɒɡ riːd"
+  },
+  {
+    "name": "randomSeed",
+    "trans": [
+      "随机种子; 设置生成随机数的起始点"
+    ],
+    "usphone": "ˈrændəm ˌsid",
+    "ukphone": "ˈrændəm ˌsiːd"
+  },
+  {
+    "name": "digitalRead",
+    "trans": [
+      "数字读取; 从数字引脚读取值"
+    ],
+    "usphone": "ˈdɪdʒɪtəl rid",
+    "ukphone": "ˈdɪdʒɪtəl riːd"
+  },
+  {
+    "name": "analogWrite",
+    "trans": [
+      "模拟写入; 向引脚写入模拟值"
+    ],
+    "usphone": "ˈænəˌlɔɡ raɪt",
+    "ukphone": "ˈænəlɒɡ raɪt"
+  },
+  {
+    "name": "digitalWrite",
+    "trans": [
+      "数字写入; 向引脚写入数字值"
+    ],
+    "usphone": "ˈdɪdʒɪtəl raɪt",
+    "ukphone": "ˈdɪdʒɪtəl raɪt"
+  },
+  {
+    "name": "detachInterrupt",
+    "trans": [
+      "分离中断; 禁用引脚上的中断"
+    ]
+  },
+  {
+    "name": "attachInterrupt",
+    "trans": [
+      "连接中断; 启用引脚上的中断"
+    ],
+    "usphone": "əˌtætʃ ˌɪntəˈrʌpt",
+    "ukphone": "əˌtætʃ ˌɪntəˈrʌpt"
+  },
+  {
+    "name": "delayMicroseconds",
+    "trans": [
+      "微秒延迟; 暂停程序执行几微秒"
+    ],
+    "usphone": "dɪˈleɪ ˈmaɪkroʊˌsɛkəndz",
+    "ukphone": "dɪˈleɪ ˈmaɪkrəʊˌsɛkəndz"
+  }
 ]

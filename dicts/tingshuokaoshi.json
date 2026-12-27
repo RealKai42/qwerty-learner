@@ -117,7 +117,9 @@
     "name": "plain water",
     "trans": [
       "自来水(西餐中洗手用的)"
-    ]
+    ],
+    "usphone": "ˌpleɪn ˈwɔtɚ",
+    "ukphone": "ˌpleɪn ˈwɔːtə"
   },
   {
     "name": "hamburger",
@@ -285,7 +287,9 @@
     "name": "dressing",
     "trans": [
       "n. 调味酱"
-    ]
+    ],
+    "usphone": "ˈdresɪŋ",
+    "ukphone": "ˈdresɪŋ"
   },
   {
     "name": "rare",
@@ -354,7 +358,9 @@
     "name": "parcel form",
     "trans": [
       "包裹单"
-    ]
+    ],
+    "usphone": "ˈpɑrsəl ˌfɔrm",
+    "ukphone": "ˈpɑːsəl ˌfɔːm"
   },
   {
     "name": "overweight",
@@ -376,7 +382,9 @@
     "name": "extra postage",
     "trans": [
       "额外邮资"
-    ]
+    ],
+    "usphone": "ˈɛkstrə ˈpoʊstɪdʒ",
+    "ukphone": "ˈɛkstrə ˈpəʊstɪdʒ"
   },
   {
     "name": "send/post/deliver a letter/mail",
@@ -388,7 +396,9 @@
     "name": "express mail",
     "trans": [
       "快件"
-    ]
+    ],
+    "usphone": "ɪkˈsprɛs meɪl",
+    "ukphone": "ɪkˈsprɛs meɪl"
   },
   {
     "name": "airmail",
@@ -402,19 +412,25 @@
     "name": "surface mail",
     "trans": [
       "平邮，陆地邮寄"
-    ]
+    ],
+    "usphone": "ˈsɝfəs meɪl",
+    "ukphone": "ˈsɜːfɪs meɪl"
   },
   {
     "name": "registered letter",
     "trans": [
       "挂号信"
-    ]
+    ],
+    "usphone": "ˈrɛdʒɪstɚd ˈlɛtɚ",
+    "ukphone": "ˈrɛdʒɪstəd ˈlɛtə"
   },
   {
     "name": "ordinary letter",
     "trans": [
       "平信"
-    ]
+    ],
+    "usphone": "ˈɔrdəˌnɛri ˈlɛtɚ",
+    "ukphone": "ˈɔːdənri ˈlɛtə"
   },
   {
     "name": "open an account",
@@ -456,7 +472,9 @@
     "name": "international airmail",
     "trans": [
       "国际航空邮件"
-    ]
+    ],
+    "usphone": "ˌɪntɚˈnæʃənəl ˈɛrmeɪl",
+    "ukphone": "ˌɪntəˈnæʃənəl ˈɛəmeɪl"
   },
   {
     "name": "open an account",
@@ -554,7 +572,9 @@
     "name": "reference book",
     "trans": [
       "参考书"
-    ]
+    ],
+    "usphone": "ˈrɛfrəns ˌbʊk",
+    "ukphone": "ˈrɛfrəns ˌbʊk"
   },
   {
     "name": "librarian",
@@ -604,7 +624,9 @@
     "name": "be absent",
     "trans": [
       "缺课"
-    ]
+    ],
+    "usphone": "bi ˈæbsənt",
+    "ukphone": "bi ˈæbsənt"
   },
   {
     "name": "seminar",
@@ -634,7 +656,9 @@
     "name": "final exam",
     "trans": [
       "期末考试"
-    ]
+    ],
+    "usphone": "ˌfaɪnəl ɪɡˈzæm",
+    "ukphone": "ˌfaɪnəl ɪɡˈzæm"
   },
   {
     "name": "go over",
@@ -678,7 +702,9 @@
     "name": "skip class",
     "trans": [
       "翘课，旷课"
-    ]
+    ],
+    "usphone": "ˌskɪp ˈklæs",
+    "ukphone": "ˌskɪp ˈklɑːs"
   },
   {
     "name": "pay a fine",
@@ -713,7 +739,9 @@
     "trans": [
       "n. 特护病房",
       "也作 intensive care unit"
-    ]
+    ],
+    "usphone": "ˌaɪsi:'ju:",
+    "ukphone": "ˌaɪ"
   },
   {
     "name": "treatment",
@@ -747,7 +775,9 @@
     "name": "heart attack",
     "trans": [
       "心脏病"
-    ]
+    ],
+    "usphone": "ˈhɑrt əˌtæk",
+    "ukphone": "ˈhɑːt əˌtæk"
   },
   {
     "name": "cold/flu",
@@ -827,7 +857,9 @@
     "name": "regular doctor",
     "trans": [
       "私人医生"
-    ]
+    ],
+    "usphone": "ˈrɛɡjələr ˈdɑktɚ",
+    "ukphone": "ˈrɛɡjələ ˈdɒktə"
   },
   {
     "name": "dentist",
@@ -883,7 +915,9 @@
     "name": "Health Center",
     "trans": [
       "医疗中心"
-    ]
+    ],
+    "usphone": "ˈhɛlθ ˌsɛntɚ",
+    "ukphone": "ˈhɛlθ ˌsɛntə"
   },
   {
     "name": "check-up",
@@ -897,7 +931,9 @@
     "name": "physical examination",
     "trans": [
       "体检"
-    ]
+    ],
+    "usphone": "ˈfɪzɪkəl ɪɡˌzæməˈneɪʃən",
+    "ukphone": "ˈfɪzɪkəl ɪɡˌzæmɪˈneɪʃən"
   },
   {
     "name": "treatment",
@@ -955,13 +991,17 @@
     "name": "long-distance call",
     "trans": [
       "长途电话"
-    ]
+    ],
+    "usphone": "ˌlɔŋ ˈdɪstəns kɔl",
+    "ukphone": "ˌlɒŋ ˈdɪstəns kɔːl"
   },
   {
     "name": "collect call",
     "trans": [
       "对方付费电话"
-    ]
+    ],
+    "usphone": "kəˈlɛkt kɔl",
+    "ukphone": "kəˈlekt kɔːl"
   },
   {
     "name": "personal phone call",
@@ -973,13 +1013,17 @@
     "name": "busy line",
     "trans": [
       "电话占线"
-    ]
+    ],
+    "usphone": "ˌbɪzi ˈlaɪn",
+    "ukphone": "ˌbɪzi ˈlaɪn"
   },
   {
     "name": "put through",
     "trans": [
       "接通电话"
-    ]
+    ],
+    "usphone": "ˌpʊt ˈθru",
+    "ukphone": "ˌpʊt ˈθruː"
   },
   {
     "name": "leave a message",
@@ -1003,7 +1047,9 @@
     "name": "Hold on",
     "trans": [
       "请稍候。"
-    ]
+    ],
+    "usphone": "ˌhoʊld ˈɑn",
+    "ukphone": "ˌhəʊld ˈɒn"
   },
   {
     "name": "I couldn't get through",
@@ -1065,13 +1111,17 @@
     "name": "double room",
     "trans": [
       "双人间"
-    ]
+    ],
+    "usphone": "ˌdʌbəl ˈrum",
+    "ukphone": "ˌdʌbəl ˈruːm"
   },
   {
     "name": "standard room",
     "trans": [
       "标准房"
-    ]
+    ],
+    "usphone": "ˈstændɚd ˌrum",
+    "ukphone": "ˈstændəd ˌruːm"
   },
   {
     "name": "twin room",
@@ -1085,13 +1135,17 @@
     "name": "superior room",
     "trans": [
       "高级房"
-    ]
+    ],
+    "usphone": "səˈpɪriɚ ruːm",
+    "ukphone": "suːˈpɪəriə ruːm"
   },
   {
     "name": "executive room",
     "trans": [
       "商务房"
-    ]
+    ],
+    "usphone": "ɪɡˈzɛkjətɪv ˌrum",
+    "ukphone": "ɪɡˈzekjətɪv ˌruːm"
   },
   {
     "name": "suite",
@@ -1105,13 +1159,17 @@
     "name": "room service",
     "trans": [
       "客房送餐服务"
-    ]
+    ],
+    "usphone": "ˈruːm ˌsɝvɪs",
+    "ukphone": "ˈruːm ˌsɜːvɪs"
   },
   {
     "name": "wake-up call",
     "trans": [
       "叫醒电话"
-    ]
+    ],
+    "usphone": "ˈweɪk ʌp kɔl",
+    "ukphone": "ˈweɪk ʌp kɔːl"
   },
   {
     "name": "accommodation",
@@ -1141,7 +1199,9 @@
     "name": "housekeeping staff",
     "trans": [
       "客房清洁人员"
-    ]
+    ],
+    "usphone": "ˈhaʊsˌkipɪŋ stæf",
+    "ukphone": "ˈhaʊsˌkiːpɪŋ stɑːf"
   },
   {
     "name": "tip",
@@ -1155,7 +1215,9 @@
     "name": "service charge",
     "trans": [
       "服务费"
-    ]
+    ],
+    "usphone": "ˈsɝvɪs ˌtʃɑrdʒ",
+    "ukphone": "ˈsɜːvɪs ˌtʃɑːdʒ"
   },
   {
     "name": "lobby",
@@ -1175,7 +1237,9 @@
     "name": "head chef",
     "trans": [
       "厨师长"
-    ]
+    ],
+    "usphone": "ˌhɛd ˈʃɛf",
+    "ukphone": "ˌhɛd ˈʃɛf"
   },
   {
     "name": "cook",
@@ -1189,25 +1253,33 @@
     "name": "assistant manager",
     "trans": [
       "大堂副理"
-    ]
+    ],
+    "usphone": "əˈsɪstənt ˈmænɪdʒɚ",
+    "ukphone": "əˈsɪstənt ˈmænɪdʒə"
   },
   {
     "name": "lobby manager",
     "trans": [
       "大堂经理"
-    ]
+    ],
+    "usphone": "ˈlɑbi ˌmænɪdʒɚ",
+    "ukphone": "ˈlɒbi ˌmænɪdʒə"
   },
   {
     "name": "tourist guide",
     "trans": [
       "导游"
-    ]
+    ],
+    "usphone": "ˈtʊrɪst ˌɡaɪd",
+    "ukphone": "ˈtʊərɪst ɡaɪd"
   },
   {
     "name": "restaurant manager",
     "trans": [
       "饭店经理"
-    ]
+    ],
+    "usphone": "ˈrɛstəˌrɑnt ˈmænɪdʒɚ",
+    "ukphone": "ˈrɛstrɒnt ˈmænɪdʒə"
   },
   {
     "name": "rooms division manager",
@@ -1225,7 +1297,9 @@
     "name": "fully booked",
     "trans": [
       "客满"
-    ]
+    ],
+    "usphone": "ˌfʊli ˈbʊkt",
+    "ukphone": "ˌfʊli ˈbʊkt"
   },
   {
     "name": "extra charge",
@@ -1247,19 +1321,25 @@
     "name": "full price",
     "trans": [
       "全价"
-    ]
+    ],
+    "usphone": "ˌfʊl ˈpraɪs",
+    "ukphone": "ˌfʊl ˈpraɪs"
   },
   {
     "name": "discounted price",
     "trans": [
       "折扣价"
-    ]
+    ],
+    "usphone": "ˈdɪskaʊntɪd ˈpraɪs",
+    "ukphone": "dɪsˌkaʊntɪd ˈpraɪs"
   },
   {
     "name": "special price",
     "trans": [
       "优惠价"
-    ]
+    ],
+    "usphone": "ˌspɛʃəl ˈpraɪs",
+    "ukphone": "ˌspɛʃəl ˈpraɪs"
   },
   {
     "name": "All the room are occupied",
@@ -1271,26 +1351,34 @@
     "name": "Meals included",
     "trans": [
       "包括饮食。"
-    ]
+    ],
+    "usphone": "ˌmilz ɪnˈkludɪd",
+    "ukphone": "ˌmiːlz ɪnˈkluːdɪd"
   },
   {
     "name": "speeding",
     "trans": [
       "n. 超速行驶"
-    ]
+    ],
+    "usphone": "ˈspidɪŋ",
+    "ukphone": "ˈspi:dɪŋ"
   },
   {
     "name": "booking office",
     "trans": [
       "售票处",
       "也作 ticket office"
-    ]
+    ],
+    "usphone": "ˈbʊkɪŋ ˌɔfɪs",
+    "ukphone": "ˈbʊkɪŋ ˌɒfɪs"
   },
   {
     "name": "waiting room",
     "trans": [
       "候车室"
-    ]
+    ],
+    "usphone": "ˈweɪtɪŋ rum",
+    "ukphone": "ˈweɪtɪŋ ruːm"
   },
   {
     "name": "platform",
@@ -1322,19 +1410,25 @@
     "name": "one-way street",
     "trans": [
       "单行道"
-    ]
+    ],
+    "usphone": "ˌwʌn weɪ ˈstrit",
+    "ukphone": "ˌwʌn weɪ ˈstriːt"
   },
   {
     "name": "rush hour",
     "trans": [
       "交通高峰时间"
-    ]
+    ],
+    "usphone": "ˈrʌʃ ˌaʊɚ",
+    "ukphone": "ˈrʌʃ aʊə"
   },
   {
     "name": "heavy traffic",
     "trans": [
       "拥挤的交通"
-    ]
+    ],
+    "usphone": "ˌhɛvi ˈtræfɪk",
+    "ukphone": "ˌhɛvi ˈtræfɪk"
   },
   {
     "name": "traffic jam",
@@ -1348,13 +1442,17 @@
     "name": "traffic lights",
     "trans": [
       "交通灯"
-    ]
+    ],
+    "usphone": "ˈtræfɪk laɪts",
+    "ukphone": "ˈtræfɪk ˌlaɪts"
   },
   {
     "name": "traffic rules",
     "trans": [
       "交通规则"
-    ]
+    ],
+    "usphone": "ˈtræfɪk ˌrulz",
+    "ukphone": "ˈtræfɪk ˌruːlz"
   },
   {
     "name": "driving license",
@@ -1390,7 +1488,9 @@
     "name": "by coach",
     "trans": [
       "乘长途汽车"
-    ]
+    ],
+    "usphone": "baɪ ˈkoʊtʃ",
+    "ukphone": "baɪ ˈkəʊtʃ"
   },
   {
     "name": "by boat",
@@ -1404,13 +1504,17 @@
     "name": "by land",
     "trans": [
       "由陆路"
-    ]
+    ],
+    "usphone": "baɪ ˈlænd",
+    "ukphone": "baɪ ˈlænd"
   },
   {
     "name": "by sea",
     "trans": [
       "由海路"
-    ]
+    ],
+    "usphone": "baɪ ˈsiː",
+    "ukphone": "baɪ ˈsiː"
   },
   {
     "name": "transfer",
@@ -1433,7 +1537,7 @@
     "trans": [
       "餐车"
     ],
-    "usphone": "",
+    "usphone": "ˈdaɪnɪŋ",
     "ukphone": "ˈdainiŋ"
   },
   {
@@ -1482,7 +1586,9 @@
     "name": "scratches",
     "trans": [
       "n. 刮蹭"
-    ]
+    ],
+    "usphone": "ˈskrætʃɪz",
+    "ukphone": "ˈskrætʃɪz"
   },
   {
     "name": "fix/repair",
@@ -1566,7 +1672,9 @@
     "name": "departure time",
     "trans": [
       "起飞时间"
-    ]
+    ],
+    "usphone": "dɪˈpɑrtʃɚ taɪm",
+    "ukphone": "dɪˈpɑːtʃə taɪm"
   },
   {
     "name": "cancel",
@@ -1580,13 +1688,17 @@
     "name": "one-way ticket",
     "trans": [
       "单程票"
-    ]
+    ],
+    "usphone": "ˌwʌn weɪ ˈtɪkɪt",
+    "ukphone": "ˌwʌn weɪ ˈtɪkɪt"
   },
   {
     "name": "round-trip ticket",
     "trans": [
       "往返票"
-    ]
+    ],
+    "usphone": "ˌraʊndtrɪp ˈtɪkɪt",
+    "ukphone": "ˌraʊndtrɪp ˈtɪkɪt"
   },
   {
     "name": "departure lounge",
@@ -1638,7 +1750,9 @@
     "name": "airsick",
     "trans": [
       "adj. 晕机的"
-    ]
+    ],
+    "usphone": "ˈɛrsɪk",
+    "ukphone": "ˈeəsɪk"
   },
   {
     "name": "jet lag",
@@ -1682,13 +1796,17 @@
     "name": "security check",
     "trans": [
       "安检"
-    ]
+    ],
+    "usphone": "sɪˈkjʊrəti ˌtʃɛk",
+    "ukphone": "sɪˈkjʊərəti ˌtʃɛk"
   },
   {
     "name": "departure to",
     "trans": [
       "前往……"
-    ]
+    ],
+    "usphone": "dɪˈpɑrtʃɚ tu",
+    "ukphone": "dɪˈpɑːtʃə tuː"
   },
   {
     "name": "destination",
@@ -1724,7 +1842,9 @@
     "name": "departure gate",
     "trans": [
       "登机口"
-    ]
+    ],
+    "usphone": "dɪˈpɑrtʃɚ ɡeɪt",
+    "ukphone": "dɪˈpɑːtʃə ɡeɪt"
   },
   {
     "name": "luggage",
@@ -1755,7 +1875,9 @@
     "name": "safe landing",
     "trans": [
       "安全着陆"
-    ]
+    ],
+    "usphone": "ˌseɪf ˈlændɪŋ",
+    "ukphone": "ˌseɪf ˈlændɪŋ"
   },
   {
     "name": "off",
@@ -1777,7 +1899,9 @@
     "name": "behind schedule",
     "trans": [
       "晚点"
-    ]
+    ],
+    "usphone": "bɪˈhaɪnd ˈskedʒuːl",
+    "ukphone": "bɪˈhaɪnd ˈʃedjuːl"
   },
   {
     "name": "take off",
@@ -1811,7 +1935,9 @@
     "name": "department store",
     "trans": [
       "百货商场"
-    ]
+    ],
+    "usphone": "dɪˈpɑrtmənt stɔr",
+    "ukphone": "dɪˈpɑːtmənt stɔː"
   },
   {
     "name": "drugstore",
@@ -1825,7 +1951,9 @@
     "name": "grocery store",
     "trans": [
       "杂货店，食杂店，食品杂货店"
-    ]
+    ],
+    "usphone": "ˈɡroʊsəri stɔr",
+    "ukphone": "ˈɡrəʊsəri stɔː"
   },
   {
     "name": "grocer",
@@ -1839,19 +1967,25 @@
     "name": "green grocer",
     "trans": [
       "蔬菜店"
-    ]
+    ],
+    "usphone": "ˈɡrin ˌɡroʊsɚ",
+    "ukphone": "ˈɡriːn ˌɡrəʊsə"
   },
   {
     "name": "convenience store",
     "trans": [
       "便利店"
-    ]
+    ],
+    "usphone": "kənˈvinjəns stɔr",
+    "ukphone": "kənˈviːniəns stɔː"
   },
   {
     "name": "shopping center",
     "trans": [
       "购物中心"
-    ]
+    ],
+    "usphone": "ˈʃɑpɪŋ ˌsɛntɚ",
+    "ukphone": "ˈʃɒpɪŋ ˌsɛntə"
   },
   {
     "name": "supermarket",
@@ -1997,7 +2131,9 @@
     "name": "in fashion",
     "trans": [
       "流行的，时尚的"
-    ]
+    ],
+    "usphone": "ɪn ˈfæʃən",
+    "ukphone": "ɪn ˈfæʃən"
   },
   {
     "name": "high",
@@ -2047,13 +2183,17 @@
     "name": "window-shopping",
     "trans": [
       "n. 逛商店"
-    ]
+    ],
+    "usphone": "ˈwɪndoʊ ˌʃɑpɪŋ",
+    "ukphone": "ˈwɪndəʊ ˌʃɒpɪŋ"
   },
   {
     "name": "price tag",
     "trans": [
       "价格标签"
-    ]
+    ],
+    "usphone": "ˈpraɪs ˌtæɡ",
+    "ukphone": "ˈpraɪs ˌtæɡ"
   },
   {
     "name": "purchase",
@@ -2075,7 +2215,9 @@
     "name": "annual fee",
     "trans": [
       "年费"
-    ]
+    ],
+    "usphone": "ˈænjuəl fi",
+    "ukphone": "ˈænjuəl fiː"
   },
   {
     "name": "budget",
@@ -2105,7 +2247,9 @@
     "name": "bargain",
     "trans": [
       "v. 讨价还价"
-    ]
+    ],
+    "usphone": "ˈbɑːrɡən",
+    "ukphone": "ˈbɑːrɡən"
   },
   {
     "name": "pay in cash",
@@ -2151,13 +2295,17 @@
     "name": "selling season",
     "trans": [
       "销售旺季"
-    ]
+    ],
+    "usphone": "ˈsɛlɪŋ ˌsizən",
+    "ukphone": "ˈsɛlɪŋ ˌsiːzən"
   },
   {
     "name": "on sale",
     "trans": [
       "廉价出售"
-    ]
+    ],
+    "usphone": "ˌɑn ˈseɪl",
+    "ukphone": "ˌɒn ˈseɪl"
   },
   {
     "name": "50%off",
@@ -2243,7 +2391,9 @@
     "name": "freezing-cold",
     "trans": [
       "adj. 冰冷的"
-    ]
+    ],
+    "usphone": "ˌfrizɪŋˈkoʊld",
+    "ukphone": "ˌfriːzɪŋˈkəʊld"
   },
   {
     "name": "cool",
@@ -2311,7 +2461,9 @@
     "name": "lightening",
     "trans": [
       "v. 使变亮；减轻"
-    ]
+    ],
+    "usphone": "ˈlaɪtnɪŋ",
+    "ukphone": "ˈlaɪtnɪŋ"
   },
   {
     "name": "strong/high wind",
@@ -2377,7 +2529,9 @@
     "name": "light rain",
     "trans": [
       "小雨"
-    ]
+    ],
+    "usphone": "ˌlaɪt ˈreɪn",
+    "ukphone": "ˌlaɪt ˈreɪn"
   },
   {
     "name": "downpour",
@@ -2447,7 +2601,9 @@
     "name": "lift vi",
     "trans": [
       "云、雾等的)消散；(雨等)暂停"
-    ]
+    ],
+    "usphone": "ˌlɪft ˌviː ˈaɪ",
+    "ukphone": "ˌlɪft ˌviː ˈaɪ"
   },
   {
     "name": "climate",
@@ -2461,13 +2617,17 @@
     "name": "weather forecast",
     "trans": [
       "天气预报"
-    ]
+    ],
+    "usphone": "ˈwɛðɚ ˌfɔrkæst",
+    "ukphone": "ˈwɛðə ˌfɔːkɑːst"
   },
   {
     "name": "warm up",
     "trans": [
       "转暖"
-    ]
+    ],
+    "usphone": "ˌwɔrm ˈʌp",
+    "ukphone": "ˌwɔːm ˈʌp"
   },
   {
     "name": "By afternoon the smog had lifted",
@@ -2491,7 +2651,9 @@
     "name": "clear up",
     "trans": [
       "天空放晴"
-    ]
+    ],
+    "usphone": "ˌklɪr ˈʌp",
+    "ukphone": "ˌklɪər ˈʌp"
   },
   {
     "name": "put away clothes",
@@ -2532,7 +2694,9 @@
     "name": "historic spot",
     "trans": [
       "古迹"
-    ]
+    ],
+    "usphone": "hɪˈstɔrɪk ˈspɑt",
+    "ukphone": "hɪˈstɒrɪk ˈspɒt"
   },
   {
     "name": "scenery",
@@ -2640,7 +2804,9 @@
     "name": "go sightseeing",
     "trans": [
       "观光"
-    ]
+    ],
+    "usphone": "ˌɡoʊ ˈsaɪtˌsiɪŋ",
+    "ukphone": "ˌɡəʊ ˈsaɪtˌsiːɪŋ"
   },
   {
     "name": "hotel",
@@ -3078,19 +3244,25 @@
     "name": "gold medal",
     "trans": [
       "金牌"
-    ]
+    ],
+    "usphone": "ˌɡoʊld ˈmɛdəl",
+    "ukphone": "ˌɡəʊld ˈmɛdəl"
   },
   {
     "name": "silver medal",
     "trans": [
       "银牌"
-    ]
+    ],
+    "usphone": "ˌsɪlvɚ ˈmɛdəl",
+    "ukphone": "ˌsɪlvə ˈmɛdəl"
   },
   {
     "name": "bronze medal",
     "trans": [
       "铜牌"
-    ]
+    ],
+    "usphone": "ˌbrɑnz ˈmɛdəl",
+    "ukphone": "ˌbrɒnz ˈmɛdəl"
   },
   {
     "name": "basketball",
@@ -3206,7 +3378,9 @@
     "name": "relay race",
     "trans": [
       "接力赛"
-    ]
+    ],
+    "usphone": "ˈriˌleɪ ˈreɪs",
+    "ukphone": "ˈriːleɪ ˈreɪs"
   },
   {
     "name": "break the world record",
@@ -3224,7 +3398,9 @@
     "name": "job opportunity",
     "trans": [
       "求职机会"
-    ]
+    ],
+    "usphone": "ˈdʒɑb ˌɑpɚˈtunəti",
+    "ukphone": "ˈdʒɒb ˌɒpəˈtjuːnəti"
   },
   {
     "name": "interview",
@@ -3246,13 +3422,17 @@
     "name": "educational background",
     "trans": [
       "教育背景"
-    ]
+    ],
+    "usphone": "ˌɛdʒəˈkeɪʃənəl ˈbækˌɡraʊnd",
+    "ukphone": "ˌɛdʒuˈkeɪʃənəl ˈbækɡraʊnd"
   },
   {
     "name": "application letter",
     "trans": [
       "求职信"
-    ]
+    ],
+    "usphone": "ˌæplɪˈkeɪʃən ˌlɛtɚ",
+    "ukphone": "ˌæplɪˈkeɪʃən ˌlɛtə"
   },
   {
     "name": "recommendation",
@@ -3352,13 +3532,17 @@
     "name": "work overtime",
     "trans": [
       "加班"
-    ]
+    ],
+    "usphone": "ˌwɝk ˈoʊvɚˌtaɪm",
+    "ukphone": "ˌwɜːk ˈəʊvətaɪm"
   },
   {
     "name": "pay raise",
     "trans": [
       "加薪"
-    ]
+    ],
+    "usphone": "ˈpeɪ ˌreɪz",
+    "ukphone": "ˈpeɪ ˌreɪz"
   },
   {
     "name": "ask for leave",
@@ -3370,7 +3554,9 @@
     "name": "sick leave",
     "trans": [
       "病假"
-    ]
+    ],
+    "usphone": "ˈsɪk ˌliv",
+    "ukphone": "ˈsɪk ˌliːv"
   },
   {
     "name": "employee",
@@ -3416,13 +3602,17 @@
     "name": "HR manager",
     "trans": [
       "人事经理"
-    ]
+    ],
+    "usphone": "ˌeɪtʃˈɑr ˌmænɪdʒɚ",
+    "ukphone": "ˌeɪtʃˈɑː ˌmænɪdʒə"
   },
   {
     "name": "general manager",
     "trans": [
       "总经理"
-    ]
+    ],
+    "usphone": "ˈdʒɛnərəl ˈmænɪdʒɚ",
+    "ukphone": "ˈdʒɛnrəl ˈmænɪdʒə"
   },
   {
     "name": "client",
@@ -3464,7 +3654,9 @@
     "name": "detective film",
     "trans": [
       "侦探片"
-    ]
+    ],
+    "usphone": "dɪˈtɛktɪv fɪlm",
+    "ukphone": "dɪˈtɛktɪv fɪlm"
   },
   {
     "name": "action movie",
@@ -3494,13 +3686,17 @@
     "name": "horror film",
     "trans": [
       "恐怖片"
-    ]
+    ],
+    "usphone": "ˈhɔrɚ fɪlm",
+    "ukphone": "ˈhɒrə fɪlm"
   },
   {
     "name": "western film",
     "trans": [
       "西部片"
-    ]
+    ],
+    "usphone": "ˌwɛstɚn ˈfɪlm",
+    "ukphone": "ˌwɛstən ˈfɪlm"
   },
   {
     "name": "hiking",
@@ -3586,7 +3782,9 @@
     "name": "spare time",
     "trans": [
       "业余时间"
-    ]
+    ],
+    "usphone": "sper taɪm",
+    "ukphone": "speə taɪm"
   },
   {
     "name": "favorite",
@@ -3632,7 +3830,9 @@
     "name": "read novels",
     "trans": [
       "读小说"
-    ]
+    ],
+    "usphone": "ˌriːd ˈnɑvəlz",
+    "ukphone": "ˌriːd ˈnɒvəlz"
   },
   {
     "name": "play football/basketball",
@@ -3650,37 +3850,49 @@
     "name": "chat online",
     "trans": [
       "在线聊天"
-    ]
+    ],
+    "usphone": "ˌtʃæt ˌɑnˈlaɪn",
+    "ukphone": "ˌtʃæt ˌɒnˈlaɪn"
   },
   {
     "name": "play games",
     "trans": [
       "玩游戏"
-    ]
+    ],
+    "usphone": "ˌpleɪ ˈɡeɪmz",
+    "ukphone": "ˌpleɪ ˈɡeɪmz"
   },
   {
     "name": "collect stamps",
     "trans": [
       "集邮"
-    ]
+    ],
+    "usphone": "kəˈlɛkt stæmps",
+    "ukphone": "kəˈlekt stæmps"
   },
   {
     "name": "make e-friends",
     "trans": [
       "交网友"
-    ]
+    ],
+    "usphone": "ˌmeɪk ˈiː ˌfrɛndz",
+    "ukphone": "ˌmeɪk ˈiː frɛndz"
   },
   {
     "name": "climb mountains",
     "trans": [
       "爬山"
-    ]
+    ],
+    "usphone": "ˌklaɪm ˈmaʊntənz",
+    "ukphone": "ˌklaɪm ˈmaʊntɪnz"
   },
   {
     "name": "watch TV",
     "trans": [
       "看电视"
-    ]
+    ],
+    "usphone": "ˌwɑtʃ ˌtiˈvi",
+    "ukphone": "ˌwɒtʃ ˌtiːˈviː"
   },
   {
     "name": "be keen on",
@@ -3833,7 +4045,9 @@
     "name": "guest room",
     "trans": [
       "客房"
-    ]
+    ],
+    "usphone": "ˈɡɛst ˌrum",
+    "ukphone": "ˈɡɛst ˌruːm"
   },
   {
     "name": "dining room",
@@ -3911,7 +4125,9 @@
     "name": "dining table",
     "trans": [
       "餐桌"
-    ]
+    ],
+    "usphone": "ˈdaɪnɪŋ ˌteɪbəl",
+    "ukphone": "ˈdaɪnɪŋ ˌteɪbəl"
   },
   {
     "name": "fridge",

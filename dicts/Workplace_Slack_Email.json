@@ -1,0 +1,2511 @@
+[
+  {
+    "name": "Hope you had a great weekend!",
+    "trans": [
+      "希望你周末过得愉快！"
+    ]
+  },
+  {
+    "name": "Happy Friday, everyone! Quick update below.",
+    "trans": [
+      "大家周五好！下面是一个简短更新。"
+    ]
+  },
+  {
+    "name": "Morning! Do you have a quick minute?",
+    "trans": [
+      "早上好！你现在有空吗？就一会儿。"
+    ]
+  },
+  {
+    "name": "Hey, quick question when you get a chance.",
+    "trans": [
+      "嗨，有空时想问你个小问题。"
+    ]
+  },
+  {
+    "name": "No rush, just whenever you're free.",
+    "trans": [
+      "不急，你方便的时候就行。"
+    ]
+  },
+  {
+    "name": "Not urgent, feel free to reply tomorrow.",
+    "trans": [
+      "不紧急，明天回复也没问题。"
+    ]
+  },
+  {
+    "name": "This one is a bit time-sensitive.",
+    "trans": [
+      "这件事时间上有点紧。"
+    ]
+  },
+  {
+    "name": "Just a quick ping on this thread.",
+    "trans": [
+      "在这个话题串里简单提醒一下。"
+    ]
+  },
+  {
+    "name": "Bumping this in case it got buried.",
+    "trans": [
+      "顶一下，以免这条消息被淹没了。"
+    ]
+  },
+  {
+    "name": "Gently following up on my message above.",
+    "trans": [
+      "温和地跟进一下我上面的消息。"
+    ]
+  },
+  {
+    "name": "Are you the right person to ask?",
+    "trans": [
+      "这事问你合适吗？"
+    ]
+  },
+  {
+    "name": "Could you point me to the right person?",
+    "trans": [
+      "能帮我指一下该找谁吗？"
+    ]
+  },
+  {
+    "name": "Looping you in for visibility.",
+    "trans": [
+      "拉你进来同步一下，让你知情。"
+    ]
+  },
+  {
+    "name": "Adding some context before I ask.",
+    "trans": [
+      "提问之前先补充一些背景。"
+    ]
+  },
+  {
+    "name": "For context, this came up in standup.",
+    "trans": [
+      "背景是，这个问题是在站会上提出的。"
+    ]
+  },
+  {
+    "name": "Here is a bit of background.",
+    "trans": [
+      "这里是一些背景信息。"
+    ]
+  },
+  {
+    "name": "TL;DR: we need a decision by Thursday.",
+    "trans": [
+      "长话短说：我们周四前需要做出决定。"
+    ]
+  },
+  {
+    "name": "Sharing this async so nobody has to stay late.",
+    "trans": [
+      "用异步方式分享，这样大家不用加班等。"
+    ]
+  },
+  {
+    "name": "Please reply in thread to keep things tidy.",
+    "trans": [
+      "请在话题串里回复，保持频道整洁。"
+    ]
+  },
+  {
+    "name": "I know it's late on your end.",
+    "trans": [
+      "我知道你那边已经很晚了。"
+    ]
+  },
+  {
+    "name": "Feel free to pick this up in your morning.",
+    "trans": [
+      "你可以等你那边早上再处理。"
+    ]
+  },
+  {
+    "name": "What time zone are you in today?",
+    "trans": [
+      "你今天在哪个时区？"
+    ]
+  },
+  {
+    "name": "Got a sec for a quick huddle?",
+    "trans": [
+      "有空快速语音聊一下吗？"
+    ]
+  },
+  {
+    "name": "Happy to jump on a call if easier.",
+    "trans": [
+      "如果更方便，我很乐意打个电话聊。"
+    ]
+  },
+  {
+    "name": "I can record a short Loom instead.",
+    "trans": [
+      "我可以改为录一段简短的 Loom 视频。"
+    ]
+  },
+  {
+    "name": "Sorry to bother you while you're heads-down.",
+    "trans": [
+      "抱歉在你专注工作时打扰你。"
+    ]
+  },
+  {
+    "name": "Welcome back! Hope the time off was relaxing.",
+    "trans": [
+      "欢迎回来！希望你假期休息得不错。"
+    ]
+  },
+  {
+    "name": "Nice to e-meet you, looking forward to collaborating.",
+    "trans": [
+      "很高兴线上认识你，期待合作。"
+    ]
+  },
+  {
+    "name": "I just joined the team last week.",
+    "trans": [
+      "我上周刚加入团队。"
+    ]
+  },
+  {
+    "name": "Hope your week is off to a good start.",
+    "trans": [
+      "希望你这周开局顺利。"
+    ]
+  },
+  {
+    "name": "I have linked the doc for reference.",
+    "trans": [
+      "我附上了文档链接供参考。"
+    ]
+  },
+  {
+    "name": "No action needed, just keeping you posted.",
+    "trans": [
+      "无需处理，只是让你了解进展。"
+    ]
+  },
+  {
+    "name": "Could you take a look by end of day?",
+    "trans": [
+      "能在今天下班前看一下吗？"
+    ]
+  },
+  {
+    "name": "Thought you might find this interesting.",
+    "trans": [
+      "觉得你可能会对这个感兴趣。"
+    ]
+  },
+  {
+    "name": "Thanks in advance for your help!",
+    "trans": [
+      "先谢谢你的帮助！"
+    ]
+  },
+  {
+    "name": "Could you take a quick look?",
+    "trans": [
+      "能快速看一下吗？"
+    ]
+  },
+  {
+    "name": "Could you review this PR today?",
+    "trans": [
+      "今天能帮忙审一下这个 PR 吗？"
+    ]
+  },
+  {
+    "name": "Mind giving this a second look?",
+    "trans": [
+      "介意帮忙再看一遍吗？"
+    ]
+  },
+  {
+    "name": "Can I get your eyes on this?",
+    "trans": [
+      "能帮我过一眼吗？"
+    ]
+  },
+  {
+    "name": "I'd appreciate your feedback on this.",
+    "trans": [
+      "很期待你对此的反馈。"
+    ]
+  },
+  {
+    "name": "Any thoughts on this draft?",
+    "trans": [
+      "对这份草稿有什么想法吗？"
+    ]
+  },
+  {
+    "name": "Could you help me with this?",
+    "trans": [
+      "这个能帮我一下吗？"
+    ]
+  },
+  {
+    "name": "Do you have a few minutes?",
+    "trans": [
+      "你有几分钟时间吗？"
+    ]
+  },
+  {
+    "name": "Would you be open to pairing?",
+    "trans": [
+      "愿意结对协作一下吗？"
+    ]
+  },
+  {
+    "name": "Could you point me to the docs?",
+    "trans": [
+      "能告诉我文档在哪里吗？"
+    ]
+  },
+  {
+    "name": "Who's the best person to ask?",
+    "trans": [
+      "这事问谁最合适？"
+    ]
+  },
+  {
+    "name": "Could you share the latest version?",
+    "trans": [
+      "能分享一下最新版本吗？"
+    ]
+  },
+  {
+    "name": "Can you send me the link?",
+    "trans": [
+      "能把链接发给我吗？"
+    ]
+  },
+  {
+    "name": "Could you grant me access?",
+    "trans": [
+      "能给我开一下权限吗？"
+    ]
+  },
+  {
+    "name": "Could you clarify what you mean?",
+    "trans": [
+      "能说明一下你的意思吗？"
+    ]
+  },
+  {
+    "name": "Can you walk me through it?",
+    "trans": [
+      "能带我过一遍吗？"
+    ]
+  },
+  {
+    "name": "Could you give me some context?",
+    "trans": [
+      "能给我讲讲背景吗？"
+    ]
+  },
+  {
+    "name": "Would you mind double-checking these numbers?",
+    "trans": [
+      "介意帮忙核对一下这些数字吗？"
+    ]
+  },
+  {
+    "name": "When you get a chance, please review.",
+    "trans": [
+      "有空时请帮忙审阅。"
+    ]
+  },
+  {
+    "name": "No rush, but your input would help.",
+    "trans": [
+      "不急，但你的意见会很有帮助。"
+    ]
+  },
+  {
+    "name": "Could you weigh in here?",
+    "trans": [
+      "能在这里发表一下意见吗？"
+    ]
+  },
+  {
+    "name": "Can you confirm the deadline?",
+    "trans": [
+      "能确认一下截止日期吗？"
+    ]
+  },
+  {
+    "name": "Could you keep me posted?",
+    "trans": [
+      "有进展能随时告诉我吗？"
+    ]
+  },
+  {
+    "name": "Is there an ETA for this?",
+    "trans": [
+      "这个有预计完成时间吗？"
+    ]
+  },
+  {
+    "name": "Could you sign off by Friday?",
+    "trans": [
+      "周五前能签字确认吗？"
+    ]
+  },
+  {
+    "name": "Would you be able to cover me?",
+    "trans": [
+      "能帮我顶一下班吗？"
+    ]
+  },
+  {
+    "name": "Could you loop in the design team?",
+    "trans": [
+      "能把设计团队拉进来吗？"
+    ]
+  },
+  {
+    "name": "Can anyone help me debug this?",
+    "trans": [
+      "有人能帮我排查一下这个问题吗？"
+    ]
+  },
+  {
+    "name": "Could you paste the error log?",
+    "trans": [
+      "能把错误日志贴出来吗？"
+    ]
+  },
+  {
+    "name": "Could you elaborate on that point?",
+    "trans": [
+      "那一点能展开说说吗？"
+    ]
+  },
+  {
+    "name": "Sorry to bother you, quick question.",
+    "trans": [
+      "抱歉打扰，问个小问题。"
+    ]
+  },
+  {
+    "name": "Could you help me unblock this?",
+    "trans": [
+      "能帮我解决一下这个卡点吗？"
+    ]
+  },
+  {
+    "name": "Please let me know your availability.",
+    "trans": [
+      "请告知你方便的时间。"
+    ]
+  },
+  {
+    "name": "Would it be possible to get an extension?",
+    "trans": [
+      "可以申请延期吗？"
+    ]
+  },
+  {
+    "name": "Just a gentle reminder about the report.",
+    "trans": [
+      "温馨提醒一下那份报告的事。"
+    ]
+  },
+  {
+    "name": "Just floating this back to the top.",
+    "trans": [
+      "把这条消息再顶上来一下。"
+    ]
+  },
+  {
+    "name": "Any updates on this when you get a chance?",
+    "trans": [
+      "方便的时候能说下进展吗？"
+    ]
+  },
+  {
+    "name": "Following up on my message from last week.",
+    "trans": [
+      "跟进一下我上周发的消息。"
+    ]
+  },
+  {
+    "name": "Circling back on this in case it got buried.",
+    "trans": [
+      "怕消息被淹没了，我再提一下。"
+    ]
+  },
+  {
+    "name": "No rush, just keeping this on your radar.",
+    "trans": [
+      "不着急，只是让你留意一下。"
+    ]
+  },
+  {
+    "name": "Did you get a chance to look at this?",
+    "trans": [
+      "你有机会看过这个了吗？"
+    ]
+  },
+  {
+    "name": "I know you're swamped, so just a quick nudge.",
+    "trans": [
+      "知道你很忙，就简单提醒一下。"
+    ]
+  },
+  {
+    "name": "Wanted to check in on the status here.",
+    "trans": [
+      "想来确认一下这件事的状态。"
+    ]
+  },
+  {
+    "name": "Bumping this thread for visibility.",
+    "trans": [
+      "顶一下这个话题，让大家看到。"
+    ]
+  },
+  {
+    "name": "Is there anything blocking you on this?",
+    "trans": [
+      "这件事有什么卡住你的地方吗？"
+    ]
+  },
+  {
+    "name": "Let me know if I can help move this forward.",
+    "trans": [
+      "如果需要我帮忙推进，请告诉我。"
+    ]
+  },
+  {
+    "name": "Friendly reminder that feedback is due Friday.",
+    "trans": [
+      "友情提醒：反馈周五截止。"
+    ]
+  },
+  {
+    "name": "Could you share an ETA when you have one?",
+    "trans": [
+      "有预计完成时间后能告诉我吗？"
+    ]
+  },
+  {
+    "name": "Would love your thoughts before we finalize.",
+    "trans": [
+      "定稿前很想听听你的意见。"
+    ]
+  },
+  {
+    "name": "Whenever you have a moment, could you review this?",
+    "trans": [
+      "你有空时能帮忙审阅一下吗？"
+    ]
+  },
+  {
+    "name": "Just making sure this didn't slip through the cracks.",
+    "trans": [
+      "只是确认一下这事没有被遗漏。"
+    ]
+  },
+  {
+    "name": "Are we still on track for Thursday?",
+    "trans": [
+      "我们周四还能按计划完成吗？"
+    ]
+  },
+  {
+    "name": "Quick check: has the invoice been approved?",
+    "trans": [
+      "快速确认下：发票审批通过了吗？"
+    ]
+  },
+  {
+    "name": "We're still waiting on your sign-off.",
+    "trans": [
+      "我们还在等你的最终确认。"
+    ]
+  },
+  {
+    "name": "If it helps, I can draft a first version.",
+    "trans": [
+      "如果有帮助，我可以先起草一版。"
+    ]
+  },
+  {
+    "name": "Totally understand if priorities have shifted.",
+    "trans": [
+      "如果优先级有变化，我完全理解。"
+    ]
+  },
+  {
+    "name": "Should I check back with you next week?",
+    "trans": [
+      "要不我下周再来问你？"
+    ]
+  },
+  {
+    "name": "Is there someone else I should loop in?",
+    "trans": [
+      "我是否应该拉其他人进来？"
+    ]
+  },
+  {
+    "name": "A quick thumbs up is all I need.",
+    "trans": [
+      "你点个赞确认一下就行。"
+    ]
+  },
+  {
+    "name": "Hoping to close this out by end of day.",
+    "trans": [
+      "希望今天下班前能把这事结掉。"
+    ]
+  },
+  {
+    "name": "Reattaching the file here for your convenience.",
+    "trans": [
+      "为方便查看，我把文件重新附上了。"
+    ]
+  },
+  {
+    "name": "Heads up, the deadline is coming up soon.",
+    "trans": [
+      "提醒一下，截止日期快到了。"
+    ]
+  },
+  {
+    "name": "Don't forget to submit your timesheet today.",
+    "trans": [
+      "别忘了今天提交工时表。"
+    ]
+  },
+  {
+    "name": "When would be a realistic time to expect this?",
+    "trans": [
+      "大概什么时候能拿到比较现实？"
+    ]
+  },
+  {
+    "name": "I'd appreciate an update before our sync.",
+    "trans": [
+      "希望开同步会前能收到最新进展。"
+    ]
+  },
+  {
+    "name": "Sorry to chase, but we're on a tight timeline.",
+    "trans": [
+      "抱歉催一下，不过我们时间很紧。"
+    ]
+  },
+  {
+    "name": "Once you confirm, I'll take it from there.",
+    "trans": [
+      "你一确认，后面的事就交给我。"
+    ]
+  },
+  {
+    "name": "Please disregard if you've already taken care of it.",
+    "trans": [
+      "如果你已经处理了，请忽略此消息。"
+    ]
+  },
+  {
+    "name": "Thanks in advance for taking a look.",
+    "trans": [
+      "先谢谢你抽空查看。"
+    ]
+  },
+  {
+    "name": "Quick update on the migration project.",
+    "trans": [
+      "简单同步一下迁移项目的进展。"
+    ]
+  },
+  {
+    "name": "We are on track for Friday's release.",
+    "trans": [
+      "周五的版本发布正按计划推进。"
+    ]
+  },
+  {
+    "name": "Just a heads-up, the beta is live.",
+    "trans": [
+      "提前知会一下，测试版已经上线。"
+    ]
+  },
+  {
+    "name": "We hit our first major milestone today.",
+    "trans": [
+      "我们今天达成了第一个重要里程碑。"
+    ]
+  },
+  {
+    "name": "The design phase is now complete.",
+    "trans": [
+      "设计阶段现已完成。"
+    ]
+  },
+  {
+    "name": "I'm about halfway through the documentation.",
+    "trans": [
+      "文档我大约完成了一半。"
+    ]
+  },
+  {
+    "name": "Testing is wrapping up this afternoon.",
+    "trans": [
+      "测试将在今天下午收尾。"
+    ]
+  },
+  {
+    "name": "The fix has been deployed to production.",
+    "trans": [
+      "修复已部署到生产环境。"
+    ]
+  },
+  {
+    "name": "Here's where we stand as of today.",
+    "trans": [
+      "以下是截至今天的进展情况。"
+    ]
+  },
+  {
+    "name": "No blockers on my end so far.",
+    "trans": [
+      "目前我这边没有任何阻碍。"
+    ]
+  },
+  {
+    "name": "We're slightly behind schedule on QA.",
+    "trans": [
+      "质量测试的进度稍有落后。"
+    ]
+  },
+  {
+    "name": "We're running two days ahead of schedule.",
+    "trans": [
+      "我们的进度比计划提前了两天。"
+    ]
+  },
+  {
+    "name": "I'll share a fuller update tomorrow.",
+    "trans": [
+      "我明天会分享更完整的进展。"
+    ]
+  },
+  {
+    "name": "FYI, the new dashboard is ready.",
+    "trans": [
+      "供参考，新的数据看板已经就绪。"
+    ]
+  },
+  {
+    "name": "The pull request is ready for review.",
+    "trans": [
+      "拉取请求已可以评审。"
+    ]
+  },
+  {
+    "name": "I've finished the first draft.",
+    "trans": [
+      "我已经完成了初稿。"
+    ]
+  },
+  {
+    "name": "The client signed off on the proposal.",
+    "trans": [
+      "客户已经批准了这份提案。"
+    ]
+  },
+  {
+    "name": "We've onboarded our first 100 users.",
+    "trans": [
+      "我们已接入首批100位用户。"
+    ]
+  },
+  {
+    "name": "Flagging a potential risk to the timeline.",
+    "trans": [
+      "提示一个可能影响时间表的风险。"
+    ]
+  },
+  {
+    "name": "The launch has moved to next Tuesday.",
+    "trans": [
+      "发布时间已调整到下周二。"
+    ]
+  },
+  {
+    "name": "Sharing a quick recap of this week.",
+    "trans": [
+      "简单回顾一下本周的情况。"
+    ]
+  },
+  {
+    "name": "Next up, we'll focus on performance tuning.",
+    "trans": [
+      "接下来我们将专注于性能优化。"
+    ]
+  },
+  {
+    "name": "All critical bugs have been resolved.",
+    "trans": [
+      "所有严重缺陷均已解决。"
+    ]
+  },
+  {
+    "name": "The data sync is still in progress.",
+    "trans": [
+      "数据同步仍在进行中。"
+    ]
+  },
+  {
+    "name": "Good news: the integration is working.",
+    "trans": [
+      "好消息：集成功能已经跑通了。"
+    ]
+  },
+  {
+    "name": "We've made solid progress since Monday.",
+    "trans": [
+      "自周一以来我们进展扎实。"
+    ]
+  },
+  {
+    "name": "I expect to finish by end of day.",
+    "trans": [
+      "我预计今天下班前完成。"
+    ]
+  },
+  {
+    "name": "We're still waiting on legal approval.",
+    "trans": [
+      "我们仍在等待法务审批。"
+    ]
+  },
+  {
+    "name": "Huge shoutout to the team for shipping this!",
+    "trans": [
+      "大力表扬团队成功交付了这个项目！"
+    ]
+  },
+  {
+    "name": "Phase two kicks off next week.",
+    "trans": [
+      "第二阶段将于下周启动。"
+    ]
+  },
+  {
+    "name": "Just closing the loop on the outage.",
+    "trans": [
+      "就这次故障做个收尾同步。"
+    ]
+  },
+  {
+    "name": "The rollout is now at 50 percent.",
+    "trans": [
+      "灰度发布目前已覆盖50%。"
+    ]
+  },
+  {
+    "name": "I've updated the tracker with the latest status.",
+    "trans": [
+      "我已在跟踪表中更新了最新状态。"
+    ]
+  },
+  {
+    "name": "Nothing major to report this week.",
+    "trans": [
+      "本周没有重大事项需要汇报。"
+    ]
+  },
+  {
+    "name": "I'll keep you posted as things develop.",
+    "trans": [
+      "有新进展我会随时告诉你。"
+    ]
+  },
+  {
+    "name": "Heads up: we might miss Friday's deadline.",
+    "trans": [
+      "提前预警：我们可能赶不上周五的截止日期。"
+    ]
+  },
+  {
+    "name": "I want to flag a potential risk.",
+    "trans": [
+      "我想提示一个潜在风险。"
+    ]
+  },
+  {
+    "name": "We're running a bit behind schedule.",
+    "trans": [
+      "我们的进度稍微落后了。"
+    ]
+  },
+  {
+    "name": "This is taking longer than expected.",
+    "trans": [
+      "这件事花的时间比预期长。"
+    ]
+  },
+  {
+    "name": "The release will slip by two days.",
+    "trans": [
+      "发布将推迟两天。"
+    ]
+  },
+  {
+    "name": "I underestimated the effort on this.",
+    "trans": [
+      "我低估了这项工作的工作量。"
+    ]
+  },
+  {
+    "name": "We've hit an unexpected blocker.",
+    "trans": [
+      "我们遇到了一个意外的阻碍。"
+    ]
+  },
+  {
+    "name": "I'd rather raise this early than late.",
+    "trans": [
+      "这事我宁愿早提，也不想拖到最后。"
+    ]
+  },
+  {
+    "name": "Unfortunately, I have some bad news.",
+    "trans": [
+      "很遗憾，我有个坏消息。"
+    ]
+  },
+  {
+    "name": "The ETA has moved to next Tuesday.",
+    "trans": [
+      "预计完成时间已改到下周二。"
+    ]
+  },
+  {
+    "name": "We can't commit to that date anymore.",
+    "trans": [
+      "我们无法再承诺那个日期了。"
+    ]
+  },
+  {
+    "name": "Here's what went wrong.",
+    "trans": [
+      "问题出在这里。",
+      "以下是出错的原因。"
+    ]
+  },
+  {
+    "name": "That one's on me.",
+    "trans": [
+      "这是我的责任。"
+    ]
+  },
+  {
+    "name": "I should have flagged this sooner.",
+    "trans": [
+      "我本该早点提出来的。"
+    ]
+  },
+  {
+    "name": "Here's our plan to get back on track.",
+    "trans": [
+      "这是我们追回进度的计划。"
+    ]
+  },
+  {
+    "name": "We have two options to mitigate this.",
+    "trans": [
+      "我们有两个方案可以缓解此问题。"
+    ]
+  },
+  {
+    "name": "Can we cut scope to hit the date?",
+    "trans": [
+      "能否缩减范围以保住日期？"
+    ]
+  },
+  {
+    "name": "Something has to give here.",
+    "trans": [
+      "这里必须有所取舍。"
+    ]
+  },
+  {
+    "name": "This puts the Q3 launch at risk.",
+    "trans": [
+      "这会让第三季度的上线面临风险。"
+    ]
+  },
+  {
+    "name": "The risk is low but worth noting.",
+    "trans": [
+      "风险较低，但值得留意。"
+    ]
+  },
+  {
+    "name": "Worst case, we delay by a week.",
+    "trans": [
+      "最坏情况下，我们延期一周。"
+    ]
+  },
+  {
+    "name": "I'm not confident we'll make it.",
+    "trans": [
+      "我没有把握我们能按时完成。"
+    ]
+  },
+  {
+    "name": "We're still investigating the root cause.",
+    "trans": [
+      "我们仍在排查根本原因。"
+    ]
+  },
+  {
+    "name": "Some customers are affected right now.",
+    "trans": [
+      "目前部分客户受到影响。"
+    ]
+  },
+  {
+    "name": "We've rolled back the change for now.",
+    "trans": [
+      "我们已暂时回滚该变更。"
+    ]
+  },
+  {
+    "name": "I'll post another update by 3pm UTC.",
+    "trans": [
+      "我会在UTC时间下午3点前再同步进展。"
+    ]
+  },
+  {
+    "name": "Sorry for the short notice.",
+    "trans": [
+      "抱歉通知得这么仓促。"
+    ]
+  },
+  {
+    "name": "Thanks for bearing with us.",
+    "trans": [
+      "感谢您的耐心与体谅。"
+    ]
+  },
+  {
+    "name": "I wanted to be upfront with you.",
+    "trans": [
+      "我想跟您开诚布公。"
+    ]
+  },
+  {
+    "name": "We won't be able to ship this sprint.",
+    "trans": [
+      "这个迭代我们无法交付。"
+    ]
+  },
+  {
+    "name": "A key dependency is still not ready.",
+    "trans": [
+      "一个关键依赖项仍未就绪。"
+    ]
+  },
+  {
+    "name": "Would an extension to Monday work?",
+    "trans": [
+      "延期到周一可以吗？"
+    ]
+  },
+  {
+    "name": "Who else needs to know about this?",
+    "trans": [
+      "这件事还需要告知谁？"
+    ]
+  },
+  {
+    "name": "I may need an extra pair of hands.",
+    "trans": [
+      "我可能需要有人搭把手。"
+    ]
+  },
+  {
+    "name": "Let me know if this changes priorities.",
+    "trans": [
+      "如果这影响了优先级，请告诉我。"
+    ]
+  },
+  {
+    "name": "I'm at full capacity this week.",
+    "trans": [
+      "我这周的工作量已经排满了。"
+    ]
+  },
+  {
+    "name": "I don't have the bandwidth right now.",
+    "trans": [
+      "我现在实在腾不出精力。"
+    ]
+  },
+  {
+    "name": "Can we revisit this next sprint?",
+    "trans": [
+      "我们能下个迭代再讨论这个吗？"
+    ]
+  },
+  {
+    "name": "I'd love to, but I can't.",
+    "trans": [
+      "我很想帮忙，但实在不行。"
+    ]
+  },
+  {
+    "name": "I'll have to pass this time.",
+    "trans": [
+      "这次我只能先不参与了。"
+    ]
+  },
+  {
+    "name": "What should I deprioritize for this?",
+    "trans": [
+      "要做这个的话，我该把哪项往后排？"
+    ]
+  },
+  {
+    "name": "Happy to help after Friday.",
+    "trans": [
+      "周五之后我很乐意帮忙。"
+    ]
+  },
+  {
+    "name": "That timeline feels a bit tight.",
+    "trans": [
+      "这个时间安排感觉有点紧。"
+    ]
+  },
+  {
+    "name": "Realistically, I can deliver by Tuesday.",
+    "trans": [
+      "实际一点说，我周二能交付。"
+    ]
+  },
+  {
+    "name": "I can't commit to that date.",
+    "trans": [
+      "那个日期我没法保证。"
+    ]
+  },
+  {
+    "name": "This is out of scope for now.",
+    "trans": [
+      "这个目前不在范围内。"
+    ]
+  },
+  {
+    "name": "Let's park this for now.",
+    "trans": [
+      "这个我们先暂时搁置吧。"
+    ]
+  },
+  {
+    "name": "Could someone else take this one?",
+    "trans": [
+      "这个能请别人接手吗？"
+    ]
+  },
+  {
+    "name": "I'm not the best person for this.",
+    "trans": [
+      "这件事我不是最合适的人选。"
+    ]
+  },
+  {
+    "name": "I can only do a partial version.",
+    "trans": [
+      "我只能先做一个部分版本。"
+    ]
+  },
+  {
+    "name": "Would a lighter version work for you?",
+    "trans": [
+      "做个精简版你看可以吗？"
+    ]
+  },
+  {
+    "name": "Let me check my workload first.",
+    "trans": [
+      "我先看一下手头的工作量。"
+    ]
+  },
+  {
+    "name": "I don't want to overpromise here.",
+    "trans": [
+      "这件事我不想承诺过头。"
+    ]
+  },
+  {
+    "name": "Just to set expectations, this takes time.",
+    "trans": [
+      "先跟你打个招呼，这事需要些时间。"
+    ]
+  },
+  {
+    "name": "Heads up, this might slip.",
+    "trans": [
+      "提前提醒一下，这个可能会延期。"
+    ]
+  },
+  {
+    "name": "We may need to push the deadline.",
+    "trans": [
+      "我们可能需要推迟截止日期。"
+    ]
+  },
+  {
+    "name": "I'm heads-down on the release.",
+    "trans": [
+      "我正全力忙版本发布。"
+    ]
+  },
+  {
+    "name": "My plate is pretty full today.",
+    "trans": [
+      "我今天手头的事相当多。"
+    ]
+  },
+  {
+    "name": "Can this wait until next week?",
+    "trans": [
+      "这个能等到下周吗？"
+    ]
+  },
+  {
+    "name": "How urgent is this, exactly?",
+    "trans": [
+      "这个具体有多急？"
+    ]
+  },
+  {
+    "name": "Thanks for thinking of me, though.",
+    "trans": [
+      "不过还是谢谢你想到我。"
+    ]
+  },
+  {
+    "name": "Unfortunately, that won't be possible.",
+    "trans": [
+      "很遗憾，这个恐怕无法实现。"
+    ]
+  },
+  {
+    "name": "I see the value, but not now.",
+    "trans": [
+      "我认可它的价值，但现在时机不对。"
+    ]
+  },
+  {
+    "name": "Let's add it to the backlog.",
+    "trans": [
+      "我们把它放进待办列表吧。"
+    ]
+  },
+  {
+    "name": "I'd recommend we hold off.",
+    "trans": [
+      "我建议我们先缓一缓。"
+    ]
+  },
+  {
+    "name": "I have a hard stop at 3.",
+    "trans": [
+      "我三点必须准时结束。"
+    ]
+  },
+  {
+    "name": "Mind if I skip this meeting?",
+    "trans": [
+      "这个会我不参加可以吗？"
+    ]
+  },
+  {
+    "name": "We're stretched thin at the moment.",
+    "trans": [
+      "我们目前人手非常紧张。"
+    ]
+  },
+  {
+    "name": "Something will have to give.",
+    "trans": [
+      "总得有所取舍。"
+    ]
+  },
+  {
+    "name": "Please don't count on it this quarter.",
+    "trans": [
+      "这个季度请先别指望它。"
+    ]
+  },
+  {
+    "name": "What time zone are you in?",
+    "trans": [
+      "你在哪个时区？"
+    ]
+  },
+  {
+    "name": "Does 3 PM your time work?",
+    "trans": [
+      "你那边下午3点可以吗？"
+    ]
+  },
+  {
+    "name": "What time works best for you?",
+    "trans": [
+      "你什么时间最方便？"
+    ]
+  },
+  {
+    "name": "Could you share your availability this week?",
+    "trans": [
+      "能发一下你本周的空闲时间吗？"
+    ]
+  },
+  {
+    "name": "I'm free after 10 AM Pacific Time.",
+    "trans": [
+      "我太平洋时间上午10点后有空。"
+    ]
+  },
+  {
+    "name": "Our working hours barely overlap.",
+    "trans": [
+      "我们的工作时间几乎没有重叠。"
+    ]
+  },
+  {
+    "name": "Let's find a slot that overlaps.",
+    "trans": [
+      "咱们找个双方都在线的时段吧。"
+    ]
+  },
+  {
+    "name": "That's quite late for our Asia team.",
+    "trans": [
+      "这个时间对亚洲团队来说太晚了。"
+    ]
+  },
+  {
+    "name": "Can we rotate the meeting time monthly?",
+    "trans": [
+      "会议时间可以每月轮换吗？"
+    ]
+  },
+  {
+    "name": "I'll send a calendar invite shortly.",
+    "trans": [
+      "我马上发日历邀请。"
+    ]
+  },
+  {
+    "name": "The invite should show your local time.",
+    "trans": [
+      "邀请里应该会显示你的当地时间。"
+    ]
+  },
+  {
+    "name": "Please double-check the time in UTC.",
+    "trans": [
+      "请按UTC时间再核对一下。"
+    ]
+  },
+  {
+    "name": "Heads up: US clocks change this Sunday.",
+    "trans": [
+      "提醒一下：美国本周日调整时钟。"
+    ]
+  },
+  {
+    "name": "Daylight saving time shifts our sync.",
+    "trans": [
+      "夏令时会让我们的例会时间变动。"
+    ]
+  },
+  {
+    "name": "Could we push it back an hour?",
+    "trans": [
+      "能推迟一个小时吗？"
+    ]
+  },
+  {
+    "name": "Can we move it up to Tuesday?",
+    "trans": [
+      "能提前到周二吗？"
+    ]
+  },
+  {
+    "name": "Something urgent came up on my end.",
+    "trans": [
+      "我这边临时有急事。"
+    ]
+  },
+  {
+    "name": "Would you mind if we rescheduled?",
+    "trans": [
+      "介意我们改个时间吗？"
+    ]
+  },
+  {
+    "name": "I have a conflict at that time.",
+    "trans": [
+      "那个时间我有冲突。"
+    ]
+  },
+  {
+    "name": "I'm double-booked for that slot.",
+    "trans": [
+      "那个时段我撞会了。"
+    ]
+  },
+  {
+    "name": "Here are a few alternative times.",
+    "trans": [
+      "这里有几个备选时间。"
+    ]
+  },
+  {
+    "name": "Feel free to propose another time.",
+    "trans": [
+      "欢迎另提一个时间。"
+    ]
+  },
+  {
+    "name": "Thanks for being flexible on timing.",
+    "trans": [
+      "感谢你在时间上灵活配合。"
+    ]
+  },
+  {
+    "name": "I appreciate you joining so late.",
+    "trans": [
+      "感谢你这么晚还来参会。"
+    ]
+  },
+  {
+    "name": "I've updated the invite with the new time.",
+    "trans": [
+      "我已在邀请中更新了新时间。"
+    ]
+  },
+  {
+    "name": "Can we keep it to 30 minutes?",
+    "trans": [
+      "能控制在30分钟内吗？"
+    ]
+  },
+  {
+    "name": "I'm running a few minutes late.",
+    "trans": [
+      "我会晚到几分钟。"
+    ]
+  },
+  {
+    "name": "Please start without me if needed.",
+    "trans": [
+      "如有需要，请先开始，不用等我。"
+    ]
+  },
+  {
+    "name": "I can't make it, but I'll catch up.",
+    "trans": [
+      "我参加不了，但之后会跟进了解。"
+    ]
+  },
+  {
+    "name": "Could someone record it for APAC folks?",
+    "trans": [
+      "能有人为亚太同事录个会吗？"
+    ]
+  },
+  {
+    "name": "Maybe we can handle this async instead.",
+    "trans": [
+      "也许我们可以改为异步处理。"
+    ]
+  },
+  {
+    "name": "Let's skip this week's sync.",
+    "trans": [
+      "本周例会就取消吧。"
+    ]
+  },
+  {
+    "name": "I'll be offline until Monday morning CET.",
+    "trans": [
+      "我将离线到欧洲中部时间周一上午。"
+    ]
+  },
+  {
+    "name": "No rush, reply during your working hours.",
+    "trans": [
+      "不着急，上班时间回复就行。"
+    ]
+  },
+  {
+    "name": "Welcome aboard! We're thrilled to have you here.",
+    "trans": [
+      "欢迎加入！很高兴你能来。"
+    ]
+  },
+  {
+    "name": "Here is your onboarding checklist for week one.",
+    "trans": [
+      "这是你第一周的入职清单。"
+    ]
+  },
+  {
+    "name": "Feel free to ping me with any questions.",
+    "trans": [
+      "有任何问题随时给我发消息。"
+    ]
+  },
+  {
+    "name": "I'll be your onboarding buddy for the first month.",
+    "trans": [
+      "第一个月由我当你的入职伙伴。"
+    ]
+  },
+  {
+    "name": "Please introduce yourself in the team channel.",
+    "trans": [
+      "请在团队频道里做个自我介绍。"
+    ]
+  },
+  {
+    "name": "Could you grant our new hire repo access?",
+    "trans": [
+      "能给我们的新同事开通代码库权限吗？"
+    ]
+  },
+  {
+    "name": "Let me know if any permissions are missing.",
+    "trans": [
+      "如果缺少任何权限，请告诉我。"
+    ]
+  },
+  {
+    "name": "Have you finished setting up your dev environment?",
+    "trans": [
+      "你的开发环境配置好了吗？"
+    ]
+  },
+  {
+    "name": "The setup guide is pinned in this channel.",
+    "trans": [
+      "配置指南已置顶在本频道。"
+    ]
+  },
+  {
+    "name": "Don't hesitate to ask, even about small things.",
+    "trans": [
+      "即使是小事，也尽管问。"
+    ]
+  },
+  {
+    "name": "Let's set up a quick intro call.",
+    "trans": [
+      "我们约个简短的认识通话吧。"
+    ]
+  },
+  {
+    "name": "Take your time getting up to speed.",
+    "trans": [
+      "慢慢熟悉情况，不用着急。"
+    ]
+  },
+  {
+    "name": "I've added you to the recurring team sync.",
+    "trans": [
+      "我已把你加入团队例会邀请。"
+    ]
+  },
+  {
+    "name": "Our wiki is the single source of truth.",
+    "trans": [
+      "团队知识库是唯一权威信息来源。"
+    ]
+  },
+  {
+    "name": "I wrote up a quick doc on this.",
+    "trans": [
+      "我就此写了一份简短文档。"
+    ]
+  },
+  {
+    "name": "Could you walk me through the deployment process?",
+    "trans": [
+      "能带我过一遍部署流程吗？"
+    ]
+  },
+  {
+    "name": "Sharing this here in case others find it useful.",
+    "trans": [
+      "分享在这里，或许对其他人也有用。"
+    ]
+  },
+  {
+    "name": "We'll record the session for those who can't attend.",
+    "trans": [
+      "我们会录下这场分享，供无法参加的人观看。"
+    ]
+  },
+  {
+    "name": "Would you like to host next week's brown bag?",
+    "trans": [
+      "下周的午餐分享会你想主讲吗？"
+    ]
+  },
+  {
+    "name": "This doc is outdated and needs a refresh.",
+    "trans": [
+      "这份文档过时了，需要更新。"
+    ]
+  },
+  {
+    "name": "Feel free to edit the page as you learn.",
+    "trans": [
+      "学习过程中可以随手编辑这个页面。"
+    ]
+  },
+  {
+    "name": "Who is the best person to ask about billing?",
+    "trans": [
+      "账单相关的问题最适合问谁？"
+    ]
+  },
+  {
+    "name": "Here's some background to give you more context.",
+    "trans": [
+      "这里有些背景信息，帮你了解来龙去脉。"
+    ]
+  },
+  {
+    "name": "Let's document this so it doesn't get lost.",
+    "trans": [
+      "我们把这个记录下来，免得遗失。"
+    ]
+  },
+  {
+    "name": "I'm handing this project over to Sarah.",
+    "trans": [
+      "我正把这个项目交接给 Sarah。"
+    ]
+  },
+  {
+    "name": "Here are my handoff notes for the migration.",
+    "trans": [
+      "这是我为迁移工作整理的交接笔记。"
+    ]
+  },
+  {
+    "name": "Alex will be the point of contact going forward.",
+    "trans": [
+      "今后由 Alex 担任对接人。"
+    ]
+  },
+  {
+    "name": "Could you take over this ticket from me?",
+    "trans": [
+      "你能接手我的这个工单吗？"
+    ]
+  },
+  {
+    "name": "I've listed all open items and their owners.",
+    "trans": [
+      "我已列出所有未结事项及负责人。"
+    ]
+  },
+  {
+    "name": "Let's schedule a handover session before I leave.",
+    "trans": [
+      "在我离开前安排一次交接会议吧。"
+    ]
+  },
+  {
+    "name": "The remaining work is tracked in Jira.",
+    "trans": [
+      "剩余工作已在 Jira 中跟踪。"
+    ]
+  },
+  {
+    "name": "Watch out for a few known gotchas here.",
+    "trans": [
+      "这里有几个已知的坑，要留意。"
+    ]
+  },
+  {
+    "name": "I'm still around if anything comes up.",
+    "trans": [
+      "如果有什么情况，还可以找我。"
+    ]
+  },
+  {
+    "name": "Can you confirm you've got everything you need?",
+    "trans": [
+      "能确认一下你需要的都齐了吗？"
+    ]
+  },
+  {
+    "name": "Ownership officially transfers to your team on Monday.",
+    "trans": [
+      "周一起，归属权正式移交给你们团队。"
+    ]
+  },
+  {
+    "name": "Thanks so much for your help!",
+    "trans": [
+      "非常感谢你的帮助！"
+    ]
+  },
+  {
+    "name": "Huge shout-out to the design team!",
+    "trans": [
+      "特别表扬一下设计团队！"
+    ]
+  },
+  {
+    "name": "Kudos to everyone on this launch!",
+    "trans": [
+      "为参与这次发布的每个人点赞！"
+    ]
+  },
+  {
+    "name": "I really appreciate your quick turnaround.",
+    "trans": [
+      "非常感谢你这么快就搞定了。"
+    ]
+  },
+  {
+    "name": "You're a lifesaver!",
+    "trans": [
+      "你真是救星！"
+    ]
+  },
+  {
+    "name": "Great job on the client demo!",
+    "trans": [
+      "客户演示做得太棒了！"
+    ]
+  },
+  {
+    "name": "Thanks for going the extra mile.",
+    "trans": [
+      "感谢你的额外付出。"
+    ]
+  },
+  {
+    "name": "Couldn't have done it without you.",
+    "trans": [
+      "没有你，这事肯定做不成。"
+    ]
+  },
+  {
+    "name": "Thanks for jumping in last minute.",
+    "trans": [
+      "感谢你临时出手帮忙。"
+    ]
+  },
+  {
+    "name": "Thank you for covering for me.",
+    "trans": [
+      "谢谢你帮我顶班。"
+    ]
+  },
+  {
+    "name": "Congrats on your well-deserved promotion!",
+    "trans": [
+      "恭喜晋升，实至名归！"
+    ]
+  },
+  {
+    "name": "Happy work anniversary, Alex!",
+    "trans": [
+      "Alex，入职周年快乐！"
+    ]
+  },
+  {
+    "name": "Welcome aboard! So glad you're here.",
+    "trans": [
+      "欢迎加入！很高兴你来了。"
+    ]
+  },
+  {
+    "name": "You absolutely crushed it!",
+    "trans": [
+      "你干得太漂亮了！"
+    ]
+  },
+  {
+    "name": "This is seriously impressive work.",
+    "trans": [
+      "这活儿做得真的很出色。"
+    ]
+  },
+  {
+    "name": "Hats off to the on-call team.",
+    "trans": [
+      "向值班团队致敬。"
+    ]
+  },
+  {
+    "name": "Big thanks for the thorough review.",
+    "trans": [
+      "非常感谢你细致的评审。"
+    ]
+  },
+  {
+    "name": "Thanks for catching that bug early.",
+    "trans": [
+      "感谢你及早发现那个漏洞。"
+    ]
+  },
+  {
+    "name": "Your hard work really paid off.",
+    "trans": [
+      "你的努力确实有了回报。"
+    ]
+  },
+  {
+    "name": "Let's give Priya a round of applause.",
+    "trans": [
+      "让我们为Priya鼓掌。"
+    ]
+  },
+  {
+    "name": "Thanks for always having my back.",
+    "trans": [
+      "谢谢你一直支持我。"
+    ]
+  },
+  {
+    "name": "I owe you one.",
+    "trans": [
+      "我欠你一个人情。"
+    ]
+  },
+  {
+    "name": "Much appreciated, as always.",
+    "trans": [
+      "一如既往，非常感谢。"
+    ]
+  },
+  {
+    "name": "Thanks for the heads-up!",
+    "trans": [
+      "谢谢提醒！"
+    ]
+  },
+  {
+    "name": "Your feedback was incredibly helpful.",
+    "trans": [
+      "你的反馈帮了大忙。"
+    ]
+  },
+  {
+    "name": "What a fantastic team effort!",
+    "trans": [
+      "团队协作太给力了！"
+    ]
+  },
+  {
+    "name": "Thanks for staying late to fix this.",
+    "trans": [
+      "感谢你加班修复这个问题。"
+    ]
+  },
+  {
+    "name": "So proud of what we've achieved.",
+    "trans": [
+      "为我们取得的成果感到无比自豪。"
+    ]
+  },
+  {
+    "name": "Cheers to hitting our quarterly goals!",
+    "trans": [
+      "为达成季度目标干杯！"
+    ]
+  },
+  {
+    "name": "Thanks for walking me through it.",
+    "trans": [
+      "谢谢你一步步给我讲解。"
+    ]
+  },
+  {
+    "name": "You've been a great mentor to me.",
+    "trans": [
+      "你一直是我的好导师。"
+    ]
+  },
+  {
+    "name": "Wishing you all the best ahead.",
+    "trans": [
+      "祝你前程似锦。"
+    ]
+  },
+  {
+    "name": "We'll miss having you around.",
+    "trans": [
+      "我们会想念有你在的日子。"
+    ]
+  },
+  {
+    "name": "This deserves a celebration!",
+    "trans": [
+      "这值得好好庆祝一下！"
+    ]
+  },
+  {
+    "name": "Thanks for making time for this.",
+    "trans": [
+      "感谢你为此抽出时间。"
+    ]
+  },
+  {
+    "name": "TL;DR: we are on track for Friday.",
+    "trans": [
+      "长话短说：我们能按计划在周五完成。"
+    ]
+  },
+  {
+    "name": "Here is the short version.",
+    "trans": [
+      "简要版本如下。"
+    ]
+  },
+  {
+    "name": "Bottom line: we need one more week.",
+    "trans": [
+      "结论：我们还需要一周。"
+    ]
+  },
+  {
+    "name": "Key takeaways from today's sync:",
+    "trans": [
+      "今天同步会的要点："
+    ]
+  },
+  {
+    "name": "Quick recap of what we decided:",
+    "trans": [
+      "快速回顾一下我们的决定："
+    ]
+  },
+  {
+    "name": "Summary below, details in the doc.",
+    "trans": [
+      "摘要见下，详情见文档。"
+    ]
+  },
+  {
+    "name": "No action needed, just FYI.",
+    "trans": [
+      "仅供知悉，无需处理。"
+    ]
+  },
+  {
+    "name": "Action needed: please review by Thursday.",
+    "trans": [
+      "需要处理：请在周四前审阅。"
+    ]
+  },
+  {
+    "name": "Action items and owners are below.",
+    "trans": [
+      "待办事项及负责人如下。"
+    ]
+  },
+  {
+    "name": "Alex to draft the proposal by Monday.",
+    "trans": [
+      "Alex 周一前起草方案。"
+    ]
+  },
+  {
+    "name": "I'll own the follow-up with Legal.",
+    "trans": [
+      "与法务的后续跟进由我负责。"
+    ]
+  },
+  {
+    "name": "Owner: TBD. Any volunteers?",
+    "trans": [
+      "负责人待定，有人自愿认领吗？"
+    ]
+  },
+  {
+    "name": "Due date: end of this sprint.",
+    "trans": [
+      "截止时间：本次迭代结束前。"
+    ]
+  },
+  {
+    "name": "Next steps are listed below.",
+    "trans": [
+      "下一步计划列在下面。"
+    ]
+  },
+  {
+    "name": "Decision: we will ship on Tuesday.",
+    "trans": [
+      "决定：我们周二发布。"
+    ]
+  },
+  {
+    "name": "Status: blocked on API access.",
+    "trans": [
+      "状态：因缺少 API 权限而受阻。"
+    ]
+  },
+  {
+    "name": "Progress: two of three tasks done.",
+    "trans": [
+      "进展：三项任务已完成两项。"
+    ]
+  },
+  {
+    "name": "Risk: the vendor may miss the deadline.",
+    "trans": [
+      "风险：供应商可能无法按期交付。"
+    ]
+  },
+  {
+    "name": "Open questions we still need to answer:",
+    "trans": [
+      "仍待解答的问题："
+    ]
+  },
+  {
+    "name": "What changed since last week:",
+    "trans": [
+      "与上周相比的变化："
+    ]
+  },
+  {
+    "name": "The ask: approve the extra budget.",
+    "trans": [
+      "诉求：批准追加预算。"
+    ]
+  },
+  {
+    "name": "Context for anyone joining late:",
+    "trans": [
+      "给后来加入者的背景说明："
+    ]
+  },
+  {
+    "name": "Three things to flag this week:",
+    "trans": [
+      "本周需要提醒的三件事："
+    ]
+  },
+  {
+    "name": "Parking this item for next meeting.",
+    "trans": [
+      "此事项先搁置，下次会议再议。"
+    ]
+  },
+  {
+    "name": "Carried over from last week's list.",
+    "trans": [
+      "从上周清单顺延下来的事项。"
+    ]
+  },
+  {
+    "name": "Please add anything I missed.",
+    "trans": [
+      "如有遗漏，请补充。"
+    ]
+  },
+  {
+    "name": "Correct me if I got this wrong.",
+    "trans": [
+      "如果我理解有误，请指正。"
+    ]
+  },
+  {
+    "name": "Full notes are linked in the thread.",
+    "trans": [
+      "完整纪要链接在消息串里。"
+    ]
+  },
+  {
+    "name": "Skip to the end for action items.",
+    "trans": [
+      "直接看末尾即可找到待办事项。"
+    ]
+  },
+  {
+    "name": "Adding a TL;DR at the top.",
+    "trans": [
+      "我在开头加个内容摘要。"
+    ]
+  },
+  {
+    "name": "In short, the fix worked.",
+    "trans": [
+      "简而言之，修复生效了。"
+    ]
+  },
+  {
+    "name": "Net impact: no delay to launch.",
+    "trans": [
+      "总体影响：发布不会延期。"
+    ]
+  },
+  {
+    "name": "Let's assign an owner to each item.",
+    "trans": [
+      "我们给每项任务指定一位负责人吧。"
+    ]
+  },
+  {
+    "name": "Reply with your status by EOD.",
+    "trans": [
+      "请在今天下班前回复你的进展。"
+    ]
+  },
+  {
+    "name": "I'll check on open items Friday.",
+    "trans": [
+      "我周五会检查未完成事项。"
+    ]
+  },
+  {
+    "name": "I'm blocked on this and need help.",
+    "trans": [
+      "我这边卡住了，需要帮助。"
+    ]
+  },
+  {
+    "name": "Flagging a blocker on the release.",
+    "trans": [
+      "提醒一下，发布遇到了阻碍。"
+    ]
+  },
+  {
+    "name": "Looping in Sarah for visibility.",
+    "trans": [
+      "把 Sarah 拉进来同步一下情况。"
+    ]
+  },
+  {
+    "name": "Adding our PM to this thread.",
+    "trans": [
+      "我把产品经理加进这个讨论串。"
+    ]
+  },
+  {
+    "name": "CC'ing my manager for awareness.",
+    "trans": [
+      "抄送我的经理，让其知悉。"
+    ]
+  },
+  {
+    "name": "Could you help unblock us?",
+    "trans": [
+      "能帮我们扫清障碍吗？"
+    ]
+  },
+  {
+    "name": "This is now on the critical path.",
+    "trans": [
+      "这件事现在处于关键路径上。"
+    ]
+  },
+  {
+    "name": "We're at risk of missing the deadline.",
+    "trans": [
+      "我们有错过截止日期的风险。"
+    ]
+  },
+  {
+    "name": "I need a decision by Friday.",
+    "trans": [
+      "我需要在周五前得到决定。"
+    ]
+  },
+  {
+    "name": "Who is the right owner here?",
+    "trans": [
+      "这件事应该找哪位负责人？"
+    ]
+  },
+  {
+    "name": "Could you point me to the owner?",
+    "trans": [
+      "能告诉我该找谁负责吗？"
+    ]
+  },
+  {
+    "name": "Escalating this as it's time-sensitive.",
+    "trans": [
+      "此事时间紧迫，我现在升级处理。"
+    ]
+  },
+  {
+    "name": "Gently bumping this thread.",
+    "trans": [
+      "温和地顶一下这个讨论串。"
+    ]
+  },
+  {
+    "name": "Following up, as we're still stuck.",
+    "trans": [
+      "跟进一下，我们仍然卡着。"
+    ]
+  },
+  {
+    "name": "We're still waiting on API access.",
+    "trans": [
+      "我们仍在等待 API 访问权限。"
+    ]
+  },
+  {
+    "name": "This depends on the security review.",
+    "trans": [
+      "这取决于安全审查结果。"
+    ]
+  },
+  {
+    "name": "Can we get this prioritized?",
+    "trans": [
+      "能把这件事提高优先级吗？"
+    ]
+  },
+  {
+    "name": "Here's what I've tried so far.",
+    "trans": [
+      "以下是我目前尝试过的方法。"
+    ]
+  },
+  {
+    "name": "Here's the impact if this slips.",
+    "trans": [
+      "如果延期，影响如下。"
+    ]
+  },
+  {
+    "name": "I see two options going forward.",
+    "trans": [
+      "接下来我认为有两个方案。"
+    ]
+  },
+  {
+    "name": "My recommendation is to delay launch.",
+    "trans": [
+      "我的建议是推迟上线。"
+    ]
+  },
+  {
+    "name": "Could you weigh in on this?",
+    "trans": [
+      "能就此发表一下你的意见吗？"
+    ]
+  },
+  {
+    "name": "We need your sign-off to proceed.",
+    "trans": [
+      "我们需要你签字批准才能继续。"
+    ]
+  },
+  {
+    "name": "Raising this early to avoid surprises.",
+    "trans": [
+      "提前提出来，以免措手不及。"
+    ]
+  },
+  {
+    "name": "Can we hop on a quick call?",
+    "trans": [
+      "我们能快速通个话吗？"
+    ]
+  },
+  {
+    "name": "Let's take this to a smaller group.",
+    "trans": [
+      "我们缩小范围单独讨论吧。"
+    ]
+  },
+  {
+    "name": "I may need to escalate to leadership.",
+    "trans": [
+      "我可能需要上报给管理层。"
+    ]
+  },
+  {
+    "name": "Any objections to looping in Legal?",
+    "trans": [
+      "拉法务进来，大家有异议吗？"
+    ]
+  },
+  {
+    "name": "Bringing you up to speed quickly.",
+    "trans": [
+      "快速给你同步一下背景。"
+    ]
+  },
+  {
+    "name": "See the thread above for context.",
+    "trans": [
+      "背景请看上面的讨论串。"
+    ]
+  },
+  {
+    "name": "What would it take to unblock this?",
+    "trans": [
+      "要解除阻塞需要什么条件？"
+    ]
+  },
+  {
+    "name": "Is there a workaround for now?",
+    "trans": [
+      "目前有临时解决办法吗？"
+    ]
+  },
+  {
+    "name": "Please advise on next steps.",
+    "trans": [
+      "请指示下一步怎么做。"
+    ]
+  },
+  {
+    "name": "I'll keep everyone posted on progress.",
+    "trans": [
+      "我会持续向大家通报进展。"
+    ]
+  },
+  {
+    "name": "The blocker is resolved. Thanks, all!",
+    "trans": [
+      "阻塞已解决，谢谢大家！"
+    ]
+  },
+  {
+    "name": "I am currently out of the office.",
+    "trans": [
+      "我目前不在办公室。"
+    ]
+  },
+  {
+    "name": "I will be back on Monday, June 10.",
+    "trans": [
+      "我将于6月10日周一返岗。"
+    ]
+  },
+  {
+    "name": "I have limited access to email this week.",
+    "trans": [
+      "本周我查看邮件不太方便。"
+    ]
+  },
+  {
+    "name": "Expect a delayed response from me.",
+    "trans": [
+      "我的回复可能会延迟。"
+    ]
+  },
+  {
+    "name": "For urgent matters, please contact Alex.",
+    "trans": [
+      "如有急事，请联系 Alex。"
+    ]
+  },
+  {
+    "name": "I am on annual leave until Friday.",
+    "trans": [
+      "我正在休年假，周五前不在。"
+    ]
+  },
+  {
+    "name": "I'm OOO today due to a public holiday.",
+    "trans": [
+      "今天是公共假日，我不在岗。"
+    ]
+  },
+  {
+    "name": "I'll be on sick leave today.",
+    "trans": [
+      "我今天请病假。"
+    ]
+  },
+  {
+    "name": "I'm on parental leave through the end of August.",
+    "trans": [
+      "我正在休育儿假，到八月底结束。"
+    ]
+  },
+  {
+    "name": "I'll reply as soon as I return.",
+    "trans": [
+      "我返岗后会尽快回复。"
+    ]
+  },
+  {
+    "name": "I won't be checking Slack while I'm away.",
+    "trans": [
+      "休假期间我不会查看 Slack。"
+    ]
+  },
+  {
+    "name": "Sarah will cover for me while I'm out.",
+    "trans": [
+      "我不在期间由 Sarah 代班。"
+    ]
+  },
+  {
+    "name": "Here is my handover doc for next week.",
+    "trans": [
+      "这是我下周的工作交接文档。"
+    ]
+  },
+  {
+    "name": "I've listed all open items below.",
+    "trans": [
+      "所有未完成事项已列在下方。"
+    ]
+  },
+  {
+    "name": "Could you take over this ticket for me?",
+    "trans": [
+      "你能帮我接手这个工单吗？"
+    ]
+  },
+  {
+    "name": "Ben now owns the release process.",
+    "trans": [
+      "发布流程现在由 Ben 负责。"
+    ]
+  },
+  {
+    "name": "Nothing should be blocked while I'm away.",
+    "trans": [
+      "我不在期间应该不会有工作受阻。"
+    ]
+  },
+  {
+    "name": "Please loop in Priya if anything breaks.",
+    "trans": [
+      "如果出现故障，请让 Priya 介入。"
+    ]
+  },
+  {
+    "name": "The next step is waiting on legal approval.",
+    "trans": [
+      "下一步在等法务审批。"
+    ]
+  },
+  {
+    "name": "I've shared the access credentials via our password manager.",
+    "trans": [
+      "访问凭证已通过密码管理器共享。"
+    ]
+  },
+  {
+    "name": "Let's do a quick handoff call before Thursday.",
+    "trans": [
+      "周四之前我们开个简短的交接会吧。"
+    ]
+  },
+  {
+    "name": "I'm signing off for the day.",
+    "trans": [
+      "我今天先下线了。"
+    ]
+  },
+  {
+    "name": "Passing the baton to the APAC team.",
+    "trans": [
+      "接下来交给亚太团队跟进。"
+    ]
+  },
+  {
+    "name": "Thanks for covering while I was away.",
+    "trans": [
+      "感谢在我离开期间帮忙代班。"
+    ]
+  },
+  {
+    "name": "I'm back and catching up on messages.",
+    "trans": [
+      "我回来了，正在补看消息。"
+    ]
+  },
+  {
+    "name": "Looking forward to hearing from you.",
+    "trans": [
+      "期待您的回复。"
+    ]
+  },
+  {
+    "name": "Please let me know if you have any questions.",
+    "trans": [
+      "如有任何问题，请告诉我。"
+    ]
+  },
+  {
+    "name": "Thanks in advance for your help.",
+    "trans": [
+      "先行感谢您的帮助。"
+    ]
+  },
+  {
+    "name": "Have a great weekend, everyone!",
+    "trans": [
+      "祝大家周末愉快！"
+    ]
+  },
+  {
+    "name": "Wishing you a relaxing holiday break.",
+    "trans": [
+      "祝您假期轻松愉快。"
+    ]
+  },
+  {
+    "name": "Thanks again for your time today.",
+    "trans": [
+      "再次感谢您今天抽出时间。"
+    ]
+  },
+  {
+    "name": "Happy to jump on a call if helpful.",
+    "trans": [
+      "如有需要，我很乐意通话沟通。"
+    ]
+  },
+  {
+    "name": "No rush, whenever you get a chance.",
+    "trans": [
+      "不着急，您有空时处理就好。"
+    ]
+  },
+  {
+    "name": "Best regards from the Berlin office.",
+    "trans": [
+      "柏林办公室向您致以问候。"
+    ]
+  },
+  {
+    "name": "Talk soon, and take care.",
+    "trans": [
+      "回头聊，多保重。"
+    ]
+  }
+]
