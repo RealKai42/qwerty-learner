@@ -9,7 +9,8 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
-  workers: process.env.CI ? 2 : undefined,
+  // The machines of GitHub have 4 cores. More workers than this make the tests slower by as much, and some run out of time.
+  workers: process.env.CI ? 3 : undefined,
   timeout: 90_000,
   expect: { timeout: 10_000 },
   reporter: [['list'], ['html', { open: 'never' }]],
@@ -24,7 +25,7 @@ export default defineConfig({
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
-    { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
+    { name: 'firefox', use: { ...devices['Desktop Firefox'] }, workers: process.env.CI ? 2 : undefined },
     { name: 'webkit', use: { ...devices['Desktop Safari'] } },
   ],
   webServer: {
