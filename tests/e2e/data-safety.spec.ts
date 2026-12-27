@@ -499,6 +499,27 @@ test('a tab goes on where another tab has stopped in the same chapter', async ({
   await expect.poll(() => readWord(first)).toBe('discourage')
 })
 
+test('a letter counts that is typed right after another tab has saved the place', async ({ context }) => {
+  const page = await context.newPage()
+  await page.goto('/')
+  await start(page, 'cancel')
+  await typeWord(page, 'cancel')
+  await expect.poll(() => readWord(page)).toBe('explosive')
+  await leave(page)
+  await expect(page.getByText(/按任意键/)).toBeVisible()
+  await page.evaluate(async () => {
+    window.dispatchEvent(new StorageEvent('storage', { key: 'chapterProgress', newValue: localStorage.getItem('chapterProgress') }))
+    for (const key of ['Enter', 'e', 'x']) {
+      document.body.dispatchEvent(
+        new KeyboardEvent('keydown', { key, code: key === 'Enter' ? key : `Key${key.toUpperCase()}`, bubbles: true }),
+      )
+      await Promise.resolve()
+    }
+  })
+  await page.keyboard.type('plosive', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('numerous')
+})
+
 test('a tab in the background does not change the chapter that another tab opens', async ({ context }) => {
   const first = await context.newPage()
   await first.goto('/')
