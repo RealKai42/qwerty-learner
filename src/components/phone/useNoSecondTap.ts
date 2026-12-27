@@ -9,23 +9,28 @@ type Place = { x: number; y: number }
 
 function getPlace(event: Event): Place | undefined {
   const point = 'changedTouches' in event ? (event as TouchEvent).changedTouches[0] : (event as MouseEvent)
-  return point && { x: point.clientX, y: point.clientY }
+  // A click that comes from a key or a script has no place.
+  return point && (point.clientX || point.clientY) ? { x: point.clientX, y: point.clientY } : undefined
 }
 
 function ignoreSecondTap(first: Place & { at: number }) {
-  const rest = first.at + TIME - performance.now()
-  if (rest <= 0) return
+  const isOver = () => performance.now() - first.at > TIME
+  if (isOver()) return
+  let isDown = false
   const ignore = (event: Event): void => {
     const place = getPlace(event)
     if (!place) return
     // Someone who has tapped elsewhere since is not on the way to a second tap.
     if (Math.hypot(place.x - first.x, place.y - first.y) > DISTANCE) return stop()
+    // The click of a finger that came down in time can be late, and still belongs to it.
+    if (isOver() && (event.type === 'pointerdown' || !isDown)) return stop()
     event.stopImmediatePropagation()
     if (event.type === 'click') event.preventDefault()
+    if (event.type === 'pointerdown') isDown = true
+    if (event.type === 'click') isDown = false
   }
   const stop = (): void => EVENTS.forEach((type) => window.removeEventListener(type, ignore, true))
   EVENTS.forEach((type) => window.addEventListener(type, ignore, true))
-  window.setTimeout(stop, rest)
 }
 
 /**
