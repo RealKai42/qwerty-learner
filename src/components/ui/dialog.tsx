@@ -74,6 +74,8 @@ export function useFocusReturn(props: FocusProps) {
       props.onCloseAutoFocus?.(event)
       if (event.defaultPrevented) return
       event.preventDefault()
+      // While the dialog was fading out, the user may have gone on to a field of the page.
+      if (document.activeElement && document.activeElement !== document.body) return
       if (openerRef.current instanceof HTMLElement) openerRef.current.focus({ preventScroll: true })
     },
   }
